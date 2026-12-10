@@ -1,115 +1,115 @@
-export const id = 58;
-export const ids = [58, 266];
+export const id = 59;
+export const ids = [59, 266];
 export const modules = {
-  37560: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      e: () => ks,
-      h: () => qs,
-      l: () => Ms,
-      n: () => Es,
-      r: () => Ks,
-      v: () => cs,
-      x: () => Qs,
-      B: () => Ps,
-      E: () => xs,
-      F: () => bs,
-      H: () => Us
+  37626: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Nr,
+      d: () => Br,
+      h: () => zr,
+      l: () => Zr,
+      m: () => dr,
+      n: () => Vr,
+      q: () => Ur,
+      t: () => Sr,
+      w: () => Er,
+      A: () => Rr,
+      C: () => nr
     });
-    const us = 1179937895,
-      ns = 1313821514;
-    class cs extends Error {
-      constructor(ss) {
-        super(`GLB refused: it ${ss}`), this.reason = ss, this.name = "GlbRefused"
+    const mr = 1179937895,
+      xr = 1313821514;
+    class Vr extends Error {
+      constructor(rr) {
+        super(`GLB refused: it ${rr}`), this.reason = rr, this.name = "GlbRefused"
       }
     }
-    class Es extends Error {
-      constructor(ss) {
-        super(ss), this.name = "GlbError"
+    class Zr extends Error {
+      constructor(rr) {
+        super(rr), this.name = "GlbError"
       }
     }
-    class Ks extends Es {
-      constructor(ss, ws, Gs) {
-        super(`fetching ${ss} failed: ${0===ws?Gs:`${ws} ${Gs}`}`), this.status = ws
+    class dr extends Zr {
+      constructor(rr, Wr, or) {
+        super(`fetching ${rr} failed: ${0===Wr?or:`${Wr} ${or}`}`), this.status = Wr
       }
     }
 
-    function bs(ss) {
-      return Reflect.get(ss, "scene")
+    function Rr(rr) {
+      return Reflect.get(rr, "scene")
     }
-    const os = 5130562,
-      Zs = "is not a binary glTF 2.0 file";
+    const gr = 5130562,
+      Xr = "is not a binary glTF 2.0 file";
 
-    function Us(ss) {
-      var ws;
-      const Gs = ss instanceof Uint8Array ? ss : new Uint8Array(ss),
-        Es = function(ss) {
-          const ws = new DataView(ss.buffer, ss.byteOffset, ss.byteLength);
-          if (ss.byteLength < 20 || ws.getUint32(0, !0) !== us || 2 !== ws.getUint32(4, !0)) return null;
-          const Gs = Math.min(ws.getUint32(8, !0), ss.byteLength),
-            cs = ws.getUint32(12, !0);
-          if (ws.getUint32(16, !0) !== ns || 20 + cs > Gs) return null;
-          let Es;
+    function nr(rr) {
+      var Wr;
+      const or = rr instanceof Uint8Array ? rr : new Uint8Array(rr),
+        Zr = function(rr) {
+          const Wr = new DataView(rr.buffer, rr.byteOffset, rr.byteLength);
+          if (rr.byteLength < 20 || Wr.getUint32(0, !0) !== mr || 2 !== Wr.getUint32(4, !0)) return null;
+          const or = Math.min(Wr.getUint32(8, !0), rr.byteLength),
+            Vr = Wr.getUint32(12, !0);
+          if (Wr.getUint32(16, !0) !== xr || 20 + Vr > or) return null;
+          let Zr;
           try {
-            Es = JSON.parse((new TextDecoder).decode(ss.subarray(20, 20 + cs)))
+            Zr = JSON.parse((new TextDecoder).decode(rr.subarray(20, 20 + Vr)))
           } catch {
             return null
           }
-          return "object" === typeof Es && null !== Es ? {
-            json: Es,
-            jsonEnd: 20 + cs,
-            length: Gs
+          return "object" === typeof Zr && null !== Zr ? {
+            json: Zr,
+            jsonEnd: 20 + Vr,
+            length: or
           } : null
-        }(Gs);
-      if (null === Es) throw new cs(Zs);
-      const Ks = Es.json,
+        }(or);
+      if (null === Zr) throw new Vr(Xr);
+      const dr = Zr.json,
         {
-          jsonEnd: bs,
-          length: Us
-        } = Es,
-        Ps = new DataView(Gs.buffer, Gs.byteOffset, Gs.byteLength);
-      let xs = -1,
-        qs = 0;
-      for (let us = bs; us < Us;) {
-        if (us + 8 > Us) throw new cs(Zs);
-        const ss = Ps.getUint32(us, !0),
-          ws = Ps.getUint32(us + 4, !0);
-        if (us + 8 + ss > Us || ws === ns || ws === os && -1 !== xs) throw new cs(Zs);
-        ws === os && (xs = us + 8, qs = ss), us += 8 + ss
+          jsonEnd: Rr,
+          length: nr
+        } = Zr,
+        Sr = new DataView(or.buffer, or.byteOffset, or.byteLength);
+      let Er = -1,
+        Br = 0;
+      for (let mr = Rr; mr < nr;) {
+        if (mr + 8 > nr) throw new Vr(Xr);
+        const rr = Sr.getUint32(mr, !0),
+          Wr = Sr.getUint32(mr + 4, !0);
+        if (mr + 8 + rr > nr || Wr === xr || Wr === gr && -1 !== Er) throw new Vr(Xr);
+        Wr === gr && (Er = mr + 8, Br = rr), mr += 8 + rr
       }
-      let ks = null;
-      const Qs = null === (ws = Ks.buffers) || void 0 === ws ? void 0 : ws[0];
-      if (-1 !== xs && Qs && void 0 === Qs.uri) {
-        if (!(Qs.byteLength >= 0) || Qs.byteLength > qs) throw new cs(Zs);
-        ks = new Uint8Array(Gs.buffer, Gs.byteOffset + xs, Qs.byteLength)
+      let Nr = null;
+      const Ur = null === (Wr = dr.buffers) || void 0 === Wr ? void 0 : Wr[0];
+      if (-1 !== Er && Ur && void 0 === Ur.uri) {
+        if (!(Ur.byteLength >= 0) || Ur.byteLength > Br) throw new Vr(Xr);
+        Nr = new Uint8Array(or.buffer, or.byteOffset + Er, Ur.byteLength)
       }
       return {
-        json: Ks,
-        bin: ks,
-        fileBytes: Gs.byteLength
+        json: dr,
+        bin: Nr,
+        fileBytes: or.byteLength
       }
     }
 
-    function Ps(ss) {
-      const ws = ss.slice(ss.indexOf(",") + 1),
-        Gs = Uint8Array.fromBase64;
-      if (Gs) return Gs(ws).buffer;
-      const us = atob(ws),
-        ns = new Uint8Array(us.length);
-      for (let cs = 0; cs < us.length; cs++) ns[cs] = us.charCodeAt(cs);
-      return ns.buffer
+    function Sr(rr) {
+      const Wr = rr.slice(rr.indexOf(",") + 1),
+        or = Uint8Array.fromBase64;
+      if (or) return or(Wr).buffer;
+      const mr = atob(Wr),
+        xr = new Uint8Array(mr.length);
+      for (let Vr = 0; Vr < mr.length; Vr++) xr[Vr] = mr.charCodeAt(Vr);
+      return xr.buffer
     }
-    async function xs(ss) {
-      if (ss.startsWith("data:")) return Ps(ss);
-      const ws = await fetch(ss);
-      if (!ws.ok) throw new Ks(ss, ws.status, ws.statusText);
+    async function Er(rr) {
+      if (rr.startsWith("data:")) return Sr(rr);
+      const Wr = await fetch(rr);
+      if (!Wr.ok) throw new dr(rr, Wr.status, Wr.statusText);
       try {
-        return await ws.arrayBuffer()
-      } catch (Gs) {
-        if (Gs instanceof TypeError) throw new Ks(ss, 0, `its download was cut off: ${Gs.message}`);
-        throw Gs
+        return await Wr.arrayBuffer()
+      } catch (or) {
+        if (or instanceof TypeError) throw new dr(rr, 0, `its download was cut off: ${or.message}`);
+        throw or
       }
     }
-    const qs = {
+    const Br = {
         5120: "i8",
         5121: "u8",
         5122: "i16",
@@ -117,7 +117,7 @@ export const modules = {
         5125: "u32",
         5126: "f32"
       },
-      ks = {
+      Nr = {
         5120: 1,
         5121: 1,
         5122: 2,
@@ -125,7 +125,7 @@ export const modules = {
         5125: 4,
         5126: 4
       },
-      Qs = {
+      Ur = {
         SCALAR: 1,
         VEC2: 2,
         VEC3: 3,
@@ -134,7 +134,7 @@ export const modules = {
         MAT3: 9,
         MAT4: 16
       },
-      Ms = [
+      zr = [
         ["POSITION", "position"],
         ["NORMAL", "normal"],
         ["TANGENT", "tangent"],
@@ -147,291 +147,291 @@ export const modules = {
         ["COLOR_0", "color"]
       ]
   },
-  37551: (ss, ws, Gs) => {
-    Gs.r(ws), Gs.d(ws, {
-      packDisplayName: () => ks,
-      packModelMessage: () => Qs,
-      packModelSummary: () => ls,
-      refusedPackModels: () => Ms
+  37617: (rr, Wr, or) => {
+    or.r(Wr), or.d(Wr, {
+      packDisplayName: () => Nr,
+      packModelMessage: () => Ur,
+      packModelSummary: () => Dr,
+      refusedPackModels: () => zr
     });
-    var us = Gs(37553),
-      ns = Gs(37560);
-    const cs = "DRACO",
-      Es = 0,
-      Ks = 1,
-      bs = 0,
-      os = 1,
-      Zs = 32768;
+    var mr = or(37619),
+      xr = or(37626);
+    const Vr = "DRACO",
+      Zr = 0,
+      dr = 1,
+      Rr = 0,
+      gr = 1,
+      Xr = 32768;
 
-    function Us(ss) {
-      const ws = new DataView(ss.buffer, ss.byteOffset, ss.byteLength);
-      let Gs = 0;
-      const us = () => {
-          if (Gs >= ss.byteLength) throw new RangeError("past the stream");
-          return ss[Gs++]
+    function nr(rr) {
+      const Wr = new DataView(rr.buffer, rr.byteOffset, rr.byteLength);
+      let or = 0;
+      const mr = () => {
+          if (or >= rr.byteLength) throw new RangeError("past the stream");
+          return rr[or++]
         },
-        ns = () => {
-          if (Gs + 4 > ss.byteLength) throw new RangeError("past the stream");
-          const us = ws.getUint32(Gs, !0);
-          return Gs += 4, us
+        xr = () => {
+          if (or + 4 > rr.byteLength) throw new RangeError("past the stream");
+          const mr = Wr.getUint32(or, !0);
+          return or += 4, mr
         },
-        Us = () => {
-          let ss = 0;
-          for (let ws = 0; ws < 35; ws += 7) {
-            const Gs = us();
-            if (ss += (127 & Gs) * 2 ** ws, 0 === (128 & Gs)) return ss
+        nr = () => {
+          let rr = 0;
+          for (let Wr = 0; Wr < 35; Wr += 7) {
+            const or = mr();
+            if (rr += (127 & or) * 2 ** Wr, 0 === (128 & or)) return rr
           }
           throw new RangeError("varint too long")
         };
       try {
-        for (let ss = 0; ss < cs.length; ss++)
-          if (us() !== cs.charCodeAt(ss)) return null;
-        const ws = us(),
-          Ps = us(),
-          xs = us(),
-          qs = us(),
-          ks = us() | us() << 8;
-        if (2 !== ws) return null;
-        0 !== (ks & Zs) && function(ss, ws, Gs) {
-          const us = () => {
-              ws(Gs())
+        for (let rr = 0; rr < Vr.length; rr++)
+          if (mr() !== Vr.charCodeAt(rr)) return null;
+        const Wr = mr(),
+          Sr = mr(),
+          Er = mr(),
+          Br = mr(),
+          Nr = mr() | mr() << 8;
+        if (2 !== Wr) return null;
+        0 !== (Nr & Xr) && function(rr, Wr, or) {
+          const mr = () => {
+              Wr(or())
             },
-            ns = () => {
-              let Gs = 1,
-                ns = !0;
-              for (; Gs > 0;) {
-                Gs--, ns || us(), ns = !1;
-                const cs = ss();
-                for (let Gs = 0; Gs < cs; Gs++) us(), ws(ss());
-                Gs += ss()
+            xr = () => {
+              let or = 1,
+                xr = !0;
+              for (; or > 0;) {
+                or--, xr || mr(), xr = !1;
+                const Vr = rr();
+                for (let or = 0; or < Vr; or++) mr(), Wr(rr());
+                or += rr()
               }
             },
-            cs = ss();
-          for (let Es = 0; Es < cs; Es++) ss(), ns();
-          ns()
-        }(Us, (ws => {
-          if (Gs + ws > ss.byteLength) throw new RangeError("past the stream");
-          Gs += ws
-        }), us);
-        const Qs = Ps < 2 ? ns : Us;
-        if (xs === Es) return {
+            Vr = rr();
+          for (let Zr = 0; Zr < Vr; Zr++) rr(), xr();
+          xr()
+        }(nr, (Wr => {
+          if (or + Wr > rr.byteLength) throw new RangeError("past the stream");
+          or += Wr
+        }), mr);
+        const Ur = Sr < 2 ? xr : nr;
+        if (Er === Zr) return {
           faces: 0,
-          vertices: ns(),
-          minor: Ps
+          vertices: xr(),
+          minor: Sr
         };
-        if (xs !== Ks) return null;
-        if (qs === bs) {
+        if (Er !== dr) return null;
+        if (Br === Rr) {
           return {
-            faces: Qs(),
-            vertices: Qs(),
-            minor: Ps
+            faces: Ur(),
+            vertices: Ur(),
+            minor: Sr
           }
         }
-        if (qs !== os) return null;
-        us(), Ps < 2 && Us();
-        const Ms = Us();
+        if (Br !== gr) return null;
+        mr(), Sr < 2 && nr();
+        const zr = nr();
         return {
-          faces: Us(),
-          vertices: Ms,
-          minor: Ps
+          faces: nr(),
+          vertices: zr,
+          minor: Sr
         }
       } catch {
         return null
       }
     }
 
-    function Ps(ss, ws, Gs) {
-      var us, ns;
-      if (null === (us = null === (ns = ss.extensionsUsed) || void 0 === ns ? void 0 : ns.includes("KHR_draco_mesh_compression")) || void 0 === us || !us) return null;
-      for (const ks of null !== (cs = ss.meshes) && void 0 !== cs ? cs : []) {
-        var cs;
-        for (const us of ks.primitives) {
-          var Es, Ks, bs, os, Zs, Ps;
-          const ns = null === (Es = us.extensions) || void 0 === Es ? void 0 : Es.KHR_draco_mesh_compression;
-          if ("object" !== typeof ns || null === ns) continue;
-          const cs = null === (Ks = ss.bufferViews) || void 0 === Ks ? void 0 : Ks[ns.bufferView];
-          if (null === ws || void 0 === cs) return xs;
-          const ks = null !== (bs = cs.byteOffset) && void 0 !== bs ? bs : 0,
-            Qs = Us(ws.subarray(ks, ks + cs.byteLength));
-          if (null === Qs && !Gs) continue;
-          const Ms = null !== (os = ss.accessors) && void 0 !== os ? os : [],
-            ls = null === (Zs = Ms[us.attributes.POSITION]) || void 0 === Zs ? void 0 : Zs.count,
-            Cs = void 0 === us.indices ? 0 : null === (Ps = Ms[us.indices]) || void 0 === Ps ? void 0 : Ps.count;
-          if (null === Qs || void 0 === ls || void 0 === Cs || 3 * Qs.faces !== Cs || Qs.vertices > ls) return xs;
-          if (Gs && Qs.minor < 2) return qs
+    function Sr(rr, Wr, or) {
+      var mr, xr;
+      if (null === (mr = null === (xr = rr.extensionsUsed) || void 0 === xr ? void 0 : xr.includes("KHR_draco_mesh_compression")) || void 0 === mr || !mr) return null;
+      for (const Nr of null !== (Vr = rr.meshes) && void 0 !== Vr ? Vr : []) {
+        var Vr;
+        for (const mr of Nr.primitives) {
+          var Zr, dr, Rr, gr, Xr, Sr;
+          const xr = null === (Zr = mr.extensions) || void 0 === Zr ? void 0 : Zr.KHR_draco_mesh_compression;
+          if ("object" !== typeof xr || null === xr) continue;
+          const Vr = null === (dr = rr.bufferViews) || void 0 === dr ? void 0 : dr[xr.bufferView];
+          if (null === Wr || void 0 === Vr) return Er;
+          const Nr = null !== (Rr = Vr.byteOffset) && void 0 !== Rr ? Rr : 0,
+            Ur = nr(Wr.subarray(Nr, Nr + Vr.byteLength));
+          if (null === Ur && !or) continue;
+          const zr = null !== (gr = rr.accessors) && void 0 !== gr ? gr : [],
+            Dr = null === (Xr = zr[mr.attributes.POSITION]) || void 0 === Xr ? void 0 : Xr.count,
+            pr = void 0 === mr.indices ? 0 : null === (Sr = zr[mr.indices]) || void 0 === Sr ? void 0 : Sr.count;
+          if (null === Ur || void 0 === Dr || void 0 === pr || 3 * Ur.faces !== pr || Ur.vertices > Dr) return Er;
+          if (or && Ur.minor < 2) return Br
         }
       }
       return null
     }
-    const xs = "has a Draco stream whose counts don't match its accessors",
-      qs = "has a Draco stream too old to decode: export it again";
+    const Er = "has a Draco stream whose counts don't match its accessors",
+      Br = "has a Draco stream too old to decode: export it again";
 
-    function ks(ss) {
-      var ws;
-      return null !== (ws = ss.name) && void 0 !== ws ? ws : ss.fromFolderName || ss.id
+    function Nr(rr) {
+      var Wr;
+      return null !== (Wr = rr.name) && void 0 !== Wr ? Wr : rr.fromFolderName || rr.id
     }
 
-    function Qs(ss, ws, Gs) {
-      return `Texture pack "${ss}": model "${ws}" was not loaded because it ${Gs}. The default model is used instead.`
+    function Ur(rr, Wr, or) {
+      return `Texture pack "${rr}": model "${Wr}" was not loaded because it ${or}. The default model is used instead.`
     }
 
-    function Ms(ss, ws, Gs) {
+    function zr(rr, Wr, or) {
       let {
-        strictDraco: cs = !1
+        strictDraco: Vr = !1
       } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const Es = {};
-      for (const [Ks, bs] of Object.entries(ws)) {
-        let ws;
-        if (bs.startsWith("data:")) try {
-          const ss = new Uint8Array((0, ns.B)(bs));
-          if (ws = (0, us.d)(ss), null === ws) {
+      const Zr = {};
+      for (const [dr, Rr] of Object.entries(Wr)) {
+        let Wr;
+        if (Rr.startsWith("data:")) try {
+          const rr = new Uint8Array((0, xr.t)(Rr));
+          if (Wr = (0, mr.e)(rr), null === Wr) {
             const {
-              json: Gs,
-              bin: us
-            } = (0, ns.H)(ss);
-            ws = Ps(Gs, us, cs)
+              json: or,
+              bin: mr
+            } = (0, xr.C)(rr);
+            Wr = Sr(or, mr, Vr)
           }
         } catch {
-          ws = "is not a binary glTF 2.0 file"
-        } else ws = "loads data from outside the file";
-        ws && (Es[Ks] = ws, Gs && console.warn(Qs(ss, Ks, ws)))
+          Wr = "is not a binary glTF 2.0 file"
+        } else Wr = "loads data from outside the file";
+        Wr && (Zr[dr] = Wr, or && console.warn(Ur(rr, dr, Wr)))
       }
-      return Es
+      return Zr
     }
 
-    function ls(ss, ws) {
-      const Gs = Object.keys(ws);
-      if (0 === Gs.length) return null;
-      if (1 === Gs.length) return Qs(ss, Gs[0], ws[Gs[0]]);
-      const us = Gs.map((ss => `"${ss}" ${ws[ss]}`)).join("; ");
-      return `Texture pack "${ss}": ${Gs.length} models were not loaded (${us}). The default models are used instead.`
+    function Dr(rr, Wr) {
+      const or = Object.keys(Wr);
+      if (0 === or.length) return null;
+      if (1 === or.length) return Ur(rr, or[0], Wr[or[0]]);
+      const mr = or.map((rr => `"${rr}" ${Wr[rr]}`)).join("; ");
+      return `Texture pack "${rr}": ${or.length} models were not loaded (${mr}). The default models are used instead.`
     }
   },
-  68442: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      packAssets: () => Ms
+  64773: (rr, Wr, or) => {
+    or.d(Wr, {
+      packAssets: () => zr
     });
-    var us = Gs(2667),
-      ns = Gs(2657),
-      cs = Gs(37551),
-      Es = Gs(5555),
-      Ks = Gs(5588);
+    var mr = or(2670),
+      xr = or(2654),
+      Vr = or(37617),
+      Zr = or(5564),
+      dr = or(5593);
 
-    function bs(ss, ws, Gs, us) {
-      const ns = `${(0,Es.b)(ss,ws)}|sheets${Gs}`;
-      return us === Ks.e ? ns : `${ns}|layers${us}`
+    function Rr(rr, Wr, or, mr) {
+      const xr = `${(0,Zr.c)(rr,Wr)}|sheets${or}`;
+      return mr === dr.c ? xr : `${xr}|layers${mr}`
     }
-    var os = Gs(5597),
-      Zs = Gs(5525),
-      Us = Gs(5513),
-      Ps = Gs(5559);
-    var xs = Gs(58480);
-    const qs = 256;
-    let ks = null,
-      Qs = null;
+    var gr = or(5601),
+      Xr = or(5530),
+      nr = or(5520),
+      Sr = or(5568);
+    var Er = or(54249);
+    const Br = 256;
+    let Nr = null,
+      Ur = null;
 
-    function Ms(ss) {
-      var ws;
-      let Gs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ks.e;
-      if ((null === (ws = ks) || void 0 === ws ? void 0 : ws.pack) === ss.pack && ks.maxLayerWidth === Gs) return ks.assets;
-      const Ms = (0, xs.g)(ss.pack, (0, xs.o)(ss));
-      if (null === Ms || !(0, ns.g)(Ms)) return Promise.resolve(null);
-      const Cs = async function(ss, ws, Gs) {
-        var xs;
-        const ks = null !== (xs = ss.textureOverrides) && void 0 !== xs ? xs : {},
+    function zr(rr) {
+      var Wr;
+      let or = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : dr.c;
+      if ((null === (Wr = Nr) || void 0 === Wr ? void 0 : Wr.pack) === rr.pack && Nr.maxLayerWidth === or) return Nr.assets;
+      const zr = (0, Er.h)(rr.pack, (0, Er.l)(rr));
+      if (null === zr || !(0, xr.e)(zr)) return Promise.resolve(null);
+      const pr = async function(rr, Wr, or) {
+        var Er;
+        const Nr = null !== (Er = rr.textureOverrides) && void 0 !== Er ? Er : {},
           {
-            id: Ms,
-            version: Cs
-          } = ss.metaData,
-          ms = ws && Ms !== us.r.CUSTOM,
-          gs = {};
-        ms && (Qs = gs);
-        let rs, Ds, ys = ms ? await async function(ss, ws, Gs, us) {
-          const ns = bs(ss, ws, Gs, Ks.e),
-            cs = bs(ss, ws, Gs, us),
-            os = await (0, Es.g)((ss => ss === ns || ss === cs));
-          return null !== os && (us === Ks.e || os.blockAtlasWidth <= us) ? os : null
-        }(Ms, Cs, qs, Gs): null;
-        if (null === ys) {
+            id: zr,
+            version: pr
+          } = rr.metaData,
+          Kr = Wr && zr !== mr.p.CUSTOM,
+          Lr = {};
+        Kr && (Ur = Lr);
+        let lr, Qr, Fr = Kr ? await async function(rr, Wr, or, mr) {
+          const xr = Rr(rr, Wr, or, dr.c),
+            Vr = Rr(rr, Wr, or, mr),
+            gr = await (0, Zr.f)((rr => rr === xr || rr === Vr));
+          return null !== gr && (mr === dr.c || gr.blockAtlasWidth <= mr) ? gr : null
+        }(zr, pr, Br, or): null;
+        if (null === Fr) {
           const {
-            blockMetadata: ss,
-            getDefaultTexture: ws,
-            textureNameToIndex: cs
-          } = await (0, ns.i)(), Ks = (0, Zs.e)(ss, ((ss, Gs) => ({
-            url: ls(ks, ws, ss, "block" === Gs ? Us.f.BLOCK : Us.f.ITEM)
-          }))), os = await
-          function(ss, ws, Gs, us, ns, cs) {
-            return (0, Ps.d)((Es => Es.WasmTextureWorker.generateRequired(ss, ws, Gs, us, ns, cs)))
-          }(ss, cs, Ks, Ms === us.e, Gs, qs), xs = os.assets;
-          ys = {
-            ...xs,
+            blockMetadata: rr,
+            getDefaultTexture: Wr,
+            textureNameToIndex: Vr
+          } = await (0, xr.g)(), dr = (0, Xr.c)(rr, ((rr, or) => ({
+            url: Dr(Nr, Wr, rr, "block" === or ? nr.f.BLOCK : nr.f.ITEM)
+          }))), gr = await
+          function(rr, Wr, or, mr, xr, Vr) {
+            return (0, Sr.c)((Zr => Zr.WasmTextureWorker.generateRequired(rr, Wr, or, mr, xr, Vr)))
+          }(rr, Vr, dr, zr === mr.d, or, Br), Er = gr.assets;
+          Fr = {
+            ...Er,
             averageColors: {}
-          }, rs = os.averageColors(), ms && (Ds = rs.then((async ss => {
-            null !== ss && Qs === gs && await
-            function(ss, ws, Gs, us, ns) {
-              return (0, Es.j)(bs(ss, ws, us, ns), Gs)
-            }(Ms, Cs, {
-              ...xs,
-              averageColors: ss
-            }, qs, os.layerCap)
+          }, lr = gr.averageColors(), Kr && (Qr = lr.then((async rr => {
+            null !== rr && Ur === Lr && await
+            function(rr, Wr, or, mr, xr) {
+              return (0, Zr.k)(Rr(rr, Wr, mr, xr), or)
+            }(zr, pr, {
+              ...Er,
+              averageColors: rr
+            }, Br, gr.layerCap)
           })))
         }
-        return function(ss, ws) {
-          var Gs, us;
-          let ns = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Promise.resolve((Ks = ss.averageColors, 0 === Object.keys(null !== Ks && void 0 !== Ks ? Ks : {}).length ? null : ss.averageColors)),
-            Es = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Promise.resolve();
-          var Ks;
-          const bs = null !== (Gs = ws.textureOverrides) && void 0 !== Gs ? Gs : {},
-            Zs = null !== (us = ws.modelOverrides) && void 0 !== us ? us : {},
-            Us = 0 === Object.keys(Zs).length ? {} : (0, cs.refusedPackModels)((0, cs.packDisplayName)(ws.metaData), Zs, !0, {
+        return function(rr, Wr) {
+          var or, mr;
+          let xr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Promise.resolve((dr = rr.averageColors, 0 === Object.keys(null !== dr && void 0 !== dr ? dr : {}).length ? null : rr.averageColors)),
+            Zr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Promise.resolve();
+          var dr;
+          const Rr = null !== (or = Wr.textureOverrides) && void 0 !== or ? or : {},
+            Xr = null !== (mr = Wr.modelOverrides) && void 0 !== mr ? mr : {},
+            nr = 0 === Object.keys(Xr).length ? {} : (0, Vr.refusedPackModels)((0, Vr.packDisplayName)(Wr.metaData), Xr, !0, {
               strictDraco: !0
             }),
             {
-              animatedBlockTextures: Ps,
-              rotatedBlockTextures: xs
-            } = ss,
-            qs = ss => {
-              var ws, Gs;
-              return null !== (ws = null !== (Gs = Ps[ss]) && void 0 !== Gs ? Gs : xs[ss]) && void 0 !== ws ? ws : null
+              animatedBlockTextures: Sr,
+              rotatedBlockTextures: Er
+            } = rr,
+            Br = rr => {
+              var Wr, or;
+              return null !== (Wr = null !== (or = Sr[rr]) && void 0 !== or ? or : Er[rr]) && void 0 !== Wr ? Wr : null
             };
           return {
             terrain: {
-              atlasSheets: ss.blockAtlasArr,
-              texture: qs
+              atlasSheets: rr.blockAtlasArr,
+              texture: Br
             },
-            sheetPixels: [...ss.blockAtlasPixels],
-            heldUntil: Es,
-            sheetLayout: ss.imagesPerAtlas,
-            sheetWidth: ss.blockAtlasWidth,
-            armourAtlasUrl: ss.armourAtlas,
-            texture: ss => {
-              var ws, Gs;
-              return null !== (ws = null !== (Gs = qs(ss)) && void 0 !== Gs ? Gs : (0, os.b)(bs, ss)) && void 0 !== ws ? ws : null
+            sheetPixels: [...rr.blockAtlasPixels],
+            heldUntil: Zr,
+            sheetLayout: rr.imagesPerAtlas,
+            sheetWidth: rr.blockAtlasWidth,
+            armourAtlasUrl: rr.armourAtlas,
+            texture: rr => {
+              var Wr, or;
+              return null !== (Wr = null !== (or = Br(rr)) && void 0 !== or ? or : (0, gr.d)(Rr, rr)) && void 0 !== Wr ? Wr : null
             },
-            model: ss => void 0 === Us[ss] && Zs[ss] || null,
-            averageColours: ns
+            model: rr => void 0 === nr[rr] && Xr[rr] || null,
+            averageColours: xr
           }
-        }(ys, ss, rs, Ds)
-      }(Ms, null === ss.gameSource, Gs), ms = {
-        pack: ss.pack,
-        maxLayerWidth: Gs,
-        assets: Cs
+        }(Fr, rr, lr, Qr)
+      }(zr, null === rr.gameSource, or), Kr = {
+        pack: rr.pack,
+        maxLayerWidth: or,
+        assets: pr
       };
-      return ks = ms, Cs.catch((() => {
-        ks === ms && (ks = null)
-      })), Cs
+      return Nr = Kr, pr.catch((() => {
+        Nr === Kr && (Nr = null)
+      })), pr
     }
 
-    function ls(ss, ws, us, ns) {
-      const cs = (0, os.b)(ss, us);
-      if (cs) return cs;
+    function Dr(rr, Wr, mr, xr) {
+      const Vr = (0, gr.d)(rr, mr);
+      if (Vr) return Vr;
       try {
-        return ws(us, ns).url
+        return Wr(mr, xr).url
       } catch {
-        return Gs(5646)
+        return or(5649)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const rr in modules) Object.freeze(modules[rr]);

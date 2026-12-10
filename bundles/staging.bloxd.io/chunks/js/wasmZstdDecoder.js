@@ -1,375 +1,375 @@
 (() => {
   (() => {
     if ("undefined" !== typeof __webpack_require__) {
-      var ss = __webpack_require__.u,
-        ws = __webpack_require__.e,
-        Gs = {},
-        us = {};
-      __webpack_require__.u = function(ws) {
-        return ss(ws) + (Gs.hasOwnProperty(ws) ? "?" + Gs[ws] : "")
-      }, __webpack_require__.e = function(ns) {
-        return ws(ns).catch((function(ws) {
-          var cs = us.hasOwnProperty(ns) ? us[ns] : 4;
-          if (cs < 1) {
-            var Es = ss(ns);
-            if (ws.message = "Loading chunk " + ns + " failed after 4 retries.\n(" + Es + ")", ws.request = Es, Gs[ns] = "cache-bust=" + Date.now(), setTimeout((function() {
-                delete us[ns]
-              }), 0), "CSS_CHUNK_LOAD_FAILED" === ws.code) {
-              var Ks = __webpack_require__.miniCssF(ns);
-              ws.message = ws.message.replace("Loading chunk", "Loading CSS chunk").replace(Es, Ks), ws.request = Ks, "function" === typeof reportError ? reportError(ws) : console.error(ws);
-              var bs = [];
-              return __webpack_require__.f.j(ns, bs), Promise.all(bs)
+      var rr = __webpack_require__.u,
+        Wr = __webpack_require__.e,
+        or = {},
+        mr = {};
+      __webpack_require__.u = function(Wr) {
+        return rr(Wr) + (or.hasOwnProperty(Wr) ? "?" + or[Wr] : "")
+      }, __webpack_require__.e = function(xr) {
+        return Wr(xr).catch((function(Wr) {
+          var Vr = mr.hasOwnProperty(xr) ? mr[xr] : 4;
+          if (Vr < 1) {
+            var Zr = rr(xr);
+            if (Wr.message = "Loading chunk " + xr + " failed after 4 retries.\n(" + Zr + ")", Wr.request = Zr, or[xr] = "cache-bust=" + Date.now(), setTimeout((function() {
+                delete mr[xr]
+              }), 0), "CSS_CHUNK_LOAD_FAILED" === Wr.code) {
+              var dr = __webpack_require__.miniCssF(xr);
+              Wr.message = Wr.message.replace("Loading chunk", "Loading CSS chunk").replace(Zr, dr), Wr.request = dr, "function" === typeof reportError ? reportError(Wr) : console.error(Wr);
+              var Rr = [];
+              return __webpack_require__.f.j(xr, Rr), Promise.all(Rr)
             }
-            throw ws
+            throw Wr
           }
-          return new Promise((function(ss) {
-            var ws = 4 - cs + 1;
+          return new Promise((function(rr) {
+            var Wr = 4 - Vr + 1;
             setTimeout((function() {
-              var ws = "cache-bust=" + Date.now();
-              Gs[ns] = ws, us[ns] = cs - 1, ss(__webpack_require__.e(ns))
-            }), function(ss) {
-              return 500 * Math.pow(2, ss)
-            }(ws))
+              var Wr = "cache-bust=" + Date.now();
+              or[xr] = Wr, mr[xr] = Vr - 1, rr(__webpack_require__.e(xr))
+            }), function(rr) {
+              return 500 * Math.pow(2, rr)
+            }(Wr))
           }))
         }))
       }
     }
   })();
 
-  function ss(ss) {
-    return ss instanceof Error ? ss.message : String(ss)
+  function rr(rr) {
+    return rr instanceof Error ? rr.message : String(rr)
   }
-  const ws = ArrayBuffer,
-    Gs = Uint8Array,
-    us = Uint16Array,
-    ns = Int16Array,
-    cs = Int32Array,
-    Es = (ss, ws, us) => {
-      if (Gs.prototype.slice) return Gs.prototype.slice.call(ss, ws, us);
-      (null == ws || ws < 0) && (ws = 0), (null == us || us > ss.length) && (us = ss.length);
-      const ns = new Gs(us - ws);
-      return ns.set(ss.subarray(ws, us)), ns
+  const Wr = ArrayBuffer,
+    or = Uint8Array,
+    mr = Uint16Array,
+    xr = Int16Array,
+    Vr = Int32Array,
+    Zr = (rr, Wr, mr) => {
+      if (or.prototype.slice) return or.prototype.slice.call(rr, Wr, mr);
+      (null == Wr || Wr < 0) && (Wr = 0), (null == mr || mr > rr.length) && (mr = rr.length);
+      const xr = new or(mr - Wr);
+      return xr.set(rr.subarray(Wr, mr)), xr
     },
-    Ks = (ss, ws, us, ns) => {
-      if (Gs.prototype.fill) return Gs.prototype.fill.call(ss, ws, us, ns);
-      for ((null == us || us < 0) && (us = 0), (null == ns || ns > ss.length) && (ns = ss.length); us < ns; ++us) ss[us] = ws;
-      return ss
+    dr = (rr, Wr, mr, xr) => {
+      if (or.prototype.fill) return or.prototype.fill.call(rr, Wr, mr, xr);
+      for ((null == mr || mr < 0) && (mr = 0), (null == xr || xr > rr.length) && (xr = rr.length); mr < xr; ++mr) rr[mr] = Wr;
+      return rr
     },
-    bs = ["invalid zstd data", "window size too large (>2046MB)", "invalid block type", "FSE accuracy too high", "match distance too far back", "unexpected EOF"],
-    os = (ss, ws, Gs) => {
-      const us = new Error(ws || bs[ss]);
-      if (us.code = ss, Error.captureStackTrace && Error.captureStackTrace(us, os), !Gs) throw us;
-      return us
+    Rr = ["invalid zstd data", "window size too large (>2046MB)", "invalid block type", "FSE accuracy too high", "match distance too far back", "unexpected EOF"],
+    gr = (rr, Wr, or) => {
+      const mr = new Error(Wr || Rr[rr]);
+      if (mr.code = rr, Error.captureStackTrace && Error.captureStackTrace(mr, gr), !or) throw mr;
+      return mr
     },
-    Zs = (ss, ws, Gs) => {
-      let us = 0,
-        ns = 0;
-      for (; us < Gs; ++us) ns |= ss[ws++] << (us << 3);
-      return ns
+    Xr = (rr, Wr, or) => {
+      let mr = 0,
+        xr = 0;
+      for (; mr < or; ++mr) xr |= rr[Wr++] << (mr << 3);
+      return xr
     },
-    Us = (ss, ws) => {
-      const us = ss[0] | ss[1] << 8 | ss[2] << 16;
-      if (3126568 == us && 253 == ss[3]) {
-        const us = ss[4],
-          ns = us >> 5 & 1,
-          Es = us >> 2 & 1,
-          Ks = 3 & us,
-          bs = us >> 6;
-        8 & us && os(0);
-        let Us = 6 - ns;
-        const Ps = 3 == Ks ? 4 : Ks,
-          xs = Zs(ss, Us, Ps);
-        Us += Ps;
-        const qs = bs ? 1 << bs : ns,
-          ks = Zs(ss, Us, qs) + (1 == bs && 256);
-        let Qs = ks;
-        if (!ns) {
-          const ws = 1 << 10 + (ss[5] >> 3);
-          Qs = ws + (ws >> 3) * (7 & ss[5])
+    nr = (rr, Wr) => {
+      const mr = rr[0] | rr[1] << 8 | rr[2] << 16;
+      if (3126568 == mr && 253 == rr[3]) {
+        const mr = rr[4],
+          xr = mr >> 5 & 1,
+          Zr = mr >> 2 & 1,
+          dr = 3 & mr,
+          Rr = mr >> 6;
+        8 & mr && gr(0);
+        let nr = 6 - xr;
+        const Sr = 3 == dr ? 4 : dr,
+          Er = Xr(rr, nr, Sr);
+        nr += Sr;
+        const Br = Rr ? 1 << Rr : xr,
+          Nr = Xr(rr, nr, Br) + (1 == Rr && 256);
+        let Ur = Nr;
+        if (!xr) {
+          const Wr = 1 << 10 + (rr[5] >> 3);
+          Ur = Wr + (Wr >> 3) * (7 & rr[5])
         }
-        Qs > 2145386496 && os(1);
-        const Ms = new Gs((1 == ws ? ks || Qs : ws ? 0 : Qs) + 12);
-        return Ms[0] = 1, Ms[4] = 4, Ms[8] = 8, {
-          b: Us + qs,
+        Ur > 2145386496 && gr(1);
+        const zr = new or((1 == Wr ? Nr || Ur : Wr ? 0 : Ur) + 12);
+        return zr[0] = 1, zr[4] = 4, zr[8] = 8, {
+          b: nr + Br,
           y: 0,
           l: 0,
-          d: xs,
-          w: ws && 1 != ws ? ws : Ms.subarray(12),
-          e: Qs,
-          o: new cs(Ms.buffer, 0, 3),
-          u: ks,
-          c: Es,
-          m: Math.min(131072, Qs)
+          d: Er,
+          w: Wr && 1 != Wr ? Wr : zr.subarray(12),
+          e: Ur,
+          o: new Vr(zr.buffer, 0, 3),
+          u: Nr,
+          c: Zr,
+          m: Math.min(131072, Ur)
         }
       }
-      if (25481893 == (us >> 4 | ss[3] << 20)) return 8 + (((ns = ss)[Es = 4] | ns[Es + 1] << 8 | ns[Es + 2] << 16 | ns[Es + 3] << 24) >>> 0);
-      var ns, Es;
-      os(0)
+      if (25481893 == (mr >> 4 | rr[3] << 20)) return 8 + (((xr = rr)[Zr = 4] | xr[Zr + 1] << 8 | xr[Zr + 2] << 16 | xr[Zr + 3] << 24) >>> 0);
+      var xr, Zr;
+      gr(0)
     },
-    Ps = ss => {
-      let ws = 0;
-      for (; 1 << ws <= ss; ++ws);
-      return ws - 1
+    Sr = rr => {
+      let Wr = 0;
+      for (; 1 << Wr <= rr; ++Wr);
+      return Wr - 1
     },
-    xs = (ss, cs, Es) => {
-      let Ks = 4 + (cs << 3);
-      const bs = 5 + (15 & ss[cs]);
-      bs > Es && os(3);
-      const Zs = 1 << bs;
-      let Us = Zs,
-        xs = -1,
-        qs = -1,
-        ks = -1,
-        Qs = Zs;
-      const Ms = new ws(512 + (Zs << 2)),
-        ls = new ns(Ms, 0, 256),
-        Cs = new us(Ms, 0, 256),
-        ms = new us(Ms, 512, Zs),
-        gs = 512 + (Zs << 1),
-        rs = new Gs(Ms, gs, Zs),
-        Ds = new Gs(Ms, gs + Zs);
-      for (; xs < 255 && Us > 0;) {
-        const ws = Ps(Us + 1),
-          Gs = Ks >> 3,
-          us = (1 << ws + 1) - 1;
-        let ns = (ss[Gs] | ss[Gs + 1] << 8 | ss[Gs + 2] << 16) >> (7 & Ks) & us;
-        const cs = (1 << ws) - 1,
-          Es = us - Us - 1,
-          bs = ns & cs;
-        if (bs < Es ? (Ks += ws, ns = bs) : (Ks += ws + 1, ns > cs && (ns -= Es)), ls[++xs] = --ns, -1 == ns ? (Us += ns, rs[--Qs] = xs) : Us -= ns, !ns)
+    Er = (rr, Vr, Zr) => {
+      let dr = 4 + (Vr << 3);
+      const Rr = 5 + (15 & rr[Vr]);
+      Rr > Zr && gr(3);
+      const Xr = 1 << Rr;
+      let nr = Xr,
+        Er = -1,
+        Br = -1,
+        Nr = -1,
+        Ur = Xr;
+      const zr = new Wr(512 + (Xr << 2)),
+        Dr = new xr(zr, 0, 256),
+        pr = new mr(zr, 0, 256),
+        Kr = new mr(zr, 512, Xr),
+        Lr = 512 + (Xr << 1),
+        lr = new or(zr, Lr, Xr),
+        Qr = new or(zr, Lr + Xr);
+      for (; Er < 255 && nr > 0;) {
+        const Wr = Sr(nr + 1),
+          or = dr >> 3,
+          mr = (1 << Wr + 1) - 1;
+        let xr = (rr[or] | rr[or + 1] << 8 | rr[or + 2] << 16) >> (7 & dr) & mr;
+        const Vr = (1 << Wr) - 1,
+          Zr = mr - nr - 1,
+          Rr = xr & Vr;
+        if (Rr < Zr ? (dr += Wr, xr = Rr) : (dr += Wr + 1, xr > Vr && (xr -= Zr)), Dr[++Er] = --xr, -1 == xr ? (nr += xr, lr[--Ur] = Er) : nr -= xr, !xr)
           do {
-            const ws = Ks >> 3;
-            qs = (ss[ws] | ss[ws + 1] << 8) >> (7 & Ks) & 3, Ks += 2, xs += qs
-          } while (3 == qs)
-      }(xs > 255 || Us) && os(0);
-      let ys = 0;
-      const Fs = (Zs >> 1) + (Zs >> 3) + 3,
-        zs = Zs - 1;
-      for (let ws = 0; ws <= xs; ++ws) {
-        const ss = ls[ws];
-        if (ss < 1) Cs[ws] = -ss;
+            const Wr = dr >> 3;
+            Br = (rr[Wr] | rr[Wr + 1] << 8) >> (7 & dr) & 3, dr += 2, Er += Br
+          } while (3 == Br)
+      }(Er > 255 || nr) && gr(0);
+      let Fr = 0;
+      const ar = (Xr >> 1) + (Xr >> 3) + 3,
+        Cr = Xr - 1;
+      for (let Wr = 0; Wr <= Er; ++Wr) {
+        const rr = Dr[Wr];
+        if (rr < 1) pr[Wr] = -rr;
         else
-          for (ks = 0; ks < ss; ++ks) {
-            rs[ys] = ws;
+          for (Nr = 0; Nr < rr; ++Nr) {
+            lr[Fr] = Wr;
             do {
-              ys = ys + Fs & zs
-            } while (ys >= Qs)
+              Fr = Fr + ar & Cr
+            } while (Fr >= Ur)
           }
       }
-      for (ys && os(0), ks = 0; ks < Zs; ++ks) {
-        const ss = Cs[rs[ks]]++,
-          ws = Ds[ks] = bs - Ps(ss);
-        ms[ks] = (ss << ws) - Zs
+      for (Fr && gr(0), Nr = 0; Nr < Xr; ++Nr) {
+        const rr = pr[lr[Nr]]++,
+          Wr = Qr[Nr] = Rr - Sr(rr);
+        Kr[Nr] = (rr << Wr) - Xr
       }
-      return [Ks + 7 >> 3, {
-        b: bs,
-        s: rs,
-        n: Ds,
-        t: ms
+      return [dr + 7 >> 3, {
+        b: Rr,
+        s: lr,
+        n: Qr,
+        t: Kr
       }]
     },
-    qs = xs(new Gs([81, 16, 99, 140, 49, 198, 24, 99, 12, 33, 196, 24, 99, 102, 102, 134, 70, 146, 4]), 0, 6)[1],
-    ks = xs(new Gs([33, 20, 196, 24, 99, 140, 33, 132, 16, 66, 8, 33, 132, 16, 66, 8, 33, 68, 68, 68, 68, 68, 68, 68, 68, 36, 9]), 0, 6)[1],
-    Qs = xs(new Gs([32, 132, 16, 66, 102, 70, 68, 68, 68, 68, 36, 73, 2]), 0, 5)[1],
-    Ms = (ss, ws) => {
-      const Gs = ss.length,
-        us = new cs(Gs);
-      for (let ns = 0; ns < Gs; ++ns) us[ns] = ws, ws += 1 << ss[ns];
-      return us
+    Br = Er(new or([81, 16, 99, 140, 49, 198, 24, 99, 12, 33, 196, 24, 99, 102, 102, 134, 70, 146, 4]), 0, 6)[1],
+    Nr = Er(new or([33, 20, 196, 24, 99, 140, 33, 132, 16, 66, 8, 33, 132, 16, 66, 8, 33, 68, 68, 68, 68, 68, 68, 68, 68, 36, 9]), 0, 6)[1],
+    Ur = Er(new or([32, 132, 16, 66, 102, 70, 68, 68, 68, 68, 36, 73, 2]), 0, 5)[1],
+    zr = (rr, Wr) => {
+      const or = rr.length,
+        mr = new Vr(or);
+      for (let xr = 0; xr < or; ++xr) mr[xr] = Wr, Wr += 1 << rr[xr];
+      return mr
     },
-    ls = new Gs(new cs([0, 0, 0, 0, 16843009, 50528770, 134678020, 202050057, 269422093]).buffer, 0, 36),
-    Cs = Ms(ls, 0),
-    ms = new Gs(new cs([0, 0, 0, 0, 0, 0, 0, 0, 16843009, 50528770, 117769220, 185207048, 252579084, 16]).buffer, 0, 53),
-    gs = Ms(ms, 3),
-    rs = (ss, ws, Gs) => {
-      const us = ss.length,
-        ns = ws.length,
-        cs = ss[us - 1],
-        Es = (1 << Gs.b) - 1,
-        Ks = -Gs.b;
-      cs || os(0);
-      let bs = 0,
-        Zs = Gs.b,
-        Us = (us << 3) - 8 + Ps(cs) - Zs,
-        xs = -1;
-      for (; Us > Ks && xs < ns;) {
-        const us = Us >> 3;
-        bs = (bs << Zs | (ss[us] | ss[us + 1] << 8 | ss[us + 2] << 16) >> (7 & Us)) & Es, ws[++xs] = Gs.s[bs], Us -= Zs = Gs.n[bs]
+    Dr = new or(new Vr([0, 0, 0, 0, 16843009, 50528770, 134678020, 202050057, 269422093]).buffer, 0, 36),
+    pr = zr(Dr, 0),
+    Kr = new or(new Vr([0, 0, 0, 0, 0, 0, 0, 0, 16843009, 50528770, 117769220, 185207048, 252579084, 16]).buffer, 0, 53),
+    Lr = zr(Kr, 3),
+    lr = (rr, Wr, or) => {
+      const mr = rr.length,
+        xr = Wr.length,
+        Vr = rr[mr - 1],
+        Zr = (1 << or.b) - 1,
+        dr = -or.b;
+      Vr || gr(0);
+      let Rr = 0,
+        Xr = or.b,
+        nr = (mr << 3) - 8 + Sr(Vr) - Xr,
+        Er = -1;
+      for (; nr > dr && Er < xr;) {
+        const mr = nr >> 3;
+        Rr = (Rr << Xr | (rr[mr] | rr[mr + 1] << 8 | rr[mr + 2] << 16) >> (7 & nr)) & Zr, Wr[++Er] = or.s[Rr], nr -= Xr = or.n[Rr]
       }
-      Us == Ks && xs + 1 == ns || os(0)
+      nr == dr && Er + 1 == xr || gr(0)
     },
-    Ds = (ss, ws, Gs) => {
-      let us = 6;
-      const ns = ws.length + 3 >> 2,
-        cs = ns << 1,
-        Es = ns + cs;
-      rs(ss.subarray(us, us += ss[0] | ss[1] << 8), ws.subarray(0, ns), Gs), rs(ss.subarray(us, us += ss[2] | ss[3] << 8), ws.subarray(ns, cs), Gs), rs(ss.subarray(us, us += ss[4] | ss[5] << 8), ws.subarray(cs, Es), Gs), rs(ss.subarray(us), ws.subarray(Es), Gs)
+    Qr = (rr, Wr, or) => {
+      let mr = 6;
+      const xr = Wr.length + 3 >> 2,
+        Vr = xr << 1,
+        Zr = xr + Vr;
+      lr(rr.subarray(mr, mr += rr[0] | rr[1] << 8), Wr.subarray(0, xr), or), lr(rr.subarray(mr, mr += rr[2] | rr[3] << 8), Wr.subarray(xr, Vr), or), lr(rr.subarray(mr, mr += rr[4] | rr[5] << 8), Wr.subarray(Vr, Zr), or), lr(rr.subarray(mr), Wr.subarray(Zr), or)
     },
-    ys = (ss, ws, ns) => {
-      let cs = ws.b;
-      const bs = ss[cs],
-        Zs = bs >> 1 & 3;
-      ws.l = 1 & bs;
-      const Us = bs >> 3 | ss[cs + 1] << 5 | ss[cs + 2] << 13,
-        Ms = (cs += 3) + Us;
-      if (1 == Zs) {
-        if (cs >= ss.length) return;
-        return ws.b = cs + 1, ns ? (Ks(ns, ss[cs], ws.y, ws.y += Us), ns) : Ks(new Gs(Us), ss[cs])
+    Fr = (rr, Wr, xr) => {
+      let Vr = Wr.b;
+      const Rr = rr[Vr],
+        Xr = Rr >> 1 & 3;
+      Wr.l = 1 & Rr;
+      const nr = Rr >> 3 | rr[Vr + 1] << 5 | rr[Vr + 2] << 13,
+        zr = (Vr += 3) + nr;
+      if (1 == Xr) {
+        if (Vr >= rr.length) return;
+        return Wr.b = Vr + 1, xr ? (dr(xr, rr[Vr], Wr.y, Wr.y += nr), xr) : dr(new or(nr), rr[Vr])
       }
-      if (!(Ms > ss.length)) {
-        if (0 == Zs) return ws.b = Ms, ns ? (ns.set(ss.subarray(cs, Ms), ws.y), ws.y += Us, ns) : Es(ss, cs, Ms);
-        if (2 == Zs) {
-          const bs = ss[cs],
-            Zs = 3 & bs,
-            Us = bs >> 2 & 3;
-          let ys = bs >> 4,
-            Fs = 0,
-            zs = 0;
-          Zs < 2 ? 1 & Us ? ys |= ss[++cs] << 4 | (2 & Us && ss[++cs] << 12) : ys = bs >> 3 : (zs = Us, Us < 2 ? (ys |= (63 & ss[++cs]) << 4, Fs = ss[cs] >> 6 | ss[++cs] << 2) : 2 == Us ? (ys |= ss[++cs] << 4 | (3 & ss[++cs]) << 12, Fs = ss[cs] >> 2 | ss[++cs] << 6) : (ys |= ss[++cs] << 4 | (63 & ss[++cs]) << 12, Fs = ss[cs] >> 6 | ss[++cs] << 2 | ss[++cs] << 10)), ++cs;
-          let Os = ns ? ns.subarray(ws.y, ws.y + ws.m) : new Gs(ws.m),
-            Is = Os.length - ys;
-          if (Is < 0 && os(0), 0 == Zs) Os.set(ss.subarray(cs, cs += ys), Is);
-          else if (1 == Zs) Ks(Os, ss[cs++], Is);
+      if (!(zr > rr.length)) {
+        if (0 == Xr) return Wr.b = zr, xr ? (xr.set(rr.subarray(Vr, zr), Wr.y), Wr.y += nr, xr) : Zr(rr, Vr, zr);
+        if (2 == Xr) {
+          const Rr = rr[Vr],
+            Xr = 3 & Rr,
+            nr = Rr >> 2 & 3;
+          let Fr = Rr >> 4,
+            ar = 0,
+            Cr = 0;
+          Xr < 2 ? 1 & nr ? Fr |= rr[++Vr] << 4 | (2 & nr && rr[++Vr] << 12) : Fr = Rr >> 3 : (Cr = nr, nr < 2 ? (Fr |= (63 & rr[++Vr]) << 4, ar = rr[Vr] >> 6 | rr[++Vr] << 2) : 2 == nr ? (Fr |= rr[++Vr] << 4 | (3 & rr[++Vr]) << 12, ar = rr[Vr] >> 2 | rr[++Vr] << 6) : (Fr |= rr[++Vr] << 4 | (63 & rr[++Vr]) << 12, ar = rr[Vr] >> 6 | rr[++Vr] << 2 | rr[++Vr] << 10)), ++Vr;
+          let Ar = xr ? xr.subarray(Wr.y, Wr.y + Wr.m) : new or(Wr.m),
+            fr = Ar.length - Fr;
+          if (fr < 0 && gr(0), 0 == Xr) Ar.set(rr.subarray(Vr, Vr += Fr), fr);
+          else if (1 == Xr) dr(Ar, rr[Vr++], fr);
           else {
-            let ns = ws.h;
-            if (2 == Zs) {
-              const Es = ((ss, ws) => {
-                let ns = 0,
-                  cs = -1;
-                const Es = new Gs(292),
-                  bs = ss[ws],
-                  Zs = Es.subarray(0, 256),
-                  Us = Es.subarray(256, 268),
-                  qs = new us(Es.buffer, 268);
-                if (bs < 128) {
-                  const [Gs, us] = xs(ss, ws + 1, 6), ns = Gs << 3, Es = ss[ws += bs];
-                  Es || os(0);
-                  let Ks = 0,
-                    Us = 0,
-                    qs = us.b,
-                    ks = qs,
-                    Qs = (++ws << 3) - 8 + Ps(Es);
-                  for (; cs > 254 && os(0), Qs -= qs, !(Qs < ns);) {
-                    let ws = Qs >> 3;
-                    if (Ks += (ss[ws] | ss[ws + 1] << 8) >> (7 & Qs) & (1 << qs) - 1, Zs[++cs] = us.s[Ks], Qs -= ks, Qs < ns) break;
-                    ws = Qs >> 3, Us += (ss[ws] | ss[ws + 1] << 8) >> (7 & Qs) & (1 << ks) - 1, Zs[++cs] = us.s[Us], qs = us.n[Ks], Ks = us.t[Ks], ks = us.n[Us], Us = us.t[Us]
-                  }++cs > 255 && os(0)
+            let xr = Wr.h;
+            if (2 == Xr) {
+              const Zr = ((rr, Wr) => {
+                let xr = 0,
+                  Vr = -1;
+                const Zr = new or(292),
+                  Rr = rr[Wr],
+                  Xr = Zr.subarray(0, 256),
+                  nr = Zr.subarray(256, 268),
+                  Br = new mr(Zr.buffer, 268);
+                if (Rr < 128) {
+                  const [or, mr] = Er(rr, Wr + 1, 6), xr = or << 3, Zr = rr[Wr += Rr];
+                  Zr || gr(0);
+                  let dr = 0,
+                    nr = 0,
+                    Br = mr.b,
+                    Nr = Br,
+                    Ur = (++Wr << 3) - 8 + Sr(Zr);
+                  for (; Vr > 254 && gr(0), Ur -= Br, !(Ur < xr);) {
+                    let Wr = Ur >> 3;
+                    if (dr += (rr[Wr] | rr[Wr + 1] << 8) >> (7 & Ur) & (1 << Br) - 1, Xr[++Vr] = mr.s[dr], Ur -= Nr, Ur < xr) break;
+                    Wr = Ur >> 3, nr += (rr[Wr] | rr[Wr + 1] << 8) >> (7 & Ur) & (1 << Nr) - 1, Xr[++Vr] = mr.s[nr], Br = mr.n[dr], dr = mr.t[dr], Nr = mr.n[nr], nr = mr.t[nr]
+                  }++Vr > 255 && gr(0)
                 } else {
-                  for (cs = bs - 127; ns < cs; ns += 2) {
-                    const Gs = ss[++ws];
-                    Zs[ns] = Gs >> 4, Zs[ns + 1] = 15 & Gs
-                  }++ws
+                  for (Vr = Rr - 127; xr < Vr; xr += 2) {
+                    const or = rr[++Wr];
+                    Xr[xr] = or >> 4, Xr[xr + 1] = 15 & or
+                  }++Wr
                 }
-                let ks = 0;
-                for (ns = 0; ns < cs; ++ns) {
-                  const ss = Zs[ns];
-                  ss > 11 && os(0), ks += ss && 1 << ss - 1
+                let Nr = 0;
+                for (xr = 0; xr < Vr; ++xr) {
+                  const rr = Xr[xr];
+                  rr > 11 && gr(0), Nr += rr && 1 << rr - 1
                 }
-                const Qs = Ps(ks) + 1,
-                  Ms = 1 << Qs,
-                  ls = Ms - ks;
-                for (ls & ls - 1 && os(0), Zs[cs++] = Ps(ls) + 1, ns = 0; ns < cs; ++ns) {
-                  const ss = Zs[ns];
-                  ++Us[Zs[ns] = ss && Qs + 1 - ss]
+                const Ur = Sr(Nr) + 1,
+                  zr = 1 << Ur,
+                  Dr = zr - Nr;
+                for (Dr & Dr - 1 && gr(0), Xr[Vr++] = Sr(Dr) + 1, xr = 0; xr < Vr; ++xr) {
+                  const rr = Xr[xr];
+                  ++nr[Xr[xr] = rr && Ur + 1 - rr]
                 }
-                const Cs = new Gs(Ms << 1),
-                  ms = Cs.subarray(0, Ms),
-                  gs = Cs.subarray(Ms);
-                for (qs[Qs] = 0, ns = Qs; ns > 0; --ns) {
-                  const ss = qs[ns];
-                  Ks(gs, ns, ss, qs[ns - 1] = ss + Us[ns] * (1 << Qs - ns))
+                const pr = new or(zr << 1),
+                  Kr = pr.subarray(0, zr),
+                  Lr = pr.subarray(zr);
+                for (Br[Ur] = 0, xr = Ur; xr > 0; --xr) {
+                  const rr = Br[xr];
+                  dr(Lr, xr, rr, Br[xr - 1] = rr + nr[xr] * (1 << Ur - xr))
                 }
-                for (qs[0] != Ms && os(0), ns = 0; ns < cs; ++ns) {
-                  const ss = Zs[ns];
-                  if (ss) {
-                    const ws = qs[ss];
-                    Ks(ms, ns, ws, qs[ss] = ws + (1 << Qs - ss))
+                for (Br[0] != zr && gr(0), xr = 0; xr < Vr; ++xr) {
+                  const rr = Xr[xr];
+                  if (rr) {
+                    const Wr = Br[rr];
+                    dr(Kr, xr, Wr, Br[rr] = Wr + (1 << Ur - rr))
                   }
                 }
-                return [ws, {
-                  n: gs,
-                  b: Qs,
-                  s: ms
+                return [Wr, {
+                  n: Lr,
+                  b: Ur,
+                  s: Kr
                 }]
-              })(ss, cs);
-              Fs += cs - (cs = Es[0]), ws.h = ns = Es[1]
-            } else ns || os(0);
-            (zs ? Ds : rs)(ss.subarray(cs, cs += Fs), Os.subarray(Is), ns)
+              })(rr, Vr);
+              ar += Vr - (Vr = Zr[0]), Wr.h = xr = Zr[1]
+            } else xr || gr(0);
+            (Cr ? Qr : lr)(rr.subarray(Vr, Vr += ar), Ar.subarray(fr), xr)
           }
-          let es = ss[cs++];
-          if (es) {
-            255 == es ? es = 32512 + (ss[cs++] | ss[cs++] << 8) : es > 127 && (es = es - 128 << 8 | ss[cs++]);
-            const Ks = ss[cs++];
-            3 & Ks && os(0);
-            const bs = [ks, Qs, qs];
-            for (let ns = 2; ns > -1; --ns) {
-              const Es = Ks >> 2 + (ns << 1) & 3;
-              if (1 == Es) {
-                const ws = new Gs([0, 0, ss[cs++]]);
-                bs[ns] = {
-                  s: ws.subarray(2, 3),
-                  n: ws.subarray(0, 1),
-                  t: new us(ws.buffer, 0, 1),
+          let wr = rr[Vr++];
+          if (wr) {
+            255 == wr ? wr = 32512 + (rr[Vr++] | rr[Vr++] << 8) : wr > 127 && (wr = wr - 128 << 8 | rr[Vr++]);
+            const dr = rr[Vr++];
+            3 & dr && gr(0);
+            const Rr = [Nr, Ur, Br];
+            for (let xr = 2; xr > -1; --xr) {
+              const Zr = dr >> 2 + (xr << 1) & 3;
+              if (1 == Zr) {
+                const Wr = new or([0, 0, rr[Vr++]]);
+                Rr[xr] = {
+                  s: Wr.subarray(2, 3),
+                  n: Wr.subarray(0, 1),
+                  t: new mr(Wr.buffer, 0, 1),
                   b: 0
                 }
-              } else 2 == Es ? [cs, bs[ns]] = xs(ss, cs, 9 - (1 & ns)) : 3 == Es && (ws.t || os(0), bs[ns] = ws.t[ns])
+              } else 2 == Zr ? [Vr, Rr[xr]] = Er(rr, Vr, 9 - (1 & xr)) : 3 == Zr && (Wr.t || gr(0), Rr[xr] = Wr.t[xr])
             }
-            const [Zs, Us, rs] = ws.t = bs, Ds = ss[Ms - 1];
-            Ds || os(0);
-            let ys = (Ms << 3) - 8 + Ps(Ds) - rs.b,
-              Fs = ys >> 3,
-              zs = 0,
-              Bs = (ss[Fs] | ss[Fs + 1] << 8) >> (7 & ys) & (1 << rs.b) - 1;
-            Fs = (ys -= Us.b) >> 3;
-            let Hs = (ss[Fs] | ss[Fs + 1] << 8) >> (7 & ys) & (1 << Us.b) - 1;
-            Fs = (ys -= Zs.b) >> 3;
-            let Ts = (ss[Fs] | ss[Fs + 1] << 8) >> (7 & ys) & (1 << Zs.b) - 1;
-            for (++es; --es;) {
-              const Gs = rs.s[Bs],
-                us = rs.n[Bs],
-                ns = Zs.s[Ts],
-                cs = Zs.n[Ts],
-                Es = Us.s[Hs],
-                Ks = Us.n[Hs];
-              Fs = (ys -= Es) >> 3;
-              const bs = 1 << Es;
-              let Ps = bs + ((ss[Fs] | ss[Fs + 1] << 8 | ss[Fs + 2] << 16 | ss[Fs + 3] << 24) >>> (7 & ys) & bs - 1);
-              Fs = (ys -= ms[ns]) >> 3;
-              let xs = gs[ns] + ((ss[Fs] | ss[Fs + 1] << 8 | ss[Fs + 2] << 16) >> (7 & ys) & (1 << ms[ns]) - 1);
-              Fs = (ys -= ls[Gs]) >> 3;
-              const qs = Cs[Gs] + ((ss[Fs] | ss[Fs + 1] << 8 | ss[Fs + 2] << 16) >> (7 & ys) & (1 << ls[Gs]) - 1);
-              if ((ys < 0 || Is + qs > Os.length || zs + qs + xs > Os.length) && os(0), Fs = (ys -= us) >> 3, Bs = rs.t[Bs] + ((ss[Fs] | ss[Fs + 1] << 8) >> (7 & ys) & (1 << us) - 1), Fs = (ys -= cs) >> 3, Ts = Zs.t[Ts] + ((ss[Fs] | ss[Fs + 1] << 8) >> (7 & ys) & (1 << cs) - 1), Fs = (ys -= Ks) >> 3, Hs = Us.t[Hs] + ((ss[Fs] | ss[Fs + 1] << 8) >> (7 & ys) & (1 << Ks) - 1), Ps > 3) ws.o[2] = ws.o[1], ws.o[1] = ws.o[0], ws.o[0] = Ps -= 3;
+            const [Xr, nr, lr] = Wr.t = Rr, Qr = rr[zr - 1];
+            Qr || gr(0);
+            let Fr = (zr << 3) - 8 + Sr(Qr) - lr.b,
+              ar = Fr >> 3,
+              Cr = 0,
+              Or = (rr[ar] | rr[ar + 1] << 8) >> (7 & Fr) & (1 << lr.b) - 1;
+            ar = (Fr -= nr.b) >> 3;
+            let kr = (rr[ar] | rr[ar + 1] << 8) >> (7 & Fr) & (1 << nr.b) - 1;
+            ar = (Fr -= Xr.b) >> 3;
+            let hr = (rr[ar] | rr[ar + 1] << 8) >> (7 & Fr) & (1 << Xr.b) - 1;
+            for (++wr; --wr;) {
+              const or = lr.s[Or],
+                mr = lr.n[Or],
+                xr = Xr.s[hr],
+                Vr = Xr.n[hr],
+                Zr = nr.s[kr],
+                dr = nr.n[kr];
+              ar = (Fr -= Zr) >> 3;
+              const Rr = 1 << Zr;
+              let Sr = Rr + ((rr[ar] | rr[ar + 1] << 8 | rr[ar + 2] << 16 | rr[ar + 3] << 24) >>> (7 & Fr) & Rr - 1);
+              ar = (Fr -= Kr[xr]) >> 3;
+              let Er = Lr[xr] + ((rr[ar] | rr[ar + 1] << 8 | rr[ar + 2] << 16) >> (7 & Fr) & (1 << Kr[xr]) - 1);
+              ar = (Fr -= Dr[or]) >> 3;
+              const Br = pr[or] + ((rr[ar] | rr[ar + 1] << 8 | rr[ar + 2] << 16) >> (7 & Fr) & (1 << Dr[or]) - 1);
+              if ((Fr < 0 || fr + Br > Ar.length || Cr + Br + Er > Ar.length) && gr(0), ar = (Fr -= mr) >> 3, Or = lr.t[Or] + ((rr[ar] | rr[ar + 1] << 8) >> (7 & Fr) & (1 << mr) - 1), ar = (Fr -= Vr) >> 3, hr = Xr.t[hr] + ((rr[ar] | rr[ar + 1] << 8) >> (7 & Fr) & (1 << Vr) - 1), ar = (Fr -= dr) >> 3, kr = nr.t[kr] + ((rr[ar] | rr[ar + 1] << 8) >> (7 & Fr) & (1 << dr) - 1), Sr > 3) Wr.o[2] = Wr.o[1], Wr.o[1] = Wr.o[0], Wr.o[0] = Sr -= 3;
               else {
-                const ss = Ps - (0 != qs);
-                ss ? (Ps = 3 == ss ? ws.o[0] - 1 : ws.o[ss], ss > 1 && (ws.o[2] = ws.o[1]), ws.o[1] = ws.o[0], ws.o[0] = Ps) : Ps = ws.o[0]
+                const rr = Sr - (0 != Br);
+                rr ? (Sr = 3 == rr ? Wr.o[0] - 1 : Wr.o[rr], rr > 1 && (Wr.o[2] = Wr.o[1]), Wr.o[1] = Wr.o[0], Wr.o[0] = Sr) : Sr = Wr.o[0]
               }
-              for (let ss = 0; ss < qs; ++ss) Os[zs + ss] = Os[Is + ss];
-              zs += qs, Is += qs;
-              let ks = zs - Ps;
-              if (ks < 0) {
-                let ss = -ks;
-                const Gs = ws.e + ks;
-                Gs < 0 && os(4), ss > xs && (ss = xs);
-                for (let us = 0; us < ss; ++us) Os[zs + us] = ws.w[Gs + us];
-                zs += ss, xs -= ss, ks = 0
+              for (let rr = 0; rr < Br; ++rr) Ar[Cr + rr] = Ar[fr + rr];
+              Cr += Br, fr += Br;
+              let Nr = Cr - Sr;
+              if (Nr < 0) {
+                let rr = -Nr;
+                const or = Wr.e + Nr;
+                or < 0 && gr(4), rr > Er && (rr = Er);
+                for (let mr = 0; mr < rr; ++mr) Ar[Cr + mr] = Wr.w[or + mr];
+                Cr += rr, Er -= rr, Nr = 0
               }
-              for (let ss = 0; ss < xs; ++ss) Os[zs + ss] = Os[ks + ss];
-              zs += xs
+              for (let rr = 0; rr < Er; ++rr) Ar[Cr + rr] = Ar[Nr + rr];
+              Cr += Er
             }
-            if (zs != Is)
-              for (; Is < Os.length;) Os[zs++] = Os[Is++];
-            else zs = Os.length;
-            ns ? ws.y += zs : Os = Es(Os, 0, zs)
-          } else if (ns) {
-            if (ws.y += ys, Is)
-              for (let ss = 0; ss < ys; ++ss) Os[ss] = Os[Is + ss]
-          } else Is && (Os = Es(Os, Is));
-          return ws.b = Ms, Os
+            if (Cr != fr)
+              for (; fr < Ar.length;) Ar[Cr++] = Ar[fr++];
+            else Cr = Ar.length;
+            xr ? Wr.y += Cr : Ar = Zr(Ar, 0, Cr)
+          } else if (xr) {
+            if (Wr.y += Fr, fr)
+              for (let rr = 0; rr < Fr; ++rr) Ar[rr] = Ar[fr + rr]
+          } else fr && (Ar = Zr(Ar, fr));
+          return Wr.b = zr, Ar
         }
-        os(2)
+        gr(2)
       }
     };
-  class Fs {
+  class ar {
     output = null;
     decoded = 0;
     done = !1;
@@ -378,102 +378,102 @@
     held = 0;
     needed = 18;
     size;
-    constructor(ss) {
-      this.size = ss
+    constructor(rr) {
+      this.size = rr
     }
-    push(ss) {
+    push(rr) {
       if (this.done) return;
-      if (this.parts.push(ss), this.held += ss.length, this.held < this.needed) return;
-      const ws = ((ss, ws) => {
-        if (1 == ss.length) return ss[0];
-        const us = new Gs(ws);
-        for (let Gs = 0, ns = 0; Gs < ss.length; ++Gs) {
-          const ws = ss[Gs];
-          us.set(ws, ns), ns += ws.length
+      if (this.parts.push(rr), this.held += rr.length, this.held < this.needed) return;
+      const Wr = ((rr, Wr) => {
+        if (1 == rr.length) return rr[0];
+        const mr = new or(Wr);
+        for (let or = 0, xr = 0; or < rr.length; ++or) {
+          const Wr = rr[or];
+          mr.set(Wr, xr), xr += Wr.length
         }
-        return us
+        return mr
       })(this.parts, this.held);
-      let us = this.st;
-      if (!us) {
-        const ss = Us(ws, new Gs(0));
-        "number" != typeof ss && ss.u === this.size || os(0, `not a zstd frame of ${this.size} bytes`), us = this.st = Us(ws, 1), us.e = 0, this.output = us.w
+      let mr = this.st;
+      if (!mr) {
+        const rr = nr(Wr, new or(0));
+        "number" != typeof rr && rr.u === this.size || gr(0, `not a zstd frame of ${this.size} bytes`), mr = this.st = nr(Wr, 1), mr.e = 0, this.output = mr.w
       }
       for (;;) {
-        const ss = ws.length - us.b;
-        if (ss < 3) {
+        const rr = Wr.length - mr.b;
+        if (rr < 3) {
           this.needed = 3;
           break
         }
-        const Gs = ws[us.b],
-          ns = Gs >> 1 & 3;
-        3 == ns && os(2);
-        const cs = Gs >> 3 | ws[us.b + 1] << 5 | ws[us.b + 2] << 13;
-        cs > us.m && os(0), 0 == ns && us.y + cs > us.u && os(0);
-        const Es = 1 == ns ? 4 : 3 + cs;
-        if (ss < Es) {
-          this.needed = Es;
+        const or = Wr[mr.b],
+          xr = or >> 1 & 3;
+        3 == xr && gr(2);
+        const Vr = or >> 3 | Wr[mr.b + 1] << 5 | Wr[mr.b + 2] << 13;
+        Vr > mr.m && gr(0), 0 == xr && mr.y + Vr > mr.u && gr(0);
+        const Zr = 1 == xr ? 4 : 3 + Vr;
+        if (rr < Zr) {
+          this.needed = Zr;
           break
         }
-        if (ys(ws, us, us.w) || os(5), us.e = us.y, (us.y > us.u || us.l && us.y != us.u) && os(0), us.l) {
+        if (Fr(Wr, mr, mr.w) || gr(5), mr.e = mr.y, (mr.y > mr.u || mr.l && mr.y != mr.u) && gr(0), mr.l) {
           this.done = !0;
           break
         }
       }
-      this.decoded = us.y;
-      const ns = ws.subarray(us.b);
-      this.parts = ns.length ? [ns] : [], this.held = ns.length, us.b = 0
+      this.decoded = mr.y;
+      const xr = Wr.subarray(mr.b);
+      this.parts = xr.length ? [xr] : [], this.held = xr.length, mr.b = 0
     }
   }
-  class zs {
+  class Cr {
     post;
     href = "";
-    Mo = null;
+    fn = null;
     given = 0;
     stopped = !1;
-    constructor(ss) {
-      this.post = ss
+    constructor(rr) {
+      this.post = rr
     }
-    take(ws) {
+    take(Wr) {
       if (!this.stopped) try {
-        this.answer(ws)
-      } catch (Gs) {
-        this.stop(Gs instanceof RangeError ? `out of memory decoding ${this.href}: ${ss(Gs)}` : `${this.href} did not decode: ${ss(Gs)}`)
+        this.answer(Wr)
+      } catch (or) {
+        this.stop(or instanceof RangeError ? `out of memory decoding ${this.href}: ${rr(or)}` : `${this.href} did not decode: ${rr(or)}`)
       }
     }
-    answer(ss) {
-      if (null === this.Mo) {
-        const [ws, Gs] = ss;
-        return this.href = ws, void(this.Mo = new Fs(Gs))
+    answer(rr) {
+      if (null === this.fn) {
+        const [Wr, or] = rr;
+        return this.href = Wr, void(this.fn = new ar(or))
       }
-      if (null === ss) return void this.stop(`${this.href} ended before its module did`);
-      const ws = this.Mo;
-      ws.push(ss);
+      if (null === rr) return void this.stop(`${this.href} ended before its module did`);
+      const Wr = this.fn;
+      Wr.push(rr);
       const {
-        output: Gs,
-        decoded: us
-      } = ws;
-      if (null !== Gs && us > this.given) {
-        const ss = Gs.slice(this.given, us).buffer;
-        this.given = us, this.post(ss, [ss])
+        output: or,
+        decoded: mr
+      } = Wr;
+      if (null !== or && mr > this.given) {
+        const rr = or.slice(this.given, mr).buffer;
+        this.given = mr, this.post(rr, [rr])
       }
-      ws.done && this.stop(!0)
+      Wr.done && this.stop(!0)
     }
-    stop(ss) {
-      this.stopped = !0, this.post(ss)
+    stop(rr) {
+      this.stopped = !0, this.post(rr)
     }
   }
-  const Os = globalThis.WorkerGlobalScope;
-  if (void 0 !== Os && globalThis instanceof Os) {
-    const ss = globalThis,
-      ws = new zs((function(ws) {
-        let Gs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
-        ss.postMessage(ws, Gs)
+  const Ar = globalThis.WorkerGlobalScope;
+  if (void 0 !== Ar && globalThis instanceof Ar) {
+    const rr = globalThis,
+      Wr = new Cr((function(Wr) {
+        let or = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
+        rr.postMessage(Wr, or)
       }));
-    ss.addEventListener("message", (ss => {
+    rr.addEventListener("message", (rr => {
       let {
-        data: Gs
-      } = ss;
-      ws.take(Gs)
+        data: or
+      } = rr;
+      Wr.take(or)
     }))
   }
 })();

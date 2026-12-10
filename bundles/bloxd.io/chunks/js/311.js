@@ -1,261 +1,279 @@
 export const id = 311;
 export const ids = [311];
 export const modules = {
-  41738: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      d: () => ns
+  42243: (rr, Wr, or) => {
+    or.d(Wr, {
+      d: () => Sr,
+      h: () => Rr,
+      i: () => Xr
     });
-    var us = Gs(41747);
-    class ns {
-      static GetPlanes(ss) {
-        const ws = [];
-        for (let Gs = 0; Gs < 6; Gs++) ws.push(new us.e(0, 0, 0, 0));
-        return ns.GetPlanesToRef(ss, ws), ws
+    var mr = or(2330),
+      xr = or(1435),
+      Vr = or(41947),
+      Zr = or(41956),
+      dr = or(41967);
+    const Rr = new class {
+      constructor() {
+        this.members = new Map
       }
-      static GetNearPlaneToRef(ss, ws) {
-        const Gs = ss.m;
-        ws.normal.x = Gs[3] + Gs[2], ws.normal.y = Gs[7] + Gs[6], ws.normal.z = Gs[11] + Gs[10], ws.d = Gs[15] + Gs[14], ws.normalize()
-      }
-      static GetFarPlaneToRef(ss, ws) {
-        const Gs = ss.m;
-        ws.normal.x = Gs[3] - Gs[2], ws.normal.y = Gs[7] - Gs[6], ws.normal.z = Gs[11] - Gs[10], ws.d = Gs[15] - Gs[14], ws.normalize()
-      }
-      static GetLeftPlaneToRef(ss, ws) {
-        const Gs = ss.m;
-        ws.normal.x = Gs[3] + Gs[0], ws.normal.y = Gs[7] + Gs[4], ws.normal.z = Gs[11] + Gs[8], ws.d = Gs[15] + Gs[12], ws.normalize()
-      }
-      static GetRightPlaneToRef(ss, ws) {
-        const Gs = ss.m;
-        ws.normal.x = Gs[3] - Gs[0], ws.normal.y = Gs[7] - Gs[4], ws.normal.z = Gs[11] - Gs[8], ws.d = Gs[15] - Gs[12], ws.normalize()
-      }
-      static GetTopPlaneToRef(ss, ws) {
-        const Gs = ss.m;
-        ws.normal.x = Gs[3] - Gs[1], ws.normal.y = Gs[7] - Gs[5], ws.normal.z = Gs[11] - Gs[9], ws.d = Gs[15] - Gs[13], ws.normalize()
-      }
-      static GetBottomPlaneToRef(ss, ws) {
-        const Gs = ss.m;
-        ws.normal.x = Gs[3] + Gs[1], ws.normal.y = Gs[7] + Gs[5], ws.normal.z = Gs[11] + Gs[9], ws.d = Gs[15] + Gs[13], ws.normalize()
-      }
-      static GetPlanesToRef(ss, ws) {
-        ns.GetNearPlaneToRef(ss, ws[0]), ns.GetFarPlaneToRef(ss, ws[1]), ns.GetLeftPlaneToRef(ss, ws[2]), ns.GetRightPlaneToRef(ss, ws[3]), ns.GetTopPlaneToRef(ss, ws[4]), ns.GetBottomPlaneToRef(ss, ws[5])
-      }
-      static IsPointInFrustum(ss, ws) {
-        for (let Gs = 0; Gs < 6; Gs++)
-          if (ws[Gs].dotCoordinate(ss) < 0) return !1;
-        return !0
-      }
-    }
-  },
-  41747: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      e: () => ns
-    });
-    var us = Gs(41092);
-    class ns {
-      constructor(ss, ws, Gs, ns) {
-        this.normal = new us.o(ss, ws, Gs), this.d = ns
-      }
-      MJs() {
-        return [this.normal.x, this.normal.y, this.normal.z, this.d]
-      }
-      clone() {
-        return new ns(this.normal.x, this.normal.y, this.normal.z, this.d)
-      }
-      getClassName() {
-        return "Plane"
-      }
-      getHashCode() {
-        let ss = this.normal.getHashCode();
-        return ss = 397 * ss ^ this.d, ss
-      }
-      normalize() {
-        const ss = Math.sqrt(this.normal.x * this.normal.x + this.normal.y * this.normal.y + this.normal.z * this.normal.z);
-        let ws = 0;
-        return 0 !== ss && (ws = 1 / ss), this.normal.x *= ws, this.normal.y *= ws, this.normal.z *= ws, this.d *= ws, this
-      }
-      transform(ss) {
-        const ws = ns._TmpMatrix;
-        ss.invertToRef(ws);
-        const Gs = ws.m,
-          us = this.normal.x,
-          cs = this.normal.y,
-          Es = this.normal.z,
-          Ks = this.d,
-          bs = us * Gs[0] + cs * Gs[1] + Es * Gs[2] + Ks * Gs[3],
-          os = us * Gs[4] + cs * Gs[5] + Es * Gs[6] + Ks * Gs[7],
-          Zs = us * Gs[8] + cs * Gs[9] + Es * Gs[10] + Ks * Gs[11],
-          Us = us * Gs[12] + cs * Gs[13] + Es * Gs[14] + Ks * Gs[15];
-        return new ns(bs, os, Zs, Us)
-      }
-      dotCoordinate(ss) {
-        return this.normal.x * ss.x + this.normal.y * ss.y + this.normal.z * ss.z + this.d
-      }
-      copyFromPoints(ss, ws, Gs) {
-        const us = ws.x - ss.x,
-          ns = ws.y - ss.y,
-          cs = ws.z - ss.z,
-          Es = Gs.x - ss.x,
-          Ks = Gs.y - ss.y,
-          bs = Gs.z - ss.z,
-          os = ns * bs - cs * Ks,
-          Zs = cs * Es - us * bs,
-          Us = us * Ks - ns * Es,
-          Ps = Math.sqrt(os * os + Zs * Zs + Us * Us);
-        let xs;
-        return xs = 0 !== Ps ? 1 / Ps : 0, this.normal.x = os * xs, this.normal.y = Zs * xs, this.normal.z = Us * xs, this.d = -(this.normal.x * ss.x + this.normal.y * ss.y + this.normal.z * ss.z), this
-      }
-      isFrontFacingTo(ss, ws) {
-        return us.o.Dot(this.normal, ss) <= ws
-      }
-      signedDistanceTo(ss) {
-        return us.o.Dot(ss, this.normal) + this.d
-      }
-      static FromArray(ss) {
-        return new ns(ss[0], ss[1], ss[2], ss[3])
-      }
-      static FromPoints(ss, ws, Gs) {
-        const us = new ns(0, 0, 0, 0);
-        return us.copyFromPoints(ss, ws, Gs), us
-      }
-      static FromPositionAndNormal(ss, ws) {
-        const Gs = new ns(0, 0, 0, 0);
-        return this.FromPositionAndNormalToRef(ss, ws, Gs)
-      }
-      static FromPositionAndNormalToRef(ss, ws, Gs) {
-        return Gs.normal.iW(ws), Gs.normal.normalize(), Gs.d = -ss.dot(Gs.normal), Gs
-      }
-      static SignedDistanceToPlaneFromPositionAndNormal(ss, ws, Gs) {
-        const ns = -(ws.x * ss.x + ws.y * ss.y + ws.z * ss.z);
-        return us.o.Dot(Gs, ws) + ns
-      }
-    }
-    ns._TmpMatrix = us.d.Identity()
-  },
-  42718: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      b: () => cs
-    });
-    var us = Gs(42727);
-    const ns = (ss, ws, Gs) => ss ? ss.getClassName && "Mesh" === ss.getClassName() ? null : !ss.getClassName || "SubMesh" !== ss.getClassName() && "PhysicsBody" !== ss.getClassName() ? ss.clone ? ss.clone() : Array.isArray(ss) ? ss.slice() : Gs && "object" === typeof ss ? {
-      ...ss
-    } : null : ss.clone(ws) : null;
-    class cs {
-      static DeepCopy(ss, ws, Gs, cs) {
-        let Es = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const Ks = function(ss) {
-          const ws = [];
-          do {
-            const Gs = Object.getOwnPropertyNames(ss);
-            for (const ss of Gs) - 1 === ws.indexOf(ss) && ws.push(ss)
-          } while (ss = Object.getPrototypeOf(ss));
-          return ws
-        }(ss);
-        for (const os of Ks) {
-          if ("_" === os[0] && (!cs || -1 === cs.indexOf(os))) continue;
-          if (os.endsWith("Observable")) continue;
-          if (Gs && -1 !== Gs.indexOf(os)) continue;
-          const Ks = ss[os],
-            Zs = typeof Ks;
-          if ("function" !== Zs) try {
-            if ("object" === Zs)
-              if (Ks instanceof Uint8Array) ws[os] = Uint8Array.from(Ks);
-              else if (Ks instanceof Array) {
-              if (ws[os] = [], Ks.length > 0)
-                if ("object" == typeof Ks[0])
-                  for (let ss = 0; ss < Ks.length; ss++) {
-                    const Gs = ns(Ks[ss], ws, Es); - 1 === ws[os].indexOf(Gs) && ws[os].push(Gs)
-                  } else ws[os] = Ks.slice(0)
-            } else ws[os] = ns(Ks, ws, Es);
-            else ws[os] = Ks
-          } catch (bs) {
-            us.c.Warn(bs.message)
+      apply(rr) {
+        const Wr = {
+          added: [],
+          removed: [],
+          settingChanges: []
+        };
+        for (const mr of rr.sV) {
+          let rr = this.members.get(mr.yV);
+          if (rr || (rr = {
+              name: null,
+              settings: {}
+            }, this.members.set(mr.yV, rr), Wr.added.push(mr.yV)), null !== mr.iV && (rr.name = mr.iV), null !== mr.PV || mr.jV.length > 0) {
+            const or = null === mr.PV ? {} : JSON.parse(mr.PV);
+            Object.assign(rr.settings, or);
+            for (const Wr of mr.jV) delete rr.settings[Wr], or[Wr] = void 0;
+            Wr.settingChanges.push({
+              playerId: mr.yV,
+              settings: or
+            })
           }
         }
+        for (const mr of rr.rZ) {
+          const rr = this.members.get(mr);
+          var or;
+          if (rr) this.members.delete(mr), Wr.removed.push({
+            playerId: mr,
+            name: null !== (or = rr.name) && void 0 !== or ? or : void 0
+          })
+        }
+        return Wr
       }
+      has(rr) {
+        return this.members.has(rr)
+      }
+      ids() {
+        return [...this.members.keys()]
+      }
+      getName(rr) {
+        var Wr, or;
+        return null !== (Wr = null === (or = this.members.get(rr)) || void 0 === or ? void 0 : or.name) && void 0 !== Wr ? Wr : void 0
+      }
+      getSettings(rr) {
+        var Wr;
+        return null === (Wr = this.members.get(rr)) || void 0 === Wr ? void 0 : Wr.settings
+      }
+      getSetting(rr, Wr) {
+        var or;
+        return null === (or = this.members.get(rr)) || void 0 === or ? void 0 : or.settings[Wr]
+      }
+      clear() {
+        this.members.clear()
+      }
+    };
+    let gr = {};
+
+    function Xr(rr) {
+      return gr[rr]
     }
-  },
-  41901: (ss, ws, Gs) => {
-    function us() {
-      return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (ss => {
-        const ws = 16 * Math.random() | 0;
-        return ("x" === ss ? ws : 3 & ws | 8).toString(16)
-      }))
+    const nr = new xr.e;
+
+    function Sr(rr) {
+      return nr.add(rr)
     }
-    Gs.d(ws, {
-      e: () => us
-    })
-  },
-  42727: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      c: () => us
-    });
-    class us {
-      static _CheckLimit(ss, ws) {
-        let Gs = us._LogLimitOutputs[ss];
-        return Gs ? Gs.current++ : (Gs = {
-          limit: ws,
-          current: 1
-        }, us._LogLimitOutputs[ss] = Gs), Gs.current <= Gs.limit
-      }
-      static _GenerateLimitMessage(ss) {
-        let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const Gs = us._LogLimitOutputs[ss];
-        if (!Gs || !us.MessageLimitReached) return;
-        const ns = this._Levels[ws];
-        Gs.current === Gs.limit && us[ns.name](us.MessageLimitReached.replace(/%LIMIT%/g, "" + Gs.limit).replace(/%TYPE%/g, ns.name ?? ""))
-      }
-      static _AddLogEntry(ss) {
-        us._LogCache = ss + us._LogCache, us.OnNewCacheEntry && us.OnNewCacheEntry(ss)
-      }
-      static _FormatMessage(ss) {
-        const ws = ss => ss < 10 ? "0" + ss : "" + ss,
-          Gs = new Date;
-        return "[" + ws(Gs.getHours()) + ":" + ws(Gs.getMinutes()) + ":" + ws(Gs.getSeconds()) + "]: " + ss
-      }
-      static _LogDisabled(ss, ws) {}
-      static _LogEnabled() {
-        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          ws = arguments.length > 1 ? arguments[1] : void 0,
-          Gs = arguments.length > 2 ? arguments[2] : void 0;
-        const ns = Array.isArray(ws) ? ws[0] : ws;
-        if (void 0 !== Gs && !us._CheckLimit(ns, Gs)) return;
-        const cs = us._FormatMessage(ns),
-          Es = this._Levels[ss],
-          Ks = Array.isArray(ws) ? ws.slice(1) : [];
-        Es.logFunc && Es.logFunc("BJS - " + cs, ...Ks);
-        const bs = `<div style='color:${Es.color}'>${cs}</div><br>`;
-        us._AddLogEntry(bs), us._GenerateLimitMessage(ns, ss)
-      }
-      static get LogCache() {
-        return us._LogCache
-      }
-      static ClearLogCache() {
-        us._LogCache = "", us._LogLimitOutputs = {}, us.errorsCount = 0
-      }
-      static set LogLevels(ss) {
-        us.Log = us._LogDisabled, us.Warn = us._LogDisabled, us.Error = us._LogDisabled;
-        const ws = [us.MessageLogLevel, us.WarningLogLevel, us.ErrorLogLevel];
-        for (const Gs of ws)
-          if ((ss & Gs) === Gs) {
-            const ss = this._Levels[Gs];
-            us[ss.name] = us._LogEnabled.bind(us, Gs)
+
+    function Er(rr) {
+      nr.callEach(rr, "a roster listener")
+    }(0, dr.m)(Vr.gb, (rr => {
+      const Wr = (0, Zr.d)(Vr.gb, rr);
+      if (void 0 === Wr) return;
+      const or = Wr.sV.some((rr => {
+          let {
+            yV: Wr,
+            iV: or
+          } = rr;
+          return null !== or && Rr.has(Wr) && Rr.getName(Wr) !== or
+        })),
+        {
+          added: xr,
+          removed: dr,
+          settingChanges: gr
+        } = Rr.apply(Wr),
+        Xr = new Set;
+      for (const mr of gr)
+        for (const rr in mr.settings) Xr.add(rr);
+      const nr = or || xr.length > 0 || dr.length > 0;
+      (nr || Xr.has("hideNameSeed")) && function() {
+        const rr = new Map;
+        for (const Wr of Rr.ids()) {
+          const or = Rr.getName(Wr),
+            mr = Rr.getSetting(Wr, "hideNameSeed");
+          void 0 !== or && void 0 !== mr && null !== mr && rr.set(or, mr)
+        }
+        mr.c.replaceAll(rr)
+      }(), Er({
+        kind: "roster",
+        members: nr,
+        settings: Xr
+      })
+    })), (0, dr.m)(Vr.S, (rr => {
+      const Wr = (0, Zr.d)(Vr.S, rr);
+      if (void 0 !== Wr) {
+        for (const {
+            wV: rr,
+            OV: or,
+            kV: mr
           }
+          of Wr) gr[rr] = {
+          ...gr[rr],
+          [or]: mr
+        };
+        Er({
+          kind: "cosmetics",
+          updates: Wr
+        })
+      }
+    })), (0, dr.f)((() => {
+      Rr.clear(), gr = {}, mr.c.clear(), Er({
+        kind: "reset",
+        resume: !1
+      })
+    })), (0, dr.i)((() => {
+      Rr.clear(), Er({
+        kind: "reset",
+        resume: !0
+      })
+    }))
+  },
+  54243: (rr, Wr, or) => {
+    or.r(Wr), or.d(Wr, {
+      packetTapSource: () => Sr
+    });
+    var mr = or(2347),
+      xr = or(41910),
+      Vr = or(6985),
+      Zr = or(42243),
+      dr = or(39879),
+      Rr = or(20),
+      gr = (or(1587), or(40463), or(6995));
+
+    function Xr(rr) {
+      const Wr = rr.host(),
+        or = [],
+        mr = [NaN, NaN, NaN];
+      let Vr = Number.MAX_SAFE_INTEGER,
+        Zr = !1;
+      if (null !== Wr && void 0 !== Wr && Wr.isCoreRunning)
+        if (Wr.api.readPosition(Wr.api.localId, mr)) {
+          Zr = Wr.chunks.isLoaded(mr[0], mr[1], mr[2]);
+          const rr = Wr.api.apiView;
+          Vr = Math.max(Math.abs(xr.q.localVel(rr, 0, 0)), Math.abs(xr.q.localVel(rr, 0, 1)), Math.abs(xr.q.localVel(rr, 0, 2))), Zr || or.push("the player's chunk isn't stored")
+        } else or.push("the local player hasn't spawned");
+      else or.push("no game session");
+      const dr = rr.header();
+      let Xr = !0;
+      if (rr.rendererBound()) {
+        var nr, Sr;
+        const rr = null !== (nr = null === dr || void 0 === dr ? void 0 : dr.firstView) && void 0 !== nr ? nr : gr.gb.NotYet,
+          Wr = null !== (Sr = null === dr || void 0 === dr ? void 0 : dr.renderPending) && void 0 !== Sr ? Sr : 0;
+        rr === gr.gb.NotYet && (Xr = !1, or.push("the first view hasn't drawn")), 0 !== Wr && (Xr = !1, or.push(`${Wr} renderer jobs pending`))
+      }
+      const Er = Zr ? 0 : 1;
+      return {
+        gameState: Rr.d.get("gameState"),
+        playerChunkReady: Zr,
+        pendingChunks: Er,
+        pendingByQueue: {
+          playerChunk: Er
+        },
+        sceneReady: Xr,
+        notReady: or,
+        playerPosition: mr,
+        playerSpeed: Vr
       }
     }
-    us.NoneLogLevel = 0, us.MessageLogLevel = 1, us.WarningLogLevel = 2, us.ErrorLogLevel = 4, us.AllLogLevel = 7, us.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", us._LogCache = "", us._LogLimitOutputs = {}, us._Levels = [{}, {
-      color: "white",
-      logFunc: console.log,
-      name: "Log"
-    }, {
-      color: "orange",
-      logFunc: console.warn,
-      name: "Warn"
-    }, {}, {
-      color: "red",
-      logFunc: console.error,
-      name: "Error"
-    }], us.errorsCount = 0, us.Log = us._LogEnabled.bind(us, us.MessageLogLevel), us.Warn = us._LogEnabled.bind(us, us.WarningLogLevel), us.Error = us._LogEnabled.bind(us, us.ErrorLogLevel)
+    const nr = [
+      [0, 0, 0],
+      [1, 0, 0],
+      [-1, 0, 0],
+      [0, 1, 0],
+      [0, -1, 0],
+      [0, 0, 1],
+      [0, 0, -1]
+    ];
+
+    function Sr(rr) {
+      const Wr = () => {
+          const rr = (0, dr.i)();
+          return null !== rr && void 0 !== rr && rr.isCoreRunning ? rr : null
+        },
+        or = [0, 0, 0];
+      return {
+        loadState: () => {
+          const or = Xr({
+              host: dr.i,
+              ...rr
+            }),
+            mr = Wr(),
+            [Vr, Zr, Rr] = or.playerPosition;
+          let gr = 0;
+          if (mr && Number.isFinite(Vr) && Number.isFinite(Zr) && Number.isFinite(Rr))
+            for (const [rr, Wr, dr] of nr) mr.chunks.isLoaded(Vr + rr * xr.B, Zr + Wr * xr.B, Rr + dr * xr.B) || gr++;
+          else gr = 1;
+          return {
+            ...or,
+            pendingChunks: gr,
+            pendingByQueue: {
+              ...or.pendingByQueue,
+              toRequest: gr,
+              pending: 0
+            }
+          }
+        },
+        ticksRun: () => {
+          var Wr, or;
+          return null !== (Wr = null === (or = rr.header()) || void 0 === or ? void 0 : or.tickIndex) && void 0 !== Wr ? Wr : null
+        },
+        pose: () => {
+          const rr = Wr();
+          if (null === rr || void 0 === rr || !rr.api.readPosition(rr.api.localId, or)) return null;
+          const mr = rr.api.apiView;
+          return {
+            p: [or[0], or[1], or[2]],
+            h: xr.q.heading(mr, 0),
+            pi: xr.q.pitch(mr, 0)
+          }
+        },
+        eye: () => {
+          const rr = Wr();
+          if (!rr) return null;
+          const or = rr.api.apiView;
+          return [xr.q.Zor(or, 0, 0), xr.q.Zor(or, 0, 1), xr.q.Zor(or, 0, 2)]
+        },
+        look: rr => {
+          const or = Wr();
+          return !!or && (or.clientApi.turnCamera([rr[0], rr[1], rr[2]], 0), !0)
+        },
+        move: rr => {
+          var or;
+          const mr = Wr();
+          return null !== (or = null === mr || void 0 === mr ? void 0 : mr.padMove(rr.x, rr.y, rr.speed, rr.headingOffset, rr.padBits, 0)) && void 0 !== or && or
+        },
+        blockAt: (rr, or, mr) => {
+          const xr = Wr();
+          return xr ? xr.chunks.bX(rr, or, mr) : null
+        },
+        roomPlayers: () => Zr.h.ids().length,
+        otherPlayerNames: () => {
+          var rr;
+          const or = null === (rr = Wr()) || void 0 === rr ? void 0 : rr.api.localId;
+          return Zr.h.ids().filter((rr => +rr !== or)).map((rr => Zr.h.getName(rr))).filter((rr => !!rr))
+        },
+        clientOption: rr => mr.c.values[rr],
+        onTicks: rr => (0, Vr.G)((Wr => {
+          Wr > 0 && rr()
+        }))
+      }
+    }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const rr in modules) Object.freeze(modules[rr]);

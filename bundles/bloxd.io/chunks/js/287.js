@@ -1,884 +1,394 @@
 export const id = 287;
 export const ids = [287];
 export const modules = {
-  40112: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      d: () => Zs,
-      e: () => Ps,
-      h: () => Us
+  40203: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => dr,
+      i: () => Zr,
+      m: () => xr
     });
-    var us = Gs(4087);
-
-    function ns(ss) {
-      return Number.isInteger(ss) && ss > 0 && ss <= us.r
-    }
-
-    function cs(ss, ws, Gs, cs) {
-      const bs = (0, us.lb)(ws);
-      return void 0 === ws.reward || cs && ns(ws.reward) || bs.push(`reward must be an integer 1-${us.r}, in a set with a reward`), (0, us.jb)(ss) || bs.push(`id must match ${us.h} and not be a prototype key`), ws.progress && (Object.hasOwn(Gs, ws.progress.counter) || bs.push(`progress counter "${ws.progress.counter}" is not declared`), (0, us.kb)(ws.progress.target, us.z) || bs.push(`progress target must be an integer ${us.z}-${us.q}`)), void 0 === ws.xp || Number.isInteger(ws.xp) && ws.xp > 0 && ws.xp <= us.u || bs.push(`xp must be an integer 1-${us.u}`), void 0 === ws.category || us.e.includes(ws.category) || bs.push(`category must be one of ${us.e.join(", ")}`), void 0 !== ws.addedAt && Number.isNaN(Date.parse(ws.addedAt)) && bs.push("addedAt must be an ISO date"), Ks(ws.retiresAt) || bs.push(Es), bs.map((ws => `${ss}: ${ws}`))
-    }
-    const Es = "retiresAt must be an ISO time with a time zone, such as 2026-12-14T16:00:00Z";
-
-    function Ks(ss) {
-      return void 0 === ss || /(Z|[+-]\d\d:\d\d)$/.test(ss) && !Number.isNaN(Date.parse(ss))
-    }
-
-    function bs(ss, ws) {
-      return void 0 === ws || void 0 !== ss.retiresAt && Date.parse(ss.retiresAt) <= Date.parse(ws) ? ss : {
-        ...ss,
-        retiresAt: ws
+    const mr = 1024,
+      xr = 16,
+      Vr = 36e4;
+    class Zr {
+      constructor(rr) {
+        this.boneCount = rr, this.rotation = void 0, this.position = void 0, this.scale = void 0, this.touched = void 0, this.rotation = new Float64Array(3 * rr), this.position = new Float64Array(3 * rr), this.scale = new Float64Array(3 * rr).fill(1), this.touched = new Uint8Array(rr)
+      }
+      clampToLimits() {
+        for (let rr = 0; rr < this.boneCount; rr++)
+          if (0 !== this.touched[rr])
+            for (let Wr = 3 * rr; Wr < 3 * rr + 3; Wr++) {
+              const rr = this.rotation[Wr],
+                or = this.position[Wr],
+                Zr = this.scale[Wr];
+              rr >= -36e4 && rr <= Vr || (this.rotation[Wr] = Rr(rr, Vr)), or >= -1024 && or <= mr || (this.position[Wr] = Rr(or, mr)), Zr >= -xr && Zr <= xr || (this.scale[Wr] = Rr(Zr, xr, 1))
+            }
+      }
+      reset() {
+        for (let rr = 0; rr < this.boneCount; rr++)
+          if (0 !== this.touched[rr]) {
+            this.touched[rr] = 0;
+            for (let Wr = 3 * rr; Wr < 3 * rr + 3; Wr++) this.rotation[Wr] = 0, this.position[Wr] = 0, this.scale[Wr] = 1
+          }
       }
     }
-    const os = function(ss) {
-        var ws, Gs, os, Zs, Us;
-        const Ps = null !== (ws = ss.counters) && void 0 !== ws ? ws : {},
-          xs = function(ss) {
-            const ws = [],
-              Gs = ss.scope === us.db;
-            (0, us.jb)(ss.scope) || ws.push(`scope must match ${us.h} and not be a prototype key`), Gs !== (ss.games === us.v) ? ws.push(`games is "${us.v}" exactly for the ${us.db} set`) : 0 === ss.games.length && ws.push("games must list at least one analytics id"), Number.isNaN(Date.parse(ss.launchedAt)) && ws.push("launchedAt must be an ISO date"), Ks(ss.retiresAt) || ws.push(Es), void 0 === ss.killsPerVictim || Number.isInteger(ss.killsPerVictim) && ss.killsPerVictim > 0 || ws.push("killsPerVictim must be a positive integer");
-            const {
-              seedVersion: ns = null
-            } = ss;
-            null === ns || Number.isInteger(ns) && ns > 0 || ws.push("seedVersion must be a positive integer");
-            for (const cs in ss.counters) {
-              (0, us.jb)(cs) || ws.push(`counter ${cs} must match ${us.h} and not be a prototype key`);
-              const {
-                kind: ns = "sum",
-                mirrorsStat: Es,
-                mirrorsMatch: Ks,
-                maxPerMinute: bs,
-                counts: os,
-                skipsCreative: Zs,
-                showsMaxPerMinute: Us
-              } = ss.counters[cs];
-              Zs && !Gs && ws.push(`counter ${cs}: only the ${us.db} set's counters skip creative (achievementsPlugin)`), "derived" !== ns || Gs && us.w.includes(cs) || ws.push(`counter ${cs}: only the ${us.db} set has derived counters, named ${us.w.join(", ")}`), void 0 === Es || !Gs && "derived" !== ns && 0 !== Es.length || ws.push(`counter ${cs}: only a game set's stored counters mirror a stat`), void 0 === Ks || !Gs && "sum" === ns && "won" === Ks === ("matchResults" === os) || ws.push(`counter ${cs}: only a game set's "sum" counters mirror matches, and "won" exactly with counts "matchResults"`), (void 0 === bs ? Gs && "sum" === ns : "sum" !== ns || !(Number.isInteger(bs) && bs > 0)) && ws.push(`counter ${cs}: the ${us.db} set's "sum" counters, and only "sum" ones, have a positive integer maxPerMinute`), Us && void 0 === bs && ws.push(`counter ${cs}: only a counter with a maxPerMinute shows it`), void 0 !== os && "sum" !== ns && ws.push(`counter ${cs}: only a "sum" counter counts events`)
-            }
-            return ws
-          }(ss),
-          qs = null !== (Gs = ss.reward) && void 0 !== Gs ? Gs : null,
-          ks = qs && function(ss, ws) {
-            return !ws && us.t.includes(ss.currency) && us.g.every((ws => {
-              var Gs;
-              return ns(null === (Gs = ss.byDifficulty) || void 0 === Gs ? void 0 : Gs[ws])
-            }))
-          }(qs, ss.scope === us.db) ? qs : null;
-        null !== qs && null === ks && xs.push(`reward: only a game set pays one, in a known currency, an integer 1-${us.r} for each difficulty`);
-        const Qs = Ks(ss.retiresAt) ? ss.retiresAt : void 0,
-          Ms = {};
-        for (const us in ss.achievements) {
-          const ws = cs(us, ss.achievements[us], Ps, null !== qs);
-          0 === ws.length && (Ms[us] = bs(ss.achievements[us], Qs)), xs.push(...ws)
+    class dr {
+      constructor(rr) {
+        this.rotation = void 0, this.position = void 0, this.scaleDelta = void 0, this.boneWeight = void 0, this.touched = void 0, this.overrides = void 0, this.touchedBones = void 0, this.touchedCount = 0, this.rotation = new Float64Array(3 * rr), this.position = new Float64Array(3 * rr), this.scaleDelta = new Float64Array(3 * rr), this.boneWeight = new Float64Array(rr), this.touched = new Uint8Array(rr), this.overrides = new Uint8Array(rr), this.touchedBones = new Int32Array(rr)
+      }
+      touch(rr, Wr, or) {
+        0 === this.touched[rr] && (this.touched[rr] = 1, this.touchedBones[this.touchedCount++] = rr), this.boneWeight[rr] += Wr, or && (this.overrides[rr] = 1)
+      }
+      applyTo(rr, Wr, or) {
+        let mr = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        for (let xr = 0; xr < this.touchedCount; xr++) {
+          const Vr = this.touchedBones[xr],
+            Zr = this.boneWeight[Vr];
+          if (or || 1 === this.overrides[Vr]) {
+            const or = Wr * Math.min(1, Zr);
+            for (let Wr = 3 * Vr; Wr < 3 * Vr + 3; Wr++) rr.rotation[Wr] += (this.rotation[Wr] / Zr - rr.rotation[Wr]) * or, rr.position[Wr] += (this.position[Wr] / Zr - rr.position[Wr]) * or, rr.scale[Wr] += (1 + this.scaleDelta[Wr] / Zr - rr.scale[Wr]) * or
+          } else {
+            const or = mr && Zr > 1 ? Wr / Zr : Wr;
+            for (let Wr = 3 * Vr; Wr < 3 * Vr + 3; Wr++) rr.rotation[Wr] += this.rotation[Wr] * or, rr.position[Wr] += this.position[Wr] * or, rr.scale[Wr] *= 1 + this.scaleDelta[Wr] * or
+          }
+          rr.touched[Vr] = 1
         }
-        if (xs.length > 0) {
-          const ws = `Invalid achievement set "${ss.scope}":\n${xs.join("\n")}`;
-          0, console.error(ws)
+      }
+      clear() {
+        for (let rr = 0; rr < this.touchedCount; rr++) {
+          const Wr = this.touchedBones[rr];
+          this.touched[Wr] = 0, this.overrides[Wr] = 0, this.boneWeight[Wr] = 0;
+          for (let rr = 3 * Wr; rr < 3 * Wr + 3; rr++) this.rotation[rr] = 0, this.position[rr] = 0, this.scaleDelta[rr] = 0
+        }
+        this.touchedCount = 0
+      }
+    }
+
+    function Rr(rr, Wr) {
+      let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      return Number.isNaN(rr) ? or : Math.min(Wr, Math.max(-Wr, rr))
+    }
+  },
+  40200: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Rr,
+      e: () => dr
+    });
+    var mr = or(40212),
+      xr = or(423),
+      Vr = or(2280),
+      Zr = or(40203);
+
+    function dr(rr) {
+      if ("RZ" in rr) return ar.createAnimationScript(rr);
+      return new Xr(rr).createAnimationScript()
+    }
+
+    function Rr(rr, Wr, or, xr) {
+      const Vr = rr.RZ <= 0 ? 1 : Wr + or * Math.max(0, xr) / rr.RZ;
+      return rr.gZ === mr.l.LoopOnLastFrame ? Vr % 1 : rr.gZ === mr.l.NoLoop && Vr >= 1 ? null : Math.min(1, Vr)
+    }
+    class gr {
+      createAnimationScript(rr) {
+        const {
+          RZ: Wr,
+          loop: or,
+          XZ: mr
+        } = rr;
+        return {
+          RZ: Math.round(Wr),
+          gZ: this.createLoopMode(null !== or && void 0 !== or && or),
+          XZ: this.createNodeSkeletonAnimationScript(null !== mr && void 0 !== mr ? mr : null)
+        }
+      }
+      createLoopMode(rr) {
+        switch (rr) {
+          case !1:
+            return mr.l.NoLoop;
+          case !0:
+            return mr.l.LoopOnLastFrame;
+          case "hold-on-last-frame":
+            return mr.l.HoldOnLastFrame
+        }
+        throw new Error(`Invalid loop mode schema: ${rr}`)
+      }
+      createNodeSkeletonAnimationScript(rr) {
+        if (null === rr) return null;
+        const Wr = {};
+        for (const or in rr) {
+          const mr = rr[or];
+          Wr[or] = this.createNodeAnimationScript(mr)
+        }
+        return Wr
+      }
+      createNodeAnimationScript(rr) {
+        const {
+          timeline: Wr
+        } = rr, or = Wr.filter((rr => Number.isFinite(rr.timeFraction)));
+        return or.sort(((rr, Wr) => rr.timeFraction - Wr.timeFraction)), {
+          rotation: this.createTimelineFromKeyframes(or, "rotation", Er),
+          position: this.createTimelineFromKeyframes(or, "position", Nr),
+          scale: this.createTimelineFromKeyframes(or, "scale", Nr, zr)
+        }
+      }
+      createTimelineFromKeyframes(rr, Wr, or) {
+        let mr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : rr => rr;
+        const xr = [];
+        for (const gr of rr) {
+          const rr = gr[Wr];
+          if (rr) {
+            const Wr = this.createAnimationFrameWithoutPrecomputes(gr.timeFraction, rr, mr);
+            nr(Wr) && xr.push(Wr)
+          }
+        }
+        const Vr = [];
+        for (let gr = 0; gr < xr.length; gr++) {
+          var Zr, dr, Rr;
+          const rr = xr[gr],
+            Wr = null !== (Zr = xr[gr - 1]) && void 0 !== Zr ? Zr : rr,
+            mr = null !== (dr = xr[gr + 1]) && void 0 !== dr ? dr : rr,
+            Xr = null !== (Rr = xr[gr + 2]) && void 0 !== Rr ? Rr : mr;
+          Vr.push({
+            ...rr,
+            ...or(Wr.post, Wr.timeFraction, rr.post, rr.timeFraction, mr.pre, mr.timeFraction, Xr.pre, Xr.timeFraction)
+          })
+        }
+        return Vr
+      }
+      createAnimationFrameWithoutPrecomputes(rr, Wr, or) {
+        let mr, xr, Vr = null;
+        var Zr;
+        if ("object" === typeof Wr && "point" in Wr) Vr = null !== (Zr = Wr.EZ) && void 0 !== Zr ? Zr : null, mr = Wr.point, xr = Wr.point;
+        else if ("object" === typeof Wr && "pre" in Wr) {
+          var dr;
+          Vr = null !== (dr = Wr.EZ) && void 0 !== dr ? dr : null, mr = Wr.pre, xr = Wr.post
+        } else mr = Wr, xr = Wr;
+        return {
+          timeFraction: rr,
+          EZ: this.createLerpMode(Vr),
+          pre: or(mr),
+          post: or(xr)
+        }
+      }
+      createLerpMode(rr) {
+        return null === rr ? mr.i.Linear : gr.LERP_MODE_SCHEMA_MAPPING[rr]
+      }
+    }
+    gr.LERP_MODE_SCHEMA_MAPPING = {
+      linear: mr.i.Linear,
+      "catmull-rom-spline": mr.i.CatmullRomSpline
+    };
+    class Xr {
+      constructor(rr) {
+        this.animationSchema = rr
+      }
+      createAnimationScript() {
+        const {
+          animation_length: rr,
+          loop: Wr,
+          bones: or
+        } = this.animationSchema;
+        return {
+          RZ: Math.round(1e3 * rr),
+          gZ: this.createLoopMode(null !== Wr && void 0 !== Wr && Wr),
+          XZ: this.createNodeSkeletonAnimationScript(null !== or && void 0 !== or ? or : null)
+        }
+      }
+      createLoopMode(rr) {
+        switch (rr) {
+          case !1:
+            return mr.l.NoLoop;
+          case !0:
+            return mr.l.LoopOnLastFrame;
+          case "hold_on_last_frame":
+            return mr.l.HoldOnLastFrame
+        }
+        throw new Error(`Invalid Blockbench loop mode schema: ${rr}`)
+      }
+      createNodeSkeletonAnimationScript(rr) {
+        if (null === rr) return null;
+        const Wr = {};
+        for (const or in rr) {
+          const mr = rr[or];
+          Wr[or] = this.createNodeAnimationScript(mr)
+        }
+        return Wr
+      }
+      createNodeAnimationScript(rr) {
+        const {
+          rotation: Wr,
+          position: or,
+          scale: mr
+        } = rr;
+        return {
+          rotation: this.createAnimationTimeline(null !== Wr && void 0 !== Wr ? Wr : null, pr, Er, !0),
+          position: this.createAnimationTimeline(null !== or && void 0 !== or ? or : null, Lr, Nr, !1),
+          scale: this.createAnimationTimeline(null !== mr && void 0 !== mr ? mr : null, Ur, Nr, !1)
+        }
+      }
+      createAnimationTimeline(rr, Wr, or, mr) {
+        if (null === rr) return [];
+        (Array.isArray(rr) || "number" === typeof rr) && (rr = {
+          "0.0": rr
+        });
+        const xr = Object.entries(rr).map((rr => {
+          let [or, mr] = rr;
+          const xr = Number(or) / this.animationSchema.animation_length;
+          return this.createAnimationFrameWithoutPrecomputes(xr, mr, Wr)
+        })).filter(nr);
+        xr.sort(((rr, Wr) => rr.timeFraction - Wr.timeFraction)), mr && function(rr) {
+          for (let Wr = 1; Wr < rr.length; Wr++) {
+            const or = rr[Wr - 1].post,
+              mr = rr[Wr],
+              xr = lr(mr.pre),
+              Vr = lr(mr.post),
+              Zr = Fr(or, mr.pre);
+            Fr(or, xr) < Zr && (rr[Wr] = {
+              ...mr,
+              pre: xr,
+              post: Vr
+            })
+          }
+        }(xr);
+        const Vr = [];
+        for (let gr = 0; gr < xr.length; gr++) {
+          var Zr, dr, Rr;
+          const rr = xr[gr],
+            Wr = null !== (Zr = xr[gr - 1]) && void 0 !== Zr ? Zr : rr,
+            mr = null !== (dr = xr[gr + 1]) && void 0 !== dr ? dr : rr,
+            Xr = null !== (Rr = xr[gr + 2]) && void 0 !== Rr ? Rr : mr;
+          Vr.push({
+            ...rr,
+            ...or(Wr.post, Wr.timeFraction, rr.post, rr.timeFraction, mr.pre, mr.timeFraction, Xr.pre, Xr.timeFraction)
+          })
+        }
+        return Vr
+      }
+      createAnimationFrameWithoutPrecomputes(rr, Wr, or) {
+        let mr, xr, Vr = null;
+        if ("object" === typeof Wr && "post" in Wr) {
+          var Zr;
+          Vr = null !== (Zr = Wr.lerp_mode) && void 0 !== Zr ? Zr : null, xr = or(Wr.post), mr = void 0 !== Wr.pre ? or(Wr.pre) : xr
+        } else {
+          const rr = or(Wr);
+          xr = rr, mr = rr
         }
         return {
-          scope: ss.scope,
-          games: ss.games,
-          earnIn: null !== (os = ss.earnIn) && void 0 !== os ? os : "publicLobbies",
-          seedVersion: null !== (Zs = ss.seedVersion) && void 0 !== Zs ? Zs : null,
-          killsPerVictim: null !== (Us = ss.killsPerVictim) && void 0 !== Us ? Us : 3,
-          reward: ks,
-          launchedAt: ss.launchedAt,
-          counters: Ps,
-          achievements: Ms
+          timeFraction: rr,
+          EZ: this.createLerpMode(Vr),
+          pre: mr,
+          post: xr
         }
-      }({
-        scope: us.db,
-        games: us.v,
-        launchedAt: "2026-11-12",
-        seedVersion: 3,
-        counters: {
-          games_played: {
-            maxPerMinute: 5,
-            publicOnly: !0
-          },
-          wins: {
-            maxPerMinute: 5,
-            counts: "matchResults"
-          },
-          losses: {
-            maxPerMinute: 5,
-            counts: "matchResults"
-          },
-          play_minutes: {
-            maxPerMinute: 5
-          },
-          blocks_placed: {
-            maxPerMinute: 600,
-            publicOnly: !0,
-            skipsCreative: !0
-          },
-          blocks_broken: {
-            maxPerMinute: 600,
-            publicOnly: !0,
-            skipsCreative: !0
-          },
-          player_kills: {
-            maxPerMinute: 30,
-            counts: "playerKills",
-            publicOnly: !0
-          },
-          mob_kills: {
-            maxPerMinute: 120,
-            publicOnly: !0
-          },
-          items_crafted: {
-            maxPerMinute: 100,
-            publicOnly: !0,
-            showsMaxPerMinute: !0
-          },
-          fish_caught: {
-            maxPerMinute: 20,
-            publicOnly: !0
-          },
-          chests_opened: {
-            maxPerMinute: 20,
-            publicOnly: !0
-          },
-          emotes_played: {
-            maxPerMinute: 6,
-            publicOnly: !0
-          },
-          jumps: {
-            maxPerMinute: 400,
-            publicOnly: !0
-          },
-          modes_played: {
-            kind: "derived",
-            publicOnly: !0
-          }
-        },
-        achievements: {
-          welcome: {
-            title: "Welcome to Bloxd",
-            description: "Join your first game",
-            category: "general"
-          },
-          games_10: {
-            title: "Regular",
-            description: "Play 10 games",
-            category: "general",
-            progress: {
-              counter: "games_played",
-              target: 10
-            }
-          },
-          games_25: {
-            title: "Back for More",
-            description: "Play 25 games",
-            category: "general",
-            progress: {
-              counter: "games_played",
-              target: 25
-            },
-            addedAt: "2026-12-04"
-          },
-          games_100: {
-            title: "Seasoned Player",
-            description: "Play 100 games",
-            category: "general",
-            progress: {
-              counter: "games_played",
-              target: 100
-            },
-            difficulty: "medium"
-          },
-          games_1000: {
-            title: "Bloxd Veteran",
-            description: "Play 1,000 games",
-            category: "general",
-            progress: {
-              counter: "games_played",
-              target: 1e3
-            },
-            difficulty: "hard"
-          },
-          play_hour: {
-            title: "Settling In",
-            description: "Play for an hour in total",
-            category: "general",
-            progress: {
-              counter: "play_minutes",
-              target: 60
-            }
-          },
-          play_3_hours: {
-            title: "Getting Comfy",
-            description: "Play for 3 hours in total",
-            category: "general",
-            progress: {
-              counter: "play_minutes",
-              target: 180
-            },
-            addedAt: "2026-12-04"
-          },
-          play_10_hours: {
-            title: "Time Flies",
-            description: "Play for 10 hours in total",
-            category: "general",
-            progress: {
-              counter: "play_minutes",
-              target: 600
-            },
-            difficulty: "hard"
-          },
-          first_win: {
-            title: "Winner Winner",
-            description: "Win a game",
-            category: "mastery",
-            progress: {
-              counter: "wins",
-              target: 1
-            }
-          },
-          wins_25: {
-            title: "On a Roll",
-            description: "Win 25 games",
-            category: "mastery",
-            progress: {
-              counter: "wins",
-              target: 25
-            },
-            difficulty: "medium"
-          },
-          wins_250: {
-            title: "Champion",
-            description: "Win 250 games",
-            category: "mastery",
-            progress: {
-              counter: "wins",
-              target: 250
-            },
-            difficulty: "hard"
-          },
-          try_again: {
-            title: "Try, Try Again",
-            description: "Play on through 10 lost matches. Every loss is practice!",
-            category: "general",
-            progress: {
-              counter: "losses",
-              target: 10
-            },
-            secret: !0,
-            hint: "Keep going, even when it doesn't go your way",
-            addedAt: "2026-11-12"
-          },
-          losses_100: {
-            title: "Never Give Up",
-            description: "Play on through 100 lost matches",
-            category: "general",
-            progress: {
-              counter: "losses",
-              target: 100
-            },
-            difficulty: "medium",
-            secret: !0,
-            hint: "Get back up, again and again",
-            addedAt: "2026-12-04"
-          },
-          losses_1000: {
-            title: "Unbreakable",
-            description: "Play on through 1,000 lost matches",
-            category: "general",
-            progress: {
-              counter: "losses",
-              target: 1e3
-            },
-            difficulty: "hard",
-            secret: !0,
-            hint: "Nothing keeps you down for long",
-            addedAt: "2026-12-04"
-          },
-          blocks_placed_100: {
-            title: "Builder",
-            description: "Place 100 blocks",
-            category: "building",
-            progress: {
-              counter: "blocks_placed",
-              target: 100
-            }
-          },
-          blocks_placed_10000: {
-            title: "Master Builder",
-            description: "Place 10,000 blocks",
-            category: "building",
-            progress: {
-              counter: "blocks_placed",
-              target: 1e4
-            },
-            difficulty: "medium"
-          },
-          blocks_placed_100000: {
-            title: "Grand Architect",
-            description: "Place 100,000 blocks",
-            category: "building",
-            progress: {
-              counter: "blocks_placed",
-              target: 1e5
-            },
-            difficulty: "hard",
-            addedAt: "2026-12-04"
-          },
-          blocks_broken_100: {
-            title: "Breaking Ground",
-            description: "Break 100 blocks",
-            category: "building",
-            progress: {
-              counter: "blocks_broken",
-              target: 100
-            }
-          },
-          blocks_broken_10000: {
-            title: "Demolition Expert",
-            description: "Break 10,000 blocks",
-            category: "building",
-            progress: {
-              counter: "blocks_broken",
-              target: 1e4
-            },
-            difficulty: "medium"
-          },
-          blocks_broken_100000: {
-            title: "Wrecking Ball",
-            description: "Break 100,000 blocks",
-            category: "building",
-            progress: {
-              counter: "blocks_broken",
-              target: 1e5
-            },
-            difficulty: "hard",
-            addedAt: "2026-12-04"
-          },
-          items_crafted_50: {
-            title: "Crafty",
-            description: "Craft 50 times",
-            category: "building",
-            progress: {
-              counter: "items_crafted",
-              target: 50
-            }
-          },
-          items_crafted_1000: {
-            title: "Artisan",
-            description: "Craft 1,000 times",
-            category: "building",
-            progress: {
-              counter: "items_crafted",
-              target: 1e3
-            },
-            difficulty: "medium",
-            addedAt: "2026-12-04"
-          },
-          items_crafted_10000: {
-            title: "Crafting Legend",
-            description: "Craft 10,000 times",
-            category: "building",
-            progress: {
-              counter: "items_crafted",
-              target: 1e4
-            },
-            difficulty: "hard",
-            addedAt: "2026-12-04"
-          },
-          first_player_kill: {
-            title: "Worthy Opponent",
-            description: "Defeat another player",
-            category: "combat",
-            progress: {
-              counter: "player_kills",
-              target: 1
-            }
-          },
-          player_kills_50: {
-            title: "Contender",
-            description: "Defeat 50 players",
-            category: "combat",
-            progress: {
-              counter: "player_kills",
-              target: 50
-            },
-            difficulty: "medium",
-            addedAt: "2026-12-04"
-          },
-          player_kills_500: {
-            title: "Battle Hardened",
-            description: "Defeat 500 players",
-            category: "combat",
-            progress: {
-              counter: "player_kills",
-              target: 500
-            },
-            difficulty: "hard"
-          },
-          mob_kills_10: {
-            title: "Mob Swatter",
-            description: "Defeat 10 mobs",
-            category: "combat",
-            progress: {
-              counter: "mob_kills",
-              target: 10
-            },
-            addedAt: "2026-12-04"
-          },
-          mob_kills_100: {
-            title: "Monster Hunter",
-            description: "Defeat 100 mobs",
-            category: "combat",
-            progress: {
-              counter: "mob_kills",
-              target: 100
-            },
-            difficulty: "medium"
-          },
-          mob_kills_1000: {
-            title: "Monster Slayer",
-            description: "Defeat 1,000 mobs",
-            category: "combat",
-            progress: {
-              counter: "mob_kills",
-              target: 1e3
-            },
-            difficulty: "hard",
-            addedAt: "2026-12-04"
-          },
-          fish_10: {
-            title: "Gone Fishing",
-            description: "Catch 10 fish",
-            category: "exploration",
-            progress: {
-              counter: "fish_caught",
-              target: 10
-            }
-          },
-          fish_100: {
-            title: "Catch of the Day",
-            description: "Catch 100 fish",
-            category: "exploration",
-            progress: {
-              counter: "fish_caught",
-              target: 100
-            },
-            difficulty: "medium",
-            addedAt: "2026-12-04"
-          },
-          fish_1000: {
-            title: "Master Angler",
-            description: "Catch 1,000 fish",
-            category: "exploration",
-            progress: {
-              counter: "fish_caught",
-              target: 1e3
-            },
-            difficulty: "hard",
-            addedAt: "2026-12-04"
-          },
-          chests_10: {
-            title: "Sneak Peek",
-            description: "Open 10 chests",
-            category: "exploration",
-            progress: {
-              counter: "chests_opened",
-              target: 10
-            },
-            secret: !0,
-            hint: "Some boxes are worth a look",
-            addedAt: "2026-12-04"
-          },
-          chests_100: {
-            title: "Treasure Seeker",
-            description: "Open 100 chests",
-            category: "exploration",
-            progress: {
-              counter: "chests_opened",
-              target: 100
-            },
-            difficulty: "medium",
-            secret: !0,
-            hint: "What could be inside all those boxes?"
-          },
-          chests_1000: {
-            title: "Treasure Hoarder",
-            description: "Open 1,000 chests",
-            category: "exploration",
-            progress: {
-              counter: "chests_opened",
-              target: 1e3
-            },
-            difficulty: "hard",
-            secret: !0,
-            hint: "Leave no lid unlifted",
-            addedAt: "2026-12-04"
-          },
-          jumps_1000: {
-            title: "Bouncy",
-            description: "Jump 1,000 times",
-            category: "exploration",
-            progress: {
-              counter: "jumps",
-              target: 1e3
-            }
-          },
-          jumps_25000: {
-            title: "Spring Loaded",
-            description: "Jump 25,000 times",
-            category: "exploration",
-            progress: {
-              counter: "jumps",
-              target: 25e3
-            },
-            difficulty: "medium",
-            addedAt: "2026-12-04"
-          },
-          jumps_250000: {
-            title: "Defying Gravity",
-            description: "Jump 250,000 times",
-            category: "exploration",
-            progress: {
-              counter: "jumps",
-              target: 25e4
-            },
-            difficulty: "hard",
-            addedAt: "2026-12-04"
-          },
-          first_emote: {
-            title: "Express Yourself",
-            description: "Play an emote",
-            category: "social",
-            progress: {
-              counter: "emotes_played",
-              target: 1
-            },
-            secret: !0,
-            hint: "Show everyone how you feel"
-          },
-          emotes_100: {
-            title: "Showstopper",
-            description: "Play 100 emotes",
-            category: "social",
-            progress: {
-              counter: "emotes_played",
-              target: 100
-            },
-            difficulty: "medium",
-            secret: !0,
-            hint: "Keep the show going",
-            addedAt: "2026-12-04"
-          },
-          modes_2: {
-            title: "Day Tripper",
-            description: "Play 2 different games",
-            category: "exploration",
-            progress: {
-              counter: "modes_played",
-              target: 2
-            },
-            addedAt: "2026-12-04"
-          },
-          explorer: {
-            title: "Explorer",
-            description: "Play 5 different games",
-            category: "exploration",
-            progress: {
-              counter: "modes_played",
-              target: 5
-            },
-            difficulty: "medium"
-          },
-          globetrotter: {
-            title: "Globetrotter",
-            description: "Play 15 different games",
-            category: "exploration",
-            progress: {
-              counter: "modes_played",
-              target: 15
-            },
-            difficulty: "hard"
-          },
-          logged_in: {
-            title: "Making It Official",
-            description: "Log in to your Bloxd account",
-            category: "general",
-            addedAt: "2026-11-17"
-          },
-          mobile_app: {
-            title: "On the Go",
-            description: "Play on the Bloxd mobile app",
-            category: "general",
-            addedAt: "2026-11-17"
-          },
-          own_world: {
-            title: "Worldbuilder",
-            description: "Create a world of your own",
-            category: "building",
-            addedAt: "2026-11-17"
-          },
-          create_party: {
-            title: "Party Starter",
-            description: "Create a party",
-            category: "social",
-            addedAt: "2026-11-17"
-          },
-          party_game: {
-            title: "Better Together",
-            description: "Join a game with a member of your party",
-            category: "social",
-            addedAt: "2026-11-17"
-          },
-          met_developer: {
-            title: "Meet the Makers",
-            description: "Play in the same game as a Bloxd developer",
-            category: "social",
-            secret: !0,
-            hint: "Keep an eye out for someone with a wrench",
-            addedAt: "2026-11-17"
-          },
-          defeat_founder: {
-            title: "Kingslayer",
-            description: "Defeat Arthur, the founder of Bloxd",
-            category: "combat",
-            difficulty: "medium",
-            secret: !0,
-            hint: "Even the one who built Bloxd can be beaten",
-            addedAt: "2026-11-17",
-            retired: !0,
-            retiresAt: "2026-12-04T12:00:00Z"
-          },
-          defeat_slushie: {
-            title: "Brain Freeze",
-            description: "Defeat slushiegoose, a Bloxd developer",
-            category: "combat",
-            difficulty: "medium",
-            addedAt: "2026-12-04",
-            retiresAt: "2026-12-11T17:00:00Z",
-            hidesCountdown: !0
-          },
-          add_friend: {
-            title: "Friendly Face",
-            description: "Become friends with another player",
-            category: "social",
-            addedAt: "2026-11-17"
-          },
-          publish_game: {
-            title: "Game Maker",
-            description: "Publish a custom game",
-            category: "building",
-            difficulty: "medium",
-            addedAt: "2026-11-17"
-          },
-          youtube_visit: {
-            title: "Tuned In",
-            description: "Open our YouTube link from the Bloxd home page",
-            category: "social",
-            xp: 50,
-            addedAt: "2026-11-17"
-          },
-          discord_visit: {
-            title: "Come Say Hi",
-            description: "Open our Discord link from the Bloxd home page",
-            category: "social",
-            xp: 50,
-            addedAt: "2026-11-17"
-          }
-        }
-      }),
-      Zs = [{
-        set: os
-      }],
-      Us = Zs.map((ss => {
-        let {
-          set: ws
-        } = ss;
-        return ws.scope
-      }));
-
-    function Ps(ss, ws) {
-      var Gs;
-      let us = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
-      const ns = null === (Gs = Zs.find((ws => ws.set.scope === ss))) || void 0 === Gs ? void 0 : Gs.set;
-      return void 0 !== ns && Object.hasOwn("achievement" === us ? ns.achievements : ns.counters, ws)
-    }
-  },
-  40134: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      c: () => ns,
-      d: () => qs,
-      e: () => Us
-    });
-    var us = Gs(37437);
-    const ns = !1,
-      cs = 12e3,
-      Es = 101,
-      Ks = us.d,
-      bs = (() => {
-        const ss = (cs / 1e3) ** (1 / (Es - 2)),
-          ws = 1e3 / Ks,
-          Gs = [0, 0];
-        for (let us = 2; us <= Es; us++) Gs.push(Gs[us - 1] + Math.round(ws * ss ** (us - 2)) * Ks);
-        return Gs
-      })();
-
-    function os(ss) {
-      return ss < Es ? bs[ss + 1] - bs[ss] : cs
-    }
-
-    function Zs(ss) {
-      return ss <= Es ? bs[Math.max(ss, 1)] : bs[Es] + (ss - Es) * cs
-    }
-
-    function Us(ss) {
-      let ws;
-      if (ss >= bs[Es]) ws = Es + Math.floor((ss - bs[Es]) / cs);
-      else
-        for (ws = 1; bs[ws + 1] <= ss;) ws++;
-      return {
-        level: ws,
-        xpIntoLevel: ss - Zs(ws),
-        xpForNextLevel: os(ws)
+      }
+      createLerpMode(rr) {
+        return null === rr ? mr.i.Linear : Xr.LERP_MODE_SCHEMA_MAPPING[rr]
       }
     }
-    const Ps = [
-        ["plain", 1],
-        ["bronze", 10],
-        ["silver", 20],
-        ["gold", 30],
-        ["diamond", 40],
-        ["emerald", 60],
-        ["amethyst", 80],
-        ["ruby", 100]
-      ],
-      xs = {
-        plain: "#959eab",
-        bronze: "#e3965a",
-        silver: "#aac6ea",
-        gold: "#f5d142",
-        diamond: "#66e6f5",
-        emerald: "#5fe08a",
-        amethyst: "#c79bff",
-        ruby: "#ff6b81"
+
+    function nr(rr) {
+      return Number.isFinite(rr.timeFraction) && Sr(rr.pre) && Sr(rr.post)
+    }
+
+    function Sr(rr) {
+      return Number.isFinite(rr[0]) && Number.isFinite(rr[1]) && Number.isFinite(rr[2])
+    }
+
+    function Er(rr, Wr, or, mr, xr, Vr, Zr, dr) {
+      const Rr = Vr - Wr,
+        gr = Vr - mr,
+        Xr = dr - mr,
+        nr = [null, null, null];
+      for (let Sr = 0; Sr < nr.length; Sr++) nr[Sr] = Br(rr[Sr], or[Sr], xr[Sr], Zr[Sr], Rr, Xr);
+      return {
+        BZ: gr,
+        NZ: nr
+      }
+    }
+
+    function Br(rr, Wr, or, mr, Vr, Zr) {
+      return {
+        zZ: xr.c.computeShortestRotation(rr, or) / Vr,
+        DZ: xr.c.computeShortestRotation(Wr, mr) / Zr,
+        delta: xr.c.computeShortestRotation(Wr, or)
+      }
+    }
+
+    function Nr(rr, Wr, or, mr, xr, Vr, Zr, dr) {
+      const Rr = Vr - Wr,
+        gr = Vr - mr,
+        Xr = dr - mr,
+        nr = [null, null, null];
+      for (let Sr = 0; Sr < nr.length; Sr++) nr[Sr] = {
+        zZ: (xr[Sr] - rr[Sr]) / Rr,
+        DZ: (Zr[Sr] - or[Sr]) / Xr,
+        delta: xr[Sr] - or[Sr]
       };
-
-    function qs(ss) {
-      return xs[function(ss) {
-        var ws;
-        return (null !== (ws = Ps.findLast((ws => {
-          let [, Gs] = ws;
-          return ss >= Gs
-        }))) && void 0 !== ws ? ws : Ps[0])[0]
-      }(ss)]
-    }
-  },
-  40124: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      d: () => bs,
-      g: () => Ks,
-      j: () => Ps,
-      l: () => os,
-      m: () => xs
-    });
-    var us = Gs(129),
-      ns = Gs(4079),
-      cs = Gs(4087),
-      Es = Gs(4077);
-    const Ks = 3,
-      bs = 64,
-      os = 20,
-      Zs = 64,
-      Us = 1;
-    new Set(["unlocks", "claims", "counters", "modesPlayed", "showcase", "showcaseChosenAt", "creatorGames", "seeds", "companions", "announcedOutOfGame", "schema"]), new Set(["equippedTitle", "levelRewardsClaimed", "playXpRate", "pinned"]);
-
-    function Ps() {
       return {
-        unlocks: (0, us.h)(),
-        claims: (0, us.h)(),
-        counters: (0, us.h)(),
-        modesPlayed: [],
-        showcase: [],
-        showcaseChosenAt: 0,
-        creatorGames: [],
-        seeds: (0, us.h)(),
-        companions: (0, us.h)(),
-        announcedOutOfGame: [],
-        schema: Us,
-        unknownFields: (0, us.h)()
+        BZ: gr,
+        NZ: nr
       }
     }
 
-    function xs(ss) {
-      const ws = new Set(ss.filter((ss => {
-          var ws;
-          return "string" === typeof ss && (null === (ws = (0, ns.n)(ss)) || void 0 === ws ? void 0 : ws.scope) === cs.db
-        }))),
-        Gs = Es.f.filter((ss => ws.has(ss)));
-      return [...new Set([...Gs, ...ws])].slice(0, Zs)
+    function Ur(rr) {
+      return zr("number" === typeof rr ? [rr, rr, rr] : rr)
     }
+
+    function zr(rr) {
+      return [Dr(rr[0]), Dr(rr[1]), Dr(rr[2])]
+    }
+
+    function Dr(rr) {
+      return Number.isFinite(rr) ? Math.min(Zr.m, Math.max(-Zr.m, rr)) : rr
+    }
+
+    function pr(rr) {
+      const [Wr, or, mr] = rr, Zr = -(0, Vr.n)(Wr), dr = -(0, Vr.n)(or), Rr = (0, Vr.n)(mr), gr = xr.c.quaternionFromEulerZYX(Zr, dr, Rr);
+      return xr.c.eulerYXZFromQuaternion(gr)
+    }
+    Xr.LERP_MODE_SCHEMA_MAPPING = {
+      linear: mr.i.Linear,
+      catmullrom: mr.i.CatmullRomSpline
+    };
+    const Kr = 1 / 16;
+
+    function Lr(rr) {
+      return [-rr[0] * Kr, rr[1] * Kr, rr[2] * Kr]
+    }
+
+    function lr(rr) {
+      const [Wr, or, mr] = rr;
+      return [Wr >= 0 ? Math.PI - Wr : -Math.PI - Wr, Qr(or + Math.PI), Qr(mr + Math.PI)]
+    }
+
+    function Qr(rr) {
+      return xr.c.mod(rr + Math.PI, 2 * Math.PI) - Math.PI
+    }
+
+    function Fr(rr, Wr) {
+      return Math.abs(xr.c.computeShortestRotation(rr[0], Wr[0])) + Math.abs(xr.c.computeShortestRotation(rr[1], Wr[1])) + Math.abs(xr.c.computeShortestRotation(rr[2], Wr[2]))
+    }
+    const ar = new gr
   },
-  40108: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      d: () => Es,
-      g: () => Ks
+  40212: (rr, Wr, or) => {
+    or.d(Wr, {
+      d: () => Zr,
+      g: () => Vr,
+      i: () => mr,
+      l: () => xr
     });
-    var us = Gs(4079),
-      ns = Gs(4087),
-      cs = Gs(40112);
-    class Es {
-      constructor(ss) {
-        this.sets = ss, this.globalSet = void 0, this.setByScope = new Map, this.setsByGame = new Map;
-        const ws = ss.filter((ss => ss.games === ns.v));
-        if (1 !== ws.length) throw new Error(`Expected one global achievement set, got ${ws.length}`);
-        this.globalSet = ws[0];
-        for (const Gs of ss) this.add(Gs);
-        for (const Gs of this.setsByGame.values()) Gs.sort(((ss, ws) => ss.games.length - ws.games.length))
-      }
-      add(ss) {
-        if (this.setByScope.has(ss.scope) || (0, us.j)(ss.scope)) throw new Error(`Achievement set scope ${ss.scope} is taken by another set or reads as a custom game's`);
-        if (this.setByScope.set(ss.scope, ss), ss.games !== ns.v)
-          for (const Gs of ss.games) {
-            var ws;
-            const us = null !== (ws = this.setsByGame.get(Gs)) && void 0 !== ws ? ws : [];
-            us.push(ss), this.setsByGame.set(Gs, us)
-          }
-      }
-      getAchievementSet(ss) {
-        var ws;
-        return null !== (ws = this.setByScope.get(ss)) && void 0 !== ws ? ws : null
-      }
-      getAchievementSetsForGame(ss) {
-        var ws;
-        return null !== (ws = this.setsByGame.get(ss)) && void 0 !== ws ? ws : []
-      }
-      getModeKey(ss) {
-        var ws, Gs;
-        return null !== (ws = null === (Gs = this.getAchievementSetsForGame(ss)[0]) || void 0 === Gs ? void 0 : Gs.scope) && void 0 !== ws ? ws : ss
-      }
-      getDefinition(ss) {
-        const ws = (0, us.n)(ss),
-          Gs = ws && this.getAchievementSet(ws.scope);
-        return Gs && Object.hasOwn(Gs.achievements, ws.name) ? Gs.achievements[ws.name] : null
-      }
-      getReward(ss) {
-        const ws = (0, us.n)(ss),
-          Gs = ws && this.getAchievementSet(ws.scope);
-        return Gs ? (0, ns.V)(Gs, ws.name) : null
-      }
-      isClaimableIn(ss, ws) {
-        var Gs;
-        if (null === this.getReward(ss)) return !0;
-        const ns = null === (Gs = (0, us.n)(ss)) || void 0 === Gs ? void 0 : Gs.scope;
-        return void 0 !== ns && ws.includes(ns)
-      }
-      getKnownKeys(ss) {
-        return ss.filter((ss => null !== this.getDefinition(ss)))
-      }
-    }
-    const Ks = new Es(cs.d.map((ss => {
-      let {
-        set: ws
-      } = ss;
-      return ws
-    })).sort(((ss, ws) => Number(ws.games === ns.v) - Number(ss.games === ns.v) || (ss.scope < ws.scope ? -1 : ss.scope > ws.scope ? 1 : 0))))
+    let mr = function(rr) {
+        return rr[rr.Linear = 0] = "Linear", rr[rr.CatmullRomSpline = 1] = "CatmullRomSpline", rr
+      }({}),
+      xr = function(rr) {
+        return rr[rr.NoLoop = 0] = "NoLoop", rr[rr.LoopOnLastFrame = 1] = "LoopOnLastFrame", rr[rr.HoldOnLastFrame = 2] = "HoldOnLastFrame", rr
+      }({}),
+      Vr = function(rr) {
+        return rr[rr.Movement = 0] = "Movement", rr[rr.Action = 1] = "Action", rr[rr.Emote = 2] = "Emote", rr[rr.Custom = 3] = "Custom", rr
+      }({}),
+      Zr = function(rr) {
+        return rr[rr.Start = 0] = "Start", rr[rr.Stop = 1] = "Stop", rr
+      }({})
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const rr in modules) Object.freeze(modules[rr]);

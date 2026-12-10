@@ -1,192 +1,192 @@
 export const id = 265;
 export const ids = [265];
 export const modules = {
-  37549: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      e: () => ns,
-      i: () => cs
+  37609: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => xr,
+      e: () => Vr
     });
-    var us = Gs(5600);
+    var mr = or(5606);
 
-    function ns() {
+    function xr() {
       if ("undefined" === typeof BroadcastChannel) return null;
-      const ss = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
+      const rr = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
       try {
-        const ws = new BroadcastChannel(us.i);
-        ws.postMessage({
-          stored: ss
-        }), ws.close()
+        const Wr = new BroadcastChannel(mr.j);
+        Wr.postMessage({
+          stored: rr
+        }), Wr.close()
       } catch {
         return null
       }
-      return ss
+      return rr
     }
 
-    function cs(ss) {
-      const ws = "object" === typeof ss && null !== ss ? ss.stored : null;
-      return "string" === typeof ws ? ws : null
+    function Vr(rr) {
+      const Wr = "object" === typeof rr && null !== rr ? rr.stored : null;
+      return "string" === typeof Wr ? Wr : null
     }
   },
-  37543: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      e: () => Es,
-      f: () => ns,
-      h: () => cs
+  37607: (rr, Wr, or) => {
+    or.d(Wr, {
+      d: () => Zr,
+      f: () => xr,
+      g: () => Vr
     });
-    var us = Gs(5600);
-    async function ns(ss, ws, Gs) {
-      let ns = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !1;
-      const cs = Es(await ss.getItem(us.d, ws));
-      if (null === cs || ns()) return null;
-      const Ks = await ss.getItem(us.e, ws);
-      return ns() ? null : (await async function(ss) {
-        await Promise.all([ss.removeItem(us.d), ss.removeItem(us.e)])
-      }(ss).catch(Gs), {
-        pack: cs,
-        source: "string" === typeof Ks ? Ks : null
+    var mr = or(5606);
+    async function xr(rr, Wr, or) {
+      let xr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !1;
+      const Vr = Zr(await rr.getItem(mr.c, Wr));
+      if (null === Vr || xr()) return null;
+      const dr = await rr.getItem(mr.g, Wr);
+      return xr() ? null : (await async function(rr) {
+        await Promise.all([rr.removeItem(mr.c), rr.removeItem(mr.g)])
+      }(rr).catch(or), {
+        pack: Vr,
+        source: "string" === typeof dr ? dr : null
       })
     }
 
-    function cs(ss) {
-      return (0, us.r)() ? Promise.resolve(null) : ns(ss, !1, (ss => {
-        console.error("Error removing temporary texture pack: ", ss)
-      }), us.r)
+    function Vr(rr) {
+      return (0, mr.q)() ? Promise.resolve(null) : xr(rr, !1, (rr => {
+        console.error("Error removing temporary texture pack: ", rr)
+      }), mr.q)
     }
 
-    function Es(ss) {
-      if ("object" !== typeof ss || null === ss) return null;
-      const ws = ss.metaData;
-      return "object" !== typeof ws || null === ws || "string" !== typeof ws.id ? null : ss
+    function Zr(rr) {
+      if ("object" !== typeof rr || null === rr) return null;
+      const Wr = rr.metaData;
+      return "object" !== typeof Wr || null === Wr || "string" !== typeof Wr.id ? null : rr
     }
   },
-  58480: (ss, ws, Gs) => {
-    function us(ss) {
-      return null === ss.gameSource ? "player" : "customGame"
+  54249: (rr, Wr, or) => {
+    function mr(rr) {
+      return null === rr.gameSource ? "player" : "customGame"
     }
-    Gs.d(ws, {
-      d: () => cs,
-      g: () => ks,
-      k: () => qs,
-      o: () => us
+    or.d(Wr, {
+      d: () => Vr,
+      h: () => Nr,
+      k: () => Br,
+      l: () => mr
     });
-    const ns = /^data:[\w.+/-]*;base64,[A-Za-z0-9+/]*={0,2}$/;
+    const xr = /^data:[\w.+/-]*;base64,[A-Za-z0-9+/]*={0,2}$/;
 
-    function cs(ss) {
-      return "" === ss || "string" === typeof ss && ns.test(ss)
+    function Vr(rr) {
+      return "" === rr || "string" === typeof rr && xr.test(rr)
     }
 
-    function Es(ss) {
-      return "object" === typeof ss && null !== ss && ("earth" === ss.type || Object.entries(ss).every((ss => {
-        let [ws, Gs] = ss;
-        return "type" === ws || cs(Gs)
+    function Zr(rr) {
+      return "object" === typeof rr && null !== rr && ("earth" === rr.type || Object.entries(rr).every((rr => {
+        let [Wr, or] = rr;
+        return "type" === Wr || Vr(or)
       })))
     }
-    const Ks = /(?:src|image|image-set|cross-fade)\(/i,
-      bs = /url\(\s*(?:"(?<doubleQuoted>[^"]*)"|'(?<singleQuoted>[^']*)'|(?<unquoted>[^"'()\s]*))\s*\)/gi,
-      os = /url\(/gi,
-      Zs = ["https://bloxd.invalid/", "http://bloxd.invalid/"],
-      Us = new Set([...Zs.map((ss => new URL(ss).origin)), "https://fonts.gstatic.com"]),
-      Ps = new Set(["https://i.imgur.com/MEcjBFQ.png"]);
+    const dr = /(?:src|image|image-set|cross-fade)\(/i,
+      Rr = /url\(\s*(?:"(?<doubleQuoted>[^"]*)"|'(?<singleQuoted>[^']*)'|(?<unquoted>[^"'()\s]*))\s*\)/gi,
+      gr = /url\(/gi,
+      Xr = ["https://bloxd.invalid/", "http://bloxd.invalid/"],
+      nr = new Set([...Xr.map((rr => new URL(rr).origin)), "https://fonts.gstatic.com"]),
+      Sr = new Set(["https://i.imgur.com/MEcjBFQ.png"]);
 
-    function xs(ss) {
-      var ws, Gs;
-      if (ss.includes("\\") || Ks.test(ss)) return !0;
-      const us = [...ss.matchAll(bs)];
-      return us.length !== (null !== (ws = null === (Gs = ss.match(os)) || void 0 === Gs ? void 0 : Gs.length) && void 0 !== ws ? ws : 0) || !us.every((ss => {
-        var ws, Gs, us;
+    function Er(rr) {
+      var Wr, or;
+      if (rr.includes("\\") || dr.test(rr)) return !0;
+      const mr = [...rr.matchAll(Rr)];
+      return mr.length !== (null !== (Wr = null === (or = rr.match(gr)) || void 0 === or ? void 0 : or.length) && void 0 !== Wr ? Wr : 0) || !mr.every((rr => {
+        var Wr, or, mr;
         let {
-          groups: ns
-        } = ss;
-        return function(ss) {
+          groups: xr
+        } = rr;
+        return function(rr) {
           try {
-            return Zs.every((ws => {
-              const Gs = new URL(ss, ws);
-              return "data:" === Gs.protocol || Us.has(Gs.origin) || Ps.has(Gs.href)
+            return Xr.every((Wr => {
+              const or = new URL(rr, Wr);
+              return "data:" === or.protocol || nr.has(or.origin) || Sr.has(or.href)
             }))
           } catch {
             return !1
           }
-        }(null !== (ws = null !== (Gs = null !== (us = null === ns || void 0 === ns ? void 0 : ns.doubleQuoted) && void 0 !== us ? us : null === ns || void 0 === ns ? void 0 : ns.singleQuoted) && void 0 !== Gs ? Gs : null === ns || void 0 === ns ? void 0 : ns.unquoted) && void 0 !== ws ? ws : "")
+        }(null !== (Wr = null !== (or = null !== (mr = null === xr || void 0 === xr ? void 0 : xr.doubleQuoted) && void 0 !== mr ? mr : null === xr || void 0 === xr ? void 0 : xr.singleQuoted) && void 0 !== or ? or : null === xr || void 0 === xr ? void 0 : xr.unquoted) && void 0 !== Wr ? Wr : "")
       }))
     }
 
-    function qs(ss) {
-      var ws, Gs, us, ns, Ks, bs, os;
-      const Zs = [...Object.values(null !== (ws = ss.textureOverrides) && void 0 !== ws ? ws : {}), ...Object.values(null !== (Gs = ss.modelOverrides) && void 0 !== Gs ? Gs : {})],
-        Us = [...Object.values(null !== (us = null === (ns = ss.customCss) || void 0 === ns ? void 0 : ns.fontFaces) && void 0 !== us ? us : {}), ...Object.values(null !== (Ks = null === (bs = ss.customCss) || void 0 === bs ? void 0 : bs.classStyles) && void 0 !== Ks ? Ks : {})].flatMap((ss => Object.values(null !== ss && void 0 !== ss ? ss : {})));
-      return !Zs.every(cs) || !Object.values(null !== (os = ss.skyBoxes) && void 0 !== os ? os : {}).every(Es) || Us.some((ss => "string" === typeof ss && xs(ss)))
+    function Br(rr) {
+      var Wr, or, mr, xr, dr, Rr, gr;
+      const Xr = [...Object.values(null !== (Wr = rr.textureOverrides) && void 0 !== Wr ? Wr : {}), ...Object.values(null !== (or = rr.modelOverrides) && void 0 !== or ? or : {})],
+        nr = [...Object.values(null !== (mr = null === (xr = rr.customCss) || void 0 === xr ? void 0 : xr.fontFaces) && void 0 !== mr ? mr : {}), ...Object.values(null !== (dr = null === (Rr = rr.customCss) || void 0 === Rr ? void 0 : Rr.classStyles) && void 0 !== dr ? dr : {})].flatMap((rr => Object.values(null !== rr && void 0 !== rr ? rr : {})));
+      return !Xr.every(Vr) || !Object.values(null !== (gr = rr.skyBoxes) && void 0 !== gr ? gr : {}).every(Zr) || nr.some((rr => "string" === typeof rr && Er(rr)))
     }
 
-    function ks(ss, ws) {
-      if (null === ss || "player" === ws || !qs(ss)) return ss;
-      const Gs = {
-        ...ss
+    function Nr(rr, Wr) {
+      if (null === rr || "player" === Wr || !Br(rr)) return rr;
+      const or = {
+        ...rr
       };
-      return ss.textureOverrides && (Gs.textureOverrides = Ms(ss.textureOverrides, cs, "texture")), ss.modelOverrides && (Gs.modelOverrides = Ms(ss.modelOverrides, cs, "model")), ss.skyBoxes && (Gs.skyBoxes = Ms(ss.skyBoxes, Es, "sky")), ss.customCss && (Gs.customCss = function(ss) {
-        const ws = ss => Ms(ss, (ss => "string" === typeof ss && !xs(ss)), "CSS"),
+      return rr.textureOverrides && (or.textureOverrides = zr(rr.textureOverrides, Vr, "texture")), rr.modelOverrides && (or.modelOverrides = zr(rr.modelOverrides, Vr, "model")), rr.skyBoxes && (or.skyBoxes = zr(rr.skyBoxes, Zr, "sky")), rr.customCss && (or.customCss = function(rr) {
+        const Wr = rr => zr(rr, (rr => "string" === typeof rr && !Er(rr)), "CSS"),
           {
-            fontFaces: Gs,
-            classStyles: us
-          } = Qs(ss) ? ss : {},
-          ns = {};
-        for (const [cs, Es] of Object.entries(Qs(us) ? us : {})) ns[cs] = ws(Es);
+            fontFaces: or,
+            classStyles: mr
+          } = Ur(rr) ? rr : {},
+          xr = {};
+        for (const [Vr, Zr] of Object.entries(Ur(mr) ? mr : {})) xr[Vr] = Wr(Zr);
         return {
-          fontFaces: (Array.isArray(Gs) ? Gs : []).map(ws),
-          classStyles: ns
+          fontFaces: (Array.isArray(or) ? or : []).map(Wr),
+          classStyles: xr
         }
-      }(ss.customCss)), Gs
+      }(rr.customCss)), or
     }
 
-    function Qs(ss) {
-      return "object" === typeof ss && null !== ss && !Array.isArray(ss)
+    function Ur(rr) {
+      return "object" === typeof rr && null !== rr && !Array.isArray(rr)
     }
 
-    function Ms(ss, ws, Gs) {
-      const us = Object.entries(Qs(ss) ? ss : {}),
-        ns = us.filter((ss => {
-          let [, Gs] = ss;
-          return !ws(Gs)
+    function zr(rr, Wr, or) {
+      const mr = Object.entries(Ur(rr) ? rr : {}),
+        xr = mr.filter((rr => {
+          let [, or] = rr;
+          return !Wr(or)
         }));
-      if (ns.length > 0) {
-        const ss = ns.map((ss => {
-          let [ws] = ss;
-          return ws
+      if (xr.length > 0) {
+        const rr = xr.map((rr => {
+          let [Wr] = rr;
+          return Wr
         }));
-        console.warn(`Ignoring a custom game texture pack's ${Gs} files that name another site: ${ss.join(", ")}`)
+        console.warn(`Ignoring a custom game texture pack's ${or} files that name another site: ${rr.join(", ")}`)
       }
-      return Object.fromEntries(us.filter((ss => {
-        let [, Gs] = ss;
-        return ws(Gs)
+      return Object.fromEntries(mr.filter((rr => {
+        let [, or] = rr;
+        return Wr(or)
       })))
     }
   },
-  58482: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      d: () => qs,
-      e: () => Cs,
-      g: () => ls
+  54251: (rr, Wr, or) => {
+    or.d(Wr, {
+      c: () => Br,
+      e: () => pr,
+      f: () => Dr
     });
-    var us = Gs(716),
-      ns = Gs(2667),
-      cs = Gs(5588),
-      Es = Gs(5600),
-      Ks = Gs(37549),
-      bs = Gs(37543),
-      os = Gs(58480),
-      Zs = Gs(45284),
-      Us = Gs(45269),
-      Ps = Gs(7326);
-    const xs = {
+    var mr = or(707),
+      xr = or(2670),
+      Vr = or(5593),
+      Zr = or(5606),
+      dr = or(37609),
+      Rr = or(37607),
+      gr = or(54249),
+      Xr = or(42208),
+      nr = or(42200),
+      Sr = or(7232);
+    const Er = {
       pack: null,
       gameSource: null
     };
-    class qs {
-      constructor(ss) {
-        this.host = ss, this.ready = void 0, this.state = xs, this.playerPack = null, this.onGamePack = !1, this.confirmGamePack = null, this.skippedKey = null, this.ownAnnouncements = new Set, this.listeners = new Map, this.ownListeners = new Set, this.changes = 0, this.picks = 0, this.playerPicked = !1, this.ownChanges = 0, this.SP = !1, (0, Es.l)(), this.ready = this.readStored()
+    class Br {
+      constructor(rr) {
+        this.host = rr, this.ready = void 0, this.state = Er, this.playerPack = null, this.onGamePack = !1, this.confirmGamePack = null, this.skippedKey = null, this.ownAnnouncements = new Set, this.listeners = new Map, this.ownListeners = new Set, this.changes = 0, this.picks = 0, this.playerPicked = !1, this.ownChanges = 0, this.wE = !1, (0, Zr.n)(), this.ready = this.readStored()
       }
-      readyWithin(ss) {
-        return Promise.race([this.ready, new Promise((ws => {
-          setTimeout(ws, ss)
+      readyWithin(rr) {
+        return Promise.race([this.ready, new Promise((Wr => {
+          setTimeout(Wr, rr)
         }))])
       }
       current() {
@@ -198,122 +198,122 @@ export const modules = {
           gameSource: null
         }
       }
-      onPlayerPackChange(ss) {
-        return this.ownListeners.add(ss), () => {
-          this.ownListeners.delete(ss)
+      onPlayerPackChange(rr) {
+        return this.ownListeners.add(rr), () => {
+          this.ownListeners.delete(rr)
         }
       }
-      isUsingCustomGameTexturePack(ss) {
-        return (0, Us.f)(this.state, ss)
+      isUsingCustomGameTexturePack(rr) {
+        return (0, nr.c)(this.state, rr)
       }
-      setGamePackConfirm(ss) {
-        this.confirmGamePack = ss
+      setGamePackConfirm(rr) {
+        this.confirmGamePack = rr
       }
-      subscribe(ss) {
-        return this.listeners.set(ss, null), this.ready.then((() => {
-          this.deliver(ss)
+      subscribe(rr) {
+        return this.listeners.set(rr, null), this.ready.then((() => {
+          this.deliver(rr)
         })), () => {
-          this.listeners.delete(ss)
+          this.listeners.delete(rr)
         }
       }
-      async setPlayerPack(ss) {
-        const ws = Qs(ss) ? null : ss;
-        this.picks++, this.playerPicked = !0, this.ownChanges++, this.setOwn(ws), this.change({
-          pack: ws,
+      async setPlayerPack(rr) {
+        const Wr = Ur(rr) ? null : rr;
+        this.picks++, this.playerPicked = !0, this.ownChanges++, this.setOwn(Wr), this.change({
+          pack: Wr,
           gameSource: null
         }, !1);
-        const Gs = await this.storePlayerPack(ws);
-        return Gs && this.announce(), Gs
+        const or = await this.storePlayerPack(Wr);
+        return or && this.announce(), or
       }
-      async packForGame(ss, ws, Gs) {
-        let ns = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !0;
-        await this.readyWithin(Math.max(0, (null !== Gs && void 0 !== Gs ? Gs : performance.now() + Zs.e) - performance.now()));
-        const cs = ++this.picks,
-          Es = () => this.SP || this.picks !== cs || !ns(),
-          Ks = () => {
-            this.SP || this.picks !== cs || ns() || this.usePlayerPack()
+      async packForGame(rr, Wr, or) {
+        let xr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !0;
+        await this.readyWithin(Math.max(0, (null !== or && void 0 !== or ? or : performance.now() + Xr.b) - performance.now()));
+        const Vr = ++this.picks,
+          Zr = () => this.wE || this.picks !== Vr || !xr(),
+          dr = () => {
+            this.wE || this.picks !== Vr || xr() || this.usePlayerPack()
           },
-          bs = (0, us.l)(ss) ? (0, us.o)(ss) : null;
-        if (null === bs) return void this.usePlayerPack();
-        let Us = null,
-          xs = null;
-        const qs = function(ss) {
-          let ws;
-          const Gs = new Promise(((Gs, us) => {
-            ws = setTimeout((() => {
-              us(new Error(`no answer in ${ss} ms`))
-            }), ss)
+          Rr = (0, mr.l)(rr) ? (0, mr.n)(rr) : null;
+        if (null === Rr) return void this.usePlayerPack();
+        let nr = null,
+          Er = null;
+        const Br = function(rr) {
+          let Wr;
+          const or = new Promise(((or, mr) => {
+            Wr = setTimeout((() => {
+              mr(new Error(`no answer in ${rr} ms`))
+            }), rr)
           }));
-          return Gs.catch((() => {})), {
-            passed: Gs,
+          return or.catch((() => {})), {
+            passed: or,
             clear: () => {
-              clearTimeout(ws)
+              clearTimeout(Wr)
             }
           }
         }(2e4);
         try {
-          const ss = await Promise.race([ws.packKey(bs), qs.passed]);
-          if (null !== ss && this.onGamePack && this.state.gameSource === ss) return void Ks();
-          if (null !== ss && ss === this.skippedKey) return void(this.SP || this.picks !== cs || this.usePlayerPack());
-          Us = null === ss ? null : await Promise.race([ks(bs, ss, ws), qs.passed])
-        } catch (ls) {
-          const ss = !this.SP && this.picks === cs && this.holdsOtherGamePack(bs);
-          this.host.warn(`the texture pack of ${bs} didn't load: ${ss?"the player's own shows":"the pack in play stays"}`, ls), ss && this.usePlayerPack(), Ks(), xs = {
-            error: ls
+          const rr = await Promise.race([Wr.packKey(Rr), Br.passed]);
+          if (null !== rr && this.onGamePack && this.state.gameSource === rr) return void dr();
+          if (null !== rr && rr === this.skippedKey) return void(this.wE || this.picks !== Vr || this.usePlayerPack());
+          nr = null === rr ? null : await Promise.race([Nr(Rr, rr, Wr), Br.passed])
+        } catch (Dr) {
+          const rr = !this.wE && this.picks === Vr && this.holdsOtherGamePack(Rr);
+          this.host.warn(`the texture pack of ${Rr} didn't load: ${rr?"the player's own shows":"the pack in play stays"}`, Dr), rr && this.usePlayerPack(), dr(), Er = {
+            error: Dr
           }
         } finally {
-          qs.clear()
+          Br.clear()
         }
-        if (null !== xs) return void(Es() || this.isUsingCustomGameTexturePack(bs) || !await this.retryAfterFailure(bs, xs.error) || Es() || await this.packForGame(ss, ws, void 0, ns));
-        if (Es()) return void Ks();
-        null !== Us && (0, os.k)(Us.pack) && (this.host.warn(`the texture pack of ${bs} names files on other sites: the player's own shows`, null), Us = null);
-        const Qs = null !== Us && null !== this.playerPack && (0, Ps.b)(Us.pack, this.playerPack),
-          Ms = null === Us || Qs || await this.confirmed(Us.pack, bs) ? null : Us.key;
-        Es() ? Ks() : (null !== Ms && (this.skippedKey = Ms, Us = null), null === Us ? this.usePlayerPack() : (this.onGamePack = !0, this.change({
-          pack: Us.pack,
-          gameSource: Us.key
+        if (null !== Er) return void(Zr() || this.isUsingCustomGameTexturePack(Rr) || !await this.retryAfterFailure(Rr, Er.error) || Zr() || await this.packForGame(rr, Wr, void 0, xr));
+        if (Zr()) return void dr();
+        null !== nr && (0, gr.k)(nr.pack) && (this.host.warn(`the texture pack of ${Rr} names files on other sites: the player's own shows`, null), nr = null);
+        const Ur = null !== nr && null !== this.playerPack && (0, Sr.b)(nr.pack, this.playerPack),
+          zr = null === nr || Ur || await this.confirmed(nr.pack, Rr) ? null : nr.key;
+        Zr() ? dr() : (null !== zr && (this.skippedKey = zr, nr = null), null === nr ? this.usePlayerPack() : (this.onGamePack = !0, this.change({
+          pack: nr.pack,
+          gameSource: nr.key
         }, !0)))
       }
       endGamePack() {
         this.picks++, this.usePlayerPack()
       }
-      holdsOtherGamePack(ss) {
-        return this.onGamePack && "" !== this.state.gameSource && !this.isUsingCustomGameTexturePack(ss)
+      holdsOtherGamePack(rr) {
+        return this.onGamePack && "" !== this.state.gameSource && !this.isUsingCustomGameTexturePack(rr)
       }
-      async confirmed(ss, ws) {
-        const Gs = this.confirmGamePack;
-        if (null === Gs) return !0;
+      async confirmed(rr, Wr) {
+        const or = this.confirmGamePack;
+        if (null === or) return !0;
         try {
-          return await Gs(ss, ws)
-        } catch (us) {
-          return this.host.warn(`the texture pack prompt of ${ws} failed: the pack is skipped`, us), !1
+          return await or(rr, Wr)
+        } catch (mr) {
+          return this.host.warn(`the texture pack prompt of ${Wr} failed: the pack is skipped`, mr), !1
         }
       }
-      async retryAfterFailure(ss, ws) {
-        var Gs;
-        const us = null === (Gs = this.confirmGamePack) || void 0 === Gs ? void 0 : Gs.failed;
-        if (void 0 === us) return !1;
+      async retryAfterFailure(rr, Wr) {
+        var or;
+        const mr = null === (or = this.confirmGamePack) || void 0 === or ? void 0 : or.failed;
+        if (void 0 === mr) return !1;
         try {
-          return await us(ss, ws)
-        } catch (ws) {
-          return this.host.warn(`the texture pack failure prompt of ${ss} failed: the pack is skipped`, ws), !1
+          return await mr(rr, Wr)
+        } catch (Wr) {
+          return this.host.warn(`the texture pack failure prompt of ${rr} failed: the pack is skipped`, Wr), !1
         }
       }
       async readPlayerPack() {
-        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-        if (null !== ss && this.ownAnnouncements.delete(ss)) return;
+        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+        if (null !== rr && this.ownAnnouncements.delete(rr)) return;
         await this.ready;
-        const ws = this.ownChanges;
-        let Gs;
+        const Wr = this.ownChanges;
+        let or;
         try {
-          Gs = await this.host.store.getItem(Es.b, !0)
-        } catch (ns) {
-          return void this.host.warn("the stored texture pack didn't read again: the pack in play stays", ns)
+          or = await this.host.store.getItem(Zr.b, !0)
+        } catch (xr) {
+          return void this.host.warn("the stored texture pack didn't read again: the pack in play stays", xr)
         }
-        if (this.SP || this.ownChanges !== ws) return;
-        const us = Ms(Gs);
-        (0, Ps.f)(us, this.playerPack) || (this.ownChanges++, this.setOwn(us), this.onGamePack || this.change({
-          pack: us,
+        if (this.wE || this.ownChanges !== Wr) return;
+        const mr = zr(or);
+        (0, Sr.c)(mr, this.playerPack) || (this.ownChanges++, this.setOwn(mr), this.onGamePack || this.change({
+          pack: mr,
           gameSource: null
         }, !1))
       }
@@ -321,68 +321,68 @@ export const modules = {
         this.picks++
       }
       dispose() {
-        this.SP = !0, this.listeners.clear()
+        this.wE = !0, this.listeners.clear()
       }
       async readStored() {
         const {
-          store: ss,
-          warn: ws
+          store: rr,
+          warn: Wr
         } = this.host;
-        await Promise.all([!1 === this.host.oneShot ? void 0 : (0, bs.f)(ss, !0, (ss => {
-          ws("the custom game's texture pack wasn't removed from storage", ss)
-        })).then((ss => {
-          this.takeOneShot(ss)
-        }), (ss => {
-          ws("the custom game's texture pack didn't read: the player's own shows", ss)
-        })), ss.getItem(Es.b, !0).then((ss => {
-          this.takeStoredOwn(ss)
-        }), (ss => {
-          ws("the stored texture pack didn't read: the default pack shows", ss), this.takeStoredOwn(null)
+        await Promise.all([!1 === this.host.oneShot ? void 0 : (0, Rr.f)(rr, !0, (rr => {
+          Wr("the custom game's texture pack wasn't removed from storage", rr)
+        })).then((rr => {
+          this.takeOneShot(rr)
+        }), (rr => {
+          Wr("the custom game's texture pack didn't read: the player's own shows", rr)
+        })), rr.getItem(Zr.b, !0).then((rr => {
+          this.takeStoredOwn(rr)
+        }), (rr => {
+          Wr("the stored texture pack didn't read: the default pack shows", rr), this.takeStoredOwn(null)
         }))]), this.update()
       }
-      takeOneShot(ss) {
-        var ws;
-        null === ss || this.SP || this.changes > 0 || this.picks > 0 || ((0, os.k)(ss.pack) ? this.host.warn("the custom game's texture pack names files on other sites: the player's own shows", null) : (this.onGamePack = !0, this.state = {
-          pack: ss.pack,
-          gameSource: null !== (ws = ss.source) && void 0 !== ws ? ws : ""
+      takeOneShot(rr) {
+        var Wr;
+        null === rr || this.wE || this.changes > 0 || this.picks > 0 || ((0, gr.k)(rr.pack) ? this.host.warn("the custom game's texture pack names files on other sites: the player's own shows", null) : (this.onGamePack = !0, this.state = {
+          pack: rr.pack,
+          gameSource: null !== (Wr = rr.source) && void 0 !== Wr ? Wr : ""
         }))
       }
-      takeStoredOwn(ss) {
-        if (this.playerPicked || this.SP) return;
-        if (this.ownChanges++, this.setOwn(Ms(ss)), this.onGamePack) return;
-        const ws = {
+      takeStoredOwn(rr) {
+        if (this.playerPicked || this.wE) return;
+        if (this.ownChanges++, this.setOwn(zr(rr)), this.onGamePack) return;
+        const Wr = {
           pack: this.playerPack,
           gameSource: null
         };
-        0 === this.changes ? this.state = ws : this.change(ws, !1)
+        0 === this.changes ? this.state = Wr : this.change(Wr, !1)
       }
       async update() {
-        const ss = this.playerPack,
-          ws = null === ss || void 0 === ss ? void 0 : ss.metaData.id;
-        if (!ss || !ws || !this.host.fetchLatest || ws === ns.e || ws === ns.r.CUSTOM) return;
-        const Gs = ns.v[ws];
-        if (void 0 === Gs || ss.metaData.version >= Gs) return;
-        let us;
+        const rr = this.playerPack,
+          Wr = null === rr || void 0 === rr ? void 0 : rr.metaData.id;
+        if (!rr || !Wr || !this.host.fetchLatest || Wr === xr.d || Wr === xr.p.CUSTOM) return;
+        const or = xr.q[Wr];
+        if (void 0 === or || rr.metaData.version >= or) return;
+        let mr;
         try {
-          us = Ms(await this.host.fetchLatest(ws))
-        } catch (cs) {
-          return void this.host.warn(`texture pack ${ws} didn't update to version ${Gs}`, cs)
+          mr = zr(await this.host.fetchLatest(Wr))
+        } catch (Vr) {
+          return void this.host.warn(`texture pack ${Wr} didn't update to version ${or}`, Vr)
         }
-        null === us || this.SP || this.playerPack !== ss || (this.ownChanges++, this.setOwn(us), this.onGamePack || this.change({
-          pack: us,
+        null === mr || this.wE || this.playerPack !== rr || (this.ownChanges++, this.setOwn(mr), this.onGamePack || this.change({
+          pack: mr,
           gameSource: null
-        }, !1), await this.storePlayerPack(us) && this.announce())
+        }, !1), await this.storePlayerPack(mr) && this.announce())
       }
       announce() {
-        const ss = (0, Ks.e)();
-        null !== ss && this.ownAnnouncements.add(ss)
+        const rr = (0, dr.b)();
+        null !== rr && this.ownAnnouncements.add(rr)
       }
-      setOwn(ss) {
-        this.playerPack = ss;
-        for (const Gs of [...this.ownListeners]) try {
-          Gs()
-        } catch (ws) {
-          this.host.warn("a texture pack listener threw", ws)
+      setOwn(rr) {
+        this.playerPack = rr;
+        for (const or of [...this.ownListeners]) try {
+          or()
+        } catch (Wr) {
+          this.host.warn("a texture pack listener threw", Wr)
         }
       }
       usePlayerPack() {
@@ -391,72 +391,72 @@ export const modules = {
           gameSource: null
         }, !1)
       }
-      async storePlayerPack(ss) {
+      async storePlayerPack(rr) {
         try {
-          return null === ss ? (await this.host.store.removeItem(Es.b), !0) : await this.host.store.setItem(Es.b, ss)
-        } catch (ws) {
-          return this.host.warn("the texture pack wasn't stored: it shows until the page reloads", ws), !1
+          return null === rr ? (await this.host.store.removeItem(Zr.b), !0) : await this.host.store.setItem(Zr.b, rr)
+        } catch (Wr) {
+          return this.host.warn("the texture pack wasn't stored: it shows until the page reloads", Wr), !1
         }
       }
-      change(ss, ws) {
-        if (!this.SP) {
-          this.changes++, this.onGamePack = ws, this.state = ss;
-          for (const ss of [...this.listeners.keys()]) this.deliver(ss)
+      change(rr, Wr) {
+        if (!this.wE) {
+          this.changes++, this.onGamePack = Wr, this.state = rr;
+          for (const rr of [...this.listeners.keys()]) this.deliver(rr)
         }
       }
-      deliver(ss) {
-        if (!this.SP && this.listeners.has(ss) && this.listeners.get(ss) !== this.state) {
-          this.listeners.set(ss, this.state);
+      deliver(rr) {
+        if (!this.wE && this.listeners.has(rr) && this.listeners.get(rr) !== this.state) {
+          this.listeners.set(rr, this.state);
           try {
-            ss(this.state)
-          } catch (ws) {
-            this.host.warn("a texture pack listener threw", ws)
+            rr(this.state)
+          } catch (Wr) {
+            this.host.warn("a texture pack listener threw", Wr)
           }
         }
       }
     }
-    async function ks(ss, ws, Gs) {
-      const us = (0, bs.e)(await Gs.fetchPack(ws));
-      if (null !== us) return {
-        pack: us,
-        key: ws
+    async function Nr(rr, Wr, or) {
+      const mr = (0, Rr.d)(await or.fetchPack(Wr));
+      if (null !== mr) return {
+        pack: mr,
+        key: Wr
       };
-      const ns = await Gs.packKey(ss);
-      if (null === ns) return null;
-      const cs = (0, bs.e)(await Gs.fetchPack(ns));
-      if (null === cs) throw new Error(`no texture pack at ${ns}`);
+      const xr = await or.packKey(rr);
+      if (null === xr) return null;
+      const Vr = (0, Rr.d)(await or.fetchPack(xr));
+      if (null === Vr) throw new Error(`no texture pack at ${xr}`);
       return {
-        pack: cs,
-        key: ns
+        pack: Vr,
+        key: xr
       }
     }
 
-    function Qs(ss) {
-      return null === ss || ss.metaData.id === ns.e
+    function Ur(rr) {
+      return null === rr || rr.metaData.id === xr.d
     }
 
-    function Ms(ss) {
-      const ws = (0, bs.e)(ss);
-      return Qs(ws) ? null : ws
+    function zr(rr) {
+      const Wr = (0, Rr.d)(rr);
+      return Ur(Wr) ? null : Wr
     }
-    async function ls(ss) {
-      let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : cs.e;
-      if (null === ss.pack) return null;
+    async function Dr(rr) {
+      let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Vr.c;
+      if (null === rr.pack) return null;
       const {
-        packAssets: us
-      } = await Promise.all([Gs.e(267), Gs.e(58)]).then((() => Gs(68442)));
-      return us(ss, ws)
+        packAssets: mr
+      } = await Promise.all([or.e(267), or.e(59)]).then((() => or(64773)));
+      return mr(rr, Wr)
     }
 
-    function Cs(ss) {
-      const ws = (0, Es.t)();
-      return null === ws ? () => {} : (ws.onmessage = ws => {
-        ss.readPlayerPack((0, Ks.i)(ws.data))
+    function pr(rr) {
+      const Wr = (0, Zr.t)();
+      return null === Wr ? () => {} : (Wr.onmessage = Wr => {
+        rr.readPlayerPack((0, dr.e)(Wr.data))
       }, () => {
-        ws.close()
+        Wr.close()
       })
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const rr in modules) Object.freeze(modules[rr]);

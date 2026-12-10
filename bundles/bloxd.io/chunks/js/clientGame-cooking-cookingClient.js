@@ -1,26 +1,26 @@
-export const id = 18;
-export const ids = [18];
+export const id = 19;
+export const ids = [19];
 export const modules = {
-  43587: (ss, ws, Gs) => {
-    Gs.r(ws), Gs.d(ws, {
-      default: () => ns
+  64270: (rr, Wr, or) => {
+    or.r(Wr), or.d(Wr, {
+      default: () => xr
     });
-    const us = [
+    const mr = [
         [25, 8, 56],
         [25, 8, 54]
       ],
-      ns = function(ss, ws, Gs) {
-        let ns;
+      xr = function(rr, Wr, or) {
+        let xr;
         return {
-          onCreate: ss => {
-            ns = ss
+          onCreate: rr => {
+            xr = rr
           },
-          onPlayerAltAction: (ss, ws, Gs, cs, Es, Ks) => {
-            us.some((ss => ss[0] === ws && ss[2] === cs)) && ns.openShop(ss, !1)
+          onPlayerAltAction: (rr, Wr, or, Vr, Zr, dr) => {
+            mr.some((rr => rr[0] === Wr && rr[2] === Vr)) && xr.openShop(rr, !1)
           }
         }
       }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const rr in modules) Object.freeze(modules[rr]);

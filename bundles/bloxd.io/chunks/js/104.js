@@ -1,422 +1,503 @@
 export const id = 104;
 export const ids = [104];
 export const modules = {
-  6967: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      c: () => Ks,
-      f: () => bs,
-      j: () => Ps,
-      l: () => Es,
-      o: () => xs,
-      s: () => qs
+  6820: (rr, Wr, or) => {
+    or.d(Wr, {
+      d: () => Uo,
+      h: () => ro,
+      j: () => iW,
+      k: () => hW,
+      n: () => No,
+      p: () => Bo,
+      t: () => vW
     });
-    var us = Gs(1593),
-      ns = Gs(6974);
-    const cs = "skyblock_hub";
-
-    function Es() {
-      var ss;
-      const ws = (0, us.b)();
-      return ws.gameNameWithVariation !== cs || null === ws.websocketUrl ? null : `${ws.websocketUrl} ${null!==(ss=ws.lobbyName)&&void 0!==ss?ss:""}`
-    }
-    const Ks = new Map([
-        ["richest", "rich"],
-        ["skill_level_v2_foraging", "forag"],
-        ["skill_level_v2_combat", "combat"],
-        ["skill_level_v2_mining", "mining"],
-        ["skill_level_v2_farming", "farm"],
-        ["skill_level_v2_fishing", "fish"]
-      ]),
-      bs = "other",
-      os = new Map;
-    let Zs = null,
-      Us = new Map;
-
-    function Ps() {
-      os.clear(), Zs = null
-    }
-
-    function xs(ss, ws, Gs, us) {
-      var cs, Ps;
-      const xs = Es();
-      if (null === xs) return;
-      xs !== Zs && (os.clear(), Zs = xs);
-      const qs = (0, ns.n)(ss, {}),
-        ks = "string" === typeof qs.opts ? qs.opts : null,
-        Qs = "string" === typeof qs.top ? qs.top : null,
-        Ms = JSON.stringify(null !== (cs = qs.around) && void 0 !== cs ? cs : null),
-        ls = function(ss) {
-          var ws;
-          const Gs = null === (ws = (0, ns.n)(ss, null)) || void 0 === ws ? void 0 : ws.leaderboard;
-          return "string" === typeof Gs ? Gs : ""
-        }(ks),
-        Cs = null !== (Ps = Ks.get(ls)) && void 0 !== Ps ? Ps : bs;
-      let ms = Us.get(Cs);
-      void 0 === ms && (ms = {
-        rasters: 0,
-        first: 0,
-        same: 0,
-        top: 0,
-        around: 0,
-        opts: 0,
-        pixels: 0,
-        ms: 0
-      }, Us.set(Cs, ms)), ms.rasters++, ms.pixels += ws * Gs, ms.ms += us;
-      const gs = os.get(ls);
-      void 0 === gs ? ms.first++ : gs.text === ss ? ms.same++ : gs.top !== Qs ? ms.top++ : gs.around !== Ms ? ms.around++ : ms.opts++, os.set(ls, {
-        text: ss,
-        top: Qs,
-        around: Ms
-      })
-    }
-
-    function qs() {
-      const ss = Us;
-      return Us = new Map, ss
-    }
-  },
-  39631: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      c: () => us
-    });
-    const us = {
-      Nametag: 1,
-      MultilineText: 2,
-      Board: 3,
-      Leaderboard: 4
-    }
-  },
-  39638: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      c: () => Ys,
-      e: () => Hs,
-      f: () => Ss
-    });
-    var us = Gs(39731),
-      ns = Gs(6967),
-      cs = Gs(2745),
-      Es = Gs(39644),
-      Ks = Gs(39652),
-      bs = Gs(39658);
-
-    function os(ss, ws, Gs) {
-      const us = "object" === typeof ss && null !== ss ? ss : {},
-        ns = function(ss, ws, Gs) {
-          if (!Array.isArray(ss) || 0 === ss.length) return [];
-          const us = [{
-            width: 0,
-            height: 0,
-            y: 0,
-            items: []
-          }];
-          for (const cs of (0, bs.g)(ss, bs.c.DEFAULT_FONT_SIZE, Gs)) {
-            if ("text" !== cs.kind) {
-              us[us.length - 1].items.push({
-                content: cs,
-                chars: 1,
-                size: {
-                  x: 0,
-                  width: 0
-                }
-              });
-              continue
-            }
-            if (0 === cs.text.length) continue;
-            const ss = us[us.length - 1].items.reduce(((ss, ws) => ss + ("text" === ws.content.kind ? (0, Ks.b)(ws.content.text) : ws.chars)), 0);
-            (0, Ks.f)(cs.text, ss).forEach(((ss, ws) => {
-              ws > 0 && us.push({
-                width: 0,
-                height: 0,
-                y: 0,
-                items: []
-              }), ss.length > 0 && us[us.length - 1].items.push({
-                content: {
-                  ...cs,
-                  text: ss
-                },
-                chars: ss.length,
-                size: {
-                  x: 0,
-                  width: 0
-                }
-              })
-            }))
-          }
-          let ns = bs.c.VERTICAL_PADDING / 2;
-          for (const cs of us) {
-            if (0 === cs.items.length) continue;
-            const {
-              width: ss,
-              height: us,
-              sizes: Es
-            } = (0, bs.e)(cs.items.map((ss => ss.content)), ws, Gs);
-            cs.items.forEach(((ss, ws) => {
-              ss.size = Es[ws]
-            })), cs.width = ss, cs.height = us, cs.y = ns, ns += us + bs.c.LINE_SPACING
-          }
-          return us
-        }(us.content, ws, Gs);
-      let cs = 0,
-        Es = bs.c.VERTICAL_PADDING,
-        os = 0;
-      for (const Ks of ns) {
-        cs = Math.max(cs, Ks.width + 2 * bs.c.HORIZONTAL_PADDING), Es += Ks.height + bs.c.LINE_SPACING;
-        for (const ss of Ks.items) os += ss.chars
-      }
-      const Zs = "string" === typeof us.backgroundColor ? us.backgroundColor : "#22283b";
-      return {
-        width: cs,
-        height: Es,
-        chars: os,
-        draw: (ss, ws) => {
-          const us = [];
-          if (ss.fillStyle = Zs, ss.fillRect(0, 0, cs, Es), null === ws)
-            for (const cs of ns) cs.items.length > 0 && (0, bs.n)(cs.items.map((ss => ss.content)), 0, cs.y, cs.height, ss, Gs, us);
-          else {
-            let cs = 0;
-            for (const Es of ns)
-              for (const ns of Es.items) {
-                if (cs >= ws) break;
-                const Ks = "text" === ns.content.kind ? {
-                  ...ns.content,
-                  text: ns.content.text.substring(0, ws - cs)
-                } : ns.content;
-                (0, bs.m)(Ks, ns.size.x, Es.y, Es.height, ss, Gs, us, ns.size.width), cs += ns.chars
-              }
-          }(0, bs.i)(us, ss)
-        }
-      }
-    }
-    var Zs = Gs(39672),
-      Us = Gs(39726);
-    const Ps = 256,
-      xs = 1024,
-      qs = {
-        width: 1,
-        height: 7 / 8
-      };
-    var ks = Gs(6974);
-    const Qs = {
-      leaderboard: ""
-    };
-    var Ms = Gs(39735),
-      ls = Gs(39631);
-    const Cs = 2048,
-      ms = 256,
-      gs = 10,
-      rs = 4,
-      Ds = 65536,
-      ys = new TextDecoder;
-    let Fs = Ms.u,
-      zs = -1;
-    const Os = new Map,
-      Is = new Map;
-    let es = 0;
-    const Bs = new TextEncoder;
-
-    function Hs(ss, ws) {
-      const Gs = Bs.encode(JSON.stringify(ws)),
-        us = new Uint8Array(Gs.length + 1);
-      return us[0] = ss, us.set(Gs, 1), us
-    }
-    const Ts = {
-        name: "Ag",
-        info: null,
-        colour: "default",
-        ranks: [],
-        effects: [],
-        health: .5,
-        YE: null,
-        hideNameSeed: null
-      },
-      hs = [Hs(ls.c.Nametag, Ts), Hs(ls.c.Nametag, {
-        ...Ts,
-        info: {
-          content: [{
-            str: "Ag"
-          }],
-          subtitle: ["Ag"]
-        }
-      }), Hs(ls.c.MultilineText, {
-        box: {
-          content: ["Ag"]
-        },
-        shown: null
-      }), ...us.c.map(((ss, ws) => Hs(ls.c.Board, {
-        shared: {
-          text: "Ag",
-          textSize: ws
-        },
-        w: 0,
-        h: 0
-      })))];
-
-    function Ss(ss) {
-      Ms.n.load().then((() => {
-        if (ss()) return;
-        const ws = "undefined" === typeof document ? (0, Es.i)(1, 1, {
-          willReadFrequently: !0
-        }) : document.createElement("canvas").getContext("2d", {
-          willReadFrequently: !0
-        });
-        var Gs;
-        ws && (Gs = ws.canvas, hs.map((ss => Ys(ss, Gs))))
-      }))
-    }
-    let ts = Ms.A;
-
-    function Rs() {
-      Os.clear(), Is.clear()
-    }
-
-    function Ws(ss, ws) {
-      const Gs = ss.get(ws);
-      return void 0 !== Gs && (ss.delete(ws), ss.set(ws, Gs)), Gs
-    }
-
-    function Vs(ss, ws, Gs) {
-      ss.set(ws, Gs), ss.size > ms && ss.delete(ss.keys().next().value)
-    }
-
-    function Ls(ss, ws, Gs) {
-      if (ss === ls.c.Nametag) {
-        let ss = Ws(Os, ws);
-        return void 0 === ss && (ss = (0, Zs.e)(JSON.parse(ws), Gs, Fs), Vs(Os, ws, ss)), ss
-      }
-      if (ss === ls.c.MultilineText) {
-        var ns;
-        const ss = JSON.parse(ws),
-          us = JSON.stringify(null !== (ns = ss.box) && void 0 !== ns ? ns : null),
-          cs = "number" === typeof ss.shown ? ss.shown : null;
-        let Es = Ws(Is, us);
-        void 0 === Es && (Es = os(ss.box, Gs, Fs), Vs(Is, us, Es));
-        const Ks = null === cs ? null : Math.min(Math.max(0, Math.floor(cs)), Es.chars),
-          bs = Es;
-        return {
-          width: bs.width,
-          height: bs.height,
-          draw: ss => {
-            bs.draw(ss, Ks)
-          }
-        }
-      }
-      if (ss === ls.c.Board) return function(ss, ws) {
-        var Gs;
-        if (!ws.canSeePlayerWrittenText) return null;
-        const {
-          shared: ns,
-          w: cs = 0,
-          h: Es = 0
-        } = ss, Ks = !cs;
-        let bs;
-        if (Ks) {
-          var os, Zs;
-          bs = null !== (os = null === ns || void 0 === ns || null === (Zs = ns.text) || void 0 === Zs ? void 0 : Zs.toString()) && void 0 !== os ? os : ""
-        } else {
-          if ("string" !== typeof(null === ns || void 0 === ns ? void 0 : ns.text)) return null;
-          bs = ns.text
-        }
-        if ("" === bs.trim()) return null;
-        const ks = null !== (Gs = null === ns || void 0 === ns ? void 0 : ns.textSize) && void 0 !== Gs ? Gs : 0,
-          Qs = us.c[ks].ingameFontSize;
-        let Ms = qs,
-          ls = Ps;
-        Ks || (bs = (0, us.k)(bs, ks, cs, Es), Ms = (0, us.s)(cs, Es), ls = Math.min(Ps, xs / Math.max(Ms.width, Ms.height)));
-        const Cs = Math.round(ls * Ms.width),
-          ms = Math.round(ls * Ms.height),
-          gs = ls / Ps;
-        return {
-          width: Cs,
-          height: ms,
-          draw: ss => {
-            Us.c.fontSize = Qs * gs, Us.c.fontWeight = "bold", Us.c.font = "'Jetbrains Mono', monospace", Us.c.drawText(ss, bs, 0, (-10 - 7 * ks) * gs, Cs, ms)
-          }
-        }
-      }(JSON.parse(ws), Fs);
-      if (ss === ls.c.Leaderboard) return function(ss, ws, Gs) {
-        var us;
-        const ns = (0, ks.n)(ss.opts, Qs),
-          cs = (0, ks.h)(ns, Gs),
-          Es = {
-            top: (0, ks.l)(ns, (0, ks.o)(ss.top)),
-            around: null !== (us = ss.around) && void 0 !== us ? us : null,
-            showPlayerText: ws.canSeePlayerWrittenText,
-            localPlayerDbId: ws.localPlayerDbId
-          };
-        return {
-          width: cs.pixelWidth,
-          height: cs.pixelHeight,
-          draw: ss => {
-            const {
-              a: ws,
-              d: Gs
-            } = ss.getTransform();
-            (0, ks.d)(ss, Math.round(cs.pixelWidth * ws), Math.round(cs.pixelHeight * Gs), cs, ns, Es)
-          }
-        }
-      }(JSON.parse(ws), Fs, Cs);
-      throw new Error(`unknown text plane kind ${ss}`)
-    }
-
-    function ps(ss, ws) {
-      es < gs && (es++, console.warn(`[bloxd-wasm-client] ${ss}`, ws))
-    }
-    const vs = 2 ** Math.floor(Math.log2(Cs));
-
-    function Ys(ss, ws) {
-      let Gs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        us = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+    var mr = or(3042);
+    const xr = Function.prototype.toString,
+      Vr = RegExp.prototype.exec,
+      Zr = Reflect.apply,
+      dr = Function.prototype.call,
+      Rr = Function.prototype.apply,
+      gr = Function.prototype.bind,
+      Xr = Object.defineProperty,
+      nr = Uint8Array;
+    let Sr, Er;
+    try {
+      Sr = globalThis.crypto, Er = void 0 === Sr || null === Sr ? void 0 : Sr.getRandomValues
+    } catch {}
+    const Br = "bloxdBindApply";
+    let Nr;
+    try {
+      const rr = dr;
+      Xr(rr, Br, {
+        __proto__: null,
+        value: gr,
+        configurable: !0
+      });
       try {
-        if (ss.length < 2) return [0, 0];
-        const bs = (0, Es.e)(ws);
-        if (!bs) return [0, 0];
-        const os = ts();
-        os !== zs && (zs = os, Rs());
-        const [Zs] = ss, Us = ys.decode(ss.subarray(1));
-        Zs !== ls.c.Board && Zs !== ls.c.Leaderboard || (Fs.boardDrawn(Us, Zs === ls.c.Leaderboard), Fs.canSeePlayerWrittenText && Fs.glyphsShown(Us));
-        const Ps = Zs === ls.c.Leaderboard && (0, cs.p)("boards") ? performance.now() : null;
-        let xs;
-        bs.save();
-        try {
-          xs = Ls(Zs, Us, bs)
-        } finally {
-          bs.restore()
-        }
-        if (null === xs || !(xs.width > 0 && xs.height > 0)) return [0, 0];
-        const qs = Math.min(1, Cs / xs.width, Cs / xs.height),
-          ks = ss => us ? function(ss) {
-            const ws = 2 ** Math.ceil(Math.log2(ss));
-            return Math.min(vs, ws - ss > ss - ws / 2 ? ws / 2 : ws)
-          }(ss) : Math.min(Cs, Math.ceil(ss * qs)),
-          [Qs, Ms] = [ks(xs.width), ks(xs.height)];
-        ! function(ss, ws, Gs, us, ns) {
-          const cs = Math.max(ss.width, Gs),
-            Es = Math.max(ss.height, us),
-            Ks = ns || cs * Es > Math.max(rs * Gs * us, Ds),
-            [bs, os] = Ks ? [Gs, us] : [cs, Es];
-          bs === ss.width && os === ss.height ? ws.clearRect(0, 0, bs, os) : (ss.width = bs, ss.height = os)
-        }(ws, bs, Qs, Ms, Gs), bs.save();
-        try {
-          const [ss, ws] = us ? [Qs / xs.width, Ms / xs.height] : [qs, qs];
-          1 === ss && 1 === ws || bs.scale(ss, ws), xs.draw(bs)
-        } finally {
-          bs.restore()
-        }
-        if (null !== Ps) try {
-          (0, ns.o)(Us, Qs, Ms, performance.now() - Ps)
-        } catch (Ks) {
-          ps("could not count a leaderboard raster", Ks)
-        }
-        return [Qs, Ms]
-      } catch (Ks) {
-        ps("could not raster a text plane", Ks);
-        try {
-          ws.width = 1
-        } catch {}
-        return [0, 0]
+        Nr = rr[Br](Rr)
+      } finally {
+        delete rr[Br]
       }
+    } catch {}
+    const Ur = 16,
+      zr = 256,
+      Dr = 0,
+      pr = 1,
+      Kr = 2,
+      Lr = 3;
+    let lr, Qr = Dr,
+      Fr = Zr,
+      ar = 0;
+
+    function Cr(rr, Wr) {
+      return rr === `function ${Wr}() { [native code] }` || rr === `function ${Wr}() {\n    [native code]\n}`
+    }
+    const Ar = 0,
+      fr = 1,
+      wr = 2;
+    let Or = Ar;
+
+    function kr(rr, Wr, or) {
+      if (Or === wr && Qr === pr && ! function() {
+          const rr = lr;
+          return ar >= zr && (Fr(Er, Sr, [rr]), ar = 0), rr[ar++] < 256 / Ur
+        }()) return function(rr, Wr, or) {
+        return Fr(rr, Wr, or ?? 0)
+      }(...arguments);
+      if (Or === Ar || Qr === Kr) return Zr(rr, Wr, or);
+      let mr;
+      Or = Ar;
+      try {
+        Qr === Dr && (Qr = Lr, Qr = function() {
+          const rr = Zr(xr, Zr, []);
+          if (Cr(rr, "apply")) return Kr;
+          if (null === Zr(Vr, /\(\.\.\.arguments\)/, [rr]) && null === Zr(Vr, /^function\s*\(\.\.\.[\w$]+\)/, [rr])) return Kr;
+          if ("function" !== typeof Nr || "function" !== typeof dr || "function" !== typeof Rr || "function" !== typeof gr || "function" !== typeof Xr || "function" !== typeof Er || "function" !== typeof nr || !Cr(Zr(xr, dr, []), "call") || !Cr(Zr(xr, Rr, []), "apply") || !Cr(Zr(xr, gr, []), "bind") || !Cr(Zr(xr, Xr, []), "defineProperty") || !Cr(Zr(xr, Er, []), "getRandomValues") || !Cr(Zr(xr, nr, []), "Uint8Array")) return Kr;
+          const Wr = Nr,
+            or = {},
+            mr = function(rr) {
+              return this === or && rr === or
+            };
+          try {
+            if (!0 !== Wr(mr, or, [or])) return Kr;
+            const rr = new nr(zr);
+            Wr(Er, Sr, [rr]), lr = rr
+          } catch {
+            return Kr
+          }
+          return Fr = Wr, pr
+        }()), mr = Zr(rr, Wr, or)
+      } catch (Br) {
+        throw Qr = Kr, Br
+      }
+      return Or = wr, mr
+    }
+    let hr = Zr;
+
+    function cr() {
+      return (hr === Zr ? 0 : 3) + Or
+    }
+
+    function br() {
+      const rr = cr();
+      return hr = Zr, rr
+    }
+
+    function Gr(rr) {
+      hr = rr >= 3 ? kr : Zr, Or = rr % 3
+    }
+    const tr = Function.prototype.toString,
+      er = Object.getOwnPropertyDescriptor,
+      Ir = Object.prototype.hasOwnProperty,
+      vr = RegExp.prototype.exec,
+      Mr = TextEncoder.prototype.encodeInto,
+      Jr = String.prototype.startsWith,
+      qr = Number.prototype.toString,
+      Hr = WeakMap.prototype.get,
+      ur = WeakMap.prototype.set,
+      Tr = /^function ([\w$ ]*)\(\) \{\s*\[native code\]\s*\}$/,
+      Yr = new TextEncoder,
+      sr = new Uint8Array(1024),
+      yr = 9999999,
+      ir = /^(wh:[^#]+)#[abnps]\d{1,7}\.[0-9a-z]{1,7}$/,
+      Pr = new WeakMap;
+
+    function jr(rr) {
+      if ("function" !== typeof rr) return "#a0.0";
+      const Wr = hr(Hr, Pr, [rr]);
+      if (void 0 !== Wr) return Wr;
+      const or = hr(tr, rr, []),
+        mr = or.length > yr ? yr : or.length,
+        xr = `#${function(rr,Wr){const or=hr(vr,Tr,[Wr]);if(null===or)return"s";const mr=or[1];if("ProxyObject"===mr)return"p";if(""!==mr)return hr(Jr,mr,["bound "])?"b":"n";try{const Wr=er(rr,"name"),or=void 0!==Wr&&hr(Ir,Wr,["value"])?Wr.value:void 0;return"string"===typeof or&&hr(Jr,or,["bound "])?"b":"p"}catch{return"p"}}(rr,or)}${mr}.${function(rr){const{written:Wr}=hr(Mr,Yr,[rr,sr]);let or=2166136261;for(let mr=0;mr<Wr;mr++)or=(or^sr[mr])>>>0,or=or+(or<<1)+(or<<4)+(or<<7)+(or<<8)+(or<<24)>>>0;return hr(qr,or,[36])}(or)}`;
+      return hr(ur, Pr, [rr, xr]), xr
+    }
+    var rW = or(3063);
+
+    function WW(rr, Wr) {
+      return "load" === Wr ? `wb:${rr}` : `wb:${rr}:${Wr}`
+    }
+
+    function oW(rr) {
+      if (rr.length < 2 || "w" !== rr[0] || "b" !== rr[1]) return null;
+      if (2 === rr.length) return "load";
+      if (3 === rr.length || ":" !== rr[2]) return null;
+      let Wr = 3;
+      for (; Wr < rr.length && ":" !== rr[Wr];) Wr++;
+      return Wr === rr.length ? "load" : mW(rr, Wr + 1, "ahead") ? "ahead" : mW(rr, Wr + 1, "reload") ? "reload" : "optional"
+    }
+
+    function mW(rr, Wr, or) {
+      if (rr.length - Wr !== or.length) return !1;
+      for (let mr = 0; mr < or.length; mr++)
+        if (rr[Wr + mr] !== or[mr]) return !1;
+      return !0
+    }
+
+    function xW(rr) {
+      return "load" === oW(rr)
+    }
+    const VW = Function.prototype.toString,
+      ZW = Object.getOwnPropertyDescriptor,
+      dW = RegExp.prototype.exec,
+      RW = Object.prototype.hasOwnProperty,
+      gW = Set.prototype.has,
+      XW = WeakMap.prototype.get,
+      nW = WeakMap.prototype.set,
+      SW = Reflect.get,
+      EW = Object.getPrototypeOf,
+      BW = Date.now,
+      NW = "undefined" === typeof WebAssembly ? void 0 : WebAssembly;
+
+    function UW(rr, Wr, or) {
+      return {
+        code: rr,
+        holder: Wr,
+        key: or,
+        ...arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {},
+        native: new RegExp(`^function (get )?${or}\\(\\) \\{\\s*\\[native code\\]\\s*\\}$`)
+      }
+    }
+
+    function zW() {
+      return NW
+    }
+    const DW = NW?.Instance.prototype,
+      pW = NW?.Memory.prototype;
+
+    function KW() {
+      return pW
+    }
+    let LW, lW;
+    try {
+      const rr = globalThis.crypto,
+        Wr = rr?.subtle;
+      LW = rr ? EW(rr) : void 0, lW = Wr ? EW(Wr) : void 0
+    } catch {}
+
+    function QW(rr, Wr) {
+      for (let or = rr; void 0 !== or && null !== or; or = EW(or)) {
+        const rr = ZW(or, Wr);
+        if (rr) return rr
+      }
+    }
+    const FW = [UW("in", zW, "instantiate", {
+      tier: "weighted",
+      onNamespace: !0
+    }), UW("is", zW, "instantiateStreaming", {
+      tier: "weighted",
+      onNamespace: !0
+    }), UW("co", zW, "compile", {
+      tier: "weighted",
+      onNamespace: !0
+    }), UW("cs", zW, "compileStreaming", {
+      tier: "weighted",
+      onNamespace: !0
+    }), UW("mo", zW, "Module", {
+      isConstructor: !0,
+      tier: "punished",
+      onNamespace: !0
+    }), UW("it", zW, "Instance", {
+      isConstructor: !0,
+      tier: "punished",
+      onNamespace: !0
+    }), UW("me", zW, "Memory", {
+      isConstructor: !0,
+      tier: "punished",
+      onNamespace: !0
+    }), UW("ex", (function() {
+      return DW
+    }), "exports", {
+      isGetter: !0,
+      tier: "punished"
+    }), UW("bu", KW, "buffer", {
+      isGetter: !0,
+      tier: "punished"
+    }), UW("gr", KW, "grow", {
+      tier: "punished"
+    }), UW("rc", (function() {
+      return "undefined" === typeof Response ? void 0 : Response.prototype
+    }), "clone"), UW("cr", (function() {
+      return globalThis
+    }), "crypto", {
+      isGetter: !0,
+      tier: "punished",
+      inSecureContext: !0
+    }), UW("su", (function() {
+      return LW
+    }), "subtle", {
+      isGetter: !0,
+      tier: "punished",
+      inSecureContext: !0
+    }), UW("dg", (function() {
+      return lW
+    }), "digest", {
+      tier: "punished",
+      inSecureContext: !0
+    })];
+
+    function aW(rr) {
+      let Wr;
+      try {
+        const or = SW(globalThis, rr);
+        Wr = "function" === typeof or ? or.prototype : void 0
+      } catch {}
+      return () => Wr
+    }
+
+    function CW(rr, Wr, or) {
+      return or.map((or => UW(rr, Wr, or)))
+    }
+    const AW = UW("rx", aW("HTMLCanvasElement"), "getContext"),
+      fW = ["createShader", "shaderSource", "compileShader", "createProgram", "linkProgram", "useProgram", "drawArrays", "drawElements", "depthFunc", "depthMask", "enable", "disable", "blendFuncSeparate", "colorMask"],
+      wW = {
+        webgpu: [...CW("gd", aW("GPUDevice"), ["createShaderModule", "createRenderPipeline", "createCommandEncoder"]), ...CW("gq", aW("GPUQueue"), ["submit", "writeBuffer"]), ...CW("ge", aW("GPUCommandEncoder"), ["beginRenderPass", "finish"]), ...CW("gp", aW("GPURenderPassEncoder"), ["setPipeline", "setBindGroup", "draw", "drawIndexed", "drawIndirect", "drawIndexedIndirect", "executeBundles"]), AW],
+        webgl: [...CW("g2", aW("WebGL2RenderingContext"), [...fW, "drawArraysInstanced", "drawElementsInstanced"]), AW],
+        webgl1: [...CW("g1", aW("WebGLRenderingContext"), fW), AW]
+      };
+    let OW = [];
+    const kW = new WeakMap;
+
+    function hW(rr, Wr) {
+      const or = br();
+      try {
+        hr(nW, kW, [rr, Wr])
+      } finally {
+        Gr(or)
+      }
+    }
+
+    function cW(rr) {
+      try {
+        const Wr = So(rr),
+          or = hr(XW, kW, [Wr]);
+        return jW(or, rr) ? bW(rr, !0) : `${bW(rr,!1)}${jr(or??Wr)}`
+      } catch {
+        return `${bW(rr,!1)}${jr(void 0)}`
+      }
+    }
+
+    function bW(rr, Wr) {
+      let {
+        code: or,
+        key: mr
+      } = rr;
+      return `wh:${or}${Wr?"-dbg":""}:${mr}`
+    }
+
+    function GW(rr) {
+      return Object.values(wW).flatMap((Wr => Wr.map((Wr => bW(Wr, rr)))))
+    }
+    const tW = new Set(GW(!0)),
+      eW = new Set([...GW(!1), ...tW]),
+      IW = bW(AW, !1);
+
+    function vW(rr) {
+      OW = wW[rr]
+    }
+
+    function MW(rr) {
+      return hr(gW, eW, [rr])
+    }
+
+    function JW(rr) {
+      return new Set(FW.filter((Wr => Wr.tier === rr)).map((rr => `wh:${rr.code}`)))
+    }
+    const qW = JW("punished"),
+      HW = !1,
+      uW = new Set(rW.e),
+      TW = JW("weighted");
+
+    function YW(rr) {
+      return hr(gW, TW, [rr])
+    }
+
+    function sW(rr) {
+      return hr(gW, uW, [rr])
+    }
+
+    function yW(rr) {
+      return xW(rr) || hr(gW, qW, [rr])
+    }
+
+    function iW(rr) {
+      const Wr = br();
+      try {
+        return xW(rr) || HW && yW(rr)
+      } finally {
+        Gr(Wr)
+      }
+    }
+
+    function PW(rr, Wr) {
+      let {
+        isGetter: or
+      } = Wr;
+      const mr = ZW(rr, or ? "get" : "value");
+      return void 0 === mr ? void 0 : mr.value
+    }
+
+    function jW(rr, Wr) {
+      let {
+        isConstructor: or,
+        native: mr
+      } = Wr;
+      return "function" === typeof rr && (!(!or && hr(RW, rr, ["prototype"])) && null !== hr(dW, mr, [hr(VW, rr, [])]))
+    }
+
+    function ro(rr, Wr) {
+      return jW(rr, UW("", (() => {}), Wr, arguments.length > 2 && void 0 !== arguments[2] && arguments[2] ? {
+        isConstructor: !0
+      } : {}))
+    }
+    let Wo = null,
+      oo = null;
+    const mo = {
+      __proto__: null
+    };
+    let xo = 0,
+      Vo = null;
+    const Zo = 24,
+      Ro = 2e4;
+
+    function go() {
+      try {
+        return globalThis.WebAssembly === NW
+      } catch {
+        return !1
+      }
+    }
+
+    function Xo(rr) {
+      try {
+        return function(rr) {
+          const {
+            holder: Wr,
+            key: or,
+            onNamespace: mr,
+            inSecureContext: xr
+          } = rr, Vr = Wr(), Zr = QW(Vr, or);
+          if (!Zr) return !(xr && !0 === globalThis.isSecureContext);
+          const dr = PW(Zr, rr);
+          if (!jW(dr, rr)) return !1;
+          if (mr) {
+            const Wr = globalThis.WebAssembly;
+            if (Wr !== Vr && null !== Wr && ("object" === typeof Wr || "function" === typeof Wr)) {
+              const mr = SW(Wr, or);
+              return mr === dr || void 0 === mr || jW(mr, rr)
+            }
+          }
+          return !0
+        }(rr)
+      } catch {
+        return !1
+      }
+    }
+
+    function no(rr) {
+      const Wr = `wh:${rr.code}`;
+      if ("punished" === rr.tier) return Wr;
+      try {
+        return `${Wr}${jr(So(rr))}`
+      } catch {
+        return `${Wr}${jr(void 0)}`
+      }
+    }
+
+    function So(rr) {
+      const Wr = QW(rr.holder(), rr.key),
+        or = void 0 === Wr ? void 0 : PW(Wr, rr);
+      return rr.onNamespace && !go() && jW(or, rr) ? SW(globalThis.WebAssembly, rr.key) : or
+    }
+
+    function Eo(rr) {
+      if (yW(rr)) return 5;
+      const Wr = function(rr) {
+        const Wr = hr(vr, ir, [rr]);
+        return null === Wr ? rr : Wr[1]
+      }(rr);
+      return YW(Wr) ? 4 : sW(rr) ? 3 : MW(Wr) ? function(rr) {
+        return hr(gW, tW, [rr])
+      }(Wr) ? -1 : Wr === IW ? 0 : 1 : 2
+    }
+
+    function Bo() {
+      const rr = function() {
+        const rr = cr();
+        return Qr === Dr || Qr === pr ? (hr = kr, Or = fr) : hr = Zr, rr
+      }();
+      try {
+        if (null === Wo || !yW(Wo)) {
+          const rr = function() {
+            if (void 0 === NW) return null;
+            let rr = go() ? null : "wh:wa";
+            const Wr = Wr => {
+              null !== Wr && (null === rr || Eo(Wr) > Eo(rr)) && (rr = Wr)
+            };
+            for (let or = 0; or < FW.length; or++) {
+              const rr = FW[or];
+              void 0 === rr || Xo(rr) || Wr(no(rr))
+            }
+            Wr((0, rW.o)());
+            for (let or = 0; or < OW.length; or++) {
+              const rr = OW[or];
+              void 0 === rr || Xo(rr) || Wr(cW(rr))
+            }
+            return rr
+          }();
+          (null === Wo || null !== rr && Eo(rr) > Eo(Wo)) && (Wo = rr)
+        }
+      } finally {
+        Gr(rr)
+      }
+    }
+
+    function No(rr, Wr) {
+      if ("load" === Wr) return void(oo ??= WW(rr, Wr));
+      const or = WW(rr, Wr);
+      for (let mr = 0; mr < xo; mr++)
+        if (mo[mr] === or) return;
+      xo < Zo && (mo[xo++] = or)
+    }
+
+    function Uo() {
+      let rr = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+      if (null !== oo) return oo;
+      if (rr && Bo(), null !== Wo) return Wo;
+      if (void 0 === NW) return "wn:unsupported";
+      const Wr = (0, mr.r)();
+      return null === Wr ? function(rr) {
+        if (0 === xo) return null;
+        if (rr || null === Vo) {
+          let rr = 0;
+          try {
+            rr = (BW() / Ro | 0) % xo
+          } catch {}
+          Vo = mo[rr] ?? mo[0]
+        }
+        return Vo
+      }(rr) : `wn:${Wr}`
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const rr in modules) Object.freeze(modules[rr]);

@@ -1,632 +1,126 @@
 export const id = 354;
 export const ids = [354];
 export const modules = {
-  45536: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      d: () => Cs,
-      h: () => Ts,
-      l: () => Qs,
-      m: () => Ms,
-      q: () => Ps,
-      u: () => ks,
-      w: () => qs,
-      x: () => xs
+  54149: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Zr
     });
-    var us = Gs(41092),
-      ns = Gs(41193),
-      cs = Gs(41124),
-      Es = Gs(45538),
-      Ks = Gs(44736),
-      bs = Gs(44526),
-      os = Gs(44558),
-      Zs = Gs(44535),
-      Us = Gs(41135);
-    const Ps = Object.freeze(new us.g(0, 0, 0, 0)),
-      xs = Object.freeze(us.o.Zero()),
-      qs = Object.freeze(us.m.Zero()),
-      ks = Object.freeze(bs.d.Zero()),
-      Qs = Object.freeze(ns.d.Black()),
-      Ms = Object.freeze(new ns.e(0, 0, 0, 0)),
-      ls = {
-        key: 0,
-        repeatCount: 0,
-        su: 2
-      };
-    class Cs {
-      static _PrepareAnimation(ss, ws, Gs, cs, Es, Ks, os, Zs) {
-        let Us;
-        if (!isNaN(parseFloat(Es)) && isFinite(Es) ? Us = Cs.ANIMATIONTYPE_FLOAT : Es instanceof us.g ? Us = Cs.ANIMATIONTYPE_QUATERNION : Es instanceof us.o ? Us = Cs.ANIMATIONTYPE_VECTOR3 : Es instanceof us.m ? Us = Cs.ANIMATIONTYPE_VECTOR2 : Es instanceof ns.d ? Us = Cs.ANIMATIONTYPE_COLOR3 : Es instanceof ns.e ? Us = Cs.ANIMATIONTYPE_COLOR4 : Es instanceof bs.d && (Us = Cs.ANIMATIONTYPE_SIZE), void 0 == Us) return null;
-        const Ps = new Cs(ss, ws, Gs, Us, os),
-          xs = [{
-            frame: 0,
-            value: Es
-          }, {
-            frame: cs,
-            value: Ks
-          }];
-        return Ps.setKeys(xs), void 0 !== Zs && Ps.setEasingFunction(Zs), Ps
-      }
-      get runtimeAnimations() {
-        return this._runtimeAnimations
-      }
-      get hasRunningRuntimeAnimations() {
-        for (const ss of this._runtimeAnimations)
-          if (!ss.isStopped()) return !0;
-        return !1
-      }
-      constructor(ss, ws, Gs, us, ns, cs) {
-        this.name = ss, this.targetProperty = ws, this.framePerSecond = Gs, this.dataType = us, this.su = ns, this.enableBlending = cs, this._easingFunction = null, this._runtimeAnimations = new Array, this._events = new Array, this.blendingSpeed = .01, this._ranges = {}, this._coreAnimation = null, this.targetPropertyPath = ws.split("."), this.dataType = us, this.su = void 0 === ns ? Cs.ANIMATIONLOOPMODE_CYCLE : ns, this.uniqueId = Cs._UniqueIdGenerator++
-      }
-      toString(ss) {
-        let ws = "Name: " + this.name + ", property: " + this.targetProperty;
-        if (ws += ", datatype: " + ["Float", "AP", "Quaternion", "Matrix", "Color3", "Vector2"][this.dataType], ws += ", nKeys: " + (this._keys ? this._keys.length : "none"), ws += ", nRanges: " + (this._ranges ? Object.keys(this._ranges).length : "none"), ss) {
-          ws += ", Ranges: {";
-          let ss = !0;
-          for (const Gs in this._ranges) ss || (ws += ", "), ss = !1, ws += Gs;
-          ws += "}"
-        }
-        return ws
-      }
-      addEvent(ss) {
-        this._events.push(ss), this._events.sort(((ss, ws) => ss.frame - ws.frame))
-      }
-      removeEvents(ss) {
-        for (let ws = 0; ws < this._events.length; ws++) this._events[ws].frame === ss && (this._events.splice(ws, 1), ws--)
-      }
-      getEvents() {
-        return this._events
-      }
-      createRange(ss, ws, Gs) {
-        this._ranges[ss] || (this._ranges[ss] = new Es.e(ss, ws, Gs))
-      }
-      deleteRange(ss) {
-        let ws = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        const Gs = this._ranges[ss];
-        if (Gs) {
-          if (ws) {
-            const ss = Gs.from,
-              ws = Gs.to;
-            for (let Gs = this._keys.length - 1; Gs >= 0; Gs--) this._keys[Gs].frame >= ss && this._keys[Gs].frame <= ws && this._keys.splice(Gs, 1)
-          }
-          this._ranges[ss] = null
-        }
-      }
-      getRange(ss) {
-        return this._ranges[ss]
-      }
-      getKeys() {
-        return this._keys
-      }
-      getHighestFrame() {
-        let ss = 0;
-        for (let ws = 0, Gs = this._keys.length; ws < Gs; ws++) ss < this._keys[ws].frame && (ss = this._keys[ws].frame);
-        return ss
-      }
-      getEasingFunction() {
-        return this._easingFunction
-      }
-      setEasingFunction(ss) {
-        this._easingFunction = ss
-      }
-      floatInterpolateFunction(ss, ws, Gs) {
-        return (0, cs.Lerp)(ss, ws, Gs)
-      }
-      floatInterpolateFunctionWithTangents(ss, ws, Gs, us, ns) {
-        return (0, cs.Hermite)(ss, ws, Gs, us, ns)
-      }
-      quaternionInterpolateFunction(ss, ws, Gs) {
-        return us.g.Slerp(ss, ws, Gs)
-      }
-      quaternionInterpolateFunctionWithTangents(ss, ws, Gs, ns, cs) {
-        return us.g.Hermite(ss, ws, Gs, ns, cs).normalize()
-      }
-      vector3InterpolateFunction(ss, ws, Gs) {
-        return us.o.Lerp(ss, ws, Gs)
-      }
-      vector3InterpolateFunctionWithTangents(ss, ws, Gs, ns, cs) {
-        return us.o.Hermite(ss, ws, Gs, ns, cs)
-      }
-      vector2InterpolateFunction(ss, ws, Gs) {
-        return us.m.Lerp(ss, ws, Gs)
-      }
-      vector2InterpolateFunctionWithTangents(ss, ws, Gs, ns, cs) {
-        return us.m.Hermite(ss, ws, Gs, ns, cs)
-      }
-      sizeInterpolateFunction(ss, ws, Gs) {
-        return bs.d.Lerp(ss, ws, Gs)
-      }
-      color3InterpolateFunction(ss, ws, Gs) {
-        return ns.d.Lerp(ss, ws, Gs)
-      }
-      color3InterpolateFunctionWithTangents(ss, ws, Gs, us, cs) {
-        return ns.d.Hermite(ss, ws, Gs, us, cs)
-      }
-      color4InterpolateFunction(ss, ws, Gs) {
-        return ns.e.Lerp(ss, ws, Gs)
-      }
-      color4InterpolateFunctionWithTangents(ss, ws, Gs, us, cs) {
-        return ns.e.Hermite(ss, ws, Gs, us, cs)
-      }
-      _getKeyValue(ss) {
-        return "function" === typeof ss ? ss() : ss
-      }
-      evaluate(ss) {
-        return ls.key = 0, this._interpolate(ss, ls)
-      }
-      _interpolate(ss, ws) {
-        let Gs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        if (ws.su === Cs.ANIMATIONLOOPMODE_CONSTANT && ws.repeatCount > 0) return ws.highLimitValue.clone ? ws.highLimitValue.clone() : ws.highLimitValue;
-        const us = this._keys;
-        let ns;
-        if (this._coreAnimation) ns = this._coreAnimation._key;
-        else {
-          const cs = us.length;
-          for (ns = ws.key; ns >= 0 && ss < us[ns].frame;) --ns;
-          for (; ns + 1 <= cs - 1 && ss >= us[ns + 1].frame;) ++ns;
-          if (ws.key = ns, ns < 0) return Gs ? void 0 : this._getKeyValue(us[0].value);
-          if (ns + 1 > cs - 1) return Gs ? void 0 : this._getKeyValue(us[cs - 1].value);
-          this._key = ns
-        }
-        const cs = us[ns],
-          Es = us[ns + 1];
-        if (Gs && (ss === cs.frame || ss === Es.frame)) return;
-        const Ks = this._getKeyValue(cs.value),
-          bs = this._getKeyValue(Es.value);
-        if (1 === cs.interpolation) return Es.frame > ss ? Ks : bs;
-        const os = void 0 !== cs.outTangent && void 0 !== Es.inTangent,
-          Zs = Es.frame - cs.frame;
-        let Us = (ss - cs.frame) / Zs;
-        const ls = cs.easingFunction || this.getEasingFunction();
-        switch (ls && (Us = ls.ease(Us)), this.dataType) {
-          case Cs.ANIMATIONTYPE_FLOAT: {
-            const ss = os ? this.floatInterpolateFunctionWithTangents(Ks, cs.outTangent * Zs, bs, Es.inTangent * Zs, Us) : this.floatInterpolateFunction(Ks, bs, Us);
-            switch (ws.su) {
-              case Cs.ANIMATIONLOOPMODE_CYCLE:
-              case Cs.ANIMATIONLOOPMODE_CONSTANT:
-              case Cs.ANIMATIONLOOPMODE_YOYO:
-                return ss;
-              case Cs.ANIMATIONLOOPMODE_RELATIVE:
-              case Cs.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return (ws.offsetValue ?? 0) * ws.repeatCount + ss
-            }
-            break
-          }
-          case Cs.ANIMATIONTYPE_QUATERNION: {
-            const ss = os ? this.quaternionInterpolateFunctionWithTangents(Ks, cs.outTangent.scale(Zs), bs, Es.inTangent.scale(Zs), Us) : this.quaternionInterpolateFunction(Ks, bs, Us);
-            switch (ws.su) {
-              case Cs.ANIMATIONLOOPMODE_CYCLE:
-              case Cs.ANIMATIONLOOPMODE_CONSTANT:
-              case Cs.ANIMATIONLOOPMODE_YOYO:
-                return ss;
-              case Cs.ANIMATIONLOOPMODE_RELATIVE:
-              case Cs.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return ss.addInPlace((ws.offsetValue || Ps).scale(ws.repeatCount))
-            }
-            return ss
-          }
-          case Cs.ANIMATIONTYPE_VECTOR3: {
-            const ss = os ? this.vector3InterpolateFunctionWithTangents(Ks, cs.outTangent.scale(Zs), bs, Es.inTangent.scale(Zs), Us) : this.vector3InterpolateFunction(Ks, bs, Us);
-            switch (ws.su) {
-              case Cs.ANIMATIONLOOPMODE_CYCLE:
-              case Cs.ANIMATIONLOOPMODE_CONSTANT:
-              case Cs.ANIMATIONLOOPMODE_YOYO:
-                return ss;
-              case Cs.ANIMATIONLOOPMODE_RELATIVE:
-              case Cs.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return ss.add((ws.offsetValue || xs).scale(ws.repeatCount))
-            }
-            break
-          }
-          case Cs.ANIMATIONTYPE_VECTOR2: {
-            const ss = os ? this.vector2InterpolateFunctionWithTangents(Ks, cs.outTangent.scale(Zs), bs, Es.inTangent.scale(Zs), Us) : this.vector2InterpolateFunction(Ks, bs, Us);
-            switch (ws.su) {
-              case Cs.ANIMATIONLOOPMODE_CYCLE:
-              case Cs.ANIMATIONLOOPMODE_CONSTANT:
-              case Cs.ANIMATIONLOOPMODE_YOYO:
-                return ss;
-              case Cs.ANIMATIONLOOPMODE_RELATIVE:
-              case Cs.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return ss.add((ws.offsetValue || qs).scale(ws.repeatCount))
-            }
-            break
-          }
-          case Cs.ANIMATIONTYPE_SIZE:
-            switch (ws.su) {
-              case Cs.ANIMATIONLOOPMODE_CYCLE:
-              case Cs.ANIMATIONLOOPMODE_CONSTANT:
-              case Cs.ANIMATIONLOOPMODE_YOYO:
-                return this.sizeInterpolateFunction(Ks, bs, Us);
-              case Cs.ANIMATIONLOOPMODE_RELATIVE:
-              case Cs.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return this.sizeInterpolateFunction(Ks, bs, Us).add((ws.offsetValue || ks).scale(ws.repeatCount))
-            }
-            break;
-          case Cs.ANIMATIONTYPE_COLOR3: {
-            const ss = os ? this.color3InterpolateFunctionWithTangents(Ks, cs.outTangent.scale(Zs), bs, Es.inTangent.scale(Zs), Us) : this.color3InterpolateFunction(Ks, bs, Us);
-            switch (ws.su) {
-              case Cs.ANIMATIONLOOPMODE_CYCLE:
-              case Cs.ANIMATIONLOOPMODE_CONSTANT:
-              case Cs.ANIMATIONLOOPMODE_YOYO:
-                return ss;
-              case Cs.ANIMATIONLOOPMODE_RELATIVE:
-              case Cs.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return ss.add((ws.offsetValue || Qs).scale(ws.repeatCount))
-            }
-            break
-          }
-          case Cs.ANIMATIONTYPE_COLOR4: {
-            const ss = os ? this.color4InterpolateFunctionWithTangents(Ks, cs.outTangent.scale(Zs), bs, Es.inTangent.scale(Zs), Us) : this.color4InterpolateFunction(Ks, bs, Us);
-            switch (ws.su) {
-              case Cs.ANIMATIONLOOPMODE_CYCLE:
-              case Cs.ANIMATIONLOOPMODE_CONSTANT:
-              case Cs.ANIMATIONLOOPMODE_YOYO:
-                return ss;
-              case Cs.ANIMATIONLOOPMODE_RELATIVE:
-              case Cs.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return ss.add((ws.offsetValue || Ms).scale(ws.repeatCount))
-            }
-            break
-          }
-          case Cs.ANIMATIONTYPE_MATRIX:
-            switch (ws.su) {
-              case Cs.ANIMATIONLOOPMODE_CYCLE:
-              case Cs.ANIMATIONLOOPMODE_CONSTANT:
-              case Cs.ANIMATIONLOOPMODE_YOYO:
-                return Cs.AllowMatricesInterpolation ? this.matrixInterpolateFunction(Ks, bs, Us, ws.workValue) : Ks;
-              case Cs.ANIMATIONLOOPMODE_RELATIVE:
-              case Cs.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return Ks
-            }
-        }
-        return 0
-      }
-      matrixInterpolateFunction(ss, ws, Gs, ns) {
-        return Cs.AllowMatrixDecomposeForInterpolation ? ns ? (us.d.DecomposeLerpToRef(ss, ws, Gs, ns), ns) : us.d.DecomposeLerp(ss, ws, Gs) : ns ? (us.d.LerpToRef(ss, ws, Gs, ns), ns) : us.d.Lerp(ss, ws, Gs)
-      }
-      clone() {
-        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const ws = new Cs(this.name, this.targetPropertyPath.join("."), this.framePerSecond, this.dataType, this.su);
-        if (ws.enableBlending = this.enableBlending, ws.blendingSpeed = this.blendingSpeed, this._keys && ws.setKeys(this._keys, !1, ss), this._ranges) {
-          ws._ranges = {};
-          for (const ss in this._ranges) {
-            const Gs = this._ranges[ss];
-            Gs && (ws._ranges[ss] = Gs.clone())
-          }
-        }
-        return ws
-      }
-      setKeys(ss) {
-        let ws = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        if (arguments.length > 1 && void 0 !== arguments[1] && arguments[1]) this._keys = ss;
-        else if (this._keys = ss.slice(0), ws)
-          for (let Gs = 0; Gs < this._keys.length; Gs++) {
-            const ss = this._keys[Gs];
-            this._keys[Gs] = {
-              frame: ss.frame,
-              value: ss.value.clone ? ss.value.clone() : ss.value,
-              inTangent: ss.inTangent && ss.inTangent.clone ? ss.inTangent.clone() : ss.inTangent,
-              outTangent: ss.outTangent && ss.outTangent.clone ? ss.outTangent.clone() : ss.outTangent,
-              interpolation: ss.interpolation,
-              lockedTangent: ss.lockedTangent,
-              easingFunction: ss.easingFunction
-            }
-          }
-      }
-      createKeyForFrame(ss) {
-        ls.key = 0;
-        const ws = this._interpolate(ss, ls, !0);
-        if (!ws) return this._keys[ls.key].frame === ss ? ls.key : ls.key + 1;
-        const Gs = {
-          frame: ss,
-          value: ws.clone ? ws.clone() : ws
-        };
-        return this._keys.splice(ls.key + 1, 0, Gs), ls.key + 1
-      }
-      serialize() {
-        const ss = {};
-        ss.name = this.name, ss.property = this.targetProperty, ss.framePerSecond = this.framePerSecond, ss.dataType = this.dataType, ss.loopBehavior = this.su, ss.enableBlending = this.enableBlending, ss.blendingSpeed = this.blendingSpeed;
-        const ws = this.dataType;
-        ss.keys = [];
-        const Gs = this.getKeys();
-        for (let us = 0; us < Gs.length; us++) {
-          const ns = Gs[us],
-            cs = {};
-          switch (cs.frame = ns.frame, ws) {
-            case Cs.ANIMATIONTYPE_FLOAT:
-              cs.values = [ns.value], void 0 !== ns.inTangent && cs.values.push(ns.inTangent), void 0 !== ns.outTangent && (void 0 === ns.inTangent && cs.values.push(void 0), cs.values.push(ns.outTangent)), void 0 !== ns.interpolation && (void 0 === ns.inTangent && cs.values.push(void 0), void 0 === ns.outTangent && cs.values.push(void 0), cs.values.push(ns.interpolation));
-              break;
-            case Cs.ANIMATIONTYPE_QUATERNION:
-            case Cs.ANIMATIONTYPE_MATRIX:
-            case Cs.ANIMATIONTYPE_VECTOR3:
-            case Cs.ANIMATIONTYPE_COLOR3:
-            case Cs.ANIMATIONTYPE_COLOR4:
-              cs.values = ns.value.MJs(), void 0 != ns.inTangent && cs.values.push(ns.inTangent.MJs()), void 0 != ns.outTangent && (void 0 === ns.inTangent && cs.values.push(void 0), cs.values.push(ns.outTangent.MJs())), void 0 !== ns.interpolation && (void 0 === ns.inTangent && cs.values.push(void 0), void 0 === ns.outTangent && cs.values.push(void 0), cs.values.push(ns.interpolation))
-          }
-          ss.keys.push(cs)
-        }
-        ss.Sq = [];
-        for (const us in this._ranges) {
-          const ws = this._ranges[us];
-          if (!ws) continue;
-          const Gs = {};
-          Gs.name = us, Gs.from = ws.from, Gs.to = ws.to, ss.Sq.push(Gs)
-        }
-        return ss
-      }
-      static _UniversalLerp(ss, ws, Gs) {
-        const us = ss.constructor;
-        return us.Lerp ? us.Lerp(ss, ws, Gs) : us.Slerp ? us.Slerp(ss, ws, Gs) : ss.toFixed ? ss * (1 - Gs) + Gs * ws : ws
-      }
-    }
-
-    function ms(ss, ws, Gs) {
-      let ns;
-      ns = "object" === typeof ws ? ws : {
-        referenceFrame: ws ?? 0,
-        range: Gs,
-        cloneOriginalAnimation: arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-        clonedAnimationName: arguments.length > 4 ? arguments[4] : void 0
-      };
-      let cs = ss;
-      ns.cloneOriginalAnimation && (cs = ss.clone(), cs.name = ns.clonedAnimationName || cs.name);
-      const Es = cs.getKeys();
-      if (!Es.length) return cs;
-      const Ks = ns.referenceFrame && ns.referenceFrame >= 0 ? ns.referenceFrame : 0;
-      let bs = 0;
-      const os = Es[0];
-      let Zs = Es.length - 1;
-      const Us = Es[Zs],
-        Ps = {
-          referenceValue: os.value,
-          referencePosition: us.l.AP[0],
-          referenceQuaternion: us.l.Quaternion[0],
-          referenceScaling: us.l.AP[1],
-          keyPosition: us.l.AP[2],
-          keyQuaternion: us.l.Quaternion[1],
-          keyScaling: us.l.AP[3]
-        };
-      let xs = os.frame,
-        qs = Us.frame;
-      if (ns.range) {
-        const ss = cs.getRange(ns.range);
-        ss && (xs = ss.from, qs = ss.to)
-      } else xs = ns.fromFrame ?? xs, qs = ns.toFrame ?? qs;
-      xs !== os.frame && (bs = cs.createKeyForFrame(xs)), qs !== Us.frame && (Zs = cs.createKeyForFrame(qs));
-      const ks = cs.getKeys();
-      if (1 === ks.length) {
-        const ss = cs._getKeyValue(ks[0].value);
-        Ps.referenceValue = ss.clone ? ss.clone() : ss
-      } else if (Ks <= os.frame) {
-        const ss = cs._getKeyValue(os.value);
-        Ps.referenceValue = ss.clone ? ss.clone() : ss
-      } else if (Ks >= Us.frame) {
-        const ss = cs._getKeyValue(Us.value);
-        Ps.referenceValue = ss.clone ? ss.clone() : ss
-      } else {
-        ls.key = 0;
-        const ss = cs._interpolate(Ks, ls);
-        Ps.referenceValue = ss.clone ? ss.clone() : ss
-      }
-      cs.dataType === Cs.ANIMATIONTYPE_QUATERNION ? Ps.referenceValue.normalize().conjugateInPlace() : cs.dataType === Cs.ANIMATIONTYPE_MATRIX && (Ps.referenceValue.decompose(Ps.referenceScaling, Ps.referenceQuaternion, Ps.referencePosition), Ps.referenceQuaternion.normalize().conjugateInPlace());
-      let Qs = Number.MAX_VALUE;
-      const Ms = ns.clipKeys ? [] : null;
-      for (let ls = bs; ls <= Zs; ls++) {
-        let ss = ks[ls];
-        if ((Ms || ns.cloneOriginalAnimation) && (ss = {
-            frame: ss.frame,
-            value: ss.value.clone ? ss.value.clone() : ss.value,
-            inTangent: ss.inTangent,
-            outTangent: ss.outTangent,
-            interpolation: ss.interpolation,
-            lockedTangent: ss.lockedTangent,
-            easingFunction: ss.easingFunction
-          }, Ms && (Qs === Number.MAX_VALUE && (Qs = ss.frame), ss.frame -= Qs, Ms.push(ss))), !ls || cs.dataType === Cs.ANIMATIONTYPE_FLOAT || ss.value !== os.value) switch (cs.dataType) {
-          case Cs.ANIMATIONTYPE_MATRIX:
-            ss.value.decompose(Ps.keyScaling, Ps.keyQuaternion, Ps.keyPosition), Ps.keyPosition.Cbs(Ps.referencePosition), Ps.keyScaling.divideInPlace(Ps.referenceScaling), Ps.referenceQuaternion.multiplyToRef(Ps.keyQuaternion, Ps.keyQuaternion), us.d.ComposeToRef(Ps.keyScaling, Ps.keyQuaternion, Ps.keyPosition, ss.value);
-            break;
-          case Cs.ANIMATIONTYPE_QUATERNION:
-            Ps.referenceValue.multiplyToRef(ss.value, ss.value);
-            break;
-          case Cs.ANIMATIONTYPE_VECTOR2:
-          case Cs.ANIMATIONTYPE_VECTOR3:
-          case Cs.ANIMATIONTYPE_COLOR3:
-          case Cs.ANIMATIONTYPE_COLOR4:
-            ss.value.subtractToRef(Ps.referenceValue, ss.value);
-            break;
-          case Cs.ANIMATIONTYPE_SIZE:
-            ss.value.width -= Ps.referenceValue.width, ss.value.height -= Ps.referenceValue.height;
-            break;
-          default:
-            ss.value -= Ps.referenceValue
-        }
-      }
-      return Ms && cs.setKeys(Ms, !0), cs
-    }
-
-    function gs(ss, ws, Gs, us) {
-      const ns = new Cs(ss + "Animation", ss, Gs, ws, Cs.ANIMATIONLOOPMODE_CONSTANT);
-      return ns.setEasingFunction(us), ns
-    }
-
-    function rs(ss, ws, Gs, us, ns, cs, Es, Ks, bs, os, Zs) {
-      const Us = Cs._PrepareAnimation(ss, Gs, us, ns, cs, Es, Ks, bs);
-      return Us ? (ws.RY && (Zs = ws.RY()), Zs ? Zs.beginDirectAnimation(ws, [Us], 0, ns, Us.su !== Cs.ANIMATIONLOOPMODE_CONSTANT, 1, os) : null) : null
-    }
-
-    function Ds(ss, ws, Gs, us, ns, cs, Es, Ks, bs, os, Zs) {
-      const Us = Cs._PrepareAnimation(ss, us, ns, cs, Es, Ks, bs, os);
-      if (!Us) return null;
-      return ws.RY().beginDirectHierarchyAnimation(ws, Gs, [Us], 0, cs, 1 === Us.su, 1, Zs)
-    }
-
-    function ys(ss, ws, Gs, us, ns, cs, Es, Ks, bs, os) {
-      const Zs = Cs._PrepareAnimation(ss, Gs, us, ns, cs, Es, Ks, bs);
-      return Zs ? (ws.animations.push(Zs), ws.RY().beginAnimation(ws, 0, ns, 1 === Zs.su, 1, os)) : null
-    }
-
-    function Fs(ss, ws, Gs, us, ns, cs, Es) {
-      let Ks = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
-        bs = !(arguments.length > 8 && void 0 !== arguments[8]) || arguments[8],
-        os = arguments.length > 9 ? arguments[9] : void 0;
-      if (Es <= 0) return Gs[ss] = ws, Ks && Ks(), null;
-      const Zs = ns * (Es / 1e3);
-      cs.setKeys(os ?? [{
-        frame: 0,
-        value: Gs[ss].clone ? Gs[ss].clone() : Gs[ss]
-      }, {
-        frame: Zs,
-        value: ws
-      }]), Gs.animations || (Gs.animations = []), Gs.animations.push(cs);
-      return us.beginAnimation(Gs, 0, Zs, !1, 1, Ks ?? void 0, void 0, bs)
-    }
-
-    function zs(ss, ws) {
-      Zs.b.AppendSerializedAnimations(ss, ws)
-    }
-
-    function Os(ss) {
-      const ws = new Cs(ss.name, ss.property, ss.framePerSecond, ss.dataType, ss.loopBehavior),
-        Gs = ss.dataType,
-        cs = [];
-      let Es, Ks;
-      for (ss.enableBlending && (ws.enableBlending = ss.enableBlending), ss.blendingSpeed && (ws.blendingSpeed = ss.blendingSpeed), Ks = 0; Ks < ss.keys.length; Ks++) {
-        const ws = ss.keys[Ks];
-        let bs, os, Zs;
-        switch (Gs) {
-          case Cs.ANIMATIONTYPE_FLOAT:
-            Es = ws.values[0], ws.values.length >= 2 && (bs = ws.values[1]), ws.values.length >= 3 && (os = ws.values[2]), ws.values.length >= 4 && (Zs = ws.values[3]);
-            break;
-          case Cs.ANIMATIONTYPE_QUATERNION:
-            if (Es = us.g.FromArray(ws.values), ws.values.length >= 8) {
-              const ss = us.g.FromArray(ws.values.slice(4, 8));
-              ss.equals(us.g.Zero()) || (bs = ss)
-            }
-            if (ws.values.length >= 12) {
-              const ss = us.g.FromArray(ws.values.slice(8, 12));
-              ss.equals(us.g.Zero()) || (os = ss)
-            }
-            ws.values.length >= 13 && (Zs = ws.values[12]);
-            break;
-          case Cs.ANIMATIONTYPE_MATRIX:
-            Es = us.d.FromArray(ws.values), ws.values.length >= 17 && (Zs = ws.values[16]);
-            break;
-          case Cs.ANIMATIONTYPE_COLOR3:
-            Es = ns.d.FromArray(ws.values), ws.values[3] && (bs = ns.d.FromArray(ws.values[3])), ws.values[4] && (os = ns.d.FromArray(ws.values[4])), ws.values[5] && (Zs = ws.values[5]);
-            break;
-          case Cs.ANIMATIONTYPE_COLOR4:
-            Es = ns.e.FromArray(ws.values), ws.values[4] && (bs = ns.e.FromArray(ws.values[4])), ws.values[5] && (os = ns.e.FromArray(ws.values[5])), ws.values[6] && (Zs = ws.values[6]);
-            break;
-          case Cs.ANIMATIONTYPE_VECTOR3:
-          default:
-            Es = us.o.FromArray(ws.values), ws.values[3] && (bs = us.o.FromArray(ws.values[3])), ws.values[4] && (os = us.o.FromArray(ws.values[4])), ws.values[5] && (Zs = ws.values[5])
-        }
-        const Us = {};
-        Us.frame = ws.frame, Us.value = Es, void 0 != bs && (Us.inTangent = bs), void 0 != os && (Us.outTangent = os), void 0 != Zs && (Us.interpolation = Zs), cs.push(Us)
-      }
-      if (ws.setKeys(cs), ss.Sq)
-        for (Ks = 0; Ks < ss.Sq.length; Ks++) Es = ss.Sq[Ks], ws.createRange(Es.name, Es.from, Es.to);
-      return ws
-    }
-    async function Is(ss, ws) {
-      return await new Promise(((Gs, us) => {
-        const ns = new os.e;
-        ns.addEventListener("readystatechange", (() => {
-          if (4 == ns.readyState)
-            if (200 == ns.status) {
-              let ws = JSON.parse(ns.responseText);
-              if (ws.animations && (ws = ws.animations), ws.length) {
-                const ss = [];
-                for (const Gs of ws) ss.push(Os(Gs));
-                Gs(ss)
-              } else {
-                const us = Os(ws);
-                ss && (us.name = ss), Gs(us)
-              }
-            } else us("Unable to load the animation")
-        })), ns.open("GET", ws), ns.send()
-      }))
-    }
-    async function es(ss) {
-      const ws = this?.SnippetUrl ?? Cs.SnippetUrl;
-      return await new Promise(((Gs, us) => {
-        const ns = new os.e;
-        ns.addEventListener("readystatechange", (() => {
-          if (4 == ns.readyState)
-            if (200 == ns.status) {
-              const ws = JSON.parse(JSON.parse(ns.responseText).jsonPayload);
-              if (ws.animations) {
-                const us = JSON.parse(ws.animations),
-                  ns = [];
-                for (const ws of us.animations) {
-                  const Gs = Os(ws);
-                  Gs.snippetId = ss, ns.push(Gs)
-                }
-                Gs(ns)
-              } else {
-                const us = Os(JSON.parse(ws.animation));
-                us.snippetId = ss, Gs(us)
-              }
-            } else us("Unable to load the snippet " + ss)
-        })), ns.open("GET", ws + "/" + ss.replace(/#/g, "/")), ns.send()
-      }))
-    }
-    Cs._UniqueIdGenerator = 0, Cs.AllowMatricesInterpolation = !1, Cs.AllowMatrixDecomposeForInterpolation = !0, Cs.InheritOriginalValueFromActiveAnimations = !1, Cs.SnippetUrl = "https://snippet.babylonjs.com", Cs.ANIMATIONTYPE_FLOAT = 0, Cs.ANIMATIONTYPE_VECTOR3 = 1, Cs.ANIMATIONTYPE_QUATERNION = 2, Cs.ANIMATIONTYPE_MATRIX = 3, Cs.ANIMATIONTYPE_COLOR3 = 4, Cs.ANIMATIONTYPE_COLOR4 = 7, Cs.ANIMATIONTYPE_VECTOR2 = 5, Cs.ANIMATIONTYPE_SIZE = 6, Cs.ANIMATIONLOOPMODE_RELATIVE = 0, Cs.ANIMATIONLOOPMODE_CYCLE = 1, Cs.ANIMATIONLOOPMODE_CONSTANT = 2, Cs.ANIMATIONLOOPMODE_YOYO = 4, Cs.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT = 5;
-    const Bs = es;
-    let Hs = !1;
-
-    function Ts() {
-      Hs || (Hs = !0, Cs.Parse = Os, Cs.ParseFromFileAsync = Is, Cs.ParseFromSnippetAsync = es, Cs.CreateFromSnippetAsync = Bs, Cs.CreateAnimation = gs, Cs.CreateAndStartAnimation = rs, Cs.CreateAndStartHierarchyAnimation = Ds, Cs.CreateMergeAndStartAnimation = ys, Cs.MakeAnimationAdditive = ms, Cs.TransitionTo = Fs, Cs.AppendSerializedAnimations = zs, (0, Us.c)("BABYLON.Animation", Cs), Ks.b._AnimationRangeFactory = (ss, ws, Gs) => new Es.e(ss, ws, Gs))
+    var mr = or(41233);
+    const xr = "clipPlaneFragment",
+      Vr = "#if defined(CLIPPLANE) || defined(CLIPPLANE2) || defined(CLIPPLANE3) || defined(CLIPPLANE4) || defined(CLIPPLANE5) || defined(CLIPPLANE6)\nif (false) {}\n#endif\n#ifdef CLIPPLANE\nelse if (fragmentInputs.fClipDistance>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE2\nelse if (fragmentInputs.fClipDistance2>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE3\nelse if (fragmentInputs.fClipDistance3>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE4\nelse if (fragmentInputs.fClipDistance4>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE5\nelse if (fragmentInputs.fClipDistance5>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE6\nelse if (fragmentInputs.fClipDistance6>0.0)\n{discard;}\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
   },
-  45538: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      e: () => us
+  54140: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Zr
     });
-    class us {
-      constructor(ss, ws, Gs) {
-        this.name = ss, this.from = ws, this.to = Gs
-      }
-      clone() {
-        return new us(this.name, this.from, this.to)
-      }
+    var mr = or(41233);
+    const xr = "clipPlaneFragmentDeclaration",
+      Vr = "#ifdef CLIPPLANE\nvarying fClipDistance: f32;\n#endif\n#ifdef CLIPPLANE2\nvarying fClipDistance2: f32;\n#endif\n#ifdef CLIPPLANE3\nvarying fClipDistance3: f32;\n#endif\n#ifdef CLIPPLANE4\nvarying fClipDistance4: f32;\n#endif\n#ifdef CLIPPLANE5\nvarying fClipDistance5: f32;\n#endif\n#ifdef CLIPPLANE6\nvarying fClipDistance6: f32;\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
   },
-  45599: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      d: () => us.c,
-      f: () => us.h
+  54167: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Zr
     });
-    var us = Gs(44657);
-    (0, us.e)()
+    var mr = or(41233);
+    const xr = "fogFragment",
+      Vr = "#ifdef FOG\nvar fog: f32=CalcFogFactor();\n#ifdef PBR\nfog=toLinearSpace(fog);\n#endif\ncolor= vec4f(mix(uniforms.vFogColor,color.rgb,fog),color.a);\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
+    }
   },
-  45578: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      b: () => us.d
+  54145: (rr, Wr, or) => {
+    or.d(Wr, {
+      d: () => Zr
     });
-    var us = Gs(44985);
-    (0, us.c)()
+    var mr = or(41233);
+    const xr = "fogFragmentDeclaration",
+      Vr = "#ifdef FOG\n#define FOGMODE_NONE 0.\n#define FOGMODE_EXP 1.\n#define FOGMODE_EXP2 2.\n#define FOGMODE_LINEAR 3.\nconst E=2.71828;uniform vFogInfos: vec4f;uniform vFogColor: vec3f;varying vFogDistance: vec3f;fn CalcFogFactor()->f32\n{var fogCoeff: f32=1.0;var fogStart: f32=uniforms.vFogInfos.y;var fogEnd: f32=uniforms.vFogInfos.z;var fogDensity: f32=uniforms.vFogInfos.w;var fogDistance: f32=length(fragmentInputs.vFogDistance);if (FOGMODE_LINEAR==uniforms.vFogInfos.x)\n{fogCoeff=(fogEnd-fogDistance)/(fogEnd-fogStart);}\nelse if (FOGMODE_EXP==uniforms.vFogInfos.x)\n{fogCoeff=1.0/pow(E,fogDistance*fogDensity);}\nelse if (FOGMODE_EXP2==uniforms.vFogInfos.x)\n{fogCoeff=1.0/pow(E,fogDistance*fogDistance*fogDensity*fogDensity);}\nreturn clamp(fogCoeff,0.0,1.0);}\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
+    }
   },
-  45560: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      d: () => us.d
+  54037: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Zr
     });
-    var us = Gs(44969);
-    (0, us.h)()
+    var mr = or(41233);
+    const xr = "helperFunctions",
+      Vr = "const PI: f32=3.1415926535897932384626433832795;const TWO_PI: f32=6.283185307179586;const HALF_PI: f32=1.5707963267948966;const RECIPROCAL_PI: f32=0.3183098861837907;const RECIPROCAL_PI2: f32=0.15915494309189535;const RECIPROCAL_PI4: f32=0.07957747154594767;const HALF_MIN: f32=5.96046448e-08; \nconst LinearEncodePowerApprox: f32=2.2;const GammaEncodePowerApprox: f32=1.0/LinearEncodePowerApprox;const LuminanceEncodeApprox: vec3f=vec3f(0.2126,0.7152,0.0722);const Epsilon:f32=0.0000001;fn square(x: f32)->f32 {return x*x;}\nfn saturate(x: f32)->f32 {return clamp(x,0.0,1.0);}\nfn saturateVec3(x: vec3f)->vec3f {return clamp(x,vec3f(),vec3f(1.0));}\nfn saturateEps(x: f32)->f32 {return clamp(x,Epsilon,1.0);}\nfn maxEps(x: f32)->f32 {return max(x,Epsilon);}\nfn maxEpsVec3(x: vec3f)->vec3f {return max(x,vec3f(Epsilon));}\nfn absEps(x: f32)->f32 {return abs(x)+Epsilon;}\nfn transposeMat3(inMatrix: mat3x3f)->mat3x3f {let i0: vec3f=inMatrix[0];let i1: vec3f=inMatrix[1];let i2: vec3f=inMatrix[2];let outMatrix:mat3x3f=mat3x3f(\nvec3(i0.x,i1.x,i2.x),\nvec3(i0.y,i1.y,i2.y),\nvec3(i0.z,i1.z,i2.z)\n);return outMatrix;}\nfn inverseMat3(inMatrix: mat3x3f)->mat3x3f {let a00: f32=inMatrix[0][0];let a01: f32=inMatrix[0][1];let a02: f32=inMatrix[0][2];let a10: f32=inMatrix[1][0];let a11: f32=inMatrix[1][1];let a12: f32=inMatrix[1][2];let a20: f32=inMatrix[2][0];let a21: f32=inMatrix[2][1];let a22: f32=inMatrix[2][2];let b01: f32=a22*a11-a12*a21;let b11: f32=-a22*a10+a12*a20;let b21: f32=a21*a10-a11*a20;let det: f32=a00*b01+a01*b11+a02*b21;return mat3x3f(b01/det,(-a22*a01+a02*a21)/det,(a12*a01-a02*a11)/det,\nb11/det,(a22*a00-a02*a20)/det,(-a12*a00+a02*a10)/det,\nb21/det,(-a21*a00+a01*a20)/det,(a11*a00-a01*a10)/det);}\n#if USE_EXACT_SRGB_CONVERSIONS\nfn toLinearSpaceExact(color: vec3f)->vec3f\n{let nearZeroSection: vec3f=0.0773993808*color;let remainingSection: vec3f=pow(0.947867299*(color+vec3f(0.055)),vec3f(2.4));return select(remainingSection,nearZeroSection,color<=vec3f(0.04045));}\nfn toGammaSpaceExact(color: vec3f)->vec3f\n{let nearZeroSection: vec3f=12.92*color;let remainingSection: vec3f=1.055*pow(color,vec3f(0.41666))-vec3f(0.055);return select(remainingSection,nearZeroSection,color<=vec3f(0.0031308));}\n#endif\nfn toLinearSpace(color: f32)->f32\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nvar nearZeroSection=0.0773993808*color;var remainingSection=pow(0.947867299*(color+0.055),2.4);return select(remainingSection,nearZeroSection,color<=0.04045);\n#else\nreturn pow(color,LinearEncodePowerApprox);\n#endif\n}\nfn toLinearSpaceVec3(color: vec3f)->vec3f\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn toLinearSpaceExact(color);\n#else\nreturn pow(color,vec3f(LinearEncodePowerApprox));\n#endif\n}\nfn toLinearSpaceVec4(color: vec4<f32>)->vec4<f32>\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn vec4f(toLinearSpaceExact(color.rgb),color.a);\n#else\nreturn vec4f(pow(color.rgb,vec3f(LinearEncodePowerApprox)),color.a);\n#endif\n}\nfn toGammaSpace(color: vec4<f32>)->vec4<f32>\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn vec4<f32>(toGammaSpaceExact(color.rgb),color.a);\n#else\nreturn vec4<f32>(pow(color.rgb,vec3f(GammaEncodePowerApprox)),color.a);\n#endif\n}\nfn toGammaSpaceVec3(color: vec3f)->vec3f\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn toGammaSpaceExact(color);\n#else\nreturn pow(color,vec3f(GammaEncodePowerApprox));\n#endif\n}\nfn squareVec3(value: vec3f)->vec3f\n{return value*value;}\nfn pow5(value: f32)->f32 {let sq: f32=value*value;return sq*sq*value;}\nfn double_refract(I: vec3f,N: vec3f,eta: f32)->vec3f {let Tfront: vec3f=refract(I,N,1.0/eta);let Nback: vec3f=normalize(reflect(N,Tfront));return refract(Tfront,-Nback,eta);}\nfn getLuminanceUnclamped(color: vec3f)->f32\n{return dot(color,LuminanceEncodeApprox);}\nfn getLuminance(color: vec3f)->f32\n{return saturate(getLuminanceUnclamped(color));}\nfn getRand(seed: vec2<f32>)->f32 {return fract(sin(dot(seed.xy ,vec2<f32>(12.9898,78.233)))*43758.5453);}\nfn dither(seed: vec2<f32>,varianceAmount: f32)->f32 {let rand: f32=getRand(seed);let normVariance: f32=varianceAmount/255.0;let dither: f32=mix(-normVariance,normVariance,rand);return dither;}\nconst rgbdMaxRange: f32=255.0;fn toRGBD(color: vec3f)->vec4<f32> {let maxRGB: f32=max(max(color.r,max(color.g,color.b)),Epsilon);var D: f32 =max(rgbdMaxRange/maxRGB,1.);D =clamp(floor(D)/255.0,0.,1.);var rgb: vec3f =color.rgb*D;rgb=toGammaSpaceVec3(rgb);return vec4<f32>(saturateVec3(rgb),D);}\nfn fromRGBD(rgbd: vec4<f32>)->vec3f {let rgb=toLinearSpaceVec3(rgbd.rgb);return rgb/rgbd.a;}\nfn parallaxCorrectNormal(vertexPos: vec3f,origVec: vec3f,cubeSize: vec3f,cubePos: vec3f)->vec3f {let invOrigVec: vec3f=vec3f(1.)/origVec;let halfSize: vec3f=cubeSize*0.5;let intersecAtMaxPlane: vec3f=(cubePos+halfSize-vertexPos)*invOrigVec;let intersecAtMinPlane: vec3f=(cubePos-halfSize-vertexPos)*invOrigVec;let largestIntersec: vec3f=max(intersecAtMaxPlane,intersecAtMinPlane);let distance: f32=min(min(largestIntersec.x,largestIntersec.y),largestIntersec.z);let intersectPositionWS: vec3f=vertexPos+origVec*distance;return intersectPositionWS-cubePos;}\nfn equirectangularToCubemapDirection(uv : vec2f)->vec3f {var longitude : f32=uv.x*TWO_PI-PI;var latitude : f32=HALF_PI-uv.y*PI;var direction : vec3f;direction.x=cos(latitude)*sin(longitude);direction.y=sin(latitude);direction.z=cos(latitude)*cos(longitude);return direction;}\nfn sqrtClamped(value: f32)->f32 {return sqrt(max(value,0.));}\nfn avg(value: vec3f)->f32 {return dot(value,vec3f(0.333333333));}\nfn singleScatterToMultiScatterAlbedo(rho_ss: vec3f)->vec3f {let s: vec3f=sqrt(max(vec3f(1.0)-rho_ss,vec3f(0.0)));return (vec3f(1.0)-s)*(vec3f(1.0)-vec3f(0.139)*s)/(vec3f(1.0)+vec3f(1.17)*s);}\nfn multiScatterToSingleScatterAlbedo(rho_ms: vec3f)->vec3f {let s: vec3f=4.09712f+4.20863f*rho_ms-sqrt(9.59217f+41.6808f*rho_ms+17.7126f*rho_ms*rho_ms);return 1.0f-s*s;}\nfn multiScatterToSingleScatterAlbedoWithAniso(rho_ms: vec3f,aniso: f32)->vec3f {let s: vec3f=4.09712+4.20863f*rho_ms-sqrt(9.59217f+41.6808f*rho_ms+17.7126f*rho_ms*rho_ms);return (vec3f(1.0f)-s*s)/maxEpsVec3(vec3f(1.0f)-vec3f(aniso)*s*s);}\nfn min3(v: vec3f)->f32 {return min(v.x,min(v.y,v.z));}\nfn max3(v: vec3f)->f32 {return max(v.x,max(v.y,v.z));}\nfn uint2float(i: u32)->f32 {return bitcast<f32>(0x3F800000u | (i>>9u))-1.0;}\nfn plasticSequence(rstate: u32)->vec2f {return vec2f(uint2float(rstate*3242174889u),\nuint2float(rstate*2447445414u));}\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
+    }
   },
-  45604: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      b: () => us.d
+  54063: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Zr
     });
-    var us = Gs(44907);
-    (0, us.e)()
+    var mr = or(41233);
+    const xr = "logDepthDeclaration",
+      Vr = "#ifdef LOGARITHMICDEPTH\nuniform logarithmicDepthConstant: f32;varying vFragmentDepth: f32;\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
+    }
   },
-  45547: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      b: () => us.h
+  54158: (rr, Wr, or) => {
+    or.d(Wr, {
+      d: () => Zr
     });
-    var us = Gs(44945);
-    (0, us.d)()
+    var mr = or(41233);
+    const xr = "logDepthFragment",
+      Vr = "#ifdef LOGARITHMICDEPTH\nfragmentOutputs.fragDepth=log2(fragmentInputs.vFragmentDepth)*uniforms.logarithmicDepthConstant*0.5;\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
+    }
+  },
+  66466: (rr, Wr, or) => {
+    or.r(Wr), or.d(Wr, {
+      skyPixelShaderWGSL: () => zr
+    });
+    var mr = or(41233),
+      xr = or(54140),
+      Vr = or(54063),
+      Zr = or(54145),
+      dr = or(54037),
+      Rr = or(54149),
+      gr = or(54158),
+      Xr = or(54167);
+    const nr = "imageProcessingCompatibility",
+      Sr = "#ifdef IMAGEPROCESSINGPOSTPROCESS\nfragmentOutputs.color=vec4f(pow(fragmentOutputs.color.rgb, vec3f(2.2)),fragmentOutputs.color.a);\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[nr] || (mr.b.IncludesShadersStoreWGSL[nr] = Sr);
+    const Er = {
+        name: nr,
+        shader: Sr
+      },
+      Br = "skyPixelShader",
+      Nr = "varying vPositionW: vec3f;\n#ifdef VERTEXCOLOR\nvarying vColor: vec4f;\n#endif\n#include<clipPlaneFragmentDeclaration>\nuniform cameraPosition: vec3f;uniform cameraOffset: vec3f;uniform up: vec3f;uniform luminance: f32;uniform turbidity: f32;uniform rayleigh: f32;uniform mieCoefficient: f32;uniform mieDirectionalG: f32;uniform sunPosition: vec3f;uniform cloudiness: f32;\n#ifdef SKY_RAW_HDR_OUTPUT\nuniform maxColorValue: f32;\n#endif\n#include<logDepthDeclaration>\n#include<fogFragmentDeclaration>\nconst ce: f32=2.71828182845904523536028747135266249775724709369995957;const pi: f32=3.141592653589793238462643383279502884197169;const cn: f32=1.0003;const cN: f32=2.545E25;const pn: f32=0.035;const lambda: vec3f= vec3f(680E-9,550E-9,450E-9);const cK: vec3f= vec3f(0.686,0.678,0.666);const cv: f32=4.0;const rayleighZenithLength: f32=8.4E3;const mieZenithLength: f32=1.25E3;const EE: f32=1000.0;const sunAngularDiameterCos: f32=0.999956676946448443553574619906976478926848692873900859324;const cutoffAngle: f32=pi/1.95;const steepness: f32=1.5;const CLOUD_TAU_MAX: f32=15.0;const CLOUD_G: f32=0.5;const CLOUD_G_BACK: f32=-0.5;const CLOUD_BACK_WEIGHT: f32=0.2;fn totalRayleigh(lambdaIn: vec3f)->vec3f\n{return (8.0*pow(pi,3.0)*pow(pow(cn,2.0)-1.0,2.0)*(6.0+3.0*pn))/(3.0*cN*pow(lambdaIn, vec3f(4.0))*(6.0-7.0*pn));}\nfn simplifiedRayleigh()->vec3f\n{return vec3f(0.0005)/ vec3f(94,40,18);}\nfn rayleighPhase(cosTheta: f32)->f32\n{return (3.0/(16.0*pi))*(1.0+pow(cosTheta,2.0));}\nfn totalMie(lambdaIn: vec3f,KIn: vec3f,T: f32)->vec3f\n{var c: f32=(0.2*T)*10E-18;return 0.434*c*pi*pow((2.0*pi)/lambdaIn, vec3f(cv-2.0))*KIn;}\nfn hgPhase(cosTheta: f32,g: f32)->f32\n{return (1.0/(4.0*pi))*((1.0-pow(g,2.0))/pow(1.0-2.0*g*cosTheta+pow(g,2.0),1.5));}\nfn cloudPhase(cosTheta: f32,gForward: f32)->f32\n{return mix(hgPhase(cosTheta,gForward),hgPhase(cosTheta,CLOUD_G_BACK),CLOUD_BACK_WEIGHT);}\nfn sunIntensity(zenithAngleCos: f32)->f32\n{return EE*max(0.0,1.0-exp((-(cutoffAngle-acos(zenithAngleCos))/steepness)));}\nconst A: f32=0.15;const B: f32=0.50;const C: f32=0.10;const D: f32=0.20;const EEE: f32=0.02;const F: f32=0.30;const W: f32=1000.0;fn Uncharted2Tonemap(x: vec3f)->vec3f\n{return ((x*(A*x+C*B)+D*EEE)/(x*(A*x+B)+D*F))-EEE/F;}\n#if DITHER\n#include<helperFunctions>\n#endif\n#define CUSTOM_FRAGMENT_DEFINITIONS\n@fragment\nfn main(input: FragmentInputs)->FragmentOutputs {\n#define CUSTOM_FRAGMENT_MAIN_BEGIN\n#include<clipPlaneFragment>\n/**\n* Sky Color\n*/\nvar sunfade: f32=1.0-clamp(1.0-exp((uniforms.sunPosition.y/450000.0)),0.0,1.0);var rayleighCoefficient: f32=uniforms.rayleigh-(1.0*(1.0-sunfade));var sunDirection: vec3f=normalize(uniforms.sunPosition);var sunE: f32=sunIntensity(dot(sunDirection,uniforms.up));var betaR: vec3f=simplifiedRayleigh()*rayleighCoefficient;var betaM: vec3f=totalMie(lambda,cK,uniforms.turbidity)*uniforms.mieCoefficient;var zenithAngle: f32=acos(max(0.0,dot(uniforms.up,normalize(fragmentInputs.vPositionW-uniforms.cameraPosition+uniforms.cameraOffset))));var sR: f32=rayleighZenithLength/(cos(zenithAngle)+0.15*pow(93.885-((zenithAngle*180.0)/pi),-1.253));var sM: f32=mieZenithLength/(cos(zenithAngle)+0.15*pow(93.885-((zenithAngle*180.0)/pi),-1.253));var Fex: vec3f=exp(-(betaR*sR+betaM*sM));var cosTheta: f32=dot(normalize(fragmentInputs.vPositionW-uniforms.cameraPosition),sunDirection);var rPhase: f32=rayleighPhase(cosTheta*0.5+0.5);var betaRTheta: vec3f=betaR*rPhase;var mPhase: f32=hgPhase(cosTheta,uniforms.mieDirectionalG);var betaMTheta: vec3f=betaM*mPhase;var Lin: vec3f=pow(sunE*((betaRTheta+betaMTheta)/(betaR+betaM))*(1.0-Fex), vec3f(1.5));Lin=Lin*mix( vec3f(1.0),pow(sunE*((betaRTheta+betaMTheta)/(betaR+betaM))*Fex, vec3f(1.0/2.0)), vec3f(clamp(pow(1.0-dot(uniforms.up,sunDirection),5.0),0.0,1.0)));var direction: vec3f=normalize(fragmentInputs.vPositionW-uniforms.cameraPosition);var theta: f32=acos(direction.y);var phi: f32=atan2(direction.z,direction.x);var uv: vec2f= vec2f(phi,theta)/ vec2f(2.0*pi,pi)+ vec2f(0.5,0.0);var L0: vec3f= vec3f(0.1)*Fex;var sundiskTerm: f32=0.0;if (uniforms.cloudiness>0.0) {var cloudTau: f32=uniforms.cloudiness*CLOUD_TAU_MAX;var cloudT: f32=exp(-cloudTau);var cloudG: f32=CLOUD_G*cloudT;var omegaSun: f32=2.0*pi*(1.0-sunAngularDiameterCos);var sharpDisk: f32=smoothstep(sunAngularDiameterCos,sunAngularDiameterCos+0.00002,cosTheta);sundiskTerm=cloudT*sharpDisk+(1.0-cloudT)*omegaSun*cloudPhase(cosTheta,cloudG);} else {sundiskTerm=smoothstep(sunAngularDiameterCos,sunAngularDiameterCos+0.00002,cosTheta);}\nL0=L0+(sunE*19000.0*Fex)*sundiskTerm;var texColor: vec3f=(Lin+L0);texColor=texColor*0.04;texColor=texColor+ vec3f(0.0,0.001,0.0025)*0.3;\n#ifdef SKY_RAW_HDR_OUTPUT\nvar retColor: vec3f=texColor*uniforms.luminance;\n#else\nvar whiteScale: vec3f=1.0/Uncharted2Tonemap( vec3f(W));var g_fMaxLuminance: f32=1.0;var fLumScaled: f32=0.1/uniforms.luminance;var fLumCompressed: f32=(fLumScaled*(1.0+(fLumScaled/(g_fMaxLuminance*g_fMaxLuminance))))/(1.0+fLumScaled);var ExposureBias: f32=fLumCompressed;var curr: vec3f=Uncharted2Tonemap((log2(2.0/pow(uniforms.luminance,4.0)))*texColor);var retColor: vec3f=curr*whiteScale;\n#endif\nvar alpha: f32=1.0;\n#ifdef VERTEXCOLOR\nretColor=retColor.rgb*fragmentInputs.vColor.rgb;\n#endif\n#if defined(VERTEXALPHA) || defined(INSTANCESCOLOR) && defined(INSTANCES)\nalpha*=fragmentInputs.vColor.a;\n#endif\n#if DITHER\nretColor=retColor.rgb+dither(fragmentInputs.position.xy,0.5);\n#endif\n#ifdef SKY_RAW_HDR_OUTPUT\nvar color: vec4f= vec4f(clamp(retColor.rgb, vec3f(0.0), vec3f(uniforms.maxColorValue)),alpha);\n#else\nvar color: vec4f=clamp( vec4f(retColor.rgb,alpha), vec4f(0.0), vec4f(1.0));\n#endif\n#include<logDepthFragment>\n#include<fogFragment>\nfragmentOutputs.color=color;\n#ifndef SKY_RAW_HDR_OUTPUT\n#include<imageProcessingCompatibility>\n#endif\n#define CUSTOM_FRAGMENT_MAIN_END\n}\n";
+    mr.b.ShadersStoreWGSL[Br] || (mr.b.ShadersStoreWGSL[Br] = Nr);
+    const Ur = [xr.e, Vr.e, Zr.d, dr.e, Rr.e, gr.d, Xr.b, Er];
+    for (const Dr of Ur) mr.b.IncludesShadersStoreWGSL[Dr.name] || (mr.b.IncludesShadersStoreWGSL[Dr.name] = Dr.shader);
+    const zr = {
+      name: Br,
+      shader: Nr
+    }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const rr in modules) Object.freeze(modules[rr]);

@@ -2,10 +2,10 @@
  "context": {
   "module": "bloxd_wasm_anim_bg",
   "environment": "bloxd.io",
-  "build": "usu52f.2792ba6c",
-  "url": "https://bloxd.io/static/media/bloxd_wasm_anim_bg.d3fc4e7b152986d310c1.wasm",
-  "sha256": "c76bd5d2dca283f326f82ebbf1a281ef4aebfc1b071ff6acda25877cd503f2fa",
-  "analyzed_at": "2026-12-10T21:20:36+09:00",
+  "build": "u5xdw.1043d2f9",
+  "url": "https://bloxd.io/static/media/bloxd_wasm_anim_bg.67c39e448b0868a1ed20.wasm",
+  "sha256": "80ed336a09d71f06d680fd19a0c6f42a14c9ed7b4654129372c3ceaebe1db57f",
+  "analyzed_at": "2026-12-11T01:39:59+09:00",
   "referenced_by": "bloxd-wasm-anim.js"
  },
  "facts": {
@@ -139,36 +139,36 @@
   },
   "imports": [
    {
-    "module": "URe7",
-    "name": "HgrV",
+    "module": "asAx",
+    "name": "DhgP",
     "kind": "func",
     "index": 0,
     "type": "(i32 i32) -> ()"
    },
    {
-    "module": "URe7",
-    "name": "P6oE",
+    "module": "asAx",
+    "name": "hwTo",
     "kind": "func",
     "index": 1,
     "type": "(i32) -> ()"
    },
    {
-    "module": "URe7",
-    "name": "esEm",
+    "module": "asAx",
+    "name": "DdHF",
     "kind": "func",
     "index": 2,
     "type": "(i32 i32) -> ()"
    },
    {
-    "module": "URe7",
-    "name": "F873",
+    "module": "asAx",
+    "name": "GNXg",
     "kind": "func",
     "index": 3,
     "type": "(i32 i32) -> (i32)"
    },
    {
-    "module": "URe7",
-    "name": "sZnU",
+    "module": "asAx",
+    "name": "sI66",
     "kind": "func",
     "index": 4,
     "type": "(i32 i32) -> ()"
@@ -176,28 +176,28 @@
   ],
   "exports": [
    {
-    "name": "FpzT",
+    "name": "YAzk",
     "kind": "func",
-    "index": 237,
-    "type": "(i32 i32 i32) -> ()"
+    "index": 261,
+    "type": "() -> ()"
    },
    {
-    "name": "dFlm",
+    "name": "JmjB",
     "kind": "global",
-    "index": 2,
+    "index": 1,
     "type": ""
    },
    {
-    "name": "zi0x",
+    "name": "ELyD",
     "kind": "func",
     "index": 213,
     "type": "(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32 i32 i32)"
    },
    {
-    "name": "QJjv",
-    "kind": "global",
-    "index": 1,
-    "type": ""
+    "name": "TgLF",
+    "kind": "func",
+    "index": 237,
+    "type": "(i32 i32 i32) -> ()"
    },
    {
     "name": "memory",
@@ -206,34 +206,34 @@
     "type": ""
    },
    {
-    "name": "d5Ll",
-    "kind": "func",
-    "index": 261,
-    "type": "() -> ()"
-   },
-   {
-    "name": "X8Fb",
-    "kind": "func",
-    "index": 261,
-    "type": "() -> ()"
-   },
-   {
-    "name": "oG7i",
-    "kind": "func",
-    "index": 228,
-    "type": "(i32 i32 i32) -> (i32 i32)"
-   },
-   {
-    "name": "tNSU",
+    "name": "Qzjh",
     "kind": "func",
     "index": 223,
     "type": "(i32 i32 i32 i32) -> (i32)"
    },
    {
-    "name": "lVsv",
+    "name": "oLzM",
+    "kind": "global",
+    "index": 2,
+    "type": ""
+   },
+   {
+    "name": "cVme",
+    "kind": "func",
+    "index": 228,
+    "type": "(i32 i32 i32) -> (i32 i32)"
+   },
+   {
+    "name": "oYQq",
     "kind": "func",
     "index": 222,
     "type": "(i32 i32) -> (i32)"
+   },
+   {
+    "name": "Mkj4",
+    "kind": "func",
+    "index": 261,
+    "type": "() -> ()"
    }
   ],
   "globals": [
@@ -1223,7 +1223,7 @@
      "bytes": 23
     }
    ],
-   "module_name": "734fe5c7ea7f46e3.821",
+   "module_name": "cc8913f549d2371a.821",
    "producers": {}
   },
   "strings": [
@@ -1473,15 +1473,6 @@
  },
  "history": [
   {
-   "build": "gn1nl.b9ab5dee",
-   "at": "2026-12-04T01:12:53+09:00",
-   "size": 429190,
-   "sha256": "741ebf25a7744fc5",
-   "functions": 258,
-   "exports": 10,
-   "imports": 5
-  },
-  {
    "build": "d74n7s.47e0d8cb",
    "at": "2026-12-05T00:18:15+09:00",
    "size": 429190,
@@ -1576,6 +1567,15 @@
    "at": "2026-12-10T21:20:36+09:00",
    "size": 429190,
    "sha256": "c76bd5d2dca283f3",
+   "functions": 258,
+   "exports": 10,
+   "imports": 5
+  },
+  {
+   "build": "u5xdw.1043d2f9",
+   "at": "2026-12-11T01:39:59+09:00",
+   "size": 429190,
+   "sha256": "80ed336a09d71f06",
    "functions": 258,
    "exports": 10,
    "imports": 5

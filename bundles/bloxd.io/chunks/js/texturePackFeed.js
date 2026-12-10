@@ -1,30 +1,30 @@
-export const id = 75;
-export const ids = [75];
+export const id = 76;
+export const ids = [76];
 export const modules = {
-  58491: (ss, ws, Gs) => {
-    Gs.r(ws), Gs.d(ws, {
-      startPageTexturePackFeed: () => Es
+  54268: (rr, Wr, or) => {
+    or.r(Wr), or.d(Wr, {
+      startPageTexturePackFeed: () => Zr
     });
-    var us = Gs(1396),
-      ns = Gs(41),
-      cs = Gs(58482);
+    var mr = or(1343),
+      xr = or(37),
+      Vr = or(54251);
 
-    function Es(ss, ws) {
-      const Gs = new cs.d({
-        store: ns.e,
-        warn: ss,
-        oneShot: ws,
-        fetchLatest: async ss => {
-          const ws = await fetch(`${us.clientSideServerUrls.texturePackUrl}/${ss}.json`, {
+    function Zr(rr, Wr) {
+      const or = new Vr.c({
+        store: xr.f,
+        warn: rr,
+        oneShot: Wr,
+        fetchLatest: async rr => {
+          const Wr = await fetch(`${mr.clientSideServerUrls.texturePackUrl}/${rr}.json`, {
             cache: "reload"
           });
-          if (!ws.ok) throw new Error(`fetching texture pack ${ss} answered HTTP ${ws.status}`);
-          return await ws.json()
+          if (!Wr.ok) throw new Error(`fetching texture pack ${rr} answered HTTP ${Wr.status}`);
+          return await Wr.json()
         }
       });
-      return (0, cs.e)(Gs), Gs
+      return (0, Vr.e)(or), or
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const rr in modules) Object.freeze(modules[rr]);

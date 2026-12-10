@@ -1,344 +1,531 @@
 export const id = 98;
 export const ids = [98];
 export const modules = {
-  41049: (ss, ws, Gs) => {
-    if (Gs.d(ws, {
-        d: () => bs,
-        g: () => ns,
-        i: () => Es,
-        m: () => cs,
-        n: () => gs,
-        p: () => Ms
-      }), 51 == Gs.j) var us = Gs(41055);
-    const ns = ["Wood", "Stone", "Iron", "Gold", "Diamond", "Moonstone", "Magmasteel", "Sanguine", "Astral"],
-      cs = ["Blade", "Guard", "Handle"],
-      Es = {
-        Wood: {
-          material: "Wood",
-          baseSword: "Wood Sword",
-          value: 1,
-          epithet: "Timber",
-          palette: ["#b88a52", "#7d5a32", "#3d2a14"],
-          trait: null,
-          bladeDamage: 0,
-          guardReduction: 0,
-          handleCooldown: 1,
-          handleKnockback: 0,
-          handleReach: 0
-        },
-        Stone: {
-          material: "Stone",
-          baseSword: "Stone Sword",
-          value: 1,
-          epithet: "Flint",
-          palette: ["#a3a3a3", "#6e6e6e", "#333333"],
-          trait: null,
-          bladeDamage: .03,
-          guardReduction: .02,
-          handleCooldown: .98,
-          handleKnockback: .05,
-          handleReach: 0
-        },
-        Iron: {
-          material: "Iron",
-          baseSword: "Iron Sword",
-          value: 2,
-          epithet: "Ironclad",
-          palette: ["#e6e6e6", "#a8a8a8", "#444444"],
-          trait: "defence",
-          bladeDamage: .06,
-          guardReduction: .05,
-          handleCooldown: .95,
-          handleKnockback: .1,
-          handleReach: 0
-        },
-        Gold: {
-          material: "Gold",
-          baseSword: "Gold Sword",
-          value: 2,
-          epithet: "Gilded",
-          palette: ["#ffe766", "#e0a91d", "#6b4a07"],
-          trait: "coins",
-          bladeDamage: .07,
-          guardReduction: .04,
-          handleCooldown: .94,
-          handleKnockback: .05,
-          handleReach: 0
-        },
-        Diamond: {
-          material: "Diamond",
-          baseSword: "Diamond Sword",
-          value: 4,
-          epithet: "Brilliant",
-          palette: ["#8ff5ec", "#2fbcb0", "#0d4f4a"],
-          trait: "crit",
-          bladeDamage: .12,
-          guardReduction: .07,
-          handleCooldown: .92,
-          handleKnockback: .1,
-          handleReach: 0
-        },
-        Moonstone: {
-          material: "Moonstone",
-          baseSword: "Moonstone Sword",
-          value: 4,
-          epithet: "Moonlit",
-          palette: ["#d9d2ff", "#8f7fe0", "#352a73"],
-          trait: "bossBane",
-          bladeDamage: .15,
-          guardReduction: .08,
-          handleCooldown: .9,
-          handleKnockback: .1,
-          handleReach: .25
-        },
-        Magmasteel: {
-          material: "Magmasteel",
-          baseSword: "Magmasteel Sword",
-          value: 8,
-          epithet: "Molten",
-          palette: ["#ffb347", "#e0461b", "#4f1208"],
-          trait: "firePool",
-          bladeDamage: .29,
-          guardReduction: .1,
-          handleCooldown: .88,
-          handleKnockback: .2,
-          handleReach: .35
-        },
-        Sanguine: {
-          material: "Sanguine",
-          baseSword: "Sanguine Sword",
-          value: 8,
-          epithet: "Crimson",
-          palette: ["#ff6b7a", "#b0172f", "#45040f"],
-          trait: "lifesteal",
-          bladeDamage: .29,
-          guardReduction: .1,
-          handleCooldown: .87,
-          handleKnockback: .15,
-          handleReach: .35
-        },
-        Astral: {
-          material: "Astral",
-          baseSword: "Astral Sword",
-          value: 10,
-          epithet: "Starforged",
-          palette: ["#9fd8ff", "#5a6bff", "#1c1550"],
-          trait: "starfall",
-          bladeDamage: .4,
-          guardReduction: .12,
-          handleCooldown: .83,
-          handleKnockback: .2,
-          handleReach: .5
-        }
+  37418: (rr, Wr, or) => {
+    or.d(Wr, {
+      c: () => mr
+    });
+    const mr = {
+      "AK-47": {
+        gunType: "semi_automatic",
+        scopeType: "none",
+        muzzleFlashOffsetFromGun: [-5.5, -.25, 0],
+        muzzleFlashScale: 1.5,
+        autoFireWithMouse: !0,
+        fireRate: 600,
+        cadenceMs: 75,
+        equipDelay: 24,
+        damage: 20,
+        reloadTime: 2300,
+        clipSize: 30,
+        tagSpeedMult: .8,
+        subsequentTagSpeedReductionScalar: .55,
+        inaccuracyStanding: 10,
+        inaccuracyFromShot: 22,
+        inaccuracyMovement: 45,
+        yVelocityInaccuracy: 4,
+        inaccuracyFromJump: 45,
+        altInaccuracyStanding: 5,
+        altInaccuracyFromShot: 9,
+        altInaccuracyMovement: 28,
+        recoveryRate: .005,
+        minKickback: .023,
+        maxKickback: .06,
+        kickbackRate: 10,
+        kickbackDecreaseRate: 5e-6
       },
-      Ks = 4,
-      bs = "Coal",
-      os = {
-        Blade: 1,
-        Guard: .6,
-        Handle: .4
+      M16: {
+        gunType: "semi_automatic",
+        scopeType: "none",
+        muzzleFlashOffsetFromGun: [-5.5, -.5, 0],
+        muzzleFlashScale: 1.5,
+        autoFireWithMouse: !0,
+        fireRate: 708,
+        cadenceMs: 60 / 900 * 1e3,
+        equipDelay: 23,
+        damage: 17,
+        reloadTime: 2300,
+        clipSize: 30,
+        tagSpeedMult: .8,
+        subsequentTagSpeedReductionScalar: .55,
+        inaccuracyStanding: 8,
+        inaccuracyFromShot: 12,
+        inaccuracyMovement: 35,
+        yVelocityInaccuracy: 4,
+        inaccuracyFromJump: 45,
+        altInaccuracyStanding: 3,
+        altInaccuracyFromShot: 8,
+        altInaccuracyMovement: 20,
+        recoveryRate: .005,
+        minKickback: .022,
+        maxKickback: .06,
+        kickbackRate: 10,
+        kickbackDecreaseRate: 5e-6
       },
-      Zs = 1.15,
-      Us = 1.35,
-      Ps = .06,
-      xs = {
-        defence: {
-          name: "Bulwark",
-          amount: .06,
-          describe: ss => `${ys(.06*ss)} less damage taken`
-        },
-        coins: {
-          name: "Midas",
-          amount: 4,
-          describe: ss => `Mobs you slay drop ${Math.round(4*ss)}+ extra coins`
-        },
-        crit: {
-          name: "Keen Edge",
-          chance: .12,
-          amount: .6,
-          describe: ss => `${ys(.12*ss)} chance to strike for +60% damage`
-        },
-        bossBane: {
-          name: "Bossbane",
-          amount: .2,
-          describe: ss => `+${ys(.2*ss)} damage to bosses`
-        },
-        firePool: {
-          name: "Magma Pool",
-          chance: .15,
-          amount: .12,
-          cooldownMs: 3e3,
-          describe: ss => `${ys(.15*ss)} chance to leave a fire pool under the mob that burns for 3s`
-        },
-        lifesteal: {
-          name: "Bloodthirst",
-          amount: .06,
-          describe: ss => `Heal ${ys(.06*ss)} of the damage you deal`
-        },
-        starfall: {
-          name: "Starfall",
-          chance: .1,
-          amount: .6,
-          cooldownMs: 4e3,
-          describe: ss => `${ys(.1*ss)} chance to call a falling star that hits nearby mobs and slows them`
-        }
+      MP40: {
+        gunType: "submachine",
+        scopeType: "none",
+        muzzleFlashOffsetFromGun: [-5.5, -.25, 0],
+        muzzleFlashScale: 1.5,
+        autoFireWithMouse: !0,
+        fireRate: 900,
+        cadenceMs: 40,
+        equipDelay: 22,
+        damage: 14,
+        reloadTime: 1700,
+        clipSize: 30,
+        tagSpeedMult: .85,
+        subsequentTagSpeedReductionScalar: .4,
+        inaccuracyStanding: 13,
+        inaccuracyFromShot: 15,
+        inaccuracyMovement: 6,
+        yVelocityInaccuracy: 4,
+        inaccuracyFromJump: 55,
+        altInaccuracyStanding: 11,
+        altInaccuracyFromShot: 12,
+        altInaccuracyMovement: 5,
+        recoveryRate: .005,
+        minKickback: .022,
+        maxKickback: .05,
+        kickbackRate: 10,
+        kickbackDecreaseRate: 5e-6
       },
-      qs = {
-        eclipseField: {
-          name: "Eclipse Field",
-          description: "Right-click: slow every mob within 6 blocks for 3s",
-          cooldownMs: 25e3
-        },
-        starfall: {
-          name: "Meteor Shower",
-          description: "Right-click: call five falling stars around you",
-          cooldownMs: 3e4
-        },
-        magmaWave: {
-          name: "Magma Wave",
-          description: "Right-click: lay a line of fire pools ahead of you",
-          cooldownMs: 2e4
-        },
-        bloodPact: {
-          name: "Blood Pact",
-          description: "Right-click: heal 30% of your health",
-          cooldownMs: 4e4
-        },
-        moonDash: {
-          name: "Moon Dash",
-          description: "Right-click: dash forward, striking mobs you pass",
-          cooldownMs: 12e3
-        },
-        warcry: {
-          name: "Warcry",
-          description: "Right-click: deal 30% more damage for 8s",
-          cooldownMs: 35e3
-        },
-        quake: {
-          name: "Quake",
-          description: "Right-click: slam the ground, hurling mobs within 5 blocks",
-          cooldownMs: 18e3
-        },
-        gildedEdge: {
-          name: "Gilded Edge",
-          description: "Right-click: your next 5 hits deal 50% more damage",
-          cooldownMs: 25e3
-        }
+      "TAR-21": {
+        gunType: "rifle",
+        scopeType: "none",
+        muzzleFlashOffsetFromGun: [-7.5, -.5, 0],
+        muzzleFlashScale: 3,
+        autoFireWithMouse: !1,
+        fireRate: 128,
+        cadenceMs: 400,
+        equipDelay: 119,
+        damage: 50,
+        reloadTime: 2300,
+        clipSize: 20,
+        tagSpeedMult: .75,
+        subsequentTagSpeedReductionScalar: .6,
+        inaccuracyStanding: 10,
+        inaccuracyFromShot: 60,
+        inaccuracyMovement: 45,
+        yVelocityInaccuracy: 4,
+        inaccuracyFromJump: 75,
+        altInaccuracyStanding: 6,
+        altInaccuracyFromShot: 40,
+        altInaccuracyMovement: 30,
+        recoveryRate: .0065,
+        minKickback: .04,
+        maxKickback: .05,
+        kickbackRate: 25,
+        kickbackDecreaseRate: 5e-6
       },
-      ks = 51 == Gs.j ? us.e : null,
-      Qs = "skyblock:forged:";
-
-    function Ms(ss, ws) {
-      return `${ss} ${ws}`
-    }
-    ns.flatMap((ss => cs.map((ws => Ms(ss, ws)))));
-
-    function ls(ss) {
-      let {
-        blade: ws,
-        guard: Gs,
-        handle: us
-      } = ss;
-      return `${Qs}${ws.toLowerCase()}-${Gs.toLowerCase()}-${us.toLowerCase()}`
-    }
-
-    function Cs(ss) {
-      if (! function(ss) {
-          return "string" === typeof ss && ss.startsWith(Qs)
-        }(ss)) return null;
-      const ws = ss.slice(Qs.length).split("-").map((ss => ns.find((ws => ws.toLowerCase() === ss))));
-      return 3 !== ws.length || ws.includes(void 0) ? null : {
-        blade: ws[0],
-        guard: ws[1],
-        handle: ws[2]
+      M1911: {
+        gunType: "pistol",
+        scopeType: "none",
+        muzzleFlashOffsetFromGun: [-3.5, -1, 0],
+        autoFireWithMouse: !1,
+        fireRate: 600,
+        cadenceMs: 75,
+        equipDelay: 24,
+        damage: 22,
+        reloadTime: 1500,
+        clipSize: 16,
+        tagSpeedMult: .8,
+        subsequentTagSpeedReductionScalar: .55,
+        inaccuracyStanding: 15,
+        inaccuracyFromShot: 20,
+        inaccuracyMovement: 15,
+        yVelocityInaccuracy: 1.5,
+        inaccuracyFromJump: 15,
+        altInaccuracyStanding: 12,
+        altInaccuracyFromShot: 12,
+        altInaccuracyMovement: 10,
+        recoveryRate: .01,
+        minKickback: .045,
+        maxKickback: .05,
+        kickbackRate: 0,
+        kickbackDecreaseRate: 8e-6
+      },
+      "One Shot Pistol": {
+        gunType: "semi_automatic",
+        scopeType: "none",
+        muzzleFlashOffsetFromGun: [-3.5, -1, 0],
+        autoFireWithMouse: !1,
+        fireRate: 600,
+        cadenceMs: 75,
+        equipDelay: 24,
+        damage: 1,
+        reloadTime: 5e3,
+        clipSize: 1,
+        tagSpeedMult: .8,
+        subsequentTagSpeedReductionScalar: .55,
+        inaccuracyStanding: 0,
+        inaccuracyFromShot: 25,
+        inaccuracyMovement: 15,
+        yVelocityInaccuracy: 1.01,
+        inaccuracyFromJump: 25,
+        altInaccuracyStanding: 10,
+        altInaccuracyFromShot: 25,
+        altInaccuracyMovement: 25,
+        recoveryRate: .005,
+        minKickback: .045,
+        maxKickback: .045,
+        kickbackRate: 0,
+        kickbackDecreaseRate: 5e-6
+      },
+      "Double Barrel": {
+        gunType: "shotgun",
+        scopeType: "none",
+        muzzleFlashOffsetFromGun: [-6.5, -1, 0],
+        muzzleFlashScale: 5,
+        autoFireWithMouse: !1,
+        fireRate: 150,
+        cadenceMs: 120,
+        equipDelay: 284,
+        damage: 12,
+        shotPelletCount: 10,
+        clipSize: 2,
+        reloadBulletsIndividually: !0,
+        bulletReloadTime: 650,
+        cockTime: 400,
+        tagSpeedMult: .65,
+        subsequentTagSpeedReductionScalar: .6,
+        inaccuracyStanding: 110,
+        inaccuracyFromShot: 90,
+        inaccuracyMovement: 28,
+        yVelocityInaccuracy: 5,
+        inaccuracyFromJump: 150,
+        altInaccuracyStanding: 55,
+        altInaccuracyFromShot: 55,
+        altInaccuracyMovement: 16,
+        hasVerticalInaccuracy: !0,
+        recoveryRate: .008,
+        minKickback: .18,
+        maxKickback: .22,
+        kickbackRate: 0,
+        kickbackDecreaseRate: 5e-6
+      },
+      AWP: {
+        gunType: "rifle",
+        scopeType: "sniper",
+        muzzleFlashOffsetFromGun: [-8, -2, 0],
+        muzzleFlashScale: 2,
+        autoFireWithMouse: !1,
+        fireRate: 42.8,
+        cadenceMs: 60 / 43 * 1e3,
+        equipDelay: 156,
+        damage: 70,
+        reloadTime: 2500,
+        clipSize: 5,
+        tagSpeedMult: .75,
+        subsequentTagSpeedReductionScalar: .6,
+        inaccuracyStanding: 150,
+        inaccuracyFromShot: 200,
+        inaccuracyMovement: 150,
+        yVelocityInaccuracy: 4,
+        inaccuracyFromJump: 75,
+        altInaccuracyStanding: 1,
+        altInaccuracyFromShot: 1,
+        altInaccuracyMovement: 112,
+        recoveryRate: .02,
+        minKickback: .1,
+        maxKickback: .1,
+        kickbackRate: 0,
+        kickbackDecreaseRate: 5e-6,
+        aimZoomFactor: 3.5
+      },
+      Deagle: {
+        gunType: "rifle",
+        scopeType: "none",
+        muzzleFlashOffsetFromGun: [-3.5, -1, 0],
+        muzzleFlashScale: 1.3,
+        autoFireWithMouse: !1,
+        fireRate: 200,
+        cadenceMs: 60 / 220 * 1e3,
+        equipDelay: 44,
+        damage: 36,
+        reloadTime: 2e3,
+        clipSize: 7,
+        tagSpeedMult: .78,
+        subsequentTagSpeedReductionScalar: .55,
+        inaccuracyStanding: 9,
+        inaccuracyFromShot: 22,
+        inaccuracyMovement: 14,
+        yVelocityInaccuracy: 1.5,
+        inaccuracyFromJump: 11,
+        altInaccuracyStanding: 7,
+        altInaccuracyFromShot: 14,
+        altInaccuracyMovement: 9,
+        recoveryRate: .003,
+        minKickback: .07,
+        maxKickback: .095,
+        kickbackRate: 6,
+        kickbackDecreaseRate: 6e-6
+      },
+      "Striker-12": {
+        gunType: "shotgun",
+        scopeType: "none",
+        muzzleFlashOffsetFromGun: [-6.5, -1, 0],
+        muzzleFlashScale: 3.5,
+        autoFireWithMouse: !0,
+        fireRate: 185,
+        cadenceMs: 250,
+        equipDelay: 92,
+        damage: 5,
+        shotPelletCount: 12,
+        clipSize: 12,
+        reloadTime: 2600,
+        tagSpeedMult: .68,
+        subsequentTagSpeedReductionScalar: .58,
+        inaccuracyStanding: 144,
+        inaccuracyFromShot: 120,
+        inaccuracyMovement: 48,
+        yVelocityInaccuracy: 7,
+        inaccuracyFromJump: 95,
+        altInaccuracyStanding: 80,
+        altInaccuracyFromShot: 80,
+        altInaccuracyMovement: 32,
+        hasVerticalInaccuracy: !0,
+        recoveryRate: .0055,
+        minKickback: .09,
+        maxKickback: .12,
+        kickbackRate: 4,
+        kickbackDecreaseRate: 5e-6
+      },
+      VSR: {
+        gunType: "submachine",
+        scopeType: "sniper",
+        keepScopeOnShot: !0,
+        muzzleFlashOffsetFromGun: [-6.5, -.5, 0],
+        muzzleFlashScale: 2,
+        autoFireWithMouse: !0,
+        fireRate: 450,
+        cadenceMs: 60 / 620 * 1e3,
+        equipDelay: 45,
+        damage: 15,
+        reloadTime: 1700,
+        clipSize: 20,
+        tagSpeedMult: .78,
+        subsequentTagSpeedReductionScalar: .58,
+        inaccuracyStanding: 44,
+        inaccuracyFromShot: 64,
+        inaccuracyMovement: 64,
+        yVelocityInaccuracy: 5,
+        inaccuracyFromJump: 55,
+        altInaccuracyStanding: 5,
+        altInaccuracyFromShot: 8,
+        altInaccuracyMovement: 32,
+        recoveryRate: .0055,
+        minKickback: .018,
+        maxKickback: .04,
+        kickbackRate: 12,
+        kickbackDecreaseRate: 5e-6,
+        aimZoomFactor: 2.4
+      },
+      Minigun: {
+        gunType: "submachine",
+        scopeType: "none",
+        muzzleFlashOffsetFromGun: [-8, -2, 0],
+        muzzleFlashScale: 5,
+        autoFireWithMouse: !0,
+        fireRate: 1800,
+        cadenceMs: 15,
+        equipDelay: 19,
+        damage: 20,
+        reloadTime: 2400,
+        clipSize: 100,
+        tagSpeedMult: .75,
+        subsequentTagSpeedReductionScalar: .6,
+        inaccuracyStanding: 25,
+        inaccuracyFromShot: 15,
+        inaccuracyMovement: 20,
+        yVelocityInaccuracy: 4,
+        inaccuracyFromJump: 75,
+        altInaccuracyStanding: 25,
+        altInaccuracyFromShot: 15,
+        altInaccuracyMovement: 20,
+        hasVerticalInaccuracy: !0,
+        recoveryRate: .01,
+        minKickback: .005,
+        maxKickback: .005,
+        kickbackRate: 0,
+        kickbackDecreaseRate: 1e-5
+      },
+      SKAR: {
+        gunType: "semi_automatic",
+        scopeType: "none",
+        muzzleFlashOffsetFromGun: [-5.5, -.5, 0],
+        muzzleFlashScale: 1.5,
+        autoFireWithMouse: !0,
+        fireRate: 450,
+        cadenceMs: 60 / 550 * 1e3,
+        equipDelay: 27,
+        damage: 33,
+        reloadTime: 2800,
+        clipSize: 20,
+        tagSpeedMult: .8,
+        subsequentTagSpeedReductionScalar: .55,
+        inaccuracyStanding: 8,
+        inaccuracyFromShot: 22,
+        inaccuracyMovement: 35,
+        yVelocityInaccuracy: 4,
+        inaccuracyFromJump: 45,
+        altInaccuracyStanding: 3,
+        altInaccuracyFromShot: 15,
+        altInaccuracyMovement: 20,
+        recoveryRate: .008,
+        minKickback: .04,
+        maxKickback: .109,
+        kickbackRate: 10,
+        kickbackDecreaseRate: 5e-6
+      },
+      FMR: {
+        gunType: "semi_automatic",
+        scopeType: "none",
+        muzzleFlashOffsetFromGun: [-5.5, -.5, 0],
+        muzzleFlashScale: 1.5,
+        autoFireWithMouse: !1,
+        fireRate: 450,
+        cadenceMs: 150,
+        equipDelay: 16,
+        burstCount: 3,
+        burstDelay: 200 / 3,
+        damage: 17,
+        reloadTime: 2200,
+        clipSize: 21,
+        tagSpeedMult: .8,
+        subsequentTagSpeedReductionScalar: .55,
+        inaccuracyStanding: 6,
+        inaccuracyFromShot: 8,
+        inaccuracyMovement: 30,
+        yVelocityInaccuracy: 4,
+        inaccuracyFromJump: 45,
+        altInaccuracyStanding: 2.5,
+        altInaccuracyFromShot: 5.5,
+        altInaccuracyMovement: 17,
+        recoveryRate: .007,
+        minKickback: .015,
+        maxKickback: .04,
+        kickbackRate: 10,
+        kickbackDecreaseRate: 5e-6
+      },
+      "Block-19": {
+        gunType: "pistol",
+        scopeType: "none",
+        muzzleFlashOffsetFromGun: [-3.5, -1, 0],
+        autoFireWithMouse: !1,
+        fireRate: 200,
+        cadenceMs: 60 / 210 * 1e3,
+        equipDelay: 45,
+        burstCount: 4,
+        burstDelay: 38,
+        damage: 20,
+        reloadTime: 1350,
+        clipSize: 24,
+        tagSpeedMult: .8,
+        subsequentTagSpeedReductionScalar: .55,
+        inaccuracyStanding: 12,
+        inaccuracyFromShot: 14,
+        inaccuracyMovement: 14,
+        yVelocityInaccuracy: 1.5,
+        inaccuracyFromJump: 14,
+        altInaccuracyStanding: 9,
+        altInaccuracyFromShot: 9,
+        altInaccuracyMovement: 8,
+        recoveryRate: .008,
+        minKickback: .04,
+        maxKickback: .055,
+        kickbackRate: 6,
+        kickbackDecreaseRate: 8e-6
+      },
+      "Mini Izu": {
+        gunType: "pistol",
+        scopeType: "none",
+        muzzleFlashOffsetFromGun: [-5.5, -1, 0],
+        autoFireWithMouse: !0,
+        fireRate: 923,
+        cadenceMs: 60 / 1615 * 1e3,
+        equipDelay: 21,
+        damage: 13,
+        reloadTime: 1400,
+        clipSize: 22,
+        tagSpeedMult: .85,
+        subsequentTagSpeedReductionScalar: .4,
+        inaccuracyStanding: 15,
+        inaccuracyFromShot: 20,
+        inaccuracyMovement: 8,
+        yVelocityInaccuracy: 4,
+        inaccuracyFromJump: 60,
+        altInaccuracyStanding: 12,
+        altInaccuracyFromShot: 16,
+        altInaccuracyMovement: 6,
+        recoveryRate: .005,
+        minKickback: .03,
+        maxKickback: .075,
+        kickbackRate: 12,
+        kickbackDecreaseRate: 5e-6
+      },
+      GPMG: {
+        gunType: "rifle",
+        scopeType: "none",
+        muzzleFlashOffsetFromGun: [-12.5, -.5, 0],
+        muzzleFlashScale: 2,
+        autoFireWithMouse: !0,
+        fireRate: 600,
+        cadenceMs: 60 / 700 * 1e3,
+        equipDelay: 25,
+        damage: 24,
+        reloadTime: 4500,
+        clipSize: 75,
+        tagSpeedMult: .78,
+        subsequentTagSpeedReductionScalar: .55,
+        inaccuracyStanding: 10,
+        inaccuracyFromShot: 24,
+        inaccuracyMovement: 45,
+        yVelocityInaccuracy: 4,
+        inaccuracyFromJump: 55,
+        altInaccuracyStanding: 4,
+        altInaccuracyFromShot: 16,
+        altInaccuracyMovement: 24,
+        hasVerticalInaccuracy: !0,
+        recoveryRate: .01,
+        minKickback: .032,
+        maxKickback: .09,
+        kickbackRate: 9,
+        kickbackDecreaseRate: 1e-5
+      },
+      DMR: {
+        gunType: "semi_automatic",
+        scopeType: "sniper",
+        keepScopeOnShot: !0,
+        muzzleFlashOffsetFromGun: [-6, -.5, 0],
+        muzzleFlashScale: 1.6,
+        autoFireWithMouse: !1,
+        fireRate: 270,
+        cadenceMs: 200,
+        equipDelay: 37,
+        damage: 34,
+        reloadTime: 2200,
+        clipSize: 8,
+        tagSpeedMult: .78,
+        subsequentTagSpeedReductionScalar: .55,
+        inaccuracyStanding: 8,
+        inaccuracyFromShot: 18,
+        inaccuracyMovement: 30,
+        yVelocityInaccuracy: 2,
+        inaccuracyFromJump: 30,
+        altInaccuracyStanding: 1.5,
+        altInaccuracyFromShot: 6,
+        altInaccuracyMovement: 18,
+        recoveryRate: .004,
+        minKickback: .04,
+        maxKickback: .065,
+        kickbackRate: 5,
+        kickbackDecreaseRate: 6e-6,
+        aimZoomFactor: 2.8
       }
-    }
-    const ms = new Map;
-
-    function gs(ss) {
-      var ws;
-      let Gs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ks;
-      const us = "string" === typeof ss ? Cs(ss) : ss;
-      if (null === us) return null;
-      const ns = ls(us),
-        bs = Gs === ks ? ms.get(ns) : void 0;
-      if (void 0 !== bs) return bs;
-      const Qs = function(ss, ws) {
-        var Gs, us, ns, bs, ks, Qs, Ms, Cs, ms;
-        const {
-          blade: gs,
-          guard: zs,
-          handle: Os
-        } = ss, Is = Es, es = gs === zs && zs === Os, Bs = Ds((1 + Is[gs].bladeDamage) * (es ? 1 + Ps : 1)), Hs = null !== (Gs = ws.damageMultiplier) && void 0 !== Gs ? Gs : Bs, Ts = null !== (us = ws.cooldownMultiplier) && void 0 !== us ? us : Is[Os].handleCooldown, hs = null !== (ns = ws.knockbackMultiplier) && void 0 !== ns ? ns : Ds(1 + Is[Os].handleKnockback), Ss = null !== (bs = ws.reachBonus) && void 0 !== bs ? bs : Is[Os].handleReach, ts = null !== (ks = ws.damageReduction) && void 0 !== ks ? ks : Is[zs].guardReduction, Rs = null !== (Qs = ws.traits) && void 0 !== Qs ? Qs : function(ss) {
-          const ws = {},
-            Gs = {};
-          for (const Ks of cs) {
-            var us, ns;
-            const cs = Es[rs(ss, Ks)].trait;
-            null !== cs && (ws[cs] = (null !== (us = ws[cs]) && void 0 !== us ? us : 0) + os[Ks], Gs[cs] = (null !== (ns = Gs[cs]) && void 0 !== ns ? ns : 0) + 1)
-          }
-          for (const cs of Object.keys(ws)) {
-            const ss = 3 === Gs[cs] ? Us : 2 === Gs[cs] ? Zs : 1;
-            ws[cs] = Ds(ws[cs] * ss)
-          }
-          return ws
-        }(ss), Ws = null !== (Ms = ws.ability) && void 0 !== Ms ? Ms : null, Vs = void 0 !== ws.name, Ls = null !== (Cs = ws.name) && void 0 !== Cs ? Cs : es ? `Pure ${gs} Sword` : `${Is[zs].epithet} ${gs} Sword`, ps = null !== (ms = ws.lore) && void 0 !== ms ? ms : `Forged by the Forge Mother from a ${gs.toLowerCase()} blade, ${zs.toLowerCase()} guard and ${Os.toLowerCase()} handle.`, vs = function(ss) {
-          let {
-            blade: ws,
-            guard: Gs,
-            handle: us
-          } = ss;
-          const ns = Es;
-          return Ks * (ns[ws].value + ns[Gs].value + ns[us].value)
-        }(ss), Ys = Is[gs].value + Is[zs].value + Is[Os].value, as = Vs ? "Tier 5" : Ys <= 4 ? "Tier 1" : Ys <= 8 ? "Tier 2" : Ys <= 14 ? "Tier 3" : Ys <= 22 ? "Tier 4" : "Tier 5", fs = [];
-        1 !== Hs && fs.push(`${Fs(Hs-1)} damage`);
-        1 !== Ts && fs.push(`${ys(1/Ts-1)} faster strikes`);
-        1 !== hs && fs.push(`${Fs(hs-1)} knockback`);
-        Ss > 0 && fs.push(`+${Ss} reach`);
-        ts > 0 && fs.push(`${ys(ts)} less damage taken while held`);
-        const Ns = [];
-        for (const cs of Object.keys(Rs)) Ns.push(`${xs[cs].name}: ${xs[cs].describe(Rs[cs])}`);
-        null !== Ws && Ns.push(`${qs[Ws].name}: ${qs[Ws].description}`);
-        return fs.push(...Ns), {
-          id: ls(ss),
-          parts: ss,
-          baseSword: Is[gs].baseSword,
-          displayName: Ls,
-          lore: ps,
-          properties: fs,
-          effects: Ns,
-          named: Vs,
-          damageMultiplier: Hs,
-          cooldownMultiplier: Ts,
-          knockbackMultiplier: hs,
-          reachBonus: Ss,
-          damageReduction: ts,
-          traits: Rs,
-          ability: Ws,
-          coalCost: vs,
-          enchantmentTier: as,
-          powerMultiplier: Ds(Hs / Ts)
-        }
-      }(us, null !== (ws = Gs[ns]) && void 0 !== ws ? ws : {});
-      return Gs === ks && ms.set(ns, Qs), Qs
-    }
-
-    function rs(ss, ws) {
-      return "Blade" === ws ? ss.blade : "Guard" === ws ? ss.guard : ss.handle
-    }
-
-    function Ds(ss) {
-      return Math.round(100 * ss) / 100
-    }
-
-    function ys(ss) {
-      return `${Math.round(100*ss)}%`
-    }
-
-    function Fs(ss) {
-      return `${ss>=0?"+":""}${ys(ss)}`
-    }
+    };
+    for (const xr of Object.values(mr)) xr.msPerRound = 60 / xr.fireRate * 1e3, xr.msPerRoundTouchScreen = void 0 !== xr.fireRateWithHeldTouch ? 60 / xr.fireRateWithHeldTouch * 1e3 : xr.msPerRound, xr.cadenceMs ??= xr.msPerRound, xr.altYVelocityInaccuracy ??= xr.yVelocityInaccuracy, xr.altInaccuracyFromJump ??= xr.inaccuracyFromJump
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const rr in modules) Object.freeze(modules[rr]);

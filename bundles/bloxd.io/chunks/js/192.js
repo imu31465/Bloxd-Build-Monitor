@@ -1,3021 +1,1672 @@
 export const id = 192;
 export const ids = [192];
 export const modules = {
-  37331: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      d: () => Us
+  11483: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => gr,
+      i: () => Rr,
+      m: () => Er,
+      n: () => Xr
     });
-    var us = Gs(1294),
-      ns = Gs.n(us),
-      cs = Gs(1781),
-      Es = Gs(1773),
-      Ks = Gs(2467),
-      bs = Gs(2277),
-      os = Gs(1481);
+    var mr = or(11442),
+      xr = or(4074);
+    const Vr = [{
+        id: "shop",
+        key: ".TouchInventoryKey.ShopKey",
+        x: "--touch-shop-onscreen-x",
+        y: "--touch-shop-onscreen-y",
+        on: "--touch-shop-onscreen-on"
+      }, {
+        id: "bag",
+        key: ".TouchInventoryKey.BagKey",
+        x: "--touch-bag-onscreen-x",
+        y: "--touch-bag-onscreen-y",
+        on: null
+      }],
+      Zr = ".HotBarContainer.Touch .TouchInventoryKeys";
 
-    function Zs(ss) {
-      return Array.isArray(ss) ? ss.map((ss => "object" === typeof ss && "style" in ss && ss.style ? {
-        ...ss,
-        style: {
-          ...ss.style,
-          colour: void 0,
-          color: void 0
-        }
-      } : ss)) : ss
+    function dr(rr) {
+      return Vr.find((Wr => rr.matches(Wr.key)))
     }
 
-    function Us(ss) {
-      var ws, Gs;
-      let {
-        title: us,
-        buttonText: Us,
-        onClick: Ps,
-        analyticsClick: xs,
-        touchPressOn: qs,
-        compact: ks = !1
-      } = ss;
-      return (0, os.jsxs)("div", {
-        className: ns()("ShopHyperOffer", {
-          Compact: ks
-        }),
-        "data-pad-focusable": !0,
-        ...(0, cs.getAnalyticsClickAttributes)(xs),
-        ...qs ? (0, Es.f)(Ps, qs) : {
-          onClick: Ps
-        },
-        children: [(0, os.jsx)(Ks.d, {
-          className: "ShopHyperOfferLogo"
-        }), (0, os.jsx)("div", {
-          className: "ShopHyperOfferTitle",
-          children: (0, os.jsx)(bs.b, {
-            text: null !== (ws = Zs(us)) && void 0 !== ws ? ws : ""
-          })
-        }), !ks && void 0 !== Us && (0, os.jsx)("div", {
-          className: "ShopHyperOfferButton",
-          children: (0, os.jsx)(bs.b, {
-            text: null !== (Gs = Zs(Us)) && void 0 !== Gs ? Gs : ""
-          })
-        })]
-      })
+    function Rr(rr) {
+      var Wr, or;
+      return null !== (Wr = null === (or = dr(rr)) || void 0 === or ? void 0 : or.id) && void 0 !== Wr ? Wr : null
     }
-  },
-  11395: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      b: () => bs
-    });
-    var us = Gs(22),
-      ns = Gs(2649),
-      cs = Gs(1618),
-      Es = Gs(1675),
-      Ks = Gs(5996);
-    const bs = async () => {
-      if ((0, Es.n)()) {
-        if (!0 !== await cs.NotificationProvider.showPromptPopup({
-            title: "controller:menusLeaveGameTitle",
-            confirmText: "controller:menusLeaveGameLeave",
-            cancelText: "controller:menusLeaveGameStay",
-            destructive: !0
-          }).getResult() || "inGame" !== us.e.get("gameState")) return
-      }
-      const ss = await (0, Ks.d)();
-      "stay" !== ss && "inGame" === us.e.get("gameState") && ("save" === ss && (0, Ks.i)(), (0, ns.i)())
-    }
-  },
-  43345: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      c: () => ns
-    });
-    const us = 1e3;
 
-    function ns(ss, ws) {
-      const Gs = performance.now() + ss;
-      return 0 !== ws && Math.abs(Gs - ws) < us ? ws : Gs
+    function gr(rr) {
+      const Wr = rr.getBoundingClientRect(),
+        or = function(rr) {
+          var Wr;
+          const or = dr(rr),
+            mr = null === (Wr = rr.parentElement) || void 0 === Wr ? void 0 : Wr.style;
+          return or && mr ? {
+            x: parseFloat(mr.getPropertyValue(or.x)) || 0,
+            y: parseFloat(mr.getPropertyValue(or.y)) || 0
+          } : {
+            x: 0,
+            y: 0
+          }
+        }(rr);
+      return {
+        left: Wr.left - or.x,
+        top: Wr.top - or.y,
+        right: Wr.right - or.x,
+        bottom: Wr.bottom - or.y,
+        width: Wr.width,
+        height: Wr.height,
+        move: or
+      }
     }
-  },
-  43337: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      b: () => cs,
-      c: () => Es
-    });
-    var us = Gs(25),
-      ns = Gs(1683);
-    class cs {
-      constructor(ss, ws) {
-        this.sliceEvent = ss, this.slices = ws, this.seq = 0
-      }
-      get(ss) {
-        return this.slices[ss]
-      }
-      set(ss, ws) {
-        this.slices[ss] = ws, us.j.bo(this.sliceEvent(ss), ws, !0)
-      }
-      entry(ss) {
+
+    function Xr(rr, Wr) {
+      return rr.classList.contains((0, xr.H)(Wr))
+    }
+
+    function nr(rr, Wr) {
+      return ["hotbar", "inventory", Wr].some((Wr => rr.classList.contains((0, xr.H)(Wr)) || "" !== rr.style.getPropertyValue((0, xr.K)(Wr))))
+    }
+
+    function Sr(rr) {
+      return Math.abs(rr) < 1 ? 0 : Math.round(rr)
+    }
+
+    function Er(rr) {
+      let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : function(rr) {
+        var Wr;
+        const or = rr.defaultView;
+        if (!or || !rr.body) return null;
+        let mr = Br.get(rr);
+        null !== (Wr = mr) && void 0 !== Wr && Wr.isConnected || (mr = rr.createElement("div"), mr.setAttribute("aria-hidden", "true"), mr.style.cssText = "position: fixed; inset: var(--hud-inset-top) var(--hud-inset-right) var(--hud-inset-bottom) var(--hud-inset-left); visibility: hidden; pointer-events: none", rr.body.appendChild(mr), Br.set(rr, mr));
+        const xr = mr.getBoundingClientRect();
+        if (xr.width <= 0 || xr.height <= 0) return null;
         return {
-          seq: ++this.seq,
-          at: performance.now(),
-          wire: ss
+          top: xr.top,
+          right: or.innerWidth - xr.right,
+          bottom: or.innerHeight - xr.bottom,
+          left: xr.left
         }
+      }(rr);
+      const or = rr.querySelector(Zr),
+        xr = rr.defaultView;
+      if (!or || !xr || null === Wr || or.classList.contains("InventoryOpen") || or.closest(".TouchInventoryOpen") || or.querySelector("[data-pressing]")) return;
+      const dr = (0, mr.E)(xr.innerWidth, xr.innerHeight, Wr),
+        Rr = Vr.map((Wr => {
+          var mr;
+          const xr = or.querySelector(Wr.key),
+            Vr = xr ? gr(xr) : null;
+          return {
+            vars: Wr,
+            was: null !== (mr = null === Vr || void 0 === Vr ? void 0 : Vr.move) && void 0 !== mr ? mr : {
+              x: 0,
+              y: 0
+            },
+            box: Vr && Vr.width > 0 && Vr.height > 0 ? Vr : null,
+            placed: nr(rr.documentElement, Wr.id),
+            ownMove: Xr(rr.documentElement, Wr.id)
+          }
+        })),
+        [Er, Nr] = Rr,
+        Ur = Er.box && Nr.box && !Er.ownMove && !Nr.ownMove && (Er.placed || Nr.placed) && Er.box.left < Nr.box.right && Nr.box.left < Er.box.right ? (0, mr.I)([Er.box, Nr.box]) : null;
+      for (const {
+          vars: Vr,
+          was: Zr,
+          box: gr,
+          placed: Xr
+        }
+        of Rr) {
+        let rr = {
+          x: 0,
+          y: 0
+        };
+        if (Xr && !gr) continue;
+        const Wr = null !== Ur && void 0 !== Ur ? Ur : Xr ? gr : null;
+        if (Wr) {
+          const or = (0, mr.F)(Wr, dr);
+          rr = {
+            x: Sr(or.x),
+            y: Sr(or.y)
+          }
+        }
+        rr.x === Zr.x && rr.y === Zr.y || (0 === rr.x && 0 === rr.y ? (or.style.removeProperty(Vr.x), or.style.removeProperty(Vr.y), Vr.on && or.style.removeProperty(Vr.on)) : (or.style.setProperty(Vr.x, `${rr.x}px`), or.style.setProperty(Vr.y, `${rr.y}px`), Vr.on && or.style.setProperty(Vr.on, "1")))
+      }
+    }
+    const Br = new WeakMap
+  },
+  11469: (rr, Wr, or) => {
+    or.d(Wr, {
+      B: () => Sr,
+      C: () => Rr,
+      G: () => Er,
+      H: () => lr,
+      L: () => Qr,
+      M: () => gr,
+      c: () => xr,
+      g: () => Vr,
+      j: () => Nr,
+      m: () => Zr,
+      p: () => pr,
+      t: () => Xr,
+      u: () => Lr,
+      w: () => dr,
+      x: () => Dr,
+      z: () => Br
+    });
+    var mr = or(11474);
+    const xr = 6,
+      Vr = 4,
+      Zr = ["HudMove-inventory", "HudLocked-inventory"];
+
+    function dr(rr) {
+      return rr.contains("TouchHotbar") && !rr.contains("TouchHotbarKeysAbove") && !Zr.some((Wr => rr.contains(Wr)))
+    }
+
+    function Rr(rr) {
+      let {
+        left: Wr,
+        right: or,
+        height: mr,
+        rowTop: Zr,
+        besideBottom: dr,
+        obstacles: Rr
+      } = rr;
+      const gr = Rr.filter((rr => rr.left < or + xr && rr.right > Wr - xr));
+      let Xr = dr;
+      for (let xr = 0; xr <= gr.length; xr++) {
+        const rr = gr.filter((rr => rr.top < Xr + Vr && rr.bottom > Xr - mr - Vr));
+        if (0 === rr.length) break;
+        Xr = Math.min(...rr.map((rr => rr.top))) - Vr
+      }
+      return Xr === dr ? null : Math.ceil(Zr - Xr)
+    }
+
+    function gr(rr) {
+      let {
+        start: Wr,
+        end: or,
+        width: mr,
+        zoneRight: Vr
+      } = rr;
+      const Zr = Math.max(0, Math.floor(or - Wr - mr));
+      return null === Vr ? 0 : Math.min(Zr, Math.max(0, Math.ceil(Vr + xr - Wr)))
+    }
+
+    function Xr(rr) {
+      var Wr;
+      const or = rr.querySelector(".JoystickZone"),
+        mr = null === or || void 0 === or ? void 0 : or.getBoundingClientRect();
+      if (!or || !mr || 0 === mr.width) return null;
+      const xr = null === (Wr = or.parentElement) || void 0 === Wr ? void 0 : Wr.getBoundingClientRect();
+      return xr && xr.width > 0 ? Math.min(mr.right, xr.left + xr.width * nr) : mr.right
+    }
+    const nr = .35;
+
+    function Sr(rr) {
+      return Array.from(rr.children).filter((rr => !rr.classList.contains("HotBarRow")))
+    }
+
+    function Er(rr, Wr, or, mr) {
+      let xr = rr;
+      for (let Vr = 0; Vr < Wr.length; Vr++) {
+        const rr = or(xr),
+          Vr = Wr.filter((Wr => Wr.left < rr.right && Wr.right > rr.left && Wr.top < rr.bottom && Wr.bottom > rr.top));
+        if (0 === Vr.length) break;
+        xr = mr(Math.min(...Vr.map((rr => rr.top))))
+      }
+      return xr
+    }
+
+    function Br(rr) {
+      return function(rr) {
+        const Wr = [],
+          or = (rr, mr) => {
+            const xr = rr.getBoundingClientRect();
+            if (xr.width > 0 && xr.height > 0) Wr.push(rr);
+            else if (mr < 2)
+              for (const Wr of Array.from(rr.children)) or(Wr, mr + 1)
+          };
+        for (const mr of rr) or(mr, 0);
+        return Wr
+      }(Sr(rr).flatMap((rr => rr.classList.contains("AuraBarWrapper") ? [] : rr.classList.contains("BottomScreenStatBarList") ? Array.from(rr.children) : [rr]))).filter((rr => !rr.matches(Nr)))
+    }
+    const Nr = "[data-over-keys]",
+      Ur = 8;
+
+    function zr(rr, Wr, or) {
+      const mr = (rr.top + rr.bottom) / 2;
+      let xr = rr.bottom;
+      for (let Zr = 0; Zr <= Wr.length; Zr++) {
+        const or = xr - (rr.bottom - rr.top),
+          Vr = Wr.filter((Wr => Wr.left < rr.right && Wr.right > rr.left && Wr.top < xr + Ur && Wr.bottom > or));
+        if (0 === Vr.length) break;
+        const Zr = Vr.reduce(((rr, Wr) => Wr.top < rr.top ? Wr : rr));
+        if (Zr.top < mr && Zr.bottom < rr.bottom) return 0;
+        xr = Zr.top - Ur
+      }
+      const Vr = Math.ceil(rr.bottom - xr);
+      return rr.top - Vr < or ? 0 : Vr
+    }
+
+    function Dr(rr) {
+      const Wr = rr.querySelector(".BottomMiddleElements"),
+        or = Wr ? Array.from(Wr.querySelectorAll(Nr)) : [];
+      if (0 === or.length || rr.querySelector(".HotBarContainer.Touch .TouchInventoryKey[data-pressing]")) return;
+      const xr = Array.from(rr.querySelectorAll(".HotBarContainer.Touch .TouchInventoryKey")).map(mr.g).filter((rr => null !== rr));
+      for (const mr of or) {
+        const rr = mr.getBoundingClientRect(),
+          Wr = parseFloat(mr.style.getPropertyValue("--over-keys-lift")) || 0,
+          or = rr.width > 0 ? zr({
+            left: rr.left,
+            top: rr.top + Wr,
+            right: rr.right,
+            bottom: rr.bottom + Wr
+          }, xr, 0) : 0;
+        or !== Wr && (0 === or ? mr.style.removeProperty("--over-keys-lift") : mr.style.setProperty("--over-keys-lift", `${or}px`))
       }
     }
 
-    function Es(ss, ws) {
-      return (0, ns.b)(ss.sliceEvent(ws), (() => ss.get(ws)))
+    function pr(rr, Wr) {
+      var or;
+      const mr = null === (or = rr.querySelector(":scope > .AuraBarWrapper")) || void 0 === or ? void 0 : or.getBoundingClientRect();
+      return (mr && mr.height > 0 ? mr.top : Wr) - Vr
+    }
+    const Kr = ".BottomScreenMessage, [data-passing-over-row]";
+
+    function Lr(rr, Wr, or, mr, xr) {
+      const Vr = rr => rr.map((rr => rr.getBoundingClientRect())),
+        Zr = Rr({
+          ...or,
+          obstacles: Vr(or.obstacles.filter((rr => !rr.matches(Kr))))
+        }),
+        dr = Wr.ownerDocument.defaultView,
+        gr = `${null===dr||void 0===dr?void 0:dr.innerWidth}x${null===dr||void 0===dr?void 0:dr.innerHeight}:${mr}:${Math.round(or.rowTop)}`,
+        Xr = rr.get(Wr),
+        nr = (null === Xr || void 0 === Xr ? void 0 : Xr.at) === gr ? (Sr = Xr.rise, Er = Zr, null === Sr ? Er : null === Er ? Sr : Math.max(Sr, Er)) : Zr;
+      var Sr, Er;
+      const Br = Rr({
+        ...or,
+        besideBottom: null === nr ? or.besideBottom : or.rowTop - nr,
+        obstacles: Vr(or.obstacles)
+      });
+      return xr && rr.set(Wr, {
+        at: gr,
+        rise: nr
+      }), null !== Br && void 0 !== Br ? Br : nr
+    }
+
+    function lr(rr, Wr, or, mr) {
+      var xr;
+      return (null === Wr || void 0 === Wr ? void 0 : Wr.shift) !== or.shift && rr.style.setProperty(mr.shift, `${or.shift}px`), (null === Wr || void 0 === Wr ? void 0 : Wr.rise) !== or.rise && Qr(rr, mr.riseClass, mr.rise, or.rise), (null !== (xr = null === Wr || void 0 === Wr ? void 0 : Wr.shift) && void 0 !== xr ? xr : 0) !== or.shift
+    }
+
+    function Qr(rr, Wr, or, mr) {
+      rr.classList.toggle(Wr, null !== mr), null === mr ? rr.style.removeProperty(or) : rr.style.setProperty(or, `${mr}px`)
     }
   },
-  43312: (ss, ws, Gs) => {
-    Gs.r(ws), Gs.d(ws, {
-      default: () => aw
+  11460: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Xr,
+      i: () => nr
     });
-    var us = Gs(67);
-    const ns = "bedwarsLobby";
-    var cs = Gs(3925),
-      Es = Gs(42013),
-      Ks = Gs(43321),
-      bs = Gs(1294),
-      os = Gs.n(bs),
-      Zs = Gs(405),
-      Us = Gs(394),
-      Ps = Gs(674),
-      xs = Gs(22),
-      qs = Gs(11395),
-      ks = Gs(2365),
-      Qs = Gs(1656),
-      Ms = Gs(2277),
-      ls = Gs(1733),
-      Cs = Gs(1389),
-      ms = Gs(43325),
-      gs = Gs(43329),
-      rs = Gs(2437),
-      Ds = Gs(40655),
-      ys = Gs(43337),
-      Fs = Gs(37381),
-      zs = Gs(1481);
-    const Os = "bedwarsOverlays:",
-      Is = {
-        void: `${Os}diedVoid`,
-        fall: `${Os}diedFall`,
-        mob: `${Os}diedMob`,
-        other: "respawnPage:youDied"
+    var mr = or(11469),
+      xr = or(4074),
+      Vr = or(11483);
+    const Zr = new WeakMap,
+      dr = new WeakMap,
+      Rr = new WeakMap,
+      gr = 1.9,
+      Xr = "(orientation: portrait) and (max-width: 600px)";
+
+    function nr(rr) {
+      Sr(rr) && Sr(rr)
+    }
+
+    function Sr(rr) {
+      var Wr, or, nr;
+      const Sr = rr.documentElement,
+        Er = Sr.classList;
+      if (!Er.contains("TouchHotbar") || !Er.contains("TouchHotbarKeysAbove") || mr.m.some((rr => Er.contains(rr))) || !1 !== (null === (Wr = rr.defaultView) || void 0 === Wr || null === (or = Wr.matchMedia) || void 0 === or ? void 0 : or.call(Wr, Xr).matches)) return !1;
+      const Br = rr.querySelector(".HotBarContainer.Touch.KeysAbove .TouchInventoryKeys"),
+        Nr = null === Br || void 0 === Br ? void 0 : Br.closest(".BottomMiddleElements"),
+        Ur = null === Br || void 0 === Br ? void 0 : Br.parentElement,
+        zr = null === Ur || void 0 === Ur ? void 0 : Ur.querySelector(".HotBarGameItemsContainer");
+      if (!Br || !Nr || !Ur || !zr || Nr.classList.contains("TouchInventoryOpen") || Br.querySelector("[data-pressing]")) return !1;
+      const Dr = function(rr, Wr) {
+          const or = rr.getBoundingClientRect();
+          if (0 === or.width) return null;
+          const mr = [or, ...Array.from(rr.children).filter((rr => {
+            const or = (0, Vr.i)(rr);
+            return null !== or && !(0, Vr.n)(Wr, or)
+          })).map((rr => (0, Vr.e)(rr))).filter((rr => rr.width > 0))];
+          return {
+            left: Math.min(...mr.map((rr => rr.left))),
+            top: Math.min(...mr.map((rr => rr.top))),
+            right: Math.max(...mr.map((rr => rr.right))),
+            bottom: Math.max(...mr.map((rr => rr.bottom)))
+          }
+        }(Br, Sr),
+        pr = dr.get(Nr),
+        Kr = {
+          shift: 0,
+          rise: null
+        };
+      let Lr = 0;
+      if (Dr) {
+        var lr;
+        const Wr = zr.getBoundingClientRect(),
+          or = Dr.right - Dr.left,
+          dr = Dr.bottom - Dr.top;
+        Kr.shift = (0, mr.M)({
+          start: Wr.left,
+          end: Wr.right,
+          width: or,
+          zoneRight: (0, mr.t)(rr)
+        });
+        const Rr = Ur.getBoundingClientRect().top,
+          Xr = (0, mr.p)(Nr, Rr),
+          nr = (0, mr.z)(Nr).filter((rr => !rr.classList.contains("BottomScreenMessage"))),
+          Er = Wr.left + Kr.shift;
+        if (Kr.rise = (0, mr.u)(Zr, Nr, {
+            left: Er,
+            right: Er + or,
+            height: dr,
+            rowTop: Rr,
+            besideBottom: Xr,
+            obstacles: nr
+          }, `${Math.round(Wr.left)}+${Kr.shift}:${Math.round(or)}x${Math.round(dr)}`, (null !== (lr = null === pr || void 0 === pr ? void 0 : pr.shift) && void 0 !== lr ? lr : 0) === Kr.shift), (0, Vr.n)(Sr, "shop") || (0, Vr.n)(Sr, "bag")) {
+          const Wr = gr * (0, xr.S)(rr),
+            or = null !== Kr.rise ? Rr - Kr.rise : Rr - mr.g - (Br.classList.contains("NoAuraBar") ? 0 : Wr);
+          Lr = Math.round(Rr - mr.g - Wr - or)
+        }
+      }
+      return dr.set(Nr, Kr), (null !== (nr = Rr.get(Nr)) && void 0 !== nr ? nr : 0) !== Lr && (0 === Lr ? Nr.style.removeProperty("--touch-keys-above-moved-drop") : Nr.style.setProperty("--touch-keys-above-moved-drop", `${Lr}px`), Rr.set(Nr, Lr)), (0, mr.H)(Nr, pr, Kr, {
+        shift: "--touch-keys-above-shift",
+        riseClass: "KeysAboveUp",
+        rise: "--touch-keys-above-rise"
+      })
+    }
+  },
+  11491: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Cr,
+      f: () => kr
+    });
+    var mr = or(68),
+      xr = or(25),
+      Vr = or(11442),
+      Zr = or(4074),
+      dr = or(11474),
+      Rr = or(5728),
+      gr = or(1259),
+      Xr = or(11469),
+      nr = or(11483),
+      Sr = or(11460);
+    const Er = 8,
+      Br = 10,
+      Nr = 6.5;
+
+    function Ur(rr) {
+      var Wr, or, mr, xr;
+      const Vr = rr.querySelector(".BottomMiddleElements"),
+        Zr = null === Vr || void 0 === Vr || null === (Wr = Vr.querySelector(".HotBarContainer.Touch .HotBarGameItemsContainer")) || void 0 === Wr ? void 0 : Wr.getBoundingClientRect();
+      if (!Vr || !Zr || 0 === Zr.width || Vr.classList.contains("TouchInventoryOpen")) return;
+      const Rr = null === (or = Vr.querySelector(":scope > .AuraBarWrapper")) || void 0 === or ? void 0 : or.getBoundingClientRect(),
+        gr = parseFloat(null !== (mr = null === (xr = rr.defaultView) || void 0 === xr ? void 0 : xr.getComputedStyle(rr.documentElement).fontSize) && void 0 !== mr ? mr : "") || 16,
+        nr = [...(0, Xr.z)(Vr), ...Array.from(Vr.querySelectorAll(Xr.j)), ...Array.from(Vr.querySelectorAll(".HotBarContainer.Touch .TouchInventoryKey"))].map((rr => rr.classList.contains("TouchInventoryKey") ? (0, dr.g)(rr) : rr.getBoundingClientRect())).filter((rr => null !== rr && rr.right > rr.left && rr.bottom > rr.top)),
+        Sr = Rr && Rr.height > 0 ? null : function(rr) {
+          let {
+            slotsLeft: Wr,
+            slotsRight: or,
+            slotsTop: mr,
+            reach: xr,
+            minRoom: Vr,
+            boxes: Zr
+          } = rr, dr = or + Er;
+          for (const gr of Zr) gr.left < or && gr.right > Wr && gr.top < mr && gr.bottom > mr - xr && (dr = Math.min(dr, gr.left));
+          const Rr = Math.floor(dr - Er - Wr);
+          return Rr >= Vr ? Rr : null
+        }({
+          slotsLeft: Zr.left,
+          slotsRight: Zr.right,
+          slotsTop: Zr.top,
+          reach: Nr * gr,
+          minRoom: Br * gr,
+          boxes: nr
+        }),
+        Ur = null === Sr ? "" : `${Sr}px`;
+      Vr.style.getPropertyValue("--selected-name-room") !== Ur && (0, Xr.L)(Vr, "NameOverSlots", "--selected-name-room", Sr)
+    }
+    var zr = or(11493);
+
+    function Dr(rr) {
+      var Wr, or, mr, xr;
+      let Vr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Wr => (0, Xr.C)({
+        ...rr,
+        ...Wr
+      });
+      if (rr.shopMoved) return {
+        overSlots: !0,
+        shift: (0, Xr.M)({
+          start: rr.slotsLeft,
+          end: rr.slotsRight,
+          width: rr.width,
+          zoneRight: rr.zoneRight
+        }),
+        rise: null
       };
-
-    function es(ss, ws) {
-      return ss(Is["player" === ws ? "other" : ws])
-    }
-
-    function Bs(ss, ws) {
-      const [, Gs, us, ns, cs] = ws;
-      return "spectated" === Gs ? "" === ns ? ss(`${Os}matchOver`) : ss(`${Os}teamWins`, {
-        team: (0, Fs.n)(ss, ns)
-      }) : "win" === Gs ? ss(`${Os}victory`) : 0 === us || cs.length <= 2 ? ss(`${Os}defeat`) : ss(`${Os}placeTitle`, {
-        place: String(us)
-      })
-    }
-
-    function Hs(ss) {
-      var ws;
-      const Gs = null === (ws = (0, ys.c)(ss, "hud").wire) || void 0 === ws ? void 0 : ws[0],
-        {
-          wire: us,
-          lobbyAt: ns
-        } = (0, ys.c)(ss, "roundEnd"),
-        cs = (0, Ds.k)(ns) > 0;
-      return "ended" === Gs && "roundEnd" === us[0] && "spectated" !== us[1] && cs ? us : null
-    }
-
-    function Ts(ss) {
-      let {
-        result: ws
-      } = ss;
-      const {
-        t: Gs
-      } = (0, Cs.B)(), us = ws[3];
-      return (0, zs.jsxs)("div", {
-        className: os()("BedwarsResultHeading", {
-          Won: "win" === ws[1]
-        }),
-        children: [(0, zs.jsx)("div", {
-          className: "BedwarsResultHeadingTitle FullyFancyText",
-          children: Bs(Gs, ws)
-        }), "" !== us && (0, zs.jsx)("div", {
-          className: "BedwarsResultHeadingWinner SmallTextBold",
-          style: (0, Fs.r)(us),
-          children: Gs(`${Os}teamWins`, {
-            team: (0, Fs.n)(Gs, us)
-          })
-        })]
-      })
-    }
-
-    function hs(ss) {
-      let {
-        team: ws,
-        gone: Gs = !1
-      } = ss;
-      return (0, zs.jsx)("span", {
-        className: os()("BedwarsBedIcon", {
-          Gone: Gs
-        }),
-        children: (0, zs.jsx)(rs.e, {
-          itemName: (0, Fs.k)(ws),
-          amount: 0
-        })
-      })
-    }
-
-    function Ss(ss) {
-      var ws;
-      let {
-        store: Gs,
-        variation: us
-      } = ss;
-      const {
-        t: ns
-      } = (0, Cs.B)(), Es = (0, ys.c)(Gs, "leaderboard"), Ks = (0, ys.c)(Gs, "spectators"), bs = (0, gs.p)(), [, Us = "", Ps = "", ks = "", , Ms = []] = null !== (ws = (0, ys.c)(Gs, "hud").wire) && void 0 !== ws ? ws : [], rs = Ms.filter((ss => ss[3] > 0)), Ds = (0, Fs.L)(rs, ks);
-      return (0, zs.jsx)(ms.j, {
-        titleId: "bedwarsBoardTitle",
-        title: ns(`${Os}mode_${null!==us&&void 0!==us?us:"4v4v4v4"}`),
-        className: os()("BedwarsBoard", {
-          BedwarsBoardCols3: Rs(Ms.length)
-        }),
-        leading: (0, zs.jsxs)(ls.X, {
-          className: "BedwarsBoardLeave",
-          onClick: () => {
-            (0, qs.b)()
-          },
-          children: [(0, zs.jsx)(Qs.e, {
-            name: "arrow-left"
-          }), " ", ns(`${Os}leave`)]
-        }),
-        meta: (0, zs.jsxs)(zs.Fragment, {
-          children: [Us && (0, zs.jsx)("span", {
-            children: Us
-          }), Ps && (0, zs.jsx)("span", {
-            className: "BedwarsBoardMutation",
-            children: Ps
-          })]
-        }),
-        footer: (0, zs.jsxs)(zs.Fragment, {
-          children: [(0, zs.jsx)("span", {
-            className: "BedwarsBoardWatching",
-            children: Ks.length > 0 && (0, zs.jsxs)(zs.Fragment, {
-              children: [(0, zs.jsx)(Qs.e, {
-                name: "eye"
-              }), " ", ns(`${Os}watching`, {
-                count: Ks.length
-              }), " ", (0, zs.jsx)("span", {
-                className: "BedwarsBoardWatchingNames",
-                children: Ks.map(bs).join(", ")
-              })]
-            })
-          }), (0, zs.jsx)(ls.h, {
-            onClick: () => {
-              (0, cs.p)(), xs.e.set({
-                openEverythingMenuName: Zs.u.LOBBY_LEADERBOARD
-              })
-            },
-            children: ns(`${Os}lobbyAndPlayers`)
-          })]
-        }),
-        children: Ds.map((ss => (0, zs.jsx)(ts, {
-          team: ss,
-          mine: ss[0] === ks,
-          rows: Es.filter((ws => ws[2] === ss[0]))
-        }, ss[0])))
-      })
-    }
-
-    function ts(ss) {
-      let {
-        team: [ws, Gs, us, , ns],
-        mine: cs,
-        rows: Es
-      } = ss;
-      const {
-        t: Ks
-      } = (0, Cs.B)(), bs = (0, gs.p)(), Zs = (0, gs.j)(), Us = (0, ks.f)("lobbyLeaderboardRows"), Ps = (0, ks.f)("players"), xs = [{
-        key: "name",
-        header: (0, zs.jsxs)("span", {
-          className: "MatchBoardTeam",
-          children: [(0, zs.jsxs)("span", {
-            className: "BedwarsBoardTeamName",
-            children: [(0, zs.jsx)(hs, {
-              team: ws,
-              gone: "gone" === Gs
-            }), (0, Fs.n)(Ks, ws), cs && (0, zs.jsxs)("span", {
-              className: "MatchBoardYou",
-              children: [" \xb7 ", Ks(`${Os}you`)]
-            })]
-          }), (0, zs.jsxs)("span", {
-            className: "BedwarsBoardBed",
-            children: ["gone" !== Gs && (0, zs.jsxs)(zs.Fragment, {
-              children: [(0, zs.jsx)(Qs.e, {
-                name: "check"
-              }), " ", Ks(`${Os}bed`)]
-            }), "gone" === Gs && !ns && Ks(`${Os}alive`, {
-              players: String(us)
-            }), "gone" === Gs && ns && Ks(`${Os}out`)]
-          })]
-        })
-      }, {
-        key: "kills",
-        header: (0, zs.jsx)("abbr", {
-          title: Ks(`${Os}kills`),
-          children: Ks(`${Os}killsShort`)
-        })
-      }, {
-        key: "finalKills",
-        header: (0, zs.jsx)("abbr", {
-          title: Ks(`${Os}finalKills`),
-          children: Ks(`${Os}finalKillsShort`)
-        })
-      }, {
-        key: "beds",
-        header: (0, zs.jsx)("abbr", {
-          title: Ks(`${Os}bedsBroken`),
-          children: Ks(`${Os}bedsShort`)
-        })
-      }];
-      return (0, zs.jsx)(ms.g, {
-        className: os()("BedwarsBoardCard", {
-          Mine: cs
-        }),
-        columns: xs,
-        teamStyle: (0, Fs.r)(ws),
-        rows: Es,
-        getRowKey: ss => ss[0],
-        renderRow: ss => {
-          let [ws, Gs, , us, ns, cs, Es] = ss;
-          return (0, zs.jsx)(ms.c, {
-            playerId: ws,
-            name: Ws(Ps.byId[ws], bs(Gs)),
-            mine: ws === Zs,
-            dead: "alive" !== Es,
-            note: Vs(Us[ws]),
-            values: [us, ns, cs]
-          })
-        }
-      })
-    }
-
-    function Rs(ss) {
-      return 3 === ss || 5 === ss || 6 === ss
-    }
-
-    function Ws(ss, ws) {
-      var Gs;
-      if ((null === ss || void 0 === ss ? void 0 : ss.name) !== ws) return ws;
-      const us = null === (Gs = ss.cosmetics) || void 0 === Gs ? void 0 : Gs.nameColour;
-      return (0, zs.jsx)(Ms.b, {
-        text: (0, Us.r)(ss.ranks, ws, us === Ps.b ? void 0 : us)
-      })
-    }
-
-    function Vs(ss) {
-      var ws, Gs;
-      const us = null === ss || void 0 === ss || null === (ws = ss.values) || void 0 === ws ? void 0 : ws.rank,
-        ns = null === ss || void 0 === ss || null === (Gs = ss.values) || void 0 === Gs ? void 0 : Gs.mmrDisplay;
-      return void 0 === us || void 0 === ns ? null : (0, zs.jsxs)(zs.Fragment, {
-        children: [(0, zs.jsx)(Ms.b, {
-          text: us
-        }), " \xb7 ", (0, zs.jsx)(Ms.b, {
-          text: ns
-        })]
-      })
-    }
-    var Ls = Gs(43345);
-    const ps = ["bedDestroyed", "teamEliminated", "upgrade", "alarm", "death"];
-
-    function vs(ss) {
-      return `bedwars:${ss}`
-    }
-    class Ys extends ys.b {
-      constructor() {
-        super(vs, {
-          hud: {
-            wire: null,
-            scheduleAt: [],
-            shrinkAt: 0
-          },
-          lobby: {
-            wire: ["none"],
-            startsAt: 0
-          },
-          roundEnd: {
-            wire: ["none"],
-            lobbyAt: 0
-          },
-          leaderboard: [],
-          spectators: [],
-          finalKills: [],
-          bedDestroyed: null,
-          teamEliminated: null,
-          eliminations: [],
-          upgrade: null,
-          alarm: null,
-          death: null
-        })
-      }
-      Wo(ss, ws) {
-        switch (ss) {
-          case "bedwarsHud":
-            return this.receiveHud(ws), !0;
-          case ns: {
-            const ss = ws;
-            return this.set("lobby", {
-              wire: ss,
-              startsAt: "lobby" === ss[0] ? (0, Ls.c)(ss[2], this.get("lobby").startsAt) : 0
-            }), !0
-          }
-          case "bedwarsRoundEnd": {
-            const ss = ws;
-            return this.set("roundEnd", {
-              wire: ss,
-              lobbyAt: "roundEnd" === ss[0] ? performance.now() + ss[9] : 0
-            }), !0
-          }
-          case "bedwarsLeaderboard": {
-            const [ss, Gs] = ws;
-            return this.set("leaderboard", ss), this.set("spectators", Gs), !0
-          }
-          case "bedwarsEvent":
-            return this.receiveEvent(ws), !0;
-          default:
-            return !1
-        }
-      }
-      receiveHud(ss) {
-        var ws;
-        const Gs = this.get("hud"),
-          us = (null === (ws = Gs.wire) || void 0 === ws ? void 0 : ws[0]) === ss[0];
-        if (Gs.wire && !us && "lobby" === ss[0]) {
-          for (const ss of ps) this.set(ss, null);
-          this.set("eliminations", [])
-        }
-        const ns = new Map(us && Gs.wire ? Gs.wire[6].map(((ss, ws) => {
-            let [us] = ss;
-            return [us, Gs.scheduleAt[ws]]
-          })) : []),
-          [cs, Es] = ss[7];
-        this.set("hud", {
-          wire: ss,
-          scheduleAt: ss[6].map((ss => {
-            var ws;
-            let [Gs, us] = ss;
-            return (0, Ls.c)(us, null !== (ws = ns.get(Gs)) && void 0 !== ws ? ws : 0)
-          })),
-          shrinkAt: "scheduled" === cs ? (0, Ls.c)(Es, Gs.shrinkAt) : 0
-        })
-      }
-      receiveEvent(ss) {
-        switch (ss[0]) {
-          case "finalKill":
-            this.set("finalKills", [...this.get("finalKills").slice(-11), this.entry(ss)]);
-            break;
-          case "bedDestroyed":
-            this.set("bedDestroyed", this.entry(ss));
-            break;
-          case "teamEliminated": {
-            const ws = this.entry(ss);
-            this.set("teamEliminated", ws), this.set("eliminations", [...this.get("eliminations"), ws]);
-            break
-          }
-          case "upgrade":
-            this.set("upgrade", this.entry(ss));
-            break;
-          case "alarm":
-            this.set("alarm", this.entry(ss));
-            break;
-          case "death":
-            this.set("death", this.entry(ss))
-        }
-      }
-    }
-    var as = Gs(43354),
-      fs = Gs(43357),
-      Ns = Gs(43359);
-
-    function Xs(ss) {
-      let {
-        store: ws,
-        votes: Gs
-      } = ss;
-      const us = (0, ys.c)(ws, "lobby");
-      if ("lobby" !== us.wire[0]) return null;
-      const ns = us.wire;
-      return (0, zs.jsx)(as.e, {
-        status: (0, zs.jsx)(As, {
-          wire: ns,
-          startsAt: us.startsAt
-        }),
-        cards: ns[7].length > 0 && (0, zs.jsx)(Ns.d, {
-          maps: ns[7],
-          myVoteWeight: ns[8],
-          mapAdd: ns[9],
-          votes: Gs,
-          imageDir: "bedwars",
-          className: "BedwarsVoteStrip",
-          mutationLabel: ss => "" === ss ? null : ss
-        })
-      })
-    }
-    const As = (0, us.memo)((function(ss) {
-      let {
-        wire: ws,
-        startsAt: Gs
-      } = ss;
-      const [, us, , ns, cs, Es, Ks] = ws, {
-        t: bs
-      } = (0, Cs.B)();
-      return (0, zs.jsxs)(fs.j, {
-        waiting: "waiting" === us,
-        startsAt: Gs,
-        children: [Es.length > 0 && (0, zs.jsxs)("span", {
-          className: "BedwarsLobbyTeams",
-          children: [(0, zs.jsx)("span", {
-            className: "BedwarsLobbyPads",
-            children: Es.map((ss => {
-              let [ws, Gs, us] = ss;
-              return (0, zs.jsx)(fs.c, {
-                className: "BedwarsLobbyPad",
-                label: Ks === ws ? (0, Fs.n)(bs, ws) : void 0,
-                title: (0, Fs.n)(bs, ws),
-                count: Gs,
-                cap: us,
-                mine: Ks === ws,
-                style: (0, Fs.r)(ws)
-              }, ws)
-            }))
-          }), (0, zs.jsx)(fs.n, {
-            onPad: "" !== Ks
-          })]
-        }), 0 === Es.length && (0, zs.jsx)(fs.g, {
-          count: ns,
-          max: cs
-        })]
-      })
-    }));
-    var ds = Gs(1730),
-      is = Gs(40445),
-      sw = Gs(37527),
-      ww = Gs(43361),
-      Gw = Gs(43364);
-
-    function uw(ss) {
-      let {
-        moments: ws
-      } = ss;
-      const {
-        t: Gs
-      } = (0, Cs.B)(), {
-        isTouchScreen: us
-      } = (0, xs.t)(["isTouchScreen"]), {
-        bedLost: ns,
-        stamp: cs
-      } = ws;
-      return (0, zs.jsxs)(zs.Fragment, {
-        children: [null !== ns && (0, zs.jsx)("div", {
-          className: "BedwarsBedLostEdge"
-        }, ns), null !== cs && (0, zs.jsx)(Gw.d, {
-          place: us ? "BelowCrosshair" : "OverHotbar",
-          children: (0, zs.jsxs)("div", {
-            className: "BedwarsFinalKillStamp",
-            children: [(0, zs.jsxs)("b", {
-              className: "SmallTextBold",
-              children: [(0, zs.jsx)(Qs.e, {
-                name: "skull"
-              }), Gs(`${Fs.g}finalKill`)]
-            }), (0, zs.jsx)("span", {
-              className: "SmallTextBold",
-              children: cs.victimName
-            })]
-          }, cs.id)
-        })]
-      })
-    }
-
-    function nw(ss) {
-      let {
-        myTeam: ws
-      } = ss;
-      const {
-        t: Gs
-      } = (0, Cs.B)();
-      return (0, zs.jsxs)("div", {
-        className: "BedwarsBedLostBanner",
-        children: [(0, zs.jsxs)("div", {
-          className: "BedwarsBedLostTitle FullyFancyText",
-          children: [(0, zs.jsx)("span", {
-            className: "BedwarsBedLostItem",
-            children: (0, zs.jsx)(rs.e, {
-              itemName: (0, Fs.k)(ws),
-              amount: 0
-            })
-          }), Gs(`${Fs.g}yourBedDestroyed`)]
-        }), (0, zs.jsx)("div", {
-          className: "BedwarsBedLostSub SmallTextBold",
-          children: Gs(`${Fs.g}noMoreRespawns`)
-        })]
-      })
-    }
-
-    function Ew(ss) {
-      let {
-        hud: ws,
-        wire: Gs,
-        moments: ns
-      } = ss;
-      const [cs, Es] = (0, us.useState)(null), [Ks, bs] = (0, us.useState)(null), {
-        top: os
-      } = (0, sw.q)(Ks, cs);
-      (0, ww.e)(Ks, os);
-      const [, , , Zs, , Us, Ps, xs] = Gs, qs = "scheduled" === xs[0] && (0 === Ps.length || ws.shrinkAt < ws.scheduleAt[0]);
-      return (0, zs.jsxs)("div", {
-        ref: Es,
-        className: "BedwarsTopHud",
-        style: null === os ? void 0 : {
-          top: os
+      const Zr = null !== (Wr = rr.endLift) && void 0 !== Wr ? Wr : 0,
+        dr = Math.min(null !== (or = rr.roomWidth) && void 0 !== or ? or : rr.width, rr.width),
+        Rr = Math.min(null !== (mr = rr.roomHeight) && void 0 !== mr ? mr : rr.height, rr.height),
+        gr = Zr > 0 || dr !== rr.width || Rr !== rr.height,
+        nr = {
+          left: rr.endRight - dr,
+          right: rr.endRight,
+          height: Rr,
+          besideBottom: rr.endBottom,
+          judge: gr
         },
-        children: [(0, zs.jsxs)("div", {
-          ref: bs,
-          className: "BedwarsTopStatus",
-          children: [(0, zs.jsx)("div", {
-            className: "BedwarsTeamStrip",
-            children: (0, Fs.L)(Us, Zs).map((ss => (0, zs.jsx)(Jw, {
-              team: ss,
-              mine: ss[0] === Zs,
-              flashing: ns.flashes.has(ss[0])
-            }, ss[0])))
-          }), (0, zs.jsxs)("div", {
-            className: "BedwarsPhaseRow",
-            children: [Ps.length > 0 && !qs && (0, zs.jsx)(Kw, {
-              phase: Ps[0][0],
-              endsAt: ws.scheduleAt[0]
-            }), "collapsing" === xs[0] && (0, zs.jsx)(jw, {
-              endsAt: 0
-            }), qs && (0, zs.jsx)(jw, {
-              endsAt: ws.shrinkAt
-            })]
-          })]
-        }), null !== ns.bedLost && (0, zs.jsx)(nw, {
-          myTeam: Zs
-        }, ns.bedLost), null !== ns.toast && (0, zs.jsx)(bw, {
-          toast: ns.toast
-        }, ns.toast.id)]
-      })
-    }
-
-    function Jw(ss) {
-      let {
-        team: ws,
-        mine: Gs,
-        flashing: us
-      } = ss;
-      const {
-        t: ns
-      } = (0, Cs.B)(), {
-        isTouchScreen: cs
-      } = (0, xs.t)(["isTouchScreen"]), [Es, Ks, bs, Zs, Us] = ws, Ps = "gone" !== Ks;
-      return (0, zs.jsxs)("div", {
-        className: os()("BedwarsTeamChip", {
-          Mine: Gs,
-          Out: Us,
-          NoBed: !Ps && !Us,
-          Flash: us
-        }),
-        style: (0, Fs.r)(Es),
-        children: [Us && (0, zs.jsx)(Qs.e, {
-          name: "xmark",
-          className: "BedwarsTeamChipX"
-        }), !Us && Ps && (0, zs.jsx)("span", {
-          className: "BedwarsTeamChipBed",
-          children: (0, zs.jsx)(rs.e, {
-            itemName: (0, Fs.k)(Es),
-            amount: 0
-          })
-        }), !Us && !Ps && (0, zs.jsx)("span", {
-          className: "BedwarsTeamChipCount",
-          children: bs
-        }), !Us && Zs > 1 && (0, zs.jsx)("span", {
-          className: "BedwarsTeamChipPips",
-          children: Array.from({
-            length: Zs
-          }, ((ss, ws) => (0, zs.jsx)("i", {
-            className: os()({
-              On: ws < bs
-            })
-          }, ws)))
-        }), Gs && !cs && (0, zs.jsx)("span", {
-          className: "BedwarsYouTag",
-          children: ns(`${Fs.g}you`)
-        })]
-      })
-    }
-
-    function Kw(ss) {
-      let {
-        phase: ws,
-        endsAt: Gs
-      } = ss;
-      const {
-        t: us
-      } = (0, Cs.B)(), ns = (0, Ds.k)(Gs), cs = (0, Fs.E)(ws);
-      return (0, zs.jsxs)("div", {
-        className: os()("BedwarsPhaseChip SmallTextBold", {
-          Red: "bedsGone" === ws,
-          Pulse: ns <= 10
-        }),
-        children: [null !== cs && (0, zs.jsx)("span", {
-          className: "BedwarsPhaseItem",
-          children: (0, zs.jsx)(rs.e, {
-            itemName: cs,
-            amount: 0
-          })
-        }), null === cs && (0, zs.jsx)(Qs.e, {
-          name: "shield-halved",
-          className: "BedwarsPhaseIcon"
-        }), (0, zs.jsx)("span", {
-          children: (0, Fs.l)(us, ws)
-        }), (0, zs.jsx)("b", {
-          children: (0, Ds.d)(ns)
-        })]
-      })
-    }
-
-    function jw(ss) {
-      let {
-        endsAt: ws
-      } = ss;
-      const {
-        t: Gs
-      } = (0, Cs.B)(), us = (0, Ds.k)(ws);
-      return (0, zs.jsxs)("div", {
-        className: os()("BedwarsPhaseChip Red SmallTextBold", {
-          Pulse: 0 !== ws && us <= 10
-        }),
-        children: [(0, zs.jsx)(Qs.e, {
-          name: "triangle-exclamation",
-          className: "BedwarsPhaseIcon"
-        }), (0, zs.jsx)("span", {
-          children: Gs(0 === ws ? `${Fs.g}arenaCollapsing` : `${Fs.g}arenaCollapse`)
-        }), 0 !== ws && (0, zs.jsx)("b", {
-          children: (0, Ds.d)(us)
-        })]
-      })
-    }
-
-    function bw(ss) {
-      let {
-        toast: ws
-      } = ss;
-      const {
-        accent: Gs,
-        iconItem: us,
-        icon: ns = "arrow-up",
-        title: cs,
-        sub: Es
-      } = ws, Ks = "team" in Gs ? Gs.team : null;
-      return (0, zs.jsxs)("div", {
-        className: os()("BedwarsToast SmallTextBold", "tone" in Gs ? Gs.tone : "Team"),
-        style: null === Ks ? void 0 : (0, Fs.r)(Ks),
-        children: [null !== us && (0, zs.jsx)("span", {
-          className: "BedwarsToastItem",
-          children: (0, zs.jsx)(rs.e, {
-            itemName: us,
-            amount: 0
-          })
-        }), null === us && (0, zs.jsx)(Qs.e, {
-          name: ns,
-          className: "BedwarsToastIcon"
-        }), (0, zs.jsx)("span", {
-          className: "BedwarsToastTitle",
-          children: cs
-        }), "" !== Es && (0, zs.jsx)("span", {
-          className: "BedwarsToastSub",
-          children: Es
-        })]
-      })
-    }
-    var ow = Gs(3882),
-      Zw = Gs(40631),
-      Uw = Gs(43371);
-    const Pw = "BedwarsWalletAboveBars";
-    let xw = 1;
-
-    function qw() {
-      const ss = (0, ow.i)("currencyAmounts");
-      return ss ? (0, zs.jsx)(Zw.h, {
-        placement: "statBars",
-        children: (0, zs.jsx)(kw, {
-          currencies: ss
-        })
-      }) : null
-    }
-
-    function kw(ss) {
-      let {
-        currencies: ws
-      } = ss;
-      const [Gs, ns] = (0, us.useState)(null), [cs, Es] = (0, us.useState)(null), Ks = function(ss, ws) {
-        const [Gs, ns] = (0, us.useState)(!1);
-        return (0, us.useLayoutEffect)((() => {
-          const Gs = null === ss || void 0 === ss ? void 0 : ss.closest(".BottomScreenStatBarList");
-          if (!ss || !ws || !Gs) return;
-          const us = () => {
-            const us = Gs.getBoundingClientRect(),
-              cs = Gs.querySelector(".BottomScreenStatBarWrapper"),
-              Es = us.left + ws.getBoundingClientRect().width,
-              Ks = cs ? cs.getBoundingClientRect().left - 8 : us.right;
-            ns(Ks - Es < ss.scrollWidth)
-          };
-          us();
-          const cs = new ResizeObserver(us);
-          cs.observe(Gs), cs.observe(ss), cs.observe(ws);
-          const Es = new MutationObserver(us);
-          return Es.observe(Gs, {
-            childList: !0
-          }), () => {
-            cs.disconnect(), Es.disconnect()
-          }
-        }), [ss, ws]), (0, us.useEffect)((() => (document.body.classList.toggle(Pw, Gs), () => {
-          document.body.classList.remove(Pw)
-        })), [Gs]), Gs
-      }(Gs, cs), bs = function(ss) {
-        const ws = (0, ks.e)("inventory", Fs.z),
-          Gs = (0, us.useRef)(!1);
-        null === ws ? Gs.current = !1 : !Gs.current && (0, Fs.B)(ss, ws) && (Gs.current = !0);
-        const ns = Gs.current ? ws : null;
-        return (0, us.useMemo)((() => (0, Fs.O)(ss, ns)), [ss, ns])
-      }(ws), Us = function(ss) {
-        var ws, Gs;
-        const {
-          openEverythingMenuName: ns
-        } = (0, xs.t)(["openEverythingMenuName"]), cs = ns === Zs.u.SHOP, [Es, Ks] = (0, us.useState)([]), bs = (0, us.useRef)({}), os = (0, us.useRef)({}), Us = (0, us.useRef)(0);
-        (0, us.useEffect)((() => {
-          let ws = !1;
-          for (const us of Fs.d) {
-            const ns = ss[us],
-              Es = bs.current[us];
-            var Gs;
-            if (bs.current[us] = ns, void 0 !== Es && ns > Es && !cs) os.current[us] = (null !== (Gs = os.current[us]) && void 0 !== Gs ? Gs : 0) + ns - Es, ws = !0
-          }
-          ws && (window.clearTimeout(Us.current), Us.current = window.setTimeout((() => {
-            const ss = performance.now(),
-              ws = Fs.d.flatMap((ws => {
-                var Gs;
-                const us = null !== (Gs = os.current[ws]) && void 0 !== Gs ? Gs : 0;
-                return us > 0 ? [{
-                  id: xw++,
-                  currency: ws,
-                  amount: us,
-                  until: ss + 1200
-                }] : []
-              }));
-            os.current = {}, Ks((Gs => [...Gs.filter((ws => {
-              let {
-                until: Gs
-              } = ws;
-              return Gs > ss
-            })), ...ws]))
-          }), 600))
-        }), [ss, cs]), (0, us.useEffect)((() => () => {
-          window.clearTimeout(Us.current)
-        }), []);
-        const Ps = performance.now(),
-          qs = Es.filter((ss => {
-            let {
-              until: ws
-            } = ss;
-            return ws > Ps
-          }));
-        return (0, Uw.d)(null !== (ws = null === (Gs = qs[0]) || void 0 === Gs ? void 0 : Gs.until) && void 0 !== ws ? ws : 0), qs
-      }((0, us.useMemo)((() => (0, Fs.O)(ws, null)), [ws]));
-      return (0, zs.jsxs)(zs.Fragment, {
-        children: [(0, zs.jsx)("span", {
-          ref: Es,
-          className: "BedwarsWalletReach"
-        }), (0, zs.jsx)("div", {
-          ref: ns,
-          className: os()("BedwarsWallet", {
-            AboveBars: Ks
-          }),
-          children: Fs.d.map((ss => {
-            const ws = bs[ss];
-            return (0, zs.jsxs)("div", {
-              className: os()("BedwarsWalletChip", {
-                Zero: 0 === ws
-              }),
-              children: [(0, zs.jsx)("span", {
-                className: "BedwarsWalletIcon",
-                children: (0, zs.jsx)(rs.e, {
-                  itemName: ss,
-                  amount: 0
-                })
-              }), (0, zs.jsx)("span", {
-                className: "BedwarsWalletAmount SmallTextBold",
-                children: ws
-              }), Us.filter((ws => ws.currency === ss)).map((ss => (0, zs.jsx)("span", {
-                className: "BedwarsWalletFloater SmallTextBold",
-                children: `+${ss.amount}`
-              }, ss.id)))]
-            }, ss)
-          }))
-        })]
-      })
-    }
-    var Qw = Gs(40704),
-      Mw = Gs(43377);
-    const lw = {
-      shown: null,
-      waiting: []
-    };
-    let Cw = 1;
-
-    function mw(ss) {
-      var ws, Gs;
-      const {
-        t: ns
-      } = (0, Cs.B)(), cs = (0, gs.p)(), Es = (0, gs.j)(), [Ks, bs] = (0, us.useState)(lw), os = (0, us.useRef)(0), [, Zs] = (0, us.useReducer)((ss => ss + 1), 0), [Us, Ps] = (0, us.useState)(new Map), [xs, qs] = (0, us.useState)(null), [Qs, Ms] = (0, us.useState)(null), ls = (0, us.useRef)(null);
-      ls.current ??= gw(ss.get("hud"));
-      const ms = ss => {
-        const ws = performance.now();
-        bs((Gs => function(ss, ws) {
-          return {
-            ...ss,
-            waiting: [...ss.waiting, ws].slice(-4)
-          }
-        }(Gs, {
-          ...ss,
-          id: Cw++,
-          at: ws
-        })))
+        Sr = function(rr, Wr, or, mr) {
+          const xr = Xr.c;
+          return Lr(rr, Wr, or, mr, rr.touchKeys, xr, (rr => ({
+            left: Wr.left - xr,
+            top: rr - Wr.height - xr,
+            right: Wr.right + xr,
+            bottom: rr + xr
+          })))
+        }(rr, nr, Vr(nr), Vr);
+      if (!gr) return {
+        overSlots: !1,
+        shift: 0,
+        rise: pr(rr, Kr(rr, nr, Sr, Vr))
       };
-      (0, Qw.d)((() => {
-        const ss = performance.now(),
-          ws = os.current <= ss;
-        os.current = ss + 4e3, ws && Zs()
-      }));
-      const rs = ss => {
-          Ps((ws => new Map(ws).set(ss, performance.now() + 1600)))
+      const Er = rr.endBottom - Zr,
+        Br = null === Sr ? Er : Math.min(Er, rr.rowTop - Sr),
+        Nr = {
+          left: rr.endRight - rr.width,
+          right: rr.endRight,
+          height: rr.height,
+          besideBottom: Br
         },
-        Ds = (0, us.useRef)(null);
-      (0, ks.b)("localPlayerAliveSet", (ws => {
-        var Gs;
-        if (!ws) return void(Ds.current ??= performance.now());
-        const us = ss.get("death"),
-          Es = Ds.current;
-        if (Ds.current = null, null === Es || !us || !(0, Mw.d)(us.at, Es)) return;
-        const [, Ks, Zs, Us, Ps, xs, , , qs] = us.wire;
-        if (qs || "match" !== (null === (Gs = ss.get("hud").wire) || void 0 === Gs ? void 0 : Gs[0])) return;
-        const ks = "player" === Ks && "" !== Zs,
-          Qs = {
-            id: Cw++,
-            at: performance.now(),
-            accent: ks ? {
-              team: Ps
-            } : {
-              tone: "Red"
-            },
-            iconItem: ks && "" !== xs ? xs : null,
-            icon: "skull",
-            title: ks ? ns("respawnPage:killedBy", {
-              name: cs(Us)
-            }) : es(ns, Ks),
-            sub: ks ? xs : "" === Us ? "" : ns(`${Os}lastHitBy`, {
-              name: cs(Us)
-            })
-          };
-        os.current = 0, bs((ss => function(ss, ws) {
-          return {
-            shown: {
-              toast: ws,
-              until: ws.at + 3e3
-            },
-            waiting: ss.waiting
-          }
-        }(ss, Qs)))
-      })), (0, ds.i)(vs("bedDestroyed"), (ss => {
-        if (!ss) return;
-        const [, ws, Gs, , us, , Es] = ss.wire;
-        Es ? qs({
-          until: performance.now() + 2500,
-          value: ss.seq
-        }) : (rs(ws), "phase" !== Gs && ms({
-          accent: {
-            team: ws
-          },
-          iconItem: (0, Fs.k)(ws),
-          title: ns(`${Fs.g}bedDestroyed`, {
-            team: (0, Fs.n)(ns, ws)
-          }),
-          sub: "" === us ? "" : ns(`${Fs.g}byPlayer`, {
-            name: cs(us)
-          })
-        }))
-      })), (0, ds.i)(vs("teamEliminated"), (ws => {
-        var Gs;
-        const us = null === (Gs = ss.get("hud").wire) || void 0 === Gs ? void 0 : Gs[3];
-        if (!ws || ws.wire[1] === us) return;
-        const cs = ws.wire[1];
-        rs(cs), ms({
-          accent: {
-            team: cs
-          },
-          iconItem: (0, Fs.k)(cs),
-          title: ns(`${Fs.g}teamEliminated`, {
-            team: (0, Fs.n)(ns, cs)
-          }),
-          sub: ""
-        })
-      })), (0, ds.i)(vs("finalKills"), (ss => {
-        const ws = ss.at(-1);
-        ws && ws.wire[1] === Es && Ms({
-          until: performance.now() + 1800,
-          value: {
-            id: ws.seq,
-            victimName: cs(ws.wire[5])
-          }
-        })
-      })), (0, ds.i)(vs("upgrade"), (ss => {
-        if (!ss) return;
-        const [, ws, Gs, us, Ks] = ss.wire;
-        if (ws === Es) return;
-        const bs = (0, Fs.v)(ns, us, Ks);
-        ms({
-          accent: {
-            tone: "Cyan"
-          },
-          iconItem: null,
-          title: "" === ws ? ns(`${Fs.g}upgradeFree`, {
-            upgrade: bs
-          }) : ns(`${Fs.g}upgradeBought`, {
-            name: cs(Gs),
-            upgrade: bs
-          }),
-          sub: ""
-        })
-      })), (0, ds.i)(vs("hud"), (ss => {
-        var ws;
-        const Gs = gw(ss),
-          us = performance.now();
-        if ("match" === (null === (ws = ss.wire) || void 0 === ws ? void 0 : ws[0]))
-          for (const [Es, Ks] of null !== (cs = ls.current) && void 0 !== cs ? cs : []) {
-            var cs;
-            !Gs.has(Es) && Ks <= us + 2e3 && ms({
-              accent: {
-                tone: "bedsGone" === Es ? "Red" : "Cyan"
-              },
-              iconItem: (0, Fs.E)(Es),
-              title: (0, Fs.l)(ns, Es),
-              sub: ns(`${Fs.g}phaseReached_${Es}`)
-            })
-          }
-        ls.current = Gs
-      }));
-      const ys = performance.now(),
-        zs = os.current > ys,
-        {
-          shown: Is
-        } = Ks,
-        Bs = null !== Is && Is.until > ys;
-      (0, us.useEffect)((() => {
-        const ss = performance.now();
-        bs((ws => function(ss, ws, Gs) {
-          const {
-            shown: us,
-            waiting: ns
-          } = ss, cs = null !== us && us.until > ws;
-          if (Gs > ws) return cs ? {
-            shown: null,
-            waiting: ns.length < 4 ? [us.toast, ...ns] : ns
-          } : ss;
-          if (cs) return ss;
-          const Es = ns.filter((ss => {
-            let {
-              at: us
-            } = ss;
-            return ws - Math.max(us, Gs) < 15e3
-          }));
-          if (0 === Es.length) return null === us && 0 === ns.length ? ss : lw;
-          const [Ks, ...bs] = Es;
-          return {
-            shown: {
-              toast: Ks,
-              until: ws + (bs.length > 0 ? 2e3 : 3e3)
-            },
-            waiting: bs
-          }
-        }(ws, ss, os.current)))
-      }), [Ks, Bs, zs]);
-      const Hs = new Map([...Us].filter((ss => {
-          let [, ws] = ss;
-          return ws > ys
-        }))),
-        Ts = [Bs ? Is.until : 0, ...Hs.values(), null !== (ws = null === xs || void 0 === xs ? void 0 : xs.until) && void 0 !== ws ? ws : 0, null !== (Gs = null === Qs || void 0 === Qs ? void 0 : Qs.until) && void 0 !== Gs ? Gs : 0, zs && Ks.waiting.length > 0 ? os.current : 0].filter((ss => ss > ys));
-      return (0, Uw.d)(Ts.length > 0 ? Math.min(...Ts) : 0), {
-        toast: Bs ? Is.toast : null,
-        flashes: Hs,
-        bedLost: xs && xs.until > ys ? xs.value : null,
-        stamp: Qs && Qs.until > ys ? Qs.value : null
+        Ur = Br === Er ? Vr(Nr) : null !== (xr = Vr(Nr)) && void 0 !== xr ? xr : Math.ceil(rr.rowTop - Br);
+      return {
+        overSlots: !1,
+        shift: 0,
+        rise: pr(rr, Kr(rr, Nr, Ur, Vr))
       }
     }
 
-    function gw(ss) {
-      var ws, Gs;
-      return new Map((null !== (ws = null === (Gs = ss.wire) || void 0 === Gs ? void 0 : Gs[6]) && void 0 !== ws ? ws : []).map(((ws, Gs) => {
-        let [us] = ws;
-        return [us, ss.scheduleAt[Gs]]
+    function pr(rr, Wr) {
+      return null === Wr ? null : Math.min(Wr, Math.max(0, Math.floor(rr.rowTop - rr.height)))
+    }
+
+    function Kr(rr, Wr, or, mr) {
+      var xr;
+      const Vr = Wr.right - Math.max(rr.width, lr);
+      return Lr(rr, Wr, or, mr, null !== (xr = rr.keyFaces) && void 0 !== xr ? xr : [], Xr.g, (or => ({
+        left: Vr,
+        top: or - Math.max(rr.height, lr),
+        right: Wr.right,
+        bottom: or
       })))
     }
 
-    function rw(ss) {
-      let {
-        store: ws
-      } = ss;
-      const Gs = (0, ys.c)(ws, "hud"),
-        ns = (0, gs.n)(),
-        cs = mw(ws),
-        {
-          t: Es
-        } = (0, Cs.B)();
-      ! function(ss, ws) {
-        (0, us.useEffect)((() => (0, is.p)({
-          mark: (Gs, us) => function(ss, ws, Gs, us) {
-            const ns = null === ws.victim.id ? (0, Fs.H)(ws.withItem) : null;
-            if (null !== ns) return {
-              tag: null,
-              className: "BedwarsBedRow",
-              victimName: us(`${Fs.g}bedRow`, {
-                team: (0, Fs.n)(us, ns)
-              })
-            };
-            const cs = ws.killer.id !== ws.victim.id && ss.get("leaderboard").some((ss => {
-              let [Gs] = ss;
-              return Gs === ws.killer.id
-            }));
-            return ss.get("finalKills").some((ss => {
-              let {
-                at: us,
-                wire: ns
-              } = ss;
-              return ns[4] === ws.victim.id && (!cs || ns[1] === ws.killer.id) && Math.abs(us - Gs) < 1e3
-            })) ? {
-              tag: us(`${Fs.g}finalTag`),
-              className: null,
-              victimName: null
-            } : null
-          }(ss, Gs, us, ws)
-        })), [ss, ws]), (0, ds.i)(vs("finalKills"), is.k)
-      }(ws, Es);
-      const Ks = Gs.wire;
-      if (!Ks || "match" !== Ks[0] || ns) return null;
-      const bs = Ks[4];
-      return (0, zs.jsxs)("div", {
-        className: "BedwarsHud",
-        children: [(0, zs.jsx)(Ew, {
-          hud: Gs,
-          wire: Ks,
-          moments: cs
-        }), !bs && (0, zs.jsxs)(zs.Fragment, {
-          children: [(0, zs.jsx)(qw, {}), (0, zs.jsx)(uw, {
-            moments: cs
-          })]
-        })]
-      })
-    }
-    var Dw = Gs(43386),
-      yw = Gs(37522),
-      Fw = Gs(43393);
-
-    function zw(ss) {
-      var ws;
-      let {
-        store: Gs,
-        state: us
-      } = ss;
-      const {
-        t: ns
-      } = (0, Cs.B)(), cs = (0, gs.p)(), Es = (0, Mw.e)((0, ys.c)(Gs, "death"), us.alive), Ks = (0, ys.c)(Gs, "hud").wire, bs = Hs(Gs);
-      (0, yw.g)(us.showing);
-      const [, Zs = "other", Us = "", Ps = "", xs = "", qs = "", ks = []] = null !== Es && void 0 !== Es ? Es : [], Qs = "player" === Zs && "" !== Us, Ms = null === Ks || void 0 === Ks || null === (ws = Ks[5].find((ss => {
-        let [ws] = ss;
-        return ws === Ks[3]
-      }))) || void 0 === ws ? void 0 : ws[1], ls = Qs && (0, zs.jsxs)(zs.Fragment, {
-        children: [qs && (0, zs.jsxs)(zs.Fragment, {
-          children: [(0, zs.jsx)("span", {
-            className: "BedwarsDeathItem",
-            children: (0, zs.jsx)(rs.e, {
-              itemName: qs,
-              amount: 0
-            })
-          }), (0, zs.jsx)("span", {
-            children: qs
-          }), (0, zs.jsx)("span", {
-            children: "\xb7"
-          })]
-        }), (0, zs.jsx)(hs, {
-          team: xs
-        }), (0, zs.jsx)("span", {
-          children: (0, Fs.n)(ns, xs)
-        })]
-      }), ms = !Qs && "" !== Ps && ns(`${Os}lastHitBy`, {
-        name: cs(Ps)
-      });
-      return (0, zs.jsxs)("div", {
-        className: "BedwarsDeathCard MatchDeathCard",
-        style: Qs ? (0, Fs.r)(xs) : void 0,
-        children: [bs && (0, zs.jsx)("div", {
-          className: "BedwarsDeathResult",
-          children: (0, zs.jsx)(Ts, {
-            result: bs
-          })
-        }), (0, zs.jsx)(Fw.c, {
-          killerId: Qs ? Us : null,
-          eyebrow: Qs && ns(`${Os}killedBy`),
-          title: Qs ? cs(Ps) : es(ns, Zs),
-          detail: ls || ms,
-          state: us
-        }), (0, zs.jsxs)("div", {
-          className: "BedwarsDeathLife",
-          children: [Ks && Ms && (0, zs.jsxs)("span", {
-            className: os()("BedwarsDeathChip SmallTextBold", "gone" === Ms ? "Bad" : "Good"),
-            children: [(0, zs.jsx)(hs, {
-              team: Ks[3],
-              gone: "gone" === Ms
-            }), ns("gone" === Ms ? `${Os}bedGoneLastLife` : `${Os}bedSafe`)]
-          }), Es && ks.map((ss => (0, zs.jsx)(Ow, {
-            loss: ss
-          }, ss[0]))), Es && 0 === ks.length && (0, zs.jsx)("span", {
-            className: "BedwarsDeathChip SmallTextBold Dim",
-            children: ns(`${Os}nothingLost`)
-          })]
-        }), (0, zs.jsx)("div", {
-          className: "BedwarsDeathStatus FullyFancyText",
-          children: us.status
-        })]
-      })
-    }
-
-    function Ow(ss) {
-      let {
-        loss: [ws, Gs, us]
-      } = ss;
-      const {
-        t: ns
-      } = (0, Cs.B)();
-      return (0, zs.jsxs)("span", {
-        className: "BedwarsDeathChip SmallTextBold",
-        children: ["" !== us && (0, zs.jsx)("span", {
-          className: "BedwarsDeathItem",
-          children: (0, zs.jsx)(rs.e, {
-            itemName: `${us} ${ws}`,
-            amount: 0
-          })
-        }), ns(`${Os}tool_${ws}`), ": ", (0, zs.jsx)("s", {
-          children: Gs
-        }), "" !== us && ` \u2192 ${us}`]
-      })
-    }
-
-    function Iw(ss) {
-      var ws;
-      let {
-        store: Gs,
-        actions: us,
-        showing: ns
-      } = ss;
-      const {
-        t: cs
-      } = (0, Cs.B)(), Es = (0, ys.c)(Gs, "hud").wire, Ks = (0, ys.c)(Gs, "eliminations"), bs = (0, ys.c)(Gs, "leaderboard"), os = Hs(Gs), Zs = (0, gs.j)(), Us = null !== Es && (null !== os || "match" === Es[0] && Es[4]) && "" !== Es[3];
-      if ((0, yw.g)(ns && Us), !Es || !Us) return (0, zs.jsx)(zs.Fragment, {
-        children: us
-      });
-      const Ps = Es[3],
-        xs = null === (ws = Ks.find((ss => ss.wire[1] === Ps))) || void 0 === ws ? void 0 : ws.wire,
-        qs = bs.find((ss => ss[0] === Zs));
-      return (0, zs.jsxs)("div", {
-        className: "BedwarsEliminated",
-        children: [(0, zs.jsxs)("div", {
-          className: "BedwarsEliminatedCard",
-          children: [os && (0, zs.jsx)(Ts, {
-            result: os
-          }), !os && (0, zs.jsxs)(zs.Fragment, {
-            children: [(0, zs.jsxs)("div", {
-              className: "BedwarsEliminatedTitle FullyFancyText",
-              children: [(0, zs.jsx)(Qs.e, {
-                name: "skull"
-              }), cs(`${Os}eliminated`)]
-            }), (0, zs.jsxs)("div", {
-              className: "BedwarsEliminatedPlace FullyFancyText",
-              children: [xs && (0, zs.jsxs)(zs.Fragment, {
-                children: ["#", xs[2], " ", (0, zs.jsx)("span", {
-                  children: cs(`${Os}ofTeams`, {
-                    teams: String(xs[3])
-                  })
-                })]
-              }), !xs && (0, zs.jsx)("span", {
-                children: cs(`${Os}teamPlaysOn`)
-              })]
-            })]
-          }), qs && (0, zs.jsxs)("div", {
-            className: "BedwarsEliminatedStats",
-            children: [(0, zs.jsx)(gs.i, {
-              value: String(qs[4]),
-              label: cs(`${Os}finalKills`)
-            }), (0, zs.jsx)(gs.i, {
-              value: String(qs[5]),
-              label: cs(`${Os}bedsBroken`)
-            }), (0, zs.jsx)(gs.i, {
-              value: String(qs[3]),
-              label: cs(`${Os}kills`)
-            })]
-          })]
-        }), (0, zs.jsx)("div", {
-          className: "BedwarsEliminatedActions",
-          children: us
-        })]
-      })
-    }
-    var ew = Gs(2649),
-      Bw = Gs(37462),
-      Hw = Gs(5987),
-      Tw = Gs(40639),
-      hw = Gs(37308),
-      Sw = Gs(6336),
-      tw = Gs(43400);
-
-    function Rw(ss) {
-      var ws;
-      let {
-        store: Gs
-      } = ss;
-      const ns = (0, ys.c)(Gs, "roundEnd"),
-        [cs, , , Es = ""] = null !== (ws = (0, ys.c)(Gs, "hud").wire) && void 0 !== ws ? ws : [],
-        Ks = (0, ks.f)("localPlayerAlive"),
-        bs = (0, Ds.k)(ns.lobbyAt),
-        os = (0, gs.n)(),
-        [Zs, Us] = (0, us.useState)(0),
-        {
-          isUiHidden: Ps
-        } = (0, xs.t)(["isUiHidden"]),
-        qs = !1 === (0, Hw.i)(),
-        Qs = "roundEnd" === ns.wire[0] && "ended" === cs && Ks && bs > 0 && !os && Zs !== ns.lobbyAt && !Ps && qs;
-      return (0, yw.p)(Qs), (0, zs.jsx)(hw.e, {
-        showing: Qs,
-        globallyUniqueKey: "BedwarsResults",
-        children: "roundEnd" === ns.wire[0] && (0, zs.jsx)(Ww, {
-          wire: ns.wire,
-          myTeam: Es,
-          secondsLeft: bs,
-          close: () => {
-            Us(ns.lobbyAt)
-          }
-        })
-      })
-    }
-
-    function Ww(ss) {
-      let {
-        wire: ws,
-        myTeam: Gs,
-        secondsLeft: ns,
-        close: cs
-      } = ss;
-      const {
-        t: Es
-      } = (0, Cs.B)(), Ks = (0, Tw.e)(), bs = (0, Bw.m)(), [Zs] = (0, us.useState)((() => performance.now())), Us = (0, yw.n)(Zs), [, Ps, , xs, qs, ks, Ms, ms, rs, Ds] = ws;
-      return (0, zs.jsx)(Sw.b, {
-        close: cs,
-        togglePointerLock: !1,
-        closeOnPressBackground: !1,
-        className: "BedwarsResultsScreen MatchResultsScreen",
-        children: (0, zs.jsxs)("section", {
-          className: os()("BedwarsResults", "win" === Ps ? "Won" : "Lost"),
-          role: "dialog",
-          "aria-modal": "true",
-          "aria-labelledby": "bedwarsResultsTitle",
-          children: [(0, zs.jsxs)("header", {
-            id: "bedwarsResultsTitle",
-            className: "BedwarsResultsTop",
-            children: [(0, zs.jsx)(gs.g, {
-              children: Bs(Es, ws)
-            }), "spectated" !== Ps && "" !== xs && (0, zs.jsx)("div", {
-              className: "BedwarsResultsWhy SmallTextBold",
-              style: (0, Fs.r)(xs),
-              children: Es(`${Os}teamWins`, {
-                team: (0, Fs.n)(Es, xs)
-              })
-            })]
-          }), (0, zs.jsxs)("div", {
-            className: "BedwarsResultsMid",
-            children: [ks && (0, zs.jsx)(Vw, {
-              mvp: ks
-            }), "spectated" !== Ps && (0, zs.jsxs)("div", {
-              className: "BedwarsResultsYou",
-              children: [(0, zs.jsx)(gs.i, {
-                value: String(ms),
-                label: Es(`${Os}finalKills`)
-              }), (0, zs.jsx)(gs.i, {
-                value: String(rs),
-                label: Es(`${Os}bedsBroken`)
-              }), (0, zs.jsx)(gs.i, {
-                value: String(Ms),
-                label: Es(`${Os}kills`)
-              })]
-            }), qs.length > 0 && (0, zs.jsx)("ol", {
-              className: "BedwarsResultsPlaces",
-              children: qs.map((ss => (0, zs.jsx)(Lw, {
-                entry: ss,
-                mine: ss[0] === Gs && "spectated" !== Ps
-              }, ss[0])))
-            })]
-          }), (0, zs.jsxs)("div", {
-            className: "BedwarsResultsActions",
-            children: [(0, zs.jsxs)(ls.X, {
-              onClick: ew.i,
-              disabled: !Us,
-              touchPressOn: "pointerup",
-              children: [(0, zs.jsx)(Qs.e, {
-                name: "door-open"
-              }), " ", Es(`${Os}leave`)]
-            }), (0, zs.jsx)(ls.h, {
-              onClick: cs,
-              disabled: !Us,
-              touchPressOn: "pointerup",
-              children: Es("sessionBasedGame:stayInLobby")
-            }), (0, zs.jsxs)(ls.q, {
-              className: "BedwarsResultsPlayAgain",
-              onClick: Ks,
-              disabled: !Us,
-              padDefaultFocus: !0,
-              touchPressOn: "pointerup",
-              children: [(0, zs.jsx)(tw.d, {
-                secondsLeft: ns,
-                totalSeconds: Math.round(Ds / 1e3),
-                done: !1
-              }), Es("respawnPage:playAgain")]
-            })]
-          }), null !== bs && (0, zs.jsx)(Bw.l, {
-            offer: bs
-          })]
-        })
-      })
-    }
-
-    function Vw(ss) {
-      let {
-        mvp: [ws, Gs, us, , , ns, cs]
-      } = ss;
-      const {
-        t: Es
-      } = (0, Cs.B)(), Ks = (0, gs.p)();
-      return (0, zs.jsxs)("div", {
-        className: "BedwarsResultsMvp",
-        style: (0, Fs.r)(us),
-        children: [(0, zs.jsx)("span", {
-          className: "BedwarsResultsCrown",
-          children: (0, zs.jsx)(Qs.e, {
-            name: "crown"
-          })
-        }), (0, zs.jsx)("div", {
-          className: "BedwarsResultsMvpHead",
-          children: (0, zs.jsx)(gs.c, {
-            playerId: ws
-          })
-        }), (0, zs.jsx)("div", {
-          className: "BedwarsResultsMvpLabel SmallTextBold",
-          children: Es(`${Os}mvp`)
-        }), (0, zs.jsx)("div", {
-          className: "BedwarsResultsMvpName SmallTextBold",
-          children: Ks(Gs)
-        }), (0, zs.jsx)("div", {
-          className: "BedwarsResultsMvpStats SmallTextBold",
-          children: Es(`${Os}mvpStats`, {
-            finalKills: String(ns),
-            beds: String(cs)
-          })
-        })]
-      })
-    }
-
-    function Lw(ss) {
-      let {
-        entry: [ws, Gs],
-        mine: us
-      } = ss;
-      const {
-        t: ns
-      } = (0, Cs.B)();
-      return (0, zs.jsxs)("li", {
-        className: os()("BedwarsResultsPlace SmallTextBold", {
-          Mine: us
-        }),
-        style: (0, Fs.r)(ws),
-        children: [(0, zs.jsxs)("span", {
-          className: "BedwarsResultsPlaceNumber",
-          children: ["#", Gs]
-        }), (0, zs.jsx)(hs, {
-          team: ws
-        }), (0, zs.jsx)("span", {
-          className: "BedwarsResultsPlaceTeam",
-          children: (0, Fs.n)(ns, ws)
-        })]
-      })
-    }
-
-    function pw(ss) {
-      var ws, Gs;
-      let {
-        store: ns
-      } = ss;
-      const Es = "lobby" !== (null !== (ws = null === (Gs = (0, ys.c)(ns, "hud").wire) || void 0 === Gs ? void 0 : Gs[0]) && void 0 !== ws ? ws : "lobby");
-      return (0, Dw.c)(Es), (0, us.useEffect)((() => {
-        const ss = (0, cs.V)((ss => (0, zs.jsx)(zw, {
-            store: ns,
-            state: ss
-          })), {
-            closesOnRespawn: !0
-          }),
-          ws = (0, cs.K)(((ss, ws) => (0, zs.jsx)(Iw, {
-            store: ns,
-            actions: ss,
-            showing: ws
-          })));
-        return () => {
-          ss(), ws()
-        }
-      }), [ns]), (0, zs.jsx)(Rw, {
-        store: ns
-      })
-    }
-
-    function vw(ss) {
-      return (0, zs.jsxs)(zs.Fragment, {
-        children: [(0, zs.jsx)(rw, {
-          ...ss
-        }), (0, zs.jsx)(pw, {
-          ...ss
-        }), (0, zs.jsx)(Xs, {
-          ...ss
-        })]
-      })
-    }
-    const Yw = "BedwarsUi",
-      aw = function(ss, ws, Gs) {
-        let bs;
-        const os = new Ys;
-        let Zs = null,
-          Us = null;
-        return {
-          plugins: {
-            placeAgainstBeds: (0, Es.d)()
-          },
-          onCreate: ss => {
-            bs = ss, document.body.classList.add(Yw), Us = (0, Ks.e)(bs), Zs = (0, cs.Z)((0, us.createElement)(vw, {
-              store: os,
-              votes: Us
-            }), {
-              content: (0, us.createElement)(Ss, {
-                store: os,
-                variation: Gs
-              })
-            })
-          },
-          onClose: () => {
-            var ss, ws;
-            document.body.classList.remove(Yw), null === (ss = Zs) || void 0 === ss || ss(), Zs = null, null === (ws = Us) || void 0 === ws || ws.dispose(), Us = null
-          },
-          onReceivedMessageFromServer: (ss, ws) => {
-            if (os.Wo(ss, ws), ss === ns) {
-              var Gs;
-              const ss = os.get("lobby").wire;
-              null === (Gs = Us) || void 0 === Gs || Gs.onCards("lobby" === ss[0] ? ss[7] : [])
-            }
-          },
-          onPlayerAltAction: (ss, ws, Gs, us, ns, cs) => {
-            ((ss, ws) => {
-              if (!ws || "Mesh" !== bs.getEntityType(ws)) return;
-              const Gs = bs.getEntityName(ws);
-              "Upgrades" === Gs ? bs.openShop(ss, !1, "Upgrades") : "Items" === Gs && bs.openShop(ss, !1, "Recommended")
-            })(ss, cs)
-          }
-        }
-      }
-  },
-  37381: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      B: () => ls,
-      E: () => Ps,
-      H: () => bs,
-      L: () => Zs,
-      O: () => Ms,
-      d: () => cs,
-      g: () => ns,
-      k: () => Ks,
-      l: () => Us,
-      n: () => os,
-      r: () => Es,
-      v: () => qs,
-      z: () => ks
-    });
-    var us = Gs(418);
-    const ns = "bedwarsHud:",
-      cs = ["Coal", "Iron Bar", "Diamond", "Moonstone"];
-
-    function Es(ss) {
-      if ("" !== ss) return {
-        "--team": (0, us._)(ss),
-        "--teamText": (0, us.cb)(ss)
-      }
-    }
-
-    function Ks(ss) {
-      return `${(0,us.X)(ss)} Bed`
-    }
-
-    function bs(ss) {
-      const ws = /^_?(\w+) Bed$/.exec(ss);
-      return ws ? (0, us.Q)(ws[1]) : null
-    }
-
-    function os(ss, ws) {
-      return ss(`${ns}team_${ws}`)
-    }
-
-    function Zs(ss, ws) {
-      return [...ss.filter((ss => {
-        let [Gs] = ss;
-        return Gs === ws
-      })), ...ss.filter((ss => {
-        let [Gs] = ss;
-        return Gs !== ws
-      }))]
-    }
-
-    function Us(ss, ws) {
-      return ss(`${ns}phase_${ws}`)
-    }
-
-    function Ps(ss) {
-      switch (ss) {
-        case "moonstone2":
-        case "moonstone3":
-          return "Moonstone";
-        case "diamond2":
-        case "diamond3":
-          return "Diamond";
-        case "bedsGone":
-          return "Red Bed";
-        case "unfortifyBeds":
-          return null
-      }
-    }
-    const xs = new Set(["armour", "damage", "generator"]);
-
-    function qs(ss, ws, Gs) {
-      return xs.has(ws) ? ss(`${ns}upgrade_${ws}`, {
-        level: (0, us.S)(Gs)
-      }) : ss("alarm" === ws && Gs >= 2 ? `${ns}upgrade_recallAlarm` : `${ns}upgrade_${ws}`)
-    }
-
-    function ks(ss) {
-      return ss.chest ? null : cs.map((ws => {
-        let Gs = 0;
-        for (const ns of ss.player) {
-          var us;
-          if ((null === ns || void 0 === ns ? void 0 : ns.name) === ws) Gs += null !== (us = ns.amount) && void 0 !== us ? us : 1
-        }
-        return Gs
-      })).join(",")
-    }
-
-    function Qs(ss) {
-      return ss.split(",").map(Number)
-    }
-
-    function Ms(ss, ws) {
-      const Gs = null === ws ? void 0 : Qs(ws);
-      return Object.fromEntries(cs.map(((ws, us) => {
-        var ns;
-        const cs = ss[ws],
-          Es = null !== (ns = null === cs || void 0 === cs ? void 0 : cs.amount) && void 0 !== ns ? ns : 0,
-          Ks = null === cs || void 0 === cs ? void 0 : cs.inventoryAmount;
-        return [ws, Gs && void 0 !== Ks ? Math.max(0, Es + Gs[us] - Ks) : Es]
-      })))
-    }
-
-    function ls(ss, ws) {
-      const Gs = Qs(ws);
-      return cs.every(((ws, us) => {
-        var ns;
-        return (null === (ns = ss[ws]) || void 0 === ns ? void 0 : ns.inventoryAmount) === Gs[us]
+    function Lr(rr, Wr, or, mr, xr, Vr, Zr) {
+      return (0, Xr.G)(or, xr, (or => Zr(null === or ? Wr.besideBottom : rr.rowTop - or)), (or => {
+        var xr;
+        const Zr = or - Vr;
+        return null !== (xr = mr({
+          ...Wr,
+          besideBottom: Zr,
+          judge: !0
+        })) && void 0 !== xr ? xr : Math.ceil(rr.rowTop - Zr)
       }))
     }
-  },
-  42013: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      d: () => Ks
-    });
-    var us = Gs(418),
-      ns = Gs(40936),
-      cs = Gs(6285);
-    const Es = ["Leaf Bed", "_Leaf Bed Head", ...us.Yc.flatMap((ss => [`${ss} Bed`, `_${ss} Bed Head`, `${ss} Strongbed`, `_${ss} Strongbed Head`]))];
+    const lr = 36,
+      Qr = 6,
+      Fr = new WeakMap,
+      ar = new WeakMap;
 
-    function Ks() {
-      let ss;
-      return {
-        onCreate(ws) {
-          ss = ws
-        },
-        altVetoBlocks: Es,
-        onPlayerAttemptAltAction(ws, Gs, us, Es, Ks, bs) {
-          var os;
-          if ((0, ns.e)(ss.getMetaInfo(Ks).rootName) && !ss.isEntityInteractable(bs) && (0, cs.d)(null === (os = ss.Lcs(ws)) || void 0 === os ? void 0 : os.typeObj.type)) return "preventAction"
-        }
-      }
-    }
-  },
-  43364: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      d: () => Ks
-    });
-    var us = Gs(1294),
-      ns = Gs.n(us),
-      cs = Gs(40631),
-      Es = Gs(1481);
-
-    function Ks(ss) {
+    function Cr(rr) {
       let {
-        place: ws,
-        hidden: Gs = !1,
-        children: us
-      } = ss;
-      return "OverHotbar" !== ws ? (0, Es.jsx)("div", {
-        className: ns()("ClientGameCentreSlot", ws, {
-          Hidden: Gs
-        }),
-        children: us
-      }) : (0, Es.jsx)(cs.h, {
-        children: (0, Es.jsx)("div", {
-          className: "ClientGameOverHotbar",
-          children: (0, Es.jsx)("div", {
-            className: "ClientGameCentreSlot OverHotbar",
-            children: us
-          })
-        })
-      })
-    }
-  },
-  43354: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      e: () => Es
-    });
-    var us = Gs(2365),
-      ns = Gs(43329),
-      cs = Gs(1481);
-
-    function Es(ss) {
-      let {
-        status: ws,
-        cards: Gs
-      } = ss;
-      const Es = (0, us.f)("localPlayerAlive");
-      return (0, ns.n)() ? null : (0, cs.jsxs)(cs.Fragment, {
-        children: [ws, Es && Gs]
-      })
-    }
-  },
-  43357: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      c: () => ks,
-      g: () => Ms,
-      j: () => xs,
-      n: () => Qs
-    });
-    var us = Gs(67),
-      ns = Gs(1294),
-      cs = Gs.n(ns),
-      Es = Gs(1656),
-      Ks = Gs(37527),
-      bs = Gs(40655),
-      os = Gs(22),
-      Zs = Gs(1389),
-      Us = Gs(1481);
-    const Ps = 10;
-
-    function xs(ss) {
-      let {
-        waiting: ws,
-        waitingFor: Gs,
-        startsAt: ns,
-        lead: cs,
-        children: Es
-      } = ss;
-      const [bs, os] = (0, us.useState)(null), [Zs, Ps] = (0, us.useState)(null), {
-        top: xs
-      } = (0, Ks.q)(bs, Zs);
-      return (0, Us.jsx)("div", {
-        ref: Ps,
-        className: "LobbyStatusContainer",
-        style: null === xs ? void 0 : {
-          top: xs
-        },
-        children: (0, Us.jsxs)("div", {
-          ref: os,
-          className: "LobbyStatus",
-          children: [(0, Us.jsx)(qs, {
-            waiting: ws,
-            waitingFor: Gs,
-            startsAt: ns,
-            lead: cs
-          }), void 0 !== Es && (0, Us.jsx)("div", {
-            className: "LobbyStatusRow",
-            children: Es
-          })]
-        })
-      })
+        inGame: Wr = !0
+      } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+      Ar(rr) && Ar(rr), (0, Sr.i)(rr), (0, zr.e)(rr), Wr && (0, nr.m)(rr), (0, Xr.x)(rr), Ur(rr)
     }
 
-    function qs(ss) {
-      let {
-        waiting: ws,
-        waitingFor: Gs,
-        startsAt: us,
-        lead: ns
-      } = ss;
-      const {
-        t: Es
-      } = (0, Zs.B)(), Ks = (0, bs.k)(ws ? 0 : us);
-      return (0, Us.jsxs)("div", {
-        className: "LobbyCountdown",
-        children: [void 0 !== ns && (0, Us.jsx)("span", {
-          className: "LobbyCountdownLead",
-          children: ns
-        }), ws && (0, Us.jsx)("span", {
-          className: "LobbyCountdownLabel",
-          children: void 0 === Gs ? Es("clientGameLobby:waiting") : Es(1 === Gs ? "clientGameLobby:waitingFor_one" : "clientGameLobby:waitingFor_many", {
-            count: Gs
-          })
-        }), !ws && (0, Us.jsxs)(Us.Fragment, {
-          children: [(0, Us.jsx)("span", {
-            className: "LobbyCountdownLabel",
-            children: Es("clientGameLobby:startingIn")
-          }), (0, Us.jsx)("span", {
-            className: cs()("LobbyCountdownTime", {
-              Soon: Ks < Ps
-            }),
-            children: (0, bs.d)(Ks)
-          })]
-        })]
-      })
+    function Ar(rr) {
+      var Wr, or, mr;
+      const xr = rr.documentElement.classList,
+        Vr = (0, nr.n)(rr.documentElement, "shop");
+      if (!(0, Xr.w)(xr) || Vr && (null === (Wr = rr.defaultView) || void 0 === Wr || null === (or = Wr.matchMedia) || void 0 === or || !or.call(Wr, gr.d).matches)) return !1;
+      const Zr = rr.querySelector(".HotBarContainer.Touch .TouchInventoryKey.ShopKey"),
+        dr = null === Zr || void 0 === Zr ? void 0 : Zr.parentElement,
+        Rr = null === Zr || void 0 === Zr ? void 0 : Zr.closest(".BottomMiddleElements"),
+        Sr = null === Rr || void 0 === Rr ? void 0 : Rr.querySelector(".HotBarContainer.Touch .HotBarGameItemsContainer");
+      if (!Zr || !dr || !Rr || !Sr || Rr.classList.contains("TouchInventoryOpen")) return !1;
+      const Er = Zr.getBoundingClientRect(),
+        Br = function(rr) {
+          const Wr = rr.querySelector(".BagKey"),
+            or = Wr.offsetHeight;
+          if (0 === or) return null;
+          const mr = rr.getBoundingClientRect(),
+            xr = Math.max(0, Wr.getBoundingClientRect().height - or);
+          return {
+            right: mr.right,
+            bottom: mr.bottom - or - Qr,
+            lift: xr
+          }
+        }(dr);
+      if (0 === Er.width || null === Br) return !1;
+      const Nr = Sr.getBoundingClientRect(),
+        Ur = dr.getBoundingClientRect().top,
+        zr = Fr.get(Rr),
+        pr = (0, Xr.z)(Rr),
+        Kr = Dr({
+          slotsLeft: Nr.left,
+          slotsRight: Nr.right,
+          width: Er.width,
+          height: Er.height,
+          roomWidth: Zr.offsetWidth || Er.width,
+          roomHeight: Zr.offsetHeight || Er.height,
+          zoneRight: (0, Xr.t)(rr),
+          rowTop: Ur,
+          obstacles: [],
+          endRight: Br.right,
+          endBottom: Br.bottom,
+          endLift: Br.lift,
+          touchKeys: Or(rr),
+          keyFaces: fr(rr),
+          shopMoved: Vr
+        }, (rr => {
+          var Wr, or;
+          return (0, Xr.u)(ar, Rr, {
+            ...rr,
+            rowTop: Ur,
+            obstacles: pr
+          }, `end ${Math.round(Br.bottom-rr.besideBottom)}:${Math.round(rr.right-rr.left)}x${Math.round(rr.height)}`, !(null !== (Wr = rr.judge) && void 0 !== Wr && Wr) && !(null !== (or = null === zr || void 0 === zr ? void 0 : zr.overSlots) && void 0 !== or && or))
+        }));
+      Fr.set(Rr, Kr), (null === zr || void 0 === zr ? void 0 : zr.overSlots) !== Kr.overSlots && Rr.classList.toggle("ShopOverSlots", Kr.overSlots);
+      return (0, Xr.H)(Rr, zr, Kr, {
+        shift: "--touch-shop-above-shift",
+        riseClass: "ShopAboveUp",
+        rise: "--touch-shop-above-rise"
+      }) || (null !== (mr = null === zr || void 0 === zr ? void 0 : zr.overSlots) && void 0 !== mr && mr) !== Kr.overSlots
     }
 
-    function ks(ss) {
-      let {
-        count: ws,
-        cap: Gs,
-        mine: us,
-        style: ns,
-        label: Es,
-        className: Ks,
-        title: bs
-      } = ss;
-      const {
-        t: os
-      } = (0, Zs.B)();
-      return (0, Us.jsxs)("span", {
-        className: cs()("LobbyPad", Ks, {
-          Mine: us,
-          Full: ws >= Gs
-        }),
-        style: ns,
-        title: bs,
-        children: [Es, (0, Us.jsx)("span", {
-          className: "LobbyPadCount",
-          children: os("clientGameLobby:teamCount", {
-            count: ws,
-            cap: Gs
-          })
-        })]
-      })
+    function fr(rr) {
+      return Array.from(rr.querySelectorAll(wr)).flatMap((rr => {
+        const Wr = rr.firstElementChild ? (0, dr.d)(rr) : null;
+        return Wr && Wr.right > Wr.left && Wr.bottom > Wr.top ? [Wr] : []
+      }))
+    }
+    const wr = ".TouchComponentsButtons .TouchKeyHit:not(.HudPreviewGhost):not(.HudPreviewContextSlot)";
+
+    function Or(rr) {
+      return Array.from(rr.querySelectorAll(wr)).flatMap((rr => {
+        const Wr = rr.getBoundingClientRect();
+        return Wr.width > 0 && Wr.height > 0 ? [(0, Vr.g)(Wr)] : []
+      }))
     }
 
-    function Qs(ss) {
-      let {
-        onPad: ws
-      } = ss;
-      const {
-        t: Gs
-      } = (0, Zs.B)(), {
-        isTouchScreen: us
-      } = (0, os.t)(["isTouchScreen"]);
-      return (0, Us.jsx)("span", {
-        className: "LobbyTeamHint",
-        children: Gs(us ? "clientGameLobby:teamHintTouch" : ws ? "clientGameLobby:teamHintSwitch" : "clientGameLobby:teamHintPick")
-      })
-    }
-
-    function Ms(ss) {
-      let {
-        count: ws,
-        max: Gs
-      } = ss;
-      const {
-        t: us
-      } = (0, Zs.B)();
-      return (0, Us.jsxs)("span", {
-        className: "LobbyPlayers",
-        children: [(0, Us.jsx)(Es.e, {
-          name: "user-group"
-        }), us("clientGameLobby:players", {
-          count: ws,
-          max: Gs
-        })]
-      })
-    }
-  },
-  43321: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      d: () => Es,
-      e: () => bs
-    });
-    var us = Gs(43323),
-      ns = Gs(42455),
-      cs = Gs(25);
-    const Es = "clientGame:mapVote";
-    class Ks {
-      constructor(ss, ws) {
-        this.bo = ss, this.api = ws, this.view = {
-          hidden: !1,
-          pending: null
-        }, this.unsent = !1, this.spacingTimer = null, this.cardsKey = "", this.pendingTimer = null, this.vote = ss => {
-          this.unsent = !0, this.set({
-            hidden: !0,
-            pending: ss
-          }), this.flush()
-        }, this.addMap = (ss, ws) => {
-          this.api.sendMessageToServer(us.f, {
-            lobbyMapKey: ss,
-            shownPrice: ws
-          })
-        }, this.showAddMap = ss => {
-          this.api.sendMessageToServer(us.j, {
-            shown: ss
-          })
-        }, this.setHidden = ss => {
-          this.set({
-            ...this.view,
-            hidden: ss
-          })
-        }
-      }
-      getView() {
-        return this.view
-      }
-      onCards(ss) {
-        const ws = ss.map((ss => ss[0])).join("\n");
-        if (ws !== this.cardsKey) return this.cardsKey = ws, this.unsent = !1, void this.set({
-          hidden: !1,
-          pending: null
+    function kr(rr, Wr, or) {
+      (0, mr.useLayoutEffect)((() => {
+        var Wr;
+        const mr = null === (Wr = rr.current) || void 0 === Wr ? void 0 : Wr.closest(".BottomMiddleElements");
+        if (!mr || or) return;
+        const Vr = new ResizeObserver((() => {
+          Br(!1)
+        }));
+        let dr = "";
+        const gr = new MutationObserver((rr => {
+            const Wr = (0, zr.h)(rr[0].target);
+            Wr !== dr && (dr = Wr, Br(!1))
+          })),
+          nr = () => {
+            Vr.disconnect(), gr.disconnect();
+            const rr = document.querySelector(".JoystickZone"),
+              Wr = null === rr || void 0 === rr ? void 0 : rr.querySelector(".Joystick");
+            Wr && (dr = (0, zr.h)(Wr), gr.observe(Wr, {
+              attributes: !0,
+              attributeFilter: ["class", "style"]
+            }));
+            for (const or of [rr, document.querySelector(".BottomRightElements"), mr, mr.querySelector(".HotBarGameItemsContainer"), ...(0, Xr.z)(mr), ...mr.querySelectorAll(Xr.j)]) or && Vr.observe(or)
+          };
+        let Sr = null,
+          Er = !1;
+        const Br = rr => {
+            Er ||= rr, Sr ??= requestAnimationFrame((() => {
+              Sr = null, Er && (Er = !1, nr()), Cr(document)
+            }))
+          },
+          Nr = new MutationObserver((() => {
+            Br(!0)
+          }));
+        Nr.observe(mr, {
+          childList: !0
         });
-        const Gs = this.view.pending;
-        if (null === Gs) return;
-        const us = ss.find((ss => ss[0] === Gs));
-        (!us || us[6] && !this.unsent) && (this.unsent = !1, this.set({
-          ...this.view,
-          pending: null
-        }))
-      }
-      dispose() {
-        this.clearPendingTimer(), null !== this.spacingTimer && (clearTimeout(this.spacingTimer), this.spacingTimer = null)
-      }
-      flush() {
-        const ss = this.view.pending;
-        this.unsent && null !== ss && null === this.spacingTimer && (this.unsent = !1, this.api.sendMessageToServer(us.n, {
-          lobbyMapKey: ss
-        }), this.spacingTimer = setTimeout((() => {
-          this.spacingTimer = null, this.flush()
-        }), 1e3), this.clearPendingTimer(), this.pendingTimer = setTimeout((() => {
-          this.pendingTimer = null, this.unsent || this.view.pending !== ss || this.set({
-            ...this.view,
-            pending: null
-          })
-        }), ns.b))
-      }
-      clearPendingTimer() {
-        null !== this.pendingTimer && (clearTimeout(this.pendingTimer), this.pendingTimer = null)
-      }
-      set(ss) {
-        this.view = ss, this.bo(ss)
+        for (const rr of (0, Xr.B)(mr)) Nr.observe(rr, {
+          childList: !0,
+          subtree: !0
+        });
+        Cr(document), nr();
+        const Ur = () => {
+            Br(!0)
+          },
+          Dr = [(0, xr.m)(Zr.c, Ur), (0, xr.m)(Rr.d, Ur)],
+          pr = new MutationObserver((() => {
+            Br(!1)
+          }));
+        return rr.current && pr.observe(rr.current, {
+          attributes: !0,
+          attributeFilter: ["data-pressing"],
+          subtree: !0
+        }), () => {
+          pr.disconnect(), null !== Sr && cancelAnimationFrame(Sr), Vr.disconnect(), gr.disconnect(), Nr.disconnect();
+          for (const rr of Dr) rr()
+        }
+      }), [rr, Wr, or])
+    }
+  },
+  11493: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Ur,
+      h: () => Nr
+    });
+    var mr = or(11442),
+      xr = or(11469),
+      Vr = or(11483),
+      Zr = or(11460),
+      dr = or(6205);
+    const Rr = 36;
+
+    function gr(rr, Wr, or, Vr) {
+      var Zr, dr;
+      let Rr = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : xr.c;
+      if (!Wr) return {
+        x: 0,
+        y: 0
+      };
+      const gr = {
+        left: Wr.left - Rr,
+        top: Wr.top - Rr,
+        right: Wr.right + Rr,
+        bottom: Wr.bottom + Rr
+      };
+      if (!(0, mr.l)(rr, gr, 0)) return {
+        x: 0,
+        y: 0
+      };
+      const Xr = [{
+          x: 0,
+          y: gr.top - rr.bottom
+        }, {
+          x: 0,
+          y: gr.bottom - rr.top
+        }, {
+          x: gr.left - rr.right,
+          y: 0
+        }, {
+          x: gr.right - rr.left,
+          y: 0
+        }].sort(((rr, Wr) => Math.abs(rr.x) + Math.abs(rr.y) - (Math.abs(Wr.x) + Math.abs(Wr.y)))),
+        nr = Wr => ({
+          left: rr.left + Wr.x,
+          top: rr.top + Wr.y,
+          right: rr.right + Wr.x,
+          bottom: rr.bottom + Wr.y
+        }),
+        Sr = rr => {
+          const Wr = nr(rr);
+          return Wr.left >= or.left && Wr.top >= or.top && Wr.right <= or.right && Wr.bottom <= or.bottom
+        },
+        Er = null !== (Zr = null !== (dr = Xr.find((rr => Sr(rr) && (rr => !Vr.some((Wr => (0, mr.l)(nr(rr), Wr, 0))))(rr)))) && void 0 !== dr ? dr : Xr.find(Sr)) && void 0 !== Zr ? Zr : Xr[0];
+      return {
+        x: Math.round(Er.x),
+        y: Math.round(Er.y)
       }
     }
 
-    function bs(ss) {
-      return new Ks((ss => {
-        cs.j.bo(Es, ss, !0)
-      }), ss)
+    function Xr(rr, Wr, or, Vr) {
+      let Zr = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : xr.c;
+      if (!Wr || !(0, mr.l)(rr, {
+          left: Wr.left - Zr,
+          top: Wr.top - Zr,
+          right: Wr.right + Zr,
+          bottom: Wr.bottom + Zr
+        }, 0)) return {
+        x: 0,
+        y: 0
+      };
+      const dr = (0, xr.G)(Math.floor(Wr.top - Zr - rr.bottom), Vr, (Wr => ({
+        left: rr.left,
+        top: rr.top + Wr,
+        right: rr.right,
+        bottom: rr.bottom + Wr
+      })), (Wr => Math.floor(Wr - Zr - rr.bottom)));
+      return rr.top + dr >= or.top ? {
+        x: 0,
+        y: dr
+      } : {
+        x: 0,
+        y: 0
+      }
+    }
+    const nr = new WeakMap,
+      Sr = ["--shop-ring-clear-x", "--shop-ring-clear-y", "--shop-ring-clear-on"];
+
+    function Er(rr, Wr) {
+      var or;
+      const mr = `${Wr.x},${Wr.y}`;
+      if ((null !== (or = nr.get(rr)) && void 0 !== or ? or : "0,0") !== mr) {
+        nr.set(rr, mr);
+        for (const [or, xr] of [
+            [Sr[0], 0 === Wr.x ? "" : `${Wr.x}px`],
+            [Sr[1], 0 === Wr.y ? "" : `${Wr.y}px`],
+            [Sr[2], "0,0" === mr ? "" : "1"]
+          ]) "" === xr ? rr.style.removeProperty(or) : rr.style.setProperty(or, xr)
+      }
+    }
+    const Br = [".HotBarContainer.Touch .HotBarGameItemsContainer", ".TouchComponentsButtons .TouchKeyHit:not(.HudPreviewGhost):not(.HudPreviewContextSlot)", ".TouchSprintHit:not(.HudPreviewGhost)"].join(", ");
+
+    function Nr(rr) {
+      const {
+        classList: Wr,
+        style: or
+      } = rr, mr = Wr.contains("Resting") || Wr.contains("AutorunHome");
+      return [Wr.contains("Resting"), mr, or.display, or.width, mr ? or.transform : "" !== or.transform].join("|")
+    }
+
+    function Ur(rr) {
+      var Wr;
+      const or = rr.documentElement.classList,
+        mr = rr.querySelector(".HotBarContainer.Touch .TouchInventoryKey.ShopKey"),
+        nr = null === mr || void 0 === mr ? void 0 : mr.closest(".BottomMiddleElements"),
+        Sr = null !== nr && void 0 !== nr ? nr : rr.querySelector(".BottomMiddleElements"),
+        Nr = rr.defaultView,
+        Ur = (0, Vr.n)(rr.documentElement, "shop"),
+        zr = (0, xr.w)(or) && !Ur;
+      if (!mr || !nr || !Nr || !or.contains("TouchHotbar") || Ur || !zr && (!or.contains("TouchHotbarKeysAbove") || !0 !== (null === (Wr = Nr.matchMedia) || void 0 === Wr ? void 0 : Wr.call(Nr, Zr.e).matches)) || "hidden" === getComputedStyle(mr).visibility) return void(Sr && Er(Sr, {
+        x: 0,
+        y: 0
+      }));
+      if (mr.closest(".InventoryOpen") || rr.querySelector(".HotBarContainer.Touch .TouchInventoryKey[data-pressing]")) return;
+      const Dr = function(rr, Wr) {
+        const or = rr.querySelector(".JoystickZone .Joystick"),
+          mr = null === or || void 0 === or ? void 0 : or.closest(".JoystickZone");
+        if (!or || !mr) return null;
+        const xr = or.classList.contains("Resting"),
+          Vr = xr && rr.documentElement.classList.contains(dr.d),
+          Zr = function(rr) {
+            let {
+              resting: Wr,
+              shown: or,
+              placed: mr
+            } = rr;
+            return Wr ? or ? "drawn" : "none" : or ? mr ? "hold" : "drawn" : "placeholder"
+          }({
+            resting: xr || or.classList.contains("AutorunHome"),
+            shown: !Vr && "none" !== Wr.getComputedStyle(or).display,
+            placed: "" !== or.style.transform
+          });
+        if ("hold" === Zr || "none" === Zr) return "hold" === Zr ? "hold" : null;
+        const Rr = mr.getBoundingClientRect();
+        if (0 === Rr.width || 0 === Rr.height) return null;
+        const gr = "drawn" === Zr && (xr || or.classList.contains("AutorunHome")) ? function(rr, Wr) {
+          const or = /^translate\((-?[\d.]+)px, (-?[\d.]+)px\)$/.exec(rr.style.transform),
+            mr = parseFloat(rr.style.width);
+          if (!or || !(mr > 0)) return null;
+          const xr = Wr.left + Number(or[1]),
+            Vr = Wr.top + Number(or[2]);
+          return {
+            left: xr,
+            top: Vr,
+            right: xr + mr,
+            bottom: Vr + mr
+          }
+        }(or, Rr) : null;
+        if (gr) return gr;
+        if ("drawn" === Zr) {
+          var Xr;
+          const rr = (null !== (Xr = or.querySelector(".JoystickBase")) && void 0 !== Xr ? Xr : or).getBoundingClientRect();
+          return rr.width > 0 ? {
+            left: rr.left,
+            top: rr.top,
+            right: rr.right,
+            bottom: rr.bottom
+          } : null
+        }
+        const nr = parseFloat(or.style.width);
+        if (!(nr > 0)) return null;
+        const Sr = Rr.left + .15 * Wr.innerWidth,
+          Er = Rr.top + .5 * Wr.innerHeight;
+        return {
+          left: Sr,
+          top: Er,
+          right: Sr + nr,
+          bottom: Er + nr
+        }
+      }(rr, Nr);
+      if ("hold" === Dr) return;
+      Er(nr, {
+        x: 0,
+        y: 0
+      });
+      const pr = (0, Vr.e)(mr);
+      if (0 === pr.width) return;
+      const Kr = {
+          left: Math.min(pr.left, pr.right - Rr),
+          top: Math.min(pr.top, pr.bottom - Rr),
+          right: pr.right,
+          bottom: pr.bottom
+        },
+        Lr = rr.querySelector(".HotBarContainer.Touch .TouchInventoryKey.BagKey"),
+        lr = Lr && "hidden" !== getComputedStyle(Lr).visibility ? (0, Vr.e)(Lr) : null,
+        Qr = lr && lr.width > 0 && lr.height > 0 ? [{
+          left: lr.left,
+          top: Math.min(lr.top, lr.bottom - Rr),
+          right: Math.max(lr.right, lr.left + Rr),
+          bottom: lr.bottom
+        }] : [],
+        Fr = zr ? (0, xr.z)(nr) : [],
+        ar = Qr.concat(Array.from(rr.querySelectorAll(Br)).concat(Fr).flatMap((rr => {
+          const Wr = rr.getBoundingClientRect();
+          return Wr.width > 0 && Wr.height > 0 ? [{
+            left: Wr.left,
+            top: Wr.top,
+            right: Wr.right,
+            bottom: Wr.bottom
+          }] : []
+        })));
+      Er(nr, (zr ? Xr : gr)(Kr, Dr, {
+        left: 0,
+        top: 0,
+        right: Nr.innerWidth,
+        bottom: Nr.innerHeight
+      }, ar))
     }
   },
-  43359: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      d: () => xw
+  11474: (rr, Wr, or) => {
+    or.d(Wr, {
+      d: () => Sr,
+      g: () => nr,
+      i: () => Nr
     });
-    var us = Gs(67),
-      ns = Gs(1294),
-      cs = Gs.n(ns),
-      Es = Gs(43323),
-      Ks = Gs(40631),
-      bs = Gs(1656),
-      os = Gs(37331),
-      Zs = Gs(2396),
-      Us = Gs(2384),
-      Ps = Gs(7185),
-      xs = Gs(3841),
-      qs = Gs(2280),
-      ks = Gs(6342),
-      Qs = Gs(4772),
-      Ms = Gs(1730),
-      ls = Gs(1490),
-      Cs = Gs(1505),
-      ms = Gs(22),
-      gs = Gs(2365),
-      rs = Gs(1389),
-      Ds = Gs(1773),
-      ys = Gs(43321),
-      Fs = Gs(924),
-      zs = Gs(129);
-    const Os = {
-      [Es.c]: {
-        price: 150,
-        games: ["bedwars", "shooting"],
-        liveFlag: Fs.t
+    var mr = or(68),
+      xr = or(25),
+      Vr = or(11442),
+      Zr = or(4074),
+      dr = or(11457),
+      Rr = or(11448),
+      gr = or(5728);
+
+    function Xr(rr) {
+      const Wr = rr.getBoundingClientRect();
+      return Wr.width > 0 && Wr.height > 0 ? (0, Vr.g)(Wr) : null
+    }
+
+    function nr(rr) {
+      if (rr.classList.contains("TouchInventoryKey") && rr.classList.contains("Hidden")) return null;
+      const Wr = rr.ownerDocument.documentElement.classList,
+        or = rr.classList.contains("ShopKey") ? "HudHide-shop" : rr.classList.contains("BagKey") ? "HudHide-bag" : null;
+      return null !== or && (Wr.contains(or) || Wr.contains("HudHide-inventory")) ? null : Xr(rr)
+    }
+
+    function Sr(rr) {
+      const Wr = Xr(rr),
+        or = rr.firstElementChild;
+      if (null === Wr) return null;
+      const {
+        x: mr,
+        y: xr
+      } = (0, Vr.c)(Wr), Zr = or.offsetWidth / 2, dr = or.offsetHeight / 2;
+      return {
+        left: mr - Zr,
+        top: xr - dr,
+        right: mr + Zr,
+        bottom: xr + dr
+      }
+    }
+    const Er = `.TouchInventoryKey, .TouchSprintKey, ${Zr.b}`;
+
+    function Br(rr, Wr) {
+      const or = Wr.map((Wr => {
+        const or = rr.ownerDocument.createElement("div");
+        return or.className = `TouchSlotProbe TouchSlot${Wr}`, {
+          slot: Wr,
+          probe: or
+        }
+      }));
+      rr.append(...or.map((rr => {
+        let {
+          probe: Wr
+        } = rr;
+        return Wr
+      })));
+      try {
+        const mr = or.map((rr => {
+          let {
+            slot: Wr,
+            probe: or
+          } = rr;
+          return {
+            slot: Wr,
+            face: Xr(or)
+          }
+        }));
+        if (mr.every((rr => {
+            let {
+              face: Wr
+            } = rr;
+            return null === Wr
+          }))) return null;
+        const xr = [...rr.querySelectorAll(":scope > .TouchKeyHit")].filter((rr => rr.classList.contains("BoostKey") || !Wr.some((Wr => rr.classList.contains(`TouchSlot${Wr}`))))).map(Sr),
+          Zr = [...rr.ownerDocument.querySelectorAll(Er)].map(nr);
+        return function(rr, Wr) {
+          const or = [...Wr],
+            mr = [],
+            xr = [];
+          for (const {
+              face: dr,
+              slot: gr
+            }
+            of rr) null !== dr && (or.some((rr => (0, Vr.l)(dr, rr, Rr.b))) ? xr.push(gr) : (mr.push(gr), or.push(dr)));
+          const Zr = [...mr, ...xr];
+          return rr.map((rr => {
+            let {
+              slot: Wr,
+              face: or
+            } = rr;
+            return null === or ? Wr : Zr.shift()
+          }))
+        }(mr, [...xr, ...Zr].filter((rr => null !== rr)))
+      } finally {
+        for (const {
+            probe: rr
+          }
+          of or) rr.remove()
+      }
+    }
+
+    function Nr(rr, Wr) {
+      const [or, Vr] = (0, mr.useState)((() => (0, dr.n)(rr)));
+      return (0, mr.useLayoutEffect)((() => {
+        var or;
+        const mr = Wr.current;
+        if (!mr) return;
+        const Rr = (0, dr.n)(rr),
+          Xr = () => {
+            const rr = Br(mr, Rr);
+            Vr((Wr => {
+              const or = null !== rr && void 0 !== rr ? rr : Wr.length === Rr.length ? Wr : Rr;
+              return or.join() === Wr.join() ? Wr : or
+            }))
+          };
+        Xr(), window.addEventListener("resize", Xr);
+        const nr = "undefined" === typeof ResizeObserver ? null : new ResizeObserver(Xr);
+        null === nr || void 0 === nr || nr.observe(null !== (or = mr.closest(".BottomRightElements")) && void 0 !== or ? or : mr);
+        const Sr = [(0, xr.m)(Zr.c, Xr), (0, xr.m)(gr.d, Xr), (0, xr.m)(Zr.q, Xr)];
+        return () => {
+          window.removeEventListener("resize", Xr), null === nr || void 0 === nr || nr.disconnect();
+          for (const rr of Sr) rr()
+        }
+      }), [rr, Wr]), or.length === (0, dr.n)(rr).length ? or : (0, dr.n)(rr)
+    }
+  },
+  11442: (rr, Wr, or) => {
+    or.d(Wr, {
+      B: () => Sr,
+      E: () => gr,
+      F: () => Br,
+      I: () => Vr,
+      c: () => xr,
+      f: () => dr,
+      g: () => mr,
+      j: () => Nr,
+      l: () => Er,
+      n: () => Xr,
+      r: () => Zr,
+      s: () => Ur,
+      v: () => nr,
+      z: () => Rr
+    });
+    const mr = rr => ({
+      left: rr.left,
+      top: rr.top,
+      right: rr.right,
+      bottom: rr.bottom
+    });
+
+    function xr(rr) {
+      return {
+        x: (rr.left + rr.right) / 2,
+        y: (rr.top + rr.bottom) / 2
+      }
+    }
+
+    function Vr(rr) {
+      return 0 === rr.length ? null : rr.reduce(((rr, Wr) => ({
+        left: Math.min(rr.left, Wr.left),
+        top: Math.min(rr.top, Wr.top),
+        right: Math.max(rr.right, Wr.right),
+        bottom: Math.max(rr.bottom, Wr.bottom)
+      })))
+    }
+
+    function Zr(rr, Wr) {
+      const or = Math.max(0, (Wr - (rr.right - rr.left)) / 2),
+        mr = Math.max(0, (Wr - (rr.bottom - rr.top)) / 2);
+      return {
+        left: rr.left - or,
+        top: rr.top - mr,
+        right: rr.right + or,
+        bottom: rr.bottom + mr
+      }
+    }
+
+    function dr(rr, Wr) {
+      return Wr.x >= rr.left && Wr.x <= rr.right && Wr.y >= rr.top && Wr.y <= rr.bottom
+    }
+
+    function Rr(rr, Wr, or) {
+      let mr = null,
+        Vr = 1 / 0;
+      for (const {
+          id: xr,
+          box: Zr
+        }
+        of Wr) {
+        const Wr = (Zr.right - Zr.left) * (Zr.bottom - Zr.top);
+        dr(Zr, rr) && Wr < Vr && (Vr = Wr, mr = xr)
+      }
+      if (null !== mr) return mr;
+      let Rr = 1 / 0;
+      for (const {
+          id: gr,
+          box: Xr
+        }
+        of Wr) {
+        if (!dr(Zr(Xr, or), rr)) continue;
+        const Wr = xr(Xr),
+          Vr = Math.hypot(rr.x - Wr.x, rr.y - Wr.y);
+        Vr < Rr && (Rr = Vr, mr = gr)
+      }
+      return mr
+    }
+
+    function gr(rr, Wr, or) {
+      return {
+        left: or.left,
+        top: or.top,
+        right: rr - or.right,
+        bottom: Wr - or.bottom
+      }
+    }
+
+    function Xr(rr, Wr, or, mr) {
+      const xr = (rr, Wr, or) => Math.max(Math.min(Wr, 0), Math.min(Math.max(or, 0), rr));
+      return {
+        x: xr(Wr, mr.left - rr.left, mr.right - rr.right),
+        y: xr(or, mr.top - rr.top, mr.bottom - rr.bottom)
+      }
+    }
+
+    function nr(rr, Wr, or, mr, xr) {
+      const Vr = rr.dx * mr + Wr,
+        Zr = rr.dy * xr + or,
+        dr = rr => Math.max(-1, Math.min(1, rr));
+      return {
+        dx: dr(Vr / mr),
+        dy: dr(Zr / xr)
+      }
+    }
+
+    function Sr(rr, Wr, or, mr) {
+      return Wr <= 0 || or <= 0 ? 1 : Math.max(.05, Math.min(1, rr / Wr, mr / or))
+    }
+
+    function Er(rr, Wr, or) {
+      return Math.min(rr.right, Wr.right) - Math.max(rr.left, Wr.left) > or && Math.min(rr.bottom, Wr.bottom) - Math.max(rr.top, Wr.top) > or
+    }
+
+    function Br(rr, Wr) {
+      const or = (rr, Wr, or, mr) => Wr - rr > mr - or ? or - rr > Wr - mr ? mr - Wr : or - rr : rr < or ? or - rr : Wr > mr ? mr - Wr : 0;
+      return {
+        x: or(rr.left, rr.right, Wr.left, Wr.right),
+        y: or(rr.top, rr.bottom, Wr.top, Wr.bottom)
+      }
+    }
+
+    function Nr(rr, Wr, or) {
+      return Er(rr, {
+        left: 0,
+        top: 0,
+        right: Wr,
+        bottom: or
+      }, 0)
+    }
+
+    function Ur(rr, Wr) {
+      let {
+        avoid: or = null,
+        bounds: mr = null
+      } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {}, xr = 0, Vr = 1 / 0;
+      return rr.forEach(((rr, Zr) => {
+        const dr = Wr.filter((Wr => Er(rr, Wr, 0))).length,
+          Rr = null !== mr && (rr.left < mr.left || rr.top < mr.top || rr.right > mr.right || rr.bottom > mr.bottom),
+          gr = dr + (or && Er(rr, or, 0) ? 1e3 : 0) + (Rr ? 1e6 : 0);
+        gr < Vr && (xr = Zr, Vr = gr)
+      })), xr
+    }
+  },
+  11437: (rr, Wr, or) => {
+    or.d(Wr, {
+      A: () => gr,
+      D: () => Er,
+      H: () => Sr,
+      I: () => nr,
+      d: () => dr,
+      f: () => Kr,
+      h: () => pr,
+      l: () => Dr,
+      o: () => Rr,
+      s: () => Br,
+      v: () => Xr,
+      w: () => lr,
+      x: () => Lr
+    });
+    var mr = or(11442),
+      xr = or(4004);
+    const Vr = {
+        sprint: "joystick",
+        quickChat: "chat",
+        jump: "cluster",
+        crouch: "cluster",
+        attack: "cluster",
+        use: "cluster",
+        extra: "cluster",
+        game: "cluster",
+        zoom: "cluster",
+        drop: "cluster",
+        inventory: "hotbar",
+        shop: "inventory",
+        bag: "inventory",
+        ...Object.fromEntries(xr.E.map((rr => [rr, "menu"])))
+      },
+      Zr = rr => xr.x.filter((Wr => Vr[Wr] === rr)),
+      dr = new Set(Zr("cluster")),
+      Rr = new Set(Zr("inventory")),
+      gr = rr => "inventory" === rr || Rr.has(rr),
+      Xr = rr => {
+        const Wr = Vr[rr];
+        return void 0 === Wr ? [] : [Wr, ...Xr(Wr)]
+      },
+      nr = rr => [rr, ...Xr(rr)],
+      Sr = (rr, Wr, or) => "bag" === rr && Wr ? or("inventory") ? ["inventory"] : or("shop") ? [rr, "shop"] : [rr] : [rr],
+      Er = (rr, Wr, or, xr) => {
+        const Vr = rr => {
+          const Vr = Wr[rr],
+            {
+              x: Zr,
+              y: dr
+            } = Vr && xr(rr) ? (0, mr.F)(Vr, or) : {
+              x: 0,
+              y: 0
+            };
+          return Vr && {
+            left: Vr.left + Zr,
+            top: Vr.top + dr,
+            right: Vr.right + Zr,
+            bottom: Vr.bottom + dr
+          }
+        };
+        return rr.flatMap((rr => {
+          const Zr = Wr[rr];
+          if ("inventory" !== rr || !Zr || Zr.right - Zr.left <= or.right - or.left && Zr.bottom - Zr.top <= or.bottom - or.top) return [rr];
+          const [dr, Rr] = [Vr("shop"), Vr("bag")];
+          return dr && Rr && !(0, mr.l)(dr, Rr, 0) ? ["shop", "bag"].filter(xr) : [rr]
+        }))
+      },
+      Br = new Map([
+        ["cluster", dr],
+        ["inventory", Rr]
+      ]),
+      Nr = ["cluster"],
+      Ur = [...Nr, ...xr.x.filter((rr => !Nr.includes(rr) && !Vr[rr]))],
+      zr = rr => [rr, ...Zr(rr).flatMap(zr)],
+      Dr = Ur.flatMap(zr).map((rr => ({
+        id: rr,
+        label: `hudLayout:${rr}`,
+        ...xr.v[rr],
+        parent: Vr[rr]
+      }))),
+      pr = Object.fromEntries(Dr.map((rr => [rr.id, rr]))),
+      Kr = "data-hud-el";
+
+    function Lr(rr, Wr, or, mr) {
+      const xr = or(function(rr, Wr) {
+          return "attack" !== rr || Wr ? pr[rr].label : "hudLayout:attackContext"
+        }(rr, Wr)),
+        Vr = mr[rr];
+      return Vr ? or("hudLayout:slotWithKey", {
+        slot: xr,
+        key: Vr
+      }) : xr
+    }
+
+    function lr(rr, Wr, or, mr) {
+      return rr.map((rr => Lr(rr, Wr, or, mr))).join(", ")
+    }
+  },
+  11457: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => dr,
+      f: () => Vr,
+      j: () => xr,
+      n: () => Zr,
+      q: () => Sr,
+      s: () => gr,
+      t: () => nr,
+      u: () => Xr,
+      x: () => Rr
+    });
+    var mr = or(4004);
+    const xr = ["J", "C", "A", "P", "U", "X", "G", "Z", "D"],
+      Vr = {
+        J: "jump",
+        C: "crouch",
+        A: "attack",
+        P: "attack",
+        U: "use",
+        X: "extra",
+        G: "game",
+        Z: "zoom",
+        D: "drop"
+      };
+
+    function Zr(rr) {
+      return rr ? ["X"] : ["P", "X"]
+    }
+    const dr = Object.freeze({
+      faces: null,
+      names: Object.freeze({}),
+      shop: !0,
+      bag: !0,
+      sprint: !0,
+      items: null,
+      rowIcons: mr.E,
+      pinnedIcons: Object.freeze({
+        rightOfCamera: null,
+        leftEnd: null
+      })
+    });
+
+    function Rr(rr, Wr, or) {
+      const mr = rr.querySelector(".InGameUi .TouchComponentsButtons");
+      if (!mr) return dr;
+      const Vr = {},
+        Zr = {};
+      for (const dr of xr) {
+        const rr = mr.querySelector(`.TouchSlot${dr} > .TouchKey`);
+        if (rr) {
+          var Rr, gr;
+          Vr[dr] = rr.cloneNode(!0);
+          const Wr = (null !== (Rr = null === (gr = rr.querySelector(".TouchKeyLabel")) || void 0 === gr ? void 0 : gr.textContent) && void 0 !== Rr ? Rr : "").split(/\s+/).filter((rr => !/[\d\xd7]/.test(rr))).join(" ");
+          Wr && (Zr[dr] = Wr)
+        }
+      }
+      const Xr = Wr => {
+          const or = rr.querySelector(`.InGameUi ${Wr}`);
+          return null !== or && !or.classList.contains("Hidden")
+        },
+        nr = [...rr.querySelectorAll(".InGameUi .HotBarContainer.Touch .HotBarGameItemsContainer .InvenItem")].map((rr => rr.cloneNode(!0)));
+      return {
+        faces: Object.keys(Vr).length > 0 ? Vr : null,
+        names: Zr,
+        shop: Xr(".TouchInventoryKey.ShopKey"),
+        bag: Xr(".TouchInventoryKey.BagKey"),
+        sprint: Xr(".TouchSprintHit"),
+        items: nr.length > 0 ? nr : null,
+        rowIcons: Wr,
+        pinnedIcons: or
+      }
+    }
+
+    function gr(rr, Wr) {
+      const {
+        faces: or
+      } = rr;
+      return null === or || xr.some((rr => Vr[rr] === Wr && void 0 !== or[rr]))
+    }
+
+    function Xr(rr, Wr) {
+      const or = {};
+      for (const mr of [...Zr(Wr), "G"]) {
+        const Wr = rr.names[mr];
+        Wr && (or[Vr[mr]] = Wr)
+      }
+      return or
+    }
+
+    function nr(rr, Wr) {
+      const {
+        faces: or
+      } = rr;
+      if (null === or) return [];
+      const mr = new Set(Object.keys(or).map((rr => Vr[rr])));
+      return Zr(Wr).filter((rr => !mr.has(Vr[rr])))
+    }
+
+    function Sr(rr, Wr) {
+      rr.replaceChildren(...[...Wr.childNodes].map((rr => rr.cloneNode(!0))))
+    }
+  },
+  11448: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => dr,
+      c: () => Xr
+    });
+    var mr = or(11442),
+      xr = or(11437),
+      Vr = or(4004),
+      Zr = or(4061);
+    const dr = 2,
+      Rr = new Set(["effects"]),
+      gr = (rr, Wr, or) => {
+        const mr = (0, xr.v)(Wr).includes(rr) ? rr : (0, xr.v)(rr).includes(Wr) ? Wr : null;
+        if (null === mr || "joystick" === mr || "chat" === mr) return !1;
+        const dr = mr === rr ? Wr : rr;
+        if ("menu" === mr) return (0, Zr.y)(dr, or.hudElements[dr]);
+        if ("hotbar" !== mr || !(0, xr.A)(dr)) return !0;
+        if ((0, Vr.J)(or.hudElements[dr]) || (0, Vr.J)(or.hudElements.inventory)) return !1;
+        return !(or.hudLocked.includes(dr) || or.hudLocked.includes("inventory")) || (0, Vr.G)(or.hudElements.hotbar)
+      };
+
+    function Xr(rr, Wr, or, Xr) {
+      const nr = rr => (0, xr.I)(rr).some((rr => (0, Vr.s)(or.hudElements, rr) || (0, Zr.w)(rr, or, Xr)));
+      if (nr(rr) || Rr.has(rr)) return [];
+      const Sr = rr => {
+          var Wr, mr;
+          return "shop" === rr && 1 !== (null !== (Wr = null === (mr = or.hudElements.bag) || void 0 === mr ? void 0 : mr[2]) && void 0 !== Wr ? Wr : 1) || (0, xr.I)(rr).some((rr => void 0 !== or.hudElements[rr]))
+        },
+        Er = xr.s.get(rr),
+        Br = Wr.filter((Wr => {
+          let {
+            id: or
+          } = Wr;
+          return Er ? Er.has(or) && !nr(or) : or === rr
+        })),
+        Nr = new Set;
+      for (const xr of Wr) xr.id === rr || null !== Er && void 0 !== Er && Er.has(xr.id) || Nr.has(xr.id) || nr(xr.id) || Rr.has(xr.id) || Br.some((rr => {
+        let {
+          id: Wr,
+          box: Vr
+        } = rr;
+        return !gr(Wr, xr.id, or) && (Sr(Wr) || Sr(xr.id)) && (0, mr.l)(Vr, xr.box, dr)
+      })) && Nr.add(xr.id);
+      return [...Nr]
+    }
+  },
+  11188: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => xr,
+      f: () => mr
+    });
+    const mr = "controllerOpenKeyboard",
+      xr = "controllerKeyboardVisible"
+  },
+  11305: (rr, Wr, or) => {
+    or.d(Wr, {
+      d: () => zr,
+      g: () => Lr,
+      h: () => Kr,
+      i: () => pr,
+      m: () => lr,
+      q: () => Qr
+    });
+    var mr = or(423),
+      xr = or(68),
+      Vr = or(1725),
+      Zr = or(1329),
+      dr = or(25),
+      Rr = or(37),
+      gr = or(11300);
+    const Xr = "quickChatPhrases",
+      nr = "quickChatCustomPhrasesChanged",
+      Sr = {
+        "quickChat:gg": "gg",
+        "quickChat:hi": "hi",
+        "quickChat:thanks": "thanks",
+        "quickChat:gl": "gl",
+        "quickChat:brb": "brb",
+        "quickChat:yes": "yes",
+        "quickChat:no": "no",
+        "quickChat:help": "help"
+      },
+      Er = rr => {
+        if ("string" !== typeof rr) return null;
+        const Wr = rr.trim().slice(0, mr.Vc).trim();
+        return "" === Wr || Wr.startsWith("/") ? null : Wr
+      },
+      Br = rr => {
+        const Wr = {};
+        if (!Array.isArray(rr)) return Wr;
+        for (const or of rr) {
+          if (!Array.isArray(or)) continue;
+          const rr = gr.f.find((rr => Sr[rr] === or[0])),
+            mr = Er(or[1]);
+          void 0 !== rr && null !== mr && (Wr[rr] = mr)
+        }
+        return Wr
+      };
+    let Nr = Br(Rr.g.getItem(Xr));
+    const Ur = () => {
+      Nr = Br(Rr.g.getItem(Xr))
+    };
+    "undefined" !== typeof window && window.addEventListener("storage", (rr => {
+      rr.key !== Rr.g.userKeyToStorageKey(Xr) && null !== rr.key || (Ur(), dr.l.Un(nr, Nr))
+    }));
+    const zr = () => Nr,
+      Dr = rr => {
+        Nr = rr;
+        const Wr = (rr => gr.f.flatMap((Wr => {
+          const or = rr[Wr];
+          return void 0 === or ? [] : [
+            [Sr[Wr], or]
+          ]
+        })))(rr);
+        0 === Wr.length ? Rr.g.removeItem(Xr) : Rr.g.setItem(Xr, Wr), dr.l.Un(nr, rr)
+      },
+      pr = (rr, Wr, or) => {
+        const mr = Er(Wr),
+          xr = {
+            ...Nr
+          };
+        null === mr || mr === or ? delete xr[rr] : xr[rr] = mr, xr[rr] !== Nr[rr] && Dr(xr)
+      },
+      Kr = rr => {
+        if (void 0 !== Nr[rr]) {
+          const Wr = {
+            ...Nr
+          };
+          delete Wr[rr], Dr(Wr)
+        }
+      },
+      Lr = () => {
+        Object.keys(Nr).length > 0 && Dr({})
+      },
+      lr = () => (0, Vr.i)(nr, Nr),
+      Qr = () => {
+        const {
+          t: rr
+        } = (0, Zr.v)(), Wr = lr();
+        return (0, xr.useMemo)((() => gr.f.map((or => {
+          var mr;
+          return null !== (mr = Wr[or]) && void 0 !== mr ? mr : rr(or)
+        }))), [rr, Wr])
+      }
+  },
+  11300: (rr, Wr, or) => {
+    or.d(Wr, {
+      c: () => Vr,
+      f: () => mr,
+      i: () => xr
+    });
+    const mr = ["quickChat:gg", "quickChat:hi", "quickChat:thanks", "quickChat:gl", "quickChat:brb", "quickChat:yes", "quickChat:no", "quickChat:help"];
+    const xr = new class {
+        constructor() {
+          this.lastSendMs = -1 / 0
+        }
+        claim(rr) {
+          return !(rr - this.lastSendMs < 2e3) && (this.lastSendMs = rr, !0)
+        }
+        nextClaimMs() {
+          return this.lastSendMs + 2e3
+        }
+      },
+      Vr = (rr, Wr, or) => {
+        if (!rr.startsWith("/")) return [];
+        const mr = [];
+        for (let xr = Wr.length - 1; xr >= 0 && mr.length < or; xr--) {
+          const or = Wr[xr].trim();
+          or.startsWith(rr) && or !== rr && !mr.includes(or) && mr.push(or)
+        }
+        return mr
+      }
+  },
+  11425: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => dr,
+      f: () => Rr
+    });
+    var mr = or(20),
+      xr = or(1587),
+      Vr = or(103);
+    const Zr = {
+      blockMined: {
+        pattern: [18],
+        priority: 1,
+        minGapMs: 120
+      },
+      hitLanded: {
+        pattern: [20],
+        priority: 2,
+        minGapMs: 80
+      },
+      damageTaken: {
+        pattern: [45],
+        priority: 3,
+        minGapMs: 250
+      },
+      fishBite: {
+        pattern: null,
+        priority: 3,
+        minGapMs: 0
+      },
+      death: {
+        pattern: [60, 70, 120],
+        priority: 4,
+        minGapMs: 0
+      },
+      lockReady: {
+        pattern: [8],
+        priority: 2,
+        minGapMs: 0
+      },
+      lockLocked: {
+        pattern: [15, 50, 15],
+        priority: 2,
+        minGapMs: 0
+      },
+      autorunLedgeStop: {
+        pattern: [40],
+        priority: 3,
+        minGapMs: 0
+      },
+      badgePickedUp: {
+        pattern: [10],
+        priority: 1,
+        minGapMs: 0
       }
     };
-    new RegExp("^[A-Za-z0-9_-]{1,64}$");
 
-    function Is(ss) {
-      var ws;
-      let Gs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Os;
-      return null !== (ws = (0, zs.b)(Gs, ss)) && void 0 !== ws ? ws : null
+    function dr() {
+      return (0, Vr.isMobile)() && "function" === typeof navigator.vibrate
     }
-    var es = Gs(42455),
-      Bs = Gs(2010),
-      Hs = Gs(4308);
-    var Ts = Gs(3850),
-      hs = Gs(2309),
-      Ss = Gs(1546),
-      ts = Gs(1449),
-      Rs = Gs(4230),
-      Ws = Gs(1481);
-    const Vs = 1e4,
-      Ls = 6e4;
-    let ps = null;
-
-    function vs() {
-      var ss, ws;
-      return null !== (ss = null === (ws = Is(Es.c)) || void 0 === ws ? void 0 : ws.price) && void 0 !== ss ? ss : null
-    }
-
-    function Ys(ss, ws, Gs, ns) {
-      const {
-        t: cs
-      } = (0, rs.B)(), [Ks, bs] = (0, us.useState)(!1), [os, Zs] = (0, us.useState)(!1), Us = ns && "open" === (null === ss || void 0 === ss ? void 0 : ss[0]) ? ss[1] : null, Ps = ns && "pending" === (null === ss || void 0 === ss ? void 0 : ss[0]);
-      (0, us.useEffect)((() => {
-        if (!ns) return;
-        ws.showAddMap(!0);
-        const ss = setInterval((() => {
-          ws.showAddMap(!0)
-        }), Vs);
-        return () => {
-          clearInterval(ss), ws.showAddMap(!1)
-        }
-      }), [ns, ws]), (0, us.useEffect)((() => {
-        if (!os) return;
-        const ss = setTimeout((() => {
-          Zs(!1)
-        }), es.b);
-        return () => {
-          clearTimeout(ss)
-        }
-      }), [os, ss]);
-      const xs = Ps || void 0 !== ss && null !== ss && "open" !== ss[0];
-      (0, us.useEffect)((() => {
-        xs && os && Zs(!1)
-      }), [xs, os]), (0, us.useEffect)((() => {
-        null === Us && bs(!1)
-      }), [Us]);
-      return {
-        maps: Us,
-        adding: Ps || os,
-        pickerOpen: Ks && null !== Us,
-        pressAdd: () => {
-          (0, Bs.d)({
-            id: "map_vote.add_map"
-          }), bs(!0)
-        },
-        pressBack: () => {
-          (0, Bs.d)({
-            id: "map_vote.add_map_back"
-          }), bs(!1)
-        },
-        buy: ss => {
-          const [us, ns, Ks] = ss;
-          (0, Bs.d)({
-            id: "map_vote.add_map_pick",
-            value: us
-          });
-          const os = function() {
-            var ss, ws;
-            const Gs = null !== (ss = null === (ws = Rs.premiumCurrencyWalletStore.getState().data) || void 0 === ws ? void 0 : ws.balance) && void 0 !== ss ? ss : null,
-              us = vs();
-            if (null === Gs || null === us) return null;
-            return Gs < us ? "short" : "decline"
-          }();
-          (async function(ss, ws, Gs) {
-            const us = Is(ss);
-            return null === us ? null : await (0, Hs.j)(ws, Gs, us.price, `inGameItem:${ss}`) ? us.price : null
-          })(Es.c, cs("mapPick:confirmTitle", {
-            map: ns
-          }), (0, Ws.jsx)(as, {
-            name: ns,
-            src: `/textures/games/${Gs}/${Ks}`
-          })).then((ss => {
-            (0, Bs.d)({
-              id: "map_vote.add_map_confirm",
-              value: null !== ss ? "buy" : null !== os && void 0 !== os ? os : "unknown"
-            }), null !== ss && (bs(!1), Zs(!0), ws.addMap(us, ss))
-          }))
-        }
+    const Rr = new class {
+      constructor(rr) {
+        this.deps = rr, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
       }
+      play(rr, Wr) {
+        var or;
+        if (!this.deps.enabled()) return;
+        const mr = Zr[rr],
+          xr = null !== Wr && void 0 !== Wr ? Wr : mr.pattern;
+        if (null === xr) return void console.warn("No vibration pattern for", rr);
+        const Vr = this.deps.now();
+        Vr - this.lastAnyAt < 40 && mr.priority < this.playingPriority || Vr - (null !== (or = this.lastAt.get(rr)) && void 0 !== or ? or : -1 / 0) < mr.minGapMs || Vr < this.playingUntil && mr.priority < this.playingPriority || (this.lastAt.set(rr, Vr), this.lastAnyAt = Vr, this.playingUntil = Vr + xr.reduce(((rr, Wr) => rr + Wr), 0), this.playingPriority = mr.priority, this.deps.vibrate(xr))
+      }
+    }({
+      vibrate: rr => {
+        navigator.vibrate([...rr])
+      },
+      now: () => performance.now(),
+      enabled: () => dr() && mr.d.get("isTouchScreen") && mr.d.get("clientEscMenuOptions").vibration && !(0, xr.f)()
+    })
+  },
+  11417: (rr, Wr, or) => {
+    or.d(Wr, {
+      d: () => xr,
+      g: () => Zr,
+      i: () => dr,
+      l: () => Rr
+    });
+    var mr = or(25);
+    const xr = "touchSprintChanged";
+    let Vr = !0;
+
+    function Zr() {
+      return Vr
     }
 
-    function as(ss) {
-      let {
-        name: ws,
-        src: Gs
-      } = ss;
-      const {
-        t: us
-      } = (0, rs.B)();
-      return (0, Ws.jsxs)("div", {
-        className: "MapAddConfirmCard",
-        children: [(0, Ws.jsx)("img", {
-          alt: "",
-          src: Gs
-        }), (0, Ws.jsx)("div", {
-          className: "MapAddConfirmName",
-          children: ws
-        }), (0, Ws.jsx)("div", {
-          className: "MapAddConfirmText",
-          children: us("mapPick:confirmText")
-        })]
-      })
+    function dr(rr) {
+      rr !== Vr && (Vr = rr, mr.l.Un(xr, rr))
     }
 
-    function fs(ss) {
-      let {
-        price: ws
-      } = ss;
-      return (0, Ws.jsxs)("span", {
-        className: "MapAddPrice",
-        children: [(0, Ws.jsx)(Ts.e, {}), ws]
-      })
-    }
-
-    function Ns(ss) {
-      let {
-        adding: ws,
-        price: Gs,
-        onOpen: us
-      } = ss;
-      const {
-        t: ns
-      } = (0, rs.B)();
-      return (0, Ws.jsxs)("button", {
-        type: "button",
-        className: "MapAddHeaderButton",
-        disabled: ws,
-        ...(0, Ds.f)(us, "pointerup"),
-        children: [(0, Ws.jsx)(bs.e, {
-          name: "plus"
-        }), ns(ws ? "mapPick:adding" : "mapPick:addMapShort"), !ws && (0, Ws.jsx)(fs, {
-          price: Gs
-        })]
-      })
-    }
-
-    function Xs(ss) {
-      let {
-        maps: ws,
-        imageDir: Gs,
-        onPick: us,
-        onBack: ns
-      } = ss;
-      const {
-        t: cs
-      } = (0, rs.B)();
-      return (0, Ws.jsxs)("div", {
-        className: "MapAddPicker",
-        children: [(0, Ws.jsxs)("div", {
-          className: "MapVoteHeader MapAddPickerHeader",
-          children: [(0, Ws.jsx)("span", {
-            className: "MapVoteTitle",
-            children: cs("mapPick:pickTitle")
-          }), (0, Ws.jsxs)("button", {
-            type: "button",
-            className: "MapVoteHide",
-            ...(0, Ds.f)(ns, "pointerup"),
-            children: [(0, Ws.jsx)(bs.e, {
-              name: "arrow-left"
-            }), cs("mapPick:back")]
-          })]
-        }), (0, Ws.jsx)("div", {
-          className: "MapAddPickerMaps",
-          children: ws.map((ss => {
-            const [ws, ns, cs] = ss;
-            return (0, Ws.jsx)(As, {
-              name: ns,
-              src: `/textures/games/${Gs}/${cs}`,
-              onPick: () => {
-                us(ss)
-              }
-            }, ws)
-          }))
-        })]
-      })
-    }
-
-    function As(ss) {
-      let {
-        name: ws,
-        src: Gs,
-        onPick: ns
-      } = ss;
-      const [cs, Es] = (0, us.useState)(!1);
-      return (0, Ws.jsxs)("button", {
-        type: "button",
-        className: "MapAddPickerMap",
-        ...(0, Ds.f)(ns, "pointerup"),
-        children: [(0, Ws.jsx)("span", {
-          className: "MapAddPickerMapImage",
-          children: !cs && (0, Ws.jsx)("img", {
-            alt: "",
-            src: Gs,
-            onError: () => {
-              Es(!0)
-            }
-          })
-        }), (0, Ws.jsx)("span", {
-          className: "MapAddPickerMapName",
-          children: ws
-        })]
-      })
-    }
-
-    function ds(ss) {
-      var ws;
-      let {
-        addedBy: Gs
-      } = ss;
-      const {
-        t: us
-      } = (0, rs.B)(), ns = null === (ws = (0, gs.f)("players").byId[Gs]) || void 0 === ws ? void 0 : ws.name, cs = ns ? us("mapPick:addedBy", {
-        player: (0, ts.g)(ns, hs.gameBridge.latest("hiddenPlayerNames"))
-      }) : us("mapPick:addedTag");
-      return (0, Ws.jsxs)("span", {
-        className: "MapVoteCardAdded",
-        children: [(0, Ws.jsx)(bs.e, {
-          name: "plus"
-        }), (0, Ws.jsx)("span", {
-          className: "MapVoteCardAddedText",
-          children: cs
-        })]
-      })
-    }
-    var is = Gs(4020),
-      sw = Gs(2459),
-      ww = Gs(5733),
-      Gw = Gs(1307),
-      uw = Gs(25);
-    const nw = 4,
-      Ew = 1e3,
-      Jw = [".LobbyStatus"],
-      Kw = [...Jw, ".ChatIconWrapper", ".ChatInputWrapper"],
-      jw = [...Kw, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      bw = [".BottomMiddleElements > *", "#clientGameHud-bottom > *", ".MiddleTextBottom .MiddleText", ".ControlsTutorialDiv"],
-      ow = [...bw, ".HotBarContainer.Touch .TouchInventoryKey"];
-    const Zw = "mapVoteStrip",
-      Uw = 8;
-
-    function Pw() {
-      const ss = (0, ls.p)();
-      return 1 === ss.length && ss[0] === Zw && ((0, ls.t)(Zw), !0)
-    }
-
-    function xw(ss) {
-      var ws, Gs, ns, Ps, xs;
-      let {
-        maps: ls,
-        myVoteWeight: gs,
-        votes: zs,
-        imageDir: Os,
-        mutationLabel: Is,
-        className: es,
-        mapAdd: Hs
-      } = ss;
-      const {
-        t: Ts
-      } = (0, rs.B)(), hs = gs > 1, ts = (0, Zs.g)(), Rs = !hs && ts, [Vs, as] = (0, us.useState)(null), fs = (0, Ms.k)(ys.d, zs.getView()), {
-        isTouchScreen: As,
-        openInGameMenuName: ds,
-        openEverythingMenuName: Uw,
-        loadingOverlayVisible: xw
-      } = (0, ms.t)(["isTouchScreen", "openInGameMenuName", "openEverythingMenuName", "loadingOverlayVisible"]), kw = function(ss, ws) {
-        const [Gs, ns] = (0, us.useState)(null);
-        return (0, us.useLayoutEffect)((() => {
-          if (!ss) return;
-          const Gs = () => {
-            const Gs = ss.getBoundingClientRect(),
-              us = ss => [...document.querySelectorAll(ss.join(","))].flatMap((ss => {
-                const ws = ss.getBoundingClientRect(),
-                  us = (ws.left + ws.right) / 2,
-                  ns = (0, sw.c)(ss) && !ss.closest(".HudPreviewStage");
-                return ws.width > 0 && ws.height > 0 && us > Gs.left && us < Gs.right && ns ? [ws] : []
-              })),
-              cs = ws && matchMedia("(orientation: portrait)").matches,
-              Es = ws && ((0, Gw.l)(window.innerWidth, window.innerHeight) || matchMedia(Gw.g).matches);
-            let Ks = cs ? Kw : Jw;
-            Es && (Ks = jw);
-            let bs = 0;
-            for (const ss of us(Ks)) bs = Math.max(bs, ss.bottom);
-            let os = cs && !Es ? window.innerHeight / 2 : window.innerHeight;
-            for (const ss of us(Es ? bw : ow)) os = Math.min(os, ss.top);
-            const Zs = {
-              top: bs + nw,
-              bottom: Math.max(bs + nw, os - nw)
-            };
-            ns((ss => (null === ss || void 0 === ss ? void 0 : ss.top) === Zs.top && ss.bottom === Zs.bottom ? ss : Zs))
-          };
-          let us = 0;
-          const cs = () => {
-            cancelAnimationFrame(us), us = requestAnimationFrame(Gs)
-          };
-          Gs();
-          const Es = setInterval(Gs, Ew);
-          window.addEventListener("resize", cs);
-          const Ks = [(0, uw.n)(is.f, cs), (0, uw.n)(ww.d, cs)];
-          return () => {
-            clearInterval(Es), cancelAnimationFrame(us), window.removeEventListener("resize", cs);
-            for (const ss of Ks) ss()
-          }
-        }), [ss, ws]), Gs
-      }(Vs, As), Qw = function() {
-        const ss = !1,
-          [ws, Gs] = (0, us.useState)(!0 === ps);
-        return (0, us.useEffect)((() => {
-          let ss = !0;
-          return (0, Ss.m)(Fs.t, {
-            maxAgeMs: Ls
-          }).catch((() => null)).then((ws => {
-            ps = null !== ws && void 0 !== ws ? ws : ps, ss && Gs(!0 === ps)
-          })), () => {
-            ss = !1
-          }
-        }), [ss]), ws
-      }(), Mw = Ys(Hs, zs, Os, Qw), lw = vs(), Cw = Qw && null !== lw && (null !== Mw.maps || Mw.adding), mw = null !== ds || null !== Uw;
-      ! function(ss) {
-        const ws = (0, us.useRef)(!1);
-        (0, us.useEffect)((() => {
-          ss && !ws.current && (ws.current = !0, (0, Bs.d)({
-            id: "map_vote.add_map_shown"
-          }))
-        }), [ss])
-      }(Cw && !Mw.adding && !fs.hidden && !xw && !mw);
-      const gw = (0, Qs.e)(),
-        rw = !As && !fs.hidden && !mw && !gw;
-      (0, ks.d)(!0, rw, Zw, !0);
-      const Dw = rw && !xw;
-      (0, us.useEffect)((() => {
-        if (!Dw) return;
-        const ss = ss => {
-          var ws;
-          ss.isTrusted && "mouse" === ss.pointerType && ss.target === (null === (ws = (0, Cs.cb)().gameRender()) || void 0 === ws ? void 0 : ws.canvas) && Pw() && zs.setHidden(!0)
-        };
-        return window.addEventListener("pointerdown", ss, {
-          capture: !0
-        }), () => {
-          window.removeEventListener("pointerdown", ss, {
-            capture: !0
-          })
-        }
-      }), [Dw, zs]);
-      const yw = Rs && !xw;
-      (0, us.useEffect)((() => {
-        yw && (0, Us.e)()
-      }), [yw]);
-      const Fw = null !== (ws = null !== (Gs = fs.pending) && void 0 !== Gs ? Gs : null === (ns = ls.find((ss => ss[6]))) || void 0 === ns ? void 0 : ns[0]) && void 0 !== ws ? ws : null,
-        zw = null !== (Ps = null === (xs = ls.find((ss => ss[0] === Fw))) || void 0 === xs ? void 0 : xs[1]) && void 0 !== Ps ? Ps : null;
-      return xw ? null : fs.hidden ? (0, Ws.jsx)(Ks.h, {
-        children: (0, Ws.jsxs)("button", {
-          type: "button",
-          className: "MapVoteChip",
-          "data-over-keys": "",
-          ...(0, Ds.f)((() => {
-            zs.setHidden(!1)
-          }), "pointerup"),
-          children: [(0, Ws.jsx)("span", {
-            className: "MapVoteChipLabel",
-            children: Ts("clientGameLobby:mapVote")
-          }), (0, Ws.jsx)("span", {
-            className: "MapVoteChipVote",
-            children: null !== zw && void 0 !== zw ? zw : Ts("clientGameLobby:notVoted")
-          }), !As && (0, Ws.jsxs)("span", {
-            className: "MapVoteChipShop",
-            children: [Ts("clientGameLobby:voteInShop"), (0, Ws.jsx)(qs.c, {
-              noaAction: "OpenShop",
-              padHidesKey: !0
-            })]
-          }), (0, Ws.jsx)(bs.e, {
-            name: "angle-up"
-          })]
-        })
-      }) : (0, Ws.jsx)("div", {
-        className: cs()("MapVoteOverlay", {
-          Touch: As
-        }),
-        style: null === kw ? void 0 : {
-          top: kw.top,
-          height: kw.bottom - kw.top
-        },
-        children: (0, Ws.jsxs)("div", {
-          ref: as,
-          className: cs()("MapVoteStrip", es, {
-            Touch: As
-          }),
-          children: [(0, Ws.jsxs)("div", {
-            className: "MapVoteHeader",
-            children: [(0, Ws.jsx)("span", {
-              className: "MapVoteTitle",
-              children: Ts("clientGameLobby:voteTitle")
-            }), (0, Ws.jsx)("span", {
-              className: "MapVoteHint",
-              children: Ts("clientGameLobby:voteHint")
-            }), Rs && (0, Ws.jsx)(os.d, {
-              title: Ts("hyperMapVote:popupTitle"),
-              compact: !0,
-              analyticsClick: {
-                id: "map_vote.get_hyper",
-                value: "strip"
-              },
-              touchPressOn: "pointerup",
-              onClick: () => {
-                (0, Us.d)()
-              }
-            }), Cw && (0, Ws.jsx)(Ns, {
-              adding: Mw.adding,
-              price: lw,
-              onOpen: () => {
-                Mw.adding || Mw.pressAdd()
-              }
-            }), (0, Ws.jsxs)("button", {
-              type: "button",
-              className: "MapVoteHide",
-              ...(0, Ds.f)((() => {
-                zs.setHidden(!0)
-              }), "pointerup"),
-              children: [Ts("clientGameLobby:hide"), (0, Ws.jsx)(bs.e, {
-                name: "angle-down"
-              })]
-            })]
-          }), hs && (0, Ws.jsx)("div", {
-            className: "MapVoteHyperLine",
-            children: Ts("hyperMapVote:yourVoteCounts")
-          }), Mw.pickerOpen && null !== Mw.maps && (0, Ws.jsx)(Xs, {
-            maps: Mw.maps,
-            imageDir: Os,
-            onPick: Mw.buy,
-            onBack: Mw.pressBack
-          }), (0, Ws.jsx)("div", {
-            className: "MapVoteCards",
-            hidden: Mw.pickerOpen,
-            style: {
-              "--map-cards": ls.length
-            },
-            children: ls.map(((ss, ws) => (0, Ws.jsx)(qw, {
-              map: ss,
-              chance: (0, Es.q)(ls, ws),
-              mine: Fw === ss[0],
-              onVote: ss => {
-                zs.vote(ss), Pw()
-              },
-              showHeads: !As,
-              imageDir: Os,
-              mutationLabel: Is(ss[3]),
-              addShown: Qw
-            }, ss[0])))
-          })]
-        })
-      })
-    }
-
-    function qw(ss) {
-      let {
-        map: ws,
-        chance: Gs,
-        mine: ns,
-        onVote: Es,
-        showHeads: Ks,
-        imageDir: os,
-        mutationLabel: Zs,
-        addShown: Us
-      } = ss;
-      const {
-        t: xs
-      } = (0, rs.B)(), [qs, ks, Qs, , Ms, , , ls, Cs, ms] = ws, [gs, ys] = (0, us.useState)(!1);
-      return (0, Ws.jsxs)("button", {
-        type: "button",
-        className: cs()("MapVoteCard", {
-          Mine: ns
-        }),
-        "aria-pressed": ns,
-        ...(0, Ds.f)((() => {
-          ns || Es(qs)
-        }), "pointerup"),
-        children: [(0, Ws.jsxs)("div", {
-          className: "MapVoteCardImage",
-          children: [null !== Cs && (0, Ws.jsx)(Ps.c, {
-            game: {
-              schematicId: Cs
-            }
-          }), null === Cs && !gs && (0, Ws.jsx)("img", {
-            alt: "",
-            src: `/textures/games/${os}/${Qs}`,
-            onError: () => {
-              ys(!0)
-            }
-          }), Ms && (0, Ws.jsx)("span", {
-            className: "MapVoteCardNew",
-            children: xs("clientGameLobby:new")
-          }), ms && Us && (0, Ws.jsx)(ds, {
-            addedBy: ms
-          }), null !== Zs && (0, Ws.jsx)("span", {
-            className: "MapVoteCardMutation",
-            children: Zs
-          }), !ns && (0, Ws.jsx)("span", {
-            className: "MapVoteCardVoteLabel",
-            children: xs("clientGameLobby:vote")
-          }), ns && (0, Ws.jsx)("span", {
-            className: "MapVoteCardCheck",
-            children: (0, Ws.jsx)(bs.e, {
-              name: "check"
-            })
-          })]
-        }), (0, Ws.jsxs)("div", {
-          className: "MapVoteCardInfo",
-          children: [(0, Ws.jsx)("span", {
-            className: "MapVoteCardName",
-            children: ks
-          }), (0, Ws.jsxs)("span", {
-            className: "MapVoteCardVotes",
-            children: [ls.length, (0, Ws.jsx)(bs.e, {
-              name: "user"
-            })]
-          })]
-        }), (0, Ws.jsx)("div", {
-          className: "MapVoteCardBar",
-          children: (0, Ws.jsx)("i", {
-            style: {
-              width: `${Gs}%`
-            }
-          })
-        }), (0, Ws.jsxs)("div", {
-          className: "MapVoteCardFooter",
-          children: [Ks && (0, Ws.jsx)(kw, {
-            voters: ls
-          }), (0, Ws.jsx)("span", {
-            className: "MapVoteCardChance",
-            children: xs("clientGameLobby:chance", {
-              percent: Gs
-            })
-          })]
-        })]
-      })
-    }
-
-    function kw(ss) {
-      let {
-        voters: ws
-      } = ss;
-      const Gs = (0, gs.f)("players");
-      return (0, Ws.jsx)("span", {
-        className: "MapVoteCardHeads",
-        children: ws.slice(0, Uw).map((ss => {
-          var ws;
-          const us = null === (ws = Gs.byId[ss]) || void 0 === ws ? void 0 : ws.cosmetics;
-          return us && (0, Ws.jsx)(xs.e, {
-            cosmetics: us
-          }, ss)
-        }))
-      })
+    function Rr(rr, Wr) {
+      return null !== rr && null !== Wr && rr > Wr
     }
   },
-  43325: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      j: () => Ps,
-      c: () => qs,
-      g: () => xs
-    });
-    var us = Gs(1294),
-      ns = Gs.n(us),
-      cs = Gs(1656),
-      Es = Gs(1733),
-      Ks = Gs(6336),
-      bs = Gs(7190),
-      os = Gs(3925),
-      Zs = Gs(43329),
-      Us = Gs(1481);
-
-    function Ps(ss) {
-      let {
-        titleId: ws,
-        title: Gs,
-        meta: us,
-        leading: bs,
-        className: Zs,
-        children: Ps,
-        footer: xs
-      } = ss;
-      return (0, Us.jsx)(Ks.b, {
-        close: os.s,
-        togglePointerLock: !1,
-        className: "MatchBoardOverlay",
-        children: (0, Us.jsxs)("section", {
-          className: ns()("MatchBoard", Zs),
-          role: "dialog",
-          "aria-modal": "true",
-          "aria-labelledby": ws,
-          children: [(0, Us.jsxs)("header", {
-            className: "MatchBoardHeader",
-            children: [bs, (0, Us.jsxs)("h2", {
-              id: ws,
-              className: "SmallTextBold",
-              children: [(0, Us.jsx)(cs.e, {
-                name: "list"
-              }), Gs]
-            }), (0, Us.jsx)("div", {
-              className: "MatchBoardMeta SmallTextBold",
-              children: us
-            }), (0, Us.jsx)(Es.n, {
-              className: "MatchBoardClose",
-              onClick: os.s
-            })]
-          }), (0, Us.jsx)("div", {
-            className: "MatchBoardColumns",
-            children: Ps
-          }), xs && (0, Us.jsx)("footer", {
-            className: "MatchBoardFooter SmallTextBold",
-            children: xs
-          })]
-        })
-      })
+  11297: (rr, Wr, or) => {
+    function mr(rr, Wr) {
+      return !rr.hidden && (Wr || !rr.isRewardedAd)
     }
 
-    function xs(ss) {
-      let {
-        columns: ws,
-        teamStyle: Gs,
-        rows: us,
-        getRowKey: cs,
-        renderRow: Es,
-        className: Ks
-      } = ss;
-      return (0, Us.jsx)("div", {
-        className: ns()("MatchBoardColumn", Ks),
-        style: Gs,
-        children: (0, Us.jsx)(bs.d, {
-          className: ns()("MatchBoardTable", {
-            Team: void 0 !== Gs
-          }),
-          columns: ws,
-          rows: us,
-          getRowKey: cs,
-          renderRow: Es
-        })
-      })
+    function xr(rr) {
+      return "object" === typeof rr ? rr.option : rr
     }
 
-    function qs(ss) {
-      let {
-        playerId: ws,
-        name: Gs,
-        mine: us,
-        dead: cs,
-        values: Es,
-        lead: Ks,
-        note: bs,
-        style: os
-      } = ss;
-      return (0, Us.jsxs)("tr", {
-        className: ns()({
-          Mine: us,
-          Dead: cs
-        }),
-        style: os,
-        children: [(0, Us.jsx)("td", {
-          children: (0, Us.jsxs)("span", {
-            className: "MatchBoardName",
-            children: [Ks, (0, Us.jsx)(Zs.c, {
-              playerId: ws
-            }), (0, Us.jsx)("span", {
-              className: "MatchBoardNameText",
-              children: Gs
-            }), bs && (0, Us.jsx)("small", {
-              className: "MatchBoardNote",
-              children: bs
-            })]
-          })
-        }), Es.map(((ss, ws) => (0, Us.jsx)("td", {
-          children: ss
-        }, ws)))]
-      })
-    }
-  },
-  43400: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      d: () => os
-    });
-    var us = Gs(1294),
-      ns = Gs.n(us),
-      cs = Gs(1656),
-      Es = Gs(1481);
-    const Ks = 19,
-      bs = 2 * Math.PI * Ks;
-
-    function os(ss) {
-      let {
-        secondsLeft: ws,
-        totalSeconds: Gs,
-        done: us,
-        className: os
-      } = ss;
-      const Zs = Gs > 0 ? Math.min(1, ws / Gs) : 0;
-      return (0, Es.jsxs)("div", {
-        className: ns()("MatchCountdownRing", os),
-        children: [(0, Es.jsxs)("svg", {
-          viewBox: "0 0 44 44",
-          children: [(0, Es.jsx)("circle", {
-            className: "MatchCountdownRingTrack",
-            cx: "22",
-            cy: "22",
-            r: Ks
-          }), (0, Es.jsx)("circle", {
-            className: "MatchCountdownRingFill",
-            cx: "22",
-            cy: "22",
-            r: Ks,
-            strokeDasharray: bs,
-            strokeDashoffset: bs * (1 - (us ? 0 : Zs))
-          })]
-        }), (0, Es.jsxs)("b", {
-          className: "FullyFancyText",
-          children: [us && (0, Es.jsx)(cs.e, {
-            name: "check"
-          }), !us && ws]
-        })]
-      })
-    }
-  },
-  43393: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      c: () => Ks
-    });
-    var us = Gs(1656),
-      ns = Gs(43400),
-      cs = Gs(43329),
-      Es = Gs(1481);
-
-    function Ks(ss) {
-      let {
-        killerId: ws,
-        eyebrow: Gs,
-        title: Ks,
-        detail: bs,
-        state: os
-      } = ss;
-      return (0, Es.jsxs)("div", {
-        className: "MatchDeathKiller",
-        children: [null !== ws && (0, Es.jsx)("div", {
-          className: "MatchDeathHead",
-          children: (0, Es.jsx)(cs.c, {
-            playerId: ws
-          })
-        }), null === ws && (0, Es.jsx)("div", {
-          className: "MatchDeathHead MatchDeathSkull",
-          children: (0, Es.jsx)(us.e, {
-            name: "skull"
-          })
-        }), (0, Es.jsxs)("div", {
-          className: "MatchDeathWho",
-          children: [Gs && (0, Es.jsx)("div", {
-            className: "MatchDeathEyebrow SmallTextBold",
-            children: Gs
-          }), (0, Es.jsx)("div", {
-            className: "MatchDeathName FullyFancyText",
-            children: Ks
-          }), bs && (0, Es.jsx)("div", {
-            className: "MatchDeathDetail SmallTextBold",
-            children: bs
-          })]
-        }), (0, Es.jsx)(ns.d, {
-          secondsLeft: os.secondsLeft,
-          totalSeconds: os.totalSeconds,
-          done: os.alive || os.secondsLeft <= 0
-        })]
-      })
-    }
-  },
-  43329: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      c: () => Us,
-      g: () => ks,
-      i: () => qs,
-      j: () => Ps,
-      n: () => xs,
-      p: () => Zs
-    });
-    var us = Gs(67),
-      ns = Gs(1294),
-      cs = Gs.n(ns),
-      Es = Gs(2365),
-      Ks = Gs(3841),
-      bs = Gs(1449),
-      os = Gs(1481);
-
-    function Zs() {
-      const ss = (0, Es.f)("hiddenPlayerNames");
-      return (0, us.useCallback)((ws => "" === ws ? "" : (0, bs.g)(ws, ss)), [ss])
+    function Vr(rr, Wr) {
+      var or;
+      if ("dropdown" === (null === (or = rr.userInput) || void 0 === or ? void 0 : or.type) && "object" === typeof rr.userInput.dropdownOptions[0]) {
+        for (const or of rr.userInput.dropdownOptions)
+          if (xr(or) === Wr) return "object" === typeof or ? or.cost : rr.cost;
+        console.error("Didn't find matching option for dropdown item. Item:", rr, "input:", Wr)
+      }
+      return rr.cost
     }
 
-    function Us(ss) {
-      var ws;
-      let {
-        playerId: Gs
-      } = ss;
-      const us = null === (ws = (0, Es.f)("players").byId[Gs]) || void 0 === ws ? void 0 : ws.cosmetics;
-      return (0, os.jsx)(Ks.e, {
-        cosmetics: null !== us && void 0 !== us ? us : {}
-      })
+    function Zr(rr, Wr, or) {
+      var mr;
+      const xr = null !== (mr = or.excludedPlayers) && void 0 !== mr ? mr : [Wr];
+      return rr.filter((rr => !xr.includes(rr)))
     }
-
-    function Ps() {
-      return (0, Es.e)("players", (ss => ss.localId))
-    }
-
-    function xs() {
-      return (0, Es.e)("connectedGame", (ss => ss.replay))
-    }
-
-    function qs(ss) {
-      let {
-        icon: ws,
-        value: Gs,
-        label: us,
-        gold: ns = !1
-      } = ss;
-      return (0, os.jsxs)("div", {
-        className: "MatchStat",
-        children: [(0, os.jsxs)("b", {
-          className: cs()("FullyFancyText", {
-            Gold: ns
-          }),
-          children: [ws, Gs]
-        }), (0, os.jsx)("span", {
-          className: "SmallTextBold",
-          children: us
-        })]
-      })
-    }
-
-    function ks(ss) {
-      let {
-        children: ws
-      } = ss;
-      return (0, os.jsx)("div", {
-        className: "MatchResultsTitle FullyFancyText",
-        children: ws
-      })
-    }
-  },
-  43386: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      c: () => cs
-    });
-    var us = Gs(67),
-      ns = Gs(3925);
-
-    function cs(ss) {
-      (0, us.useEffect)((() => {
-        if (!ss) return;
-        const ws = (0, ns.N)(ns.I);
-        return () => {
-          ws(), (0, ns.p)()
-        }
-      }), [ss])
-    }
-  },
-  43377: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      d: () => cs,
-      e: () => Es
-    });
-    var us = Gs(67);
-    const ns = 3e3;
-
-    function cs(ss, ws) {
-      return ss >= ws - ns
-    }
-
-    function Es(ss, ws) {
-      var Gs;
-      const ns = (0, us.useRef)(performance.now()),
-        Es = (0, us.useRef)(ws);
-      !ws && Es.current && (ns.current = performance.now()), Es.current = ws;
-      const Ks = (0, us.useRef)(null);
-      return ss && cs(ss.at, ns.current) && (Ks.current = {
-        diedAt: ns.current,
-        wire: ss.wire
-      }), (null === (Gs = Ks.current) || void 0 === Gs ? void 0 : Gs.diedAt) === ns.current ? Ks.current.wire : null
-    }
-  },
-  43361: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      e: () => bs
-    });
-    var us = Gs(67),
-      ns = Gs(37527),
-      cs = Gs(2090);
-    const Es = "--clientGameKillfeedOffset",
-      Ks = .3;
-
-    function bs(ss, ws) {
-      (0, us.useLayoutEffect)((() => {
-        if (!ss || null === ws) return;
-        let Gs = null;
-        const us = ss => {
-            Gs = ss, null === ss ? document.body.style.removeProperty(Es) : document.body.style.setProperty(Es, `${ss}px`)
-          },
-          bs = () => {
-            var ws;
-            const Es = document.querySelector(".InGameUi .Killfeed");
-            if (!Es) return void us(null);
-            const bs = Ks * (0, cs.getRemInPx)(),
-              os = Es.getBoundingClientRect().top - (null !== (ws = Gs) && void 0 !== ws ? ws : bs);
-            us(Math.max(Math.ceil(bs), Math.ceil(ss.getBoundingClientRect().bottom + ns.d - os)))
-          },
-          os = new ResizeObserver(bs);
-        os.observe(ss);
-        const Zs = document.querySelector(`.InGameUi .${ns.i}`);
-        return Zs && os.observe(Zs), bs(), window.addEventListener("resize", bs), () => {
-          os.disconnect(), window.removeEventListener("resize", bs), us(null)
-        }
-      }), [ss, ws])
-    }
-  },
-  43371: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      d: () => ns
-    });
-    var us = Gs(67);
-
-    function ns(ss) {
-      const [ws, Gs] = (0, us.useReducer)((ss => ss + 1), 0);
-      (0, us.useEffect)((() => {
-        const ws = ss - performance.now();
-        if (0 === ss || ws <= 0) return;
-        const us = window.setTimeout(Gs, Math.ceil(ws));
-        return () => {
-          window.clearTimeout(us)
-        }
-      }), [ss, ws])
-    }
-  },
-  43323: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      c: () => Ks,
-      f: () => cs,
-      j: () => Es,
-      n: () => us,
-      q: () => ns
-    });
-    const us = "lobbyMapVote";
-
-    function ns(ss, ws) {
-      const Gs = ss.reduce(((ss, ws) => ss + ws[5]), 0);
-      return 0 === Gs ? 0 === ss.length ? 0 : Math.round(100 / ss.length) : Math.round(ss[ws][5] / Gs * 100)
-    }
-    const cs = "lobbyMapAdd",
-      Es = "lobbyMapAddShown",
-      Ks = "addMapToVote"
+    or.d(Wr, {
+      b: () => Vr,
+      c: () => xr,
+      d: () => Zr,
+      e: () => mr
+    })
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const rr in modules) Object.freeze(modules[rr]);

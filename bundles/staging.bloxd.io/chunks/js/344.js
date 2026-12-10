@@ -1,1043 +1,126 @@
-/*! For license information please see usu52f.344.07be739d.chunk.js.LICENSE.txt */
 export const id = 344;
 export const ids = [344];
 export const modules = {
-  45034: (ss, ws, Gs) => {
-    Gs.r(ws), Gs.d(ws, {
-      getAnalytics: () => Xw,
-      getGoogleAnalyticsClientId: () => sG,
-      initializeAnalytics: () => Aw,
-      isSupported: () => dw,
-      logEvent: () => cG,
-      setAnalyticsCollectionEnabled: () => uG,
-      setConsent: () => EG,
-      setCurrentScreen: () => iw,
-      setDefaultEventParameters: () => nG,
-      setUserId: () => wG,
-      setUserProperties: () => GG,
-      settings: () => fw
+  53993: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Zr
     });
-    var us = Gs(45012),
-      ns = Gs(45027),
-      cs = Gs(45023),
-      Es = Gs(45021);
-    let Ks, bs;
-    const os = new WeakMap,
-      Zs = new WeakMap,
-      Us = new WeakMap,
-      Ps = new WeakMap,
-      xs = new WeakMap;
-    let qs = {
-      get(ss, ws, Gs) {
-        if (ss instanceof IDBTransaction) {
-          if ("done" === ws) return Zs.get(ss);
-          if ("objectStoreNames" === ws) return ss.objectStoreNames || Us.get(ss);
-          if ("store" === ws) return Gs.objectStoreNames[1] ? void 0 : Gs.objectStore(Gs.objectStoreNames[0])
-        }
-        return Ms(ss[ws])
+    var mr = or(41233);
+    const xr = "clipPlaneFragment",
+      Vr = "#if defined(CLIPPLANE) || defined(CLIPPLANE2) || defined(CLIPPLANE3) || defined(CLIPPLANE4) || defined(CLIPPLANE5) || defined(CLIPPLANE6)\nif (false) {}\n#endif\n#ifdef CLIPPLANE\nelse if (fClipDistance>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE2\nelse if (fClipDistance2>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE3\nelse if (fClipDistance3>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE4\nelse if (fClipDistance4>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE5\nelse if (fClipDistance5>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE6\nelse if (fClipDistance6>0.0)\n{discard;}\n#endif\n";
+    mr.b.IncludesShadersStore[xr] || (mr.b.IncludesShadersStore[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
+    }
+  },
+  53983: (rr, Wr, or) => {
+    or.d(Wr, {
+      c: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "clipPlaneFragmentDeclaration",
+      Vr = "#ifdef CLIPPLANE\nvarying float fClipDistance;\n#endif\n#ifdef CLIPPLANE2\nvarying float fClipDistance2;\n#endif\n#ifdef CLIPPLANE3\nvarying float fClipDistance3;\n#endif\n#ifdef CLIPPLANE4\nvarying float fClipDistance4;\n#endif\n#ifdef CLIPPLANE5\nvarying float fClipDistance5;\n#endif\n#ifdef CLIPPLANE6\nvarying float fClipDistance6;\n#endif\n";
+    mr.b.IncludesShadersStore[xr] || (mr.b.IncludesShadersStore[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
+    }
+  },
+  54006: (rr, Wr, or) => {
+    or.d(Wr, {
+      d: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "fogFragment",
+      Vr = "#ifdef FOG\nfloat fog=CalcFogFactor();\n#ifdef PBR\nfog=toLinearSpace(fog);\n#endif\ncolor.rgb=mix(vFogColor,color.rgb,fog);\n#endif\n";
+    mr.b.IncludesShadersStore[xr] || (mr.b.IncludesShadersStore[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
+    }
+  },
+  53986: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "fogFragmentDeclaration",
+      Vr = "#ifdef FOG\n#define FOGMODE_NONE 0.\n#define FOGMODE_EXP 1.\n#define FOGMODE_EXP2 2.\n#define FOGMODE_LINEAR 3.\n#define E 2.71828\nuniform vec4 vFogInfos;uniform vec3 vFogColor;varying vec3 vFogDistance;float CalcFogFactor()\n{float fogCoeff=1.0;float fogStart=vFogInfos.y;float fogEnd=vFogInfos.z;float fogDensity=vFogInfos.w;float fogDistance=length(vFogDistance);if (FOGMODE_LINEAR==vFogInfos.x)\n{fogCoeff=(fogEnd-fogDistance)/(fogEnd-fogStart);}\nelse if (FOGMODE_EXP==vFogInfos.x)\n{fogCoeff=1.0/pow(E,fogDistance*fogDensity);}\nelse if (FOGMODE_EXP2==vFogInfos.x)\n{fogCoeff=1.0/pow(E,fogDistance*fogDistance*fogDensity*fogDensity);}\nreturn clamp(fogCoeff,0.0,1.0);}\n#endif\n";
+    mr.b.IncludesShadersStore[xr] || (mr.b.IncludesShadersStore[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
+    }
+  },
+  53871: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "helperFunctions",
+      Vr = "const float PI=3.1415926535897932384626433832795;const float TWO_PI=6.283185307179586;const float HALF_PI=1.5707963267948966;const float RECIPROCAL_PI=0.3183098861837907;const float RECIPROCAL_PI2=0.15915494309189535;const float RECIPROCAL_PI4=0.07957747154594767;const float HALF_MIN=5.96046448e-08; \nconst float LinearEncodePowerApprox=2.2;const float GammaEncodePowerApprox=1.0/LinearEncodePowerApprox;const vec3 LuminanceEncodeApprox=vec3(0.2126,0.7152,0.0722);const float Epsilon=0.0000001;\n#define saturate(x) clamp(x,0.0,1.0)\n#define absEps(x) abs(x)+Epsilon\n#define maxEps(x) max(x,Epsilon)\n#define saturateEps(x) clamp(x,Epsilon,1.0)\nmat3 transposeMat3(mat3 inMatrix) {vec3 i0=inMatrix[0];vec3 i1=inMatrix[1];vec3 i2=inMatrix[2];mat3 outMatrix=mat3(\nvec3(i0.x,i1.x,i2.x),\nvec3(i0.y,i1.y,i2.y),\nvec3(i0.z,i1.z,i2.z)\n);return outMatrix;}\nmat3 inverseMat3(mat3 inMatrix) {float a00=inMatrix[0][0],a01=inMatrix[0][1],a02=inMatrix[0][2];float a10=inMatrix[1][0],a11=inMatrix[1][1],a12=inMatrix[1][2];float a20=inMatrix[2][0],a21=inMatrix[2][1],a22=inMatrix[2][2];float b01=a22*a11-a12*a21;float b11=-a22*a10+a12*a20;float b21=a21*a10-a11*a20;float det=a00*b01+a01*b11+a02*b21;return mat3(b01,(-a22*a01+a02*a21),(a12*a01-a02*a11),\nb11,(a22*a00-a02*a20),(-a12*a00+a02*a10),\nb21,(-a21*a00+a01*a20),(a11*a00-a01*a10))/det;}\n#if USE_EXACT_SRGB_CONVERSIONS\nvec3 toLinearSpaceExact(vec3 color)\n{vec3 nearZeroSection=0.0773993808*color;vec3 remainingSection=pow(0.947867299*(color+vec3(0.055)),vec3(2.4));\n#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\nreturn mix(remainingSection,nearZeroSection,lessThanEqual(color,vec3(0.04045)));\n#else\nreturn\nvec3(\ncolor.r<=0.04045 ? nearZeroSection.r : remainingSection.r,\ncolor.g<=0.04045 ? nearZeroSection.g : remainingSection.g,\ncolor.b<=0.04045 ? nearZeroSection.b : remainingSection.b);\n#endif\n}\nvec3 toGammaSpaceExact(vec3 color)\n{vec3 nearZeroSection=12.92*color;vec3 remainingSection=1.055*pow(color,vec3(0.41666))-vec3(0.055);\n#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\nreturn mix(remainingSection,nearZeroSection,lessThanEqual(color,vec3(0.0031308)));\n#else\nreturn\nvec3(\ncolor.r<=0.0031308 ? nearZeroSection.r : remainingSection.r,\ncolor.g<=0.0031308 ? nearZeroSection.g : remainingSection.g,\ncolor.b<=0.0031308 ? nearZeroSection.b : remainingSection.b);\n#endif\n}\n#endif\nfloat toLinearSpace(float color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nfloat nearZeroSection=0.0773993808*color;float remainingSection=pow(0.947867299*(color+0.055),2.4);return color<=0.04045 ? nearZeroSection : remainingSection;\n#else\nreturn pow(color,LinearEncodePowerApprox);\n#endif\n}\nvec3 toLinearSpace(vec3 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn toLinearSpaceExact(color);\n#else\nreturn pow(color,vec3(LinearEncodePowerApprox));\n#endif\n}\nvec4 toLinearSpace(vec4 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn vec4(toLinearSpaceExact(color.rgb),color.a);\n#else\nreturn vec4(pow(color.rgb,vec3(LinearEncodePowerApprox)),color.a);\n#endif\n}\nfloat toGammaSpace(float color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nfloat nearZeroSection=12.92*color;float remainingSection=1.055*pow(color,0.41666)-0.055;return color<=0.0031308 ? nearZeroSection : remainingSection;\n#else\nreturn pow(color,GammaEncodePowerApprox);\n#endif\n}\nvec3 toGammaSpace(vec3 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn toGammaSpaceExact(color);\n#else\nreturn pow(color,vec3(GammaEncodePowerApprox));\n#endif\n}\nvec4 toGammaSpace(vec4 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn vec4(toGammaSpaceExact(color.rgb),color.a);\n#else\nreturn vec4(pow(color.rgb,vec3(GammaEncodePowerApprox)),color.a);\n#endif\n}\nfloat square(float value)\n{return value*value;}\nvec3 square(vec3 value)\n{return value*value;}\nfloat pow5(float value) {float sq=value*value;return sq*sq*value;}\nvec3 double_refract(vec3 I,vec3 N,float eta) {vec3 Tfront=refract(I,N,1.0/eta);vec3 Nback=normalize(reflect(N,Tfront));return refract(Tfront,-Nback,eta);}\nfloat getLuminanceUnclamped(vec3 color)\n{return dot(color,LuminanceEncodeApprox);}\nfloat getLuminance(vec3 color)\n{return saturate(getLuminanceUnclamped(color));}\nfloat getRand(vec2 seed) {return fract(sin(dot(seed.xy ,vec2(12.9898,78.233)))*43758.5453);}\nfloat dither(vec2 seed,float varianceAmount) {float rand=getRand(seed);float normVariance=varianceAmount/255.0;float dither=mix(-normVariance,normVariance,rand);return dither;}\nconst float rgbdMaxRange=255.;vec4 toRGBD(vec3 color) {float maxRGB=maxEps(max(color.r,max(color.g,color.b)));float D =max(rgbdMaxRange/maxRGB,1.);D =saturate(floor(D)/255.);vec3 rgb=color.rgb*D;rgb=toGammaSpace(rgb);return vec4(saturate(rgb),D);}\nvec3 fromRGBD(vec4 rgbd) {rgbd.rgb=toLinearSpace(rgbd.rgb);return rgbd.rgb/rgbd.a;}\nvec3 parallaxCorrectNormal( vec3 vertexPos,vec3 origVec,vec3 cubeSize,vec3 cubePos ) {vec3 invOrigVec=vec3(1.)/origVec;vec3 halfSize=cubeSize*0.5;vec3 intersecAtMaxPlane=(cubePos+halfSize-vertexPos)*invOrigVec;vec3 intersecAtMinPlane=(cubePos-halfSize-vertexPos)*invOrigVec;vec3 largestIntersec=max(intersecAtMaxPlane,intersecAtMinPlane);float distance=min(min(largestIntersec.x,largestIntersec.y),largestIntersec.z);vec3 intersectPositionWS=vertexPos+origVec*distance;return intersectPositionWS-cubePos;}\nvec3 equirectangularToCubemapDirection(vec2 uv) {float longitude=uv.x*TWO_PI-PI;float latitude=HALF_PI-uv.y*PI;vec3 direction;direction.x=cos(latitude)*sin(longitude);direction.y=sin(latitude);direction.z=cos(latitude)*cos(longitude);return direction;}\nfloat sqrtClamped(float value) {return sqrt(max(value,0.));}\nfloat avg(vec3 value) {return dot(value,vec3(0.333333333));}\n#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\nprecision highp int;uint extractBits(uint value,int offset,int width) {return (value>>offset) & ((1u<<width)-1u);}\nint onlyBitPosition(uint value) {return (floatBitsToInt(float(value))>>23)-0x7f;}\nvec3 singleScatterToMultiScatterAlbedo(vec3 rho_ss) {vec3 s=sqrt(max(vec3(1.0)-rho_ss,vec3(0.0)));return (vec3(1.0)-s)*(vec3(1.0)-vec3(0.139)*s)/(vec3(1.0)+vec3(1.17)*s);}\nvec3 multiScatterToSingleScatterAlbedo(vec3 rho_ms) {vec3 s=4.09712+4.20863*rho_ms-sqrt(9.59217+41.6808*rho_ms+17.7126*rho_ms*rho_ms);return 1.0-s*s;}\nvec3 multiScatterToSingleScatterAlbedo(vec3 rho_ms,float aniso) {vec3 s=4.09712+4.20863*rho_ms-sqrt(9.59217+41.6808*rho_ms+17.7126*rho_ms*rho_ms);return (1.0-s*s)/maxEps(1.0-aniso*s*s);}\nfloat min3(vec3 v) {return min(v.x,min(v.y,v.z));}\nfloat max3(vec3 v) {return max(v.x,max(v.y,v.z));}\nfloat uint2float(uint i) {return uintBitsToFloat(0x3F800000u | (i>>9u))-1.0;}\nvec2 plasticSequence(const uint rstate) {return vec2(uint2float(rstate*3242174889u),\nuint2float(rstate*2447445414u));}\n#endif\n";
+    mr.b.IncludesShadersStore[xr] || (mr.b.IncludesShadersStore[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
+    }
+  },
+  53911: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "logDepthDeclaration",
+      Vr = "#ifdef LOGARITHMICDEPTH\nuniform float logarithmicDepthConstant;varying float vFragmentDepth;\n#endif\n";
+    mr.b.IncludesShadersStore[xr] || (mr.b.IncludesShadersStore[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
+    }
+  },
+  54002: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "logDepthFragment",
+      Vr = "#ifdef LOGARITHMICDEPTH\ngl_FragDepthEXT=log2(vFragmentDepth)*logarithmicDepthConstant*0.5;\n#endif\n";
+    mr.b.IncludesShadersStore[xr] || (mr.b.IncludesShadersStore[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
+    }
+  },
+  66453: (rr, Wr, or) => {
+    or.r(Wr), or.d(Wr, {
+      skyPixelShader: () => zr
+    });
+    var mr = or(41233),
+      xr = or(53983),
+      Vr = or(53911),
+      Zr = or(53986),
+      dr = or(53871),
+      Rr = or(53993),
+      gr = or(54002),
+      Xr = or(54006);
+    const nr = "imageProcessingCompatibility",
+      Sr = "#ifdef IMAGEPROCESSINGPOSTPROCESS\ngl_FragColor.rgb=pow(gl_FragColor.rgb,vec3(2.2));\n#endif\n";
+    mr.b.IncludesShadersStore[nr] || (mr.b.IncludesShadersStore[nr] = Sr);
+    const Er = {
+        name: nr,
+        shader: Sr
       },
-      set: (ss, ws, Gs) => (ss[ws] = Gs, !0),
-      has: (ss, ws) => ss instanceof IDBTransaction && ("done" === ws || "store" === ws) || ws in ss
-    };
-
-    function ks(ss) {
-      return ss !== IDBDatabase.prototype.transaction || "objectStoreNames" in IDBTransaction.prototype ? (bs || (bs = [IDBCursor.prototype.advance, IDBCursor.prototype.continue, IDBCursor.prototype.continuePrimaryKey])).includes(ss) ? function() {
-        for (var ws = arguments.length, Gs = new Array(ws), us = 0; us < ws; us++) Gs[us] = arguments[us];
-        return ss.apply(ls(this), Gs), Ms(os.get(this))
-      } : function() {
-        for (var ws = arguments.length, Gs = new Array(ws), us = 0; us < ws; us++) Gs[us] = arguments[us];
-        return Ms(ss.apply(ls(this), Gs))
-      } : function(ws) {
-        for (var Gs = arguments.length, us = new Array(Gs > 1 ? Gs - 1 : 0), ns = 1; ns < Gs; ns++) us[ns - 1] = arguments[ns];
-        const cs = ss.call(ls(this), ws, ...us);
-        return Us.set(cs, ws.sort ? ws.sort() : [ws]), Ms(cs)
-      }
+      Br = "skyPixelShader",
+      Nr = "precision highp float;varying vec3 vPositionW;\n#ifdef VERTEXCOLOR\nvarying vec4 vColor;\n#endif\n#include<clipPlaneFragmentDeclaration>\nuniform vec3 cameraPosition;uniform vec3 cameraOffset;uniform vec3 up;uniform float luminance;uniform float turbidity;uniform float rayleigh;uniform float mieCoefficient;uniform float mieDirectionalG;uniform vec3 sunPosition;uniform float cloudiness;\n#ifdef SKY_RAW_HDR_OUTPUT\nuniform float maxColorValue;\n#endif\n#ifdef LOGARITHMICDEPTH\n#extension GL_EXT_frag_depth : enable\n#endif\n#include<logDepthDeclaration>\n#include<fogFragmentDeclaration>\nconst float e=2.71828182845904523536028747135266249775724709369995957;const float pi=3.141592653589793238462643383279502884197169;const float n=1.0003;const float N=2.545E25;const float pn=0.035;const vec3 lambda=vec3(680E-9,550E-9,450E-9);const vec3 K=vec3(0.686,0.678,0.666);const float v=4.0;const float rayleighZenithLength=8.4E3;const float mieZenithLength=1.25E3;const float EE=1000.0;const float sunAngularDiameterCos=0.999956676946448443553574619906976478926848692873900859324;const float cutoffAngle=pi/1.95;const float steepness=1.5;const float CLOUD_TAU_MAX=15.0;const float CLOUD_G=0.5;const float CLOUD_G_BACK=-0.5;const float CLOUD_BACK_WEIGHT=0.2;vec3 totalRayleigh(vec3 lambda)\n{return (8.0*pow(pi,3.0)*pow(pow(n,2.0)-1.0,2.0)*(6.0+3.0*pn))/(3.0*N*pow(lambda,vec3(4.0))*(6.0-7.0*pn));}\nvec3 simplifiedRayleigh()\n{return 0.0005/vec3(94,40,18);}\nfloat rayleighPhase(float cosTheta)\n{ \nreturn (3.0/(16.0*pi))*(1.0+pow(cosTheta,2.0));}\nvec3 totalMie(vec3 lambda,vec3 K,float T)\n{float c=(0.2*T )*10E-18;return 0.434*c*pi*pow((2.0*pi)/lambda,vec3(v-2.0))*K;}\nfloat hgPhase(float cosTheta,float g)\n{return (1.0/(4.0*pi))*((1.0-pow(g,2.0))/pow(1.0-2.0*g*cosTheta+pow(g,2.0),1.5));}\nfloat cloudPhase(float cosTheta,float gForward)\n{return mix(hgPhase(cosTheta,gForward),hgPhase(cosTheta,CLOUD_G_BACK),CLOUD_BACK_WEIGHT);}\nfloat sunIntensity(float zenithAngleCos)\n{return EE*max(0.0,1.0-exp((-(cutoffAngle-acos(zenithAngleCos))/steepness)));}\nfloat A=0.15;float B=0.50;float C=0.10;float D=0.20;float EEE=0.02;float F=0.30;float W=1000.0;vec3 Uncharted2Tonemap(vec3 x)\n{return ((x*(A*x+C*B)+D*EEE)/(x*(A*x+B)+D*F))-EEE/F;}\n#if DITHER\n#include<helperFunctions>\n#endif\n#define CUSTOM_FRAGMENT_DEFINITIONS\nvoid main(void) {\n#define CUSTOM_FRAGMENT_MAIN_BEGIN\n#include<clipPlaneFragment>\n/**\n*--------------------------------------------------------------------------------------------------\n* Sky Color\n*--------------------------------------------------------------------------------------------------\n*/\nfloat sunfade=1.0-clamp(1.0-exp((sunPosition.y/450000.0)),0.0,1.0);float rayleighCoefficient=rayleigh-(1.0*(1.0-sunfade));vec3 sunDirection=normalize(sunPosition);float sunE=sunIntensity(dot(sunDirection,up));vec3 betaR=simplifiedRayleigh()*rayleighCoefficient;vec3 betaM=totalMie(lambda,K,turbidity)*mieCoefficient;float zenithAngle=acos(max(0.0,dot(up,normalize(vPositionW-cameraPosition+cameraOffset))));float sR=rayleighZenithLength/(cos(zenithAngle)+0.15*pow(93.885-((zenithAngle*180.0)/pi),-1.253));float sM=mieZenithLength/(cos(zenithAngle)+0.15*pow(93.885-((zenithAngle*180.0)/pi),-1.253));vec3 Fex=exp(-(betaR*sR+betaM*sM));float cosTheta=dot(normalize(vPositionW-cameraPosition),sunDirection);float rPhase=rayleighPhase(cosTheta*0.5+0.5);vec3 betaRTheta=betaR*rPhase;float mPhase=hgPhase(cosTheta,mieDirectionalG);vec3 betaMTheta=betaM*mPhase;vec3 Lin=pow(sunE*((betaRTheta+betaMTheta)/(betaR+betaM))*(1.0-Fex),vec3(1.5));Lin*=mix(vec3(1.0),pow(sunE*((betaRTheta+betaMTheta)/(betaR+betaM))*Fex,vec3(1.0/2.0)),clamp(pow(1.0-dot(up,sunDirection),5.0),0.0,1.0));vec3 direction=normalize(vPositionW-cameraPosition);float theta=acos(direction.y);float phi=atan(direction.z,direction.x);vec2 uv=vec2(phi,theta)/vec2(2.0*pi,pi)+vec2(0.5,0.0);vec3 L0=vec3(0.1)*Fex;float sundiskTerm;if (cloudiness>0.0) {float cloudTau=cloudiness*CLOUD_TAU_MAX;float cloudT=exp(-cloudTau);float cloudG=CLOUD_G*cloudT;float omegaSun=2.0*pi*(1.0-sunAngularDiameterCos);float sharpDisk=smoothstep(sunAngularDiameterCos,sunAngularDiameterCos+0.00002,cosTheta);sundiskTerm=cloudT*sharpDisk+(1.0-cloudT)*omegaSun*cloudPhase(cosTheta,cloudG);} else {sundiskTerm=smoothstep(sunAngularDiameterCos,sunAngularDiameterCos+0.00002,cosTheta);}\nL0+=(sunE*19000.0*Fex)*sundiskTerm;vec3 texColor=(Lin+L0);texColor*=0.04 ;texColor+=vec3(0.0,0.001,0.0025)*0.3;\n#ifdef SKY_RAW_HDR_OUTPUT\nvec3 retColor=texColor*luminance;\n#else\nvec3 whiteScale=1.0/Uncharted2Tonemap(vec3(W));float g_fMaxLuminance=1.0;float fLumScaled=0.1/luminance;float fLumCompressed=(fLumScaled*(1.0+(fLumScaled/(g_fMaxLuminance*g_fMaxLuminance))))/(1.0+fLumScaled);float ExposureBias=fLumCompressed;vec3 curr=Uncharted2Tonemap((log2(2.0/pow(luminance,4.0)))*texColor);vec3 retColor=curr*whiteScale;\n#endif\n/**\n*--------------------------------------------------------------------------------------------------\n* Sky Color\n*--------------------------------------------------------------------------------------------------\n*/\nfloat alpha=1.0;\n#ifdef VERTEXCOLOR\nretColor.rgb*=vColor.rgb;\n#endif\n#if defined(VERTEXALPHA) || defined(INSTANCESCOLOR) && defined(INSTANCES)\nalpha*=vColor.a;\n#endif\n#if DITHER\nretColor.rgb+=dither(gl_FragCoord.xy,0.5);\n#endif\n#ifdef SKY_RAW_HDR_OUTPUT\nvec4 color=vec4(clamp(retColor.rgb,0.0,maxColorValue),alpha);\n#else\nvec4 color=clamp(vec4(retColor.rgb,alpha),0.0,1.0);\n#endif\n#include<logDepthFragment>\n#include<fogFragment>\ngl_FragColor=color;\n#ifndef SKY_RAW_HDR_OUTPUT\n#include<imageProcessingCompatibility>\n#endif\n#define CUSTOM_FRAGMENT_MAIN_END\n}\n";
+    mr.b.ShadersStore[Br] || (mr.b.ShadersStore[Br] = Nr);
+    const Ur = [xr.c, Vr.b, Zr.e, dr.e, Rr.e, gr.b, Xr.d, Er];
+    for (const Dr of Ur) mr.b.IncludesShadersStore[Dr.name] || (mr.b.IncludesShadersStore[Dr.name] = Dr.shader);
+    const zr = {
+      name: Br,
+      shader: Nr
     }
-
-    function Qs(ss) {
-      return "function" === typeof ss ? ks(ss) : (ss instanceof IDBTransaction && function(ss) {
-        if (Zs.has(ss)) return;
-        const ws = new Promise(((ws, Gs) => {
-          const us = () => {
-              ss.removeEventListener("complete", ns), ss.removeEventListener("error", cs), ss.removeEventListener("abort", cs)
-            },
-            ns = () => {
-              ws(), us()
-            },
-            cs = () => {
-              Gs(ss.error || new DOMException("AbortError", "AbortError")), us()
-            };
-          ss.addEventListener("complete", ns), ss.addEventListener("error", cs), ss.addEventListener("abort", cs)
-        }));
-        Zs.set(ss, ws)
-      }(ss), ws = ss, (Ks || (Ks = [IDBDatabase, IDBObjectStore, IDBIndex, IDBCursor, IDBTransaction])).some((ss => ws instanceof ss)) ? new Proxy(ss, qs) : ss);
-      var ws
-    }
-
-    function Ms(ss) {
-      if (ss instanceof IDBRequest) return function(ss) {
-        const ws = new Promise(((ws, Gs) => {
-          const us = () => {
-              ss.removeEventListener("success", ns), ss.removeEventListener("error", cs)
-            },
-            ns = () => {
-              ws(Ms(ss.result)), us()
-            },
-            cs = () => {
-              Gs(ss.error), us()
-            };
-          ss.addEventListener("success", ns), ss.addEventListener("error", cs)
-        }));
-        return ws.then((ws => {
-          ws instanceof IDBCursor && os.set(ws, ss)
-        })).catch((() => {})), xs.set(ws, ss), ws
-      }(ss);
-      if (Ps.has(ss)) return Ps.get(ss);
-      const ws = Qs(ss);
-      return ws !== ss && (Ps.set(ss, ws), xs.set(ws, ss)), ws
-    }
-    const ls = ss => xs.get(ss);
-    const Cs = ["get", "getKey", "getAll", "getAllKeys", "count"],
-      ms = ["put", "add", "delete", "clear"],
-      gs = new Map;
-
-    function rs(ss, ws) {
-      if (!(ss instanceof IDBDatabase) || ws in ss || "string" !== typeof ws) return;
-      if (gs.get(ws)) return gs.get(ws);
-      const Gs = ws.replace(/FromIndex$/, ""),
-        us = ws !== Gs,
-        ns = ms.includes(Gs);
-      if (!(Gs in (us ? IDBIndex : IDBObjectStore).prototype) || !ns && !Cs.includes(Gs)) return;
-      const cs = async function(ss) {
-        const ws = this.transaction(ss, ns ? "readwrite" : "readonly");
-        let cs = ws.store;
-        for (var Es = arguments.length, Ks = new Array(Es > 1 ? Es - 1 : 0), bs = 1; bs < Es; bs++) Ks[bs - 1] = arguments[bs];
-        return us && (cs = cs.index(Ks.shift())), (await Promise.all([cs[Gs](...Ks), ns && ws.done]))[0]
-      };
-      return gs.set(ws, cs), cs
-    }
-    qs = (ss => ({
-      ...ss,
-      get: (ws, Gs, us) => rs(ws, Gs) || ss.get(ws, Gs, us),
-      has: (ws, Gs) => !!rs(ws, Gs) || ss.has(ws, Gs)
-    }))(qs);
-    const Ds = "@firebase/installations",
-      ys = "0.6.4",
-      Fs = 1e4,
-      zs = `w:${ys}`,
-      Os = "FIS_v2",
-      Is = 36e5,
-      es = {
-        "missing-app-config-values": 'Missing App configuration value: "{$valueName}"',
-        "not-registered": "Firebase Installation is not registered.",
-        "installation-not-found": "Firebase Installation not found.",
-        "request-failed": '{$requestName} request failed with error "{$serverCode} {$serverStatus}: {$serverMessage}"',
-        "app-offline": "Could not process request. Application offline.",
-        "delete-pending-registration": "Can't delete installation while there is a pending registration request."
-      },
-      Bs = new cs.e("installations", "Installations", es);
-
-    function Hs(ss) {
-      return ss instanceof cs.f && ss.code.includes("request-failed")
-    }
-
-    function Ts(ss) {
-      let {
-        projectId: ws
-      } = ss;
-      return `https://firebaseinstallations.googleapis.com/v1/projects/${ws}/installations`
-    }
-
-    function hs(ss) {
-      return {
-        token: ss.token,
-        requestStatus: 2,
-        expiresIn: (ws = ss.expiresIn, Number(ws.replace("s", "000"))),
-        creationTime: Date.now()
-      };
-      var ws
-    }
-    async function Ss(ss, ws) {
-      const Gs = (await ws.json()).error;
-      return Bs.create("request-failed", {
-        requestName: ss,
-        serverCode: Gs.code,
-        serverMessage: Gs.message,
-        serverStatus: Gs.status
-      })
-    }
-
-    function ts(ss) {
-      let {
-        apiKey: ws
-      } = ss;
-      return new Headers({
-        "Content-Type": "application/json",
-        Accept: "application/json",
-        "x-goog-api-key": ws
-      })
-    }
-
-    function Rs(ss, ws) {
-      let {
-        refreshToken: Gs
-      } = ws;
-      const us = ts(ss);
-      return us.append("Authorization", function(ss) {
-        return `${Os} ${ss}`
-      }(Gs)), us
-    }
-    async function Ws(ss) {
-      const ws = await ss();
-      return ws.status >= 500 && ws.status < 600 ? ss() : ws
-    }
-
-    function Vs(ss) {
-      return new Promise((ws => {
-        setTimeout(ws, ss)
-      }))
-    }
-    const Ls = /^[cdef][\w-]{21}$/;
-
-    function ps() {
-      try {
-        const ss = new Uint8Array(17);
-        (self.crypto || self.msCrypto).getRandomValues(ss), ss[0] = 112 + ss[0] % 16;
-        const ws = function(ss) {
-          const ws = (Gs = ss, btoa(String.fromCharCode(...Gs)).replace(/\+/g, "-").replace(/\//g, "_"));
-          var Gs;
-          return ws.substr(0, 22)
-        }(ss);
-        return Ls.test(ws) ? ws : ""
-      } catch (ss) {
-        return ""
-      }
-    }
-
-    function vs(ss) {
-      return `${ss.appName}!${ss.appId}`
-    }
-    const Ys = new Map;
-
-    function as(ss, ws) {
-      const Gs = vs(ss);
-      fs(Gs, ws),
-        function(ss, ws) {
-          const Gs = Xs();
-          Gs && Gs.postMessage({
-            key: ss,
-            fid: ws
-          });
-          As()
-        }(Gs, ws)
-    }
-
-    function fs(ss, ws) {
-      const Gs = Ys.get(ss);
-      if (Gs)
-        for (const us of Gs) us(ws)
-    }
-    let Ns = null;
-
-    function Xs() {
-      return !Ns && "BroadcastChannel" in self && (Ns = new BroadcastChannel("[Firebase] FID Change"), Ns.onmessage = ss => {
-        fs(ss.data.key, ss.data.fid)
-      }), Ns
-    }
-
-    function As() {
-      0 === Ys.size && Ns && (Ns.close(), Ns = null)
-    }
-    const ds = "firebase-installations-store";
-    let is = null;
-
-    function sw() {
-      return is || (is = function(ss, ws) {
-        let {
-          blocked: Gs,
-          upgrade: us,
-          blocking: ns,
-          terminated: cs
-        } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        const Es = indexedDB.open(ss, ws),
-          Ks = Ms(Es);
-        return us && Es.addEventListener("upgradeneeded", (ss => {
-          us(Ms(Es.result), ss.oldVersion, ss.newVersion, Ms(Es.transaction))
-        })), Gs && Es.addEventListener("blocked", (() => Gs())), Ks.then((ss => {
-          cs && ss.addEventListener("close", (() => cs())), ns && ss.addEventListener("versionchange", (() => ns()))
-        })).catch((() => {})), Ks
-      }("firebase-installations-database", 1, {
-        upgrade: (ss, ws) => {
-          if (0 === ws) ss.createObjectStore(ds)
-        }
-      })), is
-    }
-    async function ww(ss, ws) {
-      const Gs = vs(ss),
-        us = (await sw()).transaction(ds, "readwrite"),
-        ns = us.objectStore(ds),
-        cs = await ns.get(Gs);
-      return await ns.put(ws, Gs), await us.done, cs && cs.fid === ws.fid || as(ss, ws.fid), ws
-    }
-    async function Gw(ss) {
-      const ws = vs(ss),
-        Gs = (await sw()).transaction(ds, "readwrite");
-      await Gs.objectStore(ds).delete(ws), await Gs.done
-    }
-    async function uw(ss, ws) {
-      const Gs = vs(ss),
-        us = (await sw()).transaction(ds, "readwrite"),
-        ns = us.objectStore(ds),
-        cs = await ns.get(Gs),
-        Es = ws(cs);
-      return void 0 === Es ? await ns.delete(Gs) : await ns.put(Es, Gs), await us.done, !Es || cs && cs.fid === Es.fid || as(ss, Es.fid), Es
-    }
-    async function nw(ss) {
-      let ws;
-      const Gs = await uw(ss.appConfig, (Gs => {
-        const us = function(ss) {
-            const ws = ss || {
-              fid: ps(),
-              registrationStatus: 0
-            };
-            return Kw(ws)
-          }(Gs),
-          ns = function(ss, ws) {
-            if (0 === ws.registrationStatus) {
-              if (!navigator.onLine) {
-                return {
-                  installationEntry: ws,
-                  registrationPromise: Promise.reject(Bs.create("app-offline"))
-                }
-              }
-              const Gs = {
-                  fid: ws.fid,
-                  registrationStatus: 1,
-                  registrationTime: Date.now()
-                },
-                us = async function(ss, ws) {
-                  try {
-                    const Gs = await async function(ss, ws) {
-                      let {
-                        appConfig: Gs,
-                        heartbeatServiceProvider: us
-                      } = ss, {
-                        fid: ns
-                      } = ws;
-                      const cs = Ts(Gs),
-                        Es = ts(Gs),
-                        Ks = us.getImmediate({
-                          optional: !0
-                        });
-                      if (Ks) {
-                        const ss = await Ks.getHeartbeatsHeader();
-                        ss && Es.append("x-firebase-client", ss)
-                      }
-                      const bs = {
-                          fid: ns,
-                          authVersion: Os,
-                          appId: Gs.appId,
-                          sdkVersion: zs
-                        },
-                        os = {
-                          method: "POST",
-                          headers: Es,
-                          body: JSON.stringify(bs)
-                        },
-                        Zs = await Ws((() => fetch(cs, os)));
-                      if (Zs.ok) {
-                        const ss = await Zs.json();
-                        return {
-                          fid: ss.fid || ns,
-                          registrationStatus: 2,
-                          refreshToken: ss.refreshToken,
-                          authToken: hs(ss.authToken)
-                        }
-                      }
-                      throw await Ss("Create Installation", Zs)
-                    }(ss, ws);
-                    return ww(ss.appConfig, Gs)
-                  } catch (Gs) {
-                    throw Hs(Gs) && 409 === Gs.customData.serverCode ? await Gw(ss.appConfig) : await ww(ss.appConfig, {
-                      fid: ws.fid,
-                      registrationStatus: 0
-                    }), Gs
-                  }
-                }(ss, Gs);
-              return {
-                installationEntry: Gs,
-                registrationPromise: us
-              }
-            }
-            return 1 === ws.registrationStatus ? {
-              installationEntry: ws,
-              registrationPromise: Ew(ss)
-            } : {
-              installationEntry: ws
-            }
-          }(ss, us);
-        return ws = ns.registrationPromise, ns.installationEntry
-      }));
-      return "" === Gs.fid ? {
-        installationEntry: await ws
-      } : {
-        installationEntry: Gs,
-        registrationPromise: ws
-      }
-    }
-    async function Ew(ss) {
-      let ws = await Jw(ss.appConfig);
-      for (; 1 === ws.registrationStatus;) await Vs(100), ws = await Jw(ss.appConfig);
-      if (0 === ws.registrationStatus) {
-        const {
-          installationEntry: ws,
-          registrationPromise: Gs
-        } = await nw(ss);
-        return Gs || ws
-      }
-      return ws
-    }
-
-    function Jw(ss) {
-      return uw(ss, (ss => {
-        if (!ss) throw Bs.create("installation-not-found");
-        return Kw(ss)
-      }))
-    }
-
-    function Kw(ss) {
-      return 1 === (ws = ss).registrationStatus && ws.registrationTime + Fs < Date.now() ? {
-        fid: ss.fid,
-        registrationStatus: 0
-      } : ss;
-      var ws
-    }
-    async function jw(ss, ws) {
-      let {
-        appConfig: Gs,
-        heartbeatServiceProvider: us
-      } = ss;
-      const ns = function(ss, ws) {
-          let {
-            fid: Gs
-          } = ws;
-          return `${Ts(ss)}/${Gs}/authTokens:generate`
-        }(Gs, ws),
-        cs = Rs(Gs, ws),
-        Es = us.getImmediate({
-          optional: !0
-        });
-      if (Es) {
-        const ss = await Es.getHeartbeatsHeader();
-        ss && cs.append("x-firebase-client", ss)
-      }
-      const Ks = {
-          installation: {
-            sdkVersion: zs,
-            appId: Gs.appId
-          }
-        },
-        bs = {
-          method: "POST",
-          headers: cs,
-          body: JSON.stringify(Ks)
-        },
-        os = await Ws((() => fetch(ns, bs)));
-      if (os.ok) {
-        return hs(await os.json())
-      }
-      throw await Ss("Generate Auth Token", os)
-    }
-    async function bw(ss) {
-      let ws, Gs = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      const us = await uw(ss.appConfig, (us => {
-        if (!Zw(us)) throw Bs.create("not-registered");
-        const ns = us.authToken;
-        if (!Gs && function(ss) {
-            return 2 === ss.requestStatus && ! function(ss) {
-              const ws = Date.now();
-              return ws < ss.creationTime || ss.creationTime + ss.expiresIn < ws + Is
-            }(ss)
-          }(ns)) return us;
-        if (1 === ns.requestStatus) return ws = async function(ss, ws) {
-          let Gs = await ow(ss.appConfig);
-          for (; 1 === Gs.authToken.requestStatus;) await Vs(100), Gs = await ow(ss.appConfig);
-          const us = Gs.authToken;
-          return 0 === us.requestStatus ? bw(ss, ws) : us
-        }(ss, Gs), us;
-        {
-          if (!navigator.onLine) throw Bs.create("app-offline");
-          const Gs = function(ss) {
-            const ws = {
-              requestStatus: 1,
-              requestTime: Date.now()
-            };
-            return Object.assign(Object.assign({}, ss), {
-              authToken: ws
-            })
-          }(us);
-          return ws = async function(ss, ws) {
-            try {
-              const Gs = await jw(ss, ws),
-                us = Object.assign(Object.assign({}, ws), {
-                  authToken: Gs
-                });
-              return await ww(ss.appConfig, us), Gs
-            } catch (Gs) {
-              if (!Hs(Gs) || 401 !== Gs.customData.serverCode && 404 !== Gs.customData.serverCode) {
-                const Gs = Object.assign(Object.assign({}, ws), {
-                  authToken: {
-                    requestStatus: 0
-                  }
-                });
-                await ww(ss.appConfig, Gs)
-              } else await Gw(ss.appConfig);
-              throw Gs
-            }
-          }(ss, Gs), Gs
-        }
-      }));
-      return ws ? await ws : us.authToken
-    }
-
-    function ow(ss) {
-      return uw(ss, (ss => {
-        if (!Zw(ss)) throw Bs.create("not-registered");
-        const ws = ss.authToken;
-        return 1 === (Gs = ws).requestStatus && Gs.requestTime + Fs < Date.now() ? Object.assign(Object.assign({}, ss), {
-          authToken: {
-            requestStatus: 0
-          }
-        }) : ss;
-        var Gs
-      }))
-    }
-
-    function Zw(ss) {
-      return void 0 !== ss && 2 === ss.registrationStatus
-    }
-    async function Uw(ss) {
-      let ws = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      const Gs = ss;
-      await async function(ss) {
-        const {
-          registrationPromise: ws
-        } = await nw(ss);
-        ws && await ws
-      }(Gs);
-      return (await bw(Gs, ws)).token
-    }
-
-    function Pw(ss) {
-      return Bs.create("missing-app-config-values", {
-        valueName: ss
-      })
-    }
-    const xw = "installations",
-      qw = ss => {
-        const ws = ss.getProvider("app").getImmediate(),
-          Gs = function(ss) {
-            if (!ss || !ss.options) throw Pw("App Configuration");
-            if (!ss.name) throw Pw("App Name");
-            const ws = ["projectId", "apiKey", "appId"];
-            for (const Gs of ws)
-              if (!ss.options[Gs]) throw Pw(Gs);
-            return {
-              appName: ss.name,
-              projectId: ss.options.projectId,
-              apiKey: ss.options.apiKey,
-              appId: ss.options.appId
-            }
-          }(ws);
-        return {
-          app: ws,
-          appConfig: Gs,
-          heartbeatServiceProvider: (0, us.C)(ws, "heartbeat"),
-          _delete: () => Promise.resolve()
-        }
-      },
-      kw = ss => {
-        const ws = ss.getProvider("app").getImmediate(),
-          Gs = (0, us.C)(ws, xw).getImmediate();
-        return {
-          getId: () => async function(ss) {
-            const ws = ss,
-              {
-                installationEntry: Gs,
-                registrationPromise: us
-              } = await nw(ws);
-            return us ? us.catch(console.error) : bw(ws).catch(console.error), Gs.fid
-          }(Gs),
-          getToken: ss => Uw(Gs, ss)
-        }
-      };
-    (0, us.E)(new Es.h(xw, qw, "PUBLIC")), (0, us.E)(new Es.h("installations-internal", kw, "PRIVATE")), (0, us.Y)(Ds, ys), (0, us.Y)(Ds, ys, "esm2017");
-    const Qw = "analytics",
-      Mw = "https://www.googletagmanager.com/gtag/js",
-      lw = new ns.i("@firebase/analytics"),
-      Cw = {
-        "already-exists": "A Firebase Analytics instance with the appId {$id}  already exists. Only one Firebase Analytics instance can be created for each appId.",
-        "already-initialized": "initializeAnalytics() cannot be called again with different options than those it was initially called with. It can be called again with the same options to return the existing instance, or getAnalytics() can be used to get a reference to the already-intialized instance.",
-        "already-initialized-settings": "Firebase Analytics has already been initialized.settings() must be called before initializing any Analytics instanceor it will have no effect.",
-        "interop-component-reg-failed": "Firebase Analytics Interop Component failed to instantiate: {$reason}",
-        "invalid-analytics-context": "Firebase Analytics is not supported in this environment. Wrap initialization of analytics in analytics.isSupported() to prevent initialization in unsupported environments. Details: {$errorInfo}",
-        "indexeddb-unavailable": "IndexedDB unavailable or restricted in this environment. Wrap initialization of analytics in analytics.isSupported() to prevent initialization in unsupported environments. Details: {$errorInfo}",
-        "fetch-throttle": "The config fetch request timed out while in an exponential backoff state. Unix timestamp in milliseconds when fetch request throttling ends: {$throttleEndTimeMillis}.",
-        "config-fetch-failed": "Dynamic config fetch failed: [{$httpStatus}] {$responseMessage}",
-        "no-api-key": 'The "apiKey" field is empty in the local Firebase config. Firebase Analytics requires this field tocontain a valid API key.',
-        "no-app-id": 'The "appId" field is empty in the local Firebase config. Firebase Analytics requires this field tocontain a valid app ID.',
-        "no-client-id": 'The "client_id" field is empty.',
-        "invalid-gtag-resource": "Trusted Types detected an invalid gtag resource: {$gtagURL}."
-      },
-      mw = new cs.e("analytics", "Analytics", Cw);
-
-    function gw(ss) {
-      if (!ss.startsWith(Mw)) {
-        const ws = mw.create("invalid-gtag-resource", {
-          gtagURL: ss
-        });
-        return lw.warn(ws.message), ""
-      }
-      return ss
-    }
-
-    function rw(ss) {
-      return Promise.all(ss.map((ss => ss.catch((ss => ss)))))
-    }
-
-    function Dw(ss, ws) {
-      const Gs = function(ss, ws) {
-          let Gs;
-          return window.trustedTypes && (Gs = window.trustedTypes.createPolicy(ss, ws)), Gs
-        }("firebase-js-sdk-policy", {
-          createScriptURL: gw
-        }),
-        us = document.createElement("script"),
-        ns = `${Mw}?l=${ss}&id=${ws}`;
-      us.src = Gs ? null === Gs || void 0 === Gs ? void 0 : Gs.createScriptURL(ns) : ns, us.async = !0, document.head.appendChild(us)
-    }
-
-    function yw(ss, ws, Gs, us) {
-      return async function(ns) {
-        try {
-          for (var cs = arguments.length, Es = new Array(cs > 1 ? cs - 1 : 0), Ks = 1; Ks < cs; Ks++) Es[Ks - 1] = arguments[Ks];
-          if ("event" === ns) {
-            const [us, ns] = Es;
-            await async function(ss, ws, Gs, us, ns) {
-              try {
-                let cs = [];
-                if (ns && ns.send_to) {
-                  let ss = ns.send_to;
-                  Array.isArray(ss) || (ss = [ss]);
-                  const us = await rw(Gs);
-                  for (const Gs of ss) {
-                    const ss = us.find((ss => ss.measurementId === Gs)),
-                      ns = ss && ws[ss.appId];
-                    if (!ns) {
-                      cs = [];
-                      break
-                    }
-                    cs.push(ns)
-                  }
-                }
-                0 === cs.length && (cs = Object.values(ws)), await Promise.all(cs), ss("event", us, ns || {})
-              } catch (cs) {
-                lw.error(cs)
-              }
-            }(ss, ws, Gs, us, ns)
-          } else if ("config" === ns) {
-            const [ns, cs] = Es;
-            await async function(ss, ws, Gs, us, ns, cs) {
-              const Es = us[ns];
-              try {
-                if (Es) await ws[Es];
-                else {
-                  const ss = (await rw(Gs)).find((ss => ss.measurementId === ns));
-                  ss && await ws[ss.appId]
-                }
-              } catch (Ks) {
-                lw.error(Ks)
-              }
-              ss("config", ns, cs)
-            }(ss, ws, Gs, us, ns, cs)
-          } else if ("consent" === ns) {
-            const [ws] = Es;
-            ss("consent", "update", ws)
-          } else if ("get" === ns) {
-            const [ws, Gs, us] = Es;
-            ss("get", ws, Gs, us)
-          } else if ("set" === ns) {
-            const [ws] = Es;
-            ss("set", ws)
-          } else ss(ns, ...Es)
-        } catch (bs) {
-          lw.error(bs)
-        }
-      }
-    }
-    const Fw = new class {
-      constructor() {
-        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-          ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1e3;
-        this.throttleMetadata = ss, this.intervalMillis = ws
-      }
-      getThrottleMetadata(ss) {
-        return this.throttleMetadata[ss]
-      }
-      setThrottleMetadata(ss, ws) {
-        this.throttleMetadata[ss] = ws
-      }
-      deleteThrottleMetadata(ss) {
-        delete this.throttleMetadata[ss]
-      }
-    };
-
-    function zw(ss) {
-      return new Headers({
-        Accept: "application/json",
-        "x-goog-api-key": ss
-      })
-    }
-    async function Ow(ss) {
-      let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Fw,
-        Gs = arguments.length > 2 ? arguments[2] : void 0;
-      const {
-        appId: us,
-        apiKey: ns,
-        measurementId: cs
-      } = ss.options;
-      if (!us) throw mw.create("no-app-id");
-      if (!ns) {
-        if (cs) return {
-          measurementId: cs,
-          appId: us
-        };
-        throw mw.create("no-api-key")
-      }
-      const Es = ws.getThrottleMetadata(us) || {
-          backoffCount: 0,
-          throttleEndTimeMillis: Date.now()
-        },
-        Ks = new ew;
-      return setTimeout((async () => {
-        Ks.abort()
-      }), void 0 !== Gs ? Gs : 6e4), Iw({
-        appId: us,
-        apiKey: ns,
-        measurementId: cs
-      }, Es, Ks, ws)
-    }
-    async function Iw(ss, ws, Gs) {
-      let {
-        throttleEndTimeMillis: us,
-        backoffCount: ns
-      } = ws, Es = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Fw;
-      var Ks;
-      const {
-        appId: bs,
-        measurementId: os
-      } = ss;
-      try {
-        await
-        function(ss, ws) {
-          return new Promise(((Gs, us) => {
-            const ns = Math.max(ws - Date.now(), 0),
-              cs = setTimeout(Gs, ns);
-            ss.addEventListener((() => {
-              clearTimeout(cs), us(mw.create("fetch-throttle", {
-                throttleEndTimeMillis: ws
-              }))
-            }))
-          }))
-        }(Gs, us)
-      } catch (Zs) {
-        if (os) return lw.warn(`Timed out fetching this Firebase app's measurement ID from the server. Falling back to the measurement ID ${os} provided in the "measurementId" field in the local Firebase config. [${null===Zs||void 0===Zs?void 0:Zs.message}]`), {
-          appId: bs,
-          measurementId: os
-        };
-        throw Zs
-      }
-      try {
-        const ws = await async function(ss) {
-          var ws;
-          const {
-            appId: Gs,
-            apiKey: us
-          } = ss, ns = {
-            method: "GET",
-            headers: zw(us)
-          }, cs = "https://firebase.googleapis.com/v1alpha/projects/-/apps/{app-id}/webConfig".replace("{app-id}", Gs), Es = await fetch(cs, ns);
-          if (200 !== Es.status && 304 !== Es.status) {
-            let ss = "";
-            try {
-              const Gs = await Es.json();
-              (null === (ws = Gs.error) || void 0 === ws ? void 0 : ws.message) && (ss = Gs.error.message)
-            } catch (Ks) {}
-            throw mw.create("config-fetch-failed", {
-              httpStatus: Es.status,
-              responseMessage: ss
-            })
-          }
-          return Es.json()
-        }(ss);
-        return Es.deleteThrottleMetadata(bs), ws
-      } catch (Zs) {
-        const ws = Zs;
-        if (! function(ss) {
-            if (!(ss instanceof cs.f) || !ss.customData) return !1;
-            const ws = Number(ss.customData.httpStatus);
-            return 429 === ws || 500 === ws || 503 === ws || 504 === ws
-          }(ws)) {
-          if (Es.deleteThrottleMetadata(bs), os) return lw.warn(`Failed to fetch this Firebase app's measurement ID from the server. Falling back to the measurement ID ${os} provided in the "measurementId" field in the local Firebase config. [${null===ws||void 0===ws?void 0:ws.message}]`), {
-            appId: bs,
-            measurementId: os
-          };
-          throw Zs
-        }
-        const us = 503 === Number(null === (Ks = null === ws || void 0 === ws ? void 0 : ws.customData) || void 0 === Ks ? void 0 : Ks.httpStatus) ? (0, cs.q)(ns, Es.intervalMillis, 30) : (0, cs.q)(ns, Es.intervalMillis),
-          Us = {
-            throttleEndTimeMillis: Date.now() + us,
-            backoffCount: ns + 1
-          };
-        return Es.setThrottleMetadata(bs, Us), lw.debug(`Calling attemptFetch again in ${us} millis`), Iw(ss, Us, Gs, Es)
-      }
-    }
-    class ew {
-      constructor() {
-        this.listeners = []
-      }
-      addEventListener(ss) {
-        this.listeners.push(ss)
-      }
-      abort() {
-        this.listeners.forEach((ss => ss()))
-      }
-    }
-    let Bw, Hw;
-
-    function Tw(ss) {
-      Hw = ss
-    }
-
-    function hw(ss) {
-      Bw = ss
-    }
-    async function Sw(ss, ws, Gs, us, ns, Es, Ks) {
-      var bs;
-      const os = Ow(ss);
-      os.then((ws => {
-        Gs[ws.measurementId] = ws.appId, ss.options.measurementId && ws.measurementId !== ss.options.measurementId && lw.warn(`The measurement ID in the local Firebase config (${ss.options.measurementId}) does not match the measurement ID fetched from the server (${ws.measurementId}). To ensure analytics events are always sent to the correct Analytics property, update the measurement ID field in the local config or remove it from the local config.`)
-      })).catch((ss => lw.error(ss))), ws.push(os);
-      const Zs = async function() {
-        if (!(0, cs.P)()) return lw.warn(mw.create("indexeddb-unavailable", {
-          errorInfo: "IndexedDB is not available in this environment."
-        }).message), !1;
-        try {
-          await (0, cs._)()
-        } catch (ss) {
-          return lw.warn(mw.create("indexeddb-unavailable", {
-            errorInfo: null === ss || void 0 === ss ? void 0 : ss.toString()
-          }).message), !1
-        }
-        return !0
-      }().then((ss => ss ? us.getId() : void 0)), [Us, Ps] = await Promise.all([os, Zs]);
-      (function(ss) {
-        const ws = window.document.getElementsByTagName("script");
-        for (const Gs of Object.values(ws))
-          if (Gs.src && Gs.src.includes(Mw) && Gs.src.includes(ss)) return Gs;
-        return null
-      })(Es) || Dw(Es, Us.measurementId), Hw && (ns("consent", "default", Hw), Tw(void 0)), ns("js", new Date);
-      const xs = null !== (bs = null === Ks || void 0 === Ks ? void 0 : Ks.config) && void 0 !== bs ? bs : {};
-      return xs.origin = "firebase", xs.update = !0, null != Ps && (xs.firebase_id = Ps), ns("config", Us.measurementId, xs), Bw && (ns("set", Bw), hw(void 0)), Us.measurementId
-    }
-    class tw {
-      constructor(ss) {
-        this.app = ss
-      }
-      _delete() {
-        return delete Rw[this.app.options.appId], Promise.resolve()
-      }
-    }
-    let Rw = {},
-      Ww = [];
-    const Vw = {};
-    let Lw, pw, vw = "dataLayer",
-      Yw = "gtag",
-      aw = !1;
-
-    function fw(ss) {
-      if (aw) throw mw.create("already-initialized");
-      ss.dataLayerName && (vw = ss.dataLayerName), ss.gtagName && (Yw = ss.gtagName)
-    }
-
-    function Nw(ss, ws, Gs) {
-      ! function() {
-        const ss = [];
-        if ((0, cs.L)() && ss.push("This is a browser extension environment."), (0, cs.g)() || ss.push("Cookies are not available."), ss.length > 0) {
-          const ws = ss.map(((ss, ws) => `(${ws+1}) ${ss}`)).join(" "),
-            Gs = mw.create("invalid-analytics-context", {
-              errorInfo: ws
-            });
-          lw.warn(Gs.message)
-        }
-      }();
-      const us = ss.options.appId;
-      if (!us) throw mw.create("no-app-id");
-      if (!ss.options.apiKey) {
-        if (!ss.options.measurementId) throw mw.create("no-api-key");
-        lw.warn(`The "apiKey" field is empty in the local Firebase config. This is needed to fetch the latest measurement ID for this Firebase app. Falling back to the measurement ID ${ss.options.measurementId} provided in the "measurementId" field in the local Firebase config.`)
-      }
-      if (null != Rw[us]) throw mw.create("already-exists", {
-        id: us
-      });
-      if (!aw) {
-        ! function(ss) {
-          let ws = [];
-          Array.isArray(window[ss]) ? ws = window[ss] : window[ss] = ws
-        }(vw);
-        const {
-          wrappedGtag: ss,
-          gtagCore: ws
-        } = function(ss, ws, Gs, us, ns) {
-          let cs = function() {
-            for (var ss = arguments.length, ws = new Array(ss), Gs = 0; Gs < ss; Gs++) ws[Gs] = arguments[Gs];
-            window[us].push(arguments)
-          };
-          return window[ns] && "function" === typeof window[ns] && (cs = window[ns]), window[ns] = yw(cs, ss, ws, Gs), {
-            gtagCore: cs,
-            wrappedGtag: window[ns]
-          }
-        }(Rw, Ww, Vw, vw, Yw);
-        pw = ss, Lw = ws, aw = !0
-      }
-      Rw[us] = Sw(ss, Ww, Vw, ws, Lw, vw, Gs);
-      return new tw(ss)
-    }
-
-    function Xw() {
-      let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : (0, us.Q)();
-      ss = (0, cs.E)(ss);
-      const ws = (0, us.C)(ss, Qw);
-      return ws.isInitialized() ? ws.getImmediate() : Aw(ss)
-    }
-
-    function Aw(ss) {
-      let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      const Gs = (0, us.C)(ss, Qw);
-      if (Gs.isInitialized()) {
-        const ss = Gs.getImmediate();
-        if ((0, cs.v)(ws, Gs.getOptions())) return ss;
-        throw mw.create("already-initialized")
-      }
-      return Gs.initialize({
-        options: ws
-      })
-    }
-    async function dw() {
-      if ((0, cs.L)()) return !1;
-      if (!(0, cs.g)()) return !1;
-      if (!(0, cs.P)()) return !1;
-      try {
-        return await (0, cs._)()
-      } catch (ss) {
-        return !1
-      }
-    }
-
-    function iw(ss, ws, Gs) {
-      ss = (0, cs.E)(ss), async function(ss, ws, Gs, us) {
-        if (us && us.global) return ss("set", {
-          screen_name: Gs
-        }), Promise.resolve();
-        ss("config", await ws, {
-          update: !0,
-          screen_name: Gs
-        })
-      }(pw, Rw[ss.app.options.appId], ws, Gs).catch((ss => lw.error(ss)))
-    }
-    async function sG(ss) {
-      return ss = (0, cs.E)(ss), async function(ss, ws) {
-        const Gs = await ws;
-        return new Promise(((ws, us) => {
-          ss("get", Gs, "client_id", (ss => {
-            ss || us(mw.create("no-client-id")), ws(ss)
-          }))
-        }))
-      }(pw, Rw[ss.app.options.appId])
-    }
-
-    function wG(ss, ws, Gs) {
-      ss = (0, cs.E)(ss), async function(ss, ws, Gs, us) {
-        if (us && us.global) return ss("set", {
-          user_id: Gs
-        }), Promise.resolve();
-        ss("config", await ws, {
-          update: !0,
-          user_id: Gs
-        })
-      }(pw, Rw[ss.app.options.appId], ws, Gs).catch((ss => lw.error(ss)))
-    }
-
-    function GG(ss, ws, Gs) {
-      ss = (0, cs.E)(ss), async function(ss, ws, Gs, us) {
-        if (us && us.global) {
-          const ws = {};
-          for (const ss of Object.keys(Gs)) ws[`user_properties.${ss}`] = Gs[ss];
-          return ss("set", ws), Promise.resolve()
-        }
-        ss("config", await ws, {
-          update: !0,
-          user_properties: Gs
-        })
-      }(pw, Rw[ss.app.options.appId], ws, Gs).catch((ss => lw.error(ss)))
-    }
-
-    function uG(ss, ws) {
-      ss = (0, cs.E)(ss), async function(ss, ws) {
-        const Gs = await ss;
-        window[`ga-disable-${Gs}`] = !ws
-      }(Rw[ss.app.options.appId], ws).catch((ss => lw.error(ss)))
-    }
-
-    function nG(ss) {
-      pw ? pw("set", ss) : hw(ss)
-    }
-
-    function cG(ss, ws, Gs, us) {
-      ss = (0, cs.E)(ss), async function(ss, ws, Gs, us, ns) {
-        if (ns && ns.global) ss("event", Gs, us);
-        else {
-          const ns = await ws;
-          ss("event", Gs, Object.assign(Object.assign({}, us), {
-            send_to: ns
-          }))
-        }
-      }(pw, Rw[ss.app.options.appId], ws, Gs, us).catch((ss => lw.error(ss)))
-    }
-
-    function EG(ss) {
-      pw ? pw("consent", "update", ss) : Tw(ss)
-    }
-    const JG = "@firebase/analytics",
-      KG = "0.10.0";
-    (0, us.E)(new Es.h(Qw, ((ss, ws) => {
-      let {
-        options: Gs
-      } = ws;
-      return Nw(ss.getProvider("app").getImmediate(), ss.getProvider("installations-internal").getImmediate(), Gs)
-    }), "PUBLIC")), (0, us.E)(new Es.h("analytics-internal", (function(ss) {
-      try {
-        const ws = ss.getProvider(Qw).getImmediate();
-        return {
-          logEvent: (ss, Gs, us) => cG(ws, ss, Gs, us)
-        }
-      } catch (ws) {
-        throw mw.create("interop-component-reg-failed", {
-          reason: ws
-        })
-      }
-    }), "PRIVATE")), (0, us.Y)(JG, KG), (0, us.Y)(JG, KG, "esm2017")
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const rr in modules) Object.freeze(modules[rr]);

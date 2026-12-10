@@ -1,181 +1,276 @@
 export const id = 123;
 export const ids = [123];
 export const modules = {
-  7143: (ss, ws, Gs) => {
-    Gs.r(ws), Gs.d(ws, {
-      Howl: () => ns.Howl,
-      Howler: () => ns.Howler,
-      howlerOutput: () => bs,
-      howlerResumed: () => Ds,
-      musicOutput: () => ms,
-      readyAudioContext: () => Fs,
-      resumeHowler: () => rs,
-      whenAudioOutput: () => Qs
+  42058: (rr, Wr, or) => {
+    or.d(Wr, {
+      c: () => Vr,
+      g: () => Zr
     });
-    var us, ns = Gs(7147),
-      cs = Gs(5767),
-      Es = Gs(6523);
-    const Ks = ns.Howler,
-      bs = Ks;
+    var mr = or(25);
+    let xr = !1;
 
-    function os() {
-      var ss, ws;
-      if (Ks.ctx || !Ks.usingWebAudio || "undefined" === typeof AudioContext || !(0, Es.l)()) return;
-      const Gs = navigator.audioSession;
-      let us;
-      "auto" === (null === Gs || void 0 === Gs ? void 0 : Gs.type) && (Gs.type = "ambient");
-      try {
-        us = new AudioContext({
-          sampleRate: 44100
-        })
-      } catch {
-        return
-      }
-      const ns = us.createGain();
-      ns.gain.setValueAtTime(Ks._muted ? 0 : null !== (ss = Ks._volume) && void 0 !== ss ? ss : 1, us.currentTime), ns.connect(us.destination), Ks.ctx = us, Ks.masterGain = ns, null === (ws = Ks._setup) || void 0 === ws || ws.call(Ks)
-    }
-    Ks._mobileUnloaded = !0;
-    const Zs = Ks.volume.bind(ns.Howler);
-    Ks.volume = function() {
-      return os(), Zs(...arguments)
-    };
-    const Us = Ks.mute.bind(ns.Howler);
-    Ks.mute = ss => (os(), Us(ss));
-    const Ps = ns.Howl.prototype,
-      xs = Ps.init;
-    Ps.init = function(ss) {
-      return os(), xs.call(this, ss)
-    };
-    let qs = [];
-    const ks = Ks._setup;
-
-    function Qs(ss) {
-      Ks.ctx && Ks.masterGain ? ss() : qs.push(ss)
+    function Vr() {
+      return xr
     }
 
-    function Ms() {
-      for (; Ks._html5AudioPool.length < Ks.html5PoolSize;) {
-        const ss = new Audio;
-        ss._unlocked = !0, Ks._releaseHtml5Audio(ss)
-      }
-      for (const ws of Ks._howls)
-        if (!ws._webAudio)
-          for (const Gs of ws._getSoundIds()) {
-            var ss;
-            const us = null === (ss = ws._soundById(Gs)) || void 0 === ss ? void 0 : ss._node;
-            us && !us._unlocked && (us._unlocked = !0, us.load())
-          }
+    function Zr(rr) {
+      xr !== rr && (xr = rr, mr.l.Un("replayViewer|videoExportChanged"))
     }
-    Ks._setup = function() {
-      if (null === ks || void 0 === ks || ks.call(this), Ks.ctx && Ks.masterGain && qs.length > 0) {
-        const ws = qs;
-        qs = [];
-        for (const Gs of ws) try {
-          Gs()
-        } catch (ss) {
-          console.error("Audio output waiter failed", ss)
+  },
+  37577: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => dr,
+      f: () => Vr,
+      i: () => xr
+    });
+    let mr = "/";
+
+    function xr(rr) {
+      mr = rr
+    }
+
+    function Vr() {
+      return mr
+    }
+    let Zr = !1;
+    async function dr(rr, Wr) {
+      if (!Zr) {
+        Zr = !0;
+        try {
+          const [{
+            reloadBloxd: mr
+          }, {
+            NotificationProvider: xr
+          }] = await Promise.all([Promise.resolve().then((() => or(2083))), Promise.resolve().then((() => or(1604)))]);
+          if (!rr || !0 === await xr.showPromptPopup({
+              title: "Unsaved changes",
+              subtitle: "Exit and lose your unsaved changes?",
+              confirmText: "Exit",
+              destructive: !0,
+              cancelText: "Cancel",
+              unlockPointerKey: "replayExitUnsavedChanges"
+            }).getResult()) return void mr(Wr)
+        } catch (mr) {
+          console.error("Leaving the replay failed", mr)
         }
+        Zr = !1
       }
-    }, (0, Es.l)() && (Ks._unlockAudio = () => {
-      const ss = Ks.ctx;
-      if (Ks._audioUnlocked || !ss) return;
-      Ks.autoUnlock = !1;
-      const ws = ss.createBuffer(1, 1, 22050);
-      Ks._scratchBuffer = ws;
-      const Gs = new AbortController;
-      let us = "afterPaint";
-      const ns = () => {
-          var us;
-          if (Ks._audioUnlocked) return;
-          null === (us = Ks._autoResume) || void 0 === us || us.call(Ks);
-          const ns = ss.createBufferSource();
-          ns.buffer = ws, ns.connect(ss.destination), ns.start(0), ss.resume().catch((() => {})), ns.onended = () => {
-            ns.disconnect(0), Ks._audioUnlocked = !0, Gs.abort();
-            for (const ss of Ks._howls) ss._emit("unlock")
-          }
-        },
-        bs = () => {
-          Ms(), ns()
-        },
-        os = ws => {
-          if (Ms(), "inTap" === us) {
-            if ("running" === ss.state) return;
-            console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), ns()
-          } else "afterPaint" === us && (us = "queued", (0, cs.b)(ws.timeStamp, (() => {
-            us = "inTap", ns()
-          })))
-        };
-      for (const cs of ["touchstart", "touchend"]) document.addEventListener(cs, bs, {
-        capture: !0,
-        signal: Gs.signal
-      });
-      for (const cs of Es.d) document.addEventListener(cs, os, {
-        capture: !0,
-        signal: Gs.signal
-      })
+    }
+  },
+  40251: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Sr,
+      h: () => Xr,
+      j: () => Er,
+      l: () => nr
     });
-    let ls = 0;
-    const Cs = null === (us = Ks._autoSuspend) || void 0 === us ? void 0 : us.bind(ns.Howler);
+    var mr = or(423),
+      xr = or(1076),
+      Vr = or(1139),
+      Zr = or(37);
+    const dr = {
+        idStorageKey: "playSessionId",
+        lastActivityStorageKey: "playSessionLastActivityMs",
+        expiryMs: 3e5
+      },
+      Rr = "playSessionGameNameWithVariation",
+      gr = "wasMatchmakePlayer";
 
-    function ms() {
-      Fs();
-      const {
-        ctx: ss,
-        masterGain: ws
-      } = Ks;
-      return ss && ws ? {
-        ctx: ss,
-        destination: ws,
-        holdAwake: ss => {
-          var ws, Gs;
-          (ls += ss ? 1 : -1, ss) ? null === (ws = Ks._autoResume) || void 0 === ws || ws.call(Ks): null === (Gs = Ks._autoSuspend) || void 0 === Gs || Gs.call(Ks)
-        },
-        sleep: () => {
-          var ws;
-          if (ls > 0 || "suspending" === Ks.state || "running" !== ss.state) return;
-          gs(), null === (ws = Ks._autoSuspend) || void 0 === ws || ws.call(Ks);
-          const Gs = Ks._suspendTimer;
-          if (null === Gs || void 0 === Gs) return;
-          clearTimeout(Gs), Ks._suspendTimer = null, Ks.state = "suspending";
-          const us = () => {
-            var ss, ws;
-            (Ks.state = "suspended", Ks._resumeAfterSuspend) && (delete Ks._resumeAfterSuspend, null === (ss = Ks._autoResume) || void 0 === ss || ss.call(Ks), null === (ws = Ks._autoSuspend) || void 0 === ws || ws.call(Ks))
-          };
-          ss.suspend().then(us, us)
-        },
-        wake: rs
-      } : null
+    function Xr() {
+      let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Zr.j;
+      (0, Vr.h)(rr, dr)
     }
 
-    function gs() {
-      Ks._suspendTimer && (clearTimeout(Ks._suspendTimer), Ks._suspendTimer = null)
+    function nr() {
+      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Zr.j).setItem(gr, !0)
     }
 
-    function rs() {
-      const ss = Ks.ctx;
-      if (ss && "running" !== ss.state) {
-        if ("suspending" === Ks.state) return Ks._resumeAfterSuspend = !0, void ss.resume().catch((() => {}));
-        gs(), ss.resume().then(ys, (() => {}))
+    function Sr() {
+      let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Zr.j;
+      return (0, Vr.b)(rr, dr)
+    }
+
+    function Er(rr) {
+      let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Zr.j;
+      const or = (0, Vr.b)(Wr, dr),
+        Xr = function(rr) {
+          const Wr = rr.getItem(Rr);
+          return "string" !== typeof Wr ? null : Wr
+        }(Wr),
+        nr = function() {
+          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Zr.j).getItem(gr)
+        }(Wr);
+      let Sr;
+      return Sr = null !== or && null !== Xr && (0, Vr.e)(Wr, dr) && function(rr, Wr, or) {
+          const xr = (0, mr.Zb)(rr),
+            Vr = (0, mr.Zb)(Wr),
+            Zr = (0, mr.Ub)(rr),
+            dr = (0, mr.Ub)(Wr);
+          return !(xr !== Vr || !or) || xr === Vr && Zr === dr
+        }(Xr, rr, nr) ? or : (0, xr.h)(), (0, Vr.l)(Wr, dr, Sr), Wr.setItem(Rr, rr),
+        function() {
+          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Zr.j).removeItem(gr)
+        }(Wr), Sr
+    }
+  },
+  42118: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Xr,
+      c: () => Zr,
+      f: () => Rr,
+      i: () => Vr,
+      j: () => dr,
+      m: () => gr
+    });
+    let mr = null,
+      xr = null;
+
+    function Vr(rr, Wr) {
+      return mr = rr, xr = null, dr(Wr), () => {
+        mr === rr && (mr = null, xr = null)
       }
     }
 
-    function Ds() {
-      "suspending" !== Ks.state ? ys() : Ks._resumeAfterSuspend = !0
+    function Zr() {
+      return null === xr ? null : {
+        ...xr
+      }
     }
 
-    function ys() {
-      var ss;
-      Ks.state = "running";
-      for (const ws of Ks._howls) ws._emit("resume");
-      null === (ss = Ks._autoSuspend) || void 0 === ss || ss.call(Ks)
+    function dr(rr) {
+      var Wr;
+      null !== (Wr = mr) && void 0 !== Wr && Wr(rr) && (xr = {
+        ...rr
+      })
     }
 
-    function Fs() {
-      var ss;
-      (Ks.volume(), Ks.ctx && Ks.autoUnlock) && (null === (ss = Ks._unlockAudio) || void 0 === ss || ss.call(Ks))
+    function Rr() {
+      return "undefined" === typeof location ? null : function(rr) {
+        const Wr = new URLSearchParams(rr).get("renderDistanceMax");
+        if (null === Wr || !/^\d{1,2}$/.test(Wr)) return null;
+        const or = Number(Wr);
+        return or >= 1 && or <= 64 ? or : null
+      }(location.search)
     }
-    Cs && (Ks._autoSuspend = () => ls > 0 ? ns.Howler : Cs())
+
+    function gr(rr, Wr) {
+      return null === Wr ? rr : {
+        horizontal: Math.min(rr.horizontal, Wr),
+        vertical: rr.vertical
+      }
+    }
+
+    function Xr(rr, Wr) {
+      return null === Wr ? rr : gr(null !== rr && void 0 !== rr ? rr : {
+        horizontal: 1 / 0,
+        vertical: 1 / 0
+      }, Wr)
+    }
+  },
+  7008: (rr, Wr, or) => {
+    or.d(Wr, {
+      d: () => Rr,
+      f: () => Vr,
+      j: () => dr
+    });
+    var mr = or(3903),
+      xr = or(7016);
+
+    function Vr(rr) {
+      let {
+        action: Wr,
+        flags: or
+      } = rr;
+      return "mid-fire" === Wr && 0 !== (or & mr.b.AltLeftClick)
+    }
+    const Zr = new Set;
+
+    function dr(rr) {
+      return Zr.add(rr), () => {
+        Zr.delete(rr)
+      }
+    }
+
+    function Rr(rr) {
+      const Wr = xr.d[255 & rr];
+      if (void 0 === Wr) return;
+      const or = rr >>> 8 & 255,
+        Vr = {
+          action: Wr,
+          down: 0 !== (or & mr.b.Down),
+          flags: or,
+          press: rr >>> 16
+        };
+      for (const mr of Zr) mr(Vr)
+    }
+  },
+  42134: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => xr,
+      e: () => Vr
+    });
+    let mr = null;
+
+    function xr(rr, Wr) {
+      mr = {
+        conn: rr,
+        reason: Wr
+      }
+    }
+
+    function Vr(rr) {
+      var Wr;
+      const or = (null === (Wr = mr) || void 0 === Wr ? void 0 : Wr.conn) === rr ? mr.reason : null;
+      return mr = null, or
+    }
+  },
+  39686: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Xr,
+      e: () => Rr,
+      f: () => dr,
+      j: () => gr
+    });
+    var mr = or(2336);
+    let xr = null,
+      Vr = 0;
+    const Zr = new Set;
+
+    function dr() {
+      return xr
+    }
+
+    function Rr() {
+      return Vr
+    }
+
+    function gr(rr) {
+      xr = rr, Vr++, (0, mr.d)();
+      for (const Wr of Zr) Wr()
+    }
+
+    function Xr(rr) {
+      Zr.add(rr)
+    }
+  },
+  42204: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Vr,
+      e: () => xr
+    });
+    let mr = {
+      fire: () => {},
+      close: () => {}
+    };
+
+    function xr(rr) {
+      mr = rr
+    }
+
+    function Vr() {
+      return mr
+    }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const rr in modules) Object.freeze(modules[rr]);

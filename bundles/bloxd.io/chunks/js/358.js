@@ -1,9 +1,105 @@
 export const id = 358;
 export const ids = [358];
 export const modules = {
-  55335: ss => {
-    ss.exports = JSON.parse('{"texture":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAAAKGSURBVHic7Zk9bNNAFMf/MZFIwrUBCVVILF26tXNnKrEwIHViYSxLkNgIHxVCCFGgK6KwdOvClK1LRTuXBaF2i5BYkBBDoOGSGAkcBucF+2zHcXzGMX6/xbnn9y7n5/fu3fkKiMmr7Z2+s93r9Ubql8tlV7vVarna3W4XAFCpVMaSr9++VZhk3IQRx/h/oKiro9mjx/Z1TP320gNXe/7zS7fCtwDDgfzTxZuRx+iH1gg46NRx0Knr7DJxYkcA5bxhWvjRawMA5CkL+7IGAFgRWwAwbJOM7Ci3pWlF+l+yi4u2FIDjYZ04H3wa0eYAUbKziVJgpuyvd+nMJgADnUGbZnWyHxe1GkxK7quAdgfYbzg75D4CtM0B0rQcE17bc58mSGm65WlXgcQiYEVsearCvqxNXVWIHQG0thclA1dLrx13bN/+lRmY+T071LUGdmlXAa3rgDCmcYLU5gBa20fdDRK0to+6G4xL7qtAIe5+XiVr9rmPgKL6RSaMMA9nzZ4j4PzHFy7Bl++/RhpcODu6cGTNniNAXYFRW5XTWj1sxZY1+9xHADsg7QGkDTsg7QGkTVE9Yemes3ddZsBuTJWrZM0+9xGQezxHy+uPnvX9VW2ePLwbeBy9dmPbY3vtymmP3uXV654+GveWXLarT49iHXuPS+5TQMsnMb83T7zZ/QkA2Kgv4kRKVIVA8/3bflUIzC0sF/YaO762ew30ERAtOtHigI364vD3/c3jSLby3XMdQ5iYYljOq6j6QXPCndo8qkLEHV/iaP8sTg9+IqXurhNBS359bR4Oo4LynK5O1HtzC8v/ZKYfhZYI+HDc1NENwzAMwzAMwzAMwzAMwzAMwzAMkyR/AEdcALeTv4f4AAAAAElFTkSuQmCC","alphaCutoff":0.05,"vertices":[0.125,0.76263,0.2156,0.25,0.70644,0.0625,0.125,0.83144,0.1531,0.25,0.77526,0,0.125,0.65026,-0.0906,0,0.70644,0.0625,0.125,0.71907,-0.1531,0,0.77526,0,0.125,0.65026,-0.0906,0.25,0.70644,0.0625,0,0.70644,0.0625,0.125,0.76263,0.2156,0,0.77526,0,0.125,0.83144,0.1531,0.125,0.71907,-0.1531,0.25,0.77526,0,0,0.70644,0.0625,0.125,0.76263,0.2156,0,0.77526,0,0.125,0.83144,0.1531,0.25,0.70644,0.0625,0.125,0.65026,-0.0906,0.25,0.77526,0,0.125,0.71907,-0.1531,0.5,0.93119,0.6749,0.625,0.875,0.5218,0.5,1,0.6124,0.625,0.94381,0.4593,0.5,0.81881,0.3687,0.375,0.875,0.5218,0.5,0.88763,0.3062,0.375,0.94381,0.4593,0.5,0.81881,0.3687,0.625,0.875,0.5218,0.375,0.875,0.5218,0.5,0.93119,0.6749,0.375,0.94381,0.4593,0.5,1,0.6124,0.5,0.88763,0.3062,0.625,0.94381,0.4593,0.375,0.875,0.5218,0.5,0.93119,0.6749,0.375,0.94381,0.4593,0.5,1,0.6124,0.625,0.875,0.5218,0.5,0.81881,0.3687,0.625,0.94381,0.4593,0.5,0.88763,0.3062,0.5,0.59407,-0.2437,0.625,0.53788,-0.3968,0.5,0.66288,-0.3062,0.625,0.6067,-0.4593,0.5,0.4817,-0.5499,0.375,0.53788,-0.3968,0.5,0.55051,-0.6124,0.375,0.6067,-0.4593,0.5,0.4817,-0.5499,0.625,0.53788,-0.3968,0.375,0.53788,-0.3968,0.5,0.59407,-0.2437,0.375,0.6067,-0.4593,0.5,0.66288,-0.3062,0.5,0.55051,-0.6124,0.625,0.6067,-0.4593,0.375,0.53788,-0.3968,0.5,0.59407,-0.2437,0.375,0.6067,-0.4593,0.5,0.66288,-0.3062,0.625,0.53788,-0.3968,0.5,0.4817,-0.5499,0.625,0.6067,-0.4593,0.5,0.55051,-0.6124,0.875,0.76263,0.2156,1,0.70644,0.0625,0.875,0.83144,0.1531,1,0.77526,0,0.875,0.65026,-0.0906,0.75,0.70644,0.0625,0.875,0.71907,-0.1531,0.75,0.77526,0,0.875,0.65026,-0.0906,1,0.70644,0.0625,0.75,0.70644,0.0625,0.875,0.76263,0.2156,0.75,0.77526,0,0.875,0.83144,0.1531,0.875,0.71907,-0.1531,1,0.77526,0,0.75,0.70644,0.0625,0.875,0.76263,0.2156,0.75,0.77526,0,0.875,0.83144,0.1531,1,0.70644,0.0625,0.875,0.65026,-0.0906,1,0.77526,0,0.875,0.71907,-0.1531,0.5,0.44949,1.1124,1,0.22474,0.5,0.5,0.93119,0.6749,1,0.70644,0.0625,0.5,0,-0.1124,0,0.22474,0.5,0.5,0.4817,-0.5499,0,0.70644,0.0625,0.5,0,-0.1124,1,0.22474,0.5,0,0.22474,0.5,0.5,0.44949,1.1124,0,0.70644,0.0625,0.5,0.93119,0.6749,0.5,0.4817,-0.5499,1,0.70644,0.0625,0,0.22474,0.5,0.5,0.44949,1.1124,0,0.70644,0.0625,0.5,0.93119,0.6749,1,0.22474,0.5,0.5,0,-0.1124,1,0.70644,0.0625,0.5,0.4817,-0.5499,0.57322,0.3008,0.7072,0.57322,0.23198,0.7697,0.75,0.3008,0.7072,0.75,0.23198,0.7697,0.57322,0.19225,0.6615,0.57322,0.26107,0.599,0.75,0.19225,0.6615,0.75,0.26107,0.599,0.57322,0.19225,0.6615,0.57322,0.23198,0.7697,0.57322,0.26107,0.599,0.57322,0.3008,0.7072,0.75,0.26107,0.599,0.75,0.3008,0.7072,0.75,0.19225,0.6615,0.75,0.23198,0.7697,0.57322,0.26107,0.599,0.57322,0.3008,0.7072,0.75,0.26107,0.599,0.75,0.3008,0.7072,0.57322,0.23198,0.7697,0.57322,0.19225,0.6615,0.75,0.23198,0.7697,0.75,0.19225,0.6615,0.30806,0.33919,0.7806,0.30806,0.25318,0.8587,0.57322,0.33919,0.7806,0.57322,0.25318,0.8587,0.30806,0.15385,0.5881,0.30806,0.23987,0.51,0.57322,0.15385,0.5881,0.57322,0.23987,0.51,0.30806,0.15385,0.5881,0.30806,0.25318,0.8587,0.30806,0.23987,0.51,0.30806,0.33919,0.7806,0.57322,0.23987,0.51,0.57322,0.33919,0.7806,0.57322,0.15385,0.5881,0.57322,0.25318,0.8587,0.30806,0.23987,0.51,0.30806,0.33919,0.7806,0.57322,0.23987,0.51,0.57322,0.33919,0.7806,0.30806,0.25318,0.8587,0.30806,0.15385,0.5881,0.57322,0.25318,0.8587,0.57322,0.15385,0.5881],"uvs":[0.000244,0.547119,0.062256,0.547119,0.000244,0.577881,0.062256,0.577881,0.125244,0.547119,0.187256,0.547119,0.125244,0.577881,0.187256,0.577881,0.124756,0.546631,0.062744,0.546631,0.124756,0.484619,0.062744,0.484619,0.187256,0.484619,0.125244,0.484619,0.187256,0.546631,0.125244,0.546631,0.187744,0.547119,0.249756,0.547119,0.187744,0.577881,0.249756,0.577881,0.062744,0.547119,0.124756,0.547119,0.062744,0.577881,0.124756,0.577881,0.000244,0.547119,0.062256,0.547119,0.000244,0.577881,0.062256,0.577881,0.125244,0.547119,0.187256,0.547119,0.125244,0.577881,0.187256,0.577881,0.124756,0.546631,0.062744,0.546631,0.124756,0.484619,0.062744,0.484619,0.187256,0.484619,0.125244,0.484619,0.187256,0.546631,0.125244,0.546631,0.187744,0.547119,0.249756,0.547119,0.187744,0.577881,0.249756,0.577881,0.062744,0.547119,0.124756,0.547119,0.062744,0.577881,0.124756,0.577881,0.000244,0.547119,0.062256,0.547119,0.000244,0.577881,0.062256,0.577881,0.125244,0.547119,0.187256,0.547119,0.125244,0.577881,0.187256,0.577881,0.124756,0.546631,0.062744,0.546631,0.124756,0.484619,0.062744,0.484619,0.187256,0.484619,0.125244,0.484619,0.187256,0.546631,0.125244,0.546631,0.187744,0.547119,0.249756,0.547119,0.187744,0.577881,0.249756,0.577881,0.062744,0.547119,0.124756,0.547119,0.062744,0.577881,0.124756,0.577881,0.000244,0.547119,0.062256,0.547119,0.000244,0.577881,0.062256,0.577881,0.125244,0.547119,0.187256,0.547119,0.125244,0.577881,0.187256,0.577881,0.124756,0.546631,0.062744,0.546631,0.124756,0.484619,0.062744,0.484619,0.187256,0.484619,0.125244,0.484619,0.187256,0.546631,0.125244,0.546631,0.187744,0.547119,0.249756,0.547119,0.187744,0.577881,0.249756,0.577881,0.062744,0.547119,0.124756,0.547119,0.062744,0.577881,0.124756,0.577881,0.000244,0.250244,0.249756,0.250244,0.000244,0.468506,0.249756,0.468506,0.500244,0.250244,0.749756,0.250244,0.500244,0.468506,0.749756,0.468506,0.499756,0.249756,0.250244,0.249756,0.499756,0.000244,0.250244,0.000244,0.749756,0.000244,0.500244,0.000244,0.749756,0.249756,0.500244,0.249756,0.750244,0.250244,0.999756,0.250244,0.750244,0.468506,0.999756,0.468506,0.250244,0.250244,0.499756,0.250244,0.250244,0.468506,0.499756,0.468506,0.500244,0.515869,0.531006,0.515869,0.500244,0.577881,0.531006,0.577881,0.562744,0.515869,0.593506,0.515869,0.562744,0.577881,0.593506,0.577881,0.562256,0.515381,0.531494,0.515381,0.562256,0.484619,0.531494,0.484619,0.593506,0.484619,0.562744,0.484619,0.593506,0.515381,0.562744,0.515381,0.593994,0.515869,0.624756,0.515869,0.593994,0.577881,0.624756,0.577881,0.531494,0.515869,0.562256,0.515869,0.531494,0.577881,0.562256,0.577881,0.265869,0.515869,0.296631,0.515869,0.265869,0.609131,0.296631,0.609131,0.375244,0.515869,0.406006,0.515869,0.375244,0.609131,0.406006,0.609131,0.374756,0.515381,0.297119,0.515381,0.374756,0.484619,0.297119,0.484619,0.452881,0.484619,0.375244,0.484619,0.452881,0.515381,0.375244,0.515381,0.406494,0.515869,0.484131,0.515869,0.406494,0.609131,0.484131,0.609131,0.297119,0.515869,0.374756,0.515869,0.297119,0.609131,0.374756,0.609131],"indices":[0,2,1,2,3,1,8,10,9,10,11,9,16,18,17,18,19,17,24,26,25,26,27,25,32,34,33,34,35,33,40,42,41,42,43,41,48,50,49,50,51,49,56,58,57,58,59,57,64,66,65,66,67,65,72,74,73,74,75,73,80,82,81,82,83,81,88,90,89,90,91,89,96,98,97,98,99,97,104,106,105,106,107,105,112,114,113,114,115,113,120,122,121,122,123,121,128,130,129,130,131,129,140,142,141,142,143,141,144,146,145,146,147,145,152,154,153,154,155,153,164,166,165,166,167,165],"shades":[0.7,0.7,1,1,0.85,0.85,0.7,0.7,1,1,0.85,0.85,0.7,0.7,1,1,0.85,0.85,0.7,0.7,1,1,0.85,0.85,0.7,0.7,1,1,0.85,0.85,0.7,0.7,0.85,0.85,1,1,0.7,0.7,0.85,0.85,1,1]}')
+  54080: (rr, Wr, or) => {
+    or.d(Wr, {
+      d: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "clipPlaneVertex",
+      Vr = "#ifdef CLIPPLANE\nvertexOutputs.fClipDistance=dot(worldPos,uniforms.vClipPlane);\n#endif\n#ifdef CLIPPLANE2\nvertexOutputs.fClipDistance2=dot(worldPos,uniforms.vClipPlane2);\n#endif\n#ifdef CLIPPLANE3\nvertexOutputs.fClipDistance3=dot(worldPos,uniforms.vClipPlane3);\n#endif\n#ifdef CLIPPLANE4\nvertexOutputs.fClipDistance4=dot(worldPos,uniforms.vClipPlane4);\n#endif\n#ifdef CLIPPLANE5\nvertexOutputs.fClipDistance5=dot(worldPos,uniforms.vClipPlane5);\n#endif\n#ifdef CLIPPLANE6\nvertexOutputs.fClipDistance6=dot(worldPos,uniforms.vClipPlane6);\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
+    }
+  },
+  54059: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "clipPlaneVertexDeclaration",
+      Vr = "#ifdef CLIPPLANE\nuniform vClipPlane: vec4<f32>;varying fClipDistance: f32;\n#endif\n#ifdef CLIPPLANE2\nuniform vClipPlane2: vec4<f32>;varying fClipDistance2: f32;\n#endif\n#ifdef CLIPPLANE3\nuniform vClipPlane3: vec4<f32>;varying fClipDistance3: f32;\n#endif\n#ifdef CLIPPLANE4\nuniform vClipPlane4: vec4<f32>;varying fClipDistance4: f32;\n#endif\n#ifdef CLIPPLANE5\nuniform vClipPlane5: vec4<f32>;varying fClipDistance5: f32;\n#endif\n#ifdef CLIPPLANE6\nuniform vClipPlane6: vec4<f32>;varying fClipDistance6: f32;\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
+    }
+  },
+  54087: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "fogVertex",
+      Vr = "#ifdef FOG\n#ifdef SCENE_UBO\nvertexOutputs.vFogDistance=(scene.view*worldPos).xyz;\n#else\nvertexOutputs.vFogDistance=(uniforms.view*worldPos).xyz;\n#endif\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
+    }
+  },
+  54061: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "fogVertexDeclaration",
+      Vr = "#ifdef FOG\nvarying vFogDistance: vec3f;\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
+    }
+  },
+  54063: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "logDepthDeclaration",
+      Vr = "#ifdef LOGARITHMICDEPTH\nuniform logarithmicDepthConstant: f32;varying vFragmentDepth: f32;\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
+    }
+  },
+  54098: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "logDepthVertex",
+      Vr = "#ifdef LOGARITHMICDEPTH\nvertexOutputs.vFragmentDepth=1.0+vertexOutputs.position.w;vertexOutputs.position.z=log2(max(0.000001,vertexOutputs.vFragmentDepth))*uniforms.logarithmicDepthConstant;\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
+    }
+  },
+  66426: (rr, Wr, or) => {
+    or.r(Wr), or.d(Wr, {
+      particlesVertexShaderWGSL: () => Er
+    });
+    var mr = or(41233),
+      xr = or(54059),
+      Vr = or(54061),
+      Zr = or(54063),
+      dr = or(54080),
+      Rr = or(54087),
+      gr = or(54098);
+    const Xr = "particlesVertexShader",
+      nr = "attribute position: vec3f;attribute color: vec4f;attribute angle: f32;attribute size: vec2f;\n#ifdef ANIMATESHEET\nattribute cellIndex: f32;\n#endif\n#ifndef BILLBOARD\nattribute direction: vec3f;\n#endif\n#ifdef BILLBOARDSTRETCHED\nattribute direction: vec3f;\n#endif\n#ifdef RAMPGRADIENT\nattribute remapData: vec4f;\n#endif\nattribute offset: vec2f;uniform view: mat4x4f;uniform projection: mat4x4f;uniform translationPivot: vec2f;\n#ifdef PREPASS\nuniform cameraInfo: vec2f;\n#if defined(LOCAL) && defined(PREPASS_LOCAL_POSITION)\nuniform inverseEmitterWM: mat4x4f;uniform geometryWorldOffset: vec3f;\n#endif\n#ifdef PREPASS_POSITION\nvarying vGeometryPositionW: vec3f;\n#endif\n#ifdef PREPASS_WORLD_NORMAL\nvarying vGeometryNormalW: vec3f;\n#endif\n#ifdef PREPASS_NORMAL\nvarying vGeometryNormalV: vec3f;\n#endif\n#ifdef PREPASS_LOCAL_POSITION\nvarying vPosition: vec3f;\n#endif\n#ifdef PREPASS_DEPTH\nvarying vViewPos: vec3f;\n#endif\n#ifdef PREPASS_NORMALIZED_VIEW_DEPTH\nvarying vNormViewDepth: f32;\n#endif\n#endif\n#ifdef ANIMATESHEET\nuniform particlesInfos: vec3f; \n#endif\nvarying vUV: vec2f;varying vColor: vec4f;\n#ifdef POSITIONW_AS_VARYING\nvarying vPositionW: vec3f;\n#endif\n#ifdef RAMPGRADIENT\nvarying remapRanges: vec4f;\n#endif\n#if defined(BILLBOARD) && !defined(BILLBOARDY) && !defined(BILLBOARDSTRETCHED)\nuniform invView: mat4x4f;\n#endif\n#include<clipPlaneVertexDeclaration>\n#include<fogVertexDeclaration>\n#include<logDepthDeclaration>\n#ifdef BILLBOARD\nuniform eyePosition: vec3f;\n#endif\nfn rotate(yaxis: vec3f,rotatedCorner: vec3f)->vec3f {var xaxis: vec3f=normalize(cross( vec3f(0.,1.0,0.),yaxis));var zaxis: vec3f=normalize(cross(yaxis,xaxis));var row0: vec3f= vec3f(xaxis.x,xaxis.y,xaxis.z);var row1: vec3f= vec3f(yaxis.x,yaxis.y,yaxis.z);var row2: vec3f= vec3f(zaxis.x,zaxis.y,zaxis.z);var rotMatrix: mat3x3f= mat3x3f(row0,row1,row2);var alignedCorner: vec3f=rotMatrix*rotatedCorner;return vertexInputs.position+alignedCorner;}\n#ifdef BILLBOARDSTRETCHED\nfn rotateAlign(toCamera: vec3f,rotatedCorner: vec3f)->vec3f {var normalizedToCamera: vec3f=normalize(toCamera);var normalizedCrossDirToCamera: vec3f=normalize(cross(normalize(vertexInputs.direction),normalizedToCamera));var row0: vec3f= vec3f(normalizedCrossDirToCamera.x,normalizedCrossDirToCamera.y,normalizedCrossDirToCamera.z);var row2: vec3f= vec3f(normalizedToCamera.x,normalizedToCamera.y,normalizedToCamera.z);\n#ifdef BILLBOARDSTRETCHED_LOCAL\nvar row1: vec3f=normalize(vertexInputs.direction);\n#else\nvar crossProduct: vec3f=normalize(cross(normalizedToCamera,normalizedCrossDirToCamera));var row1: vec3f= vec3f(crossProduct.x,crossProduct.y,crossProduct.z);\n#endif\nvar rotMatrix: mat3x3f= mat3x3f(row0,row1,row2);var alignedCorner: vec3f=rotMatrix*rotatedCorner;return vertexInputs.position+alignedCorner;}\nfn stretchedNormal(toCamera: vec3f,stretchDirection: vec3f)->vec3f {let normalizedToCamera: vec3f=normalize(toCamera);let normalizedCrossDirToCamera: vec3f=normalize(cross(normalize(stretchDirection),normalizedToCamera));\n#ifdef BILLBOARDSTRETCHED_LOCAL\nlet row1: vec3f=normalize(stretchDirection);\n#else\nlet row1: vec3f=normalize(cross(normalizedToCamera,normalizedCrossDirToCamera));\n#endif\nreturn normalize(cross(normalizedCrossDirToCamera,row1));}\n#endif\n#define CUSTOM_VERTEX_DEFINITIONS\n@vertex\nfn main(input : VertexInputs)->FragmentInputs {\n#define CUSTOM_VERTEX_MAIN_BEGIN\nvar cornerPos: vec2f;var vPositionW: vec3f;\n#ifdef PREPASS\nvar geometryNormalW: vec3f;\n#endif\ncornerPos=( vec2f(vertexInputs.offset.x-0.5,vertexInputs.offset.y -0.5)-uniforms.translationPivot)*vertexInputs.size;\n#ifdef BILLBOARD\nvar rotatedCorner: vec3f;\n#ifdef BILLBOARDY\nrotatedCorner.x=cornerPos.x*cos(vertexInputs.angle)-cornerPos.y*sin(vertexInputs.angle)+uniforms.translationPivot.x;rotatedCorner.z=cornerPos.x*sin(vertexInputs.angle)+cornerPos.y*cos(vertexInputs.angle)+uniforms.translationPivot.y;rotatedCorner.y=0.;var yaxis: vec3f=vertexInputs.position-uniforms.eyePosition;yaxis.y=0.;vPositionW=rotate(normalize(yaxis),rotatedCorner);\n#ifdef PREPASS\ngeometryNormalW=normalize(yaxis);\n#endif\nvar viewPos: vec3f=(uniforms.view* vec4f(vPositionW,1.0)).xyz;\n#elif defined(BILLBOARDSTRETCHED)\nrotatedCorner.x=cornerPos.x*cos(vertexInputs.angle)-cornerPos.y*sin(vertexInputs.angle)+uniforms.translationPivot.x;rotatedCorner.y=cornerPos.x*sin(vertexInputs.angle)+cornerPos.y*cos(vertexInputs.angle)+uniforms.translationPivot.y;rotatedCorner.z=0.;var toCamera: vec3f=vertexInputs.position-uniforms.eyePosition;vPositionW=rotateAlign(toCamera,rotatedCorner);\n#ifdef PREPASS\ngeometryNormalW=stretchedNormal(toCamera,vertexInputs.direction);\n#endif\nvar viewPos: vec3f=(uniforms.view* vec4f(vPositionW,1.0)).xyz;\n#else\nrotatedCorner.x=cornerPos.x*cos(vertexInputs.angle)-cornerPos.y*sin(vertexInputs.angle)+uniforms.translationPivot.x;rotatedCorner.y=cornerPos.x*sin(vertexInputs.angle)+cornerPos.y*cos(vertexInputs.angle)+uniforms.translationPivot.y;rotatedCorner.z=0.;var viewPos: vec3f=(uniforms.view* vec4f(vertexInputs.position,1.0)).xyz+rotatedCorner;vPositionW=(uniforms.invView* vec4f(viewPos,1)).xyz;\n#ifdef PREPASS\ngeometryNormalW=normalize((uniforms.invView*vec4f(0.0,0.0,1.0,0.0)).xyz);\n#endif\n#endif\n#ifdef RAMPGRADIENT\nvertexOutputs.remapRanges=vertexInputs.remapData;\n#endif\nvertexOutputs.position=uniforms.projection* vec4f(viewPos,1.0);\n#else\nvar rotatedCorner: vec3f;rotatedCorner.x=cornerPos.x*cos(vertexInputs.angle)-cornerPos.y*sin(vertexInputs.angle)+uniforms.translationPivot.x;rotatedCorner.z=cornerPos.x*sin(vertexInputs.angle)+cornerPos.y*cos(vertexInputs.angle)+uniforms.translationPivot.y;rotatedCorner.y=0.;var yaxis: vec3f=normalize(vertexInputs.direction);vPositionW=rotate(yaxis,rotatedCorner);\n#ifdef PREPASS\ngeometryNormalW=yaxis;\n#endif\nvertexOutputs.position=uniforms.projection*uniforms.view* vec4f(vPositionW,1.0);\n#endif\nvertexOutputs.vColor=vertexInputs.color;\n#ifdef ANIMATESHEET\nvar rowOffset: f32=floor(vertexInputs.cellIndex*uniforms.particlesInfos.z);var columnOffset: f32=vertexInputs.cellIndex-rowOffset/uniforms.particlesInfos.z;var uvScale: vec2f=uniforms.particlesInfos.xy;var uvOffset: vec2f= vec2f(vertexInputs.offset.x ,1.0-vertexInputs.offset.y);vertexOutputs.vUV=(uvOffset+ vec2f(columnOffset,rowOffset))*uvScale;\n#else\nvertexOutputs.vUV=vertexInputs.offset;\n#endif\n#if defined(CLIPPLANE) || defined(CLIPPLANE2) || defined(CLIPPLANE3) || defined(CLIPPLANE4) || defined(CLIPPLANE5) || defined(CLIPPLANE6) || defined(FOG)\nvar worldPos: vec4f= vec4f(vPositionW,1.0);\n#endif\n#ifdef POSITIONW_AS_VARYING\nvertexOutputs.vPositionW=vPositionW;\n#endif\n#include<clipPlaneVertex>\n#include<fogVertex>\n#include<logDepthVertex>\n#ifdef PREPASS\nlet geometryViewPosition: vec4f=uniforms.view*vec4f(vPositionW,1.0);\n#if defined(PREPASS_NORMAL) || defined(PREPASS_WORLD_NORMAL)\nvar geometryNormalV=normalize((uniforms.view*vec4f(geometryNormalW,0.0)).xyz);let geometryViewDirection=select(vec3f(0.0,0.0,geometryViewPosition.z),geometryViewPosition.xyz,uniforms.projection[3][3]==0.0);if (dot(geometryNormalV,geometryViewDirection)>0.0) {geometryNormalV=-geometryNormalV;geometryNormalW=-geometryNormalW;}\n#endif\n#ifdef PREPASS_POSITION\nvertexOutputs.vGeometryPositionW=vPositionW;\n#endif\n#ifdef PREPASS_WORLD_NORMAL\nvertexOutputs.vGeometryNormalW=normalize(geometryNormalW);\n#endif\n#ifdef PREPASS_NORMAL\nvertexOutputs.vGeometryNormalV=geometryNormalV;\n#endif\n#ifdef PREPASS_LOCAL_POSITION\n#ifdef LOCAL\nvar geometryRenderPosition=vPositionW;\n#if defined(BILLBOARD) && !defined(BILLBOARDY) && !defined(BILLBOARDSTRETCHED)\ngeometryRenderPosition=vertexInputs.position+(uniforms.invView*vec4f(rotatedCorner,0.0)).xyz;\n#endif\nvertexOutputs.vPosition=(uniforms.inverseEmitterWM*vec4f(geometryRenderPosition-uniforms.geometryWorldOffset,1.0)).xyz;\n#else\nvertexOutputs.vPosition=vPositionW;\n#endif\n#endif\n#ifdef PREPASS_DEPTH\nvertexOutputs.vViewPos=geometryViewPosition.xyz;\n#endif\n#ifdef PREPASS_NORMALIZED_VIEW_DEPTH\nvertexOutputs.vNormViewDepth=(geometryViewPosition.z-uniforms.cameraInfo.x)/(uniforms.cameraInfo.y-uniforms.cameraInfo.x);\n#endif\n#endif\n#define CUSTOM_VERTEX_MAIN_END\n}";
+    mr.b.ShadersStoreWGSL[Xr] || (mr.b.ShadersStoreWGSL[Xr] = nr);
+    const Sr = [xr.e, Vr.e, Zr.e, dr.d, Rr.b, gr.b];
+    for (const Br of Sr) mr.b.IncludesShadersStoreWGSL[Br.name] || (mr.b.IncludesShadersStoreWGSL[Br.name] = Br.shader);
+    const Er = {
+      name: Xr,
+      shader: nr
+    }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const rr in modules) Object.freeze(modules[rr]);

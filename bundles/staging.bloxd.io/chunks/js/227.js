@@ -1,210 +1,40 @@
 export const id = 227;
 export const ids = [227];
 export const modules = {
-  11842: (ss, ws, Gs) => {
-    Gs.r(ws), Gs.d(ws, {
-      openRankBenefitPopup: () => Ls
+  11683: (rr, Wr, or) => {
+    or.r(Wr), or.d(Wr, {
+      pageBody: () => mr
     });
-    var us = Gs(1294),
-      ns = Gs.n(us),
-      cs = Gs(67),
-      Es = Gs(3813),
-      Ks = Gs(4306),
-      bs = Gs(669),
-      os = Gs(1862),
-      Zs = Gs(1781),
-      Us = Gs(2399),
-      Ps = Gs(4407),
-      xs = Gs(1490),
-      qs = Gs(1389),
-      ks = Gs(1618),
-      Qs = Gs(4230),
-      Ms = Gs(1622),
-      ls = Gs(4308),
-      Cs = Gs(3850),
-      ms = Gs(1733),
-      gs = Gs(1311),
-      rs = Gs(4698),
-      Ds = Gs(4652),
-      ys = Gs(2396),
-      Fs = Gs(2467),
-      zs = Gs(3630),
-      Os = Gs(4397),
-      Is = Gs(4402),
-      es = Gs(11850),
-      Bs = Gs(2335),
-      Hs = Gs(5026);
-    let Ts = null;
-    var hs = Gs(1481);
-    let Ss = null;
-    const ts = 4,
-      Rs = "rankBenefitBuy";
-    let Ws = !1;
-
-    function Vs(ss) {
-      var ws, Gs;
-      let {
-        popup: us,
-        closePopup: es
-      } = ss;
-      const {
-        t: Bs
-      } = (0, qs.B)(), {
-        userContext: Hs
-      } = (0, gs.d)(), Ts = (0, ys.g)(), Ss = Hs.getPlayerRanks().includes(bs.e.rank), Vs = (0, cs.useRef)(Ss), [Ls, ps] = (0, cs.useState)(Us.subscriptionsSold), vs = Ts && (0, Us.subscriptionsSold)() && Ls, Ys = null !== (ws = us.noteKey) && void 0 !== ws ? ws : Ts ? function(ss) {
-        return "homes" !== ss.benefit ? null : "rankBenefit:homeLockedTitle" === ss.titleKey ? "rankBenefit:homeLockedHint" : ss.lapsed ? "rankBenefit:homesOverHint" : "rankBenefit:homesHint"
-      }(us) : null, as = Ts && (0, os.d)(bs.e.id, Date.now()), fs = `rankBenefitPopup:${us.benefit}`, Ns = Ts ? vs || !as ? "cancel" : "content" : "confirm";
-
-      function Xs() {
-        Ws ? es() : ((0, xs.x)(Rs), es(), async function(ss, ws) {
-          Ws = !0;
-          try {
-            const Gs = Es.k.id,
-              us = await (0, ls.h)(Gs, null, ss, ws);
-            if (!us) return;
-            const ns = await Qs.premiumCurrencyWalletStore.purchase(Gs, null, us, ws);
-            if (null !== ns) return ns === Ks.c.rankTierNotSold && (0, Os.d)(Gs), void ks.NotificationProvider.showAlertPopup({
-              title: ns,
-              confirmText: "general:ok",
-              unlockPointerKey: "rankBenefitBuyFailed"
-            });
-            (0, Zs.reportAnalyticsClick)({
-              id: "store.purchase_done",
-              value: "self:superRank"
-            }), (0, Is.e)(Gs)
-          } finally {
-            Ws = !1, (0, xs.t)(Rs)
-          }
-        }(((ss, ws) => {
-          (0, zs.s)(us.benefit, "rankBenefitPopup"), (0, Ps.h)(ss, ws)
-        }), fs))
-      }
-      return (0, cs.useEffect)((() => {
-        Ss && !Vs.current && es(), Vs.current = Ss
-      }), [Ss, es]), (0, hs.jsxs)(Ms.g, {
-        className: "RankBenefitPopup",
-        title: us.titleKey,
-        subtitle: Ts ? us.textKey : null !== (Gs = us.textKeyNoPurchase) && void 0 !== Gs ? Gs : us.textKey,
-        textOpts: {
-          title: us.params,
-          subtitle: us.params
-        },
-        confirm: Ts ? void 0 : {
-          text: "general:ok",
-          onClick: es
-        },
-        padStartsOn: Ns,
-        cancel: Ts ? {
-          text: "rankBenefit:notNow",
-          onClick: es
-        } : void 0,
-        footer: Ts && (0, hs.jsx)("button", {
-          type: "button",
-          className: "RankBenefitPopupAllBenefits",
-          onClick: () => {
-            es(), (0, zs.s)(us.benefit, "rankBenefitPopup")
-          },
-          children: Bs("rankBenefit:seeAllBenefits")
-        }),
-        children: [(0, hs.jsx)(Fs.d, {
-          className: "RankBenefitPopupLogo"
-        }), us.details && (0, hs.jsx)("ul", {
-          className: ns()("RankBenefitPopupDetails", {
-            RankBenefitPopupDetailsColumns: us.details.length > ts
-          }),
-          children: us.details.map((ss => (0, hs.jsx)("li", {
-            children: ss
-          }, ss)))
-        }), Ys && (0, hs.jsx)("p", {
-          className: "RankBenefitPopupNote",
-          children: Bs(Ys, us.params)
-        }), Ts && (0, hs.jsxs)("div", {
-          className: "RankBenefitPopupSubscribe",
-          children: [(0, hs.jsx)(rs.c, {
-            onOfferedChange: ps,
-            gold: !0,
-            source: fs
-          }), as && vs && (0, hs.jsx)("div", {
-            className: "RankBenefitPopupOneOff",
-            children: (0, hs.jsx)(Ds.d, {
-              days: Es.k.product.days,
-              price: Es.k.price,
-              onClick: Xs
-            })
-          }), as && !vs && (0, hs.jsx)("div", {
-            className: "StoreCta RankBenefitPopupBuy",
-            children: (0, hs.jsxs)(ms.k, {
-              padDefaultFocus: "content" === Ns,
-              touchPressOn: "pointerup",
-              analyticsClick: {
-                id: "store.buy",
-                value: "superRank"
-              },
-              onClick: Xs,
-              children: [(0, hs.jsx)("span", {
-                className: "StoreCtaLabel",
-                children: Bs("store:buyDays", {
-                  days: Es.k.product.days
-                })
-              }), (0, hs.jsxs)("span", {
-                className: "StoreCtaPrice",
-                children: ["\xb7", (0, hs.jsx)(Cs.d, {
-                  amount: Es.k.price
-                })]
-              })]
-            })
-          })]
-        })]
-      })
-    }
-
-    function Ls(ss) {
-      const ws = function(ss, ws, Gs) {
-        return null !== ws || ss.onlyWhereSold && !Gs() ? void 0 !== ss.limitLine && ws !== ss.benefit ? {
-          kind: "line",
-          line: ss.limitLine
-        } : {
-          kind: "drop"
-        } : {
-          kind: "open"
-        }
-      }(ss, Ss, ys.e);
-      if ("open" !== ws.kind) return void("line" === ws.kind && function(ss) {
-        var ws;
-        Hs.b.addMessage({
-          content: [ss]
-        });
-        const Gs = null !== (ws = Bs.e.get("middleTextLower")) && void 0 !== ws ? ws : "";
-        let us = Gs;
-        null !== Ts && (clearTimeout(Ts.timer), Gs === Ts.line && (us = Ts.replaced)), Bs.e.apply({
-          middleTextLower: ss
-        });
-        const ns = setTimeout((() => {
-          Ts = null, Bs.e.get("middleTextLower") === ss && Bs.e.apply({
-            middleTextLower: us
-          })
-        }), es.f);
-        Ts = {
-          line: ss,
-          replaced: us,
-          timer: ns
-        }
-      }(ws.line));
-      Ss = ss.benefit, (0, Zs.reportAnalyticsClick)({
-        id: "rank_benefit.shown",
-        value: ss.benefit
-      });
-      ks.NotificationProvider.showCustomPopup({
-        body: ws => (0, hs.jsx)(Vs, {
-          popup: ss,
-          closePopup: ws
-        }),
-        unlockPointerKey: "rankBenefitPopup"
-      }).getResult().finally((() => {
-        Ss = null
-      }))
+    const mr = {
+      whatIs: ["Can your team last 99 nights of darkness? Bloxd Escape the Forest is a co-op horror survival game for teams of up to 6, and you can jump in for free straight from your browser. Make camp, keep the fire going, search for the missing children and watch out for whatever comes out after sunset. Get through all 99 nights, then find your way out."],
+      howToPlay: ["Your team starts around the campfire. During the day you'll gather wood, hunt Pigs and Cows for meat and explore the landmarks dotted around the forest. Throw fuel into the fire to level it up. Each new level unlocks crafting recipes and helps you find the lost kids. Bring back Monster Hearts to push the fire even higher.", 'When "Night Approaches" pops up, head back to camp. Monsters are scared of fire, but some nights the Horde attacks, the Monster wakes up or the Warper rises. If you go down, a teammate can revive you with a Revive Splash Potion.', "Every lost kid you find adds days to your count, which gets you closer to 99. Do quests for the Travelling Trader, then follow Maverick the wizard's guidance to the frozen forest. Collect the portal keystones, open the portal and send the kids home."],
+      features: ["Co-op with Up to 6 Players", "Survive 99 Nights, Then See How Much Longer You Can Last", "Level Up the Campfire to Unlock New Recipes", "Rescue the Lost Kids and Send Them Home", "Quests from the Travelling Trader and Maverick the Wizard", "Explore Landmarks like the Graveyard, Frozen Lagoon, Molten Gorge and Mount Doomrock", "Night Attacks from the Horde, the Monster and the Warper", "Revive Teammates and Repair the Respawn Pod", "Show Your Best Score on Your Nametag and Earn Aura XP", "Inferno Mode with a Day Multiplier"],
+      tips: ["Keep the fire fuelled. It's your best protection at night", "Cook Raw Morsels and Steak on the fire before you eat them", 'Get back to camp as soon as you see "Night Approaches"', "Bring Monster Hearts to the fire to reach the higher levels", "Place your Radar near the fire", "Throw a Decoy to distract monsters, or throw an Invisibility Potion to hide", "Fire a Call for Help flare if you go down", "Bring armour, ideally enchanted, before you go hunting for portal keystones"],
+      similarGames: ["horrorHotel", "containmentBreach", "classic_survivalDayNight", "backrooms"],
+      faq: [{
+        question: "What is Bloxd Escape the Forest?",
+        answer: "A co-op horror survival mode for up to 6 players. You team up, survive 99 nights, rescue the lost kids and send them home through the portal."
+      }, {
+        question: "In Escape the Forest, how do you survive 99 nights?",
+        answer: "Keep the campfire fuelled and stay close to it at night, because monsters are scared of fire. Level the fire up, cook your food and stick with your team."
+      }, {
+        question: "How many players can team up in Escape the Forest?",
+        answer: "Up to 6 in each game, and others can join to spectate."
+      }, {
+        question: "Where are the lost kids?",
+        answer: "Out in the forest. Level up your fire to find more of them, then go searching. Every kid you find adds to your day count."
+      }, {
+        question: "What happens if you go down?",
+        answer: "A teammate can revive you with a Revive Splash Potion. You can fire a Call for Help flare too, and the Respawn Pod can bring back players who die."
+      }, {
+        question: "How do you escape the forest?",
+        answer: "Follow Maverick the wizard's guidance to the frozen forest, collect the portal keystones, open the portal and send the kids home."
+      }, {
+        question: "Is there anything after night 99?",
+        answer: "You've beaten the challenge by then, but how much longer can you survive? Your best number of nights survived shows on your nametag."
+      }]
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const rr in modules) Object.freeze(modules[rr]);

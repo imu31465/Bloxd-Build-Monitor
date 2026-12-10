@@ -1,308 +1,307 @@
 export const id = 254;
 export const ids = [254];
 export const modules = {
-  39601: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      b: () => Ds,
-      f: () => ys,
-      i: () => zs,
-      m: () => Fs
+  39577: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Qr,
+      h: () => Fr,
+      i: () => Cr
     });
-    var us = Gs(39585),
-      ns = Gs(5800),
-      cs = Gs(39604),
-      Es = Gs(5810);
-    const Ks = new(Gs(39607).d)(new URL(Gs.p + Gs.u(43), Gs.b), {
+    var mr = or(39570),
+      xr = or(5793),
+      Vr = or(39586),
+      Zr = or(5804);
+    const dr = new(or(39592).e)(new URL(or.p + or.u(44), or.b), {
       name: "figurePictureWorker",
       type: "module"
     });
-    var bs = Gs(1145),
-      os = Gs(100);
-    const Zs = 3e4,
-      Us = 1e4;
-    let Ps = null,
-      xs = !1,
-      qs = 0;
-    const ks = new Map;
-    const Qs = !1;
+    var Rr = or(1079),
+      gr = or(103);
+    const Xr = 3e4,
+      nr = 1e4;
+    let Sr = null,
+      Er = !1,
+      Br = 0;
+    const Nr = new Map;
+    const Ur = !1;
 
-    function Ms() {
-      return !xs && "undefined" !== typeof Worker && "undefined" !== typeof OffscreenCanvas && "function" === typeof OffscreenCanvas.prototype.convertToBlob && "function" === typeof createImageBitmap && "undefined" !== typeof FileReader && !(0, os.isWebKit)()
+    function zr() {
+      return !Er && "undefined" !== typeof Worker && "undefined" !== typeof OffscreenCanvas && "function" === typeof OffscreenCanvas.prototype.convertToBlob && "function" === typeof createImageBitmap && "undefined" !== typeof FileReader && !(0, gr.isWebKit)()
     }
 
-    function ls(ss) {
-      var ws;
-      xs || console.warn(`[loading-character] pictures are taken on the page, as their worker ${ss}`), xs = !0, null === (ws = Ps) || void 0 === ws || ws.then((ss => {
-        ss.terminate()
-      }), (() => {})), Ps = null;
-      for (const Gs of ks.values()) Gs("failed");
-      ks.clear()
+    function Dr(rr) {
+      var Wr;
+      Er || console.warn(`[loading-character] pictures are taken on the page, as their worker ${rr}`), Er = !0, null === (Wr = Sr) || void 0 === Wr || Wr.then((rr => {
+        rr.terminate()
+      }), (() => {})), Sr = null;
+      for (const or of Nr.values()) or("failed");
+      Nr.clear()
     }
 
-    function Cs() {
-      return Ps ??= (async () => {
-        const ss = await async function() {
-          return await Ks.ready(), Ks.start()
-        }(), ws = new Promise(((ws, Gs) => {
-          ss.onmessage = Gs => {
-            var us;
+    function pr() {
+      return Sr ??= (async () => {
+        const rr = await async function() {
+          return await dr.ready(), dr.start()
+        }(), Wr = new Promise(((Wr, or) => {
+          rr.onmessage = or => {
+            var mr;
             let {
-              data: ns
-            } = Gs;
-            "started" !== ns.type ? "failed" !== ns.type ? (null === (us = ks.get(ns.id)) || void 0 === us || us(ns.url), ks.delete(ns.id)) : ls(`failed a picture (${ns.message})`) : ws(ss)
-          }, ss.onerror = ss => {
-            ss.preventDefault();
-            const ws = ss.message || "its script did not load or run";
-            ls(`stopped (${ws})`), Gs(new Error(ws))
+              data: xr
+            } = or;
+            "started" !== xr.type ? "failed" !== xr.type ? (null === (mr = Nr.get(xr.id)) || void 0 === mr || mr(xr.url), Nr.delete(xr.id)) : Dr(`failed a picture (${xr.message})`) : Wr(rr)
+          }, rr.onerror = rr => {
+            rr.preventDefault();
+            const Wr = rr.message || "its script did not load or run";
+            Dr(`stopped (${Wr})`), or(new Error(Wr))
           }
         }));
-        return (0, bs.l)(ws, Zs, `did not start in ${Zs/1e3} s`).catch((ws => {
-          throw ss.terminate(), ws
+        return (0, Rr.k)(Wr, Xr, `did not start in ${Xr/1e3} s`).catch((Wr => {
+          throw rr.terminate(), Wr
         }))
-      })(), Ps
+      })(), Sr
     }
-    const ms = 480,
-      gs = {
+    const Kr = 480,
+      Lr = {
         page: "bloxd-figure-picture-page",
         snapshot: "bloxd-figure-picture-snapshot",
         worker: "bloxd-figure-picture-worker",
         keep: "bloxd-figure-picture-keep"
       };
 
-    function rs(ss, ws) {
+    function lr(rr, Wr) {
       try {
-        performance.measure(ss, {
-          start: ws,
+        performance.measure(rr, {
+          start: Wr,
           end: performance.now()
         })
       } catch {}
     }
 
-    function Ds(ss) {
-      const ws = Math.min(ss.width, Math.round(ss.height * ns.d));
+    function Qr(rr) {
+      const Wr = Math.min(rr.width, Math.round(rr.height * xr.f));
       return {
-        canvas: ss,
-        x: Math.round((ss.width - ws) / 2),
-        width: ws,
+        canvas: rr,
+        x: Math.round((rr.width - Wr) / 2),
+        width: Wr,
         y: 0,
-        height: ss.height
+        height: rr.height
       }
     }
 
-    function ys(ss, ws, Gs, ns) {
-      return new Promise((cs => {
-        let Ks = !1;
-        const Zs = ns => {
-          (0, us.c)((() => {
-            if (!ws() || !ss.isConnected) return void cs();
-            const us = Ds(ss),
-              Ps = Fs(us);
-            if (null === Ps) return void cs();
-            if ("Uo" === Gs.wanted(Ps.height)) return Gs.Uo(), void cs();
-            const ms = (0, Es.n)(),
-              ys = () => {
-                ns > 1 && ws() ? Zs(ns - 1) : cs()
+    function Fr(rr, Wr, or, xr) {
+      return new Promise((Vr => {
+        let dr = !1;
+        const Xr = xr => {
+          (0, mr.b)((() => {
+            if (!Wr() || !rr.isConnected) return void Vr();
+            const mr = Qr(rr),
+              Sr = ar(mr);
+            if (null === Sr) return void Vr();
+            if ("pn" === or.wanted(Sr.height)) return or.pn(), void Vr();
+            const Kr = (0, Zr.o)(),
+              Fr = () => {
+                xr > 1 && Wr() ? Xr(xr - 1) : Vr()
               },
-              Os = ss => {
-                const ws = performance.now();
-                Gs.taken(ss, Ps.height, ms), rs(gs.keep, ws)
+              Ar = rr => {
+                const Wr = performance.now();
+                or.taken(rr, Sr.height, Kr), lr(Lr.keep, Wr)
               },
-              Is = performance.now(),
-              es = !Ks && Qs && Ms() ? function(ss, ws) {
+              fr = performance.now(),
+              wr = !dr && Ur && zr() ? function(rr, Wr) {
                 const {
-                  canvas: Gs,
-                  x: us,
-                  width: ns
-                } = ss;
+                  canvas: or,
+                  x: mr,
+                  width: xr
+                } = rr;
                 try {
-                  if ((0, os.isBlink)()) {
-                    const ss = {
-                      resizeWidth: ws.width,
-                      resizeHeight: ws.height,
+                  if ((0, gr.isBlink)()) {
+                    const rr = {
+                      resizeWidth: Wr.width,
+                      resizeHeight: Wr.height,
                       resizeQuality: "low"
                     };
-                    return createImageBitmap(Gs, us, 0, ns, Gs.height, ss).then((ss => ({
-                      bitmap: ss,
+                    return createImageBitmap(or, mr, 0, xr, or.height, rr).then((rr => ({
+                      bitmap: rr,
                       crop: {
                         x: 0,
-                        width: ss.width
+                        width: rr.width
                       }
                     })))
                   }
-                  return createImageBitmap(Gs).then((ss => ({
-                    bitmap: ss,
+                  return createImageBitmap(or).then((rr => ({
+                    bitmap: rr,
                     crop: {
-                      x: us,
-                      width: ns
+                      x: mr,
+                      width: xr
                     }
                   })))
                 } catch {
                   return null
                 }
-              }(us, Ps) : null;
-            if (null === es) {
-              const ss = zs(us);
-              return rs(gs.page, Is), null === ss ? void ys() : (Os(ss), void cs())
+              }(mr, Sr) : null;
+            if (null === wr) {
+              const rr = Cr(mr);
+              return lr(Lr.page, fr), null === rr ? void Fr() : (Ar(rr), void Vr())
             }
-            rs(gs.snapshot, Is);
+            lr(Lr.snapshot, fr);
             (async () => {
-              let ss;
+              let rr;
               try {
-                ss = await es
+                rr = await wr
               } catch {
-                return Ks = !0, void ys()
+                return dr = !0, void Fr()
               }
-              const ws = await async function(ss, ws, Gs, us) {
-                let ns = null;
-                if (!xs) try {
-                  ns = await Cs()
-                } catch (Zs) {
-                  ls(`did not start (${String(Zs)})`)
+              const Wr = await async function(rr, Wr, or, mr) {
+                let xr = null;
+                if (!Er) try {
+                  xr = await pr()
+                } catch (Xr) {
+                  Dr(`did not start (${String(Xr)})`)
                 }
-                if (null === ns || xs) return ss.close(), "failed";
-                const cs = ++qs,
-                  Es = new Promise((ss => {
-                    ks.set(cs, ss)
+                if (null === xr || Er) return rr.close(), "failed";
+                const Vr = ++Br,
+                  Zr = new Promise((rr => {
+                    Nr.set(Vr, rr)
                   })),
-                  Ks = {
+                  dr = {
                     type: "picture",
-                    id: cs,
-                    bitmap: ss,
-                    crop: ws,
-                    width: Gs,
-                    height: us
+                    id: Vr,
+                    bitmap: rr,
+                    crop: Wr,
+                    width: or,
+                    height: mr
                   };
                 try {
-                  ns.postMessage(Ks, [ss])
-                } catch (Zs) {
-                  return ks.delete(cs), ss.close(), ls(`refused a picture (${String(Zs)})`), "failed"
+                  xr.postMessage(dr, [rr])
+                } catch (Xr) {
+                  return Nr.delete(Vr), rr.close(), Dr(`refused a picture (${String(Xr)})`), "failed"
                 }
-                const os = `did not answer in ${Us/1e3} s`;
-                return (0, bs.l)(Es, Us, os).catch((() => (ls(os), "failed")))
-              }(ss.bitmap, ss.crop, Ps.width, Ps.height).catch((() => "failed"));
-              rs(gs.worker, Is), null !== ws && "failed" !== ws ? (Os(ws), cs()) : ys()
+                const gr = `did not answer in ${nr/1e3} s`;
+                return (0, Rr.k)(Zr, nr, gr).catch((() => (Dr(gr), "failed")))
+              }(rr.bitmap, rr.crop, Sr.width, Sr.height).catch((() => "failed"));
+              lr(Lr.worker, fr), null !== Wr && "failed" !== Wr ? (Ar(Wr), Vr()) : Fr()
             })()
           }))
         };
-        Zs(ns)
+        Xr(xr)
       }))
     }
 
-    function Fs(ss) {
+    function ar(rr) {
       let {
-        width: ws,
-        height: Gs
-      } = ss;
-      if (ws <= 0 || Gs <= 0) return null;
-      const us = Math.min(1, ms / Gs);
+        width: Wr,
+        height: or
+      } = rr;
+      if (Wr <= 0 || or <= 0) return null;
+      const mr = Math.min(1, Kr / or);
       return {
-        width: Math.max(1, Math.round(ws * us)),
-        height: Math.max(1, Math.round(Gs * us))
+        width: Math.max(1, Math.round(Wr * mr)),
+        height: Math.max(1, Math.round(or * mr))
       }
     }
 
-    function zs(ss) {
-      const ws = Fs(ss);
-      if (null === ws) return null;
+    function Cr(rr) {
+      const Wr = ar(rr);
+      if (null === Wr) return null;
       const {
-        canvas: Gs,
-        x: us,
-        width: ns,
-        y: Es,
-        height: Ks
-      } = ss, bs = document.createElement("canvas");
-      bs.width = ws.width, bs.height = ws.height;
-      const os = bs.getContext("2d", {
+        canvas: or,
+        x: mr,
+        width: xr,
+        y: Zr,
+        height: dr
+      } = rr, Rr = document.createElement("canvas");
+      Rr.width = Wr.width, Rr.height = Wr.height;
+      const gr = Rr.getContext("2d", {
         willReadFrequently: !0
       });
-      return os ? (os.drawImage(Gs, us, Es, ns, Ks, 0, 0, bs.width, bs.height), (0, cs.c)(os.getImageData(0, 0, bs.width, bs.height).data) ? bs.toDataURL("image/webp", .85) : null) : null
+      return gr ? (gr.drawImage(or, mr, Zr, xr, dr, 0, 0, Rr.width, Rr.height), (0, Vr.c)(gr.getImageData(0, 0, Rr.width, Rr.height).data) ? Rr.toDataURL("image/webp", .85) : null) : null
     }
   },
-  39604: (ss, ws, Gs) => {
-    function us(ss) {
-      for (let ws = 3; ws < ss.length; ws += 4)
-        if (0 !== ss[ws]) return !0;
+  39586: (rr, Wr, or) => {
+    function mr(rr) {
+      for (let Wr = 3; Wr < rr.length; Wr += 4)
+        if (0 !== rr[Wr]) return !0;
       return !1
     }
-    Gs.d(ws, {
-      c: () => us
+    or.d(Wr, {
+      c: () => mr
     })
   },
-  37408: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      e: () => cs
+  37486: (rr, Wr, or) => {
+    or.d(Wr, {
+      c: () => Vr
     });
-    const us = {
+    const mr = {
         yaw: .61 * Math.PI,
         pitch: Math.PI / 2.05,
         radius: 30,
         target: [0, 0, 0]
       },
-      ns = {
-        ...us,
+      xr = {
+        ...mr,
         radius: 33,
         target: [0, 3.9, 0]
       },
-      cs = {
-        player: us,
-        store: ns,
+      Vr = {
+        player: mr,
+        store: xr,
         showcase: {
-          ...ns,
+          ...xr,
           target: [0, 1.9, 0]
         }
       }
   },
-  37401: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      c: () => cs,
-      d: () => os
+  37478: (rr, Wr, or) => {
+    or.d(Wr, {
+      c: () => Vr,
+      d: () => gr
     });
-    var us = Gs(1860),
-      ns = Gs(37408);
+    var mr = or(1856),
+      xr = or(37486);
 
-    function cs(ss) {
-      var ws;
+    function Vr(rr) {
+      var Wr;
       return {
-        ...ns.e.store,
-        yaw: ns.e.store.yaw + (null !== (ws = us.d[ss].previewYaw) && void 0 !== ws ? ws : 0)
+        ...xr.c.store,
+        yaw: xr.c.store.yaw + (null !== (Wr = mr.b[rr].previewYaw) && void 0 !== Wr ? Wr : 0)
       }
     }
 
-    function Es(ss, ws) {
-      ss instanceof Promise ? ss.then(ws).catch((ss => {
-        console.error("Couldn't open the preview", ss)
-      })) : ws(ss)
+    function Zr(rr, Wr) {
+      rr instanceof Promise ? rr.then(Wr).catch((rr => {
+        console.error("Couldn't open the preview", rr)
+      })) : Wr(rr)
     }
-    class Ks {
-      constructor(ss) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, Es(ss, (ss => {
-          this.closed ? ss.close() : (this.opened = ss, null !== this.size && ss.resize(this.size.width, this.size.height), null !== this.view && ss.show(this.view))
+    class dr {
+      constructor(rr) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, Zr(rr, (rr => {
+          this.closed ? rr.close() : (this.opened = rr, null !== this.size && rr.resize(this.size.width, this.size.height), null !== this.view && rr.show(this.view))
         }))
       }
-      show(ss) {
-        var ws;
-        this.view = ss, null === (ws = this.opened) || void 0 === ws || ws.show(ss)
+      show(rr) {
+        var Wr;
+        this.view = rr, null === (Wr = this.opened) || void 0 === Wr || Wr.show(rr)
       }
-      resize(ss, ws) {
-        var Gs;
+      resize(rr, Wr) {
+        var or;
         this.size = {
-          width: ss,
-          height: ws
-        }, null === (Gs = this.opened) || void 0 === Gs || Gs.resize(ss, ws)
+          width: rr,
+          height: Wr
+        }, null === (or = this.opened) || void 0 === or || or.resize(rr, Wr)
       }
       close() {
-        var ss;
-        this.closed = !0, null === (ss = this.opened) || void 0 === ss || ss.close(), this.opened = null
+        var rr;
+        this.closed = !0, null === (rr = this.opened) || void 0 === rr || rr.close(), this.opened = null
       }
     }
-    class bs {
-      constructor(ss) {
-        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.closed = !1, this.ready = Promise.resolve(ss).then((ss => ss.ready)), Es(ss, (ss => {
-          if (this.closed) ss.close();
+    class Rr {
+      constructor(rr) {
+        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.closed = !1, this.ready = Promise.resolve(rr).then((rr => rr.ready)), Zr(rr, (rr => {
+          if (this.closed) rr.close();
           else {
-            this.opened = ss, null !== this.size && ss.resize(...this.size);
-            for (const [ws, Gs] of this.cosmetics) ss.setCosmetic(ws, Gs);
-            null !== this.armour && ss.setArmour(this.armour), this.still && ss.setStill(!0), this.parked && ss.setParked(!0)
+            this.opened = rr, null !== this.size && rr.resize(...this.size);
+            for (const [Wr, or] of this.cosmetics) rr.setCosmetic(Wr, or);
+            null !== this.armour && rr.setArmour(this.armour), this.still && rr.setStill(!0), this.parked && rr.setParked(!0)
           }
         }))
       }
@@ -310,63 +309,63 @@ export const modules = {
         return this.opened.dev
       }
       isReady() {
-        var ss, ws;
-        return null !== (ss = null === (ws = this.opened) || void 0 === ws ? void 0 : ws.isReady()) && void 0 !== ss && ss
+        var rr, Wr;
+        return null !== (rr = null === (Wr = this.opened) || void 0 === Wr ? void 0 : Wr.isReady()) && void 0 !== rr && rr
       }
-      setCosmetic(ss, ws) {
-        var Gs;
-        this.cosmetics.set(ss, ws), null === (Gs = this.opened) || void 0 === Gs || Gs.setCosmetic(ss, ws)
+      setCosmetic(rr, Wr) {
+        var or;
+        this.cosmetics.set(rr, Wr), null === (or = this.opened) || void 0 === or || or.setCosmetic(rr, Wr)
       }
-      setNametag(ss) {
-        var ws;
-        null === (ws = this.opened) || void 0 === ws || ws.setNametag(ss)
+      setNametag(rr) {
+        var Wr;
+        null === (Wr = this.opened) || void 0 === Wr || Wr.setNametag(rr)
       }
-      playEmote(ss) {
-        var ws;
-        null === (ws = this.opened) || void 0 === ws || ws.playEmote(ss)
+      playEmote(rr) {
+        var Wr;
+        null === (Wr = this.opened) || void 0 === Wr || Wr.playEmote(rr)
       }
-      setArmour(ss) {
-        var ws;
-        this.armour = ss, null === (ws = this.opened) || void 0 === ws || ws.setArmour(ss)
+      setArmour(rr) {
+        var Wr;
+        this.armour = rr, null === (Wr = this.opened) || void 0 === Wr || Wr.setArmour(rr)
       }
-      setParked(ss) {
-        var ws;
-        this.parked = ss, null === (ws = this.opened) || void 0 === ws || ws.setParked(ss)
+      setParked(rr) {
+        var Wr;
+        this.parked = rr, null === (Wr = this.opened) || void 0 === Wr || Wr.setParked(rr)
       }
-      setStill(ss) {
-        var ws;
-        this.still = ss, null === (ws = this.opened) || void 0 === ws || ws.setStill(ss)
+      setStill(rr) {
+        var Wr;
+        this.still = rr, null === (Wr = this.opened) || void 0 === Wr || Wr.setStill(rr)
       }
-      setOrbit(ss) {
-        var ws;
-        null === (ws = this.opened) || void 0 === ws || ws.setOrbit(ss)
+      setOrbit(rr) {
+        var Wr;
+        null === (Wr = this.opened) || void 0 === Wr || Wr.setOrbit(rr)
       }
       resetCamera() {
-        var ss;
-        null === (ss = this.opened) || void 0 === ss || ss.resetCamera()
+        var rr;
+        null === (rr = this.opened) || void 0 === rr || rr.resetCamera()
       }
-      async untilDrawn(ss) {
-        var ws;
-        await this.ready, await (null === (ws = this.opened) || void 0 === ws ? void 0 : ws.untilDrawn(ss))
+      async untilDrawn(rr) {
+        var Wr;
+        await this.ready, await (null === (Wr = this.opened) || void 0 === Wr ? void 0 : Wr.untilDrawn(rr))
       }
       resize() {
-        for (var ss, ws = arguments.length, Gs = new Array(ws), us = 0; us < ws; us++) Gs[us] = arguments[us];
-        this.size = Gs, null === (ss = this.opened) || void 0 === ss || ss.resize(...Gs)
+        for (var rr, Wr = arguments.length, or = new Array(Wr), mr = 0; mr < Wr; mr++) or[mr] = arguments[mr];
+        this.size = or, null === (rr = this.opened) || void 0 === rr || rr.resize(...or)
       }
       close() {
-        var ss;
-        this.closed = !0, null === (ss = this.opened) || void 0 === ss || ss.close(), this.opened = null
+        var rr;
+        this.closed = !0, null === (rr = this.opened) || void 0 === rr || rr.close(), this.opened = null
       }
     }
-    const os = new class {
+    const gr = new class {
       constructor() {
         this.host = null, this.makeDefault = null
       }
-      setHost(ss) {
-        this.host = ss
+      setHost(rr) {
+        this.host = rr
       }
-      setDefaultHost(ss) {
-        this.makeDefault = ss
+      setDefaultHost(rr) {
+        this.makeDefault = rr
       }
       current() {
         if (null === this.host) {
@@ -375,14 +374,14 @@ export const modules = {
         }
         return this.host
       }
-      openMob(ss) {
-        return new Ks(this.current().openMob(ss))
+      openMob(rr) {
+        return new dr(this.current().openMob(rr))
       }
-      openPet(ss) {
-        return new Ks(this.current().openPet(ss))
+      openPet(rr) {
+        return new dr(this.current().openPet(rr))
       }
-      openMobLineup(ss) {
-        return new Ks(this.current().openMobLineup(ss))
+      openMobLineup(rr) {
+        return new dr(this.current().openMobLineup(rr))
       }
       client() {
         return this.current().client
@@ -390,151 +389,151 @@ export const modules = {
       sharesCharacter() {
         return !0 === this.current().sharesCharacter
       }
-      openCharacter(ss, ws) {
-        return new bs(this.current().openCharacter(ss, ws))
+      openCharacter(rr, Wr) {
+        return new Rr(this.current().openCharacter(rr, Wr))
       }
     }
   },
-  37396: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      e: () => us.c,
-      f: () => Es,
-      i: () => us.d
+  37476: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => mr.c,
+      f: () => Zr,
+      j: () => mr.d
     });
-    var us = Gs(37401);
-    class ns {
-      constructor(ss) {
-        this.load = ss, this.loaded = null, this.loading = null
+    var mr = or(37478);
+    class xr {
+      constructor(rr) {
+        this.load = rr, this.loaded = null, this.loading = null
       }
-      run(ss) {
-        return null !== this.loaded ? ss(this.loaded) : (this.loading ??= this.load().then((ss => (this.loaded = ss, ss)), (ss => {
-          throw this.loading = null, ss
-        })), this.loading.then(ss))
+      run(rr) {
+        return null !== this.loaded ? rr(this.loaded) : (this.loading ??= this.load().then((rr => (this.loaded = rr, rr)), (rr => {
+          throw this.loading = null, rr
+        })), this.loading.then(rr))
       }
     }
-    class cs {
+    class Vr {
       constructor() {
-        this.client = "js", this.sharesCharacter = !0, this.mobScene = new ns((() => Promise.all([Gs.e(94), Gs.e(127), Gs.e(305), Gs.e(304), Gs.e(328), Gs.e(329), Gs.e(98), Gs.e(95), Gs.e(99), Gs.e(326), Gs.e(96), Gs.e(97), Gs.e(336), Gs.e(330), Gs.e(335), Gs.e(333), Gs.e(325), Gs.e(354), Gs.e(301), Gs.e(316), Gs.e(331), Gs.e(334), Gs.e(101), Gs.e(289), Gs.e(292), Gs.e(125), Gs.e(229), Gs.e(146), Gs.e(100), Gs.e(191)]).then((() => Gs(45521))))), this.characterScene = new ns((() => Promise.all([Gs.e(94), Gs.e(127), Gs.e(305), Gs.e(304), Gs.e(328), Gs.e(329), Gs.e(98), Gs.e(95), Gs.e(99), Gs.e(326), Gs.e(96), Gs.e(97), Gs.e(336), Gs.e(330), Gs.e(335), Gs.e(333), Gs.e(180), Gs.e(325), Gs.e(354), Gs.e(301), Gs.e(316), Gs.e(331), Gs.e(334), Gs.e(101), Gs.e(251), Gs.e(289), Gs.e(292), Gs.e(280), Gs.e(125), Gs.e(229), Gs.e(146), Gs.e(100), Gs.e(317), Gs.e(190)]).then((() => Gs(45625)))))
+        this.client = "js", this.sharesCharacter = !0, this.mobScene = new xr((() => Promise.all([or.e(97), or.e(131), or.e(101), or.e(98), or.e(100), or.e(102), or.e(99), or.e(319), or.e(299), or.e(298), or.e(104), or.e(284), or.e(129), or.e(287), or.e(233), or.e(153), or.e(198), or.e(103), or.e(318), or.e(121), or.e(277)]).then((() => or(42472))))), this.characterScene = new xr((() => Promise.all([or.e(97), or.e(131), or.e(101), or.e(98), or.e(100), or.e(102), or.e(99), or.e(190), or.e(319), or.e(299), or.e(298), or.e(104), or.e(253), or.e(284), or.e(129), or.e(287), or.e(125), or.e(233), or.e(153), or.e(198), or.e(103), or.e(318), or.e(121), or.e(197)]).then((() => or(43432)))))
       }
-      openMob(ss) {
-        return this.mobScene.run((ws => ws.openMobPreview(ss)))
+      openMob(rr) {
+        return this.mobScene.run((Wr => Wr.openMobPreview(rr)))
       }
-      openPet(ss) {
-        return this.mobScene.run((ws => ws.openPetPreview(ss)))
+      openPet(rr) {
+        return this.mobScene.run((Wr => Wr.openPetPreview(rr)))
       }
-      openMobLineup(ss) {
-        return this.mobScene.run((ws => ws.openMobLineupPreview(ss)))
+      openMobLineup(rr) {
+        return this.mobScene.run((Wr => Wr.openMobLineupPreview(rr)))
       }
-      openCharacter(ss, ws) {
-        return this.characterScene.run((Gs => Gs.openCharacterPreview(ss, ws)))
+      openCharacter(rr, Wr) {
+        return this.characterScene.run((or => or.openCharacterPreview(rr, Wr)))
       }
     }
 
-    function Es(ss) {
-      return us.d.openMobLineup(ss)
+    function Zr(rr) {
+      return mr.d.openMobLineup(rr)
     }
-    us.d.setDefaultHost((() => new cs))
+    mr.d.setDefaultHost((() => new Vr))
   },
-  39585: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      c: () => ls,
-      g: () => Us,
-      i: () => ks,
-      m: () => xs,
-      n: () => Ps,
-      r: () => Cs,
-      s: () => Qs,
-      u: () => Ms,
-      x: () => qs
+  39570: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Dr,
+      d: () => nr,
+      f: () => Nr,
+      g: () => Er,
+      k: () => Sr,
+      n: () => pr,
+      q: () => Ur,
+      t: () => zr,
+      x: () => Br
     });
-    const us = 30,
-      ns = 4;
-    let cs = 0,
-      Es = [],
-      Ks = !1,
-      bs = !1,
-      os = Number.NEGATIVE_INFINITY,
-      Zs = [];
+    const mr = 30,
+      xr = 4;
+    let Vr = 0,
+      Zr = [],
+      dr = !1,
+      Rr = !1,
+      gr = Number.NEGATIVE_INFINITY,
+      Xr = [];
 
-    function Us() {
-      0 === cs && (Ks = !1, bs = !1), cs++;
-      let ss = !1;
+    function nr() {
+      0 === Vr && (dr = !1, Rr = !1), Vr++;
+      let rr = !1;
       return () => {
-        ss || (ss = !0, cs--)
+        rr || (rr = !0, Vr--)
       }
     }
 
-    function Ps() {
-      let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : us;
-      cs + Es.length === 0 && (Ks = !1);
-      const ws = {
-        fps: ss
+    function Sr() {
+      let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : mr;
+      Vr + Zr.length === 0 && (dr = !1);
+      const Wr = {
+        fps: rr
       };
-      return Es.push(ws), () => {
-        const ss = Es.indexOf(ws);
-        ss >= 0 && Es.splice(ss, 1)
+      return Zr.push(Wr), () => {
+        const rr = Zr.indexOf(Wr);
+        rr >= 0 && Zr.splice(rr, 1)
       }
     }
 
-    function xs(ss) {
-      ss && (bs = !0)
+    function Er(rr) {
+      rr && (Rr = !0)
     }
 
-    function qs() {
-      return bs
+    function Br() {
+      return Rr
     }
 
-    function ks(ss) {
-      Ks = ss
+    function Nr(rr) {
+      dr = rr
     }
 
-    function Qs() {
-      return cs > 0
+    function Ur() {
+      return Vr > 0
     }
 
-    function Ms(ss) {
-      return !(cs + Es.length > 0 && (Ks || ss - os < 1e3 / Math.min(cs > 0 ? us : 1 / 0, ...Es.map((ss => ss.fps))) - ns)) && (os = ss, !0)
+    function zr(rr) {
+      return !(Vr + Zr.length > 0 && (dr || rr - gr < 1e3 / Math.min(Vr > 0 ? mr : 1 / 0, ...Zr.map((rr => rr.fps))) - xr)) && (gr = rr, !0)
     }
 
-    function ls(ss) {
-      return Zs.push(ss), () => {
-        Zs = Zs.filter((ws => ws !== ss))
+    function Dr(rr) {
+      return Xr.push(rr), () => {
+        Xr = Xr.filter((Wr => Wr !== rr))
       }
     }
 
-    function Cs() {
-      if (0 === Zs.length) return;
-      const ss = Zs;
-      Zs = [];
-      for (const Gs of ss) try {
-        Gs()
-      } catch (ws) {
-        console.warn("[bloxd-previews] an after-draw callback threw", ws)
+    function pr() {
+      if (0 === Xr.length) return;
+      const rr = Xr;
+      Xr = [];
+      for (const or of rr) try {
+        or()
+      } catch (Wr) {
+        console.warn("[bloxd-previews] an after-draw callback threw", Wr)
       }
     }
   },
-  39607: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      d: () => ns
+  39592: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => xr
     });
-    const us = {
-      wait: function(ss) {
-        return new Promise((ws => {
-          setTimeout(ws, ss)
+    const mr = {
+      wait: function(rr) {
+        return new Promise((Wr => {
+          setTimeout(Wr, rr)
         }))
       },
       stallMs: 2e4
     };
-    class ns {
-      constructor(ss) {
-        let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : us;
-        this.url = ss, this.options = ws, this.timing = Gs, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = ss
+    class xr {
+      constructor(rr) {
+        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : mr;
+        this.url = rr, this.options = Wr, this.timing = or, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = rr
       }
       ready() {
         if (null === this.fetched) {
-          const ss = new AbortController;
-          this.fetchAbort = ss, this.fetched = this.fetchWithRetries(ss.signal).then((ws => (this.fetchAbort === ss && (this.fetchAbort = null), ws)))
+          const rr = new AbortController;
+          this.fetchAbort = rr, this.fetched = this.fetchWithRetries(rr.signal).then((Wr => (this.fetchAbort === rr && (this.fetchAbort = null), Wr)))
         }
         return this.fetched
       }
@@ -550,51 +549,51 @@ export const modules = {
       start() {
         return new Worker(this.scriptUrl, this.options)
       }
-      async fetchWithRetries(ss) {
-        for (let ws = 0;; ws++) {
-          const Gs = new URL(this.url);
-          if (ws > 0 && Gs.searchParams.set("cache-bust", `${Date.now()}-${ws}`), await this.fetchWhole(Gs, ss)) return this.scriptUrl = Gs, !0;
-          if (ws >= 3 || ss.aborted) return !1;
-          if (await this.timing.wait(500 * 2 ** ws), ss.aborted) return !1
+      async fetchWithRetries(rr) {
+        for (let Wr = 0;; Wr++) {
+          const or = new URL(this.url);
+          if (Wr > 0 && or.searchParams.set("cache-bust", `${Date.now()}-${Wr}`), await this.fetchWhole(or, rr)) return this.scriptUrl = or, !0;
+          if (Wr >= 3 || rr.aborted) return !1;
+          if (await this.timing.wait(500 * 2 ** Wr), rr.aborted) return !1
         }
       }
-      async fetchWhole(ss, ws) {
-        const Gs = new AbortController;
-        let us;
-        const ns = () => {
-            clearTimeout(us), us = setTimeout((() => {
-              Gs.abort()
+      async fetchWhole(rr, Wr) {
+        const or = new AbortController;
+        let mr;
+        const xr = () => {
+            clearTimeout(mr), mr = setTimeout((() => {
+              or.abort()
             }), this.timing.stallMs)
           },
-          cs = () => {
-            Gs.abort()
+          Vr = () => {
+            or.abort()
           };
-        ws.addEventListener("abort", cs, {
+        Wr.addEventListener("abort", Vr, {
           once: !0
-        }), ns();
+        }), xr();
         try {
-          var Es;
-          const ws = await fetch(ss, {
-            signal: Gs.signal
+          var Zr;
+          const Wr = await fetch(rr, {
+            signal: or.signal
           });
-          if (!ws.ok) return !1;
-          const us = null === (Es = ws.body) || void 0 === Es ? void 0 : Es.getReader();
-          if (!us) return !1;
+          if (!Wr.ok) return !1;
+          const mr = null === (Zr = Wr.body) || void 0 === Zr ? void 0 : Zr.getReader();
+          if (!mr) return !1;
           for (;;) {
             const {
-              done: ss
-            } = await us.read();
-            if (ss) return !0;
-            ns()
+              done: rr
+            } = await mr.read();
+            if (rr) return !0;
+            xr()
           }
         } catch {
           return !1
         } finally {
-          clearTimeout(us), ws.removeEventListener("abort", cs)
+          clearTimeout(mr), Wr.removeEventListener("abort", Vr)
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const rr in modules) Object.freeze(modules[rr]);

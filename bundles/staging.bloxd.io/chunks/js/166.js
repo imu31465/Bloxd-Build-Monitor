@@ -1,317 +1,182 @@
 export const id = 166;
 export const ids = [166];
 export const modules = {
-  8892: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      e: () => Os,
-      g: () => Is,
-      j: () => ys,
-      m: () => Ds
+  37144: (rr, Wr, or) => {
+    or.d(Wr, {
+      startHarnessShaderPack: () => nr
     });
-    var us = Gs(8900);
-    const ns = 8,
-      cs = 3,
-      Es = 1,
-      Ks = 2,
-      bs = 4,
-      os = 8,
-      Zs = 16,
-      Us = 32,
-      Ps = 64,
-      xs = 128,
-      qs = 256,
-      ks = 512,
-      Qs = 1024,
-      Ms = 2048,
-      ls = 16384,
-      Cs = 32768,
-      ms = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", us.j, us.h];
-
-    function gs(ss) {
-      if (!ss) return 0;
-      const ws = ms.indexOf(ss);
-      if (ws <= 0) throw new Error(`"${ss}" is not a shader pack hook function`);
-      return ws
-    }
-
-    function rs(ss) {
-      if (0 === ss) return null;
-      const ws = ms[ss];
-      if (void 0 === ws) throw new Error(`${ss} is not a shader pack hook function id`);
-      return ws
-    }
-
-    function Ds(ss) {
-      const ws = us.b.length;
-      return {
-        strict: ss >= ws,
-        program: us.b[ss % ws]
-      }
-    }
-
-    function ys(ss) {
-      return Number(ss.strict) * us.b.length + us.b.indexOf(ss.program)
-    }
-
-    function Fs(ss) {
-      return "" === ss ? [] : ss.split(" ")
-    }
-
-    function zs(ss) {
-      if (null === ss) return 0;
-      if (ss === us.j) return qs;
-      if (ss === us.h) return ks;
-      throw new Error(`"${ss}" is not what bloxdSky calls`)
-    }
-
-    function Os(ss) {
-      const ws = {
-        variantFlags: new Uint16Array(ns),
-        hooks: new Uint8Array(ns * cs),
-        moduleCodes: Array(ns).fill(""),
-        reads: Array(2 * ns).fill("")
-      };
-      for (const Gs of ss) {
-        const ss = ys(Gs.key),
-          us = (ss, ws) => null === Gs.hooks.surface || Gs.reads.fragment.includes(ss) ? 0 : ws;
-        ws.variantFlags[ss] = (Gs.sceneDepth ? Es : 0) | (Gs.movesVertices ? Ks : 0) | (Gs.sunShadow ? bs : 0) | (Gs.airShadow ? os : 0) | (Gs.discards ? Zs : 0) | us("localPosition", Us) | us("enchantSpeed", Ps) | us("enchantTier", xs) | zs(Gs.sky) | (Gs.noise ? Qs : 0) | (Gs.stars ? Ms : 0) | (Gs.texel ? ls : 0) | (Gs.skyCells ? Cs : 0), ws.hooks[ss * cs] = gs(Gs.hooks.vertex), ws.hooks[ss * cs + 1] = gs(Gs.hooks.surface), ws.hooks[ss * cs + 2] = gs(Gs.hooks.light), ws.moduleCodes[ss] = Gs.moduleCode, ws.reads[2 * ss] = Gs.reads.vertex.join(" "), ws.reads[2 * ss + 1] = Gs.reads.fragment.join(" ")
-      }
-      if (ss.some((ss => void 0 !== ss.retryModuleCode))) {
-        const Gs = Array(ns).fill("");
-        for (const ws of ss) Gs[ys(ws.key)] = ws.retryModuleCode ?? "";
-        ws.moduleCodes.push(...Gs)
-      }
-      return ws
-    }
-
-    function Is(ss) {
+    var mr = or(8783),
+      xr = or(5211),
+      Vr = or(8851),
+      Zr = or(8823),
+      dr = or(5205),
+      Rr = or(5189),
+      gr = or(5236),
+      Xr = or(8858);
+    async function nr(rr, Wr) {
       const {
-        hooks: ws,
-        moduleCodes: Gs,
-        reads: Us
-      } = ss;
-      return Array.from(ss.variantFlags, ((ss, Ps) => {
-        const xs = Ps * cs,
-          ms = Gs[ns + Ps];
-        return {
-          key: Ds(Ps),
-          hooks: {
-            vertex: rs(ws[xs]),
-            surface: rs(ws[xs + 1]),
-            light: rs(ws[xs + 2])
+        stored: or,
+        info: nr
+      } = await async function(rr, Wr) {
+        const or = await async function(rr) {
+          const Wr = await fetch(rr);
+          if (!Wr.ok) throw new Error(`Couldn't fetch the shader pack at ${rr}: HTTP ${Wr.status}`);
+          const or = await Wr.json();
+          if (!(0, mr.j)(or)) throw new Error(`The shader pack at ${rr} isn't a shader pack listing source`);
+          return or
+        }(rr);
+        if (!(0, dr.j)(or.apiVersion)) throw new Error(`The pack is for shader pack API version ${or.apiVersion}; this build runs version ${dr.c}`);
+        const Rr = {
+            manifest: {
+              apiVersion: or.apiVersion,
+              name: or.name,
+              author: or.author,
+              description: null,
+              keepCircleShadows: !0 === or.keepCircleShadows
+            },
+            files: or.files,
+            validation: null
           },
-          moduleCode: Gs[Ps],
-          sceneDepth: 0 !== (ss & Es),
-          sunShadow: 0 !== (ss & bs),
-          airShadow: 0 !== (ss & os),
-          movesVertices: 0 !== (ss & Ks),
-          discards: 0 !== (ss & Zs),
-          sky: 0 !== (ss & qs) ? us.j : 0 !== (ss & ks) ? us.h : null,
-          noise: 0 !== (ss & Qs),
-          stars: 0 !== (ss & Ms),
-          texel: 0 !== (ss & ls),
-          skyCells: 0 !== (ss & Cs),
-          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(Gs[Ps]),
-          reads: {
-            vertex: Fs(Us[2 * Ps]),
-            fragment: Fs(Us[2 * Ps + 1])
+          nr = {
+            url: rr,
+            name: or.name,
+            features: [],
+            errors: [],
+            runsInMode: !1,
+            programsInMode: []
           },
-          ...ms ? {
-            retryModuleCode: ms
-          } : {}
+          Sr = (0, xr.p)(or.files);
+        if ("string" === typeof Sr) return nr.errors = [{
+          file: null,
+          line: 0,
+          message: Sr
+        }], {
+          stored: Rr,
+          info: nr
+        };
+        const Er = await (0, Zr.loadPageShaderPackCompiler)();
+        if (!Er) throw new Error("The shader pack compiler couldn't load");
+        const Br = await (0, Xr.g)(Er, Sr, !1);
+        if (!Br) throw new Error("No WebGPU device could validate the shader pack");
+        if (nr.errors = [...Br.errors], Br.ok) {
+          const rr = Er.PJ(Sr, (0, gr.shaderPackTextures)());
+          nr.features = (0, xr.o)(rr), nr.runsInMode = (0, Vr.r)(rr.variants, Wr), nr.programsInMode = Vr.c.filter((or => (0, Vr.r)(rr.variants.filter((rr => rr.key.program === or)), Wr)))
         }
-      }))
-    }
-  },
-  40006: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      A: () => Ks,
-      D: () => bs,
-      H: () => Es,
-      J: () => Cs,
-      M: () => Qs,
-      P: () => Ms,
-      T: () => ls,
-      c: () => ns,
-      g: () => us,
-      h: () => ks,
-      l: () => xs,
-      n: () => ms,
-      q: () => Zs,
-      t: () => Us,
-      w: () => cs,
-      y: () => os
-    });
-    const us = 3,
-      ns = 0,
-      cs = 1,
-      Es = 2,
-      Ks = {
-        uniform: 3,
-        UU: 4,
-        special: 5,
-        volume: 6,
-        sampler: 7,
-        entities: 8,
-        entityGrids: 9
-      },
-      bs = 10,
-      os = {
-        uniform: 11,
-        cube: 12,
-        sampler: 13,
-        lookup: 22,
-        lookupSampler: 23
-      },
-      Zs = {
-        texture: 14,
-        sampler: 15
-      },
-      Us = 256,
-      Ps = "BloxdPackInputs",
-      xs = "bloxdPackInputs",
-      qs = [{
-        name: "seconds",
-        type: "f32",
-        offset: 0
-      }, {
-        name: "lit",
-        type: "u32",
-        offset: 4
-      }, {
-        name: "renderOffset",
-        type: "vec3i",
-        offset: 16
-      }, {
-        name: "sunDirection",
-        type: "vec3f",
-        offset: 32
-      }, {
-        name: "eyePosition",
-        type: "vec3f",
-        offset: 48
-      }, {
-        name: "shadowDirection",
-        type: "vec3f",
-        offset: 64
-      }],
-      ks = 80;
-
-    function Qs() {
-      const ss = qs.map((ss => {
-          let {
-            name: ws,
-            type: Gs
-          } = ss;
-          return `    ${ws}: ${Gs},\n`
-        })).join(""),
-        ws = `@group(${us})`,
-        Gs = Zs;
-      return `struct ${Ps} {\n${ss}}\n${ws} @binding(${ns}) var<uniform> ${xs}: ${Ps};\n${ws} @binding(${Gs.texture}) var bloxdNoiseTexture: texture_2d<f32>;\n${ws} @binding(${Gs.sampler}) var bloxdNoiseSampler: sampler;\n`
-    }
-
-    function Ms() {
-      const ss = new Uint8Array(Us * Us * 4);
-      for (let ws = 0; ws < ss.length; ws++) {
-        let Gs = ws ^ ws >>> 16;
-        Gs = Math.imul(Gs, 2146121005), Gs ^= Gs >>> 15, Gs = Math.imul(Gs, 2221713035), ss[ws] = (Gs ^ Gs >>> 16) >>> 24
+        return {
+          stored: {
+            ...Rr,
+            validation: Br
+          },
+          info: nr
+        }
+      }(rr, Wr), [Sr] = nr.errors;
+      if (Sr) {
+        const rr = null === Sr.file ? "" : `${Sr.file}:${Sr.line}: `,
+          Wr = nr.errors.length > 1 ? ` (${nr.errors.length-1} more)` : "";
+        return {
+          info: nr,
+          problem: `The shader pack doesn't compile: ${rr}${Sr.message}${Wr}`
+        }
       }
-      return ss
-    }
-
-    function ls(ss, ws) {
-      const Gs = new DataView(ss, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, ks),
-        [us, ns, cs, Es, Ks, bs] = qs;
-      Gs.setFloat32(us.offset, ws.seconds, !0), Gs.setUint32(ns.offset, ws.lit ? 1 : 0, !0);
-      for (let os = 0; os < 3; os++) Gs.setInt32(cs.offset + 4 * os, ws.renderOffset[os], !0), Gs.setFloat32(Es.offset + 4 * os, ws.sunDirection[os], !0), Gs.setFloat32(Ks.offset + 4 * os, ws.eyePosition[os], !0), Gs.setFloat32(bs.offset + 4 * os, ws.shadowDirection[os], !0)
-    }
-
-    function Cs(ss) {
-      const ws = new Uint32Array(Math.max(1, ss.length));
-      return ss.forEach(((ss, Gs) => {
-        let {
-          id: us,
-          rotation: ns
-        } = ss;
-        ws[Gs] = 65535 & us | (3 & ns) << 16
-      })), ws
-    }
-    const ms = {
-      off: 0,
-      strict: 1,
-      allow: 2
+      return nr.runsInMode ? ((0, Rr.setHarnessUrlShaderPack)(or, Wr), {
+        info: nr,
+        problem: null
+      }) : {
+        info: nr,
+        problem: `The shader pack runs nothing in ${Wr} mode`
+      }
     }
   },
-  8900: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      b: () => us,
-      e: () => cs,
-      h: () => Es,
-      j: () => ns,
-      n: () => os,
-      o: () => Zs,
-      s: () => Ks,
-      v: () => bs
+  8783: (rr, Wr, or) => {
+    or.d(Wr, {
+      C: () => Vr,
+      E: () => dr,
+      G: () => Zr,
+      H: () => mr,
+      K: () => Sr,
+      M: () => Xr,
+      N: () => Lr,
+      Q: () => nr,
+      T: () => gr,
+      c: () => Nr,
+      g: () => zr,
+      h: () => Ur,
+      j: () => Er,
+      l: () => Kr,
+      p: () => Br,
+      q: () => Qr,
+      u: () => Rr,
+      v: () => xr,
+      z: () => lr
     });
-    const us = ["terrain", "liquid", "model", "sky"],
-      ns = "bloxdSkyLight",
-      cs = "bloxdSky",
-      Es = "bloxdDefaultSkyLight";
+    const mr = ["forest", "desert", "water", "night", "cave"];
+    const xr = {
+        full: {
+          width: 3840,
+          height: 2160
+        },
+        large: {
+          width: 1920,
+          height: 1080
+        },
+        thumb: {
+          width: 640,
+          height: 360
+        }
+      },
+      Vr = ["popular", "updated", "newest"],
+      Zr = 3,
+      dr = 32,
+      Rr = 300;
 
-    function Ks() {
-      const ss = [];
-      for (const ws of [!1, !0])
-        for (const Gs of us) ss.push({
-          strict: ws,
-          program: Gs
-        });
-      return ss
+    function gr(rr, Wr) {
+      return rr.slice(0, Wr).replace(/[\uD800-\uDBFF]$/, "")
+    }
+    const Xr = 64,
+      nr = 512,
+      Sr = 18e5;
+
+    function Er(rr) {
+      const Wr = rr,
+        or = null === Wr || void 0 === Wr ? void 0 : Wr.files;
+      return "number" === typeof(null === Wr || void 0 === Wr ? void 0 : Wr.apiVersion) && "string" === typeof Wr.name && (null === Wr.author || "string" === typeof Wr.author) && (void 0 === Wr.keepCircleShadows || "boolean" === typeof Wr.keepCircleShadows) && "object" === typeof or && null !== or && Object.values(or).every((rr => "string" === typeof rr))
     }
 
-    function bs(ss) {
-      return `${ss.strict?"strict":"allow"}.${ss.program}`
+    function Br(rr, Wr) {
+      return {
+        apiVersion: Wr.apiVersion,
+        name: rr.name,
+        author: rr.ownerName,
+        description: rr.description || null,
+        keepCircleShadows: !0 === Wr.keepCircleShadows
+      }
+    }
+    const Nr = "Bloxdhub",
+      Ur = "https://bloxdhub.com/shaders";
+
+    function zr(rr) {
+      return `https://bloxdhub.com/workshop/${encodeURIComponent(rr)}`
+    }
+    const Dr = "Screenshot generation failed.",
+      pr = "Its screenshots couldn't be generated:";
+
+    function Kr(rr) {
+      var Wr;
+      return rr === Dr || null !== (Wr = null === rr || void 0 === rr ? void 0 : rr.startsWith(pr)) && void 0 !== Wr && Wr
     }
 
-    function os(ss) {
-      return !ss.hooks.vertex && !ss.hooks.surface && !ss.hooks.light
+    function Lr(rr, Wr) {
+      return `shaderPacks/${rr}/${Wr}.json`
     }
 
-    function Zs(ss, ws) {
-      return "off" !== ws && (null === ss || ss.some((ss => ss.key.strict === ("strict" === ws) && !os(ss))))
+    function lr(rr, Wr, or, mr) {
+      return null === Wr.renderId ? Qr(rr, Wr.baselineVersion, or, mr) : `${rr}/${function(rr,Wr,or,mr){return`shaderPacks/${rr}/${Wr}/${or}-${mr}.webp`}(Wr.packId,Wr.renderId,or,mr)}`
     }
-  },
-  56983: (ss, ws, Gs) => {
-    Gs.r(ws), Gs.d(ws, {
-      SHADER_PACK_INPUTS_BINDING: () => cs.c,
-      SHADER_PACK_INPUTS_GROUP: () => cs.g,
-      SHADER_PACK_INPUTS_SIZE: () => cs.h,
-      SHADER_PACK_INPUTS_VAR: () => cs.l,
-      SHADER_PACK_MODES: () => cs.n,
-      SHADER_PACK_NOISE_BINDINGS: () => cs.q,
-      SHADER_PACK_NOISE_SIZE: () => cs.t,
-      SHADER_PACK_PROGRAMS: () => us.b,
-      SHADER_PACK_SCENE_DEPTH_BINDING: () => cs.w,
-      SHADER_PACK_SKY_BINDINGS: () => cs.y,
-      SHADER_PACK_SUN_SHADOW_BINDINGS: () => cs.A,
-      SHADER_PACK_SUN_SHADOW_MASK_BINDING: () => cs.D,
-      SHADER_PACK_TEXTURES_BINDING: () => cs.H,
-      SKY_ACCESSOR: () => us.e,
-      SKY_DEFAULT_ACCESSOR: () => us.h,
-      SKY_HOOK: () => us.j,
-      encodeTextureLayers: () => cs.J,
-      flattenVariants: () => ns.e,
-      isVariantOff: () => us.n,
-      packRunsIn: () => us.o,
-      shaderPackInputsWgsl: () => cs.M,
-      shaderPackNoiseTexels: () => cs.P,
-      shaderPackVariantKeys: () => us.s,
-      variantKeyId: () => us.v,
-      writeShaderPackInputs: () => cs.T
-    });
-    var us = Gs(8900),
-      ns = Gs(8892),
-      cs = Gs(40006)
+
+    function Qr(rr, Wr, or, mr) {
+      return `${rr}/${function(rr,Wr,or){return`shaderPacks/baseline/${rr}/${Wr}-${or}.webp`}(Wr,or,mr)}`
+    }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const rr in modules) Object.freeze(modules[rr]);

@@ -1,9 +1,19 @@
 export const id = 369;
 export const ids = [369];
 export const modules = {
-  55397: ss => {
-    ss.exports = JSON.parse('{"texture":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAUAAAACCAYAAACQahZdAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAAAAhSURBVAiZY5SVV/nPwMDA8PjhHUYJSbn/DAwMDEwMWAAAq/oFUma3L30AAAAASUVORK5CYII=","alphaCutoff":0.05,"vertices":[0,0.28828,-0.2437,0,0.28828,-0.2437,0,0.28828,-0.2437,0,0.40418,-0.3062,0,0.40418,-0.3062,0,0.40418,-0.3062,0.00001,0.78269,0.3062,0.00001,0.78269,0.3062,0.00001,0.78269,0.3062,0.8421,0.78269,0.3062,0.8421,0.78269,0.3062,0.8421,0.78269,0.3062,0.8421,0.6668,0.3687,0.8421,0.6668,0.3687,0.8421,0.6668,0.3687,0.00001,0.6668,0.3687,0.00001,0.6668,0.3687,0.00001,0.6668,0.3687,0.68422,0.3332,-0.421,0.68422,0.3332,-0.421,0.68422,0.3332,-0.421,0.26316,0.52247,-0.1148,0.26316,0.52247,-0.1148,0.26316,0.52247,-0.1148,0.68422,0.21731,-0.3585,0.68422,0.21731,-0.3585,0.68422,0.21731,-0.3585,0.26316,0.40657,-0.0523,0.26316,0.40657,-0.0523,0.26316,0.40657,-0.0523,0.57894,0.66441,0.1148,0.57894,0.66441,0.1148,0.57894,0.66441,0.1148,1,0.47514,-0.1914,1,0.47514,-0.1914,1,0.47514,-0.1914,1,0.35925,-0.1289,1,0.35925,-0.1289,1,0.35925,-0.1289,0.57894,0.54851,0.1773,0.57894,0.54851,0.1773,0.57894,0.54851,0.1773],"uvs":[0.802853,0.447443,0.10625,0.265625,0.706236,0.447443,0.10625,0.265625,0.802853,0.598016,0.706236,0.598016,0.89375,0.598016,0.706236,0.598016,0.206472,0.265625,0.206472,0.51618,0.89375,0.598016,0.706236,0.598016,0.706236,0.447443,0.89375,0.447443,0.293764,0.265625,0.89375,0.447443,0.293764,0.734409,0.706236,0.447443,0.10625,0.598016,0.802853,0.416198,0.706236,0.416198,0.706236,0.416198,0.10625,0.265625,0.839193,0.416198,0.802853,0.265625,0.10625,0.265625,0.706236,0.265625,0.839193,0.265625,0.10625,0.598016,0.706236,0.265625,0.802853,0.416198,0.706236,0.416198,0.202819,0.265625,0.202819,0.598016,0.839193,0.416198,0.706236,0.416198,0.706236,0.265625,0.839193,0.265625,0.293764,0.265625,0.802853,0.265625,0.293764,0.598016,0.706236,0.265625],"indices":[2,5,6,14,1,16,2,6,15,7,10,17,29,21,30,38,25,40,25,28,40,29,30,39,31,34,41,37,41,34,13,17,10],"shades":[0.85,1,0.85,0.7,0.85,1,1,0.85,0.7,0.7,0.7]}')
+  64719: (rr, Wr, or) => {
+    or.r(Wr), or.d(Wr, {
+      lodCubePixelShader: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "lodCubePixelShader",
+      Vr = "precision highp float;const float GammaEncodePowerApprox=1.0/2.2;varying vec2 vUV;uniform samplerCube textureSampler;uniform float lod;uniform int gamma;void main(void)\n{vec2 uv=vUV*2.0-1.0;\n#ifdef POSITIVEX\ngl_FragColor=textureCube(textureSampler,vec3(1.001,uv.y,uv.x),lod);\n#endif\n#ifdef NEGATIVEX\ngl_FragColor=textureCube(textureSampler,vec3(-1.001,uv.y,uv.x),lod);\n#endif\n#ifdef POSITIVEY\ngl_FragColor=textureCube(textureSampler,vec3(uv.y,1.001,uv.x),lod);\n#endif\n#ifdef NEGATIVEY\ngl_FragColor=textureCube(textureSampler,vec3(uv.y,-1.001,uv.x),lod);\n#endif\n#ifdef POSITIVEZ\ngl_FragColor=textureCube(textureSampler,vec3(uv,1.001),lod);\n#endif\n#ifdef NEGATIVEZ\ngl_FragColor=textureCube(textureSampler,vec3(uv,-1.001),lod);\n#endif\nif (gamma==0) {gl_FragColor.rgb=pow(gl_FragColor.rgb,vec3(GammaEncodePowerApprox));}}\n";
+    mr.b.ShadersStore[xr] || (mr.b.ShadersStore[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
+    }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const rr in modules) Object.freeze(modules[rr]);

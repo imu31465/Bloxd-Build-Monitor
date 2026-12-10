@@ -1,1963 +1,393 @@
 export const id = 351;
 export const ids = [351];
 export const modules = {
-  45389: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      b: () => Dw
+  54072: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Zr
     });
-    var us = Gs(67),
-      ns = Gs(1294),
-      cs = Gs.n(ns),
-      Es = Gs(40124),
-      Ks = Gs(1389),
-      bs = Gs(1656),
-      os = Gs(6407),
-      Zs = Gs(45395),
-      Us = Gs(40099),
-      Ps = Gs(40120),
-      xs = Gs(1481);
-
-    function qs(ss) {
-      let {
-        badge: ws,
-        rarities: Gs,
-        picked: us,
-        onPick: ns,
-        dragProps: Es,
-        endsIn: bs = null,
-        caption: os = null
-      } = ss;
-      const {
-        t: qs,
-        selectedLanguage: ks
-      } = (0, Ks.B)(), {
-        face: Qs
-      } = ws, Ms = ws.tiers.length > 1, ls = Gs.get(Qs.key), Cs = (0, Zs.n)(ws), ms = null !== Cs, gs = [(0, Ps.F)(qs, Qs), ...ls ? [(0, Ps.x)(qs, ks.code, ls)] : [], ...ms ? [qs("achievements:toClaimTag")] : [], ...bs ? [(0, Ps.s)(qs, ks.code, bs)] : [], ...null !== os ? [os] : []].join(" \xb7 ");
-      return (0, xs.jsxs)("button", {
-        ...Es,
-        type: "button",
-        className: cs()("AchievementCabinetBadge", {
-          Picked: us,
-          ToClaim: ms
-        }),
-        "aria-pressed": us,
-        title: gs,
-        onClick: ss => {
-          ns(ss.currentTarget)
-        },
-        children: [(0, xs.jsxs)("span", {
-          className: "AchievementCabinetBadgeTile",
-          children: [(0, xs.jsx)(Us.e, {
-            scope: Qs.scope,
-            id: Qs.id,
-            locked: null === Qs.unlockedAt,
-            hidden: Qs.hidden,
-            lockBadge: !1
-          }), Cs && (0, xs.jsx)("span", {
-            className: cs()("AchievementCabinetBadgeClaim", {
-              Here: Cs.here
-            })
-          }), bs && (0, xs.jsx)("span", {
-            className: "AchievementCabinetBadgeEndsIn",
-            children: (0, Ps.C)(qs, ks.code, bs)
-          }), Ms && (0, xs.jsx)("span", {
-            className: "AchievementCabinetBadgeTiers",
-            children: ws.tiers.map((ss => (0, xs.jsx)("span", {
-              className: cs()("AchievementCabinetBadgeTier", {
-                Earned: null !== ss.unlockedAt,
-                ToClaim: ss.toClaim
-              })
-            }, ss.key)))
-          })]
-        }), null !== os && (0, xs.jsx)("span", {
-          className: "AchievementCabinetBadgeCaption",
-          children: os
-        })]
-      })
+    var mr = or(41233);
+    const xr = "bakedVertexAnimation",
+      Vr = "#ifdef BAKED_VERTEX_ANIMATION_TEXTURE\n{\n#ifdef INSTANCES\nlet VATStartFrame: f32=vertexInputs.bakedVertexAnimationSettingsInstanced.x;let VATEndFrame: f32=vertexInputs.bakedVertexAnimationSettingsInstanced.y;let VATOffsetFrame: f32=vertexInputs.bakedVertexAnimationSettingsInstanced.z;let VATSpeed: f32=vertexInputs.bakedVertexAnimationSettingsInstanced.w;\n#else\nlet VATStartFrame: f32=uniforms.bakedVertexAnimationSettings.x;let VATEndFrame: f32=uniforms.bakedVertexAnimationSettings.y;let VATOffsetFrame: f32=uniforms.bakedVertexAnimationSettings.z;let VATSpeed: f32=uniforms.bakedVertexAnimationSettings.w;\n#endif\nlet totalFrames: f32=VATEndFrame-VATStartFrame+1.0;let time: f32=uniforms.bakedVertexAnimationTime*VATSpeed/totalFrames;let frameCorrection: f32=select(1.0,0.0,time<1.0);let numOfFrames: f32=totalFrames-frameCorrection;var VATFrameNum: f32=fract(time)*numOfFrames;VATFrameNum=(VATFrameNum+VATOffsetFrame) % numOfFrames;VATFrameNum=floor(VATFrameNum);VATFrameNum=VATFrameNum+VATStartFrame+frameCorrection;var VATInfluence : mat4x4<f32>;VATInfluence=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,vertexInputs.matricesIndices[0],VATFrameNum)*vertexInputs.matricesWeights[0];\n#if NUM_BONE_INFLUENCERS>1\nVATInfluence=VATInfluence+readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,vertexInputs.matricesIndices[1],VATFrameNum)*vertexInputs.matricesWeights[1];\n#endif\n#if NUM_BONE_INFLUENCERS>2\nVATInfluence=VATInfluence+readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,vertexInputs.matricesIndices[2],VATFrameNum)*vertexInputs.matricesWeights[2];\n#endif\n#if NUM_BONE_INFLUENCERS>3\nVATInfluence=VATInfluence+readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,vertexInputs.matricesIndices[3],VATFrameNum)*vertexInputs.matricesWeights[3];\n#endif\n#if NUM_BONE_INFLUENCERS>4\nVATInfluence=VATInfluence+readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,vertexInputs.matricesIndicesExtra[0],VATFrameNum)*vertexInputs.matricesWeightsExtra[0];\n#endif\n#if NUM_BONE_INFLUENCERS>5\nVATInfluence=VATInfluence+readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,vertexInputs.matricesIndicesExtra[1],VATFrameNum)*vertexInputs.matricesWeightsExtra[1];\n#endif\n#if NUM_BONE_INFLUENCERS>6\nVATInfluence=VATInfluence+readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,vertexInputs.matricesIndicesExtra[2],VATFrameNum)*vertexInputs.matricesWeightsExtra[2];\n#endif\n#if NUM_BONE_INFLUENCERS>7\nVATInfluence=VATInfluence+readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,vertexInputs.matricesIndicesExtra[3],VATFrameNum)*vertexInputs.matricesWeightsExtra[3];\n#endif\nfinalWorld=finalWorld*VATInfluence;}\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
-    var ks = Gs(1733),
-      Qs = Gs(1629),
-      Ms = Gs(45410),
-      ls = Gs(45417),
-      Cs = Gs(674),
-      ms = Gs(129);
-    const gs = 5;
-
-    function rs(ss, ws) {
-      return null !== ws && ss.achName.toLowerCase() === ws.toLowerCase()
+  },
+  54046: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "bakedVertexAnimationDeclaration",
+      Vr = "#ifdef BAKED_VERTEX_ANIMATION_TEXTURE\nuniform bakedVertexAnimationTime: f32;uniform bakedVertexAnimationSettings: vec4<f32>;var bakedVertexAnimationTexture : texture_2d<f32>;\n#ifdef INSTANCES\nattribute bakedVertexAnimationSettingsInstanced : vec4<f32>;\n#endif\nfn readMatrixFromRawSamplerVAT(smp : texture_2d<f32>,index : f32,frame : f32)->mat4x4<f32>\n{let offset=i32(index)*4;let frameUV=i32(frame);let m0=textureLoad(smp,vec2<i32>(offset+0,frameUV),0);let m1=textureLoad(smp,vec2<i32>(offset+1,frameUV),0);let m2=textureLoad(smp,vec2<i32>(offset+2,frameUV),0);let m3=textureLoad(smp,vec2<i32>(offset+3,frameUV),0);return mat4x4<f32>(m0,m1,m2,m3);}\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
-    var Ds = Gs(4944),
-      ys = Gs(4448),
-      Fs = Gs(1311),
-      zs = Gs(1945),
-      Os = Gs(45424);
-
-    function Is(ss) {
-      let {
-        friends: ws,
-        achievementKey: Gs,
-        companion: ns
-      } = ss;
-      const {
-        t: Es,
-        selectedLanguage: os
-      } = (0, Ks.B)(), {
-        userContext: Zs
-      } = (0, Fs.d)(), [Us, Ps] = (0, us.useState)(null), [qs, ks] = (0, us.useState)(null), Qs = (0, us.useRef)(!0);
-      (0, us.useEffect)((() => (Qs.current = !0, () => {
-        Qs.current = !1
-      })), []);
-      const Ms = function(ss, ws, Gs) {
-        const us = (0, ms.b)(ss.achHeld, ws);
-        if (!us) return null;
-        const ns = us.achNamed.map((ws => ss.achFriends[ws]));
-        null !== us.achWith && (ns.push(ss.achFriends[us.achWith]), ns.sort(((ss, ws) => ss.achName.localeCompare(ws.achName))));
-        const cs = ss => rs(ss, Gs),
-          Es = ns.some(cs),
-          Ks = Es ? us.achCount - 1 : us.achCount;
-        return 0 === Ks ? null : {
-          count: Ks,
-          named: ns.filter((ss => !cs(ss))).slice(0, gs),
-          others: Es
-        }
-      }(ws, Gs, ns);
-      if (!Ms) return null;
-      const ls = (null === Us || void 0 === Us ? void 0 : Us.key) === Gs ? function(ss, ws) {
-          return ss.filter((ss => !rs(ss, ws)))
-        }(Us.friends, ns) : null,
-        Cs = ls && ls.length > 0 ? ls : null,
-        Ds = null !== Cs && void 0 !== Cs ? Cs : Ms.named,
-        ys = Cs ? 0 : Ms.count - Ms.named.length,
-        Is = Cs ? Cs.length : Ms.count;
-      return (0, xs.jsxs)("div", {
-        className: "AchievementFriendsLine",
-        children: [(0, xs.jsxs)("span", {
-          className: "AchievementFriendsLineCount",
-          children: [(0, xs.jsx)(bs.e, {
-            name: "user-group"
-          }), es(Es, Is.toLocaleString(os.code), 1 === Is, Ms.others)]
-        }), Ds.length > 0 && (0, xs.jsxs)("span", {
-          className: cs()("AchievementFriendsLineNames", {
-            AchievementFriendsLineEveryone: null !== Cs
-          }),
-          children: [Ds.map((ss => (0, xs.jsx)(Bs, {
-            friend: ss
-          }, ss.achName))), ys > 0 && (0, xs.jsx)("button", {
-            type: "button",
-            className: "AchievementFriendsLineMore",
-            disabled: qs === Gs,
-            onClick: () => {
-              if (qs === Gs) return;
-              const ss = Gs;
-              ks(ss), (0, Os.b)(Zs, ss).then((ws => {
-                Qs.current && ws && ws.length > 0 && Ps({
-                  key: ss,
-                  friends: ws
-                })
-              })).catch((ss => {
-                console.error("Failed to load an achievement's friends", ss), Qs.current && zs.g.showMessage({
-                  translationKey: "achievements:friendsMoreFailed"
-                })
-              })).finally((() => {
-                Qs.current && ks((ws => ws === ss ? null : ws))
-              }))
-            },
-            children: Es("achievements:friendsMore", {
-              count: ys.toLocaleString(os.code)
-            })
-          })]
-        })]
-      })
+  },
+  54041: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "bonesDeclaration",
+      Vr = "#if NUM_BONE_INFLUENCERS>0\n#ifndef USE_VERTEX_PULLING\nattribute matricesIndices : vec4f;attribute matricesWeights : vec4f;\n#if NUM_BONE_INFLUENCERS>4\nattribute matricesIndicesExtra : vec4f;attribute matricesWeightsExtra : vec4f;\n#endif\n#endif\n#ifndef BAKED_VERTEX_ANIMATION_TEXTURE\n#ifdef BONETEXTURE\nvar boneSampler : texture_2d<f32>;uniform boneTextureInfo : vec2f;\n#else\nuniform mBones : array<mat4x4f,BonesPerMesh>;\n#endif\n#ifdef BONES_VELOCITY_ENABLED\nuniform mPreviousBones : array<mat4x4f,BonesPerMesh>;\n#endif\n#ifdef BONETEXTURE\nfn readMatrixFromRawSampler(smp : texture_2d<f32>,index : f32)->mat4x4f\n{let offset=i32(index)*4; \nlet textureWidth=i32(uniforms.boneTextureInfo.x);let y=offset/textureWidth;let x=offset % textureWidth;let m0=textureLoad(smp,vec2<i32>(x+0,y),0);let m1=textureLoad(smp,vec2<i32>(x+1,y),0);let m2=textureLoad(smp,vec2<i32>(x+2,y),0);let m3=textureLoad(smp,vec2<i32>(x+3,y),0);return mat4x4f(m0,m1,m2,m3);}\n#endif\n#endif\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
-
-    function es(ss, ws, Gs, us) {
-      return us ? Gs ? ss("achievements:otherFriendsHaveOne") : ss("achievements:otherFriendsHaveMany", {
-        count: ws
-      }) : Gs ? ss("achievements:friendsHaveOne") : ss("achievements:friendsHaveMany", {
-        count: ws
-      })
+  },
+  54069: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "bonesVertex",
+      Vr = "#ifndef BAKED_VERTEX_ANIMATION_TEXTURE\n#if NUM_BONE_INFLUENCERS>0\nvar influence : mat4x4<f32>;\n#ifdef BONETEXTURE\ninfluence=readMatrixFromRawSampler(boneSampler,vertexInputs.matricesIndices[0])*vertexInputs.matricesWeights[0];\n#if NUM_BONE_INFLUENCERS>1\ninfluence=influence+readMatrixFromRawSampler(boneSampler,vertexInputs.matricesIndices[1])*vertexInputs.matricesWeights[1];\n#endif \n#if NUM_BONE_INFLUENCERS>2\ninfluence=influence+readMatrixFromRawSampler(boneSampler,vertexInputs.matricesIndices[2])*vertexInputs.matricesWeights[2];\n#endif \n#if NUM_BONE_INFLUENCERS>3\ninfluence=influence+readMatrixFromRawSampler(boneSampler,vertexInputs.matricesIndices[3])*vertexInputs.matricesWeights[3];\n#endif \n#if NUM_BONE_INFLUENCERS>4\ninfluence=influence+readMatrixFromRawSampler(boneSampler,vertexInputs.matricesIndicesExtra[0])*vertexInputs.matricesWeightsExtra[0];\n#endif \n#if NUM_BONE_INFLUENCERS>5\ninfluence=influence+readMatrixFromRawSampler(boneSampler,vertexInputs.matricesIndicesExtra[1])*vertexInputs.matricesWeightsExtra[1];\n#endif \n#if NUM_BONE_INFLUENCERS>6\ninfluence=influence+readMatrixFromRawSampler(boneSampler,vertexInputs.matricesIndicesExtra[2])*vertexInputs.matricesWeightsExtra[2];\n#endif \n#if NUM_BONE_INFLUENCERS>7\ninfluence=influence+readMatrixFromRawSampler(boneSampler,vertexInputs.matricesIndicesExtra[3])*vertexInputs.matricesWeightsExtra[3];\n#endif \n#else \ninfluence=uniforms.mBones[i32(vertexInputs.matricesIndices[0])]*vertexInputs.matricesWeights[0];\n#if NUM_BONE_INFLUENCERS>1\ninfluence=influence+uniforms.mBones[i32(vertexInputs.matricesIndices[1])]*vertexInputs.matricesWeights[1];\n#endif \n#if NUM_BONE_INFLUENCERS>2\ninfluence=influence+uniforms.mBones[i32(vertexInputs.matricesIndices[2])]*vertexInputs.matricesWeights[2];\n#endif \n#if NUM_BONE_INFLUENCERS>3\ninfluence=influence+uniforms.mBones[i32(vertexInputs.matricesIndices[3])]*vertexInputs.matricesWeights[3];\n#endif \n#if NUM_BONE_INFLUENCERS>4\ninfluence=influence+uniforms.mBones[i32(vertexInputs.matricesIndicesExtra[0])]*vertexInputs.matricesWeightsExtra[0];\n#endif \n#if NUM_BONE_INFLUENCERS>5\ninfluence=influence+uniforms.mBones[i32(vertexInputs.matricesIndicesExtra[1])]*vertexInputs.matricesWeightsExtra[1];\n#endif \n#if NUM_BONE_INFLUENCERS>6\ninfluence=influence+uniforms.mBones[i32(vertexInputs.matricesIndicesExtra[2])]*vertexInputs.matricesWeightsExtra[2];\n#endif \n#if NUM_BONE_INFLUENCERS>7\ninfluence=influence+uniforms.mBones[i32(vertexInputs.matricesIndicesExtra[3])]*vertexInputs.matricesWeightsExtra[3];\n#endif \n#endif\nfinalWorld=finalWorld*influence;\n#endif\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
-
-    function Bs(ss) {
-      let {
-        friend: ws
-      } = ss;
-      const Gs = (0, us.useRef)(null);
-      return (0, us.useEffect)((() => () => {
-        ys.e.release(Gs)
-      }), []), (0, xs.jsx)("button", {
-        ref: Gs,
-        type: "button",
-        className: "AchievementFriendName",
-        [ys.g]: !0,
-        onClick: () => {
-          const ss = (0, Ds.c)(ws.achName);
-          ys.e.toggle(Gs, {
-            playerSocialPreview: null !== ss && void 0 !== ss ? ss : Hs(ws),
-            isFriend: !0,
-            showLocation: void 0 !== ss,
-            anchor: Gs.current
-          })
-        },
-        children: ws.achName
-      })
+  },
+  54080: (rr, Wr, or) => {
+    or.d(Wr, {
+      d: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "clipPlaneVertex",
+      Vr = "#ifdef CLIPPLANE\nvertexOutputs.fClipDistance=dot(worldPos,uniforms.vClipPlane);\n#endif\n#ifdef CLIPPLANE2\nvertexOutputs.fClipDistance2=dot(worldPos,uniforms.vClipPlane2);\n#endif\n#ifdef CLIPPLANE3\nvertexOutputs.fClipDistance3=dot(worldPos,uniforms.vClipPlane3);\n#endif\n#ifdef CLIPPLANE4\nvertexOutputs.fClipDistance4=dot(worldPos,uniforms.vClipPlane4);\n#endif\n#ifdef CLIPPLANE5\nvertexOutputs.fClipDistance5=dot(worldPos,uniforms.vClipPlane5);\n#endif\n#ifdef CLIPPLANE6\nvertexOutputs.fClipDistance6=dot(worldPos,uniforms.vClipPlane6);\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
-
-    function Hs(ss) {
-      return {
-        isError: !1,
-        name: ss.achName,
-        urlId: ss.achUrlId,
-        ranks: [],
-        cosmetics: {},
-        nameColour: Cs.b,
-        location: {
-          status: "offline"
-        }
-      }
+  },
+  54059: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "clipPlaneVertexDeclaration",
+      Vr = "#ifdef CLIPPLANE\nuniform vClipPlane: vec4<f32>;varying fClipDistance: f32;\n#endif\n#ifdef CLIPPLANE2\nuniform vClipPlane2: vec4<f32>;varying fClipDistance2: f32;\n#endif\n#ifdef CLIPPLANE3\nuniform vClipPlane3: vec4<f32>;varying fClipDistance3: f32;\n#endif\n#ifdef CLIPPLANE4\nuniform vClipPlane4: vec4<f32>;varying fClipDistance4: f32;\n#endif\n#ifdef CLIPPLANE5\nuniform vClipPlane5: vec4<f32>;varying fClipDistance5: f32;\n#endif\n#ifdef CLIPPLANE6\nuniform vClipPlane6: vec4<f32>;varying fClipDistance6: f32;\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
-    var Ts = Gs(45430),
-      hs = Gs(45434),
-      Ss = Gs(45437),
-      ts = Gs(45446);
-
-    function Rs(ss) {
-      let {
-        badge: ws,
-        snapshot: Gs,
-        context: ns,
-        shownKey: Es,
-        onShowTier: qs,
-        onClose: Qs,
-        nowMs: Cs
-      } = ss;
-      const {
-        t: ms,
-        selectedLanguage: gs
-      } = (0, Ks.B)(), rs = (0, Zs.C)(ws, Es), Ds = (0, Zs.x)(ws, rs), ys = null === rs.unlockedAt, Fs = (0, Ps.m)(ms, rs), zs = ys ? rs : ws.next, Os = null === zs || null === zs.countsIn || zs.hidden ? null : (0, Ps.i)(ms, zs.countsIn, zs.scope, zs.countsInMaxPerMinute), es = ns.rarities.get(rs.key), Bs = ys || rs.toClaim ? (0, Ps.P)(ms, gs.code, rs.xp) : null, Hs = (0, Ts.j)(ms, gs.code, rs, Cs), hs = (0, us.useRef)(null), Ss = (0, us.useRef)(null), {
-        after: Rs
-      } = (0, os.d)(hs, "y", rs.key), vs = (0, us.useRef)(!0);
-      return (0, us.useEffect)((() => {
-        var ss;
-        null === Es || vs.current || (null === (ss = Ss.current) || void 0 === ss || ss.focus());
-        vs.current = !1
-      }), [Es]), (0, xs.jsxs)("div", {
-        ref: hs,
-        className: cs()("AchievementCabinetDetail", (0, ls.f)(rs.difficulty), {
-          MoreBelow: Rs
-        }),
-        children: [(0, xs.jsx)(ks.X, {
-          className: "AchievementCabinetDetailClose",
-          ariaLabel: ms("notifications:close"),
-          onClick: Qs,
-          children: (0, xs.jsx)(bs.e, {
-            name: "xmark"
-          })
-        }), (0, xs.jsxs)("div", {
-          ref: Ss,
-          className: "AchievementCabinetDetailHead",
-          tabIndex: -1,
-          children: [(0, xs.jsx)(Us.e, {
-            className: "AchievementCabinetDetailIcon",
-            scope: rs.scope,
-            id: rs.id,
-            locked: ys,
-            hidden: rs.hidden
-          }), (0, xs.jsxs)("div", {
-            className: "AchievementCabinetDetailHeading",
-            children: [(0, xs.jsx)("span", {
-              className: "AchievementCabinetDetailTitle",
-              children: (0, Ps.F)(ms, rs)
-            }), (0, xs.jsxs)("span", {
-              className: "AchievementCabinetDetailSub",
-              children: [(0, xs.jsx)("span", {
-                children: (0, Ps.z)(ms, rs.scope)
-              }), rs.tier && (0, xs.jsx)("span", {
-                children: (0, Ps.A)(ms, rs.tier)
-              }), (0, xs.jsx)(ls.c, {
-                difficulty: rs.difficulty
-              }), null !== Bs && (0, xs.jsx)("span", {
-                children: Bs
-              }), rs.toClaim && (0, xs.jsx)("span", {
-                className: "AchievementCabinetDetailClaimTag",
-                children: ms("achievements:toClaimTag")
-              }), null !== Hs && (0, xs.jsx)("span", {
-                children: Hs
-              })]
-            })]
-          })]
-        }), (Fs || null !== Os) && (0, xs.jsxs)("p", {
-          className: "AchievementCabinetDetailDescription",
-          children: [Fs, null !== Os && (0, xs.jsx)(Ls, {
-            text: Os
-          })]
-        }), (0, xs.jsx)(Ws, {
-          view: rs
-        }), es && (0, xs.jsx)(ts.d, {
-          rarity: es
-        }), null !== rs.companion && (0, xs.jsxs)("span", {
-          className: "AchievementCabinetDetailCompanion",
-          children: [(0, xs.jsx)(bs.e, {
-            name: "user-group"
-          }), ms("achievements:earnedWith", {
-            name: rs.companion
-          })]
-        }), ns.friends && (0, xs.jsx)(Is, {
-          friends: ns.friends,
-          achievementKey: rs.key,
-          companion: rs.companion
-        }), (ns.claims || ns.saveShowcase) && (0, xs.jsxs)("div", {
-          className: cs()("AchievementCabinetDetailActions", {
-            Hidden: ys
-          }),
-          children: [ns.claims && (0, xs.jsx)(Ms.e, {
-            badge: ws,
-            claims: ns.claims,
-            className: "AchievementCabinetDetailAction",
-            failedClassName: "AchievementCabinetDetailActionFailed"
-          }), null !== ws.face.unlockedAt && ns.saveShowcase && (0, xs.jsx)(ps, {
-            badge: ws,
-            snapshot: Gs,
-            save: ns.saveShowcase
-          })]
-        }), Ds.length > 0 && (0, xs.jsx)("ol", {
-          className: "AchievementCabinetTiers",
-          children: Ds.map((ss => (0, xs.jsx)("li", {
-            children: (0, xs.jsx)(Vs, {
-              view: ss,
-              next: ss === ws.next,
-              onPick: () => {
-                qs(ss.key)
-              }
-            })
-          }, ss.key)))
-        })]
-      })
+  },
+  54031: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Zr
+    });
+    var mr = or(41233);
+    or(54013), or(54022);
+    const xr = "defaultUboDeclaration",
+      Vr = "uniform diffuseLeftColor: vec4f;uniform diffuseRightColor: vec4f;uniform opacityParts: vec4f;uniform reflectionLeftColor: vec4f;uniform reflectionRightColor: vec4f;uniform refractionLeftColor: vec4f;uniform refractionRightColor: vec4f;uniform emissiveLeftColor: vec4f;uniform emissiveRightColor: vec4f;uniform vDiffuseInfos: vec2f;uniform vAmbientInfos: vec2f;uniform vOpacityInfos: vec2f;uniform vEmissiveInfos: vec2f;uniform vLightmapInfos: vec2f;uniform vSpecularInfos: vec2f;uniform vBumpInfos: vec3f;uniform diffuseMatrix: mat4x4f;uniform ambientMatrix: mat4x4f;uniform opacityMatrix: mat4x4f;uniform emissiveMatrix: mat4x4f;uniform lightmapMatrix: mat4x4f;uniform specularMatrix: mat4x4f;uniform bumpMatrix: mat4x4f;uniform vTangentSpaceParams: vec2f;uniform pointSize: f32;uniform alphaCutOff: f32;uniform refractionMatrix: mat4x4f;uniform vRefractionInfos: vec4f;uniform vRefractionPosition: vec3f;uniform vRefractionSize: vec3f;uniform vSpecularColor: vec4f;uniform vEmissiveColor: vec3f;uniform vDiffuseColor: vec4f;uniform vAmbientColor: vec3f;uniform cameraInfo: vec4f;uniform vTextureRepetitionHexTilingParams: vec4f;uniform vReflectionInfos: vec2f;uniform reflectionMatrix: mat4x4f;uniform vReflectionPosition: vec3f;uniform vReflectionSize: vec3f;\n#define ADDITIONAL_UBO_DECLARATION\n#include<sceneUboDeclaration>\n#include<meshUboDeclaration>\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
-
-    function Ws(ss) {
-      let {
-        view: ws
-      } = ss;
-      const {
-        t: Gs,
-        selectedLanguage: us
-      } = (0, Ks.B)();
-      return null !== ws.unlockedAt ? (0, xs.jsx)("span", {
-        className: "AchievementCabinetDetailDate",
-        children: ws.undated ? Gs("achievements:earned") : Gs("achievements:unlockedOn", {
-          date: (0, Ps.c)(us.code, ws.unlockedAt)
-        })
-      }) : ws.hidden ? (0, xs.jsx)("span", {
-        className: "AchievementCabinetDetailSecret",
-        children: Gs("achievements:secretProgress")
-      }) : ws.progress && (0, xs.jsx)(Ss.c, {
-        value: ws.progress.value,
-        target: ws.progress.target
-      })
+  },
+  54087: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "fogVertex",
+      Vr = "#ifdef FOG\n#ifdef SCENE_UBO\nvertexOutputs.vFogDistance=(scene.view*worldPos).xyz;\n#else\nvertexOutputs.vFogDistance=(uniforms.view*worldPos).xyz;\n#endif\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
-
-    function Vs(ss) {
-      let {
-        view: ws,
-        next: Gs,
-        onPick: us
-      } = ss;
-      const {
-        t: ns,
-        selectedLanguage: Es
-      } = (0, Ks.B)(), bs = null === ws.unlockedAt, os = bs ? (0, Ps.P)(ns, Es.code, ws.xp) : ws.undated ? ns("achievements:earned") : (0, Ps.c)(Es.code, ws.unlockedAt);
-      return (0, xs.jsxs)("button", {
-        type: "button",
-        className: cs()("AchievementCabinetTier", (0, ls.f)(ws.difficulty), {
-          Locked: bs,
-          Next: Gs
-        }),
-        onClick: us,
-        children: [(0, xs.jsx)(Us.e, {
-          scope: ws.scope,
-          id: ws.id,
-          locked: bs,
-          hidden: ws.hidden,
-          lockBadge: !1
-        }), (0, xs.jsxs)("span", {
-          className: "AchievementCabinetTierBody",
-          children: [(0, xs.jsxs)("span", {
-            className: "AchievementCabinetTierTitle",
-            children: [(0, xs.jsx)("span", {
-              children: (0, Ps.F)(ns, ws)
-            }), (0, xs.jsxs)("span", {
-              className: "AchievementCabinetTierMeta",
-              children: [(0, xs.jsx)(ls.c, {
-                difficulty: ws.difficulty
-              }), null !== os && (0, xs.jsxs)("span", {
-                children: [os, ws.toClaim && (0, xs.jsxs)(xs.Fragment, {
-                  children: [" \xb7 ", (0, xs.jsx)("span", {
-                    className: "AchievementCabinetTierClaim",
-                    children: ns("achievements:toClaimTag")
-                  })]
-                })]
-              })]
-            })]
-          }), (0, xs.jsx)("span", {
-            className: "AchievementCabinetTierDescription",
-            children: (0, Ps.m)(ns, ws)
-          }), Gs && (0, xs.jsx)(Ws, {
-            view: ws
-          })]
-        })]
-      })
+  },
+  54061: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "fogVertexDeclaration",
+      Vr = "#ifdef FOG\nvarying vFogDistance: vec3f;\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
-
-    function Ls(ss) {
-      let {
-        text: ws
-      } = ss;
-      return (0, xs.jsx)(Qs.e, {
-        delayShow: 0,
-        tapToggles: !0,
-        edgeGap: 8,
-        tooltipInner: (0, xs.jsx)("div", {
-          className: "CircleInfoTooltip",
-          children: ws
-        }),
-        children: (0, xs.jsx)("button", {
-          type: "button",
-          className: "AchievementCabinetDetailCountsIn",
-          "aria-label": ws,
-          children: (0, xs.jsx)(bs.e, {
-            name: "circle-question"
-          })
-        })
-      })
+  },
+  54037: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "helperFunctions",
+      Vr = "const PI: f32=3.1415926535897932384626433832795;const TWO_PI: f32=6.283185307179586;const HALF_PI: f32=1.5707963267948966;const RECIPROCAL_PI: f32=0.3183098861837907;const RECIPROCAL_PI2: f32=0.15915494309189535;const RECIPROCAL_PI4: f32=0.07957747154594767;const HALF_MIN: f32=5.96046448e-08; \nconst LinearEncodePowerApprox: f32=2.2;const GammaEncodePowerApprox: f32=1.0/LinearEncodePowerApprox;const LuminanceEncodeApprox: vec3f=vec3f(0.2126,0.7152,0.0722);const Epsilon:f32=0.0000001;fn square(x: f32)->f32 {return x*x;}\nfn saturate(x: f32)->f32 {return clamp(x,0.0,1.0);}\nfn saturateVec3(x: vec3f)->vec3f {return clamp(x,vec3f(),vec3f(1.0));}\nfn saturateEps(x: f32)->f32 {return clamp(x,Epsilon,1.0);}\nfn maxEps(x: f32)->f32 {return max(x,Epsilon);}\nfn maxEpsVec3(x: vec3f)->vec3f {return max(x,vec3f(Epsilon));}\nfn absEps(x: f32)->f32 {return abs(x)+Epsilon;}\nfn transposeMat3(inMatrix: mat3x3f)->mat3x3f {let i0: vec3f=inMatrix[0];let i1: vec3f=inMatrix[1];let i2: vec3f=inMatrix[2];let outMatrix:mat3x3f=mat3x3f(\nvec3(i0.x,i1.x,i2.x),\nvec3(i0.y,i1.y,i2.y),\nvec3(i0.z,i1.z,i2.z)\n);return outMatrix;}\nfn inverseMat3(inMatrix: mat3x3f)->mat3x3f {let a00: f32=inMatrix[0][0];let a01: f32=inMatrix[0][1];let a02: f32=inMatrix[0][2];let a10: f32=inMatrix[1][0];let a11: f32=inMatrix[1][1];let a12: f32=inMatrix[1][2];let a20: f32=inMatrix[2][0];let a21: f32=inMatrix[2][1];let a22: f32=inMatrix[2][2];let b01: f32=a22*a11-a12*a21;let b11: f32=-a22*a10+a12*a20;let b21: f32=a21*a10-a11*a20;let det: f32=a00*b01+a01*b11+a02*b21;return mat3x3f(b01/det,(-a22*a01+a02*a21)/det,(a12*a01-a02*a11)/det,\nb11/det,(a22*a00-a02*a20)/det,(-a12*a00+a02*a10)/det,\nb21/det,(-a21*a00+a01*a20)/det,(a11*a00-a01*a10)/det);}\n#if USE_EXACT_SRGB_CONVERSIONS\nfn toLinearSpaceExact(color: vec3f)->vec3f\n{let nearZeroSection: vec3f=0.0773993808*color;let remainingSection: vec3f=pow(0.947867299*(color+vec3f(0.055)),vec3f(2.4));return select(remainingSection,nearZeroSection,color<=vec3f(0.04045));}\nfn toGammaSpaceExact(color: vec3f)->vec3f\n{let nearZeroSection: vec3f=12.92*color;let remainingSection: vec3f=1.055*pow(color,vec3f(0.41666))-vec3f(0.055);return select(remainingSection,nearZeroSection,color<=vec3f(0.0031308));}\n#endif\nfn toLinearSpace(color: f32)->f32\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nvar nearZeroSection=0.0773993808*color;var remainingSection=pow(0.947867299*(color+0.055),2.4);return select(remainingSection,nearZeroSection,color<=0.04045);\n#else\nreturn pow(color,LinearEncodePowerApprox);\n#endif\n}\nfn toLinearSpaceVec3(color: vec3f)->vec3f\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn toLinearSpaceExact(color);\n#else\nreturn pow(color,vec3f(LinearEncodePowerApprox));\n#endif\n}\nfn toLinearSpaceVec4(color: vec4<f32>)->vec4<f32>\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn vec4f(toLinearSpaceExact(color.rgb),color.a);\n#else\nreturn vec4f(pow(color.rgb,vec3f(LinearEncodePowerApprox)),color.a);\n#endif\n}\nfn toGammaSpace(color: vec4<f32>)->vec4<f32>\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn vec4<f32>(toGammaSpaceExact(color.rgb),color.a);\n#else\nreturn vec4<f32>(pow(color.rgb,vec3f(GammaEncodePowerApprox)),color.a);\n#endif\n}\nfn toGammaSpaceVec3(color: vec3f)->vec3f\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn toGammaSpaceExact(color);\n#else\nreturn pow(color,vec3f(GammaEncodePowerApprox));\n#endif\n}\nfn squareVec3(value: vec3f)->vec3f\n{return value*value;}\nfn pow5(value: f32)->f32 {let sq: f32=value*value;return sq*sq*value;}\nfn double_refract(I: vec3f,N: vec3f,eta: f32)->vec3f {let Tfront: vec3f=refract(I,N,1.0/eta);let Nback: vec3f=normalize(reflect(N,Tfront));return refract(Tfront,-Nback,eta);}\nfn getLuminanceUnclamped(color: vec3f)->f32\n{return dot(color,LuminanceEncodeApprox);}\nfn getLuminance(color: vec3f)->f32\n{return saturate(getLuminanceUnclamped(color));}\nfn getRand(seed: vec2<f32>)->f32 {return fract(sin(dot(seed.xy ,vec2<f32>(12.9898,78.233)))*43758.5453);}\nfn dither(seed: vec2<f32>,varianceAmount: f32)->f32 {let rand: f32=getRand(seed);let normVariance: f32=varianceAmount/255.0;let dither: f32=mix(-normVariance,normVariance,rand);return dither;}\nconst rgbdMaxRange: f32=255.0;fn toRGBD(color: vec3f)->vec4<f32> {let maxRGB: f32=max(max(color.r,max(color.g,color.b)),Epsilon);var D: f32 =max(rgbdMaxRange/maxRGB,1.);D =clamp(floor(D)/255.0,0.,1.);var rgb: vec3f =color.rgb*D;rgb=toGammaSpaceVec3(rgb);return vec4<f32>(saturateVec3(rgb),D);}\nfn fromRGBD(rgbd: vec4<f32>)->vec3f {let rgb=toLinearSpaceVec3(rgbd.rgb);return rgb/rgbd.a;}\nfn parallaxCorrectNormal(vertexPos: vec3f,origVec: vec3f,cubeSize: vec3f,cubePos: vec3f)->vec3f {let invOrigVec: vec3f=vec3f(1.)/origVec;let halfSize: vec3f=cubeSize*0.5;let intersecAtMaxPlane: vec3f=(cubePos+halfSize-vertexPos)*invOrigVec;let intersecAtMinPlane: vec3f=(cubePos-halfSize-vertexPos)*invOrigVec;let largestIntersec: vec3f=max(intersecAtMaxPlane,intersecAtMinPlane);let distance: f32=min(min(largestIntersec.x,largestIntersec.y),largestIntersec.z);let intersectPositionWS: vec3f=vertexPos+origVec*distance;return intersectPositionWS-cubePos;}\nfn equirectangularToCubemapDirection(uv : vec2f)->vec3f {var longitude : f32=uv.x*TWO_PI-PI;var latitude : f32=HALF_PI-uv.y*PI;var direction : vec3f;direction.x=cos(latitude)*sin(longitude);direction.y=sin(latitude);direction.z=cos(latitude)*cos(longitude);return direction;}\nfn sqrtClamped(value: f32)->f32 {return sqrt(max(value,0.));}\nfn avg(value: vec3f)->f32 {return dot(value,vec3f(0.333333333));}\nfn singleScatterToMultiScatterAlbedo(rho_ss: vec3f)->vec3f {let s: vec3f=sqrt(max(vec3f(1.0)-rho_ss,vec3f(0.0)));return (vec3f(1.0)-s)*(vec3f(1.0)-vec3f(0.139)*s)/(vec3f(1.0)+vec3f(1.17)*s);}\nfn multiScatterToSingleScatterAlbedo(rho_ms: vec3f)->vec3f {let s: vec3f=4.09712f+4.20863f*rho_ms-sqrt(9.59217f+41.6808f*rho_ms+17.7126f*rho_ms*rho_ms);return 1.0f-s*s;}\nfn multiScatterToSingleScatterAlbedoWithAniso(rho_ms: vec3f,aniso: f32)->vec3f {let s: vec3f=4.09712+4.20863f*rho_ms-sqrt(9.59217f+41.6808f*rho_ms+17.7126f*rho_ms*rho_ms);return (vec3f(1.0f)-s*s)/maxEpsVec3(vec3f(1.0f)-vec3f(aniso)*s*s);}\nfn min3(v: vec3f)->f32 {return min(v.x,min(v.y,v.z));}\nfn max3(v: vec3f)->f32 {return max(v.x,max(v.y,v.z));}\nfn uint2float(i: u32)->f32 {return bitcast<f32>(0x3F800000u | (i>>9u))-1.0;}\nfn plasticSequence(rstate: u32)->vec2f {return vec2f(uint2float(rstate*3242174889u),\nuint2float(rstate*2447445414u));}\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
-
-    function ps(ss) {
-      let {
-        badge: ws,
-        snapshot: Gs,
-        save: ns
-      } = ss;
-      const {
-        t: cs
-      } = (0, Ks.B)(), [os, Us] = (0, us.useState)(!1), Ps = (0, hs.d)(), [qs, Ms] = (0, us.useState)(null), ls = ss => (0, Zs.d)(ws, ss), Cs = Gs.showcase.some(ls), ms = !Cs && Gs.showcase.length >= Es.g;
-      return (0, xs.jsxs)(xs.Fragment, {
-        children: [(0, xs.jsx)(Qs.e, {
-          tooltipInner: cs("achievements:showcaseFull"),
-          hideTooltip: !ms,
-          children: (0, xs.jsxs)(ks.cb, {
-            className: "AchievementCabinetDetailAction",
-            active: Cs,
-            disabled: ms || os || Ps,
-            onClick: () => {
-              const ss = ws.face.key;
-              Us(!0), Ms(null), ns(Cs ? Gs.showcase.filter((ss => !ls(ss))) : [...Gs.showcase, ss]).catch((ws => {
-                console.warn("Couldn't save the achievement showcase", ws), Ms(ss)
-              })).finally((() => {
-                Us(!1)
-              }))
-            },
-            children: [(0, xs.jsx)(bs.e, {
-              name: "star"
-            }), cs(Cs ? "achievements:showcaseRemove" : "achievements:showcaseAdd")]
-          })
-        }), qs === ws.face.key && (0, xs.jsx)("span", {
-          className: "AchievementCabinetDetailActionFailed",
-          children: cs("achievements:showcaseFailed")
-        })]
-      })
+  },
+  54050: (rr, Wr, or) => {
+    or.d(Wr, {
+      c: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "instancesDeclaration",
+      Vr = "#ifdef INSTANCES\nattribute world0 : vec4<f32>;attribute world1 : vec4<f32>;attribute world2 : vec4<f32>;attribute world3 : vec4<f32>;\n#ifdef INSTANCESCOLOR\nattribute instanceColor : vec4<f32>;\n#endif\n#if defined(THIN_INSTANCES) && !defined(WORLD_UBO)\nuniform world : mat4x4<f32>;\n#endif\n#if defined(VELOCITY) || defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nattribute previousWorld0 : vec4<f32>;attribute previousWorld1 : vec4<f32>;attribute previousWorld2 : vec4<f32>;attribute previousWorld3 : vec4<f32>;\n#ifdef THIN_INSTANCES\nuniform previousWorld : mat4x4<f32>;\n#endif\n#endif\n#else\n#if !defined(WORLD_UBO)\nuniform world : mat4x4<f32>;\n#endif\n#if defined(VELOCITY) || defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nuniform previousWorld : mat4x4<f32>;\n#endif\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
-
-    function vs(ss) {
-      let {
-        groups: ws,
-        rarities: Gs,
-        picked: us,
-        onPick: ns,
-        dragProps: cs
-      } = ss;
-      const {
-        t: Es,
-        selectedLanguage: bs
-      } = (0, Ks.B)();
-      return (0, xs.jsxs)("section", {
-        className: "AchievementCabinetShelf AchievementCabinetLimitedTime",
-        children: [(0, xs.jsx)("div", {
-          className: "AchievementCabinetShelfLabel",
-          children: (0, xs.jsx)("span", {
-            children: Es("achievements:limitedTime")
-          })
-        }), ws.map((ss => {
-          var ws;
-          let {
-            set: Ks,
-            badges: os
-          } = ss;
-          return (0, xs.jsxs)("div", {
-            className: "AchievementCabinetLimitedTimeGroup",
-            children: [Ks && (0, xs.jsx)("span", {
-              className: "AchievementCabinetLimitedTimeGame",
-              children: (0, Ps.z)(Es, Ks.scope)
-            }), (0, xs.jsx)("div", {
-              className: "AchievementCabinetShelfItems",
-              children: os.map((ss => {
-                const ws = (0, Ts.n)(ss.face.definition);
-                return (0, xs.jsx)(qs, {
-                  badge: ss,
-                  rarities: Gs,
-                  picked: ss === us,
-                  onPick: ws => {
-                    ns(ss.key, ws)
-                  },
-                  dragProps: cs(ss),
-                  caption: null === ws ? null : (0, Ps.e)(bs.code, ws)
-                }, ss.key)
-              }))
-            })]
-          }, null !== (ws = null === Ks || void 0 === Ks ? void 0 : Ks.scope) && void 0 !== ws ? ws : "")
-        }))]
-      })
+  },
+  54066: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "instancesVertex",
+      Vr = "#ifdef INSTANCES\nvar finalWorld=mat4x4<f32>(vertexInputs.world0,vertexInputs.world1,vertexInputs.world2,vertexInputs.world3);\n#if defined(PREPASS_VELOCITY) || defined(VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nvar finalPreviousWorld=mat4x4<f32>(\nvertexInputs.previousWorld0,vertexInputs.previousWorld1,\nvertexInputs.previousWorld2,vertexInputs.previousWorld3);\n#endif\n#ifdef THIN_INSTANCES\n#if !defined(WORLD_UBO)\nfinalWorld=uniforms.world*finalWorld;\n#else\nfinalWorld=mesh.world*finalWorld;\n#endif\n#if defined(PREPASS_VELOCITY) || defined(VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nfinalPreviousWorld=uniforms.previousWorld*finalPreviousWorld;\n#endif\n#endif\n#else\n#if !defined(WORLD_UBO)\nvar finalWorld=uniforms.world;\n#else\nvar finalWorld=mesh.world;\n#endif\n#if defined(PREPASS_VELOCITY) || defined(VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nvar finalPreviousWorld=uniforms.previousWorld;\n#endif\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
-    var Ys = Gs(45454),
-      as = Gs(45404),
-      fs = Gs(45466);
-
-    function Ns(ss) {
-      let {
-        snapshot: ws,
-        sets: Gs,
-        onPick: ns,
-        onCreatorGames: Es
-      } = ss;
-      const {
-        t: bs
-      } = (0, Ks.B)(), Zs = (0, fs.g)(ws), Us = (0, us.useRef)(null), qs = `${Gs.map((ss=>ss.scope)).join()}/${Zs.length>0}`, {
-        before: ks,
-        after: Qs
-      } = (0, os.d)(Us, "x", qs), Ms = (ss, ws) => {
-        const Gs = Us.current,
-          us = ss * Gs.clientWidth * .75,
-          ns = (0, os.b)(Gs, "x", Gs.scrollLeft + us),
-          cs = ss < 0 ? Gs.firstElementChild : Gs.lastElementChild;
-        (ss < 0 ? !ns.before : !ns.after) && cs instanceof HTMLElement && document.activeElement === ws && ws.matches(":focus-visible") && cs.focus({
-          preventScroll: !0
-        }), Gs.scrollBy({
-          left: us,
-          behavior: "smooth"
-        })
-      };
-      return (0, xs.jsxs)("div", {
-        className: "AchievementSetPickerFrame",
-        children: [ks && (0, xs.jsx)(Xs, {
-          direction: -1,
-          onClick: Ms
-        }), (0, xs.jsxs)("div", {
-          ref: Us,
-          className: cs()("AchievementSetPicker", {
-            FadeBefore: ks,
-            FadeAfter: Qs
-          }),
-          children: [Gs.map((ss => {
-            const Gs = (0, as.z)(ws, ss);
-            return (0, xs.jsx)(As, {
-              name: (0, Ps.z)(bs, ss.scope),
-              count: bs("achievements:unlockedCount", {
-                unlocked: Gs.unlocked,
-                total: Gs.total
-              }),
-              toClaim: Gs.toClaim,
-              mastered: Gs.mastered,
-              onClick: () => {
-                ns(ss.scope)
-              }
-            }, ss.scope)
-          })), Zs.length > 0 && (0, xs.jsx)(As, {
-            name: bs("achievements:creatorGames"),
-            count: bs("achievements:creatorUnlockedCount", {
-              count: Zs.reduce(((ss, ws) => ss + ws.unlocked), 0)
-            }),
-            mastered: !1,
-            onClick: Es
-          })]
-        }), Qs && (0, xs.jsx)(Xs, {
-          direction: 1,
-          onClick: Ms
-        })]
-      })
+  },
+  54063: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "logDepthDeclaration",
+      Vr = "#ifdef LOGARITHMICDEPTH\nuniform logarithmicDepthConstant: f32;varying vFragmentDepth: f32;\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
-
-    function Xs(ss) {
-      let {
-        direction: ws,
-        onClick: Gs
-      } = ss;
-      const {
-        t: us
-      } = (0, Ks.B)();
-      return (0, xs.jsx)("button", {
-        type: "button",
-        className: cs()("AchievementSetPickerArrow", ws < 0 ? "AchievementSetPickerArrowBefore" : "AchievementSetPickerArrowAfter"),
-        "aria-label": us(ws < 0 ? "achievements:setsBack" : "achievements:setsMore"),
-        "data-pad-ignore": !0,
-        onClick: ss => {
-          Gs(ws, ss.currentTarget)
-        },
-        children: (0, xs.jsx)(bs.e, {
-          name: ws < 0 ? "caret-left" : "caret-right"
-        })
-      })
+  },
+  54098: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "logDepthVertex",
+      Vr = "#ifdef LOGARITHMICDEPTH\nvertexOutputs.vFragmentDepth=1.0+vertexOutputs.position.w;vertexOutputs.position.z=log2(max(0.000001,vertexOutputs.vFragmentDepth))*uniforms.logarithmicDepthConstant;\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
-
-    function As(ss) {
-      let {
-        name: ws,
-        count: Gs,
-        toClaim: us = 0,
-        mastered: ns,
-        onClick: Es
-      } = ss;
-      const {
-        t: bs,
-        selectedLanguage: os
-      } = (0, Ks.B)(), Zs = bs("achievements:toClaim", {
-        count: us.toLocaleString(os.code)
-      });
-      return (0, xs.jsxs)("div", {
-        ...(0, ks.lb)({
-          focusOnClick: !1
-        }),
-        className: cs()("AchievementSetPickerChip", {
-          Mastered: ns
-        }),
-        onClick: Es,
-        children: [(0, xs.jsx)("span", {
-          className: "AchievementSetPickerName",
-          children: ws
-        }), (0, xs.jsx)("span", {
-          className: "AchievementSetPickerCount",
-          children: Gs
-        }), us > 0 && (0, xs.jsx)("span", {
-          className: "AchievementSetPickerClaim",
-          title: Zs,
-          "aria-label": Zs,
-          children: us.toLocaleString(os.code)
-        })]
-      })
+  },
+  54052: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "mainUVVaryingDeclaration",
+      Vr = "#ifdef MAINUV{X}\nvarying vMainUV{X}: vec2f;\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
-
-    function ds(ss, ws, Gs) {
-      const us = [...ss];
-      return Gs < us.length ? [us[ws], us[Gs]] = [us[Gs], us[ws]] : us.push(...us.splice(ws, 1)), us
+  },
+  54022: (rr, Wr, or) => {
+    or.d(Wr, {
+      c: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "meshUboDeclaration",
+      Vr = "struct Mesh {world : mat4x4<f32>,\nvisibility : f32,};var<uniform> mesh : Mesh;\n#define WORLD_UBO\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
-
-    function is(ss, ws, Gs) {
-      let us;
-      if ("shelf" === ws.from) {
-        if (null === ws.badge.face.unlockedAt || "off" === Gs) return null;
-        us = function(ss, ws, Gs) {
-          const us = ss.findIndex((ss => (0, Zs.d)(ws, ss))),
-            ns = [...ss];
-          return -1 !== us ? (ns[us] = ws.face.key, ds(ns, us, Gs)) : (Gs < ns.length ? ns[Gs] = ws.face.key : ns.push(ws.face.key), ns)
-        }(ss, ws.badge, Gs)
-      } else {
-        if (ws.index < 0 || ws.index >= ss.length) return null;
-        const {
-          index: ns
-        } = ws;
-        us = "off" === Gs ? ss.filter(((ss, ws) => ws !== ns)) : ds(ss, ns, Gs)
-      }
-      return us.length === ss.length && us.every(((ws, Gs) => ws === ss[Gs])) || us.length > Es.g ? null : us
+  },
+  54013: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "sceneUboDeclaration",
+      Vr = "struct Scene {viewProjection : mat4x4<f32>,\n#ifdef MULTIVIEW\nviewProjectionR : mat4x4<f32>,\n#endif \nview : mat4x4<f32>,\nprojection : mat4x4<f32>,\nvEyePosition : vec4<f32>,\ninverseProjection : mat4x4<f32>,};\n#define SCENE_UBO\nvar<uniform> scene : Scene;\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
-    const sw = 400,
-      ww = 8,
-      Gw = 24,
-      uw = 48,
-      nw = .84,
-      Ew = 50,
-      Jw = "data-achievement-drop",
-      Kw = {
-        phase: "idle"
+  },
+  54093: (rr, Wr, or) => {
+    or.d(Wr, {
+      c: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "vertexColorMixing",
+      Vr = "#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\nvertexOutputs.vColor=vec4f(1.0);\n#ifdef VERTEXCOLOR\n#ifdef VERTEXALPHA\nvertexOutputs.vColor*=colorUpdated;\n#else\nvertexOutputs.vColor=vec4f(vertexOutputs.vColor.rgb*colorUpdated.rgb,vertexOutputs.vColor.a);\n#endif\n#endif\n#ifdef INSTANCESCOLOR\nvertexOutputs.vColor*=vertexInputs.instanceColor;\n#endif\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
+    }
+  },
+  54008: (rr, Wr, or) => {
+    or.r(Wr), or.d(Wr, {
+      defaultVertexShaderWGSL: () => FW
+    });
+    var mr = or(41233),
+      xr = or(54013),
+      Vr = or(54022),
+      Zr = or(54031);
+    const dr = "uvAttributeDeclaration",
+      Rr = "#if defined(UV{X}) && !defined(USE_VERTEX_PULLING)\nattribute uv{X}: vec2f;\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[dr] || (mr.b.IncludesShadersStoreWGSL[dr] = Rr);
+    const gr = {
+      name: dr,
+      shader: Rr
+    };
+    var Xr = or(54037),
+      nr = or(54041),
+      Sr = or(54046),
+      Er = or(54050);
+    const Br = "prePassVertexDeclaration",
+      Nr = "#ifdef PREPASS\n#ifdef PREPASS_LOCAL_POSITION\nvarying vPosition : vec3f;\n#endif\n#ifdef PREPASS_DEPTH\nvarying vViewPos: vec3f;\n#endif\n#ifdef PREPASS_NORMALIZED_VIEW_DEPTH\nvarying vNormViewDepth: f32;\n#endif\n#if defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR)\nuniform previousViewProjection: mat4x4f;varying vCurrentPosition: vec4f;varying vPreviousPosition: vec4f;\n#endif\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[Br] || (mr.b.IncludesShadersStoreWGSL[Br] = Nr);
+    const Ur = {
+      name: Br,
+      shader: Nr
+    };
+    var zr = or(54052);
+    const Dr = "samplerVertexDeclaration",
+      pr = "#if defined(_DEFINENAME_) && _DEFINENAME_DIRECTUV==0\nvarying v_VARYINGNAME_UV: vec2f;\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[Dr] || (mr.b.IncludesShadersStoreWGSL[Dr] = pr);
+    const Kr = {
+        name: Dr,
+        shader: pr
       },
-      jw = {
-        type: "none"
-      };
-
-    function bw(ss, ws) {
-      return {
-        state: ss,
-        effect: ws
-      }
-    }
-
-    function ow(ss) {
-      return bw(Kw, "dragging" === ss.phase ? {
-        type: "cancel"
-      } : "pending" === ss.phase ? {
-        type: "release"
-      } : jw)
-    }
-
-    function Zw(ss, ws, Gs) {
-      return Math.hypot(ws - ss.startX, Gs - ss.startY) > ww
-    }
-
-    function Uw(ss) {
-      return String(ss)
-    }
-    var Pw = Gs(11432);
-    const xw = 600,
-      qw = 150;
-
-    function kw(ss, ws) {
-      var Gs, us, ns;
-      return "off" === (ns = null === (Gs = document.elementFromPoint(ss, ws)) || void 0 === Gs || null === (us = Gs.closest(`[${Jw}]`)) || void 0 === us ? void 0 : us.getAttribute(Jw)) || "row" === ns ? ns : null !== ns && void 0 !== ns && /^\d+$/.test(ns) ? Number(ns) : null
-    }
-
-    function Qw(ss) {
-      const ws = new AbortController;
-      window.addEventListener("click", (Gs => {
-        Gs.target instanceof Node && ss.contains(Gs.target) && (Gs.preventDefault(), Gs.stopPropagation()), ws.abort()
-      }), {
-        capture: !0,
-        signal: ws.signal
-      }), setTimeout((() => {
-        ws.abort()
-      }), xw)
-    }
-
-    function Mw(ss, ws, Gs, us, ns, cs, Es) {
-      let Ks, bs = Kw,
-        os = 0,
-        Zs = 0,
-        Us = null,
-        Ps = {
-          x: ss.clientX,
-          y: ss.clientY
-        },
-        xs = !1,
-        qs = !1;
-      const ks = new AbortController,
-        Qs = ss.target instanceof Node && ss.target !== ws ? ss.target : null;
-      null === Qs || void 0 === Qs || Qs.addEventListener("touchmove", ns, {
-        passive: !1,
-        signal: ks.signal
-      });
-      const Ms = () => {
-          if (null === Us) return null;
-          const ss = (ws = Ps.x, Gs = Ps.y, us = Us.height, {
-            x: ws,
-            y: Gs - Gw - us / 2
-          });
-          var ws, Gs, us;
-          Us.moveTo(ss.x, ss.y);
-          const ns = kw(ss.x, ss.y);
-          return qs = "number" === typeof ns || "row" === ns, "row" === ns ? null : ns
-        },
-        ls = (ss, ws) => {
-          Ps = {
-            x: ss,
-            y: ws
-          }, cs().over(Gs, Ms())
-        },
-        Cs = ss => {
-          const ws = ss - Zs;
-          if (Zs = ss, os = requestAnimationFrame(Cs), null === us || !xs || qs) return;
-          const Gs = us.getBoundingClientRect(),
-            ns = us.scrollTop;
-          us.scrollTop += function(ss, ws, Gs, us) {
-            const ns = Math.min(uw, (Gs - ws) / 3);
-            if (ns <= 0) return 0;
-            const cs = ss < ws + ns ? -(ws + ns - ss) : ss > Gs - ns ? ss - (Gs - ns) : 0;
-            if (0 === cs) return 0;
-            const Es = Math.ceil(nw * Math.min(us, Ew) * Math.min(1, Math.abs(cs) / ns));
-            return Math.sign(cs) * Es
-          }(Ps.y, Gs.top, Gs.bottom, ws), us.scrollTop !== ns && ls(Ps.x, Ps.y)
-        },
-        ms = ss => {
-          var Gs;
-          clearTimeout(Ks), cancelAnimationFrame(os), ks.abort(), null === (Gs = Us) || void 0 === Gs || Gs.remove(), Us = null, ss && Qw(ws), Es()
-        },
-        gs = ss => {
-          switch (ss.type) {
-            case "none":
-              return;
-            case "wait":
-              return void(Ks = setTimeout((() => {
-                rs({
-                  type: "hold"
-                })
-              }), sw));
-            case "release":
-              return void ms(!1);
-            case "pickUp":
-              return Pw.e.play("badgePickedUp"), Us = function(ss) {
-                var ws, Gs;
-                const us = null !== (ws = ss.querySelector(".AchievementIcon")) && void 0 !== ws ? ws : ss,
-                  ns = document.createElement("div");
-                ns.className = "AchievementShowcaseTouchDragBadge", ns.style.fontSize = getComputedStyle(ss).fontSize, ns.append(us.cloneNode(!0)), (null !== (Gs = ss.closest(".AchievementCabinetView")) && void 0 !== Gs ? Gs : document.body).append(ns);
-                const cs = ns.getBoundingClientRect();
-                return {
-                  height: cs.height,
-                  moveTo: (ss, ws) => {
-                    ns.style.transform = `translate(${ss-cs.left-cs.width/2}px, ${ws-cs.top-cs.height/2}px)`
-                  },
-                  remove: () => {
-                    ns.remove()
-                  }
-                }
-              }(ws), cs().pickUp(Gs), ls(ss.x, ss.y), void(os = requestAnimationFrame((ss => {
-                Zs = ss, Cs(ss)
-              })));
-            case "drag":
-              return xs = ss.moved, void ls(ss.x, ss.y);
-            case "drop": {
-              Ps = {
-                x: ss.x,
-                y: ss.y
-              };
-              const ws = Ms();
-              return ms(!0), void cs().drop(Gs, ws)
-            }
-            case "cancel":
-              return ms(!0), void cs().cancel();
-            case "tap":
-              return ms(!1), cs().cancel(), ws.click(), void Qw(ws)
-          }
-        },
-        rs = ss => {
-          const ws = function(ss, ws) {
-            switch (ws.type) {
-              case "press": {
-                if ("idle" !== ss.phase) return bw(ss, jw);
-                const {
-                  pointerId: Gs,
-                  x: us,
-                  y: ns
-                } = ws;
-                return bw({
-                  phase: "pending",
-                  pointerId: Gs,
-                  startX: us,
-                  startY: ns,
-                  x: us,
-                  y: ns
-                }, {
-                  type: "wait"
-                })
-              }
-              case "pointerDown":
-                return "idle" === ss.phase || ws.pointerId === ss.pointerId ? bw(ss, jw) : ow(ss);
-              case "move": {
-                if ("idle" === ss.phase || ws.pointerId !== ss.pointerId) return bw(ss, jw);
-                const {
-                  x: Gs,
-                  y: us
-                } = ws;
-                if ("pending" === ss.phase) return Zw(ss, Gs, us) ? ow(ss) : bw({
-                  ...ss,
-                  x: Gs,
-                  y: us
-                }, jw);
-                const ns = ss.moved || Zw(ss, Gs, us);
-                return bw({
-                  ...ss,
-                  moved: ns
-                }, {
-                  type: "drag",
-                  x: Gs,
-                  y: us,
-                  moved: ns
-                })
-              }
-              case "hold":
-                return "pending" !== ss.phase ? bw(ss, jw) : bw({
-                  phase: "dragging",
-                  pointerId: ss.pointerId,
-                  startX: ss.startX,
-                  startY: ss.startY,
-                  moved: !1
-                }, {
-                  type: "pickUp",
-                  x: ss.x,
-                  y: ss.y
-                });
-              case "up":
-                return "idle" === ss.phase || ws.pointerId !== ss.pointerId ? bw(ss, jw) : "pending" === ss.phase ? bw(Kw, {
-                  type: "release"
-                }) : bw(Kw, ss.moved || Zw(ss, ws.x, ws.y) ? {
-                  type: "drop",
-                  x: ws.x,
-                  y: ws.y
-                } : {
-                  type: "tap"
-                });
-              case "cancel":
-                return "idle" === ss.phase || void 0 !== ws.pointerId && ws.pointerId !== ss.pointerId ? bw(ss, jw) : ow(ss)
-            }
-          }(bs, ss);
-          bs = ws.state, gs(ws.effect)
-        },
-        {
-          signal: Ds
-        } = ks;
-      return window.addEventListener("pointerdown", (ss => {
-        rs({
-          type: "pointerDown",
-          pointerId: ss.pointerId
-        })
-      }), {
-        capture: !0,
-        signal: Ds
-      }), window.addEventListener("pointermove", (ss => {
-        rs({
-          type: "move",
-          pointerId: ss.pointerId,
-          x: ss.clientX,
-          y: ss.clientY
-        })
-      }), {
-        signal: Ds
-      }), window.addEventListener("pointerup", (ss => {
-        rs({
-          type: "up",
-          pointerId: ss.pointerId,
-          x: ss.clientX,
-          y: ss.clientY
-        })
-      }), {
-        signal: Ds
-      }), window.addEventListener("pointercancel", (ss => {
-        rs({
-          type: "cancel",
-          pointerId: ss.pointerId
-        })
-      }), {
-        signal: Ds
-      }), window.addEventListener("contextmenu", (ss => {
-        ss.preventDefault()
-      }), {
-        capture: !0,
-        signal: Ds
-      }), window.addEventListener("visibilitychange", (() => {
-        document.hidden && rs({
-          type: "cancel"
-        })
-      }), {
-        signal: Ds
-      }), window.addEventListener("blur", (() => {
-        rs({
-          type: "cancel"
-        })
-      }), {
-        signal: Ds
-      }), rs({
-        type: "press",
-        pointerId: ss.pointerId,
-        x: ss.clientX,
-        y: ss.clientY
-      }), {
-        dispatch: rs,
-        dragging: () => "dragging" === bs.phase
-      }
-    }
-
-    function lw(ss, ws, Gs) {
-      const [ns, cs] = (0, us.useState)(null), [Es, Ks] = (0, us.useState)(null), [bs, os] = (0, us.useState)((() => window.matchMedia("(pointer: fine)").matches)), Zs = (0, us.useRef)(void 0), Us = () => {
-        clearTimeout(Zs.current), cs(null), Ks(null)
-      }, Ps = function(ss, ws) {
-        const Gs = (0, us.useRef)(ws);
-        Gs.current = ws;
-        const ns = (0, us.useRef)(null),
-          cs = (0, us.useCallback)((() => {
-            var ss;
-            null === (ss = ns.current) || void 0 === ss || ss.dispatch({
-              type: "cancel"
-            })
-          }), []);
-        (0, us.useEffect)((() => cs), [cs]);
-        const Es = (0, us.useRef)({
-          swiped: !1,
-          lastScrollAt: -1 / 0
-        });
-        (0, us.useEffect)((() => {
-          const ws = ss.current;
-          if (null === ws) return;
-          const Gs = new AbortController,
-            {
-              signal: us
-            } = Gs;
-          return ws.addEventListener("scroll", (() => {
-            Es.current.lastScrollAt = performance.now()
-          }), {
-            passive: !0,
-            signal: us
-          }), ws.addEventListener("pointercancel", (() => {
-            Es.current.swiped = !0
-          }), {
-            signal: us
-          }), window.addEventListener("pointerup", (() => {
-            Es.current.swiped = !1
-          }), {
-            signal: us
-          }), () => {
-            Gs.abort()
-          }
-        }), [ss]);
-        const Ks = (0, us.useCallback)((ss => {
-            var ws;
-            null !== (ws = ns.current) && void 0 !== ws && ws.dragging() && ss.cancelable && ss.preventDefault()
-          }), []),
-          bs = (0, us.useCallback)((ss => {
-            null === ss || void 0 === ss || ss.addEventListener("touchmove", Ks, {
-              passive: !1
-            })
-          }), [Ks]);
-        return {
-          press: (ws, us, cs) => {
-            if (!ws.isPrimary || null !== ns.current) return;
-            if (Es.current.swiped && performance.now() - Es.current.lastScrollAt < qw) return;
-            const bs = Mw(ws, us, cs, ss.current, Ks, (() => Gs.current), (() => {
-              ns.current === bs && (ns.current = null)
-            }));
-            ns.current = bs
-          },
-          cancel: cs,
-          scrollBlocker: bs
-        }
-      }(Gs, {
-        pickUp: cs,
-        over: (ws, Gs) => {
-          Ks(null !== Gs && null !== is(ss, ws, Gs) ? Gs : null)
-        },
-        drop: (Gs, us) => {
-          const ns = null === us ? null : is(ss, Gs, us);
-          Us(), null !== ns && (null === ws || void 0 === ws || ws(ns))
-        },
-        cancel: Us
-      }), xs = ss.join("\n"), {
-        cancel: qs
-      } = Ps;
-      (0, us.useEffect)((() => {
-        qs(), clearTimeout(Zs.current), cs(null), Ks(null)
-      }), [xs, qs]);
-      const ks = ws => null === ns ? null : is(ss, ns, ws),
-        Qs = ss => ({
-          [Jw]: Uw(ss),
-          onDragOver: ws => {
-            ws.stopPropagation(), null !== ks(ss) ? (ws.preventDefault(), ws.dataTransfer.dropEffect = "move", Ks(ss)) : Ks(null)
-          },
-          onDragLeave: ws => {
-            (function(ss) {
-              const {
-                relatedTarget: ws,
-                currentTarget: Gs,
-                clientX: us,
-                clientY: ns
-              } = ss;
-              if (ws instanceof Node) return !Gs.contains(ws);
-              const cs = Gs.getBoundingClientRect();
-              return us < cs.left || us >= cs.right || ns < cs.top || ns >= cs.bottom
-            })(ws) && Ks((ws => ws === ss ? null : ws))
-          },
-          onDrop: Gs => {
-            Gs.preventDefault(), Gs.stopPropagation();
-            const us = ks(ss);
-            Us(), null !== us && (null === ws || void 0 === ws || ws(us))
-          }
-        }),
-        Ms = ss => ({
-          ref: Ps.scrollBlocker,
-          draggable: bs,
-          onPointerDown: ws => {
-            os("mouse" === ws.pointerType), "mouse" !== ws.pointerType && Ps.press(ws.nativeEvent, ws.currentTarget, ss)
-          },
-          onDragStart: ws => {
-            ! function(ss) {
-              ss.dataTransfer.effectAllowed = "move", ss.dataTransfer.setData("text/plain", "")
-            }(ws), clearTimeout(Zs.current), Zs.current = setTimeout((() => {
-              cs(ss)
-            }))
-          },
-          onDragEnd: Us
-        });
-      return {
-        shelfBadge: ss => null !== ws && null !== ss.face.unlockedAt ? Ms({
-          from: "shelf",
-          badge: ss
-        }) : void 0,
-        slot: (ss, Gs) => ({
-          props: null === ws ? {} : {
-            ...Gs ? Ms({
-              from: "showcase",
-              index: ss
-            }) : {},
-            ...Qs(ss)
-          },
-          dragged: "showcase" === (null === ns || void 0 === ns ? void 0 : ns.from) && ns.index === ss,
-          target: null !== ks(ss),
-          over: Es === ss
-        }),
-        row: () => null === ws ? {} : {
-          [Jw]: Uw("row"),
-          onDragOver: ss => {
-            ss.stopPropagation(), Ks(null)
-          },
-          onDrop: ss => {
-            ss.stopPropagation()
-          }
-        },
-        off: () => null === ws ? {} : Qs("off")
-      }
-    }
-    const Cw = "(max-width: 600px)",
-      mw = .6,
-      gw = 120;
-
-    function rw(ss, ws) {
-      return ws.offsetHeight + (parseFloat(getComputedStyle(ss).rowGap) || 0)
-    }
-
-    function Dw(ss) {
-      let {
-        snapshot: ws,
-        context: Gs,
-        openOnKey: ns = null
-      } = ss;
-      const {
-        t: ks,
-        selectedLanguage: Qs
-      } = (0, Ks.B)(), [Ms, ls] = (0, us.useState)(null), Cs = (0, us.useRef)(new Map), ms = (0, us.useRef)(null), gs = (0, us.useRef)(null), rs = (0, us.useRef)(null), Ds = (0, us.useRef)(null), ys = (0, us.useRef)(null), Fs = (0, Ts.v)(ws.shown.sets), zs = (0, us.useMemo)((() => (0, Zs.p)(ws, Fs)), [ws, Fs]), Os = zs.map((ss => ss.scope)).join(), Is = void 0 === ws.otherPlayer || null !== Gs.saveShowcase, es = function(ss, ws) {
-        const [Gs, ns] = (0, us.useState)(null), cs = ws && !1 !== Gs, {
-          cabinet: Es,
-          column: Ks,
-          showcase: bs,
-          shelves: os
-        } = ss;
-        (0, us.useLayoutEffect)((() => {
-          const ss = Es.current,
-            ws = Ks.current,
-            Gs = bs.current;
-          if (null === ss || null === ws || null === Gs) return;
-          const us = () => {
-            const us = window.matchMedia(Cw).matches ? ss.clientHeight * mw : 0;
-            ns(ws.clientHeight - us - rw(ws, Gs) >= gw)
-          };
-          us();
-          const cs = new ResizeObserver(us);
-          return cs.observe(ws), cs.observe(Gs), () => {
-            cs.disconnect()
-          }
-        }), [Es, Ks, bs, cs]);
-        const Zs = (0, us.useRef)(null);
-        return (0, us.useLayoutEffect)((() => {
-          if (null === Gs) return;
-          const ss = Zs.current;
-          if (Zs.current = cs, !1 !== ss || !cs) return;
-          const ws = Ks.current,
-            us = bs.current,
-            ns = os.current,
-            Es = null === ns || void 0 === ns ? void 0 : ns.querySelector(".AchievementCabinetBadge.Picked");
-          if (ws && us && ns && Es) {
-            const ss = Es.getBoundingClientRect(),
-              Gs = ns.getBoundingClientRect().top - ss.top;
-            Gs > 0 && Gs < rw(ws, us) + ss.height && (ns.scrollTop -= Gs)
-          }
-        }), [Ks, bs, os, cs, Gs]), cs
-      }({
-        cabinet: ys,
-        column: rs,
-        showcase: Ds,
-        shelves: gs
-      }, Is && ws.showcase.length > 0), Bs = (0, us.useMemo)((() => (0, Ts.f)(ws, Fs)), [ws, Fs]), {
-        after: Hs
-      } = (0, os.d)(gs, "y", `${Os}|${es}|${Bs.length>0}`), {
-        saveShowcase: Ss
-      } = Gs, ts = (0, hs.d)(), Ws = lw(ws.showcase, Ss && !ts ? ss => {
-        Ss(ss).catch((ss => {
-          console.warn("Couldn't save the achievement showcase", ss)
-        }))
-      } : null, gs), Vs = (0, us.useMemo)((() => zs.map((ss => ({
-        set: ss,
-        badges: (0, Zs.z)(ws, ss, Fs),
-        mastered: (0, as.z)(ws, ss, Fs).mastered,
-        retiresAtMs: (0, Ts.r)(ss)
-      })))), [ws, zs, Fs]), Ls = (0, us.useMemo)((() => [...Vs, ...Bs].flatMap((ss => ss.badges))), [Vs, Bs]), [ps] = (0, us.useState)((() => null !== ns && (0, Zs.j)(Ls, ns) ? ns : null)), [fs, Xs] = (0, us.useState)((() => {
-        const ss = null === ps ? null : (0, Zs.j)(Ls, ps);
-        return null === ps || null === ss || ss.face.key === ps ? null : {
-          badgeKey: ss.key,
-          tierKey: ps
-        }
-      })), [As, ds] = (0, us.useState)(null !== ps), [is, sw] = (0, us.useState)((() => ({
-        withRecord: ws.hasRecord,
-        key: null !== ps && void 0 !== ps ? ps : (0, Zs.w)(ws, Vs[0].badges)
-      })));
-      !is.withRecord && ws.hasRecord && sw({
-        withRecord: !0,
-        key: null !== ps && void 0 !== ps ? ps : (0, Zs.w)(ws, Vs[0].badges)
-      }), (0, us.useEffect)((() => {
-        if (null === ps) return;
-        const ss = requestAnimationFrame((() => {
-          var ss;
-          const ws = null === (ss = gs.current) || void 0 === ss ? void 0 : ss.querySelector(".AchievementCabinetBadge.Picked");
-          null === ws || void 0 === ws || ws.scrollIntoView({
-            block: window.matchMedia(Cw).matches ? "start" : "nearest"
-          })
-        }));
-        return () => {
-          cancelAnimationFrame(ss)
-        }
-      }), []);
-      const ww = null !== Ms && void 0 !== Ms ? Ms : is.key,
-        Gw = null === ww ? null : (0, Zs.j)(Ls, ww),
-        uw = (ss, ws) => {
-          ls(ss), Xs(null), ds(!0), null !== ws && window.matchMedia(Cw).matches && requestAnimationFrame((() => {
-            ws.scrollIntoView({
-              block: "start",
-              behavior: "smooth"
-            })
-          }))
-        },
-        nw = Is && (0, xs.jsxs)("div", {
-          ...Ws.row(),
-          ref: Ds,
-          className: "AchievementCabinetShowcase",
-          children: [Array.from({
-            length: Es.g
-          }, ((ss, Gs) => {
-            const us = Gs < ws.showcase.length ? (0, as.j)(ws, ws.showcase[Gs]) : null,
-              ns = Ws.slot(Gs, null !== us),
-              Es = {
-                ...ns.props,
-                className: cs()("AchievementCabinetShowcaseSlot", {
-                  Dragged: ns.dragged,
-                  DropTarget: ns.target,
-                  DropOver: ns.over
-                })
-              };
-            return us ? (0, xs.jsx)("button", {
-              ...Es,
-              type: "button",
-              onClick: ss => {
-                uw(us.key, es ? null : ss.currentTarget)
-              },
-              children: (0, xs.jsx)(Us.e, {
-                scope: us.scope,
-                id: us.id,
-                locked: !1
-              })
-            }, Gs) : (0, xs.jsx)("span", {
-              ...Es
-            }, Gs)
-          })), (0, xs.jsx)("span", {
-            className: "AchievementCabinetShowcaseLabel",
-            children: ks("achievements:showcaseLabel")
-          })]
-        });
-      return (0, xs.jsxs)("div", {
-        ref: ys,
-        className: cs()("AchievementCabinetView", {
-          SheetOpen: As && null !== Gw
-        }),
-        children: [(0, xs.jsx)(Ns, {
-          snapshot: ws,
-          sets: zs,
-          onPick: ss => {
-            var ws, Gs, us;
-            const ns = Vs.find((ws => ws.set.scope === ss)).badges,
-              cs = null !== (ws = (0, Zs.t)(ns)) && void 0 !== ws ? ws : null === (Gs = ns[0]) || void 0 === Gs ? void 0 : Gs.key;
-            cs && (ls(cs), Xs(null)), ds(!1), null === (us = Cs.current.get(ss)) || void 0 === us || us.scrollIntoView({
-              block: "start",
-              behavior: "smooth"
-            })
-          },
-          onCreatorGames: () => {
-            var ss;
-            ds(!1), null === (ss = ms.current) || void 0 === ss || ss.scrollIntoView({
-              block: "start",
-              behavior: "smooth"
-            })
-          }
-        }), (0, xs.jsxs)("div", {
-          className: "AchievementCabinetPanes",
-          children: [(0, xs.jsxs)("div", {
-            ...Ws.off(),
-            ref: rs,
-            className: "AchievementCabinetShelvesColumn",
-            children: [es && nw, (0, xs.jsxs)("div", {
-              ref: gs,
-              className: cs()("AchievementCabinetShelves", {
-                MoreBelow: Hs
-              }),
-              children: [!es && nw, Vs.map((ss => {
-                let {
-                  set: us,
-                  badges: ns,
-                  mastered: cs,
-                  retiresAtMs: Es
-                } = ss;
-                const Ks = (0, as.v)(ws, us.scope),
-                  os = null === Es || cs ? null : (0, Ts.b)(Es, Fs);
-                return (0, xs.jsxs)("section", {
-                  ref: ss => {
-                    ss ? Cs.current.set(us.scope, ss) : Cs.current.delete(us.scope)
-                  },
-                  className: "AchievementCabinetShelf",
-                  children: [(0, xs.jsxs)("div", {
-                    className: "AchievementCabinetShelfLabel",
-                    children: [cs && (0, xs.jsx)(bs.e, {
-                      name: "crown"
-                    }), (0, xs.jsx)("span", {
-                      children: (0, Ps.z)(ks, us.scope)
-                    }), Ks > 0 && (0, xs.jsx)("span", {
-                      className: "AchievementCabinetShelfSecrets",
-                      children: 1 === Ks ? ks("achievements:secretsEarnedOne") : ks("achievements:secretsEarnedMany", {
-                        count: Ks.toLocaleString(Qs.code)
-                      })
-                    }), os && (0, xs.jsx)("span", {
-                      className: "AchievementCabinetShelfEndsIn",
-                      children: (0, Ps.s)(ks, Qs.code, os)
-                    })]
-                  }), (0, xs.jsx)("div", {
-                    className: "AchievementCabinetShelfItems",
-                    children: ns.map((ss => {
-                      const ws = (0, Ts.d)(ss, Fs);
-                      return (0, xs.jsx)(qs, {
-                        badge: ss,
-                        rarities: Gs.rarities,
-                        picked: ss === Gw,
-                        onPick: ws => {
-                          uw(ss.key, ws)
-                        },
-                        dragProps: Ws.shelfBadge(ss),
-                        endsIn: null === ws || ws === Es ? null : (0, Ts.b)(ws, Fs)
-                      }, ss.key)
-                    }))
-                  })]
-                }, us.scope)
-              })), Bs.length > 0 && (0, xs.jsx)(vs, {
-                groups: Bs,
-                rarities: Gs.rarities,
-                picked: Gw,
-                onPick: uw,
-                dragProps: Ws.shelfBadge
-              }), (0, xs.jsx)("div", {
-                ref: ms,
-                children: (0, xs.jsx)(Ys.e, {
-                  snapshot: ws
-                })
-              }), (0, xs.jsx)("div", {
-                className: "AchievementCabinetSheetSpace"
-              })]
-            })]
-          }), Gw && (0, xs.jsx)(Rs, {
-            badge: Gw,
-            snapshot: ws,
-            context: Gs,
-            shownKey: (null === fs || void 0 === fs ? void 0 : fs.badgeKey) === Gw.key ? fs.tierKey : null,
-            onShowTier: ss => {
-              Xs({
-                badgeKey: Gw.key,
-                tierKey: ss
-              })
-            },
-            onClose: () => {
-              ds(!1)
-            },
-            nowMs: Fs
-          }, Gw.key)]
-        })]
-      })
-    }
-  },
-  45410: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      d: () => Us,
-      e: () => Zs,
-      f: () => os
-    });
-    var us = Gs(67),
-      ns = Gs(1389),
-      cs = Gs(1733),
-      Es = Gs(45395),
-      Ks = Gs(40120),
-      bs = Gs(1481);
-
-    function os(ss) {
-      const [ws, Gs] = (0, us.useState)(null), [ns, cs] = (0, us.useState)(null);
-      return {
-        claiming: ws === ss,
-        failed: ns === ss,
-        send: ws => {
-          Gs(ss), cs(null), ws().catch((ws => {
-            console.warn("Couldn't claim achievements", ws), cs(ss)
-          })).finally((() => {
-            Gs((ws => ws === ss ? null : ws))
-          }))
-        }
-      }
-    }
-
-    function Zs(ss) {
-      let {
-        badge: ws,
-        claims: Gs,
-        className: us,
-        failedClassName: Zs
-      } = ss;
-      const {
-        t: Us,
-        selectedLanguage: Ps
-      } = (0, ns.B)(), xs = os(ws.key), qs = (0, Es.n)(ws);
-      return qs ? qs.here ? (0, bs.jsxs)(bs.Fragment, {
-        children: [(0, bs.jsx)(cs.q, {
-          className: us,
-          disabled: xs.claiming,
-          onClick: () => {
-            xs.send((() => Gs.claim(qs.keys)))
-          },
-          children: [Us("achievements:claim"), ...(0, Ks.J)(Us, Ps.code, qs.xp, qs.rewards)].join(" \xb7 ")
-        }), xs.failed && (0, bs.jsx)("span", {
-          className: Zs,
-          children: Us("achievements:claimFailed")
-        })]
-      }) : (0, bs.jsx)(cs.q, {
-        className: us,
-        disabled: !0,
-        children: Us("achievements:claimIn", {
-          game: (0, Ks.z)(Us, ws.face.scope)
-        })
-      }) : null
-    }
-
-    function Us(ss) {
-      let {
-        snapshot: ws,
-        claims: Gs,
-        className: us,
-        failedClassName: Es
-      } = ss;
-      const {
-        t: Ks,
-        selectedLanguage: Zs
-      } = (0, ns.B)(), Us = os("all"), Ps = ws.claimable.length;
-      return 0 === Ps ? null : (0, bs.jsxs)(bs.Fragment, {
-        children: [(0, bs.jsx)(cs.q, {
-          className: us,
-          disabled: Us.claiming,
-          analyticsClick: {
-            id: "achievements.claim_all",
-            value: String(Ps)
-          },
-          onClick: () => {
-            Us.send(Gs.claimAll)
-          },
-          children: Ks("achievements:claimAll", {
-            count: Ps.toLocaleString(Zs.code)
-          })
-        }), Us.failed && (0, bs.jsx)("span", {
-          className: Es,
-          children: Ks("achievements:claimFailed")
-        })]
-      })
-    }
-  },
-  45454: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      e: () => xs,
-      f: () => Us
-    });
-    Gs(45457);
-    var us = Gs(1294),
-      ns = Gs.n(us),
-      cs = Gs(1389),
-      Es = Gs(40099),
-      Ks = Gs(45437),
-      bs = Gs(40120),
-      os = Gs(45466),
-      Zs = Gs(1481);
-
-    function Us() {
-      const {
-        t: ss
-      } = (0, cs.B)();
-      return (0, Zs.jsx)("span", {
-        className: "AchievementUnverifiedBadge",
-        title: ss("achievements:unverifiedHint"),
-        children: ss("achievements:unverified")
-      })
-    }
-
-    function Ps(ss) {
-      let {
-        snapshot: ws
-      } = ss;
-      const {
-        t: Gs,
-        selectedLanguage: us
-      } = (0, cs.B)(), Es = us.code, Ks = (0, os.g)(ws);
-      return (0, Zs.jsxs)("div", {
-        className: "AchievementCreatorGames",
-        children: [(0, Zs.jsx)("p", {
-          className: "AchievementCreatorGamesNotice",
-          children: 0 === Ks.length ? Gs("achievements:creatorGamesEmpty") : Gs("achievements:creatorGamesNotice")
-        }), Ks.map((ss => (0, Zs.jsxs)("section", {
-          className: ns()("AchievementCreatorGame", {
-            Current: ss.current
-          }),
-          children: [(0, Zs.jsxs)("div", {
-            className: "AchievementCreatorGameHeading",
-            children: [(0, Zs.jsx)("span", {
-              className: "AchievementCreatorGameName",
-              children: ss.name
-            }), (0, Zs.jsx)(Us, {}), (0, Zs.jsx)("span", {
-              className: "AchievementCreatorGameCount",
-              children: null === ss.total ? Gs("achievements:creatorUnlockedCount", {
-                count: ss.unlocked.toLocaleString(Es)
-              }) : Gs("achievements:unlockedCount", {
-                unlocked: ss.unlocked.toLocaleString(Es),
-                total: ss.total.toLocaleString(Es)
-              })
-            })]
-          }), ss.achievements.map((ss => (0, Zs.jsx)(qs, {
-            view: ss
-          }, ss.key)))]
-        }, ss.scope)))]
-      })
-    }
-
-    function xs(ss) {
-      let {
-        snapshot: ws
-      } = ss;
-      const {
-        t: Gs
-      } = (0, cs.B)();
-      return 0 === (0, os.g)(ws).length ? null : (0, Zs.jsxs)("section", {
-        className: "AchievementCreatorGamesSection",
-        children: [(0, Zs.jsx)("h3", {
-          className: "AchievementCreatorGamesSectionTitle",
-          children: Gs("achievements:creatorGames")
-        }), (0, Zs.jsx)(Ps, {
-          snapshot: ws
-        })]
-      })
-    }
-
-    function qs(ss) {
-      let {
-        view: ws
-      } = ss;
-      const {
-        t: Gs,
-        selectedLanguage: us
-      } = (0, cs.B)(), os = null === ws.unlockedAt;
-      return (0, Zs.jsxs)("div", {
-        className: ns()("AchievementRow", {
-          Locked: os
-        }),
-        children: [(0, Zs.jsx)(Es.e, {
-          className: "AchievementRowIcon",
-          scope: ws.scope,
-          id: ws.id,
-          locked: os
-        }), (0, Zs.jsxs)("div", {
-          className: "AchievementRowBody",
-          children: [(0, Zs.jsx)("span", {
-            className: "AchievementRowTitle",
-            children: ws.title
-          }), (0, Zs.jsx)("span", {
-            className: "AchievementRowDescription",
-            children: ws.description
-          }), (0, Zs.jsxs)("div", {
-            className: "AchievementRowMeta",
-            children: [ws.progress && (0, Zs.jsx)(Ks.c, {
-              value: ws.progress.value,
-              target: ws.progress.target
-            }), null !== ws.unlockedAt && (0, Zs.jsx)("span", {
-              children: Gs("achievements:unlockedOn", {
-                date: (0, bs.c)(us.code, ws.unlockedAt)
-              })
-            })]
-          })]
-        })]
-      })
-    }
-  },
-  45470: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      d: () => Zs
-    });
-    var us = Gs(1294),
-      ns = Gs.n(us),
-      cs = Gs(40134),
-      Es = Gs(1389),
-      Ks = Gs(1656),
-      bs = Gs(40120),
-      os = Gs(1481);
-
-    function Zs(ss) {
-      let {
-        level: ws,
-        totalXp: Gs,
-        wide: us = !1
-      } = ss;
-      const {
-        t: Zs,
-        selectedLanguage: Us
-      } = (0, Es.B)();
-      if (!cs.c) return null;
-      const Ps = Us.code,
-        xs = (0, bs.T)(Zs, Ps, ws);
-      let qs;
-      return us ? qs = xs : void 0 !== Gs && (qs = Zs("achievements:xp", {
-        xp: Gs.toLocaleString(Ps)
-      })), (0, os.jsxs)("div", {
-        className: ns()("AchievementLevelChip", {
-          Wide: us
-        }),
-        title: xs,
-        children: [(0, os.jsxs)("span", {
-          className: "AchievementLevelChipBadge",
-          style: {
-            color: (0, cs.d)(ws.level)
-          },
-          children: [(0, os.jsx)(Ks.e, {
-            name: "trophy"
-          }), Zs("achievements:accountLevel", {
-            level: ws.level.toLocaleString(Ps)
-          })]
-        }), (us || void 0 !== qs) && (0, os.jsxs)("span", {
-          className: "AchievementLevelChipBody",
-          children: [us && (0, os.jsx)("span", {
-            className: "AchievementLevelChipBar",
-            children: (0, os.jsx)("span", {
-              className: "AchievementLevelChipFill",
-              style: {
-                width: 100 * ws.xpIntoLevel / ws.xpForNextLevel + "%"
-              }
-            })
-          }), void 0 !== qs && (0, os.jsx)("span", {
-            className: "AchievementLevelChipText",
-            children: qs
-          })]
-        })]
-      })
-    }
-  },
-  45484: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      e: () => bs
-    });
-    const us = 64;
-    var ns = Gs(1798),
-      cs = Gs(1315),
-      Es = Gs(4759),
-      Ks = Gs(40127);
-    async function bs(ss) {
-      const ws = await cs.userContextManager.getCurrentUserContext(),
-        Gs = [];
-      try {
-        for (let cs = 0; cs < ss.length; cs += us) {
-          const Ks = {
-              achKeys: ss.slice(cs, cs + us)
-            },
-            bs = await ns.e.makeSocialApiRequest("/social/claim-achievements", ws, Ks, {
-              retries: 0
-            });
-          if (Gs.push(...bs.achClaimed), bs.achPass) {
-            const {
-              achPassSeasonId: ss,
-              achPassXp: Gs,
-              achPassGainedXp: us
-            } = bs.achPass;
-            Es.b.noteClaimedXp(ws, ss, Gs, us)
-          }
-        }
-      } finally {
-        (0, Ks.c)()
-      }
-      return Gs
-    }
-  },
-  45434: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      b: () => Us,
-      d: () => Zs
-    });
-    var us = Gs(67),
-      ns = Gs(1798),
-      cs = Gs(1315),
-      Es = Gs(40127);
-    let Ks = 0;
-    const bs = new Set;
-
-    function os(ss) {
-      Ks = ss;
-      for (const ws of bs) ws()
-    }
-
-    function Zs() {
-      const [ss, ws] = (0, us.useState)(Ks > 0);
-      return (0, us.useEffect)((() => {
-        const ss = () => {
-          ws(Ks > 0)
-        };
-        return ss(), bs.add(ss), () => {
-          bs.delete(ss)
-        }
-      }), []), ss
-    }
-    async function Us(ss) {
-      os(Ks + 1);
-      try {
-        const ws = {
-            achKeys: [...ss]
-          },
-          Gs = await ns.e.makeSocialApiRequest("/social/set-achievement-showcase", await cs.userContextManager.getCurrentUserContext(), ws, {
-            retries: 0
-          });
-        return (0, Es.c)(), Gs.achShowcase
-      } finally {
-        os(Ks - 1)
-      }
-    }
-  },
-  45466: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      e: () => Es,
-      g: () => cs
-    });
-    var us = Gs(4079);
-
-    function ns(ss, ws) {
-      let Gs = 0;
-      for (const cs in ss.unlocks) {
-        var ns;
-        (null === (ns = (0, us.n)(cs)) || void 0 === ns ? void 0 : ns.scope) === ws && Gs++
-      }
-      return Gs
-    }
-
-    function cs(ss) {
-      const {
-        creatorSet: ws
-      } = ss, Gs = [];
-      if (ws) {
-        const {
-          scope: cs,
-          name: Es
-        } = ws.game, Ks = ws.achievements.map((ws => {
-          const Gs = (0, us.h)(cs, ws.id),
-            ns = Object.hasOwn(ss.unlocks, Gs) ? ss.unlocks[Gs] : null,
-            Es = Object.hasOwn(ss.counters, Gs) ? ss.counters[Gs] : 0;
-          return {
-            key: Gs,
-            scope: cs,
-            id: ws.id,
-            title: ws.title,
-            description: ws.description,
-            unlockedAt: ns,
-            progress: null === ns && void 0 !== ws.target ? {
-              value: Math.min(Es, ws.target),
-              target: ws.target
-            } : null
-          }
-        }));
-        Gs.push({
-          scope: cs,
-          name: Es,
-          current: !0,
-          unlocked: ns(ss, cs),
-          total: Ks.length,
-          achievements: [...Ks.filter((ss => null !== ss.unlockedAt)), ...Ks.filter((ss => null === ss.unlockedAt))]
-        })
-      }
-      for (const us of ss.creatorGames) us.scope !== (null === ws || void 0 === ws ? void 0 : ws.game.scope) && Gs.push({
-        scope: us.scope,
-        name: us.name,
-        current: !1,
-        unlocked: ns(ss, us.scope),
-        total: null,
-        achievements: []
-      });
-      return Gs
-    }
-
-    function Es(ss, ws) {
-      const Gs = (0, us.n)(ws);
-      if (!Gs || !(0, us.j)(Gs.scope)) return null;
-      const [ns] = cs(ss), Es = null !== ns && void 0 !== ns && ns.current && ns.scope === Gs.scope ? ns.achievements.find((ss => ss.key === ws)) : void 0;
-      return Es ? {
-        ...Es,
-        gameName: ns.name
-      } : null
-    }
-  },
-  45424: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      b: () => Zs,
-      d: () => bs
-    });
-    var us = Gs(67),
-      ns = Gs(1798),
-      cs = Gs(1311);
-    const Es = 6e4;
-    let Ks = null;
-
-    function bs() {
-      const {
-        userContext: ss,
-        isUserContextUpdating: ws
-      } = (0, cs.d)(), [Gs, bs] = (0, us.useState)(null);
-      return (0, us.useEffect)((() => {
-        if (ws) return;
-        let Gs = !0;
-        return bs(null),
-          function(ss, ws) {
-            var Gs;
-            if ((null === (Gs = Ks) || void 0 === Gs ? void 0 : Gs.userContext) === ss && ws - Ks.requestedAtMs < Es) return Ks.response;
-            const us = ns.e.makeSocialApiRequest("/social/get-friends-achievements", ss, {}),
-              cs = {
-                userContext: ss,
-                response: us,
-                requestedAtMs: ws
-              };
-            return Ks = cs, us.catch((() => {
-              Ks === cs && (Ks = null)
-            })), us
-          }(ss, Date.now()).then((ss => {
-            Gs && null !== ss.achHeld && bs(ss)
-          })).catch((ss => {
-            console.error("Failed to load friends' achievements", ss)
-          })), () => {
-            Gs = !1
-          }
-      }), [ws, ss]), Gs
-    }
-    let os = null;
-
-    function Zs(ss, ws) {
-      if (os) return os(ws);
-      const Gs = {
-        achKey: ws
-      };
-      return ns.e.makeSocialApiRequest("/social/get-achievement-friends", ss, Gs).then((ss => ss.achFriends))
-    }
-  },
-  45479: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      e: () => os,
-      g: () => Zs,
-      i: () => Us
-    });
-    var us = Gs(67),
-      ns = Gs(40108),
-      cs = Gs(45360),
-      Es = Gs(45484),
-      Ks = Gs(45434),
-      bs = Gs(45404);
-    const os = {
-        saveShowcase: Ks.b,
-        claim: Es.e
+      Lr = "bumpVertexDeclaration",
+      lr = "#if defined(BUMP) || defined(PARALLAX) || defined(CLEARCOAT_BUMP) || defined(ANISOTROPIC)\n#if defined(TANGENT) && defined(NORMAL) \nvarying vTBN0: vec3f;varying vTBN1: vec3f;varying vTBN2: vec3f;\n#endif\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[Lr] || (mr.b.IncludesShadersStoreWGSL[Lr] = lr);
+    const Qr = {
+      name: Lr,
+      shader: lr
+    };
+    var Fr = or(54059),
+      ar = or(54061);
+    const Cr = "lightVxFragmentDeclaration",
+      Ar = "#ifdef LIGHT{X}\nuniform vLightData{X}: vec4f;uniform vLightDiffuse{X}: vec4f;\n#ifdef SPECULARTERM\nuniform vLightSpecular{X}: vec4f;\n#else\nvar vLightSpecular{X}: vec4f= vec4f(0.);\n#endif\n#ifdef SHADOW{X}\n#ifdef SHADOWCSM{X}\nuniform lightMatrix{X}: mat4x4f[SHADOWCSMNUM_CASCADES{X}];varying var vPositionFromLight{X}: vec4f[SHADOWCSMNUM_CASCADES{X}];varying var vDepthMetric{X}: f32[SHADOWCSMNUM_CASCADES{X}];varying var vPositionFromCamera{X}: vec4f;\n#elif defined(SHADOWCUBE{X})\n#else\nvarying var vPositionFromLight{X}: vec4f;varying var vDepthMetric{X}: f32;uniform lightMatrix{X}: mat4x4f;\n#endif\nuniform shadowsInfo{X}: vec4f;uniform depthValues{X}: vec2f;\n#endif\n#ifdef SPOTLIGHT{X}\nuniform vLightDirection{X}: vec4f;uniform vLightFalloff{X}: vec4f;\n#elif defined(POINTLIGHT{X})\nuniform vLightFalloff{X}: vec4f;\n#elif defined(HEMILIGHT{X})\nuniform vLightGround{X}: vec3f;\n#endif\n#if defined(AREALIGHT{X}) && defined(AREALIGHTUSED) && defined(AREALIGHTSUPPORTED)\nuniform vLightWidth{X}: vec4f;uniform vLightHeight{X}: vec4f;\n#endif\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[Cr] || (mr.b.IncludesShadersStoreWGSL[Cr] = Ar);
+    const fr = {
+        name: Cr,
+        shader: Ar
       },
-      Zs = {
-        achAll: !0
-      };
-
-    function Us(ss, ws) {
-      const [Gs, Es] = (0, us.useState)(null), Ks = (0, us.useRef)(ss);
-      (0, us.useEffect)((() => {
-        Ks.current = ss
-      }), [ss]);
-      const os = (0, us.useMemo)((() => {
-        var ws;
-        if (null === ss || void 0 === ss || !ss.achView || !ss.achAll) return null;
-        const us = (null === Gs || void 0 === Gs ? void 0 : Gs.over) === ss ? Gs : null,
-          Es = null === (ws = ss.achOwnClaimable) || void 0 === ws ? void 0 : ws.filter((ss => !(null !== us && void 0 !== us && us.claimed.includes(ss))));
-        let Ks;
-        if (Es && ss.achOwnAll) Ks = function(ss, ws, Gs) {
-          var us;
-          const ns = {
-            ...ws.achClaims
-          };
-          for (const cs of Object.keys(ws.achUnlocks)) Object.hasOwn(ns, cs) || Gs.includes(cs) || (ns[cs] = 0);
-          return (0, cs.e)({
-            hasRecord: (null !== (us = ss.achView.achXp) && void 0 !== us ? us : 0) > 0 || Object.keys(ws.achUnlocks).length > 0,
-            releasedScopes: ss.achReleasedScopes,
-            scopes: [],
-            rewardScopes: [],
-            unlocks: ws.achUnlocks,
-            claims: ns,
-            counters: ws.achCounters,
-            showcase: ss.achView.achShowcase,
-            creatorGames: [],
-            creatorSet: null,
-            companions: {}
-          })
-        }(ss, ss.achOwnAll, Es);
-        else {
-          const ws = (0, bs.c)(ss.achView, ss.achAll, ss.achReleasedScopes);
-          Ks = Es ? function(ss, ws) {
-            const Gs = {
-              ...ss.claims
-            };
-            for (const ns of ws) delete Gs[ns];
-            const us = ws.filter((ss => ns.g.isClaimableIn(ss, [])));
-            return {
-              ...ss,
-              hasRecord: ss.xp > 0 || Object.keys(ss.unlocks).length > 0,
-              claims: Gs,
-              unclaimed: ws,
-              claimable: us
-            }
-          }(ws, Es) : ws
-        }
-        return null !== us && void 0 !== us && us.showcase ? {
-          ...Ks,
-          showcase: us.showcase
-        } : Ks
-      }), [ss, Gs]);
-      if (!ws) return {
-        snapshot: os,
-        saveShowcase: null,
-        claims: null
-      };
-      const Zs = ss => {
-          const ws = Ks.current;
-          ws && Es((Gs => ss((null === Gs || void 0 === Gs ? void 0 : Gs.over) === ws ? Gs : {
-            over: ws,
-            showcase: null,
-            claimed: []
-          })))
-        },
-        Us = async ss => {
-          if (ss.length > 0) {
-            const Gs = await ws.claim(ss);
-            Zs((ss => ({
-              ...ss,
-              claimed: [...ss.claimed, ...Gs]
-            })))
-          }
-        };
-      return {
-        snapshot: os,
-        saveShowcase: async ss => {
-          const Gs = await ws.saveShowcase(ss);
-          Zs((ss => ({
-            ...ss,
-            showcase: Gs
-          })))
-        },
-        claims: {
-          claim: Us,
-          claimAll: () => {
-            var ss;
-            return Us(null !== (ss = null === os || void 0 === os ? void 0 : os.claimable) && void 0 !== ss ? ss : [])
-          }
-        }
-      }
+      wr = "lightVxUboDeclaration",
+      Or = "#ifdef LIGHT{X}\nstruct Light{X}\n{vLightData: vec4f,\nvLightDiffuse: vec4f,\nvLightSpecular: vec4f,\n#ifdef SPOTLIGHT{X}\nvLightDirection: vec4f,\nvLightFalloff: vec4f,\n#elif defined(POINTLIGHT{X})\nvLightFalloff: vec4f,\n#elif defined(HEMILIGHT{X})\nvLightGround: vec3f,\n#elif defined(CLUSTLIGHT{X})\nvSliceData: vec2f,\nvSliceRanges: array<vec4f,CLUSTLIGHT_SLICES>,\n#endif\n#if defined(AREALIGHT{X}) && defined(AREALIGHTUSED) && defined(AREALIGHTSUPPORTED)\nvLightWidth: vec4f,\nvLightHeight: vec4f,\n#endif\nshadowsInfo: vec4f,\ndepthValues: vec2f} ;var<uniform> light{X} : Light{X};\n#ifdef SHADOW{X}\n#ifdef SHADOWCSM{X}\nuniform lightMatrix{X}: array<mat4x4f,SHADOWCSMNUM_CASCADES{X}>;varying vPositionFromLight{X}_0: vec4f;varying vDepthMetric{X}_0: f32;varying vPositionFromLight{X}_1: vec4f;varying vDepthMetric{X}_1: f32;varying vPositionFromLight{X}_2: vec4f;varying vDepthMetric{X}_2: f32;varying vPositionFromLight{X}_3: vec4f;varying vDepthMetric{X}_3: f32;varying vPositionFromCamera{X}: vec4f;\n#elif defined(SHADOWCUBE{X})\n#else\nvarying vPositionFromLight{X}: vec4f;varying vDepthMetric{X}: f32;uniform lightMatrix{X}: mat4x4f;\n#endif\n#endif\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[wr] || (mr.b.IncludesShadersStoreWGSL[wr] = Or);
+    const kr = {
+        name: wr,
+        shader: Or
+      },
+      hr = "morphTargetsVertexGlobalDeclaration",
+      cr = "#ifdef MORPHTARGETS\nuniform morphTargetInfluences : array<f32,NUM_MORPH_INFLUENCERS>;\n#ifdef MORPHTARGETS_TEXTURE \nuniform morphTargetTextureIndices : array<f32,NUM_MORPH_INFLUENCERS>;uniform morphTargetTextureInfo : vec3<f32>;var morphTargets : texture_2d_array<f32>;fn readVector3FromRawSampler(targetIndex : i32,vertexIndex : f32)->vec3<f32>\n{ \nlet textureWidth: i32=i32(uniforms.morphTargetTextureInfo.y);let y: i32=i32(vertexIndex)/textureWidth;let x: i32=i32(vertexIndex) % textureWidth;return textureLoad(morphTargets,vec2i(x,y),i32(uniforms.morphTargetTextureIndices[targetIndex]),0).xyz;}\nfn readVector4FromRawSampler(targetIndex : i32,vertexIndex : f32)->vec4<f32>\n{ \nlet textureWidth: i32=i32(uniforms.morphTargetTextureInfo.y); \nlet y: i32=i32(vertexIndex)/textureWidth;let x: i32=i32(vertexIndex) % textureWidth;return textureLoad(morphTargets,vec2i(x,y),i32(uniforms.morphTargetTextureIndices[targetIndex]),0);}\n#endif\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[hr] || (mr.b.IncludesShadersStoreWGSL[hr] = cr);
+    const br = {
+        name: hr,
+        shader: cr
+      },
+      Gr = "morphTargetsVertexDeclaration",
+      tr = "#ifdef MORPHTARGETS\n#ifndef MORPHTARGETS_TEXTURE\n#ifdef MORPHTARGETS_POSITION\nattribute position{X} : vec3<f32>;\n#endif\n#ifdef MORPHTARGETS_NORMAL\nattribute normal{X} : vec3<f32>;\n#endif\n#ifdef MORPHTARGETS_TANGENT\nattribute tangent{X} : vec3<f32>;\n#endif\n#ifdef MORPHTARGETS_UV\nattribute uv_{X} : vec2<f32>;\n#endif\n#ifdef MORPHTARGETS_UV2\nattribute uv2_{X} : vec2<f32>;\n#endif\n#ifdef MORPHTARGETS_COLOR\nattribute color{X} : vec4<f32>;\n#endif\n#elif {X}==0\nuniform morphTargetCount: f32;\n#endif\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[Gr] || (mr.b.IncludesShadersStoreWGSL[Gr] = tr);
+    const er = {
+      name: Gr,
+      shader: tr
+    };
+    var Ir = or(54063);
+    const vr = "vertexPullingDeclaration",
+      Mr = "#ifdef USE_VERTEX_PULLING\n#ifdef VERTEX_PULLING_USE_INDEX_BUFFER\nvar<storage,read> indices : array<u32>;\n#endif\nvar<storage,read> position : array<f32>;uniform vp_position_info : vec4f;\n#ifdef NORMAL\nvar<storage,read> normal : array<f32>;uniform vp_normal_info : vec4f;\n#endif\n#ifdef TANGENT\nvar<storage,read> tangent : array<f32>;uniform vp_tangent_info : vec4f;\n#endif\n#ifdef UV1\nvar<storage,read> uv : array<f32>;uniform vp_uv_info : vec4f;\n#define VP_UV1_SUPPORTED\n#endif\n#ifdef UV2\nvar<storage,read> uv2 : array<f32>;uniform vp_uv2_info : vec4f;\n#define VP_UV2_SUPPORTED\n#endif\n#ifdef UV3\nvar<storage,read> uv3 : array<f32>;uniform vp_uv3_info : vec4f;\n#define VP_UV3_SUPPORTED\n#endif\n#ifdef UV4\nvar<storage,read> uv4 : array<f32>;uniform vp_uv4_info : vec4f;\n#define VP_UV4_SUPPORTED\n#endif\n#ifdef UV5\nvar<storage,read> uv5 : array<f32>;uniform vp_uv5_info : vec4f;\n#define VP_UV5_SUPPORTED\n#endif\n#ifdef UV6\nvar<storage,read> uv6 : array<f32>;uniform vp_uv6_info : vec4f;\n#define VP_UV6_SUPPORTED\n#endif\n#ifdef VERTEXCOLOR\nvar<storage,read> color : array<f32>;uniform vp_color_info : vec4f;\n#endif\n#if NUM_BONE_INFLUENCERS>0\nvar<storage,read> matricesIndices : array<u32>;var<storage,read> matricesWeights : array<f32>;uniform vp_matricesIndices_info : vec4f;uniform vp_matricesWeights_info : vec4f;\n#if NUM_BONE_INFLUENCERS>4\nvar<storage,read> matricesIndicesExtra : array<u32>;var<storage,read> matricesWeightsExtra : array<f32>;uniform vp_matricesIndicesExtra_info : vec4f;uniform vp_matricesWeightsExtra_info : vec4f;\n#endif\n#endif\nfn vp_convertToFloat(word : u32,byteInWord : u32,dataType : u32,normalized : bool)->f32 {switch (dataType) {case 5120u: { \nlet shift=byteInWord*8u;let value=(word>>shift) & 0xFFu;let signedValue=f32(i32(value<<24u)>>24u);if (normalized) { return signedValue/127.0; }\nreturn signedValue;}\ncase 5121u: { \nlet shift=byteInWord*8u;let value=(word>>shift) & 0xFFu;if (normalized) { return f32(value)/255.0; }\nreturn f32(value);}\ncase 5122u: { \nlet shift=(byteInWord & 0xFFFFFFFEu)*8u;let value=(word>>shift) & 0xFFFFu;let signedValue=f32(i32(value<<16u)>>16u);if (normalized) { return signedValue/32767.0; }\nreturn signedValue;}\ncase 5123u: { \nlet shift=(byteInWord & 0xFFFFFFFEu)*8u;let value=(word>>shift) & 0xFFFFu;if (normalized) { return f32(value)/65535.0; }\nreturn f32(value);}\ncase 5126u: { \nreturn bitcast<f32>(word);}\ndefault: { return 0.0; }}}\nfn vp_componentSize(dataType : u32)->u32 {return select(select(2u,1u,dataType==5120u || dataType==5121u),4u,dataType==5126u);}\nfn vp_readVertexIndex(index : u32)->u32 {\n#ifndef VERTEX_PULLING_USE_INDEX_BUFFER\nreturn index;\n#else\n#ifdef VERTEX_PULLING_INDEX_BUFFER_32BITS\nreturn indices[index];\n#else\nlet u32_index=index/2u;let bit_offset=(index & 1u)*16u;return (indices[u32_index]>>bit_offset) & 0xFFFFu;\n#endif\n#endif\n}\nfn vp_readPositionValue(byteOffset : u32,dataType : u32,normalized : bool)->f32 {return vp_convertToFloat(bitcast<u32>(position[byteOffset/4u]),byteOffset % 4u,dataType,normalized);}\nfn vp_readPosition(info : vec4f,vertexIndex : u32)->vec3f {let baseOffset=u32(info.x);let stride=u32(info.y);let dataType=u32(info.z);let normalized=info.w != 0.0;let offset=baseOffset+vertexIndex*stride;let cs=vp_componentSize(dataType);return vec3f(\nvp_readPositionValue(offset,dataType,normalized),\nvp_readPositionValue(offset+cs,dataType,normalized),\nvp_readPositionValue(offset+cs*2u,dataType,normalized)\n);}\n#ifdef NORMAL\nfn vp_readNormalValue(byteOffset : u32,dataType : u32,normalized : bool)->f32 {return vp_convertToFloat(bitcast<u32>(normal[byteOffset/4u]),byteOffset % 4u,dataType,normalized);}\nfn vp_readNormal(info : vec4f,vertexIndex : u32)->vec3f {let baseOffset=u32(info.x);let stride=u32(info.y);let dataType=u32(info.z);let normalized=info.w != 0.0;let offset=baseOffset+vertexIndex*stride;let cs=vp_componentSize(dataType);return vec3f(\nvp_readNormalValue(offset,dataType,normalized),\nvp_readNormalValue(offset+cs,dataType,normalized),\nvp_readNormalValue(offset+cs*2u,dataType,normalized)\n);}\n#endif\n#ifdef TANGENT\nfn vp_readTangentValue(byteOffset : u32,dataType : u32,normalized : bool)->f32 {return vp_convertToFloat(bitcast<u32>(tangent[byteOffset/4u]),byteOffset % 4u,dataType,normalized);}\nfn vp_readTangent(info : vec4f,vertexIndex : u32)->vec4f {let baseOffset=u32(info.x);let stride=u32(info.y);let dataType=u32(info.z);let normalized=info.w != 0.0;let offset=baseOffset+vertexIndex*stride;let cs=vp_componentSize(dataType);return vec4f(\nvp_readTangentValue(offset,dataType,normalized),\nvp_readTangentValue(offset+cs,dataType,normalized),\nvp_readTangentValue(offset+cs*2u,dataType,normalized),\nvp_readTangentValue(offset+cs*3u,dataType,normalized)\n);}\n#endif\n#ifdef UV1\nfn vp_readUVValue(byteOffset : u32,dataType : u32,normalized : bool)->f32 {return vp_convertToFloat(bitcast<u32>(uv[byteOffset/4u]),byteOffset % 4u,dataType,normalized);}\nfn vp_readUV(info : vec4f,vertexIndex : u32)->vec2f {let baseOffset=u32(info.x);let stride=u32(info.y);let dataType=u32(info.z);let normalized=info.w != 0.0;let offset=baseOffset+vertexIndex*stride;let cs=vp_componentSize(dataType);return vec2f(\nvp_readUVValue(offset,dataType,normalized),\nvp_readUVValue(offset+cs,dataType,normalized)\n);}\n#endif\n#ifdef UV2\nfn vp_readUV2Value(byteOffset : u32,dataType : u32,normalized : bool)->f32 {return vp_convertToFloat(bitcast<u32>(uv2[byteOffset/4u]),byteOffset % 4u,dataType,normalized);}\nfn vp_readUV2(info : vec4f,vertexIndex : u32)->vec2f {let baseOffset=u32(info.x);let stride=u32(info.y);let dataType=u32(info.z);let normalized=info.w != 0.0;let offset=baseOffset+vertexIndex*stride;let cs=vp_componentSize(dataType);return vec2f(\nvp_readUV2Value(offset,dataType,normalized),\nvp_readUV2Value(offset+cs,dataType,normalized)\n);}\n#endif\n#ifdef UV3\nfn vp_readUV3Value(byteOffset : u32,dataType : u32,normalized : bool)->f32 {return vp_convertToFloat(bitcast<u32>(uv3[byteOffset/4u]),byteOffset % 4u,dataType,normalized);}\nfn vp_readUV3(info : vec4f,vertexIndex : u32)->vec2f {let baseOffset=u32(info.x);let stride=u32(info.y);let dataType=u32(info.z);let normalized=info.w != 0.0;let offset=baseOffset+vertexIndex*stride;let cs=vp_componentSize(dataType);return vec2f(\nvp_readUV3Value(offset,dataType,normalized),\nvp_readUV3Value(offset+cs,dataType,normalized)\n);}\n#endif\n#ifdef UV4\nfn vp_readUV4Value(byteOffset : u32,dataType : u32,normalized : bool)->f32 {return vp_convertToFloat(bitcast<u32>(uv4[byteOffset/4u]),byteOffset % 4u,dataType,normalized);}\nfn vp_readUV4(info : vec4f,vertexIndex : u32)->vec2f {let baseOffset=u32(info.x);let stride=u32(info.y);let dataType=u32(info.z);let normalized=info.w != 0.0;let offset=baseOffset+vertexIndex*stride;let cs=vp_componentSize(dataType);return vec2f(\nvp_readUV4Value(offset,dataType,normalized),\nvp_readUV4Value(offset+cs,dataType,normalized)\n);}\n#endif\n#ifdef UV5\nfn vp_readUV5Value(byteOffset : u32,dataType : u32,normalized : bool)->f32 {return vp_convertToFloat(bitcast<u32>(uv5[byteOffset/4u]),byteOffset % 4u,dataType,normalized);}\nfn vp_readUV5(info : vec4f,vertexIndex : u32)->vec2f {let baseOffset=u32(info.x);let stride=u32(info.y);let dataType=u32(info.z);let normalized=info.w != 0.0;let offset=baseOffset+vertexIndex*stride;let cs=vp_componentSize(dataType);return vec2f(\nvp_readUV5Value(offset,dataType,normalized),\nvp_readUV5Value(offset+cs,dataType,normalized)\n);}\n#endif\n#ifdef UV6\nfn vp_readUV6Value(byteOffset : u32,dataType : u32,normalized : bool)->f32 {return vp_convertToFloat(bitcast<u32>(uv6[byteOffset/4u]),byteOffset % 4u,dataType,normalized);}\nfn vp_readUV6(info : vec4f,vertexIndex : u32)->vec2f {let baseOffset=u32(info.x);let stride=u32(info.y);let dataType=u32(info.z);let normalized=info.w != 0.0;let offset=baseOffset+vertexIndex*stride;let cs=vp_componentSize(dataType);return vec2f(\nvp_readUV6Value(offset,dataType,normalized),\nvp_readUV6Value(offset+cs,dataType,normalized)\n);}\n#endif\n#ifdef VERTEXCOLOR\nfn vp_readColorValue(byteOffset : u32,dataType : u32,normalized : bool)->f32 {return vp_convertToFloat(bitcast<u32>(color[byteOffset/4u]),byteOffset % 4u,dataType,normalized);}\nfn vp_readColor(info : vec4f,vertexIndex : u32)->vec4f {let baseOffset=u32(info.x);let stride=u32(info.y);let dataType=u32(info.z);let normalized=info.w != 0.0;let offset=baseOffset+vertexIndex*stride;let cs=vp_componentSize(dataType);return vec4f(\nvp_readColorValue(offset,dataType,normalized),\nvp_readColorValue(offset+cs,dataType,normalized),\nvp_readColorValue(offset+cs*2u,dataType,normalized),\nvp_readColorValue(offset+cs*3u,dataType,normalized)\n);}\n#endif\n#if NUM_BONE_INFLUENCERS>0\nfn vp_readMatrixIndexValue(byteOffset : u32,dataType : u32,normalized : bool)->f32 {return vp_convertToFloat(matricesIndices[byteOffset/4u],byteOffset % 4u,dataType,normalized);}\nfn vp_readBoneIndices(info : vec4f,vertexIndex : u32)->vec4f {let baseOffset=u32(info.x);let stride=u32(info.y);let dataType=u32(info.z);let normalized=info.w != 0.0;let offset=baseOffset+vertexIndex*stride;let cs=vp_componentSize(dataType);return vec4f(\nvp_readMatrixIndexValue(offset,dataType,normalized),\nvp_readMatrixIndexValue(offset+cs,dataType,normalized),\nvp_readMatrixIndexValue(offset+cs*2u,dataType,normalized),\nvp_readMatrixIndexValue(offset+cs*3u,dataType,normalized)\n);}\nfn vp_readMatrixWeightValue(byteOffset : u32,dataType : u32,normalized : bool)->f32 {return vp_convertToFloat(bitcast<u32>(matricesWeights[byteOffset/4u]),byteOffset % 4u,dataType,normalized);}\nfn vp_readBoneWeights(info : vec4f,vertexIndex : u32)->vec4f {let baseOffset=u32(info.x);let stride=u32(info.y);let dataType=u32(info.z);let normalized=info.w != 0.0;let offset=baseOffset+vertexIndex*stride;let cs=vp_componentSize(dataType);return vec4f(\nvp_readMatrixWeightValue(offset,dataType,normalized),\nvp_readMatrixWeightValue(offset+cs,dataType,normalized),\nvp_readMatrixWeightValue(offset+cs*2u,dataType,normalized),\nvp_readMatrixWeightValue(offset+cs*3u,dataType,normalized)\n);}\n#if NUM_BONE_INFLUENCERS>4\nfn vp_readMatrixIndexExtraValue(byteOffset : u32,dataType : u32,normalized : bool)->f32 {return vp_convertToFloat(matricesIndicesExtra[byteOffset/4u],byteOffset % 4u,dataType,normalized);}\nfn vp_readBoneIndicesExtra(info : vec4f,vertexIndex : u32)->vec4f {let baseOffset=u32(info.x);let stride=u32(info.y);let dataType=u32(info.z);let normalized=info.w != 0.0;let offset=baseOffset+vertexIndex*stride;let cs=vp_componentSize(dataType);return vec4f(\nvp_readMatrixIndexExtraValue(offset,dataType,normalized),\nvp_readMatrixIndexExtraValue(offset+cs,dataType,normalized),\nvp_readMatrixIndexExtraValue(offset+cs*2u,dataType,normalized),\nvp_readMatrixIndexExtraValue(offset+cs*3u,dataType,normalized)\n);}\nfn vp_readMatrixWeightExtraValue(byteOffset : u32,dataType : u32,normalized : bool)->f32 {return vp_convertToFloat(bitcast<u32>(matricesWeightsExtra[byteOffset/4u]),byteOffset % 4u,dataType,normalized);}\nfn vp_readBoneWeightsExtra(info : vec4f,vertexIndex : u32)->vec4f {let baseOffset=u32(info.x);let stride=u32(info.y);let dataType=u32(info.z);let normalized=info.w != 0.0;let offset=baseOffset+vertexIndex*stride;let cs=vp_componentSize(dataType);return vec4f(\nvp_readMatrixWeightExtraValue(offset,dataType,normalized),\nvp_readMatrixWeightExtraValue(offset+cs,dataType,normalized),\nvp_readMatrixWeightExtraValue(offset+cs*2u,dataType,normalized),\nvp_readMatrixWeightExtraValue(offset+cs*3u,dataType,normalized)\n);}\n#endif\n#endif\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[vr] || (mr.b.IncludesShadersStoreWGSL[vr] = Mr);
+    const Jr = {
+        name: vr,
+        shader: Mr
+      },
+      qr = "vertexPullingVertex",
+      Hr = "#ifdef USE_VERTEX_PULLING\nlet vpVertexIndex: u32=vp_readVertexIndex(vertexInputs.vertexIndex);positionUpdated=vp_readPosition(uniforms.vp_position_info,vpVertexIndex);\n#ifdef NORMAL\nnormalUpdated=vp_readNormal(uniforms.vp_normal_info,vpVertexIndex);\n#endif\n#ifdef TANGENT\ntangentUpdated=vp_readTangent(uniforms.vp_tangent_info,vpVertexIndex);\n#endif\n#ifdef UV1\nuvUpdated=vp_readUV(uniforms.vp_uv_info,vpVertexIndex);\n#endif\n#ifdef UV2\nuv2Updated=vp_readUV2(uniforms.vp_uv2_info,vpVertexIndex);\n#endif\n#ifdef UV3\nvar uv3Updated: vec2f=vp_readUV3(uniforms.vp_uv3_info,vpVertexIndex);\n#endif\n#ifdef UV4\nvar uv4Updated: vec2f=vp_readUV4(uniforms.vp_uv4_info,vpVertexIndex);\n#endif\n#ifdef UV5\nvar uv5Updated: vec2f=vp_readUV5(uniforms.vp_uv5_info,vpVertexIndex);\n#endif\n#ifdef UV6\nvar uv6Updated: vec2f=vp_readUV6(uniforms.vp_uv6_info,vpVertexIndex);\n#endif\n#ifdef VERTEXCOLOR\ncolorUpdated=vp_readColor(uniforms.vp_color_info,vpVertexIndex);\n#endif\n#ifdef MORPHTARGETS\nlet vp_basePosition: vec3f=positionUpdated;\n#ifdef NORMAL\nlet vp_baseNormal: vec3f=normalUpdated;\n#endif\n#ifdef TANGENT\nlet vp_baseTangent: vec4f=tangentUpdated;\n#endif\n#ifdef UV1\nlet vp_baseUV: vec2f=uvUpdated;\n#endif\n#ifdef UV2\nlet vp_baseUV2: vec2f=uv2Updated;\n#endif\n#ifdef VERTEXCOLOR\nlet vp_baseColor: vec4f=colorUpdated;\n#endif\n#endif\n#if NUM_BONE_INFLUENCERS>0\nvar vp_matricesIndices: vec4f=vp_readBoneIndices(uniforms.vp_matricesIndices_info,vpVertexIndex);var vp_matricesWeights: vec4f=vp_readBoneWeights(uniforms.vp_matricesWeights_info,vpVertexIndex);\n#if NUM_BONE_INFLUENCERS>4\nvar vp_matricesIndicesExtra: vec4f=vp_readBoneIndicesExtra(uniforms.vp_matricesIndicesExtra_info,vpVertexIndex);var vp_matricesWeightsExtra: vec4f=vp_readBoneWeightsExtra(uniforms.vp_matricesWeightsExtra_info,vpVertexIndex);\n#endif\n#endif\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[qr] || (mr.b.IncludesShadersStoreWGSL[qr] = Hr);
+    const ur = {
+        name: qr,
+        shader: Hr
+      },
+      Tr = "morphTargetsVertexGlobal",
+      Yr = "#ifdef MORPHTARGETS\n#ifdef MORPHTARGETS_TEXTURE\nvar vertexID : f32;\n#endif\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[Tr] || (mr.b.IncludesShadersStoreWGSL[Tr] = Yr);
+    const sr = {
+        name: Tr,
+        shader: Yr
+      },
+      yr = "morphTargetsVertex",
+      ir = "#ifdef MORPHTARGETS\n#ifdef MORPHTARGETS_TEXTURE\n#if {X}==0\nfor (var i=0; i<NUM_MORPH_INFLUENCERS; i=i+1) {if (f32(i)>=uniforms.morphTargetCount) {break;}\n#ifdef USE_VERTEX_PULLING\nvertexID=f32(vpVertexIndex)*uniforms.morphTargetTextureInfo.x;\n#else\nvertexID=f32(vertexInputs.vertexIndex)*uniforms.morphTargetTextureInfo.x;\n#endif\n#ifdef MORPHTARGETS_POSITION\n#ifdef USE_VERTEX_PULLING\npositionUpdated=positionUpdated+(readVector3FromRawSampler(i,vertexID)-vp_basePosition)*uniforms.morphTargetInfluences[i];\n#else\npositionUpdated=positionUpdated+(readVector3FromRawSampler(i,vertexID)-vertexInputs.position)*uniforms.morphTargetInfluences[i];\n#endif\n#endif\n#ifdef MORPHTARGETTEXTURE_HASPOSITIONS\nvertexID=vertexID+1.0;\n#endif\n#ifdef MORPHTARGETS_NORMAL\n#ifdef USE_VERTEX_PULLING\nnormalUpdated=normalUpdated+(readVector3FromRawSampler(i,vertexID) -vp_baseNormal)*uniforms.morphTargetInfluences[i];\n#else\nnormalUpdated=normalUpdated+(readVector3FromRawSampler(i,vertexID) -vertexInputs.normal)*uniforms.morphTargetInfluences[i];\n#endif\n#endif\n#ifdef MORPHTARGETTEXTURE_HASNORMALS\nvertexID=vertexID+1.0;\n#endif\n#ifdef MORPHTARGETS_UV\n#ifdef USE_VERTEX_PULLING\nuvUpdated=uvUpdated+(readVector3FromRawSampler(i,vertexID).xy-vp_baseUV)*uniforms.morphTargetInfluences[i];\n#else\nuvUpdated=uvUpdated+(readVector3FromRawSampler(i,vertexID).xy-vertexInputs.uv)*uniforms.morphTargetInfluences[i];\n#endif\n#endif\n#ifdef MORPHTARGETTEXTURE_HASUVS\nvertexID=vertexID+1.0;\n#endif\n#ifdef MORPHTARGETS_TANGENT\n#ifdef USE_VERTEX_PULLING\ntangentUpdated=vec4f(tangentUpdated.xyz+(readVector3FromRawSampler(i,vertexID) -vp_baseTangent.xyz)*uniforms.morphTargetInfluences[i],tangentUpdated.a);\n#else\ntangentUpdated=vec4f(tangentUpdated.xyz+(readVector3FromRawSampler(i,vertexID) -vertexInputs.tangent.xyz)*uniforms.morphTargetInfluences[i],tangentUpdated.a);\n#endif\n#endif\n#ifdef MORPHTARGETTEXTURE_HASTANGENTS\nvertexID=vertexID+1.0;\n#endif\n#ifdef MORPHTARGETS_UV2\n#ifdef USE_VERTEX_PULLING\nuv2Updated=uv2Updated+(readVector3FromRawSampler(i,vertexID).xy-vp_baseUV2)*uniforms.morphTargetInfluences[i];\n#else\nuv2Updated=uv2Updated+(readVector3FromRawSampler(i,vertexID).xy-vertexInputs.uv2)*uniforms.morphTargetInfluences[i];\n#endif\n#endif\n#ifdef MORPHTARGETS_COLOR\n#ifdef USE_VERTEX_PULLING\ncolorUpdated=colorUpdated+(readVector4FromRawSampler(i,vertexID)-vp_baseColor)*uniforms.morphTargetInfluences[i];\n#else\ncolorUpdated=colorUpdated+(readVector4FromRawSampler(i,vertexID)-vertexInputs.color)*uniforms.morphTargetInfluences[i];\n#endif\n#endif\n}\n#endif\n#else\n#ifdef MORPHTARGETS_POSITION\n#ifdef USE_VERTEX_PULLING\npositionUpdated=positionUpdated+(vertexInputs.position{X}-vp_basePosition)*uniforms.morphTargetInfluences[{X}];\n#else\npositionUpdated=positionUpdated+(vertexInputs.position{X}-vertexInputs.position)*uniforms.morphTargetInfluences[{X}];\n#endif\n#endif\n#ifdef MORPHTARGETS_NORMAL\n#ifdef USE_VERTEX_PULLING\nnormalUpdated=normalUpdated+(vertexInputs.normal{X}-vp_baseNormal)*uniforms.morphTargetInfluences[{X}];\n#else\nnormalUpdated=normalUpdated+(vertexInputs.normal{X}-vertexInputs.normal)*uniforms.morphTargetInfluences[{X}];\n#endif\n#endif\n#ifdef MORPHTARGETS_TANGENT\n#ifdef USE_VERTEX_PULLING\ntangentUpdated=vec4f(tangentUpdated.xyz+(vertexInputs.tangent{X}-vp_baseTangent.xyz)*uniforms.morphTargetInfluences[{X}],tangentUpdated.a);\n#else\ntangentUpdated=vec4f(tangentUpdated.xyz+(vertexInputs.tangent{X}-vertexInputs.tangent.xyz)*uniforms.morphTargetInfluences[{X}],tangentUpdated.a);\n#endif\n#endif\n#ifdef MORPHTARGETS_UV\n#ifdef USE_VERTEX_PULLING\nuvUpdated=uvUpdated+(vertexInputs.uv_{X}-vp_baseUV)*uniforms.morphTargetInfluences[{X}];\n#else\nuvUpdated=uvUpdated+(vertexInputs.uv_{X}-vertexInputs.uv)*uniforms.morphTargetInfluences[{X}];\n#endif\n#endif\n#ifdef MORPHTARGETS_UV2\n#ifdef USE_VERTEX_PULLING\nuv2Updated=uv2Updated+(vertexInputs.uv2_{X}-vp_baseUV2)*uniforms.morphTargetInfluences[{X}];\n#else\nuv2Updated=uv2Updated+(vertexInputs.uv2_{X}-vertexInputs.uv2)*uniforms.morphTargetInfluences[{X}];\n#endif\n#endif\n#ifdef MORPHTARGETS_COLOR\n#ifdef USE_VERTEX_PULLING\ncolorUpdated=colorUpdated+(vertexInputs.color{X}-vp_baseColor)*uniforms.morphTargetInfluences[{X}];\n#else\ncolorUpdated=colorUpdated+(vertexInputs.color{X}-vertexInputs.color)*uniforms.morphTargetInfluences[{X}];\n#endif\n#endif\n#endif\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[yr] || (mr.b.IncludesShadersStoreWGSL[yr] = ir);
+    const Pr = {
+      name: yr,
+      shader: ir
+    };
+    var jr = or(54066),
+      rW = or(54069),
+      WW = or(54072);
+    const oW = "prePassVertex",
+      mW = "#ifdef PREPASS_DEPTH\nvertexOutputs.vViewPos=(scene.view*worldPos).rgb;\n#endif\n#ifdef PREPASS_NORMALIZED_VIEW_DEPTH\nvertexOutputs.vNormViewDepth=((scene.view*worldPos).z-uniforms.cameraInfo.x)/(uniforms.cameraInfo.y-uniforms.cameraInfo.x);\n#endif\n#ifdef PREPASS_LOCAL_POSITION\nvertexOutputs.vPosition=positionUpdated.xyz;\n#endif\n#if (defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR)) && defined(BONES_VELOCITY_ENABLED)\nvertexOutputs.vCurrentPosition=scene.viewProjection*worldPos;\n#if NUM_BONE_INFLUENCERS>0\nvar previousInfluence: mat4x4f;previousInfluence=uniforms.mPreviousBones[ i32(vertexInputs.matricesIndices[0])]*vertexInputs.matricesWeights[0];\n#if NUM_BONE_INFLUENCERS>1\npreviousInfluence+=uniforms.mPreviousBones[ i32(vertexInputs.matricesIndices[1])]*vertexInputs.matricesWeights[1];\n#endif \n#if NUM_BONE_INFLUENCERS>2\npreviousInfluence+=uniforms.mPreviousBones[ i32(vertexInputs.matricesIndices[2])]*vertexInputs.matricesWeights[2];\n#endif \n#if NUM_BONE_INFLUENCERS>3\npreviousInfluence+=uniforms.mPreviousBones[ i32(vertexInputs.matricesIndices[3])]*vertexInputs.matricesWeights[3];\n#endif\n#if NUM_BONE_INFLUENCERS>4\npreviousInfluence+=uniforms.mPreviousBones[ i32(vertexInputs.matricesIndicesExtra[0])]*vertexInputs.matricesWeightsExtra[0];\n#endif \n#if NUM_BONE_INFLUENCERS>5\npreviousInfluence+=uniforms.mPreviousBones[ i32(vertexInputs.matricesIndicesExtra[1])]*vertexInputs.matricesWeightsExtra[1];\n#endif \n#if NUM_BONE_INFLUENCERS>6\npreviousInfluence+=uniforms.mPreviousBones[ i32(vertexInputs.matricesIndicesExtra[2])]*vertexInputs.matricesWeightsExtra[2];\n#endif \n#if NUM_BONE_INFLUENCERS>7\npreviousInfluence+=uniforms.mPreviousBones[ i32(vertexInputs.matricesIndicesExtra[3])]*vertexInputs.matricesWeightsExtra[3];\n#endif\nvertexOutputs.vPreviousPosition=uniforms.previousViewProjection*finalPreviousWorld*previousInfluence* vec4f(positionUpdated,1.0);\n#else\nvertexOutputs.vPreviousPosition=uniforms.previousViewProjection*finalPreviousWorld* vec4f(positionUpdated,1.0);\n#endif\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[oW] || (mr.b.IncludesShadersStoreWGSL[oW] = mW);
+    const xW = {
+        name: oW,
+        shader: mW
+      },
+      VW = "uvVariableDeclaration",
+      ZW = "#ifdef MAINUV{X}\n#if !defined(UV{X})\nvar uv{X}: vec2f=vec2f(0.,0.);\n#elif defined(USE_VERTEX_PULLING)\nvar uv{X}: vec2f=uv{X}Updated;\n#else\nvar uv{X}: vec2f=vertexInputs.uv{X};\n#endif\nvertexOutputs.vMainUV{X}=uv{X};\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[VW] || (mr.b.IncludesShadersStoreWGSL[VW] = ZW);
+    const dW = {
+        name: VW,
+        shader: ZW
+      },
+      RW = "samplerVertexImplementation",
+      gW = "#if defined(_DEFINENAME_) && _DEFINENAME_DIRECTUV==0\nif (uniforms.v_INFONAME_==0.)\n{vertexOutputs.v_VARYINGNAME_UV= (uniforms._MATRIXNAME_Matrix* vec4f(uvUpdated,1.0,0.0)).xy;}\n#ifdef UV2\nelse if (uniforms.v_INFONAME_==1.)\n{vertexOutputs.v_VARYINGNAME_UV= (uniforms._MATRIXNAME_Matrix* vec4f(uv2Updated,1.0,0.0)).xy;}\n#endif\n#ifdef UV3\nelse if (uniforms.v_INFONAME_==2.)\n{vertexOutputs.v_VARYINGNAME_UV= (uniforms._MATRIXNAME_Matrix* vec4f(vertexInputs.uv3,1.0,0.0)).xy;}\n#endif\n#ifdef UV4\nelse if (uniforms.v_INFONAME_==3.)\n{vertexOutputs.v_VARYINGNAME_UV= (uniforms._MATRIXNAME_Matrix* vec4f(vertexInputs.uv4,1.0,0.0)).xy;}\n#endif\n#ifdef UV5\nelse if (uniforms.v_INFONAME_==4.)\n{vertexOutputs.v_VARYINGNAME_UV= (uniforms._MATRIXNAME_Matrix* vec4f(vertexInputs.uv5,1.0,0.0)).xy;}\n#endif\n#ifdef UV6\nelse if (uniforms.v_INFONAME_==5.)\n{vertexOutputs.v_VARYINGNAME_UV= (uniforms._MATRIXNAME_Matrix* vec4f(vertexInputs.uv6,1.0,0.0)).xy;}\n#endif\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[RW] || (mr.b.IncludesShadersStoreWGSL[RW] = gW);
+    const XW = {
+        name: RW,
+        shader: gW
+      },
+      nW = "bumpVertex",
+      SW = "#if defined(BUMP) || defined(PARALLAX) || defined(CLEARCOAT_BUMP) || defined(ANISOTROPIC)\n#if defined(TANGENT) && defined(NORMAL)\nvar tbnNormal: vec3f=normalize(normalUpdated);var tbnTangent: vec3f=normalize(tangentUpdated.xyz);var tbnBitangent: vec3f=cross(tbnNormal,tbnTangent)*tangentUpdated.w;var matTemp= mat3x3f(finalWorld[0].xyz,finalWorld[1].xyz,finalWorld[2].xyz)* mat3x3f(tbnTangent,tbnBitangent,tbnNormal);vertexOutputs.vTBN0=matTemp[0];vertexOutputs.vTBN1=matTemp[1];vertexOutputs.vTBN2=matTemp[2];\n#endif\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[nW] || (mr.b.IncludesShadersStoreWGSL[nW] = SW);
+    const EW = {
+      name: nW,
+      shader: SW
+    };
+    var BW = or(54080),
+      NW = or(54087);
+    const UW = "shadowsVertex",
+      zW = "#ifdef SHADOWS\n#if defined(SHADOWCSM{X})\n#ifdef SCENE_UBO\nvertexOutputs.vPositionFromCamera{X}=scene.view*worldPos;\n#else\nvertexOutputs.vPositionFromCamera{X}=uniforms.view*worldPos;\n#endif\n#if SHADOWCSMNUM_CASCADES{X}>0\nvertexOutputs.vPositionFromLight{X}_0=uniforms.lightMatrix{X}[0]*worldPos;\n#ifdef USE_REVERSE_DEPTHBUFFER\nvertexOutputs.vDepthMetric{X}_0=(-vertexOutputs.vPositionFromLight{X}_0.z+light{X}.depthValues.x)/light{X}.depthValues.y;\n#else\nvertexOutputs.vDepthMetric{X}_0= (vertexOutputs.vPositionFromLight{X}_0.z+light{X}.depthValues.x)/light{X}.depthValues.y;\n#endif\n#endif\n#if SHADOWCSMNUM_CASCADES{X}>1\nvertexOutputs.vPositionFromLight{X}_1=uniforms.lightMatrix{X}[1]*worldPos;\n#ifdef USE_REVERSE_DEPTHBUFFER\nvertexOutputs.vDepthMetric{X}_1=(-vertexOutputs.vPositionFromLight{X}_1.z+light{X}.depthValues.x)/light{X}.depthValues.y;\n#else\nvertexOutputs.vDepthMetric{X}_1= (vertexOutputs.vPositionFromLight{X}_1.z+light{X}.depthValues.x)/light{X}.depthValues.y;\n#endif\n#endif \n#if SHADOWCSMNUM_CASCADES{X}>2\nvertexOutputs.vPositionFromLight{X}_2=uniforms.lightMatrix{X}[2]*worldPos;\n#ifdef USE_REVERSE_DEPTHBUFFER\nvertexOutputs.vDepthMetric{X}_2=(-vertexOutputs.vPositionFromLight{X}_2.z+light{X}.depthValues.x)/light{X}.depthValues.y;\n#else\nvertexOutputs.vDepthMetric{X}_2= (vertexOutputs.vPositionFromLight{X}_2.z+light{X}.depthValues.x)/light{X}.depthValues.y;\n#endif\n#endif \n#if SHADOWCSMNUM_CASCADES{X}>3\nvertexOutputs.vPositionFromLight{X}_3=uniforms.lightMatrix{X}[3]*worldPos;\n#ifdef USE_REVERSE_DEPTHBUFFER\nvertexOutputs.vDepthMetric{X}_3=(-vertexOutputs.vPositionFromLight{X}_3.z+light{X}.depthValues.x)/light{X}.depthValues.y;\n#else\nvertexOutputs.vDepthMetric{X}_3= (vertexOutputs.vPositionFromLight{X}_3.z+light{X}.depthValues.x)/light{X}.depthValues.y;\n#endif\n#endif \n#elif defined(SHADOW{X}) && !defined(SHADOWCUBE{X})\nvertexOutputs.vPositionFromLight{X}=uniforms.lightMatrix{X}*worldPos;\n#ifdef USE_REVERSE_DEPTHBUFFER\nvertexOutputs.vDepthMetric{X}=(-vertexOutputs.vPositionFromLight{X}.z+light{X}.depthValues.x)/light{X}.depthValues.y;\n#else\nvertexOutputs.vDepthMetric{X}=(vertexOutputs.vPositionFromLight{X}.z+light{X}.depthValues.x)/light{X}.depthValues.y;\n#endif\n#endif\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[UW] || (mr.b.IncludesShadersStoreWGSL[UW] = zW);
+    const DW = {
+      name: UW,
+      shader: zW
+    };
+    var pW = or(54093),
+      KW = or(54098);
+    const LW = "defaultVertexShader",
+      lW = "#include<defaultUboDeclaration>\n#define CUSTOM_VERTEX_BEGIN\n#ifndef USE_VERTEX_PULLING\nattribute position: vec3f;\n#ifdef NORMAL\nattribute normal: vec3f;\n#endif\n#ifdef TANGENT\nattribute tangent: vec4f;\n#endif\n#ifdef UV1\nattribute uv: vec2f;\n#endif\n#include<uvAttributeDeclaration>[2..7]\n#ifdef VERTEXCOLOR\nattribute color: vec4f;\n#endif\n#endif\n#include<helperFunctions>\n#include<bonesDeclaration>\n#include<bakedVertexAnimationDeclaration>\n#include<instancesDeclaration>\n#include<prePassVertexDeclaration>\n#include<mainUVVaryingDeclaration>[1..7]\n#include<samplerVertexDeclaration>(_DEFINENAME_,DIFFUSE,_VARYINGNAME_,Diffuse)\n#include<samplerVertexDeclaration>(_DEFINENAME_,DETAIL,_VARYINGNAME_,Detail)\n#include<samplerVertexDeclaration>(_DEFINENAME_,AMBIENT,_VARYINGNAME_,Ambient)\n#include<samplerVertexDeclaration>(_DEFINENAME_,OPACITY,_VARYINGNAME_,Opacity)\n#include<samplerVertexDeclaration>(_DEFINENAME_,EMISSIVE,_VARYINGNAME_,Emissive)\n#include<samplerVertexDeclaration>(_DEFINENAME_,LIGHTMAP,_VARYINGNAME_,Lightmap)\n#if defined(SPECULARTERM)\n#include<samplerVertexDeclaration>(_DEFINENAME_,SPECULAR,_VARYINGNAME_,Specular)\n#endif\n#include<samplerVertexDeclaration>(_DEFINENAME_,BUMP,_VARYINGNAME_,Bump)\n#include<samplerVertexDeclaration>(_DEFINENAME_,DECAL,_VARYINGNAME_,Decal)\nvarying vPositionW: vec3f;\n#ifdef NORMAL\nvarying vNormalW: vec3f;\n#endif\n#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\nvarying vColor: vec4f;\n#endif\n#include<bumpVertexDeclaration>\n#include<clipPlaneVertexDeclaration>\n#include<fogVertexDeclaration>\n#include<__decl__lightVxFragment>[0..maxSimultaneousLights]\n#include<morphTargetsVertexGlobalDeclaration>\n#include<morphTargetsVertexDeclaration>[0..maxSimultaneousMorphTargets]\n#ifdef REFLECTIONMAP_SKYBOX\nvarying vPositionUVW: vec3f;\n#endif\n#if defined(REFLECTIONMAP_EQUIRECTANGULAR_FIXED) || defined(REFLECTIONMAP_MIRROREDEQUIRECTANGULAR_FIXED)\nvarying vDirectionW: vec3f;\n#endif\n#if defined(CLUSTLIGHT_BATCH) && CLUSTLIGHT_BATCH>0\nvarying vViewDepth: f32;\n#endif\n#include<logDepthDeclaration>\n#include<vertexPullingDeclaration>\n#define CUSTOM_VERTEX_DEFINITIONS\n@vertex\nfn main(input : VertexInputs)->FragmentInputs {\n#define CUSTOM_VERTEX_MAIN_BEGIN\n#ifdef USE_VERTEX_PULLING\nvar positionUpdated: vec3f=vec3f(0.0);\n#ifdef NORMAL\nvar normalUpdated: vec3f=vec3f(0.0);\n#endif\n#ifdef TANGENT\nvar tangentUpdated: vec4f=vec4f(0.0);\n#endif\n#ifdef UV1\nvar uvUpdated: vec2f=vec2f(0.0);\n#endif\n#ifdef UV2\nvar uv2Updated: vec2f=vec2f(0.0);\n#endif\n#ifdef VERTEXCOLOR\nvar colorUpdated: vec4f=vec4f(0.0);\n#endif\n#else\nvar positionUpdated: vec3f=vertexInputs.position;\n#ifdef NORMAL\nvar normalUpdated: vec3f=vertexInputs.normal;\n#endif\n#ifdef TANGENT\nvar tangentUpdated: vec4f=vertexInputs.tangent;\n#endif\n#ifdef UV1\nvar uvUpdated: vec2f=vertexInputs.uv;\n#endif\n#ifdef UV2\nvar uv2Updated: vec2f=vertexInputs.uv2;\n#endif\n#ifdef VERTEXCOLOR\nvar colorUpdated: vec4f=vertexInputs.color;\n#endif\n#endif\n#include<vertexPullingVertex>\n#include<morphTargetsVertexGlobal>\n#include<morphTargetsVertex>[0..maxSimultaneousMorphTargets]\n#ifdef REFLECTIONMAP_SKYBOX\nvertexOutputs.vPositionUVW=positionUpdated;\n#endif\n#define CUSTOM_VERTEX_UPDATE_POSITION\n#define CUSTOM_VERTEX_UPDATE_NORMAL\n#include<instancesVertex>\n#if defined(PREPASS) && ((defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR)) && !defined(BONES_VELOCITY_ENABLED)\nvertexOutputs.vCurrentPosition=scene.viewProjection*finalWorld*vec4f(positionUpdated,1.0);vertexOutputs.vPreviousPosition=uniforms.previousViewProjection*finalPreviousWorld*vec4f(positionUpdated,1.0);\n#endif\n#ifdef USE_VERTEX_PULLING\n#include<bonesVertex>(vertexInputs.matricesIndices,vp_matricesIndices,vertexInputs.matricesWeights,vp_matricesWeights,vertexInputs.matricesIndicesExtra,vp_matricesIndicesExtra,vertexInputs.matricesWeightsExtra,vp_matricesWeightsExtra)\n#include<bakedVertexAnimation>(vertexInputs.matricesIndices,vp_matricesIndices,vertexInputs.matricesWeights,vp_matricesWeights,vertexInputs.matricesIndicesExtra,vp_matricesIndicesExtra,vertexInputs.matricesWeightsExtra,vp_matricesWeightsExtra)\n#else\n#include<bonesVertex>\n#include<bakedVertexAnimation>\n#endif\nvar worldPos: vec4f=finalWorld*vec4f(positionUpdated,1.0);\n#ifdef NORMAL\nvar normalWorld: mat3x3f= mat3x3f(finalWorld[0].xyz,finalWorld[1].xyz,finalWorld[2].xyz);\n#if defined(INSTANCES) && defined(THIN_INSTANCES)\nvertexOutputs.vNormalW=normalUpdated/ vec3f(dot(normalWorld[0],normalWorld[0]),dot(normalWorld[1],normalWorld[1]),dot(normalWorld[2],normalWorld[2]));vertexOutputs.vNormalW=normalize(normalWorld*vertexOutputs.vNormalW);\n#else\n#ifdef NONUNIFORMSCALING\nnormalWorld=transposeMat3(inverseMat3(normalWorld));\n#endif\nvertexOutputs.vNormalW=normalize(normalWorld*normalUpdated);\n#endif\n#endif\n#define CUSTOM_VERTEX_UPDATE_WORLDPOS\n#ifdef MULTIVIEW\nif (gl_ViewID_OVR==0u) {vertexOutputs.position=scene.viewProjection*worldPos;} else {vertexOutputs.position=scene.viewProjectionR*worldPos;}\n#else\nvertexOutputs.position=scene.viewProjection*worldPos;\n#endif\nvertexOutputs.vPositionW= worldPos.xyz;\n#ifdef PREPASS\n#include<prePassVertex>\n#endif\n#if defined(REFLECTIONMAP_EQUIRECTANGULAR_FIXED) || defined(REFLECTIONMAP_MIRROREDEQUIRECTANGULAR_FIXED)\nvertexOutputs.vDirectionW=normalize((finalWorld* vec4f(positionUpdated,0.0)).xyz);\n#endif\n#if defined(CLUSTLIGHT_BATCH) && CLUSTLIGHT_BATCH>0\n#ifdef RIGHT_HANDED\nvertexOutputs.vViewDepth=-(scene.view*worldPos).z;\n#else\nvertexOutputs.vViewDepth=(scene.view*worldPos).z;\n#endif\n#endif\n#ifndef UV1\nvar uvUpdated: vec2f=vec2f(0.,0.);\n#endif\n#ifdef MAINUV1\nvertexOutputs.vMainUV1=uvUpdated;\n#endif\n#ifndef UV2\nvar uv2Updated: vec2f=vec2f(0.,0.);\n#endif\n#ifdef MAINUV2\nvertexOutputs.vMainUV2=uv2Updated;\n#endif\n#include<uvVariableDeclaration>[3..7]\n#include<samplerVertexImplementation>(_DEFINENAME_,DIFFUSE,_VARYINGNAME_,Diffuse,_MATRIXNAME_,diffuse,_INFONAME_,DiffuseInfos.x)\n#include<samplerVertexImplementation>(_DEFINENAME_,DETAIL,_VARYINGNAME_,Detail,_MATRIXNAME_,detail,_INFONAME_,DetailInfos.x)\n#include<samplerVertexImplementation>(_DEFINENAME_,AMBIENT,_VARYINGNAME_,Ambient,_MATRIXNAME_,ambient,_INFONAME_,AmbientInfos.x)\n#include<samplerVertexImplementation>(_DEFINENAME_,OPACITY,_VARYINGNAME_,Opacity,_MATRIXNAME_,opacity,_INFONAME_,OpacityInfos.x)\n#include<samplerVertexImplementation>(_DEFINENAME_,EMISSIVE,_VARYINGNAME_,Emissive,_MATRIXNAME_,emissive,_INFONAME_,EmissiveInfos.x)\n#include<samplerVertexImplementation>(_DEFINENAME_,LIGHTMAP,_VARYINGNAME_,Lightmap,_MATRIXNAME_,lightmap,_INFONAME_,LightmapInfos.x)\n#if defined(SPECULARTERM)\n#include<samplerVertexImplementation>(_DEFINENAME_,SPECULAR,_VARYINGNAME_,Specular,_MATRIXNAME_,specular,_INFONAME_,SpecularInfos.x)\n#endif\n#include<samplerVertexImplementation>(_DEFINENAME_,BUMP,_VARYINGNAME_,Bump,_MATRIXNAME_,bump,_INFONAME_,BumpInfos.x)\n#include<samplerVertexImplementation>(_DEFINENAME_,DECAL,_VARYINGNAME_,Decal,_MATRIXNAME_,decal,_INFONAME_,DecalInfos.x)\n#include<bumpVertex>\n#include<clipPlaneVertex>\n#include<fogVertex>\n#include<shadowsVertex>[0..maxSimultaneousLights]\n#include<vertexColorMixing>\n#include<logDepthVertex>\n#define CUSTOM_VERTEX_MAIN_END\n}\n";
+    mr.b.ShadersStoreWGSL[LW] || (mr.b.ShadersStoreWGSL[LW] = lW);
+    const QW = [xr.b, Vr.c, Zr.e, gr, Xr.e, nr.b, Sr.e, Er.c, Ur, zr.e, Kr, Qr, Fr.e, ar.e, fr, kr, br, er, Ir.e, Jr, ur, sr, Pr, jr.e, rW.b, WW.b, xW, dW, XW, EW, BW.d, NW.b, DW, pW.c, KW.b];
+    for (const aW of QW) mr.b.IncludesShadersStoreWGSL[aW.name] || (mr.b.IncludesShadersStoreWGSL[aW.name] = aW.shader);
+    const FW = {
+      name: LW,
+      shader: lW
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const rr in modules) Object.freeze(modules[rr]);

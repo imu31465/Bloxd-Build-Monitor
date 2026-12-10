@@ -1,357 +1,357 @@
-export const id = 50;
-export const ids = [50];
+export const id = 51;
+export const ids = [51];
 export const modules = {
-  6925: (ss, ws, Gs) => {
-    Gs.r(ws), Gs.d(ws, {
-      HOTBAR_SELECTOR: () => ys,
-      POINTER_MARGIN_PX: () => rs,
-      RECHECK_MS: () => gs,
-      iframeHost: () => zs,
-      isNear: () => Ts,
-      leaveCoverLine: () => es,
-      overlaps: () => Hs,
-      resetLeaveCoverDebugForTest: () => ts,
-      startLeaveCoverDebug: () => Ws,
-      startLeaveCoverProbe: () => Rs,
-      whereIs: () => Is
+  6830: (rr, Wr, or) => {
+    or.r(Wr), or.d(Wr, {
+      HOTBAR_SELECTOR: () => Fr,
+      POINTER_MARGIN_PX: () => lr,
+      RECHECK_MS: () => Lr,
+      iframeHost: () => Cr,
+      isNear: () => hr,
+      leaveCoverLine: () => wr,
+      overlaps: () => kr,
+      resetLeaveCoverDebugForTest: () => Gr,
+      startLeaveCoverDebug: () => er,
+      startLeaveCoverProbe: () => tr,
+      whereIs: () => fr
     });
-    var us = Gs(6932),
-      ns = Gs(2745),
-      cs = Gs(6936),
-      Es = Gs(2071);
-    const Ks = 80;
+    var mr = or(6835),
+      xr = or(2763),
+      Vr = or(6842),
+      Zr = or(2067);
+    const dr = 80;
 
-    function bs(ss) {
-      const ws = ss.trim().replace(/[\s=]+/g, ".").slice(0, Ks);
-      return "" === ws ? "-" : ws
+    function Rr(rr) {
+      const Wr = rr.trim().replace(/[\s=]+/g, ".").slice(0, dr);
+      return "" === Wr ? "-" : Wr
     }
 
-    function os(ss) {
-      const ws = Number.parseFloat(ss.opacity);
-      return Number.isNaN(ws) ? 1 : ws
+    function gr(rr) {
+      const Wr = Number.parseFloat(rr.opacity);
+      return Number.isNaN(Wr) ? 1 : Wr
     }
 
-    function Zs(ss, ws) {
-      return String(Number(ss.toFixed(ws)))
+    function Xr(rr, Wr) {
+      return String(Number(rr.toFixed(Wr)))
     }
-    const Us = {
+    const nr = {
       opacity: "-",
       visibility: "-",
       display: "-"
     };
 
-    function Ps(ss, ws) {
-      const Gs = ws.getComputedStyle(ss);
-      let us = os(Gs);
-      for (let ns = ss.parentElement; null !== ns; ns = ns.parentElement) us *= os(ws.getComputedStyle(ns));
+    function Sr(rr, Wr) {
+      const or = Wr.getComputedStyle(rr);
+      let mr = gr(or);
+      for (let xr = rr.parentElement; null !== xr; xr = xr.parentElement) mr *= gr(Wr.getComputedStyle(xr));
       return {
-        opacity: `${bs(Gs.opacity)}/${Zs(us,2)}`,
-        visibility: bs(Gs.visibility),
-        display: bs(Gs.display)
+        opacity: `${Rr(or.opacity)}/${Xr(mr,2)}`,
+        visibility: Rr(or.visibility),
+        display: Rr(or.display)
       }
     }
 
-    function xs(ss) {
-      const ws = ss.getBoundingClientRect();
-      return `${Math.round(ws.width)}x${Math.round(ws.height)}`
+    function Er(rr) {
+      const Wr = rr.getBoundingClientRect();
+      return `${Math.round(Wr.width)}x${Math.round(Wr.height)}`
     }
 
-    function qs() {
-      if ((0, Es.e)()) return "showing";
-      const ss = (0, Es.b)();
-      return null === ss ? "-" : Qs(ss.endedAt)
+    function Br() {
+      if ((0, Zr.f)()) return "showing";
+      const rr = (0, Zr.d)();
+      return null === rr ? "-" : Ur(rr.endedAt)
     }
 
-    function ks() {
-      const ss = (0, Es.q)();
-      return null === ss ? "-" : Zs(ss / 1e3, 1)
+    function Nr() {
+      const rr = (0, Zr.p)();
+      return null === rr ? "-" : Xr(rr / 1e3, 1)
     }
 
-    function Qs(ss) {
-      return Zs(Math.max(0, performance.now() - ss) / 1e3, 1)
+    function Ur(rr) {
+      return Xr(Math.max(0, performance.now() - rr) / 1e3, 1)
     }
 
-    function Ms() {
+    function zr() {
       const {
-        waiting: ss,
-        newest: ws
-      } = (0, cs.h)();
-      if (ss) return "waiting";
-      if (null === ws || null === ws.opened) return "-";
-      const Gs = `${ws.opened.why}.${Qs(ws.opened.at)}`;
-      return null === ws.shown ? Gs : `${Gs}>${ws.shown.why}.${Qs(ws.shown.at)}`
+        waiting: rr,
+        newest: Wr
+      } = (0, Vr.e)();
+      if (rr) return "waiting";
+      if (null === Wr || null === Wr.opened) return "-";
+      const or = `${Wr.opened.why}.${Ur(Wr.opened.at)}`;
+      return null === Wr.shown ? or : `${or}>${Wr.shown.why}.${Ur(Wr.shown.at)}`
     }
-    const ls = 3;
+    const Dr = 3;
 
-    function Cs() {
-      const ss = (0, cs.l)();
-      if (null === ss) return "-";
-      if (0 === ss.length) return "none";
-      const ws = ss.slice(0, ls).map((ss => `${ss.width}x${ss.height}.${ss.state}.${Zs(ss.playedS,1)}`)),
-        Gs = ss.length - ws.length;
-      return ws.join("+") + (Gs > 0 ? `+${Gs}more` : "")
+    function pr() {
+      const rr = (0, Vr.j)();
+      if (null === rr) return "-";
+      if (0 === rr.length) return "none";
+      const Wr = rr.slice(0, Dr).map((rr => `${rr.width}x${rr.height}.${rr.state}.${Xr(rr.playedS,1)}`)),
+        or = rr.length - Wr.length;
+      return Wr.join("+") + (or > 0 ? `+${or}more` : "")
     }
 
-    function ms(ss) {
-      const ws = ss.getElementById(cs.i),
-        Gs = ss.defaultView;
-      if (null === ws || null === Gs) return "-";
-      const us = Ps(ws, Gs),
-        ns = bs(Gs.getComputedStyle(ws).pointerEvents || "auto"),
-        Es = ws.classList.contains("PrerollWaiting") ? ".waiting" : "";
-      return `${xs(ws)}.${us.display}.${us.visibility}.${us.opacity}.${ns}${Es}`
+    function Kr(rr) {
+      const Wr = rr.getElementById(Vr.i),
+        or = rr.defaultView;
+      if (null === Wr || null === or) return "-";
+      const mr = Sr(Wr, or),
+        xr = Rr(or.getComputedStyle(Wr).pointerEvents || "auto"),
+        Zr = Wr.classList.contains("PrerollWaiting") ? ".waiting" : "";
+      return `${Er(Wr)}.${mr.display}.${mr.visibility}.${mr.opacity}.${xr}${Zr}`
     }
-    const gs = 2e3,
-      rs = 32,
-      Ds = ".EverythingMenuBannerDiv, .InventoryAdOuter",
-      ys = ".HotBarContainer",
-      Fs = ".DraggedInvenItem, .InvenHoveredItemInfo, .InventoryWrapper";
+    const Lr = 2e3,
+      lr = 32,
+      Qr = ".EverythingMenuBannerDiv, .InventoryAdOuter",
+      Fr = ".HotBarContainer",
+      ar = ".DraggedInvenItem, .InvenHoveredItemInfo, .InventoryWrapper";
 
-    function zs(ss, ws) {
-      const Gs = ss.getAttribute("src");
-      if (null === Gs || "" === Gs.trim()) return "none";
+    function Cr(rr, Wr) {
+      const or = rr.getAttribute("src");
+      if (null === or || "" === or.trim()) return "none";
       try {
-        const ss = new URL(Gs, ws);
-        return "http:" === ss.protocol || "https:" === ss.protocol ? ss.hostname : ss.protocol.replace(":", "")
+        const rr = new URL(or, Wr);
+        return "http:" === rr.protocol || "https:" === rr.protocol ? rr.hostname : rr.protocol.replace(":", "")
       } catch {
         return "invalid"
       }
     }
 
-    function Os(ss) {
-      const ws = ss.closest(`#${cs.i}`);
-      return null === ws ? "no" : ws === ss ? "self" : "inside"
+    function Ar(rr) {
+      const Wr = rr.closest(`#${Vr.i}`);
+      return null === Wr ? "no" : Wr === rr ? "self" : "inside"
     }
 
-    function Is(ss, ws) {
-      return null !== ss.closest(Ds) ? "banner" : null !== ws && ws.contains(ss) ? "app" : "body"
+    function fr(rr, Wr) {
+      return null !== rr.closest(Qr) ? "banner" : null !== Wr && Wr.contains(rr) ? "app" : "body"
     }
 
-    function es(ss, ws, Gs, us, ns) {
-      var cs, Es, Ks;
-      if (null === ss || function(ss, ws, Gs) {
-          return ss === ws || ws.contains(ss) || "hotbar" === Gs && null !== ss.closest(Fs)
-        }(ss, ws, ns)) return null;
-      const os = ss.ownerDocument.defaultView,
-        Zs = null === os || void 0 === os ? void 0 : os.getComputedStyle(ss),
-        Qs = null === os ? Us : Ps(ss, os),
-        ls = "IFRAME" === ss.tagName ? ss : ss.contains(ws) ? null : ss.querySelector("iframe"),
-        gs = null === ls || null === os ? Us : Ps(ls, os);
-      var rs;
-      return `${ns} covered ${[["trigger",us],["where",Is(ss,Gs)],["tag",ss.tagName.toLowerCase()],["id",bs(ss.id)],["class",bs(null!==(cs=ss.getAttribute("class"))&&void 0!==cs?cs:"")],["z",bs(null!==(Es=null===Zs||void 0===Zs?void 0:Zs.zIndex)&&void 0!==Es?Es:"")],["position",bs(null!==(Ks=null===Zs||void 0===Zs?void 0:Zs.position)&&void 0!==Ks?Ks:"")],["size",xs(ss)],["iframe",null===ls?"-":bs(zs(ls,ss.ownerDocument.baseURI))],["preroll",Os(ss)],["opacity",Qs.opacity],["visibility",Qs.visibility],["display",Qs.display],["frameSize",null===ls?"-":xs(ls)],["frameOpacity",gs.opacity],["frameVisibility",gs.visibility],["frameDisplay",gs.display],...(rs=ss.ownerDocument,[["adEndedAgo",qs()],["adRequestedAgo",ks()],["gate",Ms()],["adVideo",Cs()],["prerollLayer",ms(rs)]])].map((ss=>{let[ws,Gs]=ss;return`${ws}=${Gs}`})).join(" ")}`
+    function wr(rr, Wr, or, mr, xr) {
+      var Vr, Zr, dr;
+      if (null === rr || function(rr, Wr, or) {
+          return rr === Wr || Wr.contains(rr) || "hotbar" === or && null !== rr.closest(ar)
+        }(rr, Wr, xr)) return null;
+      const gr = rr.ownerDocument.defaultView,
+        Xr = null === gr || void 0 === gr ? void 0 : gr.getComputedStyle(rr),
+        Ur = null === gr ? nr : Sr(rr, gr),
+        Dr = "IFRAME" === rr.tagName ? rr : rr.contains(Wr) ? null : rr.querySelector("iframe"),
+        Lr = null === Dr || null === gr ? nr : Sr(Dr, gr);
+      var lr;
+      return `${xr} covered ${[["trigger",mr],["where",fr(rr,or)],["tag",rr.tagName.toLowerCase()],["id",Rr(rr.id)],["class",Rr(null!==(Vr=rr.getAttribute("class"))&&void 0!==Vr?Vr:"")],["z",Rr(null!==(Zr=null===Xr||void 0===Xr?void 0:Xr.zIndex)&&void 0!==Zr?Zr:"")],["position",Rr(null!==(dr=null===Xr||void 0===Xr?void 0:Xr.position)&&void 0!==dr?dr:"")],["size",Er(rr)],["iframe",null===Dr?"-":Rr(Cr(Dr,rr.ownerDocument.baseURI))],["preroll",Ar(rr)],["opacity",Ur.opacity],["visibility",Ur.visibility],["display",Ur.display],["frameSize",null===Dr?"-":Er(Dr)],["frameOpacity",Lr.opacity],["frameVisibility",Lr.visibility],["frameDisplay",Lr.display],...(lr=rr.ownerDocument,[["adEndedAgo",Br()],["adRequestedAgo",Nr()],["gate",zr()],["adVideo",pr()],["prerollLayer",Kr(lr)]])].map((rr=>{let[Wr,or]=rr;return`${Wr}=${or}`})).join(" ")}`
     }
 
-    function Bs(ss) {
-      const ws = ss.getBoundingClientRect();
-      return 0 === ws.width || 0 === ws.height ? null : {
-        x: ws.left + ws.width / 2,
-        y: ws.top + ws.height / 2
+    function Or(rr) {
+      const Wr = rr.getBoundingClientRect();
+      return 0 === Wr.width || 0 === Wr.height ? null : {
+        x: Wr.left + Wr.width / 2,
+        y: Wr.top + Wr.height / 2
       }
     }
 
-    function Hs(ss, ws) {
-      const Gs = ss.getBoundingClientRect(),
-        us = ws.getBoundingClientRect();
-      return Math.max(Gs.left, us.left) < Math.min(Gs.right, us.right) && Math.max(Gs.top, us.top) < Math.min(Gs.bottom, us.bottom)
+    function kr(rr, Wr) {
+      const or = rr.getBoundingClientRect(),
+        mr = Wr.getBoundingClientRect();
+      return Math.max(or.left, mr.left) < Math.min(or.right, mr.right) && Math.max(or.top, mr.top) < Math.min(or.bottom, mr.bottom)
     }
 
-    function Ts(ss, ws, Gs, us) {
-      const ns = ss.getBoundingClientRect();
-      return ws >= ns.left - us && ws <= ns.right + us && Gs >= ns.top - us && Gs <= ns.bottom + us
+    function hr(rr, Wr, or, mr) {
+      const xr = rr.getBoundingClientRect();
+      return Wr >= xr.left - mr && Wr <= xr.right + mr && or >= xr.top - mr && or <= xr.bottom + mr
     }
 
-    function hs(ss) {
-      (0, ns.l)("leavecover", ss)
+    function cr(rr) {
+      (0, xr.k)("leavecover", rr)
     }
-    const Ss = new Set;
+    const br = new Set;
 
-    function ts() {
-      Ss.clear()
+    function Gr() {
+      br.clear()
     }
 
-    function Rs(ss, ws) {
-      let Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : hs;
-      const us = ss.ownerDocument,
-        ns = us.defaultView;
-      if (null === ns) return () => {};
-      const cs = (ss, ws, ns, cs) => {
-          if (null === ss) return;
-          const Es = us.getElementById("root"),
-            Ks = `${cs}.${Is(ss,Es)}`,
-            bs = es(ss, ws, Es, ns, cs);
-          null === bs || Ss.has(Ks) || (Ss.add(Ks), Gs(bs))
+    function tr(rr, Wr) {
+      let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : cr;
+      const mr = rr.ownerDocument,
+        xr = mr.defaultView;
+      if (null === xr) return () => {};
+      const Vr = (rr, Wr, xr, Vr) => {
+          if (null === rr) return;
+          const Zr = mr.getElementById("root"),
+            dr = `${Vr}.${fr(rr,Zr)}`,
+            Rr = wr(rr, Wr, Zr, xr, Vr);
+          null === Rr || br.has(dr) || (br.add(dr), or(Rr))
         },
-        Es = Gs => {
-          const ns = ss.isConnected ? Bs(ss) : null;
-          null !== ns && cs(us.elementFromPoint(ns.x, ns.y), ss, Gs, ws)
+        Zr = or => {
+          const xr = rr.isConnected ? Or(rr) : null;
+          null !== xr && Vr(mr.elementFromPoint(xr.x, xr.y), rr, or, Wr)
         };
-      let Ks = null;
-      const bs = ss => {
-          Ks = {
-            x: ss.clientX,
-            y: ss.clientY
+      let dr = null;
+      const Rr = rr => {
+          dr = {
+            x: rr.clientX,
+            y: rr.clientY
           }
         },
-        os = "inventory" === ws || "chest" === ws,
-        Zs = (ss, ws, Gs) => {
-          const us = Bs(ws),
-            ns = null !== us && Ts(ss, us.x, us.y, 0),
-            Es = Ks,
-            bs = null !== Es && Ts(ws, Es.x, Es.y, rs);
-          Hs(ss, ws) && (ns || bs) && cs(ss, ws, "blurIframe", Gs)
+        gr = "inventory" === Wr || "chest" === Wr,
+        Xr = (rr, Wr, or) => {
+          const mr = Or(Wr),
+            xr = null !== mr && hr(rr, mr.x, mr.y, 0),
+            Zr = dr,
+            Rr = null !== Zr && hr(Wr, Zr.x, Zr.y, lr);
+          kr(rr, Wr) && (xr || Rr) && Vr(rr, Wr, "blurIframe", or)
         };
-      let Us = null;
-      const Ps = () => {
-          Us = setTimeout((() => {
-            Us = null;
-            const Gs = us.activeElement;
-            if ("IFRAME" !== (null === Gs || void 0 === Gs ? void 0 : Gs.tagName) || !ss.isConnected) return;
-            Zs(Gs, ss, ws);
-            const ns = os ? us.querySelector(ys) : null;
-            null !== ns && Zs(Gs, ns, "hotbar")
+      let nr = null;
+      const Sr = () => {
+          nr = setTimeout((() => {
+            nr = null;
+            const or = mr.activeElement;
+            if ("IFRAME" !== (null === or || void 0 === or ? void 0 : or.tagName) || !rr.isConnected) return;
+            Xr(or, rr, Wr);
+            const xr = gr ? mr.querySelector(Fr) : null;
+            null !== xr && Xr(or, xr, "hotbar")
           }), 0)
         },
-        xs = ns.requestAnimationFrame((() => {
-          Es("open")
+        Er = xr.requestAnimationFrame((() => {
+          Zr("open")
         })),
-        qs = setTimeout((() => {
-          Es("recheck")
-        }), gs),
-        ks = os ? ss => {
-          bs(ss);
-          const ws = us.querySelector(ys);
-          null !== ws && Ts(ws, ss.clientX, ss.clientY, 0) && cs(us.elementFromPoint(ss.clientX, ss.clientY), ws, "pointerup" === ss.type ? "pointerup" : "pointerdown", "hotbar")
-        } : bs;
-      return ns.addEventListener("pointermove", bs, {
+        Br = setTimeout((() => {
+          Zr("recheck")
+        }), Lr),
+        Nr = gr ? rr => {
+          Rr(rr);
+          const Wr = mr.querySelector(Fr);
+          null !== Wr && hr(Wr, rr.clientX, rr.clientY, 0) && Vr(mr.elementFromPoint(rr.clientX, rr.clientY), Wr, "pointerup" === rr.type ? "pointerup" : "pointerdown", "hotbar")
+        } : Rr;
+      return xr.addEventListener("pointermove", Rr, {
         capture: !0,
         passive: !0
-      }), ns.addEventListener("pointerdown", ks, {
+      }), xr.addEventListener("pointerdown", Nr, {
         capture: !0,
         passive: !0
-      }), ns.addEventListener("pointerup", ks, {
+      }), xr.addEventListener("pointerup", Nr, {
         capture: !0,
         passive: !0
-      }), ns.addEventListener("blur", Ps), () => {
-        ns.cancelAnimationFrame(xs), clearTimeout(qs), null !== Us && clearTimeout(Us), ns.removeEventListener("pointermove", bs, {
+      }), xr.addEventListener("blur", Sr), () => {
+        xr.cancelAnimationFrame(Er), clearTimeout(Br), null !== nr && clearTimeout(nr), xr.removeEventListener("pointermove", Rr, {
           capture: !0
-        }), ns.removeEventListener("pointerdown", ks, {
+        }), xr.removeEventListener("pointerdown", Nr, {
           capture: !0
-        }), ns.removeEventListener("pointerup", ks, {
+        }), xr.removeEventListener("pointerup", Nr, {
           capture: !0
-        }), ns.removeEventListener("blur", Ps)
+        }), xr.removeEventListener("blur", Sr)
       }
     }
 
-    function Ws() {
-      (0, us.i)(((ss, ws) => Rs(ss, ws)))
+    function er() {
+      (0, mr.g)(((rr, Wr) => tr(rr, Wr)))
     }
   },
-  6932: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      e: () => cs,
-      i: () => ns
+  6835: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Vr,
+      g: () => xr
     });
-    let us = null;
+    let mr = null;
 
-    function ns(ss) {
-      us = ss
+    function xr(rr) {
+      mr = rr
     }
 
-    function cs() {
-      return us
+    function Vr() {
+      return mr
     }
   },
-  6936: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      d: () => Cs,
-      h: () => Us,
-      i: () => ns,
-      l: () => Ps,
-      n: () => Qs
+  6842: (rr, Wr, or) => {
+    or.d(Wr, {
+      c: () => pr,
+      e: () => nr,
+      i: () => xr,
+      j: () => Sr,
+      m: () => Ur
     });
-    var us = Gs(6938);
-    const ns = "preroll",
-      cs = "PrerollWaiting",
-      Es = 1e4,
-      Ks = /click the play icon/i,
-      bs = 200;
-    let os = 0,
-      Zs = null;
+    var mr = or(6848);
+    const xr = "preroll",
+      Vr = "PrerollWaiting",
+      Zr = 1e4,
+      dr = /click the play icon/i,
+      Rr = 200;
+    let gr = 0,
+      Xr = null;
 
-    function Us() {
+    function nr() {
       return {
-        waiting: os > 0,
-        newest: Zs
+        waiting: gr > 0,
+        newest: Xr
       }
     }
 
-    function Ps() {
-      const ss = document.getElementById(ns);
-      return null === ss ? null : xs(ss).filter(qs).map((ss => ({
-        width: ss.clientWidth,
-        height: ss.clientHeight,
-        state: ss.ended ? "ended" : ks(ss) ? "playing" : "paused",
-        playedS: ss.currentTime
+    function Sr() {
+      const rr = document.getElementById(xr);
+      return null === rr ? null : Er(rr).filter(Br).map((rr => ({
+        width: rr.clientWidth,
+        height: rr.clientHeight,
+        state: rr.ended ? "ended" : Nr(rr) ? "playing" : "paused",
+        playedS: rr.currentTime
       })))
     }
 
-    function xs(ss) {
-      const ws = [...ss.querySelectorAll("video")];
-      for (const Gs of ss.querySelectorAll("iframe")) {
-        let ss = null;
+    function Er(rr) {
+      const Wr = [...rr.querySelectorAll("video")];
+      for (const or of rr.querySelectorAll("iframe")) {
+        let rr = null;
         try {
-          ss = Gs.contentDocument
+          rr = or.contentDocument
         } catch {}
-        null !== ss && ws.push(...xs(ss))
+        null !== rr && Wr.push(...Er(rr))
       }
-      return ws
+      return Wr
     }
 
-    function qs(ss) {
-      return ss.clientWidth > 1 && ss.clientHeight > 1
+    function Br(rr) {
+      return rr.clientWidth > 1 && rr.clientHeight > 1
     }
 
-    function ks(ss) {
-      return !ss.paused && ss.currentTime > 0
+    function Nr(rr) {
+      return !rr.paused && rr.currentTime > 0
     }
-    const Qs = 6e4,
-      Ms = 1e3,
-      ls = 5e3;
+    const Ur = 6e4,
+      zr = 1e3,
+      Dr = 5e3;
 
-    function Cs(ss) {
-      let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Es,
-        Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Qs;
-      const Us = document.getElementById(ns);
-      if (null === Us) return ss(!0), () => {};
-      const Ps = {
+    function pr(rr) {
+      let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Zr,
+        or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Ur;
+      const nr = document.getElementById(xr);
+      if (null === nr) return rr(!0), () => {};
+      const Sr = {
         opened: null,
         shown: null
       };
-      Zs = Ps;
-      let Cs = !1;
-      const ms = ss => {
-        Cs || (Cs = !0, Ps.opened = {
-          why: ss,
+      Xr = Sr;
+      let pr = !1;
+      const Kr = rr => {
+        pr || (pr = !0, Sr.opened = {
+          why: rr,
           at: performance.now()
-        }, clearTimeout(Ls), os--, 0 === os && Us.classList.remove(cs))
+        }, clearTimeout(vr), gr--, 0 === gr && nr.classList.remove(Vr))
       };
-      let gs = !1;
-      const rs = ws => {
-          if (gs) return;
-          gs = !0, clearInterval(Ts), clearTimeout(ps), Hs.disconnect(), Fs.clear();
-          for (const ss of ts) ss.removeEventListener("resize", Ss);
-          window.removeEventListener("orientationchange", Ss), Is.abort();
-          const Gs = Cs;
-          ms(ws), "ended" !== ws && (Gs && (Ps.shown = {
-            why: ws,
+      let Lr = !1;
+      const lr = Wr => {
+          if (Lr) return;
+          Lr = !0, clearInterval(hr), clearTimeout(Mr), kr.disconnect(), ar.clear();
+          for (const rr of Gr) rr.removeEventListener("resize", br);
+          window.removeEventListener("orientationchange", br), fr.abort();
+          const or = pr;
+          Kr(Wr), "ended" !== Wr && (or && (Sr.shown = {
+            why: Wr,
             at: performance.now()
-          }), ss(!0))
+          }), rr(!0))
         },
-        Ds = new WeakSet,
-        ys = new WeakSet,
-        Fs = new Set,
-        zs = ss => {
-          Hs.observe(ss, {
+        Qr = new WeakSet,
+        Fr = new WeakSet,
+        ar = new Set,
+        Cr = rr => {
+          kr.observe(rr, {
             subtree: !0,
             childList: !0,
             characterData: !0,
@@ -359,107 +359,107 @@ export const modules = {
             attributeOldValue: !0
           })
         },
-        Os = new WeakSet,
-        Is = new AbortController,
-        es = ss => {
-          if (gs) return;
-          Os.has(ss) || (Os.add(ss), ss.addEventListener("load", (() => {
-            es(ss)
+        Ar = new WeakSet,
+        fr = new AbortController,
+        wr = rr => {
+          if (Lr) return;
+          Ar.has(rr) || (Ar.add(rr), rr.addEventListener("load", (() => {
+            wr(rr)
           }), {
-            signal: Is.signal
+            signal: fr.signal
           }));
-          let ws = null;
+          let Wr = null;
           try {
-            ws = ss.contentDocument
+            Wr = rr.contentDocument
           } catch {}
-          if (null !== ws && !Fs.has(ws)) {
-            Fs.add(ws), zs(ws);
-            for (const ss of ws.querySelectorAll("iframe")) es(ss)
+          if (null !== Wr && !ar.has(Wr)) {
+            ar.add(Wr), Cr(Wr);
+            for (const rr of Wr.querySelectorAll("iframe")) wr(rr)
           }
         },
-        Bs = ss => {
-          let ws = !1;
-          for (const ns of ss) {
-            var Gs;
-            "characterData" === ns.type && Ks.test(null !== (Gs = ns.target.textContent) && void 0 !== Gs ? Gs : "") && (ws = !0), "attributes" === ns.type && (null === ns.oldValue || ns.target.hasAttribute("autoplay") || Ds.add(ns.target));
-            for (const ss of ns.addedNodes) {
-              var us;
-              if (Ks.test(null !== (us = ss.textContent) && void 0 !== us ? us : "") && (ws = !0), "IFRAME" === ss.nodeName) es(ss);
-              else if (ss.nodeType === Node.ELEMENT_NODE)
-                for (const ws of ss.querySelectorAll("iframe")) es(ws)
+        Or = rr => {
+          let Wr = !1;
+          for (const xr of rr) {
+            var or;
+            "characterData" === xr.type && dr.test(null !== (or = xr.target.textContent) && void 0 !== or ? or : "") && (Wr = !0), "attributes" === xr.type && (null === xr.oldValue || xr.target.hasAttribute("autoplay") || Qr.add(xr.target));
+            for (const rr of xr.addedNodes) {
+              var mr;
+              if (dr.test(null !== (mr = rr.textContent) && void 0 !== mr ? mr : "") && (Wr = !0), "IFRAME" === rr.nodeName) wr(rr);
+              else if (rr.nodeType === Node.ELEMENT_NODE)
+                for (const Wr of rr.querySelectorAll("iframe")) wr(Wr)
             }
           }
-          ws && rs("clickToPlay")
+          Wr && lr("clickToPlay")
         },
-        Hs = new MutationObserver(Bs);
-      zs(Us);
-      for (const us of Us.querySelectorAll("iframe")) es(us);
-      os++, Us.classList.add(cs);
-      const Ts = setInterval((() => {
-        if (Bs(Hs.takeRecords()), !gs) {
-          for (const ss of Us.querySelectorAll("iframe")) es(ss);
-          if ((0, us.d)(Us)) rs("frame");
+        kr = new MutationObserver(Or);
+      Cr(nr);
+      for (const mr of nr.querySelectorAll("iframe")) wr(mr);
+      gr++, nr.classList.add(Vr);
+      const hr = setInterval((() => {
+        if (Or(kr.takeRecords()), !Lr) {
+          for (const rr of nr.querySelectorAll("iframe")) wr(rr);
+          if ((0, mr.b)(nr)) lr("frame");
           else
-            for (const ss of xs(Us))
-              if (ss.autoplay ? ys.add(ss) : ys.has(ss) && Ds.add(ss), qs(ss) && (ks(ss) || Ds.has(ss) && !ss.autoplay)) return void rs("video")
+            for (const rr of Er(nr))
+              if (rr.autoplay ? Fr.add(rr) : Fr.has(rr) && Qr.add(rr), Br(rr) && (Nr(rr) || Qr.has(rr) && !rr.autoplay)) return void lr("video")
         }
-      }), bs);
-      let hs = -1 / 0;
-      const Ss = () => {
-          hs = Date.now()
+      }), Rr);
+      let cr = -1 / 0;
+      const br = () => {
+          cr = Date.now()
         },
-        ts = [window, ...window.visualViewport ? [window.visualViewport] : []];
-      for (const us of ts) us.addEventListener("resize", Ss);
-      window.addEventListener("orientationchange", Ss);
-      const Rs = Date.now(),
-        Ws = Rs + ws + ls,
-        Vs = () => {
-          const ws = hs + Ms - Date.now();
-          ws > 0 && Date.now() < Ws ? Ls = setTimeout(Vs, Math.min(ws, Ws - Date.now())) : (console.warn(`AD: no ad video played in #preroll within ${(Date.now()-Rs)/1e3}s, letting it take clicks`), ms("bound"), ss(!1))
+        Gr = [window, ...window.visualViewport ? [window.visualViewport] : []];
+      for (const mr of Gr) mr.addEventListener("resize", br);
+      window.addEventListener("orientationchange", br);
+      const tr = Date.now(),
+        er = tr + Wr + Dr,
+        Ir = () => {
+          const Wr = cr + zr - Date.now();
+          Wr > 0 && Date.now() < er ? vr = setTimeout(Ir, Math.min(Wr, er - Date.now())) : (console.warn(`AD: no ad video played in #preroll within ${(Date.now()-tr)/1e3}s, letting it take clicks`), Kr("bound"), rr(!1))
         };
-      let Ls = setTimeout(Vs, ws);
-      const ps = setTimeout((() => {
-        rs("ended")
-      }), Math.max(ws, Gs));
+      let vr = setTimeout(Ir, Wr);
+      const Mr = setTimeout((() => {
+        lr("ended")
+      }), Math.max(Wr, or));
       return () => {
-        rs("ended")
+        lr("ended")
       }
     }
   },
-  6938: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      d: () => Ks,
-      f: () => cs,
-      j: () => us
+  6848: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => dr,
+      f: () => Vr,
+      g: () => mr
     });
-    const us = .05,
-      ns = .25;
+    const mr = .05,
+      xr = .25;
 
-    function cs(ss, ws) {
-      const Gs = Number.parseFloat(ws.getComputedStyle(ss).opacity);
-      return Number.isNaN(Gs) ? 1 : Gs
+    function Vr(rr, Wr) {
+      const or = Number.parseFloat(Wr.getComputedStyle(rr).opacity);
+      return Number.isNaN(or) ? 1 : or
     }
 
-    function Es(ss, ws, Gs) {
-      let us = 1,
-        ns = ss;
-      for (; null !== ns;) us *= cs(ns, Gs), ns = ns === ws ? null : ns.parentElement;
-      return us
+    function Zr(rr, Wr, or) {
+      let mr = 1,
+        xr = rr;
+      for (; null !== xr;) mr *= Vr(xr, or), xr = xr === Wr ? null : xr.parentElement;
+      return mr
     }
 
-    function Ks(ss) {
-      const ws = ss.ownerDocument.defaultView;
-      if (null === ws) return !1;
-      const Gs = ws.innerWidth * ws.innerHeight * ns;
-      for (const ns of ss.querySelectorAll("iframe")) {
-        var cs;
-        if (!(ns.clientWidth * ns.clientHeight < Gs || !1 === (null === (cs = ns.checkVisibility) || void 0 === cs ? void 0 : cs.call(ns, {
+    function dr(rr) {
+      const Wr = rr.ownerDocument.defaultView;
+      if (null === Wr) return !1;
+      const or = Wr.innerWidth * Wr.innerHeight * xr;
+      for (const xr of rr.querySelectorAll("iframe")) {
+        var Vr;
+        if (!(xr.clientWidth * xr.clientHeight < or || !1 === (null === (Vr = xr.checkVisibility) || void 0 === Vr ? void 0 : Vr.call(xr, {
             visibilityProperty: !0
-          }))) && Es(ns, ss, ws) >= us) return !0
+          }))) && Zr(xr, rr, Wr) >= mr) return !0
       }
       return !1
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const rr in modules) Object.freeze(modules[rr]);

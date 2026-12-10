@@ -1,13 +1,13 @@
-export const id = 77;
-export const ids = [77];
+export const id = 78;
+export const ids = [78];
 export const modules = {
-  6945: (ss, ws, Gs) => {
-    Gs.r(ws), Gs.d(ws, {
-      startTouchAudit: () => ys
+  6855: (rr, Wr, or) => {
+    or.r(Wr), or.d(Wr, {
+      startTouchAudit: () => Fr
     });
-    var us = Gs(22),
-      ns = Gs(1490);
-    const cs = {
+    var mr = or(20),
+      xr = or(1432);
+    const Vr = {
       minTarget: 44,
       minFrequent: 60,
       minGap: 8,
@@ -15,290 +15,290 @@ export const modules = {
       reachPx: 360
     };
 
-    function Es(ss, ws) {
+    function Zr(rr, Wr) {
       return {
-        x: Math.round(.3 * ss),
-        y: Math.round(.2 * ws),
-        w: Math.round(.4 * ss),
-        h: Math.round(.55 * ws)
+        x: Math.round(.3 * rr),
+        y: Math.round(.2 * Wr),
+        w: Math.round(.4 * rr),
+        h: Math.round(.55 * Wr)
       }
     }
 
-    function Ks(ss, ws) {
-      const Gs = Math.max(ss.x - (ws.x + ws.w), ws.x - (ss.x + ss.w), 0),
-        us = Math.max(ss.y - (ws.y + ws.h), ws.y - (ss.y + ss.h), 0);
-      return Math.hypot(Gs, us)
+    function dr(rr, Wr) {
+      const or = Math.max(rr.x - (Wr.x + Wr.w), Wr.x - (rr.x + rr.w), 0),
+        mr = Math.max(rr.y - (Wr.y + Wr.h), Wr.y - (rr.y + rr.h), 0);
+      return Math.hypot(or, mr)
     }
 
-    function bs(ss, ws) {
-      const Gs = Math.min(ss.x + ss.w, ws.x + ws.w) - Math.max(ss.x, ws.x),
-        us = Math.min(ss.y + ss.h, ws.y + ws.h) - Math.max(ss.y, ws.y);
-      return Gs > 0 && us > 0 ? Gs * us : 0
+    function Rr(rr, Wr) {
+      const or = Math.min(rr.x + rr.w, Wr.x + Wr.w) - Math.max(rr.x, Wr.x),
+        mr = Math.min(rr.y + rr.h, Wr.y + Wr.h) - Math.max(rr.y, Wr.y);
+      return or > 0 && mr > 0 ? or * mr : 0
     }
 
-    function os(ss, ws) {
-      let Gs = "ok";
-      for (const us of ws)
-        if (us.id === ss) {
-          if ("error" === us.severity) return "error";
-          Gs = "warn"
-        } return Gs
+    function gr(rr, Wr) {
+      let or = "ok";
+      for (const mr of Wr)
+        if (mr.id === rr) {
+          if ("error" === mr.severity) return "error";
+          or = "warn"
+        } return or
     }
-    var Zs = Gs(2459);
-    const Us = ["button", "a[href]", "input:not([type=hidden])", "select", "textarea", "[role=button]", "[role=link]", "[role=tab]", "[role=checkbox]", "[role=switch]", "[role=menuitem]", "[data-pad-focusable]", ".TouchKeyHit", ".InvenItem", ".TouchInventoryKey", ".TopRightIcon", ".ChatIconWrapper", ".CustomIcon .UiItemIcon"].join(", "),
-      Ps = ".TouchKeyHit.CanvasZone",
-      xs = ".JumpKey, .CrouchKey, .TouchActionKey",
-      qs = "touchAuditLayer",
-      ks = `#${qs}, .HudPreviewInGameUi`;
+    var Xr = or(2460);
+    const nr = ["button", "a[href]", "input:not([type=hidden])", "select", "textarea", "[role=button]", "[role=link]", "[role=tab]", "[role=checkbox]", "[role=switch]", "[role=menuitem]", "[data-pad-focusable]", ".TouchKeyHit", ".InvenItem", ".TouchInventoryKey", ".TopRightIcon", ".ChatIconWrapper", ".CustomIcon .UiItemIcon"].join(", "),
+      Sr = ".TouchKeyHit.CanvasZone",
+      Er = ".JumpKey, .CrouchKey, .TouchActionKey",
+      Br = "touchAuditLayer",
+      Nr = `#${Br}, .HudPreviewInGameUi`;
 
-    function Qs(ss) {
-      var ws, Gs;
-      const us = [...ss.classList].slice(0, 2).map((ss => `.${ss}`)).join(""),
-        ns = (null !== (ws = null !== (Gs = ss.getAttribute("aria-label")) && void 0 !== Gs ? Gs : ss.textContent) && void 0 !== ws ? ws : "").trim().replace(/\s+/g, " ").slice(0, 24);
-      return `${ss.tagName.toLowerCase()}${us}${ns?` "${ns}"`:""}`
+    function Ur(rr) {
+      var Wr, or;
+      const mr = [...rr.classList].slice(0, 2).map((rr => `.${rr}`)).join(""),
+        xr = (null !== (Wr = null !== (or = rr.getAttribute("aria-label")) && void 0 !== or ? or : rr.textContent) && void 0 !== Wr ? Wr : "").trim().replace(/\s+/g, " ").slice(0, 24);
+      return `${rr.tagName.toLowerCase()}${mr}${xr?` "${xr}"`:""}`
     }
 
-    function Ms(ss) {
-      const ws = Math.round(ss.left),
-        Gs = Math.round(ss.top);
+    function zr(rr) {
+      const Wr = Math.round(rr.left),
+        or = Math.round(rr.top);
       return {
-        x: ws,
-        y: Gs,
-        w: Math.round(ss.right) - ws,
-        h: Math.round(ss.bottom) - Gs
+        x: Wr,
+        y: or,
+        w: Math.round(rr.right) - Wr,
+        h: Math.round(rr.bottom) - or
       }
     }
 
-    function ls(ss, ws, Gs) {
-      if (!(0, Zs.c)(ss)) return null;
-      const us = ss.getBoundingClientRect(),
-        ns = us.right <= 0 || us.bottom <= 0 || us.left >= ws || us.top >= Gs;
-      return us.width < 1 || us.height < 1 || ns ? null : function(ss, ws) {
-        const Gs = {
-          left: ws.left,
-          top: ws.top,
-          right: ws.right,
-          bottom: ws.bottom
+    function Dr(rr, Wr, or) {
+      if (!(0, Xr.e)(rr)) return null;
+      const mr = rr.getBoundingClientRect(),
+        xr = mr.right <= 0 || mr.bottom <= 0 || mr.left >= Wr || mr.top >= or;
+      return mr.width < 1 || mr.height < 1 || xr ? null : function(rr, Wr) {
+        const or = {
+          left: Wr.left,
+          top: Wr.top,
+          right: Wr.right,
+          bottom: Wr.bottom
         };
-        for (let us = ss.parentElement; us && us !== document.body; us = us.parentElement) {
-          const ss = getComputedStyle(us);
-          if ("visible" === ss.overflowX && "visible" === ss.overflowY) continue;
-          const ns = us.getBoundingClientRect();
-          if ("auto" !== ss.overflowX && "scroll" !== ss.overflowX && "auto" !== ss.overflowY && "scroll" !== ss.overflowY) {
-            if (Gs.left = Math.max(Gs.left, ns.left), Gs.top = Math.max(Gs.top, ns.top), Gs.right = Math.min(Gs.right, ns.right), Gs.bottom = Math.min(Gs.bottom, ns.bottom), Gs.right - Gs.left < 1 || Gs.bottom - Gs.top < 1) return null
-          } else if (ws.left < ns.left - 1 || ws.top < ns.top - 1 || ws.right > ns.right + 1 || ws.bottom > ns.bottom + 1) return null
+        for (let mr = rr.parentElement; mr && mr !== document.body; mr = mr.parentElement) {
+          const rr = getComputedStyle(mr);
+          if ("visible" === rr.overflowX && "visible" === rr.overflowY) continue;
+          const xr = mr.getBoundingClientRect();
+          if ("auto" !== rr.overflowX && "scroll" !== rr.overflowX && "auto" !== rr.overflowY && "scroll" !== rr.overflowY) {
+            if (or.left = Math.max(or.left, xr.left), or.top = Math.max(or.top, xr.top), or.right = Math.min(or.right, xr.right), or.bottom = Math.min(or.bottom, xr.bottom), or.right - or.left < 1 || or.bottom - or.top < 1) return null
+          } else if (Wr.left < xr.left - 1 || Wr.top < xr.top - 1 || Wr.right > xr.right + 1 || Wr.bottom > xr.bottom + 1) return null
         }
-        return Gs
-      }(ss, us)
+        return or
+      }(rr, mr)
     }
 
-    function Cs(ss, ws, Gs) {
-      return document.elementFromPoint(Math.min(ws - 1, Math.max(0, ss.x + ss.w / 2)), Math.min(Gs - 1, Math.max(0, ss.y + ss.h / 2)))
+    function pr(rr, Wr, or) {
+      return document.elementFromPoint(Math.min(Wr - 1, Math.max(0, rr.x + rr.w / 2)), Math.min(or - 1, Math.max(0, rr.y + rr.h / 2)))
     }
 
-    function ms(ss, ws, Gs, us) {
-      for (let ns = ss; ns && !ns.contains(ws); ns = ns.parentElement) {
-        if ("none" === getComputedStyle(ns).pointerEvents) continue;
-        const ss = ns.getBoundingClientRect();
-        if (ss.width * ss.height > Gs * us * .5) return !0
+    function Kr(rr, Wr, or, mr) {
+      for (let xr = rr; xr && !xr.contains(Wr); xr = xr.parentElement) {
+        if ("none" === getComputedStyle(xr).pointerEvents) continue;
+        const rr = xr.getBoundingClientRect();
+        if (rr.width * rr.height > or * mr * .5) return !0
       }
       return !1
     }
 
-    function gs(ss) {
-      const ws = document.createRange(),
-        Gs = [];
-      for (const ns of ss.childNodes) {
-        var us;
-        if (ns.nodeType === Node.TEXT_NODE && null !== (us = ns.textContent) && void 0 !== us && us.trim()) {
-          ws.selectNodeContents(ns);
-          for (const ss of ws.getClientRects()) ss.width >= 1 && ss.height >= 1 && Gs.push(Ms(ss))
+    function Lr(rr) {
+      const Wr = document.createRange(),
+        or = [];
+      for (const xr of rr.childNodes) {
+        var mr;
+        if (xr.nodeType === Node.TEXT_NODE && null !== (mr = xr.textContent) && void 0 !== mr && mr.trim()) {
+          Wr.selectNodeContents(xr);
+          for (const rr of Wr.getClientRects()) rr.width >= 1 && rr.height >= 1 && or.push(zr(rr))
         }
       }
-      return Gs
+      return or
     }
-    var rs = Gs(2745);
-    const Ds = {
+    var lr = or(2763);
+    const Qr = {
       error: "#ff3b30",
       warn: "#ffcc00",
       ok: "#34c759"
     };
 
-    function ys() {
-      const ss = document.createElement("div");
-      ss.id = qs, ss.style.cssText = "position:fixed;inset:0;pointer-events:none;z-index:2147483647;font:bold 10px sans-serif";
-      const ws = document.createElement("div"),
-        Gs = document.createElement("pre");
-      Gs.id = "touchAuditReport", Gs.style.cssText = "position:fixed;left:-10000px;top:0", ss.append(ws, Gs), document.body.append(ss);
-      let Zs = "";
-      (0, rs.i)("touch", (() => Gs.textContent));
-      const ys = () => {
-        const ss = !(0, ns.y)(),
-          qs = function(ss) {
-            const ws = window.innerWidth,
-              Gs = window.innerHeight,
-              us = new Set(document.querySelectorAll(Us)),
-              ns = [],
-              cs = [];
-            for (const Us of document.body.querySelectorAll("*")) {
-              if (Us.closest(ks)) continue;
-              if ([...Us.childNodes].some((ss => {
-                  var ws;
-                  return ss.nodeType === Node.TEXT_NODE && (null === (ws = ss.textContent) || void 0 === ws ? void 0 : ws.trim())
-                })) && !Us.closest("input, textarea, select") && cs.push(Us), Us.matches(Ps)) {
-                ns.push(Us);
+    function Fr() {
+      const rr = document.createElement("div");
+      rr.id = Br, rr.style.cssText = "position:fixed;inset:0;pointer-events:none;z-index:2147483647;font:bold 10px sans-serif";
+      const Wr = document.createElement("div"),
+        or = document.createElement("pre");
+      or.id = "touchAuditReport", or.style.cssText = "position:fixed;left:-10000px;top:0", rr.append(Wr, or), document.body.append(rr);
+      let Xr = "";
+      (0, lr.i)("touch", (() => or.textContent));
+      const Fr = () => {
+        const rr = !(0, xr.x)(),
+          Br = function(rr) {
+            const Wr = window.innerWidth,
+              or = window.innerHeight,
+              mr = new Set(document.querySelectorAll(nr)),
+              xr = [],
+              Vr = [];
+            for (const nr of document.body.querySelectorAll("*")) {
+              if (nr.closest(Nr)) continue;
+              if ([...nr.childNodes].some((rr => {
+                  var Wr;
+                  return rr.nodeType === Node.TEXT_NODE && (null === (Wr = rr.textContent) || void 0 === Wr ? void 0 : Wr.trim())
+                })) && !nr.closest("input, textarea, select") && Vr.push(nr), nr.matches(Sr)) {
+                xr.push(nr);
                 continue
               }
-              const ss = getComputedStyle(Us);
-              if ("none" === ss.pointerEvents) continue;
-              const ws = "pointer" === ss.cursor && (null === Us.parentElement || "pointer" !== getComputedStyle(Us.parentElement).cursor);
-              (us.has(Us) || ws) && ns.push(Us)
+              const rr = getComputedStyle(nr);
+              if ("none" === rr.pointerEvents) continue;
+              const Wr = "pointer" === rr.cursor && (null === nr.parentElement || "pointer" !== getComputedStyle(nr.parentElement).cursor);
+              (mr.has(nr) || Wr) && xr.push(nr)
             }
-            const Es = [],
-              Ks = [],
-              bs = new Map,
-              os = new Map;
-            for (const Us of ns) {
-              const us = ls(Us, ws, Gs);
-              if (!us) continue;
-              const cs = Ms(us),
-                Zs = Cs(cs, ws, Gs);
-              let qs = null;
-              const ks = Us.matches(Ps) && Zs instanceof HTMLCanvasElement;
-              if (Zs && !Us.contains(Zs) && !ks) {
-                const us = ns.find((ss => ss !== Us && ss.contains(Zs) && !ss.contains(Us)));
-                if (ss && !us || ms(Zs, Us, ws, Gs)) {
-                  Ks.push(`${Qs(Us)} under ${Qs(Zs)}`);
+            const Zr = [],
+              dr = [],
+              Rr = new Map,
+              gr = new Map;
+            for (const nr of xr) {
+              const mr = Dr(nr, Wr, or);
+              if (!mr) continue;
+              const Vr = zr(mr),
+                Xr = pr(Vr, Wr, or);
+              let Br = null;
+              const Nr = nr.matches(Sr) && Xr instanceof HTMLCanvasElement;
+              if (Xr && !nr.contains(Xr) && !Nr) {
+                const mr = xr.find((rr => rr !== nr && rr.contains(Xr) && !rr.contains(nr)));
+                if (rr && !mr || Kr(Xr, nr, Wr, or)) {
+                  dr.push(`${Ur(nr)} under ${Ur(Xr)}`);
                   continue
                 }
-                qs = Qs(null !== us && void 0 !== us ? us : Zs)
+                Br = Ur(null !== mr && void 0 !== mr ? mr : Xr)
               }
-              let gs = os.get(Us.parentElement);
-              void 0 === gs && (gs = os.size, os.set(Us.parentElement, gs)), bs.set(Us, Es.length), Es.push({
-                id: Es.length,
-                label: Qs(Us),
-                ...cs,
-                frequent: Us.matches(xs),
-                parent: gs,
+              let Lr = gr.get(nr.parentElement);
+              void 0 === Lr && (Lr = gr.size, gr.set(nr.parentElement, Lr)), Rr.set(nr, Zr.length), Zr.push({
+                id: Zr.length,
+                label: Ur(nr),
+                ...Vr,
+                frequent: nr.matches(Er),
+                parent: Lr,
                 ancestors: [],
-                coveredBy: qs
+                coveredBy: Br
               })
             }
-            for (const [Us, Ps] of bs)
-              for (let ss = Us.parentElement; ss; ss = ss.parentElement) {
-                const ws = bs.get(ss);
-                void 0 !== ws && Es[Ps].ancestors.push(ws)
+            for (const [nr, Sr] of Rr)
+              for (let rr = nr.parentElement; rr; rr = rr.parentElement) {
+                const Wr = Rr.get(rr);
+                void 0 !== Wr && Zr[Sr].ancestors.push(Wr)
               }
-            const Zs = [];
-            for (const Us of cs) {
-              if (!ls(Us, ws, Gs)) continue;
-              const ss = gs(Us);
-              if (0 === ss.length) continue;
-              const us = Cs(ss[0], ws, Gs);
-              if (us && !Us.contains(us) && !(us instanceof HTMLCanvasElement) && ms(us, Us, ws, Gs)) continue;
-              const ns = [];
-              for (let ws = Us; ws; ws = ws.parentElement) {
-                const ss = bs.get(ws);
-                void 0 !== ss && ns.push(ss)
+            const Xr = [];
+            for (const nr of Vr) {
+              if (!Dr(nr, Wr, or)) continue;
+              const rr = Lr(nr);
+              if (0 === rr.length) continue;
+              const mr = pr(rr[0], Wr, or);
+              if (mr && !nr.contains(mr) && !(mr instanceof HTMLCanvasElement) && Kr(mr, nr, Wr, or)) continue;
+              const xr = [];
+              for (let Wr = nr; Wr; Wr = Wr.parentElement) {
+                const rr = Rr.get(Wr);
+                void 0 !== rr && xr.push(rr)
               }
-              const cs = "currentCSSZoom" in Us ? Us.currentCSSZoom : 1,
-                Es = Math.round(parseFloat(getComputedStyle(Us).fontSize) * cs * 10) / 10;
-              Zs.push({
-                label: Qs(Us),
-                size: Es,
-                lines: ss,
-                within: ns
+              const Vr = "currentCSSZoom" in nr ? nr.currentCSSZoom : 1,
+                Zr = Math.round(parseFloat(getComputedStyle(nr).fontSize) * Vr * 10) / 10;
+              Xr.push({
+                label: Ur(nr),
+                size: Zr,
+                lines: rr,
+                within: xr
               })
             }
             return {
-              vw: ws,
-              vh: Gs,
-              targets: Es,
-              texts: Zs,
-              underOverlay: Ks
+              vw: Wr,
+              vh: or,
+              targets: Zr,
+              texts: Xr,
+              underOverlay: dr
             }
-          }(ss),
+          }(rr),
           {
-            vw: ys,
-            vh: Fs,
-            targets: zs
-          } = qs,
-          Os = "inGame" === us.e.get("gameState") && !ss && ys > Fs,
-          Is = function(ss, ws) {
+            vw: Fr,
+            vh: ar,
+            targets: Cr
+          } = Br,
+          Ar = "inGame" === mr.d.get("gameState") && !rr && Fr > ar,
+          fr = function(rr, Wr) {
             let {
-              vw: Gs,
-              vh: us,
-              targets: ns,
-              texts: os
-            } = ss;
-            const Zs = [],
-              Us = (ss, ws, Gs, us) => {
-                Zs.push({
-                  rule: ss,
-                  severity: ws,
-                  label: Gs.label,
-                  id: Gs.id,
-                  detail: us
+              vw: or,
+              vh: mr,
+              targets: xr,
+              texts: gr
+            } = rr;
+            const Xr = [],
+              nr = (rr, Wr, or, mr) => {
+                Xr.push({
+                  rule: rr,
+                  severity: Wr,
+                  label: or.label,
+                  id: or.id,
+                  detail: mr
                 })
               },
-              Ps = Es(Gs, us);
-            for (const Es of ns) {
-              const ss = Math.min(Es.w, Es.h);
-              if ((Es.x < -1 || Es.y < -1 || Es.x + Es.w > Gs + 1 || Es.y + Es.h > us + 1) && Us("off-screen", "error", Es, `${Es.w}\xd7${Es.h} at ${Es.x},${Es.y} runs off the ${Gs}\xd7${us} screen`), null !== Es.coveredBy && Us("covered", "error", Es, `a tap on its centre lands on ${Es.coveredBy}`), ss < cs.minTarget ? Us("too-small", Es.ancestors.length > 0 ? "warn" : "error", Es, `${Es.w}\xd7${Es.h}, under ${cs.minTarget} px`) : Es.frequent && ss < cs.minFrequent && Us("small-frequent", "warn", Es, `pressed constantly but ${Es.w}\xd7${Es.h}, under ${cs.minFrequent} px`), ws && Es.frequent) {
-                const ss = Es.x + Es.w / 2,
-                  ws = Es.y + Es.h / 2,
-                  ns = Math.min(Math.hypot(ss, us - ws), Math.hypot(Gs - ss, us - ws));
-                ns > cs.reachPx && Us("out-of-reach", "warn", Es, `centre ${Math.round(ns)} px from the nearer thumb, beyond ${cs.reachPx} px`)
+              Sr = Zr(or, mr);
+            for (const Zr of xr) {
+              const rr = Math.min(Zr.w, Zr.h);
+              if ((Zr.x < -1 || Zr.y < -1 || Zr.x + Zr.w > or + 1 || Zr.y + Zr.h > mr + 1) && nr("off-screen", "error", Zr, `${Zr.w}\xd7${Zr.h} at ${Zr.x},${Zr.y} runs off the ${or}\xd7${mr} screen`), null !== Zr.coveredBy && nr("covered", "error", Zr, `a tap on its centre lands on ${Zr.coveredBy}`), rr < Vr.minTarget ? nr("too-small", Zr.ancestors.length > 0 ? "warn" : "error", Zr, `${Zr.w}\xd7${Zr.h}, under ${Vr.minTarget} px`) : Zr.frequent && rr < Vr.minFrequent && nr("small-frequent", "warn", Zr, `pressed constantly but ${Zr.w}\xd7${Zr.h}, under ${Vr.minFrequent} px`), Wr && Zr.frequent) {
+                const rr = Zr.x + Zr.w / 2,
+                  Wr = Zr.y + Zr.h / 2,
+                  xr = Math.min(Math.hypot(rr, mr - Wr), Math.hypot(or - rr, mr - Wr));
+                xr > Vr.reachPx && nr("out-of-reach", "warn", Zr, `centre ${Math.round(xr)} px from the nearer thumb, beyond ${Vr.reachPx} px`)
               }
-              ws && bs(Es, Ps) > 0 && Us("in-play-area", "warn", Es, "in the middle of the screen, where players look and tap to play")
+              Wr && Rr(Zr, Sr) > 0 && nr("in-play-area", "warn", Zr, "in the middle of the screen, where players look and tap to play")
             }
-            for (let Es = 0; Es < ns.length; Es++)
-              for (let ss = Es + 1; ss < ns.length; ss++) {
-                const ws = ns[Es],
-                  Gs = ns[ss];
-                if (ws.ancestors.includes(Gs.id) || Gs.ancestors.includes(ws.id)) continue;
-                const us = Math.round(Ks(ws, Gs)),
-                  os = ws.parent === Gs.parent && (0 === us || ws.w === Gs.w && ws.h === Gs.h);
-                bs(ws, Gs) > 1 ? (Us("overlap", "error", ws, `overlaps ${Gs.label}: a tap there is ambiguous`), Us("overlap", "error", Gs, `overlaps ${ws.label}: a tap there is ambiguous`)) : !os && us < cs.minGap && (Us("crowded", "warn", ws, `${us} px from ${Gs.label}, under ${cs.minGap} px`), Us("crowded", "warn", Gs, `${us} px from ${ws.label}, under ${cs.minGap} px`))
+            for (let Zr = 0; Zr < xr.length; Zr++)
+              for (let rr = Zr + 1; rr < xr.length; rr++) {
+                const Wr = xr[Zr],
+                  or = xr[rr];
+                if (Wr.ancestors.includes(or.id) || or.ancestors.includes(Wr.id)) continue;
+                const mr = Math.round(dr(Wr, or)),
+                  gr = Wr.parent === or.parent && (0 === mr || Wr.w === or.w && Wr.h === or.h);
+                Rr(Wr, or) > 1 ? (nr("overlap", "error", Wr, `overlaps ${or.label}: a tap there is ambiguous`), nr("overlap", "error", or, `overlaps ${Wr.label}: a tap there is ambiguous`)) : !gr && mr < Vr.minGap && (nr("crowded", "warn", Wr, `${mr} px from ${or.label}, under ${Vr.minGap} px`), nr("crowded", "warn", or, `${mr} px from ${Wr.label}, under ${Vr.minGap} px`))
               }
-            for (const Es of os) {
-              Es.size < cs.minText && Zs.push({
+            for (const Zr of gr) {
+              Zr.size < Vr.minText && Xr.push({
                 rule: "small-text",
                 severity: "warn",
-                label: Es.label,
+                label: Zr.label,
                 id: null,
-                detail: `${Es.size} px text, under ${cs.minText} px`
+                detail: `${Zr.size} px text, under ${Vr.minText} px`
               });
-              for (const ss of ns) {
-                const ws = Es.lines.some((ws => bs(ws, ss) > 1));
-                !Es.within.includes(ss.id) && ws && Us("text-over-target", "warn", ss, `${Es.label} lies over it: a tap there may miss, and the text hides the control`)
+              for (const rr of xr) {
+                const Wr = Zr.lines.some((Wr => Rr(Wr, rr) > 1));
+                !Zr.within.includes(rr.id) && Wr && nr("text-over-target", "warn", rr, `${Zr.label} lies over it: a tap there may miss, and the text hides the control`)
               }
             }
-            return Zs
-          }(qs, Os);
-        let es = `<svg width="${ys}" height="${Fs}" style="position:absolute;inset:0">`;
-        if (Os) {
-          for (const ws of [0, ys]) es += `<circle cx="${ws}" cy="${Fs}" r="${cs.reachPx}" fill="rgba(52,199,89,0.1)" stroke="#34c759" stroke-dasharray="6 4"/>`;
-          const ss = Es(ys, Fs);
-          es += `<rect x="${ss.x}" y="${ss.y}" width="${ss.w}" height="${ss.h}" fill="none" stroke="#fff" stroke-dasharray="4 4"/>`
+            return Xr
+          }(Br, Ar);
+        let wr = `<svg width="${Fr}" height="${ar}" style="position:absolute;inset:0">`;
+        if (Ar) {
+          for (const Wr of [0, Fr]) wr += `<circle cx="${Wr}" cy="${ar}" r="${Vr.reachPx}" fill="rgba(52,199,89,0.1)" stroke="#34c759" stroke-dasharray="6 4"/>`;
+          const rr = Zr(Fr, ar);
+          wr += `<rect x="${rr.x}" y="${rr.y}" width="${rr.w}" height="${rr.h}" fill="none" stroke="#fff" stroke-dasharray="4 4"/>`
         }
-        ws.innerHTML = `${es}</svg>`;
-        for (const Gs of zs) {
-          const ss = Ds[os(Gs.id, Is)],
-            us = document.createElement("div");
-          us.style.cssText = `position:absolute;left:${Gs.x}px;top:${Gs.y}px;width:${Gs.w}px;height:${Gs.h}px;box-sizing:border-box;border:2px solid ${ss}`;
-          const ns = document.createElement("span");
-          ns.textContent = `${Gs.w}\xd7${Gs.h}`, ns.style.cssText = `position:absolute;left:0;top:0;padding:0 2px;background:${ss};color:#000`, us.append(ns), ws.append(us)
+        Wr.innerHTML = `${wr}</svg>`;
+        for (const or of Cr) {
+          const rr = Qr[gr(or.id, fr)],
+            mr = document.createElement("div");
+          mr.style.cssText = `position:absolute;left:${or.x}px;top:${or.y}px;width:${or.w}px;height:${or.h}px;box-sizing:border-box;border:2px solid ${rr}`;
+          const xr = document.createElement("span");
+          xr.textContent = `${or.w}\xd7${or.h}`, xr.style.cssText = `position:absolute;left:0;top:0;padding:0 2px;background:${rr};color:#000`, mr.append(xr), Wr.append(mr)
         }
-        const Bs = Is.filter((ss => "error" === ss.severity)),
-          Hs = Is.filter((ss => "warn" === ss.severity)),
-          Ts = zs.map((ss => Math.min(ss.w, ss.h))),
-          hs = `touch audit ${ys}\xd7${Fs}${Os?", game HUD":""}: ${zs.length} targets${Ts.length>0?`, smallest ${Math.min(...Ts)} px`:""}, ${Bs.length} errors, ${Hs.length} warnings`;
-        Gs.textContent = [hs, ...[...Bs, ...Hs].map((ss => `${ss.severity} ${ss.rule}: ${ss.label}: ${ss.detail}`)), ...qs.underOverlay.map((ss => `left out: ${ss}`)), "targets:", ...zs.map((ss => `${ss.label} ${ss.w}\xd7${ss.h} at ${ss.x},${ss.y}${ss.frequent?" (frequent)":""}`))].join("\n"), hs !== Zs && (Zs = hs, (0, rs.l)("touch", hs))
+        const Or = fr.filter((rr => "error" === rr.severity)),
+          kr = fr.filter((rr => "warn" === rr.severity)),
+          hr = Cr.map((rr => Math.min(rr.w, rr.h))),
+          cr = `touch audit ${Fr}\xd7${ar}${Ar?", game HUD":""}: ${Cr.length} targets${hr.length>0?`, smallest ${Math.min(...hr)} px`:""}, ${Or.length} errors, ${kr.length} warnings`;
+        or.textContent = [cr, ...[...Or, ...kr].map((rr => `${rr.severity} ${rr.rule}: ${rr.label}: ${rr.detail}`)), ...Br.underOverlay.map((rr => `left out: ${rr}`)), "targets:", ...Cr.map((rr => `${rr.label} ${rr.w}\xd7${rr.h} at ${rr.x},${rr.y}${rr.frequent?" (frequent)":""}`))].join("\n"), cr !== Xr && (Xr = cr, (0, lr.k)("touch", cr))
       };
-      ys(), setInterval(ys, 2e3)
+      Fr(), setInterval(Fr, 2e3)
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const rr in modules) Object.freeze(modules[rr]);

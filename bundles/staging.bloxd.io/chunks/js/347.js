@@ -1,1126 +1,175 @@
 export const id = 347;
 export const ids = [347];
 export const modules = {
-  45112: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      c: () => bs,
-      f: () => Ks,
-      i: () => Es
+  53933: (rr, Wr, or) => {
+    or.d(Wr, {
+      c: () => Zr
     });
-    var us = Gs(45114),
-      ns = Gs(7073),
-      cs = Gs(45120);
-
-    function Es(ss) {
-      return ss.payloadKind === ns.yc.Msgpack ? (0, us.c)(ss.payload) : void 0
-    }
-
-    function Ks(ss, ws) {
-      if (ws.payloadKind === ns.yc.Bytes || ws.payloadKind === ns.yc.MsgpackBin) return (0, cs.b)(ss, ws.payload)
-    }
-
-    function bs(ss) {
-      return null !== ss && "object" === typeof ss
+    var mr = or(41233);
+    const xr = "bakedVertexAnimation",
+      Vr = "#ifdef BAKED_VERTEX_ANIMATION_TEXTURE\n{\n#ifdef INSTANCES\n#define BVASNAME bakedVertexAnimationSettingsInstanced\n#else\n#define BVASNAME bakedVertexAnimationSettings\n#endif\nfloat VATStartFrame=BVASNAME.x;float VATEndFrame=BVASNAME.y;float VATOffsetFrame=BVASNAME.z;float VATSpeed=BVASNAME.w;float totalFrames=VATEndFrame-VATStartFrame+1.0;float time=bakedVertexAnimationTime*VATSpeed/totalFrames;float frameCorrection=time<1.0 ? 0.0 : 1.0;float numOfFrames=totalFrames-frameCorrection;float VATFrameNum=fract(time)*numOfFrames;VATFrameNum=mod(VATFrameNum+VATOffsetFrame,numOfFrames);VATFrameNum=floor(VATFrameNum);VATFrameNum+=VATStartFrame+frameCorrection;mat4 VATInfluence;VATInfluence=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndices[0],VATFrameNum)*matricesWeights[0];\n#if NUM_BONE_INFLUENCERS>1\nVATInfluence+=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndices[1],VATFrameNum)*matricesWeights[1];\n#endif\n#if NUM_BONE_INFLUENCERS>2\nVATInfluence+=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndices[2],VATFrameNum)*matricesWeights[2];\n#endif\n#if NUM_BONE_INFLUENCERS>3\nVATInfluence+=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndices[3],VATFrameNum)*matricesWeights[3];\n#endif\n#if NUM_BONE_INFLUENCERS>4\nVATInfluence+=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndicesExtra[0],VATFrameNum)*matricesWeightsExtra[0];\n#endif\n#if NUM_BONE_INFLUENCERS>5\nVATInfluence+=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndicesExtra[1],VATFrameNum)*matricesWeightsExtra[1];\n#endif\n#if NUM_BONE_INFLUENCERS>6\nVATInfluence+=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndicesExtra[2],VATFrameNum)*matricesWeightsExtra[2];\n#endif\n#if NUM_BONE_INFLUENCERS>7\nVATInfluence+=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndicesExtra[3],VATFrameNum)*matricesWeightsExtra[3];\n#endif\nfinalWorld=finalWorld*VATInfluence;}\n#endif\n";
+    mr.b.IncludesShadersStore[xr] || (mr.b.IncludesShadersStore[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
   },
-  45123: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      e: () => Us,
-      i: () => Ps,
-      l: () => xs,
-      o: () => Zs,
-      r: () => Qs
+  53880: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Zr
     });
-    var us = Gs(7073),
-      ns = Gs(39913);
-    const cs = new Map,
-      Es = new Set,
-      Ks = new Set;
-    let bs = 0,
-      os = 0;
-
-    function Zs(ss, ws) {
-      let Gs = cs.get(ss);
-      return Gs || (Gs = new Set, cs.set(ss, Gs)), Gs.add(ws), () => {
-        Gs.delete(ws)
-      }
-    }
-
-    function Us() {
-      return 0 !== bs
-    }
-
-    function Ps(ss) {
-      return Es.add(ss), () => {
-        Es.delete(ss)
-      }
-    }
-
-    function xs(ss) {
-      return Ks.add(ss), () => {
-        Ks.delete(ss)
-      }
-    }
-    const qs = "A raw message listener threw";
-
-    function ks(ss) {
-      let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Es;
-      for (const us of ws) try {
-        us()
-      } catch (Gs) {
-        ss ? (0, ns.n)(Gs, qs) : console.error(qs, Gs)
-      }
-    }
-    const Qs = {
-      fire: function(ss) {
-        if ("connection" === ss.type) {
-          const ws = ss.phase === us.G.Activated && ss.conn !== bs && ss.conn > os,
-            Gs = (ss.phase === us.G.Left || ss.phase === us.G.Closed) && ss.conn === bs;
-          return void(ws || Gs ? (bs = ws ? ss.conn : 0, ks(!0)) : ss.phase === us.G.Resumed && 0 !== bs && ss.conn > os && (bs = ss.conn, ks(!0, Ks)))
-        }
-        const ws = cs.get(ss.Go);
-        if (ws && ss.conn === bs && 0 !== bs)
-          for (const us of ws) try {
-            us(ss)
-          } catch (Gs) {
-            (0, ns.n)(Gs, qs)
-          }
-      },
-      close: function(ss) {
-        os = Math.max(os, ss, bs), 0 !== bs && (bs = 0, ks(!1))
-      }
+    var mr = or(41233);
+    const xr = "bakedVertexAnimationDeclaration",
+      Vr = "#ifdef BAKED_VERTEX_ANIMATION_TEXTURE\nuniform float bakedVertexAnimationTime;\n#if !defined(WEBGL2) && !defined(WEBGPU)\nuniform vec2 bakedVertexAnimationTextureSizeInverted;\n#endif\nuniform vec4 bakedVertexAnimationSettings;uniform sampler2D bakedVertexAnimationTexture;\n#ifdef INSTANCES\nattribute vec4 bakedVertexAnimationSettingsInstanced;\n#endif\n#define inline\nmat4 readMatrixFromRawSamplerVAT(sampler2D smp,float index,float frame)\n{\n#if defined(WEBGL2) || defined(WEBGPU)\nint offset=int(index)*4;int frameUV=int(frame);vec4 m0=texelFetch(smp,ivec2(offset+0,frameUV),0);vec4 m1=texelFetch(smp,ivec2(offset+1,frameUV),0);vec4 m2=texelFetch(smp,ivec2(offset+2,frameUV),0);vec4 m3=texelFetch(smp,ivec2(offset+3,frameUV),0);return mat4(m0,m1,m2,m3);\n#else\nfloat offset=index*4.0;float frameUV=(frame+0.5)*bakedVertexAnimationTextureSizeInverted.y;float dx=bakedVertexAnimationTextureSizeInverted.x;vec4 m0=texture2D(smp,vec2(dx*(offset+0.5),frameUV));vec4 m1=texture2D(smp,vec2(dx*(offset+1.5),frameUV));vec4 m2=texture2D(smp,vec2(dx*(offset+2.5),frameUV));vec4 m3=texture2D(smp,vec2(dx*(offset+3.5),frameUV));return mat4(m0,m1,m2,m3);\n#endif\n}\n#endif\n";
+    mr.b.IncludesShadersStore[xr] || (mr.b.IncludesShadersStore[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
   },
-  45114: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      c: () => ns,
-      e: () => Zs
+  53878: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Zr
     });
-    const us = new TextDecoder;
-
-    function ns(ss) {
-      const ws = new cs(ss),
-        Gs = ws.value();
-      if (ws.at !== ss.length) throw new Error(`msgpack: ${ss.length-ws.at} bytes after the value`);
-      return Gs
-    }
-    class cs {
-      constructor(ss) {
-        this.bytes = ss, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(ss.buffer, ss.byteOffset, ss.byteLength)
-      }
-      value() {
-        const ss = this.u8();
-        if (ss <= 127) return ss;
-        if (ss >= 224) return ss - 256;
-        if (ss >= 128 && ss <= 143) return this.map(15 & ss);
-        if (ss >= 144 && ss <= 159) return this.array(15 & ss);
-        if (ss >= 160 && ss <= 191) return this.str(31 & ss);
-        switch (ss) {
-          case 192:
-            return null;
-          case 194:
-            return !1;
-          case 195:
-            return !0;
-          case 196:
-            return this.bin(this.u8());
-          case 197:
-            return this.bin(this.u16());
-          case 198:
-            return this.bin(this.u32());
-          case 199:
-            return this.ext(this.u8());
-          case 200:
-            return this.ext(this.u16());
-          case 201:
-            return this.ext(this.u32());
-          case 202:
-            return this.view.getFloat32(this.take(4), !1);
-          case 203:
-            return this.view.getFloat64(this.take(8), !1);
-          case 204:
-            return this.u8();
-          case 205:
-            return this.u16();
-          case 206:
-            return this.u32();
-          case 207:
-            return this.int64(!1);
-          case 208:
-            return this.view.getInt8(this.take(1));
-          case 209:
-            return this.view.getInt16(this.take(2), !1);
-          case 210:
-            return this.view.getInt32(this.take(4), !1);
-          case 211:
-            return this.int64(!0);
-          case 212:
-            return this.ext(1);
-          case 213:
-            return this.ext(2);
-          case 214:
-            return this.ext(4);
-          case 215:
-            return this.ext(8);
-          case 216:
-            return this.ext(16);
-          case 217:
-            return this.str(this.u8());
-          case 218:
-            return this.str(this.u16());
-          case 219:
-            return this.str(this.u32());
-          case 220:
-            return this.array(this.u16());
-          case 221:
-            return this.array(this.u32());
-          case 222:
-            return this.map(this.u16());
-          case 223:
-            return this.map(this.u32());
-          default:
-            throw new Error(`msgpack: unknown byte 0x${ss.toString(16)} at ${this.at-1}`)
-        }
-      }
-      take(ss) {
-        const ws = this.at;
-        if (ws + ss > this.bytes.length) throw new Error(`msgpack: ${ss} bytes past the end at ${ws}`);
-        return this.at = ws + ss, ws
-      }
-      u8() {
-        return this.view.getUint8(this.take(1))
-      }
-      u16() {
-        return this.view.getUint16(this.take(2), !1)
-      }
-      u32() {
-        return this.view.getUint32(this.take(4), !1)
-      }
-      int64(ss) {
-        const ws = this.take(8);
-        return ss ? this.view.getBigInt64(ws, !1) : this.view.getBigUint64(ws, !1)
-      }
-      str(ss) {
-        const ws = this.take(ss),
-          Gs = this.bytes;
-        if (ss < 16) {
-          let ns = "";
-          for (let cs = ws; cs < ws + ss; cs++) {
-            const Es = Gs[cs];
-            if (Es >= 128) return us.decode(Gs.subarray(ws, ws + ss));
-            ns += String.fromCharCode(Es)
-          }
-          return ns
-        }
-        return us.decode(Gs.subarray(ws, ws + ss))
-      }
-      bin(ss) {
-        const ws = this.take(ss);
-        return this.bytes.subarray(ws, ws + ss)
-      }
-      enter() {
-        if (++this.depth > 512) throw new Error("msgpack: nested too deep")
-      }
-      array(ss) {
-        this.enter();
-        const ws = [];
-        for (let Gs = 0; Gs < ss; Gs++) ws.push(this.value());
-        return this.depth--, ws
-      }
-      map(ss) {
-        this.enter();
-        const ws = {};
-        for (let Gs = 0; Gs < ss; Gs++) {
-          const ss = this.value(),
-            Gs = this.value();
-          ws["__proto__" === ss ? "__proto_" : String(ss)] = Gs
-        }
-        return this.depth--, ws
-      }
-      ext(ss) {
-        const ws = this.view.getInt8(this.take(1)),
-          Gs = this.take(ss);
-        if (0 !== ws) {
-          if (-1 === ws) {
-            if (1 === ss) return new Date(NaN);
-            if (4 === ss) return new Date(1e3 * this.view.getUint32(Gs, !1));
-            if (8 === ss) {
-              const ss = this.view.getUint32(Gs, !1),
-                ws = ss >>> 2,
-                us = 4294967296 * (3 & ss) + this.view.getUint32(Gs + 4, !1);
-              return new Date(1e3 * us + ws / 1e6)
-            }
-            if (12 === ss) {
-              const ss = this.view.getUint32(Gs, !1),
-                ws = 4294967296 * this.view.getInt32(Gs + 4, !1) + this.view.getUint32(Gs + 8, !1);
-              return new Date(1e3 * ws + ss / 1e6)
-            }
-          }
-          throw new Error(`msgpack: ext type ${ws} of ${ss} bytes`)
-        }
-      }
-    }
-    const Es = new TextEncoder,
-      Ks = -(2n ** 63n),
-      bs = 2n ** 63n - 1n,
-      os = 2n ** 64n - 1n;
-
-    function Zs(ss) {
-      const ws = new Us;
-      return ws.value(ss, 0), ws.bytes()
-    }
-    class Us {
-      constructor() {
-        this.buf = new Uint8Array(64), this.view = new DataView(this.buf.buffer), this.at = 0
-      }
-      bytes() {
-        return this.buf.subarray(0, this.at)
-      }
-      value(ss, ws) {
-        if (ws > 512) throw new Error("msgpack: nested too deep");
-        switch (typeof ss) {
-          case "undefined":
-            return this.u8(212), this.u8(0), void this.u8(0);
-          case "boolean":
-            return void this.u8(ss ? 195 : 194);
-          case "number":
-            return void this.number(ss);
-          case "bigint":
-            return void this.bigint(ss);
-          case "string":
-            return void this.string(ss);
-          case "object":
-            if (null === ss) this.u8(192);
-            else if (ss instanceof Uint8Array) this.head(ss.length, 196, -1, 197, 198), this.room(ss.length), this.buf.set(ss, this.at), this.at += ss.length;
-            else if (Array.isArray(ss)) {
-              this.head(ss.length, 220, 144, 220, 221);
-              for (const Gs of ss) this.value(Gs, ws + 1)
-            } else {
-              var Gs, us;
-              if (Object.getPrototypeOf(ss) !== Object.prototype && null !== Object.getPrototypeOf(ss)) throw new Error(`msgpack: can't encode a ${null!==(Gs=null===(us=ss.constructor)||void 0===us?void 0:us.name)&&void 0!==Gs?Gs:"object"}`);
-              {
-                const Gs = Object.keys(ss);
-                this.head(Gs.length, 222, 128, 222, 223);
-                for (const us of Gs) this.string(us), this.value(ss[us], ws + 1)
-              }
-            }
-            return;
-          default:
-            throw new Error("msgpack: can't encode a " + typeof ss)
-        }
-      }
-      number(ss) {
-        Number.isInteger(ss) && ss >= -2147483648 && ss <= 4294967295 ? ss >= 0 ? ss < 128 ? this.u8(ss) : ss < 256 ? (this.u8(204), this.u8(ss)) : ss < 65536 ? (this.u8(205), this.u16(ss)) : (this.u8(206), this.u32(ss)) : ss >= -32 ? this.u8(ss + 256) : ss >= -128 ? (this.u8(208), this.u8(ss + 256)) : ss >= -32768 ? (this.u8(209), this.u16(ss + 65536)) : (this.u8(210), this.u32(ss >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, ss, !1), this.at += 8)
-      }
-      bigint(ss) {
-        const ws = ss >= Ks && ss <= bs;
-        if (!ws && (ss < 0n || ss > os)) throw new Error("msgpack: a BigInt past 64 bits");
-        this.u8(ws ? 211 : 207), this.room(8), ws ? this.view.setBigInt64(this.at, ss, !1) : this.view.setBigUint64(this.at, ss, !1), this.at += 8
-      }
-      string(ss) {
-        const ws = Es.encode(ss);
-        this.head(ws.length, 217, 160, 218, 219), this.room(ws.length), this.buf.set(ws, this.at), this.at += ws.length
-      }
-      head(ss, ws, Gs, us, ns) {
-        Gs >= 0 && ss < (160 === Gs ? 32 : 16) ? this.u8(Gs | ss) : ws !== us && ss < 256 ? (this.u8(ws), this.u8(ss)) : ss < 65536 ? (this.u8(us), this.u16(ss)) : (this.u8(ns), this.u32(ss))
-      }
-      room(ss) {
-        if (this.at + ss <= this.buf.length) return;
-        let ws = 2 * this.buf.length;
-        for (; ws < this.at + ss;) ws *= 2;
-        const Gs = new Uint8Array(ws);
-        Gs.set(this.buf.subarray(0, this.at)), this.buf = Gs, this.view = new DataView(Gs.buffer)
-      }
-      u8(ss) {
-        this.room(1), this.buf[this.at++] = ss
-      }
-      u16(ss) {
-        this.room(2), this.view.setUint16(this.at, ss, !1), this.at += 2
-      }
-      u32(ss) {
-        this.room(4), this.view.setUint32(this.at, ss, !1), this.at += 4
-      }
+    var mr = or(41233);
+    const xr = "bonesDeclaration",
+      Vr = "#if NUM_BONE_INFLUENCERS>0\nattribute vec4 matricesIndices;attribute vec4 matricesWeights;\n#if NUM_BONE_INFLUENCERS>4\nattribute vec4 matricesIndicesExtra;attribute vec4 matricesWeightsExtra;\n#endif\n#ifndef BAKED_VERTEX_ANIMATION_TEXTURE\n#ifdef BONETEXTURE\nuniform highp sampler2D boneSampler;uniform vec2 boneTextureInfo;\n#else\nuniform mat4 mBones[BonesPerMesh];\n#endif\n#ifdef BONES_VELOCITY_ENABLED\nuniform mat4 mPreviousBones[BonesPerMesh];\n#endif\n#ifdef BONETEXTURE\n#define inline\nmat4 readMatrixFromRawSampler(sampler2D smp,float index)\n{\n#if defined(WEBGL2) || defined(WEBGPU)\nint offset=int(index)*4; \nint textureWidth=int(boneTextureInfo.x);int y=int(offset)/textureWidth;int x=int(offset) % textureWidth;vec4 m0=texelFetch(smp,ivec2(x+0,y),0);vec4 m1=texelFetch(smp,ivec2(x+1,y),0);vec4 m2=texelFetch(smp,ivec2(x+2,y),0);vec4 m3=texelFetch(smp,ivec2(x+3,y),0);return mat4(m0,m1,m2,m3);\n#else\nfloat offset=index*4.0;float y=floor(offset/boneTextureInfo.x);float x=offset-y*boneTextureInfo.x;float dy=1.0/boneTextureInfo.y;float dx=1.0/boneTextureInfo.x;vec4 m0=texture2D(smp,vec2(dx*(x+0.5),dy*(y+0.5)));vec4 m1=texture2D(smp,vec2(dx*(x+1.5),dy*(y+0.5)));vec4 m2=texture2D(smp,vec2(dx*(x+2.5),dy*(y+0.5)));vec4 m3=texture2D(smp,vec2(dx*(x+3.5),dy*(y+0.5))); \nreturn mat4(m0,m1,m2,m3);\n#endif\n}\n#endif\n#endif\n#endif\n";
+    mr.b.IncludesShadersStore[xr] || (mr.b.IncludesShadersStore[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
   },
-  45120: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      b: () => Es
+  53925: (rr, Wr, or) => {
+    or.d(Wr, {
+      c: () => Zr
     });
-    var us = Gs(45108);
-    const ns = new TextDecoder("utf-8", {
-      ignoreBOM: !0
-    });
-    class cs {
-      constructor(ss) {
-        this.buf = ss, this.at = 0, this.view = null
-      }
-      bool() {
-        return 0 !== this.u8()
-      }
-      long() {
-        let ss = this.u8(),
-          ws = 127 & ss,
-          Gs = 128;
-        for (; 128 & ss;) {
-          if (Gs > 2 ** 63) throw new RangeError("avro: varint too long");
-          ss = this.u8(), ws += (127 & ss) * Gs, Gs *= 128
-        }
-        return ws % 2 === 1 ? -(ws + 1) / 2 : ws / 2
-      }
-      float() {
-        const ss = this.take(4);
-        return this.floats().getFloat32(ss, !0)
-      }
-      double() {
-        const ss = this.take(8);
-        return this.floats().getFloat64(ss, !0)
-      }
-      str() {
-        const ss = this.size(),
-          ws = this.take(ss),
-          Gs = ws + ss;
-        if (ss <= 32) {
-          let ss = "";
-          for (let us = ws; us < Gs; us++) {
-            const cs = this.buf[us];
-            if (cs >= 128) return ns.decode(this.buf.subarray(ws, Gs));
-            ss += String.fromCharCode(cs)
-          }
-          return ss
-        }
-        return ns.decode(this.buf.subarray(ws, Gs))
-      }
-      bytes() {
-        return this.fixed(this.size())
-      }
-      fixed(ss) {
-        const ws = this.take(ss);
-        return this.buf.slice(ws, ws + ss)
-      }
-      index(ss) {
-        const ws = this.long();
-        if (!(ws >= 0 && ws < ss)) throw new RangeError(`avro: index ${ws} of ${ss}`);
-        return ws
-      }
-      qo(ss) {
-        const ws = [];
-        for (let Gs = this.long(); 0 !== Gs; Gs = this.long()) {
-          Gs = this.block(Gs);
-          for (let us = 0; us < Gs; us++) ws.push(ss(this))
-        }
-        return ws
-      }
-      map(ss) {
-        const ws = {};
-        for (let Gs = this.long(); 0 !== Gs; Gs = this.long()) {
-          Gs = this.block(Gs);
-          for (let us = 0; us < Gs; us++) {
-            ws[this.str()] = ss(this)
-          }
-        }
-        return ws
-      }
-      end() {
-        if (this.at !== this.buf.length) throw new RangeError(`avro: ${this.buf.length-this.at} bytes after the value`)
-      }
-      block(ss) {
-        let ws = ss;
-        if (ws < 0 && (ws = -ws, this.long()), ws > this.buf.length - this.at) throw new RangeError(`avro: block of ${ws} items in ${this.buf.length-this.at} bytes`);
-        return ws
-      }
-      floats() {
-        return this.view ??= new DataView(this.buf.buffer, this.buf.byteOffset, this.buf.byteLength), this.view
-      }
-      size() {
-        const ss = this.long();
-        if (ss < 0) throw new RangeError(`avro: length ${ss}`);
-        return ss
-      }
-      u8() {
-        const ss = this.buf[this.at];
-        if (void 0 === ss) throw new RangeError("avro: truncated");
-        return this.at++, ss
-      }
-      take(ss) {
-        const ws = this.at;
-        if (ss > this.buf.length - ws) throw new RangeError("avro: truncated");
-        return this.at = ws + ss, ws
-      }
-    }
-
-    function Es(ss, ws) {
-      const Gs = new cs(ws),
-        ns = (0, us.kb)(ss, Gs);
-      return Gs.end(), ns
+    var mr = or(41233);
+    const xr = "bonesVertex",
+      Vr = "#ifndef BAKED_VERTEX_ANIMATION_TEXTURE\n#if NUM_BONE_INFLUENCERS>0\nmat4 influence;\n#ifdef BONETEXTURE\ninfluence=readMatrixFromRawSampler(boneSampler,matricesIndices[0])*matricesWeights[0];\n#if NUM_BONE_INFLUENCERS>1\ninfluence+=readMatrixFromRawSampler(boneSampler,matricesIndices[1])*matricesWeights[1];\n#endif\n#if NUM_BONE_INFLUENCERS>2\ninfluence+=readMatrixFromRawSampler(boneSampler,matricesIndices[2])*matricesWeights[2];\n#endif\n#if NUM_BONE_INFLUENCERS>3\ninfluence+=readMatrixFromRawSampler(boneSampler,matricesIndices[3])*matricesWeights[3];\n#endif\n#if NUM_BONE_INFLUENCERS>4\ninfluence+=readMatrixFromRawSampler(boneSampler,matricesIndicesExtra[0])*matricesWeightsExtra[0];\n#endif\n#if NUM_BONE_INFLUENCERS>5\ninfluence+=readMatrixFromRawSampler(boneSampler,matricesIndicesExtra[1])*matricesWeightsExtra[1];\n#endif\n#if NUM_BONE_INFLUENCERS>6\ninfluence+=readMatrixFromRawSampler(boneSampler,matricesIndicesExtra[2])*matricesWeightsExtra[2];\n#endif\n#if NUM_BONE_INFLUENCERS>7\ninfluence+=readMatrixFromRawSampler(boneSampler,matricesIndicesExtra[3])*matricesWeightsExtra[3];\n#endif\n#else\ninfluence=mBones[int(matricesIndices[0])]*matricesWeights[0];\n#if NUM_BONE_INFLUENCERS>1\ninfluence+=mBones[int(matricesIndices[1])]*matricesWeights[1];\n#endif\n#if NUM_BONE_INFLUENCERS>2\ninfluence+=mBones[int(matricesIndices[2])]*matricesWeights[2];\n#endif\n#if NUM_BONE_INFLUENCERS>3\ninfluence+=mBones[int(matricesIndices[3])]*matricesWeights[3];\n#endif\n#if NUM_BONE_INFLUENCERS>4\ninfluence+=mBones[int(matricesIndicesExtra[0])]*matricesWeightsExtra[0];\n#endif\n#if NUM_BONE_INFLUENCERS>5\ninfluence+=mBones[int(matricesIndicesExtra[1])]*matricesWeightsExtra[1];\n#endif\n#if NUM_BONE_INFLUENCERS>6\ninfluence+=mBones[int(matricesIndicesExtra[2])]*matricesWeightsExtra[2];\n#endif\n#if NUM_BONE_INFLUENCERS>7\ninfluence+=mBones[int(matricesIndicesExtra[3])]*matricesWeightsExtra[3];\n#endif\n#endif\nfinalWorld=finalWorld*influence;\n#endif\n#endif\n";
+    mr.b.IncludesShadersStore[xr] || (mr.b.IncludesShadersStore[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
   },
-  45108: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      A: () => Es,
-      E: () => Os,
-      G: () => ns,
-      H: () => Ks,
-      K: () => xs,
-      M: () => Fs,
-      N: () => ys,
-      O: () => rs,
-      Q: () => Zs,
-      T: () => Us,
-      V: () => zs,
-      Z: () => qs,
-      bb: () => Cs,
-      e: () => gs,
-      fb: () => ks,
-      hb: () => bs,
-      i: () => Qs,
-      j: () => Ms,
-      kb: () => Is,
-      n: () => ls,
-      o: () => Ds,
-      s: () => us,
-      u: () => cs,
-      w: () => ms,
-      x: () => Ps,
-      y: () => os
+  53936: (rr, Wr, or) => {
+    or.d(Wr, {
+      c: () => Zr
     });
-    const us = 2,
-      ns = 12,
-      cs = 27,
-      Es = 40,
-      Ks = 52,
-      bs = 59,
-      os = 63,
-      Zs = 83,
-      Us = 84,
-      Ps = 89,
-      xs = 91,
-      qs = 93,
-      ks = 94,
-      Qs = 95,
-      Ms = 97,
-      ls = 101,
-      Cs = 102,
-      ms = 73,
-      gs = 16,
-      rs = 86,
-      Ds = 60,
-      ys = 17,
-      Fs = 56,
-      zs = 100,
-      Os = 81;
-
-    function Is(ss, ws) {
-      switch (ss) {
-        case us:
-          return function(ss) {
-            return {
-              hc: As(ss),
-              Sc: ss.float(),
-              tc: ss.long()
-            }
-          }(ws);
-        case ns:
-          return function(ss) {
-            return {
-              Xs: hs(ss),
-              ds: hs(ss)
-            }
-          }(ws);
-        case cs:
-          return function(ss) {
-            return {
-              LG: ss.bool(),
-              pG: hs(ss)
-            }
-          }(ws);
-        case Es:
-          return ws.str();
-        case Ks:
-          return function(ss) {
-            return {
-              id: ss.long(),
-              Dn: jw(ss)
-            }
-          }(ws);
-        case bs:
-          return function(ss) {
-            return {
-              hG: hs(ss),
-              SG: ow(ss)
-            }
-          }(ws);
-        case os:
-          return ws.str();
-        case Zs:
-        case Us:
-          return ws.long();
-        case Ps:
-          return function(ss) {
-            return {
-              bu: ss.long(),
-              ou: ss.bool(),
-              Zu: ss.float()
-            }
-          }(ws);
-        case xs:
-          return ws.long();
-        case qs:
-          return function(ss) {
-            return {
-              Cs: ss.bool(),
-              gs: Pw(ss)
-            }
-          }(ws);
-        case ks:
-          return function(ss) {
-            return {
-              id: ss.str(),
-              position: Uw(ss),
-              ww: xw(ss),
-              style: Ls(ss),
-              Ew: ss.bool()
-            }
-          }(ws);
-        case Qs:
-          return function(ss) {
-            return {
-              id: hs(ss)
-            }
-          }(ws);
-        case Ms:
-          return function(ss) {
-            return {
-              jn: ss.long(),
-              bn: ss.str(),
-              Zn: Jw(ss),
-              Un: Jw(ss),
-              Pn: hs(ss),
-              xn: hs(ss),
-              qn: hs(ss),
-              kn: hs(ss),
-              Qn: hs(ss),
-              Mn: Jw(ss),
-              Cn: Jw(ss),
-              mn: hs(ss),
-              gn: hs(ss),
-              rn: hs(ss)
-            }
-          }(ws);
-        case ls:
-          return ws.str();
-        case Cs:
-          return ws.long();
-        case ms:
-          return function(ss) {
-            return {
-              Qc: ss.long(),
-              Mc: ss.str(),
-              lc: ss.float()
-            }
-          }(ws);
-        case gs:
-          return function(ss) {
-            return {
-              sn: ss.bool(),
-              wn: hs(ss),
-              Gn: ss.str(),
-              un: kw(ss),
-              nn: kw(ss),
-              cn: ss.bool(),
-              En: ss.long(),
-              Jn: Qw(ss)
-            }
-          }(ws);
-        case rs:
-          return function(ss) {
-            return {
-              Ac: hs(ss)
-            }
-          }(ws);
-        case Ds:
-          return function(ss) {
-            return {
-              zG: ss.str(),
-              OG: ss.str(),
-              IG: Mw(ss),
-              eG: ss.str(),
-              HG: sw(ss),
-              TG: ss.float()
-            }
-          }(ws);
-        case ys:
-          return function(ss) {
-            return {
-              zG: ss.str(),
-              OG: ss.str(),
-              IG: Mw(ss)
-            }
-          }(ws);
-        case Fs:
-          return function(ss) {
-            return ss.qo(lw)
-          }(ws);
-        case zs:
-          return function(ss) {
-            return {
-              dc: mw(ss),
-              nE: Ys(ss)
-            }
-          }(ws);
-        case Os:
-          return function(ss) {
-            return {
-              Pw: ss.bool(),
-              xw: hs(ss),
-              qw: rw(ss),
-              Qw: Ww(ss)
-            }
-          }(ws);
-        default:
-          throw new Error(`no reader for to-client message ${ss}`)
-      }
+    var mr = or(41233);
+    const xr = "clipPlaneVertex",
+      Vr = "#ifdef CLIPPLANE\nfClipDistance=dot(worldPos,vClipPlane);\n#endif\n#ifdef CLIPPLANE2\nfClipDistance2=dot(worldPos,vClipPlane2);\n#endif\n#ifdef CLIPPLANE3\nfClipDistance3=dot(worldPos,vClipPlane3);\n#endif\n#ifdef CLIPPLANE4\nfClipDistance4=dot(worldPos,vClipPlane4);\n#endif\n#ifdef CLIPPLANE5\nfClipDistance5=dot(worldPos,vClipPlane5);\n#endif\n#ifdef CLIPPLANE6\nfClipDistance6=dot(worldPos,vClipPlane6);\n#endif\n";
+    mr.b.IncludesShadersStore[xr] || (mr.b.IncludesShadersStore[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
-
-    function es(ss) {
-      return {
-        entityName: ss.str()
-      }
+  },
+  53895: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "clipPlaneVertexDeclaration",
+      Vr = "#ifdef CLIPPLANE\nuniform vec4 vClipPlane;varying float fClipDistance;\n#endif\n#ifdef CLIPPLANE2\nuniform vec4 vClipPlane2;varying float fClipDistance2;\n#endif\n#ifdef CLIPPLANE3\nuniform vec4 vClipPlane3;varying float fClipDistance3;\n#endif\n#ifdef CLIPPLANE4\nuniform vec4 vClipPlane4;varying float fClipDistance4;\n#endif\n#ifdef CLIPPLANE5\nuniform vec4 vClipPlane5;varying float fClipDistance5;\n#endif\n#ifdef CLIPPLANE6\nuniform vec4 vClipPlane6;varying float fClipDistance6;\n#endif\n";
+    mr.b.IncludesShadersStore[xr] || (mr.b.IncludesShadersStore[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
-
-    function Bs(ss) {
-      const ws = ss.index(4);
-      return 0 === ws ? ss.str() : 1 === ws ? ss.long() : 2 === ws ? ss.bool() : es(ss)
+  },
+  53941: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "fogVertex",
+      Vr = "#ifdef FOG\nvFogDistance=(view*worldPos).xyz;\n#endif\n";
+    mr.b.IncludesShadersStore[xr] || (mr.b.IncludesShadersStore[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
-
-    function Hs(ss) {
-      return 0 === ss.index(2) ? null : function(ss) {
-        return ss.map(Bs)
-      }(ss)
+  },
+  53902: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "fogVertexDeclaration",
+      Vr = "#ifdef FOG\nvarying vec3 vFogDistance;\n#endif\n";
+    mr.b.IncludesShadersStore[xr] || (mr.b.IncludesShadersStore[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
-
-    function Ts(ss) {
-      return {
-        translationKey: ss.str(),
-        params: Hs(ss)
-      }
+  },
+  53886: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "instancesDeclaration",
+      Vr = "#ifdef INSTANCES\nattribute vec4 world0;attribute vec4 world1;attribute vec4 world2;attribute vec4 world3;\n#ifdef INSTANCESCOLOR\nattribute vec4 instanceColor;\n#endif\n#if defined(THIN_INSTANCES) && !defined(WORLD_UBO)\nuniform mat4 world;\n#endif\n#if defined(VELOCITY) || defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nattribute vec4 previousWorld0;attribute vec4 previousWorld1;attribute vec4 previousWorld2;attribute vec4 previousWorld3;\n#ifdef THIN_INSTANCES\nuniform mat4 previousWorld;\n#endif\n#endif\n#else\n#if !defined(WORLD_UBO)\nuniform mat4 world;\n#endif\n#if defined(VELOCITY) || defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nuniform mat4 previousWorld;\n#endif\n#endif\n";
+    mr.b.IncludesShadersStore[xr] || (mr.b.IncludesShadersStore[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
-
-    function hs(ss) {
-      return 0 === ss.index(2) ? null : ss.str()
+  },
+  53920: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "instancesVertex",
+      Vr = "#ifdef INSTANCES\nmat4 finalWorld=mat4(world0,world1,world2,world3);\n#if defined(PREPASS_VELOCITY) || defined(VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nmat4 finalPreviousWorld=mat4(previousWorld0,previousWorld1,\npreviousWorld2,previousWorld3);\n#endif\n#ifdef THIN_INSTANCES\nfinalWorld=world*finalWorld;\n#if defined(PREPASS_VELOCITY) || defined(VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nfinalPreviousWorld=previousWorld*finalPreviousWorld;\n#endif\n#endif\n#else\nmat4 finalWorld=world;\n#if defined(PREPASS_VELOCITY) || defined(VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nmat4 finalPreviousWorld=previousWorld;\n#endif\n#endif\n";
+    mr.b.IncludesShadersStore[xr] || (mr.b.IncludesShadersStore[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
-
-    function Ss(ss) {
-      return 0 === ss.index(2) ? null : function(ss) {
-        return {
-          color: hs(ss),
-          colour: hs(ss),
-          fontSize: hs(ss)
-        }
-      }(ss)
+  },
+  53947: (rr, Wr, or) => {
+    or.d(Wr, {
+      c: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "vertexColorMixing",
+      Vr = "#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\nvColor=vec4(1.0);\n#ifdef VERTEXCOLOR\n#ifdef VERTEXALPHA\nvColor*=colorUpdated;\n#else\nvColor.rgb*=colorUpdated.rgb;\n#endif\n#endif\n#ifdef INSTANCESCOLOR\nvColor*=instanceColor;\n#endif\n#endif\n";
+    mr.b.IncludesShadersStore[xr] || (mr.b.IncludesShadersStore[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
-
-    function ts(ss) {
-      return {
-        icon: ss.str(),
-        style: Ss(ss)
-      }
-    }
-
-    function Rs(ss) {
-      const ws = ss.index(3);
-      return 0 === ws ? {
-        string: ss.str()
-      } : 1 === ws ? {
-        styledEntityName: es(ss)
-      } : {
-        styledTranslatedText: Ts(ss)
-      }
-    }
-
-    function Ws(ss) {
-      const ws = ss.index(3);
-      return 0 === ws ? null : 1 === ws ? ss.str() : ss.long()
-    }
-
-    function Vs(ss) {
-      return 0 === ss.index(2) ? null : ss.float()
-    }
-
-    function Ls(ss) {
-      return 0 === ss.index(2) ? null : function(ss) {
-        return {
-          color: hs(ss),
-          colour: hs(ss),
-          fontWeight: Ws(ss),
-          fontStyle: hs(ss),
-          fontSize: hs(ss),
-          opacity: Vs(ss)
-        }
-      }(ss)
-    }
-
-    function ps(ss) {
-      return {
-        str: Rs(ss),
-        style: Ls(ss),
-        clickableUrl: hs(ss)
-      }
-    }
-
-    function vs(ss) {
-      return ss.str()
-    }
-
-    function Ys(ss) {
-      return ss.qo(vs)
-    }
-
-    function as(ss) {
-      return 0 === ss.index(2) ? null : Ys(ss)
-    }
-
-    function fs(ss) {
-      return {
-        type: ss.str(),
-        progress: ss.float(),
-        width: hs(ss),
-        height: hs(ss),
-        colours: as(ss),
-        backgroundColour: hs(ss)
-      }
-    }
-
-    function Ns(ss) {
-      return {
-        type: ss.str(),
-        action: ss.str(),
-        style: Ls(ss)
-      }
-    }
-
-    function Xs(ss) {
-      const ws = ss.index(7);
-      return 0 === ws ? {
-        string: ss.str()
-      } : 1 === ws ? {
-        entityName: es(ss)
-      } : 2 === ws ? {
-        translatedText: Ts(ss)
-      } : 3 === ws ? {
-        styledIcon: ts(ss)
-      } : 4 === ws ? {
-        Gw: ps(ss)
-      } : 5 === ws ? {
-        styledProgressBar: fs(ss)
-      } : {
-        styledKeyBinding: Ns(ss)
-      }
-    }
-
-    function As(ss) {
-      return ss.qo(Xs)
-    }
-    const ds = ["progressBar", "timedClick", "gravityBar", "precisionBar", "rhythmClick"];
-
-    function is(ss) {
-      return ds[ss.index(5)]
-    }
-
-    function sw(ss) {
-      return 0 === ss.index(2) ? null : ss.double()
-    }
-
-    function ww(ss) {
-      return 0 === ss.index(2) ? null : function(ss) {
-        return {
-          Bn: sw(ss),
-          Hn: ss.double(),
-          Tn: ss.double(),
-          hn: ss.bool(),
-          description: As(ss),
-          Sn: ss.str(),
-          scale: sw(ss),
-          rotation: sw(ss)
-        }
-      }(ss)
-    }
-
-    function Gw(ss) {
-      return 0 === ss.index(2) ? null : ss.bool()
-    }
-
-    function uw(ss) {
-      return 0 === ss.index(2) ? null : function(ss) {
-        return {
-          Rn: ss.double(),
-          icon: ss.str(),
-          label: As(ss),
-          Wn: ss.bool(),
-          scale: sw(ss),
-          rotation: sw(ss),
-          Vn: Gw(ss)
-        }
-      }(ss)
-    }
-
-    function nw(ss) {
-      return 0 === ss.index(2) ? null : function(ss) {
-        return {
-          Bn: sw(ss),
-          pn: ss.double(),
-          vn: ss.double(),
-          Yn: ss.double(),
-          gravity: ss.double(),
-          fn: ss.double(),
-          Nn: ss.double(),
-          Xn: ss.double(),
-          hn: ss.bool(),
-          description: As(ss),
-          icon: hs(ss)
-        }
-      }(ss)
-    }
-
-    function Ew(ss) {
-      return 0 === ss.index(2) ? null : function(ss) {
-        return {
-          speed: ss.double(),
-          sc: ss.double(),
-          label: As(ss),
-          icon: hs(ss),
-          scale: sw(ss),
-          rotation: sw(ss)
-        }
-      }(ss)
-    }
-
-    function Jw(ss) {
-      return 0 === ss.index(2) ? null : ss.long()
-    }
-
-    function Kw(ss) {
-      return 0 === ss.index(2) ? null : function(ss) {
-        return {
-          Gc: ss.long(),
-          uc: ss.double(),
-          nc: ss.double(),
-          Ec: Jw(ss),
-          label: As(ss),
-          icon: hs(ss)
-        }
-      }(ss)
-    }
-
-    function jw(ss) {
-      return {
-        type: is(ss),
-        progressBar: ww(ss),
-        timedClick: uw(ss),
-        gravityBar: nw(ss),
-        precisionBar: Ew(ss),
-        rhythmClick: Kw(ss)
-      }
-    }
-    const bw = ["playerGone", "rateLimited"];
-
-    function ow(ss) {
-      return 0 === ss.index(2) ? null : function(ss) {
-        return bw[ss.index(2)]
-      }(ss)
-    }
-
-    function Zw(ss) {
-      return ss.float()
-    }
-
-    function Uw(ss) {
-      return ss.qo(Zw)
-    }
-
-    function Pw(ss) {
-      return 0 === ss.index(2) ? null : Uw(ss)
-    }
-
-    function xw(ss) {
-      return 0 === ss.index(2) ? null : As(ss)
-    }
-
-    function qw(ss) {
-      return ss.long()
-    }
-
-    function kw(ss) {
-      return 0 === ss.index(2) ? null : function(ss) {
-        return ss.qo(qw)
-      }(ss)
-    }
-
-    function Qw(ss) {
-      return 0 === ss.index(2) ? null : function(ss) {
-        return {
-          hs: ss.str(),
-          ps: ss.long()
-        }
-      }(ss)
-    }
-
-    function Mw(ss) {
-      const ws = ss.index(3);
-      return 0 === ws ? null : 1 === ws ? ss.str() : Ts(ss)
-    }
-
-    function lw(ss) {
-      return {
-        Yu: ss.str(),
-        au: ss.str(),
-        fu: ss.str()
-      }
-    }
-
-    function Cw(ss) {
-      return {
-        sE: ss.str(),
-        wE: hs(ss),
-        GE: hs(ss),
-        uE: Ys(ss)
-      }
-    }
-
-    function mw(ss) {
-      return ss.qo(Cw)
-    }
-
-    function gw(ss) {
-      return {
-        kw: ss.str(),
-        x: ss.long(),
-        y: ss.long(),
-        z: ss.long()
-      }
-    }
-
-    function rw(ss) {
-      return ss.qo(gw)
-    }
-
-    function Dw(ss) {
-      return 0 === ss.index(2) ? null : function(ss) {
-        return {
-          Rw: ss.float(),
-          Ww: ss.long(),
-          Vw: ss.long()
-        }
-      }(ss)
-    }
-
-    function yw(ss) {
-      return {
-        blockName: ss.str(),
-        Iw: ss.bool(),
-        ew: ss.bool(),
-        Bw: ss.bool(),
-        Hw: ss.float(),
-        Tw: ss.float(),
-        hw: ss.long(),
-        Sw: Dw(ss)
-      }
-    }
-
-    function Fw(ss) {
-      return 0 === ss.index(2) ? null : function(ss) {
-        return ss.qo(yw)
-      }(ss)
-    }
-
-    function zw(ss) {
-      return {
-        Fw: ss.str(),
-        zw: Fw(ss)
-      }
-    }
-
-    function Ow(ss) {
-      return {
-        blockName: ss.str(),
-        frequency: ss.float()
-      }
-    }
-
-    function Iw(ss) {
-      return ss.qo(Ow)
-    }
-
-    function ew(ss) {
-      return {
-        Yw: ss.str(),
-        aw: ss.str(),
-        frequency: ss.float(),
-        fw: Iw(ss)
-      }
-    }
-
-    function Bw(ss) {
-      return ss.qo(ew)
-    }
-
-    function Hw(ss) {
-      return {
-        blockName: ss.str(),
-        radius: ss.long(),
-        dw: ss.long(),
-        Cw: ss.long(),
-        mw: ss.long(),
-        iw: ss.float()
-      }
-    }
-
-    function Tw(ss) {
-      return ss.qo(Hw)
-    }
-
-    function hw(ss) {
-      return {
-        Cw: ss.long(),
-        mw: ss.long(),
-        gw: ss.long(),
-        rw: ss.bool(),
-        Dw: zw(ss),
-        Lw: Bw(ss),
-        Xw: Tw(ss)
-      }
-    }
-
-    function Sw(ss) {
-      return ss.qo(hw)
-    }
-
-    function tw(ss) {
-      return 0 === ss.index(2) ? null : function(ss) {
-        return {
-          name: ss.str(),
-          uG: hs(ss)
-        }
-      }(ss)
-    }
-
-    function Rw(ss) {
-      return 0 === ss.index(2) ? null : function(ss) {
-        return {
-          terrain: tw(ss),
-          nG: Tw(ss)
-        }
-      }(ss)
-    }
-
-    function Ww(ss) {
-      return 0 === ss.index(2) ? null : function(ss) {
-        return {
-          layers: Sw(ss),
-          sG: Rw(ss)
-        }
-      }(ss)
+  },
+  54200: (rr, Wr, or) => {
+    or.r(Wr), or.d(Wr, {
+      colorVertexShader: () => Dr
+    });
+    var mr = or(41233),
+      xr = or(53878),
+      Vr = or(53880),
+      Zr = or(53895),
+      dr = or(53902),
+      Rr = or(53886),
+      gr = or(53920),
+      Xr = or(53925),
+      nr = or(53933),
+      Sr = or(53936),
+      Er = or(53941),
+      Br = or(53947);
+    const Nr = "colorVertexShader",
+      Ur = "attribute vec3 position;\n#ifdef VERTEXCOLOR\nattribute vec4 color;\n#endif\n#include<bonesDeclaration>\n#include<bakedVertexAnimationDeclaration>\n#include<clipPlaneVertexDeclaration>\n#include<fogVertexDeclaration>\n#ifdef FOG\nuniform mat4 view;\n#endif\n#include<instancesDeclaration>\nuniform mat4 viewProjection;\n#ifdef MULTIVIEW\nuniform mat4 viewProjectionR;\n#endif\n#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\nvarying vec4 vColor;\n#endif\n#define CUSTOM_VERTEX_DEFINITIONS\nvoid main(void) {\n#define CUSTOM_VERTEX_MAIN_BEGIN\n#ifdef VERTEXCOLOR\nvec4 colorUpdated=color;\n#endif\n#include<instancesVertex>\n#include<bonesVertex>\n#include<bakedVertexAnimation>\nvec4 worldPos=finalWorld*vec4(position,1.0);\n#ifdef MULTIVIEW\nif (gl_ViewID_OVR==0u) {gl_Position=viewProjection*worldPos;} else {gl_Position=viewProjectionR*worldPos;}\n#else\ngl_Position=viewProjection*worldPos;\n#endif\n#include<clipPlaneVertex>\n#include<fogVertex>\n#include<vertexColorMixing>\n#define CUSTOM_VERTEX_MAIN_END\n}";
+    mr.b.ShadersStore[Nr] || (mr.b.ShadersStore[Nr] = Ur);
+    const zr = [xr.b, Vr.b, Zr.e, dr.b, Rr.b, gr.b, Xr.c, nr.c, Sr.c, Er.b, Br.c];
+    for (const pr of zr) mr.b.IncludesShadersStore[pr.name] || (mr.b.IncludesShadersStore[pr.name] = pr.shader);
+    const Dr = {
+      name: Nr,
+      shader: Ur
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const rr in modules) Object.freeze(modules[rr]);

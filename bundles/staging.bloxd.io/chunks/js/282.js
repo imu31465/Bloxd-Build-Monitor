@@ -1,893 +1,387 @@
 export const id = 282;
 export const ids = [282];
 export const modules = {
-  43912: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      c: () => us,
-      d: () => ns
+  40066: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Xr,
+      f: () => dr,
+      i: () => gr,
+      j: () => Rr,
+      n: () => pr
     });
-    const us = "The world isn't loaded, so no blocks can be seen.",
-      ns = "The world isn't loaded, so nothing in it can be seen."
-  },
-  43153: (ss, ws, Gs) => {
-    function us(ss) {
-      return !(!ss.lobbyLeaderboardInfo && !ss.lobbyManage)
-    }
-    Gs.d(ws, {
-      c: () => us
-    })
-  },
-  40772: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      b: () => ns,
-      e: () => us
-    });
-    const us = 3,
-      ns = {
-        recording: !1,
-        clipping: !1,
-        hasClipBuffer: !1,
-        seconds: 0
+    var mr = or(705),
+      xr = or(2106),
+      Vr = or(7003);
+    class Zr {
+      constructor(rr, Wr) {
+        this.width = rr, this.capacity = Wr, this.data = void 0, this.next = 0, this.size = 0, this.data = new Float64Array(rr * Wr)
       }
-  },
-  40777: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      e: () => cs,
-      i: () => ns
-    });
-    let us = () => null;
-
-    function ns(ss) {
-      us = ss
-    }
-
-    function cs(ss, ws) {
-      return us(ss, ws)
-    }
-  },
-  45096: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      b: () => ks,
-      f: () => Cs,
-      j: () => ls,
-      n: () => Qs
-    });
-    var us = Gs(25),
-      ns = Gs(45104),
-      cs = Gs(39956),
-      Es = Gs(45108),
-      Ks = Gs(45094),
-      bs = Gs(45112),
-      os = Gs(45123);
-
-    function Zs(ss) {
-      var ws, Gs;
-      const us = (0, cs.h)();
-      return us ? null === (ws = (0, ns.e)(us.api, ss[0], ss[1], ss[2])) || void 0 === ws || null === (Gs = ws.persisted) || void 0 === Gs ? void 0 : Gs.shared : void 0
-    }
-
-    function Us(ss) {
-      return `${ss[0]},${ss[1]},${ss[2]}`
-    }
-    const Ps = new Map;
-    let xs = null,
-      qs = 0;
-
-    function ks() {
-      return qs
-    }
-
-    function Qs(ss) {
-      const ws = null !== xs && xs.key === Us(ss.pos) ? xs.type : null;
-      if (null === ws) return ss;
-      let Gs = null;
-      if ("Iron" === ws) {
-        const {
-          cachedPasskey: ws,
-          ...us
-        } = Ms(ss.pos);
-        Gs = {
-          mj: null !== ws && void 0 !== ws ? ws : [0, 0, 0, 0],
-          ...us
+      push(rr) {
+        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const or = this.data,
+          mr = this.next * this.width;
+        for (let xr = 0; xr < this.width; xr++) or[mr + xr] = rr[Wr + xr];
+        this.next = (this.next + 1) % this.capacity, this.size = Math.min(this.size + 1, this.capacity)
+      }
+      rows() {
+        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1 / 0;
+        const or = [],
+          mr = (this.next - this.size + this.capacity) % this.capacity;
+        for (let xr = 0; xr < this.size; xr++) {
+          const Vr = (mr + xr) % this.capacity * this.width;
+          this.data[Vr + rr] >= Wr && or.push(Array.from(this.data.subarray(Vr, Vr + this.width)))
         }
+        return or
       }
-      return {
-        ...ss,
-        type: ws,
-        ironChest: Gs
+      lines() {
+        return this.rows().map((rr => rr.join(",")))
       }
     }
-
-    function Ms(ss) {
-      const ws = Zs(ss),
-        Gs = null === ws || void 0 === ws ? void 0 : ws.ownerDbId,
-        us = function(ss) {
-          var ws;
-          let Gs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Zs(ss);
-          const us = Us(ss),
-            ns = Ps.get(us);
-          return ns ? ns.lastOpened < (null !== (ws = null === Gs || void 0 === Gs ? void 0 : Gs.passkeyLastUpdated) && void 0 !== ws ? ws : 0) ? (Ps.delete(us), null) : [...ns.mj] : null
-        }(ss, ws);
-      return void 0 === Gs ? {
-        cachedPasskey: us
-      } : {
-        ownerDbId: Gs,
-        cachedPasskey: us
-      }
-    }(0, os.o)(Es.e, (ss => {
-      const ws = (0, bs.f)(Es.e, ss);
-      if (!(0, bs.c)(ws) || ws.cn) return;
-      if (qs++, !ws.sn || null === ws.un) return void(xs = null);
-      const Gs = Us(ws.un);
-      xs = {
-        key: Gs,
-        type: ws.Gn
-      }, null !== ws.nn && Ps.set(Gs, {
-        mj: [...ws.nn],
-        lastOpened: Date.now()
-      })
-    })), (0, os.i)((() => {
-      Ps.clear(), xs = null, qs++
-    })), (0, os.l)((() => {
-      null !== xs && (xs = null, qs++, us.j.bo("chestToggleFromServer", !1, !0))
-    }));
-    const ls = {
-        boardEditRequested: {
-          watch: ss => (0, us.n)("EditBoard", (ws => {
-            let {
-              pos: Gs
-            } = ws;
-            if (null === Gs) return void ss(null);
-            const us = (0, cs.h)(),
-              ns = (0, cs.r)();
-            us && ns && ss(ns.readBoardToEdit(us.api, us.chunks, Gs))
-          }))
-        },
-        ironChestOpenRequested: {
-          watch: ss => (0, us.n)("OpenIronChest", (ws => {
-            let {
-              pos: Gs
-            } = ws;
-            ss(function(ss) {
-              return {
-                pos: ss,
-                ...Ms(ss)
-              }
-            }(Gs))
-          }))
-        }
+    const dr = 16,
+      Rr = {
+        idle: 0,
+        pn: 1,
+        ror: 2,
+        Wor: 3,
+        LE: 4
       },
-      Cs = {
-        writeOnBoard(ss) {
-          var ws;
-          let {
-            pos: Gs,
-            text: us,
-            Dj: ns,
-            textSize: Es
-          } = ss;
-          null === (ws = (0, cs.h)()) || void 0 === ws || ws.send(Ks.c.UpdateBoard, (0, Ks.X)({
-            gj: Gs,
-            rj: us,
-            Dj: ns,
-            yj: Es
-          }))
-        },
-        writeBook(ss) {
-          var ws;
-          let {
-            pages: Gs,
-            title: us,
-            published: ns
-          } = ss;
-          null === (ws = (0, cs.h)()) || void 0 === ws || ws.send(Ks.c.UpdateBook, (0, Ks.Y)({
-            IE: Gs,
-            eE: us,
-            TE: ns
-          }))
-        },
-        writeNameTag(ss) {
-          var ws;
-          null === (ws = (0, cs.h)()) || void 0 === ws || ws.send(Ks.c.UpdateNameTag, ss)
-        },
-        setCustomLobbyBlock(ss) {
-          let {
-            pos: ws,
-            blockName: Gs
-          } = ss;
-          const us = (0, cs.r)(),
-            ns = (0, cs.h)();
-          us && ns && ns.send(Ks.c.SetCustomLobbyBlock, (0, Ks.G)({
-            fb: us.blockIdOf(Gs),
-            ab: ws
-          }))
-        }
-      }
-  },
-  45138: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      c: () => bs,
-      d: () => Es,
-      g: () => Ks
-    });
-    var us = Gs(45087),
-      ns = Gs(7058),
-      cs = Gs(39956);
-
-    function Es() {
-      var ss;
-      const ws = null === (ss = (0, cs.h)()) || void 0 === ss ? void 0 : ss.api.localId;
-      return void 0 === ws || ws === us.Pc ? null : String(ws)
-    }
-
-    function Ks(ss) {
-      const ws = (0, cs.h)();
-      if (null !== ws) return ss(ws);
-      let Gs = null;
-      const us = (0, ns.t)((() => {
-        const ws = (0, cs.h)();
-        null !== ws && null === Gs && (us(), Gs = ss(ws))
-      }));
-      return () => {
-        var ss;
-        us(), null === (ss = Gs) || void 0 === ss || ss()
-      }
-    }
-
-    function bs(ss, ws, Gs) {
-      return {
-        current: () => {
-          const Gs = (0, cs.h)();
-          return null === Gs ? ws : ss(Gs)()
-        },
-        watch: ws => Ks((us => {
-          const ns = ss(us);
-          let cs = ns();
-          return ws(cs), Gs((() => {
-            const ss = ns();
-            ss !== cs && (cs = ss, ws(ss))
-          }))
-        }))
-      }
-    }
-  },
-  45131: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      d: () => os
-    });
-    var us = Gs(39956),
-      ns = Gs(45138),
-      cs = Gs(45141);
-
-    function Es() {
-      var ss, ws;
-      return null !== (ss = null === (ws = (0, us.h)()) || void 0 === ws ? void 0 : ws.itemBridgeSources) && void 0 !== ss ? ss : cs.e
-    }
-
-    function Ks(ss) {
-      return {
-        current: () => Es().states[ss].current(),
-        watch: ws => (0, ns.g)((Gs => {
-          const us = Gs.itemBridgeSources.states[ss];
-          return ws(us.current()), us.watch(ws)
-        }))
-      }
-    }
-
-    function bs(ss) {
-      return {
-        watch: ws => (0, ns.g)((Gs => Gs.itemBridgeSources.events[ss].watch(ws)))
-      }
-    }
-    const os = {
-      states: {
-        inventory: Ks("inventory"),
-        hotbar: Ks("hotbar"),
-        crafting: Ks("crafting"),
-        heldItemAim: Ks("heldItemAim")
+      gr = {
+        none: 0,
+        skipped: 1,
+        paced: 2,
+        drawn: 3
       },
-      events: {
-        hotbarSlotRequested: bs("hotbarSlotRequested"),
-        hotbarScrolled: bs("hotbarScrolled"),
-        numberKeyPressed: bs("numberKeyPressed"),
-        inventoryDropRequested: bs("inventoryDropRequested"),
-        chestToggled: bs("chestToggled"),
-        chestRefreshed: bs("chestRefreshed"),
-        inventorySynced: bs("inventorySynced"),
-        enchantingTableOpened: bs("enchantingTableOpened")
+      Xr = {
+        lockGained: 1,
+        lockLost: 2,
+        lockError: 3,
+        visible: 4,
+        hidden: 5,
+        focus: 6,
+        blur: 7,
+        jsClient: 8,
+        wasmClient: 9,
+        droppedCopies: 10,
+        stepsLost: 11,
+        cameraSetsLost: 12
       },
-      commands: {
-        selectHotbarSlot: ss => Es().commands.selectHotbarSlot(ss),
-        removeInventoryItem: ss => Es().commands.removeInventoryItem(ss),
-        swapInventorySlots: ss => Es().commands.swapInventorySlots(ss),
-        moveInventoryItem: ss => Es().commands.moveInventoryItem(ss),
-        quickMoveInventoryItem: ss => Es().commands.quickMoveInventoryItem(ss),
-        closeChest: ss => Es().commands.closeChest(ss),
-        focusCrafting: ss => Es().commands.focusCrafting(ss),
-        craftRecipe: ss => Es().commands.craftRecipe(ss),
-        salvageItem: ss => Es().commands.salvageItem(ss),
-        enchantItem: ss => Es().commands.enchantItem(ss)
-      },
-      queries: {
-        enchantingOffer: ss => Es().queries.enchantingOffer(ss)
-      }
+      nr = 12e3,
+      Sr = ["nowMs", "dtMs", "rawX", "rawY", "turnedX", "turnedY", "outcome", "velocityX", "velocityY", "limit", "menu", "lookFrozen", "lockless", "unpointedDrops", "menuDrops", "frozenDrops"],
+      Er = ["timeStamp", "nowMs", "movementX", "movementY", "locked"],
+      Br = ["nowMs", "dtMs", "heading", "pitch", "kind"],
+      Nr = ["nowMs", "source", "headingBefore", "pitchBefore", "headingAfter", "pitchAfter"],
+      Ur = ["nowMs", "change", "count"];
+
+    function zr(rr) {
+      return "js" === rr ? Xr.jsClient : Xr.wasmClient
     }
-  },
-  45141: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      e: () => bs
-    });
-    var us = Gs(43912),
-      ns = Gs(40772);
-
-    function cs(ss) {
-      return {
-        current: () => ss,
-        watch: () => () => {}
-      }
-    }
-
-    function Es() {}
-    const Ks = Object.freeze([0, 0, 0]),
-      bs = {
-        states: {
-          health: cs({
-            health: null,
-            maxHealth: null,
-            shield: null,
-            maxShield: null
-          }),
-          inventory: cs({
-            player: [],
-            chestOrCreative: [],
-            chest: null,
-            creative: !1,
-            selectedSlot: 0,
-            freeSlots: 0
-          }),
-          hotbar: cs({
-            items: [],
-            ammo: 0,
-            selectedSlot: null
-          }),
-          stationItems: cs({
-            enchantable: {},
-            salvageable: {}
-          }),
-          itemInfo: cs({}),
-          creativeVisibility: cs({
-            publicLobby: !1,
-            shownInGame: {}
-          }),
-          aura: cs(null),
-          heldItemAim: cs({
-            gun: !1,
-            aimable: !1,
-            chargeName: null
-          }),
-          crouching: cs(!1),
-          gliderBoostFuel: cs(0),
-          flight: cs({
-            canFly: !1,
-            flying: !1
-          }),
-          crafting: cs({
-            focus: null,
-            recipes: [],
-            detail: null
-          }),
-          players: cs({
-            ids: [],
-            byId: {},
-            localId: null
-          }),
-          lobbyLeaderboardRows: cs({}),
-          fullInventory: cs(!1),
-          crosshairTarget: cs({
-            interactPrompt: null,
-            blockText: null,
-            neededTool: null
-          }),
-          localPlayerAlive: cs(!0),
-          freeCamera: cs({
-            allowed: !1,
-            movesFly: !1
-          }),
-          replay: cs(null),
-          replayEdits: cs(null),
-          replayRecorder: cs(ns.b),
-          replayVideoExporting: cs(!1)
-        },
-        events: {
-          hotbarSlotRequested: {
-            watch: () => () => {}
-          },
-          hotbarScrolled: {
-            watch: () => () => {}
-          },
-          hotbarDropRequested: {
-            watch: () => () => {}
-          },
-          inventoryDropRequested: {
-            watch: () => () => {}
-          },
-          numberKeyPressed: {
-            watch: () => () => {}
-          },
-          chestToggled: {
-            watch: () => () => {}
-          },
-          chestRefreshed: {
-            watch: () => () => {}
-          },
-          inventorySynced: {
-            watch: () => () => {}
-          },
-          enchantingTableOpened: {
-            watch: () => () => {}
-          },
-          cosmeticsUpdated: {
-            watch: () => () => {}
-          },
-          shotDamageToShow: {
-            watch: () => () => {}
-          },
-          boardEditRequested: {
-            watch: () => () => {}
-          },
-          kill: {
-            watch: () => () => {}
-          },
-          chatReceived: {
-            watch: () => () => {}
-          },
-          chatRemoved: {
-            watch: () => () => {}
-          },
-          ironChestOpenRequested: {
-            watch: () => () => {}
-          },
-          localEffectUpdated: {
-            watch: () => () => {}
-          },
-          localPlayerAliveSet: {
-            watch: () => () => {}
-          },
-          replayUiActionRequested: {
-            watch: () => () => {}
-          },
-          replayViewerRequested: {
-            watch: () => () => {}
-          }
-        },
-        commands: {
-          selectHotbarSlot: Es,
-          removeInventoryItem: () => !1,
-          swapInventorySlots: () => !1,
-          moveInventoryItem: () => !1,
-          quickMoveInventoryItem: () => null,
-          closeChest: Es,
-          setInventoryOpen: Es,
-          changeIronChestPasskey: Es,
-          dragReplayCamera: Es,
-          applyTemporaryThirdPerson: Es,
-          holdEmoteWheel: Es,
-          recordFlyingMiddleText: Es,
-          focusCrafting: Es,
-          craftRecipe: () => ({
-            uj: 0,
-            Yb: null,
-            amountAddedToSlot: 0
-          }),
-          salvageItem: () => !1,
-          enchantItem: Es,
-          setShopOpen: Es,
-          buyShopItem: Es,
-          saveBedwarsQuickBuy: Es,
-          lobbyManage: Es,
-          sendChatMessage: () => !1,
-          ignorePlayer: Es,
-          reportPlayer: Es,
-          reportWorldCodeChat: Es,
-          requestDiscordReportKey: Es,
-          reportLobbyOrGame: Es,
-          playEmote: Es,
-          updateMyCosmetic: Es,
-          writeOnBoard: Es,
-          writeBook: Es,
-          writeNameTag: Es,
-          setCustomLobbyBlock: Es,
-          openIronChest: Es,
-          sendCodeCollab: Es,
-          clickCodeBlock: Es,
-          bindCustomButtonKeys: Es,
-          pressCustomButton: Es,
-          moveReplayFreecam: Es,
-          holdReplayFreecamVertical: Es,
-          respawn: Es,
-          wakeUp: Es,
-          requestLeaderboard: Es,
-          completeTask: Es,
-          setServerCookie: Es,
-          achievementRequest: Es,
-          answerUiRequest: Es,
-          chooseRewardedAd: Es,
-          setCameraZoom: Es,
-          setFreeCameraMovesFly: Es,
-          setBlockHighlight: Es,
-          setCrosshairInteractPrompt: Es,
-          setLookSensitivity: Es,
-          replayAction: Es,
-          setReplayPlaying: Es,
-          seekReplay: Es,
-          setReplayCameraMode: Es,
-          syncReplayCameraMode: Es,
-          setReplayCameraKeyframe: Es,
-          moveReplayCameraKeyframe: Es,
-          deleteReplayCameraKeyframes: Es,
-          setReplayPlaybackMark: Es,
-          cropReplay: () => !1,
-          holdReplayForShaderPackFailure: Es,
-          exportReplayVideo: Es,
-          toggleRecording: Es,
-          saveClip: Es,
-          setRecorderPrefs: Es,
-          setReplayViewerOpen: Es
-        },
-        queries: {
-          enchantingOffer: () => ({
-            perks: [],
-            options: []
-          }),
-          worldCodeAiChunk: () => us.c,
-          worldCodeAiGameState: () => us.d
-        },
-        lookups: {
-          localPos: () => Ks,
-          targetedBlockPos: () => null,
-          blockAtViewPoint: () => null,
-          momentumFrac: () => 0,
-          screenPos: () => ({
-            x: 0,
-            y: 0
-          }),
-          cameraZoom: () => 0,
-          freeCameraPos: () => null,
-          blocksStandingOn: () => [],
-          dropAhead: () => !1,
-          replayCamera: () => null,
-          leaveGameReloadsPage: () => !1,
-          codeBlockClickable: () => !1
-        }
-      }
-  },
-  45090: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      d: () => Fs,
-      f: () => ys,
-      g: () => zs,
-      h: () => Ds,
-      j: () => gs
-    });
-    var us = Gs(43301),
-      ns = Gs(394),
-      cs = Gs(2335),
-      Es = Gs(2349),
-      Ks = Gs(5624),
-      bs = Gs(40777),
-      os = Gs(1593),
-      Zs = Gs(39956),
-      Us = Gs(7093),
-      Ps = Gs(3853),
-      xs = Gs(45094),
-      qs = Gs(45096),
-      ks = Gs(45131);
-    let Qs = null;
-
-    function Ms(ss) {
-      const ws = new Map,
-        Gs = Gs => {
-          if ("string" !== typeof Gs) return;
-          let us = ws.get(Gs);
-          return void 0 === us && (us = ss(Gs), void 0 !== us && ws.set(Gs, us)), us
-        };
-      return new Proxy({}, {
-        get: (ss, ws) => Gs(ws),
-        has: (ss, ws) => void 0 !== Gs(ws)
-      })
-    }
-
-    function ls(ss) {
-      const ws = (0, Ks.c)(ss);
-      return void 0 !== ws && (0, Ks.e)(ws) === ss
-    }
-
-    function Cs(ss) {
-      var ws;
-      const Gs = null === (ws = (0, Zs.h)()) || void 0 === ws ? void 0 : ws.tables;
-      if (void 0 === Gs || !ls(ss)) return;
-      const us = {
-          displayName: Gs.getDisplayName(ss)
-        },
-        ns = Gs.getItemStat(ss, "description");
-      void 0 !== ns && null !== ns && (us.description = ns);
-      const {
-        rootName: cs
-      } = Gs.getMetaInfo(ss);
-      cs !== ss && (us.rootName = cs);
-      const Es = Gs.getItemStat(ss, "armourReduction");
-      return void 0 !== Es && null !== Es && (us.armourReduction = Es), us
-    }(0, Zs.u)((ss => {
-      Qs = ss
-    }));
-    const ms = (0, Es.h)("DisplayName", "Description");
-
-    function gs() {
-      return Boolean(cs.e.get("useInventory") && cs.e.get("useFullInventory"))
-    }
-    let rs = null;
-    const Ds = {
-        inventory: function() {
-          const ss = ks.d.states.inventory;
-          let ws = null;
-          const Gs = ss => {
-            var Gs;
-            return null === ss.chest ? ss : ((null === (Gs = ws) || void 0 === Gs ? void 0 : Gs.from) === ss && ws.chestVersion === (0, qs.b)() || (ws = {
-              from: ss,
-              chestVersion: (0, qs.b)(),
-              view: {
-                ...ss,
-                chest: (0, qs.n)(ss.chest)
-              }
-            }), ws.view)
-          };
-          return {
-            current: () => Gs(ss.current()),
-            watch: ws => ss.watch((ss => {
-              ws(Gs(ss))
-            }))
-          }
-        }(),
-        crafting: ks.d.states.crafting,
-        stationItems: {
-          current() {
-            var ss;
-            return (null === (ss = rs) || void 0 === ss ? void 0 : ss.namesVersion) !== (0, Ks.g)() && (rs = {
-              namesVersion: (0, Ks.g)(),
-              items: {
-                enchantable: Ms((ss => {
-                  const ws = (0, Ks.c)(ss);
-                  return void 0 !== ws && null !== Qs && Qs.enchantmentPerksOf(ws).length > 0 || void 0
-                })),
-                salvageable: Ms((ss => !(!ls(ss) || null === (0, bs.e)(ss)) || void 0))
-              }
-            }), rs.items
-          },
-          watch: () => () => {}
-        },
-        itemInfo: function() {
-          let ss = null;
-          const ws = () => {
-            var ws;
-            return (null === (ws = ss) || void 0 === ws ? void 0 : ws.namesVersion) !== (0, Ks.g)() && (ss = {
-              namesVersion: (0, Ks.g)(),
-              infos: Ms(Cs)
-            }), ss.infos
-          };
-          return {
-            current: ws,
-            watch: Gs => (0, Es.r)((us => {
-              us.some(ms) && (ss = null, Gs(ws()))
-            }))
-          }
-        }(),
-        creativeVisibility: (0, Es.l)((function() {
-          const ss = {};
-          for (const ns of null !== (ws = null === (Gs = Qs) || void 0 === Gs ? void 0 : Gs.creativeItemIds()) && void 0 !== ws ? ws : []) {
-            var ws, Gs, Es, bs;
-            const os = (0, Ks.e)(ns);
-            if (void 0 === os) continue;
-            const Zs = null !== (Es = cs.e.get((0, us.g)(os, "showInCreativeInven"))) && void 0 !== Es ? Es : null === (bs = Qs) || void 0 === bs ? void 0 : bs.showInCreativeInvenOf(ns);
-            "boolean" === typeof Zs && (ss[os] = Zs)
-          }
-          return {
-            publicLobby: (0, ns.C)((0, os.b)().lobbyName),
-            shownInGame: ss
-          }
-        }), ["connectedGameChanged"], (0, Es.h)("ShowInCreativeInven")),
-        fullInventory: (0, Es.l)(gs, [], (0, Es.i)("useInventory", "useFullInventory"))
-      },
-      ys = {
-        inventoryDropRequested: ks.d.events.inventoryDropRequested,
-        chestToggled: ks.d.events.chestToggled,
-        chestRefreshed: ks.d.events.chestRefreshed,
-        inventorySynced: ks.d.events.inventorySynced,
-        enchantingTableOpened: ks.d.events.enchantingTableOpened
-      },
-      Fs = {
-        removeInventoryItem: ks.d.commands.removeInventoryItem,
-        swapInventorySlots: ks.d.commands.swapInventorySlots,
-        moveInventoryItem: ks.d.commands.moveInventoryItem,
-        quickMoveInventoryItem: ks.d.commands.quickMoveInventoryItem,
-        closeChest: ks.d.commands.closeChest,
-        setInventoryOpen(ss) {
-          (0, Us.f)(Ps.D.InventoryOpen, ss ? Ps.D.InventoryOpen : 0)
-        },
-        focusCrafting: ks.d.commands.focusCrafting,
-        craftRecipe: ks.d.commands.craftRecipe,
-        salvageItem: ks.d.commands.salvageItem,
-        enchantItem: ks.d.commands.enchantItem,
-        changeIronChestPasskey(ss) {
-          var ws;
-          let {
-            pos: Gs,
-            mj: us
-          } = ss;
-          null === (ws = (0, Zs.h)()) || void 0 === ws || ws.send(xs.c.ChangeIronChestPasskey, (0, xs.h)({
-            un: Gs,
-            mj: us
-          }))
-        },
-        openIronChest(ss) {
-          var ws;
-          let {
-            pos: Gs,
-            mj: us
-          } = ss;
-          null === (ws = (0, Zs.h)()) || void 0 === ws || ws.send(xs.c.OpenIronChest, (0, xs.B)({
-            un: Gs,
-            mj: us
-          }))
-        }
-      },
-      zs = {
-        enchantingOffer: ks.d.queries.enchantingOffer
-      }
-  },
-  39913: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      d: () => us,
-      f: () => Zs,
-      i: () => Es,
-      m: () => ns,
-      n: () => Ks,
-      o: () => os
-    });
-    class us extends Error {
+    class Dr {
       constructor() {
-        super(...arguments), this.name = "CoreCorruption"
+        this.steps = new Zr(dr, nr), this.events = new Zr(Er.length, nr), this.frames = new Zr(Br.length, nr), this.cameraSets = new Zr(Vr.e, 256), this.changes = new Zr(Ur.length, 256)
       }
     }
-
-    function ns(ss) {
-      return ss instanceof RangeError && /call stack/i.test(ss.message) || ss instanceof Error && "InternalError" === ss.name && /recursion/i.test(ss.message)
-    }
-    const cs = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
-
-    function Es(ss) {
-      var ws;
-      return ss instanceof WebAssembly.RuntimeError || ss instanceof us || ns(ss) && cs.test(null !== (ws = ss.stack) && void 0 !== ws ? ws : "")
-    }
-
-    function Ks(ss, ws) {
-      if (Es(ss)) throw ss;
-      console.error(ws, ss)
-    }
-
-    function bs(ss, ws, Gs, ns, cs) {
-      if (ws % ns !== 0 || ws + Gs > ss.byteLength) throw new us(`${cs}: ${Gs} bytes at ${ws}, ${ns}-aligned, outside ${ss.byteLength} bytes of memory`)
-    }
-
-    function os(ss, ws, Gs, us, ns) {
-      return 0 === Gs ? null : (bs(ws, Gs, us * ss.BYTES_PER_ELEMENT, ss.BYTES_PER_ELEMENT, ns), new ss(ws, Gs, us))
-    }
-
-    function Zs(ss, ws, Gs, us, ns) {
-      return 0 === ws ? null : (bs(ss, ws, Gs, us, ns), new DataView(ss, ws, Gs))
+    const pr = new class {
+      constructor() {
+        this.rings = null, this.sample = new Float64Array(Er.length), this.startedClient = null, this.startedAtMs = 0
+      }
+      get client() {
+        return this.startedClient
+      }
+      start(rr, Wr) {
+        this.startedClient = rr, this.startedAtMs = performance.now(), null !== this.rings ? this.change(zr(rr)) : Wr && this.allocate()
+      }
+      lockGained() {
+        this.allocate(), this.change(Xr.lockGained)
+      }
+      allocate() {
+        null === this.rings && (this.rings = new Dr, null !== this.startedClient && this.changeAt(this.startedAtMs, zr(this.startedClient), 1))
+      }
+      step(rr, Wr) {
+        var or;
+        rr[Wr + 6] !== Rr.LE && (null === (or = this.rings) || void 0 === or || or.steps.push(rr, Wr))
+      }
+      cameraSet(rr, Wr) {
+        var or;
+        null === (or = this.rings) || void 0 === or || or.cameraSets.push(rr, Wr)
+      }
+      mouseMove(rr, Wr) {
+        const or = this.rings;
+        if (null === or) return;
+        const mr = this.sample;
+        mr[0] = rr.timeStamp, mr[1] = performance.now(), mr[2] = rr.movementX, mr[3] = rr.movementY, mr[4] = Wr ? 1 : 0, or.events.push(mr)
+      }
+      frame(rr, Wr, or, mr) {
+        const xr = this.rings;
+        if (null === xr || mr === gr.none) return;
+        const Vr = this.sample;
+        Vr[0] = performance.now(), Vr[1] = rr, Vr[2] = Wr, Vr[3] = or, Vr[4] = mr, xr.frames.push(Vr)
+      }
+      change(rr) {
+        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        this.changeAt(performance.now(), rr, Wr)
+      }
+      changeAt(rr, Wr, or) {
+        const mr = this.rings;
+        if (null === mr) return;
+        const xr = this.sample;
+        xr[0] = rr, xr[1] = Wr, xr[2] = or, mr.changes.push(xr)
+      }
+      dumpText() {
+        var rr, Wr;
+        const or = this.rings;
+        return [`look records (${this.startedClient}): ${Sr.join(",")}`, ...null !== (rr = null === or || void 0 === or ? void 0 : or.steps.lines()) && void 0 !== rr ? rr : [], `mousemove events: ${Er.join(",")}`, ...null !== (Wr = null === or || void 0 === or ? void 0 : or.events.lines()) && void 0 !== Wr ? Wr : []].join("\n")
+      }
+      toJson(rr, Wr) {
+        var or;
+        const xr = rr - 6e4,
+          Vr = this.rings,
+          Zr = function(rr, Wr) {
+            var or;
+            let mr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+            const Vr = null !== (or = null === rr || void 0 === rr ? void 0 : rr.rows(mr, xr)) && void 0 !== or ? or : [];
+            return {
+              columns: Wr,
+              fromMs: 0 === Vr.length ? null : Vr[0][mr],
+              rows: Vr
+            }
+          };
+        return {
+          version: mr.b,
+          client: null !== (or = this.startedClient) && void 0 !== or ? or : "not started",
+          savedAt: (new Date).toISOString(),
+          savedAtMs: rr,
+          keptMs: 6e4,
+          page: window.location.href,
+          userAgent: navigator.userAgent,
+          devicePixelRatio: window.devicePixelRatio,
+          screen: {
+            width: window.screen.width,
+            height: window.screen.height
+          },
+          nE: null !== document.pointerLockElement,
+          visibility: document.visibilityState,
+          ...Wr,
+          outcomes: Rr,
+          frameKinds: gr,
+          changes: Xr,
+          lookSteps: Zr(null === Vr || void 0 === Vr ? void 0 : Vr.steps, Sr),
+          mouseMoves: Zr(null === Vr || void 0 === Vr ? void 0 : Vr.events, Er, 1),
+          frames: Zr(null === Vr || void 0 === Vr ? void 0 : Vr.frames, Br),
+          cameraSets: Zr(null === Vr || void 0 === Vr ? void 0 : Vr.cameraSets, Nr),
+          pageChanges: Zr(null === Vr || void 0 === Vr ? void 0 : Vr.changes, Ur)
+        }
+      }
+      save(rr) {
+        const Wr = JSON.stringify(this.toJson(performance.now(), rr));
+        (0, xr.d)(new Blob([Wr], {
+          type: "application/json"
+        }), `bloxd-mouse-look-${(new Date).toISOString().replace(/[:.]/g,"-")}.json`)
+      }
     }
   },
-  39956: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      c: () => us,
-      g: () => Ms,
-      h: () => ks,
-      j: () => Qs,
-      m: () => Ps,
-      q: () => xs,
-      r: () => Zs,
-      u: () => Us,
-      y: () => qs
+  40064: (rr, Wr, or) => {
+    or.r(Wr), or.d(Wr, {
+      LOOK_DEBUG_HEADER: () => Xr,
+      endLookDebugTake: () => zr,
+      noteLookDroppedCopy: () => Dr,
+      saveLookCapture: () => pr,
+      startLookDebug: () => Ur
     });
-    class us extends Error {
-      constructor(ss) {
-        super(`the join's code did not load: ${ss instanceof Error?ss.message:String(ss)}`, {
-          cause: ss
-        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === ss || void 0 === ss ? void 0 : ss.request
+    var mr = or(7003),
+      xr = or(2763),
+      Vr = or(2280);
+    const Zr = new Map(Object.entries(mr.i).map((rr => {
+      let [Wr, or] = rr;
+      return [or, Wr]
+    })));
+
+    function dr(rr) {
+      return (0, Vr.z)(rr).toFixed(1)
+    }
+
+    function Rr(rr, Wr) {
+      return `camera set by ${Zr.get(rr[Wr+1])}: heading ${`${dr(rr[Wr+2])} -> ${dr(rr[Wr+4])}`} deg, pitch ${`${dr(rr[Wr+3])} -> ${dr(rr[Wr+5])}`} deg, at ${rr[Wr].toFixed(1)} ms`
+    }
+    var gr = or(40066);
+    const Xr = 2;
+
+    function nr(rr) {
+      return Number.isFinite(rr) ? String(Math.round(10 * rr) / 10) : String(rr)
+    }
+
+    function Sr(rr) {
+      return Number.isFinite(rr) ? rr.toFixed(1) : String(rr)
+    }
+    class Er {
+      constructor() {
+        this.frames = 0, this.looked = 0, this.idle = 0, this.ror = 0, this.pastLimit = 0, this.lockSkips = 0, this.LE = 0, this.lost = 0, this.dropped = 0, this.longFrames = 0, this.dtMin = 1 / 0, this.dtMax = 0, this.dtSum = 0, this.raw = [0, 0], this.rawFrames = 0, this.turned = [0, 0], this.peakRate = 0, this.events = 0, this.eventMax = 0, this.bigEvents = 0, this.cameraSets = 0, this.cameraSetsLost = 0, this.menuFrames = 0, this.frozenFrames = 0, this.locklessFrames = 0, this.unpointedDrops = 0, this.menuDrops = 0, this.frozenDrops = 0, this.pointers = new Map, this.pointerMoves = 0, this.outliers = 0, this.eventLines = 0, this.suppressed = 0
+      }
+      moved() {
+        return this.events > 0 || 0 !== this.raw[0] || 0 !== this.raw[1] || this.lockSkips > 0 || this.ror > 0 || this.dropped > 0 || this.cameraSets > 0
+      }
+      unlooked() {
+        return this.locklessFrames > 0 && this.pointerMoves >= 2 && 0 === this.rawFrames
+      }
+      inputWorthLogging() {
+        return this.locklessFrames > 0 || this.unpointedDrops > 0 || this.menuDrops > 0 || this.frozenDrops > 0
+      }
+      hasEvent() {
+        return this.ror > 0 || this.pastLimit > 0 || this.bigEvents > 0 || this.dropped > 0 || this.cameraSets > 0
       }
     }
-    let ns = null,
-      cs = null,
-      Es = null;
-    const Ks = [];
-    let bs = null;
-
-    function os(ss, ws) {
-      try {
-        ss(ws)
-      } catch (Gs) {
-        console.error("[bloxd-wasm-client] the game chunk's listener failed", Gs)
+    class Br {
+      constructor() {
+        var rr = this;
+        this.topicOn = (0, xr.q)("look"), this.remote = (0, xr.s)(), this.tally = new Er, this.takes = null, this.started = !1, this.unlookedAtMs = -1 / 0, this.record = function(Wr) {
+          let or = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+          if (gr.n.step(Wr, or), !rr.topicOn) return;
+          const mr = Wr[or],
+            xr = Wr[or + 1],
+            Vr = Wr[or + 2],
+            Zr = Wr[or + 3],
+            dr = Wr[or + 4],
+            Rr = Wr[or + 5],
+            Xr = Wr[or + 6],
+            Er = Wr[or + 7],
+            Br = Wr[or + 8],
+            Nr = Wr[or + 9],
+            Ur = rr.tally;
+          switch (Ur.frames++, Ur.menuFrames += Wr[or + 10], Ur.frozenFrames += Wr[or + 11], Ur.locklessFrames += Wr[or + 12], Ur.unpointedDrops += Wr[or + 13], Ur.menuDrops += Wr[or + 14], Ur.frozenDrops += Wr[or + 15], Xr) {
+            case gr.j.idle:
+              return void Ur.idle++;
+            case gr.j.LE:
+              return void Ur.LE++;
+            case gr.j.Wor:
+              return Ur.lockSkips++, void(0 === Vr && 0 === Zr || rr.outlier(`lock skip dropped raw (${nr(Vr)}, ${nr(Zr)}) at ${Sr(mr)} ms`))
+          }
+          Ur.looked++, Number.isFinite(xr) && (Ur.dtMin = Math.min(Ur.dtMin, xr), Ur.dtMax = Math.max(Ur.dtMax, xr), Ur.dtSum += xr, xr > 0 && (Ur.peakRate = Math.max(Ur.peakRate, Math.hypot(dr, Rr) / xr))), Ur.raw[0] += Vr, Ur.raw[1] += Zr, 0 === Vr && 0 === Zr || Ur.rawFrames++, Ur.turned[0] += dr, Ur.turned[1] += Rr;
+          const zr = Math.abs(Vr) > Nr || Math.abs(Zr) > Nr,
+            Dr = `raw (${nr(Vr)}, ${nr(Zr)}) over ${Sr(xr)} ms, limit ${nr(Nr)}, filter v (${Er.toFixed(3)}, ${Br.toFixed(3)}) px/ms, at ${Sr(mr)} ms`;
+          Xr === gr.j.ror ? (Ur.ror++, rr.outlier(`spike put right: ${Dr} -> turned (${nr(dr)}, ${nr(Rr)})`)) : zr ? (Ur.pastLimit++, rr.outlier(`kept past limit: ${Dr}`)) : xr > 50 && (Ur.longFrames++, rr.remote || rr.outlier(`long frame: ${Dr}, turned in full`))
+        }, this.pointerType = "none", this.pointerMoved = !1, this.onPointer = rr => {
+          this.pointerType = rr.pointerType, this.pointerMoved = "pointermove" === rr.type
+        }, this.onMouseMove = rr => {
+          var Wr;
+          const or = null !== document.pointerLockElement;
+          if (gr.n.mouseMove(rr, or), !this.topicOn) return;
+          const mr = this.tally,
+            {
+              movementX: xr,
+              movementY: Vr
+            } = rr;
+          mr.events++, mr.pointers.set(this.pointerType, (null !== (Wr = mr.pointers.get(this.pointerType)) && void 0 !== Wr ? Wr : 0) + 1);
+          const Zr = Math.max(Math.abs(xr), Math.abs(Vr));
+          mr.eventMax = Math.max(mr.eventMax, Zr), Zr > 0 && ("touch" !== this.pointerType || this.pointerMoved) && mr.pointerMoves++, Zr >= 200 && (mr.bigEvents++, this.eventOutlier(`big mousemove (${xr}, ${Vr}) at ${Sr(rr.timeStamp)} ms, lock ${or?"held":"free"}`))
+        }, this.onLockChange = () => {
+          const rr = document.pointerLockElement;
+          rr ? gr.n.lockGained() : gr.n.change(gr.b.lockLost), this.topicOn && (0, xr.k)("look", `pointer lock ${rr?`gained (${rr.tagName.toLowerCase()})`:"lost"} at ${Sr(performance.now())} ms`)
+        }, this.onLockError = () => {
+          gr.n.change(gr.b.lockError), this.topicOn && (0, xr.k)("look", `pointer lock request failed at ${Sr(performance.now())} ms`)
+        }, this.onVisibility = () => {
+          gr.n.change("hidden" === document.visibilityState ? gr.b.hidden : gr.b.visible), this.topicOn && (0, xr.k)("look", `page ${document.visibilityState} at ${Sr(performance.now())} ms`)
+        }, this.onFocus = () => {
+          gr.n.change(gr.b.focus)
+        }, this.onBlur = () => {
+          gr.n.change(gr.b.blur)
+        }, this.flush = () => {
+          if (this.takeRecords(), !this.topicOn) return;
+          const rr = this.tally;
+          if (this.tally = new Er, !rr.moved()) return;
+          if (this.remote && !rr.hasEvent()) {
+            const Wr = performance.now();
+            if (!rr.unlooked() || Wr - this.unlookedAtMs < 1e4) return;
+            this.unlookedAtMs = Wr
+          }
+          const Wr = rr.looked > 0 ? rr.dtSum / rr.looked : NaN,
+            or = [`${rr.frames} frames (${rr.looked} looked, ${rr.idle} idle${"wasm"===gr.n.client?`, ${rr.LE} carried`:""})`, `dt avg ${Sr(Wr)} min ${Sr(rr.dtMin)} max ${Sr(rr.dtMax)}, ${rr.longFrames} long`, `${rr.events} mousemoves (max ${nr(rr.eventMax)} px, ${rr.bigEvents} big)`, `raw (${nr(rr.raw[0])}, ${nr(rr.raw[1])}) turned (${nr(rr.turned[0])}, ${nr(rr.turned[1])})`, `peak ${rr.peakRate.toFixed(2)} px/ms`, `put right ${rr.ror}, past limit ${rr.pastLimit}, lock skips ${rr.lockSkips}`, "lock " + (document.pointerLockElement ? "held" : "free")];
+          rr.dropped > 0 && or.push(`${rr.dropped} doubled spike copies dropped`), rr.cameraSets > 0 && or.push(`${rr.cameraSets} camera sets`), rr.cameraSetsLost > 0 && or.push(`${rr.cameraSetsLost} camera set records lost`), rr.lost > 0 && or.push(`${rr.lost} records lost`), rr.suppressed > 0 && or.push(`${rr.suppressed} outlier lines not shown`), (0, xr.k)("look", `1s: ${or.join("; ")}`);
+          const mr = [];
+          rr.events > 0 && mr.push(`moves by pointer: ${Array.from(rr.pointers,(rr=>{let[Wr,or]=rr;return`${Wr} ${or}`})).join(", ")}`), "wasm" === gr.n.client && mr.push(`menu ${rr.menuFrames}, frozen ${rr.frozenFrames}, lockless ${rr.locklessFrames} frames`, `moves dropped: unpointed ${rr.unpointedDrops}, menu ${rr.menuDrops}, frozen ${rr.frozenDrops}`), mr.length > 0 && (!this.remote || rr.inputWorthLogging()) && (0, xr.k)("look", `1s input: ${mr.join("; ")}`)
+        }
+      }
+      start(rr, Wr) {
+        if (gr.n.start(rr, null !== document.pointerLockElement), this.takes = Wr, this.topicOn) {
+          const {
+            screen: Wr
+          } = window;
+          (0, xr.k)("look", `start: ${rr} client, dpr ${window.devicePixelRatio}, screen ${Wr.width}x${Wr.height}, pointer lock ${document.pointerLockElement?"held":"free"}`)
+        }
+        if (!this.started) {
+          if (this.started = !0, window.addEventListener("mousemove", this.onMouseMove, {
+              capture: !0,
+              passive: !0
+            }), window.addEventListener("focus", this.onFocus), window.addEventListener("blur", this.onBlur), document.addEventListener("pointerlockchange", this.onLockChange), document.addEventListener("pointerlockerror", this.onLockError), document.addEventListener("visibilitychange", this.onVisibility), setInterval(this.flush, 1e3), this.topicOn)
+            for (const rr of ["pointermove", "pointerdown", "pointerup"]) window.addEventListener(rr, this.onPointer, {
+              capture: !0,
+              passive: !0
+            });
+          this.topicOn && !this.remote && (0, xr.i)("look", (() => gr.n.dumpText()))
+        }
+      }
+      outlier(rr) {
+        const Wr = this.tally;
+        Wr.outliers >= 20 ? Wr.suppressed++ : (Wr.outliers++, (0, xr.k)("look", rr))
+      }
+      eventOutlier(rr) {
+        const Wr = this.tally;
+        Wr.eventLines >= 10 ? Wr.suppressed++ : (Wr.eventLines++, (0, xr.k)("look", rr))
+      }
+      takeRecords() {
+        if (null === this.takes) return;
+        const rr = this.takes.look();
+        if (rr.length >= Xr) {
+          this.counted(gr.b.stepsLost, rr[0]), this.counted(gr.b.droppedCopies, rr[1]);
+          for (let Wr = Xr; Wr + gr.f <= rr.length; Wr += gr.f) this.record(rr, Wr)
+        }
+        const Wr = this.takes.cameraSets();
+        if (Wr.length >= mr.b) {
+          this.counted(gr.b.cameraSetsLost, Wr[0]);
+          for (let rr = mr.b; rr + mr.e <= Wr.length; rr += mr.e) gr.n.cameraSet(Wr, rr), this.topicOn && (this.tally.cameraSets++, this.outlier(Rr(Wr, rr)))
+        }
+      }
+      droppedCopy() {
+        this.counted(gr.b.droppedCopies, 1)
+      }
+      counted(rr, Wr) {
+        if (0 === Wr) return;
+        if (gr.n.change(rr, Wr), !this.topicOn) return;
+        const or = this.tally;
+        rr === gr.b.droppedCopies ? or.dropped += Wr : rr === gr.b.stepsLost ? or.lost += Wr : or.cameraSetsLost += Wr
+      }
+      endTake() {
+        this.takeRecords(), this.takes = null
       }
     }
+    let Nr = null;
 
-    function Zs() {
-      return bs
-    }
-
-    function Us(ss) {
-      Ks.push(ss), null !== bs && os(ss, bs)
+    function Ur(rr) {
+      let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      return Nr ??= new Br, Nr.start(rr, Wr), Nr.record
     }
 
-    function Ps(ss) {
-      return ns ??= Promise.all([Gs.e(94), Gs.e(127), Gs.e(97), Gs.e(180), Gs.e(101), Gs.e(251), Gs.e(289), Gs.e(280), Gs.e(125), Gs.e(105), Gs.e(104), Gs.e(146), Gs.e(346), Gs.e(275), Gs.e(347), Gs.e(250), Gs.e(55), Gs.e(188), Gs.e(118), Gs.e(232), Gs.e(147), Gs.e(348), Gs.e(78)]).then((() => Gs(46319))).then((ws => {
-        ws.loadAudio(ss), bs = ws;
-        for (const ss of Ks) os(ss, ws);
-        return ws
-      })).catch((ss => {
-        throw ns = null, ss
-      })), ns
-    }
-    async function xs(ss, ws) {
-      try {
-        const Gs = await Ps(ss);
-        await Gs.loadClientGame(ws)
-      } catch (Gs) {
-        throw new us(Gs)
-      }
+    function zr() {
+      var rr;
+      null === (rr = Nr) || void 0 === rr || rr.endTake()
     }
 
-    function qs(ss, ws) {
-      cs = {
-        running: ss,
-        shell: ws
-      }
+    function Dr() {
+      var rr;
+      null === (rr = Nr) || void 0 === rr || rr.droppedCopy()
     }
-
-    function ks() {
-      return Es
-    }
-    async function Qs(ss) {
-      const ws = cs;
-      if ((null === ws || void 0 === ws ? void 0 : ws.running) !== ss) throw new Error("the core's session has ended");
-      const Gs = await Ps(ws.shell.audio).catch((ss => {
-        throw new us(ss)
-      }));
-      if (null !== Es) return Es;
-      if (cs !== ws || ss.isStopped) throw new Error("the core stopped while the game code loaded");
-      if (Es = Gs.startGameHost(ss, ws.shell), null === Es) throw new Error("the core's shared tables didn't read, so the game can't start");
-      return Es
-    }
-
-    function Ms() {
-      null !== Es && (null !== bs ? bs.endGameHost(Es) : Es.closeGame()), Es = null, cs = null
-    }
-  },
-  43301: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      e: () => cs,
-      g: () => Ks
-    });
-    var us = Gs(418),
-      ns = Gs(6265);
-    const cs = new Set(ns.o),
-      Es = new Map;
-
-    function Ks(ss, ws) {
-      let Gs = Es.get(ws);
-      void 0 === Gs && (Gs = new Map, Es.set(ws, Gs));
-      let ns = Gs.get(ss);
-      return void 0 === ns && (ns = `${ss}${(0,us.A)(ws)}`, Gs.set(ss, ns)), ns
+    async function pr(rr) {
+      var Wr;
+      null === (Wr = Nr) || void 0 === Wr || Wr.takeRecords();
+      const {
+        clientHintsRead: mr,
+        debugDeviceLines: xr
+      } = await or.e(39).then((() => or(37090)));
+      await mr, gr.n.save({
+        ...rr,
+        device: xr()
+      })
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const rr in modules) Object.freeze(modules[rr]);

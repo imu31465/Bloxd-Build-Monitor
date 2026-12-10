@@ -1,276 +1,276 @@
-export const id = 69;
-export const ids = [69];
+export const id = 70;
+export const ids = [70];
 export const modules = {
-  44041: () => {
+  40957: () => {
     ! function() {
-      function ss(ws) {
-        return (ss = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(ss) {
-          return typeof ss
-        } : function(ss) {
-          return ss && "function" == typeof Symbol && ss.constructor === Symbol && ss !== Symbol.prototype ? "symbol" : typeof ss
-        })(ws)
+      function rr(Wr) {
+        return (rr = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(rr) {
+          return typeof rr
+        } : function(rr) {
+          return rr && "function" == typeof Symbol && rr.constructor === Symbol && rr !== Symbol.prototype ? "symbol" : typeof rr
+        })(Wr)
       }
 
-      function ws(ws, Gs, us) {
-        return (Gs = function(ws) {
-          var Gs = function(ws) {
-            if ("object" != ss(ws) || !ws) return ws;
-            var Gs = ws[Symbol.toPrimitive];
-            if (void 0 !== Gs) {
-              var us = Gs.call(ws, "string");
-              if ("object" != ss(us)) return us;
+      function Wr(Wr, or, mr) {
+        return (or = function(Wr) {
+          var or = function(Wr) {
+            if ("object" != rr(Wr) || !Wr) return Wr;
+            var or = Wr[Symbol.toPrimitive];
+            if (void 0 !== or) {
+              var mr = or.call(Wr, "string");
+              if ("object" != rr(mr)) return mr;
               throw new TypeError("@@toPrimitive must return a primitive value.")
             }
-            return String(ws)
-          }(ws);
-          return "symbol" == ss(Gs) ? Gs : Gs + ""
-        }(Gs)) in ws ? Object.defineProperty(ws, Gs, {
-          value: us,
+            return String(Wr)
+          }(Wr);
+          return "symbol" == rr(or) ? or : or + ""
+        }(or)) in Wr ? Object.defineProperty(Wr, or, {
+          value: mr,
           enumerable: !0,
           configurable: !0,
           writable: !0
-        }) : ws[Gs] = us, ws
+        }) : Wr[or] = mr, Wr
       }
 
-      function Gs(ss, ws) {
-        var Gs = Object.keys(ss);
+      function or(rr, Wr) {
+        var or = Object.keys(rr);
         if (Object.getOwnPropertySymbols) {
-          var us = Object.getOwnPropertySymbols(ss);
-          ws && (us = us.filter((function(ws) {
-            return Object.getOwnPropertyDescriptor(ss, ws).enumerable
-          }))), Gs.push.apply(Gs, us)
+          var mr = Object.getOwnPropertySymbols(rr);
+          Wr && (mr = mr.filter((function(Wr) {
+            return Object.getOwnPropertyDescriptor(rr, Wr).enumerable
+          }))), or.push.apply(or, mr)
         }
-        return Gs
+        return or
       }
 
-      function us(ss) {
-        for (var us = 1; arguments.length > us; us++) {
-          var ns = null != arguments[us] ? arguments[us] : {};
-          us % 2 ? Gs(Object(ns), !0).forEach((function(Gs) {
-            ws(ss, Gs, ns[Gs])
-          })) : Object.getOwnPropertyDescriptors ? Object.defineProperties(ss, Object.getOwnPropertyDescriptors(ns)) : Gs(Object(ns)).forEach((function(ws) {
-            Object.defineProperty(ss, ws, Object.getOwnPropertyDescriptor(ns, ws))
+      function mr(rr) {
+        for (var mr = 1; arguments.length > mr; mr++) {
+          var xr = null != arguments[mr] ? arguments[mr] : {};
+          mr % 2 ? or(Object(xr), !0).forEach((function(or) {
+            Wr(rr, or, xr[or])
+          })) : Object.getOwnPropertyDescriptors ? Object.defineProperties(rr, Object.getOwnPropertyDescriptors(xr)) : or(Object(xr)).forEach((function(Wr) {
+            Object.defineProperty(rr, Wr, Object.getOwnPropertyDescriptor(xr, Wr))
           }))
         }
-        return ss
+        return rr
       }
 
-      function ns(ss, ws, Gs, us, ns, cs, Es) {
+      function xr(rr, Wr, or, mr, xr, Vr, Zr) {
         try {
-          var Ks = ss[cs](Es),
-            bs = Ks.value
-        } catch (ss) {
-          return void Gs(ss)
+          var dr = rr[Vr](Zr),
+            Rr = dr.value
+        } catch (rr) {
+          return void or(rr)
         }
-        Ks.done ? ws(bs) : Promise.resolve(bs).then(us, ns)
+        dr.done ? Wr(Rr) : Promise.resolve(Rr).then(mr, xr)
       }
 
-      function cs(ss) {
+      function Vr(rr) {
         return function() {
-          var ws = this,
-            Gs = arguments;
-          return new Promise((function(us, cs) {
-            var Es = ss.apply(ws, Gs);
+          var Wr = this,
+            or = arguments;
+          return new Promise((function(mr, Vr) {
+            var Zr = rr.apply(Wr, or);
 
-            function Ks(ss) {
-              ns(Es, us, cs, Ks, bs, "next", ss)
+            function dr(rr) {
+              xr(Zr, mr, Vr, dr, Rr, "next", rr)
             }
 
-            function bs(ss) {
-              ns(Es, us, cs, Ks, bs, "throw", ss)
+            function Rr(rr) {
+              xr(Zr, mr, Vr, dr, Rr, "throw", rr)
             }
-            Ks(void 0)
+            dr(void 0)
           }))
         }
       }
-      const Es = ["type"];
-      var Ks = function(ss) {
-          return ss[ss.DomContentLoaded = 0] = "DomContentLoaded", ss[ss.Load = 1] = "Load", ss[ss.FullSnapshot = 2] = "FullSnapshot", ss[ss.IncrementalSnapshot = 3] = "IncrementalSnapshot", ss[ss.Meta = 4] = "Meta", ss[ss.Custom = 5] = "Custom", ss[ss.Plugin = 6] = "Plugin", ss
+      const Zr = ["type"];
+      var dr = function(rr) {
+          return rr[rr.DomContentLoaded = 0] = "DomContentLoaded", rr[rr.Load = 1] = "Load", rr[rr.FullSnapshot = 2] = "FullSnapshot", rr[rr.IncrementalSnapshot = 3] = "IncrementalSnapshot", rr[rr.Meta = 4] = "Meta", rr[rr.Custom = 5] = "Custom", rr[rr.Plugin = 6] = "Plugin", rr
         }({}),
-        bs = function(ss) {
-          return ss[ss.Mutation = 0] = "Mutation", ss[ss.MouseMove = 1] = "MouseMove", ss[ss.MouseInteraction = 2] = "MouseInteraction", ss[ss.Scroll = 3] = "Scroll", ss[ss.ViewportResize = 4] = "ViewportResize", ss[ss.Input = 5] = "Input", ss[ss.TouchMove = 6] = "TouchMove", ss[ss.MediaInteraction = 7] = "MediaInteraction", ss[ss.StyleSheetRule = 8] = "StyleSheetRule", ss[ss.CanvasMutation = 9] = "CanvasMutation", ss[ss.Font = 10] = "Font", ss[ss.Log = 11] = "Log", ss[ss.Drag = 12] = "Drag", ss[ss.StyleDeclaration = 13] = "StyleDeclaration", ss[ss.Selection = 14] = "Selection", ss[ss.AdoptedStyleSheet = 15] = "AdoptedStyleSheet", ss[ss.CustomElement = 16] = "CustomElement", ss
+        Rr = function(rr) {
+          return rr[rr.Mutation = 0] = "Mutation", rr[rr.MouseMove = 1] = "MouseMove", rr[rr.MouseInteraction = 2] = "MouseInteraction", rr[rr.Scroll = 3] = "Scroll", rr[rr.ViewportResize = 4] = "ViewportResize", rr[rr.Input = 5] = "Input", rr[rr.TouchMove = 6] = "TouchMove", rr[rr.MediaInteraction = 7] = "MediaInteraction", rr[rr.StyleSheetRule = 8] = "StyleSheetRule", rr[rr.CanvasMutation = 9] = "CanvasMutation", rr[rr.Font = 10] = "Font", rr[rr.Log = 11] = "Log", rr[rr.Drag = 12] = "Drag", rr[rr.StyleDeclaration = 13] = "StyleDeclaration", rr[rr.Selection = 14] = "Selection", rr[rr.AdoptedStyleSheet = 15] = "AdoptedStyleSheet", rr[rr.CustomElement = 16] = "CustomElement", rr
         }({}),
-        os = function(ss) {
-          return ss[ss.MouseUp = 0] = "MouseUp", ss[ss.MouseDown = 1] = "MouseDown", ss[ss.Click = 2] = "Click", ss[ss.ContextMenu = 3] = "ContextMenu", ss[ss.DblClick = 4] = "DblClick", ss[ss.Focus = 5] = "Focus", ss[ss.Blur = 6] = "Blur", ss[ss.TouchStart = 7] = "TouchStart", ss[ss.TouchMove_Departed = 8] = "TouchMove_Departed", ss[ss.TouchEnd = 9] = "TouchEnd", ss[ss.TouchCancel = 10] = "TouchCancel", ss
+        gr = function(rr) {
+          return rr[rr.MouseUp = 0] = "MouseUp", rr[rr.MouseDown = 1] = "MouseDown", rr[rr.Click = 2] = "Click", rr[rr.ContextMenu = 3] = "ContextMenu", rr[rr.DblClick = 4] = "DblClick", rr[rr.Focus = 5] = "Focus", rr[rr.Blur = 6] = "Blur", rr[rr.TouchStart = 7] = "TouchStart", rr[rr.TouchMove_Departed = 8] = "TouchMove_Departed", rr[rr.TouchEnd = 9] = "TouchEnd", rr[rr.TouchCancel = 10] = "TouchCancel", rr
         }({}),
-        Zs = function(ss) {
-          return ss[ss.Mouse = 0] = "Mouse", ss[ss.Pen = 1] = "Pen", ss[ss.Touch = 2] = "Touch", ss
+        Xr = function(rr) {
+          return rr[rr.Mouse = 0] = "Mouse", rr[rr.Pen = 1] = "Pen", rr[rr.Touch = 2] = "Touch", rr
         }({}),
-        Us = function(ss) {
-          return ss[ss["2D"] = 0] = "2D", ss[ss.WebGL = 1] = "WebGL", ss[ss.WebGL2 = 2] = "WebGL2", ss
+        nr = function(rr) {
+          return rr[rr["2D"] = 0] = "2D", rr[rr.WebGL = 1] = "WebGL", rr[rr.WebGL2 = 2] = "WebGL2", rr
         }({}),
-        Ps = function(ss) {
-          return ss[ss.Play = 0] = "Play", ss[ss.Pause = 1] = "Pause", ss[ss.Seeked = 2] = "Seeked", ss[ss.VolumeChange = 3] = "VolumeChange", ss[ss.RateChange = 4] = "RateChange", ss
+        Sr = function(rr) {
+          return rr[rr.Play = 0] = "Play", rr[rr.Pause = 1] = "Pause", rr[rr.Seeked = 2] = "Seeked", rr[rr.VolumeChange = 3] = "VolumeChange", rr[rr.RateChange = 4] = "RateChange", rr
         }({}),
-        xs = function(ss) {
-          return ss[ss.Document = 0] = "Document", ss[ss.DocumentType = 1] = "DocumentType", ss[ss.Element = 2] = "Element", ss[ss.Text = 3] = "Text", ss[ss.CDATA = 4] = "CDATA", ss[ss.Comment = 5] = "Comment", ss
+        Er = function(rr) {
+          return rr[rr.Document = 0] = "Document", rr[rr.DocumentType = 1] = "DocumentType", rr[rr.Element = 2] = "Element", rr[rr.Text = 3] = "Text", rr[rr.CDATA = 4] = "CDATA", rr[rr.Comment = 5] = "Comment", rr
         }({});
 
-      function qs(ss, ws) {
-        return -1 !== ss.indexOf(ws)
+      function Br(rr, Wr) {
+        return -1 !== rr.indexOf(Wr)
       }
       "Mobile".toLowerCase(), "Tablet".toLowerCase(), new RegExp("Xbox", "i"), new RegExp("Nintendo", "i"), new RegExp("PlayStation", "i"), new RegExp("Windows", "i"), Date, Date, new RegExp(/[a-z][a-z0-9+.-]{0,63}:[^\s<>"]+/gi.source, "i");
-      var ks = /[a-z][a-z0-9+.-]{0,63}:\/\//i;
-      new RegExp(`^${ks.source}`, "i"), new RegExp(ks.source, "gi"), "0".repeat(32), "0".repeat(16);
-      var Qs = {
+      var Nr = /[a-z][a-z0-9+.-]{0,63}:\/\//i;
+      new RegExp(`^${Nr.source}`, "i"), new RegExp(Nr.source, "gi"), "0".repeat(32), "0".repeat(16);
+      var Ur = {
           Node: ["childNodes", "parentNode", "parentElement", "textContent"],
           ShadowRoot: ["host", "styleSheets"],
           Element: ["shadowRoot"],
           MutationObserver: []
         },
-        Ms = {
+        zr = {
           Node: ["contains", "getRootNode"],
           ShadowRoot: ["getSelection"],
           Element: ["querySelector", "querySelectorAll"],
           MutationObserver: ["constructor"]
         },
-        ls = {};
+        Dr = {};
 
-      function Cs(ss) {
-        if (ls[ss]) return ls[ss];
-        const ws = function(ss) {
-            var ws, Gs;
-            const us = null === (ws = globalThis) || void 0 === ws || null === (ws = ws.Zone) || void 0 === ws || null === (Gs = ws.__symbol__) || void 0 === Gs ? void 0 : Gs.call(ws, ss);
-            return us && globalThis[us] ? globalThis[us] : void 0
-          }(ss) || globalThis[ss],
-          Gs = ws.prototype,
-          us = ss in Qs ? Qs[ss] : void 0,
-          ns = Boolean(us && us.every((ss => {
-            var ws;
-            return Boolean(null === (ws = Object.getOwnPropertyDescriptor(Gs, ss)) || void 0 === ws || null === (ws = ws.get) || void 0 === ws ? void 0 : ws.toString().includes("[native code]"))
+      function pr(rr) {
+        if (Dr[rr]) return Dr[rr];
+        const Wr = function(rr) {
+            var Wr, or;
+            const mr = null === (Wr = globalThis) || void 0 === Wr || null === (Wr = Wr.Zone) || void 0 === Wr || null === (or = Wr.__symbol__) || void 0 === or ? void 0 : or.call(Wr, rr);
+            return mr && globalThis[mr] ? globalThis[mr] : void 0
+          }(rr) || globalThis[rr],
+          or = Wr.prototype,
+          mr = rr in Ur ? Ur[rr] : void 0,
+          xr = Boolean(mr && mr.every((rr => {
+            var Wr;
+            return Boolean(null === (Wr = Object.getOwnPropertyDescriptor(or, rr)) || void 0 === Wr || null === (Wr = Wr.get) || void 0 === Wr ? void 0 : Wr.toString().includes("[native code]"))
           }))),
-          cs = ss in Ms ? Ms[ss] : void 0,
-          Es = Boolean(cs && cs.every((ss => {
-            var ws;
-            return "function" == typeof Gs[ss] && (null === (ws = Gs[ss]) || void 0 === ws ? void 0 : ws.toString().includes("[native code]"))
+          Vr = rr in zr ? zr[rr] : void 0,
+          Zr = Boolean(Vr && Vr.every((rr => {
+            var Wr;
+            return "function" == typeof or[rr] && (null === (Wr = or[rr]) || void 0 === Wr ? void 0 : Wr.toString().includes("[native code]"))
           })));
-        if (ns && Es) return ls[ss] = ws.prototype, ws.prototype;
-        const Ks = document.createElement("iframe");
-        Ks.style.display = "none";
-        let bs = !1;
+        if (xr && Zr) return Dr[rr] = Wr.prototype, Wr.prototype;
+        const dr = document.createElement("iframe");
+        dr.style.display = "none";
+        let Rr = !1;
         try {
-          document.body.appendChild(Ks);
-          const us = Ks.contentWindow;
-          if (!us) return ws.prototype;
-          const ns = us[ss].prototype;
-          return ns ? (qs(os = navigator.userAgent, "AppleWebKit") && !qs(os, "Chrome") && (Ks.classList.add("rr-block", "ph-no-capture"), Ks.setAttribute("__rrwebUntaintedPrototype", ss), bs = !0), ls[ss] = ns) : Gs
-        } catch (ss) {
-          return Gs
+          document.body.appendChild(dr);
+          const mr = dr.contentWindow;
+          if (!mr) return Wr.prototype;
+          const xr = mr[rr].prototype;
+          return xr ? (Br(gr = navigator.userAgent, "AppleWebKit") && !Br(gr, "Chrome") && (dr.classList.add("rr-block", "ph-no-capture"), dr.setAttribute("__rrwebUntaintedPrototype", rr), Rr = !0), Dr[rr] = xr) : or
+        } catch (rr) {
+          return or
         } finally {
-          !bs && Ks.parentNode && document.body.removeChild(Ks)
+          !Rr && dr.parentNode && document.body.removeChild(dr)
         }
-        var os
+        var gr
       }
-      var ms = Object.create(null);
+      var Kr = Object.create(null);
 
-      function gs(ss, ws, Gs) {
-        var us;
-        const ns = ms[ss],
-          cs = ns[Gs];
-        if (cs) return cs.call(ws);
-        const Es = Cs(ss),
-          Ks = null === (us = Object.getOwnPropertyDescriptor(Es, Gs)) || void 0 === us ? void 0 : us.get;
-        return Ks ? (ns[Gs] = Ks, Ks.call(ws)) : ws[Gs]
+      function Lr(rr, Wr, or) {
+        var mr;
+        const xr = Kr[rr],
+          Vr = xr[or];
+        if (Vr) return Vr.call(Wr);
+        const Zr = pr(rr),
+          dr = null === (mr = Object.getOwnPropertyDescriptor(Zr, or)) || void 0 === mr ? void 0 : mr.get;
+        return dr ? (xr[or] = dr, dr.call(Wr)) : Wr[or]
       }
-      ms.Node = Object.create(null), ms.ShadowRoot = Object.create(null), ms.MutationObserver = Object.create(null), ms.Element = Object.create(null);
-      var rs, Ds = {};
+      Kr.Node = Object.create(null), Kr.ShadowRoot = Object.create(null), Kr.MutationObserver = Object.create(null), Kr.Element = Object.create(null);
+      var lr, Qr = {};
 
-      function ys(ss, ws, Gs) {
-        const us = `${ss}.${String(Gs)}`;
-        if (Ds[us]) return Ds[us].bind(ws);
-        const ns = Cs(ss)[Gs];
-        return "function" != typeof ns ? ws[Gs] : (Ds[us] = ns, ns.bind(ws))
-      }
-
-      function Fs() {
-        return Cs("MutationObserver").constructor
+      function Fr(rr, Wr, or) {
+        const mr = `${rr}.${String(or)}`;
+        if (Qr[mr]) return Qr[mr].bind(Wr);
+        const xr = pr(rr)[or];
+        return "function" != typeof xr ? Wr[or] : (Qr[mr] = xr, xr.bind(Wr))
       }
 
-      function zs(ss, ws, Gs) {
+      function ar() {
+        return pr("MutationObserver").constructor
+      }
+
+      function Cr(rr, Wr, or) {
         try {
-          if (!(ws in ss)) return () => {};
-          const us = ss[ws],
-            ns = {
-              next: us
+          if (!(Wr in rr)) return () => {};
+          const mr = rr[Wr],
+            xr = {
+              next: mr
             },
-            cs = Gs((function() {
-              for (var ss = arguments.length, ws = new Array(ss), Gs = 0; Gs < ss; Gs++) ws[Gs] = arguments[Gs];
-              return ns.next.apply(this, ws)
+            Vr = or((function() {
+              for (var rr = arguments.length, Wr = new Array(rr), or = 0; or < rr; or++) Wr[or] = arguments[or];
+              return xr.next.apply(this, Wr)
             }));
-          return "function" == typeof cs && (cs.prototype = cs.prototype || {}, Object.defineProperties(cs, {
+          return "function" == typeof Vr && (Vr.prototype = Vr.prototype || {}, Object.defineProperties(Vr, {
             __rrweb_original__: {
               enumerable: !1,
-              value: us
+              value: mr
             },
             __rrweb_layer__: {
               enumerable: !1,
-              value: ns
+              value: xr
             }
-          })), ss[ws] = cs, () => {
-            if (ss[ws] === cs) return void(ss[ws] = ns.next);
-            const Gs = ss => {
-              var ws;
-              return "function" == typeof ss ? null !== (ws = ss.__rrweb_layer__) && void 0 !== ws ? ws : ss.__posthog_layer__ : void 0
+          })), rr[Wr] = Vr, () => {
+            if (rr[Wr] === Vr) return void(rr[Wr] = xr.next);
+            const or = rr => {
+              var Wr;
+              return "function" == typeof rr ? null !== (Wr = rr.__rrweb_layer__) && void 0 !== Wr ? Wr : rr.__posthog_layer__ : void 0
             };
-            let us = ss[ws],
-              Es = Gs(us);
-            for (; Es;) {
-              if (Es.next === cs) return void(Es.next = ns.next);
-              us = Es.next, Es = Gs(us)
+            let mr = rr[Wr],
+              Zr = or(mr);
+            for (; Zr;) {
+              if (Zr.next === Vr) return void(Zr.next = xr.next);
+              mr = Zr.next, Zr = or(mr)
             }
           }
-        } catch (ss) {
+        } catch (rr) {
           return () => {}
         }
       }
-      var Os = {
-        childNodes: ss => gs("Node", ss, "childNodes"),
-        parentNode: ss => gs("Node", ss, "parentNode"),
-        parentElement: ss => gs("Node", ss, "parentElement"),
-        textContent: ss => gs("Node", ss, "textContent"),
-        isConnected(ss) {
-          if (void 0 === rs) {
-            var ws;
-            const ss = null === (ws = Object.getOwnPropertyDescriptor(Cs("Node"), "isConnected")) || void 0 === ws ? void 0 : ws.get;
-            rs = (null == ss ? void 0 : ss.toString().includes("[native code]")) ? ss : null
+      var Ar = {
+        childNodes: rr => Lr("Node", rr, "childNodes"),
+        parentNode: rr => Lr("Node", rr, "parentNode"),
+        parentElement: rr => Lr("Node", rr, "parentElement"),
+        textContent: rr => Lr("Node", rr, "textContent"),
+        isConnected(rr) {
+          if (void 0 === lr) {
+            var Wr;
+            const rr = null === (Wr = Object.getOwnPropertyDescriptor(pr("Node"), "isConnected")) || void 0 === Wr ? void 0 : Wr.get;
+            lr = (null == rr ? void 0 : rr.toString().includes("[native code]")) ? rr : null
           }
-          return null == rs ? void 0 : rs.call(ss)
+          return null == lr ? void 0 : lr.call(rr)
         },
-        contains: (ss, ws) => ys("Node", ss, "contains")(ws),
-        getRootNode: ss => ys("Node", ss, "getRootNode")(),
-        host: ss => ss && "host" in ss ? gs("ShadowRoot", ss, "host") : null,
-        styleSheets: ss => ss.styleSheets,
-        shadowRoot: ss => ss && "shadowRoot" in ss ? gs("Element", ss, "shadowRoot") : null,
-        querySelector: (ss, ws) => ys("Element", ss, "querySelector")(ws),
-        querySelectorAll: (ss, ws) => ys("Element", ss, "querySelectorAll")(ws),
-        mutationObserver: Fs,
-        patch: zs
+        contains: (rr, Wr) => Fr("Node", rr, "contains")(Wr),
+        getRootNode: rr => Fr("Node", rr, "getRootNode")(),
+        host: rr => rr && "host" in rr ? Lr("ShadowRoot", rr, "host") : null,
+        styleSheets: rr => rr.styleSheets,
+        shadowRoot: rr => rr && "shadowRoot" in rr ? Lr("Element", rr, "shadowRoot") : null,
+        querySelector: (rr, Wr) => Fr("Element", rr, "querySelector")(Wr),
+        querySelectorAll: (rr, Wr) => Fr("Element", rr, "querySelectorAll")(Wr),
+        mutationObserver: ar,
+        patch: Cr
       };
 
-      function Is() {
+      function fr() {
         try {
           if ("undefined" != typeof performance && performance.now) return performance.now()
-        } catch (ss) {}
+        } catch (rr) {}
         return Date.now()
       }
-      var es = 0,
-        Bs = 0;
+      var wr = 0,
+        Or = 0;
 
-      function Hs() {
-        es += 1
+      function kr() {
+        wr += 1
       }
 
-      function Ts() {
-        return es
+      function hr() {
+        return wr
       }
 
-      function hs(ss, ws) {
-        return (ws !== es || ss > 6e4) && (Bs += 1, !0)
+      function cr(rr, Wr) {
+        return (Wr !== wr || rr > 6e4) && (Or += 1, !0)
       }
-      var Ss = 0,
-        ts = 0,
-        Rs = 0,
-        Ws = {
+      var br = 0,
+        Gr = 0,
+        tr = 0,
+        er = {
           durationMs: 0,
           stylesheetMs: 0,
           nodeCount: 0,
@@ -278,15 +278,15 @@ export const modules = {
           nonDeferrableCssRuleCount: 0,
           deferredStylesheetCount: 0
         },
-        Vs = null,
-        Ls = null,
-        ps = [],
-        vs = 0,
-        Ys = 0,
-        as = {
+        Ir = null,
+        vr = null,
+        Mr = [],
+        Jr = 0,
+        qr = 0,
+        Hr = {
           slowestBatchMs: 0
         },
-        fs = {
+        ur = {
           deferredCount: 0,
           failedCount: 0,
           abandonedCount: 0,
@@ -294,1040 +294,1040 @@ export const modules = {
           slowestSliceMs: 0
         };
 
-      function Ns(ss) {
-        var ws;
-        (Ss += 1) > 1 || (Ws = {
+      function Tr(rr) {
+        var Wr;
+        (br += 1) > 1 || (er = {
           durationMs: 0,
           stylesheetMs: 0,
           nodeCount: 0,
           cssRuleCount: 0,
           nonDeferrableCssRuleCount: 0,
           deferredStylesheetCount: 0
-        }, ps = [], vs = 0, Ls = (ws = ss) && ws > 0 ? ws : null, ts = Is(), Rs = es)
+        }, Mr = [], Jr = 0, vr = (Wr = rr) && Wr > 0 ? Wr : null, Gr = fr(), tr = wr)
       }
 
-      function Xs() {
-        return 0 === Ss ? Vs || {
+      function Yr() {
+        return 0 === br ? Ir || {
           durationMs: 0,
           stylesheetMs: 0,
           nodeCount: 0,
           cssRuleCount: 0,
           nonDeferrableCssRuleCount: 0,
           deferredStylesheetCount: 0
-        } : (Ss -= 1) > 0 ? Ws : (Ws.durationMs = Is() - ts, Ws.deferredStylesheetCount = vs, fs.deferredCount += vs, Ls = null, hs(Ws.durationMs, Rs) ? Ws : Vs = Ws)
+        } : (br -= 1) > 0 ? er : (er.durationMs = fr() - Gr, er.deferredStylesheetCount = Jr, ur.deferredCount += Jr, vr = null, cr(er.durationMs, tr) ? er : Ir = er)
       }
 
-      function As(ss, ws, Gs) {
-        let us = ss.length;
-        if (Gs >= 32) return us;
-        for (let ns = 0; ss.length > ns; ns++) {
-          const cs = ss[ns];
+      function sr(rr, Wr, or) {
+        let mr = rr.length;
+        if (or >= 32) return mr;
+        for (let xr = 0; rr.length > xr; xr++) {
+          const Vr = rr[xr];
           try {
-            const ss = cs.cssRules;
-            if (ss && ss.length) us += As(ss, ws, Gs + 1);
-            else if (ws && cs.styleSheet) {
-              const ss = cs.styleSheet;
-              if (!ws.has(ss)) {
-                ws.add(ss);
-                const ns = ss.rules || ss.cssRules;
-                ns && (us += As(ns, ws, Gs + 1))
+            const rr = Vr.cssRules;
+            if (rr && rr.length) mr += sr(rr, Wr, or + 1);
+            else if (Wr && Vr.styleSheet) {
+              const rr = Vr.styleSheet;
+              if (!Wr.has(rr)) {
+                Wr.add(rr);
+                const xr = rr.rules || rr.cssRules;
+                xr && (mr += sr(xr, Wr, or + 1))
               }
             }
-          } catch (ss) {}
+          } catch (rr) {}
         }
-        return us
+        return mr
       }
 
-      function ds(ss) {
-        if (0 === Ss) return;
-        const ws = As(ss, null, 0);
-        Ws.cssRuleCount += ws, Ys > 0 && (Ws.nonDeferrableCssRuleCount += ws)
+      function yr(rr) {
+        if (0 === br) return;
+        const Wr = sr(rr, null, 0);
+        er.cssRuleCount += Wr, qr > 0 && (er.nonDeferrableCssRuleCount += Wr)
       }
 
-      function is(ss) {
-        Ys += 1;
+      function ir(rr) {
+        qr += 1;
         try {
-          return ss()
+          return rr()
         } finally {
-          Ys -= 1
+          qr -= 1
         }
       }
 
-      function sw(ss) {
-        Ss > 0 && (Ws.stylesheetMs += ss)
+      function Pr(rr) {
+        br > 0 && (er.stylesheetMs += rr)
       }
 
-      function ww(ss) {
-        if (0 === Ss || null === Ls) return !1;
-        const ws = Ws.cssRuleCount - Ws.nonDeferrableCssRuleCount;
-        return ws >= Ls || ws + function(ss) {
+      function jr(rr) {
+        if (0 === br || null === vr) return !1;
+        const Wr = er.cssRuleCount - er.nonDeferrableCssRuleCount;
+        return Wr >= vr || Wr + function(rr) {
           try {
-            const ws = ss && (ss.rules || ss.cssRules);
-            if (!ws) return 0;
-            const Gs = new WeakSet;
-            return Gs.add(ss), As(ws, Gs, 0)
-          } catch (ss) {
+            const Wr = rr && (rr.rules || rr.cssRules);
+            if (!Wr) return 0;
+            const or = new WeakSet;
+            return or.add(rr), sr(Wr, or, 0)
+          } catch (rr) {
             return 0
           }
-        }(ss) > Ls
+        }(rr) > vr
       }
 
-      function Gw() {
-        const ss = ps;
-        return ps = [], ss
+      function rW() {
+        const rr = Mr;
+        return Mr = [], rr
       }
 
-      function uw() {
-        fs.failedCount += 1
+      function WW() {
+        ur.failedCount += 1
       }
 
-      function nw(ss) {
-        ss > 0 && (fs.abandonedCount += ss)
+      function oW(rr) {
+        rr > 0 && (ur.abandonedCount += rr)
       }
 
-      function Ew(ss) {
-        return Ew = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(ss) {
-          return typeof ss
-        } : function(ss) {
-          return ss && "function" == typeof Symbol && ss.constructor === Symbol && ss !== Symbol.prototype ? "symbol" : typeof ss
-        }, Ew(ss)
+      function mW(rr) {
+        return mW = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(rr) {
+          return typeof rr
+        } : function(rr) {
+          return rr && "function" == typeof Symbol && rr.constructor === Symbol && rr !== Symbol.prototype ? "symbol" : typeof rr
+        }, mW(rr)
       }
 
-      function Jw(ss, ws, Gs) {
-        return (ws = function(ss) {
-          var ws = function(ss) {
-            if ("object" != Ew(ss) || !ss) return ss;
-            var ws = ss[Symbol.toPrimitive];
-            if (void 0 !== ws) {
-              var Gs = ws.call(ss, "string");
-              if ("object" != Ew(Gs)) return Gs;
+      function xW(rr, Wr, or) {
+        return (Wr = function(rr) {
+          var Wr = function(rr) {
+            if ("object" != mW(rr) || !rr) return rr;
+            var Wr = rr[Symbol.toPrimitive];
+            if (void 0 !== Wr) {
+              var or = Wr.call(rr, "string");
+              if ("object" != mW(or)) return or;
               throw new TypeError("@@toPrimitive must return a primitive value.")
             }
-            return String(ss)
-          }(ss);
-          return "symbol" == Ew(ws) ? ws : ws + ""
-        }(ws)) in ss ? Object.defineProperty(ss, ws, {
-          value: Gs,
+            return String(rr)
+          }(rr);
+          return "symbol" == mW(Wr) ? Wr : Wr + ""
+        }(Wr)) in rr ? Object.defineProperty(rr, Wr, {
+          value: or,
           enumerable: !0,
           configurable: !0,
           writable: !0
-        }) : ss[ws] = Gs, ss
+        }) : rr[Wr] = or, rr
       }
 
-      function Kw(ss) {
-        return ss.nodeType === ss.ELEMENT_NODE
+      function VW(rr) {
+        return rr.nodeType === rr.ELEMENT_NODE
       }
 
-      function jw(ss) {
-        const ws = ss && "host" in ss && "mode" in ss && Os.host(ss) || null;
-        return Boolean(ws && "shadowRoot" in ws && Os.shadowRoot(ws) === ss)
+      function ZW(rr) {
+        const Wr = rr && "host" in rr && "mode" in rr && Ar.host(rr) || null;
+        return Boolean(Wr && "shadowRoot" in Wr && Ar.shadowRoot(Wr) === rr)
       }
 
-      function bw(ss) {
-        return "[object ShadowRoot]" === {}.toString.call(ss)
+      function dW(rr) {
+        return "[object ShadowRoot]" === {}.toString.call(rr)
       }
 
-      function ow(ss) {
-        return ss.includes(" background-clip: text;") && !ss.includes(" -webkit-background-clip: text;") && (ss = ss.replace(/\sbackground-clip:\s*text;/g, " -webkit-background-clip: text; background-clip: text;")), ss
+      function RW(rr) {
+        return rr.includes(" background-clip: text;") && !rr.includes(" -webkit-background-clip: text;") && (rr = rr.replace(/\sbackground-clip:\s*text;/g, " -webkit-background-clip: text; background-clip: text;")), rr
       }
 
-      function Zw(ss) {
+      function gW(rr) {
         const {
-          cssText: ws
-        } = ss;
-        if (3 > ws.split('"').length) return ws;
-        const Gs = ["@import", `url(${JSON.stringify(ss.href)})`];
-        return "" === ss.layerName ? Gs.push("layer") : ss.layerName && Gs.push(`layer(${ss.layerName})`), ss.supportsText && Gs.push(`supports(${ss.supportsText})`), ss.media.length && Gs.push(ss.media.mediaText), Gs.join(" ") + ";"
+          cssText: Wr
+        } = rr;
+        if (3 > Wr.split('"').length) return Wr;
+        const or = ["@import", `url(${JSON.stringify(rr.href)})`];
+        return "" === rr.layerName ? or.push("layer") : rr.layerName && or.push(`layer(${rr.layerName})`), rr.supportsText && or.push(`supports(${rr.supportsText})`), rr.media.length && or.push(rr.media.mediaText), or.join(" ") + ";"
       }
-      var Uw = 0;
+      var XW = 0;
 
-      function Pw(ss) {
-        const ws = 0 === Uw,
-          Gs = ws ? Is() : 0;
-        Uw += 1;
+      function nW(rr) {
+        const Wr = 0 === XW,
+          or = Wr ? fr() : 0;
+        XW += 1;
         try {
-          const ws = ss.rules || ss.cssRules;
-          if (!ws) return null;
-          ds(ws);
-          let Gs = ss.href;
-          return !Gs && ss.ownerNode && (Gs = ss.ownerNode.baseURI), ow(Array.from(ws, (ss => xw(ss, Gs))).join(""))
-        } catch (ss) {
+          const Wr = rr.rules || rr.cssRules;
+          if (!Wr) return null;
+          yr(Wr);
+          let or = rr.href;
+          return !or && rr.ownerNode && (or = rr.ownerNode.baseURI), RW(Array.from(Wr, (rr => SW(rr, or))).join(""))
+        } catch (rr) {
           return null
         } finally {
-          Uw -= 1, ws && sw(Is() - Gs)
+          XW -= 1, Wr && Pr(fr() - or)
         }
       }
 
-      function xw(ss, ws) {
-        if (kw(ss)) {
-          let ws;
+      function SW(rr, Wr) {
+        if (BW(rr)) {
+          let Wr;
           try {
-            ws = Pw(ss.styleSheet) || Zw(ss)
-          } catch (Gs) {
-            ws = ss.cssText
+            Wr = nW(rr.styleSheet) || gW(rr)
+          } catch (or) {
+            Wr = rr.cssText
           }
           try {
-            var Gs;
-            if (ws && (null === (Gs = ss.styleSheet) || void 0 === Gs ? void 0 : Gs.href)) return Bw(ws, ss.styleSheet.href)
-          } catch (ss) {}
-          return ws
+            var or;
+            if (Wr && (null === (or = rr.styleSheet) || void 0 === or ? void 0 : or.href)) return wW(Wr, rr.styleSheet.href)
+          } catch (rr) {}
+          return Wr
         } {
-          let Gs = ss.cssText;
-          return Qw(ss) && ss.selectorText.includes(":") && (Gs = qw(Gs)), ws ? Bw(Gs, ws) : Gs
+          let or = rr.cssText;
+          return NW(rr) && rr.selectorText.includes(":") && (or = EW(or)), Wr ? wW(or, Wr) : or
         }
       }
 
-      function qw(ss) {
-        return ss.replace(/(\[(?:[\w-]+)[^\\])(:(?:[\w-]+)\])/gm, "$1\\$2")
+      function EW(rr) {
+        return rr.replace(/(\[(?:[\w-]+)[^\\])(:(?:[\w-]+)\])/gm, "$1\\$2")
       }
 
-      function kw(ss) {
-        return "styleSheet" in ss
+      function BW(rr) {
+        return "styleSheet" in rr
       }
 
-      function Qw(ss) {
-        return "selectorText" in ss
+      function NW(rr) {
+        return "selectorText" in rr
       }
-      var Mw = /^-?[A-Za-z_][\w-]*$/,
-        lw = /^-?[A-Za-z_][\w-]*(\.-?[A-Za-z_][\w-]*)*$/;
-      var Cw = class {
+      var UW = /^-?[A-Za-z_][\w-]*$/,
+        zW = /^-?[A-Za-z_][\w-]*(\.-?[A-Za-z_][\w-]*)*$/;
+      var DW = class {
         constructor() {
-          Jw(this, "idNodeMap", new Map), Jw(this, "nodeMetaMap", new WeakMap)
+          xW(this, "idNodeMap", new Map), xW(this, "nodeMetaMap", new WeakMap)
         }
-        getId(ss) {
-          var ws, Gs;
-          return ss && null !== (ws = null === (Gs = this.getMeta(ss)) || void 0 === Gs ? void 0 : Gs.id) && void 0 !== ws ? ws : -1
+        getId(rr) {
+          var Wr, or;
+          return rr && null !== (Wr = null === (or = this.getMeta(rr)) || void 0 === or ? void 0 : or.id) && void 0 !== Wr ? Wr : -1
         }
-        WEs(ss) {
-          return this.idNodeMap.get(ss) || null
+        RH(rr) {
+          return this.idNodeMap.get(rr) || null
         }
         getIds() {
           return Array.from(this.idNodeMap.keys())
         }
-        getMeta(ss) {
-          return this.nodeMetaMap.get(ss) || null
+        getMeta(rr) {
+          return this.nodeMetaMap.get(rr) || null
         }
-        removeNodeFromMap(ss) {
-          const ws = this.getId(ss);
-          if (this.idNodeMap.delete(ws), ss.childNodes && ss.childNodes.forEach((ss => this.removeNodeFromMap(ss))), Kw(ss)) {
-            const ws = Os.shadowRoot(ss);
-            ws && this.removeNodeFromMap(ws), "IFRAME" === ss.nodeName && ss.contentDocument && this.removeNodeFromMap(ss.contentDocument)
+        removeNodeFromMap(rr) {
+          const Wr = this.getId(rr);
+          if (this.idNodeMap.delete(Wr), rr.childNodes && rr.childNodes.forEach((rr => this.removeNodeFromMap(rr))), VW(rr)) {
+            const Wr = Ar.shadowRoot(rr);
+            Wr && this.removeNodeFromMap(Wr), "IFRAME" === rr.nodeName && rr.contentDocument && this.removeNodeFromMap(rr.contentDocument)
           }
         }
-        has(ss) {
-          return this.idNodeMap.has(ss)
+        has(rr) {
+          return this.idNodeMap.has(rr)
         }
-        hasNode(ss) {
-          return this.nodeMetaMap.has(ss)
+        hasNode(rr) {
+          return this.nodeMetaMap.has(rr)
         }
-        add(ss, ws) {
-          this.idNodeMap.set(ws.id, ss), this.nodeMetaMap.set(ss, ws)
+        add(rr, Wr) {
+          this.idNodeMap.set(Wr.id, rr), this.nodeMetaMap.set(rr, Wr)
         }
-        replace(ss, ws) {
-          const Gs = this.WEs(ss);
-          if (Gs) {
-            const ss = this.nodeMetaMap.get(Gs);
-            ss && this.nodeMetaMap.set(ws, ss)
+        replace(rr, Wr) {
+          const or = this.RH(rr);
+          if (or) {
+            const rr = this.nodeMetaMap.get(or);
+            rr && this.nodeMetaMap.set(Wr, rr)
           }
-          this.idNodeMap.set(ss, ws)
+          this.idNodeMap.set(rr, Wr)
         }
         reset() {
           this.idNodeMap = new Map, this.nodeMetaMap = new WeakMap
         }
       };
 
-      function mw(ss) {
+      function pW(rr) {
         let {
-          element: ws,
-          maskInputOptions: Gs,
-          tagName: us,
-          type: ns,
-          value: cs,
-          maskInputFn: Es
-        } = ss, Ks = cs || "";
-        const bs = ns && gw(ns);
-        return (Gs[us.toLowerCase()] || bs && Gs[bs]) && (Ks = Es ? Es(Ks, ws) : "*".repeat(Ks.length)), Ks
+          element: Wr,
+          maskInputOptions: or,
+          tagName: mr,
+          type: xr,
+          value: Vr,
+          maskInputFn: Zr
+        } = rr, dr = Vr || "";
+        const Rr = xr && KW(xr);
+        return (or[mr.toLowerCase()] || Rr && or[Rr]) && (dr = Zr ? Zr(dr, Wr) : "*".repeat(dr.length)), dr
       }
 
-      function gw(ss) {
-        return ss.toLowerCase()
+      function KW(rr) {
+        return rr.toLowerCase()
       }
-      var rw = new Set(["rr_width", "rr_height", "rr_left", "rr_top", "rr_position", "rr_transform", "rr_display", "rr_scrollleft", "rr_scrolltop", "rr_mediastate", "rr_open_mode"]);
+      var LW = new Set(["rr_width", "rr_height", "rr_left", "rr_top", "rr_position", "rr_transform", "rr_display", "rr_scrollleft", "rr_scrolltop", "rr_mediastate", "rr_open_mode"]);
 
-      function Dw(ss) {
+      function lW(rr) {
         let {
-          element: ws,
-          name: Gs,
-          value: us,
-          maskAllElementAttributes: ns,
-          maskAttributeFn: cs,
-          isGenerated: Es = !1
-        } = ss;
-        return us ? ns ? Es && rw.has(gw(Gs)) ? us : "*".repeat(us.length) : cs ? cs(Gs, us, ws) : us : us
+          element: Wr,
+          name: or,
+          value: mr,
+          maskAllElementAttributes: xr,
+          maskAttributeFn: Vr,
+          isGenerated: Zr = !1
+        } = rr;
+        return mr ? xr ? Zr && LW.has(KW(or)) ? mr : "*".repeat(mr.length) : Vr ? Vr(or, mr, Wr) : mr : mr
       }
-      var yw = "__rrweb_original__";
+      var QW = "__rrweb_original__";
 
-      function Fw(ss) {
+      function FW(rr) {
         try {
-          const ws = ss.type;
-          return ss.hasAttribute("data-rr-is-password") ? "password" : ws ? gw(ws) : null
-        } catch (ss) {
+          const Wr = rr.type;
+          return rr.hasAttribute("data-rr-is-password") ? "password" : Wr ? KW(Wr) : null
+        } catch (rr) {
           return null
         }
       }
-      var zw = /url\((?:(')([^']*)'|(")(.*?)"|([^)]*))\)/gm,
-        Ow = /^(?:[a-z+]+:)?\/\//i,
-        Iw = /^www\..*/i,
-        ew = /^(data:)([^,]*),(.*)/i;
+      var aW = /url\((?:(')([^']*)'|(")(.*?)"|([^)]*))\)/gm,
+        CW = /^(?:[a-z+]+:)?\/\//i,
+        AW = /^www\..*/i,
+        fW = /^(data:)([^,]*),(.*)/i;
 
-      function Bw(ss, ws) {
-        return (ss || "").replace(zw, ((ss, Gs, us, ns, cs, Es) => {
-          const Ks = us || cs || Es,
-            bs = Gs || ns || "";
-          if (!Ks) return ss;
-          if (Ow.test(Ks) || Iw.test(Ks)) return `url(${bs}${Ks}${bs})`;
-          if (ew.test(Ks)) return `url(${bs}${Ks}${bs})`;
-          if ("/" === Ks[0]) return `url(${bs}${function(ss){let ws="";return ws=ss.indexOf("//")>-1?ss.split("/").slice(0,3).join("/"):ss.split("/")[0],ws=ws.split("?")[0],ws}(ws)+Ks}${bs})`;
-          const os = ws.split("/"),
-            Zs = Ks.split("/");
-          os.pop();
-          for (const ws of Zs) "." !== ws && (".." === ws ? os.pop() : os.push(ws));
-          return `url(${bs}${os.join("/")}${bs})`
+      function wW(rr, Wr) {
+        return (rr || "").replace(aW, ((rr, or, mr, xr, Vr, Zr) => {
+          const dr = mr || Vr || Zr,
+            Rr = or || xr || "";
+          if (!dr) return rr;
+          if (CW.test(dr) || AW.test(dr)) return `url(${Rr}${dr}${Rr})`;
+          if (fW.test(dr)) return `url(${Rr}${dr}${Rr})`;
+          if ("/" === dr[0]) return `url(${Rr}${function(rr){let Wr="";return Wr=rr.indexOf("//")>-1?rr.split("/").slice(0,3).join("/"):rr.split("/")[0],Wr=Wr.split("?")[0],Wr}(Wr)+dr}${Rr})`;
+          const gr = Wr.split("/"),
+            Xr = dr.split("/");
+          gr.pop();
+          for (const Wr of Xr) "." !== Wr && (".." === Wr ? gr.pop() : gr.push(Wr));
+          return `url(${Rr}${gr.join("/")}${Rr})`
         }))
       }
-      var Hw, Tw, hw = new Map,
-        Sw = 1,
-        tw = new RegExp("[^a-z0-9-_:]");
+      var OW, kW, hW = new Map,
+        cW = 1,
+        bW = new RegExp("[^a-z0-9-_:]");
 
-      function Rw() {
-        return Sw++
+      function GW() {
+        return cW++
       }
-      var Ww = !1,
-        Vw = /^[^ \t\n\r\u000c]+/,
-        Lw = /^[, \t\n\r\u000c]+/,
-        pw = new WeakMap;
+      var tW = !1,
+        eW = /^[^ \t\n\r\u000c]+/,
+        IW = /^[, \t\n\r\u000c]+/,
+        vW = new WeakMap;
 
-      function vw(ss, ws) {
-        return ws && "" !== ws.trim() ? Yw(ss, ws) : ws
-      }
-
-      function Yw(ss, ws) {
-        let Gs = pw.get(ss);
-        if (Gs || (Gs = ss.createElement("a"), pw.set(ss, Gs)), ws) {
-          if (ws.startsWith("blob:") || ws.startsWith("data:")) return ws
-        } else ws = "";
-        return Gs.setAttribute("href", ws), Gs.href
+      function MW(rr, Wr) {
+        return Wr && "" !== Wr.trim() ? JW(rr, Wr) : Wr
       }
 
-      function aw(ss, ws) {
-        return (null == ws ? void 0 : ws.maxBase64ImageLength) ? function(ss, ws) {
-          return ws && ss.length > ws ? "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgogIDxkZWZzPgogICAgPHBhdHRlcm4gaWQ9InN0cmlwZXMiIHBhdHRlcm5Vbml0cz0idXNlclNwYWNlT25Vc2UiIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiI+CiAgICAgIDxyZWN0IHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgZmlsbD0iYmxhY2siLz4KICAgICAgPHBhdGggZD0iTTggMEgxNkwwIDE2VjhMOCAwWiIgZmlsbD0iIzJEMkQyRCIvPgogICAgICA8cGF0aCBkPSJNMTYgOFYxNkg4TDE2IDhaIiBmaWxsPSIjMkQyRDJEIi8+CiAgICA8L3BhdHRlcm4+CiAgPC9kZWZzPgogIDxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9InVybCgjc3RyaXBlcykiLz4KPC9zdmc+Cg==" : ss
-        }(ss, ws.maxBase64ImageLength) : ss
+      function JW(rr, Wr) {
+        let or = vW.get(rr);
+        if (or || (or = rr.createElement("a"), vW.set(rr, or)), Wr) {
+          if (Wr.startsWith("blob:") || Wr.startsWith("data:")) return Wr
+        } else Wr = "";
+        return or.setAttribute("href", Wr), or.href
       }
 
-      function fw(ss, ws, Gs, us, ns, cs) {
-        if (!us) return us;
-        if ("src" === Gs || "href" === Gs && ("use" !== ws || "#" !== us[0])) {
-          if ("link" === ws && ns) {
-            var Es;
-            const ss = null === (Es = ns.sheet) || void 0 === Es ? void 0 : Es.href;
-            if (ss) return ss
+      function qW(rr, Wr) {
+        return (null == Wr ? void 0 : Wr.maxBase64ImageLength) ? function(rr, Wr) {
+          return Wr && rr.length > Wr ? "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgogIDxkZWZzPgogICAgPHBhdHRlcm4gaWQ9InN0cmlwZXMiIHBhdHRlcm5Vbml0cz0idXNlclNwYWNlT25Vc2UiIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiI+CiAgICAgIDxyZWN0IHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgZmlsbD0iYmxhY2siLz4KICAgICAgPHBhdGggZD0iTTggMEgxNkwwIDE2VjhMOCAwWiIgZmlsbD0iIzJEMkQyRCIvPgogICAgICA8cGF0aCBkPSJNMTYgOFYxNkg4TDE2IDhaIiBmaWxsPSIjMkQyRDJEIi8+CiAgICA8L3BhdHRlcm4+CiAgPC9kZWZzPgogIDxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9InVybCgjc3RyaXBlcykiLz4KPC9zdmc+Cg==" : rr
+        }(rr, Wr.maxBase64ImageLength) : rr
+      }
+
+      function HW(rr, Wr, or, mr, xr, Vr) {
+        if (!mr) return mr;
+        if ("src" === or || "href" === or && ("use" !== Wr || "#" !== mr[0])) {
+          if ("link" === Wr && xr) {
+            var Zr;
+            const rr = null === (Zr = xr.sheet) || void 0 === Zr ? void 0 : Zr.href;
+            if (rr) return rr
           }
-          const Gs = vw(ss, us);
-          if (Gs.startsWith("data:")) {
-            if ("img" === ws && ns) {
-              let ss = Gs;
-              return ((null == cs ? void 0 : cs.type) || void 0 !== (null == cs ? void 0 : cs.quality)) && (ss = function(ss, ws, Gs, us) {
-                if (1e5 > ws.length) return ws;
-                if (!ss.complete || 0 === ss.naturalWidth) return ws;
-                if (ss.naturalWidth > 4096 || ss.naturalHeight > 4096) return ws;
-                const ns = hw.get(ws);
-                if (ns && ns.type === Gs && ns.quality === us) return ns.result;
+          const or = MW(rr, mr);
+          if (or.startsWith("data:")) {
+            if ("img" === Wr && xr) {
+              let rr = or;
+              return ((null == Vr ? void 0 : Vr.type) || void 0 !== (null == Vr ? void 0 : Vr.quality)) && (rr = function(rr, Wr, or, mr) {
+                if (1e5 > Wr.length) return Wr;
+                if (!rr.complete || 0 === rr.naturalWidth) return Wr;
+                if (rr.naturalWidth > 4096 || rr.naturalHeight > 4096) return Wr;
+                const xr = hW.get(Wr);
+                if (xr && xr.type === or && xr.quality === mr) return xr.result;
                 try {
-                  const ns = document.createElement("canvas");
-                  ns.width = ss.naturalWidth, ns.height = ss.naturalHeight;
-                  const cs = ns.getContext("2d");
-                  if (!cs) return ws;
-                  cs.drawImage(ss, 0, 0);
-                  const Es = ns.toDataURL(Gs || "image/webp", null != us ? us : .4),
-                    Ks = ws.length > Es.length ? Es : ws;
-                  if (hw.size >= 10) {
-                    const ss = hw.keys().next().value;
-                    void 0 !== ss && hw.delete(ss)
+                  const xr = document.createElement("canvas");
+                  xr.width = rr.naturalWidth, xr.height = rr.naturalHeight;
+                  const Vr = xr.getContext("2d");
+                  if (!Vr) return Wr;
+                  Vr.drawImage(rr, 0, 0);
+                  const Zr = xr.toDataURL(or || "image/webp", null != mr ? mr : .4),
+                    dr = Wr.length > Zr.length ? Zr : Wr;
+                  if (hW.size >= 10) {
+                    const rr = hW.keys().next().value;
+                    void 0 !== rr && hW.delete(rr)
                   }
-                  return hw.set(ws, {
-                    type: Gs,
-                    quality: us,
-                    result: Ks
-                  }), Ks
-                } catch (ss) {
-                  return ws
+                  return hW.set(Wr, {
+                    type: or,
+                    quality: mr,
+                    result: dr
+                  }), dr
+                } catch (rr) {
+                  return Wr
                 }
-              }(ns, Gs, cs.type, cs.quality)), aw(ss, cs)
+              }(xr, or, Vr.type, Vr.quality)), qW(rr, Vr)
             }
-            if ("image" === ws) return aw(Gs, cs)
+            if ("image" === Wr) return qW(or, Vr)
           }
-          return Gs
+          return or
         }
-        if ("xlink:href" === Gs && "#" !== us[0]) {
-          const Gs = vw(ss, us);
-          return "image" === ws && Gs.startsWith("data:") ? aw(Gs, cs) : Gs
+        if ("xlink:href" === or && "#" !== mr[0]) {
+          const or = MW(rr, mr);
+          return "image" === Wr && or.startsWith("data:") ? qW(or, Vr) : or
         }
-        return "background" !== Gs || "table" !== ws && "td" !== ws && "th" !== ws ? "srcset" === Gs ? function(ss, ws) {
-          if ("" === ws.trim()) return ws;
-          let Gs = 0;
+        return "background" !== or || "table" !== Wr && "td" !== Wr && "th" !== Wr ? "srcset" === or ? function(rr, Wr) {
+          if ("" === Wr.trim()) return Wr;
+          let or = 0;
 
-          function us(ss) {
-            let us;
-            const ns = ss.exec(ws.substring(Gs));
-            return ns ? (us = ns[0], Gs += us.length, us) : ""
+          function mr(rr) {
+            let mr;
+            const xr = rr.exec(Wr.substring(or));
+            return xr ? (mr = xr[0], or += mr.length, mr) : ""
           }
-          const ns = [];
-          for (; us(Lw), ws.length > Gs;) {
-            let cs = us(Vw);
-            if ("," === cs.slice(-1)) cs = vw(ss, cs.substring(0, cs.length - 1)), ns.push(cs);
+          const xr = [];
+          for (; mr(IW), Wr.length > or;) {
+            let Vr = mr(eW);
+            if ("," === Vr.slice(-1)) Vr = MW(rr, Vr.substring(0, Vr.length - 1)), xr.push(Vr);
             else {
-              let us = "";
-              cs = vw(ss, cs);
-              let Es = !1;
+              let mr = "";
+              Vr = MW(rr, Vr);
+              let Zr = !1;
               for (;;) {
-                const ss = ws.charAt(Gs);
-                if ("" === ss) {
-                  ns.push((cs + us).trim());
+                const rr = Wr.charAt(or);
+                if ("" === rr) {
+                  xr.push((Vr + mr).trim());
                   break
                 }
-                if (Es) ")" === ss && (Es = !1);
+                if (Zr) ")" === rr && (Zr = !1);
                 else {
-                  if ("," === ss) {
-                    Gs += 1, ns.push((cs + us).trim());
+                  if ("," === rr) {
+                    or += 1, xr.push((Vr + mr).trim());
                     break
                   }
-                  "(" === ss && (Es = !0)
+                  "(" === rr && (Zr = !0)
                 }
-                us += ss, Gs += 1
+                mr += rr, or += 1
               }
             }
           }
-          return ns.join(", ")
-        }(ss, us) : "style" === Gs ? Bw(us, Yw(ss)) : "object" === ws && "data" === Gs ? vw(ss, us) : us : vw(ss, us)
+          return xr.join(", ")
+        }(rr, mr) : "style" === or ? wW(mr, JW(rr)) : "object" === Wr && "data" === or ? MW(rr, mr) : mr : MW(rr, mr)
       }
 
-      function Nw(ss, ws, Gs) {
-        return ("video" === ss || "audio" === ss) && "autoplay" === gw(ws)
+      function uW(rr, Wr, or) {
+        return ("video" === rr || "audio" === rr) && "autoplay" === KW(Wr)
       }
 
-      function Xw(ss) {
-        return "string" == typeof ss && gw(ss).split(/\s+/).includes("stylesheet")
+      function TW(rr) {
+        return "string" == typeof rr && KW(rr).split(/\s+/).includes("stylesheet")
       }
 
-      function Aw(ss, ws, Gs) {
-        if (!ss) return !1;
-        if (ss.nodeType !== ss.ELEMENT_NODE) return !!Gs && Aw(Os.parentNode(ss), ws, Gs);
-        for (let us = ss.classList.length; us--;)
-          if (ws.test(ss.classList[us])) return !0;
-        return !!Gs && Aw(Os.parentNode(ss), ws, Gs)
+      function YW(rr, Wr, or) {
+        if (!rr) return !1;
+        if (rr.nodeType !== rr.ELEMENT_NODE) return !!or && YW(Ar.parentNode(rr), Wr, or);
+        for (let mr = rr.classList.length; mr--;)
+          if (Wr.test(rr.classList[mr])) return !0;
+        return !!or && YW(Ar.parentNode(rr), Wr, or)
       }
 
-      function dw(ss, ws, Gs, us) {
-        let ns;
-        if (Kw(ss)) {
-          if (ns = ss, !Os.childNodes(ns).length) return !1
+      function sW(rr, Wr, or, mr) {
+        let xr;
+        if (VW(rr)) {
+          if (xr = rr, !Ar.childNodes(xr).length) return !1
         } else {
-          if (null === Os.parentElement(ss)) return !1;
-          ns = Os.parentElement(ss)
+          if (null === Ar.parentElement(rr)) return !1;
+          xr = Ar.parentElement(rr)
         }
         try {
-          if ("string" == typeof ws) {
-            if (us) {
-              if (ns.closest(`.${ws}`)) return !0
-            } else if (ns.classList.contains(ws)) return !0
-          } else if (Aw(ns, ws, us)) return !0;
-          if (Gs)
-            if (us) {
-              if (ns.closest(Gs)) return !0
-            } else if (ns.matches(Gs)) return !0
-        } catch (ss) {}
+          if ("string" == typeof Wr) {
+            if (mr) {
+              if (xr.closest(`.${Wr}`)) return !0
+            } else if (xr.classList.contains(Wr)) return !0
+          } else if (YW(xr, Wr, mr)) return !0;
+          if (or)
+            if (mr) {
+              if (xr.closest(or)) return !0
+            } else if (xr.matches(or)) return !0
+        } catch (rr) {}
         return !1
       }
 
-      function iw(ss, ws, Gs) {
-        const us = ss.removeEventListener;
-        "function" == typeof us && us.call(ss, ws, Gs)
+      function yW(rr, Wr, or) {
+        const mr = rr.removeEventListener;
+        "function" == typeof mr && mr.call(rr, Wr, or)
       }
-      var sG = new Map;
+      var iW = new Map;
 
-      function wG(ss, ws) {
-        return Array.from(ss.styleSheets).find((ss => ss.href === ws))
+      function PW(rr, Wr) {
+        return Array.from(rr.styleSheets).find((rr => rr.href === Wr))
       }
 
-      function GG(ss) {
-        return null == ss ? "" : ss.toLowerCase()
+      function jW(rr) {
+        return null == rr ? "" : rr.toLowerCase()
       }
-      var uG = !1,
-        nG = !1;
+      var ro = !1,
+        Wo = !1;
 
-      function cG(ss, ws) {
+      function oo(rr, Wr) {
         const {
-          doc: Gs,
-          mirror: us,
-          blockClass: ns,
-          blockSelector: cs,
-          maskTextClass: Es,
-          maskTextSelector: Ks,
-          skipChild: bs = !1,
-          inlineStylesheet: os = !0,
-          maskInputOptions: Zs = {},
-          maskTextFn: Us,
-          maskInputFn: Ps,
-          maskAllElementAttributes: qs = !1,
-          maskAttributeFn: ks,
-          slimDOMOptions: Qs,
-          dataURLOptions: Ms = {},
-          inlineImages: ls = !1,
-          recordCanvas: Cs = !1,
-          canvasMaskingConfigured: ms,
-          onSerialize: gs,
-          onIframeLoad: rs,
-          iframeLoadTimeout: Ds = 5e3,
-          onIframeListenerRegistered: ys,
-          onStylesheetLoad: Fs,
-          stylesheetLoadTimeout: zs = 5e3,
-          keepIframeSrcFn: Is = () => !1,
-          newlyAddedElement: es = !1,
-          depth: Bs = 0,
-          maxDepth: Hs = 50
-        } = ws;
+          doc: or,
+          mirror: mr,
+          blockClass: xr,
+          blockSelector: Vr,
+          maskTextClass: Zr,
+          maskTextSelector: dr,
+          skipChild: Rr = !1,
+          inlineStylesheet: gr = !0,
+          maskInputOptions: Xr = {},
+          maskTextFn: nr,
+          maskInputFn: Sr,
+          maskAllElementAttributes: Br = !1,
+          maskAttributeFn: Nr,
+          slimDOMOptions: Ur,
+          dataURLOptions: zr = {},
+          inlineImages: Dr = !1,
+          recordCanvas: pr = !1,
+          canvasMaskingConfigured: Kr,
+          onSerialize: Lr,
+          onIframeLoad: lr,
+          iframeLoadTimeout: Qr = 5e3,
+          onIframeListenerRegistered: Fr,
+          onStylesheetLoad: ar,
+          stylesheetLoadTimeout: Cr = 5e3,
+          keepIframeSrcFn: fr = () => !1,
+          newlyAddedElement: wr = !1,
+          depth: Or = 0,
+          maxDepth: kr = 50
+        } = Wr;
         let {
-          needsMask: Ts
-        } = ws, {
-          preserveWhiteSpace: hs = !0
-        } = ws;
-        if (Bs >= Hs) return nG = !0, uG || (uG = !0, console.warn(`[rrweb-snapshot] DOM tree depth exceeded max depth of ${Hs}. Children beyond this depth will not be recorded. This may indicate deeply nested DOM structures.`)), null;
-        Ts || (Ts = dw(ss, Es, Ks, void 0 === Ts)), Ss > 0 && (Ws.nodeCount += 1);
-        const ts = function(ss, ws) {
+          needsMask: hr
+        } = Wr, {
+          preserveWhiteSpace: cr = !0
+        } = Wr;
+        if (Or >= kr) return Wo = !0, ro || (ro = !0, console.warn(`[rrweb-snapshot] DOM tree depth exceeded max depth of ${kr}. Children beyond this depth will not be recorded. This may indicate deeply nested DOM structures.`)), null;
+        hr || (hr = sW(rr, Zr, dr, void 0 === hr)), br > 0 && (er.nodeCount += 1);
+        const Gr = function(rr, Wr) {
           const {
-            doc: Gs,
-            mirror: us,
-            blockClass: ns,
-            blockSelector: cs,
-            needsMask: Es,
-            inlineStylesheet: Ks,
-            maskInputOptions: bs = {},
-            maskTextFn: os,
-            maskInputFn: Zs,
-            maskAllElementAttributes: Us = !1,
-            maskAttributeFn: Ps,
-            dataURLOptions: qs = {},
-            inlineImages: ks,
-            recordCanvas: Qs,
-            canvasMaskingConfigured: Ms,
-            keepIframeSrcFn: ls,
-            newlyAddedElement: Cs = !1
-          } = ws, ms = function(ss, ws) {
-            if (!ws.hasNode(ss)) return;
-            const Gs = ws.getId(ss);
-            return 1 === Gs ? void 0 : Gs
-          }(Gs, us);
-          switch (ss.nodeType) {
-            case ss.DOCUMENT_NODE:
-              return "CSS1Compat" !== ss.compatMode ? {
-                type: xs.Document,
+            doc: or,
+            mirror: mr,
+            blockClass: xr,
+            blockSelector: Vr,
+            needsMask: Zr,
+            inlineStylesheet: dr,
+            maskInputOptions: Rr = {},
+            maskTextFn: gr,
+            maskInputFn: Xr,
+            maskAllElementAttributes: nr = !1,
+            maskAttributeFn: Sr,
+            dataURLOptions: Br = {},
+            inlineImages: Nr,
+            recordCanvas: Ur,
+            canvasMaskingConfigured: zr,
+            keepIframeSrcFn: Dr,
+            newlyAddedElement: pr = !1
+          } = Wr, Kr = function(rr, Wr) {
+            if (!Wr.hasNode(rr)) return;
+            const or = Wr.getId(rr);
+            return 1 === or ? void 0 : or
+          }(or, mr);
+          switch (rr.nodeType) {
+            case rr.DOCUMENT_NODE:
+              return "CSS1Compat" !== rr.compatMode ? {
+                type: Er.Document,
                 childNodes: [],
-                compatMode: ss.compatMode
+                compatMode: rr.compatMode
               } : {
-                type: xs.Document,
+                type: Er.Document,
                 childNodes: []
               };
-            case ss.DOCUMENT_TYPE_NODE:
+            case rr.DOCUMENT_TYPE_NODE:
               return {
-                type: xs.DocumentType, name: ss.name, publicId: ss.publicId, systemId: ss.systemId, rootId: ms
+                type: Er.DocumentType, name: rr.name, publicId: rr.publicId, systemId: rr.systemId, rootId: Kr
               };
-            case ss.ELEMENT_NODE:
-              return function(ss, ws) {
+            case rr.ELEMENT_NODE:
+              return function(rr, Wr) {
                 const {
-                  doc: Gs,
-                  blockClass: us,
-                  blockSelector: ns,
-                  inlineStylesheet: cs,
-                  maskInputOptions: Es = {},
-                  maskInputFn: Ks,
-                  maskAllElementAttributes: bs = !1,
-                  maskAttributeFn: os,
-                  dataURLOptions: Zs = {},
-                  inlineImages: Us,
-                  recordCanvas: Ps,
-                  canvasMaskingConfigured: qs,
-                  keepIframeSrcFn: ks,
-                  newlyAddedElement: Qs = !1,
-                  rootId: Ms
-                } = ws, ls = function(ss, ws, Gs) {
+                  doc: or,
+                  blockClass: mr,
+                  blockSelector: xr,
+                  inlineStylesheet: Vr,
+                  maskInputOptions: Zr = {},
+                  maskInputFn: dr,
+                  maskAllElementAttributes: Rr = !1,
+                  maskAttributeFn: gr,
+                  dataURLOptions: Xr = {},
+                  inlineImages: nr,
+                  recordCanvas: Sr,
+                  canvasMaskingConfigured: Br,
+                  keepIframeSrcFn: Nr,
+                  newlyAddedElement: Ur = !1,
+                  rootId: zr
+                } = Wr, Dr = function(rr, Wr, or) {
                   try {
-                    if ("string" == typeof ws) {
-                      if (ss.classList.contains(ws)) return !0
+                    if ("string" == typeof Wr) {
+                      if (rr.classList.contains(Wr)) return !0
                     } else
-                      for (let Gs = ss.classList.length; Gs--;)
-                        if (ws.test(ss.classList[Gs])) return !0;
-                    if (Gs) return ss.matches(Gs)
-                  } catch (ss) {}
+                      for (let or = rr.classList.length; or--;)
+                        if (Wr.test(rr.classList[or])) return !0;
+                    if (or) return rr.matches(or)
+                  } catch (rr) {}
                   return !1
-                }(ss, us, ns), Cs = function(ss) {
-                  if (ss instanceof HTMLFormElement) return "form";
-                  const ws = gw(ss.tagName);
-                  return tw.test(ws) ? "div" : ws
-                }(ss), ms = new Set;
-                let gs = {};
-                const rs = ss.attributes.length;
-                for (let xs = 0; rs > xs; xs++) {
-                  const ws = ss.attributes[xs];
-                  Nw(Cs, ws.name) || (gs[ws.name] = fw(Gs, Cs, gw(ws.name), ws.value, ss, Zs))
+                }(rr, mr, xr), pr = function(rr) {
+                  if (rr instanceof HTMLFormElement) return "form";
+                  const Wr = KW(rr.tagName);
+                  return bW.test(Wr) ? "div" : Wr
+                }(rr), Kr = new Set;
+                let Lr = {};
+                const lr = rr.attributes.length;
+                for (let Er = 0; lr > Er; Er++) {
+                  const Wr = rr.attributes[Er];
+                  uW(pr, Wr.name) || (Lr[Wr.name] = HW(or, pr, KW(Wr.name), Wr.value, rr, Xr))
                 }
-                if ("link" === Cs && cs && !ls && Xw(gs.rel)) {
-                  let ws = ss.sheet;
-                  if (!ws) {
-                    const us = function(ss) {
-                      return ss.href
-                    }(ss);
-                    us && (ws = wG(Gs, us), !ws && us.includes(".css")) && (ws = wG(Gs, window.location.origin + "/" + us.replace(window.location.href, "")))
+                if ("link" === pr && Vr && !Dr && TW(Lr.rel)) {
+                  let Wr = rr.sheet;
+                  if (!Wr) {
+                    const mr = function(rr) {
+                      return rr.href
+                    }(rr);
+                    mr && (Wr = PW(or, mr), !Wr && mr.includes(".css")) && (Wr = PW(or, window.location.origin + "/" + mr.replace(window.location.href, "")))
                   }
-                  let us = null;
-                  ws && (ww(ws) ? Ss > 0 && (ps.push(ss), vs += 1) : us = Pw(ws)), us && (delete gs.rel, delete gs.href, gs._cssText = us)
+                  let mr = null;
+                  Wr && (jr(Wr) ? br > 0 && (Mr.push(rr), Jr += 1) : mr = nW(Wr)), mr && (delete Lr.rel, delete Lr.href, Lr._cssText = mr)
                 }
-                var Ds;
-                if ("style" === Cs && ss.sheet && !(ss.innerText || Os.textContent(ss) || "").trim().length) {
-                  const ws = is((() => Pw(ss.sheet)));
-                  ws && (gs._cssText = ws)
+                var Qr;
+                if ("style" === pr && rr.sheet && !(rr.innerText || Ar.textContent(rr) || "").trim().length) {
+                  const Wr = ir((() => nW(rr.sheet)));
+                  Wr && (Lr._cssText = Wr)
                 }
-                if ("input" === Cs || "textarea" === Cs || "select" === Cs) {
-                  const ws = ss.value,
-                    Gs = ss.checked;
-                  "radio" !== gs.type && "checkbox" !== gs.type && "submit" !== gs.type && "button" !== gs.type && ws ? gs.value = mw({
-                    element: ss,
-                    type: Fw(ss),
-                    tagName: Cs,
-                    value: ws,
-                    maskInputOptions: Es,
-                    maskInputFn: Ks
-                  }) : Gs && (gs.checked = Gs)
+                if ("input" === pr || "textarea" === pr || "select" === pr) {
+                  const Wr = rr.value,
+                    or = rr.checked;
+                  "radio" !== Lr.type && "checkbox" !== Lr.type && "submit" !== Lr.type && "button" !== Lr.type && Wr ? Lr.value = pW({
+                    element: rr,
+                    type: FW(rr),
+                    tagName: pr,
+                    value: Wr,
+                    maskInputOptions: Zr,
+                    maskInputFn: dr
+                  }) : or && (Lr.checked = or)
                 }
-                if ("option" === Cs && (ss.selected && !Es.select ? gs.selected = !0 : delete gs.selected), "dialog" === Cs && ss.open) {
+                if ("option" === pr && (rr.selected && !Zr.select ? Lr.selected = !0 : delete Lr.selected), "dialog" === pr && rr.open) {
                   try {
-                    gs.rr_open_mode = ss.matches("dialog:modal") ? "modal" : "non-modal"
-                  } catch (ss) {
-                    gs.rr_open_mode = "modal", gs.ph_rr_could_not_detect_modal = !0
+                    Lr.rr_open_mode = rr.matches("dialog:modal") ? "modal" : "non-modal"
+                  } catch (rr) {
+                    Lr.rr_open_mode = "modal", Lr.ph_rr_could_not_detect_modal = !0
                   }
-                  ms.add("rr_open_mode")
+                  Kr.add("rr_open_mode")
                 }
-                if ("canvas" === Cs && Ps && !(null == qs ? void 0 : qs())) try {
-                  if ("2d" === ss.__context)(function(ss) {
-                    const ws = ss.getContext("2d");
-                    if (!ws) return !0;
-                    for (let Gs = 0; ss.width > Gs; Gs += 50)
-                      for (let us = 0; ss.height > us; us += 50) {
-                        const ns = ws.getImageData,
-                          cs = yw in ns ? ns[yw] : ns;
-                        let Es;
+                if ("canvas" === pr && Sr && !(null == Br ? void 0 : Br())) try {
+                  if ("2d" === rr.__context)(function(rr) {
+                    const Wr = rr.getContext("2d");
+                    if (!Wr) return !0;
+                    for (let or = 0; rr.width > or; or += 50)
+                      for (let mr = 0; rr.height > mr; mr += 50) {
+                        const xr = Wr.getImageData,
+                          Vr = QW in xr ? xr[QW] : xr;
+                        let Zr;
                         try {
-                          Es = cs.call(ws, Gs, us, Math.min(50, ss.width - Gs), Math.min(50, ss.height - us))
-                        } catch (ss) {
+                          Zr = Vr.call(Wr, or, mr, Math.min(50, rr.width - or), Math.min(50, rr.height - mr))
+                        } catch (rr) {
                           return !1
                         }
-                        if (new Uint32Array(Es.data.buffer).some((ss => 0 !== ss))) return !1
+                        if (new Uint32Array(Zr.data.buffer).some((rr => 0 !== rr))) return !1
                       }
                     return !0
-                  })(ss) || (gs.rr_dataURL = ss.toDataURL(Zs.type, Zs.quality));
-                  else if (!("__context" in ss)) {
-                    const ws = ss.toDataURL(Zs.type, Zs.quality),
-                      us = Gs.createElement("canvas");
-                    us.width = ss.width, us.height = ss.height, ws !== us.toDataURL(Zs.type, Zs.quality) && (gs.rr_dataURL = ws)
+                  })(rr) || (Lr.rr_dataURL = rr.toDataURL(Xr.type, Xr.quality));
+                  else if (!("__context" in rr)) {
+                    const Wr = rr.toDataURL(Xr.type, Xr.quality),
+                      mr = or.createElement("canvas");
+                    mr.width = rr.width, mr.height = rr.height, Wr !== mr.toDataURL(Xr.type, Xr.quality) && (Lr.rr_dataURL = Wr)
                   }
-                } catch (ss) {
-                  "SecurityError" === (null == (Ds = ss) ? void 0 : Ds.name) ? Ww || (Ww = !0, console.warn("Cannot read canvas pixels, so this canvas is left out of the recording. A cross-origin image or video drawn into it taints it.", Ds)): console.warn("Cannot read canvas pixels, so this canvas is left out of the recording.", Ds)
+                } catch (rr) {
+                  "SecurityError" === (null == (Qr = rr) ? void 0 : Qr.name) ? tW || (tW = !0, console.warn("Cannot read canvas pixels, so this canvas is left out of the recording. A cross-origin image or video drawn into it taints it.", Qr)): console.warn("Cannot read canvas pixels, so this canvas is left out of the recording.", Qr)
                 }
-                let ys, Fs = !1;
-                if ("img" === Cs && Us) {
-                  Hw || (Hw = Gs.createElement("canvas"), Tw = Hw.getContext("2d"));
-                  const ws = ss,
-                    us = ws.currentSrc || ws.getAttribute("src") || "<unknown-src>",
-                    ns = ws.crossOrigin,
-                    cs = (ws, Gs) => Fs ? Dw({
-                      element: ss,
-                      name: ws,
-                      value: Gs,
-                      maskAllElementAttributes: bs,
-                      maskAttributeFn: os
-                    }) : Gs,
-                    Es = () => {
-                      iw(ws, "load", Es);
+                let Fr, ar = !1;
+                if ("img" === pr && nr) {
+                  OW || (OW = or.createElement("canvas"), kW = OW.getContext("2d"));
+                  const Wr = rr,
+                    mr = Wr.currentSrc || Wr.getAttribute("src") || "<unknown-src>",
+                    xr = Wr.crossOrigin,
+                    Vr = (Wr, or) => ar ? lW({
+                      element: rr,
+                      name: Wr,
+                      value: or,
+                      maskAllElementAttributes: Rr,
+                      maskAttributeFn: gr
+                    }) : or,
+                    Zr = () => {
+                      yW(Wr, "load", Zr);
                       try {
-                        Hw.width = ws.naturalWidth, Hw.height = ws.naturalHeight, Tw.drawImage(ws, 0, 0);
-                        const ss = Hw.toDataURL(Zs.type, Zs.quality);
-                        gs.rr_dataURL = cs("rr_dataURL", ss)
-                      } catch (ss) {
-                        if ("anonymous" !== ws.crossOrigin) return ws.crossOrigin = "anonymous", void(ws.complete && 0 !== ws.naturalWidth ? Es() : ws.addEventListener("load", Es));
-                        console.warn(`Cannot inline img src=${us}! Error: ${ss}`)
+                        OW.width = Wr.naturalWidth, OW.height = Wr.naturalHeight, kW.drawImage(Wr, 0, 0);
+                        const rr = OW.toDataURL(Xr.type, Xr.quality);
+                        Lr.rr_dataURL = Vr("rr_dataURL", rr)
+                      } catch (rr) {
+                        if ("anonymous" !== Wr.crossOrigin) return Wr.crossOrigin = "anonymous", void(Wr.complete && 0 !== Wr.naturalWidth ? Zr() : Wr.addEventListener("load", Zr));
+                        console.warn(`Cannot inline img src=${mr}! Error: ${rr}`)
                       }
-                      "anonymous" === ws.crossOrigin && (ns ? gs.crossOrigin = cs("crossOrigin", ns) : ws.removeAttribute("crossorigin"))
+                      "anonymous" === Wr.crossOrigin && (xr ? Lr.crossOrigin = Vr("crossOrigin", xr) : Wr.removeAttribute("crossorigin"))
                     };
-                  ws.complete && 0 !== ws.naturalWidth ? Es() : ws.addEventListener("load", Es)
+                  Wr.complete && 0 !== Wr.naturalWidth ? Zr() : Wr.addEventListener("load", Zr)
                 }
-                if ("audio" === Cs || "video" === Cs) {
-                  const ws = gs;
-                  ws.rr_mediaState = ss.paused ? "paused" : "played", ms.add("rr_mediaState"), ws.rr_mediaCurrentTime = ss.currentTime, ws.rr_mediaPlaybackRate = ss.playbackRate, ws.rr_mediaMuted = ss.muted, ws.rr_mediaLoop = ss.loop, ws.rr_mediaVolume = ss.volume
+                if ("audio" === pr || "video" === pr) {
+                  const Wr = Lr;
+                  Wr.rr_mediaState = rr.paused ? "paused" : "played", Kr.add("rr_mediaState"), Wr.rr_mediaCurrentTime = rr.currentTime, Wr.rr_mediaPlaybackRate = rr.playbackRate, Wr.rr_mediaMuted = rr.muted, Wr.rr_mediaLoop = rr.loop, Wr.rr_mediaVolume = rr.volume
                 }
-                if (Qs || (ss.scrollLeft && (gs.rr_scrollLeft = ss.scrollLeft), ss.scrollTop && (gs.rr_scrollTop = ss.scrollTop)), ls) {
-                  var zs, Is, es;
+                if (Ur || (rr.scrollLeft && (Lr.rr_scrollLeft = rr.scrollLeft), rr.scrollTop && (Lr.rr_scrollTop = rr.scrollTop)), Dr) {
+                  var Cr, fr, wr;
                   const {
-                    width: ws,
-                    height: us,
-                    left: ns,
-                    top: cs
-                  } = ss.getBoundingClientRect(), Es = null === (zs = Gs.defaultView) || void 0 === zs ? void 0 : zs.getComputedStyle(ss);
-                  gs = {
-                    class: gs.class,
-                    rr_width: `${ws}px`,
-                    rr_height: `${us}px`,
-                    rr_left: `${Math.floor(ns+((null===(Is=Gs.defaultView)||void 0===Is?void 0:Is.scrollX)||0))}px`,
-                    rr_top: `${Math.floor(cs+((null===(es=Gs.defaultView)||void 0===es?void 0:es.scrollY)||0))}px`
-                  }, ms.add("rr_width"), ms.add("rr_height"), ms.add("rr_left"), ms.add("rr_top"), Es && (gs.rr_position = Es.position || "static", ms.add("rr_position"), Es.transform && "none" !== Es.transform && (gs.rr_transform = Es.transform, ms.add("rr_transform")), Es.display && Es.display.startsWith("inline") && (gs.rr_display = Es.display, ms.add("rr_display")))
+                    width: Wr,
+                    height: mr,
+                    left: xr,
+                    top: Vr
+                  } = rr.getBoundingClientRect(), Zr = null === (Cr = or.defaultView) || void 0 === Cr ? void 0 : Cr.getComputedStyle(rr);
+                  Lr = {
+                    class: Lr.class,
+                    rr_width: `${Wr}px`,
+                    rr_height: `${mr}px`,
+                    rr_left: `${Math.floor(xr+((null===(fr=or.defaultView)||void 0===fr?void 0:fr.scrollX)||0))}px`,
+                    rr_top: `${Math.floor(Vr+((null===(wr=or.defaultView)||void 0===wr?void 0:wr.scrollY)||0))}px`
+                  }, Kr.add("rr_width"), Kr.add("rr_height"), Kr.add("rr_left"), Kr.add("rr_top"), Zr && (Lr.rr_position = Zr.position || "static", Kr.add("rr_position"), Zr.transform && "none" !== Zr.transform && (Lr.rr_transform = Zr.transform, Kr.add("rr_transform")), Zr.display && Zr.display.startsWith("inline") && (Lr.rr_display = Zr.display, Kr.add("rr_display")))
                 }
-                if ("iframe" !== Cs || ks(gs.src) || (ss.contentDocument || (gs.rr_src = gs.src), delete gs.src), bs || os)
-                  for (const [xs, Os] of Object.entries(gs)) "string" != typeof Os && null !== Os || (gs[xs] = Dw({
-                    element: ss,
-                    name: xs,
-                    value: Os,
-                    maskAllElementAttributes: bs,
-                    maskAttributeFn: os,
-                    isGenerated: ms.has(xs)
+                if ("iframe" !== pr || Nr(Lr.src) || (rr.contentDocument || (Lr.rr_src = Lr.src), delete Lr.src), Rr || gr)
+                  for (const [Er, Ar] of Object.entries(Lr)) "string" != typeof Ar && null !== Ar || (Lr[Er] = lW({
+                    element: rr,
+                    name: Er,
+                    value: Ar,
+                    maskAllElementAttributes: Rr,
+                    maskAttributeFn: gr,
+                    isGenerated: Kr.has(Er)
                   }));
-                Fs = !0;
+                ar = !0;
                 try {
-                  customElements.get(Cs) && (ys = !0)
-                } catch (ss) {}
+                  customElements.get(pr) && (Fr = !0)
+                } catch (rr) {}
                 return {
-                  type: xs.Element,
-                  tagName: Cs,
-                  attributes: gs,
+                  type: Er.Element,
+                  tagName: pr,
+                  attributes: Lr,
                   childNodes: [],
-                  isSVG: (Bs = ss, Boolean("svg" === Bs.tagName || Bs.ownerSVGElement) || void 0),
-                  needBlock: ls,
-                  rootId: Ms,
-                  isCustom: ys
+                  isSVG: (Or = rr, Boolean("svg" === Or.tagName || Or.ownerSVGElement) || void 0),
+                  needBlock: Dr,
+                  rootId: zr,
+                  isCustom: Fr
                 };
-                var Bs
-              }(ss, {
-                doc: Gs,
-                blockClass: ns,
-                blockSelector: cs,
-                inlineStylesheet: Ks,
-                maskInputOptions: bs,
-                maskInputFn: Zs,
-                maskAllElementAttributes: Us,
-                maskAttributeFn: Ps,
-                dataURLOptions: qs,
-                inlineImages: ks,
-                recordCanvas: Qs,
-                canvasMaskingConfigured: Ms,
-                keepIframeSrcFn: ls,
-                newlyAddedElement: Cs,
-                rootId: ms
+                var Or
+              }(rr, {
+                doc: or,
+                blockClass: xr,
+                blockSelector: Vr,
+                inlineStylesheet: dr,
+                maskInputOptions: Rr,
+                maskInputFn: Xr,
+                maskAllElementAttributes: nr,
+                maskAttributeFn: Sr,
+                dataURLOptions: Br,
+                inlineImages: Nr,
+                recordCanvas: Ur,
+                canvasMaskingConfigured: zr,
+                keepIframeSrcFn: Dr,
+                newlyAddedElement: pr,
+                rootId: Kr
               });
-            case ss.TEXT_NODE:
-              return function(ss, ws) {
+            case rr.TEXT_NODE:
+              return function(rr, Wr) {
                 const {
-                  needsMask: Gs,
-                  maskTextFn: us,
-                  rootId: ns
-                } = ws, cs = Os.parentNode(ss), Es = cs && cs.tagName;
-                let Ks = Os.textContent(ss);
-                const bs = "STYLE" === Es || void 0,
-                  os = "SCRIPT" === Es || void 0;
-                if (bs && Ks) {
+                  needsMask: or,
+                  maskTextFn: mr,
+                  rootId: xr
+                } = Wr, Vr = Ar.parentNode(rr), Zr = Vr && Vr.tagName;
+                let dr = Ar.textContent(rr);
+                const Rr = "STYLE" === Zr || void 0,
+                  gr = "SCRIPT" === Zr || void 0;
+                if (Rr && dr) {
                   try {
-                    var Zs;
-                    if (ss.nextSibling || ss.previousSibling);
-                    else if (ww(cs.sheet));
-                    else if (null === (Zs = cs.sheet) || void 0 === Zs ? void 0 : Zs.cssRules) {
-                      const ss = Pw(cs.sheet);
-                      ss && !/(?:^|[\s;{}])-?[a-zA-Z][\w-]*\s*:\s*;/.test(ss) && (Ks = ss)
+                    var Xr;
+                    if (rr.nextSibling || rr.previousSibling);
+                    else if (jr(Vr.sheet));
+                    else if (null === (Xr = Vr.sheet) || void 0 === Xr ? void 0 : Xr.cssRules) {
+                      const rr = nW(Vr.sheet);
+                      rr && !/(?:^|[\s;{}])-?[a-zA-Z][\w-]*\s*:\s*;/.test(rr) && (dr = rr)
                     }
-                  } catch (ws) {
-                    console.warn(`Cannot get CSS styles from text's parentNode. Error: ${ws}`, ss)
+                  } catch (Wr) {
+                    console.warn(`Cannot get CSS styles from text's parentNode. Error: ${Wr}`, rr)
                   }
-                  Ks = Bw(Ks, Yw(ws.doc))
+                  dr = wW(dr, JW(Wr.doc))
                 }
-                return os && (Ks = "SCRIPT_PLACEHOLDER"), !bs && !os && Ks && Gs && (Ks = us ? us(Ks, Os.parentElement(ss)) : Ks.replace(/[\S]/g, "*")), {
-                  type: xs.Text,
-                  textContent: Ks || "",
-                  isStyle: bs,
-                  rootId: ns
+                return gr && (dr = "SCRIPT_PLACEHOLDER"), !Rr && !gr && dr && or && (dr = mr ? mr(dr, Ar.parentElement(rr)) : dr.replace(/[\S]/g, "*")), {
+                  type: Er.Text,
+                  textContent: dr || "",
+                  isStyle: Rr,
+                  rootId: xr
                 }
-              }(ss, {
-                doc: Gs,
-                needsMask: Es,
-                maskTextFn: os,
-                rootId: ms
+              }(rr, {
+                doc: or,
+                needsMask: Zr,
+                maskTextFn: gr,
+                rootId: Kr
               });
-            case ss.CDATA_SECTION_NODE:
+            case rr.CDATA_SECTION_NODE:
               return {
-                type: xs.CDATA, textContent: "", rootId: ms
+                type: Er.CDATA, textContent: "", rootId: Kr
               };
-            case ss.COMMENT_NODE:
+            case rr.COMMENT_NODE:
               return {
-                type: xs.Comment, textContent: Os.textContent(ss) || "", rootId: ms
+                type: Er.Comment, textContent: Ar.textContent(rr) || "", rootId: Kr
               };
             default:
               return !1
           }
-        }(ss, {
-          doc: Gs,
-          mirror: us,
-          blockClass: ns,
-          blockSelector: cs,
-          needsMask: Ts,
-          inlineStylesheet: os,
-          maskInputOptions: Zs,
-          maskTextFn: Us,
-          maskInputFn: Ps,
-          maskAllElementAttributes: qs,
-          maskAttributeFn: ks,
-          dataURLOptions: Ms,
-          inlineImages: ls,
-          recordCanvas: Cs,
-          canvasMaskingConfigured: ms,
-          keepIframeSrcFn: Is,
-          newlyAddedElement: es
+        }(rr, {
+          doc: or,
+          mirror: mr,
+          blockClass: xr,
+          blockSelector: Vr,
+          needsMask: hr,
+          inlineStylesheet: gr,
+          maskInputOptions: Xr,
+          maskTextFn: nr,
+          maskInputFn: Sr,
+          maskAllElementAttributes: Br,
+          maskAttributeFn: Nr,
+          dataURLOptions: zr,
+          inlineImages: Dr,
+          recordCanvas: pr,
+          canvasMaskingConfigured: Kr,
+          keepIframeSrcFn: fr,
+          newlyAddedElement: wr
         });
-        if (!ts) return console.warn(ss, "not serialized"), null;
-        let Rs;
-        Rs = us.hasNode(ss) ? us.getId(ss) : function(ss, ws) {
-          if (ws.comment && ss.type === xs.Comment) return !0;
-          if (ss.type === xs.Element) {
-            if (ws.script && ("script" === ss.tagName || "link" === ss.tagName && ("preload" === ss.attributes.rel && "script" === ss.attributes.as || "modulepreload" === ss.attributes.rel) || "link" === ss.tagName && "prefetch" === ss.attributes.rel && "string" == typeof ss.attributes.href && "js" === function(ss) {
-                var ws;
-                let Gs;
+        if (!Gr) return console.warn(rr, "not serialized"), null;
+        let tr;
+        tr = mr.hasNode(rr) ? mr.getId(rr) : function(rr, Wr) {
+          if (Wr.comment && rr.type === Er.Comment) return !0;
+          if (rr.type === Er.Element) {
+            if (Wr.script && ("script" === rr.tagName || "link" === rr.tagName && ("preload" === rr.attributes.rel && "script" === rr.attributes.as || "modulepreload" === rr.attributes.rel) || "link" === rr.tagName && "prefetch" === rr.attributes.rel && "string" == typeof rr.attributes.href && "js" === function(rr) {
+                var Wr;
+                let or;
                 try {
-                  Gs = new URL(ss, window.location.href)
-                } catch (ss) {
+                  or = new URL(rr, window.location.href)
+                } catch (rr) {
                   return null
                 }
-                const us = Gs.pathname.match(/\.([0-9a-z]+)(?:$)/i);
-                return null !== (ws = null == us ? void 0 : us[1]) && void 0 !== ws ? ws : null
-              }(ss.attributes.href))) return !0;
-            if (ws.headFavicon && ("link" === ss.tagName && "shortcut icon" === ss.attributes.rel || "meta" === ss.tagName && (GG(ss.attributes.name).match(/^msapplication-tile(image|color)$/) || "application-name" === GG(ss.attributes.name) || ["icon", "apple-touch-icon", "shortcut icon"].includes(GG(ss.attributes.rel))))) return !0;
-            if ("meta" === ss.tagName) {
-              if (ws.headMetaDescKeywords && GG(ss.attributes.name).match(/^description|keywords$/)) return !0;
-              if (ws.headMetaSocial && (GG(ss.attributes.property).match(/^(og|twitter|fb):/) || GG(ss.attributes.name).match(/^(og|twitter):/) || "pinterest" === GG(ss.attributes.name))) return !0;
-              if (ws.headMetaRobots && ["robots", "googlebot", "bingbot"].includes(GG(ss.attributes.name))) return !0;
-              if (ws.headMetaHttpEquiv && void 0 !== ss.attributes["http-equiv"]) return !0;
-              if (ws.headMetaAuthorship && (["author", "generator", "framework", "publisher", "progid"].includes(GG(ss.attributes.name)) || GG(ss.attributes.property).match(/^article:/) || GG(ss.attributes.property).match(/^product:/))) return !0;
-              if (ws.headMetaVerification && ["google-site-verification", "yandex-verification", "csrf-token", "p:domain_verify", "verify-v1", "verification", "shopify-checkout-api-token"].includes(GG(ss.attributes.name))) return !0
+                const mr = or.pathname.match(/\.([0-9a-z]+)(?:$)/i);
+                return null !== (Wr = null == mr ? void 0 : mr[1]) && void 0 !== Wr ? Wr : null
+              }(rr.attributes.href))) return !0;
+            if (Wr.headFavicon && ("link" === rr.tagName && "shortcut icon" === rr.attributes.rel || "meta" === rr.tagName && (jW(rr.attributes.name).match(/^msapplication-tile(image|color)$/) || "application-name" === jW(rr.attributes.name) || ["icon", "apple-touch-icon", "shortcut icon"].includes(jW(rr.attributes.rel))))) return !0;
+            if ("meta" === rr.tagName) {
+              if (Wr.headMetaDescKeywords && jW(rr.attributes.name).match(/^description|keywords$/)) return !0;
+              if (Wr.headMetaSocial && (jW(rr.attributes.property).match(/^(og|twitter|fb):/) || jW(rr.attributes.name).match(/^(og|twitter):/) || "pinterest" === jW(rr.attributes.name))) return !0;
+              if (Wr.headMetaRobots && ["robots", "googlebot", "bingbot"].includes(jW(rr.attributes.name))) return !0;
+              if (Wr.headMetaHttpEquiv && void 0 !== rr.attributes["http-equiv"]) return !0;
+              if (Wr.headMetaAuthorship && (["author", "generator", "framework", "publisher", "progid"].includes(jW(rr.attributes.name)) || jW(rr.attributes.property).match(/^article:/) || jW(rr.attributes.property).match(/^product:/))) return !0;
+              if (Wr.headMetaVerification && ["google-site-verification", "yandex-verification", "csrf-token", "p:domain_verify", "verify-v1", "verification", "shopify-checkout-api-token"].includes(jW(rr.attributes.name))) return !0
             }
           }
           return !1
-        }(ts, Qs) || !hs && ts.type === xs.Text && !ts.isStyle && !ts.textContent.replace(/^\s+|\s+$/gm, "").length ? -2 : Rw();
-        const Vs = Object.assign(ts, {
-          id: Rs
+        }(Gr, Ur) || !cr && Gr.type === Er.Text && !Gr.isStyle && !Gr.textContent.replace(/^\s+|\s+$/gm, "").length ? -2 : GW();
+        const Ir = Object.assign(Gr, {
+          id: tr
         });
-        if (us.add(ss, Vs), -2 === Rs) return null;
-        gs && gs(ss);
-        let Ls = !bs;
-        if (Vs.type === xs.Element) {
-          Ls = Ls && !Vs.needBlock, delete Vs.needBlock;
-          const ws = Os.shadowRoot(ss);
-          ws && bw(ws) && (Vs.isShadowHost = !0)
+        if (mr.add(rr, Ir), -2 === tr) return null;
+        Lr && Lr(rr);
+        let vr = !Rr;
+        if (Ir.type === Er.Element) {
+          vr = vr && !Ir.needBlock, delete Ir.needBlock;
+          const Wr = Ar.shadowRoot(rr);
+          Wr && dW(Wr) && (Ir.isShadowHost = !0)
         }
-        if ((Vs.type === xs.Document || Vs.type === xs.Element) && Ls) {
-          Qs.headWhitespace && Vs.type === xs.Element && "head" === Vs.tagName && (hs = !1);
-          const ws = {
-            doc: Gs,
-            mirror: us,
-            blockClass: ns,
-            blockSelector: cs,
-            needsMask: Ts,
-            maskTextClass: Es,
-            maskTextSelector: Ks,
-            skipChild: bs,
-            inlineStylesheet: os,
-            maskInputOptions: Zs,
-            maskTextFn: Us,
-            maskInputFn: Ps,
-            maskAllElementAttributes: qs,
-            maskAttributeFn: ks,
-            slimDOMOptions: Qs,
-            dataURLOptions: Ms,
-            inlineImages: ls,
-            recordCanvas: Cs,
-            canvasMaskingConfigured: ms,
-            preserveWhiteSpace: hs,
-            onSerialize: gs,
-            onIframeLoad: rs,
-            iframeLoadTimeout: Ds,
-            onIframeListenerRegistered: ys,
-            onStylesheetLoad: Fs,
-            stylesheetLoadTimeout: zs,
-            keepIframeSrcFn: Is,
-            depth: Bs + 1,
-            maxDepth: Hs
+        if ((Ir.type === Er.Document || Ir.type === Er.Element) && vr) {
+          Ur.headWhitespace && Ir.type === Er.Element && "head" === Ir.tagName && (cr = !1);
+          const Wr = {
+            doc: or,
+            mirror: mr,
+            blockClass: xr,
+            blockSelector: Vr,
+            needsMask: hr,
+            maskTextClass: Zr,
+            maskTextSelector: dr,
+            skipChild: Rr,
+            inlineStylesheet: gr,
+            maskInputOptions: Xr,
+            maskTextFn: nr,
+            maskInputFn: Sr,
+            maskAllElementAttributes: Br,
+            maskAttributeFn: Nr,
+            slimDOMOptions: Ur,
+            dataURLOptions: zr,
+            inlineImages: Dr,
+            recordCanvas: pr,
+            canvasMaskingConfigured: Kr,
+            preserveWhiteSpace: cr,
+            onSerialize: Lr,
+            onIframeLoad: lr,
+            iframeLoadTimeout: Qr,
+            onIframeListenerRegistered: Fr,
+            onStylesheetLoad: ar,
+            stylesheetLoadTimeout: Cr,
+            keepIframeSrcFn: fr,
+            depth: Or + 1,
+            maxDepth: kr
           };
-          if (Vs.type === xs.Element && "textarea" === Vs.tagName && void 0 !== Vs.attributes.value);
+          if (Ir.type === Er.Element && "textarea" === Ir.tagName && void 0 !== Ir.attributes.value);
           else
-            for (const Gs of Array.from(Os.childNodes(ss))) {
-              const ss = cG(Gs, ws);
-              ss && Vs.childNodes.push(ss)
+            for (const or of Array.from(Ar.childNodes(rr))) {
+              const rr = oo(or, Wr);
+              rr && Ir.childNodes.push(rr)
             }
-          let es = null;
-          if (Kw(ss) && (es = Os.shadowRoot(ss)))
-            for (const ss of Array.from(Os.childNodes(es))) {
-              const Gs = cG(ss, ws);
-              Gs && (bw(es) && (Gs.isShadow = !0), Vs.childNodes.push(Gs))
+          let wr = null;
+          if (VW(rr) && (wr = Ar.shadowRoot(rr)))
+            for (const rr of Array.from(Ar.childNodes(wr))) {
+              const or = oo(rr, Wr);
+              or && (dW(wr) && (or.isShadow = !0), Ir.childNodes.push(or))
             }
         }
-        const Ys = Os.parentNode(ss);
-        if (Ys && jw(Ys) && bw(Ys) && (Vs.isShadow = !0), Vs.type === xs.Element && "iframe" === Vs.tagName) {
-          const ws = function(ss, ws, Gs) {
-            const us = () => {},
-              ns = ss.contentWindow;
-            if (!ns) return us;
-            let cs;
+        const qr = Ar.parentNode(rr);
+        if (qr && ZW(qr) && dW(qr) && (Ir.isShadow = !0), Ir.type === Er.Element && "iframe" === Ir.tagName) {
+          const Wr = function(rr, Wr, or) {
+            const mr = () => {},
+              xr = rr.contentWindow;
+            if (!xr) return mr;
+            let Vr;
             try {
-              cs = ns.document.readyState
-            } catch (ss) {
-              return us
+              Vr = xr.document.readyState
+            } catch (rr) {
+              return mr
             }
-            const Es = () => ws();
-            if ("complete" !== cs) {
-              let us = !1,
-                ns = null;
-              const cs = () => {
-                  us || (us = !0, null !== ns && (clearTimeout(ns), ns = null), iw(ss, "load", Ks), ss.addEventListener("load", Es), ws())
+            const Zr = () => Wr();
+            if ("complete" !== Vr) {
+              let mr = !1,
+                xr = null;
+              const Vr = () => {
+                  mr || (mr = !0, null !== xr && (clearTimeout(xr), xr = null), yW(rr, "load", dr), rr.addEventListener("load", Zr), Wr())
                 },
-                Ks = () => cs();
-              return ns = setTimeout(cs, Gs), ss.addEventListener("load", Ks), () => {
-                null !== ns && (clearTimeout(ns), ns = null), us ? iw(ss, "load", Es) : (us = !0, iw(ss, "load", Ks))
+                dr = () => Vr();
+              return xr = setTimeout(Vr, or), rr.addEventListener("load", dr), () => {
+                null !== xr && (clearTimeout(xr), xr = null), mr ? yW(rr, "load", Zr) : (mr = !0, yW(rr, "load", dr))
               }
             }
-            const Ks = "about:blank";
-            let bs;
+            const dr = "about:blank";
+            let Rr;
             try {
-              bs = ns.location.href
-            } catch (ss) {
-              return us
+              Rr = xr.location.href
+            } catch (rr) {
+              return mr
             }
-            if (bs !== Ks || ss.src === Ks || "" === ss.src) {
-              const Gs = setTimeout(ws, 0);
-              return ss.addEventListener("load", Es), () => {
-                clearTimeout(Gs), iw(ss, "load", Es)
+            if (Rr !== dr || rr.src === dr || "" === rr.src) {
+              const or = setTimeout(Wr, 0);
+              return rr.addEventListener("load", Zr), () => {
+                clearTimeout(or), yW(rr, "load", Zr)
               }
             }
-            return ss.addEventListener("load", Es), () => {
-              iw(ss, "load", Es)
+            return rr.addEventListener("load", Zr), () => {
+              yW(rr, "load", Zr)
             }
-          }(ss, (() => {
-            const ws = ss.contentDocument;
-            if (ws && rs) {
-              const Gs = cG(ws, {
-                doc: ws,
-                mirror: us,
-                blockClass: ns,
-                blockSelector: cs,
-                needsMask: Ts,
-                maskTextClass: Es,
-                maskTextSelector: Ks,
+          }(rr, (() => {
+            const Wr = rr.contentDocument;
+            if (Wr && lr) {
+              const or = oo(Wr, {
+                doc: Wr,
+                mirror: mr,
+                blockClass: xr,
+                blockSelector: Vr,
+                needsMask: hr,
+                maskTextClass: Zr,
+                maskTextSelector: dr,
                 skipChild: !1,
-                inlineStylesheet: os,
-                maskInputOptions: Zs,
-                maskTextFn: Us,
-                maskInputFn: Ps,
-                maskAllElementAttributes: qs,
-                maskAttributeFn: ks,
-                slimDOMOptions: Qs,
-                dataURLOptions: Ms,
-                inlineImages: ls,
-                recordCanvas: Cs,
-                canvasMaskingConfigured: ms,
-                preserveWhiteSpace: hs,
-                onSerialize: gs,
-                onIframeLoad: rs,
-                iframeLoadTimeout: Ds,
-                onIframeListenerRegistered: ys,
-                onStylesheetLoad: Fs,
-                stylesheetLoadTimeout: zs,
-                keepIframeSrcFn: Is,
-                depth: Bs + 1,
-                maxDepth: Hs
+                inlineStylesheet: gr,
+                maskInputOptions: Xr,
+                maskTextFn: nr,
+                maskInputFn: Sr,
+                maskAllElementAttributes: Br,
+                maskAttributeFn: Nr,
+                slimDOMOptions: Ur,
+                dataURLOptions: zr,
+                inlineImages: Dr,
+                recordCanvas: pr,
+                canvasMaskingConfigured: Kr,
+                preserveWhiteSpace: cr,
+                onSerialize: Lr,
+                onIframeLoad: lr,
+                iframeLoadTimeout: Qr,
+                onIframeListenerRegistered: Fr,
+                onStylesheetLoad: ar,
+                stylesheetLoadTimeout: Cr,
+                keepIframeSrcFn: fr,
+                depth: Or + 1,
+                maxDepth: kr
               });
-              Gs && rs(ss, Gs)
+              or && lr(rr, or)
             }
-          }), Ds);
-          null == ys || ys(ss, ws)
+          }), Qr);
+          null == Fr || Fr(rr, Wr)
         }
-        return Vs.type === xs.Element && "link" === Vs.tagName && Xw(Vs.attributes.rel) && function(ws, bs, xs) {
-          if (sG.has(ws)) return;
-          let ys;
+        return Ir.type === Er.Element && "link" === Ir.tagName && TW(Ir.attributes.rel) && function(Wr, Rr, Er) {
+          if (iW.has(Wr)) return;
+          let Fr;
           try {
-            ys = ws.sheet
-          } catch (ss) {
+            Fr = Wr.sheet
+          } catch (rr) {
             return
           }
-          if (ys) return;
-          const Os = new AbortController;
-          let es = !1;
-          const Ss = () => {
-              if (!es) {
-                es = !0;
+          if (Fr) return;
+          const Ar = new AbortController;
+          let wr = !1;
+          const br = () => {
+              if (!wr) {
+                wr = !0;
                 try {
                   (() => {
-                    if (Fs) {
-                      const ws = cG(ss, {
-                        doc: Gs,
-                        mirror: us,
-                        blockClass: ns,
-                        blockSelector: cs,
-                        needsMask: Ts,
-                        maskTextClass: Es,
-                        maskTextSelector: Ks,
+                    if (ar) {
+                      const Wr = oo(rr, {
+                        doc: or,
+                        mirror: mr,
+                        blockClass: xr,
+                        blockSelector: Vr,
+                        needsMask: hr,
+                        maskTextClass: Zr,
+                        maskTextSelector: dr,
                         skipChild: !1,
-                        inlineStylesheet: os,
-                        maskInputOptions: Zs,
-                        maskTextFn: Us,
-                        maskInputFn: Ps,
-                        maskAllElementAttributes: qs,
-                        maskAttributeFn: ks,
-                        slimDOMOptions: Qs,
-                        dataURLOptions: Ms,
-                        inlineImages: ls,
-                        recordCanvas: Cs,
-                        canvasMaskingConfigured: ms,
-                        preserveWhiteSpace: hs,
-                        onSerialize: gs,
-                        onIframeLoad: rs,
-                        iframeLoadTimeout: Ds,
-                        onStylesheetLoad: Fs,
-                        stylesheetLoadTimeout: zs,
-                        keepIframeSrcFn: Is,
-                        depth: Bs,
-                        maxDepth: Hs
+                        inlineStylesheet: gr,
+                        maskInputOptions: Xr,
+                        maskTextFn: nr,
+                        maskInputFn: Sr,
+                        maskAllElementAttributes: Br,
+                        maskAttributeFn: Nr,
+                        slimDOMOptions: Ur,
+                        dataURLOptions: zr,
+                        inlineImages: Dr,
+                        recordCanvas: pr,
+                        canvasMaskingConfigured: Kr,
+                        preserveWhiteSpace: cr,
+                        onSerialize: Lr,
+                        onIframeLoad: lr,
+                        iframeLoadTimeout: Qr,
+                        onStylesheetLoad: ar,
+                        stylesheetLoadTimeout: Cr,
+                        keepIframeSrcFn: fr,
+                        depth: Or,
+                        maxDepth: kr
                       });
-                      ws && Fs(ss, ws)
+                      Wr && ar(rr, Wr)
                     }
                   })()
                 } finally {
-                  sG.delete(ws), Os.abort()
+                  iW.delete(Wr), Ar.abort()
                 }
               }
             },
-            ts = setTimeout(Ss, xs);
-          Os.signal.addEventListener("abort", (() => clearTimeout(ts)), {
+            Gr = setTimeout(br, Er);
+          Ar.signal.addEventListener("abort", (() => clearTimeout(Gr)), {
             once: !0
-          }), ws.addEventListener("load", Ss, {
-            signal: Os.signal,
+          }), Wr.addEventListener("load", br, {
+            signal: Ar.signal,
             once: !0
-          }), sG.set(ws, Os)
-        }(ss, 0, zs), Vs
+          }), iW.set(Wr, Ar)
+        }(rr, 0, Cr), Ir
       }
 
-      function EG(ss) {
-        return !0 === ss || "all" === ss ? {
+      function mo(rr) {
+        return !0 === rr || "all" === rr ? {
           script: !0,
           comment: !0,
           headFavicon: !0,
@@ -1336,38 +1336,38 @@ export const modules = {
           headMetaRobots: !0,
           headMetaHttpEquiv: !0,
           headMetaVerification: !0,
-          headMetaAuthorship: "all" === ss,
-          headMetaDescKeywords: "all" === ss,
-          headTitleMutations: "all" === ss
-        } : !1 === ss ? {} : ss
+          headMetaAuthorship: "all" === rr,
+          headMetaDescKeywords: "all" === rr,
+          headTitleMutations: "all" === rr
+        } : !1 === rr ? {} : rr
       }
-      var JG = class ss {
+      var xo = class rr {
         constructor() {
-          Jw(this, "parentElement", null), Jw(this, "parentNode", null), Jw(this, "ownerDocument", void 0), Jw(this, "firstChild", null), Jw(this, "lastChild", null), Jw(this, "previousSibling", null), Jw(this, "nextSibling", null), Jw(this, "ELEMENT_NODE", 1), Jw(this, "TEXT_NODE", 3), Jw(this, "nodeType", void 0), Jw(this, "nodeName", void 0), Jw(this, "RRNodeType", void 0)
+          xW(this, "parentElement", null), xW(this, "parentNode", null), xW(this, "ownerDocument", void 0), xW(this, "firstChild", null), xW(this, "lastChild", null), xW(this, "previousSibling", null), xW(this, "nextSibling", null), xW(this, "ELEMENT_NODE", 1), xW(this, "TEXT_NODE", 3), xW(this, "nodeType", void 0), xW(this, "nodeName", void 0), xW(this, "RRNodeType", void 0)
         }
         get childNodes() {
-          const ss = [];
-          let ws = this.firstChild;
-          for (; ws;) ss.push(ws), ws = ws.nextSibling;
-          return ss
+          const rr = [];
+          let Wr = this.firstChild;
+          for (; Wr;) rr.push(Wr), Wr = Wr.nextSibling;
+          return rr
         }
-        contains(ws) {
-          if (!(ws instanceof ss)) return !1;
-          if (ws.ownerDocument !== this.ownerDocument) return !1;
-          if (ws === this) return !0;
-          for (; ws.parentNode;) {
-            if (ws.parentNode === this) return !0;
-            ws = ws.parentNode
+        contains(Wr) {
+          if (!(Wr instanceof rr)) return !1;
+          if (Wr.ownerDocument !== this.ownerDocument) return !1;
+          if (Wr === this) return !0;
+          for (; Wr.parentNode;) {
+            if (Wr.parentNode === this) return !0;
+            Wr = Wr.parentNode
           }
           return !1
         }
-        appendChild(ss) {
+        appendChild(rr) {
           throw new Error("RRDomException: Failed to execute 'appendChild' on 'RRNode': This RRNode type does not support this method.")
         }
-        insertBefore(ss, ws) {
+        insertBefore(rr, Wr) {
           throw new Error("RRDomException: Failed to execute 'insertBefore' on 'RRNode': This RRNode type does not support this method.")
         }
-        removeChild(ss) {
+        removeChild(rr) {
           throw new Error("RRDomException: Failed to execute 'removeChild' on 'RRNode': This RRNode type does not support this method.")
         }
         toString() {
@@ -1375,194 +1375,194 @@ export const modules = {
         }
       };
 
-      function KG(ss, ws) {
-        let Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : document;
-        const us = {
+      function Vo(rr, Wr) {
+        let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : document;
+        const mr = {
           capture: !0,
           passive: !0
         };
-        return Gs.addEventListener(ss, ws, us), () => jG(Gs, ss, ws, us)
+        return or.addEventListener(rr, Wr, mr), () => Zo(or, rr, Wr, mr)
       }
 
-      function jG(ss, ws, Gs, us) {
-        bG((() => {
-          const ns = ss.removeEventListener;
-          "function" == typeof ns && (void 0 !== us ? ns.call(ss, ws, Gs, us) : ns.call(ss, ws, Gs))
+      function Zo(rr, Wr, or, mr) {
+        Ro((() => {
+          const xr = rr.removeEventListener;
+          "function" == typeof xr && (void 0 !== mr ? xr.call(rr, Wr, or, mr) : xr.call(rr, Wr, or))
         }))
       }
 
-      function bG(ss) {
+      function Ro(rr) {
         try {
-          ss()
-        } catch (ss) {
-          if (!(ss instanceof DOMException && "SecurityError" === ss.name)) throw ss
+          rr()
+        } catch (rr) {
+          if (!(rr instanceof DOMException && "SecurityError" === rr.name)) throw rr
         }
       }
 
-      function oG(ss) {
-        ss.forEach((ss => {
-          if ("function" == typeof ss) try {
-            ss()
-          } catch (ss) {}
+      function go(rr) {
+        rr.forEach((rr => {
+          if ("function" == typeof rr) try {
+            rr()
+          } catch (rr) {}
         }))
       }
-      var ZG = "Please stop import mirror directly. Instead of that,\r\nnow you can use replayer.getMirror() to access the mirror instance of a replayer,\r\nor you can use record.mirror to access the mirror instance during recording.",
-        UG = {
+      var Xo = "Please stop import mirror directly. Instead of that,\r\nnow you can use replayer.getMirror() to access the mirror instance of a replayer,\r\nor you can use record.mirror to access the mirror instance during recording.",
+        no = {
           map: {},
-          getId: () => (console.warn(ZG), -1),
-          WEs: () => (console.warn(ZG), null),
+          getId: () => (console.warn(Xo), -1),
+          RH: () => (console.warn(Xo), null),
           removeNodeFromMap() {
-            console.warn(ZG)
+            console.warn(Xo)
           },
-          has: () => (console.warn(ZG), !1),
+          has: () => (console.warn(Xo), !1),
           reset() {
-            console.warn(ZG)
+            console.warn(Xo)
           }
         };
 
-      function PG(ss, ws) {
-        let Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
-          us = null,
-          ns = 0;
+      function So(rr, Wr) {
+        let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
+          mr = null,
+          xr = 0;
         return function() {
-          for (var cs = arguments.length, Es = new Array(cs), Ks = 0; Ks < cs; Ks++) Es[Ks] = arguments[Ks];
-          const bs = Date.now();
-          ns || !1 !== Gs.leading || (ns = bs);
-          const os = ws - (bs - ns),
-            Zs = this;
-          0 >= os || os > ws ? (us && (clearTimeout(us), us = null), ns = bs, ss.apply(Zs, Es)) : us || !1 === Gs.trailing || (us = setTimeout((() => {
-            ns = !1 === Gs.leading ? 0 : Date.now(), us = null, ss.apply(Zs, Es)
-          }), os))
+          for (var Vr = arguments.length, Zr = new Array(Vr), dr = 0; dr < Vr; dr++) Zr[dr] = arguments[dr];
+          const Rr = Date.now();
+          xr || !1 !== or.leading || (xr = Rr);
+          const gr = Wr - (Rr - xr),
+            Xr = this;
+          0 >= gr || gr > Wr ? (mr && (clearTimeout(mr), mr = null), xr = Rr, rr.apply(Xr, Zr)) : mr || !1 === or.trailing || (mr = setTimeout((() => {
+            xr = !1 === or.leading ? 0 : Date.now(), mr = null, rr.apply(Xr, Zr)
+          }), gr))
         }
       }
 
-      function xG(ss, ws, Gs, us) {
-        let ns = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : window;
-        const cs = ns.Object.getOwnPropertyDescriptor(ss, ws),
-          Es = () => xG(ss, ws, cs || {}, !0);
-        if (us) return ns.Object.defineProperty(ss, ws, Gs), Es;
-        const Ks = function(ss) {
-          let ws = "function" == typeof ss.setTimeout ? ss.setTimeout : void 0;
+      function Eo(rr, Wr, or, mr) {
+        let xr = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : window;
+        const Vr = xr.Object.getOwnPropertyDescriptor(rr, Wr),
+          Zr = () => Eo(rr, Wr, Vr || {}, !0);
+        if (mr) return xr.Object.defineProperty(rr, Wr, or), Zr;
+        const dr = function(rr) {
+          let Wr = "function" == typeof rr.setTimeout ? rr.setTimeout : void 0;
           try {
-            var Gs, us;
-            const ns = null === (Gs = ss.Zone) || void 0 === Gs || null === (us = Gs.__symbol__) || void 0 === us ? void 0 : us.call(Gs, "setTimeout"),
-              cs = ns ? ss[ns] : void 0;
-            "function" == typeof cs && (ws = cs)
-          } catch (ss) {}
-          if (!ws) return () => {};
-          const ns = ws;
-          return ws => {
+            var or, mr;
+            const xr = null === (or = rr.Zone) || void 0 === or || null === (mr = or.__symbol__) || void 0 === mr ? void 0 : mr.call(or, "setTimeout"),
+              Vr = xr ? rr[xr] : void 0;
+            "function" == typeof Vr && (Wr = Vr)
+          } catch (rr) {}
+          if (!Wr) return () => {};
+          const xr = Wr;
+          return Wr => {
             try {
-              ns.call(ss, ws, 0)
-            } catch (ss) {}
+              xr.call(rr, Wr, 0)
+            } catch (rr) {}
           }
-        }(ns);
-        return ns.Object.defineProperty(ss, ws, {
-          set(ss) {
-            if (Ks((() => {
+        }(xr);
+        return xr.Object.defineProperty(rr, Wr, {
+          set(rr) {
+            if (dr((() => {
                 try {
-                  Gs.set.call(this, ss)
-                } catch (ss) {}
-              })), cs && cs.set) {
-              if (cs.get) try {
-                cs.get.call(this)
-              } catch (ss) {
+                  or.set.call(this, rr)
+                } catch (rr) {}
+              })), Vr && Vr.set) {
+              if (Vr.get) try {
+                Vr.get.call(this)
+              } catch (rr) {
                 return
               }
-              cs.set.call(this, ss)
+              Vr.set.call(this, rr)
             }
           }
-        }), Es
+        }), Zr
       }
-      "undefined" != typeof window && window.Proxy && window.Reflect && (UG = new Proxy(UG, {
-        get: (ss, ws, Gs) => ("map" === ws && console.warn(ZG), Reflect.get(ss, ws, Gs))
+      "undefined" != typeof window && window.Proxy && window.Reflect && (no = new Proxy(no, {
+        get: (rr, Wr, or) => ("map" === Wr && console.warn(Xo), Reflect.get(rr, Wr, or))
       }));
-      var qG = Date.now;
+      var Bo = Date.now;
 
-      function kG(ss) {
-        var ws, Gs, us, ns;
-        const cs = ss.document;
+      function No(rr) {
+        var Wr, or, mr, xr;
+        const Vr = rr.document;
         return {
-          left: cs.scrollingElement ? cs.scrollingElement.scrollLeft : void 0 !== ss.pageXOffset ? ss.pageXOffset : cs.documentElement.scrollLeft || (null == cs ? void 0 : cs.body) && (null === (ws = Os.parentElement(cs.body)) || void 0 === ws ? void 0 : ws.scrollLeft) || (null == cs || null === (Gs = cs.body) || void 0 === Gs ? void 0 : Gs.scrollLeft) || 0,
-          top: cs.scrollingElement ? cs.scrollingElement.scrollTop : void 0 !== ss.pageYOffset ? ss.pageYOffset : (null == cs ? void 0 : cs.documentElement.scrollTop) || (null == cs ? void 0 : cs.body) && (null === (us = Os.parentElement(cs.body)) || void 0 === us ? void 0 : us.scrollTop) || (null == cs || null === (ns = cs.body) || void 0 === ns ? void 0 : ns.scrollTop) || 0
+          left: Vr.scrollingElement ? Vr.scrollingElement.scrollLeft : void 0 !== rr.pageXOffset ? rr.pageXOffset : Vr.documentElement.scrollLeft || (null == Vr ? void 0 : Vr.body) && (null === (Wr = Ar.parentElement(Vr.body)) || void 0 === Wr ? void 0 : Wr.scrollLeft) || (null == Vr || null === (or = Vr.body) || void 0 === or ? void 0 : or.scrollLeft) || 0,
+          top: Vr.scrollingElement ? Vr.scrollingElement.scrollTop : void 0 !== rr.pageYOffset ? rr.pageYOffset : (null == Vr ? void 0 : Vr.documentElement.scrollTop) || (null == Vr ? void 0 : Vr.body) && (null === (mr = Ar.parentElement(Vr.body)) || void 0 === mr ? void 0 : mr.scrollTop) || (null == Vr || null === (xr = Vr.body) || void 0 === xr ? void 0 : xr.scrollTop) || 0
         }
       }
 
-      function QG() {
+      function Uo() {
         return window.innerHeight || document.documentElement && document.documentElement.clientHeight || document.body && document.body.clientHeight
       }
 
-      function MG() {
+      function zo() {
         return window.innerWidth || document.documentElement && document.documentElement.clientWidth || document.body && document.body.clientWidth
       }
 
-      function lG(ss) {
-        return ss ? ss.nodeType === ss.ELEMENT_NODE ? ss : Os.parentElement(ss) : null
+      function Do(rr) {
+        return rr ? rr.nodeType === rr.ELEMENT_NODE ? rr : Ar.parentElement(rr) : null
       }
 
-      function CG(ss, ws, Gs, us) {
-        if (!ss) return !1;
-        const ns = lG(ss);
-        if (!ns) return !1;
+      function po(rr, Wr, or, mr) {
+        if (!rr) return !1;
+        const xr = Do(rr);
+        if (!xr) return !1;
         try {
-          if ("string" == typeof ws) {
-            if (ns.classList.contains(ws)) return !0;
-            if (us && null !== ns.closest("." + ws)) return !0
-          } else if (Aw(ns, ws, us)) return !0
-        } catch (ss) {}
-        if (Gs) {
-          if (ns.matches(Gs)) return !0;
-          if (us && null !== ns.closest(Gs)) return !0
+          if ("string" == typeof Wr) {
+            if (xr.classList.contains(Wr)) return !0;
+            if (mr && null !== xr.closest("." + Wr)) return !0
+          } else if (YW(xr, Wr, mr)) return !0
+        } catch (rr) {}
+        if (or) {
+          if (xr.matches(or)) return !0;
+          if (mr && null !== xr.closest(or)) return !0
         }
         return !1
       }
 
-      function mG(ss, ws, Gs) {
-        return !("TITLE" !== ss.tagName || !Gs.headTitleMutations) || -2 === ws.getId(ss)
+      function Ko(rr, Wr, or) {
+        return !("TITLE" !== rr.tagName || !or.headTitleMutations) || -2 === Wr.getId(rr)
       }
 
-      function gG(ss, ws) {
-        if (jw(ss)) return !1;
-        const Gs = ws.getId(ss);
-        if (!ws.has(Gs)) return !0;
-        const us = Os.parentNode(ss);
-        return (!us || us.nodeType !== ss.DOCUMENT_NODE) && (!us || gG(us, ws))
+      function Lo(rr, Wr) {
+        if (ZW(rr)) return !1;
+        const or = Wr.getId(rr);
+        if (!Wr.has(or)) return !0;
+        const mr = Ar.parentNode(rr);
+        return (!mr || mr.nodeType !== rr.DOCUMENT_NODE) && (!mr || Lo(mr, Wr))
       }
 
-      function rG(ss) {
-        return Boolean(ss.changedTouches)
+      function Qo(rr) {
+        return Boolean(rr.changedTouches)
       }
 
-      function DG(ss, ws) {
-        return Boolean("IFRAME" === ss.nodeName && ws.getMeta(ss))
+      function Fo(rr, Wr) {
+        return Boolean("IFRAME" === rr.nodeName && Wr.getMeta(rr))
       }
 
-      function yG(ss, ws) {
-        return Boolean("LINK" === ss.nodeName && ss.nodeType === ss.ELEMENT_NODE && ss.getAttribute && "stylesheet" === ss.getAttribute("rel") && ws.getMeta(ss))
+      function ao(rr, Wr) {
+        return Boolean("LINK" === rr.nodeName && rr.nodeType === rr.ELEMENT_NODE && rr.getAttribute && "stylesheet" === rr.getAttribute("rel") && Wr.getMeta(rr))
       }
 
-      function FG(ss) {
-        return !!ss && (ss instanceof JG && "shadowRoot" in ss ? Boolean(ss.shadowRoot) : Boolean(Os.shadowRoot(ss)))
+      function Co(rr) {
+        return !!rr && (rr instanceof xo && "shadowRoot" in rr ? Boolean(rr.shadowRoot) : Boolean(Ar.shadowRoot(rr)))
       }
-      /[1-9][0-9]{12}/.test(Date.now().toString()) || (qG = () => (new Date).getTime());
-      var zG = class {
+      /[1-9][0-9]{12}/.test(Date.now().toString()) || (Bo = () => (new Date).getTime());
+      var Ao = class {
         constructor() {
-          Jw(this, "id", 1), Jw(this, "styleIDMap", new WeakMap), Jw(this, "idStyleMap", new Map)
+          xW(this, "id", 1), xW(this, "styleIDMap", new WeakMap), xW(this, "idStyleMap", new Map)
         }
-        getId(ss) {
-          var ws;
-          return null !== (ws = this.styleIDMap.get(ss)) && void 0 !== ws ? ws : -1
+        getId(rr) {
+          var Wr;
+          return null !== (Wr = this.styleIDMap.get(rr)) && void 0 !== Wr ? Wr : -1
         }
-        has(ss) {
-          return this.styleIDMap.has(ss)
+        has(rr) {
+          return this.styleIDMap.has(rr)
         }
-        add(ss, ws) {
-          if (this.has(ss)) return this.getId(ss);
-          let Gs;
-          return Gs = void 0 === ws ? this.id++ : ws, this.styleIDMap.set(ss, Gs), this.idStyleMap.set(Gs, ss), Gs
+        add(rr, Wr) {
+          if (this.has(rr)) return this.getId(rr);
+          let or;
+          return or = void 0 === Wr ? this.id++ : Wr, this.styleIDMap.set(rr, or), this.idStyleMap.set(or, rr), or
         }
-        getStyle(ss) {
-          return this.idStyleMap.get(ss) || null
+        getStyle(rr) {
+          return this.idStyleMap.get(rr) || null
         }
         reset() {
           this.styleIDMap = new WeakMap, this.idStyleMap = new Map, this.id = 1
@@ -1572,97 +1572,97 @@ export const modules = {
         }
       };
 
-      function OG(ss) {
-        var ws;
-        let Gs = null;
-        return "getRootNode" in ss && (null === (ws = Os.getRootNode(ss)) || void 0 === ws ? void 0 : ws.nodeType) === Node.DOCUMENT_FRAGMENT_NODE && Os.host(Os.getRootNode(ss)) && (Gs = Os.host(Os.getRootNode(ss))), Gs
+      function fo(rr) {
+        var Wr;
+        let or = null;
+        return "getRootNode" in rr && (null === (Wr = Ar.getRootNode(rr)) || void 0 === Wr ? void 0 : Wr.nodeType) === Node.DOCUMENT_FRAGMENT_NODE && Ar.host(Ar.getRootNode(rr)) && (or = Ar.host(Ar.getRootNode(rr))), or
       }
 
-      function IG(ss) {
-        const ws = ss.ownerDocument;
-        if (!ws) return !1;
-        if (Os.contains(ws, ss)) return !0;
-        const Gs = Os.isConnected(ss);
-        return "boolean" == typeof Gs ? Gs : function(ss) {
-          const ws = ss.ownerDocument;
-          if (!ws) return !1;
-          const Gs = function(ss) {
-            let ws, Gs = ss;
-            for (; ws = OG(Gs);) Gs = ws;
-            return Gs
-          }(ss);
-          return Os.contains(ws, Gs)
-        }(ss)
+      function wo(rr) {
+        const Wr = rr.ownerDocument;
+        if (!Wr) return !1;
+        if (Ar.contains(Wr, rr)) return !0;
+        const or = Ar.isConnected(rr);
+        return "boolean" == typeof or ? or : function(rr) {
+          const Wr = rr.ownerDocument;
+          if (!Wr) return !1;
+          const or = function(rr) {
+            let Wr, or = rr;
+            for (; Wr = fo(or);) or = Wr;
+            return or
+          }(rr);
+          return Ar.contains(Wr, or)
+        }(rr)
       }
 
-      function eG(ss) {
-        return "__ln" in ss
+      function Oo(rr) {
+        return "__ln" in rr
       }
-      var BG, HG = class {
+      var ko, ho = class {
           constructor() {
-            Jw(this, "length", 0), Jw(this, "head", null), Jw(this, "tail", null)
+            xW(this, "length", 0), xW(this, "head", null), xW(this, "tail", null)
           }
-          get(ss) {
-            if (ss >= this.length) throw new Error("Position outside of list range");
-            let ws = this.head;
-            for (let Gs = 0; ss > Gs; Gs++) ws = (null == ws ? void 0 : ws.next) || null;
-            return ws
+          get(rr) {
+            if (rr >= this.length) throw new Error("Position outside of list range");
+            let Wr = this.head;
+            for (let or = 0; rr > or; or++) Wr = (null == Wr ? void 0 : Wr.next) || null;
+            return Wr
           }
-          addNode(ss) {
-            const ws = {
-              value: ss,
+          addNode(rr) {
+            const Wr = {
+              value: rr,
               previous: null,
               next: null
             };
-            if (ss.__ln = ws, ss.previousSibling && eG(ss.previousSibling)) {
-              const Gs = ss.previousSibling.__ln.next;
-              ws.next = Gs, ws.previous = ss.previousSibling.__ln, ss.previousSibling.__ln.next = ws, Gs && (Gs.previous = ws)
-            } else if (ss.nextSibling && eG(ss.nextSibling) && ss.nextSibling.__ln.previous) {
-              const Gs = ss.nextSibling.__ln.previous;
-              ws.previous = Gs, ws.next = ss.nextSibling.__ln, ss.nextSibling.__ln.previous = ws, Gs && (Gs.next = ws)
-            } else this.head && (this.head.previous = ws), ws.next = this.head, this.head = ws;
-            null === ws.next && (this.tail = ws), this.length++
+            if (rr.__ln = Wr, rr.previousSibling && Oo(rr.previousSibling)) {
+              const or = rr.previousSibling.__ln.next;
+              Wr.next = or, Wr.previous = rr.previousSibling.__ln, rr.previousSibling.__ln.next = Wr, or && (or.previous = Wr)
+            } else if (rr.nextSibling && Oo(rr.nextSibling) && rr.nextSibling.__ln.previous) {
+              const or = rr.nextSibling.__ln.previous;
+              Wr.previous = or, Wr.next = rr.nextSibling.__ln, rr.nextSibling.__ln.previous = Wr, or && (or.next = Wr)
+            } else this.head && (this.head.previous = Wr), Wr.next = this.head, this.head = Wr;
+            null === Wr.next && (this.tail = Wr), this.length++
           }
-          removeNode(ss) {
-            const ws = ss.__ln;
-            this.head && (ws.previous ? (ws.previous.next = ws.next, ws.next ? ws.next.previous = ws.previous : this.tail = ws.previous) : (this.head = ws.next, this.head ? this.head.previous = null : this.tail = null), ss.__ln && delete ss.__ln, this.length--)
+          removeNode(rr) {
+            const Wr = rr.__ln;
+            this.head && (Wr.previous ? (Wr.previous.next = Wr.next, Wr.next ? Wr.next.previous = Wr.previous : this.tail = Wr.previous) : (this.head = Wr.next, this.head ? this.head.previous = null : this.tail = null), rr.__ln && delete rr.__ln, this.length--)
           }
         },
-        TG = (ss, ws) => `${ss}@${ws}`,
-        hG = class {
+        co = (rr, Wr) => `${rr}@${Wr}`,
+        bo = class {
           constructor() {
-            Jw(this, "frozen", !1), Jw(this, "locked", !1), Jw(this, "texts", []), Jw(this, "attributes", []), Jw(this, "attributeMap", new WeakMap), Jw(this, "generatedAttributes", new WeakMap), Jw(this, "removes", []), Jw(this, "mapRemoves", new Set), Jw(this, "movedMap", {}), Jw(this, "addedSet", new Set), Jw(this, "movedSet", new Set), Jw(this, "droppedSet", new Set), Jw(this, "removesSubTreeCache", new Set), Jw(this, "mutationCb", void 0), Jw(this, "blockClass", void 0), Jw(this, "blockSelector", void 0), Jw(this, "maskTextClass", void 0), Jw(this, "maskTextSelector", void 0), Jw(this, "inlineStylesheet", void 0), Jw(this, "maskInputOptions", void 0), Jw(this, "maskTextFn", void 0), Jw(this, "maskInputFn", void 0), Jw(this, "maskAllElementAttributes", void 0), Jw(this, "maskAttributeFn", void 0), Jw(this, "keepIframeSrcFn", void 0), Jw(this, "recordCanvas", void 0), Jw(this, "canvasMaskingConfigured", void 0), Jw(this, "inlineImages", void 0), Jw(this, "slimDOMOptions", void 0), Jw(this, "dataURLOptions", void 0), Jw(this, "doc", void 0), Jw(this, "mirror", void 0), Jw(this, "iframeManager", void 0), Jw(this, "stylesheetManager", void 0), Jw(this, "shadowDomManager", void 0), Jw(this, "canvasManager", void 0), Jw(this, "processedNodeManager", void 0), Jw(this, "unattachedDoc", void 0), Jw(this, "canvasManagerReleased", !1), Jw(this, "processMutations", (ss => {
-              ss.forEach(this.processMutation), this.emit()
-            })), Jw(this, "emit", (() => {
+            xW(this, "frozen", !1), xW(this, "locked", !1), xW(this, "texts", []), xW(this, "attributes", []), xW(this, "attributeMap", new WeakMap), xW(this, "generatedAttributes", new WeakMap), xW(this, "removes", []), xW(this, "mapRemoves", new Set), xW(this, "movedMap", {}), xW(this, "addedSet", new Set), xW(this, "movedSet", new Set), xW(this, "droppedSet", new Set), xW(this, "removesSubTreeCache", new Set), xW(this, "mutationCb", void 0), xW(this, "blockClass", void 0), xW(this, "blockSelector", void 0), xW(this, "maskTextClass", void 0), xW(this, "maskTextSelector", void 0), xW(this, "inlineStylesheet", void 0), xW(this, "maskInputOptions", void 0), xW(this, "maskTextFn", void 0), xW(this, "maskInputFn", void 0), xW(this, "maskAllElementAttributes", void 0), xW(this, "maskAttributeFn", void 0), xW(this, "keepIframeSrcFn", void 0), xW(this, "recordCanvas", void 0), xW(this, "canvasMaskingConfigured", void 0), xW(this, "inlineImages", void 0), xW(this, "slimDOMOptions", void 0), xW(this, "dataURLOptions", void 0), xW(this, "doc", void 0), xW(this, "mirror", void 0), xW(this, "iframeManager", void 0), xW(this, "stylesheetManager", void 0), xW(this, "shadowDomManager", void 0), xW(this, "canvasManager", void 0), xW(this, "processedNodeManager", void 0), xW(this, "unattachedDoc", void 0), xW(this, "canvasManagerReleased", !1), xW(this, "processMutations", (rr => {
+              rr.forEach(this.processMutation), this.emit()
+            })), xW(this, "emit", (() => {
               if (this.frozen || this.locked) return;
-              const ss = Is(),
-                ws = Ts();
+              const rr = fr(),
+                Wr = hr();
               try {
                 this.processBufferedMutations()
               } finally {
-                Gs = Is() - ss, us = ws, Ss > 0 || hs(Gs, null != us ? us : es) || Gs > as.slowestBatchMs && (as.slowestBatchMs = Gs)
+                or = fr() - rr, mr = Wr, br > 0 || cr(or, null != mr ? mr : wr) || or > Hr.slowestBatchMs && (Hr.slowestBatchMs = or)
               }
-              var Gs, us
-            })), Jw(this, "processBufferedMutations", (() => {
-              const ss = [],
-                ws = new Set,
-                Gs = new HG,
-                us = ss => {
-                  let ws = ss,
-                    Gs = -2;
-                  for (; - 2 === Gs;) ws = ws && ws.nextSibling, Gs = ws && this.mirror.getId(ws);
-                  return Gs
+              var or, mr
+            })), xW(this, "processBufferedMutations", (() => {
+              const rr = [],
+                Wr = new Set,
+                or = new ho,
+                mr = rr => {
+                  let Wr = rr,
+                    or = -2;
+                  for (; - 2 === or;) Wr = Wr && Wr.nextSibling, or = Wr && this.mirror.getId(Wr);
+                  return or
                 };
-              let ns;
-              const cs = cs => {
-                var Es;
-                const Ks = Os.parentNode(cs);
-                if (!Ks || !IG(cs) || "TEXTAREA" === Ks.tagName) return;
-                if (this.isBlockedAtEmission(Ks)) return;
-                const bs = jw(Ks) ? this.mirror.getId(OG(cs)) : this.mirror.getId(Ks),
-                  os = us(cs);
-                if (-1 === bs || -1 === os) return Gs.addNode(cs);
-                null !== (Es = ns) && void 0 !== Es || (ns = {
+              let xr;
+              const Vr = Vr => {
+                var Zr;
+                const dr = Ar.parentNode(Vr);
+                if (!dr || !wo(Vr) || "TEXTAREA" === dr.tagName) return;
+                if (this.isBlockedAtEmission(dr)) return;
+                const Rr = ZW(dr) ? this.mirror.getId(fo(Vr)) : this.mirror.getId(dr),
+                  gr = mr(Vr);
+                if (-1 === Rr || -1 === gr) return or.addNode(Vr);
+                null !== (Zr = xr) && void 0 !== Zr || (xr = {
                   doc: this.doc,
                   mirror: this.mirror,
                   blockClass: this.blockClass,
@@ -1682,52 +1682,52 @@ export const modules = {
                   recordCanvas: this.recordCanvas,
                   canvasMaskingConfigured: this.canvasMaskingConfigured,
                   inlineImages: this.inlineImages,
-                  onSerialize: ss => {
-                    DG(ss, this.mirror) && this.iframeManager.addIframe(ss), yG(ss, this.mirror) && this.stylesheetManager.trackLinkElement(ss), FG(ss) && !CG(ss, this.blockClass, this.blockSelector, !0) && this.shadowDomManager.addShadowRoot(Os.shadowRoot(ss), this.doc)
+                  onSerialize: rr => {
+                    Fo(rr, this.mirror) && this.iframeManager.addIframe(rr), ao(rr, this.mirror) && this.stylesheetManager.trackLinkElement(rr), Co(rr) && !po(rr, this.blockClass, this.blockSelector, !0) && this.shadowDomManager.addShadowRoot(Ar.shadowRoot(rr), this.doc)
                   },
-                  onIframeLoad: (ss, ws) => {
-                    this.iframeManager.attachIframe(ss, ws), this.shadowDomManager.observeAttachShadow(ss)
+                  onIframeLoad: (rr, Wr) => {
+                    this.iframeManager.attachIframe(rr, Wr), this.shadowDomManager.observeAttachShadow(rr)
                   },
-                  onIframeListenerRegistered: (ss, ws) => {
-                    this.iframeManager.registerLoadListenerDisposer(ss, ws)
+                  onIframeListenerRegistered: (rr, Wr) => {
+                    this.iframeManager.registerLoadListenerDisposer(rr, Wr)
                   },
-                  onStylesheetLoad: (ss, ws) => {
-                    this.stylesheetManager.attachLinkElement(ss, ws)
+                  onStylesheetLoad: (rr, Wr) => {
+                    this.stylesheetManager.attachLinkElement(rr, Wr)
                   }
                 });
-                const Zs = cG(cs, ns);
-                Zs && (ss.push({
-                  parentId: bs,
-                  nextId: os,
-                  node: Zs
-                }), ws.add(Zs.id))
+                const Xr = oo(Vr, xr);
+                Xr && (rr.push({
+                  parentId: Rr,
+                  nextId: gr,
+                  node: Xr
+                }), Wr.add(Xr.id))
               };
-              for (const bs of this.mapRemoves) this.mapRemoves.delete(bs), this.mirror.removeNodeFromMap(bs);
-              for (const bs of this.movedSet) tG(this.removesSubTreeCache, bs) && !this.movedSet.has(Os.parentNode(bs)) || cs(bs);
-              for (const bs of this.addedSet) RG(this.droppedSet, bs) || tG(this.removesSubTreeCache, bs) ? RG(this.movedSet, bs) ? cs(bs) : this.droppedSet.add(bs) : cs(bs);
-              let Es = null;
-              for (; Gs.length;) {
-                let ss = null;
-                if (Es) {
-                  const ws = this.mirror.getId(Os.parentNode(Es.value)),
-                    Gs = us(Es.value); - 1 !== ws && -1 !== Gs && (ss = Es)
+              for (const Rr of this.mapRemoves) this.mapRemoves.delete(Rr), this.mirror.removeNodeFromMap(Rr);
+              for (const Rr of this.movedSet) to(this.removesSubTreeCache, Rr) && !this.movedSet.has(Ar.parentNode(Rr)) || Vr(Rr);
+              for (const Rr of this.addedSet) eo(this.droppedSet, Rr) || to(this.removesSubTreeCache, Rr) ? eo(this.movedSet, Rr) ? Vr(Rr) : this.droppedSet.add(Rr) : Vr(Rr);
+              let Zr = null;
+              for (; or.length;) {
+                let rr = null;
+                if (Zr) {
+                  const Wr = this.mirror.getId(Ar.parentNode(Zr.value)),
+                    or = mr(Zr.value); - 1 !== Wr && -1 !== or && (rr = Zr)
                 }
-                if (!ss) {
-                  let ws = Gs.tail;
-                  for (; ws;) {
-                    const Gs = ws;
-                    if (ws = ws.previous, Gs) {
-                      const ws = this.mirror.getId(Os.parentNode(Gs.value));
-                      if (-1 === us(Gs.value)) continue;
-                      if (-1 !== ws) {
-                        ss = Gs;
+                if (!rr) {
+                  let Wr = or.tail;
+                  for (; Wr;) {
+                    const or = Wr;
+                    if (Wr = Wr.previous, or) {
+                      const Wr = this.mirror.getId(Ar.parentNode(or.value));
+                      if (-1 === mr(or.value)) continue;
+                      if (-1 !== Wr) {
+                        rr = or;
                         break
                       } {
-                        const ws = Os.parentNode(Gs.value);
-                        if (ws && ws.nodeType === Node.DOCUMENT_FRAGMENT_NODE) {
-                          const us = Os.host(ws);
-                          if (-1 !== this.mirror.getId(us)) {
-                            ss = Gs;
+                        const Wr = Ar.parentNode(or.value);
+                        if (Wr && Wr.nodeType === Node.DOCUMENT_FRAGMENT_NODE) {
+                          const mr = Ar.host(Wr);
+                          if (-1 !== this.mirror.getId(mr)) {
+                            rr = or;
                             break
                           }
                         }
@@ -1735,186 +1735,186 @@ export const modules = {
                     }
                   }
                 }
-                if (!ss) {
-                  for (; Gs.head;) Gs.removeNode(Gs.head.value);
+                if (!rr) {
+                  for (; or.head;) or.removeNode(or.head.value);
                   break
                 }
-                Es = ss.previous, Gs.removeNode(ss.value), cs(ss.value)
+                Zr = rr.previous, or.removeNode(rr.value), Vr(rr.value)
               }
-              const Ks = {
-                texts: this.texts.filter((ss => !this.isBlockedAtEmission(ss.node))).map((ss => {
-                  const ws = ss.node,
-                    Gs = Os.parentNode(ws);
-                  return Gs && "TEXTAREA" === Gs.tagName && this.genTextAreaValueMutation(Gs), {
-                    id: this.mirror.getId(ws),
-                    value: ss.value
+              const dr = {
+                texts: this.texts.filter((rr => !this.isBlockedAtEmission(rr.node))).map((rr => {
+                  const Wr = rr.node,
+                    or = Ar.parentNode(Wr);
+                  return or && "TEXTAREA" === or.tagName && this.genTextAreaValueMutation(or), {
+                    id: this.mirror.getId(Wr),
+                    value: rr.value
                   }
-                })).filter((ss => !ws.has(ss.id))).filter((ss => this.mirror.has(ss.id))),
-                attributes: this.attributes.filter((ss => !this.isBlockedAtEmission(ss.node))).map((ss => {
+                })).filter((rr => !Wr.has(rr.id))).filter((rr => this.mirror.has(rr.id))),
+                attributes: this.attributes.filter((rr => !this.isBlockedAtEmission(rr.node))).map((rr => {
                   const {
-                    attributes: ws
-                  } = ss;
-                  if (!this.maskAllElementAttributes && !this.maskAttributeFn && "string" == typeof ws.style) {
-                    const Gs = JSON.stringify(ss.styleDiff),
-                      us = JSON.stringify(ss._unchangedStyles);
-                    ws.style.length > Gs.length && (Gs + us).split("var(").length === ws.style.split("var(").length && (ws.style = ss.styleDiff)
+                    attributes: Wr
+                  } = rr;
+                  if (!this.maskAllElementAttributes && !this.maskAttributeFn && "string" == typeof Wr.style) {
+                    const or = JSON.stringify(rr.styleDiff),
+                      mr = JSON.stringify(rr._unchangedStyles);
+                    Wr.style.length > or.length && (or + mr).split("var(").length === Wr.style.split("var(").length && (Wr.style = rr.styleDiff)
                   }
                   if (this.maskAllElementAttributes || this.maskAttributeFn)
-                    for (const [us, ns] of Object.entries(ws))
-                      if ("string" == typeof ns || null === ns) {
-                        var Gs;
-                        ws[us] = Dw({
-                          element: ss.node,
-                          name: us,
-                          value: ns,
+                    for (const [mr, xr] of Object.entries(Wr))
+                      if ("string" == typeof xr || null === xr) {
+                        var or;
+                        Wr[mr] = lW({
+                          element: rr.node,
+                          name: mr,
+                          value: xr,
                           maskAllElementAttributes: this.maskAllElementAttributes,
                           maskAttributeFn: this.maskAttributeFn,
-                          isGenerated: null === (Gs = this.generatedAttributes.get(ss.node)) || void 0 === Gs ? void 0 : Gs.has(us)
+                          isGenerated: null === (or = this.generatedAttributes.get(rr.node)) || void 0 === or ? void 0 : or.has(mr)
                         })
                       } return {
-                    id: this.mirror.getId(ss.node),
-                    attributes: ws
+                    id: this.mirror.getId(rr.node),
+                    attributes: Wr
                   }
-                })).filter((ss => !ws.has(ss.id))).filter((ss => this.mirror.has(ss.id))),
+                })).filter((rr => !Wr.has(rr.id))).filter((rr => this.mirror.has(rr.id))),
                 removes: this.removes,
-                adds: ss
+                adds: rr
               };
-              this.texts = [], this.attributes = [], this.attributeMap = new WeakMap, this.generatedAttributes = new WeakMap, this.removes = [], this.addedSet = new Set, this.movedSet = new Set, this.droppedSet = new Set, this.removesSubTreeCache = new Set, this.movedMap = {}, (Ks.texts.length || Ks.attributes.length || Ks.removes.length || Ks.adds.length) && this.mutationCb(Ks)
-            })), Jw(this, "bufferBelongsToIframe", (ss => this.doc === ss.contentDocument)), Jw(this, "genTextAreaValueMutation", (ss => {
-              let ws = this.attributeMap.get(ss);
-              ws || (ws = {
-                node: ss,
+              this.texts = [], this.attributes = [], this.attributeMap = new WeakMap, this.generatedAttributes = new WeakMap, this.removes = [], this.addedSet = new Set, this.movedSet = new Set, this.droppedSet = new Set, this.removesSubTreeCache = new Set, this.movedMap = {}, (dr.texts.length || dr.attributes.length || dr.removes.length || dr.adds.length) && this.mutationCb(dr)
+            })), xW(this, "bufferBelongsToIframe", (rr => this.doc === rr.contentDocument)), xW(this, "genTextAreaValueMutation", (rr => {
+              let Wr = this.attributeMap.get(rr);
+              Wr || (Wr = {
+                node: rr,
                 attributes: {},
                 styleDiff: {},
                 _unchangedStyles: {}
-              }, this.attributes.push(ws), this.attributeMap.set(ss, ws));
-              const Gs = Array.from(Os.childNodes(ss), (ss => Os.textContent(ss) || "")).join("");
-              ws.attributes.value = mw({
-                element: ss,
+              }, this.attributes.push(Wr), this.attributeMap.set(rr, Wr));
+              const or = Array.from(Ar.childNodes(rr), (rr => Ar.textContent(rr) || "")).join("");
+              Wr.attributes.value = pW({
+                element: rr,
                 maskInputOptions: this.maskInputOptions,
-                tagName: ss.tagName,
-                type: Fw(ss),
-                value: Gs,
+                tagName: rr.tagName,
+                type: FW(rr),
+                value: or,
                 maskInputFn: this.maskInputFn
               })
-            })), Jw(this, "processMutation", (ss => {
-              if (!mG(ss.target, this.mirror, this.slimDOMOptions)) switch (ss.type) {
+            })), xW(this, "processMutation", (rr => {
+              if (!Ko(rr.target, this.mirror, this.slimDOMOptions)) switch (rr.type) {
                 case "characterData": {
-                  const ws = Os.textContent(ss.target);
-                  CG(ss.target, this.blockClass, this.blockSelector, !1) || ws === ss.oldValue || this.texts.push({
-                    value: dw(ss.target, this.maskTextClass, this.maskTextSelector, !0) && ws ? this.maskTextFn ? this.maskTextFn(ws, lG(ss.target)) : ws.replace(/[\S]/g, "*") : ws,
-                    node: ss.target
+                  const Wr = Ar.textContent(rr.target);
+                  po(rr.target, this.blockClass, this.blockSelector, !1) || Wr === rr.oldValue || this.texts.push({
+                    value: sW(rr.target, this.maskTextClass, this.maskTextSelector, !0) && Wr ? this.maskTextFn ? this.maskTextFn(Wr, Do(rr.target)) : Wr.replace(/[\S]/g, "*") : Wr,
+                    node: rr.target
                   });
                   break
                 }
                 case "attributes": {
-                  var ws;
-                  const us = ss.target,
-                    ns = gw(us.tagName),
-                    cs = ss.attributeName,
-                    Es = null !== (ws = ss.attributeNamespace) && void 0 !== ws ? ws : null;
-                  let Ks = function(ss, ws, Gs) {
-                      if (!Gs) return ws;
-                      const us = ss.getAttributeNodeNS(Gs, ws);
-                      if (us) return us.name;
-                      if ("http://www.w3.org/1999/xlink" === Gs) return `xlink:${ws}`;
-                      if ("http://www.w3.org/XML/1998/namespace" === Gs) return `xml:${ws}`;
-                      if ("http://www.w3.org/2000/xmlns/" === Gs) return "xmlns" === ws ? ws : `xmlns:${ws}`;
-                      const ns = ss.lookupPrefix(Gs);
-                      return ns ? `${ns}:${ws}` : ws
-                    }(us, cs, Es),
-                    bs = Es ? us.getAttributeNS(Es, cs) : ss.target.getAttribute(cs);
-                  if ("value" === Ks) {
-                    const ss = us,
-                      ws = Fw(ss);
-                    bs = mw({
-                      element: ss,
+                  var Wr;
+                  const mr = rr.target,
+                    xr = KW(mr.tagName),
+                    Vr = rr.attributeName,
+                    Zr = null !== (Wr = rr.attributeNamespace) && void 0 !== Wr ? Wr : null;
+                  let dr = function(rr, Wr, or) {
+                      if (!or) return Wr;
+                      const mr = rr.getAttributeNodeNS(or, Wr);
+                      if (mr) return mr.name;
+                      if ("http://www.w3.org/1999/xlink" === or) return `xlink:${Wr}`;
+                      if ("http://www.w3.org/XML/1998/namespace" === or) return `xml:${Wr}`;
+                      if ("http://www.w3.org/2000/xmlns/" === or) return "xmlns" === Wr ? Wr : `xmlns:${Wr}`;
+                      const xr = rr.lookupPrefix(or);
+                      return xr ? `${xr}:${Wr}` : Wr
+                    }(mr, Vr, Zr),
+                    Rr = Zr ? mr.getAttributeNS(Zr, Vr) : rr.target.getAttribute(Vr);
+                  if ("value" === dr) {
+                    const rr = mr,
+                      Wr = FW(rr);
+                    Rr = pW({
+                      element: rr,
                       maskInputOptions: this.maskInputOptions,
-                      tagName: us.tagName,
-                      type: ws,
-                      value: bs,
+                      tagName: mr.tagName,
+                      type: Wr,
+                      value: Rr,
                       maskInputFn: this.maskInputFn
                     })
                   }
-                  if (CG(ss.target, this.blockClass, this.blockSelector, !1) || bs === ss.oldValue) return;
-                  let os = this.attributeMap.get(ss.target);
-                  const Zs = "iframe" === ns && "src" === Ks;
-                  if (Zs && !this.keepIframeSrcFn(bs) && us.contentDocument) return;
-                  if ("type" === Ks && "input" === ns && "password" === (ss.oldValue || "").toLowerCase() && us.setAttribute("data-rr-is-password", "true"), !Nw(ns, Ks)) {
-                    var Gs;
-                    os || (os = {
-                      node: ss.target,
+                  if (po(rr.target, this.blockClass, this.blockSelector, !1) || Rr === rr.oldValue) return;
+                  let gr = this.attributeMap.get(rr.target);
+                  const Xr = "iframe" === xr && "src" === dr;
+                  if (Xr && !this.keepIframeSrcFn(Rr) && mr.contentDocument) return;
+                  if ("type" === dr && "input" === xr && "password" === (rr.oldValue || "").toLowerCase() && mr.setAttribute("data-rr-is-password", "true"), !uW(xr, dr)) {
+                    var or;
+                    gr || (gr = {
+                      node: rr.target,
                       attributes: {},
                       styleDiff: {},
                       _unchangedStyles: {}
-                    }, this.attributes.push(os), this.attributeMap.set(ss.target, os));
-                    const ws = fw(this.doc, ns, gw(Ks), bs, us, this.dataURLOptions);
-                    if (Zs && !this.keepIframeSrcFn(bs) && (Ks = "rr_src"), os.attributes[Ks] = ws, null === (Gs = this.generatedAttributes.get(ss.target)) || void 0 === Gs || Gs.delete(Ks), "style" === Ks) {
+                    }, this.attributes.push(gr), this.attributeMap.set(rr.target, gr));
+                    const Wr = HW(this.doc, xr, KW(dr), Rr, mr, this.dataURLOptions);
+                    if (Xr && !this.keepIframeSrcFn(Rr) && (dr = "rr_src"), gr.attributes[dr] = Wr, null === (or = this.generatedAttributes.get(rr.target)) || void 0 === or || or.delete(dr), "style" === dr) {
                       if (!this.unattachedDoc) try {
                         this.unattachedDoc = document.implementation.createHTMLDocument()
-                      } catch (ss) {
+                      } catch (rr) {
                         this.unattachedDoc = this.doc
                       }
-                      const ws = this.unattachedDoc.createElement("span"),
-                        Gs = us.style;
-                      ss.oldValue && (ws.style.cssText = ss.oldValue);
-                      for (const ss of Array.from(Gs)) {
-                        const us = Gs.getPropertyValue(ss),
-                          ns = Gs.getPropertyPriority(ss);
-                        us !== ws.style.getPropertyValue(ss) || ns !== ws.style.getPropertyPriority(ss) ? os.styleDiff[ss] = "" === ns ? us : [us, ns] : os._unchangedStyles[ss] = [us, ns]
+                      const Wr = this.unattachedDoc.createElement("span"),
+                        or = mr.style;
+                      rr.oldValue && (Wr.style.cssText = rr.oldValue);
+                      for (const rr of Array.from(or)) {
+                        const mr = or.getPropertyValue(rr),
+                          xr = or.getPropertyPriority(rr);
+                        mr !== Wr.style.getPropertyValue(rr) || xr !== Wr.style.getPropertyPriority(rr) ? gr.styleDiff[rr] = "" === xr ? mr : [mr, xr] : gr._unchangedStyles[rr] = [mr, xr]
                       }
-                      for (const ss of Array.from(ws.style)) "" === Gs.getPropertyValue(ss) && (os.styleDiff[ss] = !1)
-                    } else if ("open" === Ks && "dialog" === ns) {
-                      os.attributes.rr_open_mode = us.matches("dialog:modal") ? "modal" : "non-modal";
-                      let ws = this.generatedAttributes.get(ss.target);
-                      ws || (ws = new Set, this.generatedAttributes.set(ss.target, ws)), ws.add("rr_open_mode")
+                      for (const rr of Array.from(Wr.style)) "" === or.getPropertyValue(rr) && (gr.styleDiff[rr] = !1)
+                    } else if ("open" === dr && "dialog" === xr) {
+                      gr.attributes.rr_open_mode = mr.matches("dialog:modal") ? "modal" : "non-modal";
+                      let Wr = this.generatedAttributes.get(rr.target);
+                      Wr || (Wr = new Set, this.generatedAttributes.set(rr.target, Wr)), Wr.add("rr_open_mode")
                     }
                   }
                   break
                 }
                 case "childList":
-                  if (CG(ss.target, this.blockClass, this.blockSelector, !0)) return;
-                  if ("TEXTAREA" === ss.target.tagName) return void this.genTextAreaValueMutation(ss.target);
-                  ss.addedNodes.forEach((ws => this.genAdds(ws, ss.target))), ss.removedNodes.forEach((ws => {
-                    const Gs = this.mirror.getId(ws),
-                      us = jw(ss.target) ? this.mirror.getId(Os.host(ss.target)) : this.mirror.getId(ss.target);
-                    CG(ss.target, this.blockClass, this.blockSelector, !1) || mG(ws, this.mirror, this.slimDOMOptions) || ! function(ss, ws) {
-                      return -1 !== ws.getId(ss)
-                    }(ws, this.mirror) || (this.addedSet.has(ws) ? (SG(this.addedSet, ws), this.droppedSet.add(ws)) : this.addedSet.has(ss.target) && -1 === Gs || gG(ss.target, this.mirror) || (this.movedSet.has(ws) && this.movedMap[TG(Gs, us)] ? SG(this.movedSet, ws) : (this.removes.push({
-                      parentId: us,
-                      id: Gs,
-                      isShadow: !(!jw(ss.target) || !bw(ss.target)) || void 0
-                    }), function(ss, ws) {
-                      const Gs = [ss];
-                      for (; Gs.length;) {
-                        const ss = Gs.pop();
-                        ws.has(ss) || (ws.add(ss), Os.childNodes(ss).forEach((ss => Gs.push(ss))))
+                  if (po(rr.target, this.blockClass, this.blockSelector, !0)) return;
+                  if ("TEXTAREA" === rr.target.tagName) return void this.genTextAreaValueMutation(rr.target);
+                  rr.addedNodes.forEach((Wr => this.genAdds(Wr, rr.target))), rr.removedNodes.forEach((Wr => {
+                    const or = this.mirror.getId(Wr),
+                      mr = ZW(rr.target) ? this.mirror.getId(Ar.host(rr.target)) : this.mirror.getId(rr.target);
+                    po(rr.target, this.blockClass, this.blockSelector, !1) || Ko(Wr, this.mirror, this.slimDOMOptions) || ! function(rr, Wr) {
+                      return -1 !== Wr.getId(rr)
+                    }(Wr, this.mirror) || (this.addedSet.has(Wr) ? (Go(this.addedSet, Wr), this.droppedSet.add(Wr)) : this.addedSet.has(rr.target) && -1 === or || Lo(rr.target, this.mirror) || (this.movedSet.has(Wr) && this.movedMap[co(or, mr)] ? Go(this.movedSet, Wr) : (this.removes.push({
+                      parentId: mr,
+                      id: or,
+                      isShadow: !(!ZW(rr.target) || !dW(rr.target)) || void 0
+                    }), function(rr, Wr) {
+                      const or = [rr];
+                      for (; or.length;) {
+                        const rr = or.pop();
+                        Wr.has(rr) || (Wr.add(rr), Ar.childNodes(rr).forEach((rr => or.push(rr))))
                       }
-                    }(ws, this.removesSubTreeCache))), this.mapRemoves.add(ws))
+                    }(Wr, this.removesSubTreeCache))), this.mapRemoves.add(Wr))
                   }))
               }
-            })), Jw(this, "genAdds", ((ss, ws) => {
-              if (!this.processedNodeManager.inOtherBuffer(ss, this)) {
-                if (this.addedSet.has(ss)) return this.addedSet.delete(ss), void this.addedSet.add(ss);
-                if (!this.movedSet.has(ss)) {
-                  if (this.mirror.hasNode(ss)) {
-                    if (mG(ss, this.mirror, this.slimDOMOptions)) return;
-                    this.movedSet.add(ss);
-                    let Gs = null;
-                    ws && this.mirror.hasNode(ws) && (Gs = this.mirror.getId(ws)), Gs && -1 !== Gs && (this.movedMap[TG(this.mirror.getId(ss), Gs)] = !0)
-                  } else this.addedSet.add(ss), this.droppedSet.delete(ss);
-                  if (!CG(ss, this.blockClass, this.blockSelector, !1)) {
-                    if (ss.nodeType === ss.TEXT_NODE) return;
-                    const ws = Os.childNodes(ss);
-                    for (let ss = 0, Gs = ws.length; Gs > ss; ss++) {
-                      const Gs = ws[ss];
-                      Gs && this.genAdds(Gs)
+            })), xW(this, "genAdds", ((rr, Wr) => {
+              if (!this.processedNodeManager.inOtherBuffer(rr, this)) {
+                if (this.addedSet.has(rr)) return this.addedSet.delete(rr), void this.addedSet.add(rr);
+                if (!this.movedSet.has(rr)) {
+                  if (this.mirror.hasNode(rr)) {
+                    if (Ko(rr, this.mirror, this.slimDOMOptions)) return;
+                    this.movedSet.add(rr);
+                    let or = null;
+                    Wr && this.mirror.hasNode(Wr) && (or = this.mirror.getId(Wr)), or && -1 !== or && (this.movedMap[co(this.mirror.getId(rr), or)] = !0)
+                  } else this.addedSet.add(rr), this.droppedSet.delete(rr);
+                  if (!po(rr, this.blockClass, this.blockSelector, !1)) {
+                    if (rr.nodeType === rr.TEXT_NODE) return;
+                    const Wr = Ar.childNodes(rr);
+                    for (let rr = 0, or = Wr.length; or > rr; rr++) {
+                      const or = Wr[rr];
+                      or && this.genAdds(or)
                     }
-                    if (FG(ss)) {
-                      const ws = Os.childNodes(Os.shadowRoot(ss));
-                      for (let Gs = 0, us = ws.length; us > Gs; Gs++) {
-                        const us = ws[Gs];
-                        us && (this.processedNodeManager.add(us, this), this.genAdds(us, ss))
+                    if (Co(rr)) {
+                      const Wr = Ar.childNodes(Ar.shadowRoot(rr));
+                      for (let or = 0, mr = Wr.length; mr > or; or++) {
+                        const mr = Wr[or];
+                        mr && (this.processedNodeManager.add(mr, this), this.genAdds(mr, rr))
                       }
                     }
                   }
@@ -1922,9 +1922,9 @@ export const modules = {
               }
             }))
           }
-          init(ss) {
-            ["mutationCb", "blockClass", "blockSelector", "maskTextClass", "maskTextSelector", "inlineStylesheet", "maskInputOptions", "maskTextFn", "maskInputFn", "maskAllElementAttributes", "maskAttributeFn", "keepIframeSrcFn", "recordCanvas", "canvasMaskingConfigured", "inlineImages", "slimDOMOptions", "dataURLOptions", "doc", "mirror", "iframeManager", "stylesheetManager", "shadowDomManager", "canvasManager", "processedNodeManager"].forEach((ws => {
-              this[ws] = ss[ws]
+          init(rr) {
+            ["mutationCb", "blockClass", "blockSelector", "maskTextClass", "maskTextSelector", "inlineStylesheet", "maskInputOptions", "maskTextFn", "maskInputFn", "maskAllElementAttributes", "maskAttributeFn", "keepIframeSrcFn", "recordCanvas", "canvasMaskingConfigured", "inlineImages", "slimDOMOptions", "dataURLOptions", "doc", "mirror", "iframeManager", "stylesheetManager", "shadowDomManager", "canvasManager", "processedNodeManager"].forEach((Wr => {
+              this[Wr] = rr[Wr]
             })), this.canvasManager.acquire()
           }
           freeze() {
@@ -1952,79 +1952,79 @@ export const modules = {
             return this.doc
           }
           destroy() {
-            for (const ss of this.mapRemoves) this.mapRemoves.delete(ss), this.mirror.removeNodeFromMap(ss)
+            for (const rr of this.mapRemoves) this.mapRemoves.delete(rr), this.mirror.removeNodeFromMap(rr)
           }
-          isBlockedAtEmission(ss) {
-            const ws = this.blockClass,
-              Gs = ws && "string" != typeof ws && (ws.global || ws.sticky) ? new RegExp(ws) : null;
-            for (; ss;) {
-              if (Gs && (Gs.lastIndex = 0), CG(ss, Gs || ws, this.blockSelector, !0)) return !0;
-              const us = "getRootNode" in ss ? Os.getRootNode(ss) : null;
-              ss = (null == us ? void 0 : us.nodeType) === Node.DOCUMENT_FRAGMENT_NODE ? Os.host(us) : null
+          isBlockedAtEmission(rr) {
+            const Wr = this.blockClass,
+              or = Wr && "string" != typeof Wr && (Wr.global || Wr.sticky) ? new RegExp(Wr) : null;
+            for (; rr;) {
+              if (or && (or.lastIndex = 0), po(rr, or || Wr, this.blockSelector, !0)) return !0;
+              const mr = "getRootNode" in rr ? Ar.getRootNode(rr) : null;
+              rr = (null == mr ? void 0 : mr.nodeType) === Node.DOCUMENT_FRAGMENT_NODE ? Ar.host(mr) : null
             }
             return !1
           }
         };
 
-      function SG(ss, ws) {
-        const Gs = [ws];
-        for (; Gs.length;) {
-          const ws = Gs.pop();
-          if (ss.delete(ws), ws.nodeType === ws.TEXT_NODE) continue;
-          const us = Os.childNodes(ws);
-          for (let ss = 0, ns = us.length; ns > ss; ss++) {
-            const ws = us[ss];
-            ws && Gs.push(ws)
+      function Go(rr, Wr) {
+        const or = [Wr];
+        for (; or.length;) {
+          const Wr = or.pop();
+          if (rr.delete(Wr), Wr.nodeType === Wr.TEXT_NODE) continue;
+          const mr = Ar.childNodes(Wr);
+          for (let rr = 0, xr = mr.length; xr > rr; rr++) {
+            const Wr = mr[rr];
+            Wr && or.push(Wr)
           }
         }
       }
 
-      function tG(ss, ws, Gs) {
-        return 0 !== ss.size && function(ss, ws) {
-          const Gs = Os.parentNode(ws);
-          return !!Gs && ss.has(Gs)
-        }(ss, ws)
+      function to(rr, Wr, or) {
+        return 0 !== rr.size && function(rr, Wr) {
+          const or = Ar.parentNode(Wr);
+          return !!or && rr.has(or)
+        }(rr, Wr)
       }
 
-      function RG(ss, ws) {
-        if (0 === ss.size) return !1;
-        let Gs = Os.parentNode(ws);
-        for (; Gs;) {
-          if (ss.has(Gs)) return !0;
-          Gs = Os.parentNode(Gs)
+      function eo(rr, Wr) {
+        if (0 === rr.size) return !1;
+        let or = Ar.parentNode(Wr);
+        for (; or;) {
+          if (rr.has(or)) return !0;
+          or = Ar.parentNode(or)
         }
         return !1
       }
-      var WG = function(ss) {
-          let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "rrweb";
-          return BG ? function() {
+      var Io = function(rr) {
+          let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "rrweb";
+          return ko ? function() {
             try {
-              return ss(...arguments)
-            } catch (ss) {
-              if (BG && !0 === BG(ss, ws)) return;
-              throw ss
+              return rr(...arguments)
+            } catch (rr) {
+              if (ko && !0 === ko(rr, Wr)) return;
+              throw rr
             }
-          } : ss
+          } : rr
         },
-        VG = [];
+        vo = [];
 
-      function LG(ss) {
+      function Mo(rr) {
         try {
-          if ("composedPath" in ss) {
-            const ws = ss.composedPath();
-            if (ws.length) return ws[0]
-          } else if ("path" in ss && ss.path.length) return ss.path[0]
-        } catch (ss) {}
-        return ss && ss.target
+          if ("composedPath" in rr) {
+            const Wr = rr.composedPath();
+            if (Wr.length) return Wr[0]
+          } else if ("path" in rr && rr.path.length) return rr.path[0]
+        } catch (rr) {}
+        return rr && rr.target
       }
 
-      function pG(ss, ws) {
-        const Gs = new hG;
-        let us;
-        Gs.init(ss);
+      function Jo(rr, Wr) {
+        const or = new bo;
+        let mr;
+        or.init(rr);
         try {
-          us = new(Fs())(WG(Gs.processMutations.bind(Gs)));
-          const ns = {
+          mr = new(ar())(Io(or.processMutations.bind(or)));
+          const xr = {
             attributes: !0,
             attributeOldValue: !0,
             characterData: !0,
@@ -2032,979 +2032,979 @@ export const modules = {
             childList: !0,
             subtree: !0
           };
-          return ss.attributeFilter && ss.attributeFilter.length > 0 && (ns.attributeFilter = ss.attributeFilter), us.observe(ws, ns), VG.push(Gs), {
-            observer: us,
-            buffer: Gs
+          return rr.attributeFilter && rr.attributeFilter.length > 0 && (xr.attributeFilter = rr.attributeFilter), mr.observe(Wr, xr), vo.push(or), {
+            observer: mr,
+            buffer: or
           }
-        } catch (ss) {
+        } catch (rr) {
           try {
-            null == us || us.disconnect(), Gs.destroy(), Gs.reset()
-          } catch (ss) {}
-          throw ss
+            null == mr || mr.disconnect(), or.destroy(), or.reset()
+          } catch (rr) {}
+          throw rr
         }
       }
 
-      function vG(ss) {
+      function qo(rr) {
         let {
-          scrollCb: ws,
-          doc: Gs,
-          mirror: us,
-          blockClass: ns,
-          blockSelector: cs,
-          sampling: Es
-        } = ss;
-        const Ks = new Map,
-          bs = ss => {
-            const Es = LG(ss);
-            if (!Es || CG(Es, ns, cs, !0)) return;
-            const bs = us.getId(Es);
-            let os, Zs;
-            if (Es === Gs && Gs.defaultView) {
-              const ss = kG(Gs.defaultView);
-              os = ss.left, Zs = ss.top
-            } else os = Es.scrollLeft, Zs = Es.scrollTop;
-            const Us = `${os},${Zs}`;
-            Ks.get(bs) !== Us && (Ks.set(bs, Us), ws({
-              id: bs,
-              x: os,
-              y: Zs
+          scrollCb: Wr,
+          doc: or,
+          mirror: mr,
+          blockClass: xr,
+          blockSelector: Vr,
+          sampling: Zr
+        } = rr;
+        const dr = new Map,
+          Rr = rr => {
+            const Zr = Mo(rr);
+            if (!Zr || po(Zr, xr, Vr, !0)) return;
+            const Rr = mr.getId(Zr);
+            let gr, Xr;
+            if (Zr === or && or.defaultView) {
+              const rr = No(or.defaultView);
+              gr = rr.left, Xr = rr.top
+            } else gr = Zr.scrollLeft, Xr = Zr.scrollTop;
+            const nr = `${gr},${Xr}`;
+            dr.get(Rr) !== nr && (dr.set(Rr, nr), Wr({
+              id: Rr,
+              x: gr,
+              y: Xr
             }))
           },
-          os = [KG("scroll", WG(PG(WG((ss => bs(ss))), Es.scroll || 100)), Gs)];
-        return "onscrollend" in Gs && os.push(KG("scrollend", WG(bs), Gs)), () => os.forEach((ss => ss()))
+          gr = [Vo("scroll", Io(So(Io((rr => Rr(rr))), Zr.scroll || 100)), or)];
+        return "onscrollend" in or && gr.push(Vo("scrollend", Io(Rr), or)), () => gr.forEach((rr => rr()))
       }
 
-      function YG(ss, ws) {
-        for (let Gs = VG.length - 1; Gs >= 0; Gs--) {
-          const us = VG[Gs];
-          if (!us) continue;
-          let ns = us.bufferBelongsToIframe(ss);
-          !ns && ws && ws.has(us.bufferDoc()) && (ns = !0), ns && (us.reset(), VG.splice(Gs, 1))
+      function Ho(rr, Wr) {
+        for (let or = vo.length - 1; or >= 0; or--) {
+          const mr = vo[or];
+          if (!mr) continue;
+          let xr = mr.bufferBelongsToIframe(rr);
+          !xr && Wr && Wr.has(mr.bufferDoc()) && (xr = !0), xr && (mr.reset(), vo.splice(or, 1))
         }
       }
-      var aG = ["INPUT", "TEXTAREA", "SELECT"],
-        fG = new WeakMap;
+      var uo = ["INPUT", "TEXTAREA", "SELECT"],
+        To = new WeakMap;
 
-      function NG(ss) {
-        return function ss(ws, Gs) {
-          if (su("CSSGroupingRule") && ws.parentRule instanceof CSSGroupingRule || su("CSSMediaRule") && ws.parentRule instanceof CSSMediaRule || su("CSSSupportsRule") && ws.parentRule instanceof CSSSupportsRule || su("CSSConditionRule") && ws.parentRule instanceof CSSConditionRule) {
-            const us = Array.from(ws.parentRule.cssRules).indexOf(ws);
-            return Gs.unshift(us), ss(ws.parentRule, Gs)
+      function Yo(rr) {
+        return function rr(Wr, or) {
+          if (jo("CSSGroupingRule") && Wr.parentRule instanceof CSSGroupingRule || jo("CSSMediaRule") && Wr.parentRule instanceof CSSMediaRule || jo("CSSSupportsRule") && Wr.parentRule instanceof CSSSupportsRule || jo("CSSConditionRule") && Wr.parentRule instanceof CSSConditionRule) {
+            const mr = Array.from(Wr.parentRule.cssRules).indexOf(Wr);
+            return or.unshift(mr), rr(Wr.parentRule, or)
           }
-          if (ws.parentStyleSheet) {
-            const ss = Array.from(ws.parentStyleSheet.cssRules).indexOf(ws);
-            Gs.unshift(ss)
+          if (Wr.parentStyleSheet) {
+            const rr = Array.from(Wr.parentStyleSheet.cssRules).indexOf(Wr);
+            or.unshift(rr)
           }
-          return Gs
-        }(ss, [])
+          return or
+        }(rr, [])
       }
 
-      function XG(ss, ws, Gs) {
-        let us, ns;
-        return ss ? (ss.ownerNode ? us = ws.getId(ss.ownerNode) : ns = Gs.getId(ss), {
-          styleId: ns,
-          id: us
+      function so(rr, Wr, or) {
+        let mr, xr;
+        return rr ? (rr.ownerNode ? mr = Wr.getId(rr.ownerNode) : xr = or.getId(rr), {
+          styleId: xr,
+          id: mr
         }) : {}
       }
 
-      function AG(ss, ws) {
+      function yo(rr, Wr) {
         let {
-          mirror: Gs,
-          stylesheetManager: us
-        } = ss;
-        var ns, cs;
-        let Es = null;
-        Es = Gs.getId("#document" === ws.nodeName ? ws : Os.host(ws));
-        const Ks = "#document" === ws.nodeName ? null === (ns = ws.defaultView) || void 0 === ns ? void 0 : ns.Document : null === (cs = ws.ownerDocument) || void 0 === cs || null === (cs = cs.defaultView) || void 0 === cs ? void 0 : cs.ShadowRoot,
-          bs = (null == Ks ? void 0 : Ks.prototype) ? Object.getOwnPropertyDescriptor(null == Ks ? void 0 : Ks.prototype, "adoptedStyleSheets") : void 0;
-        return null !== Es && -1 !== Es && Ks && bs ? (Object.defineProperty(ws, "adoptedStyleSheets", {
-          configurable: bs.configurable,
-          enumerable: bs.enumerable,
+          mirror: or,
+          stylesheetManager: mr
+        } = rr;
+        var xr, Vr;
+        let Zr = null;
+        Zr = or.getId("#document" === Wr.nodeName ? Wr : Ar.host(Wr));
+        const dr = "#document" === Wr.nodeName ? null === (xr = Wr.defaultView) || void 0 === xr ? void 0 : xr.Document : null === (Vr = Wr.ownerDocument) || void 0 === Vr || null === (Vr = Vr.defaultView) || void 0 === Vr ? void 0 : Vr.ShadowRoot,
+          Rr = (null == dr ? void 0 : dr.prototype) ? Object.getOwnPropertyDescriptor(null == dr ? void 0 : dr.prototype, "adoptedStyleSheets") : void 0;
+        return null !== Zr && -1 !== Zr && dr && Rr ? (Object.defineProperty(Wr, "adoptedStyleSheets", {
+          configurable: Rr.configurable,
+          enumerable: Rr.enumerable,
           get() {
-            var ss;
-            return null === (ss = bs.get) || void 0 === ss ? void 0 : ss.call(this)
+            var rr;
+            return null === (rr = Rr.get) || void 0 === rr ? void 0 : rr.call(this)
           },
-          set(ss) {
-            let ws;
+          set(rr) {
+            let Wr;
             try {
-              var Gs;
-              ws = null === (Gs = bs.set) || void 0 === Gs ? void 0 : Gs.call(this, ss)
-            } catch (ss) {
-              if (ss && "object" == typeof ss && "NotAllowedError" === ss.name) return;
-              throw ss
+              var or;
+              Wr = null === (or = Rr.set) || void 0 === or ? void 0 : or.call(this, rr)
+            } catch (rr) {
+              if (rr && "object" == typeof rr && "NotAllowedError" === rr.name) return;
+              throw rr
             }
-            if (null !== Es && -1 !== Es) try {
-              us.adoptStyleSheets(ss, Es)
-            } catch (ss) {}
-            return ws
+            if (null !== Zr && -1 !== Zr) try {
+              mr.adoptStyleSheets(rr, Zr)
+            } catch (rr) {}
+            return Wr
           }
-        }), WG((() => {
-          Object.defineProperty(ws, "adoptedStyleSheets", {
-            configurable: bs.configurable,
-            enumerable: bs.enumerable,
-            get: bs.get,
-            set: bs.set
+        }), Io((() => {
+          Object.defineProperty(Wr, "adoptedStyleSheets", {
+            configurable: Rr.configurable,
+            enumerable: Rr.enumerable,
+            get: Rr.get,
+            set: Rr.set
           })
         }))) : () => {}
       }
-      var dG = new Set;
+      var io = new Set;
 
-      function iG(ss) {
-        let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        const Gs = ss.doc.defaultView;
-        if (!Gs) return () => {};
-        let ns, cs;
-        ! function(ss, ws) {
+      function Po(rr) {
+        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        const or = rr.doc.defaultView;
+        if (!or) return () => {};
+        let xr, Vr;
+        ! function(rr, Wr) {
           const {
-            mutationCb: Gs,
-            mousemoveCb: us,
-            mouseInteractionCb: ns,
-            scrollCb: cs,
-            viewportResizeCb: Es,
-            inputCb: Ks,
-            mediaInteractionCb: bs,
-            styleSheetRuleCb: os,
-            styleDeclarationCb: Zs,
-            canvasMutationCb: Us,
-            fontCb: Ps,
-            selectionCb: xs,
-            customElementCb: qs
-          } = ss;
-          ss.mutationCb = function() {
-            ws.mutation && ws.mutation(...arguments), Gs(...arguments)
-          }, ss.mousemoveCb = function() {
-            ws.mousemove && ws.mousemove(...arguments), us(...arguments)
-          }, ss.mouseInteractionCb = function() {
-            ws.mouseInteraction && ws.mouseInteraction(...arguments), ns(...arguments)
-          }, ss.scrollCb = function() {
-            ws.scroll && ws.scroll(...arguments), cs(...arguments)
-          }, ss.viewportResizeCb = function() {
-            ws.viewportResize && ws.viewportResize(...arguments), Es(...arguments)
-          }, ss.inputCb = function() {
-            ws.input && ws.input(...arguments), Ks(...arguments)
-          }, ss.mediaInteractionCb = function() {
-            ws.mediaInteaction && ws.mediaInteaction(...arguments), bs(...arguments)
-          }, ss.styleSheetRuleCb = function() {
-            ws.styleSheetRule && ws.styleSheetRule(...arguments), os(...arguments)
-          }, ss.styleDeclarationCb = function() {
-            ws.styleDeclaration && ws.styleDeclaration(...arguments), Zs(...arguments)
-          }, ss.canvasMutationCb = function() {
-            ws.canvasMutation && ws.canvasMutation(...arguments), Us(...arguments)
-          }, ss.fontCb = function() {
-            ws.font && ws.font(...arguments), Ps(...arguments)
-          }, ss.selectionCb = function() {
-            ws.selection && ws.selection(...arguments), xs(...arguments)
-          }, ss.customElementCb = function() {
-            ws.customElement && ws.customElement(...arguments), qs(...arguments)
+            mutationCb: or,
+            mousemoveCb: mr,
+            mouseInteractionCb: xr,
+            scrollCb: Vr,
+            viewportResizeCb: Zr,
+            inputCb: dr,
+            mediaInteractionCb: Rr,
+            styleSheetRuleCb: gr,
+            styleDeclarationCb: Xr,
+            canvasMutationCb: nr,
+            fontCb: Sr,
+            selectionCb: Er,
+            customElementCb: Br
+          } = rr;
+          rr.mutationCb = function() {
+            Wr.mutation && Wr.mutation(...arguments), or(...arguments)
+          }, rr.mousemoveCb = function() {
+            Wr.mousemove && Wr.mousemove(...arguments), mr(...arguments)
+          }, rr.mouseInteractionCb = function() {
+            Wr.mouseInteraction && Wr.mouseInteraction(...arguments), xr(...arguments)
+          }, rr.scrollCb = function() {
+            Wr.scroll && Wr.scroll(...arguments), Vr(...arguments)
+          }, rr.viewportResizeCb = function() {
+            Wr.viewportResize && Wr.viewportResize(...arguments), Zr(...arguments)
+          }, rr.inputCb = function() {
+            Wr.input && Wr.input(...arguments), dr(...arguments)
+          }, rr.mediaInteractionCb = function() {
+            Wr.mediaInteaction && Wr.mediaInteaction(...arguments), Rr(...arguments)
+          }, rr.styleSheetRuleCb = function() {
+            Wr.styleSheetRule && Wr.styleSheetRule(...arguments), gr(...arguments)
+          }, rr.styleDeclarationCb = function() {
+            Wr.styleDeclaration && Wr.styleDeclaration(...arguments), Xr(...arguments)
+          }, rr.canvasMutationCb = function() {
+            Wr.canvasMutation && Wr.canvasMutation(...arguments), nr(...arguments)
+          }, rr.fontCb = function() {
+            Wr.font && Wr.font(...arguments), Sr(...arguments)
+          }, rr.selectionCb = function() {
+            Wr.selection && Wr.selection(...arguments), Er(...arguments)
+          }, rr.customElementCb = function() {
+            Wr.customElement && Wr.customElement(...arguments), Br(...arguments)
           }
-        }(ss, ws);
-        const Es = [],
-          Ks = WG((() => {
+        }(rr, Wr);
+        const Zr = [],
+          dr = Io((() => {
             try {
-              if (cs) try {
-                cs.destroy(), cs.reset()
+              if (Vr) try {
+                Vr.destroy(), Vr.reset()
               } finally {
-                const ss = VG.indexOf(cs); - 1 !== ss && VG.splice(ss, 1)
+                const rr = vo.indexOf(Vr); - 1 !== rr && vo.splice(rr, 1)
               }
-              ss.shadowDomManager.resetForDoc(ss.doc), null == ns || ns.disconnect()
+              rr.shadowDomManager.resetForDoc(rr.doc), null == xr || xr.disconnect()
             } finally {
-              oG(Es)
+              go(Zr)
             }
           })),
-          Us = (ss, ws) => {
-            const Gs = WG((() => {
+          nr = (rr, Wr) => {
+            const or = Io((() => {
               try {
-                return ws()
-              } catch (ws) {
-                throw dG.add(ss), ws
+                return Wr()
+              } catch (Wr) {
+                throw io.add(rr), Wr
               }
             }))();
-            "function" == typeof Gs && Es.push(Gs)
+            "function" == typeof or && Zr.push(or)
           };
         try {
-          if (ss.recordDOM && Us("mutation", (() => {
-              const ws = pG(ss, ss.doc);
-              ns = ws.observer, cs = ws.buffer
-            })), Us("move", (() => function(ss) {
+          if (rr.recordDOM && nr("mutation", (() => {
+              const Wr = Jo(rr, rr.doc);
+              xr = Wr.observer, Vr = Wr.buffer
+            })), nr("move", (() => function(rr) {
               let {
-                mousemoveCb: ws,
-                sampling: Gs,
-                doc: us,
-                mirror: ns
-              } = ss;
-              if (!1 === Gs.mousemove) return () => {};
-              const cs = "number" == typeof Gs.mousemove ? Gs.mousemove : 50,
-                Es = "number" == typeof Gs.mousemoveCallback ? Gs.mousemoveCallback : 500;
-              let Ks, os = [];
-              const Zs = PG(WG((ss => {
-                  const Gs = Date.now() - Ks;
-                  ws(os.map((ss => (ss.timeOffset -= Gs, ss))), ss), os = [], Ks = null
-                })), Es),
-                Us = WG(PG(WG((ss => {
-                  const ws = LG(ss),
+                mousemoveCb: Wr,
+                sampling: or,
+                doc: mr,
+                mirror: xr
+              } = rr;
+              if (!1 === or.mousemove) return () => {};
+              const Vr = "number" == typeof or.mousemove ? or.mousemove : 50,
+                Zr = "number" == typeof or.mousemoveCallback ? or.mousemoveCallback : 500;
+              let dr, gr = [];
+              const Xr = So(Io((rr => {
+                  const or = Date.now() - dr;
+                  Wr(gr.map((rr => (rr.timeOffset -= or, rr))), rr), gr = [], dr = null
+                })), Zr),
+                nr = Io(So(Io((rr => {
+                  const Wr = Mo(rr),
                     {
-                      clientX: Gs,
-                      clientY: us
-                    } = rG(ss) ? ss.changedTouches[0] : ss;
-                  Ks || (Ks = qG()), os.push({
-                    x: Gs,
-                    y: us,
-                    id: ns.getId(ws),
-                    timeOffset: qG() - Ks
-                  }), Zs("undefined" != typeof DragEvent && ss instanceof DragEvent ? bs.Drag : ss instanceof MouseEvent ? bs.MouseMove : bs.TouchMove)
-                })), cs, {
+                      clientX: or,
+                      clientY: mr
+                    } = Qo(rr) ? rr.changedTouches[0] : rr;
+                  dr || (dr = Bo()), gr.push({
+                    x: or,
+                    y: mr,
+                    id: xr.getId(Wr),
+                    timeOffset: Bo() - dr
+                  }), Xr("undefined" != typeof DragEvent && rr instanceof DragEvent ? Rr.Drag : rr instanceof MouseEvent ? Rr.MouseMove : Rr.TouchMove)
+                })), Vr, {
                   trailing: !1
                 })),
-                Ps = [KG("mousemove", Us, us), KG("touchmove", Us, us), KG("drag", Us, us)];
-              return WG((() => {
-                Ps.forEach((ss => ss()))
+                Sr = [Vo("mousemove", nr, mr), Vo("touchmove", nr, mr), Vo("drag", nr, mr)];
+              return Io((() => {
+                Sr.forEach((rr => rr()))
               }))
-            }(ss))), Us("mouseInteraction", (() => function(ss) {
+            }(rr))), nr("mouseInteraction", (() => function(rr) {
               let {
-                mouseInteractionCb: ws,
-                doc: Gs,
-                mirror: ns,
-                blockClass: cs,
-                blockSelector: Es,
-                sampling: Ks
-              } = ss;
-              if (!1 === Ks.mouseInteraction) return () => {};
-              const bs = !0 === Ks.mouseInteraction || void 0 === Ks.mouseInteraction ? {} : Ks.mouseInteraction,
-                Us = [];
-              let Ps = null;
-              return Object.keys(os).filter((ss => Number.isNaN(Number(ss)) && !ss.endsWith("_Departed") && !1 !== bs[ss])).forEach((ss => {
-                let Ks = gw(ss);
-                const bs = (ss => Gs => {
-                  const Ks = LG(Gs);
-                  if (CG(Ks, cs, Es, !0)) return;
-                  let bs = null,
-                    Us = ss;
-                  if ("pointerType" in Gs) {
-                    switch (Gs.pointerType) {
+                mouseInteractionCb: Wr,
+                doc: or,
+                mirror: xr,
+                blockClass: Vr,
+                blockSelector: Zr,
+                sampling: dr
+              } = rr;
+              if (!1 === dr.mouseInteraction) return () => {};
+              const Rr = !0 === dr.mouseInteraction || void 0 === dr.mouseInteraction ? {} : dr.mouseInteraction,
+                nr = [];
+              let Sr = null;
+              return Object.keys(gr).filter((rr => Number.isNaN(Number(rr)) && !rr.endsWith("_Departed") && !1 !== Rr[rr])).forEach((rr => {
+                let dr = KW(rr);
+                const Rr = (rr => or => {
+                  const dr = Mo(or);
+                  if (po(dr, Vr, Zr, !0)) return;
+                  let Rr = null,
+                    nr = rr;
+                  if ("pointerType" in or) {
+                    switch (or.pointerType) {
                       case "mouse":
-                        bs = Zs.Mouse;
+                        Rr = Xr.Mouse;
                         break;
                       case "touch":
-                        bs = Zs.Touch;
+                        Rr = Xr.Touch;
                         break;
                       case "pen":
-                        bs = Zs.Pen
+                        Rr = Xr.Pen
                     }
-                    bs === Zs.Touch && (os[ss] === os.MouseDown ? Us = "TouchStart" : os[ss] === os.MouseUp && (Us = "TouchEnd"))
-                  } else rG(Gs) && (bs = Zs.Touch);
-                  null !== bs ? (Ps = bs, (Us.startsWith("Touch") && bs === Zs.Touch || Us.startsWith("Mouse") && bs === Zs.Mouse) && (bs = null)) : os[ss] === os.Click && (bs = Ps, Ps = null);
-                  const xs = rG(Gs) ? Gs.changedTouches[0] : Gs;
-                  if (!xs) return;
-                  const qs = ns.getId(Ks),
+                    Rr === Xr.Touch && (gr[rr] === gr.MouseDown ? nr = "TouchStart" : gr[rr] === gr.MouseUp && (nr = "TouchEnd"))
+                  } else Qo(or) && (Rr = Xr.Touch);
+                  null !== Rr ? (Sr = Rr, (nr.startsWith("Touch") && Rr === Xr.Touch || nr.startsWith("Mouse") && Rr === Xr.Mouse) && (Rr = null)) : gr[rr] === gr.Click && (Rr = Sr, Sr = null);
+                  const Er = Qo(or) ? or.changedTouches[0] : or;
+                  if (!Er) return;
+                  const Br = xr.getId(dr),
                     {
-                      clientX: ks,
-                      clientY: Qs
-                    } = xs;
-                  WG(ws)(us({
-                    type: os[Us],
-                    id: qs,
-                    x: ks,
-                    y: Qs
-                  }, null !== bs && {
-                    pointerType: bs
+                      clientX: Nr,
+                      clientY: Ur
+                    } = Er;
+                  Io(Wr)(mr({
+                    type: gr[nr],
+                    id: Br,
+                    x: Nr,
+                    y: Ur
+                  }, null !== Rr && {
+                    pointerType: Rr
                   }))
-                })(ss);
-                if (window.PointerEvent) switch (os[ss]) {
-                  case os.MouseDown:
-                  case os.MouseUp:
-                    Ks = Ks.replace("mouse", "pointer");
+                })(rr);
+                if (window.PointerEvent) switch (gr[rr]) {
+                  case gr.MouseDown:
+                  case gr.MouseUp:
+                    dr = dr.replace("mouse", "pointer");
                     break;
-                  case os.TouchStart:
-                  case os.TouchEnd:
+                  case gr.TouchStart:
+                  case gr.TouchEnd:
                     return
                 }
-                Us.push(KG(Ks, bs, Gs))
-              })), WG((() => {
-                Us.forEach((ss => ss()))
+                nr.push(Vo(dr, Rr, or))
+              })), Io((() => {
+                nr.forEach((rr => rr()))
               }))
-            }(ss))), Us("scroll", (() => vG(ss))), Us("viewportResize", (() => function(ss, ws) {
+            }(rr))), nr("scroll", (() => qo(rr))), nr("viewportResize", (() => function(rr, Wr) {
               let {
-                viewportResizeCb: Gs
-              } = ss, {
-                win: us
-              } = ws, ns = -1, cs = -1;
-              return KG("resize", WG(PG(WG((() => {
-                const ss = QG(),
-                  ws = MG();
-                ns === ss && cs === ws || (Gs({
-                  width: Number(ws),
-                  height: Number(ss)
-                }), ns = ss, cs = ws)
-              })), 200)), us)
-            }(ss, {
-              win: Gs
-            }))), Us("input", (() => function(ss) {
+                viewportResizeCb: or
+              } = rr, {
+                win: mr
+              } = Wr, xr = -1, Vr = -1;
+              return Vo("resize", Io(So(Io((() => {
+                const rr = Uo(),
+                  Wr = zo();
+                xr === rr && Vr === Wr || (or({
+                  width: Number(Wr),
+                  height: Number(rr)
+                }), xr = rr, Vr = Wr)
+              })), 200)), mr)
+            }(rr, {
+              win: or
+            }))), nr("input", (() => function(rr) {
               let {
-                inputCb: ws,
-                doc: Gs,
-                mirror: ns,
-                blockClass: cs,
-                blockSelector: Es,
-                ignoreClass: Ks,
-                ignoreSelector: bs,
-                maskInputOptions: os,
-                maskInputFn: Zs,
-                sampling: Us,
-                userTriggeredOnInput: Ps
-              } = ss;
+                inputCb: Wr,
+                doc: or,
+                mirror: xr,
+                blockClass: Vr,
+                blockSelector: Zr,
+                ignoreClass: dr,
+                ignoreSelector: Rr,
+                maskInputOptions: gr,
+                maskInputFn: Xr,
+                sampling: nr,
+                userTriggeredOnInput: Sr
+              } = rr;
 
-              function xs(ss) {
-                let ws = LG(ss);
-                const us = ss.isTrusted,
-                  ns = Gs.defaultView;
-                if (ws && ns && !(ws instanceof ns.HTMLElement)) return;
-                const Us = ws && ws.tagName;
-                if (ws && "OPTION" === Us && (ws = Os.parentElement(ws)), !ws || !Us || 0 > aG.indexOf(Us) || CG(ws, cs, Es, !0)) return;
-                if (ws.classList.contains(Ks) || bs && ws.matches(bs)) return;
-                let xs = ws.value,
-                  ks = !1;
-                const Qs = Fw(ws) || "";
-                "radio" === Qs || "checkbox" === Qs ? ks = ws.checked : (os[Us.toLowerCase()] || os[Qs]) && (xs = mw({
-                  element: ws,
-                  maskInputOptions: os,
-                  tagName: Us,
-                  type: Qs,
-                  value: xs,
-                  maskInputFn: Zs
-                })), qs(ws, Ps ? {
-                  text: xs,
-                  isChecked: ks,
-                  userTriggered: us
+              function Er(rr) {
+                let Wr = Mo(rr);
+                const mr = rr.isTrusted,
+                  xr = or.defaultView;
+                if (Wr && xr && !(Wr instanceof xr.HTMLElement)) return;
+                const nr = Wr && Wr.tagName;
+                if (Wr && "OPTION" === nr && (Wr = Ar.parentElement(Wr)), !Wr || !nr || 0 > uo.indexOf(nr) || po(Wr, Vr, Zr, !0)) return;
+                if (Wr.classList.contains(dr) || Rr && Wr.matches(Rr)) return;
+                let Er = Wr.value,
+                  Nr = !1;
+                const Ur = FW(Wr) || "";
+                "radio" === Ur || "checkbox" === Ur ? Nr = Wr.checked : (gr[nr.toLowerCase()] || gr[Ur]) && (Er = pW({
+                  element: Wr,
+                  maskInputOptions: gr,
+                  tagName: nr,
+                  type: Ur,
+                  value: Er,
+                  maskInputFn: Xr
+                })), Br(Wr, Sr ? {
+                  text: Er,
+                  isChecked: Nr,
+                  userTriggered: mr
                 } : {
-                  text: xs,
-                  isChecked: ks
+                  text: Er,
+                  isChecked: Nr
                 });
-                const Ms = ws.name;
-                "radio" === Qs && Ms && ks && Gs.querySelectorAll(`input[type="radio"][name="${Ms}"]`).forEach((ss => {
-                  if (ss !== ws) {
-                    const ws = ss.value;
-                    qs(ss, Ps ? {
-                      text: ws,
-                      isChecked: !ks,
+                const zr = Wr.name;
+                "radio" === Ur && zr && Nr && or.querySelectorAll(`input[type="radio"][name="${zr}"]`).forEach((rr => {
+                  if (rr !== Wr) {
+                    const Wr = rr.value;
+                    Br(rr, Sr ? {
+                      text: Wr,
+                      isChecked: !Nr,
                       userTriggered: !1
                     } : {
-                      text: ws,
-                      isChecked: !ks
+                      text: Wr,
+                      isChecked: !Nr
                     })
                   }
                 }))
               }
 
-              function qs(ss, Gs) {
-                const cs = fG.get(ss);
-                if (!cs || cs.text !== Gs.text || cs.isChecked !== Gs.isChecked) {
-                  fG.set(ss, Gs);
-                  const cs = ns.getId(ss);
-                  WG(ws)(us(us({}, Gs), {}, {
-                    id: cs
+              function Br(rr, or) {
+                const Vr = To.get(rr);
+                if (!Vr || Vr.text !== or.text || Vr.isChecked !== or.isChecked) {
+                  To.set(rr, or);
+                  const Vr = xr.getId(rr);
+                  Io(Wr)(mr(mr({}, or), {}, {
+                    id: Vr
                   }))
                 }
               }
-              const ks = ("last" === Us.input ? ["change"] : ["input", "change"]).map((ss => KG(ss, WG(xs), Gs))),
-                Qs = Gs.defaultView;
-              if (!Qs) return () => {
-                ks.forEach((ss => ss()))
+              const Nr = ("last" === nr.input ? ["change"] : ["input", "change"]).map((rr => Vo(rr, Io(Er), or))),
+                Ur = or.defaultView;
+              if (!Ur) return () => {
+                Nr.forEach((rr => rr()))
               };
-              const Ms = Qs.Object.getOwnPropertyDescriptor(Qs.HTMLInputElement.prototype, "value");
-              return Ms && Ms.set && ks.push(...[
-                [Qs.HTMLInputElement.prototype, "value"],
-                [Qs.HTMLInputElement.prototype, "checked"],
-                [Qs.HTMLSelectElement.prototype, "value"],
-                [Qs.HTMLTextAreaElement.prototype, "value"],
-                [Qs.HTMLSelectElement.prototype, "selectedIndex"],
-                [Qs.HTMLOptionElement.prototype, "selected"]
-              ].map((ss => xG(ss[0], ss[1], {
+              const zr = Ur.Object.getOwnPropertyDescriptor(Ur.HTMLInputElement.prototype, "value");
+              return zr && zr.set && Nr.push(...[
+                [Ur.HTMLInputElement.prototype, "value"],
+                [Ur.HTMLInputElement.prototype, "checked"],
+                [Ur.HTMLSelectElement.prototype, "value"],
+                [Ur.HTMLTextAreaElement.prototype, "value"],
+                [Ur.HTMLSelectElement.prototype, "selectedIndex"],
+                [Ur.HTMLOptionElement.prototype, "selected"]
+              ].map((rr => Eo(rr[0], rr[1], {
                 set() {
-                  WG(xs)({
+                  Io(Er)({
                     target: this,
                     isTrusted: !1
                   })
                 }
-              }, !1, Qs)))), WG((() => {
-                oG(ks)
+              }, !1, Ur)))), Io((() => {
+                go(Nr)
               }))
-            }(ss))), Us("mediaInteraction", (() => function(ss) {
+            }(rr))), nr("mediaInteraction", (() => function(rr) {
               let {
-                mediaInteractionCb: ws,
-                blockClass: Gs,
-                blockSelector: us,
-                mirror: ns,
-                sampling: cs,
-                doc: Es
-              } = ss;
-              const Ks = WG((ss => PG(WG((cs => {
-                  const Es = LG(cs);
-                  if (!Es || CG(Es, Gs, us, !0)) return;
+                mediaInteractionCb: Wr,
+                blockClass: or,
+                blockSelector: mr,
+                mirror: xr,
+                sampling: Vr,
+                doc: Zr
+              } = rr;
+              const dr = Io((rr => So(Io((Vr => {
+                  const Zr = Mo(Vr);
+                  if (!Zr || po(Zr, or, mr, !0)) return;
                   const {
-                    currentTime: Ks,
-                    volume: bs,
-                    muted: os,
-                    playbackRate: Zs,
-                    loop: Us
-                  } = Es;
-                  ws({
-                    type: ss,
-                    id: ns.getId(Es),
-                    currentTime: Ks,
-                    volume: bs,
-                    muted: os,
-                    playbackRate: Zs,
-                    loop: Us
+                    currentTime: dr,
+                    volume: Rr,
+                    muted: gr,
+                    playbackRate: Xr,
+                    loop: nr
+                  } = Zr;
+                  Wr({
+                    type: rr,
+                    id: xr.getId(Zr),
+                    currentTime: dr,
+                    volume: Rr,
+                    muted: gr,
+                    playbackRate: Xr,
+                    loop: nr
                   })
-                })), cs.media || 500))),
-                bs = [KG("play", Ks(Ps.Play), Es), KG("pause", Ks(Ps.Pause), Es), KG("seeked", Ks(Ps.Seeked), Es), KG("volumechange", Ks(Ps.VolumeChange), Es), KG("ratechange", Ks(Ps.RateChange), Es)];
-              return WG((() => {
-                bs.forEach((ss => ss()))
+                })), Vr.media || 500))),
+                Rr = [Vo("play", dr(Sr.Play), Zr), Vo("pause", dr(Sr.Pause), Zr), Vo("seeked", dr(Sr.Seeked), Zr), Vo("volumechange", dr(Sr.VolumeChange), Zr), Vo("ratechange", dr(Sr.RateChange), Zr)];
+              return Io((() => {
+                Rr.forEach((rr => rr()))
               }))
-            }(ss))), ss.recordDOM) {
-            const ws = function(ss) {
-              const ws = new Map,
-                Gs = new Set;
-              let us = !0;
-              const ns = ss => {
-                  if (us) try {
-                    ss()
-                  } catch (ss) {}
+            }(rr))), rr.recordDOM) {
+            const Wr = function(rr) {
+              const Wr = new Map,
+                or = new Set;
+              let mr = !0;
+              const xr = rr => {
+                  if (mr) try {
+                    rr()
+                  } catch (rr) {}
                 },
-                cs = ss => {
-                  var Gs;
-                  const us = ws.get(ss);
-                  if (us) {
-                    for (; null === (Gs = us[0]) || void 0 === Gs ? void 0 : Gs.ready;) {
-                      const ss = us.shift();
-                      (null == ss ? void 0 : ss.emit) && ns(ss.emit)
+                Vr = rr => {
+                  var or;
+                  const mr = Wr.get(rr);
+                  if (mr) {
+                    for (; null === (or = mr[0]) || void 0 === or ? void 0 : or.ready;) {
+                      const rr = mr.shift();
+                      (null == rr ? void 0 : rr.emit) && xr(rr.emit)
                     }
-                    0 === us.length && ws.delete(ss)
+                    0 === mr.length && Wr.delete(rr)
                   }
                 };
               return {
-                queueMutation(ss, Gs) {
-                  if (!ss) return void ns(Gs);
-                  const us = ws.get(ss);
-                  us ? (us.push({
-                    emit: Gs,
+                queueMutation(rr, or) {
+                  if (!rr) return void xr(or);
+                  const mr = Wr.get(rr);
+                  mr ? (mr.push({
+                    emit: or,
                     ready: !0
-                  }), cs(ss)) : ns(Gs)
+                  }), Vr(rr)) : xr(or)
                 },
-                queuePendingMutation(Es, Ks, bs) {
-                  if (!us) return () => {};
-                  let os = ws.get(Es);
-                  os || (os = [], ws.set(Es, os));
-                  const Zs = {
-                    emit: Ks,
+                queuePendingMutation(Zr, dr, Rr) {
+                  if (!mr) return () => {};
+                  let gr = Wr.get(Zr);
+                  gr || (gr = [], Wr.set(Zr, gr));
+                  const Xr = {
+                    emit: dr,
                     ready: !1
                   };
-                  os.push(Zs);
-                  let Us, Ps = !1,
-                    xs = !1;
-                  const qs = () => {
-                    Ps || xs || (Ps = !0, void 0 !== Us && Gs.delete(Us), Zs.ready = !0, Zs.emit = void 0, cs(Es))
+                  gr.push(Xr);
+                  let nr, Sr = !1,
+                    Er = !1;
+                  const Br = () => {
+                    Sr || Er || (Sr = !0, void 0 !== nr && or.delete(nr), Xr.ready = !0, Xr.emit = void 0, Vr(Zr))
                   };
                   try {
-                    Us = ss.setTimeout(qs, 5e3), Ps || xs ? ss.clearTimeout(Us) : Gs.add(Us)
-                  } catch (ss) {
-                    qs()
+                    nr = rr.setTimeout(Br, 5e3), Sr || Er ? rr.clearTimeout(nr) : or.add(nr)
+                  } catch (rr) {
+                    Br()
                   }
-                  return ws => {
-                    !xs && us && (xs = !0, void 0 !== Us && (ss.clearTimeout(Us), Gs.delete(Us)), Ps ? ws && ns(bs) : (Zs.ready = !0, ws || (Zs.emit = void 0), cs(Es)))
+                  return Wr => {
+                    !Er && mr && (Er = !0, void 0 !== nr && (rr.clearTimeout(nr), or.delete(nr)), Sr ? Wr && xr(Rr) : (Xr.ready = !0, Wr || (Xr.emit = void 0), Vr(Zr)))
                   }
                 },
                 reset() {
-                  us = !1, Gs.forEach((ws => ss.clearTimeout(ws))), Gs.clear(), ws.clear()
+                  mr = !1, or.forEach((Wr => rr.clearTimeout(Wr))), or.clear(), Wr.clear()
                 }
               }
-            }(Gs);
-            Es.push(ws.reset), Us("styleSheet", (() => function(ss, ws) {
+            }(or);
+            Zr.push(Wr.reset), nr("styleSheet", (() => function(rr, Wr) {
               let {
-                styleSheetRuleCb: Gs,
-                mirror: us,
-                stylesheetManager: ns
-              } = ss, {
-                win: cs,
-                mutationQueue: Es
-              } = ws;
-              if (!cs.CSSStyleSheet || !cs.CSSStyleSheet.prototype) return () => {};
-              const Ks = cs.CSSStyleSheet.prototype.insertRule;
-              cs.CSSStyleSheet.prototype.insertRule = new Proxy(Ks, {
-                apply: WG(((ss, ws, cs) => {
-                  const [Ks] = cs, bs = ss.apply(ws, cs);
-                  ns.onCssomSheetMutation(ws);
+                styleSheetRuleCb: or,
+                mirror: mr,
+                stylesheetManager: xr
+              } = rr, {
+                win: Vr,
+                mutationQueue: Zr
+              } = Wr;
+              if (!Vr.CSSStyleSheet || !Vr.CSSStyleSheet.prototype) return () => {};
+              const dr = Vr.CSSStyleSheet.prototype.insertRule;
+              Vr.CSSStyleSheet.prototype.insertRule = new Proxy(dr, {
+                apply: Io(((rr, Wr, Vr) => {
+                  const [dr] = Vr, Rr = rr.apply(Wr, Vr);
+                  xr.onCssomSheetMutation(Wr);
                   const {
-                    id: os,
-                    styleId: Zs
-                  } = XG(ws, us, ns.styleMirror);
-                  return (os && -1 !== os || Zs && -1 !== Zs) && Es.queueMutation(ws, (() => Gs({
-                    id: os,
-                    styleId: Zs,
+                    id: gr,
+                    styleId: Xr
+                  } = so(Wr, mr, xr.styleMirror);
+                  return (gr && -1 !== gr || Xr && -1 !== Xr) && Zr.queueMutation(Wr, (() => or({
+                    id: gr,
+                    styleId: Xr,
                     adds: [{
-                      rule: Ks,
-                      index: bs
+                      rule: dr,
+                      index: Rr
                     }]
-                  }))), bs
+                  }))), Rr
                 }), "host")
-              }), cs.CSSStyleSheet.prototype.addRule = function(ss, ws) {
-                let Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.cssRules.length;
-                return cs.CSSStyleSheet.prototype.insertRule.apply(this, [`${ss} { ${ws} }`, Gs])
+              }), Vr.CSSStyleSheet.prototype.addRule = function(rr, Wr) {
+                let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.cssRules.length;
+                return Vr.CSSStyleSheet.prototype.insertRule.apply(this, [`${rr} { ${Wr} }`, or])
               };
-              const bs = cs.CSSStyleSheet.prototype.deleteRule;
-              let os, Zs;
-              cs.CSSStyleSheet.prototype.deleteRule = new Proxy(bs, {
-                apply: WG(((ss, ws, cs) => {
-                  const [Ks] = cs, bs = ss.apply(ws, cs);
-                  ns.onCssomSheetMutation(ws);
+              const Rr = Vr.CSSStyleSheet.prototype.deleteRule;
+              let gr, Xr;
+              Vr.CSSStyleSheet.prototype.deleteRule = new Proxy(Rr, {
+                apply: Io(((rr, Wr, Vr) => {
+                  const [dr] = Vr, Rr = rr.apply(Wr, Vr);
+                  xr.onCssomSheetMutation(Wr);
                   const {
-                    id: os,
-                    styleId: Zs
-                  } = XG(ws, us, ns.styleMirror);
-                  return (os && -1 !== os || Zs && -1 !== Zs) && Es.queueMutation(ws, (() => Gs({
-                    id: os,
-                    styleId: Zs,
+                    id: gr,
+                    styleId: Xr
+                  } = so(Wr, mr, xr.styleMirror);
+                  return (gr && -1 !== gr || Xr && -1 !== Xr) && Zr.queueMutation(Wr, (() => or({
+                    id: gr,
+                    styleId: Xr,
                     removes: [{
-                      index: Ks
+                      index: dr
                     }]
-                  }))), bs
+                  }))), Rr
                 }), "host")
-              }), cs.CSSStyleSheet.prototype.removeRule = function(ss) {
-                return cs.CSSStyleSheet.prototype.deleteRule.apply(this, [ss])
-              }, cs.CSSStyleSheet.prototype.replace && (os = cs.CSSStyleSheet.prototype.replace, cs.CSSStyleSheet.prototype.replace = new Proxy(os, {
-                apply: WG(((ss, ws, cs) => {
-                  const [Ks] = cs, bs = ss.apply(ws, cs);
+              }), Vr.CSSStyleSheet.prototype.removeRule = function(rr) {
+                return Vr.CSSStyleSheet.prototype.deleteRule.apply(this, [rr])
+              }, Vr.CSSStyleSheet.prototype.replace && (gr = Vr.CSSStyleSheet.prototype.replace, Vr.CSSStyleSheet.prototype.replace = new Proxy(gr, {
+                apply: Io(((rr, Wr, Vr) => {
+                  const [dr] = Vr, Rr = rr.apply(Wr, Vr);
                   try {
-                    const ss = null == bs ? void 0 : bs.then;
-                    if (ws.ownerNode || !bs || "function" != typeof ss) return bs;
-                    ns.onCssomSheetMutation(ws);
+                    const rr = null == Rr ? void 0 : Rr.then;
+                    if (Wr.ownerNode || !Rr || "function" != typeof rr) return Rr;
+                    xr.onCssomSheetMutation(Wr);
                     const {
-                      id: cs,
-                      styleId: os
-                    } = XG(ws, us, ns.styleMirror);
-                    if (!(cs && -1 !== cs || os && -1 !== os)) return bs;
-                    const Zs = Es.queuePendingMutation(ws, (() => Gs({
-                      id: cs,
-                      styleId: os,
-                      replace: Ks
+                      id: Vr,
+                      styleId: gr
+                    } = so(Wr, mr, xr.styleMirror);
+                    if (!(Vr && -1 !== Vr || gr && -1 !== gr)) return Rr;
+                    const Xr = Zr.queuePendingMutation(Wr, (() => or({
+                      id: Vr,
+                      styleId: gr,
+                      replace: dr
                     })), (() => {
-                      const ss = Pw(ws);
-                      null !== ss && Gs({
-                        id: cs,
-                        styleId: os,
-                        replace: ss
+                      const rr = nW(Wr);
+                      null !== rr && or({
+                        id: Vr,
+                        styleId: gr,
+                        replace: rr
                       })
                     }));
                     try {
-                      ss.call(bs, (() => Zs(!0)), (() => Zs(!1)))
-                    } catch (Gs) {
-                      Zs(!1)
+                      rr.call(Rr, (() => Xr(!0)), (() => Xr(!1)))
+                    } catch (or) {
+                      Xr(!1)
                     }
-                  } catch (Gs) {}
-                  return bs
+                  } catch (or) {}
+                  return Rr
                 }), "host")
-              })), cs.CSSStyleSheet.prototype.replaceSync && (Zs = cs.CSSStyleSheet.prototype.replaceSync, cs.CSSStyleSheet.prototype.replaceSync = new Proxy(Zs, {
-                apply: WG(((ss, ws, cs) => {
-                  const [Ks] = cs, bs = ss.apply(ws, cs);
-                  ns.onCssomSheetMutation(ws);
+              })), Vr.CSSStyleSheet.prototype.replaceSync && (Xr = Vr.CSSStyleSheet.prototype.replaceSync, Vr.CSSStyleSheet.prototype.replaceSync = new Proxy(Xr, {
+                apply: Io(((rr, Wr, Vr) => {
+                  const [dr] = Vr, Rr = rr.apply(Wr, Vr);
+                  xr.onCssomSheetMutation(Wr);
                   const {
-                    id: os,
-                    styleId: Zs
-                  } = XG(ws, us, ns.styleMirror);
-                  return (os && -1 !== os || Zs && -1 !== Zs) && Es.queueMutation(ws, (() => Gs({
-                    id: os,
-                    styleId: Zs,
-                    replaceSync: Ks
-                  }))), bs
+                    id: gr,
+                    styleId: Xr
+                  } = so(Wr, mr, xr.styleMirror);
+                  return (gr && -1 !== gr || Xr && -1 !== Xr) && Zr.queueMutation(Wr, (() => or({
+                    id: gr,
+                    styleId: Xr,
+                    replaceSync: dr
+                  }))), Rr
                 }), "host")
               }));
-              const Us = {};
-              wu("CSSGroupingRule") ? Us.CSSGroupingRule = cs.CSSGroupingRule : (wu("CSSMediaRule") && (Us.CSSMediaRule = cs.CSSMediaRule), wu("CSSConditionRule") && (Us.CSSConditionRule = cs.CSSConditionRule), wu("CSSSupportsRule") && (Us.CSSSupportsRule = cs.CSSSupportsRule));
-              const Ps = {};
-              return Object.entries(Us).forEach((ss => {
-                let [ws, cs] = ss;
-                Ps[ws] = {
-                  insertRule: cs.prototype.insertRule,
-                  deleteRule: cs.prototype.deleteRule
-                }, cs.prototype.insertRule = new Proxy(Ps[ws].insertRule, {
-                  apply: WG(((ss, ws, cs) => {
-                    const [Ks] = cs, bs = ss.apply(ws, cs);
-                    ns.onCssomSheetMutation(ws.parentStyleSheet);
+              const nr = {};
+              rm("CSSGroupingRule") ? nr.CSSGroupingRule = Vr.CSSGroupingRule : (rm("CSSMediaRule") && (nr.CSSMediaRule = Vr.CSSMediaRule), rm("CSSConditionRule") && (nr.CSSConditionRule = Vr.CSSConditionRule), rm("CSSSupportsRule") && (nr.CSSSupportsRule = Vr.CSSSupportsRule));
+              const Sr = {};
+              return Object.entries(nr).forEach((rr => {
+                let [Wr, Vr] = rr;
+                Sr[Wr] = {
+                  insertRule: Vr.prototype.insertRule,
+                  deleteRule: Vr.prototype.deleteRule
+                }, Vr.prototype.insertRule = new Proxy(Sr[Wr].insertRule, {
+                  apply: Io(((rr, Wr, Vr) => {
+                    const [dr] = Vr, Rr = rr.apply(Wr, Vr);
+                    xr.onCssomSheetMutation(Wr.parentStyleSheet);
                     const {
-                      id: os,
-                      styleId: Zs
-                    } = XG(ws.parentStyleSheet, us, ns.styleMirror);
-                    if (ws.parentStyleSheet && (os && -1 !== os || Zs && -1 !== Zs)) {
-                      const ss = [...NG(ws), bs];
-                      Es.queueMutation(ws.parentStyleSheet, (() => Gs({
-                        id: os,
-                        styleId: Zs,
+                      id: gr,
+                      styleId: Xr
+                    } = so(Wr.parentStyleSheet, mr, xr.styleMirror);
+                    if (Wr.parentStyleSheet && (gr && -1 !== gr || Xr && -1 !== Xr)) {
+                      const rr = [...Yo(Wr), Rr];
+                      Zr.queueMutation(Wr.parentStyleSheet, (() => or({
+                        id: gr,
+                        styleId: Xr,
                         adds: [{
-                          rule: Ks,
-                          index: ss
+                          rule: dr,
+                          index: rr
                         }]
                       })))
                     }
-                    return bs
+                    return Rr
                   }), "host")
-                }), cs.prototype.deleteRule = new Proxy(Ps[ws].deleteRule, {
-                  apply: WG(((ss, ws, cs) => {
-                    const [Ks] = cs, bs = ss.apply(ws, cs);
-                    ns.onCssomSheetMutation(ws.parentStyleSheet);
+                }), Vr.prototype.deleteRule = new Proxy(Sr[Wr].deleteRule, {
+                  apply: Io(((rr, Wr, Vr) => {
+                    const [dr] = Vr, Rr = rr.apply(Wr, Vr);
+                    xr.onCssomSheetMutation(Wr.parentStyleSheet);
                     const {
-                      id: os,
-                      styleId: Zs
-                    } = XG(ws.parentStyleSheet, us, ns.styleMirror);
-                    if (ws.parentStyleSheet && (os && -1 !== os || Zs && -1 !== Zs)) {
-                      const ss = [...NG(ws), Ks];
-                      Es.queueMutation(ws.parentStyleSheet, (() => Gs({
-                        id: os,
-                        styleId: Zs,
+                      id: gr,
+                      styleId: Xr
+                    } = so(Wr.parentStyleSheet, mr, xr.styleMirror);
+                    if (Wr.parentStyleSheet && (gr && -1 !== gr || Xr && -1 !== Xr)) {
+                      const rr = [...Yo(Wr), dr];
+                      Zr.queueMutation(Wr.parentStyleSheet, (() => or({
+                        id: gr,
+                        styleId: Xr,
                         removes: [{
-                          index: ss
+                          index: rr
                         }]
                       })))
                     }
-                    return bs
+                    return Rr
                   }), "host")
                 })
-              })), WG((() => {
-                cs.CSSStyleSheet.prototype.insertRule = Ks, cs.CSSStyleSheet.prototype.deleteRule = bs, os && (cs.CSSStyleSheet.prototype.replace = os), Zs && (cs.CSSStyleSheet.prototype.replaceSync = Zs), Object.entries(Us).forEach((ss => {
-                  let [ws, Gs] = ss;
-                  Gs.prototype.insertRule = Ps[ws].insertRule, Gs.prototype.deleteRule = Ps[ws].deleteRule
+              })), Io((() => {
+                Vr.CSSStyleSheet.prototype.insertRule = dr, Vr.CSSStyleSheet.prototype.deleteRule = Rr, gr && (Vr.CSSStyleSheet.prototype.replace = gr), Xr && (Vr.CSSStyleSheet.prototype.replaceSync = Xr), Object.entries(nr).forEach((rr => {
+                  let [Wr, or] = rr;
+                  or.prototype.insertRule = Sr[Wr].insertRule, or.prototype.deleteRule = Sr[Wr].deleteRule
                 }))
               }))
-            }(ss, {
-              win: Gs,
-              mutationQueue: ws
-            }))), Us("adoptedStyleSheet", (() => AG(ss, ss.doc))), Us("styleDeclaration", (() => function(ss, ws) {
+            }(rr, {
+              win: or,
+              mutationQueue: Wr
+            }))), nr("adoptedStyleSheet", (() => yo(rr, rr.doc))), nr("styleDeclaration", (() => function(rr, Wr) {
               let {
-                styleDeclarationCb: Gs,
-                mirror: us,
-                ignoreCSSAttributes: ns,
-                stylesheetManager: cs
-              } = ss, {
-                win: Es,
-                mutationQueue: Ks
-              } = ws;
-              const bs = Es.CSSStyleDeclaration.prototype.setProperty;
-              Es.CSSStyleDeclaration.prototype.setProperty = new Proxy(bs, {
-                apply: WG(((ss, ws, Es) => {
-                  var bs;
-                  const [os, Zs, Us] = Es, Ps = ss.apply(ws, Es);
-                  if (ns.has(os)) return Ps;
-                  const xs = null === (bs = ws.parentRule) || void 0 === bs ? void 0 : bs.parentStyleSheet;
-                  cs.onCssomSheetMutation(xs);
+                styleDeclarationCb: or,
+                mirror: mr,
+                ignoreCSSAttributes: xr,
+                stylesheetManager: Vr
+              } = rr, {
+                win: Zr,
+                mutationQueue: dr
+              } = Wr;
+              const Rr = Zr.CSSStyleDeclaration.prototype.setProperty;
+              Zr.CSSStyleDeclaration.prototype.setProperty = new Proxy(Rr, {
+                apply: Io(((rr, Wr, Zr) => {
+                  var Rr;
+                  const [gr, Xr, nr] = Zr, Sr = rr.apply(Wr, Zr);
+                  if (xr.has(gr)) return Sr;
+                  const Er = null === (Rr = Wr.parentRule) || void 0 === Rr ? void 0 : Rr.parentStyleSheet;
+                  Vr.onCssomSheetMutation(Er);
                   const {
-                    id: qs,
-                    styleId: ks
-                  } = XG(xs, us, cs.styleMirror);
-                  if (qs && -1 !== qs || ks && -1 !== ks) {
-                    const ss = NG(ws.parentRule);
-                    Ks.queueMutation(xs, (() => Gs({
-                      id: qs,
-                      styleId: ks,
+                    id: Br,
+                    styleId: Nr
+                  } = so(Er, mr, Vr.styleMirror);
+                  if (Br && -1 !== Br || Nr && -1 !== Nr) {
+                    const rr = Yo(Wr.parentRule);
+                    dr.queueMutation(Er, (() => or({
+                      id: Br,
+                      styleId: Nr,
                       set: {
-                        property: os,
-                        value: Zs,
-                        priority: Us
+                        property: gr,
+                        value: Xr,
+                        priority: nr
                       },
-                      index: ss
+                      index: rr
                     })))
                   }
-                  return Ps
+                  return Sr
                 }), "host")
               });
-              const os = Es.CSSStyleDeclaration.prototype.removeProperty;
-              return Es.CSSStyleDeclaration.prototype.removeProperty = new Proxy(os, {
-                apply: WG(((ss, ws, Es) => {
-                  var bs;
-                  const [os] = Es, Zs = ss.apply(ws, Es);
-                  if (ns.has(os)) return Zs;
-                  const Us = null === (bs = ws.parentRule) || void 0 === bs ? void 0 : bs.parentStyleSheet;
-                  cs.onCssomSheetMutation(Us);
+              const gr = Zr.CSSStyleDeclaration.prototype.removeProperty;
+              return Zr.CSSStyleDeclaration.prototype.removeProperty = new Proxy(gr, {
+                apply: Io(((rr, Wr, Zr) => {
+                  var Rr;
+                  const [gr] = Zr, Xr = rr.apply(Wr, Zr);
+                  if (xr.has(gr)) return Xr;
+                  const nr = null === (Rr = Wr.parentRule) || void 0 === Rr ? void 0 : Rr.parentStyleSheet;
+                  Vr.onCssomSheetMutation(nr);
                   const {
-                    id: Ps,
-                    styleId: xs
-                  } = XG(Us, us, cs.styleMirror);
-                  if (Ps && -1 !== Ps || xs && -1 !== xs) {
-                    const ss = NG(ws.parentRule);
-                    Ks.queueMutation(Us, (() => Gs({
-                      id: Ps,
-                      styleId: xs,
+                    id: Sr,
+                    styleId: Er
+                  } = so(nr, mr, Vr.styleMirror);
+                  if (Sr && -1 !== Sr || Er && -1 !== Er) {
+                    const rr = Yo(Wr.parentRule);
+                    dr.queueMutation(nr, (() => or({
+                      id: Sr,
+                      styleId: Er,
                       remove: {
-                        property: os
+                        property: gr
                       },
-                      index: ss
+                      index: rr
                     })))
                   }
-                  return Zs
+                  return Xr
                 }), "host")
-              }), WG((() => {
-                Es.CSSStyleDeclaration.prototype.setProperty = bs, Es.CSSStyleDeclaration.prototype.removeProperty = os
+              }), Io((() => {
+                Zr.CSSStyleDeclaration.prototype.setProperty = Rr, Zr.CSSStyleDeclaration.prototype.removeProperty = gr
               }))
-            }(ss, {
-              win: Gs,
-              mutationQueue: ws
-            }))), ss.collectFonts && Us("font", (() => function(ss) {
+            }(rr, {
+              win: or,
+              mutationQueue: Wr
+            }))), rr.collectFonts && nr("font", (() => function(rr) {
               let {
-                fontCb: ws,
-                doc: Gs
-              } = ss;
-              const us = Gs.defaultView;
-              if (!us) return () => {};
-              const ns = [],
-                cs = new WeakMap,
-                Es = us.FontFace;
-              us.FontFace = function(ss, ws, Gs) {
-                const us = new Es(ss, ws, Gs);
-                return cs.set(us, {
-                  family: ss,
-                  buffer: "string" != typeof ws,
-                  descriptors: Gs,
-                  fontSource: "string" == typeof ws ? ws : JSON.stringify(Array.from(new Uint8Array(ws)))
-                }), us
+                fontCb: Wr,
+                doc: or
+              } = rr;
+              const mr = or.defaultView;
+              if (!mr) return () => {};
+              const xr = [],
+                Vr = new WeakMap,
+                Zr = mr.FontFace;
+              mr.FontFace = function(rr, Wr, or) {
+                const mr = new Zr(rr, Wr, or);
+                return Vr.set(mr, {
+                  family: rr,
+                  buffer: "string" != typeof Wr,
+                  descriptors: or,
+                  fontSource: "string" == typeof Wr ? Wr : JSON.stringify(Array.from(new Uint8Array(Wr)))
+                }), mr
               };
-              const Ks = zs(Gs.fonts, "add", (function(ss) {
-                return function(Gs) {
-                  return setTimeout(WG((() => {
-                    const ss = cs.get(Gs);
-                    ss && (ws(ss), cs.delete(Gs))
-                  })), 0), ss.apply(this, [Gs])
+              const dr = Cr(or.fonts, "add", (function(rr) {
+                return function(or) {
+                  return setTimeout(Io((() => {
+                    const rr = Vr.get(or);
+                    rr && (Wr(rr), Vr.delete(or))
+                  })), 0), rr.apply(this, [or])
                 }
               }));
-              return ns.push((() => {
-                us.FontFace = Es
-              })), ns.push(Ks), WG((() => {
-                ns.forEach((ss => ss()))
+              return xr.push((() => {
+                mr.FontFace = Zr
+              })), xr.push(dr), Io((() => {
+                xr.forEach((rr => rr()))
               }))
-            }(ss)))
+            }(rr)))
           }
-          Us("selection", (() => function(ss) {
+          nr("selection", (() => function(rr) {
             const {
-              doc: ws,
-              mirror: Gs,
-              blockClass: us,
-              blockSelector: ns,
-              selectionCb: cs
-            } = ss;
-            let Es = !0;
-            const Ks = WG((() => {
-              const ss = ws.getSelection();
-              if (!ss || Es && (null == ss ? void 0 : ss.isCollapsed)) return;
-              Es = ss.isCollapsed || !1;
-              const Ks = [],
-                bs = ss.rangeCount || 0;
-              for (let ws = 0; bs > ws; ws++) {
+              doc: Wr,
+              mirror: or,
+              blockClass: mr,
+              blockSelector: xr,
+              selectionCb: Vr
+            } = rr;
+            let Zr = !0;
+            const dr = Io((() => {
+              const rr = Wr.getSelection();
+              if (!rr || Zr && (null == rr ? void 0 : rr.isCollapsed)) return;
+              Zr = rr.isCollapsed || !1;
+              const dr = [],
+                Rr = rr.rangeCount || 0;
+              for (let Wr = 0; Rr > Wr; Wr++) {
                 const {
-                  startContainer: cs,
-                  startOffset: Es,
-                  endContainer: bs,
-                  endOffset: os
-                } = ss.getRangeAt(ws);
-                CG(cs, us, ns, !0) || CG(bs, us, ns, !0) || Ks.push({
-                  start: Gs.getId(cs),
-                  startOffset: Es,
-                  end: Gs.getId(bs),
-                  endOffset: os
+                  startContainer: Vr,
+                  startOffset: Zr,
+                  endContainer: Rr,
+                  endOffset: gr
+                } = rr.getRangeAt(Wr);
+                po(Vr, mr, xr, !0) || po(Rr, mr, xr, !0) || dr.push({
+                  start: or.getId(Vr),
+                  startOffset: Zr,
+                  end: or.getId(Rr),
+                  endOffset: gr
                 })
               }
-              cs({
-                Sq: Ks
+              Vr({
+                zS: dr
               })
             }));
-            return Ks(), KG("selectionchange", Ks)
-          }(ss))), Us("customElement", (() => function(ss) {
+            return dr(), Vo("selectionchange", dr)
+          }(rr))), nr("customElement", (() => function(rr) {
             let {
-              doc: ws,
-              customElementCb: Gs
-            } = ss;
-            const us = ws.defaultView;
-            return us && us.customElements ? zs(us.customElements, "define", (function(ss) {
-              return function(ws, us, ns) {
+              doc: Wr,
+              customElementCb: or
+            } = rr;
+            const mr = Wr.defaultView;
+            return mr && mr.customElements ? Cr(mr.customElements, "define", (function(rr) {
+              return function(Wr, mr, xr) {
                 try {
-                  Gs({
+                  or({
                     define: {
-                      name: ws
+                      name: Wr
                     }
                   })
-                } catch (ss) {
-                  console.warn(`Custom element callback failed for ${ws}`)
+                } catch (rr) {
+                  console.warn(`Custom element callback failed for ${Wr}`)
                 }
-                return ss.apply(this, [ws, us, ns])
+                return rr.apply(this, [Wr, mr, xr])
               }
             })) : () => {}
-          }(ss)));
-          for (const ws of ss.plugins) Us(`plugin:${ws.name}`, (() => ws.observer(ws.callback, Gs, ws.options)))
-        } catch (ss) {
+          }(rr)));
+          for (const Wr of rr.plugins) nr(`plugin:${Wr.name}`, (() => Wr.observer(Wr.callback, or, Wr.options)))
+        } catch (rr) {
           try {
-            Ks()
-          } catch (ss) {}
-          throw ss
+            dr()
+          } catch (rr) {}
+          throw rr
         }
-        return Ks
+        return dr
       }
 
-      function su(ss) {
-        return void 0 !== window[ss]
+      function jo(rr) {
+        return void 0 !== window[rr]
       }
 
-      function wu(ss) {
-        return Boolean(void 0 !== window[ss] && window[ss].prototype && "insertRule" in window[ss].prototype && "deleteRule" in window[ss].prototype)
+      function rm(rr) {
+        return Boolean(void 0 !== window[rr] && window[rr].prototype && "insertRule" in window[rr].prototype && "deleteRule" in window[rr].prototype)
       }
-      var Gu = class {
-          constructor(ss) {
-            Jw(this, "generateIdFn", void 0), Jw(this, "iframeRemoteIdToLocalIdMap", new WeakMap), Jw(this, "iframeLocalIdToRemoteIdMap", new WeakMap), this.generateIdFn = ss
+      var Wm = class {
+          constructor(rr) {
+            xW(this, "generateIdFn", void 0), xW(this, "iframeRemoteIdToLocalIdMap", new WeakMap), xW(this, "iframeLocalIdToRemoteIdMap", new WeakMap), this.generateIdFn = rr
           }
-          getId(ss, ws, Gs, us) {
-            if (0 > ws) return ws;
-            const ns = Gs || this.getRemoteIdToLocalIdMap(ss),
-              cs = us || this.getLocalIdToRemoteIdMap(ss);
-            let Es = ns.get(ws);
-            return void 0 === Es && (Es = this.generateIdFn(), ns.set(ws, Es), cs.set(Es, ws)), Es
+          getId(rr, Wr, or, mr) {
+            if (0 > Wr) return Wr;
+            const xr = or || this.getRemoteIdToLocalIdMap(rr),
+              Vr = mr || this.getLocalIdToRemoteIdMap(rr);
+            let Zr = xr.get(Wr);
+            return void 0 === Zr && (Zr = this.generateIdFn(), xr.set(Wr, Zr), Vr.set(Zr, Wr)), Zr
           }
-          getIds(ss, ws) {
-            const Gs = this.getRemoteIdToLocalIdMap(ss),
-              us = this.getLocalIdToRemoteIdMap(ss);
-            return ws.map((ws => this.getId(ss, ws, Gs, us)))
+          getIds(rr, Wr) {
+            const or = this.getRemoteIdToLocalIdMap(rr),
+              mr = this.getLocalIdToRemoteIdMap(rr);
+            return Wr.map((Wr => this.getId(rr, Wr, or, mr)))
           }
-          getRemoteId(ss, ws, Gs) {
-            var us;
-            return "number" != typeof ws || 0 > ws ? ws : null !== (us = (Gs || this.getLocalIdToRemoteIdMap(ss)).get(ws)) && void 0 !== us ? us : -1
+          getRemoteId(rr, Wr, or) {
+            var mr;
+            return "number" != typeof Wr || 0 > Wr ? Wr : null !== (mr = (or || this.getLocalIdToRemoteIdMap(rr)).get(Wr)) && void 0 !== mr ? mr : -1
           }
-          getRemoteIds(ss, ws) {
-            const Gs = this.getLocalIdToRemoteIdMap(ss);
-            return ws.map((ws => this.getRemoteId(ss, ws, Gs)))
+          getRemoteIds(rr, Wr) {
+            const or = this.getLocalIdToRemoteIdMap(rr);
+            return Wr.map((Wr => this.getRemoteId(rr, Wr, or)))
           }
-          reset(ss) {
-            if (!ss) return this.iframeRemoteIdToLocalIdMap = new WeakMap, void(this.iframeLocalIdToRemoteIdMap = new WeakMap);
-            this.iframeRemoteIdToLocalIdMap.delete(ss), this.iframeLocalIdToRemoteIdMap.delete(ss)
+          reset(rr) {
+            if (!rr) return this.iframeRemoteIdToLocalIdMap = new WeakMap, void(this.iframeLocalIdToRemoteIdMap = new WeakMap);
+            this.iframeRemoteIdToLocalIdMap.delete(rr), this.iframeLocalIdToRemoteIdMap.delete(rr)
           }
-          getRemoteIdToLocalIdMap(ss) {
-            let ws = this.iframeRemoteIdToLocalIdMap.get(ss);
-            return ws || (ws = new Map, this.iframeRemoteIdToLocalIdMap.set(ss, ws)), ws
+          getRemoteIdToLocalIdMap(rr) {
+            let Wr = this.iframeRemoteIdToLocalIdMap.get(rr);
+            return Wr || (Wr = new Map, this.iframeRemoteIdToLocalIdMap.set(rr, Wr)), Wr
           }
-          getLocalIdToRemoteIdMap(ss) {
-            let ws = this.iframeLocalIdToRemoteIdMap.get(ss);
-            return ws || (ws = new Map, this.iframeLocalIdToRemoteIdMap.set(ss, ws)), ws
+          getLocalIdToRemoteIdMap(rr) {
+            let Wr = this.iframeLocalIdToRemoteIdMap.get(rr);
+            return Wr || (Wr = new Map, this.iframeLocalIdToRemoteIdMap.set(rr, Wr)), Wr
           }
         },
-        uu = class {
-          constructor(ss) {
-            Jw(this, "iframes", new WeakMap), Jw(this, "crossOriginIframeMap", new WeakMap), Jw(this, "crossOriginIframeMirror", new Gu(Rw)), Jw(this, "crossOriginIframeStyleMirror", void 0), Jw(this, "crossOriginIframeRootIdMap", new WeakMap), Jw(this, "mirror", void 0), Jw(this, "mutationCb", void 0), Jw(this, "wrappedEmit", void 0), Jw(this, "loadListener", void 0), Jw(this, "pageHideListener", void 0), Jw(this, "stylesheetManager", void 0), Jw(this, "recordCrossOriginIframes", void 0), Jw(this, "messageHandler", void 0), Jw(this, "nestedIframeListeners", new Map), Jw(this, "attachedWindows", new WeakMap), Jw(this, "attachedDocuments", new WeakMap), Jw(this, "attachedIframes", new Map), Jw(this, "loadListenerDisposers", new WeakMap), Jw(this, "iframeElementsById", new Map), Jw(this, "pageHideHandlers", new WeakMap), this.mutationCb = ss.mutationCb, this.wrappedEmit = ss.wrappedEmit, this.stylesheetManager = ss.stylesheetManager, this.recordCrossOriginIframes = ss.recordCrossOriginIframes, this.crossOriginIframeStyleMirror = new Gu(this.stylesheetManager.styleMirror.generateId.bind(this.stylesheetManager.styleMirror)), this.mirror = ss.mirror, this.messageHandler = this.handleMessage.bind(this), this.recordCrossOriginIframes && window.addEventListener("message", this.messageHandler)
+        om = class {
+          constructor(rr) {
+            xW(this, "iframes", new WeakMap), xW(this, "crossOriginIframeMap", new WeakMap), xW(this, "crossOriginIframeMirror", new Wm(GW)), xW(this, "crossOriginIframeStyleMirror", void 0), xW(this, "crossOriginIframeRootIdMap", new WeakMap), xW(this, "mirror", void 0), xW(this, "mutationCb", void 0), xW(this, "wrappedEmit", void 0), xW(this, "loadListener", void 0), xW(this, "pageHideListener", void 0), xW(this, "stylesheetManager", void 0), xW(this, "recordCrossOriginIframes", void 0), xW(this, "messageHandler", void 0), xW(this, "nestedIframeListeners", new Map), xW(this, "attachedWindows", new WeakMap), xW(this, "attachedDocuments", new WeakMap), xW(this, "attachedIframes", new Map), xW(this, "loadListenerDisposers", new WeakMap), xW(this, "iframeElementsById", new Map), xW(this, "pageHideHandlers", new WeakMap), this.mutationCb = rr.mutationCb, this.wrappedEmit = rr.wrappedEmit, this.stylesheetManager = rr.stylesheetManager, this.recordCrossOriginIframes = rr.recordCrossOriginIframes, this.crossOriginIframeStyleMirror = new Wm(this.stylesheetManager.styleMirror.generateId.bind(this.stylesheetManager.styleMirror)), this.mirror = rr.mirror, this.messageHandler = this.handleMessage.bind(this), this.recordCrossOriginIframes && window.addEventListener("message", this.messageHandler)
           }
-          addIframe(ss) {
-            this.iframes.set(ss, !0), ss.contentWindow && this.crossOriginIframeMap.set(ss.contentWindow, ss)
+          addIframe(rr) {
+            this.iframes.set(rr, !0), rr.contentWindow && this.crossOriginIframeMap.set(rr.contentWindow, rr)
           }
-          registerLoadListenerDisposer(ss, ws) {
-            let Gs = this.loadListenerDisposers.get(ss);
-            Gs || (Gs = new Set, this.loadListenerDisposers.set(ss, Gs)), Gs.add(ws);
-            const us = this.mirror.getId(ss); - 1 !== us && this.iframeElementsById.set(us, ss)
+          registerLoadListenerDisposer(rr, Wr) {
+            let or = this.loadListenerDisposers.get(rr);
+            or || (or = new Set, this.loadListenerDisposers.set(rr, or)), or.add(Wr);
+            const mr = this.mirror.getId(rr); - 1 !== mr && this.iframeElementsById.set(mr, rr)
           }
-          getIframeElementById(ss) {
-            var ws, Gs, us;
-            return null !== (ws = null !== (Gs = null === (us = this.attachedIframes.get(ss)) || void 0 === us ? void 0 : us.element) && void 0 !== Gs ? Gs : this.iframeElementsById.get(ss)) && void 0 !== ws ? ws : null
+          getIframeElementById(rr) {
+            var Wr, or, mr;
+            return null !== (Wr = null !== (or = null === (mr = this.attachedIframes.get(rr)) || void 0 === mr ? void 0 : mr.element) && void 0 !== or ? or : this.iframeElementsById.get(rr)) && void 0 !== Wr ? Wr : null
           }
-          forgetIframeId(ss) {
-            this.attachedIframes.delete(ss), this.iframeElementsById.delete(ss)
+          forgetIframeId(rr) {
+            this.attachedIframes.delete(rr), this.iframeElementsById.delete(rr)
           }
-          disposeLoadListeners(ss) {
-            const ws = this.loadListenerDisposers.get(ss);
-            ws && (ws.forEach((ss => bG(ss))), this.loadListenerDisposers.delete(ss))
+          disposeLoadListeners(rr) {
+            const Wr = this.loadListenerDisposers.get(rr);
+            Wr && (Wr.forEach((rr => Ro(rr))), this.loadListenerDisposers.delete(rr))
           }
-          removePageHideListener(ss) {
-            const ws = this.pageHideHandlers.get(ss);
-            ws && (ws.forEach((ss => {
+          removePageHideListener(rr) {
+            const Wr = this.pageHideHandlers.get(rr);
+            Wr && (Wr.forEach((rr => {
               let {
-                win: ws,
-                handler: Gs
-              } = ss;
-              jG(ws, "pagehide", Gs)
-            })), this.pageHideHandlers.delete(ss))
+                win: Wr,
+                handler: or
+              } = rr;
+              Zo(Wr, "pagehide", or)
+            })), this.pageHideHandlers.delete(rr))
           }
-          addLoadListener(ss) {
-            this.loadListener = ss
+          addLoadListener(rr) {
+            this.loadListener = rr
           }
-          addPageHideListener(ss) {
-            this.pageHideListener = ss
+          addPageHideListener(rr) {
+            this.pageHideListener = rr
           }
           removeLoadListener() {
             this.loadListener = void 0
           }
-          trackIframeContent(ss, ws) {
-            const Gs = this.mirror.getId(ss);
-            return this.attachedIframes.set(Gs, {
-              element: ss,
-              content: ws
-            }), Gs
+          trackIframeContent(rr, Wr) {
+            const or = this.mirror.getId(rr);
+            return this.attachedIframes.set(or, {
+              element: rr,
+              content: Wr
+            }), or
           }
-          attachIframe(ss, ws) {
-            var Gs;
-            const us = this.trackIframeContent(ss, ws);
-            if (ss.contentDocument) {
-              let ws = this.attachedDocuments.get(ss);
-              ws || (ws = new Set, this.attachedDocuments.set(ss, ws)), ws.add(ss.contentDocument)
+          attachIframe(rr, Wr) {
+            var or;
+            const mr = this.trackIframeContent(rr, Wr);
+            if (rr.contentDocument) {
+              let Wr = this.attachedDocuments.get(rr);
+              Wr || (Wr = new Set, this.attachedDocuments.set(rr, Wr)), Wr.add(rr.contentDocument)
             }
             this.mutationCb({
               adds: [{
-                parentId: us,
+                parentId: mr,
                 nextId: null,
-                node: ws
+                node: Wr
               }],
               removes: [],
               texts: [],
               attributes: [],
               isAttachIframe: !0
             });
-            const ns = ss.contentWindow;
-            if (this.recordCrossOriginIframes && ns && !this.nestedIframeListeners.has(ns)) {
-              const ws = this.handleMessage.bind(this);
-              bG((() => {
-                ns.addEventListener("message", ws), this.nestedIframeListeners.set(ns, ws);
-                let Gs = this.attachedWindows.get(ss);
-                Gs || (Gs = new Set, this.attachedWindows.set(ss, Gs)), Gs.add(ns)
+            const xr = rr.contentWindow;
+            if (this.recordCrossOriginIframes && xr && !this.nestedIframeListeners.has(xr)) {
+              const Wr = this.handleMessage.bind(this);
+              Ro((() => {
+                xr.addEventListener("message", Wr), this.nestedIframeListeners.set(xr, Wr);
+                let or = this.attachedWindows.get(rr);
+                or || (or = new Set, this.attachedWindows.set(rr, or)), or.add(xr)
               }))
             }
-            bG((() => {
-              const ws = ss.contentWindow;
-              if (!ws) return;
-              let Gs = this.pageHideHandlers.get(ss);
-              if (Gs)
-                for (const ss of Gs)
-                  if (ss.win === ws) return;
-              const us = () => {
-                var ws;
-                null === (ws = this.pageHideListener) || void 0 === ws || ws.call(this, ss), ss.contentDocument && this.mirror.removeNodeFromMap(ss.contentDocument)
+            Ro((() => {
+              const Wr = rr.contentWindow;
+              if (!Wr) return;
+              let or = this.pageHideHandlers.get(rr);
+              if (or)
+                for (const rr of or)
+                  if (rr.win === Wr) return;
+              const mr = () => {
+                var Wr;
+                null === (Wr = this.pageHideListener) || void 0 === Wr || Wr.call(this, rr), rr.contentDocument && this.mirror.removeNodeFromMap(rr.contentDocument)
               };
-              ws.addEventListener("pagehide", us), Gs || (Gs = new Set, this.pageHideHandlers.set(ss, Gs)), Gs.add({
-                win: ws,
-                handler: us
+              Wr.addEventListener("pagehide", mr), or || (or = new Set, this.pageHideHandlers.set(rr, or)), or.add({
+                win: Wr,
+                handler: mr
               })
-            })), null === (Gs = this.loadListener) || void 0 === Gs || Gs.call(this, ss), ss.contentDocument && ss.contentDocument.adoptedStyleSheets && ss.contentDocument.adoptedStyleSheets.length > 0 && this.stylesheetManager.adoptStyleSheets(ss.contentDocument.adoptedStyleSheets, this.mirror.getId(ss.contentDocument))
+            })), null === (or = this.loadListener) || void 0 === or || or.call(this, rr), rr.contentDocument && rr.contentDocument.adoptedStyleSheets && rr.contentDocument.adoptedStyleSheets.length > 0 && this.stylesheetManager.adoptStyleSheets(rr.contentDocument.adoptedStyleSheets, this.mirror.getId(rr.contentDocument))
           }
-          handleMessage(ss) {
-            const ws = ss;
-            if ("rrweb" !== ws.data.type || ws.origin !== ws.data.origin) return;
-            if (!ss.source) return;
-            const Gs = this.crossOriginIframeMap.get(ss.source);
-            if (!Gs) return;
-            const us = this.transformCrossOriginEvent(Gs, ws.data.event);
-            us && this.wrappedEmit(us, ws.data.isCheckout)
+          handleMessage(rr) {
+            const Wr = rr;
+            if ("rrweb" !== Wr.data.type || Wr.origin !== Wr.data.origin) return;
+            if (!rr.source) return;
+            const or = this.crossOriginIframeMap.get(rr.source);
+            if (!or) return;
+            const mr = this.transformCrossOriginEvent(or, Wr.data.event);
+            mr && this.wrappedEmit(mr, Wr.data.isCheckout)
           }
-          transformCrossOriginEvent(ss, ws) {
-            switch (ws.type) {
-              case Ks.FullSnapshot: {
-                this.crossOriginIframeMirror.reset(ss), this.crossOriginIframeStyleMirror.reset(ss), this.replaceIdOnNode(ws.data.node, ss);
-                const Gs = ws.data.node.id;
-                return this.crossOriginIframeRootIdMap.set(ss, Gs), this.patchRootIdOnNode(ws.data.node, Gs), this.trackIframeContent(ss, ws.data.node), {
-                  timestamp: ws.timestamp,
-                  type: Ks.IncrementalSnapshot,
+          transformCrossOriginEvent(rr, Wr) {
+            switch (Wr.type) {
+              case dr.FullSnapshot: {
+                this.crossOriginIframeMirror.reset(rr), this.crossOriginIframeStyleMirror.reset(rr), this.replaceIdOnNode(Wr.data.node, rr);
+                const or = Wr.data.node.id;
+                return this.crossOriginIframeRootIdMap.set(rr, or), this.patchRootIdOnNode(Wr.data.node, or), this.trackIframeContent(rr, Wr.data.node), {
+                  timestamp: Wr.timestamp,
+                  type: dr.IncrementalSnapshot,
                   data: {
-                    source: bs.Mutation,
+                    source: Rr.Mutation,
                     adds: [{
-                      parentId: this.mirror.getId(ss),
+                      parentId: this.mirror.getId(rr),
                       nextId: null,
-                      node: ws.data.node
+                      node: Wr.data.node
                     }],
                     removes: [],
                     texts: [],
@@ -3013,436 +3013,436 @@ export const modules = {
                   }
                 }
               }
-              case Ks.Meta:
-              case Ks.Load:
-              case Ks.DomContentLoaded:
+              case dr.Meta:
+              case dr.Load:
+              case dr.DomContentLoaded:
                 return !1;
-              case Ks.Plugin:
-                return ws;
-              case Ks.Custom:
-                return this.replaceIds(ws.data.payload, ss, ["id", "parentId", "previousId", "nextId"]), ws;
-              case Ks.IncrementalSnapshot:
-                switch (ws.data.source) {
-                  case bs.Mutation:
-                    return ws.data.adds.forEach((ws => {
-                      this.replaceIds(ws, ss, ["parentId", "nextId", "previousId"]), this.replaceIdOnNode(ws.node, ss);
-                      const Gs = this.crossOriginIframeRootIdMap.get(ss);
-                      Gs && this.patchRootIdOnNode(ws.node, Gs)
-                    })), ws.data.removes.forEach((ws => {
-                      this.replaceIds(ws, ss, ["parentId", "id"])
-                    })), ws.data.attributes.forEach((ws => {
-                      this.replaceIds(ws, ss, ["id"])
-                    })), ws.data.texts.forEach((ws => {
-                      this.replaceIds(ws, ss, ["id"])
-                    })), ws;
-                  case bs.Drag:
-                  case bs.TouchMove:
-                  case bs.MouseMove:
-                    return ws.data.positions.forEach((ws => {
-                      this.replaceIds(ws, ss, ["id"])
-                    })), ws;
-                  case bs.ViewportResize:
+              case dr.Plugin:
+                return Wr;
+              case dr.Custom:
+                return this.replaceIds(Wr.data.payload, rr, ["id", "parentId", "previousId", "nextId"]), Wr;
+              case dr.IncrementalSnapshot:
+                switch (Wr.data.source) {
+                  case Rr.Mutation:
+                    return Wr.data.adds.forEach((Wr => {
+                      this.replaceIds(Wr, rr, ["parentId", "nextId", "previousId"]), this.replaceIdOnNode(Wr.node, rr);
+                      const or = this.crossOriginIframeRootIdMap.get(rr);
+                      or && this.patchRootIdOnNode(Wr.node, or)
+                    })), Wr.data.removes.forEach((Wr => {
+                      this.replaceIds(Wr, rr, ["parentId", "id"])
+                    })), Wr.data.attributes.forEach((Wr => {
+                      this.replaceIds(Wr, rr, ["id"])
+                    })), Wr.data.texts.forEach((Wr => {
+                      this.replaceIds(Wr, rr, ["id"])
+                    })), Wr;
+                  case Rr.Drag:
+                  case Rr.TouchMove:
+                  case Rr.MouseMove:
+                    return Wr.data.positions.forEach((Wr => {
+                      this.replaceIds(Wr, rr, ["id"])
+                    })), Wr;
+                  case Rr.ViewportResize:
                     return !1;
-                  case bs.MediaInteraction:
-                  case bs.MouseInteraction:
-                  case bs.Scroll:
-                  case bs.CanvasMutation:
-                  case bs.Input:
-                    return this.replaceIds(ws.data, ss, ["id"]), ws;
-                  case bs.StyleSheetRule:
-                  case bs.StyleDeclaration:
-                    return this.replaceIds(ws.data, ss, ["id"]), this.replaceStyleIds(ws.data, ss, ["styleId"]), ws;
-                  case bs.Font:
-                    return ws;
-                  case bs.Selection:
-                    return ws.data.Sq.forEach((ws => {
-                      this.replaceIds(ws, ss, ["start", "end"])
-                    })), ws;
-                  case bs.AdoptedStyleSheet:
-                    var Gs;
-                    return this.replaceIds(ws.data, ss, ["id"]), this.replaceStyleIds(ws.data, ss, ["styleIds"]), null === (Gs = ws.data.styles) || void 0 === Gs || Gs.forEach((ws => {
-                      this.replaceStyleIds(ws, ss, ["styleId"])
-                    })), ws
+                  case Rr.MediaInteraction:
+                  case Rr.MouseInteraction:
+                  case Rr.Scroll:
+                  case Rr.CanvasMutation:
+                  case Rr.Input:
+                    return this.replaceIds(Wr.data, rr, ["id"]), Wr;
+                  case Rr.StyleSheetRule:
+                  case Rr.StyleDeclaration:
+                    return this.replaceIds(Wr.data, rr, ["id"]), this.replaceStyleIds(Wr.data, rr, ["styleId"]), Wr;
+                  case Rr.Font:
+                    return Wr;
+                  case Rr.Selection:
+                    return Wr.data.zS.forEach((Wr => {
+                      this.replaceIds(Wr, rr, ["start", "end"])
+                    })), Wr;
+                  case Rr.AdoptedStyleSheet:
+                    var or;
+                    return this.replaceIds(Wr.data, rr, ["id"]), this.replaceStyleIds(Wr.data, rr, ["styleIds"]), null === (or = Wr.data.styles) || void 0 === or || or.forEach((Wr => {
+                      this.replaceStyleIds(Wr, rr, ["styleId"])
+                    })), Wr
                 }
             }
             return !1
           }
-          replace(ss, ws, Gs, us) {
-            for (const ns of us)(Array.isArray(ws[ns]) || "number" == typeof ws[ns]) && (ws[ns] = Array.isArray(ws[ns]) ? ss.getIds(Gs, ws[ns]) : ss.getId(Gs, ws[ns]));
-            return ws
+          replace(rr, Wr, or, mr) {
+            for (const xr of mr)(Array.isArray(Wr[xr]) || "number" == typeof Wr[xr]) && (Wr[xr] = Array.isArray(Wr[xr]) ? rr.getIds(or, Wr[xr]) : rr.getId(or, Wr[xr]));
+            return Wr
           }
-          replaceIds(ss, ws, Gs) {
-            return this.replace(this.crossOriginIframeMirror, ss, ws, Gs)
+          replaceIds(rr, Wr, or) {
+            return this.replace(this.crossOriginIframeMirror, rr, Wr, or)
           }
-          replaceStyleIds(ss, ws, Gs) {
-            return this.replace(this.crossOriginIframeStyleMirror, ss, ws, Gs)
+          replaceStyleIds(rr, Wr, or) {
+            return this.replace(this.crossOriginIframeStyleMirror, rr, Wr, or)
           }
-          replaceIdOnNode(ss, ws) {
-            this.replaceIds(ss, ws, ["id", "rootId"]), "childNodes" in ss && ss.childNodes.forEach((ss => {
-              this.replaceIdOnNode(ss, ws)
+          replaceIdOnNode(rr, Wr) {
+            this.replaceIds(rr, Wr, ["id", "rootId"]), "childNodes" in rr && rr.childNodes.forEach((rr => {
+              this.replaceIdOnNode(rr, Wr)
             }))
           }
-          patchRootIdOnNode(ss, ws) {
-            ss.type === xs.Document || ss.rootId || (ss.rootId = ws), "childNodes" in ss && ss.childNodes.forEach((ss => {
-              this.patchRootIdOnNode(ss, ws)
+          patchRootIdOnNode(rr, Wr) {
+            rr.type === Er.Document || rr.rootId || (rr.rootId = Wr), "childNodes" in rr && rr.childNodes.forEach((rr => {
+              this.patchRootIdOnNode(rr, Wr)
             }))
           }
-          removeIframeById(ss) {
-            const ws = this.attachedIframes.get(ss),
-              Gs = (null == ws ? void 0 : ws.element) || this.iframeElementsById.get(ss) || this.mirror.WEs(ss);
-            if (this.iframeElementsById.delete(ss), Gs) {
-              const ss = Gs.contentWindow,
-                ws = this.attachedWindows.get(Gs);
-              ws && (ws.forEach((ss => {
-                const ws = this.nestedIframeListeners.get(ss);
-                ws && (jG(ss, "message", ws), this.nestedIframeListeners.delete(ss)), this.crossOriginIframeMap.delete(ss)
-              })), this.attachedWindows.delete(Gs)), ss && this.nestedIframeListeners.has(ss) && (jG(ss, "message", this.nestedIframeListeners.get(ss)), this.nestedIframeListeners.delete(ss)), ss && this.crossOriginIframeMap.delete(ss), this.iframes.delete(Gs), this.disposeLoadListeners(Gs), this.removePageHideListener(Gs);
-              const us = this.attachedDocuments.get(Gs);
-              us && (us.forEach((ss => {
-                bG((() => this.mirror.removeNodeFromMap(ss)))
-              })), bG((() => YG(Gs, us))), this.attachedDocuments.delete(Gs))
+          removeIframeById(rr) {
+            const Wr = this.attachedIframes.get(rr),
+              or = (null == Wr ? void 0 : Wr.element) || this.iframeElementsById.get(rr) || this.mirror.RH(rr);
+            if (this.iframeElementsById.delete(rr), or) {
+              const rr = or.contentWindow,
+                Wr = this.attachedWindows.get(or);
+              Wr && (Wr.forEach((rr => {
+                const Wr = this.nestedIframeListeners.get(rr);
+                Wr && (Zo(rr, "message", Wr), this.nestedIframeListeners.delete(rr)), this.crossOriginIframeMap.delete(rr)
+              })), this.attachedWindows.delete(or)), rr && this.nestedIframeListeners.has(rr) && (Zo(rr, "message", this.nestedIframeListeners.get(rr)), this.nestedIframeListeners.delete(rr)), rr && this.crossOriginIframeMap.delete(rr), this.iframes.delete(or), this.disposeLoadListeners(or), this.removePageHideListener(or);
+              const mr = this.attachedDocuments.get(or);
+              mr && (mr.forEach((rr => {
+                Ro((() => this.mirror.removeNodeFromMap(rr)))
+              })), Ro((() => Ho(or, mr))), this.attachedDocuments.delete(or))
             }
-            ws && this.attachedIframes.delete(ss)
+            Wr && this.attachedIframes.delete(rr)
           }
           cleanupDetachedIframes() {
             if (0 === this.attachedIframes.size) return;
-            const ss = [];
-            this.attachedIframes.forEach(((ws, Gs) => {
-              this.mirror.has(Gs) || ss.push(Gs)
-            })), ss.forEach((ss => this.removeIframeById(ss)))
+            const rr = [];
+            this.attachedIframes.forEach(((Wr, or) => {
+              this.mirror.has(or) || rr.push(or)
+            })), rr.forEach((rr => this.removeIframeById(rr)))
           }
           reattachIframes() {
-            this.attachedIframes.forEach(((ss, ws) => {
+            this.attachedIframes.forEach(((rr, Wr) => {
               let {
-                content: Gs
-              } = ss;
-              this.mirror.has(ws) ? this.mutationCb({
+                content: or
+              } = rr;
+              this.mirror.has(Wr) ? this.mutationCb({
                 adds: [{
-                  parentId: ws,
+                  parentId: Wr,
                   nextId: null,
-                  node: Gs
+                  node: or
                 }],
                 removes: [],
                 texts: [],
                 attributes: [],
                 isAttachIframe: !0
-              }) : this.attachedIframes.delete(ws)
+              }) : this.attachedIframes.delete(Wr)
             }))
           }
           destroy() {
-            this.recordCrossOriginIframes && jG(window, "message", this.messageHandler), this.nestedIframeListeners.forEach(((ss, ws) => {
-              jG(ws, "message", ss)
+            this.recordCrossOriginIframes && Zo(window, "message", this.messageHandler), this.nestedIframeListeners.forEach(((rr, Wr) => {
+              Zo(Wr, "message", rr)
             })), this.nestedIframeListeners.clear();
-            const ss = new Set;
-            this.iframeElementsById.forEach((ws => ss.add(ws))), this.attachedIframes.forEach((ws => {
+            const rr = new Set;
+            this.iframeElementsById.forEach((Wr => rr.add(Wr))), this.attachedIframes.forEach((Wr => {
               let {
-                element: Gs
-              } = ws;
-              return ss.add(Gs)
-            })), ss.forEach((ss => {
-              this.disposeLoadListeners(ss), this.removePageHideListener(ss)
+                element: or
+              } = Wr;
+              return rr.add(or)
+            })), rr.forEach((rr => {
+              this.disposeLoadListeners(rr), this.removePageHideListener(rr)
             })), this.crossOriginIframeMirror.reset(), this.crossOriginIframeStyleMirror.reset(), this.attachedIframes.clear(), this.crossOriginIframeMap = new WeakMap, this.iframes = new WeakMap, this.crossOriginIframeRootIdMap = new WeakMap, this.loadListenerDisposers = new WeakMap, this.pageHideHandlers = new WeakMap, this.attachedDocuments = new WeakMap, this.attachedWindows = new WeakMap, this.iframeElementsById = new Map
           }
         },
-        nu = class {
-          constructor(ss) {
-            Jw(this, "shadowDoms", new WeakSet), Jw(this, "mutationCb", void 0), Jw(this, "scrollCb", void 0), Jw(this, "bypassOptions", void 0), Jw(this, "mirror", void 0), Jw(this, "restoreHandlers", []), this.mutationCb = ss.mutationCb, this.scrollCb = ss.scrollCb, this.bypassOptions = ss.bypassOptions, this.mirror = ss.mirror, this.init()
+        mm = class {
+          constructor(rr) {
+            xW(this, "shadowDoms", new WeakSet), xW(this, "mutationCb", void 0), xW(this, "scrollCb", void 0), xW(this, "bypassOptions", void 0), xW(this, "mirror", void 0), xW(this, "restoreHandlers", []), this.mutationCb = rr.mutationCb, this.scrollCb = rr.scrollCb, this.bypassOptions = rr.bypassOptions, this.mirror = rr.mirror, this.init()
           }
           init() {
             this.reset(), this.patchAttachShadow(Element, document)
           }
-          addShadowRoot(ss, ws) {
-            var Gs, ns;
-            if (!bw(ss)) return;
-            if (this.shadowDoms.has(ss)) return;
-            this.shadowDoms.add(ss);
-            const cs = null !== (Gs = null === (ns = Os.host(ss)) || void 0 === ns ? void 0 : ns.ownerDocument) && void 0 !== Gs ? Gs : ws,
+          addShadowRoot(rr, Wr) {
+            var or, xr;
+            if (!dW(rr)) return;
+            if (this.shadowDoms.has(rr)) return;
+            this.shadowDoms.add(rr);
+            const Vr = null !== (or = null === (xr = Ar.host(rr)) || void 0 === xr ? void 0 : xr.ownerDocument) && void 0 !== or ? or : Wr,
               {
-                observer: Es,
-                buffer: Ks
-              } = pG(us(us({}, this.bypassOptions), {}, {
-                doc: cs,
+                observer: Zr,
+                buffer: dr
+              } = Jo(mr(mr({}, this.bypassOptions), {}, {
+                doc: Vr,
                 mutationCb: this.mutationCb,
                 mirror: this.mirror,
                 shadowDomManager: this
-              }), ss);
+              }), rr);
             this.restoreHandlers.push({
-              doc: cs,
+              doc: Vr,
               handler() {
-                Es.disconnect(), Ks.destroy(), Ks.releaseCanvasManager();
-                const ss = VG.indexOf(Ks); - 1 !== ss && VG.splice(ss, 1)
+                Zr.disconnect(), dr.destroy(), dr.releaseCanvasManager();
+                const rr = vo.indexOf(dr); - 1 !== rr && vo.splice(rr, 1)
               }
             }), this.restoreHandlers.push({
-              doc: cs,
-              handler: vG(us(us({}, this.bypassOptions), {}, {
+              doc: Vr,
+              handler: qo(mr(mr({}, this.bypassOptions), {}, {
                 scrollCb: this.scrollCb,
-                doc: ss,
+                doc: rr,
                 mirror: this.mirror
               }))
             }), setTimeout((() => {
-              ss.adoptedStyleSheets && ss.adoptedStyleSheets.length > 0 && this.bypassOptions.stylesheetManager.adoptStyleSheets(ss.adoptedStyleSheets, this.mirror.getId(Os.host(ss))), this.restoreHandlers.push({
-                doc: cs,
-                handler: AG({
+              rr.adoptedStyleSheets && rr.adoptedStyleSheets.length > 0 && this.bypassOptions.stylesheetManager.adoptStyleSheets(rr.adoptedStyleSheets, this.mirror.getId(Ar.host(rr))), this.restoreHandlers.push({
+                doc: Vr,
+                handler: yo({
                   mirror: this.mirror,
                   stylesheetManager: this.bypassOptions.stylesheetManager
-                }, ss)
+                }, rr)
               })
             }), 0)
           }
-          observeAttachShadow(ss) {
-            bG((() => {
-              const ws = ss.contentWindow,
-                Gs = ss.contentDocument;
-              ws && Gs && this.patchAttachShadow(ws.Element, Gs)
+          observeAttachShadow(rr) {
+            Ro((() => {
+              const Wr = rr.contentWindow,
+                or = rr.contentDocument;
+              Wr && or && this.patchAttachShadow(Wr.Element, or)
             }))
           }
-          patchAttachShadow(ss, ws) {
-            const Gs = this;
+          patchAttachShadow(rr, Wr) {
+            const or = this;
             this.restoreHandlers.push({
-              doc: ws,
-              handler: zs(ss.prototype, "attachShadow", (function(ss) {
-                return function(us) {
-                  const ns = ss.call(this, us),
-                    cs = Os.shadowRoot(this);
-                  return cs && IG(this) && Gs.addShadowRoot(cs, ws), ns
+              doc: Wr,
+              handler: Cr(rr.prototype, "attachShadow", (function(rr) {
+                return function(mr) {
+                  const xr = rr.call(this, mr),
+                    Vr = Ar.shadowRoot(this);
+                  return Vr && wo(this) && or.addShadowRoot(Vr, Wr), xr
                 }
               }))
             })
           }
           reset() {
-            this.restoreHandlers.forEach((ss => {
+            this.restoreHandlers.forEach((rr => {
               let {
-                handler: ws
-              } = ss;
+                handler: Wr
+              } = rr;
               try {
-                ws()
-              } catch (ws) {}
+                Wr()
+              } catch (Wr) {}
             })), this.restoreHandlers = [], this.shadowDoms = new WeakSet
           }
-          resetForDoc(ss) {
-            const ws = [];
-            for (const Gs of this.restoreHandlers)
-              if (Gs.doc === ss) try {
-                Gs.handler()
-              } catch (ss) {} else ws.push(Gs);
-            this.restoreHandlers = ws
+          resetForDoc(rr) {
+            const Wr = [];
+            for (const or of this.restoreHandlers)
+              if (or.doc === rr) try {
+                or.handler()
+              } catch (rr) {} else Wr.push(or);
+            this.restoreHandlers = Wr
           }
         },
-        cu = "skip-frame";
+        xm = "skip-frame";
 
-      function Eu(ss) {
-        if ("object" != typeof ss || null === ss) return !1;
+      function Vm(rr) {
+        if ("object" != typeof rr || null === rr) return !1;
         const {
-          x: ws,
-          y: Gs,
-          width: us,
-          height: ns
-        } = ss;
-        return Number.isFinite(ws) && Number.isFinite(Gs) && Number.isFinite(us) && Number.isFinite(ns) && us >= 0 && ns >= 0
+          x: Wr,
+          y: or,
+          width: mr,
+          height: xr
+        } = rr;
+        return Number.isFinite(Wr) && Number.isFinite(or) && Number.isFinite(mr) && Number.isFinite(xr) && mr >= 0 && xr >= 0
       }
-      for (var Ju = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/", Ku = "undefined" == typeof Uint8Array ? [] : new Uint8Array(256), ju = 0; 64 > ju; ju++) Ku[Ju.charCodeAt(ju)] = ju;
-      var bu = function(ss) {
-          var ws, Gs = new Uint8Array(ss),
-            us = Gs.length,
-            ns = "";
-          for (ws = 0; us > ws; ws += 3) ns += Ju[Gs[ws] >> 2], ns += Ju[(3 & Gs[ws]) << 4 | Gs[ws + 1] >> 4], ns += Ju[(15 & Gs[ws + 1]) << 2 | Gs[ws + 2] >> 6], ns += Ju[63 & Gs[ws + 2]];
-          return us % 3 == 2 ? ns = ns.substring(0, ns.length - 1) + "=" : us % 3 == 1 && (ns = ns.substring(0, ns.length - 2) + "=="), ns
+      for (var Zm = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/", dm = "undefined" == typeof Uint8Array ? [] : new Uint8Array(256), Rm = 0; 64 > Rm; Rm++) dm[Zm.charCodeAt(Rm)] = Rm;
+      var gm = function(rr) {
+          var Wr, or = new Uint8Array(rr),
+            mr = or.length,
+            xr = "";
+          for (Wr = 0; mr > Wr; Wr += 3) xr += Zm[or[Wr] >> 2], xr += Zm[(3 & or[Wr]) << 4 | or[Wr + 1] >> 4], xr += Zm[(15 & or[Wr + 1]) << 2 | or[Wr + 2] >> 6], xr += Zm[63 & or[Wr + 2]];
+          return mr % 3 == 2 ? xr = xr.substring(0, xr.length - 1) + "=" : mr % 3 == 1 && (xr = xr.substring(0, xr.length - 2) + "=="), xr
         },
-        ou = !1,
-        Zu = new Map,
-        Uu = (ss, ws, Gs) => {
-          if (!ss || !qu(ss, ws) && "object" != typeof ss) return;
-          const us = function(ss, ws) {
-            let Gs = Zu.get(ss);
-            return Gs || (Gs = new Map, Zu.set(ss, Gs)), Gs.has(ws) || Gs.set(ws, []), Gs.get(ws)
-          }(Gs, ss.constructor.name);
-          let ns = us.indexOf(ss);
-          return -1 === ns && (ns = us.length, us.push(ss)), ns
+        Xm = !1,
+        nm = new Map,
+        Sm = (rr, Wr, or) => {
+          if (!rr || !Nm(rr, Wr) && "object" != typeof rr) return;
+          const mr = function(rr, Wr) {
+            let or = nm.get(rr);
+            return or || (or = new Map, nm.set(rr, or)), or.has(Wr) || or.set(Wr, []), or.get(Wr)
+          }(or, rr.constructor.name);
+          let xr = mr.indexOf(rr);
+          return -1 === xr && (xr = mr.length, mr.push(rr)), xr
         };
 
-      function Pu(ss, ws, Gs, us) {
-        if (ss instanceof Array) return ss.map((ss => Pu(ss, ws, Gs, us)));
-        if (null === ss) return ss;
-        if (ss instanceof Float32Array || ss instanceof Float64Array || ss instanceof Int32Array || ss instanceof Uint32Array || ss instanceof Uint8Array || ss instanceof Uint16Array || ss instanceof Int16Array || ss instanceof Int8Array || ss instanceof Uint8ClampedArray) return {
-          rr_type: ss.constructor.name,
-          args: [Object.values(ss)]
+      function Em(rr, Wr, or, mr) {
+        if (rr instanceof Array) return rr.map((rr => Em(rr, Wr, or, mr)));
+        if (null === rr) return rr;
+        if (rr instanceof Float32Array || rr instanceof Float64Array || rr instanceof Int32Array || rr instanceof Uint32Array || rr instanceof Uint8Array || rr instanceof Uint16Array || rr instanceof Int16Array || rr instanceof Int8Array || rr instanceof Uint8ClampedArray) return {
+          rr_type: rr.constructor.name,
+          args: [Object.values(rr)]
         };
-        if (ss instanceof ArrayBuffer) return {
-          rr_type: ss.constructor.name,
-          base64: bu(ss)
+        if (rr instanceof ArrayBuffer) return {
+          rr_type: rr.constructor.name,
+          base64: gm(rr)
         };
-        if (ss instanceof DataView) return {
-          rr_type: ss.constructor.name,
-          args: [Pu(ss.buffer, ws, Gs, us), ss.byteOffset, ss.byteLength]
+        if (rr instanceof DataView) return {
+          rr_type: rr.constructor.name,
+          args: [Em(rr.buffer, Wr, or, mr), rr.byteOffset, rr.byteLength]
         };
-        if (ss instanceof HTMLImageElement) {
-          const ws = ss.constructor.name,
+        if (rr instanceof HTMLImageElement) {
+          const Wr = rr.constructor.name,
             {
-              src: Gs
-            } = ss;
+              src: or
+            } = rr;
           return {
-            rr_type: ws,
-            src: Gs
+            rr_type: Wr,
+            src: or
           }
         }
-        if (ss instanceof HTMLCanvasElement) {
-          const ws = "HTMLImageElement";
-          let Gs;
+        if (rr instanceof HTMLCanvasElement) {
+          const Wr = "HTMLImageElement";
+          let or;
           try {
-            Gs = ss.toDataURL(us.type, us.quality)
-          } catch (ss) {
-            throw function(ss) {
-              "SecurityError" === (null == ss ? void 0 : ss.name) ? ou || (ou = !0, console.warn("[replay] canvas capture: skipping a canvas draw because its pixels cannot be read. A cross-origin image or video drawn into it taints it.", ss)): console.warn("[replay] canvas capture: skipping a canvas draw because its pixels cannot be read.", ss)
-            }(ss), ss
+            or = rr.toDataURL(mr.type, mr.quality)
+          } catch (rr) {
+            throw function(rr) {
+              "SecurityError" === (null == rr ? void 0 : rr.name) ? Xm || (Xm = !0, console.warn("[replay] canvas capture: skipping a canvas draw because its pixels cannot be read. A cross-origin image or video drawn into it taints it.", rr)): console.warn("[replay] canvas capture: skipping a canvas draw because its pixels cannot be read.", rr)
+            }(rr), rr
           }
           return {
-            rr_type: ws,
-            src: Gs
+            rr_type: Wr,
+            src: or
           }
         }
-        return ss instanceof ImageData ? {
-          rr_type: ss.constructor.name,
-          args: [Pu(ss.data, ws, Gs, us), ss.width, ss.height]
-        } : qu(ss, ws) || "object" == typeof ss ? {
-          rr_type: ss.constructor.name,
-          index: Uu(ss, ws, Gs)
-        } : ss
+        return rr instanceof ImageData ? {
+          rr_type: rr.constructor.name,
+          args: [Em(rr.data, Wr, or, mr), rr.width, rr.height]
+        } : Nm(rr, Wr) || "object" == typeof rr ? {
+          rr_type: rr.constructor.name,
+          index: Sm(rr, Wr, or)
+        } : rr
       }
-      var xu = (ss, ws, Gs, us) => ss.map((ss => Pu(ss, ws, Gs, us))),
-        qu = (ss, ws) => {
-          const Gs = ["WebGLActiveInfo", "WebGLBuffer", "WebGLFramebuffer", "WebGLProgram", "WebGLRenderbuffer", "WebGLShader", "WebGLShaderPrecisionFormat", "WebGLTexture", "WebGLUniformLocation", "WebGLVertexArrayObject", "WebGLVertexArrayObjectOES"].filter((ss => "function" == typeof ws[ss]));
-          return Boolean(Gs.find((Gs => ss instanceof ws[Gs])))
+      var Bm = (rr, Wr, or, mr) => rr.map((rr => Em(rr, Wr, or, mr))),
+        Nm = (rr, Wr) => {
+          const or = ["WebGLActiveInfo", "WebGLBuffer", "WebGLFramebuffer", "WebGLProgram", "WebGLRenderbuffer", "WebGLShader", "WebGLShaderPrecisionFormat", "WebGLTexture", "WebGLUniformLocation", "WebGLVertexArrayObject", "WebGLVertexArrayObjectOES"].filter((rr => "function" == typeof Wr[rr]));
+          return Boolean(or.find((or => rr instanceof Wr[or])))
         },
-        ku = ["webgl", "webgl2"];
+        Um = ["webgl", "webgl2"];
 
-      function Qu(ss) {
-        return "nodeType" in ss
+      function zm(rr) {
+        return "nodeType" in rr
       }
 
-      function Mu(ss, ws, Gs, ns) {
-        const cs = [];
+      function Dm(rr, Wr, or, xr) {
+        const Vr = [];
         try {
-          if (ns) {
-            const ns = function(ss, ws, Gs) {
-              const ns = ss.GPUCanvasContext;
-              if ((null == ns ? void 0 : ns.prototype) && "function" == typeof ns.prototype.configure) return zs(ns.prototype, "configure", (function(ns) {
-                return function(cs) {
-                  const Es = function(ss) {
+          if (xr) {
+            const xr = function(rr, Wr, or) {
+              const xr = rr.GPUCanvasContext;
+              if ((null == xr ? void 0 : xr.prototype) && "function" == typeof xr.prototype.configure) return Cr(xr.prototype, "configure", (function(xr) {
+                return function(Vr) {
+                  const Zr = function(rr) {
                     const {
-                      canvas: ws
-                    } = ss;
-                    return ws && "object" == typeof ws ? ws : null
+                      canvas: Wr
+                    } = rr;
+                    return Wr && "object" == typeof Wr ? Wr : null
                   }(this);
-                  if (!Es || Qu(Es) && CG(Es, ws, Gs, !0)) return ns.call(this, cs);
-                  Qu(Es) && !("__context" in Es) && (Es.__context = "webgpu");
-                  const Ks = function(ss) {
-                    const ws = ss.GPUTextureUsage;
-                    return ws ? ws.COPY_SRC | ws.RENDER_ATTACHMENT : null
-                  }(ss);
-                  return ns.call(this, null !== Ks && cs ? us(us({}, cs), {}, {
-                    usage: "number" == typeof cs.usage ? cs.usage | Ks : Ks
-                  }) : cs)
+                  if (!Zr || zm(Zr) && po(Zr, Wr, or, !0)) return xr.call(this, Vr);
+                  zm(Zr) && !("__context" in Zr) && (Zr.__context = "webgpu");
+                  const dr = function(rr) {
+                    const Wr = rr.GPUTextureUsage;
+                    return Wr ? Wr.COPY_SRC | Wr.RENDER_ATTACHMENT : null
+                  }(rr);
+                  return xr.call(this, null !== dr && Vr ? mr(mr({}, Vr), {}, {
+                    usage: "number" == typeof Vr.usage ? Vr.usage | dr : dr
+                  }) : Vr)
                 }
               }))
-            }(ss, ws, Gs);
-            ns && cs.push(ns)
+            }(rr, Wr, or);
+            xr && Vr.push(xr)
           }
-          const Es = zs(ss.HTMLCanvasElement.prototype, "getContext", (function(ss) {
-            return function(us) {
-              const cs = function(ss) {
-                return "experimental-webgl" === ss ? "webgl" : ss
-              }(us);
-              for (var Es = arguments.length, Ks = new Array(Es > 1 ? Es - 1 : 0), bs = 1; bs < Es; bs++) Ks[bs - 1] = arguments[bs];
-              if (!CG(this, ws, Gs, !0) && ("__context" in this || (this.__context = cs), ns && ku.includes(cs)))
-                if (Ks[0] && "object" == typeof Ks[0]) {
-                  const ss = Ks[0];
-                  ss.preserveDrawingBuffer || (ss.preserveDrawingBuffer = !0)
-                } else Ks.splice(0, 1, {
+          const Zr = Cr(rr.HTMLCanvasElement.prototype, "getContext", (function(rr) {
+            return function(mr) {
+              const Vr = function(rr) {
+                return "experimental-webgl" === rr ? "webgl" : rr
+              }(mr);
+              for (var Zr = arguments.length, dr = new Array(Zr > 1 ? Zr - 1 : 0), Rr = 1; Rr < Zr; Rr++) dr[Rr - 1] = arguments[Rr];
+              if (!po(this, Wr, or, !0) && ("__context" in this || (this.__context = Vr), xr && Um.includes(Vr)))
+                if (dr[0] && "object" == typeof dr[0]) {
+                  const rr = dr[0];
+                  rr.preserveDrawingBuffer || (rr.preserveDrawingBuffer = !0)
+                } else dr.splice(0, 1, {
                   preserveDrawingBuffer: !0
                 });
-              return ss.apply(this, [us, ...Ks])
+              return rr.apply(this, [mr, ...dr])
             }
           }));
-          cs.push(Es)
-        } catch (ss) {
+          Vr.push(Zr)
+        } catch (rr) {
           console.warn("failed to patch HTMLCanvasElement.prototype.getContext")
         }
         return () => {
-          cs.forEach((ss => ss()))
+          Vr.forEach((rr => rr()))
         }
       }
 
-      function lu(ss, ws, Gs, us, ns, cs, Es) {
-        const Ks = [],
-          bs = Object.getOwnPropertyNames(ss);
-        for (const os of bs)
-          if (!["isContextLost", "canvas", "drawingBufferWidth", "drawingBufferHeight"].includes(os)) try {
-            if ("function" != typeof ss[os]) continue;
-            const bs = zs(ss, os, (function(ss) {
+      function pm(rr, Wr, or, mr, xr, Vr, Zr) {
+        const dr = [],
+          Rr = Object.getOwnPropertyNames(rr);
+        for (const gr of Rr)
+          if (!["isContextLost", "canvas", "drawingBufferWidth", "drawingBufferHeight"].includes(gr)) try {
+            if ("function" != typeof rr[gr]) continue;
+            const Rr = Cr(rr, gr, (function(rr) {
               return function() {
-                for (var Ks = arguments.length, bs = new Array(Ks), Zs = 0; Zs < Ks; Zs++) bs[Zs] = arguments[Zs];
-                const Us = ss.apply(this, bs);
-                if (Uu(Us, cs, this), this.canvas && "tagName" in this.canvas && !CG(this.canvas, us, ns, !0)) {
-                  let us;
+                for (var dr = arguments.length, Rr = new Array(dr), Xr = 0; Xr < dr; Xr++) Rr[Xr] = arguments[Xr];
+                const nr = rr.apply(this, Rr);
+                if (Sm(nr, Vr, this), this.canvas && "tagName" in this.canvas && !po(this.canvas, mr, xr, !0)) {
+                  let mr;
                   try {
-                    us = xu(bs, cs, this, Es)
-                  } catch (ss) {}
-                  us && Gs(this.canvas, {
-                    type: ws,
-                    property: os,
-                    args: us
+                    mr = Bm(Rr, Vr, this, Zr)
+                  } catch (rr) {}
+                  mr && or(this.canvas, {
+                    type: Wr,
+                    property: gr,
+                    args: mr
                   })
                 }
-                return Us
+                return nr
               }
             }));
-            Ks.push(bs)
-          } catch (cs) {
-            const Es = xG(ss, os, {
-              set(ss) {
-                this.canvas && "tagName" in this.canvas && !CG(this.canvas, us, ns, !0) && Gs(this.canvas, {
-                  type: ws,
-                  property: os,
-                  args: [ss],
+            dr.push(Rr)
+          } catch (Vr) {
+            const Zr = Eo(rr, gr, {
+              set(rr) {
+                this.canvas && "tagName" in this.canvas && !po(this.canvas, mr, xr, !0) && or(this.canvas, {
+                  type: Wr,
+                  property: gr,
+                  args: [rr],
                   setter: !0
                 })
               }
             });
-            Ks.push(Es)
+            dr.push(Zr)
           }
-        return Ks
+        return dr
       }
-      var Cu = '(function() {\n\t//#region ../../../../../../setup-pnpm/node_modules/.bin/store/v11/links/@/base64-arraybuffer/1.0.2/f63fa6b5c318cf1c9f6bdd1d4292ad2f15f76f2ec78475025a2d44070e896fe9/node_modules/base64-arraybuffer/dist/base64-arraybuffer.es5.js\n\tvar chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";\n\tvar lookup = typeof Uint8Array === "undefined" ? [] : /* @__PURE__ */ new Uint8Array(256);\n\tfor (var i = 0; i < chars.length; i++) lookup[chars.charCodeAt(i)] = i;\n\tvar encode = function(arraybuffer) {\n\t\tvar bytes = new Uint8Array(arraybuffer), i, len = bytes.length, base64 = "";\n\t\tfor (i = 0; i < len; i += 3) {\n\t\t\tbase64 += chars[bytes[i] >> 2];\n\t\t\tbase64 += chars[(bytes[i] & 3) << 4 | bytes[i + 1] >> 4];\n\t\t\tbase64 += chars[(bytes[i + 1] & 15) << 2 | bytes[i + 2] >> 6];\n\t\t\tbase64 += chars[bytes[i + 2] & 63];\n\t\t}\n\t\tif (len % 3 === 2) base64 = base64.substring(0, base64.length - 1) + "=";\n\t\telse if (len % 3 === 1) base64 = base64.substring(0, base64.length - 2) + "==";\n\t\treturn base64;\n\t};\n\t//#endregion\n\t//#region ../rrweb/src/record/workers/image-bitmap-data-url-worker.ts\n\tconst lastFingerprintMap = /* @__PURE__ */ new Map();\n\tconst transparentFingerprintMap = /* @__PURE__ */ new Map();\n\tconst lastSentAtMap = /* @__PURE__ */ new Map();\n\tconst PROVIDER_KEYFRAME_INTERVAL_MS = 3e4;\n\tfunction hashPixels(data) {\n\t\tconst view = new Uint32Array(data.buffer, data.byteOffset, data.byteLength >>> 2);\n\t\tlet primaryHash = 2166136261;\n\t\tlet secondaryHash = 2654435769;\n\t\tfor (let i = 0; i < view.length; i++) {\n\t\t\tprimaryHash ^= view[i];\n\t\t\tprimaryHash = Math.imul(primaryHash, 16777619);\n\t\t\tsecondaryHash ^= view[i];\n\t\t\tsecondaryHash = Math.imul(secondaryHash, 2246822507);\n\t\t}\n\t\treturn `${(primaryHash >>> 0).toString(16)}:${(secondaryHash >>> 0).toString(16)}`;\n\t}\n\tfunction frameFingerprint(width, height, data) {\n\t\treturn `${width}x${height}:${hashPixels(data)}`;\n\t}\n\tfunction transparentFingerprint(width, height) {\n\t\tconst pixelCount = width * height;\n\t\tlet hash = transparentFingerprintMap.get(pixelCount);\n\t\tif (hash === void 0) {\n\t\t\thash = hashPixels(new Uint8ClampedArray(pixelCount * 4));\n\t\t\ttransparentFingerprintMap.set(pixelCount, hash);\n\t\t}\n\t\treturn `${width}x${height}:${hash}`;\n\t}\n\tconst worker = self;\n\tlet reusableCanvas = null;\n\tlet reusableCtx = null;\n\tworker.onmessage = async function(e) {\n\t\tif ("resetFrameDedup" in e.data) {\n\t\t\tlastFingerprintMap.clear();\n\t\t\treturn;\n\t\t}\n\t\tif ("OffscreenCanvas" in globalThis) {\n\t\t\tconst { id, bitmap, width, height, displayWidth, displayHeight, dataURLOptions, maskRegions } = e.data;\n\t\t\ttry {\n\t\t\t\tif (!reusableCanvas || reusableCanvas.width !== width || reusableCanvas.height !== height) {\n\t\t\t\t\treusableCanvas = new OffscreenCanvas(width, height);\n\t\t\t\t\treusableCtx = reusableCanvas.getContext("2d", { willReadFrequently: true });\n\t\t\t\t}\n\t\t\t\tconst ctx = reusableCtx;\n\t\t\t\tctx.clearRect(0, 0, width, height);\n\t\t\t\tctx.drawImage(bitmap, 0, 0);\n\t\t\t\tbitmap.close();\n\t\t\t\tif (maskRegions) {\n\t\t\t\t\tctx.fillStyle = "black";\n\t\t\t\t\tfor (const region of maskRegions) ctx.fillRect(region.x, region.y, region.width, region.height);\n\t\t\t\t}\n\t\t\t\tconst fingerprint = frameFingerprint(width, height, ctx.getImageData(0, 0, width, height).data);\n\t\t\t\tif (fingerprint === (lastFingerprintMap.get(id) ?? transparentFingerprint(width, height))) {\n\t\t\t\t\tconst lastSentAt = lastSentAtMap.get(id);\n\t\t\t\t\tif (!(maskRegions !== void 0 && lastSentAt !== void 0 && Date.now() - lastSentAt >= PROVIDER_KEYFRAME_INTERVAL_MS)) return worker.postMessage({ id });\n\t\t\t\t}\n\t\t\t\tconst blob = await reusableCanvas.convertToBlob(dataURLOptions);\n\t\t\t\tconst arrayBuffer = await blob.arrayBuffer();\n\t\t\t\tworker.postMessage({\n\t\t\t\t\tid,\n\t\t\t\t\ttype: blob.type,\n\t\t\t\t\tbase64: encode(arrayBuffer),\n\t\t\t\t\tdisplayWidth,\n\t\t\t\t\tdisplayHeight\n\t\t\t\t});\n\t\t\t\tlastFingerprintMap.set(id, fingerprint);\n\t\t\t\tlastSentAtMap.set(id, Date.now());\n\t\t\t} catch {\n\t\t\t\tworker.postMessage({ id });\n\t\t\t}\n\t\t} else {\n\t\t\te.data.bitmap.close();\n\t\t\treturn worker.postMessage({ id: e.data.id });\n\t\t}\n\t};\n\t//#endregion\n})();\n',
-        mu = "undefined" != typeof self && self.Blob && new Blob(["(self.URL || self.webkitURL).revokeObjectURL(self.location.href);", Cu], {
+      var Km = '(function() {\n\t//#region ../../../../../../setup-pnpm/node_modules/.bin/store/v11/links/@/base64-arraybuffer/1.0.2/f63fa6b5c318cf1c9f6bdd1d4292ad2f15f76f2ec78475025a2d44070e896fe9/node_modules/base64-arraybuffer/dist/base64-arraybuffer.es5.js\n\tvar chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";\n\tvar lookup = typeof Uint8Array === "undefined" ? [] : /* @__PURE__ */ new Uint8Array(256);\n\tfor (var i = 0; i < chars.length; i++) lookup[chars.charCodeAt(i)] = i;\n\tvar encode = function(arraybuffer) {\n\t\tvar bytes = new Uint8Array(arraybuffer), i, len = bytes.length, base64 = "";\n\t\tfor (i = 0; i < len; i += 3) {\n\t\t\tbase64 += chars[bytes[i] >> 2];\n\t\t\tbase64 += chars[(bytes[i] & 3) << 4 | bytes[i + 1] >> 4];\n\t\t\tbase64 += chars[(bytes[i + 1] & 15) << 2 | bytes[i + 2] >> 6];\n\t\t\tbase64 += chars[bytes[i + 2] & 63];\n\t\t}\n\t\tif (len % 3 === 2) base64 = base64.substring(0, base64.length - 1) + "=";\n\t\telse if (len % 3 === 1) base64 = base64.substring(0, base64.length - 2) + "==";\n\t\treturn base64;\n\t};\n\t//#endregion\n\t//#region ../rrweb/src/record/workers/image-bitmap-data-url-worker.ts\n\tconst lastFingerprintMap = /* @__PURE__ */ new Map();\n\tconst transparentFingerprintMap = /* @__PURE__ */ new Map();\n\tconst lastSentAtMap = /* @__PURE__ */ new Map();\n\tconst PROVIDER_KEYFRAME_INTERVAL_MS = 3e4;\n\tfunction hashPixels(data) {\n\t\tconst view = new Uint32Array(data.buffer, data.byteOffset, data.byteLength >>> 2);\n\t\tlet primaryHash = 2166136261;\n\t\tlet secondaryHash = 2654435769;\n\t\tfor (let i = 0; i < view.length; i++) {\n\t\t\tprimaryHash ^= view[i];\n\t\t\tprimaryHash = Math.imul(primaryHash, 16777619);\n\t\t\tsecondaryHash ^= view[i];\n\t\t\tsecondaryHash = Math.imul(secondaryHash, 2246822507);\n\t\t}\n\t\treturn `${(primaryHash >>> 0).toString(16)}:${(secondaryHash >>> 0).toString(16)}`;\n\t}\n\tfunction frameFingerprint(width, height, data) {\n\t\treturn `${width}x${height}:${hashPixels(data)}`;\n\t}\n\tfunction transparentFingerprint(width, height) {\n\t\tconst pixelCount = width * height;\n\t\tlet hash = transparentFingerprintMap.get(pixelCount);\n\t\tif (hash === void 0) {\n\t\t\thash = hashPixels(new Uint8ClampedArray(pixelCount * 4));\n\t\t\ttransparentFingerprintMap.set(pixelCount, hash);\n\t\t}\n\t\treturn `${width}x${height}:${hash}`;\n\t}\n\tconst worker = self;\n\tlet reusableCanvas = null;\n\tlet reusableCtx = null;\n\tworker.onmessage = async function(e) {\n\t\tif ("resetFrameDedup" in e.data) {\n\t\t\tlastFingerprintMap.clear();\n\t\t\treturn;\n\t\t}\n\t\tif ("OffscreenCanvas" in globalThis) {\n\t\t\tconst { id, bitmap, width, height, displayWidth, displayHeight, dataURLOptions, maskRegions } = e.data;\n\t\t\ttry {\n\t\t\t\tif (!reusableCanvas || reusableCanvas.width !== width || reusableCanvas.height !== height) {\n\t\t\t\t\treusableCanvas = new OffscreenCanvas(width, height);\n\t\t\t\t\treusableCtx = reusableCanvas.getContext("2d", { willReadFrequently: true });\n\t\t\t\t}\n\t\t\t\tconst ctx = reusableCtx;\n\t\t\t\tctx.clearRect(0, 0, width, height);\n\t\t\t\tctx.drawImage(bitmap, 0, 0);\n\t\t\t\tbitmap.close();\n\t\t\t\tif (maskRegions) {\n\t\t\t\t\tctx.fillStyle = "black";\n\t\t\t\t\tfor (const region of maskRegions) ctx.fillRect(region.x, region.y, region.width, region.height);\n\t\t\t\t}\n\t\t\t\tconst fingerprint = frameFingerprint(width, height, ctx.getImageData(0, 0, width, height).data);\n\t\t\t\tif (fingerprint === (lastFingerprintMap.get(id) ?? transparentFingerprint(width, height))) {\n\t\t\t\t\tconst lastSentAt = lastSentAtMap.get(id);\n\t\t\t\t\tif (!(maskRegions !== void 0 && lastSentAt !== void 0 && Date.now() - lastSentAt >= PROVIDER_KEYFRAME_INTERVAL_MS)) return worker.postMessage({ id });\n\t\t\t\t}\n\t\t\t\tconst blob = await reusableCanvas.convertToBlob(dataURLOptions);\n\t\t\t\tconst arrayBuffer = await blob.arrayBuffer();\n\t\t\t\tworker.postMessage({\n\t\t\t\t\tid,\n\t\t\t\t\ttype: blob.type,\n\t\t\t\t\tbase64: encode(arrayBuffer),\n\t\t\t\t\tdisplayWidth,\n\t\t\t\t\tdisplayHeight\n\t\t\t\t});\n\t\t\t\tlastFingerprintMap.set(id, fingerprint);\n\t\t\t\tlastSentAtMap.set(id, Date.now());\n\t\t\t} catch {\n\t\t\t\tworker.postMessage({ id });\n\t\t\t}\n\t\t} else {\n\t\t\te.data.bitmap.close();\n\t\t\treturn worker.postMessage({ id: e.data.id });\n\t\t}\n\t};\n\t//#endregion\n})();\n',
+        Lm = "undefined" != typeof self && self.Blob && new Blob(["(self.URL || self.webkitURL).revokeObjectURL(self.location.href);", Km], {
           type: "text/javascript;charset=utf-8"
         });
 
-      function gu(ss) {
-        let ws;
+      function lm(rr) {
+        let Wr;
         try {
-          if (ws = mu && (self.URL || self.webkitURL).createObjectURL(mu), !ws) throw "";
-          const Gs = new Worker(ws, {
-            name: null == ss ? void 0 : ss.name
+          if (Wr = Lm && (self.URL || self.webkitURL).createObjectURL(Lm), !Wr) throw "";
+          const or = new Worker(Wr, {
+            name: null == rr ? void 0 : rr.name
           });
-          return Gs.addEventListener("error", (() => {
-            (self.URL || self.webkitURL).revokeObjectURL(ws)
-          })), Gs
-        } catch (ws) {
-          return new Worker("data:text/javascript;charset=utf-8," + encodeURIComponent(Cu), {
-            name: null == ss ? void 0 : ss.name
+          return or.addEventListener("error", (() => {
+            (self.URL || self.webkitURL).revokeObjectURL(Wr)
+          })), or
+        } catch (Wr) {
+          return new Worker("data:text/javascript;charset=utf-8," + encodeURIComponent(Km), {
+            name: null == rr ? void 0 : rr.name
           })
         }
       }
-      var ru = "A page CSP that omits blob: from worker-src or script-src blocks it";
+      var Qm = "A page CSP that omits blob: from worker-src or script-src blocks it";
 
-      function Du(ss) {
-        for (var ws = arguments.length, Gs = new Array(ws > 1 ? ws - 1 : 0), us = 1; us < ws; us++) Gs[us - 1] = arguments[us];
-        console.warn(`[replay] canvas capture: ${ss}`, ...Gs)
+      function Fm(rr) {
+        for (var Wr = arguments.length, or = new Array(Wr > 1 ? Wr - 1 : 0), mr = 1; mr < Wr; mr++) or[mr - 1] = arguments[mr];
+        console.warn(`[replay] canvas capture: ${rr}`, ...or)
       }
-      var yu, Fu, zu, Ou = class {
+      var am, Cm, Am, fm = class {
           onFullSnapshot() {
-            var ss;
-            null === (ss = this.resetFrameDedup) || void 0 === ss || ss.call(this)
+            var rr;
+            null === (rr = this.resetFrameDedup) || void 0 === rr || rr.call(this)
           }
           acquire() {
             this.refCount += 1
@@ -3465,66 +3465,66 @@ export const modules = {
           unlock() {
             this.locked = !1
           }
-          constructor(ss) {
-            Jw(this, "pendingCanvasMutations", new Map), Jw(this, "rafStamps", {
+          constructor(rr) {
+            xW(this, "pendingCanvasMutations", new Map), xW(this, "rafStamps", {
               latestId: 0,
               invokeId: null
-            }), Jw(this, "mirror", void 0), Jw(this, "mutationCb", void 0), Jw(this, "resetObservers", void 0), Jw(this, "frozen", !1), Jw(this, "locked", !1), Jw(this, "rafIdTimestamp", null), Jw(this, "rafIdFlush", null), Jw(this, "refCount", 0), Jw(this, "torndown", !1), Jw(this, "resetFrameDedup", null), Jw(this, "processMutation", ((ss, ws) => {
-              (this.rafStamps.invokeId && this.rafStamps.latestId !== this.rafStamps.invokeId || !this.rafStamps.invokeId) && (this.rafStamps.invokeId = this.rafStamps.latestId), this.pendingCanvasMutations.has(ss) || this.pendingCanvasMutations.set(ss, []), this.pendingCanvasMutations.get(ss).push(ws)
+            }), xW(this, "mirror", void 0), xW(this, "mutationCb", void 0), xW(this, "resetObservers", void 0), xW(this, "frozen", !1), xW(this, "locked", !1), xW(this, "rafIdTimestamp", null), xW(this, "rafIdFlush", null), xW(this, "refCount", 0), xW(this, "torndown", !1), xW(this, "resetFrameDedup", null), xW(this, "processMutation", ((rr, Wr) => {
+              (this.rafStamps.invokeId && this.rafStamps.latestId !== this.rafStamps.invokeId || !this.rafStamps.invokeId) && (this.rafStamps.invokeId = this.rafStamps.latestId), this.pendingCanvasMutations.has(rr) || this.pendingCanvasMutations.set(rr, []), this.pendingCanvasMutations.get(rr).push(Wr)
             }));
             const {
-              sampling: ws = "all",
-              win: Gs,
-              blockClass: us,
-              blockSelector: ns,
-              recordCanvas: cs,
-              dataURLOptions: Es,
-              resolutionScale: Ks,
-              canvasMasking: bs
-            } = ss;
-            this.mutationCb = ss.mutationCb, this.mirror = ss.mirror, cs && "all" === ws && this.initCanvasMutationObserver(Gs, us, ns, Es), cs && "number" == typeof ws && this.initCanvasFPSObserver(ws, Gs, us, ns, {
-              dataURLOptions: Es,
-              resolutionScale: Ks,
-              canvasMasking: bs
+              sampling: Wr = "all",
+              win: or,
+              blockClass: mr,
+              blockSelector: xr,
+              recordCanvas: Vr,
+              dataURLOptions: Zr,
+              resolutionScale: dr,
+              canvasMasking: Rr
+            } = rr;
+            this.mutationCb = rr.mutationCb, this.mirror = rr.mirror, Vr && "all" === Wr && this.initCanvasMutationObserver(or, mr, xr, Zr), Vr && "number" == typeof Wr && this.initCanvasFPSObserver(Wr, or, mr, xr, {
+              dataURLOptions: Zr,
+              resolutionScale: dr,
+              canvasMasking: Rr
             })
           }
-          initCanvasFPSObserver(ss, ws, Gs, us, ns) {
-            var Es = this;
-            if (!("OffscreenCanvas" in ws)) return void Du("disabled because this browser does not support OffscreenCanvas");
-            const Ks = "number" == typeof ns.resolutionScale && Number.isFinite(ns.resolutionScale) ? Math.min(1, Math.max(.1, ns.resolutionScale)) : 1,
-              bs = Mu(ws, Gs, us, !0),
-              os = new Map;
-            let Zs;
+          initCanvasFPSObserver(rr, Wr, or, mr, xr) {
+            var Zr = this;
+            if (!("OffscreenCanvas" in Wr)) return void Fm("disabled because this browser does not support OffscreenCanvas");
+            const dr = "number" == typeof xr.resolutionScale && Number.isFinite(xr.resolutionScale) ? Math.min(1, Math.max(.1, xr.resolutionScale)) : 1,
+              Rr = Dm(Wr, or, mr, !0),
+              gr = new Map;
+            let Xr;
             try {
-              Zs = new gu
-            } catch (ss) {
-              return Du(`disabled because the encode worker did not start. ${ru}`, ss), void bs()
+              Xr = new lm
+            } catch (rr) {
+              return Fm(`disabled because the encode worker did not start. ${Qm}`, rr), void Rr()
             }
-            let Ps = !1;
-            Zs.onerror = ss => {
-              var ws;
-              Ps = !0, Du(`stopped because the encode worker failed. ${ru}`, ss), cancelAnimationFrame(Qs), null === (ws = Zs.terminate) || void 0 === ws || ws.call(Zs), this.resetFrameDedup = null
+            let Sr = !1;
+            Xr.onerror = rr => {
+              var Wr;
+              Sr = !0, Fm(`stopped because the encode worker failed. ${Qm}`, rr), cancelAnimationFrame(Ur), null === (Wr = Xr.terminate) || void 0 === Wr || Wr.call(Xr), this.resetFrameDedup = null
             }, this.resetFrameDedup = () => {
-              Zs.postMessage({
+              Xr.postMessage({
                 resetFrameDedup: !0
               })
-            }, Zs.onmessage = ss => {
+            }, Xr.onmessage = rr => {
               const {
-                id: ws
-              } = ss.data;
-              if (os.set(ws, !1), !("base64" in ss.data)) return;
+                id: Wr
+              } = rr.data;
+              if (gr.set(Wr, !1), !("base64" in rr.data)) return;
               const {
-                base64: Gs,
-                type: us,
-                displayWidth: ns,
-                displayHeight: cs
-              } = ss.data;
+                base64: or,
+                type: mr,
+                displayWidth: xr,
+                displayHeight: Vr
+              } = rr.data;
               this.mutationCb({
-                id: ws,
-                type: Us["2D"],
+                id: Wr,
+                type: nr["2D"],
                 commands: [{
                   property: "clearRect",
-                  args: [0, 0, ns, cs]
+                  args: [0, 0, xr, Vr]
                 }, {
                   property: "drawImage",
                   args: [{
@@ -3533,481 +3533,481 @@ export const modules = {
                       rr_type: "Blob",
                       data: [{
                         rr_type: "ArrayBuffer",
-                        base64: Gs
+                        base64: or
                       }],
-                      type: us
+                      type: mr
                     }]
-                  }, 0, 0, ns, cs]
+                  }, 0, 0, xr, Vr]
                 }],
-                displayWidth: ns,
-                displayHeight: cs
+                displayWidth: xr,
+                displayHeight: Vr
               })
             };
-            let xs = !1,
-              qs = !1;
-            const ks = 1e3 / ss;
-            let Qs, Ms = 0;
-            const ls = ss => {
-              var bs;
-              Ps || (Ms && ks > ss - Ms || (Ms = ss, (() => {
-                const ss = [],
-                  ns = ws => {
+            let Er = !1,
+              Br = !1;
+            const Nr = 1e3 / rr;
+            let Ur, zr = 0;
+            const Dr = rr => {
+              var Rr;
+              Sr || (zr && Nr > rr - zr || (zr = rr, (() => {
+                const rr = [],
+                  xr = Wr => {
                     try {
-                      ws.querySelectorAll("canvas").forEach((ws => {
-                        CG(ws, Gs, us, !0) || ss.push(ws)
-                      })), ws.querySelectorAll("*").forEach((ss => {
-                        ss.shadowRoot && ns(ss.shadowRoot)
+                      Wr.querySelectorAll("canvas").forEach((Wr => {
+                        po(Wr, or, mr, !0) || rr.push(Wr)
+                      })), Wr.querySelectorAll("*").forEach((rr => {
+                        rr.shadowRoot && xr(rr.shadowRoot)
                       }))
-                    } catch (ss) {}
+                    } catch (rr) {}
                   };
-                return ns(ws.document), ss
-              })().forEach((bs = cs((function*(ss) {
-                const ws = Es.mirror.getId(ss);
-                if (-1 !== ws && !os.get(ws) && 0 !== ss.width && 0 !== ss.height) {
-                  os.set(ws, !0);
+                return xr(Wr.document), rr
+              })().forEach((Rr = Vr((function*(rr) {
+                const Wr = Zr.mirror.getId(rr);
+                if (-1 !== Wr && !gr.get(Wr) && 0 !== rr.width && 0 !== rr.height) {
+                  gr.set(Wr, !0);
                   try {
-                    if (["webgl", "webgl2"].includes(ss.__context)) {
-                      var Gs, us;
-                      const ns = ss.getContext(ss.__context);
-                      if (null == ns || null === (Gs = ns.isContextLost) || void 0 === Gs ? void 0 : Gs.call(ns)) return void os.set(ws, !1);
-                      !1 === (null == ns || null === (us = ns.getContextAttributes()) || void 0 === us ? void 0 : us.preserveDrawingBuffer) && ns.clear(ns.COLOR_BUFFER_BIT)
+                    if (["webgl", "webgl2"].includes(rr.__context)) {
+                      var or, mr;
+                      const xr = rr.getContext(rr.__context);
+                      if (null == xr || null === (or = xr.isContextLost) || void 0 === or ? void 0 : or.call(xr)) return void gr.set(Wr, !1);
+                      !1 === (null == xr || null === (mr = xr.getContextAttributes()) || void 0 === mr ? void 0 : mr.preserveDrawingBuffer) && xr.clear(xr.COLOR_BUFFER_BIT)
                     }
-                    const cs = ss.clientWidth || ss.width,
-                      Es = ss.clientHeight || ss.height,
-                      bs = Math.max(1, Math.round(cs * Ks)),
-                      Us = Math.max(1, Math.round(Es * Ks)),
-                      Ps = function(ss, ws, Gs, us, ns, cs) {
-                        if (!ss || "function" != typeof ss.regionsFn) return;
-                        let Es;
+                    const Vr = rr.clientWidth || rr.width,
+                      Zr = rr.clientHeight || rr.height,
+                      Rr = Math.max(1, Math.round(Vr * dr)),
+                      nr = Math.max(1, Math.round(Zr * dr)),
+                      Sr = function(rr, Wr, or, mr, xr, Vr) {
+                        if (!rr || "function" != typeof rr.regionsFn) return;
+                        let Zr;
                         try {
-                          Es = ss.regionsFn(ws)
-                        } catch (ss) {
-                          return cu
+                          Zr = rr.regionsFn(Wr)
+                        } catch (rr) {
+                          return xm
                         }
-                        if (void 0 === Es) return;
-                        if (!Array.isArray(Es) || !Es.every(Eu)) return cu;
-                        const Ks = Gs / ns,
-                          bs = us / cs;
-                        return Es.filter((ss => ss.width > 0 && ss.height > 0)).map((ss => {
-                          const ws = Math.floor(ss.x * Ks),
-                            Gs = Math.floor(ss.y * bs);
+                        if (void 0 === Zr) return;
+                        if (!Array.isArray(Zr) || !Zr.every(Vm)) return xm;
+                        const dr = or / xr,
+                          Rr = mr / Vr;
+                        return Zr.filter((rr => rr.width > 0 && rr.height > 0)).map((rr => {
+                          const Wr = Math.floor(rr.x * dr),
+                            or = Math.floor(rr.y * Rr);
                           return {
-                            x: ws,
-                            y: Gs,
-                            width: Math.ceil((ss.x + ss.width) * Ks) - ws,
-                            height: Math.ceil((ss.y + ss.height) * bs) - Gs
+                            x: Wr,
+                            y: or,
+                            width: Math.ceil((rr.x + rr.width) * dr) - Wr,
+                            height: Math.ceil((rr.y + rr.height) * Rr) - or
                           }
                         }))
-                      }(ns.canvasMasking, ss, bs, Us, cs, Es);
-                    if ("skip-frame" === Ps) return xs || (xs = !0, Du("dropped a frame because the mask provider did not return valid regions. A provider that always fails records no canvas frames at all")), void os.set(ws, !1);
-                    const qs = yield createImageBitmap(ss, 1 > Ks ? {
-                      resizeWidth: bs,
-                      resizeHeight: Us,
+                      }(xr.canvasMasking, rr, Rr, nr, Vr, Zr);
+                    if ("skip-frame" === Sr) return Er || (Er = !0, Fm("dropped a frame because the mask provider did not return valid regions. A provider that always fails records no canvas frames at all")), void gr.set(Wr, !1);
+                    const Br = yield createImageBitmap(rr, 1 > dr ? {
+                      resizeWidth: Rr,
+                      resizeHeight: nr,
                       resizeQuality: "medium"
                     } : {
-                      resizeWidth: bs,
-                      resizeHeight: Us
+                      resizeWidth: Rr,
+                      resizeHeight: nr
                     });
-                    Zs.postMessage({
-                      id: ws,
-                      bitmap: qs,
-                      width: bs,
-                      height: Us,
-                      displayWidth: cs,
-                      displayHeight: Es,
-                      dataURLOptions: ns.dataURLOptions,
-                      maskRegions: Ps
-                    }, [qs])
-                  } catch (ss) {
-                    qs || (qs = !0, Du("dropped a frame because the snapshot failed. A canvas that fails every frame records no canvas frames at all", ss)), os.set(ws, !1)
+                    Xr.postMessage({
+                      id: Wr,
+                      bitmap: Br,
+                      width: Rr,
+                      height: nr,
+                      displayWidth: Vr,
+                      displayHeight: Zr,
+                      dataURLOptions: xr.dataURLOptions,
+                      maskRegions: Sr
+                    }, [Br])
+                  } catch (rr) {
+                    Br || (Br = !0, Fm("dropped a frame because the snapshot failed. A canvas that fails every frame records no canvas frames at all", rr)), gr.set(Wr, !1)
                   }
                 }
-              })), function(ss) {
-                return bs.apply(this, arguments)
-              }))), Qs = requestAnimationFrame(ls))
+              })), function(rr) {
+                return Rr.apply(this, arguments)
+              }))), Ur = requestAnimationFrame(Dr))
             };
-            Qs = requestAnimationFrame(ls), this.resetObservers = () => {
-              var ss;
-              bs(), cancelAnimationFrame(Qs), null === (ss = Zs.terminate) || void 0 === ss || ss.call(Zs), this.resetFrameDedup = null
+            Ur = requestAnimationFrame(Dr), this.resetObservers = () => {
+              var rr;
+              Rr(), cancelAnimationFrame(Ur), null === (rr = Xr.terminate) || void 0 === rr || rr.call(Xr), this.resetFrameDedup = null
             }
           }
-          initCanvasMutationObserver(ss, ws, Gs, us) {
+          initCanvasMutationObserver(rr, Wr, or, mr) {
             this.startRAFTimestamping(), this.startPendingCanvasMutationFlusher();
-            const ns = Mu(ss, ws, Gs, !1),
-              cs = function(ss, ws, Gs, us, ns) {
-                const cs = [],
-                  Es = Object.getOwnPropertyNames(ws.CanvasRenderingContext2D.prototype);
-                for (const Ks of Es) try {
-                  if ("function" != typeof ws.CanvasRenderingContext2D.prototype[Ks]) continue;
-                  const Es = zs(ws.CanvasRenderingContext2D.prototype, Ks, (function(cs) {
+            const xr = Dm(rr, Wr, or, !1),
+              Vr = function(rr, Wr, or, mr, xr) {
+                const Vr = [],
+                  Zr = Object.getOwnPropertyNames(Wr.CanvasRenderingContext2D.prototype);
+                for (const dr of Zr) try {
+                  if ("function" != typeof Wr.CanvasRenderingContext2D.prototype[dr]) continue;
+                  const Zr = Cr(Wr.CanvasRenderingContext2D.prototype, dr, (function(Vr) {
                     return function() {
-                      for (var Es = arguments.length, bs = new Array(Es), os = 0; os < Es; os++) bs[os] = arguments[os];
-                      return CG(this.canvas, Gs, us, !0) || setTimeout((() => {
-                        let Gs;
+                      for (var Zr = arguments.length, Rr = new Array(Zr), gr = 0; gr < Zr; gr++) Rr[gr] = arguments[gr];
+                      return po(this.canvas, or, mr, !0) || setTimeout((() => {
+                        let or;
                         try {
-                          Gs = xu(bs, ws, this, ns)
-                        } catch (ss) {
+                          or = Bm(Rr, Wr, this, xr)
+                        } catch (rr) {
                           return
                         }
-                        ss(this.canvas, {
-                          type: Us["2D"],
-                          property: Ks,
-                          args: Gs
+                        rr(this.canvas, {
+                          type: nr["2D"],
+                          property: dr,
+                          args: or
                         })
-                      }), 0), cs.apply(this, bs)
+                      }), 0), Vr.apply(this, Rr)
                     }
                   }));
-                  cs.push(Es)
-                } catch (ns) {
-                  const Es = xG(ws.CanvasRenderingContext2D.prototype, Ks, {
-                    set(ws) {
-                      CG(this.canvas, Gs, us, !0) || ss(this.canvas, {
-                        type: Us["2D"],
-                        property: Ks,
-                        args: [ws],
+                  Vr.push(Zr)
+                } catch (xr) {
+                  const Zr = Eo(Wr.CanvasRenderingContext2D.prototype, dr, {
+                    set(Wr) {
+                      po(this.canvas, or, mr, !0) || rr(this.canvas, {
+                        type: nr["2D"],
+                        property: dr,
+                        args: [Wr],
                         setter: !0
                       })
                     }
                   });
-                  cs.push(Es)
+                  Vr.push(Zr)
                 }
                 return () => {
-                  cs.forEach((ss => ss()))
+                  Vr.forEach((rr => rr()))
                 }
-              }(this.processMutation.bind(this), ss, ws, Gs, us),
-              Es = function(ss, ws, Gs, us, ns) {
-                const cs = [];
-                return void 0 !== ws.WebGLRenderingContext && cs.push(...lu(ws.WebGLRenderingContext.prototype, Us.WebGL, ss, Gs, us, ws, ns)), void 0 !== ws.WebGL2RenderingContext && cs.push(...lu(ws.WebGL2RenderingContext.prototype, Us.WebGL2, ss, Gs, us, ws, ns)), () => {
-                  cs.forEach((ss => ss()))
+              }(this.processMutation.bind(this), rr, Wr, or, mr),
+              Zr = function(rr, Wr, or, mr, xr) {
+                const Vr = [];
+                return void 0 !== Wr.WebGLRenderingContext && Vr.push(...pm(Wr.WebGLRenderingContext.prototype, nr.WebGL, rr, or, mr, Wr, xr)), void 0 !== Wr.WebGL2RenderingContext && Vr.push(...pm(Wr.WebGL2RenderingContext.prototype, nr.WebGL2, rr, or, mr, Wr, xr)), () => {
+                  Vr.forEach((rr => rr()))
                 }
-              }(this.processMutation.bind(this), ss, ws, Gs, us);
+              }(this.processMutation.bind(this), rr, Wr, or, mr);
             this.resetObservers = () => {
-              ns(), cs(), Es()
+              xr(), Vr(), Zr()
             }
           }
           startPendingCanvasMutationFlusher() {
             this.rafIdFlush = requestAnimationFrame((() => this.flushPendingCanvasMutations()))
           }
           startRAFTimestamping() {
-            const ss = ws => {
-              this.rafStamps.latestId = ws, this.rafIdTimestamp = requestAnimationFrame(ss)
+            const rr = Wr => {
+              this.rafStamps.latestId = Wr, this.rafIdTimestamp = requestAnimationFrame(rr)
             };
-            this.rafIdTimestamp = requestAnimationFrame(ss)
+            this.rafIdTimestamp = requestAnimationFrame(rr)
           }
           flushPendingCanvasMutations() {
-            this.pendingCanvasMutations.forEach(((ss, ws) => {
-              const Gs = this.mirror.getId(ws);
-              this.flushPendingCanvasMutationFor(ws, Gs)
+            this.pendingCanvasMutations.forEach(((rr, Wr) => {
+              const or = this.mirror.getId(Wr);
+              this.flushPendingCanvasMutationFor(Wr, or)
             })), this.rafIdFlush = requestAnimationFrame((() => this.flushPendingCanvasMutations()))
           }
-          flushPendingCanvasMutationFor(ss, ws) {
+          flushPendingCanvasMutationFor(rr, Wr) {
             if (this.frozen || this.locked) return;
-            const Gs = this.pendingCanvasMutations.get(ss);
-            if (!Gs || -1 === ws) return;
-            const us = Gs.map((ss => function(ss, ws) {
-                if (null == ss) return {};
-                var Gs, us, ns = function(ss, ws) {
-                  if (null == ss) return {};
-                  var Gs = {};
-                  for (var us in ss)
-                    if ({}.hasOwnProperty.call(ss, us)) {
-                      if (ws.includes(us)) continue;
-                      Gs[us] = ss[us]
-                    } return Gs
-                }(ss, ws);
+            const or = this.pendingCanvasMutations.get(rr);
+            if (!or || -1 === Wr) return;
+            const mr = or.map((rr => function(rr, Wr) {
+                if (null == rr) return {};
+                var or, mr, xr = function(rr, Wr) {
+                  if (null == rr) return {};
+                  var or = {};
+                  for (var mr in rr)
+                    if ({}.hasOwnProperty.call(rr, mr)) {
+                      if (Wr.includes(mr)) continue;
+                      or[mr] = rr[mr]
+                    } return or
+                }(rr, Wr);
                 if (Object.getOwnPropertySymbols) {
-                  var cs = Object.getOwnPropertySymbols(ss);
-                  for (us = 0; cs.length > us; us++) ws.includes(Gs = cs[us]) || {}.propertyIsEnumerable.call(ss, Gs) && (ns[Gs] = ss[Gs])
+                  var Vr = Object.getOwnPropertySymbols(rr);
+                  for (mr = 0; Vr.length > mr; mr++) Wr.includes(or = Vr[mr]) || {}.propertyIsEnumerable.call(rr, or) && (xr[or] = rr[or])
                 }
-                return ns
-              }(ss, Es))),
+                return xr
+              }(rr, Zr))),
               {
-                type: ns
-              } = Gs[0];
+                type: xr
+              } = or[0];
             this.mutationCb({
-              id: ws,
-              type: ns,
-              commands: us
-            }), this.pendingCanvasMutations.delete(ss)
+              id: Wr,
+              type: xr,
+              commands: mr
+            }), this.pendingCanvasMutations.delete(rr)
           }
         },
-        Iu = class {
-          constructor(ss) {
-            var ws;
-            Jw(this, "trackedLinkElements", new WeakSet), Jw(this, "pendingDeferredSheets", new Set), Jw(this, "mutationCb", void 0), Jw(this, "adoptedStyleSheetCb", void 0), Jw(this, "maskAllElementAttributes", void 0), Jw(this, "maskAttributeFn", void 0), Jw(this, "styleMirror", new zG), this.mutationCb = ss.mutationCb, this.adoptedStyleSheetCb = ss.adoptedStyleSheetCb, this.maskAllElementAttributes = null !== (ws = ss.maskAllElementAttributes) && void 0 !== ws && ws, this.maskAttributeFn = ss.maskAttributeFn
+        wm = class {
+          constructor(rr) {
+            var Wr;
+            xW(this, "trackedLinkElements", new WeakSet), xW(this, "pendingDeferredSheets", new Set), xW(this, "mutationCb", void 0), xW(this, "adoptedStyleSheetCb", void 0), xW(this, "maskAllElementAttributes", void 0), xW(this, "maskAttributeFn", void 0), xW(this, "styleMirror", new Ao), this.mutationCb = rr.mutationCb, this.adoptedStyleSheetCb = rr.adoptedStyleSheetCb, this.maskAllElementAttributes = null !== (Wr = rr.maskAllElementAttributes) && void 0 !== Wr && Wr, this.maskAttributeFn = rr.maskAttributeFn
           }
-          attachLinkElement(ss, ws) {
-            "_cssText" in ws.attributes && this.mutationCb({
+          attachLinkElement(rr, Wr) {
+            "_cssText" in Wr.attributes && this.mutationCb({
               adds: [],
               removes: [],
               texts: [],
               attributes: [{
-                id: ws.id,
-                attributes: ws.attributes
+                id: Wr.id,
+                attributes: Wr.attributes
               }]
-            }), this.trackLinkElement(ss)
+            }), this.trackLinkElement(rr)
           }
-          beginDeferredLinkInlining(ss, ws) {
-            if (-1 === ws || !ss.isConnected) return null;
-            let Gs = null,
-              us = null;
+          beginDeferredLinkInlining(rr, Wr) {
+            if (-1 === Wr || !rr.isConnected) return null;
+            let or = null,
+              mr = null;
             try {
-              us = ss.sheet, us && (Gs = function(ss) {
-                const ws = [];
-                let Gs = !1,
-                  us = null;
-                const ns = new Map;
+              mr = rr.sheet, mr && (or = function(rr) {
+                const Wr = [];
+                let or = !1,
+                  mr = null;
+                const xr = new Map;
 
-                function cs(ss) {
-                  const ns = ws.pop();
-                  if ("group" === ns.kind) {
-                    if (null === ss) {
-                      for (; ws.length > 0 && "group" === ws[ws.length - 1].kind;) ws.pop();
-                      return void cs(null)
+                function Vr(rr) {
+                  const xr = Wr.pop();
+                  if ("group" === xr.kind) {
+                    if (null === rr) {
+                      for (; Wr.length > 0 && "group" === Wr[Wr.length - 1].kind;) Wr.pop();
+                      return void Vr(null)
                     }
-                    const Gs = ws[ws.length - 1];
-                    return Gs.parts.push(ss), void(Gs.index += 1)
+                    const or = Wr[Wr.length - 1];
+                    return or.parts.push(rr), void(or.index += 1)
                   }
-                  if (!ns.importRule) return Gs = !0, void(us = ss);
-                  Es(ws[ws.length - 1], ns.importRule, ss)
+                  if (!xr.importRule) return or = !0, void(mr = rr);
+                  Zr(Wr[Wr.length - 1], xr.importRule, rr)
                 }
 
-                function Es(ss, ws, Gs) {
+                function Zr(rr, Wr, or) {
                   try {
-                    let ns;
+                    let xr;
                     try {
-                      ns = Gs || Zw(ws)
-                    } catch (ss) {
-                      ns = ws.cssText
+                      xr = or || gW(Wr)
+                    } catch (rr) {
+                      xr = Wr.cssText
                     }
                     try {
-                      var us;
-                      ns && (null === (us = ws.styleSheet) || void 0 === us ? void 0 : us.href) && (ns = Bw(ns, ws.styleSheet.href))
-                    } catch (ss) {}
-                    ns && ss.parts.push(ns), ss.index += 1
-                  } catch (ss) {
-                    cs(null)
+                      var mr;
+                      xr && (null === (mr = Wr.styleSheet) || void 0 === mr ? void 0 : mr.href) && (xr = wW(xr, Wr.styleSheet.href))
+                    } catch (rr) {}
+                    xr && rr.parts.push(xr), rr.index += 1
+                  } catch (rr) {
+                    Vr(null)
                   }
                 }
 
-                function Ks(ss) {
-                  const Gs = ss.rules[ss.index];
-                  if ("sheet" === ss.kind && kw(Gs)) {
-                    const us = ns.get(Gs);
-                    return null === us ? (ss.parts.push(Gs.cssText), void(ss.index += 1)) : us ? void ws.push({
+                function dr(rr) {
+                  const or = rr.rules[rr.index];
+                  if ("sheet" === rr.kind && BW(or)) {
+                    const mr = xr.get(or);
+                    return null === mr ? (rr.parts.push(or.cssText), void(rr.index += 1)) : mr ? void Wr.push({
                       kind: "sheet",
-                      sheet: us.sheet,
-                      rules: us.rules,
-                      sheetHref: us.sheetHref,
+                      sheet: mr.sheet,
+                      rules: mr.rules,
+                      sheetHref: mr.sheetHref,
                       index: 0,
                       parts: [],
-                      importRule: Gs
-                    }) : void Es(ss, Gs, null)
+                      importRule: or
+                    }) : void Zr(rr, or, null)
                   }
-                  if (function(ss, Gs) {
+                  if (function(rr, or) {
                       try {
-                        const us = function(ss) {
-                          const ws = ss;
-                          if (!ws.cssRules || 0 === ws.cssRules.length) return null;
-                          if (ws.media && "string" == typeof ws.media.mediaText) return `@media ${ws.media.mediaText} {`;
-                          if (Qw(ss)) {
-                            if ("number" == typeof ws.type && 1 !== ws.type) return null;
-                            const Gs = ws.style ? ws.style.cssText : "";
-                            return `${ss.selectorText} {${Gs?" "+Gs:""}`
+                        const mr = function(rr) {
+                          const Wr = rr;
+                          if (!Wr.cssRules || 0 === Wr.cssRules.length) return null;
+                          if (Wr.media && "string" == typeof Wr.media.mediaText) return `@media ${Wr.media.mediaText} {`;
+                          if (NW(rr)) {
+                            if ("number" == typeof Wr.type && 1 !== Wr.type) return null;
+                            const or = Wr.style ? Wr.style.cssText : "";
+                            return `${rr.selectorText} {${or?" "+or:""}`
                           }
-                          if ("containerName" in ws) return "string" != typeof ws.containerQuery || ws.containerName && !Mw.test(ws.containerName) ? null : `@container ${ws.containerName?`${ws.containerName} `:""}${ws.containerQuery} {`;
-                          if ("string" == typeof ws.conditionText) {
-                            let us = "";
+                          if ("containerName" in Wr) return "string" != typeof Wr.containerQuery || Wr.containerName && !UW.test(Wr.containerName) ? null : `@container ${Wr.containerName?`${Wr.containerName} `:""}${Wr.containerQuery} {`;
+                          if ("string" == typeof Wr.conditionText) {
+                            let mr = "";
                             try {
-                              var Gs;
-                              us = (null === (Gs = ss.constructor) || void 0 === Gs ? void 0 : Gs.name) || ""
-                            } catch (ss) {
+                              var or;
+                              mr = (null === (or = rr.constructor) || void 0 === or ? void 0 : or.name) || ""
+                            } catch (rr) {
                               return null
                             }
-                            return "" === us || "Object" === us || "CSSSupportsRule" === us ? `@supports ${ws.conditionText} {` : null
+                            return "" === mr || "Object" === mr || "CSSSupportsRule" === mr ? `@supports ${Wr.conditionText} {` : null
                           }
-                          return "string" == typeof ws.name ? "keyText" in ws.cssRules[0] ? Mw.test(ws.name) ? `@keyframes ${ws.name} {` : null : "" === ws.name ? "@layer {" : lw.test(ws.name) ? `@layer ${ws.name} {` : null : null
-                        }(ss);
-                        if (null === us) return !1;
-                        const ns = Gs.sheetHref;
-                        return ws.push({
+                          return "string" == typeof Wr.name ? "keyText" in Wr.cssRules[0] ? UW.test(Wr.name) ? `@keyframes ${Wr.name} {` : null : "" === Wr.name ? "@layer {" : zW.test(Wr.name) ? `@layer ${Wr.name} {` : null : null
+                        }(rr);
+                        if (null === mr) return !1;
+                        const xr = or.sheetHref;
+                        return Wr.push({
                           kind: "group",
-                          rules: Array.from(ss.cssRules),
-                          sheetHref: ns,
+                          rules: Array.from(rr.cssRules),
+                          sheetHref: xr,
                           index: 0,
                           parts: [],
-                          prelude: ns ? Bw(us, ns) : us,
-                          fixColons: "sheet" === Gs.kind && Qw(ss) && ss.selectorText.includes(":")
+                          prelude: xr ? wW(mr, xr) : mr,
+                          fixColons: "sheet" === or.kind && NW(rr) && rr.selectorText.includes(":")
                         }), !0
-                      } catch (ss) {
+                      } catch (rr) {
                         return !1
                       }
-                    }(Gs, ss)) return;
-                  let us = Gs.cssText;
-                  "sheet" === ss.kind && Qw(Gs) && Gs.selectorText.includes(":") && (us = qw(us)), ss.parts.push(ss.sheetHref ? Bw(us, ss.sheetHref) : us), ss.index += 1
+                    }(or, rr)) return;
+                  let mr = or.cssText;
+                  "sheet" === rr.kind && NW(or) && or.selectorText.includes(":") && (mr = EW(mr)), rr.parts.push(rr.sheetHref ? wW(mr, rr.sheetHref) : mr), rr.index += 1
                 }
-                return function(ss) {
+                return function(rr) {
                   try {
-                    const Gs = ss.rules || ss.cssRules;
-                    if (!Gs) return !1;
-                    ds(Gs);
-                    let us = ss.href;
-                    !us && ss.ownerNode && (us = ss.ownerNode.baseURI);
-                    const cs = Array.from(Gs);
-                    return ws.push({
+                    const or = rr.rules || rr.cssRules;
+                    if (!or) return !1;
+                    yr(or);
+                    let mr = rr.href;
+                    !mr && rr.ownerNode && (mr = rr.ownerNode.baseURI);
+                    const Vr = Array.from(or);
+                    return Wr.push({
                         kind: "sheet",
-                        sheet: ss,
-                        rules: cs,
-                        sheetHref: us,
+                        sheet: rr,
+                        rules: Vr,
+                        sheetHref: mr,
                         index: 0,
                         parts: [],
                         importRule: null
                       }),
-                      function(ss, ws) {
-                        const Gs = [{
-                          sheet: ws,
-                          rules: ss,
+                      function(rr, Wr) {
+                        const or = [{
+                          sheet: Wr,
+                          rules: rr,
                           index: 0
                         }];
-                        for (; Gs.length > 0;) {
-                          const ws = Gs[Gs.length - 1];
-                          if (ws.index >= ws.rules.length) {
-                            Gs.pop();
+                        for (; or.length > 0;) {
+                          const Wr = or[or.length - 1];
+                          if (Wr.index >= Wr.rules.length) {
+                            or.pop();
                             continue
                           }
-                          const us = ws.rules[ws.index];
-                          if (ws.index += 1, !kw(us) || ns.has(us)) continue;
-                          let cs = null;
+                          const mr = Wr.rules[Wr.index];
+                          if (Wr.index += 1, !BW(mr) || xr.has(mr)) continue;
+                          let Vr = null;
                           try {
-                            cs = us.styleSheet
-                          } catch (ss) {
-                            ns.set(us, null);
+                            Vr = mr.styleSheet
+                          } catch (rr) {
+                            xr.set(mr, null);
                             continue
                           }
-                          if (cs && !Gs.some((ss => ss.sheet === cs))) try {
-                            const ss = cs.rules || cs.cssRules;
-                            if (!ss) continue;
-                            ds(ss);
-                            let ws = cs.href;
-                            !ws && cs.ownerNode && (ws = cs.ownerNode.baseURI);
-                            const Es = Array.from(ss);
-                            ns.set(us, {
-                              sheet: cs,
-                              rules: Es,
-                              sheetHref: ws
-                            }), Gs.push({
-                              sheet: cs,
-                              rules: Es,
+                          if (Vr && !or.some((rr => rr.sheet === Vr))) try {
+                            const rr = Vr.rules || Vr.cssRules;
+                            if (!rr) continue;
+                            yr(rr);
+                            let Wr = Vr.href;
+                            !Wr && Vr.ownerNode && (Wr = Vr.ownerNode.baseURI);
+                            const Zr = Array.from(rr);
+                            xr.set(mr, {
+                              sheet: Vr,
+                              rules: Zr,
+                              sheetHref: Wr
+                            }), or.push({
+                              sheet: Vr,
+                              rules: Zr,
                               index: 0
                             })
-                          } catch (ss) {}
+                          } catch (rr) {}
                         }
-                      }(cs, ss), !0
-                  } catch (ss) {
+                      }(Vr, rr), !0
+                  } catch (rr) {
                     return !1
                   }
-                }(ss) || (Gs = !0), {
-                  advance(ss) {
-                    if (Gs) return !0;
-                    const ns = Is();
-                    let Es = ss > 0 ? ss : 1;
+                }(rr) || (or = !0), {
+                  advance(rr) {
+                    if (or) return !0;
+                    const xr = fr();
+                    let Zr = rr > 0 ? rr : 1;
                     try {
-                      for (; !Gs && Es > 0;) {
-                        const Gs = ws[ws.length - 1];
-                        if (Gs.index >= Gs.rules.length) {
-                          let ws = null;
+                      for (; !or && Zr > 0;) {
+                        const or = Wr[Wr.length - 1];
+                        if (or.index >= or.rules.length) {
+                          let Wr = null;
                           try {
-                            if ("group" === Gs.kind) {
-                              const ss = Gs.prelude + Gs.parts.join("") + "}";
-                              ws = Gs.fixColons ? qw(ss) : ss
-                            } else ws = ow(Gs.parts.join(""))
-                          } catch (ss) {}
-                          cs(ws)
+                            if ("group" === or.kind) {
+                              const rr = or.prelude + or.parts.join("") + "}";
+                              Wr = or.fixColons ? EW(rr) : rr
+                            } else Wr = RW(or.parts.join(""))
+                          } catch (rr) {}
+                          Vr(Wr)
                         } else {
-                          Es -= 1;
+                          Zr -= 1;
                           try {
-                            Ks(Gs)
-                          } catch (ss) {
-                            cs(null)
+                            dr(or)
+                          } catch (rr) {
+                            Vr(null)
                           }
                         }
                       }
-                    } catch (ss) {
-                      Gs = !0, us = null
+                    } catch (rr) {
+                      or = !0, mr = null
                     } finally {
-                      sw(Is() - ns)
+                      Pr(fr() - xr)
                     }
-                    return Gs
+                    return or
                   },
-                  text: () => Gs ? us : null,
+                  text: () => or ? mr : null,
                   remainingRules() {
-                    if (Gs) return 0;
-                    let ss = 0;
-                    for (const Gs of ws) ss += Gs.rules.length - Gs.index;
-                    return ss
+                    if (or) return 0;
+                    let rr = 0;
+                    for (const or of Wr) rr += or.rules.length - or.index;
+                    return rr
                   }
                 }
-              }(us))
-            } catch (ss) {}
-            if (!Gs || !us) return uw(), null;
-            const ns = Gs;
-            let cs = !1;
-            const Es = {
-              sheet: us,
+              }(mr))
+            } catch (rr) {}
+            if (!or || !mr) return WW(), null;
+            const xr = or;
+            let Vr = !1;
+            const Zr = {
+              sheet: mr,
               invalidate() {
-                cs = !0
+                Vr = !0
               }
             };
-            this.pendingDeferredSheets.add(Es);
-            let Ks = !1;
+            this.pendingDeferredSheets.add(Zr);
+            let dr = !1;
             return {
-              advance: Gs => {
-                if (Ks) return !0;
-                const bs = Is(),
-                  os = Ts();
-                let Zs = !0;
+              advance: or => {
+                if (dr) return !0;
+                const Rr = fr(),
+                  gr = hr();
+                let Xr = !0;
                 try {
-                  if (cs) return Ks = !0, uw(), !0;
-                  if (!ns.advance(Gs)) return Zs = !1, !1;
-                  Ks = !0;
-                  const Es = ns.text();
-                  if (!ss.isConnected) return !0;
-                  let bs = null;
+                  if (Vr) return dr = !0, WW(), !0;
+                  if (!xr.advance(or)) return Xr = !1, !1;
+                  dr = !0;
+                  const Zr = xr.text();
+                  if (!rr.isConnected) return !0;
+                  let Rr = null;
                   try {
-                    bs = ss.sheet
-                  } catch (ss) {}
-                  return bs !== us ? (uw(), !0) : Es ? (this.emitCssTextMutation(ss, ws, Es), !0) : (uw(), !0)
+                    Rr = rr.sheet
+                  } catch (rr) {}
+                  return Rr !== mr ? (WW(), !0) : Zr ? (this.emitCssTextMutation(rr, Wr, Zr), !0) : (WW(), !0)
                 } finally {
-                  Zs && this.pendingDeferredSheets.delete(Es), hs(Us = Is() - bs, null != (Ps = os) ? Ps : es) || (fs.totalMs += Us, Us > fs.slowestSliceMs && (fs.slowestSliceMs = Us))
+                  Xr && this.pendingDeferredSheets.delete(Zr), cr(nr = fr() - Rr, null != (Sr = gr) ? Sr : wr) || (ur.totalMs += nr, nr > ur.slowestSliceMs && (ur.slowestSliceMs = nr))
                 }
-                var Us, Ps
+                var nr, Sr
               },
-              remainingRules: () => ns.remainingRules(),
+              remainingRules: () => xr.remainingRules(),
               discard: () => {
-                this.pendingDeferredSheets.delete(Es)
+                this.pendingDeferredSheets.delete(Zr)
               }
             }
           }
-          onCssomSheetMutation(ss) {
-            if (ss && 0 !== this.pendingDeferredSheets.size)
-              for (const ws of this.pendingDeferredSheets) ws.sheet === ss && (this.pendingDeferredSheets.delete(ws), ws.invalidate())
+          onCssomSheetMutation(rr) {
+            if (rr && 0 !== this.pendingDeferredSheets.size)
+              for (const Wr of this.pendingDeferredSheets) Wr.sheet === rr && (this.pendingDeferredSheets.delete(Wr), Wr.invalidate())
           }
-          inlineDeferredLinkElement(ss, ws) {
-            var Gs;
-            null === (Gs = this.beginDeferredLinkInlining(ss, ws)) || void 0 === Gs || Gs.advance(1 / 0)
+          inlineDeferredLinkElement(rr, Wr) {
+            var or;
+            null === (or = this.beginDeferredLinkInlining(rr, Wr)) || void 0 === or || or.advance(1 / 0)
           }
-          emitCssTextMutation(ss, ws, Gs) {
+          emitCssTextMutation(rr, Wr, or) {
             this.mutationCb({
               adds: [],
               removes: [],
               texts: [],
               attributes: [{
-                id: ws,
+                id: Wr,
                 attributes: {
-                  _cssText: Dw({
-                    element: ss,
+                  _cssText: lW({
+                    element: rr,
                     name: "_cssText",
-                    value: Gs,
+                    value: or,
                     maskAllElementAttributes: this.maskAllElementAttributes,
                     maskAttributeFn: this.maskAttributeFn
                   })
@@ -4015,159 +4015,159 @@ export const modules = {
               }]
             })
           }
-          trackLinkElement(ss) {
-            this.trackedLinkElements.has(ss) || (this.trackedLinkElements.add(ss), this.trackStylesheetInLinkElement(ss))
+          trackLinkElement(rr) {
+            this.trackedLinkElements.has(rr) || (this.trackedLinkElements.add(rr), this.trackStylesheetInLinkElement(rr))
           }
-          adoptStyleSheets(ss, ws) {
-            if (0 === ss.length) return;
-            const Gs = {
-                id: ws,
+          adoptStyleSheets(rr, Wr) {
+            if (0 === rr.length) return;
+            const or = {
+                id: Wr,
                 styleIds: []
               },
-              us = [];
-            for (const ns of ss) {
-              let ss;
-              if (this.styleMirror.has(ns)) ss = this.styleMirror.getId(ns);
+              mr = [];
+            for (const xr of rr) {
+              let rr;
+              if (this.styleMirror.has(xr)) rr = this.styleMirror.getId(xr);
               else {
-                const ws = this.styleMirror.add(ns);
-                ss = ws;
-                const Gs = Is();
+                const Wr = this.styleMirror.add(xr);
+                rr = Wr;
+                const or = fr();
                 try {
-                  is((() => {
+                  ir((() => {
                     try {
-                      const ss = ns.rules || ns.cssRules;
-                      ss && ds(ss)
-                    } catch (ss) {}
-                    us.push({
-                      styleId: ws,
-                      rules: Array.from(ns.rules || CSSRule, ((ss, ws) => ({
-                        rule: xw(ss, ns.href),
-                        index: ws
+                      const rr = xr.rules || xr.cssRules;
+                      rr && yr(rr)
+                    } catch (rr) {}
+                    mr.push({
+                      styleId: Wr,
+                      rules: Array.from(xr.rules || CSSRule, ((rr, Wr) => ({
+                        rule: SW(rr, xr.href),
+                        index: Wr
                       })))
                     })
                   }))
                 } finally {
-                  sw(Is() - Gs)
+                  Pr(fr() - or)
                 }
               }
-              Gs.styleIds.push(ss)
+              or.styleIds.push(rr)
             }
-            us.length > 0 && (Gs.styles = us), this.adoptedStyleSheetCb(Gs)
+            mr.length > 0 && (or.styles = mr), this.adoptedStyleSheetCb(or)
           }
           reset() {
-            this.styleMirror.reset(), this.trackedLinkElements = new WeakSet, this.pendingDeferredSheets.clear(), sG.forEach((ss => ss.abort())), sG.clear()
+            this.styleMirror.reset(), this.trackedLinkElements = new WeakSet, this.pendingDeferredSheets.clear(), iW.forEach((rr => rr.abort())), iW.clear()
           }
-          trackStylesheetInLinkElement(ss) {}
+          trackStylesheetInLinkElement(rr) {}
         },
-        eu = class {
+        Om = class {
           constructor() {
-            Jw(this, "nodeMap", new WeakMap), Jw(this, "active", !1)
+            xW(this, "nodeMap", new WeakMap), xW(this, "active", !1)
           }
-          inOtherBuffer(ss, ws) {
-            const Gs = this.nodeMap.get(ss);
-            return Gs && Array.from(Gs).some((ss => ss !== ws))
+          inOtherBuffer(rr, Wr) {
+            const or = this.nodeMap.get(rr);
+            return or && Array.from(or).some((rr => rr !== Wr))
           }
-          add(ss, ws) {
+          add(rr, Wr) {
             this.active || (this.active = !0, requestAnimationFrame((() => {
               this.nodeMap = new WeakMap, this.active = !1
-            }))), this.nodeMap.set(ss, (this.nodeMap.get(ss) || new Set).add(ws))
+            }))), this.nodeMap.set(rr, (this.nodeMap.get(rr) || new Set).add(Wr))
           }
           destroy() {}
         },
-        Bu = !1;
+        km = !1;
       try {
-        if (2 !== Array.from([1], (ss => 2 * ss))[0]) {
-          var Hu;
-          const ss = document.createElement("iframe");
-          document.body.appendChild(ss), Array.from = (null === (Hu = ss.contentWindow) || void 0 === Hu ? void 0 : Hu.Array.from) || Array.from, document.body.removeChild(ss)
+        if (2 !== Array.from([1], (rr => 2 * rr))[0]) {
+          var hm;
+          const rr = document.createElement("iframe");
+          document.body.appendChild(rr), Array.from = (null === (hm = rr.contentWindow) || void 0 === hm ? void 0 : hm.Array.from) || Array.from, document.body.removeChild(rr)
         }
-      } catch (ss) {
-        console.debug("Unable to override Array.from", ss)
+      } catch (rr) {
+        console.debug("Unable to override Array.from", rr)
       }
-      var Tu = new Cw,
-        hu = new Set([bs.Mutation, bs.MediaInteraction, bs.StyleSheetRule, bs.CanvasMutation, bs.Font, bs.Log, bs.StyleDeclaration, bs.AdoptedStyleSheet]);
+      var cm = new DW,
+        bm = new Set([Rr.Mutation, Rr.MediaInteraction, Rr.StyleSheetRule, Rr.CanvasMutation, Rr.Font, Rr.Log, Rr.StyleDeclaration, Rr.AdoptedStyleSheet]);
 
-      function Su(ss) {
-        const ws = window;
-        if ("function" == typeof ws.requestIdleCallback) {
-          const Gs = ws.requestIdleCallback(ss, {
+      function Gm(rr) {
+        const Wr = window;
+        if ("function" == typeof Wr.requestIdleCallback) {
+          const or = Wr.requestIdleCallback(rr, {
             timeout: 2e3
           });
           return {
             cancel() {
-              var ss;
-              return null === (ss = ws.cancelIdleCallback) || void 0 === ss ? void 0 : ss.call(ws, Gs)
+              var rr;
+              return null === (rr = Wr.cancelIdleCallback) || void 0 === rr ? void 0 : rr.call(Wr, or)
             }
           }
         }
-        const Gs = setTimeout(ss, 250);
+        const or = setTimeout(rr, 250);
         return {
-          cancel: () => clearTimeout(Gs)
+          cancel: () => clearTimeout(or)
         }
       }
 
-      function tu() {
-        let ss, ws = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-          Gs = !1,
-          ns = !1;
+      function tm() {
+        let rr, Wr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+          or = !1,
+          xr = !1;
         const {
-          emit: cs,
-          checkoutEveryNms: Es,
-          checkoutEveryNth: os,
-          blockClass: Zs = "rr-block",
-          blockSelector: Us = null,
-          ignoreClass: Ps = "rr-ignore",
-          ignoreSelector: xs = null,
-          maskTextClass: qs = "rr-mask",
-          maskTextSelector: ks = null,
-          inlineStylesheet: Qs = !0,
-          inlineStylesheetBudgetRules: Ms,
-          maskAllInputs: ls,
-          maskInputOptions: Cs,
-          slimDOMOptions: ms,
-          maskInputFn: gs,
-          maskTextFn: rs,
-          maskAllElementAttributes: Ds = !1,
-          maskAttributeFn: ys,
-          hooks: Fs,
-          packFn: zs,
-          sampling: Is = {},
-          dataURLOptions: es = {},
-          canvasResolutionScale: Bs,
-          canvasMasking: Ts,
-          mousemoveWait: hs,
-          recordDOM: Ss = !0,
-          recordCanvas: ts = !1,
-          recordCrossOriginIframes: Rs = !1,
-          recordAfter: Ws = ("DOMContentLoaded" === ws.recordAfter ? ws.recordAfter : "load"),
-          userTriggeredOnInput: Vs = !1,
-          collectFonts: Ls = !1,
-          inlineImages: ps = !1,
-          plugins: vs,
-          keepIframeSrcFn: Ys = () => !1,
-          ignoreCSSAttributes: as = new Set([]),
-          attributeFilter: fs,
-          errorHandler: As
-        } = ws;
-        ! function(ss) {
-          BG = ss
-        }(As);
-        const ds = us({
+          emit: Vr,
+          checkoutEveryNms: Zr,
+          checkoutEveryNth: gr,
+          blockClass: Xr = "rr-block",
+          blockSelector: nr = null,
+          ignoreClass: Sr = "rr-ignore",
+          ignoreSelector: Er = null,
+          maskTextClass: Br = "rr-mask",
+          maskTextSelector: Nr = null,
+          inlineStylesheet: Ur = !0,
+          inlineStylesheetBudgetRules: zr,
+          maskAllInputs: Dr,
+          maskInputOptions: pr,
+          slimDOMOptions: Kr,
+          maskInputFn: Lr,
+          maskTextFn: lr,
+          maskAllElementAttributes: Qr = !1,
+          maskAttributeFn: Fr,
+          hooks: ar,
+          packFn: Cr,
+          sampling: fr = {},
+          dataURLOptions: wr = {},
+          canvasResolutionScale: Or,
+          canvasMasking: hr,
+          mousemoveWait: cr,
+          recordDOM: br = !0,
+          recordCanvas: Gr = !1,
+          recordCrossOriginIframes: tr = !1,
+          recordAfter: er = ("DOMContentLoaded" === Wr.recordAfter ? Wr.recordAfter : "load"),
+          userTriggeredOnInput: Ir = !1,
+          collectFonts: vr = !1,
+          inlineImages: Mr = !1,
+          plugins: Jr,
+          keepIframeSrcFn: qr = () => !1,
+          ignoreCSSAttributes: Hr = new Set([]),
+          attributeFilter: ur,
+          errorHandler: sr
+        } = Wr;
+        ! function(rr) {
+          ko = rr
+        }(sr);
+        const yr = mr({
             type: "image/webp",
             quality: .4,
             maxBase64ImageLength: 1048576
-          }, es),
-          is = !Rs || window.parent === window;
-        let sw = !1;
-        if (!is) try {
-          window.parent.document && (sw = !1)
-        } catch (ws) {
-          sw = !0
+          }, wr),
+          ir = !tr || window.parent === window;
+        let Pr = !1;
+        if (!ir) try {
+          window.parent.document && (Pr = !1)
+        } catch (Wr) {
+          Pr = !0
         }
-        if (is && !cs) throw new Error("emit function is required");
-        if (!is && !sw) return () => {};
-        void 0 !== hs && void 0 === Is.mousemove && (Is.mousemove = hs), Tu.reset();
-        const ww = !0 === ls ? {
+        if (ir && !Vr) throw new Error("emit function is required");
+        if (!ir && !Pr) return () => {};
+        void 0 !== cr && void 0 === fr.mousemove && (fr.mousemove = cr), cm.reset();
+        const jr = !0 === Dr ? {
             color: !0,
             date: !0,
             "datetime-local": !0,
@@ -4184,190 +4184,190 @@ export const modules = {
             textarea: !0,
             select: !0,
             password: !0
-          } : void 0 !== Cs ? Cs : {
+          } : void 0 !== pr ? pr : {
             password: !0
           },
-          uw = EG(void 0 !== ms && ms);
-        let Ew;
+          WW = mo(void 0 !== Kr && Kr);
+        let mW;
         ! function() {
-          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window;
-          "NodeList" in ss && !ss.NodeList.prototype.forEach && (ss.NodeList.prototype.forEach = [].forEach), "DOMTokenList" in ss && !ss.DOMTokenList.prototype.forEach && (ss.DOMTokenList.prototype.forEach = [].forEach)
+          let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window;
+          "NodeList" in rr && !rr.NodeList.prototype.forEach && (rr.NodeList.prototype.forEach = [].forEach), "DOMTokenList" in rr && !rr.DOMTokenList.prototype.forEach && (rr.DOMTokenList.prototype.forEach = [].forEach)
         }();
-        let Jw = 0;
-        const Kw = new Map;
-        let jw, bw;
-        const ow = ss => {
-          for (const ws of vs || []) ws.eventProcessor && (ss = ws.eventProcessor(ss));
-          return zs && !sw && (ss = zs(ss)), ss
+        let xW = 0;
+        const VW = new Map;
+        let ZW, dW;
+        const RW = rr => {
+          for (const Wr of Jr || []) Wr.eventProcessor && (rr = Wr.eventProcessor(rr));
+          return Cr && !Pr && (rr = Cr(rr)), rr
         };
-        yu = (ss, ws) => {
-          var Gs;
-          const us = ss;
-          if (us.timestamp = qG(), !(null === (Gs = VG[0]) || void 0 === Gs ? void 0 : Gs.isFrozen()) || us.type === Ks.FullSnapshot || us.type === Ks.IncrementalSnapshot && hu.has(us.data.source) || VG.forEach((ss => ss.unfreeze())), is) null == cs || cs(ow(us), ws);
-          else if (sw) {
-            const ss = {
+        am = (rr, Wr) => {
+          var or;
+          const mr = rr;
+          if (mr.timestamp = Bo(), !(null === (or = vo[0]) || void 0 === or ? void 0 : or.isFrozen()) || mr.type === dr.FullSnapshot || mr.type === dr.IncrementalSnapshot && bm.has(mr.data.source) || vo.forEach((rr => rr.unfreeze())), ir) null == Vr || Vr(RW(mr), Wr);
+          else if (Pr) {
+            const rr = {
               type: "rrweb",
-              event: ow(us),
+              event: RW(mr),
               origin: window.location.origin,
-              isCheckout: ws
+              isCheckout: Wr
             };
-            window.parent.postMessage(ss, "*")
+            window.parent.postMessage(rr, "*")
           }
-          if (us.type === Ks.FullSnapshot) Ew = us, Jw = 0;
-          else if (us.type === Ks.IncrementalSnapshot) {
-            if (us.data.source === bs.Mutation && us.data.isAttachIframe) return;
-            Jw++, (os && Jw >= os || Es && us.timestamp - Ew.timestamp > Es) && Fu(!0)
+          if (mr.type === dr.FullSnapshot) mW = mr, xW = 0;
+          else if (mr.type === dr.IncrementalSnapshot) {
+            if (mr.data.source === Rr.Mutation && mr.data.isAttachIframe) return;
+            xW++, (gr && xW >= gr || Zr && mr.timestamp - mW.timestamp > Zr) && Cm(!0)
           }
         };
-        const Zw = ss => {
-            if (ss.removes && ss.removes.length > 0) {
-              const ws = ss.adds.length > 0 ? new Set(ss.adds.map((ss => ss.node.id))) : null,
-                Gs = new Set;
-              if (ss.adds.length > 0)
-                for (const us of ss.adds) {
-                  const ss = Tu.WEs(us.node.id);
-                  ss && "IFRAME" === ss.nodeName && Gs.add(ss)
+        const gW = rr => {
+            if (rr.removes && rr.removes.length > 0) {
+              const Wr = rr.adds.length > 0 ? new Set(rr.adds.map((rr => rr.node.id))) : null,
+                or = new Set;
+              if (rr.adds.length > 0)
+                for (const mr of rr.adds) {
+                  const rr = cm.RH(mr.node.id);
+                  rr && "IFRAME" === rr.nodeName && or.add(rr)
                 }
-              ss.removes.forEach((ss => {
+              rr.removes.forEach((rr => {
                 let {
-                  id: us
-                } = ss;
-                if (ws && ws.has(us)) return;
-                const ns = qw.getIframeElementById(us);
-                ns && Gs.has(ns) ? qw.forgetIframeId(us) : (null == jw || jw(us), qw.removeIframeById(us))
-              })), null == bw || bw(), qw.cleanupDetachedIframes()
+                  id: mr
+                } = rr;
+                if (Wr && Wr.has(mr)) return;
+                const xr = EW.getIframeElementById(mr);
+                xr && or.has(xr) ? EW.forgetIframeId(mr) : (null == ZW || ZW(mr), EW.removeIframeById(mr))
+              })), null == dW || dW(), EW.cleanupDetachedIframes()
             }
-            yu({
-              type: Ks.IncrementalSnapshot,
-              data: us({
-                source: bs.Mutation
-              }, ss)
+            am({
+              type: dr.IncrementalSnapshot,
+              data: mr({
+                source: Rr.Mutation
+              }, rr)
             })
           },
-          Uw = ss => yu({
-            type: Ks.IncrementalSnapshot,
-            data: us({
-              source: bs.Scroll
-            }, ss)
+          XW = rr => am({
+            type: dr.IncrementalSnapshot,
+            data: mr({
+              source: Rr.Scroll
+            }, rr)
           }),
-          Pw = ss => yu({
-            type: Ks.IncrementalSnapshot,
-            data: us({
-              source: bs.CanvasMutation
-            }, ss)
+          nW = rr => am({
+            type: dr.IncrementalSnapshot,
+            data: mr({
+              source: Rr.CanvasMutation
+            }, rr)
           }),
-          xw = new Iu({
-            mutationCb: Zw,
-            adoptedStyleSheetCb: ss => yu({
-              type: Ks.IncrementalSnapshot,
-              data: us({
-                source: bs.AdoptedStyleSheet
-              }, ss)
+          SW = new wm({
+            mutationCb: gW,
+            adoptedStyleSheetCb: rr => am({
+              type: dr.IncrementalSnapshot,
+              data: mr({
+                source: Rr.AdoptedStyleSheet
+              }, rr)
             }),
-            maskAllElementAttributes: Ds,
-            maskAttributeFn: ys
+            maskAllElementAttributes: Qr,
+            maskAttributeFn: Fr
           }),
-          qw = new uu({
-            mirror: Tu,
-            mutationCb: Zw,
-            stylesheetManager: xw,
-            recordCrossOriginIframes: Rs,
-            wrappedEmit: yu
+          EW = new om({
+            mirror: cm,
+            mutationCb: gW,
+            stylesheetManager: SW,
+            recordCrossOriginIframes: tr,
+            wrappedEmit: am
           });
-        for (const us of vs || []) us.getMirror && us.getMirror({
-          nodeMirror: Tu,
-          crossOriginIframeMirror: qw.crossOriginIframeMirror,
-          crossOriginIframeStyleMirror: qw.crossOriginIframeStyleMirror
+        for (const mr of Jr || []) mr.getMirror && mr.getMirror({
+          nodeMirror: cm,
+          crossOriginIframeMirror: EW.crossOriginIframeMirror,
+          crossOriginIframeStyleMirror: EW.crossOriginIframeStyleMirror
         });
-        const kw = new eu,
-          Qw = null == Ts ? void 0 : Ts.configured;
-        zu = new Ou({
-          recordCanvas: ts,
-          mutationCb: Pw,
+        const BW = new Om,
+          NW = null == hr ? void 0 : hr.configured;
+        Am = new fm({
+          recordCanvas: Gr,
+          mutationCb: nW,
           win: window,
-          blockClass: Zs,
-          blockSelector: Us,
-          mirror: Tu,
-          sampling: Is.canvas,
-          dataURLOptions: ds,
-          resolutionScale: Bs,
-          canvasMasking: Ts
+          blockClass: Xr,
+          blockSelector: nr,
+          mirror: cm,
+          sampling: fr.canvas,
+          dataURLOptions: yr,
+          resolutionScale: Or,
+          canvasMasking: hr
         });
-        const Mw = new nu({
-          mutationCb: Zw,
-          scrollCb: Uw,
+        const UW = new mm({
+          mutationCb: gW,
+          scrollCb: XW,
           bypassOptions: {
-            blockClass: Zs,
-            blockSelector: Us,
-            maskTextClass: qs,
-            maskTextSelector: ks,
-            inlineStylesheet: Qs,
-            maskInputOptions: ww,
-            dataURLOptions: ds,
-            maskTextFn: rs,
-            maskInputFn: gs,
-            maskAllElementAttributes: Ds,
-            maskAttributeFn: ys,
-            recordCanvas: ts,
-            canvasMaskingConfigured: Qw,
-            inlineImages: ps,
-            sampling: Is,
-            slimDOMOptions: uw,
-            iframeManager: qw,
-            stylesheetManager: xw,
-            canvasManager: zu,
-            keepIframeSrcFn: Ys,
-            processedNodeManager: kw,
-            attributeFilter: fs
+            blockClass: Xr,
+            blockSelector: nr,
+            maskTextClass: Br,
+            maskTextSelector: Nr,
+            inlineStylesheet: Ur,
+            maskInputOptions: jr,
+            dataURLOptions: yr,
+            maskTextFn: lr,
+            maskInputFn: Lr,
+            maskAllElementAttributes: Qr,
+            maskAttributeFn: Fr,
+            recordCanvas: Gr,
+            canvasMaskingConfigured: NW,
+            inlineImages: Mr,
+            sampling: fr,
+            slimDOMOptions: WW,
+            iframeManager: EW,
+            stylesheetManager: SW,
+            canvasManager: Am,
+            keepIframeSrcFn: qr,
+            processedNodeManager: BW,
+            attributeFilter: ur
           },
-          mirror: Tu
+          mirror: cm
         });
-        Fu = function() {
-          let ws = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-          if (Ss) {
-            Ns(Ms);
+        Cm = function() {
+          let Wr = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+          if (br) {
+            Tr(zr);
             try {
-              if (yu({
-                  type: Ks.Meta,
+              if (am({
+                  type: dr.Meta,
                   data: {
                     href: window.location.href,
-                    width: MG(),
-                    height: QG()
+                    width: zo(),
+                    height: Uo()
                   }
-                }, ws), Gs) return;
-              null == ss || ss.cancel(), ss = void 0, xw.reset(), Mw.init(), VG.forEach((ss => ss.lock()));
-              let us = null,
-                ns = [];
+                }, Wr), or) return;
+              null == rr || rr.cancel(), rr = void 0, SW.reset(), UW.init(), vo.forEach((rr => rr.lock()));
+              let mr = null,
+                xr = [];
               try {
-                us = function(ss, ws) {
+                mr = function(rr, Wr) {
                   const {
-                    mirror: Gs = new Cw,
-                    blockClass: us = "rr-block",
-                    blockSelector: ns = null,
-                    maskTextClass: cs = "rr-mask",
-                    maskTextSelector: Es = null,
-                    inlineStylesheet: Ks = !0,
-                    inlineImages: bs = !1,
-                    recordCanvas: os = !1,
-                    canvasMaskingConfigured: Zs,
-                    maskAllInputs: Us = !1,
-                    maskTextFn: Ps,
-                    maskInputFn: xs,
-                    maskAllElementAttributes: qs = !1,
-                    maskAttributeFn: ks,
-                    slimDOM: Qs = !1,
-                    dataURLOptions: Ms,
-                    preserveWhiteSpace: ls,
-                    onSerialize: Cs,
-                    onIframeLoad: ms,
-                    iframeLoadTimeout: gs,
-                    onIframeListenerRegistered: rs,
-                    onStylesheetLoad: Ds,
-                    stylesheetLoadTimeout: ys,
-                    keepIframeSrcFn: Fs = () => !1,
-                    maxDepth: zs,
-                    inlineStylesheetBudgetRules: Os
-                  } = ws || {}, Is = !0 === Us ? {
+                    mirror: or = new DW,
+                    blockClass: mr = "rr-block",
+                    blockSelector: xr = null,
+                    maskTextClass: Vr = "rr-mask",
+                    maskTextSelector: Zr = null,
+                    inlineStylesheet: dr = !0,
+                    inlineImages: Rr = !1,
+                    recordCanvas: gr = !1,
+                    canvasMaskingConfigured: Xr,
+                    maskAllInputs: nr = !1,
+                    maskTextFn: Sr,
+                    maskInputFn: Er,
+                    maskAllElementAttributes: Br = !1,
+                    maskAttributeFn: Nr,
+                    slimDOM: Ur = !1,
+                    dataURLOptions: zr,
+                    preserveWhiteSpace: Dr,
+                    onSerialize: pr,
+                    onIframeLoad: Kr,
+                    iframeLoadTimeout: Lr,
+                    onIframeListenerRegistered: lr,
+                    onStylesheetLoad: Qr,
+                    stylesheetLoadTimeout: Fr,
+                    keepIframeSrcFn: ar = () => !1,
+                    maxDepth: Cr,
+                    inlineStylesheetBudgetRules: Ar
+                  } = Wr || {}, fr = !0 === nr ? {
                     color: !0,
                     date: !0,
                     "datetime-local": !0,
@@ -4384,1403 +4384,1403 @@ export const modules = {
                     textarea: !0,
                     select: !0,
                     password: !0
-                  } : !1 === Us ? {
+                  } : !1 === nr ? {
                     password: !0
-                  } : Us, es = EG(Qs);
-                  Ns(Os);
+                  } : nr, wr = mo(Ur);
+                  Tr(Ar);
                   try {
-                    return cG(ss, {
-                      doc: ss,
-                      mirror: Gs,
-                      blockClass: us,
-                      blockSelector: ns,
-                      maskTextClass: cs,
-                      maskTextSelector: Es,
+                    return oo(rr, {
+                      doc: rr,
+                      mirror: or,
+                      blockClass: mr,
+                      blockSelector: xr,
+                      maskTextClass: Vr,
+                      maskTextSelector: Zr,
                       skipChild: !1,
-                      inlineStylesheet: Ks,
-                      maskInputOptions: Is,
-                      maskTextFn: Ps,
-                      maskInputFn: xs,
-                      maskAllElementAttributes: qs,
-                      maskAttributeFn: ks,
-                      slimDOMOptions: es,
-                      dataURLOptions: Ms,
-                      inlineImages: bs,
-                      recordCanvas: os,
-                      canvasMaskingConfigured: Zs,
-                      preserveWhiteSpace: ls,
-                      onSerialize: Cs,
-                      onIframeLoad: ms,
-                      iframeLoadTimeout: gs,
-                      onIframeListenerRegistered: rs,
-                      onStylesheetLoad: Ds,
-                      stylesheetLoadTimeout: ys,
-                      keepIframeSrcFn: Fs,
+                      inlineStylesheet: dr,
+                      maskInputOptions: fr,
+                      maskTextFn: Sr,
+                      maskInputFn: Er,
+                      maskAllElementAttributes: Br,
+                      maskAttributeFn: Nr,
+                      slimDOMOptions: wr,
+                      dataURLOptions: zr,
+                      inlineImages: Rr,
+                      recordCanvas: gr,
+                      canvasMaskingConfigured: Xr,
+                      preserveWhiteSpace: Dr,
+                      onSerialize: pr,
+                      onIframeLoad: Kr,
+                      iframeLoadTimeout: Lr,
+                      onIframeListenerRegistered: lr,
+                      onStylesheetLoad: Qr,
+                      stylesheetLoadTimeout: Fr,
+                      keepIframeSrcFn: ar,
                       newlyAddedElement: !1,
-                      maxDepth: zs
+                      maxDepth: Cr
                     })
                   } finally {
-                    Xs()
+                    Yr()
                   }
                 }(document, {
-                  mirror: Tu,
-                  blockClass: Zs,
-                  blockSelector: Us,
-                  maskTextClass: qs,
-                  maskTextSelector: ks,
-                  inlineStylesheet: Qs,
-                  maskAllInputs: ww,
-                  inlineStylesheetBudgetRules: Ms,
-                  maskTextFn: rs,
-                  maskInputFn: gs,
-                  maskAllElementAttributes: Ds,
-                  maskAttributeFn: ys,
-                  slimDOM: uw,
-                  dataURLOptions: ds,
-                  recordCanvas: ts,
-                  canvasMaskingConfigured: Qw,
-                  inlineImages: ps,
-                  onSerialize(ss) {
-                    DG(ss, Tu) && qw.addIframe(ss), yG(ss, Tu) && xw.trackLinkElement(ss), FG(ss) && Mw.addShadowRoot(Os.shadowRoot(ss), document)
+                  mirror: cm,
+                  blockClass: Xr,
+                  blockSelector: nr,
+                  maskTextClass: Br,
+                  maskTextSelector: Nr,
+                  inlineStylesheet: Ur,
+                  maskAllInputs: jr,
+                  inlineStylesheetBudgetRules: zr,
+                  maskTextFn: lr,
+                  maskInputFn: Lr,
+                  maskAllElementAttributes: Qr,
+                  maskAttributeFn: Fr,
+                  slimDOM: WW,
+                  dataURLOptions: yr,
+                  recordCanvas: Gr,
+                  canvasMaskingConfigured: NW,
+                  inlineImages: Mr,
+                  onSerialize(rr) {
+                    Fo(rr, cm) && EW.addIframe(rr), ao(rr, cm) && SW.trackLinkElement(rr), Co(rr) && UW.addShadowRoot(Ar.shadowRoot(rr), document)
                   },
-                  onIframeLoad(ss, ws) {
-                    qw.attachIframe(ss, ws), Mw.observeAttachShadow(ss)
+                  onIframeLoad(rr, Wr) {
+                    EW.attachIframe(rr, Wr), UW.observeAttachShadow(rr)
                   },
-                  onIframeListenerRegistered(ss, ws) {
-                    qw.registerLoadListenerDisposer(ss, ws)
+                  onIframeListenerRegistered(rr, Wr) {
+                    EW.registerLoadListenerDisposer(rr, Wr)
                   },
-                  onStylesheetLoad(ss, ws) {
-                    xw.attachLinkElement(ss, ws)
+                  onStylesheetLoad(rr, Wr) {
+                    SW.attachLinkElement(rr, Wr)
                   },
-                  keepIframeSrcFn: Ys
+                  keepIframeSrcFn: qr
                 })
               } finally {
-                ns = Gw()
+                xr = rW()
               }
-              if (Gs) return;
-              if (!us) return console.warn("Failed to snapshot the document");
-              if (yu({
-                  type: Ks.FullSnapshot,
+              if (or) return;
+              if (!mr) return console.warn("Failed to snapshot the document");
+              if (am({
+                  type: dr.FullSnapshot,
                   data: {
-                    node: us,
-                    initialOffset: kG(window)
+                    node: mr,
+                    initialOffset: No(window)
                   }
-                }, ws), Gs) return;
-              if (VG.forEach((ss => ss.unlock())), zu.onFullSnapshot(), ns.length) {
-                const ws = function(ss, ws, Gs) {
-                  let us = !1,
-                    ns = null,
-                    cs = 0,
-                    Es = null;
-                  const Ks = () => null !== Es || ss.length > cs,
-                    bs = () => {
-                      const Gs = ss[cs];
-                      ss[cs] = null, cs += 1, Gs && bG((() => {
-                        Es = ws.beginDeferredLinkInlining(Gs, Tu.getId(Gs))
+                }, Wr), or) return;
+              if (vo.forEach((rr => rr.unlock())), Am.onFullSnapshot(), xr.length) {
+                const Wr = function(rr, Wr, or) {
+                  let mr = !1,
+                    xr = null,
+                    Vr = 0,
+                    Zr = null;
+                  const dr = () => null !== Zr || rr.length > Vr,
+                    Rr = () => {
+                      const or = rr[Vr];
+                      rr[Vr] = null, Vr += 1, or && Ro((() => {
+                        Zr = Wr.beginDeferredLinkInlining(or, cm.getId(or))
                       }))
                     },
-                    os = () => {
-                      if (!Es) return;
-                      const ss = Es;
-                      let ws = !0;
-                      bG((() => {
-                        ws = ss.advance(200)
-                      })), ws && (Es = null)
+                    gr = () => {
+                      if (!Zr) return;
+                      const rr = Zr;
+                      let Wr = !0;
+                      Ro((() => {
+                        Wr = rr.advance(200)
+                      })), Wr && (Zr = null)
                     },
-                    Zs = ss => {
-                      if (ns = null, us) return;
-                      let ws = 0;
+                    Xr = rr => {
+                      if (xr = null, mr) return;
+                      let Wr = 0;
                       do {
                         try {
-                          Es || bs(), os()
-                        } catch (ss) {
-                          null == Es || Es.discard(), Es = null, nw(1)
+                          Zr || Rr(), gr()
+                        } catch (rr) {
+                          null == Zr || Zr.discard(), Zr = null, oW(1)
                         }
-                        ws += 1
-                      } while (!us && Ks() && (ss ? !ss.didTimeout && ss.timeRemaining() > 5 : 10 > ws));
-                      us || (Ks() ? ns = Su(Zs) : Gs())
+                        Wr += 1
+                      } while (!mr && dr() && (rr ? !rr.didTimeout && rr.timeRemaining() > 5 : 10 > Wr));
+                      mr || (dr() ? xr = Gm(Xr) : or())
                     };
-                  return ns = Su(Zs), {
+                  return xr = Gm(Xr), {
                     cancel() {
-                      us = !0, null == Es || Es.discard(), Es = null, null == ns || ns.cancel(), ns = null
+                      mr = !0, null == Zr || Zr.discard(), Zr = null, null == xr || xr.cancel(), xr = null
                     },
                     flush() {
-                      if (us) return;
-                      us = !0, null == ns || ns.cancel(), ns = null;
-                      let ws = 0,
-                        Zs = 0;
-                      for (; Ks() && 50 > ws;) {
-                        Es || bs();
-                        const Gs = Es;
-                        if (Gs)
-                          if (Math.floor(Gs.remainingRules() / 200) + 1 > 50 - ws) Gs.discard(), Es = null, Zs += 1;
+                      if (mr) return;
+                      mr = !0, null == xr || xr.cancel(), xr = null;
+                      let Wr = 0,
+                        Xr = 0;
+                      for (; dr() && 50 > Wr;) {
+                        Zr || Rr();
+                        const or = Zr;
+                        if (or)
+                          if (Math.floor(or.remainingRules() / 200) + 1 > 50 - Wr) or.discard(), Zr = null, Xr += 1;
                           else {
                             try {
-                              os()
-                            } catch (ss) {
-                              null == Es || Es.discard(), Es = null, Zs += 1
+                              gr()
+                            } catch (rr) {
+                              null == Zr || Zr.discard(), Zr = null, Xr += 1
                             }
-                            ws += 1
+                            Wr += 1
                           }
                       }
-                      if (Ks() || Zs > 0) {
-                        let ws = Zs + (null !== Es ? 1 : 0);
-                        for (let Gs = cs; ss.length > Gs; Gs++) null !== ss[Gs] && (ws += 1);
-                        nw(ws), null == Es || Es.discard(), Es = null
+                      if (dr() || Xr > 0) {
+                        let Wr = Xr + (null !== Zr ? 1 : 0);
+                        for (let or = Vr; rr.length > or; or++) null !== rr[or] && (Wr += 1);
+                        oW(Wr), null == Zr || Zr.discard(), Zr = null
                       }
-                      Gs()
+                      or()
                     }
                   }
-                }(ns, xw, (() => {
-                  ss === ws && (ss = void 0)
+                }(xr, SW, (() => {
+                  rr === Wr && (rr = void 0)
                 }));
-                ss = ws
+                rr = Wr
               }
-              Rs && qw.reattachIframes(), document.adoptedStyleSheets && document.adoptedStyleSheets.length > 0 && xw.adoptStyleSheets(document.adoptedStyleSheets, Tu.getId(document))
+              tr && EW.reattachIframes(), document.adoptedStyleSheets && document.adoptedStyleSheets.length > 0 && SW.adoptStyleSheets(document.adoptedStyleSheets, cm.getId(document))
             } finally {
-              Xs()
+              Yr()
             }
           }
         };
         try {
-          const ws = [];
-          ws.push(KG("pagehide", (() => {
+          const Wr = [];
+          Wr.push(Vo("pagehide", (() => {
             try {
-              null == ss || ss.flush()
-            } catch (ws) {}
-            ss = void 0
+              null == rr || rr.flush()
+            } catch (Wr) {}
+            rr = void 0
           }), window));
-          for (const ss of ["visibilitychange", "freeze", "resume"]) ws.push(KG(ss, Hs, document));
-          jw = ss => {
-            const Gs = Kw.get(ss);
-            Gs && (Gs.forEach((ss => {
-              bG(ss);
-              const Gs = ws.indexOf(ss); - 1 !== Gs && ws.splice(Gs, 1)
-            })), Kw.delete(ss))
-          }, bw = () => {
-            for (const [ws] of Kw) {
-              const Gs = Tu.WEs(ws);
-              if (Gs) try {
-                Gs.contentDocument && Gs.contentDocument.defaultView || null == jw || jw(ws)
-              } catch (ss) {
-                null == jw || jw(ws)
-              } else null == jw || jw(ws)
+          for (const rr of ["visibilitychange", "freeze", "resume"]) Wr.push(Vo(rr, kr, document));
+          ZW = rr => {
+            const or = VW.get(rr);
+            or && (or.forEach((rr => {
+              Ro(rr);
+              const or = Wr.indexOf(rr); - 1 !== or && Wr.splice(or, 1)
+            })), VW.delete(rr))
+          }, dW = () => {
+            for (const [Wr] of VW) {
+              const or = cm.RH(Wr);
+              if (or) try {
+                or.contentDocument && or.contentDocument.defaultView || null == ZW || ZW(Wr)
+              } catch (rr) {
+                null == ZW || ZW(Wr)
+              } else null == ZW || ZW(Wr)
             }
           };
-          const cs = ss => {
-            var ws;
-            return WG(iG)({
-              mutationCb: Zw,
-              mousemoveCb: (ss, ws) => yu({
-                type: Ks.IncrementalSnapshot,
+          const Vr = rr => {
+            var Wr;
+            return Io(Po)({
+              mutationCb: gW,
+              mousemoveCb: (rr, Wr) => am({
+                type: dr.IncrementalSnapshot,
                 data: {
-                  source: ws,
-                  positions: ss
+                  source: Wr,
+                  positions: rr
                 }
               }),
-              mouseInteractionCb: ss => yu({
-                type: Ks.IncrementalSnapshot,
-                data: us({
-                  source: bs.MouseInteraction
-                }, ss)
+              mouseInteractionCb: rr => am({
+                type: dr.IncrementalSnapshot,
+                data: mr({
+                  source: Rr.MouseInteraction
+                }, rr)
               }),
-              scrollCb: Uw,
-              viewportResizeCb: ss => yu({
-                type: Ks.IncrementalSnapshot,
-                data: us({
-                  source: bs.ViewportResize
-                }, ss)
+              scrollCb: XW,
+              viewportResizeCb: rr => am({
+                type: dr.IncrementalSnapshot,
+                data: mr({
+                  source: Rr.ViewportResize
+                }, rr)
               }),
-              inputCb: ss => yu({
-                type: Ks.IncrementalSnapshot,
-                data: us({
-                  source: bs.Input
-                }, ss)
+              inputCb: rr => am({
+                type: dr.IncrementalSnapshot,
+                data: mr({
+                  source: Rr.Input
+                }, rr)
               }),
-              mediaInteractionCb: ss => yu({
-                type: Ks.IncrementalSnapshot,
-                data: us({
-                  source: bs.MediaInteraction
-                }, ss)
+              mediaInteractionCb: rr => am({
+                type: dr.IncrementalSnapshot,
+                data: mr({
+                  source: Rr.MediaInteraction
+                }, rr)
               }),
-              styleSheetRuleCb: ss => yu({
-                type: Ks.IncrementalSnapshot,
-                data: us({
-                  source: bs.StyleSheetRule
-                }, ss)
+              styleSheetRuleCb: rr => am({
+                type: dr.IncrementalSnapshot,
+                data: mr({
+                  source: Rr.StyleSheetRule
+                }, rr)
               }),
-              styleDeclarationCb: ss => yu({
-                type: Ks.IncrementalSnapshot,
-                data: us({
-                  source: bs.StyleDeclaration
-                }, ss)
+              styleDeclarationCb: rr => am({
+                type: dr.IncrementalSnapshot,
+                data: mr({
+                  source: Rr.StyleDeclaration
+                }, rr)
               }),
-              canvasMutationCb: Pw,
-              fontCb: ss => yu({
-                type: Ks.IncrementalSnapshot,
-                data: us({
-                  source: bs.Font
-                }, ss)
+              canvasMutationCb: nW,
+              fontCb: rr => am({
+                type: dr.IncrementalSnapshot,
+                data: mr({
+                  source: Rr.Font
+                }, rr)
               }),
-              selectionCb(ss) {
-                yu({
-                  type: Ks.IncrementalSnapshot,
-                  data: us({
-                    source: bs.Selection
-                  }, ss)
+              selectionCb(rr) {
+                am({
+                  type: dr.IncrementalSnapshot,
+                  data: mr({
+                    source: Rr.Selection
+                  }, rr)
                 })
               },
-              customElementCb(ss) {
-                yu({
-                  type: Ks.IncrementalSnapshot,
-                  data: us({
-                    source: bs.CustomElement
-                  }, ss)
+              customElementCb(rr) {
+                am({
+                  type: dr.IncrementalSnapshot,
+                  data: mr({
+                    source: Rr.CustomElement
+                  }, rr)
                 })
               },
-              blockClass: Zs,
-              ignoreClass: Ps,
-              ignoreSelector: xs,
-              maskTextClass: qs,
-              maskTextSelector: ks,
-              maskInputOptions: ww,
-              inlineStylesheet: Qs,
-              sampling: Is,
-              recordDOM: Ss,
-              recordCanvas: ts,
-              canvasMaskingConfigured: Qw,
-              inlineImages: ps,
-              userTriggeredOnInput: Vs,
-              collectFonts: Ls,
-              doc: ss,
-              maskInputFn: gs,
-              maskTextFn: rs,
-              maskAllElementAttributes: Ds,
-              maskAttributeFn: ys,
-              keepIframeSrcFn: Ys,
-              blockSelector: Us,
-              slimDOMOptions: uw,
-              dataURLOptions: ds,
-              mirror: Tu,
-              iframeManager: qw,
-              stylesheetManager: xw,
-              shadowDomManager: Mw,
-              processedNodeManager: kw,
-              canvasManager: zu,
-              ignoreCSSAttributes: as,
-              attributeFilter: fs,
-              plugins: (null == vs || null === (ws = vs.filter((ss => ss.observer))) || void 0 === ws ? void 0 : ws.map((ss => ({
-                name: ss.name,
-                observer: ss.observer,
-                options: ss.options,
-                callback: ws => yu({
-                  type: Ks.Plugin,
+              blockClass: Xr,
+              ignoreClass: Sr,
+              ignoreSelector: Er,
+              maskTextClass: Br,
+              maskTextSelector: Nr,
+              maskInputOptions: jr,
+              inlineStylesheet: Ur,
+              sampling: fr,
+              recordDOM: br,
+              recordCanvas: Gr,
+              canvasMaskingConfigured: NW,
+              inlineImages: Mr,
+              userTriggeredOnInput: Ir,
+              collectFonts: vr,
+              doc: rr,
+              maskInputFn: Lr,
+              maskTextFn: lr,
+              maskAllElementAttributes: Qr,
+              maskAttributeFn: Fr,
+              keepIframeSrcFn: qr,
+              blockSelector: nr,
+              slimDOMOptions: WW,
+              dataURLOptions: yr,
+              mirror: cm,
+              iframeManager: EW,
+              stylesheetManager: SW,
+              shadowDomManager: UW,
+              processedNodeManager: BW,
+              canvasManager: Am,
+              ignoreCSSAttributes: Hr,
+              attributeFilter: ur,
+              plugins: (null == Jr || null === (Wr = Jr.filter((rr => rr.observer))) || void 0 === Wr ? void 0 : Wr.map((rr => ({
+                name: rr.name,
+                observer: rr.observer,
+                options: rr.options,
+                callback: Wr => am({
+                  type: dr.Plugin,
                   data: {
-                    plugin: ss.name,
-                    payload: ws
+                    plugin: rr.name,
+                    payload: Wr
                   }
                 })
               })))) || []
-            }, Fs)
+            }, ar)
           };
-          qw.addLoadListener((ss => {
+          EW.addLoadListener((rr => {
             try {
-              const Gs = Tu.getId(ss),
-                us = cs(ss.contentDocument);
-              if ("function" == typeof us && (ws.push(us), -1 !== Gs)) {
-                let ss = Kw.get(Gs);
-                ss || (ss = new Set, Kw.set(Gs, ss)), ss.add(us)
+              const or = cm.getId(rr),
+                mr = Vr(rr.contentDocument);
+              if ("function" == typeof mr && (Wr.push(mr), -1 !== or)) {
+                let rr = VW.get(or);
+                rr || (rr = new Set, VW.set(or, rr)), rr.add(mr)
               }
-            } catch (ws) {
-              console.warn(ws)
+            } catch (Wr) {
+              console.warn(Wr)
             }
-          })), qw.addPageHideListener((ss => {
-            const ws = Tu.getId(ss);
-            null == jw || jw(ws), YG(ss)
+          })), EW.addPageHideListener((rr => {
+            const Wr = cm.getId(rr);
+            null == ZW || ZW(Wr), Ho(rr)
           }));
-          let Es = -1;
-          const os = ss => yu({
-              type: Ks.Custom,
+          let Zr = -1;
+          const gr = rr => am({
+              type: dr.Custom,
               data: {
                 tag: "rrweb/fullscreen",
-                payload: ss
+                payload: rr
               }
             }),
-            Ms = () => {
-              var ss, ws, Gs, us;
-              const ns = document,
-                cs = null !== (ss = null !== (ws = null !== (Gs = null !== (us = ns.fullscreenElement) && void 0 !== us ? us : ns.webkitFullscreenElement) && void 0 !== Gs ? Gs : ns.mozFullScreenElement) && void 0 !== ws ? ws : ns.msFullscreenElement) && void 0 !== ss ? ss : null,
-                Ks = cs ? Tu.getId(cs) : -1;
-              Ks !== Es && (-1 !== Es && os({
-                id: Es,
+            zr = () => {
+              var rr, Wr, or, mr;
+              const xr = document,
+                Vr = null !== (rr = null !== (Wr = null !== (or = null !== (mr = xr.fullscreenElement) && void 0 !== mr ? mr : xr.webkitFullscreenElement) && void 0 !== or ? or : xr.mozFullScreenElement) && void 0 !== Wr ? Wr : xr.msFullscreenElement) && void 0 !== rr ? rr : null,
+                dr = Vr ? cm.getId(Vr) : -1;
+              dr !== Zr && (-1 !== Zr && gr({
+                id: Zr,
                 enter: !1
-              }), Es = Ks, -1 !== Ks && os({
-                id: Ks,
+              }), Zr = dr, -1 !== dr && gr({
+                id: dr,
                 enter: !0
               }))
             },
-            ls = () => {
-              if (Gs || ns) return;
-              if (ns = !0, Fu(), Gs) return;
-              const ss = cs(document);
-              Gs ? "function" == typeof ss && oG([ss]) : ("function" == typeof ss && ws.push(ss), ws.push(KG("fullscreenchange", Ms)), ws.push(KG("webkitfullscreenchange", Ms)), ws.push(KG("mozfullscreenchange", Ms)), ws.push(KG("MSFullscreenChange", Ms)), Bu = !0)
+            Dr = () => {
+              if (or || xr) return;
+              if (xr = !0, Cm(), or) return;
+              const rr = Vr(document);
+              or ? "function" == typeof rr && go([rr]) : ("function" == typeof rr && Wr.push(rr), Wr.push(Vo("fullscreenchange", zr)), Wr.push(Vo("webkitfullscreenchange", zr)), Wr.push(Vo("mozfullscreenchange", zr)), Wr.push(Vo("MSFullscreenChange", zr)), km = !0)
             };
-          return ["interactive", "complete"].includes(document.readyState) ? ls() : (ws.push(KG("DOMContentLoaded", (() => {
-            yu({
-              type: Ks.DomContentLoaded,
+          return ["interactive", "complete"].includes(document.readyState) ? Dr() : (Wr.push(Vo("DOMContentLoaded", (() => {
+            am({
+              type: dr.DomContentLoaded,
               data: {}
-            }), "DOMContentLoaded" === Ws && setTimeout(ls, 0)
-          }))), ws.push(KG("load", (() => {
-            yu({
-              type: Ks.Load,
+            }), "DOMContentLoaded" === er && setTimeout(Dr, 0)
+          }))), Wr.push(Vo("load", (() => {
+            am({
+              type: dr.Load,
               data: {}
-            }), "load" === Ws && ls()
+            }), "load" === er && Dr()
           }), window))), () => {
-            Gs = !0;
+            or = !0;
             try {
-              null == ss || ss.flush()
-            } catch (ws) {}
-            ss = void 0, oG(ws), kw.destroy(), qw.removeLoadListener(), qw.destroy(), Kw.clear(), Mw.reset(), Tu.reset(), Bu = !1, BG = void 0
+              null == rr || rr.flush()
+            } catch (Wr) {}
+            rr = void 0, go(Wr), BW.destroy(), EW.removeLoadListener(), EW.destroy(), VW.clear(), UW.reset(), cm.reset(), km = !1, ko = void 0
           }
-        } catch (ws) {
-          console.warn(ws)
+        } catch (Wr) {
+          console.warn(Wr)
         }
       }
-      tu.addCustomEvent = (ss, ws) => {
-        if (!Bu) throw new Error("please add custom event after start recording");
-        yu({
-          type: Ks.Custom,
+      tm.addCustomEvent = (rr, Wr) => {
+        if (!km) throw new Error("please add custom event after start recording");
+        am({
+          type: dr.Custom,
           data: {
-            tag: ss,
-            payload: ws
+            tag: rr,
+            payload: Wr
           }
         })
-      }, tu.freezePage = () => {
-        VG.forEach((ss => ss.freeze()))
-      }, tu.takeFullSnapshot = ss => {
-        if (!Bu) throw new Error("please take full snapshot after start recording");
-        Fu(ss)
-      }, tu.isRecording = () => Bu, tu.mirror = Tu, "Mobile".toLowerCase(), "Tablet".toLowerCase(), new RegExp("Xbox", "i"), new RegExp("Nintendo", "i"), new RegExp("PlayStation", "i"), new RegExp("Windows", "i"), Date, Date, new RegExp(/[a-z][a-z0-9+.-]{0,63}:[^\s<>"]+/gi.source, "i");
-      var Ru = /[a-z][a-z0-9+.-]{0,63}:\/\//i;
-      new RegExp(`^${Ru.source}`, "i"), new RegExp(Ru.source, "gi"), "0".repeat(32), "0".repeat(16);
-      var Wu = Object.create(null);
+      }, tm.freezePage = () => {
+        vo.forEach((rr => rr.freeze()))
+      }, tm.takeFullSnapshot = rr => {
+        if (!km) throw new Error("please take full snapshot after start recording");
+        Cm(rr)
+      }, tm.isRecording = () => km, tm.mirror = cm, "Mobile".toLowerCase(), "Tablet".toLowerCase(), new RegExp("Xbox", "i"), new RegExp("Nintendo", "i"), new RegExp("PlayStation", "i"), new RegExp("Windows", "i"), Date, Date, new RegExp(/[a-z][a-z0-9+.-]{0,63}:[^\s<>"]+/gi.source, "i");
+      var em = /[a-z][a-z0-9+.-]{0,63}:\/\//i;
+      new RegExp(`^${em.source}`, "i"), new RegExp(em.source, "gi"), "0".repeat(32), "0".repeat(16);
+      var Im = Object.create(null);
 
-      function Vu(ss) {
-        return Vu = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(ss) {
-          return typeof ss
-        } : function(ss) {
-          return ss && "function" == typeof Symbol && ss.constructor === Symbol && ss !== Symbol.prototype ? "symbol" : typeof ss
-        }, Vu(ss)
+      function Mm(rr) {
+        return Mm = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(rr) {
+          return typeof rr
+        } : function(rr) {
+          return rr && "function" == typeof Symbol && rr.constructor === Symbol && rr !== Symbol.prototype ? "symbol" : typeof rr
+        }, Mm(rr)
       }
 
-      function Lu(ss, ws, Gs) {
-        return (ws = function(ss) {
-          var ws = function(ss) {
-            if ("object" != Vu(ss) || !ss) return ss;
-            var ws = ss[Symbol.toPrimitive];
-            if (void 0 !== ws) {
-              var Gs = ws.call(ss, "string");
-              if ("object" != Vu(Gs)) return Gs;
+      function Jm(rr, Wr, or) {
+        return (Wr = function(rr) {
+          var Wr = function(rr) {
+            if ("object" != Mm(rr) || !rr) return rr;
+            var Wr = rr[Symbol.toPrimitive];
+            if (void 0 !== Wr) {
+              var or = Wr.call(rr, "string");
+              if ("object" != Mm(or)) return or;
               throw new TypeError("@@toPrimitive must return a primitive value.")
             }
-            return String(ss)
-          }(ss);
-          return "symbol" == Vu(ws) ? ws : ws + ""
-        }(ws)) in ss ? Object.defineProperty(ss, ws, {
-          value: Gs,
+            return String(rr)
+          }(rr);
+          return "symbol" == Mm(Wr) ? Wr : Wr + ""
+        }(Wr)) in rr ? Object.defineProperty(rr, Wr, {
+          value: or,
           enumerable: !0,
           configurable: !0,
           writable: !0
-        }) : ss[ws] = Gs, ss
+        }) : rr[Wr] = or, rr
       }
-      Wu.Node = Object.create(null), Wu.ShadowRoot = Object.create(null), Wu.MutationObserver = Object.create(null), Wu.Element = Object.create(null);
-      var pu = class {
-          constructor(ss) {
-            Lu(this, "fileName", void 0), Lu(this, "functionName", void 0), Lu(this, "lineNumber", void 0), Lu(this, "columnNumber", void 0), this.fileName = ss.fileName || "", this.functionName = ss.functionName || "", this.lineNumber = ss.lineNumber, this.columnNumber = ss.columnNumber
+      Im.Node = Object.create(null), Im.ShadowRoot = Object.create(null), Im.MutationObserver = Object.create(null), Im.Element = Object.create(null);
+      var qm = class {
+          constructor(rr) {
+            Jm(this, "fileName", void 0), Jm(this, "functionName", void 0), Jm(this, "lineNumber", void 0), Jm(this, "columnNumber", void 0), this.fileName = rr.fileName || "", this.functionName = rr.functionName || "", this.lineNumber = rr.lineNumber, this.columnNumber = rr.columnNumber
           }
           toString() {
-            const ss = this.lineNumber || "",
-              ws = this.columnNumber || "";
-            return this.functionName ? `${this.functionName} (${this.fileName}:${ss}:${ws})` : `${this.fileName}:${ss}:${ws}`
+            const rr = this.lineNumber || "",
+              Wr = this.columnNumber || "";
+            return this.functionName ? `${this.functionName} (${this.fileName}:${rr}:${Wr})` : `${this.fileName}:${rr}:${Wr}`
           }
         },
-        vu = /(^|@)\S+:\d+/,
-        Yu = /^\s*at .*(\S+:\d+|\(native\))/m,
-        au = /^(eval@)?(\[native code])?$/,
-        fu = {
-          parse(ss) {
-            return ss ? void 0 !== ss.stacktrace || void 0 !== ss["opera#sourceloc"] ? this.parseOpera(ss) : ss.stack && ss.stack.match(Yu) ? this.parseV8OrIE(ss) : ss.stack ? this.parseFFOrSafari(ss) : [] : []
+        Hm = /(^|@)\S+:\d+/,
+        um = /^\s*at .*(\S+:\d+|\(native\))/m,
+        Tm = /^(eval@)?(\[native code])?$/,
+        Ym = {
+          parse(rr) {
+            return rr ? void 0 !== rr.stacktrace || void 0 !== rr["opera#sourceloc"] ? this.parseOpera(rr) : rr.stack && rr.stack.match(um) ? this.parseV8OrIE(rr) : rr.stack ? this.parseFFOrSafari(rr) : [] : []
           },
-          extractLocation(ss) {
-            if (-1 === ss.indexOf(":")) return [ss];
-            const ws = /(.+?)(?::(\d+))?(?::(\d+))?$/.exec(ss.replace(/[()]/g, ""));
-            if (!ws) throw new Error(`Cannot parse given url: ${ss}`);
-            return [ws[1], ws[2] || void 0, ws[3] || void 0]
+          extractLocation(rr) {
+            if (-1 === rr.indexOf(":")) return [rr];
+            const Wr = /(.+?)(?::(\d+))?(?::(\d+))?$/.exec(rr.replace(/[()]/g, ""));
+            if (!Wr) throw new Error(`Cannot parse given url: ${rr}`);
+            return [Wr[1], Wr[2] || void 0, Wr[3] || void 0]
           },
-          parseV8OrIE(ss) {
-            return ss.stack.split("\n").filter((function(ss) {
-              return !!ss.match(Yu)
-            }), this).map((function(ss) {
-              ss.indexOf("(eval ") > -1 && (ss = ss.replace(/eval code/g, "eval").replace(/(\(eval at [^()]*)|(\),.*$)/g, ""));
-              let ws = ss.replace(/^\s+/, "").replace(/\(eval code/g, "(");
-              const Gs = ws.match(/ (\((.+):(\d+):(\d+)\)$)/);
-              ws = Gs ? ws.replace(Gs[0], "") : ws;
-              const us = ws.split(/\s+/).slice(1),
-                ns = this.extractLocation(Gs ? Gs[1] : us.pop());
-              return new pu({
-                functionName: us.join(" ") || void 0,
-                fileName: ["eval", "<anonymous>"].indexOf(ns[0]) > -1 ? void 0 : ns[0],
-                lineNumber: ns[1],
-                columnNumber: ns[2]
+          parseV8OrIE(rr) {
+            return rr.stack.split("\n").filter((function(rr) {
+              return !!rr.match(um)
+            }), this).map((function(rr) {
+              rr.indexOf("(eval ") > -1 && (rr = rr.replace(/eval code/g, "eval").replace(/(\(eval at [^()]*)|(\),.*$)/g, ""));
+              let Wr = rr.replace(/^\s+/, "").replace(/\(eval code/g, "(");
+              const or = Wr.match(/ (\((.+):(\d+):(\d+)\)$)/);
+              Wr = or ? Wr.replace(or[0], "") : Wr;
+              const mr = Wr.split(/\s+/).slice(1),
+                xr = this.extractLocation(or ? or[1] : mr.pop());
+              return new qm({
+                functionName: mr.join(" ") || void 0,
+                fileName: ["eval", "<anonymous>"].indexOf(xr[0]) > -1 ? void 0 : xr[0],
+                lineNumber: xr[1],
+                columnNumber: xr[2]
               })
             }), this)
           },
-          parseFFOrSafari(ss) {
-            return ss.stack.split("\n").filter((function(ss) {
-              return !ss.match(au)
-            }), this).map((function(ss) {
-              if (ss.indexOf(" > eval") > -1 && (ss = ss.replace(/ line (\d+)(?: > eval line \d+)* > eval:\d+:\d+/g, ":$1")), -1 === ss.indexOf("@") && -1 === ss.indexOf(":")) return new pu({
-                functionName: ss
+          parseFFOrSafari(rr) {
+            return rr.stack.split("\n").filter((function(rr) {
+              return !rr.match(Tm)
+            }), this).map((function(rr) {
+              if (rr.indexOf(" > eval") > -1 && (rr = rr.replace(/ line (\d+)(?: > eval line \d+)* > eval:\d+:\d+/g, ":$1")), -1 === rr.indexOf("@") && -1 === rr.indexOf(":")) return new qm({
+                functionName: rr
               });
               {
-                const ws = /((.*".+"[^@]*)?[^@]*)(?:@)/,
-                  Gs = ss.match(ws),
-                  us = Gs && Gs[1] ? Gs[1] : void 0,
-                  ns = this.extractLocation(ss.replace(ws, ""));
-                return new pu({
-                  functionName: us,
-                  fileName: ns[0],
-                  lineNumber: ns[1],
-                  columnNumber: ns[2]
+                const Wr = /((.*".+"[^@]*)?[^@]*)(?:@)/,
+                  or = rr.match(Wr),
+                  mr = or && or[1] ? or[1] : void 0,
+                  xr = this.extractLocation(rr.replace(Wr, ""));
+                return new qm({
+                  functionName: mr,
+                  fileName: xr[0],
+                  lineNumber: xr[1],
+                  columnNumber: xr[2]
                 })
               }
             }), this)
           },
-          parseOpera(ss) {
-            return !ss.stacktrace || ss.message.indexOf("\n") > -1 && ss.message.split("\n").length > ss.stacktrace.split("\n").length ? this.parseOpera9(ss) : ss.stack ? this.parseOpera11(ss) : this.parseOpera10(ss)
+          parseOpera(rr) {
+            return !rr.stacktrace || rr.message.indexOf("\n") > -1 && rr.message.split("\n").length > rr.stacktrace.split("\n").length ? this.parseOpera9(rr) : rr.stack ? this.parseOpera11(rr) : this.parseOpera10(rr)
           },
-          parseOpera9(ss) {
-            const ws = /Line (\d+).*script (?:in )?(\S+)/i,
-              Gs = ss.message.split("\n"),
-              us = [];
-            for (let ns = 2, cs = Gs.length; cs > ns; ns += 2) {
-              const ss = ws.exec(Gs[ns]);
-              ss && us.push(new pu({
-                fileName: ss[2],
-                lineNumber: parseFloat(ss[1])
+          parseOpera9(rr) {
+            const Wr = /Line (\d+).*script (?:in )?(\S+)/i,
+              or = rr.message.split("\n"),
+              mr = [];
+            for (let xr = 2, Vr = or.length; Vr > xr; xr += 2) {
+              const rr = Wr.exec(or[xr]);
+              rr && mr.push(new qm({
+                fileName: rr[2],
+                lineNumber: parseFloat(rr[1])
               }))
             }
-            return us
+            return mr
           },
-          parseOpera10(ss) {
-            const ws = /Line (\d+).*script (?:in )?(\S+)(?:: In function (\S+))?$/i,
-              Gs = ss.stacktrace.split("\n"),
-              us = [];
-            for (let ns = 0, cs = Gs.length; cs > ns; ns += 2) {
-              const ss = ws.exec(Gs[ns]);
-              ss && us.push(new pu({
-                functionName: ss[3] || void 0,
-                fileName: ss[2],
-                lineNumber: parseFloat(ss[1])
+          parseOpera10(rr) {
+            const Wr = /Line (\d+).*script (?:in )?(\S+)(?:: In function (\S+))?$/i,
+              or = rr.stacktrace.split("\n"),
+              mr = [];
+            for (let xr = 0, Vr = or.length; Vr > xr; xr += 2) {
+              const rr = Wr.exec(or[xr]);
+              rr && mr.push(new qm({
+                functionName: rr[3] || void 0,
+                fileName: rr[2],
+                lineNumber: parseFloat(rr[1])
               }))
             }
-            return us
+            return mr
           },
-          parseOpera11(ss) {
-            return ss.stack.split("\n").filter((function(ss) {
-              return !!ss.match(vu) && !ss.match(/^Error created at/)
-            }), this).map((function(ss) {
-              const ws = ss.split("@"),
-                Gs = this.extractLocation(ws.pop());
-              return new pu({
-                functionName: (ws.shift() || "").replace(/<anonymous function(: (\w+))?>/, "$2").replace(/\([^)]*\)/g, "") || void 0,
-                fileName: Gs[0],
-                lineNumber: Gs[1],
-                columnNumber: Gs[2]
+          parseOpera11(rr) {
+            return rr.stack.split("\n").filter((function(rr) {
+              return !!rr.match(Hm) && !rr.match(/^Error created at/)
+            }), this).map((function(rr) {
+              const Wr = rr.split("@"),
+                or = this.extractLocation(Wr.pop());
+              return new qm({
+                functionName: (Wr.shift() || "").replace(/<anonymous function(: (\w+))?>/, "$2").replace(/\([^)]*\)/g, "") || void 0,
+                fileName: or[0],
+                lineNumber: or[1],
+                columnNumber: or[2]
               })
             }), this)
           }
         };
 
-      function Nu(ss) {
-        if (!ss || !ss.outerHTML) return "";
-        let ws = "";
-        for (; ss.parentElement;) {
-          let Gs = ss.localName;
-          if (!Gs) break;
-          Gs = Gs.toLowerCase();
-          const us = ss.parentElement,
-            ns = [];
-          if (us.children && us.children.length > 0)
-            for (let ss = 0; us.children.length > ss; ss++) {
-              const ws = us.children[ss];
-              ws.localName && ws.localName.toLowerCase && ws.localName.toLowerCase() === Gs && ns.push(ws)
+      function sm(rr) {
+        if (!rr || !rr.outerHTML) return "";
+        let Wr = "";
+        for (; rr.parentElement;) {
+          let or = rr.localName;
+          if (!or) break;
+          or = or.toLowerCase();
+          const mr = rr.parentElement,
+            xr = [];
+          if (mr.children && mr.children.length > 0)
+            for (let rr = 0; mr.children.length > rr; rr++) {
+              const Wr = mr.children[rr];
+              Wr.localName && Wr.localName.toLowerCase && Wr.localName.toLowerCase() === or && xr.push(Wr)
             }
-          ns.length > 1 && (Gs += `:eq(${ns.indexOf(ss)})`), ws = Gs + (ws ? ">" + ws : ""), ss = us
+          xr.length > 1 && (or += `:eq(${xr.indexOf(rr)})`), Wr = or + (Wr ? ">" + Wr : ""), rr = mr
         }
-        return ws
+        return Wr
       }
 
-      function Xu(ss) {
-        return Array.isArray(ss)
+      function ym(rr) {
+        return Array.isArray(rr)
       }
 
-      function Au(ss) {
-        return "object" == typeof ss && null !== ss && !Xu(ss)
+      function im(rr) {
+        return "object" == typeof rr && null !== rr && !ym(rr)
       }
 
-      function du(ss, ws) {
-        if (0 === ws) return !0;
-        const Gs = Object.keys(ss);
-        for (const us of Gs)
-          if (Au(ss[us]) && du(ss[us], ws - 1)) return !0;
+      function Pm(rr, Wr) {
+        if (0 === Wr) return !0;
+        const or = Object.keys(rr);
+        for (const mr of or)
+          if (im(rr[mr]) && Pm(rr[mr], Wr - 1)) return !0;
         return !1
       }
 
-      function iu(ss, ws) {
-        const Gs = {
+      function jm(rr, Wr) {
+        const or = {
           numOfKeysLimit: 50,
           depthOfLimit: 4
         };
-        Object.assign(Gs, ws);
-        const us = [],
-          ns = [];
-        return JSON.stringify(ss, (function(ss, ws) {
-          if (us.length > 0) {
-            const Gs = us.indexOf(this);
-            ~Gs ? us.splice(Gs + 1) : us.push(this), ~Gs ? ns.splice(Gs, 1 / 0, ss) : ns.push(ss), ~us.indexOf(ws) && (ws = us[0] === ws ? "[Circular ~]" : "[Circular ~." + ns.slice(0, us.indexOf(ws)).join(".") + "]")
-          } else us.push(ws);
-          if (null === ws) return ws;
-          if (void 0 === ws) return "undefined";
-          if (Au(cs = ws) && Object.keys(cs).length > Gs.numOfKeysLimit || "function" == typeof cs || Au(cs) && du(cs, Gs.depthOfLimit)) return function(ss) {
-            let ws = ss.toString();
-            return Gs.stringLengthLimit && ws.length > Gs.stringLengthLimit && (ws = `${ws.slice(0,Gs.stringLengthLimit)}...`), ws
-          }(ws);
-          var cs;
-          if ("bigint" == typeof ws) return ws.toString() + "n";
-          if (ws instanceof Event) {
-            const ss = {};
-            for (const Gs in ws) {
-              const us = ws[Gs];
-              ss[Gs] = Xu(us) ? Nu(us.length ? us[0] : null) : us
+        Object.assign(or, Wr);
+        const mr = [],
+          xr = [];
+        return JSON.stringify(rr, (function(rr, Wr) {
+          if (mr.length > 0) {
+            const or = mr.indexOf(this);
+            ~or ? mr.splice(or + 1) : mr.push(this), ~or ? xr.splice(or, 1 / 0, rr) : xr.push(rr), ~mr.indexOf(Wr) && (Wr = mr[0] === Wr ? "[Circular ~]" : "[Circular ~." + xr.slice(0, mr.indexOf(Wr)).join(".") + "]")
+          } else mr.push(Wr);
+          if (null === Wr) return Wr;
+          if (void 0 === Wr) return "undefined";
+          if (im(Vr = Wr) && Object.keys(Vr).length > or.numOfKeysLimit || "function" == typeof Vr || im(Vr) && Pm(Vr, or.depthOfLimit)) return function(rr) {
+            let Wr = rr.toString();
+            return or.stringLengthLimit && Wr.length > or.stringLengthLimit && (Wr = `${Wr.slice(0,or.stringLengthLimit)}...`), Wr
+          }(Wr);
+          var Vr;
+          if ("bigint" == typeof Wr) return Wr.toString() + "n";
+          if (Wr instanceof Event) {
+            const rr = {};
+            for (const or in Wr) {
+              const mr = Wr[or];
+              rr[or] = ym(mr) ? sm(mr.length ? mr[0] : null) : mr
             }
-            return ss
+            return rr
           }
-          return ws instanceof Node ? ws instanceof HTMLElement ? ws ? ws.outerHTML : "" : ws.nodeName : ws instanceof Error ? ws.stack ? ws.stack + "\nEnd of stack for Error object" : ws.name + ": " + ws.message : ws
+          return Wr instanceof Node ? Wr instanceof HTMLElement ? Wr ? Wr.outerHTML : "" : Wr.nodeName : Wr instanceof Error ? Wr.stack ? Wr.stack + "\nEnd of stack for Error object" : Wr.name + ": " + Wr.message : Wr
         }))
       }
-      var sn = {
+      var rx = {
         level: ["assert", "clear", "count", "countReset", "debug", "dir", "dirxml", "error", "group", "groupCollapsed", "groupEnd", "info", "log", "table", "time", "timeEnd", "timeLog", "trace", "warn"],
         lengthThreshold: 1e3,
         logger: "console"
       };
 
-      function wn(ss, ws, Gs) {
-        const us = Gs ? Object.assign({}, sn, Gs) : sn,
-          ns = us.logger;
-        if (!ns) return () => {};
-        let cs;
-        cs = "string" == typeof ns ? ws[ns] : ns;
-        let Es = 0,
-          Ks = !1,
-          bs = !0;
-        const os = [];
-        if (us.level.includes("error")) {
-          const Gs = ws => {
-            const Gs = ws.message;
-            ss({
+      function Wx(rr, Wr, or) {
+        const mr = or ? Object.assign({}, rx, or) : rx,
+          xr = mr.logger;
+        if (!xr) return () => {};
+        let Vr;
+        Vr = "string" == typeof xr ? Wr[xr] : xr;
+        let Zr = 0,
+          dr = !1,
+          Rr = !0;
+        const gr = [];
+        if (mr.level.includes("error")) {
+          const or = Wr => {
+            const or = Wr.message;
+            rr({
               level: "error",
-              trace: fu.parse(ws.error).map((ss => ss.toString())),
-              payload: [iu(Gs, us.stringifyOptions)]
+              trace: Ym.parse(Wr.error).map((rr => rr.toString())),
+              payload: [jm(or, mr.stringifyOptions)]
             })
           };
-          ws.addEventListener("error", Gs), os.push((() => {
-            ws.removeEventListener("error", Gs)
+          Wr.addEventListener("error", or), gr.push((() => {
+            Wr.removeEventListener("error", or)
           }));
-          const ns = ws => {
-            let Gs, ns;
-            ws.reason instanceof Error ? (Gs = ws.reason, ns = [iu(`Uncaught (in promise) ${Gs.name}: ${Gs.message}`, us.stringifyOptions)]) : (Gs = new Error, ns = [iu("Uncaught (in promise)", us.stringifyOptions), iu(ws.reason, us.stringifyOptions)]), ss({
+          const xr = Wr => {
+            let or, xr;
+            Wr.reason instanceof Error ? (or = Wr.reason, xr = [jm(`Uncaught (in promise) ${or.name}: ${or.message}`, mr.stringifyOptions)]) : (or = new Error, xr = [jm("Uncaught (in promise)", mr.stringifyOptions), jm(Wr.reason, mr.stringifyOptions)]), rr({
               level: "error",
-              trace: fu.parse(Gs).map((ss => ss.toString())),
-              payload: ns
+              trace: Ym.parse(or).map((rr => rr.toString())),
+              payload: xr
             })
           };
-          ws.addEventListener("unhandledrejection", ns), os.push((() => {
-            ws.removeEventListener("unhandledrejection", ns)
+          Wr.addEventListener("unhandledrejection", xr), gr.push((() => {
+            Wr.removeEventListener("unhandledrejection", xr)
           }))
         }
-        for (const Us of us.level) os.push(Zs(cs, Us));
+        for (const nr of mr.level) gr.push(Xr(Vr, nr));
         return () => {
-          bs = !1, os.forEach((ss => ss()))
+          Rr = !1, gr.forEach((rr => rr()))
         };
 
-        function Zs(ws, Gs) {
-          return ws[Gs] ? function(ns, cs) {
+        function Xr(Wr, or) {
+          return Wr[or] ? function(xr, Vr) {
             try {
-              if (!(cs in ns)) return () => {};
-              const os = ns[cs],
-                Zs = {
-                  next: os
+              if (!(Vr in xr)) return () => {};
+              const gr = xr[Vr],
+                Xr = {
+                  next: gr
                 },
-                Us = (ns => function() {
-                  for (var cs = arguments.length, os = new Array(cs), Zs = 0; Zs < cs; Zs++) os[Zs] = arguments[Zs];
-                  if (ns.apply(ws, os), bs && !("assert" === Gs && os[0] || Ks)) {
-                    Ks = !0;
+                nr = (xr => function() {
+                  for (var Vr = arguments.length, gr = new Array(Vr), Xr = 0; Xr < Vr; Xr++) gr[Xr] = arguments[Xr];
+                  if (xr.apply(Wr, gr), Rr && !("assert" === or && gr[0] || dr)) {
+                    dr = !0;
                     try {
-                      const ws = fu.parse(new Error).map((ss => ss.toString())).splice(1),
-                        ns = ("assert" === Gs ? os.slice(1) : os).map((ss => iu(ss, us.stringifyOptions)));
-                      Es++, us.lengthThreshold > Es ? ss({
-                        level: Gs,
-                        trace: ws,
-                        payload: ns
-                      }) : Es === us.lengthThreshold && ss({
+                      const Wr = Ym.parse(new Error).map((rr => rr.toString())).splice(1),
+                        xr = ("assert" === or ? gr.slice(1) : gr).map((rr => jm(rr, mr.stringifyOptions)));
+                      Zr++, mr.lengthThreshold > Zr ? rr({
+                        level: or,
+                        trace: Wr,
+                        payload: xr
+                      }) : Zr === mr.lengthThreshold && rr({
                         level: "warn",
                         trace: [],
-                        payload: [iu("The number of log records reached the threshold.")]
+                        payload: [jm("The number of log records reached the threshold.")]
                       })
-                    } catch (ss) {
-                      ns.apply(ws, ["rrweb logger error:", ss, ...os])
+                    } catch (rr) {
+                      xr.apply(Wr, ["rrweb logger error:", rr, ...gr])
                     } finally {
-                      Ks = !1
+                      dr = !1
                     }
                   }
                 })((function() {
-                  for (var ss = arguments.length, ws = new Array(ss), Gs = 0; Gs < ss; Gs++) ws[Gs] = arguments[Gs];
-                  return Zs.next.apply(this, ws)
+                  for (var rr = arguments.length, Wr = new Array(rr), or = 0; or < rr; or++) Wr[or] = arguments[or];
+                  return Xr.next.apply(this, Wr)
                 }));
-              return "function" == typeof Us && (Us.prototype = Us.prototype || {}, Object.defineProperties(Us, {
+              return "function" == typeof nr && (nr.prototype = nr.prototype || {}, Object.defineProperties(nr, {
                 __rrweb_original__: {
                   enumerable: !1,
-                  value: os
+                  value: gr
                 },
                 __rrweb_layer__: {
                   enumerable: !1,
-                  value: Zs
+                  value: Xr
                 }
-              })), ns[cs] = Us, () => {
-                if (ns[cs] === Us) return void(ns[cs] = Zs.next);
-                const ss = ss => {
-                  var ws;
-                  return "function" == typeof ss ? null !== (ws = ss.__rrweb_layer__) && void 0 !== ws ? ws : ss.__posthog_layer__ : void 0
+              })), xr[Vr] = nr, () => {
+                if (xr[Vr] === nr) return void(xr[Vr] = Xr.next);
+                const rr = rr => {
+                  var Wr;
+                  return "function" == typeof rr ? null !== (Wr = rr.__rrweb_layer__) && void 0 !== Wr ? Wr : rr.__posthog_layer__ : void 0
                 };
-                let ws = ns[cs],
-                  Gs = ss(ws);
-                for (; Gs;) {
-                  if (Gs.next === Us) return void(Gs.next = Zs.next);
-                  ws = Gs.next, Gs = ss(ws)
+                let Wr = xr[Vr],
+                  or = rr(Wr);
+                for (; or;) {
+                  if (or.next === nr) return void(or.next = Xr.next);
+                  Wr = or.next, or = rr(Wr)
                 }
               }
-            } catch (ss) {
+            } catch (rr) {
               return () => {}
             }
-          }(ws, Gs) : () => {}
+          }(Wr, or) : () => {}
         }
       }
-      const Gn = "u" > typeof window ? window : void 0,
-        un = "u" > typeof globalThis ? globalThis : Gn,
-        nn = null == un ? void 0 : un.document,
-        cn = null == un ? void 0 : un.location;
-      null != un && un.XMLHttpRequest && new un.XMLHttpRequest;
-      const En = "undefined" != typeof globalThis ? globalThis : Gn;
-      En && "undefined" == typeof self && (En.self = En), En && "undefined" == typeof File && (En.File = function() {});
-      const Jn = null != Gn ? Gn : {},
-        Kn = Object.prototype,
-        jn = Kn.hasOwnProperty,
-        bn = Kn.toString,
-        Zn = Array.isArray || function(ss) {
-          return "[object Array]" === bn.call(ss)
+      const ox = "u" > typeof window ? window : void 0,
+        mx = "u" > typeof globalThis ? globalThis : ox,
+        xx = null == mx ? void 0 : mx.document,
+        Vx = null == mx ? void 0 : mx.location;
+      null != mx && mx.XMLHttpRequest && new mx.XMLHttpRequest;
+      const Zx = "undefined" != typeof globalThis ? globalThis : ox;
+      Zx && "undefined" == typeof self && (Zx.self = Zx), Zx && "undefined" == typeof File && (Zx.File = function() {});
+      const dx = null != ox ? ox : {},
+        Rx = Object.prototype,
+        gx = Rx.hasOwnProperty,
+        Xx = Rx.toString,
+        nx = Array.isArray || function(rr) {
+          return "[object Array]" === Xx.call(rr)
         },
-        Un = ss => "function" == typeof ss,
-        Pn = ss => ss === Object(ss) && !Zn(ss),
-        xn = ss => void 0 === ss,
-        qn = ss => "[object String]" == bn.call(ss),
-        kn = ss => null === ss,
-        Qn = ss => xn(ss) || kn(ss),
-        Mn = ss => "[object Number]" == bn.call(ss) && ss == ss,
-        Cn = ss => "[object Boolean]" === bn.call(ss),
-        mn = ss => ss instanceof FormData;
+        Sx = rr => "function" == typeof rr,
+        Ex = rr => rr === Object(rr) && !nx(rr),
+        Bx = rr => void 0 === rr,
+        Nx = rr => "[object String]" == Xx.call(rr),
+        Ux = rr => null === rr,
+        zx = rr => Bx(rr) || Ux(rr),
+        Dx = rr => "[object Number]" == Xx.call(rr) && rr == rr,
+        px = rr => "[object Boolean]" === Xx.call(rr),
+        Kx = rr => rr instanceof FormData;
 
-      function gn(ss, ws, Gs, us, ns) {
-        return ws > Gs && (us.warn("min cannot be greater than max."), ws = Gs), Mn(ss) ? ss > Gs ? (us.warn(" cannot be  greater than max: " + Gs + ". Using max value instead."), Gs) : ws > ss ? (us.warn(" cannot be less than min: " + ws + ". Using min value instead."), ws) : ss : (us.warn(" must be a number. using max or fallback. max: " + Gs + ", fallback: " + ns), gn(null != ns ? ns : Gs, ws, Gs, us))
+      function Lx(rr, Wr, or, mr, xr) {
+        return Wr > or && (mr.warn("min cannot be greater than max."), Wr = or), Dx(rr) ? rr > or ? (mr.warn(" cannot be  greater than max: " + or + ". Using max value instead."), or) : Wr > rr ? (mr.warn(" cannot be less than min: " + Wr + ". Using min value instead."), Wr) : rr : (mr.warn(" must be a number. using max or fallback. max: " + or + ", fallback: " + xr), Lx(null != xr ? xr : or, Wr, or, mr))
       }
-      var rn = class {
-        constructor(ss) {
-          this.C = {}, this.I = ss.I, this.R = gn(ss.bucketSize, 0, 100, ss.A), this.$ = gn(ss.refillRate, 0, this.R, ss.A), this.O = gn(ss.refillInterval, 0, 864e5, ss.A)
+      var lx = class {
+        constructor(rr) {
+          this.C = {}, this.I = rr.I, this.R = Lx(rr.bucketSize, 0, 100, rr.A), this.$ = Lx(rr.refillRate, 0, this.R, rr.A), this.O = Lx(rr.refillInterval, 0, 864e5, rr.A)
         }
-        F(ss, ws) {
-          const Gs = Math.floor((ws - ss.lastAccess) / this.O);
-          Gs > 0 && (ss.tokens = Math.min(ss.tokens + Gs * this.$, this.R), ss.lastAccess = ss.lastAccess + Gs * this.O)
+        F(rr, Wr) {
+          const or = Math.floor((Wr - rr.lastAccess) / this.O);
+          or > 0 && (rr.tokens = Math.min(rr.tokens + or * this.$, this.R), rr.lastAccess = rr.lastAccess + or * this.O)
         }
-        consumeRateLimit(ss) {
-          var ws;
-          const Gs = Date.now(),
-            us = String(ss);
-          let ns = this.C[us];
-          return ns ? this.F(ns, Gs) : (ns = {
+        consumeRateLimit(rr) {
+          var Wr;
+          const or = Date.now(),
+            mr = String(rr);
+          let xr = this.C[mr];
+          return xr ? this.F(xr, or) : (xr = {
             tokens: this.R,
-            lastAccess: Gs
-          }, this.C[us] = ns), 0 === ns.tokens || (ns.tokens--, 0 === ns.tokens && (null === (ws = this.I) || void 0 === ws || ws.call(this, ss)), 0 === ns.tokens)
+            lastAccess: or
+          }, this.C[mr] = xr), 0 === xr.tokens || (xr.tokens--, 0 === xr.tokens && (null === (Wr = this.I) || void 0 === Wr || Wr.call(this, rr)), 0 === xr.tokens)
         }
         stop() {
           this.C = {}
         }
       };
 
-      function Dn(ss) {
-        return ss ? ss.split("#")[0] : ss
+      function Qx(rr) {
+        return rr ? rr.split("#")[0] : rr
       }
-      const yn = "NativeGzipValidationError";
-      let Fn;
-      const zn = ss => {
-          throw function(ss, ws) {
-            const Gs = new Error(ws);
+      const Fx = "NativeGzipValidationError";
+      let ax;
+      const Cx = rr => {
+          throw function(rr, Wr) {
+            const or = new Error(Wr);
             try {
-              Object.defineProperty(Gs, "name", {
-                value: ss,
+              Object.defineProperty(or, "name", {
+                value: rr,
                 writable: !0,
                 enumerable: !0,
                 configurable: !0
               })
-            } catch (ss) {}
-            return Gs
-          }(yn, `Native gzip produced invalid output: ${ss}`)
+            } catch (rr) {}
+            return or
+          }(Fx, `Native gzip produced invalid output: ${rr}`)
         },
-        On = (In = cs((function*(ss, ws) {
-          18 > ss.size && zn("too-short");
-          const Gs = new Uint8Array(yield ss.slice(0, 10).arrayBuffer());
-          var us;
-          (2 > (us = Gs).length || 31 !== us[0] || 139 !== us[1] || 8 !== Gs[2]) && zn("invalid-header");
-          const ns = new DataView(yield ss.slice(ss.size - 8).arrayBuffer());
-          ns.getUint32(0, !0) !== (ss => {
-            const ws = (() => {
-              if (Fn) return Fn;
-              Fn = [];
-              for (let ss = 0; 256 > ss; ss++) {
-                let ws = ss;
-                for (let ss = 0; 8 > ss; ss++) ws = 1 & ws ? 3988292384 ^ ws >>> 1 : ws >>> 1;
-                Fn[ss] = ws >>> 0
+        Ax = (fx = Vr((function*(rr, Wr) {
+          18 > rr.size && Cx("too-short");
+          const or = new Uint8Array(yield rr.slice(0, 10).arrayBuffer());
+          var mr;
+          (2 > (mr = or).length || 31 !== mr[0] || 139 !== mr[1] || 8 !== or[2]) && Cx("invalid-header");
+          const xr = new DataView(yield rr.slice(rr.size - 8).arrayBuffer());
+          xr.getUint32(0, !0) !== (rr => {
+            const Wr = (() => {
+              if (ax) return ax;
+              ax = [];
+              for (let rr = 0; 256 > rr; rr++) {
+                let Wr = rr;
+                for (let rr = 0; 8 > rr; rr++) Wr = 1 & Wr ? 3988292384 ^ Wr >>> 1 : Wr >>> 1;
+                ax[rr] = Wr >>> 0
               }
-              return Fn
+              return ax
             })();
-            let Gs = 4294967295;
-            for (let us = 0; ss.length > us; us++) Gs = ws[255 & (Gs ^ ss[us])] ^ Gs >>> 8;
-            return (4294967295 ^ Gs) >>> 0
-          })(ws) && zn("invalid-crc");
-          const cs = ws.length >>> 0;
-          ns.getUint32(4, !0) !== cs && zn("invalid-size")
-        })), function(ss, ws) {
-          return In.apply(this, arguments)
+            let or = 4294967295;
+            for (let mr = 0; rr.length > mr; mr++) or = Wr[255 & (or ^ rr[mr])] ^ or >>> 8;
+            return (4294967295 ^ or) >>> 0
+          })(Wr) && Cx("invalid-crc");
+          const Vr = Wr.length >>> 0;
+          xr.getUint32(4, !0) !== Vr && Cx("invalid-size")
+        })), function(rr, Wr) {
+          return fx.apply(this, arguments)
         });
-      var In;
+      var fx;
 
-      function en() {
-        return en = cs((function*(ss) {
-          let ws = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
-            Gs = arguments.length > 2 ? arguments[2] : void 0;
+      function wx() {
+        return wx = Vr((function*(rr) {
+          let Wr = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
+            or = arguments.length > 2 ? arguments[2] : void 0;
           try {
-            const ws = (new TextEncoder).encode(ss),
-              Gs = new globalThis.CompressionStream("gzip"),
-              ns = Gs.writable.getWriter(),
-              Es = ns.write(ws).then((() => ns.close())).catch((us = cs((function*(ss) {
+            const Wr = (new TextEncoder).encode(rr),
+              or = new globalThis.CompressionStream("gzip"),
+              xr = or.writable.getWriter(),
+              Zr = xr.write(Wr).then((() => xr.close())).catch((mr = Vr((function*(rr) {
                 try {
-                  yield ns.abort(ss)
-                } catch (ss) {}
-                throw ss
-              })), function(ss) {
-                return us.apply(this, arguments)
+                  yield xr.abort(rr)
+                } catch (rr) {}
+                throw rr
+              })), function(rr) {
+                return mr.apply(this, arguments)
               })),
-              Ks = new Response(Gs.readable).blob(),
-              [bs] = yield Promise.all([Ks, Es]);
-            return yield On(bs, ws), bs
-          } catch (ss) {
-            if (null == Gs ? void 0 : Gs.rethrow) throw ss;
-            return ws && console.error("Failed to gzip compress data", ss), null
+              dr = new Response(or.readable).blob(),
+              [Rr] = yield Promise.all([dr, Zr]);
+            return yield Ax(Rr, Wr), Rr
+          } catch (rr) {
+            if (null == or ? void 0 : or.rethrow) throw rr;
+            return Wr && console.error("Failed to gzip compress data", rr), null
           }
-          var us
-        })), en.apply(this, arguments)
+          var mr
+        })), wx.apply(this, arguments)
       }
-      const Bn = "0.9.4",
-        Hn = {
+      const Ox = "0.9.4",
+        kx = {
           DEBUG: !1,
-          LIB_VERSION: Bn,
+          LIB_VERSION: Ox,
           LIB_NAME: "browser-common",
-          JS_SDK_VERSION: Bn
+          JS_SDK_VERSION: Ox
         },
-        Tn = function(ss) {
+        hx = function(rr) {
           let {
-            debugEnabled: ws
+            debugEnabled: Wr
           } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          const Gs = {
-            N(Gs) {
-              let us;
+          const or = {
+            N(or) {
+              let mr;
               try {
-                us = typeof window > "u" ? void 0 : window
-              } catch (ss) {
+                mr = typeof window > "u" ? void 0 : window
+              } catch (rr) {
                 return
               }
-              for (var ns = arguments.length, cs = new Array(ns > 1 ? ns - 1 : 0), Es = 1; Es < ns; Es++) cs[Es - 1] = arguments[Es];
-              us && (Hn.DEBUG || us.POSTHOG_DEBUG || ws) && !xn(us.console) && us.console && ("__rrweb_original__" in us.console[Gs] ? us.console[Gs].__rrweb_original__ : us.console[Gs])(ss, ...cs)
+              for (var xr = arguments.length, Vr = new Array(xr > 1 ? xr - 1 : 0), Zr = 1; Zr < xr; Zr++) Vr[Zr - 1] = arguments[Zr];
+              mr && (kx.DEBUG || mr.POSTHOG_DEBUG || Wr) && !Bx(mr.console) && mr.console && ("__rrweb_original__" in mr.console[or] ? mr.console[or].__rrweb_original__ : mr.console[or])(rr, ...Vr)
             },
             debug() {
-              for (var ss = arguments.length, ws = new Array(ss), us = 0; us < ss; us++) ws[us] = arguments[us];
-              Gs.N("debug", ...ws)
+              for (var rr = arguments.length, Wr = new Array(rr), mr = 0; mr < rr; mr++) Wr[mr] = arguments[mr];
+              or.N("debug", ...Wr)
             },
             info() {
-              for (var ss = arguments.length, ws = new Array(ss), us = 0; us < ss; us++) ws[us] = arguments[us];
-              Gs.N("log", ...ws)
+              for (var rr = arguments.length, Wr = new Array(rr), mr = 0; mr < rr; mr++) Wr[mr] = arguments[mr];
+              or.N("log", ...Wr)
             },
             warn() {
-              for (var ss = arguments.length, ws = new Array(ss), us = 0; us < ss; us++) ws[us] = arguments[us];
-              Gs.N("warn", ...ws)
+              for (var rr = arguments.length, Wr = new Array(rr), mr = 0; mr < rr; mr++) Wr[mr] = arguments[mr];
+              or.N("warn", ...Wr)
             },
             error() {
-              for (var ss = arguments.length, ws = new Array(ss), us = 0; us < ss; us++) ws[us] = arguments[us];
-              Gs.N("error", ...ws)
+              for (var rr = arguments.length, Wr = new Array(rr), mr = 0; mr < rr; mr++) Wr[mr] = arguments[mr];
+              or.N("error", ...Wr)
             },
             critical() {
-              for (var ws = arguments.length, Gs = new Array(ws), us = 0; us < ws; us++) Gs[us] = arguments[us];
-              console.error(ss, ...Gs)
+              for (var Wr = arguments.length, or = new Array(Wr), mr = 0; mr < Wr; mr++) or[mr] = arguments[mr];
+              console.error(rr, ...or)
             },
-            uninitializedWarning(ss) {
-              Gs.error(`You must initialize PostHog before calling ${ss}`)
+            uninitializedWarning(rr) {
+              or.error(`You must initialize PostHog before calling ${rr}`)
             },
-            createLogger: (ws, Gs) => Tn(`${ss} ${ws}`, Gs)
+            createLogger: (Wr, or) => hx(`${rr} ${Wr}`, or)
           };
-          return Gs
+          return or
         },
-        hn = Tn("[PostHog.js]"),
-        Sn = hn.createLogger;
+        cx = hx("[PostHog.js]"),
+        bx = cx.createLogger;
 
-      function tn(ss, ws) {
-        if (!Qn(ss))
-          if (Zn(ss)) ss.forEach(ws);
-          else if (mn(ss)) ss.forEach(((ss, Gs) => ws(ss, Gs)));
+      function Gx(rr, Wr) {
+        if (!zx(rr))
+          if (nx(rr)) rr.forEach(Wr);
+          else if (Kx(rr)) rr.forEach(((rr, or) => Wr(rr, or)));
         else
-          for (const Gs in ss) jn.call(ss, Gs) && ws(ss[Gs], Gs)
+          for (const or in rr) gx.call(rr, or) && Wr(rr[or], or)
       }
 
-      function Rn(ss, ws, Gs, us) {
+      function tx(rr, Wr, or, mr) {
         const {
-          capture: ns = !1,
-          passive: cs = !0
-        } = null != us ? us : {};
-        null == ss || ss.addEventListener(ws, Gs, {
-          capture: ns,
-          passive: cs
+          capture: xr = !1,
+          passive: Vr = !0
+        } = null != mr ? mr : {};
+        null == rr || rr.addEventListener(Wr, or, {
+          capture: xr,
+          passive: Vr
         })
       }
-      const Wn = ["localhost", "127.0.0.1"],
-        Vn = ss => {
-          const ws = null == nn ? void 0 : nn.createElement("a");
-          return xn(ws) ? null : (ws.href = ss, ws)
+      const ex = ["localhost", "127.0.0.1"],
+        Ix = rr => {
+          const Wr = null == xx ? void 0 : xx.createElement("a");
+          return Bx(Wr) ? null : (Wr.href = rr, Wr)
         },
-        Ln = () => {},
-        pn = ss => {
-          var ws;
-          if (Un(ss)) return null !== (ws = ss.__posthog_layer__) && void 0 !== ws ? ws : ss.__rrweb_layer__
+        vx = () => {},
+        Mx = rr => {
+          var Wr;
+          if (Sx(rr)) return null !== (Wr = rr.__posthog_layer__) && void 0 !== Wr ? Wr : rr.__rrweb_layer__
         };
 
-      function vn(ss, ws, Gs) {
+      function Jx(rr, Wr, or) {
         try {
-          if (!(ws in ss)) return Ln;
-          const us = {
-              next: ss[ws]
+          if (!(Wr in rr)) return vx;
+          const mr = {
+              next: rr[Wr]
             },
-            ns = Gs((function() {
-              for (var ss = arguments.length, ws = new Array(ss), Gs = 0; Gs < ss; Gs++) ws[Gs] = arguments[Gs];
-              return us.next.apply(this, ws)
+            xr = or((function() {
+              for (var rr = arguments.length, Wr = new Array(rr), or = 0; or < rr; or++) Wr[or] = arguments[or];
+              return mr.next.apply(this, Wr)
             }));
-          return Un(ns) && (ns.prototype = ns.prototype || {}, Object.defineProperties(ns, {
+          return Sx(xr) && (xr.prototype = xr.prototype || {}, Object.defineProperties(xr, {
             __posthog_wrapped__: {
               enumerable: !1,
               value: !0
             },
             __posthog_layer__: {
               enumerable: !1,
-              value: us
+              value: mr
             }
-          })), ss[ws] = ns, () => {
-            if (ss[ws] === ns) return void(ss[ws] = us.next);
-            let Gs = ss[ws],
-              cs = pn(Gs);
-            for (; cs;) {
-              if (cs.next === ns) return void(cs.next = us.next);
-              Gs = cs.next, cs = pn(Gs)
+          })), rr[Wr] = xr, () => {
+            if (rr[Wr] === xr) return void(rr[Wr] = mr.next);
+            let or = rr[Wr],
+              Vr = Mx(or);
+            for (; Vr;) {
+              if (Vr.next === xr) return void(Vr.next = mr.next);
+              or = Vr.next, Vr = Mx(or)
             }
           }
-        } catch (ss) {
-          return Ln
+        } catch (rr) {
+          return vx
         }
       }
 
-      function Yn(ss, ws) {
-        var Gs;
-        const us = function(ss) {
+      function qx(rr, Wr) {
+        var or;
+        const mr = function(rr) {
             try {
-              return "string" == typeof ss ? new URL(ss).hostname : "url" in ss ? new URL(ss.url).hostname : ss.hostname
-            } catch (ss) {
+              return "string" == typeof rr ? new URL(rr).hostname : "url" in rr ? new URL(rr.url).hostname : rr.hostname
+            } catch (rr) {
               return null
             }
-          }(ss),
-          ns = {
-            hostname: us,
+          }(rr),
+          xr = {
+            hostname: mr,
             isHostDenied: !1
           };
-        if (!(null === (Gs = ws.payloadHostDenyList) || void 0 === Gs ? void 0 : Gs.length) || !(null == us ? void 0 : us.trim().length)) return ns;
-        for (const cs of ws.payloadHostDenyList)
-          if (us.endsWith(cs)) return {
-            hostname: us,
+        if (!(null === (or = Wr.payloadHostDenyList) || void 0 === or ? void 0 : or.length) || !(null == mr ? void 0 : mr.trim().length)) return xr;
+        for (const Vr of Wr.payloadHostDenyList)
+          if (mr.endsWith(Vr)) return {
+            hostname: mr,
             isHostDenied: !0
           };
-        return ns
+        return xr
       }
 
-      function an(ss) {
-        var ws;
-        const Gs = null == Gn || null === (ws = Gn.location) || void 0 === ws ? void 0 : ws.href;
-        return xn(Gs) ? void 0 : function(ss, ws) {
-          var Gs;
-          const us = null == ss || null === (Gs = ss.config) || void 0 === Gs ? void 0 : Gs.get_current_url;
-          if (!Un(us)) return ws;
+      function Hx(rr) {
+        var Wr;
+        const or = null == ox || null === (Wr = ox.location) || void 0 === Wr ? void 0 : Wr.href;
+        return Bx(or) ? void 0 : function(rr, Wr) {
+          var or;
+          const mr = null == rr || null === (or = rr.config) || void 0 === or ? void 0 : or.get_current_url;
+          if (!Sx(mr)) return Wr;
           try {
-            const ss = us(ws);
-            return qn(ss) && ss ? ss : ws
-          } catch (ss) {
-            return hn.error("Error in get_current_url, falling back to window.location.href", ss), ws
+            const rr = mr(Wr);
+            return Nx(rr) && rr ? rr : Wr
+          } catch (rr) {
+            return cx.error("Error in get_current_url, falling back to window.location.href", rr), Wr
           }
-        }(ss, Gs)
+        }(rr, or)
       }
-      const fn = "$stored_person_properties",
-        Nn = new RegExp("^(?:(4[0-9]{12}(?:[0-9]{3})?)|(5[1-5][0-9]{14})|(6(?:011|5[0-9]{2})[0-9]{12})|(3[47][0-9]{13})|(3(?:0[0-5]|[68][0-9])[0-9]{11})|((?:2131|1800|35[0-9]{3})[0-9]{11}))$"),
-        Xn = /(^|[^0-9A-Za-z_])([0-9][0-9 -]*[0-9])(?=$|[^0-9A-Za-z_])/g,
-        An = [16, 15, 14, 13],
-        dn = new RegExp("^(\\d{3}-?\\d{2}-?\\d{4})$"),
-        sc = new RegExp("(^|[^0-9])((?!000|666)[0-9]{3}-?(?!00)[0-9]{2}-?(?!0000)[0-9]{4})(?=$|([^0-9]))", "g"),
-        wc = /[0-9A-Za-z_]/;
+      const ux = "$stored_person_properties",
+        Tx = new RegExp("^(?:(4[0-9]{12}(?:[0-9]{3})?)|(5[1-5][0-9]{14})|(6(?:011|5[0-9]{2})[0-9]{12})|(3[47][0-9]{13})|(3(?:0[0-5]|[68][0-9])[0-9]{11})|((?:2131|1800|35[0-9]{3})[0-9]{11}))$"),
+        Yx = /(^|[^0-9A-Za-z_])([0-9][0-9 -]*[0-9])(?=$|[^0-9A-Za-z_])/g,
+        sx = [16, 15, 14, 13],
+        yx = new RegExp("^(\\d{3}-?\\d{2}-?\\d{4})$"),
+        ix = new RegExp("(^|[^0-9])((?!000|666)[0-9]{3}-?(?!00)[0-9]{2}-?(?!0000)[0-9]{4})(?=$|([^0-9]))", "g"),
+        Px = /[0-9A-Za-z_]/;
 
-      function Gc(ss) {
-        let ws = 0,
-          Gs = !1;
-        for (let us = ss.length - 1; us >= 0; us--) {
-          let ns = ss.charCodeAt(us) - 48;
-          Gs && (ns *= 2, ns > 9 && (ns -= 9)), ws += ns, Gs = !Gs
+      function jx(rr) {
+        let Wr = 0,
+          or = !1;
+        for (let mr = rr.length - 1; mr >= 0; mr--) {
+          let xr = rr.charCodeAt(mr) - 48;
+          or && (xr *= 2, xr > 9 && (xr -= 9)), Wr += xr, or = !or
         }
-        return ws % 10 == 0
+        return Wr % 10 == 0
       }
-      const uc = 1e6;
+      const rV = 1e6;
 
-      function nc(ss) {
-        var ws;
-        return Math.min(uc, null !== (ws = ss.payloadSizeLimitBytes) && void 0 !== ws ? ws : uc)
+      function WV(rr) {
+        var Wr;
+        return Math.min(rV, null !== (Wr = rr.payloadSizeLimitBytes) && void 0 !== Wr ? Wr : rV)
       }
-      const cc = {
+      const oV = {
           initiatorTypes: ["audio", "beacon", "body", "css", "early-hint", "embed", "fetch", "frame", "iframe", "icon", "image", "img", "input", "link", "navigation", "object", "ping", "script", "track", "video", "xmlhttprequest"],
-          maskRequestFn: ss => ss,
+          maskRequestFn: rr => rr,
           recordHeaders: !1,
           recordBody: !1,
           recordInitialRequests: !1,
           recordPerformance: !1,
           performanceEntryTypeToObserve: ["first-input", "navigation", "paint", "resource"],
-          payloadSizeLimitBytes: uc,
+          payloadSizeLimitBytes: rV,
           payloadHostDenyList: [".lr-ingest.io", ".ingest.sentry.io", ".clarity.ms", "google-analytics.com", "analytics.google.com", "nr-data.net", "datadoghq.com", "datadoghq.eu", "ddog-gov.com", "segment.io", "rudderstack.com", "amplitude.com", "mixpanel.com", "hotjar.com", "hotjar.io", "fullstory.com"],
           streamNetworkBody: !1
         },
-        Ec = ["authorization", "x-forwarded-for", "authorization", "cookie", "set-cookie", "x-api-key", "x-real-ip", "remote-addr", "forwarded", "proxy-authorization", "x-csrf-token", "x-csrftoken", "x-xsrf-token"],
-        Jc = ["password", "secret", "passwd", "api_key", "apikey", "auth", "credentials", "mysql_pwd", "privatekey", "private_key", "token"],
-        Kc = ["auth", "token", "secret", "session", "api-key", "apikey", "api_key", "credential", "password", "passwd", "cookie", "csrf", "xsrf"],
-        jc = ss => {
-          Qn(ss) || tn(Object.keys(ss), (ws => {
-            (ss => {
-              const ws = ss.toLowerCase();
-              return Ec.includes(ws) || Kc.some((ss => ws.includes(ss)))
-            })(ws) && (ss[ws] = "redacted")
+        mV = ["authorization", "x-forwarded-for", "authorization", "cookie", "set-cookie", "x-api-key", "x-real-ip", "remote-addr", "forwarded", "proxy-authorization", "x-csrf-token", "x-csrftoken", "x-xsrf-token"],
+        xV = ["password", "secret", "passwd", "api_key", "apikey", "auth", "credentials", "mysql_pwd", "privatekey", "private_key", "token"],
+        VV = ["auth", "token", "secret", "session", "api-key", "apikey", "api_key", "credential", "password", "passwd", "cookie", "csrf", "xsrf"],
+        ZV = rr => {
+          zx(rr) || Gx(Object.keys(rr), (Wr => {
+            (rr => {
+              const Wr = rr.toLowerCase();
+              return mV.includes(Wr) || VV.some((rr => Wr.includes(rr)))
+            })(Wr) && (rr[Wr] = "redacted")
           }))
         },
-        bc = ["/s/", "/e/", "/i/"];
+        dV = ["/s/", "/e/", "/i/"];
 
-      function oc(ss, ws, Gs, us) {
-        if (Qn(ss)) return ss;
-        let ns = (null == ws ? void 0 : ws["content-length"]) || function(ss) {
-          return new Blob([ss]).size
-        }(ss);
-        return qn(ns) && (ns = parseInt(ns)), ns > Gs ? `[SessionRecording] ${us} body too large to record (${ns} bytes)` : ss
+      function RV(rr, Wr, or, mr) {
+        if (zx(rr)) return rr;
+        let xr = (null == Wr ? void 0 : Wr["content-length"]) || function(rr) {
+          return new Blob([rr]).size
+        }(rr);
+        return Nx(xr) && (xr = parseInt(xr)), xr > or ? `[SessionRecording] ${mr} body too large to record (${xr} bytes)` : rr
       }
 
-      function Zc(ss, ws) {
-        if (Qn(ss)) return ss;
-        let Gs = ss;
-        return function(ss) {
-          let ws = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-          if (Qn(ss)) return !1;
-          if (qn(ss)) {
-            if (ss = ss.trim(), ws ? Nn.test((ss || "").replace(/[- ]/g, "")) : function(ss) {
-                let ws;
-                for (Xn.lastIndex = 0; ws = Xn.exec(ss);) {
-                  const ss = ws[2];
-                  if (!ss) continue;
-                  const Gs = ss.replace(/[- ]/g, "");
-                  for (let ws = 0; Gs.length > ws; ws++)
-                    for (const ss of An) {
-                      const us = ws + ss;
-                      if (Gs.length >= us) {
-                        const ss = Gs.slice(ws, us);
-                        if (Nn.test(ss) && Gc(ss)) return !0
+      function gV(rr, Wr) {
+        if (zx(rr)) return rr;
+        let or = rr;
+        return function(rr) {
+          let Wr = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+          if (zx(rr)) return !1;
+          if (Nx(rr)) {
+            if (rr = rr.trim(), Wr ? Tx.test((rr || "").replace(/[- ]/g, "")) : function(rr) {
+                let Wr;
+                for (Yx.lastIndex = 0; Wr = Yx.exec(rr);) {
+                  const rr = Wr[2];
+                  if (!rr) continue;
+                  const or = rr.replace(/[- ]/g, "");
+                  for (let Wr = 0; or.length > Wr; Wr++)
+                    for (const rr of sx) {
+                      const mr = Wr + rr;
+                      if (or.length >= mr) {
+                        const rr = or.slice(Wr, mr);
+                        if (Tx.test(rr) && jx(rr)) return !0
                       }
                     }
                 }
                 return !1
-              }(ss)) return !1;
-            if (ws ? dn.test(ss) : function(ss) {
-                let ws;
-                for (sc.lastIndex = 0; ws = sc.exec(ss);) {
-                  const ss = ws[1],
-                    Gs = ws[3];
-                  if (!(ss && Gs && wc.test(ss) && wc.test(Gs))) return !0
+              }(rr)) return !1;
+            if (Wr ? yx.test(rr) : function(rr) {
+                let Wr;
+                for (ix.lastIndex = 0; Wr = ix.exec(rr);) {
+                  const rr = Wr[1],
+                    or = Wr[3];
+                  if (!(rr && or && Px.test(rr) && Px.test(or))) return !0
                 }
                 return !1
-              }(ss)) return !1
+              }(rr)) return !1
           }
           return !0
-        }(Gs, !1) || (Gs = "[SessionRecording] " + ws + " body redacted"), tn(Jc, (ss => {
-          (null == Gs ? void 0 : Gs.length) && -1 !== (null == Gs ? void 0 : Gs.indexOf(ss)) && (Gs = "[SessionRecording] " + ws + " body redacted as might contain: " + ss)
-        })), Gs
+        }(or, !1) || (or = "[SessionRecording] " + Wr + " body redacted"), Gx(xV, (rr => {
+          (null == or ? void 0 : or.length) && -1 !== (null == or ? void 0 : or.indexOf(rr)) && (or = "[SessionRecording] " + Wr + " body redacted as might contain: " + rr)
+        })), or
       }
-      const Uc = new WeakSet,
-        Pc = Sn("[Recorder]"),
-        xc = ss => "navigation" === ss.entryType,
-        qc = ss => "resource" === ss.entryType,
-        kc = () => {};
+      const XV = new WeakSet,
+        nV = bx("[Recorder]"),
+        SV = rr => "navigation" === rr.entryType,
+        EV = rr => "resource" === rr.entryType,
+        BV = () => {};
 
-      function Qc(ss, ws) {
-        var Gs;
-        return xc(ws) && "complete" === (null === (Gs = ss.document) || void 0 === Gs ? void 0 : Gs.readyState) && ws.loadEventEnd > 0
-      }
-
-      function Mc(ss, ws) {
-        return ws.recordInitialRequests ? ss.performance.getEntries().filter((Gs => Qc(ss, Gs) || qc(Gs) && ws.initiatorTypes.includes(Gs.initiatorType))) : ws.performanceEntryTypeToObserve.includes("navigation") ? function(ss) {
-          var ws;
-          return "complete" !== (null === (ws = ss.document) || void 0 === ws ? void 0 : ws.readyState) ? [] : ss.performance.getEntriesByType("navigation").filter((ws => Qc(ss, ws)))
-        }(ss) : []
+      function NV(rr, Wr) {
+        var or;
+        return SV(Wr) && "complete" === (null === (or = rr.document) || void 0 === or ? void 0 : or.readyState) && Wr.loadEventEnd > 0
       }
 
-      function lc(ss, ws) {
-        return !!ws && (Cn(ws) || ws[ss])
+      function UV(rr, Wr) {
+        return Wr.recordInitialRequests ? rr.performance.getEntries().filter((or => NV(rr, or) || EV(or) && Wr.initiatorTypes.includes(or.initiatorType))) : Wr.performanceEntryTypeToObserve.includes("navigation") ? function(rr) {
+          var Wr;
+          return "complete" !== (null === (Wr = rr.document) || void 0 === Wr ? void 0 : Wr.readyState) ? [] : rr.performance.getEntriesByType("navigation").filter((Wr => NV(rr, Wr)))
+        }(rr) : []
       }
 
-      function Cc(ss) {
+      function zV(rr, Wr) {
+        return !!Wr && (px(Wr) || Wr[rr])
+      }
+
+      function DV(rr) {
         if ("undefined" == typeof Request) return !1;
-        if (ss instanceof Request) return !0;
+        if (rr instanceof Request) return !0;
         try {
-          return "[object Request]" === {}.toString.call(ss)
-        } catch (ss) {
+          return "[object Request]" === {}.toString.call(rr)
+        } catch (rr) {
           return !1
         }
       }
-      const mc = ["image/", "video/", "audio/", "font/", "application/octet-stream", "application/pdf", "application/zip", "application/wasm"];
+      const pV = ["image/", "video/", "audio/", "font/", "application/octet-stream", "application/pdf", "application/zip", "application/wasm"];
 
-      function gc(ss) {
+      function KV(rr) {
         let {
-          type: ws,
-          recordBody: Gs,
-          headers: us,
-          url: ns
-        } = ss;
+          type: Wr,
+          recordBody: or,
+          headers: mr,
+          url: xr
+        } = rr;
 
-        function cs(ss) {
-          const ws = Object.keys(us).find((ss => "content-type" === ss.toLowerCase())),
-            Gs = ws && us[ws];
-          return ss.some((ss => null == Gs ? void 0 : Gs.toLowerCase().includes(ss)))
+        function Vr(rr) {
+          const Wr = Object.keys(mr).find((rr => "content-type" === rr.toLowerCase())),
+            or = Wr && mr[Wr];
+          return rr.some((rr => null == or ? void 0 : or.toLowerCase().includes(rr)))
         }
-        if (!Gs) return !1;
-        if (function ss(ws) {
+        if (!or) return !1;
+        if (function rr(Wr) {
             try {
-              return "string" == typeof ws ? ws.startsWith("blob:") : ws instanceof URL ? "blob:" === ws.protocol : !!Cc(ws) && ss(ws.url)
-            } catch (ss) {
+              return "string" == typeof Wr ? Wr.startsWith("blob:") : Wr instanceof URL ? "blob:" === Wr.protocol : !!DV(Wr) && rr(Wr.url)
+            } catch (rr) {
               return !1
             }
-          }(ns)) return !1;
-        if (cs(mc)) return !1;
-        if (Cn(Gs)) return !0;
-        if (Zn(Gs)) return cs(Gs);
-        const Es = Gs[ws];
-        return Cn(Es) ? Es : cs(Es)
+          }(xr)) return !1;
+        if (Vr(pV)) return !1;
+        if (px(or)) return !0;
+        if (nx(or)) return Vr(or);
+        const Zr = or[Wr];
+        return px(Zr) ? Zr : Vr(Zr)
       }
 
-      function rc(ss, ws, Gs, us, ns) {
-        return Dc.apply(this, arguments)
+      function LV(rr, Wr, or, mr, xr) {
+        return lV.apply(this, arguments)
       }
 
-      function Dc() {
-        return Dc = cs((function*(ss, ws, Gs, us, ns) {
-          let cs = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
-          if (cs > 10) return Pc.warn("Failed to get performance entry for request", {
-            url: Gs,
-            initiatorType: ws
+      function lV() {
+        return lV = Vr((function*(rr, Wr, or, mr, xr) {
+          let Vr = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
+          if (Vr > 10) return nV.warn("Failed to get performance entry for request", {
+            url: or,
+            initiatorType: Wr
           }), null;
-          const Es = function(ss, ws) {
-            for (let Gs = ss.length - 1; Gs >= 0; Gs -= 1)
-              if (ws(ss[Gs])) return ss[Gs]
-          }(ss.performance.getEntriesByName(Gs), (ss => qc(ss) && ss.initiatorType === ws && (xn(us) || ss.startTime >= us) && (xn(ns) || ns >= ss.startTime)));
-          return Es || (yield new Promise((ss => setTimeout(ss, 50 * cs))), rc(ss, ws, Gs, us, ns, cs + 1))
-        })), Dc.apply(this, arguments)
+          const Zr = function(rr, Wr) {
+            for (let or = rr.length - 1; or >= 0; or -= 1)
+              if (Wr(rr[or])) return rr[or]
+          }(rr.performance.getEntriesByName(or), (rr => EV(rr) && rr.initiatorType === Wr && (Bx(mr) || rr.startTime >= mr) && (Bx(xr) || xr >= rr.startTime)));
+          return Zr || (yield new Promise((rr => setTimeout(rr, 50 * Vr))), LV(rr, Wr, or, mr, xr, Vr + 1))
+        })), lV.apply(this, arguments)
       }
 
-      function yc(ss) {
+      function QV(rr) {
         let {
-          body: ws,
-          options: Gs,
-          url: us
-        } = ss;
-        if (Qn(ws)) return null;
+          body: Wr,
+          options: or,
+          url: mr
+        } = rr;
+        if (zx(Wr)) return null;
         const {
-          hostname: ns,
-          isHostDenied: cs
-        } = Yn(us, Gs);
-        if (cs) return ns + " is in deny list";
-        if (qn(ws)) return ws;
-        if ((ss => "u" > typeof Document && ss instanceof Document)(ws)) return ws.textContent;
-        if (mn(ws)) return function(ss) {
-          let ws, Gs, us = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "&";
-          const ns = [];
-          return tn(ss, (function(ss, us) {
-            xn(ss) || xn(us) || "undefined" === us || (ws = encodeURIComponent((ss => ss instanceof File)(ss) ? ss.name : ss.toString()), Gs = encodeURIComponent(us), ns[ns.length] = Gs + "=" + ws)
-          })), ns.join(us)
-        }(ws);
-        if (Pn(ws)) try {
-          return JSON.stringify(ws)
-        } catch (ws) {
+          hostname: xr,
+          isHostDenied: Vr
+        } = qx(mr, or);
+        if (Vr) return xr + " is in deny list";
+        if (Nx(Wr)) return Wr;
+        if ((rr => "u" > typeof Document && rr instanceof Document)(Wr)) return Wr.textContent;
+        if (Kx(Wr)) return function(rr) {
+          let Wr, or, mr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "&";
+          const xr = [];
+          return Gx(rr, (function(rr, mr) {
+            Bx(rr) || Bx(mr) || "undefined" === mr || (Wr = encodeURIComponent((rr => rr instanceof File)(rr) ? rr.name : rr.toString()), or = encodeURIComponent(mr), xr[xr.length] = or + "=" + Wr)
+          })), xr.join(mr)
+        }(Wr);
+        if (Ex(Wr)) try {
+          return JSON.stringify(Wr)
+        } catch (Wr) {
           return "[SessionReplay] Failed to stringify response object"
         }
-        return "[SessionReplay] Cannot read body of type " + toString.call(ws)
+        return "[SessionReplay] Cannot read body of type " + toString.call(Wr)
       }
 
-      function Fc(ss, ws) {
+      function FV(rr, Wr) {
         let {
-          entry: Gs,
-          method: ns,
-          status: cs,
-          networkRequest: Es,
-          isInitial: Ks,
-          start: bs,
-          end: os,
-          url: Zs,
-          initiatorType: Us
-        } = ws;
-        bs = Gs ? Gs.startTime : bs, os = Gs ? Gs.responseEnd : os;
-        const Ps = Math.floor(Date.now() - ss.performance.now()),
-          xs = Math.floor(Ps + (bs || 0)),
-          qs = [us(us({}, Gs ? JSON.parse(JSON.stringify(Gs.toJSON())) : {
-            name: Zs
+          entry: or,
+          method: xr,
+          status: Vr,
+          networkRequest: Zr,
+          isInitial: dr,
+          start: Rr,
+          end: gr,
+          url: Xr,
+          initiatorType: nr
+        } = Wr;
+        Rr = or ? or.startTime : Rr, gr = or ? or.responseEnd : gr;
+        const Sr = Math.floor(Date.now() - rr.performance.now()),
+          Er = Math.floor(Sr + (Rr || 0)),
+          Br = [mr(mr({}, or ? JSON.parse(JSON.stringify(or.toJSON())) : {
+            name: Xr
           }), {}, {
-            startTime: xn(bs) ? void 0 : Math.round(bs),
-            endTime: xn(os) ? void 0 : Math.round(os),
-            timeOrigin: Ps,
-            timestamp: xs,
-            method: ns,
-            initiatorType: Us || (Gs ? Gs.initiatorType : void 0),
-            status: cs,
-            requestHeaders: Es.requestHeaders,
-            requestBody: Es.requestBody,
-            responseHeaders: Es.responseHeaders,
-            responseBody: Es.responseBody,
-            isInitial: Ks
+            startTime: Bx(Rr) ? void 0 : Math.round(Rr),
+            endTime: Bx(gr) ? void 0 : Math.round(gr),
+            timeOrigin: Sr,
+            timestamp: Er,
+            method: xr,
+            initiatorType: nr || (or ? or.initiatorType : void 0),
+            status: Vr,
+            requestHeaders: Zr.requestHeaders,
+            requestBody: Zr.requestBody,
+            responseHeaders: Zr.responseHeaders,
+            responseBody: Zr.responseBody,
+            isInitial: dr
           })];
-        if ((ss => !kn(ss) && ("navigation" === ss.entryType || "resource" === ss.entryType))(Gs))
-          for (const us of Gs.serverTiming || []) qs.push({
-            timeOrigin: Ps,
-            timestamp: xs,
-            startTime: Math.round(Gs.startTime),
-            name: us.name,
-            duration: us.duration,
+        if ((rr => !Ux(rr) && ("navigation" === rr.entryType || "resource" === rr.entryType))(or))
+          for (const mr of or.serverTiming || []) Br.push({
+            timeOrigin: Sr,
+            timestamp: Er,
+            startTime: Math.round(or.startTime),
+            name: mr.name,
+            duration: mr.duration,
             entryType: "serverTiming"
           });
-        return qs
+        return Br
       }
-      const zc = ["video/", "audio/"];
+      const aV = ["video/", "audio/"];
 
-      function Oc(ss) {
-        return Pn(ss) && Un(ss.getReader) && Un(ss.tee)
+      function CV(rr) {
+        return Ex(rr) && Sx(rr.getReader) && Sx(rr.tee)
       }
-      const Ic = "[SessionReplay] Timeout while trying to read body",
-        ec = "[SessionReplay] Failed to read body";
+      const AV = "[SessionReplay] Timeout while trying to read body",
+        fV = "[SessionReplay] Failed to read body";
 
-      function Bc(ss) {
-        return `${ec}: ${ss}`
-      }
-
-      function Hc(ss) {
-        return `[SessionReplay] Body too large to record (> ${ss} bytes)`
+      function wV(rr) {
+        return `${fV}: ${rr}`
       }
 
-      function Tc(ss, ws) {
-        if (!ws.streamNetworkBody) return function(ss) {
-          return new Promise((ws => {
-            const Gs = setTimeout((() => ws(Ic)), 500);
+      function OV(rr) {
+        return `[SessionReplay] Body too large to record (> ${rr} bytes)`
+      }
+
+      function kV(rr, Wr) {
+        if (!Wr.streamNetworkBody) return function(rr) {
+          return new Promise((Wr => {
+            const or = setTimeout((() => Wr(AV)), 500);
             try {
-              ss.clone().text().then((ss => ws(ss)), (ss => ws(Bc(ss)))).finally((() => clearTimeout(Gs)))
-            } catch (ss) {
-              clearTimeout(Gs), ws(ec)
+              rr.clone().text().then((rr => Wr(rr)), (rr => Wr(wV(rr)))).finally((() => clearTimeout(or)))
+            } catch (rr) {
+              clearTimeout(or), Wr(fV)
             }
           }))
-        }(ss);
-        const Gs = nc(ws);
-        return function(ss, ws) {
+        }(rr);
+        const or = WV(Wr);
+        return function(rr, Wr) {
           try {
-            var Gs, us;
-            const ns = null === (Gs = ss.headers) || void 0 === Gs || null === (us = Gs.get) || void 0 === us ? void 0 : us.call(Gs, "content-length");
-            if (!ns) return !1;
-            const cs = parseInt(ns, 10);
-            return Number.isFinite(cs) && cs > ws
-          } catch (ss) {
+            var or, mr;
+            const xr = null === (or = rr.headers) || void 0 === or || null === (mr = or.get) || void 0 === mr ? void 0 : mr.call(or, "content-length");
+            if (!xr) return !1;
+            const Vr = parseInt(xr, 10);
+            return Number.isFinite(Vr) && Vr > Wr
+          } catch (rr) {
             return !1
           }
-        }(ss, Gs) ? Promise.resolve(Hc(Gs)) : function(ss, ws) {
-          return new Promise((Gs => {
-            let us, ns = !1;
+        }(rr, or) ? Promise.resolve(OV(or)) : function(rr, Wr) {
+          return new Promise((or => {
+            let mr, xr = !1;
 
-            function cs() {
+            function Vr() {
               try {
-                null == us || us.cancel().catch((() => {}))
-              } catch (ss) {}
+                null == mr || mr.cancel().catch((() => {}))
+              } catch (rr) {}
             }
 
-            function Es(ss) {
-              ns || (ns = !0, clearTimeout(Ks), cs(), Gs(ss))
+            function Zr(rr) {
+              xr || (xr = !0, clearTimeout(dr), Vr(), or(rr))
             }
-            const Ks = setTimeout((() => Es(Ic)), 500);
-            let bs;
+            const dr = setTimeout((() => Zr(AV)), 500);
+            let Rr;
             try {
-              bs = ss.clone()
-            } catch (ss) {
-              return void Es(ec)
+              Rr = rr.clone()
+            } catch (rr) {
+              return void Zr(fV)
             }
-            const os = bs.body;
-            if (!Oc(os) || "undefined" == typeof TextDecoder) {
+            const gr = Rr.body;
+            if (!CV(gr) || "undefined" == typeof TextDecoder) {
               try {
-                bs.text().then((ss => Es(ss)), (ss => Es(Bc(ss))))
-              } catch (ss) {
-                Es(ec)
+                Rr.text().then((rr => Zr(rr)), (rr => Zr(wV(rr))))
+              } catch (rr) {
+                Zr(fV)
               }
               return
             }
             try {
-              us = os.getReader()
-            } catch (ss) {
-              return void Es(ec)
+              mr = gr.getReader()
+            } catch (rr) {
+              return void Zr(fV)
             }
-            const Zs = [];
-            let Us = 0;
-            ! function ss() {
-              us.read().then((Gs => {
+            const Xr = [];
+            let nr = 0;
+            ! function rr() {
+              mr.read().then((or => {
                 let {
-                  done: us,
-                  value: Ks
-                } = Gs;
-                if (ns) cs();
-                else if (us) Es((new TextDecoder).decode(function(ss, ws) {
-                  const Gs = new Uint8Array(ws);
-                  let us = 0;
-                  for (const ns of ss) Gs.set(ns, us), us += ns.byteLength;
-                  return Gs
-                }(Zs, Us)));
+                  done: mr,
+                  value: dr
+                } = or;
+                if (xr) Vr();
+                else if (mr) Zr((new TextDecoder).decode(function(rr, Wr) {
+                  const or = new Uint8Array(Wr);
+                  let mr = 0;
+                  for (const xr of rr) or.set(xr, mr), mr += xr.byteLength;
+                  return or
+                }(Xr, nr)));
                 else {
-                  if (Ks) {
-                    if (Us + Ks.byteLength > ws) return void Es(Hc(ws));
-                    Us += Ks.byteLength, Zs.push(Ks)
+                  if (dr) {
+                    if (nr + dr.byteLength > Wr) return void Zr(OV(Wr));
+                    nr += dr.byteLength, Xr.push(dr)
                   }
-                  ss()
+                  rr()
                 }
-              }), (ss => Es(Bc(ss))))
+              }), (rr => Zr(wV(rr))))
             }()
           }))
-        }(ss, Gs)
+        }(rr, or)
       }
 
-      function hc(ss) {
-        return Sc.apply(this, arguments)
+      function hV(rr) {
+        return cV.apply(this, arguments)
       }
 
-      function Sc() {
-        return (Sc = cs((function*(ss) {
+      function cV() {
+        return (cV = Vr((function*(rr) {
           let {
-            r: ws,
-            options: Gs,
-            url: us
-          } = ss;
+            r: Wr,
+            options: or,
+            url: mr
+          } = rr;
           const {
-            hostname: ns,
-            isHostDenied: cs
-          } = Yn(us, Gs);
-          return cs ? Promise.resolve(ns + " is in deny list") : Tc(ws, Gs)
+            hostname: xr,
+            isHostDenied: Vr
+          } = qx(mr, or);
+          return Vr ? Promise.resolve(xr + " is in deny list") : kV(Wr, or)
         }))).apply(this, arguments)
       }
 
-      function tc(ss) {
-        return Rc.apply(this, arguments)
+      function bV(rr) {
+        return GV.apply(this, arguments)
       }
 
-      function Rc() {
-        return (Rc = cs((function*(ss) {
+      function GV() {
+        return (GV = Vr((function*(rr) {
           let {
-            r: ws,
-            options: Gs,
-            url: us
-          } = ss;
-          const ns = function(ss) {
+            r: Wr,
+            options: or,
+            url: mr
+          } = rr;
+          const xr = function(rr) {
             let {
-              r: ws,
-              options: Gs,
-              url: us
-            } = ss;
-            var ns;
-            if ("chunked" === ws.headers.get("Transfer-Encoding")) return "Chunked Transfer-Encoding is not supported";
-            const cs = null === (ns = ws.headers.get("Content-Type")) || void 0 === ns ? void 0 : ns.toLowerCase(),
-              Es = zc.some((ss => null == cs ? void 0 : cs.startsWith(ss)));
-            if (cs && Es) return `Content-Type ${cs} is not supported`;
+              r: Wr,
+              options: or,
+              url: mr
+            } = rr;
+            var xr;
+            if ("chunked" === Wr.headers.get("Transfer-Encoding")) return "Chunked Transfer-Encoding is not supported";
+            const Vr = null === (xr = Wr.headers.get("Content-Type")) || void 0 === xr ? void 0 : xr.toLowerCase(),
+              Zr = aV.some((rr => null == Vr ? void 0 : Vr.startsWith(rr)));
+            if (Vr && Zr) return `Content-Type ${Vr} is not supported`;
             const {
-              hostname: Ks,
-              isHostDenied: bs
-            } = Yn(us, Gs);
-            return bs ? Ks + " is in deny list" : null
+              hostname: dr,
+              isHostDenied: Rr
+            } = qx(mr, or);
+            return Rr ? dr + " is in deny list" : null
           }({
-            r: ws,
-            options: Gs,
-            url: us
+            r: Wr,
+            options: or,
+            url: mr
           });
-          return kn(ns) ? Tc(ws, Gs) : Promise.resolve(ns)
+          return Ux(xr) ? kV(Wr, or) : Promise.resolve(xr)
         }))).apply(this, arguments)
       }
-      let Wc = null;
+      let tV = null;
 
-      function Vc(ss, ws, Gs) {
-        if (!("performance" in ws)) return () => {};
-        if (Wc) return Pc.warn("Network observer already initialised, doing nothing"), () => {};
-        const ns = Gs ? Object.assign({}, cc, Gs) : cc;
-        let Es = !0,
-          Ks = !1;
-        const bs = ws => {
-            if (!Es) return;
-            const Gs = [];
-            let cs = !1;
-            ws.requests.forEach((ss => {
-              const ws = "serverTiming" === ss.entryType;
-              if (ws && cs) return;
-              let us;
+      function eV(rr, Wr, or) {
+        if (!("performance" in Wr)) return () => {};
+        if (tV) return nV.warn("Network observer already initialised, doing nothing"), () => {};
+        const xr = or ? Object.assign({}, oV, or) : oV;
+        let Zr = !0,
+          dr = !1;
+        const Rr = Wr => {
+            if (!Zr) return;
+            const or = [];
+            let Vr = !1;
+            Wr.requests.forEach((rr => {
+              const Wr = "serverTiming" === rr.entryType;
+              if (Wr && Vr) return;
+              let mr;
               try {
-                us = ns.maskRequestFn(ss)
-              } catch (ss) {
-                return Ks || (Ks = !0, Pc.warn("Network capture masking callback failed; dropping the record. Further masking failures will not be logged for this observer.")), void(ws || (cs = !0))
+                mr = xr.maskRequestFn(rr)
+              } catch (rr) {
+                return dr || (dr = !0, nV.warn("Network capture masking callback failed; dropping the record. Further masking failures will not be logged for this observer.")), void(Wr || (Vr = !0))
               }
-              ws || (cs = !us || (ss => !!ss && Uc.has(ss))(us)), us && Gs.push(us)
-            })), Gs.length > 0 && ss(us(us({}, ws), {}, {
-              requests: Gs
+              Wr || (Vr = !mr || (rr => !!rr && XV.has(rr))(mr)), mr && or.push(mr)
+            })), or.length > 0 && rr(mr(mr({}, Wr), {}, {
+              requests: or
             }))
           },
-          os = function(ss, ws, Gs) {
+          gr = function(rr, Wr, or) {
             try {
-              ss({
-                requests: Mc(ws, Gs).flatMap((ss => Fc(ws, {
-                  entry: ss,
+              rr({
+                requests: UV(Wr, or).flatMap((rr => FV(Wr, {
+                  entry: rr,
                   method: void 0,
                   status: void 0,
                   networkRequest: {},
@@ -5788,582 +5788,582 @@ export const modules = {
                 }))),
                 isInitial: !0
               })
-            } catch (ss) {
-              Pc.error("Failed to capture initial performance entries for network capture", ss)
+            } catch (rr) {
+              nV.error("Failed to capture initial performance entries for network capture", rr)
             }
-            const us = ws.PerformanceObserver,
-              ns = null == us ? void 0 : us.supportedEntryTypes;
-            if (!us || !Zn(ns)) return;
-            const cs = ns.filter((ss => Gs.performanceEntryTypeToObserve.includes(ss)));
-            if (!cs.length) return;
-            const Es = new us((us => {
-              ss({
-                requests: us.getEntries().filter((ss => xc(ss) || qc(ss) && Gs.initiatorTypes.includes(ss.initiatorType) && (ss => !Gs.recordBody && !Gs.recordHeaders || "xmlhttprequest" !== ss.initiatorType && "fetch" !== ss.initiatorType)(ss))).flatMap((ss => Fc(ws, {
-                  entry: ss,
+            const mr = Wr.PerformanceObserver,
+              xr = null == mr ? void 0 : mr.supportedEntryTypes;
+            if (!mr || !nx(xr)) return;
+            const Vr = xr.filter((rr => or.performanceEntryTypeToObserve.includes(rr)));
+            if (!Vr.length) return;
+            const Zr = new mr((mr => {
+              rr({
+                requests: mr.getEntries().filter((rr => SV(rr) || EV(rr) && or.initiatorTypes.includes(rr.initiatorType) && (rr => !or.recordBody && !or.recordHeaders || "xmlhttprequest" !== rr.initiatorType && "fetch" !== rr.initiatorType)(rr))).flatMap((rr => FV(Wr, {
+                  entry: rr,
                   method: void 0,
                   status: void 0,
                   networkRequest: {}
                 })))
               })
             }));
-            return Es.observe({
-              entryTypes: cs
+            return Zr.observe({
+              entryTypes: Vr
             }), () => {
-              Es.disconnect()
+              Zr.disconnect()
             }
-          }(bs, ws, ns),
-          Zs = ns.recordHeaders || ns.recordBody;
-        if (!os && !Zs) return Es = !1, kc;
-        let Us = () => {},
-          Ps = () => {};
-        return Zs && (Us = function(ss, ws, Gs) {
-          if (!Gs.initiatorTypes.includes("xmlhttprequest")) return () => {};
-          const us = lc("request", Gs.recordHeaders),
-            ns = lc("response", Gs.recordHeaders),
-            cs = vn(ws.XMLHttpRequest.prototype, "open", (cs => function(Es, Ks) {
-              let bs = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2],
-                os = arguments.length > 3 ? arguments[3] : void 0,
-                Zs = arguments.length > 4 ? arguments[4] : void 0;
-              const Us = this;
+          }(Rr, Wr, xr),
+          Xr = xr.recordHeaders || xr.recordBody;
+        if (!gr && !Xr) return Zr = !1, BV;
+        let nr = () => {},
+          Sr = () => {};
+        return Xr && (nr = function(rr, Wr, or) {
+          if (!or.initiatorTypes.includes("xmlhttprequest")) return () => {};
+          const mr = zV("request", or.recordHeaders),
+            xr = zV("response", or.recordHeaders),
+            Vr = Jx(Wr.XMLHttpRequest.prototype, "open", (Vr => function(Zr, dr) {
+              let Rr = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2],
+                gr = arguments.length > 3 ? arguments[3] : void 0,
+                Xr = arguments.length > 4 ? arguments[4] : void 0;
+              const nr = this;
               try {
-                const cs = new Request(Ks),
-                  bs = {};
-                let os, Zs;
-                const Ps = {},
-                  xs = Us.setRequestHeader.bind(Us);
-                Us.setRequestHeader = (ss, ws) => (Ps[ss] = ws, xs(ss, ws)), us && (bs.requestHeaders = Ps);
-                const qs = Us.send.bind(Us);
-                Us.send = ss => (gc({
+                const Vr = new Request(dr),
+                  Rr = {};
+                let gr, Xr;
+                const Sr = {},
+                  Er = nr.setRequestHeader.bind(nr);
+                nr.setRequestHeader = (rr, Wr) => (Sr[rr] = Wr, Er(rr, Wr)), mr && (Rr.requestHeaders = Sr);
+                const Br = nr.send.bind(nr);
+                nr.send = rr => (KV({
                   type: "request",
-                  headers: Ps,
-                  url: Ks,
-                  recordBody: Gs.recordBody
-                }) && (bs.requestBody = yc({
-                  body: ss,
-                  options: Gs,
-                  url: Ks
-                })), os = ws.performance.now(), qs(ss));
-                const ks = () => {
-                    Us.removeEventListener("readystatechange", Qs), Us.removeEventListener("error", ks), Us.removeEventListener("abort", ks), Us.removeEventListener("timeout", ks)
+                  headers: Sr,
+                  url: dr,
+                  recordBody: or.recordBody
+                }) && (Rr.requestBody = QV({
+                  body: rr,
+                  options: or,
+                  url: dr
+                })), gr = Wr.performance.now(), Br(rr));
+                const Nr = () => {
+                    nr.removeEventListener("readystatechange", Ur), nr.removeEventListener("error", Nr), nr.removeEventListener("abort", Nr), nr.removeEventListener("timeout", Nr)
                   },
-                  Qs = () => {
-                    if (Us.readyState !== Us.DONE) return;
-                    ks(), Zs = ws.performance.now();
-                    const us = {};
-                    Us.getAllResponseHeaders().trim().split(/[\r\n]+/).forEach((ss => {
-                      const ws = ss.split(": "),
-                        Gs = ws.shift(),
-                        ns = ws.join(": ");
-                      Gs && (us[Gs] = ns)
-                    })), ns && (bs.responseHeaders = us), gc({
+                  Ur = () => {
+                    if (nr.readyState !== nr.DONE) return;
+                    Nr(), Xr = Wr.performance.now();
+                    const mr = {};
+                    nr.getAllResponseHeaders().trim().split(/[\r\n]+/).forEach((rr => {
+                      const Wr = rr.split(": "),
+                        or = Wr.shift(),
+                        xr = Wr.join(": ");
+                      or && (mr[or] = xr)
+                    })), xr && (Rr.responseHeaders = mr), KV({
                       type: "response",
-                      headers: us,
-                      url: Ks,
-                      recordBody: Gs.recordBody
-                    }) && (bs.responseBody = yc({
-                      body: Us.response,
-                      options: Gs,
-                      url: Ks
-                    })), rc(ws, "xmlhttprequest", cs.url, os, Zs).then((Gs => {
-                      ss({
-                        requests: Fc(ws, {
-                          entry: Gs,
-                          method: Es,
-                          status: null == Us ? void 0 : Us.status,
-                          networkRequest: bs,
-                          start: os,
-                          end: Zs,
-                          url: Ks.toString(),
+                      headers: mr,
+                      url: dr,
+                      recordBody: or.recordBody
+                    }) && (Rr.responseBody = QV({
+                      body: nr.response,
+                      options: or,
+                      url: dr
+                    })), LV(Wr, "xmlhttprequest", Vr.url, gr, Xr).then((or => {
+                      rr({
+                        requests: FV(Wr, {
+                          entry: or,
+                          method: Zr,
+                          status: null == nr ? void 0 : nr.status,
+                          networkRequest: Rr,
+                          start: gr,
+                          end: Xr,
+                          url: dr.toString(),
                           initiatorType: "xmlhttprequest"
                         })
                       })
                     })).catch((() => {}))
                   };
-                Us.addEventListener("readystatechange", Qs), Us.addEventListener("error", ks), Us.addEventListener("abort", ks), Us.addEventListener("timeout", ks)
-              } catch (ss) {
-                Pc.error("Failed to instrument XHR for network capture", ss)
+                nr.addEventListener("readystatechange", Ur), nr.addEventListener("error", Nr), nr.addEventListener("abort", Nr), nr.addEventListener("timeout", Nr)
+              } catch (rr) {
+                nV.error("Failed to instrument XHR for network capture", rr)
               }
-              cs.call(Us, Es, Ks.toString(), bs, os, Zs)
+              Vr.call(nr, Zr, dr.toString(), Rr, gr, Xr)
             }));
           return () => {
-            cs()
+            Vr()
           }
-        }(bs, ws, ns), Ps = !0 === ns.captureFetchSynchronously ? function(ss, ws, Gs) {
-          if (!Gs.initiatorTypes.includes("fetch")) return () => {};
-          const us = lc("request", Gs.recordHeaders),
-            ns = lc("response", Gs.recordHeaders),
-            Es = vn(ws, "fetch", (Es => function(Ks, bs) {
-              let os;
+        }(Rr, Wr, xr), Sr = !0 === xr.captureFetchSynchronously ? function(rr, Wr, or) {
+          if (!or.initiatorTypes.includes("fetch")) return () => {};
+          const mr = zV("request", or.recordHeaders),
+            xr = zV("response", or.recordHeaders),
+            Zr = Jx(Wr, "fetch", (Zr => function(dr, Rr) {
+              let gr;
               try {
-                os = new Request(Ks, bs)
-              } catch (ss) {
-                Pc.error("Failed to instrument fetch for network capture", ss);
+                gr = new Request(dr, Rr)
+              } catch (rr) {
+                nV.error("Failed to instrument fetch for network capture", rr);
                 try {
-                  return Promise.resolve(Es(Ks, bs))
-                } catch (ss) {
-                  return new Promise(((Gs, us) => us(ss)))
+                  return Promise.resolve(Zr(dr, Rr))
+                } catch (rr) {
+                  return new Promise(((or, mr) => mr(rr)))
                 }
               }
-              const Zs = {};
-              let Us, Ps;
-              const xs = cs((function*() {
+              const Xr = {};
+              let nr, Sr;
+              const Er = Vr((function*() {
                   try {
-                    const ss = {};
-                    os.headers.forEach(((ws, Gs) => {
-                      ss[Gs] = ws
-                    })), us && (Zs.requestHeaders = ss), !Oc(null == bs ? void 0 : bs.body) && gc({
+                    const rr = {};
+                    gr.headers.forEach(((Wr, or) => {
+                      rr[or] = Wr
+                    })), mr && (Xr.requestHeaders = rr), !CV(null == Rr ? void 0 : Rr.body) && KV({
                       type: "request",
-                      headers: ss,
-                      url: Ks,
-                      recordBody: Gs.recordBody
-                    }) && (Zs.requestBody = yield hc({
-                      r: os,
-                      options: Gs,
-                      url: Ks
+                      headers: rr,
+                      url: dr,
+                      recordBody: or.recordBody
+                    }) && (Xr.requestBody = yield hV({
+                      r: gr,
+                      options: or,
+                      url: dr
                     }))
-                  } catch (ss) {
-                    Pc.error("Failed to record fetch request for network capture", ss)
+                  } catch (rr) {
+                    nV.error("Failed to record fetch request for network capture", rr)
                   }
                 }))(),
-                qs = (ks = cs((function*(ss) {
+                Br = (Nr = Vr((function*(rr) {
                   try {
-                    const ws = {};
-                    ss.headers.forEach(((ss, Gs) => {
-                      ws[Gs] = ss
-                    })), ns && (Zs.responseHeaders = ws), gc({
+                    const Wr = {};
+                    rr.headers.forEach(((rr, or) => {
+                      Wr[or] = rr
+                    })), xr && (Xr.responseHeaders = Wr), KV({
                       type: "response",
-                      headers: ws,
-                      url: Ks,
-                      recordBody: Gs.recordBody
-                    }) && (Zs.responseBody = yield tc({
-                      r: ss,
-                      options: Gs,
-                      url: Ks
+                      headers: Wr,
+                      url: dr,
+                      recordBody: or.recordBody
+                    }) && (Xr.responseBody = yield bV({
+                      r: rr,
+                      options: or,
+                      url: dr
                     }))
-                  } catch (ss) {
-                    Pc.error("Failed to record fetch response for network capture", ss)
+                  } catch (rr) {
+                    nV.error("Failed to record fetch response for network capture", rr)
                   }
-                })), function(ss) {
-                  return ks.apply(this, arguments)
+                })), function(rr) {
+                  return Nr.apply(this, arguments)
                 });
-              var ks;
+              var Nr;
               try {
-                Us = ws.performance.now()
-              } catch (ss) {}
-              let Qs;
+                nr = Wr.performance.now()
+              } catch (rr) {}
+              let Ur;
               try {
-                Qs = Cc(Ks) ? Es(os) : Es(Ks, bs)
-              } catch (ss) {
-                Qs = new Promise(((Gs, us) => us(ss)))
+                Ur = DV(dr) ? Zr(gr) : Zr(dr, Rr)
+              } catch (rr) {
+                Ur = new Promise(((or, mr) => mr(rr)))
               }
-              const Ms = Promise.resolve(Qs).then((ss => {
+              const zr = Promise.resolve(Ur).then((rr => {
                 try {
-                  Ps = ws.performance.now()
-                } catch (ss) {}
+                  Sr = Wr.performance.now()
+                } catch (rr) {}
                 return {
                   status: "fulfilled",
-                  response: ss
+                  response: rr
                 }
-              }), (ss => ({
+              }), (rr => ({
                 status: "rejected",
-                error: ss
+                error: rr
               })));
-              return cs((function*() {
-                let Gs;
+              return Vr((function*() {
+                let or;
                 try {
-                  yield xs;
-                  const ss = yield Ms;
-                  if ("rejected" === ss.status) throw ss.error;
-                  return Gs = ss.response, yield qs(Gs), Gs
+                  yield Er;
+                  const rr = yield zr;
+                  if ("rejected" === rr.status) throw rr.error;
+                  return or = rr.response, yield Br(or), or
                 } finally {
-                  (us = Gs, rc(ws, "fetch", os.url, Us, Ps).then((Gs => {
-                    ss({
-                      requests: Fc(ws, {
-                        entry: Gs,
-                        method: os.method,
-                        status: null == us ? void 0 : us.status,
-                        networkRequest: Zs,
-                        start: Us,
-                        end: Ps,
-                        url: os.url,
+                  (mr = or, LV(Wr, "fetch", gr.url, nr, Sr).then((or => {
+                    rr({
+                      requests: FV(Wr, {
+                        entry: or,
+                        method: gr.method,
+                        status: null == mr ? void 0 : mr.status,
+                        networkRequest: Xr,
+                        start: nr,
+                        end: Sr,
+                        url: gr.url,
                         initiatorType: "fetch"
                       })
                     })
                   }))).catch((() => {}))
                 }
-                var us
+                var mr
               }))()
             }));
           return () => {
-            Es()
+            Zr()
           }
-        }(bs, ws, ns) : function(ss, ws, Gs) {
-          if (!Gs.initiatorTypes.includes("fetch")) return () => {};
-          const us = lc("request", Gs.recordHeaders),
-            ns = lc("response", Gs.recordHeaders),
-            Es = vn(ws, "fetch", (Es => function() {
-              var Ks = cs((function*(cs, Ks) {
-                let bs, os;
+        }(Rr, Wr, xr) : function(rr, Wr, or) {
+          if (!or.initiatorTypes.includes("fetch")) return () => {};
+          const mr = zV("request", or.recordHeaders),
+            xr = zV("response", or.recordHeaders),
+            Zr = Jx(Wr, "fetch", (Zr => function() {
+              var dr = Vr((function*(Vr, dr) {
+                let Rr, gr;
                 try {
-                  bs = new Request(cs, Ks)
-                } catch (ss) {
-                  return Pc.error("Failed to instrument fetch for network capture", ss), Es(cs, Ks)
+                  Rr = new Request(Vr, dr)
+                } catch (rr) {
+                  return nV.error("Failed to instrument fetch for network capture", rr), Zr(Vr, dr)
                 }
-                const Zs = {};
-                let Us, Ps;
+                const Xr = {};
+                let nr, Sr;
                 try {
                   try {
-                    const ss = {};
-                    bs.headers.forEach(((ws, Gs) => {
-                      ss[Gs] = ws
-                    })), us && (Zs.requestHeaders = ss), !Oc(null == Ks ? void 0 : Ks.body) && gc({
+                    const rr = {};
+                    Rr.headers.forEach(((Wr, or) => {
+                      rr[or] = Wr
+                    })), mr && (Xr.requestHeaders = rr), !CV(null == dr ? void 0 : dr.body) && KV({
                       type: "request",
-                      headers: ss,
-                      url: cs,
-                      recordBody: Gs.recordBody
-                    }) && (Zs.requestBody = yield hc({
-                      r: bs,
-                      options: Gs,
-                      url: cs
+                      headers: rr,
+                      url: Vr,
+                      recordBody: or.recordBody
+                    }) && (Xr.requestBody = yield hV({
+                      r: Rr,
+                      options: or,
+                      url: Vr
                     }))
-                  } catch (ss) {
-                    Pc.error("Failed to record fetch request for network capture", ss)
+                  } catch (rr) {
+                    nV.error("Failed to record fetch request for network capture", rr)
                   }
-                  Us = ws.performance.now(), os = Cc(cs) ? yield Es(bs): yield Es(cs, Ks), Ps = ws.performance.now();
+                  nr = Wr.performance.now(), gr = DV(Vr) ? yield Zr(Rr): yield Zr(Vr, dr), Sr = Wr.performance.now();
                   try {
-                    const ss = {};
-                    os.headers.forEach(((ws, Gs) => {
-                      ss[Gs] = ws
-                    })), ns && (Zs.responseHeaders = ss), gc({
+                    const rr = {};
+                    gr.headers.forEach(((Wr, or) => {
+                      rr[or] = Wr
+                    })), xr && (Xr.responseHeaders = rr), KV({
                       type: "response",
-                      headers: ss,
-                      url: cs,
-                      recordBody: Gs.recordBody
-                    }) && (Zs.responseBody = yield tc({
-                      r: os,
-                      options: Gs,
-                      url: cs
+                      headers: rr,
+                      url: Vr,
+                      recordBody: or.recordBody
+                    }) && (Xr.responseBody = yield bV({
+                      r: gr,
+                      options: or,
+                      url: Vr
                     }))
-                  } catch (ss) {
-                    Pc.error("Failed to record fetch response for network capture", ss)
+                  } catch (rr) {
+                    nV.error("Failed to record fetch response for network capture", rr)
                   }
-                  return os
+                  return gr
                 } finally {
-                  rc(ws, "fetch", bs.url, Us, Ps).then((Gs => {
-                    ss({
-                      requests: Fc(ws, {
-                        entry: Gs,
-                        method: bs.method,
-                        status: null == os ? void 0 : os.status,
-                        networkRequest: Zs,
-                        start: Us,
-                        end: Ps,
-                        url: bs.url,
+                  LV(Wr, "fetch", Rr.url, nr, Sr).then((or => {
+                    rr({
+                      requests: FV(Wr, {
+                        entry: or,
+                        method: Rr.method,
+                        status: null == gr ? void 0 : gr.status,
+                        networkRequest: Xr,
+                        start: nr,
+                        end: Sr,
+                        url: Rr.url,
                         initiatorType: "fetch"
                       })
                     })
                   })).catch((() => {}))
                 }
               }));
-              return function(ss, ws) {
-                return Ks.apply(this, arguments)
+              return function(rr, Wr) {
+                return dr.apply(this, arguments)
               }
             }()));
           return () => {
-            Es()
+            Zr()
           }
-        }(bs, ws, ns)), Wc = () => {
-          Es = !1, null == os || os(), Us(), Ps(), Wc = null
-        }, Wc
+        }(Rr, Wr, xr)), tV = () => {
+          Zr = !1, null == gr || gr(), nr(), Sr(), tV = null
+        }, tV
       }
-      const Lc = "$replay_override_sampling",
-        pc = "$replay_override_linked_flag",
-        vc = "$replay_override_url_trigger",
-        Yc = "$replay_override_event_trigger",
-        ac = "$session_is_sampled",
-        fc = "$session_recording_url_trigger_activated_session",
-        Nc = "$session_recording_event_trigger_activated_session",
-        Xc = "$posthog_sr_group_event_trigger_",
-        Ac = "$posthog_sr_group_url_trigger_",
-        dc = "$sess_rec_flush_size",
-        ic = "$sdk_debug_replay_event_trigger_status",
-        sE = "$sdk_debug_replay_linked_flag_trigger_status",
-        wE = "$sdk_debug_replay_matched_recording_trigger_groups",
-        GE = "$sdk_debug_replay_pending_trigger_conditions",
-        uE = "$sdk_debug_replay_remote_trigger_matching_config",
-        nE = "$sdk_debug_replay_trigger_groups_count",
-        cE = "$sdk_debug_replay_url_trigger_status",
-        EE = "$sdk_debug_rrweb_attached",
-        JE = "$sdk_debug_rrweb_start_attempted",
-        KE = "$session_recording_start_reason",
-        jE = "disabled",
-        bE = "sampled",
-        oE = "active",
-        ZE = "buffering",
-        UE = "paused",
-        PE = "rrweb_error",
-        xE = "trigger_activated",
-        qE = "trigger_pending",
-        kE = "trigger_disabled";
+      const IV = "$replay_override_sampling",
+        vV = "$replay_override_linked_flag",
+        MV = "$replay_override_url_trigger",
+        JV = "$replay_override_event_trigger",
+        qV = "$session_is_sampled",
+        HV = "$session_recording_url_trigger_activated_session",
+        uV = "$session_recording_event_trigger_activated_session",
+        TV = "$posthog_sr_group_event_trigger_",
+        YV = "$posthog_sr_group_url_trigger_",
+        sV = "$sess_rec_flush_size",
+        yV = "$sdk_debug_replay_event_trigger_status",
+        iV = "$sdk_debug_replay_linked_flag_trigger_status",
+        PV = "$sdk_debug_replay_matched_recording_trigger_groups",
+        jV = "$sdk_debug_replay_pending_trigger_conditions",
+        rZ = "$sdk_debug_replay_remote_trigger_matching_config",
+        WZ = "$sdk_debug_replay_trigger_groups_count",
+        oZ = "$sdk_debug_replay_url_trigger_status",
+        mZ = "$sdk_debug_rrweb_attached",
+        xZ = "$sdk_debug_rrweb_start_attempted",
+        VZ = "$session_recording_start_reason",
+        ZZ = "disabled",
+        dZ = "sampled",
+        RZ = "active",
+        gZ = "buffering",
+        XZ = "paused",
+        nZ = "rrweb_error",
+        SZ = "trigger_activated",
+        EZ = "trigger_pending",
+        BZ = "trigger_disabled";
 
-      function QE(ss, ws, Gs, us, ns, cs) {
-        return 0 === ws ? kE : (null == ss ? void 0 : ss.get_property(Gs ? us + Gs : ns)) === cs ? xE : qE
+      function NZ(rr, Wr, or, mr, xr, Vr) {
+        return 0 === Wr ? BZ : (null == rr ? void 0 : rr.get_property(or ? mr + or : xr)) === Vr ? SZ : EZ
       }
 
-      function ME(ss, ws, Gs) {
-        return ws.some((ws => {
-          var us;
-          return "regex" === ws.matching && (null !== (us = null == Gs ? void 0 : Gs.get(ws.url)) && void 0 !== us ? us : new RegExp(ws.url)).test(ss)
+      function UZ(rr, Wr, or) {
+        return Wr.some((Wr => {
+          var mr;
+          return "regex" === Wr.matching && (null !== (mr = null == or ? void 0 : or.get(Wr.url)) && void 0 !== mr ? mr : new RegExp(Wr.url)).test(rr)
         }))
       }
 
-      function lE(ss) {
-        return ss.includes("trigger_activated") ? xE : ss.includes("trigger_pending") ? qE : kE
+      function zZ(rr) {
+        return rr.includes("trigger_activated") ? SZ : rr.includes("trigger_pending") ? EZ : BZ
       }
 
-      function CE(ss) {
-        const ws = new Set(ss);
-        switch (ws.delete(kE), ws.size) {
+      function DZ(rr) {
+        const Wr = new Set(rr);
+        switch (Wr.delete(BZ), Wr.size) {
           case 0:
-            return kE;
+            return BZ;
           case 1:
-            return Array.from(ws)[0];
+            return Array.from(Wr)[0];
           default:
-            return qE
+            return EZ
         }
       }
-      var mE = class {
-          constructor(ss) {
-            this.q = ss
+      var pZ = class {
+          constructor(rr) {
+            this.q = rr
           }
-          triggerStatus(ss) {
-            return lE(this.q.map((ws => ws.triggerStatus(ss))))
+          triggerStatus(rr) {
+            return zZ(this.q.map((Wr => Wr.triggerStatus(rr))))
           }
-          triggerStatusNoSideEffects(ss) {
-            return lE(this.q.map((ws => ws.triggerStatusNoSideEffects(ss))))
-          }
-          stop() {
-            this.q.forEach((ss => ss.stop()))
-          }
-        },
-        gE = class {
-          constructor(ss) {
-            this.q = ss
-          }
-          triggerStatus(ss) {
-            return CE(this.q.map((ws => ws.triggerStatus(ss))))
-          }
-          triggerStatusNoSideEffects(ss) {
-            return CE(this.q.map((ws => ws.triggerStatusNoSideEffects(ss))))
+          triggerStatusNoSideEffects(rr) {
+            return zZ(this.q.map((Wr => Wr.triggerStatusNoSideEffects(rr))))
           }
           stop() {
-            this.q.forEach((ss => ss.stop()))
+            this.q.forEach((rr => rr.stop()))
           }
         },
-        rE = class {
+        KZ = class {
+          constructor(rr) {
+            this.q = rr
+          }
+          triggerStatus(rr) {
+            return DZ(this.q.map((Wr => Wr.triggerStatus(rr))))
+          }
+          triggerStatusNoSideEffects(rr) {
+            return DZ(this.q.map((Wr => Wr.triggerStatusNoSideEffects(rr))))
+          }
+          stop() {
+            this.q.forEach((rr => rr.stop()))
+          }
+        },
+        LZ = class {
           triggerStatus() {
             return this.triggerStatusNoSideEffects()
           }
           triggerStatusNoSideEffects() {
-            return xE
+            return SZ
           }
           stop() {}
         };
-      const DE = ss => "sessionRecording" in ss;
-      var yE = class {
-          constructor(ss, ws) {
-            this._instance = ss, this.j = [], this.B = [], this.H = new Map, this.U = new Map, this.W = "", this.urlBlocked = !1, this.V = ws
+      const lZ = rr => "sessionRecording" in rr;
+      var QZ = class {
+          constructor(rr, Wr) {
+            this._instance = rr, this.j = [], this.B = [], this.H = new Map, this.U = new Map, this.W = "", this.urlBlocked = !1, this.V = Wr
           }
-          onConfig(ss) {
-            var ws, Gs;
-            this.j = (DE(ss) ? Pn(ss.sessionRecording) ? null === (ws = ss.sessionRecording) || void 0 === ws ? void 0 : ws.urlTriggers : [] : null == ss ? void 0 : ss.urlTriggers) || [], this.B = (DE(ss) ? Pn(ss.sessionRecording) ? null === (Gs = ss.sessionRecording) || void 0 === Gs ? void 0 : Gs.urlBlocklist : [] : null == ss ? void 0 : ss.urlBlocklist) || [], this.G()
+          onConfig(rr) {
+            var Wr, or;
+            this.j = (lZ(rr) ? Ex(rr.sessionRecording) ? null === (Wr = rr.sessionRecording) || void 0 === Wr ? void 0 : Wr.urlTriggers : [] : null == rr ? void 0 : rr.urlTriggers) || [], this.B = (lZ(rr) ? Ex(rr.sessionRecording) ? null === (or = rr.sessionRecording) || void 0 === or ? void 0 : or.urlBlocklist : [] : null == rr ? void 0 : rr.urlBlocklist) || [], this.G()
           }
           G() {
             this.H.clear(), this.U.clear();
-            for (const ss of this.j)
-              if ("regex" === ss.matching && !this.H.has(ss.url)) try {
-                this.H.set(ss.url, new RegExp(ss.url))
-              } catch (ws) {
-                hn.error("Invalid URL trigger regex pattern:", ss.url, ws)
+            for (const rr of this.j)
+              if ("regex" === rr.matching && !this.H.has(rr.url)) try {
+                this.H.set(rr.url, new RegExp(rr.url))
+              } catch (Wr) {
+                cx.error("Invalid URL trigger regex pattern:", rr.url, Wr)
               }
-            for (const ss of this.B)
-              if ("regex" === ss.matching && !this.U.has(ss.url)) try {
-                this.U.set(ss.url, new RegExp(ss.url))
-              } catch (ws) {
-                hn.error("Invalid URL blocklist regex pattern:", ss.url, ws)
+            for (const rr of this.B)
+              if ("regex" === rr.matching && !this.U.has(rr.url)) try {
+                this.U.set(rr.url, new RegExp(rr.url))
+              } catch (Wr) {
+                cx.error("Invalid URL blocklist regex pattern:", rr.url, Wr)
               }
           }
-          onRemoteConfig(ss) {
-            this.onConfig(ss)
+          onRemoteConfig(rr) {
+            this.onConfig(rr)
           }
-          Z(ss) {
-            return QE(this._instance, this.j.length, this.V, Ac, fc, ss)
+          Z(rr) {
+            return NZ(this._instance, this.j.length, this.V, YV, HV, rr)
           }
-          triggerStatus(ss) {
-            const ws = this.triggerStatusNoSideEffects(ss);
+          triggerStatus(rr) {
+            const Wr = this.triggerStatusNoSideEffects(rr);
             return this._instance.register_for_session({
-              [cE]: ws
-            }), ws
+              [oZ]: Wr
+            }), Wr
           }
-          triggerStatusNoSideEffects(ss) {
-            return this.Z(ss)
+          triggerStatusNoSideEffects(rr) {
+            return this.Z(rr)
           }
           isCurrentUrlBlocked() {
-            const ss = an(this._instance);
-            if (!ss) return !1;
+            const rr = Hx(this._instance);
+            if (!rr) return !1;
             try {
-              return ME(ss, this.B, this.U)
-            } catch (ss) {
+              return UZ(rr, this.B, this.U)
+            } catch (rr) {
               return !0
             }
           }
-          checkUrlBlocklist(ss, ws) {
-            const Gs = an(this._instance);
-            if (!Gs) return;
-            if (Gs === this.W) return;
-            this.W = Gs;
-            const us = this.urlBlocked,
-              ns = ME(Gs, this.B, this.U);
-            us && ns || (ns && !us ? ss() : !ns && us && ws())
+          checkUrlBlocklist(rr, Wr) {
+            const or = Hx(this._instance);
+            if (!or) return;
+            if (or === this.W) return;
+            this.W = or;
+            const mr = this.urlBlocked,
+              xr = UZ(or, this.B, this.U);
+            mr && xr || (xr && !mr ? rr() : !xr && mr && Wr())
           }
-          checkUrlTriggerConditions(ss, ws, Gs, us) {
-            const ns = an(this._instance);
-            if (!ns) return;
-            if (ns === this.W) return;
-            this.W = ns;
-            const cs = this.urlBlocked,
-              Es = ME(ns, this.B, this.U);
-            Es && !cs ? ss() : !Es && cs && ws();
-            const Ks = this.Z(us) === xE,
-              bs = ME(ns, this.j, this.H);
-            !Ks && bs && Gs("url", ns)
+          checkUrlTriggerConditions(rr, Wr, or, mr) {
+            const xr = Hx(this._instance);
+            if (!xr) return;
+            if (xr === this.W) return;
+            this.W = xr;
+            const Vr = this.urlBlocked,
+              Zr = UZ(xr, this.B, this.U);
+            Zr && !Vr ? rr() : !Zr && Vr && Wr();
+            const dr = this.Z(mr) === SZ,
+              Rr = UZ(xr, this.j, this.H);
+            !dr && Rr && or("url", xr)
           }
           stop() {
             this.W = ""
           }
         },
-        FE = class {
-          constructor(ss) {
-            this._instance = ss, this.linkedFlag = null, this.linkedFlagSeen = !1, this.J = () => {}
+        FZ = class {
+          constructor(rr) {
+            this._instance = rr, this.linkedFlag = null, this.linkedFlagSeen = !1, this.J = () => {}
           }
           triggerStatus() {
-            const ss = this.triggerStatusNoSideEffects();
+            const rr = this.triggerStatusNoSideEffects();
             return this._instance.register_for_session({
-              [sE]: ss
-            }), ss
+              [iV]: rr
+            }), rr
           }
           triggerStatusNoSideEffects() {
-            let ss = qE;
-            return Qn(this.linkedFlag) && (ss = kE), this.linkedFlagSeen && (ss = xE), ss
+            let rr = EZ;
+            return zx(this.linkedFlag) && (rr = BZ), this.linkedFlagSeen && (rr = SZ), rr
           }
-          onConfig(ss, ws) {
-            var Gs;
-            if (this.linkedFlag = (DE(ss) ? Pn(ss.sessionRecording) ? null === (Gs = ss.sessionRecording) || void 0 === Gs ? void 0 : Gs.linkedFlag : null : null == ss ? void 0 : ss.linkedFlag) || null, !Qn(this.linkedFlag) && !this.linkedFlagSeen) {
-              const ss = qn(this.linkedFlag) ? this.linkedFlag : this.linkedFlag.flag,
-                Gs = qn(this.linkedFlag) ? null : this.linkedFlag.variant;
-              this.J = this._instance.onFeatureFlags(((us, ns) => {
-                let cs = !1;
-                if (Pn(ns) && ss in ns) {
-                  const ws = ns[ss];
-                  cs = Cn(ws) ? !0 === ws : Gs ? ws === Gs : !!ws
+          onConfig(rr, Wr) {
+            var or;
+            if (this.linkedFlag = (lZ(rr) ? Ex(rr.sessionRecording) ? null === (or = rr.sessionRecording) || void 0 === or ? void 0 : or.linkedFlag : null : null == rr ? void 0 : rr.linkedFlag) || null, !zx(this.linkedFlag) && !this.linkedFlagSeen) {
+              const rr = Nx(this.linkedFlag) ? this.linkedFlag : this.linkedFlag.flag,
+                or = Nx(this.linkedFlag) ? null : this.linkedFlag.variant;
+              this.J = this._instance.onFeatureFlags(((mr, xr) => {
+                let Vr = !1;
+                if (Ex(xr) && rr in xr) {
+                  const Wr = xr[rr];
+                  Vr = px(Wr) ? !0 === Wr : or ? Wr === or : !!Wr
                 }
-                const Es = cs && !this.linkedFlagSeen;
-                this.linkedFlagSeen = cs, Es && ws(ss, Gs)
+                const Zr = Vr && !this.linkedFlagSeen;
+                this.linkedFlagSeen = Vr, Zr && Wr(rr, or)
               }))
             }
           }
-          onRemoteConfig(ss, ws) {
-            this.onConfig(ss, ws)
+          onRemoteConfig(rr, Wr) {
+            this.onConfig(rr, Wr)
           }
           stop() {
             this.J()
           }
         },
-        zE = class {
-          constructor(ss, ws) {
-            this._instance = ss, this.K = [], this.V = ws
+        aZ = class {
+          constructor(rr, Wr) {
+            this._instance = rr, this.K = [], this.V = Wr
           }
-          onConfig(ss) {
-            var ws;
-            this.K = (DE(ss) ? Pn(ss.sessionRecording) ? null === (ws = ss.sessionRecording) || void 0 === ws ? void 0 : ws.eventTriggers : [] : null == ss ? void 0 : ss.eventTriggers) || []
+          onConfig(rr) {
+            var Wr;
+            this.K = (lZ(rr) ? Ex(rr.sessionRecording) ? null === (Wr = rr.sessionRecording) || void 0 === Wr ? void 0 : Wr.eventTriggers : [] : null == rr ? void 0 : rr.eventTriggers) || []
           }
-          onRemoteConfig(ss) {
-            this.onConfig(ss)
+          onRemoteConfig(rr) {
+            this.onConfig(rr)
           }
-          X(ss) {
-            return QE(this._instance, this.K.length, this.V, Xc, Nc, ss)
+          X(rr) {
+            return NZ(this._instance, this.K.length, this.V, TV, uV, rr)
           }
-          triggerStatus(ss) {
-            const ws = this.triggerStatusNoSideEffects(ss);
+          triggerStatus(rr) {
+            const Wr = this.triggerStatusNoSideEffects(rr);
             return this._instance.register_for_session({
-              [ic]: ws
-            }), ws
+              [yV]: Wr
+            }), Wr
           }
-          triggerStatusNoSideEffects(ss) {
-            return this.X(ss)
+          triggerStatusNoSideEffects(rr) {
+            return this.X(rr)
           }
-          checkEventTriggerConditions(ss, ws, Gs) {
+          checkEventTriggerConditions(rr, Wr, or) {
             if (0 === this.K.length) return;
-            const us = this.X(Gs) === xE,
-              ns = this.K.includes(ss);
-            !us && ns && ws("event", ss)
+            const mr = this.X(or) === SZ,
+              xr = this.K.includes(rr);
+            !mr && xr && Wr("event", rr)
           }
           stop() {}
         },
-        OE = class {
-          constructor(ss, ws, Gs) {
-            if (this._instance = ss, this.group = ws, this.Y = new yE(ss, ws.id), this.tt = new zE(ss, ws.id), this.et = new FE(ss), ws.conditions.events && ws.conditions.events.length > 0 || ws.conditions.urls && ws.conditions.urls.length > 0 || ws.conditions.flag) {
-              const ss = (ws.conditions.events || []).map((ss => ss.name)),
-                us = {
-                  urlTriggers: ws.conditions.urls || [],
-                  eventTriggers: ss,
-                  linkedFlag: ws.conditions.flag || null,
+        CZ = class {
+          constructor(rr, Wr, or) {
+            if (this._instance = rr, this.group = Wr, this.Y = new QZ(rr, Wr.id), this.tt = new aZ(rr, Wr.id), this.et = new FZ(rr), Wr.conditions.events && Wr.conditions.events.length > 0 || Wr.conditions.urls && Wr.conditions.urls.length > 0 || Wr.conditions.flag) {
+              const rr = (Wr.conditions.events || []).map((rr => rr.name)),
+                mr = {
+                  urlTriggers: Wr.conditions.urls || [],
+                  eventTriggers: rr,
+                  linkedFlag: Wr.conditions.flag || null,
                   urlBlocklist: []
                 };
-              this.Y.onConfig(us), this.tt.onConfig(us), this.et.onConfig(us, Gs);
-              const ns = [this.tt, this.Y, this.et];
-              this.nt = "any" === ws.conditions.matchType ? new mE(ns) : new gE(ns)
-            } else this.nt = new rE
+              this.Y.onConfig(mr), this.tt.onConfig(mr), this.et.onConfig(mr, or);
+              const xr = [this.tt, this.Y, this.et];
+              this.nt = "any" === Wr.conditions.matchType ? new pZ(xr) : new KZ(xr)
+            } else this.nt = new LZ
           }
-          triggerStatus(ss) {
-            return this.nt.triggerStatus(ss)
+          triggerStatus(rr) {
+            return this.nt.triggerStatus(rr)
           }
-          triggerStatusNoSideEffects(ss) {
-            return this.nt.triggerStatusNoSideEffects(ss)
+          triggerStatusNoSideEffects(rr) {
+            return this.nt.triggerStatusNoSideEffects(rr)
           }
-          getPendingTriggerConditions(ss) {
-            return "trigger_pending" !== this.triggerStatusNoSideEffects(ss) ? [] : [{
+          getPendingTriggerConditions(rr) {
+            return "trigger_pending" !== this.triggerStatusNoSideEffects(rr) ? [] : [{
               label: "URL condition not matched",
-              status: this.Y.triggerStatusNoSideEffects(ss)
+              status: this.Y.triggerStatusNoSideEffects(rr)
             }, {
               label: "event condition not matched",
-              status: this.tt.triggerStatusNoSideEffects(ss)
+              status: this.tt.triggerStatusNoSideEffects(rr)
             }, {
               label: "linked flag condition not matched",
               status: this.et.triggerStatusNoSideEffects()
-            }].filter((ss => {
+            }].filter((rr => {
               let {
-                status: ws
-              } = ss;
-              return ws === qE
-            })).map((ss => {
+                status: Wr
+              } = rr;
+              return Wr === EZ
+            })).map((rr => {
               let {
-                label: ws
-              } = ss;
-              return ws
+                label: Wr
+              } = rr;
+              return Wr
             }))
           }
-          checkEventTriggerConditions(ss, ws, Gs) {
-            this.tt.checkEventTriggerConditions(ss, ws, Gs)
+          checkEventTriggerConditions(rr, Wr, or) {
+            this.tt.checkEventTriggerConditions(rr, Wr, or)
           }
-          checkUrlTriggerConditions(ss, ws, Gs, us) {
-            this.Y.checkUrlTriggerConditions(ss, ws, Gs, us)
+          checkUrlTriggerConditions(rr, Wr, or, mr) {
+            this.Y.checkUrlTriggerConditions(rr, Wr, or, mr)
           }
-          activateTrigger(ss, ws) {
-            var Gs;
-            const us = "url" === ss ? Ac + this.group.id : Xc + this.group.id;
-            null === (Gs = this._instance.persistence) || void 0 === Gs || Gs.register({
-              [us]: ws
+          activateTrigger(rr, Wr) {
+            var or;
+            const mr = "url" === rr ? YV + this.group.id : TV + this.group.id;
+            null === (or = this._instance.persistence) || void 0 === or || or.register({
+              [mr]: Wr
             })
           }
           stop() {
@@ -6371,368 +6371,368 @@ export const modules = {
           }
         };
 
-      function IE(ss) {
-        if (ss.rrwebError) return PE;
-        if (!ss.receivedFlags) return ZE;
-        if (!ss.isRecordingEnabled) return jE;
-        if (ss.urlTriggerMatching.urlBlocked) return UE;
-        const ws = !0 === ss.isSampled,
-          Gs = new mE([ss.eventTriggerMatching, ss.urlTriggerMatching, ss.linkedFlagMatching]).triggerStatus(ss.sessionId);
-        return ws ? bE : "trigger_activated" === Gs ? oE : "trigger_pending" === Gs ? ZE : !1 === ss.isSampled ? jE : oE
+      function AZ(rr) {
+        if (rr.rrwebError) return nZ;
+        if (!rr.receivedFlags) return gZ;
+        if (!rr.isRecordingEnabled) return ZZ;
+        if (rr.urlTriggerMatching.urlBlocked) return XZ;
+        const Wr = !0 === rr.isSampled,
+          or = new pZ([rr.eventTriggerMatching, rr.urlTriggerMatching, rr.linkedFlagMatching]).triggerStatus(rr.sessionId);
+        return Wr ? dZ : "trigger_activated" === or ? RZ : "trigger_pending" === or ? gZ : !1 === rr.isSampled ? ZZ : RZ
       }
 
-      function eE(ss) {
-        if (ss.rrwebError) return PE;
-        if (!ss.receivedFlags) return ZE;
-        if (!ss.isRecordingEnabled) return jE;
-        if (ss.urlTriggerMatching.urlBlocked) return UE;
-        const ws = new gE([ss.eventTriggerMatching, ss.urlTriggerMatching, ss.linkedFlagMatching]).triggerStatus(ss.sessionId),
-          Gs = ws !== kE,
-          us = Cn(ss.isSampled);
-        return Gs && "trigger_pending" === ws ? ZE : Gs && "trigger_disabled" === ws || us && !ss.isSampled ? jE : !0 === ss.isSampled ? bE : oE
+      function fZ(rr) {
+        if (rr.rrwebError) return nZ;
+        if (!rr.receivedFlags) return gZ;
+        if (!rr.isRecordingEnabled) return ZZ;
+        if (rr.urlTriggerMatching.urlBlocked) return XZ;
+        const Wr = new KZ([rr.eventTriggerMatching, rr.urlTriggerMatching, rr.linkedFlagMatching]).triggerStatus(rr.sessionId),
+          or = Wr !== BZ,
+          mr = px(rr.isSampled);
+        return or && "trigger_pending" === Wr ? gZ : or && "trigger_disabled" === Wr || mr && !rr.isSampled ? ZZ : !0 === rr.isSampled ? dZ : RZ
       }
 
-      function BE() {
-        const ss = [];
-        return function(ws, Gs) {
-          if (Pn(Gs) || Zn(Gs)) {
-            for (; ss.length > 0 && ss[ss.length - 1] !== this;) ss.pop();
-            return ss.includes(Gs) ? "[Circular]" : (ss.push(Gs), Gs)
+      function wZ() {
+        const rr = [];
+        return function(Wr, or) {
+          if (Ex(or) || nx(or)) {
+            for (; rr.length > 0 && rr[rr.length - 1] !== this;) rr.pop();
+            return rr.includes(or) ? "[Circular]" : (rr.push(or), or)
           }
-          return Gs
+          return or
         }
       }
 
-      function HE(ss) {
+      function OZ(rr) {
         try {
-          const ws = JSON.stringify(ss, BE());
-          return ws ? new Blob([ws]).size : 0
-        } catch (ss) {
+          const Wr = JSON.stringify(rr, wZ());
+          return Wr ? new Blob([Wr]).size : 0
+        } catch (rr) {
           return -1
         }
       }
 
-      function TE(ss) {
-        if (kn(ss)) return 4;
-        if (xn(ss)) return 0;
-        switch (typeof ss) {
+      function kZ(rr) {
+        if (Ux(rr)) return 4;
+        if (Bx(rr)) return 0;
+        switch (typeof rr) {
           case "string":
-            return ss.length + 2;
+            return rr.length + 2;
           case "number":
-            return String(ss).length;
+            return String(rr).length;
           case "boolean":
-            return ss ? 4 : 5;
+            return rr ? 4 : 5;
           case "object": {
-            if (Zn(ss)) {
-              let ws = 2;
-              for (let Gs = 0; ss.length > Gs; Gs++) {
-                Gs > 0 && (ws += 1);
-                const us = ss[Gs];
-                ws += xn(us) || kn(us) ? 4 : TE(us)
+            if (nx(rr)) {
+              let Wr = 2;
+              for (let or = 0; rr.length > or; or++) {
+                or > 0 && (Wr += 1);
+                const mr = rr[or];
+                Wr += Bx(mr) || Ux(mr) ? 4 : kZ(mr)
               }
-              return ws
+              return Wr
             }
-            const ws = ss;
-            let Gs = 2,
-              us = !0;
-            for (const ss in ws) {
-              if (!{}.hasOwnProperty.call(ws, ss)) continue;
-              const ns = ws[ss];
-              xn(ns) || (us || (Gs += 1), us = !1, Gs += ss.length + 3 + TE(ns))
+            const Wr = rr;
+            let or = 2,
+              mr = !0;
+            for (const rr in Wr) {
+              if (!{}.hasOwnProperty.call(Wr, rr)) continue;
+              const xr = Wr[rr];
+              Bx(xr) || (mr || (or += 1), mr = !1, or += rr.length + 3 + kZ(xr))
             }
-            return Gs
+            return or
           }
           default:
             return 0
         }
       }
 
-      function hE(ss) {
-        let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 6606028.8;
-        if (ss.size >= ws && ss.data.length > 1) {
-          const ws = Math.floor(ss.data.length / 2),
-            Gs = ss.sizes.slice(0, ws),
-            us = ss.sizes.slice(ws);
-          return [hE({
-            size: Gs.reduce(((ss, ws) => ss + ws), 0),
-            data: ss.data.slice(0, ws),
-            sizes: Gs,
-            sessionId: ss.sessionId,
-            windowId: ss.windowId
-          }), hE({
-            size: us.reduce(((ss, ws) => ss + ws), 0),
-            data: ss.data.slice(ws),
-            sizes: us,
-            sessionId: ss.sessionId,
-            windowId: ss.windowId
-          })].flatMap((ss => ss))
+      function hZ(rr) {
+        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 6606028.8;
+        if (rr.size >= Wr && rr.data.length > 1) {
+          const Wr = Math.floor(rr.data.length / 2),
+            or = rr.sizes.slice(0, Wr),
+            mr = rr.sizes.slice(Wr);
+          return [hZ({
+            size: or.reduce(((rr, Wr) => rr + Wr), 0),
+            data: rr.data.slice(0, Wr),
+            sizes: or,
+            sessionId: rr.sessionId,
+            windowId: rr.windowId
+          }), hZ({
+            size: mr.reduce(((rr, Wr) => rr + Wr), 0),
+            data: rr.data.slice(Wr),
+            sizes: mr,
+            sessionId: rr.sessionId,
+            windowId: rr.windowId
+          })].flatMap((rr => rr))
         }
-        return [ss]
+        return [rr]
       }
-      var SE = Uint8Array,
-        tE = Uint16Array,
-        RE = Uint32Array,
-        WE = new SE([0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5, 0, 0, 0, 0]),
-        VE = new SE([0, 0, 0, 0, 1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 9, 10, 10, 11, 11, 12, 12, 13, 13, 0, 0]),
-        LE = new SE([16, 17, 18, 0, 8, 7, 9, 6, 10, 5, 11, 4, 12, 3, 13, 2, 14, 1, 15]),
-        pE = function(ss, ws) {
-          for (var Gs = new tE(31), us = 0; 31 > us; ++us) Gs[us] = ws += 1 << ss[us - 1];
-          var ns = new RE(Gs[30]);
-          for (us = 1; 30 > us; ++us)
-            for (var cs = Gs[us]; Gs[us + 1] > cs; ++cs) ns[cs] = cs - Gs[us] << 5 | us;
-          return [Gs, ns]
+      var cZ = Uint8Array,
+        bZ = Uint16Array,
+        GZ = Uint32Array,
+        tZ = new cZ([0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5, 0, 0, 0, 0]),
+        eZ = new cZ([0, 0, 0, 0, 1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 9, 10, 10, 11, 11, 12, 12, 13, 13, 0, 0]),
+        IZ = new cZ([16, 17, 18, 0, 8, 7, 9, 6, 10, 5, 11, 4, 12, 3, 13, 2, 14, 1, 15]),
+        vZ = function(rr, Wr) {
+          for (var or = new bZ(31), mr = 0; 31 > mr; ++mr) or[mr] = Wr += 1 << rr[mr - 1];
+          var xr = new GZ(or[30]);
+          for (mr = 1; 30 > mr; ++mr)
+            for (var Vr = or[mr]; or[mr + 1] > Vr; ++Vr) xr[Vr] = Vr - or[mr] << 5 | mr;
+          return [or, xr]
         },
-        vE = pE(WE, 2),
-        YE = vE[1];
-      vE[0][28] = 258, YE[258] = 28;
-      for (var aE = pE(VE, 0)[1], fE = new tE(32768), NE = 0; 32768 > NE; ++NE) {
-        var XE = (43690 & NE) >>> 1 | (21845 & NE) << 1;
-        fE[NE] = ((65280 & (XE = (61680 & (XE = (52428 & XE) >>> 2 | (13107 & XE) << 2)) >>> 4 | (3855 & XE) << 4)) >>> 8 | (255 & XE) << 8) >>> 1
+        MZ = vZ(tZ, 2),
+        JZ = MZ[1];
+      MZ[0][28] = 258, JZ[258] = 28;
+      for (var qZ = vZ(eZ, 0)[1], HZ = new bZ(32768), uZ = 0; 32768 > uZ; ++uZ) {
+        var TZ = (43690 & uZ) >>> 1 | (21845 & uZ) << 1;
+        HZ[uZ] = ((65280 & (TZ = (61680 & (TZ = (52428 & TZ) >>> 2 | (13107 & TZ) << 2)) >>> 4 | (3855 & TZ) << 4)) >>> 8 | (255 & TZ) << 8) >>> 1
       }
-      var AE = function(ss, ws, Gs) {
-          for (var us = ss.length, ns = 0, cs = new tE(ws); us > ns; ++ns) ++cs[ss[ns] - 1];
-          var Es, Ks = new tE(ws);
-          for (ns = 0; ws > ns; ++ns) Ks[ns] = Ks[ns - 1] + cs[ns - 1] << 1;
-          if (Gs) {
-            Es = new tE(1 << ws);
-            var bs = 15 - ws;
-            for (ns = 0; us > ns; ++ns)
-              if (ss[ns])
-                for (var os = ns << 4 | ss[ns], Zs = ws - ss[ns], Us = Ks[ss[ns] - 1]++ << Zs, Ps = Us | (1 << Zs) - 1; Ps >= Us; ++Us) Es[fE[Us] >>> bs] = os
+      var YZ = function(rr, Wr, or) {
+          for (var mr = rr.length, xr = 0, Vr = new bZ(Wr); mr > xr; ++xr) ++Vr[rr[xr] - 1];
+          var Zr, dr = new bZ(Wr);
+          for (xr = 0; Wr > xr; ++xr) dr[xr] = dr[xr - 1] + Vr[xr - 1] << 1;
+          if (or) {
+            Zr = new bZ(1 << Wr);
+            var Rr = 15 - Wr;
+            for (xr = 0; mr > xr; ++xr)
+              if (rr[xr])
+                for (var gr = xr << 4 | rr[xr], Xr = Wr - rr[xr], nr = dr[rr[xr] - 1]++ << Xr, Sr = nr | (1 << Xr) - 1; Sr >= nr; ++nr) Zr[HZ[nr] >>> Rr] = gr
           } else
-            for (Es = new tE(us), ns = 0; us > ns; ++ns) Es[ns] = fE[Ks[ss[ns] - 1]++] >>> 15 - ss[ns];
-          return Es
+            for (Zr = new bZ(mr), xr = 0; mr > xr; ++xr) Zr[xr] = HZ[dr[rr[xr] - 1]++] >>> 15 - rr[xr];
+          return Zr
         },
-        dE = new SE(288);
-      for (NE = 0; 144 > NE; ++NE) dE[NE] = 8;
-      for (NE = 144; 256 > NE; ++NE) dE[NE] = 9;
-      for (NE = 256; 280 > NE; ++NE) dE[NE] = 7;
-      for (NE = 280; 288 > NE; ++NE) dE[NE] = 8;
-      var iE = new SE(32);
-      for (NE = 0; 32 > NE; ++NE) iE[NE] = 5;
-      var sJ = AE(dE, 9, 0),
-        wJ = AE(iE, 5, 0),
-        GJ = function(ss) {
-          return (ss / 8 | 0) + (7 & ss && 1)
+        sZ = new cZ(288);
+      for (uZ = 0; 144 > uZ; ++uZ) sZ[uZ] = 8;
+      for (uZ = 144; 256 > uZ; ++uZ) sZ[uZ] = 9;
+      for (uZ = 256; 280 > uZ; ++uZ) sZ[uZ] = 7;
+      for (uZ = 280; 288 > uZ; ++uZ) sZ[uZ] = 8;
+      var yZ = new cZ(32);
+      for (uZ = 0; 32 > uZ; ++uZ) yZ[uZ] = 5;
+      var iZ = YZ(sZ, 9, 0),
+        PZ = YZ(yZ, 5, 0),
+        jZ = function(rr) {
+          return (rr / 8 | 0) + (7 & rr && 1)
         },
-        uJ = function(ss, ws, Gs) {
-          (null == ws || 0 > ws) && (ws = 0), (null == Gs || Gs > ss.length) && (Gs = ss.length);
-          var us = new(ss instanceof tE ? tE : ss instanceof RE ? RE : SE)(Gs - ws);
-          return us.set(ss.subarray(ws, Gs)), us
+        rd = function(rr, Wr, or) {
+          (null == Wr || 0 > Wr) && (Wr = 0), (null == or || or > rr.length) && (or = rr.length);
+          var mr = new(rr instanceof bZ ? bZ : rr instanceof GZ ? GZ : cZ)(or - Wr);
+          return mr.set(rr.subarray(Wr, or)), mr
         },
-        nJ = function(ss, ws, Gs) {
-          var us = ws / 8 | 0;
-          ss[us] |= Gs <<= 7 & ws, ss[us + 1] |= Gs >>> 8
+        Wd = function(rr, Wr, or) {
+          var mr = Wr / 8 | 0;
+          rr[mr] |= or <<= 7 & Wr, rr[mr + 1] |= or >>> 8
         },
-        cJ = function(ss, ws, Gs) {
-          var us = ws / 8 | 0;
-          ss[us] |= Gs <<= 7 & ws, ss[us + 1] |= Gs >>> 8, ss[us + 2] |= Gs >>> 16
+        od = function(rr, Wr, or) {
+          var mr = Wr / 8 | 0;
+          rr[mr] |= or <<= 7 & Wr, rr[mr + 1] |= or >>> 8, rr[mr + 2] |= or >>> 16
         },
-        EJ = function(ss, ws) {
-          for (var Gs = [], us = 0; ss.length > us; ++us) ss[us] && Gs.push({
-            s: us,
-            f: ss[us]
+        md = function(rr, Wr) {
+          for (var or = [], mr = 0; rr.length > mr; ++mr) rr[mr] && or.push({
+            s: mr,
+            f: rr[mr]
           });
-          var ns = Gs.length,
-            cs = Gs.slice();
-          if (!ns) return [new SE(0), 0];
-          if (1 == ns) {
-            var Es = new SE(Gs[0].s + 1);
-            return Es[Gs[0].s] = 1, [Es, 1]
+          var xr = or.length,
+            Vr = or.slice();
+          if (!xr) return [new cZ(0), 0];
+          if (1 == xr) {
+            var Zr = new cZ(or[0].s + 1);
+            return Zr[or[0].s] = 1, [Zr, 1]
           }
-          Gs.sort((function(ss, ws) {
-            return ss.f - ws.f
-          })), Gs.push({
+          or.sort((function(rr, Wr) {
+            return rr.f - Wr.f
+          })), or.push({
             s: -1,
             f: 25001
           });
-          var Ks = Gs[0],
-            bs = Gs[1],
-            os = 0,
-            Zs = 1,
-            Us = 2;
-          for (Gs[0] = {
+          var dr = or[0],
+            Rr = or[1],
+            gr = 0,
+            Xr = 1,
+            nr = 2;
+          for (or[0] = {
               s: -1,
-              f: Ks.f + bs.f,
-              l: Ks,
-              r: bs
-            }; Zs != ns - 1;) Ks = Gs[Gs[Us].f > Gs[os].f ? os++ : Us++], bs = Gs[os != Zs && Gs[Us].f > Gs[os].f ? os++ : Us++], Gs[Zs++] = {
+              f: dr.f + Rr.f,
+              l: dr,
+              r: Rr
+            }; Xr != xr - 1;) dr = or[or[nr].f > or[gr].f ? gr++ : nr++], Rr = or[gr != Xr && or[nr].f > or[gr].f ? gr++ : nr++], or[Xr++] = {
             s: -1,
-            f: Ks.f + bs.f,
-            l: Ks,
-            r: bs
+            f: dr.f + Rr.f,
+            l: dr,
+            r: Rr
           };
-          var Ps = cs[0].s;
-          for (us = 1; ns > us; ++us) cs[us].s > Ps && (Ps = cs[us].s);
-          var xs = new tE(Ps + 1),
-            qs = JJ(Gs[Zs - 1], xs, 0);
-          if (qs > ws) {
-            us = 0;
-            var ks = 0,
-              Qs = qs - ws,
-              Ms = 1 << Qs;
-            for (cs.sort((function(ss, ws) {
-                return xs[ws.s] - xs[ss.s] || ss.f - ws.f
-              })); ns > us; ++us) {
-              var ls = cs[us].s;
-              if (ws >= xs[ls]) break;
-              ks += Ms - (1 << qs - xs[ls]), xs[ls] = ws
+          var Sr = Vr[0].s;
+          for (mr = 1; xr > mr; ++mr) Vr[mr].s > Sr && (Sr = Vr[mr].s);
+          var Er = new bZ(Sr + 1),
+            Br = xd(or[Xr - 1], Er, 0);
+          if (Br > Wr) {
+            mr = 0;
+            var Nr = 0,
+              Ur = Br - Wr,
+              zr = 1 << Ur;
+            for (Vr.sort((function(rr, Wr) {
+                return Er[Wr.s] - Er[rr.s] || rr.f - Wr.f
+              })); xr > mr; ++mr) {
+              var Dr = Vr[mr].s;
+              if (Wr >= Er[Dr]) break;
+              Nr += zr - (1 << Br - Er[Dr]), Er[Dr] = Wr
             }
-            for (ks >>>= Qs; ks > 0;) {
-              var Cs = cs[us].s;
-              ws > xs[Cs] ? ks -= 1 << ws - xs[Cs]++ - 1 : ++us
+            for (Nr >>>= Ur; Nr > 0;) {
+              var pr = Vr[mr].s;
+              Wr > Er[pr] ? Nr -= 1 << Wr - Er[pr]++ - 1 : ++mr
             }
-            for (; us >= 0 && ks; --us) {
-              var ms = cs[us].s;
-              xs[ms] == ws && (--xs[ms], ++ks)
+            for (; mr >= 0 && Nr; --mr) {
+              var Kr = Vr[mr].s;
+              Er[Kr] == Wr && (--Er[Kr], ++Nr)
             }
-            qs = ws
+            Br = Wr
           }
-          return [new SE(xs), qs]
+          return [new cZ(Er), Br]
         },
-        JJ = function(ss, ws, Gs) {
-          return -1 == ss.s ? Math.max(JJ(ss.l, ws, Gs + 1), JJ(ss.r, ws, Gs + 1)) : ws[ss.s] = Gs
+        xd = function(rr, Wr, or) {
+          return -1 == rr.s ? Math.max(xd(rr.l, Wr, or + 1), xd(rr.r, Wr, or + 1)) : Wr[rr.s] = or
         },
-        KJ = function(ss) {
-          for (var ws = ss.length; ws && !ss[--ws];);
-          for (var Gs = new tE(++ws), us = 0, ns = ss[0], cs = 1, Es = function(ss) {
-              Gs[us++] = ss
-            }, Ks = 1; ws >= Ks; ++Ks)
-            if (ss[Ks] == ns && Ks != ws) ++cs;
+        Vd = function(rr) {
+          for (var Wr = rr.length; Wr && !rr[--Wr];);
+          for (var or = new bZ(++Wr), mr = 0, xr = rr[0], Vr = 1, Zr = function(rr) {
+              or[mr++] = rr
+            }, dr = 1; Wr >= dr; ++dr)
+            if (rr[dr] == xr && dr != Wr) ++Vr;
             else {
-              if (!ns && cs > 2) {
-                for (; cs > 138; cs -= 138) Es(32754);
-                cs > 2 && (Es(cs > 10 ? cs - 11 << 5 | 28690 : cs - 3 << 5 | 12305), cs = 0)
-              } else if (cs > 3) {
-                for (Es(ns), --cs; cs > 6; cs -= 6) Es(8304);
-                cs > 2 && (Es(cs - 3 << 5 | 8208), cs = 0)
+              if (!xr && Vr > 2) {
+                for (; Vr > 138; Vr -= 138) Zr(32754);
+                Vr > 2 && (Zr(Vr > 10 ? Vr - 11 << 5 | 28690 : Vr - 3 << 5 | 12305), Vr = 0)
+              } else if (Vr > 3) {
+                for (Zr(xr), --Vr; Vr > 6; Vr -= 6) Zr(8304);
+                Vr > 2 && (Zr(Vr - 3 << 5 | 8208), Vr = 0)
               }
-              for (; cs--;) Es(ns);
-              cs = 1, ns = ss[Ks]
-            } return [Gs.subarray(0, us), ws]
+              for (; Vr--;) Zr(xr);
+              Vr = 1, xr = rr[dr]
+            } return [or.subarray(0, mr), Wr]
         },
-        jJ = function(ss, ws) {
-          for (var Gs = 0, us = 0; ws.length > us; ++us) Gs += ss[us] * ws[us];
-          return Gs
+        Zd = function(rr, Wr) {
+          for (var or = 0, mr = 0; Wr.length > mr; ++mr) or += rr[mr] * Wr[mr];
+          return or
         },
-        bJ = function(ss, ws, Gs) {
-          var us = Gs.length,
-            ns = GJ(ws + 2);
-          ss[ns] = 255 & us, ss[ns + 1] = us >>> 8, ss[ns + 2] = 255 ^ ss[ns], ss[ns + 3] = 255 ^ ss[ns + 1];
-          for (var cs = 0; us > cs; ++cs) ss[ns + cs + 4] = Gs[cs];
-          return 8 * (ns + 4 + us)
+        dd = function(rr, Wr, or) {
+          var mr = or.length,
+            xr = jZ(Wr + 2);
+          rr[xr] = 255 & mr, rr[xr + 1] = mr >>> 8, rr[xr + 2] = 255 ^ rr[xr], rr[xr + 3] = 255 ^ rr[xr + 1];
+          for (var Vr = 0; mr > Vr; ++Vr) rr[xr + Vr + 4] = or[Vr];
+          return 8 * (xr + 4 + mr)
         },
-        oJ = function(ss, ws, Gs, us, ns, cs, Es, Ks, bs, os, Zs) {
-          nJ(ws, Zs++, Gs), ++ns[256];
-          for (var Us = EJ(ns, 15), Ps = Us[0], xs = Us[1], qs = EJ(cs, 15), ks = qs[0], Qs = qs[1], Ms = KJ(Ps), ls = Ms[0], Cs = Ms[1], ms = KJ(ks), gs = ms[0], rs = ms[1], Ds = new tE(19), ys = 0; ls.length > ys; ++ys) Ds[31 & ls[ys]]++;
-          for (ys = 0; gs.length > ys; ++ys) Ds[31 & gs[ys]]++;
-          for (var Fs = EJ(Ds, 7), zs = Fs[0], Os = Fs[1], Is = 19; Is > 4 && !zs[LE[Is - 1]]; --Is);
-          var es, Bs, Hs, Ts, hs = os + 5 << 3,
-            Ss = jJ(ns, dE) + jJ(cs, iE) + Es,
-            ts = jJ(ns, Ps) + jJ(cs, ks) + Es + 14 + 3 * Is + jJ(Ds, zs) + (2 * Ds[16] + 3 * Ds[17] + 7 * Ds[18]);
-          if (Ss >= hs && ts >= hs) return bJ(ws, Zs, ss.subarray(bs, bs + os));
-          if (nJ(ws, Zs, 1 + (Ss > ts)), Zs += 2, Ss > ts) {
-            es = AE(Ps, xs, 0), Bs = Ps, Hs = AE(ks, Qs, 0), Ts = ks;
-            var Rs = AE(zs, Os, 0);
-            for (nJ(ws, Zs, Cs - 257), nJ(ws, Zs + 5, rs - 1), nJ(ws, Zs + 10, Is - 4), Zs += 14, ys = 0; Is > ys; ++ys) nJ(ws, Zs + 3 * ys, zs[LE[ys]]);
-            Zs += 3 * Is;
-            for (var Ws = [ls, gs], Vs = 0; 2 > Vs; ++Vs) {
-              var Ls = Ws[Vs];
-              for (ys = 0; Ls.length > ys; ++ys) nJ(ws, Zs, Rs[ps = 31 & Ls[ys]]), Zs += zs[ps], ps > 15 && (nJ(ws, Zs, Ls[ys] >>> 5 & 127), Zs += Ls[ys] >>> 12)
+        Rd = function(rr, Wr, or, mr, xr, Vr, Zr, dr, Rr, gr, Xr) {
+          Wd(Wr, Xr++, or), ++xr[256];
+          for (var nr = md(xr, 15), Sr = nr[0], Er = nr[1], Br = md(Vr, 15), Nr = Br[0], Ur = Br[1], zr = Vd(Sr), Dr = zr[0], pr = zr[1], Kr = Vd(Nr), Lr = Kr[0], lr = Kr[1], Qr = new bZ(19), Fr = 0; Dr.length > Fr; ++Fr) Qr[31 & Dr[Fr]]++;
+          for (Fr = 0; Lr.length > Fr; ++Fr) Qr[31 & Lr[Fr]]++;
+          for (var ar = md(Qr, 7), Cr = ar[0], Ar = ar[1], fr = 19; fr > 4 && !Cr[IZ[fr - 1]]; --fr);
+          var wr, Or, kr, hr, cr = gr + 5 << 3,
+            br = Zd(xr, sZ) + Zd(Vr, yZ) + Zr,
+            Gr = Zd(xr, Sr) + Zd(Vr, Nr) + Zr + 14 + 3 * fr + Zd(Qr, Cr) + (2 * Qr[16] + 3 * Qr[17] + 7 * Qr[18]);
+          if (br >= cr && Gr >= cr) return dd(Wr, Xr, rr.subarray(Rr, Rr + gr));
+          if (Wd(Wr, Xr, 1 + (br > Gr)), Xr += 2, br > Gr) {
+            wr = YZ(Sr, Er, 0), Or = Sr, kr = YZ(Nr, Ur, 0), hr = Nr;
+            var tr = YZ(Cr, Ar, 0);
+            for (Wd(Wr, Xr, pr - 257), Wd(Wr, Xr + 5, lr - 1), Wd(Wr, Xr + 10, fr - 4), Xr += 14, Fr = 0; fr > Fr; ++Fr) Wd(Wr, Xr + 3 * Fr, Cr[IZ[Fr]]);
+            Xr += 3 * fr;
+            for (var er = [Dr, Lr], Ir = 0; 2 > Ir; ++Ir) {
+              var vr = er[Ir];
+              for (Fr = 0; vr.length > Fr; ++Fr) Wd(Wr, Xr, tr[Mr = 31 & vr[Fr]]), Xr += Cr[Mr], Mr > 15 && (Wd(Wr, Xr, vr[Fr] >>> 5 & 127), Xr += vr[Fr] >>> 12)
             }
-          } else es = sJ, Bs = dE, Hs = wJ, Ts = iE;
-          for (ys = 0; Ks > ys; ++ys)
-            if (us[ys] > 255) {
-              var ps;
-              cJ(ws, Zs, es[257 + (ps = us[ys] >>> 18 & 31)]), Zs += Bs[ps + 257], ps > 7 && (nJ(ws, Zs, us[ys] >>> 23 & 31), Zs += WE[ps]);
-              var vs = 31 & us[ys];
-              cJ(ws, Zs, Hs[vs]), Zs += Ts[vs], vs > 3 && (cJ(ws, Zs, us[ys] >>> 5 & 8191), Zs += VE[vs])
-            } else cJ(ws, Zs, es[us[ys]]), Zs += Bs[us[ys]];
-          return cJ(ws, Zs, es[256]), Zs + Bs[256]
+          } else wr = iZ, Or = sZ, kr = PZ, hr = yZ;
+          for (Fr = 0; dr > Fr; ++Fr)
+            if (mr[Fr] > 255) {
+              var Mr;
+              od(Wr, Xr, wr[257 + (Mr = mr[Fr] >>> 18 & 31)]), Xr += Or[Mr + 257], Mr > 7 && (Wd(Wr, Xr, mr[Fr] >>> 23 & 31), Xr += tZ[Mr]);
+              var Jr = 31 & mr[Fr];
+              od(Wr, Xr, kr[Jr]), Xr += hr[Jr], Jr > 3 && (od(Wr, Xr, mr[Fr] >>> 5 & 8191), Xr += eZ[Jr])
+            } else od(Wr, Xr, wr[mr[Fr]]), Xr += Or[mr[Fr]];
+          return od(Wr, Xr, wr[256]), Xr + Or[256]
         },
-        ZJ = new RE([65540, 131080, 131088, 131104, 262176, 1048704, 1048832, 2114560, 2117632]),
-        UJ = (new SE(0), function() {
-          for (var ss = new RE(256), ws = 0; 256 > ws; ++ws) {
-            for (var Gs = ws, us = 9; --us;) Gs = (1 & Gs && 3988292384) ^ Gs >>> 1;
-            ss[ws] = Gs
+        gd = new GZ([65540, 131080, 131088, 131104, 262176, 1048704, 1048832, 2114560, 2117632]),
+        Xd = (new cZ(0), function() {
+          for (var rr = new GZ(256), Wr = 0; 256 > Wr; ++Wr) {
+            for (var or = Wr, mr = 9; --mr;) or = (1 & or && 3988292384) ^ or >>> 1;
+            rr[Wr] = or
           }
-          return ss
+          return rr
         }()),
-        PJ = function(ss, ws, Gs) {
-          for (; Gs; ++ws) ss[ws] = Gs, Gs >>>= 8
+        nd = function(rr, Wr, or) {
+          for (; or; ++Wr) rr[Wr] = or, or >>>= 8
         };
 
-      function xJ(ss, ws) {
-        var Gs = "";
-        if (!ws && "undefined" != typeof TextDecoder) return (new TextDecoder).decode(ss);
-        for (var us = 0; ss.length > us;) {
-          var ns = ss[us++];
-          128 > ns || ws ? Gs += String.fromCharCode(ns) : 224 > ns ? Gs += String.fromCharCode((31 & ns) << 6 | 63 & ss[us++]) : 240 > ns ? Gs += String.fromCharCode((15 & ns) << 12 | (63 & ss[us++]) << 6 | 63 & ss[us++]) : (ns = ((15 & ns) << 18 | (63 & ss[us++]) << 12 | (63 & ss[us++]) << 6 | 63 & ss[us++]) - 65536, Gs += String.fromCharCode(55296 | ns >> 10, 56320 | 1023 & ns))
+      function Sd(rr, Wr) {
+        var or = "";
+        if (!Wr && "undefined" != typeof TextDecoder) return (new TextDecoder).decode(rr);
+        for (var mr = 0; rr.length > mr;) {
+          var xr = rr[mr++];
+          128 > xr || Wr ? or += String.fromCharCode(xr) : 224 > xr ? or += String.fromCharCode((31 & xr) << 6 | 63 & rr[mr++]) : 240 > xr ? or += String.fromCharCode((15 & xr) << 12 | (63 & rr[mr++]) << 6 | 63 & rr[mr++]) : (xr = ((15 & xr) << 18 | (63 & rr[mr++]) << 12 | (63 & rr[mr++]) << 6 | 63 & rr[mr++]) - 65536, or += String.fromCharCode(55296 | xr >> 10, 56320 | 1023 & xr))
         }
-        return Gs
+        return or
       }
-      var qJ = class {
-        constructor(ss) {
-          let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          var Gs, us, ns, cs;
-          this._rrweb = ss, this.it = ws, this.rt = {}, this.ot = Date.now(), this.st = -1 / 0, this.ut = () => {
-            const ss = Date.now(),
-              ws = ss - this.ot;
-            ws > 0 ? (this.ct = Math.min(this.dt, this.ct + ws / 1e3 * this.ht), this.ot = ss) : this.ot = ss
-          }, this.ft = ss => {
-            if (!this.rt[ss]) {
-              var ws, Gs;
-              this.rt[ss] = !0;
-              const us = this.vt(ss);
-              null === (ws = (Gs = this.it).onBlockedNode) || void 0 === ws || ws.call(Gs, ss, us)
+      var Ed = class {
+        constructor(rr) {
+          let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          var or, mr, xr, Vr;
+          this._rrweb = rr, this.it = Wr, this.rt = {}, this.ot = Date.now(), this.st = -1 / 0, this.ut = () => {
+            const rr = Date.now(),
+              Wr = rr - this.ot;
+            Wr > 0 ? (this.ct = Math.min(this.dt, this.ct + Wr / 1e3 * this.ht), this.ot = rr) : this.ot = rr
+          }, this.ft = rr => {
+            if (!this.rt[rr]) {
+              var Wr, or;
+              this.rt[rr] = !0;
+              const mr = this.vt(rr);
+              null === (Wr = (or = this.it).onBlockedNode) || void 0 === Wr || Wr.call(or, rr, mr)
             }
-          }, this.yt = ss => {
-            const ws = this.vt(ss);
-            if ("svg" !== (null == ws ? void 0 : ws.nodeName) && ws instanceof Element) {
-              const ss = ws.closest("svg");
-              if (ss) return [this._rrweb.mirror.getId(ss), ss]
+          }, this.yt = rr => {
+            const Wr = this.vt(rr);
+            if ("svg" !== (null == Wr ? void 0 : Wr.nodeName) && Wr instanceof Element) {
+              const rr = Wr.closest("svg");
+              if (rr) return [this._rrweb.mirror.getId(rr), rr]
             }
-            return [ss, ws]
-          }, this.vt = ss => this._rrweb.mirror.WEs(ss), this.bt = ss => {
-            var ws, Gs, us, ns, cs, Es, Ks, bs;
-            return (null !== (ws = null === (Gs = ss.removes) || void 0 === Gs ? void 0 : Gs.length) && void 0 !== ws ? ws : 0) + (null !== (us = null === (ns = ss.attributes) || void 0 === ns ? void 0 : ns.length) && void 0 !== us ? us : 0) + (null !== (cs = null === (Es = ss.texts) || void 0 === Es ? void 0 : Es.length) && void 0 !== cs ? cs : 0) + (null !== (Ks = null === (bs = ss.adds) || void 0 === bs ? void 0 : bs.length) && void 0 !== Ks ? Ks : 0)
-          }, this.throttleMutations = ss => {
-            if (3 !== ss.type || 0 !== ss.data.source) return ss;
-            const ws = ss.data,
-              Gs = this.bt(ws);
-            if (ws.attributes) {
-              const ss = ws.attributes.length;
-              ws.attributes = ws.attributes.filter((ss => {
-                const [ws] = this.yt(ss.id);
-                return !this.wt.consumeRateLimit(ws) && ss
+            return [rr, Wr]
+          }, this.vt = rr => this._rrweb.mirror.RH(rr), this.bt = rr => {
+            var Wr, or, mr, xr, Vr, Zr, dr, Rr;
+            return (null !== (Wr = null === (or = rr.removes) || void 0 === or ? void 0 : or.length) && void 0 !== Wr ? Wr : 0) + (null !== (mr = null === (xr = rr.attributes) || void 0 === xr ? void 0 : xr.length) && void 0 !== mr ? mr : 0) + (null !== (Vr = null === (Zr = rr.texts) || void 0 === Zr ? void 0 : Zr.length) && void 0 !== Vr ? Vr : 0) + (null !== (dr = null === (Rr = rr.adds) || void 0 === Rr ? void 0 : Rr.length) && void 0 !== dr ? dr : 0)
+          }, this.throttleMutations = rr => {
+            if (3 !== rr.type || 0 !== rr.data.source) return rr;
+            const Wr = rr.data,
+              or = this.bt(Wr);
+            if (Wr.attributes) {
+              const rr = Wr.attributes.length;
+              Wr.attributes = Wr.attributes.filter((rr => {
+                const [Wr] = this.yt(rr.id);
+                return !this.wt.consumeRateLimit(Wr) && rr
               }));
-              const Gs = ss - ws.attributes.length;
-              var us, ns;
-              Gs > 0 && (null === (us = (ns = this.it).onDroppedAttributeMutations) || void 0 === us || us.call(ns, Gs))
+              const or = rr - Wr.attributes.length;
+              var mr, xr;
+              or > 0 && (null === (mr = (xr = this.it).onDroppedAttributeMutations) || void 0 === mr || mr.call(xr, or))
             }
-            const cs = this.bt(ws);
-            if (0 === cs && Gs !== cs) return;
-            if (this.kt) return ss;
+            const Vr = this.bt(Wr);
+            if (0 === Vr && or !== Vr) return;
+            if (this.kt) return rr;
             this.ut();
-            const Es = TE(ss);
-            var Ks, bs;
-            return Es > this.ct ? (null === (Ks = (bs = this.it).onDroppedOversizedMutation) || void 0 === Ks || Ks.call(bs, Es), void this._t()) : (this.ct -= Es, ss)
+            const Zr = kZ(rr);
+            var dr, Rr;
+            return Zr > this.ct ? (null === (dr = (Rr = this.it).onDroppedOversizedMutation) || void 0 === dr || dr.call(Rr, Zr), void this._t()) : (this.ct -= Zr, rr)
           }, this._t = () => {
             if (this.St) return;
-            const ss = Math.max(0, this.xt - (Date.now() - this.st));
+            const rr = Math.max(0, this.xt - (Date.now() - this.st));
             this.St = setTimeout((() => {
-              var ss, ws;
-              this.St = void 0, this.st = Date.now(), null === (ss = (ws = this.it).requestFullSnapshot) || void 0 === ss || ss.call(ws)
-            }), ss)
-          }, this.wt = new rn({
-            bucketSize: null !== (Gs = this.it.bucketSize) && void 0 !== Gs ? Gs : 100,
-            refillRate: null !== (us = this.it.refillRate) && void 0 !== us ? us : 10,
+              var rr, Wr;
+              this.St = void 0, this.st = Date.now(), null === (rr = (Wr = this.it).requestFullSnapshot) || void 0 === rr || rr.call(Wr)
+            }), rr)
+          }, this.wt = new lx({
+            bucketSize: null !== (or = this.it.bucketSize) && void 0 !== or ? or : 100,
+            refillRate: null !== (mr = this.it.refillRate) && void 0 !== mr ? mr : 10,
             refillInterval: 1e3,
             I: this.ft,
-            A: hn
-          }), this.dt = null !== (ns = this.it.bytesBucketSize) && void 0 !== ns ? ns : 0, this.ht = null !== (cs = this.it.bytesRefillRate) && void 0 !== cs ? cs : 25600, this.kt = !Number.isFinite(this.dt) || 0 >= this.dt, this.ct = this.dt;
-          const Es = this.it.resyncIntervalMs;
-          this.xt = Mn(Es) && Number.isFinite(Es) && Es > 0 ? Es : 3e5
+            A: cx
+          }), this.dt = null !== (xr = this.it.bytesBucketSize) && void 0 !== xr ? xr : 0, this.ht = null !== (Vr = this.it.bytesRefillRate) && void 0 !== Vr ? Vr : 25600, this.kt = !Number.isFinite(this.dt) || 0 >= this.dt, this.ct = this.dt;
+          const Zr = this.it.resyncIntervalMs;
+          this.xt = Dx(Zr) && Number.isFinite(Zr) && Zr > 0 ? Zr : 3e5
         }
         reset() {
           this.rt = {}, this.St && (clearTimeout(this.St), this.St = void 0), this.st = Date.now()
@@ -6741,422 +6741,422 @@ export const modules = {
           this.wt.stop(), this.reset(), this.ct = this.dt, this.ot = Date.now(), this.st = -1 / 0
         }
       };
-      Math.trunc || (Math.trunc = function(ss) {
-        return 0 > ss ? Math.ceil(ss) : Math.floor(ss)
-      }), Number.isInteger || (Number.isInteger = function(ss) {
-        return Mn(ss) && isFinite(ss) && Math.floor(ss) === ss
-      }), Gn && !xn(Gn.crypto) && crypto;
-      let kJ = null;
-      const QJ = {
+      Math.trunc || (Math.trunc = function(rr) {
+        return 0 > rr ? Math.ceil(rr) : Math.floor(rr)
+      }), Number.isInteger || (Number.isInteger = function(rr) {
+        return Dx(rr) && isFinite(rr) && Math.floor(rr) === rr
+      }), ox && !Bx(ox.crypto) && crypto;
+      let Bd = null;
+      const Nd = {
         At() {
-          if (!kn(kJ)) return kJ;
-          if (kJ = !0, xn(Gn)) kJ = !1;
+          if (!Ux(Bd)) return Bd;
+          if (Bd = !0, Bx(ox)) Bd = !1;
           else try {
-            const ss = "__support__";
-            QJ.$t(ss, "xyz"), '"xyz"' !== QJ.Ot(ss) && (kJ = !1), QJ.Pt(ss)
-          } catch (ss) {
-            kJ = !1
+            const rr = "__support__";
+            Nd.$t(rr, "xyz"), '"xyz"' !== Nd.Ot(rr) && (Bd = !1), Nd.Pt(rr)
+          } catch (rr) {
+            Bd = !1
           }
-          return kJ
+          return Bd
         },
-        Lt(ss) {
-          hn.error("sessionStorage error: ", ss)
+        Lt(rr) {
+          cx.error("sessionStorage error: ", rr)
         },
-        Ot(ss) {
+        Ot(rr) {
           try {
-            return null == Gn ? void 0 : Gn.sessionStorage.getItem(ss)
-          } catch (ss) {
-            QJ.Lt(ss)
+            return null == ox ? void 0 : ox.sessionStorage.getItem(rr)
+          } catch (rr) {
+            Nd.Lt(rr)
           }
           return null
         },
-        Dt(ss) {
+        Dt(rr) {
           try {
-            return JSON.parse(QJ.Ot(ss)) || null
-          } catch (ss) {}
+            return JSON.parse(Nd.Ot(rr)) || null
+          } catch (rr) {}
           return null
         },
-        $t(ss, ws) {
+        $t(rr, Wr) {
           try {
-            return null == Gn || Gn.sessionStorage.setItem(ss, JSON.stringify(ws)), !0
-          } catch (ss) {
-            QJ.Lt(ss)
+            return null == ox || ox.sessionStorage.setItem(rr, JSON.stringify(Wr)), !0
+          } catch (rr) {
+            Nd.Lt(rr)
           }
           return !1
         },
-        Pt(ss) {
+        Pt(rr) {
           try {
-            null == Gn || Gn.sessionStorage.removeItem(ss)
-          } catch (ss) {
-            QJ.Lt(ss)
+            null == ox || ox.sessionStorage.removeItem(rr)
+          } catch (rr) {
+            Nd.Lt(rr)
           }
         }
       };
-      Hn.DEBUG = !1, Hn.LIB_VERSION = "1.438.7", Hn.LIB_NAME = "web";
-      var MJ = Hn,
-        lJ = class {
-          constructor(ss) {
-            if (!ss.persistence) throw new Error("it is not valid to not have persistence and be this far into setting up the application");
-            this.Ft = ss.get_property.bind(ss), this.Nt = ss.persistence.set_property.bind(ss.persistence)
+      kx.DEBUG = !1, kx.LIB_VERSION = "1.438.7", kx.LIB_NAME = "web";
+      var Ud = kx,
+        zd = class {
+          constructor(rr) {
+            if (!rr.persistence) throw new Error("it is not valid to not have persistence and be this far into setting up the application");
+            this.Ft = rr.get_property.bind(rr), this.Nt = rr.persistence.set_property.bind(rr.persistence)
           }
-          trackSize(ss, ws) {
-            this.Nt(dc, {
-              sessionId: ss,
-              size: this.currentTrackedSize(ss) + ws
+          trackSize(rr, Wr) {
+            this.Nt(sV, {
+              sessionId: rr,
+              size: this.currentTrackedSize(rr) + Wr
             })
           }
-          currentTrackedSize(ss) {
-            const ws = this.Ft(dc);
-            return Pn(Gs = ws) && qn(Gs.sessionId) && Mn(Gs.size) && ws.sessionId === ss ? ws.size : 0;
-            var Gs
+          currentTrackedSize(rr) {
+            const Wr = this.Ft(sV);
+            return Ex(or = Wr) && Nx(or.sessionId) && Dx(or.size) && Wr.sessionId === rr ? Wr.size : 0;
+            var or
           }
         };
 
-      function CJ(ss, ws) {
-        return function(ss) {
-          let ws = 0;
-          for (let Gs = 0; ss.length > Gs; Gs++) ws = (ws << 5) - ws + ss.charCodeAt(Gs), ws |= 0;
-          return Math.abs(ws)
-        }(ss) % 100 < gn(100 * ws, 0, 100, hn)
+      function Dd(rr, Wr) {
+        return function(rr) {
+          let Wr = 0;
+          for (let or = 0; rr.length > or; or++) Wr = (Wr << 5) - Wr + rr.charCodeAt(or), Wr |= 0;
+          return Math.abs(Wr)
+        }(rr) % 100 < Lx(100 * Wr, 0, 100, cx)
       }
-      const mJ = (ss, ws) => {
-          if (!(ss => {
+      const pd = (rr, Wr) => {
+          if (!(rr => {
               try {
-                new RegExp(ss)
-              } catch (ss) {
+                new RegExp(rr)
+              } catch (rr) {
                 return !1
               }
               return !0
-            })(ws)) return !1;
+            })(Wr)) return !1;
           try {
-            return new RegExp(ws).test(ss)
-          } catch (ss) {
+            return new RegExp(Wr).test(rr)
+          } catch (rr) {
             return !1
           }
         },
-        gJ = ss => ss.toLowerCase(),
-        rJ = {
-          exact: (ss, ws) => ws.some((ws => ss.some((ss => ws === ss)))),
-          is_not: (ss, ws) => ws.every((ws => ss.every((ss => ws !== ss)))),
-          regex: (ss, ws) => ws.some((ws => ss.some((ss => mJ(ws, ss))))),
-          not_regex: (ss, ws) => ws.every((ws => ss.every((ss => !mJ(ws, ss))))),
-          icontains: (ss, ws) => ws.map(gJ).some((ws => ss.map(gJ).some((ss => ws.includes(ss))))),
-          not_icontains: (ss, ws) => ws.map(gJ).every((ws => ss.map(gJ).every((ss => !ws.includes(ss))))),
-          gt: (ss, ws) => ws.some((ws => {
-            const Gs = parseFloat(ws);
-            return !isNaN(Gs) && ss.some((ss => Gs > parseFloat(ss)))
+        Kd = rr => rr.toLowerCase(),
+        Ld = {
+          exact: (rr, Wr) => Wr.some((Wr => rr.some((rr => Wr === rr)))),
+          is_not: (rr, Wr) => Wr.every((Wr => rr.every((rr => Wr !== rr)))),
+          regex: (rr, Wr) => Wr.some((Wr => rr.some((rr => pd(Wr, rr))))),
+          not_regex: (rr, Wr) => Wr.every((Wr => rr.every((rr => !pd(Wr, rr))))),
+          icontains: (rr, Wr) => Wr.map(Kd).some((Wr => rr.map(Kd).some((rr => Wr.includes(rr))))),
+          not_icontains: (rr, Wr) => Wr.map(Kd).every((Wr => rr.map(Kd).every((rr => !Wr.includes(rr))))),
+          gt: (rr, Wr) => Wr.some((Wr => {
+            const or = parseFloat(Wr);
+            return !isNaN(or) && rr.some((rr => or > parseFloat(rr)))
           })),
-          lt: (ss, ws) => ws.some((ws => {
-            const Gs = parseFloat(ws);
-            return !isNaN(Gs) && ss.some((ss => Gs < parseFloat(ss)))
+          lt: (rr, Wr) => Wr.some((Wr => {
+            const or = parseFloat(Wr);
+            return !isNaN(or) && rr.some((rr => or < parseFloat(rr)))
           }))
         },
-        DJ = new Set(["is_not", "not_icontains", "not_regex"]);
+        ld = new Set(["is_not", "not_icontains", "not_regex"]);
 
-      function yJ(ss, ws, Gs) {
-        return !ss || 0 === ss.length || ss.every((ss => {
-          const us = "person" === ss.type ? Gs : ws,
-            ns = null == us ? void 0 : us[ss.key],
-            cs = ss.operator || "exact";
-          if (xn(ns) || kn(ns)) return DJ.has(cs);
-          const Es = rJ[cs];
-          return !!Es && !xn(ss.value) && !kn(ss.value) && Es(Zn(ss.value) ? ss.value.map(String) : [String(ss.value)], Zn(ns) ? ns.map(String) : [String(ns)])
+      function Qd(rr, Wr, or) {
+        return !rr || 0 === rr.length || rr.every((rr => {
+          const mr = "person" === rr.type ? or : Wr,
+            xr = null == mr ? void 0 : mr[rr.key],
+            Vr = rr.operator || "exact";
+          if (Bx(xr) || Ux(xr)) return ld.has(Vr);
+          const Zr = Ld[Vr];
+          return !!Zr && !Bx(rr.value) && !Ux(rr.value) && Zr(nx(rr.value) ? rr.value.map(String) : [String(rr.value)], nx(xr) ? xr.map(String) : [String(xr)])
         }))
       }
-      const FJ = Sn("[SessionRecording]");
+      const Fd = bx("[SessionRecording]");
 
-      function zJ(ss, ws) {
-        return ws ? ss : "!" + ss
+      function Cd(rr, Wr) {
+        return Wr ? rr : "!" + rr
       }
 
-      function OJ(ss, ws) {
-        return ss === ws || ss !== "!" + ws && null
+      function Ad(rr, Wr) {
+        return rr === Wr || rr !== "!" + Wr && null
       }
-      var IJ = class {
-          constructor(ss, ws, Gs, us, ns, cs, Es) {
-            this._instance = ss, this.Y = ws, this.tt = Gs, this.et = us, this.qt = ns, this.jt = cs, this.Bt = Es, this.zt = null, this.Ht = eE
+      var fd = class {
+          constructor(rr, Wr, or, mr, xr, Vr, Zr) {
+            this._instance = rr, this.Y = Wr, this.tt = or, this.et = mr, this.qt = xr, this.jt = Vr, this.Bt = Zr, this.zt = null, this.Ht = fZ
           }
-          onRemoteConfig(ss) {
-            this.zt = Mn(ss.sampleRate) ? ss.sampleRate : null, "any" === ss.triggerMatchType ? (this.Ut = new mE([this.tt, this.Y]), this.Ht = IE) : (this.Ut = new gE([this.tt, this.Y]), this.Ht = eE), this._instance.register_for_session({
-              [uE]: ss.triggerMatchType
-            }), this.Y.onConfig(ss), this.tt.onConfig(ss), this.et.onConfig(ss, ((ss, ws) => {
+          onRemoteConfig(rr) {
+            this.zt = Dx(rr.sampleRate) ? rr.sampleRate : null, "any" === rr.triggerMatchType ? (this.Ut = new pZ([this.tt, this.Y]), this.Ht = AZ) : (this.Ut = new KZ([this.tt, this.Y]), this.Ht = fZ), this._instance.register_for_session({
+              [rZ]: rr.triggerMatchType
+            }), this.Y.onConfig(rr), this.tt.onConfig(rr), this.et.onConfig(rr, ((rr, Wr) => {
               this.qt("linked_flag_matched", {
-                flag: ss,
-                variant: ws
+                flag: rr,
+                variant: Wr
               }), this.Bt()
             }))
           }
-          getStatus(ss) {
+          getStatus(rr) {
             return this.Ht({
               receivedFlags: !0,
               isRecordingEnabled: !0,
-              isSampled: ss.isSampled,
-              rrwebError: ss.rrwebError,
-              urlTriggerMatching: ss.urlTriggerMatching,
-              eventTriggerMatching: ss.eventTriggerMatching,
-              linkedFlagMatching: ss.linkedFlagMatching,
-              sessionId: ss.sessionId
+              isSampled: rr.isSampled,
+              rrwebError: rr.rrwebError,
+              urlTriggerMatching: rr.urlTriggerMatching,
+              eventTriggerMatching: rr.eventTriggerMatching,
+              linkedFlagMatching: rr.linkedFlagMatching,
+              sessionId: rr.sessionId
             })
           }
-          getMinimumDuration(ss) {
-            const ws = this._instance.get_property("$session_recording_remote_config"),
-              Gs = null == ws ? void 0 : ws.minimumDurationMilliseconds;
-            return Mn(Gs) ? Gs : null
+          getMinimumDuration(rr) {
+            const Wr = this._instance.get_property("$session_recording_remote_config"),
+              or = null == Wr ? void 0 : Wr.minimumDurationMilliseconds;
+            return Dx(or) ? or : null
           }
-          checkUrlTriggers(ss, ws, Gs, us) {
-            this.Y.checkUrlTriggerConditions(ws, Gs, us, ss)
+          checkUrlTriggers(rr, Wr, or, mr) {
+            this.Y.checkUrlTriggerConditions(Wr, or, mr, rr)
           }
-          setupEventTriggerListeners(ss, ws, Gs) {
-            if (0 !== this.tt.K.length && Qn(this.Wt)) return this.Wt = ss((ss => {
+          setupEventTriggerListeners(rr, Wr, or) {
+            if (0 !== this.tt.K.length && zx(this.Wt)) return this.Wt = rr((rr => {
               try {
-                this.tt.checkEventTriggerConditions(ss.event, Gs, ws)
-              } catch (ss) {
-                FJ.error("Could not activate event trigger", ss)
+                this.tt.checkEventTriggerConditions(rr.event, or, Wr)
+              } catch (rr) {
+                Fd.error("Could not activate event trigger", rr)
               }
             })), this.Wt
           }
-          makeSamplingDecisions(ss) {
-            var ws;
-            const Gs = this.zt;
-            var us, ns;
-            if (!Mn(Gs)) return null === (us = this._instance.persistence) || void 0 === us || us.unregister("$session_is_sampled"), void(null === (ns = this._instance.persistence) || void 0 === ns || ns.unregister("$replay_sample_rate"));
-            const cs = this._instance.get_property(ac),
-              Es = this._instance.get_property("$replay_sample_rate"),
-              Ks = OJ(cs, ss),
-              bs = Mn(Es) && Es !== Gs,
-              os = xn(Es) && cs === ss,
-              Zs = bs || os || !Cn(Ks),
-              Us = Zs ? CJ(ss, Gs) : Ks;
-            Zs && (Us ? this.qt("sampled") : FJ.warn(`Sample rate (${Gs}) has determined that this sessionId (${ss}) will not be sent to the server.`)), null === (ws = this._instance.persistence) || void 0 === ws || ws.register({
-              $session_is_sampled: zJ(ss, Us),
-              $replay_sample_rate: kn(Es) && cs === ss ? null : Gs
+          makeSamplingDecisions(rr) {
+            var Wr;
+            const or = this.zt;
+            var mr, xr;
+            if (!Dx(or)) return null === (mr = this._instance.persistence) || void 0 === mr || mr.unregister("$session_is_sampled"), void(null === (xr = this._instance.persistence) || void 0 === xr || xr.unregister("$replay_sample_rate"));
+            const Vr = this._instance.get_property(qV),
+              Zr = this._instance.get_property("$replay_sample_rate"),
+              dr = Ad(Vr, rr),
+              Rr = Dx(Zr) && Zr !== or,
+              gr = Bx(Zr) && Vr === rr,
+              Xr = Rr || gr || !px(dr),
+              nr = Xr ? Dd(rr, or) : dr;
+            Xr && (nr ? this.qt("sampled") : Fd.warn(`Sample rate (${or}) has determined that this sessionId (${rr}) will not be sent to the server.`)), null === (Wr = this._instance.persistence) || void 0 === Wr || Wr.register({
+              $session_is_sampled: Cd(rr, nr),
+              $replay_sample_rate: Ux(Zr) && Vr === rr ? null : or
             })
           }
-          ensureSamplingDecision(ss) {
-            if (!Mn(this.zt)) return;
-            const ws = this._instance.get_property(ac);
-            Cn(OJ(ws, ss)) || this.makeSamplingDecisions(ss)
+          ensureSamplingDecision(rr) {
+            if (!Dx(this.zt)) return;
+            const Wr = this._instance.get_property(qV);
+            px(Ad(Wr, rr)) || this.makeSamplingDecisions(rr)
           }
           onFlushComplete() {}
           clearConditionalRecordingPersistence() {
-            var ss, ws, Gs, us, ns;
-            null === (ss = this._instance.persistence) || void 0 === ss || ss.unregister("$session_recording_event_trigger_activated_session"), null === (ws = this._instance.persistence) || void 0 === ws || ws.unregister("$session_recording_url_trigger_activated_session"), null === (Gs = this._instance.persistence) || void 0 === Gs || Gs.unregister("$session_is_sampled"), null === (us = this._instance.persistence) || void 0 === us || us.unregister("$replay_sample_rate"), null === (ns = this._instance.persistence) || void 0 === ns || ns.unregister("$session_past_minimum_duration")
+            var rr, Wr, or, mr, xr;
+            null === (rr = this._instance.persistence) || void 0 === rr || rr.unregister("$session_recording_event_trigger_activated_session"), null === (Wr = this._instance.persistence) || void 0 === Wr || Wr.unregister("$session_recording_url_trigger_activated_session"), null === (or = this._instance.persistence) || void 0 === or || or.unregister("$session_is_sampled"), null === (mr = this._instance.persistence) || void 0 === mr || mr.unregister("$replay_sample_rate"), null === (xr = this._instance.persistence) || void 0 === xr || xr.unregister("$session_past_minimum_duration")
           }
-          updateActiveTriggers(ss) {}
-          hasPendingTriggers(ss) {
-            var ws;
-            return (null === (ws = this.Ut) || void 0 === ws ? void 0 : ws.triggerStatus(ss)) === qE
+          updateActiveTriggers(rr) {}
+          hasPendingTriggers(rr) {
+            var Wr;
+            return (null === (Wr = this.Ut) || void 0 === Wr ? void 0 : Wr.triggerStatus(rr)) === EZ
           }
-          getPendingTriggerConditions(ss) {
+          getPendingTriggerConditions(rr) {
             return [{
               label: "URL condition not matched",
-              status: this.Y.triggerStatusNoSideEffects(ss)
+              status: this.Y.triggerStatusNoSideEffects(rr)
             }, {
               label: "event condition not matched",
-              status: this.tt.triggerStatusNoSideEffects(ss)
+              status: this.tt.triggerStatusNoSideEffects(rr)
             }, {
               label: "linked flag condition not matched",
               status: this.et.triggerStatusNoSideEffects()
-            }].filter((ss => {
+            }].filter((rr => {
               let {
-                status: ws
-              } = ss;
-              return ws === qE
-            })).map((ss => {
+                status: Wr
+              } = rr;
+              return Wr === EZ
+            })).map((rr => {
               let {
-                label: ws
-              } = ss;
-              return ws
+                label: Wr
+              } = rr;
+              return Wr
             }))
           }
           stop() {
-            var ss;
-            null === (ss = this.Wt) || void 0 === ss || ss.call(this), this.Wt = void 0, this.tt.stop(), this.Y.stop(), this.et.stop()
+            var rr;
+            null === (rr = this.Wt) || void 0 === rr || rr.call(this), this.Wt = void 0, this.tt.stop(), this.Y.stop(), this.et.stop()
           }
         },
-        eJ = class {
-          constructor(ss, ws, Gs, us, ns) {
-            this._instance = ss, this.Y = ws, this.qt = Gs, this.Vt = us, this.Bt = ns, this.Gt = [], this.Qt = new Map, this.Zt = !1
+        wd = class {
+          constructor(rr, Wr, or, mr, xr) {
+            this._instance = rr, this.Y = Wr, this.qt = or, this.Vt = mr, this.Bt = xr, this.Gt = [], this.Qt = new Map, this.Zt = !1
           }
-          onRemoteConfig(ss) {
-            ss.triggerGroups && 0 !== ss.triggerGroups.length ? (this.Jt(ss.triggerGroups), this._instance.register_for_session({
-              [uE]: "v2_trigger_groups",
-              [nE]: ss.triggerGroups.length
-            }), this.Y.onConfig(ss)) : FJ.warn("[V2Strategy] No trigger groups configured")
+          onRemoteConfig(rr) {
+            rr.triggerGroups && 0 !== rr.triggerGroups.length ? (this.Jt(rr.triggerGroups), this._instance.register_for_session({
+              [rZ]: "v2_trigger_groups",
+              [WZ]: rr.triggerGroups.length
+            }), this.Y.onConfig(rr)) : Fd.warn("[V2Strategy] No trigger groups configured")
           }
-          getStatus(ss) {
-            return function(ss) {
-              if (ss.rrwebError) return PE;
-              if (!ss.receivedFlags) return ZE;
-              if (!ss.isRecordingEnabled) return jE;
-              if (ss.urlTriggerMatching.urlBlocked) return UE;
-              const ws = ss.triggerGroupMatchers,
-                Gs = ss.triggerGroupSamplingResults;
-              if (0 === ws.length) return jE;
-              let us = !1,
-                ns = !1;
-              for (const cs of ws) {
-                const ws = cs.triggerStatus(ss.sessionId);
-                if ("trigger_activated" === ws) {
-                  const ss = cs.group.id,
-                    ws = Gs.get(ss);
-                  xn(ws) ? hn.warn("[V2 Triggers] Group activated but no sampling decision found", {
-                    groupId: ss
-                  }) : !0 === ws && (ns = !0)
-                } else "trigger_pending" === ws && (us = !0)
+          getStatus(rr) {
+            return function(rr) {
+              if (rr.rrwebError) return nZ;
+              if (!rr.receivedFlags) return gZ;
+              if (!rr.isRecordingEnabled) return ZZ;
+              if (rr.urlTriggerMatching.urlBlocked) return XZ;
+              const Wr = rr.triggerGroupMatchers,
+                or = rr.triggerGroupSamplingResults;
+              if (0 === Wr.length) return ZZ;
+              let mr = !1,
+                xr = !1;
+              for (const Vr of Wr) {
+                const Wr = Vr.triggerStatus(rr.sessionId);
+                if ("trigger_activated" === Wr) {
+                  const rr = Vr.group.id,
+                    Wr = or.get(rr);
+                  Bx(Wr) ? cx.warn("[V2 Triggers] Group activated but no sampling decision found", {
+                    groupId: rr
+                  }) : !0 === Wr && (xr = !0)
+                } else "trigger_pending" === Wr && (mr = !0)
               }
-              return ns ? bE : us ? ZE : jE
+              return xr ? dZ : mr ? gZ : ZZ
             }({
               receivedFlags: !0,
               isRecordingEnabled: !0,
-              isSampled: ss.isSampled,
-              rrwebError: ss.rrwebError,
-              urlTriggerMatching: ss.urlTriggerMatching,
-              eventTriggerMatching: ss.eventTriggerMatching,
-              linkedFlagMatching: ss.linkedFlagMatching,
-              sessionId: ss.sessionId,
+              isSampled: rr.isSampled,
+              rrwebError: rr.rrwebError,
+              urlTriggerMatching: rr.urlTriggerMatching,
+              eventTriggerMatching: rr.eventTriggerMatching,
+              linkedFlagMatching: rr.linkedFlagMatching,
+              sessionId: rr.sessionId,
               triggerGroupMatchers: this.Gt,
               triggerGroupSamplingResults: this.Qt,
-              minimumDuration: this.getMinimumDuration(ss.sessionId)
+              minimumDuration: this.getMinimumDuration(rr.sessionId)
             })
           }
-          getMinimumDuration(ss) {
-            let ws = null;
-            for (const Gs of this.Gt)
-              if ("trigger_activated" === Gs.triggerStatus(ss)) {
-                const ss = Gs.group.minDurationMs;
-                Mn(ss) && (kn(ws) || ws > ss) && (ws = ss)
-              } return ws
+          getMinimumDuration(rr) {
+            let Wr = null;
+            for (const or of this.Gt)
+              if ("trigger_activated" === or.triggerStatus(rr)) {
+                const rr = or.group.minDurationMs;
+                Dx(rr) && (Ux(Wr) || Wr > rr) && (Wr = rr)
+              } return Wr
           }
-          checkUrlTriggers(ss, ws, Gs, us) {
-            this.Y.checkUrlBlocklist(ws, Gs);
-            for (const ns of this.Gt) ns.checkUrlTriggerConditions(ws, Gs, (ws => {
-              this.Kt(ns, void 0) && (ns.activateTrigger(ws, ss), this.updateActiveTriggers(ss), this.Bt(ws))
-            }), ss)
+          checkUrlTriggers(rr, Wr, or, mr) {
+            this.Y.checkUrlBlocklist(Wr, or);
+            for (const xr of this.Gt) xr.checkUrlTriggerConditions(Wr, or, (Wr => {
+              this.Kt(xr, void 0) && (xr.activateTrigger(Wr, rr), this.updateActiveTriggers(rr), this.Bt(Wr))
+            }), rr)
           }
-          setupEventTriggerListeners(ss, ws, Gs) {
-            return this.Wt = ss((ss => {
-              var Gs;
-              if (this.Zt) return FJ.info("[SessionRecorder] Stopping trigger checks - initial buffer flushed"), null === (Gs = this.Wt) || void 0 === Gs || Gs.call(this), void(this.Wt = void 0);
+          setupEventTriggerListeners(rr, Wr, or) {
+            return this.Wt = rr((rr => {
+              var or;
+              if (this.Zt) return Fd.info("[SessionRecorder] Stopping trigger checks - initial buffer flushed"), null === (or = this.Wt) || void 0 === or || or.call(this), void(this.Wt = void 0);
               try {
-                for (const Gs of this.Gt) Gs.checkEventTriggerConditions(ss.event, (us => {
-                  if (!this.Kt(Gs, ss.properties)) return;
-                  const ns = (Gs.group.conditions.events || []).filter((ws => ws.name === ss.event)),
-                    cs = this._instance.get_property(fn);
-                  ns.some((ws => !ws.properties || 0 === ws.properties.length || yJ(ws.properties, ss.properties, cs))) && (Gs.activateTrigger(us, ws), this.updateActiveTriggers(ws), this.Bt(us))
-                }), ws)
-              } catch (ss) {
-                FJ.error("Could not activate event trigger for trigger groups", ss)
+                for (const or of this.Gt) or.checkEventTriggerConditions(rr.event, (mr => {
+                  if (!this.Kt(or, rr.properties)) return;
+                  const xr = (or.group.conditions.events || []).filter((Wr => Wr.name === rr.event)),
+                    Vr = this._instance.get_property(ux);
+                  xr.some((Wr => !Wr.properties || 0 === Wr.properties.length || Qd(Wr.properties, rr.properties, Vr))) && (or.activateTrigger(mr, Wr), this.updateActiveTriggers(Wr), this.Bt(mr))
+                }), Wr)
+              } catch (rr) {
+                Fd.error("Could not activate event trigger for trigger groups", rr)
               }
             })), this.Wt
           }
-          makeSamplingDecisions(ss) {
-            for (const Gs of this.Gt) {
-              var ws;
-              const us = Gs.group,
-                ns = us.id,
-                cs = us.sampleRate,
-                Es = "$posthog_sr_group_sampling_" + ns,
-                Ks = this._instance.get_property(Es);
-              let bs = null,
-                os = !1,
-                Zs = !1,
-                Us = !1;
-              if (Pn(Ks)) {
-                const ws = Ks.sessionId,
-                  Gs = Ks.sampleRate,
-                  us = Ks.sampled;
-                os = "string" == typeof ws && ws !== ss, Zs = Mn(Gs) && Gs !== cs, bs = ws === ss && Mn(Gs) && Gs === cs && Cn(us) ? us : null
-              } else bs = Ks === ss || null, os = "string" == typeof Ks && Ks !== ss, Us = Ks === ss;
-              const Ps = os || Zs || Us || !Cn(bs),
-                xs = Ps ? CJ(ss + ns, cs) : bs;
-              Ps && this.Vt("triggerGroupSamplingDecisionMade", {
-                group_id: ns,
-                group_name: us.name,
-                sampleRate: cs,
-                isSampled: xs
-              }), this.Qt.set(ns, xs), null === (ws = this._instance.persistence) || void 0 === ws || ws.register({
-                [Es]: {
-                  sessionId: ss,
-                  sampleRate: cs,
-                  sampled: xs
+          makeSamplingDecisions(rr) {
+            for (const or of this.Gt) {
+              var Wr;
+              const mr = or.group,
+                xr = mr.id,
+                Vr = mr.sampleRate,
+                Zr = "$posthog_sr_group_sampling_" + xr,
+                dr = this._instance.get_property(Zr);
+              let Rr = null,
+                gr = !1,
+                Xr = !1,
+                nr = !1;
+              if (Ex(dr)) {
+                const Wr = dr.sessionId,
+                  or = dr.sampleRate,
+                  mr = dr.sampled;
+                gr = "string" == typeof Wr && Wr !== rr, Xr = Dx(or) && or !== Vr, Rr = Wr === rr && Dx(or) && or === Vr && px(mr) ? mr : null
+              } else Rr = dr === rr || null, gr = "string" == typeof dr && dr !== rr, nr = dr === rr;
+              const Sr = gr || Xr || nr || !px(Rr),
+                Er = Sr ? Dd(rr + xr, Vr) : Rr;
+              Sr && this.Vt("triggerGroupSamplingDecisionMade", {
+                group_id: xr,
+                group_name: mr.name,
+                sampleRate: Vr,
+                isSampled: Er
+              }), this.Qt.set(xr, Er), null === (Wr = this._instance.persistence) || void 0 === Wr || Wr.register({
+                [Zr]: {
+                  sessionId: rr,
+                  sampleRate: Vr,
+                  sampled: Er
                 }
               })
             }
-            this.updateActiveTriggers(ss)
+            this.updateActiveTriggers(rr)
           }
-          ensureSamplingDecision(ss) {}
+          ensureSamplingDecision(rr) {}
           onFlushComplete() {
             this.Zt = !0
           }
           clearConditionalRecordingPersistence() {
-            var ss, ws, Gs;
-            null === (ss = this._instance.persistence) || void 0 === ss || ss.unregister("$session_is_sampled"), null === (ws = this._instance.persistence) || void 0 === ws || ws.unregister("$replay_sample_rate"), null === (Gs = this._instance.persistence) || void 0 === Gs || Gs.unregister("$session_past_minimum_duration");
-            for (const Es of this.Gt) {
-              var us, ns, cs;
-              const ss = Es.group.id;
-              null === (us = this._instance.persistence) || void 0 === us || us.unregister("$posthog_sr_group_event_trigger_" + ss), null === (ns = this._instance.persistence) || void 0 === ns || ns.unregister("$posthog_sr_group_url_trigger_" + ss), null === (cs = this._instance.persistence) || void 0 === cs || cs.unregister("$posthog_sr_group_sampling_" + ss)
+            var rr, Wr, or;
+            null === (rr = this._instance.persistence) || void 0 === rr || rr.unregister("$session_is_sampled"), null === (Wr = this._instance.persistence) || void 0 === Wr || Wr.unregister("$replay_sample_rate"), null === (or = this._instance.persistence) || void 0 === or || or.unregister("$session_past_minimum_duration");
+            for (const Zr of this.Gt) {
+              var mr, xr, Vr;
+              const rr = Zr.group.id;
+              null === (mr = this._instance.persistence) || void 0 === mr || mr.unregister("$posthog_sr_group_event_trigger_" + rr), null === (xr = this._instance.persistence) || void 0 === xr || xr.unregister("$posthog_sr_group_url_trigger_" + rr), null === (Vr = this._instance.persistence) || void 0 === Vr || Vr.unregister("$posthog_sr_group_sampling_" + rr)
             }
           }
-          updateActiveTriggers(ss) {
-            const ws = [];
-            for (const Gs of this.Gt) {
-              const us = Gs.group,
-                ns = us.id,
-                cs = "trigger_activated" === Gs.triggerStatus(ss),
-                Es = !0 === this.Qt.get(ns);
-              cs && ws.push({
-                id: ns,
-                name: us.name,
+          updateActiveTriggers(rr) {
+            const Wr = [];
+            for (const or of this.Gt) {
+              const mr = or.group,
+                xr = mr.id,
+                Vr = "trigger_activated" === or.triggerStatus(rr),
+                Zr = !0 === this.Qt.get(xr);
+              Vr && Wr.push({
+                id: xr,
+                name: mr.name,
                 matched: !0,
-                sampled: Es
+                sampled: Zr
               })
             }
             this._instance.register_for_session({
-              [wE]: ws
+              [PV]: Wr
             })
           }
-          hasPendingTriggers(ss) {
-            for (const ws of this.Gt)
-              if ("trigger_pending" === ws.triggerStatus(ss)) return !0;
+          hasPendingTriggers(rr) {
+            for (const Wr of this.Gt)
+              if ("trigger_pending" === Wr.triggerStatus(rr)) return !0;
             return !1
           }
-          getPendingTriggerConditions(ss) {
-            return this.Gt.flatMap((ws => "trigger_pending" !== ws.triggerStatusNoSideEffects(ss) ? [] : ws.getPendingTriggerConditions(ss).map((ss => `trigger group "${ws.group.name}": ${ss}`))))
+          getPendingTriggerConditions(rr) {
+            return this.Gt.flatMap((Wr => "trigger_pending" !== Wr.triggerStatusNoSideEffects(rr) ? [] : Wr.getPendingTriggerConditions(rr).map((rr => `trigger group "${Wr.group.name}": ${rr}`))))
           }
           stop() {
-            var ss;
-            null === (ss = this.Wt) || void 0 === ss || ss.call(this), this.Wt = void 0, this.Gt.forEach((ss => ss.stop())), this.Gt = [], this.Qt.clear(), this.Y.stop()
+            var rr;
+            null === (rr = this.Wt) || void 0 === rr || rr.call(this), this.Wt = void 0, this.Gt.forEach((rr => rr.stop())), this.Gt = [], this.Qt.clear(), this.Y.stop()
           }
-          Kt(ss, ws) {
-            const Gs = ss.group.conditions.properties;
-            return !Gs || 0 === Gs.length || yJ(Gs, ws, this._instance.get_property(fn))
+          Kt(rr, Wr) {
+            const or = rr.group.conditions.properties;
+            return !or || 0 === or.length || Qd(or, Wr, this._instance.get_property(ux))
           }
-          Jt(ss) {
-            this.Gt.forEach((ss => ss.stop())), this.Gt = [], this.Qt.clear();
-            for (const ws of ss) {
-              const ss = new OE(this._instance, ws, ((ss, Gs) => {
+          Jt(rr) {
+            this.Gt.forEach((rr => rr.stop())), this.Gt = [], this.Qt.clear();
+            for (const Wr of rr) {
+              const rr = new CZ(this._instance, Wr, ((rr, or) => {
                 this.qt("linked_flag_matched", {
-                  flag: ss,
-                  variant: Gs,
-                  group_id: ws.id,
-                  group_name: ws.name
+                  flag: rr,
+                  variant: or,
+                  group_id: Wr.id,
+                  group_name: Wr.name
                 }), this.Bt()
               }));
-              this.Gt.push(ss)
+              this.Gt.push(rr)
             }
           }
         };
-      const BJ = ["gclid", "gclsrc", "dclid", "gbraid", "wbraid", "fbclid", "msclkid", "twclid", "li_fat_id", "igshid", "ttclid", "rdt_cid", "epik", "qclid", "sccid", "oppref", "irclid", "_kx"],
-        HJ = 1e5,
-        TJ = /^[A-Za-z0-9]*[A-Za-z][A-Za-z0-9]*$/,
-        hJ = [],
-        SJ = () => !1,
-        tJ = "@type @id actionStatus availability bestRating contentRating encodingFormat eventAttendanceMode eventStatus highPrice inLanguage isAccessibleForFree isFamilyFriendly itemCondition itemListOrder lowPrice maximumAttendeeCapacity nonprofitStatus numberOfItems offerCount position price priceCurrency priceValidUntil publicAccess ratingCount ratingValue reviewCount smokingAllowed worstRating".split(" "),
-        RJ = "Action BorrowAction ReadAction SearchAction SeekToAction SolveMathAction WatchAction".split(" "),
-        WJ = "AutoDealer Bakery BarOrPub CafeOrCoffeeShop CollegeOrUniversity Corporation DaySpa Dentist EducationalOrganization Electrician FoodEstablishment GovernmentOrganization HealthClub Hotel LegalService Library LibrarySystem LocalBusiness Locksmith LodgingBusiness MedicalBusiness NGO OnlineStore Organization PerformingGroup Pharmacy Physician Plumber RealEstateAgent Restaurant School SportsOrganization Store".split(" "),
-        VJ = "Accommodation AdministrativeArea Country Place State".split(" "),
-        LJ = {
+      const Od = ["gclid", "gclsrc", "dclid", "gbraid", "wbraid", "fbclid", "msclkid", "twclid", "li_fat_id", "igshid", "ttclid", "rdt_cid", "epik", "qclid", "sccid", "oppref", "irclid", "_kx"],
+        kd = 1e5,
+        hd = /^[A-Za-z0-9]*[A-Za-z][A-Za-z0-9]*$/,
+        cd = [],
+        bd = () => !1,
+        Gd = "@type @id actionStatus availability bestRating contentRating encodingFormat eventAttendanceMode eventStatus highPrice inLanguage isAccessibleForFree isFamilyFriendly itemCondition itemListOrder lowPrice maximumAttendeeCapacity nonprofitStatus numberOfItems offerCount position price priceCurrency priceValidUntil publicAccess ratingCount ratingValue reviewCount smokingAllowed worstRating".split(" "),
+        td = "Action BorrowAction ReadAction SearchAction SeekToAction SolveMathAction WatchAction".split(" "),
+        ed = "AutoDealer Bakery BarOrPub CafeOrCoffeeShop CollegeOrUniversity Corporation DaySpa Dentist EducationalOrganization Electrician FoodEstablishment GovernmentOrganization HealthClub Hotel LegalService Library LibrarySystem LocalBusiness Locksmith LodgingBusiness MedicalBusiness NGO OnlineStore Organization PerformingGroup Pharmacy Physician Plumber RealEstateAgent Restaurant School SportsOrganization Store".split(" "),
+        Id = "Accommodation AdministrativeArea Country Place State".split(" "),
+        vd = {
           AggregateOffer: {
             offers: ["Offer"]
           },
@@ -7177,8 +7177,8 @@ export const modules = {
             educationalUse: !0,
             interactivityType: !0,
             aggregateRating: ["AggregateRating"],
-            potentialAction: RJ,
-            publisher: WJ
+            potentialAction: td,
+            publisher: ed
           },
           Event: {
             startDate: !0,
@@ -7191,10 +7191,10 @@ export const modules = {
             itemListElement: ["ListItem"]
           },
           ListItem: {
-            item: hJ
+            item: cd
           },
           Offer: {
-            seller: WJ
+            seller: ed
           },
           Organization: {
             name: !0,
@@ -7228,7 +7228,7 @@ export const modules = {
             productionDate: !0,
             releaseDate: !0,
             brand: ["Brand", "Organization"],
-            manufacturer: WJ,
+            manufacturer: ed,
             offers: ["Offer", "AggregateOffer"],
             aggregateRating: ["AggregateRating"]
           },
@@ -7236,416 +7236,416 @@ export const modules = {
             name: !0,
             serviceType: !0,
             category: !0,
-            provider: WJ,
-            areaServed: VJ,
+            provider: ed,
+            areaServed: Id,
             offers: ["AggregateOffer", "Offer"],
             aggregateRating: ["AggregateRating"]
           },
           OfferCatalog: {
             name: !0,
-            itemListElement: hJ
+            itemListElement: cd
           }
         },
-        pJ = [
-          ["3DModel AboutPage Answer Article AudioObject Blog BlogPosting Book Clip CollectionPage Comment ContactPage Course CreativeWorkSeason CreativeWorkSeries DataCatalog DataDownload DataFeed Dataset DiscussionForumPosting Episode FAQPage Game HowTo HowToDirection HowToSection HowToStep HowToTip ImageObject LearningResource MediaObject Message MobileApplication Movie MusicPlaylist MusicRecording NewsArticle Photograph PodcastEpisode PodcastSeries ProfilePage QAPage Question Quiz Recipe Review ScholarlyArticle SearchResultsPage SiteNavigationElement SocialMediaPosting SoftwareApplication TVEpisode TVSeries TechArticle VacationRental VideoGame VideoObject WebApplication WebPage WebPageElement WebSite".split(" "), LJ.CreativeWork],
-          ["BroadcastEvent BusinessEvent EducationEvent Festival MusicEvent SportsEvent TheaterEvent".split(" "), LJ.Event],
-          [WJ, LJ.Organization],
-          [VJ, LJ.Place],
-          ["Car IndividualProduct ProductGroup ProductModel".split(" "), LJ.Product]
+        Md = [
+          ["3DModel AboutPage Answer Article AudioObject Blog BlogPosting Book Clip CollectionPage Comment ContactPage Course CreativeWorkSeason CreativeWorkSeries DataCatalog DataDownload DataFeed Dataset DiscussionForumPosting Episode FAQPage Game HowTo HowToDirection HowToSection HowToStep HowToTip ImageObject LearningResource MediaObject Message MobileApplication Movie MusicPlaylist MusicRecording NewsArticle Photograph PodcastEpisode PodcastSeries ProfilePage QAPage Question Quiz Recipe Review ScholarlyArticle SearchResultsPage SiteNavigationElement SocialMediaPosting SoftwareApplication TVEpisode TVSeries TechArticle VacationRental VideoGame VideoObject WebApplication WebPage WebPageElement WebSite".split(" "), vd.CreativeWork],
+          ["BroadcastEvent BusinessEvent EducationEvent Festival MusicEvent SportsEvent TheaterEvent".split(" "), vd.Event],
+          [ed, vd.Organization],
+          [Id, vd.Place],
+          ["Car IndividualProduct ProductGroup ProductModel".split(" "), vd.Product]
         ];
 
-      function vJ(ss, ws) {
-        return jn.call(ss, ws) ? ss[ws] : void 0
+      function Jd(rr, Wr) {
+        return gx.call(rr, Wr) ? rr[Wr] : void 0
       }
 
-      function YJ(ss) {
-        const ws = typeof ss;
-        return kn(ss) || "string" === ws || "number" === ws || "boolean" === ws
+      function qd(rr) {
+        const Wr = typeof rr;
+        return Ux(rr) || "string" === Wr || "number" === Wr || "boolean" === Wr
       }
 
-      function aJ(ss, ws) {
-        return ws && function(ss) {
-          return qn(ss) && /^(https?:\/\/|\/|\.\.?\/)/i.test(ss.trim())
-        }(ss) ? ws(ss.trim()) || void 0 : ss
+      function Hd(rr, Wr) {
+        return Wr && function(rr) {
+          return Nx(rr) && /^(https?:\/\/|\/|\.\.?\/)/i.test(rr.trim())
+        }(rr) ? Wr(rr.trim()) || void 0 : rr
       }
 
-      function fJ(ss, ws) {
-        return Zn(ss) && ss.every(YJ) ? ss.map((ss => aJ(ss, ws))).filter((ss => !xn(ss))) : YJ(ss) ? aJ(ss, ws) : void 0
+      function ud(rr, Wr) {
+        return nx(rr) && rr.every(qd) ? rr.map((rr => Hd(rr, Wr))).filter((rr => !Bx(rr))) : qd(rr) ? Hd(rr, Wr) : void 0
       }
 
-      function NJ(ss, ws) {
-        if ("string" != typeof ss) return;
-        const Gs = ss.trim(),
-          us = Gs.indexOf("#"),
-          ns = 0 > us ? Gs : Gs.slice(us + 1);
-        if (ns && !(0 > us && (/^[a-z][a-z\d+.-]*:/i.test(Gs) || Gs.includes("/") || Gs.includes("?")))) try {
-          return ws(ns) ? ns : void 0
-        } catch (ss) {
+      function Td(rr, Wr) {
+        if ("string" != typeof rr) return;
+        const or = rr.trim(),
+          mr = or.indexOf("#"),
+          xr = 0 > mr ? or : or.slice(mr + 1);
+        if (xr && !(0 > mr && (/^[a-z][a-z\d+.-]*:/i.test(or) || or.includes("/") || or.includes("?")))) try {
+          return Wr(xr) ? xr : void 0
+        } catch (rr) {
           return
         }
       }
 
-      function XJ(ss) {
-        if (jn.call(LJ, ss)) return LJ[ss];
-        for (const [ws, Gs] of pJ)
-          if (ws.includes(ss)) return Gs
+      function Yd(rr) {
+        if (gx.call(vd, rr)) return vd[rr];
+        for (const [Wr, or] of Md)
+          if (Wr.includes(rr)) return or
       }
 
-      function AJ(ss, ws, Gs) {
-        Object.defineProperty(ss, ws, {
+      function sd(rr, Wr, or) {
+        Object.defineProperty(rr, Wr, {
           configurable: !0,
           enumerable: !0,
-          value: Gs,
+          value: or,
           writable: !0
         })
       }
 
-      function dJ(ss, ws, Gs, us) {
-        if (Zn(ss)) {
-          const ns = ss.map((ss => dJ(ss, ws, Gs, us))).filter((ss => !xn(ss)));
-          return ns.length ? ns : void 0
+      function yd(rr, Wr, or, mr) {
+        if (nx(rr)) {
+          const xr = rr.map((rr => yd(rr, Wr, or, mr))).filter((rr => !Bx(rr)));
+          return xr.length ? xr : void 0
         }
-        return iJ(ss, ws, Gs, us) || void 0
+        return Pd(rr, Wr, or, mr) || void 0
       }
 
-      function iJ(ss, ws, Gs, us) {
-        if (!Pn(ss) || ! function(ss) {
-            return ss.remainingNodes ? (ss.remainingNodes--, !0) : (ss.exceeded = !0, !1)
-          }(Gs)) return null;
-        const ns = vJ(ss, "@type"),
-          cs = function(ss) {
-            const ws = new Set,
-              Gs = "string" == typeof ss ? [ss] : Zn(ss) ? ss : [],
-              us = [];
-            for (const ns of Gs) {
-              if ("string" != typeof ns) continue;
-              const ss = ns.replace(/^https?:\/\/schema\.org\//, "");
-              if (100 >= ss.length && TJ.test(ss) && !ws.has(ss) && (ws.add(ss), us.push(ss), 20 === us.length)) break
+      function Pd(rr, Wr, or, mr) {
+        if (!Ex(rr) || ! function(rr) {
+            return rr.remainingNodes ? (rr.remainingNodes--, !0) : (rr.exceeded = !0, !1)
+          }(or)) return null;
+        const xr = Jd(rr, "@type"),
+          Vr = function(rr) {
+            const Wr = new Set,
+              or = "string" == typeof rr ? [rr] : nx(rr) ? rr : [],
+              mr = [];
+            for (const xr of or) {
+              if ("string" != typeof xr) continue;
+              const rr = xr.replace(/^https?:\/\/schema\.org\//, "");
+              if (100 >= rr.length && hd.test(rr) && !Wr.has(rr) && (Wr.add(rr), mr.push(rr), 20 === mr.length)) break
             }
-            return us
-          }(ns),
-          Es = cs.filter((ss => !!XJ(ss) && (!us || !us.length || us.includes(ss)))),
-          Ks = {};
-        for (const os of tJ) {
-          const us = "@type" === os ? cs.length ? "string" == typeof ns ? cs[0] : cs : void 0 : "@id" === os ? NJ(vJ(ss, os), ws) : fJ(vJ(ss, os), Gs.maskUrl);
-          xn(us) || AJ(Ks, os, us)
+            return mr
+          }(xr),
+          Zr = Vr.filter((rr => !!Yd(rr) && (!mr || !mr.length || mr.includes(rr)))),
+          dr = {};
+        for (const gr of Gd) {
+          const mr = "@type" === gr ? Vr.length ? "string" == typeof xr ? Vr[0] : Vr : void 0 : "@id" === gr ? Td(Jd(rr, gr), Wr) : ud(Jd(rr, gr), or.maskUrl);
+          Bx(mr) || sd(dr, gr, mr)
         }
-        for (const os of Es) {
-          const us = XJ(os);
-          for (const ns of Object.keys(us)) {
-            const cs = vJ(ss, ns),
-              Es = us[ns];
-            if (!0 === Es) {
-              const ss = fJ(cs, Gs.maskUrl);
-              xn(ss) || AJ(Ks, ns, ss)
+        for (const gr of Zr) {
+          const mr = Yd(gr);
+          for (const xr of Object.keys(mr)) {
+            const Vr = Jd(rr, xr),
+              Zr = mr[xr];
+            if (!0 === Zr) {
+              const rr = ud(Vr, or.maskUrl);
+              Bx(rr) || sd(dr, xr, rr)
             } else {
-              const ss = dJ(cs, ws, Gs, Es);
-              xn(ss) || AJ(Ks, ns, ss)
+              const rr = yd(Vr, Wr, or, Zr);
+              Bx(rr) || sd(dr, xr, rr)
             }
           }
         }
-        const bs = dJ(vJ(ss, "@graph"), ws, Gs);
-        return xn(bs) || AJ(Ks, "@graph", bs), Object.keys(Ks).length ? Ks : null
+        const Rr = yd(Jd(rr, "@graph"), Wr, or);
+        return Bx(Rr) || sd(dr, "@graph", Rr), Object.keys(dr).length ? dr : null
       }
 
-      function sK(ss, ws, Gs) {
-        if (!Pn(ss)) return null;
-        const ns = vJ(ss, "@context");
-        if ("string" != typeof ns || !/^https?:\/\/schema\.org\/?$/.test(ns)) return null;
-        const cs = iJ(ss, ws, Gs);
-        return cs ? us({
+      function jd(rr, Wr, or) {
+        if (!Ex(rr)) return null;
+        const xr = Jd(rr, "@context");
+        if ("string" != typeof xr || !/^https?:\/\/schema\.org\/?$/.test(xr)) return null;
+        const Vr = Pd(rr, Wr, or);
+        return Vr ? mr({
           "@context": "https://schema.org"
-        }, cs) : null
+        }, Vr) : null
       }
 
-      function wK(ss) {
-        var ws;
-        return "SCRIPT" === ss.nodeName && "application/ld+json" === (null === (ws = ss.getAttribute("type")) || void 0 === ws ? void 0 : ws.trim().toLowerCase())
+      function rR(rr) {
+        var Wr;
+        return "SCRIPT" === rr.nodeName && "application/ld+json" === (null === (Wr = rr.getAttribute("type")) || void 0 === Wr ? void 0 : Wr.trim().toLowerCase())
       }
 
-      function GK(ss, ws, Gs) {
-        if ("string" == typeof ws ? ss.classList.contains(ws) : ws && Array.from(ss.classList).some((ss => (ws.lastIndex = 0, ws.test(ss))))) return !0;
+      function WR(rr, Wr, or) {
+        if ("string" == typeof Wr ? rr.classList.contains(Wr) : Wr && Array.from(rr.classList).some((rr => (Wr.lastIndex = 0, Wr.test(rr))))) return !0;
         try {
-          return !!Gs && ss.matches(Gs)
-        } catch (ss) {
+          return !!or && rr.matches(or)
+        } catch (rr) {
           return !1
         }
       }
 
-      function uK(ss, ws, Gs) {
-        for (let us = ss; us;) {
-          if (GK(us, ws, Gs)) return !0;
-          const ss = us.parentNode;
-          us = us.parentElement || (ss && ss.nodeType === ss.DOCUMENT_FRAGMENT_NODE ? ss.host : null)
+      function oR(rr, Wr, or) {
+        for (let mr = rr; mr;) {
+          if (WR(mr, Wr, or)) return !0;
+          const rr = mr.parentNode;
+          mr = mr.parentElement || (rr && rr.nodeType === rr.DOCUMENT_FRAGMENT_NODE ? rr.host : null)
         }
         return !1
       }
 
-      function nK(ss) {
-        return wK(ss) ? [ss] : ss.nodeType !== ss.ELEMENT_NODE ? [] : Array.from(ss.querySelectorAll("script")).filter(wK)
+      function mR(rr) {
+        return rR(rr) ? [rr] : rr.nodeType !== rr.ELEMENT_NODE ? [] : Array.from(rr.querySelectorAll("script")).filter(rR)
       }
 
-      function cK(ss) {
-        return Pn(ss) ? ss.network_timing : ss
+      function xR(rr) {
+        return Ex(rr) ? rr.network_timing : rr
       }
-      const EK = Sn("[SessionRecording]"),
-        JK = [1, 2, 3, 4, 5, 6, 7, 12],
-        KK = ss => ({
-          rrwebMethod: ss,
+      const VR = bx("[SessionRecording]"),
+        ZR = [1, 2, 3, 4, 5, 6, 7, 12],
+        dR = rr => ({
+          rrwebMethod: rr,
           enqueuedAt: Date.now(),
           attempt: 1
         });
 
-      function jK() {
-        var ss;
-        return null == Jn || null === (ss = Jn.__PosthogExtensions__) || void 0 === ss ? void 0 : ss.rrweb
+      function RR() {
+        var rr;
+        return null == dx || null === (rr = dx.__PosthogExtensions__) || void 0 === rr ? void 0 : rr.rrweb
       }
 
-      function bK() {
-        var ss;
-        return null === (ss = jK()) || void 0 === ss ? void 0 : ss.record
+      function gR() {
+        var rr;
+        return null === (rr = RR()) || void 0 === rr ? void 0 : rr.record
       }
 
-      function oK(ss) {
+      function XR(rr) {
         try {
-          return JSON.stringify(ss)
-        } catch (ws) {
-          if (ws instanceof RangeError) throw ws;
-          return JSON.stringify(ss, BE())
+          return JSON.stringify(rr)
+        } catch (Wr) {
+          if (Wr instanceof RangeError) throw Wr;
+          return JSON.stringify(rr, wZ())
         }
       }
 
-      function ZK(ss) {
-        return xJ(function(ss, ws) {
-          void 0 === ws && (ws = {});
-          var Gs = function() {
-              var ss = 4294967295;
+      function nR(rr) {
+        return Sd(function(rr, Wr) {
+          void 0 === Wr && (Wr = {});
+          var or = function() {
+              var rr = 4294967295;
               return {
-                p(ws) {
-                  for (var Gs = ss, us = 0; ws.length > us; ++us) Gs = UJ[255 & Gs ^ ws[us]] ^ Gs >>> 8;
-                  ss = Gs
+                p(Wr) {
+                  for (var or = rr, mr = 0; Wr.length > mr; ++mr) or = Xd[255 & or ^ Wr[mr]] ^ or >>> 8;
+                  rr = or
                 },
-                d: () => 4294967295 ^ ss
+                d: () => 4294967295 ^ rr
               }
             }(),
-            us = ss.length;
-          Gs.p(ss);
-          var ns, cs, Es, Ks, bs = (Ks = 10 + ((ns = ws).filename && ns.filename.length + 1 || 0), function(ss, ws, Gs, us, ns, cs) {
-              var Es = ss.length,
-                Ks = new SE(us + Es + 5 * (1 + Math.floor(Es / 7e3)) + 8),
-                bs = Ks.subarray(us, Ks.length - 8),
-                os = 0;
-              if (!ws || 8 > Es)
-                for (var Zs = 0; Es >= Zs; Zs += 65535) {
-                  var Us = Zs + 65535;
-                  Es > Us ? os = bJ(bs, os, ss.subarray(Zs, Us)) : (bs[Zs] = cs, os = bJ(bs, os, ss.subarray(Zs, Es)))
+            mr = rr.length;
+          or.p(rr);
+          var xr, Vr, Zr, dr, Rr = (dr = 10 + ((xr = Wr).filename && xr.filename.length + 1 || 0), function(rr, Wr, or, mr, xr, Vr) {
+              var Zr = rr.length,
+                dr = new cZ(mr + Zr + 5 * (1 + Math.floor(Zr / 7e3)) + 8),
+                Rr = dr.subarray(mr, dr.length - 8),
+                gr = 0;
+              if (!Wr || 8 > Zr)
+                for (var Xr = 0; Zr >= Xr; Xr += 65535) {
+                  var nr = Xr + 65535;
+                  Zr > nr ? gr = dd(Rr, gr, rr.subarray(Xr, nr)) : (Rr[Xr] = Vr, gr = dd(Rr, gr, rr.subarray(Xr, Zr)))
                 } else {
-                  for (var Ps = ZJ[ws - 1], xs = Ps >>> 13, qs = 8191 & Ps, ks = (1 << Gs) - 1, Qs = new tE(32768), Ms = new tE(ks + 1), ls = Math.ceil(Gs / 3), Cs = 2 * ls, ms = function(ws) {
-                      return (ss[ws] ^ ss[ws + 1] << ls ^ ss[ws + 2] << Cs) & ks
-                    }, gs = new RE(25e3), rs = new tE(288), Ds = new tE(32), ys = 0, Fs = 0, zs = (Zs = 0, 0), Os = 0, Is = 0; Es > Zs; ++Zs) {
-                    var es = ms(Zs),
-                      Bs = 32767 & Zs,
-                      Hs = Ms[es];
-                    if (Qs[Bs] = Hs, Ms[es] = Bs, Zs >= Os) {
-                      var Ts = Es - Zs;
-                      if ((ys > 7e3 || zs > 24576) && Ts > 423) {
-                        os = oJ(ss, bs, 0, gs, rs, Ds, Fs, zs, Is, Zs - Is, os), zs = ys = Fs = 0, Is = Zs;
-                        for (var hs = 0; 286 > hs; ++hs) rs[hs] = 0;
-                        for (hs = 0; 30 > hs; ++hs) Ds[hs] = 0
+                  for (var Sr = gd[Wr - 1], Er = Sr >>> 13, Br = 8191 & Sr, Nr = (1 << or) - 1, Ur = new bZ(32768), zr = new bZ(Nr + 1), Dr = Math.ceil(or / 3), pr = 2 * Dr, Kr = function(Wr) {
+                      return (rr[Wr] ^ rr[Wr + 1] << Dr ^ rr[Wr + 2] << pr) & Nr
+                    }, Lr = new GZ(25e3), lr = new bZ(288), Qr = new bZ(32), Fr = 0, ar = 0, Cr = (Xr = 0, 0), Ar = 0, fr = 0; Zr > Xr; ++Xr) {
+                    var wr = Kr(Xr),
+                      Or = 32767 & Xr,
+                      kr = zr[wr];
+                    if (Ur[Or] = kr, zr[wr] = Or, Xr >= Ar) {
+                      var hr = Zr - Xr;
+                      if ((Fr > 7e3 || Cr > 24576) && hr > 423) {
+                        gr = Rd(rr, Rr, 0, Lr, lr, Qr, ar, Cr, fr, Xr - fr, gr), Cr = Fr = ar = 0, fr = Xr;
+                        for (var cr = 0; 286 > cr; ++cr) lr[cr] = 0;
+                        for (cr = 0; 30 > cr; ++cr) Qr[cr] = 0
                       }
-                      var Ss = 2,
-                        ts = 0,
-                        Rs = qs,
-                        Ws = Bs - Hs & 32767;
-                      if (Ts > 2 && es == ms(Zs - Ws))
-                        for (var Vs = Math.min(xs, Ts) - 1, Ls = Math.min(32767, Zs), ps = Math.min(258, Ts); Ls >= Ws && --Rs && Bs != Hs;) {
-                          if (ss[Zs + Ss] == ss[Zs + Ss - Ws]) {
-                            for (var vs = 0; ps > vs && ss[Zs + vs] == ss[Zs + vs - Ws]; ++vs);
-                            if (vs > Ss) {
-                              if (Ss = vs, ts = Ws, vs > Vs) break;
-                              var Ys = Math.min(Ws, vs - 2),
-                                as = 0;
-                              for (hs = 0; Ys > hs; ++hs) {
-                                var fs = Zs - Ws + hs + 32768 & 32767,
-                                  Ns = fs - Qs[fs] + 32768 & 32767;
-                                Ns > as && (as = Ns, Hs = fs)
+                      var br = 2,
+                        Gr = 0,
+                        tr = Br,
+                        er = Or - kr & 32767;
+                      if (hr > 2 && wr == Kr(Xr - er))
+                        for (var Ir = Math.min(Er, hr) - 1, vr = Math.min(32767, Xr), Mr = Math.min(258, hr); vr >= er && --tr && Or != kr;) {
+                          if (rr[Xr + br] == rr[Xr + br - er]) {
+                            for (var Jr = 0; Mr > Jr && rr[Xr + Jr] == rr[Xr + Jr - er]; ++Jr);
+                            if (Jr > br) {
+                              if (br = Jr, Gr = er, Jr > Ir) break;
+                              var qr = Math.min(er, Jr - 2),
+                                Hr = 0;
+                              for (cr = 0; qr > cr; ++cr) {
+                                var ur = Xr - er + cr + 32768 & 32767,
+                                  Tr = ur - Ur[ur] + 32768 & 32767;
+                                Tr > Hr && (Hr = Tr, kr = ur)
                               }
                             }
                           }
-                          Ws += (Bs = Hs) - (Hs = Qs[Bs]) + 32768 & 32767
+                          er += (Or = kr) - (kr = Ur[Or]) + 32768 & 32767
                         }
-                      if (ts) {
-                        gs[zs++] = 268435456 | YE[Ss] << 18 | aE[ts];
-                        var Xs = 31 & YE[Ss],
-                          As = 31 & aE[ts];
-                        Fs += WE[Xs] + VE[As], ++rs[257 + Xs], ++Ds[As], Os = Zs + Ss, ++ys
-                      } else gs[zs++] = ss[Zs], ++rs[ss[Zs]]
+                      if (Gr) {
+                        Lr[Cr++] = 268435456 | JZ[br] << 18 | qZ[Gr];
+                        var Yr = 31 & JZ[br],
+                          sr = 31 & qZ[Gr];
+                        ar += tZ[Yr] + eZ[sr], ++lr[257 + Yr], ++Qr[sr], Ar = Xr + br, ++Fr
+                      } else Lr[Cr++] = rr[Xr], ++lr[rr[Xr]]
                     }
                   }
-                  os = oJ(ss, bs, cs, gs, rs, Ds, Fs, zs, Is, Zs - Is, os)
+                  gr = Rd(rr, Rr, Vr, Lr, lr, Qr, ar, Cr, fr, Xr - fr, gr)
                 }
-              return uJ(Ks, 0, us + GJ(os) + 8)
-            }(cs = ss, null == (Es = ws).level ? 6 : Es.level, null == Es.mem ? Math.ceil(1.5 * Math.max(8, Math.min(13, Math.log(cs.length)))) : 12 + Es.mem, Ks, 0, !0)),
-            os = bs.length;
-          return function(ss, ws) {
-            var Gs = ws.filename;
-            if (ss[0] = 31, ss[1] = 139, ss[2] = 8, ss[8] = 2 > ws.level ? 4 : 9 == ws.level ? 2 : 0, ss[9] = 3, 0 != ws.mtime && PJ(ss, 4, Math.floor(new Date(ws.mtime || Date.now()) / 1e3)), Gs) {
-              ss[3] = 8;
-              for (var us = 0; Gs.length >= us; ++us) ss[us + 10] = Gs.charCodeAt(us)
+              return rd(dr, 0, mr + jZ(gr) + 8)
+            }(Vr = rr, null == (Zr = Wr).level ? 6 : Zr.level, null == Zr.mem ? Math.ceil(1.5 * Math.max(8, Math.min(13, Math.log(Vr.length)))) : 12 + Zr.mem, dr, 0, !0)),
+            gr = Rr.length;
+          return function(rr, Wr) {
+            var or = Wr.filename;
+            if (rr[0] = 31, rr[1] = 139, rr[2] = 8, rr[8] = 2 > Wr.level ? 4 : 9 == Wr.level ? 2 : 0, rr[9] = 3, 0 != Wr.mtime && nd(rr, 4, Math.floor(new Date(Wr.mtime || Date.now()) / 1e3)), or) {
+              rr[3] = 8;
+              for (var mr = 0; or.length >= mr; ++mr) rr[mr + 10] = or.charCodeAt(mr)
             }
-          }(bs, ws), PJ(bs, os - 8, Gs.d()), PJ(bs, os - 4, us), bs
-        }(function(ss) {
-          var ws = ss.length;
-          if ("undefined" != typeof TextEncoder) return (new TextEncoder).encode(ss);
-          for (var Gs = new SE(ss.length + (ss.length >>> 1)), us = 0, ns = function(ss) {
-              Gs[us++] = ss
-            }, cs = 0; ws > cs; ++cs) {
-            if (us + 5 > Gs.length) {
-              var Es = new SE(us + 8 + (ws - cs << 1));
-              Es.set(Gs), Gs = Es
+          }(Rr, Wr), nd(Rr, gr - 8, or.d()), nd(Rr, gr - 4, mr), Rr
+        }(function(rr) {
+          var Wr = rr.length;
+          if ("undefined" != typeof TextEncoder) return (new TextEncoder).encode(rr);
+          for (var or = new cZ(rr.length + (rr.length >>> 1)), mr = 0, xr = function(rr) {
+              or[mr++] = rr
+            }, Vr = 0; Wr > Vr; ++Vr) {
+            if (mr + 5 > or.length) {
+              var Zr = new cZ(mr + 8 + (Wr - Vr << 1));
+              Zr.set(or), or = Zr
             }
-            var Ks = ss.charCodeAt(cs);
-            128 > Ks ? ns(Ks) : 2048 > Ks ? (ns(192 | Ks >>> 6), ns(128 | 63 & Ks)) : Ks > 55295 && 57344 > Ks ? (ns(240 | (Ks = 65536 + (1047552 & Ks) | 1023 & ss.charCodeAt(++cs)) >>> 18), ns(128 | Ks >>> 12 & 63), ns(128 | Ks >>> 6 & 63), ns(128 | 63 & Ks)) : (ns(224 | Ks >>> 12), ns(128 | Ks >>> 6 & 63), ns(128 | 63 & Ks))
+            var dr = rr.charCodeAt(Vr);
+            128 > dr ? xr(dr) : 2048 > dr ? (xr(192 | dr >>> 6), xr(128 | 63 & dr)) : dr > 55295 && 57344 > dr ? (xr(240 | (dr = 65536 + (1047552 & dr) | 1023 & rr.charCodeAt(++Vr)) >>> 18), xr(128 | dr >>> 12 & 63), xr(128 | dr >>> 6 & 63), xr(128 | 63 & dr)) : (xr(224 | dr >>> 12), xr(128 | dr >>> 6 & 63), xr(128 | 63 & dr))
           }
-          return uJ(Gs, 0, us)
-        }(oK(ss))), !0)
+          return rd(or, 0, mr)
+        }(XR(rr))), !0)
       }
 
-      function UK(ss) {
-        return PK.apply(this, arguments)
+      function SR(rr) {
+        return ER.apply(this, arguments)
       }
 
-      function PK() {
-        return PK = cs((function*(ss) {
-          const ws = yield function(ss) {
-            return en.apply(this, arguments)
-          }(oK(ss), MJ.DEBUG, {
+      function ER() {
+        return ER = Vr((function*(rr) {
+          const Wr = yield function(rr) {
+            return wx.apply(this, arguments)
+          }(XR(rr), Ud.DEBUG, {
             rethrow: !0
           });
-          return xJ(new Uint8Array(yield ws.arrayBuffer()), !0)
-        })), PK.apply(this, arguments)
+          return Sd(new Uint8Array(yield Wr.arrayBuffer()), !0)
+        })), ER.apply(this, arguments)
       }
-      let xK, qK;
-      const kK = "undefined" != typeof globalThis && "CompressionStream" in globalThis && "TextEncoder" in globalThis && "Response" in globalThis && "function" == typeof Response.prototype.blob;
-      let QK = !1;
+      let BR, NR;
+      const UR = "undefined" != typeof globalThis && "CompressionStream" in globalThis && "TextEncoder" in globalThis && "Response" in globalThis && "function" == typeof Response.prototype.blob;
+      let zR = !1;
 
-      function MK(ss) {
-        var ws;
-        return Zn(ss) && 0 === ss.length ? (xK = null !== (ws = xK) && void 0 !== ws ? ws : ZK([]), xK) : ZK(ss)
-      }
-
-      function lK(ss) {
-        return CK.apply(this, arguments)
+      function DR(rr) {
+        var Wr;
+        return nx(rr) && 0 === rr.length ? (BR = null !== (Wr = BR) && void 0 !== Wr ? Wr : nR([]), BR) : nR(rr)
       }
 
-      function CK() {
-        return (CK = cs((function*(ss) {
-          var ws;
-          return Zn(ss) && 0 === ss.length ? xK || (qK = null !== (ws = qK) && void 0 !== ws ? ws : UK([]).then((ss => (xK = ss, ss))).catch((ss => {
-            throw xK = void 0, qK = void 0, ss
-          })), qK) : UK(ss)
+      function pR(rr) {
+        return KR.apply(this, arguments)
+      }
+
+      function KR() {
+        return (KR = Vr((function*(rr) {
+          var Wr;
+          return nx(rr) && 0 === rr.length ? BR || (NR = null !== (Wr = NR) && void 0 !== Wr ? Wr : SR([]).then((rr => (BR = rr, rr))).catch((rr => {
+            throw BR = void 0, NR = void 0, rr
+          })), NR) : SR(rr)
         }))).apply(this, arguments)
       }
 
-      function mK(ss) {
-        return kK && !QK && function(ss) {
-          return 2 === ss.type || 3 === ss.type && (0 === ss.data.source || 8 === ss.data.source)
-        }(ss)
+      function LR(rr) {
+        return UR && !zR && function(rr) {
+          return 2 === rr.type || 3 === rr.type && (0 === rr.data.source || 8 === rr.data.source)
+        }(rr)
       }
 
-      function gK(ss) {
+      function lR(rr) {
         return {
-          event: ss,
-          size: TE(ss)
+          event: rr,
+          size: kZ(rr)
         }
       }
 
-      function rK(ss, ws) {
-        return us(us({}, ss), {}, {
-          data: ws,
+      function QR(rr, Wr) {
+        return mr(mr({}, rr), {}, {
+          data: Wr,
           cv: "2024-10"
         })
       }
 
-      function DK(ss, ws) {
-        return us(us({}, ss), {}, {
+      function FR(rr, Wr) {
+        return mr(mr({}, rr), {}, {
           cv: "2024-10",
-          data: us(us({}, ss.data), ws)
+          data: mr(mr({}, rr.data), Wr)
         })
       }
 
-      function yK(ss) {
+      function aR(rr) {
         try {
-          if (2 === ss.type) return gK(rK(ss, ZK(ss.data)));
-          if (3 === ss.type && 0 === ss.data.source) return gK(DK(ss, {
-            texts: MK(ss.data.texts),
-            attributes: MK(ss.data.attributes),
-            removes: MK(ss.data.removes),
-            adds: MK(ss.data.adds)
+          if (2 === rr.type) return lR(QR(rr, nR(rr.data)));
+          if (3 === rr.type && 0 === rr.data.source) return lR(FR(rr, {
+            texts: DR(rr.data.texts),
+            attributes: DR(rr.data.attributes),
+            removes: DR(rr.data.removes),
+            adds: DR(rr.data.adds)
           }));
-          if (3 === ss.type && 8 === ss.data.source) return gK(DK(ss, {
-            adds: ss.data.adds ? ZK(ss.data.adds) : void 0,
-            removes: ss.data.removes ? ZK(ss.data.removes) : void 0
+          if (3 === rr.type && 8 === rr.data.source) return lR(FR(rr, {
+            adds: rr.data.adds ? nR(rr.data.adds) : void 0,
+            removes: rr.data.removes ? nR(rr.data.removes) : void 0
           }))
-        } catch (ss) {
-          EK.warn("could not compress event - will use uncompressed event", ss)
+        } catch (rr) {
+          VR.warn("could not compress event - will use uncompressed event", rr)
         }
         return {
-          event: ss,
-          size: HE(ss)
+          event: rr,
+          size: OZ(rr)
         }
       }
 
-      function FK() {
-        return (FK = cs((function*(ss) {
+      function CR() {
+        return (CR = Vr((function*(rr) {
           try {
-            if (2 === ss.type) return gK(rK(ss, yield UK(ss.data)));
-            if (3 === ss.type && 0 === ss.data.source) {
-              const [ws, Gs, us, ns] = yield Promise.all([lK(ss.data.texts), lK(ss.data.attributes), lK(ss.data.removes), lK(ss.data.adds)]);
-              return gK(DK(ss, {
-                texts: ws,
-                attributes: Gs,
-                removes: us,
-                adds: ns
+            if (2 === rr.type) return lR(QR(rr, yield SR(rr.data)));
+            if (3 === rr.type && 0 === rr.data.source) {
+              const [Wr, or, mr, xr] = yield Promise.all([pR(rr.data.texts), pR(rr.data.attributes), pR(rr.data.removes), pR(rr.data.adds)]);
+              return lR(FR(rr, {
+                texts: Wr,
+                attributes: or,
+                removes: mr,
+                adds: xr
               }))
             }
-            if (3 === ss.type && 8 === ss.data.source) {
-              const [ws, Gs] = yield Promise.all([ss.data.adds ? UK(ss.data.adds) : void 0, ss.data.removes ? UK(ss.data.removes) : void 0]);
-              return gK(DK(ss, {
-                adds: ws,
-                removes: Gs
+            if (3 === rr.type && 8 === rr.data.source) {
+              const [Wr, or] = yield Promise.all([rr.data.adds ? SR(rr.data.adds) : void 0, rr.data.removes ? SR(rr.data.removes) : void 0]);
+              return lR(FR(rr, {
+                adds: Wr,
+                removes: or
               }))
             }
-          } catch (ws) {
-            return (ss => {
-              if (!ss || "object" != typeof ss) return !1;
-              const ws = "name" in ss ? String(ss.name) : "";
-              return (ss => !(!ss || "object" != typeof ss) && "NotReadableError" === ("name" in ss ? String(ss.name) : ""))(ss) || ws === yn
-            })(ws) && (QK = !0), EK.warn("could not compress event asynchronously - trying synchronous compression", ws), yK(ss)
+          } catch (Wr) {
+            return (rr => {
+              if (!rr || "object" != typeof rr) return !1;
+              const Wr = "name" in rr ? String(rr.name) : "";
+              return (rr => !(!rr || "object" != typeof rr) && "NotReadableError" === ("name" in rr ? String(rr.name) : ""))(rr) || Wr === Fx
+            })(Wr) && (zR = !0), VR.warn("could not compress event asynchronously - trying synchronous compression", Wr), aR(rr)
           }
           return {
-            event: ss,
-            size: HE(ss)
+            event: rr,
+            size: OZ(rr)
           }
         }))).apply(this, arguments)
       }
 
-      function zK(ss, ws) {
-        return 5 === ss.type && ss.data.tag === ws
+      function AR(rr, Wr) {
+        return 5 === rr.type && rr.data.tag === Wr
       }
 
-      function OK(ss) {
-        return zK(ss, "sessionIdle")
+      function fR(rr) {
+        return AR(rr, "sessionIdle")
       }
 
-      function IK(ss) {
-        return zK(ss, "$session_ending")
+      function wR(rr) {
+        return AR(rr, "$session_ending")
       }
 
-      function eK(ss) {
-        return zK(ss, "$session_starting")
+      function OR(rr) {
+        return AR(rr, "$session_starting")
       }
-      var BK = class {
+      var kR = class {
         get sessionId() {
           return this.Xt
         }
@@ -7657,73 +7657,73 @@ export const modules = {
           return this._instance.config.session_recording.session_idle_threshold_ms || 3e5
         }
         get ee() {
-          return OJ(this._instance.get_property(ac), this.sessionId)
+          return Ad(this._instance.get_property(qV), this.sessionId)
         }
         get zt() {
-          var ss;
-          const ws = null === (ss = this.ne) || void 0 === ss ? void 0 : ss.sampleRate;
-          return Mn(ws) ? ws : null
+          var rr;
+          const Wr = null === (rr = this.ne) || void 0 === rr ? void 0 : rr.sampleRate;
+          return Dx(Wr) ? Wr : null
         }
         get ie() {
-          var ss, ws;
-          return null !== (ss = null === (ws = this.re) || void 0 === ws ? void 0 : ws.getMinimumDuration(this.sessionId)) && void 0 !== ss ? ss : null
+          var rr, Wr;
+          return null !== (rr = null === (Wr = this.re) || void 0 === Wr ? void 0 : Wr.getMinimumDuration(this.sessionId)) && void 0 !== rr ? rr : null
         }
-        constructor(ss, ws) {
-          this._instance = ss, this.oe = "/s/", this._forceAllowLocalhostNetworkCapture = !1, this.se = void 0, this.ae = !1, this.le = Date.now(), this.ue = !1, this.ce = [], this.de = "unknown", this.he = 0, this.fe = 0, this.ve = 0, this.pe = 0, this.me = 0, this.ge = !1, this.ye = !1, this.be = !1, this.we = !1, this.ke = !1, this._e = !1, this.Se = !1, this.xe = !1, this.Ce = !1, this.Ie = !1, this.Me = !1, this.Te = void 0, this.Re = void 0, this.Ee = !1, this.Ae = [], this.$e = 0, this.Oe = 0, this.Pe = !1, this.Le = void 0, this.Wt = void 0, this.De = void 0, this.Fe = void 0, this.Ne = void 0, this.qe = (ss, ws, Gs) => {
-            var us, ns, cs, Es;
-            if (!Gs) return;
-            if (ss === this.Xt && ws === this.je) return;
-            const Ks = !Gs.noSessionId && (Gs.activityTimeout || Gs.sessionPastMaximumLength),
-              bs = this.Xt,
-              os = this.je;
-            var Zs;
-            if (Ks && this.Vt("$session_ending", {
-                currentSessionId: bs,
-                currentWindowId: os,
-                nextSessionId: ss,
-                nextWindowId: ws,
-                changeReason: Gs,
+        constructor(rr, Wr) {
+          this._instance = rr, this.oe = "/s/", this._forceAllowLocalhostNetworkCapture = !1, this.se = void 0, this.ae = !1, this.le = Date.now(), this.ue = !1, this.ce = [], this.de = "unknown", this.he = 0, this.fe = 0, this.ve = 0, this.pe = 0, this.me = 0, this.ge = !1, this.ye = !1, this.be = !1, this.we = !1, this.ke = !1, this._e = !1, this.Se = !1, this.xe = !1, this.Ce = !1, this.Ie = !1, this.Me = !1, this.Te = void 0, this.Re = void 0, this.Ee = !1, this.Ae = [], this.$e = 0, this.Oe = 0, this.Pe = !1, this.Le = void 0, this.Wt = void 0, this.De = void 0, this.Fe = void 0, this.Ne = void 0, this.qe = (rr, Wr, or) => {
+            var mr, xr, Vr, Zr;
+            if (!or) return;
+            if (rr === this.Xt && Wr === this.je) return;
+            const dr = !or.noSessionId && (or.activityTimeout || or.sessionPastMaximumLength),
+              Rr = this.Xt,
+              gr = this.je;
+            var Xr;
+            if (dr && this.Vt("$session_ending", {
+                currentSessionId: Rr,
+                currentWindowId: gr,
+                nextSessionId: rr,
+                nextWindowId: Wr,
+                changeReason: or,
                 lastActivityTimestamp: this.le,
-                flushed_size: null === (Zs = this.Be) || void 0 === Zs ? void 0 : Zs.currentTrackedSize(bs)
-              }), null === (us = this._instance.persistence) || void 0 === us || us.unregister("$debug_first_full_snapshot_timestamp"), null === (ns = jK()) || void 0 === ns || null === (cs = ns.resetMaxDepthState) || void 0 === cs || cs.call(ns), this.Vt("$session_id_change", {
-                sessionId: ss,
-                windowId: ws,
-                changeReason: Gs
-              }), this.ze(), !(!1 === this.de && this.isStarted || this.Xt === ss && this.je === ws)) {
-              const ws = this.Xt !== ss && !1 !== this.de;
-              this.de = "unknown", this.He(ws)
+                flushed_size: null === (Xr = this.Be) || void 0 === Xr ? void 0 : Xr.currentTrackedSize(Rr)
+              }), null === (mr = this._instance.persistence) || void 0 === mr || mr.unregister("$debug_first_full_snapshot_timestamp"), null === (xr = RR()) || void 0 === xr || null === (Vr = xr.resetMaxDepthState) || void 0 === Vr || Vr.call(xr), this.Vt("$session_id_change", {
+                sessionId: rr,
+                windowId: Wr,
+                changeReason: or
+              }), this.ze(), !(!1 === this.de && this.isStarted || this.Xt === rr && this.je === Wr)) {
+              const Wr = this.Xt !== rr && !1 !== this.de;
+              this.de = "unknown", this.He(Wr)
             }
-            Ks && this.Vt("$session_starting", {
-              previousSessionId: bs,
-              previousWindowId: os,
-              nextSessionId: ss,
-              nextWindowId: ws,
-              changeReason: Gs,
+            dr && this.Vt("$session_starting", {
+              previousSessionId: Rr,
+              previousWindowId: gr,
+              nextSessionId: rr,
+              nextWindowId: Wr,
+              changeReason: or,
               lastActivityTimestamp: this.le
-            }), null === (Es = this.re) || void 0 === Es || Es.makeSamplingDecisions(ss)
+            }), null === (Zr = this.re) || void 0 === Zr || Zr.makeSamplingDecisions(rr)
           }, this.Ue = !1, this.We = () => {
-            var ss;
-            return (null === (ss = this._instance.persistence) || void 0 === ss ? void 0 : ss.props.$session_past_minimum_duration) === this.Xt
+            var rr;
+            return (null === (rr = this._instance.persistence) || void 0 === rr ? void 0 : rr.props.$session_past_minimum_duration) === this.Xt
           }, this.Ve = () => {
-            var ss, ws;
+            var rr, Wr;
             if (0 === this.Rt.data.length) return null;
-            const Gs = null === (ss = this.Rt.data[0]) || void 0 === ss ? void 0 : ss.timestamp,
-              us = null === (ws = this.Rt.data[this.Rt.data.length - 1]) || void 0 === ws ? void 0 : ws.timestamp;
-            return Mn(Gs) && Mn(us) ? us - Gs : null
+            const or = null === (rr = this.Rt.data[0]) || void 0 === rr ? void 0 : rr.timestamp,
+              mr = null === (Wr = this.Rt.data[this.Rt.data.length - 1]) || void 0 === Wr ? void 0 : Wr.timestamp;
+            return Dx(or) && Dx(mr) ? mr - or : null
           }, this.Ge = () => {
-            var ss, ws;
-            const Gs = this.ie;
-            if (!Mn(Gs)) return !1;
-            if (null === (ss = null === (ws = this._instance.config.session_recording) || void 0 === ws ? void 0 : ws.strictMinimumDuration) || void 0 === ss || !ss) {
-              const ss = this.Qe;
-              return Mn(ss) && ss >= 0 && Gs > ss
+            var rr, Wr;
+            const or = this.ie;
+            if (!Dx(or)) return !1;
+            if (null === (rr = null === (Wr = this._instance.config.session_recording) || void 0 === Wr ? void 0 : Wr.strictMinimumDuration) || void 0 === rr || !rr) {
+              const rr = this.Qe;
+              return Dx(rr) && rr >= 0 && or > rr
             }
             if (this.We()) return !1;
-            const us = this.Ve();
-            return !!kn(us) || Gs > us || (null === (ns = this._instance.persistence) || void 0 === ns || ns.register({
+            const mr = this.Ve();
+            return !!Ux(mr) || or > mr || (null === (xr = this._instance.persistence) || void 0 === xr || xr.register({
               $session_past_minimum_duration: this.Xt
             }), !1);
-            var ns
+            var xr
           }, this.Ze = () => {
             "buffering" !== this.status ? (this.ge && this.ye && this.Je && (this.Ke(void 0), this.be && (this.be = !1, this.jt())), this.Xe(), this.Ye(!0)) : this.tn()
           }, this.en = () => {
@@ -7733,314 +7733,314 @@ export const modules = {
           }, this.rn = () => {
             this.Vt("browser online", {})
           }, this.sn = () => {
-            (null == nn ? void 0 : nn.visibilityState) && ("visible" === nn.visibilityState && (this.Je = !0), this.Vt("window " + nn.visibilityState, {}))
-          }, this.Je = null == ws || ws;
+            (null == xx ? void 0 : xx.visibilityState) && ("visible" === xx.visibilityState && (this.Je = !0), this.Vt("window " + xx.visibilityState, {}))
+          }, this.Je = null == Wr || Wr;
           const {
-            sessionId: Gs,
-            windowId: us,
-            sessionStartTimestamp: ns
+            sessionId: or,
+            windowId: mr,
+            sessionStartTimestamp: xr
           } = this.Yt.checkAndGetSessionAndWindowId();
-          this.Xt = Gs, this.je = us, this._sessionStartTimestamp = ns, this.et = new FE(this._instance), this.Y = new yE(this._instance), this.tt = new zE(this._instance), this.Rt = this.tn(), this.an = "ph_replay_pending_buffer_" + JSON.stringify([this._instance.config.persistence_name || this._instance.config.token, this._instance.config.token]), this.Yt.sessionTimeoutMs > this.te || EK.warn(`session_idle_threshold_ms (${this.te}) is greater than the session timeout (${this.Yt.sessionTimeoutMs}). Session will never be detected as idle`), this.Be = new lJ(this._instance)
+          this.Xt = or, this.je = mr, this._sessionStartTimestamp = xr, this.et = new FZ(this._instance), this.Y = new QZ(this._instance), this.tt = new aZ(this._instance), this.Rt = this.tn(), this.an = "ph_replay_pending_buffer_" + JSON.stringify([this._instance.config.persistence_name || this._instance.config.token, this._instance.config.token]), this.Yt.sessionTimeoutMs > this.te || VR.warn(`session_idle_threshold_ms (${this.te}) is greater than the session timeout (${this.Yt.sessionTimeoutMs}). Session will never be detected as idle`), this.Be = new zd(this._instance)
         }
-        setDocumentWasEverVisible(ss) {
-          ss && (this.Je = !0)
+        setDocumentWasEverVisible(rr) {
+          rr && (this.Je = !0)
         }
         get ln() {
-          var ss, ws, Gs, us, ns, cs, Es, Ks, bs;
-          const os = null === (ss = this.ne) || void 0 === ss ? void 0 : ss.masking,
-            Zs = {
-              maskAllInputs: null === (ws = this._instance.config.session_recording) || void 0 === ws ? void 0 : ws.maskAllInputs,
-              maskTextSelector: null === (Gs = this._instance.config.session_recording) || void 0 === Gs ? void 0 : Gs.maskTextSelector,
-              blockSelector: null === (us = this._instance.config.session_recording) || void 0 === us ? void 0 : us.blockSelector,
-              maskAllElementAttributes: null === (ns = this._instance.config.session_recording) || void 0 === ns ? void 0 : ns.maskAllElementAttributes
+          var rr, Wr, or, mr, xr, Vr, Zr, dr, Rr;
+          const gr = null === (rr = this.ne) || void 0 === rr ? void 0 : rr.masking,
+            Xr = {
+              maskAllInputs: null === (Wr = this._instance.config.session_recording) || void 0 === Wr ? void 0 : Wr.maskAllInputs,
+              maskTextSelector: null === (or = this._instance.config.session_recording) || void 0 === or ? void 0 : or.maskTextSelector,
+              blockSelector: null === (mr = this._instance.config.session_recording) || void 0 === mr ? void 0 : mr.blockSelector,
+              maskAllElementAttributes: null === (xr = this._instance.config.session_recording) || void 0 === xr ? void 0 : xr.maskAllElementAttributes
             },
-            Us = null !== (cs = null == Zs ? void 0 : Zs.maskAllInputs) && void 0 !== cs ? cs : null == os ? void 0 : os.maskAllInputs,
-            Ps = null !== (Es = null == Zs ? void 0 : Zs.maskTextSelector) && void 0 !== Es ? Es : null == os ? void 0 : os.maskTextSelector,
-            xs = null !== (Ks = null == Zs ? void 0 : Zs.blockSelector) && void 0 !== Ks ? Ks : null == os ? void 0 : os.blockSelector,
-            qs = null !== (bs = null == Zs ? void 0 : Zs.maskAllElementAttributes) && void 0 !== bs ? bs : null == os ? void 0 : os.maskAllElementAttributes;
-          return xn(Us) && xn(Ps) && xn(xs) && xn(qs) ? void 0 : {
-            maskAllInputs: null == Us || Us,
-            maskTextSelector: Ps,
-            blockSelector: xs,
-            maskAllElementAttributes: qs
+            nr = null !== (Vr = null == Xr ? void 0 : Xr.maskAllInputs) && void 0 !== Vr ? Vr : null == gr ? void 0 : gr.maskAllInputs,
+            Sr = null !== (Zr = null == Xr ? void 0 : Xr.maskTextSelector) && void 0 !== Zr ? Zr : null == gr ? void 0 : gr.maskTextSelector,
+            Er = null !== (dr = null == Xr ? void 0 : Xr.blockSelector) && void 0 !== dr ? dr : null == gr ? void 0 : gr.blockSelector,
+            Br = null !== (Rr = null == Xr ? void 0 : Xr.maskAllElementAttributes) && void 0 !== Rr ? Rr : null == gr ? void 0 : gr.maskAllElementAttributes;
+          return Bx(nr) && Bx(Sr) && Bx(Er) && Bx(Br) ? void 0 : {
+            maskAllInputs: null == nr || nr,
+            maskTextSelector: Sr,
+            blockSelector: Er,
+            maskAllElementAttributes: Br
           }
         }
         un() {
-          var ss;
+          var rr;
           if (this.xe) return;
-          const ws = null === (ss = this.ne) || void 0 === ss ? void 0 : ss.masking;
-          if (Qn(ws)) return;
-          const Gs = this._instance.config.session_recording,
-            us = ["maskAllInputs", "maskTextSelector", "blockSelector", "maskAllElementAttributes"].filter((ss => {
-              const us = null == Gs ? void 0 : Gs[ss],
-                ns = ws[ss];
-              return !xn(us) && us !== ns
+          const Wr = null === (rr = this.ne) || void 0 === rr ? void 0 : rr.masking;
+          if (zx(Wr)) return;
+          const or = this._instance.config.session_recording,
+            mr = ["maskAllInputs", "maskTextSelector", "blockSelector", "maskAllElementAttributes"].filter((rr => {
+              const mr = null == or ? void 0 : or[rr],
+                xr = Wr[rr];
+              return !Bx(mr) && mr !== xr
             }));
-          0 !== us.length && (this.xe = !0, EK.warn('Session recording masking is configured both in `posthog.init` and in your project settings, and they differ. The `session_recording` options in `posthog.init` take precedence, so the project ("Privacy and masking") setting is ignored for: ' + us.join(", ") + ". Remove these masking options from `posthog.init` to use the project setting instead. See https://posthog.com/docs/session-replay/privacy", {
+          0 !== mr.length && (this.xe = !0, VR.warn('Session recording masking is configured both in `posthog.init` and in your project settings, and they differ. The `session_recording` options in `posthog.init` take precedence, so the project ("Privacy and masking") setting is ignored for: ' + mr.join(", ") + ". Remove these masking options from `posthog.init` to use the project setting instead. See https://posthog.com/docs/session-replay/privacy", {
             client: {
-              maskAllInputs: null == Gs ? void 0 : Gs.maskAllInputs,
-              maskTextSelector: null == Gs ? void 0 : Gs.maskTextSelector,
-              blockSelector: null == Gs ? void 0 : Gs.blockSelector,
-              maskAllElementAttributes: null == Gs ? void 0 : Gs.maskAllElementAttributes
+              maskAllInputs: null == or ? void 0 : or.maskAllInputs,
+              maskTextSelector: null == or ? void 0 : or.maskTextSelector,
+              blockSelector: null == or ? void 0 : or.blockSelector,
+              maskAllElementAttributes: null == or ? void 0 : or.maskAllElementAttributes
             },
-            project: ws
+            project: Wr
           }))
         }
         get cn() {
-          var ss;
-          return gn(null === (ss = this._instance.config.session_recording.canvasCapture) || void 0 === ss ? void 0 : ss.resolutionScale, .1, 1, Sn("canvas recording resolution scale"), 1)
+          var rr;
+          return Lx(null === (rr = this._instance.config.session_recording.canvasCapture) || void 0 === rr ? void 0 : rr.resolutionScale, .1, 1, bx("canvas recording resolution scale"), 1)
         }
         get dn() {
-          var ss, ws, Gs, us, ns, cs, Es;
-          const Ks = this._instance.config.session_recording.captureCanvas,
-            bs = null === (ss = this.ne) || void 0 === ss ? void 0 : ss.canvasRecording,
-            os = null !== (ws = null !== (Gs = null == Ks ? void 0 : Ks.recordCanvas) && void 0 !== Gs ? Gs : null == bs ? void 0 : bs.enabled) && void 0 !== ws && ws,
-            Zs = null !== (us = null !== (ns = null == Ks ? void 0 : Ks.canvasFps) && void 0 !== ns ? ns : null == bs ? void 0 : bs.fps) && void 0 !== us ? us : 4;
-          let Us = null !== (cs = null !== (Es = null == Ks ? void 0 : Ks.canvasQuality) && void 0 !== Es ? Es : null == bs ? void 0 : bs.quality) && void 0 !== cs ? cs : .4;
-          if ("string" == typeof Us) {
-            const ss = parseFloat(Us);
-            Us = isNaN(ss) ? .4 : ss
+          var rr, Wr, or, mr, xr, Vr, Zr;
+          const dr = this._instance.config.session_recording.captureCanvas,
+            Rr = null === (rr = this.ne) || void 0 === rr ? void 0 : rr.canvasRecording,
+            gr = null !== (Wr = null !== (or = null == dr ? void 0 : dr.recordCanvas) && void 0 !== or ? or : null == Rr ? void 0 : Rr.enabled) && void 0 !== Wr && Wr,
+            Xr = null !== (mr = null !== (xr = null == dr ? void 0 : dr.canvasFps) && void 0 !== xr ? xr : null == Rr ? void 0 : Rr.fps) && void 0 !== mr ? mr : 4;
+          let nr = null !== (Vr = null !== (Zr = null == dr ? void 0 : dr.canvasQuality) && void 0 !== Zr ? Zr : null == Rr ? void 0 : Rr.quality) && void 0 !== Vr ? Vr : .4;
+          if ("string" == typeof nr) {
+            const rr = parseFloat(nr);
+            nr = isNaN(rr) ? .4 : rr
           }
           return {
-            enabled: os,
-            fps: gn(Zs, 0, 12, Sn("canvas recording fps"), 4),
-            quality: gn(Us, 0, 1, Sn("canvas recording quality"), .4)
+            enabled: gr,
+            fps: Lx(Xr, 0, 12, bx("canvas recording fps"), 4),
+            quality: Lx(nr, 0, 1, bx("canvas recording quality"), .4)
           }
         }
         get hn() {
-          var ss;
-          const ws = !!(null === (ss = this.ne) || void 0 === ss ? void 0 : ss.consoleLogRecordingEnabled),
-            Gs = this._instance.config.enable_recording_console_log;
-          return null != Gs ? Gs : ws
+          var rr;
+          const Wr = !!(null === (rr = this.ne) || void 0 === rr ? void 0 : rr.consoleLogRecordingEnabled),
+            or = this._instance.config.enable_recording_console_log;
+          return null != or ? or : Wr
         }
-        get ko() {
-          var ss, ws, Gs;
-          const us = null === (ss = this.ne) || void 0 === ss ? void 0 : ss.networkPayloadCapture,
-            ns = {
-              recordHeaders: null === (ws = this._instance.config.session_recording) || void 0 === ws ? void 0 : ws.recordHeaders,
-              recordBody: null === (Gs = this._instance.config.session_recording) || void 0 === Gs ? void 0 : Gs.recordBody
+        get Fn() {
+          var rr, Wr, or;
+          const mr = null === (rr = this.ne) || void 0 === rr ? void 0 : rr.networkPayloadCapture,
+            xr = {
+              recordHeaders: null === (Wr = this._instance.config.session_recording) || void 0 === Wr ? void 0 : Wr.recordHeaders,
+              recordBody: null === (or = this._instance.config.session_recording) || void 0 === or ? void 0 : or.recordBody
             },
-            cs = (null == ns ? void 0 : ns.recordHeaders) || (null == us ? void 0 : us.recordHeaders),
-            Es = (null == ns ? void 0 : ns.recordBody) || (null == us ? void 0 : us.recordBody),
-            Ks = cK(this._instance.config.capture_performance),
-            bs = cK(null == us ? void 0 : us.capturePerformance),
-            os = !!(Cn(Ks) ? Ks : bs);
-          return cs || Es || os ? {
-            recordHeaders: cs,
-            recordBody: Es,
-            recordPerformance: os
+            Vr = (null == xr ? void 0 : xr.recordHeaders) || (null == mr ? void 0 : mr.recordHeaders),
+            Zr = (null == xr ? void 0 : xr.recordBody) || (null == mr ? void 0 : mr.recordBody),
+            dr = xR(this._instance.config.capture_performance),
+            Rr = xR(null == mr ? void 0 : mr.capturePerformance),
+            gr = !!(px(dr) ? dr : Rr);
+          return Vr || Zr || gr ? {
+            recordHeaders: Vr,
+            recordBody: Zr,
+            recordPerformance: gr
           } : void 0
         }
         vn() {
-          var ss, ws;
-          const Gs = [],
-            ns = null === (ss = Jn.__PosthogExtensions__) || void 0 === ss || null === (ss = ss.rrwebPlugins) || void 0 === ss ? void 0 : ss.getRecordConsolePlugin;
-          ns && this.hn && Gs.push(ns());
-          const cs = null === (ws = Jn.__PosthogExtensions__) || void 0 === ws || null === (ws = ws.rrwebPlugins) || void 0 === ws ? void 0 : ws.getRecordNetworkPlugin;
-          if (this.ko && Un(cs))
-            if (!Wn.includes(cn.hostname) || this._forceAllowLocalhostNetworkCapture) {
-              const ss = Un(this._instance.requestRouter.isIngestionEndpoint) ? this._instance.requestRouter.isIngestionEndpoint.bind(this._instance.requestRouter) : void 0;
-              Gs.push(cs(us(us({}, ((ss, ws, Gs) => {
-                const ns = {
-                    payloadSizeLimitBytes: cc.payloadSizeLimitBytes,
-                    performanceEntryTypeToObserve: [...cc.performanceEntryTypeToObserve],
-                    payloadHostDenyList: [...ws.payloadHostDenyList || [], ...cc.payloadHostDenyList]
+          var rr, Wr;
+          const or = [],
+            xr = null === (rr = dx.__PosthogExtensions__) || void 0 === rr || null === (rr = rr.rrwebPlugins) || void 0 === rr ? void 0 : rr.getRecordConsolePlugin;
+          xr && this.hn && or.push(xr());
+          const Vr = null === (Wr = dx.__PosthogExtensions__) || void 0 === Wr || null === (Wr = Wr.rrwebPlugins) || void 0 === Wr ? void 0 : Wr.getRecordNetworkPlugin;
+          if (this.Fn && Sx(Vr))
+            if (!ex.includes(Vx.hostname) || this._forceAllowLocalhostNetworkCapture) {
+              const rr = Sx(this._instance.requestRouter.isIngestionEndpoint) ? this._instance.requestRouter.isIngestionEndpoint.bind(this._instance.requestRouter) : void 0;
+              or.push(Vr(mr(mr({}, ((rr, Wr, or) => {
+                const xr = {
+                    payloadSizeLimitBytes: oV.payloadSizeLimitBytes,
+                    performanceEntryTypeToObserve: [...oV.performanceEntryTypeToObserve],
+                    payloadHostDenyList: [...Wr.payloadHostDenyList || [], ...oV.payloadHostDenyList]
                   },
-                  cs = !1 !== ss.session_recording.recordHeaders && ws.recordHeaders,
-                  Es = !1 !== ss.session_recording.recordBody && ws.recordBody,
-                  Ks = !1 !== ss.capture_performance && ws.recordPerformance,
-                  bs = (ss => {
-                    const ws = nc(ss);
-                    return ss => ((null == ss ? void 0 : ss.requestBody) && (ss.requestBody = oc(ss.requestBody, ss.requestHeaders, ws, "Request")), (null == ss ? void 0 : ss.responseBody) && (ss.responseBody = oc(ss.responseBody, ss.responseHeaders, ws, "Response")), ss)
-                  })(ns),
-                  os = ws => {
-                    return bs(((ss, ws, Gs) => {
-                      var us;
-                      if (null == Gs ? void 0 : Gs(ss.name)) return;
-                      const ns = Vn(ss.name);
-                      let cs = 0 === ws.indexOf("http") ? null === (us = Vn(ws)) || void 0 === us ? void 0 : us.pathname : ws;
-                      "/" === cs && (cs = "");
-                      const Es = null == ns ? void 0 : ns.pathname.replace(cs || "", "");
-                      return ns && Es && bc.some((ss => 0 === Es.indexOf(ss))) ? void 0 : ss
-                    })((jc((us = ws).requestHeaders), jc(us.responseHeaders), us), ss.api_host, Gs));
-                    var us
+                  Vr = !1 !== rr.session_recording.recordHeaders && Wr.recordHeaders,
+                  Zr = !1 !== rr.session_recording.recordBody && Wr.recordBody,
+                  dr = !1 !== rr.capture_performance && Wr.recordPerformance,
+                  Rr = (rr => {
+                    const Wr = WV(rr);
+                    return rr => ((null == rr ? void 0 : rr.requestBody) && (rr.requestBody = RV(rr.requestBody, rr.requestHeaders, Wr, "Request")), (null == rr ? void 0 : rr.responseBody) && (rr.responseBody = RV(rr.responseBody, rr.responseHeaders, Wr, "Response")), rr)
+                  })(xr),
+                  gr = Wr => {
+                    return Rr(((rr, Wr, or) => {
+                      var mr;
+                      if (null == or ? void 0 : or(rr.name)) return;
+                      const xr = Ix(rr.name);
+                      let Vr = 0 === Wr.indexOf("http") ? null === (mr = Ix(Wr)) || void 0 === mr ? void 0 : mr.pathname : Wr;
+                      "/" === Vr && (Vr = "");
+                      const Zr = null == xr ? void 0 : xr.pathname.replace(Vr || "", "");
+                      return xr && Zr && dV.some((rr => 0 === Zr.indexOf(rr))) ? void 0 : rr
+                    })((ZV((mr = Wr).requestHeaders), ZV(mr.responseHeaders), mr), rr.api_host, or));
+                    var mr
                   },
-                  Zs = Un(ss.session_recording.maskNetworkRequestFn);
-                return Zs && Un(ss.session_recording.maskCapturedNetworkRequestFn) ? hn.warn("Both `maskNetworkRequestFn` and `maskCapturedNetworkRequestFn` are defined. `maskNetworkRequestFn` will be ignored.") : Zs && (ss.session_recording.maskCapturedNetworkRequestFn = ws => {
-                  const Gs = ss.session_recording.maskNetworkRequestFn({
-                    url: ws.name
+                  Xr = Sx(rr.session_recording.maskNetworkRequestFn);
+                return Xr && Sx(rr.session_recording.maskCapturedNetworkRequestFn) ? cx.warn("Both `maskNetworkRequestFn` and `maskCapturedNetworkRequestFn` are defined. `maskNetworkRequestFn` will be ignored.") : Xr && (rr.session_recording.maskCapturedNetworkRequestFn = Wr => {
+                  const or = rr.session_recording.maskNetworkRequestFn({
+                    url: Wr.name
                   });
-                  return !Gs && ws.isInitial ? Gs : us(us({}, ws), {}, {
-                    name: null == Gs ? void 0 : Gs.url
+                  return !or && Wr.isInitial ? or : mr(mr({}, Wr), {}, {
+                    name: null == or ? void 0 : or.url
                   })
-                }), ns.maskRequestFn = Un(ss.session_recording.maskCapturedNetworkRequestFn) ? ws => {
-                  var Gs, us;
-                  const ns = os(ws);
-                  if (!ns) return;
-                  const cs = ns.isInitial ? {
+                }), xr.maskRequestFn = Sx(rr.session_recording.maskCapturedNetworkRequestFn) ? Wr => {
+                  var or, mr;
+                  const xr = gr(Wr);
+                  if (!xr) return;
+                  const Vr = xr.isInitial ? {
                       name: "",
-                      entryType: ns.entryType,
-                      startTime: ns.startTime,
-                      duration: ns.duration,
-                      endTime: ns.endTime,
-                      timeOrigin: ns.timeOrigin,
-                      timestamp: ns.timestamp,
+                      entryType: xr.entryType,
+                      startTime: xr.startTime,
+                      duration: xr.duration,
+                      endTime: xr.endTime,
+                      timeOrigin: xr.timeOrigin,
+                      timestamp: xr.timestamp,
                       isInitial: !0
                     } : void 0,
-                    Es = null === (Gs = (us = ss.session_recording).maskCapturedNetworkRequestFn) || void 0 === Gs ? void 0 : Gs.call(us, ns);
-                  return Qn(Es) && cs ? (Uc.add(cs), cs) : null != Es ? Es : void 0
-                } : ss => function(ss) {
-                  if (!xn(ss)) return ss.requestBody = Zc(ss.requestBody, "Request"), ss.responseBody = Zc(ss.responseBody, "Response"), ss
-                }(os(ss)), us(us(us({}, cc), ns), {}, {
-                  recordHeaders: cs,
-                  recordBody: Es,
-                  recordPerformance: Ks,
-                  recordInitialRequests: Ks,
-                  streamNetworkBody: !0 === ss.session_recording.streamNetworkBody
+                    Zr = null === (or = (mr = rr.session_recording).maskCapturedNetworkRequestFn) || void 0 === or ? void 0 : or.call(mr, xr);
+                  return zx(Zr) && Vr ? (XV.add(Vr), Vr) : null != Zr ? Zr : void 0
+                } : rr => function(rr) {
+                  if (!Bx(rr)) return rr.requestBody = gV(rr.requestBody, "Request"), rr.responseBody = gV(rr.responseBody, "Response"), rr
+                }(gr(rr)), mr(mr(mr({}, oV), xr), {}, {
+                  recordHeaders: Vr,
+                  recordBody: Zr,
+                  recordPerformance: dr,
+                  recordInitialRequests: dr,
+                  streamNetworkBody: !0 === rr.session_recording.streamNetworkBody
                 })
-              })(this._instance.config, this.ko, ss)), {}, {
+              })(this._instance.config, this.Fn, rr)), {}, {
                 captureFetchSynchronously: !0 === this._instance.config.__preview_replay_sync_fetch
               })))
-            } else EK.info("NetworkCapture not started because we are on localhost.");
-          return Gs
+            } else VR.info("NetworkCapture not started because we are on localhost.");
+          return or
         }
-        pn(ss) {
-          return this._instance.config.disable_capture_url_hashes ? Dn(ss) : ss
+        pn(rr) {
+          return this._instance.config.disable_capture_url_hashes ? Qx(rr) : rr
         }
-        mn(ss) {
-          const ws = arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? Dn(ss) : this.pn(ss),
-            Gs = this._instance.config.mask_personal_data_properties ? [...BJ, ...this._instance.config.custom_personal_data_properties || []] : [];
-          return this.gn(function(ss, ws) {
-            if (!ss || !ws || !ws.length) return ss;
-            const Gs = ss.split("#"),
-              us = Gs[1],
-              ns = (Gs[0] || "").split("?"),
-              cs = ns[1],
-              Es = ns[0],
-              Ks = (cs || "").split("&"),
-              bs = [];
-            for (let Zs = 0; Ks.length > Zs; Zs++) {
-              const ss = Ks[Zs].split("=");
-              Zn(ss) && (ws.includes(ss[0]) ? bs.push(ss[0] + "=<masked>") : bs.push(Ks[Zs]))
+        mn(rr) {
+          const Wr = arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? Qx(rr) : this.pn(rr),
+            or = this._instance.config.mask_personal_data_properties ? [...Od, ...this._instance.config.custom_personal_data_properties || []] : [];
+          return this.gn(function(rr, Wr) {
+            if (!rr || !Wr || !Wr.length) return rr;
+            const or = rr.split("#"),
+              mr = or[1],
+              xr = (or[0] || "").split("?"),
+              Vr = xr[1],
+              Zr = xr[0],
+              dr = (Vr || "").split("&"),
+              Rr = [];
+            for (let Xr = 0; dr.length > Xr; Xr++) {
+              const rr = dr[Xr].split("=");
+              nx(rr) && (Wr.includes(rr[0]) ? Rr.push(rr[0] + "=<masked>") : Rr.push(dr[Xr]))
             }
-            let os = Es;
-            return null != cs && (os += "?" + bs.join("&")), null != us && (os += "#" + us), os
-          }(ws, Gs))
+            let gr = Zr;
+            return null != Vr && (gr += "?" + Rr.join("&")), null != mr && (gr += "#" + mr), gr
+          }(Wr, or))
         }
-        gn(ss) {
-          const ws = this._instance.config.session_recording;
-          if (ws.maskCapturedNetworkRequestFn) {
-            var Gs;
-            const us = ws.maskCapturedNetworkRequestFn({
-              name: ss
+        gn(rr) {
+          const Wr = this._instance.config.session_recording;
+          if (Wr.maskCapturedNetworkRequestFn) {
+            var or;
+            const mr = Wr.maskCapturedNetworkRequestFn({
+              name: rr
             });
-            return null !== (Gs = null == us ? void 0 : us.name) && void 0 !== Gs ? Gs : null == us ? void 0 : us.url
+            return null !== (or = null == mr ? void 0 : mr.name) && void 0 !== or ? or : null == mr ? void 0 : mr.url
           }
-          if (ws.maskNetworkRequestFn) {
-            const Gs = ws.maskNetworkRequestFn({
-              url: ss
+          if (Wr.maskNetworkRequestFn) {
+            const or = Wr.maskNetworkRequestFn({
+              url: rr
             });
-            return null == Gs ? void 0 : Gs.url
+            return null == or ? void 0 : or.url
           }
-          return ss
+          return rr
         }
-        yn(ss) {
+        yn(rr) {
           try {
-            return ss.rrwebMethod(), !0
-          } catch (ws) {
+            return rr.rrwebMethod(), !0
+          } catch (Wr) {
             return 10 > this.ce.length ? this.ce.push({
-              enqueuedAt: ss.enqueuedAt || Date.now(),
-              attempt: ss.attempt + 1,
-              rrwebMethod: ss.rrwebMethod
-            }) : EK.warn("could not emit queued rrweb event.", ws, ss), !1
+              enqueuedAt: rr.enqueuedAt || Date.now(),
+              attempt: rr.attempt + 1,
+              rrwebMethod: rr.rrwebMethod
+            }) : VR.warn("could not emit queued rrweb event.", Wr, rr), !1
           }
         }
-        Vt(ss, ws) {
-          return this.yn(KK((() => bK().addCustomEvent(ss, ws))))
+        Vt(rr, Wr) {
+          return this.yn(dR((() => gR().addCustomEvent(rr, Wr))))
         }
         bn() {
-          var ss;
-          return this.ae && !0 === (null === (ss = this._instance.config.session_recording) || void 0 === ss ? void 0 : ss.captureJsonLd) && !this.Y.urlBlocked && !0 !== this.de
+          var rr;
+          return this.ae && !0 === (null === (rr = this._instance.config.session_recording) || void 0 === rr ? void 0 : rr.captureJsonLd) && !this.Y.urlBlocked && !0 !== this.de
         }
-        wn(ss) {
+        wn(rr) {
           if (!this.bn()) return !1;
           try {
-            const ws = bK();
-            return !!ws && (ws.addCustomEvent("$json_ld", ss), this.bn())
-          } catch (ss) {
+            const Wr = gR();
+            return !!Wr && (Wr.addCustomEvent("$json_ld", rr), this.bn())
+          } catch (rr) {
             return !1
           }
         }
         kn() {
-          let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+          let rr = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
           Promise.resolve().then((() => {
-            var ws;
-            return null === (ws = this._n) || void 0 === ws ? void 0 : ws.scan(ss)
+            var Wr;
+            return null === (Wr = this._n) || void 0 === Wr ? void 0 : Wr.scan(rr)
           }))
         }
         Sn() {
           try {
-            if (this._instance.config.capture_pageview || !Gn) return;
-            const ss = new URL(Gn.location.href),
-              ws = this.mn(ss.origin + ss.pathname + ss.search);
-            this.xn !== ws && (this.xn = ws, this.Vt("$url_changed", {
-              href: ws
+            if (this._instance.config.capture_pageview || !ox) return;
+            const rr = new URL(ox.location.href),
+              Wr = this.mn(rr.origin + rr.pathname + rr.search);
+            this.xn !== Wr && (this.xn = Wr, this.Vt("$url_changed", {
+              href: Wr
             }))
-          } catch (ss) {}
+          } catch (rr) {}
         }
         Cn() {
           if (this.ce.length) {
-            const ss = [...this.ce];
-            this.ce = [], ss.forEach((ss => {
-              Date.now() - ss.enqueuedAt > 2e3 || this.yn(ss)
+            const rr = [...this.ce];
+            this.ce = [], rr.forEach((rr => {
+              Date.now() - rr.enqueuedAt > 2e3 || this.yn(rr)
             }))
           }
         }
         jt() {
-          return this.yn(KK((() => bK().takeFullSnapshot())))
+          return this.yn(dR((() => gR().takeFullSnapshot())))
         }
         get In() {
-          var ss, ws, Gs;
-          if ((null === (ss = this.re) || void 0 === ss ? void 0 : ss.hasPendingTriggers(this.sessionId)) && !["sampled", "active"].includes(this.status)) {
-            var us;
-            const ss = null === (us = this._instance.config.session_recording) || void 0 === us ? void 0 : us.trigger_pending_buffer_interval_millis;
-            return Mn(ss) && Number.isFinite(ss) && ss >= 1e3 && 36e5 >= ss ? ss : 6e4
+          var rr, Wr, or;
+          if ((null === (rr = this.re) || void 0 === rr ? void 0 : rr.hasPendingTriggers(this.sessionId)) && !["sampled", "active"].includes(this.status)) {
+            var mr;
+            const rr = null === (mr = this._instance.config.session_recording) || void 0 === mr ? void 0 : mr.trigger_pending_buffer_interval_millis;
+            return Dx(rr) && Number.isFinite(rr) && rr >= 1e3 && 36e5 >= rr ? rr : 6e4
           }
-          return null !== (ws = null === (Gs = this._instance.config.session_recording) || void 0 === Gs ? void 0 : Gs.full_snapshot_interval_millis) && void 0 !== ws ? ws : 3e5
+          return null !== (Wr = null === (or = this._instance.config.session_recording) || void 0 === or ? void 0 : or.full_snapshot_interval_millis) && void 0 !== Wr ? Wr : 3e5
         }
         Mn() {
           if (this.Tn && clearInterval(this.Tn), !0 === this.de) return;
-          const ss = this.In;
-          ss && (this.Tn = setInterval((() => {
+          const rr = this.In;
+          rr && (this.Tn = setInterval((() => {
             this.jt()
-          }), ss))
+          }), rr))
         }
-        Bt(ss) {
-          "event" === ss && this.Rn(), !this.Y.urlBlocked && ["sampled", "active"].includes(this.status) && this.Mn()
+        Bt(rr) {
+          "event" === rr && this.Rn(), !this.Y.urlBlocked && ["sampled", "active"].includes(this.status) && this.Mn()
         }
         En() {
-          var ss;
-          this.Y.urlBlocked || (this.Y.urlBlocked = !0, null === (ss = this._n) || void 0 === ss || ss.scan(), clearInterval(this.Tn), EK.info("recording paused due to URL blocker"), this.Vt("recording paused", {
+          var rr;
+          this.Y.urlBlocked || (this.Y.urlBlocked = !0, null === (rr = this._n) || void 0 === rr || rr.scan(), clearInterval(this.Tn), VR.info("recording paused due to URL blocker"), this.Vt("recording paused", {
             reason: "url blocker"
           }))
         }
         An() {
-          var ss;
-          this.Y.urlBlocked && (null === (ss = this._n) || void 0 === ss || ss.scan(), this.Y.urlBlocked = !1, this.jt(), this.kn(), this.Mn(), this.Vt("recording resumed", {
+          var rr;
+          this.Y.urlBlocked && (null === (rr = this._n) || void 0 === rr || rr.scan(), this.Y.urlBlocked = !1, this.jt(), this.kn(), this.Mn(), this.Vt("recording resumed", {
             reason: "left blocked url"
-          }), EK.info("recording resumed"))
+          }), VR.info("recording resumed"))
         }
-        $n(ss, ws) {
-          var Gs;
-          if ("event" === ss && this.Rn(), !this.ue && (null === (Gs = this.re) || void 0 === Gs ? void 0 : Gs.hasPendingTriggers(this.sessionId))) {
+        $n(rr, Wr) {
+          var or;
+          if ("event" === rr && this.Rn(), !this.ue && (null === (or = this.re) || void 0 === or ? void 0 : or.hasPendingTriggers(this.sessionId))) {
             this.ue = !0;
             try {
-              var us, ns;
-              const Gs = "url" === ss ? fc : Nc;
-              null === (us = this._instance.persistence) || void 0 === us || us.register({
-                [Gs]: this.sessionId
-              }), null === (ns = this.re) || void 0 === ns || ns.updateActiveTriggers(this.sessionId), this.Bt(), this.Ye(), this.qt(ss + "_trigger_matched", {
-                ["url" === ss ? "matchedUrl" : "matchedEvent"]: ws
+              var mr, xr;
+              const or = "url" === rr ? HV : uV;
+              null === (mr = this._instance.persistence) || void 0 === mr || mr.register({
+                [or]: this.sessionId
+              }), null === (xr = this.re) || void 0 === xr || xr.updateActiveTriggers(this.sessionId), this.Bt(), this.Ye(), this.qt(rr + "_trigger_matched", {
+                ["url" === rr ? "matchedUrl" : "matchedEvent"]: Wr
               })
             } finally {
               this.ue = !1
@@ -8051,95 +8051,95 @@ export const modules = {
           return !!this.se
         }
         get ne() {
-          const ss = this._instance.get_property("$session_recording_remote_config");
-          if (!ss) return;
-          let ws;
+          const rr = this._instance.get_property("$session_recording_remote_config");
+          if (!rr) return;
+          let Wr;
           try {
-            ws = Pn(ss) ? ss : JSON.parse(ss)
-          } catch (ss) {
-            return void EK.warn("persisted remote config for session recording is invalid and will be ignored", ss)
+            Wr = Ex(rr) ? rr : JSON.parse(rr)
+          } catch (rr) {
+            return void VR.warn("persisted remote config for session recording is invalid and will be ignored", rr)
           }
           if (!this.isStarted && !this.Ue) {
-            var Gs;
-            const us = null !== (Gs = ws.cache_timestamp) && void 0 !== Gs ? Gs : Date.now();
-            if (Date.now() - us > 36e5) return void EK.info("persisted remote config for session recording is stale and will be ignored", {
-              cacheTimestamp: us,
-              persistedConfig: ss
+            var or;
+            const mr = null !== (or = Wr.cache_timestamp) && void 0 !== or ? or : Date.now();
+            if (Date.now() - mr > 36e5) return void VR.info("persisted remote config for session recording is stale and will be ignored", {
+              cacheTimestamp: mr,
+              persistedConfig: rr
             })
           }
-          return ws
+          return Wr
         }
-        On(ss, ws, Gs) {
-          this._instance.get_property(ss) && (ws(), Gs())
+        On(rr, Wr, or) {
+          this._instance.get_property(rr) && (Wr(), or())
         }
-        start(ss) {
-          var ws, Gs;
-          const us = this.ne;
-          if (!us) return void EK.info("remote config must be stored in persistence before recording can start");
+        start(rr) {
+          var Wr, or;
+          const mr = this.ne;
+          if (!mr) return void VR.info("remote config must be stored in persistence before recording can start");
           if (!this.isStarted) {
-            const ss = !1 !== this.de && !this.we;
-            this.Ke(ss ? "no_interaction_since_recording_started" : void 0), this.we = !1, this.ye = ss, this.be = !1
+            const rr = !1 !== this.de && !this.we;
+            this.Ke(rr ? "no_interaction_since_recording_started" : void 0), this.we = !1, this.ye = rr, this.be = !1
           }
           this.Pe && (this.Pn(), this.tn());
           const {
-            sessionId: ns,
-            windowId: cs,
-            sessionStartTimestamp: Es
+            sessionId: xr,
+            windowId: Vr,
+            sessionStartTimestamp: Zr
           } = this.Yt.checkAndGetSessionAndWindowId();
-          this.Xt = ns, this.je = cs, this._sessionStartTimestamp = Es, this.Ln(), null === (ws = this._instance.persistence) || void 0 === ws || ws.unregister("$debug_first_full_snapshot_timestamp"), (null == us ? void 0 : us.endpoint) && (this.oe = null == us ? void 0 : us.endpoint), this.re = 2 === (null == us ? void 0 : us.version) && (null == us ? void 0 : us.triggerGroups) && us.triggerGroups.length > 0 ? new eJ(this._instance, this.Y, this.qt.bind(this), this.Vt.bind(this), this.Bt.bind(this)) : new IJ(this._instance, this.Y, this.tt, this.et, this.qt.bind(this), this.jt.bind(this), this.Bt.bind(this)), this.re.onRemoteConfig(us), null === (Gs = this.Wt) || void 0 === Gs || Gs.call(this), this.Wt = this.re.setupEventTriggerListeners(this._instance.on.bind(this._instance, "eventCaptured"), this.sessionId, ((ss, ws) => this.$n(ss, ws))), this.On(Lc, (() => {
+          this.Xt = xr, this.je = Vr, this._sessionStartTimestamp = Zr, this.Ln(), null === (Wr = this._instance.persistence) || void 0 === Wr || Wr.unregister("$debug_first_full_snapshot_timestamp"), (null == mr ? void 0 : mr.endpoint) && (this.oe = null == mr ? void 0 : mr.endpoint), this.re = 2 === (null == mr ? void 0 : mr.version) && (null == mr ? void 0 : mr.triggerGroups) && mr.triggerGroups.length > 0 ? new wd(this._instance, this.Y, this.qt.bind(this), this.Vt.bind(this), this.Bt.bind(this)) : new fd(this._instance, this.Y, this.tt, this.et, this.qt.bind(this), this.jt.bind(this), this.Bt.bind(this)), this.re.onRemoteConfig(mr), null === (or = this.Wt) || void 0 === or || or.call(this), this.Wt = this.re.setupEventTriggerListeners(this._instance.on.bind(this._instance, "eventCaptured"), this.sessionId, ((rr, Wr) => this.$n(rr, Wr))), this.On(IV, (() => {
             this.overrideSampling()
           }), (() => {
-            var ss;
-            return null === (ss = this._instance.persistence) || void 0 === ss ? void 0 : ss.unregister(Lc)
-          })), this.On(pc, (() => {
+            var rr;
+            return null === (rr = this._instance.persistence) || void 0 === rr ? void 0 : rr.unregister(IV)
+          })), this.On(vV, (() => {
             this.overrideLinkedFlag()
           }), (() => {
-            var ss;
-            return null === (ss = this._instance.persistence) || void 0 === ss ? void 0 : ss.unregister(pc)
-          })), this.On(Yc, (() => {
+            var rr;
+            return null === (rr = this._instance.persistence) || void 0 === rr ? void 0 : rr.unregister(vV)
+          })), this.On(JV, (() => {
             this.overrideTrigger("event")
           }), (() => {
-            var ss;
-            return null === (ss = this._instance.persistence) || void 0 === ss ? void 0 : ss.unregister(Yc)
-          })), this.On(vc, (() => {
+            var rr;
+            return null === (rr = this._instance.persistence) || void 0 === rr ? void 0 : rr.unregister(JV)
+          })), this.On(MV, (() => {
             this.overrideTrigger("url")
           }), (() => {
-            var ss;
-            return null === (ss = this._instance.persistence) || void 0 === ss ? void 0 : ss.unregister(vc)
-          })), this.re.makeSamplingDecisions(this.sessionId), this.Dn(), this.ke || (Rn(Gn, "beforeunload", this.Ze), Rn(Gn, "pagehide", this.en), Rn(Gn, "offline", this.nn), Rn(Gn, "online", this.rn), Rn(nn, "visibilitychange", this.sn), !this.De && Un(this.Yt.onSessionId) && (this.De = this.Yt.onSessionId(this.qe)), !this.Fe && Un(this.Yt.on) ? this.Fe = this.Yt.on("forcedIdleReset", (() => {
-            this.ze(), this.de = "unknown", this.stop(), this.Ne = this.Yt.onSessionId(((ss, ws, Gs) => {
-              var us;
-              null === (us = this.Ne) || void 0 === us || us.call(this), this.Ne = void 0, this.qe(ss, ws, Gs)
+            var rr;
+            return null === (rr = this._instance.persistence) || void 0 === rr ? void 0 : rr.unregister(MV)
+          })), this.re.makeSamplingDecisions(this.sessionId), this.Dn(), this.ke || (tx(ox, "beforeunload", this.Ze), tx(ox, "pagehide", this.en), tx(ox, "offline", this.nn), tx(ox, "online", this.rn), tx(xx, "visibilitychange", this.sn), !this.De && Sx(this.Yt.onSessionId) && (this.De = this.Yt.onSessionId(this.qe)), !this.Fe && Sx(this.Yt.on) ? this.Fe = this.Yt.on("forcedIdleReset", (() => {
+            this.ze(), this.de = "unknown", this.stop(), this.Ne = this.Yt.onSessionId(((rr, Wr, or) => {
+              var mr;
+              null === (mr = this.Ne) || void 0 === mr || mr.call(this), this.Ne = void 0, this.qe(rr, Wr, or)
             }))
-          })) : Un(this.Yt.on) || EK.warn("bundled core has no SessionIdManager.on (requires posthog-js >= 1.268.6); recording will start but skip forced-idle-reset handling"), Qn(this.Le) && (this.Le = this._instance.on("eventCaptured", (ss => {
+          })) : Sx(this.Yt.on) || VR.warn("bundled core has no SessionIdManager.on (requires posthog-js >= 1.268.6); recording will start but skip forced-idle-reset handling"), zx(this.Le) && (this.Le = this._instance.on("eventCaptured", (rr => {
             try {
-              if ("$pageview" === ss.event) {
-                const ws = (null == ss ? void 0 : ss.properties.$current_url) ? this.mn(ss.properties.$current_url) : "";
-                if (!ws) return;
+              if ("$pageview" === rr.event) {
+                const Wr = (null == rr ? void 0 : rr.properties.$current_url) ? this.mn(rr.properties.$current_url) : "";
+                if (!Wr) return;
                 this.Vt("$pageview", {
-                  href: ws
+                  href: Wr
                 })
               }
-            } catch (ss) {
-              EK.error("Could not add $pageview to rrweb session", ss)
+            } catch (rr) {
+              VR.error("Could not add $pageview to rrweb session", rr)
             }
-          }))), "active" === this.status && this.qt(ss || "recording_initialized"))
+          }))), "active" === this.status && this.qt(rr || "recording_initialized"))
         }
         Fn() {
-          var ss, ws, Gs, us, ns, cs;
-          null == Gn || Gn.removeEventListener("beforeunload", this.Ze), null == Gn || Gn.removeEventListener("pagehide", this.en), null == Gn || Gn.removeEventListener("offline", this.nn), null == Gn || Gn.removeEventListener("online", this.rn), null == nn || nn.removeEventListener("visibilitychange", this.sn), clearInterval(this.Tn), this.Nn(), null === (ss = this.Le) || void 0 === ss || ss.call(this), this.Le = void 0, null === (ws = this.Wt) || void 0 === ws || ws.call(this), this.Wt = void 0, null === (Gs = this.De) || void 0 === Gs || Gs.call(this), this.De = void 0, null === (us = this.Fe) || void 0 === us || us.call(this), this.Fe = void 0, null === (ns = this.Ne) || void 0 === ns || ns.call(this), this.Ne = void 0, null === (cs = this.re) || void 0 === cs || cs.stop(), this.qn(), this.Pn()
+          var rr, Wr, or, mr, xr, Vr;
+          null == ox || ox.removeEventListener("beforeunload", this.Ze), null == ox || ox.removeEventListener("pagehide", this.en), null == ox || ox.removeEventListener("offline", this.nn), null == ox || ox.removeEventListener("online", this.rn), null == xx || xx.removeEventListener("visibilitychange", this.sn), clearInterval(this.Tn), this.Nn(), null === (rr = this.Le) || void 0 === rr || rr.call(this), this.Le = void 0, null === (Wr = this.Wt) || void 0 === Wr || Wr.call(this), this.Wt = void 0, null === (or = this.De) || void 0 === or || or.call(this), this.De = void 0, null === (mr = this.Fe) || void 0 === mr || mr.call(this), this.Fe = void 0, null === (xr = this.Ne) || void 0 === xr || xr.call(this), this.Ne = void 0, null === (Vr = this.re) || void 0 === Vr || Vr.stop(), this.qn(), this.Pn()
         }
         Pn() {
           this.Oe += 1, this.Ae = [], this.$e = 0, this.jn = void 0, this.Pe = !1
         }
         qn() {
-          var ss, ws;
-          null === (ss = this.Bn) || void 0 === ss || ss.stop(), this.ce = [], null === (ws = this._n) || void 0 === ws || ws.stop(), this._n = void 0, this.ae = !1;
+          var rr, Wr;
+          null === (rr = this.Bn) || void 0 === rr || rr.stop(), this.ce = [], null === (Wr = this._n) || void 0 === Wr || Wr.stop(), this._n = void 0, this.ae = !1;
           try {
-            var Gs;
-            null === (Gs = this.se) || void 0 === Gs || Gs.call(this)
-          } catch (ss) {
-            EK.warn("could not stop rrweb", ss)
+            var or;
+            null === (or = this.se) || void 0 === or || or.call(this)
+          } catch (rr) {
+            VR.warn("could not stop rrweb", rr)
           }
           this.se = void 0
         }
@@ -8147,17 +8147,17 @@ export const modules = {
           if (!this.jn || 0 === this.$e) return !1;
           if (this.Pe) return !0;
           this.Pe = !0, this.Hn = void 0;
-          const ss = this.Oe;
+          const rr = this.Oe;
           return this.Nn(), this.qn(), this.jn.catch((() => {})).then((() => {
-            ss === this.Oe && (this.Pe = !1, this.Ye(), this.tn(), this.Un(), this.Fn(), EK.info("stopped"))
+            rr === this.Oe && (this.Pe = !1, this.Ye(), this.tn(), this.Un(), this.Fn(), VR.info("stopped"))
           })).catch((() => {
-            this.Pe = !1, this.Un(), this.Fn(), EK.info("stopped")
+            this.Pe = !1, this.Un(), this.Fn(), VR.info("stopped")
           })), !0
         }
         stop() {
           if (this.qn(), this.Ue) this.Xe();
           else if (this.zn()) return;
-          this.Ye(), this.tn(), this.Un(), this.Fn(), EK.info("stopped")
+          this.Ye(), this.tn(), this.Un(), this.Fn(), VR.info("stopped")
         }
         Un() {
           this.Ke(void 0, {
@@ -8167,205 +8167,205 @@ export const modules = {
         flushBeforeIdentityReset() {
           (this.isStarted || this.Pe) && (this.Xe(), this.Ye())
         }
-        He(ss) {
+        He(rr) {
           this.Ue = !0, this.le = Date.now();
           try {
-            var ws, Gs;
-            this.stop(), this.Wn = void 0, this.me = 0, this.fe = 0, this.ve = 0, this.pe = 0, null === (ws = jK()) || void 0 === ws || null === (Gs = ws.resetSnapshotCostState) || void 0 === Gs || Gs.call(ws), this.start("session_id_changed")
+            var Wr, or;
+            this.stop(), this.Wn = void 0, this.me = 0, this.fe = 0, this.ve = 0, this.pe = 0, null === (Wr = RR()) || void 0 === Wr || null === (or = Wr.resetSnapshotCostState) || void 0 === or || or.call(Wr), this.start("session_id_changed")
           } finally {
             this.Ue = !1
           }
-          this.Ke(ss ? "no_interaction_since_session_rotated" : void 0), this.ye = !1
+          this.Ke(rr ? "no_interaction_since_session_rotated" : void 0), this.ye = !1
         }
-        Ke(ss) {
+        Ke(rr) {
           let {
-            preserveLogDedup: ws = !1
+            preserveLogDedup: Wr = !1
           } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          if (this.ge = !xn(ss), this.Hn = ss, xn(ss)) return void(ws || (this.Vn = void 0));
+          if (this.ge = !Bx(rr), this.Hn = rr, Bx(rr)) return void(Wr || (this.Vn = void 0));
           if (this.Ue) return;
-          const Gs = `${this.sessionId}:${ss}`;
-          Gs !== this.Vn && (this.Vn = Gs, EK.info(`holding buffer: ${ss}. nothing is uploaded until the user interacts with the page`))
+          const or = `${this.sessionId}:${rr}`;
+          or !== this.Vn && (this.Vn = or, VR.info(`holding buffer: ${rr}. nothing is uploaded until the user interacts with the page`))
         }
         Rn() {
           this.isStarted || (this.we = !0), this.ge && (this.Ke(void 0), this.ye = !1, this.be && (this.be = !1, this.jt()), this.Gn())
         }
         discard() {
           let {
-            discardProducerEvents: ss = !1
+            discardProducerEvents: rr = !1
           } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-          this.ge = !0, ss && (this.tn(), this.qn()), this.tn(), this.Fn(), this.tn(), this.Un(), EK.info("discarded")
+          this.ge = !0, rr && (this.tn(), this.qn()), this.tn(), this.Fn(), this.tn(), this.Un(), VR.info("discarded")
         }
-        Qn(ss, ws, Gs, us, ns) {
-          if (-1 === Gs) return this.me += 1, void EK.warn("could not stringify event - dropping it to keep the rest of the recording");
-          const cs = {
-            $snapshot_bytes: Gs,
-            $snapshot_data: ws,
-            $session_id: us,
-            $window_id: ns
+        Qn(rr, Wr, or, mr, xr) {
+          if (-1 === or) return this.me += 1, void VR.warn("could not stringify event - dropping it to keep the rest of the recording");
+          const Vr = {
+            $snapshot_bytes: or,
+            $snapshot_data: Wr,
+            $session_id: mr,
+            $window_id: xr
           };
-          "disabled" !== this.status ? (this.Zn(ss, us), this.Jn(cs)) : this.tn()
+          "disabled" !== this.status ? (this.Zn(rr, mr), this.Jn(Vr)) : this.tn()
         }
         Kn() {
           try {
             this.Xn()
-          } catch (ss) {
-            this.Se || (this.Se = !0, EK.error("could not track full snapshot cost", ss))
+          } catch (rr) {
+            this.Se || (this.Se = !0, VR.error("could not track full snapshot cost", rr))
           }
         }
         Xn() {
-          var ss, ws;
-          const Gs = null === (ss = jK()) || void 0 === ss || null === (ws = ss.getLastSnapshotCost) || void 0 === ws ? void 0 : ws.call(ss);
-          Gs && Gs !== this.Wn && (this.Wn = Gs, 500 > Gs.durationMs || EK.warn("full snapshot was slow, the page may have been unresponsive while it ran", {
-            durationMs: Math.round(Gs.durationMs),
-            stylesheetMs: Math.round(Gs.stylesheetMs),
-            nodeCount: Gs.nodeCount,
-            cssRuleCount: Gs.cssRuleCount,
-            nonDeferrableCssRuleCount: Gs.nonDeferrableCssRuleCount,
-            deferredStylesheetCount: Gs.deferredStylesheetCount
+          var rr, Wr;
+          const or = null === (rr = RR()) || void 0 === rr || null === (Wr = rr.getLastSnapshotCost) || void 0 === Wr ? void 0 : Wr.call(rr);
+          or && or !== this.Wn && (this.Wn = or, 500 > or.durationMs || VR.warn("full snapshot was slow, the page may have been unresponsive while it ran", {
+            durationMs: Math.round(or.durationMs),
+            stylesheetMs: Math.round(or.stylesheetMs),
+            nodeCount: or.nodeCount,
+            cssRuleCount: or.cssRuleCount,
+            nonDeferrableCssRuleCount: or.nonDeferrableCssRuleCount,
+            deferredStylesheetCount: or.deferredStylesheetCount
           }))
         }
-        Zn(ss, ws) {
-          2 !== ss.type ? 3 === ss.type && (xn(this.Te) || this.Te === ws || this.Re === ws || (this.Re = ws, EK.info("incremental snapshot for a session with no full snapshot - requesting one", {
-            sessionId: ws
-          }), this.jt())) : this.Te = ws
+        Zn(rr, Wr) {
+          2 !== rr.type ? 3 === rr.type && (Bx(this.Te) || this.Te === Wr || this.Re === Wr || (this.Re = Wr, VR.info("incremental snapshot for a session with no full snapshot - requesting one", {
+            sessionId: Wr
+          }), this.jt())) : this.Te = Wr
         }
-        Yn(ss) {
-          ss.counted && ss.generation === this.Oe && (this.$e = Math.max(0, this.$e - 1)), ss.counted = !1, this.Ae = this.Ae.filter((ws => ws !== ss))
+        Yn(rr) {
+          rr.counted && rr.generation === this.Oe && (this.$e = Math.max(0, this.$e - 1)), rr.counted = !1, this.Ae = this.Ae.filter((Wr => Wr !== rr))
         }
-        ti(ss, ws, Gs) {
-          ss.processed || ss.generation !== this.Oe || (ss.processed = !0, this.Qn(ss.event, ws, Gs, ss.targetSessionId, ss.targetWindowId))
+        ti(rr, Wr, or) {
+          rr.processed || rr.generation !== this.Oe || (rr.processed = !0, this.Qn(rr.event, Wr, or, rr.targetSessionId, rr.targetWindowId))
         }
-        ei(ss) {
+        ei(rr) {
           try {
-            let ws, Gs = ss.event;
-            if (ss.compressionEnabled) try {
+            let Wr, or = rr.event;
+            if (rr.compressionEnabled) try {
               ({
-                event: Gs,
-                size: ws
-              } = yK(ss.event))
-            } catch (ss) {
-              EK.warn("could not process queued compression event - will use uncompressed event", ss)
+                event: or,
+                size: Wr
+              } = aR(rr.event))
+            } catch (rr) {
+              VR.warn("could not process queued compression event - will use uncompressed event", rr)
             }
-            xn(ws) && (ws = HE(ss.event));
+            Bx(Wr) && (Wr = OZ(rr.event));
             try {
-              this.ti(ss, Gs, ws)
-            } catch (ss) {
-              EK.warn("could not capture queued compression event", ss)
+              this.ti(rr, or, Wr)
+            } catch (rr) {
+              VR.warn("could not capture queued compression event", rr)
             }
           } finally {
-            this.Yn(ss)
+            this.Yn(rr)
           }
         }
         Xe() {
-          [...this.Ae].forEach((ss => {
+          [...this.Ae].forEach((rr => {
             try {
-              this.ei(ss)
-            } catch (ss) {
-              EK.warn("could not drain queued compression event", ss)
+              this.ei(rr)
+            } catch (rr) {
+              VR.warn("could not drain queued compression event", rr)
             }
           }))
         }
-        ni(ss, ws, Gs, us) {
-          var ns = this;
-          const Es = {
-            event: ss,
-            compressionEnabled: ws,
-            targetSessionId: Gs,
-            targetWindowId: us,
+        ni(rr, Wr, or, mr) {
+          var xr = this;
+          const Zr = {
+            event: rr,
+            compressionEnabled: Wr,
+            targetSessionId: or,
+            targetWindowId: mr,
             generation: this.Oe,
             processed: !1,
             counted: !0
           };
-          this.Ae.push(Es), this.$e += 1;
-          const Ks = (bs = cs((function*() {
+          this.Ae.push(Zr), this.$e += 1;
+          const dr = (Rr = Vr((function*() {
             try {
-              if (Es.processed) return;
-              let Gs, us;
+              if (Zr.processed) return;
+              let or, mr;
               try {
-                const ns = ws ? mK(ss) ? yield function(ss) {
-                  return FK.apply(this, arguments)
-                }(ss): yK(ss): {
-                  event: ss,
-                  size: HE(ss)
+                const xr = Wr ? LR(rr) ? yield function(rr) {
+                  return CR.apply(this, arguments)
+                }(rr): aR(rr): {
+                  event: rr,
+                  size: OZ(rr)
                 };
-                Gs = ns.event, us = ns.size
-              } catch (ws) {
-                EK.warn("could not process queued compression event - will use uncompressed event", ws), Gs = ss, us = HE(ss)
+                or = xr.event, mr = xr.size
+              } catch (Wr) {
+                VR.warn("could not process queued compression event - will use uncompressed event", Wr), or = rr, mr = OZ(rr)
               }
-              ns.ti(Es, Gs, us)
+              xr.ti(Zr, or, mr)
             } finally {
-              ns.Yn(Es)
+              xr.Yn(Zr)
             }
           })), function() {
-            return bs.apply(this, arguments)
+            return Rr.apply(this, arguments)
           });
-          var bs;
-          this.jn = this.jn ? this.jn.catch((() => {})).then(Ks) : Ks()
+          var Rr;
+          this.jn = this.jn ? this.jn.catch((() => {})).then(dr) : dr()
         }
-        onRRwebEmit(ss) {
-          var ws, Gs, us, ns, cs, Es, Ks, bs, os, Zs, Us, Ps;
+        onRRwebEmit(rr) {
+          var Wr, or, mr, xr, Vr, Zr, dr, Rr, gr, Xr, nr, Sr;
           if (!this._instance.sessionManager) return;
-          if (this.Cn(), !ss || !Pn(ss)) return;
-          if (4 === ss.type) {
-            const ws = this.mn(ss.data.href);
-            if (this.xn = ws, !ws) return;
-            ss.data.href = ws
+          if (this.Cn(), !rr || !Ex(rr)) return;
+          if (4 === rr.type) {
+            const Wr = this.mn(rr.data.href);
+            if (this.xn = Wr, !Wr) return;
+            rr.data.href = Wr
           } else this.Sn();
-          if (null === (ws = this.re) || void 0 === ws || ws.checkUrlTriggers(this.sessionId, (() => this.En()), (() => this.An()), ((ss, ws) => this.$n(ss, ws))), this.Y.urlBlocked && (5 !== (Zs = ss).type || "recording paused" !== Zs.data.tag)) return;
-          2 === ss.type && (this.Kn(), Promise.resolve().then((() => this.Kn())), this.Mn(), null === (Us = this.Bn) || void 0 === Us || Us.reset(), null === (Ps = this._instance.persistence) || void 0 === Ps || Ps.register_once({
-            $debug_first_full_snapshot_timestamp: ss.timestamp
+          if (null === (Wr = this.re) || void 0 === Wr || Wr.checkUrlTriggers(this.sessionId, (() => this.En()), (() => this.An()), ((rr, Wr) => this.$n(rr, Wr))), this.Y.urlBlocked && (5 !== (Xr = rr).type || "recording paused" !== Xr.data.tag)) return;
+          2 === rr.type && (this.Kn(), Promise.resolve().then((() => this.Kn())), this.Mn(), null === (nr = this.Bn) || void 0 === nr || nr.reset(), null === (Sr = this._instance.persistence) || void 0 === Sr || Sr.register_once({
+            $debug_first_full_snapshot_timestamp: rr.timestamp
           }, void 0));
-          const xs = 2 === ss.type && (null === (Gs = this.re) || void 0 === Gs ? void 0 : Gs.hasPendingTriggers(this.sessionId));
-          xs && this.ii();
-          const qs = this.Bn ? this.Bn.throttleMutations(ss) : ss;
-          if (!qs) return void(!0 === this.de && this.he++);
-          const ks = function(ss) {
-              const ws = ss;
-              if (ws && Pn(ws) && 6 === ws.type && Pn(ws.data) && "rrweb/console@1" === ws.data.plugin) {
-                ws.data.payload.payload.length > 10 && (ws.data.payload.payload = ws.data.payload.payload.slice(0, 10), ws.data.payload.payload.push("...[truncated]"));
-                const Gs = [];
-                for (let ss = 0; ws.data.payload.payload.length > ss; ss++) Gs.push(ws.data.payload.payload[ss] && ws.data.payload.payload[ss].length > 2e3 ? ws.data.payload.payload[ss].slice(0, 2e3) + "...[truncated]" : ws.data.payload.payload[ss]);
-                return ws.data.payload.payload = Gs, ss
+          const Er = 2 === rr.type && (null === (or = this.re) || void 0 === or ? void 0 : or.hasPendingTriggers(this.sessionId));
+          Er && this.ii();
+          const Br = this.Bn ? this.Bn.throttleMutations(rr) : rr;
+          if (!Br) return void(!0 === this.de && this.he++);
+          const Nr = function(rr) {
+              const Wr = rr;
+              if (Wr && Ex(Wr) && 6 === Wr.type && Ex(Wr.data) && "rrweb/console@1" === Wr.data.plugin) {
+                Wr.data.payload.payload.length > 10 && (Wr.data.payload.payload = Wr.data.payload.payload.slice(0, 10), Wr.data.payload.payload.push("...[truncated]"));
+                const or = [];
+                for (let rr = 0; Wr.data.payload.payload.length > rr; rr++) or.push(Wr.data.payload.payload[rr] && Wr.data.payload.payload[rr].length > 2e3 ? Wr.data.payload.payload[rr].slice(0, 2e3) + "...[truncated]" : Wr.data.payload.payload[rr]);
+                return Wr.data.payload.payload = or, rr
               }
-              return ss
-            }(qs),
-            Qs = function(ss) {
-              return IK(ss) ? ss.data.payload : null
-            }(ks),
-            Ms = function(ss) {
-              return eK(ss) ? ss.data.payload : null
-            }(ks),
-            ls = function(ss) {
-              return OK(ss) ? ss.data.payload : null
-            }(ks);
-          Qs || Ms ? (null == Qs ? void 0 : Qs.lastActivityTimestamp) && (ks.timestamp = Qs.lastActivityTimestamp) : (null == ls ? void 0 : ls.sessionId) || this.ri(ks);
-          const Cs = null !== (us = null !== (ns = null !== (cs = null == Qs ? void 0 : Qs.currentSessionId) && void 0 !== cs ? cs : null == Ms ? void 0 : Ms.nextSessionId) && void 0 !== ns ? ns : null == ls ? void 0 : ls.sessionId) && void 0 !== us ? us : this.Xt,
-            ms = null !== (Es = null !== (Ks = null !== (bs = null == Qs ? void 0 : Qs.currentWindowId) && void 0 !== bs ? bs : null == Ms ? void 0 : Ms.nextWindowId) && void 0 !== Ks ? Ks : null == ls ? void 0 : ls.windowId) && void 0 !== Es ? Es : this.je;
-          if (!0 === this.de && ! function(ss) {
-              return OK(ss) || IK(ss) || eK(ss)
-            }(ks)) return void(function(ss) {
-            return 2 === ss.type || 4 === ss.type || 3 === ss.type && 9 !== ss.data.source
-          }(ks) && this.he++);
-          2 === ks.type && (this.he = 0), ls && (ks.timestamp = ls.lastActivityTimestamp + ls.threshold);
-          const gs = this.ae;
-          this.ae = !0, xs ? this.kn(!0) : gs || this.kn();
-          const rs = null === (os = this._instance.config.session_recording.compress_events) || void 0 === os || os;
-          if (5 === ks.type && "$json_ld" === ks.data.tag) {
-            let ws;
+              return rr
+            }(Br),
+            Ur = function(rr) {
+              return wR(rr) ? rr.data.payload : null
+            }(Nr),
+            zr = function(rr) {
+              return OR(rr) ? rr.data.payload : null
+            }(Nr),
+            Dr = function(rr) {
+              return fR(rr) ? rr.data.payload : null
+            }(Nr);
+          Ur || zr ? (null == Ur ? void 0 : Ur.lastActivityTimestamp) && (Nr.timestamp = Ur.lastActivityTimestamp) : (null == Dr ? void 0 : Dr.sessionId) || this.ri(Nr);
+          const pr = null !== (mr = null !== (xr = null !== (Vr = null == Ur ? void 0 : Ur.currentSessionId) && void 0 !== Vr ? Vr : null == zr ? void 0 : zr.nextSessionId) && void 0 !== xr ? xr : null == Dr ? void 0 : Dr.sessionId) && void 0 !== mr ? mr : this.Xt,
+            Kr = null !== (Zr = null !== (dr = null !== (Rr = null == Ur ? void 0 : Ur.currentWindowId) && void 0 !== Rr ? Rr : null == zr ? void 0 : zr.nextWindowId) && void 0 !== dr ? dr : null == Dr ? void 0 : Dr.windowId) && void 0 !== Zr ? Zr : this.je;
+          if (!0 === this.de && ! function(rr) {
+              return fR(rr) || wR(rr) || OR(rr)
+            }(Nr)) return void(function(rr) {
+            return 2 === rr.type || 4 === rr.type || 3 === rr.type && 9 !== rr.data.source
+          }(Nr) && this.he++);
+          2 === Nr.type && (this.he = 0), Dr && (Nr.timestamp = Dr.lastActivityTimestamp + Dr.threshold);
+          const Lr = this.ae;
+          this.ae = !0, Er ? this.kn(!0) : Lr || this.kn();
+          const lr = null === (gr = this._instance.config.session_recording.compress_events) || void 0 === gr || gr;
+          if (5 === Nr.type && "$json_ld" === Nr.data.tag) {
+            let Wr;
             try {
-              ws = Gn ? this.mn(Gn.location.href) : void 0
-            } catch (ss) {}
-            ks.data.href = ws
+              Wr = ox ? this.mn(ox.location.href) : void 0
+            } catch (rr) {}
+            Nr.data.href = Wr
           }
-          if (this.$e > 0 || rs && mK(ks)) return void this.ni(ks, rs, Cs, ms);
+          if (this.$e > 0 || lr && LR(Nr)) return void this.ni(Nr, lr, pr, Kr);
           const {
-            event: Ds,
-            size: ys
-          } = rs ? yK(ks) : {
-            event: ks,
-            size: HE(ks)
+            event: Qr,
+            size: Fr
+          } = lr ? aR(Nr) : {
+            event: Nr,
+            size: OZ(Nr)
           };
-          this.Qn(ks, Ds, ys, Cs, ms)
+          this.Qn(Nr, Qr, Fr, pr, Kr)
         }
         get status() {
           return this.re ? this.re.getStatus({
@@ -8377,19 +8377,19 @@ export const modules = {
             eventTriggerMatching: this.tt,
             linkedFlagMatching: this.et,
             remoteConfig: this.ne
-          }) : jE
+          }) : ZZ
         }
-        log(ss) {
-          let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "log";
-          var Gs;
-          null === (Gs = this._instance.sessionRecording) || void 0 === Gs || Gs.onRRwebEmit({
+        log(rr) {
+          let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "log";
+          var or;
+          null === (or = this._instance.sessionRecording) || void 0 === or || or.onRRwebEmit({
             type: 6,
             data: {
               plugin: "rrweb/console@1",
               payload: {
-                level: ws,
+                level: Wr,
                 trace: [],
-                payload: [JSON.stringify(ss)]
+                payload: [JSON.stringify(rr)]
               }
             },
             timestamp: Date.now()
@@ -8399,24 +8399,24 @@ export const modules = {
           this.et.linkedFlagSeen = !0, this.jt(), this.Rn(), this.qt("linked_flag_overridden")
         }
         overrideSampling() {
-          var ss;
-          null === (ss = this._instance.persistence) || void 0 === ss || ss.register({
+          var rr;
+          null === (rr = this._instance.persistence) || void 0 === rr || rr.register({
             $session_is_sampled: this.sessionId,
             $replay_sample_rate: null
           }), this.jt(), this.Rn(), this.qt("sampling_overridden")
         }
-        overrideTrigger(ss) {
-          this.$n(ss), this.Rn()
+        overrideTrigger(rr) {
+          this.$n(rr), this.Rn()
         }
         oi() {
           try {
-            var ss;
-            const ws = null == Gn || null === (ss = Gn.location) || void 0 === ss ? void 0 : ss.href;
-            if (!ws) return;
-            const Gs = this.mn(ws);
-            if (!Gs) return;
-            return new URL(Gs).hostname || void 0
-          } catch (ss) {
+            var rr;
+            const Wr = null == ox || null === (rr = ox.location) || void 0 === rr ? void 0 : rr.href;
+            if (!Wr) return;
+            const or = this.mn(Wr);
+            if (!or) return;
+            return new URL(or).hostname || void 0
+          } catch (rr) {
             return
           }
         }
@@ -8429,64 +8429,64 @@ export const modules = {
           }), 2e3))
         }
         ai() {
-          return this.Te !== this.Rt.sessionId && 0 !== this.Rt.data.length && this.Rt.data.every((ss => 5 === (null == ss ? void 0 : ss.type) && !IK(ss) && !eK(ss)))
+          return this.Te !== this.Rt.sessionId && 0 !== this.Rt.data.length && this.Rt.data.every((rr => 5 === (null == rr ? void 0 : rr.type) && !wR(rr) && !OR(rr)))
         }
         li() {
-          var ss, ws;
-          return null !== (ss = null === (ws = this.re) || void 0 === ws ? void 0 : ws.getPendingTriggerConditions(this.sessionId)) && void 0 !== ss ? ss : []
+          var rr, Wr;
+          return null !== (rr = null === (Wr = this.re) || void 0 === Wr ? void 0 : Wr.getPendingTriggerConditions(this.sessionId)) && void 0 !== rr ? rr : []
         }
-        ui(ss) {
-          if ("buffering" !== ss) return xn(this.ci) || this._instance.register_for_session({
-            [GE]: []
+        ui(rr) {
+          if ("buffering" !== rr) return Bx(this.ci) || this._instance.register_for_session({
+            [jV]: []
           }), void(this.ci = void 0);
-          const ws = this.li();
-          if (0 === ws.length) return xn(this.ci) || this._instance.register_for_session({
-            [GE]: []
+          const Wr = this.li();
+          if (0 === Wr.length) return Bx(this.ci) || this._instance.register_for_session({
+            [jV]: []
           }), void(this.ci = void 0);
-          const Gs = ws.join(", "),
-            us = `${this.sessionId}:${Gs}`;
-          us !== this.ci && (this.ci = us, this._instance.register_for_session({
-            [GE]: ws
-          }), EK.info(`buffering: ${Gs}`))
+          const or = Wr.join(", "),
+            mr = `${this.sessionId}:${or}`;
+          mr !== this.ci && (this.ci = mr, this._instance.register_for_session({
+            [jV]: Wr
+          }), VR.info(`buffering: ${or}`))
         }
         di() {
-          var ss;
-          return "memory" !== this._instance.config.persistence && !0 !== (null === (ss = this._instance.persistence) || void 0 === ss ? void 0 : ss.hi) && QJ.At()
+          var rr;
+          return "memory" !== this._instance.config.persistence && !0 !== (null === (rr = this._instance.persistence) || void 0 === rr ? void 0 : rr.hi) && Nd.At()
         }
         fi() {
-          0 !== this.Rt.data.length && this.Rt.size !== this.pi && 943718.4 >= this.Rt.size && this.di() && (this.pi = this.Rt.size, QJ.$t(this.an, this.Rt))
+          0 !== this.Rt.data.length && this.Rt.size !== this.pi && 943718.4 >= this.Rt.size && this.di() && (this.pi = this.Rt.size, Nd.$t(this.an, this.Rt))
         }
         Ln() {
           if (this.Ee || !this.di()) return;
           this.Ee = !0;
-          const ss = QJ.Dt(this.an);
-          QJ.Pt(this.an), Pn(ss) && Zn(ss.data) && 0 !== ss.data.length && Zn(ss.sizes) && ss.sizes.length === ss.data.length && Mn(ss.size) && ss.sessionId === this.Xt && ss.windowId === this.je && (this.Rt.data.length > 0 || (this.Rt = ss))
+          const rr = Nd.Dt(this.an);
+          Nd.Pt(this.an), Ex(rr) && nx(rr.data) && 0 !== rr.data.length && nx(rr.sizes) && rr.sizes.length === rr.data.length && Dx(rr.size) && rr.sessionId === this.Xt && rr.windowId === this.je && (this.Rt.data.length > 0 || (this.Rt = rr))
         }
         Ye() {
-          let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-          var ws;
+          let rr = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+          var Wr;
           if (this.Nn(), this.ge) return this.Rt;
-          if (this.ai()) return this.Rt.size > 943718.4 ? this.tn() : (ss && this.fi(), this.Rt);
-          const Gs = this.Rt;
-          null === (ws = this.re) || void 0 === ws || ws.ensureSamplingDecision(this.sessionId);
-          const ns = this.Ge(),
-            cs = this.status;
-          if (this.ui(cs), "buffering" === cs || "paused" === cs || "disabled" === cs || ns) return !ss || "active" !== cs && "sampled" !== cs || this.fi(), this.Gn(), this.Rt;
-          if (this.Rt !== Gs) return this.Rt;
-          if (Gs.data.length > 0) {
-            var Es;
-            const ss = this.oi();
-            hE(Gs).forEach((ws => {
+          if (this.ai()) return this.Rt.size > 943718.4 ? this.tn() : (rr && this.fi(), this.Rt);
+          const or = this.Rt;
+          null === (Wr = this.re) || void 0 === Wr || Wr.ensureSamplingDecision(this.sessionId);
+          const xr = this.Ge(),
+            Vr = this.status;
+          if (this.ui(Vr), "buffering" === Vr || "paused" === Vr || "disabled" === Vr || xr) return !rr || "active" !== Vr && "sampled" !== Vr || this.fi(), this.Gn(), this.Rt;
+          if (this.Rt !== or) return this.Rt;
+          if (or.data.length > 0) {
+            var Zr;
+            const rr = this.oi();
+            hZ(or).forEach((Wr => {
               try {
-                var Gs;
-                null === (Gs = this.Be) || void 0 === Gs || Gs.trackSize(ws.sessionId, ws.size), this.mi(us(us(us(us({
-                  $snapshot_bytes: ws.size,
-                  $snapshot_data: ws.data,
-                  $session_id: ws.sessionId,
-                  $window_id: ws.windowId,
-                  $lib: MJ.LIB_NAME,
-                  $lib_version: MJ.LIB_VERSION,
-                  $snapshot_host: ss
+                var or;
+                null === (or = this.Be) || void 0 === or || or.trackSize(Wr.sessionId, Wr.size), this.mi(mr(mr(mr(mr({
+                  $snapshot_bytes: Wr.size,
+                  $snapshot_data: Wr.data,
+                  $session_id: Wr.sessionId,
+                  $window_id: Wr.windowId,
+                  $lib: Ud.LIB_NAME,
+                  $lib_version: Ud.LIB_VERSION,
+                  $snapshot_host: rr
                 }, this.fe > 0 ? {
                   $sdk_debug_replay_throttled_mutations_dropped: this.fe
                 } : {}), this.ve > 0 ? {
@@ -8496,27 +8496,27 @@ export const modules = {
                 } : {}), this.me > 0 ? {
                   $sdk_debug_replay_unstringifiable_events_dropped: this.me
                 } : {}))
-              } catch (ss) {
-                EK.warn("could not capture snapshot chunk - skipping it", ss)
+              } catch (rr) {
+                VR.warn("could not capture snapshot chunk - skipping it", rr)
               }
-            })), xn(this.pi) || (QJ.Pt(this.an), this.pi = void 0), null === (Es = this.re) || void 0 === Es || Es.onFlushComplete()
+            })), Bx(this.pi) || (Nd.Pt(this.an), this.pi = void 0), null === (Zr = this.re) || void 0 === Zr || Zr.onFlushComplete()
           }
           return this.tn()
         }
-        Jn(ss) {
-          var ws;
-          const Gs = 2 + ((null === (ws = this.Rt) || void 0 === ws ? void 0 : ws.data.length) || 0),
-            us = ss.$session_id,
-            ns = this.Rt.sessionId !== us;
-          if (ns || !0 !== this.de && !this.ge && this.Rt.size + ss.$snapshot_bytes + Gs > 943718.4) {
-            const ws = this.Xt;
-            if (this.Rt = this.Ye(), this.Xt !== ws) return;
-            ns && this.Rt.data.length > 0 && (this.Rt = this.tn()), this.Rt.sessionId = us, this.Rt.windowId = ss.$window_id
+        Jn(rr) {
+          var Wr;
+          const or = 2 + ((null === (Wr = this.Rt) || void 0 === Wr ? void 0 : Wr.data.length) || 0),
+            mr = rr.$session_id,
+            xr = this.Rt.sessionId !== mr;
+          if (xr || !0 !== this.de && !this.ge && this.Rt.size + rr.$snapshot_bytes + or > 943718.4) {
+            const Wr = this.Xt;
+            if (this.Rt = this.Ye(), this.Xt !== Wr) return;
+            xr && this.Rt.data.length > 0 && (this.Rt = this.tn()), this.Rt.sessionId = mr, this.Rt.windowId = rr.$window_id
           }
-          this.ge && (this.be || this.Rt.size + ss.$snapshot_bytes + Gs > 943718.4) ? this.be = !0 : (this.Rt.size += ss.$snapshot_bytes, this.Rt.data.push(ss.$snapshot_data), this.Rt.sizes.push(ss.$snapshot_bytes), !0 === this.de || this.ge || this.Gn())
+          this.ge && (this.be || this.Rt.size + rr.$snapshot_bytes + or > 943718.4) ? this.be = !0 : (this.Rt.size += rr.$snapshot_bytes, this.Rt.data.push(rr.$snapshot_data), this.Rt.sizes.push(rr.$snapshot_bytes), !0 === this.de || this.ge || this.Gn())
         }
-        mi(ss) {
-          this._instance.capture("$snapshot", ss, {
+        mi(rr) {
+          this._instance.capture("$snapshot", rr, {
             _url: this._instance.requestRouter.endpointFor("api", this.oe),
             _noTruncate: !0,
             _batchKey: "recordings",
@@ -8524,18 +8524,18 @@ export const modules = {
           })
         }
         get Qe() {
-          var ss, ws;
-          const Gs = null === (ss = this.Rt) || void 0 === ss ? void 0 : ss.data[(null === (ws = this.Rt) || void 0 === ws ? void 0 : ws.data.length) - 1];
-          return Gs ? Gs.timestamp - this._sessionStartTimestamp : null
+          var rr, Wr;
+          const or = null === (rr = this.Rt) || void 0 === rr ? void 0 : rr.data[(null === (Wr = this.Rt) || void 0 === Wr ? void 0 : Wr.data.length) - 1];
+          return or ? or.timestamp - this._sessionStartTimestamp : null
         }
         ii() {
           if (!this.Rt || 0 === this.Rt.data.length) return this.tn();
-          let ss = -1;
-          for (let ws = this.Rt.data.length - 1; ws >= 0; ws--)
-            if (4 === this.Rt.data[ws].type) {
-              ss = ws;
+          let rr = -1;
+          for (let Wr = this.Rt.data.length - 1; Wr >= 0; Wr--)
+            if (4 === this.Rt.data[Wr].type) {
+              rr = Wr;
               break
-            } return 0 > ss ? this.tn() : (this.Rt.data = this.Rt.data.slice(ss), this.Rt.sizes = this.Rt.sizes.slice(ss), this.Rt.size = this.Rt.sizes.reduce(((ss, ws) => ss + ws), 0), this.Rt)
+            } return 0 > rr ? this.tn() : (this.Rt.data = this.Rt.data.slice(rr), this.Rt.sizes = this.Rt.sizes.slice(rr), this.Rt.size = this.Rt.sizes.reduce(((rr, Wr) => rr + Wr), 0), this.Rt)
         }
         tn() {
           return this.Rt = {
@@ -8546,21 +8546,21 @@ export const modules = {
             windowId: this.je
           }, this.Rt
         }
-        qt(ss, ws) {
+        qt(rr, Wr) {
           this._instance.register_for_session({
-            [KE]: ss
-          }), EK.info(ss.replace("_", " "), ws), "session_id_changed" !== ss && this.Vt("$recording_started", us({
-            reason: ss
-          }, ws))
+            [VZ]: rr
+          }), VR.info(rr.replace("_", " "), Wr), "session_id_changed" !== rr && this.Vt("$recording_started", mr({
+            reason: rr
+          }, Wr))
         }
-        gi(ss) {
-          var ws;
-          return 3 === ss.type && -1 !== JK.indexOf(null === (ws = ss.data) || void 0 === ws ? void 0 : ws.source)
+        gi(rr) {
+          var Wr;
+          return 3 === rr.type && -1 !== ZR.indexOf(null === (Wr = rr.data) || void 0 === Wr ? void 0 : Wr.source)
         }
-        ri(ss) {
-          const ws = this.gi(ss);
-          ws || !0 === this.de || ss.timestamp - this.le > this.te && (this.de = !0, clearInterval(this.Tn), this.Vt("sessionIdle", {
-            eventTimestamp: ss.timestamp,
+        ri(rr) {
+          const Wr = this.gi(rr);
+          Wr || !0 === this.de || rr.timestamp - this.le > this.te && (this.de = !0, clearInterval(this.Tn), this.Vt("sessionIdle", {
+            eventTimestamp: rr.timestamp,
             lastActivityTimestamp: this.le,
             threshold: this.te,
             bufferLength: this.Rt.data.length,
@@ -8569,55 +8569,55 @@ export const modules = {
             windowId: this.je
           }), this.Ye());
           const {
-            windowId: Gs,
-            sessionId: us
-          } = this.Yt.checkAndGetSessionAndWindowId(!ws, ss.timestamp);
-          let ns = !1;
-          if (ws && (this.le = ss.timestamp, this.de)) {
-            const ws = "unknown" === this.de;
-            this.de = !1, ws || (this.Vt("sessionNoLongerIdle", {
+            windowId: or,
+            sessionId: mr
+          } = this.Yt.checkAndGetSessionAndWindowId(!Wr, rr.timestamp);
+          let xr = !1;
+          if (Wr && (this.le = rr.timestamp, this.de)) {
+            const Wr = "unknown" === this.de;
+            this.de = !1, Wr || (this.Vt("sessionNoLongerIdle", {
               reason: "user activity",
-              type: ss.type
-            }), ns = !0)
+              type: rr.type
+            }), xr = !0)
           }
-          const cs = this.Xt !== us,
-            Es = this.je !== Gs;
-          if (this.je = Gs, this.Xt = us, cs || Es) {
-            const ss = cs && !1 !== this.de;
-            ss && (this.de = "unknown"), this.He(ss)
-          } else if (ws && this.Rn(), ns) {
-            var Ks;
-            const ss = ["sampled", "active"].includes(this.status) || (null === (Ks = this.re) || void 0 === Ks ? void 0 : Ks.hasPendingTriggers(this.sessionId));
-            this.he > 0 && ss && this.jt(), this.kn(), this.Mn()
+          const Vr = this.Xt !== mr,
+            Zr = this.je !== or;
+          if (this.je = or, this.Xt = mr, Vr || Zr) {
+            const rr = Vr && !1 !== this.de;
+            rr && (this.de = "unknown"), this.He(rr)
+          } else if (Wr && this.Rn(), xr) {
+            var dr;
+            const rr = ["sampled", "active"].includes(this.status) || (null === (dr = this.re) || void 0 === dr ? void 0 : dr.hasPendingTriggers(this.sessionId));
+            this.he > 0 && rr && this.jt(), this.kn(), this.Mn()
           }
         }
         ze() {
-          var ss;
-          null === (ss = this.re) || void 0 === ss || ss.clearConditionalRecordingPersistence()
+          var rr;
+          null === (rr = this.re) || void 0 === rr || rr.clearConditionalRecordingPersistence()
         }
         get sdkDebugProperties() {
-          var ss;
+          var rr;
           return {
             $recording_status: this.status,
             $sdk_debug_replay_flush_hold_reason: this.Hn,
             $sdk_debug_replay_internal_buffer_length: this.Rt.data.length,
             $sdk_debug_replay_internal_buffer_size: this.Rt.size,
             $sdk_debug_session_start: this._sessionStartTimestamp,
-            $sdk_debug_replay_flushed_size: null === (ss = this.Be) || void 0 === ss ? void 0 : ss.currentTrackedSize(this.sessionId),
+            $sdk_debug_replay_flushed_size: null === (rr = this.Be) || void 0 === rr ? void 0 : rr.currentTrackedSize(this.sessionId),
             $sdk_debug_replay_rrweb_error: this.ke,
-            [EE]: this.yi,
-            [JE]: this._e
+            [mZ]: this.yi,
+            [xZ]: this._e
           }
         }
         get yi() {
-          var ss, ws, Gs;
-          return !!this.se && (null === (ss = null === (ws = bK()) || void 0 === ws || null === (Gs = ws.isRecording) || void 0 === Gs ? void 0 : Gs.call(ws)) || void 0 === ss || ss)
+          var rr, Wr, or;
+          return !!this.se && (null === (rr = null === (Wr = gR()) || void 0 === Wr || null === (or = Wr.isRecording) || void 0 === or ? void 0 : or.call(Wr)) || void 0 === rr || rr)
         }
         Dn() {
-          var ss;
+          var rr;
           if (this.se) return;
           this._e = !0;
-          const ws = {
+          const Wr = {
               blockClass: "ph-no-capture",
               blockSelector: void 0,
               ignoreClass: "ph-ignore-input",
@@ -8639,136 +8639,136 @@ export const modules = {
               sampling: void 0,
               attributeFilter: void 0
             },
-            Gs = this._instance.config.session_recording;
-          for (const [Zs, Us] of Object.entries(Gs || {}))
-            if (Zs in ws)
-              if ("maskInputOptions" === Zs) ws.maskInputOptions = us({
+            or = this._instance.config.session_recording;
+          for (const [Xr, nr] of Object.entries(or || {}))
+            if (Xr in Wr)
+              if ("maskInputOptions" === Xr) Wr.maskInputOptions = mr({
                 password: !0
-              }, Us);
-              else if ("sampling" === Zs) {
-            const ss = null != Us ? Us : {},
-              Gs = {};
-            xn(ss.mousemove) || (Gs.mousemove = ss.mousemove), xn(ss.mouseInteraction) || (Gs.mouseInteraction = ss.mouseInteraction), ws.sampling = Gs
-          } else ws[Zs] = Us;
-          var ns, cs, Es, Ks;
-          !0 === (null == Gs ? void 0 : Gs.captureJsonLd) && !0 !== ws.slimDOMOptions && "all" !== ws.slimDOMOptions && (ws.slimDOMOptions = us(us({}, ws.slimDOMOptions), {}, {
+              }, nr);
+              else if ("sampling" === Xr) {
+            const rr = null != nr ? nr : {},
+              or = {};
+            Bx(rr.mousemove) || (or.mousemove = rr.mousemove), Bx(rr.mouseInteraction) || (or.mouseInteraction = rr.mouseInteraction), Wr.sampling = or
+          } else Wr[Xr] = nr;
+          var xr, Vr, Zr, dr;
+          !0 === (null == or ? void 0 : or.captureJsonLd) && !0 !== Wr.slimDOMOptions && "all" !== Wr.slimDOMOptions && (Wr.slimDOMOptions = mr(mr({}, Wr.slimDOMOptions), {}, {
             script: !0
-          })), this.dn && this.dn.enabled && (ws.recordCanvas = !0, ws.sampling = us(us({}, ws.sampling), {}, {
+          })), this.dn && this.dn.enabled && (Wr.recordCanvas = !0, Wr.sampling = mr(mr({}, Wr.sampling), {}, {
             canvas: this.dn.fps
-          }), ws.dataURLOptions = {
+          }), Wr.dataURLOptions = {
             type: "image/webp",
             quality: this.dn.quality
-          }, ws.canvasResolutionScale = this.cn, ws.canvasMasking = {
+          }, Wr.canvasResolutionScale = this.cn, Wr.canvasMasking = {
             configured: () => {
-              var ss;
-              return Un(null === (ss = this._instance.config.session_recording) || void 0 === ss || null === (ss = ss.canvasCapture) || void 0 === ss ? void 0 : ss.maskRegionsFn)
+              var rr;
+              return Sx(null === (rr = this._instance.config.session_recording) || void 0 === rr || null === (rr = rr.canvasCapture) || void 0 === rr ? void 0 : rr.maskRegionsFn)
             },
-            regionsFn: ss => {
-              var ws;
-              const Gs = null === (ws = this._instance.config.session_recording) || void 0 === ws || null === (ws = ws.canvasCapture) || void 0 === ws ? void 0 : ws.maskRegionsFn;
-              if (Un(Gs)) try {
-                var us;
-                return null !== (us = Gs(ss)) && void 0 !== us ? us : null
-              } catch (ss) {
-                return this.Ie || (this.Ie = !0, EK.warn("canvasCapture.maskRegionsFn threw, canvas frames will be skipped", ss)), null
+            regionsFn: rr => {
+              var Wr;
+              const or = null === (Wr = this._instance.config.session_recording) || void 0 === Wr || null === (Wr = Wr.canvasCapture) || void 0 === Wr ? void 0 : Wr.maskRegionsFn;
+              if (Sx(or)) try {
+                var mr;
+                return null !== (mr = or(rr)) && void 0 !== mr ? mr : null
+              } catch (rr) {
+                return this.Ie || (this.Ie = !0, VR.warn("canvasCapture.maskRegionsFn threw, canvas frames will be skipped", rr)), null
               }
             }
-          }), this.ln && (ws.maskAllInputs = null === (ns = this.ln.maskAllInputs) || void 0 === ns || ns, ws.maskTextSelector = null !== (cs = this.ln.maskTextSelector) && void 0 !== cs ? cs : void 0, ws.blockSelector = null !== (Es = this.ln.blockSelector) && void 0 !== Es ? Es : void 0, ws.maskAllElementAttributes = null !== (Ks = this.ln.maskAllElementAttributes) && void 0 !== Ks && Ks), ws.maskAllElementAttributes && ws.maskAttributeFn && (ws.maskAttributeFn = void 0, this.Ce || (this.Ce = !0, EK.warn('`maskAllElementAttributes` and `maskAttributeFn` are mutually exclusive, and `maskAttributeFn` is being ignored. Remove one of the two. Note that `maskAllElementAttributes` can also come from your project\'s "Privacy and masking" settings. See https://posthog.com/docs/session-replay/privacy'))), this.un();
-          const bs = bK();
-          if (!bs) return void EK.error("_startRecorder was called but rrwebRecord is not available. This indicates something has gone wrong.");
-          this.Bn = null !== (ss = this.Bn) && void 0 !== ss ? ss : new qJ(bs, {
+          }), this.ln && (Wr.maskAllInputs = null === (xr = this.ln.maskAllInputs) || void 0 === xr || xr, Wr.maskTextSelector = null !== (Vr = this.ln.maskTextSelector) && void 0 !== Vr ? Vr : void 0, Wr.blockSelector = null !== (Zr = this.ln.blockSelector) && void 0 !== Zr ? Zr : void 0, Wr.maskAllElementAttributes = null !== (dr = this.ln.maskAllElementAttributes) && void 0 !== dr && dr), Wr.maskAllElementAttributes && Wr.maskAttributeFn && (Wr.maskAttributeFn = void 0, this.Ce || (this.Ce = !0, VR.warn('`maskAllElementAttributes` and `maskAttributeFn` are mutually exclusive, and `maskAttributeFn` is being ignored. Remove one of the two. Note that `maskAllElementAttributes` can also come from your project\'s "Privacy and masking" settings. See https://posthog.com/docs/session-replay/privacy'))), this.un();
+          const Rr = gR();
+          if (!Rr) return void VR.error("_startRecorder was called but rrwebRecord is not available. This indicates something has gone wrong.");
+          this.Bn = null !== (rr = this.Bn) && void 0 !== rr ? rr : new Ed(Rr, {
             refillRate: this._instance.config.session_recording.__mutationThrottlerRefillRate,
             bucketSize: this._instance.config.session_recording.__mutationThrottlerBucketSize,
-            onBlockedNode: (ss, ws) => {
-              const Gs = `Too many mutations on node '${ss}'. Rate limiting. This could be due to SVG animations or something similar`;
-              EK.info(Gs, {
-                node: ws
-              }), this.log("[SessionRecording] " + Gs, "warn")
+            onBlockedNode: (rr, Wr) => {
+              const or = `Too many mutations on node '${rr}'. Rate limiting. This could be due to SVG animations or something similar`;
+              VR.info(or, {
+                node: Wr
+              }), this.log("[SessionRecording] " + or, "warn")
             },
-            onDroppedAttributeMutations: ss => this.fe += ss,
+            onDroppedAttributeMutations: rr => this.fe += rr,
             bytesRefillRate: this._instance.config.session_recording.__mutationBytesRefillRate,
             bytesBucketSize: this._instance.config.session_recording.__mutationBytesBucketSize,
             resyncIntervalMs: this.In,
-            onDroppedOversizedMutation: ss => {
-              0 === this.ve && this.log("[SessionRecording] Dropped an oversized DOM mutation to keep the recording playable. The recording will resync with a full snapshot.", "warn"), this.ve += 1, this.pe += ss
+            onDroppedOversizedMutation: rr => {
+              0 === this.ve && this.log("[SessionRecording] Dropped an oversized DOM mutation to keep the recording playable. The recording will resync with a full snapshot.", "warn"), this.ve += 1, this.pe += rr
             },
             requestFullSnapshot: () => this.jt()
           });
-          const os = this.vn();
-          if (this.se = bs(us(us({
-              emit: ss => {
-                this.onRRwebEmit(ss)
+          const gr = this.vn();
+          if (this.se = Rr(mr(mr({
+              emit: rr => {
+                this.onRRwebEmit(rr)
               },
-              plugins: os,
-              errorHandler: (ss, ws) => "rrweb" === ws && (this.Me || (this.Me = !0, EK.error("rrweb internal error - recording will continue but may be incomplete", ss)), !0)
-            }, ws), {}, {
+              plugins: gr,
+              errorHandler: (rr, Wr) => "rrweb" === Wr && (this.Me || (this.Me = !0, VR.error("rrweb internal error - recording will continue but may be incomplete", rr)), !0)
+            }, Wr), {}, {
               recordAfter: "DOMContentLoaded"
-            })), !this.se) return this.ke = !0, void EK.error("rrweb failed to start - Loss of recording data is possible. Check the browser console for rrweb errors.");
-          this.ke = !1, !0 === (null == Gs ? void 0 : Gs.captureJsonLd) && nn && (null == Gn ? void 0 : Gn.MutationObserver) && !this._n && (this._n = function(ss, ws, Gs) {
-            const us = new WeakMap,
-              ns = Gs.getCaptureState || (() => !0);
-            let cs = HJ;
-            const Es = function(ss, ws) {
-                const Gs = ws.attributeFilter;
-                return ws.maskAllElementAttributes || ws.maskAttributeFn || (null == Gs ? void 0 : Gs.length) && !Gs.includes("id") ? SJ : Gs => {
-                  const us = ss.getElementById(Gs);
-                  return !!us && "SCRIPT" !== us.nodeName && (!ws.isRecordedElement || ws.isRecordedElement(us)) && !uK(us, ws.blockClass, ws.blockSelector)
+            })), !this.se) return this.ke = !0, void VR.error("rrweb failed to start - Loss of recording data is possible. Check the browser console for rrweb errors.");
+          this.ke = !1, !0 === (null == or ? void 0 : or.captureJsonLd) && xx && (null == ox ? void 0 : ox.MutationObserver) && !this._n && (this._n = function(rr, Wr, or) {
+            const mr = new WeakMap,
+              xr = or.getCaptureState || (() => !0);
+            let Vr = kd;
+            const Zr = function(rr, Wr) {
+                const or = Wr.attributeFilter;
+                return Wr.maskAllElementAttributes || Wr.maskAttributeFn || (null == or ? void 0 : or.length) && !or.includes("id") ? bd : or => {
+                  const mr = rr.getElementById(or);
+                  return !!mr && "SCRIPT" !== mr.nodeName && (!Wr.isRecordedElement || Wr.isRecordedElement(mr)) && !oR(mr, Wr.blockClass, Wr.blockSelector)
                 }
-              }(ss, Gs),
-              Ks = ws => {
+              }(rr, or),
+              dr = Wr => {
                 try {
-                  const Ks = ns();
-                  if (!cs || !1 === Ks || !ws.isConnected || ws.ownerDocument !== ss || function(ss, ws) {
-                      return uK(ss, ws.blockClass, ws.blockSelector) || uK(ss, ws.maskTextClass, ws.maskTextSelector)
-                    }(ws, Gs)) return;
-                  const bs = function(ss) {
-                    let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : SJ,
-                      Gs = arguments.length > 2 ? arguments[2] : void 0;
-                    if (!ss || ss.length > HJ) return null;
+                  const dr = xr();
+                  if (!Vr || !1 === dr || !Wr.isConnected || Wr.ownerDocument !== rr || function(rr, Wr) {
+                      return oR(rr, Wr.blockClass, Wr.blockSelector) || oR(rr, Wr.maskTextClass, Wr.maskTextSelector)
+                    }(Wr, or)) return;
+                  const Rr = function(rr) {
+                    let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bd,
+                      or = arguments.length > 2 ? arguments[2] : void 0;
+                    if (!rr || rr.length > kd) return null;
                     try {
-                      const us = JSON.parse(ss),
-                        ns = {
-                          maskUrl: Gs,
+                      const mr = JSON.parse(rr),
+                        xr = {
+                          maskUrl: or,
                           remainingNodes: 2048,
                           exceeded: !1
                         },
-                        cs = Zn(us) ? us.map((ss => sK(ss, ws, ns))) : sK(us, ws, ns);
-                      if (ns.exceeded || kn(cs) || Zn(cs) && (!cs.length || cs.some(kn))) return null;
-                      const Es = JSON.stringify(cs);
-                      return Es.length > 2e4 ? null : [cs, Es]
-                    } catch (ss) {
+                        Vr = nx(mr) ? mr.map((rr => jd(rr, Wr, xr))) : jd(mr, Wr, xr);
+                      if (xr.exceeded || Ux(Vr) || nx(Vr) && (!Vr.length || Vr.some(Ux))) return null;
+                      const Zr = JSON.stringify(Vr);
+                      return Zr.length > 2e4 ? null : [Vr, Zr]
+                    } catch (rr) {
                       return null
                     }
-                  }(ws.text, Es, Gs.maskUrl);
-                  if (!bs) return void us.delete(ws);
-                  const [os, Zs] = bs;
-                  if (kn(Ks)) return void us.set(ws, Zs);
-                  if (us.get(ws) !== Zs) {
-                    if (Zs.length > cs) return void(cs = 0);
-                    Gs.emit(os) && (us.set(ws, Zs), cs -= Zs.length)
+                  }(Wr.text, Zr, or.maskUrl);
+                  if (!Rr) return void mr.delete(Wr);
+                  const [gr, Xr] = Rr;
+                  if (Ux(dr)) return void mr.set(Wr, Xr);
+                  if (mr.get(Wr) !== Xr) {
+                    if (Xr.length > Vr) return void(Vr = 0);
+                    or.emit(gr) && (mr.set(Wr, Xr), Vr -= Xr.length)
                   }
-                } catch (ss) {
+                } catch (rr) {
                   return
                 }
               };
             try {
-              const Gs = new ws((ss => {
+              const or = new Wr((rr => {
                 try {
-                  if (!cs || !1 === ns()) return;
-                  const ws = ss => {
-                    for (const ws of nK(ss)) Ks(ws)
+                  if (!Vr || !1 === xr()) return;
+                  const Wr = rr => {
+                    for (const Wr of mR(rr)) dr(Wr)
                   };
-                  for (const Gs of ss)
-                    if ("childList" === Gs.type) wK(Gs.target) && Ks(Gs.target), Gs.addedNodes.forEach(ws);
-                    else if ("characterData" === Gs.type) {
-                    const ss = Gs.target.parentNode;
-                    ss && wK(ss) && Ks(ss)
-                  } else "attributes" === Gs.type && wK(Gs.target) && Ks(Gs.target)
-                } catch (ss) {
+                  for (const or of rr)
+                    if ("childList" === or.type) rR(or.target) && dr(or.target), or.addedNodes.forEach(Wr);
+                    else if ("characterData" === or.type) {
+                    const rr = or.target.parentNode;
+                    rr && rR(rr) && dr(rr)
+                  } else "attributes" === or.type && rR(or.target) && dr(or.target)
+                } catch (rr) {
                   return
                 }
               }));
-              return Gs.observe(ss, {
+              return or.observe(rr, {
                 attributes: !0,
                 attributeFilter: ["type"],
                 characterData: !0,
@@ -8776,79 +8776,79 @@ export const modules = {
                 subtree: !0
               }), {
                 scan() {
-                  let ws = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-                  cs && !1 !== ns() && nK(ss.documentElement).forEach((ss => {
-                    ws && us.delete(ss), Ks(ss)
+                  let Wr = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+                  Vr && !1 !== xr() && mR(rr.documentElement).forEach((rr => {
+                    Wr && mr.delete(rr), dr(rr)
                   }))
                 },
-                stop: () => Gs.disconnect()
+                stop: () => or.disconnect()
               }
-            } catch (ss) {
+            } catch (rr) {
               return {
                 scan() {},
                 stop() {}
               }
             }
-          }(nn, Gn.MutationObserver, {
-            maskUrl: ss => this.mn(ss),
-            attributeFilter: ws.attributeFilter,
-            blockClass: ws.blockClass,
-            blockSelector: ws.blockSelector,
-            isRecordedElement: ss => bs.mirror.getId(ss) > 0,
-            maskAllElementAttributes: ws.maskAllElementAttributes,
-            maskAttributeFn: ws.maskAttributeFn,
-            maskTextClass: ws.maskTextClass,
-            maskTextSelector: ws.maskTextSelector,
+          }(xx, ox.MutationObserver, {
+            maskUrl: rr => this.mn(rr),
+            attributeFilter: Wr.attributeFilter,
+            blockClass: Wr.blockClass,
+            blockSelector: Wr.blockSelector,
+            isRecordedElement: rr => Rr.mirror.getId(rr) > 0,
+            maskAllElementAttributes: Wr.maskAllElementAttributes,
+            maskAttributeFn: Wr.maskAttributeFn,
+            maskTextClass: Wr.maskTextClass,
+            maskTextSelector: Wr.maskTextSelector,
             getCaptureState: () => {
-              var ss;
-              return !0 !== (null === (ss = this._instance.config.session_recording) || void 0 === ss ? void 0 : ss.captureJsonLd) || this.Y.urlBlocked || this.Y.isCurrentUrlBlocked() ? null : this.bn()
+              var rr;
+              return !0 !== (null === (rr = this._instance.config.session_recording) || void 0 === rr ? void 0 : rr.captureJsonLd) || this.Y.urlBlocked || this.Y.isCurrentUrlBlocked() ? null : this.bn()
             },
-            emit: ss => this.wn(ss)
-          }), this.Y.isCurrentUrlBlocked() && this._n.scan()), this.le = Date.now(), this.de = Cn(this.de) ? this.de : "unknown", this.tryAddCustomEvent("$remote_config_received", this.ne), this.Vt("$session_options", {
-            sessionRecordingOptions: ws,
-            activePlugins: os.map((ss => null == ss ? void 0 : ss.name))
+            emit: rr => this.wn(rr)
+          }), this.Y.isCurrentUrlBlocked() && this._n.scan()), this.le = Date.now(), this.de = px(this.de) ? this.de : "unknown", this.tryAddCustomEvent("$remote_config_received", this.ne), this.Vt("$session_options", {
+            sessionRecordingOptions: Wr,
+            activePlugins: gr.map((rr => null == rr ? void 0 : rr.name))
           }), this.Vt("$posthog_config", {
             config: this._instance.config
           })
         }
-        tryAddCustomEvent(ss, ws) {
-          return this.Vt(ss, ws)
+        tryAddCustomEvent(rr, Wr) {
+          return this.Vt(rr, Wr)
         }
       };
-      Jn.__PosthogExtensions__ = Jn.__PosthogExtensions__ || {}, Jn.__PosthogExtensions__.rrwebPlugins = {
-        getRecordConsolePlugin: ss => ({
+      dx.__PosthogExtensions__ = dx.__PosthogExtensions__ || {}, dx.__PosthogExtensions__.rrwebPlugins = {
+        getRecordConsolePlugin: rr => ({
           name: "rrweb/console@1",
-          observer: wn,
-          options: ss
+          observer: Wx,
+          options: rr
         }),
-        getRecordNetworkPlugin: ss => ({
+        getRecordNetworkPlugin: rr => ({
           name: "rrweb/network@1",
-          observer: Vc,
-          options: ss
+          observer: eV,
+          options: rr
         })
-      }, Jn.__PosthogExtensions__.rrweb = {
-        record: tu,
+      }, dx.__PosthogExtensions__.rrweb = {
+        record: tm,
         version: "v2",
-        wasMaxDepthReached: () => nG,
+        wasMaxDepthReached: () => Wo,
         resetMaxDepthState() {
-          nG = !1, uG = !1
+          Wo = !1, ro = !1
         },
-        getLastSnapshotCost: () => Vs,
-        getMutationCost: () => us({}, as),
-        getDeferredStylesheetStats: () => us({}, fs),
-        getDiscardedDurationSamples: () => Bs,
-        getObserverInitFailures: () => dG.size ? Array.from(dG) : void 0,
+        getLastSnapshotCost: () => Ir,
+        getMutationCost: () => mr({}, Hr),
+        getDeferredStylesheetStats: () => mr({}, ur),
+        getDiscardedDurationSamples: () => Or,
+        getObserverInitFailures: () => io.size ? Array.from(io) : void 0,
         resetSnapshotCostState() {
-          Ss = 0, ts = 0, Rs = 0, es = 0, Bs = 0, Ws = {
+          br = 0, Gr = 0, tr = 0, wr = 0, Or = 0, er = {
             durationMs: 0,
             stylesheetMs: 0,
             nodeCount: 0,
             cssRuleCount: 0,
             nonDeferrableCssRuleCount: 0,
             deferredStylesheetCount: 0
-          }, Vs = null, Ls = null, ps = [], vs = 0, Ys = 0, as = {
+          }, Ir = null, vr = null, Mr = [], Jr = 0, qr = 0, Hr = {
             slowestBatchMs: 0
-          }, fs = {
+          }, ur = {
             deferredCount: 0,
             failedCount: 0,
             abandonedCount: 0,
@@ -8856,9 +8856,9 @@ export const modules = {
             slowestSliceMs: 0
           }
         }
-      }, Jn.__PosthogExtensions__.initSessionRecording = (ss, ws) => new BK(ss, ws)
+      }, dx.__PosthogExtensions__.initSessionRecording = (rr, Wr) => new kR(rr, Wr)
     }()
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const rr in modules) Object.freeze(modules[rr]);

@@ -1,1293 +1,1561 @@
 export const id = 317;
 export const ids = [317];
 export const modules = {
-  42842: (ss, ws, Gs) => {
-    var us = {
-      "./cape_cow_cream.png": 30504,
-      "./cape_cow_normal.png": 30509,
-      "./cape_creator_level1.png": 30518,
-      "./cape_creator_level2.png": 30525,
-      "./cape_creator_level3.png": 30534,
-      "./cape_gift.png": 30537,
-      "./cape_none.png": 30545,
-      "./cape_pig.png": 30550,
-      "./cape_sheep.png": 30555,
-      "./cape_super.png": 30564,
-      "./cape_super_inverted.png": 30568,
-      "./cape_youtuber.png": 30573
-    };
+  42463: (rr, Wr, or) => {
+    or.r(Wr), or.d(Wr, {
+      LobbyManageView: () => pW
+    });
+    var mr = or(68),
+      xr = or(1776),
+      Vr = or(40804),
+      Zr = or(3967),
+      dr = or(3971),
+      Rr = or(3951),
+      gr = or(40329);
 
-    function ns(ss) {
-      var ws = cs(ss);
-      return Gs(ws)
-    }
-
-    function cs(ss) {
-      if (!Gs.o(us, ss)) {
-        var ws = new Error("Cannot find module '" + ss + "'");
-        throw ws.code = "MODULE_NOT_FOUND", ws
-      }
-      return us[ss]
-    }
-    ns.keys = function() {
-      return Object.keys(us)
-    }, ns.resolve = cs, ss.exports = ns, ns.id = 42842
-  },
-  43224: (ss, ws, Gs) => {
-    function us(ss) {
-      return void 0 === ss ? void 0 : [ss[0], ss[1], ss[2]]
-    }
-
-    function ns(ss) {
-      const ws = ss.particles;
+    function Xr() {
+      const [rr, Wr] = (0, mr.useState)(new Map);
       return {
-        opts: {
-          texture: ws.texture,
-          capacity: ws.capacity,
-          minLifeTime: ws.minLifeTime,
-          maxLifeTime: ws.maxLifeTime,
-          minSize: ws.minSize,
-          maxSize: ws.maxSize,
-          minEmitPower: ws.minEmitPower,
-          maxEmitPower: ws.maxEmitPower,
-          emitRate: ws.emitRate,
-          gravity: us(ws.gravity),
-          dir1: us(ws.dir1),
-          dir2: us(ws.dir2),
-          colorGradients: ws.colorGradients,
-          blendMode: ws.blendMode
-        },
-        half: [ws.width / 2, ws.height / 2, ws.depth / 2]
+        get: Wr => rr.get(Wr),
+        hold: (0, mr.useCallback)(((rr, or, mr) => {
+          Wr((Wr => new Map(Wr).set(rr, or))), mr.then((() => {
+            Wr((Wr => {
+              const or = new Map(Wr);
+              return or.delete(rr), or
+            }))
+          }))
+        }), [])
       }
     }
-    Gs.d(ws, {
-      d: () => ns
-    })
-  },
-  43218: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      c: () => ns,
-      e: () => us
-    });
-    const us = 130,
-      ns = {
-        hat: {
-          hat_0_0: 141,
-          hat_0_1: 141,
-          hat_0_2: 141,
-          hat_0_3: 141,
-          hat_0_4: 141,
-          hat_0_5: 141,
-          hat_0_6: 141,
-          hat_13_0: 148,
-          hat_13_1: 148,
-          hat_13_2: 148,
-          hat_13_3: 148,
-          hat_13_4: 148,
-          hat_13_5: 148,
-          hat_13_6: 148,
-          hat_14_0: 170,
-          hat_14_1: 170,
-          hat_14_2: 170,
-          hat_14_3: 170,
-          hat_14_4: 170,
-          hat_14_5: 170,
-          hat_14_6: 170,
-          hat_15_0: 137,
-          hat_15_1: 137,
-          hat_15_2: 137,
-          hat_15_3: 137,
-          hat_15_4: 137,
-          hat_15_5: 137,
-          hat_15_6: 137,
-          hat_16_0: 138,
-          hat_16_1: 138,
-          hat_16_2: 138,
-          hat_16_3: 138,
-          hat_16_4: 138,
-          hat_16_5: 138,
-          hat_17_0: 164,
-          hat_17_1: 164,
-          hat_17_2: 164,
-          hat_17_3: 164,
-          hat_17_4: 164,
-          hat_18_0: 131,
-          hat_18_1: 131,
-          hat_18_2: 131,
-          hat_18_3: 131,
-          hat_18_4: 131,
-          hat_18_5: 131,
-          hat_19_0: 150,
-          hat_19_1: 150,
-          hat_19_2: 150,
-          hat_19_3: 150,
-          hat_19_4: 150,
-          hat_1_0: 133,
-          hat_1_1: 133,
-          hat_1_2: 133,
-          hat_1_3: 133,
-          hat_1_4: 133,
-          hat_1_5: 133,
-          hat_1_6: 133,
-          hat_20_0: 132,
-          hat_20_1: 132,
-          hat_20_2: 132,
-          hat_20_3: 132,
-          hat_20_4: 132,
-          hat_20_5: 132,
-          hat_22_0: 139,
-          hat_22_1: 139,
-          hat_22_2: 139,
-          hat_22_3: 139,
-          hat_22_4: 139,
-          hat_22_5: 139,
-          hat_22_6: 139,
-          hat_22_7: 139,
-          hat_23_0: 160,
-          hat_24_0: 136,
-          hat_24_1: 136,
-          hat_24_2: 136,
-          hat_25_0: 136,
-          hat_25_1: 136,
-          hat_25_2: 136,
-          hat_26_0: 147,
-          hat_27_0: 199,
-          hat_27_1: 199,
-          hat_27_2: 199,
-          hat_27_3: 199,
-          hat_27_4: 199,
-          hat_28_0: 161,
-          hat_28_1: 161,
-          hat_28_2: 161,
-          hat_29_0: 161,
-          hat_29_1: 161,
-          hat_29_2: 161,
-          hat_29_3: 161,
-          hat_2_0: 134,
-          hat_2_1: 134,
-          hat_2_2: 134,
-          hat_2_3: 134,
-          hat_2_4: 134,
-          hat_2_5: 134,
-          hat_2_6: 134,
-          hat_30_0: 172,
-          hat_30_1: 172,
-          hat_30_2: 172,
-          hat_31: 142,
-          hat_32: 154,
-          hat_33: 154,
-          hat_34: 153,
-          hat_35: 151,
-          hat_36: 170,
-          hat_37: 151,
-          hat_38: 168,
-          hat_39: 172,
-          hat_40: 141,
-          hat_41: 144,
-          hat_42: 162
-        },
-        head: {
-          head_10_0: 139,
-          head_10_1: 139,
-          head_10_2: 139,
-          head_10_3: 139,
-          head_10_4: 139,
-          head_10_5: 139,
-          head_10_6: 139,
-          head_11_0: 156,
-          head_11_1: 156,
-          head_11_2: 156,
-          head_11_3: 156,
-          head_11_4: 156,
-          head_11_5: 156,
-          head_11_6: 156,
-          head_14_0: 141,
-          head_14_1: 141,
-          head_14_2: 141,
-          head_14_3: 141,
-          head_14_4: 141,
-          head_14_5: 141,
-          head_15_0: 137,
-          head_15_1: 137,
-          head_15_2: 137,
-          head_15_3: 137,
-          head_15_4: 137,
-          head_15_5: 137,
-          head_21_0: 131,
-          head_21_1: 131,
-          head_21_2: 131,
-          head_21_3: 131,
-          head_21_4: 131,
-          head_26: 137
-        },
-        back: {
-          back_11: 135
-        }
-      }
-  },
-  43215: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      c: () => Ks,
-      e: () => os,
-      i: () => bs,
-      j: () => Us
-    });
-    var us = Gs(129),
-      ns = Gs(2930),
-      cs = Gs(43218);
-    const Es = ["hat", "head"];
-    class Ks {
-      constructor() {
-        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
-        this.random = ss, this.pose = {
-          pos: [0, 0, 0],
-          yaw: 0,
-          mode: "flying",
-          seated: !1,
-          moving: !1,
-          clip: void 0
-        }, this.Vq = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
-      }
-      step(ss) {
-        var ws;
-        const {
-          feet: Gs,
-          heading: us,
-          tuning: ns
-        } = ss, cs = Math.min(Math.max(ss.dt, 0), .1), {
-          pose: Es,
-          Vq: Ks,
-          target: os
-        } = this;
-        if (this.started && cs > 0) {
-          const ss = Math.hypot(Gs[0] - this.lastFeet[0], Gs[1] - this.lastFeet[1], Gs[2] - this.lastFeet[2]);
-          this.speed += (ss / cs - this.speed) * Math.min(cs / .15, 1)
-        }
-        this.lastFeet[0] = Gs[0], this.lastFeet[1] = Gs[1], this.lastFeet[2] = Gs[2];
-        const Zs = this.speed > .3;
-        this.stillS = Zs ? 0 : this.stillS + cs;
-        const Ps = this.stillS >= .6 && !this.tricking(ns) ? "perched" : "flying";
-        "flying" === Ps && "perched" === Es.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += cs, this.stepTrick(ns, "flying" === Ps && Zs && this.sinceTakeOffS >= .4, cs), Es.mode = Ps, Es.moving = Zs;
-        const xs = Math.sin(us),
-          qs = Math.cos(us);
-        "perched" === Ps ? (Us(os, Gs, ns.perchOffset, xs, qs), os[1] += ss.headTopY - Gs[1]) : (Us(os, Gs, ns.followOffset, xs, qs), os[1] += bs(ns, ss.timeS));
-        const {
-          pos: ks
-        } = Es, Qs = Math.hypot(os[0] - ks[0], os[1] - ks[1], os[2] - ks[2]);
-        if (!this.started || Qs > 8 || "perched" === Ps && (this.perchLocked || Qs < .05)) this.perchLocked = this.started && "perched" === Ps, ks[0] = os[0], ks[1] = os[1], ks[2] = os[2], Ks[0] = Ks[1] = Ks[2] = 0;
-        else {
-          const ss = ns.followStiffness;
-          for (let ws = 0; ws < 3; ws++) Ks[ws] += (ss * ss * (os[ws] - ks[ws]) - 2 * ss * Ks[ws]) * cs, ks[ws] += Ks[ws] * cs
-        }
-        const Ms = us + ns.yawOffset;
-        var ls;
-        return this.started ? Es.yaw += ((ls = Ms - Es.yaw) - 2 * Math.PI * Math.round(ls / (2 * Math.PI))) * Math.min(8 * cs, 1) : Es.yaw = Ms, this.started = !0, Es.seated = "perched" === Ps && this.perchLocked, Es.clip = null === (ws = ns.clips) || void 0 === ws ? void 0 : ws[this.XG(Ps, ns)], Es
-      }
-      reset() {
-        this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN, this.pose.mode = "flying", this.pose.seated = !1, this.pose.moving = !1
-      }
-      tricking(ss) {
-        return void 0 !== ss.trick && this.trickS < ss.trick.lengthS
-      }
-      stepTrick(ss, ws, Gs) {
-        var us;
-        this.trickS += Gs;
-        const {
-          trick: ns
-        } = ss;
-        ns && void 0 !== (null === (us = ss.clips) || void 0 === us ? void 0 : us.trick) && ws && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(ns)), this.untilTrickS -= Gs, this.untilTrickS <= 0 && !this.tricking(ss) && (this.trickS = 0, this.untilTrickS = this.trickGap(ns)))
-      }
-      trickGap(ss) {
-        let {
-          minGapS: ws,
-          maxGapS: Gs
-        } = ss;
-        return ws + (Gs - ws) * this.random()
-      }
-      XG(ss, ws) {
-        return "perched" === ss ? this.perchLocked ? "perch" : "land" : this.tricking(ws) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
-      }
+    var nr = or(1247),
+      Sr = or.n(nr),
+      Er = or(1329),
+      Br = or(1644),
+      Nr = or(1743),
+      Ur = or(5002),
+      zr = or(4618),
+      Dr = or(5761);
+    var pr = or(2376),
+      Kr = or(1733),
+      Lr = or(40336),
+      lr = or(4895),
+      Qr = or(5006),
+      Fr = or(40582),
+      ar = or(5452),
+      Cr = or(423);
+
+    function Ar(rr, Wr, or) {
+      return Wr.map((Wr => {
+        if ("string" === typeof Wr) return Wr;
+        const mr = "str" in Wr ? Wr.str : Wr;
+        return "string" === typeof mr ? mr : "entityName" in mr ? mr.entityName : "translationKey" in mr ? rr(mr.translationKey, (0, Er.n)(mr.params, or)) : ""
+      })).join("")
     }
 
-    function bs(ss, ws) {
-      return ss.bobAmplitude * Math.sin(2 * Math.PI * ss.bobHz * ws)
+    function fr(rr, Wr, or, mr, xr) {
+      return xr - mr < 6e4 ? rr(`${or}JustNow`) : rr(or, {
+        time: (0, Cr.hb)((0, Er.l)(Wr, or), mr, xr)
+      })
     }
+    var wr = or(2286),
+      Or = or(2016),
+      kr = or(1425);
 
-    function os(ss, ws) {
-      let Gs = cs.e;
-      for (const Ks of Es) {
-        const Es = ss[Ks];
-        if (void 0 === Es) continue;
-        const bs = (0, us.b)(cs.c[Ks], Es);
-        void 0 !== bs && bs > Gs && !Zs((0, us.b)(ns.h[Ks], Es), ws) && (Gs = bs)
-      }
-      return (Gs - cs.e) / 64
-    }
-
-    function Zs(ss, ws) {
-      var Gs;
-      const us = null !== (Gs = null === ss || void 0 === ss ? void 0 : ss.attachments) && void 0 !== Gs ? Gs : [];
-      return us.length > 0 && us.every((ss => {
-        var Gs, us;
-        return null !== (Gs = null === (us = ss.hideOnArmourPartsEquip) || void 0 === us ? void 0 : us.some(ws)) && void 0 !== Gs && Gs
-      }))
-    }
-
-    function Us(ss, ws, Gs, us, ns) {
-      const [cs, Es, Ks] = Gs;
-      ss[0] = ws[0] + cs * ns + Ks * us, ss[1] = ws[1] + Es, ss[2] = ws[2] - cs * us + Ks * ns
-    }
-  },
-  42909: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      d: () => Es
-    });
-    var us = Gs(431),
-      ns = Gs.n(us);
-    const cs = [0, 0, 0];
-
-    function Es(ss, ws, Gs, us, Es, Ks) {
-      const bs = us ? ss.cameraRotationOffset : ns().ZERO;
-      ns().set(cs, Es[0], Es[1], 0), ns().zq(cs, cs, ns().ZERO, ss.ro + ss.Tq[2] + bs[2]), ns().yq(cs, cs, ns().ZERO, Gs + ss.Tq[0] + bs[0]), ns().Fq(cs, cs, ns().ZERO, ws + ss.Tq[1] + bs[1]), ns().add(Ks, Ks, cs)
-    }
-  },
-  43197: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      c: () => cs
-    });
-    var us = Gs(41090),
-      ns = Gs(41852);
-
-    function cs(ss, ws) {
-      var Gs;
-      ss.blendMode = ws.blendMode, ss.minLifeTime = ws.minLifeTime, ss.maxLifeTime = ws.maxLifeTime, ss.minSize = ws.minSize, ss.maxSize = ws.maxSize, ss.minEmitPower = ws.minEmitPower, ss.maxEmitPower = ws.maxEmitPower;
-      const cs = null !== (Gs = ws.gravity) && void 0 !== Gs ? Gs : [0, 0, 0];
-      ss.gravity = new us.AP(cs[0], cs[1], cs[2]);
-      for (const us of ws.colorGradients) ss.addColorGradient(us.timeFraction, (0, ns.k)(us.minColor), us.maxColor ? (0, ns.k)(us.maxColor) : void 0)
-    }
-  },
-  42783: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      b: () => ms,
-      f: () => Ds,
-      h: () => rs,
-      l: () => Fs,
-      p: () => zs,
-      q: () => Cs
-    });
-    var us = Gs(405),
-      ns = Gs(42798),
-      cs = Gs(5130),
-      Es = Gs(5135),
-      Ks = Gs(42791),
-      bs = Gs(42795),
-      os = Gs(22),
-      Zs = Gs(110),
-      Us = Gs(5290),
-      Ps = Gs(100),
-      xs = Gs(761),
-      qs = Gs(41),
-      ks = Gs(943),
-      Qs = Gs(5891),
-      Ms = Gs(752);
-    const ls = {
-      no_adapter: "start_no_adapter",
-      device: "device_failed"
-    };
-
-    function Cs(ss) {
-      var ws;
-      const Gs = null !== (ws = Zs.currentUrl.getSearchParam(ss)) && void 0 !== ws ? ws : qs.f.getItem(ss);
-      return null === Gs || void 0 === Gs || "" === Gs ? null : "0" !== Gs && "false" !== Gs && !1 !== Gs && 0 !== Gs
-    }
-    async function ms(ss, ws) {
-      (0, cs.C)(null);
-      const Gs = (0, Es.r)((0, Es.n)(ws.useWebGpu, !0));
-      (0, Ps.setWebGpuRequested)("lite" === Gs.requested && (0, Ps.getWebGpuSupported)());
-      const Ks = (0, Es.f)(Gs.source);
-      null !== Ks && console.info(`Renderer: ${Gs.requested} from ${Ks}`), null !== Gs.fallbackReason && console.warn(`Renderer: ${Gs.fallbackReason}`);
-      let Zs = Gs.fallbackReason;
-      if ("webgl2" !== Gs.choice) {
-        const Ks = await async function(ss, ws, Gs, Es) {
-          const Ks = await (0, Ps.probeWebGpuAdapter)();
-          if ("usable" !== Ks) return (0, Ps.setWebGpuFallbackReason)(Ks), console.info("No usable WebGPU adapter, rendering with WebGL."), "no usable WebGPU adapter";
-          if (Gs && !0 !== qs.f.getItem(us.kc)) {
-            if (!0 === qs.f.getItem(Ms.X)) return (0, Ps.setWebGpuFallbackReason)("old_intel_driver"), console.info("The WebGPU adapter is an Intel GPU whose driver is too old for Lite (no shader-f16), rendering with WebGL."), Ms.i;
-            if (!ws.packForcesWebGpu && !0 === qs.f.getItem(Ms.O)) return (0, Ps.setWebGpuFallbackReason)(Ms.b), console.info("The WebGPU adapter is a ChromeOS Intel gen-11 GPU, whose WebGPU can flash, rendering with WebGL."), Ms.e;
-            if (await (0, ks.o)(), (0, ks.h)()) return (0, Ps.setWebGpuFallbackReason)("few_wasm_memories"), console.info("This tab fits too few wasm memories for WebGPU, rendering with WebGL."), ks.d
-          }
-          let Zs = "load_failed";
-          try {
-            const {
-              create: Gs
-            } = await (0, cs.r)(Es).load();
-            Zs = "start_failed";
-            const us = os.e.antiAliasingOnWebGpuAdapter((0, xs.j)()),
-              ns = (0, bs.e)(ss),
-              Ks = (0, bs.c)(ns, {
-                size: ss => (0, Us.j)(ns, ss)
-              });
-            return await Gs(ss, {
-              Dp: us,
-              sceneDepth: ws.sceneDepth,
-              sunShadow: ws.sunShadow,
-              bufferSize: Ks
-            })
-          } catch (Qs) {
-            const ss = (0, ns.d)(Qs);
-            (0, Ps.setWebGpuFallbackReason)(ss ? ls[ss] : Zs);
-            const ws = null === Qs || void 0 === Qs ? void 0 : Qs.fallbackReason;
-            return "string" === typeof ws ? (console.warn(`Lite could not start, falling back to WebGL: ${String(Qs)}`), ws) : (console.error("Failed to initialise the Lite renderer, falling back to WebGL.", Qs), "it failed to start (see the console)")
-          }
-        }(ss, ws, "setting" === Gs.source, Gs.choice);
-        if ("lite" === Gs.choice && qs.f.setItem(Ms.E, "string" === typeof Ks), "string" !== typeof Ks) return os.e.followGameGpu((0, xs.j)(), Ks.sampleCount > 1), (0, Ps.setWebGpuFallbackReason)("none"), (0, Es.t)(Gs), (0, cs.C)(Ks), {
-          lite: Ks
-        };
-        Zs = (0, Es.d)(Gs.choice, [Ks]), ss.replaceWith(ss.cloneNode(!1))
-      } else "lite" === Gs.requested ? (0, Ps.setWebGpuFallbackReason)("load_failed") : "default" === Gs.source && ws.webGpuDefaultOffReason ? (0, Ps.setWebGpuFallbackReason)(ws.webGpuDefaultOffReason) : (0, Ps.setWebGpuFallbackReason)("not_requested");
-      return (0, Es.t)({
-        ...Gs,
-        choice: "webgl2",
-        fallbackReason: Zs
-      }), os.e.followGameGpu(null), {
-        lite: null
-      }
-    }
-
-    function gs() {
-      return Promise.all([Gs.e(328), Gs.e(329), Gs.e(326), Gs.e(336), Gs.e(330), Gs.e(335), Gs.e(333), Gs.e(325), Gs.e(338), Gs.e(354), Gs.e(337), Gs.e(331), Gs.e(332), Gs.e(315), Gs.e(0)]).then((() => Gs(57430)))
-    }
-    async function rs() {
-      return (await gs()).createSceneParticleSystem
-    }
-    async function Ds() {
-      Promise.all([Gs.e(328), Gs.e(670)]).then((() => Gs(57515))).then((ss => {
-        ss.installImageBitmapTextureLoader()
-      })).catch((() => {}));
-      const [ss, ws] = await Promise.all([gs(), Promise.all([Gs.e(328), Gs.e(329), Gs.e(326), Gs.e(336), Gs.e(330), Gs.e(335), Gs.e(333), Gs.e(325), Gs.e(338), Gs.e(354), Gs.e(337), Gs.e(331), Gs.e(332), Gs.e(315), Gs.e(0)]).then((() => Gs(57531))), Promise.all([Gs.e(328), Gs.e(329), Gs.e(326), Gs.e(336), Gs.e(330), Gs.e(335), Gs.e(333), Gs.e(325), Gs.e(338), Gs.e(354), Gs.e(337), Gs.e(331), Gs.e(332), Gs.e(315), Gs.e(0)]).then((() => Gs(45563)))]);
-      return (0, Ks.e)(ws.SkyMaterial), ss.default
-    }
-
-    function ys(ss) {
-      return "lite" === (0, Es.r)((0, Es.n)(ss, !1)).choice && (0, Ps.getWebGpuSupported)() && !qs.f.getItem(Ms.E)
-    }
-
-    function Fs(ss) {
-      ys(ss) || Ds().catch((ss => {
-        console.warn("Failed to prefetch noa's Babylon backend.", ss)
-      }))
-    }
-
-    function zs(ss) {
-      (0, Qs.d)((() => {
-        ys(ss) ? (0, cs.n)().load().catch((ss => {
-          console.warn("Failed to prefetch the Lite renderer.", ss)
-        })) : Fs(ss)
-      }))
-    }
-  },
-  42795: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      c: () => Ks,
-      e: () => Es
-    });
-    var us = Gs(22),
-      ns = Gs(37224),
-      cs = Gs(5290);
-
-    function Es(ss) {
-      var ws;
-      return null !== (ws = ss.parentElement) && void 0 !== ws ? ws : ss
-    }
-
-    function Ks(ss, ws) {
-      if (ss.clientWidth <= 0 || ss.clientHeight <= 0 || ns.d.isHeld()) return null;
-      const Gs = (0, cs.l)(),
-        [Es, Ks] = ws.size(Gs);
-      return (0, cs.r)(Es, Ks, Gs, us.e.get("clientEscMenuOptions").pixelScale)
-    }
-  },
-  42920: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      d: () => us,
-      h: () => ns
-    });
-    const us = 2.2;
-
-    function ns(ss) {
-      let ws = 0;
-      return ss > 5 && (ws = .12 * Math.min(ss - 5, 15), ss > 20 && (ws += .01 * (ss - 20))), 1.4 + ws
-    }
-  },
-  42900: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      A: () => ks,
-      c: () => Ks,
-      e: () => bs,
-      i: () => Es,
-      m: () => Qs,
-      q: () => qs,
-      r: () => os,
-      v: () => Us,
-      x: () => Zs
-    });
-    var us = Gs(41090),
-      ns = Gs(41331),
-      cs = Gs(42909);
-    const Es = 0,
-      Ks = 1,
-      bs = 18;
-
-    function os(ss) {
-      return !1 !== ss && (!(arguments.length > 1 && void 0 !== arguments[1] && arguments[1]) || arguments.length > 2 && void 0 !== arguments[2] && arguments[2])
-    }
-
-    function Zs(ss, ws) {
-      return null !== ss && void 0 !== ss ? ss : ws
-    }
-
-    function Us(ss, ws, Gs) {
-      return ws && !Gs ? Math.max(1, ss / bs) : 1
-    }
-    const Ps = new WeakMap,
-      xs = [0, 0, 0];
-
-    function qs(ss) {
-      const ws = ss.camera,
-        Gs = Math.min(ws.nws, ws.Pws),
-        us = 0 !== Gs ? ws.lws() : ss.JF.Gws(ws.sws).Cws,
-        ns = Gs * ss.bloxd.gws(ss.FY),
-        Es = ws.Bws();
-      for (let cs = 0; cs < 3; cs++) xs[cs] = us[cs] - Es[cs] * ns;
-      return (0, cs.d)(ws, ws.heading, ws.pitch, 0 !== Gs, ss.Vo.Vws().Lws, xs), xs
-    }
-
-    function ks(ss, ws, Gs, ns) {
-      const cs = ss.JF.Jcs(Gs),
-        Es = cs.offset;
-      Es[0] = Es[1] = Es[2] = 0;
-      const Ks = ss.JF.Jcs(ws);
-      if (ns || !Ks || !cs.mesh.isEnabled() || !cs.mesh.isVisible) return 1;
-      const bs = ss.JF.Gws(Gs).Cws,
-        os = qs(ss),
-        Zs = ss.camera.Bws(),
-        Us = os[0] - bs[0],
-        xs = os[1] - bs[1],
-        ks = os[2] - bs[2];
-      if (-(Zs[0] * Us + Zs[1] * xs + Zs[2] * ks) <= 0 || Math.hypot(Us, xs, ks) < .1) return 1;
-      const Qs = ss.Vo.RY().getFrameId();
-      let Ms = Ps.get(Ks);
-      if (Ms || (Ms = {
-          frame: -1,
-          minimum: new us.AP,
-          maximum: new us.AP,
-          valid: !1
-        }, Ps.set(Ks, Ms)), Ms.frame !== Qs)
-        if (Ms.frame = Qs, Ks.yEs) Ms.valid = ss.Vo.lN.getObjectBounds(Ks.mN, Ms.minimum, Ms.maximum);
-        else {
-          Ms.minimum.wus(1 / 0), Ms.maximum.wus(-1 / 0), Ms.valid = !1;
-          const ss = [Ks.mesh, ...Ks.mesh.getChildMeshes(!1)];
-          for (const ws of ss) {
-            if (!("getTotalVertices" in ws) || !ws.isEnabled() || !ws.isVisible || !ws.getTotalVertices()) continue;
-            ws.computeWorldMatrix();
-            const ss = ws.P_().boundingBox;
-            Ms.minimum.minimizeInPlace(ss.minimumWorld), Ms.maximum.maximizeInPlace(ss.maximumWorld), Ms.valid = !0
-          }
-        } if (!Ms.valid) return 1;
-      const ls = function(ss, ws, Gs, us, ns) {
-        const cs = ws[0] - ss[0],
-          Es = ws[1] - ss[1],
-          Ks = ws[2] - ss[2],
-          bs = Math.hypot(cs, Es, Ks),
-          os = -(ns[0] * cs + ns[1] * Es + ns[2] * Ks);
-        if (bs < .1 || os <= 0) return 0;
-        const Zs = (Math.abs(ns[0]) * (us.x - Gs.x) + Math.abs(ns[1]) * (us.y - Gs.y) + Math.abs(ns[2]) * (us.z - Gs.z)) / 2,
-          Us = -(ns[0] * ((Gs.x + us.x) / 2 - ss[0]) + ns[1] * ((Gs.y + us.y) / 2 - ss[1]) + ns[2] * ((Gs.z + us.z) / 2 - ss[2]));
-        return Math.max(0, Math.min((Us + Zs + .01) / os, 2 * Zs / os, 1 - .1 / os))
-      }(bs, os, Ms.minimum, Ms.maximum, ss.camera.Bws());
-      for (let us = 0; us < 3; us++) Es[us] = (os[us] - bs[us]) * ls;
-      return 1 - ls
-    }
-
-    function Qs(ss, ws) {
-      const {
-        mesh: Gs,
-        offset: us
-      } = ss.JF.Jcs(ws), cs = ss.JF.Gws(ws).Cws, Es = cs[0] + us[0], Ks = cs[1] + us[1], bs = cs[2] + us[2];
-      (0, ns.o)(Gs, Es, Ks, bs)
-    }
-  },
-  42840: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      e: () => Ps
-    });
-    var us = Gs(41199),
-      ns = Gs(41302),
-      cs = Gs(41289),
-      Es = Gs(41210),
-      Ks = Gs(41203);
-
-    function bs(ss) {
-      return `\n\t\t\t\t${(0,Ks.B)(ss,"mat2","rotate",[{name:"ang",type:"float"}],`\
-      n\ t\ t\ t\ t\ t$ {
-        (0, Ks.I)(ss, "float", "s", "sin(ang)")
-      }\
-      n\ t\ t\ t\ t\ t$ {
-        (0, Ks.I)(ss, "float", "c", "cos(ang)")
-      }\
-      n\ t\ t\ t\ t\ treturn $ {
-        (0, Ks.p)(ss, "mat2", "c", "s", "-s", "c")
-      };\
-      n\ t\ t\ t\ t`)}\n\t\t\t`
-    }
-
-    function os(ss, ws) {
-      let Gs = (0, Ks.Gb)(ss, "skele" + (ws - 1));
-      for (let ns = ws - 2; ns >= 0; ns--) Gs = (0, Ks.sb)(ss, `boneIdx == ${ns}`, (0, Ks.Gb)(ss, `skele${ns}`), Gs);
-      const us = "bone.yz + rotate(bone.x) * pivot - pivot";
-      return `\n\t\t\t\t${(0,Ks.I)(ss,"int","boneIdx",(0,Ks.Ab)(ss,"BLOXD_CAPE_MAX_Y - positionUpdated.y"))}\n\t\t\t\t${(0,Ks.I)(ss,"vec3","bone",Gs)}\n\t\t\t\t${(0,Ks.I)(ss,"vec2","pivot",(0,Ks.p)(ss,"vec2","0.0",`${(0,Ks.Pb)(ss,"position")}.z`))}\n\t\t\t\t${(0,Ks.cb)(ss)?`positionUpdated = vec3f(positionUpdated.x, positionUpdated.yz + (${us}));`:`positionUpdated.yz += ${us};`}\n\t\t`
-    }
-
-    function Zs(ss) {
-      return `\n\t\t\t\t#ifdef NORMAL\n\t\t\t\tnormalUpdated = ${(0,Ks.p)(ss,"vec3","normalUpdated.x","rotate(bone.x) * normalUpdated.yz")};\n\t\t\t\t#endif\n\t\t`
-    }
-    const Us = {
-        x: 0,
-        y: 0,
-        z: 0,
-        Zo(ss, ws) {
-          return this.x = ss[ws], this.y = ss[ws + 1], this.z = ss[ws + 2], this
-        }
-      },
-      Ps = {
-        name: "Cape",
-        className: "CapeMaterialPlugin",
-        priority: 200,
-        defines: (ss, ws) => ({
-          ...(0, us.e)("CAPE"),
-          BLOXD_CAPE_BONES: `${ss}`,
-          BLOXD_CAPE_MAX_Y: (0, ns.sb)(ws)
+    function hr(rr) {
+      let {
+        status: Wr
+      } = rr;
+      return (0, kr.jsx)("span", {
+        className: Sr()("LobbyManageStatus", {
+          LobbyManageStatusRefused: !Wr.ok
         }),
-        getUniforms(ss) {
-          return (0, cs.b)(function(ss) {
-            const ws = [];
-            for (let Gs = 0; Gs < ss; Gs++) ws.push({
-              name: `skele${Gs}`,
-              type: "highp vec3"
-            });
-            return ws
-          }(this.skeleLen), "vertex", ss)
-        },
-        bind(ss) {
-          for (let ws = 0; ws < this.skeleLen; ws++) ss.updateVector3(`skele${ws}`, Us.Zo(this.skele, 3 * ws))
-        },
-        uniformsVersion() {
-          return this.bonesVersion
-        },
-        getCustomCode(ss, ws) {
-          return "vertex" !== ss ? null : {
-            CUSTOM_VERTEX_DEFINITIONS: bs(ws),
-            CUSTOM_VERTEX_UPDATE_POSITION: os(ws, this.skeleLen),
-            CUSTOM_VERTEX_UPDATE_NORMAL: Zs(ws)
+        children: (0, kr.jsx)(wr.d, {
+          text: Wr.text
+        })
+      })
+    }
+
+    function cr(rr) {
+      let {
+        names: Wr,
+        cap: or,
+        filterFrom: xr,
+        moreLabel: Vr,
+        reveal: Zr = null,
+        renderRow: dr
+      } = rr;
+      const {
+        t: Rr
+      } = (0, Er.v)(), [gr, Xr] = (0, mr.useState)(!1), [nr, Sr] = (0, mr.useState)(""), Nr = gr || null !== Zr && Wr.indexOf(Zr) >= or, zr = (Nr || Wr.length <= or) && null !== xr && Wr.length > xr, Dr = nr.trim().toLowerCase();
+      let pr = Nr ? Wr : Wr.slice(0, or);
+      return zr && "" !== Dr && (pr = pr.filter((rr => rr.toLowerCase().includes(Dr)))), (0, kr.jsxs)(kr.Fragment, {
+        children: [zr && (0, kr.jsx)(Or.e, {
+          className: "LobbyManageFilter",
+          placeholderText: Rr("lobbyManage:findName"),
+          ariaLabel: Rr("lobbyManage:findName"),
+          onValueChange: rr => {
+            Sr(rr)
           }
-        }
+        }), pr.length > 0 && (0, kr.jsx)("div", {
+          className: "PlayerRows",
+          children: pr.map(((rr, Wr) => dr(rr, pr.length - Wr)))
+        }), !Nr && Wr.length > or && (0, kr.jsx)("div", {
+          className: "LobbyManageMore",
+          children: (0, kr.jsx)(Ur.c, {
+            label: (0, kr.jsxs)(kr.Fragment, {
+              children: [Vr, " ", (0, kr.jsx)(Br.e, {
+                name: "angle-down"
+              })]
+            }),
+            onClick: () => {
+              Xr(!0)
+            }
+          })
+        })]
+      })
+    }
+
+    function br(rr) {
+      let {
+        value: Wr,
+        placeholder: or,
+        ariaLabel: xr,
+        maxLength: Vr,
+        wide: Zr = !1,
+        onSave: dr
+      } = rr;
+      const Rr = (0, mr.useRef)(null),
+        [gr, Xr] = (0, mr.useState)(0),
+        nr = (0, mr.useRef)(!0),
+        Er = (0, mr.useRef)(null),
+        Br = (0, mr.useRef)({
+          value: Wr,
+          onSave: dr
+        });
+      Br.current = {
+        value: Wr,
+        onSave: dr
       };
-    (0, Es.m)(Ps)
-  },
-  42740: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      c: () => Zs,
-      g: () => Us
-    });
-    var us = Gs(41199),
-      ns = Gs(41289),
-      cs = Gs(41203),
-      Es = Gs(41210);
-    const Ks = "bloxdTextLodBias",
-      bs = [{
-        name: Ks,
-        type: "float"
-      }],
-      os = "bloxdTextSample",
-      Zs = {
-        planes: -.5,
-        boards: -.5
-      },
-      Us = {
-        name: "TextSampler",
-        className: "TextSamplerMaterialPlugin",
-        priority: 60,
-        defines: () => (0, us.e)("TEXT_SAMPLER"),
-        getUniforms: ss => (0, ns.b)(bs, "fragment", ss),
-        bind(ss) {
-          ss.updateFloat(Ks, this.lodBias)
-        },
-        uniformsVersion: () => 0,
-        getCustomCode(ss, ws) {
-          if ("fragment" !== ss) return null;
-          const Gs = (0, cs.O)(ws, `vec4 ${os}(sampler2D s, vec2 uv, float bias)`, `fn ${os}(t: texture_2d<f32>, ts: sampler, uv: vec2f, bias: f32) -> vec4f`),
-            us = (0, cs.O)(ws, "texture2D(s, uv, bias)", "textureSampleBias(t, ts, uv, bias)"),
-            ns = `${(0,cs.W)(ws,"vDiffuseUV")} + uvOffset`,
-            Es = (0, cs.O)(ws, `${os}(diffuseSampler, ${ns}, ${(0,cs.Gb)(ws,Ks)})`, `${os}(diffuseSampler, diffuseSamplerSampler, ${ns}, ${(0,cs.Gb)(ws,Ks)})`);
-          return {
-            CUSTOM_FRAGMENT_DEFINITIONS: `\n\t\t\t\t${Gs} {\n\t\t\t\t\t${(0,cs.I)(ws,"vec4","texel",us)}\n\t\t\t\t\t// 8-bit premultiplied rounding can put the quotient just over 1; only alpha 0 hits the floor,\n\t\t\t\t\t// where the colour is 0 anyway.\n\t\t\t\t\treturn ${(0,cs.p)(ws,"vec4",`clamp(texel.rgb / max(texel.a, 1.0 / 255.0), ${(0,cs.p)(ws,"vec3","0.0")}, ${(0,cs.p)(ws,"vec3","1.0")})`,"texel.a")};\n\t\t\t\t}\n\t\t\t`,
-            [(0, cs.M)(ws)]: `baseColor = ${Es};`
-          }
-        }
+      const Nr = () => {
+        const rr = Er.current;
+        Er.current = null, null !== rr && rr !== Br.current.value && Br.current.onSave(rr).then((() => {
+          nr.current && Xr((rr => rr + 1))
+        }))
       };
-    (0, Es.m)(Us)
-  },
-  42791: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      d: () => os,
-      e: () => Ks,
-      i: () => bs
-    });
-    var us = Gs(41324),
-      ns = Gs(41229);
-    const cs = new Set;
-    let Es = null;
-
-    function Ks(ss) {
-      Es = ss
-    }
-
-    function bs(ss) {
-      if (!Es) throw new Error("No SkyMaterial: WebGL2's backend installs it");
-      return new Es("sky", ss)
-    }
-
-    function os(ss, ws, Gs) {
-      if (!(0, us.g)(ss)) return void ss.material.forceCompilation(ss, ws);
-      const Es = () => {
-        if (ss.IH()) return void cs.delete(ss);
-        const us = (0, ns.hb)(ss.material);
-        if (![null === us || void 0 === us ? void 0 : us.diffuseTexture, null === us || void 0 === us ? void 0 : us.opacityTexture, null === us || void 0 === us ? void 0 : us.emissiveTexture, null === us || void 0 === us ? void 0 : us.reflectionTexture].every((ss => !ss || Gs.prepareTexture(ss)))) return cs.add(ss), void setTimeout(Es, 16);
-        cs.delete(ss), ws()
-      };
-      Es()
-    }
-  },
-  42892: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      d: () => ps,
-      g: () => Gw,
-      j: () => fs,
-      k: () => xw,
-      m: () => ow,
-      q: () => bw,
-      r: () => as,
-      u: () => sw,
-      x: () => Ns,
-      y: () => Kw,
-      A: () => qw
-    });
-    var us = Gs(1389),
-      ns = Gs(1436),
-      cs = Gs(405),
-      Es = Gs(674),
-      Ks = Gs(2473),
-      bs = Gs(1665),
-      os = Gs(6278),
-      Zs = Gs(6302),
-      Us = Gs(2998),
-      Ps = Gs(41250),
-      xs = Gs(41242),
-      qs = Gs(41899),
-      ks = Gs(41506),
-      Qs = Gs(41378),
-      Ms = Gs(41183),
-      ls = Gs(42900),
-      Cs = Gs(41925),
-      ms = Gs(42735),
-      gs = Gs(41214),
-      rs = Gs(41309),
-      Ds = Gs(701),
-      ys = Gs(1449),
-      Fs = Gs(2314),
-      zs = Gs(5498),
-      Os = Gs(5490),
-      Is = Gs(2287),
-      es = Gs(22),
-      Bs = Gs(11374),
-      Hs = Gs(6253),
-      Ts = Gs(6285),
-      hs = Gs(6289);
-
-    function Ss(ss, ws, Gs, us, ns, cs, Es, Ks) {
-      for (const bs of [-1, 1])
-        for (const cs of [-1, 1]) ts(ss, ws, Gs + Ks * bs, us + Ks * cs, ns, Es);
-      ts(ss, ws, Gs, us, ns, cs)
-    }
-
-    function ts(ss, ws, Gs, us, ns, cs) {
-      ss.save(), ss.translate(Gs, us), ss.scale(ns, ns), ss.fillStyle = cs, ss.fill(ws), ss.restore()
-    }
-    var Rs = Gs(39667),
-      Ws = Gs(39681);
-    const Vs = Object.create(null),
-      Ls = Object.create(null),
-      ps = {
-        DEFAULT_FONT_SIZE: 47,
-        DEFAULT_SUBTITLE_FONT_SIZE: 30,
-        HORIZONTAL_PADDING: 30,
-        VERTICAL_PADDING: 22,
-        TEXT_SHADOW_WIDTH: 2,
-        TEXT_PLANE_RATIO: .2 / 64,
-        LINE_SPACING: 8,
-        ICON_PADDING: 6,
-        ANIMATE_IN_DELAY: 40,
-        EFFECT_ICON_SIZE: 70
-      },
-      vs = {
-        text: ss => `bolder ${ss}px 'Jetbrains Mono'`
-      },
-      Ys = 41;
-
-    function as(ss, ws) {
-      return ss.flatMap((ss => {
-        var Gs;
-        if ("object" === typeof ss && "chatTag" in ss) return [ss];
-        if (Xs(ss)) return [ss];
-        if ((0, cs.xb)(ss)) return [{
-          str: ""
-        }];
-        if ((0, cs.vb)(ss)) {
-          const Gs = (0, Bs.d)(ss.action);
-          if (Gs) {
-            var Es;
-            const us = ss.style;
-            return [{
-              icon: (0, Bs.e)(Gs),
-              style: {
-                fontSize: null !== (Es = null === us || void 0 === us ? void 0 : us.fontSize) && void 0 !== Es ? Es : `${ws}px`,
-                opacity: null === us || void 0 === us ? void 0 : us.opacity
-              }
-            }]
-          }
-          const us = (0, Is.o)(ss.action, es.e.get("isTouchScreen")),
-            ns = (0, Is.n)(ss.action);
-          null === us && null === ns && console.warn(`No key binding found for action: ${ss.action}`), ss = {
-            str: null !== us && void 0 !== us ? us : (0, Is.k)(ns),
-            style: ss.style
-          }
-        }
-        let Ks;
-        return Ks = "string" !== typeof ss && "str" in ss ? ss : {
-            str: ss
-          }, null !== (Gs = Ks.style) && void 0 !== Gs && Gs.fontSize ? Ks.style.fontSize.endsWith("px") || console.warn(new Error("Canvas text font size should be in px").stack) : Ks.style ? Ks.style.fontSize = `${ws}px` : Ks.style = {
-            fontSize: `${ws}px`
+      return (0, mr.useEffect)((() => {
+        null === Er.current && Rr.current && (Rr.current.value = Wr)
+      }), [Wr, gr]), (0, mr.useEffect)((() => () => {
+        nr.current = !1, Nr()
+      }), []), (0, kr.jsx)("div", {
+        className: Sr()("LobbyManageRuleInput", {
+          LobbyManageRuleInputWide: Zr
+        }),
+        onBlur: Nr,
+        children: (0, kr.jsx)(Or.e, {
+          domRef: Rr,
+          defaultValue: Wr,
+          placeholderText: or,
+          ariaLabel: xr,
+          maxLength: Vr,
+          onValueChange: rr => {
+            Er.current = rr
           },
-          function(ss) {
-            if ("object" !== typeof ss.str || !("translationKey" in ss.str)) return [ss];
-            const ws = ns.f.get().getCurrentLanguageCode(),
-              Gs = (0, us.u)(ss.str.params, Fs.b.shown),
-              cs = (0, us.x)(ws, ss.str.translationKey, Gs);
-            if (cs.every((ss => "string" === typeof ss))) return [ss];
-            return cs.map((ws => "string" === typeof ws ? {
-              str: ws,
-              style: ss.style
+          onEnter: Nr
+        })
+      })
+    }
+    const Gr = ["mod", "coOwner"],
+      tr = {
+        coOwner: "lobbyManage:roleCanCoOwner",
+        mod: "lobbyManage:roleCanMod",
+        coder: "lobbyManage:roleCanCoder",
+        builder: "lobbyManage:roleCanBuilder"
+      };
+
+    function er(rr) {
+      var Wr, or, Vr;
+      let {
+        name: Zr,
+        place: dr,
+        openedIn: Rr,
+        isYou: gr,
+        manage: nr,
+        hiddenNames: Sr,
+        zIndex: Nr
+      } = rr;
+      const {
+        t: Ur,
+        selectedLanguage: zr
+      } = (0, Er.v)(), [Dr, pr] = (0, mr.useState)(null), {
+        state: Cr
+      } = nr, wr = `player:${Zr}`, Or = (0, Lr.j)(dr, null !== Cr.gamemodes), cr = nr.statusOf(wr), br = nr.isPending(wr), er = Xr(), Ir = Date.now(), vr = rr => {
+        var Wr, or;
+        return null !== (Wr = null === (or = (rr => Cr.roles.find((Wr => Wr.role === rr)))(rr)) || void 0 === or ? void 0 : or.label) && void 0 !== Wr ? Wr : rr
+      }, Mr = rr => {
+        const Wr = tr[rr];
+        return void 0 === Wr ? void 0 : Ur(Wr)
+      }, Jr = "here" === dr.section || "away" === dr.section ? dr.player : null, qr = null !== (Wr = er.get("role")) && void 0 !== Wr ? Wr : null === Jr || void 0 === Jr ? void 0 : Jr.role, Hr = "here" === dr.section ? dr.player.id : null, {
+        playerSocialPreview: ur,
+        isFriend: Tr
+      } = null === Hr ? {
+        playerSocialPreview: (0, Fr.e)(Zr, null),
+        isFriend: !1
+      } : (0, Qr.g)(Hr, Zr), Yr = function() {
+        nr.send(...arguments)
+      }, sr = (rr, Wr) => {
+        er.hold("role", rr, nr.send({
+          type: "setRole",
+          name: Zr,
+          role: rr
+        }, wr, Wr))
+      };
+      let yr = null;
+      if ("ban" === (null === Dr || void 0 === Dr ? void 0 : Dr.kind)) yr = Ur("lobbyManageEntry:banConfirm", {
+        playerName: Zr
+      });
+      else if ("role" === (null === Dr || void 0 === Dr ? void 0 : Dr.kind)) {
+        var ir;
+        yr = `${Ur("lobbyManage:roleConfirm",{playerName:Zr,role:vr(Dr.role)})} ${null!==(ir=Mr(Dr.role))&&void 0!==ir?ir:""}`
+      } else if (cr) yr = (0, kr.jsx)(hr, {
+        status: cr
+      });
+      else if (gr) yr = Ur("lobbyManage:you");
+      else if ("here" === dr.section) "none" === dr.player.role && Ir - dr.player.at < 6e5 && (yr = fr(Ur, zr.code, "lobbyManage:joinedAgo", dr.player.at, Ir));
+      else if ("away" === dr.section) {
+        if (dr.player.at > 0) {
+          const rr = "kicked" === dr.player.why ? "lobbyManage:kickedAgo" : "lobbyManage:leftAgo";
+          yr = fr(Ur, zr.code, rr, dr.player.at, Ir)
+        }
+      } else "banned" === dr.section ? null !== dr.bannedAt && (yr = fr(Ur, zr.code, "lobbyManage:bannedAgo", dr.bannedAt, Ir)) : "banned" === Rr && (yr = Ur("lobbyManageEntry:unbanned"));
+      return (0, kr.jsx)("div", {
+        className: "LobbyManagePlayerRow",
+        "data-lobby-manage-row": Zr,
+        children: (0, kr.jsxs)(lr.h, {
+          playerSocialPreview: ur,
+          isFriend: Tr,
+          status: yr,
+          opensProfileCard: !gr && (0, Qr.i)(!0, Zr, Sr),
+          zIndex: Nr,
+          children: [null !== Dr && (0, kr.jsxs)("div", {
+            className: "LobbyManageButtons",
+            children: ["ban" === Dr.kind && (0, kr.jsxs)(Kr.T, {
+              className: "LobbyManageIconButton SmallTextLight",
+              analyticsClick: {
+                id: "lobby_manage.ban",
+                value: "row"
+              },
+              onClick: () => {
+                pr(null), Yr({
+                  type: "ban",
+                  name: Zr
+                }, wr)
+              },
+              children: [(0, kr.jsx)(Br.e, {
+                name: "gavel"
+              }), (0, kr.jsx)("span", {
+                className: "LobbyManageButtonLabel",
+                children: Ur("lobbyManageEntry:ban")
+              })]
+            }), "role" === Dr.kind && (0, kr.jsx)(Kr.e, {
+              className: "LobbyManageIconButton SmallTextLight",
+              analyticsClick: {
+                id: "lobby_manage.set_role",
+                value: Dr.role
+              },
+              onClick: () => {
+                pr(null), sr(Dr.role)
+              },
+              children: Ur("lobbyManage:makeRole", {
+                role: vr(Dr.role)
+              })
+            }), (0, kr.jsx)(Kr.g, {
+              className: "LobbyManageIconButton SmallTextLight",
+              onClick: () => {
+                pr(null)
+              },
+              children: Ur("general:cancel")
+            })]
+          }), null === Dr && (0, kr.jsxs)(kr.Fragment, {
+            children: [(0, kr.jsxs)("div", {
+              className: "LobbyManageChoices",
+              children: [Or.gamemode && null !== Jr && (0, kr.jsx)(ar.e, {
+                options: (null !== (or = Cr.gamemodes) && void 0 !== or ? or : []).map((rr => ({
+                  value: rr.value,
+                  label: Ar(Ur, rr.label, Sr)
+                }))),
+                value: null !== (Vr = er.get("gamemode")) && void 0 !== Vr ? Vr : Jr.gamemode,
+                disabled: br,
+                revealOnOpen: !0,
+                onChange: rr => {
+                  (0, xr.reportAnalyticsClick)({
+                    id: "lobby_manage.set_gamemode",
+                    value: rr.value
+                  }), er.hold("gamemode", rr.value, nr.send({
+                    type: "setGamemode",
+                    name: Zr,
+                    gamemode: rr.value
+                  }, wr))
+                }
+              }), Or.roles.length > 0 && null !== Jr && (0, kr.jsx)(ar.e, {
+                options: [...Cr.roles].reverse().filter((rr => Or.roles.includes(rr.role))).map((rr => ({
+                  value: rr.role,
+                  label: rr.label
+                }))),
+                value: "none" === qr ? void 0 : qr,
+                placeholder: Ur("lobbyManageEntry:giveRole"),
+                disabled: br,
+                revealOnOpen: !0,
+                onChange: rr => {
+                  var Wr;
+                  (Wr = rr.value) !== (null === Jr || void 0 === Jr ? void 0 : Jr.role) && (Gr.includes(Wr) ? pr({
+                    kind: "role",
+                    role: Wr
+                  }) : ((0, xr.reportAnalyticsClick)({
+                    id: "lobby_manage.set_role",
+                    value: Wr
+                  }), sr(Wr, Mr(Wr))))
+                }
+              }), null !== Or.fixedRole && (0, kr.jsx)("div", {
+                className: "LobbyManageChoiceFixed",
+                children: vr(Or.fixedRole)
+              })]
+            }), (0, kr.jsxs)("div", {
+              className: "LobbyManageButtons",
+              children: [Or.kick && (0, kr.jsxs)(Kr.g, {
+                className: "LobbyManageIconButton SmallTextLight",
+                ariaLabel: `${Ur("lobbyManageEntry:kick")} ${Zr}`,
+                disabled: br,
+                analyticsClick: {
+                  id: "lobby_manage.kick",
+                  value: "row"
+                },
+                onClick: () => {
+                  Yr({
+                    type: "kick",
+                    name: Zr
+                  }, wr)
+                },
+                children: [(0, kr.jsx)(Br.e, {
+                  name: "person-falling-burst"
+                }), (0, kr.jsx)("span", {
+                  className: "LobbyManageButtonLabel",
+                  children: Ur("lobbyManageEntry:kick")
+                })]
+              }), Or.ban && (0, kr.jsxs)(Kr.X, {
+                className: "LobbyManageOutlineButton SmallTextLight",
+                ariaLabel: `${Ur("lobbyManageEntry:ban")} ${Zr}`,
+                disabled: br,
+                padDestructive: !0,
+                onClick: () => {
+                  pr({
+                    kind: "ban"
+                  })
+                },
+                children: [(0, kr.jsx)(Br.e, {
+                  name: "gavel"
+                }), (0, kr.jsx)("span", {
+                  className: "LobbyManageButtonLabel",
+                  children: Ur("lobbyManageEntry:ban")
+                })]
+              }), Or.unban && (0, kr.jsxs)(Kr.g, {
+                className: "LobbyManageIconButton SmallTextLight",
+                ariaLabel: `${Ur("lobbyManageEntry:unban")} ${Zr}`,
+                disabled: br,
+                analyticsClick: {
+                  id: "lobby_manage.unban"
+                },
+                onClick: () => {
+                  Yr({
+                    type: "unban",
+                    name: Zr
+                  }, wr)
+                },
+                children: [(0, kr.jsx)(Br.e, {
+                  name: "user-unlock"
+                }), (0, kr.jsx)("span", {
+                  className: "LobbyManageButtonLabel",
+                  children: Ur("lobbyManageEntry:unban")
+                })]
+              })]
+            })]
+          })]
+        })
+      })
+    }
+
+    function Ir(rr) {
+      var Wr, or, xr, Vr;
+      let {
+        manage: Zr,
+        focusRequest: dr,
+        onFocused: Rr
+      } = rr;
+      const {
+        t: gr
+      } = (0, Er.v)(), Xr = (0, pr.j)("players"), nr = (0, pr.j)("hiddenPlayerNames"), Sr = (0, mr.useRef)(null), {
+        state: Nr
+      } = Zr, zr = null === Xr.localId ? null : null !== (Wr = null === (or = Xr.byId[Xr.localId]) || void 0 === or ? void 0 : or.name) && void 0 !== Wr ? Wr : null, [Dr] = (0, mr.useState)((() => (0, Lr.u)(Nr, zr))), lr = (0, Lr.n)(Dr, Nr, zr), [Qr, Fr] = (0, mr.useState)(!1), ar = (0, Lr.h)(Nr, zr), Cr = Zr.statusOf("kickAll");
+      (0, mr.useEffect)((() => {
+        var rr, Wr;
+        if (null === dr) return;
+        const or = null === (rr = Sr.current) || void 0 === rr ? void 0 : rr.querySelector(`[data-lobby-manage-row="${CSS.escape(dr.name)}"]`);
+        null === or || void 0 === or || or.scrollIntoView({
+          block: "center"
+        }), null === or || void 0 === or || null === (Wr = or.querySelector(".ProfilePreview")) || void 0 === Wr || Wr.focus({
+          preventScroll: !0
+        }), Rr(dr.seq)
+      }), [null === dr || void 0 === dr ? void 0 : dr.seq]);
+      const Ar = rr => (Wr, or) => (0, kr.jsx)(er, {
+        name: Wr,
+        place: (0, Lr.e)(Nr, Wr),
+        openedIn: rr,
+        isYou: Wr === zr,
+        manage: Zr,
+        hiddenNames: nr,
+        zIndex: or
+      }, Wr);
+      return (0, kr.jsxs)("div", {
+        ref: Sr,
+        className: "LobbyManagePage LobbyManagePlayers",
+        children: [lr.here.length > 0 && (0, kr.jsxs)("div", {
+          className: "LobbyManageBox",
+          children: [(0, kr.jsxs)("div", {
+            className: "LobbyManageBoxHeading",
+            children: [(0, kr.jsx)(Ur.c, {
+              label: gr("lobbyManage:here"),
+              meta: Nr.here.length
+            }), ar >= Lr.q && !Qr && (0, kr.jsxs)(Kr.X, {
+              className: "LobbyManageTitleAction SmallTextLight",
+              padDestructive: !0,
+              disabled: Zr.isPending("kickAll"),
+              onClick: () => {
+                Fr(!0)
+              },
+              children: [(0, kr.jsx)(Br.e, {
+                name: "person-falling-burst"
+              }), " ", gr("lobbyManage:kickAll")]
+            })]
+          }), Qr && ar >= Lr.q && (0, kr.jsxs)("div", {
+            className: "LobbyManageConfirm",
+            children: [(0, kr.jsx)("span", {
+              className: "LobbyManageConfirmText",
+              children: gr("lobbyManage:kickAllConfirm", {
+                count: ar
+              })
+            }), (0, kr.jsxs)("div", {
+              className: "LobbyManageButtons",
+              children: [(0, kr.jsx)(Kr.T, {
+                className: "LobbyManageIconButton SmallTextLight",
+                analyticsClick: {
+                  id: "lobby_manage.kick_all"
+                },
+                onClick: () => {
+                  Fr(!1), Zr.send({
+                    type: "kickAll"
+                  }, "kickAll")
+                },
+                children: gr("lobbyManage:kickAll")
+              }), (0, kr.jsx)(Kr.g, {
+                className: "LobbyManageIconButton SmallTextLight",
+                onClick: () => {
+                  Fr(!1)
+                },
+                children: gr("general:cancel")
+              })]
+            })]
+          }), Cr && (0, kr.jsx)("div", {
+            className: "LobbyManageBoxStatus",
+            children: (0, kr.jsx)(hr, {
+              status: Cr
+            })
+          }), (0, kr.jsx)(cr, {
+            names: lr.here,
+            cap: lr.here.length,
+            filterFrom: 20,
+            moreLabel: "",
+            renderRow: Ar("here")
+          })]
+        }), lr.away.length > 0 && (0, kr.jsxs)("div", {
+          className: "LobbyManageBox",
+          children: [(0, kr.jsx)(Ur.c, {
+            label: gr("lobbyManage:notHere"),
+            meta: lr.away.length
+          }), (0, kr.jsx)(cr, {
+            names: lr.away,
+            cap: 5,
+            filterFrom: null,
+            moreLabel: gr("lobbyManage:allCount", {
+              count: lr.away.length
+            }),
+            reveal: null !== (xr = null === dr || void 0 === dr ? void 0 : dr.name) && void 0 !== xr ? xr : null,
+            renderRow: Ar("away")
+          })]
+        }), lr.banned.length > 0 && (0, kr.jsxs)("div", {
+          className: "LobbyManageBox",
+          children: [(0, kr.jsx)(Ur.c, {
+            label: gr("lobbyManage:banned"),
+            meta: lr.banned.length
+          }), (0, kr.jsx)(cr, {
+            names: lr.banned,
+            cap: 5,
+            filterFrom: 20,
+            moreLabel: gr("lobbyManage:allCount", {
+              count: lr.banned.length
+            }),
+            reveal: null !== (Vr = null === dr || void 0 === dr ? void 0 : dr.name) && void 0 !== Vr ? Vr : null,
+            renderRow: Ar("banned")
+          })]
+        })]
+      })
+    }
+    var vr = or(6364),
+      Mr = or(1928),
+      Jr = or(40553),
+      qr = or(40574),
+      Hr = or(40566),
+      ur = or(40559),
+      Tr = or(2694),
+      Yr = or(40589),
+      sr = or(40593);
+
+    function yr(rr) {
+      const Wr = new Set;
+      for (const or of rr) Wr.add(or.toLowerCase());
+      return Wr
+    }
+
+    function ir(rr) {
+      var Wr, or;
+      let {
+        state: xr,
+        lobbyName: Vr,
+        listed: Zr,
+        isListed: dr,
+        hK: Rr,
+        mw: gr,
+        statusOf: Xr
+      } = rr;
+      const {
+        t: nr,
+        selectedLanguage: Sr
+      } = (0, Er.v)(), Br = (0, Mr.k)(), Nr = (0, pr.j)("players"), zr = null === Nr.localId ? null : null !== (Wr = null === (or = Nr.byId[Nr.localId]) || void 0 === or ? void 0 : or.name) && void 0 !== Wr ? Wr : null, Dr = (0, mr.useMemo)((() => (0, ur.h)(Br.friends, Vr, xr.here.map((rr => rr.name)))), [Br.friends, Vr, xr.here]), Kr = new Map(Dr.map((rr => [rr.friend.name.toLowerCase(), rr]))), Lr = function(rr) {
+        let {
+          refused: Wr,
+          listed: or,
+          here: mr,
+          friends: xr,
+          excluded: Vr
+        } = rr;
+        const Zr = yr(Vr),
+          dr = rr => rr.filter((rr => {
+            const Wr = rr.toLowerCase();
+            return !Zr.has(Wr) && (Zr.add(Wr), !0)
+          }));
+        return {
+          added: [],
+          refused: dr(Wr),
+          listed: dr(or),
+          suggested: dr([...mr, ...xr])
+        }
+      }({
+        refused: xr.refused.map((rr => rr.name)),
+        listed: Zr,
+        here: xr.here.map((rr => rr.name)),
+        friends: Dr.flatMap((rr => "here" === rr.place ? [] : [rr.friend.name])),
+        excluded: [...null === zr ? [] : [zr], ...[...xr.here, ...xr.away].flatMap((rr => "none" === rr.role || (0, ur.k)(Zr, rr.name) ? [] : [rr.name]))]
+      }), [lr] = (0, mr.useState)(Lr), [ar, Cr] = (0, mr.useState)([]), Ar = function(rr, Wr, or) {
+        const mr = yr(or),
+          xr = yr([...or, ...rr.refused, ...rr.listed, ...rr.suggested]),
+          Vr = or => [...rr[or].filter((rr => !mr.has(rr.toLowerCase()))), ...Wr[or].filter((rr => {
+            const Wr = rr.toLowerCase();
+            return !xr.has(Wr) && (xr.add(Wr), !0)
+          }))];
+        return {
+          added: [...or],
+          refused: Vr("refused"),
+          listed: Vr("listed"),
+          suggested: Vr("suggested")
+        }
+      }(lr, Lr, ar), wr = (rr, Wr) => {
+        var or, mr;
+        const Vr = rr.toLowerCase(),
+          Zr = Kr.get(Vr),
+          gr = xr.here.find((rr => rr.name.toLowerCase() === Vr)),
+          Er = xr.refused.find((rr => rr.name.toLowerCase() === Vr)),
+          Br = null !== (or = null === Xr || void 0 === Xr ? void 0 : Xr(rr)) && void 0 !== or ? or : null;
+        let Nr = null;
+        Br ? Nr = (0, kr.jsx)(hr, {
+          status: Br
+        }) : Er ? Nr = fr(nr, Sr.code, "lobbyManage:triedToJoinAgo", Er.at, Date.now()) : Zr && gr ? Nr = nr("lobbyManage:friendHere") : Zr ? Nr = "online" === Zr.place ? nr("lobbyManage:friendOnline") : nr("lobbyManage:friend") : gr && (Nr = nr("lobbyManage:hereStatus"));
+        let Ur = null !== (mr = null === Zr || void 0 === Zr ? void 0 : Zr.friend) && void 0 !== mr ? mr : (0, Fr.e)(rr, null);
+        return !Zr && null !== gr && void 0 !== gr && gr.id && (Ur = (0, Qr.g)(gr.id, gr.name).playerSocialPreview), (0, kr.jsx)(Yr.b, {
+          playerSocialPreview: Ur,
+          isFriend: void 0 !== Zr,
+          hideFriendBadge: !0,
+          status: Nr,
+          zIndex: Wr,
+          yn: {
+            on: dr(rr),
+            onChange: Wr => {
+              Rr(rr, Wr)
+            }
+          }
+        }, Vr)
+      }, Or = [...Ar.added, ...Ar.refused];
+      return (0, kr.jsxs)("div", {
+        className: "LobbyManageBox",
+        children: [(0, kr.jsx)(Ur.c, {
+          label: nr("worldSocial:whitelist"),
+          meta: Zr.length
+        }), (0, kr.jsx)(sr.c, {
+          label: nr("lobbyManage:add"),
+          icon: "user-check",
+          placeholder: nr("socialBar:enterPlayerName"),
+          onSubmit: async rr => {
+            const Wr = await gr(rr);
+            return Wr.ok && Cr((Wr => [rr, ...Wr])), Wr
+          }
+        }), Or.length > 0 && (0, kr.jsx)("div", {
+          className: "PlayerRows",
+          children: Or.map(((rr, Wr) => wr(rr, Or.length - Wr)))
+        }), (0, kr.jsx)(cr, {
+          names: Ar.listed,
+          cap: 8,
+          filterFrom: 8,
+          moreLabel: nr("lobbyManage:allOnWhitelist", {
+            count: Ar.listed.length
+          }),
+          renderRow: wr
+        }), (0, kr.jsx)(cr, {
+          names: Ar.suggested,
+          cap: 8,
+          filterFrom: null,
+          moreLabel: nr("lobbyManage:allCount", {
+            count: Ar.suggested.length
+          }),
+          renderRow: wr
+        })]
+      })
+    }
+
+    function Pr(rr) {
+      let {
+        manage: Wr,
+        listing: or
+      } = rr;
+      const {
+        t: mr
+      } = (0, Er.v)(), Vr = (rr, or) => ((0, xr.reportAnalyticsClick)({
+        id: "lobby_manage.set_listing",
+        value: rr
+      }), Wr.send({
+        type: "setListing",
+        field: rr,
+        value: or
+      }, `listing:${rr}`)), Zr = rr => {
+        const or = Wr.statusOf(`listing:${rr}`);
+        return or && !or.ok && (0, kr.jsx)("div", {
+          className: "LobbyManageFieldError",
+          children: (0, kr.jsx)(hr, {
+            status: or
+          })
+        })
+      };
+      return (0, kr.jsxs)("div", {
+        className: "LobbyManageBox LobbyManageListing",
+        children: [(0, kr.jsx)(Ur.c, {
+          label: mr("lobbyManage:inWorldsList")
+        }), (0, kr.jsxs)("div", {
+          className: "LobbyManageRuleRow",
+          children: [(0, kr.jsx)("div", {
+            className: "SliderText",
+            children: mr("lobbyManage:description")
+          }), (0, kr.jsx)(br, {
+            value: or.description,
+            ariaLabel: mr("lobbyManage:description"),
+            wide: !0,
+            onSave: rr => Vr("description", rr)
+          })]
+        }), Zr("description"), (0, kr.jsxs)("div", {
+          className: "LobbyManageRuleRow",
+          children: [(0, kr.jsx)("div", {
+            className: "SliderText",
+            children: mr("lobbyManage:emojis")
+          }), (0, kr.jsx)(br, {
+            value: or.emojis,
+            ariaLabel: mr("lobbyManage:emojis"),
+            onSave: rr => Vr("emojis", rr)
+          })]
+        }), Zr("emojis"), (0, kr.jsxs)("div", {
+          className: "LobbyManageRuleRow",
+          children: [(0, kr.jsx)("div", {
+            className: "SliderText",
+            children: mr("lobbyManage:colour")
+          }), (0, kr.jsx)(jr, {
+            value: or.colour,
+            ariaLabel: mr("lobbyManage:colour"),
+            onSave: rr => {
+              Vr("colour", rr)
+            }
+          })]
+        }), Zr("colour")]
+      })
+    }
+
+    function jr(rr) {
+      let {
+        value: Wr,
+        ariaLabel: or,
+        onSave: xr
+      } = rr;
+      const Vr = (0, mr.useRef)(null),
+        Zr = (0, mr.useRef)({
+          value: Wr,
+          onSave: xr
+        });
+      Zr.current = {
+        value: Wr,
+        onSave: xr
+      };
+      const dr = (0, mr.useRef)(null),
+        Rr = (0, mr.useRef)(!1),
+        gr = rr => {
+          Rr.current && rr.value !== Zr.current.value && rr.value !== dr.current && (dr.current = rr.value, Zr.current.onSave(rr.value))
+        };
+      return (0, mr.useEffect)((() => {
+        Vr.current && document.activeElement !== Vr.current && (Vr.current.value = Wr)
+      }), [Wr]), (0, mr.useEffect)((() => {
+        const rr = Vr.current,
+          Wr = () => {
+            gr(rr)
+          };
+        return rr.addEventListener("change", Wr), () => {
+          rr.removeEventListener("change", Wr), gr(rr)
+        }
+      }), []), (0, kr.jsx)("input", {
+        ref: Vr,
+        type: "color",
+        className: "LobbyManageColour",
+        defaultValue: Wr,
+        "aria-label": or,
+        onInput: () => {
+          Rr.current = !0
+        },
+        onBlur: rr => {
+          gr(rr.currentTarget)
+        }
+      })
+    }
+
+    function rW(rr) {
+      let {
+        manage: Wr
+      } = rr;
+      const {
+        lobbyName: or,
+        shownLobbyName: mr
+      } = (0, pr.j)("connectedGame");
+      return Wr.state.you.canSetVisibility && null !== or ? (0, kr.jsx)(oW, {
+        manage: Wr,
+        lobbyName: or,
+        worldCode: null !== mr && void 0 !== mr ? mr : or
+      }, or) : (0, kr.jsx)(mW, {
+        manage: Wr,
+        lobbyName: null !== or && void 0 !== or ? or : ""
+      })
+    }
+
+    function WW(rr) {
+      return rr.map((rr => rr.toLowerCase())).sort().join(",")
+    }
+
+    function oW(rr) {
+      var Wr;
+      let {
+        manage: or,
+        lobbyName: Vr,
+        worldCode: Zr
+      } = rr;
+      const {
+        t: dr
+      } = (0, Er.v)(), {
+        settings: Rr,
+        loading: gr,
+        change: Xr,
+        retry: nr,
+        refresh: Sr
+      } = (0, Jr.f)(Vr), Br = (0, Mr.k)(), {
+        state: zr
+      } = or, Dr = (0, mr.useRef)(Rr);
+      Dr.current = Rr;
+      const pr = WW(null !== (Wr = zr.whitelist) && void 0 !== Wr ? Wr : []),
+        Lr = null !== zr.whitelist;
+      (0, mr.useEffect)((() => {
+        const rr = Dr.current;
+        null !== rr && (rr.visibility !== zr.visibility || Lr && WW(rr.whitelist) !== pr) && Sr()
+      }), [zr.visibility, pr, Lr, Sr]);
+      const lr = async (rr, Wr) => {
+        let or = null;
+        return await Xr(rr, Wr, {
+          quiet: !0,
+          onAnswer: rr => {
+            or = rr
+          }
+        }), or
+      }, Qr = (rr, Wr) => {
+        null !== Wr && "error" in Wr && or.showStatus(rr, {
+          ok: !1,
+          text: [dr(Wr.error)]
+        })
+      }, Fr = async rr => {
+        if (null === Rr || rr === Rr.visibility) return;
+        (0, xr.reportAnalyticsClick)({
+          id: "lobby_manage.set_mode",
+          value: rr
+        });
+        const Wr = "whitelist" === rr ? (0, ur.f)((0, ur.h)(Br.friends, Vr, zr.here.map((rr => rr.name))), Tr.g.getRecentlyInvited(Vr), Rr.whitelist) : [],
+          or = await lr({
+            setVisibility: rr
+          }, (Wr => ({
+            ...Wr,
+            visibility: rr
+          })));
+        Qr("mode", or), null === or || "error" in or || await (async rr => {
+          for (const Wr of (0, ur.l)(rr, vr.B))
+            if (!await Xr({
+                whitelistAdd: Wr
+              }, (rr => (0, ur.s)(rr, Wr, !0)))) return !1;
+          return !0
+        })(Wr)
+      }, ar = (0, mr.useMemo)((() => {
+        var rr;
+        if (null === Rr) return [];
+        const Wr = null !== (rr = zr.whitelist) && void 0 !== rr ? rr : [];
+        return [...Wr.filter((rr => (0, ur.k)(Rr.whitelist, rr))), ...Rr.whitelist.filter((rr => !(0, ur.k)(Wr, rr)))]
+      }), [Rr, zr.whitelist]), Cr = or.statusOf("mode");
+      return (0, kr.jsxs)("div", {
+        className: "LobbyManagePage",
+        children: [(0, kr.jsxs)("div", {
+          className: "LobbyManageBox",
+          children: [(0, kr.jsx)(Ur.c, {
+            label: dr("worldSocial:whoCanJoin")
+          }), null === Rr && gr && (0, kr.jsx)("div", {
+            className: "LobbyManageLoading",
+            children: (0, kr.jsx)(Nr.d, {})
+          }), null === Rr && !gr && (0, kr.jsx)(Kr.g, {
+            className: "SmallTextLight",
+            onClick: nr,
+            children: dr("worldSocial:loadFailed")
+          }), null !== Rr && (0, kr.jsx)(qr.d, {
+            visibility: Rr.visibility,
+            onPick: rr => {
+              Fr(rr)
+            }
+          }), Cr && (0, kr.jsx)("div", {
+            className: "LobbyManageFieldError",
+            children: (0, kr.jsx)(hr, {
+              status: Cr
+            })
+          }), null !== Rr && "private" !== Rr.visibility && (0, kr.jsx)(Hr.c, {
+            worldCode: Zr,
+            message: null,
+            discordInvite: !1
+          })]
+        }), "whitelist" === (null === Rr || void 0 === Rr ? void 0 : Rr.visibility) && (0, kr.jsx)(ir, {
+          state: zr,
+          lobbyName: Vr,
+          listed: ar,
+          isListed: rr => (0, ur.k)(Rr.whitelist, rr),
+          hK: (rr, Wr) => {
+            (0, xr.reportAnalyticsClick)(Wr ? {
+              id: "lobby_manage.whitelist_add",
+              value: "yn"
             } : {
-              icon: ws.icon,
-              style: {
-                fontSize: ss.style.fontSize,
-                opacity: ss.style.opacity
-              }
+              id: "lobby_manage.whitelist_remove"
+            }), lr(Wr ? {
+              whitelistAdd: [rr]
+            } : {
+              whitelistRemove: rr
+            }, (or => (0, ur.s)(or, [rr], Wr))).then((Wr => {
+              Qr(`whitelist:${rr.toLowerCase()}`, Wr)
             }))
-          }(Ks)
+          },
+          mw: async rr => {
+            (0, xr.reportAnalyticsClick)({
+              id: "lobby_manage.whitelist_add",
+              value: "field"
+            });
+            const Wr = await lr({
+              whitelistAdd: [rr]
+            }, (Wr => (0, ur.s)(Wr, [rr], !0)));
+            return null === Wr ? {
+              ok: !1,
+              error: dr("worldSocial:changeFailed")
+            } : "error" in Wr ? {
+              ok: !1,
+              error: dr(Wr.error)
+            } : (0, ur.k)(Wr.notFound, rr) ? {
+              ok: !1,
+              error: dr("lobbyManage:noPlayerCalled", {
+                playerName: rr
+              })
+            } : {
+              ok: !0
+            }
+          },
+          statusOf: rr => or.statusOf(`whitelist:${rr.toLowerCase()}`)
+        }), "public" === (null === Rr || void 0 === Rr ? void 0 : Rr.visibility) && null !== zr.listing && (0, kr.jsx)(Pr, {
+          manage: or,
+          listing: zr.listing
+        })]
+      })
+    }
+
+    function mW(rr) {
+      var Wr;
+      let {
+        manage: or,
+        lobbyName: mr
+      } = rr;
+      const {
+        t: Vr
+      } = (0, Er.v)(), {
+        state: Zr
+      } = or, dr = Xr(), Rr = null !== (Wr = Zr.whitelist) && void 0 !== Wr ? Wr : [];
+      return (0, kr.jsxs)("div", {
+        className: "LobbyManagePage",
+        children: [(0, kr.jsxs)("div", {
+          className: "LobbyManageBox",
+          children: [(0, kr.jsx)(Ur.c, {
+            label: Vr("worldSocial:whoCanJoin")
+          }), (0, kr.jsx)("div", {
+            className: "LobbyManageModeText",
+            children: Vr(`worldSocial:${Zr.visibility}`)
+          })]
+        }), "whitelist" === Zr.visibility && Zr.you.canEditWhitelist && (0, kr.jsx)(ir, {
+          state: Zr,
+          lobbyName: mr,
+          listed: Rr,
+          isListed: rr => {
+            var Wr;
+            return null !== (Wr = dr.get(rr.toLowerCase())) && void 0 !== Wr ? Wr : (0, ur.k)(Rr, rr)
+          },
+          hK: (rr, Wr) => {
+            (0, xr.reportAnalyticsClick)(Wr ? {
+              id: "lobby_manage.whitelist_add",
+              value: "yn"
+            } : {
+              id: "lobby_manage.whitelist_remove"
+            });
+            const mr = rr.toLowerCase();
+            dr.hold(mr, Wr, or.send(Wr ? {
+              type: "whitelistAdd",
+              names: [rr]
+            } : {
+              type: "whitelistRemove",
+              name: rr
+            }, `whitelist:${mr}`))
+          },
+          mw: async rr => {
+            (0, xr.reportAnalyticsClick)({
+              id: "lobby_manage.whitelist_add",
+              value: "field"
+            });
+            const Wr = await or.send({
+              type: "whitelistAdd",
+              names: [rr]
+            }, "whitelist-field");
+            return Wr.ok ? {
+              ok: !0
+            } : {
+              ok: !1,
+              error: (0, kr.jsx)(wr.d, {
+                text: Wr.message
+              })
+            }
+          },
+          statusOf: rr => or.statusOf(`whitelist:${rr.toLowerCase()}`)
+        }), "public" === Zr.visibility && null !== Zr.listing && (0, kr.jsx)(Pr, {
+          manage: or,
+          listing: Zr.listing
+        })]
+      })
+    }
+    var xW = or(8896),
+      VW = or(1618);
+    const ZW = /[\p{Script_Extensions=Han}\p{Script_Extensions=Hiragana}\p{Script_Extensions=Katakana}\p{Script_Extensions=Hangul}\u{3000}-\u{303F}\u{FF01}-\u{FF60}\u{FFE0}-\u{FFE6}]/u;
+    const dW = (0, mr.memo)((function(rr) {
+      var Wr;
+      let {
+        rule: or,
+        value: mr,
+        status: xr,
+        pending: Vr,
+        hiddenNames: Zr,
+        I6: dr,
+        onAction: Rr
+      } = rr;
+      const {
+        t: gr
+      } = (0, Er.v)(), Xr = rr => dr(or, rr), nr = (rr, Wr) => {
+        Rr(or, rr, Wr)
+      }, Sr = Ar(gr, or.label, Zr), Br = or.info ? Ar(gr, or.info, Zr) : void 0, Nr = or.placeholder ? Ar(gr, or.placeholder, Zr) : void 0, Ur = (null !== (Wr = or.options) && void 0 !== Wr ? Wr : []).map((rr => ({
+        value: rr.value,
+        label: Ar(gr, rr.label, Zr)
+      }))), zr = Math.max(0, ...Ur.map((rr => function(rr) {
+        let Wr = 0;
+        for (const or of rr) Wr += ZW.test(or) ? 2 : 1;
+        return Wr
+      }(rr.label)))), Dr = xr && (0, kr.jsx)("div", {
+        className: "LobbyManageRuleStatus",
+        children: (0, kr.jsx)(hr, {
+          status: xr
+        })
+      }), pr = (0, kr.jsxs)("div", {
+        className: "SliderText",
+        children: [Sr, void 0 !== Br && (0, kr.jsx)(VW.c, {
+          className: "SettingsTextInputCircleInfo",
+          hoverInfo: Br
+        })]
+      });
+      return "toggle" === or.kind ? (0, kr.jsxs)(kr.Fragment, {
+        children: [(0, kr.jsx)(xW.b, {
+          label: Sr,
+          checked: !0 === mr,
+          circleInfoText: Br,
+          disabled: Vr,
+          onClick: Xr
+        }), Dr]
+      }) : "choice" === or.kind && Ur.length <= 3 ? (0, kr.jsxs)(kr.Fragment, {
+        children: [(0, kr.jsx)(xW.f, {
+          label: Sr,
+          options: Ur,
+          value: String(mr),
+          circleInfoText: Br,
+          onChange: Xr
+        }), Dr]
+      }) : (0, kr.jsxs)("div", {
+        className: "SettingBox LobbyManageRuleRow",
+        children: [pr, "choice" === or.kind && (0, kr.jsx)("span", {
+          className: "LobbyManageRuleChoice",
+          style: {
+            "--lobby-choice-chars": zr
+          },
+          children: (0, kr.jsx)(ar.e, {
+            options: Ur,
+            value: String(mr),
+            disabled: Vr,
+            revealOnOpen: !0,
+            onChange: rr => {
+              Xr(rr.value)
+            }
+          })
+        }), ("number" === or.kind || "text" === or.kind) && (0, kr.jsx)(br, {
+          value: null === mr ? "" : String(mr),
+          placeholder: Nr,
+          ariaLabel: Sr,
+          onSave: rr => {
+            const Wr = rr.trim(),
+              mr = Number(Wr);
+            return Xr("number" === or.kind && "" !== Wr && Number.isFinite(mr) ? mr : Wr)
+          }
+        }), "action" === or.kind && (0, kr.jsxs)("div", {
+          className: "LobbyManageRuleInput",
+          children: [Ur.length > 3 && (0, kr.jsx)(ar.e, {
+            options: Ur,
+            value: {
+              value: "",
+              label: null !== Nr && void 0 !== Nr ? Nr : Sr
+            },
+            disabled: Vr,
+            revealOnOpen: !0,
+            onChange: rr => {
+              nr(rr.value)
+            }
+          }), Ur.length > 0 && Ur.length <= 3 && Ur.map((rr => (0, kr.jsx)(Kr.g, {
+            className: "SmallTextLight",
+            disabled: Vr,
+            onClick: () => {
+              nr(rr.value)
+            },
+            children: rr.label
+          }, rr.value))), 0 === Ur.length && (0, kr.jsx)(Kr.g, {
+            className: "SmallTextLight",
+            disabled: Vr,
+            onClick: () => {
+              nr()
+            },
+            children: null !== Nr && void 0 !== Nr ? Nr : Sr
+          })]
+        }), "names" === or.kind && (0, kr.jsx)(RW, {
+          names: Array.isArray(mr) ? mr : [],
+          pending: Vr,
+          onAction: nr
+        }), Dr]
+      })
+    }));
+
+    function RW(rr) {
+      let {
+        names: Wr,
+        pending: or,
+        onAction: xr
+      } = rr;
+      const {
+        t: Vr
+      } = (0, Er.v)(), Zr = (0, mr.useRef)(null), [dr, Rr] = (0, mr.useState)(""), gr = () => {
+        const rr = dr.trim();
+        "" !== rr && (xr(rr, "add"), Zr.current && (Zr.current.value = ""), Rr(""))
+      };
+      return (0, kr.jsxs)("div", {
+        className: "LobbyManageNames",
+        children: [Wr.map((rr => (0, kr.jsxs)("div", {
+          className: "LobbyManageName",
+          children: [(0, kr.jsx)("span", {
+            className: "LobbyManageNameText",
+            children: rr
+          }), (0, kr.jsx)(Kr.g, {
+            className: "LobbyManageIconButton SmallTextLight",
+            ariaLabel: Vr("lobbyManage:removeName", {
+              name: rr
+            }),
+            disabled: or,
+            onClick: () => {
+              xr(rr, "remove")
+            },
+            children: (0, kr.jsx)(Br.e, {
+              name: "xmark"
+            })
+          })]
+        }, rr))), (0, kr.jsxs)("div", {
+          className: "LobbyManageRuleInput",
+          children: [(0, kr.jsx)(Or.e, {
+            domRef: Zr,
+            placeholderText: Vr("lobbyManage:namePlaceholder"),
+            ariaLabel: Vr("lobbyManage:namePlaceholder"),
+            maxLength: 32,
+            onValueChange: rr => {
+              Rr(rr)
+            },
+            onEnter: gr
+          }), (0, kr.jsx)(Kr.g, {
+            className: "SmallTextLight",
+            disabled: or || "" === dr.trim(),
+            onClick: gr,
+            children: Vr("lobbyManage:addHere")
+          })]
+        })]
+      })
+    }
+    const gW = [{
+      group: "gameplay",
+      title: "lobbyManage:gameplay"
+    }, {
+      group: "world",
+      title: "lobbyManage:world"
+    }];
+
+    function XW(rr, Wr) {
+      return gW.map((or => {
+        let {
+          group: mr,
+          title: xr
+        } = or;
+        const Vr = rr.filter((rr => rr.group === mr && void 0 === rr.parent)).map((or => {
+          const mr = !0 === Wr(or) ? rr.filter((rr => rr.parent === or.key)) : [];
+          return {
+            rule: or,
+            children: mr
+          }
+        }));
+        return {
+          group: mr,
+          title: xr,
+          items: Vr
+        }
       }))
     }
 
-    function fs(ss) {
-      const ws = Object.keys(ss).length;
-      return {
-        width: ps.EFFECT_ICON_SIZE * ws,
-        height: ws > 0 ? ps.EFFECT_ICON_SIZE : 0
-      }
+    function nW(rr) {
+      return rr.flatMap((rr => {
+        let {
+          items: Wr
+        } = rr;
+        return Wr.flatMap((rr => {
+          let {
+            rule: Wr,
+            children: or
+          } = rr;
+          return [Wr, ...or]
+        }))
+      }))
     }
 
-    function Ns(ss) {
-      return ss && void 0 !== ss.str
-    }
-
-    function Xs(ss) {
-      return ss && "object" === typeof ss && "icon" in ss && !("mainRGB" in ss)
-    }
-
-    function As(ss) {
-      return ss && "object" === typeof ss && "mainRGB" in ss
-    }
-
-    function ds(ss) {
-      var ws, Gs;
-      const us = null !== (ws = Ns(ss) ? null === (Gs = ss.style) || void 0 === Gs ? void 0 : Gs.fontSize : void 0) && void 0 !== ws ? ws : `${ps.DEFAULT_FONT_SIZE}px`;
-      return vs.text(Number(us.replace("px", "")))
-    }
-
-    function is(ss) {
-      var ws;
-      const Gs = null !== (ws = Object.hasOwn(Ws.e, ss) ? Ws.e[ss] : null) && void 0 !== ws ? ws : (0, bs.c)(ss, (0, bs.j)(ss));
-      return Gs || console.warn(`Unknown rank icon "${ss}" \u2014 not in the bundled Font Awesome subset.`), Gs
-    }
-
-    function sw(ss) {
-      return As(ss) ? "" : ww(ss)
-    }
-
-    function ww(ss) {
-      if (!Ns(ss)) return "";
-      if ("string" === typeof ss.str) return ss.str;
-      if ("translationKey" in ss.str) {
-        const ws = ns.f.get().getCurrentLanguageCode(),
-          Gs = (0, us.u)(ss.str.params, Fs.b.shown);
-        return (0, us.z)(ws, ss.str.translationKey, Gs)
-      }
-      return "entityName" in ss.str ? (0, ys.g)(ss.str.entityName, Fs.b.shown) : ""
-    }
-
-    function Gw(ss, ws) {
-      if ((0, Ds.H)(ss) || 0 === ss.length) return {
-        width: 0,
-        height: 0,
-        sizeCache: []
-      };
-      let Gs = 0;
-      for (const Es of ss) {
-        const ss = Pw(Es);
-        Gs = Math.max(Gs, ss)
-      }
-      const us = Gs + ps.VERTICAL_PADDING,
-        ns = [];
-      let cs = 0;
-      cs += Ew(void 0, ss[0]);
-      for (let Es = 0; Es < ss.length; Es++) {
-        const Gs = ss[Es],
-          us = {
-            x: cs,
-            width: 0
-          };
-        cs += uw(Gs, ws), cs += Ew(Gs, ss[Es + 1]), us.width = cs - us.x, ns.push(us)
-      }
-      return {
-        width: cs,
-        height: us,
-        sizeCache: ns
-      }
-    }
-
-    function uw(ss, ws) {
-      if (Xs(ss)) return Pw(ss);
-      if (As(ss)) return ss.icon === Es.o ? Ks.d + ps.HORIZONTAL_PADDING : function(ss) {
-        const ws = is(ss);
-        if (!ws) return Ys;
-        const [Gs, us] = ws.icon;
-        return Ys * (Gs / us)
-      }(ss.icon) + ps.HORIZONTAL_PADDING;
-      const Gs = ds(ss);
-      return function(ss, ws, Gs) {
-        return Gs.font = ws, Gs.measureText(ss).width
-      }(ww(ss), Gs, ws)
-    }
-
-    function nw(ss) {
-      return Ns(ss) || Xs(ss)
-    }
-
-    function Ew(ss, ws) {
-      const Gs = nw(ss),
-        us = nw(ws);
-      return void 0 === ss && !us || !Gs && void 0 === ws ? 0 : Gs !== us ? .5 * ps.HORIZONTAL_PADDING : 0
-    }
-    let Jw;
-
-    function Kw() {
-      return Jw ??= document.createElement("canvas").getContext("2d"), Jw
-    }
-    const jw = () => 0;
-
-    function bw(ss, ws, Gs, us, ns) {
-      let cs = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : jw;
-      ws += Ew(void 0, ss[0]);
-      for (let Es = 0; Es < ss.length; Es++) {
-        const Ks = ss[Es],
-          bs = ow(Ks, ws, Gs, us, ns, void 0, cs);
-        ws += 0 === bs ? 0 : bs + Ew(Ks, ss[Es + 1])
-      }
-    }
-
-    function ow(ss, ws, Gs, us, ns, bs) {
-      var xs;
-      let qs = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : jw;
-      if (Xs(ss)) {
-        const us = Pw(ss);
-        return function(ss, ws, Gs, us, ns) {
-          var Es;
-          let Ks = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : jw;
-          const bs = (0, Ps.j)(ns);
-          Gs += ps.VERTICAL_PADDING / 2;
-          const xs = Ks(),
-            qs = (0, Bs.l)(ss.icon),
-            ks = (0, Rs.f)(ss.icon);
-          if (ks) {
-            var Qs;
-            const ns = null !== (Qs = (0, cs.$b)(ss.style)) && void 0 !== Qs ? Qs : "white";
-            return void
-            function(ss, ws, Gs, us, ns, cs, Es) {
-              let {
-                width: Ks,
-                height: bs,
-                path: os
-              } = ws;
-              const Zs = ns / Math.max(Ks, bs);
-              Ss(ss, new Path2D(os), Gs + (ns - Ks * Zs) / 2, us + (ns - bs * Zs) / 2, Zs, cs, "black", Es)
-            }(bs, ks, ws, Gs, us, ns, ps.TEXT_SHADOW_WIDTH)
-          }
-          const Ms = ss => {
-            if (xs === Ks())
-              if (bs.imageSmoothingEnabled = qs, qs && ss.width > ss.height) {
-                const ns = us * ss.height / ss.width;
-                bs.drawImage(ss, ws, Gs + (us - ns) / 2, us, ns)
-              } else bs.drawImage(ss, ws, Gs, us, us)
-          };
-          if (Ls[ss.icon]) return void Ms(Ls[ss.icon]);
-          if (Vs[ss.icon]) {
-            const ws = Vs[ss.icon];
-            if (ws.complete) return void Ms(ws)
-          }
-          const ls = (0, Hs.g)(ss.icon, us);
-          if (ls) return void Ms(ls);
-          const Cs = function(ss) {
-              const ws = (0, Bs.h)(ss);
-              if (null !== ws) return {
-                url: ws,
-                type: "padGlyph"
-              };
-              if (os.e.includes(ss)) return {
-                url: Os.c.getTexture(ss, zs.g.ICON).url,
-                type: "ingameIcon"
-              };
-              {
-                var Gs;
-                const ws = null === (Gs = Us.k.itemsClient[ss]) || void 0 === Gs ? void 0 : Gs.type;
-                return Uw.includes(ws) ? (console.error(new Error(`Invalid icon type ${ws} is not supported in nametags`).stack), {
-                  url: "",
-                  type: ""
-                }) : (0, Ts.c)(ws) ? {
-                  url: "",
-                  type: ws
-                } : "GrayscaleArmour" === ws || Zs.e[ss] ? {
-                  url: (0, hs.e)(ss),
-                  type: ws,
-                  tint: (0, Zs.h)(ss)
-                } : {
-                  url: (0, hs.e)(ss),
-                  type: ws
-                }
-              }
-            }(ss.icon),
-            gs = Cs.tint;
-          let rs = Cs.url;
-          if ((0, Ts.c)(null === (Es = Us.k.itemsClient[ss.icon]) || void 0 === Es ? void 0 : Es.type)) {
-            const ws = ss.icon;
-            if (!Us.k.itemsClient[ws].itemTexture) return void(0, Hs.d)(ws, us).then((ss => {
-              Ms(ss), (0, ms.o)(ns)
-            }), (() => {}));
-            rs = (0, hs.e)(ws)
-          }
-          if (!rs) return;
-          const Ds = new Image;
-          qs && (Ds.crossOrigin = "anonymous");
-          if (Ds.src = rs, gs) return void(Ds.onload = () => {
-            const ws = function(ss, ws) {
-              let [Gs, us, ns] = ws;
-              const cs = document.createElement("canvas");
-              cs.width = ss.naturalWidth, cs.height = ss.naturalHeight;
-              const Es = cs.getContext("2d", {
-                willReadFrequently: !0
-              });
-              return Es.drawImage(ss, 0, 0), Es.globalCompositeOperation = "multiply", Es.fillStyle = `rgb(${Gs}, ${us}, ${ns})`, Es.fillRect(0, 0, cs.width, cs.height), Es.globalCompositeOperation = "destination-in", Es.drawImage(ss, 0, 0), cs
-            }(Ds, gs);
-            Ls[ss.icon] = ws, Ms(ws), (0, ms.o)(ns)
-          });
-          Vs[ss.icon] = Ds, Ds.onload = () => {
-            Ms(Ds), (0, ms.o)(ns)
-          }
-        }(ss, ws, Gs, us, ns, qs), us
-      }
-      const ks = (0, Ps.j)(ns);
-      if (As(ss)) {
-        const ns = null !== bs && void 0 !== bs ? bs : uw(ss, ks);
-        return function(ss, ws, Gs, us, ns, cs) {
-          var bs, os;
-          if (ss.icon === Es.o) {
-            const ss = cs;
-            return void(0, Ks.j)(ss, ws, Gs, us, ns, ((ws, Gs, us, ns, cs, Es) => {
-              Ss(ss, ws, Gs, us, ns, cs, Es, ps.TEXT_SHADOW_WIDTH)
-            }))
-          }
-          cs.fillStyle = ss.mainRGB, cs.fillRect(ws, Gs, us, ns);
-          const Zs = is(ss.icon);
-          if (!Zs) return;
-          const Us = (null === (bs = ss.nameTag) || void 0 === bs ? void 0 : bs.iconRGB) || "white",
-            Ps = (null === (os = ss.nameTag) || void 0 === os ? void 0 : os.iconShadowRGB) || "black",
-            [xs, qs, , , ks] = Zs.icon,
-            Qs = "string" === typeof ks ? ks : ks.join(" "),
-            Ms = Ys / qs,
-            ls = ws + (us - xs * Ms) / 2,
-            Cs = Gs + (ns - Ys) / 2,
-            ms = cs;
-          Ss(ms, new Path2D(Qs), ls, Cs, Ms, Us, Ps, ps.TEXT_SHADOW_WIDTH)
-        }(ss, ws, Gs, ns, us, ks), ns
-      }
-      const Qs = ww(ss);
-      if (0 === Qs.length) return 0;
-      const Ms = ds(ss);
-      ks.font = Ms;
-      const ls = null !== bs && void 0 !== bs ? bs : uw(ss, ks),
-        Cs = Ns(ss) && null !== (xs = (0, cs.$b)(ss.style)) && void 0 !== xs ? xs : "white";
-      let gs = Gs + us;
-      return gs -= ps.VERTICAL_PADDING, gs += Ns(ss) ? 5 : 0,
-        function(ss, ws, Gs, us, ns, cs, Es) {
-          let Ks = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : ps.TEXT_SHADOW_WIDTH;
-          for (const bs of [-1, 1])
-            for (const ns of [-1, 1]) Zw(Es, ss, ws + Ks * bs, Gs + Ks * ns, us, cs);
-          Zw(Es, ss, ws, Gs, us, ns)
-        }(Qs, ws, gs, Ms, Cs, "black", ks), ls
-    }
-
-    function Zw(ss, ws, Gs, us, ns, cs) {
-      ss.font = ns, ss.fillStyle = cs, ss.fillText(ws, Gs, us)
-    }
-    const Uw = ["Gun"];
-
-    function Pw(ss) {
-      if (Ns(ss) || Xs(ss)) {
-        var ws, Gs;
-        const us = null !== (ws = null === (Gs = ss.style) || void 0 === Gs ? void 0 : Gs.fontSize) && void 0 !== ws ? ws : `${ps.DEFAULT_FONT_SIZE}px`;
-        return Number(us.replace("px", "")) || ps.DEFAULT_FONT_SIZE
-      }
-      return ps.DEFAULT_FONT_SIZE
-    }
-
-    function xw(ss, ws, Gs) {
-      let us = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1,
-        ns = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 1,
-        cs = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-      const Es = ss.Vo.RY(),
-        Ks = (0, ms.h)(ss, `${Gs}Tex`, us, ns, {
-          mipped: xs.g.nearestLinearMipLinear,
-          unmipped: xs.g.nearestLinearMipNearest
-        }),
-        bs = (0, qs.u)(ss.Vo, Gs, (0, ks.g)({
-          width: 1,
-          height: 1
-        }));
-      bs.metadata = new ss.Vo.xq, bs.metadata[Qs.H] = !0, bs.billboardMode = Ms.b.BILLBOARDMODE_ALL, bs.renderingGroupId = ls.c;
-      const os = ss.JF.add([0, 0, 0], 1, 1, bs, [0, 0, 0]);
-      let Zs;
-      ss.JF.n_(os, ss.JF.names.Wy, {
-        IP: ws
-      });
+    function SW(rr) {
+      let {
+        manage: Wr,
+        rowsShown: or
+      } = rr;
       const {
-        mirror: Us
-      } = (0, gs.c)({
-        name: `${Gs}Mat`,
-        Zq: Es,
-        sets: {
-          specularColor: [0, 0, 0],
-          ambientColor: [1.3, 1.3, 1.3],
-          emissiveColor: [1, 1, 1],
-          ...(0, ms.k)(Ks)
-        },
-        features: ws => {
-          (0, ms.d)(ws, "planes"), Zs = (0, rs.e)(ws, ss.Vo, cs ? {
-            x: 1,
-            y: 1,
-            z: 1,
-            w: 1
-          } : void 0)
-        },
-        unrendered: !0,
-        freeze: !0
-      });
-      return bs.material = Us, cs ? ss.JF.Jcs(os).yos = !1 : (0, Cs.g)(bs), bs.VY.add((() => {
-        Us.dispose(!1, !0)
-      })), {
-        planeEId: os,
-        plane: bs,
-        texture: Ks,
-        lightState: Zs
-      }
+        t: Vr
+      } = (0, Er.v)(), Zr = (0, pr.j)("hiddenPlayerNames"), {
+        rules: dr
+      } = Wr.state, Rr = Xr(), gr = rr => {
+        const Wr = Rr.get(rr.key);
+        return void 0 === Wr ? rr.value : Wr
+      }, nr = XW(dr, gr), [Sr] = (0, mr.useState)((() => nW(nr).map((rr => rr.key)))), Br = or === 1 / 0 ? null : new Set(Sr.slice(0, or)), Nr = rr => null === Br || Br.has(rr.key), {
+        hold: zr
+      } = Rr, Dr = (0, mr.useCallback)(((rr, or) => {
+        (0, xr.reportAnalyticsClick)({
+          id: "lobby_manage.set_rule",
+          value: rr.key
+        });
+        const mr = Wr.send({
+          type: "setRule",
+          key: rr.key,
+          value: or
+        }, `rule:${rr.key}`);
+        return zr(rr.key, or, mr), mr
+      }), [Wr, zr]), Kr = (0, mr.useCallback)(((rr, or, mr) => {
+        (0, xr.reportAnalyticsClick)({
+          id: "lobby_manage.set_rule",
+          value: rr.key
+        }), Wr.send({
+          type: "ruleAction",
+          key: rr.key,
+          ...void 0 === or ? {} : {
+            arg: or
+          },
+          ...void 0 === mr ? {} : {
+            op: mr
+          }
+        }, `rule:${rr.key}`, void 0 === mr ? Vr("lobbyManage:setJustNow") : void 0)
+      }), [Wr, Vr]), Lr = rr => {
+        const or = `rule:${rr.key}`;
+        return (0, kr.jsx)(dW, {
+          rule: rr,
+          value: gr(rr),
+          status: Wr.statusOf(or),
+          pending: Wr.isPending(or),
+          hiddenNames: Zr,
+          I6: Dr,
+          onAction: Kr
+        }, rr.key)
+      };
+      return (0, kr.jsx)("div", {
+        className: "LobbyManagePage LobbyManageRules",
+        children: nr.map((rr => {
+          let {
+            group: Wr,
+            title: or,
+            items: xr
+          } = rr;
+          const Zr = xr.filter((rr => {
+            let {
+              rule: Wr
+            } = rr;
+            return Nr(Wr)
+          }));
+          return 0 === Zr.length ? null : (0, kr.jsxs)(mr.Fragment, {
+            children: [(0, kr.jsx)(Ur.c, {
+              label: Vr(or)
+            }), Zr.map((rr => {
+              let {
+                rule: Wr,
+                children: or
+              } = rr;
+              return 0 === or.length ? Lr(Wr) : (0, kr.jsxs)("div", {
+                className: "SettingBoxGroup",
+                children: [Lr(Wr), or.filter(Nr).map(Lr)]
+              }, Wr.key)
+            }))]
+          }, Wr)
+        }))
+      })
     }
+    const EW = {
+        players: {
+          icon: "user-group",
+          title: "lobbyManage:players"
+        },
+        joining: {
+          icon: "door-open",
+          title: "lobbyManage:joining"
+        },
+        rules: {
+          icon: "list",
+          title: "lobbyManage:rules"
+        },
+        leaderboard: {
+          icon: "trophy",
+          title: "lobbyManage:leaderboard"
+        }
+      },
+      BW = 5,
+      NW = (0, mr.memo)((function(rr) {
+        let {
+          page: Wr,
+          manage: or,
+          leaderboard: xr,
+          focusRequest: Vr,
+          onFocused: Zr,
+          ruleRowsShown: dr
+        } = rr;
+        return "leaderboard" === Wr ? (0, kr.jsx)(mr.Suspense, {
+          fallback: (0, kr.jsx)("div", {
+            className: "LobbyManageLoading",
+            children: (0, kr.jsx)(Nr.d, {})
+          }),
+          children: xr
+        }) : "joining" === Wr ? (0, kr.jsx)(rW, {
+          manage: or
+        }) : "rules" === Wr ? (0, kr.jsx)(SW, {
+          manage: or,
+          rowsShown: dr
+        }) : (0, kr.jsx)(Ir, {
+          manage: or,
+          focusRequest: Vr,
+          onFocused: Zr
+        })
+      }));
 
-    function qw(ss, ws) {
-      let Gs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        us = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const ns = (0, ls.r)(ws, Gs, us);
-      return ss.renderingGroupId = ns ? ls.c : ls.i, ns
-    }
-  },
-  42735: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      d: () => os,
-      h: () => Es,
-      k: () => bs,
-      o: () => Ks
-    });
-    var us = Gs(41250),
-      ns = Gs(41229),
-      cs = Gs(42740);
-
-    function Es(ss, ws, Gs, ns, cs) {
-      const Es = function(ss) {
-          return !ss.Vo.engine.needPOTTextures
-        }(ss),
-        Ks = Es ? cs.mipped : cs.unmipped;
-      return (0, us.k)(ss.Vo.RY(), ws, {
-        width: Gs,
-        height: ns,
-        mipmaps: Es,
-        samplingMode: Ks,
-        hasAlpha: !0
+    function UW(rr) {
+      let {
+        page: Wr
+      } = rr;
+      const {
+        t: or
+      } = (0, Er.v)(), mr = EW[Wr];
+      return (0, kr.jsxs)(kr.Fragment, {
+        children: [(0, kr.jsx)(Br.e, {
+          name: mr.icon
+        }), " ", (0, kr.jsx)("span", {
+          className: "LobbyManagePageTitle",
+          children: or(mr.title)
+        })]
       })
     }
 
-    function Ks(ss) {
-      (0, us.P)(ss, !0, !ss.sampler.noMipmap)
+    function zW(rr) {
+      var Wr;
+      const {
+        t: or
+      } = (0, Er.v)(), {
+        pages: Vr,
+        landing: Zr
+      } = rr, Rr = (0, mr.useRef)(null), gr = (0, mr.useRef)(null), Xr = (0, mr.useRef)(null), nr = (0, mr.useRef)(new Map), [Br, Nr] = (0, mr.useState)(null), pr = (0, mr.useRef)(Br), Kr = (0, mr.useRef)(0), [Lr, lr] = (0, mr.useState)(Vr[0]), Qr = null !== Br && void 0 !== Br ? Br : Vr.includes(Lr) ? Lr : Vr[0], [Fr] = (0, mr.useState)(null !== (Wr = null === Zr || void 0 === Zr ? void 0 : Zr.page) && void 0 !== Wr ? Wr : null), ar = null !== Fr && Vr.includes(Fr) ? [Fr, ...Vr.filter((rr => rr !== Fr))] : Vr, [Cr] = (0, mr.useState)((() => {
+        const Wr = nW(XW(rr.manage.state.rules, (rr => rr.value)));
+        return Math.max(1, Math.ceil(Wr.length / BW))
+      })), Ar = ar.flatMap((rr => "rules" === rr ? Array(Cr).fill(rr) : [rr])), fr = function(rr, Wr) {
+        const [or, xr] = (0, mr.useState)(rr), Vr = or >= Wr;
+        return Vr && or !== 1 / 0 && xr(1 / 0), (0, mr.useLayoutEffect)((() => {
+          if (Vr) return;
+          let rr = !0;
+          return (0, Dr.f)().then((() => {
+            rr && xr((rr => rr + 1))
+          })), () => {
+            rr = !1
+          }
+        }), [or, Vr]), Vr ? 1 / 0 : or
+      }(1, Ar.length), wr = Ar.slice(0, fr), Or = new Set(wr), hr = fr < Ar.length, cr = hr ? wr.filter((rr => "rules" === rr)).length * BW : 1 / 0, br = (0, mr.useRef)(rr.focusRequest);
+      br.current = rr.focusRequest;
+      const Gr = rr => {
+          pr.current = rr, Nr(rr)
+        },
+        tr = () => {
+          var rr, Wr;
+          Rr.current.style.scrollPaddingTop = `${null!==(rr=null===(Wr=Xr.current)||void 0===Wr?void 0:Wr.offsetHeight)&&void 0!==rr?rr:0}px`
+        },
+        er = rr => {
+          const Wr = Rr.current,
+            or = nr.current.get(rr);
+          if (void 0 === or) return;
+          const mr = document.activeElement,
+            xr = br.current,
+            Vr = null === xr ? null : or.querySelector(`[data-lobby-manage-row="${CSS.escape(xr.name)}"]`);
+          tr(), mr instanceof HTMLElement && null !== Vr && void 0 !== Vr && Vr.contains(mr) ? mr.scrollIntoView({
+            block: "center"
+          }) : null === or.previousElementSibling ? Wr.scrollTop = 0 : or.scrollIntoView({
+            block: "start"
+          }), Kr.current = Wr.scrollTop
+        },
+        Ir = rr => {
+          (0, xr.reportAnalyticsClick)({
+            id: "lobby_manage.page",
+            value: rr
+          }), Gr(rr), er(rr)
+        },
+        vr = () => {
+          var rr, Wr;
+          const or = Rr.current,
+            mr = or.getBoundingClientRect().top + (null !== (rr = null === (Wr = Xr.current) || void 0 === Wr ? void 0 : Wr.offsetHeight) && void 0 !== rr ? rr : 0),
+            xr = Vr.map((rr => {
+              var Wr, or;
+              return (null !== (Wr = null === (or = nr.current.get(rr)) || void 0 === or ? void 0 : or.getBoundingClientRect().top) && void 0 !== Wr ? Wr : 1 / 0) - mr
+            })),
+            Zr = !hr && or.scrollTop + or.clientHeight >= or.scrollHeight - 1;
+          lr(Vr[(0, dr.f)(xr, Zr)])
+        },
+        Mr = () => {
+          null !== pr.current && (Gr(null), vr())
+        };
+      (0, mr.useLayoutEffect)((() => {
+        null !== Zr && Vr.includes(Zr.page) && Ir(Zr.page)
+      }), [null === Zr || void 0 === Zr ? void 0 : Zr.seq]), (0, mr.useLayoutEffect)((() => {
+        null === pr.current || Vr.includes(pr.current) || Mr()
+      }));
+      const {
+        onFocused: Jr
+      } = rr, qr = (0, mr.useCallback)((rr => {
+        null !== pr.current && er(pr.current), Jr(rr)
+      }), [Jr]);
+      (0, mr.useLayoutEffect)((() => {
+        const rr = pr.current;
+        null !== rr && (!hr || Vr.indexOf(Ar[fr - 1]) < Vr.indexOf(rr)) && er(rr)
+      }), [fr]), (0, mr.useEffect)((() => {
+        const rr = new ResizeObserver((() => {
+          null !== pr.current ? er(pr.current) : tr()
+        }));
+        return rr.observe(Rr.current), rr.observe(gr.current), () => {
+          rr.disconnect()
+        }
+      }), []), (0, mr.useLayoutEffect)((() => {
+        const rr = Xr.current,
+          Wr = null === rr || void 0 === rr ? void 0 : rr.querySelector(".SegmentedToggleOptionSelected");
+        Wr && (rr.scrollLeft = Math.min(Wr.offsetLeft, Math.max(rr.scrollLeft, Wr.offsetLeft + Wr.offsetWidth - rr.clientWidth)))
+      }), [Qr]);
+      return (0, kr.jsxs)("div", {
+        ref: Rr,
+        className: "MenuBody LobbyManageBody",
+        onScroll: () => {
+          null === pr.current ? vr() : Math.abs(Rr.current.scrollTop - Kr.current) > 1 && Mr()
+        },
+        onClick: rr => {
+          var Wr;
+          null !== (Wr = Xr.current) && void 0 !== Wr && Wr.contains(rr.target) || Mr()
+        },
+        onFocus: rr => {
+          var Wr;
+          const or = null === pr.current ? null : nr.current.get(pr.current);
+          !or || or.contains(rr.target) || null !== (Wr = Xr.current) && void 0 !== Wr && Wr.contains(rr.target) || Mr()
+        },
+        children: [Vr.length > 1 && (0, kr.jsx)("div", {
+          ref: Xr,
+          className: "LobbyManageChips",
+          children: (0, kr.jsx)(zr.e, {
+            options: Vr.map((rr => ({
+              value: rr,
+              label: (0, kr.jsx)(UW, {
+                page: rr
+              }),
+              ariaLabel: or(EW[rr].title)
+            }))),
+            value: Qr,
+            padTabs: "2",
+            ariaLabel: or("lobbyManageEntry:manageLobby"),
+            reselectable: !0,
+            onChange: Ir
+          })
+        }), (0, kr.jsx)("div", {
+          ref: gr,
+          className: Sr()("LobbyManageInner", {
+            Staging: hr
+          }),
+          children: Vr.filter((rr => Or.has(rr))).map((Wr => {
+            const or = Wr === Br;
+            return (0, kr.jsxs)("section", {
+              ref: rr => {
+                rr ? nr.current.set(Wr, rr) : nr.current.delete(Wr)
+              },
+              className: "LobbyManageSection",
+              "data-pad-initial-area": or || void 0,
+              children: [Vr.length > 1 && (0, kr.jsx)("div", {
+                className: "LobbyManageSectionHeading",
+                "data-pad-focusable": or || void 0,
+                "data-pad-unavailable": or || void 0,
+                children: (0, kr.jsx)(Ur.c, {
+                  label: (0, kr.jsx)(UW, {
+                    page: Wr
+                  })
+                })
+              }), (0, kr.jsx)(NW, {
+                page: Wr,
+                manage: rr.manage,
+                leaderboard: rr.leaderboard,
+                focusRequest: rr.focusRequest,
+                onFocused: qr,
+                ruleRowsShown: "rules" === Wr ? cr : 1 / 0
+              })]
+            }, Wr)
+          }))
+        })]
+      })
     }
 
-    function bs(ss) {
-      return {
-        diffuseTexture: ss,
-        useAlphaFromDiffuseTexture: !0,
-        transparencyMode: ns.n.alphaTestAndBlend,
-        alphaCutOff: .05,
-        alphaMode: ns.b.premultiplied,
-        forceDepthWrite: !0
+    function DW(rr) {
+      return void 0 === (null === rr || void 0 === rr ? void 0 : rr.page) ? null : {
+        page: rr.page,
+        seq: rr.seq
       }
     }
 
-    function os(ss, ws) {
-      ss.diffuseTexture.sampler.noMipmap || (0, ns.o)(ss, cs.g, {
-        lodBias: cs.c[ws]
+    function pW(rr) {
+      let {
+        leaderboard: Wr
+      } = rr;
+      const or = function() {
+          const rr = (0, Rr.n)("lobbyManage"),
+            [Wr, or] = (0, mr.useReducer)((rr => rr + 1), 0),
+            [xr] = (0, mr.useState)((() => new gr.b(or)));
+          return (0, mr.useEffect)((() => {
+            const rr = xr.nextDeadline();
+            if (null === rr) return;
+            const Wr = setTimeout((() => {
+              xr.expire(Date.now()), or()
+            }), Math.max(0, rr - Date.now()));
+            return () => {
+              clearTimeout(Wr)
+            }
+          })), (0, mr.useMemo)((() => null === rr ? null : {
+            state: rr,
+            send: (rr, Wr, mr) => {
+              const Vr = xr.send(rr, Wr, null !== mr && void 0 !== mr ? mr : null);
+              return or(), Vr
+            },
+            statusOf: rr => xr.statusOf(rr, Date.now()),
+            showStatus: (rr, Wr) => {
+              xr.show(rr, Wr)
+            },
+            isPending: rr => xr.isPending(rr)
+          }), [rr, Wr, xr])
+        }(),
+        Xr = (0, dr.j)((0, Vr.b)()),
+        nr = (0, Zr.j)(),
+        [Sr, Er] = (0, mr.useState)((() => DW(nr))),
+        [Br, Nr] = (0, mr.useState)(null);
+      return (0, mr.useEffect)((() => {
+        null === nr && (0, xr.reportAnalyticsClick)({
+          id: "lobby_manage.open",
+          value: "menu_tab"
+        })
+      }), []), (0, mr.useEffect)((() => {
+        null !== nr && (Er((rr => (null === rr || void 0 === rr ? void 0 : rr.seq) === nr.seq ? rr : DW(nr))), void 0 !== nr.focusName && "players" === nr.page ? Nr({
+          name: nr.focusName,
+          seq: nr.seq
+        }) : (0, Zr.h)(nr.seq))
+      }), [null === nr || void 0 === nr ? void 0 : nr.seq]), null === or ? null : (0, kr.jsx)("div", {
+        className: "LobbyManage Menu",
+        children: (0, kr.jsx)(zW, {
+          pages: (0, dr.c)(or.state, Xr),
+          manage: or,
+          leaderboard: Wr,
+          focusRequest: Br,
+          onFocused: Zr.h,
+          landing: Sr
+        })
       })
     }
-  },
-  42798: (ss, ws, Gs) => {
-    function us(ss, ws) {
-      return "object" === typeof ss && null !== ss ? Object.assign(ss, {
-        startStep: ws
-      }) : ss
-    }
-
-    function ns(ss) {
-      return "object" === typeof ss && null !== ss && "startStep" in ss ? ss.startStep : null
-    }
-    Gs.d(ws, {
-      d: () => ns,
-      g: () => us
-    })
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const rr in modules) Object.freeze(modules[rr]);

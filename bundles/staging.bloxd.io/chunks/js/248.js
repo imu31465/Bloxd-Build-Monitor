@@ -1,72 +1,54 @@
 export const id = 248;
-export const ids = [247, 248];
+export const ids = [248];
 export const modules = {
-  37154: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      c: () => us
+  37214: (rr, Wr, or) => {
+    or.r(Wr), or.d(Wr, {
+      coreDevTools: () => xr,
+      devTools: () => Vr
     });
-    const us = new Set(["chunkBorders"])
-  },
-  37145: (ss, ws, Gs) => {
-    Gs.r(ws), Gs.d(ws, {
-      ALL_DEV_TOOLS: () => Es,
-      coreDevTools: () => os,
-      devTools: () => bs
-    });
-    var us = Gs(987),
-      ns = Gs(1505),
-      cs = Gs(37154);
-    const Es = new Set(["sceneDownload", "ambientLight", "weaponRaycasts", "chunkBorders"]);
-    async function Ks() {
-      const {
-        noaDevTools: ss
-      } = await Gs.e(309).then((() => Gs(45495)));
-      return ss
-    }
-    const bs = new class {
-        constructor() {
-          this.loadHost = Ks, this.tools = Es
-        }
-        setHost(ss) {
-          this.tools = null === ss ? Es : ss.tools, this.loadHost = null === ss ? Ks : async () => ss
-        }
-        supports(ss) {
-          return this.tools.has(ss)
-        }
-        async downloadScene(ss, ws) {
-          const Gs = await this.loadHost();
-          await Gs.downloadScene(ss, ws)
-        }
-        async setAmbientLightIntensity(ss) {
-          const ws = await this.loadHost();
-          await ws.setAmbientLightIntensity(ss)
-        }
-        async capturePhoto(ss, ws, Gs) {
-          return (await this.loadHost()).capturePhoto(ss, ws, Gs)
-        }
-        async snapshotNextFrame() {
-          return (await this.loadHost()).snapshotNextFrame()
-        }
+    var mr = or(1443);
+    const xr = {
+      tools: or(37222).e,
+      downloadScene: async () => {
+        throw new Error("This client can't download the scene")
       },
-      os = {
-        tools: cs.c,
-        downloadScene: async () => {
-          throw new Error("This client can't download the scene")
-        },
-        setAmbientLightIntensity: async () => {
-          throw new Error("This client can't set the ambient light")
-        },
-        capturePhoto: async () => {
-          throw new Error("No game is drawing yet")
-        },
-        snapshotNextFrame: async () => {
-          throw new Error("No game is drawing yet")
-        }
-      };
-    us.B && bs.setHost(os), (0, ns.Z)((() => {
-      bs.setHost(os)
+      setAmbientLightIntensity: async () => {
+        throw new Error("This client can't set the ambient light")
+      },
+      capturePhoto: async () => {
+        throw new Error("No game is drawing yet")
+      },
+      snapshotNextFrame: async () => {
+        throw new Error("No game is drawing yet")
+      }
+    };
+    const Vr = new class {
+      constructor() {
+        this.host = xr
+      }
+      setHost(rr) {
+        this.host = null !== rr && void 0 !== rr ? rr : xr
+      }
+      supports(rr) {
+        return this.host.tools.has(rr)
+      }
+      downloadScene(rr, Wr) {
+        return this.host.downloadScene(rr, Wr)
+      }
+      setAmbientLightIntensity(rr) {
+        return this.host.setAmbientLightIntensity(rr)
+      }
+      capturePhoto(rr, Wr, or) {
+        return this.host.capturePhoto(rr, Wr, or)
+      }
+      snapshotNextFrame() {
+        return this.host.snapshotNextFrame()
+      }
+    };
+    (0, mr.T)((() => {
+      Vr.setHost(xr)
     }))
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const rr in modules) Object.freeze(modules[rr]);

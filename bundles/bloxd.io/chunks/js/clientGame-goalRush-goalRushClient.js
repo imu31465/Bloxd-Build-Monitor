@@ -1,73 +1,73 @@
-export const id = 21;
-export const ids = [21];
+export const id = 22;
+export const ids = [22];
 export const modules = {
-  43621: (ss, ws, Gs) => {
-    Gs.r(ws), Gs.d(ws, {
-      default: () => ns
+  64305: (rr, Wr, or) => {
+    or.r(Wr), or.d(Wr, {
+      default: () => xr
     });
-    const us = .4,
-      ns = function(ss, ws, Gs, ns) {
-        let cs, {
-            localPlayerId: Es
-          } = ns,
-          Ks = !1,
-          bs = null,
-          os = null,
-          Zs = null,
-          Us = 1,
-          Ps = null,
-          xs = 0,
-          qs = 0;
+    const mr = .4,
+      xr = function(rr, Wr, or, xr) {
+        let Vr, {
+            localPlayerId: Zr
+          } = xr,
+          dr = !1,
+          Rr = null,
+          gr = null,
+          Xr = null,
+          nr = 1,
+          Sr = null,
+          Er = 0,
+          Br = 0;
 
-        function ks() {
-          if (Ps) {
-            const ss = Ps;
-            ss.fade(ss.getVolume(), 0, 500), setTimeout((() => {
-              ss.stop()
-            }), 500), Ps = null
+        function Nr() {
+          if (Sr) {
+            const rr = Sr;
+            rr.fade(rr.getVolume(), 0, 500), setTimeout((() => {
+              rr.stop()
+            }), 500), Sr = null
           }
-          qs = 0
+          Br = 0
         }
 
-        function Qs(ss) {
-          var ws;
-          if (!bs || Ks || null === os) return void(Ps && ks());
-          const Gs = Date.now();
-          if (!Ps || Gs - xs > 54e3) {
-            if (Ps) {
-              const ss = Ps;
-              ss.fade(ss.getVolume(), 0, 2e3), setTimeout((() => {
-                ss.stop()
+        function Ur(rr) {
+          var Wr;
+          if (!Rr || dr || null === gr) return void(Sr && Nr());
+          const or = Date.now();
+          if (!Sr || or - Er > 54e3) {
+            if (Sr) {
+              const rr = Sr;
+              rr.fade(rr.getVolume(), 0, 2e3), setTimeout((() => {
+                rr.stop()
               }), 2e3)
             }
-            Ps = cs.playSound(Es, "crowdAmbience", us, 1), xs = Gs, qs = us
+            Sr = Vr.playSound(Zr, "crowdAmbience", mr, 1), Er = or, Br = mr
           }
-          const ns = function() {
-              if (null === os || null === Zs || !bs) return 0;
-              const ss = cs.getPositionView(bs);
-              if (!ss) return 0;
-              const ws = Math.abs(ss[2] - os),
-                Gs = Math.abs(ss[2] - Zs),
-                us = Math.min(ws, Gs);
-              return Math.max(0, 1 - us / Us)
+          const xr = function() {
+              if (null === gr || null === Xr || !Rr) return 0;
+              const rr = Vr.getPositionView(Rr);
+              if (!rr) return 0;
+              const Wr = Math.abs(rr[2] - gr),
+                or = Math.abs(rr[2] - Xr),
+                mr = Math.min(Wr, or);
+              return Math.max(0, 1 - mr / nr)
             }(),
-            Qs = ss / 1e3;
-          qs += (us + .6 * ns - qs) * Math.min(1, 2 * Qs), null === (ws = Ps) || void 0 === ws || ws.setRelativeVolume(qs)
+            Ur = rr / 1e3;
+          Br += (mr + .6 * xr - Br) * Math.min(1, 2 * Ur), null === (Wr = Sr) || void 0 === Wr || Wr.setRelativeVolume(Br)
         }
         return {
-          onCreate: ss => {
-            cs = ss
+          onCreate: rr => {
+            Vr = rr
           },
-          onReceivedMessageFromServer: (ss, ws) => {
-            var Gs;
-            "ballState" === ss ? (bs = null !== (Gs = ws.eId) && void 0 !== Gs ? Gs : null, bs || ks()) : "frozen" === ss ? Ks = ws.frozen : "pitchInfo" === ss && (os = ws.goalZRed, Zs = ws.goalZBlue, Us = Math.abs(Zs - os) / 2)
+          onReceivedMessageFromServer: (rr, Wr) => {
+            var or;
+            "ballState" === rr ? (Rr = null !== (or = Wr.eId) && void 0 !== or ? or : null, Rr || Nr()) : "frozen" === rr ? dr = Wr.frozen : "pitchInfo" === rr && (gr = Wr.goalZRed, Xr = Wr.goalZBlue, nr = Math.abs(Xr - gr) / 2)
           },
-          vo: ss => {
-            Qs(ss)
+          yn: rr => {
+            Ur(rr)
           }
         }
       }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const rr in modules) Object.freeze(modules[rr]);

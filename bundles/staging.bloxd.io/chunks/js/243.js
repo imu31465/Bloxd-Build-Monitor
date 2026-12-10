@@ -1,31 +1,66 @@
 export const id = 243;
 export const ids = [243];
 export const modules = {
-  37065: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      parseShaderPack: () => us
+  37124: (rr, Wr, or) => {
+    or.r(Wr), or.d(Wr, {
+      compilePagePack: () => Xr,
+      prefetchCompiler: () => Rr,
+      reconcileHint: () => gr
     });
+    var mr = or(8823),
+      xr = or(8866),
+      Vr = or(5236),
+      Zr = or(8858),
+      dr = or(8864);
 
-    function us(ss) {
-      var ws, Gs;
-      const us = ss.get("shaderPackUrl"),
-        ns = null !== (ws = ss.get("shaderPackMode")) && void 0 !== ws ? ws : "strict";
-      if (null === us) {
-        if (ss.has("shaderPackMode")) throw new Error("shaderPackMode= needs shaderPackUrl=");
-        return null
-      }
-      if ("lite" !== ss.get("renderer")) throw new Error("shaderPackUrl= needs renderer=lite: shader packs run on Lite only");
-      if (! function(ss) {
-          return "strict" === ss || "allow" === ss
-        }(ns)) throw new Error(`Unknown shaderPackMode "${ns}" - use strict or allow`);
-      const cs = (null !== (Gs = ss.get("variants")) && void 0 !== Gs ? Gs : "").split(",").find((ss => ss.trim().startsWith("liteShaderPack")));
-      if (void 0 !== cs) throw new Error(`shaderPackUrl= runs its own pack: drop variants=${cs.trim()}`);
+    function Rr() {
+      (0, mr.loadPageShaderPackCompiler)()
+    }
+    async function gr() {
+      const rr = await (0, mr.loadPageShaderPackCompiler)();
+      await (rr ? (0, xr.reconcileStoredShaderPackHint)(rr) : (0, xr.forgetShaderPackActiveHint)())
+    }
+    async function Xr(rr) {
+      var Wr;
+      const or = await (0, mr.loadPageShaderPackCompiler)();
+      if (!or) return {
+        status: "none"
+      };
+      const Rr = await (0, dr.withCurrentPreset)(rr, or);
+      let gr = null;
+      const Xr = () => gr ??= or.PJ((0, xr.storedShaderPackFiles)(Rr), (0, Vr.shaderPackTextures)()),
+        nr = await (0, Zr.f)(Rr, or, Xr),
+        Sr = (0, xr.storedPackOutcome)(nr, or);
+      if ("none" === Sr.kind || void 0 !== (null === (Wr = rr.validation) || void 0 === Wr ? void 0 : Wr.failedInGame)) return {
+        status: "none"
+      };
+      const Er = Xr();
+      if ("blocked" === Sr.kind) return {
+        status: "blocked",
+        messageKey: Sr.messageKey,
+        variants: 0 === Er.errors.length ? Er.variants : null
+      };
+      if (Er.errors.length > 0) return console.error("Shader pack failed to compile after passing validation", Er.errors), {
+        status: "none"
+      };
+      const {
+        name: Br,
+        keepCircleShadows: Nr
+      } = nr.manifest, Ur = (0, dr.isShaderPackPreset)(nr.preset) ? nr.preset : void 0;
       return {
-        url: us,
-        mode: ns
+        status: "active",
+        pack: {
+          name: Br,
+          variants: Er.variants,
+          keepCircleShadows: !0 === Nr,
+          ...Ur && {
+            preset: Ur,
+            presetCopy: nr
+          }
+        }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const rr in modules) Object.freeze(modules[rr]);

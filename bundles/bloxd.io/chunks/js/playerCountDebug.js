@@ -1,175 +1,168 @@
-export const id = 61;
-export const ids = [61];
+export const id = 62;
+export const ids = [62];
 export const modules = {
-  58466: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      startPlayerCountDebug: () => Ks
+  54238: (rr, Wr, or) => {
+    or.d(Wr, {
+      startPlayerCountDebug: () => dr
     });
-    var us = Gs(45299),
-      ns = Gs(2745);
-    let cs = 0,
-      Es = !1;
+    var mr = or(42243),
+      xr = or(2763);
+    let Vr = 0,
+      Zr = !1;
 
-    function Ks() {
-      Es || (Es = !0, (0, us.c)((ss => {
-        "reset" !== ss.kind || ss.resume || (cs = 0), bs()
-      })), bs())
+    function dr() {
+      Zr || (Zr = !0, (0, mr.d)((rr => {
+        "reset" !== rr.kind || rr.resume || (Vr = 0), Rr()
+      })), Rr())
     }
 
-    function bs() {
-      const ss = us.d.ids().length;
-      0 !== ss && ss !== cs && (cs = ss, (0, ns.l)("playercount", `players ${ss}`))
+    function Rr() {
+      const rr = mr.h.ids().length;
+      0 !== rr && rr !== Vr && (Vr = rr, (0, xr.k)("playercount", `players ${rr}`))
     }
   },
-  45299: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      c: () => xs,
-      d: () => os,
-      e: () => Us
+  42243: (rr, Wr, or) => {
+    or.d(Wr, {
+      d: () => Sr,
+      h: () => Rr,
+      i: () => Xr
     });
-    var us = Gs(43068),
-      ns = Gs(2314),
-      cs = Gs(1496),
-      Es = Gs(45108),
-      Ks = Gs(45112),
-      bs = Gs(45123);
-    const os = new us.b;
-    let Zs = {};
-
-    function Us(ss) {
-      return Zs[ss]
-    }
-    const Ps = new cs.c;
-
-    function xs(ss) {
-      return Ps.add(ss)
-    }
-
-    function qs(ss) {
-      Ps.callEach(ss, "a roster listener")
-    }(0, bs.o)(Es.V, (ss => {
-      const ws = (0, Ks.f)(Es.V, ss);
-      if (void 0 === ws) return;
-      const Gs = ws.dc.some((ss => {
-          let {
-            sE: ws,
-            wE: Gs
-          } = ss;
-          return null !== Gs && os.has(ws) && os.getName(ws) !== Gs
-        })),
-        {
-          added: us,
-          removed: cs,
-          settingChanges: bs
-        } = os.apply(ws),
-        Zs = new Set;
-      for (const ns of bs)
-        for (const ss in ns.settings) Zs.add(ss);
-      const Us = Gs || us.length > 0 || cs.length > 0;
-      (Us || Zs.has("hideNameSeed")) && function() {
-        const ss = new Map;
-        for (const ws of os.ids()) {
-          const Gs = os.getName(ws),
-            us = os.getSetting(ws, "hideNameSeed");
-          void 0 !== Gs && void 0 !== us && null !== us && ss.set(Gs, us)
-        }
-        ns.b.replaceAll(ss)
-      }(), qs({
-        kind: "roster",
-        members: Us,
-        settings: Zs
-      })
-    })), (0, bs.o)(Es.M, (ss => {
-      const ws = (0, Ks.f)(Es.M, ss);
-      if (void 0 !== ws) {
-        for (const {
-            Yu: ss,
-            au: Gs,
-            fu: us
-          }
-          of ws) Zs[ss] = {
-          ...Zs[ss],
-          [Gs]: us
-        };
-        qs({
-          kind: "cosmetics",
-          updates: ws
-        })
-      }
-    })), (0, bs.i)((() => {
-      os.clear(), Zs = {}, ns.b.clear(), qs({
-        kind: "reset",
-        resume: !1
-      })
-    })), (0, bs.l)((() => {
-      os.clear(), qs({
-        kind: "reset",
-        resume: !0
-      })
-    }))
-  },
-  43068: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      b: () => us
-    });
-    class us {
+    var mr = or(2330),
+      xr = or(1435),
+      Vr = or(41947),
+      Zr = or(41956),
+      dr = or(41967);
+    const Rr = new class {
       constructor() {
         this.members = new Map
       }
-      apply(ss) {
-        const ws = {
+      apply(rr) {
+        const Wr = {
           added: [],
           removed: [],
           settingChanges: []
         };
-        for (const us of ss.dc) {
-          let ss = this.members.get(us.sE);
-          if (ss || (ss = {
+        for (const mr of rr.sV) {
+          let rr = this.members.get(mr.yV);
+          if (rr || (rr = {
               name: null,
               settings: {}
-            }, this.members.set(us.sE, ss), ws.added.push(us.sE)), null !== us.wE && (ss.name = us.wE), null !== us.GE || us.uE.length > 0) {
-            const Gs = null === us.GE ? {} : JSON.parse(us.GE);
-            Object.assign(ss.settings, Gs);
-            for (const ws of us.uE) delete ss.settings[ws], Gs[ws] = void 0;
-            ws.settingChanges.push({
-              playerId: us.sE,
-              settings: Gs
+            }, this.members.set(mr.yV, rr), Wr.added.push(mr.yV)), null !== mr.iV && (rr.name = mr.iV), null !== mr.PV || mr.jV.length > 0) {
+            const or = null === mr.PV ? {} : JSON.parse(mr.PV);
+            Object.assign(rr.settings, or);
+            for (const Wr of mr.jV) delete rr.settings[Wr], or[Wr] = void 0;
+            Wr.settingChanges.push({
+              playerId: mr.yV,
+              settings: or
             })
           }
         }
-        for (const us of ss.nE) {
-          const ss = this.members.get(us);
-          var Gs;
-          if (ss) this.members.delete(us), ws.removed.push({
-            playerId: us,
-            name: null !== (Gs = ss.name) && void 0 !== Gs ? Gs : void 0
+        for (const mr of rr.rZ) {
+          const rr = this.members.get(mr);
+          var or;
+          if (rr) this.members.delete(mr), Wr.removed.push({
+            playerId: mr,
+            name: null !== (or = rr.name) && void 0 !== or ? or : void 0
           })
         }
-        return ws
+        return Wr
       }
-      has(ss) {
-        return this.members.has(ss)
+      has(rr) {
+        return this.members.has(rr)
       }
       ids() {
         return [...this.members.keys()]
       }
-      getName(ss) {
-        var ws, Gs;
-        return null !== (ws = null === (Gs = this.members.get(ss)) || void 0 === Gs ? void 0 : Gs.name) && void 0 !== ws ? ws : void 0
+      getName(rr) {
+        var Wr, or;
+        return null !== (Wr = null === (or = this.members.get(rr)) || void 0 === or ? void 0 : or.name) && void 0 !== Wr ? Wr : void 0
       }
-      getSettings(ss) {
-        var ws;
-        return null === (ws = this.members.get(ss)) || void 0 === ws ? void 0 : ws.settings
+      getSettings(rr) {
+        var Wr;
+        return null === (Wr = this.members.get(rr)) || void 0 === Wr ? void 0 : Wr.settings
       }
-      getSetting(ss, ws) {
-        var Gs;
-        return null === (Gs = this.members.get(ss)) || void 0 === Gs ? void 0 : Gs.settings[ws]
+      getSetting(rr, Wr) {
+        var or;
+        return null === (or = this.members.get(rr)) || void 0 === or ? void 0 : or.settings[Wr]
       }
       clear() {
         this.members.clear()
       }
+    };
+    let gr = {};
+
+    function Xr(rr) {
+      return gr[rr]
     }
+    const nr = new xr.e;
+
+    function Sr(rr) {
+      return nr.add(rr)
+    }
+
+    function Er(rr) {
+      nr.callEach(rr, "a roster listener")
+    }(0, dr.m)(Vr.gb, (rr => {
+      const Wr = (0, Zr.d)(Vr.gb, rr);
+      if (void 0 === Wr) return;
+      const or = Wr.sV.some((rr => {
+          let {
+            yV: Wr,
+            iV: or
+          } = rr;
+          return null !== or && Rr.has(Wr) && Rr.getName(Wr) !== or
+        })),
+        {
+          added: xr,
+          removed: dr,
+          settingChanges: gr
+        } = Rr.apply(Wr),
+        Xr = new Set;
+      for (const mr of gr)
+        for (const rr in mr.settings) Xr.add(rr);
+      const nr = or || xr.length > 0 || dr.length > 0;
+      (nr || Xr.has("hideNameSeed")) && function() {
+        const rr = new Map;
+        for (const Wr of Rr.ids()) {
+          const or = Rr.getName(Wr),
+            mr = Rr.getSetting(Wr, "hideNameSeed");
+          void 0 !== or && void 0 !== mr && null !== mr && rr.set(or, mr)
+        }
+        mr.c.replaceAll(rr)
+      }(), Er({
+        kind: "roster",
+        members: nr,
+        settings: Xr
+      })
+    })), (0, dr.m)(Vr.S, (rr => {
+      const Wr = (0, Zr.d)(Vr.S, rr);
+      if (void 0 !== Wr) {
+        for (const {
+            wV: rr,
+            OV: or,
+            kV: mr
+          }
+          of Wr) gr[rr] = {
+          ...gr[rr],
+          [or]: mr
+        };
+        Er({
+          kind: "cosmetics",
+          updates: Wr
+        })
+      }
+    })), (0, dr.f)((() => {
+      Rr.clear(), gr = {}, mr.c.clear(), Er({
+        kind: "reset",
+        resume: !1
+      })
+    })), (0, dr.i)((() => {
+      Rr.clear(), Er({
+        kind: "reset",
+        resume: !0
+      })
+    }))
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const rr in modules) Object.freeze(modules[rr]);

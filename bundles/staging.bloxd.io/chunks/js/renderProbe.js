@@ -1,17 +1,17 @@
-export const id = 65;
-export const ids = [65];
+export const id = 66;
+export const ids = [66];
 export const modules = {
-  58468: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      startRenderProbe: () => Us
+  54241: (rr, Wr, or) => {
+    or.d(Wr, {
+      startRenderProbe: () => nr
     });
-    var us = Gs(710),
-      ns = Gs(6140),
-      cs = Gs(2745),
-      Es = Gs(6319);
-    const Ks = 1e3,
-      bs = 36e5,
-      os = [{
+    var mr = or(705),
+      xr = or(6169),
+      Vr = or(2763),
+      Zr = or(6254);
+    const dr = 1e3,
+      Rr = 36e5,
+      gr = [{
         field: "decodeProbe",
         name: "decode probe"
       }, {
@@ -19,32 +19,32 @@ export const modules = {
         name: "particle probe"
       }];
 
-    function Zs(ss, ws, Gs) {
-      var ns, cs;
-      return `${ss}; ${Gs?`os ${Gs.os}, gpu ${null!==(ns=Gs.gpuFamily)&&void 0!==ns?ns:"unknown"} ${null!==(cs=Gs.gpuModel)&&void 0!==cs?cs:"unknown"}`:"device unknown"}, version ${us.e}; ${ws}`
+    function Xr(rr, Wr, or) {
+      var xr, Vr;
+      return `${rr}; ${or?`os ${or.os}, gpu ${null!==(xr=or.gpuFamily)&&void 0!==xr?xr:"unknown"} ${null!==(Vr=or.gpuModel)&&void 0!==Vr?Vr:"unknown"}`:"device unknown"}, version ${mr.b}; ${Wr}`
     }
 
-    function Us(ss) {
-      var ws;
-      const Gs = null !== (ws = null === ss || void 0 === ss ? void 0 : ss.backend) && void 0 !== ws ? ws : "none";
-      if ("webgl" !== Gs) {
-        const ss = (0, Es.f)();
+    function nr(rr) {
+      var Wr;
+      const or = null !== (Wr = null === rr || void 0 === rr ? void 0 : rr.backend) && void 0 !== Wr ? Wr : "none";
+      if ("webgl" !== or) {
+        const rr = (0, Zr.e)();
         for (const {
-            field: ws
+            field: Wr
           }
-          of os) delete ss[ws];
-        return void(0, cs.l)("renderprobe", `decode and particle probes not run: the renderer is ${Gs}, and they read WebGL2's draws`)
+          of gr) delete rr[Wr];
+        return void(0, Vr.k)("renderprobe", `decode and particle probes not run: the renderer is ${or}, and they read WebGL2's draws`)
       }
-      const us = (0, Es.f)();
+      const mr = (0, Zr.e)();
       for (const {
-          field: Us,
-          name: Ps
+          field: nr,
+          name: Sr
         }
-        of os)(0, Es.g)(us, Us, ["1", "pending"], bs, Ks).then((ss => {
-        void 0 !== ss && (0, cs.l)("renderprobe", Zs(Ps, ss, (0, ns.e)(!1)))
+        of gr)(0, Zr.h)(mr, nr, ["1", "pending"], Rr, dr).then((rr => {
+        void 0 !== rr && (0, Vr.k)("renderprobe", Xr(Sr, rr, (0, xr.c)(!1)))
       }))
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const rr in modules) Object.freeze(modules[rr]);

@@ -1,66 +1,39 @@
 export const id = 247;
 export const ids = [247];
 export const modules = {
-  37145: (ss, ws, Gs) => {
-    Gs.r(ws), Gs.d(ws, {
-      ALL_DEV_TOOLS: () => Es,
-      coreDevTools: () => os,
-      devTools: () => bs
+  37161: (rr, Wr, or) => {
+    or.r(Wr), or.d(Wr, {
+      CAPPED_COUNTS_VISIT_CAP: () => Vr,
+      reportCappedWasmFailure: () => Rr,
+      reportUncappedWasmFailure: () => dr,
+      reportWasmCrash: () => xr,
+      reportWasmFailure: () => Zr
     });
-    var us = Gs(987),
-      ns = Gs(1505),
-      cs = Gs(37154);
-    const Es = new Set(["sceneDownload", "ambientLight", "weaponRaycasts", "chunkBorders"]);
-    async function Ks() {
-      const {
-        noaDevTools: ss
-      } = await Gs.e(309).then((() => Gs(45495)));
-      return ss
+    var mr = or(2136);
+
+    function xr(rr) {
+      (0, mr.reportClientError)("wasm_load", rr.message, rr.code)
     }
-    const bs = new class {
-        constructor() {
-          this.loadHost = Ks, this.tools = Es
-        }
-        setHost(ss) {
-          this.tools = null === ss ? Es : ss.tools, this.loadHost = null === ss ? Ks : async () => ss
-        }
-        supports(ss) {
-          return this.tools.has(ss)
-        }
-        async downloadScene(ss, ws) {
-          const Gs = await this.loadHost();
-          await Gs.downloadScene(ss, ws)
-        }
-        async setAmbientLightIntensity(ss) {
-          const ws = await this.loadHost();
-          await ws.setAmbientLightIntensity(ss)
-        }
-        async capturePhoto(ss, ws, Gs) {
-          return (await this.loadHost()).capturePhoto(ss, ws, Gs)
-        }
-        async snapshotNextFrame() {
-          return (await this.loadHost()).snapshotNextFrame()
-        }
-      },
-      os = {
-        tools: cs.c,
-        downloadScene: async () => {
-          throw new Error("This client can't download the scene")
-        },
-        setAmbientLightIntensity: async () => {
-          throw new Error("This client can't set the ambient light")
-        },
-        capturePhoto: async () => {
-          throw new Error("No game is drawing yet")
-        },
-        snapshotNextFrame: async () => {
-          throw new Error("No game is drawing yet")
-        }
-      };
-    us.B && bs.setHost(os), (0, ns.Z)((() => {
-      bs.setHost(os)
-    }))
+    const Vr = mr.MAX_ERRORS_PER_VISIT - 4;
+
+    function Zr(rr, Wr, or, xr) {
+      (0, mr.reportClientError)(rr, Wr, or, !1, mr.MAX_ERRORS_PER_VISIT, {
+        context: xr
+      })
+    }
+
+    function dr(rr, Wr, or, xr) {
+      (0, mr.reportClientError)(rr, Wr, or, !1, 1 / 0, {
+        context: xr
+      })
+    }
+
+    function Rr(rr, Wr, or, xr) {
+      (0, mr.reportClientError)(rr, Wr, or, !1, Vr, {
+        context: xr
+      })
+    }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const rr in modules) Object.freeze(modules[rr]);

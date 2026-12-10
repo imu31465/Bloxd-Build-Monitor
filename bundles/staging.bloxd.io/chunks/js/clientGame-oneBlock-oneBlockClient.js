@@ -1,348 +1,377 @@
-export const id = 27;
-export const ids = [27];
+export const id = 28;
+export const ids = [28];
 export const modules = {
-  37527: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      d: () => bs,
-      g: () => os,
-      i: () => Zs,
-      l: () => Us,
-      p: () => Ps,
-      q: () => Cs
+  37595: (rr, Wr, or) => {
+    or.d(Wr, {
+      A: () => Lr,
+      E: () => Sr,
+      G: () => ar,
+      e: () => Dr,
+      h: () => zr,
+      k: () => Nr,
+      o: () => Ur,
+      p: () => Rr,
+      q: () => gr,
+      r: () => Xr,
+      u: () => nr,
+      x: () => pr,
+      z: () => Kr
     });
-    var us = Gs(67),
-      ns = Gs(4504),
-      cs = Gs(4020),
-      Es = Gs(25),
-      Ks = Gs(5979);
-    const bs = 8,
-      os = "InGameHeaderContainer",
-      Zs = "TopRightElements",
-      Us = "TopRightAlerts";
+    var mr = or(68),
+      xr = or(4571),
+      Vr = or(4074),
+      Zr = or(25),
+      dr = or(5974);
+    const Rr = 8,
+      gr = "InGameHeaderContainer",
+      Xr = "TopRightElements",
+      nr = "TopRightAlerts";
 
-    function Ps(ss) {
-      const [ws] = (0, ns.e)(), [Gs, cs] = (0, us.useState)(!1);
-      return (0, us.useLayoutEffect)((() => {
-        if (!ss) return;
-        const ws = document.querySelector(`.${os}`),
-          Gs = document.querySelector(`.${Zs}`),
-          us = () => {
-            const us = ss.getBoundingClientRect(),
-              ns = ws ? ws.getBoundingClientRect().right : 0,
-              Es = Gs ? Gs.getBoundingClientRect().left : window.innerWidth,
-              Ks = us.left < ns + bs,
-              os = us.right > Es - bs;
-            cs(Ks || os)
+    function Sr(rr) {
+      const [Wr] = (0, xr.e)(), [or, Vr] = (0, mr.useState)(!1);
+      return (0, mr.useLayoutEffect)((() => {
+        if (!rr) return;
+        const Wr = document.querySelector(`.${gr}`),
+          or = document.querySelector(`.${Xr}`),
+          mr = () => {
+            const mr = rr.getBoundingClientRect(),
+              xr = Wr ? Wr.getBoundingClientRect().right : 0,
+              Zr = or ? or.getBoundingClientRect().left : window.innerWidth,
+              dr = mr.left < xr + Rr,
+              gr = mr.right > Zr - Rr;
+            Vr(dr || gr)
           };
-        us();
-        const ns = new ResizeObserver(us);
-        return ns.observe(ss), ws && ns.observe(ws), Gs && ns.observe(Gs), () => {
-          ns.disconnect()
+        mr();
+        const xr = new ResizeObserver(mr);
+        return xr.observe(rr), Wr && xr.observe(Wr), or && xr.observe(or), () => {
+          xr.disconnect()
         }
-      }), [ss, ws]), Gs
+      }), [rr, Wr]), or
     }
-    const xs = `.InGameUi .${os}`,
-      qs = [xs, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      ks = `.InGameUi .${Zs}`,
-      Qs = `${ks} .${Ks.b}`,
-      Ms = 1e3,
-      ls = {
-        top: null,
-        bottom: null,
-        belowToasts: null
-      };
+    const Er = `.InGameUi .${gr}`,
+      Br = [Er, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      Nr = `.InGameUi .${Xr}`,
+      Ur = `${Nr} .${dr.c}`,
+      zr = "cornerPushed",
+      Dr = 1e3;
 
-    function Cs(ss) {
-      let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ss,
-        Gs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        ns = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const [Ks, os] = (0, us.useState)(ls), Zs = (0, us.useRef)(null);
-      return (0, us.useLayoutEffect)((() => {
-        if (!ss) return;
-        const us = new ResizeObserver((() => {
-          ms()
+    function pr(rr, Wr, or) {
+      for (const mr of or) Wr.includes(mr) || rr.observe(mr);
+      for (const mr of Wr) or.includes(mr) || rr.unobserve(mr);
+      return or
+    }
+
+    function Kr(rr, Wr) {
+      return lr(rr).some((rr => Qr(rr, Wr)))
+    }
+
+    function Lr(rr, Wr) {
+      return lr(rr).some((rr => {
+        var or;
+        return rr.getBoundingClientRect().bottom > Wr.top && 0 !== (null === (or = rr.closest(`.${dr.h}-exit`)) || void 0 === or ? void 0 : or.getBoundingClientRect().height) && Qr(rr, Wr)
+      }))
+    }
+
+    function lr(rr) {
+      return Array.from(rr.querySelectorAll(`:scope > .${dr.h} .NotificationToast`))
+    }
+
+    function Qr(rr, Wr) {
+      const or = rr.getBoundingClientRect(),
+        mr = new DOMMatrixReadOnly(getComputedStyle(rr).transform).m41;
+      return or.width > 0 && Wr.left < or.right - mr + Rr && Wr.right > or.left - mr - Rr
+    }
+    const Fr = {
+      top: null,
+      bottom: null,
+      belowToasts: null
+    };
+
+    function ar(rr) {
+      let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : rr,
+        or = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        xr = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const [dr, gr] = (0, mr.useState)(Fr), Xr = (0, mr.useRef)(null);
+      return (0, mr.useLayoutEffect)((() => {
+        if (!rr) return;
+        const mr = new ResizeObserver((() => {
+          lr()
         }));
-        us.observe(ss), ws && ws !== ss && us.observe(ws);
-        let Ks = [],
-          Ps = null;
+        mr.observe(rr), Wr && Wr !== rr && mr.observe(Wr);
+        let dr = [],
+          Sr = null;
 
-        function ls(ss, ws, Gs) {
-          os((us => us.top === ss && us.bottom === ws && us.belowToasts === Gs ? us : {
-            top: ss,
-            bottom: ws,
-            belowToasts: Gs
+        function zr(rr, Wr, or) {
+          gr((mr => mr.top === rr && mr.bottom === Wr && mr.belowToasts === or ? mr : {
+            top: rr,
+            bottom: Wr,
+            belowToasts: or
           }))
         }
 
-        function Cs(ss) {
-          var Gs, us;
-          const ns = null !== (Gs = null === ws || void 0 === ws || null === (us = ws.offsetParent) || void 0 === us ? void 0 : us.getBoundingClientRect().top) && void 0 !== Gs ? Gs : 0;
-          return Math.ceil(ss + bs / 2) - Math.round(ns)
+        function Lr(rr) {
+          var or, mr;
+          const xr = null !== (or = null === Wr || void 0 === Wr || null === (mr = Wr.offsetParent) || void 0 === mr ? void 0 : mr.getBoundingClientRect().top) && void 0 !== or ? or : 0;
+          return Math.ceil(rr + Rr / 2) - Math.round(xr)
         }
 
-        function ms() {
-          var ws;
-          const cs = ss.getBoundingClientRect(),
-            Es = Math.ceil(cs.bottom),
-            os = function() {
-              var ss, ws;
-              const Gs = qs.map((ss => document.querySelector(ss))).filter((ss => null !== ss));
-              Ps = ns ? document.querySelector(Qs) : null;
-              const cs = null === (ss = Ps) || void 0 === ss ? void 0 : ss.closest(ks),
-                Es = null === (ws = Ps) || void 0 === ws ? void 0 : ws.closest(`.${Us}`),
-                bs = Ps && cs && Es ? [...Gs, Ps, cs, Es] : Gs;
-              for (const ns of bs) Ks.includes(ns) || us.observe(ns);
-              for (const ns of Ks) bs.includes(ns) || us.unobserve(ns);
-              return Ks = bs, Gs
+        function lr() {
+          var Wr;
+          const Vr = rr.getBoundingClientRect(),
+            Zr = Math.ceil(Vr.bottom),
+            gr = function() {
+              var rr, Wr;
+              const or = Br.map((rr => document.querySelector(rr))).filter((rr => null !== rr));
+              Sr = xr ? document.querySelector(Ur) : null;
+              const Vr = null === (rr = Sr) || void 0 === rr ? void 0 : rr.closest(Nr),
+                Zr = null === (Wr = Sr) || void 0 === Wr ? void 0 : Wr.closest(`.${nr}`);
+              return dr = pr(mr, dr, Sr && Vr && Zr ? [...or, Sr, Vr, Zr] : or), or
             }(),
-            Zs = function(ss) {
-              if (!Ps) return null;
-              const ws = Ps.getBoundingClientRect();
-              return ws.height <= 0 ? null : Array.from(Ps.querySelectorAll(".NotificationToast")).some((ws => {
-                const Gs = ws.getBoundingClientRect();
-                return Gs.width > 0 && ss.left < Gs.right + bs && ss.right > Gs.left - bs
-              })) ? Cs(ws.bottom) : null
-            }(cs),
-            Ms = os.filter((ss => {
-              const ws = ss.getBoundingClientRect();
-              return ws.width > 0 && ws.height > 0 && cs.left < ws.right + bs && cs.right > ws.left - bs
+            Xr = function(rr) {
+              if (!Sr) return null;
+              const Wr = Sr.getBoundingClientRect();
+              return Wr.height <= 0 ? null : Kr(Sr, rr) ? Lr(Wr.bottom) : null
+            }(Vr),
+            Dr = gr.filter((rr => {
+              const Wr = rr.getBoundingClientRect();
+              return Wr.width > 0 && Wr.height > 0 && Vr.left < Wr.right + Rr && Vr.right > Wr.left - Rr
             }));
-          if (0 === Ms.length && !Gs) return void ls(null, Es, Zs);
-          const ms = os.find((ss => ss.matches(xs)));
-          ls(Cs(Math.max(null !== (ws = null === ms || void 0 === ms ? void 0 : ms.getBoundingClientRect().bottom) && void 0 !== ws ? ws : 0, ...Ms.map((ss => ss.getBoundingClientRect().bottom)))), Es, Zs)
+          if (0 === Dr.length && !or) return void zr(null, Zr, Xr);
+          const lr = gr.find((rr => rr.matches(Er)));
+          zr(Lr(Math.max(null !== (Wr = null === lr || void 0 === lr ? void 0 : lr.getBoundingClientRect().bottom) && void 0 !== Wr ? Wr : 0, ...Dr.map((rr => rr.getBoundingClientRect().bottom)))), Zr, Xr)
         }
-        Zs.current = ms;
-        const gs = setInterval(ms, Ms);
-        ms(), window.addEventListener("resize", ms);
-        const rs = (0, Es.n)(cs.f, ms);
+        Xr.current = lr;
+        const Qr = setInterval(lr, Dr);
+        lr(), window.addEventListener("resize", lr);
+        const Fr = (0, Zr.m)(Vr.c, lr);
         return () => {
-          Zs.current = null, us.disconnect(), clearInterval(gs), window.removeEventListener("resize", ms), rs()
+          Xr.current = null, mr.disconnect(), clearInterval(Qr), window.removeEventListener("resize", lr), Fr()
         }
-      }), [ss, ws, Gs, ns]), (0, us.useLayoutEffect)((() => {
-        var ss;
-        null === (ss = Zs.current) || void 0 === ss || ss.call(Zs)
-      }), [Ks.top, Ks.belowToasts]), Ks
+      }), [rr, Wr, or, xr]), (0, mr.useLayoutEffect)((() => {
+        var rr;
+        null === (rr = Xr.current) || void 0 === rr || rr.call(Xr)
+      }), [dr.top, dr.belowToasts]), dr
     }
   },
-  42505: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      b: () => bs,
-      c: () => Es,
-      g: () => Ks,
-      k: () => os,
-      n: () => Us,
-      o: () => Ps,
-      r: () => Zs
+  63902: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Rr,
+      d: () => Zr,
+      e: () => dr,
+      f: () => gr,
+      h: () => nr,
+      j: () => Sr,
+      m: () => Xr
     });
-    const us = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
-      ns = [0, 1, 2, 0, 2, 3],
-      cs = [4, 5];
+    const mr = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
+      xr = [0, 1, 2, 0, 2, 3],
+      Vr = [4, 5];
 
-    function Es(ss, ws, Gs, us, ns) {
-      for (let Es = 0; Es < 6; Es++) cs.includes(Es) === ns && xs(ss, ws, Gs, us, Es)
+    function Zr(rr, Wr, or, mr, xr) {
+      for (let Zr = 0; Zr < 6; Zr++) Vr.includes(Zr) === xr && Er(rr, Wr, or, mr, Zr)
     }
 
-    function Ks(ss, ws, Gs, us) {
-      for (let ns = 0; ns < 6; ns++) xs(ss, ws, Gs, us, ns)
+    function dr(rr, Wr, or, mr) {
+      for (let xr = 0; xr < 6; xr++) Er(rr, Wr, or, mr, xr)
     }
 
-    function bs(ss, ws, Gs, us, ns) {
-      for (let cs = 0; cs < 3; cs++) {
-        const [Es, bs] = [(cs + 1) % 3, (cs + 2) % 3];
-        for (const os of [-1, 1])
-          for (const Zs of [-1, 1]) {
-            const Us = [Gs[0], Gs[1], Gs[2]];
-            Us[Es] += os * us[Es] / 2, Us[bs] += Zs * us[bs] / 2;
-            const Ps = [ns, ns, ns];
-            Ps[cs] = us[cs] + ns, Ks(ss, ws, Us, Ps)
+    function Rr(rr, Wr, or, mr, xr) {
+      for (let Vr = 0; Vr < 3; Vr++) {
+        const [Zr, Rr] = [(Vr + 1) % 3, (Vr + 2) % 3];
+        for (const gr of [-1, 1])
+          for (const Xr of [-1, 1]) {
+            const nr = [or[0], or[1], or[2]];
+            nr[Zr] += gr * mr[Zr] / 2, nr[Rr] += Xr * mr[Rr] / 2;
+            const Sr = [xr, xr, xr];
+            Sr[Vr] = mr[Vr] + xr, dr(rr, Wr, nr, Sr)
           }
       }
     }
 
-    function os(ss, ws, Gs, cs, Es) {
-      for (let Ks = 0; Ks < 6; Ks++)
-        for (const bs of [0, 1]) {
-          const [os, Zs, Us] = [bs + 2, bs + 1, (bs + 3) % 4], Ps = ss.length / 3;
-          for (const [ws, ns] of [
-              [bs, Zs],
-              [os, Zs],
-              [os, Us],
-              [bs, Us]
+    function gr(rr, Wr, or, Vr, Zr) {
+      for (let dr = 0; dr < 6; dr++)
+        for (const Rr of [0, 1]) {
+          const [gr, Xr, nr] = [Rr + 2, Rr + 1, (Rr + 3) % 4], Sr = rr.length / 3;
+          for (const [Wr, xr] of [
+              [Rr, Xr],
+              [gr, Xr],
+              [gr, nr],
+              [Rr, nr]
             ])
-            for (let bs = 0; bs < 3; bs++) {
-              const os = us[3 * (4 * Ks + ws) + bs],
-                Zs = us[3 * (4 * Ks + ns) + bs];
-              ss.push((os + (Zs - os) * Es) * cs / 2 + Gs[bs])
+            for (let Rr = 0; Rr < 3; Rr++) {
+              const gr = mr[3 * (4 * dr + Wr) + Rr],
+                Xr = mr[3 * (4 * dr + xr) + Rr];
+              rr.push((gr + (Xr - gr) * Zr) * Vr / 2 + or[Rr])
             }
-          for (const ss of ns) ws.push(Ps + ss)
+          for (const rr of xr) Wr.push(Sr + rr)
         }
     }
 
-    function Zs(ss, ws, Gs) {
-      const us = [ws[0] - ss[0], ws[1] - ss[1], ws[2] - ss[2]],
-        ns = [(ss[0] + ws[0]) / 2, (ss[1] + ws[1]) / 2, (ss[2] + ws[2]) / 2],
-        cs = [];
-      for (let Es = 0; Es < 3; Es++) {
-        const Ks = (Es + 1) % 3,
-          bs = (Es + 2) % 3;
-        for (const os of [ss[Ks], ws[Ks]])
-          for (const Zs of [ss[bs], ws[bs]]) {
-            const ss = [0, 0, 0],
-              ws = [Gs, Gs, Gs];
-            ss[Es] = ns[Es], ws[Es] = us[Es] + Gs, ss[Ks] = os, ss[bs] = Zs, cs.push([ss, ws])
+    function Xr(rr, Wr, or) {
+      const mr = [Wr[0] - rr[0], Wr[1] - rr[1], Wr[2] - rr[2]],
+        xr = [(rr[0] + Wr[0]) / 2, (rr[1] + Wr[1]) / 2, (rr[2] + Wr[2]) / 2],
+        Vr = [];
+      for (let Zr = 0; Zr < 3; Zr++) {
+        const dr = (Zr + 1) % 3,
+          Rr = (Zr + 2) % 3;
+        for (const gr of [rr[dr], Wr[dr]])
+          for (const Xr of [rr[Rr], Wr[Rr]]) {
+            const rr = [0, 0, 0],
+              Wr = [or, or, or];
+            rr[Zr] = xr[Zr], Wr[Zr] = mr[Zr] + or, rr[dr] = gr, rr[Rr] = Xr, Vr.push([rr, Wr])
           }
       }
-      return cs
+      return Vr
     }
 
-    function Us(ss, ws, Gs) {
-      const us = ws[0][0],
-        ns = [],
-        cs = [];
-      for (const [Es, bs] of ws) Ks(ns, cs, [Es[0] - us[0], Es[1] - us[1], Es[2] - us[2]], bs);
-      return ss.createGameMesh({
-        positions: ns,
-        indices: cs
-      }, Gs, us)
+    function nr(rr, Wr, or) {
+      const mr = Wr[0][0],
+        xr = [],
+        Vr = [];
+      for (const [Zr, Rr] of Wr) dr(xr, Vr, [Zr[0] - mr[0], Zr[1] - mr[1], Zr[2] - mr[2]], Rr);
+      return rr.createGameMesh({
+        positions: xr,
+        indices: Vr
+      }, or, mr)
     }
 
-    function Ps(ss, ws, Gs, us) {
-      const ns = [],
-        cs = [];
-      for (const [Es, bs, os, Zs, Us, Ps] of ws) Ks(ns, cs, [Zs + .5, Us + .5, Ps + .5], [Es, bs, os]);
-      return ss.createGameMesh({
-        positions: ns,
-        indices: cs
-      }, Gs, us)
+    function Sr(rr, Wr, or, mr) {
+      const xr = [],
+        Vr = [];
+      for (const [Zr, Rr, gr, Xr, nr, Sr] of Wr) dr(xr, Vr, [Xr + .5, nr + .5, Sr + .5], [Zr, Rr, gr]);
+      return rr.createGameMesh({
+        positions: xr,
+        indices: Vr
+      }, or, mr)
     }
 
-    function xs(ss, ws, Gs, cs, Es) {
-      let [Ks, bs, os] = Gs, [Zs, Us, Ps] = cs;
-      const xs = ss.length / 3;
-      for (let ns = 4 * Es; ns < 4 * Es + 4; ns++) ss.push(us[3 * ns] * Zs / 2 + Ks, us[3 * ns + 1] * Us / 2 + bs, us[3 * ns + 2] * Ps / 2 + os);
-      for (const us of ns) ws.push(xs + us)
+    function Er(rr, Wr, or, Vr, Zr) {
+      let [dr, Rr, gr] = or, [Xr, nr, Sr] = Vr;
+      const Er = rr.length / 3;
+      for (let xr = 4 * Zr; xr < 4 * Zr + 4; xr++) rr.push(mr[3 * xr] * Xr / 2 + dr, mr[3 * xr + 1] * nr / 2 + Rr, mr[3 * xr + 2] * Sr / 2 + gr);
+      for (const mr of xr) Wr.push(Er + mr)
     }
   },
-  43700: (ss, ws, Gs) => {
-    Gs.r(ws), Gs.d(ws, {
-      default: () => Ss
+  64431: (rr, Wr, or) => {
+    or.r(Wr), or.d(Wr, {
+      default: () => br
     });
-    var us = Gs(67),
-      ns = Gs(3925),
-      cs = Gs(43706);
-    const Es = [1, .62, .05],
-      Ks = [.35, .45, .55, .65, .55, .45].map((ss => ({
+    var mr = or(68),
+      xr = or(3976),
+      Vr = or(64437);
+    const Zr = [1, .62, .05],
+      dr = [.35, .45, .55, .65, .55, .45].map((rr => ({
         size: .85,
-        alpha: ss,
+        alpha: rr,
         crossed: !1
       })));
-    class bs {
-      constructor(ss) {
-        this.api = ss, this.cells = [], this.meshes = void 0, this.pulseMs = 0, this.shown = "", this.meshes = new cs.m(ss)
+    class Rr {
+      constructor(rr) {
+        this.api = rr, this.cells = [], this.meshes = void 0, this.pulseMs = 0, this.shown = "", this.meshes = new Vr.l(rr)
       }
-      Wo(ss) {
-        this.cells = ss, this.shown = "", 0 === ss.length && this.meshes.dispose()
+      Tn(rr) {
+        this.cells = rr, this.shown = "", 0 === rr.length && this.meshes.dispose()
       }
-      afterRender(ss) {
+      afterRender(rr) {
         if (0 === this.cells.length) return;
-        this.pulseMs += ss;
-        const ws = Ks[Math.floor(this.pulseMs / 160) % Ks.length],
-          Gs = new cs.j,
-          us = [];
-        for (let cs = 0; cs < this.cells.length; cs += 3) {
-          const [ss, ns, Ks] = [this.cells[cs], this.cells[cs + 1], this.cells[cs + 2]];
-          this.api.isBlockInLoadedChunk(ss, ns, Ks) && 0 === this.api.getBlockId(ss, ns, Ks) && (Gs.add(ss, ns, Ks, Es, ws), us.push(ss, ns, Ks))
+        this.pulseMs += rr;
+        const Wr = dr[Math.floor(this.pulseMs / 160) % dr.length],
+          or = new Vr.k,
+          mr = [];
+        for (let Vr = 0; Vr < this.cells.length; Vr += 3) {
+          const [rr, xr, dr] = [this.cells[Vr], this.cells[Vr + 1], this.cells[Vr + 2]];
+          this.api.isBlockInLoadedChunk(rr, xr, dr) && 0 === this.api.getBlockId(rr, xr, dr) && (or.add(rr, xr, dr, Zr, Wr), mr.push(rr, xr, dr))
         }
-        const ns = `${Ks.indexOf(ws)}|${us.join(",")}`;
-        ns !== this.shown && (this.shown = ns, this.meshes.show(Gs.toArray()))
+        const xr = `${dr.indexOf(Wr)}|${mr.join(",")}`;
+        xr !== this.shown && (this.shown = xr, this.meshes.show(or.toArray()))
       }
       dispose() {
         this.meshes.dispose(), this.cells = []
       }
     }
-    var os = Gs(25),
-      Zs = Gs(42474);
-    const Us = "obQuestCardChanged",
-      Ps = "obBlockPop",
-      xs = "obPhaseParty";
-    class qs {
-      constructor(ss) {
-        this.getOneBlockPos = ss, this.card = ["none"], this.pointer = null, this.pending = null, this.holdTimeout = null
+    var gr = or(25),
+      Xr = or(64064);
+    const nr = "obQuestCardChanged",
+      Sr = "obBlockPop",
+      Er = "obPhaseParty";
+    class Br {
+      constructor(rr) {
+        this.getOneBlockPos = rr, this.card = ["none"], this.pointer = null, this.pending = null, this.holdTimeout = null
       }
       getCard() {
         return this.card
       }
-      receiveCard(ss) {
-        null === this.holdTimeout ? (this.card = ss, os.j.bo(Us, ss, !0), "task" === ss[0] && ss[4] && (this.holdTimeout = setTimeout((() => {
+      receiveCard(rr) {
+        null === this.holdTimeout ? (this.card = rr, gr.l.Un(nr, rr, !0), "task" === rr[0] && rr[4] && (this.holdTimeout = setTimeout((() => {
           this.holdTimeout = null;
-          const ss = this.pending;
-          this.pending = null, null !== ss && this.receiveCard(ss)
-        }), 1e3))) : this.pending = ss
+          const rr = this.pending;
+          this.pending = null, null !== rr && this.receiveCard(rr)
+        }), 1e3))) : this.pending = rr
       }
       dispose() {
         null !== this.holdTimeout && (clearTimeout(this.holdTimeout), this.holdTimeout = null), this.pending = null
       }
-      receivePop(ss) {
-        os.j.bo(Ps, ss, !0)
+      receivePop(rr) {
+        gr.l.Un(Sr, rr, !0)
       }
-      receiveParty(ss) {
-        os.j.bo(xs, ss, !0)
+      receiveParty(rr) {
+        gr.l.Un(Er, rr, !0)
       }
-      setPointer(ss) {
-        this.pointer = ss
+      setPointer(rr) {
+        this.pointer = rr
       }
-      afterRender(ss) {
-        const ws = this.pointer;
-        if (null === ws) return;
-        const Gs = this.getOneBlockPos(),
-          us = null === Gs ? null : ss.projectWorldPosToViewport([Gs[0] + .5, Gs[1] + 1.9, Gs[2] + .5]),
-          ns = null !== us && us.x >= 0 && us.x <= 100 && us.y >= 0 && us.y <= 100;
-        (0, Zs.e)(ws, !ns), ns && (0, Zs.c)(ws, Math.round(100 * us.x) / 100, Math.round(100 * us.y) / 100)
+      afterRender(rr) {
+        const Wr = this.pointer;
+        if (null === Wr) return;
+        const or = this.getOneBlockPos(),
+          mr = null === or ? null : rr.projectWorldPosToViewport([or[0] + .5, or[1] + 1.9, or[2] + .5]),
+          xr = null !== mr && mr.x >= 0 && mr.x <= 100 && mr.y >= 0 && mr.y <= 100;
+        (0, Xr.h)(Wr, !xr), xr && (0, Xr.d)(Wr, Math.round(100 * mr.x) / 100, Math.round(100 * mr.y) / 100)
       }
     }
-    var ks = Gs(2437),
-      Qs = Gs(1730),
-      Ms = Gs(1389),
-      ls = Gs(1481);
-    let Cs = 1;
+    var Nr = or(2439),
+      Ur = or(1725),
+      zr = or(1329),
+      Dr = or(1425);
+    let pr = 1;
 
-    function ms() {
-      const [ss, ws] = (0, us.useState)([]), [Gs, ns] = (0, us.useState)(null);
-      return (0, Qs.i)(Ps, (() => {
-        const ss = {
-          id: Cs++,
+    function Kr() {
+      const [rr, Wr] = (0, mr.useState)([]), [or, xr] = (0, mr.useState)(null);
+      return (0, Ur.e)(Sr, (() => {
+        const rr = {
+          id: pr++,
           driftRem: 6 * (Math.random() - .5)
         };
-        ws((ws => [...ws.slice(-4), ss])), setTimeout((() => {
-          ws((ws => ws.filter((ws => ws.id !== ss.id))))
+        Wr((Wr => [...Wr.slice(-4), rr])), setTimeout((() => {
+          Wr((Wr => Wr.filter((Wr => Wr.id !== rr.id))))
         }), 900)
-      })), (0, Qs.i)(xs, (ss => {
-        ns({
-          id: Cs++,
-          wire: ss
+      })), (0, Ur.e)(Er, (rr => {
+        xr({
+          id: pr++,
+          wire: rr
         })
-      })), (0, ls.jsxs)(ls.Fragment, {
-        children: [(0, ls.jsx)("div", {
+      })), (0, Dr.jsxs)(Dr.Fragment, {
+        children: [(0, Dr.jsx)("div", {
           className: "OBBlockPops",
-          children: ss.map((ss => (0, ls.jsx)("div", {
+          children: rr.map((rr => (0, Dr.jsx)("div", {
             className: "OBBlockPop",
             style: {
-              "--ob-pop-drift": `${ss.driftRem}rem`
+              "--ob-pop-drift": `${rr.driftRem}rem`
             },
-            children: (0, ls.jsx)("span", {
+            children: (0, Dr.jsx)("span", {
               className: "OBBlockPopPlus",
               children: "+1"
             })
-          }, ss.id)))
-        }), null !== Gs && (0, ls.jsx)(rs, {
-          wire: Gs.wire,
+          }, rr.id)))
+        }), null !== or && (0, Dr.jsx)(lr, {
+          wire: or.wire,
           onDone: () => {
-            ns((ss => (null === ss || void 0 === ss ? void 0 : ss.id) === Gs.id ? null : ss))
+            xr((rr => (null === rr || void 0 === rr ? void 0 : rr.id) === or.id ? null : rr))
           }
-        }, Gs.id)]
+        }, or.id)]
       })
     }
-    const gs = {
+    const Lr = {
       Forest: "oneblockGame:phaseForest",
       Plains: "oneblockGame:phasePlains",
       Hills: "oneblockGame:phaseHills",
@@ -364,74 +393,74 @@ export const modules = {
       Abyss: "oneblockGame:phaseAbyss"
     };
 
-    function rs(ss) {
+    function lr(rr) {
       let {
-        wire: ws,
-        onDone: Gs
-      } = ss;
+        wire: Wr,
+        onDone: or
+      } = rr;
       const {
-        t: ns
-      } = (0, Ms.B)(), [cs, Es, Ks, bs] = ws, os = Object.hasOwn(gs, cs) ? ns(gs[cs]) : cs, Zs = (0, us.useRef)(Gs);
-      return Zs.current = Gs, (0, us.useEffect)((() => {
-        const ss = setTimeout((() => {
-          Zs.current()
+        t: xr
+      } = (0, zr.v)(), [Vr, Zr, dr, Rr] = Wr, gr = Object.hasOwn(Lr, Vr) ? xr(Lr[Vr]) : Vr, Xr = (0, mr.useRef)(or);
+      return Xr.current = or, (0, mr.useEffect)((() => {
+        const rr = setTimeout((() => {
+          Xr.current()
         }), 5200);
         return () => {
-          clearTimeout(ss)
+          clearTimeout(rr)
         }
-      }), []), (0, ls.jsxs)("div", {
+      }), []), (0, Dr.jsxs)("div", {
         className: "OBPhaseParty",
         role: "status",
-        children: [(0, ls.jsx)("div", {
+        children: [(0, Dr.jsx)("div", {
           className: "OBPhasePartyConfetti",
           children: Array.from({
             length: 26
-          }, ((ss, ws) => (0, ls.jsx)("span", {
+          }, ((rr, Wr) => (0, Dr.jsx)("span", {
             style: {
-              "--ob-confetti-x": 37 * ws % 100 + "%",
-              "--ob-confetti-delay": ws % 7 * 90 + "ms",
-              "--ob-confetti-spin": "" + (ws % 2 === 0 ? 1 : -1)
+              "--ob-confetti-x": 37 * Wr % 100 + "%",
+              "--ob-confetti-delay": Wr % 7 * 90 + "ms",
+              "--ob-confetti-spin": "" + (Wr % 2 === 0 ? 1 : -1)
             }
-          }, ws)))
-        }), (0, ls.jsxs)("div", {
+          }, Wr)))
+        }), (0, Dr.jsxs)("div", {
           className: "OBPhasePartyPanel",
           style: {
-            "--ob-phase-colour": Es
+            "--ob-phase-colour": Zr
           },
-          children: [(0, ls.jsx)("div", {
+          children: [(0, Dr.jsx)("div", {
             className: "OBPhasePartyTitle",
-            children: ns("oneblockGame:obPartyUnlocked", {
-              phase: os
+            children: xr("oneblockGame:obPartyUnlocked", {
+              phase: gr
             })
-          }), Ks.length > 0 && (0, ls.jsxs)("div", {
+          }), dr.length > 0 && (0, Dr.jsxs)("div", {
             className: "OBPhasePartyNew",
-            children: [(0, ls.jsx)("span", {
+            children: [(0, Dr.jsx)("span", {
               className: "OBPhasePartyNewLabel",
-              children: ns("oneblockGame:obPartyNewBlocks")
-            }), Ks.map((ss => (0, ls.jsx)("span", {
+              children: xr("oneblockGame:obPartyNewBlocks")
+            }), dr.map((rr => (0, Dr.jsx)("span", {
               className: "OBPhasePartyBlock",
-              children: (0, ls.jsx)(ks.e, {
-                itemName: ss,
+              children: (0, Dr.jsx)(Nr.b, {
+                itemName: rr,
                 amount: 1
               })
-            }, ss)))]
-          }), bs && (0, ls.jsxs)("div", {
+            }, rr)))]
+          }), Rr && (0, Dr.jsxs)("div", {
             className: "OBPhasePartyGift",
-            children: [(0, ls.jsx)("span", {
+            children: [(0, Dr.jsx)("span", {
               className: "OBPhasePartyBlock",
-              children: (0, ls.jsx)(ks.e, {
+              children: (0, Dr.jsx)(Nr.b, {
                 itemName: "Chest",
                 amount: 1
               })
-            }), ns("oneblockGame:obPartyGift")]
+            }), xr("oneblockGame:obPartyGift")]
           })]
         })]
       })
     }
-    var Ds = Gs(1294),
-      ys = Gs.n(Ds),
-      Fs = Gs(37527);
-    const zs = {
+    var Qr = or(1247),
+      Fr = or.n(Qr),
+      ar = or(37595);
+    const Cr = {
       mine_1: {
         icon: "Wood Pickaxe",
         key: "oneblockGame:obCardMineFirst",
@@ -469,145 +498,145 @@ export const modules = {
       }
     };
 
-    function Os(ss) {
+    function Ar(rr) {
       let {
-        hud: ws
-      } = ss;
-      const Gs = (0, Qs.k)(Us, ws.getCard());
-      if ("none" === Gs[0] || void 0 === zs[Gs[1]]) return null;
-      const [, us, ns, cs, Es, Ks, bs, os, Zs, Ps] = Gs;
-      return (0, ls.jsxs)(ls.Fragment, {
-        children: [(0, ls.jsx)(Is, {
-          task: zs[us],
-          progress: ns,
-          goal: cs,
-          completed: Es,
-          mineFirst: Ks,
-          pickBlockKey: Ps,
-          plains: "reach_plains" === us ? null : {
-            blocksMined: bs,
-            plainsAt: os
+        hud: Wr
+      } = rr;
+      const or = (0, Ur.i)(nr, Wr.getCard());
+      if ("none" === or[0] || void 0 === Cr[or[1]]) return null;
+      const [, mr, xr, Vr, Zr, dr, Rr, gr, Xr, Sr] = or;
+      return (0, Dr.jsxs)(Dr.Fragment, {
+        children: [(0, Dr.jsx)(fr, {
+          task: Cr[mr],
+          progress: xr,
+          goal: Vr,
+          completed: Zr,
+          mineFirst: dr,
+          pickBlockKey: Sr,
+          plains: "reach_plains" === mr ? null : {
+            blocksMined: Rr,
+            plainsAt: gr
           },
-          touch: Zs
-        }, us), "mine_1" === us && 0 === ns && !Es && (0, ls.jsx)(Bs, {
-          hud: ws
+          touch: Xr
+        }, mr), "mine_1" === mr && 0 === xr && !Zr && (0, Dr.jsx)(Or, {
+          hud: Wr
         })]
       })
     }
 
-    function Is(ss) {
+    function fr(rr) {
       let {
-        task: ws,
-        progress: Gs,
-        goal: ns,
-        completed: cs,
-        mineFirst: Es,
-        pickBlockKey: Ks,
-        plains: bs,
-        touch: os
-      } = ss;
+        task: Wr,
+        progress: or,
+        goal: xr,
+        completed: Vr,
+        mineFirst: Zr,
+        pickBlockKey: dr,
+        plains: Rr,
+        touch: gr
+      } = rr;
       const {
-        t: Zs
-      } = (0, Ms.B)(), [Us, Ps] = (0, us.useState)(null), xs = (0, Fs.p)(Us);
-      let qs = Zs(os && ws.touchKey ? ws.touchKey : ws.key);
-      return null !== Ks ? qs = Zs("oneblockGame:obPickABlock", {
-        key: Ks
-      }) : Es > 0 && (qs = Zs("oneblockGame:obMineFirst", {
-        count: Es
-      })), (0, ls.jsx)("div", {
-        className: ys()("OBQuestCardContainer", {
-          Below: xs
+        t: Xr
+      } = (0, zr.v)(), [nr, Sr] = (0, mr.useState)(null), Er = (0, ar.E)(nr);
+      let Br = Xr(gr && Wr.touchKey ? Wr.touchKey : Wr.key);
+      return null !== dr ? Br = Xr("oneblockGame:obPickABlock", {
+        key: dr
+      }) : Zr > 0 && (Br = Xr("oneblockGame:obMineFirst", {
+        count: Zr
+      })), (0, Dr.jsx)("div", {
+        className: Fr()("OBQuestCardContainer", {
+          Below: Er
         }),
-        children: (0, ls.jsxs)("div", {
-          ref: Ps,
-          className: ys()("OBQuestCard", {
-            Completed: cs,
-            Short: Es > 0 || null !== Ks
+        children: (0, Dr.jsxs)("div", {
+          ref: Sr,
+          className: Fr()("OBQuestCard", {
+            Completed: Vr,
+            Short: Zr > 0 || null !== dr
           }),
           role: "status",
-          children: [(0, ls.jsxs)("span", {
+          children: [(0, Dr.jsxs)("span", {
             className: "OBQuestCardIcon",
-            children: [(0, ls.jsx)(ks.e, {
-              itemName: ws.icon,
+            children: [(0, Dr.jsx)(Nr.b, {
+              itemName: Wr.icon,
               amount: 1
-            }), cs && (0, ls.jsx)("span", {
+            }), Vr && (0, Dr.jsx)("span", {
               className: "OBQuestCardTick"
             })]
-          }), (0, ls.jsxs)("div", {
+          }), (0, Dr.jsxs)("div", {
             className: "OBQuestCardBody",
-            children: [(0, ls.jsx)("div", {
+            children: [(0, Dr.jsx)("div", {
               className: "OBQuestCardLine SmallTextBold",
-              children: qs
-            }), ns > 1 && (0, ls.jsx)(es, {
+              children: Br
+            }), xr > 1 && (0, Dr.jsx)(wr, {
               className: "OBQuestCardTaskBar",
-              progress: Gs,
-              goal: ns
-            }), null !== bs && bs.blocksMined < bs.plainsAt && (0, ls.jsxs)("div", {
+              progress: or,
+              goal: xr
+            }), null !== Rr && Rr.blocksMined < Rr.plainsAt && (0, Dr.jsxs)("div", {
               className: "OBQuestCardPlains",
-              children: [(0, ls.jsx)("span", {
+              children: [(0, Dr.jsx)("span", {
                 className: "OBQuestCardPlainsLabel",
-                children: Zs("oneblockGame:obCardPlainsIn", {
-                  count: bs.plainsAt - bs.blocksMined
+                children: Xr("oneblockGame:obCardPlainsIn", {
+                  count: Rr.plainsAt - Rr.blocksMined
                 })
-              }), (0, ls.jsx)(es, {
+              }), (0, Dr.jsx)(wr, {
                 className: "OBQuestCardPlainsBar",
-                progress: bs.blocksMined,
-                goal: bs.plainsAt,
+                progress: Rr.blocksMined,
+                goal: Rr.plainsAt,
                 hideCount: !0
               })]
             })]
-          }), cs && (0, ls.jsx)("span", {
+          }), Vr && (0, Dr.jsx)("span", {
             className: "OBQuestCardBurst"
           })]
         })
       })
     }
 
-    function es(ss) {
+    function wr(rr) {
       let {
-        className: ws,
-        progress: Gs,
-        goal: us,
-        hideCount: ns = !1
-      } = ss;
-      const cs = Math.min(Gs, us);
-      return (0, ls.jsxs)("div", {
-        className: ys()("OBQuestCardBar", ws),
-        children: [(0, ls.jsx)("div", {
+        className: Wr,
+        progress: or,
+        goal: mr,
+        hideCount: xr = !1
+      } = rr;
+      const Vr = Math.min(or, mr);
+      return (0, Dr.jsxs)("div", {
+        className: Fr()("OBQuestCardBar", Wr),
+        children: [(0, Dr.jsx)("div", {
           className: "OBQuestCardBarTrack",
           role: "progressbar",
           "aria-valuemin": 0,
-          "aria-valuemax": us,
-          "aria-valuenow": cs,
-          children: (0, ls.jsx)("div", {
+          "aria-valuemax": mr,
+          "aria-valuenow": Vr,
+          children: (0, Dr.jsx)("div", {
             className: "OBQuestCardBarFill",
             style: {
-              transform: `scaleX(${us>0?cs/us:0})`
+              transform: `scaleX(${mr>0?Vr/mr:0})`
             }
           })
-        }), !ns && (0, ls.jsxs)("span", {
+        }), !xr && (0, Dr.jsxs)("span", {
           className: "OBQuestCardBarCount",
-          children: [cs, "/", us]
+          children: [Vr, "/", mr]
         })]
       })
     }
 
-    function Bs(ss) {
+    function Or(rr) {
       let {
-        hud: ws
-      } = ss;
-      return (0, ls.jsx)("div", {
-        ref: ss => {
-          ws.setPointer(ss)
+        hud: Wr
+      } = rr;
+      return (0, Dr.jsx)("div", {
+        ref: rr => {
+          Wr.setPointer(rr)
         },
         className: "OBBlockPointer",
         hidden: !0,
-        children: (0, ls.jsx)("span", {
+        children: (0, Dr.jsx)("span", {
           className: "OBBlockPointerArrow"
         })
       })
     }
-    const Hs = {
+    const kr = {
       Maverick: "Portal Config",
       "Bling Bling": "Bank",
       Fred: "Farmer",
@@ -616,243 +645,243 @@ export const modules = {
       Gill: "Farmer's Guild",
       Wren: "Travelling Trader"
     };
-    const Ts = 6400;
+    const hr = 6400;
 
-    function hs(ss, ws) {
-      const Gs = Math.ceil((ss - 3200) / Ts);
-      if (Gs !== Math.ceil((ws - 3200) / Ts) || Gs <= 0) return null;
-      const us = Gs * Ts + 6;
-      return [us, 10, us]
+    function cr(rr, Wr) {
+      const or = Math.ceil((rr - 3200) / hr);
+      if (or !== Math.ceil((Wr - 3200) / hr) || or <= 0) return null;
+      const mr = or * hr + 6;
+      return [mr, 10, mr]
     }
-    const Ss = function(ss, ws, Gs, cs) {
-      let Es, {
-          localPlayerId: Ks
-        } = cs,
-        os = [],
-        Zs = null,
-        Us = null;
-      const Ps = new qs((() => {
-        const ss = Es.getPositionView(Ks);
-        return null === ss ? null : hs(ss[0], ss[2])
+    const br = function(rr, Wr, or, Vr) {
+      let Zr, {
+          localPlayerId: dr
+        } = Vr,
+        gr = [],
+        Xr = null,
+        nr = null;
+      const Sr = new Br((() => {
+        const rr = Zr.getPositionView(dr);
+        return null === rr ? null : cr(rr[0], rr[2])
       }));
       return {
-        onCreate: ss => {
-          Es = ss, Zs = new bs(Es), Us = (0, ns.Z)((0, us.createElement)(us.Fragment, null, (0, us.createElement)(Os, {
-            hud: Ps
-          }), (0, us.createElement)(ms)))
+        onCreate: rr => {
+          Zr = rr, Xr = new Rr(Zr), nr = (0, xr.P)((0, mr.createElement)(mr.Fragment, null, (0, mr.createElement)(Ar, {
+            hud: Sr
+          }), (0, mr.createElement)(Kr)))
         },
         onClose: () => {
-          var ss, ws;
-          null === (ss = Us) || void 0 === ss || ss(), Ps.dispose(), null === (ws = Zs) || void 0 === ws || ws.dispose(), Zs = null
+          var rr, Wr;
+          null === (rr = nr) || void 0 === rr || rr(), Sr.dispose(), null === (Wr = Xr) || void 0 === Wr || Wr.dispose(), Xr = null
         },
-        onReceivedMessageFromServer: (ss, ws) => {
-          if ("oneBlockNextBlocks" === ss) os = ws.blocks.map((ss => Es.blockNameToBlockId(ss)));
-          else if ("obQuestCard" === ss) Ps.receiveCard(ws);
-          else if ("obGhostLedge" === ss) {
-            var Gs;
-            null === (Gs = Zs) || void 0 === Gs || Gs.Wo(ws)
-          } else "obBlockPop" === ss ? Ps.receivePop(ws) : "obPhaseParty" === ss && Ps.receiveParty(ws)
+        onReceivedMessageFromServer: (rr, Wr) => {
+          if ("oneBlockNextBlocks" === rr) gr = Wr.blocks.map((rr => Zr.blockNameToBlockId(rr)));
+          else if ("obQuestCard" === rr) Sr.receiveCard(Wr);
+          else if ("obGhostLedge" === rr) {
+            var or;
+            null === (or = Xr) || void 0 === or || or.Tn(Wr)
+          } else "obBlockPop" === rr ? Sr.receivePop(Wr) : "obPhaseParty" === rr && Sr.receiveParty(Wr)
         },
-        onAfterRender: (ss, ws) => {
-          var Gs;
-          null === (Gs = Zs) || void 0 === Gs || Gs.afterRender(ss), Ps.afterRender(ws)
+        onAfterRender: (rr, Wr) => {
+          var or;
+          null === (or = Xr) || void 0 === or || or.afterRender(rr), Sr.afterRender(Wr)
         },
-        vo: () => {
-          if (0 === os.length) return;
-          const ss = Es.getPositionView(Ks),
-            ws = hs(ss[0], ss[2]);
-          if (!ws) return;
-          const [Gs, us, ns] = ws;
-          if (Es.isBlockInLoadedChunk(Gs, us, ns) && 0 === Es.getBlockId(Gs, us, ns)) {
-            const ss = os.shift();
-            Es.setBlockId(Gs, us, ns, ss)
+        yn: () => {
+          if (0 === gr.length) return;
+          const rr = Zr.getPositionView(dr),
+            Wr = cr(rr[0], rr[2]);
+          if (!Wr) return;
+          const [or, mr, xr] = Wr;
+          if (Zr.isBlockInLoadedChunk(or, mr, xr) && 0 === Zr.getBlockId(or, mr, xr)) {
+            const rr = gr.shift();
+            Zr.setBlockId(or, mr, xr, rr)
           }
         },
-        onPlayerAltAction: (ss, ws, Gs, us, ns, cs) => {
-          ! function(ss, ws, Gs, us) {
-            if (!Gs || "Mesh" !== ss.getEntityType(Gs)) return !1;
-            const ns = Hs[ss.getEntityName(Gs)];
-            !!ns && ss.openShop(ws, us, ns)
-          }(Es, ss, cs, !1)
+        onPlayerAltAction: (rr, Wr, or, mr, xr, Vr) => {
+          ! function(rr, Wr, or, mr) {
+            if (!or || "Mesh" !== rr.getEntityType(or)) return !1;
+            const xr = kr[rr.getEntityName(or)];
+            !!xr && rr.openShop(Wr, mr, xr)
+          }(Zr, rr, Vr, !1)
         }
       }
     }
   },
-  43706: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      b: () => Ks,
-      f: () => bs,
-      g: () => Es,
-      j: () => os,
-      m: () => Zs
+  64437: (rr, Wr, or) => {
+    or.d(Wr, {
+      d: () => dr,
+      e: () => Rr,
+      h: () => Zr,
+      k: () => gr,
+      l: () => Xr
     });
-    var us = Gs(43709),
-      ns = Gs(42505);
-    const cs = .35,
-      Es = {
+    var mr = or(64441),
+      xr = or(63902);
+    const Vr = .35,
+      Zr = {
         size: .9,
         alpha: .35,
         crossed: !1
       },
-      Ks = {
+      dr = {
         size: 1.04,
         alpha: .45,
         crossed: !0
       },
-      bs = [.95, .2, .15];
-    class os {
+      Rr = [.95, .2, .15];
+    class gr {
       constructor() {
         this.groups = []
       }
-      add(ss, ws, Gs, ns, cs) {
-        let Es = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : us.d;
-        for (const us of this.groups)
-          if (Ps(us, ns, cs)) return us.cells.push(ss, ws, Gs), void us.boxes.push(Es);
+      add(rr, Wr, or, xr, Vr) {
+        let Zr = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : mr.e;
+        for (const mr of this.groups)
+          if (Sr(mr, xr, Vr)) return mr.cells.push(rr, Wr, or), void mr.boxes.push(Zr);
         this.groups.push({
-          rgb: ns,
-          look: cs,
-          cells: [ss, ws, Gs],
-          boxes: [Es]
+          rgb: xr,
+          look: Vr,
+          cells: [rr, Wr, or],
+          boxes: [Zr]
         })
       }
       toArray() {
         return this.groups
       }
     }
-    class Zs {
-      constructor(ss) {
-        this.api = ss, this.shown = []
+    class Xr {
+      constructor(rr) {
+        this.api = rr, this.shown = []
       }
-      show(ss) {
-        const ws = [];
-        for (const Gs of ss) {
-          const ss = this.shown.findIndex((ss => {
+      show(rr) {
+        const Wr = [];
+        for (const or of rr) {
+          const rr = this.shown.findIndex((rr => {
             let {
-              group: ws
-            } = ss;
-            return Ps(ws, Gs.rgb, Gs.look) && xs(ws, Gs)
-          })); - 1 === ss ? ws.push(this.build(Gs)) : (ws.push(this.shown[ss]), this.shown.splice(ss, 1))
+              group: Wr
+            } = rr;
+            return Sr(Wr, or.rgb, or.look) && Er(Wr, or)
+          })); - 1 === rr ? Wr.push(this.build(or)) : (Wr.push(this.shown[rr]), this.shown.splice(rr, 1))
         }
-        this.dispose(), this.shown = ws
+        this.dispose(), this.shown = Wr
       }
       dispose() {
         for (const {
-            meshes: ss
+            meshes: rr
           }
           of this.shown)
-          for (const ws of ss) this.api.disposeGameMesh(ws);
+          for (const Wr of rr) this.api.disposeGameMesh(Wr);
         this.shown = []
       }
-      build(ss) {
+      build(rr) {
         const {
-          rgb: ws,
-          look: Gs,
-          boxes: us
-        } = ss, Es = [ws[0] + (1 - ws[0]) * cs, ws[1] + (1 - ws[1]) * cs, ws[2] + (1 - ws[2]) * cs], Ks = [this.buildMesh(ss.cells, ws, Gs.alpha, ((ss, ws, ns, cs) => {
-          Us(ss, ws, ns, us[cs], Gs.size, !1)
-        })), this.buildMesh(ss.cells, Es, Gs.alpha, ((ss, ws, ns, cs) => {
-          Us(ss, ws, ns, us[cs], Gs.size, !0)
+          rgb: Wr,
+          look: or,
+          boxes: mr
+        } = rr, Zr = [Wr[0] + (1 - Wr[0]) * Vr, Wr[1] + (1 - Wr[1]) * Vr, Wr[2] + (1 - Wr[2]) * Vr], dr = [this.buildMesh(rr.cells, Wr, or.alpha, ((rr, Wr, xr, Vr) => {
+          nr(rr, Wr, xr, mr[Vr], or.size, !1)
+        })), this.buildMesh(rr.cells, Zr, or.alpha, ((rr, Wr, xr, Vr) => {
+          nr(rr, Wr, xr, mr[Vr], or.size, !0)
         }))];
-        return Gs.crossed && Ks.push(this.buildMesh(ss.cells, ws, .9, ((ss, ws, us) => {
-          (0, ns.k)(ss, ws, us, Gs.size + .01, .12)
+        return or.crossed && dr.push(this.buildMesh(rr.cells, Wr, .9, ((rr, Wr, mr) => {
+          (0, xr.f)(rr, Wr, mr, or.size + .01, .12)
         }))), {
-          group: ss,
-          meshes: Ks
+          group: rr,
+          meshes: dr
         }
       }
-      buildMesh(ss, ws, Gs, us) {
-        const ns = [ss[0], ss[1], ss[2]],
-          cs = [],
-          Es = [];
-        for (let Ks = 0; Ks < ss.length; Ks += 3) us(cs, Es, [ss[Ks] - ns[0] + .5, ss[Ks + 1] - ns[1] + .5, ss[Ks + 2] - ns[2] + .5], Ks / 3);
+      buildMesh(rr, Wr, or, mr) {
+        const xr = [rr[0], rr[1], rr[2]],
+          Vr = [],
+          Zr = [];
+        for (let dr = 0; dr < rr.length; dr += 3) mr(Vr, Zr, [rr[dr] - xr[0] + .5, rr[dr + 1] - xr[1] + .5, rr[dr + 2] - xr[2] + .5], dr / 3);
         return this.api.createGameMesh({
-          positions: cs,
-          indices: Es
+          positions: Vr,
+          indices: Zr
         }, {
-          rgb: [ws[0], ws[1], ws[2]],
-          alpha: Gs
-        }, ns)
+          rgb: [Wr[0], Wr[1], Wr[2]],
+          alpha: or
+        }, xr)
       }
     }
 
-    function Us(ss, ws, Gs, us, cs, Es) {
-      for (let Ks = 0; Ks < us.length; Ks += 6) {
-        const bs = [0, 0, 0],
-          os = [0, 0, 0];
-        for (let ss = 0; ss < 3; ss++) bs[ss] = Gs[ss] + ((us[Ks + ss] + us[Ks + ss + 3]) / 2 - .5) * cs, os[ss] = (us[Ks + ss + 3] - us[Ks + ss]) * cs;
-        (0, ns.c)(ss, ws, bs, os, Es)
+    function nr(rr, Wr, or, mr, Vr, Zr) {
+      for (let dr = 0; dr < mr.length; dr += 6) {
+        const Rr = [0, 0, 0],
+          gr = [0, 0, 0];
+        for (let rr = 0; rr < 3; rr++) Rr[rr] = or[rr] + ((mr[dr + rr] + mr[dr + rr + 3]) / 2 - .5) * Vr, gr[rr] = (mr[dr + rr + 3] - mr[dr + rr]) * Vr;
+        (0, xr.d)(rr, Wr, Rr, gr, Zr)
       }
     }
 
-    function Ps(ss, ws, Gs) {
-      return ss.rgb[0] === ws[0] && ss.rgb[1] === ws[1] && ss.rgb[2] === ws[2] && ss.look === Gs
+    function Sr(rr, Wr, or) {
+      return rr.rgb[0] === Wr[0] && rr.rgb[1] === Wr[1] && rr.rgb[2] === Wr[2] && rr.look === or
     }
 
-    function xs(ss, ws) {
-      if (ss.cells.length !== ws.cells.length) return !1;
-      for (let Gs = 0; Gs < ss.cells.length; Gs++)
-        if (ss.cells[Gs] !== ws.cells[Gs]) return !1;
-      return ss.boxes.every(((ss, Gs) => ss === ws.boxes[Gs]))
+    function Er(rr, Wr) {
+      if (rr.cells.length !== Wr.cells.length) return !1;
+      for (let or = 0; or < rr.cells.length; or++)
+        if (rr.cells[or] !== Wr.cells[or]) return !1;
+      return rr.boxes.every(((rr, or) => rr === Wr.boxes[or]))
     }
   },
-  42474: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      c: () => Es,
-      e: () => cs
+  64064: (rr, Wr, or) => {
+    or.d(Wr, {
+      d: () => Zr,
+      h: () => Vr
     });
-    const us = new WeakMap;
+    const mr = new WeakMap;
 
-    function ns(ss) {
-      let ws = us.get(ss);
-      return ws || (ws = {
-        hidden: ss.hidden,
+    function xr(rr) {
+      let Wr = mr.get(rr);
+      return Wr || (Wr = {
+        hidden: rr.hidden,
         x: NaN,
         y: NaN
-      }, us.set(ss, ws)), ws
+      }, mr.set(rr, Wr)), Wr
     }
 
-    function cs(ss, ws) {
-      const Gs = ns(ss);
-      Gs.hidden !== ws && (Gs.hidden = ws, ss.hidden = ws)
+    function Vr(rr, Wr) {
+      const or = xr(rr);
+      or.hidden !== Wr && (or.hidden = Wr, rr.hidden = Wr)
     }
 
-    function Es(ss, ws, Gs) {
-      const us = ns(ss);
-      us.x === ws && us.y === Gs || (us.x = ws, us.y = Gs, ss.style.translate = `${ws}vw ${Gs}vh`)
+    function Zr(rr, Wr, or) {
+      const mr = xr(rr);
+      mr.x === Wr && mr.y === or || (mr.x = Wr, mr.y = or, rr.style.translate = `${Wr}vw ${or}vh`)
     }
   },
-  43709: (ss, ws, Gs) => {
-    Gs.d(ws, {
-      d: () => Es,
-      e: () => Us
+  64441: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Zr,
+      i: () => nr
     });
-    var us = Gs(11861),
-      ns = Gs(11889),
-      cs = Gs(11912);
-    const Es = [0, 0, 0, 1, 1, 1],
-      Ks = (0, ns.b)([
+    var mr = or(11845),
+      xr = or(11871),
+      Vr = or(11896);
+    const Zr = [0, 0, 0, 1, 1, 1],
+      dr = (0, xr.d)([
         [2, 0, 2, 6, 6, 6]
       ]),
-      bs = (0, ns.b)([
+      Rr = (0, xr.d)([
         [3, 0, 3, 5, 5, 5]
       ]),
-      os = (0, ns.b)([
+      gr = (0, xr.d)([
         [3, 3, 3, 5, 8, 5]
       ]),
-      Zs = [0, 1, 2, 3].map((ss => (0, ns.b)((0, ns.j)([
+      Xr = [0, 1, 2, 3].map((rr => (0, xr.d)((0, xr.i)([
         [3, 2, 0, 5, 7, 3]
-      ], ss))));
+      ], rr))));
 
-    function Us(ss) {
+    function nr(rr) {
       const {
-        tq: ws,
-        model: Gs,
-        blockModel: ns,
-        meta: Us
-      } = us.i[ss];
-      return void 0 !== ws ? ws : "CentreCross" === Gs ? Ks : null !== ns && void 0 !== ns && ns.startsWith("torch") ? Us.halfblockPlacement === cs.c.side ? Zs[Us.rot - 1] : Us.halfblockPlacement === cs.c.top ? os : bs : Es
+        dU: Wr,
+        model: or,
+        blockModel: xr,
+        meta: nr
+      } = mr.g[rr];
+      return void 0 !== Wr ? Wr : "CentreCross" === or ? dr : null !== xr && void 0 !== xr && xr.startsWith("torch") ? nr.halfblockPlacement === Vr.b.side ? Xr[nr.rot - 1] : nr.halfblockPlacement === Vr.b.top ? gr : Rr : Zr
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const rr in modules) Object.freeze(modules[rr]);
