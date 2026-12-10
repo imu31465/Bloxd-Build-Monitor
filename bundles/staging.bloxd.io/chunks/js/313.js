@@ -1,113 +1,113 @@
 export const id = 313;
 export const ids = [313];
 export const modules = {
-  45555: (NN, nN, eN) => {
-    eN.d(nN, {
-      b: () => uN,
-      e: () => VN
+  45269: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => Es,
+      f: () => cs
     });
-    var tN = eN(2788),
-      ON = eN(757);
+    var us = Gs(2667),
+      ns = Gs(716);
 
-    function VN(NN, nN) {
-      return null !== NN.gameSource && (0, tN.r)(nN, NN.gameSource)
+    function cs(ss, ws) {
+      return null !== ss.gameSource && (0, us.o)(ws, ss.gameSource)
     }
 
-    function uN(NN, nN) {
-      if (null === NN.gameSource || "" === NN.gameSource || null === nN) return !0;
-      const eN = (0, ON.k)(nN) ? (0, ON.o)(nN) : null;
-      return null !== eN && VN(NN, eN)
+    function Es(ss, ws) {
+      if (null === ss.gameSource || "" === ss.gameSource || null === ws) return !0;
+      const Gs = (0, ns.l)(ws) ? (0, ns.o)(ws) : null;
+      return null !== Gs && cs(ss, Gs)
     }
   },
-  45523: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => KN
+  45244: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => Ks
     });
-    var tN = eN(738),
-      ON = eN(45532),
-      VN = eN(40154);
-    async function uN(NN) {
-      const nN = await (0, ON.h)({
-        Helmet: eN(42180),
-        Chestplate: eN(42182),
-        Gauntlets: eN(42197),
-        Leggings: eN(42185),
-        Boots: eN(42194)
-      } [tN.e[NN]]);
+    var us = Gs(683),
+      ns = Gs(45249),
+      cs = Gs(40031);
+    async function Es(ss) {
+      const ws = await (0, ns.k)({
+        Helmet: Gs(41957),
+        Chestplate: Gs(41960),
+        Gauntlets: Gs(41972),
+        Leggings: Gs(41968),
+        Boots: Gs(41970)
+      } [us.b[ss]]);
       try {
-        return (0, VN.m)(nN)
+        return (0, cs.q)(ws)
       } finally {
-        nN.close()
+        ws.close()
       }
     }
-    const KN = new class {
+    const Ks = new class {
       constructor() {
-        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : uN,
-          nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ON.n;
-        this.decode = NN, this.register = nN, this.decoded = new Map
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Es,
+          ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ns.r;
+        this.decode = ss, this.register = ws, this.decoded = new Map
       }
       warm() {
-        for (let NN = 0; NN < tN.e.length; NN++) this.part(NN).catch((nN => {
-          console.warn(`The grayscale armour ${tN.e[NN]} image didn't decode ahead of use`, nN)
+        for (let ss = 0; ss < us.b.length; ss++) this.part(ss).catch((ws => {
+          console.warn(`The grayscale armour ${us.b[ss]} image didn't decode ahead of use`, ws)
         }))
       }
-      async load(NN, nN) {
+      async load(ss, ws) {
         const {
-          width: eN,
-          height: VN,
-          pixels: uN
-        } = await this.part(NN), KN = new ImageData(function(NN, nN) {
-          const eN = new Uint8ClampedArray(NN.length);
-          for (let tN = 0; tN < NN.length; tN += 4) eN[tN] = Math.round(NN[tN] * nN[0] / 255), eN[tN + 1] = Math.round(NN[tN + 1] * nN[1] / 255), eN[tN + 2] = Math.round(NN[tN + 2] * nN[2] / 255), eN[tN + 3] = NN[tN + 3];
-          return eN
-        }(uN, function(NN) {
-          return [NN >>> 16 & 255, NN >>> 8 & 255, 255 & NN]
-        }(nN)), eN, VN);
-        let HN;
+          width: Gs,
+          height: cs,
+          pixels: Es
+        } = await this.part(ss), Ks = new ImageData(function(ss, ws) {
+          const Gs = new Uint8ClampedArray(ss.length);
+          for (let us = 0; us < ss.length; us += 4) Gs[us] = Math.round(ss[us] * ws[0] / 255), Gs[us + 1] = Math.round(ss[us + 1] * ws[1] / 255), Gs[us + 2] = Math.round(ss[us + 2] * ws[2] / 255), Gs[us + 3] = ss[us + 3];
+          return Gs
+        }(Es, function(ss) {
+          return [ss >>> 16 & 255, ss >>> 8 & 255, 255 & ss]
+        }(ws)), Gs, cs);
+        let bs;
         try {
-          HN = await createImageBitmap(KN, {
+          bs = await createImageBitmap(Ks, {
             premultiplyAlpha: "none",
             colorSpaceConversion: "none"
           })
-        } catch (FN) {
-          throw new ON.c("decode", `grayscale armour ${tN.e[NN]}`, {
-            cause: FN
+        } catch (os) {
+          throw new ns.d("decode", `grayscale armour ${us.b[ss]}`, {
+            cause: os
           })
         }
         return {
-          id: this.register(HN),
-          width: eN,
-          height: VN
+          id: this.register(bs),
+          width: Gs,
+          height: cs
         }
       }
-      part(NN) {
-        const nN = this.decoded.get(NN);
-        if (void 0 !== nN) return nN;
-        const eN = this.decode(NN).catch((nN => {
-          throw this.decoded.delete(NN), nN instanceof ON.c ? nN : new ON.c("decode", `grayscale armour ${tN.e[NN]}`, {
-            cause: nN
+      part(ss) {
+        const ws = this.decoded.get(ss);
+        if (void 0 !== ws) return ws;
+        const Gs = this.decode(ss).catch((ws => {
+          throw this.decoded.delete(ss), ws instanceof ns.d ? ws : new ns.d("decode", `grayscale armour ${us.b[ss]}`, {
+            cause: ws
           })
         }));
-        return this.decoded.set(NN, eN), eN
+        return this.decoded.set(ss, Gs), Gs
       }
     }
   },
-  45520: (NN, nN, eN) => {
-    eN.d(nN, {
-      b: () => uN,
-      f: () => TN,
-      j: () => fN,
-      k: () => rN,
-      n: () => jN
+  45241: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => Es,
+      e: () => Qs,
+      f: () => Zs,
+      j: () => Us,
+      l: () => ks
     });
-    var tN = eN(40143),
-      ON = eN(45523),
-      VN = eN(45532);
-    const uN = 396,
-      KN = 1,
-      HN = 2,
-      FN = 3,
-      fN = {
+    var us = Gs(40019),
+      ns = Gs(45244),
+      cs = Gs(45249);
+    const Es = 396,
+      Ks = 1,
+      bs = 2,
+      os = 3,
+      Zs = {
         Glb: 1,
         LifeformAtlas: 2,
         ArmourAtlas: 3,
@@ -118,39 +118,39 @@ export const modules = {
         BlockImage: 8,
         GreyscaleArmour: 9
       },
-      rN = {
+      Us = {
         File: 0,
         Item: 1
       },
-      dN = 0,
-      LN = 1,
-      BN = 2;
+      Ps = 0,
+      xs = 1,
+      qs = 2;
 
-    function jN(NN) {
-      const nN = (0, tN.m)();
-      nN.catch((() => {}));
-      let ON = null;
+    function ks(ss) {
+      const ws = (0, us.h)();
+      ws.catch((() => {}));
+      let ns = null;
       return {
-        glbUrl: NN,
-        lifeformAtlasUrl: async NN => (await nN).lifeformAtlasUrl(NN),
-        armourAtlasUrl: async () => (await eN.e(268).then((() => eN(37637)))).armourAtlasUrl,
-        capeUrl: async NN => (await nN).capeUrl(NN),
-        attachmentImageUrl: async NN => (await nN).attachmentImageUrl(NN),
-        blockImageUrl: async NN => (await nN).blockImageUrl(NN),
-        groupAtlasUrl: async NN => (await nN).groupAtlasUrl(NN),
-        particleTextureUrl: async NN => (await nN).particleTextureUrl(NN),
-        particleItemUrl: async NN => (ON ??= eN.e(49).then((() => eN(58871))).catch((NN => {
-          throw ON = null, NN
-        })), (await ON).particleItemUrl(NN))
+        glbUrl: ss,
+        lifeformAtlasUrl: async ss => (await ws).lifeformAtlasUrl(ss),
+        armourAtlasUrl: async () => (await Gs.e(268).then((() => Gs(37562)))).armourAtlasUrl,
+        capeUrl: async ss => (await ws).capeUrl(ss),
+        attachmentImageUrl: async ss => (await ws).attachmentImageUrl(ss),
+        blockImageUrl: async ss => (await ws).blockImageUrl(ss),
+        groupAtlasUrl: async ss => (await ws).groupAtlasUrl(ss),
+        particleTextureUrl: async ss => (await ws).particleTextureUrl(ss),
+        particleItemUrl: async ss => (ns ??= Gs.e(49).then((() => Gs(58519))).catch((ss => {
+          throw ns = null, ss
+        })), (await ns).particleItemUrl(ss))
       }
     }
-    class TN {
-      constructor(NN, nN) {
-        var eN, uN, KN, HN;
-        let FN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        this.sources = NN, this.onFailure = nN, this.loading = new Map, this.glbImages = new Map, this.glbWrittenImages = new Map, this.glbTakenCount = new Map, this.answered = new Map, this.ready = [], this.load = void 0, this.release = void 0, this.fetchFile = void 0, this.greyscaleArmour = void 0, this.SB = !1, this.load = null !== (eN = FN.load) && void 0 !== eN ? eN : (NN, nN, eN) => (0, VN.l)(this, NN, FN.fetchImage, nN, eN), this.release = null !== (uN = FN.release) && void 0 !== uN ? uN : NN => {
-          (0, VN.r)(this, NN)
-        }, this.fetchFile = null !== (KN = FN.fetchFile) && void 0 !== KN ? KN : NN => (0, tN.i)(NN), this.greyscaleArmour = null !== (HN = FN.greyscaleArmour) && void 0 !== HN ? HN : ON.d
+    class Qs {
+      constructor(ss, ws) {
+        var Gs, Es, Ks, bs;
+        let os = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        this.sources = ss, this.onFailure = ws, this.loading = new Map, this.glbImages = new Map, this.glbWrittenImages = new Map, this.glbTakenCount = new Map, this.answered = new Map, this.ready = [], this.load = void 0, this.release = void 0, this.fetchFile = void 0, this.greyscaleArmour = void 0, this.SP = !1, this.load = null !== (Gs = os.load) && void 0 !== Gs ? Gs : (ss, ws, Gs) => (0, cs.o)(this, ss, os.fetchImage, ws, Gs), this.release = null !== (Es = os.release) && void 0 !== Es ? Es : ss => {
+          (0, cs.t)(this, ss)
+        }, this.fetchFile = null !== (Ks = os.fetchFile) && void 0 !== Ks ? Ks : ss => (0, us.f)(ss), this.greyscaleArmour = null !== (bs = os.greyscaleArmour) && void 0 !== bs ? bs : ns.e
       }
       get waiting() {
         return this.ready.length
@@ -158,771 +158,771 @@ export const modules = {
       get inFlight() {
         return this.loading.size
       }
-      glbWritten(NN, nN) {
-        this.glbWrittenImages.set(NN, iN(nN))
+      glbWritten(ss, ws) {
+        this.glbWrittenImages.set(ss, Ds(ws))
       }
-      glbTaken(NN, nN) {
-        const eN = this.glbWrittenImages.get(NN);
-        this.glbWrittenImages.delete(NN), nN && this.setGlbImages(NN, void 0 !== eN && eN.length > 0 ? eN : void 0)
+      glbTaken(ss, ws) {
+        const Gs = this.glbWrittenImages.get(ss);
+        this.glbWrittenImages.delete(ss), ws && this.setGlbImages(ss, void 0 !== Gs && Gs.length > 0 ? Gs : void 0)
       }
-      setGlbImages(NN, nN) {
-        var eN;
-        this.glbTakenCount.set(NN, (null !== (eN = this.glbTakenCount.get(NN)) && void 0 !== eN ? eN : 0) + 1), void 0 === nN ? this.glbImages.delete(NN) : this.glbImages.set(NN, nN);
-        const tN = [];
+      setGlbImages(ss, ws) {
+        var Gs;
+        this.glbTakenCount.set(ss, (null !== (Gs = this.glbTakenCount.get(ss)) && void 0 !== Gs ? Gs : 0) + 1), void 0 === ws ? this.glbImages.delete(ss) : this.glbImages.set(ss, ws);
+        const us = [];
         for (const {
-            key: ON
+            key: ns
           }
-          of this.loading.values()) ON.kind === fN.Glb && ON.word === NN && tN.push(ON);
-        for (let ON = this.ready.length - 1; ON >= 0; ON--) {
+          of this.loading.values()) ns.kind === Zs.Glb && ns.word === ss && us.push(ns);
+        for (let ns = this.ready.length - 1; ns >= 0; ns--) {
           const {
-            key: nN,
-            id: eN
-          } = this.ready[ON];
-          nN.kind === fN.Glb && nN.word === NN && (this.ready.splice(ON, 1), null !== eN && (this.answered.delete(eN), this.release(eN)), tN.push(nN))
+            key: ws,
+            id: Gs
+          } = this.ready[ns];
+          ws.kind === Zs.Glb && ws.word === ss && (this.ready.splice(ns, 1), null !== Gs && (this.answered.delete(Gs), this.release(Gs)), us.push(ws))
         }
-        this.loadAgain(tN)
+        this.loadAgain(us)
       }
-      onEvent(NN) {
-        if (this.SB) return;
-        const nN = new DataView(NN.buffer, NN.byteOffset, NN.byteLength);
-        for (let eN = 0; eN + 8 <= NN.byteLength; eN += 8) {
-          const NN = nN.getUint8(eN),
-            tN = nN.getUint32(eN + 4, !0);
-          if (NN === FN) {
-            this.answered.delete(tN), this.release(tN);
+      onEvent(ss) {
+        if (this.SP) return;
+        const ws = new DataView(ss.buffer, ss.byteOffset, ss.byteLength);
+        for (let Gs = 0; Gs + 8 <= ss.byteLength; Gs += 8) {
+          const ss = ws.getUint8(Gs),
+            us = ws.getUint32(Gs + 4, !0);
+          if (ss === os) {
+            this.answered.delete(us), this.release(us);
             continue
           }
-          const ON = {
-            kind: nN.getUint8(eN + 1),
-            index: nN.getUint8(eN + 2),
-            word: tN
+          const ns = {
+            kind: ws.getUint8(Gs + 1),
+            index: ws.getUint8(Gs + 2),
+            word: us
           };
-          NN === KN ? this.want(ON) : NN === HN && this.loading.delete(hN(ON))
+          ss === Ks ? this.want(ns) : ss === bs && this.loading.delete(Ms(ns))
         }
       }
-      reload(NN, nN) {
-        const eN = eN => NN.includes(eN.kind) && (void 0 === nN || nN(eN)),
-          tN = new Map;
-        for (const ON of this.answered.values()) eN(ON) && tN.set(hN(ON), ON);
-        for (const [ON, {
-            key: VN
-          }] of this.loading) eN(VN) && tN.set(ON, VN);
-        this.loadAgain(tN.values())
+      reload(ss, ws) {
+        const Gs = Gs => ss.includes(Gs.kind) && (void 0 === ws || ws(Gs)),
+          us = new Map;
+        for (const ns of this.answered.values()) Gs(ns) && us.set(Ms(ns), ns);
+        for (const [ns, {
+            key: cs
+          }] of this.loading) Gs(cs) && us.set(ns, cs);
+        this.loadAgain(us.values())
       }
-      loadAgain(NN) {
-        for (const nN of NN) this.loading.delete(hN(nN)), this.want(nN)
+      loadAgain(ss) {
+        for (const ws of ss) this.loading.delete(Ms(ws)), this.want(ws)
       }
-      drain(NN) {
-        if (null !== NN)
+      drain(ss) {
+        if (null !== ss)
           for (; this.ready.length > 0;) {
-            if (!NN(uN, 0, this.ready[0].record)) return;
+            if (!ss(Es, 0, this.ready[0].record)) return;
             this.ready.shift()
           }
       }
       dispose() {
-        this.SB = !0, this.loading.clear(), this.ready.length = 0;
-        for (const NN of this.answered.keys()) this.release(NN);
+        this.SP = !0, this.loading.clear(), this.ready.length = 0;
+        for (const ss of this.answered.keys()) this.release(ss);
         this.answered.clear()
       }
-      want(NN) {
-        const nN = hN(NN);
-        if (this.loading.has(nN)) return;
-        const eN = {
-          key: NN
+      want(ss) {
+        const ws = Ms(ss);
+        if (this.loading.has(ws)) return;
+        const Gs = {
+          key: ss
         };
-        this.loading.set(nN, eN), this.loadKey(NN).then((tN => {
-          this.SB || this.loading.get(nN) !== eN ? this.release(tN.id) : (this.loading.delete(nN), this.answered.set(tN.id, NN), this.ready.push({
-            record: XN(NN, dN, tN),
-            key: NN,
-            id: tN.id
+        this.loading.set(ws, Gs), this.loadKey(ss).then((us => {
+          this.SP || this.loading.get(ws) !== Gs ? this.release(us.id) : (this.loading.delete(ws), this.answered.set(us.id, ss), this.ready.push({
+            record: Cs(ss, Ps, us),
+            key: ss,
+            id: us.id
           }))
-        }), (tN => {
-          if (this.SB || this.loading.get(nN) !== eN) return;
-          this.loading.delete(nN), this.onFailure({
-            key: NN,
-            error: tN
+        }), (us => {
+          if (this.SP || this.loading.get(ws) !== Gs) return;
+          this.loading.delete(ws), this.onFailure({
+            key: ss,
+            error: us
           });
-          const ON = tN instanceof VN.c && "decode" === tN.stage ? LN : BN;
+          const ns = us instanceof cs.d && "decode" === us.stage ? xs : qs;
           this.ready.push({
-            record: XN(NN, ON, null),
-            key: NN,
+            record: Cs(ss, ns, null),
+            key: ss,
             id: null
           })
         }))
       }
-      async loadKey(NN) {
-        switch (NN.kind) {
-          case fN.Glb:
-            return this.load(await this.glbImage(NN), "none");
-          case fN.LifeformAtlas:
-            return this.load(RN(await this.sources.lifeformAtlasUrl(NN.word), NN), "none", !0);
-          case fN.ArmourAtlas:
-            return this.load(RN(await this.sources.armourAtlasUrl(), NN), "none");
-          case fN.Cape:
-            return this.load(RN(await this.sources.capeUrl(NN.word), NN), "none");
-          case fN.AttachmentImage:
-            return this.load(RN(await this.sources.attachmentImageUrl(NN.word), NN), "none");
-          case fN.GroupAtlas:
-            return this.load(RN(await this.sources.groupAtlasUrl(NN.word), NN), "none");
-          case fN.BlockImage:
-            return this.load(RN(await this.sources.blockImageUrl(NN.word), NN), "none");
-          case fN.Particle: {
-            const nN = await (NN.index === rN.Item ? this.sources.particleItemUrl(NN.word) : this.sources.particleTextureUrl(NN.word));
-            return this.load(RN(nN, NN), "flipY")
+      async loadKey(ss) {
+        switch (ss.kind) {
+          case Zs.Glb:
+            return this.load(await this.glbImage(ss), "none");
+          case Zs.LifeformAtlas:
+            return this.load(ls(await this.sources.lifeformAtlasUrl(ss.word), ss), "none", !0);
+          case Zs.ArmourAtlas:
+            return this.load(ls(await this.sources.armourAtlasUrl(), ss), "none");
+          case Zs.Cape:
+            return this.load(ls(await this.sources.capeUrl(ss.word), ss), "none");
+          case Zs.AttachmentImage:
+            return this.load(ls(await this.sources.attachmentImageUrl(ss.word), ss), "none");
+          case Zs.GroupAtlas:
+            return this.load(ls(await this.sources.groupAtlasUrl(ss.word), ss), "none");
+          case Zs.BlockImage:
+            return this.load(ls(await this.sources.blockImageUrl(ss.word), ss), "none");
+          case Zs.Particle: {
+            const ws = await (ss.index === Us.Item ? this.sources.particleItemUrl(ss.word) : this.sources.particleTextureUrl(ss.word));
+            return this.load(ls(ws, ss), "flipY")
           }
-          case fN.GreyscaleArmour:
-            return this.greyscaleArmour.load(NN.index, NN.word);
+          case Zs.GreyscaleArmour:
+            return this.greyscaleArmour.load(ss.index, ss.word);
           default:
-            throw new VN.c("fetch", `image kind ${NN.kind}`, {
+            throw new cs.d("fetch", `image kind ${ss.kind}`, {
               cause: null
             })
         }
       }
-      async glbImage(NN) {
-        var nN;
-        let eN = this.glbImages.get(NN.word);
-        if (void 0 === eN) {
-          const nN = this.glbTakenCount.get(NN.word),
-            tN = RN(await this.sources.glbUrl(NN.word), NN);
+      async glbImage(ss) {
+        var ws;
+        let Gs = this.glbImages.get(ss.word);
+        if (void 0 === Gs) {
+          const ws = this.glbTakenCount.get(ss.word),
+            us = ls(await this.sources.glbUrl(ss.word), ss);
           try {
-            eN = iN(await this.fetchFile(tN))
-          } catch (ON) {
-            throw new VN.c("fetch", tN, {
-              cause: ON
+            Gs = Ds(await this.fetchFile(us))
+          } catch (ns) {
+            throw new cs.d("fetch", us, {
+              cause: ns
             })
           }
-          this.glbTakenCount.get(NN.word) === nN && this.glbImages.set(NN.word, eN)
+          this.glbTakenCount.get(ss.word) === ws && this.glbImages.set(ss.word, Gs)
         }
-        const tN = null === (nN = eN) || void 0 === nN ? void 0 : nN[NN.index];
-        if (!tN) throw new VN.c("decode", `image ${NN.index} of file ${2147483647&NN.word}`, {
+        const us = null === (ws = Gs) || void 0 === ws ? void 0 : ws[ss.index];
+        if (!us) throw new cs.d("decode", `image ${ss.index} of file ${2147483647&ss.word}`, {
           cause: null
         });
-        return tN
+        return us
       }
     }
 
-    function hN(NN) {
+    function Ms(ss) {
       let {
-        kind: nN,
-        index: eN,
-        word: tN
-      } = NN;
-      return `${nN}:${eN}:${tN}`
+        kind: ws,
+        index: Gs,
+        word: us
+      } = ss;
+      return `${ws}:${Gs}:${us}`
     }
 
-    function RN(NN, nN) {
-      if (null === NN) throw new VN.c("fetch", `no URL for image ${hN(nN)}`, {
+    function ls(ss, ws) {
+      if (null === ss) throw new cs.d("fetch", `no URL for image ${Ms(ws)}`, {
         cause: null
       });
-      return NN
+      return ss
     }
 
-    function XN(NN, nN, eN) {
-      var tN, ON, VN;
-      const uN = new Uint8Array(16),
-        KN = new DataView(uN.buffer);
-      return KN.setUint8(0, NN.kind), KN.setUint8(1, NN.index), KN.setUint8(2, nN), KN.setUint32(4, NN.word, !0), KN.setUint32(8, null !== (tN = null === eN || void 0 === eN ? void 0 : eN.id) && void 0 !== tN ? tN : 0, !0), KN.setUint16(12, Math.min(null !== (ON = null === eN || void 0 === eN ? void 0 : eN.width) && void 0 !== ON ? ON : 0, 65535), !0), KN.setUint16(14, Math.min(null !== (VN = null === eN || void 0 === eN ? void 0 : eN.height) && void 0 !== VN ? VN : 0, 65535), !0), uN
+    function Cs(ss, ws, Gs) {
+      var us, ns, cs;
+      const Es = new Uint8Array(16),
+        Ks = new DataView(Es.buffer);
+      return Ks.setUint8(0, ss.kind), Ks.setUint8(1, ss.index), Ks.setUint8(2, ws), Ks.setUint32(4, ss.word, !0), Ks.setUint32(8, null !== (us = null === Gs || void 0 === Gs ? void 0 : Gs.id) && void 0 !== us ? us : 0, !0), Ks.setUint16(12, Math.min(null !== (ns = null === Gs || void 0 === Gs ? void 0 : Gs.width) && void 0 !== ns ? ns : 0, 65535), !0), Ks.setUint16(14, Math.min(null !== (cs = null === Gs || void 0 === Gs ? void 0 : Gs.height) && void 0 !== cs ? cs : 0, 65535), !0), Es
     }
-    const YN = 1179937895,
-      gN = 1313821514,
-      JN = 5130562;
+    const ms = 1179937895,
+      gs = 1313821514,
+      rs = 5130562;
 
-    function iN(NN) {
-      var nN;
-      const eN = new DataView(NN.buffer, NN.byteOffset, NN.byteLength);
-      if (NN.byteLength < 20 || eN.getUint32(0, !0) !== YN || eN.getUint32(16, !0) !== gN) return [];
-      let tN, ON = 20 + eN.getUint32(12, !0);
+    function Ds(ss) {
+      var ws;
+      const Gs = new DataView(ss.buffer, ss.byteOffset, ss.byteLength);
+      if (ss.byteLength < 20 || Gs.getUint32(0, !0) !== ms || Gs.getUint32(16, !0) !== gs) return [];
+      let us, ns = 20 + Gs.getUint32(12, !0);
       try {
-        tN = JSON.parse((new TextDecoder).decode(NN.subarray(20, ON)))
+        us = JSON.parse((new TextDecoder).decode(ss.subarray(20, ns)))
       } catch {
         return []
       }
-      for (; ON + 8 <= NN.byteLength && eN.getUint32(ON + 4, !0) !== JN;) ON += 8 + eN.getUint32(ON, !0);
-      const VN = null !== (nN = tN.images) && void 0 !== nN ? nN : [];
-      if (0 === VN.length || ON + 8 > NN.byteLength) return VN.map((() => null));
-      const uN = NN.subarray(ON + 8, Math.min(NN.byteLength, ON + 8 + eN.getUint32(ON, !0)));
-      return VN.map((NN => {
-        var nN, eN, ON;
-        const VN = void 0 === NN.bufferView || null === (nN = tN.bufferViews) || void 0 === nN ? void 0 : nN[NN.bufferView];
-        if (!VN || 0 !== (null !== (eN = VN.buffer) && void 0 !== eN ? eN : 0) || void 0 === VN.byteLength) return null;
-        const KN = null !== (ON = VN.byteOffset) && void 0 !== ON ? ON : 0,
-          HN = KN + VN.byteLength;
-        return HN <= uN.byteLength ? uN.slice(KN, HN) : null
+      for (; ns + 8 <= ss.byteLength && Gs.getUint32(ns + 4, !0) !== rs;) ns += 8 + Gs.getUint32(ns, !0);
+      const cs = null !== (ws = us.images) && void 0 !== ws ? ws : [];
+      if (0 === cs.length || ns + 8 > ss.byteLength) return cs.map((() => null));
+      const Es = ss.subarray(ns + 8, Math.min(ss.byteLength, ns + 8 + Gs.getUint32(ns, !0)));
+      return cs.map((ss => {
+        var ws, Gs, ns;
+        const cs = void 0 === ss.bufferView || null === (ws = us.bufferViews) || void 0 === ws ? void 0 : ws[ss.bufferView];
+        if (!cs || 0 !== (null !== (Gs = cs.buffer) && void 0 !== Gs ? Gs : 0) || void 0 === cs.byteLength) return null;
+        const Ks = null !== (ns = cs.byteOffset) && void 0 !== ns ? ns : 0,
+          bs = Ks + cs.byteLength;
+        return bs <= Es.byteLength ? Es.slice(Ks, bs) : null
       }))
     }
   },
-  45433: (NN, nN, eN) => {
-    eN.d(nN, {
-      b: () => VN
+  45175: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => cs
     });
-    var tN = eN(39662),
-      ON = eN(2895);
+    var us = Gs(39515),
+      ns = Gs(2750);
 
-    function VN() {
-      (0, ON.d)() && (0, tN.k)()
+    function cs() {
+      (0, ns.e)() && (0, us.j)()
     }
   },
-  45538: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => fN,
-      h: () => VN,
-      j: () => rN,
-      l: () => uN
+  45257: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => Zs,
+      f: () => cs,
+      h: () => Us,
+      i: () => Es
     });
-    var tN = eN(45520),
-      ON = eN(40143);
-    const VN = new class {
+    var us = Gs(45241),
+      ns = Gs(40019);
+    const cs = new class {
       constructor() {
         this.page = null, this.session = void 0, this.follower = null, this.isWanted = !1, this.listeners = new Set, this.pageListeners = new Set, this.wantedListeners = new Set
       }
       get current() {
         return void 0 === this.session ? this.page : this.session
       }
-      setPageFiles(NN) {
+      setPageFiles(ss) {
         this.change((() => {
-          this.page = NN
+          this.page = ss
         }))
       }
-      setSessionFiles(NN) {
-        const nN = void 0 !== this.session && void 0 === NN;
+      setSessionFiles(ss) {
+        const ws = void 0 !== this.session && void 0 === ss;
         if (this.change((() => {
-            this.session = NN
-          })), nN)
-          for (const eN of [...this.pageListeners]) eN()
+            this.session = ss
+          })), ws)
+          for (const Gs of [...this.pageListeners]) Gs()
       }
       showsPage() {
         return void 0 === this.session
       }
-      onPageShown(NN) {
-        return this.pageListeners.add(NN), () => {
-          this.pageListeners.delete(NN)
+      onPageShown(ss) {
+        return this.pageListeners.add(ss), () => {
+          this.pageListeners.delete(ss)
         }
       }
-      setFollower(NN) {
-        this.follower = NN, this.startFollower()
+      setFollower(ss) {
+        this.follower = ss, this.startFollower()
       }
       wanted() {
         this.isWanted = !0;
-        for (const NN of [...this.wantedListeners]) NN();
+        for (const ss of [...this.wantedListeners]) ss();
         this.startFollower()
       }
-      onWanted(NN) {
-        return this.wantedListeners.add(NN), () => {
-          this.wantedListeners.delete(NN)
+      onWanted(ss) {
+        return this.wantedListeners.add(ss), () => {
+          this.wantedListeners.delete(ss)
         }
       }
-      onChange(NN) {
-        return this.listeners.add(NN), () => {
-          this.listeners.delete(NN)
+      onChange(ss) {
+        return this.listeners.add(ss), () => {
+          this.listeners.delete(ss)
         }
       }
       startFollower() {
-        const NN = this.follower;
-        this.isWanted && null !== NN && (this.follower = null, NN((() => {
-          this.follower = NN
+        const ss = this.follower;
+        this.isWanted && null !== ss && (this.follower = null, ss((() => {
+          this.follower = ss
         })))
       }
-      change(NN) {
-        const nN = this.current;
-        if (NN(), this.current !== nN)
-          for (const eN of this.listeners) eN()
+      change(ss) {
+        const ws = this.current;
+        if (ss(), this.current !== ws)
+          for (const Gs of this.listeners) Gs()
       }
     };
 
-    function uN(NN, nN) {
+    function Es(ss, ws) {
       return {
-        ...NN,
+        ...ss,
         armourAtlasUrl: () => {
-          var eN, tN;
-          return null !== (eN = null === (tN = nN()) || void 0 === tN ? void 0 : tN.armourAtlasUrl()) && void 0 !== eN ? eN : NN.armourAtlasUrl()
+          var Gs, us;
+          return null !== (Gs = null === (us = ws()) || void 0 === us ? void 0 : us.armourAtlasUrl()) && void 0 !== Gs ? Gs : ss.armourAtlasUrl()
         },
-        lifeformAtlasUrl: eN => HN(nN(), (NN => NN.LIFEFORM_ATLAS_PATHS[eN]), (() => NN.lifeformAtlasUrl(eN))),
-        groupAtlasUrl: eN => HN(nN(), (NN => NN.GROUP_ATLAS_PATHS[eN]), (() => NN.groupAtlasUrl(eN))),
-        particleItemUrl: tN => FN(nN(), (async () => {
-          const NN = await eN.e(49).then((() => eN(58871))).catch((() => null));
-          return (null === NN || void 0 === NN ? void 0 : NN.particleItemSprite(tN)) || null
-        }), (() => NN.particleItemUrl(tN))),
-        blockImageUrl: eN => FN(nN(), (async () => {
-          var NN, nN;
-          return null !== (NN = null === (nN = await KN()) || void 0 === nN ? void 0 : nN.blockImageName(eN)) && void 0 !== NN ? NN : null
-        }), (() => NN.blockImageUrl(eN)))
+        lifeformAtlasUrl: Gs => bs(ws(), (ss => ss.LIFEFORM_ATLAS_PATHS[Gs]), (() => ss.lifeformAtlasUrl(Gs))),
+        groupAtlasUrl: Gs => bs(ws(), (ss => ss.GROUP_ATLAS_PATHS[Gs]), (() => ss.groupAtlasUrl(Gs))),
+        particleItemUrl: us => os(ws(), (async () => {
+          const ss = await Gs.e(49).then((() => Gs(58519))).catch((() => null));
+          return (null === ss || void 0 === ss ? void 0 : ss.particleItemSprite(us)) || null
+        }), (() => ss.particleItemUrl(us))),
+        blockImageUrl: Gs => os(ws(), (async () => {
+          var ss, ws;
+          return null !== (ss = null === (ws = await Ks()) || void 0 === ws ? void 0 : ws.blockImageName(Gs)) && void 0 !== ss ? ss : null
+        }), (() => ss.blockImageUrl(Gs)))
       }
     }
 
-    function KN() {
-      return (0, ON.m)().catch((() => null))
+    function Ks() {
+      return (0, ns.h)().catch((() => null))
     }
 
-    function HN(NN, nN, eN) {
-      return FN(NN, (async () => {
-        var NN;
-        const eN = await KN(),
-          tN = null === eN ? null : nN(eN),
-          ON = null !== (NN = null === tN || void 0 === tN ? void 0 : tN.slice(tN.lastIndexOf("/") + 1)) && void 0 !== NN ? NN : null;
-        return "Player_Atlas" === ON ? null : ON
-      }), eN)
+    function bs(ss, ws, Gs) {
+      return os(ss, (async () => {
+        var ss;
+        const Gs = await Ks(),
+          us = null === Gs ? null : ws(Gs),
+          ns = null !== (ss = null === us || void 0 === us ? void 0 : us.slice(us.lastIndexOf("/") + 1)) && void 0 !== ss ? ss : null;
+        return "Player_Atlas" === ns ? null : ns
+      }), Gs)
     }
-    async function FN(NN, nN, eN) {
-      if (null !== NN) {
-        const eN = await nN(),
-          tN = null === eN ? null : NN.textureUrl(eN);
-        if (null !== tN) return tN
+    async function os(ss, ws, Gs) {
+      if (null !== ss) {
+        const Gs = await ws(),
+          us = null === Gs ? null : ss.textureUrl(Gs);
+        if (null !== us) return us
       }
-      return eN()
+      return Gs()
     }
-    const fN = 0;
+    const Zs = 0;
 
-    function rN(NN) {
-      const nN = [tN.j.ArmourAtlas, tN.j.LifeformAtlas, tN.j.GroupAtlas, tN.j.BlockImage, tN.j.Particle];
-      NN.reload(nN, (NN => {
-        switch (NN.kind) {
-          case tN.j.Particle:
-            return NN.index === tN.k.Item;
-          case tN.j.LifeformAtlas:
-            return NN.word !== fN;
+    function Us(ss) {
+      const ws = [us.f.ArmourAtlas, us.f.LifeformAtlas, us.f.GroupAtlas, us.f.BlockImage, us.f.Particle];
+      ss.reload(ws, (ss => {
+        switch (ss.kind) {
+          case us.f.Particle:
+            return ss.index === us.j.Item;
+          case us.f.LifeformAtlas:
+            return ss.word !== Zs;
           default:
             return !0
         }
       }))
     }
   },
-  45457: (NN, nN, eN) => {
-    eN.d(nN, {
-      b: () => tN,
-      c: () => KN,
-      e: () => ON,
-      h: () => VN
+  45190: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => us,
+      f: () => Ks,
+      i: () => ns,
+      m: () => cs
     });
-    const tN = 1e3;
+    const us = 1e3;
 
-    function ON() {
-      HN((() => {
+    function ns() {
+      bs((() => {
         window.location.reload()
       }))
     }
 
-    function VN() {
+    function cs() {
       return new Promise((() => {}))
     }
 
-    function uN(NN) {
-      HN((() => {
-        window.location.replace(NN(window.location.href))
+    function Es(ss) {
+      bs((() => {
+        window.location.replace(ss(window.location.href))
       }))
     }
 
-    function KN(NN) {
-      Promise.resolve().then((() => eN(133))).then((nN => {
+    function Ks(ss) {
+      Promise.resolve().then((() => Gs(110))).then((ws => {
         let {
-          currentUrl: eN
-        } = nN;
-        uN((() => eN.mergeSearchParamsInto(NN)))
+          currentUrl: Gs
+        } = ws;
+        Es((() => Gs.mergeSearchParamsInto(ss)))
       }), (() => {
-        uN((() => NN))
+        Es((() => ss))
       }))
     }
 
-    function HN(NN) {
-      null !== window.onbeforeunload ? Promise.resolve().then((() => eN(2152))).then((nN => {
+    function bs(ss) {
+      null !== window.onbeforeunload ? Promise.resolve().then((() => Gs(2090))).then((ws => {
         let {
-          prepareForUnloadWithoutConfirmation: eN
-        } = nN;
+          prepareForUnloadWithoutConfirmation: Gs
+        } = ws;
         try {
-          eN()
-        } catch (tN) {
-          console.warn("[bloxd-wasm-client] prepareForUnloadWithoutConfirmation threw: leaving plainly", tN), window.onbeforeunload = null
+          Gs()
+        } catch (us) {
+          console.warn("[bloxd-wasm-client] prepareForUnloadWithoutConfirmation threw: leaving plainly", us), window.onbeforeunload = null
         }
-        NN()
+        ss()
       }), (() => {
-        window.onbeforeunload = null, NN()
-      })) : NN()
+        window.onbeforeunload = null, ss()
+      })) : ss()
     }
   },
-  45429: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => FN,
-      i: () => fN
+  45173: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => os,
+      h: () => Zs
     });
-    var tN = eN(39685),
-      ON = eN(45415),
-      VN = eN(6327),
-      uN = eN(997),
-      KN = eN(39967),
-      HN = eN(45433);
-    async function FN(NN, nN) {
-      return await Promise.all([(0, VN.h)(void 0, !0), (0, uN.o)()]), (0, HN.b)(), (0, tN.j)(NN, ON.e, {
-        ...nN,
-        memoryMaximumBytes: (0, KN.m)()
+    var us = Gs(39547),
+      ns = Gs(45159),
+      cs = Gs(6156),
+      Es = Gs(943),
+      Ks = Gs(39848),
+      bs = Gs(45175);
+    async function os(ss, ws) {
+      return await Promise.all([(0, cs.h)(void 0, !0), (0, Es.o)()]), (0, bs.e)(), (0, us.m)(ss, ns.c, {
+        ...ws,
+        memoryMaximumBytes: (0, Ks.l)()
       })
     }
-    async function fN() {
-      return await (0, VN.h)(void 0, !0), (0, tN.l)((0, KN.m)())
+    async function Zs() {
+      return await (0, cs.h)(void 0, !0), (0, us.q)((0, Ks.l)())
     }
   },
-  45465: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => JN,
-      h: () => dN,
-      k: () => XN,
-      l: () => gN,
-      p: () => YN,
-      t: () => iN
+  45195: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => rs,
+      g: () => Ps,
+      h: () => Cs,
+      j: () => gs,
+      m: () => ms,
+      n: () => Ds
     });
-    var tN = eN(874),
-      ON = eN(21),
-      VN = eN(27),
-      uN = eN(5421),
-      KN = eN(1542),
-      HN = eN(37328),
-      FN = eN(963),
-      fN = eN(125),
-      rN = eN(867);
+    var us = Gs(806),
+      ns = Gs(22),
+      cs = Gs(25),
+      Es = Gs(5290),
+      Ks = Gs(1505),
+      bs = Gs(37211),
+      os = Gs(908),
+      Zs = Gs(100),
+      Us = Gs(802);
 
-    function dN() {
-      var NN;
-      const nN = (0, uN.F)(),
-        eN = function(NN, nN) {
+    function Ps() {
+      var ss;
+      const ws = (0, Es.O)(),
+        Gs = function(ss, ws) {
           return {
-            sampleCount: NN.antiAliasing ? 4 : 1,
-            n: (0, uN.v)(NN.pixelScale, nN),
-            pixelated: (0, uN.t)(NN.pixelSmoothing)
+            sampleCount: ss.antiAliasing ? 4 : 1,
+            n: (0, Es.B)(ss.pixelScale, ws),
+            pixelated: (0, Es.x)(ss.pixelSmoothing)
           }
-        }(ON.d.get("clientEscMenuOptions"), nN);
-      return eN.sampleCount > 1 && (0, HN.b)() && (eN.sampleCount = 1), eN.n = null !== (NN = (0, HN.q)()) && void 0 !== NN ? NN : eN.n, tN.g.includes((0, fN.getSoftwareRenderer)()) && (eN.sampleCount = 1, eN.n = Math.max(eN.n, (0, uN.v)(rN.u.pixelScale, nN))), eN
+        }(ns.e.get("clientEscMenuOptions"), ws);
+      return Gs.sampleCount > 1 && (0, bs.e)() && (Gs.sampleCount = 1), Gs.n = null !== (ss = (0, bs.t)()) && void 0 !== ss ? ss : Gs.n, us.i.includes((0, Zs.getSoftwareRenderer)()) && (Gs.sampleCount = 1, Gs.n = Math.max(Gs.n, (0, Es.B)(Us.u.pixelScale, ws))), Gs
     }
-    let LN = null,
-      BN = null;
-    const jN = new Set;
-    let TN = null;
+    let xs = null,
+      qs = null;
+    const ks = new Set;
+    let Qs = null;
 
-    function hN() {
-      for (const NN of jN) NN()
+    function Ms() {
+      for (const ss of ks) ss()
     }
 
-    function RN() {
-      if (null === LN) {
-        const NN = document.createElement("div");
-        NN.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;visibility:hidden;pointer-events:none", NN.setAttribute("aria-hidden", "true"), document.body.append(NN), BN = NN, LN = new uN.d(NN, hN)
+    function ls() {
+      if (null === xs) {
+        const ss = document.createElement("div");
+        ss.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;visibility:hidden;pointer-events:none", ss.setAttribute("aria-hidden", "true"), document.body.append(ss), qs = ss, xs = new Es.e(ss, Ms)
       }
-      return LN
+      return xs
     }
 
-    function XN(NN) {
-      const nN = (0, uN.o)(),
-        [eN, tN] = RN().size(nN);
-      return (0, uN.j)(eN, tN, nN, NN.n)
+    function Cs(ss) {
+      const ws = (0, Es.l)(),
+        [Gs, us] = ls().size(ws);
+      return (0, Es.i)(Gs, us, ws, ss.n)
     }
 
-    function YN(NN) {
-      var nN, eN, tN, ON;
-      const VN = (0, uN.o)(),
-        [HN, FN] = RN().size(VN);
-      if (HN <= 0 || FN <= 0) return null;
-      const fN = (0, uN.j)(HN, FN, VN, dN().n);
-      return (0, uN.h)(NN, fN), NN.style.left = `${null!==(nN=null===(eN=TN)||void 0===eN?void 0:eN.rect.left)&&void 0!==nN?nN:0}px`, NN.style.top = `${null!==(tN=null===(ON=TN)||void 0===ON?void 0:ON.rect.top)&&void 0!==tN?tN:0}px`, (0, KN.fb)(NN.style, TN), fN
+    function ms(ss) {
+      var ws, Gs, us, ns;
+      const cs = (0, Es.l)(),
+        [bs, os] = ls().size(cs);
+      if (bs <= 0 || os <= 0) return null;
+      const Zs = (0, Es.i)(bs, os, cs, Ps().n);
+      return (0, Es.f)(ss, Zs), ss.style.left = `${null!==(ws=null===(Gs=Qs)||void 0===Gs?void 0:Gs.rect.left)&&void 0!==ws?ws:0}px`, ss.style.top = `${null!==(us=null===(ns=Qs)||void 0===ns?void 0:ns.rect.top)&&void 0!==us?us:0}px`, (0, Ks.pb)(ss.style, Qs), Zs
     }
 
-    function gN(NN) {
-      TN = NN, RN(), (0, KN.Y)(BN.style, NN, ""), hN()
+    function gs(ss) {
+      Qs = ss, ls(), (0, Ks.fb)(qs.style, ss, ""), Ms()
     }
 
-    function JN(NN, nN) {
-      NN.style.imageRendering = (0, uN.J)(nN.pixelated)
+    function rs(ss, ws) {
+      ss.style.imageRendering = (0, Es.R)(ws.pixelated)
     }
 
-    function iN(NN, nN) {
-      const eN = (0, VN.l)("appManagerUpdated|clientEscMenuOptions", (() => {
-          JN(NN, dN()), nN()
+    function Ds(ss, ws) {
+      const Gs = (0, cs.n)("appManagerUpdated|clientEscMenuOptions", (() => {
+          rs(ss, Ps()), ws()
         })),
-        tN = (0, HN.E)(nN),
-        ON = (0, FN.m)(nN);
-      return RN(), jN.add(nN), () => {
-        eN(), tN(), ON(), jN.delete(nN)
+        us = (0, bs.I)(ws),
+        ns = (0, os.m)(ws);
+      return ls(), ks.add(ws), () => {
+        Gs(), us(), ns(), ks.delete(ws)
       }
     }
   },
-  45546: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => VN
+  45264: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => cs
     });
-    var tN = eN(45555),
-      ON = eN(45538);
-    const VN = new class {
-      constructor(NN) {
-        this.pack = NN, this.game = void 0, this.settle = null, this.hold = null, this.endedWhileHeld = !1, this.gameListeners = new Set, NN.onWanted((() => {
+    var us = Gs(45269),
+      ns = Gs(45257);
+    const cs = new class {
+      constructor(ss) {
+        this.pack = ss, this.game = void 0, this.settle = null, this.hold = null, this.endedWhileHeld = !1, this.gameListeners = new Set, ss.onWanted((() => {
           this.release()
         }))
       }
-      setGame(NN) {
-        if (void 0 === NN && null !== this.hold) return void(this.endedWhileHeld = !0);
+      setGame(ss) {
+        if (void 0 === ss && null !== this.hold) return void(this.endedWhileHeld = !0);
         this.hold = null, this.endedWhileHeld = !1;
-        const nN = this.inGame();
-        if (this.game = NN, this.update(), this.inGame() !== nN)
-          for (const eN of this.gameListeners) eN()
+        const ws = this.inGame();
+        if (this.game = ss, this.update(), this.inGame() !== ws)
+          for (const Gs of this.gameListeners) Gs()
       }
       inGame() {
         return void 0 !== this.game
       }
-      onGameChange(NN) {
-        return this.gameListeners.add(NN), () => {
-          this.gameListeners.delete(NN)
+      onGameChange(ss) {
+        return this.gameListeners.add(ss), () => {
+          this.gameListeners.delete(ss)
         }
       }
-      unwantedLeave(NN) {
-        NN && void 0 !== this.game ? this.hold = {
+      unwantedLeave(ss) {
+        ss && void 0 !== this.game ? this.hold = {
           game: this.game
         } : this.release()
       }
       rejoinHold() {
         return this.hold
       }
-      releaseHold(NN) {
-        null !== NN && NN === this.hold && this.release()
+      releaseHold(ss) {
+        null !== ss && ss === this.hold && this.release()
       }
       release() {
         if (null === this.hold) return;
-        const NN = this.endedWhileHeld;
-        this.hold = null, this.endedWhileHeld = !1, NN && this.setGame(void 0)
+        const ss = this.endedWhileHeld;
+        this.hold = null, this.endedWhileHeld = !1, ss && this.setGame(void 0)
       }
-      setSettled(NN) {
-        this.settle = NN, this.update()
+      setSettled(ss) {
+        this.settle = ss, this.update()
       }
       update() {
-        void 0 === this.game ? this.pack.setSessionFiles(void 0) : null !== this.settle && (0, tN.b)(this.settle.state, this.game) && this.pack.setSessionFiles(this.settle.files)
+        void 0 === this.game ? this.pack.setSessionFiles(void 0) : null !== this.settle && (0, us.e)(this.settle.state, this.game) && this.pack.setSessionFiles(this.settle.files)
       }
-    }(ON.h)
+    }(ns.f)
   },
-  45532: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => KN,
-      g: () => YN,
-      h: () => HN,
-      l: () => ZN,
-      m: () => rN,
-      n: () => wN,
-      r: () => GN,
-      t: () => sN
+  45249: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => Ks,
+      g: () => ms,
+      k: () => bs,
+      o: () => Fs,
+      q: () => Us,
+      r: () => ys,
+      t: () => Os,
+      x: () => Is
     });
-    var tN = eN(3145);
-    const ON = 8388608,
-      VN = 1e3,
-      uN = 3e4;
-    class KN extends Error {
-      constructor(NN, nN, eN) {
-        super(`${"fetch"===NN?"fetching":"decoding"} ${nN} failed`, eN), this.stage = NN, this.source = nN, this.name = "ShellImageError"
+    var us = Gs(3021);
+    const ns = 8388608,
+      cs = 1e3,
+      Es = 3e4;
+    class Ks extends Error {
+      constructor(ss, ws, Gs) {
+        super(`${"fetch"===ss?"fetching":"decoding"} ${ws} failed`, Gs), this.stage = ss, this.source = ws, this.name = "ShellImageError"
       }
     }
-    async function HN(NN) {
-      let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : tN.L,
-        eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none";
-      return dN(await FN(NN, nN), "string" === typeof NN ? NN : null, eN)
+    async function bs(ss) {
+      let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : us.D,
+        Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none";
+      return Ps(await os(ss, ws), "string" === typeof ss ? ss : null, Gs)
     }
-    async function FN(NN, nN) {
-      if ("string" !== typeof NN) return NN;
+    async function os(ss, ws) {
+      if ("string" !== typeof ss) return ss;
       try {
-        return await nN(NN)
-      } catch (eN) {
-        throw new KN("fetch", NN, {
-          cause: eN
+        return await ws(ss)
+      } catch (Gs) {
+        throw new Ks("fetch", ss, {
+          cause: Gs
         })
       }
     }
-    let fN = null;
+    let Zs = null;
 
-    function rN(NN) {
-      fN = NN
+    function Us(ss) {
+      Zs = ss
     }
-    async function dN(NN, nN, eN) {
-      const tN = fN,
-        ON = null === tN ? 0 : performance.now();
-      let VN, uN = 0;
+    async function Ps(ss, ws, Gs) {
+      const us = Zs,
+        ns = null === us ? 0 : performance.now();
+      let cs, Es = 0;
       try {
-        const nN = new Blob([NN.slice()], {
+        const ws = new Blob([ss.slice()], {
             type: "image/png"
           }),
-          ON = createImageBitmap(nN, {
+          ns = createImageBitmap(ws, {
             premultiplyAlpha: "none",
             colorSpaceConversion: "none",
-            imageOrientation: eN
+            imageOrientation: Gs
           });
-        uN = null === tN ? 0 : performance.now(), VN = await ON
-      } catch (HN) {
-        throw new KN("decode", null !== nN && void 0 !== nN ? nN : `${NN.byteLength} bytes`, {
-          cause: HN
+        Es = null === us ? 0 : performance.now(), cs = await ns
+      } catch (bs) {
+        throw new Ks("decode", null !== ws && void 0 !== ws ? ws : `${ss.byteLength} bytes`, {
+          cause: bs
         })
       }
-      if (null !== tN) try {
-        tN({
-          url: nN,
-          bytes: NN.byteLength,
-          width: VN.width,
-          height: VN.height,
-          startMs: ON,
-          returnedMs: uN,
+      if (null !== us) try {
+        us({
+          url: ws,
+          bytes: ss.byteLength,
+          width: cs.width,
+          height: cs.height,
+          startMs: ns,
+          returnedMs: Es,
           resolvedMs: performance.now()
         })
-      } catch (FN) {
-        console.warn("an image decode listener threw", FN)
+      } catch (os) {
+        console.warn("an image decode listener threw", os)
       }
-      return VN
+      return cs
     }
-    let LN = null;
-    const BN = new Map;
-    let jN = 1;
-    const TN = new Map,
-      hN = new Map,
-      RN = new Map;
-    let XN = null;
+    let xs = null;
+    const qs = new Map;
+    let ks = 1;
+    const Qs = new Map,
+      Ms = new Map,
+      ls = new Map;
+    let Cs = null;
 
-    function YN(NN) {
-      var nN;
-      if (LN = NN, null !== NN) {
-        null === (nN = NN.quN) || void 0 === nN || nN.call(NN, iN);
-        for (const [nN, eN] of BN) gN(NN, nN, eN);
-        BN.clear()
+    function ms(ss) {
+      var ws;
+      if (xs = ss, null !== ss) {
+        null === (ws = ss.mJs) || void 0 === ws || ws.call(ss, Ds);
+        for (const [ws, Gs] of qs) gs(ss, ws, Gs);
+        qs.clear()
       }
     }
 
-    function gN(NN, nN, eN) {
-      TN.has(nN) && void 0 !== NN.nKN ? NN.nKN(nN, eN) : NN.AuN(nN, eN)
+    function gs(ss, ws, Gs) {
+      Qs.has(ws) && void 0 !== ss.DJs ? ss.DJs(ws, Gs) : ss.gJs(ws, Gs)
     }
 
-    function JN(NN, nN) {
-      LN ? gN(LN, NN, nN) : BN.set(NN, nN)
+    function rs(ss, ws) {
+      xs ? gs(xs, ss, ws) : qs.set(ss, ws)
     }
 
-    function iN(NN) {
-      const nN = TN.get(NN);
-      void 0 === nN || nN.decoding || (nN.decoding = !0, dN(nN.bytes, nN.url, nN.orientation).then((eN => {
-        nN.decoding = !1, TN.get(NN) === nN ? (nN.failures = 0, JN(NN, eN)) : eN.close()
-      }), (eN => {
-        nN.decoding = !1, nN.failures++, 1 === nN.failures && console.warn(`shellImages: decoding image ${NN} again failed; trying again until it decodes`, eN), setTimeout((() => {
-          iN(NN)
-        }), Math.min(VN * 2 ** (nN.failures - 1), uN))
+    function Ds(ss) {
+      const ws = Qs.get(ss);
+      void 0 === ws || ws.decoding || (ws.decoding = !0, Ps(ws.bytes, ws.url, ws.orientation).then((Gs => {
+        ws.decoding = !1, Qs.get(ss) === ws ? (ws.failures = 0, rs(ss, Gs)) : Gs.close()
+      }), (Gs => {
+        ws.decoding = !1, ws.failures++, 1 === ws.failures && console.warn(`shellImages: decoding image ${ss} again failed; trying again until it decodes`, Gs), setTimeout((() => {
+          Ds(ss)
+        }), Math.min(cs * 2 ** (ws.failures - 1), Es))
       })))
     }
 
-    function wN(NN) {
-      const nN = jN++;
-      return JN(nN, NN), nN
+    function ys(ss) {
+      const ws = ks++;
+      return rs(ws, ss), ws
     }
-    async function ZN(NN, nN) {
-      let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : tN.L,
-        ON = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "none",
-        VN = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-      if (VN && "string" === typeof nN && function() {
-          if (null === XN) {
+    async function Fs(ss, ws) {
+      let Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : us.D,
+        ns = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "none",
+        cs = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+      if (cs && "string" === typeof ws && function() {
+          if (null === Cs) {
             if ("undefined" === typeof window) return !1;
-            let NN = new URLSearchParams(window.location.search).get("labAtlasReuse");
-            if (null === NN) try {
-              NN = window.localStorage.getItem("labAtlasReuse")
+            let ss = new URLSearchParams(window.location.search).get("labAtlasReuse");
+            if (null === ss) try {
+              ss = window.localStorage.getItem("labAtlasReuse")
             } catch {}
-            XN = "off" !== NN
+            Cs = "off" !== ss
           }
-          return XN
+          return Cs
         }()) {
-        const tN = function(NN, nN, eN, tN) {
-          const ON = `${eN} ${NN}`,
-            VN = hN.get(ON);
-          if (void 0 === VN) {
-            const VN = {
-              key: ON,
-              holders: new Set([tN]),
-              loaded: bN(NN, nN, eN, !0)
+        const us = function(ss, ws, Gs, us) {
+          const ns = `${Gs} ${ss}`,
+            cs = Ms.get(ns);
+          if (void 0 === cs) {
+            const cs = {
+              key: ns,
+              holders: new Set([us]),
+              loaded: zs(ss, ws, Gs, !0)
             };
-            return hN.set(ON, VN), VN.loaded.then((NN => {
-              RN.set(NN.id, VN)
+            return Ms.set(ns, cs), cs.loaded.then((ss => {
+              ls.set(ss.id, cs)
             }), (() => {
-              hN.get(ON) === VN && hN.delete(ON)
-            })), VN.loaded
+              Ms.get(ns) === cs && Ms.delete(ns)
+            })), cs.loaded
           }
-          if (VN.holders.has(tN)) return null;
-          return VN.holders.add(tN), VN.loaded.catch((() => bN(NN, nN, eN, !0)))
-        }(nN, eN, ON, NN);
-        if (null !== tN) return tN
+          if (cs.holders.has(us)) return null;
+          return cs.holders.add(us), cs.loaded.catch((() => zs(ss, ws, Gs, !0)))
+        }(ws, Gs, ns, ss);
+        if (null !== us) return us
       }
-      return bN(nN, eN, ON, VN)
+      return zs(ws, Gs, ns, cs)
     }
-    async function bN(NN, nN, eN, tN) {
-      const VN = "string" === typeof NN ? NN : null,
-        uN = await FN(NN, nN),
-        KN = await dN(uN, VN, eN),
+    async function zs(ss, ws, Gs, us) {
+      const cs = "string" === typeof ss ? ss : null,
+        Es = await os(ss, ws),
+        Ks = await Ps(Es, cs, Gs),
         {
-          width: HN,
-          height: fN
-        } = KN,
-        rN = jN++;
-      return tN && HN * fN * 4 >= ON && TN.set(rN, {
-        bytes: uN.slice(),
-        url: VN,
-        orientation: eN,
+          width: bs,
+          height: Zs
+        } = Ks,
+        Us = ks++;
+      return us && bs * Zs * 4 >= ns && Qs.set(Us, {
+        bytes: Es.slice(),
+        url: cs,
+        orientation: Gs,
         decoding: !1,
         failures: 0
-      }), JN(rN, KN), {
-        id: rN,
-        width: HN,
-        height: fN
+      }), rs(Us, Ks), {
+        id: Us,
+        width: bs,
+        height: Zs
       }
     }
 
-    function GN(NN, nN) {
-      const eN = RN.get(nN);
-      void 0 !== eN && (!eN.holders.delete(NN) || eN.holders.size > 0) || cN(nN)
+    function Os(ss, ws) {
+      const Gs = ls.get(ws);
+      void 0 !== Gs && (!Gs.holders.delete(ss) || Gs.holders.size > 0) || es(ws)
     }
 
-    function sN(NN) {
-      const nN = RN.get(NN);
-      void 0 !== nN && nN.holders.size > 0 ? console.warn(`[lab-atlasreuse] image ${NN} is shared: releaseHeldImage releases it once its last holder does`) : cN(NN)
+    function Is(ss) {
+      const ws = ls.get(ss);
+      void 0 !== ws && ws.holders.size > 0 ? console.warn(`[lab-atlasreuse] image ${ss} is shared: releaseHeldImage releases it once its last holder does`) : es(ss)
     }
 
-    function cN(NN) {
-      var nN;
-      const eN = RN.get(NN);
-      void 0 !== eN && (RN.delete(NN), hN.get(eN.key) === eN && hN.delete(eN.key)), TN.delete(NN);
-      const tN = BN.get(NN);
-      if (tN) return tN.close(), void BN.delete(NN);
-      null === (nN = LN) || void 0 === nN || nN.eKN(NN)
+    function es(ss) {
+      var ws;
+      const Gs = ls.get(ss);
+      void 0 !== Gs && (ls.delete(ss), Ms.get(Gs.key) === Gs && Ms.delete(Gs.key)), Qs.delete(ss);
+      const us = qs.get(ss);
+      if (us) return us.close(), void qs.delete(ss);
+      null === (ws = xs) || void 0 === ws || ws.yJs(ss)
     }
   },
-  45424: (NN, nN, eN) => {
-    NN.exports = eN.p + "static/media/bloxd_wasm_models_bg.305483d82c834c869c2c.wasm"
+  45164: (ss, ws, Gs) => {
+    ss.exports = Gs.p + "static/media/bloxd_wasm_models_bg.b235ad12deb1c1aeb857.wasm"
   },
-  45419: (NN, nN, eN) => {
-    NN.exports = eN.p + "static/media/bloxd_wasm_workers_bg.8d33157de0e83fef31cd.wasm"
+  45162: (ss, ws, Gs) => {
+    ss.exports = Gs.p + "static/media/bloxd_wasm_workers_bg.206bd311e243a6c84dbc.wasm"
   },
-  42194: NN => {
-    NN.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v+LFy8yvH//noGXl/ccuq8A/vQKd00yOdIAAAAASUVORK5CYII="
+  41970: ss => {
+    ss.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v+LFy8yvH//noGXl/ccuq8A/vQKd00yOdIAAAAASUVORK5CYII="
   },
-  42182: NN => {
-    NN.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAALUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMnBzczN8/PjxHLLPAORwCnfkvOdNAAAAAElFTkSuQmCC"
+  41960: ss => {
+    ss.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAALUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMnBzczN8/PjxHLLPAORwCnfkvOdNAAAAAElFTkSuQmCC"
   },
-  42197: NN => {
-    NN.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
+  41972: ss => {
+    ss.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
   },
-  42180: NN => {
-    NN.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAANUlEQVQYGWM8CwQMeAATHjmw1JBQAHLp/wMHDvy/ePHi/4CAgP937tz5Ly6u+5/P3uw/KAgAgjwWhHm22JoAAAAASUVORK5CYII="
+  41957: ss => {
+    ss.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAANUlEQVQYGWM8CwQMeAATHjmw1JBQAHLp/wMHDvy/ePHi/4CAgP937tz5Ly6u+5/P3uw/KAgAgjwWhHm22JoAAAAASUVORK5CYII="
   },
-  42185: NN => {
-    NN.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
+  41968: ss => {
+    ss.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
   },
-  45415: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => ON,
-      e: () => tN
+  45159: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => ns,
+      c: () => us
     });
-    const tN = {
+    const us = {
       name: "bloxd_wasm_workers",
       url: function() {
-        return new eN.U(eN(45419))
+        return new Gs.U(Gs(45162))
       }
     };
-    const ON = {
+    const ns = {
       name: "bloxd_wasm_models",
       url: function() {
-        return new eN.U(eN(45424))
+        return new Gs.U(Gs(45164))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

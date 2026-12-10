@@ -1,52 +1,52 @@
 export const id = 234;
 export const ids = [234];
 export const modules = {
-  37128: (NN, nN, eN) => {
-    eN.r(nN), eN.d(nN, {
-      CreateCustomLobby: () => cN
+  37003: (ss, ws, Gs) => {
+    Gs.r(ws), Gs.d(ws, {
+      CreateCustomLobby: () => es
     });
-    eN(37132);
-    var tN = eN(6586),
-      ON = eN(77),
-      VN = eN(2092),
-      uN = eN(1354),
-      KN = eN.n(uN),
-      HN = eN(5573),
-      FN = eN(1375),
-      fN = eN(1448),
-      rN = eN(2840),
-      dN = eN(1797),
-      LN = eN(37138),
-      BN = eN(1441),
-      jN = eN(138),
-      TN = eN(1875),
-      hN = eN(21),
-      RN = eN(1803),
-      XN = eN(742),
-      YN = eN(7348),
-      gN = eN(143),
-      JN = eN(772),
-      iN = eN(423),
-      wN = eN(7362),
-      ZN = eN(1709),
-      bN = eN(37144),
-      GN = eN(37147),
-      sN = eN(1521);
+    Gs(37007);
+    var us = Gs(6450),
+      ns = Gs(67),
+      cs = Gs(2034),
+      Es = Gs(1294),
+      Ks = Gs.n(Es),
+      bs = Gs(5450),
+      os = Gs(1315),
+      Zs = Gs(1396),
+      Us = Gs(2710),
+      Ps = Gs(1733),
+      xs = Gs(37011),
+      qs = Gs(1389),
+      ks = Gs(119),
+      Qs = Gs(1817),
+      Ms = Gs(22),
+      ls = Gs(1740),
+      Cs = Gs(701),
+      ms = Gs(7210),
+      gs = Gs(123),
+      rs = Gs(743),
+      Ds = Gs(394),
+      ys = Gs(7218),
+      Fs = Gs(1656),
+      zs = Gs(37020),
+      Os = Gs(37029),
+      Is = Gs(1481);
 
-    function cN(NN) {
-      var nN, eN, uN, cN;
+    function es(ss) {
+      var ws, Gs, Es, es;
       let {
-        gameNameWithVariation: oN,
-        close: yN,
-        initialDefaultGamemode: CN
-      } = NN;
+        gameNameWithVariation: Bs,
+        close: Hs,
+        initialDefaultGamemode: Ts
+      } = ss;
       const {
-        t: MN
-      } = (0, BN.D)(), DN = (0, TN.useNavigatePreserveSearch)(), [pN, vN] = (0, ON.useState)("Enter"), [IN, SN] = (0, ON.useState)(""), kN = ON.useRef(null), UN = null === (nN = gN.b[oN]) || void 0 === nN ? void 0 : nN.showWorldsInsteadOfCustomLobbies, QN = UN ? 1 : null === (eN = gN.b[oN]) || void 0 === eN ? void 0 : eN.customLobbyCustomSchematicLimit, [lN, xN] = (0, ON.useState)(!UN);
-      CN || (CN = "classic_creative" === oN || "classic_creativeFlat" === oN ? "creative" : "classic" === oN ? "peaceful" : "survival");
-      const aN = {
+        t: hs
+      } = (0, qs.B)(), Ss = (0, Qs.useNavigatePreserveSearch)(), [ts, Rs] = (0, ns.useState)("Enter"), [Ws, Vs] = (0, ns.useState)(""), Ls = ns.useRef(null), ps = null === (ws = gs.d[Bs]) || void 0 === ws ? void 0 : ws.showWorldsInsteadOfCustomLobbies, vs = ps ? 1 : null === (Gs = gs.d[Bs]) || void 0 === Gs ? void 0 : Gs.customLobbyCustomSchematicLimit, [Ys, as] = (0, ns.useState)(!ps);
+      Ts || (Ts = "classic_creative" === Bs || "classic_creativeFlat" === Bs ? "creative" : "classic" === Bs ? "peaceful" : "survival");
+      const fs = {
         baseOptions: {
-          gameNameWithVariation: UN ? "classic" : oN,
+          gameNameWithVariation: ps ? "classic" : Bs,
           name: "",
           visibility: "unlisted"
         },
@@ -56,13 +56,13 @@ export const modules = {
           emojis: ""
         },
         mapOptions: {
-          mapType: "classic_creativeFlat" === oN ? "flat" : "default",
+          mapType: "classic_creativeFlat" === Bs ? "flat" : "default",
           schematicIdList: []
         },
         worldOptions: null
       };
-      UN && (aN.worldOptions = {
-        defaultGamemode: CN,
+      ps && (fs.worldOptions = {
+        defaultGamemode: Ts,
         disableProtectors: !1,
         spawnProtection: !0,
         disableTpRequests: !1,
@@ -79,641 +79,641 @@ export const modules = {
         enableSpawnReset: !1,
         enableDayNight: !0
       });
-      const [PN, EN] = (0, ON.useState)(aN), [mN, WN] = (0, ON.useState)(null);
+      const [Ns, Xs] = (0, ns.useState)(fs), [As, ds] = (0, ns.useState)(null);
 
-      function zN(NN, nN) {
-        EN({
-          ...PN,
+      function is(ss, ws) {
+        Xs({
+          ...Ns,
           baseOptions: {
-            ...PN.baseOptions,
-            [NN]: nN
+            ...Ns.baseOptions,
+            [ss]: ws
           }
         })
       }
 
-      function qN(NN, nN) {
-        EN({
-          ...PN,
+      function sw(ss, ws) {
+        Xs({
+          ...Ns,
           listedOptions: {
-            ...PN.listedOptions,
-            [NN]: nN
+            ...Ns.listedOptions,
+            [ss]: ws
           }
         })
       }
 
-      function AN(NN, nN) {
-        EN({
-          ...PN,
+      function ww(ss, ws) {
+        Xs({
+          ...Ns,
           worldOptions: {
-            ...PN.worldOptions,
-            [NN]: nN
+            ...Ns.worldOptions,
+            [ss]: ws
           }
         })
       }
 
-      function Nn(NN) {
-        EN({
-          ...PN,
+      function Gw(ss) {
+        Xs({
+          ...Ns,
           mapOptions: {
-            ...PN.mapOptions,
-            ...NN
+            ...Ns.mapOptions,
+            ...ss
           }
         })
-      }(0, ON.useEffect)((() => {
-        rN.d.getNewStarterName().then((NN => {
-          EN((nN => "" !== nN.baseOptions.name ? nN : {
-            ...nN,
+      }(0, ns.useEffect)((() => {
+        Us.b.getNewStarterName().then((ss => {
+          Xs((ws => "" !== ws.baseOptions.name ? ws : {
+            ...ws,
             baseOptions: {
-              ...nN.baseOptions,
-              name: NN
+              ...ws.baseOptions,
+              name: ss
             }
           }))
-        })).catch((NN => {
-          console.error("Error getting new starter name:", NN)
+        })).catch((ss => {
+          console.error("Error getting new starter name:", ss)
         }))
-      }), []), (0, ON.useEffect)((() => {
-        "customSchematic" === PN.mapOptions.mapType && null === mN && (0, FN.postJsonWithMetricsCookiesAndJsonResponse)(`${fN.clientSideServerUrls.indexUrl}/index/schematic/get-owned-schematics`, {}, {
+      }), []), (0, ns.useEffect)((() => {
+        "customSchematic" === Ns.mapOptions.mapType && null === As && (0, os.postJsonWithMetricsCookiesAndJsonResponse)(`${Zs.clientSideServerUrls.indexUrl}/index/schematic/get-owned-schematics`, {}, {
           retries: 0,
           minTimeout: 3e3
-        }).then((NN => {
-          WN(NN)
+        }).then((ss => {
+          ds(ss)
         }))
-      }), [PN.mapOptions.mapType, mN]);
-      const nn = {
+      }), [Ns.mapOptions.mapType, As]);
+      const uw = {
           tpRequests: {
-            isEnabled: () => !PN.worldOptions.disableTpRequests,
-            bJ: NN => {
-              AN("disableTpRequests", !NN)
+            isEnabled: () => !Ns.worldOptions.disableTpRequests,
+            Rm: ss => {
+              ww("disableTpRequests", !ss)
             }
           },
           spawnProtection: {
-            isEnabled: () => PN.worldOptions.spawnProtection,
-            bJ: NN => {
-              AN("spawnProtection", NN)
+            isEnabled: () => Ns.worldOptions.spawnProtection,
+            Rm: ss => {
+              ww("spawnProtection", ss)
             }
           },
           spawnReset: {
-            isEnabled: () => PN.worldOptions.enableSpawnReset,
-            bJ: NN => {
-              AN("enableSpawnReset", NN)
+            isEnabled: () => Ns.worldOptions.enableSpawnReset,
+            Rm: ss => {
+              ww("enableSpawnReset", ss)
             }
           },
           smpMarketplace: {
-            isEnabled: () => PN.worldOptions.enableSmpMarketplace,
-            bJ: NN => {
-              AN("enableSmpMarketplace", NN)
+            isEnabled: () => Ns.worldOptions.enableSmpMarketplace,
+            Rm: ss => {
+              ww("enableSmpMarketplace", ss)
             }
           },
           survivalGuns: {
-            isEnabled: () => PN.worldOptions.enableSurvivalGuns,
-            bJ: NN => {
-              AN("enableSurvivalGuns", NN)
+            isEnabled: () => Ns.worldOptions.enableSurvivalGuns,
+            Rm: ss => {
+              ww("enableSurvivalGuns", ss)
             }
           },
           fallDamage: {
-            isEnabled: () => !PN.worldOptions.disableFallDamage,
-            bJ: NN => {
-              AN("disableFallDamage", !NN)
+            isEnabled: () => !Ns.worldOptions.disableFallDamage,
+            Rm: ss => {
+              ww("disableFallDamage", !ss)
             }
           },
           dayNight: {
-            isEnabled: () => PN.worldOptions.enableDayNight,
-            bJ: NN => {
-              AN("enableDayNight", NN)
+            isEnabled: () => Ns.worldOptions.enableDayNight,
+            Rm: ss => {
+              ww("enableDayNight", ss)
             }
           }
         },
-        en = "Enter" !== pN,
-        tn = (0, sN.jsx)(YN.g, {
+        nw = "Enter" !== ts,
+        Ew = (0, Is.jsx)(ms.f, {
           className: "NameInput",
           label: "general:name",
-          disabled: "Enter" !== pN,
-          children: (0, sN.jsx)(VN.d, {
-            domRef: kN,
-            onValueChange: (NN, nN) => {
-              const eN = (0, iN.gb)(NN);
-              zN("name", eN), kN.current.value = eN
+          disabled: "Enter" !== ts,
+          children: (0, Is.jsx)(cs.c, {
+            domRef: Ls,
+            onValueChange: (ss, ws) => {
+              const Gs = (0, Ds.mb)(ss);
+              is("name", Gs), Ls.current.value = Gs
             },
-            maxLength: iN.G,
-            defaultValue: PN.baseOptions.name
+            maxLength: Ds.H,
+            defaultValue: Ns.baseOptions.name
           })
         });
-      return (0, sN.jsxs)("div", {
-        className: KN()("CreateCustomLobby", {
-          CreateCustomLobbySuccess: "Success" === pN,
-          AdvancedMode: lN
+      return (0, Is.jsxs)("div", {
+        className: Ks()("CreateCustomLobby", {
+          CreateCustomLobbySuccess: "Success" === ts,
+          AdvancedMode: Ys
         }),
-        children: ["Success" === pN && (0, sN.jsxs)("div", {
+        children: ["Success" === ts && (0, Is.jsxs)("div", {
           className: "CreateCustomLobbySuccessOverlay",
-          children: [(0, sN.jsxs)("div", {
+          children: [(0, Is.jsxs)("div", {
             className: "CreateCustomLobbySuccessTitle FullyFancyText AnimFadeInScaleUp",
-            children: [(0, sN.jsx)(ZN.d, {
+            children: [(0, Is.jsx)(Fs.e, {
               name: "check"
-            }), (0, sN.jsx)(RN.c, {})]
-          }), (0, sN.jsx)("div", {
+            }), (0, Is.jsx)(ls.e, {})]
+          }), (0, Is.jsx)("div", {
             className: "CreateCustomLobbySuccessButtons AnimFadeInScaleUp",
-            children: (0, sN.jsx)(dN.m, {
+            children: (0, Is.jsx)(Ps.q, {
               padDefaultFocus: !0,
               onClick: () => {
-                (0, hN.o)("worldCreation"), DN((0, jN.d)(oN, PN.baseOptions.name))
+                (0, Ms.p)("worldCreation"), Ss((0, ks.b)(Bs, Ns.baseOptions.name))
               },
-              children: MN("homePage:joinLobbyName", {
-                lobbyName: PN.baseOptions.name
+              children: hs("homePage:joinLobbyName", {
+                lobbyName: Ns.baseOptions.name
               })
             })
           })]
-        }), (0, sN.jsx)("div", {
+        }), (0, Is.jsx)("div", {
           className: "CreateCustomLobbyTitleContainer",
-          children: (0, sN.jsx)("div", {
+          children: (0, Is.jsx)("div", {
             className: "CreateCustomLobbyTitle",
-            children: MN(UN ? "homePage:createWorld" : "homePage:createCustomLobby")
+            children: hs(ps ? "homePage:createWorld" : "homePage:createCustomLobby")
           })
-        }), (0, sN.jsx)(GN.d, {
-          locked: en,
-          children: (0, sN.jsxs)("div", {
+        }), (0, Is.jsx)(Os.e, {
+          locked: nw,
+          children: (0, Is.jsxs)("div", {
             className: "CreateCustomLobbyFields",
-            children: [!lN && tn, lN && (0, sN.jsxs)("div", {
+            children: [!Ys && Ew, Ys && (0, Is.jsxs)("div", {
               className: "BloxdForm",
-              children: [(0, sN.jsx)("div", {
+              children: [(0, Is.jsx)("div", {
                 className: "SectionTitle",
-                children: MN("customLobby:generalOptions")
-              }), (0, sN.jsxs)("div", {
+                children: hs("customLobby:generalOptions")
+              }), (0, Is.jsxs)("div", {
                 className: "SectionBody",
-                children: [tn, (0, sN.jsx)(YN.g, {
+                children: [Ew, (0, Is.jsx)(ms.f, {
                   label: "customLobby:visibility",
-                  circleInfoText: MN("customLobby:visibilityDescription"),
-                  disabled: "Enter" !== pN,
-                  children: (0, sN.jsx)(HN.c, {
-                    options: tN.k.map((NN => ({
-                      value: NN,
-                      label: tN.d[NN]
+                  circleInfoText: hs("customLobby:visibilityDescription"),
+                  disabled: "Enter" !== ts,
+                  children: (0, Is.jsx)(bs.b, {
+                    options: us.s.map((ss => ({
+                      value: ss,
+                      label: us.f[ss]
                     }))),
-                    value: PN.baseOptions.visibility,
-                    onChange: NN => {
-                      zN("visibility", NN.value)
+                    value: Ns.baseOptions.visibility,
+                    onChange: ss => {
+                      is("visibility", ss.value)
                     }
                   })
                 })]
               })]
-            }), UN && (0, sN.jsx)(bN.e, {
-              value: PN.worldOptions.defaultGamemode,
-              onChange: NN => {
-                AN("defaultGamemode", NN)
+            }), ps && (0, Is.jsx)(zs.e, {
+              value: Ns.worldOptions.defaultGamemode,
+              onChange: ss => {
+                ww("defaultGamemode", ss)
               },
-              showAll: lN,
-              disabled: en
-            }), (UN || !(0, XN.G)(QN) && QN > 0) && (0, sN.jsx)(bN.i, {
-              mapTypes: UN ? tN.z : tN.j,
-              value: PN.mapOptions.mapType,
-              onChange: NN => {
-                const nN = {
-                  mapType: NN
+              showAll: Ys,
+              disabled: nw
+            }), (ps || !(0, Cs.H)(vs) && vs > 0) && (0, Is.jsx)(zs.i, {
+              mapTypes: ps ? us.C : us.p,
+              value: Ns.mapOptions.mapType,
+              onChange: ss => {
+                const ws = {
+                  mapType: ss
                 };
-                "customSchematic" !== NN && (nN.schematicIdList = []), Nn(nN)
+                "customSchematic" !== ss && (ws.schematicIdList = []), Gw(ws)
               },
-              showAll: lN,
-              disabled: en,
-              children: "customSchematic" === PN.mapOptions.mapType && (0, sN.jsxs)(sN.Fragment, {
-                children: [(0, sN.jsxs)("div", {
+              showAll: Ys,
+              disabled: nw,
+              children: "customSchematic" === Ns.mapOptions.mapType && (0, Is.jsxs)(Is.Fragment, {
+                children: [(0, Is.jsxs)("div", {
                   className: "SchematicListTitle AnimFadeIn",
-                  children: [UN && MN("customLobby:selectWorldSchematic"), !UN && MN("customLobby:selectCustomLobbySchematics", {
-                    schematicLimit: QN
+                  children: [ps && hs("customLobby:selectWorldSchematic"), !ps && hs("customLobby:selectCustomLobbySchematics", {
+                    schematicLimit: vs
                   })]
-                }), (0, sN.jsx)("div", {
-                  className: KN()("SchematicListContainer AnimFadeIn", {
-                    SchematicListContainerDisabled: "Enter" !== pN
+                }), (0, Is.jsx)("div", {
+                  className: Ks()("SchematicListContainer AnimFadeIn", {
+                    SchematicListContainerDisabled: "Enter" !== ts
                   }),
-                  children: (0, sN.jsx)(LN.d, {
-                    loading: null === mN,
-                    schematics: null !== mN && void 0 !== mN ? mN : [],
-                    onSchematicPicked: function(NN) {
-                      const nN = PN.mapOptions.schematicIdList;
-                      if (nN.includes(NN.schematicId)) Nn({
-                        schematicIdList: nN.filter((nN => nN !== NN.schematicId))
+                  children: (0, Is.jsx)(xs.c, {
+                    loading: null === As,
+                    schematics: null !== As && void 0 !== As ? As : [],
+                    onSchematicPicked: function(ss) {
+                      const ws = Ns.mapOptions.schematicIdList;
+                      if (ws.includes(ss.schematicId)) Gw({
+                        schematicIdList: ws.filter((ws => ws !== ss.schematicId))
                       });
                       else {
-                        if (QN && PN.mapOptions.schematicIdList.length >= QN) return;
-                        Nn({
-                          schematicIdList: [...PN.mapOptions.schematicIdList, NN.schematicId]
+                        if (vs && Ns.mapOptions.schematicIdList.length >= vs) return;
+                        Gw({
+                          schematicIdList: [...Ns.mapOptions.schematicIdList, ss.schematicId]
                         })
                       }
                     },
-                    selectedSchematicIdList: PN.mapOptions.schematicIdList,
+                    selectedSchematicIdList: Ns.mapOptions.schematicIdList,
                     disableAutoExport: !0
                   })
                 })]
               })
-            }), lN && (0, sN.jsxs)("div", {
+            }), Ys && (0, Is.jsxs)("div", {
               className: "BloxdForm",
-              children: [(0, sN.jsx)("div", {
+              children: [(0, Is.jsx)("div", {
                 className: "SectionTitle",
-                children: MN("customLobby:listedOptions")
-              }), (0, sN.jsxs)("div", {
+                children: hs("customLobby:listedOptions")
+              }), (0, Is.jsxs)("div", {
                 className: "SectionBody",
-                children: [(0, sN.jsx)(YN.g, {
+                children: [(0, Is.jsx)(ms.f, {
                   label: "general:description",
                   className: "CustomLobbyDescription",
-                  disabled: "Enter" !== pN,
-                  children: (0, sN.jsx)(VN.d, {
-                    onValueChange: (NN, nN) => {
-                      qN("description", NN)
+                  disabled: "Enter" !== ts,
+                  children: (0, Is.jsx)(cs.c, {
+                    onValueChange: (ss, ws) => {
+                      sw("description", ss)
                     },
                     maxLength: 100,
-                    defaultValue: PN.listedOptions.description
+                    defaultValue: Ns.listedOptions.description
                   })
-                }), (0, sN.jsx)(YN.g, {
+                }), (0, Is.jsx)(ms.f, {
                   label: "general:color",
                   circleInfoText: "customLobby:lobbyColorDescription",
-                  disabled: "Enter" !== pN,
-                  children: (0, sN.jsx)("div", {
+                  disabled: "Enter" !== ts,
+                  children: (0, Is.jsx)("div", {
                     className: "OtherInput",
-                    children: (0, sN.jsx)("input", {
+                    children: (0, Is.jsx)("input", {
                       type: "color",
-                      value: PN.listedOptions.color,
-                      onChange: NN => {
-                        qN("color", NN.target.value)
+                      value: Ns.listedOptions.color,
+                      onChange: ss => {
+                        sw("color", ss.target.value)
                       }
                     })
                   })
-                }), (0, sN.jsx)(YN.g, {
+                }), (0, Is.jsx)(ms.f, {
                   label: "general:emojis",
                   circleInfoText: "customLobby:lobbyEmojisDescription",
-                  disabled: "Enter" !== pN,
-                  children: (0, sN.jsx)(VN.d, {
-                    onValueChange: (NN, nN) => {
-                      qN("emojis", NN)
+                  disabled: "Enter" !== ts,
+                  children: (0, Is.jsx)(cs.c, {
+                    onValueChange: (ss, ws) => {
+                      sw("emojis", ss)
                     },
                     maxLength: 6,
-                    defaultValue: PN.listedOptions.emojis
+                    defaultValue: Ns.listedOptions.emojis
                   })
                 })]
               })]
-            }), lN && UN && (0, sN.jsxs)("div", {
+            }), Ys && ps && (0, Is.jsxs)("div", {
               className: "BloxdForm",
-              children: [(0, sN.jsx)("div", {
+              children: [(0, Is.jsx)("div", {
                 className: "SectionTitle",
-                children: MN("customLobby:advancedOptions")
-              }), (0, sN.jsxs)("div", {
+                children: hs("customLobby:advancedOptions")
+              }), (0, Is.jsxs)("div", {
                 className: "SectionBody",
-                children: [(0, sN.jsx)(YN.g, {
+                children: [(0, Is.jsx)(ms.f, {
                   label: "classic:worldGenSeed",
-                  disabled: "Enter" !== pN,
-                  children: (0, sN.jsx)(VN.d, {
-                    onValueChange: (NN, nN) => {
-                      AN("worldGenSeed", NN)
+                  disabled: "Enter" !== ts,
+                  children: (0, Is.jsx)(cs.c, {
+                    onValueChange: (ss, ws) => {
+                      ww("worldGenSeed", ss)
                     },
-                    maxLength: iN.G
+                    maxLength: Ds.H
                   })
-                }), (0, sN.jsx)(YN.g, {
+                }), (0, Is.jsx)(ms.f, {
                   label: "classic:disableProtectors",
-                  disabled: "Enter" !== pN,
-                  children: (0, sN.jsx)(YN.e, {
-                    checked: PN.worldOptions.disableProtectors,
-                    setChecked: NN => {
-                      AN("disableProtectors", NN)
+                  disabled: "Enter" !== ts,
+                  children: (0, Is.jsx)(ms.d, {
+                    checked: Ns.worldOptions.disableProtectors,
+                    setChecked: ss => {
+                      ww("disableProtectors", ss)
                     }
                   })
-                }), (0, sN.jsx)(YN.g, {
+                }), (0, Is.jsx)(ms.f, {
                   label: "classic:disableTribeCreation",
-                  disabled: "Enter" !== pN,
-                  children: (0, sN.jsx)(YN.e, {
-                    checked: PN.worldOptions.disableTribeCreation,
-                    setChecked: NN => {
-                      AN("disableTribeCreation", NN)
+                  disabled: "Enter" !== ts,
+                  children: (0, Is.jsx)(ms.d, {
+                    checked: Ns.worldOptions.disableTribeCreation,
+                    setChecked: ss => {
+                      ww("disableTribeCreation", ss)
                     }
                   })
-                }), (0, sN.jsx)(YN.g, {
+                }), (0, Is.jsx)(ms.f, {
                   label: "classic:voidDeathHeight",
                   circleInfoText: "classic:voidDeathHeightDescription",
-                  disabled: "Enter" !== pN,
-                  children: (0, sN.jsx)("input", {
+                  disabled: "Enter" !== ts,
+                  children: (0, Is.jsx)("input", {
                     type: "number",
-                    max: JN.D,
-                    value: null !== (uN = PN.worldOptions.voidDeathHeight) && void 0 !== uN ? uN : "",
-                    onChange: NN => {
-                      const nN = parseInt(NN.target.value);
-                      AN("voidDeathHeight", isNaN(nN) ? null : nN)
+                    max: rs.C,
+                    value: null !== (Es = Ns.worldOptions.voidDeathHeight) && void 0 !== Es ? Es : "",
+                    onChange: ss => {
+                      const ws = parseInt(ss.target.value);
+                      ww("voidDeathHeight", isNaN(ws) ? null : ws)
                     }
                   })
-                }), (0, sN.jsx)(YN.g, {
+                }), (0, Is.jsx)(ms.f, {
                   label: "classic:disableLobbySpawn",
-                  disabled: "Enter" !== pN,
-                  children: (0, sN.jsx)(YN.e, {
-                    checked: PN.worldOptions.disableLobbySpawn,
-                    setChecked: NN => {
-                      AN("disableLobbySpawn", NN)
+                  disabled: "Enter" !== ts,
+                  children: (0, Is.jsx)(ms.d, {
+                    checked: Ns.worldOptions.disableLobbySpawn,
+                    setChecked: ss => {
+                      ww("disableLobbySpawn", ss)
                     }
                   })
-                }), (0, sN.jsx)(YN.g, {
+                }), (0, Is.jsx)(ms.f, {
                   label: "classic:worldBorder",
                   circleInfoText: "classic:worldBorderDescription",
-                  disabled: "Enter" !== pN,
-                  children: (0, sN.jsx)("input", {
+                  disabled: "Enter" !== ts,
+                  children: (0, Is.jsx)("input", {
                     type: "number",
-                    min: JN.H,
-                    max: JN.E,
-                    value: null !== (cN = PN.worldOptions.worldBorder) && void 0 !== cN ? cN : "",
-                    onChange: NN => {
-                      const nN = parseInt(NN.target.value);
-                      AN("worldBorder", isNaN(nN) ? null : nN)
+                    min: rs.G,
+                    max: rs.E,
+                    value: null !== (es = Ns.worldOptions.worldBorder) && void 0 !== es ? es : "",
+                    onChange: ss => {
+                      const ws = parseInt(ss.target.value);
+                      ww("worldBorder", isNaN(ws) ? null : ws)
                     }
                   })
-                }), (0, sN.jsx)(YN.g, {
+                }), (0, Is.jsx)(ms.f, {
                   label: "classic:disableMobs",
-                  disabled: "Enter" !== pN,
-                  children: (0, sN.jsx)(YN.e, {
-                    checked: PN.worldOptions.disableMobs,
-                    setChecked: NN => {
-                      AN("disableMobs", NN)
+                  disabled: "Enter" !== ts,
+                  children: (0, Is.jsx)(ms.d, {
+                    checked: Ns.worldOptions.disableMobs,
+                    setChecked: ss => {
+                      ww("disableMobs", ss)
                     }
                   })
-                }), (0, sN.jsx)(YN.g, {
+                }), (0, Is.jsx)(ms.f, {
                   label: "classic:disableReplays",
                   circleInfoText: "classic:disableReplaysDescription",
-                  disabled: "Enter" !== pN,
-                  children: (0, sN.jsx)(YN.e, {
-                    checked: !0 === PN.worldOptions.disableReplays,
-                    setChecked: NN => {
-                      AN("disableReplays", NN)
+                  disabled: "Enter" !== ts,
+                  children: (0, Is.jsx)(ms.d, {
+                    checked: !0 === Ns.worldOptions.disableReplays,
+                    setChecked: ss => {
+                      ww("disableReplays", ss)
                     }
                   })
                 })]
               })]
-            }), UN && (0, sN.jsx)(wN.e, {
-              callbacks: nn,
-              disabled: "Enter" !== pN,
-              advancedMode: lN
+            }), ps && (0, Is.jsx)(ys.d, {
+              callbacks: uw,
+              disabled: "Enter" !== ts,
+              advancedMode: Ys
             })]
           })
-        }), (0, sN.jsxs)("div", {
+        }), (0, Is.jsxs)("div", {
           className: "CreateCustomLobbyFooter",
-          children: [(0, sN.jsx)(dN.m, {
+          children: [(0, Is.jsx)(Ps.q, {
             className: "CreateCustomLobbyButton",
             padDefaultFocus: !0,
-            loading: "Enter" !== pN,
+            loading: "Enter" !== ts,
             onClick: () => {
               !async function() {
-                if ("Enter" === pN) {
-                  vN("Loading"), SN("");
+                if ("Enter" === ts) {
+                  Rs("Loading"), Vs("");
                   try {
-                    await rN.d.createCustomLobby(PN), vN("Success")
-                  } catch (NN) {
-                    SN(NN.message), console.error(NN.message), vN("Enter")
+                    await Us.b.createCustomLobby(Ns), Rs("Success")
+                  } catch (ss) {
+                    Vs(ss.message), console.error(ss.message), Rs("Enter")
                   }
                 }
               }()
             },
-            children: MN("general:create")
-          }), UN && (0, sN.jsx)("div", {
+            children: hs("general:create")
+          }), ps && (0, Is.jsx)("div", {
             className: "CreateCustomLobbyAdvancedToggle",
-            "data-pad-ignore": en || void 0,
-            children: (0, sN.jsx)(YN.g, {
+            "data-pad-ignore": nw || void 0,
+            children: (0, Is.jsx)(ms.f, {
               label: "customLobby:showAdvancedOptions",
-              disabled: en,
+              disabled: nw,
               onLabelClick: () => {
-                xN(!lN)
+                as(!Ys)
               },
-              children: (0, sN.jsx)(YN.e, {
-                checked: lN,
-                setChecked: xN
+              children: (0, Is.jsx)(ms.d, {
+                checked: Ys,
+                setChecked: as
               })
             })
-          }), IN && (0, sN.jsx)("div", {
+          }), Ws && (0, Is.jsx)("div", {
             className: "CreateCustomLobbyError AnimFadeInScaleUp",
-            children: IN
+            children: Ws
           })]
         })]
       })
     }
   },
-  37147: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => HN
+  37029: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => bs
     });
-    var tN = eN(1354),
-      ON = eN.n(tN),
-      VN = eN(77),
-      uN = eN(6550),
-      KN = eN(1521);
+    var us = Gs(1294),
+      ns = Gs.n(us),
+      cs = Gs(67),
+      Es = Gs(6407),
+      Ks = Gs(1481);
 
-    function HN(NN) {
+    function bs(ss) {
       let {
-        locked: nN,
-        children: eN
-      } = NN;
-      const tN = (0, VN.useRef)(null),
-        HN = (0, uN.g)(tN, "y");
-      return (0, KN.jsx)("div", {
-        ref: tN,
-        className: ON()("CreateCustomLobbyBody", {
-          CreateCustomLobbyBodyMoreAbove: HN.before,
-          CreateCustomLobbyBodyMoreBelow: HN.after
+        locked: ws,
+        children: Gs
+      } = ss;
+      const us = (0, cs.useRef)(null),
+        bs = (0, Es.d)(us, "y");
+      return (0, Ks.jsx)("div", {
+        ref: us,
+        className: ns()("CreateCustomLobbyBody", {
+          CreateCustomLobbyBodyMoreAbove: bs.before,
+          CreateCustomLobbyBodyMoreBelow: bs.after
         }),
-        "data-pad-ignore": nN || void 0,
-        children: eN
+        "data-pad-ignore": ws || void 0,
+        children: Gs
       })
     }
   },
-  37138: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => fN,
-      e: () => dN
+  37011: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => Zs,
+      f: () => Ps
     });
-    var tN = eN(77),
-      ON = eN(1666),
-      VN = eN(1441),
-      uN = eN(1811),
-      KN = eN(6017),
-      HN = eN(7339),
-      FN = eN(1521);
+    var us = Gs(67),
+      ns = Gs(1618),
+      cs = Gs(1389),
+      Es = Gs(1749),
+      Ks = Gs(5850),
+      bs = Gs(7207),
+      os = Gs(1481);
 
-    function fN(NN) {
+    function Zs(ss) {
       let {
-        loading: nN,
-        schematics: eN,
-        onSchematicPicked: tN,
-        selectedSchematicIdList: ON = [],
-        disableAutoExport: HN
-      } = NN;
+        loading: ws,
+        schematics: Gs,
+        onSchematicPicked: us,
+        selectedSchematicIdList: ns = [],
+        disableAutoExport: bs
+      } = ss;
       const {
-        t: fN
-      } = (0, VN.D)();
-      return (0, FN.jsxs)("div", {
+        t: Zs
+      } = (0, cs.B)();
+      return (0, os.jsxs)("div", {
         className: "SchematicList",
-        children: [nN && (0, FN.jsx)(uN.c, {}), !nN && 0 === eN.length && (0, FN.jsx)("div", {
+        children: [ws && (0, os.jsx)(Es.d, {}), !ws && 0 === Gs.length && (0, os.jsx)("div", {
           className: "NoSchematicsText",
-          children: fN("worldBuilder:noSavedSchematic")
-        }), !nN && eN.map((NN => (0, FN.jsx)(KN.f, {
+          children: Zs("worldBuilder:noSavedSchematic")
+        }), !ws && Gs.map((ss => (0, os.jsx)(Ks.h, {
           source: {
             type: "schematic",
-            schematic: NN
+            schematic: ss
           },
           gameWidth: "25%",
           useLongRatio: !0,
           onClick: () => {
-            tN(NN)
+            us(ss)
           },
-          isSelected: ON.includes(NN.schematicId),
+          isSelected: ns.includes(ss.schematicId),
           hideCcu: !0,
           hideFavourites: !0,
           showPublishedChip: !0,
           hideUnpublishedChip: !0,
-          disabled: NN.isAutoExported && HN,
+          disabled: ss.isAutoExported && bs,
           disabledReason: "worldBuilder:autoExportDisabled"
-        }, NN.schematicId)))]
+        }, ss.schematicId)))]
       })
     }
 
-    function rN(NN) {
+    function Us(ss) {
       let {
-        ownedSchematics: nN,
-        currentWorldSchematicId: eN,
-        onClose: ON
-      } = NN;
+        ownedSchematics: ws,
+        currentWorldSchematicId: Gs,
+        onClose: ns
+      } = ss;
       const {
-        t: uN
-      } = (0, VN.D)(), [KN, rN] = (0, tN.useState)(null);
-      return (0, FN.jsxs)("div", {
+        t: Es
+      } = (0, cs.B)(), [Ks, Us] = (0, us.useState)(null);
+      return (0, os.jsxs)("div", {
         className: "SchematicListWindow",
-        children: [null === KN && (0, FN.jsxs)(FN.Fragment, {
-          children: [(0, FN.jsx)("h1", {
+        children: [null === Ks && (0, os.jsxs)(os.Fragment, {
+          children: [(0, os.jsx)("h1", {
             className: "SchematicPopupTitle",
-            children: uN("worldBuilder:schematicList")
-          }), (0, FN.jsx)("h2", {
+            children: Es("worldBuilder:schematicList")
+          }), (0, os.jsx)("h2", {
             className: "SchematicPopupSubtitle",
-            children: uN("worldBuilder:clickSchematicForOptions")
-          }), (0, FN.jsx)("div", {
+            children: Es("worldBuilder:clickSchematicForOptions")
+          }), (0, os.jsx)("div", {
             className: "SchematicPopupSchematicListContainer",
-            children: (0, FN.jsx)(fN, {
+            children: (0, os.jsx)(Zs, {
               loading: !1,
-              schematics: nN,
-              onSchematicPicked: NN => {
-                rN(NN)
+              schematics: ws,
+              onSchematicPicked: ss => {
+                Us(ss)
               },
               disableAutoExport: !1
             })
           })]
-        }), null !== KN && (0, FN.jsx)(HN.f, {
-          schematic: KN,
-          inSourceWorld: KN.schematicId === eN,
-          onSchematicUpdate: NN => {
-            rN(NN)
+        }), null !== Ks && (0, os.jsx)(bs.h, {
+          schematic: Ks,
+          inSourceWorld: Ks.schematicId === Gs,
+          onSchematicUpdate: ss => {
+            Us(ss)
           },
           onClose: () => {
-            rN(null), ON()
+            Us(null), ns()
           }
         })]
       })
     }
 
-    function dN(NN) {
+    function Ps(ss) {
       let {
-        ownedSchematics: nN,
-        currentWorldSchematicId: eN,
-        onClose: tN
-      } = NN;
-      ON.NotificationProvider.showCustomPopup({
-        body: NN => (0, FN.jsx)(rN, {
-          ownedSchematics: nN,
-          currentWorldSchematicId: eN,
-          onClose: NN
+        ownedSchematics: ws,
+        currentWorldSchematicId: Gs,
+        onClose: us
+      } = ss;
+      ns.NotificationProvider.showCustomPopup({
+        body: ss => (0, os.jsx)(Us, {
+          ownedSchematics: ws,
+          currentWorldSchematicId: Gs,
+          onClose: ss
         }),
         middleScreenPopupClassName: "SchematicPopup",
-        onClose: tN,
+        onClose: us,
         unlockPointerKey: "schematicListPopup"
       })
     }
   },
-  37144: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => FN,
-      i: () => fN
+  37020: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => os,
+      i: () => Zs
     });
-    eN(77);
-    var tN = eN(1354),
-      ON = eN.n(tN),
-      VN = eN(6586),
-      uN = eN(435),
-      KN = eN(1441),
-      HN = eN(1521);
+    Gs(67);
+    var us = Gs(1294),
+      ns = Gs.n(us),
+      cs = Gs(6450),
+      Es = Gs(405),
+      Ks = Gs(1389),
+      bs = Gs(1481);
 
-    function FN(NN) {
+    function os(ss) {
       let {
-        value: nN,
-        onChange: eN,
-        showAll: tN,
-        disabled: FN = !1
-      } = NN;
+        value: ws,
+        onChange: Gs,
+        showAll: us,
+        disabled: os = !1
+      } = ss;
       const {
-        t: fN
-      } = (0, KN.D)();
-      return (0, HN.jsxs)("div", {
-        className: ON()("BloxdForm GamemodeForm", {
-          BasicOptions: !tN
+        t: Zs
+      } = (0, Ks.B)();
+      return (0, bs.jsxs)("div", {
+        className: ns()("BloxdForm GamemodeForm", {
+          BasicOptions: !us
         }),
-        children: [(0, HN.jsx)("div", {
+        children: [(0, bs.jsx)("div", {
           className: "SectionTitle",
-          children: fN("classic:defaultGamemode")
-        }), (0, HN.jsx)("div", {
+          children: Zs("classic:defaultGamemode")
+        }), (0, bs.jsx)("div", {
           className: "SectionBody",
-          children: VN.w.map((NN => tN || (0, VN.q)(NN) ? (0, HN.jsx)("button", {
+          children: cs.B.map((ss => us || (0, cs.v)(ss) ? (0, bs.jsx)("button", {
             type: "button",
-            className: ON()("WorldGamemode", {
-              Selected: nN === NN
+            className: ns()("WorldGamemode", {
+              Selected: ws === ss
             }),
-            disabled: FN,
+            disabled: os,
             onClick: () => {
-              eN(NN)
+              Gs(ss)
             },
             style: {
-              "--background-image": `url(${uN.t[NN]})`
+              "--background-image": `url(${Es.B[ss]})`
             },
-            children: uN.s[NN]
-          }, NN) : null))
+            children: Es.x[ss]
+          }, ss) : null))
         })]
       })
     }
 
-    function fN(NN) {
+    function Zs(ss) {
       let {
-        mapTypes: nN,
-        value: eN,
-        onChange: tN,
-        showAll: FN,
-        disabled: fN = !1,
-        children: rN
-      } = NN;
+        mapTypes: ws,
+        value: Gs,
+        onChange: us,
+        showAll: os,
+        disabled: Zs = !1,
+        children: Us
+      } = ss;
       const {
-        t: dN
-      } = (0, KN.D)();
-      return (0, HN.jsxs)("div", {
-        className: ON()("BloxdForm MapTypeForm", {
-          BasicOptions: !FN
+        t: Ps
+      } = (0, Ks.B)();
+      return (0, bs.jsxs)("div", {
+        className: ns()("BloxdForm MapTypeForm", {
+          BasicOptions: !os
         }),
-        children: [(0, HN.jsx)("div", {
+        children: [(0, bs.jsx)("div", {
           className: "SectionTitle",
-          children: dN("customLobby:mapType")
-        }), (0, HN.jsx)("div", {
+          children: Ps("customLobby:mapType")
+        }), (0, bs.jsx)("div", {
           className: "SectionBody",
-          children: nN.map((NN => FN || (0, VN.r)(NN) ? (0, HN.jsx)("button", {
+          children: ws.map((ss => os || (0, cs.x)(ss) ? (0, bs.jsx)("button", {
             type: "button",
-            className: ON()("MapType", {
-              Selected: eN === NN
+            className: ns()("MapType", {
+              Selected: Gs === ss
             }),
-            disabled: fN,
+            disabled: Zs,
             onClick: () => {
-              tN(NN)
+              us(ss)
             },
             style: {
-              "--background-image": `url(${uN.l[NN]})`
+              "--background-image": `url(${Es.r[ss]})`
             },
-            children: uN.k[NN]
-          }, NN) : null))
-        }), rN]
+            children: Es.n[ss]
+          }, ss) : null))
+        }), Us]
       })
     }
   },
-  37132: () => {}
+  37007: () => {}
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

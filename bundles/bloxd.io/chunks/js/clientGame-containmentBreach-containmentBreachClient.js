@@ -1,286 +1,286 @@
 export const id = 17;
 export const ids = [17];
 export const modules = {
-  41056: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => wN,
-      e: () => JN,
-      i: () => iN,
-      k: () => BN
+  40883: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => ys,
+      e: () => rs,
+      h: () => Ds,
+      j: () => qs
     });
-    var tN = eN(1354),
-      ON = eN.n(tN),
-      VN = eN(77),
-      uN = eN(99),
-      KN = eN(1685),
-      HN = eN(1797),
-      FN = eN(1676),
-      fN = eN(1507),
-      rN = eN(1441),
-      dN = eN(41065),
-      LN = eN(1521);
+    var us = Gs(1294),
+      ns = Gs.n(us),
+      cs = Gs(67),
+      Es = Gs(81),
+      Ks = Gs(1631),
+      bs = Gs(1733),
+      os = Gs(1629),
+      Zs = Gs(1469),
+      Us = Gs(1389),
+      Ps = Gs(40890),
+      xs = Gs(1481);
 
-    function BN(NN) {
-      const [nN, eN] = (0, VN.useState)((() => (0, dN.p)(NN)));
-      return (0, VN.useEffect)((() => (eN((0, dN.p)(NN)), (0, dN.Q)((() => {
-        eN((0, dN.p)(NN))
-      })))), [NN]), nN
+    function qs(ss) {
+      const [ws, Gs] = (0, cs.useState)((() => (0, Ps.n)(ss)));
+      return (0, cs.useEffect)((() => (Gs((0, Ps.n)(ss)), (0, Ps.I)((() => {
+        Gs((0, Ps.n)(ss))
+      })))), [ss]), ws
     }
 
-    function jN(NN, nN) {
-      "function" === typeof NN ? NN(nN) : NN && (NN.current = nN)
+    function ks(ss, ws) {
+      "function" === typeof ss ? ss(ws) : ss && (ss.current = ws)
     }
 
-    function TN(NN) {
+    function Qs(ss) {
       let {
-        tutorial: nN,
-        step: eN,
-        enabled: tN = !0
-      } = NN;
-      const ON = BN(nN);
-      return tN && ON === eN
+        tutorial: ws,
+        step: Gs,
+        enabled: us = !0
+      } = ss;
+      const ns = qs(ws);
+      return us && ns === Gs
     }
 
-    function hN(NN, nN) {
-      const eN = (0, dN.r)(NN),
-        tN = eN.indexOf(nN);
-      return !eN.slice(tN + 1).some((nN => (0, dN.D)(NN, nN)))
+    function Ms(ss, ws) {
+      const Gs = (0, Ps.q)(ss),
+        us = Gs.indexOf(ws);
+      return !Gs.slice(us + 1).some((ws => (0, Ps.v)(ss, ws)))
     }
 
-    function RN(NN, nN, eN, tN) {
+    function ls(ss, ws, Gs, us) {
       let {
-        tutorial: ON,
-        step: VN,
-        waitForClick: uN = !1,
-        onPrevious: KN
-      } = NN;
-      const HN = nN && (0, dN.z)(ON, VN),
-        FN = nN && !hN(ON, VN),
-        rN = uN ? tN : eN;
-      let LN = null;
-      HN ? LN = () => {
-        null === KN || void 0 === KN || KN(), (0, dN.v)(ON, VN)
-      } : FN && (LN = () => {
-        (0, dN.l)(ON)
-      }), (0, fN.p)("popup", null !== rN && void 0 !== rN ? rN : eN, LN, nN && null !== rN, null, HN ? void 0 : "controller:menusSkipTutorial")
+        tutorial: ns,
+        step: cs,
+        waitForClick: Es = !1,
+        onPrevious: Ks
+      } = ss;
+      const bs = ws && (0, Ps.t)(ns, cs),
+        os = ws && !Ms(ns, cs),
+        Us = Es ? us : Gs;
+      let xs = null;
+      bs ? xs = () => {
+        null === Ks || void 0 === Ks || Ks(), (0, Ps.r)(ns, cs)
+      } : os && (xs = () => {
+        (0, Ps.m)(ns)
+      }), (0, Zs.m)("popup", null !== Us && void 0 !== Us ? Us : Gs, xs, ws && null !== Us, null, bs ? void 0 : "controller:menusSkipTutorial")
     }
 
-    function XN(NN) {
+    function Cs(ss) {
       let {
-        tutorial: nN,
-        step: eN,
-        text: tN,
-        waitForClick: ON = !1,
-        onPrevious: VN
-      } = NN;
+        tutorial: ws,
+        step: Gs,
+        text: us,
+        waitForClick: ns = !1,
+        onPrevious: cs
+      } = ss;
       const {
-        t: uN
-      } = (0, rN.D)(), KN = hN(nN, eN);
-      return (0, LN.jsxs)(LN.Fragment, {
-        children: [(0, LN.jsx)("div", {
+        t: Es
+      } = (0, Us.B)(), Ks = Ms(ws, Gs);
+      return (0, xs.jsxs)(xs.Fragment, {
+        children: [(0, xs.jsx)("div", {
           className: "TutorialStepText",
-          children: tN
-        }), (0, LN.jsxs)("div", {
+          children: us
+        }), (0, xs.jsxs)("div", {
           className: "TutorialStepButtons",
-          children: [(0, dN.z)(nN, eN) && (0, LN.jsx)(HN.h, {
+          children: [(0, Ps.t)(ws, Gs) && (0, xs.jsx)(bs.k, {
             className: "TutorialStepButton",
             onClick: () => {
-              null === VN || void 0 === VN || VN(), (0, dN.v)(nN, eN)
+              null === cs || void 0 === cs || cs(), (0, Ps.r)(ws, Gs)
             },
-            children: uN("tutorial:back")
-          }), !ON && (0, LN.jsx)(HN.f, {
+            children: Es("tutorial:back")
+          }), !ns && (0, xs.jsx)(bs.h, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, dN.g)(eN)
+              (0, Ps.f)(Gs)
             },
             padDefaultFocus: !0,
-            children: uN(KN ? "tutorial:done" : "tutorial:next")
-          }), !KN && (0, LN.jsx)(HN.h, {
+            children: Es(Ks ? "tutorial:done" : "tutorial:next")
+          }), !Ks && (0, xs.jsx)(bs.k, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, dN.l)(nN)
+              (0, Ps.m)(ws)
             },
-            children: uN("tutorial:skip")
+            children: Es("tutorial:skip")
           })]
         })]
       })
     }
-    const YN = 6;
+    const ms = 6;
 
-    function gN(NN) {
+    function gs(ss) {
       let {
-        rect: nN,
-        margin: eN
-      } = NN;
-      const tN = Math.max(0, nN.top - eN),
-        ON = nN.bottom + eN,
-        VN = Math.max(0, nN.left - eN),
-        uN = nN.right + eN;
-      return (0, LN.jsxs)(LN.Fragment, {
-        children: [(0, LN.jsx)("div", {
+        rect: ws,
+        margin: Gs
+      } = ss;
+      const us = Math.max(0, ws.top - Gs),
+        ns = ws.bottom + Gs,
+        cs = Math.max(0, ws.left - Gs),
+        Es = ws.right + Gs;
+      return (0, xs.jsxs)(xs.Fragment, {
+        children: [(0, xs.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
             top: 0,
             left: 0,
             right: 0,
-            height: tN
+            height: us
           }
-        }), (0, LN.jsx)("div", {
+        }), (0, xs.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: ON,
+            top: ns,
             left: 0,
             right: 0,
             bottom: 0
           }
-        }), (0, LN.jsx)("div", {
+        }), (0, xs.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: tN,
+            top: us,
             left: 0,
-            width: VN,
-            height: ON - tN
+            width: cs,
+            height: ns - us
           }
-        }), (0, LN.jsx)("div", {
+        }), (0, xs.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: tN,
-            left: uN,
+            top: us,
+            left: Es,
             right: 0,
-            height: ON - tN
+            height: ns - us
           }
         })]
       })
     }
 
-    function JN(NN) {
+    function rs(ss) {
       let {
-        target: nN,
-        placement: eN,
-        boxRef: tN,
-        className: HN,
-        spotlight: fN = !0,
-        spotlightMargin: rN = YN,
-        children: dN
-      } = NN;
+        target: ws,
+        placement: Gs,
+        boxRef: us,
+        className: bs,
+        spotlight: Zs = !0,
+        spotlightMargin: Us = ms,
+        children: Ps
+      } = ss;
       const {
-        getArrowProps: BN,
-        getTooltipProps: jN,
-        setTooltipRef: TN,
-        setTriggerRef: hN,
-        update: RN
-      } = (0, KN.d)({
-        placement: eN,
+        getArrowProps: qs,
+        getTooltipProps: ks,
+        setTooltipRef: Qs,
+        setTriggerRef: Ms,
+        update: ls
+      } = (0, Ks.c)({
+        placement: Gs,
         trigger: null,
         visible: !0,
         interactive: !0,
         closeOnOutsideClick: !1,
-        offset: [0, rN]
+        offset: [0, Us]
       });
-      (0, VN.useLayoutEffect)((() => {
-        hN(nN)
-      }), [nN, hN]);
-      const XN = function(NN, nN) {
-        const [eN, tN] = (0, VN.useState)(null);
-        return (0, VN.useEffect)((() => {
-          if (!nN || !NN) return void tN(null);
-          let eN = 0,
-            ON = null;
-          const VN = () => {
-            const nN = NN.getBoundingClientRect();
-            ON && nN.left === ON.left && nN.top === ON.top && nN.width === ON.width && nN.height === ON.height || (ON = nN, tN(nN)), eN = requestAnimationFrame(VN)
+      (0, cs.useLayoutEffect)((() => {
+        Ms(ws)
+      }), [ws, Ms]);
+      const Cs = function(ss, ws) {
+        const [Gs, us] = (0, cs.useState)(null);
+        return (0, cs.useEffect)((() => {
+          if (!ws || !ss) return void us(null);
+          let Gs = 0,
+            ns = null;
+          const cs = () => {
+            const ws = ss.getBoundingClientRect();
+            ns && ws.left === ns.left && ws.top === ns.top && ws.width === ns.width && ws.height === ns.height || (ns = ws, us(ws)), Gs = requestAnimationFrame(cs)
           };
-          return VN(), () => {
-            cancelAnimationFrame(eN)
+          return cs(), () => {
+            cancelAnimationFrame(Gs)
           }
-        }), [NN, nN]), eN
-      }(nN, fN);
-      (0, VN.useEffect)((() => {
-        null === RN || void 0 === RN || RN()
-      }), [XN, RN]), (0, VN.useEffect)((() => {
-        if (fN || !nN || !RN) return;
-        const NN = new ResizeObserver((() => {
-          RN()
+        }), [ss, ws]), Gs
+      }(ws, Zs);
+      (0, cs.useEffect)((() => {
+        null === ls || void 0 === ls || ls()
+      }), [Cs, ls]), (0, cs.useEffect)((() => {
+        if (Zs || !ws || !ls) return;
+        const ss = new ResizeObserver((() => {
+          ls()
         }));
-        return NN.observe(nN), nN.parentElement && NN.observe(nN.parentElement), () => {
-          NN.disconnect()
+        return ss.observe(ws), ws.parentElement && ss.observe(ws.parentElement), () => {
+          ss.disconnect()
         }
-      }), [nN, fN, RN]), (0, VN.useEffect)((() => {
-        fN && (null === nN || void 0 === nN || nN.scrollIntoView({
+      }), [ws, Zs, ls]), (0, cs.useEffect)((() => {
+        Zs && (null === ws || void 0 === ws || ws.scrollIntoView({
           block: "nearest",
           inline: "nearest"
         }))
-      }), [nN, fN]);
-      const JN = (0, VN.useCallback)((NN => {
-        TN(NN), tN && (tN.current = NN)
-      }), [TN, tN]);
-      return (0, uN.createPortal)((0, LN.jsxs)(LN.Fragment, {
-        children: [XN && (0, LN.jsx)(gN, {
-          rect: XN,
-          margin: rN
-        }), (0, LN.jsxs)("div", {
-          ref: JN,
-          ...jN({
-            className: ON()("tooltip-container SmallTextLight TutorialStep", HN)
+      }), [ws, Zs]);
+      const rs = (0, cs.useCallback)((ss => {
+        Qs(ss), us && (us.current = ss)
+      }), [Qs, us]);
+      return (0, Es.createPortal)((0, xs.jsxs)(xs.Fragment, {
+        children: [Cs && (0, xs.jsx)(gs, {
+          rect: Cs,
+          margin: Us
+        }), (0, xs.jsxs)("div", {
+          ref: rs,
+          ...ks({
+            className: ns()("tooltip-container SmallTextLight TutorialStep", bs)
           }),
-          children: [dN, (0, LN.jsx)("div", {
-            ...BN({
+          children: [Ps, (0, xs.jsx)("div", {
+            ...qs({
               className: "tooltip-arrow"
             })
           })]
         })]
-      }), (0, FN.i)())
+      }), (0, os.k)())
     }
-    const iN = (0, VN.forwardRef)((function(NN, nN) {
+    const Ds = (0, cs.forwardRef)((function(ss, ws) {
       let {
-        placement: eN = "right",
-        children: tN,
-        ...ON
-      } = NN;
-      const uN = TN(ON),
-        KN = (0, VN.useRef)(null),
-        HN = (0, VN.useRef)(null);
-      RN(ON, uN, KN, HN);
-      const [FN, fN] = (0, VN.useState)(null), rN = tN.ref, dN = (0, VN.useCallback)((NN => {
-        HN.current = NN, fN(NN), jN(nN, NN), jN(rN, NN)
-      }), [nN, rN]);
-      return (0, LN.jsxs)(LN.Fragment, {
-        children: [(0, VN.cloneElement)(tN, {
-          ref: dN
-        }), uN && (0, LN.jsx)(JN, {
-          target: FN,
-          placement: eN,
-          boxRef: KN,
-          children: (0, LN.jsx)(XN, {
-            ...ON
+        placement: Gs = "right",
+        children: us,
+        ...ns
+      } = ss;
+      const Es = Qs(ns),
+        Ks = (0, cs.useRef)(null),
+        bs = (0, cs.useRef)(null);
+      ls(ns, Es, Ks, bs);
+      const [os, Zs] = (0, cs.useState)(null), Us = us.ref, Ps = (0, cs.useCallback)((ss => {
+        bs.current = ss, Zs(ss), ks(ws, ss), ks(Us, ss)
+      }), [ws, Us]);
+      return (0, xs.jsxs)(xs.Fragment, {
+        children: [(0, cs.cloneElement)(us, {
+          ref: Ps
+        }), Es && (0, xs.jsx)(rs, {
+          target: os,
+          placement: Gs,
+          boxRef: Ks,
+          children: (0, xs.jsx)(Cs, {
+            ...ns
           })
         })]
       })
     }));
 
-    function wN(NN) {
-      const nN = TN(NN),
-        eN = (0, VN.useRef)(null);
-      return RN(NN, nN, eN, null), nN ? (0, uN.createPortal)((0, LN.jsx)("div", {
+    function ys(ss) {
+      const ws = Qs(ss),
+        Gs = (0, cs.useRef)(null);
+      return ls(ss, ws, Gs, null), ws ? (0, Es.createPortal)((0, xs.jsx)("div", {
         className: "TutorialCentreBackdrop",
-        children: (0, LN.jsx)("div", {
-          ref: eN,
+        children: (0, xs.jsx)("div", {
+          ref: Gs,
           className: "tooltip-container SmallTextLight TutorialStep TutorialCentreStep",
-          children: (0, LN.jsx)(XN, {
-            ...NN
+          children: (0, xs.jsx)(Cs, {
+            ...ss
           })
         })
-      }), (0, FN.i)()) : null
+      }), (0, os.k)()) : null
     }
   },
-  42771: (NN, nN, eN) => {
-    eN.d(nN, {
-      b: () => tN
+  42522: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => us
     });
-    class tN {
-      constructor(NN, nN, eN) {
-        this.dr = NN, this.beforeOpen = nN, this.afterClose = eN, this.open = !1, this.SB = !1, this.snapshot = void 0, this.getSnapshot = () => this.snapshot, this.show = () => {
-          this.isEnabled() && !this.SB && (this.open = !0, this.beforeOpen(this), this.emit())
+    class us {
+      constructor(ss, ws, Gs) {
+        this.bo = ss, this.beforeOpen = ws, this.afterClose = Gs, this.open = !1, this.SP = !1, this.snapshot = void 0, this.getSnapshot = () => this.snapshot, this.show = () => {
+          this.isEnabled() && !this.SP && (this.open = !0, this.beforeOpen(this), this.emit())
         }, this.close = () => {
           this.closePanel(!1)
         }, this.dismiss = () => {
@@ -293,187 +293,187 @@ export const modules = {
       showOrRefresh() {
         this.open ? this.emit() : this.show()
       }
-      closePanel(NN) {
-        this.open = !1, this.onClosed(), this.emit(), this.afterClose(NN)
+      closePanel(ss) {
+        this.open = !1, this.onClosed(), this.emit(), this.afterClose(ss)
       }
       onClosed() {}
       dispose() {
-        this.open = !1, this.emit(), this.SB = !0
+        this.open = !1, this.emit(), this.SP = !0
       }
       isEnabled() {
         return !0
       }
       emit() {
-        this.SB || (this.snapshot = this.buildSnapshot(), this.dr(this.snapshot))
+        this.SP || (this.snapshot = this.buildSnapshot(), this.bo(this.snapshot))
       }
     }
   },
-  41065: (NN, nN, eN) => {
-    eN.d(nN, {
-      D: () => ZN,
-      F: () => DN,
-      G: () => pN,
-      J: () => vN,
-      M: () => MN,
-      Q: () => IN,
-      d: () => HN,
-      g: () => sN,
-      k: () => KN,
-      l: () => CN,
-      p: () => bN,
-      r: () => JN,
-      v: () => yN,
-      z: () => oN
+  40890: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      D: () => Rs,
+      F: () => hs,
+      I: () => Ws,
+      b: () => bs,
+      f: () => Is,
+      j: () => Ks,
+      m: () => Ts,
+      n: () => zs,
+      q: () => rs,
+      r: () => Hs,
+      t: () => Bs,
+      v: () => Fs,
+      w: () => Ss,
+      z: () => ts
     });
-    var tN = eN(40);
-    const ON = {
+    var us = Gs(41);
+    const ns = {
         codeBlock: ["codeBlockIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "worldCodeButton", "exportButton", "helpButton"],
         worldCode: ["worldCodeIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "exportButton", "helpButton"]
       },
-      VN = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
-      uN = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
-      KN = VN.filter((NN => "docsButton" !== NN)),
-      HN = uN.filter((NN => "aiHelperButton" !== NN)),
-      FN = "codeEditorTutorials",
-      fN = {
+      cs = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
+      Es = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
+      Ks = cs.filter((ss => "docsButton" !== ss)),
+      bs = Es.filter((ss => "aiHelperButton" !== ss)),
+      os = "codeEditorTutorials",
+      Zs = {
         codeBlockIntro: "codeBlockIntroShown",
         worldCodeIntro: "worldCodeIntroShown"
       },
-      rN = {
+      Us = {
         welcome: "welcomeComplete",
         docsOverview: "docsOverviewComplete",
         aiHelperOverview: "aiHelperOverviewComplete"
       };
-    let dN = null,
-      LN = null;
-    const BN = new Set,
-      jN = new Set;
-    let TN = null;
-    const hN = new Set,
-      RN = new Set;
+    let Ps = null,
+      xs = null;
+    const qs = new Set,
+      ks = new Set;
+    let Qs = null;
+    const Ms = new Set,
+      ls = new Set;
 
-    function XN() {
-      RN.forEach((NN => {
-        NN()
+    function Cs() {
+      ls.forEach((ss => {
+        ss()
       }))
     }
 
-    function YN() {
-      if (!dN) {
-        const NN = tN.h.getItem(FN);
-        dN = {
+    function ms() {
+      if (!Ps) {
+        const ss = us.f.getItem(os);
+        Ps = {
           codeBlockIntroShown: !1,
           worldCodeIntroShown: !1,
           welcomeComplete: !1,
           docsOverviewComplete: !1,
           aiHelperOverviewComplete: !1,
-          ..."object" === typeof NN && null !== NN ? NN : {}
+          ..."object" === typeof ss && null !== ss ? ss : {}
         }
       }
-      return dN
+      return Ps
     }
 
-    function gN(NN) {
-      const nN = YN();
-      nN[NN] || (dN = {
-        ...nN,
-        [NN]: !0
-      }, tN.h.setItem(FN, dN))
+    function gs(ss) {
+      const ws = ms();
+      ws[ss] || (Ps = {
+        ...ws,
+        [ss]: !0
+      }, us.f.setItem(os, Ps))
     }
 
-    function JN(NN) {
-      return "docsOverview" === NN ? VN : "aiHelperOverview" === NN ? uN : LN ? ON[LN] : []
+    function rs(ss) {
+      return "docsOverview" === ss ? cs : "aiHelperOverview" === ss ? Es : xs ? ns[xs] : []
     }
 
-    function iN(NN) {
-      return ("worldCodeButton" !== NN || !YN().worldCodeIntroShown) && !hN.has(NN)
+    function Ds(ss) {
+      return ("worldCodeButton" !== ss || !ms().worldCodeIntroShown) && !Ms.has(ss)
     }
 
-    function wN(NN) {
-      var nN;
-      return (null === (nN = TN) || void 0 === nN ? void 0 : nN.name) === NN ? TN.stepsDone : BN
+    function ys(ss) {
+      var ws;
+      return (null === (ws = Qs) || void 0 === ws ? void 0 : ws.name) === ss ? Qs.stepsDone : qs
     }
 
-    function ZN(NN, nN) {
-      if (! function(NN) {
-          return TN ? TN.name === NN : "welcome" === NN
-        }(NN) || !iN(nN) || wN(NN).has(nN)) return !1;
-      if (TN) return !0;
-      const eN = fN[nN];
-      return eN ? !YN()[eN] || jN.has(nN) : !YN()[rN[NN]]
+    function Fs(ss, ws) {
+      if (! function(ss) {
+          return Qs ? Qs.name === ss : "welcome" === ss
+        }(ss) || !Ds(ws) || ys(ss).has(ws)) return !1;
+      if (Qs) return !0;
+      const Gs = Zs[ws];
+      return Gs ? !ms()[Gs] || ks.has(ws) : !ms()[Us[ss]]
     }
 
-    function bN(NN) {
-      var nN;
-      return null !== (nN = JN(NN).find((nN => ZN(NN, nN)))) && void 0 !== nN ? nN : null
+    function zs(ss) {
+      var ws;
+      return null !== (ws = rs(ss).find((ws => Fs(ss, ws)))) && void 0 !== ws ? ws : null
     }
 
-    function GN(NN) {
-      var nN;
-      gN(rN[NN]), (null === (nN = TN) || void 0 === nN ? void 0 : nN.name) === NN && (TN = null)
+    function Os(ss) {
+      var ws;
+      gs(Us[ss]), (null === (ws = Qs) || void 0 === ws ? void 0 : ws.name) === ss && (Qs = null)
     }
 
-    function sN(NN) {
-      const nN = (TN ? [TN.name] : ["welcome", "docsOverview"]).find((nN => bN(nN) === NN));
-      if (!nN) return;
-      wN(nN).add(NN);
-      const eN = fN[NN];
-      eN && (gN(eN), TN || jN.add(NN)), null === bN(nN) && GN(nN), XN()
+    function Is(ss) {
+      const ws = (Qs ? [Qs.name] : ["welcome", "docsOverview"]).find((ws => zs(ws) === ss));
+      if (!ws) return;
+      ys(ws).add(ss);
+      const Gs = Zs[ss];
+      Gs && (gs(Gs), Qs || ks.add(ss)), null === zs(ws) && Os(ws), Cs()
     }
 
-    function cN(NN, nN) {
-      const eN = JN(NN),
-        tN = wN(NN);
-      for (let ON = eN.indexOf(nN) - 1; ON >= 0; ON--)
-        if (tN.has(eN[ON]) && iN(eN[ON])) return eN[ON];
+    function es(ss, ws) {
+      const Gs = rs(ss),
+        us = ys(ss);
+      for (let ns = Gs.indexOf(ws) - 1; ns >= 0; ns--)
+        if (us.has(Gs[ns]) && Ds(Gs[ns])) return Gs[ns];
       return null
     }
 
-    function oN(NN, nN) {
-      return null !== cN(NN, nN)
+    function Bs(ss, ws) {
+      return null !== es(ss, ws)
     }
 
-    function yN(NN, nN) {
-      const eN = cN(NN, nN);
-      eN && (wN(NN).delete(eN), XN())
+    function Hs(ss, ws) {
+      const Gs = es(ss, ws);
+      Gs && (ys(ss).delete(Gs), Cs())
     }
 
-    function CN(NN) {
-      GN(NN), "welcome" === NN && JN("welcome").forEach((NN => {
-        const nN = fN[NN];
-        nN && gN(nN)
-      })), XN()
+    function Ts(ss) {
+      Os(ss), "welcome" === ss && rs("welcome").forEach((ss => {
+        const ws = Zs[ss];
+        ws && gs(ws)
+      })), Cs()
     }
 
-    function MN(NN) {
-      TN = {
-        name: NN,
+    function hs(ss) {
+      Qs = {
+        name: ss,
         stepsDone: new Set
-      }, XN()
+      }, Cs()
     }
 
-    function DN() {
-      (TN || 0 !== BN.size || 0 !== jN.size) && (TN = null, BN.clear(), jN.clear(), XN())
+    function Ss() {
+      (Qs || 0 !== qs.size || 0 !== ks.size) && (Qs = null, qs.clear(), ks.clear(), Cs())
     }
 
-    function pN(NN, nN) {
-      const eN = nN ? NN : LN === NN ? null : LN;
-      eN !== LN && (LN = eN, XN())
+    function ts(ss, ws) {
+      const Gs = ws ? ss : xs === ss ? null : xs;
+      Gs !== xs && (xs = Gs, Cs())
     }
 
-    function vN(NN, nN) {
-      hN.has(NN) === nN && (nN ? hN.delete(NN) : hN.add(NN), XN())
+    function Rs(ss, ws) {
+      Ms.has(ss) === ws && (ws ? Ms.delete(ss) : Ms.add(ss), Cs())
     }
 
-    function IN(NN) {
-      return RN.add(NN), () => {
-        RN.delete(NN)
+    function Ws(ss) {
+      return ls.add(ss), () => {
+        ls.delete(ss)
       }
     }
   },
-  42827: NN => {
-    NN.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAYElEQVR4nGNgIBIwovH/45JnRFaUGN+Comr+whq4GiZ0RVycnGAMAlAxsC0sMN2fvn9DodEBzEQGdUV5hvNnV4JpGJuPkwtTIQh4umZhZWMonDqjGCsbHcCCBkQjs0kDAPeaHpfX1eroAAAAAElFTkSuQmCC"
+  42564: ss => {
+    ss.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAYElEQVR4nGNgIBIwovH/45JnRFaUGN+Comr+whq4GiZ0RVycnGAMAlAxsC0sMN2fvn9DodEBzEQGdUV5hvNnV4JpGJuPkwtTIQh4umZhZWMonDqjGCsbHcCCBkQjs0kDAPeaHpfX1eroAAAAAElFTkSuQmCC"
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

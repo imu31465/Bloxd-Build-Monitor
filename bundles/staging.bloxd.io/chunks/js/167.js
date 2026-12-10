@@ -1,174 +1,174 @@
 export const id = 167;
 export const ids = [167];
 export const modules = {
-  9140: (NN, nN, eN) => {
-    eN.r(nN), eN.d(nN, {
-      forgetOwnShaderPack: () => YN,
-      forgetShaderPackActiveHint: () => CN,
-      isOtherApiVersion: () => sN,
-      isShaderPackActive: () => bN,
-      loadOwnShaderPack: () => XN,
-      pageShaderPackValidationVersion: () => cN,
-      reconcileStoredShaderPackHint: () => yN,
-      removeShaderPack: () => ZN,
-      replaceShaderPack: () => JN,
-      restoreOwnShaderPack: () => RN,
-      saveShaderPack: () => TN,
-      saveShaderPackIfNone: () => gN,
-      shaderPackNeedsCheck: () => oN,
-      storedPackOutcome: () => GN,
-      storedShaderPackFiles: () => LN,
-      switchShaderPack: () => hN,
-      toStoredShaderPack: () => dN
+  8924: (ss, ws, Gs) => {
+    Gs.r(ws), Gs.d(ws, {
+      forgetOwnShaderPack: () => ms,
+      forgetShaderPackActiveHint: () => Ts,
+      isOtherApiVersion: () => Is,
+      isShaderPackActive: () => zs,
+      loadOwnShaderPack: () => Cs,
+      pageShaderPackValidationVersion: () => es,
+      reconcileStoredShaderPackHint: () => Hs,
+      removeShaderPack: () => Fs,
+      replaceShaderPack: () => rs,
+      restoreOwnShaderPack: () => ls,
+      saveShaderPack: () => Qs,
+      saveShaderPackIfNone: () => gs,
+      shaderPackNeedsCheck: () => Bs,
+      storedPackOutcome: () => Os,
+      storedShaderPackFiles: () => xs,
+      switchShaderPack: () => Ms,
+      toStoredShaderPack: () => Ps
     });
-    var tN = eN(5292),
-      ON = eN(5290),
-      VN = eN(40),
-      uN = eN(1160),
-      KN = eN(5303),
-      HN = eN(5300),
-      FN = eN(5307);
-    const fN = "shaderPackOwn";
-    let rN = null;
+    var us = Gs(5168),
+      ns = Gs(5165),
+      cs = Gs(41),
+      Es = Gs(1101),
+      Ks = Gs(5185),
+      bs = Gs(5180),
+      os = Gs(5187);
+    const Zs = "shaderPackOwn";
+    let Us = null;
 
-    function dN(NN, nN, eN) {
+    function Ps(ss, ws, Gs) {
       return {
-        manifest: NN.manifest,
-        files: (0, tN.v)(NN.files),
-        validation: nN,
-        ...eN && {
-          listing: eN
+        manifest: ss.manifest,
+        files: (0, us.v)(ss.files),
+        validation: ws,
+        ...Gs && {
+          listing: Gs
         }
       }
     }
 
-    function LN(NN) {
-      return Object.keys(NN.files).map((nN => ({
-        path: nN,
-        source: NN.files[nN]
+    function xs(ss) {
+      return Object.keys(ss.files).map((ws => ({
+        path: ws,
+        source: ss.files[ws]
       })))
     }
-    let BN = Promise.resolve();
+    let qs = Promise.resolve();
 
-    function jN(NN) {
-      const nN = BN.then(NN);
-      return BN = nN.catch((() => {})), nN
+    function ks(ss) {
+      const ws = qs.then(ss);
+      return qs = ws.catch((() => {})), ws
     }
 
-    function TN(NN, nN) {
-      return jN((async () => {
-        const eN = await iN(NN, nN);
-        return eN && void 0 === NN.preset && await VN.e.removeItem(fN), eN
+    function Qs(ss, ws) {
+      return ks((async () => {
+        const Gs = await Ds(ss, ws);
+        return Gs && void 0 === ss.preset && await cs.e.removeItem(Zs), Gs
       }))
     }
 
-    function hN(NN, nN) {
-      return jN((async () => {
-        const eN = await (0, HN.e)(!0);
-        return !(null !== eN && void 0 === eN.preset && !await VN.e.setItem(fN, eN)) && (null === NN ? (await wN(), !0) : iN(NN, nN))
+    function Ms(ss, ws) {
+      return ks((async () => {
+        const Gs = await (0, bs.c)(!0);
+        return !(null !== Gs && void 0 === Gs.preset && !await cs.e.setItem(Zs, Gs)) && (null === ss ? (await ys(), !0) : Ds(ss, ws))
       }))
     }
 
-    function RN(NN) {
-      return jN((async () => {
-        var nN;
-        const eN = null !== (nN = await VN.e.getItem(fN)) && void 0 !== nN ? nN : null;
-        return null !== eN && await iN(eN, NN) ? (await VN.e.removeItem(fN), eN) : null
+    function ls(ss) {
+      return ks((async () => {
+        var ws;
+        const Gs = null !== (ws = await cs.e.getItem(Zs)) && void 0 !== ws ? ws : null;
+        return null !== Gs && await Ds(Gs, ss) ? (await cs.e.removeItem(Zs), Gs) : null
       }))
     }
-    async function XN() {
-      var NN;
-      return null !== (NN = await VN.e.getItem(fN)) && void 0 !== NN ? NN : null
+    async function Cs() {
+      var ss;
+      return null !== (ss = await cs.e.getItem(Zs)) && void 0 !== ss ? ss : null
     }
 
-    function YN() {
-      return jN((async () => {
-        await VN.e.removeItem(fN)
+    function ms() {
+      return ks((async () => {
+        await cs.e.removeItem(Zs)
       }))
     }
 
-    function gN(NN, nN) {
-      return jN((async () => null === await (0, HN.e)(!0) && iN(NN, nN)))
+    function gs(ss, ws) {
+      return ks((async () => null === await (0, bs.c)(!0) && Ds(ss, ws)))
     }
 
-    function JN(NN, nN, eN) {
-      return jN((async () => JSON.stringify(await (0, HN.e)()) === JSON.stringify(NN) && (null === nN ? (await wN(), !0) : iN(nN, eN))))
+    function rs(ss, ws, Gs) {
+      return ks((async () => JSON.stringify(await (0, bs.c)()) === JSON.stringify(ss) && (null === ws ? (await ys(), !0) : Ds(ws, Gs))))
     }
-    async function iN(NN, nN) {
-      const eN = await VN.e.setItem(HN.c, NN);
-      return eN && MN(NN, nN), eN
+    async function Ds(ss, ws) {
+      const Gs = await cs.e.setItem(bs.b, ss);
+      return Gs && hs(ss, ws), Gs
     }
-    async function wN() {
-      await VN.e.removeItem(HN.c), VN.h.removeItem(uN.e)
-    }
-
-    function ZN() {
-      return jN(wN)
+    async function ys() {
+      await cs.e.removeItem(bs.b), cs.f.removeItem(Es.e)
     }
 
-    function bN(NN, nN) {
-      return "active" === GN(NN, nN).kind
+    function Fs() {
+      return ks(ys)
     }
 
-    function GN(NN, nN) {
-      var eN;
-      if (null === NN) return {
+    function zs(ss, ws) {
+      return "active" === Os(ss, ws).kind
+    }
+
+    function Os(ss, ws) {
+      var Gs;
+      if (null === ss) return {
         kind: "none",
         reason: "nothingStored"
       };
-      if (sN(NN)) return {
+      if (Is(ss)) return {
         kind: "none",
         reason: "otherApiVersion"
       };
-      if (!1 === (null === (eN = NN.validation) || void 0 === eN ? void 0 : eN.ok) && (NN.validation.failedInGame || !NN.validation.fromRecheck)) return {
+      if (!1 === (null === (Gs = ss.validation) || void 0 === Gs ? void 0 : Gs.ok) && (ss.validation.failedInGame || !ss.validation.fromRecheck)) return {
         kind: "none",
         reason: "failedWhenLoaded"
       };
-      if (null === nN) return {
+      if (null === ws) return {
         kind: "none",
         reason: "noCompiler"
       };
-      const tN = oN(NN, nN);
-      return !tN && NN.validation.ok ? {
+      const us = Bs(ss, ws);
+      return !us && ss.validation.ok ? {
         kind: "active"
-      } : void 0 !== NN.preset ? {
+      } : void 0 !== ss.preset ? {
         kind: "none",
         reason: "presetOff"
       } : {
         kind: "blocked",
-        messageKey: tN ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
+        messageKey: us ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
       }
     }
 
-    function sN(NN) {
-      return !(0, ON.e)(NN.manifest.apiVersion)
+    function Is(ss) {
+      return !(0, ns.k)(ss.manifest.apiVersion)
     }
 
-    function cN(NN) {
-      return rN ??= NN.Jm((0, FN.shaderPackTextures)()), rN
+    function es(ss) {
+      return Us ??= ss.Ip((0, os.shaderPackTextures)()), Us
     }
 
-    function oN(NN, nN) {
-      var eN;
-      return (null === (eN = NN.validation) || void 0 === eN ? void 0 : eN.headerVersion) !== cN(nN)
+    function Bs(ss, ws) {
+      var Gs;
+      return (null === (Gs = ss.validation) || void 0 === Gs ? void 0 : Gs.headerVersion) !== es(ws)
     }
 
-    function yN(NN) {
-      return jN((async () => {
-        MN(await (0, HN.e)(!0), NN)
+    function Hs(ss) {
+      return ks((async () => {
+        hs(await (0, bs.c)(!0), ss)
       }))
     }
 
-    function CN() {
-      return jN((async () => {
-        VN.h.removeItem(uN.e)
+    function Ts() {
+      return ks((async () => {
+        cs.f.removeItem(Es.e)
       }))
     }
 
-    function MN(NN, nN) {
-      null !== NN && bN(NN, nN) && !(0, KN.shaderPackPresetTestStopsForcing)(NN) ? VN.h.setItem(uN.e, !0) : VN.h.removeItem(uN.e)
+    function hs(ss, ws) {
+      null !== ss && zs(ss, ws) && !(0, Ks.shaderPackPresetTestStopsForcing)(ss) ? cs.f.setItem(Es.e, !0) : cs.f.removeItem(Es.e)
     }
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

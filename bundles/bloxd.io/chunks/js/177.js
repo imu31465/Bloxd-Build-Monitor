@@ -1,50 +1,50 @@
 export const id = 177;
 export const ids = [177];
 export const modules = {
-  9225: (NN, nN, eN) => {
-    eN.r(nN), eN.d(nN, {
-      AdsenseForGamesSdkAdaptor: () => VN
+  8995: (ss, ws, Gs) => {
+    Gs.r(ws), Gs.d(ws, {
+      AdsenseForGamesSdkAdaptor: () => cs
     });
-    var tN = eN(1641),
-      ON = eN(1416);
-    class VN extends tN.d {
+    var us = Gs(1586),
+      ns = Gs(1364);
+    class cs extends us.e {
       constructor() {
         super(), this.name = "adsense"
       }
       static async setup() {
-        return window.adsbygoogle = window.adsbygoogle || [], window.adBreak = window.adConfig = function(NN) {
-          window.adsbygoogle.push(NN)
+        return window.adsbygoogle = window.adsbygoogle || [], window.adBreak = window.adConfig = function(ss) {
+          window.adsbygoogle.push(ss)
         }, window.adConfig({
           preloadAdBreaks: "on",
           sound: "on",
           onReady: () => {
             console.log("adsense for games ready")
           }
-        }), await (0, ON.e)("https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js", {
+        }), await (0, ns.d)("https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js", {
           "data-ad-client": "ca-pub-5991928098122027",
           "data-ad-frequency-hint": "120s",
           type: "text/javascript"
-        }), console.log("Loaded adsense for games"), new VN
+        }), console.log("Loaded adsense for games"), new cs
       }
-      playVideoAd(NN, nN) {
+      playVideoAd(ss, ws) {
         console.log("playPreroll requested");
-        let eN = !1;
-        const tN = setTimeout((() => {
-          console.log("Calling onEnd from timeout - window.adBreak did not respond after 3 seconds"), eN = !0, NN()
+        let Gs = !1;
+        const us = setTimeout((() => {
+          console.log("Calling onEnd from timeout - window.adBreak did not respond after 3 seconds"), Gs = !0, ss()
         }), 3e3);
         window.adBreak({
-          type: "video_start" === nN ? "start" : "next",
-          name: nN,
+          type: "video_start" === ws ? "start" : "next",
+          name: ws,
           beforeAd: () => {
-            console.log("beforeAd called"), clearTimeout(tN), window.adStartSoPause(null, {
+            console.log("beforeAd called"), clearTimeout(us), window.adStartSoPause(null, {
               preventMovement: !0
             })
           },
           afterAd: () => {
             console.log("afterAd called"), window.adCompleteSoResume()
           },
-          adBreakDone: nN => {
-            console.log("adBreakDone called", nN), clearTimeout(tN), eN || (console.log("Haven't called onEnd yet, calling it from adBreakDone."), NN())
+          adBreakDone: ws => {
+            console.log("adBreakDone called", ws), clearTimeout(us), Gs || (console.log("Haven't called onEnd yet, calling it from adBreakDone."), ss())
           }
         })
       }
@@ -52,4 +52,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

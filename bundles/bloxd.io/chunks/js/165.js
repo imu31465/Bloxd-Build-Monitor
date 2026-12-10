@@ -1,888 +1,888 @@
 export const id = 165;
 export const ids = [165];
 export const modules = {
-  37238: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => KN,
-      f: () => uN
+  37105: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => Ks,
+      h: () => Es
     });
-    var tN = eN(921),
-      ON = eN(812),
-      VN = eN(37240);
+    var us = Gs(884),
+      ns = Gs(761),
+      cs = Gs(37110);
 
-    function uN() {
-      var NN, nN, eN;
-      return null !== (NN = (0, tN.o)(null !== (nN = null === (eN = (0, ON.m)()) || void 0 === eN ? void 0 : eN.renderer) && void 0 !== nN ? nN : null, (0, ON.k)())) && void 0 !== NN ? NN : "unknown"
+    function Es() {
+      var ss, ws, Gs;
+      return null !== (ss = (0, us.m)(null !== (ws = null === (Gs = (0, ns.k)()) || void 0 === Gs ? void 0 : Gs.renderer) && void 0 !== ws ? ws : null, (0, ns.j)())) && void 0 !== ss ? ss : "unknown"
     }
 
-    function KN(NN, nN, eN, tN, ON) {
-      const uN = null === nN ? "untimed" : `${Math.round(nN)} ms`;
-      return `frames stalled, ${eN}, gpu ${(0,VN.b)(ON)}, blocking ${uN}, drawn ${Math.round(NN)} ms apart, timers ${tN.timers}, timer gap ${Math.round(tN.longestGapMs)} ms`
+    function Ks(ss, ws, Gs, us, ns) {
+      const Es = null === ws ? "untimed" : `${Math.round(ws)} ms`;
+      return `frames stalled, ${Gs}, gpu ${(0,cs.c)(ns)}, blocking ${Es}, drawn ${Math.round(ss)} ms apart, timers ${us.timers}, timer gap ${Math.round(us.longestGapMs)} ms`
     }
   },
-  40104: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => HN
+  39975: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => bs
     });
-    var tN = eN(11792),
-      ON = eN(8963),
-      VN = eN(40110);
-    const uN = {
+    var us = Gs(11514),
+      ns = Gs(8727),
+      cs = Gs(39982);
+    const Es = {
         seat: "seat_timeout",
         socket_unopened: "socket_timeout_unopened",
         socket: "socket_timeout"
       },
-      KN = {
+      Ks = {
         seat: "seat_lost",
         socket_unopened: "socket_unopened",
         socket: "socket_closed"
       };
 
-    function HN(NN, nN) {
-      if (NN instanceof ON.f) return {
-        at: uN[nN],
+    function bs(ss, ws) {
+      if (ss instanceof ns.f) return {
+        at: Es[ws],
         code: 0
       };
-      const eN = (0, tN.j)(NN),
-        HN = "number" === typeof eN ? eN : 0;
-      return null !== (0, VN.i)(HN).name ? {
+      const Gs = (0, us.i)(ss),
+        bs = "number" === typeof Gs ? Gs : 0;
+      return null !== (0, cs.d)(bs).name ? {
         at: "refused",
-        code: HN
+        code: bs
       } : {
-        at: KN[nN],
-        code: HN
+        at: Ks[ws],
+        code: bs
       }
     }
   },
-  11792: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => VN,
-      g: () => HN,
-      j: () => uN,
-      m: () => fN,
-      q: () => rN,
-      s: () => LN,
-      u: () => dN
+  11514: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => cs,
+      g: () => bs,
+      i: () => Es,
+      k: () => Zs,
+      m: () => Us,
+      q: () => xs,
+      u: () => Ps
     });
-    var tN = eN(888),
-      ON = eN(6586);
+    var us = Gs(838),
+      ns = Gs(6450);
 
-    function VN(NN) {
-      return uN(NN) === tN.b.gameOrPluginOnPlayerAuthRejected.code
+    function cs(ss) {
+      return Es(ss) === us.e.gameOrPluginOnPlayerAuthRejected.code
     }
 
-    function uN(NN) {
-      return "object" === typeof NN && null !== NN ? NN.code : void 0
+    function Es(ss) {
+      return "object" === typeof ss && null !== ss ? ss.code : void 0
     }
-    const KN = new Set([tN.b.failedConnectionArgs.code, tN.b.failedConnectionArgs2.code, tN.b.failedConnectionArgs4.code, tN.b.failedConnectionArgs5.code]);
+    const Ks = new Set([us.e.failedConnectionArgs.code, us.e.failedConnectionArgs2.code, us.e.failedConnectionArgs4.code, us.e.failedConnectionArgs5.code]);
 
-    function HN(NN) {
-      return "refused" === (null === NN || void 0 === NN ? void 0 : NN.at) && KN.has(NN.code)
+    function bs(ss) {
+      return "refused" === (null === ss || void 0 === ss ? void 0 : ss.at) && Ks.has(ss.code)
     }
-    let FN = 0;
+    let os = 0;
 
-    function fN() {
-      return FN++, 1 === FN ? "general:joinNotVerified" : "general:joinNotVerifiedAgain"
-    }
-
-    function rN(NN) {
-      var nN;
-      return null !== (nN = Object.keys(ON.c).find((nN => ON.c[nN] === NN))) && void 0 !== nN ? nN : null
+    function Zs() {
+      return os++, 1 === os ? "general:joinNotVerified" : "general:joinNotVerifiedAgain"
     }
 
-    function dN(NN) {
-      return "notWhitelisted" === NN ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
+    function Us(ss) {
+      var ws;
+      return null !== (ws = Object.keys(ns.b).find((ws => ns.b[ws] === ss))) && void 0 !== ws ? ws : null
     }
-    const LN = {
+
+    function Ps(ss) {
+      return "notWhitelisted" === ss ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
+    }
+    const xs = {
       private: "customLobby:cantJoinPrivate",
       notWhitelisted: "customLobby:cantJoinNotWhitelisted",
       banned: "customLobby:cantJoinBanned",
       adminLocked: "customLobby:cantJoinAdminLocked"
     }
   },
-  37240: (NN, nN, eN) => {
-    function tN(NN) {
-      return String(NN).replace(/\d/g, (NN => String.fromCharCode(97 + Number(NN))))
+  37110: (ss, ws, Gs) => {
+    function us(ss) {
+      return String(ss).replace(/\d/g, (ss => String.fromCharCode(97 + Number(ss))))
     }
-    eN.d(nN, {
-      b: () => tN
+    Gs.d(ws, {
+      c: () => us
     })
   },
-  40077: (NN, nN, eN) => {
-    eN.d(nN, {
-      b: () => VN,
-      f: () => uN
+  39954: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => cs,
+      f: () => Es
     });
-    var tN = eN(40066);
-    const ON = ["boot", "core_ready", "joined"];
-    class VN {
-      constructor(NN, nN) {
-        let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {};
-        this.gap = NN, this.frames = nN, this.onOver = eN, this.startMs = null, this.step = "boot", this.stepAtMs = 0, this.visibleFromMs = null, this.visibleMs = 0, this.stepVisibleMs = 0, this.hides = 0, this.frameId = null, this.over = !1, this.onFrame = () => {
+    var us = Gs(39939);
+    const ns = ["boot", "core_ready", "joined"];
+    class cs {
+      constructor(ss, ws) {
+        let Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {};
+        this.gap = ss, this.frames = ws, this.onOver = Gs, this.startMs = null, this.step = "boot", this.stepAtMs = 0, this.visibleFromMs = null, this.visibleMs = 0, this.stepVisibleMs = 0, this.hides = 0, this.frameId = null, this.over = !1, this.onFrame = () => {
           this.frameId = null, this.open && null !== this.visibleFromMs && (this.gap.animationFrame(), this.frameId = this.frames.request(this.onFrame))
         }
       }
       get open() {
         return null !== this.startMs && !this.over
       }
-      start(NN, nN) {
-        let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "boot";
-        return null === this.startMs && !this.over && (this.startMs = NN, this.step = eN, this.stepAtMs = NN, nN || this.show(NN), !0)
+      start(ss, ws) {
+        let Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "boot";
+        return null === this.startMs && !this.over && (this.startMs = ss, this.step = Gs, this.stepAtMs = ss, ws || this.show(ss), !0)
       }
-      reach(NN, nN) {
-        !this.open || ON.indexOf(NN) <= ON.indexOf(this.step) || (this.step = NN, this.stepAtMs = nN, this.stepVisibleMs = 0, null !== this.visibleFromMs && (this.visibleMs += Math.max(nN - this.visibleFromMs, 0), this.visibleFromMs = nN, this.gap.restart(nN)))
+      reach(ss, ws) {
+        !this.open || ns.indexOf(ss) <= ns.indexOf(this.step) || (this.step = ss, this.stepAtMs = ws, this.stepVisibleMs = 0, null !== this.visibleFromMs && (this.visibleMs += Math.max(ws - this.visibleFromMs, 0), this.visibleFromMs = ws, this.gap.restart(ws)))
       }
-      pageShown(NN) {
-        this.open && null === this.visibleFromMs && this.show(NN)
+      pageShown(ss) {
+        this.open && null === this.visibleFromMs && this.show(ss)
       }
       done() {
         this.over || (this.over = !0, this.stopFrames(), this.gap.stop(), this.onOver())
       }
-      end(NN, nN) {
-        var eN, tN, ON, VN;
-        const uN = this.startMs;
-        if (null === uN || this.over) return null;
-        const KN = null === this.visibleFromMs ? 0 : Math.max(nN - this.visibleFromMs, 0);
-        if (this.visibleMs + KN < 2e3) return "hidden" !== NN ? this.done() : null !== this.visibleFromMs && (this.hide(nN), this.hides++), null;
-        const HN = null === this.visibleFromMs ? null : this.gap.seen(nN),
-          FN = {
-            end: NN,
+      end(ss, ws) {
+        var Gs, us, ns, cs;
+        const Es = this.startMs;
+        if (null === Es || this.over) return null;
+        const Ks = null === this.visibleFromMs ? 0 : Math.max(ws - this.visibleFromMs, 0);
+        if (this.visibleMs + Ks < 2e3) return "hidden" !== ss ? this.done() : null !== this.visibleFromMs && (this.hide(ws), this.hides++), null;
+        const bs = null === this.visibleFromMs ? null : this.gap.seen(ws),
+          os = {
+            end: ss,
             step: this.step,
-            stepVisibleMs: this.stepVisibleMs + KN,
-            visibleMs: this.visibleMs + KN,
-            waitedMs: Math.max(nN - uN, 0),
-            stepWaitedMs: Math.max(nN - this.stepAtMs, 0),
+            stepVisibleMs: this.stepVisibleMs + Ks,
+            visibleMs: this.visibleMs + Ks,
+            waitedMs: Math.max(ws - Es, 0),
+            stepWaitedMs: Math.max(ws - this.stepAtMs, 0),
             hides: this.hides,
-            page: null === HN ? "" : this.gap.words(!1, nN),
-            seenMs: null !== (eN = null === HN || void 0 === HN ? void 0 : HN.spanMs) && void 0 !== eN ? eN : 0,
-            rafs: null !== (tN = null === HN || void 0 === HN ? void 0 : HN.rafs) && void 0 !== tN ? tN : 0,
-            timers: null !== (ON = null === HN || void 0 === HN ? void 0 : HN.timers) && void 0 !== ON ? ON : 0,
-            timerGapMs: null !== (VN = null === HN || void 0 === HN ? void 0 : HN.longestGapMs) && void 0 !== VN ? VN : 0
+            page: null === bs ? "" : this.gap.words(!1, ws),
+            seenMs: null !== (Gs = null === bs || void 0 === bs ? void 0 : bs.spanMs) && void 0 !== Gs ? Gs : 0,
+            rafs: null !== (us = null === bs || void 0 === bs ? void 0 : bs.rafs) && void 0 !== us ? us : 0,
+            timers: null !== (ns = null === bs || void 0 === bs ? void 0 : bs.timers) && void 0 !== ns ? ns : 0,
+            timerGapMs: null !== (cs = null === bs || void 0 === bs ? void 0 : bs.longestGapMs) && void 0 !== cs ? cs : 0
           };
-        return this.done(), FN
+        return this.done(), os
       }
-      show(NN) {
-        this.visibleFromMs = NN, this.gap.restart(NN), this.frameId ??= this.frames.request(this.onFrame)
+      show(ss) {
+        this.visibleFromMs = ss, this.gap.restart(ss), this.frameId ??= this.frames.request(this.onFrame)
       }
-      hide(NN) {
+      hide(ss) {
         if (null === this.visibleFromMs) return;
-        const nN = Math.max(NN - this.visibleFromMs, 0);
-        this.visibleMs += nN, this.stepVisibleMs += nN, this.visibleFromMs = null, this.stopFrames(), this.gap.pause()
+        const ws = Math.max(ss - this.visibleFromMs, 0);
+        this.visibleMs += ws, this.stepVisibleMs += ws, this.visibleFromMs = null, this.stopFrames(), this.gap.pause()
       }
       stopFrames() {
         null !== this.frameId && (this.frames.cancel(this.frameId), this.frameId = null)
       }
     }
 
-    function uN(NN, nN) {
-      const eN = [
-        ["", `boot unshown, ${NN.step}, ended ${NN.end}`], ...nN.matchmaking ? [
+    function Es(ss, ws) {
+      const Gs = [
+        ["", `boot unshown, ${ss.step}, ended ${ss.end}`], ...ws.matchmaking ? [
           [", ", "matchmaking"]
-        ] : [], ...nN.pack ? [
+        ] : [], ...ws.pack ? [
           [", ", "pack"]
-        ] : [], ..."none" === nN.videoAd ? [] : [
-          [", ", `ad:${nN.videoAd}`]
+        ] : [], ..."none" === ws.videoAd ? [] : [
+          [", ", `ad:${ws.videoAd}`]
         ],
-        [", ", `step visible ${(0,tN.k)(NN.stepVisibleMs)}`],
-        [", ", `visible ${(0,tN.k)(NN.visibleMs)}`], ...NN.page.split(" ").filter((NN => "" !== NN)).map(((NN, nN) => [0 === nN ? ", " : " ", NN])), [", ", `waited ${(0,tN.k)(NN.waitedMs)}`], ...NN.hides > 0 ? [
+        [", ", `step visible ${(0,us.o)(ss.stepVisibleMs)}`],
+        [", ", `visible ${(0,us.o)(ss.visibleMs)}`], ...ss.page.split(" ").filter((ss => "" !== ss)).map(((ss, ws) => [0 === ws ? ", " : " ", ss])), [", ", `waited ${(0,us.o)(ss.waitedMs)}`], ...ss.hides > 0 ? [
           [", ", "hid"]
         ] : []
       ];
-      return (0, tN.i)(eN)
+      return (0, us.j)(Gs)
     }
   },
-  40110: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => uN,
-      i: () => FN,
-      m: () => KN,
-      q: () => VN
+  39982: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => Es,
+      d: () => os,
+      h: () => Ks,
+      l: () => cs
     });
-    var tN = eN(888),
-      ON = eN(3207);
+    var us = Gs(838),
+      ns = Gs(3084);
 
-    function VN(NN) {
-      const nN = NN.endsWith(tN.f);
+    function cs(ss) {
+      const ws = ss.endsWith(us.n);
       return {
-        text: (nN ? NN.slice(0, -tN.f.length) : NN) || null,
-        dropsCache: nN
+        text: (ws ? ss.slice(0, -us.n.length) : ss) || null,
+        dropsCache: ws
       }
     }
-    const uN = "Either your internet isn't working or this is a bug.";
+    const Es = "Either your internet isn't working or this is a bug.";
 
-    function KN(NN, nN) {
-      const eN = FN(NN);
-      return null !== eN.name && "" === tN.b[eN.name].text && null !== nN ? nN : eN.reason
+    function Ks(ss, ws) {
+      const Gs = os(ss);
+      return null !== Gs.name && "" === us.e[Gs.name].text && null !== ws ? ws : Gs.reason
     }
-    const HN = "You were removed from the game.";
+    const bs = "You were removed from the game.";
 
-    function FN(NN) {
-      var nN;
-      let eN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      const VN = null !== (nN = Object.keys(tN.b).find((nN => tN.b[nN].code === NN))) && void 0 !== nN ? nN : null;
-      if (null === VN) return {
-        code: NN,
-        name: VN,
-        reason: null !== eN && void 0 !== eN ? eN : `${uN}\nCode: ${NN}`,
+    function os(ss) {
+      var ws;
+      let Gs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      const cs = null !== (ws = Object.keys(us.e).find((ws => us.e[ws].code === ss))) && void 0 !== ws ? ws : null;
+      if (null === cs) return {
+        code: ss,
+        name: cs,
+        reason: null !== Gs && void 0 !== Gs ? Gs : `${Es}\nCode: ${ss}`,
         canReconnect: !1,
         automaticallyReconnect: !1,
         requiresRefresh: !1
       };
       const {
-        text: KN,
-        canReconnect: FN = !1
-      } = tN.b[VN], fN = NN === tN.b.outdatedVersion.code || NN === tN.b.loadRecaptchaError.code;
+        text: Ks,
+        canReconnect: os = !1
+      } = us.e[cs], Zs = ss === us.e.outdatedVersion.code || ss === us.e.loadRecaptchaError.code;
       return {
-        code: NN,
-        name: VN,
-        reason: "" !== KN ? KN : null !== eN && void 0 !== eN ? eN : NN === tN.b.gameOrPluginKick.code ? HN : `Code: ${NN}`,
-        canReconnect: FN,
-        automaticallyReconnect: (0, ON.u)(NN),
-        requiresRefresh: fN
+        code: ss,
+        name: cs,
+        reason: "" !== Ks ? Ks : null !== Gs && void 0 !== Gs ? Gs : ss === us.e.gameOrPluginKick.code ? bs : `Code: ${ss}`,
+        canReconnect: os,
+        automaticallyReconnect: (0, ns.m)(ss),
+        requiresRefresh: Zs
       }
     }
   },
-  40038: (NN, nN, eN) => {
-    eN.d(nN, {
-      b: () => tN,
-      e: () => fN,
-      f: () => uN,
-      h: () => ON,
-      i: () => KN,
-      j: () => FN
+  39913: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => us,
+      f: () => Zs,
+      i: () => Es,
+      m: () => ns,
+      n: () => Ks,
+      o: () => os
     });
-    class tN extends Error {
+    class us extends Error {
       constructor() {
         super(...arguments), this.name = "CoreCorruption"
       }
     }
 
-    function ON(NN) {
-      return NN instanceof RangeError && /call stack/i.test(NN.message) || NN instanceof Error && "InternalError" === NN.name && /recursion/i.test(NN.message)
+    function ns(ss) {
+      return ss instanceof RangeError && /call stack/i.test(ss.message) || ss instanceof Error && "InternalError" === ss.name && /recursion/i.test(ss.message)
     }
-    const VN = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
+    const cs = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
 
-    function uN(NN) {
-      var nN;
-      return NN instanceof WebAssembly.RuntimeError || NN instanceof tN || ON(NN) && VN.test(null !== (nN = NN.stack) && void 0 !== nN ? nN : "")
-    }
-
-    function KN(NN, nN) {
-      if (uN(NN)) throw NN;
-      console.error(nN, NN)
+    function Es(ss) {
+      var ws;
+      return ss instanceof WebAssembly.RuntimeError || ss instanceof us || ns(ss) && cs.test(null !== (ws = ss.stack) && void 0 !== ws ? ws : "")
     }
 
-    function HN(NN, nN, eN, ON, VN) {
-      if (nN % ON !== 0 || nN + eN > NN.byteLength) throw new tN(`${VN}: ${eN} bytes at ${nN}, ${ON}-aligned, outside ${NN.byteLength} bytes of memory`)
+    function Ks(ss, ws) {
+      if (Es(ss)) throw ss;
+      console.error(ws, ss)
     }
 
-    function FN(NN, nN, eN, tN, ON) {
-      return 0 === eN ? null : (HN(nN, eN, tN * NN.BYTES_PER_ELEMENT, NN.BYTES_PER_ELEMENT, ON), new NN(nN, eN, tN))
+    function bs(ss, ws, Gs, ns, cs) {
+      if (ws % ns !== 0 || ws + Gs > ss.byteLength) throw new us(`${cs}: ${Gs} bytes at ${ws}, ${ns}-aligned, outside ${ss.byteLength} bytes of memory`)
     }
 
-    function fN(NN, nN, eN, tN, ON) {
-      return 0 === nN ? null : (HN(NN, nN, eN, tN, ON), new DataView(NN, nN, eN))
+    function os(ss, ws, Gs, us, ns) {
+      return 0 === Gs ? null : (bs(ws, Gs, us * ss.BYTES_PER_ELEMENT, ss.BYTES_PER_ELEMENT, ns), new ss(ws, Gs, us))
+    }
+
+    function Zs(ss, ws, Gs, us, ns) {
+      return 0 === ws ? null : (bs(ss, ws, Gs, us, ns), new DataView(ss, ws, Gs))
     }
   },
-  39927: (NN, nN, eN) => {
-    eN.d(nN, {
-      $: () => Yn,
-      D: () => fn,
-      F: () => On,
-      H: () => Bn,
-      L: () => Ln,
-      M: () => rn,
-      Q: () => Tn,
-      R: () => hn,
-      S: () => Dn,
-      U: () => Rn,
-      V: () => jn,
-      X: () => dn,
-      _: () => Xn,
-      d: () => pn,
-      db: () => IN,
-      e: () => kn,
-      eb: () => bn,
-      f: () => sn,
-      hb: () => cn,
-      j: () => Mn,
-      l: () => wn,
-      lb: () => SN,
-      nb: () => kN,
-      o: () => Zn,
-      q: () => Cn,
-      u: () => yn,
-      x: () => Sn,
-      z: () => Hn
+  39790: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      $: () => hw,
+      C: () => Ww,
+      E: () => ow,
+      G: () => Uw,
+      K: () => Jw,
+      O: () => kw,
+      R: () => qw,
+      U: () => Pw,
+      V: () => Mw,
+      Y: () => lw,
+      ab: () => Cw,
+      bb: () => Qw,
+      e: () => Sw,
+      eb: () => xw,
+      fb: () => mw,
+      h: () => Vw,
+      hb: () => gw,
+      j: () => Iw,
+      jb: () => Ws,
+      mb: () => zw,
+      n: () => Tw,
+      q: () => yw,
+      qb: () => ew,
+      u: () => Fw,
+      ub: () => Vs,
+      w: () => Hw,
+      wb: () => Ls,
+      y: () => Bw
     });
-    var tN = eN(435),
-      ON = eN(914),
-      VN = eN(921),
-      uN = eN(21),
-      KN = eN(2892),
-      HN = eN(1100),
-      FN = eN(6474),
-      fN = eN(5272),
-      rN = eN(5295),
-      dN = eN(125),
-      LN = eN(817),
-      BN = eN(1017),
-      jN = eN(40),
-      TN = eN(1010),
-      hN = eN(796),
-      RN = eN(1047),
-      XN = eN(1143),
-      YN = eN(984),
-      gN = eN(997),
-      JN = eN(812),
-      iN = eN(804),
-      wN = eN(7217),
-      ZN = eN(39935),
-      bN = eN(1211),
-      GN = eN(39941),
-      sN = eN(39948),
-      cN = eN(39953),
-      oN = eN(39959),
-      yN = eN(37339),
-      CN = eN(39961),
-      MN = eN(39963);
-    const DN = "bloxd-webgpuOffAfterLoss",
-      pN = "context:webgl",
-      vN = "probe:threw";
+    var us = Gs(405),
+      ns = Gs(879),
+      cs = Gs(884),
+      Es = Gs(22),
+      Ks = Gs(2745),
+      bs = Gs(1033),
+      os = Gs(6322),
+      Zs = Gs(5137),
+      Us = Gs(5177),
+      Ps = Gs(100),
+      xs = Gs(763),
+      qs = Gs(952),
+      ks = Gs(41),
+      Qs = Gs(950),
+      Ms = Gs(752),
+      ls = Gs(980),
+      Cs = Gs(1083),
+      ms = Gs(931),
+      gs = Gs(943),
+      rs = Gs(761),
+      Ds = Gs(755),
+      ys = Gs(7080),
+      Fs = Gs(39798),
+      zs = Gs(1145),
+      Os = Gs(39804),
+      Is = Gs(39813),
+      es = Gs(39818),
+      Bs = Gs(39827),
+      Hs = Gs(37236),
+      Ts = Gs(39832),
+      hs = Gs(39839);
+    const Ss = "bloxd-webgpuOffAfterLoss",
+      ts = "context:webgl",
+      Rs = "probe:threw";
 
-    function IN(NN) {
-      return NN.includes("Web page caused context loss and was blocked")
+    function Ws(ss) {
+      return ss.includes("Web page caused context loss and was blocked")
     }
 
-    function SN() {
-      const NN = document.createElement("canvas");
-      let nN = "";
-      NN.addEventListener("webglcontextcreationerror", (NN => {
-        nN = NN.statusMessage
+    function Vs() {
+      const ss = document.createElement("canvas");
+      let ws = "";
+      ss.addEventListener("webglcontextcreationerror", (ss => {
+        ws = ss.statusMessage
       }));
       try {
-        var eN, tN;
-        null === (eN = NN.getContext("webgl")) || void 0 === eN || null === (tN = eN.getExtension("WEBGL_lose_context")) || void 0 === tN || tN.loseContext()
-      } catch (ON) {
-        return String(ON)
+        var Gs, us;
+        null === (Gs = ss.getContext("webgl")) || void 0 === Gs || null === (us = Gs.getExtension("WEBGL_lose_context")) || void 0 === us || us.loseContext()
+      } catch (ns) {
+        return String(ns)
       }
-      return nN
+      return ws
     }
 
-    function kN(NN) {
-      let nN;
+    function Ls(ss) {
+      let ws;
       try {
-        nN = NN.getContext("webgl", {
-          powerPreference: JN.d
+        ws = ss.getContext("webgl", {
+          powerPreference: rs.d
         })
       } catch {
-        nN = null
+        ws = null
       }
-      if (null === nN) return null;
-      let eN = null;
+      if (null === ws) return null;
+      let Gs = null;
       try {
-        const NN = nN.getParameter(nN.MAX_TEXTURE_SIZE);
-        eN = "number" === typeof NN && NN > 0 ? NN : null
+        const ss = ws.getParameter(ws.MAX_TEXTURE_SIZE);
+        Gs = "number" === typeof ss && ss > 0 ? ss : null
       } catch {
-        eN = null
+        Gs = null
       }
       try {
-        var tN;
-        null === (tN = nN.getExtension("WEBGL_lose_context")) || void 0 === tN || tN.loseContext()
+        var us;
+        null === (us = ws.getExtension("WEBGL_lose_context")) || void 0 === us || us.loseContext()
       } catch {}
-      return eN
+      return Gs
     }
-    const UN = new Set(["android_arm", "chromeos_other", "chromeos_intel", "windows_intel_low", "ios"]);
+    const ps = new Set(["android_arm", "chromeos_other", "chromeos_intel", "windows_intel_low", "ios"]);
 
-    function QN() {
-      return "ios" === (0, dN.getOperatingSystem)() ? "ios" : "other"
+    function vs() {
+      return "ios" === (0, Ps.getOperatingSystem)() ? "ios" : "other"
     }
-    const lN = "mali_valhall",
-      xN = "mali_bifrost",
-      aN = "adreno_6",
-      PN = new Map([
+    const Ys = "mali_valhall",
+      as = "mali_bifrost",
+      fs = "adreno_6",
+      Ns = new Map([
         ["intel_gen11", "gen11_low_webgl2"],
         ["intel_xe_lp", "n100_webgl2"]
       ]);
-    const EN = new Set(["nvidia_pre_turing"]),
-      mN = new Set(["intel_gen7_8"]),
-      WN = new Set(["intel_gen11"]);
-    const zN = new Set(["powervr_rogue"]);
+    const Xs = new Set(["nvidia_pre_turing"]),
+      As = new Set(["intel_gen7_8"]),
+      ds = new Set(["intel_gen11"]);
+    const is = new Set(["powervr_rogue"]);
 
-    function qN(NN, nN, eN) {
-      if ("android_qualcomm" === NN && nN === aN && "mobileAndroid" === eN) return "adreno6_webgl2";
-      if (!UN.has(NN)) return null;
-      if ("android_arm" === NN && nN === xN) return "bifrost_webgl2";
-      const tN = "windows_intel_low" === NN ? PN.get(nN) : void 0;
-      return void 0 !== tN ? tN : "android_arm" === NN && nN === lN && "mobileAndroid" !== eN ? "webgpu_default" : "webgl_default"
+    function sw(ss, ws, Gs) {
+      if ("android_qualcomm" === ss && ws === fs && "mobileAndroid" === Gs) return "adreno6_webgl2";
+      if (!ps.has(ss)) return null;
+      if ("android_arm" === ss && ws === as) return "bifrost_webgl2";
+      const us = "windows_intel_low" === ss ? Ns.get(ws) : void 0;
+      return void 0 !== us ? us : "android_arm" === ss && ws === Ys && "mobileAndroid" !== Gs ? "webgpu_default" : "webgl_default"
     }
 
-    function AN(NN) {
-      return function(NN) {
+    function ww(ss) {
+      return function(ss) {
         try {
-          return NN()
+          return ss()
         } catch {
           return null
         }
       }((() => {
-        var nN, eN, tN, uN;
-        const KN = null !== (nN = null === (eN = NN.info) || void 0 === eN ? void 0 : eN.vendor) && void 0 !== nN ? nN : "";
-        return "windows" === (0, dN.getOperatingSystem)() && "" !== KN && "intel" !== (0, dN.normaliseGpuVendor)(KN) ? null : ((0, dN.seedGpuVendor)(KN), (0, XN.f)() ? "webgl_default" : qN((0, ON.h)(), function(NN, nN, eN) {
-          return eN !== xN || "" !== NN && !(0, VN.p)(NN, xN) ? (0, VN.k)(NN, nN) : xN
-        }(KN, null !== (tN = null === (uN = NN.info) || void 0 === uN ? void 0 : uN.architecture) && void 0 !== tN ? tN : "", (0, VN.q)()), LN.siteUsed))
+        var ws, Gs, us, Es;
+        const Ks = null !== (ws = null === (Gs = ss.info) || void 0 === Gs ? void 0 : Gs.vendor) && void 0 !== ws ? ws : "";
+        return "windows" === (0, Ps.getOperatingSystem)() && "" !== Ks && "intel" !== (0, Ps.normaliseGpuVendor)(Ks) ? null : ((0, Ps.seedGpuVendor)(Ks), (0, Cs.f)() ? "webgl_default" : sw((0, ns.h)(), function(ss, ws, Gs) {
+          return Gs !== as || "" !== ss && !(0, cs.n)(ss, as) ? (0, cs.j)(ss, ws) : as
+        }(Ks, null !== (us = null === (Es = ss.info) || void 0 === Es ? void 0 : Es.architecture) && void 0 !== us ? us : "", (0, cs.r)()), xs.siteUsed))
       }))
     }
 
-    function Nn() {
-      var NN;
+    function Gw() {
+      var ss;
       return {
-        gpu: null !== (NN = navigator.gpu) && void 0 !== NN ? NN : null,
-        webgl2: CN.i,
-        webgl1: () => function(NN) {
-          let nN, eN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ZN.d;
+        gpu: null !== (ss = navigator.gpu) && void 0 !== ss ? ss : null,
+        webgl2: Ts.e,
+        webgl1: () => function(ss) {
+          let ws, Gs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Fs.e;
           try {
-            nN = NN.getContext("webgl")
+            ws = ss.getContext("webgl")
           } catch {
-            nN = null
+            ws = null
           }
-          if (null === nN) return [pN];
-          const tN = [];
+          if (null === ws) return [ts];
+          const us = [];
           try {
-            for (const ON of eN.extensions) null === nN.getExtension(ON) && tN.push(ON);
-            for (const [ON, VN] of Object.entries(eN.limits)) {
-              const NN = nN[ON],
-                eN = "number" === typeof NN ? nN.getParameter(NN) : null;
-              ("number" !== typeof eN || eN < VN) && tN.push(`limit:${ON}`)
+            for (const ns of Gs.extensions) null === ws.getExtension(ns) && us.push(ns);
+            for (const [ns, cs] of Object.entries(Gs.limits)) {
+              const ss = ws[ns],
+                Gs = "number" === typeof ss ? ws.getParameter(ss) : null;
+              ("number" !== typeof Gs || Gs < cs) && us.push(`limit:${ns}`)
             }
-            const NN = nN.getShaderPrecisionFormat(nN.VERTEX_SHADER, nN.HIGH_FLOAT);
-            (null === NN || NN.precision < eN.vertexHighFloatBits) && tN.push("precision:vertex_high_float")
+            const ss = ws.getShaderPrecisionFormat(ws.VERTEX_SHADER, ws.HIGH_FLOAT);
+            (null === ss || ss.precision < Gs.vertexHighFloatBits) && us.push("precision:vertex_high_float")
           } catch {
-            tN.push(vN)
+            us.push(Rs)
           }
           try {
-            var ON;
-            null === (ON = nN.getExtension("WEBGL_lose_context")) || void 0 === ON || ON.loseContext()
+            var ns;
+            null === (ns = ws.getExtension("WEBGL_lose_context")) || void 0 === ns || ns.loseContext()
           } catch {}
-          return tN
+          return us
         }(document.createElement("canvas")),
-        webgl1First: () => en((() => function(NN, nN) {
-          if ("chrome_os" !== NN) return !1;
-          const eN = nN();
-          return null !== eN && zN.has((0, VN.n)(eN.vendor, eN.renderer))
-        }((0, dN.getOperatingSystem)(), JN.t))),
-        offAfterLoss: NN => en((() => NN ? (0, TN.I)() : uN.d.isWebGpuOffAfterLoss())),
-        fewWasmMemories: gN.h,
-        firefox148: YN.e,
-        oldIntelDriver: NN => en((() => (0, hN.i)(NN))),
-        intelGen9: NN => en((() => (0, hN.p)(NN))),
-        storeIntelGen9Verdict: NN => {
-          jN.h.setItem(hN.E, NN)
+        webgl1First: () => nw((() => function(ss, ws) {
+          if ("chrome_os" !== ss) return !1;
+          const Gs = ws();
+          return null !== Gs && is.has((0, cs.l)(Gs.vendor, Gs.renderer))
+        }((0, Ps.getOperatingSystem)(), rs.z))),
+        offAfterLoss: ss => nw((() => ss ? (0, Qs.F)() : Es.e.isWebGpuOffAfterLoss())),
+        fewWasmMemories: gs.h,
+        firefox148: ms.c,
+        oldIntelDriver: ss => nw((() => (0, Ms.k)(ss))),
+        intelGen9: ss => nw((() => (0, Ms.y)(ss))),
+        storeIntelGen9Verdict: ss => {
+          ks.f.setItem(Ms.U, ss)
         },
-        gpuClassWebGlArm: AN,
-        storeGpuClassVerdict: NN => {
-          jN.h.setItem(hN.D, NN)
+        gpuClassWebGlArm: ww,
+        storeGpuClassVerdict: ss => {
+          ks.f.setItem(Ms.Q, ss)
         },
-        gpuClassOnWebGl: NN => (0, RN.b)(NN),
-        webGlDefaultFamily: NN => {
-          var nN;
-          const eN = (0, VN.k)(NN.vendor, NN.architecture);
-          return function(NN, nN) {
-            return mN.has(nN) || "chrome_os" === NN && WN.has(nN)
-          }(null !== (nN = (0, dN.pageOperatingSystem)()) && void 0 !== nN ? nN : "other", eN)
+        gpuClassOnWebGl: ss => (0, ls.c)(ss),
+        webGlDefaultFamily: ss => {
+          var ws;
+          const Gs = (0, cs.j)(ss.vendor, ss.architecture);
+          return function(ss, ws) {
+            return As.has(ws) || "chrome_os" === ss && ds.has(ws)
+          }(null !== (ws = (0, Ps.pageOperatingSystem)()) && void 0 !== ws ? ws : "other", Gs)
         },
-        storeWebGlDefaultFamilyVerdict: NN => {
-          jN.h.setItem(hN.J, NN)
+        storeWebGlDefaultFamilyVerdict: ss => {
+          ks.f.setItem(Ms.ab, ss)
         },
-        override: () => nn(),
+        override: () => uw(),
         claimed: () => {
-          const NN = tn((0, HN.i)());
-          return "webgpu" === NN && (0, XN.f)() ? null : NN
+          const ss = Ew((0, bs.j)());
+          return "webgpu" === ss && (0, Cs.f)() ? null : ss
         },
         webGpuSetting: () => {
-          if ((0, XN.f)()) return null;
-          const NN = jN.h.getItem(tN.nc);
-          return "boolean" === typeof NN ? NN : null
+          if ((0, Cs.f)()) return null;
+          const ss = ks.f.getItem(us.kc);
+          return "boolean" === typeof ss ? ss : null
         },
-        heldBack: () => RN.e,
-        storeHoldbackSpared: NN => {
-          jN.h.setItem(hN.B, NN)
+        heldBack: () => ls.g,
+        storeHoldbackSpared: ss => {
+          ks.f.setItem(Ms.M, ss)
         },
-        intelGen9OnWebGl: () => RN.g,
-        cB: () => en((() => (0, rN.h)(dN.featureFlags.settings.canUseShaderPacks))),
-        windows: () => en((() => "windows" === (0, dN.getOperatingSystem)())),
-        defaultCompatibility: yN.e
+        intelGen9OnWebGl: () => ls.k,
+        zP: () => nw((() => (0, Us.e)(Ps.featureFlags.settings.canUseShaderPacks))),
+        windows: () => nw((() => "windows" === (0, Ps.getOperatingSystem)())),
+        defaultCompatibility: Hs.e
       }
     }
 
-    function nn() {
-      let NN = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-      if ((0, KN.n)("render") && "webgl1" === (0, KN.m)("renderer")) return "webgl1";
-      const nN = [() => new URLSearchParams(window.location.search).get(fN.e), () => jN.h.getItem(fN.f), () => {
-        const nN = localStorage.getItem(DN);
-        return null !== nN && NN && localStorage.removeItem(DN), "1" === nN ? "webgl2" : null
+    function uw() {
+      let ss = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+      if ((0, Ks.p)("render") && "webgl1" === (0, Ks.m)("renderer")) return "webgl1";
+      const ws = [() => new URLSearchParams(window.location.search).get(Zs.b), () => ks.f.getItem(Zs.f), () => {
+        const ws = localStorage.getItem(Ss);
+        return null !== ws && ss && localStorage.removeItem(Ss), "1" === ws ? "webgl2" : null
       }];
-      for (const eN of nN) {
-        let NN = null;
+      for (const Gs of ws) {
+        let ss = null;
         try {
-          NN = tn(eN())
+          ss = Ew(Gs())
         } catch {}
-        if (null !== NN) return NN
+        if (null !== ss) return ss
       }
       return null
     }
 
-    function en(NN) {
+    function nw(ss) {
       try {
-        return NN()
+        return ss()
       } catch {
         return !1
       }
     }
 
-    function tn(NN) {
-      return "lite" === NN ? "webgpu" : "webgl2" === NN || "babylon" === NN ? "webgl" : null
+    function Ew(ss) {
+      return "lite" === ss ? "webgpu" : "webgl2" === ss || "babylon" === ss ? "webgl" : null
     }
 
-    function On(NN) {
-      return "none" === NN || "compatibility_mode" === NN
+    function Jw(ss) {
+      return "none" === ss || "compatibility_mode" === ss
     }
-    async function Vn() {
-      let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Nn();
-      const nN = await async function(NN) {
-        const nN = Kn(NN),
+    async function Kw() {
+      let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Gw();
+      const ws = await async function(ss) {
+        const ws = bw(ss),
           {
-            source: eN
-          } = nN,
-          tN = !nN.asked,
-          ON = "gpu" in nN && nN.heldBack,
-          uN = function(NN) {
-            let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-            return ON && !On(NN) ? {
+            source: Gs
+          } = ws,
+          us = !ws.asked,
+          ns = "gpu" in ws && ws.heldBack,
+          Es = function(ss) {
+            let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+            return ns && !Jw(ss) ? {
               reason: "webgl_holdback",
               adapter: null,
-              source: eN
+              source: Gs
             } : {
-              reason: NN,
-              adapter: nN,
-              source: eN
+              reason: ss,
+              adapter: ws,
+              source: Gs
             }
           };
-        if (!("gpu" in nN)) return uN(nN.refused);
-        let KN;
+        if (!("gpu" in ws)) return Es(ws.refused);
+        let Ks;
         try {
-          KN = await (0, bN.k)((0, iN.m)(nN.gpu, {
-            compatibility: un(NN, nN)
-          }), vn, `requestAdapter didn't settle in ${vn/1e3} s`)
+          Ks = await (0, zs.l)((0, Ds.k)(ws.gpu, {
+            compatibility: jw(ss, ws)
+          }), tw, `requestAdapter didn't settle in ${tw/1e3} s`)
         } catch {
-          return uN("adapter_error")
+          return Es("adapter_error")
         }
-        if ("string" === typeof KN) return uN(KN);
+        if ("string" === typeof Ks) return Es(Ks);
         const {
-          adapter: HN,
-          compatibility: FN
-        } = KN, fN = (0, iN.c)(HN);
-        if ((0, iN.j)(HN)) return uN("software_adapter", fN);
-        const rN = NN.windows() && function(NN) {
-          return EN.has((0, VN.k)(NN.vendor, NN.architecture))
-        }(fN);
-        if (NN.storeHoldbackSpared(rN), ON && !rN) return uN("webgl_holdback");
-        const dN = NN.intelGen9(HN);
-        NN.storeIntelGen9Verdict(dN);
-        const LN = dN ? null : NN.gpuClassWebGlArm(HN);
-        NN.storeGpuClassVerdict(null !== LN && void 0 !== LN && LN);
-        const BN = NN.webGlDefaultFamily(fN);
-        if (NN.storeWebGlDefaultFamilyVerdict(BN), tN && NN.oldIntelDriver(HN)) return uN("old_intel_driver", fN);
-        if ("default" === eN && dN && NN.intelGen9OnWebGl()) return uN("intel_gen9", fN);
-        if ("default" === eN && null !== LN && NN.gpuClassOnWebGl(LN)) return uN("gpu_class_webgl", fN);
-        if ("default" === eN && BN) return uN("gpu_wasm_arm", fN);
-        return uN(FN ? "compatibility_mode" : "none", fN)
-      }(NN);
-      if (On(nN.reason)) return {
+          adapter: bs,
+          compatibility: os
+        } = Ks, Zs = (0, Ds.c)(bs);
+        if ((0, Ds.h)(bs)) return Es("software_adapter", Zs);
+        const Us = ss.windows() && function(ss) {
+          return Xs.has((0, cs.j)(ss.vendor, ss.architecture))
+        }(Zs);
+        if (ss.storeHoldbackSpared(Us), ns && !Us) return Es("webgl_holdback");
+        const Ps = ss.intelGen9(bs);
+        ss.storeIntelGen9Verdict(Ps);
+        const xs = Ps ? null : ss.gpuClassWebGlArm(bs);
+        ss.storeGpuClassVerdict(null !== xs && void 0 !== xs && xs);
+        const qs = ss.webGlDefaultFamily(Zs);
+        if (ss.storeWebGlDefaultFamilyVerdict(qs), us && ss.oldIntelDriver(bs)) return Es("old_intel_driver", Zs);
+        if ("default" === Gs && Ps && ss.intelGen9OnWebGl()) return Es("intel_gen9", Zs);
+        if ("default" === Gs && null !== xs && ss.gpuClassOnWebGl(xs)) return Es("gpu_class_webgl", Zs);
+        if ("default" === Gs && qs) return Es("gpu_wasm_arm", Zs);
+        return Es(os ? "compatibility_mode" : "none", Zs)
+      }(ss);
+      if (Jw(ws.reason)) return {
         backend: "webgpu",
-        ...nN
+        ...ws
       };
-      const eN = "webgl1" === NN.override(),
-        tN = "not_requested" === nN.reason && ("override" === nN.source || "claim" === nN.source),
-        ON = !eN && !tN && NN.webgl1First();
-      if (!eN && !ON && NN.webgl2()) return {
+      const Gs = "webgl1" === ss.override(),
+        us = "not_requested" === ws.reason && ("override" === ws.source || "claim" === ws.source),
+        ns = !Gs && !us && ss.webgl1First();
+      if (!Gs && !ns && ss.webgl2()) return {
         backend: "webgl",
-        ...nN
+        ...ws
       };
-      const uN = NN.webgl1();
-      return 0 === uN.length ? {
+      const Es = ss.webgl1();
+      return 0 === Es.length ? {
         backend: "webgl1",
-        ...nN
-      } : ON && NN.webgl2() ? {
+        ...ws
+      } : ns && ss.webgl2() ? {
         backend: "webgl",
-        ...nN
+        ...ws
       } : {
-        missing: uN
+        missing: Es
       }
     }
 
-    function un(NN, nN) {
+    function jw(ss, ws) {
       let {
-        source: eN
-      } = nN;
-      return "pack" === eN || "claim" === eN ? void 0 : (0, yN.h)(eN, NN.defaultCompatibility)
+        source: Gs
+      } = ws;
+      return "pack" === Gs || "claim" === Gs ? void 0 : (0, Hs.k)(Gs, ss.defaultCompatibility)
     }
 
-    function Kn(NN) {
-      const nN = NN.override(),
-        eN = NN.webGpuSetting(),
-        tN = null === nN && !0 !== eN && NN.cB(),
-        ON = null !== nN || null !== eN || tN ? null : NN.claimed(),
-        VN = null !== nN ? "override" : !0 === eN ? "setting" : tN ? "pack" : !1 === eN ? "setting" : null !== ON ? "claim" : "default",
-        uN = function(NN) {
-          return "override" === NN || "setting" === NN
-        }(VN);
-      if ("webgl" === nN || "webgl1" === nN || "webgl" === ON || "setting" === VN && !1 === eN) return {
-        source: VN,
-        asked: uN,
+    function bw(ss) {
+      const ws = ss.override(),
+        Gs = ss.webGpuSetting(),
+        us = null === ws && !0 !== Gs && ss.zP(),
+        ns = null !== ws || null !== Gs || us ? null : ss.claimed(),
+        cs = null !== ws ? "override" : !0 === Gs ? "setting" : us ? "pack" : !1 === Gs ? "setting" : null !== ns ? "claim" : "default",
+        Es = function(ss) {
+          return "override" === ss || "setting" === ss
+        }(cs);
+      if ("webgl" === ws || "webgl1" === ws || "webgl" === ns || "setting" === cs && !1 === Gs) return {
+        source: cs,
+        asked: Es,
         refused: "not_requested"
       };
-      if (!NN.gpu) return {
-        source: VN,
-        asked: uN,
+      if (!ss.gpu) return {
+        source: cs,
+        asked: Es,
         refused: "no_webgpu_api"
       };
-      const KN = "default" === VN && NN.heldBack();
-      if (KN && !NN.windows()) return {
-        source: VN,
-        asked: uN,
+      const Ks = "default" === cs && ss.heldBack();
+      if (Ks && !ss.windows()) return {
+        source: cs,
+        asked: Es,
         refused: "webgl_holdback"
       };
-      const HN = uN ? null : function(NN, nN) {
-        if (NN.offAfterLoss(nN)) return "off_after_loss";
-        if (NN.fewWasmMemories()) return "few_wasm_memories";
-        return NN.firefox148() ? "firefox_148" : null
-      }(NN, "pack" === VN);
-      return null !== HN ? {
-        source: VN,
-        asked: uN,
-        refused: KN ? "webgl_holdback" : HN
+      const bs = Es ? null : function(ss, ws) {
+        if (ss.offAfterLoss(ws)) return "off_after_loss";
+        if (ss.fewWasmMemories()) return "few_wasm_memories";
+        return ss.firefox148() ? "firefox_148" : null
+      }(ss, "pack" === cs);
+      return null !== bs ? {
+        source: cs,
+        asked: Es,
+        refused: Ks ? "webgl_holdback" : bs
       } : {
-        source: VN,
-        asked: uN,
-        heldBack: KN,
-        gpu: NN.gpu
+        source: cs,
+        asked: Es,
+        heldBack: Ks,
+        gpu: ss.gpu
       }
     }
 
-    function Hn() {
-      let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
-          ...Nn(),
-          override: () => nn(!1)
+    function ow() {
+      let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
+          ...Gw(),
+          override: () => uw(!1)
         },
-        nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : dN.isWebKit,
-        eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : QN;
+        ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ps.isWebKit,
+        Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : vs;
       try {
-        if (!nN()) return !1;
-        const tN = Kn(NN);
-        if (!("gpu" in tN) || tN.heldBack) return !1;
-        const ON = "default" === tN.source ? qN(eN(), "apple", LN.siteUsed) : null;
-        return null === ON || !NN.gpuClassOnWebGl(ON)
-      } catch (tN) {
-        return console.warn("[bloxd-wasm-client] the WebGPU guess failed: guessing WebGL2", tN), !1
+        if (!ws()) return !1;
+        const us = bw(ss);
+        if (!("gpu" in us) || us.heldBack) return !1;
+        const ns = "default" === us.source ? sw(Gs(), "apple", xs.siteUsed) : null;
+        return null === ns || !ss.gpuClassOnWebGl(ns)
+      } catch (us) {
+        return console.warn("[bloxd-wasm-client] the WebGPU guess failed: guessing WebGL2", us), !1
       }
     }
-    let Fn = !1;
-    async function fn(NN) {
-      let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Nn();
-      if (null === NN) return null;
-      const eN = await Vn(nN);
-      return Fn = !("missing" in eN) && "webgpu" === eN.backend && "claim" === eN.source, "missing" in eN ? eN : {
-        ...eN,
-        load: NN[eN.backend]
+    let Zw = !1;
+    async function Uw(ss) {
+      let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Gw();
+      if (null === ss) return null;
+      const Gs = await Kw(ws);
+      return Zw = !("missing" in Gs) && "webgpu" === Gs.backend && "claim" === Gs.source, "missing" in Gs ? Gs : {
+        ...Gs,
+        load: ss[Gs.backend]
       }
     }
-    async function rn(NN, nN) {
-      let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Nn().gpu,
-        tN = arguments.length > 3 ? arguments[3] : void 0;
-      if ("webgpu" !== NN.backend) return !1;
-      const ON = Jn(NN, nN, "indirectDraws", "off", "on");
-      if (null !== ON) return ON;
-      if (null !== NN.adapter && (0, hN.r)(NN.adapter, tN)) return !0;
-      if (null === eN) return !1;
+    async function Pw(ss, ws) {
+      let Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Gw().gpu,
+        us = arguments.length > 3 ? arguments[3] : void 0;
+      if ("webgpu" !== ss.backend) return !1;
+      const ns = Dw(ss, ws, "indirectDraws", "off", "on");
+      if (null !== ns) return ns;
+      if (null !== ss.adapter && (0, Ms.B)(ss.adapter, us)) return !0;
+      if (null === Gs) return !1;
       try {
-        var VN;
-        const NN = await (0, bN.k)(eN.requestAdapter({
+        var cs;
+        const ss = await (0, zs.l)(Gs.requestAdapter({
           powerPreference: "low-power"
-        }).then((async NN => (null !== NN && await (0, iN.f)(NN), NN))), vn, `the low-power requestAdapter didn't settle in ${vn/1e3} s`);
-        return (0, hN.r)(null !== (VN = null === NN || void 0 === NN ? void 0 : NN.info) && void 0 !== VN ? VN : {}, tN)
-      } catch (uN) {
-        return uN instanceof bN.d
+        }).then((async ss => (null !== ss && await (0, Ds.e)(ss), ss))), tw, `the low-power requestAdapter didn't settle in ${tw/1e3} s`);
+        return (0, Ms.B)(null !== (cs = null === ss || void 0 === ss ? void 0 : ss.info) && void 0 !== cs ? cs : {}, us)
+      } catch (Es) {
+        return Es instanceof zs.g
       }
     }
 
-    function dn(NN, nN, eN) {
-      let tN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, dN.pageOperatingSystem)();
-      if ("webgpu" !== NN.backend) return !1;
-      const ON = Jn(NN, nN, "terrainFetch", "texture", "storage");
-      return null !== ON ? ON : null !== NN.adapter && ((0, hN.n)(NN.adapter, eN) || (0, hN.l)(NN.adapter, tN))
+    function xw(ss, ws, Gs) {
+      let us = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, Ps.pageOperatingSystem)();
+      if ("webgpu" !== ss.backend) return !1;
+      const ns = Dw(ss, ws, "terrainFetch", "texture", "storage");
+      return null !== ns ? ns : null !== ss.adapter && ((0, Ms.t)(ss.adapter, Gs) || (0, Ms.r)(ss.adapter, us))
     }
 
-    function Ln(NN, nN) {
-      if ("webgpu" !== NN.backend) return !1;
-      const eN = Jn(NN, nN, "skyOrder", "early", "last");
-      return null !== eN ? eN : null !== NN.adapter && (0, VN.k)(NN.adapter.vendor, NN.adapter.architecture) === lN
+    function qw(ss, ws) {
+      if ("webgpu" !== ss.backend) return !1;
+      const Gs = Dw(ss, ws, "skyOrder", "early", "last");
+      return null !== Gs ? Gs : null !== ss.adapter && (0, cs.j)(ss.adapter.vendor, ss.adapter.architecture) === Ys
     }
 
-    function Bn(NN, nN) {
-      if ("webgpu" !== NN.backend) return !1;
-      const eN = Jn(NN, nN, "uploadCopies", "off", "on");
-      return null !== eN ? eN : null !== NN.adapter && "powervr_rogue" === (0, VN.k)(NN.adapter.vendor, NN.adapter.architecture)
+    function kw(ss, ws) {
+      if ("webgpu" !== ss.backend) return !1;
+      const Gs = Dw(ss, ws, "uploadCopies", "off", "on");
+      return null !== Gs ? Gs : null !== ss.adapter && "powervr_rogue" === (0, cs.j)(ss.adapter.vendor, ss.adapter.architecture)
     }
 
-    function jn(NN, nN, eN) {
-      if ("webgpu" !== NN.backend) return !1;
-      const tN = Jn(NN, nN, "sceneDepth", "off", "on");
-      return null !== tN ? tN : null !== NN.adapter && (0, hN.o)(NN.adapter, eN)
+    function Qw(ss, ws, Gs) {
+      if ("webgpu" !== ss.backend) return !1;
+      const us = Dw(ss, ws, "sceneDepth", "off", "on");
+      return null !== us ? us : null !== ss.adapter && (0, Ms.x)(ss.adapter, Gs)
     }
 
-    function Tn(NN, nN) {
-      return "webgl" === NN.backend ? Jn(NN, nN, "instancedTerrain", "1", "0") : null
+    function Mw(ss, ws) {
+      return "webgl" === ss.backend ? Dw(ss, ws, "instancedTerrain", "1", "0") : null
     }
 
-    function hn(NN, nN) {
-      return "webgl" === NN.backend ? Jn(NN, nN, "lifeformFold", "1", "0") : null
+    function lw(ss, ws) {
+      return "webgl" === ss.backend ? Dw(ss, ws, "lifeformFold", "1", "0") : null
     }
 
-    function Rn(NN, nN) {
-      if ("webgl" === NN.backend) {
-        const eN = !0 === Jn(NN, nN, "glFenceTrim", "on", "off"),
-          tN = !0 === Jn(NN, nN, "constantArrays", "on", "off");
-        return (eN ? oN.h : 0) | (tN ? oN.e : 0)
+    function Cw(ss, ws) {
+      if ("webgl" === ss.backend) {
+        const Gs = !0 === Dw(ss, ws, "glFenceTrim", "on", "off"),
+          us = !0 === Dw(ss, ws, "constantArrays", "on", "off");
+        return (Gs ? Bs.e : 0) | (us ? Bs.c : 0)
       }
-      return "webgpu" === NN.backend && !0 === Jn(NN, nN, "gpuWorkDoneTrim", "on", "off") ? oN.j : 0
+      return "webgpu" === ss.backend && !0 === Dw(ss, ws, "gpuWorkDoneTrim", "on", "off") ? Bs.h : 0
     }
 
-    function Xn(NN, nN) {
-      return "webgl" === NN.backend && !0 === Jn(NN, nN, "vaoPool", "1", "0") ? oN.n : 0
+    function mw(ss, ws) {
+      return "webgl" === ss.backend && !0 === Dw(ss, ws, "vaoPool", "1", "0") ? Bs.l : 0
     }
 
-    function Yn(NN, nN) {
-      return "webgpu" !== NN.backend || nN && (null === NN.adapter || !(0, TN.K)(NN.adapter))
+    function gw(ss, ws) {
+      return "webgpu" !== ss.backend || ws && (null === ss.adapter || !(0, Qs.H)(ss.adapter))
     }
 
-    function gn(NN, nN, eN, tN) {
-      const ON = new URLSearchParams(nN).get(eN),
-        VN = null !== ON && void 0 !== ON ? ON : null === NN ? null : (0, HN.f)(eN);
-      return null !== VN && tN(VN) ? (Fn ||= null === ON && "webgpu" === (null === NN || void 0 === NN ? void 0 : NN.backend), VN) : null
+    function rw(ss, ws, Gs, us) {
+      const ns = new URLSearchParams(ws).get(Gs),
+        cs = null !== ns && void 0 !== ns ? ns : null === ss ? null : (0, bs.h)(Gs);
+      return null !== cs && us(cs) ? (Zw ||= null === ns && "webgpu" === (null === ss || void 0 === ss ? void 0 : ss.backend), cs) : null
     }
 
-    function Jn(NN, nN, eN, tN, ON) {
-      const VN = gn(NN, nN, eN, (NN => NN === tN || NN === ON));
-      return null === VN ? null : VN === tN
+    function Dw(ss, ws, Gs, us, ns) {
+      const cs = rw(ss, ws, Gs, (ss => ss === us || ss === ns));
+      return null === cs ? null : cs === us
     }
 
-    function wn(NN) {
-      return null !== NN && "missing" in NN
+    function yw(ss) {
+      return null !== ss && "missing" in ss
     }
 
-    function Zn(NN) {
-      return 1 === NN.missing.length && NN.missing[0] === pN
+    function Fw(ss) {
+      return 1 === ss.missing.length && ss.missing[0] === ts
     }
 
-    function bn(NN) {
-      let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : !cn(),
-        eN = arguments.length > 2 ? arguments[2] : void 0;
-      return nN ? function(NN) {
-        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : uN.d,
-          eN = arguments.length > 2 ? arguments[2] : void 0;
+    function zw(ss) {
+      let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : !ew(),
+        Gs = arguments.length > 2 ? arguments[2] : void 0;
+      return ws ? function(ss) {
+        let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Es.e,
+          Gs = arguments.length > 2 ? arguments[2] : void 0;
         try {
-          const tN = "start_failed" === NN || "pipeline_failed" === NN,
-            ON = (0, MN.g)(NN, eN),
-            VN = nN.turnOffWebGpuAfterDeviceLoss(tN ? "visible" : (0, TN.o)((0, BN.j)()), tN, ON);
-          return Fn && (0, HN.r)("webgpuLoss"), nN.isWebGpuOffAfterLoss() && "webgpu" === tn(jN.h.getItem(fN.f)) && jN.h.removeItem(fN.f), (0, KN.n)("webgpuloss") && (0, FN.e)((nN => {
-            var eN;
-            nN.noteWebGpuLoss("wasm", VN ? NN : `${NN}, which storage didn't keep`, null !== (eN = ON.message) && void 0 !== eN ? eN : null)
-          })), VN
+          const us = "start_failed" === ss || "pipeline_failed" === ss,
+            ns = (0, hs.k)(ss, Gs),
+            cs = ws.turnOffWebGpuAfterDeviceLoss(us ? "visible" : (0, Qs.m)((0, qs.h)()), us, ns);
+          return Zw && (0, bs.q)("webgpuLoss"), ws.isWebGpuOffAfterLoss() && "webgpu" === Ew(ks.f.getItem(Zs.f)) && ks.f.removeItem(Zs.f), (0, Ks.p)("webgpuloss") && (0, os.c)((ws => {
+            var Gs;
+            ws.noteWebGpuLoss("wasm", cs ? ss : `${ss}, which storage didn't keep`, null !== (Gs = ns.message) && void 0 !== Gs ? Gs : null)
+          })), cs
         } catch {
           return !1
         }
-      }(NN, uN.d, eN) ? null : "storage won't keep WebGPU off" : "the URL asks for WebGPU"
+      }(ss, Es.e, Gs) ? null : "storage won't keep WebGPU off" : "the URL asks for WebGPU"
     }
-    const Gn = "framePacing";
+    const Ow = "framePacing";
 
-    function sn(NN, nN) {
-      const eN = gn("webgpu" === (null === nN || void 0 === nN ? void 0 : nN.backend) ? nN : null, NN, Gn, (NN => /^\d{1,9}$/.test(NN)));
-      return null === eN ? void 0 : Number(eN)
+    function Iw(ss, ws) {
+      const Gs = rw("webgpu" === (null === ws || void 0 === ws ? void 0 : ws.backend) ? ws : null, ss, Ow, (ss => /^\d{1,9}$/.test(ss)));
+      return null === Gs ? void 0 : Number(Gs)
     }
 
-    function cn() {
-      let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window.location.search;
+    function ew() {
+      let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window.location.search;
       try {
-        return "webgpu" === tn(new URLSearchParams(NN).get(fN.e))
+        return "webgpu" === Ew(new URLSearchParams(ss).get(Zs.b))
       } catch {
         return !1
       }
     }
 
-    function yn(NN) {
-      return !!Cn(NN) || NN instanceof Error && !(NN instanceof WebAssembly.RuntimeError) && NN.message.startsWith(`${wN.k.RenderSurfaceUnusable}:`)
+    function Bw(ss) {
+      return !!Hw(ss) || ss instanceof Error && !(ss instanceof WebAssembly.RuntimeError) && ss.message.startsWith(`${ys.o.RenderSurfaceUnusable}:`)
     }
 
-    function Cn(NN) {
+    function Hw(ss) {
       const {
-        name: nN,
-        message: eN
-      } = null !== NN && void 0 !== NN ? NN : {};
-      return "InvalidStateError" === nN && "string" === typeof eN && eN.startsWith("GPUDevice.")
+        name: ws,
+        message: Gs
+      } = null !== ss && void 0 !== ss ? ss : {};
+      return "InvalidStateError" === ws && "string" === typeof Gs && Gs.startsWith("GPUDevice.")
     }
 
-    function Mn(NN) {
-      const nN = NN;
-      return "function" === typeof nN.AuN && "function" === typeof nN.eKN ? nN : null
+    function Tw(ss) {
+      const ws = ss;
+      return "function" === typeof ws.gJs && "function" === typeof ws.yJs ? ws : null
     }
 
-    function Dn(NN) {
-      return "function" === typeof NN.hh ? NN : null
+    function hw(ss) {
+      return "function" === typeof ss.zk ? ss : null
     }
-    const pn = "openRenderer";
-    const vn = 5e3,
-      In = 15e3;
-    async function Sn(NN, nN, eN, tN, ON, VN) {
-      const uN = () => (0, bN.k)(function(NN, nN, eN, tN, ON, VN) {
-          const uN = (0, GN.g)(NN, nN, (() => NN.hh(eN, tN, ON, VN.indirectHangs, VN.storagePullBreaks, VN.splitPassBreaks, VN.earlySky, VN.instancedTerrain, VN.cellLight, VN.framesAhead, VN.webGpuRestores, VN.bufferCopiesCrash, VN.khrWarmLinks, VN.heldFrames, VN.lifeformFold, VN.underwaterTwins, VN.khrWarmGate, VN.iosWebKit15))),
+    const Sw = "openRenderer";
+    const tw = 5e3,
+      Rw = 15e3;
+    async function Ww(ss, ws, Gs, us, ns, cs) {
+      const Es = () => (0, zs.l)(function(ss, ws, Gs, us, ns, cs) {
+          const Es = (0, Os.i)(ss, ws, (() => ss.zk(Gs, us, ns, cs.indirectHangs, cs.storagePullBreaks, cs.splitPassBreaks, cs.earlySky, cs.instancedTerrain, cs.cellLight, cs.framesAhead, cs.webGpuRestores, cs.bufferCopiesCrash, cs.khrWarmLinks, cs.heldFrames, cs.lifeformFold, cs.underwaterTwins, cs.khrWarmGate, cs.iosWebKit15))),
             {
-              firstVertex: KN
-            } = VN;
-          return void 0 === KN ? uN : uN.then((NN => ((0, cN.b)(eN, KN), NN)))
-        }(NN, nN, eN, tN, ON, VN), In, `${wN.k.RenderSurfaceUnusable}: the renderer didn't open in ${In/1e3} s`, Un),
-        KN = new sN.e(eN);
+              firstVertex: Ks
+            } = cs;
+          return void 0 === Ks ? Es : Es.then((ss => ((0, es.e)(Gs, Ks), ss)))
+        }(ss, ws, Gs, us, ns, cs), Rw, `${ys.o.RenderSurfaceUnusable}: the renderer didn't open in ${Rw/1e3} s`, Lw),
+        Ks = new Is.f(Gs);
       try {
-        return await uN()
-      } catch (HN) {
-        if (!(0, sN.f)(HN)) throw HN;
-        const NN = await KN.waitForRestore();
-        if ("restored" !== NN) throw HN.message += "not_restored" === NN ? `; not restored in ${sN.d/1e3} s` : "; no loss event", HN;
-        return console.info("[bloxd-wasm-client] the WebGL context was handed over lost and the browser restored it: opening again"), await uN()
+        return await Es()
+      } catch (bs) {
+        if (!(0, Is.j)(bs)) throw bs;
+        const ss = await Ks.waitForRestore();
+        if ("restored" !== ss) throw bs.message += "not_restored" === ss ? `; not restored in ${Is.d/1e3} s` : "; no loss event", bs;
+        return console.info("[bloxd-wasm-client] the WebGL context was handed over lost and the browser restored it: opening again"), await Es()
       } finally {
-        KN.stop()
+        Ks.stop()
       }
     }
-    async function kn(NN, nN, eN, tN, ON, VN) {
-      if ("function" !== typeof NN.hHN) throw new Error("this core has no set_renderer");
-      const uN = await Sn(nN, pn, eN, ON, tN, VN);
+    async function Vw(ss, ws, Gs, us, ns, cs) {
+      if ("function" !== typeof ss.YKs) throw new Error("this core has no set_renderer");
+      const Es = await Ww(ws, Sw, Gs, ns, us, cs);
       try {
-        NN.hHN(uN)
-      } catch (KN) {
-        throw Un(uN), KN
+        ss.YKs(Es)
+      } catch (Ks) {
+        throw Lw(Es), Ks
       }
     }
 
-    function Un(NN) {
+    function Lw(ss) {
       try {
-        NN.free()
+        ss.free()
       } catch {}
     }
   },
-  40160: (NN, nN, eN) => {
-    eN.d(nN, {
-      b: () => tN
+  40037: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => us
     });
-    const tN = {
+    const us = {
       destroy_stage_0: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAK0lEQVQYlWP8//8/IwMewIRPknQFjIyM/wmaYGdn9w9FE7IjYSagiFHsCwCM7A/Ccc+NjAAAAABJRU5ErkJggg==",
       destroy_stage_1: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAQklEQVQYlYWPMQ4AIAgDOeO7+v9XWScMOGinpjmgYJt4aKQB/ASqKtwASeuGZxrbAEhyRJxe1JJ1debtRIZt6PfmBqYNG36KBWHbAAAAAElFTkSuQmCC",
       destroy_stage_2: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAARUlEQVQYlYWPwQnAMAwDdaVr2ftPVfWVIBJC9DI6LMvYRpIAjzn1rMaq9wQAbwnd/SWUJNkmb1eVkx07zPK5PaLTu37xA3+wH3UI6vmHAAAAAElFTkSuQmCC",
@@ -895,297 +895,297 @@ export const modules = {
       destroy_stage_9: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAUElEQVQYlW2OyQ3AMAgEhyhtQfF2X9m8IKvIvBDMHkgKSQGQmcJGUtBAZsr3hm6Aqnr4zUBOt4vfJh8gIuTPtdZFK1ztXUbtcXvvz/nU3F1eyBpW2eqlL9QAAAAASUVORK5CYII="
     }
   },
-  40014: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => BN,
-      h: () => jN,
-      i: () => dN,
-      m: () => rN
+  39891: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => qs,
+      f: () => ks,
+      g: () => Ps,
+      j: () => Us
     });
-    const tN = 2e3,
-      ON = "unavailable";
-    let VN = () => Promise.resolve().then((() => eN(2205))),
-      uN = null,
-      KN = null,
-      HN = FN();
+    const us = 2e3,
+      ns = "unavailable";
+    let cs = () => Promise.resolve().then((() => Gs(2135))),
+      Es = null,
+      Ks = null,
+      bs = os();
 
-    function FN() {
-      let NN = () => {};
+    function os() {
+      let ss = () => {};
       return {
-        promise: new Promise((nN => {
-          NN = () => {
-            nN(null)
+        promise: new Promise((ws => {
+          ss = () => {
+            ws(null)
           }
         })),
-        resolve: NN
+        resolve: ss
       }
     }
 
-    function fN() {
-      if (null === uN) {
-        const NN = VN();
-        uN = NN, NN.then((nN => {
-          uN === NN && (KN = nN)
+    function Zs() {
+      if (null === Es) {
+        const ss = cs();
+        Es = ss, ss.then((ws => {
+          Es === ss && (Ks = ws)
         }), (() => {
-          uN === NN && (uN = null)
+          Es === ss && (Es = null)
         }))
       }
-      return uN
+      return Es
     }
 
-    function rN() {
-      fN().catch((() => {}))
+    function Us() {
+      Zs().catch((() => {}))
     }
 
-    function dN() {
-      HN.resolve()
+    function Ps() {
+      bs.resolve()
     }
 
-    function LN(NN, nN, eN, tN) {
-      if (null === NN) return {
-        errorKind: nN,
-        fingerprint: ON,
-        dedupe: `${nN}|${tN}`
+    function xs(ss, ws, Gs, us) {
+      if (null === ss) return {
+        errorKind: ws,
+        fingerprint: ns,
+        dedupe: `${ws}|${us}`
       };
       const {
-        fingerprint: VN
-      } = NN.clientErrorKey(nN, eN, tN);
+        fingerprint: cs
+      } = ss.clientErrorKey(ws, Gs, us);
       return {
-        errorKind: nN,
-        fingerprint: VN,
-        dedupe: VN
+        errorKind: ws,
+        fingerprint: cs,
+        dedupe: cs
       }
     }
 
-    function BN(NN, nN, eN, tN) {
-      return null === KN ? tN ? (rN(), LN(null, NN, nN, eN)) : null : LN(KN, NN, nN, eN)
+    function qs(ss, ws, Gs, us) {
+      return null === Ks ? us ? (Us(), xs(null, ss, ws, Gs)) : null : xs(Ks, ss, ws, Gs)
     }
-    async function jN(NN, nN, eN) {
-      let ON;
-      const VN = new Promise((NN => {
-        ON = setTimeout((() => {
-          NN(null)
-        }), tN)
+    async function ks(ss, ws, Gs) {
+      let ns;
+      const cs = new Promise((ss => {
+        ns = setTimeout((() => {
+          ss(null)
+        }), us)
       }));
       try {
-        return LN(await Promise.race([fN(), VN, HN.promise]), NN, nN, eN)
+        return xs(await Promise.race([Zs(), cs, bs.promise]), ss, ws, Gs)
       } catch {
-        return LN(null, NN, nN, eN)
+        return xs(null, ss, ws, Gs)
       } finally {
-        clearTimeout(ON)
+        clearTimeout(ns)
       }
     }
   },
-  40010: (NN, nN, eN) => {
-    eN.r(nN), eN.d(nN, {
-      BUILT_IN_ANIMATIONS_SITE: () => nn,
-      CAMERA_DIRECTOR_SITE: () => Kn,
-      CORE_ERRORS_SITE: () => xN,
-      EVENT_OVERFLOW_SITE: () => Nn,
-      FIRST_VIEW_SITE: () => On,
-      GraphicsLostError: () => He,
-      JOIN_SITE: () => PN,
-      LEAVE_SITE: () => EN,
-      MAIN_THREAD_SITE: () => Vn,
-      MODEL_FEED_SITE: () => mN,
-      MODEL_POOL_SITE: () => WN,
-      NON_FATAL_LOKI_REPORTS_PER_PAGE: () => fn,
-      NON_FATAL_REPORTS_PER_SESSION: () => yn,
-      PREVIEW_ANIMATIONS_SITE: () => AN,
-      RENDER_RELOAD_SITE: () => qN,
-      REQUEST_DEVICE_SITE: () => un,
-      TEXTURE_NAMES_SITE: () => zN,
-      TEXTURE_PACK_FEED_SITE: () => en,
-      TEXTURE_PACK_SWAP_SITE: () => tn,
-      TurnstilePageError: () => Ye,
-      WASM_LOAD_SITE: () => aN,
-      countRenderLost: () => Ot,
-      crashError: () => In,
-      crashReportsSettled: () => Wn,
-      deviceLossFields: () => ne,
-      deviceLossWords: () => Nt,
-      flushCrashReports: () => En,
-      joinFailureCode: () => ge,
-      loadRecoveryCode: () => Le,
-      lokiTransport: () => Ln,
-      modelFailureCode: () => se,
-      readTrap: () => Oe,
-      renderLoss: () => tt,
-      renderReloadMessage: () => nt,
-      reportBootUnshown: () => ae,
-      reportCameraDirectorFault: () => We,
-      reportCoreErrors: () => An,
-      reportCrash: () => Sn,
-      reportDataLoadFailure: () => ft,
-      reportDisconnect: () => be,
-      reportDroppedRequiredLimits: () => je,
-      reportEventOverflow: () => pe,
-      reportFirstViewNoTerrain: () => le,
-      reportFirstViewUnshown: () => xe,
-      reportGlOpenReload: () => Te,
-      reportLightFault: () => Se,
-      reportLoadRecovery: () => Be,
-      reportLoadReload: () => Re,
-      reportMainStall: () => Pe,
-      reportMemoryShed: () => Ue,
-      reportModelFailure: () => ce,
-      reportModelPoolFailure: () => oe,
-      reportModelsModuleRetry: () => ye,
-      reportNoBackendRetry: () => re,
-      reportPageJoinFailure: () => ie,
-      reportReconnectGaveUp: () => Ge,
-      reportRenderRecovery: () => xn,
-      reportRenderReload: () => Kt,
-      reportReplayFault: () => me,
-      reportStaleBuildReload: () => dt,
-      reportStoppedCore: () => ue,
-      reportTerrainTextureFailure: () => Ht,
-      reportTexturePackFeedLoadFailure: () => Me,
-      reportTexturePackKeptOut: () => De,
-      reportUnstreamedCoreLoad: () => Xe,
-      reportUnusedSeat: () => Ze,
-      reportWorkerLost: () => ve,
-      reportWorkerStartTimeout: () => Ee,
-      reportWorldgenGaveUp: () => ke,
-      reportWorldgenLoadFailure: () => Ce,
-      reportWorldgenWorkerLost: () => Ie,
-      resetCrashReports: () => zn,
-      setCrashAdPreload: () => Jn,
-      setCrashBackend: () => gn,
-      setCrashScreen: () => Rn,
-      setCrashTransport: () => Tn,
-      showCrash: () => Ve,
-      showJoinFailure: () => Je,
-      showUnsupported: () => Fe,
-      unknownSkyWords: () => qn,
-      unsupportedCrashScreen: () => fe,
-      warmCrashCounts: () => Un
+  39889: (ss, ws, Gs) => {
+    Gs.r(ws), Gs.d(ws, {
+      BUILT_IN_ANIMATIONS_SITE: () => uw,
+      CAMERA_DIRECTOR_SITE: () => bw,
+      CORE_ERRORS_SITE: () => as,
+      EVENT_OVERFLOW_SITE: () => Gw,
+      FIRST_VIEW_SITE: () => Jw,
+      GraphicsLostError: () => KG,
+      JOIN_SITE: () => Ns,
+      LEAVE_SITE: () => Xs,
+      MAIN_THREAD_SITE: () => Kw,
+      MODEL_FEED_SITE: () => As,
+      MODEL_POOL_SITE: () => ds,
+      NON_FATAL_LOKI_REPORTS_PER_PAGE: () => Uw,
+      NON_FATAL_REPORTS_PER_SESSION: () => Bw,
+      PREVIEW_ANIMATIONS_SITE: () => ww,
+      RENDER_RELOAD_SITE: () => sw,
+      REQUEST_DEVICE_SITE: () => jw,
+      TEXTURE_NAMES_SITE: () => is,
+      TEXTURE_PACK_FEED_SITE: () => nw,
+      TEXTURE_PACK_SWAP_SITE: () => Ew,
+      TurnstilePageError: () => lG,
+      WASM_LOAD_SITE: () => fs,
+      countRenderLost: () => nu,
+      crashError: () => Rw,
+      crashReportsSettled: () => Xw,
+      deviceLossFields: () => wG,
+      deviceLossWords: () => su,
+      flushCrashReports: () => fw,
+      joinFailureCode: () => CG,
+      loadRecoveryCode: () => UG,
+      lokiTransport: () => qw,
+      modelFailureCode: () => zG,
+      readTrap: () => nG,
+      renderLoss: () => uu,
+      renderReloadMessage: () => wu,
+      reportBootUnshown: () => YG,
+      reportCameraDirectorFault: () => XG,
+      reportCoreErrors: () => iw,
+      reportCrash: () => Ww,
+      reportDataLoadFailure: () => bu,
+      reportDisconnect: () => yG,
+      reportDroppedRequiredLimits: () => xG,
+      reportEventOverflow: () => hG,
+      reportFirstViewNoTerrain: () => pG,
+      reportFirstViewUnshown: () => vG,
+      reportGlOpenReload: () => qG,
+      reportLightFault: () => RG,
+      reportLoadRecovery: () => PG,
+      reportLoadReload: () => QG,
+      reportMainStall: () => aG,
+      reportMemoryShed: () => VG,
+      reportModelFailure: () => OG,
+      reportModelPoolFailure: () => IG,
+      reportModelsModuleRetry: () => eG,
+      reportNoBackendRetry: () => oG,
+      reportPageJoinFailure: () => gG,
+      reportReconnectGaveUp: () => FG,
+      reportRenderRecovery: () => vw,
+      reportRenderReload: () => Ju,
+      reportReplayFault: () => NG,
+      reportStaleBuildReload: () => Zu,
+      reportStoppedCore: () => EG,
+      reportTerrainTextureFailure: () => Ku,
+      reportTexturePackFeedLoadFailure: () => HG,
+      reportTexturePackKeptOut: () => TG,
+      reportUnstreamedCoreLoad: () => MG,
+      reportUnusedSeat: () => DG,
+      reportWorkerLost: () => SG,
+      reportWorkerStartTimeout: () => fG,
+      reportWorldgenGaveUp: () => WG,
+      reportWorldgenLoadFailure: () => BG,
+      reportWorldgenWorkerLost: () => tG,
+      resetCrashReports: () => Aw,
+      setCrashAdPreload: () => Dw,
+      setCrashBackend: () => rw,
+      setCrashScreen: () => Cw,
+      setCrashTransport: () => Mw,
+      showCrash: () => cG,
+      showJoinFailure: () => mG,
+      showUnsupported: () => jG,
+      unknownSkyWords: () => dw,
+      unsupportedCrashScreen: () => bG,
+      warmCrashCounts: () => Lw
     });
-    var tN = eN(757),
-      ON = eN(138),
-      VN = eN(878),
-      uN = eN(1650),
-      KN = eN(1546),
-      HN = eN(2228),
-      FN = eN(921),
-      fN = eN(2219),
-      rN = eN(6179),
-      dN = eN(40014),
-      LN = eN(7215),
-      BN = eN(40017),
-      jN = eN(37240),
-      TN = eN(3207),
-      hN = eN(37238),
-      RN = eN(6336),
-      XN = eN(817),
-      YN = eN(812),
-      gN = eN(3216),
-      JN = eN(8963),
-      iN = eN(1211),
-      wN = eN(40030),
-      ZN = eN(40066),
-      bN = eN(40077),
-      GN = eN(40084),
-      sN = eN(40088),
-      cN = eN(40095),
-      oN = eN(39989),
-      yN = eN(3143),
-      CN = eN(3145),
-      MN = eN(40136),
-      DN = eN(40071),
-      pN = eN(40154),
-      vN = eN(40165),
-      IN = eN(5702),
-      SN = eN(39641),
-      kN = eN(39941),
-      UN = eN(39653),
-      QN = eN(40174);
-    const lN = "[bloxd-wasm-client]",
-      xN = "coreErrors",
-      aN = "wasmLoad",
-      PN = "join",
-      EN = "leave",
-      mN = "modelFeed",
-      WN = "modelWorkerPool",
-      zN = "textureNames",
-      qN = "renderReload",
-      AN = "previewAnimations",
-      Nn = "eventOverflow",
-      nn = "builtInAnimations",
-      en = "texturePackFeed",
-      tn = "texturePackSwap",
-      On = "firstView",
-      Vn = "mainThread",
-      un = "requestDevice",
-      Kn = "cameraDirector",
-      Hn = 300,
-      Fn = 64,
-      fn = 8;
-    let rn = 0;
-    const dn = new Set,
-      Ln = (NN, nN) => {
-        const eN = wn[NN.kind],
-          tN = {
-            backend: Xn,
-            adPreload: Yn
+    var us = Gs(716),
+      ns = Gs(119),
+      cs = Gs(820),
+      Es = Gs(1593),
+      Ks = Gs(1510),
+      bs = Gs(2153),
+      os = Gs(884),
+      Zs = Gs(2150),
+      Us = Gs(6013),
+      Ps = Gs(39891),
+      xs = Gs(7073),
+      qs = Gs(39894),
+      ks = Gs(37110),
+      Qs = Gs(3084),
+      Ms = Gs(37105),
+      ls = Gs(6164),
+      Cs = Gs(763),
+      ms = Gs(761),
+      gs = Gs(3092),
+      rs = Gs(8727),
+      Ds = Gs(1145),
+      ys = Gs(39904),
+      Fs = Gs(39939),
+      zs = Gs(39954),
+      Os = Gs(39956),
+      Is = Gs(39965),
+      es = Gs(39972),
+      Bs = Gs(39868),
+      Hs = Gs(3018),
+      Ts = Gs(3021),
+      hs = Gs(40011),
+      Ss = Gs(39945),
+      ts = Gs(40031),
+      Rs = Gs(40043),
+      Ws = Gs(5575),
+      Vs = Gs(39489),
+      Ls = Gs(39804),
+      ps = Gs(39503),
+      vs = Gs(40047);
+    const Ys = "[bloxd-wasm-client]",
+      as = "coreErrors",
+      fs = "wasmLoad",
+      Ns = "join",
+      Xs = "leave",
+      As = "modelFeed",
+      ds = "modelWorkerPool",
+      is = "textureNames",
+      sw = "renderReload",
+      ww = "previewAnimations",
+      Gw = "eventOverflow",
+      uw = "builtInAnimations",
+      nw = "texturePackFeed",
+      Ew = "texturePackSwap",
+      Jw = "firstView",
+      Kw = "mainThread",
+      jw = "requestDevice",
+      bw = "cameraDirector",
+      ow = 300,
+      Zw = 64,
+      Uw = 8;
+    let Pw = 0;
+    const xw = new Set,
+      qw = (ss, ws) => {
+        const Gs = yw[ss.kind],
+          us = {
+            backend: mw,
+            adPreload: gw
           };
-        if (null === eN) return void Bn(NN, nN, tN, null);
-        const ON = (0, dN.d)(eN, NN.message, NN.code, NN.fatal);
-        null === ON ? Pn("Loki", (async () => {
-          Bn(NN, nN, tN, await (0, dN.h)(eN, NN.message, NN.code))
-        })) : Bn(NN, nN, tN, ON)
+        if (null === Gs) return void kw(ss, ws, us, null);
+        const ns = (0, Ps.d)(Gs, ss.message, ss.code, ss.fatal);
+        null === ns ? aw("Loki", (async () => {
+          kw(ss, ws, us, await (0, Ps.f)(Gs, ss.message, ss.code))
+        })) : kw(ss, ws, us, ns)
       };
 
-    function Bn(NN, nN, eN, tN) {
+    function kw(ss, ws, Gs, us) {
       let {
-        backend: ON,
-        adPreload: VN
-      } = eN;
+        backend: ns,
+        adPreload: cs
+      } = Gs;
       const {
-        kind: uN,
-        code: HN,
-        site: FN,
-        fatal: rN,
-        details: dN
-      } = NN;
-      if (!rN)
-        if (null === tN || (0, fN.e)(tN.errorKind) || dn.has(tN.dedupe)) {
-          if (rn >= fn) return;
-          rn++
-        } else dn.add(tN.dedupe);
-      const LN = {
-        ...dN,
-        kind: uN,
-        code: HN,
-        site: FN,
-        fatal: String(rN),
-        backend: ON
+        kind: Es,
+        code: bs,
+        site: os,
+        fatal: Us,
+        details: Ps
+      } = ss;
+      if (!Us)
+        if (null === us || (0, Zs.b)(us.errorKind) || xw.has(us.dedupe)) {
+          if (Pw >= Uw) return;
+          Pw++
+        } else xw.add(us.dedupe);
+      const xs = {
+        ...Ps,
+        kind: Es,
+        code: bs,
+        site: os,
+        fatal: String(Us),
+        backend: ns
       };
-      VN && (LN.adPreload = "true"), null !== tN && (LN.errorKind = tN.errorKind, LN.fingerprint = tN.fingerprint), nN instanceof Error && "string" === typeof nN.stack && (LN.causeStack = nN.stack.slice(0, 2e3)), (0, KN.Qj)(In(NN, nN), LN)
+      cs && (xs.adPreload = "true"), null !== us && (xs.errorKind = us.errorKind, xs.fingerprint = us.fingerprint), ws instanceof Error && "string" === typeof ws.stack && (xs.causeStack = ws.stack.slice(0, 2e3)), (0, Ks.Yx)(Rw(ss, ws), xs)
     }
-    let jn = Ln;
+    let Qw = qw;
 
-    function Tn(NN) {
-      const nN = jn;
-      return jn = NN, nN
+    function Mw(ss) {
+      const ws = Qw;
+      return Qw = ss, ws
     }
-    let hn = () => {};
+    let lw = () => {};
 
-    function Rn(NN) {
-      const nN = hn;
-      return hn = NN, nN
+    function Cw(ss) {
+      const ws = lw;
+      return lw = ss, ws
     }
-    let Xn = "unpicked",
-      Yn = !1;
+    let mw = "unpicked",
+      gw = !1;
 
-    function gn(NN) {
-      Xn = NN
+    function rw(ss) {
+      mw = ss
     }
 
-    function Jn(NN) {
-      Yn = NN
+    function Dw(ss) {
+      gw = ss
     }
-    const wn = {
+    const yw = {
         crash: "wasm_load",
         unsupported: "wasm_load",
         model: "wasm_load",
@@ -1212,7 +1212,7 @@ export const modules = {
         linkCensus: "wasm_load",
         linksReadAfterView: "wasm_load"
       },
-      Zn = {
+      Fw = {
         coreError: "wasm_load",
         recovered: "wasm_load",
         unstreamedLoad: "wasm_load",
@@ -1222,502 +1222,502 @@ export const modules = {
         mainStall: "wasm_load",
         texturePackKeptOut: "texture_pack"
       },
-      bn = new Set(["unstreamedLoad"]),
-      Gn = new Set(["linkCensus", "linksReadAfterView"]);
+      zw = new Set(["unstreamedLoad"]),
+      Ow = new Set(["linkCensus", "linksReadAfterView"]);
 
-    function sn(NN) {
-      return Gn.has(NN) || bn.has(NN)
+    function Iw(ss) {
+      return Ow.has(ss) || zw.has(ss)
     }
-    let cn = !1;
-    const yn = 20,
-      Cn = new Map;
-    let Mn = 0,
-      Dn = 0;
-    const pn = new Set,
-      vn = new Set;
+    let ew = !1;
+    const Bw = 20,
+      Hw = new Map;
+    let Tw = 0,
+      hw = 0;
+    const Sw = new Set,
+      tw = new Set;
 
-    function In(NN, nN) {
-      const eN = Object.assign(new Error(`${NN.code}: ${NN.message}`), {
+    function Rw(ss, ws) {
+      const Gs = Object.assign(new Error(`${ss.code}: ${ss.message}`), {
         name: "WasmClientCrash",
-        cause: null !== nN && void 0 !== nN ? nN : void 0
+        cause: null !== ws && void 0 !== ws ? ws : void 0
       });
-      return nN instanceof Error && nN.stack && (eN.stack = nN.stack), eN
+      return ws instanceof Error && ws.stack && (Gs.stack = ws.stack), Gs
     }
 
-    function Sn(NN) {
-      var nN, tN;
+    function Ww(ss) {
+      var ws, us;
       const {
-        kind: ON,
-        code: VN,
-        site: uN,
-        fatal: KN,
-        message: FN,
-        error: fN
-      } = NN, rN = !1 !== NN.toTransport && !bn.has(ON), dN = !KN && rN && !Gn.has(ON), LN = {
-        kind: ON,
-        code: VN,
-        site: uN,
-        fatal: KN,
-        message: FN,
-        details: null !== (nN = NN.details) && void 0 !== nN ? nN : {}
-      }, BN = `${VN}@${uN}${void 0===NN.instance?"":`#${NN.instance}`}${KN?"!":""}`, jN = (null !== (tN = Cn.get(BN)) && void 0 !== tN ? tN : 0) + 1;
-      if (Cn.set(BN, jN), 1 === jN && (sn(ON) || an((() => {
-          const nN = NN.countAs;
-          void 0 === nN || pn.has(nN.errorKind) ? (0, HN.j)(ON, VN, FN) : (0, HN.h)(nN.errorKind, nN.code, `${nN.error.name}: ${nN.error.message}`)
-        }))), void 0 !== NN.countAs && 1 === jN && Qn(NN.countAs), jN > 1 ? 0 === (jN & jN - 1) && an((() => {
-          console.warn(`${lN} ${VN} at ${uN} reported ${jN} times`)
-        })) : dN && Mn >= yn ? an((() => {
-          console.warn(`${lN} ${ON} ${VN} at ${uN}: ${FN} (not sent: the session's ${yn} went)`, LN.details, null !== fN && void 0 !== fN ? fN : "")
-        })) : (dN && Mn++, function(NN, nN, tN, ON) {
-          var VN, uN;
+        kind: ns,
+        code: cs,
+        site: Es,
+        fatal: Ks,
+        message: os,
+        error: Zs
+      } = ss, Us = !1 !== ss.toTransport && !zw.has(ns), Ps = !Ks && Us && !Ow.has(ns), xs = {
+        kind: ns,
+        code: cs,
+        site: Es,
+        fatal: Ks,
+        message: os,
+        details: null !== (ws = ss.details) && void 0 !== ws ? ws : {}
+      }, qs = `${cs}@${Es}${void 0===ss.instance?"":`#${ss.instance}`}${Ks?"!":""}`, ks = (null !== (us = Hw.get(qs)) && void 0 !== us ? us : 0) + 1;
+      if (Hw.set(qs, ks), 1 === ks && (Iw(ns) || Yw((() => {
+          const ws = ss.countAs;
+          void 0 === ws || Sw.has(ws.errorKind) ? (0, bs.j)(ns, cs, os) : (0, bs.h)(ws.errorKind, ws.code, `${ws.error.name}: ${ws.error.message}`)
+        }))), void 0 !== ss.countAs && 1 === ks && pw(ss.countAs), ks > 1 ? 0 === (ks & ks - 1) && Yw((() => {
+          console.warn(`${Ys} ${cs} at ${Es} reported ${ks} times`)
+        })) : Ps && Tw >= Bw ? Yw((() => {
+          console.warn(`${Ys} ${ns} ${cs} at ${Es}: ${os} (not sent: the session's ${Bw} went)`, xs.details, null !== Zs && void 0 !== Zs ? Zs : "")
+        })) : (Ps && Tw++, function(ss, ws, us, ns) {
+          var cs, Es;
           const {
-            kind: KN,
-            code: FN,
-            site: fN,
-            fatal: rN,
-            message: dN,
-            details: LN
-          } = NN;
-          an((() => {
-            (rN ? console.error : console.warn)(`${lN} ${KN} ${FN} at ${fN}: ${dN}`, LN, null !== nN && void 0 !== nN ? nN : "")
+            kind: Ks,
+            code: os,
+            site: Zs,
+            fatal: Us,
+            message: Ps,
+            details: xs
+          } = ss;
+          Yw((() => {
+            (Us ? console.error : console.warn)(`${Ys} ${Ks} ${os} at ${Zs}: ${Ps}`, xs, null !== ws && void 0 !== ws ? ws : "")
           }));
-          const BN = Zn[KN],
-            jN = null !== (VN = null !== (uN = wn[KN]) && void 0 !== uN ? uN : BN) && void 0 !== VN ? VN : null;
-          ON || null === jN || kn((async () => {
+          const qs = Fw[Ks],
+            ks = null !== (cs = null !== (Es = yw[Ks]) && void 0 !== Es ? Es : qs) && void 0 !== cs ? cs : null;
+          ns || null === ks || Vw((async () => {
             const {
-              reportCappedWasmFailure: nN,
-              reportUncappedWasmFailure: tN,
-              reportWasmFailure: ON
-            } = await eN.e(245).then((() => eN(37233))), VN = Gn.has(KN) ? tN : void 0 === BN ? ON : nN, uN = function(NN) {
+              reportCappedWasmFailure: ws,
+              reportUncappedWasmFailure: us,
+              reportWasmFailure: ns
+            } = await Gs.e(245).then((() => Gs(37098))), cs = Ow.has(Ks) ? us : void 0 === qs ? ns : ws, Es = function(ss) {
               let {
-                kind: nN,
-                site: eN,
-                fatal: tN,
-                details: ON
-              } = NN;
-              if ("crash" !== nN) return;
+                kind: ws,
+                site: Gs,
+                fatal: us,
+                details: ns
+              } = ss;
+              if ("crash" !== ws) return;
               return {
-                ...ON,
-                site: eN,
-                fatal: String(tN)
+                ...ns,
+                site: Gs,
+                fatal: String(us)
               }
-            }(NN), fN = () => {
-              void 0 === uN ? VN(jN, dN, FN) : VN(jN, dN, FN, uN)
+            }(ss), Zs = () => {
+              void 0 === Es ? cs(ks, Ps, os) : cs(ks, Ps, os, Es)
             };
-            sn(KN) ? (0, HN.d)(fN) : fN()
+            Iw(Ks) ? (0, bs.b)(Zs) : Zs()
           }));
-          tN && an((() => {
-            jn(NN, nN)
+          us && Yw((() => {
+            Qw(ss, ws)
           }))
-        }(LN, fN, rN, void 0 !== NN.countAs)), KN) {
-        var TN;
-        const nN = null !== (TN = NN.screen) && void 0 !== TN ? TN : {
-          text: (0, vN.f)(LN, !0),
+        }(xs, Zs, Us, void 0 !== ss.countAs)), Ks) {
+        var Qs;
+        const ws = null !== (Qs = ss.screen) && void 0 !== Qs ? Qs : {
+          text: (0, Rs.g)(xs, !0),
           reload: !0,
           stillBlocked: null
         };
-        an((() => {
-          hn(nN)
+        Yw((() => {
+          lw(ws)
         }))
       }
-      return LN
+      return xs
     }
 
-    function kn(NN) {
-      Pn("counts", (async () => {
+    function Vw(ss) {
+      aw("counts", (async () => {
         const {
-          peekVisitSessionId: nN
-        } = await Promise.resolve().then((() => eN(1079)));
-        null !== nN() && (await NN(), cn = !0)
+          peekVisitSessionId: ws
+        } = await Promise.resolve().then((() => Gs(1005)));
+        null !== ws() && (await ss(), ew = !0)
       }))
     }
 
-    function Un() {
-      Promise.all([Promise.resolve().then((() => eN(1079))), eN.e(245).then((() => eN(37233)))]).catch((NN => {
-        console.warn(`${lN} the counts' modules didn't load ahead`, NN)
+    function Lw() {
+      Promise.all([Promise.resolve().then((() => Gs(1005))), Gs.e(245).then((() => Gs(37098)))]).catch((ss => {
+        console.warn(`${Ys} the counts' modules didn't load ahead`, ss)
       }))
     }
 
-    function Qn(NN) {
-      pn.has(NN.errorKind) || (pn.add(NN.errorKind), kn((async () => {
+    function pw(ss) {
+      Sw.has(ss.errorKind) || (Sw.add(ss.errorKind), Vw((async () => {
         const {
-          reportClientError: nN
-        } = await Promise.resolve().then((() => eN(2196)));
-        nN(NN.errorKind, NN.error, NN.code, !0, void 0, NN.fields)
+          reportClientError: ws
+        } = await Promise.resolve().then((() => Gs(2132)));
+        ws(ss.errorKind, ss.error, ss.code, !0, void 0, ss.fields)
       })))
     }
 
-    function xn(NN, nN) {
-      Pn("render_lost", (async () => {
+    function vw(ss, ws) {
+      aw("render_lost", (async () => {
         const [{
-          reportClientError: tN
+          reportClientError: us
         }, {
-          CAPPED_COUNTS_VISIT_CAP: ON
-        }] = await Promise.all([Promise.resolve().then((() => eN(2196))), eN.e(245).then((() => eN(37233)))]);
-        tN("render_lost", nN, NN, !0, ON)
+          CAPPED_COUNTS_VISIT_CAP: ns
+        }] = await Promise.all([Promise.resolve().then((() => Gs(2132))), Gs.e(245).then((() => Gs(37098)))]);
+        us("render_lost", ws, ss, !0, ns)
       }))
     }
 
-    function an(NN) {
+    function Yw(ss) {
       try {
-        NN()
-      } catch (nN) {
+        ss()
+      } catch (ws) {
         try {
-          console.warn(`${lN} could not send a report`, nN)
+          console.warn(`${Ys} could not send a report`, ws)
         } catch {}
       }
     }
 
-    function Pn(NN, nN) {
+    function aw(ss, ws) {
       try {
-        const eN = nN().catch((nN => {
-          console.warn(`${lN} could not send the report to ${NN}`, nN)
+        const Gs = ws().catch((ws => {
+          console.warn(`${Ys} could not send the report to ${ss}`, ws)
         })).finally((() => {
-          vn.delete(eN)
+          tw.delete(Gs)
         }));
-        vn.add(eN)
-      } catch (eN) {
-        console.warn(`${lN} could not send the report to ${NN}`, eN)
+        tw.add(Gs)
+      } catch (Gs) {
+        console.warn(`${Ys} could not send the report to ${ss}`, Gs)
       }
     }
-    async function En(NN) {
-      let nN;
-      (0, dN.i)();
-      const eN = new Promise((eN => {
-        nN = setTimeout(eN, NN)
+    async function fw(ss) {
+      let ws;
+      (0, Ps.g)();
+      const Gs = new Promise((Gs => {
+        ws = setTimeout(Gs, ss)
       }));
-      await Promise.race([mn(), eN]), clearTimeout(nN)
+      await Promise.race([Nw(), Gs]), clearTimeout(ws)
     }
-    async function mn() {
-      if (await Promise.allSettled([...vn]), cn) try {
+    async function Nw() {
+      if (await Promise.allSettled([...tw]), ew) try {
         const {
-          flushClientAnalyticsEvents: NN
-        } = await Promise.resolve().then((() => eN(1855)));
-        await NN()
-      } catch (NN) {
-        console.warn(`${lN} could not send the counts`, NN)
+          flushClientAnalyticsEvents: ss
+        } = await Promise.resolve().then((() => Gs(1795)));
+        await ss()
+      } catch (ss) {
+        console.warn(`${Ys} could not send the counts`, ss)
       }
     }
-    async function Wn() {
-      for (; vn.size > 0;) await Promise.allSettled([...vn])
+    async function Xw() {
+      for (; tw.size > 0;) await Promise.allSettled([...tw])
     }
 
-    function zn() {
-      Cn.clear(), Mn = 0, cn = !1, rn = 0, dn.clear(), Dn = 0, pn.clear(), (0, BN.w)()
+    function Aw() {
+      Hw.clear(), Tw = 0, ew = !1, Pw = 0, xw.clear(), hw = 0, Sw.clear(), (0, qs.z)()
     }
 
-    function qn(NN) {
-      const nN = "object" === typeof NN && null !== NN ? NN.type : NN;
-      return "string" !== typeof nN ? "sky not named" : `sky ${JSON.stringify(Array.from(nN).slice(0,Fn).join(""))}`
+    function dw(ss) {
+      const ws = "object" === typeof ss && null !== ss ? ss.type : ss;
+      return "string" !== typeof ws ? "sky not named" : `sky ${JSON.stringify(Array.from(ws).slice(0,Zw).join(""))}`
     }
 
-    function An(NN, nN, eN, tN) {
-      Dn += nN;
+    function iw(ss, ws, Gs, us) {
+      hw += ws;
       for (const {
-          code: KN,
-          detail: HN
+          code: Ks,
+          detail: bs
         }
-        of NN) {
-        var ON, VN, uN;
-        const NN = (0, LN.me)(KN),
-          nN = (0, BN.i)(KN, HN),
-          FN = (0, BN.o)(KN, HN),
-          fN = nN ? "CORE-RenderLinkPending" : null !== FN ? (0, BN.n)(FN) : `CORE-${NN}`,
-          rN = (0, BN.d)(KN, HN),
-          dN = null === tN || void 0 === tN ? void 0 : tN(KN, HN),
-          TN = void 0 !== (null === rN || void 0 === rN ? void 0 : rN.gpuDetails),
-          hN = TN ? null === (ON = (0, YN.r)()) || void 0 === ON ? void 0 : ON.renderer : void 0,
-          RN = TN ? ` ${(0,BN.q)()}` : "",
-          XN = Array.from([hN && `gpu ${(0,jN.b)(hN)}`, dN].filter(Boolean).join("; ")).slice(0, Hn).join(""),
-          gN = `core error ${NN}${null!==(VN=null===rN||void 0===rN?void 0:rN.words)&&void 0!==VN?VN:""}${RN}${XN?`: ${XN}`:""}`,
-          JN = {
-            errorCode: String(KN),
-            detail: String(HN),
-            droppedBefore: String(Dn),
-            wasmBuild: eN.wasm,
-            clientVersion: eN.client,
-            ...null === rN || void 0 === rN ? void 0 : rN.gpuDetails,
-            ...ne(KN, HN)
+        of ss) {
+        var ns, cs, Es;
+        const ss = (0, xs.je)(Ks),
+          ws = (0, qs.h)(Ks, bs),
+          os = (0, qs.r)(Ks, bs),
+          Zs = ws ? "CORE-RenderLinkPending" : null !== os ? (0, qs.o)(os) : `CORE-${ss}`,
+          Us = (0, qs.c)(Ks, bs),
+          Ps = null === us || void 0 === us ? void 0 : us(Ks, bs),
+          Qs = void 0 !== (null === Us || void 0 === Us ? void 0 : Us.gpuDetails),
+          Ms = Qs ? null === (ns = (0, ms.w)()) || void 0 === ns ? void 0 : ns.renderer : void 0,
+          ls = Qs ? ` ${(0,qs.t)()}` : "",
+          Cs = Array.from([Ms && `gpu ${(0,ks.c)(Ms)}`, Ps].filter(Boolean).join("; ")).slice(0, ow).join(""),
+          gs = `core error ${ss}${null!==(cs=null===Us||void 0===Us?void 0:Us.words)&&void 0!==cs?cs:""}${ls}${Cs?`: ${Cs}`:""}`,
+          rs = {
+            errorCode: String(Ks),
+            detail: String(bs),
+            droppedBefore: String(hw),
+            wasmBuild: Gs.wasm,
+            clientVersion: Gs.client,
+            ...null === Us || void 0 === Us ? void 0 : Us.gpuDetails,
+            ...wG(Ks, bs)
           };
-        (0, BN.k)(KN, HN) ? an((() => {
-          console.info(`${lN} coreError ${fN}: ${gN} (not sent: a session's underwater twins note, no failure)`, JN)
-        })): null !== rN && (0, BN.s)(rN) ? an((() => {
-          console.warn(`${lN} coreError ${fN}: ${gN} (not sent: the session's render warnings of its kind went)`, JN)
-        })) : Ne(KN) ? an((() => {
-          console.warn(`${lN} coreError ${fN}: ${gN} (not sent: World Code's own sound or clip name, a warning as in the JS client)`, JN)
-        })) : Sn({
-          kind: nN || "recovered" === FN ? "recovered" : te(KN, HN),
-          code: fN,
-          site: xN,
+        (0, qs.k)(Ks, bs) ? Yw((() => {
+          console.info(`${Ys} coreError ${Zs}: ${gs} (not sent: a session's underwater twins note, no failure)`, rs)
+        })): null !== Us && (0, qs.w)(Us) ? Yw((() => {
+          console.warn(`${Ys} coreError ${Zs}: ${gs} (not sent: the session's render warnings of its kind went)`, rs)
+        })) : sG(Ks) ? Yw((() => {
+          console.warn(`${Ys} coreError ${Zs}: ${gs} (not sent: World Code's own sound or clip name, a warning as in the JS client)`, rs)
+        })) : Ww({
+          kind: ws || "recovered" === os ? "recovered" : uG(Ks, bs),
+          code: Zs,
+          site: as,
           fatal: !1,
-          message: gN,
-          details: JN,
-          instance: null !== (uN = null === rN || void 0 === rN ? void 0 : rN.instance) && void 0 !== uN ? uN : ee(KN, HN)
+          message: gs,
+          details: rs,
+          instance: null !== (Es = null === Us || void 0 === Us ? void 0 : Us.instance) && void 0 !== Es ? Es : GG(Ks, bs)
         })
       }
     }
 
-    function Ne(NN) {
-      if (NN !== LN.H.AudioUnknownSound && NN !== LN.H.PresentationClipUnplayable) return !1;
+    function sG(ss) {
+      if (ss !== xs.M.AudioUnknownSound && ss !== xs.M.PresentationClipUnplayable) return !1;
       const {
-        gameNameWithVariation: nN,
-        lobbyName: eN
-      } = (0, uN.b)();
-      return null !== nN && (!!(0, tN.k)(nN) || NN === LN.H.AudioUnknownSound && (0, ON.i)(nN, eN))
+        gameNameWithVariation: ws,
+        lobbyName: Gs
+      } = (0, Es.b)();
+      return null !== ws && (!!(0, us.l)(ws) || ss === xs.M.AudioUnknownSound && (0, ns.j)(ws, Gs))
     }
 
-    function ne(NN, nN) {
-      if (NN !== LN.H.RenderDeviceLost) return;
-      const eN = nN >>> LN.O.LINKS_IN_FLIGHT_SHIFT & LN.O.LINKS_IN_FLIGHT_MAX,
-        tN = nN >>> LN.O.OLDEST_LINK_SHIFT & LN.O.OLDEST_LINK_MAX;
+    function wG(ss, ws) {
+      if (ss !== xs.M.RenderDeviceLost) return;
+      const Gs = ws >>> xs.W.LINKS_IN_FLIGHT_SHIFT & xs.W.LINKS_IN_FLIGHT_MAX,
+        us = ws >>> xs.W.OLDEST_LINK_SHIFT & xs.W.OLDEST_LINK_MAX;
       return {
-        linksInFlight: String(eN),
-        oldestLinkMs: String(tN * LN.O.OLDEST_LINK_UNIT_MS)
+        linksInFlight: String(Gs),
+        oldestLinkMs: String(us * xs.W.OLDEST_LINK_UNIT_MS)
       }
     }
 
-    function ee(NN, nN) {
-      return NN === LN.H.RenderDeviceLost && 0 !== (nN & LN.O.RESTORE_UNHELD) ? "restoreUnheld" : void 0
+    function GG(ss, ws) {
+      return ss === xs.M.RenderDeviceLost && 0 !== (ws & xs.W.RESTORE_UNHELD) ? "restoreUnheld" : void 0
     }
 
-    function te(NN, nN) {
-      return NN === LN.H.JobsHeapGaveUp ? "meshHeap" : (0, BN.j)(NN, nN) ? "linksReadAfterView" : (0, BN.g)(NN, nN) ? "linkCensus" : "coreError"
+    function uG(ss, ws) {
+      return ss === xs.M.JobsHeapGaveUp ? "meshHeap" : (0, qs.i)(ss, ws) ? "linksReadAfterView" : (0, qs.g)(ss, ws) ? "linkCensus" : "coreError"
     }
 
-    function Oe(NN) {
-      return (0, SN.m)(NN instanceof kN.e ? NN.trap : NN, yN.B, yN.Z)
+    function nG(ss) {
+      return (0, Vs.m)(ss instanceof Ls.e ? ss.trap : ss, Hs.A, Hs.W)
     }
 
-    function Ve(NN, nN, eN) {
-      return Ke(NN, nN, eN, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, !0)
+    function cG(ss, ws, Gs) {
+      return JG(ss, ws, Gs, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, !0)
     }
 
-    function ue(NN, nN, eN) {
-      return Ke(NN, nN, eN, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, !1)
+    function EG(ss, ws, Gs) {
+      return JG(ss, ws, Gs, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, !1)
     }
 
-    function Ke(NN, nN, eN, tN, ON) {
+    function JG(ss, ws, Gs, us, ns) {
       let {
-        memoryDetails: VN = {},
-        memoryStep: uN
-      } = tN;
+        memoryDetails: cs = {},
+        memoryStep: Es
+      } = us;
       const {
-        code: KN,
-        details: HN,
-        message: FN
-      } = (0, wN.V)(NN, nN), fN = [];
-      Object.assign(HN, (0, UN.h)(NN.error)), null !== eN && (HN.trapKind = eN.kind, null !== eN.panic && (HN.panic = (0, SN.j)(eN.panic)), eN.refusedBytes > 0 && (HN.refusedAllocation = String(eN.refusedBytes)), fN.push((0, SN.p)(eN.kind, eN.refusedBytes))), void 0 !== uN && fN.push(`memory=${uN}`);
-      const rN = NN.error instanceof He;
-      return Sn({
+        code: Ks,
+        details: bs,
+        message: os
+      } = (0, ys.J)(ss, ws), Zs = [];
+      Object.assign(bs, (0, ps.f)(ss.error)), null !== Gs && (bs.trapKind = Gs.kind, null !== Gs.panic && (bs.panic = (0, Vs.j)(Gs.panic)), Gs.refusedBytes > 0 && (bs.refusedAllocation = String(Gs.refusedBytes)), Zs.push((0, Vs.n)(Gs.kind, Gs.refusedBytes))), void 0 !== Es && Zs.push(`memory=${Es}`);
+      const Us = ss.error instanceof KG;
+      return Ww({
         kind: "crash",
-        code: KN,
-        site: NN.site,
-        fatal: ON,
-        message: [...fN, FN].join("; "),
+        code: Ks,
+        site: ss.site,
+        fatal: ns,
+        message: [...Zs, os].join("; "),
         details: {
-          ...HN,
-          ...VN,
-          ...void 0 === uN ? {} : {
-            memoryStep: uN
+          ...bs,
+          ...cs,
+          ...void 0 === Es ? {} : {
+            memoryStep: Es
           }
         },
-        error: NN.error,
-        screen: rN ? fe("graphicsLost") : void 0
+        error: ss.error,
+        screen: Us ? bG("graphicsLost") : void 0
       })
     }
-    class He extends Error {}
+    class KG extends Error {}
 
-    function Fe(NN, nN, eN) {
-      return Sn({
+    function jG(ss, ws, Gs) {
+      return Ww({
         kind: "unsupported",
-        code: nN,
-        site: aN,
+        code: ws,
+        site: fs,
         fatal: !0,
-        message: eN,
+        message: Gs,
         details: {
           ...arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {},
-          cause: NN,
-          status: nN
+          cause: ss,
+          status: ws
         },
-        screen: fe(NN)
+        screen: bG(ss)
       })
     }
 
-    function fe(NN) {
-      const nN = (0, VN.y)(XN.siteUsed),
-        eN = (0, vN.u)(NN, nN),
-        tN = "noContext" === NN || "graphicsLost" === NN ? (0, vN.p)(NN, nN) : null;
+    function bG(ss) {
+      const ws = (0, cs.y)(Cs.siteUsed),
+        Gs = (0, Rs.A)(ss, ws),
+        us = "noContext" === ss || "graphicsLost" === ss ? (0, Rs.r)(ss, ws) : null;
       return {
-        text: eN,
-        reload: "general:tryAgain" === eN.confirm,
-        stillBlocked: tN
+        text: Gs,
+        reload: "general:tryAgain" === Gs.confirm,
+        stillBlocked: us
       }
     }
 
-    function re(NN, nN, eN) {
-      return Sn({
+    function oG(ss, ws, Gs) {
+      return Ww({
         kind: "recovered",
-        code: "reprobed" === NN ? "no_backend_reprobed" : "no_backend_wasm_reload",
-        site: aN,
+        code: "reprobed" === ss ? "no_backend_reprobed" : "no_backend_wasm_reload",
+        site: fs,
         fatal: !1,
-        message: eN,
+        message: Gs,
         details: {
           ...arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {},
-          decline: nN,
-          step: NN
+          decline: ws,
+          step: ss
         }
       })
     }
-    const de = 9;
+    const ZG = 9;
 
-    function Le(NN) {
-      const nN = "recovered" === NN.outcome ? "recovered" : "gave_up",
-        eN = "load" === NN.step ? `wasm_load_${nN}${NN.oom?"_oom":""}` : `no_context_${nN}`;
-      return "recovered" === NN.outcome ? `${eN}_t${Math.min(NN.tries,de)}` : "load" === NN.step ? `${eN}_${NN.stage}` : eN
+    function UG(ss) {
+      const ws = "recovered" === ss.outcome ? "recovered" : "gave_up",
+        Gs = "load" === ss.step ? `wasm_load_${ws}${ss.oom?"_oom":""}` : `no_context_${ws}`;
+      return "recovered" === ss.outcome ? `${Gs}_t${Math.min(ss.tries,ZG)}` : "load" === ss.step ? `${Gs}_${ss.stage}` : Gs
     }
 
-    function Be(NN) {
+    function PG(ss) {
       const {
-        step: nN,
-        outcome: eN,
-        tries: tN,
-        detail: ON,
-        details: VN = {}
-      } = NN, uN = "load" === NN.step ? {
-        stage: NN.stage,
-        ...NN.oom ? {
+        step: ws,
+        outcome: Gs,
+        tries: us,
+        detail: ns,
+        details: cs = {}
+      } = ss, Es = "load" === ss.step ? {
+        stage: ss.stage,
+        ...ss.oom ? {
           oom: "true"
         } : {}
       } : {};
-      return Sn({
+      return Ww({
         kind: "recovered",
-        code: Le(NN),
-        site: aN,
+        code: UG(ss),
+        site: fs,
         fatal: !1,
-        message: ON,
+        message: ns,
         details: {
-          ...VN,
-          step: nN,
-          outcome: eN,
-          tries: String(tN),
-          ...uN
+          ...cs,
+          step: ws,
+          outcome: Gs,
+          tries: String(us),
+          ...Es
         }
       })
     }
 
-    function je(NN) {
-      return Sn({
+    function xG(ss) {
+      return Ww({
         kind: "recovered",
         code: "WEBGPU-unknownLimits",
-        site: un,
+        site: jw,
         fatal: !1,
         message: "WebGPU dropped required limits the browser doesn't name",
         details: {
-          limits: NN.join(",")
+          limits: ss.join(",")
         }
       })
     }
 
-    function Te(NN) {
-      return Sn({
+    function qG(ss) {
+      return Ww({
         kind: "recovered",
         code: "gl_open_wasm_reload",
-        site: aN,
+        site: fs,
         fatal: !1,
-        message: NN
+        message: ss
       })
     }
-    const he = "reload=wasm";
+    const kG = "reload=wasm";
 
-    function Re(NN, nN, eN) {
-      return Sn({
+    function QG(ss, ws, Gs) {
+      return Ww({
         kind: "unsupported",
-        code: nN,
-        site: aN,
+        code: ws,
+        site: fs,
         fatal: !1,
-        message: [he, eN].join("; "),
+        message: [kG, Gs].join("; "),
         details: {
-          cause: NN,
-          status: nN,
+          cause: ss,
+          status: ws,
           fallback: "wasmReload"
         }
       })
     }
 
-    function Xe() {
+    function MG() {
       const {
-        code: NN,
-        message: nN
-      } = IN.b;
-      return Sn({
+        code: ss,
+        message: ws
+      } = Ws.b;
+      return Ww({
         kind: "unstreamedLoad",
-        code: NN,
-        site: aN,
+        code: ss,
+        site: fs,
         fatal: !1,
-        message: nN
+        message: ws
       })
     }
-    class Ye extends Error {
+    class lG extends Error {
       constructor() {
         super("the shell's page can't run the Turnstile check: join from /play"), this.name = "TurnstilePageError"
       }
     }
 
-    function ge(NN) {
-      return NN instanceof sN.l ? 0 === NN.code ? "JOIN-matchmake" : `JOIN-${NN.code}` : NN instanceof sN.b ? 0 === NN.code ? `JOIN-${NN.stage}` : `JOIN-${NN.stage}-${NN.code}` : NN instanceof GN.d ? "JOIN-gameCode" : NN instanceof Ye ? "JOIN-turnstilePage" : NN instanceof sN.v ? "JOIN-trafficCheck" : NN instanceof JN.f ? "JOIN-timeout" : "JOIN-network"
+    function CG(ss) {
+      return ss instanceof Is.s ? 0 === ss.code ? "JOIN-matchmake" : `JOIN-${ss.code}` : ss instanceof Is.e ? 0 === ss.code ? `JOIN-${ss.stage}` : `JOIN-${ss.stage}-${ss.code}` : ss instanceof Os.c ? "JOIN-gameCode" : ss instanceof lG ? "JOIN-turnstilePage" : ss instanceof Is.B ? "JOIN-trafficCheck" : ss instanceof rs.f ? "JOIN-timeout" : "JOIN-network"
     }
 
-    function Je(NN, nN) {
-      const eN = (0, UN.o)(NN),
-        tN = {
-          wasmBuild: nN.wasm,
-          clientVersion: nN.client
+    function mG(ss, ws) {
+      const Gs = (0, ps.k)(ss),
+        us = {
+          wasmBuild: ws.wasm,
+          clientVersion: ws.client
         },
-        ON = NN instanceof Ye ? {
-          text: (0, vN.s)(),
+        ns = ss instanceof lG ? {
+          text: (0, Rs.u)(),
           reload: !1,
           stillBlocked: null
         } : void 0,
-        VN = (0, cN.e)(NN),
-        uN = "expected" !== VN;
-      return Sn({
+        cs = (0, es.i)(ss),
+        Es = "expected" !== cs;
+      return Ww({
         kind: "join",
-        code: ge(NN),
-        site: PN,
+        code: CG(ss),
+        site: Ns,
         fatal: !0,
-        message: eN,
-        details: tN,
-        error: NN,
-        screen: ON,
-        toTransport: uN,
-        instance: VN
+        message: Gs,
+        details: us,
+        error: ss,
+        screen: ns,
+        toTransport: Es,
+        instance: cs
       })
     }
 
-    function ie(NN, nN, eN) {
-      var tN;
-      const ON = (0, cN.e)(NN),
-        VN = {
-          cause: (NN instanceof sN.b || NN instanceof sN.l) && null !== (tN = NN.serverText) && void 0 !== tN ? tN : "",
-          sinceJoinStart: (0, gN.c)(eN.sinceJoinStartMs),
-          game: eN.game,
-          ...(0, gN.j)(),
-          wasmBuild: nN.wasm,
-          clientVersion: nN.client
+    function gG(ss, ws, Gs) {
+      var us;
+      const ns = (0, es.i)(ss),
+        cs = {
+          cause: (ss instanceof Is.e || ss instanceof Is.s) && null !== (us = ss.serverText) && void 0 !== us ? us : "",
+          sinceJoinStart: (0, gs.e)(Gs.sinceJoinStartMs),
+          game: Gs.game,
+          ...(0, gs.l)(),
+          wasmBuild: ws.wasm,
+          clientVersion: ws.client
         };
-      return Sn({
+      return Ww({
         kind: "pageJoin",
-        code: ge(NN),
-        site: PN,
+        code: CG(ss),
+        site: Ns,
         fatal: !1,
-        message: (0, UN.o)(NN),
-        details: VN,
-        error: NN,
-        toTransport: "unrecognised" === ON,
-        instance: ON
+        message: (0, ps.k)(ss),
+        details: cs,
+        error: ss,
+        toTransport: "unrecognised" === ns,
+        instance: ns
       })
     }
-    const we = {
+    const rG = {
       renewed: {
         code: "CORE-seatRenewed",
         message: "the early seat outlasted the room's hold, so the join reserved another"
@@ -1736,710 +1736,710 @@ export const modules = {
       }
     };
 
-    function Ze(NN, nN) {
+    function DG(ss, ws) {
       let {
-        unused: eN,
-        answered: tN,
-        uE: ON
-      } = NN;
+        unused: Gs,
+        answered: us,
+        pL: ns
+      } = ss;
       const {
-        code: VN,
-        message: uN
-      } = we[eN], KN = {
-        unused: eN,
-        answered: String(tN),
-        uE: String(ON),
-        wasmBuild: nN.wasm,
-        clientVersion: nN.client
+        code: cs,
+        message: Es
+      } = rG[Gs], Ks = {
+        unused: Gs,
+        answered: String(us),
+        pL: String(ns),
+        wasmBuild: ws.wasm,
+        clientVersion: ws.client
       };
-      return Sn({
+      return Ww({
         kind: "seat",
-        code: VN,
-        site: PN,
+        code: cs,
+        site: Ns,
         fatal: !1,
-        message: uN,
-        details: KN
+        message: Es,
+        details: Ks
       })
     }
 
-    function be(NN, nN, eN) {
-      var tN;
-      let ON = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null !== (tN = NN.name) && void 0 !== tN ? tN : String(NN.code);
-      const VN = {
-          closeCode: String(NN.code),
-          recognised: String(null !== NN.name),
-          closeReason: eN.closeReason,
-          sinceJoined: (0, gN.c)(eN.sinceJoinedMs),
-          game: eN.game,
-          ...(0, gN.j)(),
-          wasmBuild: nN.wasm,
-          clientVersion: nN.client
+    function yG(ss, ws, Gs) {
+      var us;
+      let ns = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null !== (us = ss.name) && void 0 !== us ? us : String(ss.code);
+      const cs = {
+          closeCode: String(ss.code),
+          recognised: String(null !== ss.name),
+          closeReason: Gs.closeReason,
+          sinceJoined: (0, gs.e)(Gs.sinceJoinedMs),
+          game: Gs.game,
+          ...(0, gs.l)(),
+          wasmBuild: ws.wasm,
+          clientVersion: ws.client
         },
-        uN = null === NN.name && !(0, gN.d)(NN.code);
-      return Sn({
+        Es = null === ss.name && !(0, gs.g)(ss.code);
+      return Ww({
         kind: "disconnect",
-        code: ON,
-        site: EN,
+        code: ns,
+        site: Xs,
         fatal: !1,
         message: "Left room",
-        details: VN,
-        toTransport: uN
+        details: cs,
+        toTransport: Es
       })
     }
 
-    function Ge(NN, nN) {
-      const eN = {
-        ...(0, TN.A)(NN),
-        wasmBuild: nN.wasm,
-        clientVersion: nN.client
+    function FG(ss, ws) {
+      const Gs = {
+        ...(0, Qs.s)(ss),
+        wasmBuild: ws.wasm,
+        clientVersion: ws.client
       };
-      return Sn({
+      return Ww({
         kind: "disconnect",
-        code: `reconnect-${(0,TN.w)(NN)}`,
-        site: PN,
+        code: `reconnect-${(0,Qs.p)(ss)}`,
+        site: Ns,
         fatal: !1,
         message: "Reconnect failed",
-        details: eN
+        details: Gs
       })
     }
 
-    function se(NN) {
-      return NN.error instanceof CN.g ? `MODEL-${NN.error.status}` : NN.error instanceof MN.m ? "MODEL-ring" : "MODEL-network"
+    function zG(ss) {
+      return ss.error instanceof Ts.d ? `MODEL-${ss.error.status}` : ss.error instanceof hs.j ? "MODEL-ring" : "MODEL-network"
     }
 
-    function ce(NN, nN) {
-      const eN = se(NN),
-        tN = `model file ${NN.file} ${NN.startup?"(startup) ":""}could not load`,
-        ON = {
-          file: String(NN.file),
-          url: NN.url,
-          wasmBuild: nN.wasm,
-          clientVersion: nN.client
+    function OG(ss, ws) {
+      const Gs = zG(ss),
+        us = `model file ${ss.file} ${ss.startup?"(startup) ":""}could not load`,
+        ns = {
+          file: String(ss.file),
+          url: ss.url,
+          wasmBuild: ws.wasm,
+          clientVersion: ws.client
         };
-      return Sn({
-        kind: NN.startup ? "model" : "modelLate",
-        code: eN,
-        site: mN,
-        fatal: NN.startup,
-        message: tN,
-        details: ON,
-        error: NN.error
+      return Ww({
+        kind: ss.startup ? "model" : "modelLate",
+        code: Gs,
+        site: As,
+        fatal: ss.startup,
+        message: us,
+        details: ns,
+        error: ss.error
       })
     }
 
-    function oe(NN, nN) {
-      const eN = {
-        wasmBuild: nN.wasm,
-        clientVersion: nN.client
+    function IG(ss, ws) {
+      const Gs = {
+        wasmBuild: ws.wasm,
+        clientVersion: ws.client
       };
-      return Sn({
+      return Ww({
         kind: "model",
         code: "CORE-modelWorkerPool",
-        site: WN,
+        site: ds,
         fatal: !1,
         message: "the model workers could not start: no model can build",
-        details: eN,
-        error: NN
+        details: Gs,
+        error: ss
       })
     }
 
-    function ye(NN, nN, eN) {
-      const tN = {
-        delayMs: String(nN),
-        wasmBuild: eN.wasm,
-        clientVersion: eN.client
+    function eG(ss, ws, Gs) {
+      const us = {
+        delayMs: String(ws),
+        wasmBuild: Gs.wasm,
+        clientVersion: Gs.client
       };
-      NN instanceof CN.g && (tN.status = String(NN.status));
-      return Sn({
+      ss instanceof Ts.d && (us.status = String(ss.status));
+      return Ww({
         kind: "recovered",
         code: "CORE-modelsModuleRetry",
-        site: WN,
+        site: ds,
         fatal: !1,
         message: "the models module didn't download: fetching it again",
-        details: tN,
-        error: NN
+        details: us,
+        error: ss
       })
     }
 
-    function Ce(NN, nN) {
-      const eN = {
-        wasmBuild: nN.wasm,
-        clientVersion: nN.client
+    function BG(ss, ws) {
+      const Gs = {
+        wasmBuild: ws.wasm,
+        clientVersion: ws.client
       };
-      return Sn({
+      return Ww({
         kind: "worldgenLoad",
         code: "CORE-worldgenLoad",
-        site: wN.P,
+        site: ys.G,
         fatal: !1,
         message: "world-gen worker code could not load",
-        details: eN,
-        error: NN
+        details: Gs,
+        error: ss
       })
     }
 
-    function Me(NN, nN) {
-      const eN = {
-        wasmBuild: nN.wasm,
-        clientVersion: nN.client
+    function HG(ss, ws) {
+      const Gs = {
+        wasmBuild: ws.wasm,
+        clientVersion: ws.client
       };
-      return Sn({
+      return Ww({
         kind: "texturePackLoad",
         code: "CORE-texturePackLoad",
-        site: en,
+        site: nw,
         fatal: !1,
         message: "texture pack feed code could not load",
-        details: eN,
-        error: NN
+        details: Gs,
+        error: ss
       })
     }
 
-    function De(NN, nN, eN, tN) {
-      const ON = {
-        wasmBuild: tN.wasm,
-        clientVersion: tN.client
+    function TG(ss, ws, Gs, us) {
+      const ns = {
+        wasmBuild: us.wasm,
+        clientVersion: us.client
       };
-      return Sn({
+      return Ww({
         kind: "texturePackKeptOut",
-        code: (0, rN.c)("wasm", NN, nN),
-        site: tn,
+        code: (0, Us.f)("wasm", ss, ws),
+        site: Ew,
         fatal: !1,
-        message: nN.detail,
-        details: ON,
-        error: eN
+        message: ws.detail,
+        details: ns,
+        error: Gs
       })
     }
 
-    function pe(NN, nN) {
+    function hG(ss, ws) {
       const {
-        frames: eN,
-        acks: tN,
-        mask: ON,
-        outcome: VN
-      } = NN, uN = {
-        frames: String(eN),
-        acks: String(tN),
-        mask: String(ON),
-        outcome: null !== VN && void 0 !== VN ? VN : "resynced",
-        wasmBuild: nN.wasm,
-        clientVersion: nN.client
+        frames: Gs,
+        acks: us,
+        mask: ns,
+        outcome: cs
+      } = ss, Es = {
+        frames: String(Gs),
+        acks: String(us),
+        mask: String(ns),
+        outcome: null !== cs && void 0 !== cs ? cs : "resynced",
+        wasmBuild: ws.wasm,
+        clientVersion: ws.client
       };
-      return Sn({
+      return Ww({
         kind: "recovered",
-        code: "rejoined" === VN ? "CORE-eventOverflowRejoin" : "failed" === VN ? "CORE-eventOverflowFailed" : "CORE-eventOverflow",
-        site: Nn,
+        code: "rejoined" === cs ? "CORE-eventOverflowRejoin" : "failed" === cs ? "CORE-eventOverflowFailed" : "CORE-eventOverflow",
+        site: Gw,
         fatal: !1,
-        message: `the event buffer refused records in ${eN} frames`,
-        details: uN
+        message: `the event buffer refused records in ${Gs} frames`,
+        details: Es
       })
     }
 
-    function ve(NN, nN, eN) {
-      return Sn({
+    function SG(ss, ws, Gs) {
+      return Ww({
         kind: "recovered",
         code: "CORE-workerLost",
-        site: NN,
+        site: ss,
         fatal: !1,
-        message: `a ${NN} worker was lost`,
+        message: `a ${ss} worker was lost`,
         details: {
-          reason: nN,
-          wasmBuild: eN.wasm,
-          clientVersion: eN.client
+          reason: ws,
+          wasmBuild: Gs.wasm,
+          clientVersion: Gs.client
         }
       })
     }
 
-    function Ie(NN, nN, eN, tN) {
-      const ON = {
-          reason: NN,
-          pageBuild: tN.build,
-          pageAgeMin: String(Math.floor(tN.ageMs / 6e4)),
-          wasmBuild: eN.wasm,
-          clientVersion: eN.client
+    function tG(ss, ws, Gs, us) {
+      const ns = {
+          reason: ss,
+          pageBuild: us.build,
+          pageAgeMin: String(Math.floor(us.ageMs / 6e4)),
+          wasmBuild: Gs.wasm,
+          clientVersion: Gs.client
         },
-        VN = nN ? "a world-gen worker's code did not load" : "a world-gen worker was lost";
-      return Sn({
+        cs = ws ? "a world-gen worker's code did not load" : "a world-gen worker was lost";
+      return Ww({
         kind: "recovered",
         code: "CORE-worldgenWorkerLost",
-        site: wN.P,
+        site: ys.G,
         fatal: !1,
-        message: VN,
-        details: ON
+        message: cs,
+        details: ns
       })
     }
 
-    function Se(NN, nN, eN) {
-      const tN = {
-        wasmBuild: eN.wasm,
-        clientVersion: eN.client
+    function RG(ss, ws, Gs) {
+      const us = {
+        wasmBuild: Gs.wasm,
+        clientVersion: Gs.client
       };
-      return Sn({
+      return Ww({
         kind: "recovered",
-        code: NN,
-        site: wN.z,
+        code: ss,
+        site: ys.r,
         fatal: !1,
-        message: nN,
-        details: tN
+        message: ws,
+        details: us
       })
     }
 
-    function ke(NN, nN) {
-      const eN = {
-        lastReason: NN,
-        wasmBuild: nN.wasm,
-        clientVersion: nN.client
+    function WG(ss, ws) {
+      const Gs = {
+        lastReason: ss,
+        wasmBuild: ws.wasm,
+        clientVersion: ws.client
       };
-      return Sn({
+      return Ww({
         kind: "recovered",
         code: "CORE-worldgenGaveUp",
-        site: wN.P,
+        site: ys.G,
         fatal: !1,
         message: "no world-gen worker generated: chunks come whole",
-        details: eN
+        details: Gs
       })
     }
 
-    function Ue(NN, nN, eN) {
-      return Sn({
+    function VG(ss, ws, Gs) {
+      return Ww({
         kind: "recovered",
         code: "CORE-memoryShed",
-        site: wN.v,
+        site: ys.p,
         fatal: !1,
-        message: `${(0,oN.q)(NN)}: the session shed load`,
+        message: `${(0,Bs.u)(ss)}: the session shed load`,
         details: {
-          cause: NN,
-          ...nN,
-          wasmBuild: eN.wasm,
-          clientVersion: eN.client
+          cause: ss,
+          ...ws,
+          wasmBuild: Gs.wasm,
+          clientVersion: Gs.client
         }
       })
     }
 
-    function Qe(NN, nN, eN, tN) {
-      var ON, VN;
+    function LG(ss, ws, Gs, us) {
+      var ns, cs;
       return {
-        game: NN,
-        cause: nN,
-        census: null === eN ? "none" : JSON.stringify(eN),
-        gpu: null !== (ON = null === (VN = (0, YN.r)()) || void 0 === VN ? void 0 : VN.renderer) && void 0 !== ON ? ON : "",
-        browser: (0, BN.q)(),
-        wasmBuild: tN.wasm,
-        clientVersion: tN.client
+        game: ss,
+        cause: ws,
+        census: null === Gs ? "none" : JSON.stringify(Gs),
+        gpu: null !== (ns = null === (cs = (0, ms.w)()) || void 0 === cs ? void 0 : cs.renderer) && void 0 !== ns ? ns : "",
+        browser: (0, qs.t)(),
+        wasmBuild: us.wasm,
+        clientVersion: us.client
       }
     }
 
-    function le(NN, nN, eN, tN) {
-      const ON = (0, BN.r)(),
-        VN = {
-          ...Qe(NN, nN, eN, tN),
-          renderWarned: String(ON)
+    function pG(ss, ws, Gs, us) {
+      const ns = (0, qs.u)(),
+        cs = {
+          ...LG(ss, ws, Gs, us),
+          renderWarned: String(ns)
         },
-        uN = `first view drew no whole terrain in ${DN.h/1e3} s, ${nN}${ON?", render warned":""}`;
-      return Sn({
+        Es = `first view drew no whole terrain in ${Ss.g/1e3} s, ${ws}${ns?", render warned":""}`;
+      return Ww({
         kind: "noTerrain",
         code: "CORE-firstViewNoTerrain",
-        site: On,
+        site: Jw,
         fatal: !1,
-        message: uN,
-        details: VN
+        message: Es,
+        details: cs
       })
     }
 
-    function xe(NN, nN, eN, tN, ON) {
-      const VN = {
-          ...Qe(NN, eN.cause, tN, ON),
-          waitedMs: String(Math.round(nN.waitedMs)),
-          visibleMs: String(Math.round(nN.visibleMs)),
-          drawnMs: String(Math.round(nN.drawnMs)),
-          frames: String(nN.frames),
-          renderPending: String(eN.renderPending),
-          viewWait: null === eN.wait ? "none" : eN.wait.slice(0, 6).join(",")
+    function vG(ss, ws, Gs, us, ns) {
+      const cs = {
+          ...LG(ss, Gs.cause, us, ns),
+          waitedMs: String(Math.round(ws.waitedMs)),
+          visibleMs: String(Math.round(ws.visibleMs)),
+          drawnMs: String(Math.round(ws.drawnMs)),
+          frames: String(ws.frames),
+          renderPending: String(Gs.renderPending),
+          viewWait: null === Gs.wait ? "none" : Gs.wait.slice(0, 6).join(",")
         },
-        uN = (0, ZN.j)(nN, eN);
-      return Sn({
+        Es = (0, Fs.k)(ws, Gs);
+      return Ww({
         kind: "viewUnshown",
         code: "CORE-firstViewUnshown",
-        site: On,
+        site: Jw,
         fatal: !1,
-        message: uN,
-        details: VN
+        message: Es,
+        details: cs
       })
     }
 
-    function ae(NN, nN, eN, tN) {
-      var ON, VN;
-      const uN = {
-          game: NN,
-          step: nN.step,
-          end: nN.end,
-          matchmaking: String(eN.matchmaking),
-          pack: String(eN.pack),
-          videoAd: eN.videoAd,
-          stepVisibleMs: String(Math.round(nN.stepVisibleMs)),
-          visibleMs: String(Math.round(nN.visibleMs)),
-          stepWaitedMs: String(Math.round(nN.stepWaitedMs)),
-          waitedMs: String(Math.round(nN.waitedMs)),
-          hides: String(nN.hides),
-          seenMs: String(Math.round(nN.seenMs)),
-          rafs: String(nN.rafs),
-          timers: String(nN.timers),
-          timerGapMs: String(Math.round(nN.timerGapMs)),
-          gpu: null !== (ON = null === (VN = (0, YN.r)()) || void 0 === VN ? void 0 : VN.renderer) && void 0 !== ON ? ON : "",
-          browser: (0, BN.q)(),
-          wasmBuild: tN.wasm,
-          clientVersion: tN.client
+    function YG(ss, ws, Gs, us) {
+      var ns, cs;
+      const Es = {
+          game: ss,
+          step: ws.step,
+          end: ws.end,
+          matchmaking: String(Gs.matchmaking),
+          pack: String(Gs.pack),
+          videoAd: Gs.videoAd,
+          stepVisibleMs: String(Math.round(ws.stepVisibleMs)),
+          visibleMs: String(Math.round(ws.visibleMs)),
+          stepWaitedMs: String(Math.round(ws.stepWaitedMs)),
+          waitedMs: String(Math.round(ws.waitedMs)),
+          hides: String(ws.hides),
+          seenMs: String(Math.round(ws.seenMs)),
+          rafs: String(ws.rafs),
+          timers: String(ws.timers),
+          timerGapMs: String(Math.round(ws.timerGapMs)),
+          gpu: null !== (ns = null === (cs = (0, ms.w)()) || void 0 === cs ? void 0 : cs.renderer) && void 0 !== ns ? ns : "",
+          browser: (0, qs.t)(),
+          wasmBuild: us.wasm,
+          clientVersion: us.client
         },
-        KN = (0, bN.f)(nN, eN);
-      return Sn({
+        Ks = (0, zs.f)(ws, Gs);
+      return Ww({
         kind: "bootUnshown",
         code: "CORE-bootUnshown",
-        site: On,
+        site: Jw,
         fatal: !1,
-        message: KN,
-        details: uN
+        message: Ks,
+        details: Es
       })
     }
 
-    function Pe(NN, nN, eN, tN, ON) {
-      const VN = (0, hN.f)(),
-        uN = (0, hN.d)(NN, nN, eN, tN, VN),
-        KN = {
-          gpuModel: VN,
-          wasmBuild: ON.wasm,
-          clientVersion: ON.client
+    function aG(ss, ws, Gs, us, ns) {
+      const cs = (0, Ms.h)(),
+        Es = (0, Ms.d)(ss, ws, Gs, us, cs),
+        Ks = {
+          gpuModel: cs,
+          wasmBuild: ns.wasm,
+          clientVersion: ns.client
         };
-      return Sn({
+      return Ww({
         kind: "mainStall",
         code: "CORE-mainStall",
-        site: Vn,
+        site: Kw,
         fatal: !1,
-        message: uN,
-        details: KN
+        message: Es,
+        details: Ks
       })
     }
 
-    function Ee(NN, nN, eN) {
-      return Sn({
+    function fG(ss, ws, Gs) {
+      return Ww({
         kind: "recovered",
         code: "CORE-workerStartTimeout",
-        site: NN,
+        site: ss,
         fatal: !1,
-        message: `a ${NN} worker did not start`,
+        message: `a ${ss} worker did not start`,
         details: {
-          waitedMs: String(Math.round(nN)),
-          wasmBuild: eN.wasm,
-          clientVersion: eN.client
+          waitedMs: String(Math.round(ws)),
+          wasmBuild: Gs.wasm,
+          clientVersion: Gs.client
         }
       })
     }
 
-    function me(NN, nN, eN) {
-      return Sn({
+    function NG(ss, ws, Gs) {
+      return Ww({
         kind: "recovered",
         code: "CORE-replayFault",
-        site: NN,
+        site: ss,
         fatal: !1,
-        message: `the replay's ${NN} failed`,
+        message: `the replay's ${ss} failed`,
         details: {
-          wasmBuild: eN.wasm,
-          clientVersion: eN.client
+          wasmBuild: Gs.wasm,
+          clientVersion: Gs.client
         },
-        error: nN
+        error: ws
       })
     }
 
-    function We(NN, nN) {
-      const eN = {
-          wasmBuild: nN.wasm,
-          clientVersion: nN.client
+    function XG(ss, ws) {
+      const Gs = {
+          wasmBuild: ws.wasm,
+          clientVersion: ws.client
         },
-        tN = NN instanceof Error ? NN.message : String(NN);
-      return Sn({
+        us = ss instanceof Error ? ss.message : String(ss);
+      return Ww({
         kind: "recovered",
         code: "CORE-cameraDirector",
-        site: Kn,
+        site: bw,
         fatal: !1,
         message: "the scripted camera's director threw",
-        details: eN,
-        instance: tN,
-        error: NN
+        details: Gs,
+        instance: us,
+        error: ss
       })
     }
-    const ze = {
+    const AG = {
       lost: "render device was lost",
       frames_refused: "render device refused a frame",
       start_failed: "renderer couldn't start",
       pipeline_failed: "renderer's pipeline failed"
     };
 
-    function qe(NN) {
-      if (0 === NN) return "none";
-      const nN = [60, 600, 3600].find((nN => NN < nN));
-      return void 0 === nN ? "ge3600" : `lt${nN}`
+    function dG(ss) {
+      if (0 === ss) return "none";
+      const ws = [60, 600, 3600].find((ws => ss < ws));
+      return void 0 === ws ? "ge3600" : `lt${ws}`
     }
 
-    function Ae(NN, nN) {
-      return null === NN ? "unbound" : (0, RN.i)(nN - NN)
+    function iG(ss, ws) {
+      return null === ss ? "unbound" : (0, ls.g)(ws - ss)
     }
 
-    function Nt(NN, nN) {
-      let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : performance.now();
-      return [0 !== (NN & LN.O.RESTORE_UNHELD) ? "restore unheld" : "", 0 !== (NN & LN.O.LINKS_RUNNING) ? "links running" : "", `frames ${(0,jN.b)(qe(NN&LN.O.FRAMES))}`, `up ${(0,jN.b)(Ae(nN,eN))}`].filter(Boolean).join(", ")
+    function su(ss, ws) {
+      let Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : performance.now();
+      return [0 !== (ss & xs.W.RESTORE_UNHELD) ? "restore unheld" : "", 0 !== (ss & xs.W.LINKS_RUNNING) ? "links running" : "", `frames ${(0,ks.c)(dG(ss&xs.W.FRAMES))}`, `up ${(0,ks.c)(iG(ws,Gs))}`].filter(Boolean).join(", ")
     }
 
-    function nt(NN, nN, eN) {
-      const tN = "lost" === nN && void 0 !== eN ? ` (${eN})` : "";
-      return `the ${NN} ${ze[nN]}${tN}`
+    function wu(ss, ws, Gs) {
+      const us = "lost" === ws && void 0 !== Gs ? ` (${Gs})` : "";
+      return `the ${ss} ${AG[ws]}${us}`
     }
-    const et = {
+    const Gu = {
       adapter: null,
       boundAtMs: null,
       indirectHangs: null,
       restoresSkipped: null
     };
 
-    function tt(NN, nN, eN, tN) {
-      var ON;
+    function uu(ss, ws, Gs, us) {
+      var ns;
       let {
-        restoreLost: VN = !1,
-        adapterRemembered: uN = !1
-      } = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {}, KN = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : performance.now();
-      const HN = null === eN || void 0 === eN ? void 0 : eN.message,
-        FN = "pipeline_failed" === nN ? nN : eN instanceof iN.d ? "timeout" : (0, RN.o)("frames_refused" === nN, "string" === typeof HN ? HN : ""),
-        fN = null === tN.boundAtMs ? "unbound" : `up${(0,RN.f)(KN-tN.boundAtMs)}`,
-        rN = null === tN.adapter ? "no adapter" : (0, RN.m)(tN.adapter),
-        dN = `${!0===tN.indirectHangs?" ih":""}${!0===tN.restoresSkipped?" nr":""}${VN?" rl":""}${uN?" ar":""}`,
-        LN = `${FN} ${(0,iN.g)()?"hidden":"visible"} ${fN}${dN} ${rN}`;
-      if ("webgpu" !== NN || "lost" !== nN && "frames_refused" !== nN) return {
-        detail: LN,
+        restoreLost: cs = !1,
+        adapterRemembered: Es = !1
+      } = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {}, Ks = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : performance.now();
+      const bs = null === Gs || void 0 === Gs ? void 0 : Gs.message,
+        os = "pipeline_failed" === ws ? ws : Gs instanceof Ds.g ? "timeout" : (0, ls.n)("frames_refused" === ws, "string" === typeof bs ? bs : ""),
+        Zs = null === us.boundAtMs ? "unbound" : `up${(0,ls.f)(Ks-us.boundAtMs)}`,
+        Us = null === us.adapter ? "no adapter" : (0, ls.m)(us.adapter),
+        Ps = `${!0===us.indirectHangs?" ih":""}${!0===us.restoresSkipped?" nr":""}${cs?" rl":""}${Es?" ar":""}`,
+        xs = `${os} ${(0,Ds.h)()?"hidden":"visible"} ${Zs}${Ps} ${Us}`;
+      if ("webgpu" !== ss || "lost" !== ws && "frames_refused" !== ws) return {
+        detail: xs,
         count: void 0
       };
       return {
-        detail: LN,
+        detail: xs,
         count: {
           errorKind: "render_lost",
-          error: new Error(LN),
-          code: (0, RN.x)(FN, null !== (ON = tN.boundAtMs) && void 0 !== ON ? ON : KN, KN).code,
+          error: new Error(xs),
+          code: (0, ls.s)(os, null !== (ns = us.boundAtMs) && void 0 !== ns ? ns : Ks, Ks).code,
           fields: {
-            renderBackend: QN.e.webgpu
+            renderBackend: vs.e.webgpu
           }
         }
       }
     }
 
-    function Ot(NN, nN, eN) {
+    function nu(ss, ws, Gs) {
       const {
-        count: tN
-      } = tt("webgpu", NN, nN, eN);
-      void 0 !== tN && Qn(tN)
+        count: us
+      } = uu("webgpu", ss, ws, Gs);
+      void 0 !== us && pw(us)
     }
-    const Vt = {
+    const cu = {
       samples: null,
       sunShadows: null,
       renderDistance: null
     };
 
-    function ut(NN) {
-      var nN;
-      return null !== (nN = NN instanceof Error ? NN.reason : void 0) && void 0 !== nN ? nN : ""
+    function Eu(ss) {
+      var ws;
+      return null !== (ws = ss instanceof Error ? ss.reason : void 0) && void 0 !== ws ? ws : ""
     }
 
-    function Kt(NN, nN, tN) {
-      var ON, VN, uN, KN, HN;
+    function Ju(ss, ws, us) {
+      var ns, cs, Es, Ks, bs;
       let {
-        from: fN,
-        cause: rN = "lost",
-        restoreLost: dN = !1,
-        adapterRemembered: LN = !1,
-        error: TN,
-        context: hN = et,
-        session: YN = Vt
-      } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, gN = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : performance.now();
+        from: Zs,
+        cause: Us = "lost",
+        restoreLost: Ps = !1,
+        adapterRemembered: xs = !1,
+        error: Qs,
+        context: Ms = Gu,
+        session: ms = cu
+      } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, gs = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : performance.now();
       const {
-        detail: JN,
-        count: iN
-      } = tt(NN, rN, TN, hN, {
-        restoreLost: dN,
-        adapterRemembered: LN
-      }, gN), wN = {
-        reloadFrom: null !== fN && void 0 !== fN ? fN : "",
-        losses: String(nN),
-        cause: rN,
-        detail: JN,
-        vendor: null !== (ON = null === (VN = hN.adapter) || void 0 === VN ? void 0 : VN.vendor) && void 0 !== ON ? ON : "",
-        architecture: null !== (uN = null === (KN = hN.adapter) || void 0 === KN ? void 0 : KN.architecture) && void 0 !== uN ? uN : "",
-        indirectHangs: String(hN.indirectHangs),
-        restoresSkipped: String(hN.restoresSkipped),
-        restoreLost: String(dN),
-        adapterRemembered: String(LN),
-        lossReason: ut(TN),
-        samples: String(YN.samples),
-        sunShadows: String(YN.sunShadows),
-        renderDistance: String(YN.renderDistance),
-        gpuFamily: null !== (HN = (0, FN.h)()) && void 0 !== HN ? HN : "",
-        browser: (0, BN.q)(),
-        siteUsed: XN.siteUsed,
-        wasmBuild: tN.wasm,
-        clientVersion: tN.client
-      }, ZN = "webgpu" !== NN && void 0 !== fN ? function(NN, nN, eN, tN) {
-        return `: ${NN}, ${nN?"restore lost":"not restored"}, up ${(0,jN.b)(Ae(eN,tN))}`
-      }(fN, dN, hN.boundAtMs, gN) : "", bN = `${nt(NN,rN)}${ZN}`, GN = Sn({
+        detail: rs,
+        count: Ds
+      } = uu(ss, Us, Qs, Ms, {
+        restoreLost: Ps,
+        adapterRemembered: xs
+      }, gs), ys = {
+        reloadFrom: null !== Zs && void 0 !== Zs ? Zs : "",
+        losses: String(ws),
+        cause: Us,
+        detail: rs,
+        vendor: null !== (ns = null === (cs = Ms.adapter) || void 0 === cs ? void 0 : cs.vendor) && void 0 !== ns ? ns : "",
+        architecture: null !== (Es = null === (Ks = Ms.adapter) || void 0 === Ks ? void 0 : Ks.architecture) && void 0 !== Es ? Es : "",
+        indirectHangs: String(Ms.indirectHangs),
+        restoresSkipped: String(Ms.restoresSkipped),
+        restoreLost: String(Ps),
+        adapterRemembered: String(xs),
+        lossReason: Eu(Qs),
+        samples: String(ms.samples),
+        sunShadows: String(ms.sunShadows),
+        renderDistance: String(ms.renderDistance),
+        gpuFamily: null !== (bs = (0, os.f)()) && void 0 !== bs ? bs : "",
+        browser: (0, qs.t)(),
+        siteUsed: Cs.siteUsed,
+        wasmBuild: us.wasm,
+        clientVersion: us.client
+      }, Fs = "webgpu" !== ss && void 0 !== Zs ? function(ss, ws, Gs, us) {
+        return `: ${ss}, ${ws?"restore lost":"not restored"}, up ${(0,ks.c)(iG(Gs,us))}`
+      }(Zs, Ps, Ms.boundAtMs, gs) : "", zs = `${wu(ss,Us)}${Fs}`, Os = Ww({
         kind: "recovered",
         code: "CORE-renderLost",
-        site: qN,
+        site: sw,
         fatal: !1,
-        message: bN,
-        details: wN,
-        error: TN,
-        countAs: iN
+        message: zs,
+        details: ys,
+        error: Qs,
+        countAs: Ds
       });
-      return Pn("ga", (async () => {
+      return aw("ga", (async () => {
         const {
-          logError: nN
-        } = await Promise.resolve().then((() => eN(5428))), tN = `${RN.b["webgpu"===NN?"WebGPU":"WebGL2"]}\n Error: ${JN}`;
-        nN("warning", tN), nN("error", tN)
-      })), GN
+          logError: ws
+        } = await Promise.resolve().then((() => Gs(5306))), us = `${ls.d["webgpu"===ss?"WebGPU":"WebGL2"]}\n Error: ${rs}`;
+        ws("warning", us), ws("error", us)
+      })), Os
     }
 
-    function Ht(NN, nN) {
-      var eN, tN;
-      const ON = null === NN.name ? "TEXTURE-sources" : null === NN.url ? "TEXTURE-nourl" : NN.error instanceof pN.b ? `TEXTURE-${NN.error.status}` : "TEXTURE-network",
-        VN = null === NN.name ? "terrain textures could not load" : `terrain texture ${NN.name} could not load`,
-        uN = {
-          texture: null !== (eN = NN.name) && void 0 !== eN ? eN : "",
-          url: null !== (tN = NN.url) && void 0 !== tN ? tN : "",
-          wasmBuild: nN.wasm,
-          clientVersion: nN.client
+    function Ku(ss, ws) {
+      var Gs, us;
+      const ns = null === ss.name ? "TEXTURE-sources" : null === ss.url ? "TEXTURE-nourl" : ss.error instanceof ts.b ? `TEXTURE-${ss.error.status}` : "TEXTURE-network",
+        cs = null === ss.name ? "terrain textures could not load" : `terrain texture ${ss.name} could not load`,
+        Es = {
+          texture: null !== (Gs = ss.name) && void 0 !== Gs ? Gs : "",
+          url: null !== (us = ss.url) && void 0 !== us ? us : "",
+          wasmBuild: ws.wasm,
+          clientVersion: ws.client
         };
-      return Sn({
+      return Ww({
         kind: "terrainTexture",
-        code: ON,
-        site: wN.N,
+        code: ns,
+        site: ys.D,
         fatal: !1,
-        message: VN,
-        details: uN,
-        error: NN.error
+        message: cs,
+        details: Es,
+        error: ss.error
       })
     }
-    const Ft = {
+    const ju = {
       previewAnimations: {
-        site: AN,
+        site: ww,
         prefix: "ANIMS",
         name: "the previews' animations"
       },
       builtInAnimations: {
-        site: nn,
+        site: uw,
         prefix: "BUILTIN",
         name: "the built-in animations"
       }
     };
 
-    function ft(NN, nN, eN, tN) {
+    function bu(ss, ws, Gs, us) {
       const {
-        site: ON,
-        prefix: VN,
-        name: uN
-      } = Ft[NN], {
-        stage: KN,
-        error: HN
-      } = eN;
-      return Sn({
-        kind: NN,
-        code: "decode" === KN ? null === HN ? `${VN}-decode` : `${VN}-trap` : HN instanceof CN.g ? `${VN}-${HN.status}` : `${VN}-network`,
-        site: ON,
+        site: ns,
+        prefix: cs,
+        name: Es
+      } = ju[ss], {
+        stage: Ks,
+        error: bs
+      } = Gs;
+      return Ww({
+        kind: ss,
+        code: "decode" === Ks ? null === bs ? `${cs}-decode` : `${cs}-trap` : bs instanceof Ts.d ? `${cs}-${bs.status}` : `${cs}-network`,
+        site: ns,
         fatal: !1,
-        message: "decode" === KN ? `${uN} did not decode` : `${uN} could not load`,
+        message: "decode" === Ks ? `${Es} did not decode` : `${Es} could not load`,
         details: {
-          url: nN,
-          wasmBuild: tN.wasm,
-          clientVersion: tN.client
+          url: ws,
+          wasmBuild: us.wasm,
+          clientVersion: us.client
         },
-        error: HN
+        error: bs
       })
     }
-    const rt = "staleBuild";
+    const ou = "staleBuild";
 
-    function dt(NN, nN, eN) {
-      const tN = {
-          failedSite: NN.site,
-          url: NN.url,
-          from: NN.from,
-          sameBuild: String(NN.from === nN),
-          reloadMs: String(Math.max(0, Date.now() - NN.at)),
-          wasmBuild: eN.wasm,
-          clientVersion: eN.client
+    function Zu(ss, ws, Gs) {
+      const us = {
+          failedSite: ss.site,
+          url: ss.url,
+          from: ss.from,
+          sameBuild: String(ss.from === ws),
+          reloadMs: String(Math.max(0, Date.now() - ss.at)),
+          wasmBuild: Gs.wasm,
+          clientVersion: Gs.client
         },
-        ON = `reloaded into a newer build after ${NN.site} failed to load: ${NN.error}`;
-      return Sn({
+        ns = `reloaded into a newer build after ${ss.site} failed to load: ${ss.error}`;
+      return Ww({
         kind: "staleBuild",
         code: "CORE-staleBuild",
-        site: rt,
+        site: ou,
         fatal: !1,
-        message: ON,
-        details: tN
+        message: ns,
+        details: us
       })
     }
   },
-  40071: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => KN,
-      h: () => ON,
-      i: () => uN,
-      l: () => HN
+  39945: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => Ks,
+      g: () => ns,
+      k: () => Es,
+      l: () => bs
     });
-    var tN = eN(7217);
-    const ON = 3e4,
-      VN = 900;
+    var us = Gs(7080);
+    const ns = 3e4,
+      cs = 900;
 
-    function uN(NN, nN) {
-      const eN = null === NN ? 0 : nN - NN;
-      return eN <= VN ? eN : 0
+    function Es(ss, ws) {
+      const Gs = null === ss ? 0 : ws - ss;
+      return Gs <= cs ? Gs : 0
     }
-    class KN {
-      constructor(NN) {
-        this.Yr = NN, this.waitedMs = 0, this.lastMs = null
+    class Ks {
+      constructor(ss) {
+        this.Qo = ss, this.waitedMs = 0, this.lastMs = null
       }
-      frame(NN, nN) {
-        return !!nN || (this.waitedMs += uN(this.lastMs, NN), this.lastMs = NN, !(this.waitedMs < ON) && (this.Yr(), !0))
+      frame(ss, ws) {
+        return !!ws || (this.waitedMs += Es(this.lastMs, ss), this.lastMs = ss, !(this.waitedMs < ns) && (this.Qo(), !0))
       }
     }
 
-    function HN(NN, nN) {
-      return 0 === (NN & tN.V.ChunkRequested) ? "no_chunk_request" : 0 === (NN & tN.V.ChunkStored) ? "chunk_not_stored" : 0 === (NN & tN.V.MeshLanded) ? "not_meshed" : null === nN ? "no_frame_drawn" : 0 === nN.terrainParts ? "no_terrain_parts" : nN.terrainCompiling > 0 ? "terrain_compiling" : nN.terrainOpaque + nN.terrainTransparent === 0 ? "terrain_not_drawn" : "view_incomplete"
+    function bs(ss, ws) {
+      return 0 === (ss & us.Z.ChunkRequested) ? "no_chunk_request" : 0 === (ss & us.Z.ChunkStored) ? "chunk_not_stored" : 0 === (ss & us.Z.MeshLanded) ? "not_meshed" : null === ws ? "no_frame_drawn" : 0 === ws.terrainParts ? "no_terrain_parts" : ws.terrainCompiling > 0 ? "terrain_compiling" : ws.terrainOpaque + ws.terrainTransparent === 0 ? "terrain_not_drawn" : "view_incomplete"
     }
   },
-  40066: (NN, nN, eN) => {
-    eN.d(nN, {
-      b: () => HN,
-      e: () => uN,
-      i: () => rN,
-      j: () => fN,
-      k: () => FN
+  39939: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => bs,
+      g: () => Es,
+      j: () => Us,
+      k: () => Zs,
+      o: () => os
     });
-    var tN = eN(880),
-      ON = eN(40071);
-    const VN = ["view", "startup", "skipped"];
+    var us = Gs(824),
+      ns = Gs(39945);
+    const cs = ["view", "startup", "skipped"];
 
-    function uN(NN) {
-      let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : NN;
-      return 0 === NN.clientWidth || 0 === NN.clientHeight || 0 === nN.width || 0 === nN.height
+    function Es(ss) {
+      let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ss;
+      return 0 === ss.clientWidth || 0 === ss.clientHeight || 0 === ws.width || 0 === ws.height
     }
 
-    function KN(NN) {
-      if (null === NN) return "none";
-      const [nN, eN, tN, ON] = NN, VN = [
-        ["link", nN],
-        ["terrain", eN],
-        ["held", tN],
-        ["other", ON]
+    function Ks(ss) {
+      if (null === ss) return "none";
+      const [ws, Gs, us, ns] = ss, cs = [
+        ["link", ws],
+        ["terrain", Gs],
+        ["held", us],
+        ["other", ns]
       ];
-      let uN = "none",
-        KN = 0;
-      for (const [HN, FN] of VN) FN > KN && (uN = HN, KN = FN);
-      return uN
+      let Es = "none",
+        Ks = 0;
+      for (const [bs, os] of cs) os > Ks && (Es = bs, Ks = os);
+      return Es
     }
-    class HN {
-      constructor(NN) {
-        this.gap = NN, this.chunkAtMs = null, this.lastFrameMs = null, this.drawnMs = 0, this.frames = 0, this.visibleFromMs = null, this.undrawn = {
+    class bs {
+      constructor(ss) {
+        this.gap = ss, this.chunkAtMs = null, this.lastFrameMs = null, this.drawnMs = 0, this.frames = 0, this.visibleFromMs = null, this.undrawn = {
           view: 0,
           startup: 0,
           skipped: 0
@@ -2448,159 +2448,159 @@ export const modules = {
       get open() {
         return null !== this.chunkAtMs && !this.over
       }
-      playerChunk(NN, nN) {
-        null !== this.chunkAtMs || this.over || (this.chunkAtMs = NN, nN || this.pageShown(NN))
+      playerChunk(ss, ws) {
+        null !== this.chunkAtMs || this.over || (this.chunkAtMs = ss, ws || this.pageShown(ss))
       }
-      pageShown(NN) {
-        this.open && null === this.visibleFromMs && (this.visibleFromMs = NN, this.gap.restart(NN))
+      pageShown(ss) {
+        this.open && null === this.visibleFromMs && (this.visibleFromMs = ss, this.gap.restart(ss))
       }
-      animationFrame(NN, nN, eN) {
-        !this.open || null === this.visibleFromMs || NN <= this.visibleFromMs || (this.gap.animationFrame(), "paced" === nN ? this.gap.paced() : "skipped" === nN ? this.undrawn.skipped++ : "none" === nN && this.undrawn[eN ? "startup" : "view"]++)
+      animationFrame(ss, ws, Gs) {
+        !this.open || null === this.visibleFromMs || ss <= this.visibleFromMs || (this.gap.animationFrame(), "paced" === ws ? this.gap.paced() : "skipped" === ws ? this.undrawn.skipped++ : "none" === ws && this.undrawn[Gs ? "startup" : "view"]++)
       }
-      frame(NN) {
-        this.open && (this.drawnMs += (0, ON.i)(this.lastFrameMs, NN), this.lastFrameMs = NN, this.frames++)
+      frame(ss) {
+        this.open && (this.drawnMs += (0, ns.k)(this.lastFrameMs, ss), this.lastFrameMs = ss, this.frames++)
       }
       shown() {
         this.over = !0, this.gap.stop()
       }
-      end(NN, nN) {
+      end(ss, ws) {
         if (null === this.chunkAtMs || this.over) return null;
         this.over = !0;
-        const eN = null === this.visibleFromMs ? null : this.gap.words(!1, nN);
+        const Gs = null === this.visibleFromMs ? null : this.gap.words(!1, ws);
         return this.gap.stop(), {
-          end: NN,
-          waitedMs: Math.max(nN - this.chunkAtMs, 0),
-          visibleMs: null === this.visibleFromMs ? 0 : Math.max(nN - this.visibleFromMs, 0),
+          end: ss,
+          waitedMs: Math.max(ws - this.chunkAtMs, 0),
+          visibleMs: null === this.visibleFromMs ? 0 : Math.max(ws - this.visibleFromMs, 0),
           drawnMs: this.drawnMs,
           frames: this.frames,
           undrawn: {
             ...this.undrawn
           },
-          page: eN
+          page: Gs
         }
       }
     }
 
-    function FN(NN) {
-      return NN < 5e3 ? "brief" : NN < 15e3 ? "short" : NN < 6e4 ? "long" : "very_long"
+    function os(ss) {
+      return ss < 5e3 ? "brief" : ss < 15e3 ? "short" : ss < 6e4 ? "long" : "very_long"
     }
 
-    function fN(NN, nN) {
-      var eN, tN;
-      const ON = [...null === NN.page ? [] : NN.page.split(" "), ...VN.filter((nN => NN.undrawn[nN] > 0)).map((NN => `undrawn:${NN}`)), ...nN.canvasEmpty ? ["canvas:empty"] : []];
-      return rN([
-        ["", `first view unshown, ${nN.cause}, ended ${NN.end}`],
-        [", ", 0 === NN.visibleMs ? "visible none" : `visible ${FN(NN.visibleMs)}`],
-        [", ", 0 === NN.frames ? "no frames" : `drew ${FN(NN.drawnMs)}`], ...ON.map(((NN, nN) => [0 === nN ? ", " : " ", NN])), [", ", `waited ${FN(NN.waitedMs)}`],
-        [", ", nN.bound ? "bound" : "unbound"], ...nN.preload ? [
+    function Zs(ss, ws) {
+      var Gs, us;
+      const ns = [...null === ss.page ? [] : ss.page.split(" "), ...cs.filter((ws => ss.undrawn[ws] > 0)).map((ss => `undrawn:${ss}`)), ...ws.canvasEmpty ? ["canvas:empty"] : []];
+      return Us([
+        ["", `first view unshown, ${ws.cause}, ended ${ss.end}`],
+        [", ", 0 === ss.visibleMs ? "visible none" : `visible ${os(ss.visibleMs)}`],
+        [", ", 0 === ss.frames ? "no frames" : `drew ${os(ss.drawnMs)}`], ...ns.map(((ss, ws) => [0 === ws ? ", " : " ", ss])), [", ", `waited ${os(ss.waitedMs)}`],
+        [", ", ws.bound ? "bound" : "unbound"], ...ws.preload ? [
           [", ", "preload"]
         ] : [],
-        [", ", nN.startupLoaded ? "startup in" : "startup out"],
-        [", ", nN.renderPending > 0 ? "render pending" : "render resolved"],
-        [", ", `lacked ${KN(nN.wait)}${(null!==(eN=null===(tN=nN.wait)||void 0===tN?void 0:tN[4])&&void 0!==eN?eN:0)>0?" gapped":""}`]
+        [", ", ws.startupLoaded ? "startup in" : "startup out"],
+        [", ", ws.renderPending > 0 ? "render pending" : "render resolved"],
+        [", ", `lacked ${Ks(ws.wait)}${(null!==(Gs=null===(us=ws.wait)||void 0===us?void 0:us[4])&&void 0!==Gs?Gs:0)>0?" gapped":""}`]
       ])
     }
 
-    function rN(NN) {
-      let nN = "";
-      for (const [eN, ON] of NN) {
-        const NN = nN + eN + ON;
-        if (NN.length > tN._) break;
-        nN = NN
+    function Us(ss) {
+      let ws = "";
+      for (const [Gs, ns] of ss) {
+        const ss = ws + Gs + ns;
+        if (ss.length > us.Y) break;
+        ws = ss
       }
-      return nN
+      return ws
     }
   },
-  40084: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => tN,
-      e: () => hN,
-      i: () => jN,
-      j: () => TN,
-      n: () => dN,
-      o: () => LN,
-      s: () => fN,
-      v: () => rN,
-      x: () => BN
+  39956: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => us,
+      g: () => Ms,
+      h: () => ks,
+      j: () => Qs,
+      m: () => Ps,
+      q: () => xs,
+      r: () => Zs,
+      u: () => Us,
+      y: () => qs
     });
-    class tN extends Error {
-      constructor(NN) {
-        super(`the join's code did not load: ${NN instanceof Error?NN.message:String(NN)}`, {
-          cause: NN
-        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === NN || void 0 === NN ? void 0 : NN.request
+    class us extends Error {
+      constructor(ss) {
+        super(`the join's code did not load: ${ss instanceof Error?ss.message:String(ss)}`, {
+          cause: ss
+        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === ss || void 0 === ss ? void 0 : ss.request
       }
     }
-    let ON = null,
-      VN = null,
-      uN = null;
-    const KN = [];
-    let HN = null;
+    let ns = null,
+      cs = null,
+      Es = null;
+    const Ks = [];
+    let bs = null;
 
-    function FN(NN, nN) {
+    function os(ss, ws) {
       try {
-        NN(nN)
-      } catch (eN) {
-        console.error("[bloxd-wasm-client] the game chunk's listener failed", eN)
+        ss(ws)
+      } catch (Gs) {
+        console.error("[bloxd-wasm-client] the game chunk's listener failed", Gs)
       }
     }
 
-    function fN() {
-      return HN
+    function Zs() {
+      return bs
     }
 
-    function rN(NN) {
-      KN.push(NN), null !== HN && FN(NN, HN)
+    function Us(ss) {
+      Ks.push(ss), null !== bs && os(ss, bs)
     }
 
-    function dN(NN) {
-      return ON ??= Promise.all([eN.e(94), eN.e(127), eN.e(97), eN.e(180), eN.e(101), eN.e(251), eN.e(289), eN.e(280), eN.e(125), eN.e(105), eN.e(104), eN.e(146), eN.e(346), eN.e(275), eN.e(347), eN.e(250), eN.e(55), eN.e(188), eN.e(118), eN.e(232), eN.e(147), eN.e(348), eN.e(78)]).then((() => eN(46594))).then((nN => {
-        nN.loadAudio(NN), HN = nN;
-        for (const NN of KN) FN(NN, nN);
-        return nN
-      })).catch((NN => {
-        throw ON = null, NN
-      })), ON
+    function Ps(ss) {
+      return ns ??= Promise.all([Gs.e(94), Gs.e(127), Gs.e(97), Gs.e(180), Gs.e(101), Gs.e(251), Gs.e(289), Gs.e(280), Gs.e(125), Gs.e(105), Gs.e(104), Gs.e(146), Gs.e(346), Gs.e(275), Gs.e(347), Gs.e(250), Gs.e(55), Gs.e(188), Gs.e(118), Gs.e(232), Gs.e(147), Gs.e(348), Gs.e(78)]).then((() => Gs(46319))).then((ws => {
+        ws.loadAudio(ss), bs = ws;
+        for (const ss of Ks) os(ss, ws);
+        return ws
+      })).catch((ss => {
+        throw ns = null, ss
+      })), ns
     }
-    async function LN(NN, nN) {
+    async function xs(ss, ws) {
       try {
-        const eN = await dN(NN);
-        await eN.loadClientGame(nN)
-      } catch (eN) {
-        throw new tN(eN)
+        const Gs = await Ps(ss);
+        await Gs.loadClientGame(ws)
+      } catch (Gs) {
+        throw new us(Gs)
       }
     }
 
-    function BN(NN, nN) {
-      VN = {
-        running: NN,
-        shell: nN
+    function qs(ss, ws) {
+      cs = {
+        running: ss,
+        shell: ws
       }
     }
 
-    function jN() {
-      return uN
+    function ks() {
+      return Es
     }
-    async function TN(NN) {
-      const nN = VN;
-      if ((null === nN || void 0 === nN ? void 0 : nN.running) !== NN) throw new Error("the core's session has ended");
-      const eN = await dN(nN.shell.audio).catch((NN => {
-        throw new tN(NN)
+    async function Qs(ss) {
+      const ws = cs;
+      if ((null === ws || void 0 === ws ? void 0 : ws.running) !== ss) throw new Error("the core's session has ended");
+      const Gs = await Ps(ws.shell.audio).catch((ss => {
+        throw new us(ss)
       }));
-      if (null !== uN) return uN;
-      if (VN !== nN || NN.isStopped) throw new Error("the core stopped while the game code loaded");
-      if (uN = eN.startGameHost(NN, nN.shell), null === uN) throw new Error("the core's shared tables didn't read, so the game can't start");
-      return uN
+      if (null !== Es) return Es;
+      if (cs !== ws || ss.isStopped) throw new Error("the core stopped while the game code loaded");
+      if (Es = Gs.startGameHost(ss, ws.shell), null === Es) throw new Error("the core's shared tables didn't read, so the game can't start");
+      return Es
     }
 
-    function hN() {
-      null !== uN && (null !== HN ? HN.endGameHost(uN) : uN.closeGame()), uN = null, VN = null
+    function Ms() {
+      null !== Es && (null !== bs ? bs.endGameHost(Es) : Es.closeGame()), Es = null, cs = null
     }
   },
-  39935: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => tN
+  39798: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => us
     });
-    const tN = {
+    const us = {
       extensions: ["ANGLE_instanced_arrays", "OES_vertex_array_object", "OES_element_index_uint", "OES_standard_derivatives"],
       limits: {
         MAX_VERTEX_ATTRIBS: 16,
@@ -2613,274 +2613,274 @@ export const modules = {
       vertexHighFloatBits: 23
     }
   },
-  39948: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => tN,
-      e: () => uN,
-      f: () => ON,
-      i: () => VN
+  39813: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => us,
+      f: () => Es,
+      j: () => ns,
+      l: () => cs
     });
-    const tN = 1e4;
+    const us = 1e4;
 
-    function ON(NN) {
-      return NN instanceof Error && /GPU device creation failed: the WebGL[12]? context is lost/.test(NN.message)
+    function ns(ss) {
+      return ss instanceof Error && /GPU device creation failed: the WebGL[12]? context is lost/.test(ss.message)
     }
 
-    function VN(NN) {
-      return NN instanceof Error && /^\d+: (GPU device creation failed: the WebGL[12]? context is lost|no GPU adapter: the browser has no WebGL[12]? \(a new canvas has one\))/.test(NN.message)
+    function cs(ss) {
+      return ss instanceof Error && /^\d+: (GPU device creation failed: the WebGL[12]? context is lost|no GPU adapter: the browser has no WebGL[12]? \(a new canvas has one\))/.test(ss.message)
     }
-    class uN {
-      constructor(NN) {
-        var nN, eN;
-        this.lossSeen = !1, this.restoredSeen = !1, this.wake = null, this.target = void 0, this.onLost = NN => {
-          var nN;
-          NN.preventDefault(), this.lossSeen = !0, this.restoredSeen = !1, null === (nN = this.wake) || void 0 === nN || nN.call(this)
+    class Es {
+      constructor(ss) {
+        var ws, Gs;
+        this.lossSeen = !1, this.restoredSeen = !1, this.wake = null, this.target = void 0, this.onLost = ss => {
+          var ws;
+          ss.preventDefault(), this.lossSeen = !0, this.restoredSeen = !1, null === (ws = this.wake) || void 0 === ws || ws.call(this)
         }, this.onRestored = () => {
-          var NN;
-          this.restoredSeen = !0, null === (NN = this.wake) || void 0 === NN || NN.call(this)
+          var ss;
+          this.restoredSeen = !0, null === (ss = this.wake) || void 0 === ss || ss.call(this)
         };
-        const tN = NN;
-        this.target = "function" === typeof(null === tN || void 0 === tN ? void 0 : tN.addEventListener) && "function" === typeof tN.removeEventListener ? tN : null, null === (nN = this.target) || void 0 === nN || nN.addEventListener("webglcontextlost", this.onLost), null === (eN = this.target) || void 0 === eN || eN.addEventListener("webglcontextrestored", this.onRestored)
+        const us = ss;
+        this.target = "function" === typeof(null === us || void 0 === us ? void 0 : us.addEventListener) && "function" === typeof us.removeEventListener ? us : null, null === (ws = this.target) || void 0 === ws || ws.addEventListener("webglcontextlost", this.onLost), null === (Gs = this.target) || void 0 === Gs || Gs.addEventListener("webglcontextrestored", this.onRestored)
       }
       waitForRestore() {
         if (null === this.target) return Promise.resolve("no_loss_event");
-        const NN = Date.now();
-        return new Promise((nN => {
-          let eN = null;
-          const ON = NN => {
-              this.wake = null, null !== eN && clearTimeout(eN), nN(NN)
+        const ss = Date.now();
+        return new Promise((ws => {
+          let Gs = null;
+          const ns = ss => {
+              this.wake = null, null !== Gs && clearTimeout(Gs), ws(ss)
             },
-            VN = () => {
-              if (this.restoredSeen) return void ON("restored");
-              null !== eN && clearTimeout(eN);
-              const nN = Date.now() - NN,
-                uN = this.lossSeen ? tN : 1e3;
-              nN >= uN ? ON(this.lossSeen ? "not_restored" : "no_loss_event") : eN = setTimeout(VN, uN - nN)
+            cs = () => {
+              if (this.restoredSeen) return void ns("restored");
+              null !== Gs && clearTimeout(Gs);
+              const ws = Date.now() - ss,
+                Es = this.lossSeen ? us : 1e3;
+              ws >= Es ? ns(this.lossSeen ? "not_restored" : "no_loss_event") : Gs = setTimeout(cs, Es - ws)
             };
-          this.wake = VN, VN()
+          this.wake = cs, cs()
         }))
       }
       stop() {
-        var NN, nN;
-        this.wake = null, null === (NN = this.target) || void 0 === NN || NN.removeEventListener("webglcontextlost", this.onLost), null === (nN = this.target) || void 0 === nN || nN.removeEventListener("webglcontextrestored", this.onRestored)
+        var ss, ws;
+        this.wake = null, null === (ss = this.target) || void 0 === ss || ss.removeEventListener("webglcontextlost", this.onLost), null === (ws = this.target) || void 0 === ws || ws.removeEventListener("webglcontextrestored", this.onRestored)
       }
     }
   },
-  39959: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => fN,
-      h: () => HN,
-      j: () => FN,
-      n: () => rN,
-      r: () => LN,
-      u: () => dN
+  39827: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => Zs,
+      e: () => bs,
+      h: () => os,
+      l: () => Us,
+      o: () => xs,
+      r: () => Ps
     });
-    var tN = eN(935),
-      ON = eN(125);
-    const VN = 1,
-      uN = 2,
-      KN = 3,
-      HN = 4,
-      FN = 8,
-      fN = 16,
-      rN = 32;
+    var us = Gs(890),
+      ns = Gs(100);
+    const cs = 1,
+      Es = 2,
+      Ks = 3,
+      bs = 4,
+      os = 8,
+      Zs = 16,
+      Us = 32;
 
-    function dN(NN, nN) {
-      return 0 === nN ? NN : (null !== NN && void 0 !== NN ? NN : 0) | nN
+    function Ps(ss, ws) {
+      return 0 === ws ? ss : (null !== ss && void 0 !== ss ? ss : 0) | ws
     }
 
-    function LN(NN) {
-      var nN;
-      const eN = (0, ON.pageOperatingSystem)();
-      return null !== (nN = function(NN, nN, eN, tN) {
-        if ("android" === nN && !eN) return "flush" === tN ? "webgl" === NN ? VN : void 0 : "pause_compiles" !== tN || "webgl" !== NN && "webgpu" !== NN ? void 0 : uN
-      }(NN, eN, (0, ON.isMobileApp)(), tN.c.android_held_frames_v1)) && void 0 !== nN ? nN : function(NN, nN, eN) {
-        return "windows" !== nN || "webgl" !== NN && "webgpu" !== NN || "capped" !== eN ? void 0 : KN
-      }(NN, eN, tN.c.cpu_warm_links_v1)
+    function xs(ss) {
+      var ws;
+      const Gs = (0, ns.pageOperatingSystem)();
+      return null !== (ws = function(ss, ws, Gs, us) {
+        if ("android" === ws && !Gs) return "flush" === us ? "webgl" === ss ? cs : void 0 : "pause_compiles" !== us || "webgl" !== ss && "webgpu" !== ss ? void 0 : Es
+      }(ss, Gs, (0, ns.isMobileApp)(), us.b.android_held_frames_v1)) && void 0 !== ws ? ws : function(ss, ws, Gs) {
+        return "windows" !== ws || "webgl" !== ss && "webgpu" !== ss || "capped" !== Gs ? void 0 : Ks
+      }(ss, Gs, us.b.cpu_warm_links_v1)
     }
   },
-  40088: (NN, nN, eN) => {
-    eN.d(nN, {
-      b: () => FN,
-      d: () => VN,
-      f: () => uN,
-      i: () => ON,
-      l: () => LN,
-      o: () => fN,
-      q: () => HN,
-      s: () => dN,
-      v: () => rN,
-      z: () => KN
+  39965: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      B: () => Us,
+      C: () => Ks,
+      e: () => os,
+      h: () => cs,
+      l: () => Es,
+      o: () => ns,
+      s: () => xs,
+      u: () => Zs,
+      w: () => bs,
+      y: () => Ps
     });
-    var tN = eN(2267);
-    const ON = new Uint8Array([12]),
-      VN = 2e3,
-      uN = 257;
+    var us = Gs(2175);
+    const ns = new Uint8Array([12]),
+      cs = 2e3,
+      Es = 257;
 
-    function KN(NN) {
-      const nN = new Uint8Array(4);
-      return new DataView(nN.buffer).setUint32(0, NN, !0), nN
+    function Ks(ss) {
+      const ws = new Uint8Array(4);
+      return new DataView(ws.buffer).setUint32(0, ss, !0), ws
     }
-    class HN extends Error {
+    class bs extends Error {
       constructor() {
         super("the game was left while it reconnected"), this.name = "AbortError"
       }
     }
-    class FN extends Error {
-      constructor(NN, nN) {
-        let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          tN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
-          ON = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        super(NN), this.stage = nN, this.code = eN, this.serverText = tN, this.socketOpened = ON, this.name = "JoinError"
+    class os extends Error {
+      constructor(ss, ws) {
+        let Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          us = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
+          ns = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        super(ss), this.stage = ws, this.code = Gs, this.serverText = us, this.socketOpened = ns, this.name = "JoinError"
       }
     }
-    class fN extends Error {
-      constructor(NN) {
-        super(NN), this.final = !0, this.name = "ResumeRefusedError"
+    class Zs extends Error {
+      constructor(ss) {
+        super(ss), this.final = !0, this.name = "ResumeRefusedError"
       }
     }
-    class rN extends Error {
-      constructor(NN) {
-        super((0, tN.e)(NN), {
-          cause: NN
+    class Us extends Error {
+      constructor(ss) {
+        super((0, us.g)(ss), {
+          cause: ss
         }), this.name = "TrafficCheckError"
       }
     }
-    class dN extends Error {
-      constructor(NN, nN, eN) {
-        let tN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        super(NN, {
-          cause: eN
-        }), this.networkLost = nN, this.httpStatus = tN, this.name = "SeatRequestError"
+    class Ps extends Error {
+      constructor(ss, ws, Gs) {
+        let us = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        super(ss, {
+          cause: Gs
+        }), this.networkLost = ws, this.httpStatus = us, this.name = "SeatRequestError"
       }
     }
-    class LN extends Error {
-      constructor(NN, nN) {
-        let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        super(NN), this.code = nN, this.serverText = eN, this.name = "MatchmakeError"
+    class xs extends Error {
+      constructor(ss, ws) {
+        let Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        super(ss), this.code = ws, this.serverText = Gs, this.name = "MatchmakeError"
       }
     }
   },
-  40095: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => LN,
-      e: () => dN,
-      f: () => BN
+  39972: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => xs,
+      i: () => Ps,
+      k: () => qs
     });
-    var tN = eN(4543),
-      ON = eN(3216),
-      VN = eN(40104),
-      uN = eN(8963),
-      KN = eN(40110),
-      HN = eN(40088),
-      FN = eN(40116);
-    const fN = "seat reservation expired.",
-      rN = "early_leave";
+    var us = Gs(4428),
+      ns = Gs(3092),
+      cs = Gs(39975),
+      Es = Gs(8727),
+      Ks = Gs(39982),
+      bs = Gs(39965),
+      os = Gs(39991);
+    const Zs = "seat reservation expired.",
+      Us = "early_leave";
 
-    function dN(NN) {
-      if (NN instanceof uN.f) return "expected";
-      if (NN instanceof HN.s) return NN.networkLost ? "expected" : "unrecognised";
-      if (NN instanceof HN.b) {
-        if ("closed" === NN.stage && (0 === NN.code || (0, ON.d)(NN.code))) return "expected";
-        if ("roomError" === NN.stage && (NN.serverText === fN || NN.serverText === rN)) return "expected"
+    function Ps(ss) {
+      if (ss instanceof Es.f) return "expected";
+      if (ss instanceof bs.y) return ss.networkLost ? "expected" : "unrecognised";
+      if (ss instanceof bs.e) {
+        if ("closed" === ss.stage && (0 === ss.code || (0, ns.g)(ss.code))) return "expected";
+        if ("roomError" === ss.stage && (ss.serverText === Zs || ss.serverText === Us)) return "expected"
       }
-      return NN instanceof HN.b || NN instanceof HN.l ? null === (0, KN.i)(NN.code).name ? "unrecognised" : "known" : (0, tN.f)(NN) ? "expected" : NN instanceof HN.v || NN instanceof FN.e ? "known" : "unrecognised"
+      return ss instanceof bs.e || ss instanceof bs.s ? null === (0, Ks.d)(ss.code).name ? "unrecognised" : "known" : (0, us.g)(ss) ? "expected" : ss instanceof bs.B || ss instanceof os.c ? "known" : "unrecognised"
     }
 
-    function LN(NN) {
-      return NN instanceof uN.f ? "timedOut" : "expected" !== dN(NN) || (0, tN.f)(NN) || NN instanceof HN.b && 1001 === NN.code ? void 0 : "failed"
+    function xs(ss) {
+      return ss instanceof Es.f ? "timedOut" : "expected" !== Ps(ss) || (0, us.g)(ss) || ss instanceof bs.e && 1001 === ss.code ? void 0 : "failed"
     }
 
-    function BN(NN) {
-      return NN instanceof HN.b && "attach" !== NN.stage ? (0, VN.d)(NN, "closed" !== NN.stage || NN.socketOpened ? "socket" : "socket_unopened") : NN instanceof HN.s ? {
+    function qs(ss) {
+      return ss instanceof bs.e && "attach" !== ss.stage ? (0, cs.c)(ss, "closed" !== ss.stage || ss.socketOpened ? "socket" : "socket_unopened") : ss instanceof bs.y ? {
         at: "seat_lost",
-        code: NN.httpStatus
-      } : NN instanceof HN.l || NN instanceof uN.f ? (0, VN.d)(NN, NN instanceof uN.f ? NN.leg : "seat") : void 0
+        code: ss.httpStatus
+      } : ss instanceof bs.s || ss instanceof Es.f ? (0, cs.c)(ss, ss instanceof Es.f ? ss.leg : "seat") : void 0
     }
   },
-  40119: (NN, nN, eN) => {
-    eN.d(nN, {
-      b: () => fN,
-      e: () => dN,
-      i: () => rN
+  4e4: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => Zs,
+      d: () => Ps,
+      g: () => Us
     });
-    var tN = eN(40);
-    const ON = "wasmJoinWarm",
-      VN = 8,
-      uN = 64;
+    var us = Gs(41);
+    const ns = "wasmJoinWarm",
+      cs = 8,
+      Es = 64;
 
-    function KN(NN) {
-      return "number" === typeof NN && Number.isInteger(NN) && NN >= 0 && NN <= 4294967295
+    function Ks(ss) {
+      return "number" === typeof ss && Number.isInteger(ss) && ss >= 0 && ss <= 4294967295
     }
 
-    function HN(NN) {
-      if ("object" !== typeof NN || null === NN) return !1;
+    function bs(ss) {
+      if ("object" !== typeof ss || null === ss) return !1;
       const {
-        game: nN,
-        codes: eN
-      } = NN;
-      return "string" === typeof nN && "" !== nN && Array.isArray(eN) && eN.every(KN)
+        game: ws,
+        codes: Gs
+      } = ss;
+      return "string" === typeof ws && "" !== ws && Array.isArray(Gs) && Gs.every(Ks)
     }
 
-    function FN(NN) {
-      const nN = NN.getItem(ON);
-      return Array.isArray(nN) ? nN.filter(HN).slice(0, VN) : []
+    function os(ss) {
+      const ws = ss.getItem(ns);
+      return Array.isArray(ws) ? ws.filter(bs).slice(0, cs) : []
     }
 
-    function fN(NN) {
-      var nN;
-      const eN = FN(arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : tN.h),
-        ON = null === NN ? eN[0] : eN.find((nN => nN.game === NN));
-      return Uint32Array.from(null !== (nN = null === ON || void 0 === ON ? void 0 : ON.codes.slice(0, uN)) && void 0 !== nN ? nN : [])
+    function Zs(ss) {
+      var ws;
+      const Gs = os(arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : us.f),
+        ns = null === ss ? Gs[0] : Gs.find((ws => ws.game === ss));
+      return Uint32Array.from(null !== (ws = null === ns || void 0 === ns ? void 0 : ns.codes.slice(0, Es)) && void 0 !== ws ? ws : [])
     }
 
-    function rN() {
-      var NN, nN;
-      return null !== (NN = null === (nN = FN(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : tN.h)[0]) || void 0 === nN ? void 0 : nN.game) && void 0 !== NN ? NN : null
+    function Us() {
+      var ss, ws;
+      return null !== (ss = null === (ws = os(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : us.f)[0]) || void 0 === ws ? void 0 : ws.game) && void 0 !== ss ? ss : null
     }
 
-    function dN(NN, nN) {
-      let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : tN.h;
-      const HN = Array.from(nN).filter(KN).slice(0, uN);
-      if ("" === NN || 0 === HN.length) return;
-      const fN = FN(eN).filter((nN => nN.game !== NN));
-      eN.setItem(ON, [{
-        game: NN,
-        codes: HN
-      }, ...fN].slice(0, VN))
+    function Ps(ss, ws) {
+      let Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : us.f;
+      const bs = Array.from(ws).filter(Ks).slice(0, Es);
+      if ("" === ss || 0 === bs.length) return;
+      const Zs = os(Gs).filter((ws => ws.game !== ss));
+      Gs.setItem(ns, [{
+        game: ss,
+        codes: bs
+      }, ...Zs].slice(0, cs))
     }
   },
-  40136: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => HN,
-      h: () => FN,
-      l: () => LN,
-      m: () => rN
+  40011: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => bs,
+      f: () => os,
+      g: () => xs,
+      j: () => Us
     });
-    var tN = eN(3145),
-      ON = eN(7215),
-      VN = eN(40143),
-      uN = eN(40150),
-      KN = eN(39653);
-    const HN = 395,
-      FN = 2147483648,
-      fN = new Uint8Array(0);
-    class rN extends Error {
+    var us = Gs(3021),
+      ns = Gs(7073),
+      cs = Gs(40019),
+      Es = Gs(40022),
+      Ks = Gs(39503);
+    const bs = 395,
+      os = 2147483648,
+      Zs = new Uint8Array(0);
+    class Us extends Error {
       constructor() {
         super(...arguments), this.name = "ModelRingError"
       }
     }
-    class dN extends Error {
+    class Ps extends Error {
       constructor() {
         super(...arguments), this.name = "ModelPackRefusedError"
       }
     }
-    class LN {
-      constructor(NN, nN, eN) {
-        var tN, ON, uN, KN;
-        let HN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-        this.files = NN, this.build = nN, this.onFailure = eN, this.ready = [], this.pending = new Map, this.written = new Map, this.drawn = new Map, this.undrawn = new Set, this.jr = new Map, this.keptTotal = 0, this.refusedPack = new Map, this.startupLeft = void 0, this.fetchFile = void 0, this.onWritten = void 0, this.onTaken = void 0, this.onPackFileFailed = void 0, this.refreshes = 0, this.nextSeq = 1, this.fetchFile = null !== (tN = HN.fetchFile) && void 0 !== tN ? tN : NN => (0, VN.i)(NN), this.onWritten = null !== (ON = HN.onWritten) && void 0 !== ON ? ON : null, this.onTaken = null !== (uN = HN.onTaken) && void 0 !== uN ? uN : null, this.onPackFileFailed = null !== (KN = HN.onPackFileFailed) && void 0 !== KN ? KN : null, this.startupLeft = new Set(NN.startup);
-        for (const VN of NN.startup) this.request(VN)
+    class xs {
+      constructor(ss, ws, Gs) {
+        var us, ns, Es, Ks;
+        let bs = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+        this.files = ss, this.build = ws, this.onFailure = Gs, this.ready = [], this.pending = new Map, this.written = new Map, this.drawn = new Map, this.undrawn = new Set, this.Uo = new Map, this.keptTotal = 0, this.refusedPack = new Map, this.startupLeft = void 0, this.fetchFile = void 0, this.onWritten = void 0, this.onTaken = void 0, this.onPackFileFailed = void 0, this.refreshes = 0, this.nextSeq = 1, this.fetchFile = null !== (us = bs.fetchFile) && void 0 !== us ? us : ss => (0, cs.f)(ss), this.onWritten = null !== (ns = bs.onWritten) && void 0 !== ns ? ns : null, this.onTaken = null !== (Es = bs.onTaken) && void 0 !== Es ? Es : null, this.onPackFileFailed = null !== (Ks = bs.onPackFileFailed) && void 0 !== Ks ? Ks : null, this.startupLeft = new Set(ss.startup);
+        for (const cs of ss.startup) this.request(cs)
       }
       get startupDone() {
         return 0 === this.startupLeft.size
@@ -2900,714 +2900,714 @@ export const modules = {
       get keptBytes() {
         return this.keptTotal
       }
-      drawnUrl(NN) {
-        return this.drawn.get(NN)
+      drawnUrl(ss) {
+        return this.drawn.get(ss)
       }
-      request(NN) {
-        const nN = this.pending.get(NN);
-        if (!0 === (null === nN || void 0 === nN ? void 0 : nN.ask)) return;
-        const eN = this.cr(NN, !0);
-        eN.recheck = void 0 !== nN;
-        const tN = this.drawn.get(NN);
-        if (void 0 !== tN) return eN.held = !0, eN.recheck = !0, void this.fetch(NN, eN, tN);
-        this.fetchWanted(NN, eN)
+      request(ss) {
+        const ws = this.pending.get(ss);
+        if (!0 === (null === ws || void 0 === ws ? void 0 : ws.ask)) return;
+        const Gs = this.Io(ss, !0);
+        Gs.recheck = void 0 !== ws;
+        const us = this.drawn.get(ss);
+        if (void 0 !== us) return Gs.held = !0, Gs.recheck = !0, void this.fetch(ss, Gs, us);
+        this.fetchWanted(ss, Gs)
       }
       async refresh() {
-        const NN = ++this.refreshes,
-          nN = new Set;
-        for (const uN of [this.drawn.keys(), this.written.keys(), this.pending.keys(), this.undrawn.values()])
-          for (const NN of uN) 0 === (NN & VN.g) && nN.add(NN);
-        const eN = [...nN];
-        let tN;
+        const ss = ++this.refreshes,
+          ws = new Set;
+        for (const Es of [this.drawn.keys(), this.written.keys(), this.pending.keys(), this.undrawn.values()])
+          for (const ss of Es) 0 === (ss & cs.d) && ws.add(ss);
+        const Gs = [...ws];
+        let us;
         try {
-          tN = await Promise.all(eN.map((NN => this.wanted(NN))))
+          us = await Promise.all(Gs.map((ss => this.wanted(ss))))
         } catch {
           return null
         }
-        if (NN !== this.refreshes) return null;
-        const ON = {
+        if (ss !== this.refreshes) return null;
+        const ns = {
           resent: 0,
           refetched: 0,
-          delivered: eN.filter((NN => this.drawn.has(NN))).length
+          delivered: Gs.filter((ss => this.drawn.has(ss))).length
         };
-        return eN.forEach(((NN, nN) => {
+        return Gs.forEach(((ss, ws) => {
           const {
-            url: eN,
-            inPlaceOf: VN
-          } = tN[nN], uN = this.pending.get(NN);
-          if (void 0 !== uN) {
-            if (uN.held || void 0 === uN.url) return void(uN.recheck = !0);
-            if (uN.url === eN) return;
-            ON.refetched++;
-            const nN = this.cr(NN, uN.ask);
-            return nN.recheck = uN.recheck, void this.fetch(NN, nN, eN, VN)
+            url: Gs,
+            inPlaceOf: cs
+          } = us[ws], Es = this.pending.get(ss);
+          if (void 0 !== Es) {
+            if (Es.held || void 0 === Es.url) return void(Es.recheck = !0);
+            if (Es.url === Gs) return;
+            ns.refetched++;
+            const ws = this.Io(ss, Es.ask);
+            return ws.recheck = Es.recheck, void this.fetch(ss, ws, Gs, cs)
           }
-          const KN = this.written.get(NN);
-          void 0 === KN ? this.drawn.get(NN) !== (null !== eN && void 0 !== eN ? eN : void 0) && (ON.resent++, this.fetch(NN, this.cr(NN, !1), eN, VN)) : KN.url !== (null !== eN && void 0 !== eN ? eN : "") && (KN.attempt.recheck = !0)
-        })), ON
+          const Ks = this.written.get(ss);
+          void 0 === Ks ? this.drawn.get(ss) !== (null !== Gs && void 0 !== Gs ? Gs : void 0) && (ns.resent++, this.fetch(ss, this.Io(ss, !1), Gs, cs)) : Ks.url !== (null !== Gs && void 0 !== Gs ? Gs : "") && (Ks.attempt.recheck = !0)
+        })), ns
       }
-      taken(NN, nN) {
-        const eN = new Set,
-          tN = new Set;
-        for (const ON of Array.from(nN)) 0 === (ON & FN) ? eN.add(ON) : tN.add((ON & ~FN) >>> 0);
-        for (const [ON, VN] of this.written) VN.seq > NN || (this.written.delete(ON), eN.has(VN.seq) ? this.refusedFile(ON, VN) : this.takenFile(ON, VN, !VN.empty && !tN.has(VN.seq)))
+      taken(ss, ws) {
+        const Gs = new Set,
+          us = new Set;
+        for (const ns of Array.from(ws)) 0 === (ns & os) ? Gs.add(ns) : us.add((ns & ~os) >>> 0);
+        for (const [ns, cs] of this.written) cs.seq > ss || (this.written.delete(ns), Gs.has(cs.seq) ? this.refusedFile(ns, cs) : this.takenFile(ns, cs, !cs.empty && !us.has(cs.seq)))
       }
-      takenFile(NN, nN, eN) {
+      takenFile(ss, ws, Gs) {
         const {
-          attempt: tN
-        } = nN;
-        if (eN) {
-          var ON;
-          this.drawn.set(NN, nN.url), this.undrawn.delete(NN), void 0 !== tN.inPlaceOf ? this.refusedPack.set(NN, tN.inPlaceOf) : tN.held || this.refusedPack.delete(NN), null === (ON = this.onTaken) || void 0 === ON || ON.call(this, NN, !0);
-          const eN = this.pending.get(NN);
-          if (!0 === (null === eN || void 0 === eN ? void 0 : eN.held) && eN.url !== nN.url) {
-            const eN = this.cr(NN, !0);
-            eN.held = !0, eN.recheck = !0, this.fetch(NN, eN, nN.url)
+          attempt: us
+        } = ws;
+        if (Gs) {
+          var ns;
+          this.drawn.set(ss, ws.url), this.undrawn.delete(ss), void 0 !== us.inPlaceOf ? this.refusedPack.set(ss, us.inPlaceOf) : us.held || this.refusedPack.delete(ss), null === (ns = this.onTaken) || void 0 === ns || ns.call(this, ss, !0);
+          const Gs = this.pending.get(ss);
+          if (!0 === (null === Gs || void 0 === Gs ? void 0 : Gs.held) && Gs.url !== ws.url) {
+            const Gs = this.Io(ss, !0);
+            Gs.held = !0, Gs.recheck = !0, this.fetch(ss, Gs, ws.url)
           }
         } else {
-          var VN;
-          this.drawn.has(NN) || this.undrawn.add(NN), null === (VN = this.onTaken) || void 0 === VN || VN.call(this, NN, !1)
+          var cs;
+          this.drawn.has(ss) || this.undrawn.add(ss), null === (cs = this.onTaken) || void 0 === cs || cs.call(this, ss, !1)
         }
-        tN.recheck && this.resendIfChanged(NN)
+        us.recheck && this.resendIfChanged(ss)
       }
-      refusedFile(NN, nN) {
-        var eN, tN;
-        if (null === (eN = this.onTaken) || void 0 === eN || eN.call(this, NN, !1), this.refusedPack.set(NN, nN.url), this.pending.has(NN)) return void(null === (tN = this.onPackFileFailed) || void 0 === tN || tN.call(this, NN, BN(nN.url)));
-        const ON = this.cr(NN, nN.attempt.ask);
-        ON.recheck = nN.attempt.recheck, this.afterRefusal(NN, ON, nN.url)
+      refusedFile(ss, ws) {
+        var Gs, us;
+        if (null === (Gs = this.onTaken) || void 0 === Gs || Gs.call(this, ss, !1), this.refusedPack.set(ss, ws.url), this.pending.has(ss)) return void(null === (us = this.onPackFileFailed) || void 0 === us || us.call(this, ss, qs(ws.url)));
+        const ns = this.Io(ss, ws.attempt.ask);
+        ns.recheck = ws.attempt.recheck, this.afterRefusal(ss, ns, ws.url)
       }
-      async afterRefusal(NN, nN, eN) {
-        var tN;
-        let ON;
+      async afterRefusal(ss, ws, Gs) {
+        var us;
+        let ns;
         try {
-          ON = await this.wanted(NN)
-        } catch (VN) {
-          return void(this.pending.get(NN) === nN && this.giveUp(NN, nN, eN, VN))
+          ns = await this.wanted(ss)
+        } catch (cs) {
+          return void(this.pending.get(ss) === ws && this.giveUp(ss, ws, Gs, cs))
         }
-        this.pending.get(NN) === nN && (ON.inPlaceOf !== eN ? nN.ask || (null !== (tN = ON.url) && void 0 !== tN ? tN : void 0) !== this.drawn.get(NN) ? this.fetch(NN, nN, ON.url, ON.inPlaceOf) : this.pending.delete(NN) : this.fallBack(NN, nN, eN, BN(eN)))
+        this.pending.get(ss) === ws && (ns.inPlaceOf !== Gs ? ws.ask || (null !== (us = ns.url) && void 0 !== us ? us : void 0) !== this.drawn.get(ss) ? this.fetch(ss, ws, ns.url, ns.inPlaceOf) : this.pending.delete(ss) : this.fallBack(ss, ws, Gs, qs(Gs)))
       }
-      cr(NN, nN) {
-        const eN = {
+      Io(ss, ws) {
+        const Gs = {
           url: void 0,
-          ask: nN,
+          ask: ws,
           held: !1,
           recheck: !1,
           inPlaceOf: void 0
         };
-        this.pending.set(NN, eN);
-        for (let tN = this.ready.length - 1; tN >= 0; tN--) this.ready[tN].file === NN && this.ready.splice(tN, 1);
-        return eN
+        this.pending.set(ss, Gs);
+        for (let us = this.ready.length - 1; us >= 0; us--) this.ready[us].file === ss && this.ready.splice(us, 1);
+        return Gs
       }
-      async wanted(NN) {
-        const nN = await this.files.url(NN);
-        return null !== nN && this.refusedPack.get(NN) === nN ? {
-          url: await this.files.shippedUrl(NN),
-          inPlaceOf: nN
+      async wanted(ss) {
+        const ws = await this.files.url(ss);
+        return null !== ws && this.refusedPack.get(ss) === ws ? {
+          url: await this.files.shippedUrl(ss),
+          inPlaceOf: ws
         } : {
-          url: nN,
+          url: ws,
           inPlaceOf: void 0
         }
       }
-      fetchWanted(NN, nN) {
-        const eN = this.files.url(NN);
-        eN instanceof Promise ? eN.then((eN => {
-          this.fetchFound(NN, nN, eN)
-        }), (eN => {
-          this.pending.get(NN) === nN && this.giveUp(NN, nN, "", eN)
-        })) : this.fetchFound(NN, nN, eN)
+      fetchWanted(ss, ws) {
+        const Gs = this.files.url(ss);
+        Gs instanceof Promise ? Gs.then((Gs => {
+          this.fetchFound(ss, ws, Gs)
+        }), (Gs => {
+          this.pending.get(ss) === ws && this.giveUp(ss, ws, "", Gs)
+        })) : this.fetchFound(ss, ws, Gs)
       }
-      fetchFound(NN, nN, eN) {
-        null !== eN && this.refusedPack.get(NN) === eN ? Promise.resolve(this.files.shippedUrl(NN)).then((tN => {
-          this.fetch(NN, nN, tN, eN)
-        }), (tN => {
-          this.pending.get(NN) === nN && this.giveUp(NN, nN, eN, tN)
-        })) : this.fetch(NN, nN, eN)
+      fetchFound(ss, ws, Gs) {
+        null !== Gs && this.refusedPack.get(ss) === Gs ? Promise.resolve(this.files.shippedUrl(ss)).then((us => {
+          this.fetch(ss, ws, us, Gs)
+        }), (us => {
+          this.pending.get(ss) === ws && this.giveUp(ss, ws, Gs, us)
+        })) : this.fetch(ss, ws, Gs)
       }
-      fetch(NN, nN, eN, tN) {
-        this.pending.get(NN) === nN && (nN.url = eN, nN.inPlaceOf = tN, null !== eN ? this.load(NN, nN, eN) : this.buildFile(NN, nN, "", fN))
+      fetch(ss, ws, Gs, us) {
+        this.pending.get(ss) === ws && (ws.url = Gs, ws.inPlaceOf = us, null !== Gs ? this.load(ss, ws, Gs) : this.buildFile(ss, ws, "", Zs))
       }
-      load(NN, nN, eN) {
-        const tN = this.jr.get(NN);
-        (null === tN || void 0 === tN ? void 0 : tN.url) !== eN ? this.fetchFile(eN).then((tN => {
-          var ON, VN;
-          this.pending.get(NN) === nN && (this.keptTotal += tN.byteLength - (null !== (ON = null === (VN = this.jr.get(NN)) || void 0 === VN ? void 0 : VN.glb.byteLength) && void 0 !== ON ? ON : 0), this.jr.set(NN, {
-            url: eN,
-            glb: tN
-          }), this.buildFile(NN, nN, eN, tN))
-        }), (tN => {
-          this.pending.get(NN) === nN && this.fallBack(NN, nN, eN, tN)
-        })) : this.buildFile(NN, nN, eN, tN.glb)
+      load(ss, ws, Gs) {
+        const us = this.Uo.get(ss);
+        (null === us || void 0 === us ? void 0 : us.url) !== Gs ? this.fetchFile(Gs).then((us => {
+          var ns, cs;
+          this.pending.get(ss) === ws && (this.keptTotal += us.byteLength - (null !== (ns = null === (cs = this.Uo.get(ss)) || void 0 === cs ? void 0 : cs.glb.byteLength) && void 0 !== ns ? ns : 0), this.Uo.set(ss, {
+            url: Gs,
+            glb: us
+          }), this.buildFile(ss, ws, Gs, us))
+        }), (us => {
+          this.pending.get(ss) === ws && this.fallBack(ss, ws, Gs, us)
+        })) : this.buildFile(ss, ws, Gs, us.glb)
       }
-      buildFile(NN, nN, eN, tN) {
-        let ON = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const uN = tN.byteLength > 0 && (0, VN.k)(eN) ? (NN | VN.e) >>> 0 : NN;
-        this.queueRecord(NN, nN, eN, tN, this.build(uN, tN), ON)
+      buildFile(ss, ws, Gs, us) {
+        let ns = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        const Es = us.byteLength > 0 && (0, cs.g)(Gs) ? (ss | cs.b) >>> 0 : ss;
+        this.queueRecord(ss, ws, Gs, us, this.build(Es, us), ns)
       }
-      queueRecord(NN, nN, eN, tN, VN, KN) {
-        VN.then((VN => {
-          if (this.pending.get(NN) !== nN) return;
-          if (ON.p + (0, ON.He)(VN.byteLength) > ON.Pc) return void this.ringRefused(NN, nN, eN, new rN(`${jN(eN)}'s record is ${VN.byteLength-uN.c} bytes, past the cmd ring's ${ON.Pc}`), KN);
-          const HN = {
-            file: NN,
-            url: eN,
-            payload: VN,
-            glb: tN,
-            attempt: nN
+      queueRecord(ss, ws, Gs, us, cs, Ks) {
+        cs.then((cs => {
+          if (this.pending.get(ss) !== ws) return;
+          if (ns.t + (0, ns.Ge)(cs.byteLength) > ns.Sc) return void this.ringRefused(ss, ws, Gs, new Us(`${ks(Gs)}'s record is ${cs.byteLength-Es.e} bytes, past the cmd ring's ${ns.Sc}`), Ks);
+          const bs = {
+            file: ss,
+            url: Gs,
+            payload: cs,
+            glb: us,
+            attempt: ws
           };
-          KN ? this.ready.unshift(HN) : this.ready.push(HN)
+          Ks ? this.ready.unshift(bs) : this.ready.push(bs)
         }))
       }
-      async fallBack(NN, nN, eN, tN) {
-        var ON;
-        let VN = null,
-          uN = tN;
+      async fallBack(ss, ws, Gs, us) {
+        var ns;
+        let cs = null,
+          Es = us;
         try {
-          VN = await this.files.shippedUrl(NN)
-        } catch (KN) {
-          uN = KN
+          cs = await this.files.shippedUrl(ss)
+        } catch (Ks) {
+          Es = Ks
         }
-        this.pending.get(NN) === nN && (null !== VN && VN !== eN ? (null === (ON = this.onPackFileFailed) || void 0 === ON || ON.call(this, NN, tN), nN.ask || this.drawn.get(NN) !== VN ? (nN.url = VN, nN.inPlaceOf = eN, this.load(NN, nN, VN)) : this.pending.delete(NN)) : this.giveUp(NN, nN, eN, uN))
+        this.pending.get(ss) === ws && (null !== cs && cs !== Gs ? (null === (ns = this.onPackFileFailed) || void 0 === ns || ns.call(this, ss, us), ws.ask || this.drawn.get(ss) !== cs ? (ws.url = cs, ws.inPlaceOf = Gs, this.load(ss, ws, cs)) : this.pending.delete(ss)) : this.giveUp(ss, ws, Gs, Es))
       }
-      ringRefused(NN, nN, eN, tN) {
-        let ON = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        (0, VN.k)(eN) ? this.fallBack(NN, nN, eN, tN): this.giveUp(NN, nN, eN, tN, ON)
+      ringRefused(ss, ws, Gs, us) {
+        let ns = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        (0, cs.g)(Gs) ? this.fallBack(ss, ws, Gs, us): this.giveUp(ss, ws, Gs, us, ns)
       }
-      giveUp(NN, nN, eN, ON) {
-        let VN = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+      giveUp(ss, ws, Gs, ns) {
+        let cs = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
         this.onFailure({
-          file: NN,
-          url: jN(eN),
-          error: ON,
-          startup: this.startupLeft.has(NN)
-        }), nN.ask || !this.drawn.has(NN) ? (0, tN.X)(ON) ? this.queueRecord(NN, nN, eN, fN, Promise.resolve((0, uN.i)(NN, (0, KN.o)(ON))), VN) : this.buildFile(NN, nN, eN, fN, VN) : this.pending.delete(NN)
+          file: ss,
+          url: ks(Gs),
+          error: ns,
+          startup: this.startupLeft.has(ss)
+        }), ws.ask || !this.drawn.has(ss) ? (0, us.O)(ns) ? this.queueRecord(ss, ws, Gs, Zs, Promise.resolve((0, Es.k)(ss, (0, Ks.k)(ns))), cs) : this.buildFile(ss, ws, Gs, Zs, cs) : this.pending.delete(ss)
       }
-      async resendIfChanged(NN) {
-        var nN;
-        if (0 !== (NN & VN.g)) return;
-        let eN;
+      async resendIfChanged(ss) {
+        var ws;
+        if (0 !== (ss & cs.d)) return;
+        let Gs;
         try {
-          eN = await this.wanted(NN)
+          Gs = await this.wanted(ss)
         } catch {
           return
-        }(null !== (nN = eN.url) && void 0 !== nN ? nN : void 0) === this.drawn.get(NN) || this.pending.has(NN) || this.written.has(NN) || this.fetch(NN, this.cr(NN, !1), eN.url, eN.inPlaceOf)
+        }(null !== (ws = Gs.url) && void 0 !== ws ? ws : void 0) === this.drawn.get(ss) || this.pending.has(ss) || this.written.has(ss) || this.fetch(ss, this.Io(ss, !1), Gs.url, Gs.inPlaceOf)
       }
-      drain(NN) {
-        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        if (null === NN) return;
-        let eN = 0,
-          tN = 0;
-        for (; tN < this.ready.length && eN < 262144;) {
-          const KN = this.ready[tN];
-          if (this.written.has(KN.file)) {
-            tN++;
+      drain(ss) {
+        let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        if (null === ss) return;
+        let Gs = 0,
+          us = 0;
+        for (; us < this.ready.length && Gs < 262144;) {
+          const Ks = this.ready[us];
+          if (this.written.has(Ks.file)) {
+            us++;
             continue
           }
-          const fN = this.nextSeq;
-          new DataView(KN.payload.buffer, KN.payload.byteOffset, KN.payload.byteLength).setUint32(uN.e, fN, !0);
-          const dN = KN.attempt.held && KN.glb.byteLength > 0 && this.drawn.get(KN.file) === KN.url;
-          if (NN(HN, dN ? 1 : 0, KN.payload)) {
-            if (this.nextSeq = fN >= FN - 1 ? 1 : fN + 1, this.ready.splice(tN, 1), eN += KN.payload.byteLength, this.pending.delete(KN.file), this.startupLeft.delete(KN.file), this.written.set(KN.file, {
-                seq: fN,
-                url: KN.url,
-                empty: 0 === KN.glb.byteLength,
-                attempt: KN.attempt
-              }), KN.glb.byteLength > 0) try {
-              var ON;
-              null === (ON = this.onWritten) || void 0 === ON || ON.call(this, KN.file, KN.glb)
-            } catch (VN) {
-              console.warn("ModelFeed: reading the file's images failed", VN)
+          const Zs = this.nextSeq;
+          new DataView(Ks.payload.buffer, Ks.payload.byteOffset, Ks.payload.byteLength).setUint32(Es.h, Zs, !0);
+          const Ps = Ks.attempt.held && Ks.glb.byteLength > 0 && this.drawn.get(Ks.file) === Ks.url;
+          if (ss(bs, Ps ? 1 : 0, Ks.payload)) {
+            if (this.nextSeq = Zs >= os - 1 ? 1 : Zs + 1, this.ready.splice(us, 1), Gs += Ks.payload.byteLength, this.pending.delete(Ks.file), this.startupLeft.delete(Ks.file), this.written.set(Ks.file, {
+                seq: Zs,
+                url: Ks.url,
+                empty: 0 === Ks.glb.byteLength,
+                attempt: Ks.attempt
+              }), Ks.glb.byteLength > 0) try {
+              var ns;
+              null === (ns = this.onWritten) || void 0 === ns || ns.call(this, Ks.file, Ks.glb)
+            } catch (cs) {
+              console.warn("ModelFeed: reading the file's images failed", cs)
             }
           } else {
-            if (null === nN || 0 === KN.glb.byteLength || nN(KN.payload.byteLength)) return;
-            this.ready.splice(tN, 1);
-            const NN = new rN(`${jN(KN.url)}'s record is ${KN.payload.byteLength-uN.c} bytes, more than the cmd ring can grow to take`);
-            this.ringRefused(KN.file, KN.attempt, KN.url, NN, !0)
+            if (null === ws || 0 === Ks.glb.byteLength || ws(Ks.payload.byteLength)) return;
+            this.ready.splice(us, 1);
+            const ss = new Us(`${ks(Ks.url)}'s record is ${Ks.payload.byteLength-Es.e} bytes, more than the cmd ring can grow to take`);
+            this.ringRefused(Ks.file, Ks.attempt, Ks.url, ss, !0)
           }
         }
       }
     }
 
-    function BN(NN) {
-      return new dN(`presentation refused ${jN(NN)}`)
+    function qs(ss) {
+      return new Ps(`presentation refused ${ks(ss)}`)
     }
 
-    function jN(NN) {
-      return NN.startsWith("data:") ? `${NN.slice(0,Math.min(Math.max(NN.indexOf(","),5),64))},...` : NN
+    function ks(ss) {
+      return ss.startsWith("data:") ? `${ss.slice(0,Math.min(Math.max(ss.indexOf(","),5),64))},...` : ss
     }
   },
-  40143: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => uN,
-      g: () => VN,
-      i: () => fN,
-      k: () => KN,
-      m: () => FN,
-      n: () => HN
+  40019: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => Es,
+      d: () => cs,
+      f: () => Zs,
+      g: () => Ks,
+      h: () => os,
+      i: () => bs
     });
-    var tN = eN(3145),
-      ON = eN(5676);
-    const VN = 2147483648,
-      uN = 1073741824;
+    var us = Gs(3021),
+      ns = Gs(5548);
+    const cs = 2147483648,
+      Es = 1073741824;
 
-    function KN(NN) {
-      return NN.startsWith("data:")
+    function Ks(ss) {
+      return ss.startsWith("data:")
     }
 
-    function HN(NN) {
+    function bs(ss) {
       let {
-        onTableFailed: nN,
-        packUrl: eN
+        onTableFailed: ws,
+        packUrl: Gs
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      const tN = FN();
-      tN.catch((NN => {
-        null === nN || void 0 === nN || nN(NN)
+      const us = os();
+      us.catch((ss => {
+        null === ws || void 0 === ws || ws(ss)
       }));
-      const ON = async nN => (await tN).fileUrl((nN & ~VN) >>> 0, NN);
+      const ns = async ws => (await us).fileUrl((ws & ~cs) >>> 0, ss);
       return {
         startup: [],
-        url: async NN => {
-          if (eN && 0 === (NN & VN)) {
-            const nN = await tN,
-              ON = nN.filePackName(NN),
-              VN = null === ON || "lifeform" === nN.fileSource(NN) ? null : eN(ON);
-            if (null !== VN) return VN
+        url: async ss => {
+          if (Gs && 0 === (ss & cs)) {
+            const ws = await us,
+              ns = ws.filePackName(ss),
+              cs = null === ns || "lifeform" === ws.fileSource(ss) ? null : Gs(ns);
+            if (null !== cs) return cs
           }
-          return ON(NN)
+          return ns(ss)
         },
-        shippedUrl: ON
+        shippedUrl: ns
       }
     }
 
-    function FN() {
-      return eN.e(55).then((() => eN(46601)))
+    function os() {
+      return Gs.e(55).then((() => Gs(46322)))
     }
-    async function fN(NN) {
-      let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-      return NN.startsWith("data:") ? (0, ON.b)(NN.slice(NN.indexOf(",") + 1), nN) : (0, tN.L)(NN, {
-        spare: nN
+    async function Zs(ss) {
+      let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+      return ss.startsWith("data:") ? (0, ns.c)(ss.slice(ss.indexOf(",") + 1), ws) : (0, us.D)(ss, {
+        spare: ws
       })
     }
   },
-  40150: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => HN,
-      e: () => FN,
-      g: () => BN,
-      i: () => dN,
-      l: () => rN,
-      m: () => LN
+  40022: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => bs,
+      h: () => os,
+      i: () => qs,
+      k: () => Ps,
+      m: () => Us,
+      n: () => xs
     });
-    const tN = 826427981,
-      ON = 1,
-      VN = 2,
-      uN = 44,
-      KN = 58,
-      HN = 8,
-      FN = 4;
+    const us = 826427981,
+      ns = 1,
+      cs = 2,
+      Es = 44,
+      Ks = 58,
+      bs = 8,
+      os = 4;
 
-    function fN(NN, nN, eN) {
-      const ON = (new TextEncoder).encode(eN),
-        VN = HN + 4 * (nN.length + 2),
-        uN = new Uint8Array(VN + (ON.byteLength + 3 & -4)),
-        KN = new DataView(uN.buffer);
-      return KN.setUint32(0, NN, !0), KN.setUint32(HN, tN, !0), nN.forEach(((NN, nN) => {
-        KN.setUint32(HN + 4 * (nN + 1), NN, !0)
-      })), KN.setUint32(VN - 4, ON.byteLength, !0), uN.set(ON, VN), uN
+    function Zs(ss, ws, Gs) {
+      const ns = (new TextEncoder).encode(Gs),
+        cs = bs + 4 * (ws.length + 2),
+        Es = new Uint8Array(cs + (ns.byteLength + 3 & -4)),
+        Ks = new DataView(Es.buffer);
+      return Ks.setUint32(0, ss, !0), Ks.setUint32(bs, us, !0), ws.forEach(((ss, ws) => {
+        Ks.setUint32(bs + 4 * (ws + 1), ss, !0)
+      })), Ks.setUint32(cs - 4, ns.byteLength, !0), Es.set(ns, cs), Es
     }
 
-    function rN(NN, nN) {
-      return fN(NN, [VN], nN)
+    function Us(ss, ws) {
+      return Zs(ss, [cs], ws)
     }
 
-    function dN(NN, nN) {
-      return fN(NN, [ON, KN], nN)
+    function Ps(ss, ws) {
+      return Zs(ss, [ns, Ks], ws)
     }
 
-    function LN(NN, nN) {
-      return fN(NN, [ON, uN], nN)
+    function xs(ss, ws) {
+      return Zs(ss, [ns, Es], ws)
     }
 
-    function BN(NN) {
-      const nN = HN;
-      if (NN.byteLength < nN + 12) return !1;
-      const eN = new DataView(NN.buffer, NN.byteOffset, NN.byteLength);
-      return eN.getUint32(nN, !0) === tN && eN.getUint32(nN + 4, !0) === ON && eN.getUint32(nN + 8, !0) === uN
+    function qs(ss) {
+      const ws = bs;
+      if (ss.byteLength < ws + 12) return !1;
+      const Gs = new DataView(ss.buffer, ss.byteOffset, ss.byteLength);
+      return Gs.getUint32(ws, !0) === us && Gs.getUint32(ws + 4, !0) === ns && Gs.getUint32(ws + 8, !0) === Es
     }
   },
-  39941: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => ON,
-      g: () => fN,
-      h: () => uN,
-      l: () => HN
+  39804: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => ns,
+      i: () => Zs,
+      m: () => Es,
+      o: () => bs
     });
-    var tN = eN(39653);
-    class ON extends Error {
-      constructor(NN, nN) {
-        let eN = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        super(`${NN}: the module trapped${eN?" in an earlier call":""}: ${String(nN)}`, {
-          cause: nN
-        }), this.site = NN, this.trap = nN, this.earlier = eN, this.name = "ModuleTrapError", nN instanceof Error && void 0 !== nN.stack && (this.stack = `${this.name}: ${this.message}\n${nN.stack}`)
+    var us = Gs(39503);
+    class ns extends Error {
+      constructor(ss, ws) {
+        let Gs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        super(`${ss}: the module trapped${Gs?" in an earlier call":""}: ${String(ws)}`, {
+          cause: ws
+        }), this.site = ss, this.trap = ws, this.earlier = Gs, this.name = "ModuleTrapError", ws instanceof Error && void 0 !== ws.stack && (this.stack = `${this.name}: ${this.message}\n${ws.stack}`)
       }
     }
-    const VN = new WeakMap;
+    const cs = new WeakMap;
 
-    function uN(NN) {
-      return VN.has(NN)
+    function Es(ss) {
+      return cs.has(ss)
     }
 
-    function KN(NN, nN) {
-      VN.has(NN) || VN.set(NN, nN)
+    function Ks(ss, ws) {
+      cs.has(ss) || cs.set(ss, ws)
     }
 
-    function HN(NN, nN) {
-      return !!(0, tN.k)(nN) && (KN(NN, nN), !0)
+    function bs(ss, ws) {
+      return !!(0, us.h)(ws) && (Ks(ss, ws), !0)
     }
-    const FN = [
-      ["error", NN => NN.error],
-      ["unhandledrejection", NN => NN.reason]
+    const os = [
+      ["error", ss => ss.error],
+      ["unhandledrejection", ss => ss.reason]
     ];
 
-    function fN(NN, nN, eN) {
-      let uN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "function" === typeof globalThis.addEventListener ? globalThis : null;
-      return VN.has(NN) ? Promise.reject(new ON(nN, VN.get(NN), !0)) : new Promise(((VN, HN) => {
-        const fN = eN => {
-            KN(NN, eN), LN(), HN(new ON(nN, eN))
+    function Zs(ss, ws, Gs) {
+      let Es = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "function" === typeof globalThis.addEventListener ? globalThis : null;
+      return cs.has(ss) ? Promise.reject(new ns(ws, cs.get(ss), !0)) : new Promise(((cs, bs) => {
+        const Zs = Gs => {
+            Ks(ss, Gs), xs(), bs(new ns(ws, Gs))
           },
-          rN = NN => {
-            NN instanceof WebAssembly.RuntimeError ? fN(NN) : (LN(), HN(NN))
+          Us = ss => {
+            ss instanceof WebAssembly.RuntimeError ? Zs(ss) : (xs(), bs(ss))
           },
-          dN = FN.map((NN => {
-            let [nN, eN] = NN;
-            return [nN, NN => {
-              const nN = eN(NN);
-              (0, tN.k)(nN) && fN(nN)
+          Ps = os.map((ss => {
+            let [ws, Gs] = ss;
+            return [ws, ss => {
+              const ws = Gs(ss);
+              (0, us.h)(ws) && Zs(ws)
             }]
           })),
-          LN = () => {
-            for (const [NN, nN] of dN) null === uN || void 0 === uN || uN.removeEventListener(NN, nN)
+          xs = () => {
+            for (const [ss, ws] of Ps) null === Es || void 0 === Es || Es.removeEventListener(ss, ws)
           };
-        for (const [NN, nN] of dN) null === uN || void 0 === uN || uN.addEventListener(NN, nN);
-        let BN;
+        for (const [ss, ws] of Ps) null === Es || void 0 === Es || Es.addEventListener(ss, ws);
+        let qs;
         try {
-          BN = eN()
-        } catch (jN) {
-          return void rN(jN)
+          qs = Gs()
+        } catch (ks) {
+          return void Us(ks)
         }
-        BN.then((NN => {
-          LN(), VN(NN)
-        }), rN)
+        qs.then((ss => {
+          xs(), cs(ss)
+        }), Us)
       }))
     }
   },
-  39922: (NN, nN, eN) => {
-    eN.d(nN, {
-      b: () => kN,
-      e: () => vN,
-      g: () => Nn,
-      j: () => zN,
-      k: () => pN,
-      l: () => SN,
-      o: () => MN,
-      q: () => lN,
-      t: () => aN,
-      v: () => un,
-      y: () => Vn,
-      A: () => WN,
-      B: () => UN,
-      F: () => EN,
-      G: () => Kn,
-      I: () => mN,
-      J: () => nn,
-      L: () => qN,
-      M: () => PN,
-      O: () => Hn
+  39781: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => Ls,
+      c: () => Rs,
+      f: () => Gw,
+      h: () => is,
+      l: () => ts,
+      p: () => Vs,
+      r: () => hs,
+      t: () => Ys,
+      v: () => fs,
+      y: () => jw,
+      B: () => Kw,
+      D: () => ds,
+      F: () => ps,
+      H: () => Xs,
+      I: () => bw,
+      K: () => As,
+      L: () => uw,
+      N: () => sw,
+      R: () => Ns,
+      V: () => ow
     });
-    var tN = eN(145),
-      ON = eN(21),
-      VN = eN(6082),
-      uN = eN(812),
-      KN = eN(1131),
-      HN = eN(1017),
-      FN = eN(40),
-      fN = eN(1091),
-      rN = eN(997),
-      dN = eN(39927),
-      LN = eN(39953),
-      BN = eN(39967),
-      jN = eN(39959),
-      TN = eN(935),
-      hN = eN(125),
-      RN = eN(39998);
-    const XN = 1,
-      YN = new Set(["intel_gen7_8", "intel_gen9"]),
-      gN = new Set(["intel_gen11", "intel_xe_lp", "other_intel"]),
-      JN = YN;
+    var us = Gs(129),
+      ns = Gs(22),
+      cs = Gs(5909),
+      Es = Gs(761),
+      Ks = Gs(1068),
+      bs = Gs(952),
+      os = Gs(41),
+      Zs = Gs(1025),
+      Us = Gs(943),
+      Ps = Gs(39790),
+      xs = Gs(39818),
+      qs = Gs(39848),
+      ks = Gs(39827),
+      Qs = Gs(890),
+      Ms = Gs(100),
+      ls = Gs(39876);
+    const Cs = 1,
+      ms = new Set(["intel_gen7_8", "intel_gen9"]),
+      gs = new Set(["intel_gen11", "intel_xe_lp", "other_intel"]),
+      rs = ms;
 
-    function iN(NN) {
-      return function(NN, nN, eN, tN) {
-        if ("webgl" !== NN || "windows" !== nN) return;
-        const ON = tN();
-        return null !== ON && (YN.has(ON) || gN.has(ON) && "capped" === eN) ? XN : void 0
-      }(NN.backend, (0, hN.pageOperatingSystem)(), TN.c.khr_warm_links_v1, (() => (0, RN.c)(NN)))
+    function Ds(ss) {
+      return function(ss, ws, Gs, us) {
+        if ("webgl" !== ss || "windows" !== ws) return;
+        const ns = us();
+        return null !== ns && (ms.has(ns) || gs.has(ns) && "capped" === Gs) ? Cs : void 0
+      }(ss.backend, (0, Ms.pageOperatingSystem)(), Qs.b.khr_warm_links_v1, (() => (0, ls.e)(ss)))
     }
 
-    function wN(NN) {
-      return function(NN, nN, eN) {
-        if ("android" === nN) return !1;
-        if ("webgl" !== NN || "windows" !== nN) return;
-        const tN = eN();
-        return (null === tN || !JN.has(tN)) && void 0
-      }(NN.backend, (0, hN.pageOperatingSystem)(), (() => (0, RN.c)(NN)))
+    function ys(ss) {
+      return function(ss, ws, Gs) {
+        if ("android" === ws) return !1;
+        if ("webgl" !== ss || "windows" !== ws) return;
+        const us = Gs();
+        return (null === us || !rs.has(us)) && void 0
+      }(ss.backend, (0, Ms.pageOperatingSystem)(), (() => (0, ls.e)(ss)))
     }
-    var ZN = eN(40003),
-      bN = (eN(40041), eN(40174)),
-      GN = eN(40021),
-      sN = eN(39961);
-    const cN = "wasmJoinBuild";
-    let oN = null,
-      yN = null,
-      CN = null;
+    var Fs = Gs(39882),
+      zs = (Gs(39922), Gs(40047)),
+      Os = Gs(39902),
+      Is = Gs(39832);
+    const es = "wasmJoinBuild";
+    let Bs = null,
+      Hs = null,
+      Ts = null;
 
-    function MN(NN) {
-      CN = NN
+    function hs(ss) {
+      Ts = ss
     }
-    let DN = !1;
+    let Ss = !1;
 
-    function pN() {
-      DN = !0
-    }
-
-    function vN() {
-      return DN
-    }
-    let IN = !1;
-
-    function SN() {
-      IN = !0
+    function ts() {
+      Ss = !0
     }
 
-    function kN() {
-      return IN
+    function Rs() {
+      return Ss
+    }
+    let Ws = !1;
+
+    function Vs() {
+      Ws = !0
     }
 
-    function UN() {
-      return CN
-    }
-    let QN = null;
-
-    function lN(NN) {
-      QN = NN, (0, HN.e)(NN), fN.e.noteOpened()
-    }
-    const xN = "wasmClientRenderLost";
-
-    function aN() {
-      FN.i.setItem(xN, !0)
+    function Ls() {
+      return Ws
     }
 
-    function PN() {
-      return !0 === FN.i.getItem(xN)
+    function ps() {
+      return Ts
+    }
+    let vs = null;
+
+    function Ys(ss) {
+      vs = ss, (0, bs.b)(ss), Zs.d.noteOpened()
+    }
+    const as = "wasmClientRenderLost";
+
+    function fs() {
+      os.h.setItem(as, !0)
     }
 
-    function EN() {
-      return QN
+    function Ns() {
+      return !0 === os.h.getItem(as)
     }
 
-    function mN() {
-      if (null === oN) {
-        FN.h.removeItem("wasmLastPick"), FN.h.removeItem("wasmGuessVerdict");
+    function Xs() {
+      return vs
+    }
+
+    function As() {
+      if (null === Bs) {
+        os.f.removeItem("wasmLastPick"), os.f.removeItem("wasmGuessVerdict");
         try {
           localStorage.removeItem("wasmClientMisdrawnGpu"), localStorage.removeItem("wasmClientGameGpu")
-        } catch {}(0, HN.m)(), oN = (0, rN.o)().then((() => (0, dN.D)(ZN.g))).then((NN => (fN.e.notePick(NN), null === NN || (0, dN.l)(NN) || (yN = bN.e[NN.backend], ON.d.followGameGpu("webgpu" === NN.backend ? NN.adapter : null), "webgpu" === NN.backend && (0, GN.d)()), NN)))
+        } catch {}(0, bs.k)(), Bs = (0, Us.o)().then((() => (0, Ps.G)(Fs.f))).then((ss => (Zs.d.notePick(ss), null === ss || (0, Ps.q)(ss) || (Hs = zs.e[ss.backend], ns.e.followGameGpu("webgpu" === ss.backend ? ss.adapter : null), "webgpu" === ss.backend && (0, Os.i)()), ss)))
       }
-      return oN
+      return Bs
     }
 
-    function WN() {
-      return yN
+    function ds() {
+      return Hs
     }
 
-    function zN(NN) {
-      return NN ? NN.load() : Promise.resolve().then((function() {
-        var NN = new Error("Cannot find module '@bloxd/wasm/client'");
-        throw NN.code = "MODULE_NOT_FOUND", NN
-      })).then((NN => NN.bloxdWasmClient))
+    function is(ss) {
+      return ss ? ss.load() : Promise.resolve().then((function() {
+        var ss = new Error("Cannot find module '@bloxd/wasm/client'");
+        throw ss.code = "MODULE_NOT_FOUND", ss
+      })).then((ss => ss.bloxdWasmClient))
     }
 
-    function qN(NN) {
-      FN.h.setItem(cN, NN)
+    function sw(ss) {
+      os.f.setItem(es, ss)
     }
 
-    function AN(NN, nN) {
-      const eN = FN.h.getItem(cN);
-      return null === eN ? function(NN) {
-        if (void 0 !== (0, tN.c)(NN, "webgpu") && (0, dN.z)()) return "webgpu";
-        return !1 === (0, uN.p)() ? "webgl1" : "webgl"
-      }(NN) : "none" === eN ? null : "string" === typeof eN && void 0 !== (0, tN.c)(NN, eN) ? eN : (nN && console.warn(`[bloxd-wasm-client] the last join's build, ${JSON.stringify(eN)}, is none of this client's: guessing WebGL2's`), "webgl")
+    function ww(ss, ws) {
+      const Gs = os.f.getItem(es);
+      return null === Gs ? function(ss) {
+        if (void 0 !== (0, us.b)(ss, "webgpu") && (0, Ps.E)()) return "webgpu";
+        return !1 === (0, Es.s)() ? "webgl1" : "webgl"
+      }(ss) : "none" === Gs ? null : "string" === typeof Gs && void 0 !== (0, us.b)(ss, Gs) ? Gs : (ws && console.warn(`[bloxd-wasm-client] the last join's build, ${JSON.stringify(Gs)}, is none of this client's: guessing WebGL2's`), "webgl")
     }
-    async function Nn() {
-      if (null === ZN.g) return zN(null);
-      const NN = AN(ZN.g, !0);
-      return null === NN ? null : ZN.g[NN]()
+    async function Gw() {
+      if (null === Fs.f) return is(null);
+      const ss = ww(Fs.f, !0);
+      return null === ss ? null : Fs.f[ss]()
     }
 
-    function nn() {
-      null === oN && null !== ZN.g && "webgl" === AN(ZN.g, !1) && (0, sN.e)()
+    function uw() {
+      null === Bs && null !== Fs.f && "webgl" === ww(Fs.f, !1) && (0, Is.b)()
     }
-    let en = null,
-      tn = null,
-      On = null;
+    let nw = null,
+      Ew = null,
+      Jw = null;
 
-    function Vn() {
-      return en ??= mN().then((async NN => {
-        const nN = null !== NN && !(0, dN.l)(NN),
-          eN = nN ? iN(NN) : void 0,
-          tN = {
-            indirectHangs: nN && await (0, dN.M)(NN, window.location.search),
-            storagePullBreaks: nN && (0, dN.X)(NN, window.location.search),
-            splitPassBreaks: nN && (0, dN.V)(NN, window.location.search),
-            earlySky: nN && (0, dN.L)(NN, window.location.search),
-            instancedTerrain: nN ? (0, dN.Q)(NN, window.location.search) : null,
-            cellLight: nN && await (0, VN.i)("cellLight"),
-            framesAhead: (0, dN.f)(window.location.search, nN ? NN : null),
-            webGpuRestores: !nN || (0, dN.$)(NN, (0, BN.e)()),
-            bufferCopiesCrash: nN && (0, dN.H)(NN, window.location.search),
-            firstVertex: nN ? (0, LN.f)(NN.backend, window.location.search) : void 0,
-            khrWarmLinks: eN,
-            khrWarmGate: (ON = eN, function(NN, nN) {
-              return (void 0 === NN || "gate_off" !== nN) && void 0
-            }(ON, TN.c.khr_warm_gate_v1)),
-            underwaterTwins: nN ? wN(NN) : void 0,
-            heldFrames: nN ? (0, jN.u)((0, jN.r)(NN.backend), (0, dN.U)(NN, window.location.search) | (0, dN._)(NN, window.location.search)) : void 0,
-            lifeformFold: nN ? (0, dN.R)(NN, window.location.search) : null,
-            iosWebKit15: nN ? (0, KN.b)() : void 0
+    function Kw() {
+      return nw ??= As().then((async ss => {
+        const ws = null !== ss && !(0, Ps.q)(ss),
+          Gs = ws ? Ds(ss) : void 0,
+          us = {
+            indirectHangs: ws && await (0, Ps.U)(ss, window.location.search),
+            storagePullBreaks: ws && (0, Ps.eb)(ss, window.location.search),
+            splitPassBreaks: ws && (0, Ps.bb)(ss, window.location.search),
+            earlySky: ws && (0, Ps.R)(ss, window.location.search),
+            instancedTerrain: ws ? (0, Ps.V)(ss, window.location.search) : null,
+            cellLight: ws && await (0, cs.h)("cellLight"),
+            framesAhead: (0, Ps.j)(window.location.search, ws ? ss : null),
+            webGpuRestores: !ws || (0, Ps.hb)(ss, (0, qs.b)()),
+            bufferCopiesCrash: ws && (0, Ps.O)(ss, window.location.search),
+            firstVertex: ws ? (0, xs.i)(ss.backend, window.location.search) : void 0,
+            khrWarmLinks: Gs,
+            khrWarmGate: (ns = Gs, function(ss, ws) {
+              return (void 0 === ss || "gate_off" !== ws) && void 0
+            }(ns, Qs.b.khr_warm_gate_v1)),
+            underwaterTwins: ws ? ys(ss) : void 0,
+            heldFrames: ws ? (0, ks.r)((0, ks.o)(ss.backend), (0, Ps.ab)(ss, window.location.search) | (0, Ps.fb)(ss, window.location.search)) : void 0,
+            lifeformFold: ws ? (0, Ps.Y)(ss, window.location.search) : null,
+            iosWebKit15: ws ? (0, Ks.c)() : void 0
           };
-        var ON;
-        return tn = tN.indirectHangs, On = !tN.webGpuRestores, tN
-      })), en
+        var ns;
+        return Ew = us.indirectHangs, Jw = !us.webGpuRestores, us
+      })), nw
     }
 
-    function un() {
-      return tn
+    function jw() {
+      return Ew
     }
 
-    function Kn() {
-      return On
+    function bw() {
+      return Jw
     }
-    async function Hn() {
-      const NN = null === oN ? null : await oN;
-      return null !== NN && (0, dN.l)(NN) && (oN = null, en = null, tn = null, On = null), mN()
+    async function ow() {
+      const ss = null === Bs ? null : await Bs;
+      return null !== ss && (0, Ps.q)(ss) && (Bs = null, nw = null, Ew = null, Jw = null), As()
     }
   },
-  39953: (NN, nN, eN) => {
-    eN.d(nN, {
-      b: () => KN,
-      f: () => VN
+  39818: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => Ks,
+      i: () => cs
     });
-    var tN = eN(921);
-    const ON = "provokingVertex";
+    var us = Gs(884);
+    const ns = "provokingVertex";
 
-    function VN(NN, nN) {
-      if ("webgl" !== NN) return;
-      const eN = new URLSearchParams(nN).get(ON);
-      return "first" === eN || "last" !== eN && null
+    function cs(ss, ws) {
+      if ("webgl" !== ss) return;
+      const Gs = new URLSearchParams(ws).get(ns);
+      return "first" === Gs || "last" !== Gs && null
     }
-    const uN = new WeakSet;
+    const Es = new WeakSet;
 
-    function KN(NN, nN) {
-      var eN, ON;
-      let VN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null !== (eN = null === (ON = globalThis.navigator) || void 0 === ON ? void 0 : ON.userAgent) && void 0 !== eN ? eN : "";
+    function Ks(ss, ws) {
+      var Gs, ns;
+      let cs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null !== (Gs = null === (ns = globalThis.navigator) || void 0 === ns ? void 0 : ns.userAgent) && void 0 !== Gs ? Gs : "";
       try {
-        !1 === nN || uN.has(NN) || (uN.add(NN), NN.addEventListener("webglcontextrestored", (() => {
-          KN(NN, nN, VN)
+        !1 === ws || Es.has(ss) || (Es.add(ss), ss.addEventListener("webglcontextrestored", (() => {
+          Ks(ss, ws, cs)
         })));
-        const eN = NN.getContext("webgl2");
-        if (null === eN || eN.isContextLost()) return !1;
-        if (!(null !== nN && void 0 !== nN ? nN : function(NN, nN) {
-            var eN, ON;
-            const VN = NN.getExtension("WEBGL_debug_renderer_info");
-            if (null === VN) return !1;
-            return function(NN, nN, eN) {
-              return eN.includes("Windows") && "adreno_6" === (0, tN.n)(NN, nN)
-            }(String(null !== (eN = NN.getParameter(VN.UNMASKED_VENDOR_WEBGL)) && void 0 !== eN ? eN : ""), String(null !== (ON = NN.getParameter(VN.UNMASKED_RENDERER_WEBGL)) && void 0 !== ON ? ON : ""), nN)
-          }(eN, VN))) return !1;
-        const ON = eN.getExtension("WEBGL_provoking_vertex");
-        return null !== ON && (ON.provokingVertexWEBGL(ON.FIRST_VERTEX_CONVENTION_WEBGL), console.info("WebGL2 draws flat varyings from the first vertex (WEBGL_provoking_vertex)"), !0)
-      } catch (HN) {
-        return console.warn("WebGL2's provoking vertex couldn't be set: flat varyings draw from the last vertex", HN), !1
+        const Gs = ss.getContext("webgl2");
+        if (null === Gs || Gs.isContextLost()) return !1;
+        if (!(null !== ws && void 0 !== ws ? ws : function(ss, ws) {
+            var Gs, ns;
+            const cs = ss.getExtension("WEBGL_debug_renderer_info");
+            if (null === cs) return !1;
+            return function(ss, ws, Gs) {
+              return Gs.includes("Windows") && "adreno_6" === (0, us.l)(ss, ws)
+            }(String(null !== (Gs = ss.getParameter(cs.UNMASKED_VENDOR_WEBGL)) && void 0 !== Gs ? Gs : ""), String(null !== (ns = ss.getParameter(cs.UNMASKED_RENDERER_WEBGL)) && void 0 !== ns ? ns : ""), ws)
+          }(Gs, cs))) return !1;
+        const ns = Gs.getExtension("WEBGL_provoking_vertex");
+        return null !== ns && (ns.provokingVertexWEBGL(ns.FIRST_VERTEX_CONVENTION_WEBGL), console.info("WebGL2 draws flat varyings from the first vertex (WEBGL_provoking_vertex)"), !0)
+      } catch (bs) {
+        return console.warn("WebGL2's provoking vertex couldn't be set: flat varyings draw from the last vertex", bs), !1
       }
     }
   },
-  39963: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => FN,
-      f: () => KN,
-      g: () => fN,
-      j: () => uN
+  39839: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => os,
+      g: () => Ks,
+      k: () => Zs,
+      m: () => Es
     });
-    var tN = eN(1024),
-      ON = eN(1038);
-    let VN;
+    var us = Gs(961),
+      ns = Gs(974);
+    let cs;
 
-    function uN(NN) {
-      var nN;
-      const eN = VN;
-      return VN = void 0, null !== (nN = HN(NN)) && void 0 !== nN ? nN : eN
+    function Es(ss) {
+      var ws;
+      const Gs = cs;
+      return cs = void 0, null !== (ws = bs(ss)) && void 0 !== ws ? ws : Gs
     }
 
-    function KN(NN) {
+    function Ks(ss) {
       try {
-        const nN = HN(NN);
-        void 0 !== nN && (VN = nN, (0, ON.h)((0, tN.p)(nN.reason, nN.message)))
-      } catch (nN) {
-        console.warn("Couldn't keep the WebGPU loss's cause", nN)
+        const ws = bs(ss);
+        void 0 !== ws && (cs = ws, (0, ns.f)((0, us.l)(ws.reason, ws.message)))
+      } catch (ws) {
+        console.warn("Couldn't keep the WebGPU loss's cause", ws)
       }
     }
 
-    function HN(NN) {
-      var nN;
-      const eN = null === NN || void 0 === NN || null === (nN = NN.uKN) || void 0 === nN ? void 0 : nN.call(NN),
-        tN = null === NN || void 0 === NN ? void 0 : NN.VKN();
-      if (void 0 === tN) return;
-      const ON = new Error(tN);
-      return void 0 !== eN && (ON.reason = eN), ON
+    function bs(ss) {
+      var ws;
+      const Gs = null === ss || void 0 === ss || null === (ws = ss.IJs) || void 0 === ws ? void 0 : ws.call(ss),
+        us = null === ss || void 0 === ss ? void 0 : ss.OJs();
+      if (void 0 === us) return;
+      const ns = new Error(us);
+      return void 0 !== Gs && (ns.reason = Gs), ns
     }
 
-    function FN(NN) {
-      return NN instanceof Error ? NN : void 0
+    function os(ss) {
+      return ss instanceof Error ? ss : void 0
     }
 
-    function fN(NN, nN) {
-      return "lost" !== NN && "frames_refused" !== NN ? {} : (0, tN.p)("frames_refused" === NN ? NN : null === nN || void 0 === nN ? void 0 : nN.reason, null === nN || void 0 === nN ? void 0 : nN.message)
+    function Zs(ss, ws) {
+      return "lost" !== ss && "frames_refused" !== ss ? {} : (0, us.l)("frames_refused" === ss ? ss : null === ws || void 0 === ws ? void 0 : ws.reason, null === ws || void 0 === ws ? void 0 : ws.message)
     }
   },
-  40017: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => DN,
-      g: () => oN,
-      i: () => cN,
-      j: () => sN,
-      k: () => bN,
-      n: () => YN,
-      o: () => XN,
-      q: () => MN,
-      r: () => SN,
-      s: () => IN,
-      w: () => kN
+  39894: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => Ss,
+      g: () => Bs,
+      h: () => es,
+      i: () => Is,
+      k: () => zs,
+      o: () => ms,
+      r: () => Cs,
+      t: () => hs,
+      u: () => Vs,
+      w: () => Ws,
+      z: () => Ls
     });
-    var tN = eN(7217),
-      ON = eN(40021),
-      VN = eN(37240);
-    const uN = 1,
-      KN = 18,
-      HN = 19,
-      FN = 20,
-      fN = 21,
-      rN = 22,
-      dN = 23,
-      LN = 24,
-      BN = {
-        [uN]: "link",
+    var us = Gs(7080),
+      ns = Gs(39902),
+      cs = Gs(37110);
+    const Es = 1,
+      Ks = 18,
+      bs = 19,
+      os = 20,
+      Zs = 21,
+      Us = 22,
+      Ps = 23,
+      xs = 24,
+      qs = {
+        [Es]: "link",
         2: "draw",
         3: "draw base vertex",
         4: "draw no index buffer",
@@ -3621,41 +3621,41 @@ export const modules = {
         15: "draw no zero buffer",
         16: "draw feedback loop",
         17: "draw range past end",
-        [KN]: "retry linked",
-        [HN]: "fallback linked",
-        [FN]: "fallback failed",
-        [fN]: "link stalled",
-        [rN]: "link left pending",
-        [dN]: "moved to general",
-        [LN]: "moved to unlit",
+        [Ks]: "retry linked",
+        [bs]: "fallback linked",
+        [os]: "fallback failed",
+        [Zs]: "link stalled",
+        [Us]: "link left pending",
+        [Ps]: "moved to general",
+        [xs]: "moved to unlit",
         32: "compile validation",
         33: "compile internal",
         34: "compile timeout"
       };
 
-    function jN(NN, nN, eN) {
-      return NN === KN ? "program retry" : NN === uN ? "program link" : NN === fN ? "program link stall" : NN === rN ? "program link pending" : NN === HN || NN === FN || NN === dN || NN === LN ? `program ${nN} ${eN}` : "program"
+    function ks(ss, ws, Gs) {
+      return ss === Ks ? "program retry" : ss === Es ? "program link" : ss === Zs ? "program link stall" : ss === Us ? "program link pending" : ss === bs || ss === os || ss === Ps || ss === xs ? `program ${ws} ${Gs}` : "program"
     }
-    const TN = 6,
-      hN = 7,
-      RN = {
+    const Qs = 6,
+      Ms = 7,
+      ls = {
         1: "renderer",
         2: "sky",
         3: "meshes",
         4: "terrain",
         5: "scene warm stuck",
-        [TN]: "meshes pack retry recovered",
-        [hN]: "meshes pack retry failed"
+        [Qs]: "meshes pack retry recovered",
+        [Ms]: "meshes pack retry failed"
       };
 
-    function XN(NN, nN) {
-      return NN !== tN.k.RenderInternal ? null : nN === TN ? "recovered" : nN === hN ? "failed" : null
+    function Cs(ss, ws) {
+      return ss !== us.o.RenderInternal ? null : ws === Qs ? "recovered" : ws === Ms ? "failed" : null
     }
 
-    function YN(NN) {
-      return "recovered" === NN ? "CORE-ModelPackRetryRecovered" : "CORE-ModelPackRetryFailed"
+    function ms(ss) {
+      return "recovered" === ss ? "CORE-ModelPackRetryRecovered" : "CORE-ModelPackRetryFailed"
     }
-    const gN = {
+    const gs = {
         0: "transform",
         1: "object",
         2: "instance batch",
@@ -3668,22 +3668,22 @@ export const modules = {
         10: "text plane",
         11: "object chunk"
       },
-      JN = {
+      rs = {
         1: "mesh undecodable",
         2: "part refused",
         3: "terrain ids full",
         4: "unknown terrain id",
         5: "buffer failed"
       },
-      iN = {
+      Ds = {
         13: "underwater twins path",
         15: "underwater twins built"
       },
-      wN = {
+      ys = {
         11: "none read after view",
         12: "some read after view"
       },
-      ZN = {
+      Fs = {
         1: "view waited drained",
         2: "view waited capped",
         3: "none after view",
@@ -3691,32 +3691,32 @@ export const modules = {
         5: "no wait no clock",
         6: "no wait parallel links",
         7: "view shown unheld",
-        ...wN,
-        ...iN,
+        ...ys,
+        ...Ds,
         14: "underwater twins tripped"
       };
 
-    function bN(NN, nN) {
-      return NN === tN.k.RenderSerialLinks && void 0 !== iN[nN]
+    function zs(ss, ws) {
+      return ss === us.o.RenderSerialLinks && void 0 !== Ds[ws]
     }
-    const GN = {
+    const Os = {
       8: "view",
       9: "minute",
       10: "loss"
     };
 
-    function sN(NN, nN) {
-      return NN === tN.k.RenderSerialLinks && void 0 !== wN[nN]
+    function Is(ss, ws) {
+      return ss === us.o.RenderSerialLinks && void 0 !== ys[ws]
     }
 
-    function cN(NN, nN) {
-      return NN === tN.k.RenderInternal && (nN >>> 8 & 255) === rN
+    function es(ss, ws) {
+      return ss === us.o.RenderInternal && (ws >>> 8 & 255) === Us
     }
 
-    function oN(NN, nN) {
-      return NN === tN.k.RenderSerialLinks && void 0 !== GN[15 & nN]
+    function Bs(ss, ws) {
+      return ss === us.o.RenderSerialLinks && void 0 !== Os[15 & ws]
     }
-    const yN = {
+    const Hs = {
       1280: "invalid enum",
       1281: "invalid value",
       1282: "invalid operation",
@@ -3725,99 +3725,99 @@ export const modules = {
       37442: "context lost"
     };
 
-    function CN(NN, nN) {
-      var eN;
-      return null !== (eN = NN[nN]) && void 0 !== eN ? eN : (0, VN.b)(nN)
+    function Ts(ss, ws) {
+      var Gs;
+      return null !== (Gs = ss[ws]) && void 0 !== Gs ? Gs : (0, cs.c)(ws)
     }
 
-    function MN() {
-      return (0, VN.b)((0, ON.b)())
+    function hs() {
+      return (0, cs.c)((0, ns.e)())
     }
 
-    function DN(NN, nN) {
-      switch (NN) {
-        case tN.k.RenderSceneRowNotDrawn:
+    function Ss(ss, ws) {
+      switch (ss) {
+        case us.o.RenderSceneRowNotDrawn:
           return {
-            words: ` ${CN(gN,nN)}`, instance: String(nN), group: String(NN)
+            words: ` ${Ts(gs,ws)}`, instance: String(ws), group: String(ss)
           };
-        case tN.k.RenderChunkMeshNotDrawn: {
-          const eN = 0 === (128 & nN) ? "" : " shortage",
-            tN = nN >>> 8;
+        case us.o.RenderChunkMeshNotDrawn: {
+          const Gs = 0 === (128 & ws) ? "" : " shortage",
+            us = ws >>> 8;
           return {
-            words: ` ${CN(JN,127&nN)}${eN}${0===tN?"":` kind ${(0,VN.b)(tN)}`}`,
-            instance: String(nN),
-            group: String(NN)
+            words: ` ${Ts(rs,127&ws)}${Gs}${0===us?"":` kind ${(0,cs.c)(us)}`}`,
+            instance: String(ws),
+            group: String(ss)
           }
         }
-        case tN.k.RenderInternal: {
-          const eN = CN(RN, 255 & nN),
-            tN = nN >>> 8 & 255;
-          if (0 === tN) {
-            const tN = XN(NN, nN);
-            return null !== tN ? {
-              words: ` ${eN}`,
-              instance: String(nN),
+        case us.o.RenderInternal: {
+          const Gs = Ts(ls, 255 & ws),
+            us = ws >>> 8 & 255;
+          if (0 === us) {
+            const us = Cs(ss, ws);
+            return null !== us ? {
+              words: ` ${Gs}`,
+              instance: String(ws),
               group: "model pack retry",
               gpuDetails: {
-                modelPackRetry: tN
+                modelPackRetry: us
               }
             } : {
-              words: ` ${eN}`,
-              instance: String(nN),
-              group: String(NN)
+              words: ` ${Gs}`,
+              instance: String(ws),
+              group: String(ss)
             }
           }
-          const ON = CN(BN, tN),
-            uN = nN >>> 16;
+          const ns = Ts(qs, us),
+            Es = ws >>> 16;
           return {
-            words: ` ${eN} ${ON} program ${(0,VN.b)(uN)}`,
-            instance: `${eN} ${ON} ${uN}`,
-            group: jN(tN, ON, eN),
+            words: ` ${Gs} ${ns} program ${(0,cs.c)(Es)}`,
+            instance: `${Gs} ${ns} ${Es}`,
+            group: ks(us, ns, Gs),
             gpuDetails: {
-              programFailure: ON,
-              program: String(uN)
+              programFailure: ns,
+              program: String(Es)
             }
           }
         }
-        case tN.k.RenderSerialLinks: {
-          if (oN(NN, nN)) {
-            const NN = function(NN) {
-              const nN = (nN, eN) => (0, VN.b)(NN >>> nN & (1 << eN) - 1),
-                eN = NN >>> 30 & 1 ? " restored" : "";
-              return `link census ${GN[15&NN]} linked ${nN(22,8)} failed ${nN(4,6)} retried ${nN(10,6)} fallback ${nN(16,6)}${eN}`
-            }(nN);
+        case us.o.RenderSerialLinks: {
+          if (Bs(ss, ws)) {
+            const ss = function(ss) {
+              const ws = (ws, Gs) => (0, cs.c)(ss >>> ws & (1 << Gs) - 1),
+                Gs = ss >>> 30 & 1 ? " restored" : "";
+              return `link census ${Os[15&ss]} linked ${ws(22,8)} failed ${ws(4,6)} retried ${ws(10,6)} fallback ${ws(16,6)}${Gs}`
+            }(ws);
             return {
-              words: ` ${NN}`,
-              instance: String(15 & nN),
+              words: ` ${ss}`,
+              instance: String(15 & ws),
               group: "link census",
               gpuDetails: {
-                linkCensus: NN
+                linkCensus: ss
               }
             }
           }
-          const eN = CN(ZN, nN);
+          const Gs = Ts(Fs, ws);
           return {
-            words: ` ${eN}`,
-            instance: String(nN),
-            group: String(NN),
+            words: ` ${Gs}`,
+            instance: String(ws),
+            group: String(ss),
             gpuDetails: {
-              serialLinks: eN
+              serialLinks: Gs
             }
           }
         }
-        case tN.k.RenderGlErrorAfterRestore: {
-          const eN = CN(yN, 65535 & nN),
-            tN = nN >>> 16,
-            ON = 65535 !== tN;
+        case us.o.RenderGlErrorAfterRestore: {
+          const Gs = Ts(Hs, 65535 & ws),
+            us = ws >>> 16,
+            ns = 65535 !== us;
           return {
-            words: ` ${eN}${ON?` program ${(0,VN.b)(tN)}`:""}`,
-            instance: String(nN),
-            group: String(NN),
-            gpuDetails: ON ? {
-              glError: eN,
-              program: String(tN)
+            words: ` ${Gs}${ns?` program ${(0,cs.c)(us)}`:""}`,
+            instance: String(ws),
+            group: String(ss),
+            gpuDetails: ns ? {
+              glError: Gs,
+              program: String(us)
             } : {
-              glError: eN
+              glError: Gs
             }
           }
         }
@@ -3825,190 +3825,190 @@ export const modules = {
           return null
       }
     }
-    const pN = 2,
-      vN = new Map;
+    const ts = 2,
+      Rs = new Map;
 
-    function IN(NN) {
+    function Ws(ss) {
       let {
-        group: nN,
-        instance: eN
-      } = NN, tN = vN.get(nN);
-      return void 0 === tN && (tN = [], vN.set(nN, tN)), !tN.includes(eN) && (tN.length >= pN || (tN.push(eN), !1))
+        group: ws,
+        instance: Gs
+      } = ss, us = Rs.get(ws);
+      return void 0 === us && (us = [], Rs.set(ws, us)), !us.includes(Gs) && (us.length >= ts || (us.push(Gs), !1))
     }
 
-    function SN() {
-      return vN.size > 0
+    function Vs() {
+      return Rs.size > 0
     }
 
-    function kN() {
-      vN.clear()
+    function Ls() {
+      Rs.clear()
     }
   },
-  40003: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => uN,
-      g: () => VN
+  39882: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => Es,
+      f: () => cs
     });
-    var tN = eN(40010);
-    const ON = new WeakSet;
-    const VN = {
+    var us = Gs(39889);
+    const ns = new WeakSet;
+    const cs = {
         webgpu: async () => (function() {
-          let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : globalThis.GPUAdapter;
-          if (void 0 === NN || ON.has(NN.prototype)) return;
-          ON.add(NN.prototype);
-          const nN = NN.prototype.requestDevice;
-          NN.prototype.requestDevice = function(NN) {
-            var eN;
-            const ON = null !== (eN = null === NN || void 0 === NN ? void 0 : NN.requiredLimits) && void 0 !== eN ? eN : {},
-              VN = Object.keys(ON).filter((NN => !(NN in this.limits)));
-            if (0 === VN.length) return nN.call(this, NN);
-            const uN = Object.fromEntries(Object.entries(ON).filter((NN => {
-              let [nN] = NN;
-              return nN in this.limits
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : globalThis.GPUAdapter;
+          if (void 0 === ss || ns.has(ss.prototype)) return;
+          ns.add(ss.prototype);
+          const ws = ss.prototype.requestDevice;
+          ss.prototype.requestDevice = function(ss) {
+            var Gs;
+            const ns = null !== (Gs = null === ss || void 0 === ss ? void 0 : ss.requiredLimits) && void 0 !== Gs ? Gs : {},
+              cs = Object.keys(ns).filter((ss => !(ss in this.limits)));
+            if (0 === cs.length) return ws.call(this, ss);
+            const Es = Object.fromEntries(Object.entries(ns).filter((ss => {
+              let [ws] = ss;
+              return ws in this.limits
             })));
-            return console.warn(`WebGPU: dropped required limits this browser doesn't name: ${VN.join(", ")}`), (0, tN.reportDroppedRequiredLimits)(VN), nN.call(this, {
-              ...NN,
-              requiredLimits: uN
+            return console.warn(`WebGPU: dropped required limits this browser doesn't name: ${cs.join(", ")}`), (0, us.reportDroppedRequiredLimits)(cs), ws.call(this, {
+              ...ss,
+              requiredLimits: Es
             })
           }
-        }(), (await eN.e(8).then((() => eN(46559)))).bloxdWasmWebgpu),
-        webgl: async () => (await eN.e(6).then((() => eN(46571)))).bloxdWasmWebgl,
-        webgl1: async () => (await eN.e(7).then((() => eN(46578)))).bloxdWasmWebgl1
+        }(), (await Gs.e(8).then((() => Gs(46274)))).bloxdWasmWebgpu),
+        webgl: async () => (await Gs.e(6).then((() => Gs(46290)))).bloxdWasmWebgl,
+        webgl1: async () => (await Gs.e(7).then((() => Gs(46299)))).bloxdWasmWebgl1
       },
-      uN = async () => (await eN.e(5).then((() => eN(46588)))).compileAnimationPackInWasm
+      Es = async () => (await Gs.e(5).then((() => Gs(46308)))).compileAnimationPackInWasm
   },
-  39998: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => FN
+  39876: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => os
     });
-    var tN = eN(921),
-      ON = eN(125),
-      VN = eN(812);
-    const uN = new Set(["android", "ios"]);
-    let KN = null;
+    var us = Gs(884),
+      ns = Gs(100),
+      cs = Gs(761);
+    const Es = new Set(["android", "ios"]);
+    let Ks = null;
 
-    function HN() {
-      return KN ??= function() {
-        let NN = null;
+    function bs() {
+      return Ks ??= function() {
+        let ss = null;
         try {
-          var nN, eN, ON;
-          const uN = document.createElement("canvas"),
-            KN = {
-              powerPreference: VN.d
+          var ws, Gs, ns;
+          const Es = document.createElement("canvas"),
+            Ks = {
+              powerPreference: cs.d
             };
-          if (NN = null !== (nN = uN.getContext("webgl2", KN)) && void 0 !== nN ? nN : uN.getContext("webgl", KN), !NN) return null;
-          const HN = NN.getExtension("WEBGL_debug_renderer_info");
-          if (!HN) return "unknown";
-          const FN = String(null !== (eN = NN.getParameter(HN.UNMASKED_RENDERER_WEBGL)) && void 0 !== eN ? eN : "");
-          return "" === FN ? "unknown" : (0, tN.n)(String(null !== (ON = NN.getParameter(HN.UNMASKED_VENDOR_WEBGL)) && void 0 !== ON ? ON : ""), FN)
+          if (ss = null !== (ws = Es.getContext("webgl2", Ks)) && void 0 !== ws ? ws : Es.getContext("webgl", Ks), !ss) return null;
+          const bs = ss.getExtension("WEBGL_debug_renderer_info");
+          if (!bs) return "unknown";
+          const os = String(null !== (Gs = ss.getParameter(bs.UNMASKED_RENDERER_WEBGL)) && void 0 !== Gs ? Gs : "");
+          return "" === os ? "unknown" : (0, us.l)(String(null !== (ns = ss.getParameter(bs.UNMASKED_VENDOR_WEBGL)) && void 0 !== ns ? ns : ""), os)
         } catch {
           return null
         } finally {
           try {
-            var uN, KN;
-            null === (uN = NN) || void 0 === uN || null === (KN = uN.getExtension("WEBGL_lose_context")) || void 0 === KN || KN.loseContext()
+            var Es, Ks;
+            null === (Es = ss) || void 0 === Es || null === (Ks = Es.getExtension("WEBGL_lose_context")) || void 0 === Ks || Ks.loseContext()
           } catch {}
         }
-      }(), KN
+      }(), Ks
     }
 
-    function FN(NN) {
-      const nN = (0, ON.pageOperatingSystem)();
-      return null === nN ? null : function(NN, nN, eN) {
-        const ON = "software_adapter" === NN.reason ? null : NN.adapter,
-          VN = null === ON || "" === ON.vendor ? null : (0, tN.k)(ON.vendor, ON.architecture);
-        return null !== VN && "other_intel" !== VN ? VN : uN.has(nN) ? null : eN()
-      }(NN, nN, HN)
+    function os(ss) {
+      const ws = (0, ns.pageOperatingSystem)();
+      return null === ws ? null : function(ss, ws, Gs) {
+        const ns = "software_adapter" === ss.reason ? null : ss.adapter,
+          cs = null === ns || "" === ns.vendor ? null : (0, us.j)(ns.vendor, ns.architecture);
+        return null !== cs && "other_intel" !== cs ? cs : Es.has(ws) ? null : Gs()
+      }(ss, ws, bs)
     }
   },
-  40116: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => TN,
-      g: () => gN
+  39991: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => Qs,
+      e: () => gs
     });
-    var tN = eN(9126),
-      ON = eN(27),
-      VN = eN(6169),
-      uN = eN(7217),
-      KN = eN(40119),
-      HN = eN(9117),
-      FN = eN(40128);
+    var us = Gs(8900),
+      ns = Gs(25),
+      cs = Gs(6002),
+      Es = Gs(7080),
+      Ks = Gs(4e4),
+      bs = Gs(8892),
+      os = Gs(40006);
 
-    function fN(NN, nN) {
-      const eN = (0, HN.e)(nN.variants);
-      return NN.setShaderPack(eN.variantFlags, eN.hooks, eN.moduleCodes, (0, FN.F)(nN.layers), FN.o[nN.policy], nN.keepCircleShadows)
+    function Zs(ss, ws) {
+      const Gs = (0, bs.e)(ws.variants);
+      return ss.setShaderPack(Gs.variantFlags, Gs.hooks, Gs.moduleCodes, (0, os.J)(ws.layers), os.n[ws.policy], ws.keepCircleShadows)
     }
-    const rN = 0,
-      dN = 1,
-      LN = 2,
-      BN = 4,
-      jN = "shaderPack:failedToCompile";
-    class TN extends Error {
-      constructor(NN) {
-        super(`the shader pack can't run in this game: ${NN}`), this.messageKey = NN, this.name = "ShaderPackJoinError"
+    const Us = 0,
+      Ps = 1,
+      xs = 2,
+      qs = 4,
+      ks = "shaderPack:failedToCompile";
+    class Qs extends Error {
+      constructor(ss) {
+        super(`the shader pack can't run in this game: ${ss}`), this.messageKey = ss, this.name = "ShaderPackJoinError"
       }
     }
-    const hN = "strict";
+    const Ms = "strict";
 
-    function RN(NN) {
-      var nN;
-      return null !== (nN = NN.harnessPolicy) && void 0 !== nN ? nN : hN
+    function ls(ss) {
+      var ws;
+      return null !== (ws = ss.harnessPolicy) && void 0 !== ws ? ws : Ms
     }
-    class XN {
-      constructor(NN) {
-        this.deps = NN, this.pagePack = void 0, this.loaded = null, this.policy = hN, this.failedPolicies = new Set, this.fallbackPolicies = new Map, this.refused = !1, this.joined = !1, this.playing = !1, this.game = 0, this.replayGame = null, this.failedWhileJoining = !1, this.offInThisGame = !1, this.couldntRun = null, this.notified = new Set, this.pagePack = NN.load().catch((nN => (NN.warn("the shader pack could not load: the game draws without it", nN), {
+    class Cs {
+      constructor(ss) {
+        this.deps = ss, this.pagePack = void 0, this.loaded = null, this.policy = Ms, this.failedPolicies = new Set, this.fallbackPolicies = new Map, this.refused = !1, this.joined = !1, this.playing = !1, this.game = 0, this.replayGame = null, this.failedWhileJoining = !1, this.offInThisGame = !1, this.couldntRun = null, this.notified = new Set, this.pagePack = ss.load().catch((ws => (ss.warn("the shader pack could not load: the game draws without it", ws), {
           status: "none"
-        }))).then((async NN => (this.loaded = NN, "active" === NN.status && (this.handOverToPreviews(NN.pack, RN(NN)), this.policy = await this.homePolicy(NN), this.handOver()), NN)))
+        }))).then((async ss => (this.loaded = ss, "active" === ss.status && (this.handOverToPreviews(ss.pack, ls(ss)), this.policy = await this.homePolicy(ss), this.handOver()), ss)))
       }
-      async join(NN) {
+      async join(ss) {
         this.leave();
-        const nN = this.game,
-          [eN, ON] = await Promise.all([this.pagePack, this.policyOf(NN)]);
-        if (nN !== this.game || "none" === eN.status) return null;
-        const VN = "active" === eN.status ? eN.pack.variants : eN.variants,
-          uN = (0, tN.p)(VN, ON);
-        if (uN && "active" === eN.status && null === this.deps.core) return this.joined = !0, this.offInThisGame = !0, this.couldntRun = this.deps.noWebGpu.messageKey, null;
-        if (uN) {
-          const NN = this.cantRun(eN, ON);
-          if (null !== NN) return NN
-        } else if ("blocked" === eN.status || null === this.deps.core) return null;
-        return this.policy = ON, this.handOver(), uN && this.refused ? jN : (this.joined = !0, this.offInThisGame = !uN, null)
+        const ws = this.game,
+          [Gs, ns] = await Promise.all([this.pagePack, this.policyOf(ss)]);
+        if (ws !== this.game || "none" === Gs.status) return null;
+        const cs = "active" === Gs.status ? Gs.pack.variants : Gs.variants,
+          Es = (0, us.o)(cs, ns);
+        if (Es && "active" === Gs.status && null === this.deps.core) return this.joined = !0, this.offInThisGame = !0, this.couldntRun = this.deps.noWebGpu.messageKey, null;
+        if (Es) {
+          const ss = this.cantRun(Gs, ns);
+          if (null !== ss) return ss
+        } else if ("blocked" === Gs.status || null === this.deps.core) return null;
+        return this.policy = ns, this.handOver(), Es && this.refused ? ks : (this.joined = !0, this.offInThisGame = !Es, null)
       }
       async joinWithoutGame() {
         this.leave();
-        const NN = await this.pagePack;
-        if ("active" !== NN.status) return;
-        const nN = RN(NN);
-        nN !== this.policy && (this.policy = nN, this.handOver())
+        const ss = await this.pagePack;
+        if ("active" !== ss.status) return;
+        const ws = ls(ss);
+        ws !== this.policy && (this.policy = ws, this.handOver())
       }
-      async replay(NN) {
-        const nN = this.join(NN);
+      async replay(ss) {
+        const ws = this.join(ss);
         this.replayGame = this.game;
-        const eN = await nN;
-        null === eN ? this.playable() : this.deps.failInGame(eN, !1)
+        const Gs = await ws;
+        null === Gs ? this.playable() : this.deps.failInGame(Gs, !1)
       }
-      cantRun(NN, nN) {
+      cantRun(ss, ws) {
         const {
-          core: eN,
-          noWebGpu: tN
+          core: Gs,
+          noWebGpu: us
         } = this.deps;
-        if ("blocked" === NN.status) {
-          return "shaderPack:failedUnchecked" === NN.messageKey && null === eN && tN.noAdapter ? tN.messageKey : NN.messageKey
+        if ("blocked" === ss.status) {
+          return "shaderPack:failedUnchecked" === ss.messageKey && null === Gs && us.noAdapter ? us.messageKey : ss.messageKey
         }
-        return this.refused || this.failedPolicies.has(nN) ? jN : null
+        return this.refused || this.failedPolicies.has(ws) ? ks : null
       }
       runsInJoinedGame() {
         return this.joined && !this.offInThisGame
       }
       reachInJoinedGame() {
-        var NN;
-        return this.runsInJoinedGame() && "active" === (null === (NN = this.loaded) || void 0 === NN ? void 0 : NN.status) ? function(NN, nN) {
-          const eN = NN.filter((NN => (0, tN.p)([NN], nN))),
-            ON = NN => eN.some((nN => nN[NN]));
+        var ss;
+        return this.runsInJoinedGame() && "active" === (null === (ss = this.loaded) || void 0 === ss ? void 0 : ss.status) ? function(ss, ws) {
+          const Gs = ss.filter((ss => (0, us.o)([ss], ws))),
+            ns = ss => Gs.some((ws => ws[ss]));
           return {
-            sceneDepth: ON("sceneDepth"),
-            sunShadow: ON("sunShadow"),
-            airShadow: ON("airShadow")
+            sceneDepth: ns("sceneDepth"),
+            sunShadow: ns("sunShadow"),
+            airShadow: ns("airShadow")
           }
         }(this.loaded.pack.variants, this.policy) : null
       }
@@ -4017,752 +4017,752 @@ export const modules = {
       }
       playable() {
         if (this.joined && !this.playing)
-          if (this.playing = !0, this.failedWhileJoining) this.fail(jN);
+          if (this.playing = !0, this.failedWhileJoining) this.fail(ks);
           else {
-            null !== this.couldntRun ? this.notify(VN.d, this.couldntRun) : this.offInThisGame && this.notify("shaderPack:offInThisGame");
-            for (const [NN, nN] of this.fallbackPolicies) nN.has(this.policy) && this.notifyFallback(NN)
+            null !== this.couldntRun ? this.notify(cs.c, this.couldntRun) : this.offInThisGame && this.notify("shaderPack:offInThisGame");
+            for (const [ss, ws] of this.fallbackPolicies) ws.has(this.policy) && this.notifyFallback(ss)
           }
       }
       leave() {
         this.game++, this.joined = !1, this.playing = !1, this.failedWhileJoining = !1, this.offInThisGame = !1, this.couldntRun = null, this.notified.clear()
       }
-      coreErrors(NN) {
+      coreErrors(ss) {
         for (const {
-            code: nN,
-            detail: eN
+            code: ws,
+            detail: Gs
           }
-          of NN) {
-          if (nN !== uN.k.RenderShaderPackNotRun) continue;
-          const NN = 255 & eN;
-          switch (NN) {
-            case rN:
+          of ss) {
+          if (ws !== Es.o.RenderShaderPackNotRun) continue;
+          const ss = 255 & Gs;
+          switch (ss) {
+            case Us:
               this.refused = !0, this.failed();
               break;
-            case dN:
+            case Ps:
               this.failedPolicies.add(this.policy), this.failed();
               break;
-            case LN:
-            case BN: {
-              const nN = NN === BN ? "sky" : "model";
-              let eN = this.fallbackPolicies.get(nN);
-              eN || (eN = new Set, this.fallbackPolicies.set(nN, eN)), eN.add(this.policy), this.playing && this.notifyFallback(nN);
+            case xs:
+            case qs: {
+              const ws = ss === qs ? "sky" : "model";
+              let Gs = this.fallbackPolicies.get(ws);
+              Gs || (Gs = new Set, this.fallbackPolicies.set(ws, Gs)), Gs.add(this.policy), this.playing && this.notifyFallback(ws);
               break
             }
           }
         }
       }
       failed() {
-        this.joined && !this.offInThisGame && (this.playing ? this.fail(jN) : this.failedWhileJoining = !0)
+        this.joined && !this.offInThisGame && (this.playing ? this.fail(ks) : this.failedWhileJoining = !0)
       }
-      fail(NN) {
-        const nN = this.replayGame !== this.game;
-        this.leave(), this.deps.failInGame(NN, nN)
+      fail(ss) {
+        const ws = this.replayGame !== this.game;
+        this.leave(), this.deps.failInGame(ss, ws)
       }
-      notifyFallback(NN) {
-        this.notified.has(NN) || (this.notified.add(NN), this.notify(VN.j[NN].notice))
+      notifyFallback(ss) {
+        this.notified.has(ss) || (this.notified.add(ss), this.notify(cs.f[ss].notice))
       }
-      notify(NN, nN) {
-        const eN = this.game;
-        this.deps.notify(NN, (() => eN === this.game && this.joined), nN)
+      notify(ss, ws) {
+        const Gs = this.game;
+        this.deps.notify(ss, (() => Gs === this.game && this.joined), ws)
       }
       handOver() {
-        var NN;
+        var ss;
         const {
-          core: nN
+          core: ws
         } = this.deps;
-        null !== nN && "active" === (null === (NN = this.loaded) || void 0 === NN ? void 0 : NN.status) && (fN(nN, {
+        null !== ws && "active" === (null === (ss = this.loaded) || void 0 === ss ? void 0 : ss.status) && (Zs(ws, {
           ...this.loaded.pack,
           policy: this.policy
         }) || (this.refused = !0, this.deps.warn("the core refused the shader pack: the games it runs in fail", null)))
       }
-      handOverToPreviews(NN, nN) {
+      handOverToPreviews(ss, ws) {
         const {
-          previews: eN
+          previews: Gs
         } = this.deps;
-        null !== eN && fN(eN, {
-          ...NN,
-          policy: nN
+        null !== Gs && Zs(Gs, {
+          ...ss,
+          policy: ws
         })
       }
-      homePolicy(NN) {
-        const nN = this.deps.likelyGame();
-        return null !== NN.harnessPolicy || null === nN ? Promise.resolve(RN(NN)) : this.policyOf(nN)
+      homePolicy(ss) {
+        const ws = this.deps.likelyGame();
+        return null !== ss.harnessPolicy || null === ws ? Promise.resolve(ls(ss)) : this.policyOf(ws)
       }
-      policyOf(NN) {
-        return this.deps.policyOf(NN).catch((NN => (this.deps.warn("the game's shader pack policy could not load: the policy of a game without one", NN), hN)))
+      policyOf(ss) {
+        return this.deps.policyOf(ss).catch((ss => (this.deps.warn("the game's shader pack policy could not load: the policy of a game without one", ss), Ms)))
       }
     }
-    const YN = "wasmShaderPackNotice";
+    const ms = "wasmShaderPackNotice";
 
-    function gN(NN, nN, tN, uN) {
-      return Promise.resolve().then((() => eN(5303))).then((nN => {
+    function gs(ss, ws, us, Es) {
+      return Promise.resolve().then((() => Gs(5185))).then((ws => {
         let {
-          noteShaderPackPresetRenderer: eN
-        } = nN;
-        eN((() => Promise.resolve(null !== NN)))
-      })).catch((NN => {
-        uN("the shader pack preset test could not load", NN)
-      })), ON.k.subscribe(YN, (NN => {
+          noteShaderPackPresetRenderer: Gs
+        } = ws;
+        Gs((() => Promise.resolve(null !== ss)))
+      })).catch((ss => {
+        Es("the shader pack preset test could not load", ss)
+      })), ns.j.subscribe(ms, (ss => {
         let {
-          translationKey: nN,
-          stillCurrent: eN,
-          reasonKey: tN
-        } = NN;
-        eN() && ON.k.dr("chat", (0, VN.n)(nN, tN))
-      })), new XN({
-        load: JN,
-        policyOf: iN,
-        likelyGame: KN.i,
-        core: NN,
-        previews: nN,
-        noWebGpu: tN,
-        notify: (NN, nN, eN) => {
-          const tN = {
-            translationKey: NN,
-            stillCurrent: nN,
-            reasonKey: eN
+          translationKey: ws,
+          stillCurrent: Gs,
+          reasonKey: us
+        } = ss;
+        Gs() && ns.j.bo("chat", (0, cs.g)(ws, us))
+      })), new Cs({
+        load: rs,
+        policyOf: Ds,
+        likelyGame: Ks.g,
+        core: ss,
+        previews: ws,
+        noWebGpu: us,
+        notify: (ss, ws, Gs) => {
+          const us = {
+            translationKey: ss,
+            stillCurrent: ws,
+            reasonKey: Gs
           };
-          ON.k.dr(YN, tN, !0)
+          ns.j.bo(ms, us, !0)
         },
-        failInGame: (NN, nN) => {
-          nN && eN.e(294).then((() => eN(43585))).then((NN => {
+        failInGame: (ss, ws) => {
+          ws && Gs.e(294).then((() => Gs(43274))).then((ss => {
             let {
-              reportShaderPackFailedInGame: nN
-            } = NN;
-            nN()
-          })).catch((NN => {
-            uN("the shader pack's failure could not be reported", NN)
-          })), ON.k.dr(VN.g, NN)
+              reportShaderPackFailedInGame: ws
+            } = ss;
+            ws()
+          })).catch((ss => {
+            Es("the shader pack's failure could not be reported", ss)
+          })), ns.j.bo(cs.d, ss)
         },
-        warn: uN
+        warn: Es
       })
     }
-    async function JN() {
+    async function rs() {
       const [{
-        shaderPackPage: NN,
-        harnessShaderPackMode: nN
+        shaderPackPage: ss,
+        harnessShaderPackMode: ws
       }, {
-        shaderPackTextures: tN
-      }] = await Promise.all([Promise.resolve().then((() => eN(5279))), Promise.resolve().then((() => eN(5307)))]), ON = await NN.load();
-      return "active" !== ON.status ? ON : {
+        shaderPackTextures: us
+      }] = await Promise.all([Promise.resolve().then((() => Gs(5141))), Promise.resolve().then((() => Gs(5187)))]), ns = await ss.load();
+      return "active" !== ns.status ? ns : {
         status: "active",
         pack: {
-          variants: ON.pack.variants,
-          layers: tN().layers,
-          keepCircleShadows: ON.pack.keepCircleShadows
+          variants: ns.pack.variants,
+          layers: us().layers,
+          keepCircleShadows: ns.pack.keepCircleShadows
         },
-        harnessPolicy: nN()
+        harnessPolicy: ws()
       }
     }
-    async function iN(NN) {
-      var nN;
+    async function Ds(ss) {
+      var ws;
       const [{
-        shaderPackPage: tN,
-        harnessShaderPackMode: ON
+        shaderPackPage: us,
+        harnessShaderPackMode: ns
       }, {
-        getShaderPackPolicy: VN
-      }] = await Promise.all([Promise.resolve().then((() => eN(5279))), eN.e(122).then((() => eN(55351)))]);
-      return await tN.load(), null !== (nN = ON()) && void 0 !== nN ? nN : VN(NN)
+        getShaderPackPolicy: cs
+      }] = await Promise.all([Promise.resolve().then((() => Gs(5141))), Gs.e(122).then((() => Gs(55004)))]);
+      return await us.load(), null !== (ws = ns()) && void 0 !== ws ? ws : cs(ss)
     }
   },
-  40154: (NN, nN, eN) => {
-    eN.d(nN, {
-      b: () => KN,
-      c: () => TN,
-      d: () => HN,
-      h: () => FN,
-      k: () => fN,
-      m: () => dN
+  40031: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => Ks,
+      f: () => Qs,
+      i: () => bs,
+      k: () => os,
+      m: () => Zs,
+      q: () => Ps
     });
-    var tN = eN(39777),
-      ON = eN(40160);
-    const VN = "atlas:",
-      uN = 3e4;
-    class KN extends Error {
-      constructor(NN, nN) {
-        super(`fetching ${NN} answered HTTP ${nN}`), this.url = NN, this.status = nN, this.name = "TerrainTextureFetchError"
+    var us = Gs(39644),
+      ns = Gs(40037);
+    const cs = "atlas:",
+      Es = 3e4;
+    class Ks extends Error {
+      constructor(ss, ws) {
+        super(`fetching ${ss} answered HTTP ${ws}`), this.url = ss, this.status = ws, this.name = "TerrainTextureFetchError"
       }
     }
 
-    function HN(NN) {
-      if (!NN.startsWith(VN)) return null;
-      const nN = Number(NN.slice(VN.length));
-      return Number.isInteger(nN) && nN >= 0 ? nN : null
+    function bs(ss) {
+      if (!ss.startsWith(cs)) return null;
+      const ws = Number(ss.slice(cs.length));
+      return Number.isInteger(ws) && ws >= 0 ? ws : null
     }
-    async function FN() {
-      const NN = await eN.e(268).then((() => eN(37637)));
+    async function os() {
+      const ss = await Gs.e(268).then((() => Gs(37562)));
       return {
-        atlasSheets: NN.blockAtlasUrls,
-        texture: nN => {
-          var eN, tN, VN;
-          return null !== (eN = null !== (tN = null !== (VN = NN.animatedBlockTextures[nN]) && void 0 !== VN ? VN : NN.rotatedBlockTextures[nN]) && void 0 !== tN ? tN : ON.b[nN]) && void 0 !== eN ? eN : null
+        atlasSheets: ss.blockAtlasUrls,
+        texture: ws => {
+          var Gs, us, cs;
+          return null !== (Gs = null !== (us = null !== (cs = ss.animatedBlockTextures[ws]) && void 0 !== cs ? cs : ss.rotatedBlockTextures[ws]) && void 0 !== us ? us : ns.b[ws]) && void 0 !== Gs ? Gs : null
         }
       }
     }
-    async function fN(NN) {
-      const nN = new AbortController,
-        eN = setTimeout((() => {
-          nN.abort(new DOMException(`${NN} took over ${uN} ms`, "TimeoutError"))
-        }), uN);
-      let tN;
+    async function Zs(ss) {
+      const ws = new AbortController,
+        Gs = setTimeout((() => {
+          ws.abort(new DOMException(`${ss} took over ${Es} ms`, "TimeoutError"))
+        }), Es);
+      let us;
       try {
-        const eN = await fetch(NN, {
-          signal: nN.signal
+        const Gs = await fetch(ss, {
+          signal: ws.signal
         });
-        if (!eN.ok) throw new KN(NN, eN.status);
-        tN = await eN.blob()
+        if (!Gs.ok) throw new Ks(ss, Gs.status);
+        us = await Gs.blob()
       } finally {
-        clearTimeout(eN)
+        clearTimeout(Gs)
       }
-      const ON = await createImageBitmap(tN, {
+      const ns = await createImageBitmap(us, {
         premultiplyAlpha: "none",
         colorSpaceConversion: "none"
       });
       try {
-        return dN(ON)
+        return Ps(ns)
       } finally {
-        ON.close()
+        ns.close()
       }
     }
-    const rN = 8192;
+    const Us = 8192;
 
-    function dN(NN) {
+    function Ps(ss) {
       const {
-        width: nN,
-        height: eN
-      } = NN, ON = Math.max(1, Math.min(eN, rN)), VN = (0, tN.c)(nN, ON, {
+        width: ws,
+        height: Gs
+      } = ss, ns = Math.max(1, Math.min(Gs, Us)), cs = (0, us.i)(ws, ns, {
         willReadFrequently: !0
       });
-      if (!VN) throw new Error("no 2D context to read the texture back");
-      VN.globalCompositeOperation = "copy";
-      const uN = new Uint8Array(nN * eN * 4);
-      for (let tN = 0; tN < eN; tN += ON) {
-        const KN = Math.min(ON, eN - tN);
-        VN.drawImage(NN, 0, tN, nN, KN, 0, 0, nN, KN), uN.set(VN.getImageData(0, 0, nN, KN).data, tN * nN * 4)
+      if (!cs) throw new Error("no 2D context to read the texture back");
+      cs.globalCompositeOperation = "copy";
+      const Es = new Uint8Array(ws * Gs * 4);
+      for (let us = 0; us < Gs; us += ns) {
+        const Ks = Math.min(ns, Gs - us);
+        cs.drawImage(ss, 0, us, ws, Ks, 0, 0, ws, Ks), Es.set(cs.getImageData(0, 0, ws, Ks).data, us * ws * 4)
       }
       return {
-        width: nN,
-        height: eN,
-        pixels: uN
+        width: ws,
+        height: Gs,
+        pixels: Es
       }
     }
-    async function LN(NN, nN) {
-      let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : fN;
-      const tN = [],
-        ON = await Promise.all(NN.map((async NN => {
-          var ON, uN;
-          const KN = null !== (ON = null === (uN = nN.decoded) || void 0 === uN ? void 0 : uN.call(nN, NN)) && void 0 !== ON ? ON : null,
-            FN = null === KN ? function(NN, nN) {
-              if (NN.startsWith(VN)) {
-                var eN;
-                const tN = HN(NN);
-                return null === tN ? null : null !== (eN = nN.atlasSheets[tN]) && void 0 !== eN ? eN : null
+    async function xs(ss, ws) {
+      let Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Zs;
+      const us = [],
+        ns = await Promise.all(ss.map((async ss => {
+          var ns, Es;
+          const Ks = null !== (ns = null === (Es = ws.decoded) || void 0 === Es ? void 0 : Es.call(ws, ss)) && void 0 !== ns ? ns : null,
+            os = null === Ks ? function(ss, ws) {
+              if (ss.startsWith(cs)) {
+                var Gs;
+                const us = bs(ss);
+                return null === us ? null : null !== (Gs = ws.atlasSheets[us]) && void 0 !== Gs ? Gs : null
               }
-              return nN.texture(NN)
-            }(NN, nN) : null,
-            fN = null !== KN && void 0 !== KN ? KN : null === FN ? null : eN(FN);
-          if (null === fN) return tN.push({
-            name: NN,
-            url: FN,
-            error: new Error(`no URL for terrain texture ${NN}`)
+              return ws.texture(ss)
+            }(ss, ws) : null,
+            Zs = null !== Ks && void 0 !== Ks ? Ks : null === os ? null : Gs(os);
+          if (null === Zs) return us.push({
+            name: ss,
+            url: os,
+            error: new Error(`no URL for terrain texture ${ss}`)
           }), null;
           try {
-            const nN = await fN;
-            if (nN.pixels.byteLength !== nN.width * nN.height * 4) throw new Error(`decoded ${nN.pixels.byteLength} bytes for ${nN.width}x${nN.height} texels`);
+            const ws = await Zs;
+            if (ws.pixels.byteLength !== ws.width * ws.height * 4) throw new Error(`decoded ${ws.pixels.byteLength} bytes for ${ws.width}x${ws.height} texels`);
             return {
-              name: NN,
-              texture: nN
+              name: ss,
+              texture: ws
             }
-          } catch (rN) {
-            return tN.push({
-              name: NN,
-              url: FN,
-              error: rN
+          } catch (Us) {
+            return us.push({
+              name: ss,
+              url: os,
+              error: Us
             }), null
           }
         }))),
-        uN = ON.filter((NN => null !== NN)),
-        KN = new Uint32Array(2 * uN.length);
-      uN.forEach(((NN, nN) => {
+        Es = ns.filter((ss => null !== ss)),
+        Ks = new Uint32Array(2 * Es.length);
+      Es.forEach(((ss, ws) => {
         let {
-          texture: eN
-        } = NN;
-        KN[2 * nN] = eN.width, KN[2 * nN + 1] = eN.height
+          texture: Gs
+        } = ss;
+        Ks[2 * ws] = Gs.width, Ks[2 * ws + 1] = Gs.height
       }));
       return {
         handOver: {
-          names: uN.map((NN => {
+          names: Es.map((ss => {
             let {
-              name: nN
-            } = NN;
-            return nN
+              name: ws
+            } = ss;
+            return ws
           })),
-          textures: uN.map((NN => {
+          textures: Es.map((ss => {
             let {
-              texture: nN
-            } = NN;
-            return nN.pixels
+              texture: ws
+            } = ss;
+            return ws.pixels
           })),
-          sizes: KN
+          sizes: Ks
         },
-        failures: tN
+        failures: us
       }
     }
-    const BN = [2e3, 1e4, 3e4, 6e4, 12e4];
+    const qs = [2e3, 1e4, 3e4, 6e4, 12e4];
 
-    function jN() {}
-    class TN {
-      constructor(NN) {
-        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : BN,
-          eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1048576;
-        this.core = NN, this.retryMs = nN, this.keepBelow = eN, this.started = 0, this.landed = 0, this.current = null, this.restoring = null
+    function ks() {}
+    class Qs {
+      constructor(ss) {
+        let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : qs,
+          Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1048576;
+        this.core = ss, this.retryMs = ws, this.keepBelow = Gs, this.started = 0, this.landed = 0, this.current = null, this.restoring = null
       }
-      async swap(NN) {
-        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : FN,
-          eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        const tN = ++this.started,
-          ON = {
-            decode: eN.decode,
-            wholeAtlas: eN.wholeAtlas
+      async swap(ss) {
+        let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : os,
+          Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        const us = ++this.started,
+          ns = {
+            decode: Gs.decode,
+            wholeAtlas: Gs.wholeAtlas
           };
-        return this.loadAndHandOver(nN, ON, NN, (() => {
-          var NN;
-          return tN < this.landed || !1 === (null === (NN = eN.wanted) || void 0 === NN ? void 0 : NN.call(eN))
+        return this.loadAndHandOver(ws, ns, ss, (() => {
+          var ss;
+          return us < this.landed || !1 === (null === (ss = Gs.wanted) || void 0 === ss ? void 0 : ss.call(Gs))
         }), {
-          onTaken: (NN, eN) => {
-            this.landed = tN, this.current = {
-              mine: tN,
-              sources: nN,
-              load: ON,
-              jr: NN,
-              failed: eN
+          onTaken: (ss, Gs) => {
+            this.landed = us, this.current = {
+              mine: us,
+              sources: ws,
+              load: ns,
+              Uo: ss,
+              failed: Gs
             }
           }
         })
       }
-      restore(NN) {
-        var nN;
-        const eN = this.current;
-        if (null === eN) return Promise.resolve(null);
-        if ((null === (nN = this.restoring) || void 0 === nN ? void 0 : nN.mine) === eN.mine) return this.restoring.done;
-        const tN = {
-          mine: eN.mine,
-          done: this.restoreLanded(eN, NN).finally((() => {
-            this.restoring === tN && (this.restoring = null)
+      restore(ss) {
+        var ws;
+        const Gs = this.current;
+        if (null === Gs) return Promise.resolve(null);
+        if ((null === (ws = this.restoring) || void 0 === ws ? void 0 : ws.mine) === Gs.mine) return this.restoring.done;
+        const us = {
+          mine: Gs.mine,
+          done: this.restoreLanded(Gs, ss).finally((() => {
+            this.restoring === us && (this.restoring = null)
           }))
         };
-        return this.restoring = tN, tN.done
+        return this.restoring = us, us.done
       }
-      async restoreLanded(NN, nN) {
-        const eN = () => this.landed !== NN.mine,
+      async restoreLanded(ss, ws) {
+        const Gs = () => this.landed !== ss.mine,
           {
-            jr: tN
-          } = NN;
-        if (null !== tN) return this.stopped() ? null : this.core.setTerrainTextures(tN.names, tN.textures, tN.sizes);
-        let ON = nN;
-        for (let VN = 0;; VN++) {
-          const nN = this.retryMs.at(VN),
-            tN = {
-              allOrNothingExcept: void 0 === nN ? void 0 : NN.failed
+            Uo: us
+          } = ss;
+        if (null !== us) return this.stopped() ? null : this.core.setTerrainTextures(us.names, us.textures, us.sizes);
+        let ns = ws;
+        for (let cs = 0;; cs++) {
+          const ws = this.retryMs.at(cs),
+            us = {
+              allOrNothingExcept: void 0 === ws ? void 0 : ss.failed
             },
-            uN = await this.loadAndHandOver(NN.sources, NN.load, ON, eN, tN);
-          if (!1 !== uN || void 0 === nN || this.stopped()) return uN;
-          if (ON = jN, await new Promise((NN => {
-              setTimeout(NN, nN)
-            })), eN()) return null
+            Es = await this.loadAndHandOver(ss.sources, ss.load, ns, Gs, us);
+          if (!1 !== Es || void 0 === ws || this.stopped()) return Es;
+          if (ns = ks, await new Promise((ss => {
+              setTimeout(ss, ws)
+            })), Gs()) return null
         }
       }
       stopped() {
         return !0 === this.core.isStopped
       }
-      async loadAndHandOver(NN, nN, eN, tN) {
-        let ON = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
+      async loadAndHandOver(ss, ws, Gs, us) {
+        let ns = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
         if (this.stopped()) return null;
-        const VN = this.core.terrainTextureNames();
-        var uN;
-        if (0 === VN.length) return null === (uN = ON.onTaken) || void 0 === uN || uN.call(ON, null, new Set), !0;
-        let KN, FN;
+        const cs = this.core.terrainTextureNames();
+        var Es;
+        if (0 === cs.length) return null === (Es = ns.onTaken) || void 0 === Es || Es.call(ns, null, new Set), !0;
+        let Ks, os;
         try {
-          KN = await NN(), FN = await LN(VN, KN, nN.decode)
-        } catch (TN) {
-          return tN() ? null : (eN({
+          Ks = await ss(), os = await xs(cs, Ks, ws.decode)
+        } catch (Qs) {
+          return us() ? null : (Gs({
             name: null,
             url: null,
-            error: TN
+            error: Qs
           }), !1)
         }
-        if (tN() || this.stopped()) return null;
-        for (const HN of FN.failures) eN(HN);
-        const fN = ON.allOrNothingExcept;
-        if (void 0 !== fN && FN.failures.some((NN => {
+        if (us() || this.stopped()) return null;
+        for (const bs of os.failures) Gs(bs);
+        const Zs = ns.allOrNothingExcept;
+        if (void 0 !== Zs && os.failures.some((ss => {
             let {
-              name: nN
-            } = NN;
-            return null === nN || !fN.has(nN)
-          })) || !0 === nN.wholeAtlas && FN.failures.some((NN => {
+              name: ws
+            } = ss;
+            return null === ws || !Zs.has(ws)
+          })) || !0 === ws.wholeAtlas && os.failures.some((ss => {
             let {
-              name: nN
-            } = NN;
-            return null === nN || null !== HN(nN)
+              name: ws
+            } = ss;
+            return null === ws || null !== bs(ws)
           }))) return !1;
         const {
-          handOver: rN
-        } = FN, dN = function(NN) {
-          return NN.textures.reduce(((NN, nN) => NN + nN.byteLength), 0)
-        }(rN) < this.keepBelow, BN = this.core.setTerrainTextures(rN.names, rN.textures, rN.sizes, dN ? void 0 : () => {
-          !async function(NN, nN) {
-            await nN;
+          handOver: Us
+        } = os, Ps = function(ss) {
+          return ss.textures.reduce(((ss, ws) => ss + ws.byteLength), 0)
+        }(Us) < this.keepBelow, qs = this.core.setTerrainTextures(Us.names, Us.textures, Us.sizes, Ps ? void 0 : () => {
+          !async function(ss, ws) {
+            await ws;
             for (const {
-                buffer: tN
+                buffer: us
               }
-              of NN) {
-              const NN = tN;
-              var eN;
-              if (!NN.detached) null === (eN = NN.transfer) || void 0 === eN || eN.call(NN, 0)
+              of ss) {
+              const ss = us;
+              var Gs;
+              if (!ss.detached) null === (Gs = ss.transfer) || void 0 === Gs || Gs.call(ss, 0)
             }
-          }(rN.textures, KN.heldUntil)
+          }(Us.textures, Ks.heldUntil)
         });
-        if (BN) {
-          var jN;
-          const NN = new Set(FN.failures.flatMap((NN => {
+        if (qs) {
+          var ks;
+          const ss = new Set(os.failures.flatMap((ss => {
             let {
-              name: nN
-            } = NN;
-            return null === nN ? [] : [nN]
+              name: ws
+            } = ss;
+            return null === ws ? [] : [ws]
           })));
-          null === (jN = ON.onTaken) || void 0 === jN || jN.call(ON, dN ? rN : null, NN)
+          null === (ks = ns.onTaken) || void 0 === ks || ks.call(ns, Ps ? Us : null, ss)
         }
-        return BN
+        return qs
       }
     }
   },
-  37339: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => FN,
-      g: () => dN,
-      h: () => fN
+  37236: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => os,
+      h: () => Ps,
+      k: () => Zs
     });
-    var tN = eN(921),
-      ON = eN(125),
-      VN = eN(804),
-      uN = eN(1047);
-    const KN = new Set(["mali_bifrost"]);
+    var us = Gs(884),
+      ns = Gs(100),
+      cs = Gs(755),
+      Es = Gs(980);
+    const Ks = new Set(["mali_bifrost"]);
 
-    function HN() {
+    function bs() {
       return !1
     }
 
-    function FN() {
-      if (uN.e) return;
-      const NN = (0, ON.pageOperatingSystem)();
-      if ("android" !== NN && "windows" !== NN) return;
-      if ("windows" === NN) {
-        if ((0, uN.b)("webgl_default")) return;
-        return NN => "qualcomm" === (0, ON.normaliseGpuVendor)((0, VN.c)(NN).vendor)
+    function os() {
+      if (Es.g) return;
+      const ss = (0, ns.pageOperatingSystem)();
+      if ("android" !== ss && "windows" !== ss) return;
+      if ("windows" === ss) {
+        if ((0, Es.c)("webgl_default")) return;
+        return ss => "qualcomm" === (0, ns.normaliseGpuVendor)((0, cs.c)(ss).vendor)
       }
-      const nN = (0, tN.q)();
-      return null !== nN && KN.has(nN) ? (0, uN.b)("bifrost_webgl2") ? void 0 : NN => (0, tN.p)((0, VN.c)(NN).vendor, nN) : (0, uN.b)("webgl_default") ? void 0 : HN
+      const ws = (0, us.r)();
+      return null !== ws && Ks.has(ws) ? (0, Es.c)("bifrost_webgl2") ? void 0 : ss => (0, us.n)((0, cs.c)(ss).vendor, ws) : (0, Es.c)("webgl_default") ? void 0 : bs
     }
 
-    function fN(NN, nN) {
-      return "override" === NN ? () => !0 : "setting" === NN ? rN : nN()
+    function Zs(ss, ws) {
+      return "override" === ss ? () => !0 : "setting" === ss ? Us : ws()
     }
 
-    function rN(NN) {
+    function Us(ss) {
       const {
-        vendor: nN,
-        architecture: eN
-      } = (0, VN.c)(NN);
-      return "powervr_rogue" !== (0, tN.k)(nN, eN) || "powervr_b_d" === (0, tN.q)()
+        vendor: ws,
+        architecture: Gs
+      } = (0, cs.c)(ss);
+      return "powervr_rogue" !== (0, us.j)(ws, Gs) || "powervr_b_d" === (0, us.r)()
     }
-    async function dN(NN) {
+    async function Ps(ss) {
       try {
-        const nN = fN(NN ? "setting" : "default", FN),
-          eN = navigator.gpu;
-        if (void 0 === nN || nN === HN || void 0 === eN) return !1;
-        const tN = await (0, VN.m)(eN, {
+        const ws = Zs(ss ? "setting" : "default", os),
+          Gs = navigator.gpu;
+        if (void 0 === ws || ws === bs || void 0 === Gs) return !1;
+        const us = await (0, cs.k)(Gs, {
           seed: !1,
-          compatibility: nN
+          compatibility: ws
         });
-        return "string" !== typeof tN && tN.compatibility && !(0, VN.j)(tN.adapter)
-      } catch (nN) {
-        return console.error("WebGPU compatibility-mode adapter request failed.", nN), !1
+        return "string" !== typeof us && us.compatibility && !(0, cs.h)(us.adapter)
+      } catch (ws) {
+        return console.error("WebGPU compatibility-mode adapter request failed.", ws), !1
       }
     }
   },
-  40021: (NN, nN, eN) => {
-    eN.d(nN, {
-      b: () => HN,
-      d: () => FN
+  39902: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => bs,
+      i: () => os
     });
-    var tN = eN(125),
-      ON = eN(6336);
-    const VN = "webgpuPipeline";
+    var us = Gs(100),
+      ns = Gs(6164);
+    const cs = "webgpuPipeline";
 
-    function uN(NN) {
-      return NN.split(".").slice(0, 2).join("_").replace(/[^0-9_]/g, "")
+    function Es(ss) {
+      return ss.split(".").slice(0, 2).join("_").replace(/[^0-9_]/g, "")
     }
-    let KN = null;
+    let Ks = null;
 
-    function HN() {
-      if (null === KN) try {
-        NN = (0, tN.getBrowserName)(), nN = (0, tN.getBrowserVersion)(), eN = (0, tN.getOperatingSystem)(), ON = (0, tN.getOperatingSystemVersion)(), KN = `${NN.toLowerCase().replace(/[^a-z0-9]/g,"")}_${void 0===nN?"unknown":uN(nN)}-${eN}${void 0===ON?"":`_${uN(ON)}`}`
-      } catch (VN) {
-        console.warn("The user agent couldn't be read for its browser code", VN), KN = "unknown"
+    function bs() {
+      if (null === Ks) try {
+        ss = (0, us.getBrowserName)(), ws = (0, us.getBrowserVersion)(), Gs = (0, us.getOperatingSystem)(), ns = (0, us.getOperatingSystemVersion)(), Ks = `${ss.toLowerCase().replace(/[^a-z0-9]/g,"")}_${void 0===ws?"unknown":Es(ws)}-${Gs}${void 0===ns?"":`_${Es(ns)}`}`
+      } catch (cs) {
+        console.warn("The user agent couldn't be read for its browser code", cs), Ks = "unknown"
       }
-      var NN, nN, eN, ON;
-      return KN
+      var ss, ws, Gs, ns;
+      return Ks
     }
 
-    function FN() {
-      let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : GPUDevice.prototype;
-      const nN = `WGPU-${HN()}`,
-        tN = (NN, tN) => {
+    function os() {
+      let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : GPUDevice.prototype;
+      const ws = `WGPU-${bs()}`,
+        us = (ss, us) => {
           const {
-            reason: uN,
-            message: KN
-          } = tN, HN = String(KN);
-          if ((0, ON.t)(uN, HN)) return;
-          const FN = {
-            pipeline: null !== NN && void 0 !== NN ? NN : "",
-            reason: String(uN),
-            browserMessage: HN
+            reason: Es,
+            message: Ks
+          } = us, bs = String(Ks);
+          if ((0, ns.r)(Es, bs)) return;
+          const os = {
+            pipeline: null !== ss && void 0 !== ss ? ss : "",
+            reason: String(Es),
+            browserMessage: bs
           };
-          Promise.resolve().then((() => eN(40010))).then((NN => {
+          Promise.resolve().then((() => Gs(39889))).then((ss => {
             let {
-              reportCrash: eN
-            } = NN;
-            eN({
+              reportCrash: Gs
+            } = ss;
+            Gs({
               kind: "coreError",
-              code: nN,
-              site: VN,
+              code: ws,
+              site: cs,
               fatal: !1,
-              message: `${FN.pipeline} ${FN.reason}: ${FN.browserMessage}`,
-              details: FN,
-              error: tN
+              message: `${os.pipeline} ${os.reason}: ${os.browserMessage}`,
+              details: os,
+              error: us
             })
-          })).catch((NN => {
-            console.warn("A rejected WebGPU pipeline compile couldn't be reported", NN)
+          })).catch((ss => {
+            console.warn("A rejected WebGPU pipeline compile couldn't be reported", ss)
           }))
         },
-        uN = NN.createRenderPipelineAsync;
-      NN.createRenderPipelineAsync = function(NN) {
-        return uN.call(this, NN).catch((nN => {
-          throw tN(NN.label, nN), nN
+        Es = ss.createRenderPipelineAsync;
+      ss.createRenderPipelineAsync = function(ss) {
+        return Es.call(this, ss).catch((ws => {
+          throw us(ss.label, ws), ws
         }))
       };
-      const KN = NN.createComputePipelineAsync;
-      NN.createComputePipelineAsync = function(NN) {
-        return KN.call(this, NN).catch((nN => {
-          throw tN(NN.label, nN), nN
+      const Ks = ss.createComputePipelineAsync;
+      ss.createComputePipelineAsync = function(ss) {
+        return Ks.call(this, ss).catch((ws => {
+          throw us(ss.label, ws), ws
         }))
       }
     }
   },
-  39961: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => KN,
-      i: () => HN
+  39832: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => Ks,
+      e: () => bs
     });
-    var tN = eN(812);
-    let ON = !1;
+    var us = Gs(761);
+    let ns = !1;
 
-    function VN() {
-      let NN = null;
+    function cs() {
+      let ss = null;
       try {
-        return NN = document.createElement("canvas").getContext("webgl2"), null !== NN
+        return ss = document.createElement("canvas").getContext("webgl2"), null !== ss
       } catch {
         return !1
       } finally {
         try {
-          var nN, eN;
-          null === (nN = NN) || void 0 === nN || null === (eN = nN.getExtension("WEBGL_lose_context")) || void 0 === eN || eN.loseContext()
+          var ws, Gs;
+          null === (ws = ss) || void 0 === ws || null === (Gs = ws.getExtension("WEBGL_lose_context")) || void 0 === Gs || Gs.loseContext()
         } catch {}
       }
     }
 
-    function uN() {
-      "hidden" === document.visibilityState && (ON = !1, document.removeEventListener("visibilitychange", uN))
+    function Es() {
+      "hidden" === document.visibilityState && (ns = !1, document.removeEventListener("visibilitychange", Es))
     }
 
-    function KN() {
-      ON || "visible" !== document.visibilityState || !(0, tN.n)() && !VN() || (ON = !0, document.addEventListener("visibilitychange", uN))
+    function Ks() {
+      ns || "visible" !== document.visibilityState || !(0, us.o)() && !cs() || (ns = !0, document.addEventListener("visibilitychange", Es))
     }
 
-    function HN() {
-      return ON || VN()
+    function bs() {
+      return ns || cs()
     }
   },
-  9117: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => GN,
-      g: () => sN,
-      h: () => wN,
-      i: () => iN
+  8892: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => Os,
+      g: () => Is,
+      j: () => ys,
+      m: () => Ds
     });
-    var tN = eN(9126);
-    const ON = 8,
-      VN = 3,
-      uN = 1,
-      KN = 2,
-      HN = 4,
-      FN = 8,
-      fN = 16,
-      rN = 32,
-      dN = 64,
-      LN = 128,
-      BN = 256,
-      jN = 512,
-      TN = 1024,
-      hN = 2048,
-      RN = 16384,
-      XN = 32768,
-      YN = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", tN.m, tN.j];
+    var us = Gs(8900);
+    const ns = 8,
+      cs = 3,
+      Es = 1,
+      Ks = 2,
+      bs = 4,
+      os = 8,
+      Zs = 16,
+      Us = 32,
+      Ps = 64,
+      xs = 128,
+      qs = 256,
+      ks = 512,
+      Qs = 1024,
+      Ms = 2048,
+      ls = 16384,
+      Cs = 32768,
+      ms = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", us.j, us.h];
 
-    function gN(NN) {
-      if (!NN) return 0;
-      const nN = YN.indexOf(NN);
-      if (nN <= 0) throw new Error(`"${NN}" is not a shader pack hook function`);
-      return nN
+    function gs(ss) {
+      if (!ss) return 0;
+      const ws = ms.indexOf(ss);
+      if (ws <= 0) throw new Error(`"${ss}" is not a shader pack hook function`);
+      return ws
     }
 
-    function JN(NN) {
-      if (0 === NN) return null;
-      const nN = YN[NN];
-      if (void 0 === nN) throw new Error(`${NN} is not a shader pack hook function id`);
-      return nN
+    function rs(ss) {
+      if (0 === ss) return null;
+      const ws = ms[ss];
+      if (void 0 === ws) throw new Error(`${ss} is not a shader pack hook function id`);
+      return ws
     }
 
-    function iN(NN) {
-      const nN = tN.c.length;
+    function Ds(ss) {
+      const ws = us.b.length;
       return {
-        strict: NN >= nN,
-        program: tN.c[NN % nN]
+        strict: ss >= ws,
+        program: us.b[ss % ws]
       }
     }
 
-    function wN(NN) {
-      return Number(NN.strict) * tN.c.length + tN.c.indexOf(NN.program)
+    function ys(ss) {
+      return Number(ss.strict) * us.b.length + us.b.indexOf(ss.program)
     }
 
-    function ZN(NN) {
-      return "" === NN ? [] : NN.split(" ")
+    function Fs(ss) {
+      return "" === ss ? [] : ss.split(" ")
     }
 
-    function bN(NN) {
-      if (null === NN) return 0;
-      if (NN === tN.m) return BN;
-      if (NN === tN.j) return jN;
-      throw new Error(`"${NN}" is not what bloxdSky calls`)
+    function zs(ss) {
+      if (null === ss) return 0;
+      if (ss === us.j) return qs;
+      if (ss === us.h) return ks;
+      throw new Error(`"${ss}" is not what bloxdSky calls`)
     }
 
-    function GN(NN) {
-      const nN = {
-        variantFlags: new Uint16Array(ON),
-        hooks: new Uint8Array(ON * VN),
-        moduleCodes: Array(ON).fill(""),
-        reads: Array(2 * ON).fill("")
+    function Os(ss) {
+      const ws = {
+        variantFlags: new Uint16Array(ns),
+        hooks: new Uint8Array(ns * cs),
+        moduleCodes: Array(ns).fill(""),
+        reads: Array(2 * ns).fill("")
       };
-      for (const eN of NN) {
-        const NN = wN(eN.key),
-          tN = (NN, nN) => null === eN.hooks.surface || eN.reads.fragment.includes(NN) ? 0 : nN;
-        nN.variantFlags[NN] = (eN.sceneDepth ? uN : 0) | (eN.movesVertices ? KN : 0) | (eN.sunShadow ? HN : 0) | (eN.airShadow ? FN : 0) | (eN.discards ? fN : 0) | tN("localPosition", rN) | tN("enchantSpeed", dN) | tN("enchantTier", LN) | bN(eN.sky) | (eN.noise ? TN : 0) | (eN.stars ? hN : 0) | (eN.texel ? RN : 0) | (eN.skyCells ? XN : 0), nN.hooks[NN * VN] = gN(eN.hooks.vertex), nN.hooks[NN * VN + 1] = gN(eN.hooks.surface), nN.hooks[NN * VN + 2] = gN(eN.hooks.light), nN.moduleCodes[NN] = eN.moduleCode, nN.reads[2 * NN] = eN.reads.vertex.join(" "), nN.reads[2 * NN + 1] = eN.reads.fragment.join(" ")
+      for (const Gs of ss) {
+        const ss = ys(Gs.key),
+          us = (ss, ws) => null === Gs.hooks.surface || Gs.reads.fragment.includes(ss) ? 0 : ws;
+        ws.variantFlags[ss] = (Gs.sceneDepth ? Es : 0) | (Gs.movesVertices ? Ks : 0) | (Gs.sunShadow ? bs : 0) | (Gs.airShadow ? os : 0) | (Gs.discards ? Zs : 0) | us("localPosition", Us) | us("enchantSpeed", Ps) | us("enchantTier", xs) | zs(Gs.sky) | (Gs.noise ? Qs : 0) | (Gs.stars ? Ms : 0) | (Gs.texel ? ls : 0) | (Gs.skyCells ? Cs : 0), ws.hooks[ss * cs] = gs(Gs.hooks.vertex), ws.hooks[ss * cs + 1] = gs(Gs.hooks.surface), ws.hooks[ss * cs + 2] = gs(Gs.hooks.light), ws.moduleCodes[ss] = Gs.moduleCode, ws.reads[2 * ss] = Gs.reads.vertex.join(" "), ws.reads[2 * ss + 1] = Gs.reads.fragment.join(" ")
       }
-      if (NN.some((NN => void 0 !== NN.retryModuleCode))) {
-        const eN = Array(ON).fill("");
-        for (const nN of NN) eN[wN(nN.key)] = nN.retryModuleCode ?? "";
-        nN.moduleCodes.push(...eN)
+      if (ss.some((ss => void 0 !== ss.retryModuleCode))) {
+        const Gs = Array(ns).fill("");
+        for (const ws of ss) Gs[ys(ws.key)] = ws.retryModuleCode ?? "";
+        ws.moduleCodes.push(...Gs)
       }
-      return nN
+      return ws
     }
 
-    function sN(NN) {
+    function Is(ss) {
       const {
-        hooks: nN,
-        moduleCodes: eN,
-        reads: rN
-      } = NN;
-      return Array.from(NN.variantFlags, ((NN, dN) => {
-        const LN = dN * VN,
-          YN = eN[ON + dN];
+        hooks: ws,
+        moduleCodes: Gs,
+        reads: Us
+      } = ss;
+      return Array.from(ss.variantFlags, ((ss, Ps) => {
+        const xs = Ps * cs,
+          ms = Gs[ns + Ps];
         return {
-          key: iN(dN),
+          key: Ds(Ps),
           hooks: {
-            vertex: JN(nN[LN]),
-            surface: JN(nN[LN + 1]),
-            light: JN(nN[LN + 2])
+            vertex: rs(ws[xs]),
+            surface: rs(ws[xs + 1]),
+            light: rs(ws[xs + 2])
           },
-          moduleCode: eN[dN],
-          sceneDepth: 0 !== (NN & uN),
-          sunShadow: 0 !== (NN & HN),
-          airShadow: 0 !== (NN & FN),
-          movesVertices: 0 !== (NN & KN),
-          discards: 0 !== (NN & fN),
-          sky: 0 !== (NN & BN) ? tN.m : 0 !== (NN & jN) ? tN.j : null,
-          noise: 0 !== (NN & TN),
-          stars: 0 !== (NN & hN),
-          texel: 0 !== (NN & RN),
-          skyCells: 0 !== (NN & XN),
-          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(eN[dN]),
+          moduleCode: Gs[Ps],
+          sceneDepth: 0 !== (ss & Es),
+          sunShadow: 0 !== (ss & bs),
+          airShadow: 0 !== (ss & os),
+          movesVertices: 0 !== (ss & Ks),
+          discards: 0 !== (ss & Zs),
+          sky: 0 !== (ss & qs) ? us.j : 0 !== (ss & ks) ? us.h : null,
+          noise: 0 !== (ss & Qs),
+          stars: 0 !== (ss & Ms),
+          texel: 0 !== (ss & ls),
+          skyCells: 0 !== (ss & Cs),
+          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(Gs[Ps]),
           reads: {
-            vertex: ZN(rN[2 * dN]),
-            fragment: ZN(rN[2 * dN + 1])
+            vertex: Fs(Us[2 * Ps]),
+            fragment: Fs(Us[2 * Ps + 1])
           },
-          ...YN ? {
-            retryModuleCode: YN
+          ...ms ? {
+            retryModuleCode: ms
           } : {}
         }
       }))
     }
   },
-  40128: (NN, nN, eN) => {
-    eN.d(nN, {
-      A: () => HN,
-      C: () => uN,
-      F: () => XN,
-      H: () => TN,
-      I: () => hN,
-      M: () => RN,
-      e: () => ON,
-      g: () => tN,
-      k: () => jN,
-      m: () => LN,
-      o: () => YN,
-      p: () => fN,
-      q: () => rN,
-      u: () => VN,
-      v: () => FN,
-      w: () => KN
+  40006: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      A: () => Ks,
+      D: () => bs,
+      H: () => Es,
+      J: () => Cs,
+      M: () => Qs,
+      P: () => Ms,
+      T: () => ls,
+      c: () => ns,
+      g: () => us,
+      h: () => ks,
+      l: () => xs,
+      n: () => ms,
+      q: () => Zs,
+      t: () => Us,
+      w: () => cs,
+      y: () => os
     });
-    const tN = 3,
-      ON = 0,
-      VN = 1,
-      uN = 2,
-      KN = {
+    const us = 3,
+      ns = 0,
+      cs = 1,
+      Es = 2,
+      Ks = {
         uniform: 3,
-        dL: 4,
+        UU: 4,
         special: 5,
         volume: 6,
         sampler: 7,
         entities: 8,
         entityGrids: 9
       },
-      HN = 10,
-      FN = {
+      bs = 10,
+      os = {
         uniform: 11,
         cube: 12,
         sampler: 13,
         lookup: 22,
         lookupSampler: 23
       },
-      fN = {
+      Zs = {
         texture: 14,
         sampler: 15
       },
-      rN = 256,
-      dN = "BloxdPackInputs",
-      LN = "bloxdPackInputs",
-      BN = [{
+      Us = 256,
+      Ps = "BloxdPackInputs",
+      xs = "bloxdPackInputs",
+      qs = [{
         name: "seconds",
         type: "f32",
         offset: 0
@@ -4787,91 +4787,91 @@ export const modules = {
         type: "vec3f",
         offset: 64
       }],
-      jN = 80;
+      ks = 80;
 
-    function TN() {
-      const NN = BN.map((NN => {
+    function Qs() {
+      const ss = qs.map((ss => {
           let {
-            name: nN,
-            type: eN
-          } = NN;
-          return `    ${nN}: ${eN},\n`
+            name: ws,
+            type: Gs
+          } = ss;
+          return `    ${ws}: ${Gs},\n`
         })).join(""),
-        nN = `@group(${tN})`,
-        eN = fN;
-      return `struct ${dN} {\n${NN}}\n${nN} @binding(${ON}) var<uniform> ${LN}: ${dN};\n${nN} @binding(${eN.texture}) var bloxdNoiseTexture: texture_2d<f32>;\n${nN} @binding(${eN.sampler}) var bloxdNoiseSampler: sampler;\n`
+        ws = `@group(${us})`,
+        Gs = Zs;
+      return `struct ${Ps} {\n${ss}}\n${ws} @binding(${ns}) var<uniform> ${xs}: ${Ps};\n${ws} @binding(${Gs.texture}) var bloxdNoiseTexture: texture_2d<f32>;\n${ws} @binding(${Gs.sampler}) var bloxdNoiseSampler: sampler;\n`
     }
 
-    function hN() {
-      const NN = new Uint8Array(rN * rN * 4);
-      for (let nN = 0; nN < NN.length; nN++) {
-        let eN = nN ^ nN >>> 16;
-        eN = Math.imul(eN, 2146121005), eN ^= eN >>> 15, eN = Math.imul(eN, 2221713035), NN[nN] = (eN ^ eN >>> 16) >>> 24
+    function Ms() {
+      const ss = new Uint8Array(Us * Us * 4);
+      for (let ws = 0; ws < ss.length; ws++) {
+        let Gs = ws ^ ws >>> 16;
+        Gs = Math.imul(Gs, 2146121005), Gs ^= Gs >>> 15, Gs = Math.imul(Gs, 2221713035), ss[ws] = (Gs ^ Gs >>> 16) >>> 24
       }
-      return NN
+      return ss
     }
 
-    function RN(NN, nN) {
-      const eN = new DataView(NN, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, jN),
-        [tN, ON, VN, uN, KN, HN] = BN;
-      eN.setFloat32(tN.offset, nN.seconds, !0), eN.setUint32(ON.offset, nN.lit ? 1 : 0, !0);
-      for (let FN = 0; FN < 3; FN++) eN.setInt32(VN.offset + 4 * FN, nN.renderOffset[FN], !0), eN.setFloat32(uN.offset + 4 * FN, nN.sunDirection[FN], !0), eN.setFloat32(KN.offset + 4 * FN, nN.eyePosition[FN], !0), eN.setFloat32(HN.offset + 4 * FN, nN.shadowDirection[FN], !0)
+    function ls(ss, ws) {
+      const Gs = new DataView(ss, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, ks),
+        [us, ns, cs, Es, Ks, bs] = qs;
+      Gs.setFloat32(us.offset, ws.seconds, !0), Gs.setUint32(ns.offset, ws.lit ? 1 : 0, !0);
+      for (let os = 0; os < 3; os++) Gs.setInt32(cs.offset + 4 * os, ws.renderOffset[os], !0), Gs.setFloat32(Es.offset + 4 * os, ws.sunDirection[os], !0), Gs.setFloat32(Ks.offset + 4 * os, ws.eyePosition[os], !0), Gs.setFloat32(bs.offset + 4 * os, ws.shadowDirection[os], !0)
     }
 
-    function XN(NN) {
-      const nN = new Uint32Array(Math.max(1, NN.length));
-      return NN.forEach(((NN, eN) => {
+    function Cs(ss) {
+      const ws = new Uint32Array(Math.max(1, ss.length));
+      return ss.forEach(((ss, Gs) => {
         let {
-          id: tN,
-          rotation: ON
-        } = NN;
-        nN[eN] = 65535 & tN | (3 & ON) << 16
-      })), nN
+          id: us,
+          rotation: ns
+        } = ss;
+        ws[Gs] = 65535 & us | (3 & ns) << 16
+      })), ws
     }
-    const YN = {
+    const ms = {
       off: 0,
       strict: 1,
       allow: 2
     }
   },
-  9126: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => tN,
-      g: () => VN,
-      j: () => uN,
-      m: () => ON,
-      n: () => FN,
-      p: () => fN,
-      s: () => KN,
-      v: () => HN
+  8900: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => us,
+      e: () => cs,
+      h: () => Es,
+      j: () => ns,
+      n: () => os,
+      o: () => Zs,
+      s: () => Ks,
+      v: () => bs
     });
-    const tN = ["terrain", "liquid", "model", "sky"],
-      ON = "bloxdSkyLight",
-      VN = "bloxdSky",
-      uN = "bloxdDefaultSkyLight";
+    const us = ["terrain", "liquid", "model", "sky"],
+      ns = "bloxdSkyLight",
+      cs = "bloxdSky",
+      Es = "bloxdDefaultSkyLight";
 
-    function KN() {
-      const NN = [];
-      for (const nN of [!1, !0])
-        for (const eN of tN) NN.push({
-          strict: nN,
-          program: eN
+    function Ks() {
+      const ss = [];
+      for (const ws of [!1, !0])
+        for (const Gs of us) ss.push({
+          strict: ws,
+          program: Gs
         });
-      return NN
+      return ss
     }
 
-    function HN(NN) {
-      return `${NN.strict?"strict":"allow"}.${NN.program}`
+    function bs(ss) {
+      return `${ss.strict?"strict":"allow"}.${ss.program}`
     }
 
-    function FN(NN) {
-      return !NN.hooks.vertex && !NN.hooks.surface && !NN.hooks.light
+    function os(ss) {
+      return !ss.hooks.vertex && !ss.hooks.surface && !ss.hooks.light
     }
 
-    function fN(NN, nN) {
-      return "off" !== nN && (null === NN || NN.some((NN => NN.key.strict === ("strict" === nN) && !FN(NN))))
+    function Zs(ss, ws) {
+      return "off" !== ws && (null === ss || ss.some((ss => ss.key.strict === ("strict" === ws) && !os(ss))))
     }
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

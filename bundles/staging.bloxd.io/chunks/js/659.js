@@ -1,66 +1,66 @@
 export const id = 659;
 export const ids = [659];
 export const modules = {
-  57402: (NN, nN, eN) => {
-    eN.r(nN), eN.d(nN, {
-      default: () => qn
+  57027: (ss, ws, Gs) => {
+    Gs.r(ws), Gs.d(ws, {
+      default: () => dw
     });
-    var tN = eN(57406),
-      ON = eN(57451),
-      VN = eN(57457),
-      uN = eN(77),
-      KN = eN(99),
-      HN = eN(57470),
-      FN = eN(57474),
-      fN = eN(7179),
-      rN = eN(57483),
-      dN = eN(2386),
-      LN = eN(57490),
-      BN = eN(57509),
-      jN = eN.n(BN),
-      TN = eN(57459),
-      hN = eN(57461),
-      RN = eN(1811),
-      XN = eN(40998),
-      YN = eN(772),
-      gN = eN(3996),
-      JN = eN(39877),
-      iN = eN(1791),
-      wN = eN(742),
-      ZN = eN(1478),
-      bN = eN(57561),
-      GN = eN(57415),
-      sN = eN(57419),
-      cN = eN(2428),
-      oN = eN(3224),
-      yN = eN(27),
-      CN = eN(1375);
-    const MN = 1e4,
-      DN = 250,
-      pN = 250;
-    var vN = eN(57439);
-    const IN = 50,
-      SN = 100;
-    const kN = 2e3,
-      UN = GN.L.define(),
-      QN = GN.L.define(),
-      lN = GN.L.define();
-    class xN extends sN.s {
-      constructor(NN, nN, eN) {
-        super(), this.colour = NN, this.playerName = nN, this.showName = eN
+    var us = Gs(57034),
+      ns = Gs(57085),
+      cs = Gs(57093),
+      Es = Gs(67),
+      Ks = Gs(81),
+      bs = Gs(57107),
+      os = Gs(57113),
+      Zs = Gs(7039),
+      Us = Gs(57121),
+      Ps = Gs(2277),
+      xs = Gs(57124),
+      qs = Gs(57144),
+      ks = Gs.n(qs),
+      Qs = Gs(57101),
+      Ms = Gs(57105),
+      ls = Gs(1749),
+      Cs = Gs(40826),
+      ms = Gs(743),
+      gs = Gs(3877),
+      rs = Gs(39731),
+      Ds = Gs(1730),
+      ys = Gs(701),
+      Fs = Gs(1428),
+      zs = Gs(57196),
+      Os = Gs(57041),
+      Is = Gs(57050),
+      es = Gs(2309),
+      Bs = Gs(3099),
+      Hs = Gs(25),
+      Ts = Gs(1315);
+    const hs = 1e4,
+      Ss = 250,
+      ts = 250;
+    var Rs = Gs(57070);
+    const Ws = 50,
+      Vs = 100;
+    const Ls = 2e3,
+      ps = Os.C.define(),
+      vs = Os.C.define(),
+      Ys = Os.C.define();
+    class as extends Is.p {
+      constructor(ss, ws, Gs) {
+        super(), this.colour = ss, this.playerName = ws, this.showName = Gs
       }
       toDOM() {
-        const NN = document.createElement("span");
-        NN.className = "cm-remote-cursor-wrapper", NN.style.borderLeftColor = this.colour;
-        const nN = document.createElement("span");
-        if (nN.className = "cm-remote-cursor", nN.style.borderLeftColor = this.colour, NN.appendChild(nN), this.showName) {
-          const nN = document.createElement("span");
-          nN.className = "cm-remote-cursor-name", nN.style.backgroundColor = this.colour, nN.textContent = this.playerName, NN.appendChild(nN)
+        const ss = document.createElement("span");
+        ss.className = "cm-remote-cursor-wrapper", ss.style.borderLeftColor = this.colour;
+        const ws = document.createElement("span");
+        if (ws.className = "cm-remote-cursor", ws.style.borderLeftColor = this.colour, ss.appendChild(ws), this.showName) {
+          const ws = document.createElement("span");
+          ws.className = "cm-remote-cursor-name", ws.style.backgroundColor = this.colour, ws.textContent = this.playerName, ss.appendChild(ws)
         }
-        return NN
+        return ss
       }
-      eq(NN) {
-        return this.colour === NN.colour && this.playerName === NN.playerName && this.showName === NN.showName
+      eq(ss) {
+        return this.colour === ss.colour && this.playerName === ss.playerName && this.showName === ss.showName
       }
       get estimatedHeight() {
         return -1
@@ -70,270 +70,270 @@ export const modules = {
       }
     }
 
-    function aN(NN, nN) {
-      const eN = [],
-        tN = [];
-      for (const [, uN] of NN) {
-        const NN = nN - uN.lastMoved < kN;
-        if (eN.push({
-            pos: uN.head,
-            decoration: sN.c.widget({
-              widget: new xN(uN.colour, uN.playerName, NN),
+    function fs(ss, ws) {
+      const Gs = [],
+        us = [];
+      for (const [, Es] of ss) {
+        const ss = ws - Es.lastMoved < Ls;
+        if (Gs.push({
+            pos: Es.head,
+            decoration: Is.d.widget({
+              widget: new as(Es.colour, Es.playerName, ss),
               side: 1
             })
-          }), uN.anchor !== uN.head) {
-          const NN = Math.min(uN.anchor, uN.head),
-            nN = Math.max(uN.anchor, uN.head);
-          tN.push({
-            from: NN,
-            to: nN,
-            decoration: sN.c.mark({
+          }), Es.anchor !== Es.head) {
+          const ss = Math.min(Es.anchor, Es.head),
+            ws = Math.max(Es.anchor, Es.head);
+          us.push({
+            from: ss,
+            to: ws,
+            decoration: Is.d.mark({
               class: "cm-remote-selection",
               attributes: {
-                style: `background-color: ${uN.colour}33`
+                style: `background-color: ${Es.colour}33`
               }
             })
           })
         }
       }
-      const ON = new GN.C,
-        VN = [];
-      for (const uN of eN) VN.push({
+      const ns = new Os.v,
+        cs = [];
+      for (const Es of Gs) cs.push({
         bias: 1,
-        deco: uN.decoration,
-        from: uN.pos,
-        to: uN.pos
+        deco: Es.decoration,
+        from: Es.pos,
+        to: Es.pos
       });
-      for (const uN of tN) VN.push({
+      for (const Es of us) cs.push({
         bias: 0,
-        deco: uN.decoration,
-        from: uN.from,
-        to: uN.to
+        deco: Es.decoration,
+        from: Es.from,
+        to: Es.to
       });
-      VN.sort(((NN, nN) => NN.from - nN.from || NN.deco.startSide - nN.deco.startSide || NN.bias - nN.bias));
-      for (const uN of VN) ON.add(uN.from, uN.to, uN.deco);
-      return ON.finish()
+      cs.sort(((ss, ws) => ss.from - ws.from || ss.deco.startSide - ws.deco.startSide || ss.bias - ws.bias));
+      for (const Es of cs) ns.add(Es.from, Es.to, Es.deco);
+      return ns.finish()
     }
-    const PN = GN.O.define({
+    const Ns = Os.G.define({
       create: () => ({
         cursors: new Map,
-        Yn: sN.c.none
+        zw: Is.d.none
       }),
-      update(NN, nN) {
-        let eN = NN.cursors,
-          tN = !1;
-        if (nN.docChanged) {
-          const NN = new Map;
-          for (const [tN, ON] of eN) NN.set(tN, {
-            ...ON,
-            anchor: nN.changes.mapPos(ON.anchor, 1),
-            head: nN.changes.mapPos(ON.head, 1)
+      update(ss, ws) {
+        let Gs = ss.cursors,
+          us = !1;
+        if (ws.docChanged) {
+          const ss = new Map;
+          for (const [us, ns] of Gs) ss.set(us, {
+            ...ns,
+            anchor: ws.changes.mapPos(ns.anchor, 1),
+            head: ws.changes.mapPos(ns.head, 1)
           });
-          eN = NN, tN = !0
+          Gs = ss, us = !0
         }
-        for (const ON of nN.effects)
-          if (ON.is(UN)) {
-            if (!Number.isInteger(ON.value.anchor) || !Number.isInteger(ON.value.head)) {
-              console.warn(`Code Editor: ignored player ${ON.value.playerId}'s cursor at ${ON.value.anchor}-${ON.value.head}`);
+        for (const ns of ws.effects)
+          if (ns.is(ps)) {
+            if (!Number.isInteger(ns.value.anchor) || !Number.isInteger(ns.value.head)) {
+              console.warn(`Code Editor: ignored player ${ns.value.playerId}'s cursor at ${ns.value.anchor}-${ns.value.head}`);
               continue
             }
-            const VN = nN.state.doc.length,
-              uN = {
-                ...ON.value,
-                anchor: Math.min(ON.value.anchor, VN),
-                head: Math.min(ON.value.head, VN)
+            const cs = ws.state.doc.length,
+              Es = {
+                ...ns.value,
+                anchor: Math.min(ns.value.anchor, cs),
+                head: Math.min(ns.value.head, cs)
               };
-            eN === NN.cursors && (eN = new Map(eN)), eN.set(uN.playerId, uN), tN = !0
-          } else ON.is(QN) ? eN.has(ON.value) && (eN === NN.cursors && (eN = new Map(eN)), eN.delete(ON.value), tN = !0) : ON.is(lN) && (tN = !0);
-        return tN ? {
-          cursors: eN,
-          Yn: aN(eN, Date.now())
-        } : NN
+            Gs === ss.cursors && (Gs = new Map(Gs)), Gs.set(Es.playerId, Es), us = !0
+          } else ns.is(vs) ? Gs.has(ns.value) && (Gs === ss.cursors && (Gs = new Map(Gs)), Gs.delete(ns.value), us = !0) : ns.is(Ys) && (us = !0);
+        return us ? {
+          cursors: Gs,
+          zw: fs(Gs, Date.now())
+        } : ss
       },
-      provide: NN => sN.k.Yn.from(NN, (NN => NN.Yn))
+      provide: ss => Is.g.zw.from(ss, (ss => ss.zw))
     });
-    const EN = GN.L.define(),
-      mN = sN.c.mark({
+    const Xs = Os.C.define(),
+      As = Is.d.mark({
         class: "CodeInsertFlash"
       }),
-      WN = GN.O.define({
-        create: () => sN.c.none,
-        update(NN, nN) {
-          let eN = NN.map(nN.changes);
-          for (const tN of nN.effects) tN.is(EN) && (eN = tN.value ? sN.c.set(mN.range(tN.value.from, tN.value.to)) : sN.c.none);
-          return eN
+      ds = Os.G.define({
+        create: () => Is.d.none,
+        update(ss, ws) {
+          let Gs = ss.map(ws.changes);
+          for (const us of ws.effects) us.is(Xs) && (Gs = us.value ? Is.d.set(As.range(us.value.from, us.value.to)) : Is.d.none);
+          return Gs
         },
-        provide: NN => sN.k.Yn.from(NN)
+        provide: ss => Is.g.zw.from(ss)
       }),
-      zN = GN.O.define({
+      is = Os.G.define({
         create: () => !1,
-        update: (NN, nN) => NN || void 0 !== nN.annotation(GN.S.userEvent) && !nN.annotation(GN.S.remote)
+        update: (ss, ws) => ss || void 0 !== ws.annotation(Os.L.userEvent) && !ws.annotation(Os.L.remote)
       }),
-      qN = [WN, zN];
+      sw = [ds, is];
 
-    function AN(NN) {
-      return NN.field(zN)
+    function ww(ss) {
+      return ss.field(is)
     }
-    const Nn = 3e4;
+    const Gw = 3e4;
 
-    function nn(NN, nN) {
-      const eN = (0, uN.useRef)(null);
-      (0, uN.useEffect)((() => {
-        var NN;
-        (null === (NN = eN.current) || void 0 === NN ? void 0 : NN.path) !== nN && (eN.current = null)
-      }), [nN]);
-      const tN = NN => {
-        var tN;
-        const ON = eN.current;
-        if (null === NN || void 0 === NN || !NN.dom.isConnected || !ON || ON.path !== nN) return;
-        eN.current = null;
+    function uw(ss, ws) {
+      const Gs = (0, Es.useRef)(null);
+      (0, Es.useEffect)((() => {
+        var ss;
+        (null === (ss = Gs.current) || void 0 === ss ? void 0 : ss.path) !== ws && (Gs.current = null)
+      }), [ws]);
+      const us = ss => {
+        var us;
+        const ns = Gs.current;
+        if (null === ss || void 0 === ss || !ss.dom.isConnected || !ns || ns.path !== ws) return;
+        Gs.current = null;
         const {
-          jr: uN
-        } = ON;
-        if (uN && null !== uN.text && performance.now() - uN.at < Nn) {
-          const nN = function(NN, nN) {
-            if (NN === nN) return null;
-            const eN = Math.min(NN.length, nN.length);
-            let tN = 0;
-            for (; tN < eN && NN[tN] === nN[tN];) tN++;
-            let ON = 0;
-            for (; ON < eN - tN && NN[NN.length - 1 - ON] === nN[nN.length - 1 - ON];) ON++;
+          Uo: Es
+        } = ns;
+        if (Es && null !== Es.text && performance.now() - Es.at < Gw) {
+          const ws = function(ss, ws) {
+            if (ss === ws) return null;
+            const Gs = Math.min(ss.length, ws.length);
+            let us = 0;
+            for (; us < Gs && ss[us] === ws[us];) us++;
+            let ns = 0;
+            for (; ns < Gs - us && ss[ss.length - 1 - ns] === ws[ws.length - 1 - ns];) ns++;
             return {
-              from: tN,
-              to: NN.length - ON,
-              insert: nN.slice(tN, nN.length - ON)
+              from: us,
+              to: ss.length - ns,
+              insert: ws.slice(us, ws.length - ns)
             }
-          }(NN.state.doc.toString(), uN.text);
-          null !== nN && NN.dispatch({
-            changes: nN,
-            userEvent: uN.placed ? "input" : void 0
+          }(ss.state.doc.toString(), Es.text);
+          null !== ws && ss.dispatch({
+            changes: ws,
+            userEvent: Es.placed ? "input" : void 0
           })
         }
         const {
-          doc: KN
-        } = NN.state, HN = KN.line(Math.min(Math.max(ON.line, 1), KN.lines)), FN = HN.from + Math.min(null !== (tN = ON.column) && void 0 !== tN ? tN : 0, HN.length);
-        NN.dispatch({
+          doc: Ks
+        } = ss.state, bs = Ks.line(Math.min(Math.max(ns.line, 1), Ks.lines)), os = bs.from + Math.min(null !== (us = ns.column) && void 0 !== us ? us : 0, bs.length);
+        ss.dispatch({
           selection: {
-            anchor: FN
+            anchor: os
           },
-          effects: VN.c.scrollIntoView(FN, {
+          effects: cs.b.scrollIntoView(os, {
             y: "center"
           }),
-          userEvent: null !== uN && void 0 !== uN && uN.placed ? "select" : void 0
-        }), !1 !== (null === uN || void 0 === uN ? void 0 : uN.focused) && NN.focus()
+          userEvent: null !== Es && void 0 !== Es && Es.placed ? "select" : void 0
+        }), !1 !== (null === Es || void 0 === Es ? void 0 : Es.focused) && ss.focus()
       };
-      return (0, iN.e)("CodeEditorGoToLine", (nN => {
-        eN.current = nN, tN(NN.current)
-      })), (0, iN.e)("CodeEditorKeepEdits", (() => {
-        const tN = NN.current;
-        if (null === tN || !tN.dom.isConnected || null === nN) return;
+      return (0, Ds.i)("CodeEditorGoToLine", (ws => {
+        Gs.current = ws, us(ss.current)
+      })), (0, Ds.i)("CodeEditorKeepEdits", (() => {
+        const us = ss.current;
+        if (null === us || !us.dom.isConnected || null === ws) return;
         const {
-          doc: ON,
-          selection: VN
-        } = tN.state, {
-          head: uN
-        } = VN.main, KN = ON.lineAt(uN), HN = {
-          text: (0, bN.m)(tN.state).length > 0 ? ON.toString() : null,
+          doc: ns,
+          selection: cs
+        } = us.state, {
+          head: Es
+        } = cs.main, Ks = ns.lineAt(Es), bs = {
+          text: (0, zs.l)(us.state).length > 0 ? ns.toString() : null,
           at: performance.now(),
-          focused: tN.hasFocus,
-          placed: AN(tN.state)
+          focused: us.hasFocus,
+          placed: ww(us.state)
         };
-        eN.current = {
-          path: nN,
-          line: KN.number,
-          column: uN - KN.from,
-          jr: HN
+        Gs.current = {
+          path: ws,
+          line: Ks.number,
+          column: Es - Ks.from,
+          Uo: bs
         }
-      })), NN => {
-        var ON;
-        const VN = eN.current;
-        !1 === (null === VN || void 0 === VN || null === (ON = VN.jr) || void 0 === ON ? void 0 : ON.focused) && VN.path === nN || NN.focus(), tN(NN)
+      })), ss => {
+        var ns;
+        const cs = Gs.current;
+        !1 === (null === cs || void 0 === cs || null === (ns = cs.Uo) || void 0 === ns ? void 0 : ns.focused) && cs.path === ws || ss.focus(), us(ss)
       }
     }
-    var en = eN(4955),
-      tn = eN(1441);
+    var nw = Gs(4814),
+      Ew = Gs(1389);
 
-    function On(NN, nN) {
+    function Jw(ss, ws) {
       const {
-        t: eN
-      } = (0, tn.D)();
-      (0, iN.e)("CodeEditorInsertText", (tN => {
+        t: Gs
+      } = (0, Ew.B)();
+      (0, Ds.i)("CodeEditorInsertText", (us => {
         let {
-          text: ON,
-          focus: VN
-        } = tN;
-        const uN = NN.current,
-          KN = null !== uN && void 0 !== uN && uN.dom.isConnected ? function(NN, nN) {
-            if (!AN(NN)) return null;
+          text: ns,
+          focus: cs
+        } = us;
+        const Es = ss.current,
+          Ks = null !== Es && void 0 !== Es && Es.dom.isConnected ? function(ss, ws) {
+            if (!ww(ss)) return null;
             const {
-              from: eN,
-              to: tN
-            } = NN.selection.main, ON = eN + nN.length;
+              from: Gs,
+              to: us
+            } = ss.selection.main, ns = Gs + ws.length;
             return {
               changes: {
-                from: eN,
-                to: tN,
-                insert: nN
+                from: Gs,
+                to: us,
+                insert: ws
               },
               selection: {
-                anchor: ON
+                anchor: ns
               },
-              effects: [sN.k.scrollIntoView(ON, {
+              effects: [Is.g.scrollIntoView(ns, {
                 y: "center"
-              }), EN.of({
-                from: eN,
-                to: ON
+              }), Xs.of({
+                from: Gs,
+                to: ns
               })],
               userEvent: "input"
             }
-          }(uN.state, ON) : null;
-        null !== uN && null !== KN ? (uN.dispatch(KN), VN && uN.focus(), setTimeout((() => {
-          uN.dom.isConnected && uN.dispatch({
-            effects: EN.of(null)
+          }(Es.state, ns) : null;
+        null !== Es && null !== Ks ? (Es.dispatch(Ks), cs && Es.focus(), setTimeout((() => {
+          Es.dom.isConnected && Es.dispatch({
+            effects: Xs.of(null)
           })
-        }), 1500)) : (0, en.d)(ON).then((() => {
-          nN({
-            message: eN("codeEditorWorld:pickCopied", {
-              coords: ON
+        }), 1500)) : (0, nw.f)(ns).then((() => {
+          ws({
+            message: Gs("codeEditorWorld:pickCopied", {
+              coords: ns
             }),
             type: "success"
           })
-        }), (NN => {
-          console.error("Pick could not copy the coordinates", NN), nN({
-            message: eN("codeEditorWorld:pickPlaceCursor", {
-              coords: ON
+        }), (ss => {
+          console.error("Pick could not copy the coordinates", ss), ws({
+            message: Gs("codeEditorWorld:pickPlaceCursor", {
+              coords: ns
             }),
             type: "warning"
           })
         }))
       }))
     }
-    var Vn = eN(57447);
-    const un = "#e45649",
-      Kn = "#383a42",
-      Hn = "#696c77",
-      Fn = "#986801",
-      fn = "#e5e5e6",
-      rn = "#fafafa",
-      dn = "#eaeaeb",
-      Ln = "#526fff",
-      Bn = sN.k.theme({
+    var Kw = Gs(57081);
+    const jw = "#e45649",
+      bw = "#383a42",
+      ow = "#696c77",
+      Zw = "#986801",
+      Uw = "#e5e5e6",
+      Pw = "#fafafa",
+      xw = "#eaeaeb",
+      qw = "#526fff",
+      kw = Is.g.theme({
         "&": {
-          color: Kn,
-          backgroundColor: rn
+          color: bw,
+          backgroundColor: Pw
         },
         ".cm-content": {
-          caretColor: Ln
+          caretColor: qw
         },
         ".cm-cursor, .cm-dropCursor": {
-          borderLeftColor: Ln
+          borderLeftColor: qw
         },
         "&.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground, .cm-selectionBackground, .cm-content ::selection": {
           backgroundColor: "#d7d8de"
         },
         ".cm-panels": {
           backgroundColor: "#f0f0f1",
-          color: Kn
+          color: bw
         },
         ".cm-panels.cm-panels-top": {
           borderBottom: "2px solid #d4d4d6"
@@ -358,12 +358,12 @@ export const modules = {
           backgroundColor: "#4078f233"
         },
         ".cm-gutters": {
-          backgroundColor: rn,
-          color: Hn,
+          backgroundColor: Pw,
+          color: ow,
           border: "none"
         },
         ".cm-activeLineGutter": {
-          backgroundColor: fn
+          backgroundColor: Uw
         },
         ".cm-foldPlaceholder": {
           backgroundColor: "transparent",
@@ -372,88 +372,88 @@ export const modules = {
         },
         ".cm-tooltip": {
           border: "none",
-          backgroundColor: dn
+          backgroundColor: xw
         },
         ".cm-tooltip .cm-tooltip-arrow:before": {
           borderTopColor: "transparent",
           borderBottomColor: "transparent"
         },
         ".cm-tooltip .cm-tooltip-arrow:after": {
-          borderTopColor: dn,
-          borderBottomColor: dn
+          borderTopColor: xw,
+          borderBottomColor: xw
         },
         ".cm-tooltip-autocomplete": {
           "& > ul > li[aria-selected]": {
-            backgroundColor: fn,
-            color: Kn
+            backgroundColor: Uw,
+            color: bw
           }
         }
       }, {
         dark: !1
       }),
-      jn = vN.d.define([{
-        tag: Vn.m.keyword,
+      Qw = Rs.e.define([{
+        tag: Kw.g.keyword,
         color: "#a626a4"
       }, {
-        tag: [Vn.m.name, Vn.m.deleted, Vn.m.character, Vn.m.propertyName, Vn.m.macroName],
-        color: un
+        tag: [Kw.g.name, Kw.g.deleted, Kw.g.character, Kw.g.propertyName, Kw.g.macroName],
+        color: jw
       }, {
-        tag: [Vn.m.function(Vn.m.variableName), Vn.m.labelName],
+        tag: [Kw.g.function(Kw.g.variableName), Kw.g.labelName],
         color: "#4078f2"
       }, {
-        tag: [Vn.m.color, Vn.m.constant(Vn.m.name), Vn.m.standard(Vn.m.name)],
-        color: Fn
+        tag: [Kw.g.color, Kw.g.constant(Kw.g.name), Kw.g.standard(Kw.g.name)],
+        color: Zw
       }, {
-        tag: [Vn.m.definition(Vn.m.name), Vn.m.separator],
-        color: Kn
+        tag: [Kw.g.definition(Kw.g.name), Kw.g.separator],
+        color: bw
       }, {
-        tag: [Vn.m.typeName, Vn.m.className, Vn.m.number, Vn.m.changed, Vn.m.annotation, Vn.m.modifier, Vn.m.self, Vn.m.namespace],
+        tag: [Kw.g.typeName, Kw.g.className, Kw.g.number, Kw.g.changed, Kw.g.annotation, Kw.g.modifier, Kw.g.self, Kw.g.namespace],
         color: "#c18401"
       }, {
-        tag: [Vn.m.operator, Vn.m.operatorKeyword, Vn.m.url, Vn.m.escape, Vn.m.regexp, Vn.m.link, Vn.m.special(Vn.m.string)],
+        tag: [Kw.g.operator, Kw.g.operatorKeyword, Kw.g.url, Kw.g.escape, Kw.g.regexp, Kw.g.link, Kw.g.special(Kw.g.string)],
         color: "#0184bc"
       }, {
-        tag: [Vn.m.meta, Vn.m.comment],
-        color: Hn
+        tag: [Kw.g.meta, Kw.g.comment],
+        color: ow
       }, {
-        tag: Vn.m.strong,
+        tag: Kw.g.strong,
         fontWeight: "bold"
       }, {
-        tag: Vn.m.emphasis,
+        tag: Kw.g.emphasis,
         fontStyle: "italic"
       }, {
-        tag: Vn.m.strikethrough,
+        tag: Kw.g.strikethrough,
         textDecoration: "line-through"
       }, {
-        tag: Vn.m.link,
-        color: Hn,
+        tag: Kw.g.link,
+        color: ow,
         textDecoration: "underline"
       }, {
-        tag: Vn.m.heading,
+        tag: Kw.g.heading,
         fontWeight: "bold",
-        color: un
+        color: jw
       }, {
-        tag: [Vn.m.atom, Vn.m.bool, Vn.m.special(Vn.m.variableName)],
-        color: Fn
+        tag: [Kw.g.atom, Kw.g.bool, Kw.g.special(Kw.g.variableName)],
+        color: Zw
       }, {
-        tag: [Vn.m.processingInstruction, Vn.m.string, Vn.m.inserted],
+        tag: [Kw.g.processingInstruction, Kw.g.string, Kw.g.inserted],
         color: "#50a14f"
       }, {
-        tag: Vn.m.invalid,
+        tag: Kw.g.invalid,
         color: "#000000"
       }]),
-      Tn = [Bn, (0, vN.ob)(jn)];
-    var hn = eN(41076),
-      Rn = eN(57567);
-    const Xn = VN.g.define(),
-      Yn = VN.i.define({
+      Mw = [kw, (0, Rs.W)(Qw)];
+    var lw = Gs(40910),
+      Cw = Gs(57198);
+    const mw = cs.g.define(),
+      gw = cs.h.define({
         create: () => !1,
-        update(NN, nN) {
-          for (const eN of nN.effects) eN.is(Xn) && (NN = eN.value);
-          return NN
+        update(ss, ws) {
+          for (const Gs of ws.effects) Gs.is(mw) && (ss = Gs.value);
+          return ss
         }
       }),
-      gn = [{
+      rw = [{
         action: "explain",
         label: "Explain this"
       }, {
@@ -464,165 +464,165 @@ export const modules = {
         label: "Change this\u2026"
       }];
 
-    function Jn(NN, nN) {
-      return [Yn, VN.j.fromClass(class {
-        constructor(NN) {
-          this.view = NN, this.onDown = NN => {
-            const nN = NN.target instanceof Element && null !== NN.target.closest(".cm-tooltip");
-            0 !== NN.button || nN || this.view.state.field(Yn) || this.view.dispatch({
-              effects: Xn.of(!0)
+    function Dw(ss, ws) {
+      return [gw, cs.i.fromClass(class {
+        constructor(ss) {
+          this.view = ss, this.onDown = ss => {
+            const ws = ss.target instanceof Element && null !== ss.target.closest(".cm-tooltip");
+            0 !== ss.button || ws || this.view.state.field(gw) || this.view.dispatch({
+              effects: mw.of(!0)
             })
           }, this.onUp = () => {
-            this.view.state.field(Yn) && this.view.dispatch({
-              effects: Xn.of(!1)
+            this.view.state.field(gw) && this.view.dispatch({
+              effects: mw.of(!1)
             })
-          }, NN.dom.addEventListener("mousedown", this.onDown), document.addEventListener("mouseup", this.onUp), window.addEventListener("blur", this.onUp)
+          }, ss.dom.addEventListener("mousedown", this.onDown), document.addEventListener("mouseup", this.onUp), window.addEventListener("blur", this.onUp)
         }
         destroy() {
           this.view.dom.removeEventListener("mousedown", this.onDown), document.removeEventListener("mouseup", this.onUp), window.removeEventListener("blur", this.onUp)
         }
-      }), VN.q.compute(["selection", Yn], (eN => function(NN, nN, eN) {
-        const tN = NN.selection.main;
-        return tN.empty || NN.field(Yn) || NN.sliceDoc(tN.from, tN.to).trim().length < 2 ? null : {
-          pos: tN.from,
+      }), cs.o.compute(["selection", gw], (Gs => function(ss, ws, Gs) {
+        const us = ss.selection.main;
+        return us.empty || ss.field(gw) || ss.sliceDoc(us.from, us.to).trim().length < 2 ? null : {
+          pos: us.from,
           above: !0,
-          create: NN => {
-            const tN = document.createElement("div");
-            tN.className = "CodeSelectionActions", tN.setAttribute("role", "toolbar"), tN.setAttribute("aria-label", "AI Helper: picked code");
+          create: ss => {
+            const us = document.createElement("div");
+            us.className = "CodeSelectionActions", us.setAttribute("role", "toolbar"), us.setAttribute("aria-label", "AI Helper: picked code");
             for (const {
-                action: ON,
-                label: VN
+                action: ns,
+                label: cs
               }
-              of gn) {
-              if (!eN && "explain" !== ON) continue;
-              const uN = document.createElement("button");
-              uN.type = "button", uN.textContent = VN, "change" !== ON && (uN.title = Rn.d, uN.dataset.asksAi = "true"), uN.addEventListener("mousedown", (NN => {
-                NN.preventDefault()
-              })), uN.addEventListener("click", (() => {
-                const eN = NN.state.selection.main;
-                if (eN.empty) return;
-                const tN = {
-                  action: ON,
-                  path: nN,
-                  fromLine: NN.state.doc.lineAt(eN.from).number,
-                  toLine: NN.state.doc.lineAt(eN.to > eN.from && NN.state.doc.lineAt(eN.to).from === eN.to ? eN.to - 1 : eN.to).number,
-                  text: NN.state.sliceDoc(eN.from, eN.to)
+              of rw) {
+              if (!Gs && "explain" !== ns) continue;
+              const Es = document.createElement("button");
+              Es.type = "button", Es.textContent = cs, "change" !== ns && (Es.title = Cw.e, Es.dataset.asksAi = "true"), Es.addEventListener("mousedown", (ss => {
+                ss.preventDefault()
+              })), Es.addEventListener("click", (() => {
+                const Gs = ss.state.selection.main;
+                if (Gs.empty) return;
+                const us = {
+                  action: ns,
+                  path: ws,
+                  fromLine: ss.state.doc.lineAt(Gs.from).number,
+                  toLine: ss.state.doc.lineAt(Gs.to > Gs.from && ss.state.doc.lineAt(Gs.to).from === Gs.to ? Gs.to - 1 : Gs.to).number,
+                  text: ss.state.sliceDoc(Gs.from, Gs.to)
                 };
-                yN.k.dr("WorldCodeAiSelection", tN), NN.dispatch({
+                Hs.j.bo("WorldCodeAiSelection", us), ss.dispatch({
                   selection: {
-                    anchor: eN.to
+                    anchor: Gs.to
                   }
                 })
-              })), tN.appendChild(uN)
+              })), us.appendChild(Es)
             }
             return {
-              dom: tN
+              dom: us
             }
           }
         }
-      }(eN, NN, nN)))]
+      }(Gs, ss, ws)))]
     }
 
-    function wn(NN, nN, eN) {
-      const tN = eN || "\n",
-        ON = NN.getSourceFile(nN);
-      (null === ON || void 0 === ON ? void 0 : ON.text) !== tN && (ON && NN.deleteFile(nN), NN.createFile(nN, tN))
+    function yw(ss, ws, Gs) {
+      const us = Gs || "\n",
+        ns = ss.getSourceFile(ws);
+      (null === ns || void 0 === ns ? void 0 : ns.text) !== us && (ns && ss.deleteFile(ws), ss.createFile(ws, us))
     }
-    const Zn = new WeakMap;
+    const Fw = new WeakMap;
 
-    function bn(NN, nN) {
-      let eN;
-      const tN = new Map;
-      return ON => {
-        var VN, uN, KN;
-        null === (VN = eN) || void 0 === VN || VN.disconnect(), eN = new sn;
-        const HN = eN.whenVisible,
-          FN = NN.languageService.getCompletionsAtPosition(nN, ON.pos, {}),
-          fN = NN.getSourceFile(nN);
-        if (!FN) return {
-          from: ON.pos,
+    function zw(ss, ws) {
+      let Gs;
+      const us = new Map;
+      return ns => {
+        var cs, Es, Ks;
+        null === (cs = Gs) || void 0 === cs || cs.disconnect(), Gs = new Iw;
+        const bs = Gs.whenVisible,
+          os = ss.languageService.getCompletionsAtPosition(ws, ns.pos, {}),
+          Zs = ss.getSourceFile(ws);
+        if (!os) return {
+          from: ns.pos,
           options: []
         };
-        let rN = null !== (uN = null === (KN = FN.optionalReplacementSpan) || void 0 === KN ? void 0 : KN.start) && void 0 !== uN ? uN : ON.pos;
-        if (!FN.optionalReplacementSpan) {
-          const NN = ON.state.doc.sliceString(0, ON.pos);
-          for (; rN > 0 && /[\w$]/.test(NN[rN - 1]);) rN--
+        let Us = null !== (Es = null === (Ks = os.optionalReplacementSpan) || void 0 === Ks ? void 0 : Ks.start) && void 0 !== Es ? Es : ns.pos;
+        if (!os.optionalReplacementSpan) {
+          const ss = ns.state.doc.sliceString(0, ns.pos);
+          for (; Us > 0 && /[\w$]/.test(ss[Us - 1]);) Us--
         }
-        const dN = FN.entries.filter((NN => NN.kind !== jN().ScriptElementKind.warning));
+        const Ps = os.entries.filter((ss => ss.kind !== ks().ScriptElementKind.warning));
         return {
-          from: rN,
-          options: dN.map((eN => {
-            var VN, uN, KN, FN;
-            const dN = null !== (VN = null === (uN = eN.replacementSpan) || void 0 === uN ? void 0 : uN.start) && void 0 !== VN ? VN : rN,
-              LN = eN.replacementSpan ? eN.replacementSpan.start + eN.replacementSpan.length : ON.pos,
-              BN = null !== (KN = eN.insertText) && void 0 !== KN ? KN : eN.name;
-            let TN;
-            const hN = () => (TN || NN.getSourceFile(nN) !== fN || (TN = NN.languageService.getCompletionEntryDetails(nN, ON.pos, eN.name, {}, eN.source, {}, eN.data)), TN),
-              RN = {
-                label: eN.name,
+          from: Us,
+          options: Ps.map((Gs => {
+            var cs, Es, Ks, os;
+            const Ps = null !== (cs = null === (Es = Gs.replacementSpan) || void 0 === Es ? void 0 : Es.start) && void 0 !== cs ? cs : Us,
+              xs = Gs.replacementSpan ? Gs.replacementSpan.start + Gs.replacementSpan.length : ns.pos,
+              qs = null !== (Ks = Gs.insertText) && void 0 !== Ks ? Ks : Gs.name;
+            let Qs;
+            const Ms = () => (Qs || ss.getSourceFile(ws) !== Zs || (Qs = ss.languageService.getCompletionEntryDetails(ws, ns.pos, Gs.name, {}, Gs.source, {}, Gs.data)), Qs),
+              ls = {
+                label: Gs.name,
                 info: () => {
-                  var NN;
-                  const nN = jN().displayPartsToString(null === (NN = hN()) || void 0 === NN ? void 0 : NN.documentation);
-                  return nN ? document.createTextNode(nN) : null
+                  var ss;
+                  const ws = ks().displayPartsToString(null === (ss = Ms()) || void 0 === ss ? void 0 : ss.documentation);
+                  return ws ? document.createTextNode(ws) : null
                 },
-                apply: NN => {
-                  NN.dispatch({
+                apply: ss => {
+                  ss.dispatch({
                     changes: {
-                      from: dN,
-                      to: LN,
-                      insert: BN
+                      from: Ps,
+                      to: xs,
+                      insert: qs
                     },
                     selection: {
-                      anchor: dN + BN.length
+                      anchor: Ps + qs.length
                     }
                   })
                 }
               };
-            return Zn.set(RN, {
-              details: hN,
-              whenVisible: HN,
-              knownType: tN,
-              typeKey: `${eN.name}\0${null!==(FN=eN.source)&&void 0!==FN?FN:""}`
-            }), RN
+            return Fw.set(ls, {
+              details: Ms,
+              whenVisible: bs,
+              knownType: us,
+              typeKey: `${Gs.name}\0${null!==(os=Gs.source)&&void 0!==os?os:""}`
+            }), ls
           }))
         }
       }
     }
-    const Gn = {
+    const Ow = {
       position: 80,
-      render(NN) {
-        const nN = Zn.get(NN);
-        if (!nN) return null;
-        const eN = document.createElement("span");
-        return eN.className = "cm-completionDetail", eN.textContent = nN.knownType.get(nN.typeKey) || "\xa0", nN.whenVisible(eN, (() => {
-          const NN = nN.details();
-          if (NN) {
-            const tN = jN().displayPartsToString(NN.displayParts);
-            nN.knownType.set(nN.typeKey, tN), eN.textContent = tN || "\xa0"
+      render(ss) {
+        const ws = Fw.get(ss);
+        if (!ws) return null;
+        const Gs = document.createElement("span");
+        return Gs.className = "cm-completionDetail", Gs.textContent = ws.knownType.get(ws.typeKey) || "\xa0", ws.whenVisible(Gs, (() => {
+          const ss = ws.details();
+          if (ss) {
+            const us = ks().displayPartsToString(ss.displayParts);
+            ws.knownType.set(ws.typeKey, us), Gs.textContent = us || "\xa0"
           }
-        })), eN
+        })), Gs
       }
     };
-    class sn {
+    class Iw {
       constructor() {
-        this.callbacks = new WeakMap, this.observer = "undefined" === typeof IntersectionObserver ? void 0 : new IntersectionObserver((NN => {
-          for (const tN of NN) {
-            var nN, eN;
-            if (tN.isIntersecting) null === (nN = this.observer) || void 0 === nN || nN.unobserve(tN.target), null === (eN = this.callbacks.get(tN.target)) || void 0 === eN || eN()
+        this.callbacks = new WeakMap, this.observer = "undefined" === typeof IntersectionObserver ? void 0 : new IntersectionObserver((ss => {
+          for (const us of ss) {
+            var ws, Gs;
+            if (us.isIntersecting) null === (ws = this.observer) || void 0 === ws || ws.unobserve(us.target), null === (Gs = this.callbacks.get(us.target)) || void 0 === Gs || Gs()
           }
-        })), this.whenVisible = (NN, nN) => {
-          this.observer ? (this.callbacks.set(NN, nN), this.observer.observe(NN)) : nN()
+        })), this.whenVisible = (ss, ws) => {
+          this.observer ? (this.callbacks.set(ss, ws), this.observer.observe(ss)) : ws()
         }
       }
       disconnect() {
-        var NN;
-        null === (NN = this.observer) || void 0 === NN || NN.disconnect()
+        var ss;
+        null === (ss = this.observer) || void 0 === ss || ss.disconnect()
       }
     }
-    var cn = eN(1521);
-    const yn = new Set(["(", "{", "[", "<"]),
-      Cn = new Set([")", "}", "]", ">"]),
-      Mn = {
+    var ew = Gs(1481);
+    const Bw = new Set(["(", "{", "[", "<"]),
+      Hw = new Set([")", "}", "]", ">"]),
+      Tw = {
         text: "var(--codeTooltipText, white)",
         parameterName: "var(--codeTooltipParameterName, orange)",
         parameter: "var(--codeTooltipParameter, cyan)",
@@ -630,170 +630,170 @@ export const modules = {
         docs: "var(--codeTooltipDocs, gray)"
       };
 
-    function Dn(NN) {
-      let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+    function hw(ss) {
+      let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
 
-      function eN(NN, nN) {
-        let eN = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const tN = [];
-        for (const ON of NN) {
-          let NN;
-          NN = "punctuation" === ON.kind ? Mn.text : "parameterName" === ON.kind ? Mn.parameterName : nN, tN.push({
-            str: ON.text,
+      function Gs(ss, ws) {
+        let Gs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const us = [];
+        for (const ns of ss) {
+          let ss;
+          ss = "punctuation" === ns.kind ? Tw.text : "parameterName" === ns.kind ? Tw.parameterName : ws, us.push({
+            str: ns.text,
             style: {
-              color: NN,
-              opacity: eN ? .5 : void 0
+              color: ss,
+              opacity: Gs ? .5 : void 0
             }
           })
         }
-        return tN
+        return us
       }
-      const tN = [];
-      if (tN.push(...eN(NN.prefixDisplayParts, Mn.text)), NN.parameters.length > 0) {
-        tN.push("\n");
-        for (let ON = 0; ON < NN.parameters.length; ON++) {
-          const VN = NN.parameters[ON];
-          tN.push("\t"), tN.push(...eN(VN.displayParts, Mn.parameter, null !== nN && ON !== nN)), tN.push("\n")
+      const us = [];
+      if (us.push(...Gs(ss.prefixDisplayParts, Tw.text)), ss.parameters.length > 0) {
+        us.push("\n");
+        for (let ns = 0; ns < ss.parameters.length; ns++) {
+          const cs = ss.parameters[ns];
+          us.push("\t"), us.push(...Gs(cs.displayParts, Tw.parameter, null !== ws && ns !== ws)), us.push("\n")
         }
       }
-      return tN.push(...eN(NN.suffixDisplayParts, Mn.suffix)), NN.documentation && (tN.push("\n\n"), tN.push(...eN(NN.documentation, Mn.docs))), tN
+      return us.push(...Gs(ss.suffixDisplayParts, Tw.suffix)), ss.documentation && (us.push("\n\n"), us.push(...Gs(ss.documentation, Tw.docs))), us
     }
-    var pn = function(NN) {
-      return NN[NN.VariableDefinedElsewhere = 2304] = "VariableDefinedElsewhere", NN[NN.DuplicateIdentifier = 2300] = "DuplicateIdentifier", NN
-    }(pn || {});
-    const vn = new Set([pn.DuplicateIdentifier]),
-      In = new Set([pn.VariableDefinedElsewhere]),
-      Sn = new Set([]),
-      kn = "/index.js";
+    var Sw = function(ss) {
+      return ss[ss.VariableDefinedElsewhere = 2304] = "VariableDefinedElsewhere", ss[ss.DuplicateIdentifier = 2300] = "DuplicateIdentifier", ss
+    }(Sw || {});
+    const tw = new Set([Sw.DuplicateIdentifier]),
+      Rw = new Set([Sw.VariableDefinedElsewhere]),
+      Ww = new Set([]),
+      Vw = "/index.js";
 
-    function Un(NN) {
-      return "/" + NN
-    }
-
-    function Qn(NN) {
-      return !!NN && ((0, gN.r)(NN) || (0, gN.p)(NN))
+    function Lw(ss) {
+      return "/" + ss
     }
 
-    function xn(NN, nN, eN) {
+    function pw(ss) {
+      return !!ss && ((0, gs.n)(ss) || (0, gs.m)(ss))
+    }
+
+    function vw(ss, ws, Gs) {
       return () => {
-        let tN = [...nN.languageService.getSemanticDiagnostics(eN), ...nN.languageService.getSyntacticDiagnostics(eN)];
-        return tN = tN.filter((NN => !(0, wN.G)(NN.start) && !(0, wN.G)(NN.length) && !vn.has(NN.code))), NN || (tN = tN.filter((NN => !In.has(NN.code)))), tN.map((NN => ({
-          from: NN.start,
-          to: NN.start + NN.length,
-          message: "string" === typeof NN.messageText ? NN.messageText : NN.messageText.messageText,
-          severity: Sn.has(NN.code) ? "warning" : "error"
+        let us = [...ws.languageService.getSemanticDiagnostics(Gs), ...ws.languageService.getSyntacticDiagnostics(Gs)];
+        return us = us.filter((ss => !(0, ys.H)(ss.start) && !(0, ys.H)(ss.length) && !tw.has(ss.code))), ss || (us = us.filter((ss => !Rw.has(ss.code)))), us.map((ss => ({
+          from: ss.start,
+          to: ss.start + ss.length,
+          message: "string" === typeof ss.messageText ? ss.messageText : ss.messageText.messageText,
+          severity: Ww.has(ss.code) ? "warning" : "error"
         })))
       }
     }
 
-    function an(NN) {
-      return nN => {
-        const eN = document.createElement("div");
-        eN.className = "CodeEditorTooltip";
-        let tN = !1;
+    function Yw(ss) {
+      return ws => {
+        const Gs = document.createElement("div");
+        Gs.className = "CodeEditorTooltip";
+        let us = !1;
         return queueMicrotask((() => {
-          tN || (KN.render((0, cn.jsx)(dN.b, {
-            text: NN
-          }), eN), nN.requestMeasure())
+          us || (Ks.render((0, ew.jsx)(Ps.b, {
+            text: ss
+          }), Gs), ws.requestMeasure())
         })), {
-          dom: eN,
+          dom: Gs,
           destroy() {
-            tN = !0, queueMicrotask((() => {
-              KN.unmountComponentAtNode(eN)
+            us = !0, queueMicrotask((() => {
+              Ks.unmountComponentAtNode(Gs)
             }))
           }
         }
       }
     }
 
-    function Pn(NN, nN, eN) {
-      return tN => {
-        var ON;
-        if (!nN) return [];
-        const VN = null === (ON = tN.selection.bT[0]) || void 0 === ON ? void 0 : ON.head;
-        if (void 0 === VN) return [];
-        const uN = NN.languageService.getSignatureHelpItems(eN, VN, {});
-        if (!uN || !uN.items.length) return [];
-        const KN = uN.applicableSpan.start - uN.items[0].prefixDisplayParts.map((NN => NN.text)).join("").length,
-          HN = uN.applicableSpan.start,
-          FN = tN.doc.lineAt(VN),
-          fN = FN.from,
-          rN = Math.min(FN.to, VN);
-        let dN, LN;
-        return KN < fN ? (dN = fN, LN = rN) : (dN = KN, LN = HN), [{
-          pos: dN,
-          end: LN,
+    function aw(ss, ws, Gs) {
+      return us => {
+        var ns;
+        if (!ws) return [];
+        const cs = null === (ns = us.selection.Sq[0]) || void 0 === ns ? void 0 : ns.head;
+        if (void 0 === cs) return [];
+        const Es = ss.languageService.getSignatureHelpItems(Gs, cs, {});
+        if (!Es || !Es.items.length) return [];
+        const Ks = Es.applicableSpan.start - Es.items[0].prefixDisplayParts.map((ss => ss.text)).join("").length,
+          bs = Es.applicableSpan.start,
+          os = us.doc.lineAt(cs),
+          Zs = os.from,
+          Us = Math.min(os.to, cs);
+        let Ps, xs;
+        return Ks < Zs ? (Ps = Zs, xs = Us) : (Ps = Ks, xs = bs), [{
+          pos: Ps,
+          end: xs,
           above: !1,
-          create: an(Dn(uN.items[0], uN.argumentIndex))
+          create: Yw(hw(Es.items[0], Es.argumentIndex))
         }]
       }
     }
 
-    function En(NN, nN) {
-      return (eN, tN, ON) => {
-        const VN = NN.languageService.getQuickInfoAtPosition(nN, tN);
-        if (!VN) return [];
-        const uN = VN.textSpan.start,
-          KN = VN.textSpan.start + VN.textSpan.length;
-        if (tN < uN || tN >= KN) return [];
-        if (VN.kind === jN().ScriptElementKind.memberFunctionElement || VN.kind === jN().ScriptElementKind.variableElement && "declare" === VN.kindModifiers) {
-          const NN = VN.displayParts.findIndex((NN => "space" === NN.kind)); - 1 !== NN && (VN.displayParts = VN.displayParts.slice(NN));
-          const nN = {
+    function fw(ss, ws) {
+      return (Gs, us, ns) => {
+        const cs = ss.languageService.getQuickInfoAtPosition(ws, us);
+        if (!cs) return [];
+        const Es = cs.textSpan.start,
+          Ks = cs.textSpan.start + cs.textSpan.length;
+        if (us < Es || us >= Ks) return [];
+        if (cs.kind === ks().ScriptElementKind.memberFunctionElement || cs.kind === ks().ScriptElementKind.variableElement && "declare" === cs.kindModifiers) {
+          const ss = cs.displayParts.findIndex((ss => "space" === ss.kind)); - 1 !== ss && (cs.displayParts = cs.displayParts.slice(ss));
+          const ws = {
               prefixDisplayParts: [],
               parameters: [],
               suffixDisplayParts: [],
               documentation: []
             },
-            eN = VN.displayParts.findIndex((NN => "punctuation" === NN.kind && "(" === NN.text)); - 1 !== eN && (nN.prefixDisplayParts = VN.displayParts.slice(0, eN + 1), VN.displayParts = VN.displayParts.slice(eN + 1));
-          const tN = VN.displayParts.findLastIndex((NN => "punctuation" === NN.kind && ")" === NN.text)); - 1 !== tN && (nN.suffixDisplayParts = VN.displayParts.slice(tN), VN.displayParts = VN.displayParts.slice(0, tN));
-          let ON = 0,
-            HN = [];
-          for (const uN of VN.displayParts)
-            if (yn.has(uN.text) ? ON++ : Cn.has(uN.text) && ON--, "lineBreak" !== uN.kind) {
-              if ("space" === uN.kind) {
-                if (0 === HN.length) continue;
-                HN.push({
+            Gs = cs.displayParts.findIndex((ss => "punctuation" === ss.kind && "(" === ss.text)); - 1 !== Gs && (ws.prefixDisplayParts = cs.displayParts.slice(0, Gs + 1), cs.displayParts = cs.displayParts.slice(Gs + 1));
+          const us = cs.displayParts.findLastIndex((ss => "punctuation" === ss.kind && ")" === ss.text)); - 1 !== us && (ws.suffixDisplayParts = cs.displayParts.slice(us), cs.displayParts = cs.displayParts.slice(0, us));
+          let ns = 0,
+            bs = [];
+          for (const Es of cs.displayParts)
+            if (Bw.has(Es.text) ? ns++ : Hw.has(Es.text) && ns--, "lineBreak" !== Es.kind) {
+              if ("space" === Es.kind) {
+                if (0 === bs.length) continue;
+                bs.push({
                   kind: "space",
                   text: " "
                 })
-              } else HN.push(uN);
-              0 === ON && "," === uN.text && (nN.parameters.push({
-                displayParts: HN
-              }), HN = [])
-            } return HN.length > 0 && nN.parameters.push({
-            displayParts: HN
-          }), nN.documentation = VN.documentation, [{
-            pos: uN,
-            end: KN,
+              } else bs.push(Es);
+              0 === ns && "," === Es.text && (ws.parameters.push({
+                displayParts: bs
+              }), bs = [])
+            } return bs.length > 0 && ws.parameters.push({
+            displayParts: bs
+          }), ws.documentation = cs.documentation, [{
+            pos: Es,
+            end: Ks,
             above: !0,
-            create: an(Dn(nN))
+            create: Yw(hw(ws))
           }]
         }
-        const HN = [];
-        for (const NN of VN.displayParts) HN.push({
-          str: NN.text,
+        const bs = [];
+        for (const ss of cs.displayParts) bs.push({
+          str: ss.text,
           style: {
-            color: Mn.text
+            color: Tw.text
           }
         });
-        if (VN.documentation) {
-          HN.push("\n\n");
-          for (const NN of VN.documentation) HN.push({
-            str: NN.text,
+        if (cs.documentation) {
+          bs.push("\n\n");
+          for (const ss of cs.documentation) bs.push({
+            str: ss.text,
             style: {
-              color: Mn.docs
+              color: Tw.docs
             }
           })
         }
         return [{
-          pos: uN,
-          end: KN,
+          pos: Es,
+          end: Ks,
           above: !0,
-          create: an(HN)
+          create: Yw(bs)
         }]
       }
     }
-    const mn = {
+    const Nw = {
       indentSize: 4,
       tabSize: 4,
       newLineCharacter: "\n",
@@ -812,210 +812,210 @@ export const modules = {
       insertSpaceAfterTypeAssertion: !1,
       placeOpenBraceOnNewLineForFunctions: !1,
       placeOpenBraceOnNewLineForControlBlocks: !1,
-      semicolons: jN().SemicolonPreference.Insert
+      semicolons: ks().SemicolonPreference.Insert
     };
-    const Wn = VN.g.define(),
-      zn = {
+    const Xw = cs.g.define(),
+      Aw = {
         lineNumbers: !0,
         tabSize: 4
       };
 
-    function qn(NN) {
+    function dw(ss) {
       let {
-        isLobbyCode: nN,
-        code: eN,
-        onChange: KN,
-        canEditCode: dN,
-        setTemporaryMessage: BN,
-        close: wN,
-        showTooltips: xN,
-        lightMode: aN,
-        collabState: EN,
-        onRemoteDocChange: mN,
-        files: WN,
-        activePath: zN,
-        pluginName: AN,
-        pluginFile: Nn,
-        pluginSource: en,
-        setActiveDocReplacer: tn,
-        showAiHints: Vn,
-        canAiChangeCode: un = dN
-      } = NN;
-      const [Kn, Hn] = (0, uN.useState)(null), Fn = null === EN || void 0 === EN ? void 0 : EN.version, fn = null === EN || void 0 === EN ? void 0 : EN.clientID, rn = (0, uN.useRef)({
-        isLobbyCode: nN,
-        files: WN,
-        code: eN,
-        activePath: zN
-      }), dn = (0, uN.useRef)(mN);
-      dn.current = mN;
-      const Ln = (0, uN.useRef)(null),
-        Bn = (0, uN.useRef)(EN);
-      Bn.current = EN;
-      const jn = (0, uN.useRef)(null),
-        Rn = (0, uN.useRef)(null),
-        Xn = (0, uN.useRef)(null),
-        Yn = (0, uN.useRef)(wN);
-      Yn.current = wN;
-      const gn = (0, uN.useRef)(eN);
-      gn.current = eN;
-      const Zn = (0, uN.useRef)(en);
-      Zn.current = en;
-      const sn = function(NN, nN, eN, tN) {
-        return eN ? `/plugin-preview/${eN}/${null!==tN&&void 0!==tN?tN:"index.ts"}` : NN ? Un(null !== nN && void 0 !== nN ? nN : YN.g) : kn
-      }(nN, zN, AN, Nn);
-      (0, uN.useEffect)((() => {
+        isLobbyCode: ws,
+        code: Gs,
+        onChange: Ks,
+        canEditCode: Ps,
+        setTemporaryMessage: qs,
+        close: ys,
+        showTooltips: as,
+        lightMode: fs,
+        collabState: Xs,
+        onRemoteDocChange: As,
+        files: ds,
+        activePath: is,
+        pluginName: ww,
+        pluginFile: Gw,
+        pluginSource: nw,
+        setActiveDocReplacer: Ew,
+        showAiHints: Kw,
+        canAiChangeCode: jw = Ps
+      } = ss;
+      const [bw, ow] = (0, Es.useState)(null), Zw = null === Xs || void 0 === Xs ? void 0 : Xs.version, Uw = null === Xs || void 0 === Xs ? void 0 : Xs.clientID, Pw = (0, Es.useRef)({
+        isLobbyCode: ws,
+        files: ds,
+        code: Gs,
+        activePath: is
+      }), xw = (0, Es.useRef)(As);
+      xw.current = As;
+      const qw = (0, Es.useRef)(null),
+        kw = (0, Es.useRef)(Xs);
+      kw.current = Xs;
+      const Qw = (0, Es.useRef)(null),
+        Cw = (0, Es.useRef)(null),
+        mw = (0, Es.useRef)(null),
+        gw = (0, Es.useRef)(ys);
+      gw.current = ys;
+      const rw = (0, Es.useRef)(Gs);
+      rw.current = Gs;
+      const Fw = (0, Es.useRef)(nw);
+      Fw.current = nw;
+      const Iw = function(ss, ws, Gs, us) {
+        return Gs ? `/plugin-preview/${Gs}/${null!==us&&void 0!==us?us:"index.ts"}` : ss ? Lw(null !== ws && void 0 !== ws ? ws : ms.i) : Vw
+      }(ws, is, ww, Gw);
+      (0, Es.useEffect)((() => {
         !async function() {
           const {
-            isLobbyCode: NN,
-            files: nN,
-            code: eN,
-            activePath: tN
-          } = rn.current, ON = {
+            isLobbyCode: ss,
+            files: ws,
+            code: Gs,
+            activePath: us
+          } = Pw.current, ns = {
             allowJs: !0,
             checkJs: !1,
             noLib: !0,
             strict: !1,
-            module: jN().ModuleKind.ESNext,
-            moduleResolution: jN().ModuleResolutionKind.Bundler,
-            target: jN().ScriptTarget.ES2015,
+            module: ks().ModuleKind.ESNext,
+            moduleResolution: ks().ModuleResolutionKind.Bundler,
+            target: ks().ScriptTarget.ES2015,
             paths: {
               "@bloxd": ["/node_modules/@bloxd/index.d.ts"],
-              ...Object.fromEntries(Object.values(XN.f).map((NN => [NN.specifier, [NN.typesVfsPath]])))
+              ...Object.fromEntries(Object.values(Cs.e).map((ss => [ss.specifier, [ss.typesVfsPath]])))
             }
-          }, VN = new Map, uN = [];
-          if (NN) {
-            const NN = null !== nN && void 0 !== nN ? nN : {
-              [YN.g]: eN || "\n"
+          }, cs = new Map, Es = [];
+          if (ss) {
+            const ss = null !== ws && void 0 !== ws ? ws : {
+              [ms.i]: Gs || "\n"
             };
-            for (const [nN, eN] of Object.entries(NN)) {
-              const NN = Un(nN);
-              VN.set(NN, eN || "\n"), uN.push(NN)
+            for (const [ws, Gs] of Object.entries(ss)) {
+              const ss = Lw(ws);
+              cs.set(ss, Gs || "\n"), Es.push(ss)
             }
-            const ON = Un(null !== tN && void 0 !== tN ? tN : YN.g);
-            VN.has(ON) ? VN.set(ON, eN || "\n") : (VN.set(ON, eN || "\n"), uN.push(ON)), VN.set("/node_modules/@bloxd/index.d.ts", fN.default), uN.push("/node_modules/@bloxd/index.d.ts");
-            for (const nN of Object.values(XN.f)) {
-              VN.set(nN.typesVfsPath, nN.types), uN.push(nN.typesVfsPath);
-              for (const [NN, eN] of Object.entries(nN.files)) {
-                const tN = `/plugin-preview/${nN.name}/${NN}`;
-                VN.set(tN, eN || "\n"), uN.push(tN)
+            const ns = Lw(null !== us && void 0 !== us ? us : ms.i);
+            cs.has(ns) ? cs.set(ns, Gs || "\n") : (cs.set(ns, Gs || "\n"), Es.push(ns)), cs.set("/node_modules/@bloxd/index.d.ts", Zs.default), Es.push("/node_modules/@bloxd/index.d.ts");
+            for (const ws of Object.values(Cs.e)) {
+              cs.set(ws.typesVfsPath, ws.types), Es.push(ws.typesVfsPath);
+              for (const [ss, Gs] of Object.entries(ws.files)) {
+                const us = `/plugin-preview/${ws.name}/${ss}`;
+                cs.set(us, Gs || "\n"), Es.push(us)
               }
             }
-          } else VN.set(kn, eN || "\n"), uN.push(kn);
-          VN.set("/globals.d.ts", NN ? FN.b : HN.b), VN.set("/lib.d.ts", rN.c), uN.push("/globals.d.ts", "/lib.d.ts");
-          const KN = LN.e(VN),
-            dN = LN.f(KN, uN, jN(), ON);
-          Hn({
-            Cr: dN,
-            fsMap: VN
+          } else cs.set(Vw, Gs || "\n"), Es.push(Vw);
+          cs.set("/globals.d.ts", ss ? os.d : bs.c), cs.set("/lib.d.ts", Us.b), Es.push("/globals.d.ts", "/lib.d.ts");
+          const Ks = xs.b(cs),
+            Ps = xs.e(Ks, Es, ks(), ns);
+          ow({
+            Bo: Ps,
+            fsMap: cs
           })
         }()
-      }), []), (0, uN.useEffect)((() => {
-        var NN, tN;
-        if (!Kn || !nN) return;
+      }), []), (0, Es.useEffect)((() => {
+        var ss, us;
+        if (!bw || !ws) return;
         const {
-          Cr: ON,
-          fsMap: VN
-        } = Kn;
-        if (function(NN, nN, eN) {
-            const tN = new Set;
-            for (const [ON, VN] of Object.entries(eN)) {
-              const eN = Un(ON);
-              tN.add(eN);
-              const uN = VN || "\n";
-              nN.get(eN) !== uN && (nN.set(eN, uN), wn(NN, eN, uN))
+          Bo: ns,
+          fsMap: cs
+        } = bw;
+        if (function(ss, ws, Gs) {
+            const us = new Set;
+            for (const [ns, cs] of Object.entries(Gs)) {
+              const Gs = Lw(ns);
+              us.add(Gs);
+              const Es = cs || "\n";
+              ws.get(Gs) !== Es && (ws.set(Gs, Es), yw(ss, Gs, Es))
             }
-            for (const ON of [...nN.keys()]) "/globals.d.ts" === ON || "/lib.d.ts" === ON || ON.startsWith("/node_modules/") || ON.startsWith("/plugin-preview/") || tN.has(ON) || (nN.delete(ON), NN.getSourceFile(ON) && NN.deleteFile(ON))
-          }(ON, VN, null !== WN && void 0 !== WN ? WN : {
-            [YN.g]: eN || "\n"
-          }), AN) return void wn(ON, sn, en || "\n");
-        const uN = null !== (NN = null === (tN = Ln.current) || void 0 === tN ? void 0 : tN.state.doc.toString()) && void 0 !== NN ? NN : eN;
-        wn(ON, sn, uN || "\n")
-      }), [WN, zN, Kn, AN, en, sn, eN, nN]), (0, uN.useEffect)((() => {
-        if (!Kn) return;
+            for (const ns of [...ws.keys()]) "/globals.d.ts" === ns || "/lib.d.ts" === ns || ns.startsWith("/node_modules/") || ns.startsWith("/plugin-preview/") || us.has(ns) || (ws.delete(ns), ss.getSourceFile(ns) && ss.deleteFile(ns))
+          }(ns, cs, null !== ds && void 0 !== ds ? ds : {
+            [ms.i]: Gs || "\n"
+          }), ww) return void yw(ns, Iw, nw || "\n");
+        const Es = null !== (ss = null === (us = qw.current) || void 0 === us ? void 0 : us.state.doc.toString()) && void 0 !== ss ? ss : Gs;
+        yw(ns, Iw, Es || "\n")
+      }), [ds, is, bw, ww, nw, Iw, Gs, ws]), (0, Es.useEffect)((() => {
+        if (!bw) return;
         const {
-          Cr: NN
-        } = Kn;
-        wn(NN, sn, (AN ? en : eN) || "\n")
-      }), [eN, AN, en, sn, Kn]), (0, uN.useEffect)((() => () => {
-        Rn.current && (Rn.current(), Rn.current = null)
-      }), []), (0, uN.useEffect)((() => (tn(((NN, nN) => {
-        if (AN) return !1;
-        const eN = Ln.current,
-          tN = Bn.current,
-          ON = tN ? (0, gN.A)(tN.docKey) : null;
-        if (!eN || !tN || jn.current !== tN.clientID || NN !== ON) return !1;
-        const VN = eN.state.doc.toString();
-        return VN !== nN && eN.dispatch({
+          Bo: ss
+        } = bw;
+        yw(ss, Iw, (ww ? nw : Gs) || "\n")
+      }), [Gs, ww, nw, Iw, bw]), (0, Es.useEffect)((() => () => {
+        Cw.current && (Cw.current(), Cw.current = null)
+      }), []), (0, Es.useEffect)((() => (Ew(((ss, ws) => {
+        if (ww) return !1;
+        const Gs = qw.current,
+          us = kw.current,
+          ns = us ? (0, gs.w)(us.docKey) : null;
+        if (!Gs || !us || Qw.current !== us.clientID || ss !== ns) return !1;
+        const cs = Gs.state.doc.toString();
+        return cs !== ws && Gs.dispatch({
           changes: {
             from: 0,
-            to: VN.length,
-            insert: nN
+            to: cs.length,
+            insert: ws
           }
         }), !0
       })), () => {
-        Ln.current = null, jn.current = null, tn(null)
-      })), [tn, AN]);
-      const yn = nN ? AN ? null : null !== zN && void 0 !== zN ? zN : YN.g : hn.b,
-        Cn = nn(Ln, yn);
-      On(Ln, BN), (0, iN.e)("FormatCode", (() => {
-        if (!Kn || !Ln.current || AN) return;
+        qw.current = null, Qw.current = null, Ew(null)
+      })), [Ew, ww]);
+      const Bw = ws ? ww ? null : null !== is && void 0 !== is ? is : ms.i : lw.c,
+        Hw = uw(qw, Bw);
+      Jw(qw, qs), (0, Ds.i)("FormatCode", (() => {
+        if (!bw || !qw.current || ww) return;
         const {
-          Cr: NN,
-          fsMap: eN
-        } = Kn, tN = NN.getSourceFile(sn).getFullText();
-        let ON = 0;
-        if (nN && WN)
-          for (const [nN, KN] of Object.entries(WN)) nN !== (null !== zN && void 0 !== zN ? zN : YN.g) && (ON += KN.length);
-        const VN = function(NN, nN, eN, tN, ON) {
-          const VN = NN.languageService.getFormattingEditsForDocument(tN, mn);
-          if (!VN.length) return ZN.c.error("Code is already formatted.");
-          VN.sort(((NN, nN) => nN.span.start - NN.span.start));
-          let uN = NN.getSourceFile(tN).getFullText();
-          for (const KN of VN) uN = uN.slice(0, KN.span.start) + KN.iF + uN.slice(KN.span.start + KN.span.length);
-          return uN !== (eN ? (0, JN.j)(uN, ON) : (0, JN.i)(uN)) ? ZN.c.error("Formatting the code will go beyond the character limit.") : ZN.c.value(uN)
-        }(NN, 0, nN, sn, ON);
-        if (VN.isError()) return void BN({
-          message: VN.asError().message,
+          Bo: ss,
+          fsMap: Gs
+        } = bw, us = ss.getSourceFile(Iw).getFullText();
+        let ns = 0;
+        if (ws && ds)
+          for (const [ws, Ks] of Object.entries(ds)) ws !== (null !== is && void 0 !== is ? is : ms.i) && (ns += Ks.length);
+        const cs = function(ss, ws, Gs, us, ns) {
+          const cs = ss.languageService.getFormattingEditsForDocument(us, Nw);
+          if (!cs.length) return Fs.b.error("Code is already formatted.");
+          cs.sort(((ss, ws) => ws.span.start - ss.span.start));
+          let Es = ss.getSourceFile(us).getFullText();
+          for (const Ks of cs) Es = Es.slice(0, Ks.span.start) + Ks.rj + Es.slice(Ks.span.start + Ks.span.length);
+          return Es !== (Gs ? (0, rs.h)(Es, ns) : (0, rs.g)(Es)) ? Fs.b.error("Formatting the code will go beyond the character limit.") : Fs.b.value(Es)
+        }(ss, 0, ws, Iw, ns);
+        if (cs.isError()) return void qs({
+          message: cs.asError().message,
           type: "warning"
         });
-        const uN = VN.getValue();
-        uN && (Ln.current.dispatch({
+        const Es = cs.getValue();
+        Es && (qw.current.dispatch({
           changes: {
             from: 0,
-            to: tN.length,
-            insert: uN
+            to: us.length,
+            insert: Es
           },
           selection: {
-            anchor: uN.length
+            anchor: Es.length
           }
-        }), wn(NN, sn, uN), KN(uN))
+        }), yw(ss, Iw, Es), Ks(Es))
       }));
-      const Mn = (0, uN.useMemo)((() => {
-        if (!Kn) return [];
+      const Tw = (0, Es.useMemo)((() => {
+        if (!bw) return [];
         const {
-          Cr: NN,
-          fsMap: eN
-        } = Kn;
-        ! function(NN, nN, eN, tN) {
-          if (NN.getSourceFile(eN)) return;
-          const ON = tN || "\n";
-          nN.set(eN, ON), NN.createFile(eN, ON)
-        }(NN, eN, sn, (AN ? Zn.current : gn.current) || "\n");
-        const uN = nN && Qn(AN ? null !== Nn && void 0 !== Nn ? Nn : "index.ts" : zN),
-          KN = [(0, ON.c)({
+          Bo: ss,
+          fsMap: Gs
+        } = bw;
+        ! function(ss, ws, Gs, us) {
+          if (ss.getSourceFile(Gs)) return;
+          const ns = us || "\n";
+          ws.set(Gs, ns), ss.createFile(Gs, ns)
+        }(ss, Gs, Iw, (ww ? Fw.current : rw.current) || "\n");
+        const Es = ws && pw(ww ? null !== Gw && void 0 !== Gw ? Gw : "index.ts" : is),
+          Ks = [(0, ns.b)({
             jsx: !1,
-            typescript: uN
-          }), VN.e.highest(VN.c.domEventHandlers({
-            keydown: NN => "Escape" === NN.key ? (Yn.current(), NN.stopPropagation(), !0) : (NN.stopPropagation(), !1)
-          })), (0, tN.d)({
-            override: [bn(NN, sn)],
-            addToOptions: [Gn]
-          }), sN.p.fromClass(class {
-            constructor(NN) {
-              this.view = NN, this.timeout = null, this.scheduleParse()
+            typescript: Es
+          }), cs.d.highest(cs.b.domEventHandlers({
+            keydown: ss => "Escape" === ss.key ? (gw.current(), ss.stopPropagation(), !0) : (ss.stopPropagation(), !1)
+          })), (0, us.c)({
+            override: [zw(ss, Iw)],
+            addToOptions: [Ow]
+          }), Is.o.fromClass(class {
+            constructor(ss) {
+              this.view = ss, this.timeout = null, this.scheduleParse()
             }
-            update(NN) {
-              (NN.docChanged || NN.viewportChanged) && this.scheduleParse()
+            update(ss) {
+              (ss.docChanged || ss.viewportChanged) && this.scheduleParse()
             }
             destroy() {
               null !== this.timeout && (clearTimeout(this.timeout), this.timeout = null)
@@ -1023,215 +1023,215 @@ export const modules = {
             scheduleParse() {
               null === this.timeout && (this.timeout = setTimeout((() => {
                 this.timeout = null;
-                const NN = this.view.viewport.to;
-                (0, vN.pb)(this.view.state, NN) || (0, vN.V)(this.view, NN, IN) || this.scheduleParse()
-              }), SN))
+                const ss = this.view.viewport.to;
+                (0, Rs._)(this.view.state, ss) || (0, Rs.H)(this.view, ss, Ws) || this.scheduleParse()
+              }), Vs))
             }
-          }), ...qN, VN.c.lineWrapping, VN.i.define({
-            create: Pn(NN, xN, sn),
-            update(nN, eN) {
-              const tN = eN.effects.some((NN => NN.is(Wn)));
-              return eN.docChanged || eN.selection || tN ? (wn(NN, sn, eN.state.doc.toString()), Pn(NN, xN, sn)(eN.state)) : nN
+          }), ...sw, cs.b.lineWrapping, cs.h.define({
+            create: aw(ss, as, Iw),
+            update(ws, Gs) {
+              const us = Gs.effects.some((ss => ss.is(Xw)));
+              return Gs.docChanged || Gs.selection || us ? (yw(ss, Iw, Gs.state.doc.toString()), aw(ss, as, Iw)(Gs.state)) : ws
             },
-            provide: NN => VN.q.computeN([NN], (nN => nN.field(NN)))
-          }), (0, VN.n)(En(NN, sn)), (0, hN.i)(xn(nN, NN, sn)), VN.j.fromClass(class {
-            constructor(NN) {
-              this.view = NN, this.searchPanel = null
+            provide: ss => cs.o.computeN([ss], (ws => ws.field(ss)))
+          }), (0, cs.n)(fw(ss, Iw)), (0, Ms.f)(vw(ws, ss, Iw)), cs.i.fromClass(class {
+            constructor(ss) {
+              this.view = ss, this.searchPanel = null
             }
-            update(NN) {
-              const nN = NN.view.dom.querySelector(".cm-search");
-              if (nN !== this.searchPanel) {
-                if (this.searchPanel = nN, !this.searchPanel) return;
-                this.searchPanel.addEventListener("keydown", (NN => {
-                  "Escape" === NN.key && (0, TN.b)(this.view), NN.stopPropagation()
+            update(ss) {
+              const ws = ss.view.dom.querySelector(".cm-search");
+              if (ws !== this.searchPanel) {
+                if (this.searchPanel = ws, !this.searchPanel) return;
+                this.searchPanel.addEventListener("keydown", (ss => {
+                  "Escape" === ss.key && (0, Qs.d)(this.view), ss.stopPropagation()
                 }))
               }
             }
           })];
-        Vn && !AN && KN.push(Jn(nN ? null !== zN && void 0 !== zN ? zN : YN.g : hn.b, un));
-        const HN = Bn.current;
-        if (HN && !AN) {
-          KN.push(... function(NN, nN, eN, tN, ON) {
-            let VN = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
-            const uN = (0, gN.A)(eN),
-              KN = sN.p.fromClass(class {
-                constructor(NN) {
-                  this.view = NN, this.pushing = !1, this.pushTimeout = null, this.pushDelayTimeout = null, this.cursorTimeout = null, this.lastPushTime = 0, this.pulling = !1, this.pullPending = !1, this.lastCursorSent = 0, this.destroyed = !1, this.subToken = void 0, this.subToken = yN.k.subscribe("codeCollab", (NN => {
-                    NN.docKey === uN && NN.type === gN.f.Updates && (NN.updates ? this.applyUpdates(NN.updates) : this.pull())
+        Kw && !ww && Ks.push(Dw(ws ? null !== is && void 0 !== is ? is : ms.i : lw.c, jw));
+        const bs = kw.current;
+        if (bs && !ww) {
+          Ks.push(... function(ss, ws, Gs, us, ns) {
+            let cs = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
+            const Es = (0, gs.w)(Gs),
+              Ks = Is.o.fromClass(class {
+                constructor(ss) {
+                  this.view = ss, this.pushing = !1, this.pushTimeout = null, this.pushDelayTimeout = null, this.cursorTimeout = null, this.lastPushTime = 0, this.pulling = !1, this.pullPending = !1, this.lastCursorSent = 0, this.destroyed = !1, this.subToken = void 0, this.subToken = Hs.j.subscribe("codeCollab", (ss => {
+                    ss.docKey === Es && ss.type === gs.d.Updates && (ss.updates ? this.applyUpdates(ss.updates) : this.pull())
                   })), this.pull()
                 }
-                applyUpdates(NN) {
-                  const nN = JSON.parse(NN).map((NN => ({
-                    clientID: NN.clientID,
-                    changes: GN.ChangeSet.fromJSON(NN.changes)
+                applyUpdates(ss) {
+                  const ws = JSON.parse(ss).map((ss => ({
+                    clientID: ss.clientID,
+                    changes: Os.ChangeSet.fromJSON(ss.changes)
                   })));
-                  nN.length > 0 && (this.view.dispatch((0, bN.k)(this.view.state, nN)), ON && ON(this.view.state.doc.toString())), this.clearPushState(), this.push()
+                  ws.length > 0 && (this.view.dispatch((0, zs.i)(this.view.state, ws)), ns && ns(this.view.state.doc.toString())), this.clearPushState(), this.push()
                 }
                 clearPushState() {
                   this.pushing = !1, this.pushTimeout && (clearTimeout(this.pushTimeout), this.pushTimeout = null), this.pushDelayTimeout && (clearTimeout(this.pushDelayTimeout), this.pushDelayTimeout = null)
                 }
-                update(NN) {
-                  VN && (NN.docChanged && this.push(), this.sendCursor())
+                update(ss) {
+                  cs && (ss.docChanged && this.push(), this.sendCursor())
                 }
                 push() {
-                  const NN = (0, bN.m)(this.view.state);
-                  if (this.pushing || !NN.length) return;
-                  const nN = Date.now() - this.lastPushTime;
-                  if (nN < pN) return void(this.pushDelayTimeout || (this.pushDelayTimeout = setTimeout((() => {
+                  const ss = (0, zs.l)(this.view.state);
+                  if (this.pushing || !ss.length) return;
+                  const ws = Date.now() - this.lastPushTime;
+                  if (ws < ts) return void(this.pushDelayTimeout || (this.pushDelayTimeout = setTimeout((() => {
                     this.pushDelayTimeout = null, this.push()
-                  }), pN - nN)));
+                  }), ts - ws)));
                   this.pushing = !0, this.lastPushTime = Date.now(), this.pushTimeout = setTimeout((() => {
                     this.clearPushState(), this.push()
-                  }), MN);
-                  const eN = (0, bN.h)(this.view.state),
-                    ON = NN.map((NN => ({
-                      clientID: NN.clientID,
-                      changes: NN.changes.toJSON()
+                  }), hs);
+                  const Gs = (0, zs.e)(this.view.state),
+                    ns = ss.map((ss => ({
+                      clientID: ss.clientID,
+                      changes: ss.changes.toJSON()
                     }))),
-                    VN = JSON.stringify(ON);
-                  VN.length <= gN.j ? cN.gameBridge.send("sendCodeCollab", {
-                    RO: gN.c.Push,
-                    XO: uN,
-                    YO: eN,
-                    iO: VN
-                  }) : (0, CN.postJsonWithMetricsCookiesAndJsonResponse)(`${tN.gsUrl}/code/collab-push`, oN.m["collab-push"].toBuffer({
-                    gameNameWithVariation: tN.gameNameWithVariation,
-                    lobbyName: tN.lobbyName,
-                    docKey: uN,
-                    version: eN,
-                    updates: VN
+                    cs = JSON.stringify(ns);
+                  cs.length <= gs.f ? es.gameBridge.send("sendCodeCollab", {
+                    jn: gs.c.Push,
+                    bn: Es,
+                    Zn: Gs,
+                    xn: cs
+                  }) : (0, Ts.postJsonWithMetricsCookiesAndJsonResponse)(`${us.gsUrl}/code/collab-push`, Bs.q["collab-push"].toBuffer({
+                    gameNameWithVariation: us.gameNameWithVariation,
+                    lobbyName: us.lobbyName,
+                    docKey: Es,
+                    version: Gs,
+                    updates: cs
                   }), {
                     retries: 0
-                  }).catch((NN => {
-                    console.error("[CodeCollab] HTTP push failed", NN)
+                  }).catch((ss => {
+                    console.error("[CodeCollab] HTTP push failed", ss)
                   }))
                 }
                 pull() {
                   if (this.destroyed) return;
                   if (this.pulling) return void(this.pullPending = !0);
                   this.pulling = !0, this.pullPending = !1;
-                  const NN = (0, bN.h)(this.view.state);
-                  (0, CN.postJsonWithMetricsCookiesAndJsonResponse)(`${tN.gsUrl}/code/collab-pull`, oN.m["collab-pull"].toBuffer({
-                    gameNameWithVariation: tN.gameNameWithVariation,
-                    lobbyName: tN.lobbyName,
-                    docKey: uN,
-                    fromVersion: NN
+                  const ss = (0, zs.e)(this.view.state);
+                  (0, Ts.postJsonWithMetricsCookiesAndJsonResponse)(`${us.gsUrl}/code/collab-pull`, Bs.q["collab-pull"].toBuffer({
+                    gameNameWithVariation: us.gameNameWithVariation,
+                    lobbyName: us.lobbyName,
+                    docKey: Es,
+                    fromVersion: ss
                   }), {
                     retries: 1
-                  }).then((NN => {
-                    this.destroyed || (NN.fullDoc ? yN.k.dr("codeCollabRejoin", {
-                      docKey: uN,
-                      doc: NN.fullDoc,
-                      version: NN.version
-                    }) : this.applyUpdates(NN.updates))
-                  })).catch((NN => {
-                    console.error("[CodeCollab] Pull failed", NN)
+                  }).then((ss => {
+                    this.destroyed || (ss.fullDoc ? Hs.j.bo("codeCollabRejoin", {
+                      docKey: Es,
+                      doc: ss.fullDoc,
+                      version: ss.version
+                    }) : this.applyUpdates(ss.updates))
+                  })).catch((ss => {
+                    console.error("[CodeCollab] Pull failed", ss)
                   })).finally((() => {
                     this.pulling = !1, this.pullPending && this.pull()
                   }))
                 }
                 sendCursor() {
-                  const NN = Date.now();
-                  if (NN - this.lastCursorSent < DN) return void(this.cursorTimeout || (this.cursorTimeout = setTimeout((() => {
+                  const ss = Date.now();
+                  if (ss - this.lastCursorSent < Ss) return void(this.cursorTimeout || (this.cursorTimeout = setTimeout((() => {
                     this.cursorTimeout = null, this.sendCursor()
-                  }), DN)));
-                  this.lastCursorSent = NN;
-                  const nN = this.view.state.selection.main;
-                  cN.gameBridge.send("sendCodeCollab", {
-                    RO: gN.c.Cursor,
-                    XO: uN,
-                    GO: nN.anchor,
-                    sO: nN.head
+                  }), Ss)));
+                  this.lastCursorSent = ss;
+                  const ws = this.view.state.selection.main;
+                  es.gameBridge.send("sendCodeCollab", {
+                    jn: gs.c.Cursor,
+                    bn: Es,
+                    Mn: ws.anchor,
+                    Cn: ws.head
                   })
                 }
                 destroy() {
-                  this.destroyed = !0, yN.k.unsubscribe(this.subToken), this.clearPushState(), this.cursorTimeout && clearTimeout(this.cursorTimeout)
+                  this.destroyed = !0, Hs.j.unsubscribe(this.subToken), this.clearPushState(), this.cursorTimeout && clearTimeout(this.cursorTimeout)
                 }
               });
-            return [(0, bN.d)({
-              startVersion: NN,
-              clientID: nN
-            }), KN]
-          }(Fn, fn, HN.docKey, HN.httpConfig, (NN => {
-            var nN;
-            null === (nN = dn.current) || void 0 === nN || nN.call(dn, NN)
-          }), dN));
-          const NN = function(NN, nN) {
-            const eN = (0, gN.A)(NN);
+            return [(0, zs.c)({
+              startVersion: ss,
+              clientID: ws
+            }), Ks]
+          }(Zw, Uw, bs.docKey, bs.httpConfig, (ss => {
+            var ws;
+            null === (ws = xw.current) || void 0 === ws || ws.call(xw, ss)
+          }), Ps));
+          const ss = function(ss, ws) {
+            const Gs = (0, gs.w)(ss);
             return {
-              extensions: [PN],
-              connect(NN) {
-                if (nN) {
-                  const eN = nN.map((NN => UN.of({
-                    playerId: NN.playerId,
-                    playerName: NN.playerName,
-                    colour: NN.colour,
-                    anchor: NN.anchor,
-                    head: NN.head,
+              extensions: [Ns],
+              connect(ss) {
+                if (ws) {
+                  const Gs = ws.map((ss => ps.of({
+                    playerId: ss.playerId,
+                    playerName: ss.playerName,
+                    colour: ss.colour,
+                    anchor: ss.anchor,
+                    head: ss.head,
                     lastMoved: Date.now()
                   })));
-                  eN.length > 0 && NN.dispatch({
-                    effects: eN
+                  Gs.length > 0 && ss.dispatch({
+                    effects: Gs
                   })
                 }
-                const tN = yN.k.subscribe("codeCollab", (nN => {
-                    if (nN.docKey === eN)
-                      if (nN.type === gN.f.RemoteCursor) NN.dispatch({
-                        effects: UN.of({
-                          playerId: nN.playerId,
-                          playerName: nN.playerName,
-                          colour: nN.colour,
-                          anchor: nN.anchor,
-                          head: nN.head,
+                const us = Hs.j.subscribe("codeCollab", (ws => {
+                    if (ws.docKey === Gs)
+                      if (ws.type === gs.d.RemoteCursor) ss.dispatch({
+                        effects: ps.of({
+                          playerId: ws.playerId,
+                          playerName: ws.playerName,
+                          colour: ws.colour,
+                          anchor: ws.anchor,
+                          head: ws.head,
                           lastMoved: Date.now()
                         })
                       });
-                      else if (nN.type === gN.f.Presence) {
-                      const eN = JSON.parse(nN.peers),
-                        tN = new Set(eN.map((NN => NN.playerId))),
-                        ON = NN.state.field(PN),
-                        VN = [];
-                      for (const [NN] of ON.cursors) tN.has(NN) || VN.push(QN.of(NN));
-                      VN.length > 0 && NN.dispatch({
-                        effects: VN
+                      else if (ws.type === gs.d.Presence) {
+                      const Gs = JSON.parse(ws.peers),
+                        us = new Set(Gs.map((ss => ss.playerId))),
+                        ns = ss.state.field(Ns),
+                        cs = [];
+                      for (const [ss] of ns.cursors) us.has(ss) || cs.push(vs.of(ss));
+                      cs.length > 0 && ss.dispatch({
+                        effects: cs
                       })
                     }
                   })),
-                  ON = setInterval((() => {
-                    NN.dom.isConnected ? NN.dispatch({
-                      effects: lN.of(Date.now())
-                    }) : clearInterval(ON)
-                  }), kN);
+                  ns = setInterval((() => {
+                    ss.dom.isConnected ? ss.dispatch({
+                      effects: Ys.of(Date.now())
+                    }) : clearInterval(ns)
+                  }), Ls);
                 return () => {
-                  yN.k.unsubscribe(tN), clearInterval(ON)
+                  Hs.j.unsubscribe(us), clearInterval(ns)
                 }
               }
             }
-          }(HN.docKey, HN.existingCursors);
-          KN.push(...NN.extensions), Xn.current = NN.connect
-        } else Xn.current = null;
-        return KN
-      }), [nN, Kn, xN, Fn, fn, sn, zN, AN, Nn, dN, Vn, un]);
-      if (!Kn || !EN && !AN) return (0, cn.jsx)("div", {
+          }(bs.docKey, bs.existingCursors);
+          Ks.push(...ss.extensions), mw.current = ss.connect
+        } else mw.current = null;
+        return Ks
+      }), [ws, bw, as, Zw, Uw, Iw, is, ww, Gw, Ps, Kw, jw]);
+      if (!bw || !Xs && !ww) return (0, ew.jsx)("div", {
         className: "CodeEditorContent",
-        children: (0, cn.jsx)(RN.c, {})
+        children: (0, ew.jsx)(ls.d, {})
       });
-      const Dn = AN ? `plugin-${AN}-${null!==Nn&&void 0!==Nn?Nn:"index.ts"}` : EN ? `collab-${EN.clientID}` : `local-${nN}`;
-      return (0, cn.jsx)(VN.l, {
-        value: AN ? null !== en && void 0 !== en ? en : "" : eN,
-        onChange: KN,
-        extensions: Mn,
+      const hw = ww ? `plugin-${ww}-${null!==Gw&&void 0!==Gw?Gw:"index.ts"}` : Xs ? `collab-${Xs.clientID}` : `local-${ws}`;
+      return (0, ew.jsx)(cs.k, {
+        value: ww ? null !== nw && void 0 !== nw ? nw : "" : Gs,
+        onChange: Ks,
+        extensions: Tw,
         className: "CodeEditorContent",
-        theme: aN ? Tn : "dark",
-        editable: dN && !AN,
-        basicSetup: zn,
-        onCreateEditor: NN => {
-          var nN;
-          Ln.current = NN, jn.current = null !== (nN = null === EN || void 0 === EN ? void 0 : EN.clientID) && void 0 !== nN ? nN : null, Cn(NN), Rn.current && Rn.current(), Xn.current && (Rn.current = Xn.current(NN))
+        theme: fs ? Mw : "dark",
+        editable: Ps && !ww,
+        basicSetup: Aw,
+        onCreateEditor: ss => {
+          var ws;
+          qw.current = ss, Qw.current = null !== (ws = null === Xs || void 0 === Xs ? void 0 : Xs.clientID) && void 0 !== ws ? ws : null, Hw(ss), Cw.current && Cw.current(), mw.current && (Cw.current = mw.current(ss))
         }
-      }, Dn)
+      }, hw)
     }
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

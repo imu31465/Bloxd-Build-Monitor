@@ -1,661 +1,661 @@
 export const id = 183;
 export const ids = [183];
 export const modules = {
-  11594: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => IN,
-      g: () => DN,
-      j: () => pN
+  11320: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => Ws,
+      f: () => Ss,
+      g: () => ts
     });
-    var tN = eN(77),
-      ON = eN(6499),
-      VN = eN(1373),
-      uN = eN(1791),
-      KN = eN(27),
-      HN = eN(5893),
-      FN = eN(3072),
-      fN = eN(772),
-      rN = eN(2428),
-      dN = eN(2502),
-      LN = eN(1441),
-      BN = eN(21),
-      jN = eN(2004),
-      TN = eN(1354),
-      hN = eN.n(TN),
-      RN = eN(4635),
-      XN = eN(11597),
-      YN = eN(1521);
+    var us = Gs(67),
+      ns = Gs(6342),
+      cs = Gs(1311),
+      Es = Gs(1730),
+      Ks = Gs(25),
+      bs = Gs(5744),
+      os = Gs(2936),
+      Zs = Gs(743),
+      Us = Gs(2309),
+      Ps = Gs(2365),
+      xs = Gs(1389),
+      qs = Gs(22),
+      ks = Gs(1935),
+      Qs = Gs(1294),
+      Ms = Gs.n(Qs),
+      ls = Gs(4495),
+      Cs = Gs(11324),
+      ms = Gs(1481);
 
-    function gN(NN) {
-      return (0, XN.s)(NN, fN.m, XN.g, XN.h, XN.i)
+    function gs(ss) {
+      return (0, Cs.x)(ss, Zs.l, Cs.h, Cs.k, Cs.o)
     }
 
-    function JN(NN) {
+    function rs(ss) {
       let {
-        slots: nN,
-        highlightedSlotIdx: eN,
-        centreLabel: tN,
-        onSelect: ON
-      } = NN;
+        slots: ws,
+        highlightedSlotIdx: Gs,
+        centreLabel: us,
+        onSelect: ns
+      } = ss;
       const {
-        t: VN
-      } = (0, LN.D)();
-      return (0, YN.jsxs)("div", {
+        t: cs
+      } = (0, xs.B)();
+      return (0, ms.jsxs)("div", {
         className: "EmoteWheel",
         style: {
-          width: 2 * XN.q + "rem",
-          height: 2 * XN.q + "rem"
+          width: 2 * Cs.v + "rem",
+          height: 2 * Cs.v + "rem"
         },
-        children: [(0, YN.jsxs)("svg", {
+        children: [(0, ms.jsxs)("svg", {
           className: "EmoteWheelSvg",
-          viewBox: `0 0 ${XN.j} ${XN.j}`,
-          children: [nN.map(((NN, nN) => (0, YN.jsx)("path", {
-            d: gN(nN),
-            className: hN()("EmoteWheelWedge", {
-              EmoteWheelWedgeHighlighted: nN === eN,
-              EmoteWheelWedgeDisabled: null === NN
+          viewBox: `0 0 ${Cs.p} ${Cs.p}`,
+          children: [ws.map(((ss, ws) => (0, ms.jsx)("path", {
+            d: gs(ws),
+            className: Ms()("EmoteWheelWedge", {
+              EmoteWheelWedgeHighlighted: ws === Gs,
+              EmoteWheelWedgeDisabled: null === ss
             }),
-            onClick: nN => {
-              nN.stopPropagation(), null !== NN && (null === ON || void 0 === ON || ON(NN))
+            onClick: ws => {
+              ws.stopPropagation(), null !== ss && (null === ns || void 0 === ns || ns(ss))
             },
-            "aria-label": null !== NN ? (0, FN.h)(NN).displayName : VN("emotes:emptySlot")
-          }, nN))), (0, YN.jsx)("circle", {
+            "aria-label": null !== ss ? (0, os.k)(ss).displayName : cs("emotes:emptySlot")
+          }, ws))), (0, ms.jsx)("circle", {
             className: "EmoteWheelOuterRing",
-            cx: XN.g,
-            cy: XN.g,
-            r: XN.i
-          }), (0, YN.jsx)("circle", {
+            cx: Cs.h,
+            cy: Cs.h,
+            r: Cs.o
+          }), (0, ms.jsx)("circle", {
             className: "EmoteWheelInnerRing",
-            cx: XN.g,
-            cy: XN.g,
-            r: XN.h
-          }), null !== eN && (0, YN.jsx)("path", {
+            cx: Cs.h,
+            cy: Cs.h,
+            r: Cs.k
+          }), null !== Gs && (0, ms.jsx)("path", {
             className: "EmoteWheelWedgeOutline",
-            d: gN(eN)
+            d: gs(Gs)
           })]
-        }), nN.map(((NN, nN) => {
-          const tN = (0, XN.y)(nN, fN.m),
-            ON = XN.d * Math.cos(tN),
-            VN = XN.d * Math.sin(tN);
-          return (0, YN.jsx)("div", {
-            className: hN()("EmoteWheelSlotIcon", {
-              EmoteWheelSlotIconHighlighted: nN === eN,
-              EmoteWheelSlotIconDisabled: null === NN
+        }), ws.map(((ss, ws) => {
+          const us = (0, Cs.D)(ws, Zs.l),
+            ns = Cs.e * Math.cos(us),
+            cs = Cs.e * Math.sin(us);
+          return (0, ms.jsx)("div", {
+            className: Ms()("EmoteWheelSlotIcon", {
+              EmoteWheelSlotIconHighlighted: ws === Gs,
+              EmoteWheelSlotIconDisabled: null === ss
             }),
             style: {
-              left: `calc(50% + ${ON}rem)`,
-              top: `calc(50% + ${VN}rem)`,
-              backgroundImage: null !== NN ? `url(${(0,RN.g)("emote",NN)})` : void 0
+              left: `calc(50% + ${ns}rem)`,
+              top: `calc(50% + ${cs}rem)`,
+              backgroundImage: null !== ss ? `url(${(0,ls.g)("emote",ss)})` : void 0
             },
             "aria-hidden": !0
-          }, nN)
-        })), (0, YN.jsx)("div", {
+          }, ws)
+        })), (0, ms.jsx)("div", {
           className: "EmoteWheelHint SmallTextBold",
-          children: tN
+          children: us
         })]
       })
     }
-    var iN = eN(11605),
-      wN = eN(11608),
-      ZN = eN(11502),
-      bN = eN(11617),
-      GN = eN(4252),
-      sN = eN(11625),
-      cN = eN(11632),
-      oN = eN(11634),
-      yN = eN(2892);
+    var Ds = Gs(11330),
+      ys = Gs(11339),
+      Fs = Gs(11236),
+      zs = Gs(11346),
+      Os = Gs(4151),
+      Is = Gs(11354),
+      es = Gs(11358),
+      Bs = Gs(11365),
+      Hs = Gs(2745);
 
-    function CN(NN, nN) {
-      const [eN, ON] = (0, tN.useState)(!1), [VN, uN] = (0, tN.useState)(!1), [KN, HN] = (0, tN.useState)(null), [FN, fN] = (0, tN.useState)(0), rN = (0, tN.useRef)(null), dN = (0, tN.useRef)(NN);
-      dN.current = NN;
-      const LN = (0, tN.useRef)(nN);
-      LN.current = nN;
-      const jN = (0, tN.useCallback)((() => {
-        const NN = rN.current;
-        null !== NN && (NN(), fN((NN => NN + 1))), ON(!0)
+    function Ts(ss, ws) {
+      const [Gs, ns] = (0, us.useState)(!1), [cs, Es] = (0, us.useState)(!1), [Ks, bs] = (0, us.useState)(null), [os, Zs] = (0, us.useState)(0), Us = (0, us.useRef)(null), Ps = (0, us.useRef)(ss);
+      Ps.current = ss;
+      const xs = (0, us.useRef)(ws);
+      xs.current = ws;
+      const ks = (0, us.useCallback)((() => {
+        const ss = Us.current;
+        null !== ss && (ss(), Zs((ss => ss + 1))), ns(!0)
       }), []);
-      return (0, tN.useEffect)((() => {
-        const NN = function() {
-          const NN = (0, yN.m)("wheelClosedDraw");
-          return "zero" === NN || "off" === NN ? NN : "nearZero"
+      return (0, us.useEffect)((() => {
+        const ss = function() {
+          const ss = (0, Hs.m)("wheelClosedDraw");
+          return "zero" === ss || "off" === ss ? ss : "nearZero"
         }();
-        if ("off" === NN) return void(0, oN.d)();
-        const nN = "nearZero" === NN,
-          eN = (0, sN.b)(),
-          tN = performance.now();
-        let VN, KN = !1,
-          FN = () => {},
-          fN = () => {};
-        const jN = () => {
-            FN(), fN(), clearTimeout(VN)
+        if ("off" === ss) return void(0, Bs.e)();
+        const ws = "nearZero" === ss,
+          Gs = (0, Is.c)(),
+          us = performance.now();
+        let cs, Ks = !1,
+          os = () => {},
+          Zs = () => {};
+        const ks = () => {
+            os(), Zs(), clearTimeout(cs)
           },
-          TN = NN => {
-            KN = !0, eN.stop(), (0, oN.f)(NN, performance.now() - tN, nN ? .004 : 0)
+          Qs = ss => {
+            Ks = !0, Gs.stop(), (0, Bs.i)(ss, performance.now() - us, ws ? .004 : 0)
           },
-          hN = NN => {
-            FN = (0, cN.j)(eN, (() => {
-              LN.current() || BN.d.get("isAppSkipped") ? VN = setTimeout((() => {
-                hN(NN)
-              }), 1e3) : NN()
+          Ms = ss => {
+            os = (0, es.k)(Gs, (() => {
+              xs.current() || qs.e.get("isAppSkipped") ? cs = setTimeout((() => {
+                Ms(ss)
+              }), 1e3) : ss()
             }))
           },
-          XN = () => {
-            hN((() => {
-              const NN = dN.current.findIndex((NN => null !== NN));
-              if (NN < 0) return void TN("with no emote to highlight");
-              const eN = () => {
-                rN.current = null, HN(null), uN(!1)
+          Cs = () => {
+            Ms((() => {
+              const ss = Ps.current.findIndex((ss => null !== ss));
+              if (ss < 0) return void Qs("with no emote to highlight");
+              const Gs = () => {
+                Us.current = null, bs(null), Es(!1)
               };
-              rN.current = () => {
-                jN(), eN(), XN()
-              }, uN(nN), HN(NN), fN = (0, cN.e)((() => {
-                VN = setTimeout((() => {
-                  eN(), TN("with its highlight")
+              Us.current = () => {
+                ks(), Gs(), Cs()
+              }, Es(ws), bs(ss), Zs = (0, es.g)((() => {
+                cs = setTimeout((() => {
+                  Gs(), Qs("with its highlight")
                 }), 150)
               }))
             }))
           };
-        return hN((() => {
-          ON(!0), uN(nN), fN = (0, cN.e)((() => {
-            uN(!1), (0, cN.f)(function(NN) {
-              return NN.flatMap((NN => {
-                const nN = null !== NN ? (0, RN.g)("emote", NN) : null;
-                return null !== nN ? [nN] : []
+        return Ms((() => {
+          ns(!0), Es(ws), Zs = (0, es.g)((() => {
+            Es(!1), (0, es.h)(function(ss) {
+              return ss.flatMap((ss => {
+                const ws = null !== ss ? (0, ls.g)("emote", ss) : null;
+                return null !== ws ? [ws] : []
               }))
-            }(dN.current), cN.c).then((() => {
-              KN || XN()
+            }(Ps.current), es.c).then((() => {
+              Ks || Cs()
             }))
           }))
         })), () => {
-          KN = !0, jN(), eN.stop(), rN.current = null
+          Ks = !0, ks(), Gs.stop(), Us.current = null
         }
       }), []), {
-        keptInPlace: eN,
-        closedDrawing: VN,
-        closedHighlightSlotIdx: KN,
-        faceKey: FN,
-        noteOpen: jN
+        keptInPlace: Gs,
+        closedDrawing: cs,
+        closedHighlightSlotIdx: Ks,
+        faceKey: os,
+        noteOpen: ks
       }
     }
-    eN(11649);
-    let MN = null;
+    Gs(11371);
+    let hs = null;
 
-    function DN() {
-      return null !== MN
+    function Ss() {
+      return null !== hs
     }
 
-    function pN() {
-      return "pad" === MN
+    function ts() {
+      return "pad" === hs
     }
 
-    function vN() {
-      return "inGame" === BN.d.get("gameState") && !(0, jN.s)()
+    function Rs() {
+      return "inGame" === qs.e.get("gameState") && !(0, ks.j)()
     }
-    const IN = (0, tN.memo)((function() {
+    const Ws = (0, us.memo)((function() {
       const {
-        t: NN
-      } = (0, LN.D)(), {
-        userContext: nN
-      } = (0, VN.b)(), [eN, BN] = (0, tN.useState)(null), [TN, RN] = (0, tN.useState)(null), gN = (0, tN.useRef)(null), sN = (0, tN.useCallback)((NN => {
-        gN.current = NN, RN(NN)
-      }), []), cN = (0, tN.useRef)(0), oN = (0, tN.useRef)(null), yN = (0, tN.useRef)({
+        t: ss
+      } = (0, xs.B)(), {
+        userContext: ws
+      } = (0, cs.d)(), [Gs, qs] = (0, us.useState)(null), [Qs, ls] = (0, us.useState)(null), gs = (0, us.useRef)(null), Is = (0, us.useCallback)((ss => {
+        gs.current = ss, ls(ss)
+      }), []), es = (0, us.useRef)(0), Bs = (0, us.useRef)(null), Hs = (0, us.useRef)({
         x: 0,
         y: 0
-      }), pN = (0, tN.useRef)(null), [IN, SN] = (0, tN.useState)(0), kN = (0, tN.useMemo)((() => function(NN) {
-        const nN = [];
-        for (let tN = 0; tN < fN.m; tN++) {
-          var eN;
-          nN.push(null !== (eN = NN[tN]) && void 0 !== eN ? eN : null)
+      }), ts = (0, us.useRef)(null), [Ws, Vs] = (0, us.useState)(0), Ls = (0, us.useMemo)((() => function(ss) {
+        const ws = [];
+        for (let us = 0; us < Zs.l; us++) {
+          var Gs;
+          ws.push(null !== (Gs = ss[us]) && void 0 !== Gs ? Gs : null)
         }
-        return nN
-      }((0, GN.p)(nN))), [nN, IN, nN.getOwnedCosmeticPacks(), nN.dailyDrop]), {
-        keptInPlace: UN,
-        closedDrawing: QN,
-        closedHighlightSlotIdx: lN,
-        faceKey: xN,
-        noteOpen: aN
-      } = CN(kN, DN);
-      (0, dN.c)("cosmeticsUpdated", (NN => {
-        NN.some((NN => NN.local && "emote" === NN.eO)) && SN((NN => NN + 1))
+        return ws
+      }((0, Os.t)(ws))), [ws, Ws, ws.getOwnedCosmeticPacks(), ws.dailyDrop]), {
+        keptInPlace: ps,
+        closedDrawing: vs,
+        closedHighlightSlotIdx: Ys,
+        faceKey: as,
+        noteOpen: fs
+      } = Ts(Ls, Ss);
+      (0, Ps.b)("cosmeticsUpdated", (ss => {
+        ss.some((ss => ss.local && "emote" === ss.au)) && Vs((ss => ss + 1))
       }));
-      const PN = (0, tN.useRef)(!1),
-        EN = (0, tN.useCallback)((function(NN) {
-          let nN = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-          "pad" === NN && (0, wN.h)(), PN.current = nN, aN(), yN.current = {
+      const Ns = (0, us.useRef)(!1),
+        Xs = (0, us.useCallback)((function(ss) {
+          let ws = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+          "pad" === ss && (0, ys.e)(), Ns.current = ws, fs(), Hs.current = {
             x: 0,
             y: 0
-          }, sN(null), BN(NN)
-        }), [sN, aN]),
-        mN = (0, tN.useCallback)((() => {
-          BN(null), sN(null), yN.current = {
+          }, Is(null), qs(ss)
+        }), [Is, fs]),
+        As = (0, us.useCallback)((() => {
+          qs(null), Is(null), Hs.current = {
             x: 0,
             y: 0
           }
-        }), [sN]),
-        WN = (0, tN.useCallback)((NN => {
-          if (Date.now() < cN.current) return;
-          const nN = (0, FN.h)(NN),
-            eN = !!nN.holdUntilMove,
-            tN = eN ? 600 : Math.ceil(1e3 * nN.animation.animation_length / FN.c) + 200;
-          cN.current = Date.now() + tN, oN.current = NN, rN.gameBridge.send("playEmote", NN), rN.gameBridge.send("applyTemporaryThirdPerson", eN ? {} : {
-            durationMs: tN
+        }), [Is]),
+        ds = (0, us.useCallback)((ss => {
+          if (Date.now() < es.current) return;
+          const ws = (0, os.k)(ss),
+            Gs = !!ws.holdUntilMove,
+            us = Gs ? 600 : Math.ceil(1e3 * ws.animation.animation_length / os.c) + 200;
+          es.current = Date.now() + us, Bs.current = ss, Us.gameBridge.send("playEmote", ss), Us.gameBridge.send("applyTemporaryThirdPerson", Gs ? {} : {
+            durationMs: us
           })
         }), []);
-      (0, uN.e)("requestToggleEmoteWheel", (() => {
-        null === eN ? vN() && EN("click") : mN()
-      })), (0, uN.e)("requestEmoteWheelHoldOpen", (() => {
-        null === eN && vN() && EN((0, iN.e)() ? "hold" : "click")
-      })), (0, uN.e)("requestEmoteWheelPadOpen", (NN => {
-        null !== eN || !vN() || (0, ZN.d)() || (0, bN.n)() || EN("pad", NN)
-      })), (0, uN.e)("requestEmoteRepeatLast", (() => {
-        if (null !== eN || !vN() || (0, ZN.d)() || (0, bN.n)()) return;
-        const NN = oN.current;
-        null !== NN && kN.includes(NN) ? WN(NN) : EN("pad", !0)
+      (0, Es.i)("requestToggleEmoteWheel", (() => {
+        null === Gs ? Rs() && Xs("click") : As()
+      })), (0, Es.i)("requestEmoteWheelHoldOpen", (() => {
+        null === Gs && Rs() && Xs((0, Ds.c)() ? "hold" : "click")
+      })), (0, Es.i)("requestEmoteWheelPadOpen", (ss => {
+        null !== Gs || !Rs() || (0, Fs.e)() || (0, zs.p)() || Xs("pad", ss)
+      })), (0, Es.i)("requestEmoteRepeatLast", (() => {
+        if (null !== Gs || !Rs() || (0, Fs.e)() || (0, zs.p)()) return;
+        const ss = Bs.current;
+        null !== ss && Ls.includes(ss) ? ds(ss) : Xs("pad", !0)
       }));
-      const zN = () => {
-        const NN = gN.current,
-          nN = null !== NN ? kN[NN] : null;
-        null !== nN && "pad" === eN && Date.now() < cN.current || (mN(), null !== nN && WN(nN))
+      const is = () => {
+        const ss = gs.current,
+          ws = null !== ss ? Ls[ss] : null;
+        null !== ws && "pad" === Gs && Date.now() < es.current || (As(), null !== ws && ds(ws))
       };
-      (0, uN.e)("emoteWheelPadAim", (NN => {
-        if ("pad" !== eN) return;
-        const nN = (0, XN.C)(NN, fN.m, gN.current);
-        sN(null !== nN && null !== kN[nN] ? nN : null)
-      })), (0, uN.e)("requestEmoteWheelPadCommit", (NN => {
-        "pad" !== eN || NN && PN.current || zN()
-      })), (0, uN.e)("appManagerUpdated|activeInputDevice", (NN => {
-        null !== eN && "pad" === eN !== ("gamepad" === NN) && mN()
-      })), (0, tN.useLayoutEffect)((() => (MN = eN, (0, HN.x)("emoteWheel", "pad" === eN), KN.k.dr(HN.o), () => {
-        MN = null, (0, HN.x)("emoteWheel", !1), KN.k.dr(HN.o)
-      })), [eN]), (0, uN.e)("requestEmoteWheelHoldRelease", (() => {
-        "hold" === eN && zN()
-      })), (0, uN.e)("requestEmoteWheelClose", (() => {
-        null !== eN && mN()
-      })), (0, uN.e)("appManagerUpdated|gameState", (NN => {
-        "inGame" !== NN && mN()
+      (0, Es.i)("emoteWheelPadAim", (ss => {
+        if ("pad" !== Gs) return;
+        const ws = (0, Cs.K)(ss, Zs.l, gs.current);
+        Is(null !== ws && null !== Ls[ws] ? ws : null)
+      })), (0, Es.i)("requestEmoteWheelPadCommit", (ss => {
+        "pad" !== Gs || ss && Ns.current || is()
+      })), (0, Es.i)("appManagerUpdated|activeInputDevice", (ss => {
+        null !== Gs && "pad" === Gs !== ("gamepad" === ss) && As()
+      })), (0, us.useLayoutEffect)((() => (hs = Gs, (0, bs.s)("emoteWheel", "pad" === Gs), Ks.j.bo(bs.n), () => {
+        hs = null, (0, bs.s)("emoteWheel", !1), Ks.j.bo(bs.n)
+      })), [Gs]), (0, Es.i)("requestEmoteWheelHoldRelease", (() => {
+        "hold" === Gs && is()
+      })), (0, Es.i)("requestEmoteWheelClose", (() => {
+        null !== Gs && As()
+      })), (0, Es.i)("appManagerUpdated|gameState", (ss => {
+        "inGame" !== ss && As()
       }));
-      const qN = () => {
-        (0, jN.s)() && mN()
+      const sw = () => {
+        (0, ks.j)() && As()
       };
-      (0, uN.e)("appManagerUpdated|openEverythingMenuName", qN), (0, uN.e)("appManagerUpdated|openInGameMenuName", qN), (0, uN.e)("pointerLockUpdate", (NN => {
-        NN || "hold" !== eN || mN()
-      })), (0, tN.useEffect)((() => {
-        if (null === eN) return;
-        const NN = NN => {
-          "Escape" === NN.key && (NN.stopImmediatePropagation(), NN.preventDefault(), mN())
+      (0, Es.i)("appManagerUpdated|openEverythingMenuName", sw), (0, Es.i)("appManagerUpdated|openInGameMenuName", sw), (0, Es.i)("pointerLockUpdate", (ss => {
+        ss || "hold" !== Gs || As()
+      })), (0, us.useEffect)((() => {
+        if (null === Gs) return;
+        const ss = ss => {
+          "Escape" === ss.key && (ss.stopImmediatePropagation(), ss.preventDefault(), As())
         };
-        return document.addEventListener("keydown", NN, !0), () => {
-          document.removeEventListener("keydown", NN, !0)
+        return document.addEventListener("keydown", ss, !0), () => {
+          document.removeEventListener("keydown", ss, !0)
         }
-      }), [eN, mN]), (0, ON.e)(!0, "click" === eN, "EmoteWheelOverlay"), (0, tN.useEffect)((() => {
-        if ("hold" === eN) return rN.gameBridge.send("holdEmoteWheel", !0), () => {
-          rN.gameBridge.send("holdEmoteWheel", !1)
+      }), [Gs, As]), (0, ns.d)(!0, "click" === Gs, "EmoteWheelOverlay"), (0, us.useEffect)((() => {
+        if ("hold" === Gs) return Us.gameBridge.send("holdEmoteWheel", !0), () => {
+          Us.gameBridge.send("holdEmoteWheel", !1)
         }
-      }), [eN]), (0, tN.useEffect)((() => {
-        if ("hold" !== eN) return;
-        const NN = parseFloat(window.getComputedStyle(document.documentElement).fontSize),
-          nN = XN.q * NN,
-          tN = XN.n * NN,
-          ON = NN => {
-            let eN = yN.current.x + NN.movementX,
-              ON = yN.current.y + NN.movementY;
-            const VN = Math.hypot(eN, ON);
-            if (VN > nN) {
-              const NN = nN / VN;
-              eN *= NN, ON *= NN
+      }), [Gs]), (0, us.useEffect)((() => {
+        if ("hold" !== Gs) return;
+        const ss = parseFloat(window.getComputedStyle(document.documentElement).fontSize),
+          ws = Cs.v * ss,
+          us = Cs.t * ss,
+          ns = ss => {
+            let Gs = Hs.current.x + ss.movementX,
+              ns = Hs.current.y + ss.movementY;
+            const cs = Math.hypot(Gs, ns);
+            if (cs > ws) {
+              const ss = ws / cs;
+              Gs *= ss, ns *= ss
             }
-            yN.current = {
-              x: eN,
-              y: ON
-            }, sN(function(NN, nN, eN, tN) {
-              if (Math.hypot(NN, nN) < eN) return null;
-              const ON = (0, XN.v)(NN, nN, fN.m);
-              return null === tN[ON] ? null : ON
-            }(eN, ON, tN, kN))
+            Hs.current = {
+              x: Gs,
+              y: ns
+            }, Is(function(ss, ws, Gs, us) {
+              if (Math.hypot(ss, ws) < Gs) return null;
+              const ns = (0, Cs.B)(ss, ws, Zs.l);
+              return null === us[ns] ? null : ns
+            }(Gs, ns, us, Ls))
           };
-        return document.addEventListener("mousemove", ON), () => {
-          document.removeEventListener("mousemove", ON)
+        return document.addEventListener("mousemove", ns), () => {
+          document.removeEventListener("mousemove", ns)
         }
-      }), [eN, kN, sN]);
-      const AN = null === eN,
-        Nn = !AN || UN;
-      if ((0, tN.useLayoutEffect)((() => {
-          var NN;
-          null === (NN = pN.current) || void 0 === NN || NN.toggleAttribute("inert", AN)
-        }), [AN, Nn]), !Nn) return null;
-      const nn = AN ? lN : "hold" === eN || "pad" === eN ? TN : null,
-        en = function(NN, nN, eN) {
-          const tN = null !== nN ? NN[nN] : null;
-          return null !== tN ? (0, FN.h)(tN).displayName : eN("emotes:pickEmote")
-        }(kN, AN ? lN : TN, NN);
-      return (0, YN.jsx)("div", {
-        ref: pN,
-        className: hN()("EmoteWheelOverlay EmoteWheelOverlayInPlace", {
-          EmoteWheelOverlayPad: "pad" === eN,
-          EmoteWheelOverlayClosed: AN,
-          EmoteWheelOverlayClosedDrawing: AN && QN,
-          EmoteWheelOverlayClosedHighlight: AN && null !== lN
+      }), [Gs, Ls, Is]);
+      const ww = null === Gs,
+        Gw = !ww || ps;
+      if ((0, us.useLayoutEffect)((() => {
+          var ss;
+          null === (ss = ts.current) || void 0 === ss || ss.toggleAttribute("inert", ww)
+        }), [ww, Gw]), !Gw) return null;
+      const uw = ww ? Ys : "hold" === Gs || "pad" === Gs ? Qs : null,
+        nw = function(ss, ws, Gs) {
+          const us = null !== ws ? ss[ws] : null;
+          return null !== us ? (0, os.k)(us).displayName : Gs("emotes:pickEmote")
+        }(Ls, ww ? Ys : Qs, ss);
+      return (0, ms.jsx)("div", {
+        ref: ts,
+        className: Ms()("EmoteWheelOverlay EmoteWheelOverlayInPlace", {
+          EmoteWheelOverlayPad: "pad" === Gs,
+          EmoteWheelOverlayClosed: ww,
+          EmoteWheelOverlayClosedDrawing: ww && vs,
+          EmoteWheelOverlayClosedHighlight: ww && null !== Ys
         }),
-        "aria-hidden": !!AN || void 0,
-        onMouseDown: AN ? void 0 : NN => {
-          NN.target === NN.currentTarget && mN()
+        "aria-hidden": !!ww || void 0,
+        onMouseDown: ww ? void 0 : ss => {
+          ss.target === ss.currentTarget && As()
         },
-        children: (0, YN.jsx)(JN, {
-          slots: kN,
-          highlightedSlotIdx: nn,
-          centreLabel: en,
-          onSelect: AN ? void 0 : NN => {
-            mN(), WN(NN)
+        children: (0, ms.jsx)(rs, {
+          slots: Ls,
+          highlightedSlotIdx: uw,
+          centreLabel: nw,
+          onSelect: ww ? void 0 : ss => {
+            As(), ds(ss)
           }
-        }, xN)
+        }, as)
       })
     }))
   },
-  11545: (NN, nN, eN) => {
-    eN.d(nN, {
-      b: () => uN,
-      c: () => VN
+  11273: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => Es,
+      d: () => cs
     });
-    var tN = eN(2409);
-    const ON = /^(?:Key[A-Z]|Digit[0-9]|Arrow(?:Up|Down|Left|Right)|Space)$/,
-      VN = NN => "string" === typeof NN.icon && "" !== NN.icon && "string" === typeof NN.keycode && ON.test(NN.keycode),
-      uN = NN => "Space" === NN ? "_" : tN.i[NN]
+    var us = Gs(2289);
+    const ns = /^(?:Key[A-Z]|Digit[0-9]|Arrow(?:Up|Down|Left|Right)|Space)$/,
+      cs = ss => "string" === typeof ss.icon && "" !== ss.icon && "string" === typeof ss.keycode && ns.test(ss.keycode),
+      Es = ss => "Space" === ss ? "_" : us.j[ss]
   },
-  11605: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => ON
+  11330: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => ns
     });
-    var tN = eN(21);
+    var us = Gs(22);
 
-    function ON() {
-      return !tN.d.get("isTouchScreen") && null !== document.pointerLockElement
+    function ns() {
+      return !us.e.get("isTouchScreen") && null !== document.pointerLockElement
     }
   },
-  11632: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => fN,
-      e: () => BN,
-      f: () => LN,
-      i: () => TN,
-      j: () => jN
+  11358: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => Zs,
+      g: () => qs,
+      h: () => xs,
+      i: () => Qs,
+      k: () => ks
     });
-    var tN = eN(77),
-      ON = eN(4013),
-      VN = eN(27),
-      uN = eN(21),
-      KN = eN(11634),
-      HN = eN(11625),
-      FN = eN(906);
-    const fN = 2e3,
-      rN = 2,
-      dN = 8;
+    var us = Gs(67),
+      ns = Gs(3889),
+      cs = Gs(25),
+      Es = Gs(22),
+      Ks = Gs(11365),
+      bs = Gs(11354),
+      os = Gs(868);
+    const Zs = 2e3,
+      Us = 2,
+      Ps = 8;
 
-    function LN(NN, nN) {
+    function xs(ss, ws) {
       let {
-        lowPriority: eN = !1
+        lowPriority: Gs = !1
       } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const tN = NN.map((NN => {
-        const nN = new Image;
-        return eN && (nN.fetchPriority = "low"), nN.src = NN, nN.decode().catch((() => {}))
+      const us = ss.map((ss => {
+        const ws = new Image;
+        return Gs && (ws.fetchPriority = "low"), ws.src = ss, ws.decode().catch((() => {}))
       }));
-      return new Promise((NN => {
-        const eN = setTimeout((() => {
-          NN("timed out")
-        }), nN);
-        Promise.all(tN).then((() => {
-          clearTimeout(eN), NN("decoded")
+      return new Promise((ss => {
+        const Gs = setTimeout((() => {
+          ss("timed out")
+        }), ws);
+        Promise.all(us).then((() => {
+          clearTimeout(Gs), ss("decoded")
         }))
       }))
     }
 
-    function BN(NN) {
-      let nN = 0,
-        eN = 0;
-      const tN = () => {
-        nN++, nN > rN ? NN() : eN = requestAnimationFrame(tN)
+    function qs(ss) {
+      let ws = 0,
+        Gs = 0;
+      const us = () => {
+        ws++, ws > Us ? ss() : Gs = requestAnimationFrame(us)
       };
-      return eN = requestAnimationFrame(tN), () => {
-        cancelAnimationFrame(eN)
+      return Gs = requestAnimationFrame(us), () => {
+        cancelAnimationFrame(Gs)
       }
     }
 
-    function jN(NN, nN) {
-      let eN, tN = !1,
-        ON = () => {};
-      const VN = () => {
-        if (tN) return;
-        const uN = NN.pollMsUntilIdle();
-        uN > 0 ? eN = setTimeout(VN, uN) : ON = (0, FN.b)((eN => {
-          tN || (eN.timeRemaining() < dN || NN.pollMsUntilIdle() > 0 ? VN() : nN())
+    function ks(ss, ws) {
+      let Gs, us = !1,
+        ns = () => {};
+      const cs = () => {
+        if (us) return;
+        const Es = ss.pollMsUntilIdle();
+        Es > 0 ? Gs = setTimeout(cs, Es) : ns = (0, os.e)((Gs => {
+          us || (Gs.timeRemaining() < Ps || ss.pollMsUntilIdle() > 0 ? cs() : ws())
         }))
       };
-      return VN(), () => {
-        tN = !0, clearTimeout(eN), ON()
+      return cs(), () => {
+        us = !0, clearTimeout(Gs), ns()
       }
     }
 
-    function TN(NN, nN) {
+    function Qs(ss, ws) {
       let {
-        drawsOnShow: eN = !1
+        drawsOnShow: Gs = !1
       } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const FN = (0, ON.l)(),
-        [fN, rN] = (0, tN.useState)((() => FN.shown || !eN && uN.d.get("isAppSkipped")));
-      return (0, tN.useEffect)((() => {
-        if (fN) return;
-        let tN, ON = !1,
-          dN = () => {},
-          LN = performance.now(),
-          TN = () => {},
-          hN = !eN,
-          RN = null,
-          XN = null,
-          YN = () => {};
-        const gN = () => {
-            var NN;
-            YN(), null === (NN = XN) || void 0 === NN || NN.stop(), XN = null
+      const os = (0, ns.m)(),
+        [Zs, Us] = (0, us.useState)((() => os.shown || !Gs && Es.e.get("isAppSkipped")));
+      return (0, us.useEffect)((() => {
+        if (Zs) return;
+        let us, ns = !1,
+          Ps = () => {},
+          xs = performance.now(),
+          Qs = () => {},
+          Ms = !Gs,
+          ls = null,
+          Cs = null,
+          ms = () => {};
+        const gs = () => {
+            var ss;
+            ms(), null === (ss = Cs) || void 0 === ss || ss.stop(), Cs = null
           },
-          JN = nN => {
-            ON || (ON = !0, gN(), rN(!0), (0, KN.j)(NN, nN, performance.now() - LN))
+          rs = ws => {
+            ns || (ns = !0, gs(), Us(!0), (0, Ks.m)(ss, ws, performance.now() - xs))
           },
-          iN = eN ? () => {} : FN.whenShown((() => {
-            JN("cut short as the in-game UI showed")
+          Ds = Gs ? () => {} : os.whenShown((() => {
+            rs("cut short as the in-game UI showed")
           })),
-          wN = VN.k.subscribe("appManagerUpdated|isAppSkipped", (NN => {
-            if (NN && hN) JN("cut short by a full-screen prompt");
-            else if (!NN && null !== RN) {
-              const NN = RN;
-              RN = null, NN()
+          ys = cs.j.subscribe("appManagerUpdated|isAppSkipped", (ss => {
+            if (ss && Ms) rs("cut short by a full-screen prompt");
+            else if (!ss && null !== ls) {
+              const ss = ls;
+              ls = null, ss()
             }
           }));
-        return hN && uN.d.get("isAppSkipped") && JN("cut short by a full-screen prompt"), ON || nN({
-          over: () => ON,
-          afterFrames: NN => {
-            dN = BN((() => {
-              ON || NN()
+        return Ms && Es.e.get("isAppSkipped") && rs("cut short by a full-screen prompt"), ns || ws({
+          over: () => ns,
+          afterFrames: ss => {
+            Ps = qs((() => {
+              ns || ss()
             }))
           },
-          whenShown: NN => {
-            const nN = () => {
-              ON || (hN = !0, LN = performance.now(), NN())
+          whenShown: ss => {
+            const ws = () => {
+              ns || (Ms = !0, xs = performance.now(), ss())
             };
-            TN = FN.whenShown((() => {
-              uN.d.get("isAppSkipped") ? RN = nN : nN()
+            Qs = os.whenShown((() => {
+              Es.e.get("isAppSkipped") ? ls = ws : ws()
             }))
           },
-          whenIdle: NN => {
-            YN = jN(XN ??= (0, HN.b)(), (() => {
-              ON || NN()
+          whenIdle: ss => {
+            ms = ks(Cs ??= (0, bs.c)(), (() => {
+              ns || ss()
             }))
           },
-          after: (NN, nN) => {
-            tN = setTimeout((() => {
-              ON || nN()
-            }), NN)
+          after: (ss, ws) => {
+            us = setTimeout((() => {
+              ns || ws()
+            }), ss)
           },
-          finish: JN
+          finish: rs
         }), () => {
-          ON = !0, clearTimeout(tN), dN(), gN(), iN(), TN(), VN.k.unsubscribe(wN)
+          ns = !0, clearTimeout(us), Ps(), gs(), Ds(), Qs(), cs.j.unsubscribe(ys)
         }
-      }), []), !fN
+      }), []), !Zs
     }
   },
-  11597: (NN, nN, eN) => {
-    eN.d(nN, {
-      B: () => dN,
-      C: () => LN,
-      d: () => VN,
-      g: () => KN,
-      h: () => FN,
-      i: () => HN,
-      j: () => uN,
-      n: () => ON,
-      q: () => tN,
-      s: () => BN,
-      v: () => rN,
-      y: () => fN
+  11324: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      B: () => Us,
+      D: () => Zs,
+      G: () => Ps,
+      K: () => xs,
+      e: () => cs,
+      h: () => Ks,
+      k: () => os,
+      o: () => bs,
+      p: () => Es,
+      t: () => ns,
+      v: () => us,
+      x: () => qs
     });
-    const tN = 14,
-      ON = 6,
-      VN = (tN + ON) / 2,
-      uN = 200,
-      KN = uN / 2,
-      HN = uN / 2 - 1,
-      FN = ON / tN * (uN / 2),
-      fN = (NN, nN) => -Math.PI / 2 + 2 * NN * Math.PI / nN,
-      rN = (NN, nN, eN) => {
-        const tN = 2 * Math.PI / eN;
-        return (Math.round((Math.atan2(nN, NN) + Math.PI / 2) / tN) % eN + eN) % eN
+    const us = 14,
+      ns = 6,
+      cs = (us + ns) / 2,
+      Es = 200,
+      Ks = Es / 2,
+      bs = Es / 2 - 1,
+      os = ns / us * (Es / 2),
+      Zs = (ss, ws) => -Math.PI / 2 + 2 * ss * Math.PI / ws,
+      Us = (ss, ws, Gs) => {
+        const us = 2 * Math.PI / Gs;
+        return (Math.round((Math.atan2(ws, ss) + Math.PI / 2) / us) % Gs + Gs) % Gs
       },
-      dN = .5,
-      LN = (NN, nN, eN) => Math.hypot(NN.x, NN.y) < dN ? eN : rN(NN.x, NN.y, nN),
-      BN = (NN, nN, eN, tN, ON) => {
-        const VN = Math.PI / nN,
-          uN = fN(NN, nN),
-          KN = uN - VN,
-          HN = uN + VN,
-          FN = (NN, nN) => `${eN+NN*Math.cos(nN)} ${eN+NN*Math.sin(nN)}`;
-        return [`M ${FN(tN,KN)}`, `L ${FN(ON,KN)}`, `A ${ON} ${ON} 0 0 1 ${FN(ON,HN)}`, `L ${FN(tN,HN)}`, `A ${tN} ${tN} 0 0 0 ${FN(tN,KN)}`, "Z"].join(" ")
+      Ps = .5,
+      xs = (ss, ws, Gs) => Math.hypot(ss.x, ss.y) < Ps ? Gs : Us(ss.x, ss.y, ws),
+      qs = (ss, ws, Gs, us, ns) => {
+        const cs = Math.PI / ws,
+          Es = Zs(ss, ws),
+          Ks = Es - cs,
+          bs = Es + cs,
+          os = (ss, ws) => `${Gs+ss*Math.cos(ws)} ${Gs+ss*Math.sin(ws)}`;
+        return [`M ${os(us,Ks)}`, `L ${os(ns,Ks)}`, `A ${ns} ${ns} 0 0 1 ${os(ns,bs)}`, `L ${os(us,bs)}`, `A ${us} ${us} 0 0 0 ${os(us,Ks)}`, "Z"].join(" ")
       }
   },
-  11658: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => uN
+  11387: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => Es
     });
-    var tN = eN(77),
-      ON = eN(11572),
-      VN = eN(4004);
+    var us = Gs(67),
+      ns = Gs(11309),
+      cs = Gs(3882);
 
-    function uN() {
-      const NN = (0, VN.k)("shopInfo"),
-        [, nN] = (0, tN.useState)((() => (0, ON.e)(NN)));
-      return (0, VN.i)("shopInfo", (NN => {
-        nN((0, ON.e)(NN))
-      })), !(0, ON.e)(NN)
+    function Es() {
+      const ss = (0, cs.i)("shopInfo"),
+        [, ws] = (0, us.useState)((() => (0, ns.c)(ss)));
+      return (0, cs.g)("shopInfo", (ss => {
+        ws((0, ns.c)(ss))
+      })), !(0, ns.c)(ss)
     }
   },
-  11536: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => VN,
-      i: () => uN,
-      m: () => KN,
-      n: () => ON
+  11268: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => cs,
+      g: () => Es,
+      j: () => Ks,
+      l: () => ns
     });
-    var tN = eN(11545);
-    const ON = NN => {
-        const nN = [];
-        NN.holdingGun && nN.push({
+    var us = Gs(11273);
+    const ns = ss => {
+        const ws = [];
+        ss.holdingGun && ws.push({
           kind: "reload"
-        }), NN.touchscreenActionButton && nN.push({
+        }), ss.touchscreenActionButton && ws.push({
           kind: "touchButton",
-          label: NN.touchscreenActionButton
+          label: ss.touchscreenActionButton
         });
-        for (const VN of null !== (eN = null === (ON = NN.customButtons) || void 0 === ON ? void 0 : ON.filter(tN.c)) && void 0 !== eN ? eN : []) {
-          var eN, ON;
-          nN.push({
+        for (const cs of null !== (Gs = null === (ns = ss.customButtons) || void 0 === ns ? void 0 : ns.filter(us.d)) && void 0 !== Gs ? Gs : []) {
+          var Gs, ns;
+          ws.push({
             kind: "customButton",
-            id: VN.id,
-            icon: VN.icon,
-            description: VN.description
+            id: cs.id,
+            icon: cs.icon,
+            description: cs.description
           })
         }
-        return nN
+        return ws
       },
-      VN = NN => NN.length >= 2,
-      uN = NN => "specialAction" !== NN.kind,
-      KN = (NN, nN) => {
-        if (null === NN || null === nN) return NN === nN;
-        if (NN.kind !== nN.kind) return !1;
-        switch (NN.kind) {
+      cs = ss => ss.length >= 2,
+      Es = ss => "specialAction" !== ss.kind,
+      Ks = (ss, ws) => {
+        if (null === ss || null === ws) return ss === ws;
+        if (ss.kind !== ws.kind) return !1;
+        switch (ss.kind) {
           case "reload":
             return !0;
           case "specialAction":
-            return NN.action === nN.action;
+            return ss.action === ws.action;
           case "customButton":
-            return NN.id === nN.id && NN.icon === nN.icon;
+            return ss.id === ws.id && ss.icon === ws.icon;
           case "touchButton":
-            return NN.label === nN.label
+            return ss.label === ws.label
         }
       }
   },
-  11528: (NN, nN, eN) => {
-    eN.d(nN, {
-      b: () => fN,
-      f: () => LN,
-      g: () => rN,
-      k: () => BN
+  11259: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => Zs,
+      f: () => xs,
+      i: () => Us,
+      l: () => qs
     });
-    var tN = eN(77),
-      ON = eN(27),
-      VN = eN(1791),
-      uN = eN(11536),
-      KN = eN(11553);
-    let HN = null;
-    const FN = () => HN,
-      fN = NN => {
-        (0, uN.m)(HN, NN) || (HN = NN, ON.k.dr(KN.h, HN))
+    var us = Gs(67),
+      ns = Gs(25),
+      cs = Gs(1730),
+      Es = Gs(11268),
+      Ks = Gs(11282);
+    let bs = null;
+    const os = () => bs,
+      Zs = ss => {
+        (0, Es.j)(bs, ss) || (bs = ss, ns.j.bo(Ks.c, bs))
       },
-      rN = () => {
-        const [NN, nN] = (0, tN.useState)(FN);
-        return (0, VN.e)(KN.h, nN), NN
+      Us = () => {
+        const [ss, ws] = (0, us.useState)(os);
+        return (0, cs.i)(Ks.c, ws), ss
       };
-    let dN = !1;
-    const LN = NN => {
-        NN !== dN && (dN = NN, ON.k.dr(KN.l, NN))
+    let Ps = !1;
+    const xs = ss => {
+        ss !== Ps && (Ps = ss, ns.j.bo(Ks.e, ss))
       },
-      BN = () => {
-        const [NN, nN] = (0, tN.useState)(dN);
-        return (0, VN.e)(KN.l, nN), NN
+      qs = () => {
+        const [ss, ws] = (0, us.useState)(Ps);
+        return (0, cs.i)(Ks.e, ws), ss
       }
   },
-  11553: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => VN,
-      h: () => tN,
-      l: () => ON,
-      p: () => KN,
-      r: () => HN,
-      s: () => FN,
-      v: () => uN
+  11282: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => cs,
+      c: () => us,
+      e: () => ns,
+      g: () => Ks,
+      h: () => bs,
+      k: () => os,
+      m: () => Es
     });
-    const tN = "controllerActionHintChanged",
-      ON = "controllerActionWheelHintChanged",
-      VN = "controllerOpenChat",
-      uN = "controllerSneakToggledChanged",
-      KN = "controllerAttackLatchedChanged",
-      HN = "controllerDropStackHoldChanged",
-      FN = "controllerPickBlockHintChanged"
+    const us = "controllerActionHintChanged",
+      ns = "controllerActionWheelHintChanged",
+      cs = "controllerOpenChat",
+      Es = "controllerSneakToggledChanged",
+      Ks = "controllerAttackLatchedChanged",
+      bs = "controllerDropStackHoldChanged",
+      os = "controllerPickBlockHintChanged"
   },
-  11476: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => uN,
-      g: () => VN,
-      h: () => HN,
-      j: () => KN
+  11215: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => Es,
+      f: () => cs,
+      h: () => bs,
+      l: () => Ks
     });
-    var tN = eN(1791),
-      ON = eN(1745);
-    const VN = "controllerInventoryCursorChanged",
-      uN = {
+    var us = Gs(1730),
+      ns = Gs(1690);
+    const cs = "controllerInventoryCursorChanged",
+      Es = {
         showing: !1,
         kind: null,
         holding: !1,
@@ -669,407 +669,407 @@ export const modules = {
         dropStackHold: null,
         hotbarPicking: !1
       },
-      KN = () => {
-        var NN, nN;
-        return (0, tN.f)(VN, null !== (NN = null === (nN = (0, ON.f)()) || void 0 === nN ? void 0 : nN.getInventoryCursorState()) && void 0 !== NN ? NN : uN)
+      Ks = () => {
+        var ss, ws;
+        return (0, us.k)(cs, null !== (ss = null === (ws = (0, ns.d)()) || void 0 === ws ? void 0 : ws.getInventoryCursorState()) && void 0 !== ss ? ss : Es)
       },
-      HN = () => {
-        var NN, nN;
-        return null !== (NN = null === (nN = (0, ON.f)()) || void 0 === nN ? void 0 : nN.isPadSteppingSlots()) && void 0 !== NN && NN
+      bs = () => {
+        var ss, ws;
+        return null !== (ss = null === (ws = (0, ns.d)()) || void 0 === ws ? void 0 : ws.isPadSteppingSlots()) && void 0 !== ss && ss
       }
   },
-  11472: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => dN,
-      h: () => KN,
-      j: () => HN,
-      l: () => uN,
-      o: () => VN,
-      r: () => fN,
-      t: () => rN
+  11212: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => Ps,
+      e: () => Ks,
+      g: () => bs,
+      h: () => Es,
+      l: () => cs,
+      o: () => Zs,
+      q: () => Us
     });
-    let tN = null;
-    const ON = new Set,
-      VN = NN => (tN = NN, () => {
-        if (tN === NN) {
-          tN = null;
-          for (const NN of ON) NN()
+    let us = null;
+    const ns = new Set,
+      cs = ss => (us = ss, () => {
+        if (us === ss) {
+          us = null;
+          for (const ss of ns) ss()
         }
       }),
-      uN = NN => (ON.add(NN), () => {
-        ON.delete(NN)
+      Es = ss => (ns.add(ss), () => {
+        ns.delete(ss)
       }),
-      KN = () => tN,
-      HN = () => null !== tN;
-    let FN = null;
-    const fN = NN => {
-        FN = NN
+      Ks = () => us,
+      bs = () => null !== us;
+    let os = null;
+    const Zs = ss => {
+        os = ss
       },
-      rN = () => {
-        const NN = FN;
-        return FN = null, NN
+      Us = () => {
+        const ss = os;
+        return os = null, ss
       },
-      dN = (NN, nN) => {
-        var eN, tN;
-        return null !== (eN = null !== (tN = NN.find((NN => NN.element === nN))) && void 0 !== tN ? tN : NN.find((NN => NN.element.contains(nN)))) && void 0 !== eN ? eN : null
+      Ps = (ss, ws) => {
+        var Gs, us;
+        return null !== (Gs = null !== (us = ss.find((ss => ss.element === ws))) && void 0 !== us ? us : ss.find((ss => ss.element.contains(ws)))) && void 0 !== Gs ? Gs : null
       }
   },
-  11482: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => VN,
-      g: () => uN
+  11218: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => cs,
+      g: () => Es
     });
-    var tN = eN(77);
-    const ON = new WeakMap,
-      VN = NN => {
-        var nN, eN;
-        return null !== (nN = null === (eN = ON.get(NN)) || void 0 === eN ? void 0 : eN.current) && void 0 !== nN ? nN : null
+    var us = Gs(67);
+    const ns = new WeakMap,
+      cs = ss => {
+        var ws, Gs;
+        return null !== (ws = null === (Gs = ns.get(ss)) || void 0 === Gs ? void 0 : Gs.current) && void 0 !== ws ? ws : null
       },
-      uN = (NN, nN) => {
-        const eN = (0, tN.useRef)(nN);
-        eN.current = nN;
-        const VN = (0, tN.useRef)(null);
-        (0, tN.useEffect)((() => {
-          const nN = NN.current,
-            tN = VN.current;
-          nN !== tN && (tN && ON.get(tN) === eN && ON.delete(tN), VN.current = nN, nN && ON.set(nN, eN))
-        })), (0, tN.useEffect)((() => () => {
-          const NN = VN.current;
-          NN && ON.get(NN) === eN && ON.delete(NN), VN.current = null
+      Es = (ss, ws) => {
+        const Gs = (0, us.useRef)(ws);
+        Gs.current = ws;
+        const cs = (0, us.useRef)(null);
+        (0, us.useEffect)((() => {
+          const ws = ss.current,
+            us = cs.current;
+          ws !== us && (us && ns.get(us) === Gs && ns.delete(us), cs.current = ws, ws && ns.set(ws, Gs))
+        })), (0, us.useEffect)((() => () => {
+          const ss = cs.current;
+          ss && ns.get(ss) === Gs && ns.delete(ss), cs.current = null
         }), [])
       }
   },
-  11653: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => KN,
-      g: () => FN,
-      h: () => rN,
-      i: () => fN,
-      m: () => HN,
-      o: () => LN
+  11374: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => Ks,
+      e: () => os,
+      h: () => Us,
+      l: () => Zs,
+      p: () => bs,
+      r: () => xs
     });
-    var tN = eN(27),
-      ON = eN(2419),
-      VN = eN(1745),
-      uN = eN(1729);
-    const KN = NN => {
-        var nN, eN;
-        return (0, uN.g)() && null !== (nN = null === (eN = (0, VN.f)()) || void 0 === eN ? void 0 : eN.getGlyphForNoaAction(NN)) && void 0 !== nN ? nN : null
+    var us = Gs(25),
+      ns = Gs(2307),
+      cs = Gs(1690),
+      Es = Gs(1675);
+    const Ks = ss => {
+        var ws, Gs;
+        return (0, Es.n)() && null !== (ws = null === (Gs = (0, cs.d)()) || void 0 === Gs ? void 0 : Gs.getGlyphForNoaAction(ss)) && void 0 !== ws ? ws : null
       },
-      HN = "controllerGlyph:",
-      FN = NN => {
-        var nN, eN;
-        return null !== (nN = null === (eN = (0, VN.f)()) || void 0 === eN ? void 0 : eN.getPadGlyphIconName(NN)) && void 0 !== nN ? nN : `${HN}xbox/${NN}`
+      bs = "controllerGlyph:",
+      os = ss => {
+        var ws, Gs;
+        return null !== (ws = null === (Gs = (0, cs.d)()) || void 0 === Gs ? void 0 : Gs.getPadGlyphIconName(ss)) && void 0 !== ws ? ws : `${bs}xbox/${ss}`
       },
-      fN = NN => NN.startsWith(HN),
-      rN = NN => {
-        var nN, eN;
-        return fN(NN) && null !== (nN = null === (eN = (0, VN.f)()) || void 0 === eN ? void 0 : eN.getPadGlyphIconUrl(NN)) && void 0 !== nN ? nN : null
+      Zs = ss => ss.startsWith(bs),
+      Us = ss => {
+        var ws, Gs;
+        return Zs(ss) && null !== (ws = null === (Gs = (0, cs.d)()) || void 0 === Gs ? void 0 : Gs.getPadGlyphIconUrl(ss)) && void 0 !== ws ? ws : null
       },
-      dN = ["customBindingsChanged", "appManagerUpdated|isTouchScreen", uN.b, ON.h, ON.d],
-      LN = NN => {
-        const nN = dN.map((nN => tN.k.subscribe(nN, NN)));
+      Ps = ["customBindingsChanged", "appManagerUpdated|isTouchScreen", Es.e, ns.h, ns.e],
+      xs = ss => {
+        const ws = Ps.map((ws => us.j.subscribe(ws, ss)));
         return () => {
-          for (const NN of nN) tN.k.unsubscribe(NN)
+          for (const ss of ws) us.j.unsubscribe(ss)
         }
       }
   },
-  10936: (NN, nN, eN) => {
-    eN.d(nN, {
-      b: () => uN,
-      f: () => HN,
-      h: () => VN
+  10689: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => Es,
+      g: () => bs,
+      i: () => cs
     });
-    const tN = (NN, nN) => {
-        var eN, tN;
-        return null !== (eN = NN && (null === (tN = Object.getOwnPropertyDescriptor(NN, nN)) || void 0 === tN ? void 0 : tN.get)) && void 0 !== eN ? eN : null
+    const us = (ss, ws) => {
+        var Gs, us;
+        return null !== (Gs = ss && (null === (us = Object.getOwnPropertyDescriptor(ss, ws)) || void 0 === us ? void 0 : us.get)) && void 0 !== Gs ? Gs : null
       },
-      ON = NN => {
-        const nN = NN.vendorName;
-        return "string" === typeof nN ? nN : void 0
+      ns = ss => {
+        const ws = ss.vendorName;
+        return "string" === typeof ws ? ws : void 0
       },
-      VN = NN => {
-        const nN = NN;
+      cs = ss => {
+        const ws = ss;
         return {
-          index: nN.index,
-          id: nN.id,
-          connected: nN.connected,
-          mapping: nN.mapping,
-          buttons: Array.from(nN.buttons, (NN => ({
-            pressed: NN.pressed,
-            value: NN.value
+          index: ws.index,
+          id: ws.id,
+          connected: ws.connected,
+          mapping: ws.mapping,
+          buttons: Array.from(ws.buttons, (ss => ({
+            pressed: ss.pressed,
+            value: ss.value
           }))),
-          axes: Array.from(nN.axes),
-          vendorName: ON(NN)
+          axes: Array.from(ws.axes),
+          vendorName: ns(ss)
         }
       },
-      uN = ((NN, nN) => {
-        const eN = tN(NN, "index"),
-          VN = tN(NN, "id"),
-          uN = tN(NN, "connected"),
-          KN = tN(NN, "mapping"),
-          HN = tN(NN, "buttons"),
-          FN = tN(NN, "axes"),
-          fN = tN(nN, "pressed"),
-          rN = tN(nN, "value");
-        return eN && VN && uN && KN && HN && FN && fN && rN ? NN => {
-          const nN = HN.call(NN),
-            tN = FN.call(NN),
-            dN = {
-              index: Number(eN.call(NN)),
-              id: String(VN.call(NN)),
-              connected: !0 === uN.call(NN),
-              mapping: String(KN.call(NN)),
+      Es = ((ss, ws) => {
+        const Gs = us(ss, "index"),
+          cs = us(ss, "id"),
+          Es = us(ss, "connected"),
+          Ks = us(ss, "mapping"),
+          bs = us(ss, "buttons"),
+          os = us(ss, "axes"),
+          Zs = us(ws, "pressed"),
+          Us = us(ws, "value");
+        return Gs && cs && Es && Ks && bs && os && Zs && Us ? ss => {
+          const ws = bs.call(ss),
+            us = os.call(ss),
+            Ps = {
+              index: Number(Gs.call(ss)),
+              id: String(cs.call(ss)),
+              connected: !0 === Es.call(ss),
+              mapping: String(Ks.call(ss)),
               buttons: [],
               axes: [],
-              vendorName: ON(NN)
+              vendorName: ns(ss)
             };
-          for (let eN = 0; eN < nN.length; eN++) dN.buttons.push({
-            pressed: !0 === fN.call(nN[eN]),
-            value: Number(rN.call(nN[eN]))
+          for (let Gs = 0; Gs < ws.length; Gs++) Ps.buttons.push({
+            pressed: !0 === Zs.call(ws[Gs]),
+            value: Number(Us.call(ws[Gs]))
           });
-          for (let eN = 0; eN < tN.length; eN++) dN.axes.push(Number(tN[eN]));
-          return dN
+          for (let Gs = 0; Gs < us.length; Gs++) Ps.axes.push(Number(us[Gs]));
+          return Ps
         } : null
       })("undefined" === typeof Gamepad ? null : Gamepad.prototype, "undefined" === typeof GamepadButton ? null : GamepadButton.prototype),
-      KN = "undefined" === typeof Navigator ? null : Navigator.prototype.getGamepads,
-      HN = () => KN ? KN.call(navigator) : []
+      Ks = "undefined" === typeof Navigator ? null : Navigator.prototype.getGamepads,
+      bs = () => Ks ? Ks.call(navigator) : []
   },
-  10944: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => ON
+  10697: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => ns
     });
-    const tN = NN => ({
-        pressed: NN,
-        value: NN ? 1 : 0
+    const us = ss => ({
+        pressed: ss,
+        value: ss ? 1 : 0
       }),
-      ON = NN => {
-        const nN = nN => {
-            var eN;
-            return null !== (eN = NN.buttons[nN]) && void 0 !== eN ? eN : tN(!1)
+      ns = ss => {
+        const ws = ws => {
+            var Gs;
+            return null !== (Gs = ss.buttons[ws]) && void 0 !== Gs ? Gs : us(!1)
           },
-          eN = nN => {
-            var eN;
-            return null !== (eN = NN.axes[nN]) && void 0 !== eN ? eN : 0
+          Gs = ws => {
+            var Gs;
+            return null !== (Gs = ss.axes[ws]) && void 0 !== Gs ? Gs : 0
           },
-          ON = NN.axes.length > 9,
-          VN = ON ? (NN => {
-            const nN = 0 !== NN;
+          ns = ss.axes.length > 9,
+          cs = ns ? (ss => {
+            const ws = 0 !== ss;
             return {
-              up: nN && (NN >= -1 && NN < -.7 || NN >= .95 && NN <= 1),
-              right: nN && NN >= -.75 && NN < -.1,
-              down: nN && NN >= -.2 && NN < .45,
-              left: nN && NN >= .4 && NN <= 1
+              up: ws && (ss >= -1 && ss < -.7 || ss >= .95 && ss <= 1),
+              right: ws && ss >= -.75 && ss < -.1,
+              down: ws && ss >= -.2 && ss < .45,
+              left: ws && ss >= .4 && ss <= 1
             }
-          })(eN(9)) : {
-            up: eN(5) < -.5,
-            down: eN(5) > .5,
-            left: eN(4) < -.5,
-            right: eN(4) > .5
+          })(Gs(9)) : {
+            up: Gs(5) < -.5,
+            down: Gs(5) > .5,
+            left: Gs(4) < -.5,
+            right: Gs(4) > .5
           };
         return {
-          ...NN,
+          ...ss,
           mapping: "standard",
-          buttons: [nN(1), nN(2), nN(0), nN(3), nN(4), nN(5), nN(6), nN(7), nN(8), nN(9), nN(10), nN(11), tN(VN.up), tN(VN.down), tN(VN.left), tN(VN.right), nN(12)],
-          axes: [eN(0), eN(1), eN(2), eN(ON ? 5 : 3)]
+          buttons: [ws(1), ws(2), ws(0), ws(3), ws(4), ws(5), ws(6), ws(7), ws(8), ws(9), ws(10), ws(11), us(cs.up), us(cs.down), us(cs.left), us(cs.right), ws(12)],
+          axes: [Gs(0), Gs(1), Gs(2), Gs(ns ? 5 : 3)]
         }
       }
   },
-  11617: (NN, nN, eN) => {
-    eN.d(nN, {
-      b: () => ON,
-      c: () => uN,
-      e: () => VN,
-      i: () => tN,
-      m: () => KN,
-      n: () => FN,
-      q: () => fN
+  11346: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => ns,
+      h: () => Es,
+      i: () => cs,
+      k: () => us,
+      n: () => Ks,
+      p: () => os,
+      r: () => Zs
     });
-    const tN = "controllerActionWheelOpen",
-      ON = "controllerActionWheelAim",
-      VN = "controllerActionWheelCommit",
-      uN = "controllerActionWheelClose",
-      KN = "controllerActionWheelPick";
-    let HN = !1;
-    const FN = () => HN,
-      fN = NN => {
-        HN = NN
+    const us = "controllerActionWheelOpen",
+      ns = "controllerActionWheelAim",
+      cs = "controllerActionWheelCommit",
+      Es = "controllerActionWheelClose",
+      Ks = "controllerActionWheelPick";
+    let bs = !1;
+    const os = () => bs,
+      Zs = ss => {
+        bs = ss
       }
   },
-  11608: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => VN,
-      h: () => ON
+  11339: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => cs,
+      e: () => ns
     });
-    let tN = 0;
-    const ON = () => {
-        tN++
+    let us = 0;
+    const ns = () => {
+        us++
       },
-      VN = () => tN
+      cs = () => us
   },
-  11502: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => HN,
-      h: () => ON,
-      j: () => uN,
-      n: () => VN,
-      r: () => tN,
-      t: () => FN
+  11236: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => bs,
+      f: () => ns,
+      g: () => Es,
+      i: () => cs,
+      l: () => us,
+      n: () => os
     });
-    const tN = "controllerQuickChatWheelOpen",
-      ON = "controllerQuickChatWheelAim",
-      VN = "controllerQuickChatWheelCommit",
-      uN = "controllerQuickChatWheelClose";
-    let KN = !1;
-    const HN = () => KN,
-      FN = NN => {
-        KN = NN
+    const us = "controllerQuickChatWheelOpen",
+      ns = "controllerQuickChatWheelAim",
+      cs = "controllerQuickChatWheelCommit",
+      Es = "controllerQuickChatWheelClose";
+    let Ks = !1;
+    const bs = () => Ks,
+      os = ss => {
+        Ks = ss
       }
   },
-  11640: (NN, nN, eN) => {
-    function tN(NN, nN) {
-      return 0 === NN.length ? 0 : NN[Math.min(NN.length - 1, Math.floor(nN * NN.length))]
+  11369: (ss, ws, Gs) => {
+    function us(ss, ws) {
+      return 0 === ss.length ? 0 : ss[Math.min(ss.length - 1, Math.floor(ws * ss.length))]
     }
 
-    function ON(NN) {
-      return NN.toFixed(1)
+    function ns(ss) {
+      return ss.toFixed(1)
     }
-    eN.d(nN, {
-      b: () => ON,
-      c: () => tN
+    Gs.d(ws, {
+      c: () => ns,
+      d: () => us
     })
   },
-  11634: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => LN,
-      f: () => dN,
-      j: () => rN,
-      k: () => fN
+  11365: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => xs,
+      i: () => Ps,
+      m: () => Us,
+      q: () => Zs
     });
-    var tN = eN(27),
-      ON = eN(11640),
-      VN = eN(2892);
-    const uN = 40;
-    let KN = !1,
-      HN = 0;
+    var us = Gs(25),
+      ns = Gs(11369),
+      cs = Gs(2745);
+    const Es = 40;
+    let Ks = !1,
+      bs = 0;
 
-    function FN() {
-      let NN = 0;
-      return nN => {
-        NN >= uN || (NN++, (0, VN.l)("frame", `${nN} at ${(0,ON.b)(performance.now())} ms${NN===uN?" (last of these lines)":""}`))
+    function os() {
+      let ss = 0;
+      return ws => {
+        ss >= Es || (ss++, (0, cs.l)("frame", `${ws} at ${(0,ns.c)(performance.now())} ms${ss===Es?" (last of these lines)":""}`))
       }
     }
 
-    function fN() {
-      if (HN = 0, KN) return;
-      KN = !0;
-      const NN = FN();
-      tN.k.subscribe("cameraZoomSet", (nN => {
-        0 === HN && nN > 0 ? NN(`zoom left first person (to ${nN.toFixed(1)})`) : HN > 0 && 0 === nN && NN("zoom back to first person"), HN = nN
+    function Zs() {
+      if (bs = 0, Ks) return;
+      Ks = !0;
+      const ss = os();
+      us.j.subscribe("cameraZoomSet", (ws => {
+        0 === bs && ws > 0 ? ss(`zoom left first person (to ${ws.toFixed(1)})`) : bs > 0 && 0 === ws && ss("zoom back to first person"), bs = ws
       }));
-      const nN = FN(),
-        eN = {
+      const ws = os(),
+        Gs = {
           requestEmoteWheelHoldOpen: "held key",
           requestToggleEmoteWheel: "toggle",
           requestEmoteWheelPadOpen: "pad",
           requestEmoteRepeatLast: "pad tap, or the last emote"
         };
-      for (const [ON, VN] of Object.entries(eN)) tN.k.subscribe(ON, (() => {
-        nN(`emote wheel asked for (${VN})`)
+      for (const [ns, cs] of Object.entries(Gs)) us.j.subscribe(ns, (() => {
+        ws(`emote wheel asked for (${cs})`)
       }))
     }
 
-    function rN(NN, nN, eN) {
-      (0, VN.n)("frame") && (0, VN.l)("frame", `${NN} prewarm ${nN} after ${Math.round(eN)} ms, at ${(0,ON.b)(performance.now())} ms`)
+    function Us(ss, ws, Gs) {
+      (0, cs.p)("frame") && (0, cs.l)("frame", `${ss} prewarm ${ws} after ${Math.round(Gs)} ms, at ${(0,ns.c)(performance.now())} ms`)
     }
 
-    function dN(NN, nN, eN) {
-      (0, VN.n)("frame") && (0, VN.l)("frame", `emote wheel drawn closed (opacity ${eN}) ${NN} after ${Math.round(nN)} ms, at ${(0,ON.b)(performance.now())} ms`)
+    function Ps(ss, ws, Gs) {
+      (0, cs.p)("frame") && (0, cs.l)("frame", `emote wheel drawn closed (opacity ${Gs}) ${ss} after ${Math.round(ws)} ms, at ${(0,ns.c)(performance.now())} ms`)
     }
 
-    function LN() {
-      (0, VN.n)("frame") && (0, VN.l)("frame", `emote wheel closed draw off (wheelClosedDraw=off), at ${(0,ON.b)(performance.now())} ms`)
+    function xs() {
+      (0, cs.p)("frame") && (0, cs.l)("frame", `emote wheel closed draw off (wheelClosedDraw=off), at ${(0,ns.c)(performance.now())} ms`)
     }
   },
-  11625: (NN, nN, eN) => {
-    eN.d(nN, {
-      b: () => dN
+  11354: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => Ps
     });
-    var tN = eN(1531),
-      ON = eN(2161),
-      VN = eN(10936),
-      uN = eN(1763),
-      KN = eN(10944);
-    const HN = 2e3,
-      FN = 300,
-      fN = .25,
-      rN = ["keydown", "keyup", "pointermove", "pointerdown", "pointerup", "pointercancel", "touchstart", "touchmove", "wheel"];
+    var us = Gs(1490),
+      ns = Gs(2099),
+      cs = Gs(10689),
+      Es = Gs(1702),
+      Ks = Gs(10697);
+    const bs = 2e3,
+      os = 300,
+      Zs = .25,
+      Us = ["keydown", "keyup", "pointermove", "pointerdown", "pointerup", "pointercancel", "touchstart", "touchmove", "wheel"];
 
-    function dN() {
-      let NN = performance.now();
-      const nN = new Set,
-        eN = new Set,
-        dN = tN => {
-          NN = performance.now(), tN instanceof KeyboardEvent ? "keyup" === tN.type ? ("Meta" === tN.key && nN.clear(), nN.delete(tN.code)) : tN.metaKey || nN.add(tN.code) : "pointerdown" === tN.type ? eN.add(tN.pointerId) : "pointerup" !== tN.type && "pointercancel" !== tN.type || eN.delete(tN.pointerId)
+    function Ps() {
+      let ss = performance.now();
+      const ws = new Set,
+        Gs = new Set,
+        Ps = us => {
+          ss = performance.now(), us instanceof KeyboardEvent ? "keyup" === us.type ? ("Meta" === us.key && ws.clear(), ws.delete(us.code)) : us.metaKey || ws.add(us.code) : "pointerdown" === us.type ? Gs.add(us.pointerId) : "pointerup" !== us.type && "pointercancel" !== us.type || Gs.delete(us.pointerId)
         },
-        LN = () => {
-          nN.clear(), eN.clear()
+        xs = () => {
+          ws.clear(), Gs.clear()
         };
-      for (const tN of rN) window.addEventListener(tN, dN, {
+      for (const us of Us) window.addEventListener(us, Ps, {
         capture: !0,
         passive: !0
       });
-      return window.addEventListener("blur", LN), {
+      return window.addEventListener("blur", xs), {
         pollMsUntilIdle: () => {
-          const rN = performance.now();
-          return (nN.size > 0 || eN.size > 0 || "visible" !== document.visibilityState || (0, ON.d)(document.activeElement) || function() {
-            let NN = [];
+          const Us = performance.now();
+          return (ws.size > 0 || Gs.size > 0 || "visible" !== document.visibilityState || (0, ns.e)(document.activeElement) || function() {
+            let ss = [];
             try {
-              NN = "function" === typeof navigator.getGamepads ? navigator.getGamepads() : []
+              ss = "function" === typeof navigator.getGamepads ? navigator.getGamepads() : []
             } catch {
               return !1
             }
-            for (const nN of NN) {
-              if (!nN) continue;
-              const NN = (0, VN.h)(nN),
-                eN = (0, uN.g)(NN) ? (0, KN.c)(NN) : NN,
-                tN = "standard" === eN.mapping ? eN.axes.slice(0, 4) : [];
-              if (eN.buttons.some((NN => NN.pressed)) || tN.some((NN => Math.abs(NN) > fN))) return !0
+            for (const ws of ss) {
+              if (!ws) continue;
+              const ss = (0, cs.i)(ws),
+                Gs = (0, Es.e)(ss) ? (0, Ks.c)(ss) : ss,
+                us = "standard" === Gs.mapping ? Gs.axes.slice(0, 4) : [];
+              if (Gs.buttons.some((ss => ss.pressed)) || us.some((ss => Math.abs(ss) > Zs))) return !0
             }
             return !1
-          }()) && (NN = rN), Math.max(0, NN + ((0, tN.k)() ? FN : HN) - rN)
+          }()) && (ss = Us), Math.max(0, ss + ((0, us.k)() ? os : bs) - Us)
         },
         stop: () => {
-          for (const NN of rN) window.removeEventListener(NN, dN, {
+          for (const ss of Us) window.removeEventListener(ss, Ps, {
             capture: !0
           });
-          window.removeEventListener("blur", LN)
+          window.removeEventListener("blur", xs)
         }
       }
     }
   },
-  11572: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => uN
+  11309: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => Es
     });
-    var tN = eN(11578),
-      ON = eN(742),
-      VN = eN(817);
+    var us = Gs(11312),
+      ns = Gs(701),
+      cs = Gs(763);
 
-    function uN(NN) {
-      var nN, eN;
-      if ((0, ON.G)(NN)) return !0;
-      const uN = null !== (nN = null === (eN = VN.siteUsedData[VN.siteUsed]) || void 0 === eN ? void 0 : eN.adConfig.showRewardedAds) && void 0 !== nN && nN;
-      for (const ON in NN) {
-        const nN = NN[ON];
-        if (null !== nN && void 0 !== nN && nN.items)
-          for (const NN in nN.items)
-            if ((0, tN.i)(nN.items[NN], uN)) return !1
+    function Es(ss) {
+      var ws, Gs;
+      if ((0, ns.H)(ss)) return !0;
+      const Es = null !== (ws = null === (Gs = cs.siteUsedData[cs.siteUsed]) || void 0 === Gs ? void 0 : Gs.adConfig.showRewardedAds) && void 0 !== ws && ws;
+      for (const ns in ss) {
+        const ws = ss[ns];
+        if (null !== ws && void 0 !== ws && ws.items)
+          for (const ss in ws.items)
+            if ((0, us.o)(ws.items[ss], Es)) return !1
       }
       return !0
     }
   },
-  11649: () => {}
+  11371: () => {}
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

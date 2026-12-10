@@ -1,582 +1,582 @@
 export const id = 681;
 export const ids = [681];
 export const modules = {
-  58089: (NN, nN, eN) => {
-    eN.r(nN), eN.d(nN, {
-      ReadExrDataAsync: () => rn,
-      _ExrTextureLoader: () => fn
+  57755: (ss, ws, Gs) => {
+    Gs.r(ws), Gs.d(ws, {
+      ReadExrDataAsync: () => Pw,
+      _ExrTextureLoader: () => Uw
     });
-    var tN = eN(42991),
-      ON = eN(41289),
-      VN = eN(44839);
-    const uN = 4,
-      KN = 4,
-      HN = 1,
-      FN = 2,
-      fN = 8,
-      rN = 65536,
-      dN = rN >> 3,
-      LN = 14,
-      BN = 65537,
-      jN = 1 << LN,
-      TN = jN - 1,
-      hN = 59,
-      RN = 63,
-      XN = 2 + RN - hN;
-    var YN, gN;
+    var us = Gs(42727),
+      ns = Gs(41124),
+      cs = Gs(44575);
+    const Es = 4,
+      Ks = 4,
+      bs = 1,
+      os = 2,
+      Zs = 8,
+      Us = 65536,
+      Ps = Us >> 3,
+      xs = 14,
+      qs = 65537,
+      ks = 1 << xs,
+      Qs = ks - 1,
+      Ms = 59,
+      ls = 63,
+      Cs = 2 + ls - Ms;
+    var ms, gs;
 
-    function JN(NN, nN) {
-      const eN = new Uint8Array(NN);
-      let tN = 0;
-      for (; 0 != eN[nN.value + tN];) tN += 1;
-      const ON = (new TextDecoder).decode(eN.slice(nN.value, nN.value + tN));
-      return nN.value = nN.value + tN + 1, ON
+    function rs(ss, ws) {
+      const Gs = new Uint8Array(ss);
+      let us = 0;
+      for (; 0 != Gs[ws.value + us];) us += 1;
+      const ns = (new TextDecoder).decode(Gs.slice(ws.value, ws.value + us));
+      return ws.value = ws.value + us + 1, ns
     }
 
-    function iN(NN, nN) {
-      const eN = NN.getInt32(nN.value, !0);
-      return nN.value += uN, eN
+    function Ds(ss, ws) {
+      const Gs = ss.getInt32(ws.value, !0);
+      return ws.value += Es, Gs
     }
 
-    function wN(NN, nN) {
-      const eN = NN.getUint32(nN.value, !0);
-      return nN.value += uN, eN
+    function ys(ss, ws) {
+      const Gs = ss.getUint32(ws.value, !0);
+      return ws.value += Es, Gs
     }
 
-    function ZN(NN, nN) {
-      const eN = NN.getUint8(nN.value);
-      return nN.value += HN, eN
+    function Fs(ss, ws) {
+      const Gs = ss.getUint8(ws.value);
+      return ws.value += bs, Gs
     }
 
-    function bN(NN, nN) {
-      const eN = NN.getUint16(nN.value, !0);
-      return nN.value += FN, eN
+    function zs(ss, ws) {
+      const Gs = ss.getUint16(ws.value, !0);
+      return ws.value += os, Gs
     }
 
-    function GN(NN, nN) {
-      const eN = NN[nN.value];
-      return nN.value += HN, eN
+    function Os(ss, ws) {
+      const Gs = ss[ws.value];
+      return ws.value += bs, Gs
     }
 
-    function sN(NN, nN) {
-      let eN;
-      return eN = "getBigInt64" in DataView.prototype ? Number(NN.getBigInt64(nN.value, !0)) : NN.getUint32(nN.value + 4, !0) + Number(NN.getUint32(nN.value, !0) << 32), nN.value += fN, eN
+    function Is(ss, ws) {
+      let Gs;
+      return Gs = "getBigInt64" in DataView.prototype ? Number(ss.getBigInt64(ws.value, !0)) : ss.getUint32(ws.value + 4, !0) + Number(ss.getUint32(ws.value, !0) << 32), ws.value += Zs, Gs
     }
 
-    function cN(NN, nN) {
-      const eN = NN.getFloat32(nN.value, !0);
-      return nN.value += KN, eN
+    function es(ss, ws) {
+      const Gs = ss.getFloat32(ws.value, !0);
+      return ws.value += Ks, Gs
     }
 
-    function oN(NN, nN) {
-      return (0, VN.c)(bN(NN, nN))
+    function Bs(ss, ws) {
+      return (0, cs.b)(zs(ss, ws))
     }
 
-    function yN(NN, nN) {
-      return (0, VN.g)((0, ON.Clamp)(cN(NN, nN), -VN.f, VN.f))
+    function Hs(ss, ws) {
+      return (0, cs.i)((0, ns.Clamp)(es(ss, ws), -cs.f, cs.f))
     }
 
-    function CN(NN, nN, eN, tN) {
-      switch (eN) {
+    function Ts(ss, ws, Gs, us) {
+      switch (Gs) {
         case "string":
         case "stringvector":
         case "iccProfile":
-          return function(NN, nN, eN) {
-            const tN = (new TextDecoder).decode(new Uint8Array(NN).slice(nN.value, nN.value + eN));
-            return nN.value = nN.value + eN, tN
-          }(NN.buffer, nN, tN);
+          return function(ss, ws, Gs) {
+            const us = (new TextDecoder).decode(new Uint8Array(ss).slice(ws.value, ws.value + Gs));
+            return ws.value = ws.value + Gs, us
+          }(ss.buffer, ws, us);
         case "chlist":
-          return function(NN, nN, eN) {
-            const tN = nN.value,
-              ON = [];
-            for (; nN.value < tN + eN - 1;) {
-              const eN = JN(NN.buffer, nN),
-                tN = iN(NN, nN),
-                VN = ZN(NN, nN);
-              nN.value += 3;
-              const uN = iN(NN, nN),
-                KN = iN(NN, nN);
-              ON.push({
-                name: eN,
-                pixelType: tN,
-                pLinear: VN,
-                xSampling: uN,
-                ySampling: KN
+          return function(ss, ws, Gs) {
+            const us = ws.value,
+              ns = [];
+            for (; ws.value < us + Gs - 1;) {
+              const Gs = rs(ss.buffer, ws),
+                us = Ds(ss, ws),
+                cs = Fs(ss, ws);
+              ws.value += 3;
+              const Es = Ds(ss, ws),
+                Ks = Ds(ss, ws);
+              ns.push({
+                name: Gs,
+                pixelType: us,
+                pLinear: cs,
+                xSampling: Es,
+                ySampling: Ks
               })
             }
-            return nN.value += 1, ON
-          }(NN, nN, tN);
+            return ws.value += 1, ns
+          }(ss, ws, us);
         case "chromaticities":
-          return function(NN, nN) {
+          return function(ss, ws) {
             return {
-              redX: cN(NN, nN),
-              redY: cN(NN, nN),
-              greenX: cN(NN, nN),
-              greenY: cN(NN, nN),
-              blueX: cN(NN, nN),
-              blueY: cN(NN, nN),
-              whiteX: cN(NN, nN),
-              whiteY: cN(NN, nN)
+              redX: es(ss, ws),
+              redY: es(ss, ws),
+              greenX: es(ss, ws),
+              greenY: es(ss, ws),
+              blueX: es(ss, ws),
+              blueY: es(ss, ws),
+              whiteX: es(ss, ws),
+              whiteY: es(ss, ws)
             }
-          }(NN, nN);
+          }(ss, ws);
         case "compression":
-          return function(NN, nN) {
-            return ZN(NN, nN)
-          }(NN, nN);
+          return function(ss, ws) {
+            return Fs(ss, ws)
+          }(ss, ws);
         case "box2i":
-          return function(NN, nN) {
+          return function(ss, ws) {
             return {
-              xMin: iN(NN, nN),
-              yMin: iN(NN, nN),
-              xMax: iN(NN, nN),
-              yMax: iN(NN, nN)
+              xMin: Ds(ss, ws),
+              yMin: Ds(ss, ws),
+              xMax: Ds(ss, ws),
+              yMax: Ds(ss, ws)
             }
-          }(NN, nN);
+          }(ss, ws);
         case "lineOrder":
-          return function(NN, nN) {
-            const eN = ZN(NN, nN);
-            return gN[eN]
-          }(NN, nN);
+          return function(ss, ws) {
+            const Gs = Fs(ss, ws);
+            return gs[Gs]
+          }(ss, ws);
         case "float":
-          return cN(NN, nN);
+          return es(ss, ws);
         case "v2f":
-          return function(NN, nN) {
-            return [cN(NN, nN), cN(NN, nN)]
-          }(NN, nN);
+          return function(ss, ws) {
+            return [es(ss, ws), es(ss, ws)]
+          }(ss, ws);
         case "v3f":
-          return function(NN, nN) {
-            return [cN(NN, nN), cN(NN, nN), cN(NN, nN)]
-          }(NN, nN);
+          return function(ss, ws) {
+            return [es(ss, ws), es(ss, ws), es(ss, ws)]
+          }(ss, ws);
         case "int":
-          return iN(NN, nN);
+          return Ds(ss, ws);
         case "rational":
-          return function(NN, nN) {
-            return [iN(NN, nN), wN(NN, nN)]
-          }(NN, nN);
+          return function(ss, ws) {
+            return [Ds(ss, ws), ys(ss, ws)]
+          }(ss, ws);
         case "timecode":
-          return function(NN, nN) {
-            return [wN(NN, nN), wN(NN, nN)]
-          }(NN, nN);
+          return function(ss, ws) {
+            return [ys(ss, ws), ys(ss, ws)]
+          }(ss, ws);
         case "preview":
-          return nN.value += tN, "skipped";
+          return ws.value += us, "skipped";
         default:
-          return void(nN.value += tN)
+          return void(ws.value += us)
       }
     }
 
-    function MN(NN) {
-      for (let nN = 1; nN < NN.length; nN++) {
-        const eN = NN[nN - 1] + NN[nN] - 128;
-        NN[nN] = eN
+    function hs(ss) {
+      for (let ws = 1; ws < ss.length; ws++) {
+        const Gs = ss[ws - 1] + ss[ws] - 128;
+        ss[ws] = Gs
       }
     }
 
-    function DN(NN, nN) {
-      let eN = 0,
-        tN = Math.floor((NN.length + 1) / 2),
-        ON = 0;
-      const VN = NN.length - 1;
-      for (; !(ON > VN) && (nN[ON++] = NN[eN++], !(ON > VN));) nN[ON++] = NN[tN++]
-    }! function(NN) {
-      NN[NN.NO_COMPRESSION = 0] = "NO_COMPRESSION", NN[NN.RLE_COMPRESSION = 1] = "RLE_COMPRESSION", NN[NN.ZIPS_COMPRESSION = 2] = "ZIPS_COMPRESSION", NN[NN.ZIP_COMPRESSION = 3] = "ZIP_COMPRESSION", NN[NN.PIZ_COMPRESSION = 4] = "PIZ_COMPRESSION", NN[NN.PXR24_COMPRESSION = 5] = "PXR24_COMPRESSION"
-    }(YN || (YN = {})),
-    function(NN) {
-      NN[NN.INCREASING_Y = 0] = "INCREASING_Y", NN[NN.DECREASING_Y = 1] = "DECREASING_Y"
-    }(gN || (gN = {}));
-    const pN = 20000630;
+    function Ss(ss, ws) {
+      let Gs = 0,
+        us = Math.floor((ss.length + 1) / 2),
+        ns = 0;
+      const cs = ss.length - 1;
+      for (; !(ns > cs) && (ws[ns++] = ss[Gs++], !(ns > cs));) ws[ns++] = ss[us++]
+    }! function(ss) {
+      ss[ss.NO_COMPRESSION = 0] = "NO_COMPRESSION", ss[ss.RLE_COMPRESSION = 1] = "RLE_COMPRESSION", ss[ss.ZIPS_COMPRESSION = 2] = "ZIPS_COMPRESSION", ss[ss.ZIP_COMPRESSION = 3] = "ZIP_COMPRESSION", ss[ss.PIZ_COMPRESSION = 4] = "PIZ_COMPRESSION", ss[ss.PXR24_COMPRESSION = 5] = "PXR24_COMPRESSION"
+    }(ms || (ms = {})),
+    function(ss) {
+      ss[ss.INCREASING_Y = 0] = "INCREASING_Y", ss[ss.DECREASING_Y = 1] = "DECREASING_Y"
+    }(gs || (gs = {}));
+    const ts = 20000630;
 
-    function vN(NN, nN) {
-      if (NN.getUint32(0, !0) != pN) throw new Error("Incorrect OpenEXR format");
-      const eN = NN.getUint8(4),
-        ON = NN.getUint8(5),
-        VN = {
-          singleTile: !!(2 & ON),
-          longName: !!(4 & ON),
-          deepFormat: !!(8 & ON),
-          multiPart: !!(16 & ON)
+    function Rs(ss, ws) {
+      if (ss.getUint32(0, !0) != ts) throw new Error("Incorrect OpenEXR format");
+      const Gs = ss.getUint8(4),
+        ns = ss.getUint8(5),
+        cs = {
+          singleTile: !!(2 & ns),
+          longName: !!(4 & ns),
+          deepFormat: !!(8 & ns),
+          multiPart: !!(16 & ns)
         };
-      nN.value = 8;
-      const uN = {};
-      let KN = !0;
-      for (; KN;) {
-        const eN = JN(NN.buffer, nN);
-        if (eN) {
-          const ON = JN(NN.buffer, nN),
-            VN = CN(NN, nN, ON, wN(NN, nN));
-          void 0 === VN ? tN.c.Warn(`Unknown header attribute type ${ON}'.`) : uN[eN] = VN
-        } else KN = !1
+      ws.value = 8;
+      const Es = {};
+      let Ks = !0;
+      for (; Ks;) {
+        const Gs = rs(ss.buffer, ws);
+        if (Gs) {
+          const ns = rs(ss.buffer, ws),
+            cs = Ts(ss, ws, ns, ys(ss, ws));
+          void 0 === cs ? us.c.Warn(`Unknown header attribute type ${ns}'.`) : Es[Gs] = cs
+        } else Ks = !1
       }
-      if (0 != (-5 & ON)) throw new Error("Unsupported file format");
+      if (0 != (-5 & ns)) throw new Error("Unsupported file format");
       return {
-        version: eN,
-        spec: VN,
-        ...uN
-      }
-    }
-    const IN = 32768,
-      SN = 65535;
-
-    function kN(NN, nN, eN, tN, ON) {
-      for (; eN < NN;) nN = nN << 8 | GN(tN, ON), eN += 8;
-      return {
-        l: nN >> (eN -= NN) & (1 << NN) - 1,
-        c: nN,
-        lc: eN
+        version: Gs,
+        spec: cs,
+        ...Es
       }
     }
+    const Ws = 32768,
+      Vs = 65535;
 
-    function UN(NN, nN, eN, tN) {
+    function Ls(ss, ws, Gs, us, ns) {
+      for (; Gs < ss;) ws = ws << 8 | Os(us, ns), Gs += 8;
       return {
-        c: NN = NN << 8 | GN(eN, tN),
-        lc: nN += 8
+        l: ws >> (Gs -= ss) & (1 << ss) - 1,
+        c: ws,
+        lc: Gs
       }
     }
 
-    function QN(NN, nN, eN, tN, ON, VN, uN, KN, HN) {
-      if (NN == nN) {
-        if (tN < 8) {
-          const NN = UN(eN, tN, ON, VN);
-          eN = NN.c, tN = NN.lc
+    function ps(ss, ws, Gs, us) {
+      return {
+        c: ss = ss << 8 | Os(Gs, us),
+        lc: ws += 8
+      }
+    }
+
+    function vs(ss, ws, Gs, us, ns, cs, Es, Ks, bs) {
+      if (ss == ws) {
+        if (us < 8) {
+          const ss = ps(Gs, us, ns, cs);
+          Gs = ss.c, us = ss.lc
         }
-        let NN = eN >> (tN -= 8);
-        if (NN = new Uint8Array([NN])[0], KN.value + NN > HN) return null;
-        const nN = uN[KN.value - 1];
-        for (; NN-- > 0;) uN[KN.value++] = nN
+        let ss = Gs >> (us -= 8);
+        if (ss = new Uint8Array([ss])[0], Ks.value + ss > bs) return null;
+        const ws = Es[Ks.value - 1];
+        for (; ss-- > 0;) Es[Ks.value++] = ws
       } else {
-        if (!(KN.value < HN)) return null;
-        uN[KN.value++] = NN
+        if (!(Ks.value < bs)) return null;
+        Es[Ks.value++] = ss
       }
       return {
-        c: eN,
-        lc: tN
+        c: Gs,
+        lc: us
       }
     }
-    const lN = new Array(59);
+    const Ys = new Array(59);
 
-    function xN(NN, nN, eN, tN, ON, VN) {
-      const uN = nN;
-      let KN = 0,
-        HN = 0;
-      for (; tN <= ON; tN++) {
-        if (uN.value - nN.value > eN) return;
-        let FN = kN(6, KN, HN, NN, uN);
-        const fN = FN.l;
-        if (KN = FN.c, HN = FN.lc, VN[tN] = fN, fN == RN) {
-          if (uN.value - nN.value > eN) throw new Error("Error in HufUnpackEncTable");
-          FN = kN(8, KN, HN, NN, uN);
-          let fN = FN.l + XN;
-          if (KN = FN.c, HN = FN.lc, tN + fN > ON + 1) throw new Error("Error in HufUnpackEncTable");
-          for (; fN--;) VN[tN++] = 0;
-          tN--
-        } else if (fN >= hN) {
-          let NN = fN - hN + 2;
-          if (tN + NN > ON + 1) throw new Error("Error in HufUnpackEncTable");
-          for (; NN--;) VN[tN++] = 0;
-          tN--
+    function as(ss, ws, Gs, us, ns, cs) {
+      const Es = ws;
+      let Ks = 0,
+        bs = 0;
+      for (; us <= ns; us++) {
+        if (Es.value - ws.value > Gs) return;
+        let os = Ls(6, Ks, bs, ss, Es);
+        const Zs = os.l;
+        if (Ks = os.c, bs = os.lc, cs[us] = Zs, Zs == ls) {
+          if (Es.value - ws.value > Gs) throw new Error("Error in HufUnpackEncTable");
+          os = Ls(8, Ks, bs, ss, Es);
+          let Zs = os.l + Cs;
+          if (Ks = os.c, bs = os.lc, us + Zs > ns + 1) throw new Error("Error in HufUnpackEncTable");
+          for (; Zs--;) cs[us++] = 0;
+          us--
+        } else if (Zs >= Ms) {
+          let ss = Zs - Ms + 2;
+          if (us + ss > ns + 1) throw new Error("Error in HufUnpackEncTable");
+          for (; ss--;) cs[us++] = 0;
+          us--
         }
-      }! function(NN) {
-        for (let eN = 0; eN <= 58; ++eN) lN[eN] = 0;
-        for (let eN = 0; eN < BN; ++eN) lN[NN[eN]] += 1;
-        let nN = 0;
-        for (let eN = 58; eN > 0; --eN) {
-          const NN = nN + lN[eN] >> 1;
-          lN[eN] = nN, nN = NN
+      }! function(ss) {
+        for (let Gs = 0; Gs <= 58; ++Gs) Ys[Gs] = 0;
+        for (let Gs = 0; Gs < qs; ++Gs) Ys[ss[Gs]] += 1;
+        let ws = 0;
+        for (let Gs = 58; Gs > 0; --Gs) {
+          const ss = ws + Ys[Gs] >> 1;
+          Ys[Gs] = ws, ws = ss
         }
-        for (let eN = 0; eN < BN; ++eN) {
-          const nN = NN[eN];
-          nN > 0 && (NN[eN] = nN | lN[nN]++ << 6)
+        for (let Gs = 0; Gs < qs; ++Gs) {
+          const ws = ss[Gs];
+          ws > 0 && (ss[Gs] = ws | Ys[ws]++ << 6)
         }
-      }(VN)
+      }(cs)
     }
 
-    function aN(NN) {
-      return 63 & NN
+    function fs(ss) {
+      return 63 & ss
     }
 
-    function PN(NN) {
-      return NN >> 6
+    function Ns(ss) {
+      return ss >> 6
     }
 
-    function EN(NN, nN, eN, tN, ON, VN) {
-      const uN = eN.value,
-        KN = wN(nN, eN),
-        HN = wN(nN, eN);
-      eN.value += 4;
-      const FN = wN(nN, eN);
-      if (eN.value += 4, KN < 0 || KN >= BN || HN < 0 || HN >= BN) throw new Error("Wrong HUF_ENCSIZE");
-      const fN = new Array(BN),
-        rN = new Array(jN);
-      ! function(NN) {
-        for (let nN = 0; nN < jN; nN++) NN[nN] = {}, NN[nN].len = 0, NN[nN].lit = 0, NN[nN].p = null
-      }(rN);
-      if (xN(NN, eN, tN - (eN.value - uN), KN, HN, fN), FN > 8 * (tN - (eN.value - uN))) throw new Error("Wrong hufUncompress");
-      ! function(NN, nN, eN, tN) {
-        for (; nN <= eN; nN++) {
-          const eN = PN(NN[nN]),
-            ON = aN(NN[nN]);
-          if (eN >> ON) throw new Error("Invalid table entry");
-          if (ON > LN) {
-            const NN = tN[eN >> ON - LN];
-            if (NN.len) throw new Error("Invalid table entry");
-            if (NN.lit++, NN.p) {
-              const nN = NN.p;
-              NN.p = new Array(NN.lit);
-              for (let eN = 0; eN < NN.lit - 1; ++eN) NN.p[eN] = nN[eN]
-            } else NN.p = new Array(1);
-            NN.p[NN.lit - 1] = nN
-          } else if (ON) {
-            let NN = 0;
-            for (let VN = 1 << LN - ON; VN > 0; VN--) {
-              const VN = tN[(eN << LN - ON) + NN];
-              if (VN.len || VN.p) throw new Error("Invalid table entry");
-              VN.len = ON, VN.lit = nN, NN++
+    function Xs(ss, ws, Gs, us, ns, cs) {
+      const Es = Gs.value,
+        Ks = ys(ws, Gs),
+        bs = ys(ws, Gs);
+      Gs.value += 4;
+      const os = ys(ws, Gs);
+      if (Gs.value += 4, Ks < 0 || Ks >= qs || bs < 0 || bs >= qs) throw new Error("Wrong HUF_ENCSIZE");
+      const Zs = new Array(qs),
+        Us = new Array(ks);
+      ! function(ss) {
+        for (let ws = 0; ws < ks; ws++) ss[ws] = {}, ss[ws].len = 0, ss[ws].lit = 0, ss[ws].p = null
+      }(Us);
+      if (as(ss, Gs, us - (Gs.value - Es), Ks, bs, Zs), os > 8 * (us - (Gs.value - Es))) throw new Error("Wrong hufUncompress");
+      ! function(ss, ws, Gs, us) {
+        for (; ws <= Gs; ws++) {
+          const Gs = Ns(ss[ws]),
+            ns = fs(ss[ws]);
+          if (Gs >> ns) throw new Error("Invalid table entry");
+          if (ns > xs) {
+            const ss = us[Gs >> ns - xs];
+            if (ss.len) throw new Error("Invalid table entry");
+            if (ss.lit++, ss.p) {
+              const ws = ss.p;
+              ss.p = new Array(ss.lit);
+              for (let Gs = 0; Gs < ss.lit - 1; ++Gs) ss.p[Gs] = ws[Gs]
+            } else ss.p = new Array(1);
+            ss.p[ss.lit - 1] = ws
+          } else if (ns) {
+            let ss = 0;
+            for (let cs = 1 << xs - ns; cs > 0; cs--) {
+              const cs = us[(Gs << xs - ns) + ss];
+              if (cs.len || cs.p) throw new Error("Invalid table entry");
+              cs.len = ns, cs.lit = ws, ss++
             }
           }
         }
-      }(fN, KN, HN, rN),
-      function(NN, nN, eN, tN, ON, VN, uN, KN, HN) {
-        let FN = 0,
-          fN = 0;
-        const rN = uN,
-          dN = Math.trunc(tN.value + (ON + 7) / 8);
-        for (; tN.value < dN;) {
-          let ON = UN(FN, fN, eN, tN);
-          for (FN = ON.c, fN = ON.lc; fN >= LN;) {
-            const uN = nN[FN >> fN - LN & TN];
-            if (uN.len) {
-              fN -= uN.len;
-              const NN = QN(uN.lit, VN, FN, fN, eN, tN, KN, HN, rN);
-              NN && (FN = NN.c, fN = NN.lc)
+      }(Zs, Ks, bs, Us),
+      function(ss, ws, Gs, us, ns, cs, Es, Ks, bs) {
+        let os = 0,
+          Zs = 0;
+        const Us = Es,
+          Ps = Math.trunc(us.value + (ns + 7) / 8);
+        for (; us.value < Ps;) {
+          let ns = ps(os, Zs, Gs, us);
+          for (os = ns.c, Zs = ns.lc; Zs >= xs;) {
+            const Es = ws[os >> Zs - xs & Qs];
+            if (Es.len) {
+              Zs -= Es.len;
+              const ss = vs(Es.lit, cs, os, Zs, Gs, us, Ks, bs, Us);
+              ss && (os = ss.c, Zs = ss.lc)
             } else {
-              if (!uN.p) throw new Error("hufDecode issues");
-              let nN;
-              for (nN = 0; nN < uN.lit; nN++) {
-                const LN = aN(NN[uN.p[nN]]);
-                for (; fN < LN && tN.value < dN;) ON = UN(FN, fN, eN, tN), FN = ON.c, fN = ON.lc;
-                if (fN >= LN && PN(NN[uN.p[nN]]) == (FN >> fN - LN & (1 << LN) - 1)) {
-                  fN -= LN;
-                  const NN = QN(uN.p[nN], VN, FN, fN, eN, tN, KN, HN, rN);
-                  NN && (FN = NN.c, fN = NN.lc);
+              if (!Es.p) throw new Error("hufDecode issues");
+              let ws;
+              for (ws = 0; ws < Es.lit; ws++) {
+                const xs = fs(ss[Es.p[ws]]);
+                for (; Zs < xs && us.value < Ps;) ns = ps(os, Zs, Gs, us), os = ns.c, Zs = ns.lc;
+                if (Zs >= xs && Ns(ss[Es.p[ws]]) == (os >> Zs - xs & (1 << xs) - 1)) {
+                  Zs -= xs;
+                  const ss = vs(Es.p[ws], cs, os, Zs, Gs, us, Ks, bs, Us);
+                  ss && (os = ss.c, Zs = ss.lc);
                   break
                 }
               }
-              if (nN == uN.lit) throw new Error("HufDecode issues")
+              if (ws == Es.lit) throw new Error("HufDecode issues")
             }
           }
         }
-        const BN = 8 - ON & 7;
-        for (FN >>= BN, fN -= BN; fN > 0;) {
-          const NN = nN[FN << LN - fN & TN];
-          if (!NN.len) throw new Error("HufDecode issues");
+        const qs = 8 - ns & 7;
+        for (os >>= qs, Zs -= qs; Zs > 0;) {
+          const ss = ws[os << xs - Zs & Qs];
+          if (!ss.len) throw new Error("HufDecode issues");
           {
-            fN -= NN.len;
-            const nN = QN(NN.lit, VN, FN, fN, eN, tN, KN, HN, rN);
-            nN && (FN = nN.c, fN = nN.lc)
+            Zs -= ss.len;
+            const ws = vs(ss.lit, cs, os, Zs, Gs, us, Ks, bs, Us);
+            ws && (os = ws.c, Zs = ws.lc)
           }
         }
-      }(fN, rN, NN, eN, FN, HN, VN, ON, {
+      }(Zs, Us, ss, Gs, os, bs, cs, ns, {
         value: 0
       })
     }
 
-    function mN(NN) {
-      return 65535 & NN
+    function As(ss) {
+      return 65535 & ss
     }
 
-    function WN(NN) {
-      const nN = mN(NN);
-      return nN > 32767 ? nN - 65536 : nN
+    function ds(ss) {
+      const ws = As(ss);
+      return ws > 32767 ? ws - 65536 : ws
     }
 
-    function zN(NN, nN) {
-      const eN = WN(NN),
-        tN = WN(nN),
-        ON = eN + (1 & tN) + (tN >> 1);
+    function is(ss, ws) {
+      const Gs = ds(ss),
+        us = ds(ws),
+        ns = Gs + (1 & us) + (us >> 1);
       return {
-        a: ON,
-        b: ON - tN
+        a: ns,
+        b: ns - us
       }
     }
 
-    function qN(NN, nN) {
-      const eN = mN(NN),
-        tN = mN(nN),
-        ON = eN - (tN >> 1) & SN;
+    function sw(ss, ws) {
+      const Gs = As(ss),
+        us = As(ws),
+        ns = Gs - (us >> 1) & Vs;
       return {
-        a: tN + ON - IN & SN,
-        b: ON
+        a: us + ns - Ws & Vs,
+        b: ns
       }
     }
 
-    function AN(NN, nN, eN, tN, ON, VN, uN) {
-      const KN = uN < 16384,
-        HN = eN > ON ? ON : eN;
-      let FN, fN, rN = 1;
-      for (; rN <= HN;) rN <<= 1;
-      for (rN >>= 1, FN = rN, rN >>= 1; rN >= 1;) {
-        fN = 0;
-        const uN = fN + VN * (ON - FN),
-          HN = VN * rN,
-          dN = VN * FN,
-          LN = tN * rN,
-          BN = tN * FN;
-        let jN, TN, hN, RN;
-        for (; fN <= uN; fN += dN) {
-          let ON = fN;
-          const VN = fN + tN * (eN - FN);
-          for (; ON <= VN; ON += BN) {
-            const eN = ON + LN,
-              tN = ON + HN,
-              VN = tN + LN;
-            if (KN) {
-              let uN = zN(NN[ON + nN], NN[tN + nN]);
-              jN = uN.a, hN = uN.b, uN = zN(NN[eN + nN], NN[VN + nN]), TN = uN.a, RN = uN.b, uN = zN(jN, TN), NN[ON + nN] = uN.a, NN[eN + nN] = uN.b, uN = zN(hN, RN), NN[tN + nN] = uN.a, NN[VN + nN] = uN.b
+    function ww(ss, ws, Gs, us, ns, cs, Es) {
+      const Ks = Es < 16384,
+        bs = Gs > ns ? ns : Gs;
+      let os, Zs, Us = 1;
+      for (; Us <= bs;) Us <<= 1;
+      for (Us >>= 1, os = Us, Us >>= 1; Us >= 1;) {
+        Zs = 0;
+        const Es = Zs + cs * (ns - os),
+          bs = cs * Us,
+          Ps = cs * os,
+          xs = us * Us,
+          qs = us * os;
+        let ks, Qs, Ms, ls;
+        for (; Zs <= Es; Zs += Ps) {
+          let ns = Zs;
+          const cs = Zs + us * (Gs - os);
+          for (; ns <= cs; ns += qs) {
+            const Gs = ns + xs,
+              us = ns + bs,
+              cs = us + xs;
+            if (Ks) {
+              let Es = is(ss[ns + ws], ss[us + ws]);
+              ks = Es.a, Ms = Es.b, Es = is(ss[Gs + ws], ss[cs + ws]), Qs = Es.a, ls = Es.b, Es = is(ks, Qs), ss[ns + ws] = Es.a, ss[Gs + ws] = Es.b, Es = is(Ms, ls), ss[us + ws] = Es.a, ss[cs + ws] = Es.b
             } else {
-              let uN = qN(NN[ON + nN], NN[tN + nN]);
-              jN = uN.a, hN = uN.b, uN = qN(NN[eN + nN], NN[VN + nN]), TN = uN.a, RN = uN.b, uN = qN(jN, TN), NN[ON + nN] = uN.a, NN[eN + nN] = uN.b, uN = qN(hN, RN), NN[tN + nN] = uN.a, NN[VN + nN] = uN.b
+              let Es = sw(ss[ns + ws], ss[us + ws]);
+              ks = Es.a, Ms = Es.b, Es = sw(ss[Gs + ws], ss[cs + ws]), Qs = Es.a, ls = Es.b, Es = sw(ks, Qs), ss[ns + ws] = Es.a, ss[Gs + ws] = Es.b, Es = sw(Ms, ls), ss[us + ws] = Es.a, ss[cs + ws] = Es.b
             }
           }
-          if (eN & rN) {
-            const eN = ON + HN;
-            let tN;
-            tN = KN ? zN(NN[ON + nN], NN[eN + nN]) : qN(NN[ON + nN], NN[eN + nN]), jN = tN.a, NN[eN + nN] = tN.b, NN[ON + nN] = jN
+          if (Gs & Us) {
+            const Gs = ns + bs;
+            let us;
+            us = Ks ? is(ss[ns + ws], ss[Gs + ws]) : sw(ss[ns + ws], ss[Gs + ws]), ks = us.a, ss[Gs + ws] = us.b, ss[ns + ws] = ks
           }
         }
-        if (ON & rN) {
-          let ON = fN;
-          const VN = fN + tN * (eN - FN);
-          for (; ON <= VN; ON += BN) {
-            const eN = ON + LN;
-            let tN;
-            tN = KN ? zN(NN[ON + nN], NN[eN + nN]) : qN(NN[ON + nN], NN[eN + nN]), jN = tN.a, NN[eN + nN] = tN.b, NN[ON + nN] = jN
+        if (ns & Us) {
+          let ns = Zs;
+          const cs = Zs + us * (Gs - os);
+          for (; ns <= cs; ns += qs) {
+            const Gs = ns + xs;
+            let us;
+            us = Ks ? is(ss[ns + ws], ss[Gs + ws]) : sw(ss[ns + ws], ss[Gs + ws]), ks = us.a, ss[Gs + ws] = us.b, ss[ns + ws] = ks
           }
         }
-        FN = rN, rN >>= 1
+        os = Us, Us >>= 1
       }
-      return fN
+      return Zs
     }
 
-    function Nn(NN) {
-      return new DataView(NN.array.buffer, NN.offset.value, NN.size)
+    function Gw(ss) {
+      return new DataView(ss.array.buffer, ss.offset.value, ss.size)
     }
 
-    function nn(NN) {
-      const nN = NN.viewer.buffer.slice(NN.offset.value, NN.offset.value + NN.size),
-        eN = new Uint8Array(function(NN) {
-          let nN = NN.byteLength;
-          const eN = [];
-          let tN = 0;
-          const ON = new DataView(NN);
-          for (; nN > 0;) {
-            const NN = ON.getInt8(tN++);
-            if (NN < 0) {
-              const VN = -NN;
-              nN -= VN + 1;
-              for (let NN = 0; NN < VN; NN++) eN.push(ON.getUint8(tN++))
+    function uw(ss) {
+      const ws = ss.viewer.buffer.slice(ss.offset.value, ss.offset.value + ss.size),
+        Gs = new Uint8Array(function(ss) {
+          let ws = ss.byteLength;
+          const Gs = [];
+          let us = 0;
+          const ns = new DataView(ss);
+          for (; ws > 0;) {
+            const ss = ns.getInt8(us++);
+            if (ss < 0) {
+              const cs = -ss;
+              ws -= cs + 1;
+              for (let ss = 0; ss < cs; ss++) Gs.push(ns.getUint8(us++))
             } else {
-              const VN = NN;
-              nN -= 2;
-              const uN = ON.getUint8(tN++);
-              for (let NN = 0; NN < VN + 1; NN++) eN.push(uN)
+              const cs = ss;
+              ws -= 2;
+              const Es = ns.getUint8(us++);
+              for (let ss = 0; ss < cs + 1; ss++) Gs.push(Es)
             }
           }
-          return eN
-        }(nN)),
-        tN = new Uint8Array(eN.length);
-      return MN(eN), DN(eN, tN), new DataView(tN.buffer)
+          return Gs
+        }(ws)),
+        us = new Uint8Array(Gs.length);
+      return hs(Gs), Ss(Gs, us), new DataView(us.buffer)
     }
 
-    function en(NN) {
-      const nN = NN.array.slice(NN.offset.value, NN.offset.value + NN.size),
-        eN = fflate.unzlibSync(nN),
-        tN = new Uint8Array(eN.length);
-      return MN(eN), DN(eN, tN), new DataView(tN.buffer)
+    function nw(ss) {
+      const ws = ss.array.slice(ss.offset.value, ss.offset.value + ss.size),
+        Gs = fflate.unzlibSync(ws),
+        us = new Uint8Array(Gs.length);
+      return hs(Gs), Ss(Gs, us), new DataView(us.buffer)
     }
 
-    function tn(NN) {
-      const nN = NN.array.slice(NN.offset.value, NN.offset.value + NN.size),
-        eN = fflate.unzlibSync(nN),
-        tN = NN.lines * NN.channels * NN.width,
-        ON = 1 == NN.type ? new Uint16Array(tN) : new Uint32Array(tN);
-      let VN = 0,
-        uN = 0;
-      const KN = new Array(4);
-      for (let HN = 0; HN < NN.lines; HN++)
-        for (let nN = 0; nN < NN.channels; nN++) {
-          let nN = 0;
-          switch (NN.type) {
+    function Ew(ss) {
+      const ws = ss.array.slice(ss.offset.value, ss.offset.value + ss.size),
+        Gs = fflate.unzlibSync(ws),
+        us = ss.lines * ss.channels * ss.width,
+        ns = 1 == ss.type ? new Uint16Array(us) : new Uint32Array(us);
+      let cs = 0,
+        Es = 0;
+      const Ks = new Array(4);
+      for (let bs = 0; bs < ss.lines; bs++)
+        for (let ws = 0; ws < ss.channels; ws++) {
+          let ws = 0;
+          switch (ss.type) {
             case 1:
-              KN[0] = VN, KN[1] = KN[0] + NN.width, VN = KN[1] + NN.width;
-              for (let tN = 0; tN < NN.width; ++tN) {
-                nN += eN[KN[0]++] << 8 | eN[KN[1]++], ON[uN] = nN, uN++
+              Ks[0] = cs, Ks[1] = Ks[0] + ss.width, cs = Ks[1] + ss.width;
+              for (let us = 0; us < ss.width; ++us) {
+                ws += Gs[Ks[0]++] << 8 | Gs[Ks[1]++], ns[Es] = ws, Es++
               }
               break;
             case 2:
-              KN[0] = VN, KN[1] = KN[0] + NN.width, KN[2] = KN[1] + NN.width, VN = KN[2] + NN.width;
-              for (let tN = 0; tN < NN.width; ++tN) {
-                nN += eN[KN[0]++] << 24 | eN[KN[1]++] << 16 | eN[KN[2]++] << 8, ON[uN] = nN, uN++
+              Ks[0] = cs, Ks[1] = Ks[0] + ss.width, Ks[2] = Ks[1] + ss.width, cs = Ks[2] + ss.width;
+              for (let us = 0; us < ss.width; ++us) {
+                ws += Gs[Ks[0]++] << 24 | Gs[Ks[1]++] << 16 | Gs[Ks[2]++] << 8, ns[Es] = ws, Es++
               }
           }
         }
-      return new DataView(ON.buffer)
+      return new DataView(ns.buffer)
     }
 
-    function On(NN) {
-      const nN = NN.viewer,
-        eN = {
-          value: NN.offset.value
+    function Jw(ss) {
+      const ws = ss.viewer,
+        Gs = {
+          value: ss.offset.value
         },
-        tN = new Uint16Array(NN.width * NN.scanlineBlockSize * (NN.channels * NN.type)),
-        ON = new Uint8Array(dN);
-      let VN = 0;
-      const uN = new Array(NN.channels);
-      for (let FN = 0; FN < NN.channels; FN++) uN[FN] = {}, uN[FN].start = VN, uN[FN].end = uN[FN].start, uN[FN].nx = NN.width, uN[FN].ny = NN.lines, uN[FN].size = NN.type, VN += uN[FN].nx * uN[FN].ny * uN[FN].size;
-      const KN = bN(nN, eN),
-        HN = bN(nN, eN);
-      if (HN >= dN) throw new Error("Wrong PIZ_COMPRESSION BITMAP_SIZE");
-      if (KN <= HN)
-        for (let FN = 0; FN < HN - KN + 1; FN++) ON[FN + KN] = ZN(nN, eN);
-      const fN = new Uint16Array(rN),
-        LN = function(NN, nN) {
-          let eN = 0;
-          for (let ON = 0; ON < rN; ++ON)(0 == ON || NN[ON >> 3] & 1 << (7 & ON)) && (nN[eN++] = ON);
-          const tN = eN - 1;
-          for (; eN < rN;) nN[eN++] = 0;
-          return tN
-        }(ON, fN),
-        BN = wN(nN, eN);
-      EN(NN.array, nN, eN, BN, tN, VN);
-      for (let FN = 0; FN < NN.channels; ++FN) {
-        const NN = uN[FN];
-        for (let nN = 0; nN < uN[FN].size; ++nN) AN(tN, NN.start + nN, NN.nx, NN.size, NN.ny, NN.nx * NN.size, LN)
-      }! function(NN, nN, eN) {
-        for (let tN = 0; tN < eN; ++tN) nN[tN] = NN[nN[tN]]
-      }(fN, tN, VN);
-      let jN = 0;
-      const TN = new Uint8Array(tN.buffer.byteLength);
-      for (let rN = 0; rN < NN.lines; rN++)
-        for (let nN = 0; nN < NN.channels; nN++) {
-          const NN = uN[nN],
-            eN = NN.nx * NN.size,
-            ON = new Uint8Array(tN.buffer, NN.end * FN, eN * FN);
-          TN.set(ON, jN), jN += eN * FN, NN.end += eN
+        us = new Uint16Array(ss.width * ss.scanlineBlockSize * (ss.channels * ss.type)),
+        ns = new Uint8Array(Ps);
+      let cs = 0;
+      const Es = new Array(ss.channels);
+      for (let os = 0; os < ss.channels; os++) Es[os] = {}, Es[os].start = cs, Es[os].end = Es[os].start, Es[os].nx = ss.width, Es[os].ny = ss.lines, Es[os].size = ss.type, cs += Es[os].nx * Es[os].ny * Es[os].size;
+      const Ks = zs(ws, Gs),
+        bs = zs(ws, Gs);
+      if (bs >= Ps) throw new Error("Wrong PIZ_COMPRESSION BITMAP_SIZE");
+      if (Ks <= bs)
+        for (let os = 0; os < bs - Ks + 1; os++) ns[os + Ks] = Fs(ws, Gs);
+      const Zs = new Uint16Array(Us),
+        xs = function(ss, ws) {
+          let Gs = 0;
+          for (let ns = 0; ns < Us; ++ns)(0 == ns || ss[ns >> 3] & 1 << (7 & ns)) && (ws[Gs++] = ns);
+          const us = Gs - 1;
+          for (; Gs < Us;) ws[Gs++] = 0;
+          return us
+        }(ns, Zs),
+        qs = ys(ws, Gs);
+      Xs(ss.array, ws, Gs, qs, us, cs);
+      for (let os = 0; os < ss.channels; ++os) {
+        const ss = Es[os];
+        for (let ws = 0; ws < Es[os].size; ++ws) ww(us, ss.start + ws, ss.nx, ss.size, ss.ny, ss.nx * ss.size, xs)
+      }! function(ss, ws, Gs) {
+        for (let us = 0; us < Gs; ++us) ws[us] = ss[ws[us]]
+      }(Zs, us, cs);
+      let ks = 0;
+      const Qs = new Uint8Array(us.buffer.byteLength);
+      for (let Us = 0; Us < ss.lines; Us++)
+        for (let ws = 0; ws < ss.channels; ws++) {
+          const ss = Es[ws],
+            Gs = ss.nx * ss.size,
+            ns = new Uint8Array(us.buffer, ss.end * os, Gs * os);
+          Qs.set(ns, ks), ks += Gs * os, ss.end += Gs
         }
-      return new DataView(TN.buffer)
+      return new DataView(Qs.buffer)
     }
-    var Vn, un = eN(44874);
-    ! function(NN) {
-      NN[NN.Float = 0] = "Float", NN[NN.HalfFloat = 1] = "HalfFloat"
-    }(Vn || (Vn = {}));
-    class Kn {}
-    async function Hn(NN, nN, eN, tN) {
-      const ON = {
+    var Kw, jw = Gs(44603);
+    ! function(ss) {
+      ss[ss.Float = 0] = "Float", ss[ss.HalfFloat = 1] = "HalfFloat"
+    }(Kw || (Kw = {}));
+    class bw {}
+    async function ow(ss, ws, Gs, us) {
+      const ns = {
         size: 0,
-        viewer: nN,
-        array: new Uint8Array(nN.buffer),
-        offset: eN,
-        width: NN.dataWindow.xMax - NN.dataWindow.xMin + 1,
-        height: NN.dataWindow.yMax - NN.dataWindow.yMin + 1,
-        channels: NN.channels.length,
+        viewer: ws,
+        array: new Uint8Array(ws.buffer),
+        offset: Gs,
+        width: ss.dataWindow.xMax - ss.dataWindow.xMin + 1,
+        height: ss.dataWindow.yMax - ss.dataWindow.yMin + 1,
+        channels: ss.channels.length,
         channelLineOffsets: {},
         scanOrder: () => 0,
         bytesPerLine: 0,
@@ -595,174 +595,174 @@ export const modules = {
         linearSpace: !1,
         textureType: 0
       };
-      switch (NN.compression) {
-        case YN.NO_COMPRESSION:
-          ON.lines = 1, ON.uncompress = Nn;
+      switch (ss.compression) {
+        case ms.NO_COMPRESSION:
+          ns.lines = 1, ns.uncompress = Gw;
           break;
-        case YN.RLE_COMPRESSION:
-          ON.lines = 1, ON.uncompress = nn;
+        case ms.RLE_COMPRESSION:
+          ns.lines = 1, ns.uncompress = uw;
           break;
-        case YN.ZIPS_COMPRESSION:
-          ON.lines = 1, ON.uncompress = en, await un.l.LoadScriptAsync(Kn.FFLATEUrl);
+        case ms.ZIPS_COMPRESSION:
+          ns.lines = 1, ns.uncompress = nw, await jw.h.LoadScriptAsync(bw.FFLATEUrl);
           break;
-        case YN.ZIP_COMPRESSION:
-          ON.lines = 16, ON.uncompress = en, await un.l.LoadScriptAsync(Kn.FFLATEUrl);
+        case ms.ZIP_COMPRESSION:
+          ns.lines = 16, ns.uncompress = nw, await jw.h.LoadScriptAsync(bw.FFLATEUrl);
           break;
-        case YN.PIZ_COMPRESSION:
-          ON.lines = 32, ON.uncompress = On;
+        case ms.PIZ_COMPRESSION:
+          ns.lines = 32, ns.uncompress = Jw;
           break;
-        case YN.PXR24_COMPRESSION:
-          ON.lines = 16, ON.uncompress = tn, await un.l.LoadScriptAsync(Kn.FFLATEUrl);
+        case ms.PXR24_COMPRESSION:
+          ns.lines = 16, ns.uncompress = Ew, await jw.h.LoadScriptAsync(bw.FFLATEUrl);
           break;
         default:
-          throw new Error(YN[NN.compression] + " is unsupported")
+          throw new Error(ms[ss.compression] + " is unsupported")
       }
-      ON.scanlineBlockSize = ON.lines;
-      const VN = {};
-      for (const KN of NN.channels) switch (KN.name) {
+      ns.scanlineBlockSize = ns.lines;
+      const cs = {};
+      for (const Ks of ss.channels) switch (Ks.name) {
         case "R":
         case "G":
         case "B":
         case "A":
         case "Y":
-          VN[KN.name] = !0, ON.type = KN.pixelType
+          cs[Ks.name] = !0, ns.type = Ks.pixelType
       }
-      let uN = !1;
-      if (VN.R && VN.G && VN.B && VN.A) ON.outputChannels = 4, ON.decodeChannels = {
+      let Es = !1;
+      if (cs.R && cs.G && cs.B && cs.A) ns.outputChannels = 4, ns.decodeChannels = {
         R: 0,
         G: 1,
         B: 2,
         A: 3
       };
-      else if (VN.R && VN.G && VN.B) uN = !0, ON.outputChannels = 4, ON.decodeChannels = {
+      else if (cs.R && cs.G && cs.B) Es = !0, ns.outputChannels = 4, ns.decodeChannels = {
         R: 0,
         G: 1,
         B: 2,
         A: 3
       };
-      else if (VN.R && VN.G) ON.outputChannels = 2, ON.decodeChannels = {
+      else if (cs.R && cs.G) ns.outputChannels = 2, ns.decodeChannels = {
         R: 0,
         G: 1
       };
-      else if (VN.R) ON.outputChannels = 1, ON.decodeChannels = {
+      else if (cs.R) ns.outputChannels = 1, ns.decodeChannels = {
         R: 0
       };
       else {
-        if (!VN.Y) throw new Error("EXRLoader.parse: file contains unsupported data channels.");
-        ON.outputChannels = 1, ON.decodeChannels = {
+        if (!cs.Y) throw new Error("EXRLoader.parse: file contains unsupported data channels.");
+        ns.outputChannels = 1, ns.decodeChannels = {
           Y: 0
         }
       }
-      if (1 === ON.type) switch (tN) {
-        case Vn.Float:
-          ON.getter = oN, ON.inputSize = FN;
+      if (1 === ns.type) switch (us) {
+        case Kw.Float:
+          ns.getter = Bs, ns.inputSize = os;
           break;
-        case Vn.HalfFloat:
-          ON.getter = bN, ON.inputSize = FN
+        case Kw.HalfFloat:
+          ns.getter = zs, ns.inputSize = os
       } else {
-        if (2 !== ON.type) throw new Error("Unsupported pixelType " + ON.type + " for " + NN.compression);
-        switch (tN) {
-          case Vn.Float:
-            ON.getter = cN, ON.inputSize = KN;
+        if (2 !== ns.type) throw new Error("Unsupported pixelType " + ns.type + " for " + ss.compression);
+        switch (us) {
+          case Kw.Float:
+            ns.getter = es, ns.inputSize = Ks;
             break;
-          case Vn.HalfFloat:
-            ON.getter = yN, ON.inputSize = KN
+          case Kw.HalfFloat:
+            ns.getter = Hs, ns.inputSize = Ks
         }
       }
-      ON.blockCount = ON.height / ON.scanlineBlockSize;
-      for (let KN = 0; KN < ON.blockCount; KN++) sN(nN, eN);
-      const HN = ON.width * ON.height * ON.outputChannels;
-      switch (tN) {
-        case Vn.Float:
-          ON.byteArray = new Float32Array(HN), ON.textureType = 1, uN && ON.byteArray.fill(1, 0, HN);
+      ns.blockCount = ns.height / ns.scanlineBlockSize;
+      for (let Ks = 0; Ks < ns.blockCount; Ks++) Is(ws, Gs);
+      const bs = ns.width * ns.height * ns.outputChannels;
+      switch (us) {
+        case Kw.Float:
+          ns.byteArray = new Float32Array(bs), ns.textureType = 1, Es && ns.byteArray.fill(1, 0, bs);
           break;
-        case Vn.HalfFloat:
-          ON.byteArray = new Uint16Array(HN), ON.textureType = 2, uN && ON.byteArray.fill(15360, 0, HN);
+        case Kw.HalfFloat:
+          ns.byteArray = new Uint16Array(bs), ns.textureType = 2, Es && ns.byteArray.fill(15360, 0, bs);
           break;
         default:
-          throw new Error("Unsupported type: " + tN)
+          throw new Error("Unsupported type: " + us)
       }
-      let fN = 0;
-      for (const KN of NN.channels) void 0 !== ON.decodeChannels[KN.name] && (ON.channelLineOffsets[KN.name] = fN * ON.width), fN += 2 * KN.pixelType;
-      return ON.bytesPerLine = ON.width * fN, ON.outLineWidth = ON.width * ON.outputChannels, "INCREASING_Y" === NN.lineOrder ? ON.scanOrder = NN => NN : ON.scanOrder = NN => ON.height - 1 - NN, 4 == ON.outputChannels ? (ON.format = 5, ON.linearSpace = !0) : (ON.format = 6, ON.linearSpace = !1), ON
+      let Zs = 0;
+      for (const Ks of ss.channels) void 0 !== ns.decodeChannels[Ks.name] && (ns.channelLineOffsets[Ks.name] = Zs * ns.width), Zs += 2 * Ks.pixelType;
+      return ns.bytesPerLine = ns.width * Zs, ns.outLineWidth = ns.width * ns.outputChannels, "INCREASING_Y" === ss.lineOrder ? ns.scanOrder = ss => ss : ns.scanOrder = ss => ns.height - 1 - ss, 4 == ns.outputChannels ? (ns.format = 5, ns.linearSpace = !0) : (ns.format = 6, ns.linearSpace = !1), ns
     }
 
-    function Fn(NN, nN, eN, tN) {
-      const ON = {
+    function Zw(ss, ws, Gs, us) {
+      const ns = {
         value: 0
       };
-      for (let VN = 0; VN < NN.height / NN.scanlineBlockSize; VN++) {
-        const uN = iN(eN, tN) - nN.dataWindow.yMin;
-        NN.size = wN(eN, tN), NN.lines = uN + NN.scanlineBlockSize > NN.height ? NN.height - uN : NN.scanlineBlockSize;
-        const KN = NN.size < NN.lines * NN.bytesPerLine && NN.uncompress ? NN.uncompress(NN) : Nn(NN);
-        tN.value += NN.size;
-        for (let eN = 0; eN < NN.scanlineBlockSize; eN++) {
-          const tN = VN * NN.scanlineBlockSize,
-            uN = eN + NN.scanOrder(tN);
-          if (uN >= NN.height) continue;
-          const HN = eN * NN.bytesPerLine,
-            FN = (NN.height - 1 - uN) * NN.outLineWidth;
-          for (let eN = 0; eN < NN.channels; eN++) {
-            const tN = nN.channels[eN].name,
-              VN = NN.channelLineOffsets[tN],
-              uN = NN.decodeChannels[tN];
-            if (void 0 !== uN) {
-              ON.value = HN + VN;
-              for (let nN = 0; nN < NN.width; nN++) {
-                const eN = FN + nN * NN.outputChannels + uN;
-                NN.byteArray && (NN.byteArray[eN] = NN.getter(KN, ON))
+      for (let cs = 0; cs < ss.height / ss.scanlineBlockSize; cs++) {
+        const Es = Ds(Gs, us) - ws.dataWindow.yMin;
+        ss.size = ys(Gs, us), ss.lines = Es + ss.scanlineBlockSize > ss.height ? ss.height - Es : ss.scanlineBlockSize;
+        const Ks = ss.size < ss.lines * ss.bytesPerLine && ss.uncompress ? ss.uncompress(ss) : Gw(ss);
+        us.value += ss.size;
+        for (let Gs = 0; Gs < ss.scanlineBlockSize; Gs++) {
+          const us = cs * ss.scanlineBlockSize,
+            Es = Gs + ss.scanOrder(us);
+          if (Es >= ss.height) continue;
+          const bs = Gs * ss.bytesPerLine,
+            os = (ss.height - 1 - Es) * ss.outLineWidth;
+          for (let Gs = 0; Gs < ss.channels; Gs++) {
+            const us = ws.channels[Gs].name,
+              cs = ss.channelLineOffsets[us],
+              Es = ss.decodeChannels[us];
+            if (void 0 !== Es) {
+              ns.value = bs + cs;
+              for (let ws = 0; ws < ss.width; ws++) {
+                const Gs = os + ws * ss.outputChannels + Es;
+                ss.byteArray && (ss.byteArray[Gs] = ss.getter(Ks, ns))
               }
             }
           }
         }
       }
     }
-    Kn.DefaultOutputType = Vn.HalfFloat, Kn.FFLATEUrl = "https://unpkg.com/fflate@0.8.2";
-    class fn {
+    bw.DefaultOutputType = Kw.HalfFloat, bw.FFLATEUrl = "https://unpkg.com/fflate@0.8.2";
+    class Uw {
       constructor() {
         this.supportCascades = !1
       }
-      loadCubeData(NN, nN, eN, tN, ON) {
+      loadCubeData(ss, ws, Gs, us, ns) {
         throw ".exr not supported in Cube."
       }
-      loadData(NN, nN, eN) {
-        const ON = new DataView(NN.buffer),
-          VN = {
+      loadData(ss, ws, Gs) {
+        const ns = new DataView(ss.buffer),
+          cs = {
             value: 0
           },
-          uN = vN(ON, VN);
-        Hn(uN, ON, VN, Kn.DefaultOutputType).then((NN => {
-          Fn(NN, uN, ON, VN);
-          const tN = uN.dataWindow.xMax - uN.dataWindow.xMin + 1,
-            KN = uN.dataWindow.yMax - uN.dataWindow.yMin + 1;
-          eN(tN, KN, nN.generateMipMaps, !1, (() => {
-            const eN = nN.zB();
-            nN.format = uN.format, nN.type = NN.textureType, nN.invertY = !1, nN._gammaSpace = !uN.linearSpace, NN.byteArray && eN._uploadDataToTextureDirectly(nN, NN.byteArray, 0, 0, void 0, !0)
+          Es = Rs(ns, cs);
+        ow(Es, ns, cs, bw.DefaultOutputType).then((ss => {
+          Zw(ss, Es, ns, cs);
+          const us = Es.dataWindow.xMax - Es.dataWindow.xMin + 1,
+            Ks = Es.dataWindow.yMax - Es.dataWindow.yMin + 1;
+          Gs(us, Ks, ws.generateMipMaps, !1, (() => {
+            const Gs = ws.NP();
+            ws.format = Es.format, ws.type = ss.textureType, ws.invertY = !1, ws._gammaSpace = !Es.linearSpace, ss.byteArray && Gs._uploadDataToTextureDirectly(ws, ss.byteArray, 0, 0, void 0, !0)
           }))
-        })).catch((NN => {
-          tN.c.Error("Failed to load EXR texture: ", NN)
+        })).catch((ss => {
+          us.c.Error("Failed to load EXR texture: ", ss)
         }))
       }
     }
-    async function rn(NN) {
-      const nN = new DataView(NN),
-        eN = {
+    async function Pw(ss) {
+      const ws = new DataView(ss),
+        Gs = {
           value: 0
         },
-        ON = vN(nN, eN);
+        ns = Rs(ws, Gs);
       try {
-        const NN = await Hn(ON, nN, eN, Vn.Float);
-        return Fn(NN, ON, nN, eN), NN.byteArray ? {
-          width: ON.dataWindow.xMax - ON.dataWindow.xMin + 1,
-          height: ON.dataWindow.yMax - ON.dataWindow.yMin + 1,
-          data: new Float32Array(NN.byteArray)
-        } : (tN.c.Error("Failed to decode EXR data: No byte array available."), {
+        const ss = await ow(ns, ws, Gs, Kw.Float);
+        return Zw(ss, ns, ws, Gs), ss.byteArray ? {
+          width: ns.dataWindow.xMax - ns.dataWindow.xMin + 1,
+          height: ns.dataWindow.yMax - ns.dataWindow.yMin + 1,
+          data: new Float32Array(ss.byteArray)
+        } : (us.c.Error("Failed to decode EXR data: No byte array available."), {
           width: 0,
           height: 0,
           data: null
         })
-      } catch (VN) {
-        tN.c.Error("Failed to load EXR data: ", VN)
+      } catch (cs) {
+        us.c.Error("Failed to load EXR data: ", cs)
       }
       return {
         width: 0,
@@ -773,4 +773,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

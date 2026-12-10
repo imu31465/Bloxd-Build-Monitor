@@ -1,27 +1,27 @@
 export const id = 725;
 export const ids = [725];
 export const modules = {
-  68652: (NN, nN, eN) => {
-    function tN(NN, nN, eN, tN, ON, VN, uN) {
-      const KN = nN,
-        HN = tN,
-        FN = eN;
-      NN[FN + 0] = KN[HN + 0], NN[FN + 1] = KN[HN + 1], NN[FN + 2] = KN[HN + 2], NN[FN + 3] = KN[HN + 3], NN[FN + 4] = KN[HN + 4], NN[FN + 5] = KN[HN + 5], NN[FN + 6] = KN[HN + 6], NN[FN + 7] = KN[HN + 7], NN[FN + 8] = KN[HN + 8], NN[FN + 9] = KN[HN + 9], NN[FN + 10] = KN[HN + 10], NN[FN + 11] = KN[HN + 11], NN[FN + 12] = KN[HN + 12] - ON, NN[FN + 13] = KN[HN + 13] - VN, NN[FN + 14] = KN[HN + 14] - uN, NN[FN + 15] = KN[HN + 15]
+  68333: (ss, ws, Gs) => {
+    function us(ss, ws, Gs, us, ns, cs, Es) {
+      const Ks = ws,
+        bs = us,
+        os = Gs;
+      ss[os + 0] = Ks[bs + 0], ss[os + 1] = Ks[bs + 1], ss[os + 2] = Ks[bs + 2], ss[os + 3] = Ks[bs + 3], ss[os + 4] = Ks[bs + 4], ss[os + 5] = Ks[bs + 5], ss[os + 6] = Ks[bs + 6], ss[os + 7] = Ks[bs + 7], ss[os + 8] = Ks[bs + 8], ss[os + 9] = Ks[bs + 9], ss[os + 10] = Ks[bs + 10], ss[os + 11] = Ks[bs + 11], ss[os + 12] = Ks[bs + 12] - ns, ss[os + 13] = Ks[bs + 13] - cs, ss[os + 14] = Ks[bs + 14] - Es, ss[os + 15] = Ks[bs + 15]
     }
 
-    function ON(NN) {
-      return (nN, eN, ON, VN) => {
-        const uN = NN.camera;
-        if (!uN) return void tN(nN, eN, ON, VN, 0, 0, 0);
-        const KN = uN.worldMatrix;
-        tN(nN, eN, ON, VN, KN[12], KN[13], KN[14])
+    function ns(ss) {
+      return (ws, Gs, ns, cs) => {
+        const Es = ss.camera;
+        if (!Es) return void us(ws, Gs, ns, cs, 0, 0, 0);
+        const Ks = Es.worldMatrix;
+        us(ws, Gs, ns, cs, Ks[12], Ks[13], Ks[14])
       }
     }
-    eN.r(nN), eN.d(nN, {
-      makePackMeshWorld: () => ON,
-      packMat4IntoF32WithOffset: () => tN
+    Gs.r(ws), Gs.d(ws, {
+      makePackMeshWorld: () => ns,
+      packMat4IntoF32WithOffset: () => us
     })
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

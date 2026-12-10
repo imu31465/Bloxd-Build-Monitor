@@ -1,225 +1,225 @@
 export const id = 232;
 export const ids = [232];
 export const modules = {
-  45611: (NN, nN, eN) => {
-    eN.d(nN, {
-      b: () => VN,
-      d: () => uN
+  45326: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => cs,
+      g: () => Es
     });
-    var tN = eN(2442);
-    let ON = !1;
+    var us = Gs(2319);
+    let ns = !1;
 
-    function VN() {
-      ON = !0
+    function cs() {
+      ns = !0
     }
 
-    function uN() {
-      ON && (ON = !1, (0, tN.e)())
+    function Es() {
+      ns && (ns = !1, (0, us.e)())
     }
   },
-  45463: (NN, nN, eN) => {
-    eN.d(nN, {
-      B: () => WN,
-      F: () => vN,
-      I: () => oN,
-      M: () => pN,
-      O: () => cN,
-      Q: () => xN,
-      T: () => lN,
-      W: () => CN,
-      e: () => aN,
-      f: () => SN,
-      g: () => GN,
-      h: () => PN,
-      k: () => sN,
-      o: () => bN,
-      s: () => IN,
-      u: () => yN,
-      y: () => DN,
-      z: () => MN
+  45193: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      B: () => Ss,
+      D: () => hs,
+      F: () => ds,
+      J: () => Rs,
+      L: () => Bs,
+      M: () => ts,
+      N: () => es,
+      P: () => as,
+      T: () => Ys,
+      V: () => Ts,
+      c: () => fs,
+      f: () => Vs,
+      h: () => Os,
+      l: () => Ns,
+      o: () => Is,
+      s: () => zs,
+      v: () => Ws,
+      x: () => Hs
     });
-    var tN = eN(1729),
-      ON = eN(27),
-      VN = eN(1531),
-      uN = eN(3970),
-      KN = eN(7235),
-      HN = eN(7204),
-      FN = eN(5923);
-    let fN, rN = !1,
-      dN = !1,
-      LN = !1,
-      BN = !1;
-    const jN = 1300,
-      TN = 3e3;
-    let hN = 0,
-      RN = !1,
-      XN = !1,
-      YN = 0;
-    const gN = 2;
-    let JN = !1,
-      iN = !1;
-    const wN = new Set,
-      ZN = new Set;
+    var us = Gs(1675),
+      ns = Gs(25),
+      cs = Gs(1490),
+      Es = Gs(3853),
+      Ks = Gs(7093),
+      bs = Gs(7058),
+      os = Gs(5776);
+    let Zs, Us = !1,
+      Ps = !1,
+      xs = !1,
+      qs = !1;
+    const ks = 1300,
+      Qs = 3e3;
+    let Ms = 0,
+      ls = !1,
+      Cs = !1,
+      ms = 0;
+    const gs = 2;
+    let rs = !1,
+      Ds = !1;
+    const ys = new Set,
+      Fs = new Set;
 
-    function bN() {
-      return rN
+    function zs() {
+      return Us
     }
 
-    function GN() {
-      return XN
+    function Os() {
+      return Cs
     }
 
-    function sN() {
-      return iN
+    function Is() {
+      return Ds
     }
 
-    function cN() {
-      return (0, VN.A)() && !iN
+    function es() {
+      return (0, cs.y)() && !Ds
     }
 
-    function oN(NN) {
-      let nN = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-      if (NN !== iN) {
-        iN = NN;
-        for (const NN of [...ZN]) NN(iN);
-        nN && lN()
+    function Bs(ss) {
+      let ws = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+      if (ss !== Ds) {
+        Ds = ss;
+        for (const ss of [...Fs]) ss(Ds);
+        ws && Ys()
       }
     }
 
-    function yN(NN) {
-      return ZN.add(NN), () => {
-        ZN.delete(NN)
+    function Hs(ss) {
+      return Fs.add(ss), () => {
+        Fs.delete(ss)
       }
     }
 
-    function CN() {
-      (0, KN.h)(uN.v.Menu, (0, VN.A)() ? 0 : uN.v.Menu)
+    function Ts() {
+      (0, Ks.f)(Es.D.Menu, (0, cs.y)() ? 0 : Es.D.Menu)
     }
 
-    function MN() {
-      XN = !1, YN = 0, CN(), lN()
+    function hs() {
+      Cs = !1, ms = 0, Ts(), Ys()
     }
 
-    function DN(NN) {
-      return wN.add(NN), () => {
-        wN.delete(NN)
+    function Ss(ss) {
+      return ys.add(ss), () => {
+        ys.delete(ss)
       }
     }
 
-    function pN(NN) {
-      dN = !1, NN !== rN && (rN = NN, BN = !1, clearTimeout(fN), LN = !rN && JN, rN ? (RN = !1, XN = !1, YN = 0) : cN() && !JN && (XN = !0), JN = !1, rN && !cN() && mN(), zN(), LN && lN())
+    function ts(ss) {
+      Ps = !1, ss !== Us && (Us = ss, qs = !1, clearTimeout(Zs), xs = !Us && rs, Us ? (ls = !1, Cs = !1, ms = 0) : es() && !rs && (Cs = !0), rs = !1, Us && !es() && As(), is(), xs && Ys())
     }
 
-    function vN(NN) {
-      NN !== RN && (RN = NN, NN || lN())
+    function Rs(ss) {
+      ss !== ls && (ls = ss, ss || Ys())
     }
 
-    function IN() {
-      dN = !1, BN || !0 !== (0, FN.h)() || (BN = !0, clearTimeout(fN), fN = setTimeout(kN, jN))
+    function Ws() {
+      Ps = !1, qs || !0 !== (0, os.e)() || (qs = !0, clearTimeout(Zs), Zs = setTimeout(Ls, ks))
     }
 
-    function SN() {
-      return (!dN || performance.now() - hN > TN) && (dN = (0, HN.K)().lockPointer(), hN = performance.now()), dN
+    function Vs() {
+      return (!Ps || performance.now() - Ms > Qs) && (Ps = (0, bs.N)().lockPointer(), Ms = performance.now()), Ps
     }
 
-    function kN() {
-      UN() && QN() && SN()
+    function Ls() {
+      ps() && vs() && Vs()
     }
 
-    function UN() {
-      return cN() && !rN && !RN && !(0, tN.g)()
+    function ps() {
+      return es() && !Us && !ls && !(0, us.n)()
     }
 
-    function QN() {
-      return LN && (!navigator.userAgent.includes("Firefox/") || Boolean(document.fullscreenElement)) || (0, FN.b)()
+    function vs() {
+      return xs && (!navigator.userAgent.includes("Firefox/") || Boolean(document.fullscreenElement)) || (0, os.b)()
     }
 
-    function lN() {
-      cN() ? UN() && !XN && QN() && SN() : rN && !JN && mN()
+    function Ys() {
+      es() ? ps() && !Cs && vs() && Vs() : Us && !rs && As()
     }
 
-    function xN() {
-      XN ? (0, FN.f)() ? EN() : YN = gN : lN()
+    function as() {
+      Cs ? (0, os.d)() ? Xs() : ms = gs : Ys()
     }
 
-    function aN() {
-      YN > 0 && 0 === --YN && EN()
+    function fs() {
+      ms > 0 && 0 === --ms && Xs()
     }
 
-    function PN() {
-      YN = 0
+    function Ns() {
+      ms = 0
     }
 
-    function EN() {
-      UN() && !0 === (0, FN.h)() && SN()
+    function Xs() {
+      ps() && !0 === (0, os.e)() && Vs()
     }
 
-    function mN() {
-      JN = !0, (0, HN.K)().unlockPointer()
+    function As() {
+      rs = !0, (0, bs.N)().unlockPointer()
     }
 
-    function WN() {
-      dN = !1, LN = !1, BN = !1, clearTimeout(fN), RN = !1, XN = !1, YN = 0, JN = !1;
-      const NN = rN;
-      rN = !1, NN && zN()
+    function ds() {
+      Ps = !1, xs = !1, qs = !1, clearTimeout(Zs), ls = !1, Cs = !1, ms = 0, rs = !1;
+      const ss = Us;
+      Us = !1, ss && is()
     }
 
-    function zN() {
-      for (const NN of [...wN]) NN(rN);
-      ON.k.dr("pointerLockUpdate", rN)
+    function is() {
+      for (const ss of [...ys]) ss(Us);
+      ns.j.bo("pointerLockUpdate", Us)
     }
   },
-  44303: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => dN,
-      f: () => KN,
-      g: () => rN,
-      h: () => FN,
-      j: () => uN,
-      k: () => fN,
-      l: () => HN
+  44022: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => Ps,
+      f: () => Ks,
+      h: () => Us,
+      k: () => os,
+      m: () => Es,
+      n: () => Zs,
+      r: () => bs
     });
-    let tN = null,
-      ON = null,
-      VN = null;
+    let us = null,
+      ns = null,
+      cs = null;
 
-    function uN(NN) {
-      tN = NN
+    function Es(ss) {
+      us = ss
     }
 
-    function KN() {
-      return tN
+    function Ks() {
+      return us
     }
 
-    function HN(NN) {
-      ON = NN
+    function bs(ss) {
+      ns = ss
     }
 
-    function FN() {
-      return ON
+    function os() {
+      return ns
     }
 
-    function fN(NN) {
-      VN = NN
+    function Zs(ss) {
+      cs = ss
     }
 
-    function rN() {
-      return VN
+    function Us() {
+      return cs
     }
 
-    function dN() {
-      var NN, nN;
-      return !0 === (null === (NN = ON) || void 0 === NN || null === (nN = NN.currentViewer) || void 0 === nN ? void 0 : nN.inPlayback)
+    function Ps() {
+      var ss, ws;
+      return !0 === (null === (ss = ns) || void 0 === ss || null === (ws = ss.currentViewer) || void 0 === ws ? void 0 : ws.inPlayback)
     }
   },
-  45607: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => uN,
-      f: () => VN,
-      j: () => KN
+  45324: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => Es,
+      f: () => cs,
+      i: () => Ks
     });
-    var tN = eN(45324),
-      ON = eN(40084);
+    var us = Gs(45087),
+      ns = Gs(39956);
     new Set(Object.keys({
       glCalls: !0,
       glDraws: !0,
@@ -235,502 +235,502 @@ export const modules = {
       glTextureBinds: !0
     }));
 
-    function VN(NN) {
-      if (NN.queries.drawCensus() < tN.Bb.BYTES) return null;
-      const nN = NN.memoryData(NN.scratch(), tN.Bb.BYTES, 4, "the draw census");
-      return null === nN ? null : {
-        terrainOpaque: tN.Bb.terrainOpaque(nN, 0),
-        terrainTransparent: tN.Bb.terrainTransparent(nN, 0),
-        terrainPack: tN.Bb.terrainPack(nN, 0),
-        earthSky: tN.Bb.earthSky(nN, 0),
-        skyMeshes: tN.Bb.skyMeshes(nN, 0),
-        regular: tN.Bb.regular(nN, 0),
-        thin: tN.Bb.thin(nN, 0),
-        line: tN.Bb.line(nN, 0),
-        text: tN.Bb.text(nN, 0),
-        particles: tN.Bb.particles(nN, 0),
-        terrainParts: tN.Bb.terrainParts(nN, 0),
-        terrainCompiling: tN.Bb.terrainCompiling(nN, 0),
-        ringCopiesMax: tN.Bb.ringCopiesMax(nN, 0),
-        ringBusyWrites: tN.Bb.ringBusyWrites(nN, 0),
-        glCalls: tN.Bb.glCalls(nN, 0),
-        glDraws: tN.Bb.glDraws(nN, 0),
-        glBufferBinds: tN.Bb.glBufferBinds(nN, 0),
-        glRangeBinds: tN.Bb.glRangeBinds(nN, 0),
-        glAttributes: tN.Bb.glAttributes(nN, 0),
-        glUniforms: tN.Bb.glUniforms(nN, 0),
-        glBufferWrites: tN.Bb.glBufferWrites(nN, 0),
-        glBufferBytes: tN.Bb.glBufferBytes(nN, 0),
-        glTextureUploads: tN.Bb.glTextureUploads(nN, 0),
-        glTextureBytes: tN.Bb.glTextureBytes(nN, 0),
-        glPrograms: tN.Bb.glPrograms(nN, 0),
-        glTextureBinds: tN.Bb.glTextureBinds(nN, 0)
+    function cs(ss) {
+      if (ss.queries.drawCensus() < us.Db.BYTES) return null;
+      const ws = ss.memoryData(ss.scratch(), us.Db.BYTES, 4, "the draw census");
+      return null === ws ? null : {
+        terrainOpaque: us.Db.terrainOpaque(ws, 0),
+        terrainTransparent: us.Db.terrainTransparent(ws, 0),
+        terrainPack: us.Db.terrainPack(ws, 0),
+        earthSky: us.Db.earthSky(ws, 0),
+        skyMeshes: us.Db.skyMeshes(ws, 0),
+        regular: us.Db.regular(ws, 0),
+        thin: us.Db.thin(ws, 0),
+        line: us.Db.line(ws, 0),
+        text: us.Db.text(ws, 0),
+        particles: us.Db.particles(ws, 0),
+        terrainParts: us.Db.terrainParts(ws, 0),
+        terrainCompiling: us.Db.terrainCompiling(ws, 0),
+        ringCopiesMax: us.Db.ringCopiesMax(ws, 0),
+        ringBusyWrites: us.Db.ringBusyWrites(ws, 0),
+        glCalls: us.Db.glCalls(ws, 0),
+        glDraws: us.Db.glDraws(ws, 0),
+        glBufferBinds: us.Db.glBufferBinds(ws, 0),
+        glRangeBinds: us.Db.glRangeBinds(ws, 0),
+        glAttributes: us.Db.glAttributes(ws, 0),
+        glUniforms: us.Db.glUniforms(ws, 0),
+        glBufferWrites: us.Db.glBufferWrites(ws, 0),
+        glBufferBytes: us.Db.glBufferBytes(ws, 0),
+        glTextureUploads: us.Db.glTextureUploads(ws, 0),
+        glTextureBytes: us.Db.glTextureBytes(ws, 0),
+        glPrograms: us.Db.glPrograms(ws, 0),
+        glTextureBinds: us.Db.glTextureBinds(ws, 0)
       }
     }
 
-    function uN(NN) {
+    function Es(ss) {
       const {
-        terrainOpaque: nN,
-        terrainTransparent: eN,
-        earthSky: tN,
-        skyMeshes: ON,
-        regular: VN,
-        thin: uN,
-        line: KN,
-        text: HN,
-        particles: FN
-      } = NN;
-      return nN + eN + tN + ON + VN + uN + KN + HN + FN
+        terrainOpaque: ws,
+        terrainTransparent: Gs,
+        earthSky: us,
+        skyMeshes: ns,
+        regular: cs,
+        thin: Es,
+        line: Ks,
+        text: bs,
+        particles: os
+      } = ss;
+      return ws + Gs + us + ns + cs + Es + Ks + bs + os
     }
 
-    function KN() {
-      const NN = (0, ON.i)();
-      return !0 === (null === NN || void 0 === NN ? void 0 : NN.isCoreRunning) ? function(NN) {
-        const nN = VN(NN);
-        if (null === nN) return [];
+    function Ks() {
+      const ss = (0, ns.h)();
+      return !0 === (null === ss || void 0 === ss ? void 0 : ss.isCoreRunning) ? function(ss) {
+        const ws = cs(ss);
+        if (null === ws) return [];
         const {
-          terrainOpaque: eN,
-          terrainTransparent: tN,
-          terrainPack: ON,
-          earthSky: KN,
-          skyMeshes: HN,
-          regular: FN,
-          thin: fN,
-          line: rN,
-          text: dN,
-          particles: LN
-        } = nN;
+          terrainOpaque: Gs,
+          terrainTransparent: us,
+          terrainPack: ns,
+          earthSky: Ks,
+          skyMeshes: bs,
+          regular: os,
+          thin: Zs,
+          line: Us,
+          text: Ps,
+          particles: xs
+        } = ws;
         return [{
           label: "Drawn",
-          value: `${uN(nN)}`
+          value: `${Es(ws)}`
         }, {
           label: "Terrain",
-          value: `${eN} opaque / ${tN} transparent (${ON} shader pack)`
+          value: `${Gs} opaque / ${us} transparent (${ns} shader pack)`
         }, {
           label: "Meshes / Thin bases",
-          value: `${FN} / ${fN}`
+          value: `${os} / ${Zs}`
         }, {
           label: "Text / Lines",
-          value: `${dN} / ${rN}`
+          value: `${Ps} / ${Us}`
         }, {
           label: "Sky / Particles",
-          value: `${KN+HN} / ${LN}`
+          value: `${Ks+bs} / ${xs}`
         }]
-      }(NN.api) : []
+      }(ss.api) : []
     }
   },
-  45590: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => jN,
-      d: () => LN,
-      h: () => BN
+  45306: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => ks,
+      e: () => xs,
+      h: () => qs
     });
-    var tN = eN(2450),
-      ON = eN(11511),
-      VN = eN(1534),
-      uN = eN(40084),
-      KN = eN(45358),
-      HN = eN(45365),
-      FN = eN(45381);
-    const fN = new VN.d;
-    let rN = !1;
+    var us = Gs(2323),
+      ns = Gs(11249),
+      cs = Gs(1496),
+      Es = Gs(39956),
+      Ks = Gs(45108),
+      bs = Gs(45112),
+      os = Gs(45123);
+    const Zs = new cs.c;
+    let Us = !1;
 
-    function dN(NN) {
-      const nN = (0, uN.i)();
-      return null !== nN && +NN === nN.api.localId
+    function Ps(ss) {
+      const ws = (0, Es.h)();
+      return null !== ws && +ss === ws.api.localId
     }
 
-    function LN() {
-      rN || (rN = !0, (0, FN.l)(KN.o, (NN => {
-        var nN, eN;
-        const tN = (0, HN.e)(KN.o, NN);
-        if (!(0, HN.c)(tN)) return;
-        const VN = tN;
-        (0, ON.b)(VN.Ge, dN) && BN(VN.se, {
-          icon: VN.oe,
-          level: VN.Ce,
-          displayName: null !== (nN = VN.ce) && void 0 !== nN ? nN : null,
-          durationMs: null !== (eN = VN.ye) && void 0 !== eN ? eN : null
+    function xs() {
+      Us || (Us = !0, (0, os.o)(Ks.o, (ss => {
+        var ws, Gs;
+        const us = (0, bs.f)(Ks.o, ss);
+        if (!(0, bs.c)(us)) return;
+        const cs = us;
+        (0, ns.c)(cs.zG, Ps) && qs(cs.OG, {
+          icon: cs.eG,
+          level: cs.TG,
+          displayName: null !== (ws = cs.IG) && void 0 !== ws ? ws : null,
+          durationMs: null !== (Gs = cs.HG) && void 0 !== Gs ? Gs : null
         })
-      })), (0, FN.l)(KN.S, (NN => {
-        const nN = (0, HN.e)(KN.S, NN);
-        if (!(0, HN.c)(nN)) return;
-        const eN = nN;
-        (0, ON.b)(eN.Ge, dN) && tN.d.remove(eN.se)
-      })), (0, FN.f)((() => {
-        tN.d.clear()
-      })), (0, ON.h)((() => {
-        tN.d.clear()
+      })), (0, os.o)(Ks.N, (ss => {
+        const ws = (0, bs.f)(Ks.N, ss);
+        if (!(0, bs.c)(ws)) return;
+        const Gs = ws;
+        (0, ns.c)(Gs.zG, Ps) && us.d.remove(Gs.OG)
+      })), (0, os.i)((() => {
+        us.d.clear()
+      })), (0, ns.h)((() => {
+        us.d.clear()
       })))
     }
 
-    function BN(NN, nN) {
-      tN.d.update(NN, nN), fN.forEach((nN => {
-        nN(NN)
+    function qs(ss, ws) {
+      us.d.update(ss, ws), Zs.forEach((ws => {
+        ws(ss)
       }))
     }
-    const jN = {
+    const ks = {
       localEffectUpdated: {
-        watch: NN => fN.add(NN)
+        watch: ss => Zs.add(ss)
       }
     }
   },
-  45595: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => fN
+  45311: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => Zs
     });
-    var tN = eN(7217),
-      ON = eN(7215),
-      VN = eN(45371),
-      uN = eN(45381);
-    const KN = new Set(tN.K),
-      HN = tN.K.map((NN => (new TextEncoder).encode(NN))),
-      FN = new Map;
+    var us = Gs(7080),
+      ns = Gs(7073),
+      cs = Gs(45114),
+      Es = Gs(45123);
+    const Ks = new Set(us.O),
+      bs = us.O.map((ss => (new TextEncoder).encode(ss))),
+      os = new Map;
 
-    function fN(NN, nN) {
-      var eN;
-      return null === (eN = FN.get(NN)) || void 0 === eN ? void 0 : eN[nN]
-    }(0, uN.l)(tN.uc.NewOtherEntitySettings, (NN => {
-      NN.payloadKind === ON.kc.Msgpack && HN.some((nN => function(NN, nN) {
-        const eN = nN[0];
-        for (let tN = NN.indexOf(eN); - 1 !== tN && tN + nN.length <= NN.length; tN = NN.indexOf(eN, tN + 1)) {
-          let eN = 1;
-          for (; eN < nN.length && NN[tN + eN] === nN[eN];) eN++;
-          if (eN === nN.length) return !0
+    function Zs(ss, ws) {
+      var Gs;
+      return null === (Gs = os.get(ss)) || void 0 === Gs ? void 0 : Gs[ws]
+    }(0, Es.o)(us.cc.NewOtherEntitySettings, (ss => {
+      ss.payloadKind === ns.yc.Msgpack && bs.some((ws => function(ss, ws) {
+        const Gs = ws[0];
+        for (let us = ss.indexOf(Gs); - 1 !== us && us + ws.length <= ss.length; us = ss.indexOf(Gs, us + 1)) {
+          let Gs = 1;
+          for (; Gs < ws.length && ss[us + Gs] === ws[Gs];) Gs++;
+          if (Gs === ws.length) return !0
         }
         return !1
-      }(NN.payload, nN))) && function(NN) {
-        if (null === NN || "object" !== typeof NN || null === NN.settings || "object" !== typeof NN.settings) return;
-        const nN = String(NN.eId),
-          eN = NN.settings;
-        let tN = FN.get(nN);
-        for (const ON in eN) {
-          if (!KN.has(ON)) continue;
-          const NN = eN[ON];
-          null === NN || void 0 === NN ? tN && delete tN[ON] : (tN ??= {}, tN[ON] = NN)
+      }(ss.payload, ws))) && function(ss) {
+        if (null === ss || "object" !== typeof ss || null === ss.settings || "object" !== typeof ss.settings) return;
+        const ws = String(ss.eId),
+          Gs = ss.settings;
+        let us = os.get(ws);
+        for (const ns in Gs) {
+          if (!Ks.has(ns)) continue;
+          const ss = Gs[ns];
+          null === ss || void 0 === ss ? us && delete us[ns] : (us ??= {}, us[ns] = ss)
         }
-        tN && FN.set(nN, tN)
-      }((0, VN.c)(NN.payload))
-    })), (0, uN.f)((() => {
-      FN.clear()
+        us && os.set(ws, us)
+      }((0, cs.c)(ss.payload))
+    })), (0, Es.i)((() => {
+      os.clear()
     }))
   },
-  45584: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => LN,
-      f: () => FN,
-      i: () => rN
+  45299: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => xs,
+      d: () => os,
+      e: () => Us
     });
-    var tN = eN(43352),
-      ON = eN(2435),
-      VN = eN(1534),
-      uN = eN(45358),
-      KN = eN(45365),
-      HN = eN(45381);
-    const FN = new tN.e;
-    let fN = {};
+    var us = Gs(43068),
+      ns = Gs(2314),
+      cs = Gs(1496),
+      Es = Gs(45108),
+      Ks = Gs(45112),
+      bs = Gs(45123);
+    const os = new us.b;
+    let Zs = {};
 
-    function rN(NN) {
-      return fN[NN]
+    function Us(ss) {
+      return Zs[ss]
     }
-    const dN = new VN.d;
+    const Ps = new cs.c;
 
-    function LN(NN) {
-      return dN.add(NN)
+    function xs(ss) {
+      return Ps.add(ss)
     }
 
-    function BN(NN) {
-      dN.callEach(NN, "a roster listener")
-    }(0, HN.l)(uN.W, (NN => {
-      const nN = (0, KN.e)(uN.W, NN);
-      if (void 0 === nN) return;
-      const eN = nN.WV.some((NN => {
+    function qs(ss) {
+      Ps.callEach(ss, "a roster listener")
+    }(0, bs.o)(Es.V, (ss => {
+      const ws = (0, Ks.f)(Es.V, ss);
+      if (void 0 === ws) return;
+      const Gs = ws.dc.some((ss => {
           let {
-            zV: nN,
-            qV: eN
-          } = NN;
-          return null !== eN && FN.has(nN) && FN.getName(nN) !== eN
+            sE: ws,
+            wE: Gs
+          } = ss;
+          return null !== Gs && os.has(ws) && os.getName(ws) !== Gs
         })),
         {
-          added: tN,
-          removed: VN,
-          settingChanges: HN
-        } = FN.apply(nN),
-        fN = new Set;
-      for (const ON of HN)
-        for (const NN in ON.settings) fN.add(NN);
-      const rN = eN || tN.length > 0 || VN.length > 0;
-      (rN || fN.has("hideNameSeed")) && function() {
-        const NN = new Map;
-        for (const nN of FN.ids()) {
-          const eN = FN.getName(nN),
-            tN = FN.getSetting(nN, "hideNameSeed");
-          void 0 !== eN && void 0 !== tN && null !== tN && NN.set(eN, tN)
+          added: us,
+          removed: cs,
+          settingChanges: bs
+        } = os.apply(ws),
+        Zs = new Set;
+      for (const ns of bs)
+        for (const ss in ns.settings) Zs.add(ss);
+      const Us = Gs || us.length > 0 || cs.length > 0;
+      (Us || Zs.has("hideNameSeed")) && function() {
+        const ss = new Map;
+        for (const ws of os.ids()) {
+          const Gs = os.getName(ws),
+            us = os.getSetting(ws, "hideNameSeed");
+          void 0 !== Gs && void 0 !== us && null !== us && ss.set(Gs, us)
         }
-        ON.d.replaceAll(NN)
-      }(), BN({
+        ns.b.replaceAll(ss)
+      }(), qs({
         kind: "roster",
-        members: rN,
-        settings: fN
+        members: Us,
+        settings: Zs
       })
-    })), (0, HN.l)(uN.P, (NN => {
-      const nN = (0, KN.e)(uN.P, NN);
-      if (void 0 !== nN) {
+    })), (0, bs.o)(Es.M, (ss => {
+      const ws = (0, Ks.f)(Es.M, ss);
+      if (void 0 !== ws) {
         for (const {
-            nO: NN,
-            eO: eN,
-            tO: tN
+            Yu: ss,
+            au: Gs,
+            fu: us
           }
-          of nN) fN[NN] = {
-          ...fN[NN],
-          [eN]: tN
+          of ws) Zs[ss] = {
+          ...Zs[ss],
+          [Gs]: us
         };
-        BN({
+        qs({
           kind: "cosmetics",
-          updates: nN
+          updates: ws
         })
       }
-    })), (0, HN.f)((() => {
-      FN.clear(), fN = {}, ON.d.clear(), BN({
+    })), (0, bs.i)((() => {
+      os.clear(), Zs = {}, ns.b.clear(), qs({
         kind: "reset",
         resume: !1
       })
-    })), (0, HN.h)((() => {
-      FN.clear(), BN({
+    })), (0, bs.l)((() => {
+      os.clear(), qs({
         kind: "reset",
         resume: !0
       })
     }))
   },
-  45599: (NN, nN, eN) => {
-    eN.d(nN, {
-      b: () => GN,
-      d: () => TN,
-      f: () => yN,
-      h: () => CN
+  45316: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => Os,
+      f: () => Qs,
+      h: () => Hs,
+      k: () => Ts
     });
-    var tN = eN(1496),
-      ON = eN(738),
-      VN = eN(125),
-      uN = eN(7217),
-      KN = eN(45324),
-      HN = eN(45351),
-      FN = eN(40084),
-      fN = eN(45595),
-      rN = eN(45584),
-      dN = eN(45365),
-      LN = eN(45381);
+    var us = Gs(1454),
+      ns = Gs(683),
+      cs = Gs(100),
+      Es = Gs(7080),
+      Ks = Gs(45087),
+      bs = Gs(45104),
+      os = Gs(39956),
+      Zs = Gs(45311),
+      Us = Gs(45299),
+      Ps = Gs(45112),
+      xs = Gs(45123);
 
-    function BN(NN) {
+    function qs(ss) {
       let {
-        deadEId: nN,
-        killerEId: eN,
-        killerLifeformType: tN,
-        withItem: ON,
-        killstreak: VN
-      } = NN;
+        deadEId: ws,
+        killerEId: Gs,
+        killerLifeformType: us,
+        withItem: ns,
+        killstreak: cs
+      } = ss;
       return {
-        killer: YN({
-          eId: eN,
-          lifeformType: tN
+        killer: ms({
+          eId: Gs,
+          lifeformType: us
         }),
-        victim: YN({
-          eId: nN
+        victim: ms({
+          eId: ws
         }),
-        withItem: ON,
-        killstreak: VN
+        withItem: ns,
+        killstreak: cs
       }
     }
 
-    function jN(NN) {
+    function ks(ss) {
       let {
-        killer: nN,
-        victim: eN,
-        withItem: tN
-      } = NN;
+        killer: ws,
+        victim: Gs,
+        withItem: us
+      } = ss;
       return {
-        killer: YN(nN),
-        victim: YN(eN),
-        withItem: tN,
+        killer: ms(ws),
+        victim: ms(Gs),
+        withItem: us,
         killstreak: 0
       }
     }
 
-    function TN(NN) {
-      wN && bN((() => "killed" === NN.kind ? BN(NN.body) : jN(NN.body)))
+    function Qs(ss) {
+      ys && zs((() => "killed" === ss.kind ? qs(ss.body) : ks(ss.body)))
     }
-    const hN = "#2727f1",
-      RN = "#912c2c";
+    const Ms = "#2727f1",
+      ls = "#912c2c";
 
-    function XN(NN, nN) {
-      var eN;
-      return rN.f.has(NN) ? null === (eN = rN.f.getSettings(NN)) || void 0 === eN ? void 0 : eN[nN] : (0, fN.c)(NN, nN)
+    function Cs(ss, ws) {
+      var Gs;
+      return Us.d.has(ss) ? null === (Gs = Us.d.getSettings(ss)) || void 0 === Gs ? void 0 : Gs[ws] : (0, Zs.e)(ss, ws)
     }
 
-    function YN(NN) {
-      var nN, eN, uN, KN, fN;
+    function ms(ss) {
+      var ws, Gs, Es, Ks, Zs;
       let {
-        eId: dN,
-        name: LN,
-        colour: BN,
-        lifeformType: jN
-      } = NN;
-      if (void 0 === dN || null === dN || "" === dN) {
-        const NN = LN || null;
+        eId: Ps,
+        name: xs,
+        colour: qs,
+        lifeformType: ks
+      } = ss;
+      if (void 0 === Ps || null === Ps || "" === Ps) {
+        const ss = xs || null;
         return {
           id: null,
-          shownName: NN,
-          lifeformType: null === NN && null !== jN && void 0 !== jN ? jN : null,
-          colour: BN || null,
+          shownName: ss,
+          lifeformType: null === ss && null !== ks && void 0 !== ks ? ks : null,
+          colour: qs || null,
           local: !1,
           realName: null
         }
       }
-      const TN = String(dN),
-        YN = null === (nN = (0, FN.i)()) || void 0 === nN ? void 0 : nN.api,
-        gN = void 0 !== YN && String(YN.localId) === TN,
-        JN = null !== (eN = rN.f.getName(TN)) && void 0 !== eN ? eN : null,
-        iN = null !== (uN = XN(TN, "hideNameSeed")) && void 0 !== uN ? uN : null;
-      let wN = null === JN ? null : (0, tN.b)(JN, !VN.featureFlags.canSeeRealPlayerNames, iN) || null,
-        ZN = null;
-      if (null === wN && void 0 !== YN) {
-        const NN = YN.getEntityType(TN);
-        "Player" !== NN && (wN = (0, HN.j)(YN, +TN) || null), ZN = ON.l.includes(NN) ? NN : null
+      const Qs = String(Ps),
+        ms = null === (ws = (0, os.h)()) || void 0 === ws ? void 0 : ws.api,
+        gs = void 0 !== ms && String(ms.localId) === Qs,
+        rs = null !== (Gs = Us.d.getName(Qs)) && void 0 !== Gs ? Gs : null,
+        Ds = null !== (Es = Cs(Qs, "hideNameSeed")) && void 0 !== Es ? Es : null;
+      let ys = null === rs ? null : (0, us.c)(rs, !cs.featureFlags.canSeeRealPlayerNames, Ds) || null,
+        Fs = null;
+      if (null === ys && void 0 !== ms) {
+        const ss = ms.getEntityType(Qs);
+        "Player" !== ss && (ys = (0, bs.g)(ms, +Qs) || null), Fs = ns.h.includes(ss) ? ss : null
       }
       return {
-        id: TN,
-        shownName: wN,
-        lifeformType: null === wN && null !== (KN = null !== (fN = ZN) && void 0 !== fN ? fN : jN) && void 0 !== KN ? KN : null,
-        colour: BN || XN(TN, "killfeedColour") || (gN ? hN : RN),
-        local: gN,
-        realName: JN
+        id: Qs,
+        shownName: ys,
+        lifeformType: null === ys && null !== (Ks = null !== (Zs = Fs) && void 0 !== Zs ? Zs : ks) && void 0 !== Ks ? Ks : null,
+        colour: qs || Cs(Qs, "killfeedColour") || (gs ? Ms : ls),
+        local: gs,
+        realName: rs
       }
     }
-    const gN = 32;
-    let JN = [],
-      iN = null,
-      wN = !1,
-      ZN = !1;
+    const gs = 32;
+    let rs = [],
+      Ds = null,
+      ys = !1,
+      Fs = !1;
 
-    function bN(NN) {
-      null === iN ? (JN.length === gN && JN.shift(), JN.push(NN)) : iN(NN())
+    function zs(ss) {
+      null === Ds ? (rs.length === gs && rs.shift(), rs.push(ss)) : Ds(ss())
     }
 
-    function GN() {
-      ZN || (ZN = !0, (0, LN.l)(uN.uc.PlayerKilled, (NN => {
-        const nN = (0, dN.g)(NN);
-        (0, dN.c)(nN) && bN((() => BN(nN)))
-      })), (0, LN.l)(uN.uc.CustomKillfeed, (NN => {
-        const nN = (0, dN.g)(NN);
-        (0, dN.c)(nN) && (0, dN.c)(nN.killer) && (0, dN.c)(nN.victim) && bN((() => jN(nN)))
-      })), (0, LN.f)((() => {
-        JN = []
+    function Os() {
+      Fs || (Fs = !0, (0, xs.o)(Es.cc.PlayerKilled, (ss => {
+        const ws = (0, Ps.i)(ss);
+        (0, Ps.c)(ws) && zs((() => qs(ws)))
+      })), (0, xs.o)(Es.cc.CustomKillfeed, (ss => {
+        const ws = (0, Ps.i)(ss);
+        (0, Ps.c)(ws) && (0, Ps.c)(ws.killer) && (0, Ps.c)(ws.victim) && zs((() => ks(ws)))
+      })), (0, xs.i)((() => {
+        rs = []
       })))
     }
-    const sN = Object.freeze([0, 0, 0]),
-      cN = [0, 0, 0],
-      oN = [0, 0, 0],
-      yN = {
+    const Is = Object.freeze([0, 0, 0]),
+      es = [0, 0, 0],
+      Bs = [0, 0, 0],
+      Hs = {
         kill: {
-          watch(NN) {
-            if (wN = !0, 0 === JN.length) return iN = NN, () => {
-              wN = !1, iN = null
+          watch(ss) {
+            if (ys = !0, 0 === rs.length) return Ds = ss, () => {
+              ys = !1, Ds = null
             };
-            const nN = setTimeout((() => {
-              const nN = JN;
-              JN = [], iN = NN;
-              for (const tN of nN) try {
-                NN(tN())
-              } catch (eN) {
-                console.error("[bloxd-wasm-client] a kept kill couldn't be handed on", eN)
+            const ws = setTimeout((() => {
+              const ws = rs;
+              rs = [], Ds = ss;
+              for (const us of ws) try {
+                ss(us())
+              } catch (Gs) {
+                console.error("[bloxd-wasm-client] a kept kill couldn't be handed on", Gs)
               }
             }), 0);
             return () => {
-              clearTimeout(nN), wN = !1, iN = null
+              clearTimeout(ws), ys = !1, Ds = null
             }
           }
         }
       },
-      CN = {
+      Ts = {
         localPos() {
-          const NN = (0, FN.i)();
-          if (null === NN) return sN;
-          const nN = NN.api.apiView;
-          for (let eN = 0; eN < 3; eN++) cN[eN] = KN.v.localPos(nN, 0, eN);
-          return cN
+          const ss = (0, os.h)();
+          if (null === ss) return Is;
+          const ws = ss.api.apiView;
+          for (let Gs = 0; Gs < 3; Gs++) es[Gs] = Ks.v.localPos(ws, 0, Gs);
+          return es
         },
         targetedBlockPos() {
-          const NN = (0, FN.i)();
-          if (null === NN || KN.v.targetBlockId(NN.api.apiView, 0) === KN.hd) return null;
-          for (let nN = 0; nN < 3; nN++) oN[nN] = KN.v.targetBlock(NN.api.apiView, 0, nN);
-          return oN
+          const ss = (0, os.h)();
+          if (null === ss || Ks.v.targetBlockId(ss.api.apiView, 0) === Ks.Sc) return null;
+          for (let ws = 0; ws < 3; ws++) Bs[ws] = Ks.v.targetBlock(ss.api.apiView, 0, ws);
+          return Bs
         }
       }
   },
-  45351: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => FN,
-      f: () => HN,
-      j: () => KN
+  45104: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => os,
+      f: () => bs,
+      g: () => Ks
     });
-    var tN = eN(1496),
-      ON = eN(45324);
-    const VN = new TextDecoder,
-      uN = new TextEncoder;
+    var us = Gs(1454),
+      ns = Gs(45087);
+    const cs = new TextDecoder,
+      Es = new TextEncoder;
 
-    function KN(NN, nN) {
-      const eN = NN.queries.entityName(nN);
-      if (eN === ON.Lc) return;
-      const uN = NN.memoryData(NN.scratch(), 4 + eN, 4, "entity_name's answer");
-      if (!uN) return;
-      const KN = uN.getUint32(0, !0),
-        HN = VN.decode(new Uint8Array(uN.buffer, uN.byteOffset + 4, eN));
-      return (0, tN.b)(HN, !1, KN === ON.de ? null : KN)
+    function Ks(ss, ws) {
+      const Gs = ss.queries.entityName(ws);
+      if (Gs === ns.Dc) return;
+      const Es = ss.memoryData(ss.scratch(), 4 + Gs, 4, "entity_name's answer");
+      if (!Es) return;
+      const Ks = Es.getUint32(0, !0),
+        bs = cs.decode(new Uint8Array(Es.buffer, Es.byteOffset + 4, Gs));
+      return (0, us.c)(bs, !1, Ks === ns.Ud ? null : Ks)
     }
 
-    function HN(NN, nN, eN) {
-      const tN = uN.encode(eN);
-      if (tN.length > ON.Fb) return !1;
-      const VN = NN.memoryView(Uint8Array, NN.scratch(), tN.length, "has_effect's name");
-      return !!VN && (VN.set(tN), 1 === NN.queries.hasEffect(nN, tN.length))
+    function bs(ss, ws, Gs) {
+      const us = Es.encode(Gs);
+      if (us.length > ns.Eb) return !1;
+      const cs = ss.memoryView(Uint8Array, ss.scratch(), us.length, "has_effect's name");
+      return !!cs && (cs.set(us), 1 === ss.queries.hasEffect(ws, us.length))
     }
 
-    function FN(NN, nN, eN, tN) {
-      const uN = NN.queries.blockData(nN, eN, tN);
-      if (uN === ON.Lc) return;
-      const KN = NN.memoryView(Uint8Array, NN.scratch(), uN, "block_data's answer");
-      return KN ? JSON.parse(VN.decode(KN)) : void 0
+    function os(ss, ws, Gs, us) {
+      const Es = ss.queries.blockData(ws, Gs, us);
+      if (Es === ns.Dc) return;
+      const Ks = ss.memoryView(Uint8Array, ss.scratch(), Es, "block_data's answer");
+      return Ks ? JSON.parse(cs.decode(Ks)) : void 0
     }
   },
-  45335: (NN, nN, eN) => {
-    eN.d(nN, {
-      A: () => GN,
-      B: () => ZN,
-      D: () => iN,
-      E: () => cN,
-      I: () => YN,
-      L: () => gN,
-      M: () => TN,
-      Q: () => bN,
-      U: () => yN,
-      Y: () => BN,
-      ab: () => pN,
-      bb: () => RN,
-      c: () => ON,
-      f: () => MN,
-      fb: () => hN,
-      g: () => CN,
-      h: () => oN,
-      ib: () => XN,
-      l: () => LN,
-      mb: () => JN,
-      p: () => jN,
-      t: () => sN,
-      w: () => wN,
-      x: () => DN
+  45094: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      A: () => Ds,
+      B: () => es,
+      C: () => ms,
+      D: () => gs,
+      G: () => Qs,
+      K: () => zs,
+      M: () => Hs,
+      Q: () => qs,
+      T: () => ts,
+      X: () => ls,
+      Y: () => Ms,
+      Z: () => Cs,
+      ab: () => rs,
+      c: () => ns,
+      e: () => hs,
+      g: () => Ts,
+      h: () => Bs,
+      i: () => xs,
+      l: () => ks,
+      o: () => Is,
+      s: () => ys,
+      u: () => Ss,
+      x: () => Os,
+      y: () => Fs
     });
-    var tN = eN(3702);
-    const ON = {
+    var us = Gs(3574);
+    const ns = {
       Chat: 49,
       UiRequestResponded: 91,
       CodeCollab: 89,
@@ -761,208 +761,208 @@ export const modules = {
       LobbyManage: 96
     };
 
-    function VN(NN, nN) {
-      return !ArrayBuffer.isView(NN) || NN instanceof DataView ? Array.isArray(NN) ? NN.map((NN => nN(NN))) : NN : Array.from(NN, (NN => nN(NN)))
+    function cs(ss, ws) {
+      return !ArrayBuffer.isView(ss) || ss instanceof DataView ? Array.isArray(ss) ? ss.map((ss => ws(ss))) : ss : Array.from(ss, (ss => ws(ss)))
     }
 
-    function uN(NN) {
-      if ("string" !== typeof NN) return NN;
-      for (let nN = 0; nN < NN.length; nN++) {
-        const eN = NN.charCodeAt(nN);
-        if (eN >= 55296 && eN <= 57343) return HN.decode(KN.encode(NN))
+    function Es(ss) {
+      if ("string" !== typeof ss) return ss;
+      for (let ws = 0; ws < ss.length; ws++) {
+        const Gs = ss.charCodeAt(ws);
+        if (Gs >= 55296 && Gs <= 57343) return bs.decode(Ks.encode(ss))
       }
-      return NN
+      return ss
     }
-    const KN = new TextEncoder,
-      HN = new TextDecoder;
+    const Ks = new TextEncoder,
+      bs = new TextDecoder;
 
-    function FN(NN) {
-      return NN
+    function os(ss) {
+      return ss
     }
-    let fN;
+    let Zs;
 
-    function rN(NN) {
-      return null === NN || "object" !== typeof NN ? NN : [uN(NN.policy), uN(NN.nf)]
-    }
-
-    function dN(NN) {
-      return null === NN || "object" !== typeof NN ? NN : [VN(NN.rO, FN), VN(NN.gF, FN)]
+    function Us(ss) {
+      return null === ss || "object" !== typeof ss ? ss : [Es(ss.policy), Es(ss.Gb)]
     }
 
-    function LN(NN) {
-      return null === (nN = NN) || "object" !== typeof nN ? nN : [uN(nN.tr), uN(nN.Vr)];
-      var nN
+    function Ps(ss) {
+      return null === ss || "object" !== typeof ss ? ss : [cs(ss.un, os), cs(ss.mj, os)]
     }
 
-    function BN(NN) {
-      return null === (nN = NN) || "object" !== typeof nN ? nN : [nN.id, nN.dF];
-      var nN
+    function xs(ss) {
+      return null === (ws = ss) || "object" !== typeof ws ? ws : [Es(ws.Go), Es(ws.uo)];
+      var ws
     }
 
-    function jN(NN) {
-      return null === (nN = NN) || "object" !== typeof nN ? nN : [nN.RO, uN(nN.XO), nN.YO, uN(nN.iO), nN.GO, nN.sO, nN.Zu, uN(nN.bu), uN(nN.Gu)];
-      var nN
+    function qs(ss) {
+      return null === (ws = ss) || "object" !== typeof ws ? ws : [ws.id, ws.Uj];
+      var ws
     }
 
-    function TN(NN) {
-      return null === (nN = NN) || "object" !== typeof nN ? nN : [VN(nN.Wf, FN), nN.zf];
-      var nN
+    function ks(ss) {
+      return null === (ws = ss) || "object" !== typeof ws ? ws : [ws.jn, Es(ws.bn), ws.Zn, Es(ws.xn), ws.Mn, ws.Cn, ws.FE, Es(ws.zE), Es(ws.OE)];
+      var ws
     }
 
-    function hN(NN) {
-      return null === (nN = NN) || "object" !== typeof nN ? nN : [VN(nN.su, (NN => uN(NN))), uN(nN.cu), nN.ou];
-      var nN
+    function Qs(ss) {
+      return null === (ws = ss) || "object" !== typeof ws ? ws : [cs(ws.ab, os), ws.fb];
+      var ws
     }
 
-    function RN(NN) {
-      return null === (nN = NN) || "object" !== typeof nN ? nN : [VN(nN.JF, FN), uN(nN.iF), uN(nN.wF), nN.ZF];
-      var nN
+    function Ms(ss) {
+      return null === (ws = ss) || "object" !== typeof ws ? ws : [cs(ws.IE, (ss => Es(ss))), Es(ws.eE), ws.TE];
+      var ws
     }
 
-    function XN(NN) {
-      return null === (nN = NN) || "object" !== typeof nN ? nN : [uN(nN.eO), uN(nN.tO)];
-      var nN
+    function ls(ss) {
+      return null === (ws = ss) || "object" !== typeof ws ? ws : [cs(ws.gj, os), Es(ws.rj), Es(ws.Dj), ws.yj];
+      var ws
     }
 
-    function YN(NN) {
-      return null === (nN = NN) || "object" !== typeof nN ? nN : [uN(nN.Nr)];
-      var nN
+    function Cs(ss) {
+      return null === (ws = ss) || "object" !== typeof ws ? ws : [Es(ws.au), Es(ws.fu)];
+      var ws
     }
 
-    function gN(NN) {
-      return uN(NN)
+    function ms(ss) {
+      return null === (ws = ss) || "object" !== typeof ws ? ws : [Es(ws.Ab)];
+      var ws
     }
 
-    function JN(NN) {
-      return null === (nN = NN) || "object" !== typeof nN ? nN : [uN(nN.Qf), uN(nN.lf), uN(nN.policy), uN(nN.nf), VN(nN.af, (NN => uN(NN)))];
-      var nN
+    function gs(ss) {
+      return Es(ss)
     }
 
-    function iN(NN) {
-      return rN(NN)
+    function rs(ss) {
+      return null === (ws = ss) || "object" !== typeof ws ? ws : [Es(ws.Rb), Es(ws.Wb), Es(ws.policy), Es(ws.Gb), cs(ws.Vb, (ss => Es(ss)))];
+      var ws
     }
 
-    function wN(NN) {
-      return rN(NN)
+    function Ds(ss) {
+      return Us(ss)
     }
 
-    function ZN(NN) {
-      return null === (nN = NN) || "object" !== typeof nN ? nN : [uN(nN.Ff)];
-      var nN
+    function ys(ss) {
+      return Us(ss)
     }
 
-    function bN(NN) {
-      return NN
+    function Fs(ss) {
+      return null === (ws = ss) || "object" !== typeof ws ? ws : [Es(ws.bb)];
+      var ws
     }
 
-    function GN(NN) {
-      return null === (nN = NN) || "object" !== typeof nN ? nN : [uN(nN.Rf), uN(nN.Xf)];
-      var nN
+    function zs(ss) {
+      return ss
     }
 
-    function sN(NN) {
-      return uN(NN)
+    function Os(ss) {
+      return null === (ws = ss) || "object" !== typeof ws ? ws : [Es(ws.Mb), Es(ws.lb)];
+      var ws
     }
 
-    function cN(NN) {
-      return dN(NN)
+    function Is(ss) {
+      return Es(ss)
     }
 
-    function oN(NN) {
-      return dN(NN)
+    function es(ss) {
+      return Ps(ss)
     }
 
-    function yN(NN) {
-      return null === (nN = NN) || "object" !== typeof nN ? nN : [uN(nN.Uf)];
-      var nN
+    function Bs(ss) {
+      return Ps(ss)
     }
 
-    function CN(NN) {
-      return (fN ??= (0, tN.e)().map((NN => NN.name)), fN).map((nN => {
-        return "string" === typeof(eN = NN[nN]) ? uN(eN) : VN(eN, FN);
-        var eN
+    function Hs(ss) {
+      return null === (ws = ss) || "object" !== typeof ws ? ws : [Es(ws.tb)];
+      var ws
+    }
+
+    function Ts(ss) {
+      return (Zs ??= (0, us.f)().map((ss => ss.name)), Zs).map((ws => {
+        return "string" === typeof(Gs = ss[ws]) ? Es(Gs) : cs(Gs, os);
+        var Gs
       }))
     }
 
-    function MN(NN) {
-      return uN(NN)
+    function hs(ss) {
+      return Es(ss)
     }
 
-    function DN(NN) {
-      return null === (nN = NN) || "object" !== typeof nN ? nN : [uN(nN.KF), uN(nN.HF)];
-      var nN
+    function Ss(ss) {
+      return null === (ws = ss) || "object" !== typeof ws ? ws : [Es(ws.Kj), Es(ws.jj)];
+      var ws
     }
 
-    function pN(NN) {
-      return null === (nN = NN) || "object" !== typeof nN ? nN : [nN.bf, nN.Gf, nN.sf];
-      var nN
+    function ts(ss) {
+      return null === (ws = ss) || "object" !== typeof ws ? ws : [ws.yb, ws.Fb, ws.zb];
+      var ws
     }
   },
-  12255: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => ON,
-      h: () => VN
+  11990: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => ns,
+      h: () => cs
     });
-    var tN = eN(12191);
-    const ON = "Air",
-      VN = Object.freeze(new tN.h(ON, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
+    var us = Gs(11912);
+    const ns = "Air",
+      cs = Object.freeze(new us.f(ns, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
   },
-  43352: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => tN
+  43068: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => us
     });
-    class tN {
+    class us {
       constructor() {
         this.members = new Map
       }
-      apply(NN) {
-        const nN = {
+      apply(ss) {
+        const ws = {
           added: [],
           removed: [],
           settingChanges: []
         };
-        for (const tN of NN.WV) {
-          let NN = this.members.get(tN.zV);
-          if (NN || (NN = {
+        for (const us of ss.dc) {
+          let ss = this.members.get(us.sE);
+          if (ss || (ss = {
               name: null,
               settings: {}
-            }, this.members.set(tN.zV, NN), nN.added.push(tN.zV)), null !== tN.qV && (NN.name = tN.qV), null !== tN.AV || tN.nu.length > 0) {
-            const eN = null === tN.AV ? {} : JSON.parse(tN.AV);
-            Object.assign(NN.settings, eN);
-            for (const nN of tN.nu) delete NN.settings[nN], eN[nN] = void 0;
-            nN.settingChanges.push({
-              playerId: tN.zV,
-              settings: eN
+            }, this.members.set(us.sE, ss), ws.added.push(us.sE)), null !== us.wE && (ss.name = us.wE), null !== us.GE || us.uE.length > 0) {
+            const Gs = null === us.GE ? {} : JSON.parse(us.GE);
+            Object.assign(ss.settings, Gs);
+            for (const ws of us.uE) delete ss.settings[ws], Gs[ws] = void 0;
+            ws.settingChanges.push({
+              playerId: us.sE,
+              settings: Gs
             })
           }
         }
-        for (const tN of NN.eu) {
-          const NN = this.members.get(tN);
-          var eN;
-          if (NN) this.members.delete(tN), nN.removed.push({
-            playerId: tN,
-            name: null !== (eN = NN.name) && void 0 !== eN ? eN : void 0
+        for (const us of ss.nE) {
+          const ss = this.members.get(us);
+          var Gs;
+          if (ss) this.members.delete(us), ws.removed.push({
+            playerId: us,
+            name: null !== (Gs = ss.name) && void 0 !== Gs ? Gs : void 0
           })
         }
-        return nN
+        return ws
       }
-      has(NN) {
-        return this.members.has(NN)
+      has(ss) {
+        return this.members.has(ss)
       }
       ids() {
         return [...this.members.keys()]
       }
-      getName(NN) {
-        var nN, eN;
-        return null !== (nN = null === (eN = this.members.get(NN)) || void 0 === eN ? void 0 : eN.name) && void 0 !== nN ? nN : void 0
+      getName(ss) {
+        var ws, Gs;
+        return null !== (ws = null === (Gs = this.members.get(ss)) || void 0 === Gs ? void 0 : Gs.name) && void 0 !== ws ? ws : void 0
       }
-      getSettings(NN) {
-        var nN;
-        return null === (nN = this.members.get(NN)) || void 0 === nN ? void 0 : nN.settings
+      getSettings(ss) {
+        var ws;
+        return null === (ws = this.members.get(ss)) || void 0 === ws ? void 0 : ws.settings
       }
-      getSetting(NN, nN) {
-        var eN;
-        return null === (eN = this.members.get(NN)) || void 0 === eN ? void 0 : eN.settings[nN]
+      getSetting(ss, ws) {
+        var Gs;
+        return null === (Gs = this.members.get(ss)) || void 0 === Gs ? void 0 : Gs.settings[ws]
       }
       clear() {
         this.members.clear()
@@ -971,4 +971,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

@@ -1,62 +1,62 @@
 export const id = 724;
 export const ids = [724];
 export const modules = {
-  68643: (NN, nN, eN) => {
-    eN.r(nN), eN.d(nN, {
-      applyLightFoOffset: () => uN,
-      getFloatingOriginOffset: () => ON,
-      lightFoVersion: () => VN,
-      wrapRenderableForFO: () => KN
+  68330: (ss, ws, Gs) => {
+    Gs.r(ws), Gs.d(ws, {
+      applyLightFoOffset: () => Es,
+      getFloatingOriginOffset: () => ns,
+      lightFoVersion: () => cs,
+      wrapRenderableForFO: () => Ks
     });
-    var tN = eN(57985);
+    var us = Gs(57628);
 
-    function ON(NN) {
-      const nN = NN.camera;
-      if (!nN) return {
+    function ns(ss) {
+      const ws = ss.camera;
+      if (!ws) return {
         x: 0,
         y: 0,
         z: 0
       };
-      const eN = nN.worldMatrix;
+      const Gs = ws.worldMatrix;
       return {
-        x: eN[12],
-        y: eN[13],
-        z: eN[14]
+        x: Gs[12],
+        y: Gs[13],
+        z: Gs[14]
       }
     }
 
-    function VN(NN) {
-      return NN.camera ? NN.camera.worldMatrixVersion : 0
+    function cs(ss) {
+      return ss.camera ? ss.camera.worldMatrixVersion : 0
     }
 
-    function uN(NN, nN) {
-      const eN = nN.camera?.worldMatrix;
-      if (!eN) return;
-      const ON = eN[12],
-        VN = eN[13],
-        uN = eN[14];
-      let KN = 0;
-      for (const HN of nN.lights) {
-        if (KN >= tN.e) break;
-        if (!HN._writeLightUbo) continue;
-        const nN = 4 + 16 * KN,
-          eN = NN[nN + 3];
-        if (0 === eN || 2 === eN) {
-          const eN = HN.worldMatrix;
-          NN[nN] = eN[12] - ON, NN[nN + 1] = eN[13] - VN, NN[nN + 2] = eN[14] - uN
+    function Es(ss, ws) {
+      const Gs = ws.camera?.worldMatrix;
+      if (!Gs) return;
+      const ns = Gs[12],
+        cs = Gs[13],
+        Es = Gs[14];
+      let Ks = 0;
+      for (const bs of ws.lights) {
+        if (Ks >= us.e) break;
+        if (!bs._writeLightUbo) continue;
+        const ws = 4 + 16 * Ks,
+          Gs = ss[ws + 3];
+        if (0 === Gs || 2 === Gs) {
+          const Gs = bs.worldMatrix;
+          ss[ws] = Gs[12] - ns, ss[ws + 1] = Gs[13] - cs, ss[ws + 2] = Gs[14] - Es
         }
-        KN++
+        Ks++
       }
     }
 
-    function KN(NN, nN, eN) {
-      let tN = -1;
+    function Ks(ss, ws, Gs) {
+      let us = -1;
       return () => {
-        const ON = nN.camera ? nN.camera.worldMatrixVersion : -1;
-        ON !== tN && (eN(), tN = ON), NN()
+        const ns = ws.camera ? ws.camera.worldMatrixVersion : -1;
+        ns !== us && (Gs(), us = ns), ss()
       }
     }
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

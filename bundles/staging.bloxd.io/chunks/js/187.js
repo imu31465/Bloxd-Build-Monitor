@@ -1,290 +1,290 @@
 export const id = 187;
 export const ids = [187];
 export const modules = {
-  40798: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => TN,
-      g: () => RN,
-      h: () => LN,
-      k: () => YN,
-      m: () => dN,
-      q: () => XN,
-      u: () => hN
+  40631: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => Qs,
+      h: () => ls,
+      k: () => xs,
+      m: () => ms,
+      o: () => Ps,
+      p: () => Cs,
+      r: () => Ms
     });
-    var tN = eN(37406),
-      ON = eN(4036),
-      VN = eN(4044),
-      uN = eN(11504),
-      KN = eN(1791),
-      HN = eN(40279),
-      FN = eN(77),
-      fN = eN(99),
-      rN = eN(1521);
+    var us = Gs(37308),
+      ns = Gs(3925),
+      cs = Gs(3932),
+      Es = Gs(11239),
+      Ks = Gs(1730),
+      bs = Gs(40146),
+      os = Gs(67),
+      Zs = Gs(81),
+      Us = Gs(1481);
 
-    function dN() {
-      var NN;
-      return (0, KN.f)(ON.d, (0, ON.z)()), (0, rN.jsx)(rN.Fragment, {
-        children: null === (NN = (0, ON.z)()) || void 0 === NN ? void 0 : NN.content
+    function Ps() {
+      var ss;
+      return (0, Ks.k)(ns.h, (0, ns.F)()), (0, Us.jsx)(Us.Fragment, {
+        children: null === (ss = (0, ns.F)()) || void 0 === ss ? void 0 : ss.content
       })
     }
 
-    function LN(NN) {
-      var nN;
+    function xs(ss) {
+      var ws;
       let {
-        show: eN
-      } = NN;
-      (0, KN.f)(ON.d, (0, ON.z)());
-      const HN = null === (nN = (0, ON.z)()) || void 0 === nN ? void 0 : nN.menu;
-      return (0, FN.useEffect)((() => {
-        var NN;
-        eN || (null === HN || void 0 === HN || null === (NN = HN.onClose) || void 0 === NN || NN.call(HN), (0, VN.u)())
-      }), [eN, HN]), (0, FN.useEffect)((() => eN ? (0, uN.e)(VN.F, VN.i) : void 0), [eN]), (0, rN.jsx)(tN.e, {
-        showing: eN,
+        show: Gs
+      } = ss;
+      (0, Ks.k)(ns.h, (0, ns.F)());
+      const bs = null === (ws = (0, ns.F)()) || void 0 === ws ? void 0 : ws.menu;
+      return (0, os.useEffect)((() => {
+        var ss;
+        Gs || (null === bs || void 0 === bs || null === (ss = bs.onClose) || void 0 === ss || ss.call(bs), (0, cs.m)())
+      }), [Gs, bs]), (0, os.useEffect)((() => Gs ? (0, Es.c)(cs.v, cs.f) : void 0), [Gs]), (0, Us.jsx)(us.e, {
+        showing: Gs,
         globallyUniqueKey: "clientGameMenu",
-        children: null === HN || void 0 === HN ? void 0 : HN.content
+        children: null === bs || void 0 === bs ? void 0 : bs.content
       })
     }
-    const BN = new Map;
+    const qs = new Map;
 
-    function jN(NN) {
-      let nN = BN.get(NN);
-      return nN || (nN = new HN.e, BN.set(NN, nN)), nN
+    function ks(ss) {
+      let ws = qs.get(ss);
+      return ws || (ws = new bs.e, qs.set(ss, ws)), ws
     }
 
-    function TN(NN) {
+    function Qs(ss) {
       let {
-        placement: nN = "bottom"
-      } = NN;
-      const eN = (0, FN.useRef)(null);
-      return (0, FN.useLayoutEffect)((() => jN(nN).claim(eN.current)), [nN]), (0, rN.jsx)("div", {
-        ref: eN,
-        id: `clientGameHud-${nN}`,
+        placement: ws = "bottom"
+      } = ss;
+      const Gs = (0, os.useRef)(null);
+      return (0, os.useLayoutEffect)((() => ks(ws).claim(Gs.current)), [ws]), (0, Us.jsx)("div", {
+        ref: Gs,
+        id: `clientGameHud-${ws}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function hN(NN) {
-      return (0, HN.g)(jN(NN))
+    function Ms(ss) {
+      return (0, bs.i)(ks(ss))
     }
 
-    function RN(NN) {
+    function ls(ss) {
       let {
-        children: nN,
-        placement: eN = "bottom"
-      } = NN;
-      const tN = hN(eN);
-      return tN ? (0, fN.createPortal)(nN, tN) : null
+        children: ws,
+        placement: Gs = "bottom"
+      } = ss;
+      const us = Ms(Gs);
+      return us ? (0, Zs.createPortal)(ws, us) : null
     }
-    const XN = new HN.e;
+    const Cs = new bs.e;
 
-    function YN() {
-      const NN = (0, HN.g)(XN);
-      return (0, rN.jsx)("div", {
+    function ms() {
+      const ss = (0, bs.i)(Cs);
+      return (0, Us.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === NN ? void 0 : {
-          "--top-hud-floor": `${NN}px`
+        style: null === ss ? void 0 : {
+          "--top-hud-floor": `${ss}px`
         },
-        children: (0, rN.jsx)(TN, {
+        children: (0, Us.jsx)(Qs, {
           placement: "topCentre"
         })
       })
     }
   },
-  37406: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => VN
+  37308: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => cs
     });
-    var tN = eN(6491),
-      ON = eN(6499);
+    var us = Gs(6339),
+      ns = Gs(6342);
 
-    function VN(NN) {
+    function cs(ss) {
       let {
-        children: nN,
-        showing: eN,
-        globallyUniqueKey: VN,
-        alwaysMountChildren: uN = !1,
-        doGameplayStartStopOnShow: KN = !0,
-        keepsMovement: HN = !1
-      } = NN;
-      return (0, ON.e)(!0, eN, VN, HN), (0, tN.e)(KN, eN), eN || uN ? nN : null
+        children: ws,
+        showing: Gs,
+        globallyUniqueKey: cs,
+        alwaysMountChildren: Es = !1,
+        doGameplayStartStopOnShow: Ks = !0,
+        keepsMovement: bs = !1
+      } = ss;
+      return (0, ns.d)(!0, Gs, cs, bs), (0, us.d)(Ks, Gs), Gs || Es ? ws : null
     }
   },
-  11504: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => VN,
-      e: () => ON
+  11239: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => cs,
+      c: () => ns
     });
-    let tN = null;
-    const ON = function(NN) {
-        const nN = {
-          cycle: NN,
+    let us = null;
+    const ns = function(ss) {
+        const ws = {
+          cycle: ss,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return tN = nN, () => {
-          tN === nN && (tN = null)
+        return us = ws, () => {
+          us === ws && (us = null)
         }
       },
-      VN = () => {
-        var NN;
-        return null !== (NN = tN) && void 0 !== NN && NN.canCycle() ? tN.cycle : null
+      cs = () => {
+        var ss;
+        return null !== (ss = us) && void 0 !== ss && ss.canCycle() ? us.cycle : null
       }
   },
-  58001: (NN, nN, eN) => {
-    eN.r(nN), eN.d(nN, {
-      Smp2OnboardingUi: () => jN
+  57635: (ss, ws, Gs) => {
+    Gs.r(ws), Gs.d(ws, {
+      Smp2OnboardingUi: () => ks
     });
-    var tN = eN(77),
-      ON = eN(1354),
-      VN = eN.n(ON),
-      uN = eN(43734),
-      KN = eN(27),
-      HN = eN(40798),
-      FN = eN(3778),
-      fN = eN(2573),
-      rN = eN(4917),
-      dN = eN(21),
-      LN = eN(43728),
-      BN = eN(1521);
+    var us = Gs(67),
+      ns = Gs(1294),
+      cs = Gs.n(ns),
+      Es = Gs(43434),
+      Ks = Gs(25),
+      bs = Gs(40631),
+      os = Gs(3667),
+      Zs = Gs(2437),
+      Us = Gs(4772),
+      Ps = Gs(22),
+      xs = Gs(43432),
+      qs = Gs(1481);
 
-    function jN(NN) {
+    function ks(ss) {
       let {
-        store: nN
-      } = NN;
-      const eN = function(NN) {
-          const [nN, eN] = (0, tN.useState)((() => NN.get()));
-          return (0, tN.useEffect)((() => {
-            const nN = KN.k.subscribe(LN.e, (NN => {
-              eN(NN)
+        store: ws
+      } = ss;
+      const Gs = function(ss) {
+          const [ws, Gs] = (0, us.useState)((() => ss.get()));
+          return (0, us.useEffect)((() => {
+            const ws = Ks.j.subscribe(xs.c, (ss => {
+              Gs(ss)
             }));
-            return eN(NN.get()), () => {
-              KN.k.unsubscribe(nN)
+            return Gs(ss.get()), () => {
+              Ks.j.unsubscribe(ws)
             }
-          }), [NN]), nN
-        }(nN),
-        ON = (0, rN.e)(),
+          }), [ss]), ws
+        }(ws),
+        ns = (0, Us.e)(),
         {
-          openInGameMenuName: VN,
-          openEverythingMenuName: uN
-        } = (0, dN.s)(["openInGameMenuName", "openEverythingMenuName"]),
-        jN = !ON && null === VN && null === uN;
-      (0, tN.useEffect)((() => {
-        nN.setShowing(jN)
-      }), [nN, jN]);
-      const hN = Boolean(eN.path);
-      return (0, tN.useEffect)((() => {
-        if (hN) return (0, FN.d)()
-      }), [hN]), jN ? (0, BN.jsxs)(BN.Fragment, {
-        children: [eN.path && (0, BN.jsx)(HN.g, {
+          openInGameMenuName: cs,
+          openEverythingMenuName: Es
+        } = (0, Ps.t)(["openInGameMenuName", "openEverythingMenuName"]),
+        ks = !ns && null === cs && null === Es;
+      (0, us.useEffect)((() => {
+        ws.setShowing(ks)
+      }), [ws, ks]);
+      const Ms = Boolean(Gs.path);
+      return (0, us.useEffect)((() => {
+        if (Ms) return (0, os.f)()
+      }), [Ms]), ks ? (0, qs.jsxs)(qs.Fragment, {
+        children: [Gs.path && (0, qs.jsx)(bs.h, {
           placement: "topRight",
-          children: (0, BN.jsx)(TN, {
-            path: eN.path
+          children: (0, qs.jsx)(Qs, {
+            path: Gs.path
           })
-        }), eN.reward && (0, BN.jsxs)("div", {
+        }), Gs.reward && (0, qs.jsxs)("div", {
           className: "Smp2RewardCard",
           role: "status",
           style: {
-            "--smp2-reward-show-ms": `${LN.h}ms`
+            "--smp2-reward-show-ms": `${xs.d}ms`
           },
-          children: [(0, BN.jsx)("span", {
+          children: [(0, qs.jsx)("span", {
             className: "Smp2RewardBurst",
             "aria-hidden": "true"
-          }), (0, BN.jsx)("div", {
+          }), (0, qs.jsx)("div", {
             className: "Smp2RewardIcon",
-            children: (0, BN.jsx)(fN.e, {
-              itemName: eN.reward.icon,
+            children: (0, qs.jsx)(Zs.e, {
+              itemName: Gs.reward.icon,
               amount: 1
             })
-          }), (0, BN.jsxs)("div", {
+          }), (0, qs.jsxs)("div", {
             className: "Smp2RewardText",
-            children: [(0, BN.jsx)("strong", {
-              children: eN.reward.title
-            }), (0, BN.jsx)("span", {
-              children: eN.reward.text
+            children: [(0, qs.jsx)("strong", {
+              children: Gs.reward.title
+            }), (0, qs.jsx)("span", {
+              children: Gs.reward.text
             })]
           })]
-        }, eN.reward.id)]
+        }, Gs.reward.id)]
       }) : null
     }
 
-    function TN(NN) {
+    function Qs(ss) {
       let {
-        path: nN
-      } = NN;
-      const eN = nN.steps[nN.step],
-        tN = (0, uN.h)(eN);
-      return (0, BN.jsxs)("div", {
+        path: ws
+      } = ss;
+      const Gs = ws.steps[ws.step],
+        us = (0, Es.m)(Gs);
+      return (0, qs.jsxs)("div", {
         className: "Smp2PathCard",
-        children: [(0, BN.jsx)("span", {
+        children: [(0, qs.jsx)("span", {
           className: "Smp2PathTitle",
-          children: nN.title
-        }), (0, BN.jsx)("div", {
+          children: ws.title
+        }), (0, qs.jsx)("div", {
           className: "Smp2PathSegments",
           "aria-hidden": "true",
-          children: nN.steps.map(((NN, eN) => (0, BN.jsx)("span", {
-            className: VN()("Smp2PathSegment", {
-              Filled: eN < nN.step,
-              Current: eN === nN.step
+          children: ws.steps.map(((ss, Gs) => (0, qs.jsx)("span", {
+            className: cs()("Smp2PathSegment", {
+              Filled: Gs < ws.step,
+              Current: Gs === ws.step
             })
-          }, NN.key)))
-        }), (0, BN.jsxs)("div", {
+          }, ss.key)))
+        }), (0, qs.jsxs)("div", {
           className: "Smp2PathStep",
-          children: [(0, BN.jsx)("div", {
+          children: [(0, qs.jsx)("div", {
             className: "Smp2PathStepIcon",
-            children: (0, BN.jsx)(fN.e, {
-              itemName: eN.icon,
+            children: (0, qs.jsx)(Zs.e, {
+              itemName: Gs.icon,
               amount: 1
             })
-          }), (0, BN.jsx)("span", {
+          }), (0, qs.jsx)("span", {
             className: "Smp2PathStepText",
-            children: eN.text
-          }), tN > 1 && (0, BN.jsxs)("span", {
+            children: Gs.text
+          }), us > 1 && (0, qs.jsxs)("span", {
             className: "Smp2PathStepProgress",
-            children: [nN.progress, "/", tN]
+            children: [ws.progress, "/", us]
           })]
-        }, `${nN.step}`)]
+        }, `${ws.step}`)]
       })
     }
   },
-  40279: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => ON,
-      g: () => VN
+  40146: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => ns,
+      i: () => cs
     });
-    var tN = eN(77);
-    class ON {
+    var us = Gs(67);
+    class ns {
       constructor() {
         this.value = null, this.listeners = new Set
       }
-      set(NN) {
-        if (NN !== this.value) {
-          this.value = NN;
-          for (const NN of this.listeners) NN()
+      set(ss) {
+        if (ss !== this.value) {
+          this.value = ss;
+          for (const ss of this.listeners) ss()
         }
       }
-      claim(NN) {
-        return this.set(NN), () => {
-          this.value === NN && this.set(null)
+      claim(ss) {
+        return this.set(ss), () => {
+          this.value === ss && this.set(null)
         }
       }
       get() {
         return this.value
       }
-      subscribe(NN) {
-        return this.listeners.add(NN), () => {
-          this.listeners.delete(NN)
+      subscribe(ss) {
+        return this.listeners.add(ss), () => {
+          this.listeners.delete(ss)
         }
       }
     }
 
-    function VN(NN) {
-      const [nN, eN] = (0, tN.useState)((() => NN.get()));
-      return (0, tN.useEffect)((() => (eN(NN.get()), NN.subscribe((() => {
-        eN(NN.get())
-      })))), [NN]), nN
+    function cs(ss) {
+      const [ws, Gs] = (0, us.useState)((() => ss.get()));
+      return (0, us.useEffect)((() => (Gs(ss.get()), ss.subscribe((() => {
+        Gs(ss.get())
+      })))), [ss]), ws
     }
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

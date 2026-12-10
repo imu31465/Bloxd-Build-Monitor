@@ -1,276 +1,276 @@
 export const id = 141;
 export const ids = [141];
 export const modules = {
-  7421: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => BN,
-      h: () => YN,
-      i: () => jN,
-      m: () => XN
+  7275: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => qs,
+      h: () => ms,
+      k: () => ks,
+      n: () => Cs
     });
-    var tN = eN(77),
-      ON = eN(7425),
-      VN = eN(6267),
-      uN = eN(1676),
-      KN = eN(4695),
-      HN = eN(1354),
-      FN = eN.n(HN),
-      fN = eN(1666),
-      rN = eN(2152),
-      dN = eN(7447),
-      LN = eN(1521);
+    var us = Gs(67),
+      ns = Gs(7282),
+      cs = Gs(6104),
+      Es = Gs(1629),
+      Ks = Gs(4546),
+      bs = Gs(1294),
+      os = Gs.n(bs),
+      Zs = Gs(1618),
+      Us = Gs(2090),
+      Ps = Gs(7299),
+      xs = Gs(1481);
 
-    function BN(NN) {
+    function qs(ss) {
       let {
-        label: nN,
-        onClick: eN,
-        checked: tN,
-        circleInfoText: ON,
-        className: KN,
-        disabled: HN,
-        note: fN
-      } = NN;
-      return (0, LN.jsxs)("div", {
-        "aria-disabled": HN || void 0,
+        label: ws,
+        onClick: Gs,
+        checked: us,
+        circleInfoText: ns,
+        className: Ks,
+        disabled: bs,
+        note: Zs
+      } = ss;
+      return (0, xs.jsxs)("div", {
+        "aria-disabled": bs || void 0,
         "data-pad-focusable": !0,
-        className: FN()("SettingBox CheckboxContainer", {
-          [KN]: KN,
-          SettingBoxDisabled: HN
+        className: os()("SettingBox CheckboxContainer", {
+          [Ks]: Ks,
+          SettingBoxDisabled: bs
         }),
         onClick: () => {
-          HN || eN(!tN)
+          bs || Gs(!us)
         },
-        children: [(0, LN.jsxs)("div", {
+        children: [(0, xs.jsxs)("div", {
           className: "CheckboxInputAndText",
-          children: [(0, LN.jsx)("label", {
+          children: [(0, xs.jsx)("label", {
             className: "CheckboxClickableLabel",
-            children: (0, LN.jsx)(VN.e, {
+            children: (0, xs.jsx)(cs.e, {
               className: "SettingsCheckbox",
-              checked: tN,
-              disabled: HN,
+              checked: us,
+              disabled: bs,
               onChange: () => {}
             })
-          }), (0, LN.jsxs)("div", {
+          }), (0, xs.jsxs)("div", {
             className: "CheckboxText",
-            children: [nN, ON && (0, LN.jsx)("span", {
-              onClick: NN => NN.stopPropagation(),
-              children: (0, LN.jsx)(uN.c, {
+            children: [ws, ns && (0, xs.jsx)("span", {
+              onClick: ss => ss.stopPropagation(),
+              children: (0, xs.jsx)(Es.b, {
                 className: "SettingsTextInputCircleInfo",
-                hoverInfo: ON
+                hoverInfo: ns
               })
             })]
           })]
-        }), fN && (0, LN.jsx)("div", {
+        }), Zs && (0, xs.jsx)("div", {
           className: "SettingNote",
-          children: fN
+          children: Zs
         })]
       })
     }
 
-    function jN(NN) {
+    function ks(ss) {
       let {
-        name: nN,
-        onChange: eN,
-        min: ON,
-        max: VN,
-        step: KN,
-        initValue: HN,
-        circleInfoText: fN,
-        format: rN,
-        formatLabel: dN = rN,
-        className: BN,
-        padStep: jN,
-        disabled: TN = !1,
-        selectableMax: hN,
-        cappedNote: XN,
-        cappedNoteOnPush: YN = !1,
-        note: gN,
-        onChangeComplete: JN,
-        labelAction: iN
-      } = NN;
-      const [wN, ZN] = (0, tN.useState)(HN), bN = (0, tN.useRef)(HN), [GN, sN] = (0, tN.useState)(!1);
-      (0, tN.useEffect)((() => {
-        HN !== bN.current && sN(!1), bN.current = HN, ZN(HN)
-      }), [HN]), (0, tN.useEffect)((() => {
-        sN(!1)
-      }), [hN]);
-      const cN = void 0 !== hN && hN < VN,
-        oN = cN ? {
-          "--slider-selectable": (hN - ON) / (VN - ON)
+        name: ws,
+        onChange: Gs,
+        min: ns,
+        max: cs,
+        step: Ks,
+        initValue: bs,
+        circleInfoText: Zs,
+        format: Us,
+        formatLabel: Ps = Us,
+        className: qs,
+        padStep: ks,
+        disabled: Qs = !1,
+        selectableMax: Ms,
+        cappedNote: Cs,
+        cappedNoteOnPush: ms = !1,
+        note: gs,
+        onChangeComplete: rs,
+        labelAction: Ds
+      } = ss;
+      const [ys, Fs] = (0, us.useState)(bs), zs = (0, us.useRef)(bs), [Os, Is] = (0, us.useState)(!1);
+      (0, us.useEffect)((() => {
+        bs !== zs.current && Is(!1), zs.current = bs, Fs(bs)
+      }), [bs]), (0, us.useEffect)((() => {
+        Is(!1)
+      }), [Ms]);
+      const es = void 0 !== Ms && Ms < cs,
+        Bs = es ? {
+          "--slider-selectable": (Ms - ns) / (cs - ns)
         } : void 0,
-        yN = cN && XN && (!YN || GN) ? XN : gN,
-        CN = (0, LN.jsxs)("div", {
+        Hs = es && Cs && (!ms || Os) ? Cs : gs,
+        Ts = (0, xs.jsxs)("div", {
           className: "SliderText",
-          children: [`${nN}: ${dN?dN(wN):wN}`, fN && (0, LN.jsx)(uN.c, {
+          children: [`${ws}: ${Ps?Ps(ys):ys}`, Zs && (0, xs.jsx)(Es.b, {
             className: "SettingsTextInputCircleInfo",
-            hoverInfo: fN
+            hoverInfo: Zs
           })]
         });
-      return (0, LN.jsxs)("div", {
-        className: FN()("SettingBox SettingsSliderDiv", {
-          [BN]: BN,
-          SettingBoxDisabled: TN,
-          SliderCapped: cN
+      return (0, xs.jsxs)("div", {
+        className: os()("SettingBox SettingsSliderDiv", {
+          [qs]: qs,
+          SettingBoxDisabled: Qs,
+          SliderCapped: es
         }),
-        style: oN,
-        children: [void 0 === iN && CN, void 0 !== iN && (0, LN.jsxs)("div", {
+        style: Bs,
+        children: [void 0 === Ds && Ts, void 0 !== Ds && (0, xs.jsxs)("div", {
           className: "SliderHeader",
-          children: [CN, iN]
-        }), (0, LN.jsx)("div", {
+          children: [Ts, Ds]
+        }), (0, xs.jsx)("div", {
           className: "SliderDiv",
-          children: (0, LN.jsx)(RN, {
-            value: wN,
-            min: ON,
-            max: VN,
-            step: KN,
-            onChange: NN => {
-              if (cN && NN > hN && sN(!0), cN && NN >= hN && wN === hN) return;
-              const nN = cN ? Math.min(NN, hN) : NN;
-              cN && nN < hN && sN(!1), bN.current = nN, ZN(nN), eN(nN)
+          children: (0, xs.jsx)(ls, {
+            value: ys,
+            min: ns,
+            max: cs,
+            step: Ks,
+            onChange: ss => {
+              if (es && ss > Ms && Is(!0), es && ss >= Ms && ys === Ms) return;
+              const ws = es ? Math.min(ss, Ms) : ss;
+              es && ws < Ms && Is(!1), zs.current = ws, Fs(ws), Gs(ws)
             },
-            onChangeComplete: JN && (() => {
-              JN(bN.current)
+            onChangeComplete: rs && (() => {
+              rs(zs.current)
             }),
-            format: rN,
-            padStep: jN,
-            disabled: TN
+            format: Us,
+            padStep: ks,
+            disabled: Qs
           })
-        }), yN && (0, LN.jsx)("div", {
+        }), Hs && (0, xs.jsx)("div", {
           className: "SettingNote",
-          children: yN
+          children: Hs
         })]
       })
     }
-    const TN = new Set(["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"]);
+    const Qs = new Set(["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"]);
 
-    function hN(NN) {
-      var nN;
-      return (null !== (nN = String(NN).split(".")[1]) && void 0 !== nN ? nN : "").length
+    function Ms(ss) {
+      var ws;
+      return (null !== (ws = String(ss).split(".")[1]) && void 0 !== ws ? ws : "").length
     }
 
-    function RN(NN) {
+    function ls(ss) {
       let {
-        value: nN,
-        min: eN,
-        max: VN,
-        step: uN,
-        onChange: KN,
-        orientation: HN,
-        reverse: FN,
-        setIsChanging: fN,
-        tooltip: rN,
-        labels: BN,
-        handleLabel: jN,
-        format: RN,
-        onChangeStart: XN,
-        onChangeComplete: YN,
-        padStep: gN,
-        disabled: JN = !1
-      } = NN;
-      const iN = (0, tN.useRef)(null),
-        wN = (0, tN.useRef)(null);
-      (0, tN.useLayoutEffect)((() => {
-        var NN, nN, eN;
-        const tN = null !== (NN = null === (nN = iN.current) || void 0 === nN ? void 0 : nN.querySelector(".rangeslider")) && void 0 !== NN ? NN : null;
-        null === tN || void 0 === tN || tN.setAttribute("data-pad-slider", ""), null === tN || void 0 === tN || tN.setAttribute("data-pad-focusable", ""), null === tN || void 0 === tN || null === (eN = tN.querySelector(".rangeslider__handle")) || void 0 === eN || eN.setAttribute("data-pad-slider-handle", ""), wN.current = tN
-      }), []), (0, tN.useLayoutEffect)((() => {
-        var NN, nN;
-        JN ? null === (NN = wN.current) || void 0 === NN || NN.setAttribute("aria-disabled", "true") : null === (nN = wN.current) || void 0 === nN || nN.removeAttribute("aria-disabled")
-      }), [JN]);
-      const ZN = Math.max(hN(uN), hN(eN)),
-        bN = NN => {
-          if (NN >= VN) return VN;
-          if (NN <= eN) return eN;
-          const nN = Number((Math.round((NN - eN) / uN) * uN + eN).toFixed(ZN));
-          return Math.min(VN, Math.max(eN, nN))
+        value: ws,
+        min: Gs,
+        max: cs,
+        step: Es,
+        onChange: Ks,
+        orientation: bs,
+        reverse: os,
+        setIsChanging: Zs,
+        tooltip: Us,
+        labels: qs,
+        handleLabel: ks,
+        format: ls,
+        onChangeStart: Cs,
+        onChangeComplete: ms,
+        padStep: gs,
+        disabled: rs = !1
+      } = ss;
+      const Ds = (0, us.useRef)(null),
+        ys = (0, us.useRef)(null);
+      (0, us.useLayoutEffect)((() => {
+        var ss, ws, Gs;
+        const us = null !== (ss = null === (ws = Ds.current) || void 0 === ws ? void 0 : ws.querySelector(".rangeslider")) && void 0 !== ss ? ss : null;
+        null === us || void 0 === us || us.setAttribute("data-pad-slider", ""), null === us || void 0 === us || us.setAttribute("data-pad-focusable", ""), null === us || void 0 === us || null === (Gs = us.querySelector(".rangeslider__handle")) || void 0 === Gs || Gs.setAttribute("data-pad-slider-handle", ""), ys.current = us
+      }), []), (0, us.useLayoutEffect)((() => {
+        var ss, ws;
+        rs ? null === (ss = ys.current) || void 0 === ss || ss.setAttribute("aria-disabled", "true") : null === (ws = ys.current) || void 0 === ws || ws.removeAttribute("aria-disabled")
+      }), [rs]);
+      const Fs = Math.max(Ms(Es), Ms(Gs)),
+        zs = ss => {
+          if (ss >= cs) return cs;
+          if (ss <= Gs) return Gs;
+          const ws = Number((Math.round((ss - Gs) / Es) * Es + Gs).toFixed(Fs));
+          return Math.min(cs, Math.max(Gs, ws))
         },
-        GN = (0, tN.useRef)(YN);
-      GN.current = YN, (0, tN.useEffect)((() => {
-        const NN = iN.current;
-        if (!NN) return;
-        const nN = NN => {
-          var nN;
-          TN.has(NN.key) && (null === (nN = GN.current) || void 0 === nN || nN.call(GN))
+        Os = (0, us.useRef)(ms);
+      Os.current = ms, (0, us.useEffect)((() => {
+        const ss = Ds.current;
+        if (!ss) return;
+        const ws = ss => {
+          var ws;
+          Qs.has(ss.key) && (null === (ws = Os.current) || void 0 === ws || ws.call(Os))
         };
-        return NN.addEventListener("keyup", nN), () => {
-          NN.removeEventListener("keyup", nN)
+        return ss.addEventListener("keyup", ws), () => {
+          ss.removeEventListener("keyup", ws)
         }
       }), []);
-      const sN = (0, tN.useRef)(null),
-        cN = (0, tN.useRef)((() => {}));
-      cN.current = () => {
-        null === fN || void 0 === fN || fN(!1), null === YN || void 0 === YN || YN()
-      }, (0, tN.useLayoutEffect)((() => {
-        const NN = sN.current,
-          nN = iN.current;
-        let eN = !1;
-        const tN = () => {
-            NN.state.active && NN.handleEnd()
+      const Is = (0, us.useRef)(null),
+        es = (0, us.useRef)((() => {}));
+      es.current = () => {
+        null === Zs || void 0 === Zs || Zs(!1), null === ms || void 0 === ms || ms()
+      }, (0, us.useLayoutEffect)((() => {
+        const ss = Is.current,
+          ws = Ds.current;
+        let Gs = !1;
+        const us = () => {
+            ss.state.active && ss.handleEnd()
           },
-          ON = NN => {
-            eN = Array.from(NN.touches).some((NN => NN.target instanceof Node && nN.contains(NN.target))), "touchcancel" !== NN.type || eN || tN()
+          ns = ss => {
+            Gs = Array.from(ss.touches).some((ss => ss.target instanceof Node && ws.contains(ss.target))), "touchcancel" !== ss.type || Gs || us()
           },
-          VN = () => {
-            eN || document.hasFocus() || tN()
+          cs = () => {
+            Gs || document.hasFocus() || us()
           },
-          uN = NN => {
-            eN || NN.buttons !== 1 << [0, 2, 1][NN.button] || tN()
+          Es = ss => {
+            Gs || ss.buttons !== 1 << [0, 2, 1][ss.button] || us()
           };
-        return nN.addEventListener("touchstart", ON, !0), nN.addEventListener("touchend", ON, !0), nN.addEventListener("touchcancel", ON, !0), window.addEventListener("blur", VN), document.addEventListener("mousedown", uN, !0), () => {
-          nN.removeEventListener("touchstart", ON, !0), nN.removeEventListener("touchend", ON, !0), nN.removeEventListener("touchcancel", ON, !0), window.removeEventListener("blur", VN), document.removeEventListener("mousedown", uN, !0), document.removeEventListener("mousemove", NN.handleDrag), document.removeEventListener("mouseup", NN.handleEnd), NN.state.active && cN.current()
+        return ws.addEventListener("touchstart", ns, !0), ws.addEventListener("touchend", ns, !0), ws.addEventListener("touchcancel", ns, !0), window.addEventListener("blur", cs), document.addEventListener("mousedown", Es, !0), () => {
+          ws.removeEventListener("touchstart", ns, !0), ws.removeEventListener("touchend", ns, !0), ws.removeEventListener("touchcancel", ns, !0), window.removeEventListener("blur", cs), document.removeEventListener("mousedown", Es, !0), document.removeEventListener("mousemove", ss.handleDrag), document.removeEventListener("mouseup", ss.handleEnd), ss.state.active && es.current()
         }
       }), []);
-      const oN = (0, tN.useRef)(!1);
-      return (0, dN.f)(wN, {
-        adjust: NN => {
-          if (JN) return;
-          const tN = null !== gN && void 0 !== gN ? gN : Math.max(uN, Math.round((VN - eN) / 20 / uN) * uN),
-            ON = bN(nN + NN * tN * (FN ? -1 : 1));
-          ON !== nN && (null === XN || void 0 === XN || XN(), KN(ON), null === YN || void 0 === YN || YN())
+      const Bs = (0, us.useRef)(!1);
+      return (0, Ps.d)(ys, {
+        adjust: ss => {
+          if (rs) return;
+          const us = null !== gs && void 0 !== gs ? gs : Math.max(Es, Math.round((cs - Gs) / 20 / Es) * Es),
+            ns = zs(ws + ss * us * (os ? -1 : 1));
+          ns !== ws && (null === Cs || void 0 === Cs || Cs(), Ks(ns), null === ms || void 0 === ms || ms())
         },
-        setFraction: NN => {
-          if (JN) return;
-          const tN = bN(eN + (FN ? 1 - NN : NN) * (VN - eN));
-          tN !== nN && (oN.current || (oN.current = !0, null === XN || void 0 === XN || XN()), KN(tN))
+        setFraction: ss => {
+          if (rs) return;
+          const us = zs(Gs + (os ? 1 - ss : ss) * (cs - Gs));
+          us !== ws && (Bs.current || (Bs.current = !0, null === Cs || void 0 === Cs || Cs()), Ks(us))
         },
         endDrag: () => {
-          oN.current && (oN.current = !1, null === YN || void 0 === YN || YN())
+          Bs.current && (Bs.current = !1, null === ms || void 0 === ms || ms())
         }
-      }), (0, LN.jsx)("div", {
-        ref: iN,
+      }), (0, xs.jsx)("div", {
+        ref: Ds,
         style: {
           display: "contents"
         },
-        children: (0, LN.jsx)(ON.e, {
-          ref: sN,
-          value: nN,
-          min: eN,
-          max: VN,
-          step: uN,
-          onChange: (NN, nN) => {
-            if ("keydown" !== nN.type) {
-              if ("mousemove" === nN.type && 0 === nN.buttons) return void sN.current.handleEnd();
-              if (sN.current.state.limit <= 0) return
+        children: (0, xs.jsx)(ns.d, {
+          ref: Is,
+          value: ws,
+          min: Gs,
+          max: cs,
+          step: Es,
+          onChange: (ss, ws) => {
+            if ("keydown" !== ws.type) {
+              if ("mousemove" === ws.type && 0 === ws.buttons) return void Is.current.handleEnd();
+              if (Is.current.state.limit <= 0) return
             }
-            KN(bN(NN))
+            Ks(zs(ss))
           },
-          orientation: HN,
-          reverse: FN,
-          tooltip: rN,
-          labels: BN,
-          handleLabel: jN,
-          format: RN,
+          orientation: bs,
+          reverse: os,
+          tooltip: Us,
+          labels: qs,
+          handleLabel: ks,
+          format: ls,
           onChangeStart: () => {
-            null === XN || void 0 === XN || XN(), null === fN || void 0 === fN || fN(!0)
+            null === Cs || void 0 === Cs || Cs(), null === Zs || void 0 === Zs || Zs(!0)
           },
           onChangeComplete: () => {
-            cN.current()
+            es.current()
           }
         })
       })
     }
-    async function XN() {
-      const NN = fN.NotificationProvider.showPromptPopup({
+    async function Cs() {
+      const ss = Zs.NotificationProvider.showPromptPopup({
         title: "settingsMenu:reloadPagePopupTitle",
         subtitle: "settingsMenu:reloadPagePopupSubtitle",
         confirmText: "settingsMenu:reloadPagePopupConfirm",
@@ -278,457 +278,457 @@ export const modules = {
         cancelText: "general:cancel",
         cancelTooltip: ""
       });
-      !0 === await NN.getResult() && (0, rN.reloadBloxd)()
+      !0 === await ss.getResult() && (0, Us.reloadBloxd)()
     }
 
-    function YN(NN) {
+    function ms(ss) {
       let {
-        label: nN,
-        options: eN,
-        value: tN,
-        onChange: ON,
-        circleInfoText: VN
-      } = NN;
-      return (0, LN.jsxs)("div", {
+        label: ws,
+        options: Gs,
+        value: us,
+        onChange: ns,
+        circleInfoText: cs
+      } = ss;
+      return (0, xs.jsxs)("div", {
         className: "SettingBox SegmentedSettingRow",
-        children: [(0, LN.jsxs)("div", {
+        children: [(0, xs.jsxs)("div", {
           className: "SliderText",
-          children: [nN, VN && (0, LN.jsx)(uN.c, {
+          children: [ws, cs && (0, xs.jsx)(Es.b, {
             className: "SettingsTextInputCircleInfo",
-            hoverInfo: VN
+            hoverInfo: cs
           })]
-        }), (0, LN.jsx)(KN.b, {
-          ariaLabel: nN,
-          options: eN,
-          value: tN,
-          onChange: ON
+        }), (0, xs.jsx)(Ks.e, {
+          ariaLabel: ws,
+          options: Gs,
+          value: us,
+          onChange: ns
         })]
       })
     }
   },
-  9142: (NN, nN, eN) => {
-    eN.r(nN), eN.d(nN, {
-      default: () => qN
+  8926: (ss, ws, Gs) => {
+    Gs.r(ws), Gs.d(ws, {
+      default: () => sw
     });
-    var tN = eN(77),
-      ON = eN(1886),
-      VN = eN(9051),
-      uN = eN(423),
-      KN = eN(448),
-      HN = eN(1906),
-      FN = eN(1811),
-      fN = eN(1875),
-      rN = eN(1797),
-      dN = eN(1676),
-      LN = eN(1973),
-      BN = eN(4551),
-      jN = eN(5117),
-      TN = eN(6529),
-      hN = eN(1373),
-      RN = eN(1862),
-      XN = eN(125),
-      YN = eN(1441);
-    const gN = eN.p + "static/media/bloxdhubLogo.6a6c367af2ad6e6f1eb3.webp";
-    var JN = eN(1354),
-      iN = eN.n(JN),
-      wN = eN(1709),
-      ZN = eN(1666),
-      bN = eN(9043),
-      GN = eN(1521);
-    const sN = (0, tN.lazy)((() => Promise.all([eN.e(135), eN.e(101), eN.e(163), eN.e(161), eN.e(142)]).then((() => eN(9085))).then((NN => ({
-      default: NN.ShaderPackPublishForm
+    var us = Gs(67),
+      ns = Gs(1826),
+      cs = Gs(8819),
+      Es = Gs(394),
+      Ks = Gs(418),
+      bs = Gs(1842),
+      os = Gs(1749),
+      Zs = Gs(1817),
+      Us = Gs(1733),
+      Ps = Gs(1629),
+      xs = Gs(1914),
+      qs = Gs(4439),
+      ks = Gs(4987),
+      Qs = Gs(6376),
+      Ms = Gs(1311),
+      ls = Gs(1798),
+      Cs = Gs(100),
+      ms = Gs(1389);
+    const gs = Gs.p + "static/media/bloxdhubLogo.6a6c367af2ad6e6f1eb3.webp";
+    var rs = Gs(1294),
+      Ds = Gs.n(rs),
+      ys = Gs(1656),
+      Fs = Gs(1618),
+      zs = Gs(8810),
+      Os = Gs(1481);
+    const Is = (0, us.lazy)((() => Promise.all([Gs.e(135), Gs.e(101), Gs.e(163), Gs.e(161), Gs.e(142)]).then((() => Gs(8851))).then((ss => ({
+      default: ss.ShaderPackPublishForm
     })))));
 
-    function cN(NN) {
+    function es(ss) {
       let {
-        details: nN,
-        owner: eN,
-        onChanged: ON
-      } = NN;
+        details: ws,
+        owner: Gs,
+        onChanged: ns
+      } = ss;
       const {
-        t: uN
-      } = (0, YN.D)(), KN = (0, fN.useNavigatePreserveSearch)(), {
-        userContext: HN
-      } = (0, hN.b)(), [dN, LN] = (0, tN.useState)(!1), [BN, jN] = (0, tN.useState)(null), [TN, XN] = (0, tN.useState)(!1), {
-        packId: gN,
-        name: JN,
-        description: cN,
-        live: oN
-      } = nN;
-      async function yN(NN) {
-        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ON;
-        LN(!0), jN(null);
+        t: Es
+      } = (0, ms.B)(), Ks = (0, Zs.useNavigatePreserveSearch)(), {
+        userContext: bs
+      } = (0, Ms.d)(), [Ps, xs] = (0, us.useState)(!1), [qs, ks] = (0, us.useState)(null), [Qs, Cs] = (0, us.useState)(!1), {
+        packId: gs,
+        name: rs,
+        description: es,
+        live: Bs
+      } = ws;
+      async function Hs(ss) {
+        let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ns;
+        xs(!0), ks(null);
         try {
-          await NN(), nN()
-        } catch (eN) {
-          console.error("Failed to change a shader pack", eN), jN((0, bN.u)(eN, uN, "shaderPackListing:ownerActionFailed"))
+          await ss(), ws()
+        } catch (Gs) {
+          console.error("Failed to change a shader pack", Gs), ks((0, zs.x)(Gs, Es, "shaderPackListing:ownerActionFailed"))
         } finally {
-          LN(!1)
+          xs(!1)
         }
       }
-      const CN = (0, bN.p)(HN);
-      return (0, GN.jsxs)("section", {
+      const Ts = (0, zs.s)(bs);
+      return (0, Os.jsxs)("section", {
         className: "ShaderPackOwnerPanel",
-        children: [(0, GN.jsx)("h2", {
+        children: [(0, Os.jsx)("h2", {
           className: "ShaderPackSectionTitle",
-          children: uN("general:manage")
-        }), (0, bN.W)(eN, !(null === oN || void 0 === oN || !oN.renderId), Date.now(), uN).map((NN => (0, GN.jsxs)("div", {
-          className: iN()("ShaderPackOwnerNotice", {
-            Warning: "warning" === NN.tone
+          children: Es("general:manage")
+        }), (0, zs.Y)(Gs, !(null === Bs || void 0 === Bs || !Bs.renderId), Date.now(), Es).map((ss => (0, Os.jsxs)("div", {
+          className: Ds()("ShaderPackOwnerNotice", {
+            Warning: "warning" === ss.tone
           }),
-          children: [(0, GN.jsx)(wN.d, {
-            name: "warning" === NN.tone ? "triangle-exclamation" : "circle-info"
-          }), (0, GN.jsxs)("div", {
-            children: [NN.text, NN.detail && (0, GN.jsx)("pre", {
+          children: [(0, Os.jsx)(ys.e, {
+            name: "warning" === ss.tone ? "triangle-exclamation" : "circle-info"
+          }), (0, Os.jsxs)("div", {
+            children: [ss.text, ss.detail && (0, Os.jsx)("pre", {
               className: "ShaderPackOwnerNoticeDetail",
-              children: NN.detail
+              children: ss.detail
             })]
           })]
-        }, NN.text))), nN.ban && (0, GN.jsxs)("div", {
+        }, ss.text))), ws.ban && (0, Os.jsxs)("div", {
           className: "ShaderPackOwnerNotice Warning",
-          children: [(0, GN.jsx)(wN.d, {
+          children: [(0, Os.jsx)(ys.e, {
             name: "ban"
-          }), (0, GN.jsxs)("div", {
-            children: ["Banned by ", nN.ban.byName, " on ", new Date(nN.ban.at).toLocaleString()]
+          }), (0, Os.jsxs)("div", {
+            children: ["Banned by ", ws.ban.byName, " on ", new Date(ws.ban.at).toLocaleString()]
           })]
-        }), BN && (0, GN.jsx)("div", {
+        }), qs && (0, Os.jsx)("div", {
           className: "ShaderPackOwnerError",
-          children: BN
-        }), (0, GN.jsxs)("div", {
+          children: qs
+        }), (0, Os.jsxs)("div", {
           className: "ShaderPackOwnerActions",
-          children: [(0, GN.jsxs)(rN.bb, {
-            disabled: dN,
+          children: [(0, Os.jsxs)(Us.cb, {
+            disabled: Ps,
             onClick: () => {
               !async function() {
-                const NN = await ZN.NotificationProvider.showInputPopup({
+                const ss = await Fs.NotificationProvider.showInputPopup({
                   title: "shaderPackListing:renameTitle",
-                  initialValue: JN,
-                  maxLength: VN.A,
+                  initialValue: rs,
+                  maxLength: cs.A,
                   submitText: "general:save",
-                  validate: NN => NN.trim().length < VN.C ? uN("shaderPackListing:nameTooShort", {
-                    min: String(VN.C)
+                  validate: ss => ss.trim().length < cs.D ? Es("shaderPackListing:nameTooShort", {
+                    min: String(cs.D)
                   }) : null
                 }).getResult();
-                "notificationTornDown" !== NN && "submit" === (null === NN || void 0 === NN ? void 0 : NN.type) && NN.value.trim() !== JN && await yN((() => RN.d.updateShaderPack(HN, {
-                  packId: gN,
-                  name: NN.value.trim()
+                "notificationTornDown" !== ss && "submit" === (null === ss || void 0 === ss ? void 0 : ss.type) && ss.value.trim() !== rs && await Hs((() => ls.e.updateShaderPack(bs, {
+                  packId: gs,
+                  name: ss.value.trim()
                 })))
               }()
             },
-            children: [(0, GN.jsx)(wN.d, {
+            children: [(0, Os.jsx)(ys.e, {
               name: "pen"
-            }), " ", uN("shaderPackListing:rename")]
-          }), (0, GN.jsxs)(rN.bb, {
-            disabled: dN,
+            }), " ", Es("shaderPackListing:rename")]
+          }), (0, Os.jsxs)(Us.cb, {
+            disabled: Ps,
             onClick: () => {
               !async function() {
-                const NN = await ZN.NotificationProvider.showInputPopup({
+                const ss = await Fs.NotificationProvider.showInputPopup({
                   title: "shaderPackListing:editDescription",
-                  initialValue: cN,
-                  maxLength: VN.v,
+                  initialValue: es,
+                  maxLength: cs.s,
                   multiline: !0,
                   allowEmptySubmit: !0,
                   submitText: "general:save"
                 }).getResult();
-                "notificationTornDown" !== NN && "submit" === (null === NN || void 0 === NN ? void 0 : NN.type) && NN.value.trim() !== cN && await yN((() => RN.d.updateShaderPack(HN, {
-                  packId: gN,
-                  description: NN.value.trim()
+                "notificationTornDown" !== ss && "submit" === (null === ss || void 0 === ss ? void 0 : ss.type) && ss.value.trim() !== es && await Hs((() => ls.e.updateShaderPack(bs, {
+                  packId: gs,
+                  description: ss.value.trim()
                 })))
               }()
             },
-            children: [(0, GN.jsx)(wN.d, {
+            children: [(0, Os.jsx)(ys.e, {
               name: "file-lines"
-            }), " ", uN("shaderPackListing:editDescription")]
-          }), (0, GN.jsxs)(rN.bb, {
-            disabled: dN || eN.isBanned && !eN.listed,
+            }), " ", Es("shaderPackListing:editDescription")]
+          }), (0, Os.jsxs)(Us.cb, {
+            disabled: Ps || Gs.isBanned && !Gs.listed,
             onClick: () => {
-              yN((() => RN.d.updateShaderPack(HN, {
-                packId: gN,
-                listed: !eN.listed
+              Hs((() => ls.e.updateShaderPack(bs, {
+                packId: gs,
+                listed: !Gs.listed
               })))
             },
-            children: [(0, GN.jsx)(wN.d, {
-              name: eN.listed ? "eye-slash" : "eye"
-            }), " ", uN(eN.listed ? "shaderPackListing:unlist" : "shaderPackListing:relist")]
-          }), !eN.isBanned && (0, GN.jsxs)(rN.f, {
-            disabled: dN,
+            children: [(0, Os.jsx)(ys.e, {
+              name: Gs.listed ? "eye-slash" : "eye"
+            }), " ", Es(Gs.listed ? "shaderPackListing:unlist" : "shaderPackListing:relist")]
+          }), !Gs.isBanned && (0, Os.jsxs)(Us.h, {
+            disabled: Ps,
             onClick: () => {
-              XN(!TN)
+              Cs(!Qs)
             },
-            children: [(0, GN.jsx)(wN.d, {
+            children: [(0, Os.jsx)(ys.e, {
               name: "upload"
-            }), " ", uN("shaderPackListing:uploadVersion")]
-          }), (0, GN.jsxs)(rN.W, {
-            disabled: dN || eN.isBanned,
+            }), " ", Es("shaderPackListing:uploadVersion")]
+          }), (0, Os.jsxs)(Us._, {
+            disabled: Ps || Gs.isBanned,
             onClick: () => {
               !async function() {
-                !0 === await ZN.NotificationProvider.showPromptPopup({
+                !0 === await Fs.NotificationProvider.showPromptPopup({
                   title: "shaderPackListing:deleteTitle",
                   subtitle: "shaderPackListing:deleteSubtitle",
                   confirmText: "general:delete",
                   cancelText: "general:cancel",
                   destructive: !0
-                }).getResult() && await yN((() => RN.d.deleteShaderPack(HN, gN)), (() => {
-                  KN(`${bN.S}?section=mine`, {
+                }).getResult() && await Hs((() => ls.e.deleteShaderPack(bs, gs)), (() => {
+                  Ks(`${zs.U}?section=mine`, {
                     replace: !0
                   })
                 }))
               }()
             },
-            children: [(0, GN.jsx)(wN.d, {
+            children: [(0, Os.jsx)(ys.e, {
               name: "trash-can"
-            }), " ", uN("general:delete")]
-          }), CN && (0, GN.jsxs)(rN.W, {
-            disabled: dN,
+            }), " ", Es("general:delete")]
+          }), Ts && (0, Os.jsxs)(Us._, {
+            disabled: Ps,
             onClick: () => {
-              yN((() => RN.d.setShaderPackBanned(HN, gN, !eN.isBanned)))
+              Hs((() => ls.e.setShaderPackBanned(bs, gs, !Gs.isBanned)))
             },
-            children: [(0, GN.jsx)(wN.d, {
-              name: eN.isBanned ? "circle-check" : "ban"
-            }), " ", eN.isBanned ? "Unban" : "Ban"]
+            children: [(0, Os.jsx)(ys.e, {
+              name: Gs.isBanned ? "circle-check" : "ban"
+            }), " ", Gs.isBanned ? "Unban" : "Ban"]
           })]
-        }), TN && (0, GN.jsx)(tN.Suspense, {
-          fallback: (0, GN.jsx)(FN.c, {}),
-          children: (0, GN.jsx)(sN, {
+        }), Qs && (0, Os.jsx)(us.Suspense, {
+          fallback: (0, Os.jsx)(os.d, {}),
+          children: (0, Os.jsx)(Is, {
             existing: {
-              packId: gN,
-              name: JN,
-              description: cN
+              packId: gs,
+              name: rs,
+              description: es
             },
             onPublished: () => {
-              XN(!1), ON()
+              Cs(!1), ns()
             }
           })
         })]
       })
     }
-    var oN = eN(99),
-      yN = eN(2378),
-      CN = eN(1507),
-      MN = eN(7447),
-      DN = eN(1448),
-      pN = eN(9067),
-      vN = eN(9060),
-      IN = eN(9079);
+    var Bs = Gs(81),
+      Hs = Gs(2269),
+      Ts = Gs(1469),
+      hs = Gs(7299),
+      Ss = Gs(1396),
+      ts = Gs(8831),
+      Rs = Gs(8824),
+      Ws = Gs(8842);
 
-    function SN(NN) {
+    function Vs(ss) {
       let {
-        item: nN
-      } = NN;
+        item: ws
+      } = ss;
       const {
-        t: eN
-      } = (0, YN.D)(), [ON] = (0, pN.g)(), [uN, KN] = (0, tN.useState)(ON), [HN, FN] = (0, tN.useState)(!1), [fN, rN] = (0, tN.useState)(!1), {
-        s3Url: dN
-      } = DN.clientSideServerUrls, {
-        width: LN,
-        height: BN
-      } = VN.w.large, jN = (0, VN.y)(dN, nN, uN, "large"), {
-        renderVersion: TN
-      } = nN;
-      return (0, GN.jsxs)("div", {
+        t: Gs
+      } = (0, ms.B)(), [ns] = (0, ts.i)(), [Es, Ks] = (0, us.useState)(ns), [bs, os] = (0, us.useState)(!1), [Zs, Us] = (0, us.useState)(!1), {
+        s3Url: Ps
+      } = Ss.clientSideServerUrls, {
+        width: xs,
+        height: qs
+      } = cs.u.large, ks = (0, cs.v)(Ps, ws, Es, "large"), {
+        renderVersion: Qs
+      } = ws;
+      return (0, Os.jsxs)("div", {
         className: "ShaderPackPreviews",
-        children: [(0, GN.jsx)(IN.b, {
-          selected: uN,
-          onSelect: NN => {
-            KN(NN), FN(!1)
+        children: [(0, Os.jsx)(Ws.e, {
+          selected: Es,
+          onSelect: ss => {
+            Ks(ss), os(!1)
           },
-          imageUrl: NN => (0, VN.y)(dN, nN, NN, "thumb")
-        }), (0, GN.jsxs)("div", {
+          imageUrl: ss => (0, cs.v)(Ps, ws, ss, "thumb")
+        }), (0, Os.jsxs)("div", {
           className: "ShaderPackPreviewStage",
-          children: [!HN && (0, GN.jsxs)("button", {
+          children: [!bs && (0, Os.jsxs)("button", {
             type: "button",
             className: "ShaderPackPreviewMain",
-            title: null === TN ? void 0 : eN("shaderPackListing:fullSize"),
-            disabled: null === TN,
+            title: null === Qs ? void 0 : Gs("shaderPackListing:fullSize"),
+            disabled: null === Qs,
             onClick: () => {
-              rN(!0)
+              Us(!0)
             },
-            children: [(0, GN.jsx)("img", {
-              src: jN,
-              width: LN,
-              height: BN,
-              alt: eN(bN.eb[uN]),
+            children: [(0, Os.jsx)("img", {
+              src: ks,
+              width: xs,
+              height: qs,
+              alt: Gs(zs.gb[Es]),
               draggable: !1
-            }), (0, GN.jsx)(vN.c, {
-              item: nN
+            }), (0, Os.jsx)(Rs.c, {
+              item: ws
             })]
-          }), !HN && null !== TN && (0, GN.jsxs)(lN, {
+          }), !bs && null !== Qs && (0, Os.jsxs)(Ys, {
             side: "Right",
             onClick: () => {
-              FN(!0)
+              os(!0)
             },
-            children: [(0, GN.jsx)(wN.d, {
+            children: [(0, Os.jsx)(ys.e, {
               name: "arrows-left-right"
-            }), " ", eN("shaderPackListing:compare")]
-          }), HN && null !== TN && (0, GN.jsx)(QN, {
-            item: nN,
-            packUrl: jN,
-            baselineUrl: (0, VN.t)(dN, TN, uN, "large")
-          }), HN && (0, GN.jsx)(lN, {
+            }), " ", Gs("shaderPackListing:compare")]
+          }), bs && null !== Qs && (0, Os.jsx)(vs, {
+            item: ws,
+            packUrl: ks,
+            baselineUrl: (0, cs.r)(Ps, Qs, Es, "large")
+          }), bs && (0, Os.jsx)(Ys, {
             side: "Left",
             onClick: () => {
-              FN(!1)
+              os(!1)
             },
-            children: eN("shaderPackListing:withPack")
-          }), HN && (0, GN.jsx)(lN, {
+            children: Gs("shaderPackListing:withPack")
+          }), bs && (0, Os.jsx)(Ys, {
             side: "Right",
             onClick: () => {
-              FN(!1)
+              os(!1)
             },
-            children: eN("shaderPackListing:withoutPack")
+            children: Gs("shaderPackListing:withoutPack")
           })]
-        }), fN && (0, GN.jsx)(kN, {
-          fullUrl: (0, VN.y)(dN, nN, uN, "full"),
-          largeUrl: jN,
-          alt: eN(bN.eb[uN]),
+        }), Zs && (0, Os.jsx)(Ls, {
+          fullUrl: (0, cs.v)(Ps, ws, Es, "full"),
+          largeUrl: ks,
+          alt: Gs(zs.gb[Es]),
           onClose: () => {
-            rN(!1)
+            Us(!1)
           }
         })]
       })
     }
 
-    function kN(NN) {
+    function Ls(ss) {
       let {
-        fullUrl: nN,
-        largeUrl: eN,
-        alt: ON,
-        onClose: VN
-      } = NN;
-      const uN = (0, tN.useRef)(null);
-      return (0, CN.p)("popup", uN, VN), (0, tN.useEffect)((() => {
-        function NN(NN) {
-          "Escape" === NN.key && (NN.stopPropagation(), VN())
+        fullUrl: ws,
+        largeUrl: Gs,
+        alt: ns,
+        onClose: cs
+      } = ss;
+      const Es = (0, us.useRef)(null);
+      return (0, Ts.m)("popup", Es, cs), (0, us.useEffect)((() => {
+        function ss(ss) {
+          "Escape" === ss.key && (ss.stopPropagation(), cs())
         }
-        return window.addEventListener("keydown", NN, !0), () => {
-          window.removeEventListener("keydown", NN, !0)
+        return window.addEventListener("keydown", ss, !0), () => {
+          window.removeEventListener("keydown", ss, !0)
         }
-      }), [VN]), (0, oN.createPortal)((0, GN.jsxs)("div", {
-        ref: uN,
+      }), [cs]), (0, Bs.createPortal)((0, Os.jsxs)("div", {
+        ref: Es,
         className: "ShaderPackFullSize",
-        onClick: VN,
-        children: [(0, GN.jsx)("img", {
+        onClick: cs,
+        children: [(0, Os.jsx)("img", {
           className: "ShaderPackFullSizeImage",
-          src: nN,
-          alt: ON,
+          src: ws,
+          alt: ns,
           draggable: !1,
           style: {
-            backgroundImage: `url(${eN})`
+            backgroundImage: `url(${Gs})`
           }
-        }), (0, GN.jsx)(rN.i, {
+        }), (0, Os.jsx)(Us.n, {
           className: "ShaderPackFullSizeClose",
-          onClick: VN
+          onClick: cs
         })]
       }), document.body)
     }
-    const UN = 5;
+    const ps = 5;
 
-    function QN(NN) {
+    function vs(ss) {
       let {
-        item: nN,
-        packUrl: eN,
-        baselineUrl: ON
-      } = NN;
+        item: ws,
+        packUrl: Gs,
+        baselineUrl: ns
+      } = ss;
       const {
-        t: uN
-      } = (0, YN.D)(), [KN, HN] = (0, tN.useState)(50), FN = (0, tN.useRef)(!1), fN = (0, tN.useRef)(null), {
-        width: rN,
-        height: dN
-      } = VN.w.large;
+        t: Es
+      } = (0, ms.B)(), [Ks, bs] = (0, us.useState)(50), os = (0, us.useRef)(!1), Zs = (0, us.useRef)(null), {
+        width: Us,
+        height: Ps
+      } = cs.u.large;
 
-      function LN(NN) {
-        HN((nN => (0, yN.g)(nN + NN, 0, 100)))
+      function xs(ss) {
+        bs((ws => (0, Hs.e)(ws + ss, 0, 100)))
       }
 
-      function BN(NN) {
-        const nN = NN.currentTarget.getBoundingClientRect();
-        HN((0, yN.g)((NN.clientX - nN.left) / nN.width * 100, 0, 100))
+      function qs(ss) {
+        const ws = ss.currentTarget.getBoundingClientRect();
+        bs((0, Hs.e)((ss.clientX - ws.left) / ws.width * 100, 0, 100))
       }
-      return (0, MN.f)(fN, {
-        adjust: NN => {
-          LN(NN * UN)
+      return (0, hs.d)(Zs, {
+        adjust: ss => {
+          xs(ss * ps)
         },
-        setFraction: NN => {
-          HN(100 * NN)
+        setFraction: ss => {
+          bs(100 * ss)
         },
         endDrag: () => {}
-      }), (0, GN.jsxs)("div", {
-        ref: fN,
+      }), (0, Os.jsxs)("div", {
+        ref: Zs,
         className: "ShaderPackCompare",
         "data-pad-slider": "",
         "data-pad-focusable": "",
         role: "slider",
         tabIndex: 0,
-        "aria-label": uN("shaderPackListing:compare"),
+        "aria-label": Es("shaderPackListing:compare"),
         "aria-valuemin": 0,
         "aria-valuemax": 100,
-        "aria-valuenow": Math.round(KN),
+        "aria-valuenow": Math.round(Ks),
         style: {
-          "--split": `${KN}%`
+          "--split": `${Ks}%`
         },
-        onKeyDown: function(NN) {
-          const nN = "ArrowLeft" === NN.key ? -UN : "ArrowRight" === NN.key ? UN : 0;
-          0 !== nN && (NN.preventDefault(), LN(nN))
+        onKeyDown: function(ss) {
+          const ws = "ArrowLeft" === ss.key ? -ps : "ArrowRight" === ss.key ? ps : 0;
+          0 !== ws && (ss.preventDefault(), xs(ws))
         },
-        onPointerDown: NN => {
-          FN.current = !0, NN.currentTarget.setPointerCapture(NN.pointerId), BN(NN)
+        onPointerDown: ss => {
+          os.current = !0, ss.currentTarget.setPointerCapture(ss.pointerId), qs(ss)
         },
-        onPointerMove: NN => {
-          FN.current && BN(NN)
+        onPointerMove: ss => {
+          os.current && qs(ss)
         },
         onPointerUp: () => {
-          FN.current = !1
+          os.current = !1
         },
         onPointerCancel: () => {
-          FN.current = !1
+          os.current = !1
         },
-        children: [(0, GN.jsx)("img", {
+        children: [(0, Os.jsx)("img", {
           className: "ShaderPackCompareBaseline",
-          src: ON,
-          width: rN,
-          height: dN,
+          src: ns,
+          width: Us,
+          height: Ps,
           alt: "",
           draggable: !1,
           style: {
-            backgroundImage: `url(${eN})`
+            backgroundImage: `url(${Gs})`
           }
-        }), (0, GN.jsx)("div", {
+        }), (0, Os.jsx)("div", {
           className: "ShaderPackCompareLine"
-        }), (0, GN.jsx)("img", {
+        }), (0, Os.jsx)("img", {
           className: "ShaderPackComparePack",
-          src: eN,
-          width: rN,
-          height: dN,
+          src: Gs,
+          width: Us,
+          height: Ps,
           alt: "",
           draggable: !1
-        }), (0, GN.jsx)(vN.c, {
-          item: nN,
+        }), (0, Os.jsx)(Rs.c, {
+          item: ws,
           className: "ShaderPackCompareNotice"
         })]
       })
     }
 
-    function lN(NN) {
+    function Ys(ss) {
       let {
-        side: nN,
-        onClick: eN,
-        children: tN
-      } = NN;
-      return (0, GN.jsx)("button", {
+        side: ws,
+        onClick: Gs,
+        children: us
+      } = ss;
+      return (0, Os.jsx)("button", {
         type: "button",
-        className: `ShaderPackStageButton ${nN}`,
-        onClick: eN,
-        children: (0, GN.jsx)("span", {
+        className: `ShaderPackStageButton ${ws}`,
+        onClick: Gs,
+        children: (0, Os.jsx)("span", {
           className: "ShaderPackStageButtonFace SmallTextBold",
-          children: tN
+          children: us
         })
       })
     }
-    var xN = eN(7421),
-      aN = eN(1010),
-      PN = eN(1157),
-      EN = eN(5300);
-    const mN = {
+    var as = Gs(7275),
+      fs = Gs(950),
+      Ns = Gs(1098),
+      Xs = Gs(5180);
+    const As = {
       compiler: "shaderPack:compilerUnavailable",
       download: "shaderPackListing:useDownloadFailed",
       apiVersion: "shaderPackListing:useOtherApiVersion",
@@ -737,411 +737,411 @@ export const modules = {
       save: "shaderPack:saveFailed"
     };
 
-    function WN(NN) {
+    function ds(ss) {
       const {
-        userContext: nN
-      } = (0, hN.b)(), [ON, VN] = (0, tN.useState)(null), [uN, KN] = (0, tN.useState)(!1), [HN, FN] = (0, tN.useState)(!1), [fN, rN] = (0, tN.useState)(null), dN = null === NN || void 0 === NN ? void 0 : NN.packId, LN = null === NN || void 0 === NN ? void 0 : NN.sourceHash;
-      return (0, tN.useEffect)((() => {
-        if (KN(!1), rN(null), void 0 === dN) return;
-        let NN = !1;
-        return Promise.all([(0, XN.hasUsableWebGpuAdapter)(), (0, EN.e)()]).then((nN => {
-          let [eN, tN] = nN;
-          var ON;
-          NN || (VN(eN), KN((null === tN || void 0 === tN || null === (ON = tN.listing) || void 0 === ON ? void 0 : ON.packId) === dN && tN.listing.sourceHash === LN))
-        })).catch((nN => {
-          console.error("Failed to check whether this shader pack can be used", nN), NN || VN(!1)
+        userContext: ws
+      } = (0, Ms.d)(), [ns, cs] = (0, us.useState)(null), [Es, Ks] = (0, us.useState)(!1), [bs, os] = (0, us.useState)(!1), [Zs, Us] = (0, us.useState)(null), Ps = null === ss || void 0 === ss ? void 0 : ss.packId, xs = null === ss || void 0 === ss ? void 0 : ss.sourceHash;
+      return (0, us.useEffect)((() => {
+        if (Ks(!1), Us(null), void 0 === Ps) return;
+        let ss = !1;
+        return Promise.all([(0, Cs.hasUsableWebGpuAdapter)(), (0, Xs.c)()]).then((ws => {
+          let [Gs, us] = ws;
+          var ns;
+          ss || (cs(Gs), Ks((null === us || void 0 === us || null === (ns = us.listing) || void 0 === ns ? void 0 : ns.packId) === Ps && us.listing.sourceHash === xs))
+        })).catch((ws => {
+          console.error("Failed to check whether this shader pack can be used", ws), ss || cs(!1)
         })), () => {
-          NN = !0
+          ss = !0
         }
-      }), [dN, LN]), {
-        webGpuUsable: ON,
-        inUse: uN,
-        busy: HN,
-        errorKey: fN,
+      }), [Ps, xs]), {
+        webGpuUsable: ns,
+        inUse: Es,
+        busy: bs,
+        errorKey: Zs,
         use: () => {
-          null !== NN && async function(NN) {
-            FN(!0), rN(null);
+          null !== ss && async function(ss) {
+            os(!0), Us(null);
             try {
               const {
-                installListedShaderPack: tN
-              } = await Promise.all([eN.e(101), eN.e(163), eN.e(161), eN.e(341)]).then((() => eN(45257))), ON = await tN({
-                packId: NN.packId,
-                sourceHash: NN.sourceHash,
-                name: NN.name,
-                ownerName: NN.ownerName,
-                description: NN.description
+                installListedShaderPack: us
+              } = await Promise.all([Gs.e(101), Gs.e(163), Gs.e(161), Gs.e(341)]).then((() => Gs(45002))), ns = await us({
+                packId: ss.packId,
+                sourceHash: ss.sourceHash,
+                name: ss.name,
+                ownerName: ss.ownerName,
+                description: ss.description
               });
-              if ("failed" === ON.kind) return void rN(mN[ON.reason]);
-              KN(!0), RN.d.recordShaderPackDownload(nN, NN.packId).catch((NN => {
-                console.error("Failed to count a shader pack's download", NN)
-              })), (0, xN.m)()
-            } catch (tN) {
-              console.error("Failed to use the shader pack", tN), rN("shaderPack:unexpectedError")
+              if ("failed" === ns.kind) return void Us(As[ns.reason]);
+              Ks(!0), ls.e.recordShaderPackDownload(ws, ss.packId).catch((ss => {
+                console.error("Failed to count a shader pack's download", ss)
+              })), (0, as.n)()
+            } catch (us) {
+              console.error("Failed to use the shader pack", us), Us("shaderPack:unexpectedError")
             } finally {
-              FN(!1)
+              os(!1)
             }
-          }(NN)
+          }(ss)
         }
       }
     }
 
-    function zN(NN) {
+    function is(ss) {
       let {
-        packUse: nN
-      } = NN;
+        packUse: ws
+      } = ss;
       const {
-        t: eN
-      } = (0, YN.D)(), {
-        webGpuUsable: tN,
-        inUse: ON,
-        busy: VN,
-        errorKey: uN,
-        use: KN
-      } = nN, HN = (0, PN.b)(), FN = ON && !HN;
-      return (0, GN.jsxs)("div", {
+        t: Gs
+      } = (0, ms.B)(), {
+        webGpuUsable: us,
+        inUse: ns,
+        busy: cs,
+        errorKey: Es,
+        use: Ks
+      } = ws, bs = (0, Ns.c)(), os = ns && !bs;
+      return (0, Os.jsxs)("div", {
         className: "ShaderPackUse",
-        children: [(0, GN.jsxs)(rN.m, {
-          disabled: !0 !== tN || ON || HN,
-          loading: VN,
-          onClick: KN,
-          children: [(0, GN.jsx)(wN.d, {
-            name: FN ? "check" : "download"
-          }), " ", eN(FN ? "shaderPackListing:inUse" : "shaderPackListing:use")]
-        }), HN && (0, GN.jsx)("div", {
+        children: [(0, Os.jsxs)(Us.q, {
+          disabled: !0 !== us || ns || bs,
+          loading: cs,
+          onClick: Ks,
+          children: [(0, Os.jsx)(ys.e, {
+            name: os ? "check" : "download"
+          }), " ", Gs(os ? "shaderPackListing:inUse" : "shaderPackListing:use")]
+        }), bs && (0, Os.jsx)("div", {
           className: "ShaderPackUseNote",
-          children: eN("shaderPack:pausedOnIos")
-        }), !HN && !1 === tN && (0, GN.jsx)("div", {
+          children: Gs("shaderPack:pausedOnIos")
+        }), !bs && !1 === us && (0, Os.jsx)("div", {
           className: "ShaderPackUseNote",
-          children: eN((0, aN.k)() ? "shaderPack:needsWebGpuDisabledUntilRestart" : "shaderPack:needsWebGpu")
-        }), uN && (0, GN.jsx)("div", {
+          children: Gs((0, fs.j)() ? "shaderPack:needsWebGpuDisabledUntilRestart" : "shaderPack:needsWebGpu")
+        }), Es && (0, Os.jsx)("div", {
           className: "ShaderPackUseNote Error",
-          children: eN(uN)
+          children: Gs(Es)
         })]
       })
     }
 
-    function qN() {
-      var NN;
+    function sw() {
+      var ss;
       const {
-        t: nN
-      } = (0, YN.D)(), eN = (0, fN.useNavigatePreserveSearch)(), {
-        packId: VN
-      } = (0, ON.I)(), {
-        userContext: uN,
-        isUserContextUpdating: KN
-      } = (0, hN.b)(), [dN, BN] = (0, tN.useState)(null), [jN, XN] = (0, tN.useState)(null), [gN, JN] = (0, tN.useState)(0), iN = (0, tN.useRef)(0);
+        t: ws
+      } = (0, ms.B)(), Gs = (0, Zs.useNavigatePreserveSearch)(), {
+        packId: cs
+      } = (0, ns.y)(), {
+        userContext: Es,
+        isUserContextUpdating: Ks
+      } = (0, Ms.d)(), [Ps, qs] = (0, us.useState)(null), [ks, Cs] = (0, us.useState)(null), [gs, rs] = (0, us.useState)(0), Ds = (0, us.useRef)(0);
 
-      function wN() {
-        var NN;
-        null !== (NN = (0, fN.getPreviousLocation)()) && void 0 !== NN && NN.startsWith(bN.S) ? eN(-1) : eN(bN.S)
-      }(0, TN.d)(wN), (0, pN.c)(), (0, tN.useEffect)((() => {
-        if (KN || void 0 === VN) return;
-        const NN = ++iN.current;
-        XN(null), RN.d.getShaderPack(uN, VN).then((nN => {
-          iN.current === NN && BN(nN)
-        })).catch((nN => {
-          iN.current === NN && (console.error("Failed to get the shader pack", nN), BN(null), XN({
-            error: nN
+      function ys() {
+        var ss;
+        null !== (ss = (0, Zs.getPreviousLocation)()) && void 0 !== ss && ss.startsWith(zs.U) ? Gs(-1) : Gs(zs.U)
+      }(0, Qs.d)(ys), (0, ts.d)(), (0, us.useEffect)((() => {
+        if (Ks || void 0 === cs) return;
+        const ss = ++Ds.current;
+        Cs(null), ls.e.getShaderPack(Es, cs).then((ws => {
+          Ds.current === ss && qs(ws)
+        })).catch((ws => {
+          Ds.current === ss && (console.error("Failed to get the shader pack", ws), qs(null), Cs({
+            error: ws
           }))
         }))
-      }), [VN, uN, KN, gN]);
-      const ZN = () => {
-          JN((NN => NN + 1))
+      }), [cs, Es, Ks, gs]);
+      const Fs = () => {
+          rs((ss => ss + 1))
         },
-        sN = (null === dN || void 0 === dN ? void 0 : dN.packId) === VN ? dN : null,
-        oN = (0, pN.h)(),
-        yN = WN(null !== (NN = null === sN || void 0 === sN ? void 0 : sN.live) && void 0 !== NN ? NN : null),
-        CN = null !== sN && void 0 !== sN && sN.live ? (0, GN.jsx)(AN, {
-          item: sN.live,
-          favourites: oN,
-          packUse: yN
+        Is = (null === Ps || void 0 === Ps ? void 0 : Ps.packId) === cs ? Ps : null,
+        Bs = (0, ts.k)(),
+        Hs = ds(null !== (ss = null === Is || void 0 === Is ? void 0 : Is.live) && void 0 !== ss ? ss : null),
+        Ts = null !== Is && void 0 !== Is && Is.live ? (0, Os.jsx)(ww, {
+          item: Is.live,
+          favourites: Bs,
+          packUse: Hs
         }) : null;
-      return (0, GN.jsxs)("article", {
+      return (0, Os.jsxs)("article", {
         className: "ShaderPackInformation AnimFadeIn",
-        children: [null !== sN && (0, GN.jsx)(LN.d, {
-          meta: (0, HN.Z)(sN.name)
-        }), (0, GN.jsx)(rN.d, {
-          onClick: wN,
-          children: nN("shaderPackListing:backToPacks")
-        }), null === sN && null === jN && (0, GN.jsx)("div", {
+        children: [null !== Is && (0, Os.jsx)(xs.d, {
+          meta: (0, bs.Q)(Is.name)
+        }), (0, Os.jsx)(Us.d, {
+          onClick: ys,
+          children: ws("shaderPackListing:backToPacks")
+        }), null === Is && null === ks && (0, Os.jsx)("div", {
           className: "ShaderPackInformationMessage",
-          children: (0, GN.jsx)(FN.c, {})
-        }), null !== jN && (0, GN.jsxs)("div", {
+          children: (0, Os.jsx)(os.d, {})
+        }), null !== ks && (0, Os.jsxs)("div", {
           className: "ShaderPackInformationMessage",
-          children: [(0, bN.u)(jN.error, nN, "shaderPackListing:loadPackFailed"), (0, GN.jsx)(rN.f, {
-            onClick: ZN,
-            children: nN("general:tryAgain")
+          children: [(0, zs.x)(ks.error, ws, "shaderPackListing:loadPackFailed"), (0, Os.jsx)(Us.h, {
+            onClick: Fs,
+            children: ws("general:tryAgain")
           })]
-        }), null !== sN && null === jN && (0, GN.jsxs)("div", {
+        }), null !== Is && null === ks && (0, Os.jsxs)("div", {
           className: "ShaderPackInformationBody",
-          children: [(0, GN.jsxs)("header", {
+          children: [(0, Os.jsxs)("header", {
             className: "ShaderPackInformationHeader",
-            children: [(0, GN.jsx)("h1", {
+            children: [(0, Os.jsx)("h1", {
               className: "FullyFancyText",
-              children: sN.name
-            }), CN]
-          }), sN.live && (0, GN.jsx)(SN, {
-            item: sN.live
-          }), sN.live && (0, GN.jsx)(Nn, {
-            item: sN.live,
-            ownerPreview: sN.ownerPreview,
-            bloxdhubSlug: sN.bloxdhubSlug,
-            actions: CN
-          }), sN.owner && (0, GN.jsx)(cN, {
-            details: sN,
-            owner: sN.owner,
-            onChanged: ZN
+              children: Is.name
+            }), Ts]
+          }), Is.live && (0, Os.jsx)(Vs, {
+            item: Is.live
+          }), Is.live && (0, Os.jsx)(Gw, {
+            item: Is.live,
+            ownerPreview: Is.ownerPreview,
+            bloxdhubSlug: Is.bloxdhubSlug,
+            actions: Ts
+          }), Is.owner && (0, Os.jsx)(es, {
+            details: Is,
+            owner: Is.owner,
+            onChanged: Fs
           })]
         })]
       })
     }
 
-    function AN(NN) {
+    function ww(ss) {
       let {
-        item: nN,
-        favourites: eN,
-        packUse: tN
-      } = NN;
-      const ON = eN.isFavourite(nN.packId);
-      return (0, GN.jsxs)("div", {
+        item: ws,
+        favourites: Gs,
+        packUse: us
+      } = ss;
+      const ns = Gs.isFavourite(ws.packId);
+      return (0, Os.jsxs)("div", {
         className: "ShaderPackInformationActions",
-        children: [XN.featureFlags.settings.canUseShaderPacks && (0, GN.jsx)(zN, {
-          packUse: tN
-        }), (0, GN.jsx)(rN.z, {
+        children: [Cs.featureFlags.settings.canUseShaderPacks && (0, Os.jsx)(is, {
+          packUse: us
+        }), (0, Os.jsx)(Us.z, {
           className: "ShaderPackInformationLike",
           onClick: () => {
-            eN.toggle(nN.packId)
+            Gs.toggle(ws.packId)
           },
-          isLiked: !0 === ON,
-          isLoading: null === ON
+          isLiked: !0 === ns,
+          isLoading: null === ns
         })]
       })
     }
 
-    function Nn(NN) {
+    function Gw(ss) {
       let {
-        item: nN,
-        ownerPreview: eN,
-        bloxdhubSlug: tN,
-        actions: ON
-      } = NN;
+        item: ws,
+        ownerPreview: Gs,
+        bloxdhubSlug: us,
+        actions: ns
+      } = ss;
       const {
-        t: KN
-      } = (0, YN.D)(), HN = (0, jN.s)(), FN = null === tN ? null : (0, VN.d)(tN);
-      return (0, GN.jsxs)("div", {
+        t: Ks
+      } = (0, ms.B)(), bs = (0, ks.o)(), os = null === us ? null : (0, cs.g)(us);
+      return (0, Os.jsxs)("div", {
         className: "ShaderPackFacts",
-        children: [nN.description && (0, GN.jsx)("p", {
+        children: [ws.description && (0, Os.jsx)("p", {
           className: "ShaderPackDescription",
-          children: nN.description
-        }), (0, GN.jsxs)("div", {
+          children: ws.description
+        }), (0, Os.jsxs)("div", {
           className: "ShaderPackFeatureList",
-          children: [(null !== eN || null !== FN) && (0, GN.jsx)("div", {
+          children: [(null !== Gs || null !== os) && (0, Os.jsx)("div", {
             className: "ShaderPackAuthor",
-            children: null !== eN ? (0, GN.jsxs)(GN.Fragment, {
-              children: [(0, GN.jsx)(BN.c, {
-                playerSocialPreview: eN,
+            children: null !== Gs ? (0, Os.jsxs)(Os.Fragment, {
+              children: [(0, Os.jsx)(qs.f, {
+                playerSocialPreview: Gs,
                 showLocation: !1,
                 linkToProfile: !0
-              }), null !== FN && (0, GN.jsx)("a", {
+              }), null !== os && (0, Os.jsx)("a", {
                 className: "ShaderPackBloxdhubLogo",
-                href: FN,
+                href: os,
                 target: "_blank",
                 rel: "noopener noreferrer",
-                children: (0, GN.jsx)("img", {
-                  src: gN,
-                  alt: VN.b
+                children: (0, Os.jsx)("img", {
+                  src: gs,
+                  alt: cs.e
                 })
               })]
-            }) : (0, GN.jsxs)("a", {
+            }) : (0, Os.jsxs)("a", {
               className: "ShaderPackBloxdhubName",
-              href: FN,
+              href: os,
               target: "_blank",
               rel: "noopener noreferrer",
-              children: [VN.b, (0, GN.jsx)("img", {
-                src: gN,
+              children: [cs.e, (0, Os.jsx)("img", {
+                src: gs,
                 alt: ""
               })]
             })
-          }), bN.x.filter((NN => nN.features.includes(NN))).map((NN => (0, GN.jsx)(fN.LinkPreserveSearch, {
+          }), zs.A.filter((ss => ws.features.includes(ss))).map((ss => (0, Os.jsx)(Zs.LinkPreserveSearch, {
             className: "ShaderPackFeature",
-            to: (0, bN.J)(NN),
-            children: KN(bN.L[NN])
-          }, NN)))]
-        }), ON, (0, GN.jsxs)("dl", {
+            to: (0, zs.L)(ss),
+            children: Ks(zs.O[ss])
+          }, ss)))]
+        }), ns, (0, Os.jsxs)("dl", {
           className: "ShaderPackFactList",
-          children: [(0, GN.jsxs)("div", {
-            children: [(0, GN.jsx)("dt", {
-              children: KN("shaderPackListing:downloads")
-            }), (0, GN.jsx)("dd", {
-              children: (0, uN.I)(nN.downloads)
+          children: [(0, Os.jsxs)("div", {
+            children: [(0, Os.jsx)("dt", {
+              children: Ks("shaderPackListing:downloads")
+            }), (0, Os.jsx)("dd", {
+              children: (0, Es.I)(ws.downloads)
             })]
-          }), (0, GN.jsx)(nn, {
-            label: KN("shaderPackListing:updated"),
-            time: nN.listedUpdatedAt,
-            now: HN
-          }), (0, GN.jsx)(nn, {
-            label: KN("shaderPackListing:created"),
-            time: nN.publishedAt,
-            now: HN
-          }), null !== nN.gpuCost && (0, GN.jsxs)("div", {
-            children: [(0, GN.jsx)("dt", {
-              children: KN("shaderPackListing:lag")
-            }), (0, GN.jsx)("dd", {
-              children: KN("shaderPackListing:lagPercent", {
-                percent: String((0, bN.P)(nN.gpuCost))
+          }), (0, Os.jsx)(uw, {
+            label: Ks("shaderPackListing:updated"),
+            time: ws.listedUpdatedAt,
+            now: bs
+          }), (0, Os.jsx)(uw, {
+            label: Ks("shaderPackListing:created"),
+            time: ws.publishedAt,
+            now: bs
+          }), null !== ws.gpuCost && (0, Os.jsxs)("div", {
+            children: [(0, Os.jsx)("dt", {
+              children: Ks("shaderPackListing:lag")
+            }), (0, Os.jsx)("dd", {
+              children: Ks("shaderPackListing:lagPercent", {
+                percent: String((0, zs.T)(ws.gpuCost))
               })
             })]
-          }), (0, GN.jsxs)("div", {
-            children: [(0, GN.jsx)("dt", {
-              children: KN("shaderPackListing:size")
-            }), (0, GN.jsx)("dd", {
-              children: KN("shaderPackListing:sizeValue", {
-                kilobytes: String((0, bN.N)(nN.sourceBytes))
+          }), (0, Os.jsxs)("div", {
+            children: [(0, Os.jsx)("dt", {
+              children: Ks("shaderPackListing:size")
+            }), (0, Os.jsx)("dd", {
+              children: Ks("shaderPackListing:sizeValue", {
+                kilobytes: String((0, zs.R)(ws.sourceBytes))
               })
             })]
-          }), (0, GN.jsxs)("div", {
-            children: [(0, GN.jsx)("dt", {
-              children: KN("shaderPackListing:files")
-            }), (0, GN.jsx)("dd", {
-              children: nN.fileCount
+          }), (0, Os.jsxs)("div", {
+            children: [(0, Os.jsx)("dt", {
+              children: Ks("shaderPackListing:files")
+            }), (0, Os.jsx)("dd", {
+              children: ws.fileCount
             })]
           })]
         })]
       })
     }
 
-    function nn(NN) {
+    function uw(ss) {
       let {
-        label: nN,
-        time: eN,
-        now: tN
-      } = NN;
+        label: ws,
+        time: Gs,
+        now: us
+      } = ss;
       const {
-        t: ON,
-        selectedLanguage: VN
-      } = (0, YN.D)(), uN = new Date(eN);
-      let HN = uN.toLocaleDateString();
-      if (tN - eN <= 30 * KN.j) {
-        const NN = (0, YN.l)(VN.code, "shaderPackListing:timeAgo");
-        HN = ON("shaderPackListing:timeAgo", {
-          time: (0, KN.qb)(NN, eN, tN)
+        t: ns,
+        selectedLanguage: cs
+      } = (0, ms.B)(), Es = new Date(Gs);
+      let bs = Es.toLocaleDateString();
+      if (us - Gs <= 30 * Ks.g) {
+        const ss = (0, ms.s)(cs.code, "shaderPackListing:timeAgo");
+        bs = ns("shaderPackListing:timeAgo", {
+          time: (0, Ks.jb)(ss, Gs, us)
         })
       }
-      return (0, GN.jsx)(dN.g, {
-        tooltipInner: uN.toLocaleString(),
-        children: (0, GN.jsxs)("div", {
-          children: [(0, GN.jsx)("dt", {
-            children: nN
-          }), (0, GN.jsx)("dd", {
-            children: HN
+      return (0, Os.jsx)(Ps.e, {
+        tooltipInner: Es.toLocaleString(),
+        children: (0, Os.jsxs)("div", {
+          children: [(0, Os.jsx)("dt", {
+            children: ws
+          }), (0, Os.jsx)("dd", {
+            children: bs
           })]
         })
       })
     }
   },
-  9060: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => KN
+  8824: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => Ks
     });
-    var tN = eN(1354),
-      ON = eN.n(tN),
-      VN = eN(1441),
-      uN = eN(1521);
+    var us = Gs(1294),
+      ns = Gs.n(us),
+      cs = Gs(1389),
+      Es = Gs(1481);
 
-    function KN(NN) {
+    function Ks(ss) {
       let {
-        item: nN,
-        className: eN
-      } = NN;
+        item: ws,
+        className: Gs
+      } = ss;
       const {
-        t: tN
-      } = (0, VN.D)();
-      return null === nN.renderId || nN.previewsOutdated ? (0, uN.jsx)("div", {
-        className: ON()("ShaderPackPreviewsNotice", eN),
-        children: (0, uN.jsx)("span", {
-          children: tN(null === nN.renderId ? "shaderPackListing:screenshotsNotGenerated" : "shaderPackListing:screenshotsNotRegenerated")
+        t: us
+      } = (0, cs.B)();
+      return null === ws.renderId || ws.previewsOutdated ? (0, Es.jsx)("div", {
+        className: ns()("ShaderPackPreviewsNotice", Gs),
+        children: (0, Es.jsx)("span", {
+          children: us(null === ws.renderId ? "shaderPackListing:screenshotsNotGenerated" : "shaderPackListing:screenshotsNotRegenerated")
         })
       }) : null
     }
   },
-  9079: (NN, nN, eN) => {
-    eN.d(nN, {
-      b: () => FN
+  8842: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => os
     });
-    var tN = eN(1354),
-      ON = eN.n(tN),
-      VN = eN(9051),
-      uN = eN(1441),
-      KN = eN(9043),
-      HN = eN(1521);
+    var us = Gs(1294),
+      ns = Gs.n(us),
+      cs = Gs(8819),
+      Es = Gs(1389),
+      Ks = Gs(8810),
+      bs = Gs(1481);
 
-    function FN(NN) {
+    function os(ss) {
       let {
-        selected: nN,
-        onSelect: eN,
-        imageUrl: tN
-      } = NN;
+        selected: ws,
+        onSelect: Gs,
+        imageUrl: us
+      } = ss;
       const {
-        t: FN
-      } = (0, uN.D)();
-      return (0, HN.jsx)("div", {
+        t: os
+      } = (0, Es.B)();
+      return (0, bs.jsx)("div", {
         className: "ShaderPackViewPicker",
-        children: VN.F.map((NN => {
-          const VN = tN(NN);
-          return (0, HN.jsxs)("button", {
+        children: cs.E.map((ss => {
+          const cs = us(ss);
+          return (0, bs.jsxs)("button", {
             type: "button",
-            "aria-pressed": NN === nN,
-            className: ON()("ShaderPackViewOption", {
-              Selected: NN === nN
+            "aria-pressed": ss === ws,
+            className: ns()("ShaderPackViewOption", {
+              Selected: ss === ws
             }),
             onClick: () => {
-              eN(NN)
+              Gs(ss)
             },
-            children: [null !== VN && (0, HN.jsx)("img", {
-              src: VN,
+            children: [null !== cs && (0, bs.jsx)("img", {
+              src: cs,
               alt: "",
               loading: "lazy",
               draggable: !1
-            }), (0, HN.jsx)("span", {
+            }), (0, bs.jsx)("span", {
               className: "SmallTextBold",
-              children: FN(KN.eb[NN])
+              children: os(Ks.gb[ss])
             })]
-          }, NN)
+          }, ss)
         }))
       })
     }
   },
-  7447: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => VN,
-      f: () => uN
+  7299: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => cs,
+      d: () => Es
     });
-    var tN = eN(77);
-    const ON = new WeakMap,
-      VN = NN => {
-        var nN;
-        const eN = NN.closest("[data-pad-slider]");
-        return eN && null !== (nN = ON.get(eN)) && void 0 !== nN ? nN : null
+    var us = Gs(67);
+    const ns = new WeakMap,
+      cs = ss => {
+        var ws;
+        const Gs = ss.closest("[data-pad-slider]");
+        return Gs && null !== (ws = ns.get(Gs)) && void 0 !== ws ? ws : null
       },
-      uN = (NN, nN) => {
-        const eN = (0, tN.useRef)(nN);
-        eN.current = nN, (0, tN.useEffect)((() => {
-          if (NN.current) return ((NN, nN) => (ON.set(NN, nN), () => {
-            ON.get(NN) === nN && ON.delete(NN)
-          }))(NN.current, {
-            adjust: NN => {
-              eN.current.adjust(NN)
+      Es = (ss, ws) => {
+        const Gs = (0, us.useRef)(ws);
+        Gs.current = ws, (0, us.useEffect)((() => {
+          if (ss.current) return ((ss, ws) => (ns.set(ss, ws), () => {
+            ns.get(ss) === ws && ns.delete(ss)
+          }))(ss.current, {
+            adjust: ss => {
+              Gs.current.adjust(ss)
             },
-            setFraction: NN => {
-              eN.current.setFraction(NN)
+            setFraction: ss => {
+              Gs.current.setFraction(ss)
             },
             endDrag: () => {
-              eN.current.endDrag()
+              Gs.current.endDrag()
             }
           })
-        }), [NN])
+        }), [ss])
       }
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

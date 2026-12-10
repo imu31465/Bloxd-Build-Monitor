@@ -1,23 +1,23 @@
 export const id = 335;
 export const ids = [335];
 export const modules = {
-  45163: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => ON
+  44899: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => ns
     });
-    var tN = eN(44787);
+    var us = Gs(44520);
 
-    function ON(NN) {
-      return class extends NN {
+    function ns(ss) {
+      return class extends ss {
         constructor() {
           super(...arguments);
-          const NN = new.target;
-          if (!NN[Symbol.metadata]) {
-            const nN = Object.getPrototypeOf(NN)?.[Symbol.metadata];
-            NN[Symbol.metadata] = nN ? Object.create(nN) : {}
+          const ss = new.target;
+          if (!ss[Symbol.metadata]) {
+            const ws = Object.getPrototypeOf(ss)?.[Symbol.metadata];
+            ss[Symbol.metadata] = ws ? Object.create(ws) : {}
           }
-          const nN = (0, tN.b)(NN[Symbol.metadata]);
-          nN._imageProcessingConfiguration || (nN._imageProcessingConfiguration = {
+          const ws = (0, us.e)(ss[Symbol.metadata]);
+          ws._imageProcessingConfiguration || (ws._imageProcessingConfiguration = {
             type: 9,
             sourceName: void 0
           })
@@ -25,128 +25,128 @@ export const modules = {
         get imageProcessingConfiguration() {
           return this._imageProcessingConfiguration
         }
-        set imageProcessingConfiguration(NN) {
-          this._attachImageProcessingConfiguration(NN), this._markAllSubMeshesAsImageProcessingDirty && this._markAllSubMeshesAsImageProcessingDirty()
+        set imageProcessingConfiguration(ss) {
+          this._attachImageProcessingConfiguration(ss), this._markAllSubMeshesAsImageProcessingDirty && this._markAllSubMeshesAsImageProcessingDirty()
         }
-        _attachImageProcessingConfiguration(NN) {
-          NN !== this._imageProcessingConfiguration && (this._imageProcessingConfiguration && this._imageProcessingObserver && this._imageProcessingConfiguration.onUpdateParameters.remove(this._imageProcessingObserver), !NN && this.UW ? this._imageProcessingConfiguration = this.UW().imageProcessingConfiguration : NN && (this._imageProcessingConfiguration = NN), this._imageProcessingConfiguration && (this._imageProcessingObserver = this._imageProcessingConfiguration.onUpdateParameters.add((() => {
+        _attachImageProcessingConfiguration(ss) {
+          ss !== this._imageProcessingConfiguration && (this._imageProcessingConfiguration && this._imageProcessingObserver && this._imageProcessingConfiguration.onUpdateParameters.remove(this._imageProcessingObserver), !ss && this.RY ? this._imageProcessingConfiguration = this.RY().imageProcessingConfiguration : ss && (this._imageProcessingConfiguration = ss), this._imageProcessingConfiguration && (this._imageProcessingObserver = this._imageProcessingConfiguration.onUpdateParameters.add((() => {
             this._markAllSubMeshesAsImageProcessingDirty && this._markAllSubMeshesAsImageProcessingDirty()
           }))))
         }
         get cameraColorCurvesEnabled() {
           return this.imageProcessingConfiguration.colorCurvesEnabled
         }
-        set cameraColorCurvesEnabled(NN) {
-          this.imageProcessingConfiguration.colorCurvesEnabled = NN
+        set cameraColorCurvesEnabled(ss) {
+          this.imageProcessingConfiguration.colorCurvesEnabled = ss
         }
         get cameraColorGradingEnabled() {
           return this.imageProcessingConfiguration.colorGradingEnabled
         }
-        set cameraColorGradingEnabled(NN) {
-          this.imageProcessingConfiguration.colorGradingEnabled = NN
+        set cameraColorGradingEnabled(ss) {
+          this.imageProcessingConfiguration.colorGradingEnabled = ss
         }
         get cameraToneMappingEnabled() {
           return this._imageProcessingConfiguration.toneMappingEnabled
         }
-        set cameraToneMappingEnabled(NN) {
-          this._imageProcessingConfiguration.toneMappingEnabled = NN
+        set cameraToneMappingEnabled(ss) {
+          this._imageProcessingConfiguration.toneMappingEnabled = ss
         }
         get cameraExposure() {
           return this._imageProcessingConfiguration.exposure
         }
-        set cameraExposure(NN) {
-          this._imageProcessingConfiguration.exposure = NN
+        set cameraExposure(ss) {
+          this._imageProcessingConfiguration.exposure = ss
         }
         get cameraContrast() {
           return this._imageProcessingConfiguration.contrast
         }
-        set cameraContrast(NN) {
-          this._imageProcessingConfiguration.contrast = NN
+        set cameraContrast(ss) {
+          this._imageProcessingConfiguration.contrast = ss
         }
         get cameraColorGradingTexture() {
           return this._imageProcessingConfiguration.colorGradingTexture
         }
-        set cameraColorGradingTexture(NN) {
-          this._imageProcessingConfiguration.colorGradingTexture = NN
+        set cameraColorGradingTexture(ss) {
+          this._imageProcessingConfiguration.colorGradingTexture = ss
         }
         get cameraColorCurves() {
           return this._imageProcessingConfiguration.colorCurves
         }
-        set cameraColorCurves(NN) {
-          this._imageProcessingConfiguration.colorCurves = NN
+        set cameraColorCurves(ss) {
+          this._imageProcessingConfiguration.colorCurves = ss
         }
       }
     }
   },
-  45058: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => VN,
-      f: () => ON
+  44786: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => cs,
+      h: () => ns
     });
-    var tN = eN(45061);
+    var us = Gs(44789);
 
-    function ON(NN) {
-      return class extends NN {
+    function ns(ss) {
+      return class extends ss {
         constructor() {
           super(...arguments), this.IMAGEPROCESSING = !1, this.WHITEBALANCE = !1, this.VIGNETTE = !1, this.VIGNETTEBLENDMODEMULTIPLY = !1, this.VIGNETTEBLENDMODEOPAQUE = !1, this.TONEMAPPING = 0, this.CONTRAST = !1, this.COLORCURVES = !1, this.COLORGRADING = !1, this.COLORGRADING3D = !1, this.SAMPLER3DGREENDEPTH = !1, this.SAMPLER3DBGRMAP = !1, this.DITHER = !1, this.IMAGEPROCESSINGPOSTPROCESS = !1, this.SKIPFINALCOLORCLAMP = !1, this.EXPOSURE = !1
         }
       }
     }
-    class VN extends tN.d {
+    class cs extends us.d {
       constructor() {
         super(), this.IMAGEPROCESSING = !1, this.WHITEBALANCE = !1, this.VIGNETTE = !1, this.VIGNETTEBLENDMODEMULTIPLY = !1, this.VIGNETTEBLENDMODEOPAQUE = !1, this.TONEMAPPING = 0, this.CONTRAST = !1, this.COLORCURVES = !1, this.COLORGRADING = !1, this.COLORGRADING3D = !1, this.SAMPLER3DGREENDEPTH = !1, this.SAMPLER3DBGRMAP = !1, this.DITHER = !1, this.IMAGEPROCESSINGPOSTPROCESS = !1, this.EXPOSURE = !1, this.SKIPFINALCOLORCLAMP = !1, this.rebuild()
       }
     }
   },
-  45128: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => rN
+  44861: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => Us
     });
-    var tN = eN(44781),
-      ON = eN(45063),
-      VN = eN(44785),
-      uN = eN(45114),
-      KN = eN(45061),
-      HN = eN(45132),
-      FN = eN(45104);
-    class fN extends KN.d {
+    var us = Gs(44511),
+      ns = Gs(44796),
+      cs = Gs(44513),
+      Es = Gs(44846),
+      Ks = Gs(44789),
+      bs = Gs(44865),
+      os = Gs(44832);
+    class Zs extends Ks.d {
       constructor() {
         super(...arguments), this.DETAIL = !1, this.DETAILDIRECTUV = 0, this.DETAIL_NORMALBLENDMETHOD = 0
       }
     }
-    let rN = (() => {
-      var NN, nN, eN, KN;
-      let rN, dN, LN, BN, jN, TN, hN = HN.b,
-        RN = [],
-        XN = [],
-        YN = [],
-        gN = [],
-        JN = [],
-        iN = [],
-        wN = [],
-        ZN = [],
-        bN = [],
-        GN = [],
-        sN = [],
-        cN = [];
-      return NN = class extends hN {
+    let Us = (() => {
+      var ss, ws, Gs, Ks;
+      let Us, Ps, xs, qs, ks, Qs, Ms = bs.b,
+        ls = [],
+        Cs = [],
+        ms = [],
+        gs = [],
+        rs = [],
+        Ds = [],
+        ys = [],
+        Fs = [],
+        zs = [],
+        Os = [],
+        Is = [],
+        es = [];
+      return ss = class extends Ms {
         get texture() {
-          return (0, tN.b)(this, nN, "f")
+          return (0, us.b)(this, ws, "f")
         }
-        set texture(NN) {
-          (0, tN.f)(this, nN, NN, "f")
+        set texture(ss) {
+          (0, us.e)(this, ws, ss, "f")
         }
         get normalBlendMethod() {
-          return (0, tN.b)(this, eN, "f")
+          return (0, us.b)(this, Gs, "f")
         }
-        set normalBlendMethod(NN) {
-          (0, tN.f)(this, eN, NN, "f")
+        set normalBlendMethod(ss) {
+          (0, us.e)(this, Gs, ss, "f")
         }
         get isEnabled() {
-          return (0, tN.b)(this, KN, "f")
+          return (0, us.b)(this, Ks, "f")
         }
-        set isEnabled(NN) {
-          (0, tN.f)(this, KN, NN, "f")
+        set isEnabled(ss) {
+          (0, us.e)(this, Ks, ss, "f")
         }
         _markAllSubMeshesAsTexturesDirty() {
           this._enable(this._isEnabled), this._internalMarkAllSubMeshesAsTexturesDirty()
@@ -154,42 +154,42 @@ export const modules = {
         isCompatible() {
           return !0
         }
-        constructor(NN) {
-          let VN = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-          super(NN, "DetailMap", 140, new fN, VN), this._texture = null, nN.set(this, (0, tN.m)(this, RN, void 0)), this.diffuseBlendLevel = ((0, tN.m)(this, XN), (0, tN.m)(this, YN, 1)), this.roughnessBlendLevel = ((0, tN.m)(this, gN), (0, tN.m)(this, JN, 1)), this.bumpLevel = ((0, tN.m)(this, iN), (0, tN.m)(this, wN, 1)), this._normalBlendMethod = ((0, tN.m)(this, ZN), ON.c.MATERIAL_NORMALBLENDMETHOD_WHITEOUT), eN.set(this, (0, tN.m)(this, bN, void 0)), this._isEnabled = ((0, tN.m)(this, GN), !1), KN.set(this, (0, tN.m)(this, sN, !1)), this._internalMarkAllSubMeshesAsTexturesDirty = (0, tN.m)(this, cN), this._internalMarkAllSubMeshesAsTexturesDirty = NN._dirtyCallbacks[1]
+        constructor(ss) {
+          let cs = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+          super(ss, "DetailMap", 140, new Zs, cs), this._texture = null, ws.set(this, (0, us.g)(this, ls, void 0)), this.diffuseBlendLevel = ((0, us.g)(this, Cs), (0, us.g)(this, ms, 1)), this.roughnessBlendLevel = ((0, us.g)(this, gs), (0, us.g)(this, rs, 1)), this.bumpLevel = ((0, us.g)(this, Ds), (0, us.g)(this, ys, 1)), this._normalBlendMethod = ((0, us.g)(this, Fs), ns.b.MATERIAL_NORMALBLENDMETHOD_WHITEOUT), Gs.set(this, (0, us.g)(this, zs, void 0)), this._isEnabled = ((0, us.g)(this, Os), !1), Ks.set(this, (0, us.g)(this, Is, !1)), this._internalMarkAllSubMeshesAsTexturesDirty = (0, us.g)(this, es), this._internalMarkAllSubMeshesAsTexturesDirty = ss._dirtyCallbacks[1]
         }
-        isReadyForSubMesh(NN, nN, eN) {
-          return !this._isEnabled || !(NN._areTexturesDirty && nN.texturesEnabled && eN.getCaps().standardDerivatives && this._texture && uN.d.DetailTextureEnabled && !this._texture.isReady())
+        isReadyForSubMesh(ss, ws, Gs) {
+          return !this._isEnabled || !(ss._areTexturesDirty && ws.texturesEnabled && Gs.getCaps().standardDerivatives && this._texture && Es.e.DetailTextureEnabled && !this._texture.isReady())
         }
-        prepareDefines(NN, nN) {
+        prepareDefines(ss, ws) {
           if (this._isEnabled) {
-            NN.DETAIL_NORMALBLENDMETHOD = this._normalBlendMethod;
-            const eN = nN.zB();
-            NN._areTexturesDirty && (eN.getCaps().standardDerivatives && this._texture && uN.d.DetailTextureEnabled && this._isEnabled ? ((0, FN.gb)(this._texture, NN, "DETAIL"), NN.DETAIL_NORMALBLENDMETHOD = this._normalBlendMethod) : NN.DETAIL = !1)
-          } else NN.DETAIL = !1
+            ss.DETAIL_NORMALBLENDMETHOD = this._normalBlendMethod;
+            const Gs = ws.NP();
+            ss._areTexturesDirty && (Gs.getCaps().standardDerivatives && this._texture && Es.e.DetailTextureEnabled && this._isEnabled ? ((0, os.Q)(this._texture, ss, "DETAIL"), ss.DETAIL_NORMALBLENDMETHOD = this._normalBlendMethod) : ss.DETAIL = !1)
+          } else ss.DETAIL = !1
         }
-        bindForSubMesh(NN, nN) {
+        bindForSubMesh(ss, ws) {
           if (!this._isEnabled) return;
-          const eN = this._material.isFrozen;
-          NN.useUbo && eN && NN.isSync || this._texture && uN.d.DetailTextureEnabled && (NN.updateFloat4("vDetailInfos", this._texture.coordinatesIndex, this.diffuseBlendLevel, this.bumpLevel, this.roughnessBlendLevel), (0, FN.E)(this._texture, NN, "detail")), nN.texturesEnabled && this._texture && uN.d.DetailTextureEnabled && NN.setTexture("detailSampler", this._texture)
+          const Gs = this._material.isFrozen;
+          ss.useUbo && Gs && ss.isSync || this._texture && Es.e.DetailTextureEnabled && (ss.updateFloat4("vDetailInfos", this._texture.coordinatesIndex, this.diffuseBlendLevel, this.bumpLevel, this.roughnessBlendLevel), (0, os.s)(this._texture, ss, "detail")), ws.texturesEnabled && this._texture && Es.e.DetailTextureEnabled && ss.setTexture("detailSampler", this._texture)
         }
-        hasTexture(NN) {
-          return this._texture === NN
+        hasTexture(ss) {
+          return this._texture === ss
         }
-        getActiveTextures(NN) {
-          this._texture && NN.push(this._texture)
+        getActiveTextures(ss) {
+          this._texture && ss.push(this._texture)
         }
-        getAnimatables(NN) {
-          this._texture && this._texture.animations && this._texture.animations.length > 0 && NN.push(this._texture)
+        getAnimatables(ss) {
+          this._texture && this._texture.animations && this._texture.animations.length > 0 && ss.push(this._texture)
         }
-        dispose(NN) {
-          NN && this._texture?.dispose()
+        dispose(ss) {
+          ss && this._texture?.dispose()
         }
         getClassName() {
           return "DetailMapConfiguration"
         }
-        getSamplers(NN) {
-          NN.push("detailSampler")
+        getSamplers(ss) {
+          ss.push("detailSampler")
         }
         getUniforms() {
           return {
@@ -204,103 +204,103 @@ export const modules = {
             }]
           }
         }
-      }, nN = new WeakMap, eN = new WeakMap, KN = new WeakMap, (() => {
-        const nN = "function" === typeof Symbol && Symbol.metadata ? Object.create(hN[Symbol.metadata] ?? null) : void 0;
-        rN = [(0, VN.u)("detailTexture"), (0, VN.c)("_markAllSubMeshesAsTexturesDirty")], dN = [(0, VN.A)()], LN = [(0, VN.A)()], BN = [(0, VN.A)()], jN = [(0, VN.A)(), (0, VN.c)("_markAllSubMeshesAsTexturesDirty")], TN = [(0, VN.A)(), (0, VN.c)("_markAllSubMeshesAsTexturesDirty")], (0, tN.i)(NN, null, rN, {
+      }, ws = new WeakMap, Gs = new WeakMap, Ks = new WeakMap, (() => {
+        const ws = "function" === typeof Symbol && Symbol.metadata ? Object.create(Ms[Symbol.metadata] ?? null) : void 0;
+        Us = [(0, cs.E)("detailTexture"), (0, cs.i)("_markAllSubMeshesAsTexturesDirty")], Ps = [(0, cs.P)()], xs = [(0, cs.P)()], qs = [(0, cs.P)()], ks = [(0, cs.P)(), (0, cs.i)("_markAllSubMeshesAsTexturesDirty")], Qs = [(0, cs.P)(), (0, cs.i)("_markAllSubMeshesAsTexturesDirty")], (0, us.f)(ss, null, Us, {
           kind: "accessor",
           name: "texture",
           static: !1,
           private: !1,
           access: {
-            has: NN => "texture" in NN,
-            get: NN => NN.texture,
-            set: (NN, nN) => {
-              NN.texture = nN
+            has: ss => "texture" in ss,
+            get: ss => ss.texture,
+            set: (ss, ws) => {
+              ss.texture = ws
             }
           },
-          metadata: nN
-        }, RN, XN), (0, tN.i)(NN, null, jN, {
+          metadata: ws
+        }, ls, Cs), (0, us.f)(ss, null, ks, {
           kind: "accessor",
           name: "normalBlendMethod",
           static: !1,
           private: !1,
           access: {
-            has: NN => "normalBlendMethod" in NN,
-            get: NN => NN.normalBlendMethod,
-            set: (NN, nN) => {
-              NN.normalBlendMethod = nN
+            has: ss => "normalBlendMethod" in ss,
+            get: ss => ss.normalBlendMethod,
+            set: (ss, ws) => {
+              ss.normalBlendMethod = ws
             }
           },
-          metadata: nN
-        }, bN, GN), (0, tN.i)(NN, null, TN, {
+          metadata: ws
+        }, zs, Os), (0, us.f)(ss, null, Qs, {
           kind: "accessor",
           name: "isEnabled",
           static: !1,
           private: !1,
           access: {
-            has: NN => "isEnabled" in NN,
-            get: NN => NN.isEnabled,
-            set: (NN, nN) => {
-              NN.isEnabled = nN
+            has: ss => "isEnabled" in ss,
+            get: ss => ss.isEnabled,
+            set: (ss, ws) => {
+              ss.isEnabled = ws
             }
           },
-          metadata: nN
-        }, sN, cN), (0, tN.i)(null, null, dN, {
+          metadata: ws
+        }, Is, es), (0, us.f)(null, null, Ps, {
           kind: "field",
           name: "diffuseBlendLevel",
           static: !1,
           private: !1,
           access: {
-            has: NN => "diffuseBlendLevel" in NN,
-            get: NN => NN.diffuseBlendLevel,
-            set: (NN, nN) => {
-              NN.diffuseBlendLevel = nN
+            has: ss => "diffuseBlendLevel" in ss,
+            get: ss => ss.diffuseBlendLevel,
+            set: (ss, ws) => {
+              ss.diffuseBlendLevel = ws
             }
           },
-          metadata: nN
-        }, YN, gN), (0, tN.i)(null, null, LN, {
+          metadata: ws
+        }, ms, gs), (0, us.f)(null, null, xs, {
           kind: "field",
           name: "roughnessBlendLevel",
           static: !1,
           private: !1,
           access: {
-            has: NN => "roughnessBlendLevel" in NN,
-            get: NN => NN.roughnessBlendLevel,
-            set: (NN, nN) => {
-              NN.roughnessBlendLevel = nN
+            has: ss => "roughnessBlendLevel" in ss,
+            get: ss => ss.roughnessBlendLevel,
+            set: (ss, ws) => {
+              ss.roughnessBlendLevel = ws
             }
           },
-          metadata: nN
-        }, JN, iN), (0, tN.i)(null, null, BN, {
+          metadata: ws
+        }, rs, Ds), (0, us.f)(null, null, qs, {
           kind: "field",
           name: "bumpLevel",
           static: !1,
           private: !1,
           access: {
-            has: NN => "bumpLevel" in NN,
-            get: NN => NN.bumpLevel,
-            set: (NN, nN) => {
-              NN.bumpLevel = nN
+            has: ss => "bumpLevel" in ss,
+            get: ss => ss.bumpLevel,
+            set: (ss, ws) => {
+              ss.bumpLevel = ws
             }
           },
-          metadata: nN
-        }, wN, ZN), nN && Object.defineProperty(NN, Symbol.metadata, {
+          metadata: ws
+        }, ys, Fs), ws && Object.defineProperty(ss, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: nN
+          value: ws
         })
-      })(), NN
+      })(), ss
     })()
   },
-  45061: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => tN
+  44789: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => us
     });
-    class tN {
-      constructor(NN) {
-        if (this.VERTEXOUTPUT_INVARIANT = !1, this._keys = [], this._isDirty = !0, this._areLightsDirty = !0, this._areLightsDisposed = !1, this._areAttributesDirty = !0, this._areTexturesDirty = !0, this._areFresnelDirty = !0, this._areMiscDirty = !0, this._arePrePassDirty = !0, this._areImageProcessingDirty = !0, this._normals = !1, this._uvs = !1, this._needNormals = !1, this._needUVs = !1, this._externalProperties = NN, NN)
-          for (const nN in NN) Object.prototype.hasOwnProperty.call(NN, nN) && this._setDefaultValue(nN)
+    class us {
+      constructor(ss) {
+        if (this.VERTEXOUTPUT_INVARIANT = !1, this._keys = [], this._isDirty = !0, this._areLightsDirty = !0, this._areLightsDisposed = !1, this._areAttributesDirty = !0, this._areTexturesDirty = !0, this._areFresnelDirty = !0, this._areMiscDirty = !0, this._arePrePassDirty = !0, this._areImageProcessingDirty = !0, this._normals = !1, this._uvs = !1, this._needNormals = !1, this._needUVs = !1, this._externalProperties = ss, ss)
+          for (const ws in ss) Object.prototype.hasOwnProperty.call(ss, ws) && this._setDefaultValue(ws)
       }
       get isDirty() {
         return this._isDirty
@@ -318,8 +318,8 @@ export const modules = {
         this._areImageProcessingDirty = !0, this._isDirty = !0
       }
       markAsLightDirty() {
-        let NN = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        this._areLightsDirty = !0, this._areLightsDisposed = this._areLightsDisposed || NN, this._isDirty = !0
+        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        this._areLightsDirty = !0, this._areLightsDisposed = this._areLightsDisposed || ss, this._isDirty = !0
       }
       markAsAttributesDirty() {
         this._areAttributesDirty = !0, this._isDirty = !0
@@ -338,192 +338,192 @@ export const modules = {
       }
       rebuild() {
         this._keys.length = 0;
-        for (const NN of Object.keys(this)) "_" !== NN[0] && this._keys.push(NN);
+        for (const ss of Object.keys(this)) "_" !== ss[0] && this._keys.push(ss);
         if (this._externalProperties)
-          for (const NN in this._externalProperties) - 1 === this._keys.indexOf(NN) && this._keys.push(NN)
+          for (const ss in this._externalProperties) - 1 === this._keys.indexOf(ss) && this._keys.push(ss)
       }
-      isEqual(NN) {
-        if (this._keys.length !== NN._keys.length) return !1;
-        for (let nN = 0; nN < this._keys.length; nN++) {
-          const eN = this._keys[nN];
-          if (this[eN] !== NN[eN]) return !1
+      isEqual(ss) {
+        if (this._keys.length !== ss._keys.length) return !1;
+        for (let ws = 0; ws < this._keys.length; ws++) {
+          const Gs = this._keys[ws];
+          if (this[Gs] !== ss[Gs]) return !1
         }
         return !0
       }
-      cloneTo(NN) {
-        this._keys.length !== NN._keys.length && (NN._keys = this._keys.slice(0));
-        for (let nN = 0; nN < this._keys.length; nN++) {
-          const eN = this._keys[nN];
-          NN[eN] = this[eN]
+      cloneTo(ss) {
+        this._keys.length !== ss._keys.length && (ss._keys = this._keys.slice(0));
+        for (let ws = 0; ws < this._keys.length; ws++) {
+          const Gs = this._keys[ws];
+          ss[Gs] = this[Gs]
         }
       }
       reset() {
-        for (const NN of this._keys) this._setDefaultValue(NN)
+        for (const ss of this._keys) this._setDefaultValue(ss)
       }
-      _setDefaultValue(NN) {
-        const nN = this._externalProperties?.[NN]?.type ?? typeof this[NN],
-          eN = this._externalProperties?.[NN]?.default;
-        switch (nN) {
+      _setDefaultValue(ss) {
+        const ws = this._externalProperties?.[ss]?.type ?? typeof this[ss],
+          Gs = this._externalProperties?.[ss]?.default;
+        switch (ws) {
           case "number":
-            this[NN] = eN ?? 0;
+            this[ss] = Gs ?? 0;
             break;
           case "string":
-            this[NN] = eN ?? "";
+            this[ss] = Gs ?? "";
             break;
           default:
-            this[NN] = eN ?? !1
+            this[ss] = Gs ?? !1
         }
       }
       toString() {
-        let NN = "";
-        for (let nN = 0; nN < this._keys.length; nN++) {
-          const eN = this._keys[nN],
-            tN = this[eN];
-          switch (typeof tN) {
+        let ss = "";
+        for (let ws = 0; ws < this._keys.length; ws++) {
+          const Gs = this._keys[ws],
+            us = this[Gs];
+          switch (typeof us) {
             case "number":
             case "string":
-              NN += "#define " + eN + " " + tN + "\n";
+              ss += "#define " + Gs + " " + us + "\n";
               break;
             default:
-              tN && (NN += "#define " + eN + "\n")
+              us && (ss += "#define " + Gs + "\n")
           }
         }
-        return NN
+        return ss
       }
     }
   },
-  45142: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => KN,
-      e: () => uN,
-      i: () => VN
+  44882: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => Ks,
+      f: () => Es,
+      j: () => cs
     });
-    var tN, ON = eN(41256);
+    var us, ns = Gs(41092);
 
-    function VN(NN, nN) {
-      let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 16777215;
-      const tN = nN(NN);
-      if (!Number.isInteger(tN) || tN < 0 || tN > eN) throw new Error(`Invalid geometry object ID ${tN} for mesh "${NN.name}". Object IDs must be integers between 0 and 0x${eN.toString(16).toUpperCase()}.`);
-      return tN
+    function cs(ss, ws) {
+      let Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 16777215;
+      const us = ws(ss);
+      if (!Number.isInteger(us) || us < 0 || us > Gs) throw new Error(`Invalid geometry object ID ${us} for mesh "${ss.name}". Object IDs must be integers between 0 and 0x${Gs.toString(16).toUpperCase()}.`);
+      return us
     }
 
-    function uN(NN, nN) {
-      const eN = nN(NN);
-      if (!Number.isInteger(eN) || eN < 0 || eN > 255 || 0 !== eN && 0 === (63 & eN)) throw new Error(`Invalid geometry mesh-blending tag ${eN} for mesh "${NN.name}". Tags must be 0 or contain a group ID between 1 and 63.`);
-      return eN
-    }! function(NN) {
-      NN[NN.Zero = 0] = "Zero", NN[NN.One = 1] = "One", NN[NN.MaxViewZ = 2] = "MaxViewZ", NN[NN.NoClear = 3] = "NoClear"
-    }(tN || (tN = {}));
-    class KN {
-      static CreateConfiguration(NN) {
-        return KN._Configurations[NN] = {
+    function Es(ss, ws) {
+      const Gs = ws(ss);
+      if (!Number.isInteger(Gs) || Gs < 0 || Gs > 255 || 0 !== Gs && 0 === (63 & Gs)) throw new Error(`Invalid geometry mesh-blending tag ${Gs} for mesh "${ss.name}". Tags must be 0 or contain a group ID between 1 and 63.`);
+      return Gs
+    }! function(ss) {
+      ss[ss.Zero = 0] = "Zero", ss[ss.One = 1] = "One", ss[ss.MaxViewZ = 2] = "MaxViewZ", ss[ss.NoClear = 3] = "NoClear"
+    }(us || (us = {}));
+    class Ks {
+      static CreateConfiguration(ss) {
+        return Ks._Configurations[ss] = {
           defines: {},
           previousWorldMatrices: {},
-          previousViewProjection: ON.d.Zero(),
-          currentViewProjection: ON.d.Zero(),
+          previousViewProjection: ns.d.Zero(),
+          currentViewProjection: ns.d.Zero(),
           previousBones: {},
           lastUpdateFrameId: -1,
           excludedSkinnedMesh: [],
           reverseCulling: !1,
           objectIdIsRedFormat: !1
-        }, KN._Configurations[NN]
+        }, Ks._Configurations[ss]
       }
-      static DeleteConfiguration(NN) {
-        delete KN._Configurations[NN]
+      static DeleteConfiguration(ss) {
+        delete Ks._Configurations[ss]
       }
-      static GetConfiguration(NN) {
-        return KN._Configurations[NN]
+      static GetConfiguration(ss) {
+        return Ks._Configurations[ss]
       }
-      static _PrepareConfiguration(NN, nN, eN) {
-        const tN = KN._Configurations[NN];
-        tN._attachments = nN, tN._colorAttachments = eN, tN._mrtCount = nN.length;
-        let ON = "#define PREPASS\n";
-        for (const VN of KN.GeometryTextureDescriptions) {
-          const NN = tN.defines[VN.defineIndex];
-          void 0 !== NN && (ON += `#define ${VN.define}\n#define ${VN.defineIndex} ${NN}\n`)
+      static _PrepareConfiguration(ss, ws, Gs) {
+        const us = Ks._Configurations[ss];
+        us._attachments = ws, us._colorAttachments = Gs, us._mrtCount = ws.length;
+        let ns = "#define PREPASS\n";
+        for (const cs of Ks.GeometryTextureDescriptions) {
+          const ss = us.defines[cs.defineIndex];
+          void 0 !== ss && (ns += `#define ${cs.define}\n#define ${cs.defineIndex} ${ss}\n`)
         }
-        tN.objectIdIsRedFormat && (ON += "#define PREPASS_OBJECT_ID_R8\n"), tN._defines = ON + `#define SCENE_MRT_COUNT ${nN.length}\n`
+        us.objectIdIsRedFormat && (ns += "#define PREPASS_OBJECT_ID_R8\n"), us._defines = ns + `#define SCENE_MRT_COUNT ${ws.length}\n`
       }
-      static _PrepareStringDefines(NN, nN) {
-        const eN = KN._Configurations[NN];
-        return !!eN?._defines && (nN.push(eN._defines), !0)
+      static _PrepareStringDefines(ss, ws) {
+        const Gs = Ks._Configurations[ss];
+        return !!Gs?._defines && (ws.push(Gs._defines), !0)
       }
-      static _BindAttachmentsForEffect(NN, nN) {
-        const eN = KN._Configurations[NN.currentRenderPassId];
-        return !eN?._attachments || (NN.bindAttachments(nN._multiTarget ? eN._attachments : eN._colorAttachments), nN._multiTarget || void 0 !== eN.defines.PREPASS_COLOR_INDEX)
+      static _BindAttachmentsForEffect(ss, ws) {
+        const Gs = Ks._Configurations[ss.currentRenderPassId];
+        return !Gs?._attachments || (ss.bindAttachments(ws._multiTarget ? Gs._attachments : Gs._colorAttachments), ws._multiTarget || void 0 !== Gs.defines.PREPASS_COLOR_INDEX)
       }
-      static _RestoreAttachments(NN) {
-        const nN = KN._Configurations[NN.currentRenderPassId];
-        nN?._colorAttachments && NN.bindAttachments(nN._colorAttachments)
+      static _RestoreAttachments(ss) {
+        const ws = Ks._Configurations[ss.currentRenderPassId];
+        ws?._colorAttachments && ss.bindAttachments(ws._colorAttachments)
       }
-      static _BindColorAttachments(NN) {
-        const nN = KN._Configurations[NN.currentRenderPassId];
-        return !nN?._colorAttachments || (NN.bindAttachments(nN._colorAttachments), void 0 !== nN.defines.PREPASS_COLOR_INDEX)
+      static _BindColorAttachments(ss) {
+        const ws = Ks._Configurations[ss.currentRenderPassId];
+        return !ws?._colorAttachments || (ss.bindAttachments(ws._colorAttachments), void 0 !== ws.defines.PREPASS_COLOR_INDEX)
       }
-      static _IsColorAttachmentEnabled(NN) {
-        const nN = KN._Configurations[NN.currentRenderPassId];
-        return !nN?._colorAttachments || void 0 !== nN.defines.PREPASS_COLOR_INDEX
+      static _IsColorAttachmentEnabled(ss) {
+        const ws = Ks._Configurations[ss.currentRenderPassId];
+        return !ws?._colorAttachments || void 0 !== ws.defines.PREPASS_COLOR_INDEX
       }
-      static _BindZeroAlphaDiscard(NN, nN) {
-        const eN = KN._Configurations[NN.currentRenderPassId];
-        if (!eN) return;
-        const tN = NN.getAlphaMode(),
-          ON = void 0 === eN.defines.PREPASS_COLOR_INDEX || 2 === tN || 1 === tN || 17 === tN;
-        nN.setFloat("geometryZeroAlphaDiscard", ON ? 1 : 0)
+      static _BindZeroAlphaDiscard(ss, ws) {
+        const Gs = Ks._Configurations[ss.currentRenderPassId];
+        if (!Gs) return;
+        const us = ss.getAlphaMode(),
+          ns = void 0 === Gs.defines.PREPASS_COLOR_INDEX || 2 === us || 1 === us || 17 === us;
+        ws.setFloat("geometryZeroAlphaDiscard", ns ? 1 : 0)
       }
-      static AddUniformsAndSamplers(NN, nN) {
-        NN.push("previousWorld", "previousViewProjection", "mPreviousBones", "objectId", "meshBlendTag")
+      static AddUniformsAndSamplers(ss, ws) {
+        ss.push("previousWorld", "previousViewProjection", "mPreviousBones", "objectId", "meshBlendTag")
       }
-      static MarkAsDirty(NN, nN) {
-        for (const eN of nN)
-          if (eN.vy)
-            for (const nN of eN.vy) nN._removeDrawWrapper(NN)
+      static MarkAsDirty(ss, ws) {
+        for (const Gs of ws)
+          if (Gs.JI)
+            for (const ws of Gs.JI) ws._removeDrawWrapper(ss)
       }
-      static PrepareDefines(NN, nN, eN) {
-        if (!eN._arePrePassDirty) return;
-        const tN = KN._Configurations[NN];
-        if (!tN) return;
-        eN.PREPASS = !0;
-        let ON = 0;
-        for (let VN = 0; VN < KN.GeometryTextureDescriptions.length; VN++) {
-          const NN = KN.GeometryTextureDescriptions[VN],
-            nN = NN.define,
-            uN = NN.defineIndex,
-            HN = tN.defines[uN];
-          void 0 !== HN ? (eN[nN] = !0, eN[uN] = HN, ON++) : (eN[nN] = !1, delete eN[uN])
+      static PrepareDefines(ss, ws, Gs) {
+        if (!Gs._arePrePassDirty) return;
+        const us = Ks._Configurations[ss];
+        if (!us) return;
+        Gs.PREPASS = !0;
+        let ns = 0;
+        for (let cs = 0; cs < Ks.GeometryTextureDescriptions.length; cs++) {
+          const ss = Ks.GeometryTextureDescriptions[cs],
+            ws = ss.define,
+            Es = ss.defineIndex,
+            bs = us.defines[Es];
+          void 0 !== bs ? (Gs[ws] = !0, Gs[Es] = bs, ns++) : (Gs[ws] = !1, delete Gs[Es])
         }
-        eN.PREPASS_OBJECT_ID_R8 = tN.objectIdIsRedFormat, eN.SCENE_MRT_COUNT = tN._mrtCount ?? ON, eN.BONES_VELOCITY_ENABLED = nN.useBones && nN.computeBonesUsingShaders && nN.skeleton && !nN.skeleton.isUsingTextureForMatrices && -1 === tN.excludedSkinnedMesh.indexOf(nN)
+        Gs.PREPASS_OBJECT_ID_R8 = us.objectIdIsRedFormat, Gs.SCENE_MRT_COUNT = us._mrtCount ?? ns, Gs.BONES_VELOCITY_ENABLED = ws.useBones && ws.computeBonesUsingShaders && ws.skeleton && !ws.skeleton.isUsingTextureForMatrices && -1 === us.excludedSkinnedMesh.indexOf(ws)
       }
-      static Bind(NN, nN, eN, tN, ON) {
-        const HN = KN._Configurations[NN];
-        if (!HN) return;
-        const FN = eN.UW(),
-          fN = FN.zB();
-        if (HN.reverseCulling && fN.setStateCullFaceType(FN._mirroredCameraPosition ? ON.cullBackFaces : !ON.cullBackFaces), void 0 !== HN.defines.PREPASS_OBJECT_ID_INDEX) {
-          const NN = HN.objectIdIsRedFormat ? 255 : 16777215;
-          let tN = eN.uniqueId;
-          if (HN.objectIdProvider) tN = VN(eN, HN.objectIdProvider, NN);
-          else if (tN > NN) throw new Error(`Invalid geometry object ID ${tN} for mesh "${eN.name}". Object IDs must be integers between 0 and 0x${NN.toString(16).toUpperCase()}.`);
-          nN.setFloat("objectId", tN)
+      static Bind(ss, ws, Gs, us, ns) {
+        const bs = Ks._Configurations[ss];
+        if (!bs) return;
+        const os = Gs.RY(),
+          Zs = os.NP();
+        if (bs.reverseCulling && Zs.setStateCullFaceType(os._mirroredCameraPosition ? ns.cullBackFaces : !ns.cullBackFaces), void 0 !== bs.defines.PREPASS_OBJECT_ID_INDEX) {
+          const ss = bs.objectIdIsRedFormat ? 255 : 16777215;
+          let us = Gs.uniqueId;
+          if (bs.objectIdProvider) us = cs(Gs, bs.objectIdProvider, ss);
+          else if (us > ss) throw new Error(`Invalid geometry object ID ${us} for mesh "${Gs.name}". Object IDs must be integers between 0 and 0x${ss.toString(16).toUpperCase()}.`);
+          ws.setFloat("objectId", us)
         }
-        if (void 0 !== HN.defines.PREPASS_MESH_BLEND_TAG_INDEX) {
-          const NN = HN.meshBlendTagProvider ? uN(eN, HN.meshBlendTagProvider) : eN.meshBlendingTag;
-          nN.setInt("meshBlendTag", NN)
+        if (void 0 !== bs.defines.PREPASS_MESH_BLEND_TAG_INDEX) {
+          const ss = bs.meshBlendTagProvider ? Es(Gs, bs.meshBlendTagProvider) : Gs.meshBlendingTag;
+          ws.setInt("meshBlendTag", ss)
         }
-        if (void 0 !== HN.defines.PREPASS_VELOCITY_INDEX || void 0 !== HN.defines.PREPASS_VELOCITY_LINEAR_INDEX) {
-          const NN = HN._currentWorldMatrices ?? (HN._currentWorldMatrices = {}),
-            ON = HN._worldMatrixFrameIds ?? (HN._worldMatrixFrameIds = {});
-          if (NN[eN.uniqueId] || (NN[eN.uniqueId] = tN.clone(), HN.previousWorldMatrices[eN.uniqueId] = tN.clone()), ON[eN.uniqueId] !== fN.frameId && (HN.previousWorldMatrices[eN.uniqueId].bS(NN[eN.uniqueId]), ON[eN.uniqueId] = fN.frameId), NN[eN.uniqueId].bS(tN), -1 === HN.lastUpdateFrameId ? (HN.lastUpdateFrameId = fN.frameId, HN.previousViewProjection.bS(FN.getTransformMatrix()), HN.currentViewProjection.bS(FN.getTransformMatrix())) : HN.currentViewProjection.updateFlag !== FN.getTransformMatrix().updateFlag ? (HN.lastUpdateFrameId = fN.frameId, HN.previousViewProjection.bS(HN.currentViewProjection), HN.currentViewProjection.bS(FN.getTransformMatrix())) : HN.lastUpdateFrameId !== fN.frameId && (HN.lastUpdateFrameId = fN.frameId, HN.previousViewProjection.bS(HN.currentViewProjection)), nN.setMatrix("previousWorld", HN.previousWorldMatrices[eN.uniqueId]), nN.setMatrix("previousViewProjection", HN.previousViewProjection), eN.useBones && eN.computeBonesUsingShaders && eN.skeleton) {
-            const NN = eN.skeleton;
-            if (!NN.isUsingTextureForMatrices || -1 === nN.getUniformIndex("boneTextureInfo")) {
-              const tN = NN.getTransformMatrices(eN);
-              tN && (HN.previousBones[eN.uniqueId] || (HN.previousBones[eN.uniqueId] = tN.slice()), nN.setMatrices("mPreviousBones", HN.previousBones[eN.uniqueId]), HN.previousBones[eN.uniqueId].set(tN))
+        if (void 0 !== bs.defines.PREPASS_VELOCITY_INDEX || void 0 !== bs.defines.PREPASS_VELOCITY_LINEAR_INDEX) {
+          const ss = bs._currentWorldMatrices ?? (bs._currentWorldMatrices = {}),
+            ns = bs._worldMatrixFrameIds ?? (bs._worldMatrixFrameIds = {});
+          if (ss[Gs.uniqueId] || (ss[Gs.uniqueId] = us.clone(), bs.previousWorldMatrices[Gs.uniqueId] = us.clone()), ns[Gs.uniqueId] !== Zs.frameId && (bs.previousWorldMatrices[Gs.uniqueId].iW(ss[Gs.uniqueId]), ns[Gs.uniqueId] = Zs.frameId), ss[Gs.uniqueId].iW(us), -1 === bs.lastUpdateFrameId ? (bs.lastUpdateFrameId = Zs.frameId, bs.previousViewProjection.iW(os.getTransformMatrix()), bs.currentViewProjection.iW(os.getTransformMatrix())) : bs.currentViewProjection.updateFlag !== os.getTransformMatrix().updateFlag ? (bs.lastUpdateFrameId = Zs.frameId, bs.previousViewProjection.iW(bs.currentViewProjection), bs.currentViewProjection.iW(os.getTransformMatrix())) : bs.lastUpdateFrameId !== Zs.frameId && (bs.lastUpdateFrameId = Zs.frameId, bs.previousViewProjection.iW(bs.currentViewProjection)), ws.setMatrix("previousWorld", bs.previousWorldMatrices[Gs.uniqueId]), ws.setMatrix("previousViewProjection", bs.previousViewProjection), Gs.useBones && Gs.computeBonesUsingShaders && Gs.skeleton) {
+            const ss = Gs.skeleton;
+            if (!ss.isUsingTextureForMatrices || -1 === ws.getUniformIndex("boneTextureInfo")) {
+              const us = ss.getTransformMatrices(Gs);
+              us && (bs.previousBones[Gs.uniqueId] || (bs.previousBones[Gs.uniqueId] = us.slice()), ws.setMatrices("mPreviousBones", bs.previousBones[Gs.uniqueId]), bs.previousBones[Gs.uniqueId].set(us))
             }
           }
         }
       }
     }
-    KN.GeometryTextureDescriptions = [{
+    Ks.GeometryTextureDescriptions = [{
       type: 0,
       name: "IrradianceLegacy",
       clearType: 0,
@@ -625,777 +625,777 @@ export const modules = {
       clearType: 0,
       define: "PREPASS_MESH_BLEND_TAG",
       defineIndex: "PREPASS_MESH_BLEND_TAG_INDEX"
-    }], KN._Configurations = {}
+    }], Ks._Configurations = {}
   },
-  45132: (NN, nN, eN) => {
-    eN.d(nN, {
-      b: () => dN,
-      d: () => BN
+  44865: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => Ps,
+      f: () => qs
     });
-    var tN = eN(44781),
-      ON = eN(44785),
-      VN = eN(44661),
-      uN = eN(44633);
-    const KN = new RegExp("^([gimus]+)!");
-    class HN {
-      constructor(NN) {
-        this._plugins = [], this._activePlugins = [], this._activePluginsForExtraEvents = [], this._material = NN, this._scene = NN.UW(), this._engine = this._scene.zB()
+    var us = Gs(44511),
+      ns = Gs(44513),
+      cs = Gs(44394),
+      Es = Gs(44377);
+    const Ks = new RegExp("^([gimus]+)!");
+    class bs {
+      constructor(ss) {
+        this._plugins = [], this._activePlugins = [], this._activePluginsForExtraEvents = [], this._material = ss, this._scene = ss.RY(), this._engine = this._scene.NP()
       }
-      _addPlugin(NN) {
-        for (let tN = 0; tN < this._plugins.length; ++tN)
-          if (this._plugins[tN].name === NN.name) return !1;
-        if (this._material._uniformBufferLayoutBuilt && (this._material.resetDrawCache(), this._material._createUniformBuffer()), !NN.isCompatible(this._material.shaderLanguage)) throw `The plugin "${NN.name}" can't be added to the material "${this._material.name}" because the plugin is not compatible with the shader language of the material.`;
-        const nN = NN.getClassName();
-        HN._MaterialPluginClassToMainDefine[nN] || (HN._MaterialPluginClassToMainDefine[nN] = "MATERIALPLUGIN_" + ++HN._MaterialPluginCounter), this._material._callbackPluginEventGeneric = (NN, nN) => this._handlePluginEvent(NN, nN), this._plugins.push(NN), this._plugins.sort(((NN, nN) => NN.priority - nN.priority)), this._codeInjectionPoints = {};
-        const eN = {};
-        eN[HN._MaterialPluginClassToMainDefine[nN]] = {
+      _addPlugin(ss) {
+        for (let us = 0; us < this._plugins.length; ++us)
+          if (this._plugins[us].name === ss.name) return !1;
+        if (this._material._uniformBufferLayoutBuilt && (this._material.resetDrawCache(), this._material._createUniformBuffer()), !ss.isCompatible(this._material.shaderLanguage)) throw `The plugin "${ss.name}" can't be added to the material "${this._material.name}" because the plugin is not compatible with the shader language of the material.`;
+        const ws = ss.getClassName();
+        bs._MaterialPluginClassToMainDefine[ws] || (bs._MaterialPluginClassToMainDefine[ws] = "MATERIALPLUGIN_" + ++bs._MaterialPluginCounter), this._material._callbackPluginEventGeneric = (ss, ws) => this._handlePluginEvent(ss, ws), this._plugins.push(ss), this._plugins.sort(((ss, ws) => ss.priority - ws.priority)), this._codeInjectionPoints = {};
+        const Gs = {};
+        Gs[bs._MaterialPluginClassToMainDefine[ws]] = {
           type: "boolean",
           default: !0
         };
-        for (const tN of this._plugins) tN.collectDefines(eN), this._collectPointNames("vertex", tN.getCustomCode("vertex", this._material.shaderLanguage)), this._collectPointNames("fragment", tN.getCustomCode("fragment", this._material.shaderLanguage));
-        return this._defineNamesFromPlugins = eN, !0
+        for (const us of this._plugins) us.collectDefines(Gs), this._collectPointNames("vertex", us.getCustomCode("vertex", this._material.shaderLanguage)), this._collectPointNames("fragment", us.getCustomCode("fragment", this._material.shaderLanguage));
+        return this._defineNamesFromPlugins = Gs, !0
       }
-      _activatePlugin(NN) {
-        -1 === this._activePlugins.indexOf(NN) && (this._activePlugins.push(NN), this._activePlugins.sort(((NN, nN) => NN.priority - nN.priority)), this._material._callbackPluginEventIsReadyForSubMesh = this._handlePluginEventIsReadyForSubMesh.bind(this), this._material._callbackPluginEventPrepareDefinesBeforeAttributes = this._handlePluginEventPrepareDefinesBeforeAttributes.bind(this), this._material._callbackPluginEventPrepareDefines = this._handlePluginEventPrepareDefines.bind(this), this._material._callbackPluginEventBindForSubMesh = this._handlePluginEventBindForSubMesh.bind(this), NN.registerForExtraEvents && (this._activePluginsForExtraEvents.push(NN), this._activePluginsForExtraEvents.sort(((NN, nN) => NN.priority - nN.priority)), this._material._callbackPluginEventHasRenderTargetTextures = this._handlePluginEventHasRenderTargetTextures.bind(this), this._material._callbackPluginEventFillRenderTargetTextures = this._handlePluginEventFillRenderTargetTextures.bind(this), this._material._callbackPluginEventHardBindForSubMesh = this._handlePluginEventHardBindForSubMesh.bind(this)))
+      _activatePlugin(ss) {
+        -1 === this._activePlugins.indexOf(ss) && (this._activePlugins.push(ss), this._activePlugins.sort(((ss, ws) => ss.priority - ws.priority)), this._material._callbackPluginEventIsReadyForSubMesh = this._handlePluginEventIsReadyForSubMesh.bind(this), this._material._callbackPluginEventPrepareDefinesBeforeAttributes = this._handlePluginEventPrepareDefinesBeforeAttributes.bind(this), this._material._callbackPluginEventPrepareDefines = this._handlePluginEventPrepareDefines.bind(this), this._material._callbackPluginEventBindForSubMesh = this._handlePluginEventBindForSubMesh.bind(this), ss.registerForExtraEvents && (this._activePluginsForExtraEvents.push(ss), this._activePluginsForExtraEvents.sort(((ss, ws) => ss.priority - ws.priority)), this._material._callbackPluginEventHasRenderTargetTextures = this._handlePluginEventHasRenderTargetTextures.bind(this), this._material._callbackPluginEventFillRenderTargetTextures = this._handlePluginEventFillRenderTargetTextures.bind(this), this._material._callbackPluginEventHardBindForSubMesh = this._handlePluginEventHardBindForSubMesh.bind(this)))
       }
-      getPlugin(NN) {
-        for (let nN = 0; nN < this._plugins.length; ++nN)
-          if (this._plugins[nN].name === NN) return this._plugins[nN];
+      getPlugin(ss) {
+        for (let ws = 0; ws < this._plugins.length; ++ws)
+          if (this._plugins[ws].name === ss) return this._plugins[ws];
         return null
       }
-      _handlePluginEventIsReadyForSubMesh(NN) {
-        let nN = !0;
-        for (const eN of this._activePlugins) nN = nN && eN.isReadyForSubMesh(NN.defines, this._scene, this._engine, NN.subMesh);
-        NN.isReadyForSubMesh = nN
+      _handlePluginEventIsReadyForSubMesh(ss) {
+        let ws = !0;
+        for (const Gs of this._activePlugins) ws = ws && Gs.isReadyForSubMesh(ss.defines, this._scene, this._engine, ss.subMesh);
+        ss.isReadyForSubMesh = ws
       }
-      _handlePluginEventPrepareDefinesBeforeAttributes(NN) {
-        for (const nN of this._activePlugins) nN.prepareDefinesBeforeAttributes(NN.defines, this._scene, NN.mesh)
+      _handlePluginEventPrepareDefinesBeforeAttributes(ss) {
+        for (const ws of this._activePlugins) ws.prepareDefinesBeforeAttributes(ss.defines, this._scene, ss.mesh)
       }
-      _handlePluginEventPrepareDefines(NN) {
-        for (const nN of this._activePlugins) nN.prepareDefines(NN.defines, this._scene, NN.mesh)
+      _handlePluginEventPrepareDefines(ss) {
+        for (const ws of this._activePlugins) ws.prepareDefines(ss.defines, this._scene, ss.mesh)
       }
-      _handlePluginEventHardBindForSubMesh(NN) {
-        for (const nN of this._activePluginsForExtraEvents) nN.hardBindForSubMesh(this._material._uniformBuffer, this._scene, this._engine, NN.subMesh)
+      _handlePluginEventHardBindForSubMesh(ss) {
+        for (const ws of this._activePluginsForExtraEvents) ws.hardBindForSubMesh(this._material._uniformBuffer, this._scene, this._engine, ss.subMesh)
       }
-      _handlePluginEventBindForSubMesh(NN) {
-        for (const nN of this._activePlugins) nN.bindForSubMesh(this._material._uniformBuffer, this._scene, this._engine, NN.subMesh)
+      _handlePluginEventBindForSubMesh(ss) {
+        for (const ws of this._activePlugins) ws.bindForSubMesh(this._material._uniformBuffer, this._scene, this._engine, ss.subMesh)
       }
-      _handlePluginEventHasRenderTargetTextures(NN) {
-        let nN = !1;
-        for (const eN of this._activePluginsForExtraEvents)
-          if (nN = eN.hasRenderTargetTextures(), nN) break;
-        NN.hasRenderTargetTextures = nN
+      _handlePluginEventHasRenderTargetTextures(ss) {
+        let ws = !1;
+        for (const Gs of this._activePluginsForExtraEvents)
+          if (ws = Gs.hasRenderTargetTextures(), ws) break;
+        ss.hasRenderTargetTextures = ws
       }
-      _handlePluginEventFillRenderTargetTextures(NN) {
-        for (const nN of this._activePluginsForExtraEvents) nN.fillRenderTargetTextures(NN.renderTargets)
+      _handlePluginEventFillRenderTargetTextures(ss) {
+        for (const ws of this._activePluginsForExtraEvents) ws.fillRenderTargetTextures(ss.renderTargets)
       }
-      _handlePluginEvent(NN, nN) {
-        switch (NN) {
+      _handlePluginEvent(ss, ws) {
+        switch (ss) {
           case 512: {
-            const NN = nN;
-            for (const nN of this._activePlugins) nN.getActiveTextures(NN.activeTextures);
+            const ss = ws;
+            for (const ws of this._activePlugins) ws.getActiveTextures(ss.activeTextures);
             break
           }
           case 256: {
-            const NN = nN;
-            for (const nN of this._activePlugins) nN.getAnimatables(NN.animatables);
+            const ss = ws;
+            for (const ws of this._activePlugins) ws.getAnimatables(ss.animatables);
             break
           }
           case 1024: {
-            const NN = nN;
-            let eN = !1;
-            for (const nN of this._activePlugins)
-              if (eN = nN.hasTexture(NN.texture), eN) break;
-            NN.hasTexture = eN;
+            const ss = ws;
+            let Gs = !1;
+            for (const ws of this._activePlugins)
+              if (Gs = ws.hasTexture(ss.texture), Gs) break;
+            ss.hasTexture = Gs;
             break
           }
           case 2: {
-            const NN = nN;
-            for (const nN of this._plugins) nN.dispose(NN.forceDisposeTextures);
+            const ss = ws;
+            for (const ws of this._plugins) ws.dispose(ss.forceDisposeTextures);
             break
           }
           case 4:
-            nN.defineNames = this._defineNamesFromPlugins;
+            ws.defineNames = this._defineNamesFromPlugins;
             break;
           case 128: {
-            const NN = nN;
-            for (const nN of this._activePlugins) NN.fallbackRank = nN.addFallbacks(NN.defines, NN.fallbacks, NN.fallbackRank), nN.getAttributes(NN.attributes, this._scene, NN.mesh);
-            this._uniformList.length > 0 && NN.uniforms.push(...this._uniformList), this._samplerList.length > 0 && NN.samplers.push(...this._samplerList), this._uboList.length > 0 && NN.uniformBuffersNames.push(...this._uboList), NN.customCode = this._injectCustomCode(NN, NN.customCode);
+            const ss = ws;
+            for (const ws of this._activePlugins) ss.fallbackRank = ws.addFallbacks(ss.defines, ss.fallbacks, ss.fallbackRank), ws.getAttributes(ss.attributes, this._scene, ss.mesh);
+            this._uniformList.length > 0 && ss.uniforms.push(...this._uniformList), this._samplerList.length > 0 && ss.samplers.push(...this._samplerList), this._uboList.length > 0 && ss.uniformBuffersNames.push(...this._uboList), ss.customCode = this._injectCustomCode(ss, ss.customCode);
             break
           }
           case 8: {
-            const NN = nN;
+            const ss = ws;
             this._uboDeclaration = "", this._vertexDeclaration = "", this._fragmentDeclaration = "", this._uniformList = [], this._samplerList = [], this._uboList = [];
-            const eN = 1 === this._material.shaderLanguage;
-            for (const nN of this._plugins) {
-              const tN = nN.getUniforms(this._material.shaderLanguage);
-              if (tN) {
-                if (tN.ubo)
-                  for (const nN of tN.ubo) {
-                    if (nN.size && nN.type) {
-                      const tN = nN.arraySize ?? 0;
-                      if (NN.ubo.addUniform(nN.name, nN.size, tN), eN) {
-                        let NN;
-                        switch (nN.type) {
+            const Gs = 1 === this._material.shaderLanguage;
+            for (const ws of this._plugins) {
+              const us = ws.getUniforms(this._material.shaderLanguage);
+              if (us) {
+                if (us.ubo)
+                  for (const ws of us.ubo) {
+                    if (ws.size && ws.type) {
+                      const us = ws.arraySize ?? 0;
+                      if (ss.ubo.addUniform(ws.name, ws.size, us), Gs) {
+                        let ss;
+                        switch (ws.type) {
                           case "mat4":
-                            NN = "mat4x4f";
+                            ss = "mat4x4f";
                             break;
                           case "float":
-                            NN = "f32";
+                            ss = "f32";
                             break;
                           default:
-                            NN = `${nN.type}f`
+                            ss = `${ws.type}f`
                         }
-                        this._uboDeclaration += tN > 0 ? `uniform ${nN.name}: array<${NN}, ${tN}>;\n` : `uniform ${nN.name}: ${NN};\n`
-                      } else this._uboDeclaration += `${nN.type} ${nN.name}${tN>0?`[${tN}]`:""};\n`
+                        this._uboDeclaration += us > 0 ? `uniform ${ws.name}: array<${ss}, ${us}>;\n` : `uniform ${ws.name}: ${ss};\n`
+                      } else this._uboDeclaration += `${ws.type} ${ws.name}${us>0?`[${us}]`:""};\n`
                     }
-                    this._uniformList.push(nN.name)
+                    this._uniformList.push(ws.name)
                   }
-                tN.vertex && (this._vertexDeclaration += tN.vertex + "\n"), tN.fragment && (this._fragmentDeclaration += tN.fragment + "\n"), tN.externalUniforms && this._uniformList.push(...tN.externalUniforms)
+                us.vertex && (this._vertexDeclaration += us.vertex + "\n"), us.fragment && (this._fragmentDeclaration += us.fragment + "\n"), us.externalUniforms && this._uniformList.push(...us.externalUniforms)
               }
-              nN.getSamplers(this._samplerList), nN.getUniformBuffersNames(this._uboList)
+              ws.getSamplers(this._samplerList), ws.getUniformBuffersNames(this._uboList)
             }
             break
           }
         }
       }
-      _collectPointNames(NN, nN) {
-        if (nN)
-          for (const eN in nN) this._codeInjectionPoints[NN] || (this._codeInjectionPoints[NN] = {}), this._codeInjectionPoints[NN][eN] = !0
+      _collectPointNames(ss, ws) {
+        if (ws)
+          for (const Gs in ws) this._codeInjectionPoints[ss] || (this._codeInjectionPoints[ss] = {}), this._codeInjectionPoints[ss][Gs] = !0
       }
-      _injectCustomCode(NN, nN) {
-        return (eN, tN) => {
-          nN && (tN = nN(eN, tN)), this._uboDeclaration && (tN = tN.replace("#define ADDITIONAL_UBO_DECLARATION", this._uboDeclaration)), this._vertexDeclaration && (tN = tN.replace("#define ADDITIONAL_VERTEX_DECLARATION", this._vertexDeclaration)), this._fragmentDeclaration && (tN = tN.replace("#define ADDITIONAL_FRAGMENT_DECLARATION", this._fragmentDeclaration));
-          const ON = this._codeInjectionPoints?.[eN];
-          if (!ON) return tN;
-          let HN = null;
-          for (let nN in ON) {
-            let ON = "";
-            for (const tN of this._activePlugins) {
-              const KN = this._material.shaderLanguage;
-              let FN = tN.getCustomCode(eN, KN)?.[nN];
-              FN && (tN.resolveIncludes && (null === HN && (HN = {
+      _injectCustomCode(ss, ws) {
+        return (Gs, us) => {
+          ws && (us = ws(Gs, us)), this._uboDeclaration && (us = us.replace("#define ADDITIONAL_UBO_DECLARATION", this._uboDeclaration)), this._vertexDeclaration && (us = us.replace("#define ADDITIONAL_VERTEX_DECLARATION", this._vertexDeclaration)), this._fragmentDeclaration && (us = us.replace("#define ADDITIONAL_FRAGMENT_DECLARATION", this._fragmentDeclaration));
+          const ns = this._codeInjectionPoints?.[Gs];
+          if (!ns) return us;
+          let bs = null;
+          for (let ws in ns) {
+            let ns = "";
+            for (const us of this._activePlugins) {
+              const Ks = this._material.shaderLanguage;
+              let os = us.getCustomCode(Gs, Ks)?.[ws];
+              os && (us.resolveIncludes && (null === bs && (bs = {
                 defines: [],
-                indexParameters: NN.indexParameters,
+                indexParameters: ss.indexParameters,
                 isFragment: !1,
                 shouldUseHighPrecisionShader: this._engine._shouldUseHighPrecisionShader,
                 processor: void 0,
                 supportsUniformBuffers: this._engine.supportsUniformBuffers,
-                shadersRepository: uN.d.GetShadersRepository(KN),
-                includesShadersStore: uN.d.GetIncludesShadersStore(KN),
+                shadersRepository: Es.e.GetShadersRepository(Ks),
+                includesShadersStore: Es.e.GetIncludesShadersStore(Ks),
                 version: void 0,
                 platformName: this._engine.shaderPlatformName,
                 processingContext: void 0,
                 isNDCHalfZRange: this._engine.isNDCHalfZRange,
-                PuN: this._engine.PuN,
+                qJs: this._engine.qJs,
                 processCodeAfterIncludes: void 0
-              }), HN.isFragment = "fragment" === eN, (0, VN.g)(FN, HN, (NN => FN = NN))), ON += FN + "\n")
+              }), bs.isFragment = "fragment" === Gs, (0, cs.h)(os, bs, (ss => os = ss))), ns += os + "\n")
             }
-            if (ON.length > 0)
-              if ("!" === nN.charAt(0)) {
-                nN = nN.substring(1);
-                let NN = "g";
-                if ("!" === nN.charAt(0)) NN = "", nN = nN.substring(1);
+            if (ns.length > 0)
+              if ("!" === ws.charAt(0)) {
+                ws = ws.substring(1);
+                let ss = "g";
+                if ("!" === ws.charAt(0)) ss = "", ws = ws.substring(1);
                 else {
-                  const eN = KN.exec(nN);
-                  eN && eN.length >= 2 && (NN = eN[1], nN = nN.substring(NN.length + 1))
+                  const Gs = Ks.exec(ws);
+                  Gs && Gs.length >= 2 && (ss = Gs[1], ws = ws.substring(ss.length + 1))
                 }
-                NN.indexOf("g") < 0 && (NN += "g");
-                const eN = new RegExp(nN, NN);
-                let VN = eN.exec(tN);
-                for (; null !== VN;) {
+                ss.indexOf("g") < 0 && (ss += "g");
+                const Gs = new RegExp(ws, ss);
+                let cs = Gs.exec(us);
+                for (; null !== cs;) {
                   const {
-                    index: NN
-                  } = VN, nN = FN(ON, VN);
-                  tN = tN.substring(0, NN) + nN + tN.substring(NN + VN[0].length), eN.lastIndex = NN + nN.length, VN = eN.exec(tN)
+                    index: ss
+                  } = cs, ws = os(ns, cs);
+                  us = us.substring(0, ss) + ws + us.substring(ss + cs[0].length), Gs.lastIndex = ss + ws.length, cs = Gs.exec(us)
                 }
               } else {
-                const NN = "#define " + nN;
-                tN = tN.replace(NN, "\n" + ON + "\n" + NN)
+                const ss = "#define " + ws;
+                us = us.replace(ss, "\n" + ns + "\n" + ss)
               }
           }
-          return tN
+          return us
         }
       }
     }
-    HN._MaterialPluginClassToMainDefine = {}, HN._MaterialPluginCounter = 0;
+    bs._MaterialPluginClassToMainDefine = {}, bs._MaterialPluginCounter = 0;
 
-    function FN(NN, nN) {
-      return NN.replace(/\$(\d+)/g, ((NN, eN) => {
-        const tN = Number(eN);
-        return tN < nN.length ? nN[tN] : ""
+    function os(ss, ws) {
+      return ss.replace(/\$(\d+)/g, ((ss, Gs) => {
+        const us = Number(Gs);
+        return us < ws.length ? ws[us] : ""
       }))
     }
-    var fN = eN(44795),
-      rN = eN(41304);
-    let dN = (() => {
-        var NN;
-        let nN, eN, VN, uN, KN = [],
-          FN = [],
-          rN = [],
-          dN = [],
-          LN = [],
-          BN = [],
-          jN = [],
-          TN = [];
-        return NN = class {
-          isCompatible(NN) {
-            return 0 === NN
+    var Zs = Gs(44535),
+      Us = Gs(41135);
+    let Ps = (() => {
+        var ss;
+        let ws, Gs, cs, Es, Ks = [],
+          os = [],
+          Us = [],
+          Ps = [],
+          xs = [],
+          qs = [],
+          ks = [],
+          Qs = [];
+        return ss = class {
+          isCompatible(ss) {
+            return 0 === ss
           }
-          _enable(NN) {
-            NN && this._pluginManager._activatePlugin(this)
+          _enable(ss) {
+            ss && this._pluginManager._activatePlugin(this)
           }
-          constructor(NN, nN, eN, ON) {
-            let VN = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
-              uN = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-              fN = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
-            this.name = (0, tN.m)(this, KN, void 0), this.priority = ((0, tN.m)(this, FN), (0, tN.m)(this, rN, 500)), this.resolveIncludes = ((0, tN.m)(this, dN), (0, tN.m)(this, LN, !1)), this.registerForExtraEvents = ((0, tN.m)(this, BN), (0, tN.m)(this, jN, !1)), this.doNotSerialize = ((0, tN.m)(this, TN), !1), this._material = NN, this.name = nN, this.priority = eN, this.resolveIncludes = fN, NN.pluginManager || (NN.pluginManager = new HN(NN), NN.xW.add((() => {
-              NN.pluginManager = void 0
-            }))), this._pluginDefineNames = ON, this._pluginManager = NN.pluginManager, VN && this._pluginManager._addPlugin(this), uN && this._enable(!0), this.markAllDefinesAsDirty = NN._dirtyCallbacks[127]
+          constructor(ss, ws, Gs, ns) {
+            let cs = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
+              Es = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+              Zs = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+            this.name = (0, us.g)(this, Ks, void 0), this.priority = ((0, us.g)(this, os), (0, us.g)(this, Us, 500)), this.resolveIncludes = ((0, us.g)(this, Ps), (0, us.g)(this, xs, !1)), this.registerForExtraEvents = ((0, us.g)(this, qs), (0, us.g)(this, ks, !1)), this.doNotSerialize = ((0, us.g)(this, Qs), !1), this._material = ss, this.name = ws, this.priority = Gs, this.resolveIncludes = Zs, ss.pluginManager || (ss.pluginManager = new bs(ss), ss.VY.add((() => {
+              ss.pluginManager = void 0
+            }))), this._pluginDefineNames = ns, this._pluginManager = ss.pluginManager, cs && this._pluginManager._addPlugin(this), Es && this._enable(!0), this.markAllDefinesAsDirty = ss._dirtyCallbacks[127]
           }
           getClassName() {
             return "MaterialPluginBase"
           }
-          isReadyForSubMesh(NN, nN, eN, tN) {
+          isReadyForSubMesh(ss, ws, Gs, us) {
             return !0
           }
-          hardBindForSubMesh(NN, nN, eN, tN) {}
-          bindForSubMesh(NN, nN, eN, tN) {}
-          dispose(NN) {}
-          getCustomCode(NN) {
+          hardBindForSubMesh(ss, ws, Gs, us) {}
+          bindForSubMesh(ss, ws, Gs, us) {}
+          dispose(ss) {}
+          getCustomCode(ss) {
             return null
           }
-          collectDefines(NN) {
+          collectDefines(ss) {
             if (this._pluginDefineNames)
-              for (const nN of Object.keys(this._pluginDefineNames)) {
-                if ("_" === nN[0]) continue;
-                const eN = typeof this._pluginDefineNames[nN];
-                NN[nN] = {
-                  type: "number" === eN ? "number" : "string" === eN ? "string" : "boolean" === eN ? "boolean" : "object",
-                  default: this._pluginDefineNames[nN]
+              for (const ws of Object.keys(this._pluginDefineNames)) {
+                if ("_" === ws[0]) continue;
+                const Gs = typeof this._pluginDefineNames[ws];
+                ss[ws] = {
+                  type: "number" === Gs ? "number" : "string" === Gs ? "string" : "boolean" === Gs ? "boolean" : "object",
+                  default: this._pluginDefineNames[ws]
                 }
               }
           }
-          prepareDefinesBeforeAttributes(NN, nN, eN) {}
-          prepareDefines(NN, nN, eN) {}
-          hasTexture(NN) {
+          prepareDefinesBeforeAttributes(ss, ws, Gs) {}
+          prepareDefines(ss, ws, Gs) {}
+          hasTexture(ss) {
             return !1
           }
           hasRenderTargetTextures() {
             return !1
           }
-          fillRenderTargetTextures(NN) {}
-          getActiveTextures(NN) {}
-          getAnimatables(NN) {}
-          addFallbacks(NN, nN, eN) {
-            return eN
+          fillRenderTargetTextures(ss) {}
+          getActiveTextures(ss) {}
+          getAnimatables(ss) {}
+          addFallbacks(ss, ws, Gs) {
+            return Gs
           }
-          getSamplers(NN) {}
-          getAttributes(NN, nN, eN) {}
-          getUniformBuffersNames(NN) {}
+          getSamplers(ss) {}
+          getAttributes(ss, ws, Gs) {}
+          getUniformBuffersNames(ss) {}
           getUniforms() {
             return {}
           }
-          copyTo(NN) {
-            fN.b.Clone((() => NN), this)
+          copyTo(ss) {
+            Zs.b.Clone((() => ss), this)
           }
           serialize() {
-            return fN.b.Serialize(this)
+            return Zs.b.Serialize(this)
           }
-          parse(NN, nN, eN) {
-            fN.b.Parse((() => this), NN, nN, eN)
+          parse(ss, ws, Gs) {
+            Zs.b.Parse((() => this), ss, ws, Gs)
           }
         }, (() => {
-          const HN = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-          nN = [(0, ON.A)()], eN = [(0, ON.A)()], VN = [(0, ON.A)()], uN = [(0, ON.A)()], (0, tN.i)(null, null, nN, {
+          const bs = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+          ws = [(0, ns.P)()], Gs = [(0, ns.P)()], cs = [(0, ns.P)()], Es = [(0, ns.P)()], (0, us.f)(null, null, ws, {
             kind: "field",
             name: "name",
             static: !1,
             private: !1,
             access: {
-              has: NN => "name" in NN,
-              get: NN => NN.name,
-              set: (NN, nN) => {
-                NN.name = nN
+              has: ss => "name" in ss,
+              get: ss => ss.name,
+              set: (ss, ws) => {
+                ss.name = ws
               }
             },
-            metadata: HN
-          }, KN, FN), (0, tN.i)(null, null, eN, {
+            metadata: bs
+          }, Ks, os), (0, us.f)(null, null, Gs, {
             kind: "field",
             name: "priority",
             static: !1,
             private: !1,
             access: {
-              has: NN => "priority" in NN,
-              get: NN => NN.priority,
-              set: (NN, nN) => {
-                NN.priority = nN
+              has: ss => "priority" in ss,
+              get: ss => ss.priority,
+              set: (ss, ws) => {
+                ss.priority = ws
               }
             },
-            metadata: HN
-          }, rN, dN), (0, tN.i)(null, null, VN, {
+            metadata: bs
+          }, Us, Ps), (0, us.f)(null, null, cs, {
             kind: "field",
             name: "resolveIncludes",
             static: !1,
             private: !1,
             access: {
-              has: NN => "resolveIncludes" in NN,
-              get: NN => NN.resolveIncludes,
-              set: (NN, nN) => {
-                NN.resolveIncludes = nN
+              has: ss => "resolveIncludes" in ss,
+              get: ss => ss.resolveIncludes,
+              set: (ss, ws) => {
+                ss.resolveIncludes = ws
               }
             },
-            metadata: HN
-          }, LN, BN), (0, tN.i)(null, null, uN, {
+            metadata: bs
+          }, xs, qs), (0, us.f)(null, null, Es, {
             kind: "field",
             name: "registerForExtraEvents",
             static: !1,
             private: !1,
             access: {
-              has: NN => "registerForExtraEvents" in NN,
-              get: NN => NN.registerForExtraEvents,
-              set: (NN, nN) => {
-                NN.registerForExtraEvents = nN
+              has: ss => "registerForExtraEvents" in ss,
+              get: ss => ss.registerForExtraEvents,
+              set: (ss, ws) => {
+                ss.registerForExtraEvents = ws
               }
             },
-            metadata: HN
-          }, jN, TN), HN && Object.defineProperty(NN, Symbol.metadata, {
+            metadata: bs
+          }, ks, Qs), bs && Object.defineProperty(ss, Symbol.metadata, {
             enumerable: !0,
             configurable: !0,
             writable: !0,
-            value: HN
+            value: bs
           })
-        })(), NN
+        })(), ss
       })(),
-      LN = !1;
+      xs = !1;
 
-    function BN() {
-      LN || (LN = !0, (0, rN.e)("BABYLON.MaterialPluginBase", dN))
+    function qs() {
+      xs || (xs = !0, (0, Us.c)("BABYLON.MaterialPluginBase", Ps))
     }
   },
-  45052: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => tN
+  44780: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => us
     });
-    class tN {
+    class us {
       constructor() {
         this.previousWorldMatrices = {}, this.previousBones = {}
       }
-      static AddUniforms(NN) {
-        NN.push("previousWorld", "previousViewProjection", "mPreviousBones")
+      static AddUniforms(ss) {
+        ss.push("previousWorld", "previousViewProjection", "mPreviousBones")
       }
-      static AddSamplers(NN) {}
-      bindForSubMesh(NN, nN, eN, tN, ON) {
-        if (nN.prePassRenderer && nN.prePassRenderer.enabled && nN.prePassRenderer.currentRTisSceneRT && (-1 !== nN.prePassRenderer.getIndex(2) || -1 !== nN.prePassRenderer.getIndex(11))) {
-          this.previousWorldMatrices[eN.uniqueId] || (this.previousWorldMatrices[eN.uniqueId] = tN.clone()), this.previousViewProjection || (this.previousViewProjection = nN.getTransformMatrix().clone(), this.currentViewProjection = nN.getTransformMatrix().clone());
-          const ON = nN.zB();
-          this.currentViewProjection.updateFlag !== nN.getTransformMatrix().updateFlag ? (this._lastUpdateFrameId = ON.frameId, this.previousViewProjection.bS(this.currentViewProjection), this.currentViewProjection.bS(nN.getTransformMatrix())) : this._lastUpdateFrameId !== ON.frameId && (this._lastUpdateFrameId = ON.frameId, this.previousViewProjection.bS(this.currentViewProjection)), NN.setMatrix("previousWorld", this.previousWorldMatrices[eN.uniqueId]), NN.setMatrix("previousViewProjection", this.previousViewProjection), this.previousWorldMatrices[eN.uniqueId] = tN.clone()
+      static AddSamplers(ss) {}
+      bindForSubMesh(ss, ws, Gs, us, ns) {
+        if (ws.prePassRenderer && ws.prePassRenderer.enabled && ws.prePassRenderer.currentRTisSceneRT && (-1 !== ws.prePassRenderer.getIndex(2) || -1 !== ws.prePassRenderer.getIndex(11))) {
+          this.previousWorldMatrices[Gs.uniqueId] || (this.previousWorldMatrices[Gs.uniqueId] = us.clone()), this.previousViewProjection || (this.previousViewProjection = ws.getTransformMatrix().clone(), this.currentViewProjection = ws.getTransformMatrix().clone());
+          const ns = ws.NP();
+          this.currentViewProjection.updateFlag !== ws.getTransformMatrix().updateFlag ? (this._lastUpdateFrameId = ns.frameId, this.previousViewProjection.iW(this.currentViewProjection), this.currentViewProjection.iW(ws.getTransformMatrix())) : this._lastUpdateFrameId !== ns.frameId && (this._lastUpdateFrameId = ns.frameId, this.previousViewProjection.iW(this.currentViewProjection)), ss.setMatrix("previousWorld", this.previousWorldMatrices[Gs.uniqueId]), ss.setMatrix("previousViewProjection", this.previousViewProjection), this.previousWorldMatrices[Gs.uniqueId] = us.clone()
         }
       }
     }
   },
-  45154: (NN, nN, eN) => {
-    function tN(NN) {
-      return class extends NN {
+  44890: (ss, ws, Gs) => {
+    function us(ss) {
+      return class extends ss {
         constructor() {
           super(...arguments), this.PREPASS = !1, this.PREPASS_COLOR = !1, this.PREPASS_COLOR_INDEX = -1, this.PREPASS_IRRADIANCE_LEGACY = !1, this.PREPASS_IRRADIANCE_LEGACY_INDEX = -1, this.PREPASS_IRRADIANCE = !1, this.PREPASS_IRRADIANCE_INDEX = -1, this.PREPASS_ALBEDO = !1, this.PREPASS_ALBEDO_INDEX = -1, this.PREPASS_ALBEDO_SQRT = !1, this.PREPASS_ALBEDO_SQRT_INDEX = -1, this.PREPASS_DEPTH = !1, this.PREPASS_DEPTH_INDEX = -1, this.PREPASS_SCREENSPACE_DEPTH = !1, this.PREPASS_SCREENSPACE_DEPTH_INDEX = -1, this.PREPASS_NORMALIZED_VIEW_DEPTH = !1, this.PREPASS_NORMALIZED_VIEW_DEPTH_INDEX = -1, this.PREPASS_NORMAL = !1, this.PREPASS_NORMAL_INDEX = -1, this.PREPASS_NORMAL_WORLDSPACE = !1, this.PREPASS_WORLD_NORMAL = !1, this.PREPASS_WORLD_NORMAL_INDEX = -1, this.PREPASS_POSITION = !1, this.PREPASS_POSITION_INDEX = -1, this.PREPASS_LOCAL_POSITION = !1, this.PREPASS_LOCAL_POSITION_INDEX = -1, this.PREPASS_VELOCITY = !1, this.PREPASS_VELOCITY_INDEX = -1, this.PREPASS_VELOCITY_LINEAR = !1, this.PREPASS_VELOCITY_LINEAR_INDEX = -1, this.PREPASS_REFLECTIVITY = !1, this.PREPASS_REFLECTIVITY_INDEX = -1, this.PREPASS_OBJECT_ID = !1, this.PREPASS_OBJECT_ID_INDEX = -1, this.PREPASS_OBJECT_ID_R8 = !1, this.PREPASS_MESH_BLEND_TAG = !1, this.PREPASS_MESH_BLEND_TAG_INDEX = -1, this.SCENE_MRT_COUNT = 0
         }
       }
     }
-    eN.d(nN, {
-      e: () => tN
+    Gs.d(ws, {
+      e: () => us
     })
   },
-  45038: (NN, nN, eN) => {
-    eN.d(nN, {
-      StandardMaterial: () => tN.g
+  44775: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      StandardMaterial: () => us.h
     });
-    var tN = eN(45044);
-    (0, tN.e)()
+    var us = Gs(44777);
+    (0, us.e)()
   },
-  45044: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => pN,
-      g: () => MN
+  44777: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => ts,
+      h: () => hs
     });
-    var tN = eN(44781),
-      ON = eN(44785),
-      VN = eN(44880),
-      uN = eN(44867),
-      KN = eN(41365),
-      HN = eN(44917),
-      FN = eN(45052),
-      fN = eN(45058),
-      rN = eN(44883),
-      dN = eN(45063),
-      LN = eN(45061),
-      BN = eN(45120),
-      jN = eN(45114),
-      TN = eN(45126),
-      hN = eN(45128),
-      RN = eN(45110),
-      XN = eN(45135),
-      YN = eN(45104),
-      gN = eN(44795),
-      JN = eN(45140),
-      iN = eN(45142),
-      wN = eN(45151),
-      ZN = eN(45154),
-      bN = eN(45163),
-      GN = eN(41304),
-      sN = eN(44658);
-    const cN = {
+    var us = Gs(44511),
+      ns = Gs(44513),
+      cs = Gs(44614),
+      Es = Gs(44595),
+      Ks = Gs(41193),
+      bs = Gs(44657),
+      os = Gs(44780),
+      Zs = Gs(44786),
+      Us = Gs(44620),
+      Ps = Gs(44796),
+      xs = Gs(44789),
+      qs = Gs(44852),
+      ks = Gs(44846),
+      Qs = Gs(44854),
+      Ms = Gs(44861),
+      ls = Gs(44839),
+      Cs = Gs(44874),
+      ms = Gs(44832),
+      gs = Gs(44535),
+      rs = Gs(44880),
+      Ds = Gs(44882),
+      ys = Gs(44888),
+      Fs = Gs(44890),
+      zs = Gs(44899),
+      Os = Gs(41135),
+      Is = Gs(44391);
+    const es = {
       effect: null,
       subMesh: null
     };
-    class oN extends((0, ZN.e)((0, wN.b)(LN.d))) {}
-    class yN extends((0, fN.f)(oN)) {
-      constructor(NN) {
-        super(NN), this.DIFFUSE = !1, this.DIFFUSEDIRECTUV = 0, this.BAKED_VERTEX_ANIMATION_TEXTURE = !1, this.AMBIENT = !1, this.AMBIENTDIRECTUV = 0, this.OPACITY = !1, this.OPACITYDIRECTUV = 0, this.OPACITYRGB = !1, this.REFLECTION = !1, this.EMISSIVE = !1, this.EMISSIVEDIRECTUV = 0, this.SPECULAR = !1, this.SPECULARDIRECTUV = 0, this.BUMP = !1, this.BUMPDIRECTUV = 0, this.PARALLAX = !1, this.PARALLAX_RHS = !1, this.PARALLAXOCCLUSION = !1, this.SPECULAROVERALPHA = !1, this.CLIPPLANE = !1, this.CLIPPLANE2 = !1, this.CLIPPLANE3 = !1, this.CLIPPLANE4 = !1, this.CLIPPLANE5 = !1, this.CLIPPLANE6 = !1, this.ALPHATEST = !1, this.DEPTHPREPASS = !1, this.ALPHAFROMDIFFUSE = !1, this.POINTSIZE = !1, this.FOG = !1, this.SPECULARTERM = !1, this.DIFFUSEFRESNEL = !1, this.OPACITYFRESNEL = !1, this.REFLECTIONFRESNEL = !1, this.REFRACTIONFRESNEL = !1, this.EMISSIVEFRESNEL = !1, this.FRESNEL = !1, this.NORMAL = !1, this.TANGENT = !1, this.VERTEXCOLOR = !1, this.VERTEXALPHA = !1, this.NUM_BONE_INFLUENCERS = 0, this.BonesPerMesh = 0, this.BONETEXTURE = !1, this.BONES_VELOCITY_ENABLED = !1, this.INSTANCES = !1, this.THIN_INSTANCES = !1, this.INSTANCESCOLOR = !1, this.GLOSSINESS = !1, this.ROUGHNESS = !1, this.EMISSIVEASILLUMINATION = !1, this.LINKEMISSIVEWITHDIFFUSE = !1, this.REFLECTIONFRESNELFROMSPECULAR = !1, this.LIGHTMAP = !1, this.LIGHTMAPDIRECTUV = 0, this.OBJECTSPACE_NORMALMAP = !1, this.USELIGHTMAPASSHADOWMAP = !1, this.REFLECTIONMAP_3D = !1, this.REFLECTIONMAP_SPHERICAL = !1, this.REFLECTIONMAP_PLANAR = !1, this.REFLECTIONMAP_CUBIC = !1, this.USE_LOCAL_REFLECTIONMAP_CUBIC = !1, this.USE_LOCAL_REFRACTIONMAP_CUBIC = !1, this.REFLECTIONMAP_PROJECTION = !1, this.REFLECTIONMAP_SKYBOX = !1, this.REFLECTIONMAP_EXPLICIT = !1, this.REFLECTIONMAP_EQUIRECTANGULAR = !1, this.REFLECTIONMAP_EQUIRECTANGULAR_FIXED = !1, this.REFLECTIONMAP_MIRROREDEQUIRECTANGULAR_FIXED = !1, this.REFLECTIONMAP_OPPOSITEZ = !1, this.INVERTCUBICMAP = !1, this.LOGARITHMICDEPTH = !1, this.REFRACTION = !1, this.REFRACTIONMAP_3D = !1, this.REFLECTIONOVERALPHA = !1, this.TWOSIDEDLIGHTING = !1, this.SHADOWFLOAT = !1, this.MORPHTARGETS = !1, this.MORPHTARGETS_POSITION = !1, this.MORPHTARGETS_NORMAL = !1, this.MORPHTARGETS_TANGENT = !1, this.MORPHTARGETS_UV = !1, this.MORPHTARGETS_UV2 = !1, this.MORPHTARGETS_COLOR = !1, this.MORPHTARGETTEXTURE_HASPOSITIONS = !1, this.MORPHTARGETTEXTURE_HASNORMALS = !1, this.MORPHTARGETTEXTURE_HASTANGENTS = !1, this.MORPHTARGETTEXTURE_HASUVS = !1, this.MORPHTARGETTEXTURE_HASUV2S = !1, this.MORPHTARGETTEXTURE_HASCOLORS = !1, this.NUM_MORPH_INFLUENCERS = 0, this.MORPHTARGETS_TEXTURE = !1, this.NONUNIFORMSCALING = !1, this.PREMULTIPLYALPHA = !1, this.ALPHATEST_AFTERALLALPHACOMPUTATIONS = !1, this.ALPHABLEND = !0, this.RGBDLIGHTMAP = !1, this.RGBDREFLECTION = !1, this.RGBDREFRACTION = !1, this.MULTIVIEW = !1, this.ORDER_INDEPENDENT_TRANSPARENCY = !1, this.ORDER_INDEPENDENT_TRANSPARENCY_16BITS = !1, this.CAMERA_ORTHOGRAPHIC = !1, this.CAMERA_PERSPECTIVE = !1, this.AREALIGHTSUPPORTED = !0, this.USE_VERTEX_PULLING = !1, this.VERTEX_PULLING_USE_INDEX_BUFFER = !1, this.VERTEX_PULLING_INDEX_BUFFER_32BITS = !1, this.RIGHT_HANDED = !1, this.CLUSTLIGHT_SLICES = 0, this.CLUSTLIGHT_BATCH = 0, this.IS_REFLECTION_LINEAR = !1, this.IS_REFRACTION_LINEAR = !1, this.DECAL_AFTER_DETAIL = !1, this.TEXTURE_REPETITION_MODE = 0, this.rebuild()
+    class Bs extends((0, Fs.e)((0, ys.d)(xs.d))) {}
+    class Hs extends((0, Zs.h)(Bs)) {
+      constructor(ss) {
+        super(ss), this.DIFFUSE = !1, this.DIFFUSEDIRECTUV = 0, this.BAKED_VERTEX_ANIMATION_TEXTURE = !1, this.AMBIENT = !1, this.AMBIENTDIRECTUV = 0, this.OPACITY = !1, this.OPACITYDIRECTUV = 0, this.OPACITYRGB = !1, this.REFLECTION = !1, this.EMISSIVE = !1, this.EMISSIVEDIRECTUV = 0, this.SPECULAR = !1, this.SPECULARDIRECTUV = 0, this.BUMP = !1, this.BUMPDIRECTUV = 0, this.PARALLAX = !1, this.PARALLAX_RHS = !1, this.PARALLAXOCCLUSION = !1, this.SPECULAROVERALPHA = !1, this.CLIPPLANE = !1, this.CLIPPLANE2 = !1, this.CLIPPLANE3 = !1, this.CLIPPLANE4 = !1, this.CLIPPLANE5 = !1, this.CLIPPLANE6 = !1, this.ALPHATEST = !1, this.DEPTHPREPASS = !1, this.ALPHAFROMDIFFUSE = !1, this.POINTSIZE = !1, this.FOG = !1, this.SPECULARTERM = !1, this.DIFFUSEFRESNEL = !1, this.OPACITYFRESNEL = !1, this.REFLECTIONFRESNEL = !1, this.REFRACTIONFRESNEL = !1, this.EMISSIVEFRESNEL = !1, this.FRESNEL = !1, this.NORMAL = !1, this.TANGENT = !1, this.VERTEXCOLOR = !1, this.VERTEXALPHA = !1, this.NUM_BONE_INFLUENCERS = 0, this.BonesPerMesh = 0, this.BONETEXTURE = !1, this.BONES_VELOCITY_ENABLED = !1, this.INSTANCES = !1, this.THIN_INSTANCES = !1, this.INSTANCESCOLOR = !1, this.GLOSSINESS = !1, this.ROUGHNESS = !1, this.EMISSIVEASILLUMINATION = !1, this.LINKEMISSIVEWITHDIFFUSE = !1, this.REFLECTIONFRESNELFROMSPECULAR = !1, this.LIGHTMAP = !1, this.LIGHTMAPDIRECTUV = 0, this.OBJECTSPACE_NORMALMAP = !1, this.USELIGHTMAPASSHADOWMAP = !1, this.REFLECTIONMAP_3D = !1, this.REFLECTIONMAP_SPHERICAL = !1, this.REFLECTIONMAP_PLANAR = !1, this.REFLECTIONMAP_CUBIC = !1, this.USE_LOCAL_REFLECTIONMAP_CUBIC = !1, this.USE_LOCAL_REFRACTIONMAP_CUBIC = !1, this.REFLECTIONMAP_PROJECTION = !1, this.REFLECTIONMAP_SKYBOX = !1, this.REFLECTIONMAP_EXPLICIT = !1, this.REFLECTIONMAP_EQUIRECTANGULAR = !1, this.REFLECTIONMAP_EQUIRECTANGULAR_FIXED = !1, this.REFLECTIONMAP_MIRROREDEQUIRECTANGULAR_FIXED = !1, this.REFLECTIONMAP_OPPOSITEZ = !1, this.INVERTCUBICMAP = !1, this.LOGARITHMICDEPTH = !1, this.REFRACTION = !1, this.REFRACTIONMAP_3D = !1, this.REFLECTIONOVERALPHA = !1, this.TWOSIDEDLIGHTING = !1, this.SHADOWFLOAT = !1, this.MORPHTARGETS = !1, this.MORPHTARGETS_POSITION = !1, this.MORPHTARGETS_NORMAL = !1, this.MORPHTARGETS_TANGENT = !1, this.MORPHTARGETS_UV = !1, this.MORPHTARGETS_UV2 = !1, this.MORPHTARGETS_COLOR = !1, this.MORPHTARGETTEXTURE_HASPOSITIONS = !1, this.MORPHTARGETTEXTURE_HASNORMALS = !1, this.MORPHTARGETTEXTURE_HASTANGENTS = !1, this.MORPHTARGETTEXTURE_HASUVS = !1, this.MORPHTARGETTEXTURE_HASUV2S = !1, this.MORPHTARGETTEXTURE_HASCOLORS = !1, this.NUM_MORPH_INFLUENCERS = 0, this.MORPHTARGETS_TEXTURE = !1, this.NONUNIFORMSCALING = !1, this.PREMULTIPLYALPHA = !1, this.ALPHATEST_AFTERALLALPHACOMPUTATIONS = !1, this.ALPHABLEND = !0, this.RGBDLIGHTMAP = !1, this.RGBDREFLECTION = !1, this.RGBDREFRACTION = !1, this.MULTIVIEW = !1, this.ORDER_INDEPENDENT_TRANSPARENCY = !1, this.ORDER_INDEPENDENT_TRANSPARENCY_16BITS = !1, this.CAMERA_ORTHOGRAPHIC = !1, this.CAMERA_PERSPECTIVE = !1, this.AREALIGHTSUPPORTED = !0, this.USE_VERTEX_PULLING = !1, this.VERTEX_PULLING_USE_INDEX_BUFFER = !1, this.VERTEX_PULLING_INDEX_BUFFER_32BITS = !1, this.RIGHT_HANDED = !1, this.CLUSTLIGHT_SLICES = 0, this.CLUSTLIGHT_BATCH = 0, this.IS_REFLECTION_LINEAR = !1, this.IS_REFRACTION_LINEAR = !1, this.DECAL_AFTER_DETAIL = !1, this.TEXTURE_REPETITION_MODE = 0, this.rebuild()
       }
     }
-    class CN extends((0, bN.e)(BN.d)) {}
-    let MN = (() => {
-        var NN, nN, fN, LN, wN, ZN, bN, GN, sN, oN, MN, DN, pN, vN, IN, SN, kN, UN, QN, lN, xN, aN, PN, EN, mN, WN, zN, qN, AN, Nn, nn, en, tn;
-        let On, Vn, un, Kn, Hn, Fn, fn, rn, dn, Ln, Bn, jn, Tn, hn, Rn, Xn, Yn, gn, Jn, wn, Zn, bn, Gn, sn, cn, yn, Cn, Mn, Dn, pn, vn, In, Sn, kn, Un, Qn, xn, an, Pn, En, mn, Wn, zn, qn, An, Ne, ne, ee, te, Oe, Ve, ue, Ke, He, Fe, fe, re, de, Le, Be, je, Te, he, Re, Xe, Ye, ge, Je, ie, we, Ze, be, Ge, se = CN,
-          ce = [],
-          oe = [],
-          ye = [],
-          Ce = [],
-          Me = [],
-          De = [],
-          pe = [],
-          ve = [],
-          Ie = [],
-          Se = [],
-          ke = [],
-          Ue = [],
-          Qe = [],
-          le = [],
-          xe = [],
-          ae = [],
-          Pe = [],
-          Ee = [],
-          me = [],
-          We = [],
-          ze = [],
-          qe = [],
-          Ae = [],
-          Nt = [],
-          nt = [],
-          et = [],
-          tt = [],
-          Ot = [],
-          Vt = [],
-          ut = [],
-          Kt = [],
-          Ht = [],
-          Ft = [],
-          ft = [],
-          rt = [],
-          dt = [],
-          Lt = [],
-          Bt = [],
-          jt = [],
-          Tt = [],
-          ht = [],
-          Rt = [],
-          Xt = [],
-          Yt = [],
-          gt = [],
-          Jt = [],
-          it = [],
-          wt = [],
-          Zt = [],
-          bt = [],
-          Gt = [],
-          st = [],
-          ct = [],
-          ot = [],
-          yt = [],
-          Ct = [],
-          Mt = [],
-          Dt = [],
-          pt = [],
-          vt = [],
-          It = [],
-          St = [],
-          kt = [],
-          Ut = [],
-          Qt = [],
-          lt = [],
-          xt = [],
-          Pt = [],
-          Et = [],
-          mt = [],
-          Wt = [],
-          zt = [],
-          qt = [],
-          At = [],
-          NO = [],
-          nO = [],
-          eO = [],
-          tO = [],
-          OO = [],
-          VO = [],
-          uO = [],
-          KO = [],
-          HO = [],
-          FO = [],
-          fO = [],
-          rO = [],
-          dO = [],
-          LO = [],
-          BO = [],
-          jO = [],
-          TO = [],
-          hO = [],
-          RO = [],
-          XO = [],
-          YO = [],
-          gO = [],
-          JO = [],
-          iO = [],
-          wO = [],
-          ZO = [],
-          bO = [],
-          GO = [],
-          sO = [],
-          cO = [],
-          oO = [],
-          yO = [],
-          CO = [],
-          MO = [],
-          DO = [],
-          pO = [],
-          vO = [],
-          IO = [],
-          SO = [],
-          kO = [],
-          UO = [],
-          QO = [],
-          lO = [],
-          xO = [],
-          aO = [],
-          PO = [],
-          EO = [],
-          mO = [],
-          WO = [],
-          zO = [],
-          qO = [],
-          AO = [],
-          NV = [],
-          nV = [],
-          eV = [],
-          tV = [],
-          OV = [],
-          VV = [],
-          uV = [],
-          KV = [],
-          HV = [],
-          FV = [],
-          fV = [],
-          rV = [],
-          dV = [],
-          LV = [],
-          BV = [],
-          jV = [],
-          TV = [],
-          hV = [],
-          RV = [],
-          XV = [];
-        return NN = class extends se {
+    class Ts extends((0, zs.c)(qs.d)) {}
+    let hs = (() => {
+        var ss, ws, Zs, xs, ys, Fs, zs, Os, Is, Bs, hs, Ss, ts, Rs, Ws, Vs, Ls, ps, vs, Ys, as, fs, Ns, Xs, As, ds, is, sw, ww, Gw, uw, nw, Ew;
+        let Jw, Kw, jw, bw, ow, Zw, Uw, Pw, xw, qw, kw, Qw, Mw, lw, Cw, mw, gw, rw, Dw, yw, Fw, zw, Ow, Iw, ew, Bw, Hw, Tw, hw, Sw, tw, Rw, Ww, Vw, Lw, pw, vw, Yw, aw, fw, Nw, Xw, Aw, dw, iw, sG, wG, GG, uG, nG, cG, EG, JG, KG, jG, bG, oG, ZG, UG, PG, xG, qG, kG, QG, MG, lG, CG, mG, gG, rG, DG, yG, FG, zG = Ts,
+          OG = [],
+          IG = [],
+          eG = [],
+          BG = [],
+          HG = [],
+          TG = [],
+          hG = [],
+          SG = [],
+          tG = [],
+          RG = [],
+          WG = [],
+          VG = [],
+          LG = [],
+          pG = [],
+          vG = [],
+          YG = [],
+          aG = [],
+          fG = [],
+          NG = [],
+          XG = [],
+          AG = [],
+          dG = [],
+          iG = [],
+          su = [],
+          wu = [],
+          Gu = [],
+          uu = [],
+          nu = [],
+          cu = [],
+          Eu = [],
+          Ju = [],
+          Ku = [],
+          ju = [],
+          bu = [],
+          ou = [],
+          Zu = [],
+          Uu = [],
+          Pu = [],
+          xu = [],
+          qu = [],
+          ku = [],
+          Qu = [],
+          Mu = [],
+          lu = [],
+          Cu = [],
+          mu = [],
+          gu = [],
+          ru = [],
+          Du = [],
+          yu = [],
+          Fu = [],
+          zu = [],
+          Ou = [],
+          Iu = [],
+          eu = [],
+          Bu = [],
+          Hu = [],
+          Tu = [],
+          hu = [],
+          Su = [],
+          tu = [],
+          Ru = [],
+          Wu = [],
+          Vu = [],
+          Lu = [],
+          pu = [],
+          vu = [],
+          Yu = [],
+          au = [],
+          fu = [],
+          Nu = [],
+          Xu = [],
+          Au = [],
+          du = [],
+          iu = [],
+          sn = [],
+          wn = [],
+          Gn = [],
+          un = [],
+          nn = [],
+          cn = [],
+          En = [],
+          Jn = [],
+          Kn = [],
+          jn = [],
+          bn = [],
+          Zn = [],
+          Un = [],
+          Pn = [],
+          xn = [],
+          qn = [],
+          kn = [],
+          Qn = [],
+          Mn = [],
+          Cn = [],
+          mn = [],
+          gn = [],
+          rn = [],
+          Dn = [],
+          yn = [],
+          Fn = [],
+          zn = [],
+          On = [],
+          In = [],
+          en = [],
+          Bn = [],
+          Hn = [],
+          Tn = [],
+          hn = [],
+          Sn = [],
+          tn = [],
+          Rn = [],
+          Wn = [],
+          Vn = [],
+          Ln = [],
+          pn = [],
+          vn = [],
+          Yn = [],
+          an = [],
+          fn = [],
+          Nn = [],
+          Xn = [],
+          An = [],
+          dn = [],
+          sc = [],
+          wc = [],
+          Gc = [],
+          uc = [],
+          nc = [],
+          cc = [],
+          Ec = [],
+          Jc = [],
+          Kc = [],
+          jc = [],
+          bc = [],
+          oc = [],
+          Zc = [],
+          Uc = [],
+          Pc = [],
+          xc = [],
+          qc = [],
+          kc = [],
+          Qc = [],
+          Mc = [],
+          lc = [],
+          Cc = [];
+        return ss = class extends zG {
           get diffuseTexture() {
-            return (0, tN.b)(this, nN, "f")
+            return (0, us.b)(this, ws, "f")
           }
-          set diffuseTexture(NN) {
-            (0, tN.f)(this, nN, NN, "f")
+          set diffuseTexture(ss) {
+            (0, us.e)(this, ws, ss, "f")
           }
           get ambientTexture() {
-            return (0, tN.b)(this, fN, "f")
+            return (0, us.b)(this, Zs, "f")
           }
-          set ambientTexture(NN) {
-            (0, tN.f)(this, fN, NN, "f")
+          set ambientTexture(ss) {
+            (0, us.e)(this, Zs, ss, "f")
           }
           get opacityTexture() {
-            return (0, tN.b)(this, LN, "f")
+            return (0, us.b)(this, xs, "f")
           }
-          set opacityTexture(NN) {
-            (0, tN.f)(this, LN, NN, "f")
+          set opacityTexture(ss) {
+            (0, us.e)(this, xs, ss, "f")
           }
           get reflectionTexture() {
-            return (0, tN.b)(this, wN, "f")
+            return (0, us.b)(this, ys, "f")
           }
-          set reflectionTexture(NN) {
-            (0, tN.f)(this, wN, NN, "f")
+          set reflectionTexture(ss) {
+            (0, us.e)(this, ys, ss, "f")
           }
           get emissiveTexture() {
-            return (0, tN.b)(this, ZN, "f")
+            return (0, us.b)(this, Fs, "f")
           }
-          set emissiveTexture(NN) {
-            (0, tN.f)(this, ZN, NN, "f")
+          set emissiveTexture(ss) {
+            (0, us.e)(this, Fs, ss, "f")
           }
           get specularTexture() {
-            return (0, tN.b)(this, bN, "f")
+            return (0, us.b)(this, zs, "f")
           }
-          set specularTexture(NN) {
-            (0, tN.f)(this, bN, NN, "f")
+          set specularTexture(ss) {
+            (0, us.e)(this, zs, ss, "f")
           }
           get bumpTexture() {
-            return (0, tN.b)(this, GN, "f")
+            return (0, us.b)(this, Os, "f")
           }
-          set bumpTexture(NN) {
-            (0, tN.f)(this, GN, NN, "f")
+          set bumpTexture(ss) {
+            (0, us.e)(this, Os, ss, "f")
           }
           get lightmapTexture() {
-            return (0, tN.b)(this, sN, "f")
+            return (0, us.b)(this, Is, "f")
           }
-          set lightmapTexture(NN) {
-            (0, tN.f)(this, sN, NN, "f")
+          set lightmapTexture(ss) {
+            (0, us.e)(this, Is, ss, "f")
           }
           get refractionTexture() {
-            return (0, tN.b)(this, oN, "f")
+            return (0, us.b)(this, Bs, "f")
           }
-          set refractionTexture(NN) {
-            (0, tN.f)(this, oN, NN, "f")
+          set refractionTexture(ss) {
+            (0, us.e)(this, Bs, ss, "f")
           }
           get useAlphaFromDiffuseTexture() {
-            return (0, tN.b)(this, MN, "f")
+            return (0, us.b)(this, hs, "f")
           }
-          set useAlphaFromDiffuseTexture(NN) {
-            (0, tN.f)(this, MN, NN, "f")
+          set useAlphaFromDiffuseTexture(ss) {
+            (0, us.e)(this, hs, ss, "f")
           }
           get useEmissiveAsIllumination() {
-            return (0, tN.b)(this, DN, "f")
+            return (0, us.b)(this, Ss, "f")
           }
-          set useEmissiveAsIllumination(NN) {
-            (0, tN.f)(this, DN, NN, "f")
+          set useEmissiveAsIllumination(ss) {
+            (0, us.e)(this, Ss, ss, "f")
           }
           get linkEmissiveWithDiffuse() {
-            return (0, tN.b)(this, pN, "f")
+            return (0, us.b)(this, ts, "f")
           }
-          set linkEmissiveWithDiffuse(NN) {
-            (0, tN.f)(this, pN, NN, "f")
+          set linkEmissiveWithDiffuse(ss) {
+            (0, us.e)(this, ts, ss, "f")
           }
           get useSpecularOverAlpha() {
-            return (0, tN.b)(this, vN, "f")
+            return (0, us.b)(this, Rs, "f")
           }
-          set useSpecularOverAlpha(NN) {
-            (0, tN.f)(this, vN, NN, "f")
+          set useSpecularOverAlpha(ss) {
+            (0, us.e)(this, Rs, ss, "f")
           }
           get useReflectionOverAlpha() {
-            return (0, tN.b)(this, IN, "f")
+            return (0, us.b)(this, Ws, "f")
           }
-          set useReflectionOverAlpha(NN) {
-            (0, tN.f)(this, IN, NN, "f")
+          set useReflectionOverAlpha(ss) {
+            (0, us.e)(this, Ws, ss, "f")
           }
           get disableLighting() {
-            return (0, tN.b)(this, SN, "f")
+            return (0, us.b)(this, Vs, "f")
           }
-          set disableLighting(NN) {
-            (0, tN.f)(this, SN, NN, "f")
+          set disableLighting(ss) {
+            (0, us.e)(this, Vs, ss, "f")
           }
           get useObjectSpaceNormalMap() {
-            return (0, tN.b)(this, kN, "f")
+            return (0, us.b)(this, Ls, "f")
           }
-          set useObjectSpaceNormalMap(NN) {
-            (0, tN.f)(this, kN, NN, "f")
+          set useObjectSpaceNormalMap(ss) {
+            (0, us.e)(this, Ls, ss, "f")
           }
           get useParallax() {
-            return (0, tN.b)(this, UN, "f")
+            return (0, us.b)(this, ps, "f")
           }
-          set useParallax(NN) {
-            (0, tN.f)(this, UN, NN, "f")
+          set useParallax(ss) {
+            (0, us.e)(this, ps, ss, "f")
           }
           get useParallaxOcclusion() {
-            return (0, tN.b)(this, QN, "f")
+            return (0, us.b)(this, vs, "f")
           }
-          set useParallaxOcclusion(NN) {
-            (0, tN.f)(this, QN, NN, "f")
+          set useParallaxOcclusion(ss) {
+            (0, us.e)(this, vs, ss, "f")
           }
           get roughness() {
-            return (0, tN.b)(this, lN, "f")
+            return (0, us.b)(this, Ys, "f")
           }
-          set roughness(NN) {
-            (0, tN.f)(this, lN, NN, "f")
+          set roughness(ss) {
+            (0, us.e)(this, Ys, ss, "f")
           }
           get useLightmapAsShadowmap() {
-            return (0, tN.b)(this, xN, "f")
+            return (0, us.b)(this, as, "f")
           }
-          set useLightmapAsShadowmap(NN) {
-            (0, tN.f)(this, xN, NN, "f")
+          set useLightmapAsShadowmap(ss) {
+            (0, us.e)(this, as, ss, "f")
           }
           get diffuseFresnelParameters() {
-            return (0, tN.b)(this, aN, "f")
+            return (0, us.b)(this, fs, "f")
           }
-          set diffuseFresnelParameters(NN) {
-            (0, tN.f)(this, aN, NN, "f")
+          set diffuseFresnelParameters(ss) {
+            (0, us.e)(this, fs, ss, "f")
           }
           get opacityFresnelParameters() {
-            return (0, tN.b)(this, PN, "f")
+            return (0, us.b)(this, Ns, "f")
           }
-          set opacityFresnelParameters(NN) {
-            (0, tN.f)(this, PN, NN, "f")
+          set opacityFresnelParameters(ss) {
+            (0, us.e)(this, Ns, ss, "f")
           }
           get reflectionFresnelParameters() {
-            return (0, tN.b)(this, EN, "f")
+            return (0, us.b)(this, Xs, "f")
           }
-          set reflectionFresnelParameters(NN) {
-            (0, tN.f)(this, EN, NN, "f")
+          set reflectionFresnelParameters(ss) {
+            (0, us.e)(this, Xs, ss, "f")
           }
           get refractionFresnelParameters() {
-            return (0, tN.b)(this, mN, "f")
+            return (0, us.b)(this, As, "f")
           }
-          set refractionFresnelParameters(NN) {
-            (0, tN.f)(this, mN, NN, "f")
+          set refractionFresnelParameters(ss) {
+            (0, us.e)(this, As, ss, "f")
           }
           get emissiveFresnelParameters() {
-            return (0, tN.b)(this, WN, "f")
+            return (0, us.b)(this, ds, "f")
           }
-          set emissiveFresnelParameters(NN) {
-            (0, tN.f)(this, WN, NN, "f")
+          set emissiveFresnelParameters(ss) {
+            (0, us.e)(this, ds, ss, "f")
           }
           get useReflectionFresnelFromSpecular() {
-            return (0, tN.b)(this, zN, "f")
+            return (0, us.b)(this, is, "f")
           }
-          set useReflectionFresnelFromSpecular(NN) {
-            (0, tN.f)(this, zN, NN, "f")
+          set useReflectionFresnelFromSpecular(ss) {
+            (0, us.e)(this, is, ss, "f")
           }
           get useGlossinessFromSpecularMapAlpha() {
-            return (0, tN.b)(this, qN, "f")
+            return (0, us.b)(this, sw, "f")
           }
-          set useGlossinessFromSpecularMapAlpha(NN) {
-            (0, tN.f)(this, qN, NN, "f")
+          set useGlossinessFromSpecularMapAlpha(ss) {
+            (0, us.e)(this, sw, ss, "f")
           }
           get maxSimultaneousLights() {
-            return (0, tN.b)(this, AN, "f")
+            return (0, us.b)(this, ww, "f")
           }
-          set maxSimultaneousLights(NN) {
-            (0, tN.f)(this, AN, NN, "f")
+          set maxSimultaneousLights(ss) {
+            (0, us.e)(this, ww, ss, "f")
           }
           get invertNormalMapX() {
-            return (0, tN.b)(this, Nn, "f")
+            return (0, us.b)(this, Gw, "f")
           }
-          set invertNormalMapX(NN) {
-            (0, tN.f)(this, Nn, NN, "f")
+          set invertNormalMapX(ss) {
+            (0, us.e)(this, Gw, ss, "f")
           }
           get invertNormalMapY() {
-            return (0, tN.b)(this, nn, "f")
+            return (0, us.b)(this, uw, "f")
           }
-          set invertNormalMapY(NN) {
-            (0, tN.f)(this, nn, NN, "f")
+          set invertNormalMapY(ss) {
+            (0, us.e)(this, uw, ss, "f")
           }
           get twoSidedLighting() {
-            return (0, tN.b)(this, en, "f")
+            return (0, us.b)(this, nw, "f")
           }
-          set twoSidedLighting(NN) {
-            (0, tN.f)(this, en, NN, "f")
+          set twoSidedLighting(ss) {
+            (0, us.e)(this, nw, ss, "f")
           }
           get applyDecalMapAfterDetailMap() {
-            return (0, tN.b)(this, tn, "f")
+            return (0, us.b)(this, Ew, "f")
           }
-          set applyDecalMapAfterDetailMap(NN) {
-            (0, tN.f)(this, tn, NN, "f")
+          set applyDecalMapAfterDetailMap(ss) {
+            (0, us.e)(this, Ew, ss, "f")
           }
           get isPrePassCapable() {
             return !this.disableDepthWrite
@@ -1403,11 +1403,11 @@ export const modules = {
           get canRenderToMRT() {
             return !0
           }
-          constructor(eN, ON) {
-            super(eN, ON, void 0, arguments.length > 2 && void 0 !== arguments[2] && arguments[2] || NN.ForceGLSL), this._diffuseTexture = (0, tN.m)(this, ce, null), nN.set(this, ((0, tN.m)(this, oe), (0, tN.m)(this, ye, void 0))), this._ambientTexture = ((0, tN.m)(this, Ce), (0, tN.m)(this, Me, null)), fN.set(this, ((0, tN.m)(this, De), (0, tN.m)(this, pe, void 0))), this._opacityTexture = ((0, tN.m)(this, ve), (0, tN.m)(this, Ie, null)), LN.set(this, ((0, tN.m)(this, Se), (0, tN.m)(this, ke, void 0))), this._reflectionTexture = ((0, tN.m)(this, Ue), (0, tN.m)(this, Qe, null)), wN.set(this, ((0, tN.m)(this, le), (0, tN.m)(this, xe, void 0))), this._emissiveTexture = ((0, tN.m)(this, ae), (0, tN.m)(this, Pe, null)), ZN.set(this, ((0, tN.m)(this, Ee), (0, tN.m)(this, me, void 0))), this._specularTexture = ((0, tN.m)(this, We), (0, tN.m)(this, ze, null)), bN.set(this, ((0, tN.m)(this, qe), (0, tN.m)(this, Ae, void 0))), this._bumpTexture = ((0, tN.m)(this, Nt), (0, tN.m)(this, nt, null)), GN.set(this, ((0, tN.m)(this, et), (0, tN.m)(this, tt, void 0))), this._lightmapTexture = ((0, tN.m)(this, Ot), (0, tN.m)(this, Vt, null)), sN.set(this, ((0, tN.m)(this, ut), (0, tN.m)(this, Kt, void 0))), this._refractionTexture = ((0, tN.m)(this, Ht), (0, tN.m)(this, Ft, null)), oN.set(this, ((0, tN.m)(this, ft), (0, tN.m)(this, rt, void 0))), this.ambientColor = ((0, tN.m)(this, dt), (0, tN.m)(this, Lt, new KN.d(0, 0, 0))), this.diffuseColor = ((0, tN.m)(this, Bt), (0, tN.m)(this, jt, new KN.d(1, 1, 1))), this.specularColor = ((0, tN.m)(this, Tt), (0, tN.m)(this, ht, new KN.d(1, 1, 1))), this.emissiveColor = ((0, tN.m)(this, Rt), (0, tN.m)(this, Xt, new KN.d(0, 0, 0))), this.specularPower = ((0, tN.m)(this, Yt), (0, tN.m)(this, gt, 64)), this._useAlphaFromDiffuseTexture = ((0, tN.m)(this, Jt), (0, tN.m)(this, it, !1)), MN.set(this, ((0, tN.m)(this, wt), (0, tN.m)(this, Zt, void 0))), this._useEmissiveAsIllumination = ((0, tN.m)(this, bt), (0, tN.m)(this, Gt, !1)), DN.set(this, ((0, tN.m)(this, st), (0, tN.m)(this, ct, void 0))), this._linkEmissiveWithDiffuse = ((0, tN.m)(this, ot), (0, tN.m)(this, yt, !1)), pN.set(this, ((0, tN.m)(this, Ct), (0, tN.m)(this, Mt, void 0))), this._useSpecularOverAlpha = ((0, tN.m)(this, Dt), (0, tN.m)(this, pt, !1)), vN.set(this, ((0, tN.m)(this, vt), (0, tN.m)(this, It, void 0))), this._useReflectionOverAlpha = ((0, tN.m)(this, St), (0, tN.m)(this, kt, !1)), IN.set(this, ((0, tN.m)(this, Ut), (0, tN.m)(this, Qt, void 0))), this._disableLighting = ((0, tN.m)(this, lt), (0, tN.m)(this, xt, !1)), SN.set(this, ((0, tN.m)(this, Pt), (0, tN.m)(this, Et, void 0))), this._useObjectSpaceNormalMap = ((0, tN.m)(this, mt), (0, tN.m)(this, Wt, !1)), kN.set(this, ((0, tN.m)(this, zt), (0, tN.m)(this, qt, void 0))), this._useParallax = ((0, tN.m)(this, At), (0, tN.m)(this, NO, !1)), UN.set(this, ((0, tN.m)(this, nO), (0, tN.m)(this, eO, void 0))), this._useParallaxOcclusion = ((0, tN.m)(this, tO), (0, tN.m)(this, OO, !1)), QN.set(this, ((0, tN.m)(this, VO), (0, tN.m)(this, uO, void 0))), this.parallaxScaleBias = ((0, tN.m)(this, KO), (0, tN.m)(this, HO, .05)), this._roughness = ((0, tN.m)(this, FO), (0, tN.m)(this, fO, 0)), lN.set(this, ((0, tN.m)(this, rO), (0, tN.m)(this, dO, void 0))), this.indexOfRefraction = ((0, tN.m)(this, LO), (0, tN.m)(this, BO, .98)), this.invertRefractionY = ((0, tN.m)(this, jO), (0, tN.m)(this, TO, !0)), this.alphaCutOff = ((0, tN.m)(this, hO), (0, tN.m)(this, RO, .4)), this._useLightmapAsShadowmap = ((0, tN.m)(this, XO), (0, tN.m)(this, YO, !1)), xN.set(this, ((0, tN.m)(this, gO), (0, tN.m)(this, JO, void 0))), this._diffuseFresnelParameters = ((0, tN.m)(this, iO), (0, tN.m)(this, wO, void 0)), aN.set(this, ((0, tN.m)(this, ZO), (0, tN.m)(this, bO, void 0))), this._opacityFresnelParameters = ((0, tN.m)(this, GO), (0, tN.m)(this, sO, void 0)), PN.set(this, ((0, tN.m)(this, cO), (0, tN.m)(this, oO, void 0))), this._reflectionFresnelParameters = ((0, tN.m)(this, yO), (0, tN.m)(this, CO, void 0)), EN.set(this, ((0, tN.m)(this, MO), (0, tN.m)(this, DO, void 0))), this._refractionFresnelParameters = ((0, tN.m)(this, pO), (0, tN.m)(this, vO, void 0)), mN.set(this, ((0, tN.m)(this, IO), (0, tN.m)(this, SO, void 0))), this._emissiveFresnelParameters = ((0, tN.m)(this, kO), (0, tN.m)(this, UO, void 0)), WN.set(this, ((0, tN.m)(this, QO), (0, tN.m)(this, lO, void 0))), this._useReflectionFresnelFromSpecular = ((0, tN.m)(this, xO), (0, tN.m)(this, aO, !1)), zN.set(this, ((0, tN.m)(this, PO), (0, tN.m)(this, EO, void 0))), this._useGlossinessFromSpecularMapAlpha = ((0, tN.m)(this, mO), (0, tN.m)(this, WO, !1)), qN.set(this, ((0, tN.m)(this, zO), (0, tN.m)(this, qO, void 0))), this._maxSimultaneousLights = ((0, tN.m)(this, AO), (0, tN.m)(this, NV, 4)), AN.set(this, ((0, tN.m)(this, nV), (0, tN.m)(this, eV, void 0))), this._invertNormalMapX = ((0, tN.m)(this, tV), (0, tN.m)(this, OV, !1)), Nn.set(this, ((0, tN.m)(this, VV), (0, tN.m)(this, uV, void 0))), this._invertNormalMapY = ((0, tN.m)(this, KV), (0, tN.m)(this, HV, !1)), nn.set(this, ((0, tN.m)(this, FV), (0, tN.m)(this, fV, void 0))), this._twoSidedLighting = ((0, tN.m)(this, rV), (0, tN.m)(this, dV, !1)), en.set(this, ((0, tN.m)(this, LV), (0, tN.m)(this, BV, void 0))), this._applyDecalMapAfterDetailMap = ((0, tN.m)(this, jV), (0, tN.m)(this, TV, !1)), tn.set(this, ((0, tN.m)(this, hV), (0, tN.m)(this, RV, void 0))), this._vertexPullingMetadata = ((0, tN.m)(this, XV), null), this._renderTargets = new VN.e(16), this._globalAmbientColor = new KN.d(0, 0, 0), this._cacheHasRenderTargetTextures = !1, this.detailMap = new hN.c(this), this._attachImageProcessingConfiguration(null), this.prePassConfiguration = new FN.c, this.getRenderTargetTextures = () => (this._renderTargets.reset(), NN.ReflectionTextureEnabled && this._reflectionTexture && this._reflectionTexture.isRenderTarget && this._renderTargets.push(this._reflectionTexture), NN.RefractionTextureEnabled && this._refractionTexture && this._refractionTexture.isRenderTarget && this._renderTargets.push(this._refractionTexture), this._eventInfo.renderTargets = this._renderTargets, this._callbackPluginEventFillRenderTargetTextures(this._eventInfo), this._renderTargets)
+          constructor(Gs, ns) {
+            super(Gs, ns, void 0, arguments.length > 2 && void 0 !== arguments[2] && arguments[2] || ss.ForceGLSL), this._diffuseTexture = (0, us.g)(this, OG, null), ws.set(this, ((0, us.g)(this, IG), (0, us.g)(this, eG, void 0))), this._ambientTexture = ((0, us.g)(this, BG), (0, us.g)(this, HG, null)), Zs.set(this, ((0, us.g)(this, TG), (0, us.g)(this, hG, void 0))), this._opacityTexture = ((0, us.g)(this, SG), (0, us.g)(this, tG, null)), xs.set(this, ((0, us.g)(this, RG), (0, us.g)(this, WG, void 0))), this._reflectionTexture = ((0, us.g)(this, VG), (0, us.g)(this, LG, null)), ys.set(this, ((0, us.g)(this, pG), (0, us.g)(this, vG, void 0))), this._emissiveTexture = ((0, us.g)(this, YG), (0, us.g)(this, aG, null)), Fs.set(this, ((0, us.g)(this, fG), (0, us.g)(this, NG, void 0))), this._specularTexture = ((0, us.g)(this, XG), (0, us.g)(this, AG, null)), zs.set(this, ((0, us.g)(this, dG), (0, us.g)(this, iG, void 0))), this._bumpTexture = ((0, us.g)(this, su), (0, us.g)(this, wu, null)), Os.set(this, ((0, us.g)(this, Gu), (0, us.g)(this, uu, void 0))), this._lightmapTexture = ((0, us.g)(this, nu), (0, us.g)(this, cu, null)), Is.set(this, ((0, us.g)(this, Eu), (0, us.g)(this, Ju, void 0))), this._refractionTexture = ((0, us.g)(this, Ku), (0, us.g)(this, ju, null)), Bs.set(this, ((0, us.g)(this, bu), (0, us.g)(this, ou, void 0))), this.ambientColor = ((0, us.g)(this, Zu), (0, us.g)(this, Uu, new Ks.d(0, 0, 0))), this.diffuseColor = ((0, us.g)(this, Pu), (0, us.g)(this, xu, new Ks.d(1, 1, 1))), this.specularColor = ((0, us.g)(this, qu), (0, us.g)(this, ku, new Ks.d(1, 1, 1))), this.emissiveColor = ((0, us.g)(this, Qu), (0, us.g)(this, Mu, new Ks.d(0, 0, 0))), this.specularPower = ((0, us.g)(this, lu), (0, us.g)(this, Cu, 64)), this._useAlphaFromDiffuseTexture = ((0, us.g)(this, mu), (0, us.g)(this, gu, !1)), hs.set(this, ((0, us.g)(this, ru), (0, us.g)(this, Du, void 0))), this._useEmissiveAsIllumination = ((0, us.g)(this, yu), (0, us.g)(this, Fu, !1)), Ss.set(this, ((0, us.g)(this, zu), (0, us.g)(this, Ou, void 0))), this._linkEmissiveWithDiffuse = ((0, us.g)(this, Iu), (0, us.g)(this, eu, !1)), ts.set(this, ((0, us.g)(this, Bu), (0, us.g)(this, Hu, void 0))), this._useSpecularOverAlpha = ((0, us.g)(this, Tu), (0, us.g)(this, hu, !1)), Rs.set(this, ((0, us.g)(this, Su), (0, us.g)(this, tu, void 0))), this._useReflectionOverAlpha = ((0, us.g)(this, Ru), (0, us.g)(this, Wu, !1)), Ws.set(this, ((0, us.g)(this, Vu), (0, us.g)(this, Lu, void 0))), this._disableLighting = ((0, us.g)(this, pu), (0, us.g)(this, vu, !1)), Vs.set(this, ((0, us.g)(this, Yu), (0, us.g)(this, au, void 0))), this._useObjectSpaceNormalMap = ((0, us.g)(this, fu), (0, us.g)(this, Nu, !1)), Ls.set(this, ((0, us.g)(this, Xu), (0, us.g)(this, Au, void 0))), this._useParallax = ((0, us.g)(this, du), (0, us.g)(this, iu, !1)), ps.set(this, ((0, us.g)(this, sn), (0, us.g)(this, wn, void 0))), this._useParallaxOcclusion = ((0, us.g)(this, Gn), (0, us.g)(this, un, !1)), vs.set(this, ((0, us.g)(this, nn), (0, us.g)(this, cn, void 0))), this.parallaxScaleBias = ((0, us.g)(this, En), (0, us.g)(this, Jn, .05)), this._roughness = ((0, us.g)(this, Kn), (0, us.g)(this, jn, 0)), Ys.set(this, ((0, us.g)(this, bn), (0, us.g)(this, Zn, void 0))), this.indexOfRefraction = ((0, us.g)(this, Un), (0, us.g)(this, Pn, .98)), this.invertRefractionY = ((0, us.g)(this, xn), (0, us.g)(this, qn, !0)), this.alphaCutOff = ((0, us.g)(this, kn), (0, us.g)(this, Qn, .4)), this._useLightmapAsShadowmap = ((0, us.g)(this, Mn), (0, us.g)(this, Cn, !1)), as.set(this, ((0, us.g)(this, mn), (0, us.g)(this, gn, void 0))), this._diffuseFresnelParameters = ((0, us.g)(this, rn), (0, us.g)(this, Dn, void 0)), fs.set(this, ((0, us.g)(this, yn), (0, us.g)(this, Fn, void 0))), this._opacityFresnelParameters = ((0, us.g)(this, zn), (0, us.g)(this, On, void 0)), Ns.set(this, ((0, us.g)(this, In), (0, us.g)(this, en, void 0))), this._reflectionFresnelParameters = ((0, us.g)(this, Bn), (0, us.g)(this, Hn, void 0)), Xs.set(this, ((0, us.g)(this, Tn), (0, us.g)(this, hn, void 0))), this._refractionFresnelParameters = ((0, us.g)(this, Sn), (0, us.g)(this, tn, void 0)), As.set(this, ((0, us.g)(this, Rn), (0, us.g)(this, Wn, void 0))), this._emissiveFresnelParameters = ((0, us.g)(this, Vn), (0, us.g)(this, Ln, void 0)), ds.set(this, ((0, us.g)(this, pn), (0, us.g)(this, vn, void 0))), this._useReflectionFresnelFromSpecular = ((0, us.g)(this, Yn), (0, us.g)(this, an, !1)), is.set(this, ((0, us.g)(this, fn), (0, us.g)(this, Nn, void 0))), this._useGlossinessFromSpecularMapAlpha = ((0, us.g)(this, Xn), (0, us.g)(this, An, !1)), sw.set(this, ((0, us.g)(this, dn), (0, us.g)(this, sc, void 0))), this._maxSimultaneousLights = ((0, us.g)(this, wc), (0, us.g)(this, Gc, 4)), ww.set(this, ((0, us.g)(this, uc), (0, us.g)(this, nc, void 0))), this._invertNormalMapX = ((0, us.g)(this, cc), (0, us.g)(this, Ec, !1)), Gw.set(this, ((0, us.g)(this, Jc), (0, us.g)(this, Kc, void 0))), this._invertNormalMapY = ((0, us.g)(this, jc), (0, us.g)(this, bc, !1)), uw.set(this, ((0, us.g)(this, oc), (0, us.g)(this, Zc, void 0))), this._twoSidedLighting = ((0, us.g)(this, Uc), (0, us.g)(this, Pc, !1)), nw.set(this, ((0, us.g)(this, xc), (0, us.g)(this, qc, void 0))), this._applyDecalMapAfterDetailMap = ((0, us.g)(this, kc), (0, us.g)(this, Qc, !1)), Ew.set(this, ((0, us.g)(this, Mc), (0, us.g)(this, lc, void 0))), this._vertexPullingMetadata = ((0, us.g)(this, Cc), null), this._renderTargets = new cs.e(16), this._globalAmbientColor = new Ks.d(0, 0, 0), this._cacheHasRenderTargetTextures = !1, this.detailMap = new Ms.b(this), this._attachImageProcessingConfiguration(null), this.prePassConfiguration = new os.c, this.getRenderTargetTextures = () => (this._renderTargets.reset(), ss.ReflectionTextureEnabled && this._reflectionTexture && this._reflectionTexture.isRenderTarget && this._renderTargets.push(this._reflectionTexture), ss.RefractionTextureEnabled && this._refractionTexture && this._refractionTexture.isRenderTarget && this._renderTargets.push(this._refractionTexture), this._eventInfo.renderTargets = this._renderTargets, this._callbackPluginEventFillRenderTargetTextures(this._eventInfo), this._renderTargets)
           }
           get hasRenderTargetTextures() {
-            return !!(NN.ReflectionTextureEnabled && this._reflectionTexture && this._reflectionTexture.isRenderTarget) || (!!(NN.RefractionTextureEnabled && this._refractionTexture && this._refractionTexture.isRenderTarget) || this._cacheHasRenderTargetTextures)
+            return !!(ss.ReflectionTextureEnabled && this._reflectionTexture && this._reflectionTexture.isRenderTarget) || (!!(ss.RefractionTextureEnabled && this._refractionTexture && this._refractionTexture.isRenderTarget) || this._cacheHasRenderTargetTextures)
           }
           getClassName() {
             return "StandardMaterial"
@@ -1416,10 +1416,10 @@ export const modules = {
             return this._hasTransparencyMode ? this._transparencyModeIsBlend : !this._disableAlphaBlending && (this.alpha < 1 || null != this._opacityTexture || this._shouldUseAlphaFromDiffuseTexture() || this._opacityFresnelParameters && this._opacityFresnelParameters.isEnabled)
           }
           needAlphaTesting() {
-            return this._hasTransparencyMode ? this._transparencyModeIsTest : this._hasAlphaChannel() && (null == this._transparencyMode || this._transparencyMode === dN.c.MATERIAL_ALPHATEST)
+            return this._hasTransparencyMode ? this._transparencyModeIsTest : this._hasAlphaChannel() && (null == this._transparencyMode || this._transparencyMode === Ps.b.MATERIAL_ALPHATEST)
           }
           _shouldUseAlphaFromDiffuseTexture() {
-            return null != this._diffuseTexture && this._diffuseTexture.hasAlpha && this._useAlphaFromDiffuseTexture && this._transparencyMode !== dN.c.MATERIAL_OPAQUE
+            return null != this._diffuseTexture && this._diffuseTexture.hasAlpha && this._useAlphaFromDiffuseTexture && this._transparencyMode !== Ps.b.MATERIAL_OPAQUE
           }
           _hasAlphaChannel() {
             return null != this._diffuseTexture && this._diffuseTexture.hasAlpha || null != this._opacityTexture
@@ -1427,1308 +1427,1308 @@ export const modules = {
           getAlphaTestTexture() {
             return this._diffuseTexture
           }
-          isReadyForSubMesh(nN, eN) {
-            let tN = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+          isReadyForSubMesh(ws, Gs) {
+            let us = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
             this._uniformBufferLayoutBuilt || this.buildUniformLayout();
-            const ON = eN._drawWrapper;
-            if (ON.effect && this.isFrozen && ON._wasPreviouslyReady && ON._wasPreviouslyUsingInstances === tN) return !0;
-            eN.materialDefines || (this._callbackPluginEventGeneric(4, this._eventInfo), eN.materialDefines = new yN(this._eventInfo.defineNames));
-            const VN = this.UW(),
-              uN = eN.materialDefines;
-            if (this._isReadyForSubMesh(eN)) return !0;
-            const KN = VN.zB();
-            if (uN._needNormals = (0, YN.cb)(VN, nN, uN, !0, this._maxSimultaneousLights, this._disableLighting), !(0, YN.c)(VN, nN, this._maxSimultaneousLights, this._disableLighting)) return !1;
-            (0, YN.kb)(VN, uN);
-            const fN = this.needAlphaBlendingForMesh(nN) && this.UW().useOrderIndependentTransparency;
-            if ((0, YN.ob)(VN, uN, this.canRenderToMRT && !fN), (0, YN.lb)(VN, uN, fN), iN.c.PrepareDefines(KN.currentRenderPassId, nN, uN), uN._areTexturesDirty) {
-              this._eventInfo.hasRenderTargetTextures = !1, this._callbackPluginEventHasRenderTargetTextures(this._eventInfo), this._cacheHasRenderTargetTextures = this._eventInfo.hasRenderTargetTextures, uN._needUVs = !1;
-              for (let NN = 1; NN <= 6; ++NN) uN["MAINUV" + NN] = !1;
-              if (VN.texturesEnabled) {
-                if (uN.DIFFUSEDIRECTUV = 0, uN.BUMPDIRECTUV = 0, uN.AMBIENTDIRECTUV = 0, uN.OPACITYDIRECTUV = 0, uN.EMISSIVEDIRECTUV = 0, uN.SPECULARDIRECTUV = 0, uN.LIGHTMAPDIRECTUV = 0, this._diffuseTexture && NN.DiffuseTextureEnabled) {
+            const ns = Gs._drawWrapper;
+            if (ns.effect && this.isFrozen && ns._wasPreviouslyReady && ns._wasPreviouslyUsingInstances === us) return !0;
+            Gs.materialDefines || (this._callbackPluginEventGeneric(4, this._eventInfo), Gs.materialDefines = new Hs(this._eventInfo.defineNames));
+            const cs = this.RY(),
+              Es = Gs.materialDefines;
+            if (this._isReadyForSubMesh(Gs)) return !0;
+            const Ks = cs.NP();
+            if (Es._needNormals = (0, ms.M)(cs, ws, Es, !0, this._maxSimultaneousLights, this._disableLighting), !(0, ms.c)(cs, ws, this._maxSimultaneousLights, this._disableLighting)) return !1;
+            (0, ms.V)(cs, Es);
+            const Zs = this.needAlphaBlendingForMesh(ws) && this.RY().useOrderIndependentTransparency;
+            if ((0, ms._)(cs, Es, this.canRenderToMRT && !Zs), (0, ms.Y)(cs, Es, Zs), Ds.b.PrepareDefines(Ks.currentRenderPassId, ws, Es), Es._areTexturesDirty) {
+              this._eventInfo.hasRenderTargetTextures = !1, this._callbackPluginEventHasRenderTargetTextures(this._eventInfo), this._cacheHasRenderTargetTextures = this._eventInfo.hasRenderTargetTextures, Es._needUVs = !1;
+              for (let ss = 1; ss <= 6; ++ss) Es["MAINUV" + ss] = !1;
+              if (cs.texturesEnabled) {
+                if (Es.DIFFUSEDIRECTUV = 0, Es.BUMPDIRECTUV = 0, Es.AMBIENTDIRECTUV = 0, Es.OPACITYDIRECTUV = 0, Es.EMISSIVEDIRECTUV = 0, Es.SPECULARDIRECTUV = 0, Es.LIGHTMAPDIRECTUV = 0, this._diffuseTexture && ss.DiffuseTextureEnabled) {
                   if (!this._diffuseTexture.isReadyOrNotBlocking()) return !1;
-                  (0, YN.gb)(this._diffuseTexture, uN, "DIFFUSE")
-                } else uN.DIFFUSE = !1;
-                if (this._ambientTexture && NN.AmbientTextureEnabled) {
+                  (0, ms.Q)(this._diffuseTexture, Es, "DIFFUSE")
+                } else Es.DIFFUSE = !1;
+                if (this._ambientTexture && ss.AmbientTextureEnabled) {
                   if (!this._ambientTexture.isReadyOrNotBlocking()) return !1;
-                  (0, YN.gb)(this._ambientTexture, uN, "AMBIENT")
-                } else uN.AMBIENT = !1;
-                if (this._opacityTexture && NN.OpacityTextureEnabled) {
+                  (0, ms.Q)(this._ambientTexture, Es, "AMBIENT")
+                } else Es.AMBIENT = !1;
+                if (this._opacityTexture && ss.OpacityTextureEnabled) {
                   if (!this._opacityTexture.isReadyOrNotBlocking()) return !1;
-                  (0, YN.gb)(this._opacityTexture, uN, "OPACITY"), uN.OPACITYRGB = this._opacityTexture.getAlphaFromRGB
-                } else uN.OPACITY = !1;
-                if (this._reflectionTexture && NN.ReflectionTextureEnabled ? (uN.ROUGHNESS = this._roughness > 0, uN.REFLECTIONOVERALPHA = this._useReflectionOverAlpha) : (uN.ROUGHNESS = !1, uN.REFLECTIONOVERALPHA = !1), !(0, YN.$)(VN, this._reflectionTexture, uN)) return !1;
-                if (this._emissiveTexture && NN.EmissiveTextureEnabled) {
+                  (0, ms.Q)(this._opacityTexture, Es, "OPACITY"), Es.OPACITYRGB = this._opacityTexture.getAlphaFromRGB
+                } else Es.OPACITY = !1;
+                if (this._reflectionTexture && ss.ReflectionTextureEnabled ? (Es.ROUGHNESS = this._roughness > 0, Es.REFLECTIONOVERALPHA = this._useReflectionOverAlpha) : (Es.ROUGHNESS = !1, Es.REFLECTIONOVERALPHA = !1), !(0, ms.K)(cs, this._reflectionTexture, Es)) return !1;
+                if (this._emissiveTexture && ss.EmissiveTextureEnabled) {
                   if (!this._emissiveTexture.isReadyOrNotBlocking()) return !1;
-                  (0, YN.gb)(this._emissiveTexture, uN, "EMISSIVE")
-                } else uN.EMISSIVE = !1;
-                if (this._lightmapTexture && NN.LightmapTextureEnabled) {
+                  (0, ms.Q)(this._emissiveTexture, Es, "EMISSIVE")
+                } else Es.EMISSIVE = !1;
+                if (this._lightmapTexture && ss.LightmapTextureEnabled) {
                   if (!this._lightmapTexture.isReadyOrNotBlocking()) return !1;
-                  (0, YN.gb)(this._lightmapTexture, uN, "LIGHTMAP"), uN.USELIGHTMAPASSHADOWMAP = this._useLightmapAsShadowmap, uN.RGBDLIGHTMAP = this._lightmapTexture.isRGBD
-                } else uN.LIGHTMAP = !1;
-                if (this._specularTexture && NN.SpecularTextureEnabled) {
+                  (0, ms.Q)(this._lightmapTexture, Es, "LIGHTMAP"), Es.USELIGHTMAPASSHADOWMAP = this._useLightmapAsShadowmap, Es.RGBDLIGHTMAP = this._lightmapTexture.isRGBD
+                } else Es.LIGHTMAP = !1;
+                if (this._specularTexture && ss.SpecularTextureEnabled) {
                   if (!this._specularTexture.isReadyOrNotBlocking()) return !1;
-                  (0, YN.gb)(this._specularTexture, uN, "SPECULAR"), uN.GLOSSINESS = this._useGlossinessFromSpecularMapAlpha
-                } else uN.SPECULAR = !1;
-                if (VN.zB().getCaps().standardDerivatives && this._bumpTexture && NN.BumpTextureEnabled) {
+                  (0, ms.Q)(this._specularTexture, Es, "SPECULAR"), Es.GLOSSINESS = this._useGlossinessFromSpecularMapAlpha
+                } else Es.SPECULAR = !1;
+                if (cs.NP().getCaps().standardDerivatives && this._bumpTexture && ss.BumpTextureEnabled) {
                   if (!this._bumpTexture.isReady()) return !1;
-                  (0, YN.gb)(this._bumpTexture, uN, "BUMP"), uN.PARALLAX = this._useParallax, uN.PARALLAX_RHS = VN.useRightHandedSystem, uN.PARALLAXOCCLUSION = this._useParallaxOcclusion, uN.OBJECTSPACE_NORMALMAP = this._useObjectSpaceNormalMap
-                } else uN.BUMP = !1, uN.PARALLAX = !1, uN.PARALLAX_RHS = !1, uN.PARALLAXOCCLUSION = !1;
-                if (this._refractionTexture && NN.RefractionTextureEnabled) {
+                  (0, ms.Q)(this._bumpTexture, Es, "BUMP"), Es.PARALLAX = this._useParallax, Es.PARALLAX_RHS = cs.useRightHandedSystem, Es.PARALLAXOCCLUSION = this._useParallaxOcclusion, Es.OBJECTSPACE_NORMALMAP = this._useObjectSpaceNormalMap
+                } else Es.BUMP = !1, Es.PARALLAX = !1, Es.PARALLAX_RHS = !1, Es.PARALLAXOCCLUSION = !1;
+                if (this._refractionTexture && ss.RefractionTextureEnabled) {
                   if (!this._refractionTexture.isReadyOrNotBlocking()) return !1;
-                  uN._needUVs = !0, uN.REFRACTION = !0, uN.REFRACTIONMAP_3D = this._refractionTexture.isCube, uN.RGBDREFRACTION = this._refractionTexture.isRGBD, uN.USE_LOCAL_REFRACTIONMAP_CUBIC = !!this._refractionTexture.boundingBoxSize
-                } else uN.REFRACTION = !1;
-                uN.TWOSIDEDLIGHTING = !this._backFaceCulling && this._twoSidedLighting
-              } else uN.DIFFUSE = !1, uN.AMBIENT = !1, uN.OPACITY = !1, uN.REFLECTION = !1, uN.EMISSIVE = !1, uN.LIGHTMAP = !1, uN.BUMP = !1, uN.REFRACTION = !1;
-              uN.ALPHAFROMDIFFUSE = this._shouldUseAlphaFromDiffuseTexture(), uN.EMISSIVEASILLUMINATION = this._useEmissiveAsIllumination, uN.LINKEMISSIVEWITHDIFFUSE = this._linkEmissiveWithDiffuse, uN.SPECULAROVERALPHA = this._useSpecularOverAlpha, uN.PREMULTIPLYALPHA = 7 === this.alphaMode || 8 === this.alphaMode, uN.ALPHATEST_AFTERALLALPHACOMPUTATIONS = null !== this.transparencyMode, uN.ALPHABLEND = null === this.transparencyMode || this.needAlphaBlendingForMesh(nN), uN.TEXTURE_REPETITION_MODE = KN.version > 1 || KN.isWebGPU ? this.textureRepetitionMode : 0
+                  Es._needUVs = !0, Es.REFRACTION = !0, Es.REFRACTIONMAP_3D = this._refractionTexture.isCube, Es.RGBDREFRACTION = this._refractionTexture.isRGBD, Es.USE_LOCAL_REFRACTIONMAP_CUBIC = !!this._refractionTexture.boundingBoxSize
+                } else Es.REFRACTION = !1;
+                Es.TWOSIDEDLIGHTING = !this._backFaceCulling && this._twoSidedLighting
+              } else Es.DIFFUSE = !1, Es.AMBIENT = !1, Es.OPACITY = !1, Es.REFLECTION = !1, Es.EMISSIVE = !1, Es.LIGHTMAP = !1, Es.BUMP = !1, Es.REFRACTION = !1;
+              Es.ALPHAFROMDIFFUSE = this._shouldUseAlphaFromDiffuseTexture(), Es.EMISSIVEASILLUMINATION = this._useEmissiveAsIllumination, Es.LINKEMISSIVEWITHDIFFUSE = this._linkEmissiveWithDiffuse, Es.SPECULAROVERALPHA = this._useSpecularOverAlpha, Es.PREMULTIPLYALPHA = 7 === this.alphaMode || 8 === this.alphaMode, Es.ALPHATEST_AFTERALLALPHACOMPUTATIONS = null !== this.transparencyMode, Es.ALPHABLEND = null === this.transparencyMode || this.needAlphaBlendingForMesh(ws), Es.TEXTURE_REPETITION_MODE = Ks.version > 1 || Ks.isWebGPU ? this.textureRepetitionMode : 0
             }
-            if (this._eventInfo.isReadyForSubMesh = !0, this._eventInfo.defines = uN, this._eventInfo.subMesh = eN, this._callbackPluginEventIsReadyForSubMesh(this._eventInfo), !this._eventInfo.isReadyForSubMesh) return !1;
-            if (uN._areImageProcessingDirty && this._imageProcessingConfiguration) {
+            if (this._eventInfo.isReadyForSubMesh = !0, this._eventInfo.defines = Es, this._eventInfo.subMesh = Gs, this._callbackPluginEventIsReadyForSubMesh(this._eventInfo), !this._eventInfo.isReadyForSubMesh) return !1;
+            if (Es._areImageProcessingDirty && this._imageProcessingConfiguration) {
               if (!this._imageProcessingConfiguration.isReady()) return !1;
-              this._imageProcessingConfiguration.prepareDefines(uN), uN.IS_REFLECTION_LINEAR = null != this.reflectionTexture && !this.reflectionTexture.gammaSpace, uN.IS_REFRACTION_LINEAR = null != this.refractionTexture && !this.refractionTexture.gammaSpace
+              this._imageProcessingConfiguration.prepareDefines(Es), Es.IS_REFLECTION_LINEAR = null != this.reflectionTexture && !this.reflectionTexture.gammaSpace, Es.IS_REFRACTION_LINEAR = null != this.refractionTexture && !this.refractionTexture.gammaSpace
             }
-            if (uN._areFresnelDirty && (NN.FresnelEnabled ? (this._diffuseFresnelParameters || this._opacityFresnelParameters || this._emissiveFresnelParameters || this._refractionFresnelParameters || this._reflectionFresnelParameters) && (uN.DIFFUSEFRESNEL = this._diffuseFresnelParameters && this._diffuseFresnelParameters.isEnabled, uN.OPACITYFRESNEL = this._opacityFresnelParameters && this._opacityFresnelParameters.isEnabled, uN.REFLECTIONFRESNEL = this._reflectionFresnelParameters && this._reflectionFresnelParameters.isEnabled, uN.REFLECTIONFRESNELFROMSPECULAR = this._useReflectionFresnelFromSpecular, uN.REFRACTIONFRESNEL = this._refractionFresnelParameters && this._refractionFresnelParameters.isEnabled, uN.EMISSIVEFRESNEL = this._emissiveFresnelParameters && this._emissiveFresnelParameters.isEnabled, uN._needNormals = !0, uN.FRESNEL = !0) : uN.FRESNEL = !1), uN.AREALIGHTUSED || uN.CLUSTLIGHT_BATCH)
-              for (let NN = 0; NN < nN.lightSources.length; NN++)
-                if (!nN.lightSources[NN]._isReady()) return !1;
-            (0, YN.ib)(nN, VN, this._useLogarithmicDepth, this.pointsCloud, this.fogEnabled, this.needAlphaTestingForMesh(nN), uN, this._applyDecalMapAfterDetailMap, this._useVertexPulling, eN.getRenderingMesh(), this._isVertexOutputInvariant), (0, YN.X)(VN, KN, this, uN, tN, null, eN.getRenderingMesh().hasThinInstances), this._eventInfo.defines = uN, this._eventInfo.mesh = nN, this._callbackPluginEventPrepareDefinesBeforeAttributes(this._eventInfo), (0, YN.T)(nN, uN, !0, !0, !0), this._callbackPluginEventPrepareDefines(this._eventInfo);
-            let dN = !1;
-            if (uN.isDirty) {
-              const tN = uN._areLightsDisposed;
-              uN.markAsProcessed();
-              const ON = new TN.b;
-              uN.REFLECTION && ON.addFallback(0, "REFLECTION"), uN.SPECULAR && ON.addFallback(0, "SPECULAR"), uN.BUMP && ON.addFallback(0, "BUMP"), uN.PARALLAX && ON.addFallback(1, "PARALLAX"), uN.PARALLAX_RHS && ON.addFallback(1, "PARALLAX_RHS"), uN.PARALLAXOCCLUSION && ON.addFallback(0, "PARALLAXOCCLUSION"), uN.SPECULAROVERALPHA && ON.addFallback(0, "SPECULAROVERALPHA"), uN.FOG && ON.addFallback(1, "FOG"), uN.POINTSIZE && ON.addFallback(0, "POINTSIZE"), uN.LOGARITHMICDEPTH && ON.addFallback(0, "LOGARITHMICDEPTH"), (0, YN.G)(uN, ON, this._maxSimultaneousLights), uN.SPECULARTERM && ON.addFallback(0, "SPECULARTERM"), uN.DIFFUSEFRESNEL && ON.addFallback(1, "DIFFUSEFRESNEL"), uN.OPACITYFRESNEL && ON.addFallback(2, "OPACITYFRESNEL"), uN.REFLECTIONFRESNEL && ON.addFallback(3, "REFLECTIONFRESNEL"), uN.EMISSIVEFRESNEL && ON.addFallback(4, "EMISSIVEFRESNEL"), uN.FRESNEL && ON.addFallback(4, "FRESNEL"), uN.MULTIVIEW && ON.addFallback(0, "MULTIVIEW");
-              const fN = [HN.i.PositionKind];
-              uN.NORMAL && fN.push(HN.i.NormalKind), uN.TANGENT && fN.push(HN.i.TangentKind);
-              for (let NN = 1; NN <= 6; ++NN) uN["UV" + NN] && fN.push(`uv${1===NN?"":NN}`);
-              uN.VERTEXCOLOR && fN.push(HN.i.ColorKind), (0, YN.L)(fN, nN, uN, ON), (0, YN.O)(fN, uN), (0, YN.P)(fN, nN, uN), (0, YN.H)(fN, nN, uN);
-              let LN = "default";
-              const BN = ["world", "view", "viewProjection", "vEyePosition", "vLightsType", "vAmbientColor", "vDiffuseColor", "vSpecularColor", "vEmissiveColor", "visibility", "vFogInfos", "vFogColor", "pointSize", "vDiffuseInfos", "vAmbientInfos", "vOpacityInfos", "vEmissiveInfos", "vSpecularInfos", "vBumpInfos", "vLightmapInfos", "vRefractionInfos", "mBones", "diffuseMatrix", "ambientMatrix", "opacityMatrix", "emissiveMatrix", "specularMatrix", "bumpMatrix", "normalMatrix", "lightmapMatrix", "refractionMatrix", "diffuseLeftColor", "diffuseRightColor", "opacityParts", "reflectionLeftColor", "reflectionRightColor", "emissiveLeftColor", "emissiveRightColor", "refractionLeftColor", "refractionRightColor", "vRefractionPosition", "vRefractionSize", "logarithmicDepthConstant", "vTangentSpaceParams", "alphaCutOff", "boneTextureInfo", "morphTargetTextureInfo", "morphTargetTextureIndices", "cameraInfo", "vTextureRepetitionHexTilingParams"],
-                jN = ["diffuseSampler", "ambientSampler", "opacitySampler", "reflectionCubeSampler", "reflection2DSampler", "emissiveSampler", "specularSampler", "bumpSampler", "lightmapSampler", "refractionCubeSampler", "refraction2DSampler", "boneSampler", "morphTargets", "oitDepthSampler", "oitFrontColorSampler", "areaLightsLTC1Sampler", "areaLightsLTC2Sampler"];
-              (0, YN.sb)(BN, jN, !1);
-              const hN = ["Material", "Scene", "Mesh"],
-                gN = {
+            if (Es._areFresnelDirty && (ss.FresnelEnabled ? (this._diffuseFresnelParameters || this._opacityFresnelParameters || this._emissiveFresnelParameters || this._refractionFresnelParameters || this._reflectionFresnelParameters) && (Es.DIFFUSEFRESNEL = this._diffuseFresnelParameters && this._diffuseFresnelParameters.isEnabled, Es.OPACITYFRESNEL = this._opacityFresnelParameters && this._opacityFresnelParameters.isEnabled, Es.REFLECTIONFRESNEL = this._reflectionFresnelParameters && this._reflectionFresnelParameters.isEnabled, Es.REFLECTIONFRESNELFROMSPECULAR = this._useReflectionFresnelFromSpecular, Es.REFRACTIONFRESNEL = this._refractionFresnelParameters && this._refractionFresnelParameters.isEnabled, Es.EMISSIVEFRESNEL = this._emissiveFresnelParameters && this._emissiveFresnelParameters.isEnabled, Es._needNormals = !0, Es.FRESNEL = !0) : Es.FRESNEL = !1), Es.AREALIGHTUSED || Es.CLUSTLIGHT_BATCH)
+              for (let ss = 0; ss < ws.lightSources.length; ss++)
+                if (!ws.lightSources[ss]._isReady()) return !1;
+            (0, ms.U)(ws, cs, this._useLogarithmicDepth, this.pointsCloud, this.fogEnabled, this.needAlphaTestingForMesh(ws), Es, this._applyDecalMapAfterDetailMap, this._useVertexPulling, Gs.getRenderingMesh(), this._isVertexOutputInvariant), (0, ms.J)(cs, Ks, this, Es, us, null, Gs.getRenderingMesh().hasThinInstances), this._eventInfo.defines = Es, this._eventInfo.mesh = ws, this._callbackPluginEventPrepareDefinesBeforeAttributes(this._eventInfo), (0, ms.I)(ws, Es, !0, !0, !0), this._callbackPluginEventPrepareDefines(this._eventInfo);
+            let Ps = !1;
+            if (Es.isDirty) {
+              const us = Es._areLightsDisposed;
+              Es.markAsProcessed();
+              const ns = new Qs.b;
+              Es.REFLECTION && ns.addFallback(0, "REFLECTION"), Es.SPECULAR && ns.addFallback(0, "SPECULAR"), Es.BUMP && ns.addFallback(0, "BUMP"), Es.PARALLAX && ns.addFallback(1, "PARALLAX"), Es.PARALLAX_RHS && ns.addFallback(1, "PARALLAX_RHS"), Es.PARALLAXOCCLUSION && ns.addFallback(0, "PARALLAXOCCLUSION"), Es.SPECULAROVERALPHA && ns.addFallback(0, "SPECULAROVERALPHA"), Es.FOG && ns.addFallback(1, "FOG"), Es.POINTSIZE && ns.addFallback(0, "POINTSIZE"), Es.LOGARITHMICDEPTH && ns.addFallback(0, "LOGARITHMICDEPTH"), (0, ms.v)(Es, ns, this._maxSimultaneousLights), Es.SPECULARTERM && ns.addFallback(0, "SPECULARTERM"), Es.DIFFUSEFRESNEL && ns.addFallback(1, "DIFFUSEFRESNEL"), Es.OPACITYFRESNEL && ns.addFallback(2, "OPACITYFRESNEL"), Es.REFLECTIONFRESNEL && ns.addFallback(3, "REFLECTIONFRESNEL"), Es.EMISSIVEFRESNEL && ns.addFallback(4, "EMISSIVEFRESNEL"), Es.FRESNEL && ns.addFallback(4, "FRESNEL"), Es.MULTIVIEW && ns.addFallback(0, "MULTIVIEW");
+              const Zs = [bs.h.PositionKind];
+              Es.NORMAL && Zs.push(bs.h.NormalKind), Es.TANGENT && Zs.push(bs.h.TangentKind);
+              for (let ss = 1; ss <= 6; ++ss) Es["UV" + ss] && Zs.push(`uv${1===ss?"":ss}`);
+              Es.VERTEXCOLOR && Zs.push(bs.h.ColorKind), (0, ms.z)(Zs, ws, Es, ns), (0, ms.D)(Zs, Es), (0, ms.F)(Zs, ws, Es), (0, ms.y)(Zs, ws, Es);
+              let xs = "default";
+              const qs = ["world", "view", "viewProjection", "vEyePosition", "vLightsType", "vAmbientColor", "vDiffuseColor", "vSpecularColor", "vEmissiveColor", "visibility", "vFogInfos", "vFogColor", "pointSize", "vDiffuseInfos", "vAmbientInfos", "vOpacityInfos", "vEmissiveInfos", "vSpecularInfos", "vBumpInfos", "vLightmapInfos", "vRefractionInfos", "mBones", "diffuseMatrix", "ambientMatrix", "opacityMatrix", "emissiveMatrix", "specularMatrix", "bumpMatrix", "normalMatrix", "lightmapMatrix", "refractionMatrix", "diffuseLeftColor", "diffuseRightColor", "opacityParts", "reflectionLeftColor", "reflectionRightColor", "emissiveLeftColor", "emissiveRightColor", "refractionLeftColor", "refractionRightColor", "vRefractionPosition", "vRefractionSize", "logarithmicDepthConstant", "vTangentSpaceParams", "alphaCutOff", "boneTextureInfo", "morphTargetTextureInfo", "morphTargetTextureIndices", "cameraInfo", "vTextureRepetitionHexTilingParams"],
+                ks = ["diffuseSampler", "ambientSampler", "opacitySampler", "reflectionCubeSampler", "reflection2DSampler", "emissiveSampler", "specularSampler", "bumpSampler", "lightmapSampler", "refractionCubeSampler", "refraction2DSampler", "boneSampler", "morphTargets", "oitDepthSampler", "oitFrontColorSampler", "areaLightsLTC1Sampler", "areaLightsLTC2Sampler"];
+              (0, ms.cb)(qs, ks, !1);
+              const Ms = ["Material", "Scene", "Mesh"],
+                gs = {
                   maxSimultaneousLights: this._maxSimultaneousLights,
-                  maxSimultaneousMorphTargets: uN.NUM_MORPH_INFLUENCERS
+                  maxSimultaneousMorphTargets: Es.NUM_MORPH_INFLUENCERS
                 };
-              if (this._eventInfo.fallbacks = ON, this._eventInfo.fallbackRank = 0, this._eventInfo.defines = uN, this._eventInfo.uniforms = BN, this._eventInfo.attributes = fN, this._eventInfo.samplers = jN, this._eventInfo.uniformBuffersNames = hN, this._eventInfo.customCode = void 0, this._eventInfo.mesh = nN, this._eventInfo.indexParameters = gN, this._callbackPluginEventGeneric(128, this._eventInfo), iN.c.AddUniformsAndSamplers(BN, jN), FN.c.AddUniforms(BN), FN.c.AddSamplers(jN), rN.b && (rN.b.PrepareUniforms(BN, uN), rN.b.PrepareSamplers(jN, uN)), (0, YN.tb)({
-                  uniformsNames: BN,
-                  uniformBuffersNames: hN,
-                  samplers: jN,
-                  defines: uN,
+              if (this._eventInfo.fallbacks = ns, this._eventInfo.fallbackRank = 0, this._eventInfo.defines = Es, this._eventInfo.uniforms = qs, this._eventInfo.attributes = Zs, this._eventInfo.samplers = ks, this._eventInfo.uniformBuffersNames = Ms, this._eventInfo.customCode = void 0, this._eventInfo.mesh = ws, this._eventInfo.indexParameters = gs, this._callbackPluginEventGeneric(128, this._eventInfo), Ds.b.AddUniformsAndSamplers(qs, ks), os.c.AddUniforms(qs), os.c.AddSamplers(ks), Us.c && (Us.c.PrepareUniforms(qs, Es), Us.c.PrepareSamplers(ks, Es)), (0, ms.fb)({
+                  uniformsNames: qs,
+                  uniformBuffersNames: Ms,
+                  samplers: ks,
+                  defines: Es,
                   maxSimultaneousLights: this._maxSimultaneousLights,
                   shaderLanguage: this._shaderLanguage
-                }), (0, RN.b)(BN), this._useVertexPulling) {
-                const NN = eN.getRenderingMesh(),
-                  nN = NN?.geometry;
-                nN && (this._vertexPullingMetadata = (0, XN.f)(nN), this._vertexPullingMetadata && this._vertexPullingMetadata.forEach(((NN, nN) => {
-                  BN.push(`vp_${nN}_info`)
+                }), (0, ls.d)(qs), this._useVertexPulling) {
+                const ss = Gs.getRenderingMesh(),
+                  ws = ss?.geometry;
+                ws && (this._vertexPullingMetadata = (0, Cs.g)(ws), this._vertexPullingMetadata && this._vertexPullingMetadata.forEach(((ss, ws) => {
+                  qs.push(`vp_${ws}_info`)
                 })))
               } else this._vertexPullingMetadata = null;
-              const JN = {};
-              this.customShaderNameResolve && (LN = this.customShaderNameResolve(LN, BN, hN, jN, uN, fN, JN));
-              const wN = uN.toString(),
-                ZN = eN.effect,
-                bN = VN.zB().createEffect(LN, {
-                  attributes: fN,
-                  uniformsNames: BN,
-                  uniformBuffersNames: hN,
-                  samplers: jN,
-                  defines: wN,
-                  fallbacks: ON,
+              const rs = {};
+              this.customShaderNameResolve && (xs = this.customShaderNameResolve(xs, qs, Ms, ks, Es, Zs, rs));
+              const ys = Es.toString(),
+                Fs = Gs.effect,
+                zs = cs.NP().createEffect(xs, {
+                  attributes: Zs,
+                  uniformsNames: qs,
+                  uniformBuffersNames: Ms,
+                  samplers: ks,
+                  defines: ys,
+                  fallbacks: ns,
                   onCompiled: this.onCompiled,
                   onError: this.onError,
-                  indexParameters: gN,
-                  processFinalCode: JN.processFinalCode,
+                  indexParameters: gs,
+                  processFinalCode: rs.processFinalCode,
                   processCodeAfterIncludes: this._eventInfo.customCode,
-                  multiTarget: uN.PREPASS,
+                  multiTarget: Es.PREPASS,
                   shaderLanguage: this._shaderLanguage,
-                  extraInitializationsAsync: NN._ShaderLoader.getLoadCallback(this._shaderLanguage)
-                }, KN);
-              if (this._eventInfo.customCode = void 0, bN)
-                if (this._onEffectCreatedObservable && (cN.effect = bN, cN.subMesh = eN, this._onEffectCreatedObservable.notifyObservers(cN)), this.allowShaderHotSwapping && ZN && !bN.isReady()) {
-                  if (uN.markAsUnprocessed(), dN = this.isFrozen, tN) return uN._areLightsDisposed = !0, !1
-                } else VN.resetCachedMaterial(), eN.setEffect(bN, uN, this._materialContext)
+                  extraInitializationsAsync: ss._ShaderLoader.getLoadCallback(this._shaderLanguage)
+                }, Ks);
+              if (this._eventInfo.customCode = void 0, zs)
+                if (this._onEffectCreatedObservable && (es.effect = zs, es.subMesh = Gs, this._onEffectCreatedObservable.notifyObservers(es)), this.allowShaderHotSwapping && Fs && !zs.isReady()) {
+                  if (Es.markAsUnprocessed(), Ps = this.isFrozen, us) return Es._areLightsDisposed = !0, !1
+                } else cs.resetCachedMaterial(), Gs.setEffect(zs, Es, this._materialContext)
             }
-            return !(!eN.effect || !eN.effect.isReady()) && (uN._renderId = VN.getRenderId(), ON._wasPreviouslyReady = !dN, ON._wasPreviouslyUsingInstances = tN, this._checkScenePerformancePriority(), !0)
+            return !(!Gs.effect || !Gs.effect.isReady()) && (Es._renderId = cs.getRenderId(), ns._wasPreviouslyReady = !Ps, ns._wasPreviouslyUsingInstances = us, this._checkScenePerformancePriority(), !0)
           }
           buildUniformLayout() {
-            const NN = this._uniformBuffer;
-            NN.addUniform("diffuseLeftColor", 4), NN.addUniform("diffuseRightColor", 4), NN.addUniform("opacityParts", 4), NN.addUniform("reflectionLeftColor", 4), NN.addUniform("reflectionRightColor", 4), NN.addUniform("refractionLeftColor", 4), NN.addUniform("refractionRightColor", 4), NN.addUniform("emissiveLeftColor", 4), NN.addUniform("emissiveRightColor", 4), NN.addUniform("vDiffuseInfos", 2), NN.addUniform("vAmbientInfos", 2), NN.addUniform("vOpacityInfos", 2), NN.addUniform("vEmissiveInfos", 2), NN.addUniform("vLightmapInfos", 2), NN.addUniform("vSpecularInfos", 2), NN.addUniform("vBumpInfos", 3), NN.addUniform("diffuseMatrix", 16), NN.addUniform("ambientMatrix", 16), NN.addUniform("opacityMatrix", 16), NN.addUniform("emissiveMatrix", 16), NN.addUniform("lightmapMatrix", 16), NN.addUniform("specularMatrix", 16), NN.addUniform("bumpMatrix", 16), NN.addUniform("vTangentSpaceParams", 2), NN.addUniform("pointSize", 1), NN.addUniform("alphaCutOff", 1), NN.addUniform("refractionMatrix", 16), NN.addUniform("vRefractionInfos", 4), NN.addUniform("vRefractionPosition", 3), NN.addUniform("vRefractionSize", 3), NN.addUniform("vSpecularColor", 4), NN.addUniform("vEmissiveColor", 3), NN.addUniform("vDiffuseColor", 4), NN.addUniform("vAmbientColor", 3), NN.addUniform("cameraInfo", 4), NN.addUniform("vTextureRepetitionHexTilingParams", 4), (0, YN.qb)(NN, !1, !0), super.buildUniformLayout()
+            const ss = this._uniformBuffer;
+            ss.addUniform("diffuseLeftColor", 4), ss.addUniform("diffuseRightColor", 4), ss.addUniform("opacityParts", 4), ss.addUniform("reflectionLeftColor", 4), ss.addUniform("reflectionRightColor", 4), ss.addUniform("refractionLeftColor", 4), ss.addUniform("refractionRightColor", 4), ss.addUniform("emissiveLeftColor", 4), ss.addUniform("emissiveRightColor", 4), ss.addUniform("vDiffuseInfos", 2), ss.addUniform("vAmbientInfos", 2), ss.addUniform("vOpacityInfos", 2), ss.addUniform("vEmissiveInfos", 2), ss.addUniform("vLightmapInfos", 2), ss.addUniform("vSpecularInfos", 2), ss.addUniform("vBumpInfos", 3), ss.addUniform("diffuseMatrix", 16), ss.addUniform("ambientMatrix", 16), ss.addUniform("opacityMatrix", 16), ss.addUniform("emissiveMatrix", 16), ss.addUniform("lightmapMatrix", 16), ss.addUniform("specularMatrix", 16), ss.addUniform("bumpMatrix", 16), ss.addUniform("vTangentSpaceParams", 2), ss.addUniform("pointSize", 1), ss.addUniform("alphaCutOff", 1), ss.addUniform("refractionMatrix", 16), ss.addUniform("vRefractionInfos", 4), ss.addUniform("vRefractionPosition", 3), ss.addUniform("vRefractionSize", 3), ss.addUniform("vSpecularColor", 4), ss.addUniform("vEmissiveColor", 3), ss.addUniform("vDiffuseColor", 4), ss.addUniform("vAmbientColor", 3), ss.addUniform("cameraInfo", 4), ss.addUniform("vTextureRepetitionHexTilingParams", 4), (0, ms.bb)(ss, !1, !0), super.buildUniformLayout()
           }
-          bindForSubMesh(nN, eN, tN) {
-            const ON = this.UW(),
-              VN = tN.materialDefines;
-            if (!VN) return;
-            const HN = tN.effect;
-            if (!HN) return;
-            this._activeEffect = HN, eN.getMeshUniformBuffer().bindToEffect(HN, "Mesh"), eN.transferToEffect(nN), this._uniformBuffer.bindToEffect(HN, "Material"), this.prePassConfiguration.bindForSubMesh(this._activeEffect, ON, eN, nN, this.isFrozen), iN.c.Bind(ON.zB().currentRenderPassId, this._activeEffect, eN, nN, this);
-            const FN = ON.activeCamera;
-            FN ? this._uniformBuffer.updateFloat4("cameraInfo", FN.minZ, FN.maxZ, 0, 0) : this._uniformBuffer.updateFloat4("cameraInfo", 0, 0, 0, 0);
-            const fN = this.textureRepetitionHexTilingParams;
-            this._uniformBuffer.updateFloat4("vTextureRepetitionHexTilingParams", fN[0], fN[1], fN[2], fN[3]), this._eventInfo.subMesh = tN, this._callbackPluginEventHardBindForSubMesh(this._eventInfo), VN.OBJECTSPACE_NORMALMAP && (nN.toNormalMatrix(this._normalMatrix), this.bindOnlyNormalMatrix(this._normalMatrix));
-            const rN = this._mustRebind(ON, HN, tN, eN.visibility),
-              dN = ON.zB()._features.needToAlwaysBindUniformBuffers;
-            (0, YN.f)(eN, HN), this._vertexPullingMetadata && (0, XN.c)(HN, this._vertexPullingMetadata);
-            const LN = this._uniformBuffer;
-            if (rN) {
-              if (this.bindViewProjection(HN), !LN.useUbo || !this.isFrozen || !LN.isSync || tN._drawWrapper._forceRebindOnNextCall) {
-                if (NN.FresnelEnabled && VN.FRESNEL) {
-                  if (this.diffuseFresnelParameters && this.diffuseFresnelParameters.isEnabled && (LN.updateColor4("diffuseLeftColor", this.diffuseFresnelParameters.leftColor, this.diffuseFresnelParameters.power), LN.updateColor4("diffuseRightColor", this.diffuseFresnelParameters.rightColor, this.diffuseFresnelParameters.bias)), this.opacityFresnelParameters && this.opacityFresnelParameters.isEnabled) {
-                    const NN = KN.l.Color3[0];
-                    NN.set(this.opacityFresnelParameters.leftColor.toLuminance(), this.opacityFresnelParameters.rightColor.toLuminance(), this.opacityFresnelParameters.bias), LN.updateColor4("opacityParts", NN, this.opacityFresnelParameters.power)
+          bindForSubMesh(ws, Gs, us) {
+            const ns = this.RY(),
+              cs = us.materialDefines;
+            if (!cs) return;
+            const bs = us.effect;
+            if (!bs) return;
+            this._activeEffect = bs, Gs.getMeshUniformBuffer().bindToEffect(bs, "Mesh"), Gs.transferToEffect(ws), this._uniformBuffer.bindToEffect(bs, "Material"), this.prePassConfiguration.bindForSubMesh(this._activeEffect, ns, Gs, ws, this.isFrozen), Ds.b.Bind(ns.NP().currentRenderPassId, this._activeEffect, Gs, ws, this);
+            const os = ns.activeCamera;
+            os ? this._uniformBuffer.updateFloat4("cameraInfo", os.minZ, os.maxZ, 0, 0) : this._uniformBuffer.updateFloat4("cameraInfo", 0, 0, 0, 0);
+            const Zs = this.textureRepetitionHexTilingParams;
+            this._uniformBuffer.updateFloat4("vTextureRepetitionHexTilingParams", Zs[0], Zs[1], Zs[2], Zs[3]), this._eventInfo.subMesh = us, this._callbackPluginEventHardBindForSubMesh(this._eventInfo), cs.OBJECTSPACE_NORMALMAP && (ws.toNormalMatrix(this._normalMatrix), this.bindOnlyNormalMatrix(this._normalMatrix));
+            const Us = this._mustRebind(ns, bs, us, Gs.visibility),
+              Ps = ns.NP()._features.needToAlwaysBindUniformBuffers;
+            (0, ms.g)(Gs, bs), this._vertexPullingMetadata && (0, Cs.c)(bs, this._vertexPullingMetadata);
+            const xs = this._uniformBuffer;
+            if (Us) {
+              if (this.bindViewProjection(bs), !xs.useUbo || !this.isFrozen || !xs.isSync || us._drawWrapper._forceRebindOnNextCall) {
+                if (ss.FresnelEnabled && cs.FRESNEL) {
+                  if (this.diffuseFresnelParameters && this.diffuseFresnelParameters.isEnabled && (xs.updateColor4("diffuseLeftColor", this.diffuseFresnelParameters.leftColor, this.diffuseFresnelParameters.power), xs.updateColor4("diffuseRightColor", this.diffuseFresnelParameters.rightColor, this.diffuseFresnelParameters.bias)), this.opacityFresnelParameters && this.opacityFresnelParameters.isEnabled) {
+                    const ss = Ks.m.Color3[0];
+                    ss.set(this.opacityFresnelParameters.leftColor.toLuminance(), this.opacityFresnelParameters.rightColor.toLuminance(), this.opacityFresnelParameters.bias), xs.updateColor4("opacityParts", ss, this.opacityFresnelParameters.power)
                   }
-                  this.reflectionFresnelParameters && this.reflectionFresnelParameters.isEnabled && (LN.updateColor4("reflectionLeftColor", this.reflectionFresnelParameters.leftColor, this.reflectionFresnelParameters.power), LN.updateColor4("reflectionRightColor", this.reflectionFresnelParameters.rightColor, this.reflectionFresnelParameters.bias)), this.refractionFresnelParameters && this.refractionFresnelParameters.isEnabled && (LN.updateColor4("refractionLeftColor", this.refractionFresnelParameters.leftColor, this.refractionFresnelParameters.power), LN.updateColor4("refractionRightColor", this.refractionFresnelParameters.rightColor, this.refractionFresnelParameters.bias)), this.emissiveFresnelParameters && this.emissiveFresnelParameters.isEnabled && (LN.updateColor4("emissiveLeftColor", this.emissiveFresnelParameters.leftColor, this.emissiveFresnelParameters.power), LN.updateColor4("emissiveRightColor", this.emissiveFresnelParameters.rightColor, this.emissiveFresnelParameters.bias))
+                  this.reflectionFresnelParameters && this.reflectionFresnelParameters.isEnabled && (xs.updateColor4("reflectionLeftColor", this.reflectionFresnelParameters.leftColor, this.reflectionFresnelParameters.power), xs.updateColor4("reflectionRightColor", this.reflectionFresnelParameters.rightColor, this.reflectionFresnelParameters.bias)), this.refractionFresnelParameters && this.refractionFresnelParameters.isEnabled && (xs.updateColor4("refractionLeftColor", this.refractionFresnelParameters.leftColor, this.refractionFresnelParameters.power), xs.updateColor4("refractionRightColor", this.refractionFresnelParameters.rightColor, this.refractionFresnelParameters.bias)), this.emissiveFresnelParameters && this.emissiveFresnelParameters.isEnabled && (xs.updateColor4("emissiveLeftColor", this.emissiveFresnelParameters.leftColor, this.emissiveFresnelParameters.power), xs.updateColor4("emissiveRightColor", this.emissiveFresnelParameters.rightColor, this.emissiveFresnelParameters.bias))
                 }
-                if (VN.ALPHATEST && LN.updateFloat("alphaCutOff", this.alphaCutOff), ON.texturesEnabled && (this._diffuseTexture && NN.DiffuseTextureEnabled && (LN.updateFloat2("vDiffuseInfos", this._diffuseTexture.coordinatesIndex, this._diffuseTexture.level), (0, YN.E)(this._diffuseTexture, LN, "diffuse")), this._ambientTexture && NN.AmbientTextureEnabled && (LN.updateFloat2("vAmbientInfos", this._ambientTexture.coordinatesIndex, this._ambientTexture.level), (0, YN.E)(this._ambientTexture, LN, "ambient")), this._opacityTexture && NN.OpacityTextureEnabled && (LN.updateFloat2("vOpacityInfos", this._opacityTexture.coordinatesIndex, this._opacityTexture.level), (0, YN.E)(this._opacityTexture, LN, "opacity")), (0, YN.l)(ON, VN, LN, KN.d.White(), this._reflectionTexture, !1, !1, !0, !1, !1, !1, this.roughness), this._reflectionTexture && NN.ReflectionTextureEnabled || LN.updateFloat2("vReflectionInfos", 0, this.roughness), this._emissiveTexture && NN.EmissiveTextureEnabled && (LN.updateFloat2("vEmissiveInfos", this._emissiveTexture.coordinatesIndex, this._emissiveTexture.level), (0, YN.E)(this._emissiveTexture, LN, "emissive")), this._lightmapTexture && NN.LightmapTextureEnabled && (LN.updateFloat2("vLightmapInfos", this._lightmapTexture.coordinatesIndex, this._lightmapTexture.level), (0, YN.E)(this._lightmapTexture, LN, "lightmap")), this._specularTexture && NN.SpecularTextureEnabled && (LN.updateFloat2("vSpecularInfos", this._specularTexture.coordinatesIndex, this._specularTexture.level), (0, YN.E)(this._specularTexture, LN, "specular")), this._bumpTexture && ON.zB().getCaps().standardDerivatives && NN.BumpTextureEnabled && (LN.updateFloat3("vBumpInfos", this._bumpTexture.coordinatesIndex, 1 / this._bumpTexture.level, this.parallaxScaleBias), (0, YN.E)(this._bumpTexture, LN, "bump"), ON._mirroredCameraPosition ? LN.updateFloat2("vTangentSpaceParams", this._invertNormalMapX ? 1 : -1, this._invertNormalMapY ? 1 : -1) : LN.updateFloat2("vTangentSpaceParams", this._invertNormalMapX ? -1 : 1, this._invertNormalMapY ? -1 : 1)), this._refractionTexture && NN.RefractionTextureEnabled)) {
-                  let NN = 1;
-                  if (this._refractionTexture.isCube || (LN.OtN("refractionMatrix", this._refractionTexture.getReflectionTextureMatrix()), this._refractionTexture.depth && (NN = this._refractionTexture.depth)), LN.updateFloat4("vRefractionInfos", this._refractionTexture.level, this.indexOfRefraction, NN, this.invertRefractionY ? -1 : 1), this._refractionTexture.boundingBoxSize) {
-                    const NN = this._refractionTexture;
-                    LN.updateVector3("vRefractionPosition", NN.boundingBoxPosition), LN.updateVector3("vRefractionSize", NN.boundingBoxSize)
+                if (cs.ALPHATEST && xs.updateFloat("alphaCutOff", this.alphaCutOff), ns.texturesEnabled && (this._diffuseTexture && ss.DiffuseTextureEnabled && (xs.updateFloat2("vDiffuseInfos", this._diffuseTexture.coordinatesIndex, this._diffuseTexture.level), (0, ms.s)(this._diffuseTexture, xs, "diffuse")), this._ambientTexture && ss.AmbientTextureEnabled && (xs.updateFloat2("vAmbientInfos", this._ambientTexture.coordinatesIndex, this._ambientTexture.level), (0, ms.s)(this._ambientTexture, xs, "ambient")), this._opacityTexture && ss.OpacityTextureEnabled && (xs.updateFloat2("vOpacityInfos", this._opacityTexture.coordinatesIndex, this._opacityTexture.level), (0, ms.s)(this._opacityTexture, xs, "opacity")), (0, ms.i)(ns, cs, xs, Ks.d.White(), this._reflectionTexture, !1, !1, !0, !1, !1, !1, this.roughness), this._reflectionTexture && ss.ReflectionTextureEnabled || xs.updateFloat2("vReflectionInfos", 0, this.roughness), this._emissiveTexture && ss.EmissiveTextureEnabled && (xs.updateFloat2("vEmissiveInfos", this._emissiveTexture.coordinatesIndex, this._emissiveTexture.level), (0, ms.s)(this._emissiveTexture, xs, "emissive")), this._lightmapTexture && ss.LightmapTextureEnabled && (xs.updateFloat2("vLightmapInfos", this._lightmapTexture.coordinatesIndex, this._lightmapTexture.level), (0, ms.s)(this._lightmapTexture, xs, "lightmap")), this._specularTexture && ss.SpecularTextureEnabled && (xs.updateFloat2("vSpecularInfos", this._specularTexture.coordinatesIndex, this._specularTexture.level), (0, ms.s)(this._specularTexture, xs, "specular")), this._bumpTexture && ns.NP().getCaps().standardDerivatives && ss.BumpTextureEnabled && (xs.updateFloat3("vBumpInfos", this._bumpTexture.coordinatesIndex, 1 / this._bumpTexture.level, this.parallaxScaleBias), (0, ms.s)(this._bumpTexture, xs, "bump"), ns._mirroredCameraPosition ? xs.updateFloat2("vTangentSpaceParams", this._invertNormalMapX ? 1 : -1, this._invertNormalMapY ? 1 : -1) : xs.updateFloat2("vTangentSpaceParams", this._invertNormalMapX ? -1 : 1, this._invertNormalMapY ? -1 : 1)), this._refractionTexture && ss.RefractionTextureEnabled)) {
+                  let ss = 1;
+                  if (this._refractionTexture.isCube || (xs.kus("refractionMatrix", this._refractionTexture.getReflectionTextureMatrix()), this._refractionTexture.depth && (ss = this._refractionTexture.depth)), xs.updateFloat4("vRefractionInfos", this._refractionTexture.level, this.indexOfRefraction, ss, this.invertRefractionY ? -1 : 1), this._refractionTexture.boundingBoxSize) {
+                    const ss = this._refractionTexture;
+                    xs.updateVector3("vRefractionPosition", ss.boundingBoxPosition), xs.updateVector3("vRefractionSize", ss.boundingBoxSize)
                   }
                 }
-                this.pointsCloud && LN.updateFloat("pointSize", this.pointSize), LN.updateColor4("vSpecularColor", this.specularColor, this.specularPower), LN.updateColor3("vEmissiveColor", NN.EmissiveTextureEnabled ? this.emissiveColor : KN.d.BlackReadOnly), LN.updateColor4("vDiffuseColor", this.diffuseColor, this.alpha), ON.ambientColor.multiplyToRef(this.ambientColor, this._globalAmbientColor), LN.updateColor3("vAmbientColor", this._globalAmbientColor)
+                this.pointsCloud && xs.updateFloat("pointSize", this.pointSize), xs.updateColor4("vSpecularColor", this.specularColor, this.specularPower), xs.updateColor3("vEmissiveColor", ss.EmissiveTextureEnabled ? this.emissiveColor : Ks.d.BlackReadOnly), xs.updateColor4("vDiffuseColor", this.diffuseColor, this.alpha), ns.ambientColor.multiplyToRef(this.ambientColor, this._globalAmbientColor), xs.updateColor3("vAmbientColor", this._globalAmbientColor)
               }
-              ON.texturesEnabled && (this._diffuseTexture && NN.DiffuseTextureEnabled && HN.setTexture("diffuseSampler", this._diffuseTexture), this._ambientTexture && NN.AmbientTextureEnabled && HN.setTexture("ambientSampler", this._ambientTexture), this._opacityTexture && NN.OpacityTextureEnabled && HN.setTexture("opacitySampler", this._opacityTexture), this._reflectionTexture && NN.ReflectionTextureEnabled && (this._reflectionTexture.isCube ? HN.setTexture("reflectionCubeSampler", this._reflectionTexture) : HN.setTexture("reflection2DSampler", this._reflectionTexture)), this._emissiveTexture && NN.EmissiveTextureEnabled && HN.setTexture("emissiveSampler", this._emissiveTexture), this._lightmapTexture && NN.LightmapTextureEnabled && HN.setTexture("lightmapSampler", this._lightmapTexture), this._specularTexture && NN.SpecularTextureEnabled && HN.setTexture("specularSampler", this._specularTexture), this._bumpTexture && ON.zB().getCaps().standardDerivatives && NN.BumpTextureEnabled && HN.setTexture("bumpSampler", this._bumpTexture), this._refractionTexture && NN.RefractionTextureEnabled && (this._refractionTexture.isCube ? HN.setTexture("refractionCubeSampler", this._refractionTexture) : HN.setTexture("refraction2DSampler", this._refractionTexture))), this.UW().useOrderIndependentTransparency && this.needAlphaBlendingForMesh(eN) && this.UW().depthPeelingRenderer.bind(HN), this._eventInfo.subMesh = tN, this._callbackPluginEventBindForSubMesh(this._eventInfo), (0, RN.d)(HN, this, ON), this.bindEyePosition(HN)
-            } else dN && (this._needToBindSceneUbo = !0);
-            !rN && this.isFrozen && !dN || !ON.lightsEnabled || this._disableLighting || (0, YN.t)(ON, eN, HN, VN, this._maxSimultaneousLights), !rN && this.isFrozen || ((ON.fogEnabled && eN.applyFog && ON.fogMode !== uN.h.FOGMODE_NONE || this._reflectionTexture || this._refractionTexture || eN.receiveShadows || VN.PREPASS || VN.CLUSTLIGHT_BATCH) && this.bindView(HN), (0, YN.j)(ON, eN, HN), VN.NUM_MORPH_INFLUENCERS && (0, YN.y)(eN, HN), VN.BAKED_VERTEX_ANIMATION_TEXTURE && eN.bakedVertexAnimationManager?.bind(HN, VN.INSTANCES), this.useLogarithmicDepth && (0, YN.x)(VN, HN, ON), this._imageProcessingConfiguration && !this._imageProcessingConfiguration.applyByPostProcess && this._imageProcessingConfiguration.bind(this._activeEffect)), this._afterBind(eN, this._activeEffect, tN), LN.update()
+              ns.texturesEnabled && (this._diffuseTexture && ss.DiffuseTextureEnabled && bs.setTexture("diffuseSampler", this._diffuseTexture), this._ambientTexture && ss.AmbientTextureEnabled && bs.setTexture("ambientSampler", this._ambientTexture), this._opacityTexture && ss.OpacityTextureEnabled && bs.setTexture("opacitySampler", this._opacityTexture), this._reflectionTexture && ss.ReflectionTextureEnabled && (this._reflectionTexture.isCube ? bs.setTexture("reflectionCubeSampler", this._reflectionTexture) : bs.setTexture("reflection2DSampler", this._reflectionTexture)), this._emissiveTexture && ss.EmissiveTextureEnabled && bs.setTexture("emissiveSampler", this._emissiveTexture), this._lightmapTexture && ss.LightmapTextureEnabled && bs.setTexture("lightmapSampler", this._lightmapTexture), this._specularTexture && ss.SpecularTextureEnabled && bs.setTexture("specularSampler", this._specularTexture), this._bumpTexture && ns.NP().getCaps().standardDerivatives && ss.BumpTextureEnabled && bs.setTexture("bumpSampler", this._bumpTexture), this._refractionTexture && ss.RefractionTextureEnabled && (this._refractionTexture.isCube ? bs.setTexture("refractionCubeSampler", this._refractionTexture) : bs.setTexture("refraction2DSampler", this._refractionTexture))), this.RY().useOrderIndependentTransparency && this.needAlphaBlendingForMesh(Gs) && this.RY().depthPeelingRenderer.bind(bs), this._eventInfo.subMesh = us, this._callbackPluginEventBindForSubMesh(this._eventInfo), (0, ls.h)(bs, this, ns), this.bindEyePosition(bs)
+            } else Ps && (this._needToBindSceneUbo = !0);
+            !Us && this.isFrozen && !Ps || !ns.lightsEnabled || this._disableLighting || (0, ms.n)(ns, Gs, bs, cs, this._maxSimultaneousLights), !Us && this.isFrozen || ((ns.fogEnabled && Gs.applyFog && ns.fogMode !== Es.c.FOGMODE_NONE || this._reflectionTexture || this._refractionTexture || Gs.receiveShadows || cs.PREPASS || cs.CLUSTLIGHT_BATCH) && this.bindView(bs), (0, ms.h)(ns, Gs, bs), cs.NUM_MORPH_INFLUENCERS && (0, ms.p)(Gs, bs), cs.BAKED_VERTEX_ANIMATION_TEXTURE && Gs.bakedVertexAnimationManager?.bind(bs, cs.INSTANCES), this.useLogarithmicDepth && (0, ms.o)(cs, bs, ns), this._imageProcessingConfiguration && !this._imageProcessingConfiguration.applyByPostProcess && this._imageProcessingConfiguration.bind(this._activeEffect)), this._afterBind(Gs, this._activeEffect, us), xs.update()
           }
-          _canBindRunFollower(nN, eN, tN, ON, VN) {
-            const uN = nN.prePassRenderer;
-            return this.isFrozen && this._storeEffectOnSubMeshes && this._uniformBufferLayoutBuilt && !this._needToBindSceneUbo && this.isReadyForSubMesh === NN.prototype.isReadyForSubMesh && this.bindForSubMesh === NN.prototype.bindForSubMesh && this._mustRebind === BN.d.prototype._mustRebind && !(!this.backFaceCulling && this.separateCullingPass) && !(this.pluginManager && 0 !== this.pluginManager._activePluginsForExtraEvents.length) && !this._vertexPullingMetadata && !eN._features.needToAlwaysBindUniformBuffers && !(uN && uN.enabled && uN.currentRTisSceneRT) && !iN.c._Configurations[eN.currentRenderPassId] && !ON.materialDefines?.OBJECTSPACE_NORMALMAP && !tN.skeleton && !VN._bonesComputationForcedToCPU
+          _canBindRunFollower(ws, Gs, us, ns, cs) {
+            const Es = ws.prePassRenderer;
+            return this.isFrozen && this._storeEffectOnSubMeshes && this._uniformBufferLayoutBuilt && !this._needToBindSceneUbo && this.isReadyForSubMesh === ss.prototype.isReadyForSubMesh && this.bindForSubMesh === ss.prototype.bindForSubMesh && this._mustRebind === qs.d.prototype._mustRebind && !(!this.backFaceCulling && this.separateCullingPass) && !(this.pluginManager && 0 !== this.pluginManager._activePluginsForExtraEvents.length) && !this._vertexPullingMetadata && !Gs._features.needToAlwaysBindUniformBuffers && !(Es && Es.enabled && Es.currentRTisSceneRT) && !Ds.b._Configurations[Gs.currentRenderPassId] && !ns.materialDefines?.OBJECTSPACE_NORMALMAP && !us.skeleton && !cs._bonesComputationForcedToCPU
           }
-          _bindRunFollower(NN, nN, eN, tN) {
-            this._activeEffect = tN, nN.getMeshUniformBuffer().bindToEffect(tN, "Mesh"), nN.transferToEffect(NN);
-            const ON = this._uniformBuffer;
-            ON.bindToEffect(tN, "Material");
-            const VN = this._scene.activeCamera;
-            VN ? ON.updateFloat4("cameraInfo", VN.minZ, VN.maxZ, 0, 0) : ON.updateFloat4("cameraInfo", 0, 0, 0, 0);
-            const uN = this.textureRepetitionHexTilingParams;
-            ON.updateFloat4("vTextureRepetitionHexTilingParams", uN[0], uN[1], uN[2], uN[3]), this._afterBind(nN, tN, eN), ON.update()
+          _bindRunFollower(ss, ws, Gs, us) {
+            this._activeEffect = us, ws.getMeshUniformBuffer().bindToEffect(us, "Mesh"), ws.transferToEffect(ss);
+            const ns = this._uniformBuffer;
+            ns.bindToEffect(us, "Material");
+            const cs = this._scene.activeCamera;
+            cs ? ns.updateFloat4("cameraInfo", cs.minZ, cs.maxZ, 0, 0) : ns.updateFloat4("cameraInfo", 0, 0, 0, 0);
+            const Es = this.textureRepetitionHexTilingParams;
+            ns.updateFloat4("vTextureRepetitionHexTilingParams", Es[0], Es[1], Es[2], Es[3]), this._afterBind(ws, us, Gs), ns.update()
           }
           getAnimatables() {
-            const NN = super.getAnimatables();
-            return this._diffuseTexture && this._diffuseTexture.animations && this._diffuseTexture.animations.length > 0 && NN.push(this._diffuseTexture), this._ambientTexture && this._ambientTexture.animations && this._ambientTexture.animations.length > 0 && NN.push(this._ambientTexture), this._opacityTexture && this._opacityTexture.animations && this._opacityTexture.animations.length > 0 && NN.push(this._opacityTexture), this._reflectionTexture && this._reflectionTexture.animations && this._reflectionTexture.animations.length > 0 && NN.push(this._reflectionTexture), this._emissiveTexture && this._emissiveTexture.animations && this._emissiveTexture.animations.length > 0 && NN.push(this._emissiveTexture), this._specularTexture && this._specularTexture.animations && this._specularTexture.animations.length > 0 && NN.push(this._specularTexture), this._bumpTexture && this._bumpTexture.animations && this._bumpTexture.animations.length > 0 && NN.push(this._bumpTexture), this._lightmapTexture && this._lightmapTexture.animations && this._lightmapTexture.animations.length > 0 && NN.push(this._lightmapTexture), this._refractionTexture && this._refractionTexture.animations && this._refractionTexture.animations.length > 0 && NN.push(this._refractionTexture), NN
+            const ss = super.getAnimatables();
+            return this._diffuseTexture && this._diffuseTexture.animations && this._diffuseTexture.animations.length > 0 && ss.push(this._diffuseTexture), this._ambientTexture && this._ambientTexture.animations && this._ambientTexture.animations.length > 0 && ss.push(this._ambientTexture), this._opacityTexture && this._opacityTexture.animations && this._opacityTexture.animations.length > 0 && ss.push(this._opacityTexture), this._reflectionTexture && this._reflectionTexture.animations && this._reflectionTexture.animations.length > 0 && ss.push(this._reflectionTexture), this._emissiveTexture && this._emissiveTexture.animations && this._emissiveTexture.animations.length > 0 && ss.push(this._emissiveTexture), this._specularTexture && this._specularTexture.animations && this._specularTexture.animations.length > 0 && ss.push(this._specularTexture), this._bumpTexture && this._bumpTexture.animations && this._bumpTexture.animations.length > 0 && ss.push(this._bumpTexture), this._lightmapTexture && this._lightmapTexture.animations && this._lightmapTexture.animations.length > 0 && ss.push(this._lightmapTexture), this._refractionTexture && this._refractionTexture.animations && this._refractionTexture.animations.length > 0 && ss.push(this._refractionTexture), ss
           }
           getActiveTextures() {
-            const NN = super.getActiveTextures();
-            return this._diffuseTexture && NN.push(this._diffuseTexture), this._ambientTexture && NN.push(this._ambientTexture), this._opacityTexture && NN.push(this._opacityTexture), this._reflectionTexture && NN.push(this._reflectionTexture), this._emissiveTexture && NN.push(this._emissiveTexture), this._specularTexture && NN.push(this._specularTexture), this._bumpTexture && NN.push(this._bumpTexture), this._lightmapTexture && NN.push(this._lightmapTexture), this._refractionTexture && NN.push(this._refractionTexture), NN
+            const ss = super.getActiveTextures();
+            return this._diffuseTexture && ss.push(this._diffuseTexture), this._ambientTexture && ss.push(this._ambientTexture), this._opacityTexture && ss.push(this._opacityTexture), this._reflectionTexture && ss.push(this._reflectionTexture), this._emissiveTexture && ss.push(this._emissiveTexture), this._specularTexture && ss.push(this._specularTexture), this._bumpTexture && ss.push(this._bumpTexture), this._lightmapTexture && ss.push(this._lightmapTexture), this._refractionTexture && ss.push(this._refractionTexture), ss
           }
-          hasTexture(NN) {
-            return !!super.hasTexture(NN) || (this._diffuseTexture === NN || (this._ambientTexture === NN || (this._opacityTexture === NN || (this._reflectionTexture === NN || (this._emissiveTexture === NN || (this._specularTexture === NN || (this._bumpTexture === NN || (this._lightmapTexture === NN || this._refractionTexture === NN))))))))
+          hasTexture(ss) {
+            return !!super.hasTexture(ss) || (this._diffuseTexture === ss || (this._ambientTexture === ss || (this._opacityTexture === ss || (this._reflectionTexture === ss || (this._emissiveTexture === ss || (this._specularTexture === ss || (this._bumpTexture === ss || (this._lightmapTexture === ss || this._refractionTexture === ss))))))))
           }
-          dispose(NN, nN) {
-            nN && (this._diffuseTexture?.dispose(), this._ambientTexture?.dispose(), this._opacityTexture?.dispose(), this._reflectionTexture?.dispose(), this._emissiveTexture?.dispose(), this._specularTexture?.dispose(), this._bumpTexture?.dispose(), this._lightmapTexture?.dispose(), this._refractionTexture?.dispose()), this._imageProcessingConfiguration && this._imageProcessingObserver && this._imageProcessingConfiguration.onUpdateParameters.remove(this._imageProcessingObserver), super.dispose(NN, nN)
+          dispose(ss, ws) {
+            ws && (this._diffuseTexture?.dispose(), this._ambientTexture?.dispose(), this._opacityTexture?.dispose(), this._reflectionTexture?.dispose(), this._emissiveTexture?.dispose(), this._specularTexture?.dispose(), this._bumpTexture?.dispose(), this._lightmapTexture?.dispose(), this._refractionTexture?.dispose()), this._imageProcessingConfiguration && this._imageProcessingObserver && this._imageProcessingConfiguration.onUpdateParameters.remove(this._imageProcessingObserver), super.dispose(ss, ws)
           }
-          clone(nN) {
-            let eN = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
-              tN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
-            const ON = gN.b.Clone((() => new NN(nN, this.UW())), this, {
-              cloneTexturesOnlyOnce: eN
+          clone(ws) {
+            let Gs = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
+              us = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
+            const ns = gs.b.Clone((() => new ss(ws, this.RY())), this, {
+              cloneTexturesOnlyOnce: Gs
             });
-            return ON.name = nN, ON.id = nN, this.stencil.copyTo(ON.stencil), this._clonePlugins(ON, tN), ON
+            return ns.name = ws, ns.id = ws, this.stencil.copyTo(ns.stencil), this._clonePlugins(ns, us), ns
           }
-          static Parse(nN, eN, tN) {
-            const ON = gN.b.Parse((() => new NN(nN.name, eN)), nN, eN, tN);
-            return nN.stencil && ON.stencil.parse(nN.stencil, eN, tN), dN.c._ParsePlugins(nN, ON, eN, tN), ON
+          static Parse(ws, Gs, us) {
+            const ns = gs.b.Parse((() => new ss(ws.name, Gs)), ws, Gs, us);
+            return ws.stencil && ns.stencil.parse(ws.stencil, Gs, us), Ps.b._ParsePlugins(ws, ns, Gs, us), ns
           }
           static get DiffuseTextureEnabled() {
-            return jN.d.DiffuseTextureEnabled
+            return ks.e.DiffuseTextureEnabled
           }
-          static set DiffuseTextureEnabled(NN) {
-            jN.d.DiffuseTextureEnabled = NN
+          static set DiffuseTextureEnabled(ss) {
+            ks.e.DiffuseTextureEnabled = ss
           }
           static get DetailTextureEnabled() {
-            return jN.d.DetailTextureEnabled
+            return ks.e.DetailTextureEnabled
           }
-          static set DetailTextureEnabled(NN) {
-            jN.d.DetailTextureEnabled = NN
+          static set DetailTextureEnabled(ss) {
+            ks.e.DetailTextureEnabled = ss
           }
           static get AmbientTextureEnabled() {
-            return jN.d.AmbientTextureEnabled
+            return ks.e.AmbientTextureEnabled
           }
-          static set AmbientTextureEnabled(NN) {
-            jN.d.AmbientTextureEnabled = NN
+          static set AmbientTextureEnabled(ss) {
+            ks.e.AmbientTextureEnabled = ss
           }
           static get OpacityTextureEnabled() {
-            return jN.d.OpacityTextureEnabled
+            return ks.e.OpacityTextureEnabled
           }
-          static set OpacityTextureEnabled(NN) {
-            jN.d.OpacityTextureEnabled = NN
+          static set OpacityTextureEnabled(ss) {
+            ks.e.OpacityTextureEnabled = ss
           }
           static get ReflectionTextureEnabled() {
-            return jN.d.ReflectionTextureEnabled
+            return ks.e.ReflectionTextureEnabled
           }
-          static set ReflectionTextureEnabled(NN) {
-            jN.d.ReflectionTextureEnabled = NN
+          static set ReflectionTextureEnabled(ss) {
+            ks.e.ReflectionTextureEnabled = ss
           }
           static get EmissiveTextureEnabled() {
-            return jN.d.EmissiveTextureEnabled
+            return ks.e.EmissiveTextureEnabled
           }
-          static set EmissiveTextureEnabled(NN) {
-            jN.d.EmissiveTextureEnabled = NN
+          static set EmissiveTextureEnabled(ss) {
+            ks.e.EmissiveTextureEnabled = ss
           }
           static get SpecularTextureEnabled() {
-            return jN.d.SpecularTextureEnabled
+            return ks.e.SpecularTextureEnabled
           }
-          static set SpecularTextureEnabled(NN) {
-            jN.d.SpecularTextureEnabled = NN
+          static set SpecularTextureEnabled(ss) {
+            ks.e.SpecularTextureEnabled = ss
           }
           static get BumpTextureEnabled() {
-            return jN.d.BumpTextureEnabled
+            return ks.e.BumpTextureEnabled
           }
-          static set BumpTextureEnabled(NN) {
-            jN.d.BumpTextureEnabled = NN
+          static set BumpTextureEnabled(ss) {
+            ks.e.BumpTextureEnabled = ss
           }
           static get LightmapTextureEnabled() {
-            return jN.d.LightmapTextureEnabled
+            return ks.e.LightmapTextureEnabled
           }
-          static set LightmapTextureEnabled(NN) {
-            jN.d.LightmapTextureEnabled = NN
+          static set LightmapTextureEnabled(ss) {
+            ks.e.LightmapTextureEnabled = ss
           }
           static get RefractionTextureEnabled() {
-            return jN.d.RefractionTextureEnabled
+            return ks.e.RefractionTextureEnabled
           }
-          static set RefractionTextureEnabled(NN) {
-            jN.d.RefractionTextureEnabled = NN
+          static set RefractionTextureEnabled(ss) {
+            ks.e.RefractionTextureEnabled = ss
           }
           static get ColorGradingTextureEnabled() {
-            return jN.d.ColorGradingTextureEnabled
+            return ks.e.ColorGradingTextureEnabled
           }
-          static set ColorGradingTextureEnabled(NN) {
-            jN.d.ColorGradingTextureEnabled = NN
+          static set ColorGradingTextureEnabled(ss) {
+            ks.e.ColorGradingTextureEnabled = ss
           }
           static get FresnelEnabled() {
-            return jN.d.FresnelEnabled
+            return ks.e.FresnelEnabled
           }
-          static set FresnelEnabled(NN) {
-            jN.d.FresnelEnabled = NN
+          static set FresnelEnabled(ss) {
+            ks.e.FresnelEnabled = ss
           }
-        }, nN = new WeakMap, fN = new WeakMap, LN = new WeakMap, wN = new WeakMap, ZN = new WeakMap, bN = new WeakMap, GN = new WeakMap, sN = new WeakMap, oN = new WeakMap, MN = new WeakMap, DN = new WeakMap, pN = new WeakMap, vN = new WeakMap, IN = new WeakMap, SN = new WeakMap, kN = new WeakMap, UN = new WeakMap, QN = new WeakMap, lN = new WeakMap, xN = new WeakMap, aN = new WeakMap, PN = new WeakMap, EN = new WeakMap, mN = new WeakMap, WN = new WeakMap, zN = new WeakMap, qN = new WeakMap, AN = new WeakMap, Nn = new WeakMap, nn = new WeakMap, en = new WeakMap, tn = new WeakMap, (() => {
-          const nN = "function" === typeof Symbol && Symbol.metadata ? Object.create(se[Symbol.metadata] ?? null) : void 0;
-          On = [(0, ON.u)("diffuseTexture")], Vn = [(0, ON.c)("_markAllSubMeshesAsTexturesAndMiscDirty")], un = [(0, ON.u)("ambientTexture")], Kn = [(0, ON.c)("_markAllSubMeshesAsTexturesDirty")], Hn = [(0, ON.u)("opacityTexture")], Fn = [(0, ON.c)("_markAllSubMeshesAsTexturesAndMiscDirty")], fn = [(0, ON.u)("reflectionTexture")], rn = [(0, ON.c)("_markAllSubMeshesAsTexturesDirty")], dn = [(0, ON.u)("emissiveTexture")], Ln = [(0, ON.c)("_markAllSubMeshesAsTexturesDirty")], Bn = [(0, ON.u)("specularTexture")], jn = [(0, ON.c)("_markAllSubMeshesAsTexturesDirty")], Tn = [(0, ON.u)("bumpTexture")], hn = [(0, ON.c)("_markAllSubMeshesAsTexturesDirty")], Rn = [(0, ON.u)("lightmapTexture")], Xn = [(0, ON.c)("_markAllSubMeshesAsTexturesDirty")], Yn = [(0, ON.u)("refractionTexture")], gn = [(0, ON.c)("_markAllSubMeshesAsTexturesDirty")], Jn = [(0, ON.h)("ambient")], wn = [(0, ON.h)("diffuse")], Zn = [(0, ON.h)("specular")], bn = [(0, ON.h)("emissive")], Gn = [(0, ON.A)()], sn = [(0, ON.A)("useAlphaFromDiffuseTexture")], cn = [() => ({
-            init(NN) {
-              return void 0 === NN && "_useAlphaFromDiffuseTexture" in this || (this._useAlphaFromDiffuseTexture = NN), NN
+        }, ws = new WeakMap, Zs = new WeakMap, xs = new WeakMap, ys = new WeakMap, Fs = new WeakMap, zs = new WeakMap, Os = new WeakMap, Is = new WeakMap, Bs = new WeakMap, hs = new WeakMap, Ss = new WeakMap, ts = new WeakMap, Rs = new WeakMap, Ws = new WeakMap, Vs = new WeakMap, Ls = new WeakMap, ps = new WeakMap, vs = new WeakMap, Ys = new WeakMap, as = new WeakMap, fs = new WeakMap, Ns = new WeakMap, Xs = new WeakMap, As = new WeakMap, ds = new WeakMap, is = new WeakMap, sw = new WeakMap, ww = new WeakMap, Gw = new WeakMap, uw = new WeakMap, nw = new WeakMap, Ew = new WeakMap, (() => {
+          const ws = "function" === typeof Symbol && Symbol.metadata ? Object.create(zG[Symbol.metadata] ?? null) : void 0;
+          Jw = [(0, ns.E)("diffuseTexture")], Kw = [(0, ns.i)("_markAllSubMeshesAsTexturesAndMiscDirty")], jw = [(0, ns.E)("ambientTexture")], bw = [(0, ns.i)("_markAllSubMeshesAsTexturesDirty")], ow = [(0, ns.E)("opacityTexture")], Zw = [(0, ns.i)("_markAllSubMeshesAsTexturesAndMiscDirty")], Uw = [(0, ns.E)("reflectionTexture")], Pw = [(0, ns.i)("_markAllSubMeshesAsTexturesDirty")], xw = [(0, ns.E)("emissiveTexture")], qw = [(0, ns.i)("_markAllSubMeshesAsTexturesDirty")], kw = [(0, ns.E)("specularTexture")], Qw = [(0, ns.i)("_markAllSubMeshesAsTexturesDirty")], Mw = [(0, ns.E)("bumpTexture")], lw = [(0, ns.i)("_markAllSubMeshesAsTexturesDirty")], Cw = [(0, ns.E)("lightmapTexture")], mw = [(0, ns.i)("_markAllSubMeshesAsTexturesDirty")], gw = [(0, ns.E)("refractionTexture")], rw = [(0, ns.i)("_markAllSubMeshesAsTexturesDirty")], Dw = [(0, ns.s)("ambient")], yw = [(0, ns.s)("diffuse")], Fw = [(0, ns.s)("specular")], zw = [(0, ns.s)("emissive")], Ow = [(0, ns.P)()], Iw = [(0, ns.P)("useAlphaFromDiffuseTexture")], ew = [() => ({
+            init(ss) {
+              return void 0 === ss && "_useAlphaFromDiffuseTexture" in this || (this._useAlphaFromDiffuseTexture = ss), ss
             },
             get() {
               return this._useAlphaFromDiffuseTexture
             },
-            set(NN) {
-              this._useAlphaFromDiffuseTexture = NN
+            set(ss) {
+              this._useAlphaFromDiffuseTexture = ss
             }
-          })], yn = [(0, ON.A)("useEmissiveAsIllumination")], Cn = [(0, ON.c)("_markAllSubMeshesAsTexturesDirty")], Mn = [(0, ON.A)("linkEmissiveWithDiffuse")], Dn = [(0, ON.c)("_markAllSubMeshesAsTexturesDirty")], pn = [(0, ON.A)("useSpecularOverAlpha")], vn = [(0, ON.c)("_markAllSubMeshesAsTexturesDirty")], In = [(0, ON.A)("useReflectionOverAlpha")], Sn = [(0, ON.c)("_markAllSubMeshesAsTexturesDirty")], kn = [(0, ON.A)("disableLighting")], Un = [(0, ON.c)("_markAllSubMeshesAsLightsDirty")], Qn = [(0, ON.A)("useObjectSpaceNormalMap")], xn = [(0, ON.c)("_markAllSubMeshesAsTexturesDirty")], an = [(0, ON.A)("useParallax")], Pn = [(0, ON.c)("_markAllSubMeshesAsTexturesDirty")], En = [(0, ON.A)("useParallaxOcclusion")], mn = [(0, ON.c)("_markAllSubMeshesAsTexturesDirty")], Wn = [(0, ON.A)()], zn = [(0, ON.A)("roughness")], qn = [(0, ON.c)("_markAllSubMeshesAsTexturesDirty")], An = [(0, ON.A)()], Ne = [(0, ON.A)()], ne = [(0, ON.A)()], ee = [(0, ON.A)("useLightmapAsShadowmap")], te = [(0, ON.c)("_markAllSubMeshesAsTexturesDirty")], Oe = [(0, ON.k)("diffuseFresnelParameters")], Ve = [(0, ON.c)("_markAllSubMeshesAsFresnelDirty")], ue = [(0, ON.k)("opacityFresnelParameters")], Ke = [(0, ON.c)("_markAllSubMeshesAsFresnelAndMiscDirty")], He = [(0, ON.k)("reflectionFresnelParameters")], Fe = [(0, ON.c)("_markAllSubMeshesAsFresnelDirty")], fe = [(0, ON.k)("refractionFresnelParameters")], re = [(0, ON.c)("_markAllSubMeshesAsFresnelDirty")], de = [(0, ON.k)("emissiveFresnelParameters")], Le = [(0, ON.c)("_markAllSubMeshesAsFresnelDirty")], Be = [(0, ON.A)("useReflectionFresnelFromSpecular")], je = [(0, ON.c)("_markAllSubMeshesAsFresnelDirty")], Te = [(0, ON.A)("useGlossinessFromSpecularMapAlpha")], he = [(0, ON.c)("_markAllSubMeshesAsTexturesDirty")], Re = [(0, ON.A)("maxSimultaneousLights")], Xe = [(0, ON.c)("_markAllSubMeshesAsLightsDirty")], Ye = [(0, ON.A)("invertNormalMapX")], ge = [(0, ON.c)("_markAllSubMeshesAsTexturesDirty")], Je = [(0, ON.A)("invertNormalMapY")], ie = [(0, ON.c)("_markAllSubMeshesAsTexturesDirty")], we = [(0, ON.A)("twoSidedLighting")], Ze = [(0, ON.c)("_markAllSubMeshesAsTexturesDirty")], be = [(0, ON.A)("applyDecalMapAfterDetailMap")], Ge = [(0, ON.c)("_markAllSubMeshesAsMiscDirty")], (0, tN.i)(NN, null, Vn, {
+          })], Bw = [(0, ns.P)("useEmissiveAsIllumination")], Hw = [(0, ns.i)("_markAllSubMeshesAsTexturesDirty")], Tw = [(0, ns.P)("linkEmissiveWithDiffuse")], hw = [(0, ns.i)("_markAllSubMeshesAsTexturesDirty")], Sw = [(0, ns.P)("useSpecularOverAlpha")], tw = [(0, ns.i)("_markAllSubMeshesAsTexturesDirty")], Rw = [(0, ns.P)("useReflectionOverAlpha")], Ww = [(0, ns.i)("_markAllSubMeshesAsTexturesDirty")], Vw = [(0, ns.P)("disableLighting")], Lw = [(0, ns.i)("_markAllSubMeshesAsLightsDirty")], pw = [(0, ns.P)("useObjectSpaceNormalMap")], vw = [(0, ns.i)("_markAllSubMeshesAsTexturesDirty")], Yw = [(0, ns.P)("useParallax")], aw = [(0, ns.i)("_markAllSubMeshesAsTexturesDirty")], fw = [(0, ns.P)("useParallaxOcclusion")], Nw = [(0, ns.i)("_markAllSubMeshesAsTexturesDirty")], Xw = [(0, ns.P)()], Aw = [(0, ns.P)("roughness")], dw = [(0, ns.i)("_markAllSubMeshesAsTexturesDirty")], iw = [(0, ns.P)()], sG = [(0, ns.P)()], wG = [(0, ns.P)()], GG = [(0, ns.P)("useLightmapAsShadowmap")], uG = [(0, ns.i)("_markAllSubMeshesAsTexturesDirty")], nG = [(0, ns.u)("diffuseFresnelParameters")], cG = [(0, ns.i)("_markAllSubMeshesAsFresnelDirty")], EG = [(0, ns.u)("opacityFresnelParameters")], JG = [(0, ns.i)("_markAllSubMeshesAsFresnelAndMiscDirty")], KG = [(0, ns.u)("reflectionFresnelParameters")], jG = [(0, ns.i)("_markAllSubMeshesAsFresnelDirty")], bG = [(0, ns.u)("refractionFresnelParameters")], oG = [(0, ns.i)("_markAllSubMeshesAsFresnelDirty")], ZG = [(0, ns.u)("emissiveFresnelParameters")], UG = [(0, ns.i)("_markAllSubMeshesAsFresnelDirty")], PG = [(0, ns.P)("useReflectionFresnelFromSpecular")], xG = [(0, ns.i)("_markAllSubMeshesAsFresnelDirty")], qG = [(0, ns.P)("useGlossinessFromSpecularMapAlpha")], kG = [(0, ns.i)("_markAllSubMeshesAsTexturesDirty")], QG = [(0, ns.P)("maxSimultaneousLights")], MG = [(0, ns.i)("_markAllSubMeshesAsLightsDirty")], lG = [(0, ns.P)("invertNormalMapX")], CG = [(0, ns.i)("_markAllSubMeshesAsTexturesDirty")], mG = [(0, ns.P)("invertNormalMapY")], gG = [(0, ns.i)("_markAllSubMeshesAsTexturesDirty")], rG = [(0, ns.P)("twoSidedLighting")], DG = [(0, ns.i)("_markAllSubMeshesAsTexturesDirty")], yG = [(0, ns.P)("applyDecalMapAfterDetailMap")], FG = [(0, ns.i)("_markAllSubMeshesAsMiscDirty")], (0, us.f)(ss, null, Kw, {
             kind: "accessor",
             name: "diffuseTexture",
             static: !1,
             private: !1,
             access: {
-              has: NN => "diffuseTexture" in NN,
-              get: NN => NN.diffuseTexture,
-              set: (NN, nN) => {
-                NN.diffuseTexture = nN
+              has: ss => "diffuseTexture" in ss,
+              get: ss => ss.diffuseTexture,
+              set: (ss, ws) => {
+                ss.diffuseTexture = ws
               }
             },
-            metadata: nN
-          }, ye, Ce), (0, tN.i)(NN, null, Kn, {
+            metadata: ws
+          }, eG, BG), (0, us.f)(ss, null, bw, {
             kind: "accessor",
             name: "ambientTexture",
             static: !1,
             private: !1,
             access: {
-              has: NN => "ambientTexture" in NN,
-              get: NN => NN.ambientTexture,
-              set: (NN, nN) => {
-                NN.ambientTexture = nN
+              has: ss => "ambientTexture" in ss,
+              get: ss => ss.ambientTexture,
+              set: (ss, ws) => {
+                ss.ambientTexture = ws
               }
             },
-            metadata: nN
-          }, pe, ve), (0, tN.i)(NN, null, Fn, {
+            metadata: ws
+          }, hG, SG), (0, us.f)(ss, null, Zw, {
             kind: "accessor",
             name: "opacityTexture",
             static: !1,
             private: !1,
             access: {
-              has: NN => "opacityTexture" in NN,
-              get: NN => NN.opacityTexture,
-              set: (NN, nN) => {
-                NN.opacityTexture = nN
+              has: ss => "opacityTexture" in ss,
+              get: ss => ss.opacityTexture,
+              set: (ss, ws) => {
+                ss.opacityTexture = ws
               }
             },
-            metadata: nN
-          }, ke, Ue), (0, tN.i)(NN, null, rn, {
+            metadata: ws
+          }, WG, VG), (0, us.f)(ss, null, Pw, {
             kind: "accessor",
             name: "reflectionTexture",
             static: !1,
             private: !1,
             access: {
-              has: NN => "reflectionTexture" in NN,
-              get: NN => NN.reflectionTexture,
-              set: (NN, nN) => {
-                NN.reflectionTexture = nN
+              has: ss => "reflectionTexture" in ss,
+              get: ss => ss.reflectionTexture,
+              set: (ss, ws) => {
+                ss.reflectionTexture = ws
               }
             },
-            metadata: nN
-          }, xe, ae), (0, tN.i)(NN, null, Ln, {
+            metadata: ws
+          }, vG, YG), (0, us.f)(ss, null, qw, {
             kind: "accessor",
             name: "emissiveTexture",
             static: !1,
             private: !1,
             access: {
-              has: NN => "emissiveTexture" in NN,
-              get: NN => NN.emissiveTexture,
-              set: (NN, nN) => {
-                NN.emissiveTexture = nN
+              has: ss => "emissiveTexture" in ss,
+              get: ss => ss.emissiveTexture,
+              set: (ss, ws) => {
+                ss.emissiveTexture = ws
               }
             },
-            metadata: nN
-          }, me, We), (0, tN.i)(NN, null, jn, {
+            metadata: ws
+          }, NG, XG), (0, us.f)(ss, null, Qw, {
             kind: "accessor",
             name: "specularTexture",
             static: !1,
             private: !1,
             access: {
-              has: NN => "specularTexture" in NN,
-              get: NN => NN.specularTexture,
-              set: (NN, nN) => {
-                NN.specularTexture = nN
+              has: ss => "specularTexture" in ss,
+              get: ss => ss.specularTexture,
+              set: (ss, ws) => {
+                ss.specularTexture = ws
               }
             },
-            metadata: nN
-          }, Ae, Nt), (0, tN.i)(NN, null, hn, {
+            metadata: ws
+          }, iG, su), (0, us.f)(ss, null, lw, {
             kind: "accessor",
             name: "bumpTexture",
             static: !1,
             private: !1,
             access: {
-              has: NN => "bumpTexture" in NN,
-              get: NN => NN.bumpTexture,
-              set: (NN, nN) => {
-                NN.bumpTexture = nN
+              has: ss => "bumpTexture" in ss,
+              get: ss => ss.bumpTexture,
+              set: (ss, ws) => {
+                ss.bumpTexture = ws
               }
             },
-            metadata: nN
-          }, tt, Ot), (0, tN.i)(NN, null, Xn, {
+            metadata: ws
+          }, uu, nu), (0, us.f)(ss, null, mw, {
             kind: "accessor",
             name: "lightmapTexture",
             static: !1,
             private: !1,
             access: {
-              has: NN => "lightmapTexture" in NN,
-              get: NN => NN.lightmapTexture,
-              set: (NN, nN) => {
-                NN.lightmapTexture = nN
+              has: ss => "lightmapTexture" in ss,
+              get: ss => ss.lightmapTexture,
+              set: (ss, ws) => {
+                ss.lightmapTexture = ws
               }
             },
-            metadata: nN
-          }, Kt, Ht), (0, tN.i)(NN, null, gn, {
+            metadata: ws
+          }, Ju, Ku), (0, us.f)(ss, null, rw, {
             kind: "accessor",
             name: "refractionTexture",
             static: !1,
             private: !1,
             access: {
-              has: NN => "refractionTexture" in NN,
-              get: NN => NN.refractionTexture,
-              set: (NN, nN) => {
-                NN.refractionTexture = nN
+              has: ss => "refractionTexture" in ss,
+              get: ss => ss.refractionTexture,
+              set: (ss, ws) => {
+                ss.refractionTexture = ws
               }
             },
-            metadata: nN
-          }, rt, dt), (0, tN.i)(NN, null, cn, {
+            metadata: ws
+          }, ou, Zu), (0, us.f)(ss, null, ew, {
             kind: "accessor",
             name: "useAlphaFromDiffuseTexture",
             static: !1,
             private: !1,
             access: {
-              has: NN => "useAlphaFromDiffuseTexture" in NN,
-              get: NN => NN.useAlphaFromDiffuseTexture,
-              set: (NN, nN) => {
-                NN.useAlphaFromDiffuseTexture = nN
+              has: ss => "useAlphaFromDiffuseTexture" in ss,
+              get: ss => ss.useAlphaFromDiffuseTexture,
+              set: (ss, ws) => {
+                ss.useAlphaFromDiffuseTexture = ws
               }
             },
-            metadata: nN
-          }, Zt, bt), (0, tN.i)(NN, null, Cn, {
+            metadata: ws
+          }, Du, yu), (0, us.f)(ss, null, Hw, {
             kind: "accessor",
             name: "useEmissiveAsIllumination",
             static: !1,
             private: !1,
             access: {
-              has: NN => "useEmissiveAsIllumination" in NN,
-              get: NN => NN.useEmissiveAsIllumination,
-              set: (NN, nN) => {
-                NN.useEmissiveAsIllumination = nN
+              has: ss => "useEmissiveAsIllumination" in ss,
+              get: ss => ss.useEmissiveAsIllumination,
+              set: (ss, ws) => {
+                ss.useEmissiveAsIllumination = ws
               }
             },
-            metadata: nN
-          }, ct, ot), (0, tN.i)(NN, null, Dn, {
+            metadata: ws
+          }, Ou, Iu), (0, us.f)(ss, null, hw, {
             kind: "accessor",
             name: "linkEmissiveWithDiffuse",
             static: !1,
             private: !1,
             access: {
-              has: NN => "linkEmissiveWithDiffuse" in NN,
-              get: NN => NN.linkEmissiveWithDiffuse,
-              set: (NN, nN) => {
-                NN.linkEmissiveWithDiffuse = nN
+              has: ss => "linkEmissiveWithDiffuse" in ss,
+              get: ss => ss.linkEmissiveWithDiffuse,
+              set: (ss, ws) => {
+                ss.linkEmissiveWithDiffuse = ws
               }
             },
-            metadata: nN
-          }, Mt, Dt), (0, tN.i)(NN, null, vn, {
+            metadata: ws
+          }, Hu, Tu), (0, us.f)(ss, null, tw, {
             kind: "accessor",
             name: "useSpecularOverAlpha",
             static: !1,
             private: !1,
             access: {
-              has: NN => "useSpecularOverAlpha" in NN,
-              get: NN => NN.useSpecularOverAlpha,
-              set: (NN, nN) => {
-                NN.useSpecularOverAlpha = nN
+              has: ss => "useSpecularOverAlpha" in ss,
+              get: ss => ss.useSpecularOverAlpha,
+              set: (ss, ws) => {
+                ss.useSpecularOverAlpha = ws
               }
             },
-            metadata: nN
-          }, It, St), (0, tN.i)(NN, null, Sn, {
+            metadata: ws
+          }, tu, Ru), (0, us.f)(ss, null, Ww, {
             kind: "accessor",
             name: "useReflectionOverAlpha",
             static: !1,
             private: !1,
             access: {
-              has: NN => "useReflectionOverAlpha" in NN,
-              get: NN => NN.useReflectionOverAlpha,
-              set: (NN, nN) => {
-                NN.useReflectionOverAlpha = nN
+              has: ss => "useReflectionOverAlpha" in ss,
+              get: ss => ss.useReflectionOverAlpha,
+              set: (ss, ws) => {
+                ss.useReflectionOverAlpha = ws
               }
             },
-            metadata: nN
-          }, Qt, lt), (0, tN.i)(NN, null, Un, {
+            metadata: ws
+          }, Lu, pu), (0, us.f)(ss, null, Lw, {
             kind: "accessor",
             name: "disableLighting",
             static: !1,
             private: !1,
             access: {
-              has: NN => "disableLighting" in NN,
-              get: NN => NN.disableLighting,
-              set: (NN, nN) => {
-                NN.disableLighting = nN
+              has: ss => "disableLighting" in ss,
+              get: ss => ss.disableLighting,
+              set: (ss, ws) => {
+                ss.disableLighting = ws
               }
             },
-            metadata: nN
-          }, Et, mt), (0, tN.i)(NN, null, xn, {
+            metadata: ws
+          }, au, fu), (0, us.f)(ss, null, vw, {
             kind: "accessor",
             name: "useObjectSpaceNormalMap",
             static: !1,
             private: !1,
             access: {
-              has: NN => "useObjectSpaceNormalMap" in NN,
-              get: NN => NN.useObjectSpaceNormalMap,
-              set: (NN, nN) => {
-                NN.useObjectSpaceNormalMap = nN
+              has: ss => "useObjectSpaceNormalMap" in ss,
+              get: ss => ss.useObjectSpaceNormalMap,
+              set: (ss, ws) => {
+                ss.useObjectSpaceNormalMap = ws
               }
             },
-            metadata: nN
-          }, qt, At), (0, tN.i)(NN, null, Pn, {
+            metadata: ws
+          }, Au, du), (0, us.f)(ss, null, aw, {
             kind: "accessor",
             name: "useParallax",
             static: !1,
             private: !1,
             access: {
-              has: NN => "useParallax" in NN,
-              get: NN => NN.useParallax,
-              set: (NN, nN) => {
-                NN.useParallax = nN
+              has: ss => "useParallax" in ss,
+              get: ss => ss.useParallax,
+              set: (ss, ws) => {
+                ss.useParallax = ws
               }
             },
-            metadata: nN
-          }, eO, tO), (0, tN.i)(NN, null, mn, {
+            metadata: ws
+          }, wn, Gn), (0, us.f)(ss, null, Nw, {
             kind: "accessor",
             name: "useParallaxOcclusion",
             static: !1,
             private: !1,
             access: {
-              has: NN => "useParallaxOcclusion" in NN,
-              get: NN => NN.useParallaxOcclusion,
-              set: (NN, nN) => {
-                NN.useParallaxOcclusion = nN
+              has: ss => "useParallaxOcclusion" in ss,
+              get: ss => ss.useParallaxOcclusion,
+              set: (ss, ws) => {
+                ss.useParallaxOcclusion = ws
               }
             },
-            metadata: nN
-          }, uO, KO), (0, tN.i)(NN, null, qn, {
+            metadata: ws
+          }, cn, En), (0, us.f)(ss, null, dw, {
             kind: "accessor",
             name: "roughness",
             static: !1,
             private: !1,
             access: {
-              has: NN => "roughness" in NN,
-              get: NN => NN.roughness,
-              set: (NN, nN) => {
-                NN.roughness = nN
+              has: ss => "roughness" in ss,
+              get: ss => ss.roughness,
+              set: (ss, ws) => {
+                ss.roughness = ws
               }
             },
-            metadata: nN
-          }, dO, LO), (0, tN.i)(NN, null, te, {
+            metadata: ws
+          }, Zn, Un), (0, us.f)(ss, null, uG, {
             kind: "accessor",
             name: "useLightmapAsShadowmap",
             static: !1,
             private: !1,
             access: {
-              has: NN => "useLightmapAsShadowmap" in NN,
-              get: NN => NN.useLightmapAsShadowmap,
-              set: (NN, nN) => {
-                NN.useLightmapAsShadowmap = nN
+              has: ss => "useLightmapAsShadowmap" in ss,
+              get: ss => ss.useLightmapAsShadowmap,
+              set: (ss, ws) => {
+                ss.useLightmapAsShadowmap = ws
               }
             },
-            metadata: nN
-          }, JO, iO), (0, tN.i)(NN, null, Ve, {
+            metadata: ws
+          }, gn, rn), (0, us.f)(ss, null, cG, {
             kind: "accessor",
             name: "diffuseFresnelParameters",
             static: !1,
             private: !1,
             access: {
-              has: NN => "diffuseFresnelParameters" in NN,
-              get: NN => NN.diffuseFresnelParameters,
-              set: (NN, nN) => {
-                NN.diffuseFresnelParameters = nN
+              has: ss => "diffuseFresnelParameters" in ss,
+              get: ss => ss.diffuseFresnelParameters,
+              set: (ss, ws) => {
+                ss.diffuseFresnelParameters = ws
               }
             },
-            metadata: nN
-          }, bO, GO), (0, tN.i)(NN, null, Ke, {
+            metadata: ws
+          }, Fn, zn), (0, us.f)(ss, null, JG, {
             kind: "accessor",
             name: "opacityFresnelParameters",
             static: !1,
             private: !1,
             access: {
-              has: NN => "opacityFresnelParameters" in NN,
-              get: NN => NN.opacityFresnelParameters,
-              set: (NN, nN) => {
-                NN.opacityFresnelParameters = nN
+              has: ss => "opacityFresnelParameters" in ss,
+              get: ss => ss.opacityFresnelParameters,
+              set: (ss, ws) => {
+                ss.opacityFresnelParameters = ws
               }
             },
-            metadata: nN
-          }, oO, yO), (0, tN.i)(NN, null, Fe, {
+            metadata: ws
+          }, en, Bn), (0, us.f)(ss, null, jG, {
             kind: "accessor",
             name: "reflectionFresnelParameters",
             static: !1,
             private: !1,
             access: {
-              has: NN => "reflectionFresnelParameters" in NN,
-              get: NN => NN.reflectionFresnelParameters,
-              set: (NN, nN) => {
-                NN.reflectionFresnelParameters = nN
+              has: ss => "reflectionFresnelParameters" in ss,
+              get: ss => ss.reflectionFresnelParameters,
+              set: (ss, ws) => {
+                ss.reflectionFresnelParameters = ws
               }
             },
-            metadata: nN
-          }, DO, pO), (0, tN.i)(NN, null, re, {
+            metadata: ws
+          }, hn, Sn), (0, us.f)(ss, null, oG, {
             kind: "accessor",
             name: "refractionFresnelParameters",
             static: !1,
             private: !1,
             access: {
-              has: NN => "refractionFresnelParameters" in NN,
-              get: NN => NN.refractionFresnelParameters,
-              set: (NN, nN) => {
-                NN.refractionFresnelParameters = nN
+              has: ss => "refractionFresnelParameters" in ss,
+              get: ss => ss.refractionFresnelParameters,
+              set: (ss, ws) => {
+                ss.refractionFresnelParameters = ws
               }
             },
-            metadata: nN
-          }, SO, kO), (0, tN.i)(NN, null, Le, {
+            metadata: ws
+          }, Wn, Vn), (0, us.f)(ss, null, UG, {
             kind: "accessor",
             name: "emissiveFresnelParameters",
             static: !1,
             private: !1,
             access: {
-              has: NN => "emissiveFresnelParameters" in NN,
-              get: NN => NN.emissiveFresnelParameters,
-              set: (NN, nN) => {
-                NN.emissiveFresnelParameters = nN
+              has: ss => "emissiveFresnelParameters" in ss,
+              get: ss => ss.emissiveFresnelParameters,
+              set: (ss, ws) => {
+                ss.emissiveFresnelParameters = ws
               }
             },
-            metadata: nN
-          }, lO, xO), (0, tN.i)(NN, null, je, {
+            metadata: ws
+          }, vn, Yn), (0, us.f)(ss, null, xG, {
             kind: "accessor",
             name: "useReflectionFresnelFromSpecular",
             static: !1,
             private: !1,
             access: {
-              has: NN => "useReflectionFresnelFromSpecular" in NN,
-              get: NN => NN.useReflectionFresnelFromSpecular,
-              set: (NN, nN) => {
-                NN.useReflectionFresnelFromSpecular = nN
+              has: ss => "useReflectionFresnelFromSpecular" in ss,
+              get: ss => ss.useReflectionFresnelFromSpecular,
+              set: (ss, ws) => {
+                ss.useReflectionFresnelFromSpecular = ws
               }
             },
-            metadata: nN
-          }, EO, mO), (0, tN.i)(NN, null, he, {
+            metadata: ws
+          }, Nn, Xn), (0, us.f)(ss, null, kG, {
             kind: "accessor",
             name: "useGlossinessFromSpecularMapAlpha",
             static: !1,
             private: !1,
             access: {
-              has: NN => "useGlossinessFromSpecularMapAlpha" in NN,
-              get: NN => NN.useGlossinessFromSpecularMapAlpha,
-              set: (NN, nN) => {
-                NN.useGlossinessFromSpecularMapAlpha = nN
+              has: ss => "useGlossinessFromSpecularMapAlpha" in ss,
+              get: ss => ss.useGlossinessFromSpecularMapAlpha,
+              set: (ss, ws) => {
+                ss.useGlossinessFromSpecularMapAlpha = ws
               }
             },
-            metadata: nN
-          }, qO, AO), (0, tN.i)(NN, null, Xe, {
+            metadata: ws
+          }, sc, wc), (0, us.f)(ss, null, MG, {
             kind: "accessor",
             name: "maxSimultaneousLights",
             static: !1,
             private: !1,
             access: {
-              has: NN => "maxSimultaneousLights" in NN,
-              get: NN => NN.maxSimultaneousLights,
-              set: (NN, nN) => {
-                NN.maxSimultaneousLights = nN
+              has: ss => "maxSimultaneousLights" in ss,
+              get: ss => ss.maxSimultaneousLights,
+              set: (ss, ws) => {
+                ss.maxSimultaneousLights = ws
               }
             },
-            metadata: nN
-          }, eV, tV), (0, tN.i)(NN, null, ge, {
+            metadata: ws
+          }, nc, cc), (0, us.f)(ss, null, CG, {
             kind: "accessor",
             name: "invertNormalMapX",
             static: !1,
             private: !1,
             access: {
-              has: NN => "invertNormalMapX" in NN,
-              get: NN => NN.invertNormalMapX,
-              set: (NN, nN) => {
-                NN.invertNormalMapX = nN
+              has: ss => "invertNormalMapX" in ss,
+              get: ss => ss.invertNormalMapX,
+              set: (ss, ws) => {
+                ss.invertNormalMapX = ws
               }
             },
-            metadata: nN
-          }, uV, KV), (0, tN.i)(NN, null, ie, {
+            metadata: ws
+          }, Kc, jc), (0, us.f)(ss, null, gG, {
             kind: "accessor",
             name: "invertNormalMapY",
             static: !1,
             private: !1,
             access: {
-              has: NN => "invertNormalMapY" in NN,
-              get: NN => NN.invertNormalMapY,
-              set: (NN, nN) => {
-                NN.invertNormalMapY = nN
+              has: ss => "invertNormalMapY" in ss,
+              get: ss => ss.invertNormalMapY,
+              set: (ss, ws) => {
+                ss.invertNormalMapY = ws
               }
             },
-            metadata: nN
-          }, fV, rV), (0, tN.i)(NN, null, Ze, {
+            metadata: ws
+          }, Zc, Uc), (0, us.f)(ss, null, DG, {
             kind: "accessor",
             name: "twoSidedLighting",
             static: !1,
             private: !1,
             access: {
-              has: NN => "twoSidedLighting" in NN,
-              get: NN => NN.twoSidedLighting,
-              set: (NN, nN) => {
-                NN.twoSidedLighting = nN
+              has: ss => "twoSidedLighting" in ss,
+              get: ss => ss.twoSidedLighting,
+              set: (ss, ws) => {
+                ss.twoSidedLighting = ws
               }
             },
-            metadata: nN
-          }, BV, jV), (0, tN.i)(NN, null, Ge, {
+            metadata: ws
+          }, qc, kc), (0, us.f)(ss, null, FG, {
             kind: "accessor",
             name: "applyDecalMapAfterDetailMap",
             static: !1,
             private: !1,
             access: {
-              has: NN => "applyDecalMapAfterDetailMap" in NN,
-              get: NN => NN.applyDecalMapAfterDetailMap,
-              set: (NN, nN) => {
-                NN.applyDecalMapAfterDetailMap = nN
+              has: ss => "applyDecalMapAfterDetailMap" in ss,
+              get: ss => ss.applyDecalMapAfterDetailMap,
+              set: (ss, ws) => {
+                ss.applyDecalMapAfterDetailMap = ws
               }
             },
-            metadata: nN
-          }, RV, XV), (0, tN.i)(null, null, On, {
+            metadata: ws
+          }, lc, Cc), (0, us.f)(null, null, Jw, {
             kind: "field",
             name: "_diffuseTexture",
             static: !1,
             private: !1,
             access: {
-              has: NN => "_diffuseTexture" in NN,
-              get: NN => NN._diffuseTexture,
-              set: (NN, nN) => {
-                NN._diffuseTexture = nN
+              has: ss => "_diffuseTexture" in ss,
+              get: ss => ss._diffuseTexture,
+              set: (ss, ws) => {
+                ss._diffuseTexture = ws
               }
             },
-            metadata: nN
-          }, ce, oe), (0, tN.i)(null, null, un, {
+            metadata: ws
+          }, OG, IG), (0, us.f)(null, null, jw, {
             kind: "field",
             name: "_ambientTexture",
             static: !1,
             private: !1,
             access: {
-              has: NN => "_ambientTexture" in NN,
-              get: NN => NN._ambientTexture,
-              set: (NN, nN) => {
-                NN._ambientTexture = nN
+              has: ss => "_ambientTexture" in ss,
+              get: ss => ss._ambientTexture,
+              set: (ss, ws) => {
+                ss._ambientTexture = ws
               }
             },
-            metadata: nN
-          }, Me, De), (0, tN.i)(null, null, Hn, {
+            metadata: ws
+          }, HG, TG), (0, us.f)(null, null, ow, {
             kind: "field",
             name: "_opacityTexture",
             static: !1,
             private: !1,
             access: {
-              has: NN => "_opacityTexture" in NN,
-              get: NN => NN._opacityTexture,
-              set: (NN, nN) => {
-                NN._opacityTexture = nN
+              has: ss => "_opacityTexture" in ss,
+              get: ss => ss._opacityTexture,
+              set: (ss, ws) => {
+                ss._opacityTexture = ws
               }
             },
-            metadata: nN
-          }, Ie, Se), (0, tN.i)(null, null, fn, {
+            metadata: ws
+          }, tG, RG), (0, us.f)(null, null, Uw, {
             kind: "field",
             name: "_reflectionTexture",
             static: !1,
             private: !1,
             access: {
-              has: NN => "_reflectionTexture" in NN,
-              get: NN => NN._reflectionTexture,
-              set: (NN, nN) => {
-                NN._reflectionTexture = nN
+              has: ss => "_reflectionTexture" in ss,
+              get: ss => ss._reflectionTexture,
+              set: (ss, ws) => {
+                ss._reflectionTexture = ws
               }
             },
-            metadata: nN
-          }, Qe, le), (0, tN.i)(null, null, dn, {
+            metadata: ws
+          }, LG, pG), (0, us.f)(null, null, xw, {
             kind: "field",
             name: "_emissiveTexture",
             static: !1,
             private: !1,
             access: {
-              has: NN => "_emissiveTexture" in NN,
-              get: NN => NN._emissiveTexture,
-              set: (NN, nN) => {
-                NN._emissiveTexture = nN
+              has: ss => "_emissiveTexture" in ss,
+              get: ss => ss._emissiveTexture,
+              set: (ss, ws) => {
+                ss._emissiveTexture = ws
               }
             },
-            metadata: nN
-          }, Pe, Ee), (0, tN.i)(null, null, Bn, {
+            metadata: ws
+          }, aG, fG), (0, us.f)(null, null, kw, {
             kind: "field",
             name: "_specularTexture",
             static: !1,
             private: !1,
             access: {
-              has: NN => "_specularTexture" in NN,
-              get: NN => NN._specularTexture,
-              set: (NN, nN) => {
-                NN._specularTexture = nN
+              has: ss => "_specularTexture" in ss,
+              get: ss => ss._specularTexture,
+              set: (ss, ws) => {
+                ss._specularTexture = ws
               }
             },
-            metadata: nN
-          }, ze, qe), (0, tN.i)(null, null, Tn, {
+            metadata: ws
+          }, AG, dG), (0, us.f)(null, null, Mw, {
             kind: "field",
             name: "_bumpTexture",
             static: !1,
             private: !1,
             access: {
-              has: NN => "_bumpTexture" in NN,
-              get: NN => NN._bumpTexture,
-              set: (NN, nN) => {
-                NN._bumpTexture = nN
+              has: ss => "_bumpTexture" in ss,
+              get: ss => ss._bumpTexture,
+              set: (ss, ws) => {
+                ss._bumpTexture = ws
               }
             },
-            metadata: nN
-          }, nt, et), (0, tN.i)(null, null, Rn, {
+            metadata: ws
+          }, wu, Gu), (0, us.f)(null, null, Cw, {
             kind: "field",
             name: "_lightmapTexture",
             static: !1,
             private: !1,
             access: {
-              has: NN => "_lightmapTexture" in NN,
-              get: NN => NN._lightmapTexture,
-              set: (NN, nN) => {
-                NN._lightmapTexture = nN
+              has: ss => "_lightmapTexture" in ss,
+              get: ss => ss._lightmapTexture,
+              set: (ss, ws) => {
+                ss._lightmapTexture = ws
               }
             },
-            metadata: nN
-          }, Vt, ut), (0, tN.i)(null, null, Yn, {
+            metadata: ws
+          }, cu, Eu), (0, us.f)(null, null, gw, {
             kind: "field",
             name: "_refractionTexture",
             static: !1,
             private: !1,
             access: {
-              has: NN => "_refractionTexture" in NN,
-              get: NN => NN._refractionTexture,
-              set: (NN, nN) => {
-                NN._refractionTexture = nN
+              has: ss => "_refractionTexture" in ss,
+              get: ss => ss._refractionTexture,
+              set: (ss, ws) => {
+                ss._refractionTexture = ws
               }
             },
-            metadata: nN
-          }, Ft, ft), (0, tN.i)(null, null, Jn, {
+            metadata: ws
+          }, ju, bu), (0, us.f)(null, null, Dw, {
             kind: "field",
             name: "ambientColor",
             static: !1,
             private: !1,
             access: {
-              has: NN => "ambientColor" in NN,
-              get: NN => NN.ambientColor,
-              set: (NN, nN) => {
-                NN.ambientColor = nN
+              has: ss => "ambientColor" in ss,
+              get: ss => ss.ambientColor,
+              set: (ss, ws) => {
+                ss.ambientColor = ws
               }
             },
-            metadata: nN
-          }, Lt, Bt), (0, tN.i)(null, null, wn, {
+            metadata: ws
+          }, Uu, Pu), (0, us.f)(null, null, yw, {
             kind: "field",
             name: "diffuseColor",
             static: !1,
             private: !1,
             access: {
-              has: NN => "diffuseColor" in NN,
-              get: NN => NN.diffuseColor,
-              set: (NN, nN) => {
-                NN.diffuseColor = nN
+              has: ss => "diffuseColor" in ss,
+              get: ss => ss.diffuseColor,
+              set: (ss, ws) => {
+                ss.diffuseColor = ws
               }
             },
-            metadata: nN
-          }, jt, Tt), (0, tN.i)(null, null, Zn, {
+            metadata: ws
+          }, xu, qu), (0, us.f)(null, null, Fw, {
             kind: "field",
             name: "specularColor",
             static: !1,
             private: !1,
             access: {
-              has: NN => "specularColor" in NN,
-              get: NN => NN.specularColor,
-              set: (NN, nN) => {
-                NN.specularColor = nN
+              has: ss => "specularColor" in ss,
+              get: ss => ss.specularColor,
+              set: (ss, ws) => {
+                ss.specularColor = ws
               }
             },
-            metadata: nN
-          }, ht, Rt), (0, tN.i)(null, null, bn, {
+            metadata: ws
+          }, ku, Qu), (0, us.f)(null, null, zw, {
             kind: "field",
             name: "emissiveColor",
             static: !1,
             private: !1,
             access: {
-              has: NN => "emissiveColor" in NN,
-              get: NN => NN.emissiveColor,
-              set: (NN, nN) => {
-                NN.emissiveColor = nN
+              has: ss => "emissiveColor" in ss,
+              get: ss => ss.emissiveColor,
+              set: (ss, ws) => {
+                ss.emissiveColor = ws
               }
             },
-            metadata: nN
-          }, Xt, Yt), (0, tN.i)(null, null, Gn, {
+            metadata: ws
+          }, Mu, lu), (0, us.f)(null, null, Ow, {
             kind: "field",
             name: "specularPower",
             static: !1,
             private: !1,
             access: {
-              has: NN => "specularPower" in NN,
-              get: NN => NN.specularPower,
-              set: (NN, nN) => {
-                NN.specularPower = nN
+              has: ss => "specularPower" in ss,
+              get: ss => ss.specularPower,
+              set: (ss, ws) => {
+                ss.specularPower = ws
               }
             },
-            metadata: nN
-          }, gt, Jt), (0, tN.i)(null, null, sn, {
+            metadata: ws
+          }, Cu, mu), (0, us.f)(null, null, Iw, {
             kind: "field",
             name: "_useAlphaFromDiffuseTexture",
             static: !1,
             private: !1,
             access: {
-              has: NN => "_useAlphaFromDiffuseTexture" in NN,
-              get: NN => NN._useAlphaFromDiffuseTexture,
-              set: (NN, nN) => {
-                NN._useAlphaFromDiffuseTexture = nN
+              has: ss => "_useAlphaFromDiffuseTexture" in ss,
+              get: ss => ss._useAlphaFromDiffuseTexture,
+              set: (ss, ws) => {
+                ss._useAlphaFromDiffuseTexture = ws
               }
             },
-            metadata: nN
-          }, it, wt), (0, tN.i)(null, null, yn, {
+            metadata: ws
+          }, gu, ru), (0, us.f)(null, null, Bw, {
             kind: "field",
             name: "_useEmissiveAsIllumination",
             static: !1,
             private: !1,
             access: {
-              has: NN => "_useEmissiveAsIllumination" in NN,
-              get: NN => NN._useEmissiveAsIllumination,
-              set: (NN, nN) => {
-                NN._useEmissiveAsIllumination = nN
+              has: ss => "_useEmissiveAsIllumination" in ss,
+              get: ss => ss._useEmissiveAsIllumination,
+              set: (ss, ws) => {
+                ss._useEmissiveAsIllumination = ws
               }
             },
-            metadata: nN
-          }, Gt, st), (0, tN.i)(null, null, Mn, {
+            metadata: ws
+          }, Fu, zu), (0, us.f)(null, null, Tw, {
             kind: "field",
             name: "_linkEmissiveWithDiffuse",
             static: !1,
             private: !1,
             access: {
-              has: NN => "_linkEmissiveWithDiffuse" in NN,
-              get: NN => NN._linkEmissiveWithDiffuse,
-              set: (NN, nN) => {
-                NN._linkEmissiveWithDiffuse = nN
+              has: ss => "_linkEmissiveWithDiffuse" in ss,
+              get: ss => ss._linkEmissiveWithDiffuse,
+              set: (ss, ws) => {
+                ss._linkEmissiveWithDiffuse = ws
               }
             },
-            metadata: nN
-          }, yt, Ct), (0, tN.i)(null, null, pn, {
+            metadata: ws
+          }, eu, Bu), (0, us.f)(null, null, Sw, {
             kind: "field",
             name: "_useSpecularOverAlpha",
             static: !1,
             private: !1,
             access: {
-              has: NN => "_useSpecularOverAlpha" in NN,
-              get: NN => NN._useSpecularOverAlpha,
-              set: (NN, nN) => {
-                NN._useSpecularOverAlpha = nN
+              has: ss => "_useSpecularOverAlpha" in ss,
+              get: ss => ss._useSpecularOverAlpha,
+              set: (ss, ws) => {
+                ss._useSpecularOverAlpha = ws
               }
             },
-            metadata: nN
-          }, pt, vt), (0, tN.i)(null, null, In, {
+            metadata: ws
+          }, hu, Su), (0, us.f)(null, null, Rw, {
             kind: "field",
             name: "_useReflectionOverAlpha",
             static: !1,
             private: !1,
             access: {
-              has: NN => "_useReflectionOverAlpha" in NN,
-              get: NN => NN._useReflectionOverAlpha,
-              set: (NN, nN) => {
-                NN._useReflectionOverAlpha = nN
+              has: ss => "_useReflectionOverAlpha" in ss,
+              get: ss => ss._useReflectionOverAlpha,
+              set: (ss, ws) => {
+                ss._useReflectionOverAlpha = ws
               }
             },
-            metadata: nN
-          }, kt, Ut), (0, tN.i)(null, null, kn, {
+            metadata: ws
+          }, Wu, Vu), (0, us.f)(null, null, Vw, {
             kind: "field",
             name: "_disableLighting",
             static: !1,
             private: !1,
             access: {
-              has: NN => "_disableLighting" in NN,
-              get: NN => NN._disableLighting,
-              set: (NN, nN) => {
-                NN._disableLighting = nN
+              has: ss => "_disableLighting" in ss,
+              get: ss => ss._disableLighting,
+              set: (ss, ws) => {
+                ss._disableLighting = ws
               }
             },
-            metadata: nN
-          }, xt, Pt), (0, tN.i)(null, null, Qn, {
+            metadata: ws
+          }, vu, Yu), (0, us.f)(null, null, pw, {
             kind: "field",
             name: "_useObjectSpaceNormalMap",
             static: !1,
             private: !1,
             access: {
-              has: NN => "_useObjectSpaceNormalMap" in NN,
-              get: NN => NN._useObjectSpaceNormalMap,
-              set: (NN, nN) => {
-                NN._useObjectSpaceNormalMap = nN
+              has: ss => "_useObjectSpaceNormalMap" in ss,
+              get: ss => ss._useObjectSpaceNormalMap,
+              set: (ss, ws) => {
+                ss._useObjectSpaceNormalMap = ws
               }
             },
-            metadata: nN
-          }, Wt, zt), (0, tN.i)(null, null, an, {
+            metadata: ws
+          }, Nu, Xu), (0, us.f)(null, null, Yw, {
             kind: "field",
             name: "_useParallax",
             static: !1,
             private: !1,
             access: {
-              has: NN => "_useParallax" in NN,
-              get: NN => NN._useParallax,
-              set: (NN, nN) => {
-                NN._useParallax = nN
+              has: ss => "_useParallax" in ss,
+              get: ss => ss._useParallax,
+              set: (ss, ws) => {
+                ss._useParallax = ws
               }
             },
-            metadata: nN
-          }, NO, nO), (0, tN.i)(null, null, En, {
+            metadata: ws
+          }, iu, sn), (0, us.f)(null, null, fw, {
             kind: "field",
             name: "_useParallaxOcclusion",
             static: !1,
             private: !1,
             access: {
-              has: NN => "_useParallaxOcclusion" in NN,
-              get: NN => NN._useParallaxOcclusion,
-              set: (NN, nN) => {
-                NN._useParallaxOcclusion = nN
+              has: ss => "_useParallaxOcclusion" in ss,
+              get: ss => ss._useParallaxOcclusion,
+              set: (ss, ws) => {
+                ss._useParallaxOcclusion = ws
               }
             },
-            metadata: nN
-          }, OO, VO), (0, tN.i)(null, null, Wn, {
+            metadata: ws
+          }, un, nn), (0, us.f)(null, null, Xw, {
             kind: "field",
             name: "parallaxScaleBias",
             static: !1,
             private: !1,
             access: {
-              has: NN => "parallaxScaleBias" in NN,
-              get: NN => NN.parallaxScaleBias,
-              set: (NN, nN) => {
-                NN.parallaxScaleBias = nN
+              has: ss => "parallaxScaleBias" in ss,
+              get: ss => ss.parallaxScaleBias,
+              set: (ss, ws) => {
+                ss.parallaxScaleBias = ws
               }
             },
-            metadata: nN
-          }, HO, FO), (0, tN.i)(null, null, zn, {
+            metadata: ws
+          }, Jn, Kn), (0, us.f)(null, null, Aw, {
             kind: "field",
             name: "_roughness",
             static: !1,
             private: !1,
             access: {
-              has: NN => "_roughness" in NN,
-              get: NN => NN._roughness,
-              set: (NN, nN) => {
-                NN._roughness = nN
+              has: ss => "_roughness" in ss,
+              get: ss => ss._roughness,
+              set: (ss, ws) => {
+                ss._roughness = ws
               }
             },
-            metadata: nN
-          }, fO, rO), (0, tN.i)(null, null, An, {
+            metadata: ws
+          }, jn, bn), (0, us.f)(null, null, iw, {
             kind: "field",
             name: "indexOfRefraction",
             static: !1,
             private: !1,
             access: {
-              has: NN => "indexOfRefraction" in NN,
-              get: NN => NN.indexOfRefraction,
-              set: (NN, nN) => {
-                NN.indexOfRefraction = nN
+              has: ss => "indexOfRefraction" in ss,
+              get: ss => ss.indexOfRefraction,
+              set: (ss, ws) => {
+                ss.indexOfRefraction = ws
               }
             },
-            metadata: nN
-          }, BO, jO), (0, tN.i)(null, null, Ne, {
+            metadata: ws
+          }, Pn, xn), (0, us.f)(null, null, sG, {
             kind: "field",
             name: "invertRefractionY",
             static: !1,
             private: !1,
             access: {
-              has: NN => "invertRefractionY" in NN,
-              get: NN => NN.invertRefractionY,
-              set: (NN, nN) => {
-                NN.invertRefractionY = nN
+              has: ss => "invertRefractionY" in ss,
+              get: ss => ss.invertRefractionY,
+              set: (ss, ws) => {
+                ss.invertRefractionY = ws
               }
             },
-            metadata: nN
-          }, TO, hO), (0, tN.i)(null, null, ne, {
+            metadata: ws
+          }, qn, kn), (0, us.f)(null, null, wG, {
             kind: "field",
             name: "alphaCutOff",
             static: !1,
             private: !1,
             access: {
-              has: NN => "alphaCutOff" in NN,
-              get: NN => NN.alphaCutOff,
-              set: (NN, nN) => {
-                NN.alphaCutOff = nN
+              has: ss => "alphaCutOff" in ss,
+              get: ss => ss.alphaCutOff,
+              set: (ss, ws) => {
+                ss.alphaCutOff = ws
               }
             },
-            metadata: nN
-          }, RO, XO), (0, tN.i)(null, null, ee, {
+            metadata: ws
+          }, Qn, Mn), (0, us.f)(null, null, GG, {
             kind: "field",
             name: "_useLightmapAsShadowmap",
             static: !1,
             private: !1,
             access: {
-              has: NN => "_useLightmapAsShadowmap" in NN,
-              get: NN => NN._useLightmapAsShadowmap,
-              set: (NN, nN) => {
-                NN._useLightmapAsShadowmap = nN
+              has: ss => "_useLightmapAsShadowmap" in ss,
+              get: ss => ss._useLightmapAsShadowmap,
+              set: (ss, ws) => {
+                ss._useLightmapAsShadowmap = ws
               }
             },
-            metadata: nN
-          }, YO, gO), (0, tN.i)(null, null, Oe, {
+            metadata: ws
+          }, Cn, mn), (0, us.f)(null, null, nG, {
             kind: "field",
             name: "_diffuseFresnelParameters",
             static: !1,
             private: !1,
             access: {
-              has: NN => "_diffuseFresnelParameters" in NN,
-              get: NN => NN._diffuseFresnelParameters,
-              set: (NN, nN) => {
-                NN._diffuseFresnelParameters = nN
+              has: ss => "_diffuseFresnelParameters" in ss,
+              get: ss => ss._diffuseFresnelParameters,
+              set: (ss, ws) => {
+                ss._diffuseFresnelParameters = ws
               }
             },
-            metadata: nN
-          }, wO, ZO), (0, tN.i)(null, null, ue, {
+            metadata: ws
+          }, Dn, yn), (0, us.f)(null, null, EG, {
             kind: "field",
             name: "_opacityFresnelParameters",
             static: !1,
             private: !1,
             access: {
-              has: NN => "_opacityFresnelParameters" in NN,
-              get: NN => NN._opacityFresnelParameters,
-              set: (NN, nN) => {
-                NN._opacityFresnelParameters = nN
+              has: ss => "_opacityFresnelParameters" in ss,
+              get: ss => ss._opacityFresnelParameters,
+              set: (ss, ws) => {
+                ss._opacityFresnelParameters = ws
               }
             },
-            metadata: nN
-          }, sO, cO), (0, tN.i)(null, null, He, {
+            metadata: ws
+          }, On, In), (0, us.f)(null, null, KG, {
             kind: "field",
             name: "_reflectionFresnelParameters",
             static: !1,
             private: !1,
             access: {
-              has: NN => "_reflectionFresnelParameters" in NN,
-              get: NN => NN._reflectionFresnelParameters,
-              set: (NN, nN) => {
-                NN._reflectionFresnelParameters = nN
+              has: ss => "_reflectionFresnelParameters" in ss,
+              get: ss => ss._reflectionFresnelParameters,
+              set: (ss, ws) => {
+                ss._reflectionFresnelParameters = ws
               }
             },
-            metadata: nN
-          }, CO, MO), (0, tN.i)(null, null, fe, {
+            metadata: ws
+          }, Hn, Tn), (0, us.f)(null, null, bG, {
             kind: "field",
             name: "_refractionFresnelParameters",
             static: !1,
             private: !1,
             access: {
-              has: NN => "_refractionFresnelParameters" in NN,
-              get: NN => NN._refractionFresnelParameters,
-              set: (NN, nN) => {
-                NN._refractionFresnelParameters = nN
+              has: ss => "_refractionFresnelParameters" in ss,
+              get: ss => ss._refractionFresnelParameters,
+              set: (ss, ws) => {
+                ss._refractionFresnelParameters = ws
               }
             },
-            metadata: nN
-          }, vO, IO), (0, tN.i)(null, null, de, {
+            metadata: ws
+          }, tn, Rn), (0, us.f)(null, null, ZG, {
             kind: "field",
             name: "_emissiveFresnelParameters",
             static: !1,
             private: !1,
             access: {
-              has: NN => "_emissiveFresnelParameters" in NN,
-              get: NN => NN._emissiveFresnelParameters,
-              set: (NN, nN) => {
-                NN._emissiveFresnelParameters = nN
+              has: ss => "_emissiveFresnelParameters" in ss,
+              get: ss => ss._emissiveFresnelParameters,
+              set: (ss, ws) => {
+                ss._emissiveFresnelParameters = ws
               }
             },
-            metadata: nN
-          }, UO, QO), (0, tN.i)(null, null, Be, {
+            metadata: ws
+          }, Ln, pn), (0, us.f)(null, null, PG, {
             kind: "field",
             name: "_useReflectionFresnelFromSpecular",
             static: !1,
             private: !1,
             access: {
-              has: NN => "_useReflectionFresnelFromSpecular" in NN,
-              get: NN => NN._useReflectionFresnelFromSpecular,
-              set: (NN, nN) => {
-                NN._useReflectionFresnelFromSpecular = nN
+              has: ss => "_useReflectionFresnelFromSpecular" in ss,
+              get: ss => ss._useReflectionFresnelFromSpecular,
+              set: (ss, ws) => {
+                ss._useReflectionFresnelFromSpecular = ws
               }
             },
-            metadata: nN
-          }, aO, PO), (0, tN.i)(null, null, Te, {
+            metadata: ws
+          }, an, fn), (0, us.f)(null, null, qG, {
             kind: "field",
             name: "_useGlossinessFromSpecularMapAlpha",
             static: !1,
             private: !1,
             access: {
-              has: NN => "_useGlossinessFromSpecularMapAlpha" in NN,
-              get: NN => NN._useGlossinessFromSpecularMapAlpha,
-              set: (NN, nN) => {
-                NN._useGlossinessFromSpecularMapAlpha = nN
+              has: ss => "_useGlossinessFromSpecularMapAlpha" in ss,
+              get: ss => ss._useGlossinessFromSpecularMapAlpha,
+              set: (ss, ws) => {
+                ss._useGlossinessFromSpecularMapAlpha = ws
               }
             },
-            metadata: nN
-          }, WO, zO), (0, tN.i)(null, null, Re, {
+            metadata: ws
+          }, An, dn), (0, us.f)(null, null, QG, {
             kind: "field",
             name: "_maxSimultaneousLights",
             static: !1,
             private: !1,
             access: {
-              has: NN => "_maxSimultaneousLights" in NN,
-              get: NN => NN._maxSimultaneousLights,
-              set: (NN, nN) => {
-                NN._maxSimultaneousLights = nN
+              has: ss => "_maxSimultaneousLights" in ss,
+              get: ss => ss._maxSimultaneousLights,
+              set: (ss, ws) => {
+                ss._maxSimultaneousLights = ws
               }
             },
-            metadata: nN
-          }, NV, nV), (0, tN.i)(null, null, Ye, {
+            metadata: ws
+          }, Gc, uc), (0, us.f)(null, null, lG, {
             kind: "field",
             name: "_invertNormalMapX",
             static: !1,
             private: !1,
             access: {
-              has: NN => "_invertNormalMapX" in NN,
-              get: NN => NN._invertNormalMapX,
-              set: (NN, nN) => {
-                NN._invertNormalMapX = nN
+              has: ss => "_invertNormalMapX" in ss,
+              get: ss => ss._invertNormalMapX,
+              set: (ss, ws) => {
+                ss._invertNormalMapX = ws
               }
             },
-            metadata: nN
-          }, OV, VV), (0, tN.i)(null, null, Je, {
+            metadata: ws
+          }, Ec, Jc), (0, us.f)(null, null, mG, {
             kind: "field",
             name: "_invertNormalMapY",
             static: !1,
             private: !1,
             access: {
-              has: NN => "_invertNormalMapY" in NN,
-              get: NN => NN._invertNormalMapY,
-              set: (NN, nN) => {
-                NN._invertNormalMapY = nN
+              has: ss => "_invertNormalMapY" in ss,
+              get: ss => ss._invertNormalMapY,
+              set: (ss, ws) => {
+                ss._invertNormalMapY = ws
               }
             },
-            metadata: nN
-          }, HV, FV), (0, tN.i)(null, null, we, {
+            metadata: ws
+          }, bc, oc), (0, us.f)(null, null, rG, {
             kind: "field",
             name: "_twoSidedLighting",
             static: !1,
             private: !1,
             access: {
-              has: NN => "_twoSidedLighting" in NN,
-              get: NN => NN._twoSidedLighting,
-              set: (NN, nN) => {
-                NN._twoSidedLighting = nN
+              has: ss => "_twoSidedLighting" in ss,
+              get: ss => ss._twoSidedLighting,
+              set: (ss, ws) => {
+                ss._twoSidedLighting = ws
               }
             },
-            metadata: nN
-          }, dV, LV), (0, tN.i)(null, null, be, {
+            metadata: ws
+          }, Pc, xc), (0, us.f)(null, null, yG, {
             kind: "field",
             name: "_applyDecalMapAfterDetailMap",
             static: !1,
             private: !1,
             access: {
-              has: NN => "_applyDecalMapAfterDetailMap" in NN,
-              get: NN => NN._applyDecalMapAfterDetailMap,
-              set: (NN, nN) => {
-                NN._applyDecalMapAfterDetailMap = nN
+              has: ss => "_applyDecalMapAfterDetailMap" in ss,
+              get: ss => ss._applyDecalMapAfterDetailMap,
+              set: (ss, ws) => {
+                ss._applyDecalMapAfterDetailMap = ws
               }
             },
-            metadata: nN
-          }, TV, hV), nN && Object.defineProperty(NN, Symbol.metadata, {
+            metadata: ws
+          }, Qc, Mc), ws && Object.defineProperty(ss, Symbol.metadata, {
             enumerable: !0,
             configurable: !0,
             writable: !0,
-            value: nN
+            value: ws
           })
-        })(), NN.ForceGLSL = !1, NN._ShaderLoader = new JN.c((() => [Promise.all([eN.e(683), eN.e(682)]).then((() => eN(58095))), Promise.all([eN.e(688), eN.e(684), eN.e(697), eN.e(687)]).then((() => eN(58284)))]), (() => [Promise.all([eN.e(704), eN.e(699)]).then((() => eN(58436))), Promise.all([eN.e(705), eN.e(715), eN.e(701)]).then((() => eN(58645)))])), NN
+        })(), ss.ForceGLSL = !1, ss._ShaderLoader = new rs.e((() => [Promise.all([Gs.e(683), Gs.e(682)]).then((() => Gs(57759))), Promise.all([Gs.e(688), Gs.e(684), Gs.e(697), Gs.e(687)]).then((() => Gs(57960)))]), (() => [Promise.all([Gs.e(704), Gs.e(699)]).then((() => Gs(58098))), Promise.all([Gs.e(705), Gs.e(715), Gs.e(701)]).then((() => Gs(58284)))])), ss
       })(),
-      DN = !1;
+      Ss = !1;
 
-    function pN() {
-      DN || (DN = !0, (0, rN.f)(), (0, GN.e)("BABYLON.StandardMaterial", MN), uN.h.DefaultMaterialFactory = NN => new MN("default material", NN))
+    function ts() {
+      Ss || (Ss = !0, (0, Us.e)(), (0, Os.c)("BABYLON.StandardMaterial", hs), Es.c.DefaultMaterialFactory = ss => new hs("default material", ss))
     }
-    Object.getOwnPropertyDescriptor(MN.prototype, "decalMap") || Object.defineProperty(MN.prototype, "decalMap", (0, sN.g)("StandardMaterial", "decalMap"))
+    Object.getOwnPropertyDescriptor(hs.prototype, "decalMap") || Object.defineProperty(hs.prototype, "decalMap", (0, Is.f)("StandardMaterial", "decalMap"))
   },
-  45151: (NN, nN, eN) => {
-    function tN(NN) {
-      return class extends NN {
+  44888: (ss, ws, Gs) => {
+    function us(ss) {
+      return class extends ss {
         constructor() {
           super(...arguments), this.MAINUV1 = !1, this.MAINUV2 = !1, this.MAINUV3 = !1, this.MAINUV4 = !1, this.MAINUV5 = !1, this.MAINUV6 = !1, this.UV1 = !1, this.UV2 = !1, this.UV3 = !1, this.UV4 = !1, this.UV5 = !1, this.UV6 = !1
         }
       }
     }
-    eN.d(nN, {
-      b: () => tN
+    Gs.d(ws, {
+      d: () => us
     })
   },
-  45140: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => tN
+  44880: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => us
     });
-    class tN {
-      constructor(NN, nN) {
+    class us {
+      constructor(ss, ws) {
         this._webGL = {
-          load: NN,
+          load: ss,
           loaded: !1,
           loadPromise: null
         }, this._webGPU = {
-          load: nN,
+          load: ws,
           loaded: !1,
           loadPromise: null
         }
       }
-      getLoadCallback(NN) {
-        const nN = 1 === NN ? this._webGPU : this._webGL;
-        return nN.loaded ? void 0 : async () => {
-          await this._loadAsync(nN)
+      getLoadCallback(ss) {
+        const ws = 1 === ss ? this._webGPU : this._webGL;
+        return ws.loaded ? void 0 : async () => {
+          await this._loadAsync(ws)
         }
       }
-      async _loadAsync(NN) {
-        if (NN.loaded) return;
-        let nN = NN.loadPromise;
-        const eN = null === nN;
-        eN && (nN = Promise.all(NN.load()), NN.loadPromise = nN);
-        let tN = !1;
+      async _loadAsync(ss) {
+        if (ss.loaded) return;
+        let ws = ss.loadPromise;
+        const Gs = null === ws;
+        Gs && (ws = Promise.all(ss.load()), ss.loadPromise = ws);
+        let us = !1;
         try {
-          await nN, tN = !0
+          await ws, us = !0
         } finally {
-          eN && this._completeLoad(NN, tN)
+          Gs && this._completeLoad(ss, us)
         }
       }
-      _completeLoad(NN, nN) {
-        NN.loaded = nN, NN.loadPromise = null
+      _completeLoad(ss, ws) {
+        ss.loaded = ws, ss.loadPromise = null
       }
     }
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

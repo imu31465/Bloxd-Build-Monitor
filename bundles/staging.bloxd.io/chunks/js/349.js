@@ -1,201 +1,201 @@
 export const id = 349;
 export const ids = [349];
 export const modules = {
-  45626: (NN, nN, eN) => {
-    eN.r(nN), eN.d(nN, {
-      AchievementsMenuBody: () => ZN,
-      AchievementsTabLabel: () => XN,
-      AchievementsTabShown: () => iN,
-      default: () => gN
+  45341: (ss, ws, Gs) => {
+    Gs.r(ws), Gs.d(ws, {
+      AchievementsMenuBody: () => Fs,
+      AchievementsTabLabel: () => Cs,
+      AchievementsTabShown: () => Ds,
+      default: () => gs
     });
-    eN(40208);
-    var tN = eN(77),
-      ON = eN(435),
-      VN = eN(21),
-      uN = eN(1441),
-      KN = eN(1842),
-      HN = eN(45633),
-      FN = eN(45674),
-      fN = eN(45677),
-      rN = eN(45691),
-      dN = eN(45745),
-      LN = eN(45706),
-      BN = eN(45750),
-      jN = eN(40255),
-      TN = eN(45755),
-      hN = eN(1521);
-    const RN = 9;
+    Gs(40087);
+    var us = Gs(67),
+      ns = Gs(405),
+      cs = Gs(22),
+      Es = Gs(1389),
+      Ks = Gs(1781),
+      bs = Gs(45350),
+      os = Gs(45385),
+      Zs = Gs(45389),
+      Us = Gs(45410),
+      Ps = Gs(45470),
+      xs = Gs(45424),
+      qs = Gs(45479),
+      ks = Gs(40127),
+      Qs = Gs(45488),
+      Ms = Gs(1481);
+    const ls = 9;
 
-    function XN() {
-      var NN, nN;
+    function Cs() {
+      var ss, ws;
       const {
-        t: eN,
-        selectedLanguage: tN
-      } = (0, uN.D)(), {
-        claimable: ON
-      } = (0, FN.e)(), KN = (0, FN.h)(), {
-        openEverythingMenuName: HN
-      } = (0, VN.s)(["openEverythingMenuName"]), fN = (0, jN.l)(KN || null === HN ? null : BN.c), rN = (0, BN.e)("loaded" === fN.status ? fN.response : null, null), dN = KN ? ON.length : null !== (NN = null === (nN = rN.snapshot) || void 0 === nN ? void 0 : nN.claimable.length) && void 0 !== NN ? NN : 0, LN = tN.code;
-      return (0, hN.jsxs)(hN.Fragment, {
-        children: [eN("achievements:tab"), dN > 0 && (0, hN.jsx)("span", {
+        t: Gs,
+        selectedLanguage: us
+      } = (0, Es.B)(), {
+        claimable: ns
+      } = (0, os.g)(), Ks = (0, os.j)(), {
+        openEverythingMenuName: bs
+      } = (0, cs.t)(["openEverythingMenuName"]), Zs = (0, ks.g)(Ks || null === bs ? null : qs.g), Us = (0, qs.i)("loaded" === Zs.status ? Zs.response : null, null), Ps = Ks ? ns.length : null !== (ss = null === (ws = Us.snapshot) || void 0 === ws ? void 0 : ws.claimable.length) && void 0 !== ss ? ss : 0, xs = us.code;
+      return (0, Ms.jsxs)(Ms.Fragment, {
+        children: [Gs("achievements:tab"), Ps > 0 && (0, Ms.jsx)("span", {
           className: "AchievementsTabCount",
           role: "img",
-          "aria-label": eN("achievements:toClaim", {
-            count: dN.toLocaleString(LN)
+          "aria-label": Gs("achievements:toClaim", {
+            count: Ps.toLocaleString(xs)
           }),
-          children: dN > RN ? `${RN.toLocaleString(LN)}+` : dN.toLocaleString(LN)
+          children: Ps > ls ? `${ls.toLocaleString(xs)}+` : Ps.toLocaleString(xs)
         })]
       })
     }
-    const YN = {
-      claim: async NN => {
-        if (!HN.achievementClientState.claim(NN)) throw new Error("The claim request wasn't sent");
-        (0, jN.i)()
+    const ms = {
+      claim: async ss => {
+        if (!bs.achievementClientState.claim(ss)) throw new Error("The claim request wasn't sent");
+        (0, ks.c)()
       },
       claimAll: async () => {
-        if (!HN.achievementClientState.claimAll(null)) throw new Error("The claim request wasn't sent");
-        (0, jN.i)()
+        if (!bs.achievementClientState.claimAll(null)) throw new Error("The claim request wasn't sent");
+        (0, ks.c)()
       }
     };
 
-    function gN() {
-      const NN = (0, FN.e)(),
-        nN = (0, FN.h)(),
-        eN = (0, LN.h)(),
-        [ON] = (0, tN.useState)(TN.f);
-      (0, tN.useEffect)((() => {
-        (0, KN.reportAnalyticsClick)({
+    function gs() {
+      const ss = (0, os.g)(),
+        ws = (0, os.j)(),
+        Gs = (0, xs.d)(),
+        [ns] = (0, us.useState)(Qs.g);
+      (0, us.useEffect)((() => {
+        (0, Ks.reportAnalyticsClick)({
           id: "achievements.open_menu"
-        }), (0, TN.d)()
+        }), (0, Qs.c)()
       }), []);
-      const VN = (0, jN.l)(nN ? null : BN.c),
-        uN = (0, BN.e)("loaded" === VN.status ? VN.response : null, BN.b);
-      return nN || null !== uN.snapshot ? (0, hN.jsx)(ZN, {
-        snapshot: nN ? NN : uN.snapshot,
-        canChange: nN,
-        saveShowcase: nN ? wN : uN.saveShowcase,
-        claims: nN ? YN : uN.claims,
-        friends: eN,
-        openOnKey: ON
-      }) : (0, hN.jsx)(JN, {
-        failed: "loading" !== VN.status
+      const cs = (0, ks.g)(ws ? null : qs.g),
+        Es = (0, qs.i)("loaded" === cs.status ? cs.response : null, qs.e);
+      return ws || null !== Es.snapshot ? (0, Ms.jsx)(Fs, {
+        snapshot: ws ? ss : Es.snapshot,
+        canChange: ws,
+        saveShowcase: ws ? ys : Es.saveShowcase,
+        claims: ws ? ms : Es.claims,
+        friends: Gs,
+        openOnKey: ns
+      }) : (0, Ms.jsx)(rs, {
+        failed: "loading" !== cs.status
       })
     }
 
-    function JN(NN) {
+    function rs(ss) {
       let {
-        failed: nN
-      } = NN;
+        failed: ws
+      } = ss;
       const {
-        t: eN
-      } = (0, uN.D)();
-      return (0, hN.jsx)("div", {
+        t: Gs
+      } = (0, Es.B)();
+      return (0, Ms.jsx)("div", {
         className: "AchievementsMenu",
-        children: (0, hN.jsx)("div", {
+        children: (0, Ms.jsx)("div", {
           className: "AchievementsMenuInner",
-          children: (0, hN.jsx)("div", {
+          children: (0, Ms.jsx)("div", {
             className: "AchievementsMenuHeader",
-            children: nN && (0, hN.jsx)("span", {
+            children: ws && (0, Ms.jsx)("span", {
               className: "AchievementsMenuNotice",
-              children: eN("achievements:loadFailed")
+              children: Gs("achievements:loadFailed")
             })
           })
         })
       })
     }
 
-    function iN(NN) {
+    function Ds(ss) {
       let {
-        children: nN
-      } = NN;
+        children: ws
+      } = ss;
       const {
-        hidden: eN
-      } = (0, FN.e)(), {
-        openEverythingMenuName: uN
-      } = (0, VN.s)(["openEverythingMenuName"]), KN = !0 === eN && uN === ON.w;
-      return (0, tN.useEffect)((() => {
-        KN && VN.d.set({
-          openEverythingMenuName: ON.o.SETTINGS
+        hidden: Gs
+      } = (0, os.g)(), {
+        openEverythingMenuName: Es
+      } = (0, cs.t)(["openEverythingMenuName"]), Ks = !0 === Gs && Es === ns.C;
+      return (0, us.useEffect)((() => {
+        Ks && cs.e.set({
+          openEverythingMenuName: ns.u.SETTINGS
         })
-      }), [KN]), !0 === eN ? null : (0, hN.jsx)(hN.Fragment, {
-        children: nN
+      }), [Ks]), !0 === Gs ? null : (0, Ms.jsx)(Ms.Fragment, {
+        children: ws
       })
     }
-    async function wN(NN) {
-      if (!HN.achievementClientState.setShowcase(NN)) throw new Error("The showcase request wasn't sent")
+    async function ys(ss) {
+      if (!bs.achievementClientState.setShowcase(ss)) throw new Error("The showcase request wasn't sent")
     }
 
-    function ZN(NN) {
+    function Fs(ss) {
       let {
-        snapshot: nN,
-        canChange: eN,
-        saveShowcase: tN = (eN ? wN : null),
-        claims: ON = (eN ? YN : null),
-        friends: VN,
-        openOnKey: KN = null
-      } = NN;
+        snapshot: ws,
+        canChange: Gs,
+        saveShowcase: us = (Gs ? ys : null),
+        claims: ns = (Gs ? ms : null),
+        friends: cs,
+        openOnKey: Ks = null
+      } = ss;
       const {
-        t: HN
-      } = (0, uN.D)(), LN = {
-        claims: ON,
-        saveShowcase: tN,
-        rarities: (0, FN.d)(),
-        friends: VN
+        t: bs
+      } = (0, Es.B)(), xs = {
+        claims: ns,
+        saveShowcase: us,
+        rarities: (0, os.c)(),
+        friends: cs
       };
-      return (0, hN.jsx)("div", {
+      return (0, Ms.jsx)("div", {
         className: "AchievementsMenu",
-        children: (0, hN.jsxs)("div", {
+        children: (0, Ms.jsxs)("div", {
           className: "AchievementsMenuInner",
-          children: [(0, hN.jsxs)("div", {
+          children: [(0, Ms.jsxs)("div", {
             className: "AchievementsMenuHeader",
-            children: [(0, hN.jsx)(dN.d, {
-              level: nN.level,
+            children: [(0, Ms.jsx)(Ps.d, {
+              level: ws.level,
               wide: !0
-            }), ON && (0, hN.jsx)(rN.e, {
-              snapshot: nN,
-              claims: ON,
+            }), ns && (0, Ms.jsx)(Us.d, {
+              snapshot: ws,
+              claims: ns,
               className: "AchievementsMenuClaimAll",
               failedClassName: "AchievementsMenuNotice"
-            }), !nN.hasRecord && (0, hN.jsx)("span", {
+            }), !ws.hasRecord && (0, Ms.jsx)("span", {
               className: "AchievementsMenuNotice",
-              children: HN("achievements:noRecordYet")
-            }), !eN && 0 === nN.claimable.length && nN.unclaimed.length > 0 && (0, hN.jsx)("span", {
+              children: bs("achievements:noRecordYet")
+            }), !Gs && 0 === ws.claimable.length && ws.unclaimed.length > 0 && (0, Ms.jsx)("span", {
               className: "AchievementsMenuNotice",
-              children: HN("achievements:readOnly")
+              children: bs("achievements:readOnly")
             })]
-          }), (0, hN.jsx)(fN.d, {
-            snapshot: nN,
-            context: LN,
-            openOnKey: KN
+          }), (0, Ms.jsx)(Zs.b, {
+            snapshot: ws,
+            context: xs,
+            openOnKey: Ks
           })]
         })
       })
     }
   },
-  45755: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => KN,
-      f: () => uN,
-      h: () => VN
+  45488: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => Ks,
+      g: () => Es,
+      h: () => cs
     });
-    const tN = 5e3;
-    let ON = null;
+    const us = 5e3;
+    let ns = null;
 
-    function VN(NN) {
-      ON = {
-        key: NN,
+    function cs(ss) {
+      ns = {
+        key: ss,
         atMs: performance.now()
       }
     }
 
-    function uN() {
-      return ON && performance.now() - ON.atMs < tN ? ON.key : null
+    function Es() {
+      return ns && performance.now() - ns.atMs < us ? ns.key : null
     }
 
-    function KN() {
-      ON = null
+    function Ks() {
+      ns = null
     }
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

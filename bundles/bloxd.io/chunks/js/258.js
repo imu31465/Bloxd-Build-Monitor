@@ -1,662 +1,662 @@
 export const id = 258;
 export const ids = [258];
 export const modules = {
-  40304: (NN, nN, eN) => {
-    eN.r(nN), eN.d(nN, {
-      default: () => en
+  40169: (ss, ws, Gs) => {
+    Gs.r(ws), Gs.d(ws, {
+      default: () => nw
     });
-    var tN = eN(77);
-    const ON = "newPlayerDeal",
-      VN = 36e5,
-      uN = [4, 12, 20, 20, 30];
-    const KN = 12 * VN;
+    var us = Gs(67);
+    const ns = "newPlayerDeal",
+      cs = 36e5,
+      Es = [4, 12, 20, 20, 30];
+    const Ks = 12 * cs;
 
-    function HN(NN) {
-      return NN - KN
+    function bs(ss) {
+      return ss - Ks
     }
 
-    function FN(NN, nN, eN) {
-      const tN = HN(eN);
-      return nN >= tN && nN < eN && (null === NN.lastShownAt || NN.lastShownAt < tN)
+    function os(ss, ws, Gs) {
+      const us = bs(Gs);
+      return ws >= us && ws < Gs && (null === ss.lastShownAt || ss.lastShownAt < us)
     }
 
-    function fN(NN, nN) {
+    function Zs(ss, ws) {
       const {
-        arrival: eN,
-        now: tN,
-        endsAt: ON,
-        playedOnDevice: KN
-      } = nN;
-      return !(tN >= ON || !KN) && (!(!FN(NN, tN, ON) && 0 !== NN.shownCount && null !== NN.lastShownAt) || "open" === eN && tN - NN.lastShownAt >= (HN = NN.shownCount, uN[Math.min(Math.max(HN, 1), uN.length) - 1] * VN));
-      var HN
+        arrival: Gs,
+        now: us,
+        endsAt: ns,
+        playedOnDevice: Ks
+      } = ws;
+      return !(us >= ns || !Ks) && (!(!os(ss, us, ns) && 0 !== ss.shownCount && null !== ss.lastShownAt) || "open" === Gs && us - ss.lastShownAt >= (bs = ss.shownCount, Es[Math.min(Math.max(bs, 1), Es.length) - 1] * cs));
+      var bs
     }
-    var rN = eN(435),
-      dN = eN(1842),
-      LN = eN(21),
-      BN = eN(2534),
-      jN = eN(4422),
-      TN = eN(4428),
-      hN = eN(2459),
-      RN = eN(1448),
-      XN = eN(1375);
-    var YN = eN(1666),
-      gN = eN(40),
-      JN = eN(1079),
-      iN = eN(4234),
-      wN = eN(1670),
-      ZN = eN(4238),
-      bN = eN(2987),
-      GN = eN(1373),
-      sN = eN(6232),
-      cN = eN(4295),
-      oN = eN(4297),
-      yN = eN(1441),
-      CN = eN(1797),
-      MN = eN(4679),
-      DN = eN(37506),
-      pN = eN(4305),
-      vN = eN(37514),
-      IN = eN(1521);
+    var Us = Gs(405),
+      Ps = Gs(1781),
+      xs = Gs(22),
+      qs = Gs(2399),
+      ks = Gs(4315),
+      Qs = Gs(4318),
+      Ms = Gs(2331),
+      ls = Gs(1396),
+      Cs = Gs(1315);
+    var ms = Gs(1618),
+      gs = Gs(41),
+      rs = Gs(1005),
+      Ds = Gs(4131),
+      ys = Gs(1622),
+      Fs = Gs(4139),
+      zs = Gs(2847),
+      Os = Gs(1311),
+      Is = Gs(6066),
+      es = Gs(4191),
+      Bs = Gs(4198),
+      Hs = Gs(1389),
+      Ts = Gs(1733),
+      hs = Gs(4532),
+      Ss = Gs(37416),
+      ts = Gs(4204),
+      Rs = Gs(37431),
+      Ws = Gs(1481);
 
-    function SN(NN) {
+    function Vs(ss) {
       let {
-        shownView: nN,
-        close: eN,
-        shownAt: ON
-      } = NN;
+        shownView: ws,
+        close: Gs,
+        shownAt: ns
+      } = ss;
       const {
-        t: VN
-      } = (0, yN.D)(), uN = (0, cN.S)(), {
-        purchaseUnderWay: KN,
-        notice: HN,
-        needsLogin: FN,
-        buyPack: fN
-      } = (0, vN.e)("popup", (() => {
-        eN(!1)
-      })), rN = null === uN;
-      (0, tN.useEffect)((() => {
-        rN && eN(!1)
-      }), [rN, eN]);
-      const dN = null !== uN && void 0 !== uN ? uN : nN;
-      (0, tN.useLayoutEffect)((() => {
-        ON.current = performance.now()
-      }), [ON]);
-      const LN = NN => {
-        (0, pN.h)(ON.current, performance.now()) || NN()
+        t: cs
+      } = (0, Hs.B)(), Es = (0, es.V)(), {
+        purchaseUnderWay: Ks,
+        notice: bs,
+        needsLogin: os,
+        buyPack: Zs
+      } = (0, Rs.e)("popup", (() => {
+        Gs(!1)
+      })), Us = null === Es;
+      (0, us.useEffect)((() => {
+        Us && Gs(!1)
+      }), [Us, Gs]);
+      const Ps = null !== Es && void 0 !== Es ? Es : ws;
+      (0, us.useLayoutEffect)((() => {
+        ns.current = performance.now()
+      }), [ns]);
+      const xs = ss => {
+        (0, ts.j)(ns.current, performance.now()) || ss()
       };
-      return (0, IN.jsxs)("div", {
+      return (0, Ws.jsxs)("div", {
         className: "NewPlayerDealPopup",
-        children: [(0, IN.jsx)("div", {
+        children: [(0, Ws.jsx)("div", {
           className: "NewPlayerDealPopupTitle",
-          children: VN("newPlayerDeal:title")
-        }), (0, IN.jsx)("div", {
+          children: cs("newPlayerDeal:title")
+        }), (0, Ws.jsx)("div", {
           className: "NewPlayerDealPopupSub",
-          children: VN("newPlayerDeal:samePrice")
-        }), (0, IN.jsx)(DN.d, {
+          children: cs("newPlayerDeal:samePrice")
+        }), (0, Ws.jsx)(Ss.e, {
           className: "NewPlayerDealClockBig",
-          endsAt: dN.endsAt,
-          children: (0, IN.jsx)("span", {
+          endsAt: Ps.endsAt,
+          children: (0, Ws.jsx)("span", {
             className: "NewPlayerDealClockLimit",
-            children: VN("newPlayerDeal:limit")
+            children: cs("newPlayerDeal:limit")
           })
-        }), (0, IN.jsx)(DN.g, {
-          view: dN,
-          needsLogin: FN,
-          busy: KN,
+        }), (0, Ws.jsx)(Ss.h, {
+          view: Ps,
+          needsLogin: os,
+          busy: Ks,
           highlight: null,
           lit: !0,
           limitBelow: !1,
-          onBuy: NN => {
-            LN((() => {
-              fN(dN, NN)
+          onBuy: ss => {
+            xs((() => {
+              Zs(Ps, ss)
             }))
           }
-        }), (0, IN.jsx)(MN.h, {
-          notice: HN,
+        }), (0, Ws.jsx)(hs.f, {
+          notice: bs,
           className: "SmallTextBold NewPlayerDealNotice"
-        }), (0, IN.jsx)(CN.h, {
+        }), (0, Ws.jsx)(Ts.k, {
           className: "NewPlayerDealNoThanks",
           padDestructive: !0,
           onClick: () => {
-            LN((() => {
-              eN(!0)
+            xs((() => {
+              Gs(!0)
             }))
           },
-          children: VN("newPlayerDeal:noThanks")
+          children: cs("newPlayerDeal:noThanks")
         })]
       })
     }
 
-    function kN(NN) {
+    function Ls(ss) {
       let {
-        arm: nN,
-        children: eN
-      } = NN;
-      return (0, tN.useEffect)((() => {
-        (0, cN.J)(!0)
-      }), []), (0, cN.W)(nN, "popup"), eN
+        arm: ws,
+        children: Gs
+      } = ss;
+      return (0, us.useEffect)((() => {
+        (0, es.K)(!0)
+      }), []), (0, es.X)(ws, "popup"), Gs
     }
 
-    function UN(NN) {
-      let nN = null;
-      const eN = {
+    function ps(ss) {
+      let ws = null;
+      const Gs = {
         current: 1 / 0
       };
-      let tN = () => {};
-      YN.NotificationProvider.showCustomPopup({
-        body: ON => (tN = ON, (0, IN.jsx)(kN, {
-          arm: NN.arm,
-          children: (0, IN.jsx)(SN, {
-            shownView: NN,
-            close: NN => {
-              nN ??= NN, ON()
+      let us = () => {};
+      ms.NotificationProvider.showCustomPopup({
+        body: ns => (us = ns, (0, Ws.jsx)(Ls, {
+          arm: ss.arm,
+          children: (0, Ws.jsx)(Vs, {
+            shownView: ss,
+            close: ss => {
+              ws ??= ss, ns()
             },
-            shownAt: eN
+            shownAt: Gs
           })
         })),
         middleScreenPopupContainerClassName: "NewPlayerDealPopupContainer",
         middleScreenPopupClassName: "NewPlayerDealPopupPanel",
         dismiss: () => {
-          (0, pN.h)(eN.current, performance.now()) || tN()
+          (0, ts.j)(Gs.current, performance.now()) || us()
         },
         unlockPointerKey: "NewPlayerDealPopup"
-      }).getResult().then((eN => {
-        (0, cN.J)(!1), !1 !== nN && "notificationTornDown" !== eN && (0, cN.D)("new_player_deal.close", (0, pN.d)(NN.arm, "popup"))
+      }).getResult().then((Gs => {
+        (0, es.K)(!1), !1 !== ws && "notificationTornDown" !== Gs && (0, es.F)("new_player_deal.close", (0, ts.c)(ss.arm, "popup"))
       }))
     }
-    const QN = 2500,
-      lN = 6e4;
-    const xN = 500,
-      aN = 6e4;
+    const vs = 2500,
+      Ys = 6e4;
+    const as = 500,
+      fs = 6e4;
 
-    function PN(NN) {
-      const nN = Date.now() + aN;
-      return new Promise((eN => {
-        const tN = () => {
-          NN() ? (0, ZN.c)() || YN.NotificationProvider.hasPopup() || (0, wN.k)() || (0, cN.o)() || null !== LN.d.get("openEverythingMenuName") ? Date.now() > nN ? eN(!1) : setTimeout(tN, xN) : eN(!0) : eN(!1)
+    function Ns(ss) {
+      const ws = Date.now() + fs;
+      return new Promise((Gs => {
+        const us = () => {
+          ss() ? (0, Fs.f)() || ms.NotificationProvider.hasPopup() || (0, ys.i)() || (0, es.u)() || null !== xs.e.get("openEverythingMenuName") ? Date.now() > ws ? Gs(!1) : setTimeout(us, as) : Gs(!0) : Gs(!1)
         };
-        tN()
+        us()
       }))
     }
-    const EN = "newPlayerDealPointerDeferred_";
-    let mN = !1,
-      WN = null;
+    const Xs = "newPlayerDealPointerDeferred_";
+    let As = !1,
+      ds = null;
 
-    function zN(NN, nN) {
-      var eN;
-      return (null === (eN = WN) || void 0 === eN ? void 0 : eN.accountId) === nN && WN.shownCount === NN.shownCount
+    function is(ss, ws) {
+      var Gs;
+      return (null === (Gs = ds) || void 0 === Gs ? void 0 : Gs.accountId) === ws && ds.shownCount === ss.shownCount
     }
 
-    function qN(NN, nN, eN) {
-      return !!zN(nN, eN) && (WN = null, (0, cN.v)(eN), UN(NN), !0)
+    function sw(ss, ws, Gs) {
+      return !!is(ws, Gs) && (ds = null, (0, es.B)(Gs), ps(ss), !0)
     }
-    async function AN(NN, nN, eN, tN) {
-      if (mN) return !1;
-      let ON;
-      mN = !0;
+    async function ww(ss, ws, Gs, us) {
+      if (As) return !1;
+      let ns;
+      As = !0;
       try {
-        ON = await async function(NN) {
+        ns = await async function(ss) {
           const {
-            newPlayerDeal: nN,
-            counted: eN
-          } = await (0, XN.postJsonWithMetricsCookiesAndJsonResponse)(`${RN.clientSideServerUrls.indexUrl}/index/new-player-deal/shown`, {
-            shownCount: NN
+            newPlayerDeal: ws,
+            counted: Gs
+          } = await (0, Cs.postJsonWithMetricsCookiesAndJsonResponse)(`${ls.clientSideServerUrls.indexUrl}/index/new-player-deal/shown`, {
+            shownCount: ss
           }, {
             retries: 1
           });
           return {
-            newPlayerDeal: nN,
-            counted: !0 === eN
+            newPlayerDeal: ws,
+            counted: !0 === Gs
           }
-        }(nN.shownCount)
-      } catch (VN) {
-        return console.error("New player deal: counting a showing of its popup failed", VN), !1
+        }(ws.shownCount)
+      } catch (cs) {
+        return console.error("New player deal: counting a showing of its popup failed", cs), !1
       } finally {
-        mN = !1
+        As = !1
       }
-      return (0, cN.M)(eN, ON.newPlayerDeal), ON.counted && null !== ON.newPlayerDeal && (WN = {
-        accountId: tN,
-        shownCount: ON.newPlayerDeal.shownCount
-      }, "landingPage" === LN.d.get("gameState") && qN(NN, ON.newPlayerDeal, tN)), !0
+      return (0, es.O)(Gs, ns.newPlayerDeal), ns.counted && null !== ns.newPlayerDeal && (ds = {
+        accountId: us,
+        shownCount: ns.newPlayerDeal.shownCount
+      }, "landingPage" === xs.e.get("gameState") && sw(ss, ns.newPlayerDeal, us)), !0
     }
-    let Nn = null;
+    let Gw = null;
 
-    function nn(NN, nN, eN, ON, VN) {
-      var uN;
+    function uw(ss, ws, Gs, ns, cs) {
+      var Es;
       const {
-        gameState: KN
-      } = (0, LN.s)(["gameState"]), dN = "landingPage" === KN, {
-        pointing: BN
-      } = (0, iN.i)(), jN = (0, tN.useRef)(BN);
-      jN.current = BN;
-      const TN = (0, tN.useRef)(NN);
-      TN.current = NN;
-      const RN = (0, tN.useRef)(nN);
-      RN.current = nN;
-      const XN = (0, tN.useRef)(eN);
-      XN.current = eN;
-      const [YN, wN] = (0, tN.useState)(null), ZN = (0, tN.useRef)(0), bN = (0, tN.useRef)(0), GN = (0, tN.useRef)(!1), sN = (0, tN.useCallback)((NN => {
-        "open" === function(NN) {
-          const nN = NN ? (0, JN.getVisitSessionId)() : (0, JN.peekVisitSessionId)(),
-            eN = null !== nN && nN === Nn ? "return" : "open";
-          return Nn = nN, eN
-        }(NN) && (GN.current = !0), ZN.current++, wN({
-          seq: ZN.current,
-          kind: GN.current ? "open" : "return"
+        gameState: Ks
+      } = (0, xs.t)(["gameState"]), Ps = "landingPage" === Ks, {
+        pointing: qs
+      } = (0, Ds.f)(), ks = (0, us.useRef)(qs);
+      ks.current = qs;
+      const Qs = (0, us.useRef)(ss);
+      Qs.current = ss;
+      const ls = (0, us.useRef)(ws);
+      ls.current = ws;
+      const Cs = (0, us.useRef)(Gs);
+      Cs.current = Gs;
+      const [ms, ys] = (0, us.useState)(null), Fs = (0, us.useRef)(0), zs = (0, us.useRef)(0), Os = (0, us.useRef)(!1), Is = (0, us.useCallback)((ss => {
+        "open" === function(ss) {
+          const ws = ss ? (0, rs.getVisitSessionId)() : (0, rs.peekVisitSessionId)(),
+            Gs = null !== ws && ws === Gw ? "return" : "open";
+          return Gw = ws, Gs
+        }(ss) && (Os.current = !0), Fs.current++, ys({
+          seq: Fs.current,
+          kind: Os.current ? "open" : "return"
         })
       }), []);
-      (0, tN.useEffect)((() => {
-        if (!dN) return void wN(null);
-        sN(!0);
-        const NN = () => {
-          "visible" === document.visibilityState && sN(!0)
+      (0, us.useEffect)((() => {
+        if (!Ps) return void ys(null);
+        Is(!0);
+        const ss = () => {
+          "visible" === document.visibilityState && Is(!0)
         };
-        return document.addEventListener("visibilitychange", NN), () => {
-          document.removeEventListener("visibilitychange", NN)
+        return document.addEventListener("visibilitychange", ss), () => {
+          document.removeEventListener("visibilitychange", ss)
         }
-      }), [dN, sN]);
-      const cN = null !== (uN = null === NN || void 0 === NN ? void 0 : NN.endsAt) && void 0 !== uN ? uN : null;
-      (0, tN.useEffect)((() => {
-        if (!dN || null === cN) return;
-        const NN = HN(cN) - Date.now();
-        if (NN <= 0 || NN > hN.d) return;
-        const nN = setTimeout((() => {
-          sN(!1)
-        }), NN);
+      }), [Ps, Is]);
+      const es = null !== (Es = null === ss || void 0 === ss ? void 0 : ss.endsAt) && void 0 !== Es ? Es : null;
+      (0, us.useEffect)((() => {
+        if (!Ps || null === es) return;
+        const ss = bs(es) - Date.now();
+        if (ss <= 0 || ss > Ms.c) return;
+        const ws = setTimeout((() => {
+          Is(!1)
+        }), ss);
         return () => {
-          clearTimeout(nN)
+          clearTimeout(ws)
         }
-      }), [dN, cN, sN]);
-      const oN = null !== NN && null !== ON && null === VN;
-      (0, tN.useEffect)((() => {
-        if (null === YN || !oN || bN.current >= YN.seq) return;
-        const NN = () => ZN.current === YN.seq && "landingPage" === LN.d.get("gameState"),
-          nN = setTimeout((() => {
-            const nN = TN.current,
-              eN = RN.current;
-            if (null === nN || null === eN || !NN()) return;
-            bN.current = YN.seq;
-            const tN = Date.now(),
-              VN = zN(eN, ON);
-            if (!(VN || fN(eN, {
-                arrival: YN.kind,
-                now: tN,
-                endsAt: nN.endsAt,
-                playedOnDevice: gN.h.getItem(rN.Rb) > 0
-              }))) return void(GN.current = !1);
-            const uN = FN(eN, tN, nN.endsAt);
-            PN(NN).then((async NN => {
-              const nN = TN.current;
-              NN && null !== nN && RN.current === eN && (!jN.current || uN || function(NN, nN) {
-                return gN.h.getItem(EN + NN) === nN
-              }(ON, eN.shownCount) ? VN ? qN(nN, eN, ON) && (GN.current = !1) : await AN(nN, eN, XN.current, ON) && (GN.current = !1) : function(NN, nN) {
-                gN.h.setItem(EN + NN, nN)
-              }(ON, eN.shownCount))
+      }), [Ps, es, Is]);
+      const Bs = null !== ss && null !== ns && null === cs;
+      (0, us.useEffect)((() => {
+        if (null === ms || !Bs || zs.current >= ms.seq) return;
+        const ss = () => Fs.current === ms.seq && "landingPage" === xs.e.get("gameState"),
+          ws = setTimeout((() => {
+            const ws = Qs.current,
+              Gs = ls.current;
+            if (null === ws || null === Gs || !ss()) return;
+            zs.current = ms.seq;
+            const us = Date.now(),
+              cs = is(Gs, ns);
+            if (!(cs || Zs(Gs, {
+                arrival: ms.kind,
+                now: us,
+                endsAt: ws.endsAt,
+                playedOnDevice: gs.f.getItem(Us.Hb) > 0
+              }))) return void(Os.current = !1);
+            const Es = os(Gs, us, ws.endsAt);
+            Ns(ss).then((async ss => {
+              const ws = Qs.current;
+              ss && null !== ws && ls.current === Gs && (!ks.current || Es || function(ss, ws) {
+                return gs.f.getItem(Xs + ss) === ws
+              }(ns, Gs.shownCount) ? cs ? sw(ws, Gs, ns) && (Os.current = !1) : await ww(ws, Gs, Cs.current, ns) && (Os.current = !1) : function(ss, ws) {
+                gs.f.setItem(Xs + ss, ws)
+              }(ns, Gs.shownCount))
             }))
-          }), QN);
+          }), vs);
         return () => {
-          clearTimeout(nN)
+          clearTimeout(ws)
         }
-      }), [YN, oN, ON])
+      }), [ms, Bs, ns])
     }
 
-    function en() {
+    function nw() {
       const {
-        userContext: NN
-      } = (0, GN.b)(), nN = (0, BN.usePurchasesAllowed)(), [eN, VN] = (0, tN.useState)(oN.l);
-      (0, tN.useEffect)((() => (VN((0, oN.l)()), (0, oN.o)(VN))), []);
-      const uN = (0, cN.d)(NN);
-      ! function(NN, nN, eN) {
-        const [VN, uN] = (0, tN.useState)(0);
-        (0, tN.useEffect)((() => {
-          if (!nN || null === NN) return;
-          if (null !== eN) return void(0, cN.G)(NN, (0, oN.g)());
-          if (null !== (0, cN.i)(NN)) return;
-          let tN, VN = !1;
-          return (0, TN.getBillingClient)().getOfferings(ON).then((nN => {
+        userContext: ss
+      } = (0, Os.d)(), ws = (0, qs.usePurchasesAllowed)(), [Gs, cs] = (0, us.useState)(Bs.j);
+      (0, us.useEffect)((() => (cs((0, Bs.j)()), (0, Bs.k)(cs))), []);
+      const Es = (0, es.c)(ss);
+      ! function(ss, ws, Gs) {
+        const [cs, Es] = (0, us.useState)(0);
+        (0, us.useEffect)((() => {
+          if (!ws || null === ss) return;
+          if (null !== Gs) return void(0, es.J)(ss, (0, Bs.e)());
+          if (null !== (0, es.h)(ss)) return;
+          let us, cs = !1;
+          return (0, Qs.getBillingClient)().getOfferings(ns).then((ws => {
             let {
-              offering: eN
-            } = nN;
-            (0, cN.G)(NN, null === eN ? [] : eN.packages.filter(jN.isPricedPackage))
-          }), (NN => {
-            console.error("New player deal: loading its prices failed", NN), VN || (tN = setTimeout((() => {
-              uN((NN => NN + 1))
-            }), lN))
+              offering: Gs
+            } = ws;
+            (0, es.J)(ss, null === Gs ? [] : Gs.packages.filter(ks.isPricedPackage))
+          }), (ss => {
+            console.error("New player deal: loading its prices failed", ss), cs || (us = setTimeout((() => {
+              Es((ss => ss + 1))
+            }), Ys))
           })), () => {
-            VN = !0, clearTimeout(tN)
+            cs = !0, clearTimeout(us)
           }
-        }), [NN, nN, eN, VN])
-      }(uN, null !== (0, cN.k)(NN) && (nN || null !== eN), eN);
-      const KN = (0, cN.S)();
-      return nn(KN, (0, cN.k)(NN), NN, uN, eN),
+        }), [ss, ws, Gs, cs])
+      }(Es, null !== (0, es.l)(ss) && (ws || null !== Gs), Gs);
+      const Ks = (0, es.V)();
+      return uw(Ks, (0, es.l)(ss), ss, Es, Gs),
         function() {
           const {
-            userContext: NN
-          } = (0, GN.b)(), {
-            gameState: nN
-          } = (0, LN.s)(["gameState"]);
-          (0, tN.useEffect)((() => {
-            if ("landingPage" !== nN || !NN.isLoggedIn()) return;
-            const eN = (0, cN.h)(NN),
-              tN = (0, bN.A)((NN => eN.includes(NN.item)));
-            null !== tN && ((0, dN.reportAnalyticsClick)({
+            userContext: ss
+          } = (0, Os.d)(), {
+            gameState: ws
+          } = (0, xs.t)(["gameState"]);
+          (0, us.useEffect)((() => {
+            if ("landingPage" !== ws || !ss.isLoggedIn()) return;
+            const Gs = (0, es.d)(ss),
+              us = (0, zs.z)((ss => Gs.includes(ss.item)));
+            null !== us && ((0, Ps.reportAnalyticsClick)({
               id: "store.login_resume",
-              value: tN.item
-            }), (0, bN.m)({
+              value: us.item
+            }), (0, zs.n)({
               mode: "self",
               source: "loginResume",
-              highlight: tN.item
+              highlight: us.item
             }))
-          }), [NN, nN])
+          }), [ss, ws])
         }(),
-        function(NN, nN, eN) {
-          const ON = (0, tN.useRef)(null);
-          (0, tN.useEffect)((() => {
-            if (null === eN || null === NN || null === nN || ON.current === eN) return;
-            ON.current = eN;
-            const tN = NN.packs[0].pack;
-            switch (eN.show) {
+        function(ss, ws, Gs) {
+          const ns = (0, us.useRef)(null);
+          (0, us.useEffect)((() => {
+            if (null === Gs || null === ss || null === ws || ns.current === Gs) return;
+            ns.current = Gs;
+            const us = ss.packs[0].pack;
+            switch (Gs.show) {
               case "popup":
-                (0, cN.v)(nN), UN(NN);
+                (0, es.B)(ws), ps(ss);
                 break;
               case "store":
-                (0, bN.m)({
+                (0, zs.n)({
                   mode: "self",
                   source: "newPlayerDeal"
                 });
                 break;
               case "resume":
-                (0, bN.m)({
+                (0, zs.n)({
                   mode: "self",
                   source: "loginResume",
-                  highlight: tN.packageId
+                  highlight: us.packageId
                 });
                 break;
               case "bought":
-                (0, bN.m)({
+                (0, zs.n)({
                   mode: "self",
                   source: "newPlayerDeal"
-                }), (0, cN.s)(nN), (0, vN.c)(tN.gems);
+                }), (0, es.y)(ws), (0, Rs.b)(us.gems);
                 break;
               case "gift":
-                (0, bN.m)({
+                (0, zs.n)({
                   mode: "gift",
                   source: "newPlayerDeal",
                   giftRecipientName: "Friend"
                 });
                 break;
               case "notNew":
-                (0, sN.e)()
+                (0, Is.h)()
             }
-          }), [eN, NN, nN])
-        }(KN, uN, eN), null
+          }), [Gs, ss, ws])
+        }(Ks, Es, Gs), null
     }
   },
-  37506: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => BN,
-      g: () => TN
+  37416: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => qs,
+      h: () => Qs
     });
-    eN(37508);
-    var tN = eN(77),
-      ON = eN(1354),
-      VN = eN.n(ON),
-      uN = eN(1441),
-      KN = eN(1797),
-      HN = eN(4321),
-      FN = eN(1709),
-      fN = eN(3964),
-      rN = eN(4660),
-      dN = eN(2992),
-      LN = eN(1521);
+    Gs(37422);
+    var us = Gs(67),
+      ns = Gs(1294),
+      cs = Gs.n(ns),
+      Es = Gs(1389),
+      Ks = Gs(1733),
+      bs = Gs(4216),
+      os = Gs(1656),
+      Zs = Gs(3850),
+      Us = Gs(4513),
+      Ps = Gs(2850),
+      xs = Gs(1481);
 
-    function BN(NN) {
+    function qs(ss) {
       let {
-        endsAt: nN,
-        className: eN,
-        children: tN
-      } = NN;
-      return (0, LN.jsxs)("span", {
-        className: VN()("NewPlayerDealClock", eN),
-        children: [(0, LN.jsx)(FN.d, {
+        endsAt: ws,
+        className: Gs,
+        children: us
+      } = ss;
+      return (0, xs.jsxs)("span", {
+        className: cs()("NewPlayerDealClock", Gs),
+        children: [(0, xs.jsx)(os.e, {
           name: "hourglass"
-        }), (0, LN.jsx)(HN.d, {
-          toTime: nN
-        }), tN]
+        }), (0, xs.jsx)(bs.f, {
+          toTime: ws
+        }), us]
       })
     }
 
-    function jN(NN) {
+    function ks(ss) {
       let {
-        offered: nN,
-        needsLogin: eN,
-        busy: tN,
-        highlight: ON,
-        lit: HN,
-        onBuy: FN
-      } = NN;
+        offered: ws,
+        needsLogin: Gs,
+        busy: us,
+        highlight: ns,
+        lit: bs,
+        onBuy: os
+      } = ss;
       const {
-        t: BN
-      } = (0, uN.D)(), {
-        pack: jN
-      } = nN, TN = (0, rN.f)(nN.package);
-      return (0, LN.jsxs)("div", {
-        className: VN()("NewPlayerDealPack", {
-          NewPlayerDealPackHighlight: ON
+        t: qs
+      } = (0, Es.B)(), {
+        pack: ks
+      } = ws, Qs = (0, Us.d)(ws.package);
+      return (0, xs.jsxs)("div", {
+        className: cs()("NewPlayerDealPack", {
+          NewPlayerDealPackHighlight: ns
         }),
-        children: [(0, LN.jsxs)("div", {
+        children: [(0, xs.jsxs)("div", {
           className: "NewPlayerDealPackArt",
-          children: [HN && (0, LN.jsxs)("span", {
+          children: [bs && (0, xs.jsxs)("span", {
             className: "NewPlayerDealPackLight",
             "aria-hidden": !0,
-            children: [(0, LN.jsx)("span", {
+            children: [(0, xs.jsx)("span", {
               className: "NewPlayerDealPackRays"
-            }), (0, LN.jsx)("i", {
+            }), (0, xs.jsx)("i", {
               className: "NewPlayerDealPackSparkle"
-            }), (0, LN.jsx)("i", {
+            }), (0, xs.jsx)("i", {
               className: "NewPlayerDealPackSparkle"
-            }), (0, LN.jsx)("i", {
+            }), (0, xs.jsx)("i", {
               className: "NewPlayerDealPackSparkle"
             })]
-          }), (0, LN.jsx)("img", {
-            src: dN.e[nN.tier],
+          }), (0, xs.jsx)("img", {
+            src: Ps.c[ws.tier],
             alt: "",
             draggable: !1
-          }), (0, LN.jsx)("span", {
+          }), (0, xs.jsx)("span", {
             className: "NewPlayerDealTag",
-            children: BN("newPlayerDeal:tag")
+            children: qs("newPlayerDeal:tag")
           })]
-        }), (0, LN.jsxs)("div", {
+        }), (0, xs.jsxs)("div", {
           className: "NewPlayerDealPackText",
-          children: [(0, LN.jsx)(fN.e, {
+          children: [(0, xs.jsx)(Zs.d, {
             className: "NewPlayerDealPackAmount",
-            amount: jN.gems
-          }), (0, LN.jsx)("span", {
+            amount: ks.gems
+          }), (0, xs.jsx)("span", {
             className: "NewPlayerDealSplit",
-            children: BN("newPlayerDeal:split", {
-              usual: jN.usualGems.toLocaleString(),
-              bonus: (jN.gems - jN.usualGems).toLocaleString()
+            children: qs("newPlayerDeal:split", {
+              usual: ks.usualGems.toLocaleString(),
+              bonus: (ks.gems - ks.usualGems).toLocaleString()
             })
           })]
-        }), (0, LN.jsx)(KN.m, {
+        }), (0, xs.jsx)(Ks.q, {
           className: "NewPlayerDealBuy",
-          loading: tN,
-          onClick: FN,
-          ariaLabel: BN("newPlayerDeal:buyLabel", {
-            amount: jN.gems.toLocaleString(),
-            price: TN
+          loading: us,
+          onClick: os,
+          ariaLabel: qs("newPlayerDeal:buyLabel", {
+            amount: ks.gems.toLocaleString(),
+            price: Qs
           }),
-          children: BN(eN ? "newPlayerDeal:logInToBuy" : "newPlayerDeal:buy", {
-            price: TN
+          children: qs(Gs ? "newPlayerDeal:logInToBuy" : "newPlayerDeal:buy", {
+            price: Qs
           })
         })]
       })
     }
 
-    function TN(NN) {
+    function Qs(ss) {
       let {
-        view: nN,
-        needsLogin: eN,
-        busy: ON,
-        highlight: KN,
-        lit: HN = !1,
-        limitBelow: FN = !0,
-        onBuy: fN
-      } = NN;
+        view: ws,
+        needsLogin: Gs,
+        busy: ns,
+        highlight: Ks,
+        lit: bs = !1,
+        limitBelow: os = !0,
+        onBuy: Zs
+      } = ss;
       const {
-        t: rN
-      } = (0, uN.D)();
-      return (0, LN.jsxs)("div", {
-        className: VN()("NewPlayerDealPacks", nN.packs.length > 1 ? "NewPlayerDealPacksTwo" : "NewPlayerDealPacksOne"),
-        children: [nN.packs.map(((NN, nN) => (0, LN.jsxs)(tN.Fragment, {
-          children: [nN > 0 && (0, LN.jsx)("div", {
+        t: Us
+      } = (0, Es.B)();
+      return (0, xs.jsxs)("div", {
+        className: cs()("NewPlayerDealPacks", ws.packs.length > 1 ? "NewPlayerDealPacksTwo" : "NewPlayerDealPacksOne"),
+        children: [ws.packs.map(((ss, ws) => (0, xs.jsxs)(us.Fragment, {
+          children: [ws > 0 && (0, xs.jsx)("div", {
             className: "NewPlayerDealDivider",
             "aria-hidden": !0,
-            children: (0, LN.jsx)("i", {})
-          }), (0, LN.jsx)(jN, {
-            offered: NN,
-            needsLogin: eN,
-            busy: ON,
-            highlight: KN === NN.pack.packageId,
-            lit: HN,
+            children: (0, xs.jsx)("i", {})
+          }), (0, xs.jsx)(ks, {
+            offered: ss,
+            needsLogin: Gs,
+            busy: ns,
+            highlight: Ks === ss.pack.packageId,
+            lit: bs,
             onBuy: () => {
-              fN(NN)
+              Zs(ss)
             }
           })]
-        }, NN.pack.packageId))), FN && (0, LN.jsx)("div", {
+        }, ss.pack.packageId))), os && (0, xs.jsx)("div", {
           className: "NewPlayerDealUnder",
-          children: (0, LN.jsx)("span", {
+          children: (0, xs.jsx)("span", {
             className: "NewPlayerDealLimit",
-            children: rN("newPlayerDeal:limit")
+            children: Us("newPlayerDeal:limit")
           })
         })]
       })
     }
   },
-  37514: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => JN,
-      e: () => wN
+  37431: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => rs,
+      e: () => ys
     });
-    eN(37508);
-    var tN = eN(4415),
-      ON = eN(1842),
-      VN = eN(4403),
-      uN = eN(4450),
-      KN = eN(4484),
-      HN = eN(4428),
-      FN = eN(1441),
-      fN = eN(1666),
-      rN = eN(1373),
-      dN = eN(1797),
-      LN = eN(1709),
-      BN = eN(3964),
-      jN = eN(4334),
-      TN = eN(4295),
-      hN = eN(4297),
-      RN = eN(4305),
-      XN = eN(1521);
-    const YN = new KN.e(HN.getBillingClient, HN.addPurchaseRecordListener);
+    Gs(37422);
+    var us = Gs(4306),
+      ns = Gs(1781),
+      cs = Gs(4295),
+      Es = Gs(4335),
+      Ks = Gs(4364),
+      bs = Gs(4318),
+      os = Gs(1389),
+      Zs = Gs(1618),
+      Us = Gs(1311),
+      Ps = Gs(1733),
+      xs = Gs(1656),
+      qs = Gs(3850),
+      ks = Gs(4230),
+      Qs = Gs(4191),
+      Ms = Gs(4198),
+      ls = Gs(4204),
+      Cs = Gs(1481);
+    const ms = new Ks.c(bs.getBillingClient, bs.addPurchaseRecordListener);
 
-    function gN(NN, nN) {
-      null !== NN && (0, TN.n)(NN) || ((0, ON.reportAnalyticsClick)({
+    function gs(ss, ws) {
+      null !== ss && (0, Qs.q)(ss) || ((0, ns.reportAnalyticsClick)({
         id: "store.purchase_done",
-        value: `self:${nN.pack.packageId}`
-      }), null !== NN && (0, TN.s)(NN), JN(nN.pack.gems))
+        value: `self:${ws.pack.packageId}`
+      }), null !== ss && (0, Qs.y)(ss), rs(ws.pack.gems))
     }
 
-    function JN(NN) {
-      fN.NotificationProvider.showCustomPopup({
-        body: nN => (0, XN.jsx)(iN, {
-          gems: NN,
-          close: nN
+    function rs(ss) {
+      Zs.NotificationProvider.showCustomPopup({
+        body: ws => (0, Cs.jsx)(Ds, {
+          gems: ss,
+          close: ws
         }),
         middleScreenPopupClassName: "NewPlayerDealAddedPopup",
         disableExitButton: !0
       })
     }
 
-    function iN(NN) {
+    function Ds(ss) {
       let {
-        gems: nN,
-        close: eN
-      } = NN;
+        gems: ws,
+        close: Gs
+      } = ss;
       const {
-        t: tN
-      } = (0, FN.D)();
-      return (0, XN.jsxs)("div", {
+        t: us
+      } = (0, os.B)();
+      return (0, Cs.jsxs)("div", {
         className: "NewPlayerDealAdded",
-        children: [(0, XN.jsxs)("div", {
+        children: [(0, Cs.jsxs)("div", {
           className: "NewPlayerDealAddedHead",
-          children: [(0, XN.jsx)(LN.d, {
+          children: [(0, Cs.jsx)(xs.e, {
             name: "circle-check"
-          }), (0, XN.jsx)(BN.e, {
-            amount: nN
-          }), (0, XN.jsx)("span", {
-            children: tN("newPlayerDeal:added")
+          }), (0, Cs.jsx)(qs.d, {
+            amount: ws
+          }), (0, Cs.jsx)("span", {
+            children: us("newPlayerDeal:added")
           })]
-        }), (0, XN.jsx)(dN.m, {
+        }), (0, Cs.jsx)(Ps.q, {
           className: "NewPlayerDealAddedOk",
-          onClick: eN,
-          children: tN("general:ok")
+          onClick: Gs,
+          children: us("general:ok")
         })]
       })
     }
 
-    function wN(NN) {
-      let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => {};
+    function ys(ss) {
+      let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => {};
       const {
-        userContext: eN
-      } = (0, rN.b)(), ON = (NN, eN) => {
-        nN(), (0, VN.c)(NN, eN, {
+        userContext: Gs
+      } = (0, Us.d)(), ns = (ss, Gs) => {
+        ws(), (0, cs.c)(ss, Gs, {
           newPlayerDeal: !0
         })
       }, {
-        purchaseUnderWay: KN,
-        notice: FN,
-        buy: fN
-      } = (0, uN.c)(ON), dN = (0, HN.usePageBillingEligible)(eN), LN = (0, hN.l)(), BN = null === LN ? !dN : LN.guest && !eN.isLoggedIn();
+        purchaseUnderWay: Ks,
+        notice: os,
+        buy: Zs
+      } = (0, Es.d)(ns), Ps = (0, bs.usePageBillingEligible)(Gs), xs = (0, Ms.j)(), qs = null === xs ? !Ps : xs.guest && !Gs.isLoggedIn();
       return {
-        purchaseUnderWay: KN,
-        notice: FN,
-        needsLogin: BN,
-        buyPack: function(nN, VN) {
-          (0, TN.D)("new_player_deal.buy", (0, RN.d)(nN.arm, NN, VN.pack.packageId)), null === LN ? fN(function(NN) {
+        purchaseUnderWay: Ks,
+        notice: os,
+        needsLogin: qs,
+        buyPack: function(ws, cs) {
+          (0, Qs.F)("new_player_deal.buy", (0, ls.c)(ws.arm, ss, cs.pack.packageId)), null === xs ? Zs(function(ss) {
             return {
-              sku: NN.pack.packageId,
-              tier: NN.tier,
-              amount: NN.pack.gems,
+              sku: ss.pack.packageId,
+              tier: ss.tier,
+              amount: ss.pack.gems,
               bonusPercent: 0,
-              package: NN.package
+              package: ss.package
             }
-          }(VN), null, "newPlayerDeal", {
+          }(cs), null, "newPlayerDeal", {
             followPending: !1
-          }).then((NN => {
-            ! function(NN, nN, eN) {
-              const ON = (0, TN.d)(nN);
-              switch (NN.kind) {
+          }).then((ss => {
+            ! function(ss, ws, Gs) {
+              const ns = (0, Qs.c)(ws);
+              switch (ss.kind) {
                 case "completed":
-                  gN(ON, eN);
+                  gs(ns, Gs);
                   break;
                 case "pending":
                 case "blocked":
-                  YN.followForPage(NN.intentId, (() => {
-                    jN.premiumCurrencyWalletStore.refresh(), gN(ON, eN)
+                  ms.followForPage(ss.intentId, (() => {
+                    ks.premiumCurrencyWalletStore.refresh(), gs(ns, Gs)
                   }));
                   break;
                 case "unknownPackage":
-                  (0, TN.M)(nN, null);
+                  (0, Qs.O)(ws, null);
                   break;
                 case "failed":
-                  NN.errorKey === tN.e.newPlayerDealUnavailable && (0, TN.M)(nN, null)
+                  ss.errorKey === us.c.newPlayerDealUnavailable && (0, Qs.O)(ws, null)
               }
-            }(NN, eN, VN)
-          })) : BN ? ON(VN.pack.packageId, null) : gN((0, TN.d)(eN), VN)
+            }(ss, Gs, cs)
+          })) : qs ? ns(cs.pack.packageId, null) : gs((0, Qs.c)(Gs), cs)
         }
       }
     }
   },
-  37508: () => {}
+  37422: () => {}
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

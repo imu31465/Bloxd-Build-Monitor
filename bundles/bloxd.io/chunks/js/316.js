@@ -1,34 +1,34 @@
 export const id = 316;
 export const ids = [316];
 export const modules = {
-  45813: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => uN,
-      h: () => fN,
-      j: () => FN
+  45530: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => Es,
+      e: () => Zs,
+      i: () => os
     });
-    var tN, ON = eN(41289),
-      VN = eN(41256);
-    ! function(NN) {
-      NN[NN.CW = 0] = "CW", NN[NN.CCW = 1] = "CCW"
-    }(tN || (tN = {}));
-    class uN {
-      static Interpolate(NN, nN, eN, tN, ON) {
-        if (0 === NN) return 0;
-        const VN = 1 - 3 * tN + 3 * nN,
-          uN = 3 * tN - 6 * nN,
-          KN = 3 * nN;
-        let HN = NN;
-        for (let FN = 0; FN < 5; FN++) {
-          const nN = HN * HN;
-          HN -= (VN * (nN * HN) + uN * nN + KN * HN - NN) * (1 / (3 * VN * nN + 2 * uN * HN + KN)), HN = Math.min(1, Math.max(0, HN))
+    var us, ns = Gs(41124),
+      cs = Gs(41092);
+    ! function(ss) {
+      ss[ss.CW = 0] = "CW", ss[ss.CCW = 1] = "CCW"
+    }(us || (us = {}));
+    class Es {
+      static Interpolate(ss, ws, Gs, us, ns) {
+        if (0 === ss) return 0;
+        const cs = 1 - 3 * us + 3 * ws,
+          Es = 3 * us - 6 * ws,
+          Ks = 3 * ws;
+        let bs = ss;
+        for (let os = 0; os < 5; os++) {
+          const ws = bs * bs;
+          bs -= (cs * (ws * bs) + Es * ws + Ks * bs - ss) * (1 / (3 * cs * ws + 2 * Es * bs + Ks)), bs = Math.min(1, Math.max(0, bs))
         }
-        return 3 * Math.pow(1 - HN, 2) * HN * eN + 3 * (1 - HN) * Math.pow(HN, 2) * ON + Math.pow(HN, 3)
+        return 3 * Math.pow(1 - bs, 2) * bs * Gs + 3 * (1 - bs) * Math.pow(bs, 2) * ns + Math.pow(bs, 3)
       }
     }
-    class KN {
-      constructor(NN) {
-        this._radians = NN, this._radians < 0 && (this._radians += 2 * Math.PI)
+    class Ks {
+      constructor(ss) {
+        this._radians = ss, this._radians < 0 && (this._radians += 2 * Math.PI)
       }
       degrees() {
         return 180 * this._radians / Math.PI
@@ -36,242 +36,242 @@ export const modules = {
       radians() {
         return this._radians
       }
-      static BetweenTwoPoints(NN, nN) {
-        const eN = nN.subtract(NN),
-          tN = Math.atan2(eN.y, eN.x);
-        return new KN(tN)
+      static BetweenTwoPoints(ss, ws) {
+        const Gs = ws.subtract(ss),
+          us = Math.atan2(Gs.y, Gs.x);
+        return new Ks(us)
       }
-      static BetweenTwoVectors(NN, nN) {
-        let eN = NN.lengthSquared() * nN.lengthSquared();
-        if (0 === eN) return new KN(Math.PI / 2);
-        eN = Math.sqrt(eN);
-        let tN = NN.dot(nN) / eN;
-        tN = (0, ON.Clamp)(tN, -1, 1);
-        const VN = Math.acos(tN);
-        return new KN(VN)
+      static BetweenTwoVectors(ss, ws) {
+        let Gs = ss.lengthSquared() * ws.lengthSquared();
+        if (0 === Gs) return new Ks(Math.PI / 2);
+        Gs = Math.sqrt(Gs);
+        let us = ss.dot(ws) / Gs;
+        us = (0, ns.Clamp)(us, -1, 1);
+        const cs = Math.acos(us);
+        return new Ks(cs)
       }
-      static FromRadians(NN) {
-        return new KN(NN)
+      static FromRadians(ss) {
+        return new Ks(ss)
       }
-      static FromDegrees(NN) {
-        return new KN(NN * Math.PI / 180)
-      }
-    }
-    class HN {
-      constructor(NN, nN, eN) {
-        this.startPoint = NN, this.midPoint = nN, this.endPoint = eN;
-        const tN = Math.pow(nN.x, 2) + Math.pow(nN.y, 2),
-          ON = (Math.pow(NN.x, 2) + Math.pow(NN.y, 2) - tN) / 2,
-          uN = (tN - Math.pow(eN.x, 2) - Math.pow(eN.y, 2)) / 2,
-          HN = (NN.x - nN.x) * (nN.y - eN.y) - (nN.x - eN.x) * (NN.y - nN.y);
-        this.centerPoint = new VN.p((ON * (nN.y - eN.y) - uN * (NN.y - nN.y)) / HN, ((NN.x - nN.x) * uN - (nN.x - eN.x) * ON) / HN), this.radius = this.centerPoint.subtract(this.startPoint).length(), this.startAngle = KN.BetweenTwoPoints(this.centerPoint, this.startPoint);
-        const FN = this.startAngle.degrees();
-        let fN = KN.BetweenTwoPoints(this.centerPoint, this.midPoint).degrees(),
-          rN = KN.BetweenTwoPoints(this.centerPoint, this.endPoint).degrees();
-        fN - FN > 180 && (fN -= 360), fN - FN < -180 && (fN += 360), rN - fN > 180 && (rN -= 360), rN - fN < -180 && (rN += 360), this.orientation = fN - FN < 0 ? 0 : 1, this.angle = KN.FromDegrees(0 === this.orientation ? FN - rN : rN - FN)
+      static FromDegrees(ss) {
+        return new Ks(ss * Math.PI / 180)
       }
     }
-    class FN {
-      constructor(NN, nN) {
-        this._points = new Array, this._length = 0, this.closed = !1, this._points.push(new VN.p(NN, nN))
+    class bs {
+      constructor(ss, ws, Gs) {
+        this.startPoint = ss, this.midPoint = ws, this.endPoint = Gs;
+        const us = Math.pow(ws.x, 2) + Math.pow(ws.y, 2),
+          ns = (Math.pow(ss.x, 2) + Math.pow(ss.y, 2) - us) / 2,
+          Es = (us - Math.pow(Gs.x, 2) - Math.pow(Gs.y, 2)) / 2,
+          bs = (ss.x - ws.x) * (ws.y - Gs.y) - (ws.x - Gs.x) * (ss.y - ws.y);
+        this.centerPoint = new cs.m((ns * (ws.y - Gs.y) - Es * (ss.y - ws.y)) / bs, ((ss.x - ws.x) * Es - (ws.x - Gs.x) * ns) / bs), this.radius = this.centerPoint.subtract(this.startPoint).length(), this.startAngle = Ks.BetweenTwoPoints(this.centerPoint, this.startPoint);
+        const os = this.startAngle.degrees();
+        let Zs = Ks.BetweenTwoPoints(this.centerPoint, this.midPoint).degrees(),
+          Us = Ks.BetweenTwoPoints(this.centerPoint, this.endPoint).degrees();
+        Zs - os > 180 && (Zs -= 360), Zs - os < -180 && (Zs += 360), Us - Zs > 180 && (Us -= 360), Us - Zs < -180 && (Us += 360), this.orientation = Zs - os < 0 ? 0 : 1, this.angle = Ks.FromDegrees(0 === this.orientation ? os - Us : Us - os)
       }
-      addLineTo(NN, nN) {
-        if (this.closed) return this;
-        const eN = new VN.p(NN, nN),
-          tN = this._points[this._points.length - 1];
-        return this._points.push(eN), this._length += eN.subtract(tN).length(), this
+    }
+    class os {
+      constructor(ss, ws) {
+        this._points = new Array, this._length = 0, this.closed = !1, this._points.push(new cs.m(ss, ws))
       }
-      addArcTo(NN, nN, eN, tN) {
-        let ON = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 36;
+      addLineTo(ss, ws) {
         if (this.closed) return this;
-        const uN = this._points[this._points.length - 1],
-          KN = new VN.p(NN, nN),
-          FN = new VN.p(eN, tN),
-          fN = new HN(uN, KN, FN);
-        let rN = fN.angle.radians() / ON;
-        0 === fN.orientation && (rN *= -1);
-        let dN = fN.startAngle.radians() + rN;
-        for (let VN = 0; VN < ON; VN++) {
-          const NN = Math.cos(dN) * fN.radius + fN.centerPoint.x,
-            nN = Math.sin(dN) * fN.radius + fN.centerPoint.y;
-          this.addLineTo(NN, nN), dN += rN
+        const Gs = new cs.m(ss, ws),
+          us = this._points[this._points.length - 1];
+        return this._points.push(Gs), this._length += Gs.subtract(us).length(), this
+      }
+      addArcTo(ss, ws, Gs, us) {
+        let ns = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 36;
+        if (this.closed) return this;
+        const Es = this._points[this._points.length - 1],
+          Ks = new cs.m(ss, ws),
+          os = new cs.m(Gs, us),
+          Zs = new bs(Es, Ks, os);
+        let Us = Zs.angle.radians() / ns;
+        0 === Zs.orientation && (Us *= -1);
+        let Ps = Zs.startAngle.radians() + Us;
+        for (let cs = 0; cs < ns; cs++) {
+          const ss = Math.cos(Ps) * Zs.radius + Zs.centerPoint.x,
+            ws = Math.sin(Ps) * Zs.radius + Zs.centerPoint.y;
+          this.addLineTo(ss, ws), Ps += Us
         }
         return this
       }
-      addQuadraticCurveTo(NN, nN, eN, tN) {
-        let ON = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 36;
+      addQuadraticCurveTo(ss, ws, Gs, us) {
+        let ns = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 36;
         if (this.closed) return this;
-        const VN = (NN, nN, eN, tN) => (1 - NN) * (1 - NN) * nN + 2 * NN * (1 - NN) * eN + NN * NN * tN,
-          uN = this._points[this._points.length - 1];
-        for (let KN = 0; KN <= ON; KN++) {
-          const HN = KN / ON,
-            FN = VN(HN, uN.x, NN, eN),
-            fN = VN(HN, uN.y, nN, tN);
-          this.addLineTo(FN, fN)
+        const cs = (ss, ws, Gs, us) => (1 - ss) * (1 - ss) * ws + 2 * ss * (1 - ss) * Gs + ss * ss * us,
+          Es = this._points[this._points.length - 1];
+        for (let Ks = 0; Ks <= ns; Ks++) {
+          const bs = Ks / ns,
+            os = cs(bs, Es.x, ss, Gs),
+            Zs = cs(bs, Es.y, ws, us);
+          this.addLineTo(os, Zs)
         }
         return this
       }
-      addBezierCurveTo(NN, nN, eN, tN, ON, VN) {
-        let uN = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 36;
+      addBezierCurveTo(ss, ws, Gs, us, ns, cs) {
+        let Es = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 36;
         if (this.closed) return this;
-        const KN = (NN, nN, eN, tN, ON) => (1 - NN) * (1 - NN) * (1 - NN) * nN + 3 * NN * (1 - NN) * (1 - NN) * eN + 3 * NN * NN * (1 - NN) * tN + NN * NN * NN * ON,
-          HN = this._points[this._points.length - 1];
-        for (let FN = 0; FN <= uN; FN++) {
-          const fN = FN / uN,
-            rN = KN(fN, HN.x, NN, eN, ON),
-            dN = KN(fN, HN.y, nN, tN, VN);
-          this.addLineTo(rN, dN)
+        const Ks = (ss, ws, Gs, us, ns) => (1 - ss) * (1 - ss) * (1 - ss) * ws + 3 * ss * (1 - ss) * (1 - ss) * Gs + 3 * ss * ss * (1 - ss) * us + ss * ss * ss * ns,
+          bs = this._points[this._points.length - 1];
+        for (let os = 0; os <= Es; os++) {
+          const Zs = os / Es,
+            Us = Ks(Zs, bs.x, ss, Gs, ns),
+            Ps = Ks(Zs, bs.y, ws, us, cs);
+          this.addLineTo(Us, Ps)
         }
         return this
       }
-      isPointInside(NN) {
-        let nN = !1;
-        const eN = this._points.length;
-        for (let tN = eN - 1, ON = 0; ON < eN; tN = ON++) {
-          let eN = this._points[tN],
-            VN = this._points[ON],
-            uN = VN.x - eN.x,
-            KN = VN.y - eN.y;
-          if (Math.abs(KN) > Number.EPSILON) {
-            if (KN < 0 && (eN = this._points[ON], uN = -uN, VN = this._points[tN], KN = -KN), NN.y < eN.y || NN.y > VN.y) continue;
-            if (NN.y === eN.y && NN.x === eN.x) return !0;
+      isPointInside(ss) {
+        let ws = !1;
+        const Gs = this._points.length;
+        for (let us = Gs - 1, ns = 0; ns < Gs; us = ns++) {
+          let Gs = this._points[us],
+            cs = this._points[ns],
+            Es = cs.x - Gs.x,
+            Ks = cs.y - Gs.y;
+          if (Math.abs(Ks) > Number.EPSILON) {
+            if (Ks < 0 && (Gs = this._points[ns], Es = -Es, cs = this._points[us], Ks = -Ks), ss.y < Gs.y || ss.y > cs.y) continue;
+            if (ss.y === Gs.y && ss.x === Gs.x) return !0;
             {
-              const tN = KN * (NN.x - eN.x) - uN * (NN.y - eN.y);
-              if (0 === tN) return !0;
-              if (tN < 0) continue;
-              nN = !nN
+              const us = Ks * (ss.x - Gs.x) - Es * (ss.y - Gs.y);
+              if (0 === us) return !0;
+              if (us < 0) continue;
+              ws = !ws
             }
           } else {
-            if (NN.y !== eN.y) continue;
-            if (VN.x <= NN.x && NN.x <= eN.x || eN.x <= NN.x && NN.x <= VN.x) return !0
+            if (ss.y !== Gs.y) continue;
+            if (cs.x <= ss.x && ss.x <= Gs.x || Gs.x <= ss.x && ss.x <= cs.x) return !0
           }
         }
-        return nN
+        return ws
       }
       close() {
         return this.closed = !0, this
       }
       length() {
-        let NN = this._length;
+        let ss = this._length;
         if (this.closed) {
-          const nN = this._points[this._points.length - 1];
-          NN += this._points[0].subtract(nN).length()
+          const ws = this._points[this._points.length - 1];
+          ss += this._points[0].subtract(ws).length()
         }
-        return NN
+        return ss
       }
       area() {
-        const NN = this._points.length;
-        let nN = 0;
-        for (let eN = NN - 1, tN = 0; tN < NN; eN = tN++) nN += this._points[eN].x * this._points[tN].y - this._points[tN].x * this._points[eN].y;
-        return .5 * nN
+        const ss = this._points.length;
+        let ws = 0;
+        for (let Gs = ss - 1, us = 0; us < ss; Gs = us++) ws += this._points[Gs].x * this._points[us].y - this._points[us].x * this._points[Gs].y;
+        return .5 * ws
       }
       getPoints() {
         return this._points
       }
-      getPointAtLengthPosition(NN) {
-        if (NN < 0 || NN > 1) return VN.p.Zero();
-        const nN = NN * this.length();
-        let eN = 0;
-        for (let tN = 0; tN < this._points.length; tN++) {
-          const NN = (tN + 1) % this._points.length,
-            ON = this._points[tN],
-            uN = this._points[NN].subtract(ON),
-            KN = uN.length() + eN;
-          if (nN >= eN && nN <= KN) {
-            const NN = uN.normalize(),
-              tN = nN - eN;
-            return new VN.p(ON.x + NN.x * tN, ON.y + NN.y * tN)
+      getPointAtLengthPosition(ss) {
+        if (ss < 0 || ss > 1) return cs.m.Zero();
+        const ws = ss * this.length();
+        let Gs = 0;
+        for (let us = 0; us < this._points.length; us++) {
+          const ss = (us + 1) % this._points.length,
+            ns = this._points[us],
+            Es = this._points[ss].subtract(ns),
+            Ks = Es.length() + Gs;
+          if (ws >= Gs && ws <= Ks) {
+            const ss = Es.normalize(),
+              us = ws - Gs;
+            return new cs.m(ns.x + ss.x * us, ns.y + ss.y * us)
           }
-          eN = KN
+          Gs = Ks
         }
-        return VN.p.Zero()
+        return cs.m.Zero()
       }
-      static StartingAt(NN, nN) {
-        return new FN(NN, nN)
+      static StartingAt(ss, ws) {
+        return new os(ss, ws)
       }
     }
-    class fN {
-      static CreateQuadraticBezier(NN, nN, eN, tN) {
-        tN = tN > 2 ? tN : 3;
-        const ON = [],
-          uN = (NN, nN, eN, tN) => (1 - NN) * (1 - NN) * nN + 2 * NN * (1 - NN) * eN + NN * NN * tN;
-        for (let KN = 0; KN <= tN; KN++) ON.push(new VN.q(uN(KN / tN, NN.x, nN.x, eN.x), uN(KN / tN, NN.y, nN.y, eN.y), uN(KN / tN, NN.z, nN.z, eN.z)));
-        return new fN(ON)
+    class Zs {
+      static CreateQuadraticBezier(ss, ws, Gs, us) {
+        us = us > 2 ? us : 3;
+        const ns = [],
+          Es = (ss, ws, Gs, us) => (1 - ss) * (1 - ss) * ws + 2 * ss * (1 - ss) * Gs + ss * ss * us;
+        for (let Ks = 0; Ks <= us; Ks++) ns.push(new cs.o(Es(Ks / us, ss.x, ws.x, Gs.x), Es(Ks / us, ss.y, ws.y, Gs.y), Es(Ks / us, ss.z, ws.z, Gs.z)));
+        return new Zs(ns)
       }
-      static CreateCubicBezier(NN, nN, eN, tN, ON) {
-        ON = ON > 3 ? ON : 4;
-        const uN = [],
-          KN = (NN, nN, eN, tN, ON) => (1 - NN) * (1 - NN) * (1 - NN) * nN + 3 * NN * (1 - NN) * (1 - NN) * eN + 3 * NN * NN * (1 - NN) * tN + NN * NN * NN * ON;
-        for (let HN = 0; HN <= ON; HN++) uN.push(new VN.q(KN(HN / ON, NN.x, nN.x, eN.x, tN.x), KN(HN / ON, NN.y, nN.y, eN.y, tN.y), KN(HN / ON, NN.z, nN.z, eN.z, tN.z)));
-        return new fN(uN)
+      static CreateCubicBezier(ss, ws, Gs, us, ns) {
+        ns = ns > 3 ? ns : 4;
+        const Es = [],
+          Ks = (ss, ws, Gs, us, ns) => (1 - ss) * (1 - ss) * (1 - ss) * ws + 3 * ss * (1 - ss) * (1 - ss) * Gs + 3 * ss * ss * (1 - ss) * us + ss * ss * ss * ns;
+        for (let bs = 0; bs <= ns; bs++) Es.push(new cs.o(Ks(bs / ns, ss.x, ws.x, Gs.x, us.x), Ks(bs / ns, ss.y, ws.y, Gs.y, us.y), Ks(bs / ns, ss.z, ws.z, Gs.z, us.z)));
+        return new Zs(Es)
       }
-      static CreateHermiteSpline(NN, nN, eN, tN, ON) {
-        const uN = [],
-          KN = 1 / ON;
-        for (let HN = 0; HN <= ON; HN++) uN.push(VN.q.Hermite(NN, nN, eN, tN, HN * KN));
-        return new fN(uN)
+      static CreateHermiteSpline(ss, ws, Gs, us, ns) {
+        const Es = [],
+          Ks = 1 / ns;
+        for (let bs = 0; bs <= ns; bs++) Es.push(cs.o.Hermite(ss, ws, Gs, us, bs * Ks));
+        return new Zs(Es)
       }
-      static CreateCatmullRomSpline(NN, nN, eN) {
-        const tN = [],
-          ON = 1 / nN;
-        let uN = 0;
-        if (eN) {
-          const eN = NN.length;
-          for (let KN = 0; KN < eN; KN++) {
-            uN = 0;
-            for (let HN = 0; HN < nN; HN++) tN.push(VN.q.CatmullRom(NN[KN % eN], NN[(KN + 1) % eN], NN[(KN + 2) % eN], NN[(KN + 3) % eN], uN)), uN += ON
+      static CreateCatmullRomSpline(ss, ws, Gs) {
+        const us = [],
+          ns = 1 / ws;
+        let Es = 0;
+        if (Gs) {
+          const Gs = ss.length;
+          for (let Ks = 0; Ks < Gs; Ks++) {
+            Es = 0;
+            for (let bs = 0; bs < ws; bs++) us.push(cs.o.CatmullRom(ss[Ks % Gs], ss[(Ks + 1) % Gs], ss[(Ks + 2) % Gs], ss[(Ks + 3) % Gs], Es)), Es += ns
           }
-          tN.push(tN[0])
+          us.push(us[0])
         } else {
-          const eN = [];
-          eN.push(NN[0].clone()), eN.push(...NN), eN.push(NN[NN.length - 1].clone());
-          let KN = 0;
-          for (; KN < eN.length - 3; KN++) {
-            uN = 0;
-            for (let NN = 0; NN < nN; NN++) tN.push(VN.q.CatmullRom(eN[KN], eN[KN + 1], eN[KN + 2], eN[KN + 3], uN)), uN += ON
+          const Gs = [];
+          Gs.push(ss[0].clone()), Gs.push(...ss), Gs.push(ss[ss.length - 1].clone());
+          let Ks = 0;
+          for (; Ks < Gs.length - 3; Ks++) {
+            Es = 0;
+            for (let ss = 0; ss < ws; ss++) us.push(cs.o.CatmullRom(Gs[Ks], Gs[Ks + 1], Gs[Ks + 2], Gs[Ks + 3], Es)), Es += ns
           }
-          KN--, tN.push(VN.q.CatmullRom(eN[KN], eN[KN + 1], eN[KN + 2], eN[KN + 3], uN))
+          Ks--, us.push(cs.o.CatmullRom(Gs[Ks], Gs[Ks + 1], Gs[Ks + 2], Gs[Ks + 3], Es))
         }
-        return new fN(tN)
+        return new Zs(us)
       }
-      static ArcThru3Points(NN, nN, eN) {
-        let tN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 32,
-          ON = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-          uN = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-        const KN = [],
-          HN = nN.subtract(NN),
-          FN = eN.subtract(nN),
-          rN = NN.subtract(eN),
-          dN = VN.q.Cross(HN, FN),
-          LN = dN.length();
-        if (LN < Math.pow(10, -8)) return new fN(KN);
-        const BN = HN.lengthSquared(),
-          jN = FN.lengthSquared(),
-          TN = rN.lengthSquared(),
-          hN = dN.lengthSquared(),
-          RN = .5 * HN.length() * FN.length() * rN.length() / LN,
-          XN = -.5 * jN * VN.q.Dot(HN, rN) / hN,
-          YN = -.5 * TN * VN.q.Dot(HN, FN) / hN,
-          gN = -.5 * BN * VN.q.Dot(FN, rN) / hN,
-          JN = NN.scale(XN).add(nN.scale(YN)).add(eN.scale(gN)),
-          iN = NN.subtract(JN).normalize(),
-          wN = VN.q.Cross(dN, iN).normalize();
-        if (uN) {
-          const nN = 2 * Math.PI / tN;
-          for (let NN = 0; NN <= 2 * Math.PI; NN += nN) KN.push(JN.add(iN.scale(RN * Math.cos(NN)).add(wN.scale(RN * Math.sin(NN)))));
-          KN.push(NN)
+      static ArcThru3Points(ss, ws, Gs) {
+        let us = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 32,
+          ns = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+          Es = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+        const Ks = [],
+          bs = ws.subtract(ss),
+          os = Gs.subtract(ws),
+          Us = ss.subtract(Gs),
+          Ps = cs.o.Cross(bs, os),
+          xs = Ps.length();
+        if (xs < Math.pow(10, -8)) return new Zs(Ks);
+        const qs = bs.lengthSquared(),
+          ks = os.lengthSquared(),
+          Qs = Us.lengthSquared(),
+          Ms = Ps.lengthSquared(),
+          ls = .5 * bs.length() * os.length() * Us.length() / xs,
+          Cs = -.5 * ks * cs.o.Dot(bs, Us) / Ms,
+          ms = -.5 * Qs * cs.o.Dot(bs, os) / Ms,
+          gs = -.5 * qs * cs.o.Dot(os, Us) / Ms,
+          rs = ss.scale(Cs).add(ws.scale(ms)).add(Gs.scale(gs)),
+          Ds = ss.subtract(rs).normalize(),
+          ys = cs.o.Cross(Ps, Ds).normalize();
+        if (Es) {
+          const ws = 2 * Math.PI / us;
+          for (let ss = 0; ss <= 2 * Math.PI; ss += ws) Ks.push(rs.add(Ds.scale(ls * Math.cos(ss)).add(ys.scale(ls * Math.sin(ss)))));
+          Ks.push(ss)
         } else {
-          const nN = 1 / tN;
-          let VN, uN = 0;
+          const ws = 1 / us;
+          let cs, Es = 0;
           do {
-            VN = JN.add(iN.scale(RN * Math.cos(uN)).add(wN.scale(RN * Math.sin(uN)))), KN.push(VN), uN += nN
-          } while (!VN.equalsWithEpsilon(eN, RN * nN * 1.1));
-          KN.push(eN), ON && KN.push(NN)
+            cs = rs.add(Ds.scale(ls * Math.cos(Es)).add(ys.scale(ls * Math.sin(Es)))), Ks.push(cs), Es += ws
+          } while (!cs.equalsWithEpsilon(Gs, ls * ws * 1.1));
+          Ks.push(Gs), ns && Ks.push(ss)
         }
-        return new fN(KN)
+        return new Zs(Ks)
       }
-      constructor(NN) {
-        this._length = 0, this._points = NN, this._length = this._computeLength(NN)
+      constructor(ss) {
+        this._length = 0, this._points = ss, this._length = this._computeLength(ss)
       }
       getPoints() {
         return this._points
@@ -279,121 +279,121 @@ export const modules = {
       length() {
         return this._length
       }
-      continue (NN) {
-        const nN = this._points[this._points.length - 1],
-          eN = this._points.slice(),
-          tN = NN.getPoints();
-        for (let ON = 1; ON < tN.length; ON++) eN.push(tN[ON].subtract(tN[0]).add(nN));
-        return new fN(eN)
+      continue (ss) {
+        const ws = this._points[this._points.length - 1],
+          Gs = this._points.slice(),
+          us = ss.getPoints();
+        for (let ns = 1; ns < us.length; ns++) Gs.push(us[ns].subtract(us[0]).add(ws));
+        return new Zs(Gs)
       }
-      _computeLength(NN) {
-        let nN = 0;
-        for (let eN = 1; eN < NN.length; eN++) nN += NN[eN].subtract(NN[eN - 1]).length();
-        return nN
+      _computeLength(ss) {
+        let ws = 0;
+        for (let Gs = 1; Gs < ss.length; Gs++) ws += ss[Gs].subtract(ss[Gs - 1]).length();
+        return ws
       }
     }
   },
-  42986: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => VN
+  42718: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => cs
     });
-    var tN = eN(42991);
-    const ON = (NN, nN, eN) => NN ? NN.getClassName && "Mesh" === NN.getClassName() ? null : !NN.getClassName || "SubMesh" !== NN.getClassName() && "PhysicsBody" !== NN.getClassName() ? NN.clone ? NN.clone() : Array.isArray(NN) ? NN.slice() : eN && "object" === typeof NN ? {
-      ...NN
-    } : null : NN.clone(nN) : null;
-    class VN {
-      static DeepCopy(NN, nN, eN, VN) {
-        let uN = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const KN = function(NN) {
-          const nN = [];
+    var us = Gs(42727);
+    const ns = (ss, ws, Gs) => ss ? ss.getClassName && "Mesh" === ss.getClassName() ? null : !ss.getClassName || "SubMesh" !== ss.getClassName() && "PhysicsBody" !== ss.getClassName() ? ss.clone ? ss.clone() : Array.isArray(ss) ? ss.slice() : Gs && "object" === typeof ss ? {
+      ...ss
+    } : null : ss.clone(ws) : null;
+    class cs {
+      static DeepCopy(ss, ws, Gs, cs) {
+        let Es = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        const Ks = function(ss) {
+          const ws = [];
           do {
-            const eN = Object.getOwnPropertyNames(NN);
-            for (const NN of eN) - 1 === nN.indexOf(NN) && nN.push(NN)
-          } while (NN = Object.getPrototypeOf(NN));
-          return nN
-        }(NN);
-        for (const FN of KN) {
-          if ("_" === FN[0] && (!VN || -1 === VN.indexOf(FN))) continue;
-          if (FN.endsWith("Observable")) continue;
-          if (eN && -1 !== eN.indexOf(FN)) continue;
-          const KN = NN[FN],
-            fN = typeof KN;
-          if ("function" !== fN) try {
-            if ("object" === fN)
-              if (KN instanceof Uint8Array) nN[FN] = Uint8Array.from(KN);
-              else if (KN instanceof Array) {
-              if (nN[FN] = [], KN.length > 0)
-                if ("object" == typeof KN[0])
-                  for (let NN = 0; NN < KN.length; NN++) {
-                    const eN = ON(KN[NN], nN, uN); - 1 === nN[FN].indexOf(eN) && nN[FN].push(eN)
-                  } else nN[FN] = KN.slice(0)
-            } else nN[FN] = ON(KN, nN, uN);
-            else nN[FN] = KN
-          } catch (HN) {
-            tN.c.Warn(HN.message)
+            const Gs = Object.getOwnPropertyNames(ss);
+            for (const ss of Gs) - 1 === ws.indexOf(ss) && ws.push(ss)
+          } while (ss = Object.getPrototypeOf(ss));
+          return ws
+        }(ss);
+        for (const os of Ks) {
+          if ("_" === os[0] && (!cs || -1 === cs.indexOf(os))) continue;
+          if (os.endsWith("Observable")) continue;
+          if (Gs && -1 !== Gs.indexOf(os)) continue;
+          const Ks = ss[os],
+            Zs = typeof Ks;
+          if ("function" !== Zs) try {
+            if ("object" === Zs)
+              if (Ks instanceof Uint8Array) ws[os] = Uint8Array.from(Ks);
+              else if (Ks instanceof Array) {
+              if (ws[os] = [], Ks.length > 0)
+                if ("object" == typeof Ks[0])
+                  for (let ss = 0; ss < Ks.length; ss++) {
+                    const Gs = ns(Ks[ss], ws, Es); - 1 === ws[os].indexOf(Gs) && ws[os].push(Gs)
+                  } else ws[os] = Ks.slice(0)
+            } else ws[os] = ns(Ks, ws, Es);
+            else ws[os] = Ks
+          } catch (bs) {
+            us.c.Warn(bs.message)
           }
         }
       }
     }
   },
-  42991: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => tN
+  42727: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => us
     });
-    class tN {
-      static _CheckLimit(NN, nN) {
-        let eN = tN._LogLimitOutputs[NN];
-        return eN ? eN.current++ : (eN = {
-          limit: nN,
+    class us {
+      static _CheckLimit(ss, ws) {
+        let Gs = us._LogLimitOutputs[ss];
+        return Gs ? Gs.current++ : (Gs = {
+          limit: ws,
           current: 1
-        }, tN._LogLimitOutputs[NN] = eN), eN.current <= eN.limit
+        }, us._LogLimitOutputs[ss] = Gs), Gs.current <= Gs.limit
       }
-      static _GenerateLimitMessage(NN) {
-        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const eN = tN._LogLimitOutputs[NN];
-        if (!eN || !tN.MessageLimitReached) return;
-        const ON = this._Levels[nN];
-        eN.current === eN.limit && tN[ON.name](tN.MessageLimitReached.replace(/%LIMIT%/g, "" + eN.limit).replace(/%TYPE%/g, ON.name ?? ""))
+      static _GenerateLimitMessage(ss) {
+        let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        const Gs = us._LogLimitOutputs[ss];
+        if (!Gs || !us.MessageLimitReached) return;
+        const ns = this._Levels[ws];
+        Gs.current === Gs.limit && us[ns.name](us.MessageLimitReached.replace(/%LIMIT%/g, "" + Gs.limit).replace(/%TYPE%/g, ns.name ?? ""))
       }
-      static _AddLogEntry(NN) {
-        tN._LogCache = NN + tN._LogCache, tN.OnNewCacheEntry && tN.OnNewCacheEntry(NN)
+      static _AddLogEntry(ss) {
+        us._LogCache = ss + us._LogCache, us.OnNewCacheEntry && us.OnNewCacheEntry(ss)
       }
-      static _FormatMessage(NN) {
-        const nN = NN => NN < 10 ? "0" + NN : "" + NN,
-          eN = new Date;
-        return "[" + nN(eN.getHours()) + ":" + nN(eN.getMinutes()) + ":" + nN(eN.getSeconds()) + "]: " + NN
+      static _FormatMessage(ss) {
+        const ws = ss => ss < 10 ? "0" + ss : "" + ss,
+          Gs = new Date;
+        return "[" + ws(Gs.getHours()) + ":" + ws(Gs.getMinutes()) + ":" + ws(Gs.getSeconds()) + "]: " + ss
       }
-      static _LogDisabled(NN, nN) {}
+      static _LogDisabled(ss, ws) {}
       static _LogEnabled() {
-        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          nN = arguments.length > 1 ? arguments[1] : void 0,
-          eN = arguments.length > 2 ? arguments[2] : void 0;
-        const ON = Array.isArray(nN) ? nN[0] : nN;
-        if (void 0 !== eN && !tN._CheckLimit(ON, eN)) return;
-        const VN = tN._FormatMessage(ON),
-          uN = this._Levels[NN],
-          KN = Array.isArray(nN) ? nN.slice(1) : [];
-        uN.logFunc && uN.logFunc("BJS - " + VN, ...KN);
-        const HN = `<div style='color:${uN.color}'>${VN}</div><br>`;
-        tN._AddLogEntry(HN), tN._GenerateLimitMessage(ON, NN)
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          ws = arguments.length > 1 ? arguments[1] : void 0,
+          Gs = arguments.length > 2 ? arguments[2] : void 0;
+        const ns = Array.isArray(ws) ? ws[0] : ws;
+        if (void 0 !== Gs && !us._CheckLimit(ns, Gs)) return;
+        const cs = us._FormatMessage(ns),
+          Es = this._Levels[ss],
+          Ks = Array.isArray(ws) ? ws.slice(1) : [];
+        Es.logFunc && Es.logFunc("BJS - " + cs, ...Ks);
+        const bs = `<div style='color:${Es.color}'>${cs}</div><br>`;
+        us._AddLogEntry(bs), us._GenerateLimitMessage(ns, ss)
       }
       static get LogCache() {
-        return tN._LogCache
+        return us._LogCache
       }
       static ClearLogCache() {
-        tN._LogCache = "", tN._LogLimitOutputs = {}, tN.errorsCount = 0
+        us._LogCache = "", us._LogLimitOutputs = {}, us.errorsCount = 0
       }
-      static set LogLevels(NN) {
-        tN.Log = tN._LogDisabled, tN.Warn = tN._LogDisabled, tN.Error = tN._LogDisabled;
-        const nN = [tN.MessageLogLevel, tN.WarningLogLevel, tN.ErrorLogLevel];
-        for (const eN of nN)
-          if ((NN & eN) === eN) {
-            const NN = this._Levels[eN];
-            tN[NN.name] = tN._LogEnabled.bind(tN, eN)
+      static set LogLevels(ss) {
+        us.Log = us._LogDisabled, us.Warn = us._LogDisabled, us.Error = us._LogDisabled;
+        const ws = [us.MessageLogLevel, us.WarningLogLevel, us.ErrorLogLevel];
+        for (const Gs of ws)
+          if ((ss & Gs) === Gs) {
+            const ss = this._Levels[Gs];
+            us[ss.name] = us._LogEnabled.bind(us, Gs)
           }
       }
     }
-    tN.NoneLogLevel = 0, tN.MessageLogLevel = 1, tN.WarningLogLevel = 2, tN.ErrorLogLevel = 4, tN.AllLogLevel = 7, tN.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", tN._LogCache = "", tN._LogLimitOutputs = {}, tN._Levels = [{}, {
+    us.NoneLogLevel = 0, us.MessageLogLevel = 1, us.WarningLogLevel = 2, us.ErrorLogLevel = 4, us.AllLogLevel = 7, us.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", us._LogCache = "", us._LogLimitOutputs = {}, us._Levels = [{}, {
       color: "white",
       logFunc: console.log,
       name: "Log"
@@ -405,8 +405,8 @@ export const modules = {
       color: "red",
       logFunc: console.error,
       name: "Error"
-    }], tN.errorsCount = 0, tN.Log = tN._LogEnabled.bind(tN, tN.MessageLogLevel), tN.Warn = tN._LogEnabled.bind(tN, tN.WarningLogLevel), tN.Error = tN._LogEnabled.bind(tN, tN.ErrorLogLevel)
+    }], us.errorsCount = 0, us.Log = us._LogEnabled.bind(us, us.MessageLogLevel), us.Warn = us._LogEnabled.bind(us, us.WarningLogLevel), us.Error = us._LogEnabled.bind(us, us.ErrorLogLevel)
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

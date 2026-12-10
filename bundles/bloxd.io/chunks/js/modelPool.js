@@ -1,28 +1,28 @@
 export const id = 56;
 export const ids = [56];
 export const modules = {
-  58866: (NN, nN, eN) => {
-    eN.r(nN), eN.d(nN, {
-      MODELS_MODULE_RETRY_DELAYS_MS: () => RN,
-      pageModelPool: () => gN
+  58509: (ss, ws, Gs) => {
+    Gs.r(ws), Gs.d(ws, {
+      MODELS_MODULE_RETRY_DELAYS_MS: () => ls,
+      pageModelPool: () => gs
     });
-    var tN = eN(3145),
-      ON = eN(39685),
-      VN = eN(45415),
-      uN = eN(5488),
-      KN = eN(2895),
-      HN = eN(6321),
-      FN = eN(6327),
-      fN = eN(997),
-      rN = eN(2883),
-      dN = eN(40143),
-      LN = eN(40150),
-      BN = eN(39653),
-      jN = eN(45513);
-    class TN {
-      constructor(NN) {
-        this.opts = NN, this.queue = [], this.slots = [], this.stopped = null, this.create = null, this.nextSeq = 0, this.jobLosses = 0, this.resting = !1;
-        for (let nN = 0; nN < Math.max(1, NN.count); nN++) this.slots.push({
+    var us = Gs(3021),
+      ns = Gs(39547),
+      cs = Gs(45159),
+      Es = Gs(5358),
+      Ks = Gs(2750),
+      bs = Gs(6150),
+      os = Gs(6156),
+      Zs = Gs(943),
+      Us = Gs(2743),
+      Ps = Gs(40019),
+      xs = Gs(40022),
+      qs = Gs(39503),
+      ks = Gs(45239);
+    class Qs {
+      constructor(ss) {
+        this.opts = ss, this.queue = [], this.slots = [], this.stopped = null, this.create = null, this.nextSeq = 0, this.jobLosses = 0, this.resting = !1;
+        for (let ws = 0; ws < Math.max(1, ss.count); ws++) this.slots.push({
           worker: null,
           starting: !1,
           timer: null,
@@ -35,15 +35,15 @@ export const modules = {
         this.pump()
       }
       get pending() {
-        return this.queue.length + this.slots.filter((NN => null !== NN.job)).length
+        return this.queue.length + this.slots.filter((ss => null !== ss.job)).length
       }
-      build(NN, nN) {
-        return null !== this.stopped ? Promise.resolve((0, LN.m)(NN, this.stopped)) : new Promise((eN => {
+      build(ss, ws) {
+        return null !== this.stopped ? Promise.resolve((0, xs.n)(ss, this.stopped)) : new Promise((Gs => {
           this.queue.push({
-            word: NN,
-            glb: nN,
+            word: ss,
+            glb: ws,
             attempts: 0,
-            resolve: eN
+            resolve: Gs
           }), this.pump()
         }))
       }
@@ -57,180 +57,180 @@ export const modules = {
         this.fail(null)
       }
       pump() {
-        const NN = this.resting && 0 === this.queue.length;
-        for (const nN of this.slots) {
+        const ss = this.resting && 0 === this.queue.length;
+        for (const ws of this.slots) {
           if (null !== this.stopped) return;
-          if (nN.gaveUp || nN.starting) continue;
-          if (null === nN.worker) {
-            NN || this.start(nN);
+          if (ws.gaveUp || ws.starting) continue;
+          if (null === ws.worker) {
+            ss || this.start(ws);
             continue
           }
-          if (NN) {
-            null === nN.job && this.end(nN);
+          if (ss) {
+            null === ws.job && this.end(ws);
             continue
           }
-          const eN = null === nN.job ? this.queue.shift() : void 0;
-          void 0 !== eN && this.run(nN, nN.worker, eN)
+          const Gs = null === ws.job ? this.queue.shift() : void 0;
+          void 0 !== Gs && this.run(ws, ws.worker, Gs)
         }
       }
-      start(NN) {
-        if (NN.losses >= 6) return NN.gaveUp = !0, void(this.slots.every((NN => NN.gaveUp)) && this.fail(new Error("every model worker went 6 times with no file built")));
-        NN.starting = !0, this.create ??= this.opts.loadWorker(), Promise.all([this.create, this.opts.module]).then((nN => {
-          let [eN, tN] = nN;
-          null === this.stopped && this.launch(NN, eN, tN)
-        }), (NN => {
-          this.fail(NN)
+      start(ss) {
+        if (ss.losses >= 6) return ss.gaveUp = !0, void(this.slots.every((ss => ss.gaveUp)) && this.fail(new Error("every model worker went 6 times with no file built")));
+        ss.starting = !0, this.create ??= this.opts.loadWorker(), Promise.all([this.create, this.opts.module]).then((ws => {
+          let [Gs, us] = ws;
+          null === this.stopped && this.launch(ss, Gs, us)
+        }), (ss => {
+          this.fail(ss)
         }))
       }
-      launch(NN, nN, eN) {
-        let tN;
+      launch(ss, ws, Gs) {
+        let us;
         try {
-          tN = nN()
-        } catch (ON) {
-          return void this.lose(NN, `a model worker could not be created (${String(ON)})`)
+          us = ws()
+        } catch (ns) {
+          return void this.lose(ss, `a model worker could not be created (${String(ns)})`)
         }
-        NN.worker = tN, NN.timer = new jN.f(3e4, (nN => {
-          NN.timer = null, this.lose(NN, `a model worker did not start: ${(0,jN.g)(nN)}`)
-        }), void 0, this.opts.visibility), tN.onmessage = nN => {
+        ss.worker = us, ss.timer = new ks.j(3e4, (ws => {
+          ss.timer = null, this.lose(ss, `a model worker did not start: ${(0,ks.n)(ws)}`)
+        }), void 0, this.opts.visibility), us.onmessage = ws => {
           let {
-            data: eN
-          } = nN;
-          this.answered(NN, eN)
-        }, tN.onerror = nN => {
-          this.lose(NN, NN.starting ? `a model worker failed to start: ${nN.message}` : `a model worker failed: ${nN.message}`)
-        }, tN.postMessage({
+            data: Gs
+          } = ws;
+          this.answered(ss, Gs)
+        }, us.onerror = ws => {
+          this.lose(ss, ss.starting ? `a model worker failed to start: ${ws.message}` : `a model worker failed: ${ws.message}`)
+        }, us.postMessage({
           type: "start",
-          module: eN
+          module: Gs
         })
       }
-      end(NN) {
-        const nN = NN.worker;
-        null !== nN && (nN.onmessage = null, nN.onerror = null, nN.terminate()), NN.worker = null, NN.startedAt = void 0
+      end(ss) {
+        const ws = ss.worker;
+        null !== ws && (ws.onmessage = null, ws.onerror = null, ws.terminate()), ss.worker = null, ss.startedAt = void 0
       }
-      clearTimer(NN) {
-        var nN;
-        null === (nN = NN.timer) || void 0 === nN || nN.cancel(), NN.timer = null
+      clearTimer(ss) {
+        var ws;
+        null === (ws = ss.timer) || void 0 === ws || ws.cancel(), ss.timer = null
       }
-      answered(NN, nN) {
-        if ("lost" === nN.type) return void this.lose(NN, nN.reason);
-        if (NN.starting) return "started" !== nN.type ? void this.lose(NN, `a model worker answered ${nN.type} before it started`) : (this.clearTimer(NN), NN.starting = !1, NN.startedAt = performance.now(), void this.pump());
-        const eN = NN.job;
-        null !== eN && "started" !== nN.type && nN.seq === NN.seq && ("trapped" !== nN.type ? (NN.job = null, NN.losses = 0, this.jobLosses = 0, eN.resolve(new Uint8Array(nN.record)), this.pump()) : this.lose(NN, nN.trap))
+      answered(ss, ws) {
+        if ("lost" === ws.type) return void this.lose(ss, ws.reason);
+        if (ss.starting) return "started" !== ws.type ? void this.lose(ss, `a model worker answered ${ws.type} before it started`) : (this.clearTimer(ss), ss.starting = !1, ss.startedAt = performance.now(), void this.pump());
+        const Gs = ss.job;
+        null !== Gs && "started" !== ws.type && ws.seq === ss.seq && ("trapped" !== ws.type ? (ss.job = null, ss.losses = 0, this.jobLosses = 0, Gs.resolve(new Uint8Array(ws.record)), this.pump()) : this.lose(ss, ws.trap))
       }
-      run(NN, nN, eN) {
-        const tN = this.nextSeq++;
-        NN.seq = tN, NN.job = eN, eN.attempts++;
-        const ON = eN.glb.slice();
-        nN.postMessage({
+      run(ss, ws, Gs) {
+        const us = this.nextSeq++;
+        ss.seq = us, ss.job = Gs, Gs.attempts++;
+        const ns = Gs.glb.slice();
+        ws.postMessage({
           type: "job",
-          seq: tN,
-          word: eN.word,
-          glb: ON.buffer
-        }, [ON.buffer])
+          seq: us,
+          word: Gs.word,
+          glb: ns.buffer
+        }, [ns.buffer])
       }
-      lose(NN, nN) {
-        this.clearTimer(NN), void 0 !== NN.startedAt && performance.now() - NN.startedAt >= 6e4 && (NN.losses = 0), this.end(NN), NN.starting = !1;
-        const eN = NN.job;
-        NN.job = null, null === eN && NN.losses++, this.opts.onWorkerLost(nN), null !== eN && (eN.attempts < 2 ? this.queue.unshift(eN) : eN.resolve((0, LN.l)(eN.word, nN)), 0 === (eN.word & dN.e) && ++this.jobLosses >= 32) ? this.fail(new Error("model workers were lost on 32 jobs with no file built")) : this.pump()
+      lose(ss, ws) {
+        this.clearTimer(ss), void 0 !== ss.startedAt && performance.now() - ss.startedAt >= 6e4 && (ss.losses = 0), this.end(ss), ss.starting = !1;
+        const Gs = ss.job;
+        ss.job = null, null === Gs && ss.losses++, this.opts.onWorkerLost(ws), null !== Gs && (Gs.attempts < 2 ? this.queue.unshift(Gs) : Gs.resolve((0, xs.m)(Gs.word, ws)), 0 === (Gs.word & Ps.b) && ++this.jobLosses >= 32) ? this.fail(new Error("model workers were lost on 32 jobs with no file built")) : this.pump()
       }
-      fail(NN) {
+      fail(ss) {
         if (null !== this.stopped) return;
-        this.stopped = null === NN ? "the model workers stopped" : `the model workers could not start: ${(0,BN.o)(NN)}`;
-        const nN = this.stopped,
-          eN = NN => {
-            NN.resolve((0, LN.m)(NN.word, nN))
+        this.stopped = null === ss ? "the model workers stopped" : `the model workers could not start: ${(0,qs.k)(ss)}`;
+        const ws = this.stopped,
+          Gs = ss => {
+            ss.resolve((0, xs.n)(ss.word, ws))
           };
-        for (const ON of this.slots) {
-          var tN;
-          this.clearTimer(ON), null === (tN = ON.worker) || void 0 === tN || tN.terminate(), ON.worker = null, null !== ON.job && eN(ON.job), ON.job = null
+        for (const ns of this.slots) {
+          var us;
+          this.clearTimer(ns), null === (us = ns.worker) || void 0 === us || us.terminate(), ns.worker = null, null !== ns.job && Gs(ns.job), ns.job = null
         }
-        this.queue.splice(0).forEach(eN), null !== NN && this.opts.onUnavailable(NN)
+        this.queue.splice(0).forEach(Gs), null !== ss && this.opts.onUnavailable(ss)
       }
     }
-    var hN = eN(45433);
-    const RN = [...tN.t, 5e3, 15e3, 3e4];
-    let XN = null;
-    const YN = new Set;
+    var Ms = Gs(45175);
+    const ls = [...us.n, 5e3, 15e3, 3e4];
+    let Cs = null;
+    const ms = new Set;
 
-    function gN(NN) {
-      return YN.add(NN), XN ??= function() {
-        let NN = "fix" === (0, FN.k)() || (0, FN.f)() || (0, HN.l)() || (0, uN.i)() || (0, KN.d)() ? 1 : (nN = navigator.hardwareConcurrency, dN = "deviceMemory" in navigator ? navigator.deviceMemory : void 0, nN > 2 && !(0, rN.x)(dN) ? 2 : 1);
-        var nN, dN;
-        (0, hN.b)();
-        const LN = new TN({
-          module: (0, ON.e)(VN.d, {
-            delays: RN,
-            onRetry: (NN, nN) => {
-              XN === LN && JN((eN => {
-                eN.onModuleRetry(NN, nN)
+    function gs(ss) {
+      return ms.add(ss), Cs ??= function() {
+        let ss = "fix" === (0, os.m)() || (0, os.g)() || (0, bs.i)() || (0, Es.g)() || (0, Ks.e)() ? 1 : (ws = navigator.hardwareConcurrency, Ps = "deviceMemory" in navigator ? navigator.deviceMemory : void 0, ws > 2 && !(0, Us.u)(Ps) ? 2 : 1);
+        var ws, Ps;
+        (0, Ms.e)();
+        const xs = new Qs({
+          module: (0, ns.g)(cs.b, {
+            delays: ls,
+            onRetry: (ss, ws) => {
+              Cs === xs && rs((Gs => {
+                Gs.onModuleRetry(ss, ws)
               }))
             }
           }),
           loadWorker: async () => {
-            const [NN] = await Promise.all([eN.e(57).then((() => eN(68755))), (0, fN.o)()]);
-            return NN.createModelWorker
+            const [ss] = await Promise.all([Gs.e(57).then((() => Gs(68445))), (0, Zs.o)()]);
+            return ss.createModelWorker
           },
-          count: NN,
-          onUnavailable: NN => {
-            if (XN === LN) {
-              XN = null;
-              const nN = function(NN) {
-                return NN instanceof tN.c ? [VN.d.url().href] : void 0
-              }(NN);
-              JN((eN => {
-                eN.onUnavailable(NN, nN)
+          count: ss,
+          onUnavailable: ss => {
+            if (Cs === xs) {
+              Cs = null;
+              const ws = function(ss) {
+                return ss instanceof us.c ? [cs.b.url().href] : void 0
+              }(ss);
+              rs((Gs => {
+                Gs.onUnavailable(ss, ws)
               }))
             }
           },
-          onWorkerLost: NN => {
-            XN === LN && JN((nN => {
-              nN.onWorkerLost(NN)
+          onWorkerLost: ss => {
+            Cs === xs && rs((ws => {
+              ws.onWorkerLost(ss)
             }))
           }
         });
-        return LN
+        return xs
       }(), {
-        pool: XN,
+        pool: Cs,
         unlisten: () => {
-          YN.delete(NN)
+          ms.delete(ss)
         }
       }
     }
 
-    function JN(NN) {
-      for (const eN of [...YN]) try {
-        NN(eN)
-      } catch (nN) {
-        console.error("[pageModelPool] a listener threw", nN)
+    function rs(ss) {
+      for (const Gs of [...ms]) try {
+        ss(Gs)
+      } catch (ws) {
+        console.error("[pageModelPool] a listener threw", ws)
       }
     }
   },
-  45513: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => ON,
-      e: () => tN,
-      f: () => KN,
-      g: () => uN
+  45239: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => ns,
+      f: () => us,
+      j: () => Ks,
+      n: () => Es
     });
-    const tN = 12e4,
-      ON = 3e4,
-      VN = {
+    const us = 12e4,
+      ns = 3e4,
+      cs = {
         hidden: () => "undefined" !== typeof document && document.hidden,
-        listen: NN => "undefined" === typeof document ? () => {} : (document.addEventListener("visibilitychange", NN), () => {
-          document.removeEventListener("visibilitychange", NN)
+        listen: ss => "undefined" === typeof document ? () => {} : (document.addEventListener("visibilitychange", ss), () => {
+          document.removeEventListener("visibilitychange", ss)
         })
       };
 
-    function uN(NN) {
-      return `it sent no start within ${Math.round(NN)} ms`
+    function Es(ss) {
+      return `it sent no start within ${Math.round(ss)} ms`
     }
-    class KN {
-      constructor(NN, nN) {
-        let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => performance.now(),
-          tN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : VN;
-        this.timeoutMs = NN, this.onTimeout = nN, this.now = eN, this.visibility = tN, this.timer = null, this.counted = 0, this.step = null, this.unlisten = void 0, this.unlisten = tN.listen((() => {
+    class Ks {
+      constructor(ss, ws) {
+        let Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => performance.now(),
+          us = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : cs;
+        this.timeoutMs = ss, this.onTimeout = ws, this.now = Gs, this.visibility = us, this.timer = null, this.counted = 0, this.step = null, this.unlisten = void 0, this.unlisten = us.listen((() => {
           this.onVisibility()
-        })), tN.hidden() || this.next()
+        })), us.hidden() || this.next()
       }
       cancel() {
         this.pause(), this.unlisten()
@@ -239,32 +239,32 @@ export const modules = {
         this.visibility.hidden() ? (this.counted += this.credit(), this.pause()) : null === this.timer && this.next()
       }
       credit() {
-        const NN = this.step;
-        return null === NN ? 0 : Math.min(this.now() - NN.at, NN.ms)
+        const ss = this.step;
+        return null === ss ? 0 : Math.min(this.now() - ss.at, ss.ms)
       }
       pause() {
         null !== this.timer && (clearTimeout(this.timer), this.timer = null), this.step = null
       }
       next() {
-        const NN = this.timeoutMs - this.counted;
-        if (NN <= 0) return void this.arm(1e3, (() => {
+        const ss = this.timeoutMs - this.counted;
+        if (ss <= 0) return void this.arm(1e3, (() => {
           this.cancel(), this.onTimeout(this.counted)
         }));
-        const nN = Math.min(NN, 5e3);
+        const ws = Math.min(ss, 5e3);
         this.step = {
           at: this.now(),
-          ms: nN
-        }, this.arm(nN, (() => {
+          ms: ws
+        }, this.arm(ws, (() => {
           this.counted += this.credit(), this.step = null, this.next()
         }))
       }
-      arm(NN, nN) {
+      arm(ss, ws) {
         this.timer = setTimeout((() => {
-          this.timer = null, nN()
-        }), NN)
+          this.timer = null, ws()
+        }), ss)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

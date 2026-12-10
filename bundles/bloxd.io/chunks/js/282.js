@@ -1,343 +1,343 @@
 export const id = 282;
 export const ids = [282];
 export const modules = {
-  44199: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => tN,
-      f: () => ON
+  43912: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => us,
+      d: () => ns
     });
-    const tN = "The world isn't loaded, so no blocks can be seen.",
-      ON = "The world isn't loaded, so nothing in it can be seen."
+    const us = "The world isn't loaded, so no blocks can be seen.",
+      ns = "The world isn't loaded, so nothing in it can be seen."
   },
-  43449: (NN, nN, eN) => {
-    function tN(NN) {
-      return !(!NN.lobbyLeaderboardInfo && !NN.lobbyManage)
+  43153: (ss, ws, Gs) => {
+    function us(ss) {
+      return !(!ss.lobbyLeaderboardInfo && !ss.lobbyManage)
     }
-    eN.d(nN, {
-      d: () => tN
+    Gs.d(ws, {
+      c: () => us
     })
   },
-  40939: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => ON,
-      f: () => tN
+  40772: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => ns,
+      e: () => us
     });
-    const tN = 3,
-      ON = {
+    const us = 3,
+      ns = {
         recording: !1,
         clipping: !1,
         hasClipBuffer: !1,
         seconds: 0
       }
   },
-  40944: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => VN,
-      f: () => ON
+  40777: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => cs,
+      i: () => ns
     });
-    let tN = () => null;
+    let us = () => null;
 
-    function ON(NN) {
-      tN = NN
+    function ns(ss) {
+      us = ss
     }
 
-    function VN(NN, nN) {
-      return tN(NN, nN)
+    function cs(ss, ws) {
+      return us(ss, ws)
     }
   },
-  45343: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => jN,
-      e: () => XN,
-      h: () => RN,
-      j: () => TN
+  45096: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => ks,
+      f: () => Cs,
+      j: () => ls,
+      n: () => Qs
     });
-    var tN = eN(27),
-      ON = eN(45351),
-      VN = eN(40084),
-      uN = eN(45358),
-      KN = eN(45335),
-      HN = eN(45365),
-      FN = eN(45381);
+    var us = Gs(25),
+      ns = Gs(45104),
+      cs = Gs(39956),
+      Es = Gs(45108),
+      Ks = Gs(45094),
+      bs = Gs(45112),
+      os = Gs(45123);
 
-    function fN(NN) {
-      var nN, eN;
-      const tN = (0, VN.i)();
-      return tN ? null === (nN = (0, ON.e)(tN.api, NN[0], NN[1], NN[2])) || void 0 === nN || null === (eN = nN.persisted) || void 0 === eN ? void 0 : eN.shared : void 0
+    function Zs(ss) {
+      var ws, Gs;
+      const us = (0, cs.h)();
+      return us ? null === (ws = (0, ns.e)(us.api, ss[0], ss[1], ss[2])) || void 0 === ws || null === (Gs = ws.persisted) || void 0 === Gs ? void 0 : Gs.shared : void 0
     }
 
-    function rN(NN) {
-      return `${NN[0]},${NN[1]},${NN[2]}`
+    function Us(ss) {
+      return `${ss[0]},${ss[1]},${ss[2]}`
     }
-    const dN = new Map;
-    let LN = null,
-      BN = 0;
+    const Ps = new Map;
+    let xs = null,
+      qs = 0;
 
-    function jN() {
-      return BN
+    function ks() {
+      return qs
     }
 
-    function TN(NN) {
-      const nN = null !== LN && LN.key === rN(NN.pos) ? LN.type : null;
-      if (null === nN) return NN;
-      let eN = null;
-      if ("Iron" === nN) {
+    function Qs(ss) {
+      const ws = null !== xs && xs.key === Us(ss.pos) ? xs.type : null;
+      if (null === ws) return ss;
+      let Gs = null;
+      if ("Iron" === ws) {
         const {
-          cachedPasskey: nN,
-          ...tN
-        } = hN(NN.pos);
-        eN = {
-          gF: null !== nN && void 0 !== nN ? nN : [0, 0, 0, 0],
-          ...tN
+          cachedPasskey: ws,
+          ...us
+        } = Ms(ss.pos);
+        Gs = {
+          mj: null !== ws && void 0 !== ws ? ws : [0, 0, 0, 0],
+          ...us
         }
       }
       return {
-        ...NN,
-        type: nN,
-        ironChest: eN
+        ...ss,
+        type: ws,
+        ironChest: Gs
       }
     }
 
-    function hN(NN) {
-      const nN = fN(NN),
-        eN = null === nN || void 0 === nN ? void 0 : nN.ownerDbId,
-        tN = function(NN) {
-          var nN;
-          let eN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : fN(NN);
-          const tN = rN(NN),
-            ON = dN.get(tN);
-          return ON ? ON.lastOpened < (null !== (nN = null === eN || void 0 === eN ? void 0 : eN.passkeyLastUpdated) && void 0 !== nN ? nN : 0) ? (dN.delete(tN), null) : [...ON.gF] : null
-        }(NN, nN);
-      return void 0 === eN ? {
-        cachedPasskey: tN
+    function Ms(ss) {
+      const ws = Zs(ss),
+        Gs = null === ws || void 0 === ws ? void 0 : ws.ownerDbId,
+        us = function(ss) {
+          var ws;
+          let Gs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Zs(ss);
+          const us = Us(ss),
+            ns = Ps.get(us);
+          return ns ? ns.lastOpened < (null !== (ws = null === Gs || void 0 === Gs ? void 0 : Gs.passkeyLastUpdated) && void 0 !== ws ? ws : 0) ? (Ps.delete(us), null) : [...ns.mj] : null
+        }(ss, ws);
+      return void 0 === Gs ? {
+        cachedPasskey: us
       } : {
-        ownerDbId: eN,
-        cachedPasskey: tN
+        ownerDbId: Gs,
+        cachedPasskey: us
       }
-    }(0, FN.l)(uN.e, (NN => {
-      const nN = (0, HN.e)(uN.e, NN);
-      if (!(0, HN.c)(nN) || nN.LO) return;
-      if (BN++, !nN.HO || null === nN.rO) return void(LN = null);
-      const eN = rN(nN.rO);
-      LN = {
-        key: eN,
-        type: nN.fO
-      }, null !== nN.dO && dN.set(eN, {
-        gF: [...nN.dO],
+    }(0, os.o)(Es.e, (ss => {
+      const ws = (0, bs.f)(Es.e, ss);
+      if (!(0, bs.c)(ws) || ws.cn) return;
+      if (qs++, !ws.sn || null === ws.un) return void(xs = null);
+      const Gs = Us(ws.un);
+      xs = {
+        key: Gs,
+        type: ws.Gn
+      }, null !== ws.nn && Ps.set(Gs, {
+        mj: [...ws.nn],
         lastOpened: Date.now()
       })
-    })), (0, FN.f)((() => {
-      dN.clear(), LN = null, BN++
-    })), (0, FN.h)((() => {
-      null !== LN && (LN = null, BN++, tN.k.dr("chestToggleFromServer", !1, !0))
+    })), (0, os.i)((() => {
+      Ps.clear(), xs = null, qs++
+    })), (0, os.l)((() => {
+      null !== xs && (xs = null, qs++, us.j.bo("chestToggleFromServer", !1, !0))
     }));
-    const RN = {
+    const ls = {
         boardEditRequested: {
-          watch: NN => (0, tN.l)("EditBoard", (nN => {
+          watch: ss => (0, us.n)("EditBoard", (ws => {
             let {
-              pos: eN
-            } = nN;
-            if (null === eN) return void NN(null);
-            const tN = (0, VN.i)(),
-              ON = (0, VN.s)();
-            tN && ON && NN(ON.readBoardToEdit(tN.api, tN.chunks, eN))
+              pos: Gs
+            } = ws;
+            if (null === Gs) return void ss(null);
+            const us = (0, cs.h)(),
+              ns = (0, cs.r)();
+            us && ns && ss(ns.readBoardToEdit(us.api, us.chunks, Gs))
           }))
         },
         ironChestOpenRequested: {
-          watch: NN => (0, tN.l)("OpenIronChest", (nN => {
+          watch: ss => (0, us.n)("OpenIronChest", (ws => {
             let {
-              pos: eN
-            } = nN;
-            NN(function(NN) {
+              pos: Gs
+            } = ws;
+            ss(function(ss) {
               return {
-                pos: NN,
-                ...hN(NN)
+                pos: ss,
+                ...Ms(ss)
               }
-            }(eN))
+            }(Gs))
           }))
         }
       },
-      XN = {
-        writeOnBoard(NN) {
-          var nN;
+      Cs = {
+        writeOnBoard(ss) {
+          var ws;
           let {
-            pos: eN,
-            text: tN,
-            wF: ON,
-            textSize: uN
-          } = NN;
-          null === (nN = (0, VN.i)()) || void 0 === nN || nN.send(KN.c.UpdateBoard, (0, KN.bb)({
-            JF: eN,
-            iF: tN,
-            wF: ON,
-            ZF: uN
+            pos: Gs,
+            text: us,
+            Dj: ns,
+            textSize: Es
+          } = ss;
+          null === (ws = (0, cs.h)()) || void 0 === ws || ws.send(Ks.c.UpdateBoard, (0, Ks.X)({
+            gj: Gs,
+            rj: us,
+            Dj: ns,
+            yj: Es
           }))
         },
-        writeBook(NN) {
-          var nN;
+        writeBook(ss) {
+          var ws;
           let {
-            pages: eN,
-            title: tN,
-            published: ON
-          } = NN;
-          null === (nN = (0, VN.i)()) || void 0 === nN || nN.send(KN.c.UpdateBook, (0, KN.fb)({
-            su: eN,
-            cu: tN,
-            ou: ON
+            pages: Gs,
+            title: us,
+            published: ns
+          } = ss;
+          null === (ws = (0, cs.h)()) || void 0 === ws || ws.send(Ks.c.UpdateBook, (0, Ks.Y)({
+            IE: Gs,
+            eE: us,
+            TE: ns
           }))
         },
-        writeNameTag(NN) {
-          var nN;
-          null === (nN = (0, VN.i)()) || void 0 === nN || nN.send(KN.c.UpdateNameTag, NN)
+        writeNameTag(ss) {
+          var ws;
+          null === (ws = (0, cs.h)()) || void 0 === ws || ws.send(Ks.c.UpdateNameTag, ss)
         },
-        setCustomLobbyBlock(NN) {
+        setCustomLobbyBlock(ss) {
           let {
-            pos: nN,
-            blockName: eN
-          } = NN;
-          const tN = (0, VN.s)(),
-            ON = (0, VN.i)();
-          tN && ON && ON.send(KN.c.SetCustomLobbyBlock, (0, KN.M)({
-            zf: tN.blockIdOf(eN),
-            Wf: nN
+            pos: ws,
+            blockName: Gs
+          } = ss;
+          const us = (0, cs.r)(),
+            ns = (0, cs.h)();
+          us && ns && ns.send(Ks.c.SetCustomLobbyBlock, (0, Ks.G)({
+            fb: us.blockIdOf(Gs),
+            ab: ws
           }))
         }
       }
   },
-  45390: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => HN,
-      f: () => uN,
-      i: () => KN
+  45138: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => bs,
+      d: () => Es,
+      g: () => Ks
     });
-    var tN = eN(45324),
-      ON = eN(7204),
-      VN = eN(40084);
+    var us = Gs(45087),
+      ns = Gs(7058),
+      cs = Gs(39956);
 
-    function uN() {
-      var NN;
-      const nN = null === (NN = (0, VN.i)()) || void 0 === NN ? void 0 : NN.api.localId;
-      return void 0 === nN || nN === tN.dd ? null : String(nN)
+    function Es() {
+      var ss;
+      const ws = null === (ss = (0, cs.h)()) || void 0 === ss ? void 0 : ss.api.localId;
+      return void 0 === ws || ws === us.Pc ? null : String(ws)
     }
 
-    function KN(NN) {
-      const nN = (0, VN.i)();
-      if (null !== nN) return NN(nN);
-      let eN = null;
-      const tN = (0, ON.r)((() => {
-        const nN = (0, VN.i)();
-        null !== nN && null === eN && (tN(), eN = NN(nN))
+    function Ks(ss) {
+      const ws = (0, cs.h)();
+      if (null !== ws) return ss(ws);
+      let Gs = null;
+      const us = (0, ns.t)((() => {
+        const ws = (0, cs.h)();
+        null !== ws && null === Gs && (us(), Gs = ss(ws))
       }));
       return () => {
-        var NN;
-        tN(), null === (NN = eN) || void 0 === NN || NN()
+        var ss;
+        us(), null === (ss = Gs) || void 0 === ss || ss()
       }
     }
 
-    function HN(NN, nN, eN) {
+    function bs(ss, ws, Gs) {
       return {
         current: () => {
-          const eN = (0, VN.i)();
-          return null === eN ? nN : NN(eN)()
+          const Gs = (0, cs.h)();
+          return null === Gs ? ws : ss(Gs)()
         },
-        watch: nN => KN((tN => {
-          const ON = NN(tN);
-          let VN = ON();
-          return nN(VN), eN((() => {
-            const NN = ON();
-            NN !== VN && (VN = NN, nN(NN))
+        watch: ws => Ks((us => {
+          const ns = ss(us);
+          let cs = ns();
+          return ws(cs), Gs((() => {
+            const ss = ns();
+            ss !== cs && (cs = ss, ws(ss))
           }))
         }))
       }
     }
   },
-  45388: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => FN
+  45131: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => os
     });
-    var tN = eN(40084),
-      ON = eN(45390),
-      VN = eN(45392);
+    var us = Gs(39956),
+      ns = Gs(45138),
+      cs = Gs(45141);
 
-    function uN() {
-      var NN, nN;
-      return null !== (NN = null === (nN = (0, tN.i)()) || void 0 === nN ? void 0 : nN.itemBridgeSources) && void 0 !== NN ? NN : VN.e
+    function Es() {
+      var ss, ws;
+      return null !== (ss = null === (ws = (0, us.h)()) || void 0 === ws ? void 0 : ws.itemBridgeSources) && void 0 !== ss ? ss : cs.e
     }
 
-    function KN(NN) {
+    function Ks(ss) {
       return {
-        current: () => uN().states[NN].current(),
-        watch: nN => (0, ON.i)((eN => {
-          const tN = eN.itemBridgeSources.states[NN];
-          return nN(tN.current()), tN.watch(nN)
+        current: () => Es().states[ss].current(),
+        watch: ws => (0, ns.g)((Gs => {
+          const us = Gs.itemBridgeSources.states[ss];
+          return ws(us.current()), us.watch(ws)
         }))
       }
     }
 
-    function HN(NN) {
+    function bs(ss) {
       return {
-        watch: nN => (0, ON.i)((eN => eN.itemBridgeSources.events[NN].watch(nN)))
+        watch: ws => (0, ns.g)((Gs => Gs.itemBridgeSources.events[ss].watch(ws)))
       }
     }
-    const FN = {
+    const os = {
       states: {
-        inventory: KN("inventory"),
-        hotbar: KN("hotbar"),
-        crafting: KN("crafting"),
-        heldItemAim: KN("heldItemAim")
+        inventory: Ks("inventory"),
+        hotbar: Ks("hotbar"),
+        crafting: Ks("crafting"),
+        heldItemAim: Ks("heldItemAim")
       },
       events: {
-        hotbarSlotRequested: HN("hotbarSlotRequested"),
-        hotbarScrolled: HN("hotbarScrolled"),
-        numberKeyPressed: HN("numberKeyPressed"),
-        inventoryDropRequested: HN("inventoryDropRequested"),
-        chestToggled: HN("chestToggled"),
-        chestRefreshed: HN("chestRefreshed"),
-        inventorySynced: HN("inventorySynced"),
-        enchantingTableOpened: HN("enchantingTableOpened")
+        hotbarSlotRequested: bs("hotbarSlotRequested"),
+        hotbarScrolled: bs("hotbarScrolled"),
+        numberKeyPressed: bs("numberKeyPressed"),
+        inventoryDropRequested: bs("inventoryDropRequested"),
+        chestToggled: bs("chestToggled"),
+        chestRefreshed: bs("chestRefreshed"),
+        inventorySynced: bs("inventorySynced"),
+        enchantingTableOpened: bs("enchantingTableOpened")
       },
       commands: {
-        selectHotbarSlot: NN => uN().commands.selectHotbarSlot(NN),
-        removeInventoryItem: NN => uN().commands.removeInventoryItem(NN),
-        swapInventorySlots: NN => uN().commands.swapInventorySlots(NN),
-        moveInventoryItem: NN => uN().commands.moveInventoryItem(NN),
-        quickMoveInventoryItem: NN => uN().commands.quickMoveInventoryItem(NN),
-        closeChest: NN => uN().commands.closeChest(NN),
-        focusCrafting: NN => uN().commands.focusCrafting(NN),
-        craftRecipe: NN => uN().commands.craftRecipe(NN),
-        salvageItem: NN => uN().commands.salvageItem(NN),
-        enchantItem: NN => uN().commands.enchantItem(NN)
+        selectHotbarSlot: ss => Es().commands.selectHotbarSlot(ss),
+        removeInventoryItem: ss => Es().commands.removeInventoryItem(ss),
+        swapInventorySlots: ss => Es().commands.swapInventorySlots(ss),
+        moveInventoryItem: ss => Es().commands.moveInventoryItem(ss),
+        quickMoveInventoryItem: ss => Es().commands.quickMoveInventoryItem(ss),
+        closeChest: ss => Es().commands.closeChest(ss),
+        focusCrafting: ss => Es().commands.focusCrafting(ss),
+        craftRecipe: ss => Es().commands.craftRecipe(ss),
+        salvageItem: ss => Es().commands.salvageItem(ss),
+        enchantItem: ss => Es().commands.enchantItem(ss)
       },
       queries: {
-        enchantingOffer: NN => uN().queries.enchantingOffer(NN)
+        enchantingOffer: ss => Es().queries.enchantingOffer(ss)
       }
     }
   },
-  45392: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => HN
+  45141: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => bs
     });
-    var tN = eN(44199),
-      ON = eN(40939);
+    var us = Gs(43912),
+      ns = Gs(40772);
 
-    function VN(NN) {
+    function cs(ss) {
       return {
-        current: () => NN,
+        current: () => ss,
         watch: () => () => {}
       }
     }
 
-    function uN() {}
-    const KN = Object.freeze([0, 0, 0]),
-      HN = {
+    function Es() {}
+    const Ks = Object.freeze([0, 0, 0]),
+      bs = {
         states: {
-          health: VN({
+          health: cs({
             health: null,
             maxHealth: null,
             shield: null,
             maxShield: null
           }),
-          inventory: VN({
+          inventory: cs({
             player: [],
             chestOrCreative: [],
             chest: null,
@@ -345,58 +345,58 @@ export const modules = {
             selectedSlot: 0,
             freeSlots: 0
           }),
-          hotbar: VN({
+          hotbar: cs({
             items: [],
             ammo: 0,
             selectedSlot: null
           }),
-          stationItems: VN({
+          stationItems: cs({
             enchantable: {},
             salvageable: {}
           }),
-          itemInfo: VN({}),
-          creativeVisibility: VN({
+          itemInfo: cs({}),
+          creativeVisibility: cs({
             publicLobby: !1,
             shownInGame: {}
           }),
-          aura: VN(null),
-          heldItemAim: VN({
+          aura: cs(null),
+          heldItemAim: cs({
             gun: !1,
             aimable: !1,
             chargeName: null
           }),
-          crouching: VN(!1),
-          gliderBoostFuel: VN(0),
-          flight: VN({
+          crouching: cs(!1),
+          gliderBoostFuel: cs(0),
+          flight: cs({
             canFly: !1,
             flying: !1
           }),
-          crafting: VN({
+          crafting: cs({
             focus: null,
             recipes: [],
             detail: null
           }),
-          players: VN({
+          players: cs({
             ids: [],
             byId: {},
             localId: null
           }),
-          lobbyLeaderboardRows: VN({}),
-          fullInventory: VN(!1),
-          crosshairTarget: VN({
+          lobbyLeaderboardRows: cs({}),
+          fullInventory: cs(!1),
+          crosshairTarget: cs({
             interactPrompt: null,
             blockText: null,
             neededTool: null
           }),
-          localPlayerAlive: VN(!0),
-          freeCamera: VN({
+          localPlayerAlive: cs(!0),
+          freeCamera: cs({
             allowed: !1,
             movesFly: !1
           }),
-          replay: VN(null),
-          replayEdits: VN(null),
-          replayRecorder: VN(ON.d),
-          replayVideoExporting: VN(!1)
+          replay: cs(null),
+          replayEdits: cs(null),
+          replayRecorder: cs(ns.b),
+          replayVideoExporting: cs(!1)
         },
         events: {
           hotbarSlotRequested: {
@@ -461,89 +461,89 @@ export const modules = {
           }
         },
         commands: {
-          selectHotbarSlot: uN,
+          selectHotbarSlot: Es,
           removeInventoryItem: () => !1,
           swapInventorySlots: () => !1,
           moveInventoryItem: () => !1,
           quickMoveInventoryItem: () => null,
-          closeChest: uN,
-          setInventoryOpen: uN,
-          changeIronChestPasskey: uN,
-          dragReplayCamera: uN,
-          applyTemporaryThirdPerson: uN,
-          holdEmoteWheel: uN,
-          recordFlyingMiddleText: uN,
-          focusCrafting: uN,
+          closeChest: Es,
+          setInventoryOpen: Es,
+          changeIronChestPasskey: Es,
+          dragReplayCamera: Es,
+          applyTemporaryThirdPerson: Es,
+          holdEmoteWheel: Es,
+          recordFlyingMiddleText: Es,
+          focusCrafting: Es,
           craftRecipe: () => ({
-            nF: 0,
-            mf: null,
+            uj: 0,
+            Yb: null,
             amountAddedToSlot: 0
           }),
           salvageItem: () => !1,
-          enchantItem: uN,
-          setShopOpen: uN,
-          buyShopItem: uN,
-          saveBedwarsQuickBuy: uN,
-          lobbyManage: uN,
+          enchantItem: Es,
+          setShopOpen: Es,
+          buyShopItem: Es,
+          saveBedwarsQuickBuy: Es,
+          lobbyManage: Es,
           sendChatMessage: () => !1,
-          ignorePlayer: uN,
-          reportPlayer: uN,
-          reportWorldCodeChat: uN,
-          requestDiscordReportKey: uN,
-          reportLobbyOrGame: uN,
-          playEmote: uN,
-          updateMyCosmetic: uN,
-          writeOnBoard: uN,
-          writeBook: uN,
-          writeNameTag: uN,
-          setCustomLobbyBlock: uN,
-          openIronChest: uN,
-          sendCodeCollab: uN,
-          clickCodeBlock: uN,
-          bindCustomButtonKeys: uN,
-          pressCustomButton: uN,
-          moveReplayFreecam: uN,
-          holdReplayFreecamVertical: uN,
-          respawn: uN,
-          wakeUp: uN,
-          requestLeaderboard: uN,
-          completeTask: uN,
-          setServerCookie: uN,
-          achievementRequest: uN,
-          answerUiRequest: uN,
-          chooseRewardedAd: uN,
-          setCameraZoom: uN,
-          setFreeCameraMovesFly: uN,
-          setBlockHighlight: uN,
-          setCrosshairInteractPrompt: uN,
-          setLookSensitivity: uN,
-          replayAction: uN,
-          setReplayPlaying: uN,
-          seekReplay: uN,
-          setReplayCameraMode: uN,
-          syncReplayCameraMode: uN,
-          setReplayCameraKeyframe: uN,
-          moveReplayCameraKeyframe: uN,
-          deleteReplayCameraKeyframes: uN,
-          setReplayPlaybackMark: uN,
+          ignorePlayer: Es,
+          reportPlayer: Es,
+          reportWorldCodeChat: Es,
+          requestDiscordReportKey: Es,
+          reportLobbyOrGame: Es,
+          playEmote: Es,
+          updateMyCosmetic: Es,
+          writeOnBoard: Es,
+          writeBook: Es,
+          writeNameTag: Es,
+          setCustomLobbyBlock: Es,
+          openIronChest: Es,
+          sendCodeCollab: Es,
+          clickCodeBlock: Es,
+          bindCustomButtonKeys: Es,
+          pressCustomButton: Es,
+          moveReplayFreecam: Es,
+          holdReplayFreecamVertical: Es,
+          respawn: Es,
+          wakeUp: Es,
+          requestLeaderboard: Es,
+          completeTask: Es,
+          setServerCookie: Es,
+          achievementRequest: Es,
+          answerUiRequest: Es,
+          chooseRewardedAd: Es,
+          setCameraZoom: Es,
+          setFreeCameraMovesFly: Es,
+          setBlockHighlight: Es,
+          setCrosshairInteractPrompt: Es,
+          setLookSensitivity: Es,
+          replayAction: Es,
+          setReplayPlaying: Es,
+          seekReplay: Es,
+          setReplayCameraMode: Es,
+          syncReplayCameraMode: Es,
+          setReplayCameraKeyframe: Es,
+          moveReplayCameraKeyframe: Es,
+          deleteReplayCameraKeyframes: Es,
+          setReplayPlaybackMark: Es,
           cropReplay: () => !1,
-          holdReplayForShaderPackFailure: uN,
-          exportReplayVideo: uN,
-          toggleRecording: uN,
-          saveClip: uN,
-          setRecorderPrefs: uN,
-          setReplayViewerOpen: uN
+          holdReplayForShaderPackFailure: Es,
+          exportReplayVideo: Es,
+          toggleRecording: Es,
+          saveClip: Es,
+          setRecorderPrefs: Es,
+          setReplayViewerOpen: Es
         },
         queries: {
           enchantingOffer: () => ({
             perks: [],
             options: []
           }),
-          worldCodeAiChunk: () => tN.d,
-          worldCodeAiGameState: () => tN.f
+          worldCodeAiChunk: () => us.c,
+          worldCodeAiGameState: () => us.d
         },
         lookups: {
-          localPos: () => KN,
+          localPos: () => Ks,
           targetedBlockPos: () => null,
           blockAtViewPoint: () => null,
           momentumFrac: () => 0,
@@ -561,333 +561,333 @@ export const modules = {
         }
       }
   },
-  45331: (NN, nN, eN) => {
-    eN.d(nN, {
-      b: () => ZN,
-      e: () => wN,
-      i: () => bN,
-      m: () => iN,
-      o: () => gN
+  45090: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => Fs,
+      f: () => ys,
+      g: () => zs,
+      h: () => Ds,
+      j: () => gs
     });
-    var tN = eN(43602),
-      ON = eN(423),
-      VN = eN(2468),
-      uN = eN(2482),
-      KN = eN(5750),
-      HN = eN(40944),
-      FN = eN(1650),
-      fN = eN(40084),
-      rN = eN(7235),
-      dN = eN(3970),
-      LN = eN(45335),
-      BN = eN(45343),
-      jN = eN(45388);
-    let TN = null;
+    var us = Gs(43301),
+      ns = Gs(394),
+      cs = Gs(2335),
+      Es = Gs(2349),
+      Ks = Gs(5624),
+      bs = Gs(40777),
+      os = Gs(1593),
+      Zs = Gs(39956),
+      Us = Gs(7093),
+      Ps = Gs(3853),
+      xs = Gs(45094),
+      qs = Gs(45096),
+      ks = Gs(45131);
+    let Qs = null;
 
-    function hN(NN) {
-      const nN = new Map,
-        eN = eN => {
-          if ("string" !== typeof eN) return;
-          let tN = nN.get(eN);
-          return void 0 === tN && (tN = NN(eN), void 0 !== tN && nN.set(eN, tN)), tN
+    function Ms(ss) {
+      const ws = new Map,
+        Gs = Gs => {
+          if ("string" !== typeof Gs) return;
+          let us = ws.get(Gs);
+          return void 0 === us && (us = ss(Gs), void 0 !== us && ws.set(Gs, us)), us
         };
       return new Proxy({}, {
-        get: (NN, nN) => eN(nN),
-        has: (NN, nN) => void 0 !== eN(nN)
+        get: (ss, ws) => Gs(ws),
+        has: (ss, ws) => void 0 !== Gs(ws)
       })
     }
 
-    function RN(NN) {
-      const nN = (0, KN.d)(NN);
-      return void 0 !== nN && (0, KN.h)(nN) === NN
+    function ls(ss) {
+      const ws = (0, Ks.c)(ss);
+      return void 0 !== ws && (0, Ks.e)(ws) === ss
     }
 
-    function XN(NN) {
-      var nN;
-      const eN = null === (nN = (0, fN.i)()) || void 0 === nN ? void 0 : nN.tables;
-      if (void 0 === eN || !RN(NN)) return;
-      const tN = {
-          displayName: eN.getDisplayName(NN)
+    function Cs(ss) {
+      var ws;
+      const Gs = null === (ws = (0, Zs.h)()) || void 0 === ws ? void 0 : ws.tables;
+      if (void 0 === Gs || !ls(ss)) return;
+      const us = {
+          displayName: Gs.getDisplayName(ss)
         },
-        ON = eN.getItemStat(NN, "description");
-      void 0 !== ON && null !== ON && (tN.description = ON);
+        ns = Gs.getItemStat(ss, "description");
+      void 0 !== ns && null !== ns && (us.description = ns);
       const {
-        rootName: VN
-      } = eN.getMetaInfo(NN);
-      VN !== NN && (tN.rootName = VN);
-      const uN = eN.getItemStat(NN, "armourReduction");
-      return void 0 !== uN && null !== uN && (tN.armourReduction = uN), tN
-    }(0, fN.v)((NN => {
-      TN = NN
+        rootName: cs
+      } = Gs.getMetaInfo(ss);
+      cs !== ss && (us.rootName = cs);
+      const Es = Gs.getItemStat(ss, "armourReduction");
+      return void 0 !== Es && null !== Es && (us.armourReduction = Es), us
+    }(0, Zs.u)((ss => {
+      Qs = ss
     }));
-    const YN = (0, uN.f)("DisplayName", "Description");
+    const ms = (0, Es.h)("DisplayName", "Description");
 
-    function gN() {
-      return Boolean(VN.e.get("useInventory") && VN.e.get("useFullInventory"))
+    function gs() {
+      return Boolean(cs.e.get("useInventory") && cs.e.get("useFullInventory"))
     }
-    let JN = null;
-    const iN = {
+    let rs = null;
+    const Ds = {
         inventory: function() {
-          const NN = jN.e.states.inventory;
-          let nN = null;
-          const eN = NN => {
-            var eN;
-            return null === NN.chest ? NN : ((null === (eN = nN) || void 0 === eN ? void 0 : eN.from) === NN && nN.chestVersion === (0, BN.c)() || (nN = {
-              from: NN,
-              chestVersion: (0, BN.c)(),
+          const ss = ks.d.states.inventory;
+          let ws = null;
+          const Gs = ss => {
+            var Gs;
+            return null === ss.chest ? ss : ((null === (Gs = ws) || void 0 === Gs ? void 0 : Gs.from) === ss && ws.chestVersion === (0, qs.b)() || (ws = {
+              from: ss,
+              chestVersion: (0, qs.b)(),
               view: {
-                ...NN,
-                chest: (0, BN.j)(NN.chest)
+                ...ss,
+                chest: (0, qs.n)(ss.chest)
               }
-            }), nN.view)
+            }), ws.view)
           };
           return {
-            current: () => eN(NN.current()),
-            watch: nN => NN.watch((NN => {
-              nN(eN(NN))
+            current: () => Gs(ss.current()),
+            watch: ws => ss.watch((ss => {
+              ws(Gs(ss))
             }))
           }
         }(),
-        crafting: jN.e.states.crafting,
+        crafting: ks.d.states.crafting,
         stationItems: {
           current() {
-            var NN;
-            return (null === (NN = JN) || void 0 === NN ? void 0 : NN.namesVersion) !== (0, KN.i)() && (JN = {
-              namesVersion: (0, KN.i)(),
+            var ss;
+            return (null === (ss = rs) || void 0 === ss ? void 0 : ss.namesVersion) !== (0, Ks.g)() && (rs = {
+              namesVersion: (0, Ks.g)(),
               items: {
-                enchantable: hN((NN => {
-                  const nN = (0, KN.d)(NN);
-                  return void 0 !== nN && null !== TN && TN.enchantmentPerksOf(nN).length > 0 || void 0
+                enchantable: Ms((ss => {
+                  const ws = (0, Ks.c)(ss);
+                  return void 0 !== ws && null !== Qs && Qs.enchantmentPerksOf(ws).length > 0 || void 0
                 })),
-                salvageable: hN((NN => !(!RN(NN) || null === (0, HN.c)(NN)) || void 0))
+                salvageable: Ms((ss => !(!ls(ss) || null === (0, bs.e)(ss)) || void 0))
               }
-            }), JN.items
+            }), rs.items
           },
           watch: () => () => {}
         },
         itemInfo: function() {
-          let NN = null;
-          const nN = () => {
-            var nN;
-            return (null === (nN = NN) || void 0 === nN ? void 0 : nN.namesVersion) !== (0, KN.i)() && (NN = {
-              namesVersion: (0, KN.i)(),
-              infos: hN(XN)
-            }), NN.infos
+          let ss = null;
+          const ws = () => {
+            var ws;
+            return (null === (ws = ss) || void 0 === ws ? void 0 : ws.namesVersion) !== (0, Ks.g)() && (ss = {
+              namesVersion: (0, Ks.g)(),
+              infos: Ms(Cs)
+            }), ss.infos
           };
           return {
-            current: nN,
-            watch: eN => (0, uN.n)((tN => {
-              tN.some(YN) && (NN = null, eN(nN()))
+            current: ws,
+            watch: Gs => (0, Es.r)((us => {
+              us.some(ms) && (ss = null, Gs(ws()))
             }))
           }
         }(),
-        creativeVisibility: (0, uN.j)((function() {
-          const NN = {};
-          for (const ON of null !== (nN = null === (eN = TN) || void 0 === eN ? void 0 : eN.creativeItemIds()) && void 0 !== nN ? nN : []) {
-            var nN, eN, uN, HN;
-            const FN = (0, KN.h)(ON);
-            if (void 0 === FN) continue;
-            const fN = null !== (uN = VN.e.get((0, tN.f)(FN, "showInCreativeInven"))) && void 0 !== uN ? uN : null === (HN = TN) || void 0 === HN ? void 0 : HN.showInCreativeInvenOf(ON);
-            "boolean" === typeof fN && (NN[FN] = fN)
+        creativeVisibility: (0, Es.l)((function() {
+          const ss = {};
+          for (const ns of null !== (ws = null === (Gs = Qs) || void 0 === Gs ? void 0 : Gs.creativeItemIds()) && void 0 !== ws ? ws : []) {
+            var ws, Gs, Es, bs;
+            const os = (0, Ks.e)(ns);
+            if (void 0 === os) continue;
+            const Zs = null !== (Es = cs.e.get((0, us.g)(os, "showInCreativeInven"))) && void 0 !== Es ? Es : null === (bs = Qs) || void 0 === bs ? void 0 : bs.showInCreativeInvenOf(ns);
+            "boolean" === typeof Zs && (ss[os] = Zs)
           }
           return {
-            publicLobby: (0, ON.E)((0, FN.b)().lobbyName),
-            shownInGame: NN
+            publicLobby: (0, ns.C)((0, os.b)().lobbyName),
+            shownInGame: ss
           }
-        }), ["connectedGameChanged"], (0, uN.f)("ShowInCreativeInven")),
-        fullInventory: (0, uN.j)(gN, [], (0, uN.g)("useInventory", "useFullInventory"))
+        }), ["connectedGameChanged"], (0, Es.h)("ShowInCreativeInven")),
+        fullInventory: (0, Es.l)(gs, [], (0, Es.i)("useInventory", "useFullInventory"))
       },
-      wN = {
-        inventoryDropRequested: jN.e.events.inventoryDropRequested,
-        chestToggled: jN.e.events.chestToggled,
-        chestRefreshed: jN.e.events.chestRefreshed,
-        inventorySynced: jN.e.events.inventorySynced,
-        enchantingTableOpened: jN.e.events.enchantingTableOpened
+      ys = {
+        inventoryDropRequested: ks.d.events.inventoryDropRequested,
+        chestToggled: ks.d.events.chestToggled,
+        chestRefreshed: ks.d.events.chestRefreshed,
+        inventorySynced: ks.d.events.inventorySynced,
+        enchantingTableOpened: ks.d.events.enchantingTableOpened
       },
-      ZN = {
-        removeInventoryItem: jN.e.commands.removeInventoryItem,
-        swapInventorySlots: jN.e.commands.swapInventorySlots,
-        moveInventoryItem: jN.e.commands.moveInventoryItem,
-        quickMoveInventoryItem: jN.e.commands.quickMoveInventoryItem,
-        closeChest: jN.e.commands.closeChest,
-        setInventoryOpen(NN) {
-          (0, rN.h)(dN.v.InventoryOpen, NN ? dN.v.InventoryOpen : 0)
+      Fs = {
+        removeInventoryItem: ks.d.commands.removeInventoryItem,
+        swapInventorySlots: ks.d.commands.swapInventorySlots,
+        moveInventoryItem: ks.d.commands.moveInventoryItem,
+        quickMoveInventoryItem: ks.d.commands.quickMoveInventoryItem,
+        closeChest: ks.d.commands.closeChest,
+        setInventoryOpen(ss) {
+          (0, Us.f)(Ps.D.InventoryOpen, ss ? Ps.D.InventoryOpen : 0)
         },
-        focusCrafting: jN.e.commands.focusCrafting,
-        craftRecipe: jN.e.commands.craftRecipe,
-        salvageItem: jN.e.commands.salvageItem,
-        enchantItem: jN.e.commands.enchantItem,
-        changeIronChestPasskey(NN) {
-          var nN;
+        focusCrafting: ks.d.commands.focusCrafting,
+        craftRecipe: ks.d.commands.craftRecipe,
+        salvageItem: ks.d.commands.salvageItem,
+        enchantItem: ks.d.commands.enchantItem,
+        changeIronChestPasskey(ss) {
+          var ws;
           let {
-            pos: eN,
-            gF: tN
-          } = NN;
-          null === (nN = (0, fN.i)()) || void 0 === nN || nN.send(LN.c.ChangeIronChestPasskey, (0, LN.h)({
-            rO: eN,
-            gF: tN
+            pos: Gs,
+            mj: us
+          } = ss;
+          null === (ws = (0, Zs.h)()) || void 0 === ws || ws.send(xs.c.ChangeIronChestPasskey, (0, xs.h)({
+            un: Gs,
+            mj: us
           }))
         },
-        openIronChest(NN) {
-          var nN;
+        openIronChest(ss) {
+          var ws;
           let {
-            pos: eN,
-            gF: tN
-          } = NN;
-          null === (nN = (0, fN.i)()) || void 0 === nN || nN.send(LN.c.OpenIronChest, (0, LN.E)({
-            rO: eN,
-            gF: tN
+            pos: Gs,
+            mj: us
+          } = ss;
+          null === (ws = (0, Zs.h)()) || void 0 === ws || ws.send(xs.c.OpenIronChest, (0, xs.B)({
+            un: Gs,
+            mj: us
           }))
         }
       },
-      bN = {
-        enchantingOffer: jN.e.queries.enchantingOffer
+      zs = {
+        enchantingOffer: ks.d.queries.enchantingOffer
       }
   },
-  40038: (NN, nN, eN) => {
-    eN.d(nN, {
-      b: () => tN,
-      e: () => fN,
-      f: () => uN,
-      h: () => ON,
-      i: () => KN,
-      j: () => FN
+  39913: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => us,
+      f: () => Zs,
+      i: () => Es,
+      m: () => ns,
+      n: () => Ks,
+      o: () => os
     });
-    class tN extends Error {
+    class us extends Error {
       constructor() {
         super(...arguments), this.name = "CoreCorruption"
       }
     }
 
-    function ON(NN) {
-      return NN instanceof RangeError && /call stack/i.test(NN.message) || NN instanceof Error && "InternalError" === NN.name && /recursion/i.test(NN.message)
+    function ns(ss) {
+      return ss instanceof RangeError && /call stack/i.test(ss.message) || ss instanceof Error && "InternalError" === ss.name && /recursion/i.test(ss.message)
     }
-    const VN = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
+    const cs = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
 
-    function uN(NN) {
-      var nN;
-      return NN instanceof WebAssembly.RuntimeError || NN instanceof tN || ON(NN) && VN.test(null !== (nN = NN.stack) && void 0 !== nN ? nN : "")
-    }
-
-    function KN(NN, nN) {
-      if (uN(NN)) throw NN;
-      console.error(nN, NN)
+    function Es(ss) {
+      var ws;
+      return ss instanceof WebAssembly.RuntimeError || ss instanceof us || ns(ss) && cs.test(null !== (ws = ss.stack) && void 0 !== ws ? ws : "")
     }
 
-    function HN(NN, nN, eN, ON, VN) {
-      if (nN % ON !== 0 || nN + eN > NN.byteLength) throw new tN(`${VN}: ${eN} bytes at ${nN}, ${ON}-aligned, outside ${NN.byteLength} bytes of memory`)
+    function Ks(ss, ws) {
+      if (Es(ss)) throw ss;
+      console.error(ws, ss)
     }
 
-    function FN(NN, nN, eN, tN, ON) {
-      return 0 === eN ? null : (HN(nN, eN, tN * NN.BYTES_PER_ELEMENT, NN.BYTES_PER_ELEMENT, ON), new NN(nN, eN, tN))
+    function bs(ss, ws, Gs, ns, cs) {
+      if (ws % ns !== 0 || ws + Gs > ss.byteLength) throw new us(`${cs}: ${Gs} bytes at ${ws}, ${ns}-aligned, outside ${ss.byteLength} bytes of memory`)
     }
 
-    function fN(NN, nN, eN, tN, ON) {
-      return 0 === nN ? null : (HN(NN, nN, eN, tN, ON), new DataView(NN, nN, eN))
+    function os(ss, ws, Gs, us, ns) {
+      return 0 === Gs ? null : (bs(ws, Gs, us * ss.BYTES_PER_ELEMENT, ss.BYTES_PER_ELEMENT, ns), new ss(ws, Gs, us))
+    }
+
+    function Zs(ss, ws, Gs, us, ns) {
+      return 0 === ws ? null : (bs(ss, ws, Gs, us, ns), new DataView(ss, ws, Gs))
     }
   },
-  40084: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => tN,
-      e: () => hN,
-      i: () => jN,
-      j: () => TN,
-      n: () => dN,
-      o: () => LN,
-      s: () => fN,
-      v: () => rN,
-      x: () => BN
+  39956: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => us,
+      g: () => Ms,
+      h: () => ks,
+      j: () => Qs,
+      m: () => Ps,
+      q: () => xs,
+      r: () => Zs,
+      u: () => Us,
+      y: () => qs
     });
-    class tN extends Error {
-      constructor(NN) {
-        super(`the join's code did not load: ${NN instanceof Error?NN.message:String(NN)}`, {
-          cause: NN
-        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === NN || void 0 === NN ? void 0 : NN.request
+    class us extends Error {
+      constructor(ss) {
+        super(`the join's code did not load: ${ss instanceof Error?ss.message:String(ss)}`, {
+          cause: ss
+        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === ss || void 0 === ss ? void 0 : ss.request
       }
     }
-    let ON = null,
-      VN = null,
-      uN = null;
-    const KN = [];
-    let HN = null;
+    let ns = null,
+      cs = null,
+      Es = null;
+    const Ks = [];
+    let bs = null;
 
-    function FN(NN, nN) {
+    function os(ss, ws) {
       try {
-        NN(nN)
-      } catch (eN) {
-        console.error("[bloxd-wasm-client] the game chunk's listener failed", eN)
+        ss(ws)
+      } catch (Gs) {
+        console.error("[bloxd-wasm-client] the game chunk's listener failed", Gs)
       }
     }
 
-    function fN() {
-      return HN
+    function Zs() {
+      return bs
     }
 
-    function rN(NN) {
-      KN.push(NN), null !== HN && FN(NN, HN)
+    function Us(ss) {
+      Ks.push(ss), null !== bs && os(ss, bs)
     }
 
-    function dN(NN) {
-      return ON ??= Promise.all([eN.e(94), eN.e(127), eN.e(97), eN.e(180), eN.e(101), eN.e(251), eN.e(289), eN.e(280), eN.e(125), eN.e(105), eN.e(104), eN.e(146), eN.e(346), eN.e(275), eN.e(347), eN.e(250), eN.e(55), eN.e(188), eN.e(118), eN.e(232), eN.e(147), eN.e(348), eN.e(78)]).then((() => eN(46594))).then((nN => {
-        nN.loadAudio(NN), HN = nN;
-        for (const NN of KN) FN(NN, nN);
-        return nN
-      })).catch((NN => {
-        throw ON = null, NN
-      })), ON
+    function Ps(ss) {
+      return ns ??= Promise.all([Gs.e(94), Gs.e(127), Gs.e(97), Gs.e(180), Gs.e(101), Gs.e(251), Gs.e(289), Gs.e(280), Gs.e(125), Gs.e(105), Gs.e(104), Gs.e(146), Gs.e(346), Gs.e(275), Gs.e(347), Gs.e(250), Gs.e(55), Gs.e(188), Gs.e(118), Gs.e(232), Gs.e(147), Gs.e(348), Gs.e(78)]).then((() => Gs(46319))).then((ws => {
+        ws.loadAudio(ss), bs = ws;
+        for (const ss of Ks) os(ss, ws);
+        return ws
+      })).catch((ss => {
+        throw ns = null, ss
+      })), ns
     }
-    async function LN(NN, nN) {
+    async function xs(ss, ws) {
       try {
-        const eN = await dN(NN);
-        await eN.loadClientGame(nN)
-      } catch (eN) {
-        throw new tN(eN)
+        const Gs = await Ps(ss);
+        await Gs.loadClientGame(ws)
+      } catch (Gs) {
+        throw new us(Gs)
       }
     }
 
-    function BN(NN, nN) {
-      VN = {
-        running: NN,
-        shell: nN
+    function qs(ss, ws) {
+      cs = {
+        running: ss,
+        shell: ws
       }
     }
 
-    function jN() {
-      return uN
+    function ks() {
+      return Es
     }
-    async function TN(NN) {
-      const nN = VN;
-      if ((null === nN || void 0 === nN ? void 0 : nN.running) !== NN) throw new Error("the core's session has ended");
-      const eN = await dN(nN.shell.audio).catch((NN => {
-        throw new tN(NN)
+    async function Qs(ss) {
+      const ws = cs;
+      if ((null === ws || void 0 === ws ? void 0 : ws.running) !== ss) throw new Error("the core's session has ended");
+      const Gs = await Ps(ws.shell.audio).catch((ss => {
+        throw new us(ss)
       }));
-      if (null !== uN) return uN;
-      if (VN !== nN || NN.isStopped) throw new Error("the core stopped while the game code loaded");
-      if (uN = eN.startGameHost(NN, nN.shell), null === uN) throw new Error("the core's shared tables didn't read, so the game can't start");
-      return uN
+      if (null !== Es) return Es;
+      if (cs !== ws || ss.isStopped) throw new Error("the core stopped while the game code loaded");
+      if (Es = Gs.startGameHost(ss, ws.shell), null === Es) throw new Error("the core's shared tables didn't read, so the game can't start");
+      return Es
     }
 
-    function hN() {
-      null !== uN && (null !== HN ? HN.endGameHost(uN) : uN.closeGame()), uN = null, VN = null
+    function Ms() {
+      null !== Es && (null !== bs ? bs.endGameHost(Es) : Es.closeGame()), Es = null, cs = null
     }
   },
-  43602: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => VN,
-      f: () => KN
+  43301: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => cs,
+      g: () => Ks
     });
-    var tN = eN(448),
-      ON = eN(6421);
-    const VN = new Set(ON.n),
-      uN = new Map;
+    var us = Gs(418),
+      ns = Gs(6265);
+    const cs = new Set(ns.o),
+      Es = new Map;
 
-    function KN(NN, nN) {
-      let eN = uN.get(nN);
-      void 0 === eN && (eN = new Map, uN.set(nN, eN));
-      let ON = eN.get(NN);
-      return void 0 === ON && (ON = `${NN}${(0,tN.F)(nN)}`, eN.set(NN, ON)), ON
+    function Ks(ss, ws) {
+      let Gs = Es.get(ws);
+      void 0 === Gs && (Gs = new Map, Es.set(ws, Gs));
+      let ns = Gs.get(ss);
+      return void 0 === ns && (ns = `${ss}${(0,us.A)(ws)}`, Gs.set(ss, ns)), ns
     }
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

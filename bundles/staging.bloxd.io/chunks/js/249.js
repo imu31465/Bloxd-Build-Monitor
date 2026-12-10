@@ -1,269 +1,269 @@
 export const id = 249;
 export const ids = [249];
 export const modules = {
-  40293: (NN, nN, eN) => {
-    eN.r(nN), eN.d(nN, {
-      isMoreOptionsInFooter: () => PN,
-      isOnboardingShort: () => EN,
-      showOnboardingPopup: () => mN
+  40163: (ss, ws, Gs) => {
+    Gs.r(ws), Gs.d(ws, {
+      isMoreOptionsInFooter: () => Ns,
+      isOnboardingShort: () => Xs,
+      showOnboardingPopup: () => As
     });
-    var tN = eN(77),
-      ON = eN(1354),
-      VN = eN.n(ON),
-      uN = eN(1441),
-      KN = eN(1515),
-      HN = eN(1666),
-      FN = eN(2707),
-      fN = eN(1797),
-      rN = eN(1229),
-      dN = eN(6208),
-      LN = eN(1918),
-      BN = eN(448),
-      jN = eN(1916),
-      TN = eN(3064),
-      hN = eN(1375),
-      RN = eN(37524),
-      XN = eN(3953),
-      YN = eN(2757),
-      gN = eN(1373),
-      JN = eN(1709),
-      iN = eN(1521);
-    const wN = "OnboardingMorePanel";
+    var us = Gs(67),
+      ns = Gs(1294),
+      cs = Gs.n(ns),
+      Es = Gs(1389),
+      Ks = Gs(1473),
+      bs = Gs(1618),
+      os = Gs(2585),
+      Zs = Gs(1733),
+      Us = Gs(1164),
+      Ps = Gs(6040),
+      xs = Gs(1860),
+      qs = Gs(418),
+      ks = Gs(1852),
+      Qs = Gs(2930),
+      Ms = Gs(1315),
+      ls = Gs(37444),
+      Cs = Gs(3841),
+      ms = Gs(2643),
+      gs = Gs(1311),
+      rs = Gs(1656),
+      Ds = Gs(1481);
+    const ys = "OnboardingMorePanel";
 
-    function ZN(NN) {
+    function Fs(ss) {
       let {
-        open: nN,
-        onToggle: eN
-      } = NN;
+        open: ws,
+        onToggle: Gs
+      } = ss;
       const {
-        t: tN
-      } = (0, uN.D)();
-      return (0, iN.jsxs)("button", {
+        t: us
+      } = (0, Es.B)();
+      return (0, Ds.jsxs)("button", {
         type: "button",
         className: "OnboardingMoreOptions",
-        "aria-expanded": nN,
-        "aria-controls": nN ? wN : void 0,
+        "aria-expanded": ws,
+        "aria-controls": ws ? ys : void 0,
         onClick: () => {
-          nN || (0, dN.j)("more"), eN()
+          ws || (0, Ps.g)("more"), Gs()
         },
-        children: [tN("homePage:onboardingMoreOptions"), (0, iN.jsx)(JN.d, {
-          name: nN ? "caret-up" : "caret-down"
+        children: [us("homePage:onboardingMoreOptions"), (0, Ds.jsx)(rs.e, {
+          name: ws ? "caret-up" : "caret-down"
         })]
       })
     }
-    const bN = Object.entries(LN.c).filter((NN => {
-      let [, nN] = NN;
-      return "default" === nN.cosmeticPack
+    const zs = Object.entries(xs.d).filter((ss => {
+      let [, ws] = ss;
+      return "default" === ws.cosmeticPack
     }));
 
-    function GN(NN) {
-      return jN.b.default.colourGroups[NN].colours.map(((NN, nN) => {
+    function Os(ss) {
+      return ks.d.default.colourGroups[ss].colours.map(((ss, ws) => {
         let {
-          rbg: eN,
-          order: tN
-        } = NN;
+          rbg: Gs,
+          order: us
+        } = ss;
         return {
-          rbg: eN,
-          order: tN,
-          index: nN
+          rbg: Gs,
+          order: us,
+          index: ws
         }
-      })).sort(((NN, nN) => NN.order - nN.order))
+      })).sort(((ss, ws) => ss.order - ws.order))
     }
-    const sN = GN("eyes"),
-      cN = GN("skin");
+    const Is = Os("eyes"),
+      es = Os("skin");
 
-    function oN(NN, nN) {
-      var eN;
-      if (void 0 === nN || "default" !== (null === (eN = (0, TN.n)(NN, nN)) || void 0 === eN ? void 0 : eN.cosmeticPack)) return null;
-      const tN = (0, TN.k)(nN);
-      return tN && [tN[0], Number(tN[1])]
-    }
-
-    function yN(NN, nN, eN) {
-      return `${NN}_${nN}_${eN}`
+    function Bs(ss, ws) {
+      var Gs;
+      if (void 0 === ws || "default" !== (null === (Gs = (0, Qs.n)(ss, ws)) || void 0 === Gs ? void 0 : Gs.cosmeticPack)) return null;
+      const us = (0, Qs.k)(ws);
+      return us && [us[0], Number(us[1])]
     }
 
-    function CN(NN) {
+    function Hs(ss, ws, Gs) {
+      return `${ss}_${ws}_${Gs}`
+    }
+
+    function Ts(ss) {
       let {
-        label: nN,
-        colours: eN,
-        picked: tN,
-        onPick: ON
-      } = NN;
+        label: ws,
+        colours: Gs,
+        picked: us,
+        onPick: ns
+      } = ss;
       const {
-        t: KN
-      } = (0, uN.D)();
-      return (0, iN.jsxs)("div", {
+        t: Ks
+      } = (0, Es.B)();
+      return (0, Ds.jsxs)("div", {
         className: "OnboardingColours",
-        children: [(0, iN.jsx)("div", {
+        children: [(0, Ds.jsx)("div", {
           className: "OnboardingColoursLabel",
-          children: nN
-        }), (0, iN.jsx)("div", {
+          children: ws
+        }), (0, Ds.jsx)("div", {
           className: "OnboardingSwatches",
           role: "radiogroup",
-          "aria-label": nN,
-          children: eN.map(((NN, nN) => {
+          "aria-label": ws,
+          children: Gs.map(((ss, ws) => {
             let {
-              rbg: eN,
-              index: uN
-            } = NN;
-            return (0, iN.jsx)("button", {
+              rbg: Gs,
+              index: Es
+            } = ss;
+            return (0, Ds.jsx)("button", {
               type: "button",
-              className: VN()("OnboardingSwatch", {
-                OnboardingSwatchSelected: uN === tN
+              className: cs()("OnboardingSwatch", {
+                OnboardingSwatchSelected: Es === us
               }),
               style: {
-                backgroundColor: `rgb(${eN.join(",")})`
+                backgroundColor: `rgb(${Gs.join(",")})`
               },
               role: "radio",
-              "aria-checked": uN === tN,
-              "aria-label": KN("homePage:onboardingColour", {
-                number: nN + 1
+              "aria-checked": Es === us,
+              "aria-label": Ks("homePage:onboardingColour", {
+                number: ws + 1
               }),
               onClick: () => {
-                ON(uN)
+                ns(Es)
               }
-            }, uN)
+            }, Es)
           }))
         })]
       })
     }
 
-    function MN(NN) {
+    function hs(ss) {
       let {
-        moreOptions: nN,
-        onToggleMoreOptions: eN,
-        moreOptionsBelowPresets: ON
-      } = NN;
+        moreOptions: ws,
+        onToggleMoreOptions: Gs,
+        moreOptionsBelowPresets: ns
+      } = ss;
       const {
-        t: KN
-      } = (0, uN.D)(), {
-        userContext: HN,
-        isUserContextUpdating: FN
-      } = (0, gN.b)(), [, fN] = (0, tN.useReducer)((NN => NN + 1), 0), rN = (0, tN.useRef)({}), LN = (0, tN.useRef)(null), jN = (0, tN.useRef)({}), TN = (0, YN.e)(), JN = {
-        ...HN.getPlayerCosmetics(),
-        ...LN.current
-      }, GN = (0, tN.useRef)(null);
-      (0, tN.useEffect)((() => {
-        var NN;
-        nN && (null === (NN = GN.current) || void 0 === NN || NN.scrollIntoView({
+        t: Ks
+      } = (0, Es.B)(), {
+        userContext: bs,
+        isUserContextUpdating: os
+      } = (0, gs.d)(), [, Zs] = (0, us.useReducer)((ss => ss + 1), 0), Us = (0, us.useRef)({}), xs = (0, us.useRef)(null), ks = (0, us.useRef)({}), Qs = (0, ms.e)(), rs = {
+        ...bs.getPlayerCosmetics(),
+        ...xs.current
+      }, Os = (0, us.useRef)(null);
+      (0, us.useEffect)((() => {
+        var ss;
+        ws && (null === (ss = Os.current) || void 0 === ss || ss.scrollIntoView({
           block: "nearest"
         }))
-      }), [nN]);
-      const MN = (NN, nN) => {
-          (0, RN.b)(NN, Object.entries(nN)), TN.current ? fN() : NN.publishUpdateIfCurrent()
+      }), [ws]);
+      const hs = (ss, ws) => {
+          (0, ls.d)(ss, Object.entries(ws)), Qs.current ? Zs() : ss.publishUpdateIfCurrent()
         },
-        DN = function(NN) {
+        Ss = function(ss) {
           let {
-            isDefault: nN = !1
+            isDefault: ws = !1
           } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          const eN = {
-            ...!FN && HN.isLoggedIn() ? jN.current : LN.current,
-            ...NN
+          const Gs = {
+            ...!os && bs.isLoggedIn() ? ks.current : xs.current,
+            ...ss
           };
-          if (!FN) return LN.current = null, jN.current = {}, void MN(HN, eN);
-          LN.current = eN, nN || (jN.current = {
-            ...jN.current,
-            ...NN
-          }), fN(), hN.userContextManager.getCurrentUserContext().then((NN => {
-            if (LN.current !== eN) return;
-            LN.current = null;
-            const nN = jN.current;
-            jN.current = {};
-            const tN = NN.isLoggedIn() ? nN : eN;
-            0 !== Object.keys(tN).length ? MN(NN, tN) : TN.current && fN()
-          })).catch((NN => {
-            console.warn("Couldn't put on the onboarding look held for the account", NN), LN.current === eN && (LN.current = null, jN.current = {}, TN.current && fN())
+          if (!os) return xs.current = null, ks.current = {}, void hs(bs, Gs);
+          xs.current = Gs, ws || (ks.current = {
+            ...ks.current,
+            ...ss
+          }), Zs(), Ms.userContextManager.getCurrentUserContext().then((ss => {
+            if (xs.current !== Gs) return;
+            xs.current = null;
+            const ws = ks.current;
+            ks.current = {};
+            const us = ss.isLoggedIn() ? ws : Gs;
+            0 !== Object.keys(us).length ? hs(ss, us) : Qs.current && Zs()
+          })).catch((ss => {
+            console.warn("Couldn't put on the onboarding look held for the account", ss), xs.current === Gs && (xs.current = null, ks.current = {}, Qs.current && Zs())
           }))
         },
-        pN = (0, tN.useRef)(!1);
-      (0, tN.useEffect)((() => {
-        pN.current || (pN.current = !0, !FN && HN.isLoggedIn() || DN((0, BN.Hc)(bN)[1].cosmetics, {
+        ts = (0, us.useRef)(!1);
+      (0, us.useEffect)((() => {
+        ts.current || (ts.current = !0, !os && bs.isLoggedIn() || Ss((0, qs.oc)(zs)[1].cosmetics, {
           isDefault: !0
         }))
-      }), []), (0, tN.useEffect)((() => () => {
-        HN.publishUpdateIfCurrent()
-      }), [HN]);
-      const vN = oN("eyes", JN.eyes),
-        IN = oN("skin", JN.skin);
-      return (0, iN.jsxs)(iN.Fragment, {
-        children: [(0, iN.jsx)("div", {
+      }), []), (0, us.useEffect)((() => () => {
+        bs.publishUpdateIfCurrent()
+      }), [bs]);
+      const Rs = Bs("eyes", rs.eyes),
+        Ws = Bs("skin", rs.skin);
+      return (0, Ds.jsxs)(Ds.Fragment, {
+        children: [(0, Ds.jsx)("div", {
           className: "OnboardingPresets",
-          children: bN.map(((NN, nN) => {
-            let [eN, {
-              cosmetics: tN
-            }] = NN;
-            const ON = function(NN, nN) {
-              return Object.entries(nN).every((nN => {
-                let [eN, tN] = nN;
-                return "skin" === eN || ("eyes" === eN ? (null === (ON = oN("eyes", NN.eyes)) || void 0 === ON ? void 0 : ON[0]) === (null === (VN = oN("eyes", tN)) || void 0 === VN ? void 0 : VN[0]) : NN[eN] === tN);
-                var ON, VN
+          children: zs.map(((ss, ws) => {
+            let [Gs, {
+              cosmetics: us
+            }] = ss;
+            const ns = function(ss, ws) {
+              return Object.entries(ws).every((ws => {
+                let [Gs, us] = ws;
+                return "skin" === Gs || ("eyes" === Gs ? (null === (ns = Bs("eyes", ss.eyes)) || void 0 === ns ? void 0 : ns[0]) === (null === (cs = Bs("eyes", us)) || void 0 === cs ? void 0 : cs[0]) : ss[Gs] === us);
+                var ns, cs
               }))
-            }(JN, tN);
-            return (0, iN.jsx)("button", {
+            }(rs, us);
+            return (0, Ds.jsx)("button", {
               type: "button",
-              className: VN()("OnboardingPreset", {
-                OnboardingPresetSelected: ON
+              className: cs()("OnboardingPreset", {
+                OnboardingPresetSelected: ns
               }),
-              "aria-label": KN("homePage:onboardingPreset", {
-                number: nN + 1
+              "aria-label": Ks("homePage:onboardingPreset", {
+                number: ws + 1
               }),
-              "aria-pressed": ON,
+              "aria-pressed": ns,
               onClick: () => {
-                (0, dN.j)(`preset.${eN}`);
+                (0, Ps.g)(`preset.${Gs}`);
                 const {
-                  eyes: NN,
-                  skin: nN
-                } = rN.current;
-                DN({
-                  ...tN,
-                  ...void 0 !== NN && {
-                    eyes: yN("eyes", oN("eyes", tN.eyes)[0], NN)
+                  eyes: ss,
+                  skin: ws
+                } = Us.current;
+                Ss({
+                  ...us,
+                  ...void 0 !== ss && {
+                    eyes: Hs("eyes", Bs("eyes", us.eyes)[0], ss)
                   },
-                  ...void 0 !== nN && {
-                    skin: yN("skin", "0", nN)
+                  ...void 0 !== ws && {
+                    skin: Hs("skin", "0", ws)
                   }
                 })
               },
-              children: (0, iN.jsx)("div", {
+              children: (0, Ds.jsx)("div", {
                 className: "OnboardingPresetImage",
                 style: {
-                  backgroundImage: `url(/textures/charSkins/previews/character_${eN}_preview.png)`
+                  backgroundImage: `url(/textures/charSkins/previews/character_${Gs}_preview.png)`
                 }
               })
-            }, eN)
+            }, Gs)
           }))
-        }), ON && (0, iN.jsx)(ZN, {
-          open: nN,
-          onToggle: eN
-        }), nN && (0, iN.jsxs)("div", {
-          ref: GN,
-          id: wN,
+        }), ns && (0, Ds.jsx)(Fs, {
+          open: ws,
+          onToggle: Gs
+        }), ws && (0, Ds.jsxs)("div", {
+          ref: Os,
+          id: ys,
           className: "OnboardingMore",
-          children: [(0, iN.jsx)("div", {
+          children: [(0, Ds.jsx)("div", {
             className: "OnboardingMorePreview",
-            children: (0, iN.jsx)(XN.e, {
-              cosmetics: JN
+            children: (0, Ds.jsx)(Cs.e, {
+              cosmetics: rs
             })
-          }), (0, iN.jsxs)("div", {
+          }), (0, Ds.jsxs)("div", {
             className: "OnboardingMoreColours",
-            children: [(0, iN.jsx)(CN, {
-              label: KN("homePage:onboardingEyeColour"),
-              colours: sN,
-              picked: null === vN || void 0 === vN ? void 0 : vN[1],
-              onPick: NN => {
-                var nN;
-                (0, dN.j)("eyes"), rN.current.eyes = NN, DN({
-                  eyes: yN("eyes", null !== (nN = null === vN || void 0 === vN ? void 0 : vN[0]) && void 0 !== nN ? nN : "0", NN)
+            children: [(0, Ds.jsx)(Ts, {
+              label: Ks("homePage:onboardingEyeColour"),
+              colours: Is,
+              picked: null === Rs || void 0 === Rs ? void 0 : Rs[1],
+              onPick: ss => {
+                var ws;
+                (0, Ps.g)("eyes"), Us.current.eyes = ss, Ss({
+                  eyes: Hs("eyes", null !== (ws = null === Rs || void 0 === Rs ? void 0 : Rs[0]) && void 0 !== ws ? ws : "0", ss)
                 })
               }
-            }), (0, iN.jsx)(CN, {
-              label: KN("homePage:onboardingSkinColour"),
-              colours: cN,
-              picked: null === IN || void 0 === IN ? void 0 : IN[1],
-              onPick: NN => {
-                (0, dN.j)("skin"), rN.current.skin = NN, DN({
-                  skin: yN("skin", "0", NN)
+            }), (0, Ds.jsx)(Ts, {
+              label: Ks("homePage:onboardingSkinColour"),
+              colours: es,
+              picked: null === Ws || void 0 === Ws ? void 0 : Ws[1],
+              onPick: ss => {
+                (0, Ps.g)("skin"), Us.current.skin = ss, Ss({
+                  skin: Hs("skin", "0", ss)
                 })
               }
             })]
@@ -271,495 +271,495 @@ export const modules = {
         })]
       })
     }
-    var DN = eN(935),
-      pN = eN(125),
-      vN = eN(2699);
+    var Ss = Gs(890),
+      ts = Gs(100),
+      Rs = Gs(2574);
 
-    function IN(NN) {
+    function Ws(ss) {
       let {
-        disabled: nN,
-        loading: eN,
-        onPress: tN,
-        withIcon: ON
-      } = NN;
+        disabled: ws,
+        loading: Gs,
+        onPress: us,
+        withIcon: ns
+      } = ss;
       const {
-        t: VN
-      } = (0, uN.D)();
-      return (0, iN.jsxs)(fN.f, {
+        t: cs
+      } = (0, Es.B)();
+      return (0, Ds.jsxs)(Zs.h, {
         className: "OnboardingSignInButton",
-        disabled: nN,
-        loading: eN,
-        onClick: tN,
-        children: [ON && (0, iN.jsx)(JN.d, {
+        disabled: ws,
+        loading: Gs,
+        onClick: us,
+        children: [ns && (0, Ds.jsx)(rs.e, {
           name: "user"
-        }), VN("appPrompts:signInAction")]
+        }), cs("appPrompts:signInAction")]
       })
     }
 
-    function SN(NN) {
+    function Vs(ss) {
       const {
-        t: nN
-      } = (0, uN.D)();
-      return (0, iN.jsxs)("div", {
+        t: ws
+      } = (0, Es.B)();
+      return (0, Ds.jsxs)("div", {
         className: "OnboardingSignIn",
-        children: [(0, iN.jsx)(JN.d, {
+        children: [(0, Ds.jsx)(rs.e, {
           className: "OnboardingSignInIcon",
           name: "user"
-        }), (0, iN.jsxs)("div", {
+        }), (0, Ds.jsxs)("div", {
           className: "OnboardingSignInText",
-          children: [(0, iN.jsx)("span", {
-            children: nN("appPrompts:signInTitle")
-          }), (0, iN.jsx)("span", {
+          children: [(0, Ds.jsx)("span", {
+            children: ws("appPrompts:signInTitle")
+          }), (0, Ds.jsx)("span", {
             className: "OnboardingSignInOptional",
-            children: nN("appPrompts:optional")
+            children: ws("appPrompts:optional")
           })]
-        }), (0, iN.jsx)(IN, {
-          ...NN,
+        }), (0, Ds.jsx)(Ws, {
+          ...ss,
           withIcon: !1
         })]
       })
     }
-    var kN = eN(1496),
-      UN = eN(21),
-      QN = eN(37276),
-      lN = eN(1811),
-      xN = eN(2092);
+    var Ls = Gs(1454),
+      ps = Gs(22),
+      vs = Gs(37157),
+      Ys = Gs(1749),
+      as = Gs(2034);
 
-    function aN(NN) {
+    function fs(ss) {
       const {
-        t: nN
-      } = (0, uN.D)(), {
-        userContext: eN,
-        isUserContextUpdating: ON
-      } = (0, gN.b)(), VN = ON ? null : eN.getPlayerName(), KN = (0, tN.useRef)(null), [HN, FN] = (0, tN.useState)((() => null === VN ? (0, kN.f)() : null)), [rN, LN] = (0, tN.useState)(null), [BN, jN] = (0, tN.useState)(!1), [TN, hN] = (0, tN.useState)(!1), RN = (0, tN.useRef)("jr"), XN = (0, YN.e)(), wN = (0, tN.useRef)(null !== HN), ZN = (0, tN.useRef)(!1), bN = (0, tN.useRef)(null), GN = null !== HN && void 0 !== HN ? HN : VN, sN = (0, tN.useRef)(null), cN = NN => {
-        KN.current && (KN.current.value = NN), FN(NN)
-      }, oN = (0, tN.useRef)(!1);
-      (0, tN.useEffect)((() => {
-        var NN, nN;
-        !TN && oN.current && (oN.current = !1, null === (NN = KN.current) || void 0 === NN || NN.focus(), null === (nN = KN.current) || void 0 === nN || nN.select())
-      }), [TN]);
-      const yN = (0, tN.useRef)(null);
-      (0, tN.useEffect)((() => {
-        var NN;
-        null !== rN && (null === (NN = yN.current) || void 0 === NN || NN.scrollIntoView({
+        t: ws
+      } = (0, Es.B)(), {
+        userContext: Gs,
+        isUserContextUpdating: ns
+      } = (0, gs.d)(), cs = ns ? null : Gs.getPlayerName(), Ks = (0, us.useRef)(null), [bs, os] = (0, us.useState)((() => null === cs ? (0, Ls.e)() : null)), [Us, xs] = (0, us.useState)(null), [qs, ks] = (0, us.useState)(!1), [Qs, Ms] = (0, us.useState)(!1), ls = (0, us.useRef)("Uo"), Cs = (0, ms.e)(), ys = (0, us.useRef)(null !== bs), Fs = (0, us.useRef)(!1), zs = (0, us.useRef)(null), Os = null !== bs && void 0 !== bs ? bs : cs, Is = (0, us.useRef)(null), es = ss => {
+        Ks.current && (Ks.current.value = ss), os(ss)
+      }, Bs = (0, us.useRef)(!1);
+      (0, us.useEffect)((() => {
+        var ss, ws;
+        !Qs && Bs.current && (Bs.current = !1, null === (ss = Ks.current) || void 0 === ss || ss.focus(), null === (ws = Ks.current) || void 0 === ws || ws.select())
+      }), [Qs]);
+      const Hs = (0, us.useRef)(null);
+      (0, us.useEffect)((() => {
+        var ss;
+        null !== Us && (null === (ss = Hs.current) || void 0 === ss || ss.scrollIntoView({
           block: "nearest"
         }))
-      }), [rN]);
-      const CN = (NN, nN) => {
-        const eN = document.activeElement === KN.current || oN.current;
-        hN(!0), LN(null), NN.then((NN => {
-          XN.current && (hN(!1), oN.current = eN, nN(NN))
+      }), [Us]);
+      const Ts = (ss, ws) => {
+        const Gs = document.activeElement === Ks.current || Bs.current;
+        Ms(!0), xs(null), ss.then((ss => {
+          Cs.current && (Ms(!1), Bs.current = Gs, ws(ss))
         }))
       };
-      (0, tN.useEffect)((() => {
-        var NN, nN;
-        UN.d.get("isTouchScreen") || (null === (NN = KN.current) || void 0 === NN || NN.focus(), null === (nN = KN.current) || void 0 === nN || nN.select())
+      (0, us.useEffect)((() => {
+        var ss, ws;
+        ps.e.get("isTouchScreen") || (null === (ss = Ks.current) || void 0 === ss || ss.focus(), null === (ws = Ks.current) || void 0 === ws || ws.select())
       }), []);
-      const MN = () => {
-          (0, dN.k)(RN.current), NN()
+      const hs = () => {
+          (0, Ps.i)(ls.current), ss()
         },
-        DN = (NN, nN) => {
-          var eN, tN;
-          if (bN.current === NN) return RN.current = null !== (eN = null === (tN = sN.current) || void 0 === tN ? void 0 : tN.outcome) && void 0 !== eN ? eN : "jr", void MN();
-          bN.current = NN, LN(nN)
+        Ss = (ss, ws) => {
+          var Gs, us;
+          if (zs.current === ss) return ls.current = null !== (Gs = null === (us = Is.current) || void 0 === us ? void 0 : us.outcome) && void 0 !== Gs ? Gs : "Uo", void hs();
+          zs.current = ss, xs(ws)
         },
-        pN = NN => "refused" === NN.outcome ? NN.message : nN((0, QN.f)(NN.failure)),
-        vN = NN => !(NN.length >= kN.i) && (LN({
+        ts = ss => "refused" === ss.outcome ? ss.message : ws((0, vs.f)(ss.failure)),
+        Rs = ss => !(ss.length >= Ls.l) && (xs({
           kind: "error",
-          message: nN("homePage:changeNameMinLengthError", {
-            length: kN.i
+          message: ws("homePage:changeNameMinLengthError", {
+            length: Ls.l
           })
         }), !0),
-        IN = NN => {
-          var tN, ON, uN;
-          NN.toLowerCase() !== (null === (tN = null !== (ON = null === (uN = sN.current) || void 0 === uN ? void 0 : uN.name) && void 0 !== ON ? ON : VN) || void 0 === tN ? void 0 : tN.toLowerCase()) ? vN(NN) || CN((0, QN.b)(eN, NN), (eN => {
-            "taken" !== eN.outcome ? "refused" !== eN.outcome && "failed" !== eN.outcome ? eN.name !== NN ? (RN.current = "suffixed", sN.current = {
-              name: eN.name,
-              outcome: RN.current
-            }, cN(eN.name), LN({
+        Ws = ss => {
+          var us, ns, Es;
+          ss.toLowerCase() !== (null === (us = null !== (ns = null === (Es = Is.current) || void 0 === Es ? void 0 : Es.name) && void 0 !== ns ? ns : cs) || void 0 === us ? void 0 : us.toLowerCase()) ? Rs(ss) || Ts((0, vs.e)(Gs, ss), (Gs => {
+            "taken" !== Gs.outcome ? "refused" !== Gs.outcome && "failed" !== Gs.outcome ? Gs.name !== ss ? (ls.current = "suffixed", Is.current = {
+              name: Gs.name,
+              outcome: ls.current
+            }, es(Gs.name), xs({
               kind: "suffixed",
-              taken: NN,
-              name: eN.name
-            })) : MN() : DN(NN, {
+              taken: ss,
+              name: Gs.name
+            })) : hs() : Ss(ss, {
               kind: "error",
-              message: pN(eN)
-            }) : DN(NN, {
+              message: ts(Gs)
+            }) : Ss(ss, {
               kind: "error",
-              message: nN("homePage:onboardingNameAllTaken")
+              message: ws("homePage:onboardingNameAllTaken")
             })
-          })) : MN()
+          })) : hs()
         };
-      (0, tN.useEffect)((() => {
-        if (!TN || null !== VN || !ZN.current) return;
-        const NN = setTimeout((() => {
-          ZN.current = !1, hN(!1), DN(GN, {
+      (0, us.useEffect)((() => {
+        if (!Qs || null !== cs || !Fs.current) return;
+        const ss = setTimeout((() => {
+          Fs.current = !1, Ms(!1), Ss(Os, {
             kind: "noAccount"
           })
         }), 2e4);
         return () => {
-          clearTimeout(NN)
+          clearTimeout(ss)
         }
-      }), [TN, VN]), (0, tN.useEffect)((() => {
-        if (null === VN) return;
-        const NN = wN.current && "jr" === RN.current && eN.isLoggedIn();
-        wN.current = !1, bN.current = null, "noAccount" === (null === rN || void 0 === rN ? void 0 : rN.kind) && LN(null), NN && cN(VN), ZN.current && (ZN.current = !1, hN(!1), IN(NN ? VN : GN))
-      }), [VN]);
-      const SN = "error" === (null === rN || void 0 === rN ? void 0 : rN.kind) ? rN.message : "noAccount" === (null === rN || void 0 === rN ? void 0 : rN.kind) ? nN("homePage:onboardingNameNoAccount") : null;
+      }), [Qs, cs]), (0, us.useEffect)((() => {
+        if (null === cs) return;
+        const ss = ys.current && "Uo" === ls.current && Gs.isLoggedIn();
+        ys.current = !1, zs.current = null, "noAccount" === (null === Us || void 0 === Us ? void 0 : Us.kind) && xs(null), ss && es(cs), Fs.current && (Fs.current = !1, Ms(!1), Ws(ss ? cs : Os))
+      }), [cs]);
+      const Vs = "error" === (null === Us || void 0 === Us ? void 0 : Us.kind) ? Us.message : "noAccount" === (null === Us || void 0 === Us ? void 0 : Us.kind) ? ws("homePage:onboardingNameNoAccount") : null;
       return {
-        field: (0, iN.jsxs)("div", {
+        field: (0, Ds.jsxs)("div", {
           className: "OnboardingNameField",
-          ref: yN,
-          onFocus: NN => {
-            NN.target === KN.current && jN(!0)
+          ref: Hs,
+          onFocus: ss => {
+            ss.target === Ks.current && ks(!0)
           },
-          children: [(0, iN.jsx)("div", {
+          children: [(0, Ds.jsx)("div", {
             className: "OnboardingSubtitle",
-            children: nN("general:name")
-          }), null === GN && (0, iN.jsx)(lN.c, {}), null !== GN && (0, iN.jsxs)("div", {
+            children: ws("general:name")
+          }), null === Os && (0, Ds.jsx)(Ys.d, {}), null !== Os && (0, Ds.jsxs)("div", {
             className: "OnboardingNameRow",
-            children: [(0, iN.jsx)(xN.d, {
+            children: [(0, Ds.jsx)(as.c, {
               className: "OnboardingNameInput",
-              ariaLabel: nN("general:name"),
-              maxLength: kN.h,
-              defaultValue: GN,
-              domRef: KN,
-              forcedText: TN ? GN : null,
+              ariaLabel: ws("general:name"),
+              maxLength: Ls.i,
+              defaultValue: Os,
+              domRef: Ks,
+              forcedText: Qs ? Os : null,
               onEnter: () => {
-                var NN;
-                null === (NN = KN.current) || void 0 === NN || NN.blur()
+                var ss;
+                null === (ss = Ks.current) || void 0 === ss || ss.blur()
               },
-              onValueChange: NN => {
-                const eN = (0, kN.n)(NN);
-                eN !== NN && KN.current && (KN.current.value = eN), LN(eN !== NN ? {
+              onValueChange: ss => {
+                const Gs = (0, Ls.s)(ss);
+                Gs !== ss && Ks.current && (Ks.current.value = Gs), xs(Gs !== ss ? {
                   kind: "error",
-                  message: nN("homePage:nameCharacters")
-                } : null), eN !== GN && (RN.current = "changed"), FN(eN)
+                  message: ws("homePage:nameCharacters")
+                } : null), Gs !== Os && (ls.current = "changed"), os(Gs)
               }
-            }), (0, iN.jsx)(fN.f, {
+            }), (0, Ds.jsx)(Zs.h, {
               className: "OnboardingRandomName",
-              ariaLabel: nN("homePage:onboardingRandomName"),
-              disabled: TN,
+              ariaLabel: ws("homePage:onboardingRandomName"),
+              disabled: Qs,
               onClick: () => {
                 (() => {
-                  if (LN(null), null === VN || eN.isLoggedIn()) return cN((0, kN.f)()), void(RN.current = "rolled");
-                  CN((0, QN.j)(eN), (NN => {
-                    var nN, tN;
-                    if ("refused" === NN.outcome || "failed" === NN.outcome) return cN(eN.getPlayerName()), RN.current = null !== (nN = null === (tN = sN.current) || void 0 === tN ? void 0 : tN.outcome) && void 0 !== nN ? nN : "jr", void LN({
+                  if (xs(null), null === cs || Gs.isLoggedIn()) return es((0, Ls.e)()), void(ls.current = "rolled");
+                  Ts((0, vs.h)(Gs), (ss => {
+                    var ws, us;
+                    if ("refused" === ss.outcome || "failed" === ss.outcome) return es(Gs.getPlayerName()), ls.current = null !== (ws = null === (us = Is.current) || void 0 === us ? void 0 : us.outcome) && void 0 !== ws ? ws : "Uo", void xs({
                       kind: "error",
-                      message: pN(NN)
+                      message: ts(ss)
                     });
-                    RN.current = "rolled", sN.current = {
-                      name: NN.name,
+                    ls.current = "rolled", Is.current = {
+                      name: ss.name,
                       outcome: "rolled"
-                    }, cN(NN.name)
+                    }, es(ss.name)
                   }))
                 })()
               },
-              children: (0, iN.jsx)(JN.d, {
+              children: (0, Ds.jsx)(rs.e, {
                 name: "dice"
               })
             })]
-          }), "suffixed" === (null === rN || void 0 === rN ? void 0 : rN.kind) && (0, iN.jsx)("div", {
+          }), "suffixed" === (null === Us || void 0 === Us ? void 0 : Us.kind) && (0, Ds.jsx)("div", {
             className: "OnboardingNameNote",
-            children: nN("homePage:onboardingNameSuffixed", {
-              taken: rN.taken,
-              name: rN.name
+            children: ws("homePage:onboardingNameSuffixed", {
+              taken: Us.taken,
+              name: Us.name
             })
-          }), null !== SN && (0, iN.jsx)("div", {
+          }), null !== Vs && (0, Ds.jsx)("div", {
             className: "OnboardingNameNote OnboardingNameError",
-            children: SN
+            children: Vs
           })]
         }),
         submit: () => {
-          if (!TN && null !== GN) {
-            if (null === VN) {
-              if (vN(GN)) return;
-              return oN.current = document.activeElement === KN.current, ZN.current = !0, hN(!0), void LN(null)
+          if (!Qs && null !== Os) {
+            if (null === cs) {
+              if (Rs(Os)) return;
+              return Bs.current = document.activeElement === Ks.current, Fs.current = !0, Ms(!0), void xs(null)
             }
-            IN(GN)
+            Ws(Os)
           }
         },
-        busy: TN,
-        ready: null !== GN,
-        hadFocus: BN
+        busy: Qs,
+        ready: null !== Os,
+        hadFocus: qs
       }
     }
 
-    function PN(NN) {
-      return NN < 500
+    function Ns(ss) {
+      return ss < 500
     }
 
-    function EN(NN) {
-      return NN < 320
+    function Xs(ss) {
+      return ss < 320
     }
 
-    function mN() {
-      const NN = {
+    function As() {
+      const ss = {
           finished: !1,
           signIn: !1
         },
-        nN = {
+        ws = {
           press: null
         };
-      return HN.NotificationProvider.showCustomPopup({
-        body: eN => (0, iN.jsx)(WN, {
-          onFinish: nN => {
-            NN.finished || ((0, dN.h)(), nN && (0, dN.r)(), NN.finished = !0, NN.signIn = nN, eN())
+      return bs.NotificationProvider.showCustomPopup({
+        body: Gs => (0, Ds.jsx)(ds, {
+          onFinish: ws => {
+            ss.finished || ((0, Ps.e)(), ws && (0, Ps.o)(), ss.finished = !0, ss.signIn = ws, Gs())
           },
-          doneRef: nN
+          doneRef: ws
         }),
         middleScreenPopupClassName: "OnboardingPopup",
         disableExitButton: !0,
         ignoreBackgroundPress: !0,
         aboveTouchKeyboard: !0,
         dismiss: () => {
-          var NN;
-          null === (NN = nN.press) || void 0 === NN || NN.call(nN)
+          var ss;
+          null === (ss = ws.press) || void 0 === ss || ss.call(ws)
         },
         onClose: () => {
-          NN.finished || (0, dN.g)(), NN.signIn && (0, FN.f)()
+          ss.finished || (0, Ps.d)(), ss.signIn && (0, os.e)()
         }
       })
     }
 
-    function WN(NN) {
+    function ds(ss) {
       let {
-        onFinish: nN,
-        doneRef: eN
-      } = NN;
+        onFinish: ws,
+        doneRef: Gs
+      } = ss;
       const {
-        t: ON
-      } = (0, uN.D)(), [HN, FN] = (0, tN.useState)(!1), LN = (0, tN.useRef)(!1), BN = aN((() => {
-        nN(LN.current)
-      })), jN = NN => {
-        LN.current = NN, FN(NN), BN.submit()
+        t: ns
+      } = (0, Es.B)(), [bs, os] = (0, us.useState)(!1), xs = (0, us.useRef)(!1), qs = fs((() => {
+        ws(xs.current)
+      })), ks = ss => {
+        xs.current = ss, os(ss), qs.submit()
       };
-      (0, tN.useEffect)((() => {
-        !BN.busy && HN && FN(!1)
-      }), [BN.busy, HN]);
-      const TN = BN.busy ? HN ? "signIn" : "done" : null,
-        hN = NN => ({
-          loading: TN === NN,
-          disabled: !BN.ready || null !== TN && TN !== NN
+      (0, us.useEffect)((() => {
+        !qs.busy && bs && os(!1)
+      }), [qs.busy, bs]);
+      const Qs = qs.busy ? bs ? "signIn" : "done" : null,
+        Ms = ss => ({
+          loading: Qs === ss,
+          disabled: !qs.ready || null !== Qs && Qs !== ss
         }),
-        RN = BN.ready && !BN.busy ? () => {
-          jN(!1)
+        ls = qs.ready && !qs.busy ? () => {
+          ks(!1)
         } : null,
-        XN = function() {
-          const NN = "one_screen_signin" === DN.c.onboarding_popup_v1 && (0, pN.isMobileApp)(),
-            [nN, eN] = (0, tN.useState)(!1),
-            ON = (0, YN.e)();
-          (0, tN.useEffect)((() => {
-            NN && (0, vN.d)().then((NN => {
-              ON.current && eN(NN)
+        Cs = function() {
+          const ss = "one_screen_signin" === Ss.b.onboarding_popup_v1 && (0, ts.isMobileApp)(),
+            [ws, Gs] = (0, us.useState)(!1),
+            ns = (0, ms.e)();
+          (0, us.useEffect)((() => {
+            ss && (0, Rs.e)().then((ss => {
+              ns.current && Gs(ss)
             }))
-          }), [NN, ON]);
+          }), [ss, ns]);
           const {
-            userContext: VN,
-            isUserContextUpdating: uN
-          } = (0, gN.b)(), [KN, HN] = (0, tN.useState)(!uN);
-          (0, tN.useEffect)((() => {
-            uN || HN(!0)
-          }), [uN]);
-          const FN = NN && nN && KN && !VN.isLoggedIn(),
-            fN = (0, tN.useRef)(!1);
-          return (0, tN.useEffect)((() => {
-            FN && !fN.current && (fN.current = !0, (0, dN.q)())
-          }), [FN]), FN
+            userContext: cs,
+            isUserContextUpdating: Es
+          } = (0, gs.d)(), [Ks, bs] = (0, us.useState)(!Es);
+          (0, us.useEffect)((() => {
+            Es || bs(!0)
+          }), [Es]);
+          const os = ss && ws && Ks && !cs.isLoggedIn(),
+            Zs = (0, us.useRef)(!1);
+          return (0, us.useEffect)((() => {
+            os && !Zs.current && (Zs.current = !0, (0, Ps.n)())
+          }), [os]), os
         }(),
-        JN = () => {
-          jN(!0)
+        rs = () => {
+          ks(!0)
         };
-      (0, tN.useEffect)((() => (eN.press = RN, () => {
-        eN.press = null
+      (0, us.useEffect)((() => (Gs.press = ls, () => {
+        Gs.press = null
       })));
-      const [wN, bN] = (0, tN.useState)(!1), GN = function(NN) {
-        const [nN, eN] = (0, tN.useState)(!1);
-        return (0, tN.useLayoutEffect)((() => {
-          if (NN) return (0, KN.e)((NN => {
+      const [ys, zs] = (0, us.useState)(!1), Os = function(ss) {
+        const [ws, Gs] = (0, us.useState)(!1);
+        return (0, us.useLayoutEffect)((() => {
+          if (ss) return (0, Ks.d)((ss => {
             let {
-              height: nN
-            } = NN;
-            eN(EN(nN))
+              height: ws
+            } = ss;
+            Gs(Xs(ws))
           }))
-        }), [NN]), NN && nN
-      }(BN.hadFocus), sN = (0, tN.useRef)(null);
-      (0, tN.useLayoutEffect)((() => {
-        GN && sN.current && (sN.current.scrollTop = 0)
-      }), [GN]);
-      const cN = (0, rN.n)(((NN, nN) => PN(nN))) || GN,
-        oN = () => {
-          bN(!wN)
+        }), [ss]), ss && ws
+      }(qs.hadFocus), Is = (0, us.useRef)(null);
+      (0, us.useLayoutEffect)((() => {
+        Os && Is.current && (Is.current.scrollTop = 0)
+      }), [Os]);
+      const es = (0, Us.p)(((ss, ws) => Ns(ws))) || Os,
+        Bs = () => {
+          zs(!ys)
         };
-      return (0, tN.useEffect)((() => {
-        (0, dN.n)()
-      }), []), (0, iN.jsxs)("div", {
-        className: VN()("Onboarding", {
-          OnboardingShort: GN
+      return (0, us.useEffect)((() => {
+        (0, Ps.l)()
+      }), []), (0, Ds.jsxs)("div", {
+        className: cs()("Onboarding", {
+          OnboardingShort: Os
         }),
-        children: [(0, iN.jsx)("div", {
+        children: [(0, Ds.jsx)("div", {
           className: "OnboardingTitle",
-          children: ON("homePage:onboardingTitle")
-        }), (0, iN.jsxs)("div", {
+          children: ns("homePage:onboardingTitle")
+        }), (0, Ds.jsxs)("div", {
           className: "OnboardingBody",
-          ref: sN,
-          children: [BN.field, (0, iN.jsx)(MN, {
-            moreOptions: wN,
-            onToggleMoreOptions: oN,
-            moreOptionsBelowPresets: !cN
+          ref: Is,
+          children: [qs.field, (0, Ds.jsx)(hs, {
+            moreOptions: ys,
+            onToggleMoreOptions: Bs,
+            moreOptionsBelowPresets: !es
           })]
-        }), XN && !cN && (0, iN.jsx)(SN, {
-          ...hN("signIn"),
-          onPress: JN
-        }), (0, iN.jsxs)("div", {
+        }), Cs && !es && (0, Ds.jsx)(Vs, {
+          ...Ms("signIn"),
+          onPress: rs
+        }), (0, Ds.jsxs)("div", {
           className: "OnboardingFooter",
-          children: [cN && (0, iN.jsx)(ZN, {
-            open: wN,
-            onToggle: oN
-          }), XN && cN && (0, iN.jsx)(IN, {
-            ...hN("signIn"),
-            onPress: JN,
+          children: [es && (0, Ds.jsx)(Fs, {
+            open: ys,
+            onToggle: Bs
+          }), Cs && es && (0, Ds.jsx)(Ws, {
+            ...Ms("signIn"),
+            onPress: rs,
             withIcon: !0
-          }), (0, iN.jsx)(fN.m, {
+          }), (0, Ds.jsx)(Zs.q, {
             className: "OnboardingPrimaryButton",
             padDefaultFocus: !0,
-            ...hN("done"),
+            ...Ms("done"),
             onClick: () => {
-              jN(!1)
+              ks(!1)
             },
-            children: ON("homePage:onboardingDone")
+            children: ns("homePage:onboardingDone")
           })]
         })]
       })
     }
   },
-  37524: (NN, nN, eN) => {
-    eN.d(nN, {
-      b: () => uN
+  37444: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => Es
     });
-    var tN = eN(2428),
-      ON = eN(1862);
-    const VN = new class {
+    var us = Gs(2309),
+      ns = Gs(1798);
+    const cs = new class {
       constructor() {
         this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1
       }
-      save(NN, nN) {
-        NN !== this.userContext && this.sendHeld(), this.userContext = NN;
-        for (const [tN, ON] of nN) this.pending.set(tN, ON);
+      save(ss, ws) {
+        ss !== this.userContext && this.sendHeld(), this.userContext = ss;
+        for (const [us, ns] of ws) this.pending.set(us, ns);
         if (null !== this.timer) return;
-        const eN = this.lastSentAt + 1100 - Date.now();
-        eN <= 0 ? this.send(NN) : (this.timer = setTimeout((() => {
+        const Gs = this.lastSentAt + 1100 - Date.now();
+        Gs <= 0 ? this.send(ss) : (this.timer = setTimeout((() => {
           this.sendHeld()
-        }), eN), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
+        }), Gs), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
           "hidden" === document.visibilityState && this.sendHeld()
         }))))
       }
       sendHeld() {
         null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
       }
-      send(NN) {
-        const nN = Array.from(this.pending, (NN => {
-          let [nN, eN] = NN;
+      send(ss) {
+        const ws = Array.from(this.pending, (ss => {
+          let [ws, Gs] = ss;
           return {
-            eO: nN,
-            tO: eN
+            au: ws,
+            fu: Gs
           }
         }));
-        this.pending.clear(), this.lastSentAt = Date.now(), ON.d.updateCosmetics(NN, nN).catch((NN => {
-          console.error("Failed to update cosmetics", NN)
+        this.pending.clear(), this.lastSentAt = Date.now(), ns.e.updateCosmetics(ss, ws).catch((ss => {
+          console.error("Failed to update cosmetics", ss)
         }))
       }
     };
 
-    function uN(NN, nN) {
-      for (const [eN, tN] of nN) NN.setPlayerCosmetics(eN, tN);
-      if (null === tN.gameBridge.latest("connectedGame").websocketUrl) VN.save(NN, nN);
+    function Es(ss, ws) {
+      for (const [Gs, us] of ws) ss.setPlayerCosmetics(Gs, us);
+      if (null === us.gameBridge.latest("connectedGame").websocketUrl) cs.save(ss, ws);
       else
-        for (const [eN, ON] of nN) tN.gameBridge.send("updateMyCosmetic", {
-          eO: eN,
-          tO: ON
+        for (const [Gs, ns] of ws) us.gameBridge.send("updateMyCosmetic", {
+          au: Gs,
+          fu: ns
         })
     }
   },
-  37276: (NN, nN, eN) => {
-    eN.d(nN, {
-      b: () => RN,
-      f: () => FN,
-      i: () => jN,
-      j: () => BN
+  37157: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => ls,
+      f: () => os,
+      g: () => ks,
+      h: () => qs
     });
-    var tN = eN(730),
-      ON = eN(1496),
-      VN = eN(1448),
-      uN = eN(1375),
-      KN = eN(2146);
-    const HN = {
+    var us = Gs(676),
+      ns = Gs(1454),
+      cs = Gs(1396),
+      Es = Gs(1315),
+      Ks = Gs(2088);
+    const bs = {
       offline: "homePage:onboardingNameNoAccount",
       outdated: "general:updatedReloading",
       busy: "homePage:changeNameTooFast",
       server: "homePage:changeNameFailed"
     };
 
-    function FN(NN) {
-      return HN[NN]
+    function os(ss) {
+      return bs[ss]
     }
 
-    function fN(NN) {
-      return (0, KN.d)(NN) ? "outdated" : NN instanceof tN.e ? 429 === NN.httpCode ? "busy" : "server" : "offline"
+    function Zs(ss) {
+      return (0, Ks.b)(ss) ? "outdated" : ss instanceof us.c ? 429 === ss.httpCode ? "busy" : "server" : "offline"
     }
 
-    function rN(NN, nN, eN) {
-      return (0, uN.postJsonWithMetricsCookiesAndJsonResponse)(`${VN.clientSideServerUrls.indexUrl}${nN}`, eN, {
+    function Us(ss, ws, Gs) {
+      return (0, Es.postJsonWithMetricsCookiesAndJsonResponse)(`${cs.clientSideServerUrls.indexUrl}${ws}`, Gs, {
         retries: 3
-      }, NN.getMetricsCookies()).catch((NN => (console.error("Bad response from the server when trying to change name:", nN, NN), {
+      }, ss.getMetricsCookies()).catch((ss => (console.error("Bad response from the server when trying to change name:", ws, ss), {
         outcome: "failed",
-        failure: fN(NN)
+        failure: Zs(ss)
       })))
     }
 
-    function dN(NN) {
-      return "outcome" in NN && "failed" === NN.outcome
+    function Ps(ss) {
+      return "outcome" in ss && "failed" === ss.outcome
     }
 
-    function LN(NN) {
-      return console.error("Error when trying to get with new name from DB", NN), {
+    function xs(ss) {
+      return console.error("Error when trying to get with new name from DB", ss), {
         outcome: "refused",
-        message: NN
+        message: ss
       }
     }
-    async function BN(NN) {
-      const nN = await rN(NN, "/index/name/random", {});
-      return dN(nN) ? nN : "err" in nN ? LN(nN.err) : (NN.setPlayerName(nN.name), {
+    async function qs(ss) {
+      const ws = await Us(ss, "/index/name/random", {});
+      return Ps(ws) ? ws : "err" in ws ? xs(ws.err) : (ss.setPlayerName(ws.name), {
         outcome: "changed",
-        name: nN.name
+        name: ws.name
       })
     }
-    async function jN(NN, nN) {
-      const eN = await rN(NN, "/index/name/update", {
-        name: nN
+    async function ks(ss, ws) {
+      const Gs = await Us(ss, "/index/name/update", {
+        name: ws
       });
-      return dN(eN) ? eN : "err" in eN ? LN(eN.err) : eN.nameExists ? {
+      return Ps(Gs) ? Gs : "err" in Gs ? xs(Gs.err) : Gs.nameExists ? {
         outcome: "taken"
-      } : (NN.setPlayerName(nN), {
+      } : (ss.setPlayerName(ws), {
         outcome: "changed",
-        name: nN
+        name: ws
       })
     }
 
-    function TN(NN, nN) {
-      let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
-      const tN = 1 === nN ? 1 : 10 ** (nN - 1),
-        VN = String(tN + Math.floor(eN() * (10 ** nN - tN)));
-      return `${NN.slice(0,ON.h-nN)}${VN}`
+    function Qs(ss, ws) {
+      let Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
+      const us = 1 === ws ? 1 : 10 ** (ws - 1),
+        cs = String(us + Math.floor(Gs() * (10 ** ws - us)));
+      return `${ss.slice(0,ns.i-ws)}${cs}`
     }
-    const hN = [1, 2, 3, 4];
-    async function RN(NN, nN) {
-      const eN = await jN(NN, nN);
-      if ("taken" !== eN.outcome) return eN;
-      for (const tN of hN) {
-        const eN = TN(nN, tN),
-          ON = await jN(NN, eN);
-        if ("taken" !== ON.outcome) return ON
+    const Ms = [1, 2, 3, 4];
+    async function ls(ss, ws) {
+      const Gs = await ks(ss, ws);
+      if ("taken" !== Gs.outcome) return Gs;
+      for (const us of Ms) {
+        const Gs = Qs(ws, us),
+          ns = await ks(ss, Gs);
+        if ("taken" !== ns.outcome) return ns
       }
       return {
         outcome: "taken"
@@ -768,4 +768,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

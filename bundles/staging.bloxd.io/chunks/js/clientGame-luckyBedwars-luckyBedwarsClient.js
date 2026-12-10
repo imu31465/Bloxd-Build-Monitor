@@ -1,141 +1,141 @@
 export const id = 24;
 export const ids = [24];
 export const modules = {
-  40798: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => TN,
-      g: () => RN,
-      h: () => LN,
-      k: () => YN,
-      m: () => dN,
-      q: () => XN,
-      u: () => hN
+  40631: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => Qs,
+      h: () => ls,
+      k: () => xs,
+      m: () => ms,
+      o: () => Ps,
+      p: () => Cs,
+      r: () => Ms
     });
-    var tN = eN(37406),
-      ON = eN(4036),
-      VN = eN(4044),
-      uN = eN(11504),
-      KN = eN(1791),
-      HN = eN(40279),
-      FN = eN(77),
-      fN = eN(99),
-      rN = eN(1521);
+    var us = Gs(37308),
+      ns = Gs(3925),
+      cs = Gs(3932),
+      Es = Gs(11239),
+      Ks = Gs(1730),
+      bs = Gs(40146),
+      os = Gs(67),
+      Zs = Gs(81),
+      Us = Gs(1481);
 
-    function dN() {
-      var NN;
-      return (0, KN.f)(ON.d, (0, ON.z)()), (0, rN.jsx)(rN.Fragment, {
-        children: null === (NN = (0, ON.z)()) || void 0 === NN ? void 0 : NN.content
+    function Ps() {
+      var ss;
+      return (0, Ks.k)(ns.h, (0, ns.F)()), (0, Us.jsx)(Us.Fragment, {
+        children: null === (ss = (0, ns.F)()) || void 0 === ss ? void 0 : ss.content
       })
     }
 
-    function LN(NN) {
-      var nN;
+    function xs(ss) {
+      var ws;
       let {
-        show: eN
-      } = NN;
-      (0, KN.f)(ON.d, (0, ON.z)());
-      const HN = null === (nN = (0, ON.z)()) || void 0 === nN ? void 0 : nN.menu;
-      return (0, FN.useEffect)((() => {
-        var NN;
-        eN || (null === HN || void 0 === HN || null === (NN = HN.onClose) || void 0 === NN || NN.call(HN), (0, VN.u)())
-      }), [eN, HN]), (0, FN.useEffect)((() => eN ? (0, uN.e)(VN.F, VN.i) : void 0), [eN]), (0, rN.jsx)(tN.e, {
-        showing: eN,
+        show: Gs
+      } = ss;
+      (0, Ks.k)(ns.h, (0, ns.F)());
+      const bs = null === (ws = (0, ns.F)()) || void 0 === ws ? void 0 : ws.menu;
+      return (0, os.useEffect)((() => {
+        var ss;
+        Gs || (null === bs || void 0 === bs || null === (ss = bs.onClose) || void 0 === ss || ss.call(bs), (0, cs.m)())
+      }), [Gs, bs]), (0, os.useEffect)((() => Gs ? (0, Es.c)(cs.v, cs.f) : void 0), [Gs]), (0, Us.jsx)(us.e, {
+        showing: Gs,
         globallyUniqueKey: "clientGameMenu",
-        children: null === HN || void 0 === HN ? void 0 : HN.content
+        children: null === bs || void 0 === bs ? void 0 : bs.content
       })
     }
-    const BN = new Map;
+    const qs = new Map;
 
-    function jN(NN) {
-      let nN = BN.get(NN);
-      return nN || (nN = new HN.e, BN.set(NN, nN)), nN
+    function ks(ss) {
+      let ws = qs.get(ss);
+      return ws || (ws = new bs.e, qs.set(ss, ws)), ws
     }
 
-    function TN(NN) {
+    function Qs(ss) {
       let {
-        placement: nN = "bottom"
-      } = NN;
-      const eN = (0, FN.useRef)(null);
-      return (0, FN.useLayoutEffect)((() => jN(nN).claim(eN.current)), [nN]), (0, rN.jsx)("div", {
-        ref: eN,
-        id: `clientGameHud-${nN}`,
+        placement: ws = "bottom"
+      } = ss;
+      const Gs = (0, os.useRef)(null);
+      return (0, os.useLayoutEffect)((() => ks(ws).claim(Gs.current)), [ws]), (0, Us.jsx)("div", {
+        ref: Gs,
+        id: `clientGameHud-${ws}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function hN(NN) {
-      return (0, HN.g)(jN(NN))
+    function Ms(ss) {
+      return (0, bs.i)(ks(ss))
     }
 
-    function RN(NN) {
+    function ls(ss) {
       let {
-        children: nN,
-        placement: eN = "bottom"
-      } = NN;
-      const tN = hN(eN);
-      return tN ? (0, fN.createPortal)(nN, tN) : null
+        children: ws,
+        placement: Gs = "bottom"
+      } = ss;
+      const us = Ms(Gs);
+      return us ? (0, Zs.createPortal)(ws, us) : null
     }
-    const XN = new HN.e;
+    const Cs = new bs.e;
 
-    function YN() {
-      const NN = (0, HN.g)(XN);
-      return (0, rN.jsx)("div", {
+    function ms() {
+      const ss = (0, bs.i)(Cs);
+      return (0, Us.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === NN ? void 0 : {
-          "--top-hud-floor": `${NN}px`
+        style: null === ss ? void 0 : {
+          "--top-hud-floor": `${ss}px`
         },
-        children: (0, rN.jsx)(TN, {
+        children: (0, Us.jsx)(Qs, {
           placement: "topCentre"
         })
       })
     }
   },
-  37406: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => VN
+  37308: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => cs
     });
-    var tN = eN(6491),
-      ON = eN(6499);
+    var us = Gs(6339),
+      ns = Gs(6342);
 
-    function VN(NN) {
+    function cs(ss) {
       let {
-        children: nN,
-        showing: eN,
-        globallyUniqueKey: VN,
-        alwaysMountChildren: uN = !1,
-        doGameplayStartStopOnShow: KN = !0,
-        keepsMovement: HN = !1
-      } = NN;
-      return (0, ON.e)(!0, eN, VN, HN), (0, tN.e)(KN, eN), eN || uN ? nN : null
+        children: ws,
+        showing: Gs,
+        globallyUniqueKey: cs,
+        alwaysMountChildren: Es = !1,
+        doGameplayStartStopOnShow: Ks = !0,
+        keepsMovement: bs = !1
+      } = ss;
+      return (0, ns.d)(!0, Gs, cs, bs), (0, us.d)(Ks, Gs), Gs || Es ? ws : null
     }
   },
-  11504: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => VN,
-      e: () => ON
+  11239: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => cs,
+      c: () => ns
     });
-    let tN = null;
-    const ON = function(NN) {
-        const nN = {
-          cycle: NN,
+    let us = null;
+    const ns = function(ss) {
+        const ws = {
+          cycle: ss,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return tN = nN, () => {
-          tN === nN && (tN = null)
+        return us = ws, () => {
+          us === ws && (us = null)
         }
       },
-      VN = () => {
-        var NN;
-        return null !== (NN = tN) && void 0 !== NN && NN.canCycle() ? tN.cycle : null
+      cs = () => {
+        var ss;
+        return null !== (ss = us) && void 0 !== ss && ss.canCycle() ? us.cycle : null
       }
   },
-  43951: (NN, nN, eN) => {
-    eN.r(nN), eN.d(nN, {
-      default: () => Nn
+  43683: (ss, ws, Gs) => {
+    Gs.r(ws), Gs.d(ws, {
+      default: () => Gw
     });
-    const tN = {
+    const us = {
       trader: {
         name: "Lucky Trader",
         shopTab: "Basic Blocks"
@@ -145,271 +145,271 @@ export const modules = {
         shopTab: "Team Upgrades"
       }
     };
-    var ON = eN(77),
-      VN = eN(42240),
-      uN = eN(448);
-    const KN = ["Basic", "Rare", "Super"];
+    var ns = Gs(67),
+      cs = Gs(42013),
+      Es = Gs(418);
+    const Ks = ["Basic", "Rare", "Super"];
 
-    function HN(NN, nN) {
-      return `${"Basic"===nN?"":`${nN} `}${"Simple"===NN?"":`${NN} `}Lucky Block`
+    function bs(ss, ws) {
+      return `${"Basic"===ws?"":`${ws} `}${"Simple"===ss?"":`${ss} `}Lucky Block`
     }
-    const FN = new Map(["Simple", "Building", "Weapon", "Armour", "Tools", "Food", "Potion"].flatMap((NN => KN.map((nN => [HN(NN, nN), {
-      category: NN,
-      rarity: nN
+    const os = new Map(["Simple", "Building", "Weapon", "Armour", "Tools", "Food", "Potion"].flatMap((ss => Ks.map((ws => [bs(ss, ws), {
+      category: ss,
+      rarity: ws
     }])))));
-    FN.keys();
+    os.keys();
 
-    function fN(NN) {
-      return FN.get(NN)
+    function Zs(ss) {
+      return os.get(ss)
     }
-    const rN = "Obsidian",
-      dN = ["Cobweb"],
-      LN = [...["Red", "Blue", "Green", "Yellow"].map((NN => `${(0,uN.bb)(NN)} Wool`)), "Maple Wood Planks", "Cracked Stone Bricks", "Baked Clay", rN, ...dN];
+    const Us = "Obsidian",
+      Ps = ["Cobweb"],
+      xs = [...["Red", "Blue", "Green", "Yellow"].map((ss => `${(0,Es.X)(ss)} Wool`)), "Maple Wood Planks", "Cracked Stone Bricks", "Baked Clay", Us, ...Ps];
 
-    function BN(NN) {
-      return LN.includes(NN)
+    function qs(ss) {
+      return xs.includes(ss)
     }
-    var jN = eN(742);
+    var ks = Gs(701);
 
-    function TN(NN, nN) {
-      const eN = fN(NN);
-      if (eN) {
-        const NN = fN(nN);
-        if (!NN) return;
-        const tN = KN.length - 1 - KN.indexOf(NN.rarity);
-        return (NN.category === eN.category ? 0 : 1) * KN.length + tN
+    function Qs(ss, ws) {
+      const Gs = Zs(ss);
+      if (Gs) {
+        const ss = Zs(ws);
+        if (!ss) return;
+        const us = Ks.length - 1 - Ks.indexOf(ss.rarity);
+        return (ss.category === Gs.category ? 0 : 1) * Ks.length + us
       }
-      if (!BN(NN)) return;
-      if (nN === NN) return 0;
-      const tN = NN => BN(NN) && !dN.includes(NN) && NN !== rN;
-      return tN(NN) && tN(nN) ? 1 : void 0
+      if (!qs(ss)) return;
+      if (ws === ss) return 0;
+      const us = ss => qs(ss) && !Ps.includes(ss) && ss !== Us;
+      return us(ss) && us(ws) ? 1 : void 0
     }
-    const hN = [...Array.from({
-      length: jN.i - jN.h
-    }, ((NN, nN) => jN.h + nN)), ...Array.from({
-      length: jN.h
-    }, ((NN, nN) => nN))];
-    class RN {
-      constructor(NN) {
-        this.inventory = NN, this.pending = new Map
+    const Ms = [...Array.from({
+      length: ks.o - ks.l
+    }, ((ss, ws) => ks.l + ws)), ...Array.from({
+      length: ks.l
+    }, ((ss, ws) => ws))];
+    class ls {
+      constructor(ss) {
+        this.inventory = ss, this.pending = new Map
       }
-      onPlace(NN) {
-        var nN;
-        const eN = this.inventory.selectedSlot(),
-          tN = this.inventory.itemAt(eN);
-        (null === tN || void 0 === tN ? void 0 : tN.name) === NN && (null !== (nN = tN.amount) && void 0 !== nN ? nN : 1) <= 1 && XN(NN) && this.pending.set(eN, NN)
+      onPlace(ss) {
+        var ws;
+        const Gs = this.inventory.selectedSlot(),
+          us = this.inventory.itemAt(Gs);
+        (null === us || void 0 === us ? void 0 : us.name) === ss && (null !== (ws = us.amount) && void 0 !== ws ? ws : 1) <= 1 && Cs(ss) && this.pending.set(Gs, ss)
       }
-      onDrop(NN, nN) {
-        nN < jN.h && null === this.inventory.itemAt(nN) && XN(NN) && this.refill(nN, NN)
+      onDrop(ss, ws) {
+        ws < ks.l && null === this.inventory.itemAt(ws) && Cs(ss) && this.refill(ws, ss)
       }
-      kr() {
-        const NN = [...this.pending];
+      vo() {
+        const ss = [...this.pending];
         this.pending.clear();
-        for (const [nN, eN] of NN) null === this.inventory.itemAt(nN) && this.refill(nN, eN)
+        for (const [ws, Gs] of ss) null === this.inventory.itemAt(ws) && this.refill(ws, Gs)
       }
-      refill(NN, nN) {
-        const eN = function(NN, nN, eN, tN) {
-          let ON, VN = 1 / 0;
-          for (const uN of hN) {
-            if (uN === nN) continue;
-            const KN = tN(uN);
-            if (!KN || uN < jN.h && nN !== eN) continue;
-            const HN = TN(NN, KN.name);
-            void 0 !== HN && HN < VN && (ON = uN, VN = HN)
+      refill(ss, ws) {
+        const Gs = function(ss, ws, Gs, us) {
+          let ns, cs = 1 / 0;
+          for (const Es of Ms) {
+            if (Es === ws) continue;
+            const Ks = us(Es);
+            if (!Ks || Es < ks.l && ws !== Gs) continue;
+            const bs = Qs(ss, Ks.name);
+            void 0 !== bs && bs < cs && (ns = Es, cs = bs)
           }
-          return ON
-        }(nN, NN, this.inventory.selectedSlot(), this.inventory.itemAt);
-        void 0 !== eN && this.inventory.swap(NN, eN)
+          return ns
+        }(ws, ss, this.inventory.selectedSlot(), this.inventory.itemAt);
+        void 0 !== Gs && this.inventory.swap(ss, Gs)
       }
     }
 
-    function XN(NN) {
-      return !!fN(NN) || BN(NN)
+    function Cs(ss) {
+      return !!Zs(ss) || qs(ss)
     }
-    var YN = eN(4036),
-      gN = eN(99),
-      JN = eN(1354),
-      iN = eN.n(JN);
-    const wN = "Lucky Clover",
-      ZN = {
+    var ms = Gs(3925),
+      gs = Gs(81),
+      rs = Gs(1294),
+      Ds = Gs.n(rs);
+    const ys = "Lucky Clover",
+      Fs = {
         Basic: [35, 45],
         Rare: [100, 130],
         Super: [250, 330]
       };
 
-    function bN(NN) {
-      return ZN[NN][0]
+    function zs(ss) {
+      return Fs[ss][0]
     }
 
-    function GN(NN) {
-      return KN.filter((nN => NN >= bN(nN)))
+    function Os(ss) {
+      return Ks.filter((ws => ss >= zs(ws)))
     }
-    var sN = eN(435),
-      cN = eN(4004),
-      oN = eN(21),
-      yN = eN(4917),
-      CN = eN(2573),
-      MN = eN(40798),
-      DN = eN(1709);
-    var pN = eN(4658),
-      vN = eN(1521);
-    const IN = {
-      Basic: uN.S.whiteUiText,
-      Rare: uN.S.goldUiText,
-      Super: uN.S.cyanUiText
+    var Is = Gs(405),
+      es = Gs(3882),
+      Bs = Gs(22),
+      Hs = Gs(4772),
+      Ts = Gs(2437),
+      hs = Gs(40631),
+      Ss = Gs(1656);
+    var ts = Gs(4507),
+      Rs = Gs(1481);
+    const Ws = {
+      Basic: Es.L.whiteUiText,
+      Rare: Es.L.goldUiText,
+      Super: Es.L.cyanUiText
     };
-    let SN = 1;
+    let Vs = 1;
 
-    function kN() {
-      const NN = (0, cN.k)("currencyAmounts"),
-        nN = null === NN || void 0 === NN ? void 0 : NN.Clovers;
-      return !nN || nN.hidden ? null : (0, vN.jsx)(MN.g, {
-        children: (0, vN.jsx)(UN, {
-          amount: nN.amount
+    function Ls() {
+      const ss = (0, es.i)("currencyAmounts"),
+        ws = null === ss || void 0 === ss ? void 0 : ss.Clovers;
+      return !ws || ws.hidden ? null : (0, Rs.jsx)(hs.h, {
+        children: (0, Rs.jsx)(ps, {
+          amount: ws.amount
         })
       })
     }
 
-    function UN(NN) {
-      var nN, eN, tN;
+    function ps(ss) {
+      var ws, Gs, us;
       let {
-        amount: VN
-      } = NN;
+        amount: cs
+      } = ss;
       const {
-        openEverythingMenuName: HN
-      } = (0, oN.s)(["openEverythingMenuName"]), FN = (0, yN.e)(), [fN, rN] = (0, ON.useState)(VN), [dN, LN] = (0, ON.useState)(null), [BN, jN] = (0, ON.useState)(0), [TN, hN] = (0, ON.useState)([]), RN = (0, ON.useRef)(VN), XN = (0, ON.useRef)(!1), YN = (0, ON.useRef)(null), JN = HN === sN.o.SHOP;
-      (0, ON.useEffect)((() => {
-        const NN = RN.current;
-        if (RN.current = VN, VN <= NN || JN) return void rN(VN);
-        const nN = FN || TN.length > 0 || (0, pN.b)() ? 0 : (eN = VN - NN, tN = !XN.current, eN <= 0 || !tN && eN < 40 ? 0 : Math.min(4, Math.ceil(eN / 30)));
-        var eN, tN;
-        if (XN.current = !0, GN(VN).length > GN(NN).length && jN(SN++), nN > 0) {
-          const NN = [];
-          for (let eN = 0; eN < nN; eN++) NN.push({
-            id: SN++,
+        openEverythingMenuName: bs
+      } = (0, Bs.t)(["openEverythingMenuName"]), os = (0, Hs.e)(), [Zs, Us] = (0, ns.useState)(cs), [Ps, xs] = (0, ns.useState)(null), [qs, ks] = (0, ns.useState)(0), [Qs, Ms] = (0, ns.useState)([]), ls = (0, ns.useRef)(cs), Cs = (0, ns.useRef)(!1), ms = (0, ns.useRef)(null), rs = bs === Is.u.SHOP;
+      (0, ns.useEffect)((() => {
+        const ss = ls.current;
+        if (ls.current = cs, cs <= ss || rs) return void Us(cs);
+        const ws = os || Qs.length > 0 || (0, ts.b)() ? 0 : (Gs = cs - ss, us = !Cs.current, Gs <= 0 || !us && Gs < 40 ? 0 : Math.min(4, Math.ceil(Gs / 30)));
+        var Gs, us;
+        if (Cs.current = !0, Os(cs).length > Os(ss).length && ks(Vs++), ws > 0) {
+          const ss = [];
+          for (let Gs = 0; Gs < ws; Gs++) ss.push({
+            id: Vs++,
             x: window.innerWidth / 2 + 60 * (Math.random() - .5),
             y: .58 * window.innerHeight + 30 * (Math.random() - .5),
-            delayMs: 70 * eN
+            delayMs: 70 * Gs
           });
-          hN((nN => [...nN, ...NN]))
+          Ms((ws => [...ws, ...ss]))
         }
-        const ON = nN > 0 ? 600 : 0;
-        LN({
-          id: SN++,
-          delayMs: ON
+        const ns = ws > 0 ? 600 : 0;
+        xs({
+          id: Vs++,
+          delayMs: ns
         });
-        const KN = performance.now() + ON;
-        let HN = 0;
-        const fN = nN => {
-          const eN = uN.d.clamp((nN - KN) / 600, 0, 1);
-          rN(Math.round(NN + (VN - NN) * eN)), eN < 1 && (HN = requestAnimationFrame(fN))
+        const Ks = performance.now() + ns;
+        let bs = 0;
+        const Zs = ws => {
+          const Gs = Es.b.clamp((ws - Ks) / 600, 0, 1);
+          Us(Math.round(ss + (cs - ss) * Gs)), Gs < 1 && (bs = requestAnimationFrame(Zs))
         };
-        return HN = requestAnimationFrame(fN), () => {
-          cancelAnimationFrame(HN)
+        return bs = requestAnimationFrame(Zs), () => {
+          cancelAnimationFrame(bs)
         }
-      }), [VN, JN]);
-      const ZN = function(NN) {
-          var nN;
-          const eN = null !== (nN = KN.find((nN => NN < bN(nN)))) && void 0 !== nN ? nN : "Super";
+      }), [cs, rs]);
+      const Fs = function(ss) {
+          var ws;
+          const Gs = null !== (ws = Ks.find((ws => ss < zs(ws)))) && void 0 !== ws ? ws : "Super";
           return {
-            rarity: eN,
-            progress: uN.d.clamp(NN / bN(eN), 0, 1)
+            rarity: Gs,
+            progress: Es.b.clamp(ss / zs(Gs), 0, 1)
           }
-        }(fN),
-        cN = GN(fN).at(-1);
-      return (0, vN.jsxs)(vN.Fragment, {
-        children: [(0, vN.jsx)("div", {
+        }(Zs),
+        es = Os(Zs).at(-1);
+      return (0, Rs.jsxs)(Rs.Fragment, {
+        children: [(0, Rs.jsx)("div", {
           className: "LuckyCloverWalletAnchor",
-          children: (0, vN.jsxs)("div", {
-            className: iN()("LuckyCloverWallet", {
-              Capped: cN && "Basic" !== cN
+          children: (0, Rs.jsxs)("div", {
+            className: Ds()("LuckyCloverWallet", {
+              Capped: es && "Basic" !== es
             }),
-            style: cN && {
-              "--luckyTierColour": IN[cN]
+            style: es && {
+              "--luckyTierColour": Ws[es]
             },
-            children: [(0, vN.jsx)("div", {
+            children: [(0, Rs.jsx)("div", {
               className: "LuckyCloverWalletFill",
               style: {
-                transform: `scaleX(${ZN.progress})`
+                transform: `scaleX(${Fs.progress})`
               }
-            }), BN > 0 && (0, vN.jsx)("div", {
+            }), qs > 0 && (0, Rs.jsx)("div", {
               className: "LuckyCloverWalletReached",
               style: {
-                animationDelay: `${null!==(nN=null===dN||void 0===dN?void 0:dN.delayMs)&&void 0!==nN?nN:0}ms`
+                animationDelay: `${null!==(ws=null===Ps||void 0===Ps?void 0:Ps.delayMs)&&void 0!==ws?ws:0}ms`
               }
-            }, BN), (0, vN.jsx)("div", {
-              ref: YN,
-              className: iN()("LuckyCloverWalletIcon", dN && "Bounce"),
+            }, qs), (0, Rs.jsx)("div", {
+              ref: ms,
+              className: Ds()("LuckyCloverWalletIcon", Ps && "Bounce"),
               style: {
-                animationDelay: `${null!==(tN=null===dN||void 0===dN?void 0:dN.delayMs)&&void 0!==tN?tN:0}ms`
+                animationDelay: `${null!==(us=null===Ps||void 0===Ps?void 0:Ps.delayMs)&&void 0!==us?us:0}ms`
               },
-              children: (0, vN.jsx)(CN.e, {
-                itemName: wN,
+              children: (0, Rs.jsx)(Ts.e, {
+                itemName: ys,
                 amount: 0
               })
-            }, null !== (eN = null === dN || void 0 === dN ? void 0 : dN.id) && void 0 !== eN ? eN : 0), (0, vN.jsx)("span", {
+            }, null !== (Gs = null === Ps || void 0 === Ps ? void 0 : Ps.id) && void 0 !== Gs ? Gs : 0), (0, Rs.jsx)("span", {
               className: "LuckyCloverWalletAmount SmallTextBold",
-              children: fN
-            }), cN && (0, vN.jsx)(DN.d, {
+              children: Zs
+            }), es && (0, Rs.jsx)(Ss.e, {
               className: "LuckyCloverWalletShop",
               name: "cart-shopping"
             })]
           })
-        }), (0, gN.createPortal)(TN.map((NN => (0, vN.jsx)(QN, {
-          flyer: NN,
-          target: YN,
+        }), (0, gs.createPortal)(Qs.map((ss => (0, Rs.jsx)(vs, {
+          flyer: ss,
+          target: ms,
           onDone: () => {
-            hN((nN => nN.filter((nN => nN.id !== NN.id))))
+            Ms((ws => ws.filter((ws => ws.id !== ss.id))))
           }
-        }, NN.id))), document.body)]
+        }, ss.id))), document.body)]
       })
     }
 
-    function QN(NN) {
+    function vs(ss) {
       let {
-        flyer: nN,
-        target: eN,
-        onDone: tN
-      } = NN;
-      const VN = (0, ON.useRef)(null);
-      return (0, ON.useEffect)((() => {
-        var NN;
-        const ON = null === (NN = eN.current) || void 0 === NN ? void 0 : NN.getBoundingClientRect();
-        if (!VN.current || !ON) return void tN();
+        flyer: ws,
+        target: Gs,
+        onDone: us
+      } = ss;
+      const cs = (0, ns.useRef)(null);
+      return (0, ns.useEffect)((() => {
+        var ss;
+        const ns = null === (ss = Gs.current) || void 0 === ss ? void 0 : ss.getBoundingClientRect();
+        if (!cs.current || !ns) return void us();
         const {
-          x: uN,
-          y: KN
-        } = nN, HN = uN + 140 * (Math.random() - .5), FN = KN - 30 - 40 * Math.random(), fN = VN.current.animate([{
-          transform: `translate(${uN}px, ${KN}px) scale(0.3)`,
+          x: Es,
+          y: Ks
+        } = ws, bs = Es + 140 * (Math.random() - .5), os = Ks - 30 - 40 * Math.random(), Zs = cs.current.animate([{
+          transform: `translate(${Es}px, ${Ks}px) scale(0.3)`,
           opacity: 0
         }, {
-          transform: `translate(${HN}px, ${FN}px) scale(1.3)`,
+          transform: `translate(${bs}px, ${os}px) scale(1.3)`,
           opacity: 1,
           offset: .3
         }, {
-          transform: `translate(${ON.left}px, ${ON.top}px) scale(0.8)`,
+          transform: `translate(${ns.left}px, ${ns.top}px) scale(0.8)`,
           opacity: .9
         }], {
           duration: 750,
           easing: "ease-in",
-          delay: nN.delayMs,
+          delay: ws.delayMs,
           fill: "backwards"
         });
-        return fN.onfinish = tN, () => {
-          fN.cancel()
+        return Zs.onfinish = us, () => {
+          Zs.cancel()
         }
-      }), []), (0, vN.jsx)("div", {
-        ref: VN,
+      }), []), (0, Rs.jsx)("div", {
+        ref: cs,
         className: "LuckyCloverFlying",
-        children: (0, vN.jsx)(CN.e, {
-          itemName: wN,
+        children: (0, Rs.jsx)(Ts.e, {
+          itemName: ys,
           amount: 0
         })
       })
     }
-    var lN = eN(27);
-    const xN = "luckyGearUpgradeView",
-      aN = {
+    var Ys = Gs(25);
+    const as = "luckyGearUpgradeView",
+      fs = {
         Wood: "#c8964f",
         Stone: "#b4b4b4",
         Iron: "#f2f2f2",
@@ -417,13 +417,13 @@ export const modules = {
         Diamond: "#5cf2ea"
       };
 
-    function PN(NN) {
-      var nN;
-      return null !== (nN = aN[NN.split(" ")[0]]) && void 0 !== nN ? nN : "#e07bff"
+    function Ns(ss) {
+      var ws;
+      return null !== (ws = fs[ss.split(" ")[0]]) && void 0 !== ws ? ws : "#e07bff"
     }
-    class EN {
-      constructor(NN, nN) {
-        this.selectedSlot = NN, this.itemAt = nN, this.rings = [], this.unseen = new Map, this.view = {
+    class Xs {
+      constructor(ss, ws) {
+        this.selectedSlot = ss, this.itemAt = ws, this.rings = [], this.unseen = new Map, this.view = {
           rings: [],
           unseenSlots: []
         }, this.nextId = 0
@@ -431,246 +431,246 @@ export const modules = {
       getView() {
         return this.view
       }
-      vr(NN) {
-        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
-        for (const [eN, tN, ON] of NN) this.rings.push({
+      Wo(ss) {
+        let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
+        for (const [Gs, us, ns] of ss) this.rings.push({
           id: this.nextId++,
-          slot: eN,
-          colour: PN(ON),
-          until: nN + 1200
-        }), eN !== this.selectedSlot() && this.unseen.set(eN, {
-          from: tN,
-          to: ON
+          slot: Gs,
+          colour: Ns(ns),
+          until: ws + 1200
+        }), Gs !== this.selectedSlot() && this.unseen.set(Gs, {
+          from: us,
+          to: ns
         });
-        this.dr()
+        this.bo()
       }
-      kr() {
-        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : performance.now();
+      vo() {
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : performance.now();
         if (!this.rings.length && !this.unseen.size) return;
-        const nN = this.rings.filter((nN => nN.until > NN));
-        let eN = nN.length !== this.rings.length;
-        this.rings = nN;
-        for (const [tN, {
-            from: ON,
-            to: VN
+        const ws = this.rings.filter((ws => ws.until > ss));
+        let Gs = ws.length !== this.rings.length;
+        this.rings = ws;
+        for (const [us, {
+            from: ns,
+            to: cs
           }] of this.unseen) {
-          const NN = this.itemAt(tN);
-          (tN === this.selectedSlot() || NN !== VN && NN !== ON) && (this.unseen.delete(tN), eN = !0)
+          const ss = this.itemAt(us);
+          (us === this.selectedSlot() || ss !== cs && ss !== ns) && (this.unseen.delete(us), Gs = !0)
         }
-        eN && this.dr()
+        Gs && this.bo()
       }
-      dr() {
+      bo() {
         this.view = {
           rings: [...this.rings],
           unseenSlots: [...this.unseen.keys()]
-        }, lN.k.dr(xN, this.view)
+        }, Ys.j.bo(as, this.view)
       }
     }
-    var mN = eN(1791),
-      WN = eN(43903);
+    var As = Gs(1730),
+      ds = Gs(43629);
 
-    function zN(NN) {
+    function is(ss) {
       let {
-        ring: nN
-      } = NN;
-      const [eN, tN] = (0, ON.useState)(null);
-      return (0, ON.useLayoutEffect)((() => {
-        var NN, eN;
-        tN(null !== (NN = null === (eN = (0, WN.e)(nN.slot)) || void 0 === eN ? void 0 : eN.getBoundingClientRect()) && void 0 !== NN ? NN : null)
-      }), [nN]), eN ? (0, vN.jsx)("div", {
+        ring: ws
+      } = ss;
+      const [Gs, us] = (0, ns.useState)(null);
+      return (0, ns.useLayoutEffect)((() => {
+        var ss, Gs;
+        us(null !== (ss = null === (Gs = (0, ds.c)(ws.slot)) || void 0 === Gs ? void 0 : Gs.getBoundingClientRect()) && void 0 !== ss ? ss : null)
+      }), [ws]), Gs ? (0, Rs.jsx)("div", {
         className: "LuckyGearRing",
         style: {
-          left: eN.left,
-          top: eN.top,
-          width: eN.width,
-          height: eN.height,
-          "--ringColour": nN.colour,
+          left: Gs.left,
+          top: Gs.top,
+          width: Gs.width,
+          height: Gs.height,
+          "--ringColour": ws.colour,
           "--ringMs": "1200ms"
         }
       }) : null
     }
 
-    function qN(NN) {
+    function sw(ss) {
       let {
-        slot: nN
-      } = NN;
-      const [eN, tN] = (0, ON.useState)(null);
-      return (0, ON.useLayoutEffect)((() => {
-        const NN = new MutationObserver((() => {
-          ON()
+        slot: ws
+      } = ss;
+      const [Gs, us] = (0, ns.useState)(null);
+      return (0, ns.useLayoutEffect)((() => {
+        const ss = new MutationObserver((() => {
+          ns()
         }));
-        let eN = null;
-        const ON = () => {
-          var ON, VN;
-          const uN = null !== (ON = null !== (VN = document.querySelector(".BottomMiddleElements")) && void 0 !== VN ? VN : document.querySelector(".InGameUi")) && void 0 !== ON ? ON : document.body;
-          uN !== eN && (NN.disconnect(), NN.observe(uN, {
+        let Gs = null;
+        const ns = () => {
+          var ns, cs;
+          const Es = null !== (ns = null !== (cs = document.querySelector(".BottomMiddleElements")) && void 0 !== cs ? cs : document.querySelector(".InGameUi")) && void 0 !== ns ? ns : document.body;
+          Es !== Gs && (ss.disconnect(), ss.observe(Es, {
             childList: !0,
             subtree: !0
-          }), eN = uN), tN((0, WN.e)(nN))
+          }), Gs = Es), us((0, ds.c)(ws))
         };
-        return ON(), () => {
-          NN.disconnect()
+        return ns(), () => {
+          ss.disconnect()
         }
-      }), [nN]), eN ? (0, gN.createPortal)((0, vN.jsx)("div", {
+      }), [ws]), Gs ? (0, gs.createPortal)((0, Rs.jsx)("div", {
         className: "LuckyGearUnseen"
-      }), eN) : null
+      }), Gs) : null
     }
 
-    function AN(NN) {
+    function ww(ss) {
       let {
-        controller: nN
-      } = NN;
-      const eN = (0, mN.f)(xN, nN.getView());
-      return (0, vN.jsxs)(vN.Fragment, {
-        children: [eN.rings.map((NN => (0, vN.jsx)(zN, {
-          ring: NN
-        }, NN.id))), eN.unseenSlots.map((NN => (0, vN.jsx)(qN, {
-          slot: NN
-        }, NN)))]
+        controller: ws
+      } = ss;
+      const Gs = (0, As.k)(as, ws.getView());
+      return (0, Rs.jsxs)(Rs.Fragment, {
+        children: [Gs.rings.map((ss => (0, Rs.jsx)(is, {
+          ring: ss
+        }, ss.id))), Gs.unseenSlots.map((ss => (0, Rs.jsx)(sw, {
+          slot: ss
+        }, ss)))]
       })
     }
-    const Nn = function(NN, nN, eN, uN) {
-      let KN, {
-          localPlayerId: HN
-        } = uN,
-        FN = null;
-      const fN = new RN({
-          itemAt: NN => KN.getItemSlot(HN, NN),
-          selectedSlot: () => KN.getSelectedInventorySlotI(HN),
-          swap: (NN, nN) => {
-            KN.swapInventorySlots(NN, nN)
+    const Gw = function(ss, ws, Gs, Es) {
+      let Ks, {
+          localPlayerId: bs
+        } = Es,
+        os = null;
+      const Zs = new ls({
+          itemAt: ss => Ks.getItemSlot(bs, ss),
+          selectedSlot: () => Ks.getSelectedInventorySlotI(bs),
+          swap: (ss, ws) => {
+            Ks.swapInventorySlots(ss, ws)
           }
         }),
-        rN = new EN((() => KN.getSelectedInventorySlotI(HN)), (NN => {
-          var nN;
-          return null === (nN = KN.getItemSlot(HN, NN)) || void 0 === nN ? void 0 : nN.name
+        Us = new Xs((() => Ks.getSelectedInventorySlotI(bs)), (ss => {
+          var ws;
+          return null === (ws = Ks.getItemSlot(bs, ss)) || void 0 === ws ? void 0 : ws.name
         }));
       return {
         plugins: {
-          placeAgainstBeds: (0, VN.e)()
+          placeAgainstBeds: (0, cs.d)()
         },
-        onCreate: NN => {
-          KN = NN, FN = (0, YN.R)((0, ON.createElement)(ON.Fragment, null, (0, ON.createElement)(kN), (0, ON.createElement)(AN, {
-            controller: rN
+        onCreate: ss => {
+          Ks = ss, os = (0, ms.Z)((0, ns.createElement)(ns.Fragment, null, (0, ns.createElement)(Ls), (0, ns.createElement)(ww, {
+            controller: Us
           })))
         },
         onClose: () => {
-          var NN;
-          null === (NN = FN) || void 0 === NN || NN()
+          var ss;
+          null === (ss = os) || void 0 === ss || ss()
         },
-        kr: () => {
-          fN.kr(), rN.kr()
+        vo: () => {
+          Zs.vo(), Us.vo()
         },
-        onReceivedMessageFromServer: (NN, nN) => {
-          "luckyGearUpgrade" === NN && rN.vr(nN)
+        onReceivedMessageFromServer: (ss, ws) => {
+          "luckyGearUpgrade" === ss && Us.Wo(ws)
         },
-        onPlayerChangeBlock: (NN, nN, eN, tN, ON, VN) => {
-          "Air" !== VN && fN.onPlace(VN)
+        onPlayerChangeBlock: (ss, ws, Gs, us, ns, cs) => {
+          "Air" !== cs && Zs.onPlace(cs)
         },
-        onPlayerDropItem: (NN, nN, eN, tN) => {
-          fN.onDrop(nN, tN)
+        onPlayerDropItem: (ss, ws, Gs, us) => {
+          Zs.onDrop(ws, us)
         },
-        onPlayerAltAction: (NN, nN, eN, ON, VN, uN) => {
-          if (!uN || "Mesh" !== KN.getEntityType(uN)) return;
-          const HN = KN.getEntityName(uN),
-            FN = Object.values(tN).find((NN => NN.name === HN));
-          FN && KN.openShop(NN, !1, FN.shopTab)
+        onPlayerAltAction: (ss, ws, Gs, ns, cs, Es) => {
+          if (!Es || "Mesh" !== Ks.getEntityType(Es)) return;
+          const bs = Ks.getEntityName(Es),
+            os = Object.values(us).find((ss => ss.name === bs));
+          os && Ks.openShop(ss, !1, os.shopTab)
         }
       }
     }
   },
-  42240: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => KN
+  42013: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => Ks
     });
-    var tN = eN(448),
-      ON = eN(41098),
-      VN = eN(6433);
-    const uN = ["Leaf Bed", "_Leaf Bed Head", ...tN.qd.flatMap((NN => [`${NN} Bed`, `_${NN} Bed Head`, `${NN} Strongbed`, `_${NN} Strongbed Head`]))];
+    var us = Gs(418),
+      ns = Gs(40936),
+      cs = Gs(6285);
+    const Es = ["Leaf Bed", "_Leaf Bed Head", ...us.Yc.flatMap((ss => [`${ss} Bed`, `_${ss} Bed Head`, `${ss} Strongbed`, `_${ss} Strongbed Head`]))];
 
-    function KN() {
-      let NN;
+    function Ks() {
+      let ss;
       return {
-        onCreate(nN) {
-          NN = nN
+        onCreate(ws) {
+          ss = ws
         },
-        altVetoBlocks: uN,
-        onPlayerAttemptAltAction(nN, eN, tN, uN, KN, HN) {
-          var FN;
-          if ((0, ON.b)(NN.getMetaInfo(KN).rootName) && !NN.isEntityInteractable(HN) && (0, VN.g)(null === (FN = NN.TVN(nN)) || void 0 === FN ? void 0 : FN.typeObj.type)) return "preventAction"
+        altVetoBlocks: Es,
+        onPlayerAttemptAltAction(ws, Gs, us, Es, Ks, bs) {
+          var os;
+          if ((0, ns.e)(ss.getMetaInfo(Ks).rootName) && !ss.isEntityInteractable(bs) && (0, cs.d)(null === (os = ss.Lcs(ws)) || void 0 === os ? void 0 : os.typeObj.type)) return "preventAction"
         }
       }
     }
   },
-  43903: (NN, nN, eN) => {
-    function tN(NN) {
-      return document.querySelector(`.HotBar [data-inven-idx="${NN}"]`)
+  43629: (ss, ws, Gs) => {
+    function us(ss) {
+      return document.querySelector(`.HotBar [data-inven-idx="${ss}"]`)
     }
-    eN.d(nN, {
-      e: () => tN
+    Gs.d(ws, {
+      c: () => us
     })
   },
-  40279: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => ON,
-      g: () => VN
+  40146: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => ns,
+      i: () => cs
     });
-    var tN = eN(77);
-    class ON {
+    var us = Gs(67);
+    class ns {
       constructor() {
         this.value = null, this.listeners = new Set
       }
-      set(NN) {
-        if (NN !== this.value) {
-          this.value = NN;
-          for (const NN of this.listeners) NN()
+      set(ss) {
+        if (ss !== this.value) {
+          this.value = ss;
+          for (const ss of this.listeners) ss()
         }
       }
-      claim(NN) {
-        return this.set(NN), () => {
-          this.value === NN && this.set(null)
+      claim(ss) {
+        return this.set(ss), () => {
+          this.value === ss && this.set(null)
         }
       }
       get() {
         return this.value
       }
-      subscribe(NN) {
-        return this.listeners.add(NN), () => {
-          this.listeners.delete(NN)
+      subscribe(ss) {
+        return this.listeners.add(ss), () => {
+          this.listeners.delete(ss)
         }
       }
     }
 
-    function VN(NN) {
-      const [nN, eN] = (0, tN.useState)((() => NN.get()));
-      return (0, tN.useEffect)((() => (eN(NN.get()), NN.subscribe((() => {
-        eN(NN.get())
-      })))), [NN]), nN
+    function cs(ss) {
+      const [ws, Gs] = (0, us.useState)((() => ss.get()));
+      return (0, us.useEffect)((() => (Gs(ss.get()), ss.subscribe((() => {
+        Gs(ss.get())
+      })))), [ss]), ws
     }
   },
-  41098: (NN, nN, eN) => {
-    function tN(NN) {
-      return NN.includes("Leaf Bed")
+  40936: (ss, ws, Gs) => {
+    function us(ss) {
+      return ss.includes("Leaf Bed")
     }
 
-    function ON(NN) {
-      return / Bed(?: Head)?(?:\||$)/.test(NN) && !tN(NN)
+    function ns(ss) {
+      return / Bed(?: Head)?(?:\||$)/.test(ss) && !us(ss)
     }
 
-    function VN(NN) {
-      return NN.includes(" Strongbed")
+    function cs(ss) {
+      return ss.includes(" Strongbed")
     }
 
-    function uN(NN) {
-      return tN(NN) || ON(NN) || VN(NN)
+    function Es(ss) {
+      return us(ss) || ns(ss) || cs(ss)
     }
-    eN.d(nN, {
-      b: () => uN,
-      c: () => tN,
-      e: () => VN,
-      i: () => ON
+    Gs.d(ws, {
+      e: () => Es,
+      i: () => us,
+      j: () => cs,
+      k: () => ns
     })
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

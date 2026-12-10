@@ -1,22 +1,22 @@
 export const id = 11;
 export const ids = [11];
 export const modules = {
-  43710: (NN, nN, eN) => {
-    eN.r(nN), eN.d(nN, {
-      default: () => tN
+  43402: (ss, ws, Gs) => {
+    Gs.r(ws), Gs.d(ws, {
+      default: () => us
     });
-    const tN = function(NN, nN, eN) {
-      let tN;
+    const us = function(ss, ws, Gs) {
+      let us;
       return {
-        onCreate: NN => {
-          tN = NN
+        onCreate: ss => {
+          us = ss
         },
-        onPlayerAltAction: (NN, nN, eN, ON, VN, uN) => {
-          uN && "Mesh" === tN.getEntityType(uN) && ("Permanent Upgrades" === tN.getEntityName(uN) ? tN.openShop(NN, !1, "Upgrades") : "Items" === tN.getEntityName(uN) ? tN.openShop(NN, !1, "Items") : "Prestige" === tN.getEntityName(uN) && tN.openShop(NN, !1, "Prestige"))
+        onPlayerAltAction: (ss, ws, Gs, ns, cs, Es) => {
+          Es && "Mesh" === us.getEntityType(Es) && ("Permanent Upgrades" === us.getEntityName(Es) ? us.openShop(ss, !1, "Upgrades") : "Items" === us.getEntityName(Es) ? us.openShop(ss, !1, "Items") : "Prestige" === us.getEntityName(Es) && us.openShop(ss, !1, "Prestige"))
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

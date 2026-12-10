@@ -1,62 +1,62 @@
 export const id = 721;
 export const ids = [721];
 export const modules = {
-  68581: (NN, nN, eN) => {
-    eN.r(nN), eN.d(nN, {
-      WorldCodeAiNotEnoughGems: () => dN
+  68278: (ss, ws, Gs) => {
+    Gs.r(ws), Gs.d(ws, {
+      WorldCodeAiNotEnoughGems: () => Ps
     });
-    var tN = eN(1354),
-      ON = eN.n(tN),
-      VN = eN(1441),
-      uN = eN(4334),
-      KN = eN(1797),
-      HN = eN(1670),
-      FN = eN(3964),
-      fN = (eN(68574), eN(1521));
-    const rN = "\0";
+    var us = Gs(1294),
+      ns = Gs.n(us),
+      cs = Gs(1389),
+      Es = Gs(4230),
+      Ks = Gs(1733),
+      bs = Gs(1622),
+      os = Gs(3850),
+      Zs = (Gs(68272), Gs(1481));
+    const Us = "\0";
 
-    function dN(NN) {
+    function Ps(ss) {
       let {
-        gems: nN,
-        onCancel: eN,
-        onGetGems: tN
-      } = NN;
+        gems: ws,
+        onCancel: Gs,
+        onGetGems: us
+      } = ss;
       const {
-        t: dN
-      } = (0, VN.D)(), LN = (0, uN.usePremiumCurrencyBalance)(), BN = dN("superBotXdTopUp:notEnoughCost", {
-        cost: `${rN}cost${rN}`,
-        balance: `${rN}balance${rN}`
+        t: Ps
+      } = (0, cs.B)(), xs = (0, Es.usePremiumCurrencyBalance)(), qs = Ps("superBotXdTopUp:notEnoughCost", {
+        cost: `${Us}cost${Us}`,
+        balance: `${Us}balance${Us}`
       });
-      return (0, fN.jsx)(HN.i, {
+      return (0, Zs.jsx)(bs.g, {
         className: "WorldCodeAiNotEnoughGems",
         title: "homePage:premiumCurrencyNotEnough",
-        subtitle: (0, fN.jsx)(fN.Fragment, {
-          children: BN.split(rN).map(((NN, eN) => eN % 2 === 0 ? NN : (0, fN.jsx)(FN.e, {
+        subtitle: (0, Zs.jsx)(Zs.Fragment, {
+          children: qs.split(Us).map(((ss, Gs) => Gs % 2 === 0 ? ss : (0, Zs.jsx)(os.d, {
             className: "WorldCodeAiGemAmount",
-            amount: "cost" === NN ? nN : LN
-          }, NN)))
+            amount: "cost" === ss ? ws : xs
+          }, ss)))
         }),
-        footer: (0, fN.jsxs)("div", {
-          className: ON()("WorldCodeAiNotEnoughGemsButtons", null === tN && "WorldCodeAiNotEnoughGemsButtons-single"),
-          children: [null === tN && (0, fN.jsx)(KN.f, {
+        footer: (0, Zs.jsxs)("div", {
+          className: ns()("WorldCodeAiNotEnoughGemsButtons", null === us && "WorldCodeAiNotEnoughGemsButtons-single"),
+          children: [null === us && (0, Zs.jsx)(Ks.h, {
             padBack: !0,
             padDefaultFocus: !0,
-            onClick: eN,
-            children: dN("general:ok")
-          }), null !== tN && (0, fN.jsxs)(fN.Fragment, {
-            children: [(0, fN.jsx)(KN.T, {
+            onClick: Gs,
+            children: Ps("general:ok")
+          }), null !== us && (0, Zs.jsxs)(Zs.Fragment, {
+            children: [(0, Zs.jsx)(Ks.X, {
               padBack: !0,
-              onClick: eN,
-              children: dN("general:cancel")
-            }), (0, fN.jsx)(KN.m, {
+              onClick: Gs,
+              children: Ps("general:cancel")
+            }), (0, Zs.jsx)(Ks.q, {
               padDefaultFocus: !0,
               analyticsClick: {
                 id: "ai_helper.super_bot_get_super_gems"
               },
-              onClick: tN,
-              children: (0, fN.jsxs)("span", {
+              onClick: us,
+              children: (0, Zs.jsxs)("span", {
                 className: "WorldCodeAiNotEnoughGemsGet",
-                children: [(0, fN.jsx)(FN.h, {}), " ", dN("homePage:getPremiumCurrency")]
+                children: [(0, Zs.jsx)(os.e, {}), " ", Ps("homePage:getPremiumCurrency")]
               })
             })]
           })]
@@ -64,7 +64,7 @@ export const modules = {
       })
     }
   },
-  68574: () => {}
+  68272: () => {}
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

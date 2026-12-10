@@ -1,548 +1,548 @@
 export const id = 235;
 export const ids = [235];
 export const modules = {
-  37138: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => fN,
-      e: () => dN
+  37011: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => Zs,
+      f: () => Ps
     });
-    var tN = eN(77),
-      ON = eN(1666),
-      VN = eN(1441),
-      uN = eN(1811),
-      KN = eN(6017),
-      HN = eN(7339),
-      FN = eN(1521);
+    var us = Gs(67),
+      ns = Gs(1618),
+      cs = Gs(1389),
+      Es = Gs(1749),
+      Ks = Gs(5850),
+      bs = Gs(7207),
+      os = Gs(1481);
 
-    function fN(NN) {
+    function Zs(ss) {
       let {
-        loading: nN,
-        schematics: eN,
-        onSchematicPicked: tN,
-        selectedSchematicIdList: ON = [],
-        disableAutoExport: HN
-      } = NN;
+        loading: ws,
+        schematics: Gs,
+        onSchematicPicked: us,
+        selectedSchematicIdList: ns = [],
+        disableAutoExport: bs
+      } = ss;
       const {
-        t: fN
-      } = (0, VN.D)();
-      return (0, FN.jsxs)("div", {
+        t: Zs
+      } = (0, cs.B)();
+      return (0, os.jsxs)("div", {
         className: "SchematicList",
-        children: [nN && (0, FN.jsx)(uN.c, {}), !nN && 0 === eN.length && (0, FN.jsx)("div", {
+        children: [ws && (0, os.jsx)(Es.d, {}), !ws && 0 === Gs.length && (0, os.jsx)("div", {
           className: "NoSchematicsText",
-          children: fN("worldBuilder:noSavedSchematic")
-        }), !nN && eN.map((NN => (0, FN.jsx)(KN.f, {
+          children: Zs("worldBuilder:noSavedSchematic")
+        }), !ws && Gs.map((ss => (0, os.jsx)(Ks.h, {
           source: {
             type: "schematic",
-            schematic: NN
+            schematic: ss
           },
           gameWidth: "25%",
           useLongRatio: !0,
           onClick: () => {
-            tN(NN)
+            us(ss)
           },
-          isSelected: ON.includes(NN.schematicId),
+          isSelected: ns.includes(ss.schematicId),
           hideCcu: !0,
           hideFavourites: !0,
           showPublishedChip: !0,
           hideUnpublishedChip: !0,
-          disabled: NN.isAutoExported && HN,
+          disabled: ss.isAutoExported && bs,
           disabledReason: "worldBuilder:autoExportDisabled"
-        }, NN.schematicId)))]
+        }, ss.schematicId)))]
       })
     }
 
-    function rN(NN) {
+    function Us(ss) {
       let {
-        ownedSchematics: nN,
-        currentWorldSchematicId: eN,
-        onClose: ON
-      } = NN;
+        ownedSchematics: ws,
+        currentWorldSchematicId: Gs,
+        onClose: ns
+      } = ss;
       const {
-        t: uN
-      } = (0, VN.D)(), [KN, rN] = (0, tN.useState)(null);
-      return (0, FN.jsxs)("div", {
+        t: Es
+      } = (0, cs.B)(), [Ks, Us] = (0, us.useState)(null);
+      return (0, os.jsxs)("div", {
         className: "SchematicListWindow",
-        children: [null === KN && (0, FN.jsxs)(FN.Fragment, {
-          children: [(0, FN.jsx)("h1", {
+        children: [null === Ks && (0, os.jsxs)(os.Fragment, {
+          children: [(0, os.jsx)("h1", {
             className: "SchematicPopupTitle",
-            children: uN("worldBuilder:schematicList")
-          }), (0, FN.jsx)("h2", {
+            children: Es("worldBuilder:schematicList")
+          }), (0, os.jsx)("h2", {
             className: "SchematicPopupSubtitle",
-            children: uN("worldBuilder:clickSchematicForOptions")
-          }), (0, FN.jsx)("div", {
+            children: Es("worldBuilder:clickSchematicForOptions")
+          }), (0, os.jsx)("div", {
             className: "SchematicPopupSchematicListContainer",
-            children: (0, FN.jsx)(fN, {
+            children: (0, os.jsx)(Zs, {
               loading: !1,
-              schematics: nN,
-              onSchematicPicked: NN => {
-                rN(NN)
+              schematics: ws,
+              onSchematicPicked: ss => {
+                Us(ss)
               },
               disableAutoExport: !1
             })
           })]
-        }), null !== KN && (0, FN.jsx)(HN.f, {
-          schematic: KN,
-          inSourceWorld: KN.schematicId === eN,
-          onSchematicUpdate: NN => {
-            rN(NN)
+        }), null !== Ks && (0, os.jsx)(bs.h, {
+          schematic: Ks,
+          inSourceWorld: Ks.schematicId === Gs,
+          onSchematicUpdate: ss => {
+            Us(ss)
           },
           onClose: () => {
-            rN(null), ON()
+            Us(null), ns()
           }
         })]
       })
     }
 
-    function dN(NN) {
+    function Ps(ss) {
       let {
-        ownedSchematics: nN,
-        currentWorldSchematicId: eN,
-        onClose: tN
-      } = NN;
-      ON.NotificationProvider.showCustomPopup({
-        body: NN => (0, FN.jsx)(rN, {
-          ownedSchematics: nN,
-          currentWorldSchematicId: eN,
-          onClose: NN
+        ownedSchematics: ws,
+        currentWorldSchematicId: Gs,
+        onClose: us
+      } = ss;
+      ns.NotificationProvider.showCustomPopup({
+        body: ss => (0, os.jsx)(Us, {
+          ownedSchematics: ws,
+          currentWorldSchematicId: Gs,
+          onClose: ss
         }),
         middleScreenPopupClassName: "SchematicPopup",
-        onClose: tN,
+        onClose: us,
         unlockPointerKey: "schematicListPopup"
       })
     }
   },
-  57754: (NN, nN, eN) => {
-    eN.r(nN), eN.d(nN, {
-      runClientGameMessage: () => cN
+  57374: (ss, ws, Gs) => {
+    Gs.r(ws), Gs.d(ws, {
+      runClientGameMessage: () => es
     });
-    var tN = eN(3190),
-      ON = eN(3224),
-      VN = eN(1650),
-      uN = eN(37138),
-      KN = eN(7380),
-      HN = eN(1354),
-      FN = eN.n(HN),
-      fN = eN(77),
-      rN = eN(1666),
-      dN = eN(1797),
-      LN = eN(448),
-      BN = eN(1441),
-      jN = eN(1709),
-      TN = eN(1521);
+    var us = Gs(3068),
+      ns = Gs(3099),
+      cs = Gs(1593),
+      Es = Gs(37011),
+      Ks = Gs(7242),
+      bs = Gs(1294),
+      os = Gs.n(bs),
+      Zs = Gs(67),
+      Us = Gs(1618),
+      Ps = Gs(1733),
+      xs = Gs(418),
+      qs = Gs(1389),
+      ks = Gs(1656),
+      Qs = Gs(1481);
 
-    function hN(NN) {
+    function Ms(ss) {
       let {
-        onFilePicked: nN
-      } = NN;
+        onFilePicked: ws
+      } = ss;
       const {
-        t: eN
-      } = (0, BN.D)(), [tN, ON] = (0, fN.useState)(null), {
-        getRootProps: VN,
-        getInputProps: uN,
-        isDragActive: HN
-      } = (0, KN.d)({
-        onDrop: NN => {
-          NN.length > 0 && ON(NN[0])
+        t: Gs
+      } = (0, qs.B)(), [us, ns] = (0, Zs.useState)(null), {
+        getRootProps: cs,
+        getInputProps: Es,
+        isDragActive: bs
+      } = (0, Ks.c)({
+        onDrop: ss => {
+          ss.length > 0 && ns(ss[0])
         },
         useFsAccessApi: !1
-      }), rN = tN && tN.size > 1024 * LN.Sd;
-      return (0, TN.jsxs)("div", {
+      }), Us = us && us.size > 1024 * xs.ud;
+      return (0, Qs.jsxs)("div", {
         className: "SchematicUploadContainer",
-        children: [(0, TN.jsxs)("div", {
-          ...VN({
-            className: FN()("SchematicUpload", {
-              ActiveDrag: HN
+        children: [(0, Qs.jsxs)("div", {
+          ...cs({
+            className: os()("SchematicUpload", {
+              ActiveDrag: bs
             })
           }),
-          children: [(0, TN.jsx)("input", {
-            ...uN({
+          children: [(0, Qs.jsx)("input", {
+            ...Es({
               accept: ".bloxdschem"
             })
-          }), !HN && tN ? (0, TN.jsxs)(TN.Fragment, {
-            children: [(0, TN.jsx)("div", {
-              className: FN()("SchematicUploadIcon", "Active", {
-                TooBig: rN
+          }), !bs && us ? (0, Qs.jsxs)(Qs.Fragment, {
+            children: [(0, Qs.jsx)("div", {
+              className: os()("SchematicUploadIcon", "Active", {
+                TooBig: Us
               }),
-              children: (0, TN.jsx)(jN.d, {
+              children: (0, Qs.jsx)(ks.e, {
                 name: "file-lines"
               })
-            }), (0, TN.jsx)("div", {
+            }), (0, Qs.jsx)("div", {
               className: "SchematicUploadInstructions Active",
-              children: tN.name
+              children: us.name
             })]
-          }) : (0, TN.jsxs)(TN.Fragment, {
-            children: [(0, TN.jsx)("div", {
+          }) : (0, Qs.jsxs)(Qs.Fragment, {
+            children: [(0, Qs.jsx)("div", {
               className: "SchematicUploadIcon",
-              children: (0, TN.jsx)(jN.d, {
+              children: (0, Qs.jsx)(ks.e, {
                 name: "up-from-bracket"
               })
-            }), (0, TN.jsx)("div", {
+            }), (0, Qs.jsx)("div", {
               className: "SchematicUploadInstructions",
-              children: eN("worldBuilder:dragAFileHere")
+              children: Gs("worldBuilder:dragAFileHere")
             })]
           })]
-        }), (0, TN.jsx)(dN.m, {
-          disabled: rN || !tN,
+        }), (0, Qs.jsx)(Ps.q, {
+          disabled: Us || !us,
           className: "SchematicUploadButton",
           onClick: () => {
-            !rN && tN && nN(tN)
+            !Us && us && ws(us)
           },
-          children: rN ? eN("worldBuilder:fileTooBig", {
-            maxSizeKb: LN.Sd
-          }) : eN("worldBuilder:upload")
+          children: Us ? Gs("worldBuilder:fileTooBig", {
+            maxSizeKb: xs.ud
+          }) : Gs("worldBuilder:upload")
         })]
       })
     }
 
-    function RN(NN) {
+    function ls(ss) {
       let {
-        ownedSchematics: nN,
-        onClose: eN,
-        onChosenPreset: tN,
-        onChosenFile: ON
-      } = NN;
+        ownedSchematics: ws,
+        onClose: Gs,
+        onChosenPreset: us,
+        onChosenFile: ns
+      } = ss;
       const {
-        t: VN
-      } = (0, BN.D)();
-      return (0, TN.jsxs)(TN.Fragment, {
-        children: [(0, TN.jsx)("h1", {
+        t: cs
+      } = (0, qs.B)();
+      return (0, Qs.jsxs)(Qs.Fragment, {
+        children: [(0, Qs.jsx)("h1", {
           className: "SchematicPopupTitle",
-          children: VN("worldBuilder:loadSchematic")
-        }), (0, TN.jsx)("h2", {
+          children: cs("worldBuilder:loadSchematic")
+        }), (0, Qs.jsx)("h2", {
           className: "SchematicPopupSubtitle",
-          children: VN("worldBuilder:chooseOneOfYourSchematics")
-        }), (0, TN.jsx)("div", {
+          children: cs("worldBuilder:chooseOneOfYourSchematics")
+        }), (0, Qs.jsx)("div", {
           className: "SchematicPopupSchematicListContainer",
-          children: (0, TN.jsx)(uN.d, {
-            schematics: nN,
-            onSchematicPicked: NN => {
-              tN(NN.schematicId), eN()
+          children: (0, Qs.jsx)(Es.c, {
+            schematics: ws,
+            onSchematicPicked: ss => {
+              us(ss.schematicId), Gs()
             },
             loading: !1,
             disableAutoExport: !0
           })
-        }), (0, TN.jsx)("h2", {
+        }), (0, Qs.jsx)("h2", {
           className: "SchematicPopupSubtitle",
-          children: VN("worldBuilder:uploadNewSchematic")
-        }), (0, TN.jsx)(hN, {
-          onFilePicked: async NN => {
+          children: cs("worldBuilder:uploadNewSchematic")
+        }), (0, Qs.jsx)(Ms, {
+          onFilePicked: async ss => {
             try {
-              await ON(NN)
-            } catch (nN) {
-              console.warn("Schematic upload failed", nN)
+              await ns(ss)
+            } catch (ws) {
+              console.warn("Schematic upload failed", ws)
             } finally {
-              eN()
+              Gs()
             }
           }
         })]
       })
     }
-    var XN = eN(7339),
-      YN = eN(2092),
-      gN = eN(6267),
-      JN = eN(423);
+    var Cs = Gs(7207),
+      ms = Gs(2034),
+      gs = Gs(6104),
+      rs = Gs(394);
 
-    function iN(NN) {
-      var nN;
+    function Ds(ss) {
+      var ws;
       let {
-        ownedSchematics: eN,
-        onClose: tN,
-        onChosenEdit: ON,
-        onChosenNew: VN,
-        onChosenDownload: KN
-      } = NN;
+        ownedSchematics: Gs,
+        onClose: us,
+        onChosenEdit: ns,
+        onChosenNew: cs,
+        onChosenDownload: Ks
+      } = ss;
       const {
-        t: HN
-      } = (0, BN.D)(), [FN, rN] = (0, fN.useState)("choose"), [LN, jN] = (0, fN.useState)(null), [hN, RN] = (0, fN.useState)(null);
-      return (0, TN.jsxs)(TN.Fragment, {
-        children: [(0, TN.jsx)("h1", {
+        t: bs
+      } = (0, qs.B)(), [os, Us] = (0, Zs.useState)("choose"), [xs, ks] = (0, Zs.useState)(null), [Ms, ls] = (0, Zs.useState)(null);
+      return (0, Qs.jsxs)(Qs.Fragment, {
+        children: [(0, Qs.jsx)("h1", {
           className: "SchematicPopupTitle",
-          children: HN("worldBuilder:saveSchematic")
-        }), "choose" === FN && (0, TN.jsxs)(TN.Fragment, {
-          children: [(0, TN.jsx)("h2", {
+          children: bs("worldBuilder:saveSchematic")
+        }), "choose" === os && (0, Qs.jsxs)(Qs.Fragment, {
+          children: [(0, Qs.jsx)("h2", {
             className: "SchematicPopupSubtitle",
-            children: HN("worldBuilder:overwriteOneOfYourSchematics")
-          }), (0, TN.jsx)("div", {
+            children: bs("worldBuilder:overwriteOneOfYourSchematics")
+          }), (0, Qs.jsx)("div", {
             className: "SchematicPopupSchematicListContainer",
-            children: (0, TN.jsx)(uN.d, {
-              schematics: eN,
-              onSchematicPicked: NN => {
-                jN(NN.schematicId), RN("existing"), rN("save")
+            children: (0, Qs.jsx)(Es.c, {
+              schematics: Gs,
+              onSchematicPicked: ss => {
+                ks(ss.schematicId), ls("existing"), Us("save")
               },
               loading: !1,
               disableAutoExport: !1
             })
-          }), (0, TN.jsx)("h2", {
+          }), (0, Qs.jsx)("h2", {
             className: "SchematicPopupSubtitle",
-            children: HN("general:otherOptions")
-          }), (0, TN.jsxs)("div", {
+            children: bs("general:otherOptions")
+          }), (0, Qs.jsxs)("div", {
             className: "OtherOptions",
-            children: [(0, TN.jsx)(dN.m, {
+            children: [(0, Qs.jsx)(Ps.q, {
               className: "ChooseUploadSchematicButton",
               onClick: () => {
-                RN("new"), rN("save")
+                ls("new"), Us("save")
               },
-              children: HN("worldBuilder:saveAsNewSchematic")
-            }), (0, TN.jsx)(dN.f, {
+              children: bs("worldBuilder:saveAsNewSchematic")
+            }), (0, Qs.jsx)(Ps.h, {
               className: "ChooseUploadSchematicButton",
               onClick: () => {
-                RN("file"), rN("save")
+                ls("file"), Us("save")
               },
-              children: HN("worldBuilder:downloadSchematic")
+              children: bs("worldBuilder:downloadSchematic")
             })]
           })]
-        }), "choose" !== FN && (0, TN.jsx)(wN, {
-          type: hN,
-          ownedSchematics: eN,
-          onSubmit: (NN, nN, eN) => {
-            "file" === hN ? KN(nN, NN) : "new" === hN ? VN(nN, eN, NN) : ON(LN, nN, eN, NN), tN()
+        }), "choose" !== os && (0, Qs.jsx)(ys, {
+          type: Ms,
+          ownedSchematics: Gs,
+          onSubmit: (ss, ws, Gs) => {
+            "file" === Ms ? Ks(ws, ss) : "new" === Ms ? cs(ws, Gs, ss) : ns(xs, ws, Gs, ss), us()
           },
           onBack: () => {
-            rN("choose")
+            Us("choose")
           },
-          prepopName: "existing" === hN ? null === (nN = eN.find((NN => NN.schematicId === LN))) || void 0 === nN ? void 0 : nN.name : null
+          prepopName: "existing" === Ms ? null === (ws = Gs.find((ss => ss.schematicId === xs))) || void 0 === ws ? void 0 : ws.name : null
         })]
       })
     }
 
-    function wN(NN) {
+    function ys(ss) {
       let {
-        type: nN,
-        prepopName: eN,
-        ownedSchematics: tN,
-        onSubmit: ON,
-        onBack: VN
-      } = NN;
+        type: ws,
+        prepopName: Gs,
+        ownedSchematics: us,
+        onSubmit: ns,
+        onBack: cs
+      } = ss;
       const {
-        t: uN
-      } = (0, BN.D)(), [KN, HN] = (0, fN.useState)(""), [rN, LN] = (0, fN.useState)(""), [jN, hN] = (0, fN.useState)(null), [RN, XN] = (0, fN.useState)(!0), iN = NN => {
-        var ON;
-        NN = null !== (ON = NN) && void 0 !== ON ? ON : KN;
-        const VN = (0, JN.ob)(NN, "new" === nN || "existing" === nN && NN !== eN);
-        return VN ? (hN(uN(VN.translationKey, VN.params)), !1) : "new" === nN && tN.find((nN => nN.name === NN)) ? (hN(uN("worldBuilder:schematicAlreadyExists")), !1) : (hN(null), !0)
+        t: Es
+      } = (0, qs.B)(), [Ks, bs] = (0, Zs.useState)(""), [Us, xs] = (0, Zs.useState)(""), [ks, Ms] = (0, Zs.useState)(null), [ls, Cs] = (0, Zs.useState)(!0), Ds = ss => {
+        var ns;
+        ss = null !== (ns = ss) && void 0 !== ns ? ns : Ks;
+        const cs = (0, rs.vb)(ss, "new" === ws || "existing" === ws && ss !== Gs);
+        return cs ? (Ms(Es(cs.translationKey, cs.params)), !1) : "new" === ws && us.find((ws => ws.name === ss)) ? (Ms(Es("worldBuilder:schematicAlreadyExists")), !1) : (Ms(null), !0)
       };
-      return (0, TN.jsxs)("div", {
+      return (0, Qs.jsxs)("div", {
         className: "SaveSchematicWindow",
-        children: [(0, TN.jsx)("h2", {
+        children: [(0, Qs.jsx)("h2", {
           className: "SchematicPopupSubtitle",
-          children: uN("general:name")
-        }), (0, TN.jsx)(YN.d, {
-          className: FN()("SaveSchematicName", {
-            Error: jN
+          children: Es("general:name")
+        }), (0, Qs.jsx)(ms.c, {
+          className: os()("SaveSchematicName", {
+            Error: ks
           }),
-          forcedText: eN,
-          onValueChange: NN => {
-            HN(NN), iN(NN)
+          forcedText: Gs,
+          onValueChange: ss => {
+            bs(ss), Ds(ss)
           },
-          placeholderText: uN("worldBuilder:schematicNamePlaceholder"),
-          maxLength: JN.eb
-        }), (0, TN.jsx)("h2", {
-          className: FN()("SaveSchematicError", {
-            Hidden: !jN
+          placeholderText: Es("worldBuilder:schematicNamePlaceholder"),
+          maxLength: rs.kb
+        }), (0, Qs.jsx)("h2", {
+          className: os()("SaveSchematicError", {
+            Hidden: !ks
           }),
-          children: jN
-        }), (0, TN.jsx)("h2", {
-          className: FN()("SchematicPopupSubtitle", {
-            Hidden: "file" === nN
+          children: ks
+        }), (0, Qs.jsx)("h2", {
+          className: os()("SchematicPopupSubtitle", {
+            Hidden: "file" === ws
           }),
-          children: uN("general:description")
-        }), (0, TN.jsx)(YN.d, {
-          className: FN()("SaveSchematicDescription", {
-            Hidden: "file" === nN
+          children: Es("general:description")
+        }), (0, Qs.jsx)(ms.c, {
+          className: os()("SaveSchematicDescription", {
+            Hidden: "file" === ws
           }),
-          onValueChange: LN,
-          placeholderText: uN("worldBuilder:schematicDescriptionPlaceholder"),
-          maxLength: JN.cb,
+          onValueChange: xs,
+          placeholderText: Es("worldBuilder:schematicDescriptionPlaceholder"),
+          maxLength: rs.ib,
           useTextarea: !0
-        }), (0, TN.jsxs)("div", {
-          className: FN()("SaveSchematicCheckboxContainer", {
-            WarningBorder: "existing" === nN
+        }), (0, Qs.jsxs)("div", {
+          className: os()("SaveSchematicCheckboxContainer", {
+            WarningBorder: "existing" === ws
           }),
-          children: [(0, TN.jsx)(gN.e, {
-            checked: RN,
-            onChange: NN => {
-              XN(NN.target.checked)
+          children: [(0, Qs.jsx)(gs.e, {
+            checked: ls,
+            onChange: ss => {
+              Cs(ss.target.checked)
             },
             disabled: !1,
             className: "SaveSchematicCheckbox"
-          }), (0, TN.jsx)("h1", {
+          }), (0, Qs.jsx)("h1", {
             className: "SchematicPopupSubtitle",
-            children: uN("existing" === nN ? "worldBuilder:overwriteLobbyCode" : "worldBuilder:includeLobbyCode")
+            children: Es("existing" === ws ? "worldBuilder:overwriteLobbyCode" : "worldBuilder:includeLobbyCode")
           })]
-        }), "existing" === nN && (0, TN.jsx)("div", {
+        }), "existing" === ws && (0, Qs.jsx)("div", {
           className: "SaveSchematicLobbyCodeWarning",
-          children: uN("worldBuilder:lobbyCodeWarning")
-        }), (0, TN.jsxs)("div", {
+          children: Es("worldBuilder:lobbyCodeWarning")
+        }), (0, Qs.jsxs)("div", {
           className: "SaveSchematicButtons",
-          children: [(0, TN.jsx)(dN.m, {
+          children: [(0, Qs.jsx)(Ps.q, {
             className: "SaveSchematicButton",
             onClick: () => {
-              iN() && ON(RN, KN, rN)
+              Ds() && ns(ls, Ks, Us)
             },
-            children: uN("file" === nN ? "general:download" : "general:save")
-          }), (0, TN.jsx)(dN.T, {
+            children: Es("file" === ws ? "general:download" : "general:save")
+          }), (0, Qs.jsx)(Ps.X, {
             className: "SaveSchematicButton",
-            onClick: VN,
-            children: uN("general:cancel")
+            onClick: cs,
+            children: Es("general:cancel")
           })]
         })]
       })
     }
-    var ZN = eN(1448),
-      bN = eN(2152),
-      GN = eN(40988),
-      sN = eN(1375);
+    var Fs = Gs(1396),
+      zs = Gs(2090),
+      Os = Gs(40814),
+      Is = Gs(1315);
 
-    function cN(NN, nN) {
-      if ("devDownloadJson" !== NN) ! function(NN, nN) {
-        const eN = ZN.clientSideServerUrls.getHttpUrlFromWebSocketUrl((0, VN.b)().websocketUrl);
-        let KN = !1;
-        const HN = async (NN, nN) => {
-          if (KN) return;
-          KN = !0;
+    function es(ss, ws) {
+      if ("devDownloadJson" !== ss) ! function(ss, ws) {
+        const Gs = Fs.clientSideServerUrls.getHttpUrlFromWebSocketUrl((0, cs.b)().websocketUrl);
+        let Ks = !1;
+        const bs = async (ss, ws) => {
+          if (Ks) return;
+          Ks = !0;
           const {
-            gameNameWithVariation: tN,
-            lobbyName: uN
-          } = (0, VN.b)(), HN = {
-            gameNameWithVariation: tN,
-            lobbyName: uN
+            gameNameWithVariation: us,
+            lobbyName: Es
+          } = (0, cs.b)(), bs = {
+            gameNameWithVariation: us,
+            lobbyName: Es
           };
-          return await (0, sN.postJsonWithMetricsCookiesAndJsonResponse)(`${eN}/schematic/${NN}`, ON.y[NN].toBuffer({
-            ...HN,
-            ...nN
+          return await (0, Is.postJsonWithMetricsCookiesAndJsonResponse)(`${Gs}/schematic/${ss}`, ns.A[ss].toBuffer({
+            ...bs,
+            ...ws
           }), {
             retries: 1
           })
         };
-        if ("Plugin|WorldBuilder|SaveSchematic" === NN) ! function(NN) {
+        if ("Plugin|WorldBuilder|SaveSchematic" === ss) ! function(ss) {
           let {
-            ownedSchematics: nN,
-            onChosenDownload: eN,
-            onChosenEdit: tN,
-            onChosenNew: ON,
-            onClose: VN
-          } = NN;
-          rN.NotificationProvider.showCustomPopup({
-            body: NN => (0, TN.jsx)(iN, {
-              ownedSchematics: nN,
-              onChosenDownload: eN,
-              onChosenEdit: tN,
-              onChosenNew: ON,
-              onClose: NN
+            ownedSchematics: ws,
+            onChosenDownload: Gs,
+            onChosenEdit: us,
+            onChosenNew: ns,
+            onClose: cs
+          } = ss;
+          Us.NotificationProvider.showCustomPopup({
+            body: ss => (0, Qs.jsx)(Ds, {
+              ownedSchematics: ws,
+              onChosenDownload: Gs,
+              onChosenEdit: us,
+              onChosenNew: ns,
+              onClose: ss
             }),
             middleScreenPopupClassName: "SchematicPopup",
-            onClose: VN,
+            onClose: cs,
             unlockPointerKey: "schematicSaverPopup"
           })
         }({
-          ownedSchematics: nN,
-          onChosenDownload: (NN, nN) => {
-            HN("download-schematic", {
-              name: NN,
-              includeLobbyCode: nN
-            }).then((nN => {
+          ownedSchematics: ws,
+          onChosenDownload: (ss, ws) => {
+            bs("download-schematic", {
+              name: ss,
+              includeLobbyCode: ws
+            }).then((ws => {
               let {
                 buffer: {
-                  data: eN
+                  data: Gs
                 }
-              } = nN;
-              const ON = tN.Lr.from(eN);
-              (0, bN.downloadBlob)(new Blob([ON], {
+              } = ws;
+              const ns = us.oo.from(Gs);
+              (0, zs.downloadBlob)(new Blob([ns], {
                 type: "application/octet-stream"
-              }), `${NN}.bloxdschem`)
+              }), `${ss}.bloxdschem`)
             }))
           },
           onClose: () => {
-            HN("cancel", {})
+            bs("cancel", {})
           },
-          onChosenEdit: (NN, nN, eN, tN) => {
-            HN("save-to-profile", {
-              schematicId: NN,
-              name: nN,
-              description: eN,
-              includeLobbyCode: tN
+          onChosenEdit: (ss, ws, Gs, us) => {
+            bs("save-to-profile", {
+              schematicId: ss,
+              name: ws,
+              description: Gs,
+              includeLobbyCode: us
             })
           },
-          onChosenNew: (NN, nN, eN) => {
-            HN("save-to-profile", {
+          onChosenNew: (ss, ws, Gs) => {
+            bs("save-to-profile", {
               schematicId: null,
-              name: NN,
-              description: nN,
-              includeLobbyCode: eN
+              name: ss,
+              description: ws,
+              includeLobbyCode: Gs
             })
           }
         });
-        else if ("Plugin|WorldBuilder|LoadSchematic" === NN) ! function(NN) {
+        else if ("Plugin|WorldBuilder|LoadSchematic" === ss) ! function(ss) {
           let {
-            ownedSchematics: nN,
-            onChosenFile: eN,
-            onChosenPreset: tN,
-            onClose: ON
-          } = NN;
-          rN.NotificationProvider.showCustomPopup({
-            body: NN => (0, TN.jsx)(RN, {
-              ownedSchematics: nN,
-              onChosenFile: eN,
-              onChosenPreset: tN,
-              onClose: NN
+            ownedSchematics: ws,
+            onChosenFile: Gs,
+            onChosenPreset: us,
+            onClose: ns
+          } = ss;
+          Us.NotificationProvider.showCustomPopup({
+            body: ss => (0, Qs.jsx)(ls, {
+              ownedSchematics: ws,
+              onChosenFile: Gs,
+              onChosenPreset: us,
+              onClose: ss
             }),
             middleScreenPopupClassName: "SchematicPopup",
-            onClose: ON,
+            onClose: ns,
             unlockPointerKey: "schematicLoaderPopup"
           })
         }({
-          ownedSchematics: nN,
-          onChosenFile: async NN => {
-            const nN = tN.Lr.from(await NN.arrayBuffer()),
+          ownedSchematics: ws,
+          onChosenFile: async ss => {
+            const ws = us.oo.from(await ss.arrayBuffer()),
               {
-                gameNameWithVariation: uN,
-                lobbyName: KN
-              } = (0, VN.b)();
-            await (0, sN.postBinaryWithMetricsCookiesAndCustomResponse)(`${eN}/schematic/upload-schematic`, ON.y["upload-schematic"].toBuffer({
-              gameNameWithVariation: uN,
-              lobbyName: KN,
-              schematic: nN
+                gameNameWithVariation: Es,
+                lobbyName: Ks
+              } = (0, cs.b)();
+            await (0, Is.postBinaryWithMetricsCookiesAndCustomResponse)(`${Gs}/schematic/upload-schematic`, ns.A["upload-schematic"].toBuffer({
+              gameNameWithVariation: Es,
+              lobbyName: Ks,
+              schematic: ws
             }), {
               retries: 1
-            }, sN.HttpPayloadType.json)
+            }, Is.HttpPayloadType.json)
           },
-          onChosenPreset: NN => {
-            HN("load-from-profile", {
-              schematicId: NN
+          onChosenPreset: ss => {
+            bs("load-from-profile", {
+              schematicId: ss
             })
           },
           onClose: () => {
-            HN("cancel", {})
+            bs("cancel", {})
           }
         });
-        else if ("Plugin|WorldBuilder|ListSchematics" === NN)(0, uN.e)({
-          ownedSchematics: Array.isArray(nN) ? nN : nN.schematics,
-          currentWorldSchematicId: Array.isArray(nN) ? null : nN.currentWorldSchematicId,
+        else if ("Plugin|WorldBuilder|ListSchematics" === ss)(0, Es.f)({
+          ownedSchematics: Array.isArray(ws) ? ws : ws.schematics,
+          currentWorldSchematicId: Array.isArray(ws) ? null : ws.currentWorldSchematicId,
           onClose: () => {
-            HN("cancel", {})
+            bs("cancel", {})
           }
         });
-        else if ("Plugin|WorldBuilder|ExportWorld" === NN) {
-          var FN;
-          const NN = null !== (FN = nN.schematic) && void 0 !== FN ? FN : nN;
-          (0, XN.g)({
-            schematic: NN,
-            inSourceWorld: NN.schematicId === nN.currentWorldSchematicId,
-            presetGameCategory: (0, GN.m)(),
+        else if ("Plugin|WorldBuilder|ExportWorld" === ss) {
+          var os;
+          const ss = null !== (os = ws.schematic) && void 0 !== os ? os : ws;
+          (0, Cs.j)({
+            schematic: ss,
+            inSourceWorld: ss.schematicId === ws.currentWorldSchematicId,
+            presetGameCategory: (0, Os.j)(),
             onClose: () => {
-              HN("cancel", {})
+              bs("cancel", {})
             }
           })
-        } else console.error(`Unknown plugin message type ${NN}`)
-      }(NN, nN);
+        } else console.error(`Unknown plugin message type ${ss}`)
+      }(ss, ws);
       else {
-        const NN = JSON.stringify(nN.data, null, 2);
-        (0, bN.downloadBlob)(new Blob([NN], {
+        const ss = JSON.stringify(ws.data, null, 2);
+        (0, zs.downloadBlob)(new Blob([ss], {
           type: "application/json"
-        }), nN.filename)
+        }), ws.filename)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

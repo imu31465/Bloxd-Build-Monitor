@@ -1,58 +1,58 @@
 export const id = 121;
 export const ids = [121];
 export const modules = {
-  40288: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => fN,
-      f: () => KN,
-      h: () => FN,
-      i: () => HN,
-      k: () => XN
+  40160: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => Zs,
+      f: () => Ks,
+      i: () => os,
+      k: () => bs,
+      o: () => Cs
     });
-    var tN = eN(748),
-      ON = eN(2169),
-      VN = eN(7217);
-    class uN {
-      constructor(NN, nN) {
-        this.width = NN, this.capacity = nN, this.data = void 0, this.next = 0, this.size = 0, this.data = new Float64Array(NN * nN)
+    var us = Gs(710),
+      ns = Gs(2110),
+      cs = Gs(7080);
+    class Es {
+      constructor(ss, ws) {
+        this.width = ss, this.capacity = ws, this.data = void 0, this.next = 0, this.size = 0, this.data = new Float64Array(ss * ws)
       }
-      push(NN) {
-        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const eN = this.data,
-          tN = this.next * this.width;
-        for (let ON = 0; ON < this.width; ON++) eN[tN + ON] = NN[nN + ON];
+      push(ss) {
+        let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const Gs = this.data,
+          us = this.next * this.width;
+        for (let ns = 0; ns < this.width; ns++) Gs[us + ns] = ss[ws + ns];
         this.next = (this.next + 1) % this.capacity, this.size = Math.min(this.size + 1, this.capacity)
       }
       rows() {
-        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1 / 0;
-        const eN = [],
-          tN = (this.next - this.size + this.capacity) % this.capacity;
-        for (let ON = 0; ON < this.size; ON++) {
-          const VN = (tN + ON) % this.capacity * this.width;
-          this.data[VN + NN] >= nN && eN.push(Array.from(this.data.subarray(VN, VN + this.width)))
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1 / 0;
+        const Gs = [],
+          us = (this.next - this.size + this.capacity) % this.capacity;
+        for (let ns = 0; ns < this.size; ns++) {
+          const cs = (us + ns) % this.capacity * this.width;
+          this.data[cs + ss] >= ws && Gs.push(Array.from(this.data.subarray(cs, cs + this.width)))
         }
-        return eN
+        return Gs
       }
       lines() {
-        return this.rows().map((NN => NN.join(",")))
+        return this.rows().map((ss => ss.join(",")))
       }
     }
-    const KN = 16,
-      HN = {
+    const Ks = 16,
+      bs = {
         idle: 0,
-        jr: 1,
-        qm: 2,
-        eW: 3,
-        yT: 4
+        Uo: 1,
+        EY: 2,
+        JY: 3,
+        Lq: 4
       },
-      FN = {
+      os = {
         none: 0,
         skipped: 1,
         paced: 2,
         drawn: 3
       },
-      fN = {
+      Zs = {
         lockGained: 1,
         lockLost: 2,
         lockError: 3,
@@ -66,91 +66,91 @@ export const modules = {
         stepsLost: 11,
         cameraSetsLost: 12
       },
-      rN = 12e3,
-      dN = ["nowMs", "dtMs", "rawX", "rawY", "turnedX", "turnedY", "outcome", "velocityX", "velocityY", "limit", "menu", "lookFrozen", "lockless", "unpointedDrops", "menuDrops", "frozenDrops"],
-      LN = ["timeStamp", "nowMs", "movementX", "movementY", "locked"],
-      BN = ["nowMs", "dtMs", "heading", "pitch", "kind"],
-      jN = ["nowMs", "source", "headingBefore", "pitchBefore", "headingAfter", "pitchAfter"],
-      TN = ["nowMs", "change", "count"];
+      Us = 12e3,
+      Ps = ["nowMs", "dtMs", "rawX", "rawY", "turnedX", "turnedY", "outcome", "velocityX", "velocityY", "limit", "menu", "lookFrozen", "lockless", "unpointedDrops", "menuDrops", "frozenDrops"],
+      xs = ["timeStamp", "nowMs", "movementX", "movementY", "locked"],
+      qs = ["nowMs", "dtMs", "heading", "pitch", "kind"],
+      ks = ["nowMs", "source", "headingBefore", "pitchBefore", "headingAfter", "pitchAfter"],
+      Qs = ["nowMs", "change", "count"];
 
-    function hN(NN) {
-      return "js" === NN ? fN.jsClient : fN.wasmClient
+    function Ms(ss) {
+      return "js" === ss ? Zs.jsClient : Zs.wasmClient
     }
-    class RN {
+    class ls {
       constructor() {
-        this.steps = new uN(KN, rN), this.events = new uN(LN.length, rN), this.frames = new uN(BN.length, rN), this.cameraSets = new uN(VN.e, 256), this.changes = new uN(TN.length, 256)
+        this.steps = new Es(Ks, Us), this.events = new Es(xs.length, Us), this.frames = new Es(qs.length, Us), this.cameraSets = new Es(cs.h, 256), this.changes = new Es(Qs.length, 256)
       }
     }
-    const XN = new class {
+    const Cs = new class {
       constructor() {
-        this.rings = null, this.sample = new Float64Array(LN.length), this.startedClient = null, this.startedAtMs = 0
+        this.rings = null, this.sample = new Float64Array(xs.length), this.startedClient = null, this.startedAtMs = 0
       }
       get client() {
         return this.startedClient
       }
-      start(NN, nN) {
-        this.startedClient = NN, this.startedAtMs = performance.now(), null !== this.rings ? this.change(hN(NN)) : nN && this.allocate()
+      start(ss, ws) {
+        this.startedClient = ss, this.startedAtMs = performance.now(), null !== this.rings ? this.change(Ms(ss)) : ws && this.allocate()
       }
       lockGained() {
-        this.allocate(), this.change(fN.lockGained)
+        this.allocate(), this.change(Zs.lockGained)
       }
       allocate() {
-        null === this.rings && (this.rings = new RN, null !== this.startedClient && this.changeAt(this.startedAtMs, hN(this.startedClient), 1))
+        null === this.rings && (this.rings = new ls, null !== this.startedClient && this.changeAt(this.startedAtMs, Ms(this.startedClient), 1))
       }
-      step(NN, nN) {
-        var eN;
-        NN[nN + 6] !== HN.yT && (null === (eN = this.rings) || void 0 === eN || eN.steps.push(NN, nN))
+      step(ss, ws) {
+        var Gs;
+        ss[ws + 6] !== bs.Lq && (null === (Gs = this.rings) || void 0 === Gs || Gs.steps.push(ss, ws))
       }
-      cameraSet(NN, nN) {
-        var eN;
-        null === (eN = this.rings) || void 0 === eN || eN.cameraSets.push(NN, nN)
+      cameraSet(ss, ws) {
+        var Gs;
+        null === (Gs = this.rings) || void 0 === Gs || Gs.cameraSets.push(ss, ws)
       }
-      mouseMove(NN, nN) {
-        const eN = this.rings;
-        if (null === eN) return;
-        const tN = this.sample;
-        tN[0] = NN.timeStamp, tN[1] = performance.now(), tN[2] = NN.movementX, tN[3] = NN.movementY, tN[4] = nN ? 1 : 0, eN.events.push(tN)
+      mouseMove(ss, ws) {
+        const Gs = this.rings;
+        if (null === Gs) return;
+        const us = this.sample;
+        us[0] = ss.timeStamp, us[1] = performance.now(), us[2] = ss.movementX, us[3] = ss.movementY, us[4] = ws ? 1 : 0, Gs.events.push(us)
       }
-      frame(NN, nN, eN, tN) {
-        const ON = this.rings;
-        if (null === ON || tN === FN.none) return;
-        const VN = this.sample;
-        VN[0] = performance.now(), VN[1] = NN, VN[2] = nN, VN[3] = eN, VN[4] = tN, ON.frames.push(VN)
+      frame(ss, ws, Gs, us) {
+        const ns = this.rings;
+        if (null === ns || us === os.none) return;
+        const cs = this.sample;
+        cs[0] = performance.now(), cs[1] = ss, cs[2] = ws, cs[3] = Gs, cs[4] = us, ns.frames.push(cs)
       }
-      change(NN) {
-        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        this.changeAt(performance.now(), NN, nN)
+      change(ss) {
+        let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        this.changeAt(performance.now(), ss, ws)
       }
-      changeAt(NN, nN, eN) {
-        const tN = this.rings;
-        if (null === tN) return;
-        const ON = this.sample;
-        ON[0] = NN, ON[1] = nN, ON[2] = eN, tN.changes.push(ON)
+      changeAt(ss, ws, Gs) {
+        const us = this.rings;
+        if (null === us) return;
+        const ns = this.sample;
+        ns[0] = ss, ns[1] = ws, ns[2] = Gs, us.changes.push(ns)
       }
       dumpText() {
-        var NN, nN;
-        const eN = this.rings;
-        return [`look records (${this.startedClient}): ${dN.join(",")}`, ...null !== (NN = null === eN || void 0 === eN ? void 0 : eN.steps.lines()) && void 0 !== NN ? NN : [], `mousemove events: ${LN.join(",")}`, ...null !== (nN = null === eN || void 0 === eN ? void 0 : eN.events.lines()) && void 0 !== nN ? nN : []].join("\n")
+        var ss, ws;
+        const Gs = this.rings;
+        return [`look records (${this.startedClient}): ${Ps.join(",")}`, ...null !== (ss = null === Gs || void 0 === Gs ? void 0 : Gs.steps.lines()) && void 0 !== ss ? ss : [], `mousemove events: ${xs.join(",")}`, ...null !== (ws = null === Gs || void 0 === Gs ? void 0 : Gs.events.lines()) && void 0 !== ws ? ws : []].join("\n")
       }
-      toJson(NN, nN) {
-        var eN;
-        const ON = NN - 6e4,
-          VN = this.rings,
-          uN = function(NN, nN) {
-            var eN;
-            let tN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-            const VN = null !== (eN = null === NN || void 0 === NN ? void 0 : NN.rows(tN, ON)) && void 0 !== eN ? eN : [];
+      toJson(ss, ws) {
+        var Gs;
+        const ns = ss - 6e4,
+          cs = this.rings,
+          Es = function(ss, ws) {
+            var Gs;
+            let us = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+            const cs = null !== (Gs = null === ss || void 0 === ss ? void 0 : ss.rows(us, ns)) && void 0 !== Gs ? Gs : [];
             return {
-              columns: nN,
-              fromMs: 0 === VN.length ? null : VN[0][tN],
-              rows: VN
+              columns: ws,
+              fromMs: 0 === cs.length ? null : cs[0][us],
+              rows: cs
             }
           };
         return {
-          version: tN.b,
-          client: null !== (eN = this.startedClient) && void 0 !== eN ? eN : "not started",
+          version: us.e,
+          client: null !== (Gs = this.startedClient) && void 0 !== Gs ? Gs : "not started",
           savedAt: (new Date).toISOString(),
-          savedAtMs: NN,
+          savedAtMs: ss,
           keptMs: 6e4,
           page: window.location.href,
           userAgent: navigator.userAgent,
@@ -159,66 +159,66 @@ export const modules = {
             width: window.screen.width,
             height: window.screen.height
           },
-          Bh: null !== document.pointerLockElement,
+          Dk: null !== document.pointerLockElement,
           visibility: document.visibilityState,
-          ...nN,
-          outcomes: HN,
-          frameKinds: FN,
-          changes: fN,
-          lookSteps: uN(null === VN || void 0 === VN ? void 0 : VN.steps, dN),
-          mouseMoves: uN(null === VN || void 0 === VN ? void 0 : VN.events, LN, 1),
-          frames: uN(null === VN || void 0 === VN ? void 0 : VN.frames, BN),
-          cameraSets: uN(null === VN || void 0 === VN ? void 0 : VN.cameraSets, jN),
-          pageChanges: uN(null === VN || void 0 === VN ? void 0 : VN.changes, TN)
+          ...ws,
+          outcomes: bs,
+          frameKinds: os,
+          changes: Zs,
+          lookSteps: Es(null === cs || void 0 === cs ? void 0 : cs.steps, Ps),
+          mouseMoves: Es(null === cs || void 0 === cs ? void 0 : cs.events, xs, 1),
+          frames: Es(null === cs || void 0 === cs ? void 0 : cs.frames, qs),
+          cameraSets: Es(null === cs || void 0 === cs ? void 0 : cs.cameraSets, ks),
+          pageChanges: Es(null === cs || void 0 === cs ? void 0 : cs.changes, Qs)
         }
       }
-      save(NN) {
-        const nN = JSON.stringify(this.toJson(performance.now(), NN));
-        (0, ON.d)(new Blob([nN], {
+      save(ss) {
+        const ws = JSON.stringify(this.toJson(performance.now(), ss));
+        (0, ns.b)(new Blob([ws], {
           type: "application/json"
         }), `bloxd-mouse-look-${(new Date).toISOString().replace(/[:.]/g,"-")}.json`)
       }
     }
   },
-  40282: (NN, nN, eN) => {
-    eN.r(nN), eN.d(nN, {
-      LOOK_DEBUG_HEADER: () => fN,
-      endLookDebugTake: () => hN,
-      noteLookDroppedCopy: () => RN,
-      saveLookCapture: () => XN,
-      startLookDebug: () => TN
+  40153: (ss, ws, Gs) => {
+    Gs.r(ws), Gs.d(ws, {
+      LOOK_DEBUG_HEADER: () => Zs,
+      endLookDebugTake: () => Ms,
+      noteLookDroppedCopy: () => ls,
+      saveLookCapture: () => Cs,
+      startLookDebug: () => Qs
     });
-    var tN = eN(7217),
-      ON = eN(2892),
-      VN = eN(2378);
-    const uN = new Map(Object.entries(tN.i).map((NN => {
-      let [nN, eN] = NN;
-      return [eN, nN]
+    var us = Gs(7080),
+      ns = Gs(2745),
+      cs = Gs(2269);
+    const Es = new Map(Object.entries(us.n).map((ss => {
+      let [ws, Gs] = ss;
+      return [Gs, ws]
     })));
 
-    function KN(NN) {
-      return (0, VN.B)(NN).toFixed(1)
+    function Ks(ss) {
+      return (0, cs.E)(ss).toFixed(1)
     }
 
-    function HN(NN, nN) {
-      return `camera set by ${uN.get(NN[nN+1])}: heading ${`${KN(NN[nN+2])} -> ${KN(NN[nN+4])}`} deg, pitch ${`${KN(NN[nN+3])} -> ${KN(NN[nN+5])}`} deg, at ${NN[nN].toFixed(1)} ms`
+    function bs(ss, ws) {
+      return `camera set by ${Es.get(ss[ws+1])}: heading ${`${Ks(ss[ws+2])} -> ${Ks(ss[ws+4])}`} deg, pitch ${`${Ks(ss[ws+3])} -> ${Ks(ss[ws+5])}`} deg, at ${ss[ws].toFixed(1)} ms`
     }
-    var FN = eN(40288);
-    const fN = 2;
+    var os = Gs(40160);
+    const Zs = 2;
 
-    function rN(NN) {
-      return Number.isFinite(NN) ? String(Math.round(10 * NN) / 10) : String(NN)
+    function Us(ss) {
+      return Number.isFinite(ss) ? String(Math.round(10 * ss) / 10) : String(ss)
     }
 
-    function dN(NN) {
-      return Number.isFinite(NN) ? NN.toFixed(1) : String(NN)
+    function Ps(ss) {
+      return Number.isFinite(ss) ? ss.toFixed(1) : String(ss)
     }
-    class LN {
+    class xs {
       constructor() {
-        this.frames = 0, this.looked = 0, this.idle = 0, this.qm = 0, this.pastLimit = 0, this.lockSkips = 0, this.yT = 0, this.lost = 0, this.dropped = 0, this.longFrames = 0, this.dtMin = 1 / 0, this.dtMax = 0, this.dtSum = 0, this.raw = [0, 0], this.rawFrames = 0, this.turned = [0, 0], this.peakRate = 0, this.events = 0, this.eventMax = 0, this.bigEvents = 0, this.cameraSets = 0, this.cameraSetsLost = 0, this.menuFrames = 0, this.frozenFrames = 0, this.locklessFrames = 0, this.unpointedDrops = 0, this.menuDrops = 0, this.frozenDrops = 0, this.pointers = new Map, this.pointerMoves = 0, this.outliers = 0, this.eventLines = 0, this.suppressed = 0
+        this.frames = 0, this.looked = 0, this.idle = 0, this.EY = 0, this.pastLimit = 0, this.lockSkips = 0, this.Lq = 0, this.lost = 0, this.dropped = 0, this.longFrames = 0, this.dtMin = 1 / 0, this.dtMax = 0, this.dtSum = 0, this.raw = [0, 0], this.rawFrames = 0, this.turned = [0, 0], this.peakRate = 0, this.events = 0, this.eventMax = 0, this.bigEvents = 0, this.cameraSets = 0, this.cameraSetsLost = 0, this.menuFrames = 0, this.frozenFrames = 0, this.locklessFrames = 0, this.unpointedDrops = 0, this.menuDrops = 0, this.frozenDrops = 0, this.pointers = new Map, this.pointerMoves = 0, this.outliers = 0, this.eventLines = 0, this.suppressed = 0
       }
       moved() {
-        return this.events > 0 || 0 !== this.raw[0] || 0 !== this.raw[1] || this.lockSkips > 0 || this.qm > 0 || this.dropped > 0 || this.cameraSets > 0
+        return this.events > 0 || 0 !== this.raw[0] || 0 !== this.raw[1] || this.lockSkips > 0 || this.EY > 0 || this.dropped > 0 || this.cameraSets > 0
       }
       unlooked() {
         return this.locklessFrames > 0 && this.pointerMoves >= 2 && 0 === this.rawFrames
@@ -227,216 +227,216 @@ export const modules = {
         return this.locklessFrames > 0 || this.unpointedDrops > 0 || this.menuDrops > 0 || this.frozenDrops > 0
       }
       hasEvent() {
-        return this.qm > 0 || this.pastLimit > 0 || this.bigEvents > 0 || this.dropped > 0 || this.cameraSets > 0
+        return this.EY > 0 || this.pastLimit > 0 || this.bigEvents > 0 || this.dropped > 0 || this.cameraSets > 0
       }
     }
-    class BN {
+    class qs {
       constructor() {
-        var NN = this;
-        this.topicOn = (0, ON.n)("look"), this.remote = (0, ON.p)(), this.tally = new LN, this.takes = null, this.started = !1, this.unlookedAtMs = -1 / 0, this.record = function(nN) {
-          let eN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-          if (FN.k.step(nN, eN), !NN.topicOn) return;
-          const tN = nN[eN],
-            ON = nN[eN + 1],
-            VN = nN[eN + 2],
-            uN = nN[eN + 3],
-            KN = nN[eN + 4],
-            HN = nN[eN + 5],
-            fN = nN[eN + 6],
-            LN = nN[eN + 7],
-            BN = nN[eN + 8],
-            jN = nN[eN + 9],
-            TN = NN.tally;
-          switch (TN.frames++, TN.menuFrames += nN[eN + 10], TN.frozenFrames += nN[eN + 11], TN.locklessFrames += nN[eN + 12], TN.unpointedDrops += nN[eN + 13], TN.menuDrops += nN[eN + 14], TN.frozenDrops += nN[eN + 15], fN) {
-            case FN.i.idle:
-              return void TN.idle++;
-            case FN.i.yT:
-              return void TN.yT++;
-            case FN.i.eW:
-              return TN.lockSkips++, void(0 === VN && 0 === uN || NN.outlier(`lock skip dropped raw (${rN(VN)}, ${rN(uN)}) at ${dN(tN)} ms`))
+        var ss = this;
+        this.topicOn = (0, ns.p)("look"), this.remote = (0, ns.q)(), this.tally = new xs, this.takes = null, this.started = !1, this.unlookedAtMs = -1 / 0, this.record = function(ws) {
+          let Gs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+          if (os.o.step(ws, Gs), !ss.topicOn) return;
+          const us = ws[Gs],
+            ns = ws[Gs + 1],
+            cs = ws[Gs + 2],
+            Es = ws[Gs + 3],
+            Ks = ws[Gs + 4],
+            bs = ws[Gs + 5],
+            Zs = ws[Gs + 6],
+            xs = ws[Gs + 7],
+            qs = ws[Gs + 8],
+            ks = ws[Gs + 9],
+            Qs = ss.tally;
+          switch (Qs.frames++, Qs.menuFrames += ws[Gs + 10], Qs.frozenFrames += ws[Gs + 11], Qs.locklessFrames += ws[Gs + 12], Qs.unpointedDrops += ws[Gs + 13], Qs.menuDrops += ws[Gs + 14], Qs.frozenDrops += ws[Gs + 15], Zs) {
+            case os.k.idle:
+              return void Qs.idle++;
+            case os.k.Lq:
+              return void Qs.Lq++;
+            case os.k.JY:
+              return Qs.lockSkips++, void(0 === cs && 0 === Es || ss.outlier(`lock skip dropped raw (${Us(cs)}, ${Us(Es)}) at ${Ps(us)} ms`))
           }
-          TN.looked++, Number.isFinite(ON) && (TN.dtMin = Math.min(TN.dtMin, ON), TN.dtMax = Math.max(TN.dtMax, ON), TN.dtSum += ON, ON > 0 && (TN.peakRate = Math.max(TN.peakRate, Math.hypot(KN, HN) / ON))), TN.raw[0] += VN, TN.raw[1] += uN, 0 === VN && 0 === uN || TN.rawFrames++, TN.turned[0] += KN, TN.turned[1] += HN;
-          const hN = Math.abs(VN) > jN || Math.abs(uN) > jN,
-            RN = `raw (${rN(VN)}, ${rN(uN)}) over ${dN(ON)} ms, limit ${rN(jN)}, filter v (${LN.toFixed(3)}, ${BN.toFixed(3)}) px/ms, at ${dN(tN)} ms`;
-          fN === FN.i.qm ? (TN.qm++, NN.outlier(`spike put right: ${RN} -> turned (${rN(KN)}, ${rN(HN)})`)) : hN ? (TN.pastLimit++, NN.outlier(`kept past limit: ${RN}`)) : ON > 50 && (TN.longFrames++, NN.remote || NN.outlier(`long frame: ${RN}, turned in full`))
-        }, this.pointerType = "none", this.pointerMoved = !1, this.onPointer = NN => {
-          this.pointerType = NN.pointerType, this.pointerMoved = "pointermove" === NN.type
-        }, this.onMouseMove = NN => {
-          var nN;
-          const eN = null !== document.pointerLockElement;
-          if (FN.k.mouseMove(NN, eN), !this.topicOn) return;
-          const tN = this.tally,
+          Qs.looked++, Number.isFinite(ns) && (Qs.dtMin = Math.min(Qs.dtMin, ns), Qs.dtMax = Math.max(Qs.dtMax, ns), Qs.dtSum += ns, ns > 0 && (Qs.peakRate = Math.max(Qs.peakRate, Math.hypot(Ks, bs) / ns))), Qs.raw[0] += cs, Qs.raw[1] += Es, 0 === cs && 0 === Es || Qs.rawFrames++, Qs.turned[0] += Ks, Qs.turned[1] += bs;
+          const Ms = Math.abs(cs) > ks || Math.abs(Es) > ks,
+            ls = `raw (${Us(cs)}, ${Us(Es)}) over ${Ps(ns)} ms, limit ${Us(ks)}, filter v (${xs.toFixed(3)}, ${qs.toFixed(3)}) px/ms, at ${Ps(us)} ms`;
+          Zs === os.k.EY ? (Qs.EY++, ss.outlier(`spike put right: ${ls} -> turned (${Us(Ks)}, ${Us(bs)})`)) : Ms ? (Qs.pastLimit++, ss.outlier(`kept past limit: ${ls}`)) : ns > 50 && (Qs.longFrames++, ss.remote || ss.outlier(`long frame: ${ls}, turned in full`))
+        }, this.pointerType = "none", this.pointerMoved = !1, this.onPointer = ss => {
+          this.pointerType = ss.pointerType, this.pointerMoved = "pointermove" === ss.type
+        }, this.onMouseMove = ss => {
+          var ws;
+          const Gs = null !== document.pointerLockElement;
+          if (os.o.mouseMove(ss, Gs), !this.topicOn) return;
+          const us = this.tally,
             {
-              movementX: ON,
-              movementY: VN
-            } = NN;
-          tN.events++, tN.pointers.set(this.pointerType, (null !== (nN = tN.pointers.get(this.pointerType)) && void 0 !== nN ? nN : 0) + 1);
-          const uN = Math.max(Math.abs(ON), Math.abs(VN));
-          tN.eventMax = Math.max(tN.eventMax, uN), uN > 0 && ("touch" !== this.pointerType || this.pointerMoved) && tN.pointerMoves++, uN >= 200 && (tN.bigEvents++, this.eventOutlier(`big mousemove (${ON}, ${VN}) at ${dN(NN.timeStamp)} ms, lock ${eN?"held":"free"}`))
+              movementX: ns,
+              movementY: cs
+            } = ss;
+          us.events++, us.pointers.set(this.pointerType, (null !== (ws = us.pointers.get(this.pointerType)) && void 0 !== ws ? ws : 0) + 1);
+          const Es = Math.max(Math.abs(ns), Math.abs(cs));
+          us.eventMax = Math.max(us.eventMax, Es), Es > 0 && ("touch" !== this.pointerType || this.pointerMoved) && us.pointerMoves++, Es >= 200 && (us.bigEvents++, this.eventOutlier(`big mousemove (${ns}, ${cs}) at ${Ps(ss.timeStamp)} ms, lock ${Gs?"held":"free"}`))
         }, this.onLockChange = () => {
-          const NN = document.pointerLockElement;
-          NN ? FN.k.lockGained() : FN.k.change(FN.d.lockLost), this.topicOn && (0, ON.l)("look", `pointer lock ${NN?`gained (${NN.tagName.toLowerCase()})`:"lost"} at ${dN(performance.now())} ms`)
+          const ss = document.pointerLockElement;
+          ss ? os.o.lockGained() : os.o.change(os.e.lockLost), this.topicOn && (0, ns.l)("look", `pointer lock ${ss?`gained (${ss.tagName.toLowerCase()})`:"lost"} at ${Ps(performance.now())} ms`)
         }, this.onLockError = () => {
-          FN.k.change(FN.d.lockError), this.topicOn && (0, ON.l)("look", `pointer lock request failed at ${dN(performance.now())} ms`)
+          os.o.change(os.e.lockError), this.topicOn && (0, ns.l)("look", `pointer lock request failed at ${Ps(performance.now())} ms`)
         }, this.onVisibility = () => {
-          FN.k.change("hidden" === document.visibilityState ? FN.d.hidden : FN.d.visible), this.topicOn && (0, ON.l)("look", `page ${document.visibilityState} at ${dN(performance.now())} ms`)
+          os.o.change("hidden" === document.visibilityState ? os.e.hidden : os.e.visible), this.topicOn && (0, ns.l)("look", `page ${document.visibilityState} at ${Ps(performance.now())} ms`)
         }, this.onFocus = () => {
-          FN.k.change(FN.d.focus)
+          os.o.change(os.e.focus)
         }, this.onBlur = () => {
-          FN.k.change(FN.d.blur)
+          os.o.change(os.e.blur)
         }, this.flush = () => {
           if (this.takeRecords(), !this.topicOn) return;
-          const NN = this.tally;
-          if (this.tally = new LN, !NN.moved()) return;
-          if (this.remote && !NN.hasEvent()) {
-            const nN = performance.now();
-            if (!NN.unlooked() || nN - this.unlookedAtMs < 1e4) return;
-            this.unlookedAtMs = nN
+          const ss = this.tally;
+          if (this.tally = new xs, !ss.moved()) return;
+          if (this.remote && !ss.hasEvent()) {
+            const ws = performance.now();
+            if (!ss.unlooked() || ws - this.unlookedAtMs < 1e4) return;
+            this.unlookedAtMs = ws
           }
-          const nN = NN.looked > 0 ? NN.dtSum / NN.looked : NaN,
-            eN = [`${NN.frames} frames (${NN.looked} looked, ${NN.idle} idle${"wasm"===FN.k.client?`, ${NN.yT} carried`:""})`, `dt avg ${dN(nN)} min ${dN(NN.dtMin)} max ${dN(NN.dtMax)}, ${NN.longFrames} long`, `${NN.events} mousemoves (max ${rN(NN.eventMax)} px, ${NN.bigEvents} big)`, `raw (${rN(NN.raw[0])}, ${rN(NN.raw[1])}) turned (${rN(NN.turned[0])}, ${rN(NN.turned[1])})`, `peak ${NN.peakRate.toFixed(2)} px/ms`, `put right ${NN.qm}, past limit ${NN.pastLimit}, lock skips ${NN.lockSkips}`, "lock " + (document.pointerLockElement ? "held" : "free")];
-          NN.dropped > 0 && eN.push(`${NN.dropped} doubled spike copies dropped`), NN.cameraSets > 0 && eN.push(`${NN.cameraSets} camera sets`), NN.cameraSetsLost > 0 && eN.push(`${NN.cameraSetsLost} camera set records lost`), NN.lost > 0 && eN.push(`${NN.lost} records lost`), NN.suppressed > 0 && eN.push(`${NN.suppressed} outlier lines not shown`), (0, ON.l)("look", `1s: ${eN.join("; ")}`);
-          const tN = [];
-          NN.events > 0 && tN.push(`moves by pointer: ${Array.from(NN.pointers,(NN=>{let[nN,eN]=NN;return`${nN} ${eN}`})).join(", ")}`), "wasm" === FN.k.client && tN.push(`menu ${NN.menuFrames}, frozen ${NN.frozenFrames}, lockless ${NN.locklessFrames} frames`, `moves dropped: unpointed ${NN.unpointedDrops}, menu ${NN.menuDrops}, frozen ${NN.frozenDrops}`), tN.length > 0 && (!this.remote || NN.inputWorthLogging()) && (0, ON.l)("look", `1s input: ${tN.join("; ")}`)
+          const ws = ss.looked > 0 ? ss.dtSum / ss.looked : NaN,
+            Gs = [`${ss.frames} frames (${ss.looked} looked, ${ss.idle} idle${"wasm"===os.o.client?`, ${ss.Lq} carried`:""})`, `dt avg ${Ps(ws)} min ${Ps(ss.dtMin)} max ${Ps(ss.dtMax)}, ${ss.longFrames} long`, `${ss.events} mousemoves (max ${Us(ss.eventMax)} px, ${ss.bigEvents} big)`, `raw (${Us(ss.raw[0])}, ${Us(ss.raw[1])}) turned (${Us(ss.turned[0])}, ${Us(ss.turned[1])})`, `peak ${ss.peakRate.toFixed(2)} px/ms`, `put right ${ss.EY}, past limit ${ss.pastLimit}, lock skips ${ss.lockSkips}`, "lock " + (document.pointerLockElement ? "held" : "free")];
+          ss.dropped > 0 && Gs.push(`${ss.dropped} doubled spike copies dropped`), ss.cameraSets > 0 && Gs.push(`${ss.cameraSets} camera sets`), ss.cameraSetsLost > 0 && Gs.push(`${ss.cameraSetsLost} camera set records lost`), ss.lost > 0 && Gs.push(`${ss.lost} records lost`), ss.suppressed > 0 && Gs.push(`${ss.suppressed} outlier lines not shown`), (0, ns.l)("look", `1s: ${Gs.join("; ")}`);
+          const us = [];
+          ss.events > 0 && us.push(`moves by pointer: ${Array.from(ss.pointers,(ss=>{let[ws,Gs]=ss;return`${ws} ${Gs}`})).join(", ")}`), "wasm" === os.o.client && us.push(`menu ${ss.menuFrames}, frozen ${ss.frozenFrames}, lockless ${ss.locklessFrames} frames`, `moves dropped: unpointed ${ss.unpointedDrops}, menu ${ss.menuDrops}, frozen ${ss.frozenDrops}`), us.length > 0 && (!this.remote || ss.inputWorthLogging()) && (0, ns.l)("look", `1s input: ${us.join("; ")}`)
         }
       }
-      start(NN, nN) {
-        if (FN.k.start(NN, null !== document.pointerLockElement), this.takes = nN, this.topicOn) {
+      start(ss, ws) {
+        if (os.o.start(ss, null !== document.pointerLockElement), this.takes = ws, this.topicOn) {
           const {
-            screen: nN
+            screen: ws
           } = window;
-          (0, ON.l)("look", `start: ${NN} client, dpr ${window.devicePixelRatio}, screen ${nN.width}x${nN.height}, pointer lock ${document.pointerLockElement?"held":"free"}`)
+          (0, ns.l)("look", `start: ${ss} client, dpr ${window.devicePixelRatio}, screen ${ws.width}x${ws.height}, pointer lock ${document.pointerLockElement?"held":"free"}`)
         }
         if (!this.started) {
           if (this.started = !0, window.addEventListener("mousemove", this.onMouseMove, {
               capture: !0,
               passive: !0
             }), window.addEventListener("focus", this.onFocus), window.addEventListener("blur", this.onBlur), document.addEventListener("pointerlockchange", this.onLockChange), document.addEventListener("pointerlockerror", this.onLockError), document.addEventListener("visibilitychange", this.onVisibility), setInterval(this.flush, 1e3), this.topicOn)
-            for (const NN of ["pointermove", "pointerdown", "pointerup"]) window.addEventListener(NN, this.onPointer, {
+            for (const ss of ["pointermove", "pointerdown", "pointerup"]) window.addEventListener(ss, this.onPointer, {
               capture: !0,
               passive: !0
             });
-          this.topicOn && !this.remote && (0, ON.k)("look", (() => FN.k.dumpText()))
+          this.topicOn && !this.remote && (0, ns.i)("look", (() => os.o.dumpText()))
         }
       }
-      outlier(NN) {
-        const nN = this.tally;
-        nN.outliers >= 20 ? nN.suppressed++ : (nN.outliers++, (0, ON.l)("look", NN))
+      outlier(ss) {
+        const ws = this.tally;
+        ws.outliers >= 20 ? ws.suppressed++ : (ws.outliers++, (0, ns.l)("look", ss))
       }
-      eventOutlier(NN) {
-        const nN = this.tally;
-        nN.eventLines >= 10 ? nN.suppressed++ : (nN.eventLines++, (0, ON.l)("look", NN))
+      eventOutlier(ss) {
+        const ws = this.tally;
+        ws.eventLines >= 10 ? ws.suppressed++ : (ws.eventLines++, (0, ns.l)("look", ss))
       }
       takeRecords() {
         if (null === this.takes) return;
-        const NN = this.takes.look();
-        if (NN.length >= fN) {
-          this.counted(FN.d.stepsLost, NN[0]), this.counted(FN.d.droppedCopies, NN[1]);
-          for (let nN = fN; nN + FN.f <= NN.length; nN += FN.f) this.record(NN, nN)
+        const ss = this.takes.look();
+        if (ss.length >= Zs) {
+          this.counted(os.e.stepsLost, ss[0]), this.counted(os.e.droppedCopies, ss[1]);
+          for (let ws = Zs; ws + os.f <= ss.length; ws += os.f) this.record(ss, ws)
         }
-        const nN = this.takes.cameraSets();
-        if (nN.length >= tN.d) {
-          this.counted(FN.d.cameraSetsLost, nN[0]);
-          for (let NN = tN.d; NN + tN.e <= nN.length; NN += tN.e) FN.k.cameraSet(nN, NN), this.topicOn && (this.tally.cameraSets++, this.outlier(HN(nN, NN)))
+        const ws = this.takes.cameraSets();
+        if (ws.length >= us.e) {
+          this.counted(os.e.cameraSetsLost, ws[0]);
+          for (let ss = us.e; ss + us.h <= ws.length; ss += us.h) os.o.cameraSet(ws, ss), this.topicOn && (this.tally.cameraSets++, this.outlier(bs(ws, ss)))
         }
       }
       droppedCopy() {
-        this.counted(FN.d.droppedCopies, 1)
+        this.counted(os.e.droppedCopies, 1)
       }
-      counted(NN, nN) {
-        if (0 === nN) return;
-        if (FN.k.change(NN, nN), !this.topicOn) return;
-        const eN = this.tally;
-        NN === FN.d.droppedCopies ? eN.dropped += nN : NN === FN.d.stepsLost ? eN.lost += nN : eN.cameraSetsLost += nN
+      counted(ss, ws) {
+        if (0 === ws) return;
+        if (os.o.change(ss, ws), !this.topicOn) return;
+        const Gs = this.tally;
+        ss === os.e.droppedCopies ? Gs.dropped += ws : ss === os.e.stepsLost ? Gs.lost += ws : Gs.cameraSetsLost += ws
       }
       endTake() {
         this.takeRecords(), this.takes = null
       }
     }
-    let jN = null;
+    let ks = null;
 
-    function TN(NN) {
-      let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      return jN ??= new BN, jN.start(NN, nN), jN.record
+    function Qs(ss) {
+      let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      return ks ??= new qs, ks.start(ss, ws), ks.record
     }
 
-    function hN() {
-      var NN;
-      null === (NN = jN) || void 0 === NN || NN.endTake()
+    function Ms() {
+      var ss;
+      null === (ss = ks) || void 0 === ss || ss.endTake()
     }
 
-    function RN() {
-      var NN;
-      null === (NN = jN) || void 0 === NN || NN.droppedCopy()
+    function ls() {
+      var ss;
+      null === (ss = ks) || void 0 === ss || ss.droppedCopy()
     }
-    async function XN(NN) {
-      var nN;
-      null === (nN = jN) || void 0 === nN || nN.takeRecords();
+    async function Cs(ss) {
+      var ws;
+      null === (ws = ks) || void 0 === ws || ws.takeRecords();
       const {
-        clientHintsRead: tN,
-        debugDeviceLines: ON
-      } = await eN.e(38).then((() => eN(37156)));
-      await tN, FN.k.save({
-        ...NN,
-        device: ON()
+        clientHintsRead: us,
+        debugDeviceLines: ns
+      } = await Gs.e(38).then((() => Gs(37037)));
+      await us, os.o.save({
+        ...ss,
+        device: ns()
       })
     }
   },
-  7217: (NN, nN, eN) => {
-    eN.d(nN, {
-      Ab: () => UN,
-      B: () => KN,
-      C: () => tN,
-      Db: () => pN,
-      F: () => VN,
-      Gb: () => SN,
-      I: () => gN,
-      Jb: () => vN,
-      K: () => AN,
-      M: () => dN,
-      Nb: () => hN,
-      Ob: () => cN,
-      Q: () => LN,
-      Qb: () => sN,
-      S: () => rN,
-      Tb: () => IN,
-      V: () => fN,
-      Wb: () => aN,
-      Z: () => HN,
-      _b: () => kN,
-      bb: () => JN,
-      bc: () => QN,
-      cb: () => FN,
-      d: () => XN,
-      e: () => RN,
-      eb: () => TN,
-      fc: () => lN,
-      g: () => zN,
-      i: () => YN,
-      ib: () => jN,
-      jb: () => oN,
-      jc: () => bN,
-      k: () => WN,
-      m: () => BN,
-      mb: () => CN,
-      nc: () => GN,
-      pc: () => EN,
-      q: () => ZN,
-      qb: () => MN,
-      rb: () => yN,
-      rc: () => ON,
-      t: () => mN,
-      tb: () => DN,
-      u: () => wN,
-      uc: () => qN,
-      v: () => iN,
-      vb: () => PN,
-      z: () => uN,
-      zb: () => xN
+  7080: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      $b: () => ns,
+      Bb: () => ts,
+      C: () => Ds,
+      Cb: () => Vs,
+      D: () => Es,
+      F: () => Ks,
+      Gb: () => Rs,
+      Ib: () => Ms,
+      J: () => us,
+      L: () => cs,
+      Lb: () => es,
+      N: () => gs,
+      O: () => ww,
+      Ob: () => Is,
+      Pb: () => Ws,
+      Qb: () => fs,
+      Rb: () => Ls,
+      S: () => Ps,
+      Sb: () => vs,
+      U: () => xs,
+      Ub: () => Ys,
+      Wb: () => zs,
+      Y: () => Us,
+      Yb: () => Os,
+      Z: () => Zs,
+      Zb: () => Xs,
+      _: () => bs,
+      bb: () => rs,
+      cc: () => sw,
+      e: () => Cs,
+      eb: () => os,
+      h: () => ls,
+      ib: () => Qs,
+      jb: () => ks,
+      k: () => is,
+      kb: () => Bs,
+      mb: () => Ts,
+      n: () => ms,
+      o: () => ds,
+      ob: () => hs,
+      pb: () => Hs,
+      r: () => qs,
+      tb: () => Ss,
+      u: () => Fs,
+      v: () => As,
+      vb: () => Ns,
+      xb: () => as,
+      yb: () => ps,
+      z: () => ys
     });
-    const tN = 32,
-      ON = 33.333333333333336,
-      VN = {
+    const us = 32,
+      ns = 33.333333333333336,
+      cs = {
         AbiVersion: 0,
         Status: 1,
         LastError: 2,
@@ -470,30 +470,30 @@ export const modules = {
         PacingLagUs: 30,
         LoadSteps: 31
       },
-      uN = {
+      Es = {
         NotYet: 0,
         Drawn: 1,
         Backstop: 2,
         HeldBackstop: 3
       },
-      KN = {
+      Ks = {
         NotDrawn: 0,
         Drawn: 1,
         Paced: 2
       },
-      HN = {
+      bs = {
         Refused: 0,
         Drawn: 1,
         Paced: 2,
         NotDrawn: 3
       },
-      FN = {
+      os = {
         AheadMask: 15,
         Defaulted: 128,
         LagsShift: 8,
         CountMask: 4095
       },
-      fN = {
+      Zs = {
         TerrainDrawn: 1,
         ChunkRequested: 2,
         ChunkStored: 4,
@@ -502,12 +502,12 @@ export const modules = {
         WorldgenQueued: 128,
         WorldgenGenerated: 256
       },
-      rN = {
+      Us = {
         PlayerBound: 32,
         JoinPreload: 64
       },
-      dN = 14,
-      LN = {
+      Ps = 14,
+      xs = {
         ChunksReceived: 0,
         ChunksStored: 1,
         JobsSent: 2,
@@ -523,14 +523,14 @@ export const modules = {
         FirstViewGaps: 12,
         FirstViewGapMs: 13
       },
-      BN = {
+      qs = {
         Look: 0,
         Remesh: 1,
         CameraSet: 2
       },
-      jN = 8,
-      TN = 1,
-      hN = {
+      ks = 8,
+      Qs = 1,
+      Ms = {
         Edit: 0,
         Sent: 1,
         Done: 2,
@@ -539,16 +539,16 @@ export const modules = {
         Replaced: 5,
         Emptied: 6
       },
-      RN = 6,
-      XN = 1,
-      YN = {
+      ls = 6,
+      Cs = 1,
+      ms = {
         SetCamDir: 0,
         Forced: 1,
         ScriptedTake: 2,
         ScriptedPose: 3,
         ScriptedRelease: 4
       },
-      gN = {
+      gs = {
         KeyDown: 1,
         KeyUp: 2,
         MouseMove: 3,
@@ -576,12 +576,12 @@ export const modules = {
         PadLook: 25,
         EnvPrefs: 32
       },
-      JN = {
+      rs = {
         Frame: 1,
         Open: 2,
         Close: 3
       },
-      iN = {
+      Ds = {
         RawMessage: 1,
         CoreErrors: 2,
         LocalHurt: 16,
@@ -635,7 +635,7 @@ export const modules = {
         RenderReload: 3,
         TerrainTexturesWanted: 4
       },
-      wN = {
+      ys = {
         EntityInfo: 1,
         EntityTable: 2,
         CoreErrors: 4,
@@ -645,10 +645,10 @@ export const modules = {
         PlayerHud: 64,
         GameCalls: 128
       },
-      ZN = 4,
-      bN = 4,
-      GN = 65535,
-      sN = {
+      Fs = 4,
+      zs = 4,
+      Os = 65535,
+      Is = {
         Open: 1,
         TooLarge: 2,
         NothingStaged: 3,
@@ -661,7 +661,7 @@ export const modules = {
         ModuleTrap: 10,
         Port: 11
       },
-      cN = {
+      es = {
         Busy: 0,
         Range: 1,
         OtherBody: 2,
@@ -669,12 +669,12 @@ export const modules = {
         Corrupt: 4,
         Ended: 5
       },
-      oN = 88,
-      yN = 0,
-      CN = 24,
-      MN = 48,
-      DN = 80,
-      pN = {
+      Bs = 88,
+      Hs = 0,
+      Ts = 24,
+      hs = 48,
+      Ss = 80,
+      ts = {
         FilePartDone: 526,
         FileDone: 527,
         Control: 528,
@@ -685,18 +685,18 @@ export const modules = {
         Killfeed: 533,
         Session: 534
       },
-      vN = {
+      Rs = {
         ToggleRecording: 0,
         SaveClip: 1,
         ViewerOpened: 2,
         ViewerClosed: 3
       },
-      IN = {
+      Ws = {
         Clip: 0,
         Recording: 1,
         Edited: 2
       },
-      SN = {
+      Vs = {
         RecordingStarted: 0,
         RecordingStopped: 1,
         RecordingDiscarded: 2,
@@ -714,34 +714,34 @@ export const modules = {
         SaveFailed: 14,
         RecordingTurnedOff: 15
       },
-      kN = {
+      Ls = {
         Cleared: 0,
         Text: 1,
         Int: 2,
         Double: 3
       },
-      UN = 65535,
-      QN = {
+      ps = 65535,
+      vs = {
         FlyingText: 1,
         PlayerKilled: 2,
         Killfeed: 3
       },
-      lN = {
+      Ys = {
         None: 0,
         Paused: 1,
         Playing: 2,
         Cropping: 3,
         Loading: 4
       },
-      xN = 2,
-      aN = {
+      as = 2,
+      fs = {
         UiText: 0,
         Environment: 6,
         Hud: 12,
         Count: 19
       },
-      PN = ["RightInfoText", "middleTextTop", "middleTextUpper", "middleTextLower", "crosshairText", "headerChips", "skyBox", "fogColourOverride", "fogChunkDistanceOverride", "cameraTint", "fogOnSkybox", "fogBlockDistanceOverride", "_health", "_totalMaxHealth", "_shield", "maxShield", "_aura", "auraPerLevel", "maxAuraLevel"],
-      EN = {
+      Ns = ["RightInfoText", "middleTextTop", "middleTextUpper", "middleTextLower", "crosshairText", "headerChips", "skyBox", "fogColourOverride", "fogChunkDistanceOverride", "cameraTint", "fogOnSkybox", "fogBlockDistanceOverride", "_health", "_totalMaxHealth", "_shield", "maxShield", "_aura", "auraPerLevel", "maxAuraLevel"],
+      Xs = {
         SkyTable: 600,
         SkyImagesReady: 601,
         SkyTableHeaderBytes: 8,
@@ -755,7 +755,7 @@ export const modules = {
         CubeFaces: 6,
         Failed: 0
       },
-      mN = {
+      As = {
         Bytes: 88,
         Inclination: 0,
         Turbidity: 1,
@@ -782,7 +782,7 @@ export const modules = {
         PresentAt: 80,
         FlagsAt: 84
       },
-      WN = {
+      ds = {
         None: 0,
         InputOverCapacity: 1,
         InputTruncated: 2,
@@ -940,8 +940,8 @@ export const modules = {
         ReplayDrops: 87,
         ReplayRecorderDrops: 304
       },
-      zN = 8,
-      qN = {
+      is = 8,
+      sw = {
         GameCodeMessage: 4,
         NewOtherEntitySettings: 23,
         NewClientOptions: 37,
@@ -967,8 +967,8 @@ export const modules = {
         WorldVariation: 5,
         EditItemCraftingRecipes: 78
       },
-      AN = ["interactionPrompt", "showDamageAmounts", "killfeedColour", "colorInLobbyLeaderboard", "lobbyLeaderboardValues", "lobbyLeaderboardTags", "alwaysInInterest"]
+      ww = ["interactionPrompt", "showDamageAmounts", "killfeedColour", "colorInLobbyLeaderboard", "lobbyLeaderboardValues", "lobbyLeaderboardTags", "alwaysInInterest"]
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

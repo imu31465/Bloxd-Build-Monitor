@@ -1,19 +1,19 @@
 export const id = 148;
 export const ids = [148];
 export const modules = {
-  8963: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => uN,
-      f: () => ON,
-      i: () => VN
+  8727: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => Es,
+      f: () => ns,
+      g: () => cs
     });
-    var tN = eN(1211);
-    class ON extends Error {
-      constructor(NN) {
-        super("The game server didn't answer in time"), this.leg = NN, this.name = "SeatRequestTimedOut"
+    var us = Gs(1145);
+    class ns extends Error {
+      constructor(ss) {
+        super("The game server didn't answer in time"), this.leg = ss, this.name = "SeatRequestTimedOut"
       }
     }
-    const VN = new class {
+    const cs = new class {
       constructor() {
         this.count = 0, this.answers = 0, this.waiting = new Set
       }
@@ -25,378 +25,378 @@ export const modules = {
       }
       add() {
         this.count++;
-        for (const NN of this.waiting) NN()
+        for (const ss of this.waiting) ss()
       }
       remove() {
         this.count--
       }
-      whenSlow(NN) {
-        return this.count > 0 || NN.aborted ? Promise.resolve(!NN.aborted) : new Promise((nN => {
-          const eN = () => {
-            this.waiting.delete(eN), nN(!NN.aborted)
+      whenSlow(ss) {
+        return this.count > 0 || ss.aborted ? Promise.resolve(!ss.aborted) : new Promise((ws => {
+          const Gs = () => {
+            this.waiting.delete(Gs), ws(!ss.aborted)
           };
-          this.waiting.add(eN), NN.addEventListener("abort", eN, {
+          this.waiting.add(Gs), ss.addEventListener("abort", Gs, {
             once: !0
           })
         }))
       }
     };
-    class uN {
-      constructor(NN) {
-        this.timeout = void 0, this.slow = void 0, this.countedSlow = !1, this.timeout = new tN.c(45e3, NN), this.slow = new tN.c(8e3, (() => {
-          this.countedSlow = !0, VN.add()
+    class Es {
+      constructor(ss) {
+        this.timeout = void 0, this.slow = void 0, this.countedSlow = !1, this.timeout = new us.d(45e3, ss), this.slow = new us.d(8e3, (() => {
+          this.countedSlow = !0, cs.add()
         }))
       }
       restart() {
-        VN.answer(), this.uncountSlow(), this.timeout.restart(), this.slow.restart()
+        cs.answer(), this.uncountSlow(), this.timeout.restart(), this.slow.restart()
       }
       stop() {
         this.timeout.stop(), this.slow.stop(), this.uncountSlow()
       }
       answered() {
-        this.stop(), VN.answer()
+        this.stop(), cs.answer()
       }
       socketOpened() {
-        this.slow.stop(), this.uncountSlow(), VN.answer()
+        this.slow.stop(), this.uncountSlow(), cs.answer()
       }
       uncountSlow() {
-        this.countedSlow && (this.countedSlow = !1, VN.remove())
+        this.countedSlow && (this.countedSlow = !1, cs.remove())
       }
     }
   },
-  39648: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => tN,
-      d: () => ON,
-      g: () => VN,
-      k: () => uN
+  39497: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => us,
+      f: () => ns,
+      g: () => cs,
+      h: () => Es
     });
-    const tN = 1024,
-      ON = 1024 * tN;
+    const us = 1024,
+      ns = 1024 * us;
 
-    function VN(NN) {
-      return 2 ** Math.floor(Math.log2(Math.max(1, NN / ON)))
+    function cs(ss) {
+      return 2 ** Math.floor(Math.log2(Math.max(1, ss / ns)))
     }
 
-    function uN(NN) {
-      return (NN / ON).toFixed(1)
+    function Es(ss) {
+      return (ss / ns).toFixed(1)
     }
   },
-  39976: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => VN,
-      e: () => HN,
-      f: () => KN,
-      g: () => uN,
-      i: () => FN,
-      l: () => fN,
-      n: () => dN
+  39856: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => cs,
+      c: () => bs,
+      e: () => Ks,
+      f: () => Es,
+      g: () => os,
+      h: () => Zs,
+      l: () => Ps
     });
-    var tN = eN(888);
-    const ON = 32 * eN(39648).d,
-      VN = 6144,
-      uN = 4608,
-      KN = 512,
-      HN = function() {
-        const NN = dN(tN.d.maxChunkHorizAddDistance + 1, tN.d.maxChunkVertAddDistance + 1);
-        let nN = NN;
-        for (; rN(nN) < NN;) nN++;
-        return nN
+    var us = Gs(838);
+    const ns = 32 * Gs(39497).f,
+      cs = 6144,
+      Es = 4608,
+      Ks = 512,
+      bs = function() {
+        const ss = Ps(us.i.maxChunkHorizAddDistance + 1, us.i.maxChunkVertAddDistance + 1);
+        let ws = ss;
+        for (; Us(ws) < ss;) ws++;
+        return ws
       }();
 
-    function FN(NN) {
-      return Math.floor(ON * NN / VN)
+    function os(ss) {
+      return Math.floor(ns * ss / cs)
     }
 
-    function fN(NN) {
-      const nN = rN(NN);
-      let eN = tN.d.maxChunkHorizAddDistance,
-        ON = tN.d.maxChunkVertAddDistance;
-      if (dN(eN + 1, ON + 1) <= nN) return null;
-      for (; dN(eN + 1, ON + 1) > nN && (eN > 0 || ON > 0);) eN > ON ? eN-- : ON--;
+    function Zs(ss) {
+      const ws = Us(ss);
+      let Gs = us.i.maxChunkHorizAddDistance,
+        ns = us.i.maxChunkVertAddDistance;
+      if (Ps(Gs + 1, ns + 1) <= ws) return null;
+      for (; Ps(Gs + 1, ns + 1) > ws && (Gs > 0 || ns > 0);) Gs > ns ? Gs-- : ns--;
       return {
-        horizontal: eN,
-        vertical: ON
+        horizontal: Gs,
+        vertical: ns
       }
     }
 
-    function rN(NN) {
-      return NN - Math.floor(NN / 6)
+    function Us(ss) {
+      return ss - Math.floor(ss / 6)
     }
 
-    function dN(NN, nN) {
-      const eN = (!(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2]) && nN >= 2 && NN >= 2.5,
-        tN = Math.max(NN, nN);
-      let ON = 0;
-      for (let VN = -tN; VN <= tN; VN++)
-        for (let uN = -tN; uN <= tN; uN++)
-          for (let KN = -tN; KN <= tN; KN++) LN(NN, nN, VN, eN && 1 === Math.abs(uN) ? 0 : uN, KN) && ON++;
-      return ON
+    function Ps(ss, ws) {
+      const Gs = (!(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2]) && ws >= 2 && ss >= 2.5,
+        us = Math.max(ss, ws);
+      let ns = 0;
+      for (let cs = -us; cs <= us; cs++)
+        for (let Es = -us; Es <= us; Es++)
+          for (let Ks = -us; Ks <= us; Ks++) xs(ss, ws, cs, Gs && 1 === Math.abs(Es) ? 0 : Es, Ks) && ns++;
+      return ns
     }
 
-    function LN(NN, nN, eN, tN, ON) {
-      const VN = eN * eN + ON * ON;
-      return NN === nN ? VN + tN * tN <= NN * NN : NN > nN ? Math.abs(tN) <= nN && VN + tN * tN <= NN * NN : VN <= NN * NN && VN + tN * tN <= nN * nN
+    function xs(ss, ws, Gs, us, ns) {
+      const cs = Gs * Gs + ns * ns;
+      return ss === ws ? cs + us * us <= ss * ss : ss > ws ? Math.abs(us) <= ws && cs + us * us <= ss * ss : cs <= ss * ss && cs + us * us <= ws * ws
     }
   },
-  39967: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => cN,
-      g: () => EN,
-      h: () => PN,
-      i: () => aN,
-      m: () => IN,
-      n: () => xN,
-      p: () => QN
+  39848: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => es,
+      d: () => Xs,
+      h: () => Ns,
+      k: () => fs,
+      l: () => Ws,
+      p: () => as,
+      q: () => vs
     });
-    var tN = eN(888),
-      ON = eN(125),
-      VN = eN(817),
-      uN = eN(954),
-      KN = eN(5472),
-      HN = eN(6312),
-      FN = eN(1069),
-      fN = eN(1089),
-      rN = eN(6321),
-      dN = eN(2895),
-      LN = eN(6327),
-      BN = eN(39976),
-      jN = eN(39980),
-      TN = eN(39989);
-    const hN = 1048576,
-      RN = 1024 * hN,
-      XN = 400 * hN,
-      YN = 147456,
-      gN = .5,
-      JN = 2048,
-      iN = 1.5 * RN,
-      wN = 768 * hN,
-      ZN = 560 * hN;
+    var us = Gs(838),
+      ns = Gs(100),
+      cs = Gs(763),
+      Es = Gs(905),
+      Ks = Gs(5354),
+      bs = Gs(6143),
+      os = Gs(995),
+      Zs = Gs(1022),
+      Us = Gs(6150),
+      Ps = Gs(2750),
+      xs = Gs(6156),
+      qs = Gs(39856),
+      ks = Gs(39859),
+      Qs = Gs(39868);
+    const Ms = 1048576,
+      ls = 1024 * Ms,
+      Cs = 400 * Ms,
+      ms = 147456,
+      gs = .5,
+      rs = 2048,
+      Ds = 1.5 * ls,
+      ys = 768 * Ms,
+      Fs = 560 * Ms;
 
-    function bN(NN, nN) {
+    function zs(ss, ws) {
       const {
-        os: eN,
-        deviceMemory: tN
-      } = NN;
-      if (NN.oldIosLowMem) return {
-        footprintBytes: ZN,
+        os: Gs,
+        deviceMemory: us
+      } = ss;
+      if (ss.oldIosLowMem) return {
+        footprintBytes: Fs,
         basis: "ios-old",
         namesLimit: !0
       };
-      if ("ios" === eN) switch ((0, uN.d)(NN)) {
+      if ("ios" === Gs) switch ((0, Es.e)(ss)) {
         case "ipad_m":
           return {
-            footprintBytes: sN(BN.d, nN), basis: "ipad-m", namesLimit: !1
+            footprintBytes: Is(qs.b, ws), basis: "ipad-m", namesLimit: !1
           };
         case "ipad":
           return {
-            footprintBytes: wN, basis: "ipad", namesLimit: !0
+            footprintBytes: ys, basis: "ipad", namesLimit: !0
           };
         case "iphone_6gb":
           return {
-            footprintBytes: iN, basis: "iphone-6gb", namesLimit: !0
+            footprintBytes: Ds, basis: "iphone-6gb", namesLimit: !0
           };
         case "iphone":
           return {
-            footprintBytes: wN, basis: "iphone", namesLimit: !0
+            footprintBytes: ys, basis: "iphone", namesLimit: !0
           }
       }
-      return "number" === typeof tN && Number.isFinite(tN) && tN > 0 ? {
-        footprintBytes: tN * RN * gN,
-        basis: `memory-${tN}`,
+      return "number" === typeof us && Number.isFinite(us) && us > 0 ? {
+        footprintBytes: us * ls * gs,
+        basis: `memory-${us}`,
         namesLimit: !0
-      } : "android" === eN ? {
-        footprintBytes: wN,
+      } : "android" === Gs ? {
+        footprintBytes: ys,
         basis: "android",
         namesLimit: !0
       } : {
-        footprintBytes: sN(BN.g, nN),
+        footprintBytes: Is(qs.f, ws),
         basis: "unreported",
         namesLimit: !1
       }
     }
 
-    function GN(NN) {
-      var nN;
-      return XN + (0, jN.h)(null !== (nN = NN.jsFloor) && void 0 !== nN ? nN : null) - jN.e
+    function Os(ss) {
+      var ws;
+      return Cs + (0, ks.g)(null !== (ws = ss.jsFloor) && void 0 !== ws ? ws : null) - ks.c
     }
 
-    function sN(NN) {
-      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : XN) + NN * YN
+    function Is(ss) {
+      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Cs) + ss * ms
     }
 
-    function cN() {
-      let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : pN(),
-        nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : VN.siteUsed;
-      if ("android" !== NN.os || "mobileAndroid" === nN) return !0;
+    function es() {
+      let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : ts(),
+        ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : cs.siteUsed;
+      if ("android" !== ss.os || "mobileAndroid" === ws) return !0;
       const {
-        footprintBytes: eN,
-        basis: tN
-      } = bN(NN, GN(NN));
-      return "android" === tN || eN > 2 * RN
+        footprintBytes: Gs,
+        basis: us
+      } = zs(ss, Os(ss));
+      return "android" === us || Gs > 2 * ls
     }
 
-    function oN(NN, nN) {
-      const eN = Math.min(NN, sN(BN.d, nN));
-      return nN + Math.max(0, eN - nN) / 2
+    function Bs(ss, ws) {
+      const Gs = Math.min(ss, Is(qs.b, ws));
+      return ws + Math.max(0, Gs - ws) / 2
     }
 
-    function yN(NN, nN, eN) {
-      var ON, VN, uN, HN, FN;
-      let fN = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const dN = GN(NN);
+    function Hs(ss, ws, Gs) {
+      var ns, cs, Es, bs, os;
+      let Zs = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const Ps = Os(ss);
       let {
-        footprintBytes: jN,
-        basis: TN,
-        namesLimit: hN
-      } = bN(NN, dN);
-      eN && (jN = oN(jN, dN), TN += "+killed", hN = !0), null !== nN && sN(nN, dN) < jN && (jN = sN(nN, dN), TN += "+learned", hN = !0), TN += (0, LN.x)(null !== (ON = NN.x32) && void 0 !== ON ? ON : null) + (0, rN.k)(null !== (VN = NN.lowRam) && void 0 !== VN ? VN : null) + (0, KN.g)(null !== (uN = NN.jsFloor) && void 0 !== uN ? uN : null), "fix" === NN.x32 && sN(JN, dN) < jN && (jN = sN(JN, dN), hN = !0), fN && (jN = oN(jN, dN), TN += "+refused", hN = !0);
-      const RN = function(NN) {
-          let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : XN;
-          const eN = Math.floor((NN - nN) / YN);
-          return Math.min(BN.d, Math.max(BN.f, eN))
-        }(jN, dN),
-        gN = hN && RN < BN.d ? Math.min(RN, BN.e) : RN,
-        iN = (0, BN.l)(gN);
+        footprintBytes: ks,
+        basis: Qs,
+        namesLimit: Ms
+      } = zs(ss, Ps);
+      Gs && (ks = Bs(ks, Ps), Qs += "+killed", Ms = !0), null !== ws && Is(ws, Ps) < ks && (ks = Is(ws, Ps), Qs += "+learned", Ms = !0), Qs += (0, xs.E)(null !== (ns = ss.x32) && void 0 !== ns ? ns : null) + (0, Us.h)(null !== (cs = ss.lowRam) && void 0 !== cs ? cs : null) + (0, Ks.e)(null !== (Es = ss.jsFloor) && void 0 !== Es ? Es : null), "fix" === ss.x32 && Is(rs, Ps) < ks && (ks = Is(rs, Ps), Ms = !0), Zs && (ks = Bs(ks, Ps), Qs += "+refused", Ms = !0);
+      const ls = function(ss) {
+          let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Cs;
+          const Gs = Math.floor((ss - ws) / ms);
+          return Math.min(qs.b, Math.max(qs.e, Gs))
+        }(ks, Ps),
+        gs = Ms && ls < qs.b ? Math.min(ls, qs.c) : ls,
+        Ds = (0, qs.h)(gs);
       return {
-        footprintBytes: jN,
-        shedFootprintBytes: hN ? Math.max(jN, sN(gN, dN)) : null,
-        chunkCap: gN,
-        maxHorizDistance: null !== (HN = null === iN || void 0 === iN ? void 0 : iN.horizontal) && void 0 !== HN ? HN : tN.d.maxChunkHorizAddDistance,
-        maxVertDistance: null !== (FN = null === iN || void 0 === iN ? void 0 : iN.vertical) && void 0 !== FN ? FN : tN.d.maxChunkVertAddDistance,
-        basis: TN
+        footprintBytes: ks,
+        shedFootprintBytes: Ms ? Math.max(ks, Is(gs, Ps)) : null,
+        chunkCap: gs,
+        maxHorizDistance: null !== (bs = null === Ds || void 0 === Ds ? void 0 : Ds.horizontal) && void 0 !== bs ? bs : us.i.maxChunkHorizAddDistance,
+        maxVertDistance: null !== (os = null === Ds || void 0 === Ds ? void 0 : Ds.vertical) && void 0 !== os ? os : us.i.maxChunkVertAddDistance,
+        basis: Qs
       }
     }
-    let CN = null,
-      MN = null,
-      DN = null;
+    let Ts = null,
+      hs = null,
+      Ss = null;
 
-    function pN() {
-      var NN, nN, eN;
-      return CN ??= {
-        os: (0, ON.getOperatingSystem)(),
+    function ts() {
+      var ss, ws, Gs;
+      return Ts ??= {
+        os: (0, ns.getOperatingSystem)(),
         deviceMemory: navigator.deviceMemory,
-        ...(0, uN.e)(),
-        oldIosLowMem: (0, dN.d)()
+        ...(0, Es.g)(),
+        oldIosLowMem: (0, Ps.e)()
       }, {
-        ...CN,
-        x32: null !== (NN = (0, LN.v)()) && void 0 !== NN ? NN : void 0,
-        lowRam: null !== (nN = (0, rN.i)()) && void 0 !== nN ? nN : void 0,
-        jsFloor: null !== (eN = (0, KN.e)()) && void 0 !== eN ? eN : void 0
+        ...Ts,
+        x32: null !== (ss = (0, xs.A)()) && void 0 !== ss ? ss : void 0,
+        lowRam: null !== (ws = (0, Us.d)()) && void 0 !== ws ? ws : void 0,
+        jsFloor: null !== (Gs = (0, Ks.c)()) && void 0 !== Gs ? Gs : void 0
       }
     }
 
-    function vN() {
-      return yN(pN(), (0, HN.c)(), (0, FN.M)("wasm").length > 0, QN())
+    function Rs() {
+      return Hs(ts(), (0, bs.f)(), (0, os.T)("wasm").length > 0, vs())
     }
 
-    function IN() {
-      return DN ??= (0, TN.l)(yN(pN(), null, !1, QN()).chunkCap), DN
+    function Ws() {
+      return Ss ??= (0, Qs.n)(Hs(ts(), null, !1, vs()).chunkCap), Ss
     }
-    const SN = "wasmMemoryRecord",
-      kN = {
+    const Vs = "wasmMemoryRecord",
+      Ls = {
         halvedAt: null,
         reloadSpent: !1
       };
 
-    function UN() {
-      let NN = null;
+    function ps() {
+      let ss = null;
       try {
-        var nN;
-        NN = JSON.parse(null !== (nN = (0, fN.f)((0, fN.m)(), SN)) && void 0 !== nN ? nN : "null")
+        var ws;
+        ss = JSON.parse(null !== (ws = (0, Zs.q)((0, Zs.w)(), Vs)) && void 0 !== ws ? ws : "null")
       } catch {
-        return kN
+        return Ls
       }
-      if ("object" !== typeof NN || null === NN) return kN;
+      if ("object" !== typeof ss || null === ss) return Ls;
       const {
-        halvedAt: eN,
-        reloadSpent: tN
-      } = NN;
+        halvedAt: Gs,
+        reloadSpent: us
+      } = ss;
       return {
-        halvedAt: "number" === typeof eN && Number.isFinite(eN) ? eN : null,
-        reloadSpent: !0 === tN
+        halvedAt: "number" === typeof Gs && Number.isFinite(Gs) ? Gs : null,
+        reloadSpent: !0 === us
       }
     }
 
-    function QN() {
-      return null !== UN().halvedAt
+    function vs() {
+      return null !== ps().halvedAt
     }
 
-    function lN(NN) {
-      const nN = (0, fN.m)(),
-        eN = JSON.stringify(NN);
+    function Ys(ss) {
+      const ws = (0, Zs.w)(),
+        Gs = JSON.stringify(ss);
       try {
-        null === nN || void 0 === nN || nN.setItem(SN, eN)
+        null === ws || void 0 === ws || ws.setItem(Vs, Gs)
       } catch {
         return !1
       }
-      return (0, fN.f)(nN, SN) === eN
+      return (0, Zs.q)(ws, Vs) === Gs
     }
 
-    function xN() {
-      let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Date.now(),
-        nN = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      const eN = UN();
-      return null === eN.halvedAt ? lN({
-        halvedAt: NN,
-        reloadSpent: nN
-      }) ? (DN = null, MN = null, "halve") : (console.warn("[bloxd-wasm-client] the tab's memory record wouldn't keep: no further step"), "spent") : eN.reloadSpent ? "spent" : lN({
-        ...eN,
+    function as() {
+      let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Date.now(),
+        ws = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      const Gs = ps();
+      return null === Gs.halvedAt ? Ys({
+        halvedAt: ss,
+        reloadSpent: ws
+      }) ? (Ss = null, hs = null, "halve") : (console.warn("[bloxd-wasm-client] the tab's memory record wouldn't keep: no further step"), "spent") : Gs.reloadSpent ? "spent" : Ys({
+        ...Gs,
         reloadSpent: !0
       }) ? "reload" : (console.warn("[bloxd-wasm-client] the tab's memory record wouldn't keep: no further step"), "spent")
     }
 
-    function aN() {
-      return MN ??= vN(), MN
+    function fs() {
+      return hs ??= Rs(), hs
     }
 
-    function PN() {
-      var NN;
-      return (null !== (NN = MN) && void 0 !== NN ? NN : vN()).basis
+    function Ns() {
+      var ss;
+      return (null !== (ss = hs) && void 0 !== ss ? ss : Rs()).basis
     }
 
-    function EN(NN, nN) {
-      return NN.setChunkCap(nN.chunkCap)
+    function Xs(ss, ws) {
+      return ss.setChunkCap(ws.chunkCap)
     }
   },
-  39980: (NN, nN, eN) => {
-    eN.d(nN, {
-      b: () => rN,
-      e: () => uN,
-      h: () => fN,
-      l: () => FN
+  39859: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => Us,
+      c: () => Es,
+      g: () => Zs,
+      i: () => os
     });
-    var tN = eN(39648);
-    const ON = 216 * tN.d,
-      VN = 92 * tN.c,
-      uN = 64 * tN.d,
-      KN = 136 * tN.d,
-      HN = 16 * tN.d;
+    var us = Gs(39497);
+    const ns = 216 * us.f,
+      cs = 92 * us.d,
+      Es = 64 * us.f,
+      Ks = 136 * us.f,
+      bs = 16 * us.f;
 
-    function FN() {
-      var NN, nN;
-      return null !== (NN = null === (nN = performance.memory) || void 0 === nN ? void 0 : nN.RY) && void 0 !== NN ? NN : null
+    function os() {
+      var ss, ws;
+      return null !== (ss = null === (ws = performance.memory) || void 0 === ws ? void 0 : ws.JC) && void 0 !== ss ? ss : null
     }
 
-    function fN(NN) {
-      return "floor" === NN ? KN : uN
+    function Zs(ss) {
+      return "floor" === ss ? Ks : Es
     }
-    class rN {
-      constructor(NN, nN) {
-        this.budgetBytes = NN, this.reads = nN, this.estimate = null, this.shedAt = null
+    class Us {
+      constructor(ss, ws) {
+        this.budgetBytes = ss, this.reads = ws, this.estimate = null, this.shedAt = null
       }
-      read(NN) {
-        var nN;
-        const eN = this.reads.storedChunks(),
-          tN = this.reads.gpuBytes(),
-          uN = Math.max(null !== (nN = this.reads.jsHeapBytes()) && void 0 !== nN ? nN : 0, this.reads.jsHeapFloorBytes),
-          KN = ON + NN + uN + tN + eN * VN;
+      read(ss) {
+        var ws;
+        const Gs = this.reads.storedChunks(),
+          us = this.reads.gpuBytes(),
+          Es = Math.max(null !== (ws = this.reads.jsHeapBytes()) && void 0 !== ws ? ws : 0, this.reads.jsHeapFloorBytes),
+          Ks = ns + ss + Es + us + Gs * cs;
         this.estimate = {
-          wasmBytes: NN,
-          jsHeapBytes: uN,
-          gpuBytes: tN,
-          storedChunks: eN,
-          totalBytes: KN
+          wasmBytes: ss,
+          jsHeapBytes: Es,
+          gpuBytes: us,
+          storedChunks: Gs,
+          totalBytes: Ks
         }
       }
       last() {
@@ -404,311 +404,311 @@ export const modules = {
       }
       takeShed() {
         const {
-          estimate: NN,
-          budgetBytes: nN,
-          shedAt: eN
+          estimate: ss,
+          budgetBytes: ws,
+          shedAt: Gs
         } = this;
-        return !(null === NN || null === nN || NN.totalBytes < nN || null !== eN && NN.totalBytes < eN + HN) && (this.shedAt = NN.totalBytes, !0)
+        return !(null === ss || null === ws || ss.totalBytes < ws || null !== Gs && ss.totalBytes < Gs + bs) && (this.shedAt = ss.totalBytes, !0)
       }
       describe() {
         const {
-          estimate: NN,
-          budgetBytes: nN
+          estimate: ss,
+          budgetBytes: ws
         } = this;
-        return null === NN ? null : `estimate ${(0,tN.k)(NN.totalBytes)} MiB of budget ${null===nN?"none":(0,tN.k)(nN)}: wasm ${(0,tN.k)(NN.wasmBytes)} js ${(0,tN.k)(NN.jsHeapBytes)} gpu ${(0,tN.k)(NN.gpuBytes)} chunks ${NN.storedChunks}`
+        return null === ss ? null : `estimate ${(0,us.h)(ss.totalBytes)} MiB of budget ${null===ws?"none":(0,us.h)(ws)}: wasm ${(0,us.h)(ss.wasmBytes)} js ${(0,us.h)(ss.jsHeapBytes)} gpu ${(0,us.h)(ss.gpuBytes)} chunks ${ss.storedChunks}`
       }
       snapshot() {
         const {
-          estimate: NN,
-          budgetBytes: nN
+          estimate: ss,
+          budgetBytes: ws
         } = this;
         return {
-          ...null === NN ? {} : {
-            footprintMiB: Number((0, tN.k)(NN.totalBytes)),
-            footprintJsMiB: Number((0, tN.k)(NN.jsHeapBytes)),
-            gpuMiB: Number((0, tN.k)(NN.gpuBytes)),
-            storedChunks: NN.storedChunks
+          ...null === ss ? {} : {
+            footprintMiB: Number((0, us.h)(ss.totalBytes)),
+            footprintJsMiB: Number((0, us.h)(ss.jsHeapBytes)),
+            gpuMiB: Number((0, us.h)(ss.gpuBytes)),
+            storedChunks: ss.storedChunks
           },
-          footprintBudgetMiB: null === nN ? -1 : Number((0, tN.k)(nN))
+          footprintBudgetMiB: null === ws ? -1 : Number((0, us.h)(ws))
         }
       }
     }
   },
-  39989: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => bN,
-      h: () => gN,
-      j: () => rN,
-      k: () => JN,
-      l: () => RN,
-      n: () => wN,
-      p: () => ZN,
-      q: () => dN
+  39868: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => zs,
+      h: () => gs,
+      l: () => Us,
+      m: () => rs,
+      n: () => ls,
+      o: () => ys,
+      t: () => Fs,
+      u: () => Ps
     });
-    var tN = eN(39648),
-      ON = eN(39976);
-    const VN = 64 * tN.c,
-      uN = 40 * tN.d,
-      KN = 36 * tN.d,
-      HN = 20 * tN.d,
-      FN = 2 * tN.d,
-      fN = 5 * tN.d;
+    var us = Gs(39497),
+      ns = Gs(39856);
+    const cs = 64 * us.d,
+      Es = 40 * us.f,
+      Ks = 36 * us.f,
+      bs = 20 * us.f,
+      os = 2 * us.f,
+      Zs = 5 * us.f;
 
-    function rN(NN) {
-      return "footprint" !== NN && "gcPressure" !== NN
+    function Us(ss) {
+      return "footprint" !== ss && "gcPressure" !== ss
     }
 
-    function dN(NN) {
-      return rN(NN) ? "wasm memory was refused" : "gcPressure" === NN ? "the page's full GCs ran high" : "the tab's footprint reached its budget"
+    function Ps(ss) {
+      return Us(ss) ? "wasm memory was refused" : "gcPressure" === ss ? "the page's full GCs ran high" : "the tab's footprint reached its budget"
     }
-    const LN = 2 * tN.d,
-      BN = 4 * tN.d,
-      jN = 35 * tN.d + LN + BN,
-      TN = 6.5 * tN.d,
-      hN = 132.5 * tN.c;
+    const xs = 2 * us.f,
+      qs = 4 * us.f,
+      ks = 35 * us.f + xs + qs,
+      Qs = 6.5 * us.f,
+      Ms = 132.5 * us.d;
 
-    function RN(NN) {
-      const nN = TN + (0, ON.i)(NN) + NN * hN;
-      return Math.ceil((2 * jN + nN) / VN) * VN
+    function ls(ss) {
+      const ws = Qs + (0, ns.g)(ss) + ss * Ms;
+      return Math.ceil((2 * ks + ws) / cs) * cs
     }
-    RN(ON.d), tN.d, tN.d, tN.d;
-    const XN = {
-        targetBytes: uN,
-        leastBytes: HN
+    ls(ns.b), us.f, us.f, us.f;
+    const Cs = {
+        targetBytes: Es,
+        leastBytes: bs
       },
-      YN = {
-        targetBytes: KN,
-        leastBytes: HN
+      ms = {
+        targetBytes: Ks,
+        leastBytes: bs
       };
 
-    function gN(NN) {
+    function gs(ss) {
       return {
-        targetBytes: NN,
+        targetBytes: ss,
         leastBytes: 0
       }
     }
 
-    function JN(NN) {
-      return NN >= ON.d ? XN : YN
+    function rs(ss) {
+      return ss >= ns.b ? Cs : ms
     }
-    const iN = 2 * VN;
+    const Ds = 2 * cs;
 
-    function wN(NN, nN, eN) {
-      return NN + nN + iN > eN
+    function ys(ss, ws, Gs) {
+      return ss + ws + Ds > Gs
     }
-    const ZN = {
+    const Fs = {
       now: () => performance.now(),
-      requestIdle: "function" === typeof requestIdleCallback ? NN => {
-        requestIdleCallback(NN)
+      requestIdle: "function" === typeof requestIdleCallback ? ss => {
+        requestIdleCallback(ss)
       } : null
     };
-    class bN {
-      constructor(NN, nN, eN) {
-        let tN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : ZN;
-        this.memory = NN, this.readPeakStoredChunks = nN, this.onError = eN, this.clock = tN, this.pendingSince = null, this.stepsRefused = !1, this.stepsHeldUntil = null, this.shedding = null, this.sheds = 0, this.gcSheds = 0, this.shedCap = null, this.stopped = !1, this.statsAt = -1 / 0, this.main = null, this.peakStoredChunks = 0, this.workers = new Map, this.replacedRefusals = {
+    class zs {
+      constructor(ss, ws, Gs) {
+        let us = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Fs;
+        this.memory = ss, this.readPeakStoredChunks = ws, this.onError = Gs, this.clock = us, this.pendingSince = null, this.stepsRefused = !1, this.stepsHeldUntil = null, this.shedding = null, this.sheds = 0, this.gcSheds = 0, this.shedCap = null, this.stopped = !1, this.statsAt = -1 / 0, this.main = null, this.peakStoredChunks = 0, this.workers = new Map, this.replacedRefusals = {
           reserves: 0,
           allocations: 0
         }, this.joinReserveTaken = null, this.ceilingBytes = null, this.ballastCheckAt = -1 / 0, this.ballastPeakBytes = 0, this.distanceInUse = null, this.footprint = null, this.gcPressure = null
       }
-      setShed(NN, nN, eN) {
+      setShed(ss, ws, Gs) {
         this.shedding = {
-          shed: NN,
-          Yr: nN,
-          readDistanceInUse: eN
+          shed: ss,
+          Qo: ws,
+          readDistanceInUse: Gs
         }
       }
       shedDistanceInUse() {
         return this.distanceInUse
       }
-      setFootprint(NN) {
-        this.footprint = NN
+      setFootprint(ss) {
+        this.footprint = ss
       }
-      setGcPressure(NN) {
+      setGcPressure(ss) {
         this.gcPressure = {
-          highEpisode: NN,
+          highEpisode: ss,
           shedEpisode: null,
           nextAt: null
         }
       }
-      setCeiling(NN) {
-        this.ceilingBytes = NN, this.call((() => {
-          this.memory.setCeiling(NN)
+      setCeiling(ss) {
+        this.ceilingBytes = ss, this.call((() => {
+          this.memory.setCeiling(ss)
         }), void 0)
       }
-      ceilingMayRefuse(NN, nN) {
-        var eN;
-        return wN(this.memory.memoryBytes(), NN, null !== (eN = this.ceilingBytes) && void 0 !== eN ? eN : nN)
+      ceilingMayRefuse(ss, ws) {
+        var Gs;
+        return ys(this.memory.memoryBytes(), ss, null !== (Gs = this.ceilingBytes) && void 0 !== Gs ? Gs : ws)
       }
-      reserveAtJoin(NN) {
+      reserveAtJoin(ss) {
         let {
-          targetBytes: nN,
-          leastBytes: eN
-        } = NN;
-        const tN = this.memory.memoryBytes(),
-          ON = tN + eN,
-          VN = Math.max(nN + (this.ballastOn() ? fN : 0), ON),
-          uN = this.call((() => this.memory.reserveUpFront(VN) ? "target" : VN > ON && this.memory.reserveUpFront(ON) ? "least" : "none"), "none");
+          targetBytes: ws,
+          leastBytes: Gs
+        } = ss;
+        const us = this.memory.memoryBytes(),
+          ns = us + Gs,
+          cs = Math.max(ws + (this.ballastOn() ? Zs : 0), ns),
+          Es = this.call((() => this.memory.reserveUpFront(cs) ? "target" : cs > ns && this.memory.reserveUpFront(ns) ? "least" : "none"), "none");
         if (this.stopped) return !1;
-        if ("target" !== uN) {
-          const NN = "least" === uN ? `took ${ON} bytes instead` : "frames grow it in steps";
-          console.warn(`[bloxd-wasm-client] wasm memory: the join's reserve to ${VN} bytes was refused at ${tN} bytes; ${NN}`)
+        if ("target" !== Es) {
+          const ss = "least" === Es ? `took ${ns} bytes instead` : "frames grow it in steps";
+          console.warn(`[bloxd-wasm-client] wasm memory: the join's reserve to ${cs} bytes was refused at ${us} bytes; ${ss}`)
         }
-        return this.joinReserveTaken = uN, this.takePressure(), this.takeBallast(this.clock.now()), this.refreshStats(), "target" !== uN && this.shedFor("joinReserve"), "none" !== uN
+        return this.joinReserveTaken = Es, this.takePressure(), this.takeBallast(this.clock.now()), this.refreshStats(), "target" !== Es && this.shedFor("joinReserve"), "none" !== Es
       }
       afterFrame() {
         if (this.stopped) return;
-        const NN = this.clock.now(),
-          nN = null !== this.stepsHeldUntil && NN >= this.stepsHeldUntil;
-        if (nN && (this.stepsHeldUntil = null), this.takePressure() && null === this.stepsHeldUntil && !this.stepsRefused && this.shedFor("allocation"), this.stopped) return;
-        if (null === this.stepsHeldUntil && NN >= this.ballastCheckAt && (this.takeBallast(NN), this.stopped)) return;
-        const eN = this.stepsRefused || null !== this.stepsHeldUntil ? "none" : this.call((() => this.memory.lowWater()), "none"),
-          tN = nN && "now" === eN ? "none" : eN,
+        const ss = this.clock.now(),
+          ws = null !== this.stepsHeldUntil && ss >= this.stepsHeldUntil;
+        if (ws && (this.stepsHeldUntil = null), this.takePressure() && null === this.stepsHeldUntil && !this.stepsRefused && this.shedFor("allocation"), this.stopped) return;
+        if (null === this.stepsHeldUntil && ss >= this.ballastCheckAt && (this.takeBallast(ss), this.stopped)) return;
+        const Gs = this.stepsRefused || null !== this.stepsHeldUntil ? "none" : this.call((() => this.memory.lowWater()), "none"),
+          us = ws && "now" === Gs ? "none" : Gs,
           {
-            requestIdle: ON
+            requestIdle: ns
           } = this.clock;
-        "now" === tN || null !== this.pendingSince && NN - this.pendingSince >= 500 ? this.step() : "idle" === tN && null === this.pendingSince && (null === ON ? this.step() : (this.pendingSince = NN, ON((() => {
+        "now" === us || null !== this.pendingSince && ss - this.pendingSince >= 500 ? this.step() : "idle" === us && null === this.pendingSince && (null === ns ? this.step() : (this.pendingSince = ss, ns((() => {
           null !== this.pendingSince && this.step()
-        })))), NN - this.statsAt >= 1e3 && (this.statsAt = NN, this.refreshStats(), this.checkFootprint(), this.checkGcPressure(NN))
+        })))), ss - this.statsAt >= 1e3 && (this.statsAt = ss, this.refreshStats(), this.checkFootprint(), this.checkGcPressure(ss))
       }
       refreshStats() {
         this.call((() => {
-          var NN, nN;
-          (this.main = this.memory.stats(), this.peakStoredChunks = this.readPeakStoredChunks(), this.sheds > 0 && null !== this.shedding) && (this.distanceInUse = null !== (nN = this.shedding.readDistanceInUse()) && void 0 !== nN ? nN : this.distanceInUse);
-          null === (NN = this.footprint) || void 0 === NN || NN.read(this.memory.memoryBytes() + this.workersMemoryBytes())
+          var ss, ws;
+          (this.main = this.memory.stats(), this.peakStoredChunks = this.readPeakStoredChunks(), this.sheds > 0 && null !== this.shedding) && (this.distanceInUse = null !== (ws = this.shedding.readDistanceInUse()) && void 0 !== ws ? ws : this.distanceInUse);
+          null === (ss = this.footprint) || void 0 === ss || ss.read(this.memory.memoryBytes() + this.workersMemoryBytes())
         }), void 0)
       }
       stop() {
         this.stopped = !0, this.pendingSince = null
       }
-      noteMeshWorker(NN, nN) {
-        this.noteWorker(`Mesh${NN}`, nN)
+      noteMeshWorker(ss, ws) {
+        this.noteWorker(`Mesh${ss}`, ws)
       }
-      meshWorkerGone(NN) {
-        this.workerGone(`Mesh${NN}`)
+      meshWorkerGone(ss) {
+        this.workerGone(`Mesh${ss}`)
       }
-      noteWorldgen(NN) {
-        this.noteWorker("Worldgen", NN)
+      noteWorldgen(ss) {
+        this.noteWorker("Worldgen", ss)
       }
       worldgenGone() {
         this.workerGone("Worldgen")
       }
-      noteWorker(NN, nN) {
-        const eN = this.workers.get(NN);
-        null !== eN && void 0 !== eN && eN.gone && (this.replacedRefusals.reserves += eN.stats.reservesRefused, this.replacedRefusals.allocations += eN.stats.allocationsRefused), this.workers.set(NN, {
-          stats: nN,
+      noteWorker(ss, ws) {
+        const Gs = this.workers.get(ss);
+        null !== Gs && void 0 !== Gs && Gs.gone && (this.replacedRefusals.reserves += Gs.stats.reservesRefused, this.replacedRefusals.allocations += Gs.stats.allocationsRefused), this.workers.set(ss, {
+          stats: ws,
           gone: !1
         })
       }
-      workerGone(NN) {
-        const nN = this.workers.get(NN);
-        nN && (nN.gone = !0)
+      workerGone(ss) {
+        const ws = this.workers.get(ss);
+        ws && (ws.gone = !0)
       }
       details() {
-        var NN, nN;
-        const eN = this.memory.memoryBytes(),
-          ON = {
-            wasmMemoryNow: `${(0,tN.k)(eN)} MiB`,
-            wasmMemoryMiB: String(Math.floor(eN / tN.d))
+        var ss, ws;
+        const Gs = this.memory.memoryBytes(),
+          ns = {
+            wasmMemoryNow: `${(0,us.h)(Gs)} MiB`,
+            wasmMemoryMiB: String(Math.floor(Gs / us.f))
           };
-        null !== this.joinReserveTaken && (ON.wasmMemoryJoinReserve = this.joinReserveTaken), this.sheds > 0 && (ON.wasmMemoryShed = `${this.sheds}, chunk cap ${this.shedCap}`);
-        const VN = this.main;
-        if (VN) {
-          ON.wasmMemoryMain = GN(VN);
-          const NN = Math.max(0, VN.peakLiveBytes - this.ballastPeakBytes),
-            nN = 0 === this.peakStoredChunks ? "-" : (NN / this.peakStoredChunks / tN.c).toFixed(1);
-          ON.wasmMemoryChunks = `peak stored ${this.peakStoredChunks}, peak live per stored chunk ${nN} KiB`
+        null !== this.joinReserveTaken && (ns.wasmMemoryJoinReserve = this.joinReserveTaken), this.sheds > 0 && (ns.wasmMemoryShed = `${this.sheds}, chunk cap ${this.shedCap}`);
+        const cs = this.main;
+        if (cs) {
+          ns.wasmMemoryMain = Os(cs);
+          const ss = Math.max(0, cs.peakLiveBytes - this.ballastPeakBytes),
+            ws = 0 === this.peakStoredChunks ? "-" : (ss / this.peakStoredChunks / us.d).toFixed(1);
+          ns.wasmMemoryChunks = `peak stored ${this.peakStoredChunks}, peak live per stored chunk ${ws} KiB`
         }
-        for (const [tN, {
-            stats: KN,
-            gone: HN
-          }] of this.workers) ON[`wasmMemory${tN}`] = GN(KN) + (HN ? " (gone)" : "");
-        const uN = null !== (NN = null === (nN = this.footprint) || void 0 === nN ? void 0 : nN.describe()) && void 0 !== NN ? NN : null;
-        return null !== uN && (ON.wasmMemoryFootprint = uN), ON
+        for (const [us, {
+            stats: Ks,
+            gone: bs
+          }] of this.workers) ns[`wasmMemory${us}`] = Os(Ks) + (bs ? " (gone)" : "");
+        const Es = null !== (ss = null === (ws = this.footprint) || void 0 === ws ? void 0 : ws.describe()) && void 0 !== ss ? ss : null;
+        return null !== Es && (ns.wasmMemoryFootprint = Es), ns
       }
       pageKillSnapshot() {
-        var NN, nN, eN, ON, VN;
-        let uN = (null !== (NN = null === (nN = this.main) || void 0 === nN ? void 0 : nN.reservesRefused) && void 0 !== NN ? NN : 0) + this.replacedRefusals.reserves,
-          KN = (null !== (eN = null === (ON = this.main) || void 0 === ON ? void 0 : ON.allocationsRefused) && void 0 !== eN ? eN : 0) + this.replacedRefusals.allocations;
+        var ss, ws, Gs, ns, cs;
+        let Es = (null !== (ss = null === (ws = this.main) || void 0 === ws ? void 0 : ws.reservesRefused) && void 0 !== ss ? ss : 0) + this.replacedRefusals.reserves,
+          Ks = (null !== (Gs = null === (ns = this.main) || void 0 === ns ? void 0 : ns.allocationsRefused) && void 0 !== Gs ? Gs : 0) + this.replacedRefusals.allocations;
         for (const {
-            stats: tN
+            stats: us
           }
-          of this.workers.values()) uN += tN.reservesRefused, KN += tN.allocationsRefused;
+          of this.workers.values()) Es += us.reservesRefused, Ks += us.allocationsRefused;
         return {
-          wasmMainMiB: Number((0, tN.k)(this.memory.memoryBytes())),
-          wasmWorkersMiB: Number((0, tN.k)(this.workersMemoryBytes())),
+          wasmMainMiB: Number((0, us.h)(this.memory.memoryBytes())),
+          wasmWorkersMiB: Number((0, us.h)(this.workersMemoryBytes())),
           peakStoredChunks: this.peakStoredChunks,
-          refusedReserves: uN,
-          refusedAllocations: KN,
+          refusedReserves: Es,
+          refusedAllocations: Ks,
           sheds: this.sheds,
-          ...null === (VN = this.footprint) || void 0 === VN ? void 0 : VN.snapshot()
+          ...null === (cs = this.footprint) || void 0 === cs ? void 0 : cs.snapshot()
         }
       }
       workersMemoryBytes() {
-        let NN = 0;
+        let ss = 0;
         for (const {
-            stats: nN,
-            gone: eN
+            stats: ws,
+            gone: Gs
           }
-          of this.workers.values()) NN += eN ? 0 : nN.memoryBytes;
-        return NN
+          of this.workers.values()) ss += Gs ? 0 : ws.memoryBytes;
+        return ss
       }
       checkFootprint() {
         null === this.footprint || null === this.shedding || this.stepsRefused || null !== this.stepsHeldUntil || this.footprint.takeShed() && this.shedFor("footprint")
       }
-      checkGcPressure(NN) {
-        const nN = this.gcPressure;
-        if (null === nN) return;
-        if (null !== nN.nextAt || "undefined" !== typeof document && document.hidden || (nN.nextAt = NN + 6e4), null === nN.nextAt || NN < nN.nextAt) return;
+      checkGcPressure(ss) {
+        const ws = this.gcPressure;
+        if (null === ws) return;
+        if (null !== ws.nextAt || "undefined" !== typeof document && document.hidden || (ws.nextAt = ss + 6e4), null === ws.nextAt || ss < ws.nextAt) return;
         if (this.stopped || null === this.shedding || this.stepsRefused || null !== this.stepsHeldUntil) return;
-        const eN = nN.highEpisode();
-        null !== eN && eN !== nN.shedEpisode && (nN.shedEpisode = eN, nN.nextAt = NN + 3e4, this.shedFor("gcPressure"))
+        const Gs = ws.highEpisode();
+        null !== Gs && Gs !== ws.shedEpisode && (ws.shedEpisode = Gs, ws.nextAt = ss + 3e4, this.shedFor("gcPressure"))
       }
       step() {
-        this.pendingSince = null, this.call((() => this.memory.reserveAhead(FN)), !0) || (null === this.shedding ? this.stopSteps("a step ahead was refused (the ceiling, or the browser)") : this.shedFor("step"))
+        this.pendingSince = null, this.call((() => this.memory.reserveAhead(os)), !0) || (null === this.shedding ? this.stopSteps("a step ahead was refused (the ceiling, or the browser)") : this.shedFor("step"))
       }
       ballastOn() {
         return null !== this.shedding
       }
-      takeBallast(NN) {
+      takeBallast(ss) {
         if (!this.ballastOn() || null === this.joinReserveTaken) return;
-        this.ballastCheckAt = NN + 1e3;
-        const nN = this.call((() => this.memory.takeBallast()), 0);
-        this.ballastPeakBytes = Math.max(this.ballastPeakBytes, nN)
+        this.ballastCheckAt = ss + 1e3;
+        const ws = this.call((() => this.memory.takeBallast()), 0);
+        this.ballastPeakBytes = Math.max(this.ballastPeakBytes, ws)
       }
       takePressure() {
         return this.ballastOn() && this.call((() => this.memory.takePressure()), !1)
       }
-      stopSteps(NN) {
-        this.stepsRefused = !0, console.warn(`[bloxd-wasm-client] wasm memory: ${NN}: frames grow on demand from here`)
+      stopSteps(ss) {
+        this.stepsRefused = !0, console.warn(`[bloxd-wasm-client] wasm memory: ${ss}: frames grow on demand from here`)
       }
-      shedFor(NN) {
+      shedFor(ss) {
         const {
-          shedding: nN
+          shedding: ws
         } = this;
-        if (null === nN) return;
+        if (null === ws) return;
         this.pendingSince = null;
-        const eN = this.call((() => nN.shed(NN)), null);
+        const Gs = this.call((() => ws.shed(ss)), null);
         if (this.stopped) return;
-        if (null === eN) return void(rN(NN) && this.stopSteps("nothing is left to shed"));
-        this.sheds++, this.shedCap = eN, this.stepsHeldUntil = this.clock.now() + 5e3, this.refreshStats();
-        const tN = "gcPressure" === NN ? ++this.gcSheds : this.sheds - this.gcSheds;
-        nN.Yr(NN, tN, this.details())
+        if (null === Gs) return void(Us(ss) && this.stopSteps("nothing is left to shed"));
+        this.sheds++, this.shedCap = Gs, this.stepsHeldUntil = this.clock.now() + 5e3, this.refreshStats();
+        const us = "gcPressure" === ss ? ++this.gcSheds : this.sheds - this.gcSheds;
+        ws.Qo(ss, us, this.details())
       }
-      call(NN, nN) {
-        if (this.stopped) return nN;
+      call(ss, ws) {
+        if (this.stopped) return ws;
         try {
-          return NN()
-        } catch (eN) {
-          return this.stop(), this.onError(eN), nN
+          return ss()
+        } catch (Gs) {
+          return this.stop(), this.onError(Gs), ws
         }
       }
     }
 
-    function GN(NN) {
-      const nN = (NN, nN) => `${NN}/${(0,tN.k)(nN)}`;
-      return `memory ${(0,tN.k)(NN.memoryBytes)} live ${(0,tN.k)(NN.liveBytes)} peak ${(0,tN.k)(NN.peakLiveBytes)} unused ${(0,tN.k)(NN.unusedBytes)} ceiling ${(0,tN.k)(NN.ceilingBytes)} MiB; grows upFront ${nN(NN.grows.upFront,NN.grownBytes.upFront)} ahead ${nN(NN.grows.ahead,NN.grownBytes.ahead)} inFrame ${nN(NN.grows.onDemandInFrame,NN.grownBytes.onDemandInFrame)} other ${nN(NN.grows.onDemand,NN.grownBytes.onDemand)}; refused reserves ${NN.reservesRefused} allocations ${NN.allocationsRefused}`
+    function Os(ss) {
+      const ws = (ss, ws) => `${ss}/${(0,us.h)(ws)}`;
+      return `memory ${(0,us.h)(ss.memoryBytes)} live ${(0,us.h)(ss.liveBytes)} peak ${(0,us.h)(ss.peakLiveBytes)} unused ${(0,us.h)(ss.unusedBytes)} ceiling ${(0,us.h)(ss.ceilingBytes)} MiB; grows upFront ${ws(ss.grows.upFront,ss.grownBytes.upFront)} ahead ${ws(ss.grows.ahead,ss.grownBytes.ahead)} inFrame ${ws(ss.grows.onDemandInFrame,ss.grownBytes.onDemandInFrame)} other ${ws(ss.grows.onDemand,ss.grownBytes.onDemand)}; refused reserves ${ss.reservesRefused} allocations ${ss.allocationsRefused}`
     }
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

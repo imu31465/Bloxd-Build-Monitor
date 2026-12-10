@@ -1,84 +1,84 @@
 export const id = 244;
 export const ids = [244, 245];
 export const modules = {
-  37229: (NN, nN, eN) => {
-    eN.r(nN), eN.d(nN, {
-      reportJsMainStall: () => KN,
-      resetJsMainStallReport: () => HN
+  37093: (ss, ws, Gs) => {
+    Gs.r(ws), Gs.d(ws, {
+      reportJsMainStall: () => Ks,
+      resetJsMainStallReport: () => bs
     });
-    var tN = eN(37233),
-      ON = eN(2196),
-      VN = eN(37238);
-    let uN = !1;
+    var us = Gs(37098),
+      ns = Gs(2132),
+      cs = Gs(37105);
+    let Es = !1;
 
-    function KN(NN, nN, eN, KN) {
-      uN || (uN = !0, (0, ON.reportClientError)("wasm_load", (0, VN.d)(NN, nN, eN, KN, (0, VN.f)()), "JS-mainStall", !0, tN.CAPPED_COUNTS_VISIT_CAP))
+    function Ks(ss, ws, Gs, Ks) {
+      Es || (Es = !0, (0, ns.reportClientError)("wasm_load", (0, cs.d)(ss, ws, Gs, Ks, (0, cs.h)()), "JS-mainStall", !0, us.CAPPED_COUNTS_VISIT_CAP))
     }
 
-    function HN() {
-      uN = !1
+    function bs() {
+      Es = !1
     }
   },
-  37238: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => KN,
-      f: () => uN
+  37105: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => Ks,
+      h: () => Es
     });
-    var tN = eN(921),
-      ON = eN(812),
-      VN = eN(37240);
+    var us = Gs(884),
+      ns = Gs(761),
+      cs = Gs(37110);
 
-    function uN() {
-      var NN, nN, eN;
-      return null !== (NN = (0, tN.o)(null !== (nN = null === (eN = (0, ON.m)()) || void 0 === eN ? void 0 : eN.renderer) && void 0 !== nN ? nN : null, (0, ON.k)())) && void 0 !== NN ? NN : "unknown"
+    function Es() {
+      var ss, ws, Gs;
+      return null !== (ss = (0, us.m)(null !== (ws = null === (Gs = (0, ns.k)()) || void 0 === Gs ? void 0 : Gs.renderer) && void 0 !== ws ? ws : null, (0, ns.j)())) && void 0 !== ss ? ss : "unknown"
     }
 
-    function KN(NN, nN, eN, tN, ON) {
-      const uN = null === nN ? "untimed" : `${Math.round(nN)} ms`;
-      return `frames stalled, ${eN}, gpu ${(0,VN.b)(ON)}, blocking ${uN}, drawn ${Math.round(NN)} ms apart, timers ${tN.timers}, timer gap ${Math.round(tN.longestGapMs)} ms`
+    function Ks(ss, ws, Gs, us, ns) {
+      const Es = null === ws ? "untimed" : `${Math.round(ws)} ms`;
+      return `frames stalled, ${Gs}, gpu ${(0,cs.c)(ns)}, blocking ${Es}, drawn ${Math.round(ss)} ms apart, timers ${us.timers}, timer gap ${Math.round(us.longestGapMs)} ms`
     }
   },
-  37233: (NN, nN, eN) => {
-    eN.r(nN), eN.d(nN, {
-      CAPPED_COUNTS_VISIT_CAP: () => VN,
-      reportCappedWasmFailure: () => HN,
-      reportUncappedWasmFailure: () => KN,
-      reportWasmCrash: () => ON,
-      reportWasmFailure: () => uN
+  37098: (ss, ws, Gs) => {
+    Gs.r(ws), Gs.d(ws, {
+      CAPPED_COUNTS_VISIT_CAP: () => cs,
+      reportCappedWasmFailure: () => bs,
+      reportUncappedWasmFailure: () => Ks,
+      reportWasmCrash: () => ns,
+      reportWasmFailure: () => Es
     });
-    var tN = eN(2196);
+    var us = Gs(2132);
 
-    function ON(NN) {
-      (0, tN.reportClientError)("wasm_load", NN.message, NN.code)
+    function ns(ss) {
+      (0, us.reportClientError)("wasm_load", ss.message, ss.code)
     }
-    const VN = tN.MAX_ERRORS_PER_VISIT - 4;
+    const cs = us.MAX_ERRORS_PER_VISIT - 4;
 
-    function uN(NN, nN, eN, ON) {
-      (0, tN.reportClientError)(NN, nN, eN, !1, tN.MAX_ERRORS_PER_VISIT, {
-        context: ON
+    function Es(ss, ws, Gs, ns) {
+      (0, us.reportClientError)(ss, ws, Gs, !1, us.MAX_ERRORS_PER_VISIT, {
+        context: ns
       })
     }
 
-    function KN(NN, nN, eN, ON) {
-      (0, tN.reportClientError)(NN, nN, eN, !1, 1 / 0, {
-        context: ON
+    function Ks(ss, ws, Gs, ns) {
+      (0, us.reportClientError)(ss, ws, Gs, !1, 1 / 0, {
+        context: ns
       })
     }
 
-    function HN(NN, nN, eN, ON) {
-      (0, tN.reportClientError)(NN, nN, eN, !1, VN, {
-        context: ON
+    function bs(ss, ws, Gs, ns) {
+      (0, us.reportClientError)(ss, ws, Gs, !1, cs, {
+        context: ns
       })
     }
   },
-  37240: (NN, nN, eN) => {
-    function tN(NN) {
-      return String(NN).replace(/\d/g, (NN => String.fromCharCode(97 + Number(NN))))
+  37110: (ss, ws, Gs) => {
+    function us(ss) {
+      return String(ss).replace(/\d/g, (ss => String.fromCharCode(97 + Number(ss))))
     }
-    eN.d(nN, {
-      b: () => tN
+    Gs.d(ws, {
+      c: () => us
     })
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

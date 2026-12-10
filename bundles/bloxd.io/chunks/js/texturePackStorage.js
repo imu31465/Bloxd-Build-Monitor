@@ -1,72 +1,72 @@
 export const id = 76;
 export const ids = [76];
 export const modules = {
-  37617: (NN, nN, eN) => {
-    eN.r(nN), eN.d(nN, {
-      announceStoredTexturePack: () => ON.c,
-      takeOneShotTexturePack: () => tN.h
+  37537: (ss, ws, Gs) => {
+    Gs.r(ws), Gs.d(ws, {
+      announceStoredTexturePack: () => ns.e,
+      takeOneShotTexturePack: () => us.h
     });
-    var tN = eN(37620),
-      ON = eN(37625)
+    var us = Gs(37543),
+      ns = Gs(37549)
   },
-  37625: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => ON,
-      d: () => VN
+  37549: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => ns,
+      i: () => cs
     });
-    var tN = eN(5726);
+    var us = Gs(5600);
 
-    function ON() {
+    function ns() {
       if ("undefined" === typeof BroadcastChannel) return null;
-      const NN = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
+      const ss = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
       try {
-        const nN = new BroadcastChannel(tN.l);
-        nN.postMessage({
-          stored: NN
-        }), nN.close()
+        const ws = new BroadcastChannel(us.i);
+        ws.postMessage({
+          stored: ss
+        }), ws.close()
       } catch {
         return null
       }
-      return NN
+      return ss
     }
 
-    function VN(NN) {
-      const nN = "object" === typeof NN && null !== NN ? NN.stored : null;
-      return "string" === typeof nN ? nN : null
+    function cs(ss) {
+      const ws = "object" === typeof ss && null !== ss ? ss.stored : null;
+      return "string" === typeof ws ? ws : null
     }
   },
-  37620: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => uN,
-      g: () => ON,
-      h: () => VN
+  37543: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => Es,
+      f: () => ns,
+      h: () => cs
     });
-    var tN = eN(5726);
-    async function ON(NN, nN, eN) {
-      let ON = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !1;
-      const VN = uN(await NN.getItem(tN.f, nN));
-      if (null === VN || ON()) return null;
-      const KN = await NN.getItem(tN.h, nN);
-      return ON() ? null : (await async function(NN) {
-        await Promise.all([NN.removeItem(tN.f), NN.removeItem(tN.h)])
-      }(NN).catch(eN), {
-        pack: VN,
-        source: "string" === typeof KN ? KN : null
+    var us = Gs(5600);
+    async function ns(ss, ws, Gs) {
+      let ns = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !1;
+      const cs = Es(await ss.getItem(us.d, ws));
+      if (null === cs || ns()) return null;
+      const Ks = await ss.getItem(us.e, ws);
+      return ns() ? null : (await async function(ss) {
+        await Promise.all([ss.removeItem(us.d), ss.removeItem(us.e)])
+      }(ss).catch(Gs), {
+        pack: cs,
+        source: "string" === typeof Ks ? Ks : null
       })
     }
 
-    function VN(NN) {
-      return (0, tN.v)() ? Promise.resolve(null) : ON(NN, !1, (NN => {
-        console.error("Error removing temporary texture pack: ", NN)
-      }), tN.v)
+    function cs(ss) {
+      return (0, us.r)() ? Promise.resolve(null) : ns(ss, !1, (ss => {
+        console.error("Error removing temporary texture pack: ", ss)
+      }), us.r)
     }
 
-    function uN(NN) {
-      if ("object" !== typeof NN || null === NN) return null;
-      const nN = NN.metaData;
-      return "object" !== typeof nN || null === nN || "string" !== typeof nN.id ? null : NN
+    function Es(ss) {
+      if ("object" !== typeof ss || null === ss) return null;
+      const ws = ss.metaData;
+      return "object" !== typeof ws || null === ws || "string" !== typeof ws.id ? null : ss
     }
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

@@ -1,14 +1,14 @@
 export const id = 267;
 export const ids = [267];
 export const modules = {
-  37632: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => yN,
-      d: () => oN,
-      h: () => cN
+  37553: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => Hs,
+      h: () => Bs,
+      j: () => es
     });
-    var tN = eN(37635);
-    const ON = {
+    var us = Gs(37560);
+    const ns = {
         fileBytes: 4194304,
         vertices: 65535,
         indices: 196608,
@@ -20,7 +20,7 @@ export const modules = {
         images: 8,
         imageSide: 1024
       },
-      VN = {
+      cs = {
         items: 1024,
         perFile: 1024,
         surfaces: 256,
@@ -28,373 +28,373 @@ export const modules = {
         bounds: 16,
         attributeMembers: 32
       },
-      uN = 1048576,
-      KN = "is not a binary glTF 2.0 file",
-      HN = "loads data from outside the file",
-      FN = new Set(["KHR_draco_mesh_compression", "KHR_materials_unlit", "KHR_texture_transform", "KHR_materials_specular", "KHR_materials_ior", "KHR_materials_anisotropy"]),
-      fN = {
+      Es = 1048576,
+      Ks = "is not a binary glTF 2.0 file",
+      bs = "loads data from outside the file",
+      os = new Set(["KHR_draco_mesh_compression", "KHR_materials_unlit", "KHR_texture_transform", "KHR_materials_specular", "KHR_materials_ior", "KHR_materials_anisotropy"]),
+      Zs = {
         POSITION: "VEC3",
         NORMAL: "VEC3",
         TEXCOORD_0: "VEC2",
         COLOR_0: "VEC4"
       },
-      rN = {
+      Us = {
         type: "VEC2",
         componentTypes: [5126, 5121, 5123]
       },
-      dN = {
+      Ps = {
         TANGENT: {
           type: "VEC4",
           componentTypes: [5126]
         },
-        TEXCOORD_1: rN,
-        TEXCOORD_2: rN,
-        TEXCOORD_3: rN,
-        TEXCOORD_4: rN,
-        TEXCOORD_5: rN
+        TEXCOORD_1: Us,
+        TEXCOORD_2: Us,
+        TEXCOORD_3: Us,
+        TEXCOORD_4: Us,
+        TEXCOORD_5: Us
       },
-      LN = new Set(tN.j.map((NN => {
-        let [nN] = NN;
-        return nN
+      xs = new Set(us.l.map((ss => {
+        let [ws] = ss;
+        return ws
       }))),
-      BN = {
+      qs = {
         1: "line",
         2: "line loop",
         3: "line strip",
         5: "triangle strip",
         6: "triangle fan"
       },
-      jN = 5126;
+      ks = 5126;
 
-    function TN(NN) {
-      return NN.toLocaleString("en-US")
+    function Qs(ss) {
+      return ss.toLocaleString("en-US")
     }
 
-    function hN(NN, nN, eN) {
-      return NN > nN ? `has ${TN(NN)} ${eN} (the limit is ${TN(nN)})` : null
+    function Ms(ss, ws, Gs) {
+      return ss > ws ? `has ${Qs(ss)} ${Gs} (the limit is ${Qs(ws)})` : null
     }
 
-    function RN(NN, nN) {
-      return Number.isInteger(NN) && NN >= 0 && NN < (null !== nN && void 0 !== nN ? nN : 0)
+    function ls(ss, ws) {
+      return Number.isInteger(ss) && ss >= 0 && ss < (null !== ws && void 0 !== ws ? ws : 0)
     }
 
-    function XN(NN) {
-      return Number.isInteger(NN) && NN >= 0
+    function Cs(ss) {
+      return Number.isInteger(ss) && ss >= 0
     }
 
-    function YN(NN, nN) {
-      return void 0 !== NN && (!Array.isArray(NN) || NN.length > nN)
+    function ms(ss, ws) {
+      return void 0 !== ss && (!Array.isArray(ss) || ss.length > ws)
     }
 
-    function gN(NN, nN) {
-      return "object" === typeof NN && null !== NN && Object.keys(NN).length > nN
+    function gs(ss, ws) {
+      return "object" === typeof ss && null !== ss && Object.keys(ss).length > ws
     }
 
-    function JN(NN) {
-      var nN;
-      return `${NN.normalized?"normalized ":""}${null!==(nN=tN.i[NN.componentType])&&void 0!==nN?nN:NN.componentType} ${NN.type}`
+    function rs(ss) {
+      var ws;
+      return `${ss.normalized?"normalized ":""}${null!==(ws=us.h[ss.componentType])&&void 0!==ws?ws:ss.componentType} ${ss.type}`
     }
 
-    function iN(NN) {
-      const nN = nN => {
-        var eN;
-        return null !== (eN = NN[nN]) && void 0 !== eN ? eN : -1
+    function Ds(ss) {
+      const ws = ws => {
+        var Gs;
+        return null !== (Gs = ss[ws]) && void 0 !== Gs ? Gs : -1
       };
-      return 255 === nN(0) && 216 === nN(1) ? "JPEG" : 82 === nN(0) && 73 === nN(1) && 87 === nN(8) && 69 === nN(9) ? "WebP" : 171 === nN(0) && 75 === nN(1) && 84 === nN(2) && 88 === nN(3) ? "KTX2" : "non-PNG"
+      return 255 === ws(0) && 216 === ws(1) ? "JPEG" : 82 === ws(0) && 73 === ws(1) && 87 === ws(8) && 69 === ws(9) ? "WebP" : 171 === ws(0) && 75 === ws(1) && 84 === ws(2) && 88 === ws(3) ? "KTX2" : "non-PNG"
     }
 
-    function wN(NN) {
-      return NN.length >= 24 && [137, 80, 78, 71, 13, 10, 26, 10].every(((nN, eN) => NN[eN] === nN)) && 73 === NN[12] && 72 === NN[13] && 68 === NN[14] && 82 === NN[15]
+    function ys(ss) {
+      return ss.length >= 24 && [137, 80, 78, 71, 13, 10, 26, 10].every(((ws, Gs) => ss[Gs] === ws)) && 73 === ss[12] && 72 === ss[13] && 68 === ss[14] && 82 === ss[15]
     }
 
-    function ZN(NN) {
-      return /^[aeiou]/i.test(NN) ? `an ${NN}` : `a ${NN}`
+    function Fs(ss) {
+      return /^[aeiou]/i.test(ss) ? `an ${ss}` : `a ${ss}`
     }
 
-    function bN(NN) {
-      const nN = NN.byteStride;
-      return void 0 === nN || Number.isInteger(nN) && nN >= 4 && nN <= 252 && nN % 4 === 0
+    function zs(ss) {
+      const ws = ss.byteStride;
+      return void 0 === ws || Number.isInteger(ws) && ws >= 4 && ws <= 252 && ws % 4 === 0
     }
 
-    function GN(NN, nN, eN) {
-      var tN, ON;
-      const VN = null === (tN = NN.bufferViews) || void 0 === tN ? void 0 : tN[eN];
-      if (!VN || !nN || 0 !== VN.buffer) return null;
-      const uN = null !== (ON = VN.byteOffset) && void 0 !== ON ? ON : 0;
-      return !XN(uN) || !XN(VN.byteLength) || uN + VN.byteLength > nN.byteLength ? null : nN.subarray(uN, uN + VN.byteLength)
+    function Os(ss, ws, Gs) {
+      var us, ns;
+      const cs = null === (us = ss.bufferViews) || void 0 === us ? void 0 : us[Gs];
+      if (!cs || !ws || 0 !== cs.buffer) return null;
+      const Es = null !== (ns = cs.byteOffset) && void 0 !== ns ? ns : 0;
+      return !Cs(Es) || !Cs(cs.byteLength) || Es + cs.byteLength > ws.byteLength ? null : ws.subarray(Es, Es + cs.byteLength)
     }
 
-    function sN(NN, nN) {
-      var eN, ON, VN;
-      const uN = tN.v[nN.type],
-        KN = tN.e[nN.componentType];
-      if (!uN || !KN || !Number.isInteger(nN.count) || nN.count < 0) return !1;
-      if (void 0 === nN.bufferView) return !0;
-      const HN = null === (eN = NN.bufferViews) || void 0 === eN ? void 0 : eN[nN.bufferView],
-        FN = null !== (ON = nN.byteOffset) && void 0 !== ON ? ON : 0;
-      if (!HN || !XN(FN) || FN % KN !== 0) return !1;
-      const fN = uN * KN,
-        rN = null !== (VN = HN.byteStride) && void 0 !== VN ? VN : fN;
-      if (rN < fN) return !1;
-      return (0 === nN.count ? 0 : FN + rN * (nN.count - 1) + fN) <= HN.byteLength
+    function Is(ss, ws) {
+      var Gs, ns, cs;
+      const Es = us.x[ws.type],
+        Ks = us.e[ws.componentType];
+      if (!Es || !Ks || !Number.isInteger(ws.count) || ws.count < 0) return !1;
+      if (void 0 === ws.bufferView) return !0;
+      const bs = null === (Gs = ss.bufferViews) || void 0 === Gs ? void 0 : Gs[ws.bufferView],
+        os = null !== (ns = ws.byteOffset) && void 0 !== ns ? ns : 0;
+      if (!bs || !Cs(os) || os % Ks !== 0) return !1;
+      const Zs = Es * Ks,
+        Us = null !== (cs = bs.byteStride) && void 0 !== cs ? cs : Zs;
+      if (Us < Zs) return !1;
+      return (0 === ws.count ? 0 : os + Us * (ws.count - 1) + Zs) <= bs.byteLength
     }
 
-    function cN(NN) {
-      return NN > ON.fileBytes ? `is ${(NN/uN).toFixed(1)} MiB (the limit is ${ON.fileBytes/uN} MiB)` : null
+    function es(ss) {
+      return ss > ns.fileBytes ? `is ${(ss/Es).toFixed(1)} MiB (the limit is ${ns.fileBytes/Es} MiB)` : null
     }
 
-    function oN(NN, nN) {
+    function Bs(ss, ws) {
       try {
-        return function(NN, nN) {
-          var eN, uN, rN, TN, XN, cN, oN, yN, CN, MN, DN, pN, vN, IN, SN, kN, UN;
-          const QN = Array.isArray(NN.extensionsUsed) && NN.extensionsUsed.includes("KHR_draco_mesh_compression");
-          if (function(NN, nN) {
-              var eN, tN;
+        return function(ss, ws) {
+          var Gs, Es, Us, Qs, Cs, es, Bs, Hs, Ts, hs, Ss, ts, Rs, Ws, Vs, Ls, ps;
+          const vs = Array.isArray(ss.extensionsUsed) && ss.extensionsUsed.includes("KHR_draco_mesh_compression");
+          if (function(ss, ws) {
+              var Gs, us;
               const {
-                items: ON,
-                perFile: uN,
-                surfaces: KN,
-                few: HN,
-                bounds: FN,
-                attributeMembers: fN
-              } = VN;
-              if (YN(NN.extensionsRequired, HN) || YN(NN.animations, 1 / 0) || YN(NN.skins, 1 / 0)) return !0;
-              if (null !== (eN = NN.animations) && void 0 !== eN && eN.length || null !== (tN = NN.skins) && void 0 !== tN && tN.length) return !1;
+                items: ns,
+                perFile: Es,
+                surfaces: Ks,
+                few: bs,
+                bounds: os,
+                attributeMembers: Zs
+              } = cs;
+              if (ms(ss.extensionsRequired, bs) || ms(ss.animations, 1 / 0) || ms(ss.skins, 1 / 0)) return !0;
+              if (null !== (Gs = ss.animations) && void 0 !== Gs && Gs.length || null !== (us = ss.skins) && void 0 !== us && us.length) return !1;
               if ([
-                  [NN.buffers, HN],
-                  [NN.scenes, HN],
-                  [NN.bufferViews, ON],
-                  [NN.accessors, ON],
-                  [NN.nodes, ON],
-                  [NN.meshes, ON],
-                  [NN.materials, KN],
-                  [NN.textures, KN],
-                  [NN.samplers, KN],
-                  [NN.images, KN]
-                ].some((NN => {
-                  let [nN, eN] = NN;
-                  return YN(nN, eN)
+                  [ss.buffers, bs],
+                  [ss.scenes, bs],
+                  [ss.bufferViews, ns],
+                  [ss.accessors, ns],
+                  [ss.nodes, ns],
+                  [ss.meshes, ns],
+                  [ss.materials, Ks],
+                  [ss.textures, Ks],
+                  [ss.samplers, Ks],
+                  [ss.images, Ks]
+                ].some((ss => {
+                  let [ws, Gs] = ss;
+                  return ms(ws, Gs)
                 }))) return !0;
-              for (const VN of null !== (rN = NN.accessors) && void 0 !== rN ? rN : []) {
-                var rN, dN, LN;
-                if (Number.isInteger(VN.count) && (!Number.isSafeInteger(VN.count) || Object.is(VN.count, -0)) || YN(null !== (dN = VN.min) && void 0 !== dN ? dN : void 0, FN) || YN(null !== (LN = VN.max) && void 0 !== LN ? LN : void 0, FN)) return !0
+              for (const cs of null !== (Us = ss.accessors) && void 0 !== Us ? Us : []) {
+                var Us, Ps, xs;
+                if (Number.isInteger(cs.count) && (!Number.isSafeInteger(cs.count) || Object.is(cs.count, -0)) || ms(null !== (Ps = cs.min) && void 0 !== Ps ? Ps : void 0, os) || ms(null !== (xs = cs.max) && void 0 !== xs ? xs : void 0, os)) return !0
               }
-              for (const VN of null !== (BN = NN.scenes) && void 0 !== BN ? BN : []) {
-                var BN;
-                if (YN(VN.nodes, ON)) return !0
+              for (const cs of null !== (qs = ss.scenes) && void 0 !== qs ? qs : []) {
+                var qs;
+                if (ms(cs.nodes, ns)) return !0
               }
-              let jN = 0;
-              for (const VN of null !== (TN = NN.nodes) && void 0 !== TN ? TN : []) {
-                var TN, hN, RN;
-                if (YN(VN.children, uN)) return !0;
-                jN += null !== (hN = null === (RN = VN.children) || void 0 === RN ? void 0 : RN.length) && void 0 !== hN ? hN : 0
+              let ks = 0;
+              for (const cs of null !== (Qs = ss.nodes) && void 0 !== Qs ? Qs : []) {
+                var Qs, Ms, ls;
+                if (ms(cs.children, Es)) return !0;
+                ks += null !== (Ms = null === (ls = cs.children) || void 0 === ls ? void 0 : ls.length) && void 0 !== Ms ? Ms : 0
               }
-              if (jN > uN) return !0;
-              let XN = 0;
-              for (const VN of null !== (JN = NN.meshes) && void 0 !== JN ? JN : []) {
-                var JN;
-                if (!Array.isArray(VN.primitives)) return !0;
-                if (XN += VN.primitives.length, XN > uN) return !0;
-                for (const NN of VN.primitives) {
-                  var iN;
-                  const eN = nN ? null === (iN = NN.extensions) || void 0 === iN ? void 0 : iN.KHR_draco_mesh_compression : void 0;
-                  if (gN(NN.attributes, fN) || gN(null === eN || void 0 === eN ? void 0 : eN.attributes, fN)) return !0
+              if (ks > Es) return !0;
+              let Cs = 0;
+              for (const cs of null !== (rs = ss.meshes) && void 0 !== rs ? rs : []) {
+                var rs;
+                if (!Array.isArray(cs.primitives)) return !0;
+                if (Cs += cs.primitives.length, Cs > Es) return !0;
+                for (const ss of cs.primitives) {
+                  var Ds;
+                  const Gs = ws ? null === (Ds = ss.extensions) || void 0 === Ds ? void 0 : Ds.KHR_draco_mesh_compression : void 0;
+                  if (gs(ss.attributes, Zs) || gs(null === Gs || void 0 === Gs ? void 0 : Gs.attributes, Zs)) return !0
                 }
               }
               return !1
-            }(NN, QN)) return KN;
-          const lN = null === (eN = NN.asset) || void 0 === eN ? void 0 : eN.version;
-          if ("string" !== typeof lN || !/^2\.\d+/.test(lN)) return `uses glTF version ${null!==lN&&void 0!==lN?lN:"(none)"}`;
-          const xN = null === (uN = NN.asset) || void 0 === uN ? void 0 : uN.minVersion;
-          if (void 0 !== xN && "2.0" !== xN) return `uses glTF version ${xN}`;
-          for (const tN of null !== (aN = NN.extensionsRequired) && void 0 !== aN ? aN : []) {
-            var aN;
-            if (!FN.has(tN)) return `requires the glTF extension ${tN}`
+            }(ss, vs)) return Ks;
+          const Ys = null === (Gs = ss.asset) || void 0 === Gs ? void 0 : Gs.version;
+          if ("string" !== typeof Ys || !/^2\.\d+/.test(Ys)) return `uses glTF version ${null!==Ys&&void 0!==Ys?Ys:"(none)"}`;
+          const as = null === (Es = ss.asset) || void 0 === Es ? void 0 : Es.minVersion;
+          if (void 0 !== as && "2.0" !== as) return `uses glTF version ${as}`;
+          for (const us of null !== (fs = ss.extensionsRequired) && void 0 !== fs ? fs : []) {
+            var fs;
+            if (!os.has(us)) return `requires the glTF extension ${us}`
           }
-          if (null !== (rN = NN.animations) && void 0 !== rN && rN.length) return "has animations";
-          if (null !== (TN = NN.skins) && void 0 !== TN && TN.length) return "uses skins";
-          const PN = null !== (XN = NN.buffers) && void 0 !== XN ? XN : [];
-          for (const [tN, ON] of PN.entries()) {
-            if (void 0 !== ON.uri) return HN;
-            if (tN > 0 || !nN) return KN
+          if (null !== (Us = ss.animations) && void 0 !== Us && Us.length) return "has animations";
+          if (null !== (Qs = ss.skins) && void 0 !== Qs && Qs.length) return "uses skins";
+          const Ns = null !== (Cs = ss.buffers) && void 0 !== Cs ? Cs : [];
+          for (const [us, ns] of Ns.entries()) {
+            if (void 0 !== ns.uri) return bs;
+            if (us > 0 || !ws) return Ks
           }
-          for (const [tN, ON] of(null !== (EN = NN.bufferViews) && void 0 !== EN ? EN : []).entries()) {
-            var EN;
-            if (!GN(NN, nN, tN) || !bN(ON)) return KN
+          for (const [us, ns] of(null !== (Xs = ss.bufferViews) && void 0 !== Xs ? Xs : []).entries()) {
+            var Xs;
+            if (!Os(ss, ws, us) || !zs(ns)) return Ks
           }
-          const mN = null !== (cN = NN.accessors) && void 0 !== cN ? cN : [];
-          for (const tN of mN) {
-            if (void 0 !== tN.sparse) return "uses sparse accessors";
-            const nN = Number.isInteger(tN.count) ? hN(tN.count, ON.accessorElements, "elements in an accessor") : null;
-            if (nN) return nN;
-            if (!sN(NN, tN)) return KN
+          const As = null !== (es = ss.accessors) && void 0 !== es ? es : [];
+          for (const us of As) {
+            if (void 0 !== us.sparse) return "uses sparse accessors";
+            const ws = Number.isInteger(us.count) ? Ms(us.count, ns.accessorElements, "elements in an accessor") : null;
+            if (ws) return ws;
+            if (!Is(ss, us)) return Ks
           }
-          const WN = null !== (oN = NN.scenes) && void 0 !== oN ? oN : [];
-          if (1 !== WN.length) return `has ${WN.length} scenes`;
-          const zN = (0, tN.C)(NN);
-          if (void 0 !== zN && 0 !== zN) return KN;
-          const qN = null !== (yN = NN.nodes) && void 0 !== yN ? yN : [],
-            AN = null !== (CN = NN.meshes) && void 0 !== CN ? CN : [],
-            Nn = null !== (MN = NN.materials) && void 0 !== MN ? MN : [],
-            nn = null !== (DN = NN.textures) && void 0 !== DN ? DN : [],
-            en = null !== (pN = NN.images) && void 0 !== pN ? pN : [],
-            tn = null !== (vN = null !== (IN = null !== (SN = hN(qN.length, ON.nodes, "nodes")) && void 0 !== SN ? SN : hN(AN.length, ON.meshes, "meshes")) && void 0 !== IN ? IN : hN(Nn.length, ON.materials, "materials")) && void 0 !== vN ? vN : hN(en.length, ON.images, "images");
-          if (tn) return tn;
-          const On = new Set;
-          for (const tN of qN)
-            for (const NN of null !== (Vn = tN.children) && void 0 !== Vn ? Vn : []) {
-              var Vn;
-              if (!RN(NN, qN.length) || On.has(NN)) return KN;
-              On.add(NN)
+          const ds = null !== (Bs = ss.scenes) && void 0 !== Bs ? Bs : [];
+          if (1 !== ds.length) return `has ${ds.length} scenes`;
+          const is = (0, us.F)(ss);
+          if (void 0 !== is && 0 !== is) return Ks;
+          const sw = null !== (Hs = ss.nodes) && void 0 !== Hs ? Hs : [],
+            ww = null !== (Ts = ss.meshes) && void 0 !== Ts ? Ts : [],
+            Gw = null !== (hs = ss.materials) && void 0 !== hs ? hs : [],
+            uw = null !== (Ss = ss.textures) && void 0 !== Ss ? Ss : [],
+            nw = null !== (ts = ss.images) && void 0 !== ts ? ts : [],
+            Ew = null !== (Rs = null !== (Ws = null !== (Vs = Ms(sw.length, ns.nodes, "nodes")) && void 0 !== Vs ? Vs : Ms(ww.length, ns.meshes, "meshes")) && void 0 !== Ws ? Ws : Ms(Gw.length, ns.materials, "materials")) && void 0 !== Rs ? Rs : Ms(nw.length, ns.images, "images");
+          if (Ew) return Ew;
+          const Jw = new Set;
+          for (const us of sw)
+            for (const ss of null !== (Kw = us.children) && void 0 !== Kw ? Kw : []) {
+              var Kw;
+              if (!ls(ss, sw.length) || Jw.has(ss)) return Ks;
+              Jw.add(ss)
             }
-          const un = new Set,
-            Kn = NN => {
-              var nN;
-              return !un.has(NN) && (un.add(NN), (null !== (nN = qN[NN].children) && void 0 !== nN ? nN : []).every(Kn))
+          const jw = new Set,
+            bw = ss => {
+              var ws;
+              return !jw.has(ss) && (jw.add(ss), (null !== (ws = sw[ss].children) && void 0 !== ws ? ws : []).every(bw))
             };
-          for (const tN of null !== (Hn = WN[0].nodes) && void 0 !== Hn ? Hn : []) {
-            var Hn;
-            if (!RN(tN, qN.length) || On.has(tN) || !Kn(tN)) return KN
+          for (const us of null !== (ow = ds[0].nodes) && void 0 !== ow ? ow : []) {
+            var ow;
+            if (!ls(us, sw.length) || Jw.has(us) || !bw(us)) return Ks
           }
-          for (const tN of qN) {
-            if (void 0 !== tN.matrix) return "uses node matrices";
-            if (void 0 !== tN.skin) return "uses skins";
-            if (void 0 !== tN.weights) return "uses morph targets";
-            if (void 0 !== tN.mesh && !RN(tN.mesh, AN.length)) return KN;
-            const NN = [
-              [tN.translation, 3],
-              [tN.rotation, 4],
-              [tN.scale, 3]
+          for (const us of sw) {
+            if (void 0 !== us.matrix) return "uses node matrices";
+            if (void 0 !== us.skin) return "uses skins";
+            if (void 0 !== us.weights) return "uses morph targets";
+            if (void 0 !== us.mesh && !ls(us.mesh, ww.length)) return Ks;
+            const ss = [
+              [us.translation, 3],
+              [us.rotation, 4],
+              [us.scale, 3]
             ];
-            for (const [nN, eN] of NN)
-              if (void 0 !== nN && (!Array.isArray(nN) || nN.length !== eN || !nN.every((NN => Number.isFinite(NN))))) return KN
+            for (const [ws, Gs] of ss)
+              if (void 0 !== ws && (!Array.isArray(ws) || ws.length !== Gs || !ws.every((ss => Number.isFinite(ss))))) return Ks
           }
-          let Fn = -1,
-            fn = 0,
-            rn = 0,
-            dn = null;
-          for (const ON of AN) {
-            if (void 0 !== ON.weights) return "uses morph targets";
-            if (0 === ON.primitives.length) return KN;
-            for (const eN of ON.primitives) {
-              var Ln, Bn;
-              const ON = null !== (Ln = eN.mode) && void 0 !== Ln ? Ln : 4;
-              var jn;
-              if (4 !== ON && 0 !== ON) return `uses ${null!==(jn=BN[ON])&&void 0!==jn?jn:`mode ${ON}`} primitives`;
-              if (void 0 !== eN.targets) return "uses morph targets";
-              if (void 0 !== eN.material && !RN(eN.material, Nn.length)) return KN;
-              const VN = QN ? null === (Bn = eN.extensions) || void 0 === Bn ? void 0 : Bn.KHR_draco_mesh_compression : void 0;
-              if (VN) {
-                if (4 !== ON) return "uses Draco-compressed points";
-                if (!GN(NN, nN, VN.bufferView) || "object" !== typeof VN.attributes) return KN
+          let Zw = -1,
+            Uw = 0,
+            Pw = 0,
+            xw = null;
+          for (const ns of ww) {
+            if (void 0 !== ns.weights) return "uses morph targets";
+            if (0 === ns.primitives.length) return Ks;
+            for (const Gs of ns.primitives) {
+              var qw, kw;
+              const ns = null !== (qw = Gs.mode) && void 0 !== qw ? qw : 4;
+              var Qw;
+              if (4 !== ns && 0 !== ns) return `uses ${null!==(Qw=qs[ns])&&void 0!==Qw?Qw:`mode ${ns}`} primitives`;
+              if (void 0 !== Gs.targets) return "uses morph targets";
+              if (void 0 !== Gs.material && !ls(Gs.material, Gw.length)) return Ks;
+              const cs = vs ? null === (kw = Gs.extensions) || void 0 === kw ? void 0 : kw.KHR_draco_mesh_compression : void 0;
+              if (cs) {
+                if (4 !== ns) return "uses Draco-compressed points";
+                if (!Os(ss, ws, cs.bufferView) || "object" !== typeof cs.attributes) return Ks
               }
-              const uN = eN.attributes;
-              if ("object" !== typeof uN || null === uN) return KN;
-              if (void 0 === uN.POSITION) return "has a primitive with no positions";
-              if (!RN(uN.POSITION, mN.length)) return KN;
-              const HN = mN[uN.POSITION].count;
-              for (const [NN, nN] of Object.entries(uN)) {
-                if (!RN(nN, mN.length)) return KN;
-                if (/^(JOINTS|WEIGHTS)_\d+$/.test(NN)) return "uses skins";
-                const eN = mN[nN],
-                  tN = fN[NN];
-                if (tN && (eN.componentType !== jN || eN.normalized || eN.type !== tN)) return `stores ${NN} as ${JN(eN)}`;
-                const ON = dN[NN];
-                if (ON && (eN.type !== ON.type || !ON.componentTypes.includes(eN.componentType) || eN.componentType === jN === !!eN.normalized)) return `stores ${NN} as ${JN(eN)}`;
-                if (LN.has(NN) && eN.count !== HN) return "has vertex attributes of different lengths"
+              const Es = Gs.attributes;
+              if ("object" !== typeof Es || null === Es) return Ks;
+              if (void 0 === Es.POSITION) return "has a primitive with no positions";
+              if (!ls(Es.POSITION, As.length)) return Ks;
+              const bs = As[Es.POSITION].count;
+              for (const [ss, ws] of Object.entries(Es)) {
+                if (!ls(ws, As.length)) return Ks;
+                if (/^(JOINTS|WEIGHTS)_\d+$/.test(ss)) return "uses skins";
+                const Gs = As[ws],
+                  us = Zs[ss];
+                if (us && (Gs.componentType !== ks || Gs.normalized || Gs.type !== us)) return `stores ${ss} as ${rs(Gs)}`;
+                const ns = Ps[ss];
+                if (ns && (Gs.type !== ns.type || !ns.componentTypes.includes(Gs.componentType) || Gs.componentType === ks === !!Gs.normalized)) return `stores ${ss} as ${rs(Gs)}`;
+                if (xs.has(ss) && Gs.count !== bs) return "has vertex attributes of different lengths"
               }
-              if (VN) {
-                if (void 0 === eN.indices) return KN;
-                for (const nN in VN.attributes)
-                  if (LN.has(nN) && void 0 === uN[nN]) return KN;
-                if (void 0 === VN.attributes.POSITION) return KN;
-                const NN = RN(eN.indices, mN.length) ? mN[eN.indices].count : -1;
-                if (0 === NN) return KN;
-                if (-1 === Fn) Fn = VN.bufferView, fn = HN, rn = NN;
+              if (cs) {
+                if (void 0 === Gs.indices) return Ks;
+                for (const ws in cs.attributes)
+                  if (xs.has(ws) && void 0 === Es[ws]) return Ks;
+                if (void 0 === cs.attributes.POSITION) return Ks;
+                const ss = ls(Gs.indices, As.length) ? As[Gs.indices].count : -1;
+                if (0 === ss) return Ks;
+                if (-1 === Zw) Zw = cs.bufferView, Uw = bs, Pw = ss;
                 else {
-                  dn ??= new Map([
-                    [Fn, [fn, rn]]
+                  xw ??= new Map([
+                    [Zw, [Uw, Pw]]
                   ]);
-                  const nN = dn.get(VN.bufferView);
-                  if (nN && (nN[0] !== HN || nN[1] !== NN)) return KN;
-                  dn.set(VN.bufferView, null !== nN && void 0 !== nN ? nN : [HN, NN])
+                  const ws = xw.get(cs.bufferView);
+                  if (ws && (ws[0] !== bs || ws[1] !== ss)) return Ks;
+                  xw.set(cs.bufferView, null !== ws && void 0 !== ws ? ws : [bs, ss])
                 }
               }
-              let FN = HN;
-              if (void 0 !== eN.indices) {
-                if (!RN(eN.indices, mN.length)) return KN;
-                const NN = mN[eN.indices];
-                if ("SCALAR" !== NN.type) return KN;
-                if (5121 === NN.componentType) return "uses 8-bit indices";
-                var Tn;
-                if (5123 !== NN.componentType && 5125 !== NN.componentType) return `stores indices as ${null!==(Tn=tN.i[NN.componentType])&&void 0!==Tn?Tn:NN.componentType}`;
-                if (!VN && void 0 === NN.bufferView) return KN;
-                FN = NN.count
+              let os = bs;
+              if (void 0 !== Gs.indices) {
+                if (!ls(Gs.indices, As.length)) return Ks;
+                const ss = As[Gs.indices];
+                if ("SCALAR" !== ss.type) return Ks;
+                if (5121 === ss.componentType) return "uses 8-bit indices";
+                var Mw;
+                if (5123 !== ss.componentType && 5125 !== ss.componentType) return `stores indices as ${null!==(Mw=us.h[ss.componentType])&&void 0!==Mw?Mw:ss.componentType}`;
+                if (!cs && void 0 === ss.bufferView) return Ks;
+                os = ss.count
               }
-              if (4 === ON && FN % 3 !== 0) return KN
+              if (4 === ns && os % 3 !== 0) return Ks
             }
           }
-          let hn = 0,
-            Rn = 0,
-            Xn = 0;
-          for (let tN = 0; tN < qN.length; tN++) {
-            const NN = qN[tN].mesh;
-            if (void 0 !== NN && un.has(tN))
-              for (const nN of AN[NN].primitives) Xn++, hn += mN[nN.attributes.POSITION].count, void 0 !== nN.indices && (Rn += mN[nN.indices].count)
+          let lw = 0,
+            Cw = 0,
+            mw = 0;
+          for (let us = 0; us < sw.length; us++) {
+            const ss = sw[us].mesh;
+            if (void 0 !== ss && jw.has(us))
+              for (const ws of ww[ss].primitives) mw++, lw += As[ws.attributes.POSITION].count, void 0 !== ws.indices && (Cw += As[ws.indices].count)
           }
-          const Yn = null !== (kN = null !== (UN = hN(hn, ON.vertices, "vertices")) && void 0 !== UN ? UN : hN(Rn, ON.indices, "indices")) && void 0 !== kN ? kN : hN(Xn, ON.primitives, "primitives");
-          if (Yn) return Yn;
-          for (const tN of Nn) {
-            var gn, Jn;
-            if (void 0 !== tN.emissiveTexture) return "uses an emissive texture";
-            const nN = null !== (gn = tN.alphaMode) && void 0 !== gn ? gn : "OPAQUE";
-            if ("OPAQUE" !== nN && "MASK" !== nN && "BLEND" !== nN) return KN;
-            const eN = null === (Jn = tN.pbrMetallicRoughness) || void 0 === Jn ? void 0 : Jn.baseColorTexture;
-            if (eN) {
-              var wn, Zn, bn, Gn, sn;
-              const nN = null !== (wn = NN.extensionsUsed) && void 0 !== wn && wn.includes("KHR_texture_transform") ? null === (Zn = eN.extensions) || void 0 === Zn ? void 0 : Zn.KHR_texture_transform : void 0;
-              if (0 !== (null !== (bn = eN.texCoord) && void 0 !== bn ? bn : 0) || 0 !== (null !== (Gn = null === nN || void 0 === nN ? void 0 : nN.texCoord) && void 0 !== Gn ? Gn : 0)) return "uses a second UV set";
-              const tN = nn[eN.index];
-              if (!tN || !RN(tN.source, en.length) || void 0 !== tN.sampler && !RN(tN.sampler, null === (sn = NN.samplers) || void 0 === sn ? void 0 : sn.length)) return KN
+          const gw = null !== (Ls = null !== (ps = Ms(lw, ns.vertices, "vertices")) && void 0 !== ps ? ps : Ms(Cw, ns.indices, "indices")) && void 0 !== Ls ? Ls : Ms(mw, ns.primitives, "primitives");
+          if (gw) return gw;
+          for (const us of Gw) {
+            var rw, Dw;
+            if (void 0 !== us.emissiveTexture) return "uses an emissive texture";
+            const ws = null !== (rw = us.alphaMode) && void 0 !== rw ? rw : "OPAQUE";
+            if ("OPAQUE" !== ws && "MASK" !== ws && "BLEND" !== ws) return Ks;
+            const Gs = null === (Dw = us.pbrMetallicRoughness) || void 0 === Dw ? void 0 : Dw.baseColorTexture;
+            if (Gs) {
+              var yw, Fw, zw, Ow, Iw;
+              const ws = null !== (yw = ss.extensionsUsed) && void 0 !== yw && yw.includes("KHR_texture_transform") ? null === (Fw = Gs.extensions) || void 0 === Fw ? void 0 : Fw.KHR_texture_transform : void 0;
+              if (0 !== (null !== (zw = Gs.texCoord) && void 0 !== zw ? zw : 0) || 0 !== (null !== (Ow = null === ws || void 0 === ws ? void 0 : ws.texCoord) && void 0 !== Ow ? Ow : 0)) return "uses a second UV set";
+              const us = uw[Gs.index];
+              if (!us || !ls(us.source, nw.length) || void 0 !== us.sampler && !ls(us.sampler, null === (Iw = ss.samplers) || void 0 === Iw ? void 0 : Iw.length)) return Ks
             }
           }
-          for (const tN of en) {
-            if (void 0 !== tN.uri) return HN;
-            if (void 0 === tN.bufferView) return KN;
-            const eN = GN(NN, nN, tN.bufferView);
-            if (!eN) return KN;
-            if ("image/png" !== tN.mimeType) {
-              var cn, yn, Cn;
-              return `has ${ZN(null!==(cn=null!==(yn={"image/jpeg":"JPEG","image/webp":"WebP","image/ktx2":"KTX2"}[null!==(Cn=tN.mimeType)&&void 0!==Cn?Cn:""])&&void 0!==yn?yn:tN.mimeType)&&void 0!==cn?cn:"untyped")} image`
+          for (const us of nw) {
+            if (void 0 !== us.uri) return bs;
+            if (void 0 === us.bufferView) return Ks;
+            const Gs = Os(ss, ws, us.bufferView);
+            if (!Gs) return Ks;
+            if ("image/png" !== us.mimeType) {
+              var ew, Bw, Hw;
+              return `has ${Fs(null!==(ew=null!==(Bw={"image/jpeg":"JPEG","image/webp":"WebP","image/ktx2":"KTX2"}[null!==(Hw=us.mimeType)&&void 0!==Hw?Hw:""])&&void 0!==Bw?Bw:us.mimeType)&&void 0!==ew?ew:"untyped")} image`
             }
-            if (!wN(eN)) return `has ${ZN(iN(eN))} image`;
-            const VN = new DataView(eN.buffer, eN.byteOffset, eN.byteLength),
-              uN = VN.getUint32(16),
-              FN = VN.getUint32(20);
-            if (uN > ON.imageSide || FN > ON.imageSide) return `has a ${uN} \xd7 ${FN} image (the limit is ${ON.imageSide})`
+            if (!ys(Gs)) return `has ${Fs(Ds(Gs))} image`;
+            const cs = new DataView(Gs.buffer, Gs.byteOffset, Gs.byteLength),
+              Es = cs.getUint32(16),
+              os = cs.getUint32(20);
+            if (Es > ns.imageSide || os > ns.imageSide) return `has a ${Es} \xd7 ${os} image (the limit is ${ns.imageSide})`
           }
           return null
-        }(NN, nN)
+        }(ss, ws)
       } catch {
-        return KN
+        return Ks
       }
     }
 
-    function yN(NN) {
-      const nN = cN(NN.byteLength);
-      if (nN) return nN;
+    function Hs(ss) {
+      const ws = es(ss.byteLength);
+      if (ws) return ws;
       try {
         const {
-          json: nN,
-          bin: eN
-        } = (0, tN.E)(NN);
-        return oN(nN, eN)
-      } catch (eN) {
-        if (eN instanceof tN.s) return eN.reason;
-        throw eN
+          json: ws,
+          bin: Gs
+        } = (0, us.H)(ss);
+        return Bs(ws, Gs)
+      } catch (Gs) {
+        if (Gs instanceof us.v) return Gs.reason;
+        throw Gs
       }
     }
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

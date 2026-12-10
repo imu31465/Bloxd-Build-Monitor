@@ -1,131 +1,131 @@
 export const id = 157;
 export const ids = [157];
 export const modules = {
-  9067: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => dN,
-      d: () => LN,
-      g: () => rN,
-      h: () => BN
+  8831: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => Ps,
+      h: () => xs,
+      i: () => Us,
+      k: () => qs
     });
-    var tN = eN(77),
-      ON = eN(9051),
-      VN = eN(1862),
-      uN = eN(9043),
-      KN = eN(9073),
-      HN = eN(1373);
-    const FN = "shaderPackListingView",
-      fN = "shaderPackListingFilterOpen";
+    var us = Gs(67),
+      ns = Gs(8819),
+      cs = Gs(1798),
+      Es = Gs(8810),
+      Ks = Gs(8835),
+      bs = Gs(1311);
+    const os = "shaderPackListingView",
+      Zs = "shaderPackListingFilterOpen";
 
-    function rN() {
-      var NN;
-      const [nN, eN] = (0, KN.c)(FN, ON.F[0]);
-      return [null !== (NN = ON.F.find((NN => NN === nN))) && void 0 !== NN ? NN : ON.F[0], eN]
+    function Us() {
+      var ss;
+      const [ws, Gs] = (0, Ks.e)(os, ns.E[0]);
+      return [null !== (ss = ns.E.find((ss => ss === ws))) && void 0 !== ss ? ss : ns.E[0], Gs]
     }
 
-    function dN() {
-      (0, tN.useEffect)((() => () => {
-        window.location.pathname.startsWith(uN.S) || (0, uN.i)()
+    function Ps() {
+      (0, us.useEffect)((() => () => {
+        window.location.pathname.startsWith(Es.U) || (0, Es.j)()
       }), [])
     }
 
-    function LN() {
-      return (0, KN.c)(fN, !1)
+    function xs() {
+      return (0, Ks.e)(Zs, !1)
     }
 
-    function BN() {
+    function qs() {
       const {
-        userContext: NN,
-        isUserContextUpdating: nN
-      } = (0, HN.b)(), [eN, ON] = (0, tN.useState)(null), uN = (0, tN.useRef)(new Set);
+        userContext: ss,
+        isUserContextUpdating: ws
+      } = (0, bs.d)(), [Gs, ns] = (0, us.useState)(null), Es = (0, us.useRef)(new Set);
 
-      function KN(NN, nN) {
-        ON((eN => {
-          const tN = new Set(eN);
-          return nN ? tN.add(NN) : tN.delete(NN), tN
+      function Ks(ss, ws) {
+        ns((Gs => {
+          const us = new Set(Gs);
+          return ws ? us.add(ss) : us.delete(ss), us
         }))
       }
-      return (0, tN.useEffect)((() => {
-        if (nN) return;
-        let eN = !1;
-        return VN.d.getFavouriteShaderPacks(NN).then((NN => {
-          eN || ON(new Set(NN))
-        })).catch((NN => {
-          console.error("Failed to get favourite shader packs", NN), eN || ON(new Set)
+      return (0, us.useEffect)((() => {
+        if (ws) return;
+        let Gs = !1;
+        return cs.e.getFavouriteShaderPacks(ss).then((ss => {
+          Gs || ns(new Set(ss))
+        })).catch((ss => {
+          console.error("Failed to get favourite shader packs", ss), Gs || ns(new Set)
         })), () => {
-          eN = !0
+          Gs = !0
         }
-      }), [NN, nN]), {
-        isFavourite: NN => null === eN ? null : eN.has(NN),
-        toggle: function(nN) {
-          if (null === eN || uN.current.has(nN)) return;
-          uN.current.add(nN);
-          const tN = !eN.has(nN);
-          KN(nN, tN), (tN ? VN.d.favouriteShaderPack(NN, nN) : VN.d.unfavouriteShaderPack(NN, nN)).catch((NN => {
-            console.error("Failed to change a favourite shader pack", NN), KN(nN, !tN)
+      }), [ss, ws]), {
+        isFavourite: ss => null === Gs ? null : Gs.has(ss),
+        toggle: function(ws) {
+          if (null === Gs || Es.current.has(ws)) return;
+          Es.current.add(ws);
+          const us = !Gs.has(ws);
+          Ks(ws, us), (us ? cs.e.favouriteShaderPack(ss, ws) : cs.e.unfavouriteShaderPack(ss, ws)).catch((ss => {
+            console.error("Failed to change a favourite shader pack", ss), Ks(ws, !us)
           })).finally((() => {
-            uN.current.delete(nN)
+            Es.current.delete(ws)
           }))
         }
       }
     }
   },
-  9043: (NN, nN, eN) => {
-    eN.d(nN, {
-      B: () => hN,
-      F: () => GN,
-      H: () => fN,
-      J: () => cN,
-      L: () => jN,
-      N: () => IN,
-      P: () => pN,
-      S: () => uN,
-      W: () => vN,
-      _: () => HN,
-      b: () => RN,
-      bb: () => KN,
-      d: () => ZN,
-      db: () => MN,
-      eb: () => DN,
-      fb: () => XN,
-      g: () => TN,
-      gb: () => sN,
-      i: () => dN,
-      j: () => rN,
-      n: () => oN,
-      p: () => LN,
-      s: () => yN,
-      u: () => SN,
-      x: () => BN
+  8810: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      $: () => bs,
+      A: () => qs,
+      E: () => Ms,
+      G: () => Os,
+      K: () => Zs,
+      L: () => es,
+      O: () => ks,
+      R: () => Ws,
+      T: () => ts,
+      U: () => Es,
+      Y: () => Rs,
+      b: () => ls,
+      bb: () => Ks,
+      cb: () => hs,
+      f: () => Fs,
+      gb: () => Ss,
+      h: () => Qs,
+      j: () => Ps,
+      kb: () => Cs,
+      lb: () => Is,
+      m: () => Us,
+      p: () => Bs,
+      s: () => xs,
+      u: () => Hs,
+      x: () => Vs
     });
-    var tN = eN(9051),
-      ON = eN(730),
-      VN = eN(6535);
-    const uN = "/shader-packs",
-      KN = `${uN}/publish`;
+    var us = Gs(8819),
+      ns = Gs(676),
+      cs = Gs(6382);
+    const Es = "/shader-packs",
+      Ks = `${Es}/publish`;
 
-    function HN(NN) {
-      return `${uN}/${encodeURIComponent(NN)}`
+    function bs(ss) {
+      return `${Es}/${encodeURIComponent(ss)}`
     }
-    let FN = null;
+    let os = null;
 
-    function fN(NN) {
-      FN = NN
-    }
-
-    function rN() {
-      return FN
+    function Zs(ss) {
+      os = ss
     }
 
-    function dN() {
-      FN = null
+    function Us() {
+      return os
     }
 
-    function LN(NN) {
-      return NN.playerHasRank("developer") || NN.playerHasRank("admin")
+    function Ps() {
+      os = null
     }
-    const BN = ["terrain", "water", "models", "sky", "sunShadows", "strict"],
-      jN = {
+
+    function xs(ss) {
+      return ss.playerHasRank("developer") || ss.playerHasRank("admin")
+    }
+    const qs = ["terrain", "water", "models", "sky", "sunShadows", "strict"],
+      ks = {
         terrain: "shaderPackListing:filterTerrain",
         water: "shaderPackListing:filterWater",
         models: "shaderPackListing:filterModels",
@@ -134,89 +134,89 @@ export const modules = {
         strict: "shaderPackListing:filterAllGames"
       };
 
-    function TN(NN, nN) {
-      return NN.withFeatures.includes(nN) ? "with" : NN.withoutFeatures.includes(nN) ? "without" : null
+    function Qs(ss, ws) {
+      return ss.withFeatures.includes(ws) ? "with" : ss.withoutFeatures.includes(ws) ? "without" : null
     }
 
-    function hN(NN) {
-      return null === NN ? "with" : "with" === NN ? "without" : null
+    function Ms(ss) {
+      return null === ss ? "with" : "with" === ss ? "without" : null
     }
 
-    function RN(NN) {
-      return "with" === NN ? "only" : null === NN ? "include" : void 0
+    function ls(ss) {
+      return "with" === ss ? "only" : null === ss ? "include" : void 0
     }
 
-    function XN(NN, nN) {
-      const eN = TN(NN, nN),
-        tN = NN => NN.filter((NN => NN !== nN));
+    function Cs(ss, ws) {
+      const Gs = Qs(ss, ws),
+        us = ss => ss.filter((ss => ss !== ws));
       return {
-        withFeatures: null === eN ? [...NN.withFeatures, nN] : tN(NN.withFeatures),
-        withoutFeatures: "with" === eN ? [...NN.withoutFeatures, nN] : tN(NN.withoutFeatures)
+        withFeatures: null === Gs ? [...ss.withFeatures, ws] : us(ss.withFeatures),
+        withoutFeatures: "with" === Gs ? [...ss.withoutFeatures, ws] : us(ss.withoutFeatures)
       }
     }
-    const YN = "section",
-      gN = "sort",
-      JN = "filters",
-      iN = "q",
-      wN = "banned",
-      ZN = "popular",
-      bN = "strict";
+    const ms = "section",
+      gs = "sort",
+      rs = "filters",
+      Ds = "q",
+      ys = "banned",
+      Fs = "popular",
+      zs = "strict";
 
-    function GN(NN) {
-      var nN, eN, ON;
-      const uN = NN.get(YN),
-        KN = (null !== (nN = NN.get(JN)) && void 0 !== nN ? nN : bN).split(","),
-        HN = NN.get(wN);
+    function Os(ss) {
+      var ws, Gs, ns;
+      const Es = ss.get(ms),
+        Ks = (null !== (ws = ss.get(rs)) && void 0 !== ws ? ws : zs).split(","),
+        bs = ss.get(ys);
       return {
-        section: "favourites" === uN || "mine" === uN ? uN : "explore",
-        sort: null !== (eN = tN.z.find((nN => nN === NN.get(gN)))) && void 0 !== eN ? eN : ZN,
-        withFeatures: BN.filter((NN => KN.includes(NN) && !KN.includes(`-${NN}`))),
-        withoutFeatures: BN.filter((NN => KN.includes(`-${NN}`))),
-        searchQuery: (null === (ON = NN.get(iN)) || void 0 === ON ? void 0 : ON.slice(0, tN.L)) || null,
-        pageNumber: (0, VN.d)(NN.get(VN.b)),
-        banned: "only" === HN ? "with" : "include" === HN ? null : "without"
+        section: "favourites" === Es || "mine" === Es ? Es : "explore",
+        sort: null !== (Gs = us.y.find((ws => ws === ss.get(gs)))) && void 0 !== Gs ? Gs : Fs,
+        withFeatures: qs.filter((ss => Ks.includes(ss) && !Ks.includes(`-${ss}`))),
+        withoutFeatures: qs.filter((ss => Ks.includes(`-${ss}`))),
+        searchQuery: (null === (ns = ss.get(Ds)) || void 0 === ns ? void 0 : ns.slice(0, us.J)) || null,
+        pageNumber: (0, cs.g)(ss.get(cs.c)),
+        banned: "only" === bs ? "with" : "include" === bs ? null : "without"
       }
     }
 
-    function sN(NN, nN) {
-      var eN;
-      const tN = CN(nN);
-      (0, VN.g)(NN, YN, "explore" === nN.section ? null : nN.section), (0, VN.g)(NN, gN, nN.sort === ZN ? null : nN.sort), (0, VN.g)(NN, JN, tN === bN ? null : tN), (0, VN.g)(NN, iN, nN.searchQuery), (0, VN.g)(NN, wN, null !== (eN = RN(nN.banned)) && void 0 !== eN ? eN : null), (0, VN.h)(NN, nN.pageNumber)
+    function Is(ss, ws) {
+      var Gs;
+      const us = Ts(ws);
+      (0, cs.h)(ss, ms, "explore" === ws.section ? null : ws.section), (0, cs.h)(ss, gs, ws.sort === Fs ? null : ws.sort), (0, cs.h)(ss, rs, us === zs ? null : us), (0, cs.h)(ss, Ds, ws.searchQuery), (0, cs.h)(ss, ys, null !== (Gs = ls(ws.banned)) && void 0 !== Gs ? Gs : null), (0, cs.i)(ss, ws.pageNumber)
     }
 
-    function cN(NN) {
-      const nN = new URLSearchParams;
-      return sN(nN, {
+    function es(ss) {
+      const ws = new URLSearchParams;
+      return Is(ws, {
         section: "explore",
-        sort: ZN,
-        withFeatures: "strict" === NN ? [NN] : [NN, "strict"],
+        sort: Fs,
+        withFeatures: "strict" === ss ? [ss] : [ss, "strict"],
         withoutFeatures: [],
         searchQuery: null,
         pageNumber: 1,
         banned: "without"
-      }), `${uN}?${nN.toString()}`
+      }), `${Es}?${ws.toString()}`
     }
 
-    function oN(NN) {
-      return CN(NN) === bN
+    function Bs(ss) {
+      return Ts(ss) === zs
     }
 
-    function yN(NN) {
-      return null !== NN.searchQuery || "with" === NN.banned || CN(NN) !== bN
+    function Hs(ss) {
+      return null !== ss.searchQuery || "with" === ss.banned || Ts(ss) !== zs
     }
 
-    function CN(NN) {
-      return BN.flatMap((nN => {
-        const eN = TN(NN, nN);
-        return "with" === eN ? [nN] : "without" === eN ? [`-${nN}`] : []
+    function Ts(ss) {
+      return qs.flatMap((ws => {
+        const Gs = Qs(ss, ws);
+        return "with" === Gs ? [ws] : "without" === Gs ? [`-${ws}`] : []
       })).join(",")
     }
-    const MN = {
+    const hs = {
         popular: "shaderPackListing:sortPopular",
         updated: "shaderPackListing:sortUpdated",
         newest: "shaderPackListing:sortNewest"
       },
-      DN = {
+      Ss = {
         forest: "shaderPackListing:viewForest",
         desert: "shaderPackListing:viewDesert",
         water: "shaderPackListing:viewWater",
@@ -224,95 +224,95 @@ export const modules = {
         cave: "shaderPackListing:viewCave"
       };
 
-    function pN(NN) {
-      return Math.round(100 * Math.max(0, 1 - 1 / NN))
+    function ts(ss) {
+      return Math.round(100 * Math.max(0, 1 - 1 / ss))
     }
 
-    function vN(NN, nN, eN, ON) {
-      const VN = [];
-      NN.isBanned && VN.push({
+    function Rs(ss, ws, Gs, ns) {
+      const cs = [];
+      ss.isBanned && cs.push({
         tone: "warning",
-        text: ON("shaderPackListing:ownerBanned"),
+        text: ns("shaderPackListing:ownerBanned"),
         detail: null
       });
       const {
-        pending: uN
-      } = NN;
-      if (null === NN.brokenError || uN && !uN.error || VN.push({
+        pending: Es
+      } = ss;
+      if (null === ss.brokenError || Es && !Es.error || cs.push({
           tone: "warning",
-          text: ON("shaderPackListing:ownerBroken"),
-          detail: NN.brokenError
-        }), null !== uN && void 0 !== uN && uN.error) VN.push({
+          text: ns("shaderPackListing:ownerBroken"),
+          detail: ss.brokenError
+        }), null !== Es && void 0 !== Es && Es.error) cs.push({
         tone: "warning",
-        text: ON(nN ? "shaderPackListing:ownerUpdateFailed" : "shaderPackListing:ownerFirstFailed"),
-        detail: (0, tN.l)(uN.error) ? null : uN.error
+        text: ns(ws ? "shaderPackListing:ownerUpdateFailed" : "shaderPackListing:ownerFirstFailed"),
+        detail: (0, us.m)(Es.error) ? null : Es.error
       });
-      else if (uN) {
-        const NN = null === uN.renderNotBefore ? 0 : uN.renderNotBefore - eN,
-          tN = String(Math.ceil(NN / 6e4)),
-          KN = ON(nN ? NN > 0 ? "shaderPackListing:ownerUpdateWaiting" : "shaderPackListing:ownerUpdateSoon" : NN > 0 ? "shaderPackListing:ownerFirstWaiting" : "shaderPackListing:ownerFirstSoon", {
-            minutes: tN
+      else if (Es) {
+        const ss = null === Es.renderNotBefore ? 0 : Es.renderNotBefore - Gs,
+          us = String(Math.ceil(ss / 6e4)),
+          Ks = ns(ws ? ss > 0 ? "shaderPackListing:ownerUpdateWaiting" : "shaderPackListing:ownerUpdateSoon" : ss > 0 ? "shaderPackListing:ownerFirstWaiting" : "shaderPackListing:ownerFirstSoon", {
+            minutes: us
           });
-        VN.push({
+        cs.push({
           tone: "info",
-          text: KN,
+          text: Ks,
           detail: null
         })
       }
-      return NN.listed || VN.push({
+      return ss.listed || cs.push({
         tone: "info",
-        text: ON("shaderPackListing:ownerUnlisted"),
+        text: ns("shaderPackListing:ownerUnlisted"),
         detail: null
-      }), VN
+      }), cs
     }
 
-    function IN(NN) {
-      return Math.max(1, Math.round(NN / 1024))
+    function Ws(ss) {
+      return Math.max(1, Math.round(ss / 1024))
     }
 
-    function SN(NN, nN, eN) {
-      return NN instanceof ON.e && NN.errorMessageForUser ? NN.errorMessageForUser : nN(eN)
+    function Vs(ss, ws, Gs) {
+      return ss instanceof ns.c && ss.errorMessageForUser ? ss.errorMessageForUser : ws(Gs)
     }
   },
-  9073: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => VN
+  8835: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => cs
     });
-    var tN = eN(77),
-      ON = eN(40);
+    var us = Gs(67),
+      ns = Gs(41);
 
-    function VN(NN, nN) {
-      var eN;
-      const [VN, uN] = (0, tN.useState)(null !== (eN = ON.h.getItem(NN)) && void 0 !== eN ? eN : nN);
-      return [VN, nN => {
-        ON.h.setItem(NN, nN), uN(nN)
+    function cs(ss, ws) {
+      var Gs;
+      const [cs, Es] = (0, us.useState)(null !== (Gs = ns.f.getItem(ss)) && void 0 !== Gs ? Gs : ws);
+      return [cs, ws => {
+        ns.f.setItem(ss, ws), Es(ws)
       }]
     }
   },
-  9051: (NN, nN, eN) => {
-    eN.d(nN, {
-      A: () => KN,
-      C: () => uN,
-      F: () => tN,
-      H: () => dN,
-      L: () => fN,
-      M: () => gN,
-      O: () => rN,
-      P: () => FN,
-      b: () => jN,
-      d: () => hN,
-      f: () => TN,
-      j: () => LN,
-      l: () => YN,
-      p: () => BN,
-      t: () => iN,
-      v: () => HN,
-      w: () => ON,
-      y: () => JN,
-      z: () => VN
+  8819: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      A: () => Ks,
+      D: () => Es,
+      E: () => us,
+      G: () => Ps,
+      J: () => Zs,
+      K: () => gs,
+      M: () => Us,
+      Q: () => os,
+      e: () => ks,
+      g: () => Ms,
+      i: () => Qs,
+      l: () => xs,
+      m: () => ms,
+      p: () => qs,
+      r: () => Ds,
+      s: () => bs,
+      u: () => ns,
+      v: () => rs,
+      y: () => cs
     });
-    const tN = ["forest", "desert", "water", "night", "cave"];
-    const ON = {
+    const us = ["forest", "desert", "water", "night", "cave"];
+    const ns = {
         full: {
           width: 3840,
           height: 2160
@@ -326,59 +326,59 @@ export const modules = {
           height: 360
         }
       },
-      VN = ["popular", "updated", "newest"],
-      uN = 3,
-      KN = 32,
-      HN = 300;
+      cs = ["popular", "updated", "newest"],
+      Es = 3,
+      Ks = 32,
+      bs = 300;
 
-    function FN(NN, nN) {
-      return NN.slice(0, nN).replace(/[\uD800-\uDBFF]$/, "")
+    function os(ss, ws) {
+      return ss.slice(0, ws).replace(/[\uD800-\uDBFF]$/, "")
     }
-    const fN = 64,
-      rN = 512,
-      dN = 18e5;
+    const Zs = 64,
+      Us = 512,
+      Ps = 18e5;
 
-    function LN(NN) {
-      const nN = NN,
-        eN = null === nN || void 0 === nN ? void 0 : nN.files;
-      return "number" === typeof(null === nN || void 0 === nN ? void 0 : nN.apiVersion) && "string" === typeof nN.name && (null === nN.author || "string" === typeof nN.author) && (void 0 === nN.keepCircleShadows || "boolean" === typeof nN.keepCircleShadows) && "object" === typeof eN && null !== eN && Object.values(eN).every((NN => "string" === typeof NN))
+    function xs(ss) {
+      const ws = ss,
+        Gs = null === ws || void 0 === ws ? void 0 : ws.files;
+      return "number" === typeof(null === ws || void 0 === ws ? void 0 : ws.apiVersion) && "string" === typeof ws.name && (null === ws.author || "string" === typeof ws.author) && (void 0 === ws.keepCircleShadows || "boolean" === typeof ws.keepCircleShadows) && "object" === typeof Gs && null !== Gs && Object.values(Gs).every((ss => "string" === typeof ss))
     }
 
-    function BN(NN, nN) {
+    function qs(ss, ws) {
       return {
-        apiVersion: nN.apiVersion,
-        name: NN.name,
-        author: NN.ownerName,
-        description: NN.description || null,
-        keepCircleShadows: !0 === nN.keepCircleShadows
+        apiVersion: ws.apiVersion,
+        name: ss.name,
+        author: ss.ownerName,
+        description: ss.description || null,
+        keepCircleShadows: !0 === ws.keepCircleShadows
       }
     }
-    const jN = "Bloxdhub",
-      TN = "https://bloxdhub.com/shaders";
+    const ks = "Bloxdhub",
+      Qs = "https://bloxdhub.com/shaders";
 
-    function hN(NN) {
-      return `https://bloxdhub.com/workshop/${encodeURIComponent(NN)}`
+    function Ms(ss) {
+      return `https://bloxdhub.com/workshop/${encodeURIComponent(ss)}`
     }
-    const RN = "Screenshot generation failed.",
-      XN = "Its screenshots couldn't be generated:";
+    const ls = "Screenshot generation failed.",
+      Cs = "Its screenshots couldn't be generated:";
 
-    function YN(NN) {
-      var nN;
-      return NN === RN || null !== (nN = null === NN || void 0 === NN ? void 0 : NN.startsWith(XN)) && void 0 !== nN && nN
-    }
-
-    function gN(NN, nN) {
-      return `shaderPacks/${NN}/${nN}.json`
+    function ms(ss) {
+      var ws;
+      return ss === ls || null !== (ws = null === ss || void 0 === ss ? void 0 : ss.startsWith(Cs)) && void 0 !== ws && ws
     }
 
-    function JN(NN, nN, eN, tN) {
-      return null === nN.renderId ? iN(NN, nN.baselineVersion, eN, tN) : `${NN}/${function(NN,nN,eN,tN){return`shaderPacks/${NN}/${nN}/${eN}-${tN}.webp`}(nN.packId,nN.renderId,eN,tN)}`
+    function gs(ss, ws) {
+      return `shaderPacks/${ss}/${ws}.json`
     }
 
-    function iN(NN, nN, eN, tN) {
-      return `${NN}/${function(NN,nN,eN){return`shaderPacks/baseline/${NN}/${nN}-${eN}.webp`}(nN,eN,tN)}`
+    function rs(ss, ws, Gs, us) {
+      return null === ws.renderId ? Ds(ss, ws.baselineVersion, Gs, us) : `${ss}/${function(ss,ws,Gs,us){return`shaderPacks/${ss}/${ws}/${Gs}-${us}.webp`}(ws.packId,ws.renderId,Gs,us)}`
+    }
+
+    function Ds(ss, ws, Gs, us) {
+      return `${ss}/${function(ss,ws,Gs){return`shaderPacks/baseline/${ss}/${ws}-${Gs}.webp`}(ws,Gs,us)}`
     }
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

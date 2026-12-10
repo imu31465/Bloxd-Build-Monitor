@@ -1,111 +1,111 @@
 export const id = 280;
 export const ids = [280];
 export const modules = {
-  39918: (NN, nN, eN) => {
-    eN.d(nN, {
-      b: () => KN,
-      e: () => uN
+  39778: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => Ks,
+      e: () => Es
     });
-    var tN = eN(5759);
-    let ON = null,
-      VN = null;
+    var us = Gs(5632);
+    let ns = null,
+      cs = null;
 
-    function uN() {
-      return VN ??= eN.e(276).then((() => eN(39711))).then((NN => {
+    function Es() {
+      return cs ??= Gs.e(276).then((() => Gs(39573))).then((ss => {
         let {
-          ITEM_SPRITES: nN,
-          ITEM_SPRITES_WITHOUT_FILE: eN,
-          ITEM_FILES_WITHOUT_SPRITE: VN
-        } = NN;
-        ON = function(NN, nN, eN) {
-          const ON = new Set,
-            VN = (0, tN.A)(nN);
-          let uN = 0;
-          for (const [tN, KN] of NN.entries()) tN === VN[uN] ? uN++ : ON.add(KN);
-          if ("" !== eN)
-            for (const KN of eN.split(tN.w)) ON.add(KN);
-          return ON
-        }(nN.split(tN.w), eN, VN)
-      }), (NN => {
-        throw VN = null, NN
-      })), VN
+          ITEM_SPRITES: ws,
+          ITEM_SPRITES_WITHOUT_FILE: Gs,
+          ITEM_FILES_WITHOUT_SPRITE: cs
+        } = ss;
+        ns = function(ss, ws, Gs) {
+          const ns = new Set,
+            cs = (0, us.y)(ws);
+          let Es = 0;
+          for (const [us, Ks] of ss.entries()) us === cs[Es] ? Es++ : ns.add(Ks);
+          if ("" !== Gs)
+            for (const Ks of Gs.split(us.t)) ns.add(Ks);
+          return ns
+        }(ws.split(us.t), Gs, cs)
+      }), (ss => {
+        throw cs = null, ss
+      })), cs
     }
 
-    function KN(NN) {
-      var nN, eN;
-      return null !== (nN = null === (eN = ON) || void 0 === eN ? void 0 : eN.has(NN)) && void 0 !== nN && nN
+    function Ks(ss) {
+      var ws, Gs;
+      return null !== (ws = null === (Gs = ns) || void 0 === Gs ? void 0 : Gs.has(ss)) && void 0 !== ws && ws
     }
   },
-  39777: (NN, nN, eN) => {
-    function tN(NN, nN, eN) {
-      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(NN, nN).getContext("2d", eN);
-      const tN = document.createElement("canvas");
-      return tN.width = NN, tN.height = nN, tN.getContext("2d", eN)
+  39644: (ss, ws, Gs) => {
+    function us(ss, ws, Gs) {
+      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(ss, ws).getContext("2d", Gs);
+      const us = document.createElement("canvas");
+      return us.width = ss, us.height = ws, us.getContext("2d", Gs)
     }
 
-    function ON(NN, nN) {
-      return NN.getContext("2d", nN)
+    function ns(ss, ws) {
+      return ss.getContext("2d", ws)
     }
-    eN.d(nN, {
-      b: () => ON,
-      c: () => tN
+    Gs.d(ws, {
+      e: () => ns,
+      i: () => us
     })
   },
-  39802: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => JN,
-      d: () => GN,
-      g: () => sN,
-      k: () => cN
+  39681: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => rs,
+      f: () => Os,
+      i: () => Is,
+      j: () => es
     });
-    var tN = eN(39808),
-      ON = eN(9409),
-      VN = eN(9500),
-      uN = eN(39813),
-      KN = eN(39821),
-      HN = eN(39828),
-      FN = eN(9821),
-      fN = eN(9946),
-      rN = eN(39834),
-      dN = eN(10173),
-      LN = eN(9259),
-      BN = eN(10466),
-      jN = eN(39836),
-      TN = eN(39845),
-      hN = eN(10498),
-      RN = eN(39854),
-      XN = eN(39863),
-      YN = eN(448);
-    const gN = {
-        redTeam: VN.f,
-        blueTeam: TN.h,
-        greenTeam: XN.f,
-        yellowTeam: hN.f,
-        cyanTeam: HN.f,
-        whiteTeam: LN.faPlus,
-        pinkTeam: fN.e,
-        grayTeam: rN.h,
-        blackTeam: jN.f,
-        orangeTeam: RN.d,
-        lilacTeam: uN.h,
-        purpleTeam: dN.f,
-        magentaTeam: KN.h,
-        brownTeam: tN.g,
-        limeTeam: ON.faBolt,
-        lightGrayTeam: FN.g,
-        lightBlueTeam: BN.d
+    var us = Gs(39683),
+      ns = Gs(9173),
+      cs = Gs(9266),
+      Es = Gs(39690),
+      Ks = Gs(39694),
+      bs = Gs(39700),
+      os = Gs(9616),
+      Zs = Gs(9744),
+      Us = Gs(39706),
+      Ps = Gs(9967),
+      xs = Gs(9030),
+      qs = Gs(10224),
+      ks = Gs(39710),
+      Qs = Gs(39712),
+      Ms = Gs(10241),
+      ls = Gs(39716),
+      Cs = Gs(39720),
+      ms = Gs(418);
+    const gs = {
+        redTeam: cs.g,
+        blueTeam: Qs.g,
+        greenTeam: Cs.i,
+        yellowTeam: Ms.d,
+        cyanTeam: bs.e,
+        whiteTeam: xs.faPlus,
+        pinkTeam: Zs.d,
+        grayTeam: Us.f,
+        blackTeam: ks.c,
+        orangeTeam: ls.h,
+        lilacTeam: Es.e,
+        purpleTeam: Ps.g,
+        magentaTeam: Ks.e,
+        brownTeam: us.h,
+        limeTeam: ns.faBolt,
+        lightGrayTeam: os.e,
+        lightBlueTeam: qs.i
       },
-      JN = Object.fromEntries(Object.values(gN).map((NN => [iN(NN), NN])));
+      rs = Object.fromEntries(Object.values(gs).map((ss => [Ds(ss), ss])));
 
-    function iN(NN) {
-      return `team-${NN.iconName}`
+    function Ds(ss) {
+      return `team-${ss.iconName}`
     }
-    const wN = new Map;
-    for (const [oN, yN] of Object.entries(gN)) {
-      const NN = iN(yN),
-        nN = YN.S[oN];
-      nN && wN.set(nN.toLowerCase(), {
-        icon: NN,
+    const ys = new Map;
+    for (const [Bs, Hs] of Object.entries(gs)) {
+      const ss = Ds(Hs),
+        ws = ms.L[Bs];
+      ws && ys.set(ws.toLowerCase(), {
+        icon: ss,
         mainRGB: "transparent",
         chatTag: [],
         nameTag: {
@@ -115,118 +115,118 @@ export const modules = {
         visible: !0
       })
     }
-    let ZN = !1;
-    const bN = new Set;
+    let Fs = !1;
+    const zs = new Set;
 
-    function GN(NN) {
-      if (NN !== ZN) {
-        ZN = NN;
-        for (const NN of bN) NN()
+    function Os(ss) {
+      if (ss !== Fs) {
+        Fs = ss;
+        for (const ss of zs) ss()
       }
     }
 
-    function sN(NN) {
-      var nN;
-      return "string" === typeof NN && ZN && null !== (nN = wN.get(NN.toLowerCase())) && void 0 !== nN ? nN : null
+    function Is(ss) {
+      var ws;
+      return "string" === typeof ss && Fs && null !== (ws = ys.get(ss.toLowerCase())) && void 0 !== ws ? ws : null
     }
 
-    function cN(NN) {
-      return bN.add(NN), () => {
-        bN.delete(NN)
+    function es(ss) {
+      return zs.add(ss), () => {
+        zs.delete(ss)
       }
     }
   },
-  39795: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => ON,
-      f: () => uN
+  39667: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => ns,
+      f: () => Es
     });
-    var tN = eN(10596);
+    var us = Gs(10334);
 
-    function ON(NN) {
-      const [nN, eN, , , tN] = NN.icon;
+    function ns(ss) {
+      const [ws, Gs, , , us] = ss.icon;
       return {
-        width: nN,
-        height: eN,
-        path: "string" === typeof tN ? tN : tN.join(" ")
+        width: ws,
+        height: Gs,
+        path: "string" === typeof us ? us : us.join(" ")
       }
     }
-    const VN = new Map([
-      ["trophy", ON(tN.i)]
+    const cs = new Map([
+      ["trophy", ns(us.d)]
     ]);
 
-    function uN(NN) {
-      var nN;
-      return null !== (nN = VN.get(NN)) && void 0 !== nN ? nN : null
+    function Es(ss) {
+      var ws;
+      return null !== (ws = cs.get(ss)) && void 0 !== ws ? ws : null
     }
   },
-  39889: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => fN,
-      h: () => HN,
-      j: () => KN,
-      m: () => FN
+  39744: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => Zs,
+      g: () => bs,
+      k: () => Ks,
+      l: () => os
     });
-    var tN = eN(2442);
-    let ON = null,
-      VN = 0;
-    const uN = new Set;
+    var us = Gs(2319);
+    let ns = null,
+      cs = 0;
+    const Es = new Set;
 
-    function KN() {
-      return ON
+    function Ks() {
+      return ns
     }
 
-    function HN() {
-      return VN
+    function bs() {
+      return cs
     }
 
-    function FN(NN) {
-      ON = NN, VN++, (0, tN.e)();
-      for (const nN of uN) nN()
+    function os(ss) {
+      ns = ss, cs++, (0, us.e)();
+      for (const ws of Es) ws()
     }
 
-    function fN(NN) {
-      uN.add(NN)
+    function Zs(ss) {
+      Es.add(ss)
     }
   },
-  39911: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => uN,
-      g: () => KN
+  39771: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => Es,
+      c: () => Ks
     });
-    var tN = eN(39918);
-    let ON = null,
-      VN = null;
+    var us = Gs(39778);
+    let ns = null,
+      cs = null;
 
-    function uN() {
-      return ON ??= eN.e(83).then((() => eN(45918))).catch((NN => {
-        throw ON = null, NN
-      })), ON
+    function Es() {
+      return ns ??= Gs.e(83).then((() => Gs(45640))).catch((ss => {
+        throw ns = null, ss
+      })), ns
     }
 
-    function KN() {
-      return VN ??= Promise.all([uN(), (0, tN.e)()]).then((NN => {
-        let [nN] = NN;
-        return nN
-      }), (NN => {
-        throw VN = null, NN
-      })), VN
+    function Ks() {
+      return cs ??= Promise.all([Es(), (0, us.e)()]).then((ss => {
+        let [ws] = ss;
+        return ws
+      }), (ss => {
+        throw cs = null, ss
+      })), cs
     }
   },
-  39799: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => gN
+  39672: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => gs
     });
-    var tN = eN(6430),
-      ON = eN(1496),
-      VN = eN(728),
-      uN = eN(2514),
-      KN = eN(39802),
-      HN = eN(39788);
-    const FN = 10,
-      fN = 3,
-      rN = 3,
-      dN = [{
+    var us = Gs(6278),
+      ns = Gs(1454),
+      cs = Gs(674),
+      Es = Gs(2375),
+      Ks = Gs(39681),
+      bs = Gs(39658);
+    const os = 10,
+      Zs = 3,
+      Us = 3,
+      Ps = [{
         healthFraction: .25,
         colour: "#ff0000"
       }, {
@@ -236,194 +236,194 @@ export const modules = {
         healthFraction: 1,
         colour: "#00ff00"
       }],
-      LN = 64,
-      BN = 69;
+      xs = 64,
+      qs = 69;
 
-    function jN(NN) {
-      return "object" !== typeof NN || null === NN || Array.isArray(NN) ? void 0 : NN
+    function ks(ss) {
+      return "object" !== typeof ss || null === ss || Array.isArray(ss) ? void 0 : ss
     }
-    const TN = new Set(tN.b);
+    const Qs = new Set(us.e);
 
-    function hN(NN, nN) {
-      return "string" === typeof NN ? (0, HN.s)(NN, nN) : nN
-    }
-
-    function RN(NN) {
-      return hN(NN.width, fN)
+    function Ms(ss, ws) {
+      return "string" === typeof ss ? (0, bs.o)(ss, ws) : ws
     }
 
-    function XN(NN, nN) {
-      var eN;
-      const tN = null !== (eN = NN.applyTo) && void 0 !== eN ? eN : "both";
-      return "both" === tN || tN === nN
+    function ls(ss) {
+      return Ms(ss.width, Zs)
     }
 
-    function YN(NN) {
-      const nN = RN(NN);
-      return "glow" === NN.style ? nN * rN : Math.ceil(nN / 2) + 1
+    function Cs(ss, ws) {
+      var Gs;
+      const us = null !== (Gs = ss.applyTo) && void 0 !== Gs ? Gs : "both";
+      return "both" === us || us === ws
     }
 
-    function gN(NN, nN, eN) {
-      var tN, fN;
-      const gN = null !== (tN = jN(NN.info)) && void 0 !== tN ? tN : {},
-        JN = "string" === typeof NN.name ? NN.name : "",
-        iN = gN.subtitle;
-      if (Array.isArray(gN.content) && 0 === gN.content.length && !(Array.isArray(iN) && iN.length > 0)) return null;
-      const wN = "number" === typeof NN.hideNameSeed ? NN.hideNameSeed : null,
-        ZN = "" === JN || !0 === NN.mesh ? JN : (0, ON.b)(JN, !eN.canSeeRealPlayerNames, wN);
-      if (!ZN && !gN.content) return null;
-      const bN = "string" === typeof NN.colour ? NN.colour : "default",
-        GN = Object.hasOwn(VN.x, bN) ? VN.x[bN] : void 0,
-        sN = gN.content ? (0, HN.h)(gN.content, HN.c.DEFAULT_FONT_SIZE, eN, GN) : [{
+    function ms(ss) {
+      const ws = ls(ss);
+      return "glow" === ss.style ? ws * Us : Math.ceil(ws / 2) + 1
+    }
+
+    function gs(ss, ws, Gs) {
+      var us, Zs;
+      const gs = null !== (us = ks(ss.info)) && void 0 !== us ? us : {},
+        rs = "string" === typeof ss.name ? ss.name : "",
+        Ds = gs.subtitle;
+      if (Array.isArray(gs.content) && 0 === gs.content.length && !(Array.isArray(Ds) && Ds.length > 0)) return null;
+      const ys = "number" === typeof ss.hideNameSeed ? ss.hideNameSeed : null,
+        Fs = "" === rs || !0 === ss.mesh ? rs : (0, ns.c)(rs, !Gs.canSeeRealPlayerNames, ys);
+      if (!Fs && !gs.content) return null;
+      const zs = "string" === typeof ss.colour ? ss.colour : "default",
+        Os = Object.hasOwn(cs.y, zs) ? cs.y[zs] : void 0,
+        Is = gs.content ? (0, bs.g)(gs.content, bs.c.DEFAULT_FONT_SIZE, Gs, Os) : [{
           kind: "text",
-          text: ZN,
-          size: HN.c.DEFAULT_FONT_SIZE,
-          colour: GN
+          text: Fs,
+          size: bs.c.DEFAULT_FONT_SIZE,
+          colour: Os
         }],
-        cN = [],
-        oN = "boolean" === typeof NN.player ? NN.player : Array.isArray(NN.ranks),
-        yN = oN ? (0, KN.g)(gN.backgroundColor) : null;
-      yN && cN.push({
+        es = [],
+        Bs = "boolean" === typeof ss.player ? ss.player : Array.isArray(ss.ranks),
+        Hs = Bs ? (0, Ks.i)(gs.backgroundColor) : null;
+      Hs && es.push({
         kind: "rank",
-        rank: yN
+        rank: Hs
       });
-      for (const ON of Array.isArray(NN.ranks) ? NN.ranks : []) {
-        const NN = (0, HN.w)(ON);
-        null !== NN && void 0 !== NN && NN.nameTag && NN.visible && cN.push({
+      for (const ns of Array.isArray(ss.ranks) ? ss.ranks : []) {
+        const ss = (0, bs.p)(ns);
+        null !== ss && void 0 !== ss && ss.nameTag && ss.visible && es.push({
           kind: "rank",
-          rank: NN
+          rank: ss
         })
       }
-      cN.push(...sN);
-      const CN = oN && "" !== JN ? eN.socialBadge(JN) : null;
-      null !== CN && cN.push({
+      es.push(...Is);
+      const Ts = Bs && "" !== rs ? Gs.socialBadge(rs) : null;
+      null !== Ts && es.push({
         kind: "rank",
-        rank: uN.j[CN]
-      }), "number" === typeof NN.Uu && cN.push({
+        rank: Es.j[Ts]
+      }), "number" === typeof ss.YE && es.push({
         kind: "text",
-        text: ` ${NN.Uu}m`,
-        size: HN.c.DEFAULT_FONT_SIZE,
+        text: ` ${ss.YE}m`,
+        size: bs.c.DEFAULT_FONT_SIZE,
         colour: "#cef3ff"
       });
-      const MN = iN ? (0, HN.h)(iN, HN.c.DEFAULT_SUBTITLE_FONT_SIZE, eN) : null,
-        DN = "string" === typeof gN.backgroundColor ? gN.backgroundColor : "#22283b",
-        pN = "string" === typeof gN.subtitleBackgroundColor ? gN.subtitleBackgroundColor : "#1a1e2d",
-        vN = jN(gN.healthbar),
-        IN = jN(gN.border),
-        SN = Array.isArray(NN.effects) ? NN.effects.filter((NN => "string" === typeof NN && TN.has(NN))) : [],
-        kN = "number" === typeof NN.health ? Math.max(0, Math.min(1, NN.health)) : null,
-        UN = (0, HN.f)(cN, nN, eN),
-        QN = (0, HN.f)(null !== MN && void 0 !== MN ? MN : [], nN, eN),
-        lN = {
-          width: HN.c.EFFECT_ICON_SIZE * SN.length,
-          height: SN.length > 0 ? HN.c.EFFECT_ICON_SIZE : 0
+      const hs = Ds ? (0, bs.g)(Ds, bs.c.DEFAULT_SUBTITLE_FONT_SIZE, Gs) : null,
+        Ss = "string" === typeof gs.backgroundColor ? gs.backgroundColor : "#22283b",
+        ts = "string" === typeof gs.subtitleBackgroundColor ? gs.subtitleBackgroundColor : "#1a1e2d",
+        Rs = ks(gs.healthbar),
+        Ws = ks(gs.border),
+        Vs = Array.isArray(ss.effects) ? ss.effects.filter((ss => "string" === typeof ss && Qs.has(ss))) : [],
+        Ls = "number" === typeof ss.health ? Math.max(0, Math.min(1, ss.health)) : null,
+        ps = (0, bs.e)(es, ws, Gs),
+        vs = (0, bs.e)(null !== hs && void 0 !== hs ? hs : [], ws, Gs),
+        Ys = {
+          width: bs.c.EFFECT_ICON_SIZE * Vs.length,
+          height: Vs.length > 0 ? bs.c.EFFECT_ICON_SIZE : 0
         },
-        xN = IN && XN(IN, "nametag") ? YN(IN) : 0,
-        aN = hN(null === vN || void 0 === vN ? void 0 : vN.height, FN),
-        PN = IN && XN(IN, "healthbar") ? YN(IN) : 0,
-        EN = "never" === (null !== (fN = null === vN || void 0 === vN ? void 0 : vN.display) && void 0 !== fN ? fN : "onDamage") ? 0 : aN + PN,
-        mN = Math.max(lN.height, xN),
-        WN = Math.max(HN.c.VERTICAL_PADDING, EN, xN);
-      let zN = Math.max(UN.width, QN.width, lN.width);
-      if (IN) {
-        const NN = YN(IN) + HN.c.HORIZONTAL_PADDING / 2;
-        zN = Math.max(zN, Math.max(UN.width, QN.width) + HN.c.HORIZONTAL_PADDING + 2 * NN)
+        as = Ws && Cs(Ws, "nametag") ? ms(Ws) : 0,
+        fs = Ms(null === Rs || void 0 === Rs ? void 0 : Rs.height, os),
+        Ns = Ws && Cs(Ws, "healthbar") ? ms(Ws) : 0,
+        Xs = "never" === (null !== (Zs = null === Rs || void 0 === Rs ? void 0 : Rs.display) && void 0 !== Zs ? Zs : "onDamage") ? 0 : fs + Ns,
+        As = Math.max(Ys.height, as),
+        ds = Math.max(bs.c.VERTICAL_PADDING, Xs, as);
+      let is = Math.max(ps.width, vs.width, Ys.width);
+      if (Ws) {
+        const ss = ms(Ws) + bs.c.HORIZONTAL_PADDING / 2;
+        is = Math.max(is, Math.max(ps.width, vs.width) + bs.c.HORIZONTAL_PADDING + 2 * ss)
       }
-      const qN = UN.height + QN.height + mN + WN,
-        AN = UN.width + HN.c.HORIZONTAL_PADDING,
-        Nn = QN.width + HN.c.HORIZONTAL_PADDING,
-        nn = Math.max(AN, Nn),
-        en = (zN - nn) / 2,
-        tn = Math.max(lN.height, xN);
+      const sw = ps.height + vs.height + As + ds,
+        ww = ps.width + bs.c.HORIZONTAL_PADDING,
+        Gw = vs.width + bs.c.HORIZONTAL_PADDING,
+        uw = Math.max(ww, Gw),
+        nw = (is - uw) / 2,
+        Ew = Math.max(Ys.height, as);
       return {
-        width: zN,
-        height: qN,
-        draw: NN => {
-          const nN = [];
-          if (NN.fillStyle = DN, NN.fillRect(en, tn, nn, UN.height), (0, HN.p)(cN, (zN - AN) / 2 + HN.c.HORIZONTAL_PADDING / 2, tn, UN.height, NN, eN, nN), MN) {
-            const tN = tn + UN.height;
-            NN.fillStyle = pN, NN.fillRect(en, tN, nn, QN.height), (0, HN.p)(MN, (zN - Nn) / 2 + HN.c.HORIZONTAL_PADDING / 2, tN, QN.height, NN, eN, nN)
+        width: is,
+        height: sw,
+        draw: ss => {
+          const ws = [];
+          if (ss.fillStyle = Ss, ss.fillRect(nw, Ew, uw, ps.height), (0, bs.n)(es, (is - ww) / 2 + bs.c.HORIZONTAL_PADDING / 2, Ew, ps.height, ss, Gs, ws), hs) {
+            const us = Ew + ps.height;
+            ss.fillStyle = ts, ss.fillRect(nw, us, uw, vs.height), (0, bs.n)(hs, (is - Gw) / 2 + bs.c.HORIZONTAL_PADDING / 2, us, vs.height, ss, Gs, ws)
           }
-          let tN = null;
-          if (null !== kN) {
-            const nN = qN - aN - PN;
-            null !== vN && void 0 !== vN && vN.backgroundColour && (NN.fillStyle = vN.backgroundColour, NN.fillRect(en, nN, nn, aN)), NN.fillStyle = function(NN, nN) {
-              const eN = null === NN || void 0 === NN ? void 0 : NN.foregroundColour;
-              if ("string" === typeof eN) return eN;
-              const tN = [...Array.isArray(eN) && eN.length > 0 ? eN : dN].sort(((NN, nN) => NN.healthFraction - nN.healthFraction)),
-                ON = tN.find((NN => nN <= NN.healthFraction));
-              return (null !== ON && void 0 !== ON ? ON : tN[tN.length - 1]).colour
-            }(vN, kN), NN.fillRect(en, nN, Math.round(nn * kN), aN), tN = {
-              x: en,
-              y: nN,
-              width: nn,
-              height: aN
+          let us = null;
+          if (null !== Ls) {
+            const ws = sw - fs - Ns;
+            null !== Rs && void 0 !== Rs && Rs.backgroundColour && (ss.fillStyle = Rs.backgroundColour, ss.fillRect(nw, ws, uw, fs)), ss.fillStyle = function(ss, ws) {
+              const Gs = null === ss || void 0 === ss ? void 0 : ss.foregroundColour;
+              if ("string" === typeof Gs) return Gs;
+              const us = [...Array.isArray(Gs) && Gs.length > 0 ? Gs : Ps].sort(((ss, ws) => ss.healthFraction - ws.healthFraction)),
+                ns = us.find((ss => ws <= ss.healthFraction));
+              return (null !== ns && void 0 !== ns ? ns : us[us.length - 1]).colour
+            }(Rs, Ls), ss.fillRect(nw, ws, Math.round(uw * Ls), fs), us = {
+              x: nw,
+              y: ws,
+              width: uw,
+              height: fs
             }
           }
-          if (IN) {
-            const nN = [];
-            XN(IN, "nametag") && nN.push({
-              x: en,
-              y: tn,
-              width: nn,
-              height: UN.height + (MN ? QN.height : 0)
-            }), tN && XN(IN, "healthbar") && nN.push(tN), nN.length > 0 && function(NN, nN, eN) {
-              const tN = RN(nN),
-                ON = tN / 2,
-                VN = NN => NN.width > 0 && NN.height > 0,
-                uN = eN.map((NN => ({
-                  x: NN.x + ON,
-                  y: NN.y + ON,
-                  width: NN.width - tN,
-                  height: NN.height - tN
-                }))).filter(VN);
-              if (0 === uN.length) return;
-              const KN = nN => {
-                const eN = nN.filter(VN);
-                if (0 !== eN.length) {
-                  NN.beginPath();
-                  for (const nN of eN) NN.rect(nN.x, nN.y, nN.width, nN.height);
-                  NN.stroke()
+          if (Ws) {
+            const ws = [];
+            Cs(Ws, "nametag") && ws.push({
+              x: nw,
+              y: Ew,
+              width: uw,
+              height: ps.height + (hs ? vs.height : 0)
+            }), us && Cs(Ws, "healthbar") && ws.push(us), ws.length > 0 && function(ss, ws, Gs) {
+              const us = ls(ws),
+                ns = us / 2,
+                cs = ss => ss.width > 0 && ss.height > 0,
+                Es = Gs.map((ss => ({
+                  x: ss.x + ns,
+                  y: ss.y + ns,
+                  width: ss.width - us,
+                  height: ss.height - us
+                }))).filter(cs);
+              if (0 === Es.length) return;
+              const Ks = ws => {
+                const Gs = ws.filter(cs);
+                if (0 !== Gs.length) {
+                  ss.beginPath();
+                  for (const ws of Gs) ss.rect(ws.x, ws.y, ws.width, ws.height);
+                  ss.stroke()
                 }
               };
-              if (NN.save(), NN.strokeStyle = nN.colour, NN.lineWidth = tN, NN.lineJoin = "round", "glow" === nN.style) NN.shadowColor = nN.colour, NN.shadowBlur = tN * rN, KN(uN), KN(uN);
-              else if ("double" === nN.style) {
-                KN(uN);
-                const NN = tN + 2;
-                KN(uN.map((nN => ({
-                  x: nN.x + NN,
-                  y: nN.y + NN,
-                  width: nN.width - 2 * NN,
-                  height: nN.height - 2 * NN
+              if (ss.save(), ss.strokeStyle = ws.colour, ss.lineWidth = us, ss.lineJoin = "round", "glow" === ws.style) ss.shadowColor = ws.colour, ss.shadowBlur = us * Us, Ks(Es), Ks(Es);
+              else if ("double" === ws.style) {
+                Ks(Es);
+                const ss = us + 2;
+                Ks(Es.map((ws => ({
+                  x: ws.x + ss,
+                  y: ws.y + ss,
+                  width: ws.width - 2 * ss,
+                  height: ws.height - 2 * ss
                 }))))
-              } else KN(uN);
-              NN.restore()
-            }(NN, IN, nN)
-          }(0, HN.j)(nN, NN);
-          for (let ON = 0; ON < SN.length; ON++) {
-            const nN = eN.effectImage(SN[ON]);
-            nN && (NN.imageSmoothingEnabled = !1, NN.drawImage(nN, 5 + BN * ON, 5, LN, LN))
+              } else Ks(Es);
+              ss.restore()
+            }(ss, Ws, ws)
+          }(0, bs.i)(ws, ss);
+          for (let ns = 0; ns < Vs.length; ns++) {
+            const ws = Gs.effectImage(Vs[ns]);
+            ws && (ss.imageSmoothingEnabled = !1, ss.drawImage(ws, 5 + qs * ns, 5, xs, xs))
           }
         }
       }
     }
   },
-  39788: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => KN,
-      f: () => YN,
-      h: () => jN,
-      j: () => iN,
-      m: () => JN,
-      p: () => gN,
-      s: () => rN,
-      w: () => LN
+  39658: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => Ks,
+      e: () => ms,
+      g: () => ks,
+      i: () => Ds,
+      m: () => rs,
+      n: () => gs,
+      o: () => Us,
+      p: () => xs
     });
-    var tN = eN(728),
-      ON = eN(435),
-      VN = eN(2598),
-      uN = eN(39795);
-    const KN = {
+    var us = Gs(674),
+      ns = Gs(405),
+      cs = Gs(2473),
+      Es = Gs(39667);
+    const Ks = {
         DEFAULT_FONT_SIZE: 47,
         DEFAULT_SUBTITLE_FONT_SIZE: 30,
         HORIZONTAL_PADDING: 30,
@@ -432,533 +432,533 @@ export const modules = {
         LINE_SPACING: 8,
         EFFECT_ICON_SIZE: 70
       },
-      HN = 41;
+      bs = 41;
 
-    function FN(NN) {
-      return `bolder ${NN}px 'Jetbrains Mono'`
+    function os(ss) {
+      return `bolder ${ss}px 'Jetbrains Mono'`
     }
 
-    function fN(NN) {
-      return "object" === typeof NN && null !== NN
+    function Zs(ss) {
+      return "object" === typeof ss && null !== ss
     }
 
-    function rN(NN, nN) {
-      const eN = "number" === typeof NN ? NN : "string" === typeof NN ? Number(NN.replace("px", "")) : NaN;
-      return Number.isFinite(eN) && eN > 0 ? eN : nN
+    function Us(ss, ws) {
+      const Gs = "number" === typeof ss ? ss : "string" === typeof ss ? Number(ss.replace("px", "")) : NaN;
+      return Number.isFinite(Gs) && Gs > 0 ? Gs : ws
     }
 
-    function dN(NN) {
-      return fN(NN) ? NN : void 0
+    function Ps(ss) {
+      return Zs(ss) ? ss : void 0
     }
 
-    function LN(NN) {
-      const nN = "number" === typeof NN ? tN.y[NN] : NN;
-      return "string" === typeof nN && Object.hasOwn(tN.i, nN) ? tN.i[nN] : void 0
+    function xs(ss) {
+      const ws = "number" === typeof ss ? us.B[ss] : ss;
+      return "string" === typeof ws && Object.hasOwn(us.i, ws) ? us.i[ws] : void 0
     }
 
-    function BN(NN, nN) {
-      return "string" === typeof NN ? NN : fN(NN) ? "string" === typeof NN.translationKey ? nN.translate(NN.translationKey, NN.params).map((NN => "string" === typeof NN ? NN : NN.icon)).join("") : "string" === typeof NN.entityName ? nN.shownPlayerName(NN.entityName) : "" : void 0 === NN || null === NN ? "" : String(NN)
+    function qs(ss, ws) {
+      return "string" === typeof ss ? ss : Zs(ss) ? "string" === typeof ss.translationKey ? ws.translate(ss.translationKey, ss.params).map((ss => "string" === typeof ss ? ss : ss.icon)).join("") : "string" === typeof ss.entityName ? ws.shownPlayerName(ss.entityName) : "" : void 0 === ss || null === ss ? "" : String(ss)
     }
 
-    function jN(NN, nN, eN, tN) {
-      if (!Array.isArray(NN)) return [];
-      const VN = [];
-      for (const FN of NN) {
-        var uN, HN;
-        if (fN(FN) && "chatTag" in FN) {
-          VN.push({
+    function ks(ss, ws, Gs, us) {
+      if (!Array.isArray(ss)) return [];
+      const cs = [];
+      for (const os of ss) {
+        var Es, bs;
+        if (Zs(os) && "chatTag" in os) {
+          cs.push({
             kind: "rank",
-            rank: FN
+            rank: os
           });
           continue
         }
-        if (fN(FN) && "icon" in FN && !("mainRGB" in FN)) {
-          const NN = dN(FN.style);
-          VN.push({
+        if (Zs(os) && "icon" in os && !("mainRGB" in os)) {
+          const ss = Ps(os.style);
+          cs.push({
             kind: "icon",
-            icon: String(FN.icon),
-            size: rN(null === NN || void 0 === NN ? void 0 : NN.fontSize, KN.DEFAULT_FONT_SIZE),
-            colour: (0, ON.ac)(NN)
+            icon: String(os.icon),
+            size: Us(null === ss || void 0 === ss ? void 0 : ss.fontSize, Ks.DEFAULT_FONT_SIZE),
+            colour: (0, ns.$b)(ss)
           });
           continue
         }
-        if (fN(FN) && (0, ON.Cb)(FN)) {
-          VN.push({
+        if (Zs(os) && (0, ns.xb)(os)) {
+          cs.push({
             kind: "text",
             text: "",
-            size: nN,
-            colour: tN
+            size: ws,
+            colour: us
           });
           continue
         }
-        let NN, LN;
-        fN(FN) && (0, ON.Bb)(FN) ? (NN = eN.keyBindingText(String(FN.action)), LN = dN(FN.style)) : fN(FN) && "str" in FN ? (NN = FN.str, LN = dN(FN.style)) : NN = FN;
-        const jN = rN(null === (uN = LN) || void 0 === uN ? void 0 : uN.fontSize, nN),
-          TN = null !== (HN = (0, ON.ac)(LN)) && void 0 !== HN ? HN : tN;
-        if (fN(NN) && "string" === typeof NN.translationKey) {
-          const nN = eN.translate(NN.translationKey, NN.params);
-          if (nN.some((NN => "string" !== typeof NN))) {
-            for (const NN of nN) VN.push("string" === typeof NN ? {
+        let ss, xs;
+        Zs(os) && (0, ns.vb)(os) ? (ss = Gs.keyBindingText(String(os.action)), xs = Ps(os.style)) : Zs(os) && "str" in os ? (ss = os.str, xs = Ps(os.style)) : ss = os;
+        const ks = Us(null === (Es = xs) || void 0 === Es ? void 0 : Es.fontSize, ws),
+          Qs = null !== (bs = (0, ns.$b)(xs)) && void 0 !== bs ? bs : us;
+        if (Zs(ss) && "string" === typeof ss.translationKey) {
+          const ws = Gs.translate(ss.translationKey, ss.params);
+          if (ws.some((ss => "string" !== typeof ss))) {
+            for (const ss of ws) cs.push("string" === typeof ss ? {
               kind: "text",
-              text: NN,
-              size: jN,
-              colour: TN
+              text: ss,
+              size: ks,
+              colour: Qs
             } : {
               kind: "icon",
-              icon: NN.icon,
-              size: jN
+              icon: ss.icon,
+              size: ks
             });
             continue
           }
         }
-        VN.push({
+        cs.push({
           kind: "text",
-          text: BN(NN, eN),
-          size: jN,
-          colour: TN
+          text: qs(ss, Gs),
+          size: ks,
+          colour: Qs
         })
       }
-      return VN
+      return cs
     }
 
-    function TN(NN) {
-      return void 0 !== NN && "rank" !== NN.kind
+    function Qs(ss) {
+      return void 0 !== ss && "rank" !== ss.kind
     }
 
-    function hN(NN, nN) {
-      const eN = TN(NN),
-        tN = TN(nN);
-      return void 0 === NN && !tN || !eN && void 0 === nN ? 0 : eN !== tN ? .5 * KN.HORIZONTAL_PADDING : 0
+    function Ms(ss, ws) {
+      const Gs = Qs(ss),
+        us = Qs(ws);
+      return void 0 === ss && !us || !Gs && void 0 === ws ? 0 : Gs !== us ? .5 * Ks.HORIZONTAL_PADDING : 0
     }
 
-    function RN(NN) {
-      return "rank" === NN.kind ? KN.DEFAULT_FONT_SIZE : NN.size
+    function ls(ss) {
+      return "rank" === ss.kind ? Ks.DEFAULT_FONT_SIZE : ss.size
     }
 
-    function XN(NN, nN, eN) {
-      return "icon" === NN.kind ? NN.size : "rank" === NN.kind ? NN.rank.icon === tN.q ? VN.d + KN.HORIZONTAL_PADDING : function(NN, nN) {
-        const eN = nN.rankIcon(NN.rank.icon);
-        return eN ? HN * (eN.width / eN.height) : HN
-      }(NN, eN) + KN.HORIZONTAL_PADDING : (eN.glyphsShown(NN.text), nN.font = FN(NN.size), nN.measureText(NN.text).width)
+    function Cs(ss, ws, Gs) {
+      return "icon" === ss.kind ? ss.size : "rank" === ss.kind ? ss.rank.icon === us.o ? cs.d + Ks.HORIZONTAL_PADDING : function(ss, ws) {
+        const Gs = ws.rankIcon(ss.rank.icon);
+        return Gs ? bs * (Gs.width / Gs.height) : bs
+      }(ss, Gs) + Ks.HORIZONTAL_PADDING : (Gs.glyphsShown(ss.text), ws.font = os(ss.size), ws.measureText(ss.text).width)
     }
 
-    function YN(NN, nN, eN) {
-      if (0 === NN.length) return {
+    function ms(ss, ws, Gs) {
+      if (0 === ss.length) return {
         width: 0,
         height: 0,
         sizes: []
       };
-      let tN = 0;
-      for (const uN of NN) tN = Math.max(tN, RN(uN));
-      const ON = [];
-      let VN = hN(void 0, NN[0]);
-      for (let uN = 0; uN < NN.length; uN++) {
-        const tN = VN;
-        VN += XN(NN[uN], nN, eN), VN += hN(NN[uN], NN[uN + 1]), ON.push({
-          x: tN,
-          width: VN - tN
+      let us = 0;
+      for (const Es of ss) us = Math.max(us, ls(Es));
+      const ns = [];
+      let cs = Ms(void 0, ss[0]);
+      for (let Es = 0; Es < ss.length; Es++) {
+        const us = cs;
+        cs += Cs(ss[Es], ws, Gs), cs += Ms(ss[Es], ss[Es + 1]), ns.push({
+          x: us,
+          width: cs - us
         })
       }
       return {
-        width: VN,
-        height: tN + KN.VERTICAL_PADDING,
-        sizes: ON
+        width: cs,
+        height: us + Ks.VERTICAL_PADDING,
+        sizes: ns
       }
     }
 
-    function gN(NN, nN, eN, tN, ON, VN, uN) {
-      nN += hN(void 0, NN[0]);
-      for (let KN = 0; KN < NN.length; KN++) {
-        const HN = JN(NN[KN], nN, eN, tN, ON, VN, uN);
-        nN += 0 === HN ? 0 : HN + hN(NN[KN], NN[KN + 1])
+    function gs(ss, ws, Gs, us, ns, cs, Es) {
+      ws += Ms(void 0, ss[0]);
+      for (let Ks = 0; Ks < ss.length; Ks++) {
+        const bs = rs(ss[Ks], ws, Gs, us, ns, cs, Es);
+        ws += 0 === bs ? 0 : bs + Ms(ss[Ks], ss[Ks + 1])
       }
     }
 
-    function JN(NN, nN, eN, ON, fN, rN, dN, LN) {
-      var BN;
-      if ("icon" === NN.kind) {
-        const tN = (0, uN.f)(NN.icon);
-        var jN;
-        if (tN) return function(NN, nN, eN, tN, ON, VN) {
-          const uN = tN / Math.max(NN.width, NN.height);
-          wN(VN, new Path2D(NN.path), nN + (tN - NN.width * uN) / 2, eN + (tN - NN.height * uN) / 2, uN, ON, "black")
-        }(tN, nN, eN + KN.VERTICAL_PADDING / 2, NN.size, null !== (jN = NN.colour) && void 0 !== jN ? jN : "white", fN), NN.size;
-        const ON = rN.iconImage(NN.icon);
-        return ON && dN.push({
-          image: ON,
-          x: nN,
-          y: eN + KN.VERTICAL_PADDING / 2,
-          size: NN.size
-        }), NN.size
+    function rs(ss, ws, Gs, ns, Zs, Us, Ps, xs) {
+      var qs;
+      if ("icon" === ss.kind) {
+        const us = (0, Es.f)(ss.icon);
+        var ks;
+        if (us) return function(ss, ws, Gs, us, ns, cs) {
+          const Es = us / Math.max(ss.width, ss.height);
+          ys(cs, new Path2D(ss.path), ws + (us - ss.width * Es) / 2, Gs + (us - ss.height * Es) / 2, Es, ns, "black")
+        }(us, ws, Gs + Ks.VERTICAL_PADDING / 2, ss.size, null !== (ks = ss.colour) && void 0 !== ks ? ks : "white", Zs), ss.size;
+        const ns = Us.iconImage(ss.icon);
+        return ns && Ps.push({
+          image: ns,
+          x: ws,
+          y: Gs + Ks.VERTICAL_PADDING / 2,
+          size: ss.size
+        }), ss.size
       }
-      if ("rank" === NN.kind) {
-        const uN = null !== LN && void 0 !== LN ? LN : XN(NN, fN, rN);
-        return function(NN, nN, eN, ON, uN, KN, FN) {
-          var fN, rN;
+      if ("rank" === ss.kind) {
+        const Es = null !== xs && void 0 !== xs ? xs : Cs(ss, Zs, Us);
+        return function(ss, ws, Gs, ns, Es, Ks, os) {
+          var Zs, Us;
           const {
-            rank: dN
-          } = NN;
-          if (dN.icon === tN.q) return void(0, VN.k)(KN, nN, eN, ON, uN, ((NN, nN, eN, tN, ON, VN) => {
-            wN(KN, NN, nN, eN, tN, ON, VN)
+            rank: Ps
+          } = ss;
+          if (Ps.icon === us.o) return void(0, cs.j)(Ks, ws, Gs, ns, Es, ((ss, ws, Gs, us, ns, cs) => {
+            ys(Ks, ss, ws, Gs, us, ns, cs)
           }));
-          KN.fillStyle = dN.mainRGB, KN.fillRect(nN, eN, ON, uN);
-          const LN = FN.rankIcon(dN.icon);
-          if (!LN) return;
-          const BN = HN / LN.height,
-            jN = nN + (ON - LN.width * BN) / 2,
-            TN = eN + (uN - HN) / 2;
-          wN(KN, new Path2D(LN.path), jN, TN, BN, (null === (fN = dN.nameTag) || void 0 === fN ? void 0 : fN.iconRGB) || "white", (null === (rN = dN.nameTag) || void 0 === rN ? void 0 : rN.iconShadowRGB) || "black")
-        }(NN, nN, eN, uN, ON, fN, rN), uN
+          Ks.fillStyle = Ps.mainRGB, Ks.fillRect(ws, Gs, ns, Es);
+          const xs = os.rankIcon(Ps.icon);
+          if (!xs) return;
+          const qs = bs / xs.height,
+            ks = ws + (ns - xs.width * qs) / 2,
+            Qs = Gs + (Es - bs) / 2;
+          ys(Ks, new Path2D(xs.path), ks, Qs, qs, (null === (Zs = Ps.nameTag) || void 0 === Zs ? void 0 : Zs.iconRGB) || "white", (null === (Us = Ps.nameTag) || void 0 === Us ? void 0 : Us.iconShadowRGB) || "black")
+        }(ss, ws, Gs, Es, ns, Zs, Us), Es
       }
-      if (0 === NN.text.length) return 0;
-      const TN = FN(NN.size);
-      fN.font = TN;
-      const hN = null !== LN && void 0 !== LN ? LN : fN.measureText(NN.text).width;
-      return function(NN, nN, eN, tN, ON, VN) {
-        const uN = KN.TEXT_SHADOW_WIDTH;
-        VN.font = tN, VN.fillStyle = "black";
-        for (const KN of [-1, 1])
-          for (const tN of [-1, 1]) VN.fillText(NN, nN + uN * KN, eN + uN * tN);
-        VN.fillStyle = ON, VN.fillText(NN, nN, eN)
-      }(NN.text, nN, eN + ON - KN.VERTICAL_PADDING + 5, TN, null !== (BN = NN.colour) && void 0 !== BN ? BN : "white", fN), hN
+      if (0 === ss.text.length) return 0;
+      const Qs = os(ss.size);
+      Zs.font = Qs;
+      const Ms = null !== xs && void 0 !== xs ? xs : Zs.measureText(ss.text).width;
+      return function(ss, ws, Gs, us, ns, cs) {
+        const Es = Ks.TEXT_SHADOW_WIDTH;
+        cs.font = us, cs.fillStyle = "black";
+        for (const Ks of [-1, 1])
+          for (const us of [-1, 1]) cs.fillText(ss, ws + Es * Ks, Gs + Es * us);
+        cs.fillStyle = ns, cs.fillText(ss, ws, Gs)
+      }(ss.text, ws, Gs + ns - Ks.VERTICAL_PADDING + 5, Qs, null !== (qs = ss.colour) && void 0 !== qs ? qs : "white", Zs), Ms
     }
 
-    function iN(NN, nN) {
+    function Ds(ss, ws) {
       for (const {
-          image: eN,
-          x: tN,
-          y: ON,
-          size: VN
+          image: Gs,
+          x: us,
+          y: ns,
+          size: cs
         }
-        of NN) nN.imageSmoothingEnabled = !1, nN.drawImage(eN, tN, ON, VN, VN)
+        of ss) ws.imageSmoothingEnabled = !1, ws.drawImage(Gs, us, ns, cs, cs)
     }
 
-    function wN(NN, nN, eN, tN, ON, VN, uN) {
-      const HN = KN.TEXT_SHADOW_WIDTH;
-      for (const KN of [-1, 1])
-        for (const VN of [-1, 1]) ZN(NN, nN, eN + HN * KN, tN + HN * VN, ON, uN);
-      ZN(NN, nN, eN, tN, ON, VN)
+    function ys(ss, ws, Gs, us, ns, cs, Es) {
+      const bs = Ks.TEXT_SHADOW_WIDTH;
+      for (const Ks of [-1, 1])
+        for (const cs of [-1, 1]) Fs(ss, ws, Gs + bs * Ks, us + bs * cs, ns, Es);
+      Fs(ss, ws, Gs, us, ns, cs)
     }
 
-    function ZN(NN, nN, eN, tN, ON, VN) {
-      NN.save(), NN.translate(eN, tN), NN.scale(ON, ON), NN.fillStyle = VN, NN.fill(nN), NN.restore()
+    function Fs(ss, ws, Gs, us, ns, cs) {
+      ss.save(), ss.translate(Gs, us), ss.scale(ns, ns), ss.fillStyle = cs, ss.fill(ws), ss.restore()
     }
   },
-  39880: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => nn,
-      i: () => Kn,
-      j: () => WN,
-      m: () => qN,
-      p: () => AN,
-      q: () => Nn,
-      r: () => fn,
-      t: () => zN,
-      v: () => EN
+  39735: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => uw,
+      h: () => bw,
+      l: () => ds,
+      n: () => sw,
+      p: () => ww,
+      q: () => Gw,
+      u: () => Uw,
+      w: () => is,
+      A: () => Xs
     });
-    var tN = eN(6430),
-      ON = eN(6452),
-      VN = eN(37438),
-      uN = eN(5750),
-      KN = eN(5746),
-      HN = eN(1721),
-      FN = eN(39777),
-      fN = eN(125),
-      rN = eN(1492),
-      dN = eN(39802),
-      LN = eN(39889),
-      BN = eN(448),
-      jN = eN(39894);
-    const TN = "Jetbrains Mono",
-      hN = "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2190-2193,U+2212,U+2215,U+2248,U+26A1,U+2713,U+FEFF,U+FFFD",
-      RN = "U+0100-0130,U+0132-0151,U+0154-017F,U+018F-0190,U+0192,U+019B,U+01A0-01A1,U+01AF-01B0,U+01CD-01CE,U+01D0,U+01D2,U+01D4,U+01D6,U+01D8,U+01DA,U+01DC,U+01E6-01E7,U+01EA-01EB,U+01F4-01F5,U+01FC-01FF,U+0218-021B,U+0232-0233,U+0237,U+0259,U+02B9-02BA,U+02C7,U+02C9,U+02D8-02D9,U+02DB,U+02DD,U+02F3,U+02F7,U+0300-0303,U+0306-0307,U+0309-030C,U+030F,U+0312,U+031B,U+0323,U+0325-0328,U+0336-0338,U+0374-0375,U+037E,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03CF,U+03D5-03D7,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0493,U+049A-049B,U+04A2-04A3,U+04AE-04B1,U+04B6-04B7,U+04BA-04BB,U+04D8-04D9,U+04DC-04DF,U+04E4-04E9,U+04F4-04F5,U+0AEA,U+1E80-1E85,U+1E9E,U+1EA0-1EF9,U+2070,U+2074-207A,U+207C,U+2080-2089,U+20AB,U+20AE,U+20B4,U+20BD,U+20BF,U+2102,U+210D,U+2113,U+2115-2116,U+2119-211A,U+211D,U+2124,U+212E,U+2140,U+218A-218B,U+2194-2199,U+219D-219E,U+21A0,U+21A2-21A3,U+21A5-21A7,U+21A9-21AA,U+21AD,U+21BE,U+21C9,U+21D0-21D4,U+21DB,U+21DE-21DF,U+21E5,U+21E7-21E8,U+21EA,U+2200-220C,U+220E-2211,U+2213,U+2218-221A,U+221E,U+2223-2225,U+2227-222B,U+2234-2239,U+223C,U+223E,U+2243,U+2245,U+2247,U+2249,U+224B,U+224D,U+2254,U+2257,U+225F-2265,U+226A-2273,U+227A-227C,U+2282-2289,U+228E-2299,U+229B-22A5,U+22B4,U+22B8,U+22BB-22BD,U+22C2-22C4,U+22C6,U+22C8-22CA,U+22CE,U+22D0,U+22E2,U+22EE-22F1,U+2302-2305,U+2308-230B,U+2318,U+231C-231F,U+2324-2326,U+2328,U+232B,U+2336-237A,U+2389-238B,U+2395,U+239B-23AD,U+23CE,U+23FB-23FE,U+2400-2421,U+2423-2424,U+2500-25A1,U+25AA-25AB,U+25B2-25CC,U+25CE-25CF,U+25D4-25D5,U+25E6-25EB,U+25EF,U+25F6,U+266D,U+266F,U+2687,U+26A0,U+2715,U+2717,U+2736,U+276E-2771,U+2794,U+279C-279E,U+27C5-27C6,U+27DC,U+27E6-27EB,U+27F5-27F7,U+2916,U+294A,U+2987-2988,U+2A00,U+2A05-2A06,U+2B58,U+E0A0-E0A2,U+E0B0-E0B3,U+FE62,U+FF5B,U+FF5D,U+16910,U+1D538-1D539,U+1D53B-1D53E,U+1D540-1D544,U+1D546,U+1D54A-1D550,U+1D552-1D56B";
+    var us = Gs(6278),
+      ns = Gs(6302),
+      cs = Gs(37345),
+      Es = Gs(5624),
+      Ks = Gs(5616),
+      bs = Gs(1667),
+      os = Gs(39644),
+      Zs = Gs(100),
+      Us = Gs(1449),
+      Ps = Gs(39681),
+      xs = Gs(39744),
+      qs = Gs(418),
+      ks = Gs(39748);
+    const Qs = "Jetbrains Mono",
+      Ms = "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2190-2193,U+2212,U+2215,U+2248,U+26A1,U+2713,U+FEFF,U+FFFD",
+      ls = "U+0100-0130,U+0132-0151,U+0154-017F,U+018F-0190,U+0192,U+019B,U+01A0-01A1,U+01AF-01B0,U+01CD-01CE,U+01D0,U+01D2,U+01D4,U+01D6,U+01D8,U+01DA,U+01DC,U+01E6-01E7,U+01EA-01EB,U+01F4-01F5,U+01FC-01FF,U+0218-021B,U+0232-0233,U+0237,U+0259,U+02B9-02BA,U+02C7,U+02C9,U+02D8-02D9,U+02DB,U+02DD,U+02F3,U+02F7,U+0300-0303,U+0306-0307,U+0309-030C,U+030F,U+0312,U+031B,U+0323,U+0325-0328,U+0336-0338,U+0374-0375,U+037E,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03CF,U+03D5-03D7,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0493,U+049A-049B,U+04A2-04A3,U+04AE-04B1,U+04B6-04B7,U+04BA-04BB,U+04D8-04D9,U+04DC-04DF,U+04E4-04E9,U+04F4-04F5,U+0AEA,U+1E80-1E85,U+1E9E,U+1EA0-1EF9,U+2070,U+2074-207A,U+207C,U+2080-2089,U+20AB,U+20AE,U+20B4,U+20BD,U+20BF,U+2102,U+210D,U+2113,U+2115-2116,U+2119-211A,U+211D,U+2124,U+212E,U+2140,U+218A-218B,U+2194-2199,U+219D-219E,U+21A0,U+21A2-21A3,U+21A5-21A7,U+21A9-21AA,U+21AD,U+21BE,U+21C9,U+21D0-21D4,U+21DB,U+21DE-21DF,U+21E5,U+21E7-21E8,U+21EA,U+2200-220C,U+220E-2211,U+2213,U+2218-221A,U+221E,U+2223-2225,U+2227-222B,U+2234-2239,U+223C,U+223E,U+2243,U+2245,U+2247,U+2249,U+224B,U+224D,U+2254,U+2257,U+225F-2265,U+226A-2273,U+227A-227C,U+2282-2289,U+228E-2299,U+229B-22A5,U+22B4,U+22B8,U+22BB-22BD,U+22C2-22C4,U+22C6,U+22C8-22CA,U+22CE,U+22D0,U+22E2,U+22EE-22F1,U+2302-2305,U+2308-230B,U+2318,U+231C-231F,U+2324-2326,U+2328,U+232B,U+2336-237A,U+2389-238B,U+2395,U+239B-23AD,U+23CE,U+23FB-23FE,U+2400-2421,U+2423-2424,U+2500-25A1,U+25AA-25AB,U+25B2-25CC,U+25CE-25CF,U+25D4-25D5,U+25E6-25EB,U+25EF,U+25F6,U+266D,U+266F,U+2687,U+26A0,U+2715,U+2717,U+2736,U+276E-2771,U+2794,U+279C-279E,U+27C5-27C6,U+27DC,U+27E6-27EB,U+27F5-27F7,U+2916,U+294A,U+2987-2988,U+2A00,U+2A05-2A06,U+2B58,U+E0A0-E0A2,U+E0B0-E0B3,U+FE62,U+FF5B,U+FF5D,U+16910,U+1D538-1D539,U+1D53B-1D53E,U+1D540-1D544,U+1D546,U+1D54A-1D550,U+1D552-1D56B";
 
-    function XN(NN) {
-      return NN.split(",").map((NN => {
-        const [nN, eN = nN] = NN.slice(2).split("-");
-        return [parseInt(nN, 16), parseInt(eN, 16)]
+    function Cs(ss) {
+      return ss.split(",").map((ss => {
+        const [ws, Gs = ws] = ss.slice(2).split("-");
+        return [parseInt(ws, 16), parseInt(Gs, 16)]
       }))
     }
-    const YN = {
-        latin: XN(hN),
-        rest: XN(RN)
+    const ms = {
+        latin: Cs(Ms),
+        rest: Cs(ls)
       },
-      gN = new RegExp(`[${YN.rest.map((NN=>{let[nN,eN]=NN;return`\\u{${nN.toString(16)}}-\\u{${eN.toString(16)}}`})).join("")}]`, "u");
+      gs = new RegExp(`[${ms.rest.map((ss=>{let[ws,Gs]=ss;return`\\u{${ws.toString(16)}}-\\u{${Gs.toString(16)}}`})).join("")}]`, "u");
 
-    function JN(NN) {
-      return nN => {
-        console.warn(`[bloxd-wasm-client] the text font's ${NN} file did not load`, nN)
+    function rs(ss) {
+      return ws => {
+        console.warn(`[bloxd-wasm-client] the text font's ${ss} file did not load`, ws)
       }
     }
-    const iN = ["latin", "rest"];
-    const wN = new Set,
-      ZN = new Set;
-    let bN = !1;
-    var GN = eN(39911),
-      sN = eN(10905),
-      cN = eN(10268),
-      oN = eN(10477),
-      yN = eN(10623),
-      CN = eN(10750),
-      MN = eN(10773),
-      DN = eN(10785),
-      pN = eN(39795);
-    const vN = {
-        youtube: sN.h,
-        "person-military-pointing": cN.d,
-        sparkle: oN.e,
-        user: yN.f,
-        wifi: CN.faWifi,
-        wrench: MN.f,
-        zap: DN.g,
-        ...dN.c
+    const Ds = ["latin", "rest"];
+    const ys = new Set,
+      Fs = new Set;
+    let zs = !1;
+    var Os = Gs(39771),
+      Is = Gs(10654),
+      es = Gs(10062),
+      Bs = Gs(10230),
+      Hs = Gs(10362),
+      Ts = Gs(10496),
+      hs = Gs(10512),
+      Ss = Gs(10528),
+      ts = Gs(39667);
+    const Rs = {
+        youtube: Is.f,
+        "person-military-pointing": es.e,
+        sparkle: Bs.d,
+        user: Hs.g,
+        wifi: Ts.faWifi,
+        wrench: hs.e,
+        zap: Ss.c,
+        ...Ps.e
       },
-      IN = new Map(Object.entries(vN).map((NN => {
-        let [nN, eN] = NN;
-        return [nN, (0, pN.d)(eN)]
+      Ws = new Map(Object.entries(Rs).map((ss => {
+        let [ws, Gs] = ss;
+        return [ws, (0, ts.b)(Gs)]
       })));
-    let SN = !1;
-    const kN = new Set;
-    const UN = 397,
-      QN = 1,
-      lN = {
-        translate: NN => [NN],
-        keyBindingText: NN => NN,
+    let Vs = !1;
+    const Ls = new Set;
+    const ps = 397,
+      vs = 1,
+      Ys = {
+        translate: ss => [ss],
+        keyBindingText: ss => ss,
         socialBadge: () => null,
         hiddenNames: {},
         loadsFontRest: !1
       };
-    let xN = null,
-      aN = 0,
-      PN = "none";
+    let as = null,
+      fs = 0,
+      Ns = "none";
 
-    function EN() {
-      return aN
+    function Xs() {
+      return fs
     }
-    const mN = new Set;
+    const As = new Set;
 
-    function WN(NN) {
-      return mN.add(NN), () => {
-        mN.delete(NN)
+    function ds(ss) {
+      return As.add(ss), () => {
+        As.delete(ss)
       }
     }
 
-    function zN() {
-      aN++, !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0] ? (wN.clear(), ZN.clear(), bN = !1, PN = "all") : "none" === PN && (PN = "notBoards");
-      for (const NN of mN) NN()
-    }(0, dN.k)((() => {
-      zN(!1)
-    })), (0, HN.r)((() => {
+    function is() {
+      fs++, !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0] ? (ys.clear(), Fs.clear(), zs = !1, Ns = "all") : "none" === Ns && (Ns = "notBoards");
+      for (const ss of As) ss()
+    }(0, Ps.j)((() => {
+      is(!1)
+    })), (0, bs.s)((() => {
       (function() {
-        const NN = SN;
-        return SN = !1, NN
-      })() && zN(!1)
+        const ss = Vs;
+        return Vs = !1, ss
+      })() && is(!1)
     }));
-    const qN = new class {
-      constructor(NN) {
-        this.loaded = NN, this.latin = null, this.landed = new Set, this.rest = null, this.restWanted = !1
+    const sw = new class {
+      constructor(ss) {
+        this.loaded = ss, this.latin = null, this.landed = new Set, this.rest = null, this.restWanted = !1
       }
       load() {
         if (null === this.latin) {
-          this.latin = new FontFace(TN, `url(${(0,jN.f)()}) format("woff2")`, {
-            unicodeRange: hN
-          }).load().then((NN => {
-            document.fonts.add(NN), this.land("latin")
-          }), JN("Latin"));
-          const NN = new FontFace(TN, `url(${(0,jN.j)()}) format("woff2")`, {
-            unicodeRange: RN,
+          this.latin = new FontFace(Qs, `url(${(0,ks.f)()}) format("woff2")`, {
+            unicodeRange: Ms
+          }).load().then((ss => {
+            document.fonts.add(ss), this.land("latin")
+          }), rs("Latin"));
+          const ss = new FontFace(Qs, `url(${(0,ks.i)()}) format("woff2")`, {
+            unicodeRange: ls,
             display: "swap"
           });
-          document.fonts.add(NN), NN.loaded.then((() => {
+          document.fonts.add(ss), ss.loaded.then((() => {
             this.land("rest")
-          }), JN("rest")), this.rest = NN, this.restWanted && NN.load()
+          }), rs("rest")), this.rest = ss, this.restWanted && ss.load()
         }
         return this.latin
       }
-      land(NN) {
-        this.landed.add(NN), this.loaded(NN)
+      land(ss) {
+        this.landed.add(ss), this.loaded(ss)
       }
-      drawsWithout(NN, nN) {
-        return !this.landed.has(NN) && ("latin" === NN || gN.test(nN) || nN.includes("\\u"))
+      drawsWithout(ss, ws) {
+        return !this.landed.has(ss) && ("latin" === ss || gs.test(ws) || ws.includes("\\u"))
       }
       loadRest() {
-        var NN;
-        this.restWanted || (this.restWanted = !0, null === (NN = this.rest) || void 0 === NN || NN.load())
+        var ss;
+        this.restWanted || (this.restWanted = !0, null === (ss = this.rest) || void 0 === ss || ss.load())
       }
-      async untilLoadedFor(NN) {
-        await this.load(), this.loadFor(NN), await document.fonts.load(`16px '${TN}'`, NN).catch((nN => {
-          console.warn("[bloxd-wasm-client] the text font did not load for", NN, nN)
+      async untilLoadedFor(ss) {
+        await this.load(), this.loadFor(ss), await document.fonts.load(`16px '${Qs}'`, ss).catch((ws => {
+          console.warn("[bloxd-wasm-client] the text font did not load for", ss, ws)
         }))
       }
-      loadFor(NN) {
-        !this.restWanted && gN.test(NN) && this.loadRest()
+      loadFor(ss) {
+        !this.restWanted && gs.test(ss) && this.loadRest()
       }
-    }((NN => {
-      zN(function(NN) {
-        return wN.has(NN)
-      }(NN))
+    }((ss => {
+      is(function(ss) {
+        return ys.has(ss)
+      }(ss))
     }));
 
-    function AN(NN) {
-      Object.assign(lN, NN), lN.loadsFontRest && qN.loadRest(), zN(!1)
+    function ww(ss) {
+      Object.assign(Ys, ss), Ys.loadsFontRest && sw.loadRest(), is(!1)
     }
 
-    function Nn(NN) {
-      if (NN === xN) return;
-      const nN = xN;
-      xN = NN,
-        function(NN) {
-          if (bN) return !0;
-          const nN = NN.flatMap((NN => null === NN ? [] : [(0, BN.Tc)(NN)]));
-          for (const eN of ZN)
-            for (const NN of nN)
-              if (eN.includes(NN)) return !0;
+    function Gw(ss) {
+      if (ss === as) return;
+      const ws = as;
+      as = ss,
+        function(ss) {
+          if (zs) return !0;
+          const ws = ss.flatMap((ss => null === ss ? [] : [(0, qs.xc)(ss)]));
+          for (const Gs of Fs)
+            for (const ss of ws)
+              if (Gs.includes(ss)) return !0;
           return !1
-        }([nN, NN]) && zN()
+        }([ws, ss]) && is()
     }
 
-    function nn(NN) {
-      if ("none" === PN || null === NN) return;
-      NN(UN, "all" === PN ? 0 : QN, new Uint8Array(0)) && (PN = "none")
+    function uw(ss) {
+      if ("none" === Ns || null === ss) return;
+      ss(ps, "all" === Ns ? 0 : vs, new Uint8Array(0)) && (Ns = "none")
     }
-    const en = new Map,
-      tn = new Map;
+    const nw = new Map,
+      Ew = new Map;
 
-    function On(NN, nN, eN) {
-      var tN;
-      const ON = eN ? `${NN}#${eN.join(",")}` : NN,
-        VN = en.get(ON);
-      if (VN) return VN.image;
-      const uN = {
-        image: null !== (tN = tn.get(ON)) && void 0 !== tN ? tN : null
+    function Jw(ss, ws, Gs) {
+      var us;
+      const ns = Gs ? `${ss}#${Gs.join(",")}` : ss,
+        cs = nw.get(ns);
+      if (cs) return cs.image;
+      const Es = {
+        image: null !== (us = Ew.get(ns)) && void 0 !== us ? us : null
       };
-      return en.set(ON, uN), nN().then((async NN => {
-        if (null === NN) return null;
-        const nN = new Image;
-        nN.crossOrigin = "anonymous", nN.src = NN, await nN.decode();
-        const tN = await createImageBitmap(nN);
-        if (!eN) return tN;
+      return nw.set(ns, Es), ws().then((async ss => {
+        if (null === ss) return null;
+        const ws = new Image;
+        ws.crossOrigin = "anonymous", ws.src = ss, await ws.decode();
+        const us = await createImageBitmap(ws);
+        if (!Gs) return us;
         try {
-          return function(NN, nN) {
-            let [eN, tN, ON] = nN;
-            const VN = (0, FN.c)(NN.width, NN.height),
+          return function(ss, ws) {
+            let [Gs, us, ns] = ws;
+            const cs = (0, os.i)(ss.width, ss.height),
               {
-                canvas: uN
-              } = VN;
-            return VN.drawImage(NN, 0, 0), VN.globalCompositeOperation = "multiply", VN.fillStyle = `rgb(${eN}, ${tN}, ${ON})`, VN.fillRect(0, 0, uN.width, uN.height), VN.globalCompositeOperation = "destination-in", VN.drawImage(NN, 0, 0), uN
-          }(tN, eN)
+                canvas: Es
+              } = cs;
+            return cs.drawImage(ss, 0, 0), cs.globalCompositeOperation = "multiply", cs.fillStyle = `rgb(${Gs}, ${us}, ${ns})`, cs.fillRect(0, 0, Es.width, Es.height), cs.globalCompositeOperation = "destination-in", cs.drawImage(ss, 0, 0), Es
+          }(us, Gs)
         } finally {
-          tN.close()
+          us.close()
         }
-      })).then((NN => {
-        en.get(ON) === uN && tn.delete(ON), NN !== uN.image && (uN.image = NN, zN(!1))
-      }), (nN => {
-        console.warn(`[bloxd-wasm-client] text icon ${NN} did not load`, nN), en.get(ON) === uN && (en.delete(ON), tn.delete(ON), null !== uN.image && zN(!1))
-      })), uN.image
-    }(0, LN.e)((() => {
-      tn.clear();
-      for (const [NN, {
-          image: nN
-        }] of en) null !== nN && tn.set(NN, nN);
-      en.clear(), zN(!1)
+      })).then((ss => {
+        nw.get(ns) === Es && Ew.delete(ns), ss !== Es.image && (Es.image = ss, is(!1))
+      }), (ws => {
+        console.warn(`[bloxd-wasm-client] text icon ${ss} did not load`, ws), nw.get(ns) === Es && (nw.delete(ns), Ew.delete(ns), null !== Es.image && is(!1))
+      })), Es.image
+    }(0, xs.c)((() => {
+      Ew.clear();
+      for (const [ss, {
+          image: ws
+        }] of nw) null !== ws && Ew.set(ss, ws);
+      nw.clear(), is(!1)
     }));
-    const Vn = new Set(tN.b),
-      un = new Set(["CubeBlock", "SlabBlock", "StairsBlock"]);
+    const Kw = new Set(us.e),
+      jw = new Set(["CubeBlock", "SlabBlock", "StairsBlock"]);
 
-    function Kn() {
-      (0, GN.g)().catch((() => {}))
+    function bw() {
+      (0, Os.c)().catch((() => {}))
     }
 
-    function Hn(NN) {
-      return Vn.has(NN) ? On(`icon:${NN}`, (async () => {
-        var nN, eN;
-        return null !== (nN = null === (eN = (0, LN.j)()) || void 0 === eN ? void 0 : eN.textureUrl(NN)) && void 0 !== nN ? nN : (await (0, GN.e)()).ingameIconUrl(NN)
+    function ow(ss) {
+      return Kw.has(ss) ? Jw(`icon:${ss}`, (async () => {
+        var ws, Gs;
+        return null !== (ws = null === (Gs = (0, xs.k)()) || void 0 === Gs ? void 0 : Gs.textureUrl(ss)) && void 0 !== ws ? ws : (await (0, Os.b)()).ingameIconUrl(ss)
       })) : null
     }
-    let Fn = "unasked";
-    const fn = {
+    let Zw = "unasked";
+    const Uw = {
       get canSeeRealPlayerNames() {
-        return fN.featureFlags.canSeeRealPlayerNames
+        return Zs.featureFlags.canSeeRealPlayerNames
       },
       get canSeePlayerWrittenText() {
-        return fN.featureFlags.canSeePlayerWrittenText
+        return Zs.featureFlags.canSeePlayerWrittenText
       },
       get localPlayerDbId() {
-        return xN
+        return as
       },
-      shownPlayerName: NN => (0, rN.f)(NN, lN.hiddenNames),
-      translate: (NN, nN) => {
-        const eN = "object" === typeof nN && null !== nN ? nN : void 0;
-        return lN.translate(NN, (0, rN.h)(eN, lN.hiddenNames))
+      shownPlayerName: ss => (0, Us.g)(ss, Ys.hiddenNames),
+      translate: (ss, ws) => {
+        const Gs = "object" === typeof ws && null !== ws ? ws : void 0;
+        return Ys.translate(ss, (0, Us.k)(Gs, Ys.hiddenNames))
       },
-      keyBindingText: NN => lN.keyBindingText(NN),
-      socialBadge: NN => lN.socialBadge(NN, lN.hiddenNames),
-      iconImage: function(NN) {
-        if (Vn.has(NN)) return Hn(NN);
-        if ("unasked" === Fn && (Fn = "loading", (0, KN.e)().then((() => {
-            Fn = "in", zN(!1)
-          }), (NN => {
-            Fn = "failed", console.warn("[bloxd-wasm-client] the item sprite table did not load, so text item icons stay blank", NN)
-          }))), "in" !== Fn) return null;
-        const nN = (0, uN.d)(NN),
-          eN = void 0 === nN ? void 0 : (0, VN.itemTypeNameOf)(nN);
-        if ("Gun" === eN) return null;
-        const tN = (0, KN.c)(NN),
-          HN = void 0 !== eN && un.has(eN);
-        if (HN && void 0 === tN) return null;
-        const FN = void 0 !== nN && "GrayscaleArmour" === (0, VN.itemTypeOf)(nN) || Object.hasOwn(ON.d, NN),
-          fN = null !== tN && void 0 !== tN ? tN : NN;
-        return On(HN ? `block:${fN}` : `item:${fN}`, (async () => {
-          var NN, nN;
-          const eN = (0, LN.j)(),
-            tN = await (0, GN.g)();
-          return null !== (NN = null !== (nN = null === eN || void 0 === eN ? void 0 : eN.textureUrl(fN)) && void 0 !== nN ? nN : tN.itemSpriteUrl(fN)) && void 0 !== NN ? NN : HN ? null : tN.notFoundUrl()
-        }), FN ? (0, ON.h)(NN) : void 0)
+      keyBindingText: ss => Ys.keyBindingText(ss),
+      socialBadge: ss => Ys.socialBadge(ss, Ys.hiddenNames),
+      iconImage: function(ss) {
+        if (Kw.has(ss)) return ow(ss);
+        if ("unasked" === Zw && (Zw = "loading", (0, Ks.c)().then((() => {
+            Zw = "in", is(!1)
+          }), (ss => {
+            Zw = "failed", console.warn("[bloxd-wasm-client] the item sprite table did not load, so text item icons stay blank", ss)
+          }))), "in" !== Zw) return null;
+        const ws = (0, Es.c)(ss),
+          Gs = void 0 === ws ? void 0 : (0, cs.itemTypeNameOf)(ws);
+        if ("Gun" === Gs) return null;
+        const us = (0, Ks.b)(ss),
+          bs = void 0 !== Gs && jw.has(Gs);
+        if (bs && void 0 === us) return null;
+        const os = void 0 !== ws && "GrayscaleArmour" === (0, cs.itemTypeOf)(ws) || Object.hasOwn(ns.e, ss),
+          Zs = null !== us && void 0 !== us ? us : ss;
+        return Jw(bs ? `block:${Zs}` : `item:${Zs}`, (async () => {
+          var ss, ws;
+          const Gs = (0, xs.k)(),
+            us = await (0, Os.c)();
+          return null !== (ss = null !== (ws = null === Gs || void 0 === Gs ? void 0 : Gs.textureUrl(Zs)) && void 0 !== ws ? ws : us.itemSpriteUrl(Zs)) && void 0 !== ss ? ss : bs ? null : us.notFoundUrl()
+        }), os ? (0, ns.h)(ss) : void 0)
       },
-      effectImage: Hn,
-      rankIcon: function(NN) {
-        const nN = IN.get(NN);
-        if (nN) return nN;
-        const eN = (0, HN.c)(NN, (0, HN.k)(NN));
-        if (!eN) return (0, HN.g)("brands") && (0, HN.g)("solid") ? kN.has(NN) || (kN.add(NN), console.warn(`[bloxd-wasm-client] unknown rank icon "${NN}": not in the bundled Font Awesome subset, so its tag draws no icon`)) : SN = !0, null;
-        const tN = (0, pN.d)(eN);
-        return IN.set(NN, tN), tN
+      effectImage: ow,
+      rankIcon: function(ss) {
+        const ws = Ws.get(ss);
+        if (ws) return ws;
+        const Gs = (0, bs.h)(ss, (0, bs.k)(ss));
+        if (!Gs) return (0, bs.i)("brands") && (0, bs.i)("solid") ? Ls.has(ss) || (Ls.add(ss), console.warn(`[bloxd-wasm-client] unknown rank icon "${ss}": not in the bundled Font Awesome subset, so its tag draws no icon`)) : Vs = !0, null;
+        const us = (0, ts.b)(Gs);
+        return Ws.set(ss, us), us
       },
-      glyphsShown: NN => {
-        qN.loadFor(NN)
+      glyphsShown: ss => {
+        sw.loadFor(ss)
       },
-      boardDrawn: (NN, nN) => {
-        ! function(NN, nN, eN) {
-          for (const tN of iN) eN.drawsWithout(tN, NN) && wN.add(tN);
-          !nN || bN || ZN.has(NN) || (ZN.add(NN), ZN.size > 64 && (ZN.clear(), bN = !0))
-        }(NN, nN, qN)
+      boardDrawn: (ss, ws) => {
+        ! function(ss, ws, Gs) {
+          for (const us of Ds) Gs.drawsWithout(us, ss) && ys.add(us);
+          !ws || zs || Fs.has(ss) || (Fs.add(ss), Fs.size > 64 && (Fs.clear(), zs = !0))
+        }(ss, ws, sw)
       }
     }
   },
-  39894: (NN, nN, eN) => {
-    function tN() {
-      return eN(39896)
+  39748: (ss, ws, Gs) => {
+    function us() {
+      return Gs(39755)
     }
 
-    function ON() {
-      return eN(39905)
+    function ns() {
+      return Gs(39764)
     }
 
-    function VN(NN) {
-      return ["pl", "ru", "tr", "uk", "vi"].includes(NN)
+    function cs(ss) {
+      return ["pl", "ru", "tr", "uk", "vi"].includes(ss)
     }
-    eN.d(nN, {
-      b: () => VN,
-      f: () => tN,
-      j: () => ON
+    Gs.d(ws, {
+      d: () => cs,
+      f: () => us,
+      i: () => ns
     })
   },
-  39896: (NN, nN, eN) => {
-    NN.exports = eN.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
+  39755: (ss, ws, Gs) => {
+    ss.exports = Gs.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
   },
-  39905: (NN, nN, eN) => {
-    NN.exports = eN.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
+  39764: (ss, ws, Gs) => {
+    ss.exports = Gs.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

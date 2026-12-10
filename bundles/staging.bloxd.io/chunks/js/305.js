@@ -1,39 +1,39 @@
 export const id = 305;
 export const ids = [305];
 export const modules = {
-  41365: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => rN,
-      f: () => dN,
-      h: () => jN,
-      l: () => LN
+  41193: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => Us,
+      e: () => Ps,
+      i: () => ks,
+      m: () => xs
     });
-    var tN = eN(41267),
-      ON = eN(41263),
-      VN = eN(41289),
-      uN = eN(41304);
+    var us = Gs(41101),
+      ns = Gs(41096),
+      cs = Gs(41124),
+      Es = Gs(41135);
 
-    function KN(NN) {
-      return Math.pow(NN, ON.k)
+    function Ks(ss) {
+      return Math.pow(ss, ns.j)
     }
 
-    function HN(NN) {
-      return NN <= .04045 ? .0773993808 * NN : Math.pow(.947867299 * (NN + .055), 2.4)
+    function bs(ss) {
+      return ss <= .04045 ? .0773993808 * ss : Math.pow(.947867299 * (ss + .055), 2.4)
     }
 
-    function FN(NN) {
-      return Math.pow(NN, ON.h)
+    function os(ss) {
+      return Math.pow(ss, ns.g)
     }
 
-    function fN(NN) {
-      return NN <= .0031308 ? 12.92 * NN : 1.055 * Math.pow(NN, .41666) - .055
+    function Zs(ss) {
+      return ss <= .0031308 ? 12.92 * ss : 1.055 * Math.pow(ss, .41666) - .055
     }
-    class rN {
+    class Us {
       constructor() {
-        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        this.r = NN, this.g = nN, this.b = eN
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        this.r = ss, this.g = ws, this.b = Gs
       }
       toString() {
         return "{R: " + this.r + " G:" + this.g + " B:" + this.b + "}"
@@ -42,416 +42,416 @@ export const modules = {
         return "Color3"
       }
       getHashCode() {
-        let NN = 255 * this.r | 0;
-        return NN = 397 * NN ^ 255 * this.g, NN = 397 * NN ^ 255 * this.b, NN
+        let ss = 255 * this.r | 0;
+        return ss = 397 * ss ^ 255 * this.g, ss = 397 * ss ^ 255 * this.b, ss
       }
-      toArray(NN) {
-        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return NN[nN] = this.r, NN[nN + 1] = this.g, NN[nN + 2] = this.b, this
+      toArray(ss) {
+        let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return ss[ws] = this.r, ss[ws + 1] = this.g, ss[ws + 2] = this.b, this
       }
-      Br(NN) {
-        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return rN.FromArrayToRef(NN, nN, this), this
+      Zo(ss) {
+        let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return Us.FromArrayToRef(ss, ws, this), this
       }
       toColor4() {
-        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1;
-        return new dN(this.r, this.g, this.b, NN)
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1;
+        return new Ps(this.r, this.g, this.b, ss)
       }
-      muN() {
+      MJs() {
         return [this.r, this.g, this.b]
       }
       toLuminance() {
         return .3 * this.r + .59 * this.g + .11 * this.b
       }
-      multiply(NN) {
-        return new rN(this.r * NN.r, this.g * NN.g, this.b * NN.b)
+      multiply(ss) {
+        return new Us(this.r * ss.r, this.g * ss.g, this.b * ss.b)
       }
-      multiplyToRef(NN, nN) {
-        return nN.r = this.r * NN.r, nN.g = this.g * NN.g, nN.b = this.b * NN.b, nN
+      multiplyToRef(ss, ws) {
+        return ws.r = this.r * ss.r, ws.g = this.g * ss.g, ws.b = this.b * ss.b, ws
       }
-      multiplyInPlace(NN) {
-        return this.r *= NN.r, this.g *= NN.g, this.b *= NN.b, this
+      multiplyInPlace(ss) {
+        return this.r *= ss.r, this.g *= ss.g, this.b *= ss.b, this
       }
-      multiplyByFloats(NN, nN, eN) {
-        return new rN(this.r * NN, this.g * nN, this.b * eN)
+      multiplyByFloats(ss, ws, Gs) {
+        return new Us(this.r * ss, this.g * ws, this.b * Gs)
       }
-      divide(NN) {
+      divide(ss) {
         throw new ReferenceError("Can not divide a color")
       }
-      divideToRef(NN, nN) {
+      divideToRef(ss, ws) {
         throw new ReferenceError("Can not divide a color")
       }
-      divideInPlace(NN) {
+      divideInPlace(ss) {
         throw new ReferenceError("Can not divide a color")
       }
-      minimizeInPlace(NN) {
-        return this.minimizeInPlaceFromFloats(NN.r, NN.g, NN.b)
+      minimizeInPlace(ss) {
+        return this.minimizeInPlaceFromFloats(ss.r, ss.g, ss.b)
       }
-      maximizeInPlace(NN) {
-        return this.maximizeInPlaceFromFloats(NN.r, NN.g, NN.b)
+      maximizeInPlace(ss) {
+        return this.maximizeInPlaceFromFloats(ss.r, ss.g, ss.b)
       }
-      minimizeInPlaceFromFloats(NN, nN, eN) {
-        return this.r = Math.min(NN, this.r), this.g = Math.min(nN, this.g), this.b = Math.min(eN, this.b), this
+      minimizeInPlaceFromFloats(ss, ws, Gs) {
+        return this.r = Math.min(ss, this.r), this.g = Math.min(ws, this.g), this.b = Math.min(Gs, this.b), this
       }
-      maximizeInPlaceFromFloats(NN, nN, eN) {
-        return this.r = Math.max(NN, this.r), this.g = Math.max(nN, this.g), this.b = Math.max(eN, this.b), this
+      maximizeInPlaceFromFloats(ss, ws, Gs) {
+        return this.r = Math.max(ss, this.r), this.g = Math.max(ws, this.g), this.b = Math.max(Gs, this.b), this
       }
-      floorToRef(NN) {
+      floorToRef(ss) {
         throw new ReferenceError("Can not floor a color")
       }
       floor() {
         throw new ReferenceError("Can not floor a color")
       }
-      fractToRef(NN) {
+      fractToRef(ss) {
         throw new ReferenceError("Can not fract a color")
       }
       fract() {
         throw new ReferenceError("Can not fract a color")
       }
-      equals(NN) {
-        return NN && this.r === NN.r && this.g === NN.g && this.b === NN.b
+      equals(ss) {
+        return ss && this.r === ss.r && this.g === ss.g && this.b === ss.b
       }
-      equalsFloats(NN, nN, eN) {
-        return this.RfN(NN, nN, eN)
+      equalsFloats(ss, ws, Gs) {
+        return this.Eos(ss, ws, Gs)
       }
-      RfN(NN, nN, eN) {
-        return this.r === NN && this.g === nN && this.b === eN
+      Eos(ss, ws, Gs) {
+        return this.r === ss && this.g === ws && this.b === Gs
       }
-      equalsWithEpsilon(NN) {
-        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ON.e;
-        return (0, VN.WithinEpsilon)(this.r, NN.r, nN) && (0, VN.WithinEpsilon)(this.g, NN.g, nN) && (0, VN.WithinEpsilon)(this.b, NN.b, nN)
+      equalsWithEpsilon(ss) {
+        let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ns.d;
+        return (0, cs.WithinEpsilon)(this.r, ss.r, ws) && (0, cs.WithinEpsilon)(this.g, ss.g, ws) && (0, cs.WithinEpsilon)(this.b, ss.b, ws)
       }
-      TT() {
+      Dq() {
         throw new ReferenceError("Can not negate a color")
       }
       negateInPlace() {
         throw new ReferenceError("Can not negate a color")
       }
-      negateToRef(NN) {
+      negateToRef(ss) {
         throw new ReferenceError("Can not negate a color")
       }
-      scale(NN) {
-        return new rN(this.r * NN, this.g * NN, this.b * NN)
+      scale(ss) {
+        return new Us(this.r * ss, this.g * ss, this.b * ss)
       }
-      scaleInPlace(NN) {
-        return this.r *= NN, this.g *= NN, this.b *= NN, this
+      scaleInPlace(ss) {
+        return this.r *= ss, this.g *= ss, this.b *= ss, this
       }
-      scaleToRef(NN, nN) {
-        return nN.r = this.r * NN, nN.g = this.g * NN, nN.b = this.b * NN, nN
+      scaleToRef(ss, ws) {
+        return ws.r = this.r * ss, ws.g = this.g * ss, ws.b = this.b * ss, ws
       }
-      scaleAndAddToRef(NN, nN) {
-        return nN.r += this.r * NN, nN.g += this.g * NN, nN.b += this.b * NN, nN
+      scaleAndAddToRef(ss, ws) {
+        return ws.r += this.r * ss, ws.g += this.g * ss, ws.b += this.b * ss, ws
       }
       clampToRef() {
-        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-          eN = arguments.length > 2 ? arguments[2] : void 0;
-        return eN.r = (0, VN.Clamp)(this.r, NN, nN), eN.g = (0, VN.Clamp)(this.g, NN, nN), eN.b = (0, VN.Clamp)(this.b, NN, nN), eN
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          Gs = arguments.length > 2 ? arguments[2] : void 0;
+        return Gs.r = (0, cs.Clamp)(this.r, ss, ws), Gs.g = (0, cs.Clamp)(this.g, ss, ws), Gs.b = (0, cs.Clamp)(this.b, ss, ws), Gs
       }
-      add(NN) {
-        return new rN(this.r + NN.r, this.g + NN.g, this.b + NN.b)
+      add(ss) {
+        return new Us(this.r + ss.r, this.g + ss.g, this.b + ss.b)
       }
-      addInPlace(NN) {
-        return this.r += NN.r, this.g += NN.g, this.b += NN.b, this
+      addInPlace(ss) {
+        return this.r += ss.r, this.g += ss.g, this.b += ss.b, this
       }
-      addInPlaceFromFloats(NN, nN, eN) {
-        return this.r += NN, this.g += nN, this.b += eN, this
+      addInPlaceFromFloats(ss, ws, Gs) {
+        return this.r += ss, this.g += ws, this.b += Gs, this
       }
-      addToRef(NN, nN) {
-        return nN.r = this.r + NN.r, nN.g = this.g + NN.g, nN.b = this.b + NN.b, nN
+      addToRef(ss, ws) {
+        return ws.r = this.r + ss.r, ws.g = this.g + ss.g, ws.b = this.b + ss.b, ws
       }
-      subtract(NN) {
-        return new rN(this.r - NN.r, this.g - NN.g, this.b - NN.b)
+      subtract(ss) {
+        return new Us(this.r - ss.r, this.g - ss.g, this.b - ss.b)
       }
-      subtractToRef(NN, nN) {
-        return nN.r = this.r - NN.r, nN.g = this.g - NN.g, nN.b = this.b - NN.b, nN
+      subtractToRef(ss, ws) {
+        return ws.r = this.r - ss.r, ws.g = this.g - ss.g, ws.b = this.b - ss.b, ws
       }
-      IFN(NN) {
-        return this.r -= NN.r, this.g -= NN.g, this.b -= NN.b, this
+      Cbs(ss) {
+        return this.r -= ss.r, this.g -= ss.g, this.b -= ss.b, this
       }
-      subtractFromFloats(NN, nN, eN) {
-        return new rN(this.r - NN, this.g - nN, this.b - eN)
+      subtractFromFloats(ss, ws, Gs) {
+        return new Us(this.r - ss, this.g - ws, this.b - Gs)
       }
-      subtractFromFloatsToRef(NN, nN, eN, tN) {
-        return tN.r = this.r - NN, tN.g = this.g - nN, tN.b = this.b - eN, tN
+      subtractFromFloatsToRef(ss, ws, Gs, us) {
+        return us.r = this.r - ss, us.g = this.g - ws, us.b = this.b - Gs, us
       }
       clone() {
-        return new rN(this.r, this.g, this.b)
+        return new Us(this.r, this.g, this.b)
       }
-      bS(NN) {
-        return this.r = NN.r, this.g = NN.g, this.b = NN.b, this
+      iW(ss) {
+        return this.r = ss.r, this.g = ss.g, this.b = ss.b, this
       }
-      RtN(NN, nN, eN) {
-        return this.r = NN, this.g = nN, this.b = eN, this
+      Hus(ss, ws, Gs) {
+        return this.r = ss, this.g = ws, this.b = Gs, this
       }
-      set(NN, nN, eN) {
-        return this.RtN(NN, nN, eN)
+      set(ss, ws, Gs) {
+        return this.Hus(ss, ws, Gs)
       }
-      QeN(NN) {
-        return this.r = this.g = this.b = NN, this
+      wus(ss) {
+        return this.r = this.g = this.b = ss, this
       }
       toHexString() {
-        const NN = Math.round(255 * this.r),
-          nN = Math.round(255 * this.g),
-          eN = Math.round(255 * this.b);
-        return "#" + (0, VN.ToHex)(NN) + (0, VN.ToHex)(nN) + (0, VN.ToHex)(eN)
+        const ss = Math.round(255 * this.r),
+          ws = Math.round(255 * this.g),
+          Gs = Math.round(255 * this.b);
+        return "#" + (0, cs.ToHex)(ss) + (0, cs.ToHex)(ws) + (0, cs.ToHex)(Gs)
       }
-      fromHexString(NN) {
-        return "#" !== NN.substring(0, 1) || 7 !== NN.length || (this.r = parseInt(NN.substring(1, 3), 16) / 255, this.g = parseInt(NN.substring(3, 5), 16) / 255, this.b = parseInt(NN.substring(5, 7), 16) / 255), this
+      fromHexString(ss) {
+        return "#" !== ss.substring(0, 1) || 7 !== ss.length || (this.r = parseInt(ss.substring(1, 3), 16) / 255, this.g = parseInt(ss.substring(3, 5), 16) / 255, this.b = parseInt(ss.substring(5, 7), 16) / 255), this
       }
       toHSV() {
-        return this.toHSVToRef(new rN)
+        return this.toHSVToRef(new Us)
       }
-      toHSVToRef(NN) {
-        const nN = this.r,
-          eN = this.g,
-          tN = this.b,
-          ON = Math.max(nN, eN, tN),
-          VN = Math.min(nN, eN, tN);
-        let uN = 0,
-          KN = 0;
-        const HN = ON,
-          FN = ON - VN;
-        return 0 !== ON && (KN = FN / ON), ON != VN && (ON == nN ? (uN = (eN - tN) / FN, eN < tN && (uN += 6)) : ON == eN ? uN = (tN - nN) / FN + 2 : ON == tN && (uN = (nN - eN) / FN + 4), uN *= 60), NN.r = uN, NN.g = KN, NN.b = HN, NN
+      toHSVToRef(ss) {
+        const ws = this.r,
+          Gs = this.g,
+          us = this.b,
+          ns = Math.max(ws, Gs, us),
+          cs = Math.min(ws, Gs, us);
+        let Es = 0,
+          Ks = 0;
+        const bs = ns,
+          os = ns - cs;
+        return 0 !== ns && (Ks = os / ns), ns != cs && (ns == ws ? (Es = (Gs - us) / os, Gs < us && (Es += 6)) : ns == Gs ? Es = (us - ws) / os + 2 : ns == us && (Es = (ws - Gs) / os + 4), Es *= 60), ss.r = Es, ss.g = Ks, ss.b = bs, ss
       }
       toLinearSpace() {
-        let NN = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const nN = new rN;
-        return this.toLinearSpaceToRef(nN, NN), nN
+        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const ws = new Us;
+        return this.toLinearSpaceToRef(ws, ss), ws
       }
-      toLinearSpaceToRef(NN) {
-        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (NN.r = HN(this.r), NN.g = HN(this.g), NN.b = HN(this.b)) : (NN.r = KN(this.r), NN.g = KN(this.g), NN.b = KN(this.b)), this
+      toLinearSpaceToRef(ss) {
+        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (ss.r = bs(this.r), ss.g = bs(this.g), ss.b = bs(this.b)) : (ss.r = Ks(this.r), ss.g = Ks(this.g), ss.b = Ks(this.b)), this
       }
       toGammaSpace() {
-        let NN = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const nN = new rN;
-        return this.toGammaSpaceToRef(nN, NN), nN
+        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const ws = new Us;
+        return this.toGammaSpaceToRef(ws, ss), ws
       }
-      toGammaSpaceToRef(NN) {
-        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (NN.r = fN(this.r), NN.g = fN(this.g), NN.b = fN(this.b)) : (NN.r = FN(this.r), NN.g = FN(this.g), NN.b = FN(this.b)), this
+      toGammaSpaceToRef(ss) {
+        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (ss.r = Zs(this.r), ss.g = Zs(this.g), ss.b = Zs(this.b)) : (ss.r = os(this.r), ss.g = os(this.g), ss.b = os(this.b)), this
       }
-      static HSVtoRGBToRef(NN, nN, eN, tN) {
-        const ON = eN * nN,
-          VN = NN / 60,
-          uN = ON * (1 - Math.abs(VN % 2 - 1));
-        let KN = 0,
-          HN = 0,
-          FN = 0;
-        VN >= 0 && VN <= 1 ? (KN = ON, HN = uN) : VN >= 1 && VN <= 2 ? (KN = uN, HN = ON) : VN >= 2 && VN <= 3 ? (HN = ON, FN = uN) : VN >= 3 && VN <= 4 ? (HN = uN, FN = ON) : VN >= 4 && VN <= 5 ? (KN = uN, FN = ON) : VN >= 5 && VN <= 6 && (KN = ON, FN = uN);
-        const fN = eN - ON;
-        return tN.r = KN + fN, tN.g = HN + fN, tN.b = FN + fN, tN
+      static HSVtoRGBToRef(ss, ws, Gs, us) {
+        const ns = Gs * ws,
+          cs = ss / 60,
+          Es = ns * (1 - Math.abs(cs % 2 - 1));
+        let Ks = 0,
+          bs = 0,
+          os = 0;
+        cs >= 0 && cs <= 1 ? (Ks = ns, bs = Es) : cs >= 1 && cs <= 2 ? (Ks = Es, bs = ns) : cs >= 2 && cs <= 3 ? (bs = ns, os = Es) : cs >= 3 && cs <= 4 ? (bs = Es, os = ns) : cs >= 4 && cs <= 5 ? (Ks = Es, os = ns) : cs >= 5 && cs <= 6 && (Ks = ns, os = Es);
+        const Zs = Gs - ns;
+        return us.r = Ks + Zs, us.g = bs + Zs, us.b = os + Zs, us
       }
-      static FromHSV(NN, nN, eN) {
-        const tN = new rN(0, 0, 0);
-        return rN.HSVtoRGBToRef(NN, nN, eN, tN), tN
+      static FromHSV(ss, ws, Gs) {
+        const us = new Us(0, 0, 0);
+        return Us.HSVtoRGBToRef(ss, ws, Gs, us), us
       }
-      static FromHexString(NN) {
-        return new rN(0, 0, 0).fromHexString(NN)
+      static FromHexString(ss) {
+        return new Us(0, 0, 0).fromHexString(ss)
       }
-      static FromArray(NN) {
-        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return new rN(NN[nN], NN[nN + 1], NN[nN + 2])
+      static FromArray(ss) {
+        let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return new Us(ss[ws], ss[ws + 1], ss[ws + 2])
       }
-      static FromArrayToRef(NN) {
-        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          eN = arguments.length > 2 ? arguments[2] : void 0;
-        eN.r = NN[nN], eN.g = NN[nN + 1], eN.b = NN[nN + 2]
+      static FromArrayToRef(ss) {
+        let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          Gs = arguments.length > 2 ? arguments[2] : void 0;
+        Gs.r = ss[ws], Gs.g = ss[ws + 1], Gs.b = ss[ws + 2]
       }
-      static FromInts(NN, nN, eN) {
-        return new rN(NN / 255, nN / 255, eN / 255)
+      static FromInts(ss, ws, Gs) {
+        return new Us(ss / 255, ws / 255, Gs / 255)
       }
-      static Lerp(NN, nN, eN) {
-        const tN = new rN(0, 0, 0);
-        return rN.LerpToRef(NN, nN, eN, tN), tN
+      static Lerp(ss, ws, Gs) {
+        const us = new Us(0, 0, 0);
+        return Us.LerpToRef(ss, ws, Gs, us), us
       }
-      static LerpToRef(NN, nN, eN, tN) {
-        tN.r = NN.r + (nN.r - NN.r) * eN, tN.g = NN.g + (nN.g - NN.g) * eN, tN.b = NN.b + (nN.b - NN.b) * eN
+      static LerpToRef(ss, ws, Gs, us) {
+        us.r = ss.r + (ws.r - ss.r) * Gs, us.g = ss.g + (ws.g - ss.g) * Gs, us.b = ss.b + (ws.b - ss.b) * Gs
       }
-      static Hermite(NN, nN, eN, tN, ON) {
-        const VN = ON * ON,
-          uN = ON * VN,
-          KN = 2 * uN - 3 * VN + 1,
-          HN = -2 * uN + 3 * VN,
-          FN = uN - 2 * VN + ON,
-          fN = uN - VN,
-          dN = NN.r * KN + eN.r * HN + nN.r * FN + tN.r * fN,
-          LN = NN.g * KN + eN.g * HN + nN.g * FN + tN.g * fN,
-          BN = NN.b * KN + eN.b * HN + nN.b * FN + tN.b * fN;
-        return new rN(dN, LN, BN)
+      static Hermite(ss, ws, Gs, us, ns) {
+        const cs = ns * ns,
+          Es = ns * cs,
+          Ks = 2 * Es - 3 * cs + 1,
+          bs = -2 * Es + 3 * cs,
+          os = Es - 2 * cs + ns,
+          Zs = Es - cs,
+          Ps = ss.r * Ks + Gs.r * bs + ws.r * os + us.r * Zs,
+          xs = ss.g * Ks + Gs.g * bs + ws.g * os + us.g * Zs,
+          qs = ss.b * Ks + Gs.b * bs + ws.b * os + us.b * Zs;
+        return new Us(Ps, xs, qs)
       }
-      static Hermite1stDerivative(NN, nN, eN, tN, ON) {
-        const VN = rN.Black();
-        return this.Hermite1stDerivativeToRef(NN, nN, eN, tN, ON, VN), VN
+      static Hermite1stDerivative(ss, ws, Gs, us, ns) {
+        const cs = Us.Black();
+        return this.Hermite1stDerivativeToRef(ss, ws, Gs, us, ns, cs), cs
       }
-      static Hermite1stDerivativeToRef(NN, nN, eN, tN, ON, VN) {
-        const uN = ON * ON;
-        VN.r = 6 * (uN - ON) * NN.r + (3 * uN - 4 * ON + 1) * nN.r + 6 * (-uN + ON) * eN.r + (3 * uN - 2 * ON) * tN.r, VN.g = 6 * (uN - ON) * NN.g + (3 * uN - 4 * ON + 1) * nN.g + 6 * (-uN + ON) * eN.g + (3 * uN - 2 * ON) * tN.g, VN.b = 6 * (uN - ON) * NN.b + (3 * uN - 4 * ON + 1) * nN.b + 6 * (-uN + ON) * eN.b + (3 * uN - 2 * ON) * tN.b
+      static Hermite1stDerivativeToRef(ss, ws, Gs, us, ns, cs) {
+        const Es = ns * ns;
+        cs.r = 6 * (Es - ns) * ss.r + (3 * Es - 4 * ns + 1) * ws.r + 6 * (-Es + ns) * Gs.r + (3 * Es - 2 * ns) * us.r, cs.g = 6 * (Es - ns) * ss.g + (3 * Es - 4 * ns + 1) * ws.g + 6 * (-Es + ns) * Gs.g + (3 * Es - 2 * ns) * us.g, cs.b = 6 * (Es - ns) * ss.b + (3 * Es - 4 * ns + 1) * ws.b + 6 * (-Es + ns) * Gs.b + (3 * Es - 2 * ns) * us.b
       }
       static Red() {
-        return new rN(1, 0, 0)
+        return new Us(1, 0, 0)
       }
       static Green() {
-        return new rN(0, 1, 0)
+        return new Us(0, 1, 0)
       }
       static Blue() {
-        return new rN(0, 0, 1)
+        return new Us(0, 0, 1)
       }
       static Black() {
-        return new rN(0, 0, 0)
+        return new Us(0, 0, 0)
       }
       static get BlackReadOnly() {
-        return rN._BlackReadOnly
+        return Us._BlackReadOnly
       }
       static White() {
-        return new rN(1, 1, 1)
+        return new Us(1, 1, 1)
       }
       static Purple() {
-        return new rN(.5, 0, .5)
+        return new Us(.5, 0, .5)
       }
       static Magenta() {
-        return new rN(1, 0, 1)
+        return new Us(1, 0, 1)
       }
       static Yellow() {
-        return new rN(1, 1, 0)
+        return new Us(1, 1, 0)
       }
       static Gray() {
-        return new rN(.5, .5, .5)
+        return new Us(.5, .5, .5)
       }
       static Teal() {
-        return new rN(0, 1, 1)
+        return new Us(0, 1, 1)
       }
       static Random() {
-        return new rN(Math.random(), Math.random(), Math.random())
+        return new Us(Math.random(), Math.random(), Math.random())
       }
     }
-    rN._V8PerformanceHack = new rN(.5, .5, .5), rN._BlackReadOnly = rN.Black();
-    class dN {
+    Us._V8PerformanceHack = new Us(.5, .5, .5), Us._BlackReadOnly = Us.Black();
+    class Ps {
       constructor() {
-        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          tN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1;
-        this.r = NN, this.g = nN, this.b = eN, this.a = tN
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          us = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1;
+        this.r = ss, this.g = ws, this.b = Gs, this.a = us
       }
-      muN() {
+      MJs() {
         return [this.r, this.g, this.b, this.a]
       }
-      toArray(NN) {
-        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return NN[nN] = this.r, NN[nN + 1] = this.g, NN[nN + 2] = this.b, NN[nN + 3] = this.a, this
+      toArray(ss) {
+        let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return ss[ws] = this.r, ss[ws + 1] = this.g, ss[ws + 2] = this.b, ss[ws + 3] = this.a, this
       }
-      Br(NN) {
-        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return this.r = NN[nN], this.g = NN[nN + 1], this.b = NN[nN + 2], this.a = NN[nN + 3], this
+      Zo(ss) {
+        let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return this.r = ss[ws], this.g = ss[ws + 1], this.b = ss[ws + 2], this.a = ss[ws + 3], this
       }
-      equals(NN) {
-        return NN && this.r === NN.r && this.g === NN.g && this.b === NN.b && this.a === NN.a
+      equals(ss) {
+        return ss && this.r === ss.r && this.g === ss.g && this.b === ss.b && this.a === ss.a
       }
-      add(NN) {
-        return new dN(this.r + NN.r, this.g + NN.g, this.b + NN.b, this.a + NN.a)
+      add(ss) {
+        return new Ps(this.r + ss.r, this.g + ss.g, this.b + ss.b, this.a + ss.a)
       }
-      addToRef(NN, nN) {
-        return nN.r = this.r + NN.r, nN.g = this.g + NN.g, nN.b = this.b + NN.b, nN.a = this.a + NN.a, nN
+      addToRef(ss, ws) {
+        return ws.r = this.r + ss.r, ws.g = this.g + ss.g, ws.b = this.b + ss.b, ws.a = this.a + ss.a, ws
       }
-      addInPlace(NN) {
-        return this.r += NN.r, this.g += NN.g, this.b += NN.b, this.a += NN.a, this
+      addInPlace(ss) {
+        return this.r += ss.r, this.g += ss.g, this.b += ss.b, this.a += ss.a, this
       }
-      addInPlaceFromFloats(NN, nN, eN, tN) {
-        return this.r += NN, this.g += nN, this.b += eN, this.a += tN, this
+      addInPlaceFromFloats(ss, ws, Gs, us) {
+        return this.r += ss, this.g += ws, this.b += Gs, this.a += us, this
       }
-      subtract(NN) {
-        return new dN(this.r - NN.r, this.g - NN.g, this.b - NN.b, this.a - NN.a)
+      subtract(ss) {
+        return new Ps(this.r - ss.r, this.g - ss.g, this.b - ss.b, this.a - ss.a)
       }
-      subtractToRef(NN, nN) {
-        return nN.r = this.r - NN.r, nN.g = this.g - NN.g, nN.b = this.b - NN.b, nN.a = this.a - NN.a, nN
+      subtractToRef(ss, ws) {
+        return ws.r = this.r - ss.r, ws.g = this.g - ss.g, ws.b = this.b - ss.b, ws.a = this.a - ss.a, ws
       }
-      IFN(NN) {
-        return this.r -= NN.r, this.g -= NN.g, this.b -= NN.b, this.a -= NN.a, this
+      Cbs(ss) {
+        return this.r -= ss.r, this.g -= ss.g, this.b -= ss.b, this.a -= ss.a, this
       }
-      subtractFromFloats(NN, nN, eN, tN) {
-        return new dN(this.r - NN, this.g - nN, this.b - eN, this.a - tN)
+      subtractFromFloats(ss, ws, Gs, us) {
+        return new Ps(this.r - ss, this.g - ws, this.b - Gs, this.a - us)
       }
-      subtractFromFloatsToRef(NN, nN, eN, tN, ON) {
-        return ON.r = this.r - NN, ON.g = this.g - nN, ON.b = this.b - eN, ON.a = this.a - tN, ON
+      subtractFromFloatsToRef(ss, ws, Gs, us, ns) {
+        return ns.r = this.r - ss, ns.g = this.g - ws, ns.b = this.b - Gs, ns.a = this.a - us, ns
       }
-      scale(NN) {
-        return new dN(this.r * NN, this.g * NN, this.b * NN, this.a * NN)
+      scale(ss) {
+        return new Ps(this.r * ss, this.g * ss, this.b * ss, this.a * ss)
       }
-      scaleInPlace(NN) {
-        return this.r *= NN, this.g *= NN, this.b *= NN, this.a *= NN, this
+      scaleInPlace(ss) {
+        return this.r *= ss, this.g *= ss, this.b *= ss, this.a *= ss, this
       }
-      scaleToRef(NN, nN) {
-        return nN.r = this.r * NN, nN.g = this.g * NN, nN.b = this.b * NN, nN.a = this.a * NN, nN
+      scaleToRef(ss, ws) {
+        return ws.r = this.r * ss, ws.g = this.g * ss, ws.b = this.b * ss, ws.a = this.a * ss, ws
       }
-      scaleAndAddToRef(NN, nN) {
-        return nN.r += this.r * NN, nN.g += this.g * NN, nN.b += this.b * NN, nN.a += this.a * NN, nN
+      scaleAndAddToRef(ss, ws) {
+        return ws.r += this.r * ss, ws.g += this.g * ss, ws.b += this.b * ss, ws.a += this.a * ss, ws
       }
       clampToRef() {
-        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-          eN = arguments.length > 2 ? arguments[2] : void 0;
-        return eN.r = (0, VN.Clamp)(this.r, NN, nN), eN.g = (0, VN.Clamp)(this.g, NN, nN), eN.b = (0, VN.Clamp)(this.b, NN, nN), eN.a = (0, VN.Clamp)(this.a, NN, nN), eN
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          Gs = arguments.length > 2 ? arguments[2] : void 0;
+        return Gs.r = (0, cs.Clamp)(this.r, ss, ws), Gs.g = (0, cs.Clamp)(this.g, ss, ws), Gs.b = (0, cs.Clamp)(this.b, ss, ws), Gs.a = (0, cs.Clamp)(this.a, ss, ws), Gs
       }
-      multiply(NN) {
-        return new dN(this.r * NN.r, this.g * NN.g, this.b * NN.b, this.a * NN.a)
+      multiply(ss) {
+        return new Ps(this.r * ss.r, this.g * ss.g, this.b * ss.b, this.a * ss.a)
       }
-      multiplyToRef(NN, nN) {
-        return nN.r = this.r * NN.r, nN.g = this.g * NN.g, nN.b = this.b * NN.b, nN.a = this.a * NN.a, nN
+      multiplyToRef(ss, ws) {
+        return ws.r = this.r * ss.r, ws.g = this.g * ss.g, ws.b = this.b * ss.b, ws.a = this.a * ss.a, ws
       }
-      multiplyInPlace(NN) {
-        return this.r *= NN.r, this.g *= NN.g, this.b *= NN.b, this.a *= NN.a, this
+      multiplyInPlace(ss) {
+        return this.r *= ss.r, this.g *= ss.g, this.b *= ss.b, this.a *= ss.a, this
       }
-      multiplyByFloats(NN, nN, eN, tN) {
-        return new dN(this.r * NN, this.g * nN, this.b * eN, this.a * tN)
+      multiplyByFloats(ss, ws, Gs, us) {
+        return new Ps(this.r * ss, this.g * ws, this.b * Gs, this.a * us)
       }
-      divide(NN) {
+      divide(ss) {
         throw new ReferenceError("Can not divide a color")
       }
-      divideToRef(NN, nN) {
+      divideToRef(ss, ws) {
         throw new ReferenceError("Can not divide a color")
       }
-      divideInPlace(NN) {
+      divideInPlace(ss) {
         throw new ReferenceError("Can not divide a color")
       }
-      minimizeInPlace(NN) {
-        return this.r = Math.min(this.r, NN.r), this.g = Math.min(this.g, NN.g), this.b = Math.min(this.b, NN.b), this.a = Math.min(this.a, NN.a), this
+      minimizeInPlace(ss) {
+        return this.r = Math.min(this.r, ss.r), this.g = Math.min(this.g, ss.g), this.b = Math.min(this.b, ss.b), this.a = Math.min(this.a, ss.a), this
       }
-      maximizeInPlace(NN) {
-        return this.r = Math.max(this.r, NN.r), this.g = Math.max(this.g, NN.g), this.b = Math.max(this.b, NN.b), this.a = Math.max(this.a, NN.a), this
+      maximizeInPlace(ss) {
+        return this.r = Math.max(this.r, ss.r), this.g = Math.max(this.g, ss.g), this.b = Math.max(this.b, ss.b), this.a = Math.max(this.a, ss.a), this
       }
-      minimizeInPlaceFromFloats(NN, nN, eN, tN) {
-        return this.r = Math.min(NN, this.r), this.g = Math.min(nN, this.g), this.b = Math.min(eN, this.b), this.a = Math.min(tN, this.a), this
+      minimizeInPlaceFromFloats(ss, ws, Gs, us) {
+        return this.r = Math.min(ss, this.r), this.g = Math.min(ws, this.g), this.b = Math.min(Gs, this.b), this.a = Math.min(us, this.a), this
       }
-      maximizeInPlaceFromFloats(NN, nN, eN, tN) {
-        return this.r = Math.max(NN, this.r), this.g = Math.max(nN, this.g), this.b = Math.max(eN, this.b), this.a = Math.max(tN, this.a), this
+      maximizeInPlaceFromFloats(ss, ws, Gs, us) {
+        return this.r = Math.max(ss, this.r), this.g = Math.max(ws, this.g), this.b = Math.max(Gs, this.b), this.a = Math.max(us, this.a), this
       }
-      floorToRef(NN) {
+      floorToRef(ss) {
         throw new ReferenceError("Can not floor a color")
       }
       floor() {
         throw new ReferenceError("Can not floor a color")
       }
-      fractToRef(NN) {
+      fractToRef(ss) {
         throw new ReferenceError("Can not fract a color")
       }
       fract() {
         throw new ReferenceError("Can not fract a color")
       }
-      TT() {
+      Dq() {
         throw new ReferenceError("Can not negate a color")
       }
       negateInPlace() {
         throw new ReferenceError("Can not negate a color")
       }
-      negateToRef(NN) {
+      negateToRef(ss) {
         throw new ReferenceError("Can not negate a color")
       }
-      equalsWithEpsilon(NN) {
-        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ON.e;
-        return (0, VN.WithinEpsilon)(this.r, NN.r, nN) && (0, VN.WithinEpsilon)(this.g, NN.g, nN) && (0, VN.WithinEpsilon)(this.b, NN.b, nN) && (0, VN.WithinEpsilon)(this.a, NN.a, nN)
+      equalsWithEpsilon(ss) {
+        let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ns.d;
+        return (0, cs.WithinEpsilon)(this.r, ss.r, ws) && (0, cs.WithinEpsilon)(this.g, ss.g, ws) && (0, cs.WithinEpsilon)(this.b, ss.b, ws) && (0, cs.WithinEpsilon)(this.a, ss.a, ws)
       }
-      RfN(NN, nN, eN, tN) {
-        return this.r === NN && this.g === nN && this.b === eN && this.a === tN
+      Eos(ss, ws, Gs, us) {
+        return this.r === ss && this.g === ws && this.b === Gs && this.a === us
       }
       toString() {
         return "{R: " + this.r + " G:" + this.g + " B:" + this.b + " A:" + this.a + "}"
@@ -460,346 +460,346 @@ export const modules = {
         return "Color4"
       }
       getHashCode() {
-        let NN = 255 * this.r | 0;
-        return NN = 397 * NN ^ 255 * this.g, NN = 397 * NN ^ 255 * this.b, NN = 397 * NN ^ 255 * this.a, NN
+        let ss = 255 * this.r | 0;
+        return ss = 397 * ss ^ 255 * this.g, ss = 397 * ss ^ 255 * this.b, ss = 397 * ss ^ 255 * this.a, ss
       }
       clone() {
-        return (new dN).bS(this)
+        return (new Ps).iW(this)
       }
-      bS(NN) {
-        return this.r = NN.r, this.g = NN.g, this.b = NN.b, this.a = NN.a, this
+      iW(ss) {
+        return this.r = ss.r, this.g = ss.g, this.b = ss.b, this.a = ss.a, this
       }
-      RtN(NN, nN, eN, tN) {
-        return this.r = NN, this.g = nN, this.b = eN, this.a = tN, this
+      Hus(ss, ws, Gs, us) {
+        return this.r = ss, this.g = ws, this.b = Gs, this.a = us, this
       }
-      set(NN, nN, eN, tN) {
-        return this.RtN(NN, nN, eN, tN)
+      set(ss, ws, Gs, us) {
+        return this.Hus(ss, ws, Gs, us)
       }
-      QeN(NN) {
-        return this.r = this.g = this.b = this.a = NN, this
+      wus(ss) {
+        return this.r = this.g = this.b = this.a = ss, this
       }
       toHexString() {
-        let NN = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const nN = Math.round(255 * this.r),
-          eN = Math.round(255 * this.g),
-          tN = Math.round(255 * this.b);
-        if (NN) return "#" + (0, VN.ToHex)(nN) + (0, VN.ToHex)(eN) + (0, VN.ToHex)(tN);
-        const ON = Math.round(255 * this.a);
-        return "#" + (0, VN.ToHex)(nN) + (0, VN.ToHex)(eN) + (0, VN.ToHex)(tN) + (0, VN.ToHex)(ON)
+        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const ws = Math.round(255 * this.r),
+          Gs = Math.round(255 * this.g),
+          us = Math.round(255 * this.b);
+        if (ss) return "#" + (0, cs.ToHex)(ws) + (0, cs.ToHex)(Gs) + (0, cs.ToHex)(us);
+        const ns = Math.round(255 * this.a);
+        return "#" + (0, cs.ToHex)(ws) + (0, cs.ToHex)(Gs) + (0, cs.ToHex)(us) + (0, cs.ToHex)(ns)
       }
-      fromHexString(NN) {
-        return "#" !== NN.substring(0, 1) || 9 !== NN.length && 7 !== NN.length || (this.r = parseInt(NN.substring(1, 3), 16) / 255, this.g = parseInt(NN.substring(3, 5), 16) / 255, this.b = parseInt(NN.substring(5, 7), 16) / 255, 9 === NN.length && (this.a = parseInt(NN.substring(7, 9), 16) / 255)), this
+      fromHexString(ss) {
+        return "#" !== ss.substring(0, 1) || 9 !== ss.length && 7 !== ss.length || (this.r = parseInt(ss.substring(1, 3), 16) / 255, this.g = parseInt(ss.substring(3, 5), 16) / 255, this.b = parseInt(ss.substring(5, 7), 16) / 255, 9 === ss.length && (this.a = parseInt(ss.substring(7, 9), 16) / 255)), this
       }
       toLinearSpace() {
-        let NN = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const nN = new dN;
-        return this.toLinearSpaceToRef(nN, NN), nN
+        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const ws = new Ps;
+        return this.toLinearSpaceToRef(ws, ss), ws
       }
-      toLinearSpaceToRef(NN) {
-        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (NN.r = HN(this.r), NN.g = HN(this.g), NN.b = HN(this.b)) : (NN.r = KN(this.r), NN.g = KN(this.g), NN.b = KN(this.b)), NN.a = this.a, this
+      toLinearSpaceToRef(ss) {
+        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (ss.r = bs(this.r), ss.g = bs(this.g), ss.b = bs(this.b)) : (ss.r = Ks(this.r), ss.g = Ks(this.g), ss.b = Ks(this.b)), ss.a = this.a, this
       }
       toGammaSpace() {
-        let NN = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const nN = new dN;
-        return this.toGammaSpaceToRef(nN, NN), nN
+        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const ws = new Ps;
+        return this.toGammaSpaceToRef(ws, ss), ws
       }
-      toGammaSpaceToRef(NN) {
-        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (NN.r = fN(this.r), NN.g = fN(this.g), NN.b = fN(this.b)) : (NN.r = FN(this.r), NN.g = FN(this.g), NN.b = FN(this.b)), NN.a = this.a, this
+      toGammaSpaceToRef(ss) {
+        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (ss.r = Zs(this.r), ss.g = Zs(this.g), ss.b = Zs(this.b)) : (ss.r = os(this.r), ss.g = os(this.g), ss.b = os(this.b)), ss.a = this.a, this
       }
-      static FromHexString(NN) {
-        return "#" !== NN.substring(0, 1) || 9 !== NN.length && 7 !== NN.length ? new dN(0, 0, 0, 0) : new dN(0, 0, 0, 1).fromHexString(NN)
+      static FromHexString(ss) {
+        return "#" !== ss.substring(0, 1) || 9 !== ss.length && 7 !== ss.length ? new Ps(0, 0, 0, 0) : new Ps(0, 0, 0, 1).fromHexString(ss)
       }
-      static Lerp(NN, nN, eN) {
-        return dN.LerpToRef(NN, nN, eN, new dN)
+      static Lerp(ss, ws, Gs) {
+        return Ps.LerpToRef(ss, ws, Gs, new Ps)
       }
-      static LerpToRef(NN, nN, eN, tN) {
-        return tN.r = NN.r + (nN.r - NN.r) * eN, tN.g = NN.g + (nN.g - NN.g) * eN, tN.b = NN.b + (nN.b - NN.b) * eN, tN.a = NN.a + (nN.a - NN.a) * eN, tN
+      static LerpToRef(ss, ws, Gs, us) {
+        return us.r = ss.r + (ws.r - ss.r) * Gs, us.g = ss.g + (ws.g - ss.g) * Gs, us.b = ss.b + (ws.b - ss.b) * Gs, us.a = ss.a + (ws.a - ss.a) * Gs, us
       }
-      static Hermite(NN, nN, eN, tN, ON) {
-        const VN = ON * ON,
-          uN = ON * VN,
-          KN = 2 * uN - 3 * VN + 1,
-          HN = -2 * uN + 3 * VN,
-          FN = uN - 2 * VN + ON,
-          fN = uN - VN,
-          rN = NN.r * KN + eN.r * HN + nN.r * FN + tN.r * fN,
-          LN = NN.g * KN + eN.g * HN + nN.g * FN + tN.g * fN,
-          BN = NN.b * KN + eN.b * HN + nN.b * FN + tN.b * fN,
-          jN = NN.a * KN + eN.a * HN + nN.a * FN + tN.a * fN;
-        return new dN(rN, LN, BN, jN)
+      static Hermite(ss, ws, Gs, us, ns) {
+        const cs = ns * ns,
+          Es = ns * cs,
+          Ks = 2 * Es - 3 * cs + 1,
+          bs = -2 * Es + 3 * cs,
+          os = Es - 2 * cs + ns,
+          Zs = Es - cs,
+          Us = ss.r * Ks + Gs.r * bs + ws.r * os + us.r * Zs,
+          xs = ss.g * Ks + Gs.g * bs + ws.g * os + us.g * Zs,
+          qs = ss.b * Ks + Gs.b * bs + ws.b * os + us.b * Zs,
+          ks = ss.a * Ks + Gs.a * bs + ws.a * os + us.a * Zs;
+        return new Ps(Us, xs, qs, ks)
       }
-      static Hermite1stDerivative(NN, nN, eN, tN, ON) {
-        const VN = new dN;
-        return this.Hermite1stDerivativeToRef(NN, nN, eN, tN, ON, VN), VN
+      static Hermite1stDerivative(ss, ws, Gs, us, ns) {
+        const cs = new Ps;
+        return this.Hermite1stDerivativeToRef(ss, ws, Gs, us, ns, cs), cs
       }
-      static Hermite1stDerivativeToRef(NN, nN, eN, tN, ON, VN) {
-        const uN = ON * ON;
-        VN.r = 6 * (uN - ON) * NN.r + (3 * uN - 4 * ON + 1) * nN.r + 6 * (-uN + ON) * eN.r + (3 * uN - 2 * ON) * tN.r, VN.g = 6 * (uN - ON) * NN.g + (3 * uN - 4 * ON + 1) * nN.g + 6 * (-uN + ON) * eN.g + (3 * uN - 2 * ON) * tN.g, VN.b = 6 * (uN - ON) * NN.b + (3 * uN - 4 * ON + 1) * nN.b + 6 * (-uN + ON) * eN.b + (3 * uN - 2 * ON) * tN.b, VN.a = 6 * (uN - ON) * NN.a + (3 * uN - 4 * ON + 1) * nN.a + 6 * (-uN + ON) * eN.a + (3 * uN - 2 * ON) * tN.a
+      static Hermite1stDerivativeToRef(ss, ws, Gs, us, ns, cs) {
+        const Es = ns * ns;
+        cs.r = 6 * (Es - ns) * ss.r + (3 * Es - 4 * ns + 1) * ws.r + 6 * (-Es + ns) * Gs.r + (3 * Es - 2 * ns) * us.r, cs.g = 6 * (Es - ns) * ss.g + (3 * Es - 4 * ns + 1) * ws.g + 6 * (-Es + ns) * Gs.g + (3 * Es - 2 * ns) * us.g, cs.b = 6 * (Es - ns) * ss.b + (3 * Es - 4 * ns + 1) * ws.b + 6 * (-Es + ns) * Gs.b + (3 * Es - 2 * ns) * us.b, cs.a = 6 * (Es - ns) * ss.a + (3 * Es - 4 * ns + 1) * ws.a + 6 * (-Es + ns) * Gs.a + (3 * Es - 2 * ns) * us.a
       }
-      static FromColor3(NN) {
-        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return new dN(NN.r, NN.g, NN.b, nN)
+      static FromColor3(ss) {
+        let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return new Ps(ss.r, ss.g, ss.b, ws)
       }
-      static FromArray(NN) {
-        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return new dN(NN[nN], NN[nN + 1], NN[nN + 2], NN[nN + 3])
+      static FromArray(ss) {
+        let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return new Ps(ss[ws], ss[ws + 1], ss[ws + 2], ss[ws + 3])
       }
-      static FromArrayToRef(NN) {
-        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          eN = arguments.length > 2 ? arguments[2] : void 0;
-        eN.r = NN[nN], eN.g = NN[nN + 1], eN.b = NN[nN + 2], eN.a = NN[nN + 3]
+      static FromArrayToRef(ss) {
+        let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          Gs = arguments.length > 2 ? arguments[2] : void 0;
+        Gs.r = ss[ws], Gs.g = ss[ws + 1], Gs.b = ss[ws + 2], Gs.a = ss[ws + 3]
       }
-      static FromInts(NN, nN, eN, tN) {
-        return new dN(NN / 255, nN / 255, eN / 255, tN / 255)
+      static FromInts(ss, ws, Gs, us) {
+        return new Ps(ss / 255, ws / 255, Gs / 255, us / 255)
       }
-      static CheckColors4(NN, nN) {
-        if (NN.length === 3 * nN) {
-          const nN = [];
-          for (let eN = 0; eN < NN.length; eN += 3) {
-            const tN = eN / 3 * 4;
-            nN[tN] = NN[eN], nN[tN + 1] = NN[eN + 1], nN[tN + 2] = NN[eN + 2], nN[tN + 3] = 1
+      static CheckColors4(ss, ws) {
+        if (ss.length === 3 * ws) {
+          const ws = [];
+          for (let Gs = 0; Gs < ss.length; Gs += 3) {
+            const us = Gs / 3 * 4;
+            ws[us] = ss[Gs], ws[us + 1] = ss[Gs + 1], ws[us + 2] = ss[Gs + 2], ws[us + 3] = 1
           }
-          return nN
+          return ws
         }
-        return NN
+        return ss
       }
     }
-    dN._V8PerformanceHack = new dN(.5, .5, .5, .5);
-    class LN {}
-    LN.Color3 = (0, tN.e)(3, rN.Black), LN.Color4 = (0, tN.e)(3, (() => new dN(0, 0, 0, 0)));
-    let BN = !1;
+    Ps._V8PerformanceHack = new Ps(.5, .5, .5, .5);
+    class xs {}
+    xs.Color3 = (0, us.b)(3, Us.Black), xs.Color4 = (0, us.b)(3, (() => new Ps(0, 0, 0, 0)));
+    let qs = !1;
 
-    function jN() {
-      BN || (BN = !0, Object.defineProperties(rN.prototype, {
+    function ks() {
+      qs || (qs = !0, Object.defineProperties(Us.prototype, {
         dimension: {
           value: [3]
         },
         rank: {
           value: 1
         }
-      }), Object.defineProperties(dN.prototype, {
+      }), Object.defineProperties(Ps.prototype, {
         dimension: {
           value: [4]
         },
         rank: {
           value: 1
         }
-      }), (0, uN.e)("BABYLON.Color3", rN), (0, uN.e)("BABYLON.Color4", dN))
+      }), (0, Es.c)("BABYLON.Color3", Us), (0, Es.c)("BABYLON.Color4", Ps))
     }
   },
-  41263: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => VN,
-      h: () => tN,
-      k: () => ON
+  41096: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => cs,
+      g: () => us,
+      j: () => ns
     });
-    const tN = 1 / 2.2,
-      ON = 2.2;
+    const us = 1 / 2.2,
+      ns = 2.2;
     Math.sqrt(5);
-    let VN = .001
+    let cs = .001
   },
-  41289: (NN, nN, eN) => {
-    function tN(NN) {
-      return parseInt(NN.toString().replace(/\W/g, ""))
+  41124: (ss, ws, Gs) => {
+    function us(ss) {
+      return parseInt(ss.toString().replace(/\W/g, ""))
     }
 
-    function ON(NN, nN) {
-      let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1401298e-51;
-      return Math.abs(NN - nN) <= eN
+    function ns(ss, ws) {
+      let Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1401298e-51;
+      return Math.abs(ss - ws) <= Gs
     }
 
-    function VN(NN, nN, eN) {
-      let tN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1401298e-51;
-      return NN < nN - tN || NN > eN + tN
+    function cs(ss, ws, Gs) {
+      let us = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1401298e-51;
+      return ss < ws - us || ss > Gs + us
     }
 
-    function uN(NN, nN) {
-      return NN === nN ? NN : Math.random() * (nN - NN) + NN
+    function Es(ss, ws) {
+      return ss === ws ? ss : Math.random() * (ws - ss) + ss
     }
 
-    function KN(NN, nN, eN) {
-      return NN + (nN - NN) * eN
+    function Ks(ss, ws, Gs) {
+      return ss + (ws - ss) * Gs
     }
 
-    function HN(NN, nN, eN) {
-      let tN = TN(nN - NN, 360);
-      return tN > 180 && (tN -= 360), NN + tN * dN(eN)
+    function bs(ss, ws, Gs) {
+      let us = Qs(ws - ss, 360);
+      return us > 180 && (us -= 360), ss + us * Ps(Gs)
     }
 
-    function FN(NN, nN, eN) {
-      let tN;
-      return tN = NN != nN ? dN((eN - NN) / (nN - NN)) : 0, tN
+    function os(ss, ws, Gs) {
+      let us;
+      return us = ss != ws ? Ps((Gs - ss) / (ws - ss)) : 0, us
     }
 
-    function fN(NN, nN, eN, tN, ON) {
-      const VN = ON * ON,
-        uN = ON * VN;
-      return NN * (2 * uN - 3 * VN + 1) + eN * (-2 * uN + 3 * VN) + nN * (uN - 2 * VN + ON) + tN * (uN - VN)
+    function Zs(ss, ws, Gs, us, ns) {
+      const cs = ns * ns,
+        Es = ns * cs;
+      return ss * (2 * Es - 3 * cs + 1) + Gs * (-2 * Es + 3 * cs) + ws * (Es - 2 * cs + ns) + us * (Es - cs)
     }
 
-    function rN(NN, nN, eN, tN, ON) {
-      const VN = ON * ON;
-      return 6 * (VN - ON) * NN + (3 * VN - 4 * ON + 1) * nN + 6 * (-VN + ON) * eN + (3 * VN - 2 * ON) * tN
+    function Us(ss, ws, Gs, us, ns) {
+      const cs = ns * ns;
+      return 6 * (cs - ns) * ss + (3 * cs - 4 * ns + 1) * ws + 6 * (-cs + ns) * Gs + (3 * cs - 2 * ns) * us
     }
 
-    function dN(NN) {
-      let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-        eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-      return Math.min(eN, Math.max(nN, NN))
+    function Ps(ss) {
+      let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      return Math.min(Gs, Math.max(ws, ss))
     }
 
-    function LN(NN) {
-      return NN -= 2 * Math.PI * Math.floor((NN + Math.PI) / (2 * Math.PI))
+    function xs(ss) {
+      return ss -= 2 * Math.PI * Math.floor((ss + Math.PI) / (2 * Math.PI))
     }
 
-    function BN(NN) {
-      const nN = NN.toString(16);
-      return NN <= 15 ? ("0" + nN).toUpperCase() : nN.toUpperCase()
+    function qs(ss) {
+      const ws = ss.toString(16);
+      return ss <= 15 ? ("0" + ws).toUpperCase() : ws.toUpperCase()
     }
 
-    function jN(NN) {
-      if (Math.log2) return Math.floor(Math.log2(NN));
-      if (NN < 0) return NaN;
-      if (0 === NN) return -1 / 0;
-      let nN = 0;
-      if (NN < 1) {
-        for (; NN < 1;) nN++, NN *= 2;
-        nN = -nN
-      } else if (NN > 1)
-        for (; NN > 1;) nN++, NN = Math.floor(NN / 2);
-      return nN
+    function ks(ss) {
+      if (Math.log2) return Math.floor(Math.log2(ss));
+      if (ss < 0) return NaN;
+      if (0 === ss) return -1 / 0;
+      let ws = 0;
+      if (ss < 1) {
+        for (; ss < 1;) ws++, ss *= 2;
+        ws = -ws
+      } else if (ss > 1)
+        for (; ss > 1;) ws++, ss = Math.floor(ss / 2);
+      return ws
     }
 
-    function TN(NN, nN) {
-      return NN - Math.floor(NN / nN) * nN
+    function Qs(ss, ws) {
+      return ss - Math.floor(ss / ws) * ws
     }
 
-    function hN(NN, nN, eN) {
-      return (NN - nN) / (eN - nN)
+    function Ms(ss, ws, Gs) {
+      return (ss - ws) / (Gs - ws)
     }
 
-    function RN(NN, nN, eN) {
-      return NN * (eN - nN) + nN
+    function ls(ss, ws, Gs) {
+      return ss * (Gs - ws) + ws
     }
 
-    function XN(NN, nN) {
-      let eN = TN(nN - NN, 360);
-      return eN > 180 && (eN -= 360), eN
+    function Cs(ss, ws) {
+      let Gs = Qs(ws - ss, 360);
+      return Gs > 180 && (Gs -= 360), Gs
     }
 
-    function YN(NN, nN) {
-      const eN = TN(NN, 2 * nN);
-      return nN - Math.abs(eN - nN)
+    function ms(ss, ws) {
+      const Gs = Qs(ss, 2 * ws);
+      return ws - Math.abs(Gs - ws)
     }
 
-    function gN(NN, nN, eN) {
-      let tN = dN(eN);
-      return tN = -2 * tN * tN * tN + 3 * tN * tN, nN * tN + NN * (1 - tN)
+    function gs(ss, ws, Gs) {
+      let us = Ps(Gs);
+      return us = -2 * us * us * us + 3 * us * us, ws * us + ss * (1 - us)
     }
 
-    function JN(NN, nN, eN) {
-      let tN;
-      return tN = Math.abs(nN - NN) <= eN ? nN : NN + Math.sign(nN - NN) * eN, tN
+    function rs(ss, ws, Gs) {
+      let us;
+      return us = Math.abs(ws - ss) <= Gs ? ws : ss + Math.sign(ws - ss) * Gs, us
     }
 
-    function iN(NN, nN, eN) {
-      const tN = XN(NN, nN);
-      let ON;
-      return ON = -eN < tN && tN < eN ? nN : JN(NN, nN = NN + tN, eN), ON
+    function Ds(ss, ws, Gs) {
+      const us = Cs(ss, ws);
+      let ns;
+      return ns = -Gs < us && us < Gs ? ws : rs(ss, ws = ss + us, Gs), ns
     }
 
-    function wN(NN, nN, eN) {
-      return (NN - nN) / (eN - nN)
+    function ys(ss, ws, Gs) {
+      return (ss - ws) / (Gs - ws)
     }
 
-    function ZN(NN, nN, eN) {
-      return (eN - nN) * NN + nN
+    function Fs(ss, ws, Gs) {
+      return (Gs - ws) * ss + ws
     }
 
-    function bN(NN, nN) {
-      const eN = NN % nN;
-      return 0 === eN ? nN : bN(nN, eN)
+    function zs(ss, ws) {
+      const Gs = ss % ws;
+      return 0 === Gs ? ws : zs(ws, Gs)
     }
-    eN.r(nN), eN.d(nN, {
-      Clamp: () => dN,
-      DeltaAngle: () => XN,
-      Denormalize: () => RN,
-      ExtractAsInt: () => tN,
-      Hermite: () => fN,
-      Hermite1stDerivative: () => rN,
-      HighestCommonFactor: () => bN,
-      ILog2: () => jN,
-      InverseLerp: () => FN,
-      Lerp: () => KN,
-      LerpAngle: () => HN,
-      MoveTowards: () => JN,
-      MoveTowardsAngle: () => iN,
-      Normalize: () => hN,
-      NormalizeRadians: () => LN,
-      OutsideRange: () => VN,
-      PercentToRange: () => ZN,
-      PingPong: () => YN,
-      RandomRange: () => uN,
-      RangeToPercent: () => wN,
-      Repeat: () => TN,
-      SmoothStep: () => gN,
-      ToHex: () => BN,
-      WithinEpsilon: () => ON
+    Gs.r(ws), Gs.d(ws, {
+      Clamp: () => Ps,
+      DeltaAngle: () => Cs,
+      Denormalize: () => ls,
+      ExtractAsInt: () => us,
+      Hermite: () => Zs,
+      Hermite1stDerivative: () => Us,
+      HighestCommonFactor: () => zs,
+      ILog2: () => ks,
+      InverseLerp: () => os,
+      Lerp: () => Ks,
+      LerpAngle: () => bs,
+      MoveTowards: () => rs,
+      MoveTowardsAngle: () => Ds,
+      Normalize: () => Ms,
+      NormalizeRadians: () => xs,
+      OutsideRange: () => cs,
+      PercentToRange: () => Fs,
+      PingPong: () => ms,
+      RandomRange: () => Es,
+      RangeToPercent: () => ys,
+      Repeat: () => Qs,
+      SmoothStep: () => gs,
+      ToHex: () => qs,
+      WithinEpsilon: () => ns
     })
   },
-  41267: (NN, nN, eN) => {
-    function tN(NN, nN) {
-      const eN = [];
-      for (let tN = 0; tN < NN; ++tN) eN.push(nN());
-      return eN
+  41101: (ss, ws, Gs) => {
+    function us(ss, ws) {
+      const Gs = [];
+      for (let us = 0; us < ss; ++us) Gs.push(ws());
+      return Gs
     }
 
-    function ON(NN, nN) {
-      return tN(NN, nN)
+    function ns(ss, ws) {
+      return us(ss, ws)
     }
-    eN.d(nN, {
-      e: () => tN,
-      i: () => ON,
-      l: () => uN
+    Gs.d(ws, {
+      b: () => us,
+      f: () => ns,
+      h: () => Es
     });
-    const VN = ["push", "splice", "pop", "shift", "unshift"];
+    const cs = ["push", "splice", "pop", "shift", "unshift"];
 
-    function uN(NN, nN) {
-      const eN = VN.map((eN => function(NN, nN, eN) {
-        const tN = NN[nN];
-        if ("function" !== typeof tN) return null;
-        const ON = function() {
-          const tN = NN.length,
-            VN = ON.previous.apply(NN, arguments);
-          return eN(nN, tN), VN
+    function Es(ss, ws) {
+      const Gs = cs.map((Gs => function(ss, ws, Gs) {
+        const us = ss[ws];
+        if ("function" !== typeof us) return null;
+        const ns = function() {
+          const us = ss.length,
+            cs = ns.previous.apply(ss, arguments);
+          return Gs(ws, us), cs
         };
-        return tN.next = ON, ON.previous = tN, NN[nN] = ON, () => {
-          const eN = ON.previous;
-          if (!eN) return;
-          const tN = ON.next;
-          tN ? (eN.next = tN, tN.previous = eN) : (eN.next = void 0, NN[nN] = eN), ON.next = void 0, ON.previous = void 0
+        return us.next = ns, ns.previous = us, ss[ws] = ns, () => {
+          const Gs = ns.previous;
+          if (!Gs) return;
+          const us = ns.next;
+          us ? (Gs.next = us, us.previous = Gs) : (Gs.next = void 0, ss[ws] = Gs), ns.next = void 0, ns.previous = void 0
         }
-      }(NN, eN, nN)));
+      }(ss, Gs, ws)));
       return () => {
-        for (const NN of eN) NN?.()
+        for (const ss of Gs) ss?.()
       }
     }
   },
-  41304: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => VN,
-      e: () => ON
+  41135: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => cs,
+      c: () => ns
     });
-    const tN = {};
+    const us = {};
 
-    function ON(NN, nN) {
-      tN[NN] = nN
+    function ns(ss, ws) {
+      us[ss] = ws
     }
 
-    function VN(NN) {
-      return tN[NN]
+    function cs(ss) {
+      return us[ss]
     }
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

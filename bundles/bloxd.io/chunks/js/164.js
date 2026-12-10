@@ -1,49 +1,49 @@
 export const id = 164;
 export const ids = [164];
 export const modules = {
-  39685: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => qN,
-      e: () => en,
-      g: () => mN,
-      h: () => Nn,
-      j: () => WN,
-      l: () => zN
+  39547: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => sw,
+      g: () => nw,
+      h: () => As,
+      k: () => Gw,
+      m: () => ds,
+      q: () => is
     });
-    var tN = eN(3143),
-      ON = eN(3157),
-      VN = eN(39662),
-      uN = eN(9102),
-      KN = eN(7024),
-      HN = eN(3153),
-      FN = eN(3145),
-      fN = eN(39689),
-      rN = eN(39698);
-    const dN = Reflect.apply,
-      LN = "undefined" === typeof Worker ? void 0 : Worker,
-      BN = LN?.prototype.postMessage,
-      jN = LN?.prototype.terminate,
-      TN = "undefined" === typeof EventTarget ? void 0 : EventTarget.prototype.addEventListener,
-      hN = "undefined" === typeof MessageEvent ? void 0 : Object.getOwnPropertyDescriptor(MessageEvent.prototype, "data")?.get,
-      RN = Object.getOwnPropertyDescriptor(Object.getPrototypeOf(Uint8Array.prototype), "buffer").get,
-      XN = function() {
+    var us = Gs(3018),
+      ns = Gs(3036),
+      cs = Gs(39515),
+      Es = Gs(8883),
+      Ks = Gs(6900),
+      bs = Gs(3029),
+      os = Gs(3021),
+      Zs = Gs(39556),
+      Us = Gs(39563);
+    const Ps = Reflect.apply,
+      xs = "undefined" === typeof Worker ? void 0 : Worker,
+      qs = xs?.prototype.postMessage,
+      ks = xs?.prototype.terminate,
+      Qs = "undefined" === typeof EventTarget ? void 0 : EventTarget.prototype.addEventListener,
+      Ms = "undefined" === typeof MessageEvent ? void 0 : Object.getOwnPropertyDescriptor(MessageEvent.prototype, "data")?.get,
+      ls = Object.getOwnPropertyDescriptor(Object.getPrototypeOf(Uint8Array.prototype), "buffer").get,
+      Cs = function() {
         try {
-          return (0, KN.k)(LN, "Worker", !0) && (0, KN.k)(BN, "postMessage") && (0, KN.k)(jN, "terminate") && (0, KN.k)(RN, "buffer") && void 0 !== TN && void 0 !== hN
+          return (0, Ks.m)(xs, "Worker", !0) && (0, Ks.m)(qs, "postMessage") && (0, Ks.m)(ks, "terminate") && (0, Ks.m)(ls, "buffer") && void 0 !== Qs && void 0 !== Ms
         } catch {
           return !1
         }
       }();
-    let YN = !1;
+    let ms = !1;
 
-    function gN() {
-      return XN && !YN
+    function gs() {
+      return Cs && !ms
     }
-    class JN {
+    class rs {
       worker = null;
       failed = !1;
       constructor() {
-        if (gN()) try {
-          this.worker = wN(), dN(TN, this.worker, ["error", () => {
+        if (gs()) try {
+          this.worker = ys(), Ps(Qs, this.worker, ["error", () => {
             this.failed = !0
           }])
         } catch {
@@ -51,125 +51,125 @@ export const modules = {
         }
       }
       take() {
-        const NN = this.worker;
-        if (this.worker = null, null !== NN && this.failed) throw dN(jN, NN, []), new Error("it did not run");
-        return NN
+        const ss = this.worker;
+        if (this.worker = null, null !== ss && this.failed) throw Ps(ks, ss, []), new Error("it did not run");
+        return ss
       }
       stop() {
-        const NN = this.worker;
-        this.worker = null, null !== NN && dN(jN, NN, [])
+        const ss = this.worker;
+        this.worker = null, null !== ss && Ps(ks, ss, [])
       }
     }
-    class iN {
+    class Ds {
       decoded;
       worker;
       reject;
-      constructor(NN, nN, eN, tN, VN) {
+      constructor(ss, ws, Gs, us, cs) {
         try {
-          this.worker = VN?.take() ?? wN()
-        } catch (KN) {
-          throw YN = !0, new Error(`The zstd decoder's worker did not start: ${(0,HN.c)(KN)}`)
+          this.worker = cs?.take() ?? ys()
+        } catch (Ks) {
+          throw ms = !0, new Error(`The zstd decoder's worker did not start: ${(0,bs.f)(Ks)}`)
         }
-        const uN = this.worker;
-        this.decoded = (0, ON.e)(((nN, ON) => {
-          this.reject = ON;
-          const VN = (NN, nN) => {
-            dN(TN, uN, [NN, nN])
+        const Es = this.worker;
+        this.decoded = (0, ns.h)(((ws, ns) => {
+          this.reject = ns;
+          const cs = (ss, ws) => {
+            Ps(Qs, Es, [ss, ws])
           };
-          VN("message", (NN => {
-            tN();
+          cs("message", (ss => {
+            us();
             try {
-              const tN = dN(hN, NN, []);
-              if (!0 === tN) nN();
+              const us = Ps(Ms, ss, []);
+              if (!0 === us) ws();
               else {
-                if ("string" === typeof tN) throw tN.startsWith(HN.b) && (YN = !0), new Error(tN);
-                eN(tN, dN(FN.z, tN, []))
+                if ("string" === typeof us) throw us.startsWith(bs.b) && (ms = !0), new Error(us);
+                Gs(us, Ps(os.p, us, []))
               }
-            } catch (KN) {
-              ON(KN)
+            } catch (Ks) {
+              ns(Ks)
             }
-          })), VN("error", (() => {
-            YN = !0, ON(new Error("The zstd decoder's worker did not run"))
-          })), VN("messageerror", (() => {
-            ON(new Error(`${NN}'s decoder sent a piece that could not be read`))
+          })), cs("error", (() => {
+            ms = !0, ns(new Error("The zstd decoder's worker did not run"))
+          })), cs("messageerror", (() => {
+            ns(new Error(`${ss}'s decoder sent a piece that could not be read`))
           }))
-        })), (0, FN.Y)(this.decoded), dN(BN, uN, [
-          [NN, nN]
+        })), (0, os.Q)(this.decoded), Ps(qs, Es, [
+          [ss, ws]
         ])
       }
-      push(NN) {
-        dN(BN, this.worker, [NN, [dN(RN, NN, [])]])
+      push(ss) {
+        Ps(qs, this.worker, [ss, [Ps(ls, ss, [])]])
       }
       end() {
-        dN(BN, this.worker, [null])
+        Ps(qs, this.worker, [null])
       }
       markWorkerFailed() {
-        YN = !0
+        ms = !0
       }
-      fail(NN) {
-        this.reject(NN), this.terminate()
+      fail(ss) {
+        this.reject(ss), this.terminate()
       }
       terminate() {
-        dN(jN, this.worker, [])
+        Ps(ks, this.worker, [])
       }
     }
 
-    function wN() {
-      if (globalThis.Worker !== LN) throw new Error("Worker is not the one the page loaded with");
-      return new Worker(new URL(eN.p + eN.u(89), eN.b), {
+    function ys() {
+      if (globalThis.Worker !== xs) throw new Error("Worker is not the one the page loaded with");
+      return new Worker(new URL(Gs.p + Gs.u(89), Gs.b), {
         name: "wasmZstdDecoder",
         type: "module"
       })
     }
-    const ZN = Reflect.apply,
-      bN = ArrayBuffer,
-      GN = "undefined" === typeof Response ? void 0 : Response,
-      sN = "undefined" === typeof ReadableStream ? void 0 : ReadableStream,
-      cN = function() {
-        let NN;
-        void 0 !== sN && new sN({
+    const Fs = Reflect.apply,
+      zs = ArrayBuffer,
+      Os = "undefined" === typeof Response ? void 0 : Response,
+      Is = "undefined" === typeof ReadableStream ? void 0 : ReadableStream,
+      es = function() {
+        let ss;
+        void 0 !== Is && new Is({
           __proto__: null,
-          start(nN) {
+          start(ws) {
             const {
-              enqueue: eN,
-              close: tN,
-              error: ON
-            } = Object.getPrototypeOf(nN);
-            NN = {
-              enqueue: eN,
-              close: tN,
-              error: ON
+              enqueue: Gs,
+              close: us,
+              error: ns
+            } = Object.getPrototypeOf(ws);
+            ss = {
+              enqueue: Gs,
+              close: us,
+              error: ns
             }
           }
         }, {
           __proto__: null
         });
-        return NN
+        return ss
       }(),
-      oN = function() {
+      Bs = function() {
         try {
-          return "undefined" !== typeof WebAssembly && "function" === typeof WebAssembly.compileStreaming && void 0 !== cN && (0, KN.k)(GN, "Response", !0) && (0, KN.k)(sN, "ReadableStream", !0) && (0, KN.k)(cN.enqueue, "enqueue") && (0, KN.k)(cN.close, "close") && (0, KN.k)(cN.error, "error") && (0, KN.k)(FN.bb, "body") && (0, KN.k)(FN.R, "getReader") && (0, KN.k)(FN.$, "read")
+          return "undefined" !== typeof WebAssembly && "function" === typeof WebAssembly.compileStreaming && void 0 !== es && (0, Ks.m)(Os, "Response", !0) && (0, Ks.m)(Is, "ReadableStream", !0) && (0, Ks.m)(es.enqueue, "enqueue") && (0, Ks.m)(es.close, "close") && (0, Ks.m)(es.error, "error") && (0, Ks.m)(os.S, "body") && (0, Ks.m)(os.L, "getReader") && (0, Ks.m)(os.R, "read")
         } catch {
           return !1
         }
       }();
-    async function yN(NN, nN, eN, tN, VN, uN, KN) {
-      const fN = new bN(nN),
+    async function Hs(ss, ws, Gs, us, cs, Es, Ks) {
+      const Zs = new zs(ws),
         {
-          controller: rN,
-          compiled: dN
-        } = function(NN) {
+          controller: Us,
+          compiled: Ps
+        } = function(ss) {
           try {
-            let NN;
-            const nN = new sN({
+            let ss;
+            const ws = new Is({
                 __proto__: null,
-                start(nN) {
-                  NN = nN
+                start(ws) {
+                  ss = ws
                 }
               }, {
                 __proto__: null
               }),
-              eN = new GN(nN, {
+              Gs = new Os(ws, {
                 __proto__: null,
                 headers: {
                   __proto__: null,
@@ -177,593 +177,593 @@ export const modules = {
                 }
               });
             return {
-              controller: NN,
-              compiled: (0, FN.Y)((0, FN.D)((0, FN.jb)(eN)))
+              controller: ss,
+              compiled: (0, os.Q)((0, os.u)((0, os.$)(Gs)))
             }
-          } catch (nN) {
-            throw new Error(`${NN} could not be streamed into a compile: ${(0,HN.c)(nN)}`)
+          } catch (ws) {
+            throw new Error(`${ss} could not be streamed into a compile: ${(0,bs.f)(ws)}`)
           }
-        }(NN),
+        }(ss),
         {
-          enqueue: LN,
-          close: BN,
-          error: jN
-        } = cN,
-        TN = NN => {
+          enqueue: xs,
+          close: qs,
+          error: ks
+        } = es,
+        Qs = ss => {
           try {
-            ZN(jN, rN, [NN])
+            Fs(ks, Us, [ss])
           } catch {}
         };
-      let hN = 0;
-      const RN = (eN, tN) => {
-        if (hN + tN > nN) throw new Error(`${NN} decoded past its module's ${nN} bytes`);
-        ZN(FN.cb, new FN.o(fN), [new FN.o(eN), hN]);
+      let Ms = 0;
+      const ls = (Gs, us) => {
+        if (Ms + us > ws) throw new Error(`${ss} decoded past its module's ${ws} bytes`);
+        Fs(os.U, new os.h(Zs), [new os.h(Gs), Ms]);
         try {
-          ZN(LN, rN, [new FN.o(fN, hN, tN)])
+          Fs(xs, Us, [new os.h(Zs, Ms, us)])
         } catch {}
-        hN += tN
+        Ms += us
       };
-      let XN, YN;
+      let Cs, ms;
       try {
-        XN = new iN(NN, nN, RN, tN, KN)
-      } catch (oN) {
-        throw TN(oN), oN
+        Cs = new Ds(ss, ws, ls, us, Ks)
+      } catch (Bs) {
+        throw Qs(Bs), Bs
       }
-      const gN = NN => {
-        XN.fail(NN), void 0 !== YN && CN(YN)
+      const gs = ss => {
+        Cs.fail(ss), void 0 !== ms && Ts(ms)
       };
-      let JN = !1;
-      eN.addEventListener("abort", (() => {
-        JN && XN.markWorkerFailed(), gN(new Error(`${NN} stalled`))
+      let rs = !1;
+      Gs.addEventListener("abort", (() => {
+        rs && Cs.markWorkerFailed(), gs(new Error(`${ss} stalled`))
       }), {
         once: !0
-      }), (0, ON.q)(dN, (() => {}), gN);
+      }), (0, ns.r)(Ps, (() => {}), gs);
       try {
-        let uN;
+        let Es;
         try {
-          uN = await fetch(NN, {
-            signal: eN
+          Es = await fetch(ss, {
+            signal: Gs
           })
-        } catch (oN) {
-          throw new Error(`Fetching ${NN} failed: ${(0,HN.c)(oN)}`)
+        } catch (Bs) {
+          throw new Error(`Fetching ${ss} failed: ${(0,bs.f)(Bs)}`)
         }
         const {
-          ok: KN,
-          status: fN,
-          body: rN
-        } = function(NN, nN) {
+          ok: Ks,
+          status: Zs,
+          body: Us
+        } = function(ss, ws) {
           try {
             const {
-              ok: NN,
-              status: eN
-            } = nN;
+              ok: ss,
+              status: Gs
+            } = ws;
             return {
-              ok: NN,
-              status: eN,
-              body: ZN(FN.bb, nN, [])
+              ok: ss,
+              status: Gs,
+              body: Fs(os.S, ws, [])
             }
           } catch {
-            throw new Error(`${NN} came in a response a page script made`)
+            throw new Error(`${ss} came in a response a page script made`)
           }
-        }(NN, uN);
-        if (!KN) throw new Error(`Fetching ${NN} failed: HTTP ${fN}`);
-        tN();
-        const dN = ZN(FN.R, rN, []);
-        YN = dN;
-        const LN = () => {
-          CN(dN)
+        }(ss, Es);
+        if (!Ks) throw new Error(`Fetching ${ss} failed: HTTP ${Zs}`);
+        us();
+        const Ps = Fs(os.L, Us, []);
+        ms = Ps;
+        const xs = () => {
+          Ts(Ps)
         };
-        for ((0, ON.q)(XN.decoded, LN, LN);;) {
-          let nN;
+        for ((0, ns.r)(Cs.decoded, xs, xs);;) {
+          let ws;
           try {
-            nN = await ZN(FN.$, dN, [])
-          } catch (oN) {
-            throw new Error(`Downloading ${NN} failed: ${(0,HN.c)(oN)}`)
+            ws = await Fs(os.R, Ps, [])
+          } catch (Bs) {
+            throw new Error(`Downloading ${ss} failed: ${(0,bs.f)(Bs)}`)
           }
-          if (nN.done) break;
-          tN(), XN.push(nN.value)
+          if (ws.done) break;
+          us(), Cs.push(ws.value)
         }
-        if (JN = !0, XN.end(), await XN.decoded, VN(), hN !== nN) throw new Error(`${NN} ended before its module did`)
-      } catch (oN) {
-        throw TN(oN), gN(oN), oN
+        if (rs = !0, Cs.end(), await Cs.decoded, cs(), Ms !== ws) throw new Error(`${ss} ended before its module did`)
+      } catch (Bs) {
+        throw Qs(Bs), gs(Bs), Bs
       }
-      XN.terminate();
+      Cs.terminate();
       try {
-        ZN(BN, rN, [])
+        Fs(qs, Us, [])
       } catch {}
-      const wN = await dN;
-      return void 0 !== uN && await (0, FN.A)(NN, new FN.o(fN), {
-        sha256: uN.sha256,
+      const ys = await Ps;
+      return void 0 !== Es && await (0, os.q)(ss, new os.h(Zs), {
+        sha256: Es.sha256,
         onMismatch: () => {}
-      }), wN
+      }), ys
     }
 
-    function CN(NN) {
+    function Ts(ss) {
       try {
-        (0, FN.Y)(NN.cancel())
+        (0, os.Q)(ss.cancel())
       } catch {}
     }
-    const MN = ".zst.bin",
-      DN = 1e3;
-    let pN = null;
+    const hs = ".zst.bin",
+      Ss = 1e3;
+    let ts = null;
 
-    function vN(NN) {
-      return pN ??= function() {
-        const NN = new Map,
-          nN = "bloxd_wasm_webgpu:5800113,bloxd_wasm_webgl:6362095,bloxd_wasm_webgl1:5210713,bloxd_wasm_workers:222024,bloxd_wasm_models:479401,bloxd_wasm_client:3845584";
-        for (const eN of nN?.split(",") ?? []) {
-          const [nN = "", tN] = eN.split(":"), ON = Number(tN);
-          Number.isInteger(ON) && ON > 0 && NN.set(nN, ON)
+    function Rs(ss) {
+      return ts ??= function() {
+        const ss = new Map,
+          ws = "bloxd_wasm_webgpu:5800113,bloxd_wasm_webgl:6362095,bloxd_wasm_webgl1:5210713,bloxd_wasm_workers:222024,bloxd_wasm_models:479401,bloxd_wasm_client:3845584";
+        for (const Gs of ws?.split(",") ?? []) {
+          const [ws = "", us] = Gs.split(":"), ns = Number(us);
+          Number.isInteger(ns) && ns > 0 && ss.set(ws, ns)
         }
-        return NN
-      }(), pN.get(NN)
+        return ss
+      }(), ts.get(ss)
     }
-    async function IN(NN, nN) {
-      let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const tN = vN(NN.name);
-      if (void 0 === tN) return SN(await kN(NN, nN, eN), "cold-wasm");
-      const VN = oN ? new JN : null;
-      let uN;
+    async function Ws(ss, ws) {
+      let Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const us = Rs(ss.name);
+      if (void 0 === us) return Vs(await Ls(ss, ws, Gs), "cold-wasm");
+      const cs = Bs ? new rs : null;
+      let Es;
       try {
-        if ((0, rN.e)(NN.url()) && await async function(NN) {
-            const nN = new AbortController;
-            let eN;
-            const tN = (0, ON.e)((NN => {
-              eN = setTimeout((() => {
-                nN.abort(), NN(null)
-              }), DN)
+        if ((0, Us.e)(ss.url()) && await async function(ss) {
+            const ws = new AbortController;
+            let Gs;
+            const us = (0, ns.h)((ss => {
+              Gs = setTimeout((() => {
+                ws.abort(), ss(null)
+              }), Ss)
             }));
             try {
-              const eN = fetch(NN.href, {
+              const Gs = fetch(ss.href, {
                   cache: "only-if-cached",
                   mode: "same-origin",
-                  signal: nN.signal
+                  signal: ws.signal
                 }),
-                VN = await (0, ON.n)([eN, tN]);
-              return !!VN?.ok && ((0, FN.Y)(VN.body.cancel()), !0)
+                cs = await (0, ns.q)([Gs, us]);
+              return !!cs?.ok && ((0, os.Q)(cs.body.cancel()), !0)
             } catch {
               return !1
             } finally {
-              clearTimeout(eN)
+              clearTimeout(Gs)
             }
-          }(NN.url())) return VN?.stop(), await async function(NN, nN, eN, tN) {
-          let ON = !1;
-          const VN = eN && {
-            sha256: eN.sha256,
+          }(ss.url())) return cs?.stop(), await async function(ss, ws, Gs, us) {
+          let ns = !1;
+          const cs = Gs && {
+            sha256: Gs.sha256,
             onMismatch: () => {
-              ON = !0
+              ns = !0
             }
           };
           try {
-            return SN(await kN(NN, VN, {
-              ...tN,
+            return Vs(await Ls(ss, cs, {
+              ...us,
               reloadOnMismatch: !1
             }), "warm")
-          } catch (uN) {
-            const VN = await UN(NN, nN, eN, null);
-            if (null === VN) {
-              if (!ON) throw uN;
-              console.warn(`${(0,HN.c)(uN)}: downloading it again past the HTTP cache`);
-              const nN = await kN(NN, eN, {
-                ...tN,
+          } catch (Es) {
+            const cs = await ps(ss, ws, Gs, null);
+            if (null === cs) {
+              if (!ns) throw Es;
+              console.warn(`${(0,bs.f)(Es)}: downloading it again past the HTTP cache`);
+              const ws = await Ls(ss, Gs, {
+                ...us,
                 reload: !0
               });
-              return eN?.onReloaded?.(), SN(nN, "warm-reloaded")
+              return Gs?.onReloaded?.(), Vs(ws, "warm-reloaded")
             }
-            return console.warn(`${NN.url().href} from the HTTP cache failed: ${(0,HN.c)(uN)}: loaded its copy instead`), (0, fN.j)(NN), SN(VN, ON ? "warm-refused" : "warm-broken")
+            return console.warn(`${ss.url().href} from the HTTP cache failed: ${(0,bs.f)(Es)}: loaded its copy instead`), (0, Zs.g)(ss), Vs(cs, ns ? "warm-refused" : "warm-broken")
           }
-        }(NN, tN, nN, eN);
-        uN = await UN(NN, tN, nN, VN)
+        }(ss, us, ws, Gs);
+        Es = await ps(ss, us, ws, cs)
       } finally {
-        VN?.stop()
+        cs?.stop()
       }
-      return null !== uN ? ((0, fN.l)(NN), SN(uN, "cold-worker")) : SN(await kN(NN, nN, eN), "cold-wasm")
+      return null !== Es ? ((0, Zs.k)(ss), Vs(Es, "cold-worker")) : Vs(await Ls(ss, ws, Gs), "cold-wasm")
     }
 
-    function SN(NN, nN) {
+    function Vs(ss, ws) {
       return {
         __proto__: null,
-        module: NN,
-        path: nN
+        module: ss,
+        path: ws
       }
     }
 
-    function kN(NN, nN, eN) {
-      return void 0 === vN(NN.name) ? (0, FN.J)(NN.url(), nN, eN) : (0, FN.J)(NN.url(), nN, {
-        ...eN,
+    function Ls(ss, ws, Gs) {
+      return void 0 === Rs(ss.name) ? (0, os.z)(ss.url(), ws, Gs) : (0, os.z)(ss.url(), ws, {
+        ...Gs,
         hideThen: !0,
         onDownloaded: () => {
-          (0, rN.n)(NN.url()), eN.onDownloaded?.()
+          (0, Us.j)(ss.url()), Gs.onDownloaded?.()
         }
       })
     }
-    async function UN(NN, nN, eN, tN) {
-      if (!oN || !gN()) return null;
-      const ON = NN.url(),
-        VN = `${ON.href}${MN}`;
+    async function ps(ss, ws, Gs, us) {
+      if (!Bs || !gs()) return null;
+      const ns = ss.url(),
+        cs = `${ns.href}${hs}`;
       try {
-        return await (0, FN.gb)(VN, ((NN, ON, uN) => yN(VN, nN, NN, ON, uN, eN, tN)))
-      } catch (uN) {
-        return console.warn(`${(0,HN.c)(uN)}: loading ${ON.href} instead`), null
+        return await (0, os.X)(cs, ((ss, ns, Es) => Hs(cs, ws, ss, ns, Es, Gs, us)))
+      } catch (Es) {
+        return console.warn(`${(0,bs.f)(Es)}: loading ${ns.href} instead`), null
       }
     }
-    let QN = null,
-      lN = !1;
-    const xN = new Map,
-      aN = new Map;
-    let PN = null;
+    let vs = null,
+      Ys = !1;
+    const as = new Map,
+      fs = new Map;
+    let Ns = null;
 
-    function EN(NN) {
-      const nN = nN => NN.filter((NN => xN.get(NN)?.state === nN)).length,
-        eN = nN("compiled");
-      return eN > 0 && eN === NN.length ? "compiled" : eN + nN("compiling") > 0 ? "compiling" : "none"
+    function Xs(ss) {
+      const ws = ws => ss.filter((ss => as.get(ss)?.state === ws)).length,
+        Gs = ws("compiled");
+      return Gs > 0 && Gs === ss.length ? "compiled" : Gs + ws("compiling") > 0 ? "compiling" : "none"
     }
 
-    function mN() {
-      return PN ?? EN([...xN.keys()])
+    function As() {
+      return Ns ?? Xs([...as.keys()])
     }
 
-    function WN(NN, nN, eN) {
-      return null === QN ? QN = AN(NN, nN, eN?.memoryMaximumBytes) : NN !== QN.build ? console.warn(`Bloxd wasm: ${NN.name} was asked for after ${QN.build.name} started loading, which this thread keeps`) : nN.name !== QN.workers.name && console.warn(`Bloxd wasm: ${nN.name} was asked for workers after ${QN.workers.name}, which this thread keeps`), eN?.reloadFailedDownload && !lN && (0, tN.Y)() && (lN = !0, QN = AN(QN.build, QN.workers, QN.memoryMaximumBytes)), QN.loaded
+    function ds(ss, ws, Gs) {
+      return null === vs ? vs = ww(ss, ws, Gs?.memoryMaximumBytes) : ss !== vs.build ? console.warn(`Bloxd wasm: ${ss.name} was asked for after ${vs.build.name} started loading, which this thread keeps`) : ws.name !== vs.workers.name && console.warn(`Bloxd wasm: ${ws.name} was asked for workers after ${vs.workers.name}, which this thread keeps`), Gs?.reloadFailedDownload && !Ys && (0, us.U)() && (Ys = !0, vs = ww(vs.build, vs.workers, vs.memoryMaximumBytes)), vs.loaded
     }
 
-    function zN(NN) {
-      return null === QN ? (0, ON.e)((NN => {
-        NN(!1)
-      })) : ((0, tN.V)() && (QN = AN(QN.build, QN.workers, NN ?? QN.memoryMaximumBytes)), QN.loaded)
+    function is(ss) {
+      return null === vs ? (0, ns.h)((ss => {
+        ss(!1)
+      })) : ((0, us.T)() && (vs = ww(vs.build, vs.workers, ss ?? vs.memoryMaximumBytes)), vs.loaded)
     }
 
-    function qN(NN, nN) {
-      if (null !== QN) return (0, ON.d)([]);
-      const eN = NN.filter((NN => !xN.has(NN.name))).map((NN => {
-        const eN = new AbortController,
-          tN = () => {
-            KN.downloaded = !1, null !== QN && eN.abort()
+    function sw(ss, ws) {
+      if (null !== vs) return (0, ns.e)([]);
+      const Gs = ss.filter((ss => !as.has(ss.name))).map((ss => {
+        const Gs = new AbortController,
+          us = () => {
+            Ks.downloaded = !1, null !== vs && Gs.abort()
           },
-          KN = {
-            compiled: (0, VN.d)((() => kN(NN, (0, uN.c)(NN.name, "ahead"), {
-              priority: nN,
-              HV: eN.signal,
+          Ks = {
+            compiled: (0, cs.b)((() => Ls(ss, (0, Es.e)(ss.name, "ahead"), {
+              priority: ws,
+              Kc: Gs.signal,
               onDownloaded: () => {
-                KN.downloaded = !0
+                Ks.downloaded = !0
               },
-              onRefetch: tN,
+              onRefetch: us,
               retries: {
-                onRetry: tN
+                onRetry: us
               }
             }))),
-            cancel: eN,
+            cancel: Gs,
             downloaded: !1,
             state: "compiling"
           };
-        return xN.set(NN.name, KN), (0, ON.e)((nN => {
-          (0, ON.q)(KN.compiled, (() => {
-            KN.downloaded = !0, KN.state = "compiled", nN()
-          }), (tN => {
-            KN.state = "failed", eN.signal.aborted || console.warn(`Bloxd wasm: ${NN.name}'s compile ahead of the load failed: the load compiles it afresh`, tN), nN()
+        return as.set(ss.name, Ks), (0, ns.h)((ws => {
+          (0, ns.r)(Ks.compiled, (() => {
+            Ks.downloaded = !0, Ks.state = "compiled", ws()
+          }), (us => {
+            Ks.state = "failed", Gs.signal.aborted || console.warn(`Bloxd wasm: ${ss.name}'s compile ahead of the load failed: the load compiles it afresh`, us), ws()
           }))
         }))
       }));
-      return (0, ON.d)(eN)
+      return (0, ns.e)(Gs)
     }
 
-    function AN(NN, nN, eN) {
-      PN ??= EN(nN.name === NN.name ? [NN.name] : [NN.name, nN.name]);
-      const VN = (0, tN.D)((async () => {
-        (0, KN.A)(), aN.clear();
-        const eN = nn(NN),
-          tN = nN.name === NN.name ? eN : nn(nN);
+    function ww(ss, ws, Gs) {
+      Ns ??= Xs(ws.name === ss.name ? [ss.name] : [ss.name, ws.name]);
+      const cs = (0, us.B)((async () => {
+        (0, Ks.K)(), fs.clear();
+        const Gs = uw(ss),
+          us = ws.name === ss.name ? Gs : uw(ws);
         for (const {
-            cancel: NN
+            cancel: ss
           }
-          of xN.values()) NN.abort();
-        xN.clear(), await (0, ON.d)([eN, tN]);
-        const VN = await eN,
-          uN = await tN;
-        return (0, KN.A)(), {
-          module: VN,
-          workerModule: uN
+          of as.values()) ss.abort();
+        as.clear(), await (0, ns.e)([Gs, us]);
+        const cs = await Gs,
+          Es = await us;
+        return (0, Ks.K)(), {
+          module: cs,
+          workerModule: Es
         }
-      }), NN, eN);
+      }), ss, Gs);
       return {
-        build: NN,
-        workers: nN,
-        memoryMaximumBytes: eN,
-        loaded: VN
+        build: ss,
+        workers: ws,
+        memoryMaximumBytes: Gs,
+        loaded: cs
       }
     }
 
-    function Nn(NN) {
-      return aN.get(NN)
+    function Gw(ss) {
+      return fs.get(ss)
     }
 
-    function nn(NN) {
-      let nN = performance.now();
-      const eN = xN.get(NN.name);
-      xN.delete(NN.name);
-      const tN = !0 === eN?.downloaded ? eN : void 0;
-      return void 0 !== eN && void 0 === tN && eN.cancel.abort(), (0, ON.e)(((eN, uN) => {
-        const KN = (tN, ON) => {
-            aN.set(NN.name, {
-              path: ON,
-              ms: performance.now() - nN
-            }), eN(tN)
+    function uw(ss) {
+      let ws = performance.now();
+      const Gs = as.get(ss.name);
+      as.delete(ss.name);
+      const us = !0 === Gs?.downloaded ? Gs : void 0;
+      return void 0 !== Gs && void 0 === us && Gs.cancel.abort(), (0, ns.h)(((Gs, Es) => {
+        const Ks = (us, ns) => {
+            fs.set(ss.name, {
+              path: ns,
+              ms: performance.now() - ws
+            }), Gs(us)
           },
-          HN = () => {
-            (0, ON.q)(tn(NN, "load", {}, (() => {
-              (0, VN.i)() && (nN = performance.now())
-            })), (NN => {
+          bs = () => {
+            (0, ns.r)(Ew(ss, "load", {}, (() => {
+              (0, cs.i)() && (ws = performance.now())
+            })), (ss => {
               let {
-                module: nN,
-                path: eN
-              } = NN;
-              KN(nN, eN)
-            }), uN)
+                module: ws,
+                path: Gs
+              } = ss;
+              Ks(ws, Gs)
+            }), Es)
           };
-        void 0 === tN ? HN() : (0, ON.q)(tN.compiled, (NN => {
-          KN(NN, "ahead")
-        }), HN)
+        void 0 === us ? bs() : (0, ns.r)(us.compiled, (ss => {
+          Ks(ss, "ahead")
+        }), bs)
       }))
     }
-    async function en(NN, nN) {
+    async function nw(ss, ws) {
       const {
-        module: eN
-      } = await tn(NN, "optional", {
-        retries: nN
+        module: Gs
+      } = await Ew(ss, "optional", {
+        retries: ws
       });
-      return eN
+      return Gs
     }
-    async function tn(NN, nN) {
-      let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
-        tN = arguments.length > 3 ? arguments[3] : void 0;
-      const ON = () => (tN?.(), IN(NN, (0, uN.c)(NN.name, nN), eN));
-      return await ("optional" === nN ? (0, VN.f)(ON) : (0, VN.d)(ON))
+    async function Ew(ss, ws) {
+      let Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
+        us = arguments.length > 3 ? arguments[3] : void 0;
+      const ns = () => (us?.(), Ws(ss, (0, Es.e)(ss.name, ws), Gs));
+      return await ("optional" === ws ? (0, cs.e)(ns) : (0, cs.b)(ns))
     }
   },
-  39662: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => HN,
-      f: () => FN,
-      i: () => fN,
-      k: () => VN
+  39515: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => bs,
+      e: () => os,
+      i: () => Zs,
+      j: () => cs
     });
-    var tN = eN(3157);
-    let ON = null;
+    var us = Gs(3036);
+    let ns = null;
 
-    function VN() {
-      if (null === ON) {
-        const NN = (0, tN.e)((NN => {
-          NN()
+    function cs() {
+      if (null === ns) {
+        const ss = (0, us.h)((ss => {
+          ss()
         }));
-        ON = {
-          core: NN,
-          optional: NN
+        ns = {
+          core: ss,
+          optional: ss
         }
       }
     }
 
-    function uN(NN) {
-      return (0, tN.e)((nN => {
-        const eN = () => {
-          nN()
+    function Es(ss) {
+      return (0, us.h)((ws => {
+        const Gs = () => {
+          ws()
         };
-        (0, tN.q)(NN, eN, eN)
+        (0, us.r)(ss, Gs, Gs)
       }))
     }
 
-    function KN(NN, nN) {
-      return (0, tN.e)(((eN, ON) => {
-        const VN = () => {
-          let NN;
+    function Ks(ss, ws) {
+      return (0, us.h)(((Gs, ns) => {
+        const cs = () => {
+          let ss;
           try {
-            NN = nN()
-          } catch (VN) {
-            return void ON(VN)
-          }(0, tN.q)(NN, eN, ON)
+            ss = ws()
+          } catch (cs) {
+            return void ns(cs)
+          }(0, us.r)(ss, Gs, ns)
         };
-        (0, tN.q)(NN, VN, VN)
+        (0, us.r)(ss, cs, cs)
       }))
     }
 
-    function HN(NN) {
-      if (null === ON) return NN();
-      const nN = KN(ON.core, NN);
-      return ON.core = uN(nN), nN
+    function bs(ss) {
+      if (null === ns) return ss();
+      const ws = Ks(ns.core, ss);
+      return ns.core = Es(ws), ws
     }
 
-    function FN(NN) {
-      if (null === ON) return NN();
-      const nN = ON.optional,
-        eN = KN((0, tN.e)((NN => {
-          const eN = () => {
-              NN()
+    function os(ss) {
+      if (null === ns) return ss();
+      const ws = ns.optional,
+        Gs = Ks((0, us.h)((ss => {
+          const Gs = () => {
+              ss()
             },
-            VN = () => {
-              (0, tN.q)((0, tN.e)((NN => {
-                const nN = () => {
-                  const eN = ON?.core;
-                  if (void 0 === eN) return void NN();
-                  const VN = () => {
-                    ON?.core === eN ? NN() : nN()
+            cs = () => {
+              (0, us.r)((0, us.h)((ss => {
+                const ws = () => {
+                  const Gs = ns?.core;
+                  if (void 0 === Gs) return void ss();
+                  const cs = () => {
+                    ns?.core === Gs ? ss() : ws()
                   };
-                  (0, tN.q)(eN, VN, VN)
+                  (0, us.r)(Gs, cs, cs)
                 };
-                nN()
-              })), eN, eN)
+                ws()
+              })), Gs, Gs)
             };
-          (0, tN.q)(nN, VN, VN)
-        })), NN);
-      return ON.optional = uN(eN), eN
+          (0, us.r)(ws, cs, cs)
+        })), ss);
+      return ns.optional = Es(Gs), Gs
     }
 
-    function fN() {
-      return null !== ON
+    function Zs() {
+      return null !== ns
     }
   },
-  9102: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => uN
+  8883: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => Es
     });
-    var tN = eN(3145),
-      ON = eN(7037),
-      VN = eN(7024);
+    var us = Gs(3021),
+      ns = Gs(6909),
+      cs = Gs(6900);
 
-    function uN(NN, nN) {
-      const eN = Object.prototype.hasOwnProperty.call(ON.b, NN) ? ON.b[NN]() : void 0;
-      if (void 0 !== eN) return {
-        sha256: eN,
+    function Es(ss, ws) {
+      const Gs = Object.prototype.hasOwnProperty.call(ns.b, ss) ? ns.b[ss]() : void 0;
+      if (void 0 !== Gs) return {
+        sha256: Gs,
         onMismatch: () => {
-          (0, VN.z)(NN, nN)
+          (0, cs.I)(ss, ws)
         },
         onReloaded: () => {
-          (0, VN.z)(NN, "reload")
+          (0, cs.I)(ss, "reload")
         }
       };
-      throw new tN.k(`${NN} has no release digest, so this build refuses it`)
+      throw new us.f(`${ss} has no release digest, so this build refuses it`)
     }
   },
-  39689: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => fN,
-      g: () => rN,
-      j: () => FN,
-      l: () => HN
+  39556: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => Zs,
+      e: () => Us,
+      g: () => os,
+      k: () => bs
     });
-    var tN = eN(3153),
-      ON = eN(3145),
-      VN = eN(39698);
-    const uN = new Map;
-    let KN = null;
+    var us = Gs(3029),
+      ns = Gs(3021),
+      cs = Gs(39563);
+    const Es = new Map;
+    let Ks = null;
 
-    function HN(NN) {
-      const nN = NN.url();
-      uN.set(nN.href, {
-        url: nN,
-        replace: !0 === uN.get(nN.href)?.replace
+    function bs(ss) {
+      const ws = ss.url();
+      Es.set(ws.href, {
+        url: ws,
+        replace: !0 === Es.get(ws.href)?.replace
       })
     }
 
-    function FN(NN) {
-      const nN = NN.url();
-      (0, VN.k)(nN), uN.set(nN.href, {
-        url: nN,
+    function os(ss) {
+      const ws = ss.url();
+      (0, cs.h)(ws), Es.set(ws.href, {
+        url: ws,
         replace: !0
       })
     }
 
-    function fN() {
-      let NN = 0;
+    function Zs() {
+      let ss = 0;
       for (const {
-          url: nN,
-          replace: eN
+          url: ws,
+          replace: Gs
         }
-        of uN.values())(0, VN.g)(nN, eN) && NN++;
+        of Es.values())(0, cs.f)(ws, Gs) && ss++;
       return {
-        due: uN.size - NN,
-        filledBefore: NN
+        due: Es.size - ss,
+        filledBefore: ss
       }
     }
 
-    function rN() {
-      return KN ??= async function() {
-        const NN = {
+    function Us() {
+      return Ks ??= async function() {
+        const ss = {
           downloaded: 0,
           failed: 0
         };
-        for (const [eN, {
-            url: KN,
-            replace: HN
-          }] of [...uN])
-          if ((0, VN.g)(KN, HN)) uN.delete(eN);
+        for (const [Gs, {
+            url: Ks,
+            replace: bs
+          }] of [...Es])
+          if ((0, cs.f)(Ks, bs)) Es.delete(Gs);
           else {
             try {
-              await (0, ON.L)(KN, {
+              await (0, ns.D)(Ks, {
                 priority: "low",
-                cache: HN ? "reload" : "default",
+                cache: bs ? "reload" : "default",
                 keep: !1
               })
-            } catch (nN) {
-              console.warn(`Bloxd wasm: ${eN} didn't download for the HTTP cache: its next load takes its copy again: ${(0,tN.c)(nN)}`), NN.failed++;
+            } catch (ws) {
+              console.warn(`Bloxd wasm: ${Gs} didn't download for the HTTP cache: its next load takes its copy again: ${(0,us.f)(ws)}`), ss.failed++;
               continue
             }
-            uN.delete(eN), (0, VN.p)(KN, HN), NN.downloaded++
-          } return NN
+            Es.delete(Gs), (0, cs.n)(Ks, bs), ss.downloaded++
+          } return ss
       }().finally((() => {
-        KN = null
-      })), KN
+        Ks = null
+      })), Ks
     }
   },
-  39698: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => rN,
-      g: () => jN,
-      k: () => LN,
-      n: () => dN,
-      p: () => TN
+  39563: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => Us,
+      f: () => ks,
+      h: () => xs,
+      j: () => Ps,
+      n: () => Qs
     });
-    const tN = "bloxd-wasmDownloaded",
-      ON = "bloxd-wasmFilled",
-      VN = 12;
+    const us = "bloxd-wasmDownloaded",
+      ns = "bloxd-wasmFilled",
+      cs = 12;
 
-    function uN(NN) {
-      return NN.pathname.slice(NN.pathname.lastIndexOf("/") + 1)
+    function Es(ss) {
+      return ss.pathname.slice(ss.pathname.lastIndexOf("/") + 1)
     }
 
-    function KN(NN) {
+    function Ks(ss) {
       try {
         if ("undefined" === typeof localStorage) return null;
-        const nN = JSON.parse(localStorage.getItem(NN) ?? "[]");
-        return Array.isArray(nN) ? nN.filter((NN => "string" === typeof NN)) : []
-      } catch (nN) {
-        return console.warn(`Bloxd wasm: the record ${NN} could not be read: taking it as empty`, nN), null
+        const ws = JSON.parse(localStorage.getItem(ss) ?? "[]");
+        return Array.isArray(ws) ? ws.filter((ss => "string" === typeof ss)) : []
+      } catch (ws) {
+        return console.warn(`Bloxd wasm: the record ${ss} could not be read: taking it as empty`, ws), null
       }
     }
 
-    function HN(NN, nN, eN) {
+    function bs(ss, ws, Gs) {
       try {
-        localStorage.setItem(NN, JSON.stringify(nN.slice(-VN)))
-      } catch (tN) {
-        console.warn(`Bloxd wasm: ${eN}`, tN)
+        localStorage.setItem(ss, JSON.stringify(ws.slice(-cs)))
+      } catch (us) {
+        console.warn(`Bloxd wasm: ${Gs}`, us)
       }
     }
 
-    function FN(NN, nN) {
-      return NN.filter((NN => NN !== nN))
+    function os(ss, ws) {
+      return ss.filter((ss => ss !== ws))
     }
 
-    function fN(NN, nN, eN) {
-      const tN = KN(NN);
-      null !== tN && HN(NN, [...FN(tN, nN), nN], eN)
+    function Zs(ss, ws, Gs) {
+      const us = Ks(ss);
+      null !== us && bs(ss, [...os(us, ws), ws], Gs)
     }
 
-    function rN(NN) {
-      return function(NN, nN) {
-        return KN(NN)?.includes(uN(nN)) ?? !1
-      }(tN, NN)
+    function Us(ss) {
+      return function(ss, ws) {
+        return Ks(ss)?.includes(Es(ws)) ?? !1
+      }(us, ss)
     }
 
-    function dN(NN) {
-      fN(tN, uN(NN), `${uN(NN)} could not be recorded as downloaded: a later join asks the HTTP cache nothing for it`)
+    function Ps(ss) {
+      Zs(us, Es(ss), `${Es(ss)} could not be recorded as downloaded: a later join asks the HTTP cache nothing for it`)
     }
 
-    function LN(NN) {
-      const nN = KN(tN),
-        eN = uN(NN);
-      !0 === nN?.includes(eN) && HN(tN, FN(nN, eN), `${eN} could not be dropped from the record of downloads: a later join asks the HTTP cache for it`)
+    function xs(ss) {
+      const ws = Ks(us),
+        Gs = Es(ss);
+      !0 === ws?.includes(Gs) && bs(us, os(ws, Gs), `${Gs} could not be dropped from the record of downloads: a later join asks the HTTP cache for it`)
     }
 
-    function BN(NN, nN) {
-      return nN ? `${uN(NN)}#replace` : uN(NN)
+    function qs(ss, ws) {
+      return ws ? `${Es(ss)}#replace` : Es(ss)
     }
 
-    function jN(NN, nN) {
-      return KN(ON)?.includes(BN(NN, nN)) ?? !1
+    function ks(ss, ws) {
+      return Ks(ns)?.includes(qs(ss, ws)) ?? !1
     }
 
-    function TN(NN, nN) {
-      fN(ON, BN(NN, nN), `${uN(NN)} could not be recorded as downloaded for the HTTP cache: a later session may download it again`), dN(NN)
+    function Qs(ss, ws) {
+      Zs(ns, qs(ss, ws), `${Es(ss)} could not be recorded as downloaded for the HTTP cache: a later session may download it again`), Ps(ss)
     }
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

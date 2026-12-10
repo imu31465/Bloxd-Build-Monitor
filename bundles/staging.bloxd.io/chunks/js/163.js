@@ -1,796 +1,796 @@
 export const id = 163;
 export const ids = [163];
 export const modules = {
-  9100: (NN, nN, eN) => {
-    eN.r(nN), eN.d(nN, {
-      loadPageShaderPackCompiler: () => Bn
+  8875: (ss, ws, Gs) => {
+    Gs.r(ws), Gs.d(ws, {
+      loadPageShaderPackCompiler: () => kw
     });
-    var tN = {};
-    eN.r(tN), eN.d(tN, {
-      MuN: () => ON,
-      Tm: () => VN,
-      default: () => aN,
-      DuN: () => uN,
-      puN: () => KN,
-      initSync: () => xN,
-      OF: () => HN,
-      vuN: () => FN,
-      IuN: () => fN,
-      SuN: () => rN,
-      Uy: () => dN,
-      kuN: () => LN,
-      Jm: () => BN,
-      UuN: () => jN
+    var us = {};
+    Gs.r(us), Gs.d(us, {
+      nJs: () => ns,
+      Qp: () => cs,
+      default: () => fs,
+      cJs: () => Es,
+      EJs: () => Ks,
+      initSync: () => as,
+      Do: () => bs,
+      JJs: () => os,
+      KJs: () => Zs,
+      jJs: () => Us,
+      mI: () => Ps,
+      bJs: () => xs,
+      Ip: () => qs,
+      oJs: () => ks
     });
-    class ON {
-      static __wrap(NN) {
-        const nN = Object.create(ON.prototype);
-        return nN.__wbg_ptr = NN, hN.register(nN, nN.__wbg_ptr, nN), nN
+    class ns {
+      static __wrap(ss) {
+        const ws = Object.create(ns.prototype);
+        return ws.__wbg_ptr = ss, Ms.register(ws, ws.__wbg_ptr, ws), ws
       }
       __destroy_into_raw() {
-        const NN = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, hN.unregister(this), NN
+        const ss = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, Ms.unregister(this), ss
       }
       free() {
-        const NN = this.__destroy_into_raw();
-        UN.YrxW(NN, 0)
+        const ss = this.__destroy_into_raw();
+        ps.xsw7(ss, 0)
       }
-      get QuN() {
-        let NN, nN;
+      get ZJs() {
+        let ss, ws;
         try {
-          const eN = UN.T4p5(this.__wbg_ptr);
-          return NN = eN[0], nN = eN[1], iN(eN[0], eN[1])
+          const Gs = ps.YTJA(this.__wbg_ptr);
+          return ss = Gs[0], ws = Gs[1], Ds(Gs[0], Gs[1])
         } finally {
-          UN.oyI3(NN, nN, 1)
+          ps.cXEW(ss, ws, 1)
         }
       }
       get features() {
-        const NN = UN.jA9K(this.__wbg_ptr);
-        var nN = XN(NN[0], NN[1]);
-        return UN.oyI3(NN[0], 4 * NN[1], 4), nN
+        const ss = ps.SHLE(this.__wbg_ptr);
+        var ws = Cs(ss[0], ss[1]);
+        return ps.cXEW(ss[0], 4 * ss[1], 4), ws
       }
       get hooks() {
-        const NN = UN.c33G(this.__wbg_ptr);
-        var nN = YN(NN[0], NN[1]).slice();
-        return UN.oyI3(NN[0], 1 * NN[1], 1), nN
+        const ss = ps.M9hu(this.__wbg_ptr);
+        var ws = ms(ss[0], ss[1]).slice();
+        return ps.cXEW(ss[0], 1 * ss[1], 1), ws
       }
-      mapValidationMessage(NN, nN, eN, tN, ON) {
-        let VN, uN;
+      mapValidationMessage(ss, ws, Gs, us, ns) {
+        let cs, Es;
         try {
-          const FN = UN.yxjy(this.__wbg_ptr, NN, nN, eN, RN(tN), RN(ON));
-          var KN = FN[0],
-            HN = FN[1];
-          if (FN[3]) throw KN = 0, HN = 0, MN(FN[2]);
-          return VN = KN, uN = HN, iN(KN, HN)
+          const os = ps.ib84(this.__wbg_ptr, ss, ws, Gs, ls(us), ls(ns));
+          var Ks = os[0],
+            bs = os[1];
+          if (os[3]) throw Ks = 0, bs = 0, hs(os[2]);
+          return cs = Ks, Es = bs, Ds(Ks, bs)
         } finally {
-          UN.oyI3(VN, uN, 1)
+          ps.cXEW(cs, Es, 1)
         }
       }
       get moduleCodes() {
-        const NN = UN.ggi5(this.__wbg_ptr);
-        var nN = XN(NN[0], NN[1]);
-        return UN.oyI3(NN[0], 4 * NN[1], 4), nN
+        const ss = ps.wZ5m(this.__wbg_ptr);
+        var ws = Cs(ss[0], ss[1]);
+        return ps.cXEW(ss[0], 4 * ss[1], 4), ws
       }
-      get luN() {
-        let NN, nN;
+      get UJs() {
+        let ss, ws;
         try {
-          const eN = UN.uTg6(this.__wbg_ptr);
-          return NN = eN[0], nN = eN[1], iN(eN[0], eN[1])
+          const Gs = ps.WE8X(this.__wbg_ptr);
+          return ss = Gs[0], ws = Gs[1], Ds(Gs[0], Gs[1])
         } finally {
-          UN.oyI3(NN, nN, 1)
+          ps.cXEW(ss, ws, 1)
         }
       }
       get reads() {
-        const NN = UN.qqYc(this.__wbg_ptr);
-        var nN = XN(NN[0], NN[1]);
-        return UN.oyI3(NN[0], 4 * NN[1], 4), nN
+        const ss = ps.Y7MO(this.__wbg_ptr);
+        var ws = Cs(ss[0], ss[1]);
+        return ps.cXEW(ss[0], 4 * ss[1], 4), ws
       }
       get validationModuleCodes() {
-        const NN = UN.SvTC(this.__wbg_ptr);
-        var nN = XN(NN[0], NN[1]);
-        return UN.oyI3(NN[0], 4 * NN[1], 4), nN
+        const ss = ps.u766(this.__wbg_ptr);
+        var ws = Cs(ss[0], ss[1]);
+        return ps.cXEW(ss[0], 4 * ss[1], 4), ws
       }
       get validationModuleKeys() {
-        const NN = UN.upNQ(this.__wbg_ptr);
-        var nN = YN(NN[0], NN[1]).slice();
-        return UN.oyI3(NN[0], 1 * NN[1], 1), nN
+        const ss = ps.FzDh(this.__wbg_ptr);
+        var ws = ms(ss[0], ss[1]).slice();
+        return ps.cXEW(ss[0], 1 * ss[1], 1), ws
       }
       get variantFlags() {
-        const NN = UN.eFyX(this.__wbg_ptr);
-        var nN, eN, tN = (nN = NN[0], eN = NN[1], nN >>>= 0, (null !== wN && 0 !== wN.byteLength || (wN = new Uint16Array(UN.memory.buffer)), wN).subarray(nN / 2, nN / 2 + eN)).slice();
-        return UN.oyI3(NN[0], 2 * NN[1], 2), tN
+        const ss = ps.KZpG(this.__wbg_ptr);
+        var ws, Gs, us = (ws = ss[0], Gs = ss[1], ws >>>= 0, (null !== ys && 0 !== ys.byteLength || (ys = new Uint16Array(ps.memory.buffer)), ys).subarray(ws / 2, ws / 2 + Gs)).slice();
+        return ps.cXEW(ss[0], 2 * ss[1], 2), us
       }
-      get xuN() {
-        let NN, nN;
+      get PJs() {
+        let ss, ws;
         try {
-          const eN = UN.MHFR(this.__wbg_ptr);
-          return NN = eN[0], nN = eN[1], iN(eN[0], eN[1])
+          const Gs = ps.S9XF(this.__wbg_ptr);
+          return ss = Gs[0], ws = Gs[1], Ds(Gs[0], Gs[1])
         } finally {
-          UN.oyI3(NN, nN, 1)
+          ps.cXEW(ss, ws, 1)
         }
       }
     }
 
-    function VN(NN, nN, eN, tN, VN, uN, KN) {
-      const HN = CN(NN, UN.FsDc),
-        FN = QN,
-        fN = CN(nN, UN.FsDc),
-        rN = QN,
-        dN = CN(eN, UN.FsDc),
-        LN = QN,
-        BN = yN(tN, UN.FsDc),
-        jN = QN,
-        TN = CN(VN, UN.FsDc),
-        hN = QN,
-        RN = CN(uN, UN.FsDc),
-        XN = QN,
-        YN = CN(KN, UN.FsDc),
-        gN = QN,
-        JN = UN.KiE5(HN, FN, fN, rN, dN, LN, BN, jN, TN, hN, RN, XN, YN, gN);
-      if (JN[2]) throw MN(JN[1]);
-      return ON.__wrap(JN[0])
+    function cs(ss, ws, Gs, us, cs, Es, Ks) {
+      const bs = Ts(ss, ps.Gq5g),
+        os = vs,
+        Zs = Ts(ws, ps.Gq5g),
+        Us = vs,
+        Ps = Ts(Gs, ps.Gq5g),
+        xs = vs,
+        qs = Hs(us, ps.Gq5g),
+        ks = vs,
+        Qs = Ts(cs, ps.Gq5g),
+        Ms = vs,
+        ls = Ts(Es, ps.Gq5g),
+        Cs = vs,
+        ms = Ts(Ks, ps.Gq5g),
+        gs = vs,
+        rs = ps.m739(bs, os, Zs, Us, Ps, xs, qs, ks, Qs, Ms, ls, Cs, ms, gs);
+      if (rs[2]) throw hs(rs[1]);
+      return ns.__wrap(rs[0])
     }
 
-    function uN() {
-      const NN = UN.x44h();
-      var nN = XN(NN[0], NN[1]);
-      return UN.oyI3(NN[0], 4 * NN[1], 4), nN
+    function Es() {
+      const ss = ps.VrGP();
+      var ws = Cs(ss[0], ss[1]);
+      return ps.cXEW(ss[0], 4 * ss[1], 4), ws
     }
 
-    function KN() {
-      const NN = UN.SFaL();
-      var nN = XN(NN[0], NN[1]);
-      return UN.oyI3(NN[0], 4 * NN[1], 4), nN
+    function Ks() {
+      const ss = ps.aSww();
+      var ws = Cs(ss[0], ss[1]);
+      return ps.cXEW(ss[0], 4 * ss[1], 4), ws
     }
 
-    function HN() {
-      UN.bYFj()
+    function bs() {
+      ps.oAmJ()
     }
 
-    function FN(NN, nN, eN, tN, ON) {
-      let VN, uN;
+    function os(ss, ws, Gs, us, ns) {
+      let cs, Es;
       try {
-        const FN = CN(NN, UN.FsDc),
-          fN = QN,
-          rN = yN(nN, UN.FsDc),
-          dN = QN,
-          LN = CN(eN, UN.FsDc),
-          BN = QN,
-          jN = yN(tN, UN.FsDc),
-          TN = QN,
-          hN = function(NN, nN) {
-            const eN = nN(1 * NN.length, 1) >>> 0;
-            return GN().set(NN, eN / 1), QN = NN.length, eN
-          }(ON, UN.FsDc),
-          RN = QN,
-          XN = UN.mWMB(FN, fN, rN, dN, LN, BN, jN, TN, hN, RN);
-        var KN = XN[0],
-          HN = XN[1];
-        if (XN[3]) throw KN = 0, HN = 0, MN(XN[2]);
-        return VN = KN, uN = HN, iN(KN, HN)
+        const os = Ts(ss, ps.Gq5g),
+          Zs = vs,
+          Us = Hs(ws, ps.Gq5g),
+          Ps = vs,
+          xs = Ts(Gs, ps.Gq5g),
+          qs = vs,
+          ks = Hs(us, ps.Gq5g),
+          Qs = vs,
+          Ms = function(ss, ws) {
+            const Gs = ws(1 * ss.length, 1) >>> 0;
+            return Os().set(ss, Gs / 1), vs = ss.length, Gs
+          }(ns, ps.Gq5g),
+          ls = vs,
+          Cs = ps.KSwR(os, Zs, Us, Ps, xs, qs, ks, Qs, Ms, ls);
+        var Ks = Cs[0],
+          bs = Cs[1];
+        if (Cs[3]) throw Ks = 0, bs = 0, hs(Cs[2]);
+        return cs = Ks, Es = bs, Ds(Ks, bs)
       } finally {
-        UN.oyI3(VN, uN, 1)
+        ps.cXEW(cs, Es, 1)
       }
     }
 
-    function fN() {
-      let NN, nN;
+    function Zs() {
+      let ss, ws;
       try {
-        const eN = UN.gDtf();
-        return NN = eN[0], nN = eN[1], iN(eN[0], eN[1])
+        const Gs = ps.bLI8();
+        return ss = Gs[0], ws = Gs[1], Ds(Gs[0], Gs[1])
       } finally {
-        UN.oyI3(NN, nN, 1)
+        ps.cXEW(ss, ws, 1)
       }
     }
 
-    function rN(NN) {
-      let nN, eN;
+    function Us(ss) {
+      let ws, Gs;
       try {
-        const VN = UN.Zups(NN);
-        var tN = VN[0],
-          ON = VN[1];
-        if (VN[3]) throw tN = 0, ON = 0, MN(VN[2]);
-        return nN = tN, eN = ON, iN(tN, ON)
+        const cs = ps.ricx(ss);
+        var us = cs[0],
+          ns = cs[1];
+        if (cs[3]) throw us = 0, ns = 0, hs(cs[2]);
+        return ws = us, Gs = ns, Ds(us, ns)
       } finally {
-        UN.oyI3(nN, eN, 1)
+        ps.cXEW(ws, Gs, 1)
       }
     }
 
-    function dN() {
-      return UN.d2KK() >>> 0
+    function Ps() {
+      return ps.kUdN() >>> 0
     }
 
-    function LN() {
-      let NN, nN;
+    function xs() {
+      let ss, ws;
       try {
-        const eN = UN.V2Qo();
-        return NN = eN[0], nN = eN[1], iN(eN[0], eN[1])
+        const Gs = ps.LQb4();
+        return ss = Gs[0], ws = Gs[1], Ds(Gs[0], Gs[1])
       } finally {
-        UN.oyI3(NN, nN, 1)
+        ps.cXEW(ss, ws, 1)
       }
     }
 
-    function BN(NN, nN) {
-      let eN, tN;
+    function qs(ss, ws) {
+      let Gs, us;
       try {
-        const uN = CN(NN, UN.FsDc),
-          KN = QN,
-          HN = yN(nN, UN.FsDc),
-          FN = QN,
-          fN = UN.FQ97(uN, KN, HN, FN);
-        var ON = fN[0],
-          VN = fN[1];
-        if (fN[3]) throw ON = 0, VN = 0, MN(fN[2]);
-        return eN = ON, tN = VN, iN(ON, VN)
+        const Es = Ts(ss, ps.Gq5g),
+          Ks = vs,
+          bs = Hs(ws, ps.Gq5g),
+          os = vs,
+          Zs = ps.GfnD(Es, Ks, bs, os);
+        var ns = Zs[0],
+          cs = Zs[1];
+        if (Zs[3]) throw ns = 0, cs = 0, hs(Zs[2]);
+        return Gs = ns, us = cs, Ds(ns, cs)
       } finally {
-        UN.oyI3(eN, tN, 1)
+        ps.cXEW(Gs, us, 1)
       }
     }
 
-    function jN(NN) {
-      let nN, eN;
+    function ks(ss) {
+      let ws, Gs;
       try {
-        const VN = UN.iI2Z(RN(NN));
-        var tN = VN[0],
-          ON = VN[1];
-        if (VN[3]) throw tN = 0, ON = 0, MN(VN[2]);
-        return nN = tN, eN = ON, iN(tN, ON)
+        const cs = ps.XW2y(ls(ss));
+        var us = cs[0],
+          ns = cs[1];
+        if (cs[3]) throw us = 0, ns = 0, hs(cs[2]);
+        return ws = us, Gs = ns, Ds(us, ns)
       } finally {
-        UN.oyI3(nN, eN, 1)
+        ps.cXEW(ws, Gs, 1)
       }
     }
 
-    function TN() {
+    function Qs() {
       return {
         __proto__: null,
-        cxn6: {
+        vqVY: {
           __proto__: null,
-          j75y: function(NN, nN) {
-            return RN(Error(iN(NN, nN)))
+          TZBb: function(ss, ws) {
+            return ls(Error(Ds(ss, ws)))
           },
-          AvE7: function(NN) {
-            return null === sN(NN)
+          rBwV: function(ss) {
+            return null === Is(ss)
           },
-          L1HV: function(NN) {
-            return "string" === typeof sN(NN)
+          B6HU: function(ss) {
+            return "string" === typeof Is(ss)
           },
-          LDJ2: function(NN, nN) {
-            const eN = sN(nN),
-              tN = "string" === typeof eN ? eN : void 0;
-            var ON, VN = void 0 === (ON = tN) || null === ON ? 0 : function(NN, nN, eN) {
-                if (void 0 === eN) {
-                  const eN = IN.encode(NN),
-                    tN = nN(eN.length, 1) >>> 0;
-                  return GN().subarray(tN, tN + eN.length).set(eN), QN = eN.length, tN
+          JqCz: function(ss, ws) {
+            const Gs = Is(ws),
+              us = "string" === typeof Gs ? Gs : void 0;
+            var ns, cs = void 0 === (ns = us) || null === ns ? 0 : function(ss, ws, Gs) {
+                if (void 0 === Gs) {
+                  const Gs = Ws.encode(ss),
+                    us = ws(Gs.length, 1) >>> 0;
+                  return Os().subarray(us, us + Gs.length).set(Gs), vs = Gs.length, us
                 }
-                let tN = NN.length,
-                  ON = nN(tN, 1) >>> 0;
-                const VN = GN();
-                let uN = 0;
-                for (; uN < tN; uN++) {
-                  const nN = NN.charCodeAt(uN);
-                  if (nN > 127) break;
-                  VN[ON + uN] = nN
+                let us = ss.length,
+                  ns = ws(us, 1) >>> 0;
+                const cs = Os();
+                let Es = 0;
+                for (; Es < us; Es++) {
+                  const ws = ss.charCodeAt(Es);
+                  if (ws > 127) break;
+                  cs[ns + Es] = ws
                 }
-                if (uN !== tN) {
-                  0 !== uN && (NN = NN.slice(uN)), ON = eN(ON, tN, tN = uN + 3 * NN.length, 1) >>> 0;
-                  const nN = GN().subarray(ON + uN, ON + tN);
-                  uN += IN.encodeInto(NN, nN).written, ON = eN(ON, tN, uN, 1) >>> 0
+                if (Es !== us) {
+                  0 !== Es && (ss = ss.slice(Es)), ns = Gs(ns, us, us = Es + 3 * ss.length, 1) >>> 0;
+                  const ws = Os().subarray(ns + Es, ns + us);
+                  Es += Ws.encodeInto(ss, ws).written, ns = Gs(ns, us, Es, 1) >>> 0
                 }
-                return QN = uN, ON
-              }(tN, UN.FsDc, UN.wO6e),
-              uN = QN;
-            JN().setInt32(NN + 4, uN, !0), JN().setInt32(NN + 0, VN, !0)
+                return vs = Es, ns
+              }(us, ps.Gq5g, ps.wqoy),
+              Es = vs;
+            rs().setInt32(ss + 4, Es, !0), rs().setInt32(ss + 0, cs, !0)
           },
-          S6pj: function(NN, nN) {
-            throw new Error(iN(NN, nN))
+          NbHm: function(ss, ws) {
+            throw new Error(Ds(ss, ws))
           },
-          XQNQ: function(NN, nN) {
-            return sN(NN).charCodeAt(nN >>> 0)
+          c9of: function(ss, ws) {
+            return Is(ss).charCodeAt(ws >>> 0)
           },
-          BMXl: function(NN, nN) {
-            console.error(iN(NN, nN))
+          HKkO: function(ss, ws) {
+            console.error(Ds(ss, ws))
           },
-          XL44: function(NN) {
-            return sN(NN).length
+          Exzw: function(ss) {
+            return Is(ss).length
           },
-          gNnc: function(NN, nN) {
-            return RN(iN(NN, nN))
+          lwaX: function(ss, ws) {
+            return ls(Ds(ss, ws))
           },
-          AMAe: function(NN) {
-            MN(NN)
+          Xo8K: function(ss) {
+            hs(ss)
           }
         }
       }
     }
-    Symbol.dispose && (ON.prototype[Symbol.dispose] = ON.prototype.free);
-    const hN = "undefined" === typeof FinalizationRegistry ? {
+    Symbol.dispose && (ns.prototype[Symbol.dispose] = ns.prototype.free);
+    const Ms = "undefined" === typeof FinalizationRegistry ? {
       register: () => {},
       unregister: () => {}
-    } : new FinalizationRegistry((NN => UN.YrxW(NN, 1)));
+    } : new FinalizationRegistry((ss => ps.xsw7(ss, 1)));
 
-    function RN(NN) {
-      oN === cN.length && cN.push(cN.length + 1);
-      const nN = oN;
-      return oN = cN[nN], cN[nN] = NN, nN
+    function ls(ss) {
+      Bs === es.length && es.push(es.length + 1);
+      const ws = Bs;
+      return Bs = es[ws], es[ws] = ss, ws
     }
 
-    function XN(NN, nN) {
-      NN >>>= 0;
-      const eN = JN(),
-        tN = [];
-      for (let ON = NN; ON < NN + 4 * nN; ON += 4) tN.push(MN(eN.getUint32(ON, !0)));
-      return tN
+    function Cs(ss, ws) {
+      ss >>>= 0;
+      const Gs = rs(),
+        us = [];
+      for (let ns = ss; ns < ss + 4 * ws; ns += 4) us.push(hs(Gs.getUint32(ns, !0)));
+      return us
     }
 
-    function YN(NN, nN) {
-      return NN >>>= 0, GN().subarray(NN / 1, NN / 1 + nN)
+    function ms(ss, ws) {
+      return ss >>>= 0, Os().subarray(ss / 1, ss / 1 + ws)
     }
-    let gN = null;
+    let gs = null;
 
-    function JN() {
-      return null !== gN && gN.buffer === UN.memory.buffer || (gN = new DataView(UN.memory.buffer)), gN
+    function rs() {
+      return null !== gs && gs.buffer === ps.memory.buffer || (gs = new DataView(ps.memory.buffer)), gs
     }
 
-    function iN(NN, nN) {
-      return function(NN, nN) {
-        vN += nN, vN >= pN && (DN = new TextDecoder("utf-8", {
+    function Ds(ss, ws) {
+      return function(ss, ws) {
+        Rs += ws, Rs >= ts && (Ss = new TextDecoder("utf-8", {
           ignoreBOM: !0,
           fatal: !0
-        }), DN.decode(), vN = nN);
-        return DN.decode(GN().subarray(NN, NN + nN))
-      }(NN >>> 0, nN)
+        }), Ss.decode(), Rs = ws);
+        return Ss.decode(Os().subarray(ss, ss + ws))
+      }(ss >>> 0, ws)
     }
-    let wN = null;
-    let ZN = null;
-    let bN = null;
+    let ys = null;
+    let Fs = null;
+    let zs = null;
 
-    function GN() {
-      return null !== bN && 0 !== bN.byteLength || (bN = new Uint8Array(UN.memory.buffer)), bN
-    }
-
-    function sN(NN) {
-      return cN[NN]
-    }
-    let cN = new Array(1024).fill(void 0);
-    cN.push(void 0, null, !0, !1);
-    let oN = cN.length;
-
-    function yN(NN, nN) {
-      const eN = nN(4 * NN.length, 4) >>> 0;
-      return (null !== ZN && 0 !== ZN.byteLength || (ZN = new Uint32Array(UN.memory.buffer)), ZN).set(NN, eN / 4), QN = NN.length, eN
+    function Os() {
+      return null !== zs && 0 !== zs.byteLength || (zs = new Uint8Array(ps.memory.buffer)), zs
     }
 
-    function CN(NN, nN) {
-      const eN = nN(4 * NN.length, 4) >>> 0,
-        tN = JN();
-      for (let ON = 0; ON < NN.length; ON++) tN.setUint32(eN + 4 * ON, RN(NN[ON]), !0);
-      return QN = NN.length, eN
+    function Is(ss) {
+      return es[ss]
+    }
+    let es = new Array(1024).fill(void 0);
+    es.push(void 0, null, !0, !1);
+    let Bs = es.length;
+
+    function Hs(ss, ws) {
+      const Gs = ws(4 * ss.length, 4) >>> 0;
+      return (null !== Fs && 0 !== Fs.byteLength || (Fs = new Uint32Array(ps.memory.buffer)), Fs).set(ss, Gs / 4), vs = ss.length, Gs
     }
 
-    function MN(NN) {
-      const nN = sN(NN);
-      return function(NN) {
-        NN < 1028 || (cN[NN] = oN, oN = NN)
-      }(NN), nN
+    function Ts(ss, ws) {
+      const Gs = ws(4 * ss.length, 4) >>> 0,
+        us = rs();
+      for (let ns = 0; ns < ss.length; ns++) us.setUint32(Gs + 4 * ns, ls(ss[ns]), !0);
+      return vs = ss.length, Gs
     }
-    let DN = new TextDecoder("utf-8", {
+
+    function hs(ss) {
+      const ws = Is(ss);
+      return function(ss) {
+        ss < 1028 || (es[ss] = Bs, Bs = ss)
+      }(ss), ws
+    }
+    let Ss = new TextDecoder("utf-8", {
       ignoreBOM: !0,
       fatal: !0
     });
-    DN.decode();
-    const pN = 2146435072;
-    let vN = 0;
-    const IN = new TextEncoder;
-    "encodeInto" in IN || (IN.encodeInto = function(NN, nN) {
-      const eN = IN.encode(NN);
-      return nN.set(eN), {
-        read: NN.length,
-        written: eN.length
+    Ss.decode();
+    const ts = 2146435072;
+    let Rs = 0;
+    const Ws = new TextEncoder;
+    "encodeInto" in Ws || (Ws.encodeInto = function(ss, ws) {
+      const Gs = Ws.encode(ss);
+      return ws.set(Gs), {
+        read: ss.length,
+        written: Gs.length
       }
     });
-    let SN, kN, UN, QN = 0;
+    let Vs, Ls, ps, vs = 0;
 
-    function lN(NN, nN) {
-      return kN = NN, UN = NN.exports, SN = nN, gN = null, wN = null, ZN = null, bN = null, UN.LMp7(), UN
+    function Ys(ss, ws) {
+      return Ls = ss, ps = ss.exports, Vs = ws, gs = null, ys = null, Fs = null, zs = null, ps.DgUX(), ps
     }
 
-    function xN(NN) {
-      if (void 0 !== UN) return UN;
-      void 0 !== NN && (Object.getPrototypeOf(NN) === Object.prototype ? ({
-        module: NN
-      } = NN) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
-      const nN = TN();
-      NN instanceof WebAssembly.Module || (NN = new WebAssembly.Module(NN));
-      return lN(new WebAssembly.Instance(NN, nN), NN)
+    function as(ss) {
+      if (void 0 !== ps) return ps;
+      void 0 !== ss && (Object.getPrototypeOf(ss) === Object.prototype ? ({
+        module: ss
+      } = ss) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
+      const ws = Qs();
+      ss instanceof WebAssembly.Module || (ss = new WebAssembly.Module(ss));
+      return Ys(new WebAssembly.Instance(ss, ws), ss)
     }
-    async function aN(NN) {
-      if (void 0 !== UN) return UN;
-      void 0 !== NN && (Object.getPrototypeOf(NN) === Object.prototype ? ({
-        module_or_path: NN
-      } = NN) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
-      const nN = TN();
-      ("string" === typeof NN || "function" === typeof Request && NN instanceof Request || "function" === typeof URL && NN instanceof URL) && (NN = fetch(NN));
+    async function fs(ss) {
+      if (void 0 !== ps) return ps;
+      void 0 !== ss && (Object.getPrototypeOf(ss) === Object.prototype ? ({
+        module_or_path: ss
+      } = ss) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
+      const ws = Qs();
+      ("string" === typeof ss || "function" === typeof Request && ss instanceof Request || "function" === typeof URL && ss instanceof URL) && (ss = fetch(ss));
       const {
-        instance: eN,
-        module: tN
-      } = await async function(NN, nN) {
-        if ("function" === typeof Response && NN instanceof Response) {
-          if (!NN.ok) throw new Error(`failed to fetch Wasm: ${NN.status} ${NN.statusText} fetching '${NN.url}'`);
+        instance: Gs,
+        module: us
+      } = await async function(ss, ws) {
+        if ("function" === typeof Response && ss instanceof Response) {
+          if (!ss.ok) throw new Error(`failed to fetch Wasm: ${ss.status} ${ss.statusText} fetching '${ss.url}'`);
           if ("function" === typeof WebAssembly.instantiateStreaming) try {
-            return await WebAssembly.instantiateStreaming(NN, nN)
-          } catch (eN) {
-            if (! function(NN) {
-                switch (NN) {
+            return await WebAssembly.instantiateStreaming(ss, ws)
+          } catch (Gs) {
+            if (! function(ss) {
+                switch (ss) {
                   case "basic":
                   case "cors":
                   case "default":
                     return !0
                 }
                 return !1
-              }(NN.type) || "application/wasm" === NN.headers.get("Content-Type")) throw eN;
-            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", eN)
+              }(ss.type) || "application/wasm" === ss.headers.get("Content-Type")) throw Gs;
+            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", Gs)
           }
-          const tN = await NN.arrayBuffer();
-          return await WebAssembly.instantiate(tN, nN)
+          const us = await ss.arrayBuffer();
+          return await WebAssembly.instantiate(us, ws)
         } {
-          const eN = await WebAssembly.instantiate(NN, nN);
-          return eN instanceof WebAssembly.Instance ? {
-            instance: eN,
-            module: NN
-          } : eN
+          const Gs = await WebAssembly.instantiate(ss, ws);
+          return Gs instanceof WebAssembly.Instance ? {
+            instance: Gs,
+            module: ss
+          } : Gs
         }
-      }(await NN, nN);
-      return lN(eN, tN)
+      }(await ss, ws);
+      return Ys(Gs, us)
     }
-    var PN = eN(3145),
-      EN = eN(9102);
-    class mN extends Error {
+    var Ns = Gs(3021),
+      Xs = Gs(8883);
+    class As extends Error {
       stage;
-      constructor(NN, nN) {
-        super((0, PN.H)(NN, nN), {
-          cause: nN
-        }), this.name = "BloxdShaderPackWasmLoadError", this.stage = NN
+      constructor(ss, ws) {
+        super((0, Ns.v)(ss, ws), {
+          cause: ws
+        }), this.name = "BloxdShaderPackWasmLoadError", this.stage = ss
       }
     }
-    let WN = null,
-      zN = null;
+    let ds = null,
+      is = null;
 
-    function qN() {
-      return WN ? Promise.resolve(WN) : (zN || (zN = async function() {
-        let NN;
+    function sw() {
+      return ds ? Promise.resolve(ds) : (is || (is = async function() {
+        let ss;
         try {
-          NN = await (0, PN.J)(new eN.U(eN(9110)), (0, EN.c)("bloxd_wasm_shader_pack", "optional"))
-        } catch (nN) {
-          throw new mN((0, PN.O)(nN), nN)
+          ss = await (0, Ns.z)(new Gs.U(Gs(8886)), (0, Xs.e)("bloxd_wasm_shader_pack", "optional"))
+        } catch (ws) {
+          throw new As((0, Ns.H)(ws), ws)
         }
         try {
-          await aN({
-            module_or_path: NN
+          await fs({
+            module_or_path: ss
           })
-        } catch (nN) {
-          throw new mN("instantiate", nN)
+        } catch (ws) {
+          throw new As("instantiate", ws)
         }
-        return WN = tN, WN
-      }(), zN.then(void 0, (() => {
-        zN = null
-      }))), zN)
+        return ds = us, ds
+      }(), is.then(void 0, (() => {
+        is = null
+      }))), is)
     }
-    var AN = eN(9117);
+    var ww = Gs(8892);
 
-    function Nn(NN) {
-      let [nN, eN, tN, ON] = NN;
-      const VN = {
-        file: nN,
-        line: eN,
-        message: tN
+    function Gw(ss) {
+      let [ws, Gs, us, ns] = ss;
+      const cs = {
+        file: ws,
+        line: Gs,
+        message: us
       };
-      return ON && (VN.variants = ON.map(AN.i)), VN
+      return ns && (cs.variants = ns.map(ww.m)), cs
     }
 
-    function nn(NN) {
-      return JSON.parse(NN).map(Nn)
+    function uw(ss) {
+      return JSON.parse(ss).map(Gw)
     }
 
-    function en(NN, nN) {
-      if (!Number.isInteger(NN) || NN < 0 || NN > 4294967295) throw new Error(`${nN} ${NN} is not a whole number from 0 to 4294967295`);
-      return NN
+    function nw(ss, ws) {
+      if (!Number.isInteger(ss) || ss < 0 || ss > 4294967295) throw new Error(`${ws} ${ss} is not a whole number from 0 to 4294967295`);
+      return ss
     }
 
-    function tn(NN) {
-      return [NN.named.map((NN => NN.name)), Uint32Array.from(NN.named, (NN => en(NN.id, "Texture ID")))]
+    function Ew(ss) {
+      return [ss.named.map((ss => ss.name)), Uint32Array.from(ss.named, (ss => nw(ss.id, "Texture ID")))]
     }
-    const On = new WeakMap;
-    const Vn = new WeakMap,
-      un = new WeakSet;
+    const Jw = new WeakMap;
+    const Kw = new WeakMap,
+      jw = new WeakSet;
 
-    function Kn(NN, nN) {
-      if (un.has(NN)) throw new Error("The shader pack compiler crashed earlier on this page, so it can't run again until a reload");
+    function bw(ss, ws) {
+      if (jw.has(ss)) throw new Error("The shader pack compiler crashed earlier on this page, so it can't run again until a reload");
       try {
-        return nN()
-      } catch (eN) {
-        throw eN instanceof WebAssembly.RuntimeError && un.add(NN), eN
+        return ws()
+      } catch (Gs) {
+        throw Gs instanceof WebAssembly.RuntimeError && jw.add(ss), Gs
       }
     }
 
-    function Hn(NN) {
-      let nN = Vn.get(NN);
-      if (!nN) {
-        let eN, tN;
-        nN = {
-          Tm: (nN, eN) => Kn(NN, (() => function(NN, nN, eN) {
-            const tN = NN.Tm(nN.map((NN => NN.path)), nN.map((NN => NN.source)), ...tn(eN), eN.aliases.map((NN => NN.name)), eN.aliases.map((NN => NN.texture)), eN.aliases.map((NN => NN.kind)));
-            let ON = !1;
+    function ow(ss) {
+      let ws = Kw.get(ss);
+      if (!ws) {
+        let Gs, us;
+        ws = {
+          Qp: (ws, Gs) => bw(ss, (() => function(ss, ws, Gs) {
+            const us = ss.Qp(ws.map((ss => ss.path)), ws.map((ss => ss.source)), ...Ew(Gs), Gs.aliases.map((ss => ss.name)), Gs.aliases.map((ss => ss.texture)), Gs.aliases.map((ss => ss.kind)));
+            let ns = !1;
             try {
-              const NN = tN.validationModuleCodes,
-                nN = Array.from(tN.validationModuleKeys, ((nN, eN) => ({
-                  key: (0, AN.i)(nN),
-                  code: NN[eN]
+              const ss = us.validationModuleCodes,
+                ws = Array.from(us.validationModuleKeys, ((ws, Gs) => ({
+                  key: (0, ww.m)(ws),
+                  code: ss[Gs]
                 }))),
-                eN = {
-                  errors: nn(tN.QuN),
-                  offInStrict: nn(tN.luN),
-                  warnings: nn(tN.xuN),
-                  variants: (0, AN.g)(tN),
-                  validationModules: nN,
-                  features: tN.features
+                Gs = {
+                  errors: uw(us.ZJs),
+                  offInStrict: uw(us.UJs),
+                  warnings: uw(us.PJs),
+                  variants: (0, ww.g)(us),
+                  validationModules: ws,
+                  features: us.features
                 };
-              return nN.forEach(((NN, nN) => {
-                On.set(NN, {
-                  pack: tN,
-                  index: nN
+              return ws.forEach(((ss, ws) => {
+                Jw.set(ss, {
+                  pack: us,
+                  index: ws
                 })
-              })), ON = nN.length > 0, eN
+              })), ns = ws.length > 0, Gs
             } finally {
-              ON || tN.free()
+              ns || us.free()
             }
-          }(NN, nN, eN))),
-          mapValidationMessage: (nN, eN) => {
-            const tN = On.get(nN);
-            if (!tN) throw new Error("mapValidationMessage takes a validation module this compiler made");
-            return Nn(JSON.parse(Kn(NN, (() => tN.pack.mapValidationMessage(tN.index, eN.lineNum, eN.linePos, eN.message, eN.type)))))
+          }(ss, ws, Gs))),
+          mapValidationMessage: (ws, Gs) => {
+            const us = Jw.get(ws);
+            if (!us) throw new Error("mapValidationMessage takes a validation module this compiler made");
+            return Gw(JSON.parse(bw(ss, (() => us.pack.mapValidationMessage(us.index, Gs.lineNum, Gs.linePos, Gs.message, Gs.type)))))
           },
-          vuN: nN => Kn(NN, (() => function(NN, nN) {
-            const eN = new Int32Array(nN.length),
-              tN = [];
-            return nN.forEach(((NN, nN) => {
-              eN[nN] = NN.variants ? NN.variants.length : -1;
-              for (const eN of NN.variants ?? []) tN.push((0, AN.h)(eN))
-            })), nn(NN.vuN(nN.map((NN => NN.file)), Uint32Array.from(nN, (NN => en(NN.line, "Diagnostic line"))), nN.map((NN => NN.message)), eN, Uint8Array.from(tN)))
-          }(NN, nN))),
-          Jm: nN => Kn(NN, (() => NN.Jm(...tn(nN)))),
+          JJs: ws => bw(ss, (() => function(ss, ws) {
+            const Gs = new Int32Array(ws.length),
+              us = [];
+            return ws.forEach(((ss, ws) => {
+              Gs[ws] = ss.variants ? ss.variants.length : -1;
+              for (const Gs of ss.variants ?? []) us.push((0, ww.j)(Gs))
+            })), uw(ss.JJs(ws.map((ss => ss.file)), Uint32Array.from(ws, (ss => nw(ss.line, "Diagnostic line"))), ws.map((ss => ss.message)), Gs, Uint8Array.from(us)))
+          }(ss, ws))),
+          Ip: ws => bw(ss, (() => ss.Ip(...Ew(ws)))),
           get SHADER_PACK_HEADER_VERSION() {
-            return eN ??= Kn(NN, (() => NN.kuN())), eN
+            return Gs ??= bw(ss, (() => ss.bJs())), Gs
           },
           get DEFAULT_SHADER_PACK_FILES() {
-            return tN ??= Kn(NN, (() => {
-              const nN = NN.puN();
-              return NN.DuN().map(((NN, eN) => ({
-                path: NN,
-                source: nN[eN]
+            return us ??= bw(ss, (() => {
+              const ws = ss.EJs();
+              return ss.cJs().map(((ss, Gs) => ({
+                path: ss,
+                source: ws[Gs]
               })))
-            })), tN
+            })), us
           },
-          UuN: nN => Kn(NN, (() => NN.UuN(nN))),
-          resolveHeader: nN => Kn(NN, (() => NN.SuN((0, AN.h)(nN)))),
-          IuN: () => Kn(NN, (() => NN.IuN()))
-        }, Vn.set(NN, nN)
+          oJs: ws => bw(ss, (() => ss.oJs(ws))),
+          resolveHeader: ws => bw(ss, (() => ss.jJs((0, ww.j)(ws)))),
+          KJs: () => bw(ss, (() => ss.KJs()))
+        }, Kw.set(ss, ws)
       }
-      return nN
+      return ws
     }
-    var Fn = eN(5695),
-      fn = eN(997),
-      rn = eN(5307);
-    const dn = "bloxdShaderPackWasmFailureReported";
-    let Ln = null;
+    var Zw = Gs(5566),
+      Uw = Gs(943),
+      Pw = Gs(5187);
+    const xw = "bloxdShaderPackWasmFailureReported";
+    let qw = null;
 
-    function Bn() {
-      return Ln ??= async function() {
-        if ("undefined" === typeof WebAssembly) return jn("unsupported", "This browser has no WebAssembly"), null;
-        const NN = (0, rn.loadShaderPackTextures)().then((() => !0), (NN => (console.error("Could not load the shader pack textures, so shader packs can't run", NN), !1)));
+    function kw() {
+      return qw ??= async function() {
+        if ("undefined" === typeof WebAssembly) return Qw("unsupported", "This browser has no WebAssembly"), null;
+        const ss = (0, Pw.loadShaderPackTextures)().then((() => !0), (ss => (console.error("Could not load the shader pack textures, so shader packs can't run", ss), !1)));
         try {
-          await (0, fn.o)();
-          const nN = await async function() {
-            let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : qN;
-            return Hn(await NN())
+          await (0, Uw.o)();
+          const ws = await async function() {
+            let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : sw;
+            return ow(await ss())
           }();
-          return await NN ? nN : null
-        } catch (nN) {
-          const NN = nN instanceof Error ? nN.message : String(nN);
-          return jn(Fn.e[nN instanceof mN ? nN.stage : "instantiate"], NN), null
+          return await ss ? ws : null
+        } catch (ws) {
+          const ss = ws instanceof Error ? ws.message : String(ws);
+          return Qw(Zw.b[ws instanceof As ? ws.stage : "instantiate"], ss), null
         }
-      }(), Ln
+      }(), qw
     }
 
-    function jn(NN, nN) {
-      (0, Fn.k)(dn, `Shader pack wasm ${NN}, so shader packs can't run: ${nN}`, nN, `shader_pack_${NN}`)
+    function Qw(ss, ws) {
+      (0, Zw.f)(xw, `Shader pack wasm ${ss}, so shader packs can't run: ${ws}`, ws, `shader_pack_${ss}`)
     }
   },
-  9110: (NN, nN, eN) => {
-    NN.exports = eN.p + "static/media/bloxd_wasm_shader_pack_bg.0b869682dc368eb86dfe.wasm"
+  8886: (ss, ws, Gs) => {
+    ss.exports = Gs.p + "static/media/bloxd_wasm_shader_pack_bg.1a72952afb902b2e2dac.wasm"
   },
-  9102: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => uN
+  8883: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => Es
     });
-    var tN = eN(3145),
-      ON = eN(7037),
-      VN = eN(7024);
+    var us = Gs(3021),
+      ns = Gs(6909),
+      cs = Gs(6900);
 
-    function uN(NN, nN) {
-      const eN = Object.prototype.hasOwnProperty.call(ON.b, NN) ? ON.b[NN]() : void 0;
-      if (void 0 !== eN) return {
-        sha256: eN,
+    function Es(ss, ws) {
+      const Gs = Object.prototype.hasOwnProperty.call(ns.b, ss) ? ns.b[ss]() : void 0;
+      if (void 0 !== Gs) return {
+        sha256: Gs,
         onMismatch: () => {
-          (0, VN.z)(NN, nN)
+          (0, cs.I)(ss, ws)
         },
         onReloaded: () => {
-          (0, VN.z)(NN, "reload")
+          (0, cs.I)(ss, "reload")
         }
       };
-      throw new tN.k(`${NN} has no release digest, so this build refuses it`)
+      throw new us.f(`${ss} has no release digest, so this build refuses it`)
     }
   },
-  9117: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => GN,
-      g: () => sN,
-      h: () => wN,
-      i: () => iN
+  8892: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => Os,
+      g: () => Is,
+      j: () => ys,
+      m: () => Ds
     });
-    var tN = eN(9126);
-    const ON = 8,
-      VN = 3,
-      uN = 1,
-      KN = 2,
-      HN = 4,
-      FN = 8,
-      fN = 16,
-      rN = 32,
-      dN = 64,
-      LN = 128,
-      BN = 256,
-      jN = 512,
-      TN = 1024,
-      hN = 2048,
-      RN = 16384,
-      XN = 32768,
-      YN = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", tN.m, tN.j];
+    var us = Gs(8900);
+    const ns = 8,
+      cs = 3,
+      Es = 1,
+      Ks = 2,
+      bs = 4,
+      os = 8,
+      Zs = 16,
+      Us = 32,
+      Ps = 64,
+      xs = 128,
+      qs = 256,
+      ks = 512,
+      Qs = 1024,
+      Ms = 2048,
+      ls = 16384,
+      Cs = 32768,
+      ms = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", us.j, us.h];
 
-    function gN(NN) {
-      if (!NN) return 0;
-      const nN = YN.indexOf(NN);
-      if (nN <= 0) throw new Error(`"${NN}" is not a shader pack hook function`);
-      return nN
+    function gs(ss) {
+      if (!ss) return 0;
+      const ws = ms.indexOf(ss);
+      if (ws <= 0) throw new Error(`"${ss}" is not a shader pack hook function`);
+      return ws
     }
 
-    function JN(NN) {
-      if (0 === NN) return null;
-      const nN = YN[NN];
-      if (void 0 === nN) throw new Error(`${NN} is not a shader pack hook function id`);
-      return nN
+    function rs(ss) {
+      if (0 === ss) return null;
+      const ws = ms[ss];
+      if (void 0 === ws) throw new Error(`${ss} is not a shader pack hook function id`);
+      return ws
     }
 
-    function iN(NN) {
-      const nN = tN.c.length;
+    function Ds(ss) {
+      const ws = us.b.length;
       return {
-        strict: NN >= nN,
-        program: tN.c[NN % nN]
+        strict: ss >= ws,
+        program: us.b[ss % ws]
       }
     }
 
-    function wN(NN) {
-      return Number(NN.strict) * tN.c.length + tN.c.indexOf(NN.program)
+    function ys(ss) {
+      return Number(ss.strict) * us.b.length + us.b.indexOf(ss.program)
     }
 
-    function ZN(NN) {
-      return "" === NN ? [] : NN.split(" ")
+    function Fs(ss) {
+      return "" === ss ? [] : ss.split(" ")
     }
 
-    function bN(NN) {
-      if (null === NN) return 0;
-      if (NN === tN.m) return BN;
-      if (NN === tN.j) return jN;
-      throw new Error(`"${NN}" is not what bloxdSky calls`)
+    function zs(ss) {
+      if (null === ss) return 0;
+      if (ss === us.j) return qs;
+      if (ss === us.h) return ks;
+      throw new Error(`"${ss}" is not what bloxdSky calls`)
     }
 
-    function GN(NN) {
-      const nN = {
-        variantFlags: new Uint16Array(ON),
-        hooks: new Uint8Array(ON * VN),
-        moduleCodes: Array(ON).fill(""),
-        reads: Array(2 * ON).fill("")
+    function Os(ss) {
+      const ws = {
+        variantFlags: new Uint16Array(ns),
+        hooks: new Uint8Array(ns * cs),
+        moduleCodes: Array(ns).fill(""),
+        reads: Array(2 * ns).fill("")
       };
-      for (const eN of NN) {
-        const NN = wN(eN.key),
-          tN = (NN, nN) => null === eN.hooks.surface || eN.reads.fragment.includes(NN) ? 0 : nN;
-        nN.variantFlags[NN] = (eN.sceneDepth ? uN : 0) | (eN.movesVertices ? KN : 0) | (eN.sunShadow ? HN : 0) | (eN.airShadow ? FN : 0) | (eN.discards ? fN : 0) | tN("localPosition", rN) | tN("enchantSpeed", dN) | tN("enchantTier", LN) | bN(eN.sky) | (eN.noise ? TN : 0) | (eN.stars ? hN : 0) | (eN.texel ? RN : 0) | (eN.skyCells ? XN : 0), nN.hooks[NN * VN] = gN(eN.hooks.vertex), nN.hooks[NN * VN + 1] = gN(eN.hooks.surface), nN.hooks[NN * VN + 2] = gN(eN.hooks.light), nN.moduleCodes[NN] = eN.moduleCode, nN.reads[2 * NN] = eN.reads.vertex.join(" "), nN.reads[2 * NN + 1] = eN.reads.fragment.join(" ")
+      for (const Gs of ss) {
+        const ss = ys(Gs.key),
+          us = (ss, ws) => null === Gs.hooks.surface || Gs.reads.fragment.includes(ss) ? 0 : ws;
+        ws.variantFlags[ss] = (Gs.sceneDepth ? Es : 0) | (Gs.movesVertices ? Ks : 0) | (Gs.sunShadow ? bs : 0) | (Gs.airShadow ? os : 0) | (Gs.discards ? Zs : 0) | us("localPosition", Us) | us("enchantSpeed", Ps) | us("enchantTier", xs) | zs(Gs.sky) | (Gs.noise ? Qs : 0) | (Gs.stars ? Ms : 0) | (Gs.texel ? ls : 0) | (Gs.skyCells ? Cs : 0), ws.hooks[ss * cs] = gs(Gs.hooks.vertex), ws.hooks[ss * cs + 1] = gs(Gs.hooks.surface), ws.hooks[ss * cs + 2] = gs(Gs.hooks.light), ws.moduleCodes[ss] = Gs.moduleCode, ws.reads[2 * ss] = Gs.reads.vertex.join(" "), ws.reads[2 * ss + 1] = Gs.reads.fragment.join(" ")
       }
-      if (NN.some((NN => void 0 !== NN.retryModuleCode))) {
-        const eN = Array(ON).fill("");
-        for (const nN of NN) eN[wN(nN.key)] = nN.retryModuleCode ?? "";
-        nN.moduleCodes.push(...eN)
+      if (ss.some((ss => void 0 !== ss.retryModuleCode))) {
+        const Gs = Array(ns).fill("");
+        for (const ws of ss) Gs[ys(ws.key)] = ws.retryModuleCode ?? "";
+        ws.moduleCodes.push(...Gs)
       }
-      return nN
+      return ws
     }
 
-    function sN(NN) {
+    function Is(ss) {
       const {
-        hooks: nN,
-        moduleCodes: eN,
-        reads: rN
-      } = NN;
-      return Array.from(NN.variantFlags, ((NN, dN) => {
-        const LN = dN * VN,
-          YN = eN[ON + dN];
+        hooks: ws,
+        moduleCodes: Gs,
+        reads: Us
+      } = ss;
+      return Array.from(ss.variantFlags, ((ss, Ps) => {
+        const xs = Ps * cs,
+          ms = Gs[ns + Ps];
         return {
-          key: iN(dN),
+          key: Ds(Ps),
           hooks: {
-            vertex: JN(nN[LN]),
-            surface: JN(nN[LN + 1]),
-            light: JN(nN[LN + 2])
+            vertex: rs(ws[xs]),
+            surface: rs(ws[xs + 1]),
+            light: rs(ws[xs + 2])
           },
-          moduleCode: eN[dN],
-          sceneDepth: 0 !== (NN & uN),
-          sunShadow: 0 !== (NN & HN),
-          airShadow: 0 !== (NN & FN),
-          movesVertices: 0 !== (NN & KN),
-          discards: 0 !== (NN & fN),
-          sky: 0 !== (NN & BN) ? tN.m : 0 !== (NN & jN) ? tN.j : null,
-          noise: 0 !== (NN & TN),
-          stars: 0 !== (NN & hN),
-          texel: 0 !== (NN & RN),
-          skyCells: 0 !== (NN & XN),
-          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(eN[dN]),
+          moduleCode: Gs[Ps],
+          sceneDepth: 0 !== (ss & Es),
+          sunShadow: 0 !== (ss & bs),
+          airShadow: 0 !== (ss & os),
+          movesVertices: 0 !== (ss & Ks),
+          discards: 0 !== (ss & Zs),
+          sky: 0 !== (ss & qs) ? us.j : 0 !== (ss & ks) ? us.h : null,
+          noise: 0 !== (ss & Qs),
+          stars: 0 !== (ss & Ms),
+          texel: 0 !== (ss & ls),
+          skyCells: 0 !== (ss & Cs),
+          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(Gs[Ps]),
           reads: {
-            vertex: ZN(rN[2 * dN]),
-            fragment: ZN(rN[2 * dN + 1])
+            vertex: Fs(Us[2 * Ps]),
+            fragment: Fs(Us[2 * Ps + 1])
           },
-          ...YN ? {
-            retryModuleCode: YN
+          ...ms ? {
+            retryModuleCode: ms
           } : {}
         }
       }))
     }
   },
-  9126: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => tN,
-      g: () => VN,
-      j: () => uN,
-      m: () => ON,
-      n: () => FN,
-      p: () => fN,
-      s: () => KN,
-      v: () => HN
+  8900: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => us,
+      e: () => cs,
+      h: () => Es,
+      j: () => ns,
+      n: () => os,
+      o: () => Zs,
+      s: () => Ks,
+      v: () => bs
     });
-    const tN = ["terrain", "liquid", "model", "sky"],
-      ON = "bloxdSkyLight",
-      VN = "bloxdSky",
-      uN = "bloxdDefaultSkyLight";
+    const us = ["terrain", "liquid", "model", "sky"],
+      ns = "bloxdSkyLight",
+      cs = "bloxdSky",
+      Es = "bloxdDefaultSkyLight";
 
-    function KN() {
-      const NN = [];
-      for (const nN of [!1, !0])
-        for (const eN of tN) NN.push({
-          strict: nN,
-          program: eN
+    function Ks() {
+      const ss = [];
+      for (const ws of [!1, !0])
+        for (const Gs of us) ss.push({
+          strict: ws,
+          program: Gs
         });
-      return NN
+      return ss
     }
 
-    function HN(NN) {
-      return `${NN.strict?"strict":"allow"}.${NN.program}`
+    function bs(ss) {
+      return `${ss.strict?"strict":"allow"}.${ss.program}`
     }
 
-    function FN(NN) {
-      return !NN.hooks.vertex && !NN.hooks.surface && !NN.hooks.light
+    function os(ss) {
+      return !ss.hooks.vertex && !ss.hooks.surface && !ss.hooks.light
     }
 
-    function fN(NN, nN) {
-      return "off" !== nN && (null === NN || NN.some((NN => NN.key.strict === ("strict" === nN) && !FN(NN))))
+    function Zs(ss, ws) {
+      return "off" !== ws && (null === ss || ss.some((ss => ss.key.strict === ("strict" === ws) && !os(ss))))
     }
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

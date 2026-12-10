@@ -1,18 +1,18 @@
 export const id = 98;
 export const ids = [98];
 export const modules = {
-  41221: (NN, nN, eN) => {
-    if (eN.d(nN, {
-        d: () => HN,
-        f: () => ON,
-        i: () => uN,
-        m: () => VN,
-        p: () => gN,
-        r: () => hN
-      }), 51 == eN.j) var tN = eN(41224);
-    const ON = ["Wood", "Stone", "Iron", "Gold", "Diamond", "Moonstone", "Magmasteel", "Sanguine", "Astral"],
-      VN = ["Blade", "Guard", "Handle"],
-      uN = {
+  41049: (ss, ws, Gs) => {
+    if (Gs.d(ws, {
+        d: () => bs,
+        g: () => ns,
+        i: () => Es,
+        m: () => cs,
+        n: () => gs,
+        p: () => Ms
+      }), 51 == Gs.j) var us = Gs(41055);
+    const ns = ["Wood", "Stone", "Iron", "Gold", "Diamond", "Moonstone", "Magmasteel", "Sanguine", "Astral"],
+      cs = ["Blade", "Guard", "Handle"],
+      Es = {
         Wood: {
           material: "Wood",
           baseSword: "Wood Sword",
@@ -131,59 +131,59 @@ export const modules = {
           handleReach: .5
         }
       },
-      KN = 4,
-      HN = "Coal",
-      FN = {
+      Ks = 4,
+      bs = "Coal",
+      os = {
         Blade: 1,
         Guard: .6,
         Handle: .4
       },
-      fN = 1.15,
-      rN = 1.35,
-      dN = .06,
-      LN = {
+      Zs = 1.15,
+      Us = 1.35,
+      Ps = .06,
+      xs = {
         defence: {
           name: "Bulwark",
           amount: .06,
-          describe: NN => `${wN(.06*NN)} less damage taken`
+          describe: ss => `${ys(.06*ss)} less damage taken`
         },
         coins: {
           name: "Midas",
           amount: 4,
-          describe: NN => `Mobs you slay drop ${Math.round(4*NN)}+ extra coins`
+          describe: ss => `Mobs you slay drop ${Math.round(4*ss)}+ extra coins`
         },
         crit: {
           name: "Keen Edge",
           chance: .12,
           amount: .6,
-          describe: NN => `${wN(.12*NN)} chance to strike for +60% damage`
+          describe: ss => `${ys(.12*ss)} chance to strike for +60% damage`
         },
         bossBane: {
           name: "Bossbane",
           amount: .2,
-          describe: NN => `+${wN(.2*NN)} damage to bosses`
+          describe: ss => `+${ys(.2*ss)} damage to bosses`
         },
         firePool: {
           name: "Magma Pool",
           chance: .15,
           amount: .12,
           cooldownMs: 3e3,
-          describe: NN => `${wN(.15*NN)} chance to leave a fire pool under the mob that burns for 3s`
+          describe: ss => `${ys(.15*ss)} chance to leave a fire pool under the mob that burns for 3s`
         },
         lifesteal: {
           name: "Bloodthirst",
           amount: .06,
-          describe: NN => `Heal ${wN(.06*NN)} of the damage you deal`
+          describe: ss => `Heal ${ys(.06*ss)} of the damage you deal`
         },
         starfall: {
           name: "Starfall",
           chance: .1,
           amount: .6,
           cooldownMs: 4e3,
-          describe: NN => `${wN(.1*NN)} chance to call a falling star that hits nearby mobs and slows them`
+          describe: ss => `${ys(.1*ss)} chance to call a falling star that hits nearby mobs and slows them`
         }
       },
-      BN = {
+      qs = {
         eclipseField: {
           name: "Eclipse Field",
           description: "Right-click: slow every mob within 6 blocks for 3s",
@@ -225,120 +225,120 @@ export const modules = {
           cooldownMs: 25e3
         }
       },
-      jN = 51 == eN.j ? tN.d : null,
-      TN = "skyblock:forged:";
+      ks = 51 == Gs.j ? us.e : null,
+      Qs = "skyblock:forged:";
 
-    function hN(NN, nN) {
-      return `${NN} ${nN}`
+    function Ms(ss, ws) {
+      return `${ss} ${ws}`
     }
-    ON.flatMap((NN => VN.map((nN => hN(NN, nN)))));
+    ns.flatMap((ss => cs.map((ws => Ms(ss, ws)))));
 
-    function RN(NN) {
+    function ls(ss) {
       let {
-        blade: nN,
-        guard: eN,
-        handle: tN
-      } = NN;
-      return `${TN}${nN.toLowerCase()}-${eN.toLowerCase()}-${tN.toLowerCase()}`
+        blade: ws,
+        guard: Gs,
+        handle: us
+      } = ss;
+      return `${Qs}${ws.toLowerCase()}-${Gs.toLowerCase()}-${us.toLowerCase()}`
     }
 
-    function XN(NN) {
-      if (! function(NN) {
-          return "string" === typeof NN && NN.startsWith(TN)
-        }(NN)) return null;
-      const nN = NN.slice(TN.length).split("-").map((NN => ON.find((nN => nN.toLowerCase() === NN))));
-      return 3 !== nN.length || nN.includes(void 0) ? null : {
-        blade: nN[0],
-        guard: nN[1],
-        handle: nN[2]
+    function Cs(ss) {
+      if (! function(ss) {
+          return "string" === typeof ss && ss.startsWith(Qs)
+        }(ss)) return null;
+      const ws = ss.slice(Qs.length).split("-").map((ss => ns.find((ws => ws.toLowerCase() === ss))));
+      return 3 !== ws.length || ws.includes(void 0) ? null : {
+        blade: ws[0],
+        guard: ws[1],
+        handle: ws[2]
       }
     }
-    const YN = new Map;
+    const ms = new Map;
 
-    function gN(NN) {
-      var nN;
-      let eN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : jN;
-      const tN = "string" === typeof NN ? XN(NN) : NN;
-      if (null === tN) return null;
-      const ON = RN(tN),
-        HN = eN === jN ? YN.get(ON) : void 0;
-      if (void 0 !== HN) return HN;
-      const TN = function(NN, nN) {
-        var eN, tN, ON, HN, jN, TN, hN, XN, YN;
+    function gs(ss) {
+      var ws;
+      let Gs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ks;
+      const us = "string" === typeof ss ? Cs(ss) : ss;
+      if (null === us) return null;
+      const ns = ls(us),
+        bs = Gs === ks ? ms.get(ns) : void 0;
+      if (void 0 !== bs) return bs;
+      const Qs = function(ss, ws) {
+        var Gs, us, ns, bs, ks, Qs, Ms, Cs, ms;
         const {
-          blade: gN,
-          guard: bN,
-          handle: GN
-        } = NN, sN = uN, cN = gN === bN && bN === GN, oN = iN((1 + sN[gN].bladeDamage) * (cN ? 1 + dN : 1)), yN = null !== (eN = nN.damageMultiplier) && void 0 !== eN ? eN : oN, CN = null !== (tN = nN.cooldownMultiplier) && void 0 !== tN ? tN : sN[GN].handleCooldown, MN = null !== (ON = nN.knockbackMultiplier) && void 0 !== ON ? ON : iN(1 + sN[GN].handleKnockback), DN = null !== (HN = nN.reachBonus) && void 0 !== HN ? HN : sN[GN].handleReach, pN = null !== (jN = nN.damageReduction) && void 0 !== jN ? jN : sN[bN].guardReduction, vN = null !== (TN = nN.traits) && void 0 !== TN ? TN : function(NN) {
-          const nN = {},
-            eN = {};
-          for (const KN of VN) {
-            var tN, ON;
-            const VN = uN[JN(NN, KN)].trait;
-            null !== VN && (nN[VN] = (null !== (tN = nN[VN]) && void 0 !== tN ? tN : 0) + FN[KN], eN[VN] = (null !== (ON = eN[VN]) && void 0 !== ON ? ON : 0) + 1)
+          blade: gs,
+          guard: zs,
+          handle: Os
+        } = ss, Is = Es, es = gs === zs && zs === Os, Bs = Ds((1 + Is[gs].bladeDamage) * (es ? 1 + Ps : 1)), Hs = null !== (Gs = ws.damageMultiplier) && void 0 !== Gs ? Gs : Bs, Ts = null !== (us = ws.cooldownMultiplier) && void 0 !== us ? us : Is[Os].handleCooldown, hs = null !== (ns = ws.knockbackMultiplier) && void 0 !== ns ? ns : Ds(1 + Is[Os].handleKnockback), Ss = null !== (bs = ws.reachBonus) && void 0 !== bs ? bs : Is[Os].handleReach, ts = null !== (ks = ws.damageReduction) && void 0 !== ks ? ks : Is[zs].guardReduction, Rs = null !== (Qs = ws.traits) && void 0 !== Qs ? Qs : function(ss) {
+          const ws = {},
+            Gs = {};
+          for (const Ks of cs) {
+            var us, ns;
+            const cs = Es[rs(ss, Ks)].trait;
+            null !== cs && (ws[cs] = (null !== (us = ws[cs]) && void 0 !== us ? us : 0) + os[Ks], Gs[cs] = (null !== (ns = Gs[cs]) && void 0 !== ns ? ns : 0) + 1)
           }
-          for (const VN of Object.keys(nN)) {
-            const NN = 3 === eN[VN] ? rN : 2 === eN[VN] ? fN : 1;
-            nN[VN] = iN(nN[VN] * NN)
+          for (const cs of Object.keys(ws)) {
+            const ss = 3 === Gs[cs] ? Us : 2 === Gs[cs] ? Zs : 1;
+            ws[cs] = Ds(ws[cs] * ss)
           }
-          return nN
-        }(NN), IN = null !== (hN = nN.ability) && void 0 !== hN ? hN : null, SN = void 0 !== nN.name, kN = null !== (XN = nN.name) && void 0 !== XN ? XN : cN ? `Pure ${gN} Sword` : `${sN[bN].epithet} ${gN} Sword`, UN = null !== (YN = nN.lore) && void 0 !== YN ? YN : `Forged by the Forge Mother from a ${gN.toLowerCase()} blade, ${bN.toLowerCase()} guard and ${GN.toLowerCase()} handle.`, QN = function(NN) {
+          return ws
+        }(ss), Ws = null !== (Ms = ws.ability) && void 0 !== Ms ? Ms : null, Vs = void 0 !== ws.name, Ls = null !== (Cs = ws.name) && void 0 !== Cs ? Cs : es ? `Pure ${gs} Sword` : `${Is[zs].epithet} ${gs} Sword`, ps = null !== (ms = ws.lore) && void 0 !== ms ? ms : `Forged by the Forge Mother from a ${gs.toLowerCase()} blade, ${zs.toLowerCase()} guard and ${Os.toLowerCase()} handle.`, vs = function(ss) {
           let {
-            blade: nN,
-            guard: eN,
-            handle: tN
-          } = NN;
-          const ON = uN;
-          return KN * (ON[nN].value + ON[eN].value + ON[tN].value)
-        }(NN), lN = sN[gN].value + sN[bN].value + sN[GN].value, xN = SN ? "Tier 5" : lN <= 4 ? "Tier 1" : lN <= 8 ? "Tier 2" : lN <= 14 ? "Tier 3" : lN <= 22 ? "Tier 4" : "Tier 5", aN = [];
-        1 !== yN && aN.push(`${ZN(yN-1)} damage`);
-        1 !== CN && aN.push(`${wN(1/CN-1)} faster strikes`);
-        1 !== MN && aN.push(`${ZN(MN-1)} knockback`);
-        DN > 0 && aN.push(`+${DN} reach`);
-        pN > 0 && aN.push(`${wN(pN)} less damage taken while held`);
-        const PN = [];
-        for (const VN of Object.keys(vN)) PN.push(`${LN[VN].name}: ${LN[VN].describe(vN[VN])}`);
-        null !== IN && PN.push(`${BN[IN].name}: ${BN[IN].description}`);
-        return aN.push(...PN), {
-          id: RN(NN),
-          parts: NN,
-          baseSword: sN[gN].baseSword,
-          displayName: kN,
-          lore: UN,
-          properties: aN,
-          effects: PN,
-          named: SN,
-          damageMultiplier: yN,
-          cooldownMultiplier: CN,
-          knockbackMultiplier: MN,
-          reachBonus: DN,
-          damageReduction: pN,
-          traits: vN,
-          ability: IN,
-          coalCost: QN,
-          enchantmentTier: xN,
-          powerMultiplier: iN(yN / CN)
+            blade: ws,
+            guard: Gs,
+            handle: us
+          } = ss;
+          const ns = Es;
+          return Ks * (ns[ws].value + ns[Gs].value + ns[us].value)
+        }(ss), Ys = Is[gs].value + Is[zs].value + Is[Os].value, as = Vs ? "Tier 5" : Ys <= 4 ? "Tier 1" : Ys <= 8 ? "Tier 2" : Ys <= 14 ? "Tier 3" : Ys <= 22 ? "Tier 4" : "Tier 5", fs = [];
+        1 !== Hs && fs.push(`${Fs(Hs-1)} damage`);
+        1 !== Ts && fs.push(`${ys(1/Ts-1)} faster strikes`);
+        1 !== hs && fs.push(`${Fs(hs-1)} knockback`);
+        Ss > 0 && fs.push(`+${Ss} reach`);
+        ts > 0 && fs.push(`${ys(ts)} less damage taken while held`);
+        const Ns = [];
+        for (const cs of Object.keys(Rs)) Ns.push(`${xs[cs].name}: ${xs[cs].describe(Rs[cs])}`);
+        null !== Ws && Ns.push(`${qs[Ws].name}: ${qs[Ws].description}`);
+        return fs.push(...Ns), {
+          id: ls(ss),
+          parts: ss,
+          baseSword: Is[gs].baseSword,
+          displayName: Ls,
+          lore: ps,
+          properties: fs,
+          effects: Ns,
+          named: Vs,
+          damageMultiplier: Hs,
+          cooldownMultiplier: Ts,
+          knockbackMultiplier: hs,
+          reachBonus: Ss,
+          damageReduction: ts,
+          traits: Rs,
+          ability: Ws,
+          coalCost: vs,
+          enchantmentTier: as,
+          powerMultiplier: Ds(Hs / Ts)
         }
-      }(tN, null !== (nN = eN[ON]) && void 0 !== nN ? nN : {});
-      return eN === jN && YN.set(ON, TN), TN
+      }(us, null !== (ws = Gs[ns]) && void 0 !== ws ? ws : {});
+      return Gs === ks && ms.set(ns, Qs), Qs
     }
 
-    function JN(NN, nN) {
-      return "Blade" === nN ? NN.blade : "Guard" === nN ? NN.guard : NN.handle
+    function rs(ss, ws) {
+      return "Blade" === ws ? ss.blade : "Guard" === ws ? ss.guard : ss.handle
     }
 
-    function iN(NN) {
-      return Math.round(100 * NN) / 100
+    function Ds(ss) {
+      return Math.round(100 * ss) / 100
     }
 
-    function wN(NN) {
-      return `${Math.round(100*NN)}%`
+    function ys(ss) {
+      return `${Math.round(100*ss)}%`
     }
 
-    function ZN(NN) {
-      return `${NN>=0?"+":""}${wN(NN)}`
+    function Fs(ss) {
+      return `${ss>=0?"+":""}${ys(ss)}`
     }
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

@@ -1,608 +1,608 @@
 export const id = 309;
 export const ids = [309];
 export const modules = {
-  45772: (NN, nN, eN) => {
-    eN.d(nN, {
-      noaDevTools: () => rN
+  45495: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      noaDevTools: () => Us
     });
-    var tN = eN(41644),
-      ON = eN(41631),
-      VN = eN(3125),
-      uN = eN(2152),
-      KN = eN(45557);
+    var us = Gs(41435),
+      ns = Gs(41416),
+      cs = Gs(2998),
+      Es = Gs(2090),
+      Ks = Gs(45275);
 
-    function HN(NN) {
+    function bs(ss) {
       const {
-        Ir: nN
-      } = NN, eN = nN.engine, tN = {
-        width: eN.getRenderWidth(),
-        height: eN.getRenderHeight()
+        Vo: ws
+      } = ss, Gs = ws.engine, us = {
+        width: Gs.getRenderWidth(),
+        height: Gs.getRenderHeight()
       };
       return {
-        canvas: eN.getRenderingCanvas(),
-        maxTextureSize: eN.getCaps().maxTextureSize,
-        Mr: () => !NN.Sr,
-        resize: (NN, nN) => {
-          eN.setSize(NN, nN)
+        canvas: Gs.getRenderingCanvas(),
+        maxTextureSize: Gs.getCaps().maxTextureSize,
+        Ho: () => !ss.po,
+        resize: (ss, ws) => {
+          Gs.setSize(ss, ws)
         },
         restoreSize: () => {
-          eN.setSize(tN.width, tN.height), nN.resize()
+          Gs.setSize(us.width, us.height), ws.resize()
         },
-        onFrameDrawn: eN => {
-          const tN = () => {
-            nN.WG && eN()
+        onFrameDrawn: Gs => {
+          const us = () => {
+            ws.YF && Gs()
           };
-          return NN.on("afterRender", tN), () => {
-            NN.off("afterRender", tN)
+          return ss.on("afterRender", us), () => {
+            ss.off("afterRender", us)
           }
         }
       }
     }
-    var FN = eN(37270);
+    var os = Gs(37145);
 
-    function fN(NN, nN) {
+    function Zs(ss, ws) {
       let {
-        width: FN,
-        height: fN,
-        colouring: rN
-      } = nN;
-      const dN = "normals" === rN,
-        LN = "depth" === rN;
-      return new Promise((nN => {
+        width: os,
+        height: Zs,
+        colouring: Us
+      } = ws;
+      const Ps = "normals" === Us,
+        xs = "depth" === Us;
+      return new Promise((ws => {
         try {
-          const BN = (0, VN.g)();
-          if (BN.Ir.Rj) return "screenshot" !== NN || null !== rN ? (console.warn("GLB downloads and coloured screenshots need WebGPU off in Graphics settings"), void nN()) : void(0, KN.h)(HN(BN), FN, fN).finally(nN);
-          const jN = BN.Ir.engine,
-            TN = BN.Ir.UW(),
-            hN = FN,
-            RN = fN;
-          Promise.all([Promise.all([eN.e(328), eN.e(329), eN.e(306)]).then((() => eN(68490))), Promise.all([eN.e(305), eN.e(304), eN.e(328), eN.e(329), eN.e(326), eN.e(330), eN.e(333), eN.e(677), eN.e(310)]).then((() => eN(68497))), Promise.all([eN.e(305), eN.e(304), eN.e(328), eN.e(329), eN.e(326), eN.e(336), eN.e(330), eN.e(338), eN.e(312)]).then((() => eN(68505))), eN.e(718).then((() => eN(68510))), Promise.all([eN.e(304), eN.e(300)]).then((() => eN(41252))), eN.e(327).then((() => eN(68519))), eN.e(308).then((() => eN(68528)))]).then((VN => {
+          const qs = (0, cs.i)();
+          if (qs.Vo.Mx) return "screenshot" !== ss || null !== Us ? (console.warn("GLB downloads and coloured screenshots need WebGPU off in Graphics settings"), void ws()) : void(0, Ks.g)(bs(qs), os, Zs).finally(ws);
+          const ks = qs.Vo.engine,
+            Qs = qs.Vo.RY(),
+            Ms = os,
+            ls = Zs;
+          Promise.all([Promise.all([Gs.e(328), Gs.e(329), Gs.e(306)]).then((() => Gs(68203))), Promise.all([Gs.e(305), Gs.e(304), Gs.e(328), Gs.e(329), Gs.e(326), Gs.e(330), Gs.e(333), Gs.e(677), Gs.e(310)]).then((() => Gs(68205))), Promise.all([Gs.e(305), Gs.e(304), Gs.e(328), Gs.e(329), Gs.e(326), Gs.e(336), Gs.e(330), Gs.e(338), Gs.e(312)]).then((() => Gs(68209))), Gs.e(718).then((() => Gs(68211))), Promise.all([Gs.e(304), Gs.e(300)]).then((() => Gs(41090))), Gs.e(327).then((() => Gs(68220))), Gs.e(308).then((() => Gs(68229)))]).then((cs => {
             const {
-              CreateScreenshotUsingRenderTarget: KN
-            } = VN[1], {
-              ShaderMaterial: HN
-            } = VN[2], {
-              ShaderLanguage: FN
-            } = VN[3], {
-              AB: fN
-            } = VN[4], {
-              registerDevtoolsShader: rN
-            } = VN[6], BN = FN.GLSL, XN = new Map, YN = TN.meshes.filter((NN => NN.material));
-            let gN = !1,
-              JN = null;
+              CreateScreenshotUsingRenderTarget: Ks
+            } = cs[1], {
+              ShaderMaterial: bs
+            } = cs[2], {
+              ShaderLanguage: os
+            } = cs[3], {
+              AP: Zs
+            } = cs[4], {
+              registerDevtoolsShader: Us
+            } = cs[6], qs = os.GLSL, Cs = new Map, ms = Qs.meshes.filter((ss => ss.material));
+            let gs = !1,
+              rs = null;
 
-            function iN() {
-              var NN;
-              gN && (gN = !1, (0, tN.g)(TN.meshes, !1)), null === (NN = JN) || void 0 === NN || NN(), JN = null, YN.forEach((NN => {
-                const nN = XN.get(NN);
-                nN && (NN.material = nN)
+            function Ds() {
+              var ss;
+              gs && (gs = !1, (0, us.f)(Qs.meshes, !1)), null === (ss = rs) || void 0 === ss || ss(), rs = null, ms.forEach((ss => {
+                const ws = Cs.get(ss);
+                ws && (ss.material = ws)
               }))
             }
-            if (dN) {
-              const NN = [],
-                nN = [];
-              YN.forEach((eN => {
-                const tN = eN.name.toLowerCase(),
-                  ON = eN.L_().boundingBox.center,
-                  VN = TN.activeCamera.position.subtract(ON).length();
-                tN.includes("sky") || tN.includes("background") || tN.includes("environment") || VN > 1e3 ? nN.push(eN) : NN.push(eN)
-              })), rN("devtoolsNormal", BN);
-              const eN = new HN("normalMaterial", TN, "devtoolsNormal", {
+            if (Ps) {
+              const ss = [],
+                ws = [];
+              ms.forEach((Gs => {
+                const us = Gs.name.toLowerCase(),
+                  ns = Gs.P_().boundingBox.center,
+                  cs = Qs.activeCamera.position.subtract(ns).length();
+                us.includes("sky") || us.includes("background") || us.includes("environment") || cs > 1e3 ? ws.push(Gs) : ss.push(Gs)
+              })), Us("devtoolsNormal", qs);
+              const Gs = new bs("normalMaterial", Qs, "devtoolsNormal", {
                 attributes: ["position", "normal"],
                 uniforms: ["worldViewProjection", "world"],
-                shaderLanguage: BN
+                shaderLanguage: qs
               });
-              rN("devtoolsWhite", BN);
-              const tN = new HN("whiteMaterial", TN, "devtoolsWhite", {
+              Us("devtoolsWhite", qs);
+              const us = new bs("whiteMaterial", Qs, "devtoolsWhite", {
                 attributes: ["position"],
                 uniforms: ["worldViewProjection"],
-                shaderLanguage: BN
+                shaderLanguage: qs
               });
-              NN.forEach((NN => {
-                XN.set(NN, NN.material), NN.material = eN
-              })), nN.forEach((NN => {
-                XN.set(NN, NN.material), NN.material = tN
+              ss.forEach((ss => {
+                Cs.set(ss, ss.material), ss.material = Gs
+              })), ws.forEach((ss => {
+                Cs.set(ss, ss.material), ss.material = us
               }))
-            } else if (LN) {
-              rN("devtoolsDepth", BN);
-              const NN = TN.activeCamera.position;
-              let nN = 0,
-                eN = 1 / 0;
-              YN.forEach((tN => {
-                const ON = tN.name.toLowerCase();
-                if (ON.includes("sky") || ON.includes("background") || ON.includes("environment")) return;
-                const VN = tN.L_().boundingBox.center,
-                  uN = fN.TransformCoordinates(VN, tN.getWorldMatrix()),
-                  KN = NN.subtract(uN).length();
-                KN > 1e3 || (nN = Math.max(nN, KN), eN = Math.min(eN, KN))
+            } else if (xs) {
+              Us("devtoolsDepth", qs);
+              const ss = Qs.activeCamera.position;
+              let ws = 0,
+                Gs = 1 / 0;
+              ms.forEach((us => {
+                const ns = us.name.toLowerCase();
+                if (ns.includes("sky") || ns.includes("background") || ns.includes("environment")) return;
+                const cs = us.P_().boundingBox.center,
+                  Es = Zs.TransformCoordinates(cs, us.getWorldMatrix()),
+                  Ks = ss.subtract(Es).length();
+                Ks > 1e3 || (ws = Math.max(ws, Ks), Gs = Math.min(Gs, Ks))
               }));
-              const tN = nN - eN;
-              nN += .1 * tN, eN = Math.max(0, eN - .1 * tN), console.log(`Depth range: min=${eN.toFixed(2)}, max=${nN.toFixed(2)}, range=${tN.toFixed(2)}`), tN < 1 && (nN = eN + 10);
-              const ON = new HN("depthMaterial", TN, "devtoolsDepth", {
+              const us = ws - Gs;
+              ws += .1 * us, Gs = Math.max(0, Gs - .1 * us), console.log(`Depth range: min=${Gs.toFixed(2)}, max=${ws.toFixed(2)}, range=${us.toFixed(2)}`), us < 1 && (ws = Gs + 10);
+              const ns = new bs("depthMaterial", Qs, "devtoolsDepth", {
                 attributes: ["position"],
                 uniforms: ["worldViewProjection", "world", "cameraPosition", "maxDepth", "minDepth"],
-                shaderLanguage: BN
+                shaderLanguage: qs
               });
-              ON.setVector3("cameraPosition", NN), ON.setFloat("maxDepth", nN), ON.setFloat("minDepth", eN), YN.forEach((NN => {
-                XN.set(NN, NN.material), NN.material = ON
+              ns.setVector3("cameraPosition", ss), ns.setFloat("maxDepth", ws), ns.setFloat("minDepth", Gs), ms.forEach((ss => {
+                Cs.set(ss, ss.material), ss.material = ns
               }))
             }
-            if ((0, tN.g)(TN.meshes, !0), gN = !0, "glb" === NN && (JN = (0, ON.c)(TN.meshes)), "screenshot" === NN) {
-              let NN = `bloxd-screenshot-${hN}x${RN}-${Date.now()}.png`;
-              dN ? NN = `bloxd-screenshot-normals-${hN}x${RN}-${Date.now()}.png` : LN && (NN = `bloxd-screenshot-depth-${hN}x${RN}-${Date.now()}.png`), KN(jN, TN.activeCamera, {
-                width: hN,
-                height: RN
-              }, (function(eN) {
-                iN(), fetch(eN).then((function(NN) {
-                  return NN.blob()
-                })).then((function(eN) {
-                  (0, uN.downloadBlob)(eN, NN), nN()
-                })).catch((function(NN) {
-                  console.error("Error processing screenshot:", NN), nN()
+            if ((0, us.f)(Qs.meshes, !0), gs = !0, "glb" === ss && (rs = (0, ns.b)(Qs.meshes)), "screenshot" === ss) {
+              let ss = `bloxd-screenshot-${Ms}x${ls}-${Date.now()}.png`;
+              Ps ? ss = `bloxd-screenshot-normals-${Ms}x${ls}-${Date.now()}.png` : xs && (ss = `bloxd-screenshot-depth-${Ms}x${ls}-${Date.now()}.png`), Ks(ks, Qs.activeCamera, {
+                width: Ms,
+                height: ls
+              }, (function(Gs) {
+                Ds(), fetch(Gs).then((function(ss) {
+                  return ss.blob()
+                })).then((function(Gs) {
+                  (0, Es.downloadBlob)(Gs, ss), ws()
+                })).catch((function(ss) {
+                  console.error("Error processing screenshot:", ss), ws()
                 }))
               }), "image/png", void 0, void 0, void 0, void 0, void 0, void 0, void 0, void 0, void 0, void 0, (function() {
-                console.error("Screenshot timed out"), iN(), nN()
+                console.error("Screenshot timed out"), Ds(), ws()
               }))
             } else {
-              let NN = "VT";
-              dN ? NN = "scene-normals" : LN && (NN = "scene-depth"), dN || LN ? setTimeout((() => {
+              let ss = "Zq";
+              Ps ? ss = "scene-normals" : xs && (ss = "scene-depth"), Ps || xs ? setTimeout((() => {
                 (async function() {
                   const {
-                    StandardMaterial: NN
-                  } = await Promise.all([eN.e(305), eN.e(304), eN.e(328), eN.e(329), eN.e(326), eN.e(336), eN.e(335), eN.e(311)]).then((() => eN(45038))), {
-                    Color3: nN
-                  } = await Promise.all([eN.e(305), eN.e(307)]).then((() => eN(41361))), tN = [], ON = [];
-                  if (YN.forEach((NN => {
-                      const nN = NN.name.toLowerCase(),
-                        eN = NN.L_().boundingBox.center,
-                        VN = TN.activeCamera.position.subtract(eN).length();
-                      nN.includes("sky") || nN.includes("background") || nN.includes("environment") || VN > 1e3 ? ON.push(NN) : tN.push(NN)
-                    })), dN) tN.forEach(((eN, tN) => {
-                    const ON = eN.getVerticesData("normal");
-                    if (ON) {
-                      const VN = [];
-                      for (let NN = 0; NN < ON.length; NN += 3) {
-                        const nN = Math.abs(ON[NN]),
-                          eN = Math.abs(ON[NN + 1]),
-                          tN = Math.abs(ON[NN + 2]);
-                        VN.push(nN, eN, tN, 1)
+                    StandardMaterial: ss
+                  } = await Promise.all([Gs.e(305), Gs.e(304), Gs.e(328), Gs.e(329), Gs.e(326), Gs.e(336), Gs.e(335), Gs.e(311)]).then((() => Gs(44775))), {
+                    Color3: ws
+                  } = await Promise.all([Gs.e(305), Gs.e(307)]).then((() => Gs(41189))), us = [], ns = [];
+                  if (ms.forEach((ss => {
+                      const ws = ss.name.toLowerCase(),
+                        Gs = ss.P_().boundingBox.center,
+                        cs = Qs.activeCamera.position.subtract(Gs).length();
+                      ws.includes("sky") || ws.includes("background") || ws.includes("environment") || cs > 1e3 ? ns.push(ss) : us.push(ss)
+                    })), Ps) us.forEach(((Gs, us) => {
+                    const ns = Gs.getVerticesData("normal");
+                    if (ns) {
+                      const cs = [];
+                      for (let ss = 0; ss < ns.length; ss += 3) {
+                        const ws = Math.abs(ns[ss]),
+                          Gs = Math.abs(ns[ss + 1]),
+                          us = Math.abs(ns[ss + 2]);
+                        cs.push(ws, Gs, us, 1)
                       }
-                      eN.setVerticesData("color", VN);
-                      const uN = new NN(`vertexColorMat_${tN}`, TN);
-                      uN.disableLighting = !0, uN.emissiveColor = new nN(1, 1, 1), uN.specularColor = new nN(0, 0, 0), eN.material = uN
+                      Gs.setVerticesData("color", cs);
+                      const Es = new ss(`vertexColorMat_${us}`, Qs);
+                      Es.disableLighting = !0, Es.emissiveColor = new ws(1, 1, 1), Es.specularColor = new ws(0, 0, 0), Gs.material = Es
                     }
-                  })), ON.forEach(((eN, tN) => {
-                    const ON = eN.getVerticesData("position");
-                    if (ON) {
-                      const VN = [],
-                        uN = ON.length / 3;
-                      for (let NN = 0; NN < uN; NN++) VN.push(1, 1, 1, 1);
-                      eN.setVerticesData("color", VN);
-                      const KN = new NN(`whiteMat_${tN}`, TN);
-                      KN.disableLighting = !0, KN.emissiveColor = new nN(1, 1, 1), KN.specularColor = new nN(0, 0, 0), eN.material = KN
+                  })), ns.forEach(((Gs, us) => {
+                    const ns = Gs.getVerticesData("position");
+                    if (ns) {
+                      const cs = [],
+                        Es = ns.length / 3;
+                      for (let ss = 0; ss < Es; ss++) cs.push(1, 1, 1, 1);
+                      Gs.setVerticesData("color", cs);
+                      const Ks = new ss(`whiteMat_${us}`, Qs);
+                      Ks.disableLighting = !0, Ks.emissiveColor = new ws(1, 1, 1), Ks.specularColor = new ws(0, 0, 0), Gs.material = Ks
                     }
                   }));
-                  else if (LN) {
-                    const eN = TN.activeCamera.position;
-                    let ON = 0,
-                      VN = 1 / 0;
-                    tN.forEach((NN => {
-                      const nN = NN.L_().boundingBox.center,
-                        tN = fN.TransformCoordinates(nN, NN.getWorldMatrix()),
-                        uN = eN.subtract(tN).length();
-                      ON = Math.max(ON, uN), VN = Math.min(VN, uN)
+                  else if (xs) {
+                    const Gs = Qs.activeCamera.position;
+                    let ns = 0,
+                      cs = 1 / 0;
+                    us.forEach((ss => {
+                      const ws = ss.P_().boundingBox.center,
+                        us = Zs.TransformCoordinates(ws, ss.getWorldMatrix()),
+                        Es = Gs.subtract(us).length();
+                      ns = Math.max(ns, Es), cs = Math.min(cs, Es)
                     }));
-                    const uN = ON - VN;
-                    ON += .1 * uN, VN = Math.max(0, VN - .1 * uN), uN < 1 && (ON = VN + 10), YN.forEach(((tN, uN) => {
-                      const KN = tN.name.toLowerCase(),
-                        HN = tN.L_().boundingBox.center,
-                        FN = fN.TransformCoordinates(HN, tN.getWorldMatrix()),
-                        rN = eN.subtract(FN).length();
-                      if (!(KN.includes("sky") || KN.includes("background") || KN.includes("environment") || rN > 1e3)) {
-                        const eN = 1 - Math.min(Math.max((rN - VN) / (ON - VN), 0), 1),
-                          KN = new NN(`depthMat_${uN}`, TN);
-                        KN.diffuseColor = new nN(eN, eN, eN), KN.specularColor = new nN(0, 0, 0), tN.material = KN
+                    const Es = ns - cs;
+                    ns += .1 * Es, cs = Math.max(0, cs - .1 * Es), Es < 1 && (ns = cs + 10), ms.forEach(((us, Es) => {
+                      const Ks = us.name.toLowerCase(),
+                        bs = us.P_().boundingBox.center,
+                        os = Zs.TransformCoordinates(bs, us.getWorldMatrix()),
+                        Us = Gs.subtract(os).length();
+                      if (!(Ks.includes("sky") || Ks.includes("background") || Ks.includes("environment") || Us > 1e3)) {
+                        const Gs = 1 - Math.min(Math.max((Us - cs) / (ns - cs), 0), 1),
+                          Ks = new ss(`depthMat_${Es}`, Qs);
+                        Ks.diffuseColor = new ws(Gs, Gs, Gs), Ks.specularColor = new ws(0, 0, 0), us.material = Ks
                       }
                     }))
                   }
-                })().then((() => Promise.all([eN.e(305), eN.e(304), eN.e(328), eN.e(329), eN.e(326), eN.e(336), eN.e(330), eN.e(335), eN.e(333), eN.e(325), eN.e(338), eN.e(354), eN.e(677), eN.e(316), eN.e(337), eN.e(303)]).then((() => eN(68534))))).then((nN => nN.GLTF2Export.GLBAsync(TN, NN))).then((NN => {
-                  iN(), NN.downloadFiles(), nN()
-                })).catch((NN => {
-                  console.error("Error exporting GLB:", NN), iN(), nN()
+                })().then((() => Promise.all([Gs.e(305), Gs.e(304), Gs.e(328), Gs.e(329), Gs.e(326), Gs.e(336), Gs.e(330), Gs.e(335), Gs.e(333), Gs.e(325), Gs.e(338), Gs.e(354), Gs.e(677), Gs.e(316), Gs.e(337), Gs.e(303)]).then((() => Gs(68234))))).then((ws => ws.GLTF2Export.GLBAsync(Qs, ss))).then((ss => {
+                  Ds(), ss.downloadFiles(), ws()
+                })).catch((ss => {
+                  console.error("Error exporting GLB:", ss), Ds(), ws()
                 }))
-              }), 100) : Promise.all([eN.e(305), eN.e(304), eN.e(328), eN.e(329), eN.e(326), eN.e(336), eN.e(330), eN.e(335), eN.e(333), eN.e(325), eN.e(338), eN.e(354), eN.e(677), eN.e(316), eN.e(337), eN.e(303)]).then((() => eN(68534))).then((eN => {
-                eN.GLTF2Export.GLBAsync(TN, NN).then((NN => {
-                  iN(), NN.downloadFiles(), nN()
-                })).catch((NN => {
-                  console.error("Error exporting GLB:", NN), iN(), nN()
+              }), 100) : Promise.all([Gs.e(305), Gs.e(304), Gs.e(328), Gs.e(329), Gs.e(326), Gs.e(336), Gs.e(330), Gs.e(335), Gs.e(333), Gs.e(325), Gs.e(338), Gs.e(354), Gs.e(677), Gs.e(316), Gs.e(337), Gs.e(303)]).then((() => Gs(68234))).then((Gs => {
+                Gs.GLTF2Export.GLBAsync(Qs, ss).then((ss => {
+                  Ds(), ss.downloadFiles(), ws()
+                })).catch((ss => {
+                  console.error("Error exporting GLB:", ss), Ds(), ws()
                 }))
-              })).catch((NN => {
-                console.error("Error importing serializers:", NN), iN(), nN()
+              })).catch((ss => {
+                console.error("Error importing serializers:", ss), Ds(), ws()
               }))
             }
-          })).catch((NN => {
-            console.error("Error downloading the scene:", NN), nN()
+          })).catch((ss => {
+            console.error("Error downloading the scene:", ss), ws()
           }))
-        } catch (BN) {
-          console.error("Error taking screenshot:", BN), nN()
+        } catch (qs) {
+          console.error("Error taking screenshot:", qs), ws()
         }
       }))
     }
-    const rN = new class {
+    const Us = new class {
       constructor() {
-        this.tools = FN.ALL_DEV_TOOLS
+        this.tools = os.ALL_DEV_TOOLS
       }
-      downloadScene(NN, nN) {
-        return fN(NN, nN)
+      downloadScene(ss, ws) {
+        return Zs(ss, ws)
       }
-      async setAmbientLightIntensity(NN) {
+      async setAmbientLightIntensity(ss) {
         const {
-          Color3: nN
-        } = await Promise.all([eN.e(305), eN.e(307)]).then((() => eN(41361)));
-        (0, VN.g)().Ir.UW().ambientColor = nN.FromArray([NN, NN, NN])
+          Color3: ws
+        } = await Promise.all([Gs.e(305), Gs.e(307)]).then((() => Gs(41189)));
+        (0, cs.i)().Vo.RY().ambientColor = ws.FromArray([ss, ss, ss])
       }
-      capturePhoto(NN, nN, eN) {
-        return function(NN, nN, eN, tN) {
-          return (0, KN.e)(HN(NN), nN, eN, tN)
-        }((0, VN.g)(), NN, nN, eN)
+      capturePhoto(ss, ws, Gs) {
+        return function(ss, ws, Gs, us) {
+          return (0, Ks.e)(bs(ss), ws, Gs, us)
+        }((0, cs.i)(), ss, ws, Gs)
       }
       snapshotNextFrame() {
-        return (0, KN.k)(HN((0, VN.g)()))
+        return (0, Ks.k)(bs((0, cs.i)()))
       }
     }
   },
-  45557: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => KN,
-      h: () => FN,
-      k: () => HN
+  45275: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => Ks,
+      g: () => os,
+      k: () => bs
     });
-    var tN = eN(2169);
-    const ON = 33177600,
-      VN = 3e4;
-    let uN = !1;
+    var us = Gs(2110);
+    const ns = 33177600,
+      cs = 3e4;
+    let Es = !1;
 
-    function KN(NN, nN, eN) {
-      let tN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+    function Ks(ss, ws, Gs) {
+      let us = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
       const {
-        scale: KN = 1,
-        type: HN = "image/png",
-        quality: FN
-      } = tN;
-      return NN.Mr() ? uN ? Promise.reject(new Error("A screenshot is already being taken")) : (uN = !0, new Promise(((tN, fN) => {
-        let rN, dN = 2,
-          LN = null;
-        const BN = () => {
-          var nN;
-          uN = !1, null === (nN = LN) || void 0 === nN || nN(), clearTimeout(rN);
+        scale: Ks = 1,
+        type: bs = "image/png",
+        quality: os
+      } = us;
+      return ss.Ho() ? Es ? Promise.reject(new Error("A screenshot is already being taken")) : (Es = !0, new Promise(((us, Zs) => {
+        let Us, Ps = 2,
+          xs = null;
+        const qs = () => {
+          var ws;
+          Es = !1, null === (ws = xs) || void 0 === ws || ws(), clearTimeout(Us);
           try {
-            NN.restoreSize()
-          } catch (eN) {
-            console.error("A screenshot couldn't size the canvas back", eN)
+            ss.restoreSize()
+          } catch (Gs) {
+            console.error("A screenshot couldn't size the canvas back", Gs)
           }
         };
-        rN = setTimeout((() => {
-          BN(), fN(new Error("No frame was drawn to capture"))
-        }), VN);
+        Us = setTimeout((() => {
+          qs(), Zs(new Error("No frame was drawn to capture"))
+        }), cs);
         try {
-          const tN = function(NN, nN, eN) {
-            const tN = Math.max(1, NN),
-              VN = Math.max(1, nN),
-              uN = Math.min(1, eN / Math.max(tN, VN), Math.sqrt(ON / (tN * VN)));
+          const us = function(ss, ws, Gs) {
+            const us = Math.max(1, ss),
+              cs = Math.max(1, ws),
+              Es = Math.min(1, Gs / Math.max(us, cs), Math.sqrt(ns / (us * cs)));
             return {
-              width: Math.max(1, Math.floor(tN * uN)),
-              height: Math.max(1, Math.floor(VN * uN))
+              width: Math.max(1, Math.floor(us * Es)),
+              height: Math.max(1, Math.floor(cs * Es))
             }
-          }(nN, eN, NN.maxTextureSize);
-          NN.resize(tN.width, tN.height, KN * tN.width / Math.max(1, nN))
-        } catch (jN) {
-          return BN(), void fN(jN)
+          }(ws, Gs, ss.maxTextureSize);
+          ss.resize(us.width, us.height, Ks * us.width / Math.max(1, ws))
+        } catch (ks) {
+          return qs(), void Zs(ks)
         }
-        LN = NN.onFrameDrawn((() => {
-          if (dN--, dN > 0) return;
+        xs = ss.onFrameDrawn((() => {
+          if (Ps--, Ps > 0) return;
           const {
-            canvas: nN
-          } = NN, eN = {
-            width: nN.width,
-            height: nN.height
+            canvas: ws
+          } = ss, Gs = {
+            width: ws.width,
+            height: ws.height
           };
           try {
-            "toBlob" in nN ? nN.toBlob((NN => {
-              NN ? tN({
-                blob: NN,
-                ...eN
-              }) : fN(new Error("The canvas gave no image"))
-            }), HN, FN) : nN.convertToBlob({
-              type: HN,
-              quality: FN
-            }).then((NN => {
-              tN({
-                blob: NN,
-                ...eN
+            "toBlob" in ws ? ws.toBlob((ss => {
+              ss ? us({
+                blob: ss,
+                ...Gs
+              }) : Zs(new Error("The canvas gave no image"))
+            }), bs, os) : ws.convertToBlob({
+              type: bs,
+              quality: os
+            }).then((ss => {
+              us({
+                blob: ss,
+                ...Gs
               })
-            }), fN)
-          } catch (jN) {
-            fN(jN)
+            }), Zs)
+          } catch (ks) {
+            Zs(ks)
           } finally {
-            BN()
+            qs()
           }
         }))
       }))) : Promise.reject(new Error("Screenshots need a game to be running"))
     }
 
-    function HN(NN) {
-      return NN.Mr() ? new Promise(((nN, eN) => {
-        let tN;
-        const ON = NN.onFrameDrawn((() => {
-          ON(), clearTimeout(tN), createImageBitmap(NN.canvas).then(nN, eN)
+    function bs(ss) {
+      return ss.Ho() ? new Promise(((ws, Gs) => {
+        let us;
+        const ns = ss.onFrameDrawn((() => {
+          ns(), clearTimeout(us), createImageBitmap(ss.canvas).then(ws, Gs)
         }));
-        tN = setTimeout((() => {
-          ON(), eN(new Error("No frame was drawn to take"))
-        }), VN)
+        us = setTimeout((() => {
+          ns(), Gs(new Error("No frame was drawn to take"))
+        }), cs)
       })) : Promise.reject(new Error("No game is drawing"))
     }
-    async function FN(NN, nN, eN) {
+    async function os(ss, ws, Gs) {
       try {
-        const ON = await KN(NN, nN, eN);
-        (0, tN.d)(ON.blob, `bloxd-screenshot-${ON.width}x${ON.height}-${Date.now()}.png`)
-      } catch (ON) {
-        console.error("Error taking screenshot:", ON)
+        const ns = await Ks(ss, ws, Gs);
+        (0, us.b)(ns.blob, `bloxd-screenshot-${ns.width}x${ns.height}-${Date.now()}.png`)
+      } catch (ns) {
+        console.error("Error taking screenshot:", ns)
       }
     }
   },
-  41644: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => FN,
-      g: () => KN,
-      j: () => uN
+  41435: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => os,
+      f: () => Ks,
+      h: () => Es
     });
-    var tN = eN(41642),
-      ON = eN(41646);
-    let VN = 0;
+    var us = Gs(41431),
+      ns = Gs(41437);
+    let cs = 0;
 
-    function uN(NN, nN) {
-      const eN = NN;
-      eN._noaFaceGroups = null !== nN && void 0 !== nN ? nN : null, eN._noaFaceEpoch = -1, eN._noaFaceMask = -1, eN._noaFaceCount = -1, eN._noaFaceMaterial = null;
-      const tN = NN.vy;
-      tN && 1 === tN.length && (tN[0].indexStart = 0, tN[0].indexCount = NN.getTotalIndices())
+    function Es(ss, ws) {
+      const Gs = ss;
+      Gs._noaFaceGroups = null !== ws && void 0 !== ws ? ws : null, Gs._noaFaceEpoch = -1, Gs._noaFaceMask = -1, Gs._noaFaceCount = -1, Gs._noaFaceMaterial = null;
+      const us = ss.JI;
+      us && 1 === us.length && (us[0].indexStart = 0, us[0].indexCount = ss.getTotalIndices())
     }
 
-    function KN(NN, nN) {
-      if (nN) {
-        VN++;
-        for (const nN of NN) {
-          const NN = nN._noaFaceGroups;
-          NN && uN(nN, NN)
+    function Ks(ss, ws) {
+      if (ws) {
+        cs++;
+        for (const ws of ss) {
+          const ss = ws._noaFaceGroups;
+          ss && Es(ws, ss)
         }
-      } else VN = Math.max(0, VN - 1)
+      } else cs = Math.max(0, cs - 1)
     }
 
-    function HN(NN, nN, eN) {
-      let ON = -1,
-        VN = 0;
-      for (let uN = 0; uN < tN.h; uN++) {
-        const eN = NN[uN],
-          KN = NN[uN + 1];
-        KN > eN && nN & 1 << tN.e[uN] && (ON < 0 && (ON = eN), VN = KN)
+    function bs(ss, ws, Gs) {
+      let ns = -1,
+        cs = 0;
+      for (let Es = 0; Es < us.h; Es++) {
+        const Gs = ss[Es],
+          Ks = ss[Es + 1];
+        Ks > Gs && ws & 1 << us.d[Es] && (ns < 0 && (ns = Gs), cs = Ks)
       }
-      return ON < 0 ? (eN[0] = 0, eN[1] = 0, 0) : (eN[0] = ON, eN[1] = VN - ON, VN - ON)
+      return ns < 0 ? (Gs[0] = 0, Gs[1] = 0, 0) : (Gs[0] = ns, Gs[1] = cs - ns, cs - ns)
     }
-    class FN {
-      constructor(NN, nN) {
-        this.Gr = NN, this.engine = nN, this.epoch = 0, this.eyeX = NaN, this.eyeY = NaN, this.eyeZ = NaN, this.focalPx = NaN, this.culling = !1, this.range = new Int32Array(2)
+    class os {
+      constructor(ss, ws) {
+        this.zo = ss, this.engine = ws, this.epoch = 0, this.eyeX = NaN, this.eyeY = NaN, this.eyeZ = NaN, this.focalPx = NaN, this.culling = !1, this.range = new Int32Array(2)
       }
-      apply(NN, nN) {
-        if (!nN) return;
-        const eN = nN.getProjectionMatrix().m,
-          uN = 0 === VN && 0 === eN[15],
-          KN = nN.globalPosition,
+      apply(ss, ws) {
+        if (!ws) return;
+        const Gs = ws.getProjectionMatrix().m,
+          Es = 0 === cs && 0 === Gs[15],
+          Ks = ws.globalPosition,
           {
-            engine: FN
+            engine: os
           } = this,
-          fN = uN ? (0, ON.d)(eN, FN.getRenderWidth(), FN.getRenderHeight()) : 0;
-        KN.x === this.eyeX && KN.y === this.eyeY && KN.z === this.eyeZ && fN === this.focalPx && uN === this.culling || (this.epoch++, this.eyeX = KN.x, this.eyeY = KN.y, this.eyeZ = KN.z, this.focalPx = fN, this.culling = uN);
+          Zs = Es ? (0, ns.b)(Gs, os.getRenderWidth(), os.getRenderHeight()) : 0;
+        Ks.x === this.eyeX && Ks.y === this.eyeY && Ks.z === this.eyeZ && Zs === this.focalPx && Es === this.culling || (this.epoch++, this.eyeX = Ks.x, this.eyeY = Ks.y, this.eyeZ = Ks.z, this.focalPx = Zs, this.culling = Es);
         const {
-          epoch: rN,
-          range: dN
-        } = this, LN = this.Gr / 2, BN = LN * Math.sqrt(3), jN = NN.data, TN = NN.length;
-        let hN = 0;
-        for (let VN = 0; VN < TN; VN++) {
-          const NN = jN[VN],
-            nN = NN._noaFaceGroups;
-          if (nN && (NN._noaFaceEpoch !== rN || NN._noaFaceMaterial !== NN.material)) {
-            NN._noaFaceEpoch = rN, NN._noaFaceMaterial = NN.material;
-            const eN = NN.vy,
-              VN = eN && 1 === eN.length ? eN[0] : null;
-            let FN = -1;
-            if (uN && VN && (0, tN.t)(NN.material)) {
-              const eN = NN.position,
-                tN = KN.x - eN.x,
-                VN = KN.y - eN.y,
-                uN = KN.z - eN.z,
-                HN = tN - LN,
-                rN = VN - LN,
-                dN = uN - LN,
-                jN = Math.sqrt(HN * HN + rN * rN + dN * dN) + BN;
-              FN = (0, ON.k)(nN, tN, VN, uN, (0, ON.e)(jN, fN))
+          epoch: Us,
+          range: Ps
+        } = this, xs = this.zo / 2, qs = xs * Math.sqrt(3), ks = ss.data, Qs = ss.length;
+        let Ms = 0;
+        for (let cs = 0; cs < Qs; cs++) {
+          const ss = ks[cs],
+            ws = ss._noaFaceGroups;
+          if (ws && (ss._noaFaceEpoch !== Us || ss._noaFaceMaterial !== ss.material)) {
+            ss._noaFaceEpoch = Us, ss._noaFaceMaterial = ss.material;
+            const Gs = ss.JI,
+              cs = Gs && 1 === Gs.length ? Gs[0] : null;
+            let os = -1;
+            if (Es && cs && (0, us.u)(ss.material)) {
+              const Gs = ss.position,
+                us = Ks.x - Gs.x,
+                cs = Ks.y - Gs.y,
+                Es = Ks.z - Gs.z,
+                bs = us - xs,
+                Us = cs - xs,
+                Ps = Es - xs,
+                ks = Math.sqrt(bs * bs + Us * Us + Ps * Ps) + qs;
+              os = (0, ns.i)(ws, us, cs, Es, (0, ns.e)(ks, Zs))
             }
-            if (VN && FN !== NN._noaFaceMask) {
-              NN._noaFaceMask = FN;
-              let eN = 0,
-                ON = nN[tN.h]; - 1 !== FN && (ON = HN(nN, FN, dN), eN = dN[0]), NN._noaFaceCount = ON, VN.indexStart = 6 * eN, VN.indexCount = 6 * ON, VN.setBoundingInfo(NN.L_())
+            if (cs && os !== ss._noaFaceMask) {
+              ss._noaFaceMask = os;
+              let Gs = 0,
+                ns = ws[us.h]; - 1 !== os && (ns = bs(ws, os, Ps), Gs = Ps[0]), ss._noaFaceCount = ns, cs.indexStart = 6 * Gs, cs.indexCount = 6 * ns, cs.setBoundingInfo(ss.P_())
             }
           }
-          nN && 0 === NN._noaFaceCount || (jN[hN++] = NN)
+          ws && 0 === ss._noaFaceCount || (ks[Ms++] = ss)
         }
-        NN.length = hN
+        ss.length = Ms
       }
     }
   },
-  41631: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => HN,
-      d: () => KN
+  41416: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => bs,
+      c: () => Ks
     });
-    const tN = new WeakSet;
-    let ON = 0;
-    const VN = new Set;
+    const us = new WeakSet;
+    let ns = 0;
+    const cs = new Set;
 
-    function uN(NN, nN) {
-      NN._data = nN
+    function Es(ss, ws) {
+      ss._data = ws
     }
 
-    function KN(NN) {
-      var nN, eN;
-      (null !== (nN = null === (eN = NN.getBuffer()) || void 0 === eN ? void 0 : eN.capacity) && void 0 !== nN ? nN : 0) > 0 && (tN.add(NN), 0 === ON ? uN(NN, null) : VN.add(NN))
+    function Ks(ss) {
+      var ws, Gs;
+      (null !== (ws = null === (Gs = ss.getBuffer()) || void 0 === Gs ? void 0 : Gs.capacity) && void 0 !== ws ? ws : 0) > 0 && (us.add(ss), 0 === ns ? Es(ss, null) : cs.add(ss))
     }
 
-    function HN(NN) {
-      ON++;
-      for (const eN of function(NN) {
-          const nN = new Set;
-          for (const ON of NN) {
-            const NN = ON.geometry;
-            for (const ON of Object.values(null !== (eN = null === NN || void 0 === NN ? void 0 : NN.getVertexBuffers()) && void 0 !== eN ? eN : {})) {
-              var eN;
-              const NN = ON.getWrapperBuffer();
-              tN.has(NN) && nN.add(NN)
+    function bs(ss) {
+      ns++;
+      for (const Gs of function(ss) {
+          const ws = new Set;
+          for (const ns of ss) {
+            const ss = ns.geometry;
+            for (const ns of Object.values(null !== (Gs = null === ss || void 0 === ss ? void 0 : ss.getVertexBuffers()) && void 0 !== Gs ? Gs : {})) {
+              var Gs;
+              const ss = ns.getWrapperBuffer();
+              us.has(ss) && ws.add(ss)
             }
           }
-          return nN
-        }(NN)) eN.getData() || FN(eN), VN.add(eN);
-      let nN = !0;
+          return ws
+        }(ss)) Gs.getData() || os(Gs), cs.add(Gs);
+      let ws = !0;
       return () => {
-        if (nN && (nN = !1, ON--, 0 === ON)) {
-          for (const NN of VN) uN(NN, null);
-          VN.clear()
+        if (ws && (ws = !1, ns--, 0 === ns)) {
+          for (const ss of cs) Es(ss, null);
+          cs.clear()
         }
       }
     }
 
-    function FN(NN) {
-      const nN = NN.getBuffer();
-      if (!nN || !(nN.capacity > 0)) return;
-      const eN = NN._engine,
-        tN = new Uint8Array(nN.capacity);
-      eN.bindArrayBuffer(nN), eN._gl.getBufferSubData(eN._gl.ARRAY_BUFFER, 0, tN), eN._resetVertexBufferBinding(), uN(NN, tN)
+    function os(ss) {
+      const ws = ss.getBuffer();
+      if (!ws || !(ws.capacity > 0)) return;
+      const Gs = ss._engine,
+        us = new Uint8Array(ws.capacity);
+      Gs.bindArrayBuffer(ws), Gs._gl.getBufferSubData(Gs._gl.ARRAY_BUFFER, 0, us), Gs._resetVertexBufferBinding(), Es(ss, us)
     }
   },
-  41642: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => uN,
-      h: () => VN,
-      j: () => HN,
-      l: () => tN,
-      n: () => KN,
-      p: () => ON,
-      t: () => FN
+  41431: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => Es,
+      h: () => cs,
+      l: () => bs,
+      o: () => us,
+      p: () => Ks,
+      t: () => ns,
+      u: () => os
     });
-    const tN = 6,
-      ON = [0, 2, 4, 1, 3, 5, 0, 2],
-      VN = 6,
-      uN = [1, 0, 3, 2, 5, 4];
-    for (let fN = VN; fN < ON.length; fN++)
-      if (ON[fN] !== ON[fN - VN]) throw new Error("FACE_LAYOUT must repeat a prefix of its base groups");
-    const KN = ON.length + 1,
-      HN = (() => {
-        const NN = [];
-        for (let nN = 0; nN < VN; nN++) NN[ON[nN]] = nN;
-        return NN
+    const us = 6,
+      ns = [0, 2, 4, 1, 3, 5, 0, 2],
+      cs = 6,
+      Es = [1, 0, 3, 2, 5, 4];
+    for (let Zs = cs; Zs < ns.length; Zs++)
+      if (ns[Zs] !== ns[Zs - cs]) throw new Error("FACE_LAYOUT must repeat a prefix of its base groups");
+    const Ks = ns.length + 1,
+      bs = (() => {
+        const ss = [];
+        for (let ws = 0; ws < cs; ws++) ss[ns[ws]] = ws;
+        return ss
       })();
 
-    function FN(NN) {
-      return !!NN && NN.backFaceCulling && (0 === NN.transparencyMode || 1 === NN.transparencyMode)
+    function os(ss) {
+      return !!ss && ss.backFaceCulling && (0 === ss.transparencyMode || 1 === ss.transparencyMode)
     }
   },
-  41646: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => KN,
-      e: () => HN,
-      h: () => fN,
-      k: () => FN,
-      o: () => BN
+  41437: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => Ks,
+      e: () => bs,
+      g: () => Zs,
+      i: () => os,
+      j: () => qs
     });
-    var tN = eN(41642);
-    const ON = 1 / 16,
-      VN = 1 / 64,
-      uN = 2048;
-    tN.l;
+    var us = Gs(41431);
+    const ns = 1 / 16,
+      cs = 1 / 64,
+      Es = 2048;
+    us.o;
 
-    function KN(NN, nN, eN) {
-      return Math.min(Math.abs(NN[0] * nN), Math.abs(NN[5] * eN)) / 2
+    function Ks(ss, ws, Gs) {
+      return Math.min(Math.abs(ss[0] * ws), Math.abs(ss[5] * Gs)) / 2
     }
 
-    function HN(NN, nN) {
-      return ON + VN * NN * NN / nN
+    function bs(ss, ws) {
+      return ns + cs * ss * ss / ws
     }
 
-    function FN(NN, nN, eN, ON, VN) {
-      const uN = tN.n;
-      return fN(NN[uN], NN[uN + 1], NN[uN + 2], NN[uN + 3], NN[uN + 4], NN[uN + 5], nN, eN, ON, VN)
+    function os(ss, ws, Gs, ns, cs) {
+      const Es = us.p;
+      return Zs(ss[Es], ss[Es + 1], ss[Es + 2], ss[Es + 3], ss[Es + 4], ss[Es + 5], ws, Gs, ns, cs)
     }
 
-    function fN(NN, nN, eN, tN, ON, VN, uN, KN, HN, FN) {
-      return (uN <= NN - FN ? 0 : 1) | (uN >= nN + FN ? 0 : 2) | (KN <= eN - FN ? 0 : 4) | (KN >= tN + FN ? 0 : 8) | (HN <= ON - FN ? 0 : 16) | (HN >= VN + FN ? 0 : 32)
+    function Zs(ss, ws, Gs, us, ns, cs, Es, Ks, bs, os) {
+      return (Es <= ss - os ? 0 : 1) | (Es >= ws + os ? 0 : 2) | (Ks <= Gs - os ? 0 : 4) | (Ks >= us + os ? 0 : 8) | (bs <= ns - os ? 0 : 16) | (bs >= cs + os ? 0 : 32)
     }
-    const rN = (() => {
-        const NN = [];
-        for (let nN = 0; nN < tN.p.length; nN++) {
-          let eN = 0;
-          for (let ON = nN + 1; ON <= tN.p.length; ON++) {
-            const VN = 1 << tN.p[ON - 1];
-            if (eN & VN) break;
-            eN |= VN, NN.push({
-              start: nN,
-              end: ON,
-              ge: eN
+    const Us = (() => {
+        const ss = [];
+        for (let ws = 0; ws < us.t.length; ws++) {
+          let Gs = 0;
+          for (let ns = ws + 1; ns <= us.t.length; ns++) {
+            const cs = 1 << us.t[ns - 1];
+            if (Gs & cs) break;
+            Gs |= cs, ss.push({
+              start: ws,
+              end: ns,
+              rG: Gs
             })
           }
         }
-        return NN
+        return ss
       })(),
-      dN = [];
+      Ps = [];
 
-    function LN(NN, nN) {
-      const eN = tN.j[nN];
-      return NN[eN + 1] - NN[eN]
+    function xs(ss, ws) {
+      const Gs = us.l[ws];
+      return ss[Gs + 1] - ss[Gs]
     }
 
-    function BN(NN, nN, eN) {
-      let ON = 0;
-      for (let uN = 0; uN < tN.l; uN++) LN(NN, uN) > 0 && (ON |= 1 << uN);
-      if (0 === (nN &= ON)) return 0;
-      if (nN === ON) return eN[0] = 0, eN[1] = NN[tN.h], 1;
-      let VN = null,
-        KN = 1 / 0;
-      for (const FN of function(NN) {
-          let nN = dN[NN];
-          if (nN) return nN;
-          const eN = new Map,
-            tN = (NN, nN) => {
-              const tN = 4 * NN + nN.length / 2;
-              eN.has(tN) || eN.set(tN, {
-                ge: NN,
-                windows: nN
+    function qs(ss, ws, Gs) {
+      let ns = 0;
+      for (let Es = 0; Es < us.o; Es++) xs(ss, Es) > 0 && (ns |= 1 << Es);
+      if (0 === (ws &= ns)) return 0;
+      if (ws === ns) return Gs[0] = 0, Gs[1] = ss[us.h], 1;
+      let cs = null,
+        Ks = 1 / 0;
+      for (const os of function(ss) {
+          let ws = Ps[ss];
+          if (ws) return ws;
+          const Gs = new Map,
+            us = (ss, ws) => {
+              const us = 4 * ss + ws.length / 2;
+              Gs.has(us) || Gs.set(us, {
+                rG: ss,
+                windows: ws
               })
             };
-          for (const VN of rN)
-            if ((VN.ge & NN) === NN && tN(VN.ge, [VN.start, VN.end]), 0 !== (VN.ge & NN))
-              for (const nN of rN) nN.start < VN.end || 0 !== (VN.ge & nN.ge) || 0 === (nN.ge & NN) || ((VN.ge | nN.ge) & NN) !== NN || tN(VN.ge | nN.ge, [VN.start, VN.end, nN.start, nN.end]);
-          const ON = [...eN.values()];
-          return nN = ON.filter((NN => !ON.some((nN => nN !== NN && (nN.ge & NN.ge) === nN.ge && nN.windows.length <= NN.windows.length)))), dN[NN] = nN, nN
-        }(nN)) {
-        let eN = (FN.windows.length / 2 - 1) * uN;
-        const HN = FN.ge & ~nN & ON;
-        for (let nN = 0; nN < tN.l; nN++) HN & 1 << nN && (eN += LN(NN, nN));
-        eN < KN && (VN = FN, KN = eN)
+          for (const cs of Us)
+            if ((cs.rG & ss) === ss && us(cs.rG, [cs.start, cs.end]), 0 !== (cs.rG & ss))
+              for (const ws of Us) ws.start < cs.end || 0 !== (cs.rG & ws.rG) || 0 === (ws.rG & ss) || ((cs.rG | ws.rG) & ss) !== ss || us(cs.rG | ws.rG, [cs.start, cs.end, ws.start, ws.end]);
+          const ns = [...Gs.values()];
+          return ws = ns.filter((ss => !ns.some((ws => ws !== ss && (ws.rG & ss.rG) === ws.rG && ws.windows.length <= ss.windows.length)))), Ps[ss] = ws, ws
+        }(ws)) {
+        let Gs = (os.windows.length / 2 - 1) * Es;
+        const bs = os.rG & ~ws & ns;
+        for (let ws = 0; ws < us.o; ws++) bs & 1 << ws && (Gs += xs(ss, ws));
+        Gs < Ks && (cs = os, Ks = Gs)
       }
-      const HN = VN.windows;
-      for (let tN = 0; tN < HN.length; tN += 2) {
-        const nN = NN[HN[tN]];
-        eN[tN] = nN, eN[tN + 1] = NN[HN[tN + 1]] - nN
+      const bs = cs.windows;
+      for (let us = 0; us < bs.length; us += 2) {
+        const ws = ss[bs[us]];
+        Gs[us] = ws, Gs[us + 1] = ss[bs[us + 1]] - ws
       }
-      return HN.length / 2
+      return bs.length / 2
     }
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

@@ -1,68 +1,68 @@
 export const id = 717;
 export const ids = [717];
 export const modules = {
-  58775: (NN, nN, eN) => {
-    function tN(NN) {
-      return Math.floor(NN / 8)
+  58415: (ss, ws, Gs) => {
+    function us(ss) {
+      return Math.floor(ss / 8)
     }
 
-    function ON(NN) {
-      return 1 << NN % 8
+    function ns(ss) {
+      return 1 << ss % 8
     }
-    eN.d(nN, {
-      OptimizeIndices: () => uN
+    Gs.d(ws, {
+      OptimizeIndices: () => Es
     });
-    class VN {
-      constructor(NN) {
-        this.size = NN, this._byteArray = new Uint8Array(Math.ceil(this.size / 8))
+    class cs {
+      constructor(ss) {
+        this.size = ss, this._byteArray = new Uint8Array(Math.ceil(this.size / 8))
       }
-      get(NN) {
-        if (NN >= this.size) throw new RangeError("Bit index out of range");
-        const nN = tN(NN),
-          eN = ON(NN);
-        return 0 !== (this._byteArray[nN] & eN)
+      get(ss) {
+        if (ss >= this.size) throw new RangeError("Bit index out of range");
+        const ws = us(ss),
+          Gs = ns(ss);
+        return 0 !== (this._byteArray[ws] & Gs)
       }
-      set(NN, nN) {
-        if (NN >= this.size) throw new RangeError("Bit index out of range");
-        const eN = tN(NN),
-          VN = ON(NN);
-        nN ? this._byteArray[eN] |= VN : this._byteArray[eN] &= ~VN
+      set(ss, ws) {
+        if (ss >= this.size) throw new RangeError("Bit index out of range");
+        const Gs = us(ss),
+          cs = ns(ss);
+        ws ? this._byteArray[Gs] |= cs : this._byteArray[Gs] &= ~cs
       }
     }
 
-    function uN(NN) {
-      const nN = [],
-        eN = NN.length / 3;
-      for (let VN = 0; VN < eN; VN++) nN.push([NN[3 * VN], NN[3 * VN + 1], NN[3 * VN + 2]]);
-      const tN = new Map;
-      for (let VN = 0; VN < nN.length; VN++) {
-        const NN = nN[VN];
-        for (const nN of NN) {
-          let NN = tN.get(nN);
-          NN || tN.set(nN, NN = []), NN.push(VN)
+    function Es(ss) {
+      const ws = [],
+        Gs = ss.length / 3;
+      for (let cs = 0; cs < Gs; cs++) ws.push([ss[3 * cs], ss[3 * cs + 1], ss[3 * cs + 2]]);
+      const us = new Map;
+      for (let cs = 0; cs < ws.length; cs++) {
+        const ss = ws[cs];
+        for (const ws of ss) {
+          let ss = us.get(ws);
+          ss || us.set(ws, ss = []), ss.push(cs)
         }
       }
-      const ON = new VN(eN),
-        uN = [],
-        KN = NN => {
-          const eN = [NN];
-          for (; eN.length > 0;) {
-            const NN = eN.pop();
-            if (!ON.get(NN)) {
-              ON.set(NN, !0), uN.push(nN[NN]);
-              for (const VN of nN[NN]) {
-                const NN = tN.get(VN);
-                if (!NN) return;
-                for (const nN of NN) ON.get(nN) || eN.push(nN)
+      const ns = new cs(Gs),
+        Es = [],
+        Ks = ss => {
+          const Gs = [ss];
+          for (; Gs.length > 0;) {
+            const ss = Gs.pop();
+            if (!ns.get(ss)) {
+              ns.set(ss, !0), Es.push(ws[ss]);
+              for (const cs of ws[ss]) {
+                const ss = us.get(cs);
+                if (!ss) return;
+                for (const ws of ss) ns.get(ws) || Gs.push(ws)
               }
             }
           }
         };
-      for (let VN = 0; VN < eN; VN++) ON.get(VN) || KN(VN);
-      let HN = 0;
-      for (const VN of uN) NN[HN++] = VN[0], NN[HN++] = VN[1], NN[HN++] = VN[2]
+      for (let cs = 0; cs < Gs; cs++) ns.get(cs) || Ks(cs);
+      let bs = 0;
+      for (const cs of Es) ss[bs++] = cs[0], ss[bs++] = cs[1], ss[bs++] = cs[2]
     }
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

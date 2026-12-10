@@ -1,19 +1,19 @@
 export const id = 737;
 export const ids = [737];
 export const modules = {
-  68735: (NN, nN, eN) => {
-    eN.r(nN), eN.d(nN, {
-      passPixelShaderWGSL: () => uN
+  68421: (ss, ws, Gs) => {
+    Gs.r(ws), Gs.d(ws, {
+      passPixelShaderWGSL: () => Es
     });
-    var tN = eN(44633);
-    const ON = "passPixelShader",
-      VN = "varying vUV: vec2f;var textureSamplerSampler: sampler;var textureSampler: texture_2d<f32>;\n#define CUSTOM_FRAGMENT_DEFINITIONS\n@fragment\nfn main(input: FragmentInputs)->FragmentOutputs {fragmentOutputs.color=textureSample(textureSampler,textureSamplerSampler,input.vUV);}";
-    tN.d.ShadersStoreWGSL[ON] || (tN.d.ShadersStoreWGSL[ON] = VN);
-    const uN = {
-      name: ON,
-      shader: VN
+    var us = Gs(44377);
+    const ns = "passPixelShader",
+      cs = "varying vUV: vec2f;var textureSamplerSampler: sampler;var textureSampler: texture_2d<f32>;\n#define CUSTOM_FRAGMENT_DEFINITIONS\n@fragment\nfn main(input: FragmentInputs)->FragmentOutputs {fragmentOutputs.color=textureSample(textureSampler,textureSamplerSampler,input.vUV);}";
+    us.e.ShadersStoreWGSL[ns] || (us.e.ShadersStoreWGSL[ns] = cs);
+    const Es = {
+      name: ns,
+      shader: cs
     }
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

@@ -1,95 +1,95 @@
 export const id = 308;
 export const ids = [308];
 export const modules = {
-  68528: (NN, nN, eN) => {
-    eN.r(nN), eN.d(nN, {
-      DEVTOOLS_SHADERS: () => VN,
-      registerDevtoolsShader: () => uN
+  68229: (ss, ws, Gs) => {
+    Gs.r(ws), Gs.d(ws, {
+      DEVTOOLS_SHADERS: () => cs,
+      registerDevtoolsShader: () => Es
     });
-    var tN = eN(44633),
-      ON = eN(41385);
-    const VN = {
-      devtoolsNormal: function(NN) {
+    var us = Gs(44377),
+      ns = Gs(41203);
+    const cs = {
+      devtoolsNormal: function(ss) {
         return {
-          vertex: `\n\t\t\t${(0,ON.i)(NN,"position","vec3")}\n\t\t\t${(0,ON.i)(NN,"normal","vec3")}\n\t\t\t${(0,ON.Ab)(NN,"worldViewProjection","mat4")}\n\t\t\t${(0,ON.Ab)(NN,"world","mat4")}\n\t\t\t${(0,ON.Gb)(NN,"vNormal","vec3","mediump")}\n\n\t\t\t${(0,ON.Hb)(NN,`\n\t\t\t\t${(0,ON.o)(NN)} = ${(0,ON.Db)(NN,"worldViewProjection")} * ${(0,ON.s)(NN,"vec4",(0,ON.Lb)(NN,"position"),"1.0")};\n\t\t\t\t${(0,ON.Nb)(NN,"vNormal")} = normalize((${(0,ON.Db)(NN,"world")} * ${(0,ON.s)(NN,"vec4",(0,ON.Lb)(NN,"normal"),"0.0")}).xyz);\n\t\t\t`)}\n\t\t`,
-          fragment: `\n\t\t\t${(0,ON.Gb)(NN,"vNormal","vec3","mediump")}\n\n\t\t\t${(0,ON.W)(NN,`\n\t\t\t\t\n\t\t\t\t${(0,ON.E)(NN,"vec3","normalColor",`abs(${(0,ON._)(NN,"vNormal")})`)}\n\t\t\t\t${(0,ON.Q)(NN)} = ${(0,ON.s)(NN,"vec4","normalColor","1.0")};\n\t\t\t`)}\n\t\t`
+          vertex: `\n\t\t\t${(0,ns.g)(ss,"position","vec3")}\n\t\t\t${(0,ns.g)(ss,"normal","vec3")}\n\t\t\t${(0,ns.Eb)(ss,"worldViewProjection","mat4")}\n\t\t\t${(0,ns.Eb)(ss,"world","mat4")}\n\t\t\t${(0,ns.Kb)(ss,"vNormal","vec3","mediump")}\n\n\t\t\t${(0,ns.Ob)(ss,`\n\t\t\t\t${(0,ns.l)(ss)} = ${(0,ns.Gb)(ss,"worldViewProjection")} * ${(0,ns.p)(ss,"vec4",(0,ns.Pb)(ss,"position"),"1.0")};\n\t\t\t\t${(0,ns.Sb)(ss,"vNormal")} = normalize((${(0,ns.Gb)(ss,"world")} * ${(0,ns.p)(ss,"vec4",(0,ns.Pb)(ss,"normal"),"0.0")}).xyz);\n\t\t\t`)}\n\t\t`,
+          fragment: `\n\t\t\t${(0,ns.Kb)(ss,"vNormal","vec3","mediump")}\n\n\t\t\t${(0,ns.V)(ss,`\n\t\t\t\t\n\t\t\t\t${(0,ns.I)(ss,"vec3","normalColor",`abs(${(0,ns.W)(ss,"vNormal")})`)}\n\t\t\t\t${(0,ns.S)(ss)} = ${(0,ns.p)(ss,"vec4","normalColor","1.0")};\n\t\t\t`)}\n\t\t`
         }
       },
-      devtoolsWhite: function(NN) {
+      devtoolsWhite: function(ss) {
         return {
-          vertex: `\n\t\t\t${(0,ON.i)(NN,"position","vec3")}\n\t\t\t${(0,ON.Ab)(NN,"worldViewProjection","mat4")}\n\n\t\t\t${(0,ON.Hb)(NN,`\n\t\t\t\t${(0,ON.o)(NN)} = ${(0,ON.Db)(NN,"worldViewProjection")} * ${(0,ON.s)(NN,"vec4",(0,ON.Lb)(NN,"position"),"1.0")};\n\t\t\t`)}\n\t\t`,
-          fragment: `\n\t\t\t${(0,ON.W)(NN,`\n\t\t\t\t${(0,ON.Q)(NN)} = ${(0,ON.s)(NN,"vec4","1.0","1.0","1.0","1.0")};\n\t\t\t`)}\n\t\t`
+          vertex: `\n\t\t\t${(0,ns.g)(ss,"position","vec3")}\n\t\t\t${(0,ns.Eb)(ss,"worldViewProjection","mat4")}\n\n\t\t\t${(0,ns.Ob)(ss,`\n\t\t\t\t${(0,ns.l)(ss)} = ${(0,ns.Gb)(ss,"worldViewProjection")} * ${(0,ns.p)(ss,"vec4",(0,ns.Pb)(ss,"position"),"1.0")};\n\t\t\t`)}\n\t\t`,
+          fragment: `\n\t\t\t${(0,ns.V)(ss,`\n\t\t\t\t${(0,ns.S)(ss)} = ${(0,ns.p)(ss,"vec4","1.0","1.0","1.0","1.0")};\n\t\t\t`)}\n\t\t`
         }
       },
-      devtoolsDepth: function(NN) {
+      devtoolsDepth: function(ss) {
         return {
-          vertex: `\n\t\t\t${(0,ON.i)(NN,"position","vec3")}\n\t\t\t${(0,ON.Ab)(NN,"worldViewProjection","mat4")}\n\t\t\t${(0,ON.Ab)(NN,"world","mat4")}\n\t\t\t${(0,ON.Ab)(NN,"cameraPosition","vec3")}\n\t\t\t${(0,ON.Gb)(NN,"vDepth","float","mediump")}\n\n\t\t\t${(0,ON.Hb)(NN,`\n\t\t\t\t${(0,ON.o)(NN)} = ${(0,ON.Db)(NN,"worldViewProjection")} * ${(0,ON.s)(NN,"vec4",(0,ON.Lb)(NN,"position"),"1.0")};\n\t\t\t\t${(0,ON.E)(NN,"vec3","worldPosition",`(${(0,ON.Db)(NN,"world")} * ${(0,ON.s)(NN,"vec4",(0,ON.Lb)(NN,"position"),"1.0")}).xyz`)}\n\t\t\t\t${(0,ON.Nb)(NN,"vDepth")} = distance(worldPosition, ${(0,ON.Db)(NN,"cameraPosition")});\n\t\t\t`)}\n\t\t`,
-          fragment: `\n\t\t\t${(0,ON.Gb)(NN,"vDepth","float","mediump")}\n\t\t\t${(0,ON.Ab)(NN,"maxDepth","float")}\n\t\t\t${(0,ON.Ab)(NN,"minDepth","float")}\n\n\t\t\t${(0,ON.W)(NN,`\n\t\t\t\t\n\t\t\t\t${(0,ON.E)(NN,"float","normalizedDepth",`clamp((${(0,ON._)(NN,"vDepth")} - ${(0,ON.Db)(NN,"minDepth")}) / (${(0,ON.Db)(NN,"maxDepth")} - ${(0,ON.Db)(NN,"minDepth")}), 0.0, 1.0)`)}\n\t\t\t\t${(0,ON.E)(NN,"float","gray","1.0 - normalizedDepth")}\n\t\t\t\t${(0,ON.Q)(NN)} = ${(0,ON.s)(NN,"vec4","gray","gray","gray","1.0")};\n\t\t\t`)}\n\t\t`
+          vertex: `\n\t\t\t${(0,ns.g)(ss,"position","vec3")}\n\t\t\t${(0,ns.Eb)(ss,"worldViewProjection","mat4")}\n\t\t\t${(0,ns.Eb)(ss,"world","mat4")}\n\t\t\t${(0,ns.Eb)(ss,"cameraPosition","vec3")}\n\t\t\t${(0,ns.Kb)(ss,"vDepth","float","mediump")}\n\n\t\t\t${(0,ns.Ob)(ss,`\n\t\t\t\t${(0,ns.l)(ss)} = ${(0,ns.Gb)(ss,"worldViewProjection")} * ${(0,ns.p)(ss,"vec4",(0,ns.Pb)(ss,"position"),"1.0")};\n\t\t\t\t${(0,ns.I)(ss,"vec3","worldPosition",`(${(0,ns.Gb)(ss,"world")} * ${(0,ns.p)(ss,"vec4",(0,ns.Pb)(ss,"position"),"1.0")}).xyz`)}\n\t\t\t\t${(0,ns.Sb)(ss,"vDepth")} = distance(worldPosition, ${(0,ns.Gb)(ss,"cameraPosition")});\n\t\t\t`)}\n\t\t`,
+          fragment: `\n\t\t\t${(0,ns.Kb)(ss,"vDepth","float","mediump")}\n\t\t\t${(0,ns.Eb)(ss,"maxDepth","float")}\n\t\t\t${(0,ns.Eb)(ss,"minDepth","float")}\n\n\t\t\t${(0,ns.V)(ss,`\n\t\t\t\t\n\t\t\t\t${(0,ns.I)(ss,"float","normalizedDepth",`clamp((${(0,ns.W)(ss,"vDepth")} - ${(0,ns.Gb)(ss,"minDepth")}) / (${(0,ns.Gb)(ss,"maxDepth")} - ${(0,ns.Gb)(ss,"minDepth")}), 0.0, 1.0)`)}\n\t\t\t\t${(0,ns.I)(ss,"float","gray","1.0 - normalizedDepth")}\n\t\t\t\t${(0,ns.S)(ss)} = ${(0,ns.p)(ss,"vec4","gray","gray","gray","1.0")};\n\t\t\t`)}\n\t\t`
         }
       }
     };
 
-    function uN(NN, nN) {
+    function Es(ss, ws) {
       const {
-        vertex: eN,
-        fragment: ON
-      } = VN[NN](nN), uN = tN.d.GetShadersStore(nN);
-      uN[`${NN}VertexShader`] = eN, uN[`${NN}FragmentShader`] = ON
+        vertex: Gs,
+        fragment: ns
+      } = cs[ss](ws), Es = us.e.GetShadersStore(ws);
+      Es[`${ss}VertexShader`] = Gs, Es[`${ss}FragmentShader`] = ns
     }
   },
-  41385: (NN, nN, eN) => {
-    eN.d(nN, {
-      Ab: () => hN,
-      C: () => LN,
-      D: () => rN,
-      Db: () => cN,
-      E: () => fN,
-      Gb: () => TN,
-      H: () => wN,
-      Hb: () => XN,
-      L: () => yN,
-      Lb: () => bN,
-      Nb: () => GN,
-      O: () => VN,
-      Q: () => DN,
-      U: () => MN,
-      W: () => YN,
-      _: () => sN,
-      ab: () => oN,
-      db: () => IN,
-      e: () => tN,
-      gb: () => ON,
-      i: () => jN,
-      jb: () => CN,
-      k: () => ZN,
-      kb: () => kN,
-      lb: () => QN,
-      mb: () => iN,
-      nb: () => JN,
-      o: () => RN,
-      ob: () => UN,
-      rb: () => lN,
-      s: () => HN,
-      tb: () => SN,
-      u: () => pN,
-      x: () => vN,
-      xb: () => gN,
-      z: () => dN,
-      zb: () => FN
+  41203: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      Ab: () => os,
+      B: () => xs,
+      Eb: () => Ms,
+      F: () => Us,
+      Gb: () => es,
+      I: () => Zs,
+      Kb: () => Qs,
+      M: () => ys,
+      N: () => Hs,
+      O: () => cs,
+      Ob: () => Cs,
+      Pb: () => zs,
+      S: () => Ss,
+      Sb: () => Os,
+      U: () => hs,
+      V: () => ms,
+      W: () => Is,
+      Z: () => Bs,
+      _: () => Ws,
+      cb: () => ns,
+      d: () => us,
+      eb: () => Ts,
+      g: () => ks,
+      gb: () => Ls,
+      hb: () => vs,
+      j: () => Fs,
+      jb: () => Ds,
+      l: () => ls,
+      nb: () => rs,
+      p: () => bs,
+      pb: () => ps,
+      rb: () => Ys,
+      sb: () => Vs,
+      t: () => ts,
+      w: () => Rs,
+      wb: () => gs,
+      z: () => Ps
     });
-    const tN = {
+    const us = {
       GLSL: 0,
       WGSL: 1
     };
 
-    function ON(NN) {
-      return NN === tN.WGSL
+    function ns(ss) {
+      return ss === us.WGSL
     }
 
-    function VN(NN, nN, eN) {
-      return ON(NN) ? eN : nN
+    function cs(ss, ws, Gs) {
+      return ns(ss) ? Gs : ws
     }
-    const uN = new Map([
+    const Es = new Map([
       ["int", "i32"],
       ["float", "f32"],
       ["vec2", "vec2f"],
@@ -100,185 +100,185 @@ export const modules = {
       ["mat4", "mat4x4f"]
     ]);
 
-    function KN(NN, nN) {
-      if (!ON(NN)) return nN;
-      const eN = uN.get(nN);
-      if (!eN) throw new Error(`No WGSL name for shader type "${nN}"`);
-      return eN
+    function Ks(ss, ws) {
+      if (!ns(ss)) return ws;
+      const Gs = Es.get(ws);
+      if (!Gs) throw new Error(`No WGSL name for shader type "${ws}"`);
+      return Gs
     }
 
-    function HN(NN, nN) {
-      for (var eN = arguments.length, tN = new Array(eN > 2 ? eN - 2 : 0), ON = 2; ON < eN; ON++) tN[ON - 2] = arguments[ON];
-      return `${KN(NN,nN)}(${tN.join(", ")})`
+    function bs(ss, ws) {
+      for (var Gs = arguments.length, us = new Array(Gs > 2 ? Gs - 2 : 0), ns = 2; ns < Gs; ns++) us[ns - 2] = arguments[ns];
+      return `${Ks(ss,ws)}(${us.join(", ")})`
     }
 
-    function FN(NN, nN) {
-      return HN(NN, "int", nN)
+    function os(ss, ws) {
+      return bs(ss, "int", ws)
     }
 
-    function fN(NN, nN, eN, tN, VN) {
-      return ON(NN) ? `var ${eN}: ${KN(NN,nN)} = ${tN};` : `${BN(NN,VN)}${nN} ${eN} = ${tN};`
+    function Zs(ss, ws, Gs, us, cs) {
+      return ns(ss) ? `var ${Gs}: ${Ks(ss,ws)} = ${us};` : `${qs(ss,cs)}${ws} ${Gs} = ${us};`
     }
 
-    function rN(NN, nN, eN) {
-      return ON(NN) ? `var ${eN}: ${KN(NN,nN)};` : `${nN} ${eN};`
+    function Us(ss, ws, Gs) {
+      return ns(ss) ? `var ${Gs}: ${Ks(ss,ws)};` : `${ws} ${Gs};`
     }
 
-    function dN(NN, nN, eN, tN) {
-      return ON(NN) ? `const ${eN}: ${KN(NN,nN)} = ${tN};` : `const ${nN} ${eN} = ${tN};`
+    function Ps(ss, ws, Gs, us) {
+      return ns(ss) ? `const ${Gs}: ${Ks(ss,ws)} = ${us};` : `const ${ws} ${Gs} = ${us};`
     }
 
-    function LN(NN, nN, eN, tN, VN) {
-      if (ON(NN)) {
-        return `fn ${eN}(${tN.map((nN=>`${nN.name}: ${KN(NN,nN.type)}`)).join(", ")}) -> ${KN(NN,nN)} {${VN}}`
+    function xs(ss, ws, Gs, us, cs) {
+      if (ns(ss)) {
+        return `fn ${Gs}(${us.map((ws=>`${ws.name}: ${Ks(ss,ws.type)}`)).join(", ")}) -> ${Ks(ss,ws)} {${cs}}`
       }
-      return `${nN} ${eN}(${tN.map((NN=>`${NN.type} ${NN.name}`)).join(", ")}) {${VN}}`
+      return `${ws} ${Gs}(${us.map((ss=>`${ss.type} ${ss.name}`)).join(", ")}) {${cs}}`
     }
 
-    function BN(NN, nN) {
-      return !nN || ON(NN) ? "" : `${nN} `
+    function qs(ss, ws) {
+      return !ws || ns(ss) ? "" : `${ws} `
     }
 
-    function jN(NN, nN, eN, tN) {
-      return ON(NN) ? `attribute ${nN}: ${KN(NN,eN)};` : `attribute ${BN(NN,tN)}${eN} ${nN};`
+    function ks(ss, ws, Gs, us) {
+      return ns(ss) ? `attribute ${ws}: ${Ks(ss,Gs)};` : `attribute ${qs(ss,us)}${Gs} ${ws};`
     }
 
-    function TN(NN, nN, eN, tN) {
-      return ON(NN) ? `varying ${nN}: ${KN(NN,eN)};` : `varying ${BN(NN,tN)}${eN} ${nN};`
+    function Qs(ss, ws, Gs, us) {
+      return ns(ss) ? `varying ${ws}: ${Ks(ss,Gs)};` : `varying ${qs(ss,us)}${Gs} ${ws};`
     }
 
-    function hN(NN, nN, eN) {
-      return ON(NN) ? `uniform ${nN}: ${KN(NN,eN)};` : `uniform ${eN} ${nN};`
+    function Ms(ss, ws, Gs) {
+      return ns(ss) ? `uniform ${ws}: ${Ks(ss,Gs)};` : `uniform ${Gs} ${ws};`
     }
 
-    function RN(NN) {
-      return ON(NN) ? "vertexOutputs.position" : "gl_Position"
+    function ls(ss) {
+      return ns(ss) ? "vertexOutputs.position" : "gl_Position"
     }
 
-    function XN(NN, nN) {
-      return ON(NN) ? `@vertex\nfn main(input: VertexInputs) -> FragmentInputs {${nN}}` : `void main() {${nN}}`
+    function Cs(ss, ws) {
+      return ns(ss) ? `@vertex\nfn main(input: VertexInputs) -> FragmentInputs {${ws}}` : `void main() {${ws}}`
     }
 
-    function YN(NN, nN) {
-      return ON(NN) ? `@fragment\nfn main(input: FragmentInputs) -> FragmentOutputs {${nN}}` : `void main() {${nN}}`
+    function ms(ss, ws) {
+      return ns(ss) ? `@fragment\nfn main(input: FragmentInputs) -> FragmentOutputs {${ws}}` : `void main() {${ws}}`
     }
 
-    function gN(NN, nN, eN) {
-      if (ON(NN)) {
-        return [`var ${nN}Sampler: sampler;`, `var ${nN}: ${"2dArray"===eN?"texture_2d_array<f32>":"texture_2d<f32>"};`].join("\n")
+    function gs(ss, ws, Gs) {
+      if (ns(ss)) {
+        return [`var ${ws}Sampler: sampler;`, `var ${ws}: ${"2dArray"===Gs?"texture_2d_array<f32>":"texture_2d<f32>"};`].join("\n")
       }
-      return `uniform highp ${"2dArray"===eN?"sampler2DArray":"sampler2D"} ${nN};`
+      return `uniform highp ${"2dArray"===Gs?"sampler2DArray":"sampler2D"} ${ws};`
     }
 
-    function JN(NN, nN, eN) {
-      return ON(NN) ? `textureSample(${nN}, ${nN}Sampler, ${eN})` : `texture2D(${nN}, ${eN})`
+    function rs(ss, ws, Gs) {
+      return ns(ss) ? `textureSample(${ws}, ${ws}Sampler, ${Gs})` : `texture2D(${ws}, ${Gs})`
     }
 
-    function iN(NN, nN, eN, tN, VN) {
-      if (ON(NN)) {
-        return `${VN?"textureSampleLevel":"textureSample"}(${nN}, ${nN}Sampler, ${eN}, ${FN(NN,`round(${tN})`)}${VN?`, ${VN}`:""})`
+    function Ds(ss, ws, Gs, us, cs) {
+      if (ns(ss)) {
+        return `${cs?"textureSampleLevel":"textureSample"}(${ws}, ${ws}Sampler, ${Gs}, ${os(ss,`round(${us})`)}${cs?`, ${cs}`:""})`
       }
-      const uN = HN(NN, "vec3", eN, tN);
-      return VN ? `textureLod(${nN}, ${uN}, ${VN})` : `texture(${nN}, ${uN})`
+      const Es = bs(ss, "vec3", Gs, us);
+      return cs ? `textureLod(${ws}, ${Es}, ${cs})` : `texture(${ws}, ${Es})`
     }
 
-    function wN(NN) {
-      return ON(NN) ? "!baseColor\\=\\w+\\(diffuseSampler,diffuseSamplerSampler,fragmentInputs\\.vDiffuseUV\\+uvOffset\\);" : "!baseColor\\=\\w+\\(diffuseSampler,vDiffuseUV\\+uvOffset\\);"
+    function ys(ss) {
+      return ns(ss) ? "!baseColor\\=\\w+\\(diffuseSampler,diffuseSamplerSampler,fragmentInputs\\.vDiffuseUV\\+uvOffset\\);" : "!baseColor\\=\\w+\\(diffuseSampler,vDiffuseUV\\+uvOffset\\);"
     }
 
-    function ZN(NN) {
-      return ON(NN) ? {
+    function Fs(ss) {
+      return ns(ss) ? {
         "!varying vMainUV1: vec2f;": "centroid varying vMainUV1: vec2f;"
       } : {
         "!varying vec2 vMainUV1;": "#ifdef WEBGL2\ncentroid varying vec2 vMainUV1;\n#else\nvarying vec2 vMainUV1;\n#endif"
       }
     }
 
-    function bN(NN, nN) {
-      return ON(NN) ? `vertexInputs.${nN}` : nN
+    function zs(ss, ws) {
+      return ns(ss) ? `vertexInputs.${ws}` : ws
     }
 
-    function GN(NN, nN) {
-      return ON(NN) ? `vertexOutputs.${nN}` : nN
+    function Os(ss, ws) {
+      return ns(ss) ? `vertexOutputs.${ws}` : ws
     }
 
-    function sN(NN, nN) {
-      return ON(NN) ? `fragmentInputs.${nN}` : nN
+    function Is(ss, ws) {
+      return ns(ss) ? `fragmentInputs.${ws}` : ws
     }
 
-    function cN(NN, nN) {
-      return ON(NN) ? `uniforms.${nN}` : nN
+    function es(ss, ws) {
+      return ns(ss) ? `uniforms.${ws}` : ws
     }
 
-    function oN(NN, nN, eN) {
-      return ON(NN) ? `frame.${nN}` : eN
+    function Bs(ss, ws, Gs) {
+      return ns(ss) ? `frame.${ws}` : Gs
     }
 
-    function yN(NN) {
-      return ON(NN) ? "scene.vEyePosition" : "vEyePosition"
+    function Hs(ss) {
+      return ns(ss) ? "scene.vEyePosition" : "vEyePosition"
     }
 
-    function CN(NN) {
-      return ON(NN) ? "mesh.visibility" : "visibility"
+    function Ts(ss) {
+      return ns(ss) ? "mesh.visibility" : "visibility"
     }
 
-    function MN(NN) {
-      return ON(NN) ? "fragmentInputs.position" : "gl_FragCoord"
+    function hs(ss) {
+      return ns(ss) ? "fragmentInputs.position" : "gl_FragCoord"
     }
 
-    function DN(NN) {
-      return ON(NN) ? "fragmentOutputs.color" : "gl_FragColor"
+    function Ss(ss) {
+      return ns(ss) ? "fragmentOutputs.color" : "gl_FragColor"
     }
 
-    function pN(NN, nN) {
-      return ON(NN) ? `dpdx(${nN})` : `dFdx(${nN})`
+    function ts(ss, ws) {
+      return ns(ss) ? `dpdx(${ws})` : `dFdx(${ws})`
     }
 
-    function vN(NN, nN) {
-      return ON(NN) ? `dpdy(${nN})` : `dFdy(${nN})`
+    function Rs(ss, ws) {
+      return ns(ss) ? `dpdy(${ws})` : `dFdy(${ws})`
     }
 
-    function IN(NN, nN) {
-      return ON(NN) ? `inverseSqrt(${nN})` : `inversesqrt(${nN})`
+    function Ws(ss, ws) {
+      return ns(ss) ? `inverseSqrt(${ws})` : `inversesqrt(${ws})`
     }
 
-    function SN(NN, nN, eN, tN) {
-      return ON(NN) ? `select(${tN}, ${eN}, ${nN})` : `((${nN}) ? (${eN}) : (${tN}))`
+    function Vs(ss, ws, Gs, us) {
+      return ns(ss) ? `select(${us}, ${Gs}, ${ws})` : `((${ws}) ? (${Gs}) : (${us}))`
     }
 
-    function kN(NN, nN, eN) {
-      return ON(NN) ? `((${nN}) - (${eN}) * floor((${nN}) / (${eN})))` : `mod(${nN}, ${eN})`
+    function Ls(ss, ws, Gs) {
+      return ns(ss) ? `((${ws}) - (${Gs}) * floor((${ws}) / (${Gs})))` : `mod(${ws}, ${Gs})`
     }
 
-    function UN(NN, nN, eN) {
-      return ON(NN) ? `${nN} = vec4f(${eN}, ${nN}.a);` : `${nN}.rgb = ${eN};`
+    function ps(ss, ws, Gs) {
+      return ns(ss) ? `${ws} = vec4f(${Gs}, ${ws}.a);` : `${ws}.rgb = ${Gs};`
     }
 
-    function QN(NN, nN, eN) {
-      return ON(NN) ? `${nN} = vec4f(${nN}.rgb * (${eN}), ${nN}.a);` : `${nN}.rgb *= ${eN};`
+    function vs(ss, ws, Gs) {
+      return ns(ss) ? `${ws} = vec4f(${ws}.rgb * (${Gs}), ${ws}.a);` : `${ws}.rgb *= ${Gs};`
     }
 
-    function lN(NN, nN, eN) {
-      return ON(NN) ? `${nN} = vec4f(${eN}, ${nN}.w);` : `${nN}.xyz = ${eN};`
+    function Ys(ss, ws, Gs) {
+      return ns(ss) ? `${ws} = vec4f(${Gs}, ${ws}.w);` : `${ws}.xyz = ${Gs};`
     }
   },
-  44633: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => tN
+  44377: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => us
     });
-    class tN {
+    class us {
       static GetShadersRepository() {
-        return 0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0) ? tN.ShadersRepository : tN.ShadersRepositoryWGSL
+        return 0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0) ? us.ShadersRepository : us.ShadersRepositoryWGSL
       }
       static GetShadersStore() {
-        return 0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0) ? tN.ShadersStore : tN.ShadersStoreWGSL
+        return 0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0) ? us.ShadersStore : us.ShadersStoreWGSL
       }
       static GetIncludesShadersStore() {
-        return 0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0) ? tN.IncludesShadersStore : tN.IncludesShadersStoreWGSL
+        return 0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0) ? us.IncludesShadersStore : us.IncludesShadersStoreWGSL
       }
     }
-    tN.ShadersRepository = "src/Shaders/", tN.ShadersStore = {}, tN.IncludesShadersStore = {}, tN.ShadersRepositoryWGSL = "src/ShadersWGSL/", tN.ShadersStoreWGSL = {}, tN.IncludesShadersStoreWGSL = {}
+    us.ShadersRepository = "src/Shaders/", us.ShadersStore = {}, us.IncludesShadersStore = {}, us.ShadersRepositoryWGSL = "src/ShadersWGSL/", us.ShadersStoreWGSL = {}, us.IncludesShadersStoreWGSL = {}
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

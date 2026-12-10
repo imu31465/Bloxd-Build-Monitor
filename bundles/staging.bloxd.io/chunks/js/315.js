@@ -1,986 +1,986 @@
 export const id = 315;
 export const ids = [315];
 export const modules = {
-  57847: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => VN
+  57493: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => cs
     });
-    var tN = eN(44880),
-      ON = eN(57850);
-    class VN {
-      constructor(NN, nN) {
-        let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 2;
-        this.maxDepth = eN, this.CFN = [], this._maxBlockCapacity = nN || 64, this._selectionContent = new tN.d(1024), this._creationFunc = NN
+    var us = Gs(44614),
+      ns = Gs(57497);
+    class cs {
+      constructor(ss, ws) {
+        let Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 2;
+        this.maxDepth = Gs, this.qbs = [], this._maxBlockCapacity = ws || 64, this._selectionContent = new us.c(1024), this._creationFunc = ss
       }
-      update(NN, nN, eN) {
-        ON.c._CreateBlocks(NN, nN, eN, this._maxBlockCapacity, 0, this.maxDepth, this, this._creationFunc)
+      update(ss, ws, Gs) {
+        ns.e._CreateBlocks(ss, ws, Gs, this._maxBlockCapacity, 0, this.maxDepth, this, this._creationFunc)
       }
-      auN(NN) {
-        for (let nN = 0; nN < this.blocks.length; nN++) {
-          this.blocks[nN].addEntry(NN)
+      xJs(ss) {
+        for (let ws = 0; ws < this.blocks.length; ws++) {
+          this.blocks[ws].addEntry(ss)
         }
       }
-      Qq(NN) {
-        for (let nN = 0; nN < this.blocks.length; nN++) {
-          this.blocks[nN].removeEntry(NN)
+      vN(ss) {
+        for (let ws = 0; ws < this.blocks.length; ws++) {
+          this.blocks[ws].removeEntry(ss)
         }
       }
-      select(NN, nN) {
+      select(ss, ws) {
         this._selectionContent.reset();
-        for (let eN = 0; eN < this.blocks.length; eN++) {
-          this.blocks[eN].select(NN, this._selectionContent, nN)
+        for (let Gs = 0; Gs < this.blocks.length; Gs++) {
+          this.blocks[Gs].select(ss, this._selectionContent, ws)
         }
-        return nN ? this._selectionContent.concat(this.CFN) : this._selectionContent.concatWithNoDuplicate(this.CFN), this._selectionContent
+        return ws ? this._selectionContent.concat(this.qbs) : this._selectionContent.concatWithNoDuplicate(this.qbs), this._selectionContent
       }
-      intersects(NN, nN, eN) {
+      intersects(ss, ws, Gs) {
         this._selectionContent.reset();
-        for (let tN = 0; tN < this.blocks.length; tN++) {
-          this.blocks[tN].intersects(NN, nN, this._selectionContent, eN)
+        for (let us = 0; us < this.blocks.length; us++) {
+          this.blocks[us].intersects(ss, ws, this._selectionContent, Gs)
         }
-        return eN ? this._selectionContent.concat(this.CFN) : this._selectionContent.concatWithNoDuplicate(this.CFN), this._selectionContent
+        return Gs ? this._selectionContent.concat(this.qbs) : this._selectionContent.concatWithNoDuplicate(this.qbs), this._selectionContent
       }
-      intersectsRay(NN) {
+      intersectsRay(ss) {
         this._selectionContent.reset();
-        for (let nN = 0; nN < this.blocks.length; nN++) {
-          this.blocks[nN].intersectsRay(NN, this._selectionContent)
+        for (let ws = 0; ws < this.blocks.length; ws++) {
+          this.blocks[ws].intersectsRay(ss, this._selectionContent)
         }
-        return this._selectionContent.concatWithNoDuplicate(this.CFN), this._selectionContent
+        return this._selectionContent.concatWithNoDuplicate(this.qbs), this._selectionContent
       }
     }
-    VN.CreationFuncForMeshes = (NN, nN) => {
-      const eN = NN.L_();
-      !NN.isBlocked && eN.boundingBox.intersectsMinMax(nN.ZFN, nN.wFN) && nN.entries.push(NN)
-    }, VN.CreationFuncForSubMeshes = (NN, nN) => {
-      NN.L_().boundingBox.intersectsMinMax(nN.ZFN, nN.wFN) && nN.entries.push(NN)
+    cs.CreationFuncForMeshes = (ss, ws) => {
+      const Gs = ss.P_();
+      !ss.isBlocked && Gs.boundingBox.intersectsMinMax(ws.Jbs, ws.Ebs) && ws.entries.push(ss)
+    }, cs.CreationFuncForSubMeshes = (ss, ws) => {
+      ss.P_().boundingBox.intersectsMinMax(ws.Jbs, ws.Ebs) && ws.entries.push(ss)
     }
   },
-  57850: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => VN
+  57497: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => cs
     });
-    var tN = eN(41256),
-      ON = eN(45091);
-    class VN {
-      constructor(NN, nN, eN, tN, ON, VN) {
-        this.entries = [], this.MFN = new Array, this._capacity = eN, this._depth = tN, this._maxDepth = ON, this._creationFunc = VN, this._minPoint = NN, this._maxPoint = nN, this.MFN.push(NN.clone()), this.MFN.push(nN.clone()), this.MFN.push(NN.clone()), this.MFN[2].x = nN.x, this.MFN.push(NN.clone()), this.MFN[3].y = nN.y, this.MFN.push(NN.clone()), this.MFN[4].z = nN.z, this.MFN.push(nN.clone()), this.MFN[5].z = NN.z, this.MFN.push(nN.clone()), this.MFN[6].x = NN.x, this.MFN.push(nN.clone()), this.MFN[7].y = NN.y
+    var us = Gs(41092),
+      ns = Gs(44816);
+    class cs {
+      constructor(ss, ws, Gs, us, ns, cs) {
+        this.entries = [], this.kbs = new Array, this._capacity = Gs, this._depth = us, this._maxDepth = ns, this._creationFunc = cs, this._minPoint = ss, this._maxPoint = ws, this.kbs.push(ss.clone()), this.kbs.push(ws.clone()), this.kbs.push(ss.clone()), this.kbs[2].x = ws.x, this.kbs.push(ss.clone()), this.kbs[3].y = ws.y, this.kbs.push(ss.clone()), this.kbs[4].z = ws.z, this.kbs.push(ws.clone()), this.kbs[5].z = ss.z, this.kbs.push(ws.clone()), this.kbs[6].x = ss.x, this.kbs.push(ws.clone()), this.kbs[7].y = ss.y
       }
       get capacity() {
         return this._capacity
       }
-      get ZFN() {
+      get Jbs() {
         return this._minPoint
       }
-      get wFN() {
+      get Ebs() {
         return this._maxPoint
       }
-      addEntry(NN) {
+      addEntry(ss) {
         if (this.blocks)
-          for (let nN = 0; nN < this.blocks.length; nN++) {
-            this.blocks[nN].addEntry(NN)
-          } else this._creationFunc(NN, this), this.entries.length > this.capacity && this._depth < this._maxDepth && this.createInnerBlocks()
+          for (let ws = 0; ws < this.blocks.length; ws++) {
+            this.blocks[ws].addEntry(ss)
+          } else this._creationFunc(ss, this), this.entries.length > this.capacity && this._depth < this._maxDepth && this.createInnerBlocks()
       }
-      removeEntry(NN) {
+      removeEntry(ss) {
         if (this.blocks) {
-          for (let nN = 0; nN < this.blocks.length; nN++) {
-            this.blocks[nN].removeEntry(NN)
+          for (let ws = 0; ws < this.blocks.length; ws++) {
+            this.blocks[ws].removeEntry(ss)
           }
           return
         }
-        const nN = this.entries.indexOf(NN);
-        nN > -1 && this.entries.splice(nN, 1)
+        const ws = this.entries.indexOf(ss);
+        ws > -1 && this.entries.splice(ws, 1)
       }
-      addEntries(NN) {
-        for (let nN = 0; nN < NN.length; nN++) {
-          const eN = NN[nN];
-          this.addEntry(eN)
+      addEntries(ss) {
+        for (let ws = 0; ws < ss.length; ws++) {
+          const Gs = ss[ws];
+          this.addEntry(Gs)
         }
       }
-      select(NN, nN, eN) {
-        if (ON.c.IsInFrustum(this.MFN, NN)) {
+      select(ss, ws, Gs) {
+        if (ns.e.IsInFrustum(this.kbs, ss)) {
           if (this.blocks) {
-            for (let tN = 0; tN < this.blocks.length; tN++) {
-              this.blocks[tN].select(NN, nN, eN)
+            for (let us = 0; us < this.blocks.length; us++) {
+              this.blocks[us].select(ss, ws, Gs)
             }
             return
           }
-          eN ? nN.concat(this.entries) : nN.concatWithNoDuplicate(this.entries)
+          Gs ? ws.concat(this.entries) : ws.concatWithNoDuplicate(this.entries)
         }
       }
-      intersects(NN, nN, eN, tN) {
-        if (ON.c.IntersectsSphere(this._minPoint, this._maxPoint, NN, nN)) {
+      intersects(ss, ws, Gs, us) {
+        if (ns.e.IntersectsSphere(this._minPoint, this._maxPoint, ss, ws)) {
           if (this.blocks) {
-            for (let ON = 0; ON < this.blocks.length; ON++) {
-              this.blocks[ON].intersects(NN, nN, eN, tN)
+            for (let ns = 0; ns < this.blocks.length; ns++) {
+              this.blocks[ns].intersects(ss, ws, Gs, us)
             }
             return
           }
-          tN ? eN.concat(this.entries) : eN.concatWithNoDuplicate(this.entries)
+          us ? Gs.concat(this.entries) : Gs.concatWithNoDuplicate(this.entries)
         }
       }
-      intersectsRay(NN, nN) {
-        if (NN.intersectsBoxMinMax(this._minPoint, this._maxPoint)) {
+      intersectsRay(ss, ws) {
+        if (ss.intersectsBoxMinMax(this._minPoint, this._maxPoint)) {
           if (this.blocks) {
-            for (let eN = 0; eN < this.blocks.length; eN++) {
-              this.blocks[eN].intersectsRay(NN, nN)
+            for (let Gs = 0; Gs < this.blocks.length; Gs++) {
+              this.blocks[Gs].intersectsRay(ss, ws)
             }
             return
           }
-          nN.concatWithNoDuplicate(this.entries)
+          ws.concatWithNoDuplicate(this.entries)
         }
       }
       createInnerBlocks() {
-        VN._CreateBlocks(this._minPoint, this._maxPoint, this.entries, this._capacity, this._depth, this._maxDepth, this, this._creationFunc), this.entries.splice(0)
+        cs._CreateBlocks(this._minPoint, this._maxPoint, this.entries, this._capacity, this._depth, this._maxDepth, this, this._creationFunc), this.entries.splice(0)
       }
-      static _CreateBlocks(NN, nN, eN, ON, uN, KN, HN, FN) {
-        HN.blocks = new Array;
-        const fN = new tN.q((nN.x - NN.x) / 2, (nN.y - NN.y) / 2, (nN.z - NN.z) / 2);
-        for (let tN = 0; tN < 2; tN++)
-          for (let nN = 0; nN < 2; nN++)
-            for (let rN = 0; rN < 2; rN++) {
-              const dN = NN.add(fN.multiplyByFloats(tN, nN, rN)),
-                LN = NN.add(fN.multiplyByFloats(tN + 1, nN + 1, rN + 1)),
-                BN = new VN(dN, LN, ON, uN + 1, KN, FN);
-              BN.addEntries(eN), HN.blocks.push(BN)
+      static _CreateBlocks(ss, ws, Gs, ns, Es, Ks, bs, os) {
+        bs.blocks = new Array;
+        const Zs = new us.o((ws.x - ss.x) / 2, (ws.y - ss.y) / 2, (ws.z - ss.z) / 2);
+        for (let us = 0; us < 2; us++)
+          for (let ws = 0; ws < 2; ws++)
+            for (let Us = 0; Us < 2; Us++) {
+              const Ps = ss.add(Zs.multiplyByFloats(us, ws, Us)),
+                xs = ss.add(Zs.multiplyByFloats(us + 1, ws + 1, Us + 1)),
+                qs = new cs(Ps, xs, ns, Es + 1, Ks, os);
+              qs.addEntries(Gs), bs.blocks.push(qs)
             }
       }
     }
   },
-  57859: (NN, nN, eN) => {
-    eN.d(nN, {
-      b: () => fN
+  57501: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => Zs
     });
-    var tN = eN(44867),
-      ON = eN(41256),
-      VN = eN(45202),
-      uN = eN(57801),
-      KN = eN(44943),
-      HN = eN(41274),
-      FN = eN(57847);
-    class fN {
-      constructor(NN) {
-        this.name = KN.c.NAME_OCTREE, this.checksIsEnabled = !0, this._tempRay = new uN.u(ON.q.Zero(), new ON.q(1, 1, 1)), (NN = NN || HN.e.LastCreatedScene) && (this.VT = NN, this.VT.getActiveMeshCandidates = () => this.getActiveMeshCandidates(), this.VT.getActiveSubMeshCandidates = NN => this.getActiveSubMeshCandidates(NN), this.VT.getCollidingSubMeshCandidates = (NN, nN) => this.getCollidingSubMeshCandidates(NN, nN), this.VT.getIntersectingSubMeshCandidates = (NN, nN) => this.getIntersectingSubMeshCandidates(NN, nN))
+    var us = Gs(44595),
+      ns = Gs(41092),
+      cs = Gs(44937),
+      Es = Gs(57440),
+      Ks = Gs(44680),
+      bs = Gs(41116),
+      os = Gs(57493);
+    class Zs {
+      constructor(ss) {
+        this.name = Ks.d.NAME_OCTREE, this.checksIsEnabled = !0, this._tempRay = new Es.x(ns.o.Zero(), new ns.o(1, 1, 1)), (ss = ss || bs.c.LastCreatedScene) && (this.Zq = ss, this.Zq.getActiveMeshCandidates = () => this.getActiveMeshCandidates(), this.Zq.getActiveSubMeshCandidates = ss => this.getActiveSubMeshCandidates(ss), this.Zq.getCollidingSubMeshCandidates = (ss, ws) => this.getCollidingSubMeshCandidates(ss, ws), this.Zq.getIntersectingSubMeshCandidates = (ss, ws) => this.getIntersectingSubMeshCandidates(ss, ws))
       }
       register() {
-        this.VT.onMeshRemovedObservable.add((NN => {
-          const nN = this.VT.selectionOctree;
-          if (void 0 !== nN && null !== nN) {
-            const eN = nN.CFN.indexOf(NN); - 1 !== eN && nN.CFN.splice(eN, 1)
+        this.Zq.onMeshRemovedObservable.add((ss => {
+          const ws = this.Zq.selectionOctree;
+          if (void 0 !== ws && null !== ws) {
+            const Gs = ws.qbs.indexOf(ss); - 1 !== Gs && ws.qbs.splice(Gs, 1)
           }
-        })), this.VT.onMeshImportedObservable.add((NN => {
-          const nN = this.VT.selectionOctree;
-          void 0 !== nN && null !== nN && nN.auN(NN)
+        })), this.Zq.onMeshImportedObservable.add((ss => {
+          const ws = this.Zq.selectionOctree;
+          void 0 !== ws && null !== ws && ws.xJs(ss)
         }))
       }
       getActiveMeshCandidates() {
-        return this.VT.UFN?.select(this.VT.frustumPlanes) || this.VT._getDefaultMeshCandidates()
+        return this.Zq.gbs?.select(this.Zq.frustumPlanes) || this.Zq._getDefaultMeshCandidates()
       }
-      getActiveSubMeshCandidates(NN) {
-        if (NN._submeshesOctree && NN.useOctreeForRenderingSelection) {
-          return NN._submeshesOctree.select(this.VT.frustumPlanes)
+      getActiveSubMeshCandidates(ss) {
+        if (ss._submeshesOctree && ss.useOctreeForRenderingSelection) {
+          return ss._submeshesOctree.select(this.Zq.frustumPlanes)
         }
-        return this.VT._getDefaultSubMeshCandidates(NN)
+        return this.Zq._getDefaultSubMeshCandidates(ss)
       }
-      getIntersectingSubMeshCandidates(NN, nN) {
-        if (NN._submeshesOctree && NN.useOctreeForPicking) {
-          uN.u.TransformToRef(nN, NN.getWorldMatrix(), this._tempRay);
-          return NN._submeshesOctree.intersectsRay(this._tempRay)
+      getIntersectingSubMeshCandidates(ss, ws) {
+        if (ss._submeshesOctree && ss.useOctreeForPicking) {
+          Es.x.TransformToRef(ws, ss.getWorldMatrix(), this._tempRay);
+          return ss._submeshesOctree.intersectsRay(this._tempRay)
         }
-        return this.VT._getDefaultSubMeshCandidates(NN)
+        return this.Zq._getDefaultSubMeshCandidates(ss)
       }
-      getCollidingSubMeshCandidates(NN, nN) {
-        if (NN._submeshesOctree && NN.useOctreeForCollisions) {
-          const eN = nN._velocityWorldLength + Math.max(nN._radius.x, nN._radius.y, nN._radius.z);
-          return NN._submeshesOctree.intersects(nN._basePointWorld, eN)
+      getCollidingSubMeshCandidates(ss, ws) {
+        if (ss._submeshesOctree && ss.useOctreeForCollisions) {
+          const Gs = ws._velocityWorldLength + Math.max(ws._radius.x, ws._radius.y, ws._radius.z);
+          return ss._submeshesOctree.intersects(ws._basePointWorld, Gs)
         }
-        return this.VT._getDefaultSubMeshCandidates(NN)
+        return this.Zq._getDefaultSubMeshCandidates(ss)
       }
       rebuild() {}
       dispose() {}
     }
-    let rN = !1;
-    rN || (rN = !0, tN.h.prototype.createOrUpdateSelectionOctree = function() {
-      let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 64,
-        nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2,
-        eN = this._getComponent(KN.c.NAME_OCTREE);
-      eN || (eN = new fN(this), this.YuN(eN)), this.UFN || (this.UFN = new FN.c(FN.c.CreationFuncForMeshes, NN, nN));
-      const tN = this.getWorldExtends();
-      return this.UFN.update(tN.min, tN.max, this.meshes), this.UFN
-    }, Object.defineProperty(tN.h.prototype, "selectionOctree", {
+    let Us = !1;
+    Us || (Us = !0, us.c.prototype.createOrUpdateSelectionOctree = function() {
+      let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 64,
+        ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2,
+        Gs = this._getComponent(Ks.d.NAME_OCTREE);
+      Gs || (Gs = new Zs(this), this.YEs(Gs)), this.gbs || (this.gbs = new os.b(os.b.CreationFuncForMeshes, ss, ws));
+      const us = this.getWorldExtends();
+      return this.gbs.update(us.min, us.max, this.meshes), this.gbs
+    }, Object.defineProperty(us.c.prototype, "selectionOctree", {
       get: function() {
-        return this.UFN
+        return this.gbs
       },
       enumerable: !0,
       configurable: !0
-    }), VN.d.prototype.createOrUpdateSubmeshesOctree = function() {
-      let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 64,
-        nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2;
-      const eN = this.UW();
-      let tN = eN._getComponent(KN.c.NAME_OCTREE);
-      tN || (tN = new fN(eN), eN.YuN(tN)), this._submeshesOctree || (this._submeshesOctree = new FN.c(FN.c.CreationFuncForSubMeshes, NN, nN)), this.computeWorldMatrix(!0);
-      const ON = this.L_().boundingBox;
-      return this._submeshesOctree.update(ON.minimumWorld, ON.maximumWorld, this.vy), this._submeshesOctree
+    }), cs.e.prototype.createOrUpdateSubmeshesOctree = function() {
+      let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 64,
+        ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2;
+      const Gs = this.RY();
+      let us = Gs._getComponent(Ks.d.NAME_OCTREE);
+      us || (us = new Zs(Gs), Gs.YEs(us)), this._submeshesOctree || (this._submeshesOctree = new os.b(os.b.CreationFuncForSubMeshes, ss, ws)), this.computeWorldMatrix(!0);
+      const ns = this.P_().boundingBox;
+      return this._submeshesOctree.update(ns.minimumWorld, ns.maximumWorld, this.JI), this._submeshesOctree
     })
   },
-  57801: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => cN,
-      f: () => jN,
-      g: () => BN,
-      h: () => LN,
-      k: () => GN,
-      m: () => bN,
-      n: () => iN,
-      p: () => ZN,
-      q: () => wN,
-      u: () => rN
+  57440: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => es,
+      f: () => ks,
+      h: () => qs,
+      i: () => xs,
+      m: () => Os,
+      o: () => zs,
+      s: () => Ds,
+      t: () => Fs,
+      w: () => ys,
+      x: () => Us
     });
-    var tN = eN(41263),
-      ON = eN(41256),
-      VN = eN(41267),
-      uN = eN(45078),
-      KN = eN(44909),
-      HN = eN(41274),
-      FN = eN(44965);
-    const fN = {
+    var us = Gs(41096),
+      ns = Gs(41092),
+      cs = Gs(41101),
+      Es = Gs(44810),
+      Ks = Gs(44652),
+      bs = Gs(41116),
+      os = Gs(44706);
+    const Zs = {
       internalPickerForMesh: void 0
     };
-    class rN {
-      constructor(NN, nN) {
-        let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Number.MAX_VALUE,
-          ON = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : tN.e;
-        this.origin = NN, this.direction = nN, this.length = eN, this.epsilon = ON
+    class Us {
+      constructor(ss, ws) {
+        let Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Number.MAX_VALUE,
+          ns = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : us.d;
+        this.origin = ss, this.direction = ws, this.length = Gs, this.epsilon = ns
       }
       clone() {
-        return new rN(this.origin.clone(), this.direction.clone(), this.length)
+        return new Us(this.origin.clone(), this.direction.clone(), this.length)
       }
-      intersectsBoxMinMax(NN, nN) {
-        let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        const tN = rN._TmpVector3[0].RtN(NN.x - eN, NN.y - eN, NN.z - eN),
-          ON = rN._TmpVector3[1].RtN(nN.x + eN, nN.y + eN, nN.z + eN);
-        let VN, uN, KN, HN, FN = 0,
-          fN = Number.MAX_VALUE;
+      intersectsBoxMinMax(ss, ws) {
+        let Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        const us = Us._TmpVector3[0].Hus(ss.x - Gs, ss.y - Gs, ss.z - Gs),
+          ns = Us._TmpVector3[1].Hus(ws.x + Gs, ws.y + Gs, ws.z + Gs);
+        let cs, Es, Ks, bs, os = 0,
+          Zs = Number.MAX_VALUE;
         if (Math.abs(this.direction.x) < 1e-7) {
-          if (this.origin.x < tN.x || this.origin.x > ON.x) return !1
-        } else if (VN = 1 / this.direction.x, uN = (tN.x - this.origin.x) * VN, KN = (ON.x - this.origin.x) * VN, KN === -1 / 0 && (KN = 1 / 0), uN > KN && (HN = uN, uN = KN, KN = HN), FN = Math.max(uN, FN), fN = Math.min(KN, fN), FN > fN) return !1;
+          if (this.origin.x < us.x || this.origin.x > ns.x) return !1
+        } else if (cs = 1 / this.direction.x, Es = (us.x - this.origin.x) * cs, Ks = (ns.x - this.origin.x) * cs, Ks === -1 / 0 && (Ks = 1 / 0), Es > Ks && (bs = Es, Es = Ks, Ks = bs), os = Math.max(Es, os), Zs = Math.min(Ks, Zs), os > Zs) return !1;
         if (Math.abs(this.direction.y) < 1e-7) {
-          if (this.origin.y < tN.y || this.origin.y > ON.y) return !1
-        } else if (VN = 1 / this.direction.y, uN = (tN.y - this.origin.y) * VN, KN = (ON.y - this.origin.y) * VN, KN === -1 / 0 && (KN = 1 / 0), uN > KN && (HN = uN, uN = KN, KN = HN), FN = Math.max(uN, FN), fN = Math.min(KN, fN), FN > fN) return !1;
+          if (this.origin.y < us.y || this.origin.y > ns.y) return !1
+        } else if (cs = 1 / this.direction.y, Es = (us.y - this.origin.y) * cs, Ks = (ns.y - this.origin.y) * cs, Ks === -1 / 0 && (Ks = 1 / 0), Es > Ks && (bs = Es, Es = Ks, Ks = bs), os = Math.max(Es, os), Zs = Math.min(Ks, Zs), os > Zs) return !1;
         if (Math.abs(this.direction.z) < 1e-7) {
-          if (this.origin.z < tN.z || this.origin.z > ON.z) return !1
-        } else if (VN = 1 / this.direction.z, uN = (tN.z - this.origin.z) * VN, KN = (ON.z - this.origin.z) * VN, KN === -1 / 0 && (KN = 1 / 0), uN > KN && (HN = uN, uN = KN, KN = HN), FN = Math.max(uN, FN), fN = Math.min(KN, fN), FN > fN) return !1;
+          if (this.origin.z < us.z || this.origin.z > ns.z) return !1
+        } else if (cs = 1 / this.direction.z, Es = (us.z - this.origin.z) * cs, Ks = (ns.z - this.origin.z) * cs, Ks === -1 / 0 && (Ks = 1 / 0), Es > Ks && (bs = Es, Es = Ks, Ks = bs), os = Math.max(Es, os), Zs = Math.min(Ks, Zs), os > Zs) return !1;
         return !0
       }
-      intersectsBox(NN) {
-        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return this.intersectsBoxMinMax(NN.minimum, NN.maximum, nN)
+      intersectsBox(ss) {
+        let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return this.intersectsBoxMinMax(ss.minimum, ss.maximum, ws)
       }
-      intersectsSphere(NN) {
-        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const eN = NN.center.x - this.origin.x,
-          tN = NN.center.y - this.origin.y,
-          ON = NN.center.z - this.origin.z,
-          VN = eN * eN + tN * tN + ON * ON,
-          uN = NN.radius + nN,
-          KN = uN * uN;
-        if (VN <= KN) return !0;
-        const HN = eN * this.direction.x + tN * this.direction.y + ON * this.direction.z;
-        if (HN < 0) return !1;
-        return VN - HN * HN <= KN
+      intersectsSphere(ss) {
+        let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const Gs = ss.center.x - this.origin.x,
+          us = ss.center.y - this.origin.y,
+          ns = ss.center.z - this.origin.z,
+          cs = Gs * Gs + us * us + ns * ns,
+          Es = ss.radius + ws,
+          Ks = Es * Es;
+        if (cs <= Ks) return !0;
+        const bs = Gs * this.direction.x + us * this.direction.y + ns * this.direction.z;
+        if (bs < 0) return !1;
+        return cs - bs * bs <= Ks
       }
-      intersectsTriangle(NN, nN, eN) {
-        const tN = rN._TmpVector3[0],
-          VN = rN._TmpVector3[1],
-          KN = rN._TmpVector3[2],
-          HN = rN._TmpVector3[3],
-          FN = rN._TmpVector3[4];
-        nN.subtractToRef(NN, tN), eN.subtractToRef(NN, VN), ON.q.CrossToRef(this.direction, VN, KN);
-        const fN = ON.q.Dot(tN, KN);
-        if (0 === fN) return null;
-        const dN = 1 / fN;
-        this.origin.subtractToRef(NN, HN);
-        const LN = ON.q.Dot(HN, KN) * dN;
-        if (LN < -this.epsilon || LN > 1 + this.epsilon) return null;
-        ON.q.CrossToRef(HN, tN, FN);
-        const BN = ON.q.Dot(this.direction, FN) * dN;
-        if (BN < -this.epsilon || LN + BN > 1 + this.epsilon) return null;
-        const jN = ON.q.Dot(VN, FN) * dN;
-        return jN > this.length || jN < 0 ? null : new uN.c(1 - LN - BN, LN, jN)
+      intersectsTriangle(ss, ws, Gs) {
+        const us = Us._TmpVector3[0],
+          cs = Us._TmpVector3[1],
+          Ks = Us._TmpVector3[2],
+          bs = Us._TmpVector3[3],
+          os = Us._TmpVector3[4];
+        ws.subtractToRef(ss, us), Gs.subtractToRef(ss, cs), ns.o.CrossToRef(this.direction, cs, Ks);
+        const Zs = ns.o.Dot(us, Ks);
+        if (0 === Zs) return null;
+        const Ps = 1 / Zs;
+        this.origin.subtractToRef(ss, bs);
+        const xs = ns.o.Dot(bs, Ks) * Ps;
+        if (xs < -this.epsilon || xs > 1 + this.epsilon) return null;
+        ns.o.CrossToRef(bs, us, os);
+        const qs = ns.o.Dot(this.direction, os) * Ps;
+        if (qs < -this.epsilon || xs + qs > 1 + this.epsilon) return null;
+        const ks = ns.o.Dot(cs, os) * Ps;
+        return ks > this.length || ks < 0 ? null : new Es.c(1 - xs - qs, xs, ks)
       }
-      intersectsPlane(NN) {
-        let nN;
-        const eN = ON.q.Dot(NN.normal, this.direction);
-        if (Math.abs(eN) < 9.99999997475243e-7) return null;
+      intersectsPlane(ss) {
+        let ws;
+        const Gs = ns.o.Dot(ss.normal, this.direction);
+        if (Math.abs(Gs) < 9.99999997475243e-7) return null;
         {
-          const tN = ON.q.Dot(NN.normal, this.origin);
-          return nN = (-NN.d - tN) / eN, nN < 0 ? nN < -9.99999997475243e-7 ? null : 0 : nN
+          const us = ns.o.Dot(ss.normal, this.origin);
+          return ws = (-ss.d - us) / Gs, ws < 0 ? ws < -9.99999997475243e-7 ? null : 0 : ws
         }
       }
-      intersectsAxis(NN) {
-        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        switch (NN) {
+      intersectsAxis(ss) {
+        let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        switch (ss) {
           case "y": {
-            const NN = (this.origin.y - nN) / this.direction.y;
-            return NN > 0 ? null : new ON.q(this.origin.x + this.direction.x * -NN, nN, this.origin.z + this.direction.z * -NN)
+            const ss = (this.origin.y - ws) / this.direction.y;
+            return ss > 0 ? null : new ns.o(this.origin.x + this.direction.x * -ss, ws, this.origin.z + this.direction.z * -ss)
           }
           case "x": {
-            const NN = (this.origin.x - nN) / this.direction.x;
-            return NN > 0 ? null : new ON.q(nN, this.origin.y + this.direction.y * -NN, this.origin.z + this.direction.z * -NN)
+            const ss = (this.origin.x - ws) / this.direction.x;
+            return ss > 0 ? null : new ns.o(ws, this.origin.y + this.direction.y * -ss, this.origin.z + this.direction.z * -ss)
           }
           case "z": {
-            const NN = (this.origin.z - nN) / this.direction.z;
-            return NN > 0 ? null : new ON.q(this.origin.x + this.direction.x * -NN, this.origin.y + this.direction.y * -NN, nN)
+            const ss = (this.origin.z - ws) / this.direction.z;
+            return ss > 0 ? null : new ns.o(this.origin.x + this.direction.x * -ss, this.origin.y + this.direction.y * -ss, ws)
           }
           default:
             return null
         }
       }
-      KfN(NN, nN, eN) {
-        let tN = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-          VN = arguments.length > 4 ? arguments[4] : void 0,
-          uN = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-        const KN = ON.m.Matrix[0];
-        return NN.getWorldMatrix().invertToRef(KN), this._tmpRay ? rN.TransformToRef(this, KN, this._tmpRay) : this._tmpRay = rN.Transform(this, KN), NN.intersects(this._tmpRay, nN, eN, tN, VN, uN)
+      Ybs(ss, ws, Gs) {
+        let us = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+          cs = arguments.length > 4 ? arguments[4] : void 0,
+          Es = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+        const Ks = ns.l.Matrix[0];
+        return ss.getWorldMatrix().invertToRef(Ks), this._tmpRay ? Us.TransformToRef(this, Ks, this._tmpRay) : this._tmpRay = Us.Transform(this, Ks), ss.intersects(this._tmpRay, ws, Gs, us, cs, Es)
       }
-      intersectsMeshes(NN, nN, eN) {
-        eN ? eN.length = 0 : eN = [];
-        for (let tN = 0; tN < NN.length; tN++) {
-          const ON = this.KfN(NN[tN], nN);
-          ON.hit && eN.push(ON)
+      intersectsMeshes(ss, ws, Gs) {
+        Gs ? Gs.length = 0 : Gs = [];
+        for (let us = 0; us < ss.length; us++) {
+          const ns = this.Ybs(ss[us], ws);
+          ns.hit && Gs.push(ns)
         }
-        return eN.sort(this._comparePickingInfo), eN
+        return Gs.sort(this._comparePickingInfo), Gs
       }
-      _comparePickingInfo(NN, nN) {
-        return NN.fL < nN.fL ? -1 : NN.fL > nN.fL ? 1 : 0
+      _comparePickingInfo(ss, ws) {
+        return ss.oU < ws.oU ? -1 : ss.oU > ws.oU ? 1 : 0
       }
-      intersectionSegment(NN, nN, eN) {
-        const tN = this.origin,
-          VN = ON.m.AB[0],
-          uN = ON.m.AB[1],
-          KN = ON.m.AB[2],
-          HN = ON.m.AB[3];
-        nN.subtractToRef(NN, VN), this.direction.scaleToRef(rN._Rayl, KN), tN.addToRef(KN, uN), NN.subtractToRef(tN, HN);
-        const FN = ON.q.Dot(VN, VN),
-          fN = ON.q.Dot(VN, KN),
-          dN = ON.q.Dot(KN, KN),
-          LN = ON.q.Dot(VN, HN),
-          BN = ON.q.Dot(KN, HN),
-          jN = FN * dN - fN * fN;
-        let TN, hN, RN = jN,
-          XN = jN;
-        jN < rN._Smallnum ? (TN = 0, RN = 1, hN = BN, XN = dN) : (TN = fN * BN - dN * LN, hN = FN * BN - fN * LN, TN < 0 ? (TN = 0, hN = BN, XN = dN) : TN > RN && (TN = RN, hN = BN + fN, XN = dN)), hN < 0 ? (hN = 0, -LN < 0 ? TN = 0 : -LN > FN ? TN = RN : (TN = -LN, RN = FN)) : hN > XN && (hN = XN, -LN + fN < 0 ? TN = 0 : -LN + fN > FN ? TN = RN : (TN = -LN + fN, RN = FN));
-        const YN = Math.abs(TN) < rN._Smallnum ? 0 : TN / RN,
-          gN = Math.abs(hN) < rN._Smallnum ? 0 : hN / XN,
-          JN = ON.m.AB[4];
-        KN.scaleToRef(gN, JN);
-        const iN = ON.m.AB[5];
-        VN.scaleToRef(YN, iN), iN.addInPlace(HN);
-        const wN = ON.m.AB[6];
-        iN.subtractToRef(JN, wN);
-        return gN > 0 && gN <= this.length && wN.lengthSquared() < eN * eN ? iN.length() : -1
+      intersectionSegment(ss, ws, Gs) {
+        const us = this.origin,
+          cs = ns.l.AP[0],
+          Es = ns.l.AP[1],
+          Ks = ns.l.AP[2],
+          bs = ns.l.AP[3];
+        ws.subtractToRef(ss, cs), this.direction.scaleToRef(Us._Rayl, Ks), us.addToRef(Ks, Es), ss.subtractToRef(us, bs);
+        const os = ns.o.Dot(cs, cs),
+          Zs = ns.o.Dot(cs, Ks),
+          Ps = ns.o.Dot(Ks, Ks),
+          xs = ns.o.Dot(cs, bs),
+          qs = ns.o.Dot(Ks, bs),
+          ks = os * Ps - Zs * Zs;
+        let Qs, Ms, ls = ks,
+          Cs = ks;
+        ks < Us._Smallnum ? (Qs = 0, ls = 1, Ms = qs, Cs = Ps) : (Qs = Zs * qs - Ps * xs, Ms = os * qs - Zs * xs, Qs < 0 ? (Qs = 0, Ms = qs, Cs = Ps) : Qs > ls && (Qs = ls, Ms = qs + Zs, Cs = Ps)), Ms < 0 ? (Ms = 0, -xs < 0 ? Qs = 0 : -xs > os ? Qs = ls : (Qs = -xs, ls = os)) : Ms > Cs && (Ms = Cs, -xs + Zs < 0 ? Qs = 0 : -xs + Zs > os ? Qs = ls : (Qs = -xs + Zs, ls = os));
+        const ms = Math.abs(Qs) < Us._Smallnum ? 0 : Qs / ls,
+          gs = Math.abs(Ms) < Us._Smallnum ? 0 : Ms / Cs,
+          rs = ns.l.AP[4];
+        Ks.scaleToRef(gs, rs);
+        const Ds = ns.l.AP[5];
+        cs.scaleToRef(ms, Ds), Ds.addInPlace(bs);
+        const ys = ns.l.AP[6];
+        Ds.subtractToRef(rs, ys);
+        return gs > 0 && gs <= this.length && ys.lengthSquared() < Gs * Gs ? Ds.length() : -1
       }
-      update(NN, nN, eN, tN, VN, uN, KN) {
+      update(ss, ws, Gs, us, cs, Es, Ks) {
         if (arguments.length > 7 && void 0 !== arguments[7] && arguments[7]) {
-          rN._RayDistant || (rN._RayDistant = rN.Zero()), rN._RayDistant.unprojectRayToRef(NN, nN, eN, tN, ON.d.IdentityReadOnly, uN, KN);
-          const HN = ON.m.Matrix[0];
-          VN.invertToRef(HN), rN.TransformToRef(rN._RayDistant, HN, this)
-        } else this.unprojectRayToRef(NN, nN, eN, tN, VN, uN, KN);
+          Us._RayDistant || (Us._RayDistant = Us.Zero()), Us._RayDistant.unprojectRayToRef(ss, ws, Gs, us, ns.d.IdentityReadOnly, Es, Ks);
+          const bs = ns.l.Matrix[0];
+          cs.invertToRef(bs), Us.TransformToRef(Us._RayDistant, bs, this)
+        } else this.unprojectRayToRef(ss, ws, Gs, us, cs, Es, Ks);
         return this
       }
       static Zero() {
-        return new rN(ON.q.Zero(), ON.q.Zero())
+        return new Us(ns.o.Zero(), ns.o.Zero())
       }
-      static CreateNew(NN, nN, eN, tN, ON, VN, uN) {
-        return rN.Zero().update(NN, nN, eN, tN, ON, VN, uN)
+      static CreateNew(ss, ws, Gs, us, ns, cs, Es) {
+        return Us.Zero().update(ss, ws, Gs, us, ns, cs, Es)
       }
-      static CreateNewFromTo(NN, nN) {
-        let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : ON.d.IdentityReadOnly;
-        const tN = new rN(new ON.q(0, 0, 0), new ON.q(0, 0, 0));
-        return rN.CreateFromToToRef(NN, nN, tN, eN)
+      static CreateNewFromTo(ss, ws) {
+        let Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : ns.d.IdentityReadOnly;
+        const us = new Us(new ns.o(0, 0, 0), new ns.o(0, 0, 0));
+        return Us.CreateFromToToRef(ss, ws, us, Gs)
       }
-      static CreateFromToToRef(NN, nN, eN) {
-        let tN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : ON.d.IdentityReadOnly;
-        eN.origin.bS(NN);
-        const VN = nN.subtractToRef(NN, eN.direction),
-          uN = Math.sqrt(VN.x * VN.x + VN.y * VN.y + VN.z * VN.z);
-        return eN.length = uN, eN.direction.normalize(), rN.TransformToRef(eN, tN, eN)
+      static CreateFromToToRef(ss, ws, Gs) {
+        let us = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : ns.d.IdentityReadOnly;
+        Gs.origin.iW(ss);
+        const cs = ws.subtractToRef(ss, Gs.direction),
+          Es = Math.sqrt(cs.x * cs.x + cs.y * cs.y + cs.z * cs.z);
+        return Gs.length = Es, Gs.direction.normalize(), Us.TransformToRef(Gs, us, Gs)
       }
-      static Transform(NN, nN) {
-        const eN = new rN(new ON.q(0, 0, 0), new ON.q(0, 0, 0));
-        return rN.TransformToRef(NN, nN, eN), eN
+      static Transform(ss, ws) {
+        const Gs = new Us(new ns.o(0, 0, 0), new ns.o(0, 0, 0));
+        return Us.TransformToRef(ss, ws, Gs), Gs
       }
-      static TransformToRef(NN, nN, eN) {
-        ON.q.TransformCoordinatesToRef(NN.origin, nN, eN.origin), ON.q.TransformNormalToRef(NN.direction, nN, eN.direction), eN.length = NN.length, eN.epsilon = NN.epsilon;
-        const tN = eN.direction,
-          VN = tN.length();
-        if (0 !== VN && 1 !== VN) {
-          const NN = 1 / VN;
-          tN.x *= NN, tN.y *= NN, tN.z *= NN, eN.length *= VN
+      static TransformToRef(ss, ws, Gs) {
+        ns.o.TransformCoordinatesToRef(ss.origin, ws, Gs.origin), ns.o.TransformNormalToRef(ss.direction, ws, Gs.direction), Gs.length = ss.length, Gs.epsilon = ss.epsilon;
+        const us = Gs.direction,
+          cs = us.length();
+        if (0 !== cs && 1 !== cs) {
+          const ss = 1 / cs;
+          us.x *= ss, us.y *= ss, us.z *= ss, Gs.length *= cs
         }
-        return eN
+        return Gs
       }
-      unprojectRayToRef(NN, nN, eN, tN, VN, uN, KN) {
-        const FN = ON.m.Matrix[0];
-        VN.multiplyToRef(uN, FN), FN.multiplyToRef(KN, FN), FN.invert();
-        const fN = HN.e.LastCreatedEngine,
-          rN = ON.m.AB[0];
-        rN.x = NN / eN * 2 - 1, rN.y = -(nN / tN * 2 - 1), rN.z = fN?.PuN ? 1 : fN?.isNDCHalfZRange ? 0 : -1;
-        const dN = ON.m.AB[1].RtN(rN.x, rN.y, 1 - 1e-8),
-          LN = ON.m.AB[2],
-          BN = ON.m.AB[3];
-        ON.q.TransformCoordinatesToRef(rN, FN, LN), ON.q.TransformCoordinatesToRef(dN, FN, BN), this.origin.bS(LN), BN.subtractToRef(LN, this.direction), this.direction.normalize()
+      unprojectRayToRef(ss, ws, Gs, us, cs, Es, Ks) {
+        const os = ns.l.Matrix[0];
+        cs.multiplyToRef(Es, os), os.multiplyToRef(Ks, os), os.invert();
+        const Zs = bs.c.LastCreatedEngine,
+          Us = ns.l.AP[0];
+        Us.x = ss / Gs * 2 - 1, Us.y = -(ws / us * 2 - 1), Us.z = Zs?.qJs ? 1 : Zs?.isNDCHalfZRange ? 0 : -1;
+        const Ps = ns.l.AP[1].Hus(Us.x, Us.y, 1 - 1e-8),
+          xs = ns.l.AP[2],
+          qs = ns.l.AP[3];
+        ns.o.TransformCoordinatesToRef(Us, os, xs), ns.o.TransformCoordinatesToRef(Ps, os, qs), this.origin.iW(xs), qs.subtractToRef(xs, this.direction), this.direction.normalize()
       }
     }
 
-    function dN(NN, nN, eN, tN, ON) {
-      let VN = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-      const uN = rN.Zero();
-      return LN(NN, nN, eN, tN, uN, ON, VN), uN
+    function Ps(ss, ws, Gs, us, ns) {
+      let cs = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+      const Es = Us.Zero();
+      return xs(ss, ws, Gs, us, Es, ns, cs), Es
     }
 
-    function LN(NN, nN, eN, tN, VN, uN) {
-      let KN = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
-        HN = arguments.length > 7 && void 0 !== arguments[7] && arguments[7];
-      const FN = NN.zB();
-      if (!uN && !(uN = NN.activeCamera) && !(uN = NN.cameraToUseForPointers)) return NN;
-      const fN = uN.viewport,
-        rN = FN.getRenderHeight(),
+    function xs(ss, ws, Gs, us, cs, Es) {
+      let Ks = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
+        bs = arguments.length > 7 && void 0 !== arguments[7] && arguments[7];
+      const os = ss.NP();
+      if (!Es && !(Es = ss.activeCamera) && !(Es = ss.cameraToUseForPointers)) return ss;
+      const Zs = Es.viewport,
+        Us = os.getRenderHeight(),
         {
-          x: dN,
-          y: LN,
-          width: BN,
-          height: jN
-        } = fN.toGlobal(FN.getRenderWidth(), rN),
-        TN = 1 / FN.getHardwareScalingLevel();
-      return nN = nN * TN - dN, eN = eN * TN - (rN - LN - jN), VN.update(nN, eN, BN, jN, tN || ON.d.IdentityReadOnly, KN ? ON.d.IdentityReadOnly : uN.getViewMatrix(), uN.getProjectionMatrix(), HN), NN
+          x: Ps,
+          y: xs,
+          width: qs,
+          height: ks
+        } = Zs.toGlobal(os.getRenderWidth(), Us),
+        Qs = 1 / os.getHardwareScalingLevel();
+      return ws = ws * Qs - Ps, Gs = Gs * Qs - (Us - xs - ks), cs.update(ws, Gs, qs, ks, us || ns.d.IdentityReadOnly, Ks ? ns.d.IdentityReadOnly : Es.getViewMatrix(), Es.getProjectionMatrix(), bs), ss
     }
 
-    function BN(NN, nN, eN, tN) {
-      const ON = rN.Zero();
-      return jN(NN, nN, eN, ON, tN), ON
+    function qs(ss, ws, Gs, us) {
+      const ns = Us.Zero();
+      return ks(ss, ws, Gs, ns, us), ns
     }
 
-    function jN(NN, nN, eN, tN, VN) {
-      if (!KN.d) return NN;
-      const uN = NN.zB();
-      if (!VN && !(VN = NN.activeCamera) && !(VN = NN.cameraToUseForPointers)) throw new Error("Active camera not set");
-      const HN = VN.viewport,
-        FN = uN.getRenderHeight(),
+    function ks(ss, ws, Gs, us, cs) {
+      if (!Ks.b) return ss;
+      const Es = ss.NP();
+      if (!cs && !(cs = ss.activeCamera) && !(cs = ss.cameraToUseForPointers)) throw new Error("Active camera not set");
+      const bs = cs.viewport,
+        os = Es.getRenderHeight(),
         {
-          x: fN,
-          y: rN,
-          width: dN,
-          height: LN
-        } = HN.toGlobal(uN.getRenderWidth(), FN),
-        BN = ON.d.Identity(),
-        jN = 1 / uN.getHardwareScalingLevel();
-      return nN = nN * jN - fN, eN = eN * jN - (FN - rN - LN), tN.update(nN, eN, dN, LN, BN, BN, VN.getProjectionMatrix()), NN
+          x: Zs,
+          y: Us,
+          width: Ps,
+          height: xs
+        } = bs.toGlobal(Es.getRenderWidth(), os),
+        qs = ns.d.Identity(),
+        ks = 1 / Es.getHardwareScalingLevel();
+      return ws = ws * ks - Zs, Gs = Gs * ks - (os - Us - xs), us.update(ws, Gs, Ps, xs, qs, qs, cs.getProjectionMatrix()), ss
     }
 
-    function TN(NN, nN, eN, tN, ON, VN, uN, KN) {
-      return hN(NN, eN, tN, nN(tN, eN.enableDistantPicking), ON, VN, uN, KN)
+    function Qs(ss, ws, Gs, us, ns, cs, Es, Ks) {
+      return Ms(ss, Gs, us, ws(us, Gs.enableDistantPicking), ns, cs, Es, Ks)
     }
 
-    function hN(NN, nN, eN, tN, ON, VN, uN, KN) {
-      const HN = nN.intersects(tN, ON, uN, VN, eN, KN);
-      return HN && HN.hit ? !ON && null != NN && HN.fL >= NN.fL ? null : HN : null
+    function Ms(ss, ws, Gs, us, ns, cs, Es, Ks) {
+      const bs = ws.intersects(us, ns, Es, cs, Gs, Ks);
+      return bs && bs.hit ? !ns && null != ss && bs.oU >= ss.oU ? null : bs : null
     }
 
-    function RN(NN, nN) {
-      return "InstancedLinesMesh" === NN || "LinesMesh" === NN ? nN.intersectionThreshold : 0
+    function ls(ss, ws) {
+      return "InstancedLinesMesh" === ss || "LinesMesh" === ss ? ws.intersectionThreshold : 0
     }
 
-    function XN(NN) {
-      const nN = NN.getClassName();
-      if ("GreasedLineMesh" === nN) return {
+    function Cs(ss) {
+      const ws = ss.getClassName();
+      if ("GreasedLineMesh" === ws) return {
         rawBoundingInfo: null,
         intersectionThreshold: 0
       };
-      const eN = NN.rawBoundingInfo;
+      const Gs = ss.rawBoundingInfo;
       return {
-        rawBoundingInfo: eN,
-        intersectionThreshold: eN ? RN(nN, NN) : 0
+        rawBoundingInfo: Gs,
+        intersectionThreshold: Gs ? ls(ws, ss) : 0
       }
     }
 
-    function YN(NN, nN, eN, tN, ON) {
-      const VN = NN(eN, nN.enableDistantPicking);
-      return VN.intersectsSphere(tN.xFN, ON) && VN.intersectsBox(tN.boundingBox, ON) ? VN : null
+    function ms(ss, ws, Gs, us, ns) {
+      const cs = ss(Gs, ws.enableDistantPicking);
+      return cs.intersectsSphere(us.ybs, ns) && cs.intersectsBox(us.boundingBox, ns) ? cs : null
     }
 
-    function gN(NN, nN, eN, tN, VN, uN) {
-      let HN = null;
-      const FN = !!(NN.activeCameras && NN.activeCameras.length > 1 && NN.cameraToUseForPointers !== NN.activeCamera),
-        rN = NN.cameraToUseForPointers || NN.activeCamera,
-        dN = fN.internalPickerForMesh || TN,
-        LN = dN === TN;
-      for (let KN = 0; KN < NN.meshes.length; KN++) {
-        const fN = NN.meshes[KN];
-        if (eN) {
-          if (!eN(fN, -1)) continue
-        } else if (!fN.isEnabled() || !fN.isVisible || !fN.KT) continue;
-        const BN = FN && fN.isWorldMatrixCameraDependent(),
-          jN = fN.computeWorldMatrix(BN, rN);
-        if (fN.hasThinInstances && fN.NVN) {
-          const NN = dN(HN, nN, fN, jN, !0, !0, uN);
-          if (NN) {
-            if (VN) return NN;
+    function gs(ss, ws, Gs, us, cs, Es) {
+      let bs = null;
+      const os = !!(ss.activeCameras && ss.activeCameras.length > 1 && ss.cameraToUseForPointers !== ss.activeCamera),
+        Us = ss.cameraToUseForPointers || ss.activeCamera,
+        Ps = Zs.internalPickerForMesh || Qs,
+        xs = Ps === Qs;
+      for (let Ks = 0; Ks < ss.meshes.length; Ks++) {
+        const Zs = ss.meshes[Ks];
+        if (Gs) {
+          if (!Gs(Zs, -1)) continue
+        } else if (!Zs.isEnabled() || !Zs.isVisible || !Zs.Pq) continue;
+        const qs = os && Zs.isWorldMatrixCameraDependent(),
+          ks = Zs.computeWorldMatrix(qs, Us);
+        if (Zs.hasThinInstances && Zs.mcs) {
+          const ss = Ps(bs, ws, Zs, ks, !0, !0, Es);
+          if (ss) {
+            if (cs) return ss;
             const {
-              rawBoundingInfo: KN,
-              intersectionThreshold: FN
-            } = XN(fN), rN = fN._thinInstanceDataStorage.matrixData;
-            if (rN) {
-              const NN = ON.m.Matrix[0],
-                BN = ON.m.Matrix[1],
-                TN = Math.min(fN.WeN, rN.length >> 4);
-              for (let RN = 0; RN < TN; RN++) {
-                if (eN && !eN(fN, RN)) continue;
-                ON.d.FromArrayToRef(rN, RN << 4, NN), NN.multiplyToRef(jN, BN);
-                const TN = LN && KN ? YN(nN, fN, BN, KN, FN) : null;
-                if (LN && KN && !TN) continue;
-                const XN = LN && TN ? hN(HN, fN, BN, TN, tN, VN, uN, !0) : dN(HN, nN, fN, BN, tN, VN, uN, !0);
-                if (XN && (HN = XN, HN.thinInstanceIndex = RN, tN)) return HN
+              rawBoundingInfo: Ks,
+              intersectionThreshold: os
+            } = Cs(Zs), Us = Zs._thinInstanceDataStorage.matrixData;
+            if (Us) {
+              const ss = ns.l.Matrix[0],
+                qs = ns.l.Matrix[1],
+                Qs = Math.min(Zs.Kus, Us.length >> 4);
+              for (let ls = 0; ls < Qs; ls++) {
+                if (Gs && !Gs(Zs, ls)) continue;
+                ns.d.FromArrayToRef(Us, ls << 4, ss), ss.multiplyToRef(ks, qs);
+                const Qs = xs && Ks ? ms(ws, Zs, qs, Ks, os) : null;
+                if (xs && Ks && !Qs) continue;
+                const Cs = xs && Qs ? Ms(bs, Zs, qs, Qs, us, cs, Es, !0) : Ps(bs, ws, Zs, qs, us, cs, Es, !0);
+                if (Cs && (bs = Cs, bs.thinInstanceIndex = ls, us)) return bs
               }
             }
           }
         } else {
-          const NN = dN(HN, nN, fN, jN, tN, VN, uN);
-          if (NN && (HN = NN, tN)) return HN
+          const ss = Ps(bs, ws, Zs, ks, us, cs, Es);
+          if (ss && (bs = ss, us)) return bs
         }
       }
-      return HN || new KN.d
+      return bs || new Ks.b
     }
 
-    function JN(NN, nN, eN, tN) {
-      if (!KN.d) return null;
-      const VN = [],
-        uN = !!(NN.activeCameras && NN.activeCameras.length > 1 && NN.cameraToUseForPointers !== NN.activeCamera),
-        HN = NN.cameraToUseForPointers || NN.activeCamera,
-        FN = fN.internalPickerForMesh || TN,
-        rN = FN === TN;
-      for (let KN = 0; KN < NN.meshes.length; KN++) {
-        const fN = NN.meshes[KN];
-        if (eN) {
-          if (!eN(fN, -1)) continue
-        } else if (!fN.isEnabled() || !fN.isVisible || !fN.KT) continue;
-        const dN = uN && fN.isWorldMatrixCameraDependent(),
-          LN = fN.computeWorldMatrix(dN, HN);
-        if (fN.hasThinInstances && fN.NVN) {
-          if (FN(null, nN, fN, LN, !0, !0, tN)) {
+    function rs(ss, ws, Gs, us) {
+      if (!Ks.b) return null;
+      const cs = [],
+        Es = !!(ss.activeCameras && ss.activeCameras.length > 1 && ss.cameraToUseForPointers !== ss.activeCamera),
+        bs = ss.cameraToUseForPointers || ss.activeCamera,
+        os = Zs.internalPickerForMesh || Qs,
+        Us = os === Qs;
+      for (let Ks = 0; Ks < ss.meshes.length; Ks++) {
+        const Zs = ss.meshes[Ks];
+        if (Gs) {
+          if (!Gs(Zs, -1)) continue
+        } else if (!Zs.isEnabled() || !Zs.isVisible || !Zs.Pq) continue;
+        const Ps = Es && Zs.isWorldMatrixCameraDependent(),
+          xs = Zs.computeWorldMatrix(Ps, bs);
+        if (Zs.hasThinInstances && Zs.mcs) {
+          if (os(null, ws, Zs, xs, !0, !0, us)) {
             const {
-              rawBoundingInfo: NN,
-              intersectionThreshold: uN
-            } = XN(fN), KN = fN._thinInstanceDataStorage.matrixData;
-            if (KN) {
-              const HN = ON.m.Matrix[0],
-                dN = ON.m.Matrix[1],
-                BN = Math.min(fN.WeN, KN.length >> 4);
-              for (let jN = 0; jN < BN; jN++) {
-                if (eN && !eN(fN, jN)) continue;
-                ON.d.FromArrayToRef(KN, jN << 4, HN), HN.multiplyToRef(LN, dN);
-                const BN = rN && NN ? YN(nN, fN, dN, NN, uN) : null;
-                if (rN && NN && !BN) continue;
-                const TN = rN && BN ? hN(null, fN, dN, BN, !1, !1, tN, !0) : FN(null, nN, fN, dN, !1, !1, tN, !0);
-                TN && (TN.thinInstanceIndex = jN, VN.push(TN))
+              rawBoundingInfo: ss,
+              intersectionThreshold: Es
+            } = Cs(Zs), Ks = Zs._thinInstanceDataStorage.matrixData;
+            if (Ks) {
+              const bs = ns.l.Matrix[0],
+                Ps = ns.l.Matrix[1],
+                qs = Math.min(Zs.Kus, Ks.length >> 4);
+              for (let ks = 0; ks < qs; ks++) {
+                if (Gs && !Gs(Zs, ks)) continue;
+                ns.d.FromArrayToRef(Ks, ks << 4, bs), bs.multiplyToRef(xs, Ps);
+                const qs = Us && ss ? ms(ws, Zs, Ps, ss, Es) : null;
+                if (Us && ss && !qs) continue;
+                const Qs = Us && qs ? Ms(null, Zs, Ps, qs, !1, !1, us, !0) : os(null, ws, Zs, Ps, !1, !1, us, !0);
+                Qs && (Qs.thinInstanceIndex = ks, cs.push(Qs))
               }
             }
           }
         } else {
-          const NN = FN(null, nN, fN, LN, !1, !1, tN);
-          NN && VN.push(NN)
+          const ss = os(null, ws, Zs, xs, !1, !1, us);
+          ss && cs.push(ss)
         }
       }
-      return VN
+      return cs
     }
 
-    function iN(NN, nN, eN, tN, VN, uN) {
-      if (!KN.d) return null;
-      const HN = gN(NN, (tN => (NN._tempPickingRay || (NN._tempPickingRay = rN.Zero()), LN(NN, nN, eN, tN, NN._tempPickingRay, uN || null), NN._tempPickingRay)), tN, VN, !0);
-      return HN && (HN.ray = dN(NN, nN, eN, ON.d.Identity(), uN || null)), HN
+    function Ds(ss, ws, Gs, us, cs, Es) {
+      if (!Ks.b) return null;
+      const bs = gs(ss, (us => (ss._tempPickingRay || (ss._tempPickingRay = Us.Zero()), xs(ss, ws, Gs, us, ss._tempPickingRay, Es || null), ss._tempPickingRay)), us, cs, !0);
+      return bs && (bs.ray = Ps(ss, ws, Gs, ns.d.Identity(), Es || null)), bs
     }
 
-    function wN(NN, nN, eN, tN, VN, uN, KN) {
-      const HN = gN(NN, ((tN, ON) => (NN._tempPickingRay || (NN._tempPickingRay = rN.Zero()), LN(NN, nN, eN, tN, NN._tempPickingRay, uN || null, !1, ON), NN._tempPickingRay)), tN, VN, !1, KN);
-      return HN && (HN.ray = dN(NN, nN, eN, ON.d.Identity(), uN || null)), HN
+    function ys(ss, ws, Gs, us, cs, Es, Ks) {
+      const bs = gs(ss, ((us, ns) => (ss._tempPickingRay || (ss._tempPickingRay = Us.Zero()), xs(ss, ws, Gs, us, ss._tempPickingRay, Es || null, !1, ns), ss._tempPickingRay)), us, cs, !1, Ks);
+      return bs && (bs.ray = Ps(ss, ws, Gs, ns.d.Identity(), Es || null)), bs
     }
 
-    function ZN(NN, nN, eN, tN, VN) {
-      const uN = gN(NN, (eN => (NN._pickWithRayInverseMatrix || (NN._pickWithRayInverseMatrix = ON.d.Identity()), eN.invertToRef(NN._pickWithRayInverseMatrix), NN._cachedRayForTransform || (NN._cachedRayForTransform = rN.Zero()), rN.TransformToRef(nN, NN._pickWithRayInverseMatrix, NN._cachedRayForTransform), NN._cachedRayForTransform)), eN, tN, !1, VN);
-      return uN && (uN.ray = nN), uN
+    function Fs(ss, ws, Gs, us, cs) {
+      const Es = gs(ss, (Gs => (ss._pickWithRayInverseMatrix || (ss._pickWithRayInverseMatrix = ns.d.Identity()), Gs.invertToRef(ss._pickWithRayInverseMatrix), ss._cachedRayForTransform || (ss._cachedRayForTransform = Us.Zero()), Us.TransformToRef(ws, ss._pickWithRayInverseMatrix, ss._cachedRayForTransform), ss._cachedRayForTransform)), Gs, us, !1, cs);
+      return Es && (Es.ray = ws), Es
     }
 
-    function bN(NN, nN, eN, tN, ON, VN) {
-      return JN(NN, (tN => dN(NN, nN, eN, tN, ON || null)), tN, VN)
+    function zs(ss, ws, Gs, us, ns, cs) {
+      return rs(ss, (us => Ps(ss, ws, Gs, us, ns || null)), us, cs)
     }
 
-    function GN(NN, nN, eN, tN) {
-      return JN(NN, (eN => (NN._pickWithRayInverseMatrix || (NN._pickWithRayInverseMatrix = ON.d.Identity()), eN.invertToRef(NN._pickWithRayInverseMatrix), NN._cachedRayForTransform || (NN._cachedRayForTransform = rN.Zero()), rN.TransformToRef(nN, NN._pickWithRayInverseMatrix, NN._cachedRayForTransform), NN._cachedRayForTransform)), eN, tN)
+    function Os(ss, ws, Gs, us) {
+      return rs(ss, (Gs => (ss._pickWithRayInverseMatrix || (ss._pickWithRayInverseMatrix = ns.d.Identity()), Gs.invertToRef(ss._pickWithRayInverseMatrix), ss._cachedRayForTransform || (ss._cachedRayForTransform = Us.Zero()), Us.TransformToRef(ws, ss._pickWithRayInverseMatrix, ss._cachedRayForTransform), ss._cachedRayForTransform)), Gs, us)
     }
 
-    function sN(NN, nN) {
-      let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 100,
-        tN = arguments.length > 3 ? arguments[3] : void 0,
-        VN = arguments.length > 4 ? arguments[4] : void 0;
-      tN || (tN = NN.getWorldMatrix()), nN.length = eN, VN ? nN.origin.bS(VN) : nN.origin.bS(NN.position);
-      const uN = ON.m.AB[2];
-      uN.set(0, 0, NN._scene.useRightHandedSystem ? -1 : 1);
-      const KN = ON.m.AB[3];
-      return ON.q.TransformNormalToRef(uN, tN, KN), ON.q.NormalizeToRef(KN, nN.direction), nN
+    function Is(ss, ws) {
+      let Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 100,
+        us = arguments.length > 3 ? arguments[3] : void 0,
+        cs = arguments.length > 4 ? arguments[4] : void 0;
+      us || (us = ss.getWorldMatrix()), ws.length = Gs, cs ? ws.origin.iW(cs) : ws.origin.iW(ss.position);
+      const Es = ns.l.AP[2];
+      Es.set(0, 0, ss._scene.useRightHandedSystem ? -1 : 1);
+      const Ks = ns.l.AP[3];
+      return ns.o.TransformNormalToRef(Es, us, Ks), ns.o.NormalizeToRef(Ks, ws.direction), ws
     }
 
-    function cN(NN, nN) {
-      nN && (nN.prototype.getForwardRay = function() {
-        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 100,
-          nN = arguments.length > 1 ? arguments[1] : void 0,
-          eN = arguments.length > 2 ? arguments[2] : void 0;
-        return sN(this, new rN(ON.q.Zero(), ON.q.Zero(), NN), NN, nN, eN)
-      }, nN.prototype.getForwardRayToRef = function(NN) {
-        return sN(this, NN, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 100, arguments.length > 2 ? arguments[2] : void 0, arguments.length > 3 ? arguments[3] : void 0)
-      }), NN && (FN.b._IsPickingAvailable = !0, NN.prototype.createPickingRay = function(NN, nN, eN, tN) {
-        return dN(this, NN, nN, eN, tN, arguments.length > 4 && void 0 !== arguments[4] && arguments[4])
+    function es(ss, ws) {
+      ws && (ws.prototype.getForwardRay = function() {
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 100,
+          ws = arguments.length > 1 ? arguments[1] : void 0,
+          Gs = arguments.length > 2 ? arguments[2] : void 0;
+        return Is(this, new Us(ns.o.Zero(), ns.o.Zero(), ss), ss, ws, Gs)
+      }, ws.prototype.getForwardRayToRef = function(ss) {
+        return Is(this, ss, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 100, arguments.length > 2 ? arguments[2] : void 0, arguments.length > 3 ? arguments[3] : void 0)
+      }), ss && (os.b._IsPickingAvailable = !0, ss.prototype.createPickingRay = function(ss, ws, Gs, us) {
+        return Ps(this, ss, ws, Gs, us, arguments.length > 4 && void 0 !== arguments[4] && arguments[4])
       })
     }
-    rN._TmpVector3 = (0, VN.e)(6, ON.q.Zero), rN._RayDistant = rN.Zero(), rN._Smallnum = 1e-8, rN._Rayl = 1e9
+    Us._TmpVector3 = (0, cs.b)(6, ns.o.Zero), Us._RayDistant = Us.Zero(), Us._Smallnum = 1e-8, Us._Rayl = 1e9
   },
-  57798: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => VN.u
+  57436: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => cs.x
     });
-    var tN = eN(44867),
-      ON = eN(44986),
-      VN = eN(57801);
-    let uN = !1;
-    uN || (uN = !0, (0, VN.c)(tN.h, ON.d), tN.h.prototype.createPickingRayToRef = function(NN, nN, eN, tN, ON) {
-      let uN = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-        KN = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
-      return (0, VN.h)(this, NN, nN, eN, tN, ON, uN, KN)
-    }, tN.h.prototype.createPickingRayInCameraSpace = function(NN, nN, eN) {
-      return (0, VN.g)(this, NN, nN, eN)
-    }, tN.h.prototype.createPickingRayInCameraSpaceToRef = function(NN, nN, eN, tN) {
-      return (0, VN.f)(this, NN, nN, eN, tN)
-    }, tN.h.prototype.pickWithBoundingInfo = function(NN, nN, eN, tN, ON) {
-      return (0, VN.n)(this, NN, nN, eN, tN, ON)
-    }, tN.h.prototype.oL = function(NN, nN, eN, tN, ON, uN) {
-      let KN = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
-      return (0, VN.q)(this, NN, nN, eN, tN, ON, uN, KN)
-    }, tN.h.prototype.pickWithRay = function(NN, nN, eN, tN) {
-      return (0, VN.p)(this, NN, nN, eN, tN)
-    }, tN.h.prototype.multiPick = function(NN, nN, eN, tN, ON) {
-      return (0, VN.m)(this, NN, nN, eN, tN, ON)
-    }, tN.h.prototype.multiPickWithRay = function(NN, nN, eN) {
-      return (0, VN.k)(this, NN, nN, eN)
+    var us = Gs(44595),
+      ns = Gs(44732),
+      cs = Gs(57440);
+    let Es = !1;
+    Es || (Es = !0, (0, cs.c)(us.c, ns.e), us.c.prototype.createPickingRayToRef = function(ss, ws, Gs, us, ns) {
+      let Es = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+        Ks = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+      return (0, cs.i)(this, ss, ws, Gs, us, ns, Es, Ks)
+    }, us.c.prototype.createPickingRayInCameraSpace = function(ss, ws, Gs) {
+      return (0, cs.h)(this, ss, ws, Gs)
+    }, us.c.prototype.createPickingRayInCameraSpaceToRef = function(ss, ws, Gs, us) {
+      return (0, cs.f)(this, ss, ws, Gs, us)
+    }, us.c.prototype.pickWithBoundingInfo = function(ss, ws, Gs, us, ns) {
+      return (0, cs.s)(this, ss, ws, Gs, us, ns)
+    }, us.c.prototype.IU = function(ss, ws, Gs, us, ns, Es) {
+      let Ks = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+      return (0, cs.w)(this, ss, ws, Gs, us, ns, Es, Ks)
+    }, us.c.prototype.pickWithRay = function(ss, ws, Gs, us) {
+      return (0, cs.t)(this, ss, ws, Gs, us)
+    }, us.c.prototype.multiPick = function(ss, ws, Gs, us, ns) {
+      return (0, cs.o)(this, ss, ws, Gs, us, ns)
+    }, us.c.prototype.multiPickWithRay = function(ss, ws, Gs) {
+      return (0, cs.m)(this, ss, ws, Gs)
     })
   },
-  57809: (NN, nN, eN) => {
-    eN.d(nN, {
-      b: () => fN
+  57446: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => Zs
     });
-    var tN = eN(44781),
-      ON = eN(44785),
-      VN = eN(41256),
-      uN = eN(45031),
-      KN = eN(57811),
-      HN = eN(44993),
-      FN = eN(41304);
-    let fN = (() => {
-        var NN;
-        let nN, eN, HN, FN, fN, rN, dN, LN, BN = KN.e,
-          jN = [],
-          TN = [],
-          hN = [],
-          RN = [],
-          XN = [],
-          YN = [],
-          gN = [],
-          JN = [],
-          iN = [],
-          wN = [],
-          ZN = [],
-          bN = [],
-          GN = [];
-        return NN = class extends BN {
+    var us = Gs(44511),
+      ns = Gs(44513),
+      cs = Gs(41092),
+      Es = Gs(44772),
+      Ks = Gs(57455),
+      bs = Gs(44736),
+      os = Gs(41135);
+    let Zs = (() => {
+        var ss;
+        let ws, Gs, bs, os, Zs, Us, Ps, xs, qs = Ks.d,
+          ks = [],
+          Qs = [],
+          Ms = [],
+          ls = [],
+          Cs = [],
+          ms = [],
+          gs = [],
+          rs = [],
+          Ds = [],
+          ys = [],
+          Fs = [],
+          zs = [],
+          Os = [];
+        return ss = class extends qs {
           get shadowFrustumSize() {
             return this._shadowFrustumSize
           }
-          set shadowFrustumSize(NN) {
-            this._shadowFrustumSize = NN, this.forceProjectionMatrixCompute()
+          set shadowFrustumSize(ss) {
+            this._shadowFrustumSize = ss, this.forceProjectionMatrixCompute()
           }
           get shadowOrthoScale() {
             return this._shadowOrthoScale
           }
-          set shadowOrthoScale(NN) {
-            this._shadowOrthoScale = NN, this.forceProjectionMatrixCompute()
+          set shadowOrthoScale(ss) {
+            this._shadowOrthoScale = ss, this.forceProjectionMatrixCompute()
           }
           get orthoLeft() {
             return this._orthoLeft
           }
-          set orthoLeft(NN) {
-            this._orthoLeft = NN
+          set orthoLeft(ss) {
+            this._orthoLeft = ss
           }
           get orthoRight() {
             return this._orthoRight
           }
-          set orthoRight(NN) {
-            this._orthoRight = NN
+          set orthoRight(ss) {
+            this._orthoRight = ss
           }
           get orthoTop() {
             return this._orthoTop
           }
-          set orthoTop(NN) {
-            this._orthoTop = NN
+          set orthoTop(ss) {
+            this._orthoTop = ss
           }
           get orthoBottom() {
             return this._orthoBottom
           }
-          set orthoBottom(NN) {
-            this._orthoBottom = NN
+          set orthoBottom(ss) {
+            this._orthoBottom = ss
           }
-          constructor(NN, nN, eN, ON) {
-            super(NN, eN, ON), this._shadowFrustumSize = ((0, tN.m)(this, jN), 0), this._shadowOrthoScale = .1, this.autoUpdateExtends = (0, tN.m)(this, TN, !0), this.autoCalcShadowZBounds = ((0, tN.m)(this, hN), (0, tN.m)(this, RN, !1)), this._orthoLeft = ((0, tN.m)(this, XN), (0, tN.m)(this, YN, Number.MAX_VALUE)), this._orthoRight = ((0, tN.m)(this, gN), (0, tN.m)(this, JN, Number.MIN_VALUE)), this._orthoTop = ((0, tN.m)(this, iN), (0, tN.m)(this, wN, Number.MIN_VALUE)), this._orthoBottom = ((0, tN.m)(this, ZN), (0, tN.m)(this, bN, Number.MAX_VALUE)), (0, tN.m)(this, GN), this.position = nN.scale(-1), this.direction = nN
+          constructor(ss, ws, Gs, ns) {
+            super(ss, Gs, ns), this._shadowFrustumSize = ((0, us.g)(this, ks), 0), this._shadowOrthoScale = .1, this.autoUpdateExtends = (0, us.g)(this, Qs, !0), this.autoCalcShadowZBounds = ((0, us.g)(this, Ms), (0, us.g)(this, ls, !1)), this._orthoLeft = ((0, us.g)(this, Cs), (0, us.g)(this, ms, Number.MAX_VALUE)), this._orthoRight = ((0, us.g)(this, gs), (0, us.g)(this, rs, Number.MIN_VALUE)), this._orthoTop = ((0, us.g)(this, Ds), (0, us.g)(this, ys, Number.MIN_VALUE)), this._orthoBottom = ((0, us.g)(this, Fs), (0, us.g)(this, zs, Number.MAX_VALUE)), (0, us.g)(this, Os), this.position = ws.scale(-1), this.direction = ws
           }
           getClassName() {
             return "DirectionalLight"
           }
           getTypeID() {
-            return uN.e.LIGHTTYPEID_DIRECTIONALLIGHT
+            return Es.e.LIGHTTYPEID_DIRECTIONALLIGHT
           }
-          _setDefaultShadowProjectionMatrix(NN, nN, eN) {
-            this.shadowFrustumSize > 0 ? this._setDefaultFixedFrustumShadowProjectionMatrix(NN) : this._setDefaultAutoExtendShadowProjectionMatrix(NN, nN, eN)
+          _setDefaultShadowProjectionMatrix(ss, ws, Gs) {
+            this.shadowFrustumSize > 0 ? this._setDefaultFixedFrustumShadowProjectionMatrix(ss) : this._setDefaultAutoExtendShadowProjectionMatrix(ss, ws, Gs)
           }
-          _setDefaultFixedFrustumShadowProjectionMatrix(NN) {
-            const nN = this.UW().activeCamera;
-            VN.d.OrthoLHToRef(this.shadowFrustumSize, this.shadowFrustumSize, void 0 !== this.shadowMinZ ? this.shadowMinZ : nN ? nN.minZ : 0, void 0 !== this.shadowMaxZ ? this.shadowMaxZ : nN ? nN.maxZ : 1e4, NN, this.UW().zB().isNDCHalfZRange)
+          _setDefaultFixedFrustumShadowProjectionMatrix(ss) {
+            const ws = this.RY().activeCamera;
+            cs.d.OrthoLHToRef(this.shadowFrustumSize, this.shadowFrustumSize, void 0 !== this.shadowMinZ ? this.shadowMinZ : ws ? ws.minZ : 0, void 0 !== this.shadowMaxZ ? this.shadowMaxZ : ws ? ws.maxZ : 1e4, ss, this.RY().NP().isNDCHalfZRange)
           }
-          _setDefaultAutoExtendShadowProjectionMatrix(NN, nN, eN) {
-            const tN = this.UW().activeCamera;
+          _setDefaultAutoExtendShadowProjectionMatrix(ss, ws, Gs) {
+            const us = this.RY().activeCamera;
             if (this.autoUpdateExtends || this._orthoLeft === Number.MAX_VALUE) {
-              const NN = VN.q.Zero();
+              const ss = cs.o.Zero();
               this._orthoLeft = Number.MAX_VALUE, this._orthoRight = -Number.MAX_VALUE, this._orthoTop = -Number.MAX_VALUE, this._orthoBottom = Number.MAX_VALUE;
-              let tN = Number.MAX_VALUE,
-                ON = -Number.MAX_VALUE;
-              for (let uN = 0; uN < eN.length; uN++) {
-                const KN = eN[uN];
-                if (!KN) continue;
-                const HN = KN.L_().boundingBox;
-                for (let eN = 0; eN < HN.vectorsWorld.length; eN++) VN.q.TransformCoordinatesToRef(HN.vectorsWorld[eN], nN, NN), NN.x < this._orthoLeft && (this._orthoLeft = NN.x), NN.y < this._orthoBottom && (this._orthoBottom = NN.y), NN.x > this._orthoRight && (this._orthoRight = NN.x), NN.y > this._orthoTop && (this._orthoTop = NN.y), this.autoCalcShadowZBounds && (NN.z < tN && (tN = NN.z), NN.z > ON && (ON = NN.z))
+              let us = Number.MAX_VALUE,
+                ns = -Number.MAX_VALUE;
+              for (let Es = 0; Es < Gs.length; Es++) {
+                const Ks = Gs[Es];
+                if (!Ks) continue;
+                const bs = Ks.P_().boundingBox;
+                for (let Gs = 0; Gs < bs.vectorsWorld.length; Gs++) cs.o.TransformCoordinatesToRef(bs.vectorsWorld[Gs], ws, ss), ss.x < this._orthoLeft && (this._orthoLeft = ss.x), ss.y < this._orthoBottom && (this._orthoBottom = ss.y), ss.x > this._orthoRight && (this._orthoRight = ss.x), ss.y > this._orthoTop && (this._orthoTop = ss.y), this.autoCalcShadowZBounds && (ss.z < us && (us = ss.z), ss.z > ns && (ns = ss.z))
               }
-              this.autoCalcShadowZBounds && (this._shadowMinZ = tN, this._shadowMaxZ = ON)
+              this.autoCalcShadowZBounds && (this._shadowMinZ = us, this._shadowMaxZ = ns)
             }
-            const ON = this._orthoRight - this._orthoLeft,
-              uN = this._orthoTop - this._orthoBottom,
-              KN = void 0 !== this.shadowMinZ ? this.shadowMinZ : tN?.minZ || 0,
-              HN = void 0 !== this.shadowMaxZ ? this.shadowMaxZ : tN?.maxZ || 1e4,
-              FN = this.UW().zB().PuN;
-            VN.d.OrthoOffCenterLHToRef(this._orthoLeft - ON * this.shadowOrthoScale, this._orthoRight + ON * this.shadowOrthoScale, this._orthoBottom - uN * this.shadowOrthoScale, this._orthoTop + uN * this.shadowOrthoScale, FN ? HN : KN, FN ? KN : HN, NN, this.UW().zB().isNDCHalfZRange)
+            const ns = this._orthoRight - this._orthoLeft,
+              Es = this._orthoTop - this._orthoBottom,
+              Ks = void 0 !== this.shadowMinZ ? this.shadowMinZ : us?.minZ || 0,
+              bs = void 0 !== this.shadowMaxZ ? this.shadowMaxZ : us?.maxZ || 1e4,
+              os = this.RY().NP().qJs;
+            cs.d.OrthoOffCenterLHToRef(this._orthoLeft - ns * this.shadowOrthoScale, this._orthoRight + ns * this.shadowOrthoScale, this._orthoBottom - Es * this.shadowOrthoScale, this._orthoTop + Es * this.shadowOrthoScale, os ? bs : Ks, os ? Ks : bs, ss, this.RY().NP().isNDCHalfZRange)
           }
           _buildUniformLayout() {
             this._uniformBuffer.addUniform("vLightData", 4), this._uniformBuffer.addUniform("vLightDiffuse", 4), this._uniformBuffer.addUniform("vLightSpecular", 4), this._uniformBuffer.addUniform("shadowsInfo", 3), this._uniformBuffer.addUniform("depthValues", 2), this._uniformBuffer.create()
           }
-          transferToEffect(NN, nN) {
-            return this.computeTransformedInformation() ? (this._uniformBuffer.updateFloat4("vLightData", this.transformedDirection.x, this.transformedDirection.y, this.transformedDirection.z, 1, nN), this) : (this._uniformBuffer.updateFloat4("vLightData", this.direction.x, this.direction.y, this.direction.z, 1, nN), this)
+          transferToEffect(ss, ws) {
+            return this.computeTransformedInformation() ? (this._uniformBuffer.updateFloat4("vLightData", this.transformedDirection.x, this.transformedDirection.y, this.transformedDirection.z, 1, ws), this) : (this._uniformBuffer.updateFloat4("vLightData", this.direction.x, this.direction.y, this.direction.z, 1, ws), this)
           }
-          transferToNodeMaterialEffect(NN, nN) {
-            return this.computeTransformedInformation() ? (NN.setFloat3(nN, this.transformedDirection.x, this.transformedDirection.y, this.transformedDirection.z), this) : (NN.setFloat3(nN, this.direction.x, this.direction.y, this.direction.z), this)
+          transferToNodeMaterialEffect(ss, ws) {
+            return this.computeTransformedInformation() ? (ss.setFloat3(ws, this.transformedDirection.x, this.transformedDirection.y, this.transformedDirection.z), this) : (ss.setFloat3(ws, this.direction.x, this.direction.y, this.direction.z), this)
           }
-          getDepthMinZ(NN) {
-            const nN = this._scene.zB();
-            return !nN.PuN && nN.isNDCHalfZRange ? 0 : 1
+          getDepthMinZ(ss) {
+            const ws = this._scene.NP();
+            return !ws.qJs && ws.isNDCHalfZRange ? 0 : 1
           }
-          getDepthMaxZ(NN) {
-            const nN = this._scene.zB();
-            return nN.PuN && nN.isNDCHalfZRange ? 0 : 1
+          getDepthMaxZ(ss) {
+            const ws = this._scene.NP();
+            return ws.qJs && ws.isNDCHalfZRange ? 0 : 1
           }
-          prepareLightSpecificDefines(NN, nN) {
-            NN["DIRLIGHT" + nN] = !0
+          prepareLightSpecificDefines(ss, ws) {
+            ss["DIRLIGHT" + ws] = !0
           }
         }, (() => {
-          const VN = "function" === typeof Symbol && Symbol.metadata ? Object.create(BN[Symbol.metadata] ?? null) : void 0;
-          nN = [(0, ON.A)()], eN = [(0, ON.A)()], HN = [(0, ON.A)()], FN = [(0, ON.A)()], fN = [(0, ON.A)("orthoLeft")], rN = [(0, ON.A)("orthoRight")], dN = [(0, ON.A)("orthoTop")], LN = [(0, ON.A)("orthoBottom")], (0, tN.i)(NN, null, nN, {
+          const cs = "function" === typeof Symbol && Symbol.metadata ? Object.create(qs[Symbol.metadata] ?? null) : void 0;
+          ws = [(0, ns.P)()], Gs = [(0, ns.P)()], bs = [(0, ns.P)()], os = [(0, ns.P)()], Zs = [(0, ns.P)("orthoLeft")], Us = [(0, ns.P)("orthoRight")], Ps = [(0, ns.P)("orthoTop")], xs = [(0, ns.P)("orthoBottom")], (0, us.f)(ss, null, ws, {
             kind: "getter",
             name: "shadowFrustumSize",
             static: !1,
             private: !1,
             access: {
-              has: NN => "shadowFrustumSize" in NN,
-              get: NN => NN.shadowFrustumSize
+              has: ss => "shadowFrustumSize" in ss,
+              get: ss => ss.shadowFrustumSize
             },
-            metadata: VN
-          }, null, jN), (0, tN.i)(NN, null, eN, {
+            metadata: cs
+          }, null, ks), (0, us.f)(ss, null, Gs, {
             kind: "getter",
             name: "shadowOrthoScale",
             static: !1,
             private: !1,
             access: {
-              has: NN => "shadowOrthoScale" in NN,
-              get: NN => NN.shadowOrthoScale
+              has: ss => "shadowOrthoScale" in ss,
+              get: ss => ss.shadowOrthoScale
             },
-            metadata: VN
-          }, null, jN), (0, tN.i)(null, null, HN, {
+            metadata: cs
+          }, null, ks), (0, us.f)(null, null, bs, {
             kind: "field",
             name: "autoUpdateExtends",
             static: !1,
             private: !1,
             access: {
-              has: NN => "autoUpdateExtends" in NN,
-              get: NN => NN.autoUpdateExtends,
-              set: (NN, nN) => {
-                NN.autoUpdateExtends = nN
+              has: ss => "autoUpdateExtends" in ss,
+              get: ss => ss.autoUpdateExtends,
+              set: (ss, ws) => {
+                ss.autoUpdateExtends = ws
               }
             },
-            metadata: VN
-          }, TN, hN), (0, tN.i)(null, null, FN, {
+            metadata: cs
+          }, Qs, Ms), (0, us.f)(null, null, os, {
             kind: "field",
             name: "autoCalcShadowZBounds",
             static: !1,
             private: !1,
             access: {
-              has: NN => "autoCalcShadowZBounds" in NN,
-              get: NN => NN.autoCalcShadowZBounds,
-              set: (NN, nN) => {
-                NN.autoCalcShadowZBounds = nN
+              has: ss => "autoCalcShadowZBounds" in ss,
+              get: ss => ss.autoCalcShadowZBounds,
+              set: (ss, ws) => {
+                ss.autoCalcShadowZBounds = ws
               }
             },
-            metadata: VN
-          }, RN, XN), (0, tN.i)(null, null, fN, {
+            metadata: cs
+          }, ls, Cs), (0, us.f)(null, null, Zs, {
             kind: "field",
             name: "_orthoLeft",
             static: !1,
             private: !1,
             access: {
-              has: NN => "_orthoLeft" in NN,
-              get: NN => NN._orthoLeft,
-              set: (NN, nN) => {
-                NN._orthoLeft = nN
+              has: ss => "_orthoLeft" in ss,
+              get: ss => ss._orthoLeft,
+              set: (ss, ws) => {
+                ss._orthoLeft = ws
               }
             },
-            metadata: VN
-          }, YN, gN), (0, tN.i)(null, null, rN, {
+            metadata: cs
+          }, ms, gs), (0, us.f)(null, null, Us, {
             kind: "field",
             name: "_orthoRight",
             static: !1,
             private: !1,
             access: {
-              has: NN => "_orthoRight" in NN,
-              get: NN => NN._orthoRight,
-              set: (NN, nN) => {
-                NN._orthoRight = nN
+              has: ss => "_orthoRight" in ss,
+              get: ss => ss._orthoRight,
+              set: (ss, ws) => {
+                ss._orthoRight = ws
               }
             },
-            metadata: VN
-          }, JN, iN), (0, tN.i)(null, null, dN, {
+            metadata: cs
+          }, rs, Ds), (0, us.f)(null, null, Ps, {
             kind: "field",
             name: "_orthoTop",
             static: !1,
             private: !1,
             access: {
-              has: NN => "_orthoTop" in NN,
-              get: NN => NN._orthoTop,
-              set: (NN, nN) => {
-                NN._orthoTop = nN
+              has: ss => "_orthoTop" in ss,
+              get: ss => ss._orthoTop,
+              set: (ss, ws) => {
+                ss._orthoTop = ws
               }
             },
-            metadata: VN
-          }, wN, ZN), (0, tN.i)(null, null, LN, {
+            metadata: cs
+          }, ys, Fs), (0, us.f)(null, null, xs, {
             kind: "field",
             name: "_orthoBottom",
             static: !1,
             private: !1,
             access: {
-              has: NN => "_orthoBottom" in NN,
-              get: NN => NN._orthoBottom,
-              set: (NN, nN) => {
-                NN._orthoBottom = nN
+              has: ss => "_orthoBottom" in ss,
+              get: ss => ss._orthoBottom,
+              set: (ss, ws) => {
+                ss._orthoBottom = ws
               }
             },
-            metadata: VN
-          }, bN, GN), VN && Object.defineProperty(NN, Symbol.metadata, {
+            metadata: cs
+          }, zs, Os), cs && Object.defineProperty(ss, Symbol.metadata, {
             enumerable: !0,
             configurable: !0,
             writable: !0,
-            value: VN
+            value: cs
           })
-        })(), NN
+        })(), ss
       })(),
-      rN = !1;
-    rN || (rN = !0, HN.e.AddNodeConstructor("Light_Type_1", ((NN, nN) => () => new fN(NN, VN.q.Zero(), nN))), (0, FN.e)("BABYLON.DirectionalLight", fN))
+      Us = !1;
+    Us || (Us = !0, bs.b.AddNodeConstructor("Light_Type_1", ((ss, ws) => () => new Zs(ss, cs.o.Zero(), ws))), (0, os.c)("BABYLON.DirectionalLight", Zs))
   },
-  43031: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => ON,
-      g: () => VN,
-      h: () => uN,
-      l: () => KN
+  42765: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => ns,
+      f: () => cs,
+      j: () => Es,
+      n: () => Ks
     });
-    var tN = eN(41365);
-    class ON {
-      constructor(NN, nN, eN) {
-        this.gradient = NN, this.color1 = nN, this.color2 = eN
+    var us = Gs(41193);
+    class ns {
+      constructor(ss, ws, Gs) {
+        this.gradient = ss, this.color1 = ws, this.color2 = Gs
       }
-      getColorToRef(NN) {
-        this.color2 ? tN.f.LerpToRef(this.color1, this.color2, Math.random(), NN) : NN.bS(this.color1)
-      }
-    }
-    class VN {
-      constructor(NN, nN) {
-        this.gradient = NN, this.color = nN
+      getColorToRef(ss) {
+        this.color2 ? us.e.LerpToRef(this.color1, this.color2, Math.random(), ss) : ss.iW(this.color1)
       }
     }
-    class uN {
-      constructor(NN, nN, eN) {
-        this.gradient = NN, this.factor1 = nN, this.factor2 = eN
+    class cs {
+      constructor(ss, ws) {
+        this.gradient = ss, this.color = ws
+      }
+    }
+    class Es {
+      constructor(ss, ws, Gs) {
+        this.gradient = ss, this.factor1 = ws, this.factor2 = Gs
       }
       getFactor() {
         return void 0 === this.factor2 || this.factor2 === this.factor1 ? this.factor1 : this.factor1 + (this.factor2 - this.factor1) * Math.random()
       }
     }
-    class KN {
-      static GetCurrentGradient(NN, nN, eN) {
-        if (nN[0].gradient > NN) return void eN(nN[0], nN[0], 1);
-        for (let ON = 0; ON < nN.length - 1; ON++) {
-          const tN = nN[ON],
-            VN = nN[ON + 1];
-          if (NN >= tN.gradient && NN <= VN.gradient) {
-            return void eN(tN, VN, (NN - tN.gradient) / (VN.gradient - tN.gradient))
+    class Ks {
+      static GetCurrentGradient(ss, ws, Gs) {
+        if (ws[0].gradient > ss) return void Gs(ws[0], ws[0], 1);
+        for (let ns = 0; ns < ws.length - 1; ns++) {
+          const us = ws[ns],
+            cs = ws[ns + 1];
+          if (ss >= us.gradient && ss <= cs.gradient) {
+            return void Gs(us, cs, (ss - us.gradient) / (cs.gradient - us.gradient))
           }
         }
-        const tN = nN.length - 1;
-        eN(nN[tN], nN[tN], 1)
+        const us = ws.length - 1;
+        Gs(ws[us], ws[us], 1)
       }
     }
   },
-  43033: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => uN
+  42767: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => Es
     });
-    var tN = eN(41256),
-      ON = eN(41289),
-      VN = eN(42986);
-    class uN {
+    var us = Gs(41092),
+      ns = Gs(41124),
+      cs = Gs(42718);
+    class Es {
       constructor() {
-        this.direction1 = new tN.q(0, 1, 0), this.direction2 = new tN.q(0, 1, 0), this.minEmitBox = new tN.q(-.5, -.5, -.5), this.maxEmitBox = new tN.q(.5, .5, .5)
+        this.direction1 = new us.o(0, 1, 0), this.direction2 = new us.o(0, 1, 0), this.minEmitBox = new us.o(-.5, -.5, -.5), this.maxEmitBox = new us.o(.5, .5, .5)
       }
-      startDirectionFunction(NN, nN, eN, VN) {
-        const uN = (0, ON.RandomRange)(this.direction1.x, this.direction2.x),
-          KN = (0, ON.RandomRange)(this.direction1.y, this.direction2.y),
-          HN = (0, ON.RandomRange)(this.direction1.z, this.direction2.z);
-        if (VN) return nN.x = uN, nN.y = KN, void(nN.z = HN);
-        tN.q.TransformNormalFromFloatsToRef(uN, KN, HN, NN, nN)
+      startDirectionFunction(ss, ws, Gs, cs) {
+        const Es = (0, ns.RandomRange)(this.direction1.x, this.direction2.x),
+          Ks = (0, ns.RandomRange)(this.direction1.y, this.direction2.y),
+          bs = (0, ns.RandomRange)(this.direction1.z, this.direction2.z);
+        if (cs) return ws.x = Es, ws.y = Ks, void(ws.z = bs);
+        us.o.TransformNormalFromFloatsToRef(Es, Ks, bs, ss, ws)
       }
-      startPositionFunction(NN, nN, eN, VN) {
-        const uN = (0, ON.RandomRange)(this.minEmitBox.x, this.maxEmitBox.x),
-          KN = (0, ON.RandomRange)(this.minEmitBox.y, this.maxEmitBox.y),
-          HN = (0, ON.RandomRange)(this.minEmitBox.z, this.maxEmitBox.z);
-        if (VN) return nN.x = uN, nN.y = KN, void(nN.z = HN);
-        tN.q.TransformCoordinatesFromFloatsToRef(uN, KN, HN, NN, nN)
+      startPositionFunction(ss, ws, Gs, cs) {
+        const Es = (0, ns.RandomRange)(this.minEmitBox.x, this.maxEmitBox.x),
+          Ks = (0, ns.RandomRange)(this.minEmitBox.y, this.maxEmitBox.y),
+          bs = (0, ns.RandomRange)(this.minEmitBox.z, this.maxEmitBox.z);
+        if (cs) return ws.x = Es, ws.y = Ks, void(ws.z = bs);
+        us.o.TransformCoordinatesFromFloatsToRef(Es, Ks, bs, ss, ws)
       }
       clone() {
-        const NN = new uN;
-        return VN.d.DeepCopy(this, NN), NN
+        const ss = new Es;
+        return cs.b.DeepCopy(this, ss), ss
       }
-      applyToShader(NN) {
-        NN.setVector3("direction1", this.direction1), NN.setVector3("direction2", this.direction2), NN.setVector3("minEmitBox", this.minEmitBox), NN.setVector3("maxEmitBox", this.maxEmitBox)
+      applyToShader(ss) {
+        ss.setVector3("direction1", this.direction1), ss.setVector3("direction2", this.direction2), ss.setVector3("minEmitBox", this.minEmitBox), ss.setVector3("maxEmitBox", this.maxEmitBox)
       }
-      buildUniformLayout(NN) {
-        NN.addUniform("direction1", 3), NN.addUniform("direction2", 3), NN.addUniform("minEmitBox", 3), NN.addUniform("maxEmitBox", 3)
+      buildUniformLayout(ss) {
+        ss.addUniform("direction1", 3), ss.addUniform("direction2", 3), ss.addUniform("minEmitBox", 3), ss.addUniform("maxEmitBox", 3)
       }
       getEffectDefines() {
         return "#define BOXEMITTER"
@@ -989,54 +989,54 @@ export const modules = {
         return "BoxParticleEmitter"
       }
       serialize() {
-        const NN = {};
-        return NN.type = this.getClassName(), NN.direction1 = this.direction1.muN(), NN.direction2 = this.direction2.muN(), NN.minEmitBox = this.minEmitBox.muN(), NN.maxEmitBox = this.maxEmitBox.muN(), NN
+        const ss = {};
+        return ss.type = this.getClassName(), ss.direction1 = this.direction1.MJs(), ss.direction2 = this.direction2.MJs(), ss.minEmitBox = this.minEmitBox.MJs(), ss.maxEmitBox = this.maxEmitBox.MJs(), ss
       }
-      parse(NN) {
-        tN.q.FromArrayToRef(NN.direction1, 0, this.direction1), tN.q.FromArrayToRef(NN.direction2, 0, this.direction2), tN.q.FromArrayToRef(NN.minEmitBox, 0, this.minEmitBox), tN.q.FromArrayToRef(NN.maxEmitBox, 0, this.maxEmitBox)
+      parse(ss) {
+        us.o.FromArrayToRef(ss.direction1, 0, this.direction1), us.o.FromArrayToRef(ss.direction2, 0, this.direction2), us.o.FromArrayToRef(ss.minEmitBox, 0, this.minEmitBox), us.o.FromArrayToRef(ss.maxEmitBox, 0, this.maxEmitBox)
       }
     }
   },
-  42983: (NN, nN, eN) => {
-    eN.d(nN, {
-      b: () => KN,
-      e: () => uN
+  42715: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => Ks,
+      i: () => Es
     });
-    var tN = eN(41256),
-      ON = eN(41289),
-      VN = eN(42986);
-    class uN {
+    var us = Gs(41092),
+      ns = Gs(41124),
+      cs = Gs(42718);
+    class Es {
       constructor() {
-        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-          eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
-          ON = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        this.radius = NN, this.height = nN, this.radiusRange = eN, this.directionRandomizer = ON, this._tempVector = tN.q.Zero()
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
+          ns = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        this.radius = ss, this.height = ws, this.radiusRange = Gs, this.directionRandomizer = ns, this._tempVector = us.o.Zero()
       }
-      startDirectionFunction(NN, nN, eN, VN, uN) {
-        eN.position.subtractToRef(NN.getTranslation(), this._tempVector), this._tempVector.normalize(), tN.q.TransformNormalToRef(this._tempVector, uN, this._tempVector);
-        const KN = (0, ON.RandomRange)(-this.directionRandomizer / 2, this.directionRandomizer / 2);
-        let HN = Math.atan2(this._tempVector.x, this._tempVector.z);
-        HN += (0, ON.RandomRange)(-Math.PI / 2, Math.PI / 2) * this.directionRandomizer, this._tempVector.y = KN, this._tempVector.x = Math.sin(HN), this._tempVector.z = Math.cos(HN), this._tempVector.normalize(), VN ? nN.bS(this._tempVector) : tN.q.TransformNormalFromFloatsToRef(this._tempVector.x, this._tempVector.y, this._tempVector.z, NN, nN)
+      startDirectionFunction(ss, ws, Gs, cs, Es) {
+        Gs.position.subtractToRef(ss.getTranslation(), this._tempVector), this._tempVector.normalize(), us.o.TransformNormalToRef(this._tempVector, Es, this._tempVector);
+        const Ks = (0, ns.RandomRange)(-this.directionRandomizer / 2, this.directionRandomizer / 2);
+        let bs = Math.atan2(this._tempVector.x, this._tempVector.z);
+        bs += (0, ns.RandomRange)(-Math.PI / 2, Math.PI / 2) * this.directionRandomizer, this._tempVector.y = Ks, this._tempVector.x = Math.sin(bs), this._tempVector.z = Math.cos(bs), this._tempVector.normalize(), cs ? ws.iW(this._tempVector) : us.o.TransformNormalFromFloatsToRef(this._tempVector.x, this._tempVector.y, this._tempVector.z, ss, ws)
       }
-      startPositionFunction(NN, nN, eN, VN) {
-        const uN = (0, ON.RandomRange)(-this.height / 2, this.height / 2),
-          KN = (0, ON.RandomRange)(0, 2 * Math.PI),
-          HN = (0, ON.RandomRange)((1 - this.radiusRange) * (1 - this.radiusRange), 1),
-          FN = Math.sqrt(HN) * this.radius,
-          fN = FN * Math.cos(KN),
-          rN = FN * Math.sin(KN);
-        VN ? nN.RtN(fN, uN, rN) : tN.q.TransformCoordinatesFromFloatsToRef(fN, uN, rN, NN, nN)
+      startPositionFunction(ss, ws, Gs, cs) {
+        const Es = (0, ns.RandomRange)(-this.height / 2, this.height / 2),
+          Ks = (0, ns.RandomRange)(0, 2 * Math.PI),
+          bs = (0, ns.RandomRange)((1 - this.radiusRange) * (1 - this.radiusRange), 1),
+          os = Math.sqrt(bs) * this.radius,
+          Zs = os * Math.cos(Ks),
+          Us = os * Math.sin(Ks);
+        cs ? ws.Hus(Zs, Es, Us) : us.o.TransformCoordinatesFromFloatsToRef(Zs, Es, Us, ss, ws)
       }
       clone() {
-        const NN = new uN(this.radius, this.directionRandomizer);
-        return VN.d.DeepCopy(this, NN), NN
+        const ss = new Es(this.radius, this.directionRandomizer);
+        return cs.b.DeepCopy(this, ss), ss
       }
-      applyToShader(NN) {
-        NN.setFloat("radius", this.radius), NN.setFloat("height", this.height), NN.setFloat("radiusRange", this.radiusRange), NN.setFloat("directionRandomizer", this.directionRandomizer)
+      applyToShader(ss) {
+        ss.setFloat("radius", this.radius), ss.setFloat("height", this.height), ss.setFloat("radiusRange", this.radiusRange), ss.setFloat("directionRandomizer", this.directionRandomizer)
       }
-      buildUniformLayout(NN) {
-        NN.addUniform("radius", 1), NN.addUniform("height", 1), NN.addUniform("radiusRange", 1), NN.addUniform("directionRandomizer", 1)
+      buildUniformLayout(ss) {
+        ss.addUniform("radius", 1), ss.addUniform("height", 1), ss.addUniform("radiusRange", 1), ss.addUniform("directionRandomizer", 1)
       }
       getEffectDefines() {
         return "#define CYLINDEREMITTER"
@@ -1045,37 +1045,37 @@ export const modules = {
         return "CylinderParticleEmitter"
       }
       serialize() {
-        const NN = {};
-        return NN.type = this.getClassName(), NN.radius = this.radius, NN.height = this.height, NN.radiusRange = this.radiusRange, NN.directionRandomizer = this.directionRandomizer, NN
+        const ss = {};
+        return ss.type = this.getClassName(), ss.radius = this.radius, ss.height = this.height, ss.radiusRange = this.radiusRange, ss.directionRandomizer = this.directionRandomizer, ss
       }
-      parse(NN) {
-        this.radius = NN.radius, this.height = NN.height, this.radiusRange = NN.radiusRange, this.directionRandomizer = NN.directionRandomizer
+      parse(ss) {
+        this.radius = ss.radius, this.height = ss.height, this.radiusRange = ss.radiusRange, this.directionRandomizer = ss.directionRandomizer
       }
     }
-    class KN extends uN {
+    class Ks extends Es {
       constructor() {
-        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-          eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
-          ON = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new tN.q(0, 1, 0),
-          VN = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : new tN.q(0, 1, 0);
-        super(NN, nN, eN), this.direction1 = ON, this.direction2 = VN
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
+          ns = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new us.o(0, 1, 0),
+          cs = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : new us.o(0, 1, 0);
+        super(ss, ws, Gs), this.direction1 = ns, this.direction2 = cs
       }
-      startDirectionFunction(NN, nN, eN, VN) {
-        const uN = (0, ON.RandomRange)(this.direction1.x, this.direction2.x),
-          KN = (0, ON.RandomRange)(this.direction1.y, this.direction2.y),
-          HN = (0, ON.RandomRange)(this.direction1.z, this.direction2.z);
-        VN ? nN.RtN(uN, KN, HN) : tN.q.TransformNormalFromFloatsToRef(uN, KN, HN, NN, nN)
+      startDirectionFunction(ss, ws, Gs, cs) {
+        const Es = (0, ns.RandomRange)(this.direction1.x, this.direction2.x),
+          Ks = (0, ns.RandomRange)(this.direction1.y, this.direction2.y),
+          bs = (0, ns.RandomRange)(this.direction1.z, this.direction2.z);
+        cs ? ws.Hus(Es, Ks, bs) : us.o.TransformNormalFromFloatsToRef(Es, Ks, bs, ss, ws)
       }
       clone() {
-        const NN = new KN(this.radius, this.height, this.radiusRange, this.direction1, this.direction2);
-        return VN.d.DeepCopy(this, NN), NN
+        const ss = new Ks(this.radius, this.height, this.radiusRange, this.direction1, this.direction2);
+        return cs.b.DeepCopy(this, ss), ss
       }
-      applyToShader(NN) {
-        NN.setFloat("radius", this.radius), NN.setFloat("height", this.height), NN.setFloat("radiusRange", this.radiusRange), NN.setVector3("direction1", this.direction1), NN.setVector3("direction2", this.direction2)
+      applyToShader(ss) {
+        ss.setFloat("radius", this.radius), ss.setFloat("height", this.height), ss.setFloat("radiusRange", this.radiusRange), ss.setVector3("direction1", this.direction1), ss.setVector3("direction2", this.direction2)
       }
-      buildUniformLayout(NN) {
-        NN.addUniform("radius", 1), NN.addUniform("height", 1), NN.addUniform("radiusRange", 1), NN.addUniform("direction1", 3), NN.addUniform("direction2", 3)
+      buildUniformLayout(ss) {
+        ss.addUniform("radius", 1), ss.addUniform("height", 1), ss.addUniform("radiusRange", 1), ss.addUniform("direction1", 3), ss.addUniform("direction2", 3)
       }
       getEffectDefines() {
         return "#define CYLINDEREMITTER\n#define DIRECTEDCYLINDEREMITTER"
@@ -1084,51 +1084,51 @@ export const modules = {
         return "CylinderDirectedParticleEmitter"
       }
       serialize() {
-        const NN = super.serialize();
-        return NN.direction1 = this.direction1.muN(), NN.direction2 = this.direction2.muN(), NN
+        const ss = super.serialize();
+        return ss.direction1 = this.direction1.MJs(), ss.direction2 = this.direction2.MJs(), ss
       }
-      parse(NN) {
-        super.parse(NN), tN.q.FromArrayToRef(NN.direction1, 0, this.direction1), tN.q.FromArrayToRef(NN.direction2, 0, this.direction2)
+      parse(ss) {
+        super.parse(ss), us.o.FromArrayToRef(ss.direction1, 0, this.direction1), us.o.FromArrayToRef(ss.direction2, 0, this.direction2)
       }
     }
   },
-  57816: (NN, nN, eN) => {
-    eN.d(nN, {
-      b: () => mn
+  57467: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => Nw
     });
-    var tN = eN(43031),
-      ON = eN(41280),
-      VN = eN(41256),
-      uN = eN(44917),
-      KN = eN(57819),
-      HN = eN(41274),
-      FN = eN(45058),
-      fN = eN(41365),
-      rN = eN(43033),
-      dN = eN(42986),
-      LN = eN(41289);
-    class BN {
+    var us = Gs(42765),
+      ns = Gs(41119),
+      cs = Gs(41092),
+      Es = Gs(44657),
+      Ks = Gs(57473),
+      bs = Gs(41116),
+      os = Gs(44786),
+      Zs = Gs(41193),
+      Us = Gs(42767),
+      Ps = Gs(42718),
+      xs = Gs(41124);
+    class qs {
       constructor() {
-        this.direction1 = new VN.q(0, 1, 0), this.direction2 = new VN.q(0, 1, 0)
+        this.direction1 = new cs.o(0, 1, 0), this.direction2 = new cs.o(0, 1, 0)
       }
-      startDirectionFunction(NN, nN, eN, tN) {
-        const ON = (0, LN.RandomRange)(this.direction1.x, this.direction2.x),
-          uN = (0, LN.RandomRange)(this.direction1.y, this.direction2.y),
-          KN = (0, LN.RandomRange)(this.direction1.z, this.direction2.z);
-        tN ? nN.RtN(ON, uN, KN) : VN.q.TransformNormalFromFloatsToRef(ON, uN, KN, NN, nN)
+      startDirectionFunction(ss, ws, Gs, us) {
+        const ns = (0, xs.RandomRange)(this.direction1.x, this.direction2.x),
+          Es = (0, xs.RandomRange)(this.direction1.y, this.direction2.y),
+          Ks = (0, xs.RandomRange)(this.direction1.z, this.direction2.z);
+        us ? ws.Hus(ns, Es, Ks) : cs.o.TransformNormalFromFloatsToRef(ns, Es, Ks, ss, ws)
       }
-      startPositionFunction(NN, nN, eN, tN) {
-        tN ? nN.RtN(0, 0, 0) : VN.q.TransformCoordinatesFromFloatsToRef(0, 0, 0, NN, nN)
+      startPositionFunction(ss, ws, Gs, us) {
+        us ? ws.Hus(0, 0, 0) : cs.o.TransformCoordinatesFromFloatsToRef(0, 0, 0, ss, ws)
       }
       clone() {
-        const NN = new BN;
-        return dN.d.DeepCopy(this, NN), NN
+        const ss = new qs;
+        return Ps.b.DeepCopy(this, ss), ss
       }
-      applyToShader(NN) {
-        NN.setVector3("direction1", this.direction1), NN.setVector3("direction2", this.direction2)
+      applyToShader(ss) {
+        ss.setVector3("direction1", this.direction1), ss.setVector3("direction2", this.direction2)
       }
-      buildUniformLayout(NN) {
-        NN.addUniform("direction1", 3), NN.addUniform("direction2", 3)
+      buildUniformLayout(ss) {
+        ss.addUniform("direction1", 3), ss.addUniform("direction2", 3)
       }
       getEffectDefines() {
         return "#define POINTEMITTER"
@@ -1137,46 +1137,46 @@ export const modules = {
         return "PointParticleEmitter"
       }
       serialize() {
-        const NN = {};
-        return NN.type = this.getClassName(), NN.direction1 = this.direction1.muN(), NN.direction2 = this.direction2.muN(), NN
+        const ss = {};
+        return ss.type = this.getClassName(), ss.direction1 = this.direction1.MJs(), ss.direction2 = this.direction2.MJs(), ss
       }
-      parse(NN) {
-        VN.q.FromArrayToRef(NN.direction1, 0, this.direction1), VN.q.FromArrayToRef(NN.direction2, 0, this.direction2)
+      parse(ss) {
+        cs.o.FromArrayToRef(ss.direction1, 0, this.direction1), cs.o.FromArrayToRef(ss.direction2, 0, this.direction2)
       }
     }
-    class jN {
+    class ks {
       constructor() {
-        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-          eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        this.radius = NN, this.radiusRange = nN, this.directionRandomizer = eN
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        this.radius = ss, this.radiusRange = ws, this.directionRandomizer = Gs
       }
-      startDirectionFunction(NN, nN, eN, tN) {
-        const ON = eN.position.subtract(NN.getTranslation()).normalize(),
-          uN = (0, LN.RandomRange)(0, this.directionRandomizer),
-          KN = (0, LN.RandomRange)(0, this.directionRandomizer),
-          HN = (0, LN.RandomRange)(0, this.directionRandomizer);
-        ON.x += uN, ON.y += KN, ON.z += HN, ON.normalize(), tN ? nN.bS(ON) : VN.q.TransformNormalFromFloatsToRef(ON.x, ON.y, ON.z, NN, nN)
+      startDirectionFunction(ss, ws, Gs, us) {
+        const ns = Gs.position.subtract(ss.getTranslation()).normalize(),
+          Es = (0, xs.RandomRange)(0, this.directionRandomizer),
+          Ks = (0, xs.RandomRange)(0, this.directionRandomizer),
+          bs = (0, xs.RandomRange)(0, this.directionRandomizer);
+        ns.x += Es, ns.y += Ks, ns.z += bs, ns.normalize(), us ? ws.iW(ns) : cs.o.TransformNormalFromFloatsToRef(ns.x, ns.y, ns.z, ss, ws)
       }
-      startPositionFunction(NN, nN, eN, tN) {
-        const ON = this.radius - (0, LN.RandomRange)(0, this.radius * this.radiusRange),
-          uN = (0, LN.RandomRange)(0, 1),
-          KN = (0, LN.RandomRange)(0, 2 * Math.PI),
-          HN = Math.acos(2 * uN - 1),
-          FN = ON * Math.cos(KN) * Math.sin(HN),
-          fN = ON * Math.cos(HN),
-          rN = ON * Math.sin(KN) * Math.sin(HN);
-        tN ? nN.RtN(FN, Math.abs(fN), rN) : VN.q.TransformCoordinatesFromFloatsToRef(FN, Math.abs(fN), rN, NN, nN)
+      startPositionFunction(ss, ws, Gs, us) {
+        const ns = this.radius - (0, xs.RandomRange)(0, this.radius * this.radiusRange),
+          Es = (0, xs.RandomRange)(0, 1),
+          Ks = (0, xs.RandomRange)(0, 2 * Math.PI),
+          bs = Math.acos(2 * Es - 1),
+          os = ns * Math.cos(Ks) * Math.sin(bs),
+          Zs = ns * Math.cos(bs),
+          Us = ns * Math.sin(Ks) * Math.sin(bs);
+        us ? ws.Hus(os, Math.abs(Zs), Us) : cs.o.TransformCoordinatesFromFloatsToRef(os, Math.abs(Zs), Us, ss, ws)
       }
       clone() {
-        const NN = new jN(this.radius, this.directionRandomizer);
-        return dN.d.DeepCopy(this, NN), NN
+        const ss = new ks(this.radius, this.directionRandomizer);
+        return Ps.b.DeepCopy(this, ss), ss
       }
-      applyToShader(NN) {
-        NN.setFloat("radius", this.radius), NN.setFloat("radiusRange", this.radiusRange), NN.setFloat("directionRandomizer", this.directionRandomizer)
+      applyToShader(ss) {
+        ss.setFloat("radius", this.radius), ss.setFloat("radiusRange", this.radiusRange), ss.setFloat("directionRandomizer", this.directionRandomizer)
       }
-      buildUniformLayout(NN) {
-        NN.addUniform("radius", 1), NN.addUniform("radiusRange", 1), NN.addUniform("directionRandomizer", 1)
+      buildUniformLayout(ss) {
+        ss.addUniform("radius", 1), ss.addUniform("radiusRange", 1), ss.addUniform("directionRandomizer", 1)
       }
       getEffectDefines() {
         return "#define HEMISPHERICEMITTER"
@@ -1185,46 +1185,46 @@ export const modules = {
         return "HemisphericParticleEmitter"
       }
       serialize() {
-        const NN = {};
-        return NN.type = this.getClassName(), NN.radius = this.radius, NN.radiusRange = this.radiusRange, NN.directionRandomizer = this.directionRandomizer, NN
+        const ss = {};
+        return ss.type = this.getClassName(), ss.radius = this.radius, ss.radiusRange = this.radiusRange, ss.directionRandomizer = this.directionRandomizer, ss
       }
-      parse(NN) {
-        this.radius = NN.radius, this.radiusRange = NN.radiusRange, this.directionRandomizer = NN.directionRandomizer
+      parse(ss) {
+        this.radius = ss.radius, this.radiusRange = ss.radiusRange, this.directionRandomizer = ss.directionRandomizer
       }
     }
-    class TN {
+    class Qs {
       constructor() {
-        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-          eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        this.radius = NN, this.radiusRange = nN, this.directionRandomizer = eN
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        this.radius = ss, this.radiusRange = ws, this.directionRandomizer = Gs
       }
-      startDirectionFunction(NN, nN, eN, tN) {
-        const ON = eN.position.subtract(NN.getTranslation()).normalize(),
-          uN = (0, LN.RandomRange)(0, this.directionRandomizer),
-          KN = (0, LN.RandomRange)(0, this.directionRandomizer),
-          HN = (0, LN.RandomRange)(0, this.directionRandomizer);
-        ON.x += uN, ON.y += KN, ON.z += HN, ON.normalize(), tN ? nN.bS(ON) : VN.q.TransformNormalFromFloatsToRef(ON.x, ON.y, ON.z, NN, nN)
+      startDirectionFunction(ss, ws, Gs, us) {
+        const ns = Gs.position.subtract(ss.getTranslation()).normalize(),
+          Es = (0, xs.RandomRange)(0, this.directionRandomizer),
+          Ks = (0, xs.RandomRange)(0, this.directionRandomizer),
+          bs = (0, xs.RandomRange)(0, this.directionRandomizer);
+        ns.x += Es, ns.y += Ks, ns.z += bs, ns.normalize(), us ? ws.iW(ns) : cs.o.TransformNormalFromFloatsToRef(ns.x, ns.y, ns.z, ss, ws)
       }
-      startPositionFunction(NN, nN, eN, tN) {
-        const ON = this.radius - (0, LN.RandomRange)(0, this.radius * this.radiusRange),
-          uN = (0, LN.RandomRange)(0, 1),
-          KN = (0, LN.RandomRange)(0, 2 * Math.PI),
-          HN = Math.acos(2 * uN - 1),
-          FN = ON * Math.cos(KN) * Math.sin(HN),
-          fN = ON * Math.cos(HN),
-          rN = ON * Math.sin(KN) * Math.sin(HN);
-        tN ? nN.RtN(FN, fN, rN) : VN.q.TransformCoordinatesFromFloatsToRef(FN, fN, rN, NN, nN)
+      startPositionFunction(ss, ws, Gs, us) {
+        const ns = this.radius - (0, xs.RandomRange)(0, this.radius * this.radiusRange),
+          Es = (0, xs.RandomRange)(0, 1),
+          Ks = (0, xs.RandomRange)(0, 2 * Math.PI),
+          bs = Math.acos(2 * Es - 1),
+          os = ns * Math.cos(Ks) * Math.sin(bs),
+          Zs = ns * Math.cos(bs),
+          Us = ns * Math.sin(Ks) * Math.sin(bs);
+        us ? ws.Hus(os, Zs, Us) : cs.o.TransformCoordinatesFromFloatsToRef(os, Zs, Us, ss, ws)
       }
       clone() {
-        const NN = new TN(this.radius, this.directionRandomizer);
-        return dN.d.DeepCopy(this, NN), NN
+        const ss = new Qs(this.radius, this.directionRandomizer);
+        return Ps.b.DeepCopy(this, ss), ss
       }
-      applyToShader(NN) {
-        NN.setFloat("radius", this.radius), NN.setFloat("radiusRange", this.radiusRange), NN.setFloat("directionRandomizer", this.directionRandomizer)
+      applyToShader(ss) {
+        ss.setFloat("radius", this.radius), ss.setFloat("radiusRange", this.radiusRange), ss.setFloat("directionRandomizer", this.directionRandomizer)
       }
-      buildUniformLayout(NN) {
-        NN.addUniform("radius", 1), NN.addUniform("radiusRange", 1), NN.addUniform("directionRandomizer", 1)
+      buildUniformLayout(ss) {
+        ss.addUniform("radius", 1), ss.addUniform("radiusRange", 1), ss.addUniform("directionRandomizer", 1)
       }
       getEffectDefines() {
         return "#define SPHEREEMITTER"
@@ -1233,35 +1233,35 @@ export const modules = {
         return "SphereParticleEmitter"
       }
       serialize() {
-        const NN = {};
-        return NN.type = this.getClassName(), NN.radius = this.radius, NN.radiusRange = this.radiusRange, NN.directionRandomizer = this.directionRandomizer, NN
+        const ss = {};
+        return ss.type = this.getClassName(), ss.radius = this.radius, ss.radiusRange = this.radiusRange, ss.directionRandomizer = this.directionRandomizer, ss
       }
-      parse(NN) {
-        this.radius = NN.radius, this.radiusRange = NN.radiusRange, this.directionRandomizer = NN.directionRandomizer
+      parse(ss) {
+        this.radius = ss.radius, this.radiusRange = ss.radiusRange, this.directionRandomizer = ss.directionRandomizer
       }
     }
-    class hN extends TN {
+    class Ms extends Qs {
       constructor() {
-        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new VN.q(0, 1, 0),
-          eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new VN.q(0, 1, 0);
-        super(NN), this.direction1 = nN, this.direction2 = eN
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new cs.o(0, 1, 0),
+          Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new cs.o(0, 1, 0);
+        super(ss), this.direction1 = ws, this.direction2 = Gs
       }
-      startDirectionFunction(NN, nN, eN, tN) {
-        const ON = (0, LN.RandomRange)(this.direction1.x, this.direction2.x),
-          uN = (0, LN.RandomRange)(this.direction1.y, this.direction2.y),
-          KN = (0, LN.RandomRange)(this.direction1.z, this.direction2.z);
-        tN ? nN.RtN(ON, uN, KN) : VN.q.TransformNormalFromFloatsToRef(ON, uN, KN, NN, nN)
+      startDirectionFunction(ss, ws, Gs, us) {
+        const ns = (0, xs.RandomRange)(this.direction1.x, this.direction2.x),
+          Es = (0, xs.RandomRange)(this.direction1.y, this.direction2.y),
+          Ks = (0, xs.RandomRange)(this.direction1.z, this.direction2.z);
+        us ? ws.Hus(ns, Es, Ks) : cs.o.TransformNormalFromFloatsToRef(ns, Es, Ks, ss, ws)
       }
       clone() {
-        const NN = new hN(this.radius, this.direction1, this.direction2);
-        return dN.d.DeepCopy(this, NN), NN
+        const ss = new Ms(this.radius, this.direction1, this.direction2);
+        return Ps.b.DeepCopy(this, ss), ss
       }
-      applyToShader(NN) {
-        NN.setFloat("radius", this.radius), NN.setFloat("radiusRange", this.radiusRange), NN.setVector3("direction1", this.direction1), NN.setVector3("direction2", this.direction2)
+      applyToShader(ss) {
+        ss.setFloat("radius", this.radius), ss.setFloat("radiusRange", this.radiusRange), ss.setVector3("direction1", this.direction1), ss.setVector3("direction2", this.direction2)
       }
-      buildUniformLayout(NN) {
-        NN.addUniform("radius", 1), NN.addUniform("radiusRange", 1), NN.addUniform("direction1", 3), NN.addUniform("direction2", 3)
+      buildUniformLayout(ss) {
+        ss.addUniform("radius", 1), ss.addUniform("radiusRange", 1), ss.addUniform("direction1", 3), ss.addUniform("direction2", 3)
       }
       getEffectDefines() {
         return "#define SPHEREEMITTER\n#define DIRECTEDSPHEREEMITTER"
@@ -1270,103 +1270,103 @@ export const modules = {
         return "SphereDirectedParticleEmitter"
       }
       serialize() {
-        const NN = super.serialize();
-        return NN.direction1 = this.direction1.muN(), NN.direction2 = this.direction2.muN(), NN
+        const ss = super.serialize();
+        return ss.direction1 = this.direction1.MJs(), ss.direction2 = this.direction2.MJs(), ss
       }
-      parse(NN) {
-        super.parse(NN), VN.q.FromArrayToRef(NN.direction1, 0, this.direction1), VN.q.FromArrayToRef(NN.direction2, 0, this.direction2)
+      parse(ss) {
+        super.parse(ss), cs.o.FromArrayToRef(ss.direction1, 0, this.direction1), cs.o.FromArrayToRef(ss.direction2, 0, this.direction2)
       }
     }
-    var RN = eN(42983);
-    class XN {
+    var ls = Gs(42715);
+    class Cs {
       get radius() {
         return this._radius
       }
-      set radius(NN) {
-        this._radius = NN, this._buildHeight()
+      set radius(ss) {
+        this._radius = ss, this._buildHeight()
       }
       get angle() {
         return this._angle
       }
-      set angle(NN) {
-        this._angle = NN, this._buildHeight()
+      set angle(ss) {
+        this._angle = ss, this._buildHeight()
       }
       _buildHeight() {
         0 !== this._angle ? this._height = this._radius / Math.tan(this._angle / 2) : this._height = 1
       }
       constructor() {
-        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.PI,
-          eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        this.directionRandomizer = eN, this.radiusRange = 1, this.heightRange = 1, this.emitFromSpawnPointOnly = !1, this.angle = nN, this.radius = NN
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.PI,
+          Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        this.directionRandomizer = Gs, this.radiusRange = 1, this.heightRange = 1, this.emitFromSpawnPointOnly = !1, this.angle = ws, this.radius = ss
       }
-      startDirectionFunction(NN, nN, eN, tN) {
-        const ON = eN.position.subtract(NN.getTranslation()).normalize(),
-          uN = (0, LN.RandomRange)(0, this.directionRandomizer),
-          KN = (0, LN.RandomRange)(0, this.directionRandomizer),
-          HN = (0, LN.RandomRange)(0, this.directionRandomizer);
-        ON.x += uN, ON.y += KN, ON.z += HN, ON.normalize(), tN ? nN.bS(ON) : VN.q.TransformNormalFromFloatsToRef(ON.x, ON.y, ON.z, NN, nN)
+      startDirectionFunction(ss, ws, Gs, us) {
+        const ns = Gs.position.subtract(ss.getTranslation()).normalize(),
+          Es = (0, xs.RandomRange)(0, this.directionRandomizer),
+          Ks = (0, xs.RandomRange)(0, this.directionRandomizer),
+          bs = (0, xs.RandomRange)(0, this.directionRandomizer);
+        ns.x += Es, ns.y += Ks, ns.z += bs, ns.normalize(), us ? ws.iW(ns) : cs.o.TransformNormalFromFloatsToRef(ns.x, ns.y, ns.z, ss, ws)
       }
-      startPositionFunction(NN, nN, eN, tN) {
-        const ON = (0, LN.RandomRange)(0, 2 * Math.PI);
-        let uN;
-        this.emitFromSpawnPointOnly ? uN = 1e-4 : (uN = (0, LN.RandomRange)(0, this.heightRange), uN = 1 - uN * uN);
-        let KN = this._radius - (0, LN.RandomRange)(0, this._radius * this.radiusRange);
-        KN *= uN;
-        const HN = KN * Math.sin(ON),
-          FN = KN * Math.cos(ON),
-          fN = uN * this._height;
-        if (tN) return nN.x = HN, nN.y = fN, void(nN.z = FN);
-        VN.q.TransformCoordinatesFromFloatsToRef(HN, fN, FN, NN, nN)
+      startPositionFunction(ss, ws, Gs, us) {
+        const ns = (0, xs.RandomRange)(0, 2 * Math.PI);
+        let Es;
+        this.emitFromSpawnPointOnly ? Es = 1e-4 : (Es = (0, xs.RandomRange)(0, this.heightRange), Es = 1 - Es * Es);
+        let Ks = this._radius - (0, xs.RandomRange)(0, this._radius * this.radiusRange);
+        Ks *= Es;
+        const bs = Ks * Math.sin(ns),
+          os = Ks * Math.cos(ns),
+          Zs = Es * this._height;
+        if (us) return ws.x = bs, ws.y = Zs, void(ws.z = os);
+        cs.o.TransformCoordinatesFromFloatsToRef(bs, Zs, os, ss, ws)
       }
       clone() {
-        const NN = new XN(this._radius, this._angle, this.directionRandomizer);
-        return dN.d.DeepCopy(this, NN), NN
+        const ss = new Cs(this._radius, this._angle, this.directionRandomizer);
+        return Ps.b.DeepCopy(this, ss), ss
       }
-      applyToShader(NN) {
-        NN.setFloat2("radius", this._radius, this.radiusRange), NN.setFloat("coneAngle", this._angle), NN.setFloat2("height", this._height, this.heightRange), NN.setFloat("directionRandomizer", this.directionRandomizer)
+      applyToShader(ss) {
+        ss.setFloat2("radius", this._radius, this.radiusRange), ss.setFloat("coneAngle", this._angle), ss.setFloat2("height", this._height, this.heightRange), ss.setFloat("directionRandomizer", this.directionRandomizer)
       }
-      buildUniformLayout(NN) {
-        NN.addUniform("radius", 2), NN.addUniform("coneAngle", 1), NN.addUniform("height", 2), NN.addUniform("directionRandomizer", 1)
+      buildUniformLayout(ss) {
+        ss.addUniform("radius", 2), ss.addUniform("coneAngle", 1), ss.addUniform("height", 2), ss.addUniform("directionRandomizer", 1)
       }
       getEffectDefines() {
-        let NN = "#define CONEEMITTER";
-        return this.emitFromSpawnPointOnly && (NN += "\n#define CONEEMITTERSPAWNPOINT"), NN
+        let ss = "#define CONEEMITTER";
+        return this.emitFromSpawnPointOnly && (ss += "\n#define CONEEMITTERSPAWNPOINT"), ss
       }
       getClassName() {
         return "ConeParticleEmitter"
       }
       serialize() {
-        const NN = {};
-        return NN.type = this.getClassName(), NN.radius = this._radius, NN.angle = this._angle, NN.directionRandomizer = this.directionRandomizer, NN.radiusRange = this.radiusRange, NN.heightRange = this.heightRange, NN.emitFromSpawnPointOnly = this.emitFromSpawnPointOnly, NN
+        const ss = {};
+        return ss.type = this.getClassName(), ss.radius = this._radius, ss.angle = this._angle, ss.directionRandomizer = this.directionRandomizer, ss.radiusRange = this.radiusRange, ss.heightRange = this.heightRange, ss.emitFromSpawnPointOnly = this.emitFromSpawnPointOnly, ss
       }
-      parse(NN) {
-        this.radius = NN.radius, this.angle = NN.angle, this.directionRandomizer = NN.directionRandomizer, this.radiusRange = void 0 !== NN.radiusRange ? NN.radiusRange : 1, this.heightRange = void 0 !== NN.heightRange ? NN.heightRange : 1, this.emitFromSpawnPointOnly = void 0 !== NN.emitFromSpawnPointOnly && NN.emitFromSpawnPointOnly
+      parse(ss) {
+        this.radius = ss.radius, this.angle = ss.angle, this.directionRandomizer = ss.directionRandomizer, this.radiusRange = void 0 !== ss.radiusRange ? ss.radiusRange : 1, this.heightRange = void 0 !== ss.heightRange ? ss.heightRange : 1, this.emitFromSpawnPointOnly = void 0 !== ss.emitFromSpawnPointOnly && ss.emitFromSpawnPointOnly
       }
     }
-    class YN extends XN {
+    class ms extends Cs {
       constructor() {
-        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.PI,
-          eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new VN.q(0, 1, 0),
-          tN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new VN.q(0, 1, 0);
-        super(NN, nN), this.direction1 = eN, this.direction2 = tN
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.PI,
+          Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new cs.o(0, 1, 0),
+          us = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new cs.o(0, 1, 0);
+        super(ss, ws), this.direction1 = Gs, this.direction2 = us
       }
-      startDirectionFunction(NN, nN, eN, tN) {
-        const ON = (0, LN.RandomRange)(this.direction1.x, this.direction2.x),
-          uN = (0, LN.RandomRange)(this.direction1.y, this.direction2.y),
-          KN = (0, LN.RandomRange)(this.direction1.z, this.direction2.z);
-        tN ? nN.RtN(ON, uN, KN) : VN.q.TransformNormalFromFloatsToRef(ON, uN, KN, NN, nN)
+      startDirectionFunction(ss, ws, Gs, us) {
+        const ns = (0, xs.RandomRange)(this.direction1.x, this.direction2.x),
+          Es = (0, xs.RandomRange)(this.direction1.y, this.direction2.y),
+          Ks = (0, xs.RandomRange)(this.direction1.z, this.direction2.z);
+        us ? ws.Hus(ns, Es, Ks) : cs.o.TransformNormalFromFloatsToRef(ns, Es, Ks, ss, ws)
       }
       clone() {
-        const NN = new YN(this.radius, this.angle, this.direction1, this.direction2);
-        return dN.d.DeepCopy(this, NN), NN
+        const ss = new ms(this.radius, this.angle, this.direction1, this.direction2);
+        return Ps.b.DeepCopy(this, ss), ss
       }
-      applyToShader(NN) {
-        super.applyToShader(NN), NN.setVector3("direction1", this.direction1), NN.setVector3("direction2", this.direction2)
+      applyToShader(ss) {
+        super.applyToShader(ss), ss.setVector3("direction1", this.direction1), ss.setVector3("direction2", this.direction2)
       }
-      buildUniformLayout(NN) {
-        super.buildUniformLayout(NN), NN.addUniform("direction1", 3), NN.addUniform("direction2", 3)
+      buildUniformLayout(ss) {
+        super.buildUniformLayout(ss), ss.addUniform("direction1", 3), ss.addUniform("direction2", 3)
       }
       getEffectDefines() {
         return "#define CONEEMITTER\n#define DIRECTEDCONEEMITTER"
@@ -1375,55 +1375,55 @@ export const modules = {
         return "ConeDirectedParticleEmitter"
       }
       serialize() {
-        const NN = super.serialize();
-        return NN.direction1 = this.direction1.muN(), NN.direction2 = this.direction2.muN(), NN
+        const ss = super.serialize();
+        return ss.direction1 = this.direction1.MJs(), ss.direction2 = this.direction2.MJs(), ss
       }
-      parse(NN) {
-        super.parse(NN), VN.q.FromArrayToRef(NN.direction1, 0, this.direction1), VN.q.FromArrayToRef(NN.direction2, 0, this.direction2)
+      parse(ss) {
+        super.parse(ss), cs.o.FromArrayToRef(ss.direction1, 0, this.direction1), cs.o.FromArrayToRef(ss.direction2, 0, this.direction2)
       }
     }
-    class gN {
+    class gs {
       get mesh() {
         return this._mesh
       }
-      set mesh(NN) {
-        this._mesh !== NN && (this._mesh = NN, NN ? (this._indices = NN.WuN(), this._positions = NN.getVerticesData(uN.i.PositionKind), this._normals = NN.getVerticesData(uN.i.NormalKind)) : (this._indices = null, this._positions = null, this._normals = null))
+      set mesh(ss) {
+        this._mesh !== ss && (this._mesh = ss, ss ? (this._indices = ss.lJs(), this._positions = ss.getVerticesData(Es.h.PositionKind), this._normals = ss.getVerticesData(Es.h.NormalKind)) : (this._indices = null, this._positions = null, this._normals = null))
       }
       constructor() {
-        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-        this._indices = null, this._positions = null, this._normals = null, this._storedNormal = VN.q.Zero(), this._mesh = null, this.direction1 = new VN.q(0, 1, 0), this.direction2 = new VN.q(0, 1, 0), this.useMeshNormalsForDirection = !0, this.mesh = NN
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+        this._indices = null, this._positions = null, this._normals = null, this._storedNormal = cs.o.Zero(), this._mesh = null, this.direction1 = new cs.o(0, 1, 0), this.direction2 = new cs.o(0, 1, 0), this.useMeshNormalsForDirection = !0, this.mesh = ss
       }
-      startDirectionFunction(NN, nN, eN, tN) {
-        if (this.useMeshNormalsForDirection && this._normals) return void VN.q.TransformNormalToRef(this._storedNormal, NN, nN);
-        const ON = (0, LN.RandomRange)(this.direction1.x, this.direction2.x),
-          uN = (0, LN.RandomRange)(this.direction1.y, this.direction2.y),
-          KN = (0, LN.RandomRange)(this.direction1.z, this.direction2.z);
-        tN ? nN.RtN(ON, uN, KN) : VN.q.TransformNormalFromFloatsToRef(ON, uN, KN, NN, nN)
+      startDirectionFunction(ss, ws, Gs, us) {
+        if (this.useMeshNormalsForDirection && this._normals) return void cs.o.TransformNormalToRef(this._storedNormal, ss, ws);
+        const ns = (0, xs.RandomRange)(this.direction1.x, this.direction2.x),
+          Es = (0, xs.RandomRange)(this.direction1.y, this.direction2.y),
+          Ks = (0, xs.RandomRange)(this.direction1.z, this.direction2.z);
+        us ? ws.Hus(ns, Es, Ks) : cs.o.TransformNormalFromFloatsToRef(ns, Es, Ks, ss, ws)
       }
-      startPositionFunction(NN, nN, eN, tN) {
+      startPositionFunction(ss, ws, Gs, us) {
         if (!this._indices || !this._positions) return;
-        const ON = 3 * (Math.random() * (this._indices.length / 3) | 0),
-          uN = Math.random(),
-          KN = Math.random() * (1 - uN),
-          HN = 1 - uN - KN,
-          FN = this._indices[ON],
-          fN = this._indices[ON + 1],
-          rN = this._indices[ON + 2],
-          dN = VN.m.AB[0],
-          LN = VN.m.AB[1],
-          BN = VN.m.AB[2],
-          jN = VN.m.AB[3];
-        VN.q.FromArrayToRef(this._positions, 3 * FN, dN), VN.q.FromArrayToRef(this._positions, 3 * fN, LN), VN.q.FromArrayToRef(this._positions, 3 * rN, BN), jN.x = uN * dN.x + KN * LN.x + HN * BN.x, jN.y = uN * dN.y + KN * LN.y + HN * BN.y, jN.z = uN * dN.z + KN * LN.z + HN * BN.z, tN ? nN.RtN(jN.x, jN.y, jN.z) : VN.q.TransformCoordinatesFromFloatsToRef(jN.x, jN.y, jN.z, NN, nN), this.useMeshNormalsForDirection && this._normals && (VN.q.FromArrayToRef(this._normals, 3 * FN, dN), VN.q.FromArrayToRef(this._normals, 3 * fN, LN), VN.q.FromArrayToRef(this._normals, 3 * rN, BN), this._storedNormal.x = uN * dN.x + KN * LN.x + HN * BN.x, this._storedNormal.y = uN * dN.y + KN * LN.y + HN * BN.y, this._storedNormal.z = uN * dN.z + KN * LN.z + HN * BN.z)
+        const ns = 3 * (Math.random() * (this._indices.length / 3) | 0),
+          Es = Math.random(),
+          Ks = Math.random() * (1 - Es),
+          bs = 1 - Es - Ks,
+          os = this._indices[ns],
+          Zs = this._indices[ns + 1],
+          Us = this._indices[ns + 2],
+          Ps = cs.l.AP[0],
+          xs = cs.l.AP[1],
+          qs = cs.l.AP[2],
+          ks = cs.l.AP[3];
+        cs.o.FromArrayToRef(this._positions, 3 * os, Ps), cs.o.FromArrayToRef(this._positions, 3 * Zs, xs), cs.o.FromArrayToRef(this._positions, 3 * Us, qs), ks.x = Es * Ps.x + Ks * xs.x + bs * qs.x, ks.y = Es * Ps.y + Ks * xs.y + bs * qs.y, ks.z = Es * Ps.z + Ks * xs.z + bs * qs.z, us ? ws.Hus(ks.x, ks.y, ks.z) : cs.o.TransformCoordinatesFromFloatsToRef(ks.x, ks.y, ks.z, ss, ws), this.useMeshNormalsForDirection && this._normals && (cs.o.FromArrayToRef(this._normals, 3 * os, Ps), cs.o.FromArrayToRef(this._normals, 3 * Zs, xs), cs.o.FromArrayToRef(this._normals, 3 * Us, qs), this._storedNormal.x = Es * Ps.x + Ks * xs.x + bs * qs.x, this._storedNormal.y = Es * Ps.y + Ks * xs.y + bs * qs.y, this._storedNormal.z = Es * Ps.z + Ks * xs.z + bs * qs.z)
       }
       clone() {
-        const NN = new gN(this.mesh);
-        return dN.d.DeepCopy(this, NN), NN
+        const ss = new gs(this.mesh);
+        return Ps.b.DeepCopy(this, ss), ss
       }
-      applyToShader(NN) {
-        NN.setVector3("direction1", this.direction1), NN.setVector3("direction2", this.direction2)
+      applyToShader(ss) {
+        ss.setVector3("direction1", this.direction1), ss.setVector3("direction2", this.direction2)
       }
-      buildUniformLayout(NN) {
-        NN.addUniform("direction1", 3), NN.addUniform("direction2", 3)
+      buildUniformLayout(ss) {
+        ss.addUniform("direction1", 3), ss.addUniform("direction2", 3)
       }
       getEffectDefines() {
         return ""
@@ -1432,19 +1432,19 @@ export const modules = {
         return "MeshParticleEmitter"
       }
       serialize() {
-        const NN = {};
-        return NN.type = this.getClassName(), NN.direction1 = this.direction1.muN(), NN.direction2 = this.direction2.muN(), NN.meshId = this.mesh?.id, NN.useMeshNormalsForDirection = this.useMeshNormalsForDirection, NN
+        const ss = {};
+        return ss.type = this.getClassName(), ss.direction1 = this.direction1.MJs(), ss.direction2 = this.direction2.MJs(), ss.meshId = this.mesh?.id, ss.useMeshNormalsForDirection = this.useMeshNormalsForDirection, ss
       }
-      parse(NN, nN) {
-        VN.q.FromArrayToRef(NN.direction1, 0, this.direction1), VN.q.FromArrayToRef(NN.direction2, 0, this.direction2), NN.meshId && nN && (this.mesh = nN.getLastMeshById(NN.meshId)), this.useMeshNormalsForDirection = NN.useMeshNormalsForDirection
+      parse(ss, ws) {
+        cs.o.FromArrayToRef(ss.direction1, 0, this.direction1), cs.o.FromArrayToRef(ss.direction2, 0, this.direction2), ss.meshId && ws && (this.mesh = ws.getLastMeshById(ss.meshId)), this.useMeshNormalsForDirection = ss.useMeshNormalsForDirection
       }
     }
-    class JN {
+    class rs {
       get targetStopDuration() {
         return this._targetStopDuration
       }
-      set targetStopDuration(NN) {
-        this._targetStopDuration !== NN && (this._targetStopDuration = NN)
+      set targetStopDuration(ss) {
+        this._targetStopDuration !== ss && (this._targetStopDuration = ss)
       }
       get isNodeGenerated() {
         return !1
@@ -1452,62 +1452,62 @@ export const modules = {
       get noiseTexture() {
         return this._noiseTexture
       }
-      set noiseTexture(NN) {
-        this._noiseTexture !== NN && (this._noiseTexture = NN, this._reset())
+      set noiseTexture(ss) {
+        this._noiseTexture !== ss && (this._noiseTexture = ss, this._reset())
       }
       get attractors() {
         return this._attractors.slice(0)
       }
-      addAttractor(NN) {
-        this._attractors.push(NN)
+      addAttractor(ss) {
+        this._attractors.push(ss)
       }
-      removeAttractor(NN) {
-        const nN = this._attractors.indexOf(NN); - 1 !== nN && this._attractors.splice(nN, 1)
+      removeAttractor(ss) {
+        const ws = this._attractors.indexOf(ss); - 1 !== ws && this._attractors.splice(ws, 1)
       }
       get _isAnimationSheetEnabled() {
         return this._animationSheetEnabled
       }
-      set _isAnimationSheetEnabled(NN) {
-        this._animationSheetEnabled !== NN && (this._animationSheetEnabled = NN)
+      set _isAnimationSheetEnabled(ss) {
+        this._animationSheetEnabled !== ss && (this._animationSheetEnabled = ss)
       }
       get isAnimationSheetEnabled() {
         return this._isAnimationSheetEnabled
       }
-      set isAnimationSheetEnabled(NN) {
-        this._isAnimationSheetEnabled != NN && (this._isAnimationSheetEnabled = NN, this._reset())
+      set isAnimationSheetEnabled(ss) {
+        this._isAnimationSheetEnabled != ss && (this._isAnimationSheetEnabled = ss, this._reset())
       }
       get useLogarithmicDepth() {
         return this._useLogarithmicDepth
       }
-      set useLogarithmicDepth(NN) {
-        this._useLogarithmicDepth = NN && this.UW().zB().getCaps().fragmentDepthSupported
+      set useLogarithmicDepth(ss) {
+        this._useLogarithmicDepth = ss && this.RY().NP().getCaps().fragmentDepthSupported
       }
-      UW() {
+      RY() {
         return this._scene
       }
       _hasTargetStopDurationDependantGradient() {
         return this._startSizeGradients && this._startSizeGradients.length > 0 || this._emitRateGradients && this._emitRateGradients.length > 0 || this._lifeTimeGradients && this._lifeTimeGradients.length > 0
       }
-      _setEngineBasedOnBlendMode(NN) {
-        switch (NN) {
-          case JN.BLENDMODE_MULTIPLYADD:
+      _setEngineBasedOnBlendMode(ss) {
+        switch (ss) {
+          case rs.BLENDMODE_MULTIPLYADD:
             return;
-          case JN.BLENDMODE_ADD:
-            NN = 1;
+          case rs.BLENDMODE_ADD:
+            ss = 1;
             break;
-          case JN.BLENDMODE_ONEONE:
-            NN = 6;
+          case rs.BLENDMODE_ONEONE:
+            ss = 6;
             break;
-          case JN.BLENDMODE_STANDARD:
-            NN = 2;
+          case rs.BLENDMODE_STANDARD:
+            ss = 2;
             break;
-          case JN.BLENDMODE_MULTIPLY:
-            NN = 4;
+          case rs.BLENDMODE_MULTIPLY:
+            ss = 4;
             break;
-          case JN.BLENDMODE_SUBTRACT:
-            NN = 3
+          case rs.BLENDMODE_SUBTRACT:
+            ss = 3
         }
-        this._engine.setAlphaMode(NN)
+        this._engine.setAlphaMode(ss)
       }
       getDragGradients() {
         return this._dragGradients
@@ -1542,216 +1542,216 @@ export const modules = {
       getEmitRateGradients() {
         return this._emitRateGradients
       }
-      addEmitRateGradient(NN, nN, eN) {
-        return this._emitRateGradients || (this._emitRateGradients = []), this._addFactorGradient(this._emitRateGradients, NN, nN, eN), this
+      addEmitRateGradient(ss, ws, Gs) {
+        return this._emitRateGradients || (this._emitRateGradients = []), this._addFactorGradient(this._emitRateGradients, ss, ws, Gs), this
       }
-      removeEmitRateGradient(NN) {
-        return this._removeFactorGradient(this._emitRateGradients, NN), this
+      removeEmitRateGradient(ss) {
+        return this._removeFactorGradient(this._emitRateGradients, ss), this
       }
       get direction1() {
-        return this.particleEmitterType.direction1 ? this.particleEmitterType.direction1 : VN.q.Zero()
+        return this.particleEmitterType.direction1 ? this.particleEmitterType.direction1 : cs.o.Zero()
       }
-      set direction1(NN) {
-        this.particleEmitterType.direction1 && (this.particleEmitterType.direction1 = NN)
+      set direction1(ss) {
+        this.particleEmitterType.direction1 && (this.particleEmitterType.direction1 = ss)
       }
       get direction2() {
-        return this.particleEmitterType.direction2 ? this.particleEmitterType.direction2 : VN.q.Zero()
+        return this.particleEmitterType.direction2 ? this.particleEmitterType.direction2 : cs.o.Zero()
       }
-      set direction2(NN) {
-        this.particleEmitterType.direction2 && (this.particleEmitterType.direction2 = NN)
+      set direction2(ss) {
+        this.particleEmitterType.direction2 && (this.particleEmitterType.direction2 = ss)
       }
       get minEmitBox() {
-        return this.particleEmitterType.minEmitBox ? this.particleEmitterType.minEmitBox : VN.q.Zero()
+        return this.particleEmitterType.minEmitBox ? this.particleEmitterType.minEmitBox : cs.o.Zero()
       }
-      set minEmitBox(NN) {
-        this.particleEmitterType.minEmitBox && (this.particleEmitterType.minEmitBox = NN)
+      set minEmitBox(ss) {
+        this.particleEmitterType.minEmitBox && (this.particleEmitterType.minEmitBox = ss)
       }
       get maxEmitBox() {
-        return this.particleEmitterType.maxEmitBox ? this.particleEmitterType.maxEmitBox : VN.q.Zero()
+        return this.particleEmitterType.maxEmitBox ? this.particleEmitterType.maxEmitBox : cs.o.Zero()
       }
-      set maxEmitBox(NN) {
-        this.particleEmitterType.maxEmitBox && (this.particleEmitterType.maxEmitBox = NN)
+      set maxEmitBox(ss) {
+        this.particleEmitterType.maxEmitBox && (this.particleEmitterType.maxEmitBox = ss)
       }
       get billboardMode() {
         return this._billboardMode
       }
-      set billboardMode(NN) {
-        this._billboardMode !== NN && (this._billboardMode = NN, this._reset())
+      set billboardMode(ss) {
+        this._billboardMode !== ss && (this._billboardMode = ss, this._reset())
       }
       get isBillboardBased() {
         return this._isBillboardBased
       }
-      set isBillboardBased(NN) {
-        this._isBillboardBased !== NN && (this._isBillboardBased = NN, this._reset())
+      set isBillboardBased(ss) {
+        this._isBillboardBased !== ss && (this._isBillboardBased = ss, this._reset())
       }
       get imageProcessingConfiguration() {
         return this._imageProcessingConfiguration
       }
-      set imageProcessingConfiguration(NN) {
-        this._attachImageProcessingConfiguration(NN)
+      set imageProcessingConfiguration(ss) {
+        this._attachImageProcessingConfiguration(ss)
       }
-      _attachImageProcessingConfiguration(NN) {
-        NN !== this._imageProcessingConfiguration && (!NN && this._scene ? this._imageProcessingConfiguration = this._scene.imageProcessingConfiguration : this._imageProcessingConfiguration = NN)
+      _attachImageProcessingConfiguration(ss) {
+        ss !== this._imageProcessingConfiguration && (!ss && this._scene ? this._imageProcessingConfiguration = this._scene.imageProcessingConfiguration : this._imageProcessingConfiguration = ss)
       }
       _reset() {}
-      _addFactorGradient(NN, nN, eN, ON) {
-        const VN = new tN.h(nN, eN, ON);
-        NN.push(VN), NN.sort(((NN, nN) => NN.gradient < nN.gradient ? -1 : NN.gradient > nN.gradient ? 1 : 0))
+      _addFactorGradient(ss, ws, Gs, ns) {
+        const cs = new us.j(ws, Gs, ns);
+        ss.push(cs), ss.sort(((ss, ws) => ss.gradient < ws.gradient ? -1 : ss.gradient > ws.gradient ? 1 : 0))
       }
-      _removeFactorGradient(NN, nN) {
-        if (!NN) return;
-        let eN = 0;
-        for (const tN of NN) {
-          if (tN.gradient === nN) {
-            NN.splice(eN, 1);
+      _removeFactorGradient(ss, ws) {
+        if (!ss) return;
+        let Gs = 0;
+        for (const us of ss) {
+          if (us.gradient === ws) {
+            ss.splice(Gs, 1);
             break
           }
-          eN++
+          Gs++
         }
       }
-      _removeGradientAndTexture(NN, nN, eN) {
-        if (!nN) return this;
-        let tN = 0;
-        for (const ON of nN) {
-          if (ON.gradient === NN) {
-            nN.splice(tN, 1);
+      _removeGradientAndTexture(ss, ws, Gs) {
+        if (!ws) return this;
+        let us = 0;
+        for (const ns of ws) {
+          if (ns.gradient === ss) {
+            ws.splice(us, 1);
             break
           }
-          tN++
+          us++
         }
-        return eN && eN.dispose(), this
+        return Gs && Gs.dispose(), this
       }
-      constructor(NN) {
-        this.animations = [], this.renderingGroupId = 0, this.emitter = VN.q.Zero(), this.emitRate = 10, this.manualEmitCount = -1, this.updateSpeed = .01, this._targetStopDuration = 0, this.disposeOnStop = !1, this.minEmitPower = 1, this.maxEmitPower = 1, this.minLifeTime = 1, this.maxLifeTime = 1, this.minSize = 1, this.maxSize = 1, this.minScaleX = 1, this.maxScaleX = 1, this.minScaleY = 1, this.maxScaleY = 1, this.minInitialRotation = 0, this.maxInitialRotation = 0, this.minAngularSpeed = 0, this.maxAngularSpeed = 0, this.layerMask = 268435455, this.customShader = null, this.preventAutoStart = !1, this.applyFog = !1, this._wasDispatched = !1, this._rootUrl = "", this.noiseStrength = new VN.q(10, 10, 10), this._attractors = [], this.onAnimationEnd = null, this.blendMode = JN.BLENDMODE_ONEONE, this.forceDepthWrite = !1, this.preWarmCycles = 0, this.preWarmStepOffset = 1, this.spriteCellChangeSpeed = 1, this.startSpriteCellID = 0, this.endSpriteCellID = 0, this.spriteCellWidth = 0, this.spriteCellHeight = 0, this.spriteCellLoop = !0, this.spriteRandomStartCell = !1, this.translationPivot = new VN.p(0, 0), this._animationSheetEnabled = !1, this.beginAnimationOnStart = !1, this.beginAnimationFrom = 0, this.beginAnimationTo = 60, this.beginAnimationLoop = !1, this.worldOffset = new VN.q(0, 0, 0), this._useLogarithmicDepth = !1, this.gravity = VN.q.Zero(), this._colorGradients = null, this._sizeGradients = null, this._lifeTimeGradients = null, this._angularSpeedGradients = null, this._velocityGradients = null, this._limitVelocityGradients = null, this._dragGradients = null, this._emitRateGradients = null, this._startSizeGradients = null, this._rampGradients = null, this._colorRemapGradients = null, this._alphaRemapGradients = null, this.startDelay = 0, this.limitVelocityDamping = .4, this.color1 = new fN.f(1, 1, 1, 1), this.color2 = new fN.f(1, 1, 1, 1), this.colorDead = new fN.f(0, 0, 0, 1), this.textureMask = new fN.f(1, 1, 1, 1), this._isSubEmitter = !1, this._billboardMode = 7, this._isBillboardBased = !0, this._imageProcessingConfigurationDefines = new FN.e, this.id = NN, this.name = NN
+      constructor(ss) {
+        this.animations = [], this.renderingGroupId = 0, this.emitter = cs.o.Zero(), this.emitRate = 10, this.manualEmitCount = -1, this.updateSpeed = .01, this._targetStopDuration = 0, this.disposeOnStop = !1, this.minEmitPower = 1, this.maxEmitPower = 1, this.minLifeTime = 1, this.maxLifeTime = 1, this.minSize = 1, this.maxSize = 1, this.minScaleX = 1, this.maxScaleX = 1, this.minScaleY = 1, this.maxScaleY = 1, this.minInitialRotation = 0, this.maxInitialRotation = 0, this.minAngularSpeed = 0, this.maxAngularSpeed = 0, this.layerMask = 268435455, this.customShader = null, this.preventAutoStart = !1, this.applyFog = !1, this._wasDispatched = !1, this._rootUrl = "", this.noiseStrength = new cs.o(10, 10, 10), this._attractors = [], this.onAnimationEnd = null, this.blendMode = rs.BLENDMODE_ONEONE, this.forceDepthWrite = !1, this.preWarmCycles = 0, this.preWarmStepOffset = 1, this.spriteCellChangeSpeed = 1, this.startSpriteCellID = 0, this.endSpriteCellID = 0, this.spriteCellWidth = 0, this.spriteCellHeight = 0, this.spriteCellLoop = !0, this.spriteRandomStartCell = !1, this.translationPivot = new cs.m(0, 0), this._animationSheetEnabled = !1, this.beginAnimationOnStart = !1, this.beginAnimationFrom = 0, this.beginAnimationTo = 60, this.beginAnimationLoop = !1, this.worldOffset = new cs.o(0, 0, 0), this._useLogarithmicDepth = !1, this.gravity = cs.o.Zero(), this._colorGradients = null, this._sizeGradients = null, this._lifeTimeGradients = null, this._angularSpeedGradients = null, this._velocityGradients = null, this._limitVelocityGradients = null, this._dragGradients = null, this._emitRateGradients = null, this._startSizeGradients = null, this._rampGradients = null, this._colorRemapGradients = null, this._alphaRemapGradients = null, this.startDelay = 0, this.limitVelocityDamping = .4, this.color1 = new Zs.e(1, 1, 1, 1), this.color2 = new Zs.e(1, 1, 1, 1), this.colorDead = new Zs.e(0, 0, 0, 1), this.textureMask = new Zs.e(1, 1, 1, 1), this._isSubEmitter = !1, this._billboardMode = 7, this._isBillboardBased = !0, this._imageProcessingConfigurationDefines = new os.e, this.id = ss, this.name = ss
       }
-      createPointEmitter(NN, nN) {
-        const eN = function(NN, nN) {
-          const eN = new BN;
-          return eN.direction1 = NN, eN.direction2 = nN, eN
-        }(NN, nN);
-        return this.particleEmitterType = eN, eN
+      createPointEmitter(ss, ws) {
+        const Gs = function(ss, ws) {
+          const Gs = new qs;
+          return Gs.direction1 = ss, Gs.direction2 = ws, Gs
+        }(ss, ws);
+        return this.particleEmitterType = Gs, Gs
       }
       createHemisphericEmitter() {
-        const NN = function() {
-          return new jN(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1)
+        const ss = function() {
+          return new ks(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1)
         }(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1);
-        return this.particleEmitterType = NN, NN
+        return this.particleEmitterType = ss, ss
       }
       createSphereEmitter() {
-        const NN = function() {
-          return new TN(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1)
+        const ss = function() {
+          return new Qs(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1)
         }(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1);
-        return this.particleEmitterType = NN, NN
+        return this.particleEmitterType = ss, ss
       }
       createDirectedSphereEmitter() {
-        const NN = function() {
-          let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-            nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new VN.q(0, 1, 0),
-            eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new VN.q(0, 1, 0);
-          return new hN(NN, nN, eN)
-        }(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new VN.q(0, 1, 0), arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new VN.q(0, 1, 0));
-        return this.particleEmitterType = NN, NN
+        const ss = function() {
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+            ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new cs.o(0, 1, 0),
+            Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new cs.o(0, 1, 0);
+          return new Ms(ss, ws, Gs)
+        }(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new cs.o(0, 1, 0), arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new cs.o(0, 1, 0));
+        return this.particleEmitterType = ss, ss
       }
       createCylinderEmitter() {
-        const NN = function() {
-          let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-            nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-            eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
-            tN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-          return new RN.e(NN, nN, eN, tN)
+        const ss = function() {
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+            ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+            Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
+            us = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+          return new ls.i(ss, ws, Gs, us)
         }(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0);
-        return this.particleEmitterType = NN, NN
+        return this.particleEmitterType = ss, ss
       }
       createDirectedCylinderEmitter() {
-        const NN = function() {
-          let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-            nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-            eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
-            tN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new VN.q(0, 1, 0),
-            ON = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : new VN.q(0, 1, 0);
-          return new RN.b(NN, nN, eN, tN, ON)
-        }(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new VN.q(0, 1, 0), arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : new VN.q(0, 1, 0));
-        return this.particleEmitterType = NN, NN
+        const ss = function() {
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+            ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+            Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
+            us = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new cs.o(0, 1, 0),
+            ns = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : new cs.o(0, 1, 0);
+          return new ls.e(ss, ws, Gs, us, ns)
+        }(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new cs.o(0, 1, 0), arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : new cs.o(0, 1, 0));
+        return this.particleEmitterType = ss, ss
       }
       createConeEmitter() {
-        const NN = function() {
-          let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-            nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.PI / 4;
-          return new XN(NN, nN)
+        const ss = function() {
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+            ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.PI / 4;
+          return new Cs(ss, ws)
         }(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.PI / 4);
-        return this.particleEmitterType = NN, NN
+        return this.particleEmitterType = ss, ss
       }
       createDirectedConeEmitter() {
-        const NN = function() {
-          let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-            nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.PI / 4,
-            eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new VN.q(0, 1, 0),
-            tN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new VN.q(0, 1, 0);
-          return new YN(NN, nN, eN, tN)
-        }(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.PI / 4, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new VN.q(0, 1, 0), arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new VN.q(0, 1, 0));
-        return this.particleEmitterType = NN, NN
+        const ss = function() {
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+            ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.PI / 4,
+            Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new cs.o(0, 1, 0),
+            us = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new cs.o(0, 1, 0);
+          return new ms(ss, ws, Gs, us)
+        }(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.PI / 4, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new cs.o(0, 1, 0), arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new cs.o(0, 1, 0));
+        return this.particleEmitterType = ss, ss
       }
-      createBoxEmitter(NN, nN, eN, tN) {
-        const ON = new rN.c;
-        return this.particleEmitterType = ON, this.direction1 = NN, this.direction2 = nN, this.minEmitBox = eN, this.maxEmitBox = tN, ON
+      createBoxEmitter(ss, ws, Gs, us) {
+        const ns = new Us.b;
+        return this.particleEmitterType = ns, this.direction1 = ss, this.direction2 = ws, this.minEmitBox = Gs, this.maxEmitBox = us, ns
       }
       createMeshEmitter() {
-        const NN = function() {
-          return new gN(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null)
+        const ss = function() {
+          return new gs(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null)
         }(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null);
-        return this.particleEmitterType = NN, NN
+        return this.particleEmitterType = ss, ss
       }
     }
-    JN.BLENDMODE_ONEONE = 0, JN.BLENDMODE_STANDARD = 1, JN.BLENDMODE_ADD = 2, JN.BLENDMODE_MULTIPLY = 3, JN.BLENDMODE_MULTIPLYADD = 4, JN.BLENDMODE_SUBTRACT = -1;
-    class iN {
+    rs.BLENDMODE_ONEONE = 0, rs.BLENDMODE_STANDARD = 1, rs.BLENDMODE_ADD = 2, rs.BLENDMODE_MULTIPLY = 3, rs.BLENDMODE_MULTIPLYADD = 4, rs.BLENDMODE_SUBTRACT = -1;
+    class Ds {
       constructor() {
-        this.attachedSubEmitters = null, this.currentColor1 = new fN.f(0, 0, 0, 0), this.currentColor2 = new fN.f(0, 0, 0, 0), this.currentSize1 = 0, this.currentSize2 = 0, this.currentAngularSpeed1 = 0, this.currentAngularSpeed2 = 0, this.currentVelocity1 = 0, this.currentVelocity2 = 0, this.scaledDirection = VN.q.Zero(), this.currentLimitVelocity1 = 0, this.currentLimitVelocity2 = 0, this.currentDrag1 = 0, this.currentDrag2 = 0
+        this.attachedSubEmitters = null, this.currentColor1 = new Zs.e(0, 0, 0, 0), this.currentColor2 = new Zs.e(0, 0, 0, 0), this.currentSize1 = 0, this.currentSize2 = 0, this.currentAngularSpeed1 = 0, this.currentAngularSpeed2 = 0, this.currentVelocity1 = 0, this.currentVelocity2 = 0, this.scaledDirection = cs.o.Zero(), this.currentLimitVelocity1 = 0, this.currentLimitVelocity2 = 0, this.currentDrag1 = 0, this.currentDrag2 = 0
       }
       reset() {
         this.currentColorGradient = null, this.currentSizeGradient = null, this.currentAngularSpeedGradient = null, this.currentVelocityGradient = null, this.currentLimitVelocityGradient = null, this.currentDragGradient = null, this.randomCellOffset = void 0, this.randomNoiseCoordinates1 = null, this.randomNoiseCoordinates2 = null
       }
     }
-    class wN {
-      constructor(NN) {
-        this.particleSystem = NN, this.position = VN.q.Zero(), this.direction = VN.q.Zero(), this.color = new fN.f(0, 0, 0, 0), this.colorStep = new fN.f(0, 0, 0, 0), this.initialColor = new fN.f(0, 0, 0, 0), this.colorDead = new fN.f(0, 0, 0, 0), this.lifeTime = 1, this.age = 0, this.size = 0, this.scale = new VN.p(1, 1), this.angle = 0, this.angularSpeed = 0, this.cellIndex = 0, this.metadata = null, this._properties = new iN, this.id = wN._Count++, this.particleSystem.isAnimationSheetEnabled && this._updateCellInfoFromSystem()
+    class ys {
+      constructor(ss) {
+        this.particleSystem = ss, this.position = cs.o.Zero(), this.direction = cs.o.Zero(), this.color = new Zs.e(0, 0, 0, 0), this.colorStep = new Zs.e(0, 0, 0, 0), this.initialColor = new Zs.e(0, 0, 0, 0), this.colorDead = new Zs.e(0, 0, 0, 0), this.lifeTime = 1, this.age = 0, this.size = 0, this.scale = new cs.m(1, 1), this.angle = 0, this.angularSpeed = 0, this.cellIndex = 0, this.metadata = null, this._properties = new Ds, this.id = ys._Count++, this.particleSystem.isAnimationSheetEnabled && this._updateCellInfoFromSystem()
       }
       _updateCellInfoFromSystem() {
         this.cellIndex = this.particleSystem.startSpriteCellID
       }
       updateCellIndex() {
-        let NN = this.age,
-          nN = this.particleSystem.spriteCellChangeSpeed;
-        this.particleSystem.spriteRandomStartCell && (void 0 === this._properties.randomCellOffset && (this._properties.randomCellOffset = Math.random() * this.lifeTime), 0 === nN ? (nN = 1, NN = this._properties.randomCellOffset) : NN += this._properties.randomCellOffset);
-        const eN = this._properties.initialEndSpriteCellId - this._properties.initialStartSpriteCellId + 1;
-        let tN;
-        tN = this._properties.initialSpriteCellLoop ? (0, LN.Clamp)(NN * nN % this.lifeTime / this.lifeTime) : (0, LN.Clamp)(NN * nN / this.lifeTime), this.cellIndex = this._properties.initialStartSpriteCellId + tN * eN | 0
+        let ss = this.age,
+          ws = this.particleSystem.spriteCellChangeSpeed;
+        this.particleSystem.spriteRandomStartCell && (void 0 === this._properties.randomCellOffset && (this._properties.randomCellOffset = Math.random() * this.lifeTime), 0 === ws ? (ws = 1, ss = this._properties.randomCellOffset) : ss += this._properties.randomCellOffset);
+        const Gs = this._properties.initialEndSpriteCellId - this._properties.initialStartSpriteCellId + 1;
+        let us;
+        us = this._properties.initialSpriteCellLoop ? (0, xs.Clamp)(ss * ws % this.lifeTime / this.lifeTime) : (0, xs.Clamp)(ss * ws / this.lifeTime), this.cellIndex = this._properties.initialStartSpriteCellId + us * Gs | 0
       }
-      _inheritParticleInfoToSubEmitter(NN) {
-        if (NN.particleSystem.emitter.position) {
-          const nN = NN.particleSystem.emitter;
-          if (nN.position.bS(this.position), NN.inheritDirection) {
-            const NN = VN.m.AB[0];
-            this.direction.normalizeToRef(NN), nN.setDirection(NN, 0, Math.PI / 2)
+      _inheritParticleInfoToSubEmitter(ss) {
+        if (ss.particleSystem.emitter.position) {
+          const ws = ss.particleSystem.emitter;
+          if (ws.position.iW(this.position), ss.inheritDirection) {
+            const ss = cs.l.AP[0];
+            this.direction.normalizeToRef(ss), ws.setDirection(ss, 0, Math.PI / 2)
           }
         } else {
-          NN.particleSystem.emitter.bS(this.position)
+          ss.particleSystem.emitter.iW(this.position)
         }
-        this.direction.scaleToRef(NN.inheritedVelocityAmount / 2, VN.m.AB[0]), NN.particleSystem._inheritedVelocityOffset.bS(VN.m.AB[0])
+        this.direction.scaleToRef(ss.inheritedVelocityAmount / 2, cs.l.AP[0]), ss.particleSystem._inheritedVelocityOffset.iW(cs.l.AP[0])
       }
       _inheritParticleInfoToSubEmitters() {
         if (this._properties.attachedSubEmitters && this._properties.attachedSubEmitters.length > 0)
-          for (const NN of this._properties.attachedSubEmitters) this._inheritParticleInfoToSubEmitter(NN)
+          for (const ss of this._properties.attachedSubEmitters) this._inheritParticleInfoToSubEmitter(ss)
       }
       _reset() {
-        this._properties.onReset && this._properties.onReset(), this.age = 0, this.id = wN._Count++, this._properties.reset(), this.metadata = null, this.cellIndex = this.particleSystem.startSpriteCellID
+        this._properties.onReset && this._properties.onReset(), this.age = 0, this.id = ys._Count++, this._properties.reset(), this.metadata = null, this.cellIndex = this.particleSystem.startSpriteCellID
       }
-      copyTo(NN) {
-        NN.position.bS(this.position), this._properties.initialDirection ? NN._properties.initialDirection ? NN._properties.initialDirection.bS(this._properties.initialDirection) : NN._properties.initialDirection = this._properties.initialDirection.clone() : NN._properties.initialDirection = null, NN.direction.bS(this.direction), this._properties.localPosition && (NN._properties.localPosition ? NN._properties.localPosition.bS(this._properties.localPosition) : NN._properties.localPosition = this._properties.localPosition.clone()), NN.color.bS(this.color), NN.colorStep.bS(this.colorStep), NN.initialColor.bS(this.initialColor), NN.colorDead.bS(this.colorDead), NN.lifeTime = this.lifeTime, NN.age = this.age, NN._properties.randomCellOffset = this._properties.randomCellOffset, NN.size = this.size, NN.scale.bS(this.scale), NN.angle = this.angle, NN.angularSpeed = this.angularSpeed, NN.particleSystem = this.particleSystem, NN.cellIndex = this.cellIndex, NN.id = this.id, NN._properties.attachedSubEmitters = this._properties.attachedSubEmitters, this._properties.currentColorGradient && (NN._properties.currentColorGradient = this._properties.currentColorGradient, NN._properties.currentColor1.bS(this._properties.currentColor1), NN._properties.currentColor2.bS(this._properties.currentColor2)), this._properties.currentSizeGradient && (NN._properties.currentSizeGradient = this._properties.currentSizeGradient, NN._properties.currentSize1 = this._properties.currentSize1, NN._properties.currentSize2 = this._properties.currentSize2), this._properties.currentAngularSpeedGradient && (NN._properties.currentAngularSpeedGradient = this._properties.currentAngularSpeedGradient, NN._properties.currentAngularSpeed1 = this._properties.currentAngularSpeed1, NN._properties.currentAngularSpeed2 = this._properties.currentAngularSpeed2), this._properties.currentVelocityGradient && (NN._properties.currentVelocityGradient = this._properties.currentVelocityGradient, NN._properties.currentVelocity1 = this._properties.currentVelocity1, NN._properties.currentVelocity2 = this._properties.currentVelocity2), this._properties.currentLimitVelocityGradient && (NN._properties.currentLimitVelocityGradient = this._properties.currentLimitVelocityGradient, NN._properties.currentLimitVelocity1 = this._properties.currentLimitVelocity1, NN._properties.currentLimitVelocity2 = this._properties.currentLimitVelocity2), this._properties.currentDragGradient && (NN._properties.currentDragGradient = this._properties.currentDragGradient, NN._properties.currentDrag1 = this._properties.currentDrag1, NN._properties.currentDrag2 = this._properties.currentDrag2), this.particleSystem.isAnimationSheetEnabled && (NN._properties.initialStartSpriteCellId = this._properties.initialStartSpriteCellId, NN._properties.initialEndSpriteCellId = this._properties.initialEndSpriteCellId, NN._properties.initialSpriteCellLoop = this._properties.initialSpriteCellLoop), this.particleSystem.useRampGradients && (NN.remapData && this.remapData ? NN.remapData.bS(this.remapData) : NN.remapData = new VN.s(0, 0, 0, 0)), this._properties.randomNoiseCoordinates1 && this._properties.randomNoiseCoordinates2 && (NN._properties.randomNoiseCoordinates1 && NN._properties.randomNoiseCoordinates2 ? (NN._properties.randomNoiseCoordinates1.bS(this._properties.randomNoiseCoordinates1), NN._properties.randomNoiseCoordinates2.bS(this._properties.randomNoiseCoordinates2)) : (NN._properties.randomNoiseCoordinates1 = this._properties.randomNoiseCoordinates1.clone(), NN._properties.randomNoiseCoordinates2 = this._properties.randomNoiseCoordinates2.clone())), NN.metadata = this.metadata
+      copyTo(ss) {
+        ss.position.iW(this.position), this._properties.initialDirection ? ss._properties.initialDirection ? ss._properties.initialDirection.iW(this._properties.initialDirection) : ss._properties.initialDirection = this._properties.initialDirection.clone() : ss._properties.initialDirection = null, ss.direction.iW(this.direction), this._properties.localPosition && (ss._properties.localPosition ? ss._properties.localPosition.iW(this._properties.localPosition) : ss._properties.localPosition = this._properties.localPosition.clone()), ss.color.iW(this.color), ss.colorStep.iW(this.colorStep), ss.initialColor.iW(this.initialColor), ss.colorDead.iW(this.colorDead), ss.lifeTime = this.lifeTime, ss.age = this.age, ss._properties.randomCellOffset = this._properties.randomCellOffset, ss.size = this.size, ss.scale.iW(this.scale), ss.angle = this.angle, ss.angularSpeed = this.angularSpeed, ss.particleSystem = this.particleSystem, ss.cellIndex = this.cellIndex, ss.id = this.id, ss._properties.attachedSubEmitters = this._properties.attachedSubEmitters, this._properties.currentColorGradient && (ss._properties.currentColorGradient = this._properties.currentColorGradient, ss._properties.currentColor1.iW(this._properties.currentColor1), ss._properties.currentColor2.iW(this._properties.currentColor2)), this._properties.currentSizeGradient && (ss._properties.currentSizeGradient = this._properties.currentSizeGradient, ss._properties.currentSize1 = this._properties.currentSize1, ss._properties.currentSize2 = this._properties.currentSize2), this._properties.currentAngularSpeedGradient && (ss._properties.currentAngularSpeedGradient = this._properties.currentAngularSpeedGradient, ss._properties.currentAngularSpeed1 = this._properties.currentAngularSpeed1, ss._properties.currentAngularSpeed2 = this._properties.currentAngularSpeed2), this._properties.currentVelocityGradient && (ss._properties.currentVelocityGradient = this._properties.currentVelocityGradient, ss._properties.currentVelocity1 = this._properties.currentVelocity1, ss._properties.currentVelocity2 = this._properties.currentVelocity2), this._properties.currentLimitVelocityGradient && (ss._properties.currentLimitVelocityGradient = this._properties.currentLimitVelocityGradient, ss._properties.currentLimitVelocity1 = this._properties.currentLimitVelocity1, ss._properties.currentLimitVelocity2 = this._properties.currentLimitVelocity2), this._properties.currentDragGradient && (ss._properties.currentDragGradient = this._properties.currentDragGradient, ss._properties.currentDrag1 = this._properties.currentDrag1, ss._properties.currentDrag2 = this._properties.currentDrag2), this.particleSystem.isAnimationSheetEnabled && (ss._properties.initialStartSpriteCellId = this._properties.initialStartSpriteCellId, ss._properties.initialEndSpriteCellId = this._properties.initialEndSpriteCellId, ss._properties.initialSpriteCellLoop = this._properties.initialSpriteCellLoop), this.particleSystem.useRampGradients && (ss.remapData && this.remapData ? ss.remapData.iW(this.remapData) : ss.remapData = new cs.s(0, 0, 0, 0)), this._properties.randomNoiseCoordinates1 && this._properties.randomNoiseCoordinates2 && (ss._properties.randomNoiseCoordinates1 && ss._properties.randomNoiseCoordinates2 ? (ss._properties.randomNoiseCoordinates1.iW(this._properties.randomNoiseCoordinates1), ss._properties.randomNoiseCoordinates2.iW(this._properties.randomNoiseCoordinates2)) : (ss._properties.randomNoiseCoordinates1 = this._properties.randomNoiseCoordinates1.clone(), ss._properties.randomNoiseCoordinates2 = this._properties.randomNoiseCoordinates2.clone())), ss.metadata = this.metadata
       }
     }
-    wN._Count = 0;
-    var ZN = eN(45819);
-    class bN {
+    ys._Count = 0;
+    var Fs = Gs(45536);
+    class zs {
       get currentFrame() {
         return this._currentFrame
       }
@@ -1785,247 +1785,247 @@ export const modules = {
       get isAdditive() {
         return this._host && this._host.isAdditive
       }
-      constructor(NN, nN, eN, tN) {
-        if (this._events = new Array, this._currentFrame = 0, this._originalValue = new Array, this._originalBlendValue = null, this._offsetsCache = {}, this._highLimitsCache = {}, this._stopped = !1, this._blendingFactor = 0, this._currentValue = null, this._currentActiveTarget = null, this._directTarget = null, this._targetPath = "", this._weight = 1, this._absoluteFrameOffset = 0, this._previousElapsedTime = 0, this._yoyoDirection = 1, this._previousAbsoluteFrame = 0, this._playbackFrom = 0, this._playbackTo = 0, this._playbackFrames = 0, this._playbackProgress = 0, this._playbackSyncRoot = null, this._playbackJumped = !1, this._playbackSyncMasterPlayed = 0, this._playbackSyncMasterFrame = 0, this._targetIsArray = !1, this._coreRuntimeAnimation = null, this._animation = nN, this.Ur = NN, this._scene = eN, this._host = tN, this._activeTargets = [], nN._runtimeAnimations.push(this), this._animationState = {
+      constructor(ss, ws, Gs, us) {
+        if (this._events = new Array, this._currentFrame = 0, this._originalValue = new Array, this._originalBlendValue = null, this._offsetsCache = {}, this._highLimitsCache = {}, this._stopped = !1, this._blendingFactor = 0, this._currentValue = null, this._currentActiveTarget = null, this._directTarget = null, this._targetPath = "", this._weight = 1, this._absoluteFrameOffset = 0, this._previousElapsedTime = 0, this._yoyoDirection = 1, this._previousAbsoluteFrame = 0, this._playbackFrom = 0, this._playbackTo = 0, this._playbackFrames = 0, this._playbackProgress = 0, this._playbackSyncRoot = null, this._playbackJumped = !1, this._playbackSyncMasterPlayed = 0, this._playbackSyncMasterFrame = 0, this._targetIsArray = !1, this._coreRuntimeAnimation = null, this._animation = ws, this.Yo = ss, this._scene = Gs, this._host = us, this._activeTargets = [], ws._runtimeAnimations.push(this), this._animationState = {
             key: 0,
             repeatCount: 0,
-            nt: this._getCorrectLoopMode()
-          }, this._animation.dataType === ZN.c.ANIMATIONTYPE_MATRIX && (this._animationState.workValue = VN.d.Zero()), this._keys = this._animation.getKeys(), this._minFrame = this._keys[0].frame, this._maxFrame = this._keys[this._keys.length - 1].frame, 0 !== this._minFrame) {
-          const NN = {
+            su: this._getCorrectLoopMode()
+          }, this._animation.dataType === Fs.d.ANIMATIONTYPE_MATRIX && (this._animationState.workValue = cs.d.Zero()), this._keys = this._animation.getKeys(), this._minFrame = this._keys[0].frame, this._maxFrame = this._keys[this._keys.length - 1].frame, 0 !== this._minFrame) {
+          const ss = {
             frame: 0,
             value: this._keys[0].value
           };
-          this._keys.splice(0, 0, NN)
+          this._keys.splice(0, 0, ss)
         }
-        if (this.Ur instanceof Array) {
-          let NN = 0;
-          for (const nN of this.Ur) this._preparePath(nN, NN), this._getOriginalValues(NN), NN++;
+        if (this.Yo instanceof Array) {
+          let ss = 0;
+          for (const ws of this.Yo) this._preparePath(ws, ss), this._getOriginalValues(ss), ss++;
           this._targetIsArray = !0
-        } else this._preparePath(this.Ur), this._getOriginalValues(), this._targetIsArray = !1, this._directTarget = this._activeTargets[0];
-        const ON = nN.getEvents();
-        if (ON && ON.length > 0)
-          for (const VN of ON) this._events.push(VN._clone());
-        this._enableBlending = NN && NN.animationPropertiesOverride ? NN.animationPropertiesOverride.enableBlending : this._animation.enableBlending
+        } else this._preparePath(this.Yo), this._getOriginalValues(), this._targetIsArray = !1, this._directTarget = this._activeTargets[0];
+        const ns = ws.getEvents();
+        if (ns && ns.length > 0)
+          for (const cs of ns) this._events.push(cs._clone());
+        this._enableBlending = ss && ss.animationPropertiesOverride ? ss.animationPropertiesOverride.enableBlending : this._animation.enableBlending
       }
-      _preparePath(NN) {
-        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const eN = this._animation.targetPropertyPath;
-        if (eN.length > 1) {
-          let tN = NN;
-          for (let NN = 0; NN < eN.length - 1; NN++) {
-            const nN = eN[NN];
-            if (tN = tN[nN], void 0 === tN) throw new Error(`Invalid property (${nN}) in property path (${eN.join(".")})`)
+      _preparePath(ss) {
+        let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const Gs = this._animation.targetPropertyPath;
+        if (Gs.length > 1) {
+          let us = ss;
+          for (let ss = 0; ss < Gs.length - 1; ss++) {
+            const ws = Gs[ss];
+            if (us = us[ws], void 0 === us) throw new Error(`Invalid property (${ws}) in property path (${Gs.join(".")})`)
           }
-          this._targetPath = eN[eN.length - 1], this._activeTargets[nN] = tN
-        } else this._targetPath = eN[0], this._activeTargets[nN] = NN;
-        if (void 0 === this._activeTargets[nN][this._targetPath]) throw new Error(`Invalid property (${this._targetPath}) in property path (${eN.join(".")})`)
+          this._targetPath = Gs[Gs.length - 1], this._activeTargets[ws] = us
+        } else this._targetPath = Gs[0], this._activeTargets[ws] = ss;
+        if (void 0 === this._activeTargets[ws][this._targetPath]) throw new Error(`Invalid property (${this._targetPath}) in property path (${Gs.join(".")})`)
       }
       get animation() {
         return this._animation
       }
       reset() {
         if (arguments.length > 0 && void 0 !== arguments[0] && arguments[0])
-          if (this.Ur instanceof Array) {
-            let NN = 0;
-            for (const nN of this.Ur) void 0 !== this._originalValue[NN] && this._setValue(nN, this._activeTargets[NN], this._originalValue[NN], -1, NN), NN++
-          } else void 0 !== this._originalValue[0] && this._setValue(this.Ur, this._directTarget, this._originalValue[0], -1, 0);
+          if (this.Yo instanceof Array) {
+            let ss = 0;
+            for (const ws of this.Yo) void 0 !== this._originalValue[ss] && this._setValue(ws, this._activeTargets[ss], this._originalValue[ss], -1, ss), ss++
+          } else void 0 !== this._originalValue[0] && this._setValue(this.Yo, this._directTarget, this._originalValue[0], -1, 0);
         this._offsetsCache = {}, this._highLimitsCache = {}, this._currentFrame = 0, this._blendingFactor = 0;
-        for (let NN = 0; NN < this._events.length; NN++) this._events[NN].isDone = !1
+        for (let ss = 0; ss < this._events.length; ss++) this._events[ss].isDone = !1
       }
       isStopped() {
         return this._stopped
       }
       dispose() {
-        const NN = this._animation.runtimeAnimations.indexOf(this);
-        NN > -1 && this._animation.runtimeAnimations.splice(NN, 1)
+        const ss = this._animation.runtimeAnimations.indexOf(this);
+        ss > -1 && this._animation.runtimeAnimations.splice(ss, 1)
       }
-      setValue(NN, nN) {
+      setValue(ss, ws) {
         if (this._targetIsArray)
-          for (let eN = 0; eN < this.Ur.length; eN++) {
-            const tN = this.Ur[eN];
-            this._setValue(tN, this._activeTargets[eN], NN, nN, eN)
-          } else this._setValue(this.Ur, this._directTarget, NN, nN, 0)
+          for (let Gs = 0; Gs < this.Yo.length; Gs++) {
+            const us = this.Yo[Gs];
+            this._setValue(us, this._activeTargets[Gs], ss, ws, Gs)
+          } else this._setValue(this.Yo, this._directTarget, ss, ws, 0)
       }
       _getOriginalValues() {
-        let NN, nN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        const eN = this._activeTargets[nN];
-        if (ZN.c.InheritOriginalValueFromActiveAnimations) {
-          const NN = this._scene._activeAnimatables;
-          for (let tN = 0; tN < NN.length; tN++) {
-            const ON = NN[tN]._runtimeAnimations;
-            for (let NN = 0; NN < ON.length; NN++) {
-              const tN = ON[NN];
-              if (tN !== this && tN._targetPath === this._targetPath)
-                for (let NN = 0; NN < tN._activeTargets.length; NN++)
-                  if (tN._activeTargets[NN] === eN && void 0 !== tN._originalValue[NN]) return void(tN._originalValue[NN] && tN._originalValue[NN].clone ? this._originalValue[nN] = tN._originalValue[NN].clone() : this._originalValue[nN] = tN._originalValue[NN])
+        let ss, ws = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        const Gs = this._activeTargets[ws];
+        if (Fs.d.InheritOriginalValueFromActiveAnimations) {
+          const ss = this._scene._activeAnimatables;
+          for (let us = 0; us < ss.length; us++) {
+            const ns = ss[us]._runtimeAnimations;
+            for (let ss = 0; ss < ns.length; ss++) {
+              const us = ns[ss];
+              if (us !== this && us._targetPath === this._targetPath)
+                for (let ss = 0; ss < us._activeTargets.length; ss++)
+                  if (us._activeTargets[ss] === Gs && void 0 !== us._originalValue[ss]) return void(us._originalValue[ss] && us._originalValue[ss].clone ? this._originalValue[ws] = us._originalValue[ss].clone() : this._originalValue[ws] = us._originalValue[ss])
             }
           }
         }
-        NN = eN.getLocalMatrix && "_matrix" === this._targetPath ? eN.getLocalMatrix() : eN[this._targetPath], NN && NN.clone ? this._originalValue[nN] = NN.clone() : this._originalValue[nN] = NN
+        ss = Gs.getLocalMatrix && "_matrix" === this._targetPath ? Gs.getLocalMatrix() : Gs[this._targetPath], ss && ss.clone ? this._originalValue[ws] = ss.clone() : this._originalValue[ws] = ss
       }
-      _registerTargetForLateAnimationBinding(NN, nN) {
-        const eN = NN.target;
-        this._scene._registeredForLateAnimationBindings.pushNoDuplicate(eN), eN._lateAnimationHolders || (eN._lateAnimationHolders = {}), eN._lateAnimationHolders[NN.targetPath] || (eN._lateAnimationHolders[NN.targetPath] = {
+      _registerTargetForLateAnimationBinding(ss, ws) {
+        const Gs = ss.target;
+        this._scene._registeredForLateAnimationBindings.pushNoDuplicate(Gs), Gs._lateAnimationHolders || (Gs._lateAnimationHolders = {}), Gs._lateAnimationHolders[ss.targetPath] || (Gs._lateAnimationHolders[ss.targetPath] = {
           totalWeight: 0,
           totalAdditiveWeight: 0,
           animations: [],
           additiveAnimations: [],
-          originalValue: nN
-        }), NN.isAdditive ? (eN._lateAnimationHolders[NN.targetPath].additiveAnimations.push(NN), eN._lateAnimationHolders[NN.targetPath].totalAdditiveWeight += NN.weight) : (eN._lateAnimationHolders[NN.targetPath].animations.push(NN), eN._lateAnimationHolders[NN.targetPath].totalWeight += NN.weight)
+          originalValue: ws
+        }), ss.isAdditive ? (Gs._lateAnimationHolders[ss.targetPath].additiveAnimations.push(ss), Gs._lateAnimationHolders[ss.targetPath].totalAdditiveWeight += ss.weight) : (Gs._lateAnimationHolders[ss.targetPath].animations.push(ss), Gs._lateAnimationHolders[ss.targetPath].totalWeight += ss.weight)
       }
-      _setValue(NN, nN, eN, tN, ON) {
-        const uN = this._scene._animationWrites,
-          KN = this._scene._animationWriteCount++;
-        let HN = uN[KN];
-        if (HN || (HN = uN[KN] = {
+      _setValue(ss, ws, Gs, us, ns) {
+        const Es = this._scene._animationWrites,
+          Ks = this._scene._animationWriteCount++;
+        let bs = Es[Ks];
+        if (bs || (bs = Es[Ks] = {
             runtimeAnimation: this,
-            target: NN,
-            weight: tN,
+            target: ss,
+            weight: us,
             additive: !1,
             blendingFactor: 1,
-            yT: !1
-          }), HN.runtimeAnimation = this, HN.target = NN, HN.weight = tN, HN.additive = this.isAdditive, HN.yT = !1, this._currentActiveTarget = nN, this._weight = tN, this._enableBlending && this._blendingFactor <= 1) {
+            Lq: !1
+          }), bs.runtimeAnimation = this, bs.target = ss, bs.weight = us, bs.additive = this.isAdditive, bs.Lq = !1, this._currentActiveTarget = ws, this._weight = us, this._enableBlending && this._blendingFactor <= 1) {
           if (!this._originalBlendValue) {
-            const NN = nN[this._targetPath];
-            NN.clone ? this._originalBlendValue = NN.clone() : this._originalBlendValue = NN
+            const ss = ws[this._targetPath];
+            ss.clone ? this._originalBlendValue = ss.clone() : this._originalBlendValue = ss
           }
-          this._originalBlendValue.m ? ZN.c.AllowMatrixDecomposeForInterpolation ? this._currentValue ? VN.d.DecomposeLerpToRef(this._originalBlendValue, eN, this._blendingFactor, this._currentValue) : this._currentValue = VN.d.DecomposeLerp(this._originalBlendValue, eN, this._blendingFactor) : this._currentValue ? VN.d.LerpToRef(this._originalBlendValue, eN, this._blendingFactor, this._currentValue) : this._currentValue = VN.d.Lerp(this._originalBlendValue, eN, this._blendingFactor) : this._currentValue = ZN.c._UniversalLerp(this._originalBlendValue, eN, this._blendingFactor);
-          const tN = NN && NN.animationPropertiesOverride ? NN.animationPropertiesOverride.blendingSpeed : this._animation.blendingSpeed;
-          HN.blendingFactor = this._blendingFactor, this._blendingFactor += tN
-        } else HN.blendingFactor = 1, this._currentValue ? this._currentValue.bS ? this._currentValue.bS(eN) : this._currentValue = eN : this._currentValue = eN?.clone ? eN.clone() : eN; - 1 !== tN ? this._registerTargetForLateAnimationBinding(this, this._originalValue[ON]) : this._animationState.nt === ZN.c.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT ? this._currentValue.addToRef ? this._currentValue.addToRef(this._originalValue[ON], nN[this._targetPath]) : nN[this._targetPath] = this._originalValue[ON] + this._currentValue : nN[this._targetPath] = this._currentValue, NN.FVN && NN.FVN(this._animation.targetProperty)
+          this._originalBlendValue.m ? Fs.d.AllowMatrixDecomposeForInterpolation ? this._currentValue ? cs.d.DecomposeLerpToRef(this._originalBlendValue, Gs, this._blendingFactor, this._currentValue) : this._currentValue = cs.d.DecomposeLerp(this._originalBlendValue, Gs, this._blendingFactor) : this._currentValue ? cs.d.LerpToRef(this._originalBlendValue, Gs, this._blendingFactor, this._currentValue) : this._currentValue = cs.d.Lerp(this._originalBlendValue, Gs, this._blendingFactor) : this._currentValue = Fs.d._UniversalLerp(this._originalBlendValue, Gs, this._blendingFactor);
+          const us = ss && ss.animationPropertiesOverride ? ss.animationPropertiesOverride.blendingSpeed : this._animation.blendingSpeed;
+          bs.blendingFactor = this._blendingFactor, this._blendingFactor += us
+        } else bs.blendingFactor = 1, this._currentValue ? this._currentValue.iW ? this._currentValue.iW(Gs) : this._currentValue = Gs : this._currentValue = Gs?.clone ? Gs.clone() : Gs; - 1 !== us ? this._registerTargetForLateAnimationBinding(this, this._originalValue[ns]) : this._animationState.su === Fs.d.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT ? this._currentValue.addToRef ? this._currentValue.addToRef(this._originalValue[ns], ws[this._targetPath]) : ws[this._targetPath] = this._originalValue[ns] + this._currentValue : ws[this._targetPath] = this._currentValue, ss.hcs && ss.hcs(this._animation.targetProperty)
       }
       _getCorrectLoopMode() {
-        if (this.Ur && this.Ur.animationPropertiesOverride) {
-          return "MorphTarget" === this.Ur.getClassName?.() && null == this.Ur._animationPropertiesOverride ? this._animation.nt : this.Ur.animationPropertiesOverride.nt
+        if (this.Yo && this.Yo.animationPropertiesOverride) {
+          return "MorphTarget" === this.Yo.getClassName?.() && null == this.Yo._animationPropertiesOverride ? this._animation.su : this.Yo.animationPropertiesOverride.su
         }
-        return this._animation.nt
+        return this._animation.su
       }
-      goToFrame(NN) {
-        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
-        const eN = this._animation.getKeys();
-        NN < eN[0].frame ? NN = eN[0].frame : NN > eN[eN.length - 1].frame && (NN = eN[eN.length - 1].frame);
-        const tN = this._events;
-        if (tN.length)
-          for (let VN = 0; VN < tN.length; VN++) tN[VN].onlyOnce || (tN[VN].isDone = tN[VN].frame < NN);
-        this._currentFrame = NN;
-        const ON = this._animation._interpolate(NN, this._animationState);
-        this.setValue(ON, nN)
+      goToFrame(ss) {
+        let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
+        const Gs = this._animation.getKeys();
+        ss < Gs[0].frame ? ss = Gs[0].frame : ss > Gs[Gs.length - 1].frame && (ss = Gs[Gs.length - 1].frame);
+        const us = this._events;
+        if (us.length)
+          for (let cs = 0; cs < us.length; cs++) us[cs].onlyOnce || (us[cs].isDone = us[cs].frame < ss);
+        this._currentFrame = ss;
+        const ns = this._animation._interpolate(ss, this._animationState);
+        this.setValue(ns, ws)
       }
-      _prepareForSpeedRatioChange(NN) {
-        const nN = this._previousElapsedTime * (this._animation.framePerSecond * NN) / 1e3;
-        this._absoluteFrameOffset = this._previousAbsoluteFrame - nN
+      _prepareForSpeedRatioChange(ss) {
+        const ws = this._previousElapsedTime * (this._animation.framePerSecond * ss) / 1e3;
+        this._absoluteFrameOffset = this._previousAbsoluteFrame - ws
       }
-      animate(NN, nN, eN, tN, ON) {
-        let VN = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : -1;
-        const uN = this._animation,
-          KN = uN.targetPropertyPath;
-        if (!KN || KN.length < 1) return this._stopped = !0, !1;
-        let HN, FN = !0;
-        const fN = this._events;
-        let rN;
-        if (this._coreRuntimeAnimation) rN = eN - nN, HN = this._coreRuntimeAnimation.currentFrame, this._currentFrame = HN, this._animationState.repeatCount = this._coreRuntimeAnimation._animationState.repeatCount, this._animationState.highLimitValue = this._coreRuntimeAnimation._animationState.highLimitValue, this._animationState.offsetValue = this._coreRuntimeAnimation._animationState.offsetValue, this._playbackFrom = this._coreRuntimeAnimation._playbackFrom, this._playbackTo = this._coreRuntimeAnimation._playbackTo, this._playbackFrames = this._coreRuntimeAnimation._playbackFrames, this._playbackProgress = this._coreRuntimeAnimation._playbackProgress, this._playbackJumped = this._coreRuntimeAnimation._playbackJumped, this._playbackSyncRoot = this._coreRuntimeAnimation._playbackSyncRoot;
+      animate(ss, ws, Gs, us, ns) {
+        let cs = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : -1;
+        const Es = this._animation,
+          Ks = Es.targetPropertyPath;
+        if (!Ks || Ks.length < 1) return this._stopped = !0, !1;
+        let bs, os = !0;
+        const Zs = this._events;
+        let Us;
+        if (this._coreRuntimeAnimation) Us = Gs - ws, bs = this._coreRuntimeAnimation.currentFrame, this._currentFrame = bs, this._animationState.repeatCount = this._coreRuntimeAnimation._animationState.repeatCount, this._animationState.highLimitValue = this._coreRuntimeAnimation._animationState.highLimitValue, this._animationState.offsetValue = this._coreRuntimeAnimation._animationState.offsetValue, this._playbackFrom = this._coreRuntimeAnimation._playbackFrom, this._playbackTo = this._coreRuntimeAnimation._playbackTo, this._playbackFrames = this._coreRuntimeAnimation._playbackFrames, this._playbackProgress = this._coreRuntimeAnimation._playbackProgress, this._playbackJumped = this._coreRuntimeAnimation._playbackJumped, this._playbackSyncRoot = this._coreRuntimeAnimation._playbackSyncRoot;
         else {
-          let VN;
-          (nN < this._minFrame || nN > this._maxFrame) && (nN = this._minFrame), (eN < this._minFrame || eN > this._maxFrame) && (eN = this._maxFrame), rN = eN - nN;
-          let KN = NN * (uN.framePerSecond * ON) / 1e3 + this._absoluteFrameOffset,
-            dN = 0,
-            LN = !1;
-          const BN = tN && this._animationState.nt === ZN.c.ANIMATIONLOOPMODE_YOYO;
-          if (BN) {
-            const NN = (KN - nN) / rN,
-              eN = Math.sin(NN * Math.PI);
-            KN = Math.abs(eN) * rN + nN;
-            const tN = eN >= 0 ? 1 : -1;
-            this._yoyoDirection !== tN && (LN = !0), this._yoyoDirection = tN
+          let cs;
+          (ws < this._minFrame || ws > this._maxFrame) && (ws = this._minFrame), (Gs < this._minFrame || Gs > this._maxFrame) && (Gs = this._maxFrame), Us = Gs - ws;
+          let Ks = ss * (Es.framePerSecond * ns) / 1e3 + this._absoluteFrameOffset,
+            Ps = 0,
+            xs = !1;
+          const qs = us && this._animationState.su === Fs.d.ANIMATIONLOOPMODE_YOYO;
+          if (qs) {
+            const ss = (Ks - ws) / Us,
+              Gs = Math.sin(ss * Math.PI);
+            Ks = Math.abs(Gs) * Us + ws;
+            const us = Gs >= 0 ? 1 : -1;
+            this._yoyoDirection !== us && (xs = !0), this._yoyoDirection = us
           }
-          if (this._previousElapsedTime = NN, this._previousAbsoluteFrame = KN, !tN && eN >= nN && (KN >= rN && ON > 0 || KN <= 0 && ON < 0)) FN = !1, dN = uN.evaluate(eN);
-          else if (!tN && nN >= eN && (KN <= rN && ON < 0 || KN >= 0 && ON > 0)) FN = !1, dN = uN.evaluate(nN);
-          else if (this._animationState.nt !== ZN.c.ANIMATIONLOOPMODE_CYCLE) {
-            const NN = eN.toString() + nN.toString();
-            if (!this._offsetsCache[NN]) {
-              this._animationState.repeatCount = 0, this._animationState.nt = ZN.c.ANIMATIONLOOPMODE_CYCLE;
-              const tN = uN._interpolate(nN, this._animationState),
-                ON = uN._interpolate(eN, this._animationState);
-              switch (this._animationState.nt = this._getCorrectLoopMode(), uN.dataType) {
-                case ZN.c.ANIMATIONTYPE_FLOAT:
-                  this._offsetsCache[NN] = ON - tN;
+          if (this._previousElapsedTime = ss, this._previousAbsoluteFrame = Ks, !us && Gs >= ws && (Ks >= Us && ns > 0 || Ks <= 0 && ns < 0)) os = !1, Ps = Es.evaluate(Gs);
+          else if (!us && ws >= Gs && (Ks <= Us && ns < 0 || Ks >= 0 && ns > 0)) os = !1, Ps = Es.evaluate(ws);
+          else if (this._animationState.su !== Fs.d.ANIMATIONLOOPMODE_CYCLE) {
+            const ss = Gs.toString() + ws.toString();
+            if (!this._offsetsCache[ss]) {
+              this._animationState.repeatCount = 0, this._animationState.su = Fs.d.ANIMATIONLOOPMODE_CYCLE;
+              const us = Es._interpolate(ws, this._animationState),
+                ns = Es._interpolate(Gs, this._animationState);
+              switch (this._animationState.su = this._getCorrectLoopMode(), Es.dataType) {
+                case Fs.d.ANIMATIONTYPE_FLOAT:
+                  this._offsetsCache[ss] = ns - us;
                   break;
-                case ZN.c.ANIMATIONTYPE_QUATERNION:
-                case ZN.c.ANIMATIONTYPE_VECTOR3:
-                case ZN.c.ANIMATIONTYPE_VECTOR2:
-                case ZN.c.ANIMATIONTYPE_SIZE:
-                case ZN.c.ANIMATIONTYPE_COLOR3:
-                case ZN.c.ANIMATIONTYPE_COLOR4:
-                  this._offsetsCache[NN] = ON.subtract(tN)
+                case Fs.d.ANIMATIONTYPE_QUATERNION:
+                case Fs.d.ANIMATIONTYPE_VECTOR3:
+                case Fs.d.ANIMATIONTYPE_VECTOR2:
+                case Fs.d.ANIMATIONTYPE_SIZE:
+                case Fs.d.ANIMATIONTYPE_COLOR3:
+                case Fs.d.ANIMATIONTYPE_COLOR4:
+                  this._offsetsCache[ss] = ns.subtract(us)
               }
-              this._highLimitsCache[NN] = ON
+              this._highLimitsCache[ss] = ns
             }
-            dN = this._highLimitsCache[NN], VN = this._offsetsCache[NN]
+            Ps = this._highLimitsCache[ss], cs = this._offsetsCache[ss]
           }
-          if (void 0 === VN) switch (uN.dataType) {
-            case ZN.c.ANIMATIONTYPE_FLOAT:
-              VN = 0;
+          if (void 0 === cs) switch (Es.dataType) {
+            case Fs.d.ANIMATIONTYPE_FLOAT:
+              cs = 0;
               break;
-            case ZN.c.ANIMATIONTYPE_QUATERNION:
-              VN = ZN.o;
+            case Fs.d.ANIMATIONTYPE_QUATERNION:
+              cs = Fs.q;
               break;
-            case ZN.c.ANIMATIONTYPE_VECTOR3:
-              VN = ZN.w;
+            case Fs.d.ANIMATIONTYPE_VECTOR3:
+              cs = Fs.x;
               break;
-            case ZN.c.ANIMATIONTYPE_VECTOR2:
-              VN = ZN.v;
+            case Fs.d.ANIMATIONTYPE_VECTOR2:
+              cs = Fs.w;
               break;
-            case ZN.c.ANIMATIONTYPE_SIZE:
-              VN = ZN.s;
+            case Fs.d.ANIMATIONTYPE_SIZE:
+              cs = Fs.u;
               break;
-            case ZN.c.ANIMATIONTYPE_COLOR3:
-              VN = ZN.k;
+            case Fs.d.ANIMATIONTYPE_COLOR3:
+              cs = Fs.l;
               break;
-            case ZN.c.ANIMATIONTYPE_COLOR4:
-              VN = ZN.n
+            case Fs.d.ANIMATIONTYPE_COLOR4:
+              cs = Fs.m
           }
-          const jN = this._host ? this._host.syncRoot : null;
-          let TN, hN = this._playbackFrames,
-            RN = !1;
-          if (jN) {
-            const NN = jN.toFrame - jN.fromFrame,
-              eN = jN.masterFrame,
-              tN = (eN - jN.fromFrame) / NN;
-            HN = nN + rN * tN;
-            const ON = jN.getAnimations()[0];
-            if (ON && 0 !== NN) {
-              const NN = rN * tN,
-                nN = ON._playbackTo - ON._playbackFrom;
-              if (0 !== nN && ON._playbackFrom <= jN.fromFrame && ON._playbackTo >= jN.toFrame) {
-                hN = rN * Math.round((ON._playbackFrames - (ON._currentFrame - ON._playbackFrom)) / nN) + NN
-              } else RN = (eN - this._playbackSyncMasterFrame) * (ON._playbackFrames - this._playbackSyncMasterPlayed) < 0, hN = NN;
-              RN = RN || ON._playbackJumped, this._playbackSyncMasterPlayed = ON._playbackFrames, this._playbackSyncMasterFrame = eN
+          const ks = this._host ? this._host.syncRoot : null;
+          let Qs, Ms = this._playbackFrames,
+            ls = !1;
+          if (ks) {
+            const ss = ks.toFrame - ks.fromFrame,
+              Gs = ks.masterFrame,
+              us = (Gs - ks.fromFrame) / ss;
+            bs = ws + Us * us;
+            const ns = ks.getAnimations()[0];
+            if (ns && 0 !== ss) {
+              const ss = Us * us,
+                ws = ns._playbackTo - ns._playbackFrom;
+              if (0 !== ws && ns._playbackFrom <= ks.fromFrame && ns._playbackTo >= ks.toFrame) {
+                Ms = Us * Math.round((ns._playbackFrames - (ns._currentFrame - ns._playbackFrom)) / ws) + ss
+              } else ls = (Gs - this._playbackSyncMasterFrame) * (ns._playbackFrames - this._playbackSyncMasterPlayed) < 0, Ms = ss;
+              ls = ls || ns._playbackJumped, this._playbackSyncMasterPlayed = ns._playbackFrames, this._playbackSyncMasterFrame = Gs
             }
-          } else HN = KN > 0 && nN > eN || KN < 0 && nN < eN ? FN && 0 !== rN ? eN + KN % rN : nN : FN && 0 !== rN ? nN + KN % rN : eN;
-          if (!BN && (ON > 0 && this.currentFrame > HN || ON < 0 && this.currentFrame < HN) || BN && LN) {
+          } else bs = Ks > 0 && ws > Gs || Ks < 0 && ws < Gs ? os && 0 !== Us ? Gs + Ks % Us : ws : os && 0 !== Us ? ws + Ks % Us : Gs;
+          if (!qs && (ns > 0 && this.currentFrame > bs || ns < 0 && this.currentFrame < bs) || qs && xs) {
             this._onLoop();
-            for (let NN = 0; NN < fN.length; NN++) fN[NN].onlyOnce || (fN[NN].isDone = !1);
-            this._animationState.key = ON > 0 ? 0 : uN.getKeys().length - 1
+            for (let ss = 0; ss < Zs.length; ss++) Zs[ss].onlyOnce || (Zs[ss].isDone = !1);
+            this._animationState.key = ns > 0 ? 0 : Es.getKeys().length - 1
           }
-          if (this._currentFrame = HN, this._animationState.repeatCount = 0 === rN ? 0 : KN / rN | 0, this._animationState.highLimitValue = dN, this._animationState.offsetValue = VN, this._playbackFrom = nN, this._playbackTo = eN, this._playbackJumped = RN, this._playbackSyncRoot = jN, jN) TN = hN;
-          else if (FN) TN = BN ? HN === nN && KN === eN ? rN : HN - nN : KN;
+          if (this._currentFrame = bs, this._animationState.repeatCount = 0 === Us ? 0 : Ks / Us | 0, this._animationState.highLimitValue = Ps, this._animationState.offsetValue = cs, this._playbackFrom = ws, this._playbackTo = Gs, this._playbackJumped = ls, this._playbackSyncRoot = ks, ks) Qs = Ms;
+          else if (os) Qs = qs ? bs === ws && Ks === Gs ? Us : bs - ws : Ks;
           else {
-            const NN = 0 !== rN ? Math.floor(this._playbackFrames / rN) : 0;
-            TN = (HN === eN ? NN + 1 : NN) * rN
+            const ss = 0 !== Us ? Math.floor(this._playbackFrames / Us) : 0;
+            Qs = (bs === Gs ? ss + 1 : ss) * Us
           }
-          this._playbackFrames = TN, this._playbackProgress = this._animationState.nt === ZN.c.ANIMATIONLOOPMODE_CONSTANT && this._animationState.repeatCount > 0 ? rN : TN
+          this._playbackFrames = Qs, this._playbackProgress = this._animationState.su === Fs.d.ANIMATIONLOOPMODE_CONSTANT && this._animationState.repeatCount > 0 ? Us : Qs
         }
-        const dN = uN._interpolate(HN, this._animationState);
-        if (this.setValue(dN, VN), fN.length)
-          for (let LN = 0; LN < fN.length; LN++)
-            if (rN >= 0 && HN >= fN[LN].frame && fN[LN].frame >= nN || rN < 0 && HN <= fN[LN].frame && fN[LN].frame <= nN) {
-              const NN = fN[LN];
-              NN.isDone || (NN.onlyOnce && (fN.splice(LN, 1), LN--), NN.isDone = !0, NN.action(HN))
-            } return FN || (this._stopped = !0), FN
+        const Ps = Es._interpolate(bs, this._animationState);
+        if (this.setValue(Ps, cs), Zs.length)
+          for (let xs = 0; xs < Zs.length; xs++)
+            if (Us >= 0 && bs >= Zs[xs].frame && Zs[xs].frame >= ws || Us < 0 && bs <= Zs[xs].frame && Zs[xs].frame <= ws) {
+              const ss = Zs[xs];
+              ss.isDone || (ss.onlyOnce && (Zs.splice(xs, 1), xs--), ss.isDone = !0, ss.action(bs))
+            } return os || (this._stopped = !0), os
       }
     }
-    var GN = eN(44681);
-    class sN {
+    var Os = Gs(44411);
+    class Is {
       get syncRoot() {
         return this._syncRoot
       }
@@ -2035,412 +2035,412 @@ export const modules = {
       get weight() {
         return this._weight
       }
-      set weight(NN) {
-        this._weight = -1 !== NN ? Math.min(Math.max(NN, 0), 1) : -1
+      set weight(ss) {
+        this._weight = -1 !== ss ? Math.min(Math.max(ss, 0), 1) : -1
       }
       get speedRatio() {
         return this._speedRatio
       }
-      set speedRatio(NN) {
-        for (let nN = 0; nN < this._runtimeAnimations.length; nN++) {
-          this._runtimeAnimations[nN]._prepareForSpeedRatioChange(NN)
+      set speedRatio(ss) {
+        for (let ws = 0; ws < this._runtimeAnimations.length; ws++) {
+          this._runtimeAnimations[ws]._prepareForSpeedRatioChange(ss)
         }
-        this._speedRatio = NN, null !== this._goToFrame && this.goToFrame(this._goToFrame)
+        this._speedRatio = ss, null !== this._goToFrame && this.goToFrame(this._goToFrame)
       }
       get elapsedTime() {
         return null === this._localDelayOffset ? 0 : this._scene._animationTime - this._localDelayOffset
       }
-      constructor(NN, nN) {
-        let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          tN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 100,
-          VN = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-          uN = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 1,
-          KN = arguments.length > 6 ? arguments[6] : void 0,
-          HN = arguments.length > 7 ? arguments[7] : void 0,
-          FN = arguments.length > 8 ? arguments[8] : void 0,
-          fN = arguments.length > 9 && void 0 !== arguments[9] && arguments[9],
-          rN = arguments.length > 10 && void 0 !== arguments[10] ? arguments[10] : 0;
-        this.target = nN, this.fromFrame = eN, this.toFrame = tN, this.loopAnimation = VN, this.onAnimationEnd = KN, this.onAnimationLoop = FN, this.isAdditive = fN, this.playOrder = rN, this._localDelayOffset = null, this._pausedDelay = null, this._manualJumpDelay = null, this._runtimeAnimations = new Array, this.Sr = !1, this._speedRatio = 1, this._weight = -1, this._previousWeight = -1, this._syncRoot = null, this._frameToSyncFromJump = null, this._goToFrame = null, this.disposeOnEnd = !0, this.animationStarted = !1, this.onAnimationEndObservable = new ON.c, this.onAnimationLoopObservable = new ON.c, this._scene = NN, HN && this.appendAnimations(nN, HN), this._speedRatio = uN, NN._activeAnimatables.push(this)
+      constructor(ss, ws) {
+        let Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          us = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 100,
+          cs = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+          Es = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 1,
+          Ks = arguments.length > 6 ? arguments[6] : void 0,
+          bs = arguments.length > 7 ? arguments[7] : void 0,
+          os = arguments.length > 8 ? arguments[8] : void 0,
+          Zs = arguments.length > 9 && void 0 !== arguments[9] && arguments[9],
+          Us = arguments.length > 10 && void 0 !== arguments[10] ? arguments[10] : 0;
+        this.target = ws, this.fromFrame = Gs, this.toFrame = us, this.loopAnimation = cs, this.onAnimationEnd = Ks, this.onAnimationLoop = os, this.isAdditive = Zs, this.playOrder = Us, this._localDelayOffset = null, this._pausedDelay = null, this._manualJumpDelay = null, this._runtimeAnimations = new Array, this.po = !1, this._speedRatio = 1, this._weight = -1, this._previousWeight = -1, this._syncRoot = null, this._frameToSyncFromJump = null, this._goToFrame = null, this.disposeOnEnd = !0, this.animationStarted = !1, this.onAnimationEndObservable = new ns.b, this.onAnimationLoopObservable = new ns.b, this._scene = ss, bs && this.appendAnimations(ws, bs), this._speedRatio = Es, ss._activeAnimatables.push(this)
       }
-      syncWith(NN) {
-        if (this._syncRoot = NN, NN) {
-          const NN = this._scene._activeAnimatables.indexOf(this);
-          NN > -1 && (this._scene._activeAnimatables.splice(NN, 1), this._scene._activeAnimatables.push(this))
+      syncWith(ss) {
+        if (this._syncRoot = ss, ss) {
+          const ss = this._scene._activeAnimatables.indexOf(this);
+          ss > -1 && (this._scene._activeAnimatables.splice(ss, 1), this._scene._activeAnimatables.push(this))
         }
         return this
       }
       getAnimations() {
         return this._runtimeAnimations
       }
-      appendAnimations(NN, nN) {
-        for (let eN = 0; eN < nN.length; eN++) {
-          const tN = nN[eN],
-            ON = new bN(NN, tN, this._scene, this);
-          ON._onLoop = () => {
+      appendAnimations(ss, ws) {
+        for (let Gs = 0; Gs < ws.length; Gs++) {
+          const us = ws[Gs],
+            ns = new zs(ss, us, this._scene, this);
+          ns._onLoop = () => {
             this.onAnimationLoopObservable.notifyObservers(this), this.onAnimationLoop && this.onAnimationLoop()
-          }, this._runtimeAnimations.push(ON)
+          }, this._runtimeAnimations.push(ns)
         }
       }
-      getAnimationByTargetProperty(NN) {
-        const nN = this._runtimeAnimations;
-        for (let eN = 0; eN < nN.length; eN++)
-          if (nN[eN].animation.targetProperty === NN) return nN[eN].animation;
+      getAnimationByTargetProperty(ss) {
+        const ws = this._runtimeAnimations;
+        for (let Gs = 0; Gs < ws.length; Gs++)
+          if (ws[Gs].animation.targetProperty === ss) return ws[Gs].animation;
         return null
       }
-      getRuntimeAnimationByTargetProperty(NN) {
-        const nN = this._runtimeAnimations;
-        for (let eN = 0; eN < nN.length; eN++)
-          if (nN[eN].animation.targetProperty === NN) return nN[eN];
+      getRuntimeAnimationByTargetProperty(ss) {
+        const ws = this._runtimeAnimations;
+        for (let Gs = 0; Gs < ws.length; Gs++)
+          if (ws[Gs].animation.targetProperty === ss) return ws[Gs];
         return null
       }
       reset() {
-        const NN = this._runtimeAnimations;
-        for (let nN = 0; nN < NN.length; nN++) NN[nN].reset(!0);
+        const ss = this._runtimeAnimations;
+        for (let ws = 0; ws < ss.length; ws++) ss[ws].reset(!0);
         this._localDelayOffset = null, this._pausedDelay = null
       }
-      enableBlending(NN) {
-        const nN = this._runtimeAnimations;
-        for (let eN = 0; eN < nN.length; eN++) nN[eN].animation.enableBlending = !0, nN[eN].animation.blendingSpeed = NN
+      enableBlending(ss) {
+        const ws = this._runtimeAnimations;
+        for (let Gs = 0; Gs < ws.length; Gs++) ws[Gs].animation.enableBlending = !0, ws[Gs].animation.blendingSpeed = ss
       }
       disableBlending() {
-        const NN = this._runtimeAnimations;
-        for (let nN = 0; nN < NN.length; nN++) NN[nN].animation.enableBlending = !1
+        const ss = this._runtimeAnimations;
+        for (let ws = 0; ws < ss.length; ws++) ss[ws].animation.enableBlending = !1
       }
-      goToFrame(NN) {
-        let nN = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const eN = this._runtimeAnimations;
-        if (eN[0]) {
-          const nN = eN[0].animation.framePerSecond;
-          this._frameToSyncFromJump = this._frameToSyncFromJump ?? eN[0].currentFrame;
-          const tN = 0 === this.speedRatio ? 0 : (NN - this._frameToSyncFromJump) / nN * 1e3 / this.speedRatio;
-          this._manualJumpDelay = -tN
+      goToFrame(ss) {
+        let ws = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const Gs = this._runtimeAnimations;
+        if (Gs[0]) {
+          const ws = Gs[0].animation.framePerSecond;
+          this._frameToSyncFromJump = this._frameToSyncFromJump ?? Gs[0].currentFrame;
+          const us = 0 === this.speedRatio ? 0 : (ss - this._frameToSyncFromJump) / ws * 1e3 / this.speedRatio;
+          this._manualJumpDelay = -us
         }
-        for (let tN = 0; tN < eN.length; tN++) eN[tN].goToFrame(NN, nN ? this._weight : -1);
-        this._goToFrame = NN
+        for (let us = 0; us < Gs.length; us++) Gs[us].goToFrame(ss, ws ? this._weight : -1);
+        this._goToFrame = ss
       }
       get paused() {
-        return this.Sr
+        return this.po
       }
       pause() {
-        this.Sr || (this.Sr = !0)
+        this.po || (this.po = !0)
       }
       restart() {
-        this.Sr = !1
+        this.po = !1
       }
       _raiseOnAnimationEnd() {
         this.onAnimationEnd && this.onAnimationEnd(), this.onAnimationEndObservable.notifyObservers(this)
       }
-      stop(NN, nN) {
-        let eN = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-          tN = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        if (NN || nN) {
-          const ON = this._scene._activeAnimatables.indexOf(this);
-          if (ON > -1) {
-            const VN = this._runtimeAnimations;
-            for (let eN = VN.length - 1; eN >= 0; eN--) {
-              const tN = VN[eN];
-              NN && tN.animation.name != NN || (nN && !nN(tN.target) || (tN.dispose(), VN.splice(eN, 1)))
+      stop(ss, ws) {
+        let Gs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+          us = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        if (ss || ws) {
+          const ns = this._scene._activeAnimatables.indexOf(this);
+          if (ns > -1) {
+            const cs = this._runtimeAnimations;
+            for (let Gs = cs.length - 1; Gs >= 0; Gs--) {
+              const us = cs[Gs];
+              ss && us.animation.name != ss || (ws && !ws(us.target) || (us.dispose(), cs.splice(Gs, 1)))
             }
-            0 == VN.length && (eN || this._scene._activeAnimatables.splice(ON, 1), tN || this._raiseOnAnimationEnd())
+            0 == cs.length && (Gs || this._scene._activeAnimatables.splice(ns, 1), us || this._raiseOnAnimationEnd())
           }
         } else {
-          const NN = this._scene._activeAnimatables.indexOf(this);
-          if (NN > -1) {
-            eN || this._scene._activeAnimatables.splice(NN, 1);
-            const nN = this._runtimeAnimations;
-            for (let NN = 0; NN < nN.length; NN++) nN[NN].dispose();
-            this._runtimeAnimations.length = 0, tN || this._raiseOnAnimationEnd()
+          const ss = this._scene._activeAnimatables.indexOf(this);
+          if (ss > -1) {
+            Gs || this._scene._activeAnimatables.splice(ss, 1);
+            const ws = this._runtimeAnimations;
+            for (let ss = 0; ss < ws.length; ss++) ws[ss].dispose();
+            this._runtimeAnimations.length = 0, us || this._raiseOnAnimationEnd()
           }
         }
       }
       async waitAsync() {
-        return await new Promise((NN => {
+        return await new Promise((ss => {
           this.onAnimationEndObservable.add((() => {
-            NN(this)
+            ss(this)
           }), void 0, void 0, this, !0)
         }))
       }
-      _animate(NN) {
-        if (this.Sr) return this.animationStarted = !1, null === this._pausedDelay && (this._pausedDelay = NN), !0;
-        if (null === this._localDelayOffset ? (this._localDelayOffset = NN, this._pausedDelay = null) : null !== this._pausedDelay && (this._localDelayOffset += NN - this._pausedDelay, this._pausedDelay = null), null !== this._manualJumpDelay && (this._localDelayOffset += this.speedRatio < 0 ? -this._manualJumpDelay : this._manualJumpDelay, this._manualJumpDelay = null, this._frameToSyncFromJump = null), this._goToFrame = null, !sN.ProcessPausedAnimatables && 0 === this._weight && 0 === this._previousWeight) return !0;
+      _animate(ss) {
+        if (this.po) return this.animationStarted = !1, null === this._pausedDelay && (this._pausedDelay = ss), !0;
+        if (null === this._localDelayOffset ? (this._localDelayOffset = ss, this._pausedDelay = null) : null !== this._pausedDelay && (this._localDelayOffset += ss - this._pausedDelay, this._pausedDelay = null), null !== this._manualJumpDelay && (this._localDelayOffset += this.speedRatio < 0 ? -this._manualJumpDelay : this._manualJumpDelay, this._manualJumpDelay = null, this._frameToSyncFromJump = null), this._goToFrame = null, !Is.ProcessPausedAnimatables && 0 === this._weight && 0 === this._previousWeight) return !0;
         this._previousWeight = this._weight;
-        let nN = !1;
-        const eN = this._runtimeAnimations;
-        let tN;
-        for (tN = 0; tN < eN.length; tN++) {
-          const ON = eN[tN].animate(NN - this._localDelayOffset, this.fromFrame, this.toFrame, this.loopAnimation, this._speedRatio, this._weight);
-          nN = nN || ON
+        let ws = !1;
+        const Gs = this._runtimeAnimations;
+        let us;
+        for (us = 0; us < Gs.length; us++) {
+          const ns = Gs[us].animate(ss - this._localDelayOffset, this.fromFrame, this.toFrame, this.loopAnimation, this._speedRatio, this._weight);
+          ws = ws || ns
         }
-        if (this.animationStarted = nN, !nN) {
+        if (this.animationStarted = ws, !ws) {
           if (this.disposeOnEnd)
-            for (tN = this._scene._activeAnimatables.indexOf(this), this._scene._activeAnimatables.splice(tN, 1), tN = 0; tN < eN.length; tN++) eN[tN].dispose();
+            for (us = this._scene._activeAnimatables.indexOf(this), this._scene._activeAnimatables.splice(us, 1), us = 0; us < Gs.length; us++) Gs[us].dispose();
           this._raiseOnAnimationEnd(), this.disposeOnEnd && (this.onAnimationEnd = null, this.onAnimationLoop = null, this.onAnimationLoopObservable.clear(), this.onAnimationEndObservable.clear())
         }
-        return nN
+        return ws
       }
     }
 
-    function cN(NN) {
-      if (0 === NN.totalWeight && 0 === NN.totalAdditiveWeight) return NN.originalValue;
-      let nN = 1;
-      const eN = VN.m.AB[0],
-        tN = VN.m.AB[1],
-        ON = VN.m.Quaternion[0];
-      let uN = 0;
-      const KN = NN.animations[0],
-        HN = NN.originalValue;
-      let FN, fN = !1;
-      if (NN.totalWeight < 1) FN = 1 - NN.totalWeight, HN.decompose(tN, ON, eN);
+    function es(ss) {
+      if (0 === ss.totalWeight && 0 === ss.totalAdditiveWeight) return ss.originalValue;
+      let ws = 1;
+      const Gs = cs.l.AP[0],
+        us = cs.l.AP[1],
+        ns = cs.l.Quaternion[0];
+      let Es = 0;
+      const Ks = ss.animations[0],
+        bs = ss.originalValue;
+      let os, Zs = !1;
+      if (ss.totalWeight < 1) os = 1 - ss.totalWeight, bs.decompose(us, ns, Gs);
       else {
-        if (uN = 1, nN = NN.totalWeight, FN = KN.weight / nN, 1 == FN) {
-          if (!NN.totalAdditiveWeight) return KN.currentValue;
-          fN = !0
+        if (Es = 1, ws = ss.totalWeight, os = Ks.weight / ws, 1 == os) {
+          if (!ss.totalAdditiveWeight) return Ks.currentValue;
+          Zs = !0
         }
-        KN.currentValue.decompose(tN, ON, eN)
+        Ks.currentValue.decompose(us, ns, Gs)
       }
-      if (!fN) {
-        tN.scaleInPlace(FN), eN.scaleInPlace(FN), ON.scaleInPlace(FN);
-        for (let KN = uN; KN < NN.animations.length; KN++) {
-          const uN = NN.animations[KN];
-          if (0 === uN.weight) continue;
-          FN = uN.weight / nN;
-          const HN = VN.m.AB[2],
-            fN = VN.m.AB[3],
-            rN = VN.m.Quaternion[1];
-          uN.currentValue.decompose(fN, rN, HN), fN.scaleAndAddToRef(FN, tN), rN.scaleAndAddToRef(VN.f.Dot(ON, rN) > 0 ? FN : -FN, ON), HN.scaleAndAddToRef(FN, eN)
+      if (!Zs) {
+        us.scaleInPlace(os), Gs.scaleInPlace(os), ns.scaleInPlace(os);
+        for (let Ks = Es; Ks < ss.animations.length; Ks++) {
+          const Es = ss.animations[Ks];
+          if (0 === Es.weight) continue;
+          os = Es.weight / ws;
+          const bs = cs.l.AP[2],
+            Zs = cs.l.AP[3],
+            Us = cs.l.Quaternion[1];
+          Es.currentValue.decompose(Zs, Us, bs), Zs.scaleAndAddToRef(os, us), Us.scaleAndAddToRef(cs.g.Dot(ns, Us) > 0 ? os : -os, ns), bs.scaleAndAddToRef(os, Gs)
         }
-        ON.normalize()
+        ns.normalize()
       }
-      for (let dN = 0; dN < NN.additiveAnimations.length; dN++) {
-        const nN = NN.additiveAnimations[dN];
-        if (0 === nN.weight) continue;
-        const uN = VN.m.AB[2],
-          KN = VN.m.AB[3],
-          HN = VN.m.Quaternion[1];
-        nN.currentValue.decompose(KN, HN, uN), KN.multiplyToRef(tN, KN), VN.q.LerpToRef(tN, KN, nN.weight, tN), ON.multiplyToRef(HN, HN), VN.f.SlerpToRef(ON, HN, nN.weight, ON), uN.scaleAndAddToRef(nN.weight, eN)
+      for (let Ps = 0; Ps < ss.additiveAnimations.length; Ps++) {
+        const ws = ss.additiveAnimations[Ps];
+        if (0 === ws.weight) continue;
+        const Es = cs.l.AP[2],
+          Ks = cs.l.AP[3],
+          bs = cs.l.Quaternion[1];
+        ws.currentValue.decompose(Ks, bs, Es), Ks.multiplyToRef(us, Ks), cs.o.LerpToRef(us, Ks, ws.weight, us), ns.multiplyToRef(bs, bs), cs.g.SlerpToRef(ns, bs, ws.weight, ns), Es.scaleAndAddToRef(ws.weight, Gs)
       }
-      const rN = KN ? KN._animationState.workValue : VN.m.Matrix[0].clone();
-      return VN.d.ComposeToRef(tN, ON, eN, rN), rN
+      const Us = Ks ? Ks._animationState.workValue : cs.l.Matrix[0].clone();
+      return cs.d.ComposeToRef(us, ns, Gs, Us), Us
     }
 
-    function oN(NN, nN) {
-      if (0 === NN.totalWeight && 0 === NN.totalAdditiveWeight) return nN;
-      const eN = NN.animations[0],
-        tN = NN.originalValue;
-      let ON = nN;
-      if (0 === NN.totalWeight && NN.totalAdditiveWeight > 0) ON.bS(tN);
-      else if (1 === NN.animations.length) {
-        if (VN.f.SlerpToRef(tN, eN.currentValue, Math.min(1, NN.totalWeight), ON), 0 === NN.totalAdditiveWeight) return ON
-      } else if (NN.animations.length > 1) {
-        let eN, uN, KN = 1;
-        if (NN.totalWeight < 1) {
-          const nN = 1 - NN.totalWeight;
-          eN = [], uN = [], eN.push(tN), uN.push(nN)
+    function Bs(ss, ws) {
+      if (0 === ss.totalWeight && 0 === ss.totalAdditiveWeight) return ws;
+      const Gs = ss.animations[0],
+        us = ss.originalValue;
+      let ns = ws;
+      if (0 === ss.totalWeight && ss.totalAdditiveWeight > 0) ns.iW(us);
+      else if (1 === ss.animations.length) {
+        if (cs.g.SlerpToRef(us, Gs.currentValue, Math.min(1, ss.totalWeight), ns), 0 === ss.totalAdditiveWeight) return ns
+      } else if (ss.animations.length > 1) {
+        let Gs, Es, Ks = 1;
+        if (ss.totalWeight < 1) {
+          const ws = 1 - ss.totalWeight;
+          Gs = [], Es = [], Gs.push(us), Es.push(ws)
         } else {
-          if (2 === NN.animations.length && (VN.f.SlerpToRef(NN.animations[0].currentValue, NN.animations[1].currentValue, NN.animations[1].weight / NN.totalWeight, nN), 0 === NN.totalAdditiveWeight)) return nN;
-          eN = [], uN = [], KN = NN.totalWeight
+          if (2 === ss.animations.length && (cs.g.SlerpToRef(ss.animations[0].currentValue, ss.animations[1].currentValue, ss.animations[1].weight / ss.totalWeight, ws), 0 === ss.totalAdditiveWeight)) return ws;
+          Gs = [], Es = [], Ks = ss.totalWeight
         }
-        for (let nN = 0; nN < NN.animations.length; nN++) {
-          const tN = NN.animations[nN];
-          eN.push(tN.currentValue), uN.push(tN.weight / KN)
+        for (let ws = 0; ws < ss.animations.length; ws++) {
+          const us = ss.animations[ws];
+          Gs.push(us.currentValue), Es.push(us.weight / Ks)
         }
-        let HN = 0;
-        for (let NN = 0; NN < eN.length;) NN ? (HN += uN[NN], VN.f.SlerpToRef(ON, eN[NN], uN[NN] / HN, ON), NN++) : (VN.f.SlerpToRef(eN[NN], eN[NN + 1], uN[NN + 1] / (uN[NN] + uN[NN + 1]), nN), ON = nN, HN = uN[NN] + uN[NN + 1], NN += 2)
+        let bs = 0;
+        for (let ss = 0; ss < Gs.length;) ss ? (bs += Es[ss], cs.g.SlerpToRef(ns, Gs[ss], Es[ss] / bs, ns), ss++) : (cs.g.SlerpToRef(Gs[ss], Gs[ss + 1], Es[ss + 1] / (Es[ss] + Es[ss + 1]), ws), ns = ws, bs = Es[ss] + Es[ss + 1], ss += 2)
       }
-      for (let uN = 0; uN < NN.additiveAnimations.length; uN++) {
-        const nN = NN.additiveAnimations[uN];
-        0 !== nN.weight && (ON.multiplyToRef(nN.currentValue, VN.m.Quaternion[0]), VN.f.SlerpToRef(ON, VN.m.Quaternion[0], nN.weight, ON))
+      for (let Es = 0; Es < ss.additiveAnimations.length; Es++) {
+        const ws = ss.additiveAnimations[Es];
+        0 !== ws.weight && (ns.multiplyToRef(ws.currentValue, cs.l.Quaternion[0]), cs.g.SlerpToRef(ns, cs.l.Quaternion[0], ws.weight, ns))
       }
-      return ON
+      return ns
     }
 
-    function yN(NN, nN) {
-      nN && (nN.prototype.copyAnimationRange = function(NN, nN, eN) {
-        let tN = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-          ON = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
-        0 === this.animations.length && (this.animations.push(new ZN.c(this.name, "_matrix", NN.animations[0].framePerSecond, ZN.c.ANIMATIONTYPE_MATRIX, 0)), this.animations[0].setKeys([]));
-        const VN = NN.animations[0].getRange(nN);
-        if (!VN) return !1;
-        const uN = VN.from,
-          KN = VN.to,
-          HN = NN.animations[0].getKeys(),
-          FN = NN.length,
-          fN = NN.getParent(),
-          rN = this.getParent(),
-          dN = tN && fN && FN && this.length && FN !== this.length,
-          LN = dN && rN && fN ? rN.length / fN.length : 1,
-          BN = tN && !rN && ON && (1 !== ON.x || 1 !== ON.y || 1 !== ON.z),
-          jN = this.animations[0].getKeys();
-        let TN, hN, RN;
-        for (let XN = 0, YN = HN.length; XN < YN; XN++) TN = HN[XN], TN.frame >= uN && TN.frame <= KN && (tN ? (RN = TN.value.clone(), dN ? (hN = RN.getTranslation(), RN.setTranslation(hN.scaleInPlace(LN))) : BN && ON ? (hN = RN.getTranslation(), RN.setTranslation(hN.multiplyInPlace(ON))) : RN = TN.value) : RN = TN.value, jN.push({
-          frame: TN.frame + eN,
-          value: RN
+    function Hs(ss, ws) {
+      ws && (ws.prototype.copyAnimationRange = function(ss, ws, Gs) {
+        let us = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+          ns = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
+        0 === this.animations.length && (this.animations.push(new Fs.d(this.name, "_matrix", ss.animations[0].framePerSecond, Fs.d.ANIMATIONTYPE_MATRIX, 0)), this.animations[0].setKeys([]));
+        const cs = ss.animations[0].getRange(ws);
+        if (!cs) return !1;
+        const Es = cs.from,
+          Ks = cs.to,
+          bs = ss.animations[0].getKeys(),
+          os = ss.length,
+          Zs = ss.getParent(),
+          Us = this.getParent(),
+          Ps = us && Zs && os && this.length && os !== this.length,
+          xs = Ps && Us && Zs ? Us.length / Zs.length : 1,
+          qs = us && !Us && ns && (1 !== ns.x || 1 !== ns.y || 1 !== ns.z),
+          ks = this.animations[0].getKeys();
+        let Qs, Ms, ls;
+        for (let Cs = 0, ms = bs.length; Cs < ms; Cs++) Qs = bs[Cs], Qs.frame >= Es && Qs.frame <= Ks && (us ? (ls = Qs.value.clone(), Ps ? (Ms = ls.getTranslation(), ls.setTranslation(Ms.scaleInPlace(xs))) : qs && ns ? (Ms = ls.getTranslation(), ls.setTranslation(Ms.multiplyInPlace(ns))) : ls = Qs.value) : ls = Qs.value, ks.push({
+          frame: Qs.frame + Gs,
+          value: ls
         }));
-        return this.animations[0].createRange(nN, uN + eN, KN + eN), !0
-      }), NN && (NN.prototype._animate = function(NN) {
-        const nN = this._animationWrites,
-          eN = this._animationWriteCount;
-        let tN = 0;
-        for (let VN = this._animationStepWriteCount; VN < eN; VN++) {
-          const NN = nN[VN];
-          NN.yT && -1 === NN.weight || (NN.yT = !0, nN[VN] = nN[tN], nN[tN] = NN, tN++)
+        return this.animations[0].createRange(ws, Es + Gs, Ks + Gs), !0
+      }), ss && (ss.prototype._animate = function(ss) {
+        const ws = this._animationWrites,
+          Gs = this._animationWriteCount;
+        let us = 0;
+        for (let cs = this._animationStepWriteCount; cs < Gs; cs++) {
+          const ss = ws[cs];
+          ss.Lq && -1 === ss.weight || (ss.Lq = !0, ws[cs] = ws[us], ws[us] = ss, us++)
         }
-        for (let VN = tN; VN < eN; VN++) {
-          const NN = nN[VN];
-          NN.runtimeAnimation = null, NN.target = null
+        for (let cs = us; cs < Gs; cs++) {
+          const ss = ws[cs];
+          ss.runtimeAnimation = null, ss.target = null
         }
-        if (this._animationWriteCount = tN, this._animationStepWriteCount = 0, this._animationStepEvaluated = !1, !this.animationsEnabled) return;
-        const ON = GN.b.Now;
+        if (this._animationWriteCount = us, this._animationStepWriteCount = 0, this._animationStepEvaluated = !1, !this.animationsEnabled) return;
+        const ns = Os.d.Now;
         if (!this._animationTimeLast) {
           if (this._pendingData.length > 0) return;
-          this._animationTimeLast = ON
+          this._animationTimeLast = ns
         }
-        this.deltaTime = void 0 !== NN ? NN : this.useConstantAnimationDeltaTime ? 16 : (ON - this._animationTimeLast) * this.animationTimeScale, this._animationTimeLast = ON;
-        const uN = this._activeAnimatables;
-        if (0 === uN.length) return;
+        this.deltaTime = void 0 !== ss ? ss : this.useConstantAnimationDeltaTime ? 16 : (ns - this._animationTimeLast) * this.animationTimeScale, this._animationTimeLast = ns;
+        const Es = this._activeAnimatables;
+        if (0 === Es.length) return;
         this._animationTime += this.deltaTime;
-        const KN = this._animationTime;
+        const Ks = this._animationTime;
         this._animationStepEvaluated = !0;
-        for (let VN = 0; VN < uN.length; VN++) {
-          const NN = uN[VN];
-          !NN._animate(KN) && NN.disposeOnEnd && VN--
-        }! function(NN) {
-          if (NN._registeredForLateAnimationBindings.length) {
-            for (let nN = 0; nN < NN._registeredForLateAnimationBindings.length; nN++) {
-              const eN = NN._registeredForLateAnimationBindings.data[nN];
-              for (const NN in eN._lateAnimationHolders) {
-                const nN = eN._lateAnimationHolders[NN],
-                  tN = nN.animations[0],
-                  ON = nN.originalValue;
-                if (void 0 === ON || null === ON) continue;
-                const uN = ZN.c.AllowMatrixDecomposeForInterpolation && ON.m;
-                let KN = eN[NN];
-                if (uN) KN = cN(nN);
-                else if (void 0 !== ON.w) KN = oN(nN, KN || VN.f.Identity());
+        for (let cs = 0; cs < Es.length; cs++) {
+          const ss = Es[cs];
+          !ss._animate(Ks) && ss.disposeOnEnd && cs--
+        }! function(ss) {
+          if (ss._registeredForLateAnimationBindings.length) {
+            for (let ws = 0; ws < ss._registeredForLateAnimationBindings.length; ws++) {
+              const Gs = ss._registeredForLateAnimationBindings.data[ws];
+              for (const ss in Gs._lateAnimationHolders) {
+                const ws = Gs._lateAnimationHolders[ss],
+                  us = ws.animations[0],
+                  ns = ws.originalValue;
+                if (void 0 === ns || null === ns) continue;
+                const Es = Fs.d.AllowMatrixDecomposeForInterpolation && ns.m;
+                let Ks = Gs[ss];
+                if (Es) Ks = es(ws);
+                else if (void 0 !== ns.w) Ks = Bs(ws, Ks || cs.g.Identity());
                 else {
-                  let NN = 0,
-                    eN = 1;
-                  const VN = tN && tN._animationState.nt === ZN.c.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT;
-                  if (nN.totalWeight < 1) KN = VN ? ON.clone ? ON.clone() : ON : tN && ON.scale ? ON.scale(1 - nN.totalWeight) : tN ? ON * (1 - nN.totalWeight) : ON.clone ? ON.clone() : ON;
-                  else if (tN) {
-                    eN = nN.totalWeight;
-                    const uN = tN.weight / eN;
-                    KN = 1 !== uN ? tN.currentValue.scale ? tN.currentValue.scale(uN) : tN.currentValue * uN : (nN.animations.length > 1 || nN.additiveAnimations.length > 0) && tN.currentValue.clone ? tN.currentValue.clone() : tN.currentValue, VN && (KN.addToRef ? KN.addToRef(ON, KN) : KN += ON), NN = 1
+                  let ss = 0,
+                    Gs = 1;
+                  const cs = us && us._animationState.su === Fs.d.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT;
+                  if (ws.totalWeight < 1) Ks = cs ? ns.clone ? ns.clone() : ns : us && ns.scale ? ns.scale(1 - ws.totalWeight) : us ? ns * (1 - ws.totalWeight) : ns.clone ? ns.clone() : ns;
+                  else if (us) {
+                    Gs = ws.totalWeight;
+                    const Es = us.weight / Gs;
+                    Ks = 1 !== Es ? us.currentValue.scale ? us.currentValue.scale(Es) : us.currentValue * Es : (ws.animations.length > 1 || ws.additiveAnimations.length > 0) && us.currentValue.clone ? us.currentValue.clone() : us.currentValue, cs && (Ks.addToRef ? Ks.addToRef(ns, Ks) : Ks += ns), ss = 1
                   }
-                  for (let tN = NN; tN < nN.animations.length; tN++) {
-                    const NN = nN.animations[tN],
-                      ON = NN.weight / eN;
-                    ON && (NN.currentValue.scaleAndAddToRef ? NN.currentValue.scaleAndAddToRef(ON, KN) : KN += NN.currentValue * ON)
+                  for (let us = ss; us < ws.animations.length; us++) {
+                    const ss = ws.animations[us],
+                      ns = ss.weight / Gs;
+                    ns && (ss.currentValue.scaleAndAddToRef ? ss.currentValue.scaleAndAddToRef(ns, Ks) : Ks += ss.currentValue * ns)
                   }
-                  for (let tN = 0; tN < nN.additiveAnimations.length; tN++) {
-                    const NN = nN.additiveAnimations[tN],
-                      eN = NN.weight;
-                    eN && (NN.currentValue.scaleAndAddToRef ? NN.currentValue.scaleAndAddToRef(eN, KN) : KN += NN.currentValue * eN)
+                  for (let us = 0; us < ws.additiveAnimations.length; us++) {
+                    const ss = ws.additiveAnimations[us],
+                      Gs = ss.weight;
+                    Gs && (ss.currentValue.scaleAndAddToRef ? ss.currentValue.scaleAndAddToRef(Gs, Ks) : Ks += ss.currentValue * Gs)
                   }
                 }
-                eN[NN] = KN
+                Gs[ss] = Ks
               }
-              eN._lateAnimationHolders = {}
+              Gs._lateAnimationHolders = {}
             }
-            NN._registeredForLateAnimationBindings.reset()
+            ss._registeredForLateAnimationBindings.reset()
           }
         }(this), this._animationStepWriteCount = this._animationWriteCount
-      }, NN.prototype.sortActiveAnimatables = function() {
-        this._activeAnimatables.sort(((NN, nN) => NN.playOrder - nN.playOrder))
-      }, NN.prototype.beginWeightedAnimation = function(NN, nN, eN) {
-        let tN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1,
-          ON = arguments.length > 4 ? arguments[4] : void 0,
-          VN = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 1,
-          uN = arguments.length > 6 ? arguments[6] : void 0,
-          KN = arguments.length > 7 ? arguments[7] : void 0,
-          HN = arguments.length > 8 ? arguments[8] : void 0,
-          FN = arguments.length > 9 ? arguments[9] : void 0,
-          fN = arguments.length > 10 && void 0 !== arguments[10] && arguments[10];
-        const rN = this.beginAnimation(NN, nN, eN, ON, VN, uN, KN, !1, HN, FN, fN);
-        return rN.weight = tN, rN
-      }, NN.prototype.beginAnimation = function(NN, nN, eN, tN) {
-        let ON = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 1,
-          VN = arguments.length > 5 ? arguments[5] : void 0,
-          uN = arguments.length > 6 ? arguments[6] : void 0,
-          KN = !(arguments.length > 7 && void 0 !== arguments[7]) || arguments[7],
-          HN = arguments.length > 8 ? arguments[8] : void 0,
-          FN = arguments.length > 9 ? arguments[9] : void 0,
-          fN = arguments.length > 10 && void 0 !== arguments[10] && arguments[10];
-        if (ON < 0) {
-          const NN = nN;
-          nN = eN, eN = NN, ON = -ON
+      }, ss.prototype.sortActiveAnimatables = function() {
+        this._activeAnimatables.sort(((ss, ws) => ss.playOrder - ws.playOrder))
+      }, ss.prototype.beginWeightedAnimation = function(ss, ws, Gs) {
+        let us = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1,
+          ns = arguments.length > 4 ? arguments[4] : void 0,
+          cs = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 1,
+          Es = arguments.length > 6 ? arguments[6] : void 0,
+          Ks = arguments.length > 7 ? arguments[7] : void 0,
+          bs = arguments.length > 8 ? arguments[8] : void 0,
+          os = arguments.length > 9 ? arguments[9] : void 0,
+          Zs = arguments.length > 10 && void 0 !== arguments[10] && arguments[10];
+        const Us = this.beginAnimation(ss, ws, Gs, ns, cs, Es, Ks, !1, bs, os, Zs);
+        return Us.weight = us, Us
+      }, ss.prototype.beginAnimation = function(ss, ws, Gs, us) {
+        let ns = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 1,
+          cs = arguments.length > 5 ? arguments[5] : void 0,
+          Es = arguments.length > 6 ? arguments[6] : void 0,
+          Ks = !(arguments.length > 7 && void 0 !== arguments[7]) || arguments[7],
+          bs = arguments.length > 8 ? arguments[8] : void 0,
+          os = arguments.length > 9 ? arguments[9] : void 0,
+          Zs = arguments.length > 10 && void 0 !== arguments[10] && arguments[10];
+        if (ns < 0) {
+          const ss = ws;
+          ws = Gs, Gs = ss, ns = -ns
         }
-        nN > eN && (ON = -ON), KN && this.stopAnimation(NN, void 0, HN), uN || (uN = new sN(this, NN, nN, eN, tN, ON, VN, void 0, FN, fN));
-        const rN = !HN || HN(NN);
-        if (NN.animations && rN && uN.appendAnimations(NN, NN.animations), NN.getAnimatables) {
-          const fN = NN.getAnimatables();
-          for (let NN = 0; NN < fN.length; NN++) this.beginAnimation(fN[NN], nN, eN, tN, ON, VN, uN, KN, HN, FN)
+        ws > Gs && (ns = -ns), Ks && this.stopAnimation(ss, void 0, bs), Es || (Es = new Is(this, ss, ws, Gs, us, ns, cs, void 0, os, Zs));
+        const Us = !bs || bs(ss);
+        if (ss.animations && Us && Es.appendAnimations(ss, ss.animations), ss.getAnimatables) {
+          const Zs = ss.getAnimatables();
+          for (let ss = 0; ss < Zs.length; ss++) this.beginAnimation(Zs[ss], ws, Gs, us, ns, cs, Es, Ks, bs, os)
         }
-        return uN.reset(), uN
-      }, NN.prototype.beginHierarchyAnimation = function(NN, nN, eN, tN, ON) {
-        let VN = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 1,
-          uN = arguments.length > 6 ? arguments[6] : void 0,
-          KN = arguments.length > 7 ? arguments[7] : void 0,
-          HN = !(arguments.length > 8 && void 0 !== arguments[8]) || arguments[8],
-          FN = arguments.length > 9 ? arguments[9] : void 0,
-          fN = arguments.length > 11 && void 0 !== arguments[11] && arguments[11];
-        const rN = NN.getDescendants(nN),
-          dN = [];
-        dN.push(this.beginAnimation(NN, eN, tN, ON, VN, uN, KN, HN, FN, void 0, fN));
-        for (const LN of rN) dN.push(this.beginAnimation(LN, eN, tN, ON, VN, uN, KN, HN, FN, void 0, fN));
-        return dN
-      }, NN.prototype.beginDirectAnimation = function(NN, nN, eN, tN, ON) {
-        let VN = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 1;
-        if (VN < 0) {
-          const NN = eN;
-          eN = tN, tN = NN, VN = -VN
+        return Es.reset(), Es
+      }, ss.prototype.beginHierarchyAnimation = function(ss, ws, Gs, us, ns) {
+        let cs = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 1,
+          Es = arguments.length > 6 ? arguments[6] : void 0,
+          Ks = arguments.length > 7 ? arguments[7] : void 0,
+          bs = !(arguments.length > 8 && void 0 !== arguments[8]) || arguments[8],
+          os = arguments.length > 9 ? arguments[9] : void 0,
+          Zs = arguments.length > 11 && void 0 !== arguments[11] && arguments[11];
+        const Us = ss.getDescendants(ws),
+          Ps = [];
+        Ps.push(this.beginAnimation(ss, Gs, us, ns, cs, Es, Ks, bs, os, void 0, Zs));
+        for (const xs of Us) Ps.push(this.beginAnimation(xs, Gs, us, ns, cs, Es, Ks, bs, os, void 0, Zs));
+        return Ps
+      }, ss.prototype.beginDirectAnimation = function(ss, ws, Gs, us, ns) {
+        let cs = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 1;
+        if (cs < 0) {
+          const ss = Gs;
+          Gs = us, us = ss, cs = -cs
         }
-        eN > tN && (VN = -VN);
-        return new sN(this, NN, eN, tN, ON, VN, arguments.length > 6 ? arguments[6] : void 0, nN, arguments.length > 7 ? arguments[7] : void 0, arguments.length > 8 && void 0 !== arguments[8] && arguments[8])
-      }, NN.prototype.beginDirectHierarchyAnimation = function(NN, nN, eN, tN, ON, VN, uN, KN, HN) {
-        let FN = arguments.length > 9 && void 0 !== arguments[9] && arguments[9];
-        const fN = NN.getDescendants(nN),
-          rN = [];
-        rN.push(this.beginDirectAnimation(NN, eN, tN, ON, VN, uN, KN, HN, FN));
-        for (const dN of fN) rN.push(this.beginDirectAnimation(dN, eN, tN, ON, VN, uN, KN, HN, FN));
-        return rN
-      }, NN.prototype.getAnimatableByTarget = function(NN) {
-        for (let nN = 0; nN < this._activeAnimatables.length; nN++)
-          if (this._activeAnimatables[nN].target === NN) return this._activeAnimatables[nN];
+        Gs > us && (cs = -cs);
+        return new Is(this, ss, Gs, us, ns, cs, arguments.length > 6 ? arguments[6] : void 0, ws, arguments.length > 7 ? arguments[7] : void 0, arguments.length > 8 && void 0 !== arguments[8] && arguments[8])
+      }, ss.prototype.beginDirectHierarchyAnimation = function(ss, ws, Gs, us, ns, cs, Es, Ks, bs) {
+        let os = arguments.length > 9 && void 0 !== arguments[9] && arguments[9];
+        const Zs = ss.getDescendants(ws),
+          Us = [];
+        Us.push(this.beginDirectAnimation(ss, Gs, us, ns, cs, Es, Ks, bs, os));
+        for (const Ps of Zs) Us.push(this.beginDirectAnimation(Ps, Gs, us, ns, cs, Es, Ks, bs, os));
+        return Us
+      }, ss.prototype.getAnimatableByTarget = function(ss) {
+        for (let ws = 0; ws < this._activeAnimatables.length; ws++)
+          if (this._activeAnimatables[ws].target === ss) return this._activeAnimatables[ws];
         return null
-      }, NN.prototype.getAllAnimatablesByTarget = function(NN) {
-        const nN = [];
-        for (let eN = 0; eN < this._activeAnimatables.length; eN++) this._activeAnimatables[eN].target === NN && nN.push(this._activeAnimatables[eN]);
-        return nN
-      }, NN.prototype.stopAnimation = function(NN, nN, eN) {
-        const tN = this.getAllAnimatablesByTarget(NN);
-        for (const ON of tN) ON.stop(nN, eN)
-      }, NN.prototype.stopAllAnimations = function() {
+      }, ss.prototype.getAllAnimatablesByTarget = function(ss) {
+        const ws = [];
+        for (let Gs = 0; Gs < this._activeAnimatables.length; Gs++) this._activeAnimatables[Gs].target === ss && ws.push(this._activeAnimatables[Gs]);
+        return ws
+      }, ss.prototype.stopAnimation = function(ss, ws, Gs) {
+        const us = this.getAllAnimatablesByTarget(ss);
+        for (const ns of us) ns.stop(ws, Gs)
+      }, ss.prototype.stopAllAnimations = function() {
         if (this._activeAnimatables) {
-          for (let NN = 0; NN < this._activeAnimatables.length; NN++) this._activeAnimatables[NN].stop(void 0, void 0, !0);
+          for (let ss = 0; ss < this._activeAnimatables.length; ss++) this._activeAnimatables[ss].stop(void 0, void 0, !0);
           this._activeAnimatables.length = 0
         }
-        for (const NN of this.animationGroups) NN.stop()
+        for (const ss of this.animationGroups) ss.stop()
       })
     }
-    sN.ProcessPausedAnimatables = !1;
-    var CN, MN = eN(41267),
-      DN = eN(44993),
-      pN = eN(44658);
-    class vN extends DN.e {
+    Is.ProcessPausedAnimatables = !1;
+    var Ts, hs = Gs(41101),
+      Ss = Gs(44736),
+      ts = Gs(44391);
+    class Rs extends Ss.b {
       get _matrix() {
         return this._compose(), this._localMatrix
       }
-      set _matrix(NN) {
-        (NN.updateFlag !== this._localMatrix.updateFlag || this._needToCompose) && (this._needToCompose = !1, this._localMatrix.bS(NN), this._markAsDirtyAndDecompose())
+      set _matrix(ss) {
+        (ss.updateFlag !== this._localMatrix.updateFlag || this._needToCompose) && (this._needToCompose = !1, this._localMatrix.iW(ss), this._markAsDirtyAndDecompose())
       }
-      constructor(NN, nN) {
-        let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-          tN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
-          ON = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
-          uN = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
-          KN = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null;
-        super(NN, nN.UW(), !1), this.name = NN, this.children = [], this.animations = [], this._index = null, this._scalingDeterminant = 1, this._needToDecompose = !0, this._needToCompose = !1, this._linkedTransformNode = null, this._waitingTransformNodeId = null, this._waitingTransformNodeUniqueId = null, this._skeleton = nN, this._localMatrix = tN?.clone() ?? VN.d.Identity(), this._restMatrix = ON ?? this._localMatrix.clone(), this._bindMatrix = uN ?? this._localMatrix.clone(), this._index = KN, this._absoluteMatrix = new VN.d, this._absoluteBindMatrix = new VN.d, this._absoluteInverseBindMatrix = new VN.d, this._finalMatrix = new VN.d, nN.bones.push(this), this.setParent(eN, !1), this._updateAbsoluteBindMatrices()
+      constructor(ss, ws) {
+        let Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+          us = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
+          ns = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+          Es = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+          Ks = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null;
+        super(ss, ws.RY(), !1), this.name = ss, this.children = [], this.animations = [], this._index = null, this._scalingDeterminant = 1, this._needToDecompose = !0, this._needToCompose = !1, this._linkedTransformNode = null, this._waitingTransformNodeId = null, this._waitingTransformNodeUniqueId = null, this._skeleton = ws, this._localMatrix = us?.clone() ?? cs.d.Identity(), this._restMatrix = ns ?? this._localMatrix.clone(), this._bindMatrix = Es ?? this._localMatrix.clone(), this._index = Ks, this._absoluteMatrix = new cs.d, this._absoluteBindMatrix = new cs.d, this._absoluteInverseBindMatrix = new cs.d, this._finalMatrix = new cs.d, ws.bones.push(this), this.setParent(Gs, !1), this._updateAbsoluteBindMatrices()
       }
       getClassName() {
         return "Bone"
@@ -2460,16 +2460,16 @@ export const modules = {
       getIndex() {
         return null === this._index ? this.getSkeleton().bones.indexOf(this) : this._index
       }
-      set parent(NN) {
-        this.setParent(NN)
+      set parent(ss) {
+        this.setParent(ss)
       }
-      setParent(NN) {
-        let nN = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        if (this.parent !== NN) {
+      setParent(ss) {
+        let ws = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        if (this.parent !== ss) {
           if (this.parent) {
-            const NN = this.parent.children.indexOf(this); - 1 !== NN && this.parent.children.splice(NN, 1)
+            const ss = this.parent.children.indexOf(this); - 1 !== ss && this.parent.children.splice(ss, 1)
           }
-          this._parentNode = NN, this.parent && this.parent.children.push(this), nN && this._updateAbsoluteBindMatrices(), this.FVN()
+          this._parentNode = ss, this.parent && this.parent.children.push(this), ws && this._updateAbsoluteBindMatrices(), this.hcs()
         }
       }
       getLocalMatrix() {
@@ -2487,20 +2487,20 @@ export const modules = {
       getRestPose() {
         return this.getRestMatrix()
       }
-      setRestMatrix(NN) {
-        this._restMatrix.bS(NN)
+      setRestMatrix(ss) {
+        this._restMatrix.iW(ss)
       }
-      setRestPose(NN) {
-        this.setRestMatrix(NN)
+      setRestPose(ss) {
+        this.setRestMatrix(ss)
       }
       getBindPose() {
         return this.getBindMatrix()
       }
-      setBindMatrix(NN) {
-        this.OtN(NN)
+      setBindMatrix(ss) {
+        this.kus(ss)
       }
-      setBindPose(NN) {
-        this.setBindMatrix(NN)
+      setBindPose(ss) {
+        this.setBindMatrix(ss)
       }
       getFinalMatrix() {
         return this._finalMatrix
@@ -2510,10 +2510,10 @@ export const modules = {
       }
       returnToRest() {
         if (this._linkedTransformNode) {
-          const NN = VN.m.AB[0],
-            nN = VN.m.Quaternion[0],
-            eN = VN.m.AB[1];
-          this.getRestMatrix().decompose(NN, nN, eN), this._linkedTransformNode.position.bS(eN), this._linkedTransformNode.rotationQuaternion = this._linkedTransformNode.rotationQuaternion ?? VN.f.Identity(), this._linkedTransformNode.rotationQuaternion.bS(nN), this._linkedTransformNode.pr.bS(NN)
+          const ss = cs.l.AP[0],
+            ws = cs.l.Quaternion[0],
+            Gs = cs.l.AP[1];
+          this.getRestMatrix().decompose(ss, ws, Gs), this._linkedTransformNode.position.iW(Gs), this._linkedTransformNode.rotationQuaternion = this._linkedTransformNode.rotationQuaternion ?? cs.g.Identity(), this._linkedTransformNode.rotationQuaternion.iW(ws), this._linkedTransformNode.Ro.iW(ss)
         } else this._matrix = this._restMatrix
       }
       getAbsoluteInverseBindMatrix() {
@@ -2528,565 +2528,565 @@ export const modules = {
       getAbsoluteTransform() {
         return this.getAbsoluteMatrix()
       }
-      linkTransformNode(NN) {
-        this._linkedTransformNode && this._skeleton._numBonesWithLinkedTransformNode--, this._linkedTransformNode = NN, this._linkedTransformNode && this._skeleton._numBonesWithLinkedTransformNode++
+      linkTransformNode(ss) {
+        this._linkedTransformNode && this._skeleton._numBonesWithLinkedTransformNode--, this._linkedTransformNode = ss, this._linkedTransformNode && this._skeleton._numBonesWithLinkedTransformNode++
       }
       getTransformNode() {
         return this._linkedTransformNode
       }
       get position() {
-        return this._decompose(), this.JON
+        return this._decompose(), this.Rns
       }
-      set position(NN) {
-        this._decompose(), this.JON.bS(NN), this._markAsDirtyAndCompose()
+      set position(ss) {
+        this._decompose(), this.Rns.iW(ss), this._markAsDirtyAndCompose()
       }
       get rotation() {
         return this.getRotation()
       }
-      set rotation(NN) {
-        this.setRotation(NN)
+      set rotation(ss) {
+        this.setRotation(ss)
       }
       get rotationQuaternion() {
         return this._decompose(), this._localRotation
       }
-      set rotationQuaternion(NN) {
-        this.setRotationQuaternion(NN)
+      set rotationQuaternion(ss) {
+        this.setRotationQuaternion(ss)
       }
-      get pr() {
+      get Ro() {
         return this.getScale()
       }
-      set pr(NN) {
-        this.setScale(NN)
+      set Ro(ss) {
+        this.setScale(ss)
       }
       get animationPropertiesOverride() {
         return this._skeleton.animationPropertiesOverride
       }
       _decompose() {
-        this._needToDecompose && (this._needToDecompose = !1, this._localScaling || (this._localScaling = VN.q.Zero(), this._localRotation = VN.f.Zero(), this.JON = VN.q.Zero()), this._localMatrix.decompose(this._localScaling, this._localRotation, this.JON))
+        this._needToDecompose && (this._needToDecompose = !1, this._localScaling || (this._localScaling = cs.o.Zero(), this._localRotation = cs.g.Zero(), this.Rns = cs.o.Zero()), this._localMatrix.decompose(this._localScaling, this._localRotation, this.Rns))
       }
       _compose() {
-        this._needToCompose && (this._localScaling ? (this._needToCompose = !1, VN.d.ComposeToRef(this._localScaling, this._localRotation, this.JON, this._localMatrix)) : this._needToCompose = !1)
+        this._needToCompose && (this._localScaling ? (this._needToCompose = !1, cs.d.ComposeToRef(this._localScaling, this._localRotation, this.Rns, this._localMatrix)) : this._needToCompose = !1)
       }
-      OtN(NN) {
-        let nN = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
-          eN = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
-        this._bindMatrix.bS(NN), nN && this._updateAbsoluteBindMatrices(), eN ? this._matrix = NN : this.FVN()
+      kus(ss) {
+        let ws = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
+          Gs = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+        this._bindMatrix.iW(ss), ws && this._updateAbsoluteBindMatrices(), Gs ? this._matrix = ss : this.hcs()
       }
-      _updateAbsoluteBindMatrices(NN) {
-        let nN = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        if (NN || (NN = this._bindMatrix), this.parent ? NN.multiplyToRef(this.parent._absoluteBindMatrix, this._absoluteBindMatrix) : this._absoluteBindMatrix.bS(NN), this._absoluteBindMatrix.invertToRef(this._absoluteInverseBindMatrix), nN)
-          for (let eN = 0; eN < this.children.length; eN++) this.children[eN]._updateAbsoluteBindMatrices();
+      _updateAbsoluteBindMatrices(ss) {
+        let ws = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        if (ss || (ss = this._bindMatrix), this.parent ? ss.multiplyToRef(this.parent._absoluteBindMatrix, this._absoluteBindMatrix) : this._absoluteBindMatrix.iW(ss), this._absoluteBindMatrix.invertToRef(this._absoluteInverseBindMatrix), ws)
+          for (let Gs = 0; Gs < this.children.length; Gs++) this.children[Gs]._updateAbsoluteBindMatrices();
         this._scalingDeterminant = this._absoluteBindMatrix.determinant() < 0 ? -1 : 1
       }
-      FVN() {
+      hcs() {
         return this._currentRenderId++, this._childUpdateId++, this._skeleton._markAsDirty(), this
       }
       _markAsDirtyAndCompose() {
-        this.FVN(), this._needToCompose = !0
+        this.hcs(), this._needToCompose = !0
       }
       _markAsDirtyAndDecompose() {
-        this.FVN(), this._needToDecompose = !0
+        this.hcs(), this._needToDecompose = !0
       }
-      _updatePosition(NN) {
-        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          eN = arguments.length > 2 ? arguments[2] : void 0,
-          tN = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
-        const ON = this.getLocalMatrix();
-        if (0 == nN) tN ? (ON.addAtIndex(12, NN.x), ON.addAtIndex(13, NN.y), ON.addAtIndex(14, NN.z)) : ON.setTranslationFromFloats(NN.x, NN.y, NN.z);
+      _updatePosition(ss) {
+        let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          Gs = arguments.length > 2 ? arguments[2] : void 0,
+          us = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+        const ns = this.getLocalMatrix();
+        if (0 == ws) us ? (ns.addAtIndex(12, ss.x), ns.addAtIndex(13, ss.y), ns.addAtIndex(14, ss.z)) : ns.setTranslationFromFloats(ss.x, ss.y, ss.z);
         else {
-          const nN = vN._TmpMats[0],
-            uN = vN._TmpVecs[0];
-          this.parent ? (nN.bS(this.parent.getAbsoluteMatrix()), eN && nN.multiplyToRef(eN.getWorldMatrix(), nN)) : VN.d.IdentityToRef(nN), tN && nN.setTranslationFromFloats(0, 0, 0), nN.invert(), VN.q.TransformCoordinatesToRef(NN, nN, uN), tN ? (ON.addAtIndex(12, uN.x), ON.addAtIndex(13, uN.y), ON.addAtIndex(14, uN.z)) : ON.setTranslationFromFloats(uN.x, uN.y, uN.z)
+          const ws = Rs._TmpMats[0],
+            Es = Rs._TmpVecs[0];
+          this.parent ? (ws.iW(this.parent.getAbsoluteMatrix()), Gs && ws.multiplyToRef(Gs.getWorldMatrix(), ws)) : cs.d.IdentityToRef(ws), us && ws.setTranslationFromFloats(0, 0, 0), ws.invert(), cs.o.TransformCoordinatesToRef(ss, ws, Es), us ? (ns.addAtIndex(12, Es.x), ns.addAtIndex(13, Es.y), ns.addAtIndex(14, Es.z)) : ns.setTranslationFromFloats(Es.x, Es.y, Es.z)
         }
         this._markAsDirtyAndDecompose()
       }
-      translate(NN) {
-        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          eN = arguments.length > 2 ? arguments[2] : void 0;
-        this._updatePosition(NN, nN, eN, !0)
+      translate(ss) {
+        let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          Gs = arguments.length > 2 ? arguments[2] : void 0;
+        this._updatePosition(ss, ws, Gs, !0)
       }
-      setPosition(NN) {
-        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          eN = arguments.length > 2 ? arguments[2] : void 0;
-        this._updatePosition(NN, nN, eN, !1)
+      setPosition(ss) {
+        let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          Gs = arguments.length > 2 ? arguments[2] : void 0;
+        this._updatePosition(ss, ws, Gs, !1)
       }
-      setAbsolutePosition(NN, nN) {
-        this.setPosition(NN, 1, nN)
+      setAbsolutePosition(ss, ws) {
+        this.setPosition(ss, 1, ws)
       }
-      scale(NN, nN, eN) {
-        let tN = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        const ON = this.getLocalMatrix(),
-          uN = vN._TmpMats[0];
-        VN.d.ScalingToRef(NN, nN, eN, uN), uN.multiplyToRef(ON, ON), uN.invert();
-        for (const VN of this.children) {
-          const tN = VN.getLocalMatrix();
-          tN.multiplyToRef(uN, tN), tN.multiplyAtIndex(12, NN), tN.multiplyAtIndex(13, nN), tN.multiplyAtIndex(14, eN), VN._markAsDirtyAndDecompose()
+      scale(ss, ws, Gs) {
+        let us = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        const ns = this.getLocalMatrix(),
+          Es = Rs._TmpMats[0];
+        cs.d.ScalingToRef(ss, ws, Gs, Es), Es.multiplyToRef(ns, ns), Es.invert();
+        for (const cs of this.children) {
+          const us = cs.getLocalMatrix();
+          us.multiplyToRef(Es, us), us.multiplyAtIndex(12, ss), us.multiplyAtIndex(13, ws), us.multiplyAtIndex(14, Gs), cs._markAsDirtyAndDecompose()
         }
-        if (this._markAsDirtyAndDecompose(), tN)
-          for (const VN of this.children) VN.scale(NN, nN, eN, tN)
+        if (this._markAsDirtyAndDecompose(), us)
+          for (const cs of this.children) cs.scale(ss, ws, Gs, us)
       }
-      setScale(NN) {
-        this._decompose(), this._localScaling.bS(NN), this._markAsDirtyAndCompose()
+      setScale(ss) {
+        this._decompose(), this._localScaling.iW(ss), this._markAsDirtyAndCompose()
       }
       getScale() {
         return this._decompose(), this._localScaling
       }
-      getScaleToRef(NN) {
-        this._decompose(), NN.bS(this._localScaling)
+      getScaleToRef(ss) {
+        this._decompose(), ss.iW(this._localScaling)
       }
-      setYawPitchRoll(NN, nN, eN) {
-        let tN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
-          ON = arguments.length > 4 ? arguments[4] : void 0;
-        if (0 === tN) {
-          const uN = vN._TmpQuat;
-          return VN.f.RotationYawPitchRollToRef(NN, nN, eN, uN), void this.setRotationQuaternion(uN, tN, ON)
+      setYawPitchRoll(ss, ws, Gs) {
+        let us = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
+          ns = arguments.length > 4 ? arguments[4] : void 0;
+        if (0 === us) {
+          const Es = Rs._TmpQuat;
+          return cs.g.RotationYawPitchRollToRef(ss, ws, Gs, Es), void this.setRotationQuaternion(Es, us, ns)
         }
-        const uN = vN._TmpMats[0];
-        if (!this._getAbsoluteInverseMatrixUnscaledToRef(uN, ON)) return;
-        const KN = vN._TmpMats[1];
-        VN.d.RotationYawPitchRollToRef(NN, nN, eN, KN), uN.multiplyToRef(KN, KN), this._rotateWithMatrix(KN, tN, ON)
+        const Es = Rs._TmpMats[0];
+        if (!this._getAbsoluteInverseMatrixUnscaledToRef(Es, ns)) return;
+        const Ks = Rs._TmpMats[1];
+        cs.d.RotationYawPitchRollToRef(ss, ws, Gs, Ks), Es.multiplyToRef(Ks, Ks), this._rotateWithMatrix(Ks, us, ns)
       }
-      rotate(NN, nN) {
-        let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          tN = arguments.length > 3 ? arguments[3] : void 0;
-        const ON = vN._TmpMats[0];
-        ON.setTranslationFromFloats(0, 0, 0), VN.d.RotationAxisToRef(NN, nN, ON), this._rotateWithMatrix(ON, eN, tN)
+      rotate(ss, ws) {
+        let Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          us = arguments.length > 3 ? arguments[3] : void 0;
+        const ns = Rs._TmpMats[0];
+        ns.setTranslationFromFloats(0, 0, 0), cs.d.RotationAxisToRef(ss, ws, ns), this._rotateWithMatrix(ns, Gs, us)
       }
-      setAxisAngle(NN, nN) {
-        let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          tN = arguments.length > 3 ? arguments[3] : void 0;
-        if (0 === eN) {
-          const ON = vN._TmpQuat;
-          return VN.f.RotationAxisToRef(NN, nN, ON), void this.setRotationQuaternion(ON, eN, tN)
+      setAxisAngle(ss, ws) {
+        let Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          us = arguments.length > 3 ? arguments[3] : void 0;
+        if (0 === Gs) {
+          const ns = Rs._TmpQuat;
+          return cs.g.RotationAxisToRef(ss, ws, ns), void this.setRotationQuaternion(ns, Gs, us)
         }
-        const ON = vN._TmpMats[0];
-        if (!this._getAbsoluteInverseMatrixUnscaledToRef(ON, tN)) return;
-        const uN = vN._TmpMats[1];
-        VN.d.RotationAxisToRef(NN, nN, uN), ON.multiplyToRef(uN, uN), this._rotateWithMatrix(uN, eN, tN)
+        const ns = Rs._TmpMats[0];
+        if (!this._getAbsoluteInverseMatrixUnscaledToRef(ns, us)) return;
+        const Es = Rs._TmpMats[1];
+        cs.d.RotationAxisToRef(ss, ws, Es), ns.multiplyToRef(Es, Es), this._rotateWithMatrix(Es, Gs, us)
       }
-      setRotation(NN) {
-        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          eN = arguments.length > 2 ? arguments[2] : void 0;
-        this.setYawPitchRoll(NN.y, NN.x, NN.z, nN, eN)
+      setRotation(ss) {
+        let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          Gs = arguments.length > 2 ? arguments[2] : void 0;
+        this.setYawPitchRoll(ss.y, ss.x, ss.z, ws, Gs)
       }
-      setRotationQuaternion(NN) {
-        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          eN = arguments.length > 2 ? arguments[2] : void 0;
-        if (0 === nN) return this._decompose(), this._localRotation.bS(NN), void this._markAsDirtyAndCompose();
-        const tN = vN._TmpMats[0];
-        if (!this._getAbsoluteInverseMatrixUnscaledToRef(tN, eN)) return;
-        const ON = vN._TmpMats[1];
-        VN.d.FromQuaternionToRef(NN, ON), tN.multiplyToRef(ON, ON), this._rotateWithMatrix(ON, nN, eN)
+      setRotationQuaternion(ss) {
+        let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          Gs = arguments.length > 2 ? arguments[2] : void 0;
+        if (0 === ws) return this._decompose(), this._localRotation.iW(ss), void this._markAsDirtyAndCompose();
+        const us = Rs._TmpMats[0];
+        if (!this._getAbsoluteInverseMatrixUnscaledToRef(us, Gs)) return;
+        const ns = Rs._TmpMats[1];
+        cs.d.FromQuaternionToRef(ss, ns), us.multiplyToRef(ns, ns), this._rotateWithMatrix(ns, ws, Gs)
       }
-      setRotationMatrix(NN) {
-        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          eN = arguments.length > 2 ? arguments[2] : void 0;
-        if (0 === nN) {
-          const tN = vN._TmpQuat;
-          return VN.f.FromRotationMatrixToRef(NN, tN), void this.setRotationQuaternion(tN, nN, eN)
+      setRotationMatrix(ss) {
+        let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          Gs = arguments.length > 2 ? arguments[2] : void 0;
+        if (0 === ws) {
+          const us = Rs._TmpQuat;
+          return cs.g.FromRotationMatrixToRef(ss, us), void this.setRotationQuaternion(us, ws, Gs)
         }
-        const tN = vN._TmpMats[0];
-        if (!this._getAbsoluteInverseMatrixUnscaledToRef(tN, eN)) return;
-        const ON = vN._TmpMats[1];
-        ON.bS(NN), tN.multiplyToRef(NN, ON), this._rotateWithMatrix(ON, nN, eN)
+        const us = Rs._TmpMats[0];
+        if (!this._getAbsoluteInverseMatrixUnscaledToRef(us, Gs)) return;
+        const ns = Rs._TmpMats[1];
+        ns.iW(ss), us.multiplyToRef(ss, ns), this._rotateWithMatrix(ns, ws, Gs)
       }
-      _rotateWithMatrix(NN) {
-        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          eN = arguments.length > 2 ? arguments[2] : void 0;
-        const tN = this.getLocalMatrix(),
-          ON = tN.m[12],
-          VN = tN.m[13],
-          uN = tN.m[14],
-          KN = this.getParent(),
-          HN = vN._TmpMats[3],
-          FN = vN._TmpMats[4];
-        KN && 1 == nN ? (eN ? (HN.bS(eN.getWorldMatrix()), KN.getAbsoluteMatrix().multiplyToRef(HN, HN)) : HN.bS(KN.getAbsoluteMatrix()), FN.bS(HN), FN.invert(), tN.multiplyToRef(HN, tN), tN.multiplyToRef(NN, tN), tN.multiplyToRef(FN, tN)) : 1 == nN && eN ? (HN.bS(eN.getWorldMatrix()), FN.bS(HN), FN.invert(), tN.multiplyToRef(HN, tN), tN.multiplyToRef(NN, tN), tN.multiplyToRef(FN, tN)) : tN.multiplyToRef(NN, tN), tN.setTranslationFromFloats(ON, VN, uN), this._markAsDirtyAndDecompose()
+      _rotateWithMatrix(ss) {
+        let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          Gs = arguments.length > 2 ? arguments[2] : void 0;
+        const us = this.getLocalMatrix(),
+          ns = us.m[12],
+          cs = us.m[13],
+          Es = us.m[14],
+          Ks = this.getParent(),
+          bs = Rs._TmpMats[3],
+          os = Rs._TmpMats[4];
+        Ks && 1 == ws ? (Gs ? (bs.iW(Gs.getWorldMatrix()), Ks.getAbsoluteMatrix().multiplyToRef(bs, bs)) : bs.iW(Ks.getAbsoluteMatrix()), os.iW(bs), os.invert(), us.multiplyToRef(bs, us), us.multiplyToRef(ss, us), us.multiplyToRef(os, us)) : 1 == ws && Gs ? (bs.iW(Gs.getWorldMatrix()), os.iW(bs), os.invert(), us.multiplyToRef(bs, us), us.multiplyToRef(ss, us), us.multiplyToRef(os, us)) : us.multiplyToRef(ss, us), us.setTranslationFromFloats(ns, cs, Es), this._markAsDirtyAndDecompose()
       }
-      _getAbsoluteInverseMatrixUnscaledToRef(NN, nN) {
-        const eN = vN._TmpMats[2];
-        return NN.bS(this.getAbsoluteMatrix()), nN ? (NN.multiplyToRef(nN.getWorldMatrix(), NN), VN.d.ScalingToRef(nN.pr.x, nN.pr.y, nN.pr.z, eN)) : VN.d.IdentityToRef(eN), NN.invert(), !isNaN(NN.m[0]) && (eN.multiplyAtIndex(0, this._scalingDeterminant), NN.multiplyToRef(eN, NN), !0)
+      _getAbsoluteInverseMatrixUnscaledToRef(ss, ws) {
+        const Gs = Rs._TmpMats[2];
+        return ss.iW(this.getAbsoluteMatrix()), ws ? (ss.multiplyToRef(ws.getWorldMatrix(), ss), cs.d.ScalingToRef(ws.Ro.x, ws.Ro.y, ws.Ro.z, Gs)) : cs.d.IdentityToRef(Gs), ss.invert(), !isNaN(ss.m[0]) && (Gs.multiplyAtIndex(0, this._scalingDeterminant), ss.multiplyToRef(Gs, ss), !0)
       }
-      EY() {
-        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        const eN = VN.q.Zero();
-        return this.getPositionToRef(NN, nN, eN), eN
+      zC() {
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        const Gs = cs.o.Zero();
+        return this.getPositionToRef(ss, ws, Gs), Gs
       }
       getPositionToRef() {
-        let NN = arguments.length > 1 ? arguments[1] : void 0,
-          nN = arguments.length > 2 ? arguments[2] : void 0;
+        let ss = arguments.length > 1 ? arguments[1] : void 0,
+          ws = arguments.length > 2 ? arguments[2] : void 0;
         if (0 == (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0)) {
-          const NN = this.getLocalMatrix();
-          nN.x = NN.m[12], nN.y = NN.m[13], nN.z = NN.m[14]
+          const ss = this.getLocalMatrix();
+          ws.x = ss.m[12], ws.y = ss.m[13], ws.z = ss.m[14]
         } else {
-          const eN = vN._TmpMats[0].bS(this.getAbsoluteMatrix());
-          NN && eN.multiplyToRef(NN.getWorldMatrix(), eN), nN.x = eN.m[12], nN.y = eN.m[13], nN.z = eN.m[14]
+          const Gs = Rs._TmpMats[0].iW(this.getAbsoluteMatrix());
+          ss && Gs.multiplyToRef(ss.getWorldMatrix(), Gs), ws.x = Gs.m[12], ws.y = Gs.m[13], ws.z = Gs.m[14]
         }
       }
       getAbsolutePosition() {
-        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-        const nN = VN.q.Zero();
-        return this.getPositionToRef(1, NN, nN), nN
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+        const ws = cs.o.Zero();
+        return this.getPositionToRef(1, ss, ws), ws
       }
-      getAbsolutePositionToRef(NN, nN) {
-        this.getPositionToRef(1, NN, nN)
+      getAbsolutePositionToRef(ss, ws) {
+        this.getPositionToRef(1, ss, ws)
       }
       computeAbsoluteMatrices() {
         if (this._compose(), this.parent) this._localMatrix.multiplyToRef(this.parent._absoluteMatrix, this._absoluteMatrix);
         else {
-          this._absoluteMatrix.bS(this._localMatrix);
-          const NN = this._skeleton.getPoseMatrix();
-          NN && this._absoluteMatrix.multiplyToRef(NN, this._absoluteMatrix)
+          this._absoluteMatrix.iW(this._localMatrix);
+          const ss = this._skeleton.getPoseMatrix();
+          ss && this._absoluteMatrix.multiplyToRef(ss, this._absoluteMatrix)
         }
-        const NN = this.children,
-          nN = NN.length;
-        for (let eN = 0; eN < nN; eN++) NN[eN].computeAbsoluteMatrices()
+        const ss = this.children,
+          ws = ss.length;
+        for (let Gs = 0; Gs < ws; Gs++) ss[Gs].computeAbsoluteMatrices()
       }
       computeAbsoluteTransforms() {
         this.computeAbsoluteMatrices()
       }
-      inN(NN) {
-        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        const eN = VN.q.Zero();
-        return this.getDirectionToRef(NN, nN, eN), eN
+      Iws(ss) {
+        let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        const Gs = cs.o.Zero();
+        return this.getDirectionToRef(ss, ws, Gs), Gs
       }
-      getDirectionToRef(NN) {
-        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          eN = arguments.length > 2 ? arguments[2] : void 0;
-        const tN = vN._TmpMats[0].bS(this.getAbsoluteMatrix());
-        nN && tN.multiplyToRef(nN.getWorldMatrix(), tN), VN.q.TransformNormalToRef(NN, tN, eN), eN.normalize()
+      getDirectionToRef(ss) {
+        let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          Gs = arguments.length > 2 ? arguments[2] : void 0;
+        const us = Rs._TmpMats[0].iW(this.getAbsoluteMatrix());
+        ws && us.multiplyToRef(ws.getWorldMatrix(), us), cs.o.TransformNormalToRef(ss, us, Gs), Gs.normalize()
       }
       getRotation() {
-        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        const eN = VN.q.Zero();
-        return this.getRotationToRef(NN, nN, eN), eN
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        const Gs = cs.o.Zero();
+        return this.getRotationToRef(ss, ws, Gs), Gs
       }
       getRotationToRef() {
-        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          eN = arguments.length > 2 ? arguments[2] : void 0;
-        const tN = vN._TmpQuat;
-        this.getRotationQuaternionToRef(NN, nN, tN), tN.toEulerAnglesToRef(eN)
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          Gs = arguments.length > 2 ? arguments[2] : void 0;
+        const us = Rs._TmpQuat;
+        this.getRotationQuaternionToRef(ss, ws, us), us.toEulerAnglesToRef(Gs)
       }
       getRotationQuaternion() {
-        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        const eN = VN.f.Identity();
-        return this.getRotationQuaternionToRef(NN, nN, eN), eN
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        const Gs = cs.g.Identity();
+        return this.getRotationQuaternionToRef(ss, ws, Gs), Gs
       }
       getRotationQuaternionToRef() {
-        let NN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          nN = arguments.length > 2 ? arguments[2] : void 0;
-        if (0 == (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0)) this._decompose(), nN.bS(this._localRotation);
+        let ss = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          ws = arguments.length > 2 ? arguments[2] : void 0;
+        if (0 == (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0)) this._decompose(), ws.iW(this._localRotation);
         else {
-          const eN = vN._TmpMats[0],
-            tN = this.getAbsoluteMatrix();
-          NN ? tN.multiplyToRef(NN.getWorldMatrix(), eN) : eN.bS(tN), eN.multiplyAtIndex(0, this._scalingDeterminant), eN.multiplyAtIndex(1, this._scalingDeterminant), eN.multiplyAtIndex(2, this._scalingDeterminant), eN.decompose(void 0, nN, void 0)
+          const Gs = Rs._TmpMats[0],
+            us = this.getAbsoluteMatrix();
+          ss ? us.multiplyToRef(ss.getWorldMatrix(), Gs) : Gs.iW(us), Gs.multiplyAtIndex(0, this._scalingDeterminant), Gs.multiplyAtIndex(1, this._scalingDeterminant), Gs.multiplyAtIndex(2, this._scalingDeterminant), Gs.decompose(void 0, ws, void 0)
         }
       }
       getRotationMatrix() {
-        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          nN = arguments.length > 1 ? arguments[1] : void 0;
-        const eN = VN.d.Identity();
-        return this.getRotationMatrixToRef(NN, nN, eN), eN
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          ws = arguments.length > 1 ? arguments[1] : void 0;
+        const Gs = cs.d.Identity();
+        return this.getRotationMatrixToRef(ss, ws, Gs), Gs
       }
       getRotationMatrixToRef() {
-        let NN = arguments.length > 1 ? arguments[1] : void 0,
-          nN = arguments.length > 2 ? arguments[2] : void 0;
-        if (0 == (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0)) this.getLocalMatrix().getRotationMatrixToRef(nN);
+        let ss = arguments.length > 1 ? arguments[1] : void 0,
+          ws = arguments.length > 2 ? arguments[2] : void 0;
+        if (0 == (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0)) this.getLocalMatrix().getRotationMatrixToRef(ws);
         else {
-          const eN = vN._TmpMats[0],
-            tN = this.getAbsoluteMatrix();
-          NN ? tN.multiplyToRef(NN.getWorldMatrix(), eN) : eN.bS(tN), eN.multiplyAtIndex(0, this._scalingDeterminant), eN.multiplyAtIndex(1, this._scalingDeterminant), eN.multiplyAtIndex(2, this._scalingDeterminant), eN.getRotationMatrixToRef(nN)
+          const Gs = Rs._TmpMats[0],
+            us = this.getAbsoluteMatrix();
+          ss ? us.multiplyToRef(ss.getWorldMatrix(), Gs) : Gs.iW(us), Gs.multiplyAtIndex(0, this._scalingDeterminant), Gs.multiplyAtIndex(1, this._scalingDeterminant), Gs.multiplyAtIndex(2, this._scalingDeterminant), Gs.getRotationMatrixToRef(ws)
         }
       }
-      getAbsolutePositionFromLocal(NN) {
-        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        const eN = VN.q.Zero();
-        return this.getAbsolutePositionFromLocalToRef(NN, nN, eN), eN
+      getAbsolutePositionFromLocal(ss) {
+        let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        const Gs = cs.o.Zero();
+        return this.getAbsolutePositionFromLocalToRef(ss, ws, Gs), Gs
       }
-      getAbsolutePositionFromLocalToRef(NN) {
-        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          eN = arguments.length > 2 ? arguments[2] : void 0;
-        const tN = vN._TmpMats[0].bS(this.getAbsoluteMatrix());
-        nN && tN.multiplyToRef(nN.getWorldMatrix(), tN), VN.q.TransformCoordinatesToRef(NN, tN, eN)
+      getAbsolutePositionFromLocalToRef(ss) {
+        let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          Gs = arguments.length > 2 ? arguments[2] : void 0;
+        const us = Rs._TmpMats[0].iW(this.getAbsoluteMatrix());
+        ws && us.multiplyToRef(ws.getWorldMatrix(), us), cs.o.TransformCoordinatesToRef(ss, us, Gs)
       }
-      getLocalPositionFromAbsolute(NN) {
-        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        const eN = VN.q.Zero();
-        return this.getLocalPositionFromAbsoluteToRef(NN, nN, eN), eN
+      getLocalPositionFromAbsolute(ss) {
+        let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        const Gs = cs.o.Zero();
+        return this.getLocalPositionFromAbsoluteToRef(ss, ws, Gs), Gs
       }
-      getLocalPositionFromAbsoluteToRef(NN) {
-        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          eN = arguments.length > 2 ? arguments[2] : void 0;
-        const tN = vN._TmpMats[0].bS(this.getAbsoluteMatrix());
-        nN && tN.multiplyToRef(nN.getWorldMatrix(), tN), tN.invert(), VN.q.TransformCoordinatesToRef(NN, tN, eN)
+      getLocalPositionFromAbsoluteToRef(ss) {
+        let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          Gs = arguments.length > 2 ? arguments[2] : void 0;
+        const us = Rs._TmpMats[0].iW(this.getAbsoluteMatrix());
+        ws && us.multiplyToRef(ws.getWorldMatrix(), us), us.invert(), cs.o.TransformCoordinatesToRef(ss, us, Gs)
       }
       setCurrentPoseAsRest() {
         this.setRestMatrix(this.getLocalMatrix())
       }
       dispose() {
         this._linkedTransformNode = null;
-        const NN = this._skeleton.bones.indexOf(this);
-        if (-1 !== NN && this._skeleton.bones.splice(NN, 1), this._parentNode && this._parentNode.children) {
-          const NN = this._parentNode.children,
-            nN = NN.indexOf(this); - 1 !== nN && NN.splice(nN, 1)
+        const ss = this._skeleton.bones.indexOf(this);
+        if (-1 !== ss && this._skeleton.bones.splice(ss, 1), this._parentNode && this._parentNode.children) {
+          const ss = this._parentNode.children,
+            ws = ss.indexOf(this); - 1 !== ws && ss.splice(ws, 1)
         }
         super.dispose()
       }
     }
-    vN._TmpVecs = (0, MN.e)(2, VN.q.Zero), vN._TmpQuat = VN.f.Identity(), vN._TmpMats = (0, MN.e)(5, VN.d.Identity), (CN = vN.prototype).copyAnimationRange ?? (CN.copyAnimationRange = (0, pN.i)("Bone", "copyAnimationRange"));
-    var IN = eN(44867);
-    let SN = !1;
-    var kN = eN(44749),
-      UN = eN(45098),
-      QN = eN(45110),
-      lN = eN(45104),
-      xN = eN(44894);
+    Rs._TmpVecs = (0, hs.b)(2, cs.o.Zero), Rs._TmpQuat = cs.g.Identity(), Rs._TmpMats = (0, hs.b)(5, cs.d.Identity), (Ts = Rs.prototype).copyAnimationRange ?? (Ts.copyAnimationRange = (0, ts.j)("Bone", "copyAnimationRange"));
+    var Ws = Gs(44595);
+    let Vs = !1;
+    var Ls = Gs(44474),
+      ps = Gs(44823),
+      vs = Gs(44839),
+      Ys = Gs(44832),
+      as = Gs(44638);
 
-    function aN(NN, nN) {
-      const eN = (0, LN.RandomRange)(0, 1);
-      fN.f.LerpToRef(nN.color1, nN.color2, eN, NN.color)
+    function fs(ss, ws) {
+      const Gs = (0, xs.RandomRange)(0, 1);
+      Zs.e.LerpToRef(ws.color1, ws.color2, Gs, ss.color)
     }
 
-    function PN(NN, nN) {
-      nN.colorDead.subtractToRef(NN.color, nN._colorDiff), nN._colorDiff.scaleToRef(1 / NN.lifeTime, NN.colorStep)
+    function Ns(ss, ws) {
+      ws.colorDead.subtractToRef(ss.color, ws._colorDiff), ws._colorDiff.scaleToRef(1 / ss.lifeTime, ss.colorStep)
     }
 
-    function EN(NN, nN) {
-      NN._properties.currentColorGradient = nN._colorGradients[0], NN._properties.currentColorGradient.getColorToRef(NN.color), NN._properties.currentColor1.bS(NN.color), nN._colorGradients.length > 1 ? nN._colorGradients[1].getColorToRef(NN._properties.currentColor2) : NN._properties.currentColor2.bS(NN.color)
+    function Xs(ss, ws) {
+      ss._properties.currentColorGradient = ws._colorGradients[0], ss._properties.currentColorGradient.getColorToRef(ss.color), ss._properties.currentColor1.iW(ss.color), ws._colorGradients.length > 1 ? ws._colorGradients[1].getColorToRef(ss._properties.currentColor2) : ss._properties.currentColor2.iW(ss.color)
     }
 
-    function mN(NN, nN) {
-      const eN = nN._colorGradients;
-      tN.l.GetCurrentGradient(nN._ratio, eN, ((nN, eN, tN) => {
-        nN !== NN._properties.currentColorGradient && (NN._properties.currentColor1.bS(NN._properties.currentColor2), eN.getColorToRef(NN._properties.currentColor2), NN._properties.currentColorGradient = nN), fN.f.LerpToRef(NN._properties.currentColor1, NN._properties.currentColor2, tN, NN.color), NN.color.a < 0 && (NN.color.a = 0)
+    function As(ss, ws) {
+      const Gs = ws._colorGradients;
+      us.n.GetCurrentGradient(ws._ratio, Gs, ((ws, Gs, us) => {
+        ws !== ss._properties.currentColorGradient && (ss._properties.currentColor1.iW(ss._properties.currentColor2), Gs.getColorToRef(ss._properties.currentColor2), ss._properties.currentColorGradient = ws), Zs.e.LerpToRef(ss._properties.currentColor1, ss._properties.currentColor2, us, ss.color), ss.color.a < 0 && (ss.color.a = 0)
       }))
     }
 
-    function WN(NN, nN) {
-      NN.colorStep.scaleToRef(nN._scaledUpdateSpeed, nN._scaledColorStep), NN.color.addInPlace(nN._scaledColorStep), NN.color.a < 0 && (NN.color.a = 0)
+    function ds(ss, ws) {
+      ss.colorStep.scaleToRef(ws._scaledUpdateSpeed, ws._scaledColorStep), ss.color.addInPlace(ws._scaledColorStep), ss.color.a < 0 && (ss.color.a = 0)
     }
 
-    function zN(NN, nN) {
-      tN.l.GetCurrentGradient(nN._ratio, nN._angularSpeedGradients, ((nN, eN, tN) => {
-        nN !== NN._properties.currentAngularSpeedGradient && (NN._properties.currentAngularSpeed1 = NN._properties.currentAngularSpeed2, NN._properties.currentAngularSpeed2 = eN.getFactor(), NN._properties.currentAngularSpeedGradient = nN), NN.angularSpeed = (0, LN.Lerp)(NN._properties.currentAngularSpeed1, NN._properties.currentAngularSpeed2, tN)
+    function is(ss, ws) {
+      us.n.GetCurrentGradient(ws._ratio, ws._angularSpeedGradients, ((ws, Gs, us) => {
+        ws !== ss._properties.currentAngularSpeedGradient && (ss._properties.currentAngularSpeed1 = ss._properties.currentAngularSpeed2, ss._properties.currentAngularSpeed2 = Gs.getFactor(), ss._properties.currentAngularSpeedGradient = ws), ss.angularSpeed = (0, xs.Lerp)(ss._properties.currentAngularSpeed1, ss._properties.currentAngularSpeed2, us)
       }))
     }
 
-    function qN(NN, nN) {
-      NN.angle += NN.angularSpeed * nN._scaledUpdateSpeed
+    function sw(ss, ws) {
+      ss.angle += ss.angularSpeed * ws._scaledUpdateSpeed
     }
 
-    function AN(NN, nN) {
-      nN.particleEmitterType.startDirectionFunction(nN._emitterWorldMatrix, NN.direction, NN, nN.isLocal, nN._emitterInverseWorldMatrix)
+    function ww(ss, ws) {
+      ws.particleEmitterType.startDirectionFunction(ws._emitterWorldMatrix, ss.direction, ss, ws.isLocal, ws._emitterInverseWorldMatrix)
     }
 
-    function Nn(NN, nN) {
-      nN.startDirectionFunction(nN._emitterWorldMatrix, NN.direction, NN, nN.isLocal)
+    function Gw(ss, ws) {
+      ws.startDirectionFunction(ws._emitterWorldMatrix, ss.direction, ss, ws.isLocal)
     }
 
-    function nn(NN, nN) {
-      NN._properties.currentVelocityGradient = nN._velocityGradients[0], NN._properties.currentVelocity1 = NN._properties.currentVelocityGradient.getFactor(), nN._velocityGradients.length > 1 ? NN._properties.currentVelocity2 = nN._velocityGradients[1].getFactor() : NN._properties.currentVelocity2 = NN._properties.currentVelocity1
+    function uw(ss, ws) {
+      ss._properties.currentVelocityGradient = ws._velocityGradients[0], ss._properties.currentVelocity1 = ss._properties.currentVelocityGradient.getFactor(), ws._velocityGradients.length > 1 ? ss._properties.currentVelocity2 = ws._velocityGradients[1].getFactor() : ss._properties.currentVelocity2 = ss._properties.currentVelocity1
     }
 
-    function en(NN, nN) {
-      NN._properties.currentLimitVelocityGradient = nN._limitVelocityGradients[0], NN._properties.currentLimitVelocity1 = NN._properties.currentLimitVelocityGradient.getFactor(), nN._limitVelocityGradients.length > 1 ? NN._properties.currentLimitVelocity2 = nN._limitVelocityGradients[1].getFactor() : NN._properties.currentLimitVelocity2 = NN._properties.currentLimitVelocity1
+    function nw(ss, ws) {
+      ss._properties.currentLimitVelocityGradient = ws._limitVelocityGradients[0], ss._properties.currentLimitVelocity1 = ss._properties.currentLimitVelocityGradient.getFactor(), ws._limitVelocityGradients.length > 1 ? ss._properties.currentLimitVelocity2 = ws._limitVelocityGradients[1].getFactor() : ss._properties.currentLimitVelocity2 = ss._properties.currentLimitVelocity1
     }
 
-    function tn(NN, nN) {
-      tN.l.GetCurrentGradient(nN._ratio, nN._velocityGradients, ((nN, eN, tN) => {
-        nN !== NN._properties.currentVelocityGradient && (NN._properties.currentVelocity1 = NN._properties.currentVelocity2, NN._properties.currentVelocity2 = eN.getFactor(), NN._properties.currentVelocityGradient = nN), NN._properties.directionScale *= (0, LN.Lerp)(NN._properties.currentVelocity1, NN._properties.currentVelocity2, tN)
+    function Ew(ss, ws) {
+      us.n.GetCurrentGradient(ws._ratio, ws._velocityGradients, ((ws, Gs, us) => {
+        ws !== ss._properties.currentVelocityGradient && (ss._properties.currentVelocity1 = ss._properties.currentVelocity2, ss._properties.currentVelocity2 = Gs.getFactor(), ss._properties.currentVelocityGradient = ws), ss._properties.directionScale *= (0, xs.Lerp)(ss._properties.currentVelocity1, ss._properties.currentVelocity2, us)
       }))
     }
 
-    function On(NN, nN) {
-      tN.l.GetCurrentGradient(nN._ratio, nN._limitVelocityGradients, ((eN, tN, ON) => {
-        eN !== NN._properties.currentLimitVelocityGradient && (NN._properties.currentLimitVelocity1 = NN._properties.currentLimitVelocity2, NN._properties.currentLimitVelocity2 = tN.getFactor(), NN._properties.currentLimitVelocityGradient = eN);
-        const VN = (0, LN.Lerp)(NN._properties.currentLimitVelocity1, NN._properties.currentLimitVelocity2, ON);
-        NN.direction.length() > VN && NN.direction.scaleInPlace(nN.limitVelocityDamping)
+    function Jw(ss, ws) {
+      us.n.GetCurrentGradient(ws._ratio, ws._limitVelocityGradients, ((Gs, us, ns) => {
+        Gs !== ss._properties.currentLimitVelocityGradient && (ss._properties.currentLimitVelocity1 = ss._properties.currentLimitVelocity2, ss._properties.currentLimitVelocity2 = us.getFactor(), ss._properties.currentLimitVelocityGradient = Gs);
+        const cs = (0, xs.Lerp)(ss._properties.currentLimitVelocity1, ss._properties.currentLimitVelocity2, ns);
+        ss.direction.length() > cs && ss.direction.scaleInPlace(ws.limitVelocityDamping)
       }))
     }
 
-    function Vn(NN) {
-      NN.direction.scaleToRef(NN._properties.directionScale, NN._properties.scaledDirection)
+    function Kw(ss) {
+      ss.direction.scaleToRef(ss._properties.directionScale, ss._properties.scaledDirection)
     }
 
-    function un(NN, nN) {
-      nN.particleEmitterType.startPositionFunction(nN._emitterWorldMatrix, NN.position, NN, nN.isLocal)
+    function jw(ss, ws) {
+      ws.particleEmitterType.startPositionFunction(ws._emitterWorldMatrix, ss.position, ss, ws.isLocal)
     }
 
-    function Kn(NN, nN) {
-      nN.startPositionFunction(nN._emitterWorldMatrix, NN.position, NN, nN.isLocal)
+    function bw(ss, ws) {
+      ws.startPositionFunction(ws._emitterWorldMatrix, ss.position, ss, ws.isLocal)
     }
 
-    function Hn(NN, nN) {
-      NN._properties.localPosition ? NN._properties.localPosition.bS(NN.position) : NN._properties.localPosition = NN.position.clone(), VN.q.TransformCoordinatesToRef(NN._properties.localPosition, nN._emitterWorldMatrix, NN.position)
+    function ow(ss, ws) {
+      ss._properties.localPosition ? ss._properties.localPosition.iW(ss.position) : ss._properties.localPosition = ss.position.clone(), cs.o.TransformCoordinatesToRef(ss._properties.localPosition, ws._emitterWorldMatrix, ss.position)
     }
 
-    function Fn(NN, nN) {
-      nN.isLocal && NN._properties.localPosition ? (NN._properties.localPosition.addInPlace(NN._properties.scaledDirection), VN.q.TransformCoordinatesToRef(NN._properties.localPosition, nN._emitterWorldMatrix, NN.position)) : NN.position.addInPlace(NN._properties.scaledDirection)
+    function Zw(ss, ws) {
+      ws.isLocal && ss._properties.localPosition ? (ss._properties.localPosition.addInPlace(ss._properties.scaledDirection), cs.o.TransformCoordinatesToRef(ss._properties.localPosition, ws._emitterWorldMatrix, ss.position)) : ss.position.addInPlace(ss._properties.scaledDirection)
     }
 
-    function fn(NN, nN) {
-      NN._properties.currentDragGradient = nN._dragGradients[0], NN._properties.currentDrag1 = NN._properties.currentDragGradient.getFactor(), nN._dragGradients.length > 1 ? NN._properties.currentDrag2 = nN._dragGradients[1].getFactor() : NN._properties.currentDrag2 = NN._properties.currentDrag1
+    function Uw(ss, ws) {
+      ss._properties.currentDragGradient = ws._dragGradients[0], ss._properties.currentDrag1 = ss._properties.currentDragGradient.getFactor(), ws._dragGradients.length > 1 ? ss._properties.currentDrag2 = ws._dragGradients[1].getFactor() : ss._properties.currentDrag2 = ss._properties.currentDrag1
     }
 
-    function rn(NN, nN) {
-      tN.l.GetCurrentGradient(nN._ratio, nN._dragGradients, ((nN, eN, tN) => {
-        nN !== NN._properties.currentDragGradient && (NN._properties.currentDrag1 = NN._properties.currentDrag2, NN._properties.currentDrag2 = eN.getFactor(), NN._properties.currentDragGradient = nN);
-        const ON = (0, LN.Lerp)(NN._properties.currentDrag1, NN._properties.currentDrag2, tN);
-        NN._properties.scaledDirection.scaleInPlace(1 - ON)
+    function Pw(ss, ws) {
+      us.n.GetCurrentGradient(ws._ratio, ws._dragGradients, ((ws, Gs, us) => {
+        ws !== ss._properties.currentDragGradient && (ss._properties.currentDrag1 = ss._properties.currentDrag2, ss._properties.currentDrag2 = Gs.getFactor(), ss._properties.currentDragGradient = ws);
+        const ns = (0, xs.Lerp)(ss._properties.currentDrag1, ss._properties.currentDrag2, us);
+        ss._properties.scaledDirection.scaleInPlace(1 - ns)
       }))
     }
 
-    function dn(NN, nN) {
-      NN._properties.randomNoiseCoordinates1 && NN._properties.randomNoiseCoordinates2 ? (NN._properties.randomNoiseCoordinates1.RtN(Math.random(), Math.random(), Math.random()), NN._properties.randomNoiseCoordinates2.RtN(Math.random(), Math.random(), Math.random())) : (NN._properties.randomNoiseCoordinates1 = new VN.q(Math.random(), Math.random(), Math.random()), NN._properties.randomNoiseCoordinates2 = new VN.q(Math.random(), Math.random(), Math.random()))
+    function xw(ss, ws) {
+      ss._properties.randomNoiseCoordinates1 && ss._properties.randomNoiseCoordinates2 ? (ss._properties.randomNoiseCoordinates1.Hus(Math.random(), Math.random(), Math.random()), ss._properties.randomNoiseCoordinates2.Hus(Math.random(), Math.random(), Math.random())) : (ss._properties.randomNoiseCoordinates1 = new cs.o(Math.random(), Math.random(), Math.random()), ss._properties.randomNoiseCoordinates2 = new cs.o(Math.random(), Math.random(), Math.random()))
     }
 
-    function Ln(NN, nN) {
-      const eN = nN._noiseTextureData,
-        tN = nN._noiseTextureSize;
-      if (eN && tN && NN._properties.randomNoiseCoordinates1 && NN._properties.randomNoiseCoordinates2) {
-        const ON = nN._fetchR(NN._properties.randomNoiseCoordinates1.x, NN._properties.randomNoiseCoordinates1.y, tN.width, tN.height, eN),
-          uN = nN._fetchR(NN._properties.randomNoiseCoordinates1.z, NN._properties.randomNoiseCoordinates2.x, tN.width, tN.height, eN),
-          KN = nN._fetchR(NN._properties.randomNoiseCoordinates2.y, NN._properties.randomNoiseCoordinates2.z, tN.width, tN.height, eN),
-          HN = VN.m.AB[0],
-          FN = VN.m.AB[1];
-        HN.RtN((2 * ON - 1) * nN.noiseStrength.x, (2 * uN - 1) * nN.noiseStrength.y, (2 * KN - 1) * nN.noiseStrength.z), HN.scaleToRef(nN._tempScaledUpdateSpeed, FN), NN.direction.addInPlace(FN)
+    function qw(ss, ws) {
+      const Gs = ws._noiseTextureData,
+        us = ws._noiseTextureSize;
+      if (Gs && us && ss._properties.randomNoiseCoordinates1 && ss._properties.randomNoiseCoordinates2) {
+        const ns = ws._fetchR(ss._properties.randomNoiseCoordinates1.x, ss._properties.randomNoiseCoordinates1.y, us.width, us.height, Gs),
+          Es = ws._fetchR(ss._properties.randomNoiseCoordinates1.z, ss._properties.randomNoiseCoordinates2.x, us.width, us.height, Gs),
+          Ks = ws._fetchR(ss._properties.randomNoiseCoordinates2.y, ss._properties.randomNoiseCoordinates2.z, us.width, us.height, Gs),
+          bs = cs.l.AP[0],
+          os = cs.l.AP[1];
+        bs.Hus((2 * ns - 1) * ws.noiseStrength.x, (2 * Es - 1) * ws.noiseStrength.y, (2 * Ks - 1) * ws.noiseStrength.z), bs.scaleToRef(ws._tempScaledUpdateSpeed, os), ss.direction.addInPlace(os)
       }
     }
 
-    function Bn(NN, nN) {
-      nN.gravity.scaleToRef(nN._tempScaledUpdateSpeed, nN._scaledGravity), NN.direction.addInPlace(nN._scaledGravity)
+    function kw(ss, ws) {
+      ws.gravity.scaleToRef(ws._tempScaledUpdateSpeed, ws._scaledGravity), ss.direction.addInPlace(ws._scaledGravity)
     }
 
-    function jn(NN, nN) {
-      NN.size = (0, LN.RandomRange)(nN.minSize, nN.maxSize), NN.scale.RtN((0, LN.RandomRange)(nN.minScaleX, nN.maxScaleX), (0, LN.RandomRange)(nN.minScaleY, nN.maxScaleY))
+    function Qw(ss, ws) {
+      ss.size = (0, xs.RandomRange)(ws.minSize, ws.maxSize), ss.scale.Hus((0, xs.RandomRange)(ws.minScaleX, ws.maxScaleX), (0, xs.RandomRange)(ws.minScaleY, ws.maxScaleY))
     }
 
-    function Tn(NN, nN) {
-      NN._properties.currentSizeGradient = nN._sizeGradients[0], NN._properties.currentSize1 = NN._properties.currentSizeGradient.getFactor(), NN.size = NN._properties.currentSize1, nN._sizeGradients.length > 1 ? NN._properties.currentSize2 = nN._sizeGradients[1].getFactor() : NN._properties.currentSize2 = NN._properties.currentSize1, NN.scale.RtN((0, LN.RandomRange)(nN.minScaleX, nN.maxScaleX), (0, LN.RandomRange)(nN.minScaleY, nN.maxScaleY))
+    function Mw(ss, ws) {
+      ss._properties.currentSizeGradient = ws._sizeGradients[0], ss._properties.currentSize1 = ss._properties.currentSizeGradient.getFactor(), ss.size = ss._properties.currentSize1, ws._sizeGradients.length > 1 ? ss._properties.currentSize2 = ws._sizeGradients[1].getFactor() : ss._properties.currentSize2 = ss._properties.currentSize1, ss.scale.Hus((0, xs.RandomRange)(ws.minScaleX, ws.maxScaleX), (0, xs.RandomRange)(ws.minScaleY, ws.maxScaleY))
     }
 
-    function hn(NN, nN) {
-      const eN = nN._actualFrame / nN.targetStopDuration;
-      tN.l.GetCurrentGradient(eN, nN._startSizeGradients, ((eN, tN, ON) => {
-        eN !== nN._currentStartSizeGradient && (nN._currentStartSize1 = nN._currentStartSize2, nN._currentStartSize2 = tN.getFactor(), nN._currentStartSizeGradient = eN);
-        const VN = (0, LN.Lerp)(nN._currentStartSize1, nN._currentStartSize2, ON);
-        NN.scale.scaleInPlace(VN)
+    function lw(ss, ws) {
+      const Gs = ws._actualFrame / ws.targetStopDuration;
+      us.n.GetCurrentGradient(Gs, ws._startSizeGradients, ((Gs, us, ns) => {
+        Gs !== ws._currentStartSizeGradient && (ws._currentStartSize1 = ws._currentStartSize2, ws._currentStartSize2 = us.getFactor(), ws._currentStartSizeGradient = Gs);
+        const cs = (0, xs.Lerp)(ws._currentStartSize1, ws._currentStartSize2, ns);
+        ss.scale.scaleInPlace(cs)
       }))
     }
 
-    function Rn(NN, nN) {
-      tN.l.GetCurrentGradient(nN._ratio, nN._sizeGradients, ((nN, eN, tN) => {
-        nN !== NN._properties.currentSizeGradient && (NN._properties.currentSize1 = NN._properties.currentSize2, NN._properties.currentSize2 = eN.getFactor(), NN._properties.currentSizeGradient = nN), NN.size = (0, LN.Lerp)(NN._properties.currentSize1, NN._properties.currentSize2, tN)
+    function Cw(ss, ws) {
+      us.n.GetCurrentGradient(ws._ratio, ws._sizeGradients, ((ws, Gs, us) => {
+        ws !== ss._properties.currentSizeGradient && (ss._properties.currentSize1 = ss._properties.currentSize2, ss._properties.currentSize2 = Gs.getFactor(), ss._properties.currentSizeGradient = ws), ss.size = (0, xs.Lerp)(ss._properties.currentSize1, ss._properties.currentSize2, us)
       }))
     }
 
-    function Xn(NN, nN) {
-      NN.remapData = new VN.s(0, 1, 0, 1)
+    function mw(ss, ws) {
+      ss.remapData = new cs.s(0, 1, 0, 1)
     }
 
-    function Yn(NN, nN) {
-      nN._colorRemapGradients && nN._colorRemapGradients.length > 0 && tN.l.GetCurrentGradient(nN._ratio, nN._colorRemapGradients, ((nN, eN, tN) => {
-        const ON = (0, LN.Lerp)(nN.factor1, eN.factor1, tN),
-          VN = (0, LN.Lerp)(nN.factor2, eN.factor2, tN);
-        NN.remapData.x = ON, NN.remapData.y = VN - ON
-      })), nN._alphaRemapGradients && nN._alphaRemapGradients.length > 0 && tN.l.GetCurrentGradient(nN._ratio, nN._alphaRemapGradients, ((nN, eN, tN) => {
-        const ON = (0, LN.Lerp)(nN.factor1, eN.factor1, tN),
-          VN = (0, LN.Lerp)(nN.factor2, eN.factor2, tN);
-        NN.remapData.z = ON, NN.remapData.w = VN - ON
+    function gw(ss, ws) {
+      ws._colorRemapGradients && ws._colorRemapGradients.length > 0 && us.n.GetCurrentGradient(ws._ratio, ws._colorRemapGradients, ((ws, Gs, us) => {
+        const ns = (0, xs.Lerp)(ws.factor1, Gs.factor1, us),
+          cs = (0, xs.Lerp)(ws.factor2, Gs.factor2, us);
+        ss.remapData.x = ns, ss.remapData.y = cs - ns
+      })), ws._alphaRemapGradients && ws._alphaRemapGradients.length > 0 && us.n.GetCurrentGradient(ws._ratio, ws._alphaRemapGradients, ((ws, Gs, us) => {
+        const ns = (0, xs.Lerp)(ws.factor1, Gs.factor1, us),
+          cs = (0, xs.Lerp)(ws.factor2, Gs.factor2, us);
+        ss.remapData.z = ns, ss.remapData.w = cs - ns
       }))
     }
 
-    function gn(NN, nN) {
-      const eN = (0, LN.Clamp)(nN._actualFrame / nN.targetStopDuration);
-      tN.l.GetCurrentGradient(eN, nN._lifeTimeGradients, ((nN, tN) => {
-        const ON = nN,
-          VN = tN,
-          uN = ON.getFactor(),
-          KN = VN.getFactor(),
-          HN = (eN - ON.gradient) / (VN.gradient - ON.gradient);
-        NN.lifeTime = (0, LN.Lerp)(uN, KN, HN)
-      })), nN._emitPower = (0, LN.RandomRange)(nN.minEmitPower, nN.maxEmitPower)
+    function rw(ss, ws) {
+      const Gs = (0, xs.Clamp)(ws._actualFrame / ws.targetStopDuration);
+      us.n.GetCurrentGradient(Gs, ws._lifeTimeGradients, ((ws, us) => {
+        const ns = ws,
+          cs = us,
+          Es = ns.getFactor(),
+          Ks = cs.getFactor(),
+          bs = (Gs - ns.gradient) / (cs.gradient - ns.gradient);
+        ss.lifeTime = (0, xs.Lerp)(Es, Ks, bs)
+      })), ws._emitPower = (0, xs.RandomRange)(ws.minEmitPower, ws.maxEmitPower)
     }
 
-    function Jn(NN, nN) {
-      NN.lifeTime = (0, LN.RandomRange)(nN.minLifeTime, nN.maxLifeTime), nN._emitPower = (0, LN.RandomRange)(nN.minEmitPower, nN.maxEmitPower)
+    function Dw(ss, ws) {
+      ss.lifeTime = (0, xs.RandomRange)(ws.minLifeTime, ws.maxLifeTime), ws._emitPower = (0, xs.RandomRange)(ws.minEmitPower, ws.maxEmitPower)
     }
 
-    function wn(NN, nN) {
-      0 === nN._emitPower ? (NN._properties.initialDirection ? NN._properties.initialDirection.bS(NN.direction) : NN._properties.initialDirection = NN.direction.clone(), NN.direction.set(0, 0, 0)) : (NN._properties.initialDirection = null, NN.direction.scaleInPlace(nN._emitPower)), NN.direction.addInPlace(nN._inheritedVelocityOffset)
+    function yw(ss, ws) {
+      0 === ws._emitPower ? (ss._properties.initialDirection ? ss._properties.initialDirection.iW(ss.direction) : ss._properties.initialDirection = ss.direction.clone(), ss.direction.set(0, 0, 0)) : (ss._properties.initialDirection = null, ss.direction.scaleInPlace(ws._emitPower)), ss.direction.addInPlace(ws._inheritedVelocityOffset)
     }
 
-    function Zn(NN, nN) {
-      NN.angularSpeed = (0, LN.RandomRange)(nN.minAngularSpeed, nN.maxAngularSpeed), NN.angle = (0, LN.RandomRange)(nN.minInitialRotation, nN.maxInitialRotation)
+    function Fw(ss, ws) {
+      ss.angularSpeed = (0, xs.RandomRange)(ws.minAngularSpeed, ws.maxAngularSpeed), ss.angle = (0, xs.RandomRange)(ws.minInitialRotation, ws.maxInitialRotation)
     }
 
-    function bn(NN, nN) {
-      NN._properties.currentAngularSpeedGradient = nN._angularSpeedGradients[0], NN.angularSpeed = NN._properties.currentAngularSpeedGradient.getFactor(), NN._properties.currentAngularSpeed1 = NN.angularSpeed, nN._angularSpeedGradients.length > 1 ? NN._properties.currentAngularSpeed2 = nN._angularSpeedGradients[1].getFactor() : NN._properties.currentAngularSpeed2 = NN._properties.currentAngularSpeed1, NN.angle = (0, LN.RandomRange)(nN.minInitialRotation, nN.maxInitialRotation)
+    function zw(ss, ws) {
+      ss._properties.currentAngularSpeedGradient = ws._angularSpeedGradients[0], ss.angularSpeed = ss._properties.currentAngularSpeedGradient.getFactor(), ss._properties.currentAngularSpeed1 = ss.angularSpeed, ws._angularSpeedGradients.length > 1 ? ss._properties.currentAngularSpeed2 = ws._angularSpeedGradients[1].getFactor() : ss._properties.currentAngularSpeed2 = ss._properties.currentAngularSpeed1, ss.angle = (0, xs.RandomRange)(ws.minInitialRotation, ws.maxInitialRotation)
     }
 
-    function Gn(NN, nN) {
-      NN._properties.initialStartSpriteCellId = nN.startSpriteCellID, NN._properties.initialEndSpriteCellId = nN.endSpriteCellID, NN._properties.initialSpriteCellLoop = nN.spriteCellLoop
+    function Ow(ss, ws) {
+      ss._properties.initialStartSpriteCellId = ws.startSpriteCellID, ss._properties.initialEndSpriteCellId = ws.endSpriteCellID, ss._properties.initialSpriteCellLoop = ws.spriteCellLoop
     }
 
-    function sn(NN, nN) {
-      NN.previousItem = nN.previousItem, NN.nextItem = nN, nN.previousItem && (nN.previousItem.nextItem = NN), nN.previousItem = NN
+    function Iw(ss, ws) {
+      ss.previousItem = ws.previousItem, ss.nextItem = ws, ws.previousItem && (ws.previousItem.nextItem = ss), ws.previousItem = ss
     }
 
-    function cn(NN, nN) {
-      NN.previousItem = nN, NN.nextItem = nN.nextItem, nN.nextItem && (nN.nextItem.previousItem = NN), nN.nextItem = NN
+    function ew(ss, ws) {
+      ss.previousItem = ws, ss.nextItem = ws.nextItem, ws.nextItem && (ws.nextItem.previousItem = ss), ws.nextItem = ss
     }
 
-    function yn(NN) {
-      NN.previousItem && (NN.previousItem.nextItem = NN.nextItem), NN.nextItem && (NN.nextItem.previousItem = NN.previousItem)
+    function Bw(ss) {
+      ss.previousItem && (ss.previousItem.nextItem = ss.nextItem), ss.nextItem && (ss.nextItem.previousItem = ss.previousItem)
     }
-    var Cn = eN(45142);
-    class Mn extends JN {
+    var Hw = Gs(44882);
+    class Tw extends rs {
       get startDirectionFunction() {
         return this._startDirectionFunction
       }
-      set startDirectionFunction(NN) {
-        this._startDirectionFunction !== NN && (this._startDirectionFunction = NN, this._directionCreation.process = NN ? Nn : AN)
+      set startDirectionFunction(ss) {
+        this._startDirectionFunction !== ss && (this._startDirectionFunction = ss, this._directionCreation.process = ss ? Gw : ww)
       }
       get startPositionFunction() {
         return this._startPositionFunction
       }
-      set startPositionFunction(NN) {
-        this._startPositionFunction !== NN && (this._startPositionFunction = NN, this._positionCreation.process = NN ? Kn : un)
+      set startPositionFunction(ss) {
+        this._startPositionFunction !== ss && (this._startPositionFunction = ss, this._positionCreation.process = ss ? bw : jw)
       }
-      set onDispose(NN) {
-        this._onDisposeObserver && this.xW.remove(this._onDisposeObserver), this._onDisposeObserver = this.xW.add(NN)
+      set onDispose(ss) {
+        this._onDisposeObserver && this.VY.remove(this._onDisposeObserver), this._onDisposeObserver = this.VY.add(ss)
       }
-      get pC() {
+      get IH() {
         return this._isDisposed
       }
       get useRampGradients() {
         return this._useRampGradients
       }
-      set useRampGradients(NN) {
-        this._useRampGradients !== NN && (this._useRampGradients = NN, this._resetEffect(), NN ? (this._rampCreation = {
-          process: Xn,
+      set useRampGradients(ss) {
+        this._useRampGradients !== ss && (this._useRampGradients = ss, this._resetEffect(), ss ? (this._rampCreation = {
+          process: mw,
           previousItem: null,
           nextItem: null
-        }, cn(this._rampCreation, this._colorDeadCreation), this._gravityProcessing && (this._remapGradientProcessing = {
-          process: Yn,
+        }, ew(this._rampCreation, this._colorDeadCreation), this._gravityProcessing && (this._remapGradientProcessing = {
+          process: gw,
           previousItem: null,
           nextItem: null
-        }, cn(this._remapGradientProcessing, this._gravityProcessing))) : (yn(this._rampCreation), yn(this._remapGradientProcessing)))
+        }, ew(this._remapGradientProcessing, this._gravityProcessing))) : (Bw(this._rampCreation), Bw(this._remapGradientProcessing)))
       }
       get isLocal() {
         return this._isLocal
       }
-      set isLocal(NN) {
-        this._isLocal !== NN && (this._isLocal = NN, NN ? (this._isLocalCreation = {
-          process: Hn,
+      set isLocal(ss) {
+        this._isLocal !== ss && (this._isLocal = ss, ss ? (this._isLocalCreation = {
+          process: ow,
           previousItem: null,
           nextItem: null
-        }, cn(this._isLocalCreation, this._positionCreation)) : yn(this._isLocalCreation))
+        }, ew(this._isLocalCreation, this._positionCreation)) : Bw(this._isLocalCreation))
       }
       get particles() {
         return this._particles
@@ -3097,12 +3097,12 @@ export const modules = {
       get _isAnimationSheetEnabled() {
         return this._animationSheetEnabled
       }
-      set _isAnimationSheetEnabled(NN) {
-        this._animationSheetEnabled !== NN && (this._animationSheetEnabled = NN, NN ? (this._sheetCreation = {
-          process: Gn,
+      set _isAnimationSheetEnabled(ss) {
+        this._animationSheetEnabled !== ss && (this._animationSheetEnabled = ss, ss ? (this._sheetCreation = {
+          process: Ow,
           previousItem: null,
           nextItem: null
-        }, cn(this._sheetCreation, this._colorDeadCreation)) : yn(this._sheetCreation), this._reset())
+        }, ew(this._sheetCreation, this._colorDeadCreation)) : Bw(this._sheetCreation), this._reset())
       }
       getActiveCount() {
         return this._particles.length
@@ -3114,19 +3114,19 @@ export const modules = {
         return this._stopped && this.isAlive()
       }
       getCustomEffect() {
-        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return this._customWrappers[NN]?.effect ?? this._customWrappers[0].effect
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        return this._customWrappers[ss]?.effect ?? this._customWrappers[0].effect
       }
       _getCustomDrawWrapper() {
-        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return this._customWrappers[NN] ?? this._customWrappers[0]
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        return this._customWrappers[ss] ?? this._customWrappers[0]
       }
-      setCustomEffect(NN) {
-        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        this._customWrappers[nN] = new UN.c(this._engine), this._customWrappers[nN].effect = NN, this._customWrappers[nN].drawContext && (this._customWrappers[nN].drawContext.useInstancing = this._useInstancing)
+      setCustomEffect(ss) {
+        let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        this._customWrappers[ws] = new ps.e(this._engine), this._customWrappers[ws].effect = ss, this._customWrappers[ws].drawContext && (this._customWrappers[ws].drawContext.useInstancing = this._useInstancing)
       }
       get onBeforeDrawParticlesObservable() {
-        return this._onBeforeDrawParticlesObservable || (this._onBeforeDrawParticlesObservable = new ON.c), this._onBeforeDrawParticlesObservable
+        return this._onBeforeDrawParticlesObservable || (this._onBeforeDrawParticlesObservable = new ns.b), this._onBeforeDrawParticlesObservable
       }
       get vertexShaderName() {
         return "particles"
@@ -3140,231 +3140,231 @@ export const modules = {
       get noiseTexture() {
         return this._noiseTexture
       }
-      set noiseTexture(NN) {
-        if (this.noiseTexture !== NN) {
-          if (this._noiseTexture = NN, !NN) return yn(this._noiseCreation), void yn(this._noiseProcessing);
+      set noiseTexture(ss) {
+        if (this.noiseTexture !== ss) {
+          if (this._noiseTexture = ss, !ss) return Bw(this._noiseCreation), void Bw(this._noiseProcessing);
           this._noiseCreation = {
-            process: dn,
+            process: xw,
             previousItem: null,
             nextItem: null
-          }, cn(this._noiseCreation, this._colorDeadCreation), this._noiseProcessing = {
-            process: Ln,
+          }, ew(this._noiseCreation, this._colorDeadCreation), this._noiseProcessing = {
+            process: qw,
             previousItem: null,
             nextItem: null
-          }, cn(this._noiseProcessing, this._positionProcessing)
+          }, ew(this._noiseProcessing, this._positionProcessing)
         }
       }
-      constructor(NN, nN, eN) {
-        let tN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
-          uN = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-          KN = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : .01,
-          FN = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
-        SN || (SN = !0, yN(IN.h, vN)), (0, kN.d)(), super(NN), this._emitterInverseWorldMatrix = VN.d.Identity(), this._startDirectionFunction = null, this._startPositionFunction = null, this._inheritedVelocityOffset = new VN.q, this.xW = new ON.c, this.onStoppedObservable = new ON.c, this.onStartedObservable = new ON.c, this._noiseTextureSize = null, this._noiseTextureData = null, this._particles = new Array, this._stockParticles = new Array, this._newPartsExcess = 0, this._vertexBuffers = {}, this._renderPassObserver = null, this._scaledColorStep = new fN.f(0, 0, 0, 0), this._colorDiff = new fN.f(0, 0, 0, 0), this._scaledGravity = VN.q.Zero(), this._currentRenderId = -1, this._useInstancing = !1, this._useFixedCapacityForSnapshot = !1, this._fixedCapacityHighWaterMark = 0, this._isDisposed = !1, this._started = !1, this._stopped = !1, this._actualFrame = 0, this._currentEmitRate1 = 0, this._currentEmitRate2 = 0, this._currentStartSize1 = 0, this._currentStartSize2 = 0, this.updateInAnimate = !0, this._rawTextureWidth = 256, this._useRampGradients = !1, this._updateQueueStart = null, this._startSizeCreation = null, this._createQueueStart = null, this._isLocal = !1, this.isGPU = !1, this._shaderLanguage = 0, this._onBeforeDrawParticlesObservable = null, this._emitFromParticle = NN => {}, this.recycleParticle = NN => {
-          const nN = this._particles.pop();
-          nN !== NN && nN.copyTo(NN), nN.metadata = null, this._stockParticles.push(nN)
+      constructor(ss, ws, Gs) {
+        let us = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
+          Es = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+          Ks = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : .01,
+          os = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+        Vs || (Vs = !0, Hs(Ws.c, Rs)), (0, Ls.e)(), super(ss), this._emitterInverseWorldMatrix = cs.d.Identity(), this._startDirectionFunction = null, this._startPositionFunction = null, this._inheritedVelocityOffset = new cs.o, this.VY = new ns.b, this.onStoppedObservable = new ns.b, this.onStartedObservable = new ns.b, this._noiseTextureSize = null, this._noiseTextureData = null, this._particles = new Array, this._stockParticles = new Array, this._newPartsExcess = 0, this._vertexBuffers = {}, this._renderPassObserver = null, this._scaledColorStep = new Zs.e(0, 0, 0, 0), this._colorDiff = new Zs.e(0, 0, 0, 0), this._scaledGravity = cs.o.Zero(), this._currentRenderId = -1, this._useInstancing = !1, this._useFixedCapacityForSnapshot = !1, this._fixedCapacityHighWaterMark = 0, this._isDisposed = !1, this._started = !1, this._stopped = !1, this._actualFrame = 0, this._currentEmitRate1 = 0, this._currentEmitRate2 = 0, this._currentStartSize1 = 0, this._currentStartSize2 = 0, this.updateInAnimate = !0, this._rawTextureWidth = 256, this._useRampGradients = !1, this._updateQueueStart = null, this._startSizeCreation = null, this._createQueueStart = null, this._isLocal = !1, this.isGPU = !1, this._shaderLanguage = 0, this._onBeforeDrawParticlesObservable = null, this._emitFromParticle = ss => {}, this.recycleParticle = ss => {
+          const ws = this._particles.pop();
+          ws !== ss && ws.copyTo(ss), ws.metadata = null, this._stockParticles.push(ws)
         }, this._createParticle = () => {
-          let NN;
-          return 0 !== this._stockParticles.length ? (NN = this._stockParticles.pop(), NN._reset()) : NN = new wN(this), this._prepareParticle(NN), NN
-        }, this.paused = !1, this._shadersLoaded = !1, this._capacity = nN, this._epsilon = KN, eN && "Scene" !== eN.getClassName() ? (this._engine = eN, this.defaultProjectionMatrix = VN.d.PerspectiveFovLH(.8, 1, .1, 100, this._engine.isNDCHalfZRange)) : (this._scene = eN || HN.e.LastCreatedScene, this._engine = this._scene.zB(), this.uniqueId = this._scene.getUniqueId(), this.layerMask = this._scene.defaultRenderableLayerMask, this._scene.Sy.push(this)), this._engine.getCaps().vertexArrayObject && (this._vertexArrayObject = null), this._initShaderSourceAsync(), this._lifeTimeCreation = {
-          process: Jn,
+          let ss;
+          return 0 !== this._stockParticles.length ? (ss = this._stockParticles.pop(), ss._reset()) : ss = new ys(this), this._prepareParticle(ss), ss
+        }, this.paused = !1, this._shadersLoaded = !1, this._capacity = ws, this._epsilon = Ks, Gs && "Scene" !== Gs.getClassName() ? (this._engine = Gs, this.defaultProjectionMatrix = cs.d.PerspectiveFovLH(.8, 1, .1, 100, this._engine.isNDCHalfZRange)) : (this._scene = Gs || bs.c.LastCreatedScene, this._engine = this._scene.NP(), this.uniqueId = this._scene.getUniqueId(), this.layerMask = this._scene.defaultRenderableLayerMask, this._scene.xI.push(this)), this._engine.getCaps().vertexArrayObject && (this._vertexArrayObject = null), this._initShaderSourceAsync(), this._lifeTimeCreation = {
+          process: Dw,
           previousItem: null,
           nextItem: null
         }, this._positionCreation = {
-          process: un,
+          process: jw,
           previousItem: null,
           nextItem: null
-        }, cn(this._positionCreation, this._lifeTimeCreation), this._directionCreation = {
-          process: AN,
+        }, ew(this._positionCreation, this._lifeTimeCreation), this._directionCreation = {
+          process: ww,
           previousItem: null,
           nextItem: null
-        }, cn(this._directionCreation, this._positionCreation), this._emitPowerCreation = {
-          process: wn,
+        }, ew(this._directionCreation, this._positionCreation), this._emitPowerCreation = {
+          process: yw,
           previousItem: null,
           nextItem: null
-        }, cn(this._emitPowerCreation, this._directionCreation), this._sizeCreation = {
-          process: jn,
+        }, ew(this._emitPowerCreation, this._directionCreation), this._sizeCreation = {
+          process: Qw,
           previousItem: null,
           nextItem: null
-        }, cn(this._sizeCreation, this._emitPowerCreation), this._angleCreation = {
-          process: Zn,
+        }, ew(this._sizeCreation, this._emitPowerCreation), this._angleCreation = {
+          process: Fw,
           previousItem: null,
           nextItem: null
-        }, cn(this._angleCreation, this._sizeCreation), this._colorCreation = {
-          process: aN,
+        }, ew(this._angleCreation, this._sizeCreation), this._colorCreation = {
+          process: fs,
           previousItem: null,
           nextItem: null
-        }, cn(this._colorCreation, this._angleCreation), this._colorDeadCreation = {
-          process: PN,
+        }, ew(this._colorCreation, this._angleCreation), this._colorDeadCreation = {
+          process: Ns,
           previousItem: null,
           nextItem: null
-        }, cn(this._colorDeadCreation, this._colorCreation), this._createQueueStart = this._lifeTimeCreation, FN || (this._colorProcessing = {
-          process: WN,
+        }, ew(this._colorDeadCreation, this._colorCreation), this._createQueueStart = this._lifeTimeCreation, os || (this._colorProcessing = {
+          process: ds,
           previousItem: null,
           nextItem: null
         }, this._angularSpeedProcessing = {
-          process: qN,
+          process: sw,
           previousItem: null,
           nextItem: null
-        }, cn(this._angularSpeedProcessing, this._colorProcessing), this._directionProcessing = {
-          process: Vn,
+        }, ew(this._angularSpeedProcessing, this._colorProcessing), this._directionProcessing = {
+          process: Kw,
           previousItem: null,
           nextItem: null
-        }, cn(this._directionProcessing, this._angularSpeedProcessing), this._positionProcessing = {
-          process: Fn,
+        }, ew(this._directionProcessing, this._angularSpeedProcessing), this._positionProcessing = {
+          process: Zw,
           previousItem: null,
           nextItem: null
-        }, cn(this._positionProcessing, this._directionProcessing), this._gravityProcessing = {
-          process: Bn,
+        }, ew(this._positionProcessing, this._directionProcessing), this._gravityProcessing = {
+          process: kw,
           previousItem: null,
           nextItem: null
-        }, cn(this._gravityProcessing, this._positionProcessing), this._updateQueueStart = this._colorProcessing), this._isAnimationSheetEnabled = uN, this._attachImageProcessingConfiguration(null), this._customWrappers = {
-          0: new UN.c(this._engine)
-        }, this._customWrappers[0].effect = tN, this._drawWrappers = [], this._useInstancing = this._engine.getCaps().instancedArrays, this._createIndexBuffer(), this._createVertexBuffers(), this.particleEmitterType = new rN.c, this.updateFunction = NN => {
-          this.noiseTexture && (this._noiseTextureSize = this.noiseTexture.getSize(), this.noiseTexture.getContent()?.then((NN => {
-            this._noiseTextureData = NN
+        }, ew(this._gravityProcessing, this._positionProcessing), this._updateQueueStart = this._colorProcessing), this._isAnimationSheetEnabled = Es, this._attachImageProcessingConfiguration(null), this._customWrappers = {
+          0: new ps.e(this._engine)
+        }, this._customWrappers[0].effect = us, this._drawWrappers = [], this._useInstancing = this._engine.getCaps().instancedArrays, this._createIndexBuffer(), this._createVertexBuffers(), this.particleEmitterType = new Us.b, this.updateFunction = ss => {
+          this.noiseTexture && (this._noiseTextureSize = this.noiseTexture.getSize(), this.noiseTexture.getContent()?.then((ss => {
+            this._noiseTextureData = ss
           })));
-          const nN = NN === this._particles;
-          for (let eN = 0; eN < NN.length; eN++) {
-            const tN = NN[eN];
+          const ws = ss === this._particles;
+          for (let Gs = 0; Gs < ss.length; Gs++) {
+            const us = ss[Gs];
             this._tempScaledUpdateSpeed = this._scaledUpdateSpeed;
-            const ON = tN.age;
-            if (tN.age += this._tempScaledUpdateSpeed, tN.age > tN.lifeTime) {
-              const NN = tN.age - ON,
-                nN = tN.lifeTime - ON;
-              this._tempScaledUpdateSpeed = nN * this._tempScaledUpdateSpeed / NN, tN.age = tN.lifeTime
+            const ns = us.age;
+            if (us.age += this._tempScaledUpdateSpeed, us.age > us.lifeTime) {
+              const ss = us.age - ns,
+                ws = us.lifeTime - ns;
+              this._tempScaledUpdateSpeed = ws * this._tempScaledUpdateSpeed / ss, us.age = us.lifeTime
             }
-            this._ratio = tN.age / tN.lifeTime, tN._properties.directionScale = this._tempScaledUpdateSpeed;
-            let VN = this._updateQueueStart;
-            for (; VN;) VN.process(tN, this), VN = VN.nextItem;
-            if (this._isAnimationSheetEnabled && !FN && tN.updateCellIndex(), tN._inheritParticleInfoToSubEmitters(), tN.age >= tN.lifeTime) {
-              if (this._emitFromParticle(tN), tN._properties.attachedSubEmitters) {
-                for (const NN of tN._properties.attachedSubEmitters) NN.particleSystem.disposeOnStop = !0, NN.particleSystem.stop();
-                tN._properties.attachedSubEmitters = null
+            this._ratio = us.age / us.lifeTime, us._properties.directionScale = this._tempScaledUpdateSpeed;
+            let cs = this._updateQueueStart;
+            for (; cs;) cs.process(us, this), cs = cs.nextItem;
+            if (this._isAnimationSheetEnabled && !os && us.updateCellIndex(), us._inheritParticleInfoToSubEmitters(), us.age >= us.lifeTime) {
+              if (this._emitFromParticle(us), us._properties.attachedSubEmitters) {
+                for (const ss of us._properties.attachedSubEmitters) ss.particleSystem.disposeOnStop = !0, ss.particleSystem.stop();
+                us._properties.attachedSubEmitters = null
               }
-              this.recycleParticle(tN), nN && eN--
+              this.recycleParticle(us), ws && Gs--
             } else;
           }
         }
       }
-      serialize(NN) {
+      serialize(ss) {
         throw new Error("Method not implemented.")
       }
-      clone(NN, nN) {
+      clone(ss, ws) {
         throw new Error("Method not implemented.")
       }
       _syncLifeTimeCreation() {
-        this.targetStopDuration && this._lifeTimeGradients && this._lifeTimeGradients.length > 0 ? this._lifeTimeCreation.process = gn : this._lifeTimeCreation.process = Jn
+        this.targetStopDuration && this._lifeTimeGradients && this._lifeTimeGradients.length > 0 ? this._lifeTimeCreation.process = rw : this._lifeTimeCreation.process = Dw
       }
       _syncStartSizeCreation() {
         this._startSizeGradients && this._startSizeGradients[0] && this.targetStopDuration ? this._startSizeCreation || (this._startSizeCreation = {
-          process: hn,
+          process: lw,
           previousItem: null,
           nextItem: null
-        }, cn(this._startSizeCreation, this._sizeCreation)) : this._startSizeCreation && (yn(this._startSizeCreation), this._startSizeCreation = null)
+        }, ew(this._startSizeCreation, this._sizeCreation)) : this._startSizeCreation && (Bw(this._startSizeCreation), this._startSizeCreation = null)
       }
       get targetStopDuration() {
         return this._targetStopDuration
       }
-      set targetStopDuration(NN) {
-        this.targetStopDuration !== NN && (this._targetStopDuration = NN, this._syncLifeTimeCreation(), this._syncStartSizeCreation())
+      set targetStopDuration(ss) {
+        this.targetStopDuration !== ss && (this._targetStopDuration = ss, this._syncLifeTimeCreation(), this._syncStartSizeCreation())
       }
-      addLifeTimeGradient(NN, nN, eN) {
-        return this._lifeTimeGradients || (this._lifeTimeGradients = []), this._addFactorGradient(this._lifeTimeGradients, NN, nN, eN), this._syncLifeTimeCreation(), this
+      addLifeTimeGradient(ss, ws, Gs) {
+        return this._lifeTimeGradients || (this._lifeTimeGradients = []), this._addFactorGradient(this._lifeTimeGradients, ss, ws, Gs), this._syncLifeTimeCreation(), this
       }
-      removeLifeTimeGradient(NN) {
-        return this._removeFactorGradient(this._lifeTimeGradients, NN), this._syncLifeTimeCreation(), this
+      removeLifeTimeGradient(ss) {
+        return this._removeFactorGradient(this._lifeTimeGradients, ss), this._syncLifeTimeCreation(), this
       }
-      addSizeGradient(NN, nN, eN) {
-        return this._sizeGradients || (this._sizeGradients = []), 0 === this._sizeGradients.length && (this._sizeCreation.process = Tn, this._sizeGradientProcessing = {
-          process: Rn,
+      addSizeGradient(ss, ws, Gs) {
+        return this._sizeGradients || (this._sizeGradients = []), 0 === this._sizeGradients.length && (this._sizeCreation.process = Mw, this._sizeGradientProcessing = {
+          process: Cw,
           previousItem: null,
           nextItem: null
-        }, sn(this._sizeGradientProcessing, this._gravityProcessing)), this._addFactorGradient(this._sizeGradients, NN, nN, eN), this
+        }, Iw(this._sizeGradientProcessing, this._gravityProcessing)), this._addFactorGradient(this._sizeGradients, ss, ws, Gs), this
       }
-      removeSizeGradient(NN) {
-        return this._removeFactorGradient(this._sizeGradients, NN), 0 === this._sizeGradients?.length && (yn(this._sizeGradientProcessing), this._sizeCreation.process = jn), this
+      removeSizeGradient(ss) {
+        return this._removeFactorGradient(this._sizeGradients, ss), 0 === this._sizeGradients?.length && (Bw(this._sizeGradientProcessing), this._sizeCreation.process = Qw), this
       }
-      addColorRemapGradient(NN, nN, eN) {
-        return this._colorRemapGradients || (this._colorRemapGradients = []), this._addFactorGradient(this._colorRemapGradients, NN, nN, eN), this
+      addColorRemapGradient(ss, ws, Gs) {
+        return this._colorRemapGradients || (this._colorRemapGradients = []), this._addFactorGradient(this._colorRemapGradients, ss, ws, Gs), this
       }
-      removeColorRemapGradient(NN) {
-        return this._removeFactorGradient(this._colorRemapGradients, NN), this
+      removeColorRemapGradient(ss) {
+        return this._removeFactorGradient(this._colorRemapGradients, ss), this
       }
-      addAlphaRemapGradient(NN, nN, eN) {
-        return this._alphaRemapGradients || (this._alphaRemapGradients = []), this._addFactorGradient(this._alphaRemapGradients, NN, nN, eN), this
+      addAlphaRemapGradient(ss, ws, Gs) {
+        return this._alphaRemapGradients || (this._alphaRemapGradients = []), this._addFactorGradient(this._alphaRemapGradients, ss, ws, Gs), this
       }
-      removeAlphaRemapGradient(NN) {
-        return this._removeFactorGradient(this._alphaRemapGradients, NN), this
+      removeAlphaRemapGradient(ss) {
+        return this._removeFactorGradient(this._alphaRemapGradients, ss), this
       }
-      addAngularSpeedGradient(NN, nN, eN) {
-        return this._angularSpeedGradients || (this._angularSpeedGradients = []), 0 === this._angularSpeedGradients.length && (this._angleCreation.process = bn, this._angularSpeedGradientProcessing = {
-          process: zN,
+      addAngularSpeedGradient(ss, ws, Gs) {
+        return this._angularSpeedGradients || (this._angularSpeedGradients = []), 0 === this._angularSpeedGradients.length && (this._angleCreation.process = zw, this._angularSpeedGradientProcessing = {
+          process: is,
           previousItem: null,
           nextItem: null
-        }, sn(this._angularSpeedGradientProcessing, this._angularSpeedProcessing)), this._addFactorGradient(this._angularSpeedGradients, NN, nN, eN), this
+        }, Iw(this._angularSpeedGradientProcessing, this._angularSpeedProcessing)), this._addFactorGradient(this._angularSpeedGradients, ss, ws, Gs), this
       }
-      removeAngularSpeedGradient(NN) {
-        return this._removeFactorGradient(this._angularSpeedGradients, NN), 0 === this._angularSpeedGradients?.length && (this._angleCreation.process = Zn, yn(this._angularSpeedGradientProcessing)), this
+      removeAngularSpeedGradient(ss) {
+        return this._removeFactorGradient(this._angularSpeedGradients, ss), 0 === this._angularSpeedGradients?.length && (this._angleCreation.process = Fw, Bw(this._angularSpeedGradientProcessing)), this
       }
-      addVelocityGradient(NN, nN, eN) {
+      addVelocityGradient(ss, ws, Gs) {
         return this._velocityGradients || (this._velocityGradients = []), 0 === this._velocityGradients.length && (this._velocityCreation = {
-          process: nn,
+          process: uw,
           previousItem: null,
           nextItem: null
-        }, cn(this._velocityCreation, this._angleCreation), this._velocityGradientProcessing = {
-          process: tn,
+        }, ew(this._velocityCreation, this._angleCreation), this._velocityGradientProcessing = {
+          process: Ew,
           previousItem: null,
           nextItem: null
-        }, sn(this._velocityGradientProcessing, this._directionProcessing)), this._addFactorGradient(this._velocityGradients, NN, nN, eN), this
+        }, Iw(this._velocityGradientProcessing, this._directionProcessing)), this._addFactorGradient(this._velocityGradients, ss, ws, Gs), this
       }
-      removeVelocityGradient(NN) {
-        return this._removeFactorGradient(this._velocityGradients, NN), 0 === this._velocityGradients?.length && (yn(this._velocityCreation), yn(this._velocityGradientProcessing)), this
+      removeVelocityGradient(ss) {
+        return this._removeFactorGradient(this._velocityGradients, ss), 0 === this._velocityGradients?.length && (Bw(this._velocityCreation), Bw(this._velocityGradientProcessing)), this
       }
-      addLimitVelocityGradient(NN, nN, eN) {
+      addLimitVelocityGradient(ss, ws, Gs) {
         return this._limitVelocityGradients || (this._limitVelocityGradients = []), 0 === this._limitVelocityGradients.length && (this._limitVelocityCreation = {
-          process: en,
+          process: nw,
           previousItem: null,
           nextItem: null
-        }, cn(this._limitVelocityCreation, this._angleCreation), this._limitVelocityGradientProcessing = {
-          process: On,
+        }, ew(this._limitVelocityCreation, this._angleCreation), this._limitVelocityGradientProcessing = {
+          process: Jw,
           previousItem: null,
           nextItem: null
-        }, cn(this._limitVelocityGradientProcessing, this._directionProcessing)), this._addFactorGradient(this._limitVelocityGradients, NN, nN, eN), this
+        }, ew(this._limitVelocityGradientProcessing, this._directionProcessing)), this._addFactorGradient(this._limitVelocityGradients, ss, ws, Gs), this
       }
-      removeLimitVelocityGradient(NN) {
-        return this._removeFactorGradient(this._limitVelocityGradients, NN), 0 === this._limitVelocityGradients?.length && (yn(this._limitVelocityCreation), yn(this._limitVelocityGradientProcessing)), this
+      removeLimitVelocityGradient(ss) {
+        return this._removeFactorGradient(this._limitVelocityGradients, ss), 0 === this._limitVelocityGradients?.length && (Bw(this._limitVelocityCreation), Bw(this._limitVelocityGradientProcessing)), this
       }
-      addDragGradient(NN, nN, eN) {
+      addDragGradient(ss, ws, Gs) {
         return this._dragGradients || (this._dragGradients = []), 0 === this._dragGradients.length && (this._dragCreation = {
-          process: fn,
+          process: Uw,
           previousItem: null,
           nextItem: null
-        }, sn(this._dragCreation, this._colorDeadCreation), this._dragGradientProcessing = {
-          process: rn,
+        }, Iw(this._dragCreation, this._colorDeadCreation), this._dragGradientProcessing = {
+          process: Pw,
           previousItem: null,
           nextItem: null
-        }, sn(this._dragGradientProcessing, this._positionProcessing)), this._addFactorGradient(this._dragGradients, NN, nN, eN), this
+        }, Iw(this._dragGradientProcessing, this._positionProcessing)), this._addFactorGradient(this._dragGradients, ss, ws, Gs), this
       }
-      removeDragGradient(NN) {
-        return this._removeFactorGradient(this._dragGradients, NN), 0 === this._dragGradients?.length && (yn(this._dragCreation), yn(this._dragGradientProcessing)), this
+      removeDragGradient(ss) {
+        return this._removeFactorGradient(this._dragGradients, ss), 0 === this._dragGradients?.length && (Bw(this._dragCreation), Bw(this._dragGradientProcessing)), this
       }
-      addStartSizeGradient(NN, nN, eN) {
-        return this._startSizeGradients || (this._startSizeGradients = []), this._addFactorGradient(this._startSizeGradients, NN, nN, eN), this._syncStartSizeCreation(), this
+      addStartSizeGradient(ss, ws, Gs) {
+        return this._startSizeGradients || (this._startSizeGradients = []), this._addFactorGradient(this._startSizeGradients, ss, ws, Gs), this._syncStartSizeCreation(), this
       }
-      removeStartSizeGradient(NN) {
-        return this._removeFactorGradient(this._startSizeGradients, NN), this._syncStartSizeCreation(), this
+      removeStartSizeGradient(ss) {
+        return this._removeFactorGradient(this._startSizeGradients, ss), this._syncStartSizeCreation(), this
       }
       _createRampGradientTexture() {
         if (!this._rampGradients || !this._rampGradients.length || this._rampGradientsTexture || !this._scene) return;
-        const NN = new Uint8Array(4 * this._rawTextureWidth),
-          nN = fN.l.Color3[0];
-        for (let eN = 0; eN < this._rawTextureWidth; eN++) {
-          const ON = eN / this._rawTextureWidth;
-          tN.l.GetCurrentGradient(ON, this._rampGradients, ((tN, ON, VN) => {
-            fN.d.LerpToRef(tN.color, ON.color, VN, nN), NN[4 * eN] = 255 * nN.r, NN[4 * eN + 1] = 255 * nN.g, NN[4 * eN + 2] = 255 * nN.b, NN[4 * eN + 3] = 255
+        const ss = new Uint8Array(4 * this._rawTextureWidth),
+          ws = Zs.m.Color3[0];
+        for (let Gs = 0; Gs < this._rawTextureWidth; Gs++) {
+          const ns = Gs / this._rawTextureWidth;
+          us.n.GetCurrentGradient(ns, this._rampGradients, ((us, ns, cs) => {
+            Zs.d.LerpToRef(us.color, ns.color, cs, ws), ss[4 * Gs] = 255 * ws.r, ss[4 * Gs + 1] = 255 * ws.g, ss[4 * Gs + 2] = 255 * ws.b, ss[4 * Gs + 3] = 255
           }))
         }
-        this._rampGradientsTexture = KN.b.CreateRGBATexture(NN, this._rawTextureWidth, 1, this._scene, !1, !1, 1)
+        this._rampGradientsTexture = Ks.d.CreateRGBATexture(ss, this._rawTextureWidth, 1, this._scene, !1, !1, 1)
       }
       getRampGradients() {
         return this._rampGradients
@@ -3373,43 +3373,43 @@ export const modules = {
         this._syncRampGradientTexture()
       }
       _syncRampGradientTexture() {
-        this._rampGradients && (this._rampGradients.sort(((NN, nN) => NN.gradient < nN.gradient ? -1 : NN.gradient > nN.gradient ? 1 : 0)), this._rampGradientsTexture && (this._rampGradientsTexture.dispose(), this._rampGradientsTexture = null), this._createRampGradientTexture())
+        this._rampGradients && (this._rampGradients.sort(((ss, ws) => ss.gradient < ws.gradient ? -1 : ss.gradient > ws.gradient ? 1 : 0)), this._rampGradientsTexture && (this._rampGradientsTexture.dispose(), this._rampGradientsTexture = null), this._createRampGradientTexture())
       }
-      addRampGradient(NN, nN) {
+      addRampGradient(ss, ws) {
         this._rampGradients || (this._rampGradients = []);
-        const eN = new tN.g(NN, nN);
-        return this._rampGradients.push(eN), this._syncRampGradientTexture(), this
+        const Gs = new us.f(ss, ws);
+        return this._rampGradients.push(Gs), this._syncRampGradientTexture(), this
       }
-      removeRampGradient(NN) {
-        return this._removeGradientAndTexture(NN, this._rampGradients, this._rampGradientsTexture), this._rampGradientsTexture = null, this._rampGradients && this._rampGradients.length > 0 && this._createRampGradientTexture(), this
+      removeRampGradient(ss) {
+        return this._removeGradientAndTexture(ss, this._rampGradients, this._rampGradientsTexture), this._rampGradientsTexture = null, this._rampGradients && this._rampGradients.length > 0 && this._createRampGradientTexture(), this
       }
-      addColorGradient(NN, nN, eN) {
-        this._colorGradients || (this._colorGradients = []), 0 === this._colorGradients.length && (this._colorCreation.process = EN, this._colorProcessing.process = mN);
-        const ON = new tN.c(NN, nN, eN);
-        return this._colorGradients.push(ON), this._colorGradients.sort(((NN, nN) => NN.gradient < nN.gradient ? -1 : NN.gradient > nN.gradient ? 1 : 0)), this
+      addColorGradient(ss, ws, Gs) {
+        this._colorGradients || (this._colorGradients = []), 0 === this._colorGradients.length && (this._colorCreation.process = Xs, this._colorProcessing.process = As);
+        const ns = new us.c(ss, ws, Gs);
+        return this._colorGradients.push(ns), this._colorGradients.sort(((ss, ws) => ss.gradient < ws.gradient ? -1 : ss.gradient > ws.gradient ? 1 : 0)), this
       }
-      removeColorGradient(NN) {
+      removeColorGradient(ss) {
         if (!this._colorGradients) return this;
-        let nN = 0;
-        for (const eN of this._colorGradients) {
-          if (eN.gradient === NN) {
-            this._colorGradients.splice(nN, 1);
+        let ws = 0;
+        for (const Gs of this._colorGradients) {
+          if (Gs.gradient === ss) {
+            this._colorGradients.splice(ws, 1);
             break
           }
-          nN++
+          ws++
         }
-        return 0 === this._colorGradients.length && (this._colorCreation.process = aN, this._colorProcessing.process = WN), this
+        return 0 === this._colorGradients.length && (this._colorCreation.process = fs, this._colorProcessing.process = ds), this
       }
       resetDrawCache() {
         if (this._drawWrappers) {
-          for (const NN of this._drawWrappers)
-            if (NN)
-              for (const nN of NN) nN?.dispose();
+          for (const ss of this._drawWrappers)
+            if (ss)
+              for (const ws of ss) ws?.dispose();
           this._drawWrappers = []
         }
       }
-      _fetchR(NN, nN, eN, tN, ON) {
-        return ON[4 * (((NN = .5 * Math.abs(NN) + .5) * eN % eN | 0) + ((nN = .5 * Math.abs(nN) + .5) * tN % tN | 0) * eN)] / 255
+      _fetchR(ss, ws, Gs, us, ns) {
+        return ns[4 * (((ss = .5 * Math.abs(ss) + .5) * Gs % Gs | 0) + ((ws = .5 * Math.abs(ws) + .5) * us % us | 0) * Gs)] / 255
       }
       _reset() {
         this._resetEffect()
@@ -3419,43 +3419,43 @@ export const modules = {
       }
       _createVertexBuffers() {
         this._vertexBufferSize = this._useInstancing ? 10 : 12, this._isAnimationSheetEnabled && (this._vertexBufferSize += 1), this._isBillboardBased && 8 !== this.billboardMode && 9 !== this.billboardMode || (this._vertexBufferSize += 3), this._useRampGradients && (this._vertexBufferSize += 4);
-        const NN = this._engine,
-          nN = this._vertexBufferSize * (this._useInstancing ? 1 : 4);
-        this._vertexData = new Float32Array(this._capacity * nN), this._vertexBuffer = new uN.c(NN, this._vertexData, !0, nN);
-        let eN = 0;
-        const tN = this._vertexBuffer.createVertexBuffer(uN.i.PositionKind, eN, 3, this._vertexBufferSize, this._useInstancing);
-        this._vertexBuffers[uN.i.PositionKind] = tN, eN += 3;
-        const ON = this._vertexBuffer.createVertexBuffer(uN.i.ColorKind, eN, 4, this._vertexBufferSize, this._useInstancing);
-        this._vertexBuffers[uN.i.ColorKind] = ON, eN += 4;
-        const VN = this._vertexBuffer.createVertexBuffer("angle", eN, 1, this._vertexBufferSize, this._useInstancing);
-        this._vertexBuffers.angle = VN, eN += 1;
-        const KN = this._vertexBuffer.createVertexBuffer("size", eN, 2, this._vertexBufferSize, this._useInstancing);
-        if (this._vertexBuffers.size = KN, eN += 2, this._isAnimationSheetEnabled) {
-          const NN = this._vertexBuffer.createVertexBuffer("cellIndex", eN, 1, this._vertexBufferSize, this._useInstancing);
-          this._vertexBuffers.cellIndex = NN, eN += 1
+        const ss = this._engine,
+          ws = this._vertexBufferSize * (this._useInstancing ? 1 : 4);
+        this._vertexData = new Float32Array(this._capacity * ws), this._vertexBuffer = new Es.c(ss, this._vertexData, !0, ws);
+        let Gs = 0;
+        const us = this._vertexBuffer.createVertexBuffer(Es.h.PositionKind, Gs, 3, this._vertexBufferSize, this._useInstancing);
+        this._vertexBuffers[Es.h.PositionKind] = us, Gs += 3;
+        const ns = this._vertexBuffer.createVertexBuffer(Es.h.ColorKind, Gs, 4, this._vertexBufferSize, this._useInstancing);
+        this._vertexBuffers[Es.h.ColorKind] = ns, Gs += 4;
+        const cs = this._vertexBuffer.createVertexBuffer("angle", Gs, 1, this._vertexBufferSize, this._useInstancing);
+        this._vertexBuffers.angle = cs, Gs += 1;
+        const Ks = this._vertexBuffer.createVertexBuffer("size", Gs, 2, this._vertexBufferSize, this._useInstancing);
+        if (this._vertexBuffers.size = Ks, Gs += 2, this._isAnimationSheetEnabled) {
+          const ss = this._vertexBuffer.createVertexBuffer("cellIndex", Gs, 1, this._vertexBufferSize, this._useInstancing);
+          this._vertexBuffers.cellIndex = ss, Gs += 1
         }
         if (!this._isBillboardBased || 8 === this.billboardMode || 9 === this.billboardMode) {
-          const NN = this._vertexBuffer.createVertexBuffer("direction", eN, 3, this._vertexBufferSize, this._useInstancing);
-          this._vertexBuffers.direction = NN, eN += 3
+          const ss = this._vertexBuffer.createVertexBuffer("direction", Gs, 3, this._vertexBufferSize, this._useInstancing);
+          this._vertexBuffers.direction = ss, Gs += 3
         }
         if (this._useRampGradients) {
-          const NN = this._vertexBuffer.createVertexBuffer("remapData", eN, 4, this._vertexBufferSize, this._useInstancing);
-          this._vertexBuffers.remapData = NN, eN += 4
+          const ss = this._vertexBuffer.createVertexBuffer("remapData", Gs, 4, this._vertexBufferSize, this._useInstancing);
+          this._vertexBuffers.remapData = ss, Gs += 4
         }
-        let HN;
+        let bs;
         if (this._useInstancing) {
-          const nN = new Float32Array([0, 0, 1, 0, 0, 1, 1, 1]);
-          this._spriteBuffer = new uN.c(NN, nN, !1, 2), HN = this._spriteBuffer.createVertexBuffer("offset", 0, 2)
-        } else HN = this._vertexBuffer.createVertexBuffer("offset", eN, 2, this._vertexBufferSize, this._useInstancing);
-        this._vertexBuffers.offset = HN, this.resetDrawCache()
+          const ws = new Float32Array([0, 0, 1, 0, 0, 1, 1, 1]);
+          this._spriteBuffer = new Es.c(ss, ws, !1, 2), bs = this._spriteBuffer.createVertexBuffer("offset", 0, 2)
+        } else bs = this._vertexBuffer.createVertexBuffer("offset", Gs, 2, this._vertexBufferSize, this._useInstancing);
+        this._vertexBuffers.offset = bs, this.resetDrawCache()
       }
       _createIndexBuffer() {
         if (this._useInstancing) return void(this._linesIndexBufferUseInstancing = this._engine.createIndexBuffer(new Uint32Array([0, 1, 1, 3, 3, 2, 2, 0, 0, 3])));
-        const NN = [],
-          nN = [];
-        let eN = 0;
-        for (let tN = 0; tN < this._capacity; tN++) NN.push(eN), NN.push(eN + 1), NN.push(eN + 2), NN.push(eN), NN.push(eN + 2), NN.push(eN + 3), nN.push(eN, eN + 1, eN + 1, eN + 2, eN + 2, eN + 3, eN + 3, eN, eN, eN + 3), eN += 4;
-        this._indexBuffer = this._engine.createIndexBuffer(NN), this._linesIndexBuffer = this._engine.createIndexBuffer(nN)
+        const ss = [],
+          ws = [];
+        let Gs = 0;
+        for (let us = 0; us < this._capacity; us++) ss.push(Gs), ss.push(Gs + 1), ss.push(Gs + 2), ss.push(Gs), ss.push(Gs + 2), ss.push(Gs + 3), ws.push(Gs, Gs + 1, Gs + 1, Gs + 2, Gs + 2, Gs + 3, Gs + 3, Gs, Gs, Gs + 3), Gs += 4;
+        this._indexBuffer = this._engine.createIndexBuffer(ss), this._linesIndexBuffer = this._engine.createIndexBuffer(ws)
       }
       getCapacity() {
         return this._capacity
@@ -3468,171 +3468,171 @@ export const modules = {
       }
       _preStart() {}
       start() {
-        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.startDelay;
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.startDelay;
         if (!this.targetStopDuration && this._hasTargetStopDurationDependantGradient()) throw "Particle system started with a targetStopDuration dependant gradient (eg. startSizeGradients) but no targetStopDuration set";
-        if (NN) return this.startDelay = NN, void setTimeout((() => {
+        if (ss) return this.startDelay = ss, void setTimeout((() => {
           this.start(0)
-        }), NN);
+        }), ss);
         if (this._started = !0, this._stopped = !1, this._actualFrame = 0, this._preStart(), this._emitRateGradients && (this._emitRateGradients.length > 0 && (this._currentEmitRateGradient = this._emitRateGradients[0], this._currentEmitRate1 = this._currentEmitRateGradient.getFactor(), this._currentEmitRate2 = this._currentEmitRate1), this._emitRateGradients.length > 1 && (this._currentEmitRate2 = this._emitRateGradients[1].getFactor())), this._startSizeGradients && (this._startSizeGradients.length > 0 && (this._currentStartSizeGradient = this._startSizeGradients[0], this._currentStartSize1 = this._currentStartSizeGradient.getFactor(), this._currentStartSize2 = this._currentStartSize1), this._startSizeGradients.length > 1 && (this._currentStartSize2 = this._startSizeGradients[1].getFactor())), this.preWarmCycles) {
           -1 !== this.emitter?.getClassName().indexOf("Mesh") && this.emitter.computeWorldMatrix(!0), this._scene?.updateTransformMatrix();
-          const NN = this.noiseTexture;
-          if (NN && NN.onGeneratedObservable) NN.onGeneratedObservable.addOnce((() => {
+          const ss = this.noiseTexture;
+          if (ss && ss.onGeneratedObservable) ss.onGeneratedObservable.addOnce((() => {
             setTimeout((() => {
-              for (let nN = 0; nN < this.preWarmCycles; nN++) this.animate(!0), NN.render()
+              for (let ws = 0; ws < this.preWarmCycles; ws++) this.animate(!0), ss.render()
             }))
           }));
           else
-            for (let nN = 0; nN < this.preWarmCycles; nN++) this.animate(!0)
+            for (let ws = 0; ws < this.preWarmCycles; ws++) this.animate(!0)
         }
         this.beginAnimationOnStart && this.animations && this.animations.length > 0 && this._scene && this._scene.beginAnimation(this, this.beginAnimationFrom, this.beginAnimationTo, this.beginAnimationLoop), this.onStartedObservable.notifyObservers(this)
       }
       stop() {
-        let NN = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-        this._stopped || (this.onStoppedObservable.notifyObservers(this), this._stopped = !0, this._postStop(NN))
+        let ss = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+        this._stopped || (this.onStoppedObservable.notifyObservers(this), this._stopped = !0, this._postStop(ss))
       }
-      _postStop(NN) {}
+      _postStop(ss) {}
       reset() {
         this._stockParticles.length = 0, this._particles.length = 0
       }
-      _appendParticleVertex(NN, nN, eN, tN) {
-        let ON = NN * this._vertexBufferSize;
-        const uN = VN.m.AB[0].bS(this._scene?.floatingOriginOffset || VN.q.ZeroReadOnly);
-        if (this._vertexData[ON++] = nN.position.x + this.worldOffset.x - uN.x, this._vertexData[ON++] = nN.position.y + this.worldOffset.y - uN.y, this._vertexData[ON++] = nN.position.z + this.worldOffset.z - uN.z, this._vertexData[ON++] = nN.color.r, this._vertexData[ON++] = nN.color.g, this._vertexData[ON++] = nN.color.b, this._vertexData[ON++] = nN.color.a, this._vertexData[ON++] = nN.angle, this._vertexData[ON++] = nN.scale.x * nN.size, this._vertexData[ON++] = nN.scale.y * nN.size, this._isAnimationSheetEnabled && (this._vertexData[ON++] = nN.cellIndex), this._isBillboardBased) 8 !== this.billboardMode && 9 !== this.billboardMode || (this._vertexData[ON++] = nN.direction.x, this._vertexData[ON++] = nN.direction.y, this._vertexData[ON++] = nN.direction.z);
-        else if (nN._properties.initialDirection) {
-          let NN = nN._properties.initialDirection;
-          this.isLocal && (VN.q.TransformNormalToRef(NN, this._emitterWorldMatrix, VN.m.AB[0]), NN = VN.m.AB[0]), 0 === NN.x && 0 === NN.z && (NN.x = .001), this._vertexData[ON++] = NN.x, this._vertexData[ON++] = NN.y, this._vertexData[ON++] = NN.z
+      _appendParticleVertex(ss, ws, Gs, us) {
+        let ns = ss * this._vertexBufferSize;
+        const Es = cs.l.AP[0].iW(this._scene?.floatingOriginOffset || cs.o.ZeroReadOnly);
+        if (this._vertexData[ns++] = ws.position.x + this.worldOffset.x - Es.x, this._vertexData[ns++] = ws.position.y + this.worldOffset.y - Es.y, this._vertexData[ns++] = ws.position.z + this.worldOffset.z - Es.z, this._vertexData[ns++] = ws.color.r, this._vertexData[ns++] = ws.color.g, this._vertexData[ns++] = ws.color.b, this._vertexData[ns++] = ws.color.a, this._vertexData[ns++] = ws.angle, this._vertexData[ns++] = ws.scale.x * ws.size, this._vertexData[ns++] = ws.scale.y * ws.size, this._isAnimationSheetEnabled && (this._vertexData[ns++] = ws.cellIndex), this._isBillboardBased) 8 !== this.billboardMode && 9 !== this.billboardMode || (this._vertexData[ns++] = ws.direction.x, this._vertexData[ns++] = ws.direction.y, this._vertexData[ns++] = ws.direction.z);
+        else if (ws._properties.initialDirection) {
+          let ss = ws._properties.initialDirection;
+          this.isLocal && (cs.o.TransformNormalToRef(ss, this._emitterWorldMatrix, cs.l.AP[0]), ss = cs.l.AP[0]), 0 === ss.x && 0 === ss.z && (ss.x = .001), this._vertexData[ns++] = ss.x, this._vertexData[ns++] = ss.y, this._vertexData[ns++] = ss.z
         } else {
-          let NN = nN.direction;
-          this.isLocal && (VN.q.TransformNormalToRef(NN, this._emitterWorldMatrix, VN.m.AB[0]), NN = VN.m.AB[0]), 0 === NN.x && 0 === NN.z && (NN.x = .001), this._vertexData[ON++] = NN.x, this._vertexData[ON++] = NN.y, this._vertexData[ON++] = NN.z
+          let ss = ws.direction;
+          this.isLocal && (cs.o.TransformNormalToRef(ss, this._emitterWorldMatrix, cs.l.AP[0]), ss = cs.l.AP[0]), 0 === ss.x && 0 === ss.z && (ss.x = .001), this._vertexData[ns++] = ss.x, this._vertexData[ns++] = ss.y, this._vertexData[ns++] = ss.z
         }
-        this._useRampGradients && nN.remapData && (this._vertexData[ON++] = nN.remapData.x, this._vertexData[ON++] = nN.remapData.y, this._vertexData[ON++] = nN.remapData.z, this._vertexData[ON++] = nN.remapData.w), this._useInstancing || (this._isAnimationSheetEnabled && (0 === eN ? eN = this._epsilon : 1 === eN && (eN = 1 - this._epsilon), 0 === tN ? tN = this._epsilon : 1 === tN && (tN = 1 - this._epsilon)), this._vertexData[ON++] = eN, this._vertexData[ON] = tN)
+        this._useRampGradients && ws.remapData && (this._vertexData[ns++] = ws.remapData.x, this._vertexData[ns++] = ws.remapData.y, this._vertexData[ns++] = ws.remapData.z, this._vertexData[ns++] = ws.remapData.w), this._useInstancing || (this._isAnimationSheetEnabled && (0 === Gs ? Gs = this._epsilon : 1 === Gs && (Gs = 1 - this._epsilon), 0 === us ? us = this._epsilon : 1 === us && (us = 1 - this._epsilon)), this._vertexData[ns++] = Gs, this._vertexData[ns] = us)
       }
-      _prepareParticle(NN) {}
-      _createNewOnes(NN) {
-        let nN;
-        for (let eN = 0; eN < NN && this._particles.length !== this._capacity; eN++) {
-          nN = this._createParticle(), this._particles.push(nN);
-          let NN = this._createQueueStart;
-          for (; NN;) NN.process(nN, this), NN = NN.nextItem;
-          nN._inheritParticleInfoToSubEmitters()
+      _prepareParticle(ss) {}
+      _createNewOnes(ss) {
+        let ws;
+        for (let Gs = 0; Gs < ss && this._particles.length !== this._capacity; Gs++) {
+          ws = this._createParticle(), this._particles.push(ws);
+          let ss = this._createQueueStart;
+          for (; ss;) ss.process(ws, this), ss = ss.nextItem;
+          ws._inheritParticleInfoToSubEmitters()
         }
       }
-      _update(NN) {
+      _update(ss) {
         if (this._alive = this._particles.length > 0, this.emitter.position) {
-          const NN = this.emitter;
-          this._emitterWorldMatrix = NN.getWorldMatrix()
+          const ss = this.emitter;
+          this._emitterWorldMatrix = ss.getWorldMatrix()
         } else {
-          const NN = this.emitter;
-          this._emitterWorldMatrix = VN.d.Translation(NN.x, NN.y, NN.z)
+          const ss = this.emitter;
+          this._emitterWorldMatrix = cs.d.Translation(ss.x, ss.y, ss.z)
         }
-        this._emitterWorldMatrix.invertToRef(this._emitterInverseWorldMatrix), this.updateFunction(this._particles), this._createNewOnes(NN)
+        this._emitterWorldMatrix.invertToRef(this._emitterInverseWorldMatrix), this.updateFunction(this._particles), this._createNewOnes(ss)
       }
       static _GetAttributeNamesOrOptions() {
-        let NN = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
-          nN = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          eN = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const tN = [uN.i.PositionKind, uN.i.ColorKind, "angle", "offset", "size"];
-        return NN && tN.push("cellIndex"), nN || tN.push("direction"), eN && tN.push("remapData"), tN
+        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
+          ws = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          Gs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const us = [Es.h.PositionKind, Es.h.ColorKind, "angle", "offset", "size"];
+        return ss && us.push("cellIndex"), ws || us.push("direction"), Gs && us.push("remapData"), us
       }
       static _GetEffectCreationOptions() {
-        let NN = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
-          nN = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          eN = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const tN = ["invView", "view", "projection", "textureMask", "translationPivot", "eyePosition"];
-        return (0, QN.b)(tN), NN && tN.push("particlesInfos"), nN && tN.push("logarithmicDepthConstant"), eN && (tN.push("vFogInfos"), tN.push("vFogColor")), tN
+        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
+          ws = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          Gs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const us = ["invView", "view", "projection", "textureMask", "translationPivot", "eyePosition"];
+        return (0, vs.d)(us), ss && us.push("particlesInfos"), ws && us.push("logarithmicDepthConstant"), Gs && (us.push("vFogInfos"), us.push("vFogColor")), us
       }
-      fillDefines(NN, nN) {
-        let eN = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
-        if (this._scene && ((0, QN.f)(this, this._scene, NN), this.applyFog && this._scene.fogEnabled && 0 !== this._scene.fogMode && NN.push("#define FOG")), this._isAnimationSheetEnabled && NN.push("#define ANIMATESHEET"), this.useLogarithmicDepth && NN.push("#define LOGARITHMICDEPTH"), nN === JN.BLENDMODE_MULTIPLY && NN.push("#define BLENDMULTIPLYMODE"), this.isLocal && NN.push("#define LOCAL"), this._useRampGradients && NN.push("#define RAMPGRADIENT"), this._isBillboardBased) switch (NN.push("#define BILLBOARD"), this.billboardMode) {
+      fillDefines(ss, ws) {
+        let Gs = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+        if (this._scene && ((0, vs.o)(this, this._scene, ss), this.applyFog && this._scene.fogEnabled && 0 !== this._scene.fogMode && ss.push("#define FOG")), this._isAnimationSheetEnabled && ss.push("#define ANIMATESHEET"), this.useLogarithmicDepth && ss.push("#define LOGARITHMICDEPTH"), ws === rs.BLENDMODE_MULTIPLY && ss.push("#define BLENDMULTIPLYMODE"), this.isLocal && ss.push("#define LOCAL"), this._useRampGradients && ss.push("#define RAMPGRADIENT"), this._isBillboardBased) switch (ss.push("#define BILLBOARD"), this.billboardMode) {
           case 2:
-            NN.push("#define BILLBOARDY");
+            ss.push("#define BILLBOARDY");
             break;
           case 8:
           case 9:
-            NN.push("#define BILLBOARDSTRETCHED"), 9 === this.billboardMode && NN.push("#define BILLBOARDSTRETCHED_LOCAL");
+            ss.push("#define BILLBOARDSTRETCHED"), 9 === this.billboardMode && ss.push("#define BILLBOARDSTRETCHED_LOCAL");
             break;
           case 7:
-            NN.push("#define BILLBOARDMODE_ALL")
+            ss.push("#define BILLBOARDMODE_ALL")
         }
-        eN && this._imageProcessingConfiguration && (this._imageProcessingConfiguration.prepareDefines(this._imageProcessingConfigurationDefines), NN.push(this._imageProcessingConfigurationDefines.toString()))
+        Gs && this._imageProcessingConfiguration && (this._imageProcessingConfiguration.prepareDefines(this._imageProcessingConfigurationDefines), ss.push(this._imageProcessingConfigurationDefines.toString()))
       }
-      fillUniformsAttributesAndSamplerNames(NN, nN, eN) {
-        nN.push(...Mn._GetAttributeNamesOrOptions(this._isAnimationSheetEnabled, this._isBillboardBased && 8 !== this.billboardMode && 9 !== this.billboardMode, this._useRampGradients)), NN.push(...Mn._GetEffectCreationOptions(this._isAnimationSheetEnabled, this.useLogarithmicDepth, this.applyFog)), eN.push("diffuseSampler", "rampSampler"), this._imageProcessingConfiguration && ((0, xN.f)(NN, this._imageProcessingConfigurationDefines), (0, xN.d)(eN, this._imageProcessingConfigurationDefines))
+      fillUniformsAttributesAndSamplerNames(ss, ws, Gs) {
+        ws.push(...Tw._GetAttributeNamesOrOptions(this._isAnimationSheetEnabled, this._isBillboardBased && 8 !== this.billboardMode && 9 !== this.billboardMode, this._useRampGradients)), ss.push(...Tw._GetEffectCreationOptions(this._isAnimationSheetEnabled, this.useLogarithmicDepth, this.applyFog)), Gs.push("diffuseSampler", "rampSampler"), this._imageProcessingConfiguration && ((0, as.e)(ss, this._imageProcessingConfigurationDefines), (0, as.b)(Gs, this._imageProcessingConfigurationDefines))
       }
-      _getWrapper(NN) {
-        var nN;
-        const eN = this._getCustomDrawWrapper(NN);
-        if (eN?.effect) return eN;
-        const tN = [];
-        this.fillDefines(tN, NN);
-        const VN = this._engine._features.supportRenderPasses ? this._engine.currentRenderPassId : 0,
-          uN = Cn.c._PrepareStringDefines(VN, tN),
-          KN = uN ? Cn.c.GetConfiguration(VN) : void 0;
-        let HN = this._drawWrappers[VN];
-        HN || (HN = this._drawWrappers[VN] = [], 0 === VN || this._renderPassObserver || (this._renderPassObserver = ((nN = this._engine)._onReleaseRenderPassObservable ?? (nN._onReleaseRenderPassObservable = new ON.c)).add((NN => {
-          const nN = this._drawWrappers[NN];
-          if (nN) {
-            for (const NN of nN) NN?.dispose();
-            delete this._drawWrappers[NN]
+      _getWrapper(ss) {
+        var ws;
+        const Gs = this._getCustomDrawWrapper(ss);
+        if (Gs?.effect) return Gs;
+        const us = [];
+        this.fillDefines(us, ss);
+        const cs = this._engine._features.supportRenderPasses ? this._engine.currentRenderPassId : 0,
+          Es = Hw.b._PrepareStringDefines(cs, us),
+          Ks = Es ? Hw.b.GetConfiguration(cs) : void 0;
+        let bs = this._drawWrappers[cs];
+        bs || (bs = this._drawWrappers[cs] = [], 0 === cs || this._renderPassObserver || (this._renderPassObserver = ((ws = this._engine)._onReleaseRenderPassObservable ?? (ws._onReleaseRenderPassObservable = new ns.b)).add((ss => {
+          const ws = this._drawWrappers[ss];
+          if (ws) {
+            for (const ss of ws) ss?.dispose();
+            delete this._drawWrappers[ss]
           }
         }))));
-        let FN = HN[NN];
-        FN || (FN = new UN.c(this._engine), FN.drawContext && (FN.drawContext.useInstancing = this._useInstancing), HN[NN] = FN);
-        const fN = tN.join("\n");
-        if (FN.defines !== fN) {
-          const NN = [],
-            nN = [],
-            eN = [];
-          this.fillUniformsAttributesAndSamplerNames(nN, NN, eN), uN && (nN.push("cameraInfo", "objectId", "meshBlendTag", "geometryZeroAlphaDiscard"), this.isLocal && void 0 !== KN?.defines.PREPASS_LOCAL_POSITION_INDEX && nN.push("inverseEmitterWM", "geometryWorldOffset")), FN.setEffect(this._engine.createEffect("particles", {
-            attributes: NN,
-            uniformsNames: nN,
-            samplers: eN,
-            defines: fN,
+        let os = bs[ss];
+        os || (os = new ps.e(this._engine), os.drawContext && (os.drawContext.useInstancing = this._useInstancing), bs[ss] = os);
+        const Zs = us.join("\n");
+        if (os.defines !== Zs) {
+          const ss = [],
+            ws = [],
+            Gs = [];
+          this.fillUniformsAttributesAndSamplerNames(ws, ss, Gs), Es && (ws.push("cameraInfo", "objectId", "meshBlendTag", "geometryZeroAlphaDiscard"), this.isLocal && void 0 !== Ks?.defines.PREPASS_LOCAL_POSITION_INDEX && ws.push("inverseEmitterWM", "geometryWorldOffset")), os.setEffect(this._engine.createEffect("particles", {
+            attributes: ss,
+            uniformsNames: ws,
+            samplers: Gs,
+            defines: Zs,
             shaderLanguage: this._shaderLanguage,
-            multiTarget: uN,
-            indexParameters: uN ? {
-              buffersCount: KN?._mrtCount ?? 0
+            multiTarget: Es,
+            indexParameters: Es ? {
+              buffersCount: Ks?._mrtCount ?? 0
             } : void 0
-          }, this._engine), fN)
+          }, this._engine), Zs)
         }
-        return FN
+        return os
       }
-      _bindGeometryRendering(NN) {
-        const nN = this._engine._features.supportRenderPasses ? this._engine.currentRenderPassId : 0,
-          eN = Cn.c.GetConfiguration(nN);
-        if (!eN?._defines) return;
-        NN.setFloat("objectId", 0), NN.setInt("meshBlendTag", 0);
-        const tN = this._scene?.activeCamera;
-        if (NN.setFloat2("cameraInfo", tN?.minZ ?? 0, tN?.maxZ ?? 1), this.isLocal && void 0 !== eN.defines.PREPASS_LOCAL_POSITION_INDEX) {
-          NN.setMatrix("inverseEmitterWM", this._emitterInverseWorldMatrix);
-          const nN = this.worldOffset.subtractToRef(this._scene?.floatingOriginOffset || VN.q.ZeroReadOnly, VN.m.AB[0]);
-          NN.setVector3("geometryWorldOffset", nN)
+      _bindGeometryRendering(ss) {
+        const ws = this._engine._features.supportRenderPasses ? this._engine.currentRenderPassId : 0,
+          Gs = Hw.b.GetConfiguration(ws);
+        if (!Gs?._defines) return;
+        ss.setFloat("objectId", 0), ss.setInt("meshBlendTag", 0);
+        const us = this._scene?.activeCamera;
+        if (ss.setFloat2("cameraInfo", us?.minZ ?? 0, us?.maxZ ?? 1), this.isLocal && void 0 !== Gs.defines.PREPASS_LOCAL_POSITION_INDEX) {
+          ss.setMatrix("inverseEmitterWM", this._emitterInverseWorldMatrix);
+          const ws = this.worldOffset.subtractToRef(this._scene?.floatingOriginOffset || cs.o.ZeroReadOnly, cs.l.AP[0]);
+          ss.setVector3("geometryWorldOffset", ws)
         }
       }
       animate() {
-        let NN, nN = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        let ss, ws = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
         if (this._started && !this.paused) {
-          if (!nN && this._scene) {
+          if (!ws && this._scene) {
             if (!this.isReady()) return;
             if (this._currentRenderId === this._scene.getFrameId()) return;
             this._currentRenderId = this._scene.getFrameId()
           }
-          if (this._scaledUpdateSpeed = this.updateSpeed * (nN ? this.preWarmStepOffset : this._scene?.getAnimationRatio() || 1), this.manualEmitCount > -1) NN = this.manualEmitCount, this._newPartsExcess = 0, this.manualEmitCount = 0;
+          if (this._scaledUpdateSpeed = this.updateSpeed * (ws ? this.preWarmStepOffset : this._scene?.getAnimationRatio() || 1), this.manualEmitCount > -1) ss = this.manualEmitCount, this._newPartsExcess = 0, this.manualEmitCount = 0;
           else {
-            const nN = this._calculateEmitRate();
-            NN = nN * this._scaledUpdateSpeed | 0, this._newPartsExcess += nN * this._scaledUpdateSpeed - NN
+            const ws = this._calculateEmitRate();
+            ss = ws * this._scaledUpdateSpeed | 0, this._newPartsExcess += ws * this._scaledUpdateSpeed - ss
           }
-          if (this._newPartsExcess > 1 && (NN += this._newPartsExcess | 0, this._newPartsExcess -= this._newPartsExcess | 0), this._alive = !1, this._stopped ? NN = 0 : (this._actualFrame += this._scaledUpdateSpeed, this.targetStopDuration && this._actualFrame >= this.targetStopDuration && this.stop()), this._update(NN), this._stopped && (this._alive || (this._started = !1, this.onAnimationEnd && this.onAnimationEnd(), this.disposeOnStop && this._scene && this._scene._toBeDisposed.push(this))), !nN) {
-            let NN = 0;
-            for (let nN = 0; nN < this._particles.length; nN++) {
-              const eN = this._particles[nN];
-              this._appendParticleVertices(NN, eN), NN += this._useInstancing ? 1 : 4
+          if (this._newPartsExcess > 1 && (ss += this._newPartsExcess | 0, this._newPartsExcess -= this._newPartsExcess | 0), this._alive = !1, this._stopped ? ss = 0 : (this._actualFrame += this._scaledUpdateSpeed, this.targetStopDuration && this._actualFrame >= this.targetStopDuration && this.stop()), this._update(ss), this._stopped && (this._alive || (this._started = !1, this.onAnimationEnd && this.onAnimationEnd(), this.disposeOnStop && this._scene && this._scene._toBeDisposed.push(this))), !ws) {
+            let ss = 0;
+            for (let ws = 0; ws < this._particles.length; ws++) {
+              const Gs = this._particles[ws];
+              this._appendParticleVertices(ss, Gs), ss += this._useInstancing ? 1 : 4
             }
             if (this._vertexBuffer)
               if (this._useFixedCapacityForSnapshot) {
-                const NN = this._vertexBufferSize * (this._useInstancing ? 1 : 4),
-                  nN = this._particles.length;
-                nN < this._fixedCapacityHighWaterMark && this._vertexData.fill(0, nN * NN, this._fixedCapacityHighWaterMark * NN), this._fixedCapacityHighWaterMark = nN, this._vertexBuffer.updateDirectly(this._vertexData, 0, this._capacity)
+                const ss = this._vertexBufferSize * (this._useInstancing ? 1 : 4),
+                  ws = this._particles.length;
+                ws < this._fixedCapacityHighWaterMark && this._vertexData.fill(0, ws * ss, this._fixedCapacityHighWaterMark * ss), this._fixedCapacityHighWaterMark = ws, this._vertexBuffer.updateDirectly(this._vertexData, 0, this._capacity)
               } else this._vertexBuffer.updateDirectly(this._vertexData, 0, this._particles.length)
           }
           0 === this.manualEmitCount && this.disposeOnStop && this.stop()
@@ -3643,151 +3643,151 @@ export const modules = {
       }
       _clearFixedCapacitySnapshotData() {
         if (!this._useFixedCapacityForSnapshot || !this._vertexBuffer || 0 === this._fixedCapacityHighWaterMark) return;
-        const NN = this._vertexBufferSize * (this._useInstancing ? 1 : 4);
-        this._vertexData.fill(0, 0, this._fixedCapacityHighWaterMark * NN), this._fixedCapacityHighWaterMark = 0, this._vertexBuffer.updateDirectly(this._vertexData, 0, this._capacity)
+        const ss = this._vertexBufferSize * (this._useInstancing ? 1 : 4);
+        this._vertexData.fill(0, 0, this._fixedCapacityHighWaterMark * ss), this._fixedCapacityHighWaterMark = 0, this._vertexBuffer.updateDirectly(this._vertexData, 0, this._capacity)
       }
       _calculateEmitRate() {
-        let NN = this.emitRate;
+        let ss = this.emitRate;
         if (this._emitRateGradients && this._emitRateGradients.length > 0 && this.targetStopDuration) {
-          const nN = this._actualFrame / this.targetStopDuration;
-          tN.l.GetCurrentGradient(nN, this._emitRateGradients, ((nN, eN, tN) => {
-            nN !== this._currentEmitRateGradient && (this._currentEmitRate1 = this._currentEmitRate2, this._currentEmitRate2 = eN.getFactor(), this._currentEmitRateGradient = nN), NN = (0, LN.Lerp)(this._currentEmitRate1, this._currentEmitRate2, tN)
+          const ws = this._actualFrame / this.targetStopDuration;
+          us.n.GetCurrentGradient(ws, this._emitRateGradients, ((ws, Gs, us) => {
+            ws !== this._currentEmitRateGradient && (this._currentEmitRate1 = this._currentEmitRate2, this._currentEmitRate2 = Gs.getFactor(), this._currentEmitRateGradient = ws), ss = (0, xs.Lerp)(this._currentEmitRate1, this._currentEmitRate2, us)
           }))
         }
-        return NN
+        return ss
       }
-      _appendParticleVertices(NN, nN) {
-        this._appendParticleVertex(NN++, nN, 0, 0), this._useInstancing || (this._appendParticleVertex(NN++, nN, 1, 0), this._appendParticleVertex(NN++, nN, 1, 1), this._appendParticleVertex(NN, nN, 0, 1))
+      _appendParticleVertices(ss, ws) {
+        this._appendParticleVertex(ss++, ws, 0, 0), this._useInstancing || (this._appendParticleVertex(ss++, ws, 1, 0), this._appendParticleVertex(ss++, ws, 1, 1), this._appendParticleVertex(ss, ws, 0, 1))
       }
       rebuild() {
         this._engine.getCaps().vertexArrayObject && (this._vertexArrayObject = null), this._createIndexBuffer(), this._spriteBuffer?._rebuild(), this._createVertexBuffers(), this.resetDrawCache()
       }
       async _initShaderSourceAsync() {
-        this._engine.isWebGPU && !Mn.ForceGLSL ? (this._shaderLanguage = 1, await Promise.all([eN.e(712).then((() => eN(68588))), eN.e(706).then((() => eN(68595)))])) : await Promise.all([eN.e(695).then((() => eN(68601))), Promise.all([eN.e(688), eN.e(722)]).then((() => eN(68608)))]), this._shadersLoaded = !0
+        this._engine.isWebGPU && !Tw.ForceGLSL ? (this._shaderLanguage = 1, await Promise.all([Gs.e(712).then((() => Gs(68282))), Gs.e(706).then((() => Gs(68291)))])) : await Promise.all([Gs.e(695).then((() => Gs(68293))), Promise.all([Gs.e(688), Gs.e(722)]).then((() => Gs(68299)))]), this._shadersLoaded = !0
       }
       isReady() {
         if (!this._shadersLoaded) return !1;
         if (!this.emitter || this._imageProcessingConfiguration && !this._imageProcessingConfiguration.isReady() || !this.particleTexture || !this.particleTexture.isReady()) return !1;
-        if (this.blendMode !== JN.BLENDMODE_MULTIPLYADD) {
+        if (this.blendMode !== rs.BLENDMODE_MULTIPLYADD) {
           if (!this._getWrapper(this.blendMode).effect.isReady()) return !1
         } else {
-          if (!this._getWrapper(JN.BLENDMODE_MULTIPLY).effect.isReady()) return !1;
-          if (!this._getWrapper(JN.BLENDMODE_ADD).effect.isReady()) return !1
+          if (!this._getWrapper(rs.BLENDMODE_MULTIPLY).effect.isReady()) return !1;
+          if (!this._getWrapper(rs.BLENDMODE_ADD).effect.isReady()) return !1
         }
         return !0
       }
-      _render(NN) {
-        const nN = this._getWrapper(NN),
-          eN = nN.effect,
-          tN = this._engine;
-        tN.enableEffect(nN);
-        const ON = this.defaultViewMatrix ?? this._scene.getViewMatrix();
-        eN.setTexture("diffuseSampler", this.particleTexture), eN.setMatrix("view", ON);
-        const uN = this.defaultProjectionMatrix ?? this._scene.getProjectionMatrix();
-        if (eN.setMatrix("projection", uN), this._isAnimationSheetEnabled && this.particleTexture) {
-          const NN = this.particleTexture.getBaseSize();
-          eN.setFloat3("particlesInfos", this.spriteCellWidth / NN.width, this.spriteCellHeight / NN.height, this.spriteCellWidth / NN.width)
+      _render(ss) {
+        const ws = this._getWrapper(ss),
+          Gs = ws.effect,
+          us = this._engine;
+        us.enableEffect(ws);
+        const ns = this.defaultViewMatrix ?? this._scene.getViewMatrix();
+        Gs.setTexture("diffuseSampler", this.particleTexture), Gs.setMatrix("view", ns);
+        const Es = this.defaultProjectionMatrix ?? this._scene.getProjectionMatrix();
+        if (Gs.setMatrix("projection", Es), this._isAnimationSheetEnabled && this.particleTexture) {
+          const ss = this.particleTexture.getBaseSize();
+          Gs.setFloat3("particlesInfos", this.spriteCellWidth / ss.width, this.spriteCellHeight / ss.height, this.spriteCellWidth / ss.width)
         }
-        if (eN.setVector2("translationPivot", this.translationPivot), eN.setFloat4("textureMask", this.textureMask.r, this.textureMask.g, this.textureMask.b, this.textureMask.a), this._isBillboardBased && this._scene) {
-          const NN = this._scene.activeCamera;
-          eN.setVector3("eyePosition", NN.globalPosition)
+        if (Gs.setVector2("translationPivot", this.translationPivot), Gs.setFloat4("textureMask", this.textureMask.r, this.textureMask.g, this.textureMask.b, this.textureMask.a), this._isBillboardBased && this._scene) {
+          const ss = this._scene.activeCamera;
+          Gs.setVector3("eyePosition", ss.globalPosition)
         }
-        this._rampGradientsTexture && (this._rampGradients && this._rampGradients.length || (this._rampGradientsTexture.dispose(), this._rampGradientsTexture = null), eN.setTexture("rampSampler", this._rampGradientsTexture));
-        const KN = eN.defines;
-        this._scene && ((0, QN.d)(eN, this, this._scene), this.applyFog && (0, lN.j)(this._scene, void 0, eN)), KN.indexOf("#define BILLBOARDMODE_ALL") >= 0 && (ON.invertToRef(VN.m.Matrix[0]), eN.setMatrix("invView", VN.m.Matrix[0])), eN._multiTarget && this._bindGeometryRendering(eN), void 0 !== this._vertexArrayObject ? this._scene?.forceWireframe ? tN.bindBuffers(this._vertexBuffers, this._linesIndexBufferUseInstancing, eN) : (this._vertexArrayObject || (this._vertexArrayObject = this._engine.recordVertexArrayObject(this._vertexBuffers, this._indexBuffer, eN)), this._engine.bindVertexArrayObject(this._vertexArrayObject, this._indexBuffer)) : this._indexBuffer ? tN.bindBuffers(this._vertexBuffers, this._scene?.forceWireframe ? this._linesIndexBuffer : this._indexBuffer, eN) : tN.bindBuffers(this._vertexBuffers, this._scene?.forceWireframe ? this._linesIndexBufferUseInstancing : null, eN), this.useLogarithmicDepth && this._scene && (0, lN.x)(KN, eN, this._scene), this._imageProcessingConfiguration && !this._imageProcessingConfiguration.applyByPostProcess && this._imageProcessingConfiguration.bind(eN), this._setEngineBasedOnBlendMode(NN), eN._multiTarget && Cn.c._BindZeroAlphaDiscard(tN, eN);
-        let HN = !1;
+        this._rampGradientsTexture && (this._rampGradients && this._rampGradients.length || (this._rampGradientsTexture.dispose(), this._rampGradientsTexture = null), Gs.setTexture("rampSampler", this._rampGradientsTexture));
+        const Ks = Gs.defines;
+        this._scene && ((0, vs.h)(Gs, this, this._scene), this.applyFog && (0, Ys.h)(this._scene, void 0, Gs)), Ks.indexOf("#define BILLBOARDMODE_ALL") >= 0 && (ns.invertToRef(cs.l.Matrix[0]), Gs.setMatrix("invView", cs.l.Matrix[0])), Gs._multiTarget && this._bindGeometryRendering(Gs), void 0 !== this._vertexArrayObject ? this._scene?.forceWireframe ? us.bindBuffers(this._vertexBuffers, this._linesIndexBufferUseInstancing, Gs) : (this._vertexArrayObject || (this._vertexArrayObject = this._engine.recordVertexArrayObject(this._vertexBuffers, this._indexBuffer, Gs)), this._engine.bindVertexArrayObject(this._vertexArrayObject, this._indexBuffer)) : this._indexBuffer ? us.bindBuffers(this._vertexBuffers, this._scene?.forceWireframe ? this._linesIndexBuffer : this._indexBuffer, Gs) : us.bindBuffers(this._vertexBuffers, this._scene?.forceWireframe ? this._linesIndexBufferUseInstancing : null, Gs), this.useLogarithmicDepth && this._scene && (0, Ys.o)(Ks, Gs, this._scene), this._imageProcessingConfiguration && !this._imageProcessingConfiguration.applyByPostProcess && this._imageProcessingConfiguration.bind(Gs), this._setEngineBasedOnBlendMode(ss), Gs._multiTarget && Hw.b._BindZeroAlphaDiscard(us, Gs);
+        let bs = !1;
         try {
-          Cn.c._BindAttachmentsForEffect(tN, eN) && (this._onBeforeDrawParticlesObservable && this._onBeforeDrawParticlesObservable.notifyObservers(eN), this._useInstancing ? this._scene?.forceWireframe ? tN.drawElementsType(6, 0, 10, this._useFixedCapacityForSnapshot ? this._capacity : this._particles.length) : tN.drawArraysType(7, 0, 4, this._useFixedCapacityForSnapshot ? this._capacity : this._particles.length) : this._scene?.forceWireframe ? tN.drawElementsType(1, 0, 10 * (this._useFixedCapacityForSnapshot ? this._capacity : this._particles.length)) : tN.drawElementsType(0, 0, 6 * (this._useFixedCapacityForSnapshot ? this._capacity : this._particles.length)), HN = !0)
+          Hw.b._BindAttachmentsForEffect(us, Gs) && (this._onBeforeDrawParticlesObservable && this._onBeforeDrawParticlesObservable.notifyObservers(Gs), this._useInstancing ? this._scene?.forceWireframe ? us.drawElementsType(6, 0, 10, this._useFixedCapacityForSnapshot ? this._capacity : this._particles.length) : us.drawArraysType(7, 0, 4, this._useFixedCapacityForSnapshot ? this._capacity : this._particles.length) : this._scene?.forceWireframe ? us.drawElementsType(1, 0, 10 * (this._useFixedCapacityForSnapshot ? this._capacity : this._particles.length)) : us.drawElementsType(0, 0, 6 * (this._useFixedCapacityForSnapshot ? this._capacity : this._particles.length)), bs = !0)
         } finally {
-          Cn.c._RestoreAttachments(tN)
+          Hw.b._RestoreAttachments(us)
         }
-        return HN ? this._particles.length : 0
+        return bs ? this._particles.length : 0
       }
       render() {
         if (!this.isReady() || !this._particles.length && !this._useFixedCapacityForSnapshot) return 0;
-        const NN = this._engine;
-        let nN;
-        return NN.setState && (NN.setState(!1), this.forceDepthWrite && NN.setDepthWrite(!0)), nN = this.blendMode === JN.BLENDMODE_MULTIPLYADD ? this._render(JN.BLENDMODE_MULTIPLY) + this._render(JN.BLENDMODE_ADD) : this._render(this.blendMode), this._engine.unbindInstanceAttributes(), this._engine.setAlphaMode(0), nN
+        const ss = this._engine;
+        let ws;
+        return ss.setState && (ss.setState(!1), this.forceDepthWrite && ss.setDepthWrite(!0)), ws = this.blendMode === rs.BLENDMODE_MULTIPLYADD ? this._render(rs.BLENDMODE_MULTIPLY) + this._render(rs.BLENDMODE_ADD) : this._render(this.blendMode), this._engine.unbindInstanceAttributes(), this._engine.setAlphaMode(0), ws
       }
       _onDispose() {}
       dispose() {
-        let NN = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0],
-          nN = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          eN = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        if (this._engine._onReleaseRenderPassObservable?.remove(this._renderPassObserver), this._renderPassObserver = null, this.resetDrawCache(), this._vertexBuffer && (this._vertexBuffer.dispose(), this._vertexBuffer = null), this._spriteBuffer && (this._spriteBuffer.dispose(), this._spriteBuffer = null), this._indexBuffer && (this._engine._releaseBuffer(this._indexBuffer), this._indexBuffer = null), this._linesIndexBuffer && (this._engine._releaseBuffer(this._linesIndexBuffer), this._linesIndexBuffer = null), this._linesIndexBufferUseInstancing && (this._engine._releaseBuffer(this._linesIndexBufferUseInstancing), this._linesIndexBufferUseInstancing = null), this._vertexArrayObject && (this._engine.releaseVertexArrayObject(this._vertexArrayObject), this._vertexArrayObject = null), NN && this.particleTexture && (this.particleTexture.dispose(), this.particleTexture = null), NN && this.noiseTexture && (this.noiseTexture.dispose(), this.noiseTexture = null), this._rampGradientsTexture && (this._rampGradientsTexture.dispose(), this._rampGradientsTexture = null), this._onDispose(nN, eN), this._onBeforeDrawParticlesObservable && this._onBeforeDrawParticlesObservable.clear(), this._scene) {
-          const NN = this._scene.Sy.indexOf(this);
-          NN > -1 && this._scene.Sy.splice(NN, 1), this._scene._activeParticleSystems.dispose()
+        let ss = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0],
+          ws = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          Gs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        if (this._engine._onReleaseRenderPassObservable?.remove(this._renderPassObserver), this._renderPassObserver = null, this.resetDrawCache(), this._vertexBuffer && (this._vertexBuffer.dispose(), this._vertexBuffer = null), this._spriteBuffer && (this._spriteBuffer.dispose(), this._spriteBuffer = null), this._indexBuffer && (this._engine._releaseBuffer(this._indexBuffer), this._indexBuffer = null), this._linesIndexBuffer && (this._engine._releaseBuffer(this._linesIndexBuffer), this._linesIndexBuffer = null), this._linesIndexBufferUseInstancing && (this._engine._releaseBuffer(this._linesIndexBufferUseInstancing), this._linesIndexBufferUseInstancing = null), this._vertexArrayObject && (this._engine.releaseVertexArrayObject(this._vertexArrayObject), this._vertexArrayObject = null), ss && this.particleTexture && (this.particleTexture.dispose(), this.particleTexture = null), ss && this.noiseTexture && (this.noiseTexture.dispose(), this.noiseTexture = null), this._rampGradientsTexture && (this._rampGradientsTexture.dispose(), this._rampGradientsTexture = null), this._onDispose(ws, Gs), this._onBeforeDrawParticlesObservable && this._onBeforeDrawParticlesObservable.clear(), this._scene) {
+          const ss = this._scene.xI.indexOf(this);
+          ss > -1 && this._scene.xI.splice(ss, 1), this._scene._activeParticleSystems.dispose()
         }
-        this.xW.notifyObservers(this), this.xW.clear(), this.onStoppedObservable.clear(), this.onStartedObservable.clear(), this.reset(), this._isDisposed = !0
+        this.VY.notifyObservers(this), this.VY.clear(), this.onStoppedObservable.clear(), this.onStartedObservable.clear(), this.reset(), this._isDisposed = !0
       }
     }
-    Mn.ForceGLSL = !1;
-    var Dn, pn = eN(41304);
-    ! function(NN) {
-      NN[NN.ATTACHED = 0] = "ATTACHED", NN[NN.END = 1] = "END"
-    }(Dn || (Dn = {}));
-    class vn {
-      constructor(NN) {
-        if (this.particleSystem = NN, this.type = 1, this.inheritDirection = !1, this.inheritedVelocityAmount = 0, !NN.emitter || !NN.emitter.dispose) {
-          const nN = (0, pn.c)("BABYLON.AbstractMesh");
-          NN.emitter = new nN("SubemitterSystemEmitter", NN.UW()), NN._disposeEmitterOnDispose = !0
+    Tw.ForceGLSL = !1;
+    var hw, Sw = Gs(41135);
+    ! function(ss) {
+      ss[ss.ATTACHED = 0] = "ATTACHED", ss[ss.END = 1] = "END"
+    }(hw || (hw = {}));
+    class tw {
+      constructor(ss) {
+        if (this.particleSystem = ss, this.type = 1, this.inheritDirection = !1, this.inheritedVelocityAmount = 0, !ss.emitter || !ss.emitter.dispose) {
+          const ws = (0, Sw.b)("BABYLON.AbstractMesh");
+          ss.emitter = new ws("SubemitterSystemEmitter", ss.RY()), ss._disposeEmitterOnDispose = !0
         }
       }
       clone() {
-        let NN = this.particleSystem.emitter;
-        if (NN) {
-          if (NN instanceof VN.q) NN = NN.clone();
-          else if (-1 !== NN.getClassName().indexOf("Mesh")) {
-            NN = new((0, pn.c)("BABYLON.Mesh"))("", NN.UW()), NN.isVisible = !1
+        let ss = this.particleSystem.emitter;
+        if (ss) {
+          if (ss instanceof cs.o) ss = ss.clone();
+          else if (-1 !== ss.getClassName().indexOf("Mesh")) {
+            ss = new((0, Sw.b)("BABYLON.Mesh"))("", ss.RY()), ss.isVisible = !1
           }
-        } else NN = new VN.q;
-        const nN = new vn(this.particleSystem.clone(this.particleSystem.name, NN));
-        return nN.particleSystem.name += "Clone", nN.type = this.type, nN.inheritDirection = this.inheritDirection, nN.inheritedVelocityAmount = this.inheritedVelocityAmount, nN.particleSystem._disposeEmitterOnDispose = !0, nN.particleSystem.disposeOnStop = !0, nN
+        } else ss = new cs.o;
+        const ws = new tw(this.particleSystem.clone(this.particleSystem.name, ss));
+        return ws.particleSystem.name += "Clone", ws.type = this.type, ws.inheritDirection = this.inheritDirection, ws.inheritedVelocityAmount = this.inheritedVelocityAmount, ws.particleSystem._disposeEmitterOnDispose = !0, ws.particleSystem.disposeOnStop = !0, ws
       }
       serialize() {
-        let NN = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const nN = {};
-        return nN.type = this.type, nN.inheritDirection = this.inheritDirection, nN.inheritedVelocityAmount = this.inheritedVelocityAmount, nN.particleSystem = this.particleSystem.serialize(NN), nN
+        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const ws = {};
+        return ws.type = this.type, ws.inheritDirection = this.inheritDirection, ws.inheritedVelocityAmount = this.inheritedVelocityAmount, ws.particleSystem = this.particleSystem.serialize(ss), ws
       }
-      static _ParseParticleSystem(NN, nN, eN) {
-        throw (0, pN.k)("ParseParticle")
+      static _ParseParticleSystem(ss, ws, Gs) {
+        throw (0, ts.n)("ParseParticle")
       }
-      static Parse(NN, nN, eN) {
-        const tN = NN.particleSystem,
-          ON = new vn(vn._ParseParticleSystem(tN, nN, eN, !0));
-        return ON.type = NN.type, ON.inheritDirection = NN.inheritDirection, ON.inheritedVelocityAmount = NN.inheritedVelocityAmount, ON.particleSystem._isSubEmitter = !0, ON
+      static Parse(ss, ws, Gs) {
+        const us = ss.particleSystem,
+          ns = new tw(tw._ParseParticleSystem(us, ws, Gs, !0));
+        return ns.type = ss.type, ns.inheritDirection = ss.inheritDirection, ns.inheritedVelocityAmount = ss.inheritedVelocityAmount, ns.particleSystem._isSubEmitter = !0, ns
       }
       dispose() {
         this.particleSystem.dispose()
       }
     }
-    var In = eN(44672),
-      Sn = eN(44795);
-    const kn = () => {};
-    class Un {
+    var Rw = Gs(44402),
+      Ww = Gs(44535);
+    const Vw = () => {};
+    class Lw {
       constructor() {
-        this.particlePositionGenerator = kn, this.particleDestinationGenerator = kn, this.particleDirectionGenerator = kn
+        this.particlePositionGenerator = Vw, this.particleDestinationGenerator = Vw, this.particleDirectionGenerator = Vw
       }
-      startDirectionFunction(NN, nN, eN, tN) {
-        const ON = VN.m.AB[0];
-        if (this.particleDirectionGenerator && this.particleDirectionGenerator !== kn) this.particleDirectionGenerator(-1, eN, ON);
-        else if (this.particleDestinationGenerator && this.particleDestinationGenerator !== kn) {
-          this.particleDestinationGenerator(-1, eN, ON);
-          const NN = VN.m.AB[1];
-          ON.subtractToRef(eN.position, NN), NN.scaleToRef(1 / eN.lifeTime, ON)
-        } else ON.set(0, 0, 0);
-        tN ? nN.bS(ON) : VN.q.TransformNormalToRef(ON, NN, nN)
+      startDirectionFunction(ss, ws, Gs, us) {
+        const ns = cs.l.AP[0];
+        if (this.particleDirectionGenerator && this.particleDirectionGenerator !== Vw) this.particleDirectionGenerator(-1, Gs, ns);
+        else if (this.particleDestinationGenerator && this.particleDestinationGenerator !== Vw) {
+          this.particleDestinationGenerator(-1, Gs, ns);
+          const ss = cs.l.AP[1];
+          ns.subtractToRef(Gs.position, ss), ss.scaleToRef(1 / Gs.lifeTime, ns)
+        } else ns.set(0, 0, 0);
+        us ? ws.iW(ns) : cs.o.TransformNormalToRef(ns, ss, ws)
       }
-      startPositionFunction(NN, nN, eN, tN) {
-        const ON = VN.m.AB[0];
-        this.particlePositionGenerator && this.particlePositionGenerator !== kn ? this.particlePositionGenerator(-1, eN, ON) : ON.set(0, 0, 0), tN ? nN.bS(ON) : VN.q.TransformCoordinatesToRef(ON, NN, nN)
+      startPositionFunction(ss, ws, Gs, us) {
+        const ns = cs.l.AP[0];
+        this.particlePositionGenerator && this.particlePositionGenerator !== Vw ? this.particlePositionGenerator(-1, Gs, ns) : ns.set(0, 0, 0), us ? ws.iW(ns) : cs.o.TransformCoordinatesToRef(ns, ss, ws)
       }
       clone() {
-        const NN = new Un;
-        return dN.d.DeepCopy(this, NN), NN
+        const ss = new Lw;
+        return Ps.b.DeepCopy(this, ss), ss
       }
-      applyToShader(NN) {}
-      buildUniformLayout(NN) {}
+      applyToShader(ss) {}
+      buildUniformLayout(ss) {}
       getEffectDefines() {
         return "#define CUSTOMEMITTER"
       }
@@ -3795,42 +3795,42 @@ export const modules = {
         return "CustomParticleEmitter"
       }
       serialize() {
-        const NN = {};
-        return NN.type = this.getClassName(), NN.particlePositionGenerator = this.particlePositionGenerator, NN.particleDestinationGenerator = this.particleDestinationGenerator, NN
+        const ss = {};
+        return ss.type = this.getClassName(), ss.particlePositionGenerator = this.particlePositionGenerator, ss.particleDestinationGenerator = this.particleDestinationGenerator, ss
       }
-      parse(NN) {
-        NN.particlePositionGenerator && (this.particlePositionGenerator = NN.particlePositionGenerator), NN.particleDestinationGenerator && (this.particleDestinationGenerator = NN.particleDestinationGenerator)
+      parse(ss) {
+        ss.particlePositionGenerator && (this.particlePositionGenerator = ss.particlePositionGenerator), ss.particleDestinationGenerator && (this.particleDestinationGenerator = ss.particleDestinationGenerator)
       }
     }
-    const Qn = VN.q.Zero(),
-      xn = VN.q.Zero(),
-      an = VN.q.Zero();
-    class Pn {
+    const pw = cs.o.Zero(),
+      vw = cs.o.Zero(),
+      Yw = cs.o.Zero();
+    class aw {
       constructor() {
-        this.strength = 0, this.position = VN.q.Zero()
+        this.strength = 0, this.position = cs.o.Zero()
       }
-      _processParticle(NN, nN) {
-        this.position.subtractToRef(NN.position, Qn);
-        const eN = Qn.lengthSquared() + 1;
-        Qn.normalize().scaleToRef(this.strength / eN, xn), xn.scaleToRef(nN._tempScaledUpdateSpeed, an), NN.direction.addInPlace(an)
+      _processParticle(ss, ws) {
+        this.position.subtractToRef(ss.position, pw);
+        const Gs = pw.lengthSquared() + 1;
+        pw.normalize().scaleToRef(this.strength / Gs, vw), vw.scaleToRef(ws._tempScaledUpdateSpeed, Yw), ss.direction.addInPlace(Yw)
       }
       serialize() {
         return {
-          position: this.position.muN(),
+          position: this.position.MJs(),
           strength: this.strength
         }
       }
     }
-    const En = ["level", "hasAlpha", "getAlphaFromRGB", "gammaSpace", "coordinatesIndex", "coordinatesMode", "wrapU", "wrapV", "wrapR", "anisotropicFilteringLevel", "uOffset", "vOffset", "uScale", "vScale", "uAng", "vAng", "wAng", "uRotationCenter", "vRotationCenter", "wRotationCenter"];
-    class mn extends Mn {
+    const fw = ["level", "hasAlpha", "getAlphaFromRGB", "gammaSpace", "coordinatesIndex", "coordinatesMode", "wrapU", "wrapV", "wrapR", "anisotropicFilteringLevel", "uOffset", "vOffset", "uScale", "vScale", "uAng", "vAng", "wAng", "uRotationCenter", "vRotationCenter", "wRotationCenter"];
+    class Nw extends Tw {
       constructor() {
-        super(...arguments), this._disposeEmitterOnDispose = !1, this.doNotSerialize = !1, this.canStart = () => !0, this._flowMap = null, this._flowMapUpdate = null, this._source = null, this._blockReference = 0, this.flowMapStrength = 1, this._attractorUpdate = null, this.metadata = null, this._emitFromParticle = NN => {
+        super(...arguments), this._disposeEmitterOnDispose = !1, this.doNotSerialize = !1, this.canStart = () => !0, this._flowMap = null, this._flowMapUpdate = null, this._source = null, this._blockReference = 0, this.flowMapStrength = 1, this._attractorUpdate = null, this.metadata = null, this._emitFromParticle = ss => {
           if (!this._subEmitters || 0 === this._subEmitters.length) return;
-          const nN = Math.floor(Math.random() * this._subEmitters.length);
-          for (const eN of this._subEmitters[nN])
-            if (1 === eN.type) {
-              const nN = eN.clone();
-              NN._inheritParticleInfoToSubEmitter(nN), nN.particleSystem._rootParticleSystem = this, this.activeSubSystems.push(nN.particleSystem), nN.particleSystem.start()
+          const ws = Math.floor(Math.random() * this._subEmitters.length);
+          for (const Gs of this._subEmitters[ws])
+            if (1 === Gs.type) {
+              const ws = Gs.clone();
+              ss._inheritParticleInfoToSubEmitter(ws), ws.particleSystem._rootParticleSystem = this, this.activeSubSystems.push(ws.particleSystem), ws.particleSystem.start()
             }
         }
       }
@@ -3843,465 +3843,465 @@ export const modules = {
       get flowMap() {
         return this._flowMap
       }
-      set flowMap(NN) {
-        this._flowMap !== NN && (this._flowMap = NN, this._flowMapUpdate && (yn(this._flowMapUpdate), this._flowMapUpdate = null), NN && (this._flowMapUpdate = {
-          process: NN => {
-            const nN = this.UW()?.getTransformMatrix();
-            this._flowMap._processParticle(NN, this.flowMapStrength * this._tempScaledUpdateSpeed, nN)
+      set flowMap(ss) {
+        this._flowMap !== ss && (this._flowMap = ss, this._flowMapUpdate && (Bw(this._flowMapUpdate), this._flowMapUpdate = null), ss && (this._flowMapUpdate = {
+          process: ss => {
+            const ws = this.RY()?.getTransformMatrix();
+            this._flowMap._processParticle(ss, this.flowMapStrength * this._tempScaledUpdateSpeed, ws)
           },
           previousItem: null,
           nextItem: null
-        }, cn(this._flowMapUpdate, this._directionProcessing)))
+        }, ew(this._flowMapUpdate, this._directionProcessing)))
       }
-      addAttractor(NN) {
-        super.addAttractor(NN), 1 === this._attractors.length && (this._attractorUpdate = {
-          process: NN => {
-            for (const nN of this._attractors) nN._processParticle(NN, this)
+      addAttractor(ss) {
+        super.addAttractor(ss), 1 === this._attractors.length && (this._attractorUpdate = {
+          process: ss => {
+            for (const ws of this._attractors) ws._processParticle(ss, this)
           },
           previousItem: null,
           nextItem: null
-        }, cn(this._attractorUpdate, this._directionProcessing))
+        }, ew(this._attractorUpdate, this._directionProcessing))
       }
-      removeAttractor(NN) {
-        super.removeAttractor(NN), 0 === this._attractors.length && this._attractorUpdate && yn(this._attractorUpdate)
+      removeAttractor(ss) {
+        super.removeAttractor(ss), 0 === this._attractors.length && this._attractorUpdate && Bw(this._attractorUpdate)
       }
       start() {
-        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.startDelay;
-        this.canStart() && super.start(NN)
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.startDelay;
+        this.canStart() && super.start(ss)
       }
       _prepareSubEmitterInternalArray() {
         if (this._subEmitters = new Array, this.subEmitters)
-          for (const NN of this.subEmitters) NN instanceof mn ? this._subEmitters.push([new vn(NN)]) : NN instanceof vn ? this._subEmitters.push([NN]) : NN instanceof Array && this._subEmitters.push(NN)
+          for (const ss of this.subEmitters) ss instanceof Nw ? this._subEmitters.push([new tw(ss)]) : ss instanceof tw ? this._subEmitters.push([ss]) : ss instanceof Array && this._subEmitters.push(ss)
       }
       _stopSubEmitters() {
         if (this.activeSubSystems) {
-          for (const NN of this.activeSubSystems) NN.stop(!0);
+          for (const ss of this.activeSubSystems) ss.stop(!0);
           this.activeSubSystems = []
         }
       }
       _removeFromRoot() {
         if (!this._rootParticleSystem) return;
-        const NN = this._rootParticleSystem.activeSubSystems.indexOf(this); - 1 !== NN && this._rootParticleSystem.activeSubSystems.splice(NN, 1), this._rootParticleSystem = null
+        const ss = this._rootParticleSystem.activeSubSystems.indexOf(this); - 1 !== ss && this._rootParticleSystem.activeSubSystems.splice(ss, 1), this._rootParticleSystem = null
       }
       _preStart() {
         this._prepareSubEmitterInternalArray(), this._subEmitters && 0 != this._subEmitters.length && (this.activeSubSystems = [])
       }
-      _postStop(NN) {
-        NN && this._stopSubEmitters()
+      _postStop(ss) {
+        ss && this._stopSubEmitters()
       }
-      _prepareParticle(NN) {
+      _prepareParticle(ss) {
         if (this._subEmitters && this._subEmitters.length > 0) {
-          const nN = this._subEmitters[Math.floor(Math.random() * this._subEmitters.length)];
-          NN._properties.attachedSubEmitters = [];
-          for (const eN of nN)
-            if (0 === eN.type) {
-              const nN = eN.clone();
-              NN._properties.attachedSubEmitters.push(nN), nN.particleSystem.start()
+          const ws = this._subEmitters[Math.floor(Math.random() * this._subEmitters.length)];
+          ss._properties.attachedSubEmitters = [];
+          for (const Gs of ws)
+            if (0 === Gs.type) {
+              const ws = Gs.clone();
+              ss._properties.attachedSubEmitters.push(ws), ws.particleSystem.start()
             }
         }
       }
       _onDispose() {
-        let NN = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
-          nN = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        if (this._removeFromRoot(), this.subEmitters && !this._subEmitters && this._prepareSubEmitterInternalArray(), NN && this.particles)
-          for (const eN of this.particles)
-            if (eN._properties.attachedSubEmitters)
-              for (let NN = eN._properties.attachedSubEmitters.length - 1; NN >= 0; NN -= 1) eN._properties.attachedSubEmitters[NN].dispose();
-        if (nN && this.activeSubSystems)
-          for (let eN = this.activeSubSystems.length - 1; eN >= 0; eN -= 1) this.activeSubSystems[eN].dispose();
+        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
+          ws = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        if (this._removeFromRoot(), this.subEmitters && !this._subEmitters && this._prepareSubEmitterInternalArray(), ss && this.particles)
+          for (const Gs of this.particles)
+            if (Gs._properties.attachedSubEmitters)
+              for (let ss = Gs._properties.attachedSubEmitters.length - 1; ss >= 0; ss -= 1) Gs._properties.attachedSubEmitters[ss].dispose();
+        if (ws && this.activeSubSystems)
+          for (let Gs = this.activeSubSystems.length - 1; Gs >= 0; Gs -= 1) this.activeSubSystems[Gs].dispose();
         if (this._subEmitters && this._subEmitters.length) {
-          for (let NN = 0; NN < this._subEmitters.length; NN++)
-            for (const nN of this._subEmitters[NN]) nN.dispose();
+          for (let ss = 0; ss < this._subEmitters.length; ss++)
+            for (const ws of this._subEmitters[ss]) ws.dispose();
           this._subEmitters = [], this.subEmitters = []
         }
         this._disposeEmitterOnDispose && this.emitter && this.emitter.dispose && this.emitter.dispose(!0)
       }
-      static _Parse(NN, nN, eN, tN) {
-        let ON;
-        ON = eN instanceof In.d ? null : eN;
-        const uN = (0, pn.c)("BABYLON.Texture");
-        if (uN && ON)
-          if (NN.texture) nN.particleTexture = uN.Parse(NN.texture, ON, tN);
-          else if (NN.textureName) {
-          const eN = NN.textureSettings;
-          if (nN.particleTexture = new uN(tN + NN.textureName, ON, !1, void 0 === NN.invertY || NN.invertY, eN ? eN.samplingMode : void 0), nN.particleTexture.name = NN.textureName, eN) {
-            const NN = nN.particleTexture;
-            for (const nN of En) void 0 !== eN[nN] && (NN[nN] = eN[nN])
+      static _Parse(ss, ws, Gs, us) {
+        let ns;
+        ns = Gs instanceof Rw.c ? null : Gs;
+        const Es = (0, Sw.b)("BABYLON.Texture");
+        if (Es && ns)
+          if (ss.texture) ws.particleTexture = Es.Parse(ss.texture, ns, us);
+          else if (ss.textureName) {
+          const Gs = ss.textureSettings;
+          if (ws.particleTexture = new Es(us + ss.textureName, ns, !1, void 0 === ss.invertY || ss.invertY, Gs ? Gs.samplingMode : void 0), ws.particleTexture.name = ss.textureName, Gs) {
+            const ss = ws.particleTexture;
+            for (const ws of fw) void 0 !== Gs[ws] && (ss[ws] = Gs[ws])
           }
         }
-        if (NN.emitterId || 0 === NN.emitterId || void 0 !== NN.emitter ? (NN.emitterId || 0 === NN.emitterId) && ON ? (nN.emitter = ON.getLastMeshById(NN.emitterId), nN.emitter || (nN.emitter = VN.q.Zero())) : nN.emitter = VN.q.FromArray(NN.emitter) : nN.emitter = VN.q.Zero(), nN.isLocal = !!NN.isLocal, void 0 !== NN.renderingGroupId && (nN.renderingGroupId = NN.renderingGroupId), void 0 !== NN.isBillboardBased && (nN.isBillboardBased = NN.isBillboardBased), void 0 !== NN.billboardMode && (nN.billboardMode = NN.billboardMode), void 0 !== NN.useLogarithmicDepth && (nN.useLogarithmicDepth = NN.useLogarithmicDepth), NN.animations) {
-          for (let eN = 0; eN < NN.animations.length; eN++) {
-            const tN = NN.animations[eN],
-              ON = (0, pn.c)("BABYLON.Animation");
-            ON && nN.animations.push(ON.Parse(tN))
+        if (ss.emitterId || 0 === ss.emitterId || void 0 !== ss.emitter ? (ss.emitterId || 0 === ss.emitterId) && ns ? (ws.emitter = ns.getLastMeshById(ss.emitterId), ws.emitter || (ws.emitter = cs.o.Zero())) : ws.emitter = cs.o.FromArray(ss.emitter) : ws.emitter = cs.o.Zero(), ws.isLocal = !!ss.isLocal, void 0 !== ss.renderingGroupId && (ws.renderingGroupId = ss.renderingGroupId), void 0 !== ss.isBillboardBased && (ws.isBillboardBased = ss.isBillboardBased), void 0 !== ss.billboardMode && (ws.billboardMode = ss.billboardMode), void 0 !== ss.useLogarithmicDepth && (ws.useLogarithmicDepth = ss.useLogarithmicDepth), ss.animations) {
+          for (let Gs = 0; Gs < ss.animations.length; Gs++) {
+            const us = ss.animations[Gs],
+              ns = (0, Sw.b)("BABYLON.Animation");
+            ns && ws.animations.push(ns.Parse(us))
           }
-          nN.beginAnimationOnStart = NN.beginAnimationOnStart, nN.beginAnimationFrom = NN.beginAnimationFrom, nN.beginAnimationTo = NN.beginAnimationTo, nN.beginAnimationLoop = NN.beginAnimationLoop
+          ws.beginAnimationOnStart = ss.beginAnimationOnStart, ws.beginAnimationFrom = ss.beginAnimationFrom, ws.beginAnimationTo = ss.beginAnimationTo, ws.beginAnimationLoop = ss.beginAnimationLoop
         }
-        if (NN.autoAnimate && ON && ON.beginAnimation(nN, NN.autoAnimateFrom, NN.autoAnimateTo, NN.autoAnimateLoop, NN.autoAnimateSpeed || 1), nN.startDelay = 0 | NN.startDelay, nN.minAngularSpeed = NN.minAngularSpeed, nN.maxAngularSpeed = NN.maxAngularSpeed, nN.minSize = NN.minSize, nN.maxSize = NN.maxSize, NN.minScaleX && (nN.minScaleX = NN.minScaleX, nN.maxScaleX = NN.maxScaleX, nN.minScaleY = NN.minScaleY, nN.maxScaleY = NN.maxScaleY), void 0 !== NN.preWarmCycles && (nN.preWarmCycles = NN.preWarmCycles, nN.preWarmStepOffset = NN.preWarmStepOffset), void 0 !== NN.minInitialRotation && (nN.minInitialRotation = NN.minInitialRotation, nN.maxInitialRotation = NN.maxInitialRotation), nN.minLifeTime = NN.minLifeTime, nN.maxLifeTime = NN.maxLifeTime, nN.minEmitPower = NN.minEmitPower, nN.maxEmitPower = NN.maxEmitPower, nN.emitRate = NN.emitRate, nN.gravity = VN.q.FromArray(NN.gravity), NN.noiseStrength && (nN.noiseStrength = VN.q.FromArray(NN.noiseStrength)), nN.color1 = fN.f.FromArray(NN.color1), nN.color2 = fN.f.FromArray(NN.color2), nN.colorDead = fN.f.FromArray(NN.colorDead), nN.updateSpeed = NN.updateSpeed, nN.targetStopDuration = NN.targetStopDuration, nN.blendMode = NN.blendMode, NN.colorGradients)
-          for (const VN of NN.colorGradients) nN.addColorGradient(VN.gradient, fN.f.FromArray(VN.color1), VN.color2 ? fN.f.FromArray(VN.color2) : void 0);
-        if (NN.rampGradients) {
-          for (const eN of NN.rampGradients) nN.addRampGradient(eN.gradient, fN.d.FromArray(eN.color));
-          nN.useRampGradients = NN.useRampGradients
+        if (ss.autoAnimate && ns && ns.beginAnimation(ws, ss.autoAnimateFrom, ss.autoAnimateTo, ss.autoAnimateLoop, ss.autoAnimateSpeed || 1), ws.startDelay = 0 | ss.startDelay, ws.minAngularSpeed = ss.minAngularSpeed, ws.maxAngularSpeed = ss.maxAngularSpeed, ws.minSize = ss.minSize, ws.maxSize = ss.maxSize, ss.minScaleX && (ws.minScaleX = ss.minScaleX, ws.maxScaleX = ss.maxScaleX, ws.minScaleY = ss.minScaleY, ws.maxScaleY = ss.maxScaleY), void 0 !== ss.preWarmCycles && (ws.preWarmCycles = ss.preWarmCycles, ws.preWarmStepOffset = ss.preWarmStepOffset), void 0 !== ss.minInitialRotation && (ws.minInitialRotation = ss.minInitialRotation, ws.maxInitialRotation = ss.maxInitialRotation), ws.minLifeTime = ss.minLifeTime, ws.maxLifeTime = ss.maxLifeTime, ws.minEmitPower = ss.minEmitPower, ws.maxEmitPower = ss.maxEmitPower, ws.emitRate = ss.emitRate, ws.gravity = cs.o.FromArray(ss.gravity), ss.noiseStrength && (ws.noiseStrength = cs.o.FromArray(ss.noiseStrength)), ws.color1 = Zs.e.FromArray(ss.color1), ws.color2 = Zs.e.FromArray(ss.color2), ws.colorDead = Zs.e.FromArray(ss.colorDead), ws.updateSpeed = ss.updateSpeed, ws.targetStopDuration = ss.targetStopDuration, ws.blendMode = ss.blendMode, ss.colorGradients)
+          for (const cs of ss.colorGradients) ws.addColorGradient(cs.gradient, Zs.e.FromArray(cs.color1), cs.color2 ? Zs.e.FromArray(cs.color2) : void 0);
+        if (ss.rampGradients) {
+          for (const Gs of ss.rampGradients) ws.addRampGradient(Gs.gradient, Zs.d.FromArray(Gs.color));
+          ws.useRampGradients = ss.useRampGradients
         }
-        if (NN.colorRemapGradients)
-          for (const VN of NN.colorRemapGradients) nN.addColorRemapGradient(VN.gradient, void 0 !== VN.factor1 ? VN.factor1 : VN.factor, VN.factor2);
-        if (NN.alphaRemapGradients)
-          for (const VN of NN.alphaRemapGradients) nN.addAlphaRemapGradient(VN.gradient, void 0 !== VN.factor1 ? VN.factor1 : VN.factor, VN.factor2);
-        if (NN.sizeGradients)
-          for (const VN of NN.sizeGradients) nN.addSizeGradient(VN.gradient, void 0 !== VN.factor1 ? VN.factor1 : VN.factor, VN.factor2);
-        if (NN.angularSpeedGradients)
-          for (const VN of NN.angularSpeedGradients) nN.addAngularSpeedGradient(VN.gradient, void 0 !== VN.factor1 ? VN.factor1 : VN.factor, VN.factor2);
-        if (NN.velocityGradients)
-          for (const VN of NN.velocityGradients) nN.addVelocityGradient(VN.gradient, void 0 !== VN.factor1 ? VN.factor1 : VN.factor, VN.factor2);
-        if (NN.dragGradients)
-          for (const VN of NN.dragGradients) nN.addDragGradient(VN.gradient, void 0 !== VN.factor1 ? VN.factor1 : VN.factor, VN.factor2);
-        if (NN.emitRateGradients)
-          for (const VN of NN.emitRateGradients) nN.addEmitRateGradient(VN.gradient, void 0 !== VN.factor1 ? VN.factor1 : VN.factor, VN.factor2);
-        if (NN.startSizeGradients)
-          for (const VN of NN.startSizeGradients) nN.addStartSizeGradient(VN.gradient, void 0 !== VN.factor1 ? VN.factor1 : VN.factor, VN.factor2);
-        if (NN.lifeTimeGradients)
-          for (const VN of NN.lifeTimeGradients) nN.addLifeTimeGradient(VN.gradient, void 0 !== VN.factor1 ? VN.factor1 : VN.factor, VN.factor2);
-        if (NN.limitVelocityGradients) {
-          for (const eN of NN.limitVelocityGradients) nN.addLimitVelocityGradient(eN.gradient, void 0 !== eN.factor1 ? eN.factor1 : eN.factor, eN.factor2);
-          nN.limitVelocityDamping = NN.limitVelocityDamping
+        if (ss.colorRemapGradients)
+          for (const cs of ss.colorRemapGradients) ws.addColorRemapGradient(cs.gradient, void 0 !== cs.factor1 ? cs.factor1 : cs.factor, cs.factor2);
+        if (ss.alphaRemapGradients)
+          for (const cs of ss.alphaRemapGradients) ws.addAlphaRemapGradient(cs.gradient, void 0 !== cs.factor1 ? cs.factor1 : cs.factor, cs.factor2);
+        if (ss.sizeGradients)
+          for (const cs of ss.sizeGradients) ws.addSizeGradient(cs.gradient, void 0 !== cs.factor1 ? cs.factor1 : cs.factor, cs.factor2);
+        if (ss.angularSpeedGradients)
+          for (const cs of ss.angularSpeedGradients) ws.addAngularSpeedGradient(cs.gradient, void 0 !== cs.factor1 ? cs.factor1 : cs.factor, cs.factor2);
+        if (ss.velocityGradients)
+          for (const cs of ss.velocityGradients) ws.addVelocityGradient(cs.gradient, void 0 !== cs.factor1 ? cs.factor1 : cs.factor, cs.factor2);
+        if (ss.dragGradients)
+          for (const cs of ss.dragGradients) ws.addDragGradient(cs.gradient, void 0 !== cs.factor1 ? cs.factor1 : cs.factor, cs.factor2);
+        if (ss.emitRateGradients)
+          for (const cs of ss.emitRateGradients) ws.addEmitRateGradient(cs.gradient, void 0 !== cs.factor1 ? cs.factor1 : cs.factor, cs.factor2);
+        if (ss.startSizeGradients)
+          for (const cs of ss.startSizeGradients) ws.addStartSizeGradient(cs.gradient, void 0 !== cs.factor1 ? cs.factor1 : cs.factor, cs.factor2);
+        if (ss.lifeTimeGradients)
+          for (const cs of ss.lifeTimeGradients) ws.addLifeTimeGradient(cs.gradient, void 0 !== cs.factor1 ? cs.factor1 : cs.factor, cs.factor2);
+        if (ss.limitVelocityGradients) {
+          for (const Gs of ss.limitVelocityGradients) ws.addLimitVelocityGradient(Gs.gradient, void 0 !== Gs.factor1 ? Gs.factor1 : Gs.factor, Gs.factor2);
+          ws.limitVelocityDamping = ss.limitVelocityDamping
         }
-        if (NN.noiseTexture && ON) {
-          const eN = (0, pn.c)("BABYLON.ProceduralTexture");
-          nN.noiseTexture = eN.Parse(NN.noiseTexture, ON, tN)
+        if (ss.noiseTexture && ns) {
+          const Gs = (0, Sw.b)("BABYLON.ProceduralTexture");
+          ws.noiseTexture = Gs.Parse(ss.noiseTexture, ns, us)
         }
-        let KN;
-        if (NN.particleEmitterType) {
-          switch (NN.particleEmitterType.type) {
+        let Ks;
+        if (ss.particleEmitterType) {
+          switch (ss.particleEmitterType.type) {
             case "SphereParticleEmitter":
-              KN = new TN;
+              Ks = new Qs;
               break;
             case "SphereDirectedParticleEmitter":
-              KN = new hN;
+              Ks = new Ms;
               break;
             case "ConeEmitter":
             case "ConeParticleEmitter":
-              KN = new XN;
+              Ks = new Cs;
               break;
             case "ConeDirectedParticleEmitter":
-              KN = new YN;
+              Ks = new ms;
               break;
             case "CylinderParticleEmitter":
-              KN = new RN.e;
+              Ks = new ls.i;
               break;
             case "CylinderDirectedParticleEmitter":
-              KN = new RN.b;
+              Ks = new ls.e;
               break;
             case "HemisphericParticleEmitter":
-              KN = new jN;
+              Ks = new ks;
               break;
             case "PointParticleEmitter":
-              KN = new BN;
+              Ks = new qs;
               break;
             case "MeshParticleEmitter":
-              KN = new gN;
+              Ks = new gs;
               break;
             case "CustomParticleEmitter":
-              KN = new Un;
+              Ks = new Lw;
               break;
             default:
-              KN = new rN.c
+              Ks = new Us.b
           }
-          KN.parse(NN.particleEmitterType, ON)
-        } else KN = new rN.c, KN.parse(NN, ON);
-        nN.particleEmitterType = KN, nN.startSpriteCellID = NN.startSpriteCellID, nN.endSpriteCellID = NN.endSpriteCellID, nN.spriteCellLoop = NN.spriteCellLoop ?? !0, nN.spriteCellWidth = NN.spriteCellWidth, nN.spriteCellHeight = NN.spriteCellHeight, nN.spriteCellChangeSpeed = NN.spriteCellChangeSpeed, nN.spriteRandomStartCell = NN.spriteRandomStartCell, nN.disposeOnStop = NN.disposeOnStop ?? !1, nN.manualEmitCount = NN.manualEmitCount ?? -1
+          Ks.parse(ss.particleEmitterType, ns)
+        } else Ks = new Us.b, Ks.parse(ss, ns);
+        ws.particleEmitterType = Ks, ws.startSpriteCellID = ss.startSpriteCellID, ws.endSpriteCellID = ss.endSpriteCellID, ws.spriteCellLoop = ss.spriteCellLoop ?? !0, ws.spriteCellWidth = ss.spriteCellWidth, ws.spriteCellHeight = ss.spriteCellHeight, ws.spriteCellChangeSpeed = ss.spriteCellChangeSpeed, ws.spriteRandomStartCell = ss.spriteRandomStartCell, ws.disposeOnStop = ss.disposeOnStop ?? !1, ws.manualEmitCount = ss.manualEmitCount ?? -1
       }
-      static Parse(NN, nN, eN) {
-        let tN = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-          ON = arguments.length > 4 ? arguments[4] : void 0;
-        const uN = NN.name;
-        let KN, HN, FN = null,
-          rN = null;
-        if (nN instanceof In.d ? KN = nN : (HN = nN, KN = HN.zB()), NN.customShader && (0, pN.e)(KN.createEffectForParticles)) {
-          rN = NN.customShader;
-          const nN = rN.shaderOptions.defines.length > 0 ? rN.shaderOptions.defines.join("\n") : "";
-          FN = KN.createEffectForParticles(rN.shaderPath.fragmentElement, rN.shaderOptions.uniforms, rN.shaderOptions.samplers, nN)
+      static Parse(ss, ws, Gs) {
+        let us = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+          ns = arguments.length > 4 ? arguments[4] : void 0;
+        const Es = ss.name;
+        let Ks, bs, os = null,
+          Us = null;
+        if (ws instanceof Rw.c ? Ks = ws : (bs = ws, Ks = bs.NP()), ss.customShader && (0, ts.c)(Ks.createEffectForParticles)) {
+          Us = ss.customShader;
+          const ws = Us.shaderOptions.defines.length > 0 ? Us.shaderOptions.defines.join("\n") : "";
+          os = Ks.createEffectForParticles(Us.shaderPath.fragmentElement, Us.shaderOptions.uniforms, Us.shaderOptions.samplers, ws)
         }
-        const dN = new mn(uN, ON || NN.capacity, nN, FN, NN.isAnimationSheetEnabled);
-        if (dN.customShader = rN, dN._rootUrl = eN, NN.id && (dN.id = NN.id), NN.subEmitters) {
-          dN.subEmitters = [];
-          for (const tN of NN.subEmitters) {
-            const NN = [];
-            for (const ON of tN) NN.push(vn.Parse(ON, nN, eN));
-            dN.subEmitters.push(NN)
+        const Ps = new Nw(Es, ns || ss.capacity, ws, os, ss.isAnimationSheetEnabled);
+        if (Ps.customShader = Us, Ps._rootUrl = Gs, ss.id && (Ps.id = ss.id), ss.subEmitters) {
+          Ps.subEmitters = [];
+          for (const us of ss.subEmitters) {
+            const ss = [];
+            for (const ns of us) ss.push(tw.Parse(ns, ws, Gs));
+            Ps.subEmitters.push(ss)
           }
         }
-        if (NN.attractors)
-          for (const fN of NN.attractors) {
-            const NN = new Pn;
-            NN.position = VN.q.FromArray(fN.position), NN.strength = fN.strength, dN.addAttractor(NN)
+        if (ss.attractors)
+          for (const Zs of ss.attractors) {
+            const ss = new aw;
+            ss.position = cs.o.FromArray(Zs.position), ss.strength = Zs.strength, Ps.addAttractor(ss)
           }
-        return mn._Parse(NN, dN, nN, eN), NN.textureMask && (dN.textureMask = fN.f.FromArray(NN.textureMask)), NN.worldOffset && (dN.worldOffset = VN.q.FromArray(NN.worldOffset)), NN.preventAutoStart && (dN.preventAutoStart = NN.preventAutoStart), NN.metadata && (dN.metadata = NN.metadata), tN || dN.preventAutoStart || dN.start(), dN
+        return Nw._Parse(ss, Ps, ws, Gs), ss.textureMask && (Ps.textureMask = Zs.e.FromArray(ss.textureMask)), ss.worldOffset && (Ps.worldOffset = cs.o.FromArray(ss.worldOffset)), ss.preventAutoStart && (Ps.preventAutoStart = ss.preventAutoStart), ss.metadata && (Ps.metadata = ss.metadata), us || Ps.preventAutoStart || Ps.start(), Ps
       }
       serialize() {
-        let NN = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const nN = {};
-        if (mn._Serialize(nN, this, NN), nN.textureMask = this.textureMask.muN(), nN.customShader = this.customShader, nN.preventAutoStart = this.preventAutoStart, nN.worldOffset = this.worldOffset.muN(), this.metadata && (nN.metadata = this.metadata), this.subEmitters) {
-          nN.subEmitters = [], this._subEmitters || this._prepareSubEmitterInternalArray();
-          for (const eN of this._subEmitters) {
-            const tN = [];
-            for (const nN of eN) nN.particleSystem.doNotSerialize || tN.push(nN.serialize(NN));
-            nN.subEmitters.push(tN)
+        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const ws = {};
+        if (Nw._Serialize(ws, this, ss), ws.textureMask = this.textureMask.MJs(), ws.customShader = this.customShader, ws.preventAutoStart = this.preventAutoStart, ws.worldOffset = this.worldOffset.MJs(), this.metadata && (ws.metadata = this.metadata), this.subEmitters) {
+          ws.subEmitters = [], this._subEmitters || this._prepareSubEmitterInternalArray();
+          for (const Gs of this._subEmitters) {
+            const us = [];
+            for (const ws of Gs) ws.particleSystem.doNotSerialize || us.push(ws.serialize(ss));
+            ws.subEmitters.push(us)
           }
         }
         if (this._attractors && this._attractors.length) {
-          nN.attractors = [];
-          for (const NN of this._attractors) nN.attractors.push(NN.serialize())
+          ws.attractors = [];
+          for (const ss of this._attractors) ws.attractors.push(ss.serialize())
         }
-        return nN
+        return ws
       }
-      static _Serialize(NN, nN, eN) {
-        if (NN.name = nN.name, NN.id = nN.id, NN.capacity = nN.getCapacity(), NN.disposeOnStop = nN.disposeOnStop, NN.manualEmitCount = nN.manualEmitCount, nN.emitter.position) {
-          const eN = nN.emitter;
-          NN.emitterId = eN.id
+      static _Serialize(ss, ws, Gs) {
+        if (ss.name = ws.name, ss.id = ws.id, ss.capacity = ws.getCapacity(), ss.disposeOnStop = ws.disposeOnStop, ss.manualEmitCount = ws.manualEmitCount, ws.emitter.position) {
+          const Gs = ws.emitter;
+          ss.emitterId = Gs.id
         } else {
-          const eN = nN.emitter;
-          NN.emitter = eN.muN()
+          const Gs = ws.emitter;
+          ss.emitter = Gs.MJs()
         }
-        if (nN.particleEmitterType && (NN.particleEmitterType = nN.particleEmitterType.serialize()), nN.particleTexture)
-          if (eN) NN.texture = nN.particleTexture.serialize();
+        if (ws.particleEmitterType && (ss.particleEmitterType = ws.particleEmitterType.serialize()), ws.particleTexture)
+          if (Gs) ss.texture = ws.particleTexture.serialize();
           else {
-            const eN = nN.particleTexture;
-            NN.textureName = nN.particleTexture.name, NN.invertY = !!eN._invertY;
-            const tN = {};
-            for (const NN of En) tN[NN] = eN[NN];
-            tN.samplingMode = eN.samplingMode, NN.textureSettings = tN
-          } NN.isLocal = nN.isLocal, Sn.b.AppendSerializedAnimations(nN, NN), NN.beginAnimationOnStart = nN.beginAnimationOnStart, NN.beginAnimationFrom = nN.beginAnimationFrom, NN.beginAnimationTo = nN.beginAnimationTo, NN.beginAnimationLoop = nN.beginAnimationLoop, NN.startDelay = nN.startDelay, NN.renderingGroupId = nN.renderingGroupId, NN.isBillboardBased = nN.isBillboardBased, NN.billboardMode = nN.billboardMode, NN.minAngularSpeed = nN.minAngularSpeed, NN.maxAngularSpeed = nN.maxAngularSpeed, NN.minSize = nN.minSize, NN.maxSize = nN.maxSize, NN.minScaleX = nN.minScaleX, NN.maxScaleX = nN.maxScaleX, NN.minScaleY = nN.minScaleY, NN.maxScaleY = nN.maxScaleY, NN.minEmitPower = nN.minEmitPower, NN.maxEmitPower = nN.maxEmitPower, NN.minLifeTime = nN.minLifeTime, NN.maxLifeTime = nN.maxLifeTime, NN.emitRate = nN.emitRate, NN.gravity = nN.gravity.muN(), NN.noiseStrength = nN.noiseStrength.muN(), NN.color1 = nN.color1.muN(), NN.color2 = nN.color2.muN(), NN.colorDead = nN.colorDead.muN(), NN.updateSpeed = nN.updateSpeed, NN.targetStopDuration = nN.targetStopDuration, NN.blendMode = nN.blendMode, NN.preWarmCycles = nN.preWarmCycles, NN.preWarmStepOffset = nN.preWarmStepOffset, NN.minInitialRotation = nN.minInitialRotation, NN.maxInitialRotation = nN.maxInitialRotation, NN.startSpriteCellID = nN.startSpriteCellID, NN.spriteCellLoop = nN.spriteCellLoop, NN.endSpriteCellID = nN.endSpriteCellID, NN.spriteCellChangeSpeed = nN.spriteCellChangeSpeed, NN.spriteCellWidth = nN.spriteCellWidth, NN.spriteCellHeight = nN.spriteCellHeight, NN.spriteRandomStartCell = nN.spriteRandomStartCell, NN.isAnimationSheetEnabled = nN.isAnimationSheetEnabled, NN.useLogarithmicDepth = nN.useLogarithmicDepth;
-        const tN = nN.getColorGradients();
-        if (tN) {
-          NN.colorGradients = [];
-          for (const nN of tN) {
-            const eN = {
-              gradient: nN.gradient,
-              color1: nN.color1.muN()
+            const Gs = ws.particleTexture;
+            ss.textureName = ws.particleTexture.name, ss.invertY = !!Gs._invertY;
+            const us = {};
+            for (const ss of fw) us[ss] = Gs[ss];
+            us.samplingMode = Gs.samplingMode, ss.textureSettings = us
+          } ss.isLocal = ws.isLocal, Ww.b.AppendSerializedAnimations(ws, ss), ss.beginAnimationOnStart = ws.beginAnimationOnStart, ss.beginAnimationFrom = ws.beginAnimationFrom, ss.beginAnimationTo = ws.beginAnimationTo, ss.beginAnimationLoop = ws.beginAnimationLoop, ss.startDelay = ws.startDelay, ss.renderingGroupId = ws.renderingGroupId, ss.isBillboardBased = ws.isBillboardBased, ss.billboardMode = ws.billboardMode, ss.minAngularSpeed = ws.minAngularSpeed, ss.maxAngularSpeed = ws.maxAngularSpeed, ss.minSize = ws.minSize, ss.maxSize = ws.maxSize, ss.minScaleX = ws.minScaleX, ss.maxScaleX = ws.maxScaleX, ss.minScaleY = ws.minScaleY, ss.maxScaleY = ws.maxScaleY, ss.minEmitPower = ws.minEmitPower, ss.maxEmitPower = ws.maxEmitPower, ss.minLifeTime = ws.minLifeTime, ss.maxLifeTime = ws.maxLifeTime, ss.emitRate = ws.emitRate, ss.gravity = ws.gravity.MJs(), ss.noiseStrength = ws.noiseStrength.MJs(), ss.color1 = ws.color1.MJs(), ss.color2 = ws.color2.MJs(), ss.colorDead = ws.colorDead.MJs(), ss.updateSpeed = ws.updateSpeed, ss.targetStopDuration = ws.targetStopDuration, ss.blendMode = ws.blendMode, ss.preWarmCycles = ws.preWarmCycles, ss.preWarmStepOffset = ws.preWarmStepOffset, ss.minInitialRotation = ws.minInitialRotation, ss.maxInitialRotation = ws.maxInitialRotation, ss.startSpriteCellID = ws.startSpriteCellID, ss.spriteCellLoop = ws.spriteCellLoop, ss.endSpriteCellID = ws.endSpriteCellID, ss.spriteCellChangeSpeed = ws.spriteCellChangeSpeed, ss.spriteCellWidth = ws.spriteCellWidth, ss.spriteCellHeight = ws.spriteCellHeight, ss.spriteRandomStartCell = ws.spriteRandomStartCell, ss.isAnimationSheetEnabled = ws.isAnimationSheetEnabled, ss.useLogarithmicDepth = ws.useLogarithmicDepth;
+        const us = ws.getColorGradients();
+        if (us) {
+          ss.colorGradients = [];
+          for (const ws of us) {
+            const Gs = {
+              gradient: ws.gradient,
+              color1: ws.color1.MJs()
             };
-            nN.color2 ? eN.color2 = nN.color2.muN() : eN.color2 = nN.color1.muN(), NN.colorGradients.push(eN)
+            ws.color2 ? Gs.color2 = ws.color2.MJs() : Gs.color2 = ws.color1.MJs(), ss.colorGradients.push(Gs)
           }
         }
-        const ON = nN.getRampGradients();
-        if (ON) {
-          NN.rampGradients = [];
-          for (const nN of ON) {
-            const eN = {
-              gradient: nN.gradient,
-              color: nN.color.muN()
+        const ns = ws.getRampGradients();
+        if (ns) {
+          ss.rampGradients = [];
+          for (const ws of ns) {
+            const Gs = {
+              gradient: ws.gradient,
+              color: ws.color.MJs()
             };
-            NN.rampGradients.push(eN)
+            ss.rampGradients.push(Gs)
           }
-          NN.useRampGradients = nN.useRampGradients
+          ss.useRampGradients = ws.useRampGradients
         }
-        const VN = nN.getColorRemapGradients();
-        if (VN) {
-          NN.colorRemapGradients = [];
-          for (const nN of VN) {
-            const eN = {
-              gradient: nN.gradient,
-              factor1: nN.factor1
+        const cs = ws.getColorRemapGradients();
+        if (cs) {
+          ss.colorRemapGradients = [];
+          for (const ws of cs) {
+            const Gs = {
+              gradient: ws.gradient,
+              factor1: ws.factor1
             };
-            void 0 !== nN.factor2 ? eN.factor2 = nN.factor2 : eN.factor2 = nN.factor1, NN.colorRemapGradients.push(eN)
-          }
-        }
-        const uN = nN.getAlphaRemapGradients();
-        if (uN) {
-          NN.alphaRemapGradients = [];
-          for (const nN of uN) {
-            const eN = {
-              gradient: nN.gradient,
-              factor1: nN.factor1
-            };
-            void 0 !== nN.factor2 ? eN.factor2 = nN.factor2 : eN.factor2 = nN.factor1, NN.alphaRemapGradients.push(eN)
+            void 0 !== ws.factor2 ? Gs.factor2 = ws.factor2 : Gs.factor2 = ws.factor1, ss.colorRemapGradients.push(Gs)
           }
         }
-        const KN = nN.getSizeGradients();
-        if (KN) {
-          NN.sizeGradients = [];
-          for (const nN of KN) {
-            const eN = {
-              gradient: nN.gradient,
-              factor1: nN.factor1
+        const Es = ws.getAlphaRemapGradients();
+        if (Es) {
+          ss.alphaRemapGradients = [];
+          for (const ws of Es) {
+            const Gs = {
+              gradient: ws.gradient,
+              factor1: ws.factor1
             };
-            void 0 !== nN.factor2 ? eN.factor2 = nN.factor2 : eN.factor2 = nN.factor1, NN.sizeGradients.push(eN)
+            void 0 !== ws.factor2 ? Gs.factor2 = ws.factor2 : Gs.factor2 = ws.factor1, ss.alphaRemapGradients.push(Gs)
           }
         }
-        const HN = nN.getAngularSpeedGradients();
-        if (HN) {
-          NN.angularSpeedGradients = [];
-          for (const nN of HN) {
-            const eN = {
-              gradient: nN.gradient,
-              factor1: nN.factor1
+        const Ks = ws.getSizeGradients();
+        if (Ks) {
+          ss.sizeGradients = [];
+          for (const ws of Ks) {
+            const Gs = {
+              gradient: ws.gradient,
+              factor1: ws.factor1
             };
-            void 0 !== nN.factor2 ? eN.factor2 = nN.factor2 : eN.factor2 = nN.factor1, NN.angularSpeedGradients.push(eN)
+            void 0 !== ws.factor2 ? Gs.factor2 = ws.factor2 : Gs.factor2 = ws.factor1, ss.sizeGradients.push(Gs)
           }
         }
-        const FN = nN.getVelocityGradients();
-        if (FN) {
-          NN.velocityGradients = [];
-          for (const nN of FN) {
-            const eN = {
-              gradient: nN.gradient,
-              factor1: nN.factor1
+        const bs = ws.getAngularSpeedGradients();
+        if (bs) {
+          ss.angularSpeedGradients = [];
+          for (const ws of bs) {
+            const Gs = {
+              gradient: ws.gradient,
+              factor1: ws.factor1
             };
-            void 0 !== nN.factor2 ? eN.factor2 = nN.factor2 : eN.factor2 = nN.factor1, NN.velocityGradients.push(eN)
+            void 0 !== ws.factor2 ? Gs.factor2 = ws.factor2 : Gs.factor2 = ws.factor1, ss.angularSpeedGradients.push(Gs)
           }
         }
-        const fN = nN.getDragGradients();
-        if (fN) {
-          NN.dragGradients = [];
-          for (const nN of fN) {
-            const eN = {
-              gradient: nN.gradient,
-              factor1: nN.factor1
+        const os = ws.getVelocityGradients();
+        if (os) {
+          ss.velocityGradients = [];
+          for (const ws of os) {
+            const Gs = {
+              gradient: ws.gradient,
+              factor1: ws.factor1
             };
-            void 0 !== nN.factor2 ? eN.factor2 = nN.factor2 : eN.factor2 = nN.factor1, NN.dragGradients.push(eN)
+            void 0 !== ws.factor2 ? Gs.factor2 = ws.factor2 : Gs.factor2 = ws.factor1, ss.velocityGradients.push(Gs)
           }
         }
-        const rN = nN.getEmitRateGradients();
-        if (rN) {
-          NN.emitRateGradients = [];
-          for (const nN of rN) {
-            const eN = {
-              gradient: nN.gradient,
-              factor1: nN.factor1
+        const Zs = ws.getDragGradients();
+        if (Zs) {
+          ss.dragGradients = [];
+          for (const ws of Zs) {
+            const Gs = {
+              gradient: ws.gradient,
+              factor1: ws.factor1
             };
-            void 0 !== nN.factor2 ? eN.factor2 = nN.factor2 : eN.factor2 = nN.factor1, NN.emitRateGradients.push(eN)
+            void 0 !== ws.factor2 ? Gs.factor2 = ws.factor2 : Gs.factor2 = ws.factor1, ss.dragGradients.push(Gs)
           }
         }
-        const dN = nN.getStartSizeGradients();
-        if (dN) {
-          NN.startSizeGradients = [];
-          for (const nN of dN) {
-            const eN = {
-              gradient: nN.gradient,
-              factor1: nN.factor1
+        const Us = ws.getEmitRateGradients();
+        if (Us) {
+          ss.emitRateGradients = [];
+          for (const ws of Us) {
+            const Gs = {
+              gradient: ws.gradient,
+              factor1: ws.factor1
             };
-            void 0 !== nN.factor2 ? eN.factor2 = nN.factor2 : eN.factor2 = nN.factor1, NN.startSizeGradients.push(eN)
+            void 0 !== ws.factor2 ? Gs.factor2 = ws.factor2 : Gs.factor2 = ws.factor1, ss.emitRateGradients.push(Gs)
           }
         }
-        const LN = nN.getLifeTimeGradients();
-        if (LN) {
-          NN.lifeTimeGradients = [];
-          for (const nN of LN) {
-            const eN = {
-              gradient: nN.gradient,
-              factor1: nN.factor1
+        const Ps = ws.getStartSizeGradients();
+        if (Ps) {
+          ss.startSizeGradients = [];
+          for (const ws of Ps) {
+            const Gs = {
+              gradient: ws.gradient,
+              factor1: ws.factor1
             };
-            void 0 !== nN.factor2 ? eN.factor2 = nN.factor2 : eN.factor2 = nN.factor1, NN.lifeTimeGradients.push(eN)
+            void 0 !== ws.factor2 ? Gs.factor2 = ws.factor2 : Gs.factor2 = ws.factor1, ss.startSizeGradients.push(Gs)
           }
         }
-        const BN = nN.getLimitVelocityGradients();
-        if (BN) {
-          NN.limitVelocityGradients = [];
-          for (const nN of BN) {
-            const eN = {
-              gradient: nN.gradient,
-              factor1: nN.factor1
+        const xs = ws.getLifeTimeGradients();
+        if (xs) {
+          ss.lifeTimeGradients = [];
+          for (const ws of xs) {
+            const Gs = {
+              gradient: ws.gradient,
+              factor1: ws.factor1
             };
-            void 0 !== nN.factor2 ? eN.factor2 = nN.factor2 : eN.factor2 = nN.factor1, NN.limitVelocityGradients.push(eN)
+            void 0 !== ws.factor2 ? Gs.factor2 = ws.factor2 : Gs.factor2 = ws.factor1, ss.lifeTimeGradients.push(Gs)
           }
-          NN.limitVelocityDamping = nN.limitVelocityDamping
         }
-        nN.noiseTexture && (NN.noiseTexture = nN.noiseTexture.serialize())
+        const qs = ws.getLimitVelocityGradients();
+        if (qs) {
+          ss.limitVelocityGradients = [];
+          for (const ws of qs) {
+            const Gs = {
+              gradient: ws.gradient,
+              factor1: ws.factor1
+            };
+            void 0 !== ws.factor2 ? Gs.factor2 = ws.factor2 : Gs.factor2 = ws.factor1, ss.limitVelocityGradients.push(Gs)
+          }
+          ss.limitVelocityDamping = ws.limitVelocityDamping
+        }
+        ws.noiseTexture && (ss.noiseTexture = ws.noiseTexture.serialize())
       }
-      clone(NN, nN) {
-        let eN = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const tN = {
+      clone(ss, ws) {
+        let Gs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const us = {
           ...this._customWrappers
         };
-        let ON = null;
-        const VN = this._engine;
-        if ((0, pN.e)(VN.createEffectForParticles) && null != this.customShader) {
-          ON = this.customShader;
-          const NN = ON.shaderOptions.defines.length > 0 ? ON.shaderOptions.defines.join("\n") : "",
-            nN = VN.createEffectForParticles(ON.shaderPath.fragmentElement, ON.shaderOptions.uniforms, ON.shaderOptions.samplers, NN);
-          tN[0] ? tN[0].effect = nN : this.setCustomEffect(nN, 0)
+        let ns = null;
+        const cs = this._engine;
+        if ((0, ts.c)(cs.createEffectForParticles) && null != this.customShader) {
+          ns = this.customShader;
+          const ss = ns.shaderOptions.defines.length > 0 ? ns.shaderOptions.defines.join("\n") : "",
+            ws = cs.createEffectForParticles(ns.shaderPath.fragmentElement, ns.shaderOptions.uniforms, ns.shaderOptions.samplers, ss);
+          us[0] ? us[0].effect = ws : this.setCustomEffect(ws, 0)
         }
-        const uN = this.serialize(eN),
-          KN = !1 === eN && this.particleTexture ? this.particleTexture.clone() : null;
-        KN && (uN.textureName = void 0);
-        const HN = mn.Parse(uN, this._scene || this._engine, this._rootUrl);
-        return HN.name = NN, HN.customShader = ON, HN._customWrappers = tN, KN && (HN.particleTexture = KN), void 0 === nN && (nN = this.emitter), this.noiseTexture && (HN.noiseTexture = this.noiseTexture.clone()), HN.emitter = nN, this.preventAutoStart || HN.start(), HN
+        const Es = this.serialize(Gs),
+          Ks = !1 === Gs && this.particleTexture ? this.particleTexture.clone() : null;
+        Ks && (Es.textureName = void 0);
+        const bs = Nw.Parse(Es, this._scene || this._engine, this._rootUrl);
+        return bs.name = ss, bs.customShader = ns, bs._customWrappers = us, Ks && (bs.particleTexture = Ks), void 0 === ws && (ws = this.emitter), this.noiseTexture && (bs.noiseTexture = this.noiseTexture.clone()), bs.emitter = ws, this.preventAutoStart || bs.start(), bs
       }
     }
-    mn.BILLBOARDMODE_Y = 2, mn.BILLBOARDMODE_ALL = 7, mn.BILLBOARDMODE_STRETCHED = 8, mn.BILLBOARDMODE_STRETCHED_LOCAL = 9;
-    let Wn = !1;
-    Wn || (Wn = !0, vn._ParseParticleSystem = mn.Parse)
+    Nw.BILLBOARDMODE_Y = 2, Nw.BILLBOARDMODE_ALL = 7, Nw.BILLBOARDMODE_STRETCHED = 8, Nw.BILLBOARDMODE_STRETCHED_LOCAL = 9;
+    let Xw = !1;
+    Xw || (Xw = !0, tw._ParseParticleSystem = Nw.Parse)
   },
-  57884: (NN, nN, eN) => {
-    eN.r(nN), eN.d(nN, {
-      SkyMaterial: () => XN,
-      _MaxColorValueForRenderTarget: () => RN
+  57531: (ss, ws, Gs) => {
+    Gs.r(ws), Gs.d(ws, {
+      SkyMaterial: () => Cs,
+      _MaxColorValueForRenderTarget: () => ls
     });
-    var tN = eN(44781),
-      ON = eN(44785),
-      VN = eN(44795),
-      uN = eN(41252),
-      KN = eN(45061),
-      HN = eN(45120),
-      FN = eN(57827),
-      fN = eN(45878),
-      rN = eN(44862),
-      dN = eN(41304),
-      LN = eN(45140),
-      BN = eN(45126),
-      jN = eN(45110),
-      TN = eN(45104);
-    class hN extends KN.d {
+    var us = Gs(44511),
+      ns = Gs(44513),
+      cs = Gs(44535),
+      Es = Gs(41090),
+      Ks = Gs(44789),
+      bs = Gs(44852),
+      os = Gs(57476),
+      Zs = Gs(45599),
+      Us = Gs(44588),
+      Ps = Gs(41135),
+      xs = Gs(44880),
+      qs = Gs(44854),
+      ks = Gs(44839),
+      Qs = Gs(44832);
+    class Ms extends Ks.d {
       constructor() {
         super(), this.CLIPPLANE = !1, this.CLIPPLANE2 = !1, this.CLIPPLANE3 = !1, this.CLIPPLANE4 = !1, this.CLIPPLANE5 = !1, this.CLIPPLANE6 = !1, this.POINTSIZE = !1, this.FOG = !1, this.VERTEXCOLOR = !1, this.VERTEXALPHA = !1, this.IMAGEPROCESSINGPOSTPROCESS = !1, this.SKIPFINALCOLORCLAMP = !1, this.DITHER = !1, this.LOGARITHMICDEPTH = !1, this.SKY_RAW_HDR_OUTPUT = !1, this.rebuild()
       }
     }
 
-    function RN(NN) {
-      switch (NN) {
-        case FN.b.TEXTURETYPE_HALF_FLOAT:
+    function ls(ss) {
+      switch (ss) {
+        case os.d.TEXTURETYPE_HALF_FLOAT:
           return 65504;
-        case FN.b.TEXTURETYPE_FLOAT:
+        case os.d.TEXTURETYPE_FLOAT:
           return 3e38;
         default:
           return 1
       }
     }
-    let XN = (() => {
-      var NN;
-      let nN, KN, FN, dN, XN, YN, gN, JN, iN, wN, ZN, bN, GN, sN, cN, oN = HN.d,
-        yN = [],
-        CN = [],
-        MN = [],
-        DN = [],
-        pN = [],
-        vN = [],
-        IN = [],
-        SN = [],
-        kN = [],
-        UN = [],
-        QN = [],
-        lN = [],
-        xN = [],
-        aN = [],
-        PN = [],
-        EN = [],
-        mN = [],
-        WN = [],
-        zN = [],
-        qN = [],
-        AN = [],
-        Nn = [],
-        nn = [],
-        en = [],
-        tn = [],
-        On = [],
-        Vn = [],
-        un = [],
-        Kn = [],
-        Hn = [];
-      return NN = class extends oN {
-        constructor(NN, nN) {
-          super(NN, nN, void 0, arguments.length > 2 && void 0 !== arguments[2] && arguments[2]), this.luminance = (0, tN.m)(this, yN, 1), this.turbidity = ((0, tN.m)(this, CN), (0, tN.m)(this, MN, 10)), this.rayleigh = ((0, tN.m)(this, DN), (0, tN.m)(this, pN, 2)), this.mieCoefficient = ((0, tN.m)(this, vN), (0, tN.m)(this, IN, .005)), this.mieDirectionalG = ((0, tN.m)(this, SN), (0, tN.m)(this, kN, .8)), this.fL = ((0, tN.m)(this, UN), (0, tN.m)(this, QN, 500)), this.inclination = ((0, tN.m)(this, lN), (0, tN.m)(this, xN, .49)), this.azimuth = ((0, tN.m)(this, aN), (0, tN.m)(this, PN, .25)), this.sunPosition = ((0, tN.m)(this, EN), (0, tN.m)(this, mN, new uN.AB(0, 100, 0))), this.useSunPosition = ((0, tN.m)(this, WN), (0, tN.m)(this, zN, !1)), this.cameraOffset = ((0, tN.m)(this, qN), (0, tN.m)(this, AN, uN.AB.Zero())), this.up = ((0, tN.m)(this, Nn), (0, tN.m)(this, nn, uN.AB.Up())), this.dithering = ((0, tN.m)(this, en), (0, tN.m)(this, tn, !1)), this.rawHdrOutput = ((0, tN.m)(this, On), (0, tN.m)(this, Vn, !1)), this.cloudiness = ((0, tN.m)(this, un), (0, tN.m)(this, Kn, 0)), this._cameraPosition = ((0, tN.m)(this, Hn), uN.AB.Zero()), this._skyOrientation = new uN.Quaternion
+    let Cs = (() => {
+      var ss;
+      let ws, Ks, os, Ps, Cs, ms, gs, rs, Ds, ys, Fs, zs, Os, Is, es, Bs = bs.d,
+        Hs = [],
+        Ts = [],
+        hs = [],
+        Ss = [],
+        ts = [],
+        Rs = [],
+        Ws = [],
+        Vs = [],
+        Ls = [],
+        ps = [],
+        vs = [],
+        Ys = [],
+        as = [],
+        fs = [],
+        Ns = [],
+        Xs = [],
+        As = [],
+        ds = [],
+        is = [],
+        sw = [],
+        ww = [],
+        Gw = [],
+        uw = [],
+        nw = [],
+        Ew = [],
+        Jw = [],
+        Kw = [],
+        jw = [],
+        bw = [],
+        ow = [];
+      return ss = class extends Bs {
+        constructor(ss, ws) {
+          super(ss, ws, void 0, arguments.length > 2 && void 0 !== arguments[2] && arguments[2]), this.luminance = (0, us.g)(this, Hs, 1), this.turbidity = ((0, us.g)(this, Ts), (0, us.g)(this, hs, 10)), this.rayleigh = ((0, us.g)(this, Ss), (0, us.g)(this, ts, 2)), this.mieCoefficient = ((0, us.g)(this, Rs), (0, us.g)(this, Ws, .005)), this.mieDirectionalG = ((0, us.g)(this, Vs), (0, us.g)(this, Ls, .8)), this.oU = ((0, us.g)(this, ps), (0, us.g)(this, vs, 500)), this.inclination = ((0, us.g)(this, Ys), (0, us.g)(this, as, .49)), this.azimuth = ((0, us.g)(this, fs), (0, us.g)(this, Ns, .25)), this.sunPosition = ((0, us.g)(this, Xs), (0, us.g)(this, As, new Es.AP(0, 100, 0))), this.useSunPosition = ((0, us.g)(this, ds), (0, us.g)(this, is, !1)), this.cameraOffset = ((0, us.g)(this, sw), (0, us.g)(this, ww, Es.AP.Zero())), this.up = ((0, us.g)(this, Gw), (0, us.g)(this, uw, Es.AP.Up())), this.dithering = ((0, us.g)(this, nw), (0, us.g)(this, Ew, !1)), this.rawHdrOutput = ((0, us.g)(this, Jw), (0, us.g)(this, Kw, !1)), this.cloudiness = ((0, us.g)(this, jw), (0, us.g)(this, bw, 0)), this._cameraPosition = ((0, us.g)(this, ow), Es.AP.Zero()), this._skyOrientation = new Es.Quaternion
         }
         needAlphaBlending() {
           return this.alpha < 1
@@ -4312,287 +4312,287 @@ export const modules = {
         getAlphaTestTexture() {
           return null
         }
-        isReadyForSubMesh(nN, eN) {
-          const tN = eN._drawWrapper;
-          if (this.isFrozen && tN.effect && tN._wasPreviouslyReady) return !0;
-          eN.materialDefines || (eN.materialDefines = new hN);
-          const ON = eN.materialDefines,
-            VN = this.UW();
-          if (this._isReadyForSubMesh(eN)) return !0;
-          if ((0, TN.ib)(nN, VN, this._useLogarithmicDepth, this.pointsCloud, this.fogEnabled, !1, ON, void 0, void 0, void 0, this._isVertexOutputInvariant), (0, TN.T)(nN, ON, !0, !1), ON.IMAGEPROCESSINGPOSTPROCESS !== VN.imageProcessingConfiguration.applyByPostProcess && ON.markAsMiscDirty(), ON.DITHER !== this.dithering && ON.markAsMiscDirty(), ON.SKY_RAW_HDR_OUTPUT !== this.rawHdrOutput && ON.markAsMiscDirty(), ON.isDirty) {
-            ON.markAsProcessed(), VN.resetCachedMaterial();
-            const nN = new BN.b;
-            ON.FOG && nN.addFallback(1, "FOG"), ON.IMAGEPROCESSINGPOSTPROCESS = VN.imageProcessingConfiguration.applyByPostProcess, ON.DITHER = this.dithering, ON.SKY_RAW_HDR_OUTPUT = this.rawHdrOutput;
-            const tN = [fN.d.PositionKind];
-            ON.VERTEXCOLOR && tN.push(fN.d.ColorKind);
-            const uN = "sky",
-              KN = ["world", "viewProjection", "view", "vFogInfos", "vFogColor", "logarithmicDepthConstant", "pointSize", "luminance", "turbidity", "rayleigh", "mieCoefficient", "mieDirectionalG", "sunPosition", "cameraPosition", "cameraOffset", "up", "cloudiness", "maxColorValue"];
-            (0, jN.b)(KN);
-            const HN = ON.toString();
-            eN.setEffect(VN.zB().createEffect(uN, {
-              attributes: tN,
-              uniformsNames: KN,
+        isReadyForSubMesh(ws, Gs) {
+          const us = Gs._drawWrapper;
+          if (this.isFrozen && us.effect && us._wasPreviouslyReady) return !0;
+          Gs.materialDefines || (Gs.materialDefines = new Ms);
+          const ns = Gs.materialDefines,
+            cs = this.RY();
+          if (this._isReadyForSubMesh(Gs)) return !0;
+          if ((0, Qs.U)(ws, cs, this._useLogarithmicDepth, this.pointsCloud, this.fogEnabled, !1, ns, void 0, void 0, void 0, this._isVertexOutputInvariant), (0, Qs.I)(ws, ns, !0, !1), ns.IMAGEPROCESSINGPOSTPROCESS !== cs.imageProcessingConfiguration.applyByPostProcess && ns.markAsMiscDirty(), ns.DITHER !== this.dithering && ns.markAsMiscDirty(), ns.SKY_RAW_HDR_OUTPUT !== this.rawHdrOutput && ns.markAsMiscDirty(), ns.isDirty) {
+            ns.markAsProcessed(), cs.resetCachedMaterial();
+            const ws = new qs.b;
+            ns.FOG && ws.addFallback(1, "FOG"), ns.IMAGEPROCESSINGPOSTPROCESS = cs.imageProcessingConfiguration.applyByPostProcess, ns.DITHER = this.dithering, ns.SKY_RAW_HDR_OUTPUT = this.rawHdrOutput;
+            const us = [Zs.f.PositionKind];
+            ns.VERTEXCOLOR && us.push(Zs.f.ColorKind);
+            const Es = "sky",
+              Ks = ["world", "viewProjection", "view", "vFogInfos", "vFogColor", "logarithmicDepthConstant", "pointSize", "luminance", "turbidity", "rayleigh", "mieCoefficient", "mieDirectionalG", "sunPosition", "cameraPosition", "cameraOffset", "up", "cloudiness", "maxColorValue"];
+            (0, ks.d)(Ks);
+            const bs = ns.toString();
+            Gs.setEffect(cs.NP().createEffect(Es, {
+              attributes: us,
+              uniformsNames: Ks,
               uniformBuffersNames: [],
               samplers: [],
-              defines: HN,
-              fallbacks: nN,
+              defines: bs,
+              fallbacks: ws,
               onCompiled: this.onCompiled,
               onError: this.onError,
               shaderLanguage: this._shaderLanguage,
-              extraInitializationsAsync: NN._ShaderLoader.getLoadCallback(this._shaderLanguage)
-            }, VN.zB()), ON, this._materialContext)
+              extraInitializationsAsync: ss._ShaderLoader.getLoadCallback(this._shaderLanguage)
+            }, cs.NP()), ns, this._materialContext)
           }
-          return !(!eN.effect || !eN.effect.isReady()) && (ON._renderId = VN.getRenderId(), tN._wasPreviouslyReady = !0, !0)
+          return !(!Gs.effect || !Gs.effect.isReady()) && (ns._renderId = cs.getRenderId(), us._wasPreviouslyReady = !0, !0)
         }
-        bindForSubMesh(NN, nN, eN) {
-          const tN = this.UW(),
-            ON = eN.materialDefines;
-          if (!ON) return;
-          const VN = eN.effect;
-          if (!VN) return;
-          this._activeEffect = VN, this.bindOnlyWorldMatrix(NN), this._activeEffect.setMatrix("viewProjection", tN.getTransformMatrix()), this._mustRebind(tN, VN, eN) && ((0, jN.d)(VN, this, tN), this.pointsCloud && this._activeEffect.setFloat("pointSize", this.pointSize), this._useLogarithmicDepth && (0, TN.x)(ON, VN, tN)), tN.fogEnabled && nN.applyFog && tN.fogMode !== rN.e.FOGMODE_NONE && this._activeEffect.setMatrix("view", tN.getViewMatrix()), (0, TN.j)(tN, nN, this._activeEffect, this.rawHdrOutput);
-          const KN = tN.activeCamera;
-          if (KN) {
-            const NN = KN.getWorldMatrix();
-            this._cameraPosition.x = NN.m[12], this._cameraPosition.y = NN.m[13], this._cameraPosition.z = NN.m[14], this._activeEffect.setVector3("cameraPosition", uN.TmpVectors.AB[0].bS(this._cameraPosition).IFN(tN.floatingOriginOffset))
+        bindForSubMesh(ss, ws, Gs) {
+          const us = this.RY(),
+            ns = Gs.materialDefines;
+          if (!ns) return;
+          const cs = Gs.effect;
+          if (!cs) return;
+          this._activeEffect = cs, this.bindOnlyWorldMatrix(ss), this._activeEffect.setMatrix("viewProjection", us.getTransformMatrix()), this._mustRebind(us, cs, Gs) && ((0, ks.h)(cs, this, us), this.pointsCloud && this._activeEffect.setFloat("pointSize", this.pointSize), this._useLogarithmicDepth && (0, Qs.o)(ns, cs, us)), us.fogEnabled && ws.applyFog && us.fogMode !== Us.b.FOGMODE_NONE && this._activeEffect.setMatrix("view", us.getViewMatrix()), (0, Qs.h)(us, ws, this._activeEffect, this.rawHdrOutput);
+          const Ks = us.activeCamera;
+          if (Ks) {
+            const ss = Ks.getWorldMatrix();
+            this._cameraPosition.x = ss.m[12], this._cameraPosition.y = ss.m[13], this._cameraPosition.z = ss.m[14], this._activeEffect.setVector3("cameraPosition", Es.TmpVectors.AP[0].iW(this._cameraPosition).Cbs(us.floatingOriginOffset))
           }
           if (this._activeEffect.setVector3("cameraOffset", this.cameraOffset), this._activeEffect.setVector3("up", this.up), (this.rawHdrOutput || this.luminance > 0) && this._activeEffect.setFloat("luminance", this.luminance), this._activeEffect.setFloat("turbidity", this.turbidity), this._activeEffect.setFloat("rayleigh", this.rayleigh), this._activeEffect.setFloat("mieCoefficient", this.mieCoefficient), this._activeEffect.setFloat("mieDirectionalG", this.mieDirectionalG), this._activeEffect.setFloat("cloudiness", this.cloudiness), this.rawHdrOutput) {
-            const NN = tN.zB()._currentRenderTarget;
-            this._activeEffect.setFloat("maxColorValue", RN(NN?.texture?.type))
+            const ss = us.NP()._currentRenderTarget;
+            this._activeEffect.setFloat("maxColorValue", ls(ss?.texture?.type))
           }
           if (!this.useSunPosition) {
-            const NN = Math.PI * (this.inclination - .5),
-              nN = 2 * Math.PI * (this.azimuth - .5);
-            this.sunPosition.x = this.fL * Math.cos(nN) * Math.cos(NN), this.sunPosition.y = this.fL * Math.sin(-NN), this.sunPosition.z = this.fL * Math.sin(nN) * Math.cos(NN), uN.Quaternion.FromUnitVectorsToRef(uN.AB.UpReadOnly, this.up, this._skyOrientation), this.sunPosition.rotateByQuaternionToRef(this._skyOrientation, this.sunPosition)
+            const ss = Math.PI * (this.inclination - .5),
+              ws = 2 * Math.PI * (this.azimuth - .5);
+            this.sunPosition.x = this.oU * Math.cos(ws) * Math.cos(ss), this.sunPosition.y = this.oU * Math.sin(-ss), this.sunPosition.z = this.oU * Math.sin(ws) * Math.cos(ss), Es.Quaternion.FromUnitVectorsToRef(Es.AP.UpReadOnly, this.up, this._skyOrientation), this.sunPosition.rotateByQuaternionToRef(this._skyOrientation, this.sunPosition)
           }
-          this._activeEffect.setVector3("sunPosition", this.sunPosition), this._afterBind(nN, this._activeEffect, eN)
+          this._activeEffect.setVector3("sunPosition", this.sunPosition), this._afterBind(ws, this._activeEffect, Gs)
         }
         getAnimatables() {
           return []
         }
-        dispose(NN) {
-          super.dispose(NN)
+        dispose(ss) {
+          super.dispose(ss)
         }
-        clone(nN) {
-          return VN.b.Clone((() => new NN(nN, this.UW())), this)
+        clone(ws) {
+          return cs.b.Clone((() => new ss(ws, this.RY())), this)
         }
         serialize() {
-          const NN = super.serialize();
-          return NN.customType = "BABYLON.SkyMaterial", NN
+          const ss = super.serialize();
+          return ss.customType = "BABYLON.SkyMaterial", ss
         }
         getClassName() {
           return "SkyMaterial"
         }
-        static Parse(nN, eN, tN) {
-          return VN.b.Parse((() => new NN(nN.name, eN)), nN, eN, tN)
+        static Parse(ws, Gs, us) {
+          return cs.b.Parse((() => new ss(ws.name, Gs)), ws, Gs, us)
         }
       }, (() => {
-        const eN = "function" === typeof Symbol && Symbol.metadata ? Object.create(oN[Symbol.metadata] ?? null) : void 0;
-        nN = [(0, ON.A)()], KN = [(0, ON.A)()], FN = [(0, ON.A)()], dN = [(0, ON.A)()], XN = [(0, ON.A)()], YN = [(0, ON.A)()], gN = [(0, ON.A)()], JN = [(0, ON.A)()], iN = [(0, ON.w)()], wN = [(0, ON.A)()], ZN = [(0, ON.w)()], bN = [(0, ON.w)()], GN = [(0, ON.A)()], sN = [(0, ON.A)()], cN = [(0, ON.A)()], (0, tN.i)(null, null, nN, {
+        const Gs = "function" === typeof Symbol && Symbol.metadata ? Object.create(Bs[Symbol.metadata] ?? null) : void 0;
+        ws = [(0, ns.P)()], Ks = [(0, ns.P)()], os = [(0, ns.P)()], Ps = [(0, ns.P)()], Cs = [(0, ns.P)()], ms = [(0, ns.P)()], gs = [(0, ns.P)()], rs = [(0, ns.P)()], Ds = [(0, ns.L)()], ys = [(0, ns.P)()], Fs = [(0, ns.L)()], zs = [(0, ns.L)()], Os = [(0, ns.P)()], Is = [(0, ns.P)()], es = [(0, ns.P)()], (0, us.f)(null, null, ws, {
           kind: "field",
           name: "luminance",
           static: !1,
           private: !1,
           access: {
-            has: NN => "luminance" in NN,
-            get: NN => NN.luminance,
-            set: (NN, nN) => {
-              NN.luminance = nN
+            has: ss => "luminance" in ss,
+            get: ss => ss.luminance,
+            set: (ss, ws) => {
+              ss.luminance = ws
             }
           },
-          metadata: eN
-        }, yN, CN), (0, tN.i)(null, null, KN, {
+          metadata: Gs
+        }, Hs, Ts), (0, us.f)(null, null, Ks, {
           kind: "field",
           name: "turbidity",
           static: !1,
           private: !1,
           access: {
-            has: NN => "turbidity" in NN,
-            get: NN => NN.turbidity,
-            set: (NN, nN) => {
-              NN.turbidity = nN
+            has: ss => "turbidity" in ss,
+            get: ss => ss.turbidity,
+            set: (ss, ws) => {
+              ss.turbidity = ws
             }
           },
-          metadata: eN
-        }, MN, DN), (0, tN.i)(null, null, FN, {
+          metadata: Gs
+        }, hs, Ss), (0, us.f)(null, null, os, {
           kind: "field",
           name: "rayleigh",
           static: !1,
           private: !1,
           access: {
-            has: NN => "rayleigh" in NN,
-            get: NN => NN.rayleigh,
-            set: (NN, nN) => {
-              NN.rayleigh = nN
+            has: ss => "rayleigh" in ss,
+            get: ss => ss.rayleigh,
+            set: (ss, ws) => {
+              ss.rayleigh = ws
             }
           },
-          metadata: eN
-        }, pN, vN), (0, tN.i)(null, null, dN, {
+          metadata: Gs
+        }, ts, Rs), (0, us.f)(null, null, Ps, {
           kind: "field",
           name: "mieCoefficient",
           static: !1,
           private: !1,
           access: {
-            has: NN => "mieCoefficient" in NN,
-            get: NN => NN.mieCoefficient,
-            set: (NN, nN) => {
-              NN.mieCoefficient = nN
+            has: ss => "mieCoefficient" in ss,
+            get: ss => ss.mieCoefficient,
+            set: (ss, ws) => {
+              ss.mieCoefficient = ws
             }
           },
-          metadata: eN
-        }, IN, SN), (0, tN.i)(null, null, XN, {
+          metadata: Gs
+        }, Ws, Vs), (0, us.f)(null, null, Cs, {
           kind: "field",
           name: "mieDirectionalG",
           static: !1,
           private: !1,
           access: {
-            has: NN => "mieDirectionalG" in NN,
-            get: NN => NN.mieDirectionalG,
-            set: (NN, nN) => {
-              NN.mieDirectionalG = nN
+            has: ss => "mieDirectionalG" in ss,
+            get: ss => ss.mieDirectionalG,
+            set: (ss, ws) => {
+              ss.mieDirectionalG = ws
             }
           },
-          metadata: eN
-        }, kN, UN), (0, tN.i)(null, null, YN, {
+          metadata: Gs
+        }, Ls, ps), (0, us.f)(null, null, ms, {
           kind: "field",
-          name: "fL",
+          name: "oU",
           static: !1,
           private: !1,
           access: {
-            has: NN => "fL" in NN,
-            get: NN => NN.fL,
-            set: (NN, nN) => {
-              NN.fL = nN
+            has: ss => "oU" in ss,
+            get: ss => ss.oU,
+            set: (ss, ws) => {
+              ss.oU = ws
             }
           },
-          metadata: eN
-        }, QN, lN), (0, tN.i)(null, null, gN, {
+          metadata: Gs
+        }, vs, Ys), (0, us.f)(null, null, gs, {
           kind: "field",
           name: "inclination",
           static: !1,
           private: !1,
           access: {
-            has: NN => "inclination" in NN,
-            get: NN => NN.inclination,
-            set: (NN, nN) => {
-              NN.inclination = nN
+            has: ss => "inclination" in ss,
+            get: ss => ss.inclination,
+            set: (ss, ws) => {
+              ss.inclination = ws
             }
           },
-          metadata: eN
-        }, xN, aN), (0, tN.i)(null, null, JN, {
+          metadata: Gs
+        }, as, fs), (0, us.f)(null, null, rs, {
           kind: "field",
           name: "azimuth",
           static: !1,
           private: !1,
           access: {
-            has: NN => "azimuth" in NN,
-            get: NN => NN.azimuth,
-            set: (NN, nN) => {
-              NN.azimuth = nN
+            has: ss => "azimuth" in ss,
+            get: ss => ss.azimuth,
+            set: (ss, ws) => {
+              ss.azimuth = ws
             }
           },
-          metadata: eN
-        }, PN, EN), (0, tN.i)(null, null, iN, {
+          metadata: Gs
+        }, Ns, Xs), (0, us.f)(null, null, Ds, {
           kind: "field",
           name: "sunPosition",
           static: !1,
           private: !1,
           access: {
-            has: NN => "sunPosition" in NN,
-            get: NN => NN.sunPosition,
-            set: (NN, nN) => {
-              NN.sunPosition = nN
+            has: ss => "sunPosition" in ss,
+            get: ss => ss.sunPosition,
+            set: (ss, ws) => {
+              ss.sunPosition = ws
             }
           },
-          metadata: eN
-        }, mN, WN), (0, tN.i)(null, null, wN, {
+          metadata: Gs
+        }, As, ds), (0, us.f)(null, null, ys, {
           kind: "field",
           name: "useSunPosition",
           static: !1,
           private: !1,
           access: {
-            has: NN => "useSunPosition" in NN,
-            get: NN => NN.useSunPosition,
-            set: (NN, nN) => {
-              NN.useSunPosition = nN
+            has: ss => "useSunPosition" in ss,
+            get: ss => ss.useSunPosition,
+            set: (ss, ws) => {
+              ss.useSunPosition = ws
             }
           },
-          metadata: eN
-        }, zN, qN), (0, tN.i)(null, null, ZN, {
+          metadata: Gs
+        }, is, sw), (0, us.f)(null, null, Fs, {
           kind: "field",
           name: "cameraOffset",
           static: !1,
           private: !1,
           access: {
-            has: NN => "cameraOffset" in NN,
-            get: NN => NN.cameraOffset,
-            set: (NN, nN) => {
-              NN.cameraOffset = nN
+            has: ss => "cameraOffset" in ss,
+            get: ss => ss.cameraOffset,
+            set: (ss, ws) => {
+              ss.cameraOffset = ws
             }
           },
-          metadata: eN
-        }, AN, Nn), (0, tN.i)(null, null, bN, {
+          metadata: Gs
+        }, ww, Gw), (0, us.f)(null, null, zs, {
           kind: "field",
           name: "up",
           static: !1,
           private: !1,
           access: {
-            has: NN => "up" in NN,
-            get: NN => NN.up,
-            set: (NN, nN) => {
-              NN.up = nN
+            has: ss => "up" in ss,
+            get: ss => ss.up,
+            set: (ss, ws) => {
+              ss.up = ws
             }
           },
-          metadata: eN
-        }, nn, en), (0, tN.i)(null, null, GN, {
+          metadata: Gs
+        }, uw, nw), (0, us.f)(null, null, Os, {
           kind: "field",
           name: "dithering",
           static: !1,
           private: !1,
           access: {
-            has: NN => "dithering" in NN,
-            get: NN => NN.dithering,
-            set: (NN, nN) => {
-              NN.dithering = nN
+            has: ss => "dithering" in ss,
+            get: ss => ss.dithering,
+            set: (ss, ws) => {
+              ss.dithering = ws
             }
           },
-          metadata: eN
-        }, tn, On), (0, tN.i)(null, null, sN, {
+          metadata: Gs
+        }, Ew, Jw), (0, us.f)(null, null, Is, {
           kind: "field",
           name: "rawHdrOutput",
           static: !1,
           private: !1,
           access: {
-            has: NN => "rawHdrOutput" in NN,
-            get: NN => NN.rawHdrOutput,
-            set: (NN, nN) => {
-              NN.rawHdrOutput = nN
+            has: ss => "rawHdrOutput" in ss,
+            get: ss => ss.rawHdrOutput,
+            set: (ss, ws) => {
+              ss.rawHdrOutput = ws
             }
           },
-          metadata: eN
-        }, Vn, un), (0, tN.i)(null, null, cN, {
+          metadata: Gs
+        }, Kw, jw), (0, us.f)(null, null, es, {
           kind: "field",
           name: "cloudiness",
           static: !1,
           private: !1,
           access: {
-            has: NN => "cloudiness" in NN,
-            get: NN => NN.cloudiness,
-            set: (NN, nN) => {
-              NN.cloudiness = nN
+            has: ss => "cloudiness" in ss,
+            get: ss => ss.cloudiness,
+            set: (ss, ws) => {
+              ss.cloudiness = ws
             }
           },
-          metadata: eN
-        }, Kn, Hn), eN && Object.defineProperty(NN, Symbol.metadata, {
+          metadata: Gs
+        }, bw, ow), Gs && Object.defineProperty(ss, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: eN
+          value: Gs
         })
-      })(), NN._ShaderLoader = new LN.c((() => [eN.e(696).then((() => eN(68612))), eN.e(689).then((() => eN(68619)))]), (() => [eN.e(713).then((() => eN(68624))), eN.e(707).then((() => eN(68633)))])), NN
+      })(), ss._ShaderLoader = new xs.e((() => [Gs.e(696).then((() => Gs(68303))), Gs.e(689).then((() => Gs(68306)))]), (() => [Gs.e(713).then((() => Gs(68311))), Gs.e(707).then((() => Gs(68317)))])), ss
     })();
-    (0, dN.e)("BABYLON.SkyMaterial", XN)
+    (0, Ps.c)("BABYLON.SkyMaterial", Cs)
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

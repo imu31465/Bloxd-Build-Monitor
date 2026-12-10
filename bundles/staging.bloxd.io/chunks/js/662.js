@@ -1,29 +1,29 @@
 export const id = 662;
 export const ids = [662];
 export const modules = {
-  57503: NN => {
-    function nN(NN) {
-      var nN = new Error("Cannot find module '" + NN + "'");
-      throw nN.code = "MODULE_NOT_FOUND", nN
+  57137: ss => {
+    function ws(ss) {
+      var ws = new Error("Cannot find module '" + ss + "'");
+      throw ws.code = "MODULE_NOT_FOUND", ws
     }
-    nN.keys = () => [], nN.resolve = nN, nN.id = 57503, NN.exports = nN
+    ws.keys = () => [], ws.resolve = ws, ws.id = 57137, ss.exports = ws
   },
-  57567: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => tN,
-      f: () => ON
+  57198: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => us,
+      f: () => ns
     });
-    const tN = "Sends one question to the AI",
-      ON = {
-        title: tN,
+    const us = "Sends one question to the AI",
+      ns = {
+        title: us,
         "data-asks-ai": !0
       }
   },
-  57470: (NN, nN, eN) => {
-    eN.d(nN, {
-      b: () => tN
+  57107: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => us
     });
-    const tN = String.raw`
+    const us = String.raw`
 	/** The ID of the player running the code.
 	 *
 	 * Lobby code usually has nobody running it, so this is null.
@@ -4330,21 +4330,21 @@ type OtherEntitySettings = {
 		nameColour: "default" | "yellow" | "lime" | "green" | "aqua" | "cyan" | "blue" | "purple" | "pink" | "red" | "orange"
 	}`
   },
-  57548: NN => {
-    function nN(NN) {
-      var nN = new Error("Cannot find module '" + NN + "'");
-      throw nN.code = "MODULE_NOT_FOUND", nN
+  57186: ss => {
+    function ws(ss) {
+      var ws = new Error("Cannot find module '" + ss + "'");
+      throw ws.code = "MODULE_NOT_FOUND", ws
     }
-    nN.keys = () => [], nN.resolve = nN, nN.id = 57548, NN.exports = nN
+    ws.keys = () => [], ws.resolve = ws, ws.id = 57186, ss.exports = ws
   },
-  57496: () => {},
-  57534: () => {},
-  57522: () => {},
-  57557: () => {},
-  57529: () => {},
-  57525: () => {},
-  57516: () => {},
-  57541: () => {}
+  57129: () => {},
+  57172: () => {},
+  57156: () => {},
+  57191: () => {},
+  57167: () => {},
+  57159: () => {},
+  57153: () => {},
+  57180: () => {}
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

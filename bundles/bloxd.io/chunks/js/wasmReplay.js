@@ -1,376 +1,376 @@
 export const id = 87;
 export const ids = [87];
 export const modules = {
-  68560: (NN, nN, eN) => {
-    NN.exports = eN.p + "static/media/bloxd_wasm_replay_bg.ee0024a246527a4008ef.wasm"
+  68259: (ss, ws, Gs) => {
+    ss.exports = Gs.p + "static/media/bloxd_wasm_replay_bg.f0d6ec5c72610d3b3372.wasm"
   },
-  9102: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => uN
+  8883: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => Es
     });
-    var tN = eN(3145),
-      ON = eN(7037),
-      VN = eN(7024);
+    var us = Gs(3021),
+      ns = Gs(6909),
+      cs = Gs(6900);
 
-    function uN(NN, nN) {
-      const eN = Object.prototype.hasOwnProperty.call(ON.b, NN) ? ON.b[NN]() : void 0;
-      if (void 0 !== eN) return {
-        sha256: eN,
+    function Es(ss, ws) {
+      const Gs = Object.prototype.hasOwnProperty.call(ns.b, ss) ? ns.b[ss]() : void 0;
+      if (void 0 !== Gs) return {
+        sha256: Gs,
         onMismatch: () => {
-          (0, VN.z)(NN, nN)
+          (0, cs.I)(ss, ws)
         },
         onReloaded: () => {
-          (0, VN.z)(NN, "reload")
+          (0, cs.I)(ss, "reload")
         }
       };
-      throw new tN.k(`${NN} has no release digest, so this build refuses it`)
+      throw new us.f(`${ss} has no release digest, so this build refuses it`)
     }
   },
-  68557: (NN, nN, eN) => {
-    eN.r(nN), eN.d(nN, {
-      BloxdReplayWasmError: () => MN,
-      loadReplayModule: () => UN,
-      markReplayTrapped: () => xN,
-      replayMemoryBytes: () => lN,
-      unloadReplayModule: () => QN
+  68250: (ss, ws, Gs) => {
+    Gs.r(ws), Gs.d(ws, {
+      BloxdReplayWasmError: () => hs,
+      loadReplayModule: () => ps,
+      markReplayTrapped: () => as,
+      replayMemoryBytes: () => Ys,
+      unloadReplayModule: () => vs
     });
-    var tN = {};
-    eN.r(tN), eN.d(tN, {
-      HFN: () => ON,
-      XfN: () => oN,
-      MH: () => VN,
-      default: () => cN,
-      initSync: () => sN,
-      OF: () => uN,
-      NHN: () => KN,
-      FFN: () => HN
+    var us = {};
+    Gs.r(us), Gs.d(us, {
+      Ljs: () => ns,
+      Jos: () => Bs,
+      HE: () => cs,
+      default: () => es,
+      initSync: () => Is,
+      Do: () => Es,
+      yKs: () => Ks,
+      pjs: () => bs
     });
-    class ON {
+    class ns {
       __destroy_into_raw() {
-        const NN = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, fN.unregister(this), NN
+        const ss = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, Zs.unregister(this), ss
       }
       free() {
-        const NN = this.__destroy_into_raw();
-        ZN.LnFT(NN, 0)
+        const ss = this.__destroy_into_raw();
+        Fs.a7BB(ss, 0)
       }
-      rFN(NN, nN, eN, tN, ON, VN) {
-        ZN.WJhM(this.__wbg_ptr, NN, nN, eN, tN, ON, VN)
+      Yjs(ss, ws, Gs, us, ns, cs) {
+        Fs.uT7r(this.__wbg_ptr, ss, ws, Gs, us, ns, cs)
       }
       close() {
-        ZN.qkl8(this.__wbg_ptr)
+        Fs.g1fa(this.__wbg_ptr)
       }
-      crop(NN, nN) {
-        ZN.uYpH(this.__wbg_ptr, NN, nN)
+      crop(ss, ws) {
+        Fs.pFvi(this.__wbg_ptr, ss, ws)
       }
-      BFN(NN, nN) {
-        ZN.ovWM(this.__wbg_ptr, NN, nN)
+      Njs(ss, ws) {
+        Fs.GR8Z(this.__wbg_ptr, ss, ws)
       }
-      TFN() {
-        return ZN.CcOi(this.__wbg_ptr) >>> 0
+      Ajs() {
+        return Fs.YHzl(this.__wbg_ptr) >>> 0
       }
-      jFN() {
-        return ZN.Ucb0(this.__wbg_ptr) >>> 0
+      Xjs() {
+        return Fs.DVOx(this.__wbg_ptr) >>> 0
       }
-      hFN() {
-        return ZN.WSyR(this.__wbg_ptr) >>> 0
+      djs() {
+        return Fs.tYmz(this.__wbg_ptr) >>> 0
       }
-      RFN() {
-        return ZN.t2Ku(this.__wbg_ptr) >>> 0
+      ijs() {
+        return Fs.zeFx(this.__wbg_ptr) >>> 0
       }
-      LFN(NN, nN) {
-        ZN.JDi8(this.__wbg_ptr, NN, nN)
+      fjs(ss, ws) {
+        Fs.if4j(this.__wbg_ptr, ss, ws)
       }
       constructor() {
-        const NN = ZN.sgFv();
-        return this.__wbg_ptr = NN, fN.register(this, this.__wbg_ptr, this), this
+        const ss = Fs.MY7h();
+        return this.__wbg_ptr = ss, Zs.register(this, this.__wbg_ptr, this), this
       }
       open() {
-        ZN.ZPht(this.__wbg_ptr)
+        Fs.qDYS(this.__wbg_ptr)
       }
-      OFN() {
-        return ZN.dIro(this.__wbg_ptr) >>> 0
+      Sjs() {
+        return Fs.ejf9(this.__wbg_ptr) >>> 0
       }
       pause() {
-        ZN.eU3K(this.__wbg_ptr)
+        Fs.BVJz(this.__wbg_ptr)
       }
       play() {
-        ZN.oE0r(this.__wbg_ptr)
+        Fs.mnzW(this.__wbg_ptr)
       }
       save() {
-        return ZN.rZdr(this.__wbg_ptr) >>> 0
+        return Fs.r2nn(this.__wbg_ptr) >>> 0
       }
-      XFN() {
-        ZN.ZNgX(this.__wbg_ptr)
+      sbs() {
+        Fs.SXMk(this.__wbg_ptr)
       }
-      seek(NN, nN) {
-        ZN.CaSl(this.__wbg_ptr, NN, nN)
+      seek(ss, ws) {
+        Fs.QAYH(this.__wbg_ptr, ss, ws)
       }
-      gFN(NN) {
-        ZN.rxI8(this.__wbg_ptr, NN)
+      Gbs(ss) {
+        Fs.h76y(this.__wbg_ptr, ss)
       }
-      dFN(NN, nN) {
-        const eN = function(NN, nN) {
-            const eN = nN(8 * NN.length, 8) >>> 0;
+      ajs(ss, ws) {
+        const Gs = function(ss, ws) {
+            const Gs = ws(8 * ss.length, 8) >>> 0;
             return function() {
-              null !== dN && 0 !== dN.byteLength || (dN = new Float64Array(ZN.memory.buffer));
-              return dN
-            }().set(NN, eN / 8), bN = NN.length, eN
-          }(nN, ZN.IssQ),
-          tN = bN;
-        ZN.DMlX(this.__wbg_ptr, NN, eN, tN)
+              null !== Ps && 0 !== Ps.byteLength || (Ps = new Float64Array(Fs.memory.buffer));
+              return Ps
+            }().set(ss, Gs / 8), zs = ss.length, Gs
+          }(ws, Fs.qG8C),
+          us = zs;
+        Fs.SSeC(this.__wbg_ptr, ss, Gs, us)
       }
-      fFN(NN, nN) {
-        ZN.Iipn(this.__wbg_ptr, NN, nN)
+      vjs(ss, ws) {
+        Fs.a1yj(this.__wbg_ptr, ss, ws)
       }
-      YFN(NN) {
-        ZN.uldz(this.__wbg_ptr, NN)
+      wbs(ss) {
+        Fs.QRo6(this.__wbg_ptr, ss)
       }
-      stage(NN) {
-        return ZN.MpQ0(this.__wbg_ptr, NN) >>> 0
+      stage(ss) {
+        return Fs.lnRP(this.__wbg_ptr, ss) >>> 0
       }
-      step(NN, nN) {
-        return ZN.yqPk(this.__wbg_ptr, NN, nN) >>> 0
+      step(ss, ws) {
+        return Fs.jyHJ(this.__wbg_ptr, ss, ws) >>> 0
       }
     }
 
-    function VN(NN, nN) {
-      const eN = function(NN, nN, eN) {
-          if (void 0 === eN) {
-            const eN = JN.encode(NN),
-              tN = nN(eN.length, 1) >>> 0;
-            return jN().subarray(tN, tN + eN.length).set(eN), bN = eN.length, tN
+    function cs(ss, ws) {
+      const Gs = function(ss, ws, Gs) {
+          if (void 0 === Gs) {
+            const Gs = rs.encode(ss),
+              us = ws(Gs.length, 1) >>> 0;
+            return ks().subarray(us, us + Gs.length).set(Gs), zs = Gs.length, us
           }
-          let tN = NN.length,
-            ON = nN(tN, 1) >>> 0;
-          const VN = jN();
-          let uN = 0;
-          for (; uN < tN; uN++) {
-            const nN = NN.charCodeAt(uN);
-            if (nN > 127) break;
-            VN[ON + uN] = nN
+          let us = ss.length,
+            ns = ws(us, 1) >>> 0;
+          const cs = ks();
+          let Es = 0;
+          for (; Es < us; Es++) {
+            const ws = ss.charCodeAt(Es);
+            if (ws > 127) break;
+            cs[ns + Es] = ws
           }
-          if (uN !== tN) {
-            0 !== uN && (NN = NN.slice(uN)), ON = eN(ON, tN, tN = uN + 3 * NN.length, 1) >>> 0;
-            const nN = jN().subarray(ON + uN, ON + tN);
-            uN += JN.encodeInto(NN, nN).written, ON = eN(ON, tN, uN, 1) >>> 0
+          if (Es !== us) {
+            0 !== Es && (ss = ss.slice(Es)), ns = Gs(ns, us, us = Es + 3 * ss.length, 1) >>> 0;
+            const ws = ks().subarray(ns + Es, ns + us);
+            Es += rs.encodeInto(ss, ws).written, ns = Gs(ns, us, Es, 1) >>> 0
           }
-          return bN = uN, ON
-        }(NN, ZN.IssQ, ZN.CN6C),
-        tN = bN,
-        ON = ZN.UdrK(eN, tN, nN);
-      if (ON[1]) throw RN(ON[0])
+          return zs = Es, ns
+        }(ss, Fs.qG8C, Fs.NIjR),
+        us = zs,
+        ns = Fs.C0lG(Gs, us, ws);
+      if (ns[1]) throw ls(ns[0])
     }
 
-    function uN() {
-      ZN.TV5x()
+    function Es() {
+      Fs.SC3I()
     }
 
-    function KN() {
-      return ZN.WI9G() >>> 0
+    function Ks() {
+      return Fs.VXWP() >>> 0
     }
 
-    function HN() {
-      return RN(ZN.MKbM())
+    function bs() {
+      return ls(Fs.RG1Y())
     }
 
-    function FN() {
+    function os() {
       return {
         __proto__: null,
-        TPYL: {
+        wolD: {
           __proto__: null,
-          AsQO: function(NN, nN) {
-            return rN(Error(LN(NN, nN)))
+          Ac7T: function(ss, ws) {
+            return Us(Error(xs(ss, ws)))
           },
-          OClf: function() {
-            return rN(ZN.memory)
+          M0ct: function() {
+            return Us(Fs.memory)
           },
-          Pts9: function(NN, nN) {
-            throw new Error(LN(NN, nN))
+          VumM: function(ss, ws) {
+            throw new Error(xs(ss, ws))
           },
-          QcLm: function(NN, nN) {
-            console.error(LN(NN, nN))
+          c4SC: function(ss, ws) {
+            console.error(xs(ss, ws))
           },
-          BulB: function() {
+          MwDl: function() {
             return performance.now()
           }
         }
       }
     }
-    Symbol.dispose && (ON.prototype[Symbol.dispose] = ON.prototype.free);
-    const fN = "undefined" === typeof FinalizationRegistry ? {
+    Symbol.dispose && (ns.prototype[Symbol.dispose] = ns.prototype.free);
+    const Zs = "undefined" === typeof FinalizationRegistry ? {
       register: () => {},
       unregister: () => {}
-    } : new FinalizationRegistry((NN => ZN?.__wbg_replaymodule_free(NN, 1)));
+    } : new FinalizationRegistry((ss => Fs?.__wbg_replaymodule_free(ss, 1)));
 
-    function rN(NN) {
-      hN === TN.length && TN.push(TN.length + 1);
-      const nN = hN;
-      return hN = TN[nN], TN[nN] = NN, nN
+    function Us(ss) {
+      Ms === Qs.length && Qs.push(Qs.length + 1);
+      const ws = Ms;
+      return Ms = Qs[ws], Qs[ws] = ss, ws
     }
-    let dN = null;
+    let Ps = null;
 
-    function LN(NN, nN) {
-      return function(NN, nN) {
-        gN += nN, gN >= YN && (XN = new TextDecoder("utf-8", {
+    function xs(ss, ws) {
+      return function(ss, ws) {
+        gs += ws, gs >= ms && (Cs = new TextDecoder("utf-8", {
           ignoreBOM: !0,
           fatal: !0
-        }), XN.decode(), gN = nN);
-        return XN.decode(jN().subarray(NN, NN + nN))
-      }(NN >>> 0, nN)
+        }), Cs.decode(), gs = ws);
+        return Cs.decode(ks().subarray(ss, ss + ws))
+      }(ss >>> 0, ws)
     }
-    let BN = null;
+    let qs = null;
 
-    function jN() {
-      return null !== BN && 0 !== BN.byteLength || (BN = new Uint8Array(ZN.memory.buffer)), BN
+    function ks() {
+      return null !== qs && 0 !== qs.byteLength || (qs = new Uint8Array(Fs.memory.buffer)), qs
     }
-    let TN = new Array(1024).fill(void 0);
-    TN.push(void 0, null, !0, !1);
-    let hN = TN.length;
+    let Qs = new Array(1024).fill(void 0);
+    Qs.push(void 0, null, !0, !1);
+    let Ms = Qs.length;
 
-    function RN(NN) {
-      const nN = function(NN) {
-        return TN[NN]
-      }(NN);
-      return function(NN) {
-        NN < 1028 || (TN[NN] = hN, hN = NN)
-      }(NN), nN
+    function ls(ss) {
+      const ws = function(ss) {
+        return Qs[ss]
+      }(ss);
+      return function(ss) {
+        ss < 1028 || (Qs[ss] = Ms, Ms = ss)
+      }(ss), ws
     }
-    let XN = new TextDecoder("utf-8", {
+    let Cs = new TextDecoder("utf-8", {
       ignoreBOM: !0,
       fatal: !0
     });
-    XN.decode();
-    const YN = 2146435072;
-    let gN = 0;
-    const JN = new TextEncoder;
-    "encodeInto" in JN || (JN.encodeInto = function(NN, nN) {
-      const eN = JN.encode(NN);
-      return nN.set(eN), {
-        read: NN.length,
-        written: eN.length
+    Cs.decode();
+    const ms = 2146435072;
+    let gs = 0;
+    const rs = new TextEncoder;
+    "encodeInto" in rs || (rs.encodeInto = function(ss, ws) {
+      const Gs = rs.encode(ss);
+      return ws.set(Gs), {
+        read: ss.length,
+        written: Gs.length
       }
     });
-    let iN, wN, ZN, bN = 0;
+    let Ds, ys, Fs, zs = 0;
 
-    function GN(NN, nN) {
-      return wN = NN, ZN = NN.exports, iN = nN, dN = null, BN = null, ZN.Ofi3(), ZN
+    function Os(ss, ws) {
+      return ys = ss, Fs = ss.exports, Ds = ws, Ps = null, qs = null, Fs.GaTI(), Fs
     }
 
-    function sN(NN) {
-      if (void 0 !== ZN) return ZN;
-      void 0 !== NN && (Object.getPrototypeOf(NN) === Object.prototype ? ({
-        module: NN
-      } = NN) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
-      const nN = FN();
-      NN instanceof WebAssembly.Module || (NN = new WebAssembly.Module(NN));
-      return GN(new WebAssembly.Instance(NN, nN), NN)
+    function Is(ss) {
+      if (void 0 !== Fs) return Fs;
+      void 0 !== ss && (Object.getPrototypeOf(ss) === Object.prototype ? ({
+        module: ss
+      } = ss) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
+      const ws = os();
+      ss instanceof WebAssembly.Module || (ss = new WebAssembly.Module(ss));
+      return Os(new WebAssembly.Instance(ss, ws), ss)
     }
-    async function cN(NN) {
-      if (void 0 !== ZN) return ZN;
-      void 0 !== NN && (Object.getPrototypeOf(NN) === Object.prototype ? ({
-        module_or_path: NN
-      } = NN) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
-      const nN = FN();
-      ("string" === typeof NN || "function" === typeof Request && NN instanceof Request || "function" === typeof URL && NN instanceof URL) && (NN = fetch(NN));
+    async function es(ss) {
+      if (void 0 !== Fs) return Fs;
+      void 0 !== ss && (Object.getPrototypeOf(ss) === Object.prototype ? ({
+        module_or_path: ss
+      } = ss) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
+      const ws = os();
+      ("string" === typeof ss || "function" === typeof Request && ss instanceof Request || "function" === typeof URL && ss instanceof URL) && (ss = fetch(ss));
       const {
-        instance: eN,
-        module: tN
-      } = await async function(NN, nN) {
-        if ("function" === typeof Response && NN instanceof Response) {
-          if (!NN.ok) throw new Error(`failed to fetch Wasm: ${NN.status} ${NN.statusText} fetching '${NN.url}'`);
+        instance: Gs,
+        module: us
+      } = await async function(ss, ws) {
+        if ("function" === typeof Response && ss instanceof Response) {
+          if (!ss.ok) throw new Error(`failed to fetch Wasm: ${ss.status} ${ss.statusText} fetching '${ss.url}'`);
           if ("function" === typeof WebAssembly.instantiateStreaming) try {
-            return await WebAssembly.instantiateStreaming(NN, nN)
-          } catch (eN) {
-            if (! function(NN) {
-                switch (NN) {
+            return await WebAssembly.instantiateStreaming(ss, ws)
+          } catch (Gs) {
+            if (! function(ss) {
+                switch (ss) {
                   case "basic":
                   case "cors":
                   case "default":
                     return !0
                 }
                 return !1
-              }(NN.type) || "application/wasm" === NN.headers.get("Content-Type")) throw eN;
-            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", eN)
+              }(ss.type) || "application/wasm" === ss.headers.get("Content-Type")) throw Gs;
+            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", Gs)
           }
-          const tN = await NN.arrayBuffer();
-          return await WebAssembly.instantiate(tN, nN)
+          const us = await ss.arrayBuffer();
+          return await WebAssembly.instantiate(us, ws)
         } {
-          const eN = await WebAssembly.instantiate(NN, nN);
-          return eN instanceof WebAssembly.Instance ? {
-            instance: eN,
-            module: NN
-          } : eN
+          const Gs = await WebAssembly.instantiate(ss, ws);
+          return Gs instanceof WebAssembly.Instance ? {
+            instance: Gs,
+            module: ss
+          } : Gs
         }
-      }(await NN, nN);
-      return GN(eN, tN)
+      }(await ss, ws);
+      return Os(Gs, us)
     }
 
-    function oN() {
-      ZN = void 0, wN = void 0, dN = null, BN = null, TN = new Array(1024).fill(void 0), TN.push(void 0, null, !0, !1), hN = TN.length
+    function Bs() {
+      Fs = void 0, ys = void 0, Ps = null, qs = null, Qs = new Array(1024).fill(void 0), Qs.push(void 0, null, !0, !1), Ms = Qs.length
     }
-    var yN = eN(3145),
-      CN = eN(9102);
-    class MN extends Error {
+    var Hs = Gs(3021),
+      Ts = Gs(8883);
+    class hs extends Error {
       stage;
-      constructor(NN, nN) {
-        super((0, yN.H)(NN, nN), {
-          cause: nN
-        }), this.name = "BloxdReplayWasmError", this.stage = NN
+      constructor(ss, ws) {
+        super((0, Hs.v)(ss, ws), {
+          cause: ws
+        }), this.name = "BloxdReplayWasmError", this.stage = ss
       }
     }
-    let DN = null,
-      pN = null,
-      vN = Promise.resolve(),
-      IN = 0,
-      SN = null,
-      kN = null;
+    let Ss = null,
+      ts = null,
+      Rs = Promise.resolve(),
+      Ws = 0,
+      Vs = null,
+      Ls = null;
 
-    function UN() {
-      if (kN) return Promise.reject(kN);
-      if (pN) return pN;
-      const NN = IN,
-        nN = vN,
-        ON = (async () => {
-          let ON;
-          await nN, DN ??= (0, yN.J)(new eN.U(eN(68560)), (0, CN.c)("bloxd_wasm_replay", "optional"));
+    function ps() {
+      if (Ls) return Promise.reject(Ls);
+      if (ts) return ts;
+      const ss = Ws,
+        ws = Rs,
+        ns = (async () => {
+          let ns;
+          await ws, Ss ??= (0, Hs.z)(new Gs.U(Gs(68259)), (0, Ts.e)("bloxd_wasm_replay", "optional"));
           try {
-            ON = await DN
-          } catch (VN) {
-            throw DN = null, new MN((0, yN.O)(VN), VN)
+            ns = await Ss
+          } catch (cs) {
+            throw Ss = null, new hs((0, Hs.H)(cs), cs)
           }
-          if (NN !== IN) throw new MN("instantiate", new Error("unloaded while loading"));
+          if (ss !== Ws) throw new hs("instantiate", new Error("unloaded while loading"));
           try {
-            await cN({
-              module_or_path: ON
+            await es({
+              module_or_path: ns
             })
-          } catch (VN) {
-            throw oN(), new MN("instantiate", VN)
+          } catch (cs) {
+            throw Bs(), new hs("instantiate", cs)
           }
-          if (NN !== IN) throw oN(), new MN("instantiate", new Error("unloaded while loading"));
-          return SN = HN(), tN
+          if (ss !== Ws) throw Bs(), new hs("instantiate", new Error("unloaded while loading"));
+          return Vs = bs(), us
         })();
-      return pN = ON, vN = ON.catch((() => {})), ON.catch((() => {
-        pN === ON && (pN = null)
-      })), ON
+      return ts = ns, Rs = ns.catch((() => {})), ns.catch((() => {
+        ts === ns && (ts = null)
+      })), ns
     }
 
-    function QN() {
-      kN || aN()
+    function vs() {
+      Ls || fs()
     }
 
-    function lN() {
-      return SN?.buffer.byteLength ?? 0
+    function Ys() {
+      return Vs?.buffer.byteLength ?? 0
     }
 
-    function xN(NN) {
-      return kN || (kN = new MN("call", NN), aN()), kN
+    function as(ss) {
+      return Ls || (Ls = new hs("call", ss), fs()), Ls
     }
 
-    function aN() {
-      IN++, oN(), pN = null, SN = null
+    function fs() {
+      Ws++, Bs(), ts = null, Vs = null
     }
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

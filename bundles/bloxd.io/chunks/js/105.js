@@ -1,22 +1,22 @@
 export const id = 105;
 export const ids = [105];
 export const modules = {
-  39868: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => KN
+  39726: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => Ks
     });
-    var tN = eN(423);
+    var us = Gs(394);
 
-    function ON(NN) {
-      const nN = /(\d*\.?\d+)px/.exec(NN);
-      return nN ? Number(nN[1]) : null
+    function ns(ss) {
+      const ws = /(\d*\.?\d+)px/.exec(ss);
+      return ws ? Number(ws[1]) : null
     }
 
-    function VN(NN) {
-      return NN.split(/[\s,]+/).pop()
+    function cs(ss) {
+      return ss.split(/[\s,]+/).pop()
     }
-    let uN = !1;
-    const KN = {
+    let Es = !1;
+    const Ks = {
       debug: !1,
       align: "center",
       vAlign: "middle",
@@ -27,344 +27,344 @@ export const modules = {
       font: "Arial",
       lineHeight: null,
       justify: !1,
-      drawText: function(NN, nN, tN, KN, HN, FN) {
-        if (HN <= 0 || FN <= 0 || this.fontSize <= 0) return {
+      drawText: function(ss, ws, us, Ks, bs, os) {
+        if (bs <= 0 || os <= 0 || this.fontSize <= 0) return {
           height: 0
         };
         const {
-          fontStyle: fN,
-          fontVariant: rN,
-          fontWeight: dN,
-          fontSize: LN,
-          font: BN
-        } = this, jN = [fN, rN, dN, `${LN}px`, BN].filter(Boolean).join(" "), TN = [
-          [dN, `${LN}px`, VN(BN)].filter(Boolean).join(" "), `${LN}px sans-serif`
-        ], hN = NN.font, RN = function(NN, nN, eN) {
-          for (const tN of nN) {
-            NN.font = tN;
-            const nN = ON(NN.font),
-              uN = VN(tN);
-            if (null !== nN && Math.abs(nN - eN) <= .5 && NN.font.toLowerCase().includes(uN.toLowerCase())) return tN
+          fontStyle: Zs,
+          fontVariant: Us,
+          fontWeight: Ps,
+          fontSize: xs,
+          font: qs
+        } = this, ks = [Zs, Us, Ps, `${xs}px`, qs].filter(Boolean).join(" "), Qs = [
+          [Ps, `${xs}px`, cs(qs)].filter(Boolean).join(" "), `${xs}px sans-serif`
+        ], Ms = ss.font, ls = function(ss, ws, Gs) {
+          for (const us of ws) {
+            ss.font = us;
+            const ws = ns(ss.font),
+              Es = cs(us);
+            if (null !== ws && Math.abs(ws - Gs) <= .5 && ss.font.toLowerCase().includes(Es.toLowerCase())) return us
           }
           return null
-        }(NN, [jN, ...TN], LN);
-        RN !== jN && function(NN, nN, tN) {
-          uN || (uN = !0, Promise.resolve().then((() => eN(1546))).then((eN => {
+        }(ss, [ks, ...Qs], xs);
+        ls !== ks && function(ss, ws, us) {
+          Es || (Es = !0, Promise.resolve().then((() => Gs(1510))).then((Gs => {
             let {
-              Qj: ON
-            } = eN;
-            ON(new Error("A canvas didn't take canvasTxt's font"), {
-              font: NN,
-              jr: nN,
-              drawnWith: null !== tN && void 0 !== tN ? tN : "the kept font, scaled"
+              Yx: ns
+            } = Gs;
+            ns(new Error("A canvas didn't take canvasTxt's font"), {
+              font: ss,
+              Uo: ws,
+              drawnWith: null !== us && void 0 !== us ? us : "the kept font, scaled"
             })
           })).catch((() => {})))
-        }(jN, hN, RN);
-        const XN = ON(NN.font);
-        if (null === RN && null !== XN && XN > 0) {
-          const eN = LN / XN;
-          NN.save();
+        }(ks, Ms, ls);
+        const Cs = ns(ss.font);
+        if (null === ls && null !== Cs && Cs > 0) {
+          const Gs = xs / Cs;
+          ss.save();
           try {
-            return NN.scale(eN, eN), {
-              height: this.drawLines(NN, nN, tN / eN, KN / eN, HN / eN, FN / eN, XN).height * eN
+            return ss.scale(Gs, Gs), {
+              height: this.drawLines(ss, ws, us / Gs, Ks / Gs, bs / Gs, os / Gs, Cs).height * Gs
             }
           } finally {
-            NN.restore()
+            ss.restore()
           }
         }
-        return this.drawLines(NN, nN, tN, KN, HN, FN, LN)
+        return this.drawLines(ss, ws, us, Ks, bs, os, xs)
       },
-      drawLines: function(NN, nN, eN, ON, VN, uN, KN) {
-        const HN = eN + VN,
-          FN = ON + uN;
-        let fN, rN = ON + uN / 2 + KN / 2;
-        "right" === this.align ? (fN = HN, NN.textAlign = "right") : "left" === this.align ? (fN = eN, NN.textAlign = "left") : (fN = eN + VN / 2, NN.textAlign = "center");
-        for (const tN of nN) {
-          NN.measureText(tN).width >= VN && (nN = nN.replace(tN, ""))
+      drawLines: function(ss, ws, Gs, ns, cs, Es, Ks) {
+        const bs = Gs + cs,
+          os = ns + Es;
+        let Zs, Us = ns + Es / 2 + Ks / 2;
+        "right" === this.align ? (Zs = bs, ss.textAlign = "right") : "left" === this.align ? (Zs = Gs, ss.textAlign = "left") : (Zs = Gs + cs / 2, ss.textAlign = "center");
+        for (const us of ws) {
+          ss.measureText(us).width >= cs && (ws = ws.replace(us, ""))
         }
-        nN = (0, tN.J)(nN);
-        const dN = [],
-          LN = nN.split("\n"),
-          BN = this.justify ? NN.measureText("\u200a").width : 0;
-        LN.forEach((nN => {
-          let eN = NN.measureText(nN).width;
-          if (eN <= VN) dN.push(nN);
+        ws = (0, us.M)(ws);
+        const Ps = [],
+          xs = ws.split("\n"),
+          qs = this.justify ? ss.measureText("\u200a").width : 0;
+        xs.forEach((ws => {
+          let Gs = ss.measureText(ws).width;
+          if (Gs <= cs) Ps.push(ws);
           else {
-            let tN = nN;
-            const ON = VN;
-            let uN, KN, HN;
-            for (eN = NN.measureText(tN).width; eN > ON;) {
-              for (uN = 0, KN = 0, HN = ""; KN < ON;) uN++, HN = tN.substr(0, uN), KN = NN.measureText(HN).width;
-              uN--, HN = HN.substr(0, uN);
-              const nN = uN;
-              if (" " !== tN.substr(uN, 1)) {
+            let us = ws;
+            const ns = cs;
+            let Es, Ks, bs;
+            for (Gs = ss.measureText(us).width; Gs > ns;) {
+              for (Es = 0, Ks = 0, bs = ""; Ks < ns;) Es++, bs = us.substr(0, Es), Ks = ss.measureText(bs).width;
+              Es--, bs = bs.substr(0, Es);
+              const ws = Es;
+              if (" " !== us.substr(Es, 1)) {
                 for (;
-                  " " !== tN.substr(uN, 1) && 0 !== uN;) uN--;
-                0 === uN && (uN = nN), HN = tN.substr(0, uN)
+                  " " !== us.substr(Es, 1) && 0 !== Es;) Es--;
+                0 === Es && (Es = ws), bs = us.substr(0, Es)
               }
-              HN = this.justify ? this.justifyLine(NN, HN, BN, "\u200a", VN) : HN, tN = tN.substr(uN), eN = NN.measureText(tN).width, dN.push(HN)
+              bs = this.justify ? this.justifyLine(ss, bs, qs, "\u200a", cs) : bs, us = us.substr(Es), Gs = ss.measureText(us).width, Ps.push(bs)
             }
-            eN > 0 && dN.push(tN)
+            Gs > 0 && Ps.push(us)
           }
         }));
-        const jN = this.lineHeight ? this.lineHeight : this.getTextHeight(NN, nN),
-          TN = jN * (dN.length - 1),
-          hN = TN / 2;
-        let RN = ON;
-        "top" === this.vAlign ? rN = ON + KN : "bottom" === this.vAlign ? (rN = FN - TN, RN = FN) : (RN = ON + uN / 2, rN -= hN), dN.forEach((nN => {
-          nN = nN.trim(), NN.fillText(nN, fN, rN), rN += jN
-        })), this.debug && (NN.lineWidth = 3, NN.strokeStyle = "#00909e", NN.strokeRect(eN, ON, VN, uN), NN.lineWidth = 2, NN.strokeStyle = "#f6d743", NN.beginPath(), NN.moveTo(fN, ON), NN.lineTo(fN, FN), NN.stroke(), NN.strokeStyle = "#ff6363", NN.beginPath(), NN.moveTo(eN, RN), NN.lineTo(HN, RN), NN.stroke());
+        const ks = this.lineHeight ? this.lineHeight : this.getTextHeight(ss, ws),
+          Qs = ks * (Ps.length - 1),
+          Ms = Qs / 2;
+        let ls = ns;
+        "top" === this.vAlign ? Us = ns + Ks : "bottom" === this.vAlign ? (Us = os - Qs, ls = os) : (ls = ns + Es / 2, Us -= Ms), Ps.forEach((ws => {
+          ws = ws.trim(), ss.fillText(ws, Zs, Us), Us += ks
+        })), this.debug && (ss.lineWidth = 3, ss.strokeStyle = "#00909e", ss.strokeRect(Gs, ns, cs, Es), ss.lineWidth = 2, ss.strokeStyle = "#f6d743", ss.beginPath(), ss.moveTo(Zs, ns), ss.lineTo(Zs, os), ss.stroke(), ss.strokeStyle = "#ff6363", ss.beginPath(), ss.moveTo(Gs, ls), ss.lineTo(bs, ls), ss.stroke());
         return {
-          height: TN + jN
+          height: Qs + ks
         }
       },
-      getTextHeight: function(NN, nN) {
-        const eN = NN.textBaseline;
-        NN.textBaseline = "bottom";
+      getTextHeight: function(ss, ws) {
+        const Gs = ss.textBaseline;
+        ss.textBaseline = "bottom";
         const {
-          actualBoundingBoxAscent: tN
-        } = NN.measureText(nN);
-        return NN.textBaseline = eN, tN
+          actualBoundingBoxAscent: us
+        } = ss.measureText(ws);
+        return ss.textBaseline = Gs, us
       },
-      justifyLine: function(NN, nN, eN, tN, ON) {
-        const VN = nN.trim(),
-          uN = NN.measureText(VN).width,
-          KN = VN.split(/\s+/).length - 1,
-          HN = Math.floor((ON - uN) / eN);
-        if (KN <= 0 || HN <= 0) return VN;
-        const FN = Math.floor(HN / KN);
-        let fN = HN - KN * FN,
-          rN = [];
-        for (let dN = 0; dN < FN; dN++) rN.push(tN);
-        rN = rN.join("");
-        return VN.replace(/\s+/g, (NN => {
-          const nN = fN > 0 ? rN + tN : rN;
-          return fN--, NN + nN
+      justifyLine: function(ss, ws, Gs, us, ns) {
+        const cs = ws.trim(),
+          Es = ss.measureText(cs).width,
+          Ks = cs.split(/\s+/).length - 1,
+          bs = Math.floor((ns - Es) / Gs);
+        if (Ks <= 0 || bs <= 0) return cs;
+        const os = Math.floor(bs / Ks);
+        let Zs = bs - Ks * os,
+          Us = [];
+        for (let Ps = 0; Ps < os; Ps++) Us.push(us);
+        Us = Us.join("");
+        return cs.replace(/\s+/g, (ss => {
+          const ws = Zs > 0 ? Us + us : Us;
+          return Zs--, ss + ws
         }))
       }
     }
   },
-  7106: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => jN,
-      g: () => BN,
-      k: () => dN,
-      n: () => fN,
-      q: () => rN
+  6974: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => ks,
+      h: () => qs,
+      l: () => Ps,
+      n: () => Zs,
+      o: () => Us
     });
-    var tN = eN(3723),
-      ON = eN(448);
-    const VN = 1024,
-      uN = 1536,
-      KN = 2 * tN.k + 1,
-      HN = new Intl.NumberFormat("en", {
+    var us = Gs(3603),
+      ns = Gs(418);
+    const cs = 1024,
+      Es = 1536,
+      Ks = 2 * us.l + 1,
+      bs = new Intl.NumberFormat("en", {
         maximumSignificantDigits: 15
       }),
-      FN = 1.5;
+      os = 1.5;
 
-    function fN(NN, nN, eN) {
-      if ("string" !== typeof NN) return nN;
+    function Zs(ss, ws, Gs) {
+      if ("string" !== typeof ss) return ws;
       try {
-        const eN = JSON.parse(NN);
-        return eN && "object" === typeof eN ? eN : nN
-      } catch (tN) {
-        return void 0 !== eN && console.error(`Couldn't parse ${eN}`, tN), nN
+        const Gs = JSON.parse(ss);
+        return Gs && "object" === typeof Gs ? Gs : ws
+      } catch (us) {
+        return void 0 !== Gs && console.error(`Couldn't parse ${Gs}`, us), ws
       }
     }
 
-    function rN(NN) {
-      return fN(NN, null, "a leaderboard's rows")
+    function Us(ss) {
+      return Zs(ss, null, "a leaderboard's rows")
     }
 
-    function dN(NN, nN) {
-      var eN, tN;
-      return null !== nN && void 0 !== nN ? nN : {
-        status: null !== (eN = NN.status) && void 0 !== eN ? eN : "loading",
-        entries: null !== (tN = NN.entries) && void 0 !== tN ? tN : []
+    function Ps(ss, ws) {
+      var Gs, us;
+      return null !== ws && void 0 !== ws ? ws : {
+        status: null !== (Gs = ss.status) && void 0 !== Gs ? Gs : "loading",
+        entries: null !== (us = ss.entries) && void 0 !== us ? us : []
       }
     }
 
-    function LN(NN, nN) {
-      return "number" === typeof NN && Number.isFinite(NN) && NN > 0 ? NN : nN
+    function xs(ss, ws) {
+      return "number" === typeof ss && Number.isFinite(ss) && ss > 0 ? ss : ws
     }
 
-    function BN(NN, nN) {
-      const eN = LN(NN.size, 1);
-      let tN = LN(NN.width, LN(2.5 * eN, 2.5)),
-        ON = LN(NN.height, LN(3.75 * eN, 3.75));
-      Number.isFinite(VN * ON / tN) && Number.isFinite(uN * tN / ON) || (tN = 2.5, ON = 3.75);
-      const KN = ON / tN,
-        HN = Math.max(1, Math.min(VN, nN / KN));
+    function qs(ss, ws) {
+      const Gs = xs(ss.size, 1);
+      let us = xs(ss.width, xs(2.5 * Gs, 2.5)),
+        ns = xs(ss.height, xs(3.75 * Gs, 3.75));
+      Number.isFinite(cs * ns / us) && Number.isFinite(Es * us / ns) || (us = 2.5, ns = 3.75);
+      const Ks = ns / us,
+        bs = Math.max(1, Math.min(cs, ws / Ks));
       return {
-        width: tN,
-        height: ON,
-        layoutWidth: Math.max(VN, uN / KN),
-        layoutHeight: Math.max(uN, VN * KN),
-        pixelWidth: Math.round(HN),
-        pixelHeight: Math.round(Math.max(1, Math.min(nN, HN * KN)))
+        width: us,
+        height: ns,
+        layoutWidth: Math.max(cs, Es / Ks),
+        layoutHeight: Math.max(Es, cs * Ks),
+        pixelWidth: Math.round(bs),
+        pixelHeight: Math.round(Math.max(1, Math.min(ws, bs * Ks)))
       }
     }
 
-    function jN(NN, nN, eN, uN, fN, rN) {
-      NN.setTransform(1, 0, 0, 1, 0, 0), NN.fillStyle = ON.S.defaultNameTagBackground, NN.fillRect(0, 0, nN, eN), NN.scale(nN / uN.layoutWidth, eN / uN.layoutHeight), NN.translate((uN.layoutWidth - VN) / 2, 0),
-        function(NN, nN, eN, VN) {
-          var uN, fN, rN, dN;
+    function ks(ss, ws, Gs, Es, Zs, Us) {
+      ss.setTransform(1, 0, 0, 1, 0, 0), ss.fillStyle = ns.L.defaultNameTagBackground, ss.fillRect(0, 0, ws, Gs), ss.scale(ws / Es.layoutWidth, Gs / Es.layoutHeight), ss.translate((Es.layoutWidth - cs) / 2, 0),
+        function(ss, ws, Gs, cs) {
+          var Es, Zs, Us, Ps;
           const {
-            top: LN,
-            around: BN,
-            showPlayerText: jN,
-            localPlayerDbId: RN
-          } = eN, {
-            whiteUiText: XN,
-            grayUiText: YN,
-            yellowUiText: gN
-          } = ON.S;
-          NN.textBaseline = "middle";
-          const JN = function(nN, eN, tN, ON, VN, uN) {
-              let KN = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
-              NN.font = `bold ${ON}px 'Jetbrains Mono', monospace`, NN.fillStyle = VN, NN.textAlign = KN;
-              let HN = nN.replace(/[\r\n\t]/g, " ");
-              if (NN.measureText(HN).width > uN) {
-                for (; HN.length > 0 && NN.measureText(`${HN}\u2026`).width > uN;) HN = HN.slice(0, -1);
-                HN += "\u2026"
+            top: xs,
+            around: qs,
+            showPlayerText: ks,
+            localPlayerDbId: ls
+          } = Gs, {
+            whiteUiText: Cs,
+            grayUiText: ms,
+            yellowUiText: gs
+          } = ns.L;
+          ss.textBaseline = "middle";
+          const rs = function(ws, Gs, us, ns, cs, Es) {
+              let Ks = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
+              ss.font = `bold ${ns}px 'Jetbrains Mono', monospace`, ss.fillStyle = cs, ss.textAlign = Ks;
+              let bs = ws.replace(/[\r\n\t]/g, " ");
+              if (ss.measureText(bs).width > Es) {
+                for (; bs.length > 0 && ss.measureText(`${bs}\u2026`).width > Es;) bs = bs.slice(0, -1);
+                bs += "\u2026"
               }
-              NN.fillText(HN, eN, tN)
+              ss.fillText(bs, Gs, us)
             },
-            iN = nN => {
-              NN.fillStyle = XN, NN.globalAlpha = .15, NN.fillRect(24, nN, 976, 2), NN.globalAlpha = 1
+            Ds = ws => {
+              ss.fillStyle = Cs, ss.globalAlpha = .15, ss.fillRect(24, ws, 976, 2), ss.globalAlpha = 1
             },
-            wN = null === RN ? null : (0, ON.Tc)(RN),
-            ZN = NN => null !== wN && NN.playerHash === wN,
-            bN = TN(LN.entries, tN.l),
-            GN = "ready" === LN.status && bN.length > 0,
-            sN = null === BN ? [] : TN(BN.entries, KN),
-            cN = bN.some(ZN),
-            oN = null === BN ? null : function(NN) {
-              const nN = NN;
-              if (!nN || !Number.isFinite(nN.rank) || !Number.isFinite(nN.tied) || !Number.isFinite(nN.total)) return null;
-              return nN
-            }(BN.standing),
-            yN = sN.find(ZN),
-            CN = bN.find(ZN),
-            MN = null === oN || void 0 === yN ? null : {
-              value: yN.value,
-              rank: oN.rank
+            ys = null === ls ? null : (0, ns.xc)(ls),
+            Fs = ss => null !== ys && ss.playerHash === ys,
+            zs = Qs(xs.entries, us.m),
+            Os = "ready" === xs.status && zs.length > 0,
+            Is = null === qs ? [] : Qs(qs.entries, Ks),
+            es = zs.some(Fs),
+            Bs = null === qs ? null : function(ss) {
+              const ws = ss;
+              if (!ws || !Number.isFinite(ws.rank) || !Number.isFinite(ws.tied) || !Number.isFinite(ws.total)) return null;
+              return ws
+            }(qs.standing),
+            Hs = Is.find(Fs),
+            Ts = zs.find(Fs),
+            hs = null === Bs || void 0 === Hs ? null : {
+              value: Hs.value,
+              rank: Bs.rank
             },
-            DN = hN(bN, void 0 === CN || CN.value === (null === MN || void 0 === MN ? void 0 : MN.value) ? MN : null),
-            pN = hN(sN, MN),
-            vN = (NN, nN) => {
-              const eN = NN.findIndex(ZN);
-              return eN >= 0 ? nN[eN] : null
+            Ss = Ms(zs, void 0 === Ts || Ts.value === (null === hs || void 0 === hs ? void 0 : hs.value) ? hs : null),
+            ts = Ms(Is, hs),
+            Rs = (ss, ws) => {
+              const Gs = ss.findIndex(Fs);
+              return Gs >= 0 ? ws[Gs] : null
             },
-            IN = null !== (uN = null !== (fN = null === oN || void 0 === oN ? void 0 : oN.rank) && void 0 !== fN ? fN : vN(sN, pN)) && void 0 !== uN ? uN : vN(bN, DN);
-          NN.font = "bold 34px 'Jetbrains Mono', monospace";
-          const SN = [...GN ? DN : [], ...cN ? [] : pN],
-            kN = Math.min(280, Math.max(0, ...SN.map((nN => NN.measureText(HN.format(nN)).width)))),
-            UN = kN <= 80,
-            QN = UN ? 80 : 32 + kN,
-            lN = UN ? 148 : QN + 28,
-            xN = 660 - lN;
-          JN(`TOP ${tN.l}  /  ALL TIME`, 24, 52, 28, YN, 976), JN(jN ? String(null !== (rN = nN.title) && void 0 !== rN ? rN : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, XN, 976), JN("RANK", 32, 174, 28, YN, lN - 40), JN("PLAYER", lN, 174, 28, YN, xN), JN(jN ? String(null !== (dN = nN.scoreLabel) && void 0 !== dN ? dN : "Score").slice(0, 24) : "Score", 992, 174, 28, YN, 304, "right"), iN(202);
-          const aN = (VN - 232) / (tN.l + FN + KN),
-            PN = 208 + tN.l * aN,
-            EN = PN + FN * aN,
-            mN = (nN, eN, tN, ON) => {
-              const VN = ZN(nN);
-              NN.fillStyle = VN ? gN : XN, NN.globalAlpha = VN ? .15 : ON ? .035 : 0, NN.fillRect(24, tN - aN / 2 + 1, 976, aN - 2), NN.globalAlpha = 1;
-              const uN = VN ? gN : XN;
-              JN(HN.format(eN), QN, tN, 34, uN, UN ? 80 : kN, UN ? "center" : "right"), JN(jN ? String(nN.name).slice(0, 64) : "Player", lN, tN, 34, uN, xN);
-              const KN = HN.format(nN.value);
-              JN(NN.measureText(KN).width > 304 ? nN.value.toExponential(6) : KN, 992, tN, 34, uN, 304, "right")
+            Ws = null !== (Es = null !== (Zs = null === Bs || void 0 === Bs ? void 0 : Bs.rank) && void 0 !== Zs ? Zs : Rs(Is, ts)) && void 0 !== Es ? Es : Rs(zs, Ss);
+          ss.font = "bold 34px 'Jetbrains Mono', monospace";
+          const Vs = [...Os ? Ss : [], ...es ? [] : ts],
+            Ls = Math.min(280, Math.max(0, ...Vs.map((ws => ss.measureText(bs.format(ws)).width)))),
+            ps = Ls <= 80,
+            vs = ps ? 80 : 32 + Ls,
+            Ys = ps ? 148 : vs + 28,
+            as = 660 - Ys;
+          rs(`TOP ${us.m}  /  ALL TIME`, 24, 52, 28, ms, 976), rs(ks ? String(null !== (Us = ws.title) && void 0 !== Us ? Us : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, Cs, 976), rs("RANK", 32, 174, 28, ms, Ys - 40), rs("PLAYER", Ys, 174, 28, ms, as), rs(ks ? String(null !== (Ps = ws.scoreLabel) && void 0 !== Ps ? Ps : "Score").slice(0, 24) : "Score", 992, 174, 28, ms, 304, "right"), Ds(202);
+          const fs = (cs - 232) / (us.m + os + Ks),
+            Ns = 208 + us.m * fs,
+            Xs = Ns + os * fs,
+            As = (ws, Gs, us, ns) => {
+              const cs = Fs(ws);
+              ss.fillStyle = cs ? gs : Cs, ss.globalAlpha = cs ? .15 : ns ? .035 : 0, ss.fillRect(24, us - fs / 2 + 1, 976, fs - 2), ss.globalAlpha = 1;
+              const Es = cs ? gs : Cs;
+              rs(bs.format(Gs), vs, us, 34, Es, ps ? 80 : Ls, ps ? "center" : "right"), rs(ks ? String(ws.name).slice(0, 64) : "Player", Ys, us, 34, Es, as);
+              const Ks = bs.format(ws.value);
+              rs(ss.measureText(Ks).width > 304 ? ws.value.toExponential(6) : Ks, 992, us, 34, Es, 304, "right")
             };
-          if (GN)
-            for (const [tN, ON] of bN.entries()) mN(ON, DN[tN], 208 + (tN + .5) * aN, tN % 2 === 0);
+          if (Os)
+            for (const [us, ns] of zs.entries()) As(ns, Ss[us], 208 + (us + .5) * fs, us % 2 === 0);
           else {
-            const NN = "error" === LN.status,
-              nN = NN ? "Couldn't load leaderboard" : "ready" === LN.status ? "No scores yet" : "Loading leaderboard\u2026",
-              eN = NN ? "Trying again shortly" : "ready" === LN.status ? "Be the first on the board!" : "Fetching the top players",
-              tN = (208 + PN) / 2;
-            JN(nN, 512, tN - 28, 40, NN ? ON.S.redUiText : XN, 960, "center"), JN(eN, 512, tN + 27, 30, YN, 960, "center")
+            const ss = "error" === xs.status,
+              ws = ss ? "Couldn't load leaderboard" : "ready" === xs.status ? "No scores yet" : "Loading leaderboard\u2026",
+              Gs = ss ? "Trying again shortly" : "ready" === xs.status ? "Be the first on the board!" : "Fetching the top players",
+              us = (208 + Ns) / 2;
+            rs(ws, 512, us - 28, 40, ss ? ns.L.redUiText : Cs, 960, "center"), rs(Gs, 512, us + 27, 30, ms, 960, "center")
           }
-          const WN = PN + FN * aN / 2;
-          if (null === IN) iN(WN);
+          const ds = Ns + os * fs / 2;
+          if (null === Ws) Ds(ds);
           else {
-            const nN = null === oN ? 0 : oN.tied - 1,
-              eN = `YOUR RANK #${HN.format(IN)}${null===oN?"":` of ${HN.format(oN.total)}`}`;
-            NN.font = "bold 36px 'Jetbrains Mono', monospace";
-            const tN = Math.max(20, Math.min(36, Math.floor(34560 / NN.measureText(eN).width)));
-            JN(eN, 512, WN - (nN > 0 ? 15 : 0), tN, gN, 960, "center"), nN > 0 && JN(`Tied with ${HN.format(nN)} other${1===nN?"":"s"}`, 512, WN + 24, 24, YN, 960, "center")
+            const ws = null === Bs ? 0 : Bs.tied - 1,
+              Gs = `YOUR RANK #${bs.format(Ws)}${null===Bs?"":` of ${bs.format(Bs.total)}`}`;
+            ss.font = "bold 36px 'Jetbrains Mono', monospace";
+            const us = Math.max(20, Math.min(36, Math.floor(34560 / ss.measureText(Gs).width)));
+            rs(Gs, 512, ds - (ws > 0 ? 15 : 0), us, gs, 960, "center"), ws > 0 && rs(`Tied with ${bs.format(ws)} other${1===ws?"":"s"}`, 512, ds + 24, 24, ms, 960, "center")
           }
-          if (null === BN) return;
-          const zN = EN + KN * aN / 2;
-          if (cN) JN(`You're in the top ${tN.l}!`, 512, zN, 40, gN, 960, "center");
-          else if (0 === sN.length) JN("You're not on this board yet", 512, zN, 34, YN, 960, "center");
+          if (null === qs) return;
+          const is = Xs + Ks * fs / 2;
+          if (es) rs(`You're in the top ${us.m}!`, 512, is, 40, gs, 960, "center");
+          else if (0 === Is.length) rs("You're not on this board yet", 512, is, 34, ms, 960, "center");
           else
-            for (const [tN, ON] of sN.entries()) mN(ON, pN[tN], EN + (tN + .5) * aN, tN % 2 === 0)
-        }(NN, fN, rN, uN.layoutHeight)
+            for (const [us, ns] of Is.entries()) As(ns, ts[us], Xs + (us + .5) * fs, us % 2 === 0)
+        }(ss, Zs, Us, Es.layoutHeight)
     }
 
-    function TN(NN, nN) {
-      return Array.isArray(NN) ? NN.slice(0, nN).filter((NN => NN && Number.isFinite(NN.rank) && Number.isFinite(NN.value))) : []
+    function Qs(ss, ws) {
+      return Array.isArray(ss) ? ss.slice(0, ws).filter((ss => ss && Number.isFinite(ss.rank) && Number.isFinite(ss.value))) : []
     }
 
-    function hN(NN, nN) {
-      const eN = [];
-      let tN = !1;
-      return NN.forEach(((ON, VN) => {
-        if (null !== nN && ON.value === nN.value) return void eN.push(nN.rank);
-        const uN = VN > 0 && ON.value === NN[VN - 1].value;
-        uN || (tN = 0 === VN && 1 !== ON.rank), eN.push(uN && !tN ? eN[VN - 1] : ON.rank)
-      })), eN
+    function Ms(ss, ws) {
+      const Gs = [];
+      let us = !1;
+      return ss.forEach(((ns, cs) => {
+        if (null !== ws && ns.value === ws.value) return void Gs.push(ws.rank);
+        const Es = cs > 0 && ns.value === ss[cs - 1].value;
+        Es || (us = 0 === cs && 1 !== ns.rank), Gs.push(Es && !us ? Gs[cs - 1] : ns.rank)
+      })), Gs
     }
   },
-  39786: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => ON,
-      g: () => VN
+  39652: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => ns,
+      f: () => cs
     });
-    const tN = 32;
+    const us = 32;
 
-    function ON(NN) {
-      return Array.from(NN).length
+    function ns(ss) {
+      return Array.from(ss).length
     }
 
-    function VN(NN) {
-      const nN = [""];
-      let eN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-        ON = "";
-      const VN = () => {
-        nN.push(""), eN = 0, ON = ""
+    function cs(ss) {
+      const ws = [""];
+      let Gs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        ns = "";
+      const cs = () => {
+        ws.push(""), Gs = 0, ns = ""
       };
-      for (const uN of NN.replace(/\\n/g, "\n").split(/(\r?\n|[^\S\r\n]+)/))
-        if (/^\r?\n$/.test(uN)) VN();
-        else if (/^\s+$/.test(uN)) ON += uN;
-      else if (uN.length > 0) {
-        const NN = Array.from(uN);
-        eN > 0 && eN + ON.length + NN.length > tN && VN(), nN[nN.length - 1] += ON, eN += ON.length, ON = "";
-        for (const ON of NN) eN >= tN && VN(), nN[nN.length - 1] += ON, eN++
+      for (const Es of ss.replace(/\\n/g, "\n").split(/(\r?\n|[^\S\r\n]+)/))
+        if (/^\r?\n$/.test(Es)) cs();
+        else if (/^\s+$/.test(Es)) ns += Es;
+      else if (Es.length > 0) {
+        const ss = Array.from(Es);
+        Gs > 0 && Gs + ns.length + ss.length > us && cs(), ws[ws.length - 1] += ns, Gs += ns.length, ns = "";
+        for (const ns of ss) Gs >= us && cs(), ws[ws.length - 1] += ns, Gs++
       }
-      return nN[nN.length - 1] += ON, nN
+      return ws[ws.length - 1] += ns, ws
     }
   },
-  39877: (NN, nN, eN) => {
-    eN.d(nN, {
-      A: () => TN,
-      E: () => hN,
-      F: () => XN,
-      b: () => ON,
-      d: () => LN,
-      e: () => uN,
-      i: () => BN,
-      j: () => RN,
-      m: () => dN,
-      p: () => YN,
-      q: () => VN,
-      r: () => fN,
-      t: () => rN,
-      x: () => jN
+  39731: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      A: () => Qs,
+      C: () => Ms,
+      F: () => Cs,
+      c: () => ns,
+      d: () => xs,
+      f: () => Es,
+      g: () => qs,
+      h: () => ls,
+      k: () => Ps,
+      m: () => ms,
+      p: () => cs,
+      s: () => Zs,
+      w: () => Us,
+      y: () => ks
     });
-    var tN = eN(2378);
-    const ON = [{
+    var us = Gs(2269);
+    const ns = [{
       numLines: 7,
       charsPerLine: 16,
       uiFontSize: 3.3,
@@ -381,68 +381,68 @@ export const modules = {
       ingameFontSize: 58
     }];
 
-    function VN(NN) {
-      return (0, tN.s)(NN.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
+    function cs(ss) {
+      return (0, us.s)(ss.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
     }
 
-    function uN(NN, nN) {
+    function Es(ss, ws) {
       const {
-        numLines: eN,
-        charsPerLine: tN
-      } = ON[nN];
-      return gN(NN, eN, tN, !1)
+        numLines: Gs,
+        charsPerLine: us
+      } = ns[ws];
+      return gs(ss, Gs, us, !1)
     }
-    const KN = 7 / 8,
-      HN = .25,
-      FN = 8;
+    const Ks = 7 / 8,
+      bs = .25,
+      os = 8;
 
-    function fN(NN, nN) {
+    function Zs(ss, ws) {
       return {
-        width: Math.min(NN, FN) - 2 * HN,
-        height: Math.min(nN, FN) - 2 * HN
+        width: Math.min(ss, os) - 2 * bs,
+        height: Math.min(ws, os) - 2 * bs
       }
     }
 
-    function rN(NN, nN, eN) {
-      const tN = fN(NN, nN),
+    function Us(ss, ws, Gs) {
+      const us = Zs(ss, ws),
         {
-          numLines: VN,
-          charsPerLine: uN
-        } = ON[eN];
+          numLines: cs,
+          charsPerLine: Es
+        } = ns[Gs];
       return {
-        numLines: Math.max(1, Math.floor(VN / KN * tN.height)),
-        charsPerLine: Math.max(1, Math.floor(uN * tN.width))
+        numLines: Math.max(1, Math.floor(cs / Ks * us.height)),
+        charsPerLine: Math.max(1, Math.floor(Es * us.width))
       }
     }
 
-    function dN(NN, nN, eN, tN) {
+    function Ps(ss, ws, Gs, us) {
       const {
-        numLines: ON,
-        charsPerLine: VN
-      } = rN(eN, tN, nN);
-      return gN(NN, ON, VN, !1)
+        numLines: ns,
+        charsPerLine: cs
+      } = Us(Gs, us, ws);
+      return gs(ss, ns, cs, !1)
     }
-    const LN = 32e3;
+    const xs = 32e3;
 
-    function BN(NN) {
-      return NN.slice(0, LN)
+    function qs(ss) {
+      return ss.slice(0, xs)
     }
-    const jN = 512e3,
-      TN = 64,
-      hN = jN;
+    const ks = 512e3,
+      Qs = 64,
+      Ms = ks;
 
-    function RN(NN, nN) {
-      const eN = Math.max(0, hN - nN),
-        tN = Math.min(jN, eN);
-      return NN.slice(0, tN)
+    function ls(ss, ws) {
+      const Gs = Math.max(0, Ms - ws),
+        us = Math.min(ks, Gs);
+      return ss.slice(0, us)
     }
-    const XN = {
+    const Cs = {
       book: {
         numLines: 13,
         charsPerLine: 19,
         uiFontSize: 1.95
       },
-      cu: {
+      eE: {
         numLines: 1,
         charsPerLine: 19,
         uiFontSize: 1.95
@@ -454,25 +454,25 @@ export const modules = {
       }
     };
 
-    function YN(NN, nN) {
+    function ms(ss, ws) {
       const {
-        numLines: eN,
-        charsPerLine: tN
-      } = XN[nN];
-      return gN(NN, eN, tN, !1)
+        numLines: Gs,
+        charsPerLine: us
+      } = Cs[ws];
+      return gs(ss, Gs, us, !1)
     }
 
-    function gN(NN, nN, eN, tN, ON) {
-      (ON || tN) && (NN = NN.slice(0, null !== ON && void 0 !== ON ? ON : nN * eN));
-      const VN = NN.split("\n");
-      if (VN.length > nN && VN.splice(nN, VN.length - nN), !tN)
-        for (let uN = 0; uN < VN.length; uN++) {
-          const NN = VN[uN];
-          NN.length > eN && (VN[uN] = NN.substring(0, eN), VN.length < nN && VN.splice(uN + 1, 0, NN.substring(eN)))
+    function gs(ss, ws, Gs, us, ns) {
+      (ns || us) && (ss = ss.slice(0, null !== ns && void 0 !== ns ? ns : ws * Gs));
+      const cs = ss.split("\n");
+      if (cs.length > ws && cs.splice(ws, cs.length - ws), !us)
+        for (let Es = 0; Es < cs.length; Es++) {
+          const ss = cs[Es];
+          ss.length > Gs && (cs[Es] = ss.substring(0, Gs), cs.length < ws && cs.splice(Es + 1, 0, ss.substring(Gs)))
         }
-      return VN.join("\n")
+      return cs.join("\n")
     }
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

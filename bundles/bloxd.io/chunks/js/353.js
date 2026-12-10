@@ -1,29 +1,29 @@
 export const id = 353;
 export const ids = [353];
 export const modules = {
-  45780: (NN, nN, eN) => {
-    eN.r(nN), eN.d(nN, {
-      blankPhotoCode: () => HN,
-      reportBlankPhoto: () => FN
+  45500: (ss, ws, Gs) => {
+    Gs.r(ws), Gs.d(ws, {
+      blankPhotoCode: () => bs,
+      reportBlankPhoto: () => os
     });
-    var tN = eN(2196),
-      ON = eN(1542),
-      VN = eN(125),
-      uN = eN(954),
-      KN = eN(6336);
+    var us = Gs(2132),
+      ns = Gs(1505),
+      cs = Gs(100),
+      Es = Gs(905),
+      Ks = Gs(6164);
 
-    function HN(NN, nN, eN, tN, ON) {
-      return `${NN}-${nN}-${null===eN?"noloss":eN>=tN?"loss_photo":`loss_${(0,KN.i)(tN-eN)}`}-${ON}`
+    function bs(ss, ws, Gs, us, ns) {
+      return `${ss}-${ws}-${null===Gs?"noloss":Gs>=us?"loss_photo":`loss_${(0,Ks.g)(us-Gs)}`}-${ns}`
     }
 
-    function FN(NN, nN, eN, KN) {
-      var FN, fN;
-      const rN = (0, VN.getOperatingSystem)(),
-        dN = "ios" === rN ? `ios_${(0,uN.b)()}` : rN,
-        LN = HN(null !== (FN = null === (fN = (0, ON.W)().gameRender()) || void 0 === fN ? void 0 : fN.renderer) && void 0 !== FN ? FN : "unknown", dN, KN, eN, nN);
-      (0, tN.reportClientError)("photo_blank", new Error(`Screenshot mode's photo came out blank ${NN} times on ${(0,VN.getBrowserName)()}, then ${nN}`), LN)
+    function os(ss, ws, Gs, Ks) {
+      var os, Zs;
+      const Us = (0, cs.getOperatingSystem)(),
+        Ps = "ios" === Us ? `ios_${(0,Es.c)()}` : Us,
+        xs = bs(null !== (os = null === (Zs = (0, ns.cb)().gameRender()) || void 0 === Zs ? void 0 : Zs.renderer) && void 0 !== os ? os : "unknown", Ps, Ks, Gs, ws);
+      (0, us.reportClientError)("photo_blank", new Error(`Screenshot mode's photo came out blank ${ss} times on ${(0,cs.getBrowserName)()}, then ${ws}`), xs)
     }
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

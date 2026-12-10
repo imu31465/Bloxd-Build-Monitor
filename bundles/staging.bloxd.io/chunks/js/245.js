@@ -1,39 +1,39 @@
 export const id = 245;
 export const ids = [245];
 export const modules = {
-  37233: (NN, nN, eN) => {
-    eN.r(nN), eN.d(nN, {
-      CAPPED_COUNTS_VISIT_CAP: () => VN,
-      reportCappedWasmFailure: () => HN,
-      reportUncappedWasmFailure: () => KN,
-      reportWasmCrash: () => ON,
-      reportWasmFailure: () => uN
+  37098: (ss, ws, Gs) => {
+    Gs.r(ws), Gs.d(ws, {
+      CAPPED_COUNTS_VISIT_CAP: () => cs,
+      reportCappedWasmFailure: () => bs,
+      reportUncappedWasmFailure: () => Ks,
+      reportWasmCrash: () => ns,
+      reportWasmFailure: () => Es
     });
-    var tN = eN(2196);
+    var us = Gs(2132);
 
-    function ON(NN) {
-      (0, tN.reportClientError)("wasm_load", NN.message, NN.code)
+    function ns(ss) {
+      (0, us.reportClientError)("wasm_load", ss.message, ss.code)
     }
-    const VN = tN.MAX_ERRORS_PER_VISIT - 4;
+    const cs = us.MAX_ERRORS_PER_VISIT - 4;
 
-    function uN(NN, nN, eN, ON) {
-      (0, tN.reportClientError)(NN, nN, eN, !1, tN.MAX_ERRORS_PER_VISIT, {
-        context: ON
+    function Es(ss, ws, Gs, ns) {
+      (0, us.reportClientError)(ss, ws, Gs, !1, us.MAX_ERRORS_PER_VISIT, {
+        context: ns
       })
     }
 
-    function KN(NN, nN, eN, ON) {
-      (0, tN.reportClientError)(NN, nN, eN, !1, 1 / 0, {
-        context: ON
+    function Ks(ss, ws, Gs, ns) {
+      (0, us.reportClientError)(ss, ws, Gs, !1, 1 / 0, {
+        context: ns
       })
     }
 
-    function HN(NN, nN, eN, ON) {
-      (0, tN.reportClientError)(NN, nN, eN, !1, VN, {
-        context: ON
+    function bs(ss, ws, Gs, ns) {
+      (0, us.reportClientError)(ss, ws, Gs, !1, cs, {
+        context: ns
       })
     }
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

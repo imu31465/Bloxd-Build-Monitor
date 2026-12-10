@@ -1,12 +1,12 @@
 export const id = 259;
 export const ids = [259];
 export const modules = {
-  37522: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => tN
+  37437: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => us
     });
-    const tN = 10
+    const us = 10
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

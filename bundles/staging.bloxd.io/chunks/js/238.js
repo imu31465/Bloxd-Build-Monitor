@@ -1,427 +1,427 @@
 export const id = 238;
 export const ids = [238];
 export const modules = {
-  37172: (NN, nN, eN) => {
-    eN.d(nN, {
-      encode: () => DN
+  37047: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      encode: () => Ss
     });
-    var tN = (NN => (NN[NN.Border = -1] = "Border", NN[NN.Data = 0] = "Data", NN[NN.Function = 1] = "Function", NN[NN.Position = 2] = "Position", NN[NN.Timing = 3] = "Timing", NN[NN.Alignment = 4] = "Alignment", NN))(tN || {});
-    const ON = [1, 0],
-      VN = [2, 3],
-      uN = [3, 2],
-      KN = {
+    var us = (ss => (ss[ss.Border = -1] = "Border", ss[ss.Data = 0] = "Data", ss[ss.Function = 1] = "Function", ss[ss.Position = 2] = "Position", ss[ss.Timing = 3] = "Timing", ss[ss.Alignment = 4] = "Alignment", ss))(us || {});
+    const ns = [1, 0],
+      cs = [2, 3],
+      Es = [3, 2],
+      Ks = {
         L: [0, 1],
-        M: ON,
-        Q: VN,
-        H: uN
+        M: ns,
+        Q: cs,
+        H: Es
       },
-      HN = /^\d*$/,
-      FN = /^[A-Z0-9 $%*+./:-]*$/,
-      fN = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ $%*+-./:",
-      rN = 1,
-      dN = 40,
-      LN = [
+      bs = /^\d*$/,
+      os = /^[A-Z0-9 $%*+./:-]*$/,
+      Zs = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ $%*+-./:",
+      Us = 1,
+      Ps = 40,
+      xs = [
         [-1, 7, 10, 15, 20, 26, 18, 20, 24, 30, 18, 20, 24, 26, 30, 22, 24, 28, 30, 28, 28, 28, 28, 30, 30, 26, 28, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30],
         [-1, 10, 16, 26, 18, 24, 16, 18, 22, 22, 26, 30, 22, 22, 24, 24, 28, 28, 26, 26, 26, 26, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28],
         [-1, 13, 22, 18, 26, 18, 24, 18, 22, 20, 24, 28, 26, 24, 20, 30, 24, 28, 28, 26, 30, 28, 30, 30, 30, 30, 28, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30],
         [-1, 17, 28, 22, 16, 22, 28, 26, 26, 24, 28, 24, 28, 22, 24, 24, 30, 28, 28, 26, 28, 30, 24, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30]
       ],
-      BN = [
+      qs = [
         [-1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 4, 4, 4, 4, 4, 6, 6, 6, 6, 7, 8, 8, 9, 9, 10, 12, 12, 12, 13, 14, 15, 16, 17, 18, 19, 19, 20, 21, 22, 24, 25],
         [-1, 1, 1, 1, 2, 2, 4, 4, 4, 5, 5, 5, 8, 9, 9, 10, 10, 11, 13, 14, 16, 17, 17, 18, 20, 21, 23, 25, 26, 28, 29, 31, 33, 35, 37, 38, 40, 43, 45, 47, 49],
         [-1, 1, 1, 2, 2, 4, 4, 6, 6, 8, 8, 8, 10, 12, 16, 12, 17, 16, 18, 21, 20, 23, 23, 25, 27, 29, 34, 34, 35, 38, 40, 43, 45, 48, 51, 53, 56, 59, 62, 65, 68],
         [-1, 1, 1, 2, 4, 4, 4, 5, 6, 8, 8, 11, 11, 16, 16, 18, 16, 19, 21, 25, 25, 25, 34, 30, 32, 35, 37, 40, 42, 45, 48, 51, 54, 57, 60, 63, 66, 70, 74, 77, 81]
       ];
-    class jN {
-      constructor(NN, nN, eN, tN) {
-        if (this.version = NN, this.ecc = nN, NN < rN || NN > dN) throw new RangeError("Version value out of range");
-        if (tN < -1 || tN > 7) throw new RangeError("Mask value out of range");
-        this.size = 4 * NN + 17;
-        const ON = Array.from({
+    class ks {
+      constructor(ss, ws, Gs, us) {
+        if (this.version = ss, this.ecc = ws, ss < Us || ss > Ps) throw new RangeError("Version value out of range");
+        if (us < -1 || us > 7) throw new RangeError("Mask value out of range");
+        this.size = 4 * ss + 17;
+        const ns = Array.from({
           length: this.size
         }).fill(!1);
-        for (let uN = 0; uN < this.size; uN++) this.modules.push(ON.slice()), this.types.push(ON.map((() => 0)));
+        for (let Es = 0; Es < this.size; Es++) this.modules.push(ns.slice()), this.types.push(ns.map((() => 0)));
         this.drawFunctionPatterns();
-        const VN = this.addEccAndInterleave(eN);
-        if (this.drawCodewords(VN), -1 === tN) {
-          let NN = 1e9;
-          for (let nN = 0; nN < 8; nN++) {
-            this.applyMask(nN), this.drawFormatBits(nN);
-            const eN = this.getPenaltyScore();
-            eN < NN && (tN = nN, NN = eN), this.applyMask(nN)
+        const cs = this.addEccAndInterleave(Gs);
+        if (this.drawCodewords(cs), -1 === us) {
+          let ss = 1e9;
+          for (let ws = 0; ws < 8; ws++) {
+            this.applyMask(ws), this.drawFormatBits(ws);
+            const Gs = this.getPenaltyScore();
+            Gs < ss && (us = ws, ss = Gs), this.applyMask(ws)
           }
         }
-        this.mask = tN, this.applyMask(tN), this.drawFormatBits(tN)
+        this.mask = us, this.applyMask(us), this.drawFormatBits(us)
       }
       size;
       mask;
       modules = [];
       types = [];
-      getModule(NN, nN) {
-        return NN >= 0 && NN < this.size && nN >= 0 && nN < this.size && this.modules[nN][NN]
+      getModule(ss, ws) {
+        return ss >= 0 && ss < this.size && ws >= 0 && ws < this.size && this.modules[ws][ss]
       }
       drawFunctionPatterns() {
-        for (let eN = 0; eN < this.size; eN++) this.setFunctionModule(6, eN, eN % 2 === 0, tN.Timing), this.setFunctionModule(eN, 6, eN % 2 === 0, tN.Timing);
+        for (let Gs = 0; Gs < this.size; Gs++) this.setFunctionModule(6, Gs, Gs % 2 === 0, us.Timing), this.setFunctionModule(Gs, 6, Gs % 2 === 0, us.Timing);
         this.drawFinderPattern(3, 3), this.drawFinderPattern(this.size - 4, 3), this.drawFinderPattern(3, this.size - 4);
-        const NN = this.getAlignmentPatternPositions(),
-          nN = NN.length;
-        for (let eN = 0; eN < nN; eN++)
-          for (let tN = 0; tN < nN; tN++) 0 === eN && 0 === tN || 0 === eN && tN === nN - 1 || eN === nN - 1 && 0 === tN || this.drawAlignmentPattern(NN[eN], NN[tN]);
+        const ss = this.getAlignmentPatternPositions(),
+          ws = ss.length;
+        for (let Gs = 0; Gs < ws; Gs++)
+          for (let us = 0; us < ws; us++) 0 === Gs && 0 === us || 0 === Gs && us === ws - 1 || Gs === ws - 1 && 0 === us || this.drawAlignmentPattern(ss[Gs], ss[us]);
         this.drawFormatBits(0), this.drawVersion()
       }
-      drawFormatBits(NN) {
-        const nN = this.ecc[1] << 3 | NN;
-        let eN = nN;
-        for (let ON = 0; ON < 10; ON++) eN = eN << 1 ^ 1335 * (eN >>> 9);
-        const tN = 21522 ^ (nN << 10 | eN);
-        for (let ON = 0; ON <= 5; ON++) this.setFunctionModule(8, ON, hN(tN, ON));
-        this.setFunctionModule(8, 7, hN(tN, 6)), this.setFunctionModule(8, 8, hN(tN, 7)), this.setFunctionModule(7, 8, hN(tN, 8));
-        for (let ON = 9; ON < 15; ON++) this.setFunctionModule(14 - ON, 8, hN(tN, ON));
-        for (let ON = 0; ON < 8; ON++) this.setFunctionModule(this.size - 1 - ON, 8, hN(tN, ON));
-        for (let ON = 8; ON < 15; ON++) this.setFunctionModule(8, this.size - 15 + ON, hN(tN, ON));
+      drawFormatBits(ss) {
+        const ws = this.ecc[1] << 3 | ss;
+        let Gs = ws;
+        for (let ns = 0; ns < 10; ns++) Gs = Gs << 1 ^ 1335 * (Gs >>> 9);
+        const us = 21522 ^ (ws << 10 | Gs);
+        for (let ns = 0; ns <= 5; ns++) this.setFunctionModule(8, ns, Ms(us, ns));
+        this.setFunctionModule(8, 7, Ms(us, 6)), this.setFunctionModule(8, 8, Ms(us, 7)), this.setFunctionModule(7, 8, Ms(us, 8));
+        for (let ns = 9; ns < 15; ns++) this.setFunctionModule(14 - ns, 8, Ms(us, ns));
+        for (let ns = 0; ns < 8; ns++) this.setFunctionModule(this.size - 1 - ns, 8, Ms(us, ns));
+        for (let ns = 8; ns < 15; ns++) this.setFunctionModule(8, this.size - 15 + ns, Ms(us, ns));
         this.setFunctionModule(8, this.size - 8, !0)
       }
       drawVersion() {
         if (this.version < 7) return;
-        let NN = this.version;
-        for (let eN = 0; eN < 12; eN++) NN = NN << 1 ^ 7973 * (NN >>> 11);
-        const nN = this.version << 12 | NN;
-        for (let eN = 0; eN < 18; eN++) {
-          const NN = hN(nN, eN),
-            tN = this.size - 11 + eN % 3,
-            ON = Math.floor(eN / 3);
-          this.setFunctionModule(tN, ON, NN), this.setFunctionModule(ON, tN, NN)
+        let ss = this.version;
+        for (let Gs = 0; Gs < 12; Gs++) ss = ss << 1 ^ 7973 * (ss >>> 11);
+        const ws = this.version << 12 | ss;
+        for (let Gs = 0; Gs < 18; Gs++) {
+          const ss = Ms(ws, Gs),
+            us = this.size - 11 + Gs % 3,
+            ns = Math.floor(Gs / 3);
+          this.setFunctionModule(us, ns, ss), this.setFunctionModule(ns, us, ss)
         }
       }
-      drawFinderPattern(NN, nN) {
-        for (let eN = -4; eN <= 4; eN++)
-          for (let ON = -4; ON <= 4; ON++) {
-            const VN = Math.max(Math.abs(ON), Math.abs(eN)),
-              uN = NN + ON,
-              KN = nN + eN;
-            uN >= 0 && uN < this.size && KN >= 0 && KN < this.size && this.setFunctionModule(uN, KN, 2 !== VN && 4 !== VN, tN.Position)
+      drawFinderPattern(ss, ws) {
+        for (let Gs = -4; Gs <= 4; Gs++)
+          for (let ns = -4; ns <= 4; ns++) {
+            const cs = Math.max(Math.abs(ns), Math.abs(Gs)),
+              Es = ss + ns,
+              Ks = ws + Gs;
+            Es >= 0 && Es < this.size && Ks >= 0 && Ks < this.size && this.setFunctionModule(Es, Ks, 2 !== cs && 4 !== cs, us.Position)
           }
       }
-      drawAlignmentPattern(NN, nN) {
-        for (let eN = -2; eN <= 2; eN++)
-          for (let ON = -2; ON <= 2; ON++) this.setFunctionModule(NN + ON, nN + eN, 1 !== Math.max(Math.abs(ON), Math.abs(eN)), tN.Alignment)
+      drawAlignmentPattern(ss, ws) {
+        for (let Gs = -2; Gs <= 2; Gs++)
+          for (let ns = -2; ns <= 2; ns++) this.setFunctionModule(ss + ns, ws + Gs, 1 !== Math.max(Math.abs(ns), Math.abs(Gs)), us.Alignment)
       }
-      setFunctionModule(NN, nN, eN) {
-        let ON = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : tN.Function;
-        this.modules[nN][NN] = eN, this.types[nN][NN] = ON
+      setFunctionModule(ss, ws, Gs) {
+        let ns = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : us.Function;
+        this.modules[ws][ss] = Gs, this.types[ws][ss] = ns
       }
-      addEccAndInterleave(NN) {
-        const nN = this.version,
-          eN = this.ecc;
-        if (NN.length !== yN(nN, eN)) throw new RangeError("Invalid argument");
-        const tN = BN[eN[0]][nN],
-          ON = LN[eN[0]][nN],
-          VN = Math.floor(oN(nN) / 8),
-          uN = tN - VN % tN,
-          KN = Math.floor(VN / tN),
-          HN = [],
-          FN = function(NN) {
-            if (NN < 1 || NN > 255) throw new RangeError("Degree out of range");
-            const nN = [];
-            for (let tN = 0; tN < NN - 1; tN++) nN.push(0);
-            nN.push(1);
-            let eN = 1;
-            for (let tN = 0; tN < NN; tN++) {
-              for (let NN = 0; NN < nN.length; NN++) nN[NN] = MN(nN[NN], eN), NN + 1 < nN.length && (nN[NN] ^= nN[NN + 1]);
-              eN = MN(eN, 2)
+      addEccAndInterleave(ss) {
+        const ws = this.version,
+          Gs = this.ecc;
+        if (ss.length !== Hs(ws, Gs)) throw new RangeError("Invalid argument");
+        const us = qs[Gs[0]][ws],
+          ns = xs[Gs[0]][ws],
+          cs = Math.floor(Bs(ws) / 8),
+          Es = us - cs % us,
+          Ks = Math.floor(cs / us),
+          bs = [],
+          os = function(ss) {
+            if (ss < 1 || ss > 255) throw new RangeError("Degree out of range");
+            const ws = [];
+            for (let us = 0; us < ss - 1; us++) ws.push(0);
+            ws.push(1);
+            let Gs = 1;
+            for (let us = 0; us < ss; us++) {
+              for (let ss = 0; ss < ws.length; ss++) ws[ss] = hs(ws[ss], Gs), ss + 1 < ws.length && (ws[ss] ^= ws[ss + 1]);
+              Gs = hs(Gs, 2)
             }
-            return nN
-          }(ON);
-        for (let rN = 0, dN = 0; rN < tN; rN++) {
-          const nN = NN.slice(dN, dN + KN - ON + (rN < uN ? 0 : 1));
-          dN += nN.length;
-          const eN = CN(nN, FN);
-          rN < uN && nN.push(0), HN.push(nN.concat(eN))
+            return ws
+          }(ns);
+        for (let Us = 0, Ps = 0; Us < us; Us++) {
+          const ws = ss.slice(Ps, Ps + Ks - ns + (Us < Es ? 0 : 1));
+          Ps += ws.length;
+          const Gs = Ts(ws, os);
+          Us < Es && ws.push(0), bs.push(ws.concat(Gs))
         }
-        const fN = [];
-        for (let rN = 0; rN < HN[0].length; rN++) HN.forEach(((NN, nN) => {
-          (rN !== KN - ON || nN >= uN) && fN.push(NN[rN])
+        const Zs = [];
+        for (let Us = 0; Us < bs[0].length; Us++) bs.forEach(((ss, ws) => {
+          (Us !== Ks - ns || ws >= Es) && Zs.push(ss[Us])
         }));
-        return fN
+        return Zs
       }
-      drawCodewords(NN) {
-        if (NN.length !== Math.floor(oN(this.version) / 8)) throw new RangeError("Invalid argument");
-        let nN = 0;
-        for (let eN = this.size - 1; eN >= 1; eN -= 2) {
-          6 === eN && (eN = 5);
-          for (let tN = 0; tN < this.size; tN++)
-            for (let ON = 0; ON < 2; ON++) {
-              const VN = eN - ON,
-                uN = 0 === (eN + 1 & 2) ? this.size - 1 - tN : tN;
-              !this.types[uN][VN] && nN < 8 * NN.length && (this.modules[uN][VN] = hN(NN[nN >>> 3], 7 - (7 & nN)), nN++)
+      drawCodewords(ss) {
+        if (ss.length !== Math.floor(Bs(this.version) / 8)) throw new RangeError("Invalid argument");
+        let ws = 0;
+        for (let Gs = this.size - 1; Gs >= 1; Gs -= 2) {
+          6 === Gs && (Gs = 5);
+          for (let us = 0; us < this.size; us++)
+            for (let ns = 0; ns < 2; ns++) {
+              const cs = Gs - ns,
+                Es = 0 === (Gs + 1 & 2) ? this.size - 1 - us : us;
+              !this.types[Es][cs] && ws < 8 * ss.length && (this.modules[Es][cs] = Ms(ss[ws >>> 3], 7 - (7 & ws)), ws++)
             }
         }
       }
-      applyMask(NN) {
-        if (NN < 0 || NN > 7) throw new RangeError("Mask value out of range");
-        for (let nN = 0; nN < this.size; nN++)
-          for (let eN = 0; eN < this.size; eN++) {
-            let tN;
-            switch (NN) {
+      applyMask(ss) {
+        if (ss < 0 || ss > 7) throw new RangeError("Mask value out of range");
+        for (let ws = 0; ws < this.size; ws++)
+          for (let Gs = 0; Gs < this.size; Gs++) {
+            let us;
+            switch (ss) {
               case 0:
-                tN = (eN + nN) % 2 === 0;
+                us = (Gs + ws) % 2 === 0;
                 break;
               case 1:
-                tN = nN % 2 === 0;
+                us = ws % 2 === 0;
                 break;
               case 2:
-                tN = eN % 3 === 0;
+                us = Gs % 3 === 0;
                 break;
               case 3:
-                tN = (eN + nN) % 3 === 0;
+                us = (Gs + ws) % 3 === 0;
                 break;
               case 4:
-                tN = (Math.floor(eN / 3) + Math.floor(nN / 2)) % 2 === 0;
+                us = (Math.floor(Gs / 3) + Math.floor(ws / 2)) % 2 === 0;
                 break;
               case 5:
-                tN = eN * nN % 2 + eN * nN % 3 === 0;
+                us = Gs * ws % 2 + Gs * ws % 3 === 0;
                 break;
               case 6:
-                tN = (eN * nN % 2 + eN * nN % 3) % 2 === 0;
+                us = (Gs * ws % 2 + Gs * ws % 3) % 2 === 0;
                 break;
               case 7:
-                tN = ((eN + nN) % 2 + eN * nN % 3) % 2 === 0;
+                us = ((Gs + ws) % 2 + Gs * ws % 3) % 2 === 0;
                 break;
               default:
                 throw new Error("Unreachable")
-            }!this.types[nN][eN] && tN && (this.modules[nN][eN] = !this.modules[nN][eN])
+            }!this.types[ws][Gs] && us && (this.modules[ws][Gs] = !this.modules[ws][Gs])
           }
       }
       getPenaltyScore() {
-        let NN = 0;
-        for (let tN = 0; tN < this.size; tN++) {
-          let nN = !1,
-            eN = 0;
-          const ON = [0, 0, 0, 0, 0, 0, 0];
-          for (let VN = 0; VN < this.size; VN++) this.modules[tN][VN] === nN ? (eN++, 5 === eN ? NN += 3 : eN > 5 && NN++) : (this.finderPenaltyAddHistory(eN, ON), nN || (NN += 40 * this.finderPenaltyCountPatterns(ON)), nN = this.modules[tN][VN], eN = 1);
-          NN += 40 * this.finderPenaltyTerminateAndCount(nN, eN, ON)
+        let ss = 0;
+        for (let us = 0; us < this.size; us++) {
+          let ws = !1,
+            Gs = 0;
+          const ns = [0, 0, 0, 0, 0, 0, 0];
+          for (let cs = 0; cs < this.size; cs++) this.modules[us][cs] === ws ? (Gs++, 5 === Gs ? ss += 3 : Gs > 5 && ss++) : (this.finderPenaltyAddHistory(Gs, ns), ws || (ss += 40 * this.finderPenaltyCountPatterns(ns)), ws = this.modules[us][cs], Gs = 1);
+          ss += 40 * this.finderPenaltyTerminateAndCount(ws, Gs, ns)
         }
-        for (let tN = 0; tN < this.size; tN++) {
-          let nN = !1,
-            eN = 0;
-          const ON = [0, 0, 0, 0, 0, 0, 0];
-          for (let VN = 0; VN < this.size; VN++) this.modules[VN][tN] === nN ? (eN++, 5 === eN ? NN += 3 : eN > 5 && NN++) : (this.finderPenaltyAddHistory(eN, ON), nN || (NN += 40 * this.finderPenaltyCountPatterns(ON)), nN = this.modules[VN][tN], eN = 1);
-          NN += 40 * this.finderPenaltyTerminateAndCount(nN, eN, ON)
+        for (let us = 0; us < this.size; us++) {
+          let ws = !1,
+            Gs = 0;
+          const ns = [0, 0, 0, 0, 0, 0, 0];
+          for (let cs = 0; cs < this.size; cs++) this.modules[cs][us] === ws ? (Gs++, 5 === Gs ? ss += 3 : Gs > 5 && ss++) : (this.finderPenaltyAddHistory(Gs, ns), ws || (ss += 40 * this.finderPenaltyCountPatterns(ns)), ws = this.modules[cs][us], Gs = 1);
+          ss += 40 * this.finderPenaltyTerminateAndCount(ws, Gs, ns)
         }
-        for (let tN = 0; tN < this.size - 1; tN++)
-          for (let nN = 0; nN < this.size - 1; nN++) {
-            const eN = this.modules[tN][nN];
-            eN === this.modules[tN][nN + 1] && eN === this.modules[tN + 1][nN] && eN === this.modules[tN + 1][nN + 1] && (NN += 3)
+        for (let us = 0; us < this.size - 1; us++)
+          for (let ws = 0; ws < this.size - 1; ws++) {
+            const Gs = this.modules[us][ws];
+            Gs === this.modules[us][ws + 1] && Gs === this.modules[us + 1][ws] && Gs === this.modules[us + 1][ws + 1] && (ss += 3)
           }
-        let nN = 0;
-        for (const tN of this.modules) nN = tN.reduce(((NN, nN) => NN + (nN ? 1 : 0)), nN);
-        const eN = this.size * this.size;
-        return NN += 10 * (Math.ceil(Math.abs(20 * nN - 10 * eN) / eN) - 1), NN
+        let ws = 0;
+        for (const us of this.modules) ws = us.reduce(((ss, ws) => ss + (ws ? 1 : 0)), ws);
+        const Gs = this.size * this.size;
+        return ss += 10 * (Math.ceil(Math.abs(20 * ws - 10 * Gs) / Gs) - 1), ss
       }
       getAlignmentPatternPositions() {
         if (1 === this.version) return [];
         {
-          const NN = Math.floor(this.version / 7) + 2,
-            nN = 32 === this.version ? 26 : 2 * Math.ceil((4 * this.version + 4) / (2 * NN - 2)),
-            eN = [6];
-          for (let tN = this.size - 7; eN.length < NN; tN -= nN) eN.splice(1, 0, tN);
-          return eN
+          const ss = Math.floor(this.version / 7) + 2,
+            ws = 32 === this.version ? 26 : 2 * Math.ceil((4 * this.version + 4) / (2 * ss - 2)),
+            Gs = [6];
+          for (let us = this.size - 7; Gs.length < ss; us -= ws) Gs.splice(1, 0, us);
+          return Gs
         }
       }
-      finderPenaltyCountPatterns(NN) {
-        const nN = NN[1],
-          eN = nN > 0 && NN[2] === nN && NN[3] === 3 * nN && NN[4] === nN && NN[5] === nN;
-        return (eN && NN[0] >= 4 * nN && NN[6] >= nN ? 1 : 0) + (eN && NN[6] >= 4 * nN && NN[0] >= nN ? 1 : 0)
+      finderPenaltyCountPatterns(ss) {
+        const ws = ss[1],
+          Gs = ws > 0 && ss[2] === ws && ss[3] === 3 * ws && ss[4] === ws && ss[5] === ws;
+        return (Gs && ss[0] >= 4 * ws && ss[6] >= ws ? 1 : 0) + (Gs && ss[6] >= 4 * ws && ss[0] >= ws ? 1 : 0)
       }
-      finderPenaltyTerminateAndCount(NN, nN, eN) {
-        return NN && (this.finderPenaltyAddHistory(nN, eN), nN = 0), nN += this.size, this.finderPenaltyAddHistory(nN, eN), this.finderPenaltyCountPatterns(eN)
+      finderPenaltyTerminateAndCount(ss, ws, Gs) {
+        return ss && (this.finderPenaltyAddHistory(ws, Gs), ws = 0), ws += this.size, this.finderPenaltyAddHistory(ws, Gs), this.finderPenaltyCountPatterns(Gs)
       }
-      finderPenaltyAddHistory(NN, nN) {
-        0 === nN[0] && (NN += this.size), nN.pop(), nN.unshift(NN)
+      finderPenaltyAddHistory(ss, ws) {
+        0 === ws[0] && (ss += this.size), ws.pop(), ws.unshift(ss)
       }
     }
 
-    function TN(NN, nN, eN) {
-      if (nN < 0 || nN > 31 || NN >>> nN !== 0) throw new RangeError("Value out of range");
-      for (let tN = nN - 1; tN >= 0; tN--) eN.push(NN >>> tN & 1)
+    function Qs(ss, ws, Gs) {
+      if (ws < 0 || ws > 31 || ss >>> ws !== 0) throw new RangeError("Value out of range");
+      for (let us = ws - 1; us >= 0; us--) Gs.push(ss >>> us & 1)
     }
 
-    function hN(NN, nN) {
-      return 0 !== (NN >>> nN & 1)
+    function Ms(ss, ws) {
+      return 0 !== (ss >>> ws & 1)
     }
-    class RN {
-      constructor(NN, nN, eN) {
-        if (this.mode = NN, this.numChars = nN, this.bitData = eN, nN < 0) throw new RangeError("Invalid argument");
-        this.bitData = eN.slice()
+    class ls {
+      constructor(ss, ws, Gs) {
+        if (this.mode = ss, this.numChars = ws, this.bitData = Gs, ws < 0) throw new RangeError("Invalid argument");
+        this.bitData = Gs.slice()
       }
       getData() {
         return this.bitData.slice()
       }
     }
-    const XN = [1, 10, 12, 14],
-      YN = [2, 9, 11, 13],
-      gN = [4, 8, 16, 16];
+    const Cs = [1, 10, 12, 14],
+      ms = [2, 9, 11, 13],
+      gs = [4, 8, 16, 16];
 
-    function JN(NN, nN) {
-      return NN[Math.floor((nN + 7) / 17) + 1]
+    function rs(ss, ws) {
+      return ss[Math.floor((ws + 7) / 17) + 1]
     }
 
-    function iN(NN) {
-      const nN = [];
-      for (const eN of NN) TN(eN, 8, nN);
-      return new RN(gN, NN.length, nN)
+    function Ds(ss) {
+      const ws = [];
+      for (const Gs of ss) Qs(Gs, 8, ws);
+      return new ls(gs, ss.length, ws)
     }
 
-    function wN(NN) {
-      if (!bN(NN)) throw new RangeError("String contains non-numeric characters");
-      const nN = [];
-      for (let eN = 0; eN < NN.length;) {
-        const tN = Math.min(NN.length - eN, 3);
-        TN(Number.parseInt(NN.substring(eN, eN + tN), 10), 3 * tN + 1, nN), eN += tN
+    function ys(ss) {
+      if (!zs(ss)) throw new RangeError("String contains non-numeric characters");
+      const ws = [];
+      for (let Gs = 0; Gs < ss.length;) {
+        const us = Math.min(ss.length - Gs, 3);
+        Qs(Number.parseInt(ss.substring(Gs, Gs + us), 10), 3 * us + 1, ws), Gs += us
       }
-      return new RN(XN, NN.length, nN)
+      return new ls(Cs, ss.length, ws)
     }
 
-    function ZN(NN) {
-      if (!GN(NN)) throw new RangeError("String contains unencodable characters in alphanumeric mode");
-      const nN = [];
-      let eN;
-      for (eN = 0; eN + 2 <= NN.length; eN += 2) {
-        let tN = 45 * fN.indexOf(NN.charAt(eN));
-        tN += fN.indexOf(NN.charAt(eN + 1)), TN(tN, 11, nN)
+    function Fs(ss) {
+      if (!Os(ss)) throw new RangeError("String contains unencodable characters in alphanumeric mode");
+      const ws = [];
+      let Gs;
+      for (Gs = 0; Gs + 2 <= ss.length; Gs += 2) {
+        let us = 45 * Zs.indexOf(ss.charAt(Gs));
+        us += Zs.indexOf(ss.charAt(Gs + 1)), Qs(us, 11, ws)
       }
-      return eN < NN.length && TN(fN.indexOf(NN.charAt(eN)), 6, nN), new RN(YN, NN.length, nN)
+      return Gs < ss.length && Qs(Zs.indexOf(ss.charAt(Gs)), 6, ws), new ls(ms, ss.length, ws)
     }
 
-    function bN(NN) {
-      return HN.test(NN)
+    function zs(ss) {
+      return bs.test(ss)
     }
 
-    function GN(NN) {
-      return FN.test(NN)
+    function Os(ss) {
+      return os.test(ss)
     }
 
-    function sN(NN, nN) {
-      let eN = 0;
-      for (const tN of NN) {
-        const NN = JN(tN.mode, nN);
-        if (tN.numChars >= 1 << NN) return Number.POSITIVE_INFINITY;
-        eN += 4 + NN + tN.bitData.length
+    function Is(ss, ws) {
+      let Gs = 0;
+      for (const us of ss) {
+        const ss = rs(us.mode, ws);
+        if (us.numChars >= 1 << ss) return Number.POSITIVE_INFINITY;
+        Gs += 4 + ss + us.bitData.length
       }
-      return eN
+      return Gs
     }
 
-    function cN(NN) {
-      NN = encodeURI(NN);
-      const nN = [];
-      for (let eN = 0; eN < NN.length; eN++) "%" !== NN.charAt(eN) ? nN.push(NN.charCodeAt(eN)) : (nN.push(Number.parseInt(NN.substring(eN + 1, eN + 3), 16)), eN += 2);
-      return nN
+    function es(ss) {
+      ss = encodeURI(ss);
+      const ws = [];
+      for (let Gs = 0; Gs < ss.length; Gs++) "%" !== ss.charAt(Gs) ? ws.push(ss.charCodeAt(Gs)) : (ws.push(Number.parseInt(ss.substring(Gs + 1, Gs + 3), 16)), Gs += 2);
+      return ws
     }
 
-    function oN(NN) {
-      if (NN < rN || NN > dN) throw new RangeError("Version number out of range");
-      let nN = (16 * NN + 128) * NN + 64;
-      if (NN >= 2) {
-        const eN = Math.floor(NN / 7) + 2;
-        nN -= (25 * eN - 10) * eN - 55, NN >= 7 && (nN -= 36)
+    function Bs(ss) {
+      if (ss < Us || ss > Ps) throw new RangeError("Version number out of range");
+      let ws = (16 * ss + 128) * ss + 64;
+      if (ss >= 2) {
+        const Gs = Math.floor(ss / 7) + 2;
+        ws -= (25 * Gs - 10) * Gs - 55, ss >= 7 && (ws -= 36)
       }
-      return nN
+      return ws
     }
 
-    function yN(NN, nN) {
-      return Math.floor(oN(NN) / 8) - LN[nN[0]][NN] * BN[nN[0]][NN]
+    function Hs(ss, ws) {
+      return Math.floor(Bs(ss) / 8) - xs[ws[0]][ss] * qs[ws[0]][ss]
     }
 
-    function CN(NN, nN) {
-      const eN = nN.map((NN => 0));
-      for (const tN of NN) {
-        const NN = tN ^ eN.shift();
-        eN.push(0), nN.forEach(((nN, tN) => eN[tN] ^= MN(nN, NN)))
+    function Ts(ss, ws) {
+      const Gs = ws.map((ss => 0));
+      for (const us of ss) {
+        const ss = us ^ Gs.shift();
+        Gs.push(0), ws.forEach(((ws, us) => Gs[us] ^= hs(ws, ss)))
       }
-      return eN
+      return Gs
     }
 
-    function MN(NN, nN) {
-      if (NN >>> 8 !== 0 || nN >>> 8 !== 0) throw new RangeError("Byte out of range");
-      let eN = 0;
-      for (let tN = 7; tN >= 0; tN--) eN = eN << 1 ^ 285 * (eN >>> 7), eN ^= (nN >>> tN & 1) * NN;
-      return eN
+    function hs(ss, ws) {
+      if (ss >>> 8 !== 0 || ws >>> 8 !== 0) throw new RangeError("Byte out of range");
+      let Gs = 0;
+      for (let us = 7; us >= 0; us--) Gs = Gs << 1 ^ 285 * (Gs >>> 7), Gs ^= (ws >>> us & 1) * ss;
+      return Gs
     }
 
-    function DN(NN, nN) {
+    function Ss(ss, ws) {
       const {
-        ecc: eN = "L",
-        boostEcc: HN = !1,
-        minVersion: FN = 1,
-        maxVersion: fN = 40,
-        maskPattern: LN = -1,
-        border: BN = 1
-      } = nN || {}, hN = "string" === typeof NN ? "" === (RN = NN) ? [] : bN(RN) ? [wN(RN)] : GN(RN) ? [ZN(RN)] : [iN(cN(RN))] : Array.isArray(NN) ? [iN(NN)] : void 0;
-      var RN;
-      if (!hN) throw new Error("uqr only supports encoding string and binary data, but got: " + typeof NN);
-      const XN = function(NN, nN) {
-          let eN, tN, KN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
-            HN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 40,
-            FN = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
-            fN = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
-          if (!(rN <= KN && KN <= HN && HN <= dN) || FN < -1 || FN > 7) throw new RangeError("Invalid value");
-          for (eN = KN;; eN++) {
-            const ON = 8 * yN(eN, nN),
-              VN = sN(NN, eN);
-            if (VN <= ON) {
-              tN = VN;
+        ecc: Gs = "L",
+        boostEcc: bs = !1,
+        minVersion: os = 1,
+        maxVersion: Zs = 40,
+        maskPattern: xs = -1,
+        border: qs = 1
+      } = ws || {}, Ms = "string" === typeof ss ? "" === (ls = ss) ? [] : zs(ls) ? [ys(ls)] : Os(ls) ? [Fs(ls)] : [Ds(es(ls))] : Array.isArray(ss) ? [Ds(ss)] : void 0;
+      var ls;
+      if (!Ms) throw new Error("uqr only supports encoding string and binary data, but got: " + typeof ss);
+      const Cs = function(ss, ws) {
+          let Gs, us, Ks = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
+            bs = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 40,
+            os = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
+            Zs = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
+          if (!(Us <= Ks && Ks <= bs && bs <= Ps) || os < -1 || os > 7) throw new RangeError("Invalid value");
+          for (Gs = Ks;; Gs++) {
+            const ns = 8 * Hs(Gs, ws),
+              cs = Is(ss, Gs);
+            if (cs <= ns) {
+              us = cs;
               break
             }
-            if (eN >= HN) throw new RangeError("Data too long")
+            if (Gs >= bs) throw new RangeError("Data too long")
           }
-          for (const rN of [ON, VN, uN]) fN && tN <= 8 * yN(eN, rN) && (nN = rN);
-          const LN = [];
-          for (const ON of NN) {
-            TN(ON.mode[0], 4, LN), TN(ON.numChars, JN(ON.mode, eN), LN);
-            for (const NN of ON.getData()) LN.push(NN)
+          for (const Us of [ns, cs, Es]) Zs && us <= 8 * Hs(Gs, Us) && (ws = Us);
+          const xs = [];
+          for (const ns of ss) {
+            Qs(ns.mode[0], 4, xs), Qs(ns.numChars, rs(ns.mode, Gs), xs);
+            for (const ss of ns.getData()) xs.push(ss)
           }
-          const BN = 8 * yN(eN, nN);
-          TN(0, Math.min(4, BN - LN.length), LN), TN(0, (8 - LN.length % 8) % 8, LN);
-          for (let ON = 236; LN.length < BN; ON ^= 253) TN(ON, 8, LN);
-          const hN = Array.from({
-            length: Math.ceil(LN.length / 8)
+          const qs = 8 * Hs(Gs, ws);
+          Qs(0, Math.min(4, qs - xs.length), xs), Qs(0, (8 - xs.length % 8) % 8, xs);
+          for (let ns = 236; xs.length < qs; ns ^= 253) Qs(ns, 8, xs);
+          const Ms = Array.from({
+            length: Math.ceil(xs.length / 8)
           }, (() => 0));
-          return LN.forEach(((NN, nN) => hN[nN >>> 3] |= NN << 7 - (7 & nN))), new jN(eN, nN, hN, FN)
-        }(hN, KN[eN], FN, fN, LN, HN),
-        YN = function(NN) {
-          let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-          if (!nN) return NN;
+          return xs.forEach(((ss, ws) => Ms[ws >>> 3] |= ss << 7 - (7 & ws))), new ks(Gs, ws, Ms, os)
+        }(Ms, Ks[Gs], os, Zs, xs, bs),
+        ms = function(ss) {
+          let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+          if (!ws) return ss;
           const {
-            size: eN
-          } = NN, ON = eN + 2 * nN;
-          NN.size = ON, NN.data.forEach((NN => {
-            for (let eN = 0; eN < nN; eN++) NN.unshift(!1), NN.push(!1)
+            size: Gs
+          } = ss, ns = Gs + 2 * ws;
+          ss.size = ns, ss.data.forEach((ss => {
+            for (let Gs = 0; Gs < ws; Gs++) ss.unshift(!1), ss.push(!1)
           }));
-          for (let tN = 0; tN < nN; tN++) NN.data.unshift(Array.from({
-            length: ON
-          }, (NN => !1))), NN.data.push(Array.from({
-            length: ON
-          }, (NN => !1)));
-          const VN = tN.Border;
-          NN.types.forEach((NN => {
-            for (let eN = 0; eN < nN; eN++) NN.unshift(VN), NN.push(VN)
+          for (let us = 0; us < ws; us++) ss.data.unshift(Array.from({
+            length: ns
+          }, (ss => !1))), ss.data.push(Array.from({
+            length: ns
+          }, (ss => !1)));
+          const cs = us.Border;
+          ss.types.forEach((ss => {
+            for (let Gs = 0; Gs < ws; Gs++) ss.unshift(cs), ss.push(cs)
           }));
-          for (let tN = 0; tN < nN; tN++) NN.types.unshift(Array.from({
-            length: ON
-          }, (NN => VN))), NN.types.push(Array.from({
-            length: ON
-          }, (NN => VN)));
-          return NN
+          for (let us = 0; us < ws; us++) ss.types.unshift(Array.from({
+            length: ns
+          }, (ss => cs))), ss.types.push(Array.from({
+            length: ns
+          }, (ss => cs)));
+          return ss
         }({
-          version: XN.version,
-          maskPattern: XN.mask,
-          size: XN.size,
-          data: XN.modules,
-          types: XN.types
-        }, BN);
-      return nN?.invert && (YN.data = YN.data.map((NN => NN.map((NN => !NN))))), nN?.onEncoded?.(YN), YN
+          version: Cs.version,
+          maskPattern: Cs.mask,
+          size: Cs.size,
+          data: Cs.modules,
+          types: Cs.types
+        }, qs);
+      return ws?.invert && (ms.data = ms.data.map((ss => ss.map((ss => !ss))))), ws?.onEncoded?.(ms), ms
     }
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

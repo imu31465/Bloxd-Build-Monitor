@@ -1,127 +1,127 @@
 export const id = 302;
 export const ids = [302, 307, 311];
 export const modules = {
-  45016: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => uN,
-      f: () => KN
+  44759: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => Es,
+      g: () => Ks
     });
-    var tN = eN(42991),
-      ON = eN(44795),
-      VN = eN(44986),
-      uN = {};
-    class KN {
-      constructor(NN) {
-        this.attachedToElement = !1, this.attached = {}, this.camera = NN, this.checkInputs = () => {}
+    var us = Gs(42727),
+      ns = Gs(44535),
+      cs = Gs(44732),
+      Es = {};
+    class Ks {
+      constructor(ss) {
+        this.attachedToElement = !1, this.attached = {}, this.camera = ss, this.checkInputs = () => {}
       }
-      add(NN) {
-        const nN = NN.getSimpleName();
-        this.attached[nN] ? tN.c.Warn("camera input of type " + nN + " already exists on camera") : (this.attached[nN] = NN, NN.camera = this.camera, NN.checkInputs && (this.checkInputs = this._addCheckInputs(NN.checkInputs.bind(NN))), this.attachedToElement && NN.attachControl(this.noPreventDefault))
+      add(ss) {
+        const ws = ss.getSimpleName();
+        this.attached[ws] ? us.c.Warn("camera input of type " + ws + " already exists on camera") : (this.attached[ws] = ss, ss.camera = this.camera, ss.checkInputs && (this.checkInputs = this._addCheckInputs(ss.checkInputs.bind(ss))), this.attachedToElement && ss.attachControl(this.noPreventDefault))
       }
-      remove(NN) {
-        for (const nN in this.attached) {
-          const eN = this.attached[nN];
-          if (eN === NN) return eN.detachControl(), eN.camera = null, delete this.attached[nN], void this.rebuildInputCheck()
+      remove(ss) {
+        for (const ws in this.attached) {
+          const Gs = this.attached[ws];
+          if (Gs === ss) return Gs.detachControl(), Gs.camera = null, delete this.attached[ws], void this.rebuildInputCheck()
         }
       }
-      removeByType(NN) {
-        for (const nN in this.attached) {
-          const eN = this.attached[nN];
-          eN.getClassName() === NN && (eN.detachControl(), eN.camera = null, delete this.attached[nN], this.rebuildInputCheck())
+      removeByType(ss) {
+        for (const ws in this.attached) {
+          const Gs = this.attached[ws];
+          Gs.getClassName() === ss && (Gs.detachControl(), Gs.camera = null, delete this.attached[ws], this.rebuildInputCheck())
         }
       }
-      _addCheckInputs(NN) {
-        const nN = this.checkInputs;
+      _addCheckInputs(ss) {
+        const ws = this.checkInputs;
         return () => {
-          nN(), NN()
+          ws(), ss()
         }
       }
-      attachInput(NN) {
-        this.attachedToElement && NN.attachControl(this.noPreventDefault)
+      attachInput(ss) {
+        this.attachedToElement && ss.attachControl(this.noPreventDefault)
       }
       attachElement() {
-        let NN = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
         if (!this.attachedToElement) {
-          NN = !VN.d.ForceAttachControlToAlwaysPreventDefault && NN, this.attachedToElement = !0, this.noPreventDefault = NN;
-          for (const nN in this.attached) this.attached[nN].attachControl(NN)
+          ss = !cs.e.ForceAttachControlToAlwaysPreventDefault && ss, this.attachedToElement = !0, this.noPreventDefault = ss;
+          for (const ws in this.attached) this.attached[ws].attachControl(ss)
         }
       }
       detachElement() {
-        let NN = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        for (const nN in this.attached) this.attached[nN].detachControl(), NN && (this.attached[nN].camera = null);
+        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        for (const ws in this.attached) this.attached[ws].detachControl(), ss && (this.attached[ws].camera = null);
         this.attachedToElement = !1
       }
       rebuildInputCheck() {
         this.checkInputs = () => {};
-        for (const NN in this.attached) {
-          const nN = this.attached[NN];
-          nN.checkInputs && (this.checkInputs = this._addCheckInputs(nN.checkInputs.bind(nN)))
+        for (const ss in this.attached) {
+          const ws = this.attached[ss];
+          ws.checkInputs && (this.checkInputs = this._addCheckInputs(ws.checkInputs.bind(ws)))
         }
       }
       clear() {
         this.attachedToElement && this.detachElement(!0), this.attached = {}, this.attachedToElement = !1, this.checkInputs = () => {}
       }
-      serialize(NN) {
-        const nN = {};
-        for (const eN in this.attached) {
-          const NN = this.attached[eN],
-            tN = ON.b.Serialize(NN);
-          nN[NN.getClassName()] = tN
+      serialize(ss) {
+        const ws = {};
+        for (const Gs in this.attached) {
+          const ss = this.attached[Gs],
+            us = ns.b.Serialize(ss);
+          ws[ss.getClassName()] = us
         }
-        NN.inputsmgr = nN
+        ss.inputsmgr = ws
       }
-      parse(NN) {
-        const nN = NN.inputsmgr;
-        if (nN) {
+      parse(ss) {
+        const ws = ss.inputsmgr;
+        if (ws) {
           this.clear();
-          for (const NN in nN) {
-            const eN = uN[NN];
-            if (eN) {
-              const tN = nN[NN],
-                VN = ON.b.Parse((() => new eN), tN, null);
-              this.add(VN)
+          for (const ss in ws) {
+            const Gs = Es[ss];
+            if (Gs) {
+              const us = ws[ss],
+                cs = ns.b.Parse((() => new Gs), us, null);
+              this.add(cs)
             }
           }
         } else
-          for (const eN in this.attached) {
-            const nN = uN[this.attached[eN].getClassName()];
-            if (nN) {
-              const tN = ON.b.Parse((() => new nN), NN, null);
-              this.remove(this.attached[eN]), this.add(tN)
+          for (const Gs in this.attached) {
+            const ws = Es[this.attached[Gs].getClassName()];
+            if (ws) {
+              const us = ns.b.Parse((() => new ws), ss, null);
+              this.remove(this.attached[Gs]), this.add(us)
             }
           }
       }
     }
   },
-  45022: (NN, nN, eN) => {
-    eN.d(nN, {
-      b: () => tN.b
+  44764: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => us.d
     });
-    var tN = eN(45025);
-    (0, tN.c)()
+    var us = Gs(44767);
+    (0, us.e)()
   },
-  45025: (NN, nN, eN) => {
-    eN.d(nN, {
-      b: () => fN,
-      c: () => dN
+  44767: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => Zs,
+      e: () => Ps
     });
-    var tN = eN(44781),
-      ON = eN(44785),
-      VN = eN(41256),
-      uN = eN(41365),
-      KN = eN(45031),
-      HN = eN(44993),
-      FN = eN(41304);
-    let fN = (() => {
-        var NN;
-        let nN, eN, HN = KN.e,
-          FN = [],
-          fN = [],
-          rN = [],
-          dN = [];
-        return NN = class extends HN {
-          constructor(NN, nN, eN, ON) {
-            super(NN, eN, ON), this.groundColor = (0, tN.m)(this, FN, new uN.d(0, 0, 0)), this.direction = ((0, tN.m)(this, fN), (0, tN.m)(this, rN, void 0)), (0, tN.m)(this, dN), this.direction = nN || VN.q.Up()
+    var us = Gs(44511),
+      ns = Gs(44513),
+      cs = Gs(41092),
+      Es = Gs(41193),
+      Ks = Gs(44772),
+      bs = Gs(44736),
+      os = Gs(41135);
+    let Zs = (() => {
+        var ss;
+        let ws, Gs, bs = Ks.e,
+          os = [],
+          Zs = [],
+          Us = [],
+          Ps = [];
+        return ss = class extends bs {
+          constructor(ss, ws, Gs, ns) {
+            super(ss, Gs, ns), this.groundColor = (0, us.g)(this, os, new Es.d(0, 0, 0)), this.direction = ((0, us.g)(this, Zs), (0, us.g)(this, Us, void 0)), (0, us.g)(this, Ps), this.direction = ws || cs.o.Up()
           }
           _buildUniformLayout() {
             this._uniformBuffer.addUniform("vLightData", 4), this._uniformBuffer.addUniform("vLightDiffuse", 4), this._uniformBuffer.addUniform("vLightSpecular", 4), this._uniformBuffer.addUniform("vLightGround", 3), this._uniformBuffer.addUniform("shadowsInfo", 3), this._uniformBuffer.addUniform("depthValues", 2), this._uniformBuffer.create()
@@ -129,499 +129,499 @@ export const modules = {
           getClassName() {
             return "HemisphericLight"
           }
-          setDirectionToTarget(NN) {
-            return this.direction = VN.q.Normalize(NN.subtract(VN.q.Zero())), this.direction
+          setDirectionToTarget(ss) {
+            return this.direction = cs.o.Normalize(ss.subtract(cs.o.Zero())), this.direction
           }
           getShadowGenerator() {
             return null
           }
-          transferToEffect(NN, nN) {
-            const eN = VN.q.Normalize(this.direction);
-            return this._uniformBuffer.updateFloat4("vLightData", eN.x, eN.y, eN.z, 0, nN), this._uniformBuffer.updateColor3("vLightGround", this.groundColor.scale(this.intensity), nN), this
+          transferToEffect(ss, ws) {
+            const Gs = cs.o.Normalize(this.direction);
+            return this._uniformBuffer.updateFloat4("vLightData", Gs.x, Gs.y, Gs.z, 0, ws), this._uniformBuffer.updateColor3("vLightGround", this.groundColor.scale(this.intensity), ws), this
           }
-          transferToNodeMaterialEffect(NN, nN) {
-            const eN = VN.q.Normalize(this.direction);
-            return NN.setFloat3(nN, eN.x, eN.y, eN.z), this
+          transferToNodeMaterialEffect(ss, ws) {
+            const Gs = cs.o.Normalize(this.direction);
+            return ss.setFloat3(ws, Gs.x, Gs.y, Gs.z), this
           }
           computeWorldMatrix() {
-            return this._worldMatrix || (this._worldMatrix = VN.d.Identity()), this._worldMatrix
+            return this._worldMatrix || (this._worldMatrix = cs.d.Identity()), this._worldMatrix
           }
           getTypeID() {
-            return KN.e.LIGHTTYPEID_HEMISPHERICLIGHT
+            return Ks.e.LIGHTTYPEID_HEMISPHERICLIGHT
           }
-          prepareLightSpecificDefines(NN, nN) {
-            NN["HEMILIGHT" + nN] = !0
+          prepareLightSpecificDefines(ss, ws) {
+            ss["HEMILIGHT" + ws] = !0
           }
         }, (() => {
-          const VN = "function" === typeof Symbol && Symbol.metadata ? Object.create(HN[Symbol.metadata] ?? null) : void 0;
-          nN = [(0, ON.h)()], eN = [(0, ON.w)()], (0, tN.i)(null, null, nN, {
+          const cs = "function" === typeof Symbol && Symbol.metadata ? Object.create(bs[Symbol.metadata] ?? null) : void 0;
+          ws = [(0, ns.s)()], Gs = [(0, ns.L)()], (0, us.f)(null, null, ws, {
             kind: "field",
             name: "groundColor",
             static: !1,
             private: !1,
             access: {
-              has: NN => "groundColor" in NN,
-              get: NN => NN.groundColor,
-              set: (NN, nN) => {
-                NN.groundColor = nN
+              has: ss => "groundColor" in ss,
+              get: ss => ss.groundColor,
+              set: (ss, ws) => {
+                ss.groundColor = ws
               }
             },
-            metadata: VN
-          }, FN, fN), (0, tN.i)(null, null, eN, {
+            metadata: cs
+          }, os, Zs), (0, us.f)(null, null, Gs, {
             kind: "field",
             name: "direction",
             static: !1,
             private: !1,
             access: {
-              has: NN => "direction" in NN,
-              get: NN => NN.direction,
-              set: (NN, nN) => {
-                NN.direction = nN
+              has: ss => "direction" in ss,
+              get: ss => ss.direction,
+              set: (ss, ws) => {
+                ss.direction = ws
               }
             },
-            metadata: VN
-          }, rN, dN), VN && Object.defineProperty(NN, Symbol.metadata, {
+            metadata: cs
+          }, Us, Ps), cs && Object.defineProperty(ss, Symbol.metadata, {
             enumerable: !0,
             configurable: !0,
             writable: !0,
-            value: VN
+            value: cs
           })
-        })(), NN
+        })(), ss
       })(),
-      rN = !1;
+      Us = !1;
 
-    function dN() {
-      rN || (rN = !0, HN.e.AddNodeConstructor("Light_Type_3", ((NN, nN) => () => new fN(NN, VN.q.Zero(), nN))), (0, FN.e)("BABYLON.HemisphericLight", fN))
+    function Ps() {
+      Us || (Us = !0, bs.b.AddNodeConstructor("Light_Type_3", ((ss, ws) => () => new Zs(ss, cs.o.Zero(), ws))), (0, os.c)("BABYLON.HemisphericLight", Zs))
     }
   },
-  41361: (NN, nN, eN) => {
-    eN.d(nN, {
-      Color3: () => tN.d,
-      c: () => tN.f
+  41189: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      Color3: () => us.d,
+      d: () => us.e
     });
-    var tN = eN(41365);
-    (0, tN.h)()
+    var us = Gs(41193);
+    (0, us.i)()
   },
-  41956: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => ON
+  41738: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => ns
     });
-    var tN = eN(41965);
-    class ON {
-      static GetPlanes(NN) {
-        const nN = [];
-        for (let eN = 0; eN < 6; eN++) nN.push(new tN.e(0, 0, 0, 0));
-        return ON.GetPlanesToRef(NN, nN), nN
+    var us = Gs(41747);
+    class ns {
+      static GetPlanes(ss) {
+        const ws = [];
+        for (let Gs = 0; Gs < 6; Gs++) ws.push(new us.e(0, 0, 0, 0));
+        return ns.GetPlanesToRef(ss, ws), ws
       }
-      static GetNearPlaneToRef(NN, nN) {
-        const eN = NN.m;
-        nN.normal.x = eN[3] + eN[2], nN.normal.y = eN[7] + eN[6], nN.normal.z = eN[11] + eN[10], nN.d = eN[15] + eN[14], nN.normalize()
+      static GetNearPlaneToRef(ss, ws) {
+        const Gs = ss.m;
+        ws.normal.x = Gs[3] + Gs[2], ws.normal.y = Gs[7] + Gs[6], ws.normal.z = Gs[11] + Gs[10], ws.d = Gs[15] + Gs[14], ws.normalize()
       }
-      static GetFarPlaneToRef(NN, nN) {
-        const eN = NN.m;
-        nN.normal.x = eN[3] - eN[2], nN.normal.y = eN[7] - eN[6], nN.normal.z = eN[11] - eN[10], nN.d = eN[15] - eN[14], nN.normalize()
+      static GetFarPlaneToRef(ss, ws) {
+        const Gs = ss.m;
+        ws.normal.x = Gs[3] - Gs[2], ws.normal.y = Gs[7] - Gs[6], ws.normal.z = Gs[11] - Gs[10], ws.d = Gs[15] - Gs[14], ws.normalize()
       }
-      static GetLeftPlaneToRef(NN, nN) {
-        const eN = NN.m;
-        nN.normal.x = eN[3] + eN[0], nN.normal.y = eN[7] + eN[4], nN.normal.z = eN[11] + eN[8], nN.d = eN[15] + eN[12], nN.normalize()
+      static GetLeftPlaneToRef(ss, ws) {
+        const Gs = ss.m;
+        ws.normal.x = Gs[3] + Gs[0], ws.normal.y = Gs[7] + Gs[4], ws.normal.z = Gs[11] + Gs[8], ws.d = Gs[15] + Gs[12], ws.normalize()
       }
-      static GetRightPlaneToRef(NN, nN) {
-        const eN = NN.m;
-        nN.normal.x = eN[3] - eN[0], nN.normal.y = eN[7] - eN[4], nN.normal.z = eN[11] - eN[8], nN.d = eN[15] - eN[12], nN.normalize()
+      static GetRightPlaneToRef(ss, ws) {
+        const Gs = ss.m;
+        ws.normal.x = Gs[3] - Gs[0], ws.normal.y = Gs[7] - Gs[4], ws.normal.z = Gs[11] - Gs[8], ws.d = Gs[15] - Gs[12], ws.normalize()
       }
-      static GetTopPlaneToRef(NN, nN) {
-        const eN = NN.m;
-        nN.normal.x = eN[3] - eN[1], nN.normal.y = eN[7] - eN[5], nN.normal.z = eN[11] - eN[9], nN.d = eN[15] - eN[13], nN.normalize()
+      static GetTopPlaneToRef(ss, ws) {
+        const Gs = ss.m;
+        ws.normal.x = Gs[3] - Gs[1], ws.normal.y = Gs[7] - Gs[5], ws.normal.z = Gs[11] - Gs[9], ws.d = Gs[15] - Gs[13], ws.normalize()
       }
-      static GetBottomPlaneToRef(NN, nN) {
-        const eN = NN.m;
-        nN.normal.x = eN[3] + eN[1], nN.normal.y = eN[7] + eN[5], nN.normal.z = eN[11] + eN[9], nN.d = eN[15] + eN[13], nN.normalize()
+      static GetBottomPlaneToRef(ss, ws) {
+        const Gs = ss.m;
+        ws.normal.x = Gs[3] + Gs[1], ws.normal.y = Gs[7] + Gs[5], ws.normal.z = Gs[11] + Gs[9], ws.d = Gs[15] + Gs[13], ws.normalize()
       }
-      static GetPlanesToRef(NN, nN) {
-        ON.GetNearPlaneToRef(NN, nN[0]), ON.GetFarPlaneToRef(NN, nN[1]), ON.GetLeftPlaneToRef(NN, nN[2]), ON.GetRightPlaneToRef(NN, nN[3]), ON.GetTopPlaneToRef(NN, nN[4]), ON.GetBottomPlaneToRef(NN, nN[5])
+      static GetPlanesToRef(ss, ws) {
+        ns.GetNearPlaneToRef(ss, ws[0]), ns.GetFarPlaneToRef(ss, ws[1]), ns.GetLeftPlaneToRef(ss, ws[2]), ns.GetRightPlaneToRef(ss, ws[3]), ns.GetTopPlaneToRef(ss, ws[4]), ns.GetBottomPlaneToRef(ss, ws[5])
       }
-      static IsPointInFrustum(NN, nN) {
-        for (let eN = 0; eN < 6; eN++)
-          if (nN[eN].dotCoordinate(NN) < 0) return !1;
+      static IsPointInFrustum(ss, ws) {
+        for (let Gs = 0; Gs < 6; Gs++)
+          if (ws[Gs].dotCoordinate(ss) < 0) return !1;
         return !0
       }
     }
   },
-  41965: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => ON
+  41747: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => ns
     });
-    var tN = eN(41256);
-    class ON {
-      constructor(NN, nN, eN, ON) {
-        this.normal = new tN.q(NN, nN, eN), this.d = ON
+    var us = Gs(41092);
+    class ns {
+      constructor(ss, ws, Gs, ns) {
+        this.normal = new us.o(ss, ws, Gs), this.d = ns
       }
-      muN() {
+      MJs() {
         return [this.normal.x, this.normal.y, this.normal.z, this.d]
       }
       clone() {
-        return new ON(this.normal.x, this.normal.y, this.normal.z, this.d)
+        return new ns(this.normal.x, this.normal.y, this.normal.z, this.d)
       }
       getClassName() {
         return "Plane"
       }
       getHashCode() {
-        let NN = this.normal.getHashCode();
-        return NN = 397 * NN ^ this.d, NN
+        let ss = this.normal.getHashCode();
+        return ss = 397 * ss ^ this.d, ss
       }
       normalize() {
-        const NN = Math.sqrt(this.normal.x * this.normal.x + this.normal.y * this.normal.y + this.normal.z * this.normal.z);
-        let nN = 0;
-        return 0 !== NN && (nN = 1 / NN), this.normal.x *= nN, this.normal.y *= nN, this.normal.z *= nN, this.d *= nN, this
+        const ss = Math.sqrt(this.normal.x * this.normal.x + this.normal.y * this.normal.y + this.normal.z * this.normal.z);
+        let ws = 0;
+        return 0 !== ss && (ws = 1 / ss), this.normal.x *= ws, this.normal.y *= ws, this.normal.z *= ws, this.d *= ws, this
       }
-      transform(NN) {
-        const nN = ON._TmpMatrix;
-        NN.invertToRef(nN);
-        const eN = nN.m,
-          tN = this.normal.x,
-          VN = this.normal.y,
-          uN = this.normal.z,
-          KN = this.d,
-          HN = tN * eN[0] + VN * eN[1] + uN * eN[2] + KN * eN[3],
-          FN = tN * eN[4] + VN * eN[5] + uN * eN[6] + KN * eN[7],
-          fN = tN * eN[8] + VN * eN[9] + uN * eN[10] + KN * eN[11],
-          rN = tN * eN[12] + VN * eN[13] + uN * eN[14] + KN * eN[15];
-        return new ON(HN, FN, fN, rN)
+      transform(ss) {
+        const ws = ns._TmpMatrix;
+        ss.invertToRef(ws);
+        const Gs = ws.m,
+          us = this.normal.x,
+          cs = this.normal.y,
+          Es = this.normal.z,
+          Ks = this.d,
+          bs = us * Gs[0] + cs * Gs[1] + Es * Gs[2] + Ks * Gs[3],
+          os = us * Gs[4] + cs * Gs[5] + Es * Gs[6] + Ks * Gs[7],
+          Zs = us * Gs[8] + cs * Gs[9] + Es * Gs[10] + Ks * Gs[11],
+          Us = us * Gs[12] + cs * Gs[13] + Es * Gs[14] + Ks * Gs[15];
+        return new ns(bs, os, Zs, Us)
       }
-      dotCoordinate(NN) {
-        return this.normal.x * NN.x + this.normal.y * NN.y + this.normal.z * NN.z + this.d
+      dotCoordinate(ss) {
+        return this.normal.x * ss.x + this.normal.y * ss.y + this.normal.z * ss.z + this.d
       }
-      copyFromPoints(NN, nN, eN) {
-        const tN = nN.x - NN.x,
-          ON = nN.y - NN.y,
-          VN = nN.z - NN.z,
-          uN = eN.x - NN.x,
-          KN = eN.y - NN.y,
-          HN = eN.z - NN.z,
-          FN = ON * HN - VN * KN,
-          fN = VN * uN - tN * HN,
-          rN = tN * KN - ON * uN,
-          dN = Math.sqrt(FN * FN + fN * fN + rN * rN);
-        let LN;
-        return LN = 0 !== dN ? 1 / dN : 0, this.normal.x = FN * LN, this.normal.y = fN * LN, this.normal.z = rN * LN, this.d = -(this.normal.x * NN.x + this.normal.y * NN.y + this.normal.z * NN.z), this
+      copyFromPoints(ss, ws, Gs) {
+        const us = ws.x - ss.x,
+          ns = ws.y - ss.y,
+          cs = ws.z - ss.z,
+          Es = Gs.x - ss.x,
+          Ks = Gs.y - ss.y,
+          bs = Gs.z - ss.z,
+          os = ns * bs - cs * Ks,
+          Zs = cs * Es - us * bs,
+          Us = us * Ks - ns * Es,
+          Ps = Math.sqrt(os * os + Zs * Zs + Us * Us);
+        let xs;
+        return xs = 0 !== Ps ? 1 / Ps : 0, this.normal.x = os * xs, this.normal.y = Zs * xs, this.normal.z = Us * xs, this.d = -(this.normal.x * ss.x + this.normal.y * ss.y + this.normal.z * ss.z), this
       }
-      isFrontFacingTo(NN, nN) {
-        return tN.q.Dot(this.normal, NN) <= nN
+      isFrontFacingTo(ss, ws) {
+        return us.o.Dot(this.normal, ss) <= ws
       }
-      signedDistanceTo(NN) {
-        return tN.q.Dot(NN, this.normal) + this.d
+      signedDistanceTo(ss) {
+        return us.o.Dot(ss, this.normal) + this.d
       }
-      static FromArray(NN) {
-        return new ON(NN[0], NN[1], NN[2], NN[3])
+      static FromArray(ss) {
+        return new ns(ss[0], ss[1], ss[2], ss[3])
       }
-      static FromPoints(NN, nN, eN) {
-        const tN = new ON(0, 0, 0, 0);
-        return tN.copyFromPoints(NN, nN, eN), tN
+      static FromPoints(ss, ws, Gs) {
+        const us = new ns(0, 0, 0, 0);
+        return us.copyFromPoints(ss, ws, Gs), us
       }
-      static FromPositionAndNormal(NN, nN) {
-        const eN = new ON(0, 0, 0, 0);
-        return this.FromPositionAndNormalToRef(NN, nN, eN)
+      static FromPositionAndNormal(ss, ws) {
+        const Gs = new ns(0, 0, 0, 0);
+        return this.FromPositionAndNormalToRef(ss, ws, Gs)
       }
-      static FromPositionAndNormalToRef(NN, nN, eN) {
-        return eN.normal.bS(nN), eN.normal.normalize(), eN.d = -NN.dot(eN.normal), eN
+      static FromPositionAndNormalToRef(ss, ws, Gs) {
+        return Gs.normal.iW(ws), Gs.normal.normalize(), Gs.d = -ss.dot(Gs.normal), Gs
       }
-      static SignedDistanceToPlaneFromPositionAndNormal(NN, nN, eN) {
-        const ON = -(nN.x * NN.x + nN.y * NN.y + nN.z * NN.z);
-        return tN.q.Dot(eN, nN) + ON
+      static SignedDistanceToPlaneFromPositionAndNormal(ss, ws, Gs) {
+        const ns = -(ws.x * ss.x + ws.y * ss.y + ws.z * ss.z);
+        return us.o.Dot(Gs, ws) + ns
       }
     }
-    ON._TmpMatrix = tN.d.Identity()
+    ns._TmpMatrix = us.d.Identity()
   },
-  41252: (NN, nN, eN) => {
-    eN.r(nN), eN.d(nN, {
-      Matrix: () => tN.d,
-      Quaternion: () => tN.f,
-      RegisterMathVector: () => tN.i,
-      TmpVectors: () => tN.m,
-      Vector2: () => tN.p,
-      AB: () => tN.q,
-      Vector4: () => tN.s
+  41090: (ss, ws, Gs) => {
+    Gs.r(ws), Gs.d(ws, {
+      Matrix: () => us.d,
+      Quaternion: () => us.g,
+      RegisterMathVector: () => us.j,
+      TmpVectors: () => us.l,
+      Vector2: () => us.m,
+      AP: () => us.o,
+      Vector4: () => us.s
     });
-    var tN = eN(41256);
-    (0, tN.i)()
+    var us = Gs(41092);
+    (0, us.j)()
   },
-  42293: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => tN
+  42067: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => us
     });
-    class tN {
-      constructor(NN, nN, eN, tN) {
-        this.x = NN, this.y = nN, this.width = eN, this.height = tN
+    class us {
+      constructor(ss, ws, Gs, us) {
+        this.x = ss, this.y = ws, this.width = Gs, this.height = us
       }
-      toGlobal(NN, nN) {
-        return new tN(this.x * NN, this.y * nN, this.width * NN, this.height * nN)
+      toGlobal(ss, ws) {
+        return new us(this.x * ss, this.y * ws, this.width * ss, this.height * ws)
       }
-      toGlobalToRef(NN, nN, eN) {
-        return eN.x = this.x * NN, eN.y = this.y * nN, eN.width = this.width * NN, eN.height = this.height * nN, this
+      toGlobalToRef(ss, ws, Gs) {
+        return Gs.x = this.x * ss, Gs.y = this.y * ws, Gs.width = this.width * ss, Gs.height = this.height * ws, this
       }
       clone() {
-        return new tN(this.x, this.y, this.width, this.height)
+        return new us(this.x, this.y, this.width, this.height)
       }
     }
   },
-  45165: (NN, nN, eN) => {
-    eN.d(nN, {
-      b: () => FN
+  44905: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => os
     });
-    var tN = eN(41256),
-      ON = eN(41365),
-      VN = eN(45169),
-      uN = eN(45179),
-      KN = eN(45198);
+    var us = Gs(41092),
+      ns = Gs(41193),
+      cs = Gs(44907),
+      Es = Gs(44917),
+      Ks = Gs(44935);
 
-    function HN(NN) {
-      let nN = [0, 1, 2, 0, 2, 3, 4, 5, 6, 4, 6, 7, 8, 9, 10, 8, 10, 11, 12, 13, 14, 12, 14, 15, 16, 17, 18, 16, 18, 19, 20, 21, 22, 20, 22, 23];
-      const eN = [0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0],
-        VN = [],
-        HN = NN.width || NN.size || 1,
-        FN = NN.height || NN.size || 1,
-        fN = NN.depth || NN.size || 1,
-        rN = NN.wrap || !1;
-      let dN = void 0 === NN.topBaseAt ? 1 : NN.topBaseAt,
-        LN = void 0 === NN.bottomBaseAt ? 0 : NN.bottomBaseAt;
-      dN = (dN + 4) % 4, LN = (LN + 4) % 4;
-      let BN = [2, 0, 3, 1][dN],
-        jN = [2, 0, 1, 3][LN],
-        TN = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1];
-      if (rN) {
-        nN = [2, 3, 0, 2, 0, 1, 4, 5, 6, 4, 6, 7, 9, 10, 11, 9, 11, 8, 12, 14, 15, 12, 13, 14], TN = [-1, 1, 1, 1, 1, 1, 1, -1, 1, -1, -1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, 1, 1, 1, -1, 1, -1, -1, 1, -1, 1, -1, 1, -1, -1, 1, 1, -1, -1, 1, -1, -1, -1];
-        let NN = [
+    function bs(ss) {
+      let ws = [0, 1, 2, 0, 2, 3, 4, 5, 6, 4, 6, 7, 8, 9, 10, 8, 10, 11, 12, 13, 14, 12, 14, 15, 16, 17, 18, 16, 18, 19, 20, 21, 22, 20, 22, 23];
+      const Gs = [0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0],
+        cs = [],
+        bs = ss.width || ss.size || 1,
+        os = ss.height || ss.size || 1,
+        Zs = ss.depth || ss.size || 1,
+        Us = ss.wrap || !1;
+      let Ps = void 0 === ss.topBaseAt ? 1 : ss.topBaseAt,
+        xs = void 0 === ss.bottomBaseAt ? 0 : ss.bottomBaseAt;
+      Ps = (Ps + 4) % 4, xs = (xs + 4) % 4;
+      let qs = [2, 0, 3, 1][Ps],
+        ks = [2, 0, 1, 3][xs],
+        Qs = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1];
+      if (Us) {
+        ws = [2, 3, 0, 2, 0, 1, 4, 5, 6, 4, 6, 7, 9, 10, 11, 9, 11, 8, 12, 14, 15, 12, 13, 14], Qs = [-1, 1, 1, 1, 1, 1, 1, -1, 1, -1, -1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, 1, 1, 1, -1, 1, -1, -1, 1, -1, 1, -1, 1, -1, -1, 1, 1, -1, -1, 1, -1, -1, -1];
+        let ss = [
             [1, 1, 1],
             [-1, 1, 1],
             [-1, 1, -1],
             [1, 1, -1]
           ],
-          eN = [
+          Gs = [
             [-1, -1, 1],
             [1, -1, 1],
             [1, -1, -1],
             [-1, -1, -1]
           ];
-        const tN = [17, 18, 19, 16],
-          ON = [22, 23, 20, 21];
-        for (; BN > 0;) NN.unshift(NN.pop()), tN.unshift(tN.pop()), BN--;
-        for (; jN > 0;) eN.unshift(eN.pop()), ON.unshift(ON.pop()), jN--;
-        NN = NN.flat(), eN = eN.flat(), TN = TN.concat(NN).concat(eN), nN.push(tN[0], tN[2], tN[3], tN[0], tN[1], tN[2]), nN.push(ON[0], ON[2], ON[3], ON[0], ON[1], ON[2])
+        const us = [17, 18, 19, 16],
+          ns = [22, 23, 20, 21];
+        for (; qs > 0;) ss.unshift(ss.pop()), us.unshift(us.pop()), qs--;
+        for (; ks > 0;) Gs.unshift(Gs.pop()), ns.unshift(ns.pop()), ks--;
+        ss = ss.flat(), Gs = Gs.flat(), Qs = Qs.concat(ss).concat(Gs), ws.push(us[0], us[2], us[3], us[0], us[1], us[2]), ws.push(ns[0], ns[2], ns[3], ns[0], ns[1], ns[2])
       }
-      const hN = [HN / 2, FN / 2, fN / 2],
-        RN = TN.reduce(((NN, nN, eN) => NN.concat(nN * hN[eN % 3])), []),
-        XN = 0 === NN.sideOrientation ? 0 : NN.sideOrientation || uN.b.DEFAULTSIDE,
-        YN = NN.faceUV || new Array(6),
-        gN = NN.faceColors,
-        JN = [];
-      for (let uN = 0; uN < 6; uN++) void 0 === YN[uN] && (YN[uN] = new tN.s(0, 0, 1, 1)), gN && void 0 === gN[uN] && (gN[uN] = new ON.f(1, 1, 1, 1));
-      for (let tN = 0; tN < 6; tN++)
-        if (VN.push(YN[tN].z, KN.d ? 1 - YN[tN].w : YN[tN].w), VN.push(YN[tN].x, KN.d ? 1 - YN[tN].w : YN[tN].w), VN.push(YN[tN].x, KN.d ? 1 - YN[tN].y : YN[tN].y), VN.push(YN[tN].z, KN.d ? 1 - YN[tN].y : YN[tN].y), gN)
-          for (let NN = 0; NN < 4; NN++) JN.push(gN[tN].r, gN[tN].g, gN[tN].b, gN[tN].a);
-      uN.b._ComputeSides(XN, RN, nN, eN, VN, NN.frontUVs, NN.backUVs);
-      const iN = new uN.b;
-      if (iN.indices = nN, iN.positions = RN, iN.normals = eN, iN.uvs = VN, gN) {
-        const NN = XN === uN.b.DOUBLESIDE ? JN.concat(JN) : JN;
-        iN.colors = NN
+      const Ms = [bs / 2, os / 2, Zs / 2],
+        ls = Qs.reduce(((ss, ws, Gs) => ss.concat(ws * Ms[Gs % 3])), []),
+        Cs = 0 === ss.sideOrientation ? 0 : ss.sideOrientation || Es.e.DEFAULTSIDE,
+        ms = ss.faceUV || new Array(6),
+        gs = ss.faceColors,
+        rs = [];
+      for (let Es = 0; Es < 6; Es++) void 0 === ms[Es] && (ms[Es] = new us.s(0, 0, 1, 1)), gs && void 0 === gs[Es] && (gs[Es] = new ns.e(1, 1, 1, 1));
+      for (let us = 0; us < 6; us++)
+        if (cs.push(ms[us].z, Ks.d ? 1 - ms[us].w : ms[us].w), cs.push(ms[us].x, Ks.d ? 1 - ms[us].w : ms[us].w), cs.push(ms[us].x, Ks.d ? 1 - ms[us].y : ms[us].y), cs.push(ms[us].z, Ks.d ? 1 - ms[us].y : ms[us].y), gs)
+          for (let ss = 0; ss < 4; ss++) rs.push(gs[us].r, gs[us].g, gs[us].b, gs[us].a);
+      Es.e._ComputeSides(Cs, ls, ws, Gs, cs, ss.frontUVs, ss.backUVs);
+      const Ds = new Es.e;
+      if (Ds.indices = ws, Ds.positions = ls, Ds.normals = Gs, Ds.uvs = cs, gs) {
+        const ss = Cs === Es.e.DOUBLESIDE ? rs.concat(rs) : rs;
+        Ds.colors = ss
       }
-      return iN
+      return Ds
     }
 
-    function FN(NN) {
-      let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-        eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const tN = new VN.c(NN, eN);
-      nN.sideOrientation = VN.c._GetDefaultSideOrientation(nN.sideOrientation), tN._originalBuilderSideOrientation = nN.sideOrientation;
-      return HN(nN).applyToMesh(tN, nN.updatable), tN
+    function os(ss) {
+      let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+        Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const us = new cs.d(ss, Gs);
+      ws.sideOrientation = cs.d._GetDefaultSideOrientation(ws.sideOrientation), us._originalBuilderSideOrientation = ws.sideOrientation;
+      return bs(ws).applyToMesh(us, ws.updatable), us
     }
-    let fN = !1;
-    fN || (fN = !0, uN.b.CreateBox = HN, VN.c.CreateBox = function(NN, nN) {
-      return FN(NN, {
-        size: nN,
+    let Zs = !1;
+    Zs || (Zs = !0, Es.e.CreateBox = bs, cs.d.CreateBox = function(ss, ws) {
+      return os(ss, {
+        size: ws,
         sideOrientation: arguments.length > 4 ? arguments[4] : void 0,
         updatable: arguments.length > 3 ? arguments[3] : void 0
       }, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
     })
   },
-  45212: (NN, nN, eN) => {
-    eN.d(nN, {
-      b: () => rN
+  44952: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => Us
     });
-    var tN = eN(41256),
-      ON = eN(45169),
-      VN = eN(45179),
-      uN = eN(45214),
-      KN = eN(44917),
-      HN = eN(42991);
+    var us = Gs(41092),
+      ns = Gs(44907),
+      cs = Gs(44917),
+      Es = Gs(44960),
+      Ks = Gs(44657),
+      bs = Gs(42727);
 
-    function FN(NN) {
-      const nN = [],
-        eN = [],
-        tN = NN.lines,
-        ON = NN.colors,
-        uN = [];
-      let KN = 0;
-      for (let VN = 0; VN < tN.length; VN++) {
-        const NN = tN[VN];
-        for (let tN = 0; tN < NN.length; tN++) {
+    function os(ss) {
+      const ws = [],
+        Gs = [],
+        us = ss.lines,
+        ns = ss.colors,
+        Es = [];
+      let Ks = 0;
+      for (let cs = 0; cs < us.length; cs++) {
+        const ss = us[cs];
+        for (let us = 0; us < ss.length; us++) {
           const {
-            x: HN,
-            y: FN,
-            z: fN
-          } = NN[tN];
-          if (eN.push(HN, FN, fN), ON) {
-            const NN = ON[VN],
+            x: bs,
+            y: os,
+            z: Zs
+          } = ss[us];
+          if (Gs.push(bs, os, Zs), ns) {
+            const ss = ns[cs],
               {
-                r: nN,
-                g: eN,
-                b: KN,
-                a: HN
-              } = NN[tN];
-            uN.push(nN, eN, KN, HN)
+                r: ws,
+                g: Gs,
+                b: Ks,
+                a: bs
+              } = ss[us];
+            Es.push(ws, Gs, Ks, bs)
           }
-          tN > 0 && (nN.push(KN - 1), nN.push(KN)), KN++
+          us > 0 && (ws.push(Ks - 1), ws.push(Ks)), Ks++
         }
       }
-      const HN = new VN.b;
-      return HN.indices = nN, HN.positions = eN, ON && (HN.colors = uN), HN
+      const bs = new cs.e;
+      return bs.indices = ws, bs.positions = Gs, ns && (bs.colors = Es), bs
     }
 
-    function fN(NN) {
-      const nN = NN.dashSize || 3,
-        eN = NN.gapSize || 1,
-        ON = NN.dashNb || 200,
-        uN = NN.points,
-        KN = [],
-        HN = [],
-        FN = tN.q.Zero();
-      let fN, rN, dN, LN = 0,
-        BN = 0;
-      for (dN = 0; dN < uN.length - 1; dN++) uN[dN + 1].subtractToRef(uN[dN], FN), LN += FN.length();
-      const jN = LN / ON,
-        TN = nN * jN / (nN + eN);
-      for (dN = 0; dN < uN.length - 1; dN++) {
-        uN[dN + 1].subtractToRef(uN[dN], FN), fN = Math.floor(FN.length() / jN), FN.normalize();
-        for (let NN = 0; NN < fN; NN++) rN = jN * NN, KN.push(uN[dN].x + rN * FN.x, uN[dN].y + rN * FN.y, uN[dN].z + rN * FN.z), KN.push(uN[dN].x + (rN + TN) * FN.x, uN[dN].y + (rN + TN) * FN.y, uN[dN].z + (rN + TN) * FN.z), HN.push(BN, BN + 1), BN += 2
+    function Zs(ss) {
+      const ws = ss.dashSize || 3,
+        Gs = ss.gapSize || 1,
+        ns = ss.dashNb || 200,
+        Es = ss.points,
+        Ks = [],
+        bs = [],
+        os = us.o.Zero();
+      let Zs, Us, Ps, xs = 0,
+        qs = 0;
+      for (Ps = 0; Ps < Es.length - 1; Ps++) Es[Ps + 1].subtractToRef(Es[Ps], os), xs += os.length();
+      const ks = xs / ns,
+        Qs = ws * ks / (ws + Gs);
+      for (Ps = 0; Ps < Es.length - 1; Ps++) {
+        Es[Ps + 1].subtractToRef(Es[Ps], os), Zs = Math.floor(os.length() / ks), os.normalize();
+        for (let ss = 0; ss < Zs; ss++) Us = ks * ss, Ks.push(Es[Ps].x + Us * os.x, Es[Ps].y + Us * os.y, Es[Ps].z + Us * os.z), Ks.push(Es[Ps].x + (Us + Qs) * os.x, Es[Ps].y + (Us + Qs) * os.y, Es[Ps].z + (Us + Qs) * os.z), bs.push(qs, qs + 1), qs += 2
       }
-      const hN = new VN.b;
-      return hN.positions = KN, hN.indices = HN, hN
+      const Ms = new cs.e;
+      return Ms.positions = Ks, Ms.indices = bs, Ms
     }
 
-    function rN(NN, nN) {
-      let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const tN = nN.instance,
-        ON = nN.lines,
-        VN = nN.colors;
-      if (tN) {
-        const NN = tN.getVerticesData(KN.i.PositionKind);
-        let nN, eN;
-        VN && (nN = tN.getVerticesData(KN.i.ColorKind));
-        let uN = 0,
-          HN = 0;
-        for (let tN = 0; tN < ON.length; tN++) {
-          const KN = ON[tN];
-          for (let ON = 0; ON < KN.length; ON++) NN[uN] = KN[ON].x, NN[uN + 1] = KN[ON].y, NN[uN + 2] = KN[ON].z, VN && nN && (eN = VN[tN], nN[HN] = eN[ON].r, nN[HN + 1] = eN[ON].g, nN[HN + 2] = eN[ON].b, nN[HN + 3] = eN[ON].a, HN += 4), uN += 3
+    function Us(ss, ws) {
+      let Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const us = ws.instance,
+        ns = ws.lines,
+        cs = ws.colors;
+      if (us) {
+        const ss = us.getVerticesData(Ks.h.PositionKind);
+        let ws, Gs;
+        cs && (ws = us.getVerticesData(Ks.h.ColorKind));
+        let Es = 0,
+          bs = 0;
+        for (let us = 0; us < ns.length; us++) {
+          const Ks = ns[us];
+          for (let ns = 0; ns < Ks.length; ns++) ss[Es] = Ks[ns].x, ss[Es + 1] = Ks[ns].y, ss[Es + 2] = Ks[ns].z, cs && ws && (Gs = cs[us], ws[bs] = Gs[ns].r, ws[bs + 1] = Gs[ns].g, ws[bs + 2] = Gs[ns].b, ws[bs + 3] = Gs[ns].a, bs += 4), Es += 3
         }
-        return tN.updateVerticesData(KN.i.PositionKind, NN, !1, !1), VN && nN && tN.updateVerticesData(KN.i.ColorKind, nN, !1, !1), tN.refreshBoundingInfo(), tN
+        return us.updateVerticesData(Ks.h.PositionKind, ss, !1, !1), cs && ws && us.updateVerticesData(Ks.h.ColorKind, ws, !1, !1), us.refreshBoundingInfo(), us
       }
-      const HN = !!VN,
-        fN = new uN.c(NN, eN, null, void 0, void 0, HN, nN.useVertexAlpha, nN.material);
-      return FN(nN).applyToMesh(fN, nN.updatable), fN
+      const bs = !!cs,
+        Zs = new Es.d(ss, Gs, null, void 0, void 0, bs, ws.useVertexAlpha, ws.material);
+      return os(ws).applyToMesh(Zs, ws.updatable), Zs
     }
 
-    function dN(NN, nN) {
-      let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const tN = nN.colors ? [nN.colors] : null;
-      return rN(NN, {
-        lines: [nN.points],
-        updatable: nN.updatable,
-        instance: nN.instance,
-        colors: tN,
-        useVertexAlpha: nN.useVertexAlpha,
-        material: nN.material
-      }, eN)
+    function Ps(ss, ws) {
+      let Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const us = ws.colors ? [ws.colors] : null;
+      return Us(ss, {
+        lines: [ws.points],
+        updatable: ws.updatable,
+        instance: ws.instance,
+        colors: us,
+        useVertexAlpha: ws.useVertexAlpha,
+        material: ws.material
+      }, Gs)
     }
 
-    function LN(NN, nN) {
-      let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const VN = nN.points,
-        KN = nN.instance,
-        FN = nN.gapSize || 1,
-        rN = nN.dashSize || 3;
-      if (KN) {
-        const NN = NN => {
-          const nN = tN.q.Zero(),
-            eN = NN.length / 6;
-          let ON, uN, HN, FN, fN = 0,
-            rN = 0;
-          for (HN = 0; HN < VN.length - 1; HN++) VN[HN + 1].subtractToRef(VN[HN], nN), fN += nN.length();
-          const dN = fN / eN,
-            LN = KN._creationDataStorage.dashSize,
-            BN = LN * dN / (LN + KN._creationDataStorage.gapSize);
-          for (HN = 0; HN < VN.length - 1; HN++)
-            for (VN[HN + 1].subtractToRef(VN[HN], nN), ON = Math.floor(nN.length() / dN), nN.normalize(), FN = 0; FN < ON && rN < NN.length;) uN = dN * FN, NN[rN] = VN[HN].x + uN * nN.x, NN[rN + 1] = VN[HN].y + uN * nN.y, NN[rN + 2] = VN[HN].z + uN * nN.z, NN[rN + 3] = VN[HN].x + (uN + BN) * nN.x, NN[rN + 4] = VN[HN].y + (uN + BN) * nN.y, NN[rN + 5] = VN[HN].z + (uN + BN) * nN.z, rN += 6, FN++;
-          for (; rN < NN.length;) NN[rN] = VN[HN].x, NN[rN + 1] = VN[HN].y, NN[rN + 2] = VN[HN].z, rN += 3
+    function xs(ss, ws) {
+      let Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const cs = ws.points,
+        Ks = ws.instance,
+        os = ws.gapSize || 1,
+        Us = ws.dashSize || 3;
+      if (Ks) {
+        const ss = ss => {
+          const ws = us.o.Zero(),
+            Gs = ss.length / 6;
+          let ns, Es, bs, os, Zs = 0,
+            Us = 0;
+          for (bs = 0; bs < cs.length - 1; bs++) cs[bs + 1].subtractToRef(cs[bs], ws), Zs += ws.length();
+          const Ps = Zs / Gs,
+            xs = Ks._creationDataStorage.dashSize,
+            qs = xs * Ps / (xs + Ks._creationDataStorage.gapSize);
+          for (bs = 0; bs < cs.length - 1; bs++)
+            for (cs[bs + 1].subtractToRef(cs[bs], ws), ns = Math.floor(ws.length() / Ps), ws.normalize(), os = 0; os < ns && Us < ss.length;) Es = Ps * os, ss[Us] = cs[bs].x + Es * ws.x, ss[Us + 1] = cs[bs].y + Es * ws.y, ss[Us + 2] = cs[bs].z + Es * ws.z, ss[Us + 3] = cs[bs].x + (Es + qs) * ws.x, ss[Us + 4] = cs[bs].y + (Es + qs) * ws.y, ss[Us + 5] = cs[bs].z + (Es + qs) * ws.z, Us += 6, os++;
+          for (; Us < ss.length;) ss[Us] = cs[bs].x, ss[Us + 1] = cs[bs].y, ss[Us + 2] = cs[bs].z, Us += 3
         };
-        return (nN.dashNb || nN.dashSize || nN.gapSize || nN.useVertexAlpha || nN.material) && HN.c.Warn("You have used an option other than points with the instance option. Please be aware that these other options will be ignored."), KN.updateMeshPositions(NN, !1), KN
+        return (ws.dashNb || ws.dashSize || ws.gapSize || ws.useVertexAlpha || ws.material) && bs.c.Warn("You have used an option other than points with the instance option. Please be aware that these other options will be ignored."), Ks.updateMeshPositions(ss, !1), Ks
       }
-      const dN = new uN.c(NN, eN, null, void 0, void 0, void 0, nN.useVertexAlpha, nN.material);
-      return fN(nN).applyToMesh(dN, nN.updatable), dN._creationDataStorage = new ON.j, dN._creationDataStorage.dashSize = rN, dN._creationDataStorage.gapSize = FN, dN
+      const Ps = new Es.d(ss, Gs, null, void 0, void 0, void 0, ws.useVertexAlpha, ws.material);
+      return Zs(ws).applyToMesh(Ps, ws.updatable), Ps._creationDataStorage = new ns.h, Ps._creationDataStorage.dashSize = Us, Ps._creationDataStorage.gapSize = os, Ps
     }
-    let BN = !1;
-    BN || (BN = !0, VN.b.CreateLineSystem = FN, VN.b.CreateDashedLines = fN, ON.c.CreateLines = function(NN, nN) {
-      return dN(NN, {
-        points: nN,
+    let qs = !1;
+    qs || (qs = !0, cs.e.CreateLineSystem = os, cs.e.CreateDashedLines = Zs, ns.d.CreateLines = function(ss, ws) {
+      return Ps(ss, {
+        points: ws,
         updatable: arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
         instance: arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null
       }, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
-    }, ON.c.CreateDashedLines = function(NN, nN, eN, tN, ON) {
-      return LN(NN, {
-        points: nN,
-        dashSize: eN,
-        gapSize: tN,
-        dashNb: ON,
+    }, ns.d.CreateDashedLines = function(ss, ws, Gs, us, ns) {
+      return xs(ss, {
+        points: ws,
+        dashSize: Gs,
+        gapSize: us,
+        dashNb: ns,
         updatable: arguments.length > 6 ? arguments[6] : void 0,
         instance: arguments.length > 7 ? arguments[7] : void 0
       }, arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null)
     })
   },
-  45214: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => dN,
-      e: () => jN
+  44960: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => Ps,
+      f: () => ks
     });
-    var tN, ON, VN = eN(41365),
-      uN = eN(44917),
-      KN = eN(45169),
-      HN = eN(45220),
-      FN = eN(45063),
-      fN = eN(45228),
-      rN = eN(44658);
-    class dN extends KN.c {
-      _isShaderMaterial(NN) {
-        return !!NN && "ShaderMaterial" === NN.getClassName()
+    var us, ns, cs = Gs(41193),
+      Es = Gs(44657),
+      Ks = Gs(44907),
+      bs = Gs(44969),
+      os = Gs(44796),
+      Zs = Gs(44976),
+      Us = Gs(44391);
+    class Ps extends Ks.d {
+      _isShaderMaterial(ss) {
+        return !!ss && "ShaderMaterial" === ss.getClassName()
       }
-      constructor(NN) {
-        let nN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
-          tN = arguments.length > 5 ? arguments[5] : void 0,
-          ON = arguments.length > 6 ? arguments[6] : void 0,
-          KN = arguments.length > 7 ? arguments[7] : void 0;
-        super(NN, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null, nN, arguments.length > 4 ? arguments[4] : void 0), this.useVertexColor = tN, this.useVertexAlpha = ON, this.color = new VN.d(1, 1, 1), this.alpha = 1, this._shaderLanguage = 0, this._ownsMaterial = !1, nN && (this.color = nN.color.clone(), this.alpha = nN.alpha, this.useVertexColor = nN.useVertexColor, this.useVertexAlpha = nN.useVertexAlpha), this.intersectionThreshold = .1;
-        const HN = {
-          attributes: [uN.i.PositionKind],
+      constructor(ss) {
+        let ws = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
+          us = arguments.length > 5 ? arguments[5] : void 0,
+          ns = arguments.length > 6 ? arguments[6] : void 0,
+          Ks = arguments.length > 7 ? arguments[7] : void 0;
+        super(ss, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null, ws, arguments.length > 4 ? arguments[4] : void 0), this.useVertexColor = us, this.useVertexAlpha = ns, this.color = new cs.d(1, 1, 1), this.alpha = 1, this._shaderLanguage = 0, this._ownsMaterial = !1, ws && (this.color = ws.color.clone(), this.alpha = ws.alpha, this.useVertexColor = ws.useVertexColor, this.useVertexAlpha = ws.useVertexAlpha), this.intersectionThreshold = .1;
+        const bs = {
+          attributes: [Es.h.PositionKind],
           uniforms: ["world", "viewProjection"],
           needAlphaBlending: !0,
           defines: [],
           useClipPlane: null,
           shaderLanguage: 0
         };
-        if (this.useVertexAlpha ? HN.defines.push("#define VERTEXALPHA") : HN.needAlphaBlending = !1, this.useVertexColor ? (HN.defines.push("#define VERTEXCOLOR"), HN.attributes.push(uN.i.ColorKind)) : (HN.uniforms.push("color"), this._color4 = new VN.f), KN) this.material = KN;
+        if (this.useVertexAlpha ? bs.defines.push("#define VERTEXALPHA") : bs.needAlphaBlending = !1, this.useVertexColor ? (bs.defines.push("#define VERTEXCOLOR"), bs.attributes.push(Es.h.ColorKind)) : (bs.uniforms.push("color"), this._color4 = new cs.e), Ks) this.material = Ks;
         else {
-          this.UW().zB().isWebGPU && !dN.ForceGLSL && (this._shaderLanguage = 1), HN.shaderLanguage = this._shaderLanguage, HN.extraInitializationsAsync = async () => {
-            1 === this._shaderLanguage ? await Promise.all([eN.e(710).then((() => eN(58777))), eN.e(716).then((() => eN(58786)))]) : await Promise.all([eN.e(692).then((() => eN(58795))), eN.e(698).then((() => eN(58800)))])
+          this.RY().NP().isWebGPU && !Ps.ForceGLSL && (this._shaderLanguage = 1), bs.shaderLanguage = this._shaderLanguage, bs.extraInitializationsAsync = async () => {
+            1 === this._shaderLanguage ? await Promise.all([Gs.e(710).then((() => Gs(58423))), Gs.e(716).then((() => Gs(58432)))]) : await Promise.all([Gs.e(692).then((() => Gs(58436))), Gs.e(698).then((() => Gs(58438)))])
           };
-          const NN = new fN.t("colorShader", this.UW(), "color", HN, !1);
-          NN.doNotSerialize = !0, this._ownsMaterial = !0, this._setInternalMaterial(NN)
+          const ss = new Zs.p("colorShader", this.RY(), "color", bs, !1);
+          ss.doNotSerialize = !0, this._ownsMaterial = !0, this._setInternalMaterial(ss)
         }
       }
       getClassName() {
@@ -630,193 +630,193 @@ export const modules = {
       get material() {
         return this._internalAbstractMeshDataInfo._material
       }
-      set material(NN) {
-        const nN = this.material;
-        if (nN === NN) return;
-        const eN = nN && this._ownsMaterial;
-        this._ownsMaterial = !1, this._setInternalMaterial(NN), eN && nN?.dispose()
+      set material(ss) {
+        const ws = this.material;
+        if (ws === ss) return;
+        const Gs = ws && this._ownsMaterial;
+        this._ownsMaterial = !1, this._setInternalMaterial(ss), Gs && ws?.dispose()
       }
-      _setInternalMaterial(NN) {
-        this._setMaterial(NN), this.material && (this.material.fillMode = FN.c.LineListDrawMode, this.material.disableLighting = !0)
+      _setInternalMaterial(ss) {
+        this._setMaterial(ss), this.material && (this.material.fillMode = os.b.LineListDrawMode, this.material.disableLighting = !0)
       }
       get checkCollisions() {
         return !1
       }
-      set checkCollisions(NN) {}
-      _bind(NN, nN) {
+      set checkCollisions(ss) {}
+      _bind(ss, ws) {
         if (!this._geometry) return this;
-        const eN = this.isUnIndexed ? null : this._geometry.getIndexBuffer();
-        if (!this._userInstancedBuffersStorage || this.hasThinInstances ? this._geometry._bind(nN, eN) : this._geometry._bind(nN, eN, this._userInstancedBuffersStorage.vertexBuffers, this._userInstancedBuffersStorage.vertexArrayObjects), !this.useVertexColor && this._isShaderMaterial(this.material)) {
+        const Gs = this.isUnIndexed ? null : this._geometry.getIndexBuffer();
+        if (!this._userInstancedBuffersStorage || this.hasThinInstances ? this._geometry._bind(ws, Gs) : this._geometry._bind(ws, Gs, this._userInstancedBuffersStorage.vertexBuffers, this._userInstancedBuffersStorage.vertexArrayObjects), !this.useVertexColor && this._isShaderMaterial(this.material)) {
           const {
-            r: NN,
-            g: nN,
-            b: eN
+            r: ss,
+            g: ws,
+            b: Gs
           } = this.color;
-          this._color4.set(NN, nN, eN, this.alpha), this.material.setColor4("color", this._color4)
+          this._color4.set(ss, ws, Gs, this.alpha), this.material.setColor4("color", this._color4)
         }
         return this
       }
-      _draw(NN, nN, eN) {
+      _draw(ss, ws, Gs) {
         if (!this._geometry || !this._geometry.getVertexBuffers() || !this._unIndexed && !this._geometry.getIndexBuffer()) return this;
-        const tN = this.UW().zB();
-        return this._unIndexed ? tN.drawArraysType(FN.c.LineListDrawMode, NN.verticesStart, NN.verticesCount, eN) : tN.drawElementsType(FN.c.LineListDrawMode, NN.indexStart, NN.indexCount, eN), this
+        const us = this.RY().NP();
+        return this._unIndexed ? us.drawArraysType(os.b.LineListDrawMode, ss.verticesStart, ss.verticesCount, Gs) : us.drawElementsType(os.b.LineListDrawMode, ss.indexStart, ss.indexCount, Gs), this
       }
-      dispose(NN) {
-        let nN = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        (arguments.length > 2 ? arguments[2] : void 0) || (this._ownsMaterial || nN) && this.material?.dispose(!1, !1, !0), super.dispose(NN)
+      dispose(ss) {
+        let ws = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        (arguments.length > 2 ? arguments[2] : void 0) || (this._ownsMaterial || ws) && this.material?.dispose(!1, !1, !0), super.dispose(ss)
       }
-      clone(NN) {
-        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          eN = arguments.length > 2 ? arguments[2] : void 0;
-        if (nN && void 0 === nN._addToSceneRootNodes) {
-          const eN = nN;
-          return eN.source = this, new dN(NN, this.UW(), eN.parent, eN.source, eN.doNotCloneChildren)
+      clone(ss) {
+        let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          Gs = arguments.length > 2 ? arguments[2] : void 0;
+        if (ws && void 0 === ws._addToSceneRootNodes) {
+          const Gs = ws;
+          return Gs.source = this, new Ps(ss, this.RY(), Gs.parent, Gs.source, Gs.doNotCloneChildren)
         }
-        return new dN(NN, this.UW(), nN, this, eN)
+        return new Ps(ss, this.RY(), ws, this, Gs)
       }
-      createInstance(NN) {
-        const nN = new LN(NN, this);
-        if (this.r_) {
-          nN.r_ = {};
-          for (const NN in this.r_) nN.r_[NN] = this.r_[NN]
+      createInstance(ss) {
+        const ws = new xs(ss, this);
+        if (this.U_) {
+          ws.U_ = {};
+          for (const ss in this.U_) ws.U_[ss] = this.U_[ss]
         }
-        return nN
+        return ws
       }
-      serialize(NN) {
-        super.serialize(NN), NN.color = this.color.muN(), NN.alpha = this.alpha
+      serialize(ss) {
+        super.serialize(ss), ss.color = this.color.MJs(), ss.alpha = this.alpha
       }
-      static Parse(NN, nN) {
-        const eN = new dN(NN.name, nN);
-        return eN.color = VN.d.FromArray(NN.color), eN.alpha = NN.alpha, eN
+      static Parse(ss, ws) {
+        const Gs = new Ps(ss.name, ws);
+        return Gs.color = cs.d.FromArray(ss.color), Gs.alpha = ss.alpha, Gs
       }
     }
-    dN.ForceGLSL = !1;
-    class LN extends HN.c {
-      constructor(NN, nN) {
-        super(NN, nN), this.intersectionThreshold = nN.intersectionThreshold
+    Ps.ForceGLSL = !1;
+    class xs extends bs.d {
+      constructor(ss, ws) {
+        super(ss, ws), this.intersectionThreshold = ws.intersectionThreshold
       }
       getClassName() {
         return "InstancedLinesMesh"
       }
     }
-    let BN = !1;
+    let qs = !1;
 
-    function jN() {
-      BN || (BN = !0, KN.c._LinesMeshParser = (NN, nN) => dN.Parse(NN, nN))
-    }(tN = dN.prototype).enableEdgesRendering ?? (tN.enableEdgesRendering = (0, rN.i)("LinesMesh", "enableEdgesRendering")), (ON = LN.prototype).enableEdgesRendering ?? (ON.enableEdgesRendering = (0, rN.i)("InstancedLinesMesh", "enableEdgesRendering"))
+    function ks() {
+      qs || (qs = !0, Ks.d._LinesMeshParser = (ss, ws) => Ps.Parse(ss, ws))
+    }(us = Ps.prototype).enableEdgesRendering ?? (us.enableEdgesRendering = (0, Us.j)("LinesMesh", "enableEdgesRendering")), (ns = xs.prototype).enableEdgesRendering ?? (ns.enableEdgesRendering = (0, Us.j)("InstancedLinesMesh", "enableEdgesRendering"))
   },
-  42986: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => VN
+  42718: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => cs
     });
-    var tN = eN(42991);
-    const ON = (NN, nN, eN) => NN ? NN.getClassName && "Mesh" === NN.getClassName() ? null : !NN.getClassName || "SubMesh" !== NN.getClassName() && "PhysicsBody" !== NN.getClassName() ? NN.clone ? NN.clone() : Array.isArray(NN) ? NN.slice() : eN && "object" === typeof NN ? {
-      ...NN
-    } : null : NN.clone(nN) : null;
-    class VN {
-      static DeepCopy(NN, nN, eN, VN) {
-        let uN = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const KN = function(NN) {
-          const nN = [];
+    var us = Gs(42727);
+    const ns = (ss, ws, Gs) => ss ? ss.getClassName && "Mesh" === ss.getClassName() ? null : !ss.getClassName || "SubMesh" !== ss.getClassName() && "PhysicsBody" !== ss.getClassName() ? ss.clone ? ss.clone() : Array.isArray(ss) ? ss.slice() : Gs && "object" === typeof ss ? {
+      ...ss
+    } : null : ss.clone(ws) : null;
+    class cs {
+      static DeepCopy(ss, ws, Gs, cs) {
+        let Es = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        const Ks = function(ss) {
+          const ws = [];
           do {
-            const eN = Object.getOwnPropertyNames(NN);
-            for (const NN of eN) - 1 === nN.indexOf(NN) && nN.push(NN)
-          } while (NN = Object.getPrototypeOf(NN));
-          return nN
-        }(NN);
-        for (const FN of KN) {
-          if ("_" === FN[0] && (!VN || -1 === VN.indexOf(FN))) continue;
-          if (FN.endsWith("Observable")) continue;
-          if (eN && -1 !== eN.indexOf(FN)) continue;
-          const KN = NN[FN],
-            fN = typeof KN;
-          if ("function" !== fN) try {
-            if ("object" === fN)
-              if (KN instanceof Uint8Array) nN[FN] = Uint8Array.from(KN);
-              else if (KN instanceof Array) {
-              if (nN[FN] = [], KN.length > 0)
-                if ("object" == typeof KN[0])
-                  for (let NN = 0; NN < KN.length; NN++) {
-                    const eN = ON(KN[NN], nN, uN); - 1 === nN[FN].indexOf(eN) && nN[FN].push(eN)
-                  } else nN[FN] = KN.slice(0)
-            } else nN[FN] = ON(KN, nN, uN);
-            else nN[FN] = KN
-          } catch (HN) {
-            tN.c.Warn(HN.message)
+            const Gs = Object.getOwnPropertyNames(ss);
+            for (const ss of Gs) - 1 === ws.indexOf(ss) && ws.push(ss)
+          } while (ss = Object.getPrototypeOf(ss));
+          return ws
+        }(ss);
+        for (const os of Ks) {
+          if ("_" === os[0] && (!cs || -1 === cs.indexOf(os))) continue;
+          if (os.endsWith("Observable")) continue;
+          if (Gs && -1 !== Gs.indexOf(os)) continue;
+          const Ks = ss[os],
+            Zs = typeof Ks;
+          if ("function" !== Zs) try {
+            if ("object" === Zs)
+              if (Ks instanceof Uint8Array) ws[os] = Uint8Array.from(Ks);
+              else if (Ks instanceof Array) {
+              if (ws[os] = [], Ks.length > 0)
+                if ("object" == typeof Ks[0])
+                  for (let ss = 0; ss < Ks.length; ss++) {
+                    const Gs = ns(Ks[ss], ws, Es); - 1 === ws[os].indexOf(Gs) && ws[os].push(Gs)
+                  } else ws[os] = Ks.slice(0)
+            } else ws[os] = ns(Ks, ws, Es);
+            else ws[os] = Ks
+          } catch (bs) {
+            us.c.Warn(bs.message)
           }
         }
       }
     }
   },
-  42121: (NN, nN, eN) => {
-    function tN() {
-      return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (NN => {
-        const nN = 16 * Math.random() | 0;
-        return ("x" === NN ? nN : 3 & nN | 8).toString(16)
+  41901: (ss, ws, Gs) => {
+    function us() {
+      return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (ss => {
+        const ws = 16 * Math.random() | 0;
+        return ("x" === ss ? ws : 3 & ws | 8).toString(16)
       }))
     }
-    eN.d(nN, {
-      c: () => tN
+    Gs.d(ws, {
+      e: () => us
     })
   },
-  42991: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => tN
+  42727: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => us
     });
-    class tN {
-      static _CheckLimit(NN, nN) {
-        let eN = tN._LogLimitOutputs[NN];
-        return eN ? eN.current++ : (eN = {
-          limit: nN,
+    class us {
+      static _CheckLimit(ss, ws) {
+        let Gs = us._LogLimitOutputs[ss];
+        return Gs ? Gs.current++ : (Gs = {
+          limit: ws,
           current: 1
-        }, tN._LogLimitOutputs[NN] = eN), eN.current <= eN.limit
+        }, us._LogLimitOutputs[ss] = Gs), Gs.current <= Gs.limit
       }
-      static _GenerateLimitMessage(NN) {
-        let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const eN = tN._LogLimitOutputs[NN];
-        if (!eN || !tN.MessageLimitReached) return;
-        const ON = this._Levels[nN];
-        eN.current === eN.limit && tN[ON.name](tN.MessageLimitReached.replace(/%LIMIT%/g, "" + eN.limit).replace(/%TYPE%/g, ON.name ?? ""))
+      static _GenerateLimitMessage(ss) {
+        let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        const Gs = us._LogLimitOutputs[ss];
+        if (!Gs || !us.MessageLimitReached) return;
+        const ns = this._Levels[ws];
+        Gs.current === Gs.limit && us[ns.name](us.MessageLimitReached.replace(/%LIMIT%/g, "" + Gs.limit).replace(/%TYPE%/g, ns.name ?? ""))
       }
-      static _AddLogEntry(NN) {
-        tN._LogCache = NN + tN._LogCache, tN.OnNewCacheEntry && tN.OnNewCacheEntry(NN)
+      static _AddLogEntry(ss) {
+        us._LogCache = ss + us._LogCache, us.OnNewCacheEntry && us.OnNewCacheEntry(ss)
       }
-      static _FormatMessage(NN) {
-        const nN = NN => NN < 10 ? "0" + NN : "" + NN,
-          eN = new Date;
-        return "[" + nN(eN.getHours()) + ":" + nN(eN.getMinutes()) + ":" + nN(eN.getSeconds()) + "]: " + NN
+      static _FormatMessage(ss) {
+        const ws = ss => ss < 10 ? "0" + ss : "" + ss,
+          Gs = new Date;
+        return "[" + ws(Gs.getHours()) + ":" + ws(Gs.getMinutes()) + ":" + ws(Gs.getSeconds()) + "]: " + ss
       }
-      static _LogDisabled(NN, nN) {}
+      static _LogDisabled(ss, ws) {}
       static _LogEnabled() {
-        let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          nN = arguments.length > 1 ? arguments[1] : void 0,
-          eN = arguments.length > 2 ? arguments[2] : void 0;
-        const ON = Array.isArray(nN) ? nN[0] : nN;
-        if (void 0 !== eN && !tN._CheckLimit(ON, eN)) return;
-        const VN = tN._FormatMessage(ON),
-          uN = this._Levels[NN],
-          KN = Array.isArray(nN) ? nN.slice(1) : [];
-        uN.logFunc && uN.logFunc("BJS - " + VN, ...KN);
-        const HN = `<div style='color:${uN.color}'>${VN}</div><br>`;
-        tN._AddLogEntry(HN), tN._GenerateLimitMessage(ON, NN)
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          ws = arguments.length > 1 ? arguments[1] : void 0,
+          Gs = arguments.length > 2 ? arguments[2] : void 0;
+        const ns = Array.isArray(ws) ? ws[0] : ws;
+        if (void 0 !== Gs && !us._CheckLimit(ns, Gs)) return;
+        const cs = us._FormatMessage(ns),
+          Es = this._Levels[ss],
+          Ks = Array.isArray(ws) ? ws.slice(1) : [];
+        Es.logFunc && Es.logFunc("BJS - " + cs, ...Ks);
+        const bs = `<div style='color:${Es.color}'>${cs}</div><br>`;
+        us._AddLogEntry(bs), us._GenerateLimitMessage(ns, ss)
       }
       static get LogCache() {
-        return tN._LogCache
+        return us._LogCache
       }
       static ClearLogCache() {
-        tN._LogCache = "", tN._LogLimitOutputs = {}, tN.errorsCount = 0
+        us._LogCache = "", us._LogLimitOutputs = {}, us.errorsCount = 0
       }
-      static set LogLevels(NN) {
-        tN.Log = tN._LogDisabled, tN.Warn = tN._LogDisabled, tN.Error = tN._LogDisabled;
-        const nN = [tN.MessageLogLevel, tN.WarningLogLevel, tN.ErrorLogLevel];
-        for (const eN of nN)
-          if ((NN & eN) === eN) {
-            const NN = this._Levels[eN];
-            tN[NN.name] = tN._LogEnabled.bind(tN, eN)
+      static set LogLevels(ss) {
+        us.Log = us._LogDisabled, us.Warn = us._LogDisabled, us.Error = us._LogDisabled;
+        const ws = [us.MessageLogLevel, us.WarningLogLevel, us.ErrorLogLevel];
+        for (const Gs of ws)
+          if ((ss & Gs) === Gs) {
+            const ss = this._Levels[Gs];
+            us[ss.name] = us._LogEnabled.bind(us, Gs)
           }
       }
     }
-    tN.NoneLogLevel = 0, tN.MessageLogLevel = 1, tN.WarningLogLevel = 2, tN.ErrorLogLevel = 4, tN.AllLogLevel = 7, tN.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", tN._LogCache = "", tN._LogLimitOutputs = {}, tN._Levels = [{}, {
+    us.NoneLogLevel = 0, us.MessageLogLevel = 1, us.WarningLogLevel = 2, us.ErrorLogLevel = 4, us.AllLogLevel = 7, us.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", us._LogCache = "", us._LogLimitOutputs = {}, us._Levels = [{}, {
       color: "white",
       logFunc: console.log,
       name: "Log"
@@ -828,15 +828,15 @@ export const modules = {
       color: "red",
       logFunc: console.error,
       name: "Error"
-    }], tN.errorsCount = 0, tN.Log = tN._LogEnabled.bind(tN, tN.MessageLogLevel), tN.Warn = tN._LogEnabled.bind(tN, tN.WarningLogLevel), tN.Error = tN._LogEnabled.bind(tN, tN.ErrorLogLevel)
+    }], us.errorsCount = 0, us.Log = us._LogEnabled.bind(us, us.MessageLogLevel), us.Warn = us._LogEnabled.bind(us, us.WarningLogLevel), us.Error = us._LogEnabled.bind(us, us.ErrorLogLevel)
   },
-  44862: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => tN.h
+  44588: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => us.c
     });
-    var tN = eN(44867);
-    (0, tN.d)()
+    var us = Gs(44595);
+    (0, us.b)()
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

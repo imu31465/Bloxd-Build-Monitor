@@ -1,1059 +1,1059 @@
 export const id = 185;
 export const ids = [185];
 export const modules = {
-  11753: (NN, nN, eN) => {
-    eN.d(nN, {
-      C: () => HN,
-      D: () => LN,
-      G: () => JN,
-      H: () => iN,
-      K: () => FN,
-      c: () => ON,
-      g: () => VN,
-      k: () => jN,
-      m: () => uN,
-      n: () => XN,
-      o: () => fN,
-      q: () => gN,
-      r: () => KN,
-      v: () => RN,
-      w: () => BN,
-      z: () => dN
+  11483: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      C: () => Ps,
+      D: () => bs,
+      H: () => xs,
+      I: () => rs,
+      M: () => Ds,
+      N: () => os,
+      e: () => ns,
+      i: () => cs,
+      k: () => ks,
+      m: () => Es,
+      q: () => Cs,
+      r: () => Zs,
+      u: () => gs,
+      v: () => Ks,
+      w: () => ls,
+      y: () => qs
     });
-    var tN = eN(11747);
-    const ON = 6,
-      VN = 4,
-      uN = ["HudMove-inventory", "HudLocked-inventory"];
+    var us = Gs(11479);
+    const ns = 6,
+      cs = 4,
+      Es = ["HudMove-inventory", "HudLocked-inventory"];
 
-    function KN(NN) {
-      return NN.contains("TouchHotbar") && !NN.contains("TouchHotbarKeysAbove") && !uN.some((nN => NN.contains(nN)))
+    function Ks(ss) {
+      return ss.contains("TouchHotbar") && !ss.contains("TouchHotbarKeysAbove") && !Es.some((ws => ss.contains(ws)))
     }
 
-    function HN(NN) {
+    function bs(ss) {
       let {
-        left: nN,
-        right: eN,
-        height: tN,
-        rowTop: uN,
-        besideBottom: KN,
-        obstacles: HN
-      } = NN;
-      const FN = HN.filter((NN => NN.left < eN + ON && NN.right > nN - ON));
-      let fN = KN;
-      for (let ON = 0; ON <= FN.length; ON++) {
-        const NN = FN.filter((NN => NN.top < fN + VN && NN.bottom > fN - tN - VN));
-        if (0 === NN.length) break;
-        fN = Math.min(...NN.map((NN => NN.top))) - VN
+        left: ws,
+        right: Gs,
+        height: us,
+        rowTop: Es,
+        besideBottom: Ks,
+        obstacles: bs
+      } = ss;
+      const os = bs.filter((ss => ss.left < Gs + ns && ss.right > ws - ns));
+      let Zs = Ks;
+      for (let ns = 0; ns <= os.length; ns++) {
+        const ss = os.filter((ss => ss.top < Zs + cs && ss.bottom > Zs - us - cs));
+        if (0 === ss.length) break;
+        Zs = Math.min(...ss.map((ss => ss.top))) - cs
       }
-      return fN === KN ? null : Math.ceil(uN - fN)
+      return Zs === Ks ? null : Math.ceil(Es - Zs)
     }
 
-    function FN(NN) {
+    function os(ss) {
       let {
-        start: nN,
-        end: eN,
-        width: tN,
-        zoneRight: VN
-      } = NN;
-      const uN = Math.max(0, Math.floor(eN - nN - tN));
-      return null === VN ? 0 : Math.min(uN, Math.max(0, Math.ceil(VN + ON - nN)))
+        start: ws,
+        end: Gs,
+        width: us,
+        zoneRight: cs
+      } = ss;
+      const Es = Math.max(0, Math.floor(Gs - ws - us));
+      return null === cs ? 0 : Math.min(Es, Math.max(0, Math.ceil(cs + ns - ws)))
     }
 
-    function fN(NN) {
-      var nN;
-      const eN = NN.querySelector(".JoystickZone"),
-        tN = null === eN || void 0 === eN ? void 0 : eN.getBoundingClientRect();
-      if (!eN || !tN || 0 === tN.width) return null;
-      const ON = null === (nN = eN.parentElement) || void 0 === nN ? void 0 : nN.getBoundingClientRect();
-      return ON && ON.width > 0 ? Math.min(tN.right, ON.left + ON.width * rN) : tN.right
+    function Zs(ss) {
+      var ws;
+      const Gs = ss.querySelector(".JoystickZone"),
+        us = null === Gs || void 0 === Gs ? void 0 : Gs.getBoundingClientRect();
+      if (!Gs || !us || 0 === us.width) return null;
+      const ns = null === (ws = Gs.parentElement) || void 0 === ws ? void 0 : ws.getBoundingClientRect();
+      return ns && ns.width > 0 ? Math.min(us.right, ns.left + ns.width * Us) : us.right
     }
-    const rN = .35;
+    const Us = .35;
 
-    function dN(NN) {
-      return Array.from(NN.children).filter((NN => !NN.classList.contains("HotBarRow")))
+    function Ps(ss) {
+      return Array.from(ss.children).filter((ss => !ss.classList.contains("HotBarRow")))
     }
 
-    function LN(NN, nN, eN, tN) {
-      let ON = NN;
-      for (let VN = 0; VN < nN.length; VN++) {
-        const NN = eN(ON),
-          VN = nN.filter((nN => nN.left < NN.right && nN.right > NN.left && nN.top < NN.bottom && nN.bottom > NN.top));
-        if (0 === VN.length) break;
-        ON = tN(Math.min(...VN.map((NN => NN.top))))
+    function xs(ss, ws, Gs, us) {
+      let ns = ss;
+      for (let cs = 0; cs < ws.length; cs++) {
+        const ss = Gs(ns),
+          cs = ws.filter((ws => ws.left < ss.right && ws.right > ss.left && ws.top < ss.bottom && ws.bottom > ss.top));
+        if (0 === cs.length) break;
+        ns = us(Math.min(...cs.map((ss => ss.top))))
       }
-      return ON
+      return ns
     }
 
-    function BN(NN) {
-      return function(NN) {
-        const nN = [],
-          eN = (NN, tN) => {
-            const ON = NN.getBoundingClientRect();
-            if (ON.width > 0 && ON.height > 0) nN.push(NN);
-            else if (tN < 2)
-              for (const nN of Array.from(NN.children)) eN(nN, tN + 1)
+    function qs(ss) {
+      return function(ss) {
+        const ws = [],
+          Gs = (ss, us) => {
+            const ns = ss.getBoundingClientRect();
+            if (ns.width > 0 && ns.height > 0) ws.push(ss);
+            else if (us < 2)
+              for (const ws of Array.from(ss.children)) Gs(ws, us + 1)
           };
-        for (const tN of NN) eN(tN, 0);
-        return nN
-      }(dN(NN).flatMap((NN => NN.classList.contains("AuraBarWrapper") ? [] : NN.classList.contains("BottomScreenStatBarList") ? Array.from(NN.children) : [NN]))).filter((NN => !NN.matches(jN)))
+        for (const us of ss) Gs(us, 0);
+        return ws
+      }(Ps(ss).flatMap((ss => ss.classList.contains("AuraBarWrapper") ? [] : ss.classList.contains("BottomScreenStatBarList") ? Array.from(ss.children) : [ss]))).filter((ss => !ss.matches(ks)))
     }
-    const jN = "[data-over-keys]",
-      TN = 8;
+    const ks = "[data-over-keys]",
+      Qs = 8;
 
-    function hN(NN, nN, eN) {
-      const tN = (NN.top + NN.bottom) / 2;
-      let ON = NN.bottom;
-      for (let uN = 0; uN <= nN.length; uN++) {
-        const eN = ON - (NN.bottom - NN.top),
-          VN = nN.filter((nN => nN.left < NN.right && nN.right > NN.left && nN.top < ON + TN && nN.bottom > eN));
-        if (0 === VN.length) break;
-        const uN = VN.reduce(((NN, nN) => nN.top < NN.top ? nN : NN));
-        if (uN.top < tN && uN.bottom < NN.bottom) return 0;
-        ON = uN.top - TN
+    function Ms(ss, ws, Gs) {
+      const us = (ss.top + ss.bottom) / 2;
+      let ns = ss.bottom;
+      for (let Es = 0; Es <= ws.length; Es++) {
+        const Gs = ns - (ss.bottom - ss.top),
+          cs = ws.filter((ws => ws.left < ss.right && ws.right > ss.left && ws.top < ns + Qs && ws.bottom > Gs));
+        if (0 === cs.length) break;
+        const Es = cs.reduce(((ss, ws) => ws.top < ss.top ? ws : ss));
+        if (Es.top < us && Es.bottom < ss.bottom) return 0;
+        ns = Es.top - Qs
       }
-      const VN = Math.ceil(NN.bottom - ON);
-      return NN.top - VN < eN ? 0 : VN
+      const cs = Math.ceil(ss.bottom - ns);
+      return ss.top - cs < Gs ? 0 : cs
     }
 
-    function RN(NN) {
-      const nN = NN.querySelector(".BottomMiddleElements"),
-        eN = nN ? Array.from(nN.querySelectorAll(jN)) : [];
-      if (0 === eN.length || NN.querySelector(".HotBarContainer.Touch .TouchInventoryKey[data-pressing]")) return;
-      const ON = Array.from(NN.querySelectorAll(".HotBarContainer.Touch .TouchInventoryKey")).map(tN.g).filter((NN => null !== NN));
-      for (const tN of eN) {
-        const NN = tN.getBoundingClientRect(),
-          nN = parseFloat(tN.style.getPropertyValue("--over-keys-lift")) || 0,
-          eN = NN.width > 0 ? hN({
-            left: NN.left,
-            top: NN.top + nN,
-            right: NN.right,
-            bottom: NN.bottom + nN
-          }, ON, 0) : 0;
-        eN !== nN && (0 === eN ? tN.style.removeProperty("--over-keys-lift") : tN.style.setProperty("--over-keys-lift", `${eN}px`))
+    function ls(ss) {
+      const ws = ss.querySelector(".BottomMiddleElements"),
+        Gs = ws ? Array.from(ws.querySelectorAll(ks)) : [];
+      if (0 === Gs.length || ss.querySelector(".HotBarContainer.Touch .TouchInventoryKey[data-pressing]")) return;
+      const ns = Array.from(ss.querySelectorAll(".HotBarContainer.Touch .TouchInventoryKey")).map(us.e).filter((ss => null !== ss));
+      for (const us of Gs) {
+        const ss = us.getBoundingClientRect(),
+          ws = parseFloat(us.style.getPropertyValue("--over-keys-lift")) || 0,
+          Gs = ss.width > 0 ? Ms({
+            left: ss.left,
+            top: ss.top + ws,
+            right: ss.right,
+            bottom: ss.bottom + ws
+          }, ns, 0) : 0;
+        Gs !== ws && (0 === Gs ? us.style.removeProperty("--over-keys-lift") : us.style.setProperty("--over-keys-lift", `${Gs}px`))
       }
     }
 
-    function XN(NN, nN) {
-      var eN;
-      const tN = null === (eN = NN.querySelector(":scope > .AuraBarWrapper")) || void 0 === eN ? void 0 : eN.getBoundingClientRect();
-      return (tN && tN.height > 0 ? tN.top : nN) - VN
+    function Cs(ss, ws) {
+      var Gs;
+      const us = null === (Gs = ss.querySelector(":scope > .AuraBarWrapper")) || void 0 === Gs ? void 0 : Gs.getBoundingClientRect();
+      return (us && us.height > 0 ? us.top : ws) - cs
     }
-    const YN = ".BottomScreenMessage, [data-passing-over-row]";
+    const ms = ".BottomScreenMessage, [data-passing-over-row]";
 
-    function gN(NN, nN, eN, tN, ON) {
-      const VN = NN => NN.map((NN => NN.getBoundingClientRect())),
-        uN = HN({
-          ...eN,
-          obstacles: VN(eN.obstacles.filter((NN => !NN.matches(YN))))
+    function gs(ss, ws, Gs, us, ns) {
+      const cs = ss => ss.map((ss => ss.getBoundingClientRect())),
+        Es = bs({
+          ...Gs,
+          obstacles: cs(Gs.obstacles.filter((ss => !ss.matches(ms))))
         }),
-        KN = nN.ownerDocument.defaultView,
-        FN = `${null===KN||void 0===KN?void 0:KN.innerWidth}x${null===KN||void 0===KN?void 0:KN.innerHeight}:${tN}:${Math.round(eN.rowTop)}`,
-        fN = NN.get(nN),
-        rN = (null === fN || void 0 === fN ? void 0 : fN.at) === FN ? (dN = fN.rise, LN = uN, null === dN ? LN : null === LN ? dN : Math.max(dN, LN)) : uN;
-      var dN, LN;
-      const BN = HN({
-        ...eN,
-        besideBottom: null === rN ? eN.besideBottom : eN.rowTop - rN,
-        obstacles: VN(eN.obstacles)
+        Ks = ws.ownerDocument.defaultView,
+        os = `${null===Ks||void 0===Ks?void 0:Ks.innerWidth}x${null===Ks||void 0===Ks?void 0:Ks.innerHeight}:${us}:${Math.round(Gs.rowTop)}`,
+        Zs = ss.get(ws),
+        Us = (null === Zs || void 0 === Zs ? void 0 : Zs.at) === os ? (Ps = Zs.rise, xs = Es, null === Ps ? xs : null === xs ? Ps : Math.max(Ps, xs)) : Es;
+      var Ps, xs;
+      const qs = bs({
+        ...Gs,
+        besideBottom: null === Us ? Gs.besideBottom : Gs.rowTop - Us,
+        obstacles: cs(Gs.obstacles)
       });
-      return ON && NN.set(nN, {
-        at: FN,
-        rise: rN
-      }), null !== BN && void 0 !== BN ? BN : rN
+      return ns && ss.set(ws, {
+        at: os,
+        rise: Us
+      }), null !== qs && void 0 !== qs ? qs : Us
     }
 
-    function JN(NN, nN, eN, tN) {
-      var ON;
-      return (null === nN || void 0 === nN ? void 0 : nN.shift) !== eN.shift && NN.style.setProperty(tN.shift, `${eN.shift}px`), (null === nN || void 0 === nN ? void 0 : nN.rise) !== eN.rise && iN(NN, tN.riseClass, tN.rise, eN.rise), (null !== (ON = null === nN || void 0 === nN ? void 0 : nN.shift) && void 0 !== ON ? ON : 0) !== eN.shift
+    function rs(ss, ws, Gs, us) {
+      var ns;
+      return (null === ws || void 0 === ws ? void 0 : ws.shift) !== Gs.shift && ss.style.setProperty(us.shift, `${Gs.shift}px`), (null === ws || void 0 === ws ? void 0 : ws.rise) !== Gs.rise && Ds(ss, us.riseClass, us.rise, Gs.rise), (null !== (ns = null === ws || void 0 === ws ? void 0 : ws.shift) && void 0 !== ns ? ns : 0) !== Gs.shift
     }
 
-    function iN(NN, nN, eN, tN) {
-      NN.classList.toggle(nN, null !== tN), null === tN ? NN.style.removeProperty(eN) : NN.style.setProperty(eN, `${tN}px`)
+    function Ds(ss, ws, Gs, us) {
+      ss.classList.toggle(ws, null !== us), null === us ? ss.style.removeProperty(Gs) : ss.style.setProperty(Gs, `${us}px`)
     }
   },
-  11762: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => HN,
-      d: () => fN
+  11485: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => bs,
+      h: () => Zs
     });
-    var tN = eN(11753);
-    const ON = new WeakMap,
-      VN = new WeakMap,
-      uN = new WeakMap,
-      KN = new WeakMap,
-      HN = "(orientation: portrait) and (max-width: 600px)";
+    var us = Gs(11483);
+    const ns = new WeakMap,
+      cs = new WeakMap,
+      Es = new WeakMap,
+      Ks = new WeakMap,
+      bs = "(orientation: portrait) and (max-width: 600px)";
 
-    function FN(NN, nN) {
-      const eN = NN.getBoundingClientRect();
-      if (0 === eN.width) return null;
-      const tN = [eN, ...Array.from(NN.children).filter((NN => !(NN => nN.contains(NN.classList.contains("ShopKey") ? "HudMove-shop" : "HudMove-bag"))(NN))).map((NN => NN.getBoundingClientRect())).filter((NN => NN.width > 0))];
+    function os(ss, ws) {
+      const Gs = ss.getBoundingClientRect();
+      if (0 === Gs.width) return null;
+      const us = [Gs, ...Array.from(ss.children).filter((ss => !(ss => ws.contains(ss.classList.contains("ShopKey") ? "HudMove-shop" : "HudMove-bag"))(ss))).map((ss => ss.getBoundingClientRect())).filter((ss => ss.width > 0))];
       return {
-        left: Math.min(...tN.map((NN => NN.left))),
-        top: Math.min(...tN.map((NN => NN.top))),
-        right: Math.max(...tN.map((NN => NN.right))),
-        bottom: Math.max(...tN.map((NN => NN.bottom)))
+        left: Math.min(...us.map((ss => ss.left))),
+        top: Math.min(...us.map((ss => ss.top))),
+        right: Math.max(...us.map((ss => ss.right))),
+        bottom: Math.max(...us.map((ss => ss.bottom)))
       }
     }
 
-    function fN(NN) {
-      rN(NN) && rN(NN)
+    function Zs(ss) {
+      Us(ss) && Us(ss)
     }
 
-    function rN(NN) {
-      var nN, eN, fN;
-      const rN = NN.documentElement.classList;
-      if (!rN.contains("TouchHotbar") || !rN.contains("TouchHotbarKeysAbove") || tN.m.some((NN => rN.contains(NN))) || !1 !== (null === (nN = NN.defaultView) || void 0 === nN || null === (eN = nN.matchMedia) || void 0 === eN ? void 0 : eN.call(nN, HN).matches)) return !1;
-      const dN = NN.querySelector(".HotBarContainer.Touch.KeysAbove .TouchInventoryKeys"),
-        LN = null === dN || void 0 === dN ? void 0 : dN.closest(".BottomMiddleElements"),
-        BN = null === dN || void 0 === dN ? void 0 : dN.parentElement,
-        jN = null === BN || void 0 === BN ? void 0 : BN.querySelector(".HotBarGameItemsContainer");
-      if (!dN || !LN || !BN || !jN || LN.classList.contains("TouchInventoryOpen") || dN.querySelector("[data-pressing]")) return !1;
-      const TN = FN(dN, rN),
-        hN = uN.get(LN),
-        RN = {
+    function Us(ss) {
+      var ws, Gs, Zs;
+      const Us = ss.documentElement.classList;
+      if (!Us.contains("TouchHotbar") || !Us.contains("TouchHotbarKeysAbove") || us.m.some((ss => Us.contains(ss))) || !1 !== (null === (ws = ss.defaultView) || void 0 === ws || null === (Gs = ws.matchMedia) || void 0 === Gs ? void 0 : Gs.call(ws, bs).matches)) return !1;
+      const Ps = ss.querySelector(".HotBarContainer.Touch.KeysAbove .TouchInventoryKeys"),
+        xs = null === Ps || void 0 === Ps ? void 0 : Ps.closest(".BottomMiddleElements"),
+        qs = null === Ps || void 0 === Ps ? void 0 : Ps.parentElement,
+        ks = null === qs || void 0 === qs ? void 0 : qs.querySelector(".HotBarGameItemsContainer");
+      if (!Ps || !xs || !qs || !ks || xs.classList.contains("TouchInventoryOpen") || Ps.querySelector("[data-pressing]")) return !1;
+      const Qs = os(Ps, Us),
+        Ms = Es.get(xs),
+        ls = {
           shift: 0,
           rise: null
         };
-      let XN = 0;
-      if (TN) {
-        var YN;
-        const nN = jN.getBoundingClientRect(),
-          eN = TN.right - TN.left,
-          uN = TN.bottom - TN.top;
-        RN.shift = (0, tN.K)({
-          start: nN.left,
-          end: nN.right,
-          width: eN,
-          zoneRight: (0, tN.o)(NN)
+      let Cs = 0;
+      if (Qs) {
+        var ms;
+        const ws = ks.getBoundingClientRect(),
+          Gs = Qs.right - Qs.left,
+          Es = Qs.bottom - Qs.top;
+        ls.shift = (0, us.N)({
+          start: ws.left,
+          end: ws.right,
+          width: Gs,
+          zoneRight: (0, us.r)(ss)
         });
-        const KN = BN.getBoundingClientRect().top,
-          HN = (0, tN.n)(LN, KN),
-          FN = (0, tN.w)(LN).filter((NN => !NN.classList.contains("BottomScreenMessage"))),
-          fN = (null !== (YN = null === hN || void 0 === hN ? void 0 : hN.shift) && void 0 !== YN ? YN : 0) === RN.shift,
-          dN = (NN, ON) => {
-            const VN = nN.left + ON;
-            return (0, tN.q)(NN, LN, {
-              left: VN,
-              right: VN + eN,
-              height: uN,
-              rowTop: KN,
-              besideBottom: HN,
-              obstacles: FN
-            }, `${Math.round(nN.left)}+${ON}:${Math.round(eN)}x${Math.round(uN)}`, fN)
+        const Ks = qs.getBoundingClientRect().top,
+          bs = (0, us.q)(xs, Ks),
+          os = (0, us.y)(xs).filter((ss => !ss.classList.contains("BottomScreenMessage"))),
+          Zs = (null !== (ms = null === Ms || void 0 === Ms ? void 0 : Ms.shift) && void 0 !== ms ? ms : 0) === ls.shift,
+          Ps = (ss, ns) => {
+            const cs = ws.left + ns;
+            return (0, us.u)(ss, xs, {
+              left: cs,
+              right: cs + Gs,
+              height: Es,
+              rowTop: Ks,
+              besideBottom: bs,
+              obstacles: os
+            }, `${Math.round(ws.left)}+${ns}:${Math.round(Gs)}x${Math.round(Es)}`, Zs)
           };
-        if (RN.rise = dN(ON, RN.shift), 0 !== RN.shift && (rN.contains("HudMove-shop") || rN.contains("HudMove-bag"))) {
-          const NN = NN => null === NN ? HN : KN - NN;
-          XN = Math.round(NN(dN(VN, 0)) - NN(RN.rise))
+        if (ls.rise = Ps(ns, ls.shift), 0 !== ls.shift && (Us.contains("HudMove-shop") || Us.contains("HudMove-bag"))) {
+          const ss = ss => null === ss ? bs : Ks - ss;
+          Cs = Math.round(ss(Ps(cs, 0)) - ss(ls.rise))
         }
       }
-      return uN.set(LN, RN), (null !== (fN = KN.get(LN)) && void 0 !== fN ? fN : 0) !== XN && (0 === XN ? LN.style.removeProperty("--touch-keys-above-moved-drop") : LN.style.setProperty("--touch-keys-above-moved-drop", `${XN}px`), KN.set(LN, XN)), (0, tN.G)(LN, hN, RN, {
+      return Es.set(xs, ls), (null !== (Zs = Ks.get(xs)) && void 0 !== Zs ? Zs : 0) !== Cs && (0 === Cs ? xs.style.removeProperty("--touch-keys-above-moved-drop") : xs.style.setProperty("--touch-keys-above-moved-drop", `${Cs}px`), Ks.set(xs, Cs)), (0, us.I)(xs, Ms, ls, {
         shift: "--touch-keys-above-shift",
         riseClass: "KeysAboveUp",
         rise: "--touch-keys-above-rise"
       })
     }
   },
-  11744: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => ZN,
-      h: () => oN
+  11470: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => Fs,
+      i: () => Bs
     });
-    var tN = eN(77),
-      ON = eN(27),
-      VN = eN(11721),
-      uN = eN(4130),
-      KN = eN(11747),
-      HN = eN(5874),
-      FN = eN(1368),
-      fN = eN(11753),
-      rN = eN(11762);
-    const dN = 8,
-      LN = 10,
-      BN = 6.5;
+    var us = Gs(67),
+      ns = Gs(25),
+      cs = Gs(11452),
+      Es = Gs(4020),
+      Ks = Gs(11479),
+      bs = Gs(5733),
+      os = Gs(1307),
+      Zs = Gs(11483),
+      Us = Gs(11485);
+    const Ps = 8,
+      xs = 10,
+      qs = 6.5;
 
-    function jN(NN) {
-      var nN, eN, tN, ON;
-      const VN = NN.querySelector(".BottomMiddleElements"),
-        uN = null === VN || void 0 === VN || null === (nN = VN.querySelector(".HotBarContainer.Touch .HotBarGameItemsContainer")) || void 0 === nN ? void 0 : nN.getBoundingClientRect();
-      if (!VN || !uN || 0 === uN.width || VN.classList.contains("TouchInventoryOpen")) return;
-      const HN = null === (eN = VN.querySelector(":scope > .AuraBarWrapper")) || void 0 === eN ? void 0 : eN.getBoundingClientRect(),
-        FN = parseFloat(null !== (tN = null === (ON = NN.defaultView) || void 0 === ON ? void 0 : ON.getComputedStyle(NN.documentElement).fontSize) && void 0 !== tN ? tN : "") || 16,
-        rN = [...(0, fN.w)(VN), ...Array.from(VN.querySelectorAll(fN.k)), ...Array.from(VN.querySelectorAll(".HotBarContainer.Touch .TouchInventoryKey"))].map((NN => NN.classList.contains("TouchInventoryKey") ? (0, KN.g)(NN) : NN.getBoundingClientRect())).filter((NN => null !== NN && NN.right > NN.left && NN.bottom > NN.top)),
-        jN = HN && HN.height > 0 ? null : function(NN) {
+    function ks(ss) {
+      var ws, Gs, us, ns;
+      const cs = ss.querySelector(".BottomMiddleElements"),
+        Es = null === cs || void 0 === cs || null === (ws = cs.querySelector(".HotBarContainer.Touch .HotBarGameItemsContainer")) || void 0 === ws ? void 0 : ws.getBoundingClientRect();
+      if (!cs || !Es || 0 === Es.width || cs.classList.contains("TouchInventoryOpen")) return;
+      const bs = null === (Gs = cs.querySelector(":scope > .AuraBarWrapper")) || void 0 === Gs ? void 0 : Gs.getBoundingClientRect(),
+        os = parseFloat(null !== (us = null === (ns = ss.defaultView) || void 0 === ns ? void 0 : ns.getComputedStyle(ss.documentElement).fontSize) && void 0 !== us ? us : "") || 16,
+        Us = [...(0, Zs.y)(cs), ...Array.from(cs.querySelectorAll(Zs.k)), ...Array.from(cs.querySelectorAll(".HotBarContainer.Touch .TouchInventoryKey"))].map((ss => ss.classList.contains("TouchInventoryKey") ? (0, Ks.e)(ss) : ss.getBoundingClientRect())).filter((ss => null !== ss && ss.right > ss.left && ss.bottom > ss.top)),
+        ks = bs && bs.height > 0 ? null : function(ss) {
           let {
-            slotsLeft: nN,
-            slotsRight: eN,
-            slotsTop: tN,
-            reach: ON,
-            minRoom: VN,
-            boxes: uN
-          } = NN, KN = eN + dN;
-          for (const FN of uN) FN.left < eN && FN.right > nN && FN.top < tN && FN.bottom > tN - ON && (KN = Math.min(KN, FN.left));
-          const HN = Math.floor(KN - dN - nN);
-          return HN >= VN ? HN : null
+            slotsLeft: ws,
+            slotsRight: Gs,
+            slotsTop: us,
+            reach: ns,
+            minRoom: cs,
+            boxes: Es
+          } = ss, Ks = Gs + Ps;
+          for (const os of Es) os.left < Gs && os.right > ws && os.top < us && os.bottom > us - ns && (Ks = Math.min(Ks, os.left));
+          const bs = Math.floor(Ks - Ps - ws);
+          return bs >= cs ? bs : null
         }({
-          slotsLeft: uN.left,
-          slotsRight: uN.right,
-          slotsTop: uN.top,
-          reach: BN * FN,
-          minRoom: LN * FN,
-          boxes: rN
+          slotsLeft: Es.left,
+          slotsRight: Es.right,
+          slotsTop: Es.top,
+          reach: qs * os,
+          minRoom: xs * os,
+          boxes: Us
         }),
-        TN = null === jN ? "" : `${jN}px`;
-      VN.style.getPropertyValue("--selected-name-room") !== TN && (0, fN.H)(VN, "NameOverSlots", "--selected-name-room", jN)
+        Qs = null === ks ? "" : `${ks}px`;
+      cs.style.getPropertyValue("--selected-name-room") !== Qs && (0, Zs.M)(cs, "NameOverSlots", "--selected-name-room", ks)
     }
-    var TN = eN(11770);
+    var Qs = Gs(11487);
 
-    function hN(NN) {
-      var nN, eN, tN, ON;
-      let VN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : nN => (0, fN.C)({
-        ...NN,
-        ...nN
+    function Ms(ss) {
+      var ws, Gs, us, ns;
+      let cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ws => (0, Zs.D)({
+        ...ss,
+        ...ws
       });
-      if (NN.shopMoved) {
-        const nN = (0, fN.K)({
-            start: NN.slotsLeft,
-            end: NN.slotsRight,
-            width: NN.width,
-            zoneRight: NN.zoneRight
+      if (ss.shopMoved) {
+        const ws = (0, Zs.N)({
+            start: ss.slotsLeft,
+            end: ss.slotsRight,
+            width: ss.width,
+            zoneRight: ss.zoneRight
           }),
-          eN = NN.slotsLeft + nN;
+          Gs = ss.slotsLeft + ws;
         return {
           overSlots: !0,
-          shift: nN,
-          rise: VN({
+          shift: ws,
+          rise: cs({
             overSlots: !0,
-            left: eN,
-            right: eN + NN.width,
-            height: NN.height,
-            besideBottom: NN.besideBottom
+            left: Gs,
+            right: Gs + ss.width,
+            height: ss.height,
+            besideBottom: ss.besideBottom
           })
         }
       }
-      const uN = null !== (nN = NN.endLift) && void 0 !== nN ? nN : 0,
-        KN = Math.min(null !== (eN = NN.roomWidth) && void 0 !== eN ? eN : NN.width, NN.width),
-        HN = Math.min(null !== (tN = NN.roomHeight) && void 0 !== tN ? tN : NN.height, NN.height),
-        FN = uN > 0 || KN !== NN.width || HN !== NN.height,
-        rN = {
+      const Es = null !== (ws = ss.endLift) && void 0 !== ws ? ws : 0,
+        Ks = Math.min(null !== (Gs = ss.roomWidth) && void 0 !== Gs ? Gs : ss.width, ss.width),
+        bs = Math.min(null !== (us = ss.roomHeight) && void 0 !== us ? us : ss.height, ss.height),
+        os = Es > 0 || Ks !== ss.width || bs !== ss.height,
+        Us = {
           overSlots: !1,
-          left: NN.endRight - KN,
-          right: NN.endRight,
-          height: HN,
-          besideBottom: NN.endBottom,
-          judge: FN
+          left: ss.endRight - Ks,
+          right: ss.endRight,
+          height: bs,
+          besideBottom: ss.endBottom,
+          judge: os
         },
-        dN = function(NN, nN, eN, tN) {
-          const ON = fN.c;
-          return YN(NN, nN, eN, tN, NN.touchKeys, ON, (NN => ({
-            left: nN.left - ON,
-            top: NN - nN.height - ON,
-            right: nN.right + ON,
-            bottom: NN + ON
+        Ps = function(ss, ws, Gs, us) {
+          const ns = Zs.e;
+          return ms(ss, ws, Gs, us, ss.touchKeys, ns, (ss => ({
+            left: ws.left - ns,
+            top: ss - ws.height - ns,
+            right: ws.right + ns,
+            bottom: ss + ns
           })))
-        }(NN, rN, VN(rN), VN);
-      if (!FN) return {
+        }(ss, Us, cs(Us), cs);
+      if (!os) return {
         overSlots: !1,
         shift: 0,
-        rise: RN(NN, XN(NN, rN, dN, VN))
+        rise: ls(ss, Cs(ss, Us, Ps, cs))
       };
-      const LN = NN.endBottom - uN,
-        BN = null === dN ? LN : Math.min(LN, NN.rowTop - dN),
-        jN = {
+      const xs = ss.endBottom - Es,
+        qs = null === Ps ? xs : Math.min(xs, ss.rowTop - Ps),
+        ks = {
           overSlots: !1,
-          left: NN.endRight - NN.width,
-          right: NN.endRight,
-          height: NN.height,
-          besideBottom: BN
+          left: ss.endRight - ss.width,
+          right: ss.endRight,
+          height: ss.height,
+          besideBottom: qs
         },
-        TN = BN === LN ? VN(jN) : null !== (ON = VN(jN)) && void 0 !== ON ? ON : Math.ceil(NN.rowTop - BN);
+        Qs = qs === xs ? cs(ks) : null !== (ns = cs(ks)) && void 0 !== ns ? ns : Math.ceil(ss.rowTop - qs);
       return {
         overSlots: !1,
         shift: 0,
-        rise: RN(NN, XN(NN, jN, TN, VN))
+        rise: ls(ss, Cs(ss, ks, Qs, cs))
       }
     }
 
-    function RN(NN, nN) {
-      return null === nN ? null : Math.min(nN, Math.max(0, Math.floor(NN.rowTop - NN.height)))
+    function ls(ss, ws) {
+      return null === ws ? null : Math.min(ws, Math.max(0, Math.floor(ss.rowTop - ss.height)))
     }
 
-    function XN(NN, nN, eN, tN) {
-      var ON;
-      const VN = nN.right - Math.max(NN.width, gN);
-      return YN(NN, nN, eN, tN, null !== (ON = NN.keyFaces) && void 0 !== ON ? ON : [], fN.g, (eN => ({
-        left: VN,
-        top: eN - Math.max(NN.height, gN),
-        right: nN.right,
-        bottom: eN
+    function Cs(ss, ws, Gs, us) {
+      var ns;
+      const cs = ws.right - Math.max(ss.width, gs);
+      return ms(ss, ws, Gs, us, null !== (ns = ss.keyFaces) && void 0 !== ns ? ns : [], Zs.i, (Gs => ({
+        left: cs,
+        top: Gs - Math.max(ss.height, gs),
+        right: ws.right,
+        bottom: Gs
       })))
     }
 
-    function YN(NN, nN, eN, tN, ON, VN, uN) {
-      return (0, fN.D)(eN, ON, (eN => uN(null === eN ? nN.besideBottom : NN.rowTop - eN)), (eN => {
-        var ON;
-        const uN = eN - VN;
-        return null !== (ON = tN({
-          ...nN,
-          besideBottom: uN,
+    function ms(ss, ws, Gs, us, ns, cs, Es) {
+      return (0, Zs.H)(Gs, ns, (Gs => Es(null === Gs ? ws.besideBottom : ss.rowTop - Gs)), (Gs => {
+        var ns;
+        const Es = Gs - cs;
+        return null !== (ns = us({
+          ...ws,
+          besideBottom: Es,
           judge: !0
-        })) && void 0 !== ON ? ON : Math.ceil(NN.rowTop - uN)
+        })) && void 0 !== ns ? ns : Math.ceil(ss.rowTop - Es)
       }))
     }
-    const gN = 36,
-      JN = 6,
-      iN = new WeakMap,
-      wN = new WeakMap;
+    const gs = 36,
+      rs = 6,
+      Ds = new WeakMap,
+      ys = new WeakMap;
 
-    function ZN(NN) {
-      bN(NN) && bN(NN), (0, rN.d)(NN), (0, TN.c)(NN), (0, fN.v)(NN), jN(NN)
+    function Fs(ss) {
+      zs(ss) && zs(ss), (0, Us.h)(ss), (0, Qs.c)(ss), (0, Zs.w)(ss), ks(ss)
     }
 
-    function bN(NN) {
-      var nN, eN, tN;
-      const ON = NN.documentElement.classList;
-      if (!(0, fN.r)(ON) || ON.contains("HudMove-shop") && (null === (nN = NN.defaultView) || void 0 === nN || null === (eN = nN.matchMedia) || void 0 === eN || !eN.call(nN, FN.g).matches)) return !1;
-      const VN = NN.querySelector(".HotBarContainer.Touch .TouchInventoryKey.ShopKey"),
-        uN = null === VN || void 0 === VN ? void 0 : VN.parentElement,
-        KN = null === VN || void 0 === VN ? void 0 : VN.closest(".BottomMiddleElements"),
-        HN = null === KN || void 0 === KN ? void 0 : KN.querySelector(".HotBarContainer.Touch .HotBarGameItemsContainer");
-      if (!VN || !uN || !KN || !HN || KN.classList.contains("TouchInventoryOpen")) return !1;
-      const rN = VN.getBoundingClientRect(),
-        dN = function(NN) {
-          const nN = NN.querySelector(".BagKey"),
-            eN = nN.offsetHeight;
-          if (0 === eN) return null;
-          const tN = NN.getBoundingClientRect(),
-            ON = Math.max(0, nN.getBoundingClientRect().height - eN);
+    function zs(ss) {
+      var ws, Gs, us;
+      const ns = ss.documentElement.classList;
+      if (!(0, Zs.v)(ns) || ns.contains("HudMove-shop") && (null === (ws = ss.defaultView) || void 0 === ws || null === (Gs = ws.matchMedia) || void 0 === Gs || !Gs.call(ws, os.g).matches)) return !1;
+      const cs = ss.querySelector(".HotBarContainer.Touch .TouchInventoryKey.ShopKey"),
+        Es = null === cs || void 0 === cs ? void 0 : cs.parentElement,
+        Ks = null === cs || void 0 === cs ? void 0 : cs.closest(".BottomMiddleElements"),
+        bs = null === Ks || void 0 === Ks ? void 0 : Ks.querySelector(".HotBarContainer.Touch .HotBarGameItemsContainer");
+      if (!cs || !Es || !Ks || !bs || Ks.classList.contains("TouchInventoryOpen")) return !1;
+      const Us = cs.getBoundingClientRect(),
+        Ps = function(ss) {
+          const ws = ss.querySelector(".BagKey"),
+            Gs = ws.offsetHeight;
+          if (0 === Gs) return null;
+          const us = ss.getBoundingClientRect(),
+            ns = Math.max(0, ws.getBoundingClientRect().height - Gs);
           return {
-            right: tN.right,
-            bottom: tN.bottom - eN - JN,
-            lift: ON
+            right: us.right,
+            bottom: us.bottom - Gs - rs,
+            lift: ns
           }
-        }(uN);
-      if (0 === rN.width || null === dN) return !1;
-      const LN = HN.getBoundingClientRect(),
-        BN = uN.getBoundingClientRect().top,
-        jN = iN.get(KN),
-        TN = (0, fN.w)(KN),
-        RN = hN({
-          slotsLeft: LN.left,
-          slotsRight: LN.right,
-          width: rN.width,
-          height: rN.height,
-          roomWidth: VN.offsetWidth || rN.width,
-          roomHeight: VN.offsetHeight || rN.height,
-          zoneRight: (0, fN.o)(NN),
-          rowTop: BN,
-          besideBottom: (0, fN.n)(KN, BN),
+        }(Es);
+      if (0 === Us.width || null === Ps) return !1;
+      const xs = bs.getBoundingClientRect(),
+        qs = Es.getBoundingClientRect().top,
+        ks = Ds.get(Ks),
+        Qs = (0, Zs.y)(Ks),
+        ls = Ms({
+          slotsLeft: xs.left,
+          slotsRight: xs.right,
+          width: Us.width,
+          height: Us.height,
+          roomWidth: cs.offsetWidth || Us.width,
+          roomHeight: cs.offsetHeight || Us.height,
+          zoneRight: (0, Zs.r)(ss),
+          rowTop: qs,
+          besideBottom: (0, Zs.q)(Ks, qs),
           obstacles: [],
-          endRight: dN.right,
-          endBottom: dN.bottom,
-          endLift: dN.lift,
-          touchKeys: cN(NN),
-          keyFaces: GN(NN),
-          shopMoved: ON.contains("HudMove-shop")
-        }, (NN => {
-          var nN;
+          endRight: Ps.right,
+          endBottom: Ps.bottom,
+          endLift: Ps.lift,
+          touchKeys: es(ss),
+          keyFaces: Os(ss),
+          shopMoved: ns.contains("HudMove-shop")
+        }, (ss => {
+          var ws;
           const {
-            overSlots: eN,
-            judge: tN = !1
-          } = NN, ON = Math.round(NN.left - LN.left);
-          return (0, fN.q)(wN, KN, {
-            ...NN,
-            rowTop: BN,
-            obstacles: TN
-          }, `${eN?`slots ${ON}`:`end ${Math.round(dN.bottom-NN.besideBottom)}`}:${Math.round(NN.right-NN.left)}x${Math.round(NN.height)}`, !tN && (null !== (nN = null === jN || void 0 === jN ? void 0 : jN.overSlots) && void 0 !== nN && nN) === eN && (!eN || (null === jN || void 0 === jN ? void 0 : jN.shift) === ON))
+            overSlots: Gs,
+            judge: us = !1
+          } = ss, ns = Math.round(ss.left - xs.left);
+          return (0, Zs.u)(ys, Ks, {
+            ...ss,
+            rowTop: qs,
+            obstacles: Qs
+          }, `${Gs?`slots ${ns}`:`end ${Math.round(Ps.bottom-ss.besideBottom)}`}:${Math.round(ss.right-ss.left)}x${Math.round(ss.height)}`, !us && (null !== (ws = null === ks || void 0 === ks ? void 0 : ks.overSlots) && void 0 !== ws && ws) === Gs && (!Gs || (null === ks || void 0 === ks ? void 0 : ks.shift) === ns))
         }));
-      iN.set(KN, RN), (null === jN || void 0 === jN ? void 0 : jN.overSlots) !== RN.overSlots && KN.classList.toggle("ShopOverSlots", RN.overSlots);
-      return (0, fN.G)(KN, jN, RN, {
+      Ds.set(Ks, ls), (null === ks || void 0 === ks ? void 0 : ks.overSlots) !== ls.overSlots && Ks.classList.toggle("ShopOverSlots", ls.overSlots);
+      return (0, Zs.I)(Ks, ks, ls, {
         shift: "--touch-shop-above-shift",
         riseClass: "ShopAboveUp",
         rise: "--touch-shop-above-rise"
-      }) || (null !== (tN = null === jN || void 0 === jN ? void 0 : jN.overSlots) && void 0 !== tN && tN) !== RN.overSlots
+      }) || (null !== (us = null === ks || void 0 === ks ? void 0 : ks.overSlots) && void 0 !== us && us) !== ls.overSlots
     }
 
-    function GN(NN) {
-      return Array.from(NN.querySelectorAll(sN)).flatMap((NN => {
-        const nN = NN.firstElementChild ? (0, KN.e)(NN) : null;
-        return nN && nN.right > nN.left && nN.bottom > nN.top ? [nN] : []
+    function Os(ss) {
+      return Array.from(ss.querySelectorAll(Is)).flatMap((ss => {
+        const ws = ss.firstElementChild ? (0, Ks.b)(ss) : null;
+        return ws && ws.right > ws.left && ws.bottom > ws.top ? [ws] : []
       }))
     }
-    const sN = ".TouchComponentsButtons .TouchKeyHit:not(.HudPreviewGhost):not(.HudPreviewContextSlot)";
+    const Is = ".TouchComponentsButtons .TouchKeyHit:not(.HudPreviewGhost):not(.HudPreviewContextSlot)";
 
-    function cN(NN) {
-      return Array.from(NN.querySelectorAll(sN)).flatMap((NN => {
-        const nN = NN.getBoundingClientRect();
-        return nN.width > 0 && nN.height > 0 ? [(0, VN.f)(nN)] : []
+    function es(ss) {
+      return Array.from(ss.querySelectorAll(Is)).flatMap((ss => {
+        const ws = ss.getBoundingClientRect();
+        return ws.width > 0 && ws.height > 0 ? [(0, cs.f)(ws)] : []
       }))
     }
 
-    function oN(NN, nN, eN) {
-      (0, tN.useLayoutEffect)((() => {
-        var nN;
-        const tN = null === (nN = NN.current) || void 0 === nN ? void 0 : nN.closest(".BottomMiddleElements");
-        if (!tN || eN) return;
-        const VN = new ResizeObserver((() => {
-          BN(!1)
+    function Bs(ss, ws, Gs) {
+      (0, us.useLayoutEffect)((() => {
+        var ws;
+        const us = null === (ws = ss.current) || void 0 === ws ? void 0 : ws.closest(".BottomMiddleElements");
+        if (!us || Gs) return;
+        const cs = new ResizeObserver((() => {
+          qs(!1)
         }));
-        let KN = "";
-        const FN = new MutationObserver((NN => {
-            const nN = (0, TN.d)(NN[0].target);
-            nN !== KN && (KN = nN, BN(!1))
+        let Ks = "";
+        const os = new MutationObserver((ss => {
+            const ws = (0, Qs.g)(ss[0].target);
+            ws !== Ks && (Ks = ws, qs(!1))
           })),
-          rN = () => {
-            VN.disconnect(), FN.disconnect();
-            const NN = document.querySelector(".JoystickZone"),
-              nN = null === NN || void 0 === NN ? void 0 : NN.querySelector(".Joystick");
-            nN && (KN = (0, TN.d)(nN), FN.observe(nN, {
+          Us = () => {
+            cs.disconnect(), os.disconnect();
+            const ss = document.querySelector(".JoystickZone"),
+              ws = null === ss || void 0 === ss ? void 0 : ss.querySelector(".Joystick");
+            ws && (Ks = (0, Qs.g)(ws), os.observe(ws, {
               attributes: !0,
               attributeFilter: ["class", "style"]
             }));
-            for (const eN of [NN, document.querySelector(".BottomRightElements"), tN, tN.querySelector(".HotBarGameItemsContainer"), ...(0, fN.w)(tN), ...tN.querySelectorAll(fN.k)]) eN && VN.observe(eN)
+            for (const Gs of [ss, document.querySelector(".BottomRightElements"), us, us.querySelector(".HotBarGameItemsContainer"), ...(0, Zs.y)(us), ...us.querySelectorAll(Zs.k)]) Gs && cs.observe(Gs)
           };
-        let dN = null,
-          LN = !1;
-        const BN = NN => {
-            LN ||= NN, dN ??= requestAnimationFrame((() => {
-              dN = null, LN && (LN = !1, rN()), ZN(document)
+        let Ps = null,
+          xs = !1;
+        const qs = ss => {
+            xs ||= ss, Ps ??= requestAnimationFrame((() => {
+              Ps = null, xs && (xs = !1, Us()), Fs(document)
             }))
           },
-          jN = new MutationObserver((() => {
-            BN(!0)
+          ks = new MutationObserver((() => {
+            qs(!0)
           }));
-        jN.observe(tN, {
+        ks.observe(us, {
           childList: !0
         });
-        for (const NN of (0, fN.z)(tN)) jN.observe(NN, {
+        for (const ss of (0, Zs.C)(us)) ks.observe(ss, {
           childList: !0,
           subtree: !0
         });
-        ZN(document), rN();
-        const hN = () => {
-            BN(!0)
+        Fs(document), Us();
+        const Ms = () => {
+            qs(!0)
           },
-          RN = [(0, ON.l)(uN.f, hN), (0, ON.l)(HN.e, hN)],
-          XN = new MutationObserver((() => {
-            BN(!1)
+          ls = [(0, ns.n)(Es.f, Ms), (0, ns.n)(bs.d, Ms)],
+          Cs = new MutationObserver((() => {
+            qs(!1)
           }));
-        return NN.current && XN.observe(NN.current, {
+        return ss.current && Cs.observe(ss.current, {
           attributes: !0,
           attributeFilter: ["data-pressing"],
           subtree: !0
         }), () => {
-          XN.disconnect(), null !== dN && cancelAnimationFrame(dN), VN.disconnect(), FN.disconnect(), jN.disconnect();
-          for (const NN of RN) NN()
+          Cs.disconnect(), null !== Ps && cancelAnimationFrame(Ps), cs.disconnect(), os.disconnect(), ks.disconnect();
+          for (const ss of ls) ss()
         }
-      }), [NN, nN, eN])
+      }), [ss, ws, Gs])
     }
   },
-  11770: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => jN,
-      d: () => BN
+  11487: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => ks,
+      g: () => qs
     });
-    var tN = eN(11721),
-      ON = eN(11753),
-      VN = eN(11762),
-      uN = eN(6351);
-    const KN = 36;
+    var us = Gs(11452),
+      ns = Gs(11483),
+      cs = Gs(11485),
+      Es = Gs(6184);
+    const Ks = 36;
 
-    function HN(NN, nN, eN, VN) {
-      var uN, KN;
-      let HN = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : ON.c;
-      if (!nN) return {
+    function bs(ss, ws, Gs, cs) {
+      var Es, Ks;
+      let bs = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : ns.e;
+      if (!ws) return {
         x: 0,
         y: 0
       };
-      const FN = {
-        left: nN.left - HN,
-        top: nN.top - HN,
-        right: nN.right + HN,
-        bottom: nN.bottom + HN
+      const os = {
+        left: ws.left - bs,
+        top: ws.top - bs,
+        right: ws.right + bs,
+        bottom: ws.bottom + bs
       };
-      if (!(0, tN.l)(NN, FN, 0)) return {
+      if (!(0, us.m)(ss, os, 0)) return {
         x: 0,
         y: 0
       };
-      const fN = [{
+      const Zs = [{
           x: 0,
-          y: FN.top - NN.bottom
+          y: os.top - ss.bottom
         }, {
           x: 0,
-          y: FN.bottom - NN.top
+          y: os.bottom - ss.top
         }, {
-          x: FN.left - NN.right,
+          x: os.left - ss.right,
           y: 0
         }, {
-          x: FN.right - NN.left,
+          x: os.right - ss.left,
           y: 0
-        }].sort(((NN, nN) => Math.abs(NN.x) + Math.abs(NN.y) - (Math.abs(nN.x) + Math.abs(nN.y)))),
-        rN = nN => ({
-          left: NN.left + nN.x,
-          top: NN.top + nN.y,
-          right: NN.right + nN.x,
-          bottom: NN.bottom + nN.y
+        }].sort(((ss, ws) => Math.abs(ss.x) + Math.abs(ss.y) - (Math.abs(ws.x) + Math.abs(ws.y)))),
+        Us = ws => ({
+          left: ss.left + ws.x,
+          top: ss.top + ws.y,
+          right: ss.right + ws.x,
+          bottom: ss.bottom + ws.y
         }),
-        dN = NN => {
-          const nN = rN(NN);
-          return nN.left >= eN.left && nN.top >= eN.top && nN.right <= eN.right && nN.bottom <= eN.bottom
+        Ps = ss => {
+          const ws = Us(ss);
+          return ws.left >= Gs.left && ws.top >= Gs.top && ws.right <= Gs.right && ws.bottom <= Gs.bottom
         },
-        LN = null !== (uN = null !== (KN = fN.find((NN => dN(NN) && (NN => !VN.some((nN => (0, tN.l)(rN(NN), nN, 0))))(NN)))) && void 0 !== KN ? KN : fN.find(dN)) && void 0 !== uN ? uN : fN[0];
+        xs = null !== (Es = null !== (Ks = Zs.find((ss => Ps(ss) && (ss => !cs.some((ws => (0, us.m)(Us(ss), ws, 0))))(ss)))) && void 0 !== Ks ? Ks : Zs.find(Ps)) && void 0 !== Es ? Es : Zs[0];
       return {
-        x: Math.round(LN.x),
-        y: Math.round(LN.y)
+        x: Math.round(xs.x),
+        y: Math.round(xs.y)
       }
     }
 
-    function FN(NN, nN, eN, VN) {
-      let uN = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : ON.c;
-      if (!nN || !(0, tN.l)(NN, {
-          left: nN.left - uN,
-          top: nN.top - uN,
-          right: nN.right + uN,
-          bottom: nN.bottom + uN
+    function os(ss, ws, Gs, cs) {
+      let Es = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : ns.e;
+      if (!ws || !(0, us.m)(ss, {
+          left: ws.left - Es,
+          top: ws.top - Es,
+          right: ws.right + Es,
+          bottom: ws.bottom + Es
         }, 0)) return {
         x: 0,
         y: 0
       };
-      const KN = (0, ON.D)(Math.floor(nN.top - uN - NN.bottom), VN, (nN => ({
-        left: NN.left,
-        top: NN.top + nN,
-        right: NN.right,
-        bottom: NN.bottom + nN
-      })), (nN => Math.floor(nN - uN - NN.bottom)));
-      return NN.top + KN >= eN.top ? {
+      const Ks = (0, ns.H)(Math.floor(ws.top - Es - ss.bottom), cs, (ws => ({
+        left: ss.left,
+        top: ss.top + ws,
+        right: ss.right,
+        bottom: ss.bottom + ws
+      })), (ws => Math.floor(ws - Es - ss.bottom)));
+      return ss.top + Ks >= Gs.top ? {
         x: 0,
-        y: KN
+        y: Ks
       } : {
         x: 0,
         y: 0
       }
     }
-    const fN = new WeakMap,
-      rN = ["--shop-ring-clear-x", "--shop-ring-clear-y", "--shop-ring-clear-on"];
+    const Zs = new WeakMap,
+      Us = ["--shop-ring-clear-x", "--shop-ring-clear-y", "--shop-ring-clear-on"];
 
-    function dN(NN, nN) {
-      var eN;
-      const tN = `${nN.x},${nN.y}`;
-      if ((null !== (eN = fN.get(NN)) && void 0 !== eN ? eN : "0,0") !== tN) {
-        fN.set(NN, tN);
-        for (const [eN, ON] of [
-            [rN[0], 0 === nN.x ? "" : `${nN.x}px`],
-            [rN[1], 0 === nN.y ? "" : `${nN.y}px`],
-            [rN[2], "0,0" === tN ? "" : "1"]
-          ]) "" === ON ? NN.style.removeProperty(eN) : NN.style.setProperty(eN, ON)
+    function Ps(ss, ws) {
+      var Gs;
+      const us = `${ws.x},${ws.y}`;
+      if ((null !== (Gs = Zs.get(ss)) && void 0 !== Gs ? Gs : "0,0") !== us) {
+        Zs.set(ss, us);
+        for (const [Gs, ns] of [
+            [Us[0], 0 === ws.x ? "" : `${ws.x}px`],
+            [Us[1], 0 === ws.y ? "" : `${ws.y}px`],
+            [Us[2], "0,0" === us ? "" : "1"]
+          ]) "" === ns ? ss.style.removeProperty(Gs) : ss.style.setProperty(Gs, ns)
       }
     }
-    const LN = [".HotBarContainer.Touch .HotBarGameItemsContainer", ".TouchComponentsButtons .TouchKeyHit:not(.HudPreviewGhost):not(.HudPreviewContextSlot)", ".TouchSprintHit:not(.HudPreviewGhost)"].join(", ");
+    const xs = [".HotBarContainer.Touch .HotBarGameItemsContainer", ".TouchComponentsButtons .TouchKeyHit:not(.HudPreviewGhost):not(.HudPreviewContextSlot)", ".TouchSprintHit:not(.HudPreviewGhost)"].join(", ");
 
-    function BN(NN) {
+    function qs(ss) {
       const {
-        classList: nN,
-        style: eN
-      } = NN, tN = nN.contains("Resting") || nN.contains("AutorunHome");
-      return [nN.contains("Resting"), tN, eN.display, eN.width, tN ? eN.transform : "" !== eN.transform].join("|")
+        classList: ws,
+        style: Gs
+      } = ss, us = ws.contains("Resting") || ws.contains("AutorunHome");
+      return [ws.contains("Resting"), us, Gs.display, Gs.width, us ? Gs.transform : "" !== Gs.transform].join("|")
     }
 
-    function jN(NN) {
-      var nN;
-      const eN = NN.documentElement.classList,
-        tN = NN.querySelector(".HotBarContainer.Touch .TouchInventoryKey.ShopKey"),
-        fN = null === tN || void 0 === tN ? void 0 : tN.closest(".BottomMiddleElements"),
-        rN = null !== fN && void 0 !== fN ? fN : NN.querySelector(".BottomMiddleElements"),
-        BN = NN.defaultView,
-        jN = (0, ON.r)(eN) && !eN.contains("HudMove-shop");
-      if (!tN || !fN || !BN || !eN.contains("TouchHotbar") || !jN && (!eN.contains("TouchHotbarKeysAbove") || !0 !== (null === (nN = BN.matchMedia) || void 0 === nN ? void 0 : nN.call(BN, VN.c).matches)) || "hidden" === getComputedStyle(tN).visibility) return void(rN && dN(rN, {
+    function ks(ss) {
+      var ws;
+      const Gs = ss.documentElement.classList,
+        us = ss.querySelector(".HotBarContainer.Touch .TouchInventoryKey.ShopKey"),
+        Zs = null === us || void 0 === us ? void 0 : us.closest(".BottomMiddleElements"),
+        Us = null !== Zs && void 0 !== Zs ? Zs : ss.querySelector(".BottomMiddleElements"),
+        qs = ss.defaultView,
+        ks = (0, ns.v)(Gs) && !Gs.contains("HudMove-shop");
+      if (!us || !Zs || !qs || !Gs.contains("TouchHotbar") || !ks && (!Gs.contains("TouchHotbarKeysAbove") || !0 !== (null === (ws = qs.matchMedia) || void 0 === ws ? void 0 : ws.call(qs, cs.e).matches)) || "hidden" === getComputedStyle(us).visibility) return void(Us && Ps(Us, {
         x: 0,
         y: 0
       }));
-      if (tN.closest(".InventoryOpen") || NN.querySelector(".HotBarContainer.Touch .TouchInventoryKey[data-pressing]")) return;
-      const TN = function(NN, nN) {
-        const eN = NN.querySelector(".JoystickZone .Joystick"),
-          tN = null === eN || void 0 === eN ? void 0 : eN.closest(".JoystickZone");
-        if (!eN || !tN) return null;
-        const ON = eN.classList.contains("Resting"),
-          VN = ON && NN.documentElement.classList.contains(uN.d),
-          KN = function(NN) {
+      if (us.closest(".InventoryOpen") || ss.querySelector(".HotBarContainer.Touch .TouchInventoryKey[data-pressing]")) return;
+      const Qs = function(ss, ws) {
+        const Gs = ss.querySelector(".JoystickZone .Joystick"),
+          us = null === Gs || void 0 === Gs ? void 0 : Gs.closest(".JoystickZone");
+        if (!Gs || !us) return null;
+        const ns = Gs.classList.contains("Resting"),
+          cs = ns && ss.documentElement.classList.contains(Es.d),
+          Ks = function(ss) {
             let {
-              resting: nN,
-              shown: eN,
-              placed: tN
-            } = NN;
-            return nN ? eN ? "drawn" : "none" : eN ? tN ? "hold" : "drawn" : "placeholder"
+              resting: ws,
+              shown: Gs,
+              placed: us
+            } = ss;
+            return ws ? Gs ? "drawn" : "none" : Gs ? us ? "hold" : "drawn" : "placeholder"
           }({
-            resting: ON || eN.classList.contains("AutorunHome"),
-            shown: !VN && "none" !== nN.getComputedStyle(eN).display,
-            placed: "" !== eN.style.transform
+            resting: ns || Gs.classList.contains("AutorunHome"),
+            shown: !cs && "none" !== ws.getComputedStyle(Gs).display,
+            placed: "" !== Gs.style.transform
           });
-        if ("hold" === KN || "none" === KN) return "hold" === KN ? "hold" : null;
-        const HN = tN.getBoundingClientRect();
-        if (0 === HN.width || 0 === HN.height) return null;
-        const FN = "drawn" === KN && (ON || eN.classList.contains("AutorunHome")) ? function(NN, nN) {
-          const eN = /^translate\((-?[\d.]+)px, (-?[\d.]+)px\)$/.exec(NN.style.transform),
-            tN = parseFloat(NN.style.width);
-          if (!eN || !(tN > 0)) return null;
-          const ON = nN.left + Number(eN[1]),
-            VN = nN.top + Number(eN[2]);
+        if ("hold" === Ks || "none" === Ks) return "hold" === Ks ? "hold" : null;
+        const bs = us.getBoundingClientRect();
+        if (0 === bs.width || 0 === bs.height) return null;
+        const os = "drawn" === Ks && (ns || Gs.classList.contains("AutorunHome")) ? function(ss, ws) {
+          const Gs = /^translate\((-?[\d.]+)px, (-?[\d.]+)px\)$/.exec(ss.style.transform),
+            us = parseFloat(ss.style.width);
+          if (!Gs || !(us > 0)) return null;
+          const ns = ws.left + Number(Gs[1]),
+            cs = ws.top + Number(Gs[2]);
           return {
-            left: ON,
-            top: VN,
-            right: ON + tN,
-            bottom: VN + tN
+            left: ns,
+            top: cs,
+            right: ns + us,
+            bottom: cs + us
           }
-        }(eN, HN) : null;
-        if (FN) return FN;
-        if ("drawn" === KN) {
-          var fN;
-          const NN = (null !== (fN = eN.querySelector(".JoystickBase")) && void 0 !== fN ? fN : eN).getBoundingClientRect();
-          return NN.width > 0 ? {
-            left: NN.left,
-            top: NN.top,
-            right: NN.right,
-            bottom: NN.bottom
+        }(Gs, bs) : null;
+        if (os) return os;
+        if ("drawn" === Ks) {
+          var Zs;
+          const ss = (null !== (Zs = Gs.querySelector(".JoystickBase")) && void 0 !== Zs ? Zs : Gs).getBoundingClientRect();
+          return ss.width > 0 ? {
+            left: ss.left,
+            top: ss.top,
+            right: ss.right,
+            bottom: ss.bottom
           } : null
         }
-        const rN = parseFloat(eN.style.width);
-        if (!(rN > 0)) return null;
-        const dN = HN.left + .15 * nN.innerWidth,
-          LN = HN.top + .5 * nN.innerHeight;
+        const Us = parseFloat(Gs.style.width);
+        if (!(Us > 0)) return null;
+        const Ps = bs.left + .15 * ws.innerWidth,
+          xs = bs.top + .5 * ws.innerHeight;
         return {
-          left: dN,
-          top: LN,
-          right: dN + rN,
-          bottom: LN + rN
+          left: Ps,
+          top: xs,
+          right: Ps + Us,
+          bottom: xs + Us
         }
-      }(NN, BN);
-      if ("hold" === TN) return;
-      dN(fN, {
+      }(ss, qs);
+      if ("hold" === Qs) return;
+      Ps(Zs, {
         x: 0,
         y: 0
       });
-      const hN = tN.getBoundingClientRect();
-      if (0 === hN.width) return;
-      const RN = {
-          left: Math.min(hN.left, hN.right - KN),
-          top: Math.min(hN.top, hN.bottom - KN),
-          right: hN.right,
-          bottom: hN.bottom
+      const Ms = us.getBoundingClientRect();
+      if (0 === Ms.width) return;
+      const ls = {
+          left: Math.min(Ms.left, Ms.right - Ks),
+          top: Math.min(Ms.top, Ms.bottom - Ks),
+          right: Ms.right,
+          bottom: Ms.bottom
         },
-        XN = NN.querySelector(".HotBarContainer.Touch .TouchInventoryKey.BagKey"),
-        YN = XN && "hidden" !== getComputedStyle(XN).visibility ? XN.getBoundingClientRect() : null,
-        gN = YN && YN.width > 0 && YN.height > 0 ? [{
-          left: YN.left,
-          top: Math.min(YN.top, YN.bottom - KN),
-          right: Math.max(YN.right, YN.left + KN),
-          bottom: YN.bottom
+        Cs = ss.querySelector(".HotBarContainer.Touch .TouchInventoryKey.BagKey"),
+        ms = Cs && "hidden" !== getComputedStyle(Cs).visibility ? Cs.getBoundingClientRect() : null,
+        gs = ms && ms.width > 0 && ms.height > 0 ? [{
+          left: ms.left,
+          top: Math.min(ms.top, ms.bottom - Ks),
+          right: Math.max(ms.right, ms.left + Ks),
+          bottom: ms.bottom
         }] : [],
-        JN = jN ? (0, ON.w)(fN) : [],
-        iN = gN.concat(Array.from(NN.querySelectorAll(LN)).concat(JN).flatMap((NN => {
-          const nN = NN.getBoundingClientRect();
-          return nN.width > 0 && nN.height > 0 ? [{
-            left: nN.left,
-            top: nN.top,
-            right: nN.right,
-            bottom: nN.bottom
+        rs = ks ? (0, ns.y)(Zs) : [],
+        Ds = gs.concat(Array.from(ss.querySelectorAll(xs)).concat(rs).flatMap((ss => {
+          const ws = ss.getBoundingClientRect();
+          return ws.width > 0 && ws.height > 0 ? [{
+            left: ws.left,
+            top: ws.top,
+            right: ws.right,
+            bottom: ws.bottom
           }] : []
         })));
-      dN(fN, (jN ? FN : HN)(RN, TN, {
+      Ps(Zs, (ks ? os : bs)(ls, Qs, {
         left: 0,
         top: 0,
-        right: BN.innerWidth,
-        bottom: BN.innerHeight
-      }, iN))
+        right: qs.innerWidth,
+        bottom: qs.innerHeight
+      }, Ds))
     }
   },
-  11747: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => dN,
-      g: () => rN,
-      k: () => jN
+  11479: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => Ps,
+      e: () => Us,
+      g: () => ks
     });
-    var tN = eN(77),
-      ON = eN(27),
-      VN = eN(11721),
-      uN = eN(4130),
-      KN = eN(11735),
-      HN = eN(11727),
-      FN = eN(5874);
+    var us = Gs(67),
+      ns = Gs(25),
+      cs = Gs(11452),
+      Es = Gs(4020),
+      Ks = Gs(11462),
+      bs = Gs(11454),
+      os = Gs(5733);
 
-    function fN(NN) {
-      const nN = NN.getBoundingClientRect();
-      return nN.width > 0 && nN.height > 0 ? (0, VN.f)(nN) : null
+    function Zs(ss) {
+      const ws = ss.getBoundingClientRect();
+      return ws.width > 0 && ws.height > 0 ? (0, cs.f)(ws) : null
     }
 
-    function rN(NN) {
-      if (NN.classList.contains("TouchInventoryKey") && NN.classList.contains("Hidden")) return null;
-      const nN = NN.ownerDocument.documentElement.classList,
-        eN = NN.classList.contains("ShopKey") ? "HudHide-shop" : NN.classList.contains("BagKey") ? "HudHide-bag" : null;
-      return null !== eN && (nN.contains(eN) || nN.contains("HudHide-inventory")) ? null : fN(NN)
+    function Us(ss) {
+      if (ss.classList.contains("TouchInventoryKey") && ss.classList.contains("Hidden")) return null;
+      const ws = ss.ownerDocument.documentElement.classList,
+        Gs = ss.classList.contains("ShopKey") ? "HudHide-shop" : ss.classList.contains("BagKey") ? "HudHide-bag" : null;
+      return null !== Gs && (ws.contains(Gs) || ws.contains("HudHide-inventory")) ? null : Zs(ss)
     }
 
-    function dN(NN) {
-      const nN = fN(NN),
-        eN = NN.firstElementChild;
-      if (null === nN) return null;
+    function Ps(ss) {
+      const ws = Zs(ss),
+        Gs = ss.firstElementChild;
+      if (null === ws) return null;
       const {
-        x: tN,
-        y: ON
-      } = (0, VN.c)(nN), uN = eN.offsetWidth / 2, KN = eN.offsetHeight / 2;
+        x: us,
+        y: ns
+      } = (0, cs.b)(ws), Es = Gs.offsetWidth / 2, Ks = Gs.offsetHeight / 2;
       return {
-        left: tN - uN,
-        top: ON - KN,
-        right: tN + uN,
-        bottom: ON + KN
+        left: us - Es,
+        top: ns - Ks,
+        right: us + Es,
+        bottom: ns + Ks
       }
     }
-    const LN = `.TouchInventoryKey, .TouchSprintKey, ${uN.c}`;
+    const xs = `.TouchInventoryKey, .TouchSprintKey, ${Es.e}`;
 
-    function BN(NN, nN) {
-      const eN = nN.map((nN => {
-        const eN = NN.ownerDocument.createElement("div");
-        return eN.className = `TouchSlotProbe TouchSlot${nN}`, {
-          slot: nN,
-          probe: eN
+    function qs(ss, ws) {
+      const Gs = ws.map((ws => {
+        const Gs = ss.ownerDocument.createElement("div");
+        return Gs.className = `TouchSlotProbe TouchSlot${ws}`, {
+          slot: ws,
+          probe: Gs
         }
       }));
-      NN.append(...eN.map((NN => {
+      ss.append(...Gs.map((ss => {
         let {
-          probe: nN
-        } = NN;
-        return nN
+          probe: ws
+        } = ss;
+        return ws
       })));
       try {
-        const tN = eN.map((NN => {
+        const us = Gs.map((ss => {
           let {
-            slot: nN,
-            probe: eN
-          } = NN;
+            slot: ws,
+            probe: Gs
+          } = ss;
           return {
-            slot: nN,
-            face: fN(eN)
+            slot: ws,
+            face: Zs(Gs)
           }
         }));
-        if (tN.every((NN => {
+        if (us.every((ss => {
             let {
-              face: nN
-            } = NN;
-            return null === nN
+              face: ws
+            } = ss;
+            return null === ws
           }))) return null;
-        const ON = [...NN.querySelectorAll(":scope > .TouchKeyHit")].filter((NN => NN.classList.contains("BoostKey") || !nN.some((nN => NN.classList.contains(`TouchSlot${nN}`))))).map(dN),
-          uN = [...NN.ownerDocument.querySelectorAll(LN)].map(rN);
-        return function(NN, nN) {
-          const eN = [...nN],
-            tN = [],
-            ON = [];
+        const ns = [...ss.querySelectorAll(":scope > .TouchKeyHit")].filter((ss => ss.classList.contains("BoostKey") || !ws.some((ws => ss.classList.contains(`TouchSlot${ws}`))))).map(Ps),
+          Es = [...ss.ownerDocument.querySelectorAll(xs)].map(Us);
+        return function(ss, ws) {
+          const Gs = [...ws],
+            us = [],
+            ns = [];
           for (const {
-              face: KN,
-              slot: FN
+              face: Ks,
+              slot: os
             }
-            of NN) null !== KN && (eN.some((NN => (0, VN.l)(KN, NN, HN.b))) ? ON.push(FN) : (tN.push(FN), eN.push(KN)));
-          const uN = [...tN, ...ON];
-          return NN.map((NN => {
+            of ss) null !== Ks && (Gs.some((ss => (0, cs.m)(Ks, ss, bs.c))) ? ns.push(os) : (us.push(os), Gs.push(Ks)));
+          const Es = [...us, ...ns];
+          return ss.map((ss => {
             let {
-              slot: nN,
-              face: eN
-            } = NN;
-            return null === eN ? nN : uN.shift()
+              slot: ws,
+              face: Gs
+            } = ss;
+            return null === Gs ? ws : Es.shift()
           }))
-        }(tN, [...ON, ...uN].filter((NN => null !== NN)))
+        }(us, [...ns, ...Es].filter((ss => null !== ss)))
       } finally {
         for (const {
-            probe: NN
+            probe: ss
           }
-          of eN) NN.remove()
+          of Gs) ss.remove()
       }
     }
 
-    function jN(NN, nN) {
-      const [eN, VN] = (0, tN.useState)((() => (0, KN.j)(NN)));
-      return (0, tN.useLayoutEffect)((() => {
-        var eN;
-        const tN = nN.current;
-        if (!tN) return;
-        const HN = (0, KN.j)(NN),
-          fN = () => {
-            const NN = BN(tN, HN);
-            VN((nN => {
-              const eN = null !== NN && void 0 !== NN ? NN : nN.length === HN.length ? nN : HN;
-              return eN.join() === nN.join() ? nN : eN
+    function ks(ss, ws) {
+      const [Gs, cs] = (0, us.useState)((() => (0, Ks.q)(ss)));
+      return (0, us.useLayoutEffect)((() => {
+        var Gs;
+        const us = ws.current;
+        if (!us) return;
+        const bs = (0, Ks.q)(ss),
+          Zs = () => {
+            const ss = qs(us, bs);
+            cs((ws => {
+              const Gs = null !== ss && void 0 !== ss ? ss : ws.length === bs.length ? ws : bs;
+              return Gs.join() === ws.join() ? ws : Gs
             }))
           };
-        fN(), window.addEventListener("resize", fN);
-        const rN = "undefined" === typeof ResizeObserver ? null : new ResizeObserver(fN);
-        null === rN || void 0 === rN || rN.observe(null !== (eN = tN.closest(".BottomRightElements")) && void 0 !== eN ? eN : tN);
-        const dN = [(0, ON.l)(uN.f, fN), (0, ON.l)(FN.e, fN), (0, ON.l)(uN.w, fN)];
+        Zs(), window.addEventListener("resize", Zs);
+        const Us = "undefined" === typeof ResizeObserver ? null : new ResizeObserver(Zs);
+        null === Us || void 0 === Us || Us.observe(null !== (Gs = us.closest(".BottomRightElements")) && void 0 !== Gs ? Gs : us);
+        const Ps = [(0, ns.n)(Es.f, Zs), (0, ns.n)(os.d, Zs), (0, ns.n)(Es.t, Zs)];
         return () => {
-          window.removeEventListener("resize", fN), null === rN || void 0 === rN || rN.disconnect();
-          for (const NN of dN) NN()
+          window.removeEventListener("resize", Zs), null === Us || void 0 === Us || Us.disconnect();
+          for (const ss of Ps) ss()
         }
-      }), [NN, nN]), eN.length === (0, KN.j)(NN).length ? eN : (0, KN.j)(NN)
+      }), [ss, ws]), Gs.length === (0, Ks.q)(ss).length ? Gs : (0, Ks.q)(ss)
     }
   },
-  11721: (NN, nN, eN) => {
-    eN.d(nN, {
-      B: () => dN,
-      F: () => FN,
-      H: () => BN,
-      L: () => VN,
-      c: () => ON,
-      e: () => KN,
-      f: () => tN,
-      i: () => jN,
-      l: () => LN,
-      o: () => fN,
-      s: () => uN,
-      t: () => TN,
-      w: () => rN,
-      x: () => HN
+  11452: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      D: () => os,
+      H: () => qs,
+      L: () => cs,
+      b: () => ns,
+      c: () => Ks,
+      f: () => us,
+      i: () => ks,
+      m: () => xs,
+      o: () => Zs,
+      s: () => Es,
+      u: () => Qs,
+      x: () => Us,
+      y: () => bs,
+      z: () => Ps
     });
-    const tN = NN => ({
-      left: NN.left,
-      top: NN.top,
-      right: NN.right,
-      bottom: NN.bottom
+    const us = ss => ({
+      left: ss.left,
+      top: ss.top,
+      right: ss.right,
+      bottom: ss.bottom
     });
 
-    function ON(NN) {
+    function ns(ss) {
       return {
-        x: (NN.left + NN.right) / 2,
-        y: (NN.top + NN.bottom) / 2
+        x: (ss.left + ss.right) / 2,
+        y: (ss.top + ss.bottom) / 2
       }
     }
 
-    function VN(NN) {
-      return 0 === NN.length ? null : NN.reduce(((NN, nN) => ({
-        left: Math.min(NN.left, nN.left),
-        top: Math.min(NN.top, nN.top),
-        right: Math.max(NN.right, nN.right),
-        bottom: Math.max(NN.bottom, nN.bottom)
+    function cs(ss) {
+      return 0 === ss.length ? null : ss.reduce(((ss, ws) => ({
+        left: Math.min(ss.left, ws.left),
+        top: Math.min(ss.top, ws.top),
+        right: Math.max(ss.right, ws.right),
+        bottom: Math.max(ss.bottom, ws.bottom)
       })))
     }
 
-    function uN(NN, nN) {
-      const eN = Math.max(0, (nN - (NN.right - NN.left)) / 2),
-        tN = Math.max(0, (nN - (NN.bottom - NN.top)) / 2);
+    function Es(ss, ws) {
+      const Gs = Math.max(0, (ws - (ss.right - ss.left)) / 2),
+        us = Math.max(0, (ws - (ss.bottom - ss.top)) / 2);
       return {
-        left: NN.left - eN,
-        top: NN.top - tN,
-        right: NN.right + eN,
-        bottom: NN.bottom + tN
+        left: ss.left - Gs,
+        top: ss.top - us,
+        right: ss.right + Gs,
+        bottom: ss.bottom + us
       }
     }
 
-    function KN(NN, nN) {
-      return nN.x >= NN.left && nN.x <= NN.right && nN.y >= NN.top && nN.y <= NN.bottom
+    function Ks(ss, ws) {
+      return ws.x >= ss.left && ws.x <= ss.right && ws.y >= ss.top && ws.y <= ss.bottom
     }
 
-    function HN(NN, nN, eN) {
-      let tN = null,
-        VN = 1 / 0;
+    function bs(ss, ws, Gs) {
+      let us = null,
+        cs = 1 / 0;
       for (const {
-          id: ON,
-          box: uN
+          id: ns,
+          box: Es
         }
-        of nN) {
-        const nN = (uN.right - uN.left) * (uN.bottom - uN.top);
-        KN(uN, NN) && nN < VN && (VN = nN, tN = ON)
+        of ws) {
+        const ws = (Es.right - Es.left) * (Es.bottom - Es.top);
+        Ks(Es, ss) && ws < cs && (cs = ws, us = ns)
       }
-      if (null !== tN) return tN;
-      let HN = 1 / 0;
+      if (null !== us) return us;
+      let bs = 1 / 0;
       for (const {
-          id: FN,
-          box: fN
+          id: os,
+          box: Zs
         }
-        of nN) {
-        if (!KN(uN(fN, eN), NN)) continue;
-        const nN = ON(fN),
-          VN = Math.hypot(NN.x - nN.x, NN.y - nN.y);
-        VN < HN && (HN = VN, tN = FN)
+        of ws) {
+        if (!Ks(Es(Zs, Gs), ss)) continue;
+        const ws = ns(Zs),
+          cs = Math.hypot(ss.x - ws.x, ss.y - ws.y);
+        cs < bs && (bs = cs, us = os)
       }
-      return tN
+      return us
     }
 
-    function FN(NN, nN, eN) {
+    function os(ss, ws, Gs) {
       return {
-        left: eN.left,
-        top: eN.top,
-        right: NN - eN.right,
-        bottom: nN - eN.bottom
+        left: Gs.left,
+        top: Gs.top,
+        right: ss - Gs.right,
+        bottom: ws - Gs.bottom
       }
     }
 
-    function fN(NN, nN, eN, tN) {
-      const ON = (NN, nN, eN) => Math.max(Math.min(nN, 0), Math.min(Math.max(eN, 0), NN));
+    function Zs(ss, ws, Gs, us) {
+      const ns = (ss, ws, Gs) => Math.max(Math.min(ws, 0), Math.min(Math.max(Gs, 0), ss));
       return {
-        x: ON(nN, tN.left - NN.left, tN.right - NN.right),
-        y: ON(eN, tN.top - NN.top, tN.bottom - NN.bottom)
+        x: ns(ws, us.left - ss.left, us.right - ss.right),
+        y: ns(Gs, us.top - ss.top, us.bottom - ss.bottom)
       }
     }
 
-    function rN(NN, nN, eN, tN, ON) {
-      const VN = NN.dx * tN + nN,
-        uN = NN.dy * ON + eN,
-        KN = NN => Math.max(-1, Math.min(1, NN));
+    function Us(ss, ws, Gs, us, ns) {
+      const cs = ss.dx * us + ws,
+        Es = ss.dy * ns + Gs,
+        Ks = ss => Math.max(-1, Math.min(1, ss));
       return {
-        dx: KN(VN / tN),
-        dy: KN(uN / ON)
+        dx: Ks(cs / us),
+        dy: Ks(Es / ns)
       }
     }
 
-    function dN(NN, nN, eN, tN) {
-      return nN <= 0 || eN <= 0 ? 1 : Math.max(.05, Math.min(1, NN / nN, tN / eN))
+    function Ps(ss, ws, Gs, us) {
+      return ws <= 0 || Gs <= 0 ? 1 : Math.max(.05, Math.min(1, ss / ws, us / Gs))
     }
 
-    function LN(NN, nN, eN) {
-      return Math.min(NN.right, nN.right) - Math.max(NN.left, nN.left) > eN && Math.min(NN.bottom, nN.bottom) - Math.max(NN.top, nN.top) > eN
+    function xs(ss, ws, Gs) {
+      return Math.min(ss.right, ws.right) - Math.max(ss.left, ws.left) > Gs && Math.min(ss.bottom, ws.bottom) - Math.max(ss.top, ws.top) > Gs
     }
 
-    function BN(NN, nN) {
-      const eN = (NN, nN, eN, tN) => nN - NN > tN - eN ? eN - NN > nN - tN ? tN - nN : eN - NN : NN < eN ? eN - NN : nN > tN ? tN - nN : 0;
+    function qs(ss, ws) {
+      const Gs = (ss, ws, Gs, us) => ws - ss > us - Gs ? Gs - ss > ws - us ? us - ws : Gs - ss : ss < Gs ? Gs - ss : ws > us ? us - ws : 0;
       return {
-        x: eN(NN.left, NN.right, nN.left, nN.right),
-        y: eN(NN.top, NN.bottom, nN.top, nN.bottom)
+        x: Gs(ss.left, ss.right, ws.left, ws.right),
+        y: Gs(ss.top, ss.bottom, ws.top, ws.bottom)
       }
     }
 
-    function jN(NN, nN, eN) {
-      return LN(NN, {
+    function ks(ss, ws, Gs) {
+      return xs(ss, {
         left: 0,
         top: 0,
-        right: nN,
-        bottom: eN
+        right: ws,
+        bottom: Gs
       }, 0)
     }
 
-    function TN(NN, nN) {
+    function Qs(ss, ws) {
       let {
-        avoid: eN = null,
-        bounds: tN = null
-      } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {}, ON = 0, VN = 1 / 0;
-      return NN.forEach(((NN, uN) => {
-        const KN = nN.filter((nN => LN(NN, nN, 0))).length,
-          HN = null !== tN && (NN.left < tN.left || NN.top < tN.top || NN.right > tN.right || NN.bottom > tN.bottom),
-          FN = KN + (eN && LN(NN, eN, 0) ? 1e3 : 0) + (HN ? 1e6 : 0);
-        FN < VN && (ON = uN, VN = FN)
-      })), ON
+        avoid: Gs = null,
+        bounds: us = null
+      } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {}, ns = 0, cs = 1 / 0;
+      return ss.forEach(((ss, Es) => {
+        const Ks = ws.filter((ws => xs(ss, ws, 0))).length,
+          bs = null !== us && (ss.left < us.left || ss.top < us.top || ss.right > us.right || ss.bottom > us.bottom),
+          os = Ks + (Gs && xs(ss, Gs, 0) ? 1e3 : 0) + (bs ? 1e6 : 0);
+        os < cs && (ns = Es, cs = os)
+      })), ns
     }
   },
-  11719: (NN, nN, eN) => {
-    eN.d(nN, {
-      C: () => gN,
-      D: () => FN,
-      E: () => LN,
-      F: () => dN,
-      H: () => rN,
-      d: () => KN,
-      g: () => YN,
-      j: () => XN,
-      n: () => RN,
-      q: () => HN,
-      r: () => BN,
-      v: () => fN,
-      y: () => JN
+  11448: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      B: () => Us,
+      e: () => Ks,
+      h: () => ms,
+      i: () => Cs,
+      j: () => ls,
+      k: () => bs,
+      m: () => qs,
+      n: () => Zs,
+      p: () => rs,
+      r: () => gs,
+      t: () => os,
+      u: () => xs,
+      y: () => Ps
     });
-    var tN = eN(11721),
-      ON = eN(4064);
-    const VN = {
+    var us = Gs(11452),
+      ns = Gs(3949);
+    const cs = {
         sprint: "joystick",
         quickChat: "chat",
         jump: "cluster",
@@ -1067,88 +1067,88 @@ export const modules = {
         inventory: "hotbar",
         shop: "inventory",
         bag: "inventory",
-        ...Object.fromEntries(ON.J.map((NN => [NN, "menu"])))
+        ...Object.fromEntries(ns.F.map((ss => [ss, "menu"])))
       },
-      uN = NN => ON.B.filter((nN => VN[nN] === NN)),
-      KN = new Set(uN("cluster")),
-      HN = new Set(uN("inventory")),
-      FN = NN => "inventory" === NN || HN.has(NN),
-      fN = NN => {
-        const nN = VN[NN];
-        return void 0 === nN ? [] : [nN, ...fN(nN)]
+      Es = ss => ns.v.filter((ws => cs[ws] === ss)),
+      Ks = new Set(Es("cluster")),
+      bs = new Set(Es("inventory")),
+      os = ss => "inventory" === ss || bs.has(ss),
+      Zs = ss => {
+        const ws = cs[ss];
+        return void 0 === ws ? [] : [ws, ...Zs(ws)]
       },
-      rN = NN => [NN, ...fN(NN)],
-      dN = (NN, nN, eN) => "bag" === NN && nN ? eN("inventory") ? ["inventory"] : eN("shop") ? [NN, "shop"] : [NN] : [NN],
-      LN = (NN, nN, eN, ON) => {
-        const VN = NN => {
-          const VN = nN[NN],
+      Us = ss => [ss, ...Zs(ss)],
+      Ps = (ss, ws, Gs) => "bag" === ss && ws ? Gs("inventory") ? ["inventory"] : Gs("shop") ? [ss, "shop"] : [ss] : [ss],
+      xs = (ss, ws, Gs, ns) => {
+        const cs = ss => {
+          const cs = ws[ss],
             {
-              x: uN,
-              y: KN
-            } = VN && ON(NN) ? (0, tN.H)(VN, eN) : {
+              x: Es,
+              y: Ks
+            } = cs && ns(ss) ? (0, us.H)(cs, Gs) : {
               x: 0,
               y: 0
             };
-          return VN && {
-            left: VN.left + uN,
-            top: VN.top + KN,
-            right: VN.right + uN,
-            bottom: VN.bottom + KN
+          return cs && {
+            left: cs.left + Es,
+            top: cs.top + Ks,
+            right: cs.right + Es,
+            bottom: cs.bottom + Ks
           }
         };
-        return NN.flatMap((NN => {
-          const uN = nN[NN];
-          if ("inventory" !== NN || !uN || uN.right - uN.left <= eN.right - eN.left && uN.bottom - uN.top <= eN.bottom - eN.top) return [NN];
-          const [KN, HN] = [VN("shop"), VN("bag")];
-          return KN && HN && !(0, tN.l)(KN, HN, 0) ? ["shop", "bag"].filter(ON) : [NN]
+        return ss.flatMap((ss => {
+          const Es = ws[ss];
+          if ("inventory" !== ss || !Es || Es.right - Es.left <= Gs.right - Gs.left && Es.bottom - Es.top <= Gs.bottom - Gs.top) return [ss];
+          const [Ks, bs] = [cs("shop"), cs("bag")];
+          return Ks && bs && !(0, us.m)(Ks, bs, 0) ? ["shop", "bag"].filter(ns) : [ss]
         }))
       },
-      BN = new Map([
-        ["cluster", KN],
-        ["inventory", HN]
+      qs = new Map([
+        ["cluster", Ks],
+        ["inventory", bs]
       ]),
-      jN = ["cluster"],
-      TN = [...jN, ...ON.B.filter((NN => !jN.includes(NN) && !VN[NN]))],
-      hN = NN => [NN, ...uN(NN).flatMap(hN)],
-      RN = TN.flatMap(hN).map((NN => ({
-        id: NN,
-        label: `hudLayout:${NN}`,
-        ...ON.z[NN],
-        parent: VN[NN]
+      ks = ["cluster"],
+      Qs = [...ks, ...ns.v.filter((ss => !ks.includes(ss) && !cs[ss]))],
+      Ms = ss => [ss, ...Es(ss).flatMap(Ms)],
+      ls = Qs.flatMap(Ms).map((ss => ({
+        id: ss,
+        label: `hudLayout:${ss}`,
+        ...ns.r[ss],
+        parent: cs[ss]
       }))),
-      XN = Object.fromEntries(RN.map((NN => [NN.id, NN]))),
-      YN = "data-hud-el";
+      Cs = Object.fromEntries(ls.map((ss => [ss.id, ss]))),
+      ms = "data-hud-el";
 
-    function gN(NN, nN, eN, tN) {
-      const ON = eN(function(NN, nN) {
-          return "attack" !== NN || nN ? XN[NN].label : "hudLayout:attackContext"
-        }(NN, nN)),
-        VN = tN[NN];
-      return VN ? eN("hudLayout:slotWithKey", {
-        slot: ON,
-        key: VN
-      }) : ON
+    function gs(ss, ws, Gs, us) {
+      const ns = Gs(function(ss, ws) {
+          return "attack" !== ss || ws ? Cs[ss].label : "hudLayout:attackContext"
+        }(ss, ws)),
+        cs = us[ss];
+      return cs ? Gs("hudLayout:slotWithKey", {
+        slot: ns,
+        key: cs
+      }) : ns
     }
 
-    function JN(NN, nN, eN, tN) {
-      return NN.map((NN => gN(NN, nN, eN, tN))).join(", ")
+    function rs(ss, ws, Gs, us) {
+      return ss.map((ss => gs(ss, ws, Gs, us))).join(", ")
     }
   },
-  11735: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => KN,
-      f: () => VN,
-      g: () => ON,
-      j: () => uN,
-      l: () => dN,
-      p: () => FN,
-      q: () => rN,
-      t: () => fN,
-      w: () => HN
+  11462: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      A: () => bs,
+      e: () => Ks,
+      i: () => cs,
+      m: () => ns,
+      q: () => Es,
+      u: () => Ps,
+      w: () => os,
+      y: () => Us,
+      z: () => Zs
     });
-    var tN = eN(4064);
-    const ON = ["J", "C", "A", "P", "U", "X", "G", "Z", "D"],
-      VN = {
+    var us = Gs(3949);
+    const ns = ["J", "C", "A", "P", "U", "X", "G", "Z", "D"],
+      cs = {
         J: "jump",
         C: "crouch",
         A: "attack",
@@ -1160,156 +1160,156 @@ export const modules = {
         D: "drop"
       };
 
-    function uN(NN) {
-      return NN ? ["X"] : ["P", "X"]
+    function Es(ss) {
+      return ss ? ["X"] : ["P", "X"]
     }
-    const KN = Object.freeze({
+    const Ks = Object.freeze({
       faces: null,
       names: Object.freeze({}),
       shop: !0,
       bag: !0,
       sprint: !0,
       items: null,
-      rowIcons: tN.J,
+      rowIcons: us.F,
       pinnedIcons: Object.freeze({
         rightOfCamera: null,
         leftEnd: null
       })
     });
 
-    function HN(NN, nN, eN) {
-      const tN = NN.querySelector(".InGameUi .TouchComponentsButtons");
-      if (!tN) return KN;
-      const VN = {},
-        uN = {};
-      for (const KN of ON) {
-        const NN = tN.querySelector(`.TouchSlot${KN} > .TouchKey`);
-        if (NN) {
-          var HN, FN;
-          VN[KN] = NN.cloneNode(!0);
-          const nN = (null !== (HN = null === (FN = NN.querySelector(".TouchKeyLabel")) || void 0 === FN ? void 0 : FN.textContent) && void 0 !== HN ? HN : "").split(/\s+/).filter((NN => !/[\d\xd7]/.test(NN))).join(" ");
-          nN && (uN[KN] = nN)
+    function bs(ss, ws, Gs) {
+      const us = ss.querySelector(".InGameUi .TouchComponentsButtons");
+      if (!us) return Ks;
+      const cs = {},
+        Es = {};
+      for (const Ks of ns) {
+        const ss = us.querySelector(`.TouchSlot${Ks} > .TouchKey`);
+        if (ss) {
+          var bs, os;
+          cs[Ks] = ss.cloneNode(!0);
+          const ws = (null !== (bs = null === (os = ss.querySelector(".TouchKeyLabel")) || void 0 === os ? void 0 : os.textContent) && void 0 !== bs ? bs : "").split(/\s+/).filter((ss => !/[\d\xd7]/.test(ss))).join(" ");
+          ws && (Es[Ks] = ws)
         }
       }
-      const fN = nN => {
-          const eN = NN.querySelector(`.InGameUi ${nN}`);
-          return null !== eN && !eN.classList.contains("Hidden")
+      const Zs = ws => {
+          const Gs = ss.querySelector(`.InGameUi ${ws}`);
+          return null !== Gs && !Gs.classList.contains("Hidden")
         },
-        rN = [...NN.querySelectorAll(".InGameUi .HotBarContainer.Touch .HotBarGameItemsContainer .InvenItem")].map((NN => NN.cloneNode(!0)));
+        Us = [...ss.querySelectorAll(".InGameUi .HotBarContainer.Touch .HotBarGameItemsContainer .InvenItem")].map((ss => ss.cloneNode(!0)));
       return {
-        faces: Object.keys(VN).length > 0 ? VN : null,
-        names: uN,
-        shop: fN(".TouchInventoryKey.ShopKey"),
-        bag: fN(".TouchInventoryKey.BagKey"),
-        sprint: fN(".TouchSprintHit"),
-        items: rN.length > 0 ? rN : null,
-        rowIcons: nN,
-        pinnedIcons: eN
+        faces: Object.keys(cs).length > 0 ? cs : null,
+        names: Es,
+        shop: Zs(".TouchInventoryKey.ShopKey"),
+        bag: Zs(".TouchInventoryKey.BagKey"),
+        sprint: Zs(".TouchSprintHit"),
+        items: Us.length > 0 ? Us : null,
+        rowIcons: ws,
+        pinnedIcons: Gs
       }
     }
 
-    function FN(NN, nN) {
+    function os(ss, ws) {
       const {
-        faces: eN
-      } = NN;
-      return null === eN || ON.some((NN => VN[NN] === nN && void 0 !== eN[NN]))
+        faces: Gs
+      } = ss;
+      return null === Gs || ns.some((ss => cs[ss] === ws && void 0 !== Gs[ss]))
     }
 
-    function fN(NN, nN) {
-      const eN = {};
-      for (const tN of [...uN(nN), "G"]) {
-        const nN = NN.names[tN];
-        nN && (eN[VN[tN]] = nN)
+    function Zs(ss, ws) {
+      const Gs = {};
+      for (const us of [...Es(ws), "G"]) {
+        const ws = ss.names[us];
+        ws && (Gs[cs[us]] = ws)
       }
-      return eN
+      return Gs
     }
 
-    function rN(NN, nN) {
+    function Us(ss, ws) {
       const {
-        faces: eN
-      } = NN;
-      if (null === eN) return [];
-      const tN = new Set(Object.keys(eN).map((NN => VN[NN])));
-      return uN(nN).filter((NN => !tN.has(VN[NN])))
+        faces: Gs
+      } = ss;
+      if (null === Gs) return [];
+      const us = new Set(Object.keys(Gs).map((ss => cs[ss])));
+      return Es(ws).filter((ss => !us.has(cs[ss])))
     }
 
-    function dN(NN, nN) {
-      NN.replaceChildren(...[...nN.childNodes].map((NN => NN.cloneNode(!0))))
+    function Ps(ss, ws) {
+      ss.replaceChildren(...[...ws.childNodes].map((ss => ss.cloneNode(!0))))
     }
   },
-  11727: (NN, nN, eN) => {
-    eN.d(nN, {
-      b: () => KN,
-      c: () => fN
+  11454: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => Ks,
+      d: () => Zs
     });
-    var tN = eN(11721),
-      ON = eN(11719),
-      VN = eN(4064),
-      uN = eN(4119);
-    const KN = 2,
-      HN = new Set(["effects"]),
-      FN = (NN, nN, eN) => {
-        const tN = (0, ON.v)(nN).includes(NN) ? NN : (0, ON.v)(NN).includes(nN) ? nN : null;
-        if (null === tN || "joystick" === tN || "chat" === tN) return !1;
-        const KN = tN === NN ? nN : NN;
-        if ("menu" === tN) return (0, uN.F)(KN, eN.hudElements[KN]);
-        if ("hotbar" !== tN || !(0, ON.D)(KN)) return !0;
-        if ((0, VN.O)(eN.hudElements[KN]) || (0, VN.O)(eN.hudElements.inventory)) return !1;
-        return !(eN.hudLocked.includes(KN) || eN.hudLocked.includes("inventory")) || (0, VN.N)(eN.hudElements.hotbar)
+    var us = Gs(11452),
+      ns = Gs(11448),
+      cs = Gs(3949),
+      Es = Gs(4010);
+    const Ks = 2,
+      bs = new Set(["effects"]),
+      os = (ss, ws, Gs) => {
+        const us = (0, ns.n)(ws).includes(ss) ? ss : (0, ns.n)(ss).includes(ws) ? ws : null;
+        if (null === us || "joystick" === us || "chat" === us) return !1;
+        const Ks = us === ss ? ws : ss;
+        if ("menu" === us) return (0, Es.y)(Ks, Gs.hudElements[Ks]);
+        if ("hotbar" !== us || !(0, ns.t)(Ks)) return !0;
+        if ((0, cs.M)(Gs.hudElements[Ks]) || (0, cs.M)(Gs.hudElements.inventory)) return !1;
+        return !(Gs.hudLocked.includes(Ks) || Gs.hudLocked.includes("inventory")) || (0, cs.J)(Gs.hudElements.hotbar)
       };
 
-    function fN(NN, nN, eN, fN) {
-      const rN = NN => (0, ON.H)(NN).some((NN => (0, VN.v)(eN.hudElements, NN) || (0, uN.B)(NN, eN, fN)));
-      if (rN(NN) || HN.has(NN)) return [];
-      const dN = NN => {
-          var nN, tN;
-          return "shop" === NN && 1 !== (null !== (nN = null === (tN = eN.hudElements.bag) || void 0 === tN ? void 0 : tN[2]) && void 0 !== nN ? nN : 1) || (0, ON.H)(NN).some((NN => void 0 !== eN.hudElements[NN]))
+    function Zs(ss, ws, Gs, Zs) {
+      const Us = ss => (0, ns.B)(ss).some((ss => (0, cs.o)(Gs.hudElements, ss) || (0, Es.v)(ss, Gs, Zs)));
+      if (Us(ss) || bs.has(ss)) return [];
+      const Ps = ss => {
+          var ws, us;
+          return "shop" === ss && 1 !== (null !== (ws = null === (us = Gs.hudElements.bag) || void 0 === us ? void 0 : us[2]) && void 0 !== ws ? ws : 1) || (0, ns.B)(ss).some((ss => void 0 !== Gs.hudElements[ss]))
         },
-        LN = ON.r.get(NN),
-        BN = nN.filter((nN => {
+        xs = ns.m.get(ss),
+        qs = ws.filter((ws => {
           let {
-            id: eN
-          } = nN;
-          return LN ? LN.has(eN) && !rN(eN) : eN === NN
+            id: Gs
+          } = ws;
+          return xs ? xs.has(Gs) && !Us(Gs) : Gs === ss
         })),
-        jN = new Set;
-      for (const ON of nN) ON.id === NN || null !== LN && void 0 !== LN && LN.has(ON.id) || jN.has(ON.id) || rN(ON.id) || HN.has(ON.id) || BN.some((NN => {
+        ks = new Set;
+      for (const ns of ws) ns.id === ss || null !== xs && void 0 !== xs && xs.has(ns.id) || ks.has(ns.id) || Us(ns.id) || bs.has(ns.id) || qs.some((ss => {
         let {
-          id: nN,
-          box: VN
-        } = NN;
-        return !FN(nN, ON.id, eN) && (dN(nN) || dN(ON.id)) && (0, tN.l)(VN, ON.box, KN)
-      })) && jN.add(ON.id);
-      return [...jN]
+          id: ws,
+          box: cs
+        } = ss;
+        return !os(ws, ns.id, Gs) && (Ps(ws) || Ps(ns.id)) && (0, us.m)(cs, ns.box, Ks)
+      })) && ks.add(ns.id);
+      return [...ks]
     }
   },
-  11458: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => ON,
-      f: () => tN
+  11204: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => ns,
+      c: () => us
     });
-    const tN = "controllerOpenKeyboard",
-      ON = "controllerKeyboardVisible"
+    const us = "controllerOpenKeyboard",
+      ns = "controllerKeyboardVisible"
   },
-  11588: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => hN,
-      g: () => gN,
-      j: () => YN,
-      n: () => XN,
-      q: () => JN,
-      t: () => iN
+  11317: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => Ms,
+      f: () => gs,
+      j: () => ms,
+      n: () => Cs,
+      q: () => rs,
+      t: () => Ds
     });
-    var tN = eN(448),
-      ON = eN(77),
-      VN = eN(1791),
-      uN = eN(1441),
-      KN = eN(27),
-      HN = eN(40),
-      FN = eN(11580);
-    const fN = "quickChatPhrases",
-      rN = "quickChatCustomPhrasesChanged",
-      dN = {
+    var us = Gs(418),
+      ns = Gs(67),
+      cs = Gs(1730),
+      Es = Gs(1389),
+      Ks = Gs(25),
+      bs = Gs(41),
+      os = Gs(11314);
+    const Zs = "quickChatPhrases",
+      Us = "quickChatCustomPhrasesChanged",
+      Ps = {
         "quickChat:gg": "gg",
         "quickChat:hi": "hi",
         "quickChat:thanks": "thanks",
@@ -1319,106 +1319,106 @@ export const modules = {
         "quickChat:no": "no",
         "quickChat:help": "help"
       },
-      LN = NN => {
-        if ("string" !== typeof NN) return null;
-        const nN = NN.trim().slice(0, tN.Qd).trim();
-        return "" === nN || nN.startsWith("/") ? null : nN
+      xs = ss => {
+        if ("string" !== typeof ss) return null;
+        const ws = ss.trim().slice(0, us.sd).trim();
+        return "" === ws || ws.startsWith("/") ? null : ws
       },
-      BN = NN => {
-        const nN = {};
-        if (!Array.isArray(NN)) return nN;
-        for (const eN of NN) {
-          if (!Array.isArray(eN)) continue;
-          const NN = FN.f.find((NN => dN[NN] === eN[0])),
-            tN = LN(eN[1]);
-          void 0 !== NN && null !== tN && (nN[NN] = tN)
+      qs = ss => {
+        const ws = {};
+        if (!Array.isArray(ss)) return ws;
+        for (const Gs of ss) {
+          if (!Array.isArray(Gs)) continue;
+          const ss = os.d.find((ss => Ps[ss] === Gs[0])),
+            us = xs(Gs[1]);
+          void 0 !== ss && null !== us && (ws[ss] = us)
         }
-        return nN
+        return ws
       };
-    let jN = BN(HN.h.getItem(fN));
-    const TN = () => {
-      jN = BN(HN.h.getItem(fN))
+    let ks = qs(bs.f.getItem(Zs));
+    const Qs = () => {
+      ks = qs(bs.f.getItem(Zs))
     };
-    "undefined" !== typeof window && window.addEventListener("storage", (NN => {
-      NN.key !== HN.h.userKeyToStorageKey(fN) && null !== NN.key || (TN(), KN.k.dr(rN, jN))
+    "undefined" !== typeof window && window.addEventListener("storage", (ss => {
+      ss.key !== bs.f.userKeyToStorageKey(Zs) && null !== ss.key || (Qs(), Ks.j.bo(Us, ks))
     }));
-    const hN = () => jN,
-      RN = NN => {
-        jN = NN;
-        const nN = (NN => FN.f.flatMap((nN => {
-          const eN = NN[nN];
-          return void 0 === eN ? [] : [
-            [dN[nN], eN]
+    const Ms = () => ks,
+      ls = ss => {
+        ks = ss;
+        const ws = (ss => os.d.flatMap((ws => {
+          const Gs = ss[ws];
+          return void 0 === Gs ? [] : [
+            [Ps[ws], Gs]
           ]
-        })))(NN);
-        0 === nN.length ? HN.h.removeItem(fN) : HN.h.setItem(fN, nN), KN.k.dr(rN, NN)
+        })))(ss);
+        0 === ws.length ? bs.f.removeItem(Zs) : bs.f.setItem(Zs, ws), Ks.j.bo(Us, ss)
       },
-      XN = (NN, nN, eN) => {
-        const tN = LN(nN),
-          ON = {
-            ...jN
+      Cs = (ss, ws, Gs) => {
+        const us = xs(ws),
+          ns = {
+            ...ks
           };
-        null === tN || tN === eN ? delete ON[NN] : ON[NN] = tN, ON[NN] !== jN[NN] && RN(ON)
+        null === us || us === Gs ? delete ns[ss] : ns[ss] = us, ns[ss] !== ks[ss] && ls(ns)
       },
-      YN = NN => {
-        if (void 0 !== jN[NN]) {
-          const nN = {
-            ...jN
+      ms = ss => {
+        if (void 0 !== ks[ss]) {
+          const ws = {
+            ...ks
           };
-          delete nN[NN], RN(nN)
+          delete ws[ss], ls(ws)
         }
       },
-      gN = () => {
-        Object.keys(jN).length > 0 && RN({})
+      gs = () => {
+        Object.keys(ks).length > 0 && ls({})
       },
-      JN = () => (0, VN.f)(rN, jN),
-      iN = () => {
+      rs = () => (0, cs.k)(Us, ks),
+      Ds = () => {
         const {
-          t: NN
-        } = (0, uN.D)(), nN = JN();
-        return (0, ON.useMemo)((() => FN.f.map((eN => {
-          var tN;
-          return null !== (tN = nN[eN]) && void 0 !== tN ? tN : NN(eN)
-        }))), [NN, nN])
+          t: ss
+        } = (0, Es.B)(), ws = rs();
+        return (0, ns.useMemo)((() => os.d.map((Gs => {
+          var us;
+          return null !== (us = ws[Gs]) && void 0 !== us ? us : ss(Gs)
+        }))), [ss, ws])
       }
   },
-  11580: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => VN,
-      f: () => tN,
-      j: () => ON
+  11314: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => cs,
+      d: () => us,
+      h: () => ns
     });
-    const tN = ["quickChat:gg", "quickChat:hi", "quickChat:thanks", "quickChat:gl", "quickChat:brb", "quickChat:yes", "quickChat:no", "quickChat:help"];
-    const ON = new class {
+    const us = ["quickChat:gg", "quickChat:hi", "quickChat:thanks", "quickChat:gl", "quickChat:brb", "quickChat:yes", "quickChat:no", "quickChat:help"];
+    const ns = new class {
         constructor() {
           this.lastSendMs = -1 / 0
         }
-        claim(NN) {
-          return !(NN - this.lastSendMs < 2e3) && (this.lastSendMs = NN, !0)
+        claim(ss) {
+          return !(ss - this.lastSendMs < 2e3) && (this.lastSendMs = ss, !0)
         }
         nextClaimMs() {
           return this.lastSendMs + 2e3
         }
       },
-      VN = (NN, nN, eN) => {
-        if (!NN.startsWith("/")) return [];
-        const tN = [];
-        for (let ON = nN.length - 1; ON >= 0 && tN.length < eN; ON--) {
-          const eN = nN[ON].trim();
-          eN.startsWith(NN) && eN !== NN && !tN.includes(eN) && tN.push(eN)
+      cs = (ss, ws, Gs) => {
+        if (!ss.startsWith("/")) return [];
+        const us = [];
+        for (let ns = ws.length - 1; ns >= 0 && us.length < Gs; ns--) {
+          const Gs = ws[ns].trim();
+          Gs.startsWith(ss) && Gs !== ss && !us.includes(Gs) && us.push(Gs)
         }
-        return tN
+        return us
       }
   },
-  11707: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => KN,
-      g: () => HN
+  11432: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => Ks,
+      e: () => bs
     });
-    var tN = eN(21),
-      ON = eN(1650),
-      VN = eN(125);
-    const uN = {
+    var us = Gs(22),
+      ns = Gs(1593),
+      cs = Gs(100);
+    const Es = {
       blockMined: {
         pattern: [18],
         priority: 1,
@@ -1466,84 +1466,84 @@ export const modules = {
       }
     };
 
-    function KN() {
-      return (0, VN.isMobile)() && "function" === typeof navigator.vibrate
+    function Ks() {
+      return (0, cs.isMobile)() && "function" === typeof navigator.vibrate
     }
-    const HN = new class {
-      constructor(NN) {
-        this.deps = NN, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
+    const bs = new class {
+      constructor(ss) {
+        this.deps = ss, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
       }
-      play(NN, nN) {
-        var eN;
+      play(ss, ws) {
+        var Gs;
         if (!this.deps.enabled()) return;
-        const tN = uN[NN],
-          ON = null !== nN && void 0 !== nN ? nN : tN.pattern;
-        if (null === ON) return void console.warn("No vibration pattern for", NN);
-        const VN = this.deps.now();
-        VN - this.lastAnyAt < 40 && tN.priority < this.playingPriority || VN - (null !== (eN = this.lastAt.get(NN)) && void 0 !== eN ? eN : -1 / 0) < tN.minGapMs || VN < this.playingUntil && tN.priority < this.playingPriority || (this.lastAt.set(NN, VN), this.lastAnyAt = VN, this.playingUntil = VN + ON.reduce(((NN, nN) => NN + nN), 0), this.playingPriority = tN.priority, this.deps.vibrate(ON))
+        const us = Es[ss],
+          ns = null !== ws && void 0 !== ws ? ws : us.pattern;
+        if (null === ns) return void console.warn("No vibration pattern for", ss);
+        const cs = this.deps.now();
+        cs - this.lastAnyAt < 40 && us.priority < this.playingPriority || cs - (null !== (Gs = this.lastAt.get(ss)) && void 0 !== Gs ? Gs : -1 / 0) < us.minGapMs || cs < this.playingUntil && us.priority < this.playingPriority || (this.lastAt.set(ss, cs), this.lastAnyAt = cs, this.playingUntil = cs + ns.reduce(((ss, ws) => ss + ws), 0), this.playingPriority = us.priority, this.deps.vibrate(ns))
       }
     }({
-      vibrate: NN => {
-        navigator.vibrate([...NN])
+      vibrate: ss => {
+        navigator.vibrate([...ss])
       },
       now: () => performance.now(),
-      enabled: () => KN() && tN.d.get("isTouchScreen") && tN.d.get("clientEscMenuOptions").vibration && !(0, ON.c)()
+      enabled: () => Ks() && us.e.get("isTouchScreen") && us.e.get("clientEscMenuOptions").vibration && !(0, ns.c)()
     })
   },
-  11700: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => ON,
-      e: () => uN,
-      h: () => KN,
-      i: () => HN
+  11426: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => ns,
+      g: () => Es,
+      i: () => Ks,
+      m: () => bs
     });
-    var tN = eN(27);
-    const ON = "touchSprintChanged";
-    let VN = !0;
+    var us = Gs(25);
+    const ns = "touchSprintChanged";
+    let cs = !0;
 
-    function uN() {
-      return VN
+    function Es() {
+      return cs
     }
 
-    function KN(NN) {
-      NN !== VN && (VN = NN, tN.k.dr(ON, NN))
+    function Ks(ss) {
+      ss !== cs && (cs = ss, us.j.bo(ns, ss))
     }
 
-    function HN(NN, nN) {
-      return null !== NN && null !== nN && NN > nN
+    function bs(ss, ws) {
+      return null !== ss && null !== ws && ss > ws
     }
   },
-  11578: (NN, nN, eN) => {
-    function tN(NN, nN) {
-      return !NN.hidden && (nN || !NN.isRewardedAd)
+  11312: (ss, ws, Gs) => {
+    function us(ss, ws) {
+      return !ss.hidden && (ws || !ss.isRewardedAd)
     }
 
-    function ON(NN) {
-      return "object" === typeof NN ? NN.option : NN
+    function ns(ss) {
+      return "object" === typeof ss ? ss.option : ss
     }
 
-    function VN(NN, nN) {
-      var eN;
-      if ("dropdown" === (null === (eN = NN.userInput) || void 0 === eN ? void 0 : eN.type) && "object" === typeof NN.userInput.dropdownOptions[0]) {
-        for (const eN of NN.userInput.dropdownOptions)
-          if (ON(eN) === nN) return "object" === typeof eN ? eN.cost : NN.cost;
-        console.error("Didn't find matching option for dropdown item. Item:", NN, "input:", nN)
+    function cs(ss, ws) {
+      var Gs;
+      if ("dropdown" === (null === (Gs = ss.userInput) || void 0 === Gs ? void 0 : Gs.type) && "object" === typeof ss.userInput.dropdownOptions[0]) {
+        for (const Gs of ss.userInput.dropdownOptions)
+          if (ns(Gs) === ws) return "object" === typeof Gs ? Gs.cost : ss.cost;
+        console.error("Didn't find matching option for dropdown item. Item:", ss, "input:", ws)
       }
-      return NN.cost
+      return ss.cost
     }
 
-    function uN(NN, nN, eN) {
-      var tN;
-      const ON = null !== (tN = eN.excludedPlayers) && void 0 !== tN ? tN : [nN];
-      return NN.filter((NN => !ON.includes(NN)))
+    function Es(ss, ws, Gs) {
+      var us;
+      const ns = null !== (us = Gs.excludedPlayers) && void 0 !== us ? us : [ws];
+      return ss.filter((ss => !ns.includes(ss)))
     }
-    eN.d(nN, {
-      c: () => VN,
-      e: () => ON,
-      f: () => uN,
-      i: () => tN
+    Gs.d(ws, {
+      e: () => cs,
+      h: () => ns,
+      l: () => Es,
+      o: () => us
     })
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

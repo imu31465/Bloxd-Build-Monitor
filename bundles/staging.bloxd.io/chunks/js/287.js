@@ -1,92 +1,92 @@
 export const id = 287;
 export const ids = [287];
 export const modules = {
-  40235: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => fN,
-      g: () => dN,
-      k: () => rN
+  40112: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => Zs,
+      e: () => Ps,
+      h: () => Us
     });
-    var tN = eN(4183);
+    var us = Gs(4087);
 
-    function ON(NN) {
-      return Number.isInteger(NN) && NN > 0 && NN <= tN.q
+    function ns(ss) {
+      return Number.isInteger(ss) && ss > 0 && ss <= us.r
     }
 
-    function VN(NN, nN, eN, VN) {
-      const HN = (0, tN.jb)(nN);
-      return void 0 === nN.reward || VN && ON(nN.reward) || HN.push(`reward must be an integer 1-${tN.q}, in a set with a reward`), (0, tN.eb)(NN) || HN.push(`id must match ${tN.g} and not be a prototype key`), nN.progress && (Object.hasOwn(eN, nN.progress.counter) || HN.push(`progress counter "${nN.progress.counter}" is not declared`), (0, tN.hb)(nN.progress.target, tN.B) || HN.push(`progress target must be an integer ${tN.B}-${tN.o}`)), void 0 === nN.xp || Number.isInteger(nN.xp) && nN.xp > 0 && nN.xp <= tN.u || HN.push(`xp must be an integer 1-${tN.u}`), void 0 === nN.category || tN.d.includes(nN.category) || HN.push(`category must be one of ${tN.d.join(", ")}`), void 0 !== nN.addedAt && Number.isNaN(Date.parse(nN.addedAt)) && HN.push("addedAt must be an ISO date"), KN(nN.retiresAt) || HN.push(uN), HN.map((nN => `${NN}: ${nN}`))
+    function cs(ss, ws, Gs, cs) {
+      const bs = (0, us.lb)(ws);
+      return void 0 === ws.reward || cs && ns(ws.reward) || bs.push(`reward must be an integer 1-${us.r}, in a set with a reward`), (0, us.jb)(ss) || bs.push(`id must match ${us.h} and not be a prototype key`), ws.progress && (Object.hasOwn(Gs, ws.progress.counter) || bs.push(`progress counter "${ws.progress.counter}" is not declared`), (0, us.kb)(ws.progress.target, us.z) || bs.push(`progress target must be an integer ${us.z}-${us.q}`)), void 0 === ws.xp || Number.isInteger(ws.xp) && ws.xp > 0 && ws.xp <= us.u || bs.push(`xp must be an integer 1-${us.u}`), void 0 === ws.category || us.e.includes(ws.category) || bs.push(`category must be one of ${us.e.join(", ")}`), void 0 !== ws.addedAt && Number.isNaN(Date.parse(ws.addedAt)) && bs.push("addedAt must be an ISO date"), Ks(ws.retiresAt) || bs.push(Es), bs.map((ws => `${ss}: ${ws}`))
     }
-    const uN = "retiresAt must be an ISO time with a time zone, such as 2026-12-14T16:00:00Z";
+    const Es = "retiresAt must be an ISO time with a time zone, such as 2026-12-14T16:00:00Z";
 
-    function KN(NN) {
-      return void 0 === NN || /(Z|[+-]\d\d:\d\d)$/.test(NN) && !Number.isNaN(Date.parse(NN))
+    function Ks(ss) {
+      return void 0 === ss || /(Z|[+-]\d\d:\d\d)$/.test(ss) && !Number.isNaN(Date.parse(ss))
     }
 
-    function HN(NN, nN) {
-      return void 0 === nN || void 0 !== NN.retiresAt && Date.parse(NN.retiresAt) <= Date.parse(nN) ? NN : {
-        ...NN,
-        retiresAt: nN
+    function bs(ss, ws) {
+      return void 0 === ws || void 0 !== ss.retiresAt && Date.parse(ss.retiresAt) <= Date.parse(ws) ? ss : {
+        ...ss,
+        retiresAt: ws
       }
     }
-    const FN = function(NN) {
-        var nN, eN, FN, fN, rN;
-        const dN = null !== (nN = NN.counters) && void 0 !== nN ? nN : {},
-          LN = function(NN) {
-            const nN = [],
-              eN = NN.scope === tN.bb;
-            (0, tN.eb)(NN.scope) || nN.push(`scope must match ${tN.g} and not be a prototype key`), eN !== (NN.games === tN.v) ? nN.push(`games is "${tN.v}" exactly for the ${tN.bb} set`) : 0 === NN.games.length && nN.push("games must list at least one analytics id"), Number.isNaN(Date.parse(NN.launchedAt)) && nN.push("launchedAt must be an ISO date"), KN(NN.retiresAt) || nN.push(uN), void 0 === NN.killsPerVictim || Number.isInteger(NN.killsPerVictim) && NN.killsPerVictim > 0 || nN.push("killsPerVictim must be a positive integer");
+    const os = function(ss) {
+        var ws, Gs, os, Zs, Us;
+        const Ps = null !== (ws = ss.counters) && void 0 !== ws ? ws : {},
+          xs = function(ss) {
+            const ws = [],
+              Gs = ss.scope === us.db;
+            (0, us.jb)(ss.scope) || ws.push(`scope must match ${us.h} and not be a prototype key`), Gs !== (ss.games === us.v) ? ws.push(`games is "${us.v}" exactly for the ${us.db} set`) : 0 === ss.games.length && ws.push("games must list at least one analytics id"), Number.isNaN(Date.parse(ss.launchedAt)) && ws.push("launchedAt must be an ISO date"), Ks(ss.retiresAt) || ws.push(Es), void 0 === ss.killsPerVictim || Number.isInteger(ss.killsPerVictim) && ss.killsPerVictim > 0 || ws.push("killsPerVictim must be a positive integer");
             const {
-              seedVersion: ON = null
-            } = NN;
-            null === ON || Number.isInteger(ON) && ON > 0 || nN.push("seedVersion must be a positive integer");
-            for (const VN in NN.counters) {
-              (0, tN.eb)(VN) || nN.push(`counter ${VN} must match ${tN.g} and not be a prototype key`);
+              seedVersion: ns = null
+            } = ss;
+            null === ns || Number.isInteger(ns) && ns > 0 || ws.push("seedVersion must be a positive integer");
+            for (const cs in ss.counters) {
+              (0, us.jb)(cs) || ws.push(`counter ${cs} must match ${us.h} and not be a prototype key`);
               const {
-                kind: ON = "sum",
-                mirrorsStat: uN,
-                mirrorsMatch: KN,
-                maxPerMinute: HN,
-                counts: FN,
-                skipsCreative: fN,
-                showsMaxPerMinute: rN
-              } = NN.counters[VN];
-              fN && !eN && nN.push(`counter ${VN}: only the ${tN.bb} set's counters skip creative (achievementsPlugin)`), "derived" !== ON || eN && tN.x.includes(VN) || nN.push(`counter ${VN}: only the ${tN.bb} set has derived counters, named ${tN.x.join(", ")}`), void 0 === uN || !eN && "derived" !== ON && 0 !== uN.length || nN.push(`counter ${VN}: only a game set's stored counters mirror a stat`), void 0 === KN || !eN && "sum" === ON && "won" === KN === ("matchResults" === FN) || nN.push(`counter ${VN}: only a game set's "sum" counters mirror matches, and "won" exactly with counts "matchResults"`), (void 0 === HN ? eN && "sum" === ON : "sum" !== ON || !(Number.isInteger(HN) && HN > 0)) && nN.push(`counter ${VN}: the ${tN.bb} set's "sum" counters, and only "sum" ones, have a positive integer maxPerMinute`), rN && void 0 === HN && nN.push(`counter ${VN}: only a counter with a maxPerMinute shows it`), void 0 !== FN && "sum" !== ON && nN.push(`counter ${VN}: only a "sum" counter counts events`)
+                kind: ns = "sum",
+                mirrorsStat: Es,
+                mirrorsMatch: Ks,
+                maxPerMinute: bs,
+                counts: os,
+                skipsCreative: Zs,
+                showsMaxPerMinute: Us
+              } = ss.counters[cs];
+              Zs && !Gs && ws.push(`counter ${cs}: only the ${us.db} set's counters skip creative (achievementsPlugin)`), "derived" !== ns || Gs && us.w.includes(cs) || ws.push(`counter ${cs}: only the ${us.db} set has derived counters, named ${us.w.join(", ")}`), void 0 === Es || !Gs && "derived" !== ns && 0 !== Es.length || ws.push(`counter ${cs}: only a game set's stored counters mirror a stat`), void 0 === Ks || !Gs && "sum" === ns && "won" === Ks === ("matchResults" === os) || ws.push(`counter ${cs}: only a game set's "sum" counters mirror matches, and "won" exactly with counts "matchResults"`), (void 0 === bs ? Gs && "sum" === ns : "sum" !== ns || !(Number.isInteger(bs) && bs > 0)) && ws.push(`counter ${cs}: the ${us.db} set's "sum" counters, and only "sum" ones, have a positive integer maxPerMinute`), Us && void 0 === bs && ws.push(`counter ${cs}: only a counter with a maxPerMinute shows it`), void 0 !== os && "sum" !== ns && ws.push(`counter ${cs}: only a "sum" counter counts events`)
             }
-            return nN
-          }(NN),
-          BN = null !== (eN = NN.reward) && void 0 !== eN ? eN : null,
-          jN = BN && function(NN, nN) {
-            return !nN && tN.r.includes(NN.currency) && tN.e.every((nN => {
-              var eN;
-              return ON(null === (eN = NN.byDifficulty) || void 0 === eN ? void 0 : eN[nN])
+            return ws
+          }(ss),
+          qs = null !== (Gs = ss.reward) && void 0 !== Gs ? Gs : null,
+          ks = qs && function(ss, ws) {
+            return !ws && us.t.includes(ss.currency) && us.g.every((ws => {
+              var Gs;
+              return ns(null === (Gs = ss.byDifficulty) || void 0 === Gs ? void 0 : Gs[ws])
             }))
-          }(BN, NN.scope === tN.bb) ? BN : null;
-        null !== BN && null === jN && LN.push(`reward: only a game set pays one, in a known currency, an integer 1-${tN.q} for each difficulty`);
-        const TN = KN(NN.retiresAt) ? NN.retiresAt : void 0,
-          hN = {};
-        for (const tN in NN.achievements) {
-          const nN = VN(tN, NN.achievements[tN], dN, null !== BN);
-          0 === nN.length && (hN[tN] = HN(NN.achievements[tN], TN)), LN.push(...nN)
+          }(qs, ss.scope === us.db) ? qs : null;
+        null !== qs && null === ks && xs.push(`reward: only a game set pays one, in a known currency, an integer 1-${us.r} for each difficulty`);
+        const Qs = Ks(ss.retiresAt) ? ss.retiresAt : void 0,
+          Ms = {};
+        for (const us in ss.achievements) {
+          const ws = cs(us, ss.achievements[us], Ps, null !== qs);
+          0 === ws.length && (Ms[us] = bs(ss.achievements[us], Qs)), xs.push(...ws)
         }
-        if (LN.length > 0) {
-          const nN = `Invalid achievement set "${NN.scope}":\n${LN.join("\n")}`;
-          0, console.error(nN)
+        if (xs.length > 0) {
+          const ws = `Invalid achievement set "${ss.scope}":\n${xs.join("\n")}`;
+          0, console.error(ws)
         }
         return {
-          scope: NN.scope,
-          games: NN.games,
-          earnIn: null !== (FN = NN.earnIn) && void 0 !== FN ? FN : "publicLobbies",
-          seedVersion: null !== (fN = NN.seedVersion) && void 0 !== fN ? fN : null,
-          killsPerVictim: null !== (rN = NN.killsPerVictim) && void 0 !== rN ? rN : 3,
-          reward: jN,
-          launchedAt: NN.launchedAt,
-          counters: dN,
-          achievements: hN
+          scope: ss.scope,
+          games: ss.games,
+          earnIn: null !== (os = ss.earnIn) && void 0 !== os ? os : "publicLobbies",
+          seedVersion: null !== (Zs = ss.seedVersion) && void 0 !== Zs ? Zs : null,
+          killsPerVictim: null !== (Us = ss.killsPerVictim) && void 0 !== Us ? Us : 3,
+          reward: ks,
+          launchedAt: ss.launchedAt,
+          counters: Ps,
+          achievements: Ms
         }
       }({
-        scope: tN.bb,
-        games: tN.v,
+        scope: us.db,
+        games: us.v,
         launchedAt: "2026-11-12",
         seedVersion: 3,
         counters: {
@@ -683,62 +683,62 @@ export const modules = {
           }
         }
       }),
-      fN = [{
-        set: FN
+      Zs = [{
+        set: os
       }],
-      rN = fN.map((NN => {
+      Us = Zs.map((ss => {
         let {
-          set: nN
-        } = NN;
-        return nN.scope
+          set: ws
+        } = ss;
+        return ws.scope
       }));
 
-    function dN(NN, nN) {
-      var eN;
-      let tN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
-      const ON = null === (eN = fN.find((nN => nN.set.scope === NN))) || void 0 === eN ? void 0 : eN.set;
-      return void 0 !== ON && Object.hasOwn("achievement" === tN ? ON.achievements : ON.counters, nN)
+    function Ps(ss, ws) {
+      var Gs;
+      let us = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
+      const ns = null === (Gs = Zs.find((ws => ws.set.scope === ss))) || void 0 === Gs ? void 0 : Gs.set;
+      return void 0 !== ns && Object.hasOwn("achievement" === us ? ns.achievements : ns.counters, ws)
     }
   },
-  40266: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => ON,
-      i: () => BN,
-      j: () => rN
+  40134: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => ns,
+      d: () => qs,
+      e: () => Us
     });
-    var tN = eN(37522);
-    const ON = !1,
-      VN = 12e3,
-      uN = 101,
-      KN = tN.d,
-      HN = (() => {
-        const NN = (VN / 1e3) ** (1 / (uN - 2)),
-          nN = 1e3 / KN,
-          eN = [0, 0];
-        for (let tN = 2; tN <= uN; tN++) eN.push(eN[tN - 1] + Math.round(nN * NN ** (tN - 2)) * KN);
-        return eN
+    var us = Gs(37437);
+    const ns = !1,
+      cs = 12e3,
+      Es = 101,
+      Ks = us.d,
+      bs = (() => {
+        const ss = (cs / 1e3) ** (1 / (Es - 2)),
+          ws = 1e3 / Ks,
+          Gs = [0, 0];
+        for (let us = 2; us <= Es; us++) Gs.push(Gs[us - 1] + Math.round(ws * ss ** (us - 2)) * Ks);
+        return Gs
       })();
 
-    function FN(NN) {
-      return NN < uN ? HN[NN + 1] - HN[NN] : VN
+    function os(ss) {
+      return ss < Es ? bs[ss + 1] - bs[ss] : cs
     }
 
-    function fN(NN) {
-      return NN <= uN ? HN[Math.max(NN, 1)] : HN[uN] + (NN - uN) * VN
+    function Zs(ss) {
+      return ss <= Es ? bs[Math.max(ss, 1)] : bs[Es] + (ss - Es) * cs
     }
 
-    function rN(NN) {
-      let nN;
-      if (NN >= HN[uN]) nN = uN + Math.floor((NN - HN[uN]) / VN);
+    function Us(ss) {
+      let ws;
+      if (ss >= bs[Es]) ws = Es + Math.floor((ss - bs[Es]) / cs);
       else
-        for (nN = 1; HN[nN + 1] <= NN;) nN++;
+        for (ws = 1; bs[ws + 1] <= ss;) ws++;
       return {
-        level: nN,
-        xpIntoLevel: NN - fN(nN),
-        xpForNextLevel: FN(nN)
+        level: ws,
+        xpIntoLevel: ss - Zs(ws),
+        xpForNextLevel: os(ws)
       }
     }
-    const dN = [
+    const Ps = [
         ["plain", 1],
         ["bronze", 10],
         ["silver", 20],
@@ -748,7 +748,7 @@ export const modules = {
         ["amethyst", 80],
         ["ruby", 100]
       ],
-      LN = {
+      xs = {
         plain: "#959eab",
         bronze: "#e3965a",
         silver: "#aac6ea",
@@ -759,126 +759,126 @@ export const modules = {
         ruby: "#ff6b81"
       };
 
-    function BN(NN) {
-      return LN[function(NN) {
-        var nN;
-        return (null !== (nN = dN.findLast((nN => {
-          let [, eN] = nN;
-          return NN >= eN
-        }))) && void 0 !== nN ? nN : dN[0])[0]
-      }(NN)]
+    function qs(ss) {
+      return xs[function(ss) {
+        var ws;
+        return (null !== (ws = Ps.findLast((ws => {
+          let [, Gs] = ws;
+          return ss >= Gs
+        }))) && void 0 !== ws ? ws : Ps[0])[0]
+      }(ss)]
     }
   },
-  40249: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => HN,
-      h: () => KN,
-      l: () => dN,
-      o: () => FN,
-      q: () => LN
+  40124: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => bs,
+      g: () => Ks,
+      j: () => Ps,
+      l: () => os,
+      m: () => xs
     });
-    var tN = eN(145),
-      ON = eN(4177),
-      VN = eN(4183),
-      uN = eN(4175);
-    const KN = 3,
-      HN = 64,
-      FN = 20,
-      fN = 64,
-      rN = 1;
+    var us = Gs(129),
+      ns = Gs(4079),
+      cs = Gs(4087),
+      Es = Gs(4077);
+    const Ks = 3,
+      bs = 64,
+      os = 20,
+      Zs = 64,
+      Us = 1;
     new Set(["unlocks", "claims", "counters", "modesPlayed", "showcase", "showcaseChosenAt", "creatorGames", "seeds", "companions", "announcedOutOfGame", "schema"]), new Set(["equippedTitle", "levelRewardsClaimed", "playXpRate", "pinned"]);
 
-    function dN() {
+    function Ps() {
       return {
-        unlocks: (0, tN.g)(),
-        claims: (0, tN.g)(),
-        counters: (0, tN.g)(),
+        unlocks: (0, us.h)(),
+        claims: (0, us.h)(),
+        counters: (0, us.h)(),
         modesPlayed: [],
         showcase: [],
         showcaseChosenAt: 0,
         creatorGames: [],
-        seeds: (0, tN.g)(),
-        companions: (0, tN.g)(),
+        seeds: (0, us.h)(),
+        companions: (0, us.h)(),
         announcedOutOfGame: [],
-        schema: rN,
-        unknownFields: (0, tN.g)()
+        schema: Us,
+        unknownFields: (0, us.h)()
       }
     }
 
-    function LN(NN) {
-      const nN = new Set(NN.filter((NN => {
-          var nN;
-          return "string" === typeof NN && (null === (nN = (0, ON.l)(NN)) || void 0 === nN ? void 0 : nN.scope) === VN.bb
+    function xs(ss) {
+      const ws = new Set(ss.filter((ss => {
+          var ws;
+          return "string" === typeof ss && (null === (ws = (0, ns.n)(ss)) || void 0 === ws ? void 0 : ws.scope) === cs.db
         }))),
-        eN = uN.f.filter((NN => nN.has(NN)));
-      return [...new Set([...eN, ...nN])].slice(0, fN)
+        Gs = Es.f.filter((ss => ws.has(ss)));
+      return [...new Set([...Gs, ...ws])].slice(0, Zs)
     }
   },
-  40229: (NN, nN, eN) => {
-    eN.d(nN, {
-      b: () => uN,
-      c: () => KN
+  40108: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => Es,
+      g: () => Ks
     });
-    var tN = eN(4177),
-      ON = eN(4183),
-      VN = eN(40235);
-    class uN {
-      constructor(NN) {
-        this.sets = NN, this.globalSet = void 0, this.setByScope = new Map, this.setsByGame = new Map;
-        const nN = NN.filter((NN => NN.games === ON.v));
-        if (1 !== nN.length) throw new Error(`Expected one global achievement set, got ${nN.length}`);
-        this.globalSet = nN[0];
-        for (const eN of NN) this.add(eN);
-        for (const eN of this.setsByGame.values()) eN.sort(((NN, nN) => NN.games.length - nN.games.length))
+    var us = Gs(4079),
+      ns = Gs(4087),
+      cs = Gs(40112);
+    class Es {
+      constructor(ss) {
+        this.sets = ss, this.globalSet = void 0, this.setByScope = new Map, this.setsByGame = new Map;
+        const ws = ss.filter((ss => ss.games === ns.v));
+        if (1 !== ws.length) throw new Error(`Expected one global achievement set, got ${ws.length}`);
+        this.globalSet = ws[0];
+        for (const Gs of ss) this.add(Gs);
+        for (const Gs of this.setsByGame.values()) Gs.sort(((ss, ws) => ss.games.length - ws.games.length))
       }
-      add(NN) {
-        if (this.setByScope.has(NN.scope) || (0, tN.j)(NN.scope)) throw new Error(`Achievement set scope ${NN.scope} is taken by another set or reads as a custom game's`);
-        if (this.setByScope.set(NN.scope, NN), NN.games !== ON.v)
-          for (const eN of NN.games) {
-            var nN;
-            const tN = null !== (nN = this.setsByGame.get(eN)) && void 0 !== nN ? nN : [];
-            tN.push(NN), this.setsByGame.set(eN, tN)
+      add(ss) {
+        if (this.setByScope.has(ss.scope) || (0, us.j)(ss.scope)) throw new Error(`Achievement set scope ${ss.scope} is taken by another set or reads as a custom game's`);
+        if (this.setByScope.set(ss.scope, ss), ss.games !== ns.v)
+          for (const Gs of ss.games) {
+            var ws;
+            const us = null !== (ws = this.setsByGame.get(Gs)) && void 0 !== ws ? ws : [];
+            us.push(ss), this.setsByGame.set(Gs, us)
           }
       }
-      getAchievementSet(NN) {
-        var nN;
-        return null !== (nN = this.setByScope.get(NN)) && void 0 !== nN ? nN : null
+      getAchievementSet(ss) {
+        var ws;
+        return null !== (ws = this.setByScope.get(ss)) && void 0 !== ws ? ws : null
       }
-      getAchievementSetsForGame(NN) {
-        var nN;
-        return null !== (nN = this.setsByGame.get(NN)) && void 0 !== nN ? nN : []
+      getAchievementSetsForGame(ss) {
+        var ws;
+        return null !== (ws = this.setsByGame.get(ss)) && void 0 !== ws ? ws : []
       }
-      getModeKey(NN) {
-        var nN, eN;
-        return null !== (nN = null === (eN = this.getAchievementSetsForGame(NN)[0]) || void 0 === eN ? void 0 : eN.scope) && void 0 !== nN ? nN : NN
+      getModeKey(ss) {
+        var ws, Gs;
+        return null !== (ws = null === (Gs = this.getAchievementSetsForGame(ss)[0]) || void 0 === Gs ? void 0 : Gs.scope) && void 0 !== ws ? ws : ss
       }
-      getDefinition(NN) {
-        const nN = (0, tN.l)(NN),
-          eN = nN && this.getAchievementSet(nN.scope);
-        return eN && Object.hasOwn(eN.achievements, nN.name) ? eN.achievements[nN.name] : null
+      getDefinition(ss) {
+        const ws = (0, us.n)(ss),
+          Gs = ws && this.getAchievementSet(ws.scope);
+        return Gs && Object.hasOwn(Gs.achievements, ws.name) ? Gs.achievements[ws.name] : null
       }
-      getReward(NN) {
-        const nN = (0, tN.l)(NN),
-          eN = nN && this.getAchievementSet(nN.scope);
-        return eN ? (0, ON.U)(eN, nN.name) : null
+      getReward(ss) {
+        const ws = (0, us.n)(ss),
+          Gs = ws && this.getAchievementSet(ws.scope);
+        return Gs ? (0, ns.V)(Gs, ws.name) : null
       }
-      isClaimableIn(NN, nN) {
-        var eN;
-        if (null === this.getReward(NN)) return !0;
-        const ON = null === (eN = (0, tN.l)(NN)) || void 0 === eN ? void 0 : eN.scope;
-        return void 0 !== ON && nN.includes(ON)
+      isClaimableIn(ss, ws) {
+        var Gs;
+        if (null === this.getReward(ss)) return !0;
+        const ns = null === (Gs = (0, us.n)(ss)) || void 0 === Gs ? void 0 : Gs.scope;
+        return void 0 !== ns && ws.includes(ns)
       }
-      getKnownKeys(NN) {
-        return NN.filter((NN => null !== this.getDefinition(NN)))
+      getKnownKeys(ss) {
+        return ss.filter((ss => null !== this.getDefinition(ss)))
       }
     }
-    const KN = new uN(VN.e.map((NN => {
+    const Ks = new Es(cs.d.map((ss => {
       let {
-        set: nN
-      } = NN;
-      return nN
-    })).sort(((NN, nN) => Number(nN.games === ON.v) - Number(NN.games === ON.v) || (NN.scope < nN.scope ? -1 : NN.scope > nN.scope ? 1 : 0))))
+        set: ws
+      } = ss;
+      return ws
+    })).sort(((ss, ws) => Number(ws.games === ns.v) - Number(ss.games === ns.v) || (ss.scope < ws.scope ? -1 : ss.scope > ws.scope ? 1 : 0))))
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

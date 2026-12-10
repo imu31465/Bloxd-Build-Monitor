@@ -1,79 +1,79 @@
 export const id = 728;
 export const ids = [728];
 export const modules = {
-  68668: (NN, nN, eN) => {
-    eN.d(nN, {
-      createShadowTask: () => VN
+  68351: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      createShadowTask: () => cs
     });
-    var tN = null;
+    var us = null;
 
-    function ON(NN) {
-      return tN?.get(NN)
+    function ns(ss) {
+      return us?.get(ss)
     }
 
-    function VN(NN, nN) {
-      const eN = new Set;
+    function cs(ss, ws) {
+      const Gs = new Set;
       0;
-      const tN = {
-        name: "Qr",
-        engine: NN,
-        VT: nN,
+      const us = {
+        name: "ao",
+        engine: ss,
+        Zq: ws,
         _passes: [],
         async _preload() {
-          const NN = [];
-          for (const eN of nN.lights) {
-            const nN = eN.shadowGenerator,
-              tN = nN ? ON(nN) : null;
-            nN?._preloadShadowTask && tN && NN.push(uN(nN, tN))
+          const ss = [];
+          for (const Gs of ws.lights) {
+            const ws = Gs.shadowGenerator,
+              us = ws ? ns(ws) : null;
+            ws?._preloadShadowTask && us && ss.push(Es(ws, us))
           }
-          await Promise.all(NN)
+          await Promise.all(ss)
         },
         record() {
-          tN._passes.length = 0;
-          for (const tN of nN.lights) {
-            const VN = tN.shadowGenerator,
-              uN = VN ? ON(VN) : null;
-            if (VN?._ensureShadowTaskState && uN && !VN._preloadPending) {
-              eN.add(VN);
-              const tN = VN._ensureShadowTaskState(NN, nN, uN),
-                ON = nN._renderableVersion;
-              tN._task.record(), tN._recordedVersion = ON
+          us._passes.length = 0;
+          for (const us of ws.lights) {
+            const cs = us.shadowGenerator,
+              Es = cs ? ns(cs) : null;
+            if (cs?._ensureShadowTaskState && Es && !cs._preloadPending) {
+              Gs.add(cs);
+              const us = cs._ensureShadowTaskState(ss, ws, Es),
+                ns = ws._renderableVersion;
+              us._task.record(), us._recordedVersion = ns
             }
           }
         },
         execute() {
-          let tN = 0;
-          for (const VN of nN.lights) {
-            const uN = VN.shadowGenerator,
-              KN = uN ? ON(uN) : null;
-            if (uN?._ensureShadowTaskState && uN._renderShadowMap && KN && !uN._preloadPending) {
-              eN.add(uN);
-              const ON = uN._shadowTaskState ?? null,
-                VN = uN._ensureShadowTaskState(NN, nN, KN);
-              if (VN !== ON || VN._recordedVersion !== nN._renderableVersion) {
-                const NN = nN._renderableVersion;
-                VN._task.record(), VN._recordedVersion = NN
+          let us = 0;
+          for (const cs of ws.lights) {
+            const Es = cs.shadowGenerator,
+              Ks = Es ? ns(Es) : null;
+            if (Es?._ensureShadowTaskState && Es._renderShadowMap && Ks && !Es._preloadPending) {
+              Gs.add(Es);
+              const ns = Es._shadowTaskState ?? null,
+                cs = Es._ensureShadowTaskState(ss, ws, Ks);
+              if (cs !== ns || cs._recordedVersion !== ws._renderableVersion) {
+                const ss = ws._renderableVersion;
+                cs._task.record(), cs._recordedVersion = ss
               }
-              tN += uN._renderShadowMap(NN, VN)
+              us += Es._renderShadowMap(ss, cs)
             }
           }
-          return tN
+          return us
         },
         dispose() {
-          tN._passes.length = 0;
-          for (const NN of eN) {
-            const nN = NN._shadowTaskState;
-            nN && (nN._task.dispose(), NN._shadowTaskState = void 0)
+          us._passes.length = 0;
+          for (const ss of Gs) {
+            const ws = ss._shadowTaskState;
+            ws && (ws._task.dispose(), ss._shadowTaskState = void 0)
           }
-          eN.clear()
+          Gs.clear()
         }
       };
-      return tN
+      return us
     }
-    async function uN(NN, nN) {
-      NN._preloadPending = nN, await (NN._preloadShadowTask?.(nN)), NN._preloadPending === nN && (NN._preloadPending = void 0)
+    async function Es(ss, ws) {
+      ss._preloadPending = ws, await (ss._preloadShadowTask?.(ws)), ss._preloadPending === ws && (ss._preloadPending = void 0)
     }
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

@@ -1,697 +1,697 @@
 export const id = 197;
 export const ids = [197, 259];
 export const modules = {
-  37263: (NN, nN, eN) => {
-    eN.r(nN), eN.d(nN, {
-      EverythingMenu: () => yL
+  37139: (ss, ws, Gs) => {
+    Gs.r(ws), Gs.d(ws, {
+      EverythingMenu: () => eU
     });
-    var tN = eN(77),
-      ON = eN(99),
-      VN = eN(1354),
-      uN = eN.n(VN),
-      KN = eN(1709),
-      HN = eN(1441),
-      FN = eN(2644),
-      fN = eN(1797),
-      rN = eN(1368),
-      dN = eN(1521);
+    var us = Gs(67),
+      ns = Gs(81),
+      cs = Gs(1294),
+      Es = Gs.n(cs),
+      Ks = Gs(1656),
+      bs = Gs(1389),
+      os = Gs(2516),
+      Zs = Gs(1733),
+      Us = Gs(1307),
+      Ps = Gs(1481);
 
-    function LN(NN) {
-      return !!NN.iconElement || !!NN.faIcon
+    function xs(ss) {
+      return !!ss.iconElement || !!ss.faIcon
     }
 
-    function BN(NN) {
+    function qs(ss) {
       let {
-        items: nN,
-        link: eN,
-        onClick: tN,
-        selectedItemId: ON,
-        className: VN,
-        padStartsOnTab: BN = !0
-      } = NN;
+        items: ws,
+        link: Gs,
+        onClick: us,
+        selectedItemId: ns,
+        className: cs,
+        padStartsOnTab: qs = !0
+      } = ss;
       const {
-        t: jN
-      } = (0, HN.D)(), TN = (0, rN.n)(), hN = [];
-      for (const uN of nN) {
-        var RN;
-        const NN = hN[hN.length - 1];
-        var XN;
-        if (NN && NN.title === (null !== (RN = uN.section) && void 0 !== RN ? RN : null)) NN.items.push(uN);
-        else hN.push({
-          title: null !== (XN = uN.section) && void 0 !== XN ? XN : null,
-          items: [uN]
+        t: ks
+      } = (0, bs.B)(), Qs = (0, Us.m)(), Ms = [];
+      for (const Es of ws) {
+        var ls;
+        const ss = Ms[Ms.length - 1];
+        var Cs;
+        if (ss && ss.title === (null !== (ls = Es.section) && void 0 !== ls ? ls : null)) ss.items.push(Es);
+        else Ms.push({
+          title: null !== (Cs = Es.section) && void 0 !== Cs ? Cs : null,
+          items: [Es]
         })
       }
-      const YN = TN && nN.every(LN);
-      return (0, dN.jsxs)("div", {
-        className: uN()("MenuSideBarBody", VN),
+      const ms = Qs && ws.every(xs);
+      return (0, Ps.jsxs)("div", {
+        className: Es()("MenuSideBarBody", cs),
         "data-pad-tabs": "2",
-        children: [hN.map(((NN, nN) => {
-          var eN;
-          return (0, dN.jsxs)("div", {
+        children: [Ms.map(((ss, ws) => {
+          var Gs;
+          return (0, Ps.jsxs)("div", {
             className: "MenuSideBarSection",
-            children: [NN.title && (0, dN.jsx)("div", {
+            children: [ss.title && (0, Ps.jsx)("div", {
               className: "MenuSideBarSectionTitle",
-              children: jN(NN.title)
-            }), NN.items.map((NN => {
-              var nN;
-              const eN = LN(NN);
-              return (0, dN.jsxs)("div", {
+              children: ks(ss.title)
+            }), ss.items.map((ss => {
+              var ws;
+              const Gs = xs(ss);
+              return (0, Ps.jsxs)("div", {
                 "data-pad-tab": !0,
-                "data-pad-selected": ON === NN.id ? "true" : void 0,
-                "data-pad-default-focus": BN && ON === NN.id || void 0,
-                className: uN()("MenuSideBarBodyTab", {
-                  ActiveMenuSideBarBodyTab: ON === NN.id
+                "data-pad-selected": ns === ss.id ? "true" : void 0,
+                "data-pad-default-focus": qs && ns === ss.id || void 0,
+                className: Es()("MenuSideBarBodyTab", {
+                  ActiveMenuSideBarBodyTab: ns === ss.id
                 }),
                 onClick: () => {
-                  tN(NN.id)
+                  us(ss.id)
                 },
-                children: [eN && (0, dN.jsx)("div", {
+                children: [Gs && (0, Ps.jsx)("div", {
                   className: "MenuSideBarBodyTabIcon",
-                  children: null !== (nN = NN.iconElement) && void 0 !== nN ? nN : (0, dN.jsx)(KN.d, {
-                    name: NN.faIcon
+                  children: null !== (ws = ss.iconElement) && void 0 !== ws ? ws : (0, Ps.jsx)(Ks.e, {
+                    name: ss.faIcon
                   })
-                }), (!TN || !eN) && (0, dN.jsx)("div", {
-                  children: jN(NN.title)
-                }), NN.redDot && (0, dN.jsx)(FN.c, {
+                }), (!Qs || !Gs) && (0, Ps.jsx)("div", {
+                  children: ks(ss.title)
+                }), ss.redDot && (0, Ps.jsx)(os.d, {
                   top: "-0.2rem",
                   right: "-1rem"
                 })]
-              }, NN.id)
+              }, ss.id)
             }))]
-          }, null !== (eN = NN.title) && void 0 !== eN ? eN : nN)
-        })), eN && (0, dN.jsxs)("div", {
-          ...(0, fN.kb)(),
+          }, null !== (Gs = ss.title) && void 0 !== Gs ? Gs : ws)
+        })), Gs && (0, Ps.jsxs)("div", {
+          ...(0, Zs.lb)(),
           "data-pad-destructive": !0,
           className: "MenuSideBarBodyTab MenuSideBarLink",
-          "aria-label": YN ? jN(eN.title) : void 0,
-          title: YN ? jN(eN.title) : void 0,
-          onClick: eN.onClick,
-          children: [(0, dN.jsx)("div", {
+          "aria-label": ms ? ks(Gs.title) : void 0,
+          title: ms ? ks(Gs.title) : void 0,
+          onClick: Gs.onClick,
+          children: [(0, Ps.jsx)("div", {
             className: "MenuSideBarBodyTabIcon",
-            children: (0, dN.jsx)(KN.d, {
-              name: eN.faIcon
+            children: (0, Ps.jsx)(Ks.e, {
+              name: Gs.faIcon
             })
-          }), !YN && (0, dN.jsx)("div", {
-            children: jN(eN.title)
-          }), !YN && (0, dN.jsx)(KN.d, {
+          }), !ms && (0, Ps.jsx)("div", {
+            children: ks(Gs.title)
+          }), !ms && (0, Ps.jsx)(Ks.e, {
             name: "arrow-right",
             className: "MenuSideBarLinkArrow"
           })]
         })]
       })
     }
-    var jN = eN(6550);
+    var ks = Gs(6407);
 
-    function TN(NN) {
+    function Qs(ss) {
       let {
-        columnRef: nN,
-        shown: eN = !0,
-        ...ON
-      } = NN;
-      const VN = (0, tN.useRef)(null),
+        columnRef: ws,
+        shown: Gs = !0,
+        ...ns
+      } = ss;
+      const cs = (0, us.useRef)(null),
         {
-          before: HN,
-          after: FN
-        } = (0, jN.g)(VN, "y");
-      return (0, tN.useLayoutEffect)((() => {
-        const NN = VN.current,
-          nN = NN.querySelector(".ActiveMenuSideBarBodyTab");
-        if (!nN || 0 === NN.clientHeight) return;
-        const eN = parseFloat(getComputedStyle(NN).scrollPaddingTop) || 0,
-          tN = NN.getBoundingClientRect(),
-          ON = nN.getBoundingClientRect();
-        ON.top < tN.top + eN ? NN.scrollTop -= tN.top + eN - ON.top : ON.bottom > tN.bottom - eN && (NN.scrollTop += ON.bottom - (tN.bottom - eN))
-      }), [ON.selectedItemId, eN]), (0, dN.jsxs)("div", {
-        ref: nN,
+          before: bs,
+          after: os
+        } = (0, ks.d)(cs, "y");
+      return (0, us.useLayoutEffect)((() => {
+        const ss = cs.current,
+          ws = ss.querySelector(".ActiveMenuSideBarBodyTab");
+        if (!ws || 0 === ss.clientHeight) return;
+        const Gs = parseFloat(getComputedStyle(ss).scrollPaddingTop) || 0,
+          us = ss.getBoundingClientRect(),
+          ns = ws.getBoundingClientRect();
+        ns.top < us.top + Gs ? ss.scrollTop -= us.top + Gs - ns.top : ns.bottom > us.bottom - Gs && (ss.scrollTop += ns.bottom - (us.bottom - Gs))
+      }), [ns.selectedItemId, Gs]), (0, Ps.jsxs)("div", {
+        ref: ws,
         className: "MenuSideBar MenuSidebarScrollColumn",
-        children: [(0, dN.jsx)("div", {
-          ref: VN,
-          className: uN()("MenuSideBarBody MenuSidebarScroll", {
-            MenuSidebarScrollMoreAbove: HN,
-            MenuSidebarScrollMoreBelow: FN
+        children: [(0, Ps.jsx)("div", {
+          ref: cs,
+          className: Es()("MenuSideBarBody MenuSidebarScroll", {
+            MenuSidebarScrollMoreAbove: bs,
+            MenuSidebarScrollMoreBelow: os
           }),
-          children: (0, dN.jsx)(BN, {
-            ...ON
+          children: (0, Ps.jsx)(qs, {
+            ...ns
           })
-        }), FN && (0, dN.jsx)("div", {
+        }), os && (0, Ps.jsx)("div", {
           className: "MenuSidebarMoreBelowCue",
           "aria-hidden": "true",
-          children: (0, dN.jsx)(KN.d, {
+          children: (0, Ps.jsx)(Ks.e, {
             name: "angle-down"
           })
         })]
       })
     }
-    var hN = eN(3745),
-      RN = eN(1373),
-      XN = eN(4004),
-      YN = eN(4651),
-      gN = eN(125),
-      JN = eN(2428),
-      iN = eN(3914),
-      wN = eN(3916),
-      ZN = eN(2092),
-      bN = eN(1811),
-      GN = eN(7421),
-      sN = eN(21),
-      cN = eN(37270);
+    var Ms = Gs(3624),
+      ls = Gs(1311),
+      Cs = Gs(3882),
+      ms = Gs(4504),
+      gs = Gs(100),
+      rs = Gs(2309),
+      Ds = Gs(3790),
+      ys = Gs(3797),
+      Fs = Gs(2034),
+      zs = Gs(1749),
+      Os = Gs(7275),
+      Is = Gs(22),
+      es = Gs(37145);
 
-    function oN(NN) {
+    function Bs(ss) {
       let {
-        setApplySettingsCallback: nN
-      } = NN;
+        setApplySettingsCallback: ws
+      } = ss;
       const {
-        clientEscMenuOptions: eN
-      } = (0, sN.s)(["clientEscMenuOptions"]), [ON, VN] = (0, tN.useState)(!1), [uN, KN] = (0, tN.useState)(!1), [HN, FN] = (0, tN.useState)(6400), [rN, LN] = (0, tN.useState)(3600), [BN, jN] = (0, tN.useState)(!1), [TN, hN] = (0, tN.useState)(!1);
+        clientEscMenuOptions: Gs
+      } = (0, Is.t)(["clientEscMenuOptions"]), [ns, cs] = (0, us.useState)(!1), [Es, Ks] = (0, us.useState)(!1), [bs, os] = (0, us.useState)(6400), [Us, xs] = (0, us.useState)(3600), [qs, ks] = (0, us.useState)(!1), [Qs, Ms] = (0, us.useState)(!1);
 
-      function RN(NN) {
-        const nN = "screenshot" === NN ? KN : VN;
-        nN(!0);
-        const eN = BN ? "normals" : TN ? "depth" : null;
-        cN.devTools.downloadScene(NN, {
-          width: HN,
-          height: rN,
-          colouring: eN
-        }).catch((NN => {
-          console.error("Couldn't download the scene", NN)
+      function ls(ss) {
+        const ws = "screenshot" === ss ? Ks : cs;
+        ws(!0);
+        const Gs = qs ? "normals" : Qs ? "depth" : null;
+        es.devTools.downloadScene(ss, {
+          width: bs,
+          height: Us,
+          colouring: Gs
+        }).catch((ss => {
+          console.error("Couldn't download the scene", ss)
         })).finally((() => {
-          nN(!1)
+          ws(!1)
         }))
       }
-      return (0, dN.jsxs)("div", {
+      return (0, Ps.jsxs)("div", {
         className: "DeveloperToolsCategory",
-        children: [(0, dN.jsx)(GN.e, {
+        children: [(0, Ps.jsx)(Os.d, {
           label: "Disable Ambient Occlusion",
-          checked: eN.disableAmbientOcclusion,
-          onClick: NN => {
-            sN.d.setClientEscMenuOptions({
-              disableAmbientOcclusion: NN
-            }), nN((() => GN.m))
+          checked: Gs.disableAmbientOcclusion,
+          onClick: ss => {
+            Is.e.setClientEscMenuOptions({
+              disableAmbientOcclusion: ss
+            }), ws((() => Os.n))
           },
           circleInfoText: "Disables ambient occlusion which is the shadow effect that makes corners and crevices darker."
-        }), cN.devTools.supports("ambientLight") && (0, dN.jsx)(GN.i, {
+        }), es.devTools.supports("ambientLight") && (0, Ps.jsx)(Os.k, {
           name: "Ambient Lighting Intensity",
           min: 0,
           max: 1,
           step: .01,
-          initValue: eN.ambientLightIntensity,
-          onChange: NN => {
-            cN.devTools.setAmbientLightIntensity(NN).then((() => {
-              sN.d.setClientEscMenuOptions({
-                ambientLightIntensity: NN
+          initValue: Gs.ambientLightIntensity,
+          onChange: ss => {
+            es.devTools.setAmbientLightIntensity(ss).then((() => {
+              Is.e.setClientEscMenuOptions({
+                ambientLightIntensity: ss
               })
-            })).catch((NN => {
-              console.error("Couldn't set the ambient light", NN)
+            })).catch((ss => {
+              console.error("Couldn't set the ambient light", ss)
             }))
           },
           circleInfoText: "Sets the intensity of the white ambient light in the scene. The default is 0.5."
-        }), cN.devTools.supports("weaponRaycasts") && (0, dN.jsx)(GN.e, {
+        }), es.devTools.supports("weaponRaycasts") && (0, Ps.jsx)(Os.d, {
           label: "Show Weapon Raycasts",
-          checked: eN.showWeaponRaycasts,
-          onClick: NN => {
-            sN.d.setClientEscMenuOptions({
-              showWeaponRaycasts: NN
+          checked: Gs.showWeaponRaycasts,
+          onClick: ss => {
+            Is.e.setClientEscMenuOptions({
+              showWeaponRaycasts: ss
             })
           },
           circleInfoText: "Draws debug lines for the raw raycasts used by locally fired weapons."
-        }), cN.devTools.supports("sceneDownload") && (0, dN.jsxs)("div", {
+        }), es.devTools.supports("sceneDownload") && (0, Ps.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [(0, dN.jsxs)("div", {
+          children: [(0, Ps.jsxs)("div", {
             className: "SettingBox WarningBorder",
-            children: [(0, dN.jsx)(GN.e, {
+            children: [(0, Ps.jsx)(Os.d, {
               label: "Apply normal-based coloring",
-              checked: BN,
-              onClick: NN => {
-                jN(NN), NN && hN(!1)
+              checked: qs,
+              onClick: ss => {
+                ks(ss), ss && Ms(!1)
               },
               circleInfoText: "Colors faces based on their normal direction (red=X, green=Y, blue=Z)."
-            }), (0, dN.jsx)(GN.e, {
+            }), (0, Ps.jsx)(Os.d, {
               label: "Apply depth-based coloring",
-              checked: TN,
-              onClick: NN => {
-                hN(NN), NN && jN(!1)
+              checked: Qs,
+              onClick: ss => {
+                Ms(ss), ss && ks(!1)
               },
               circleInfoText: "Colors from white (near) to black (far) based on distance from camera. Only works for screenshot export."
-            }), (0, dN.jsxs)("div", {
+            }), (0, Ps.jsxs)("div", {
               className: "SettingBox DeveloperToolsCategoryScreenshotSettings",
-              children: [(0, dN.jsx)("div", {
+              children: [(0, Ps.jsx)("div", {
                 className: "SettingLabel",
                 children: "Screenshot size in pixels (width x height)"
-              }), (0, dN.jsx)(ZN.d, {
+              }), (0, Ps.jsx)(Fs.c, {
                 className: "SettingsTextInput SmallTextLight",
-                onValueChange: (NN, nN) => {
-                  const eN = parseInt(NN) || 6400;
-                  FN(eN)
+                onValueChange: (ss, ws) => {
+                  const Gs = parseInt(ss) || 6400;
+                  os(Gs)
                 },
                 placeholderText: "width",
                 maxLength: 10,
-                defaultValue: HN.toString()
-              }), (0, dN.jsx)("span", {
+                defaultValue: bs.toString()
+              }), (0, Ps.jsx)("span", {
                 children: "X"
-              }), (0, dN.jsx)(ZN.d, {
+              }), (0, Ps.jsx)(Fs.c, {
                 className: "SettingsTextInput SmallTextLight",
-                onValueChange: (NN, nN) => {
-                  const eN = parseInt(NN) || 3600;
-                  LN(eN)
+                onValueChange: (ss, ws) => {
+                  const Gs = parseInt(ss) || 3600;
+                  xs(Gs)
                 },
                 placeholderText: "height",
                 maxLength: 10,
-                defaultValue: rN.toString()
+                defaultValue: Us.toString()
               })]
-            }), (0, dN.jsxs)("div", {
+            }), (0, Ps.jsxs)("div", {
               className: "DeveloperToolsCategoryExportButtons",
-              children: [(0, dN.jsxs)(fN.f, {
+              children: [(0, Ps.jsxs)(Zs.h, {
                 onClick: () => {
-                  RN("screenshot")
+                  ls("screenshot")
                 },
-                disabled: uN,
-                children: [uN && (0, dN.jsx)(bN.c, {}), "Download Screenshot"]
-              }), (0, dN.jsxs)(fN.f, {
+                disabled: Es,
+                children: [Es && (0, Ps.jsx)(zs.d, {}), "Download Screenshot"]
+              }), (0, Ps.jsxs)(Zs.h, {
                 onClick: () => {
-                  RN("glb")
+                  ls("glb")
                 },
-                disabled: ON,
-                children: [ON && (0, dN.jsx)(bN.c, {}), "Download GLB"]
+                disabled: ns,
+                children: [ns && (0, Ps.jsx)(zs.d, {}), "Download GLB"]
               })]
             })]
-          }), (0, dN.jsx)("div", {
+          }), (0, Ps.jsx)("div", {
             className: "SettingBox SettingsBoxWarning",
             children: 'To download GLB of scene with textures you need to "Disable Block Texture Atlas" in graphic settings first (you will need to reload the page to apply the setting).'
           })]
         })]
       })
     }
-    var yN = eN(5236),
-      CN = eN(817),
-      MN = eN(1375),
-      DN = eN(6693),
-      pN = eN(37276),
-      vN = eN(4506),
-      IN = eN(4527),
-      SN = eN(1875),
-      kN = eN(1496),
-      UN = eN(766),
-      QN = eN(2602),
-      lN = eN(2718),
-      xN = eN(1862),
-      aN = eN(448),
-      PN = eN(717),
-      EN = eN(3921),
-      mN = eN(2559);
-    const WN = "store:retiredRankEnds";
+    var Hs = Gs(5111),
+      Ts = Gs(763),
+      hs = Gs(1315),
+      Ss = Gs(6533),
+      ts = Gs(37157),
+      Rs = Gs(4392),
+      Ws = Gs(4407),
+      Vs = Gs(1817),
+      Ls = Gs(1454),
+      ps = Gs(734),
+      vs = Gs(2478),
+      Ys = Gs(2600),
+      as = Gs(1798),
+      fs = Gs(418),
+      Ns = Gs(669),
+      Xs = Gs(3804),
+      As = Gs(2424);
+    const ds = "store:retiredRankEnds";
 
-    function zN(NN) {
+    function is(ss) {
       let {
-        until: nN,
-        className: eN
-      } = NN;
+        until: ws,
+        className: Gs
+      } = ss;
       const {
-        t: tN,
-        selectedLanguage: ON
-      } = (0, HN.D)(), VN = new Date(nN).toLocaleDateString((0, HN.l)(ON.code, WN), {
+        t: us,
+        selectedLanguage: ns
+      } = (0, bs.B)(), cs = new Date(ws).toLocaleDateString((0, bs.s)(ns.code, ds), {
         year: "numeric",
         month: "short",
         day: "numeric"
       });
-      return (0, dN.jsx)("span", {
-        className: eN,
-        children: tN(WN, {
-          date: VN
+      return (0, Ps.jsx)("span", {
+        className: Gs,
+        children: us(ds, {
+          date: cs
         })
       })
     }
-    var qN = eN(1465),
-      AN = eN(730),
-      Nn = eN(4406),
-      nn = eN(1666),
-      en = eN(4334),
-      tn = eN(4722);
+    var sw = Gs(1414),
+      ww = Gs(676),
+      Gw = Gs(4297),
+      uw = Gs(1618),
+      nw = Gs(4230),
+      Ew = Gs(4572);
 
-    function On(NN) {
+    function Jw(ss) {
       let {
-        preview: nN
-      } = NN;
+        preview: ws
+      } = ss;
       const {
-        t: eN
-      } = (0, HN.D)(), tN = (0, tn.i)(nN, "store:retiredRankRefundText"), ON = nN.premiumCurrency.toLocaleString();
-      return (0, dN.jsx)(dN.Fragment, {
-        children: eN("store:retiredRankRefundText", {
-          time: tN,
-          amount: ON,
-          superFriendLimit: (0, qN.b)([PN.q.rank]),
-          friendLimit: (0, qN.b)([])
+        t: Gs
+      } = (0, bs.B)(), us = (0, Ew.h)(ws, "store:retiredRankRefundText"), ns = ws.premiumCurrency.toLocaleString();
+      return (0, Ps.jsx)(Ps.Fragment, {
+        children: Gs("store:retiredRankRefundText", {
+          time: us,
+          amount: ns,
+          superFriendLimit: (0, sw.b)([Ns.p.rank]),
+          friendLimit: (0, sw.b)([])
         })
       })
     }
 
-    function Vn(NN, nN) {
-      nn.NotificationProvider.showAlertPopup({
-        title: NN,
-        textOpts: nN,
+    function Kw(ss, ws) {
+      uw.NotificationProvider.showAlertPopup({
+        title: ss,
+        textOpts: ws,
         confirmText: "general:ok",
         unlockPointerKey: "retiredRankRefund"
       })
     }
 
-    function un(NN, nN, eN) {
-      const tN = nN instanceof AN.e ? nN.errorMessageForUser : null;
-      null === tN && console.error(`Retired rank refund: ${NN} failed:`, nN), Vn(null !== tN && void 0 !== tN ? tN : eN)
+    function jw(ss, ws, Gs) {
+      const us = ws instanceof ww.c ? ws.errorMessageForUser : null;
+      null === us && console.error(`Retired rank refund: ${ss} failed:`, ws), Kw(null !== us && void 0 !== us ? us : Gs)
     }
 
-    function Kn(NN) {
+    function bw(ss) {
       let {
-        className: nN
-      } = NN;
+        className: ws
+      } = ss;
       const {
-        t: eN
-      } = (0, HN.D)(), [ON, VN] = (0, tN.useState)(!1);
-      return (0, dN.jsx)(fN.h, {
-        className: nN,
-        loading: ON,
+        t: Gs
+      } = (0, bs.B)(), [ns, cs] = (0, us.useState)(!1);
+      return (0, Ps.jsx)(Zs.k, {
+        className: ws,
+        loading: ns,
         analyticsClick: {
           id: "store.retired_rank_refund"
         },
         onClick: () => {
-          VN(!0), async function() {
-            let NN;
+          cs(!0), async function() {
+            let ss;
             try {
-              NN = await (0, Nn.g)()
-            } catch (nN) {
-              return void un("loading the preview", nN, "store:rankCheckFailed")
+              ss = await (0, Gw.h)()
+            } catch (ws) {
+              return void jw("loading the preview", ws, "store:rankCheckFailed")
             }
-            if (!0 === await nn.NotificationProvider.showPromptPopup({
+            if (!0 === await uw.NotificationProvider.showPromptPopup({
                 title: "store:retiredRankRefundTitle",
-                subtitle: (0, dN.jsx)(On, {
-                  preview: NN
+                subtitle: (0, Ps.jsx)(Jw, {
+                  preview: ss
                 }),
                 confirmText: "store:retiredRankRefundConfirm",
                 cancelText: "general:cancel",
                 unlockPointerKey: "retiredRankRefundConfirm"
               }).getResult()) try {
-              const NN = await (0, Nn.k)();
-              (await MN.userContextManager.getCurrentUserContext()).setRanks(NN.ranks), en.premiumCurrencyWalletStore.refresh(), Vn("store:retiredRankRefunded", {
+              const ss = await (0, Gw.o)();
+              (await hs.userContextManager.getCurrentUserContext()).setRanks(ss.ranks), nw.premiumCurrencyWalletStore.refresh(), Kw("store:retiredRankRefunded", {
                 title: {
-                  amount: NN.premiumCurrency.toLocaleString()
+                  amount: ss.premiumCurrency.toLocaleString()
                 }
               })
-            } catch (nN) {
-              un("refunding", nN, "store:retiredRankRefundFailed")
+            } catch (ws) {
+              jw("refunding", ws, "store:retiredRankRefundFailed")
             }
           }().finally((() => {
-            VN(!1)
+            cs(!1)
           }))
         },
-        children: eN("store:retiredRankRefund")
+        children: Gs("store:retiredRankRefund")
       })
     }
-    var Hn = eN(4514),
-      Fn = eN(2534),
-      fn = eN(4435),
-      rn = eN(2542),
-      dn = eN(1211),
-      Ln = eN(4428);
-    const Bn = {
+    var ow = Gs(4397),
+      Zw = Gs(2399),
+      Uw = Gs(4324),
+      Pw = Gs(2410),
+      xw = Gs(1145),
+      qw = Gs(4318);
+    const kw = {
       appStore: "App Store",
       googlePlay: "Google Play",
       discord: "Discord"
     };
 
-    function jn(NN, nN) {
-      return null !== nN && void 0 !== nN ? nN : fn.p[NN]
+    function Qw(ss, ws) {
+      return null !== ws && void 0 !== ws ? ws : Uw.j[ss]
     }
 
-    function Tn(NN, nN) {
+    function Mw(ss, ws) {
       let {
-        store: eN,
-        managementUrl: tN
-      } = NN;
-      if (!(0, fn.k)(eN)) return null;
+        store: Gs,
+        managementUrl: us
+      } = ss;
+      if (!(0, Uw.g)(Gs)) return null;
       return {
-        store: eN,
-        url: eN === nN || !(0, rn.b)(nN) ? jn(eN, tN) : null
+        store: Gs,
+        url: Gs === ws || !(0, Pw.e)(ws) ? Qw(Gs, us) : null
       }
     }
-    async function hn() {
+    async function lw() {
       try {
-        return function(NN) {
-          const nN = new Map;
+        return function(ss) {
+          const ws = new Map;
           for (const {
-              store: eN,
-              status: tN,
-              autoRenewStatus: ON,
-              managementUrl: VN
+              store: Gs,
+              status: us,
+              autoRenewStatus: ns,
+              managementUrl: cs
             }
-            of Object.values(NN.subscriptions)) !(0, fn.k)(eN) || (0, fn.m)(tN) || "willNotRenew" === ON || nN.has(eN) || nN.set(eN, jn(eN, VN));
-          return Array.from(nN, (NN => {
-            let [nN, eN] = NN;
+            of Object.values(ss.subscriptions)) !(0, Uw.g)(Gs) || (0, Uw.h)(us) || "willNotRenew" === ns || ws.has(Gs) || ws.set(Gs, Qw(Gs, cs));
+          return Array.from(ws, (ss => {
+            let [ws, Gs] = ss;
             return {
-              store: nN,
-              managementUrl: eN
+              store: ws,
+              managementUrl: Gs
             }
           }))
-        }(await (0, dn.k)((0, Ln.getBillingClient)().getCustomerInfo(), 5e3, "CustomerInfo got no answer in 5 s"))
-      } catch (NN) {
-        return console.error("Billing: loading CustomerInfo for the player's store subscriptions failed:", NN), null
+        }(await (0, xw.l)((0, qw.getBillingClient)().getCustomerInfo(), 5e3, "CustomerInfo got no answer in 5 s"))
+      } catch (ss) {
+        return console.error("Billing: loading CustomerInfo for the player's store subscriptions failed:", ss), null
       }
     }
-    var Rn = eN(4442),
-      Xn = eN(145),
-      Yn = eN(2707),
-      gn = eN(2015),
-      Jn = eN(1485),
-      wn = eN(4199),
-      Zn = eN(4462);
+    var Cw = Gs(4333),
+      mw = Gs(129),
+      gw = Gs(2585),
+      rw = Gs(1941),
+      Dw = Gs(1436),
+      yw = Gs(4103),
+      Fw = Gs(4351);
 
-    function bn(NN, nN, eN) {
-      const tN = PN.n[(0, PN.l)(PN.n, nN)],
-        ON = void 0 === tN ? void 0 : (0, Xn.c)(NN.entitlements, tN.entitlementId);
-      return void 0 === ON || null === ON.expiresAt || (0, fn.i)(ON) <= eN ? null : ON.willRenew && null === ON.billingIssueDetectedAt ? {
+    function zw(ss, ws, Gs) {
+      const us = Ns.n[(0, Ns.j)(Ns.n, ws)],
+        ns = void 0 === us ? void 0 : (0, mw.b)(ss.entitlements, us.entitlementId);
+      return void 0 === ns || null === ns.expiresAt || (0, Uw.f)(ns) <= Gs ? null : ns.willRenew && null === ns.billingIssueDetectedAt ? {
         renews: !0,
-        at: Math.max(ON.expiresAt, eN)
+        at: Math.max(ns.expiresAt, Gs)
       } : {
         renews: !1,
-        at: (0, fn.i)(ON)
+        at: (0, Uw.f)(ns)
       }
     }
-    var Gn = eN(4422);
-    const sn = {
+    var Ow = Gs(4315);
+    const Iw = {
       cancel: !1,
       resume: !1,
       manage: !1
     };
 
-    function cn() {
-      (0, Yn.f)({
+    function ew() {
+      (0, gw.e)({
         titleKey: "payments:logInToManageSubscription"
       })
     }
-    async function yn() {
+    async function Bw() {
       try {
-        var NN;
+        var ss;
         const {
-          offering: nN
-        } = await (0, Ln.getBillingClient)().getOfferings((0, EN.n)(PN.f.id).placementId);
-        return null !== (NN = null === nN || void 0 === nN ? void 0 : nN.packages.find(Gn.isPricedPackage)) && void 0 !== NN ? NN : null
-      } catch (nN) {
-        return console.warn("Billing: loading the rank plan's price failed:", nN), null
+          offering: ws
+        } = await (0, qw.getBillingClient)().getOfferings((0, Xs.j)(Ns.e.id).placementId);
+        return null !== (ss = null === ws || void 0 === ws ? void 0 : ws.packages.find(Ow.isPricedPackage)) && void 0 !== ss ? ss : null
+      } catch (ws) {
+        return console.warn("Billing: loading the rank plan's price failed:", ws), null
       }
     }
 
-    function Cn(NN) {
+    function Hw(ss) {
       const {
-        userContext: nN
-      } = (0, RN.b)(), {
-        superRankInfo: eN
-      } = nN, ON = (0, Fn.usePurchasesAllowed)(), VN = (0, aN.fd)(eN), uN = NN && ON && (VN || nN.ranksMayChange), [KN, HN] = (0, tN.useState)(null), [FN, fN] = (0, tN.useState)(!1), [rN, dN] = (0, tN.useState)(!1), [LN, BN] = (0, tN.useState)(null);
-      (0, tN.useEffect)((() => {
-        if (!uN) return;
-        let NN = !1;
-        const eN = () => {
-          Promise.all([(0, Ln.getBillingClient)().getSubscriptions(), yn()]).then((eN => {
-            let [tN, ON] = eN;
-            NN || (HN({
-              for: nN,
-              answer: tN,
-              pkg: ON
-            }), fN(!1))
-          }), (nN => {
-            console.error("Billing: loading the player's subscriptions failed:", nN), NN || fN(!0)
+        userContext: ws
+      } = (0, ls.d)(), {
+        superRankInfo: Gs
+      } = ws, ns = (0, Zw.usePurchasesAllowed)(), cs = (0, fs.Pc)(Gs), Es = ss && ns && (cs || ws.ranksMayChange), [Ks, bs] = (0, us.useState)(null), [os, Zs] = (0, us.useState)(!1), [Us, Ps] = (0, us.useState)(!1), [xs, qs] = (0, us.useState)(null);
+      (0, us.useEffect)((() => {
+        if (!Es) return;
+        let ss = !1;
+        const Gs = () => {
+          Promise.all([(0, qw.getBillingClient)().getSubscriptions(), Bw()]).then((Gs => {
+            let [us, ns] = Gs;
+            ss || (bs({
+              for: ws,
+              answer: us,
+              pkg: ns
+            }), Zs(!1))
+          }), (ws => {
+            console.error("Billing: loading the player's subscriptions failed:", ws), ss || Zs(!0)
           }))
         };
-        eN();
-        const tN = gn.d.addRefetchListener("billing", eN);
+        Gs();
+        const us = rw.e.addRefetchListener("billing", Gs);
         return () => {
-          NN = !0, tN()
+          ss = !0, us()
         }
-      }), [uN, nN]);
-      const jN = uN && VN && null !== KN && KN.for === nN ? function(NN, nN, eN, tN) {
-        var ON;
+      }), [Es, ws]);
+      const ks = Es && cs && null !== Ks && Ks.for === ws ? function(ss, ws, Gs, us) {
+        var ns;
         const {
-          customerInfo: VN,
-          actions: uN
-        } = NN, KN = PN.n[(0, PN.l)(PN.n, nN)], HN = void 0 === KN ? void 0 : (0, Xn.c)(VN.entitlements, KN.entitlementId), FN = bn(VN, nN, tN);
-        if (void 0 === HN || null === FN) return null;
-        const fN = Object.entries(VN.subscriptions).find((NN => {
-          let [, nN] = NN;
-          return nN.productId === HN.productId && nN.store === HN.store && !(0, fn.m)(nN.status)
+          customerInfo: cs,
+          actions: Es
+        } = ss, Ks = Ns.n[(0, Ns.j)(Ns.n, ws)], bs = void 0 === Ks ? void 0 : (0, mw.b)(cs.entitlements, Ks.entitlementId), os = zw(cs, ws, us);
+        if (void 0 === bs || null === os) return null;
+        const Zs = Object.entries(cs.subscriptions).find((ss => {
+          let [, ws] = ss;
+          return ws.productId === bs.productId && ws.store === bs.store && !(0, Uw.h)(ws.status)
         }));
-        if (void 0 === fN) return null;
-        const [rN, dN] = fN, LN = (0, Fn.getBillingStore)(), BN = (null === eN || void 0 === eN ? void 0 : eN.productId) === dN.productId && dN.store === LN;
+        if (void 0 === Zs) return null;
+        const [Us, Ps] = Zs, xs = (0, Zw.getBillingStore)(), qs = (null === Gs || void 0 === Gs ? void 0 : Gs.productId) === Ps.productId && Ps.store === xs;
         return {
-          key: rN,
-          tierId: nN,
-          info: dN,
-          actions: null !== (ON = (0, Xn.c)(uN, rN)) && void 0 !== ON ? ON : sn,
-          date: FN,
-          pkg: BN ? eN : null,
-          storePage: Tn(dN, LN)
+          key: Us,
+          tierId: ws,
+          info: Ps,
+          actions: null !== (ns = (0, mw.b)(Es, Us)) && void 0 !== ns ? ns : Iw,
+          date: os,
+          pkg: qs ? Gs : null,
+          storePage: Mw(Ps, xs)
         }
-      }(KN.answer, eN.tier, KN.pkg, Date.now()) : null;
+      }(Ks.answer, Gs.tier, Ks.pkg, Date.now()) : null;
 
-      function TN() {
-        return !(0, Fn.sessionActsForAccount)(nN) && (cn(), !0)
+      function Qs() {
+        return !(0, Zw.sessionActsForAccount)(ws) && (ew(), !0)
       }
 
-      function hN(NN) {
-        NN instanceof Rn.b && "loginRequired" === NN.code ? cn() : BN(function(NN) {
-          return NN instanceof Rn.b && "storeUnavailable" === NN.code ? (console.warn("Billing: the store didn't take a subscription change:", NN), "store:subscriptionStoreUnavailable") : NN instanceof Rn.b && "subscriptionActionUnavailable" === NN.code ? (console.warn("Billing: a subscription action billing no longer offers:", NN), "store:subscriptionActionUnavailable") : (console.error("Billing: changing a subscription failed:", NN), "store:subscriptionChangeFailed")
-        }(NN))
+      function Ms(ss) {
+        ss instanceof Cw.d && "loginRequired" === ss.code ? ew() : qs(function(ss) {
+          return ss instanceof Cw.d && "storeUnavailable" === ss.code ? (console.warn("Billing: the store didn't take a subscription change:", ss), "store:subscriptionStoreUnavailable") : ss instanceof Cw.d && "subscriptionActionUnavailable" === ss.code ? (console.warn("Billing: a subscription action billing no longer offers:", ss), "store:subscriptionActionUnavailable") : (console.error("Billing: changing a subscription failed:", ss), "store:subscriptionChangeFailed")
+        }(ss))
       }
       return {
-        subscription: jN,
-        loadFailed: uN && VN && FN,
-        busy: rN,
-        errorKey: LN,
-        change: async function(NN, eN) {
-          if (null === jN || rN || TN()) return;
-          if (void 0 !== eN && !await eN()) return;
-          dN(!0), BN(null);
-          const tN = (0, Ln.getBillingClient)();
+        subscription: ks,
+        loadFailed: Es && cs && os,
+        busy: Us,
+        errorKey: xs,
+        change: async function(ss, Gs) {
+          if (null === ks || Us || Qs()) return;
+          if (void 0 !== Gs && !await Gs()) return;
+          Ps(!0), qs(null);
+          const us = (0, qw.getBillingClient)();
           try {
-            const eN = await ("cancel" === NN ? tN.cancelSubscription(jN.key) : tN.resumeSubscription(jN.key));
-            HN({
-              for: nN,
-              answer: eN,
-              pkg: jN.pkg
-            }), (0, Zn.g)()
-          } catch (ON) {
-            hN(ON)
+            const Gs = await ("cancel" === ss ? us.cancelSubscription(ks.key) : us.resumeSubscription(ks.key));
+            bs({
+              for: ws,
+              answer: Gs,
+              pkg: ks.pkg
+            }), (0, Fw.g)()
+          } catch (ns) {
+            Ms(ns)
           } finally {
-            dN(!1)
+            Ps(!1)
           }
         },
         openManagePage: async function() {
-          if (null === jN || rN || TN()) return;
-          const NN = (0, CN.isDiscordClient)() ? null : window.open("", "_blank");
-          dN(!0), BN(null);
+          if (null === ks || Us || Qs()) return;
+          const ss = (0, Ts.isDiscordClient)() ? null : window.open("", "_blank");
+          Ps(!0), qs(null);
           try {
-            const nN = await (0, Ln.getBillingClient)().subscriptionManagementUrl(jN.key, Jn.f.get().getCurrentLanguageCode());
-            null === NN ? await (0, wn.f)(nN) : (NN.opener = null, NN.location.href = nN)
-          } catch (nN) {
-            null === NN || void 0 === NN || NN.close(), hN(nN)
+            const ws = await (0, qw.getBillingClient)().subscriptionManagementUrl(ks.key, Dw.f.get().getCurrentLanguageCode());
+            null === ss ? await (0, yw.h)(ws) : (ss.opener = null, ss.location.href = ws)
+          } catch (ws) {
+            null === ss || void 0 === ss || ss.close(), Ms(ws)
           } finally {
-            dN(!1)
+            Ps(!1)
           }
         }
       }
     }
-    var Mn = eN(4660);
+    var Tw = Gs(4513);
 
-    function Dn(NN, nN) {
-      return new Date(NN).toLocaleDateString(nN, {
+    function hw(ss, ws) {
+      return new Date(ss).toLocaleDateString(ws, {
         year: "numeric",
         month: "short",
         day: "numeric"
       })
     }
 
-    function pn(NN) {
-      var nN;
+    function Sw(ss) {
+      var ws;
       let {
-        showing: eN,
-        className: tN
-      } = NN;
+        showing: Gs,
+        className: us
+      } = ss;
       const {
-        t: ON,
-        selectedLanguage: VN
-      } = (0, HN.D)(), {
-        subscription: FN,
-        loadFailed: rN,
-        busy: LN,
-        errorKey: BN,
-        change: jN,
-        openManagePage: TN
-      } = Cn(eN);
-      if (rN) return (0, dN.jsx)("div", {
-        className: uN()("RankSubscriptionManage SmallTextBold RankSubscriptionManageError", tN),
-        children: ON("store:subscriptionLoadFailed")
+        t: ns,
+        selectedLanguage: cs
+      } = (0, bs.B)(), {
+        subscription: os,
+        loadFailed: Us,
+        busy: xs,
+        errorKey: qs,
+        change: ks,
+        openManagePage: Qs
+      } = Hw(Gs);
+      if (Us) return (0, Ps.jsx)("div", {
+        className: Es()("RankSubscriptionManage SmallTextBold RankSubscriptionManageError", us),
+        children: ns("store:subscriptionLoadFailed")
       });
-      if (null === FN) return null;
+      if (null === os) return null;
       const {
-        date: hN,
-        info: RN,
-        actions: XN,
-        pkg: YN,
-        storePage: gN
-      } = FN, JN = hN.renews ? "store:renewsOn" : "store:endsOn", iN = Dn(hN.at, (0, HN.l)(VN.code, JN)), wN = ON((0, EN.n)(FN.tierId).nameKey), ZN = null !== RN.billingIssueDetectedAt, bN = null === gN ? null : ON("store:manageInStore", {
-        store: Bn[gN.store]
-      }), GN = null !== (nN = null === gN || void 0 === gN ? void 0 : gN.url) && void 0 !== nN ? nN : null;
-      return (0, dN.jsxs)("div", {
-        className: uN()("RankSubscriptionManage", tN),
-        children: [(0, dN.jsxs)("div", {
+        date: Ms,
+        info: ls,
+        actions: Cs,
+        pkg: ms,
+        storePage: gs
+      } = os, rs = Ms.renews ? "store:renewsOn" : "store:endsOn", Ds = hw(Ms.at, (0, bs.s)(cs.code, rs)), ys = ns((0, Xs.j)(os.tierId).nameKey), Fs = null !== ls.billingIssueDetectedAt, zs = null === gs ? null : ns("store:manageInStore", {
+        store: kw[gs.store]
+      }), Os = null !== (ws = null === gs || void 0 === gs ? void 0 : gs.url) && void 0 !== ws ? ws : null;
+      return (0, Ps.jsxs)("div", {
+        className: Es()("RankSubscriptionManage", us),
+        children: [(0, Ps.jsxs)("div", {
           className: "RankSubscriptionManageStatus SmallTextBold",
-          children: [ON(JN, {
-            date: iN
-          }), hN.renews && null !== YN && (0, Fn.subscriptionsSold)() && (0, dN.jsxs)(dN.Fragment, {
-            children: [" \xb7 ", ON("store:pricePerMonth", {
-              price: (0, Mn.f)(YN)
+          children: [ns(rs, {
+            date: Ds
+          }), Ms.renews && null !== ms && (0, Zw.subscriptionsSold)() && (0, Ps.jsxs)(Ps.Fragment, {
+            children: [" \xb7 ", ns("store:pricePerMonth", {
+              price: (0, Tw.d)(ms)
             })]
           })]
-        }), ZN && (0, dN.jsxs)("div", {
+        }), Fs && (0, Ps.jsxs)("div", {
           className: "RankSubscriptionManageWarning SmallTextBold",
-          children: [(0, dN.jsx)(KN.d, {
+          children: [(0, Ps.jsx)(Ks.e, {
             name: "triangle-exclamation"
-          }), " ", ON("store:paymentFailing", {
-            rank: wN
+          }), " ", ns("store:paymentFailing", {
+            rank: ys
           })]
-        }), null !== bN && null === GN && (0, dN.jsx)("div", {
+        }), null !== zs && null === Os && (0, Ps.jsx)("div", {
           className: "RankSubscriptionManageStatus SmallTextBold",
-          children: bN
-        }), (0, dN.jsxs)("div", {
+          children: zs
+        }), (0, Ps.jsxs)("div", {
           className: "RankSubscriptionManageActions",
-          children: [null !== GN && (0, dN.jsx)(fN.h, {
+          children: [null !== Os && (0, Ps.jsx)(Zs.k, {
             onClick: () => {
-              (0, wn.f)(GN).catch((() => {}))
+              (0, yw.h)(Os).catch((() => {}))
             },
-            children: bN
-          }), XN.manage && (0, dN.jsx)(fN.h, {
-            disabled: LN,
+            children: zs
+          }), Cs.manage && (0, Ps.jsx)(Zs.k, {
+            disabled: xs,
             onClick: () => {
-              TN()
+              Qs()
             },
-            children: ON(ZN ? "store:updatePayment" : "payments:manageSubscription")
-          }), XN.resume && (0, dN.jsx)(fN.f, {
-            loading: LN,
+            children: ns(Fs ? "store:updatePayment" : "payments:manageSubscription")
+          }), Cs.resume && (0, Ps.jsx)(Zs.h, {
+            loading: xs,
             onClick: () => {
-              jN("resume")
+              ks("resume")
             },
-            children: ON("store:resumeSubscription")
-          }), XN.cancel && (0, dN.jsx)(fN.T, {
-            loading: LN,
+            children: ns("store:resumeSubscription")
+          }), Cs.cancel && (0, Ps.jsx)(Zs.X, {
+            loading: xs,
             onClick: () => {
-              jN("cancel", (() => async function(NN, nN, eN) {
-                const tN = Date.now() >= NN.info.currentPeriodEnd;
-                return !0 === await nn.NotificationProvider.showPromptPopup({
+              ks("cancel", (() => async function(ss, ws, Gs) {
+                const us = Date.now() >= ss.info.currentPeriodEnd;
+                return !0 === await uw.NotificationProvider.showPromptPopup({
                   title: "store:cancelSubscriptionTitle",
-                  subtitle: tN ? "store:cancelEndsNow" : "store:cancelKeepsUntil",
+                  subtitle: us ? "store:cancelEndsNow" : "store:cancelKeepsUntil",
                   textOpts: {
                     title: {
-                      rank: nN
+                      rank: ws
                     },
                     subtitle: {
-                      rank: nN,
-                      date: eN
+                      rank: ws,
+                      date: Gs
                     }
                   },
                   confirmText: "store:cancelSubscription",
@@ -701,186 +701,186 @@ export const modules = {
                   destructive: !0,
                   unlockPointerKey: "rankSubscriptionCancel"
                 }).getResult()
-              }(FN, wN, Dn(RN.currentPeriodEnd, (0, HN.l)(VN.code, "store:cancelKeepsUntil")))))
+              }(os, ys, hw(ls.currentPeriodEnd, (0, bs.s)(cs.code, "store:cancelKeepsUntil")))))
             },
-            children: ON("store:cancelSubscription")
+            children: ns("store:cancelSubscription")
           })]
-        }), null !== BN && (0, dN.jsx)("div", {
+        }), null !== qs && (0, Ps.jsx)("div", {
           className: "RankSubscriptionManageError SmallTextBold",
-          children: ON(BN)
+          children: ns(qs)
         })]
       })
     }
-    var vn = eN(2987),
-      In = eN(4374),
-      Sn = eN(4341);
+    var tw = Gs(2847),
+      Rw = Gs(4264),
+      Ww = Gs(4233);
 
-    function kn(NN) {
+    function Vw(ss) {
       const {
-        t: nN,
-        selectedLanguage: eN
-      } = (0, HN.D)(), {
-        userContext: ON
-      } = (0, RN.b)(), {
-        superRankInfo: VN
-      } = ON, uN = (0, Fn.usePurchasesAllowed)(), KN = NN && ((0, aN.fd)(VN) || ON.ranksMayChange) && uN, {
-        accountId: FN,
-        data: fN
-      } = (0, Sn.e)(Zn.e, KN);
-      if ((0, tN.useEffect)((() => {
-          if (KN) return Zn.e.watchAccount(), gn.d.addRefetchListener("billing", ((NN, nN) => {
-            "reconnected" === NN ? Zn.e.refreshAfterReconnect(nN) : Zn.e.refresh()
+        t: ws,
+        selectedLanguage: Gs
+      } = (0, bs.B)(), {
+        userContext: ns
+      } = (0, ls.d)(), {
+        superRankInfo: cs
+      } = ns, Es = (0, Zw.usePurchasesAllowed)(), Ks = ss && ((0, fs.Pc)(cs) || ns.ranksMayChange) && Es, {
+        accountId: os,
+        data: Zs
+      } = (0, Ww.g)(Fw.c, Ks);
+      if ((0, us.useEffect)((() => {
+          if (Ks) return Fw.c.watchAccount(), rw.e.addRefetchListener("billing", ((ss, ws) => {
+            "reconnected" === ss ? Fw.c.refreshAfterReconnect(ws) : Fw.c.refresh()
           }))
-        }), [KN]), !KN || !(0, aN.fd)(VN) || null === fN || FN !== ON.whamm) return null;
-      const rN = bn(fN, VN.tier, Date.now());
-      if (null === rN) return null;
-      const dN = rN.renews ? "store:renewsOn" : "store:endsOn",
-        LN = (0, HN.c)(eN.code, dN, rN.at, {
+        }), [Ks]), !Ks || !(0, fs.Pc)(cs) || null === Zs || os !== ns.whamm) return null;
+      const Us = zw(Zs, cs.tier, Date.now());
+      if (null === Us) return null;
+      const Ps = Us.renews ? "store:renewsOn" : "store:endsOn",
+        xs = (0, bs.h)(Gs.code, Ps, Us.at, {
           year: "numeric",
           month: "short",
           day: "numeric"
         }),
-        BN = (0, Fn.getBillingStore)(),
-        jN = null !== BN && (0, fn.k)(BN) ? function(NN, nN) {
-          const eN = Object.values(NN.subscriptions).find((NN => NN.store === nN && !(0, fn.m)(NN.status)));
-          return void 0 === eN ? null : jn(nN, eN.managementUrl)
-        }(fN, BN) : null;
+        qs = (0, Zw.getBillingStore)(),
+        ks = null !== qs && (0, Uw.g)(qs) ? function(ss, ws) {
+          const Gs = Object.values(ss.subscriptions).find((ss => ss.store === ws && !(0, Uw.h)(ss.status)));
+          return void 0 === Gs ? null : Qw(ws, Gs.managementUrl)
+        }(Zs, qs) : null;
       return {
-        text: nN(dN, {
-          date: LN
+        text: ws(Ps, {
+          date: xs
         }),
-        manageUrl: jN
+        manageUrl: ks
       }
     }
-    var Un = eN(4813),
-      Qn = eN(4866);
+    var Lw = Gs(4652),
+      pw = Gs(4698);
 
-    function xn(NN) {
+    function vw(ss) {
       let {
-        subscribable: nN,
-        days: eN,
-        price: ON,
-        buying: VN,
-        onBuyDays: uN
-      } = NN;
+        subscribable: ws,
+        days: Gs,
+        price: ns,
+        buying: cs,
+        onBuyDays: Es
+      } = ss;
       const {
-        t: KN
-      } = (0, HN.D)(), [FN, rN] = (0, tN.useState)(Fn.subscriptionsSold), LN = nN && FN;
-      return (0, dN.jsxs)(dN.Fragment, {
-        children: [nN && (0, dN.jsx)("div", {
+        t: Ks
+      } = (0, bs.B)(), [os, Us] = (0, us.useState)(Zw.subscriptionsSold), xs = ws && os;
+      return (0, Ps.jsxs)(Ps.Fragment, {
+        children: [ws && (0, Ps.jsx)("div", {
           className: "AccountSettingsSuperRankSubscribe",
-          children: (0, dN.jsx)(Qn.e, {
-            onOfferedChange: rN,
+          children: (0, Ps.jsx)(pw.c, {
+            onOfferedChange: Us,
             source: "accountSettings"
           })
-        }), LN && (0, dN.jsx)(Un.d, {
-          days: eN,
-          price: ON,
-          disabled: VN,
-          onClick: uN
-        }), !LN && (0, dN.jsxs)(fN.m, {
+        }), xs && (0, Ps.jsx)(Lw.d, {
+          days: Gs,
+          price: ns,
+          disabled: cs,
+          onClick: Es
+        }), !xs && (0, Ps.jsxs)(Zs.q, {
           className: "AccountSettingsSuperRankProlong",
-          loading: VN,
-          onClick: uN,
-          children: [(0, dN.jsx)(EN.h, {}), KN("settingsMenu:getSuperRankAdditionalDaysPremiumCurrency", {
-            days: eN,
-            price: ON
+          loading: cs,
+          onClick: Es,
+          children: [(0, Ps.jsx)(Xs.f, {}), Ks("settingsMenu:getSuperRankAdditionalDaysPremiumCurrency", {
+            days: Gs,
+            price: ns
           })]
         })]
       })
     }
-    var an = eN(37283),
-      Pn = eN(1842),
-      En = eN(5169),
-      mn = eN(3955);
+    var Yw = Gs(37162),
+      aw = Gs(1781),
+      fw = Gs(5040),
+      Nw = Gs(3847);
 
-    function Wn(NN) {
+    function Xw(ss) {
       let {
-        showing: nN
-      } = NN;
+        showing: ws
+      } = ss;
       const {
-        t: eN
-      } = (0, HN.D)(), {
-        data: tN,
-        failed: ON
-      } = (0, Sn.e)(En.d, nN);
-      return 0 === (null === tN || void 0 === tN ? void 0 : tN.length) || null === tN && !ON ? null : (0, dN.jsxs)("div", {
+        t: Gs
+      } = (0, bs.B)(), {
+        data: us,
+        failed: ns
+      } = (0, Ww.g)(fw.c, ws);
+      return 0 === (null === us || void 0 === us ? void 0 : us.length) || null === us && !ns ? null : (0, Ps.jsxs)("div", {
         className: "SettingBox AccountSettingsPaymentHistory",
-        children: [(0, dN.jsx)("div", {
+        children: [(0, Ps.jsx)("div", {
           className: "AccountSettingsLabel",
-          children: eN("paymentHistory:title")
-        }), null === tN && ON && (0, dN.jsx)("div", {
+          children: Gs("paymentHistory:title")
+        }), null === us && ns && (0, Ps.jsx)("div", {
           className: "AccountSettingsPaymentHistoryError",
-          children: eN("paymentHistory:loadFailed")
-        }), null !== tN && (0, dN.jsx)("ul", {
+          children: Gs("paymentHistory:loadFailed")
+        }), null !== us && (0, Ps.jsx)("ul", {
           className: "PaymentHistoryList",
-          children: tN.map((NN => (0, dN.jsxs)("li", {
+          children: us.map((ss => (0, Ps.jsxs)("li", {
             className: "PaymentHistoryEntry",
-            children: [(0, dN.jsx)(mn.c, {
-              entry: NN
-            }), (0, dN.jsxs)("div", {
+            children: [(0, Ps.jsx)(Nw.c, {
+              entry: ss
+            }), (0, Ps.jsxs)("div", {
               className: "PaymentHistoryEntryText",
-              children: [(0, dN.jsx)("div", {
-                children: (0, mn.i)(eN, NN)
-              }), (0, dN.jsxs)("div", {
+              children: [(0, Ps.jsx)("div", {
+                children: (0, Nw.h)(Gs, ss)
+              }), (0, Ps.jsxs)("div", {
                 className: "PaymentHistoryEntryDate",
-                children: [new Date(NN.at).toLocaleDateString(), "number" === typeof NN.orderId && ` \xb7 ${eN("paymentHistory:order",{orderId:NN.orderId})}`]
+                children: [new Date(ss.at).toLocaleDateString(), "number" === typeof ss.orderId && ` \xb7 ${Gs("paymentHistory:order",{orderId:ss.orderId})}`]
               })]
             })]
-          }, (0, En.c)(NN))))
+          }, (0, fw.b)(ss))))
         })]
       })
     }
-    var zn = eN(4872),
-      qn = eN(1478),
-      An = eN(1448),
-      Ne = eN(1635),
-      ne = eN(435),
-      ee = eN(4150);
-    const te = {
+    var Aw = Gs(4707),
+      dw = Gs(1428),
+      iw = Gs(1396),
+      sG = Gs(1583),
+      wG = Gs(405),
+      GG = Gs(4053);
+    const uG = {
       appStore: {
-        name: Bn.appStore,
-        ...ne._b.appStore
+        name: kw.appStore,
+        ...wG.Xb.appStore
       },
       googlePlay: {
-        name: Bn.googlePlay,
-        ...ne._b.googlePlay
+        name: kw.googlePlay,
+        ...wG.Xb.googlePlay
       },
       discord: {
-        name: Bn.discord,
-        ...ne._b.discord
+        name: kw.discord,
+        ...wG.Xb.discord
       }
     };
 
-    function Oe(NN) {
+    function nG(ss) {
       let {
-        warning: nN,
-        subscriptions: eN
-      } = NN;
+        warning: ws,
+        subscriptions: Gs
+      } = ss;
       const {
-        t: tN
-      } = (0, HN.D)();
-      return null !== eN && 0 === eN.length ? (0, dN.jsx)(dN.Fragment, {
-        children: tN(nN)
-      }) : (0, dN.jsxs)("div", {
+        t: us
+      } = (0, bs.B)();
+      return null !== Gs && 0 === Gs.length ? (0, Ps.jsx)(Ps.Fragment, {
+        children: us(ws)
+      }) : (0, Ps.jsxs)("div", {
         className: "DeleteAccountSubtitle",
-        children: [tN(nN), null === eN && (0, dN.jsx)("div", {
+        children: [us(ws), null === Gs && (0, Ps.jsx)("div", {
           className: "DeleteAccountSubtitleNote",
-          children: tN("auth:deleteAccountSubscriptionsLoadFailed")
-        }), null !== eN && (0, dN.jsxs)(dN.Fragment, {
-          children: [(0, dN.jsx)("div", {
+          children: us("auth:deleteAccountSubscriptionsLoadFailed")
+        }), null !== Gs && (0, Ps.jsxs)(Ps.Fragment, {
+          children: [(0, Ps.jsx)("div", {
             className: "DeleteAccountSubtitleNote",
-            children: tN("auth:deleteAccountStoreSubscriptions")
-          }), (0, dN.jsx)(ee.d, {
+            children: us("auth:deleteAccountStoreSubscriptions")
+          }), (0, Ps.jsx)(GG.e, {
             className: "DeleteAccountSubtitleLinks",
-            links: eN.map((NN => {
+            links: Gs.map((ss => {
               let {
-                store: nN,
-                managementUrl: eN
-              } = NN;
+                store: ws,
+                managementUrl: Gs
+              } = ss;
               return {
-                ...te[nN],
-                url: eN
+                ...uG[ws],
+                url: Gs
               }
             }))
           })]
@@ -888,839 +888,839 @@ export const modules = {
       })
     }
 
-    function Ve(NN) {
+    function cG(ss) {
       let {
-        deletion: nN
-      } = NN;
+        deletion: ws
+      } = ss;
       const {
-        t: eN,
-        selectedLanguage: tN
-      } = (0, HN.D)(), ON = NN => null === NN ? "" : (0, HN.c)(tN.code, nN.message, NN, {
+        t: Gs,
+        selectedLanguage: us
+      } = (0, bs.B)(), ns = ss => null === ss ? "" : (0, bs.h)(us.code, ws.message, ss, {
         dateStyle: "medium"
       });
-      return (0, dN.jsxs)("div", {
+      return (0, Ps.jsxs)("div", {
         className: "DeleteAccountSubtitle",
-        children: [eN(nN.message, {
-          date: ON(nN.erasesAt),
-          until: ON(nN.keptUntil),
-          reviewDate: ON(nN.reviewAt)
-        }), (0, dN.jsx)("div", {
+        children: [Gs(ws.message, {
+          date: ns(ws.erasesAt),
+          until: ns(ws.keptUntil),
+          reviewDate: ns(ws.reviewAt)
+        }), (0, Ps.jsx)("div", {
           className: "DeleteAccountSubtitleNote",
-          children: eN("auth:accountDeletionFooter")
+          children: Gs("auth:accountDeletionFooter")
         })]
       })
     }
-    var ue = eN(6716);
+    var EG = Gs(6554);
 
-    function Ke(NN) {
+    function JG(ss) {
       let {
-        showing: nN
-      } = NN;
+        showing: ws
+      } = ss;
       const {
-        userContext: eN,
-        isUserContextUpdating: ON
-      } = (0, RN.b)(), {
-        t: VN
-      } = (0, HN.D)(), [uN, KN] = (0, tN.useState)(!1), [FN, rN] = (0, tN.useState)(null), [LN, BN] = (0, tN.useState)(null), jN = (0, tN.useRef)(nN);
-      (0, tN.useEffect)((() => (jN.current = nN, () => {
-        jN.current = !1
-      })), [nN]);
-      const TN = ON || uN,
-        hN = uN || ON && (null === LN || void 0 === LN ? void 0 : LN.account) === eN.whamm;
-      return (0, dN.jsxs)("div", {
+        userContext: Gs,
+        isUserContextUpdating: ns
+      } = (0, ls.d)(), {
+        t: cs
+      } = (0, bs.B)(), [Es, Ks] = (0, us.useState)(!1), [os, Us] = (0, us.useState)(null), [xs, qs] = (0, us.useState)(null), ks = (0, us.useRef)(ws);
+      (0, us.useEffect)((() => (ks.current = ws, () => {
+        ks.current = !1
+      })), [ws]);
+      const Qs = ns || Es,
+        Ms = Es || ns && (null === xs || void 0 === xs ? void 0 : xs.account) === Gs.whamm;
+      return (0, Ps.jsxs)("div", {
         className: "AccountSettingsDeleteAccountButtonContainer",
-        children: [(0, dN.jsxs)(fN.T, {
+        children: [(0, Ps.jsxs)(Zs.X, {
           onClick: async function() {
-            if (!uN) {
-              KN(!0);
+            if (!Es) {
+              Ks(!0);
               try {
-                const NN = await async function() {
-                  const [NN, nN] = await Promise.all([hn(), Fe(eN)]);
-                  if (!jN.current) return qn.c.ok();
-                  const tN = (0, kN.b)(eN.getPlayerName(), !gN.featureFlags.canSeeRealPlayerNames);
-                  if (!0 !== await nn.NotificationProvider.showPromptPopup({
+                const ss = await async function() {
+                  const [ss, ws] = await Promise.all([lw(), jG(Gs)]);
+                  if (!ks.current) return dw.b.ok();
+                  const us = (0, Ls.c)(Gs.getPlayerName(), !gs.featureFlags.canSeeRealPlayerNames);
+                  if (!0 !== await uw.NotificationProvider.showPromptPopup({
                       title: "auth:deleteAccountPopupTitleNamed",
                       textOpts: {
                         title: {
-                          playerName: tN
+                          playerName: us
                         }
                       },
-                      subtitle: (0, dN.jsx)(Oe, {
-                        warning: He(eN.hasLogin(), nN),
-                        subscriptions: NN
+                      subtitle: (0, Ps.jsx)(nG, {
+                        warning: KG(Gs.hasLogin(), ws),
+                        subscriptions: ss
                       }),
                       confirmText: "auth:deleteAccount",
                       destructive: !0,
-                      typedConfirm: nN ? VN("auth:deleteAccountTypedConfirm", {
-                        playerName: tN
+                      typedConfirm: ws ? cs("auth:deleteAccountTypedConfirm", {
+                        playerName: us
                       }) : void 0,
                       confirmTooltip: "auth:deleteAccountPopupConfirmTooltip",
                       cancelText: "general:cancel",
                       cancelTooltip: "auth:deleteAccountPopupCancelTooltip"
-                    }).getResult()) return qn.c.ok();
-                  const ON = await (0, MN.postJsonWithMetricsCookiesAndJsonResponse)(`${An.clientSideServerUrls.indexUrl}/index/metrics/revoke-cookies`, {
-                    gameState: sN.d.get("gameState")
+                    }).getResult()) return dw.b.ok();
+                  const ns = await (0, hs.postJsonWithMetricsCookiesAndJsonResponse)(`${iw.clientSideServerUrls.indexUrl}/index/metrics/revoke-cookies`, {
+                    gameState: Is.e.get("gameState")
                   }, {
                     retries: 3
-                  }, eN.getMetricsCookies());
-                  if (ON.error) return qn.c.error(ON.error);
+                  }, Gs.getMetricsCookies());
+                  if (ns.error) return dw.b.error(ns.error);
                   const {
-                    deletion: uN
-                  } = ON;
-                  await nn.NotificationProvider.showAlertPopup({
+                    deletion: Es
+                  } = ns;
+                  await uw.NotificationProvider.showAlertPopup({
                     title: "auth:accountDeletionTitle",
-                    subtitle: (0, dN.jsx)(Ve, {
-                      deletion: uN
+                    subtitle: (0, Ps.jsx)(cG, {
+                      deletion: Es
                     }),
                     confirmText: "general:ok"
-                  }).getResult(), (0, CN.isDiscordClient)() && (await Ne.bloxdSdkManager.discordActivity()).exit("User deleted their account");
-                  return ue.c.stopRecordingHere("the player deleted their account", {
+                  }).getResult(), (0, Ts.isDiscordClient)() && (await sG.bloxdSdkManager.discordActivity()).exit("User deleted their account");
+                  return EG.e.stopRecordingHere("the player deleted their account", {
                     forget: !0
-                  }), BN({
-                    account: eN.whamm
-                  }), (0, DN.e)(eN.whamm, {
+                  }), qs({
+                    account: Gs.whamm
+                  }), (0, Ss.f)(Gs.whamm, {
                     keepStoredGuest: !0
-                  }), qn.c.ok()
-                }(), nN = NN.isError() ? NN.asError().message : null;
-                rN(nN)
-              } catch (NN) {
-                console.error("Failed to delete account:", NN), rN(VN("auth:genericDeleteAccountError"))
+                  }), dw.b.ok()
+                }(), ws = ss.isError() ? ss.asError().message : null;
+                Us(ws)
+              } catch (ss) {
+                console.error("Failed to delete account:", ss), Us(cs("auth:genericDeleteAccountError"))
               }
-              KN(!1)
+              Ks(!1)
             }
           },
           className: "AccountSettingsDeleteAccountButton",
-          disabled: TN,
-          children: [hN && (0, dN.jsx)("div", {
+          disabled: Qs,
+          children: [Ms && (0, Ps.jsx)("div", {
             className: "DeletingAccountLoader",
-            children: (0, dN.jsx)(bN.c, {})
-          }), VN("auth:deleteAccount")]
-        }), FN && (0, dN.jsx)("div", {
+            children: (0, Ps.jsx)(zs.d, {})
+          }), cs("auth:deleteAccount")]
+        }), os && (0, Ps.jsx)("div", {
           className: "DeleteAccountError",
-          children: FN
+          children: os
         })]
       })
     }
 
-    function He(NN, nN) {
-      return (0, CN.isDiscordClient)() ? "auth:discordActivityDeleteAccountLossWarning" : NN ? "auth:deleteAccountLossWarning" : nN ? "auth:deleteGuestAccountLossWarning" : "auth:deleteGuestAccountWarning"
+    function KG(ss, ws) {
+      return (0, Ts.isDiscordClient)() ? "auth:discordActivityDeleteAccountLossWarning" : ss ? "auth:deleteAccountLossWarning" : ws ? "auth:deleteGuestAccountLossWarning" : "auth:deleteGuestAccountWarning"
     }
-    async function Fe(NN) {
+    async function jG(ss) {
       try {
         const {
-          accountCreatedAt: nN
-        } = await (0, dn.k)(xN.d.getPlayerProfile(NN, {
-          lowerCaseName: NN.getPlayerName().toLowerCase()
+          accountCreatedAt: ws
+        } = await (0, xw.l)(as.e.getPlayerProfile(ss, {
+          lowerCaseName: ss.getPlayerName().toLowerCase()
         }), 5e3, "The player's profile got no answer in 5 s");
-        return null !== nN && Date.now() - nN >= 7 * aN.j
-      } catch (nN) {
-        return console.error("Delete Account: loading the account's age failed, so the prompt asks for its name:", nN), !0
+        return null !== ws && Date.now() - ws >= 7 * fs.g
+      } catch (ws) {
+        return console.error("Delete Account: loading the account's age failed, so the prompt asks for its name:", ws), !0
       }
     }
-    var fe = eN(4959),
-      re = eN(6104),
-      de = eN(6097);
+    var bG = Gs(4822),
+      oG = Gs(5948),
+      ZG = Gs(5944);
 
-    function Le(NN) {
+    function UG(ss) {
       let {
-        showing: nN
-      } = NN;
+        showing: ws
+      } = ss;
       const {
-        t: eN
-      } = (0, HN.D)(), {
-        data: tN,
-        failed: ON
-      } = (0, Sn.e)(fe.b, nN), VN = null === tN ? null : (0, fe.c)(tN);
-      return (0, dN.jsxs)("div", {
+        t: Gs
+      } = (0, bs.B)(), {
+        data: us,
+        failed: ns
+      } = (0, Ww.g)(bG.e, ws), cs = null === us ? null : (0, bG.h)(us);
+      return (0, Ps.jsxs)("div", {
         className: "SettingBox BlockedAndIgnoredPlayers",
-        children: [(0, dN.jsx)("div", {
+        children: [(0, Ps.jsx)("div", {
           className: "AccountSettingsLabel",
-          children: eN("settingsMenu:blockedAndIgnoredPlayers")
-        }), null === VN && !ON && (0, dN.jsx)(bN.c, {}), null === VN && ON && (0, dN.jsxs)("div", {
+          children: Gs("settingsMenu:blockedAndIgnoredPlayers")
+        }), null === cs && !ns && (0, Ps.jsx)(zs.d, {}), null === cs && ns && (0, Ps.jsxs)("div", {
           className: "BlockedAndIgnoredPlayersError",
-          children: [eN("settingsMenu:blockedAndIgnoredPlayersLoadFailed"), (0, dN.jsx)(fN.f, {
+          children: [Gs("settingsMenu:blockedAndIgnoredPlayersLoadFailed"), (0, Ps.jsx)(Zs.h, {
             className: "SmallTextLight",
             onClick: () => {
-              fe.b.refresh()
+              bG.e.refresh()
             },
-            children: eN("general:tryAgain")
+            children: Gs("general:tryAgain")
           })]
-        }), 0 === (null === VN || void 0 === VN ? void 0 : VN.length) && (0, dN.jsx)("div", {
+        }), 0 === (null === cs || void 0 === cs ? void 0 : cs.length) && (0, Ps.jsx)("div", {
           className: "BlockedAndIgnoredPlayersEmpty",
-          children: eN("settingsMenu:noBlockedOrIgnoredPlayers")
-        }), null !== VN && VN.length > 0 && (0, dN.jsx)("ul", {
+          children: Gs("settingsMenu:noBlockedOrIgnoredPlayers")
+        }), null !== cs && cs.length > 0 && (0, Ps.jsx)("ul", {
           className: "BlockedAndIgnoredPlayersList",
-          children: VN.map((NN => {
+          children: cs.map((ss => {
             let {
-              name: nN,
-              exclusion: tN
-            } = NN;
-            const ON = de.d[tN];
-            return (0, dN.jsxs)("li", {
+              name: ws,
+              exclusion: us
+            } = ss;
+            const ns = ZG.g[us];
+            return (0, Ps.jsxs)("li", {
               className: "BlockedAndIgnoredPlayer",
-              children: [(0, dN.jsx)("div", {
+              children: [(0, Ps.jsx)("div", {
                 className: "BlockedAndIgnoredPlayerName",
-                children: nN
-              }), (0, dN.jsx)(fN.h, {
+                children: ws
+              }), (0, Ps.jsx)(Zs.k, {
                 className: "SmallTextLight",
                 onClick: () => {
-                  (0, re.e)(ON, nN, {
+                  (0, oG.e)(ns, ws, {
                     chatMessage: null
                   })
                 },
-                children: eN(de.g[ON].text)
+                children: Gs(ZG.k[ns].text)
               })]
-            }, nN)
+            }, ws)
           }))
         })]
       })
     }
-    const Be = (0, tN.memo)((function(NN) {
-      var nN, eN;
+    const PG = (0, us.memo)((function(ss) {
+      var ws, Gs;
       let {
-        showing: ON,
-        inGame: VN
-      } = NN;
+        showing: ns,
+        inGame: cs
+      } = ss;
       const {
-        t: FN,
-        selectedLanguage: rN
-      } = (0, HN.D)(), {
-        hideSocialLocationFrom: LN
-      } = (0, sN.s)(["hideSocialLocationFrom"]), BN = (0, Fn.usePurchasesAllowed)(), jN = (0, zn.j)();
-      (0, Hn.h)();
-      const TN = (0, hN.c)(),
+        t: os,
+        selectedLanguage: Us
+      } = (0, bs.B)(), {
+        hideSocialLocationFrom: xs
+      } = (0, Is.t)(["hideSocialLocationFrom"]), qs = (0, Zw.usePurchasesAllowed)(), ks = (0, Aw.h)();
+      (0, ow.l)();
+      const Qs = (0, Ms.d)(),
         {
-          userContext: XN,
-          isUserContextUpdating: YN
-        } = (0, RN.b)(),
-        [JN, iN] = (0, tN.useState)(null !== (nN = XN.getPlayerName()) && void 0 !== nN ? nN : ""),
-        [wN, cN] = (0, tN.useState)(null),
-        oN = (0, aN.Kc)((0, HN.l)(rN.code, "general:timeLeft"), XN.superRankInfo),
-        WN = null === (eN = kn(ON)) || void 0 === eN ? void 0 : eN.text,
-        AN = Date.now(),
-        Nn = (0, mN.m)(AN),
-        nn = (0, EN.u)(AN),
-        en = (0, mN.i)(AN),
-        tn = (0, EN.n)(Nn.id),
+          userContext: Cs,
+          isUserContextUpdating: ms
+        } = (0, ls.d)(),
+        [rs, Ds] = (0, us.useState)(null !== (ws = Cs.getPlayerName()) && void 0 !== ws ? ws : ""),
+        [ys, es] = (0, us.useState)(null),
+        Bs = (0, fs.qc)((0, bs.s)(Us.code, "general:timeLeft"), Cs.superRankInfo),
+        ds = null === (Gs = Vw(ns)) || void 0 === Gs ? void 0 : Gs.text,
+        ww = Date.now(),
+        Gw = (0, As.f)(ww),
+        uw = (0, Xs.p)(ww),
+        nw = (0, As.e)(ww),
+        Ew = (0, Xs.j)(Gw.id),
         {
-          purchasing: On,
-          error: Vn,
-          purchase: un
-        } = (0, vN.d)(IN.d),
-        fn = en && (0, dN.jsxs)(fN.m, {
+          purchasing: Jw,
+          error: Kw,
+          purchase: jw
+        } = (0, Rs.d)(Ws.d),
+        Uw = nw && (0, Ps.jsxs)(Zs.q, {
           className: "AccountSettingsSuperRankProlong",
           onClick: () => {
-            (0, In.e)({
-              productId: nn.id,
+            (0, Rw.c)({
+              productId: uw.id,
               start: "ask",
               source: "accountSettings"
             })
           },
-          children: [(0, dN.jsx)(EN.h, {}), FN(tn.giftKey)]
+          children: [(0, Ps.jsx)(Xs.f, {}), os(Ew.giftKey)]
         }),
-        rn = (0, EN.k)(XN.getPlayerRanks(), AN),
-        dn = (0, EN.p)(XN.superRankInfo, AN),
-        Ln = Nn.id !== PN.q.id || (0, aN.fd)(XN.superRankInfo),
-        Bn = Ln && !rn && (0, aN.fd)(XN.superRankInfo) ? XN.superRankInfo : null,
-        jn = oN ? FN("general:timeLeft", {
-          time: oN
-        }) : !(Ln && BN) && WN,
-        [Tn, hn] = (0, tN.useState)(!1),
-        [Rn, Xn] = (0, tN.useState)(!1),
-        Yn = (0, tN.useRef)(null),
-        gn = (0, tN.useRef)(null);
-      (0, yN.b)(gn, VN);
-      const Jn = (0, tN.useRef)(null),
-        wn = (0, QN.f)({
+        Pw = (0, Xs.i)(Cs.getPlayerRanks(), ww),
+        xw = (0, Xs.k)(Cs.superRankInfo, ww),
+        qw = Gw.id !== Ns.p.id || (0, fs.Pc)(Cs.superRankInfo),
+        kw = qw && !Pw && (0, fs.Pc)(Cs.superRankInfo) ? Cs.superRankInfo : null,
+        Qw = Bs ? os("general:timeLeft", {
+          time: Bs
+        }) : !(qw && qs) && ds,
+        [Mw, lw] = (0, us.useState)(!1),
+        [Cw, mw] = (0, us.useState)(!1),
+        gw = (0, us.useRef)(null),
+        rw = (0, us.useRef)(null);
+      (0, Hs.c)(rw, cs);
+      const Dw = (0, us.useRef)(null),
+        yw = (0, vs.f)({
           showProgressUpdateMessage: !0,
           enabled: !0
         }),
-        Zn = XN !== MN.NULL_USER_CONTEXT && !XN.isLoggedIn(),
-        bn = Zn && 0 !== (null === wn || void 0 === wn ? void 0 : wn.length),
-        Gn = Zn && !XN.hasLogin(),
-        [sn, cn] = (0, tN.useState)([]),
-        [yn, Cn] = (0, tN.useState)(!1),
-        Mn = XN.playerHasRank("youtuber"),
-        Dn = (0, tN.useCallback)((() => xN.d.getPlayerProfile(XN, {
-          lowerCaseName: XN.getPlayerName().toLowerCase()
-        }).then((NN => {
-          cn(NN.socialLinks)
-        })).catch((NN => {
-          console.error("Failed to refresh social links", NN)
-        }))), [XN]);
+        Fw = Cs !== hs.NULL_USER_CONTEXT && !Cs.isLoggedIn(),
+        zw = Fw && 0 !== (null === yw || void 0 === yw ? void 0 : yw.length),
+        Ow = Fw && !Cs.hasLogin(),
+        [Iw, ew] = (0, us.useState)([]),
+        [Bw, Hw] = (0, us.useState)(!1),
+        Tw = Cs.playerHasRank("youtuber"),
+        hw = (0, us.useCallback)((() => as.e.getPlayerProfile(Cs, {
+          lowerCaseName: Cs.getPlayerName().toLowerCase()
+        }).then((ss => {
+          ew(ss.socialLinks)
+        })).catch((ss => {
+          console.error("Failed to refresh social links", ss)
+        }))), [Cs]);
 
-      function Sn(NN) {
-        NN !== JN && ((0, kN.m)(NN) ? (NN = (0, kN.n)(NN), cN(FN("homePage:nameCharacters"))) : cN(null), Yn.current && (Yn.current.value = NN), iN(NN))
+      function Ww(ss) {
+        ss !== rs && ((0, Ls.p)(ss) ? (ss = (0, Ls.s)(ss), es(os("homePage:nameCharacters"))) : es(null), gw.current && (gw.current.value = ss), Ds(ss))
       }
-      return (0, tN.useEffect)((() => (!0 === ON ? (clearInterval(Jn.current), Jn.current = setInterval(TN, 1e3)) : clearInterval(Jn.current), () => {
-        clearInterval(Jn.current)
-      })), [ON, TN]), (0, tN.useEffect)((() => {
-        var NN;
-        iN(null !== (NN = XN.getPlayerName()) && void 0 !== NN ? NN : "")
-      }), [XN]), (0, tN.useEffect)((() => {
-        if (!ON || !Mn || YN) return;
-        let NN = !1;
-        return Cn(!0), cn([]), xN.d.getPlayerProfile(XN, {
-          lowerCaseName: XN.getPlayerName().toLowerCase()
-        }).then((nN => {
-          NN || cn(nN.socialLinks)
-        })).catch((NN => {
-          console.error("Failed to load social links", NN)
+      return (0, us.useEffect)((() => (!0 === ns ? (clearInterval(Dw.current), Dw.current = setInterval(Qs, 1e3)) : clearInterval(Dw.current), () => {
+        clearInterval(Dw.current)
+      })), [ns, Qs]), (0, us.useEffect)((() => {
+        var ss;
+        Ds(null !== (ss = Cs.getPlayerName()) && void 0 !== ss ? ss : "")
+      }), [Cs]), (0, us.useEffect)((() => {
+        if (!ns || !Tw || ms) return;
+        let ss = !1;
+        return Hw(!0), ew([]), as.e.getPlayerProfile(Cs, {
+          lowerCaseName: Cs.getPlayerName().toLowerCase()
+        }).then((ws => {
+          ss || ew(ws.socialLinks)
+        })).catch((ss => {
+          console.error("Failed to load social links", ss)
         })).finally((() => {
-          NN || Cn(!1)
+          ss || Hw(!1)
         })), () => {
-          NN = !0
+          ss = !0
         }
-      }), [ON, Mn, YN, XN]), (0, dN.jsxs)("div", {
+      }), [ns, Tw, ms, Cs]), (0, Ps.jsxs)("div", {
         className: "SettingsMenuRightInner AccountSettings",
-        children: [VN && (0, dN.jsx)("div", {
+        children: [cs && (0, Ps.jsx)("div", {
           className: "AccountSettingsInGameWarning",
-          children: FN("settingsMenu:accountSettingsInGameWarning")
-        }), (0, dN.jsxs)("div", {
-          ref: gn,
-          className: uN()("AccountSettingsLockable", {
-            AccountSettingsLocked: VN
+          children: os("settingsMenu:accountSettingsInGameWarning")
+        }), (0, Ps.jsxs)("div", {
+          ref: rw,
+          className: Es()("AccountSettingsLockable", {
+            AccountSettingsLocked: cs
           }),
-          "data-pad-ignore": VN || void 0,
-          children: [(0, dN.jsxs)("div", {
+          "data-pad-ignore": cs || void 0,
+          children: [(0, Ps.jsxs)("div", {
             className: "SettingBox SetAccountNameDiv SmallTextLight",
-            children: [(0, dN.jsxs)("div", {
+            children: [(0, Ps.jsxs)("div", {
               className: "AccountSettingsLabel AccountSettingsNameLabel",
-              children: [FN("homePage:discordNamePopupTitle"), (0, dN.jsxs)(SN.LinkPreserveSearch, {
+              children: [os("homePage:discordNamePopupTitle"), (0, Ps.jsxs)(Vs.LinkPreserveSearch, {
                 className: "AccountSettingsViewProfile",
-                to: (0, UN.i)({
-                  name: XN.getPlayerName()
+                to: (0, ps.f)({
+                  name: Cs.getPlayerName()
                 }),
                 onClick: () => {
-                  sN.d.set({
+                  Is.e.set({
                     openEverythingMenuName: null
                   })
                 },
-                children: [(0, dN.jsx)(KN.d, {
+                children: [(0, Ps.jsx)(Ks.e, {
                   name: "arrow-up-right-from-square"
-                }), " ", FN("profileCard:viewProfile")]
+                }), " ", os("profileCard:viewProfile")]
               })]
-            }), (0, dN.jsxs)("div", {
+            }), (0, Ps.jsxs)("div", {
               className: "EnterAccNameDivWrapper",
               "data-pad-initial-area": !0,
-              children: [(0, dN.jsxs)("div", {
+              children: [(0, Ps.jsxs)("div", {
                 className: "EnterAccNameInputRow",
-                children: [gN.featureFlags.canChangeName && (0, dN.jsx)(ZN.d, {
+                children: [gs.featureFlags.canChangeName && (0, Ps.jsx)(Fs.c, {
                   className: "EnterName",
-                  placeholderText: FN("homePage:enterName"),
-                  maxLength: kN.h,
-                  defaultValue: JN,
-                  onValueChange: NN => {
-                    Sn(NN)
+                  placeholderText: os("homePage:enterName"),
+                  maxLength: Ls.i,
+                  defaultValue: rs,
+                  onValueChange: ss => {
+                    Ww(ss)
                   },
-                  forcedText: Tn || !gN.featureFlags.canChangeName ? JN : null,
+                  forcedText: Mw || !gs.featureFlags.canChangeName ? rs : null,
                   blurOnEnter: !0,
-                  domRef: Yn
-                }), (0, dN.jsx)(fN.f, {
+                  domRef: gw
+                }), (0, Ps.jsx)(Zs.h, {
                   className: "ChooseRandomNameButton",
                   onClick: () => {
-                    Sn((0, kN.f)())
+                    Ww((0, Ls.e)())
                   },
-                  children: (0, dN.jsx)(KN.d, {
+                  children: (0, Ps.jsx)(Ks.e, {
                     name: "dice",
                     className: "ChooseRandomNameIcon"
                   })
-                }), !gN.featureFlags.canChangeName && (0, dN.jsx)("div", {
+                }), !gs.featureFlags.canChangeName && (0, Ps.jsx)("div", {
                   className: "EnterName NoInput",
-                  children: (0, kN.b)(JN, !gN.featureFlags.canSeeRealPlayerNames)
+                  children: (0, Ls.c)(rs, !gs.featureFlags.canSeeRealPlayerNames)
                 })]
-              }), (0, dN.jsx)(fN.f, {
+              }), (0, Ps.jsx)(Zs.h, {
                 className: "ChooseNameButton",
-                disabled: Tn || JN === XN.getPlayerName(),
+                disabled: Mw || rs === Cs.getPlayerName(),
                 onClick: () => {
-                  JN.length < kN.i ? cN(FN("homePage:changeNameMinLengthError", {
-                    length: kN.i
-                  })) : JN.length > kN.h ? cN(FN("homePage:changeNameMaxLengthError", {
-                    length: kN.h
-                  })) : (hn(!0), cN(null), (0, pN.i)(XN, JN).then((NN => {
-                    hn(!1), "taken" === NN.outcome ? cN(FN("homePage:nameTaken")) : "refused" === NN.outcome ? cN(NN.message) : "failed" === NN.outcome && cN(FN((0, pN.f)(NN.failure)))
+                  rs.length < Ls.l ? es(os("homePage:changeNameMinLengthError", {
+                    length: Ls.l
+                  })) : rs.length > Ls.i ? es(os("homePage:changeNameMaxLengthError", {
+                    length: Ls.i
+                  })) : (lw(!0), es(null), (0, ts.g)(Cs, rs).then((ss => {
+                    lw(!1), "taken" === ss.outcome ? es(os("homePage:nameTaken")) : "refused" === ss.outcome ? es(ss.message) : "failed" === ss.outcome && es(os((0, ts.f)(ss.failure)))
                   })))
                 },
-                children: FN("general:choose")
+                children: os("general:choose")
               })]
-            }), wN && (0, dN.jsx)("div", {
+            }), ys && (0, Ps.jsx)("div", {
               className: "ChooseAccNameError",
-              children: wN
+              children: ys
             })]
-          }), (0, dN.jsx)(GN.e, {
+          }), (0, Ps.jsx)(Os.d, {
             label: (() => {
-              if ((0, qN.m)(LN)) {
-                const NN = (0, HN.l)(rN.code, "general:timeLeft"),
-                  nN = (0, aN.qb)(NN, Date.now(), LN + qN.k);
-                return `${FN("settingsMenu:hideSocialLocation")} (${FN("general:timeLeft",{time:nN})})`
+              if ((0, sw.m)(xs)) {
+                const ss = (0, bs.s)(Us.code, "general:timeLeft"),
+                  ws = (0, fs.jb)(ss, Date.now(), xs + sw.j);
+                return `${os("settingsMenu:hideSocialLocation")} (${os("general:timeLeft",{time:ws})})`
               }
-              return FN("settingsMenu:hideSocialLocation")
+              return os("settingsMenu:hideSocialLocation")
             })(),
             onClick: () => {
-              const NN = !(0, qN.m)(LN);
-              (0, Pn.reportAnalyticsClick)({
+              const ss = !(0, sw.m)(xs);
+              (0, aw.reportAnalyticsClick)({
                 id: "social.hide_location",
-                value: NN ? "on" : "off"
-              }), Xn(!0), xN.d.setHideSocialLocation(XN, NN).then((() => {
-                sN.d.set({
-                  hideSocialLocationFrom: NN ? Date.now() : null
+                value: ss ? "on" : "off"
+              }), mw(!0), as.e.setHideSocialLocation(Cs, ss).then((() => {
+                Is.e.set({
+                  hideSocialLocationFrom: ss ? Date.now() : null
                 })
               })).finally((() => {
-                Xn(!1)
+                mw(!1)
               }))
             },
-            checked: (0, qN.m)(LN),
-            disabled: Rn
-          }), Mn && (0, dN.jsxs)("div", {
+            checked: (0, sw.m)(xs),
+            disabled: Cw
+          }), Tw && (0, Ps.jsxs)("div", {
             className: "SettingBox AccountSettingsSocialLinks",
-            children: [(0, dN.jsx)("div", {
+            children: [(0, Ps.jsx)("div", {
               className: "AccountSettingsLabel",
-              children: FN("settingsMenu:socialLinks")
-            }), yn && (0, dN.jsx)(bN.c, {}), !yn && (0, dN.jsx)(an.e, {
-              socialLinks: sn,
+              children: os("settingsMenu:socialLinks")
+            }), Bw && (0, Ps.jsx)(zs.d, {}), !Bw && (0, Ps.jsx)(Yw.c, {
+              socialLinks: Iw,
               editable: !0,
-              userContext: XN,
-              onLinksUpdated: Dn
+              userContext: Cs,
+              onLinksUpdated: hw
             })]
-          }), (0, dN.jsxs)("div", {
+          }), (0, Ps.jsxs)("div", {
             className: "SettingBox",
-            children: [(0, dN.jsx)("div", {
+            children: [(0, Ps.jsx)("div", {
               className: "AccountSettingsLabel",
-              children: FN(bn ? "auth:loginOrSwitchAccount" : "auth:login")
-            }), (0, dN.jsx)(lN.b, {
+              children: os(zw ? "auth:loginOrSwitchAccount" : "auth:login")
+            }), (0, Ps.jsx)(Ys.b, {
               showProgressUpdateMessage: !0,
               screenLocksInGame: !0,
               withLostAccountLink: !0
-            }), gN.featureFlags.useLogin && (null !== XN.loggedInInfo || XN.isLoggedIn()) && (0, dN.jsxs)(dN.Fragment, {
-              children: [(0, dN.jsx)("div", {
+            }), gs.featureFlags.useLogin && (null !== Cs.loggedInInfo || Cs.isLoggedIn()) && (0, Ps.jsxs)(Ps.Fragment, {
+              children: [(0, Ps.jsx)("div", {
                 className: "AccountSettingsLoginDivider"
-              }), (0, dN.jsxs)(fN.T, {
+              }), (0, Ps.jsxs)(Zs.X, {
                 onClick: () => {
-                  (0, DN.e)(XN.whamm)
+                  (0, Ss.f)(Cs.whamm)
                 },
                 analyticsClick: {
                   id: "auth.sign_out",
-                  value: XN.type
+                  value: Cs.type
                 },
                 className: "AccountSettingsSignedInButton",
-                children: [(0, dN.jsx)(KN.d, {
+                children: [(0, Ps.jsx)(Ks.e, {
                   name: "right-from-bracket"
-                }), FN("auth:signOut")]
+                }), os("auth:signOut")]
               })]
             })]
-          }), null !== Bn && (0, dN.jsxs)("div", {
+          }), null !== kw && (0, Ps.jsxs)("div", {
             className: "SettingBox AccountSettingsSuperRank",
-            children: [(0, dN.jsx)("div", {
+            children: [(0, Ps.jsx)("div", {
               className: "AccountSettingsLabel AccountSettingsLabelSuperRank",
-              children: (0, dN.jsx)(EN.d, {
-                tierId: Bn.tier
+              children: (0, Ps.jsx)(Xs.c, {
+                tierId: kw.tier
               })
-            }), (0, dN.jsx)(pn, {
-              showing: ON
+            }), (0, Ps.jsx)(Sw, {
+              showing: ns
             })]
-          }), !rn && BN && (0, dN.jsxs)("div", {
+          }), !Pw && qs && (0, Ps.jsxs)("div", {
             className: "SettingBox AccountSettingsSuperRank",
-            children: [(0, dN.jsx)("div", {
+            children: [(0, Ps.jsx)("div", {
               className: "AccountSettingsLabel AccountSettingsLabelSuperRank",
-              children: (0, dN.jsx)(EN.d, {
-                tierId: Nn.id
+              children: (0, Ps.jsx)(Xs.c, {
+                tierId: Gw.id
               })
-            }), null !== dn && (0, dN.jsx)(zN, {
+            }), null !== xw && (0, Ps.jsx)(is, {
               className: "AccountSettingsSuperRankRetired SmallTextBold",
-              until: dn
-            }), (0, dN.jsxs)("div", {
+              until: xw
+            }), (0, Ps.jsxs)("div", {
               className: "AccountSettingsSuperRankProlongContainer",
-              children: [(0, dN.jsxs)(fN.m, {
+              children: [(0, Ps.jsxs)(Zs.q, {
                 className: "AccountSettingsSuperRankProlong",
                 onClick: () => {
-                  (0, vn.m)({
+                  (0, tw.n)({
                     mode: "self",
                     source: "accountSettings",
                     openItem: "superRank"
                   })
                 },
-                children: [(0, dN.jsx)(EN.h, {}), FN(null !== dn ? "store:upgradeToHyperRank" : tn.getKey)]
-              }), null !== dn && (0, dN.jsx)(Kn, {
+                children: [(0, Ps.jsx)(Xs.f, {}), os(null !== xw ? "store:upgradeToHyperRank" : Ew.getKey)]
+              }), null !== xw && (0, Ps.jsx)(bw, {
                 className: "AccountSettingsSuperRankProlong"
-              }), fn]
-            }), (0, dN.jsx)(zn.e, {
-              ...jN
+              }), Uw]
+            }), (0, Ps.jsx)(Aw.d, {
+              ...ks
             })]
-          }), rn && (0, dN.jsxs)("div", {
+          }), Pw && (0, Ps.jsxs)("div", {
             className: "SettingBox AccountSettingsSuperRank",
-            children: [(0, dN.jsxs)("div", {
+            children: [(0, Ps.jsxs)("div", {
               className: "AccountSettingsLabel AccountSettingsLabelSuperRank",
-              children: [(0, dN.jsx)(EN.d, {
-                tierId: Nn.id
-              }), jn && (0, dN.jsxs)("div", {
+              children: [(0, Ps.jsx)(Xs.c, {
+                tierId: Gw.id
+              }), Qw && (0, Ps.jsxs)("div", {
                 className: "AccountSettingsSuperRankTimeLeft",
-                children: ["(", jn, ")"]
+                children: ["(", Qw, ")"]
               })]
-            }), Ln && (0, dN.jsx)(pn, {
-              showing: ON
-            }), BN && en && (0, dN.jsxs)("div", {
+            }), qw && (0, Ps.jsx)(Sw, {
+              showing: ns
+            }), qs && nw && (0, Ps.jsxs)("div", {
               className: "AccountSettingsSuperRankProlongContainer",
-              children: [!(0, aN.fd)(XN.superRankInfo) && (0, dN.jsx)(xn, {
-                subscribable: Nn.id === PN.f.id,
-                days: nn.product.days,
-                price: nn.price,
-                buying: On,
+              children: [!(0, fs.Pc)(Cs.superRankInfo) && (0, Ps.jsx)(vw, {
+                subscribable: Gw.id === Ns.e.id,
+                days: uw.product.days,
+                price: uw.price,
+                buying: Jw,
                 onBuyDays: () => {
-                  un(nn.id, "accountSettings")
+                  jw(uw.id, "accountSettings")
                 }
-              }), fn]
-            }), Vn && (0, dN.jsx)("div", {
+              }), Uw]
+            }), Kw && (0, Ps.jsx)("div", {
               className: "AccountSettingsSuperRankProlongError SmallTextBold",
-              children: FN(Vn)
-            }), (0, dN.jsx)(zn.e, {
-              ...jN
+              children: os(Kw)
+            }), (0, Ps.jsx)(Aw.d, {
+              ...ks
             })]
-          }), (0, dN.jsx)(Wn, {
-            showing: ON
-          }), gN.featureFlags.useSocialFeatures && (0, dN.jsx)(Le, {
-            showing: ON
-          }), (0, dN.jsxs)("div", {
+          }), (0, Ps.jsx)(Xw, {
+            showing: ns
+          }), gs.featureFlags.useSocialFeatures && (0, Ps.jsx)(UG, {
+            showing: ns
+          }), (0, Ps.jsxs)("div", {
             className: "SettingBoxGroup AccountSettingsDeleteAccountGroup",
-            children: [(0, dN.jsxs)("div", {
+            children: [(0, Ps.jsxs)("div", {
               className: "SettingBox AccountSettingsDeleteAccount SettingBoxWarning",
-              children: [(0, dN.jsx)("div", {
+              children: [(0, Ps.jsx)("div", {
                 className: "AccountSettingsDeleteAccountButtonTitle",
-                children: FN(je(Gn, bn))
-              }), (0, CN.isDiscordClient)() && (0, dN.jsx)("div", {
+                children: os(xG(Ow, zw))
+              }), (0, Ts.isDiscordClient)() && (0, Ps.jsx)("div", {
                 className: "AccountSettingsDeleteAccountButtonTitle",
-                children: FN("auth:discordActivityKickWarning")
-              }), (0, dN.jsx)(Ke, {
-                showing: ON
+                children: os("auth:discordActivityKickWarning")
+              }), (0, Ps.jsx)(JG, {
+                showing: ns
               })]
-            }), (0, dN.jsx)("div", {
+            }), (0, Ps.jsx)("div", {
               className: "SettingBox SettingsBoxWarning",
-              children: FN(Gn ? "auth:deleteGuestAccountSettingsWarning" : "auth:deleteAccountSettingsWarning")
+              children: os(Ow ? "auth:deleteGuestAccountSettingsWarning" : "auth:deleteAccountSettingsWarning")
             })]
           })]
         })]
       })
     }));
 
-    function je(NN, nN) {
-      return NN ? nN ? "auth:deleteGuestAccountButtonTitle" : "auth:deleteGuestAccountNoLoginButtonTitle" : "auth:deleteAccountButtonTitle"
+    function xG(ss, ws) {
+      return ss ? ws ? "auth:deleteGuestAccountButtonTitle" : "auth:deleteGuestAccountNoLoginButtonTitle" : "auth:deleteAccountButtonTitle"
     }
-    var Te = eN(37289),
-      he = eN(5573),
-      Re = eN(1783),
-      Xe = eN(2502),
-      Ye = eN(11711),
-      ge = eN(37305);
+    var qG = Gs(37171),
+      kG = Gs(5450),
+      QG = Gs(1713),
+      MG = Gs(2365),
+      lG = Gs(11439),
+      CG = Gs(37177);
 
-    function Je() {
+    function mG() {
       const {
-        t: NN
-      } = (0, HN.D)();
-      return (0, Xe.k)("localPlayerAlive") ? (0, dN.jsx)(Ye.b, {
+        t: ss
+      } = (0, bs.B)();
+      return (0, MG.f)("localPlayerAlive") ? (0, Ps.jsx)(lG.c, {
         icon: "camera-alt",
-        title: NN("screenshotMode:title"),
-        sub: NN("screenshotMode:entrySub"),
-        onClick: ge.e
+        title: ss("screenshotMode:title"),
+        sub: ss("screenshotMode:entrySub"),
+        onClick: CG.d
       }) : null
     }
-    var ie = eN(37313);
-    const we = (0, tN.memo)((function(NN) {
+    var gG = Gs(37197);
+    const rG = (0, us.memo)((function(ss) {
         let {
-          inGame: nN
-        } = NN;
+          inGame: ws
+        } = ss;
         const {
-          t: eN,
-          selectedLanguage: tN
-        } = (0, HN.D)(), {
-          clientEscMenuOptions: ON,
-          showDebugOverlay: VN,
-          isTouchScreen: uN
-        } = (0, sN.s)(["clientEscMenuOptions", "showDebugOverlay", "isTouchScreen"]), KN = (0, XN.k)("hideCoordinates");
-        let FN = "settingsMenu:showCoordinates",
-          fN = "settingsMenu:showChunkCoordinates";
+          t: Gs,
+          selectedLanguage: us
+        } = (0, bs.B)(), {
+          clientEscMenuOptions: ns,
+          showDebugOverlay: cs,
+          isTouchScreen: Es
+        } = (0, Is.t)(["clientEscMenuOptions", "showDebugOverlay", "isTouchScreen"]), Ks = (0, Cs.i)("hideCoordinates");
+        let os = "settingsMenu:showCoordinates",
+          Zs = "settingsMenu:showChunkCoordinates";
 
-        function rN(NN) {
-          const nN = new Intl.DisplayNames([NN], {
+        function Us(ss) {
+          const ws = new Intl.DisplayNames([ss], {
             type: "language"
-          }).of(NN);
-          return nN.charAt(0).toUpperCase() + nN.slice(1)
+          }).of(ss);
+          return ws.charAt(0).toUpperCase() + ws.slice(1)
         }
-        return KN && (FN = "settingsMenu:showCoordinatesHidden", fN = "settingsMenu:showChunkCoordinatesHidden"), (0, dN.jsxs)("div", {
+        return Ks && (os = "settingsMenu:showCoordinatesHidden", Zs = "settingsMenu:showChunkCoordinatesHidden"), (0, Ps.jsxs)("div", {
           className: "SettingsMenuRightInner",
-          children: [nN && gN.featureFlags.canUseInviteLinks && (0, dN.jsxs)("div", {
+          children: [ws && gs.featureFlags.canUseInviteLinks && (0, Ps.jsxs)("div", {
             className: "SettingBox",
-            children: [(0, dN.jsx)("div", {
+            children: [(0, Ps.jsx)("div", {
               className: "SettingsMenuInviteHeader",
-              children: eN("settingsMenu:inviteLink")
-            }), (0, dN.jsx)(Te.f, {})]
-          }), (0, dN.jsxs)("div", {
+              children: Gs("settingsMenu:inviteLink")
+            }), (0, Ps.jsx)(qG.e, {})]
+          }), (0, Ps.jsxs)("div", {
             className: "SettingBox",
-            children: [(0, dN.jsx)("div", {
+            children: [(0, Ps.jsx)("div", {
               className: "SliderText",
               style: {
                 marginBottom: "10px"
               },
-              children: eN("settingsMenu:language")
-            }), (0, dN.jsx)(he.c, {
-              options: Object.entries(HN.j).map((NN => {
-                let [nN, eN] = NN;
+              children: Gs("settingsMenu:language")
+            }), (0, Ps.jsx)(kG.b, {
+              options: Object.entries(bs.l).map((ss => {
+                let [ws, Gs] = ss;
                 return {
-                  label: (0, dN.jsxs)("div", {
+                  label: (0, Ps.jsxs)("div", {
                     className: "SettingsMenuLanguageOption",
-                    children: [(0, dN.jsx)("img", {
-                      src: eN.flagImg,
+                    children: [(0, Ps.jsx)("img", {
+                      src: Gs.flagImg,
                       alt: "flag"
-                    }), (0, dN.jsxs)("span", {
-                      children: [rN(nN), " ", (0, dN.jsxs)("span", {
+                    }), (0, Ps.jsxs)("span", {
+                      children: [Us(ws), " ", (0, Ps.jsxs)("span", {
                         className: "SettingsMenuLanguageOptionCode",
-                        children: ["(", nN, ")"]
+                        children: ["(", ws, ")"]
                       })]
                     })]
                   }),
-                  value: nN
+                  value: ws
                 }
               })),
-              value: tN.code,
-              onChange: NN => {
-                Jn.f.get().setCurrentLanguage(NN.value)
+              value: us.code,
+              onChange: ss => {
+                Dw.f.get().setCurrentLanguage(ss.value)
               }
             })]
-          }), nN && uN && (0, ie.e)() && (0, dN.jsx)(Je, {}), !(0, gN.isMobileApp)() && (0, Re.f)() && gN.featureFlags.useForceRotateForceFullscreenOverlay && (0, dN.jsx)(GN.e, {
-            label: eN("settingsMenu:disableFullscreenMode"),
-            checked: ON.disableFullscreen,
-            onClick: NN => {
-              sN.d.setClientEscMenuOptions({
-                disableFullscreen: NN
+          }), ws && Es && (0, gG.c)() && (0, Ps.jsx)(mG, {}), !(0, gs.isMobileApp)() && (0, QG.h)() && gs.featureFlags.useForceRotateForceFullscreenOverlay && (0, Ps.jsx)(Os.d, {
+            label: Gs("settingsMenu:disableFullscreenMode"),
+            checked: ns.disableFullscreen,
+            onClick: ss => {
+              Is.e.setClientEscMenuOptions({
+                disableFullscreen: ss
               })
             }
-          }), (0, dN.jsx)(GN.e, {
-            label: eN(FN),
-            checked: ON.showCoordinates,
-            onClick: NN => {
-              sN.d.setClientEscMenuOptions({
-                showCoordinates: NN
+          }), (0, Ps.jsx)(Os.d, {
+            label: Gs(os),
+            checked: ns.showCoordinates,
+            onClick: ss => {
+              Is.e.setClientEscMenuOptions({
+                showCoordinates: ss
               })
             },
-            disabled: KN
-          }), (0, dN.jsx)(GN.e, {
-            label: eN(fN),
-            checked: ON.showChunkCoordinates,
-            onClick: NN => {
-              sN.d.setClientEscMenuOptions({
-                showChunkCoordinates: NN
+            disabled: Ks
+          }), (0, Ps.jsx)(Os.d, {
+            label: Gs(Zs),
+            checked: ns.showChunkCoordinates,
+            onClick: ss => {
+              Is.e.setClientEscMenuOptions({
+                showChunkCoordinates: ss
               })
             },
-            disabled: KN
-          }), (0, dN.jsx)(GN.e, {
-            label: eN("settingsMenu:showFps"),
-            checked: ON.showFPS,
-            onClick: NN => {
-              sN.d.setClientEscMenuOptions({
-                showFPS: NN
+            disabled: Ks
+          }), (0, Ps.jsx)(Os.d, {
+            label: Gs("settingsMenu:showFps"),
+            checked: ns.showFPS,
+            onClick: ss => {
+              Is.e.setClientEscMenuOptions({
+                showFPS: ss
               })
             }
-          }), (0, dN.jsx)(GN.e, {
-            label: eN("settingsMenu:disableBunnyHopping"),
-            checked: ON.disableBunnyHopping,
-            onClick: NN => {
-              sN.d.setClientEscMenuOptions({
-                disableBunnyHopping: NN
+          }), (0, Ps.jsx)(Os.d, {
+            label: Gs("settingsMenu:disableBunnyHopping"),
+            checked: ns.disableBunnyHopping,
+            onClick: ss => {
+              Is.e.setClientEscMenuOptions({
+                disableBunnyHopping: ss
               })
             }
-          }), (0, Ne.u)() && (0, dN.jsx)(GN.e, {
-            label: eN("settingsMenu:showChat"),
-            checked: ON.showChat,
-            onClick: NN => {
-              sN.d.setClientEscMenuOptions({
-                showChat: NN
+          }), (0, sG.t)() && (0, Ps.jsx)(Os.d, {
+            label: Gs("settingsMenu:showChat"),
+            checked: ns.showChat,
+            onClick: ss => {
+              Is.e.setClientEscMenuOptions({
+                showChat: ss
               })
             }
-          }), (0, dN.jsx)(GN.e, {
-            label: eN("settingsMenu:showDebugOverlay"),
-            checked: VN,
-            onClick: NN => {
-              sN.d.set({
-                showDebugOverlay: NN
+          }), (0, Ps.jsx)(Os.d, {
+            label: Gs("settingsMenu:showDebugOverlay"),
+            checked: cs,
+            onClick: ss => {
+              Is.e.set({
+                showDebugOverlay: ss
               })
             }
-          }), gN.featureFlags.useSocialFeatures && (0, dN.jsx)(GN.e, {
-            label: eN("settingsMenu:showFriendOnlineToasts"),
-            checked: ON.showFriendOnlineToasts,
-            onClick: NN => {
-              sN.d.setClientEscMenuOptions({
-                showFriendOnlineToasts: NN
+          }), gs.featureFlags.useSocialFeatures && (0, Ps.jsx)(Os.d, {
+            label: Gs("settingsMenu:showFriendOnlineToasts"),
+            checked: ns.showFriendOnlineToasts,
+            onClick: ss => {
+              Is.e.setClientEscMenuOptions({
+                showFriendOnlineToasts: ss
               })
             }
-          }), (0, dN.jsx)(GN.e, {
-            label: eN("settingsMenu:showNewItemIndicator"),
-            checked: ON.showNewItemIndicator,
-            onClick: NN => {
-              sN.d.setClientEscMenuOptions({
-                showNewItemIndicator: NN
+          }), (0, Ps.jsx)(Os.d, {
+            label: Gs("settingsMenu:showNewItemIndicator"),
+            checked: ns.showNewItemIndicator,
+            onClick: ss => {
+              Is.e.setClientEscMenuOptions({
+                showNewItemIndicator: ss
               })
             }
-          }), (0, dN.jsx)(GN.e, {
-            label: eN("settingsMenu:showTeamSymbols"),
-            checked: ON.showTeamSymbols,
-            onClick: NN => {
-              sN.d.setClientEscMenuOptions({
-                showTeamSymbols: NN
+          }), (0, Ps.jsx)(Os.d, {
+            label: Gs("settingsMenu:showTeamSymbols"),
+            checked: ns.showTeamSymbols,
+            onClick: ss => {
+              Is.e.setClientEscMenuOptions({
+                showTeamSymbols: ss
               })
             },
-            circleInfoText: eN("settingsMenu:showTeamSymbolsInfo")
+            circleInfoText: Gs("settingsMenu:showTeamSymbolsInfo")
           })]
         })
       })),
-      Ze = (0, tN.memo)((function() {
+      DG = (0, us.memo)((function() {
         const {
-          t: NN
-        } = (0, HN.D)(), {
-          soundVolume: nN,
-          musicVolume: eN,
-          clientEscMenuOptions: tN
-        } = (0, sN.s)(["soundVolume", "musicVolume", "clientEscMenuOptions"]);
-        return (0, dN.jsxs)("div", {
+          t: ss
+        } = (0, bs.B)(), {
+          soundVolume: ws,
+          musicVolume: Gs,
+          clientEscMenuOptions: us
+        } = (0, Is.t)(["soundVolume", "musicVolume", "clientEscMenuOptions"]);
+        return (0, Ps.jsxs)("div", {
           className: "SettingsMenuRightInner",
-          children: [(0, dN.jsx)(GN.i, {
-            name: NN("settingsMenu:musicVolume"),
+          children: [(0, Ps.jsx)(Os.k, {
+            name: ss("settingsMenu:musicVolume"),
             min: 0,
             max: 1,
             step: .01,
-            initValue: eN,
-            onChange: NN => {
-              sN.d.set({
-                musicVolume: Math.round(100 * NN) / 100
+            initValue: Gs,
+            onChange: ss => {
+              Is.e.set({
+                musicVolume: Math.round(100 * ss) / 100
               })
             },
-            format: NN => NN.toFixed(2)
-          }), (0, dN.jsx)(GN.i, {
-            name: NN("settingsMenu:soundEffectsVolume"),
+            format: ss => ss.toFixed(2)
+          }), (0, Ps.jsx)(Os.k, {
+            name: ss("settingsMenu:soundEffectsVolume"),
             min: 0,
             max: 1,
             step: .01,
-            initValue: nN,
-            onChange: NN => {
-              sN.d.set({
-                soundVolume: Math.round(100 * NN) / 100
+            initValue: ws,
+            onChange: ss => {
+              Is.e.set({
+                soundVolume: Math.round(100 * ss) / 100
               })
             },
-            format: NN => NN.toFixed(2)
-          }), (0, dN.jsx)(GN.e, {
-            label: NN("settingsMenu:showSoundDirections"),
-            checked: tN.showSoundDirections,
-            onClick: NN => {
-              sN.d.setClientEscMenuOptions({
-                showSoundDirections: NN
+            format: ss => ss.toFixed(2)
+          }), (0, Ps.jsx)(Os.d, {
+            label: ss("settingsMenu:showSoundDirections"),
+            checked: us.showSoundDirections,
+            onClick: ss => {
+              Is.e.setClientEscMenuOptions({
+                showSoundDirections: ss
               })
             },
-            circleInfoText: NN("settingsMenu:showSoundDirectionsInfo")
+            circleInfoText: ss("settingsMenu:showSoundDirectionsInfo")
           })]
         })
       }));
-    var be = eN(1177),
-      Ge = eN(1791),
-      se = eN(2948),
-      ce = eN(2938),
-      oe = eN(2757);
-    const ye = {
+    var yG = Gs(1114),
+      FG = Gs(1730),
+      zG = Gs(2803),
+      OG = Gs(2791),
+      IG = Gs(2643);
+    const eG = {
       app: "notificationSettings:pushTargetsApp",
       browser: "notificationSettings:pushTargetsBrowser",
       msnPlay: "notificationSettings:pushTargetsMsnPlay"
     };
 
-    function Ce() {
+    function BG() {
       const {
-        t: NN
-      } = (0, HN.D)(), nN = (0, oe.e)(), {
-        mobilePushNotificationsCanAsk: eN
-      } = (0, sN.s)(["mobilePushNotificationsCanAsk"]), [ON, VN] = (0, tN.useState)(null), [uN, KN] = (0, tN.useState)(!1), [FN, rN] = (0, tN.useState)(null), [LN, BN] = (0, tN.useState)(!1), jN = (0, tN.useCallback)((() => {
-        (0, se.e)().then((NN => {
-          nN.current && (VN(NN), KN(!1))
-        })).catch((NN => {
-          console.error("Failed to load push notification targets:", NN), nN.current && KN(!0)
+        t: ss
+      } = (0, bs.B)(), ws = (0, IG.e)(), {
+        mobilePushNotificationsCanAsk: Gs
+      } = (0, Is.t)(["mobilePushNotificationsCanAsk"]), [ns, cs] = (0, us.useState)(null), [Es, Ks] = (0, us.useState)(!1), [os, Us] = (0, us.useState)(null), [xs, qs] = (0, us.useState)(!1), ks = (0, us.useCallback)((() => {
+        (0, zG.c)().then((ss => {
+          ws.current && (cs(ss), Ks(!1))
+        })).catch((ss => {
+          console.error("Failed to load push notification targets:", ss), ws.current && Ks(!0)
         }))
-      }), [nN]), TN = (0, tN.useCallback)((() => {
-        (0, ce.e)().then((NN => {
-          nN.current && rN((() => NN))
+      }), [ws]), Qs = (0, us.useCallback)((() => {
+        (0, OG.e)().then((ss => {
+          ws.current && Us((() => ss))
         }))
-      }), [nN]);
-      (0, tN.useEffect)((() => {
-        jN()
-      }), [jN]), (0, tN.useEffect)((() => {
-        TN()
-      }), [TN, eN]), (0, Ge.e)(se.i, jN);
-      const hN = null === ON ? [] : Object.keys(ye).filter((NN => ON[NN] > 0));
-      return (0, dN.jsxs)("div", {
+      }), [ws]);
+      (0, us.useEffect)((() => {
+        ks()
+      }), [ks]), (0, us.useEffect)((() => {
+        Qs()
+      }), [Qs, Gs]), (0, FG.i)(zG.h, ks);
+      const Ms = null === ns ? [] : Object.keys(eG).filter((ss => ns[ss] > 0));
+      return (0, Ps.jsxs)("div", {
         className: "SettingBox PushNotificationSettings",
-        children: [(0, dN.jsx)("div", {
+        children: [(0, Ps.jsx)("div", {
           className: "SliderText",
-          children: NN("notificationSettings:pushNotifications")
-        }), null === ON && uN && (0, dN.jsx)("div", {
+          children: ss("notificationSettings:pushNotifications")
+        }), null === ns && Es && (0, Ps.jsx)("div", {
           className: "PushNotificationSettingsText",
-          children: NN("notificationSettings:pushTargetsLoadFailed")
-        }), null !== ON && 0 === hN.length && (0, dN.jsx)("div", {
+          children: ss("notificationSettings:pushTargetsLoadFailed")
+        }), null !== ns && 0 === Ms.length && (0, Ps.jsx)("div", {
           className: "PushNotificationSettingsText",
-          children: NN("notificationSettings:pushTargetsNone")
-        }), hN.length > 0 && (0, dN.jsx)("ul", {
+          children: ss("notificationSettings:pushTargetsNone")
+        }), Ms.length > 0 && (0, Ps.jsx)("ul", {
           className: "PushNotificationSettingsTargets",
-          children: hN.map((nN => {
-            var eN;
-            return (0, dN.jsx)("li", {
-              children: NN(ye[nN], {
-                count: null !== (eN = null === ON || void 0 === ON ? void 0 : ON[nN]) && void 0 !== eN ? eN : 0
+          children: Ms.map((ws => {
+            var Gs;
+            return (0, Ps.jsx)("li", {
+              children: ss(eG[ws], {
+                count: null !== (Gs = null === ns || void 0 === ns ? void 0 : ns[ws]) && void 0 !== Gs ? Gs : 0
               })
-            }, nN)
+            }, ws)
           }))
-        }), null !== FN && (0, dN.jsx)(fN.f, {
+        }), null !== os && (0, Ps.jsx)(Zs.h, {
           className: "PushNotificationSettingsButton",
-          loading: LN,
+          loading: xs,
           onClick: () => {
-            BN(!0), FN().catch((NN => {
-              console.error("Failed to turn on push notifications:", NN)
+            qs(!0), os().catch((ss => {
+              console.error("Failed to turn on push notifications:", ss)
             })).finally((() => {
-              nN.current && (BN(!1), TN())
+              ws.current && (qs(!1), Qs())
             }))
           },
-          children: NN("notificationSettings:pushTurnOn")
+          children: ss("notificationSettings:pushTurnOn")
         })]
       })
     }
-    var Me = eN(4247),
-      De = eN(2927),
-      pe = eN(2017),
-      ve = eN(40);
-    async function Ie() {
-      return "dailyDropReminderAsked_" + (await MN.userContextManager.getCurrentUserContext()).whamm
+    var HG = Gs(4148),
+      TG = Gs(2779),
+      hG = Gs(1945),
+      SG = Gs(41);
+    async function tG() {
+      return "dailyDropReminderAsked_" + (await hs.userContextManager.getCurrentUserContext()).whamm
     }
 
-    function Se(NN) {
-      return async function(NN) {
-        if (NN.remindersOn || (0, sN.h)(sN.d.get("gameState"))) return null;
-        const nN = await Ie();
-        if (null !== ve.h.getItem(nN)) return null;
-        const [eN, tN] = await Promise.all([(0, ce.e)().catch((NN => (console.error("Couldn't tell whether this device can take push notifications:", NN), null))), ke()]);
-        if (null === eN && !tN) return null;
-        if (null !== eN && ((0, De.e)() || (0, ce.f)())) return null;
+    function RG(ss) {
+      return async function(ss) {
+        if (ss.remindersOn || (0, Is.i)(Is.e.get("gameState"))) return null;
+        const ws = await tG();
+        if (null !== SG.f.getItem(ws)) return null;
+        const [Gs, us] = await Promise.all([(0, OG.e)().catch((ss => (console.error("Couldn't tell whether this device can take push notifications:", ss), null))), WG()]);
+        if (null === Gs && !us) return null;
+        if (null !== Gs && ((0, TG.e)() || (0, OG.i)())) return null;
         return {
-          askedKey: nN,
-          requester: eN
+          askedKey: ws,
+          requester: Gs
         }
-      }(NN).catch((NN => (console.error("Failed to tell whether to ask about Lucky Skin Block reminders:", NN), null)))
+      }(ss).catch((ss => (console.error("Failed to tell whether to ask about Lucky Skin Block reminders:", ss), null)))
     }
 
-    function ke() {
-      return (0, se.e)().then((NN => NN.app + NN.browser + NN.msnPlay > 0), (NN => (console.error("Couldn't tell where push notifications reach this account:", NN), !0)))
+    function WG() {
+      return (0, zG.c)().then((ss => ss.app + ss.browser + ss.msnPlay > 0), (ss => (console.error("Couldn't tell where push notifications reach this account:", ss), !0)))
     }
-    async function Ue(NN) {
-      const nN = (0, Me.z)({
+    async function VG(ss) {
+      const ws = (0, HG.z)({
           remindersOn: !0
         }),
-        eN = null === NN ? Promise.resolve() : NN(),
-        [tN, ON] = await Promise.allSettled([nN, eN]);
-      "rejected" === tN.status && console.error("Failed to turn on Lucky Skin Block reminders:", tN.reason), "rejected" === ON.status && console.error("Failed to ask for push notifications for Lucky Skin Block reminders:", ON.reason), "rejected" !== tN.status && "rejected" !== ON.status || pe.i.showMessage({
+        Gs = null === ss ? Promise.resolve() : ss(),
+        [us, ns] = await Promise.allSettled([ws, Gs]);
+      "rejected" === us.status && console.error("Failed to turn on Lucky Skin Block reminders:", us.reason), "rejected" === ns.status && console.error("Failed to ask for push notifications for Lucky Skin Block reminders:", ns.reason), "rejected" !== us.status && "rejected" !== ns.status || hG.g.showMessage({
         translationKey: "dailyDrop:remindFailed"
       })
     }
-    const Qe = {
+    const LG = {
         toastAndTray: {
           label: "notificationSettings:friendRequestsAll",
           info: "notificationSettings:friendRequestsAllInfo"
@@ -1734,7 +1734,7 @@ export const modules = {
           info: "notificationSettings:friendRequestsOffInfo"
         }
       },
-      le = {
+      pG = {
         remindersOn: {
           label: "dailyDrop:settingReminders",
           reportAs: "reminders"
@@ -1745,552 +1745,552 @@ export const modules = {
         }
       };
 
-    function xe(NN) {
+    function vG(ss) {
       let {
-        setting: nN,
-        value: eN
-      } = NN;
+        setting: ws,
+        value: Gs
+      } = ss;
       const {
-        t: ON
-      } = (0, HN.D)(), VN = (0, oe.e)(), [KN, FN] = (0, tN.useState)(null), [fN, rN] = (0, tN.useState)(!1), [LN, BN] = (0, tN.useState)(null);
-      return (0, tN.useEffect)((() => {
-        "remindersOn" === nN && (0, ce.e)().then((NN => {
-          VN.current && BN((() => NN))
-        }), (NN => {
-          console.error("Couldn't tell whether this device can take push notifications:", NN)
+        t: ns
+      } = (0, bs.B)(), cs = (0, IG.e)(), [Ks, os] = (0, us.useState)(null), [Zs, Us] = (0, us.useState)(!1), [xs, qs] = (0, us.useState)(null);
+      return (0, us.useEffect)((() => {
+        "remindersOn" === ws && (0, OG.e)().then((ss => {
+          cs.current && qs((() => ss))
+        }), (ss => {
+          console.error("Couldn't tell whether this device can take push notifications:", ss)
         }))
-      }), [nN, VN]), (0, dN.jsx)(GN.e, {
-        className: uN()({
-          DailyDropSettingFailed: fN
+      }), [ws, cs]), (0, Ps.jsx)(Os.d, {
+        className: Es()({
+          DailyDropSettingFailed: Zs
         }),
-        label: ON(le[nN].label),
-        checked: null !== KN && void 0 !== KN ? KN : eN,
-        note: fN ? ON("dailyDrop:settingFailed") : void 0,
-        onClick: NN => {
-          null === KN && (FN(NN), rN(!1), NN && null !== LN && LN().catch((NN => {
-            console.error("Failed to ask for push notifications for Lucky Skin Block reminders:", NN)
-          })), (0, Me.w)("daily_drop.setting", `${le[nN].reportAs}_${NN?"on":"off"}`), "remindersOn" === nN && Ie().then((NN => {
-            ve.h.setItem(NN, !0)
-          }), (NN => {
-            console.error("Failed to keep the Lucky Skin Block reminders choice:", NN)
-          })), (0, Me.z)("hidden" === nN ? {
-            hidden: NN
+        label: ns(pG[ws].label),
+        checked: null !== Ks && void 0 !== Ks ? Ks : Gs,
+        note: Zs ? ns("dailyDrop:settingFailed") : void 0,
+        onClick: ss => {
+          null === Ks && (os(ss), Us(!1), ss && null !== xs && xs().catch((ss => {
+            console.error("Failed to ask for push notifications for Lucky Skin Block reminders:", ss)
+          })), (0, HG.v)("daily_drop.setting", `${pG[ws].reportAs}_${ss?"on":"off"}`), "remindersOn" === ws && tG().then((ss => {
+            SG.f.setItem(ss, !0)
+          }), (ss => {
+            console.error("Failed to keep the Lucky Skin Block reminders choice:", ss)
+          })), (0, HG.z)("hidden" === ws ? {
+            hidden: ss
           } : {
-            remindersOn: NN
-          }).catch((NN => {
-            console.error(`Failed to save the Lucky Skin Block's ${nN} setting:`, NN), VN.current && rN(!0)
+            remindersOn: ss
+          }).catch((ss => {
+            console.error(`Failed to save the Lucky Skin Block's ${ws} setting:`, ss), cs.current && Us(!0)
           })).finally((() => {
-            VN.current && FN(null)
+            cs.current && os(null)
           })))
         }
       })
     }
-    const ae = (0, tN.memo)((function() {
+    const YG = (0, us.memo)((function() {
       const {
-        t: NN
-      } = (0, HN.D)(), {
-        clientEscMenuOptions: nN
-      } = (0, sN.s)(["clientEscMenuOptions"]), {
-        userContext: eN
-      } = (0, RN.b)(), tN = eN.dailyDrop;
-      return (0, dN.jsxs)("div", {
+        t: ss
+      } = (0, bs.B)(), {
+        clientEscMenuOptions: ws
+      } = (0, Is.t)(["clientEscMenuOptions"]), {
+        userContext: Gs
+      } = (0, ls.d)(), us = Gs.dailyDrop;
+      return (0, Ps.jsxs)("div", {
         className: "SettingsMenuRightInner",
-        children: [gN.featureFlags.useSocialFeatures && (0, dN.jsx)(GN.h, {
-          label: NN("notificationSettings:friendRequests"),
-          options: be.b.map((nN => ({
-            value: nN,
-            label: NN(Qe[nN].label)
+        children: [gs.featureFlags.useSocialFeatures && (0, Ps.jsx)(Os.h, {
+          label: ss("notificationSettings:friendRequests"),
+          options: yG.c.map((ws => ({
+            value: ws,
+            label: ss(LG[ws].label)
           }))),
-          value: nN.friendRequestNotifications,
-          onChange: NN => {
-            sN.d.setClientEscMenuOptions({
-              friendRequestNotifications: NN
+          value: ws.friendRequestNotifications,
+          onChange: ss => {
+            Is.e.setClientEscMenuOptions({
+              friendRequestNotifications: ss
             })
           },
-          circleInfoText: (0, dN.jsx)("div", {
+          circleInfoText: (0, Ps.jsx)("div", {
             className: "NotificationSettingLevelsInfo",
-            children: be.b.map((nN => (0, dN.jsxs)("div", {
-              children: [(0, dN.jsx)("b", {
-                children: NN(Qe[nN].label)
-              }), ": ", NN(Qe[nN].info)]
-            }, nN)))
+            children: yG.c.map((ws => (0, Ps.jsxs)("div", {
+              children: [(0, Ps.jsx)("b", {
+                children: ss(LG[ws].label)
+              }), ": ", ss(LG[ws].info)]
+            }, ws)))
           })
-        }), null !== tN && (0, dN.jsxs)(dN.Fragment, {
-          children: [(0, dN.jsx)(xe, {
+        }), null !== us && (0, Ps.jsxs)(Ps.Fragment, {
+          children: [(0, Ps.jsx)(vG, {
             setting: "remindersOn",
-            value: tN.remindersOn
-          }), (0, dN.jsx)(xe, {
+            value: us.remindersOn
+          }), (0, Ps.jsx)(vG, {
             setting: "hidden",
-            value: tN.hidden
+            value: us.hidden
           })]
-        }), (0, dN.jsx)(Ce, {})]
+        }), (0, Ps.jsx)(BG, {})]
       })
     }));
-    var Pe = eN(6462),
-      Ee = eN(888),
-      me = eN(1010),
-      We = eN(1143),
-      ze = eN(5300),
-      qe = eN(5295),
-      Ae = eN(37321),
-      Nt = eN(742),
-      nt = eN(27),
-      et = eN(1224),
-      tt = eN(1241),
-      Ot = eN(1229);
+    var aG = Gs(6310),
+      fG = Gs(838),
+      NG = Gs(950),
+      XG = Gs(1083),
+      AG = Gs(5180),
+      dG = Gs(5177),
+      iG = Gs(37202),
+      su = Gs(701),
+      wu = Gs(25),
+      Gu = Gs(1155),
+      uu = Gs(1181),
+      nu = Gs(1164);
 
-    function Vt() {
+    function cu() {
       const {
-        t: NN
-      } = (0, HN.D)(), {
-        clientEscMenuOptions: nN
-      } = (0, sN.s)(["clientEscMenuOptions"]), eN = (0, Ot.n)(et.y), ON = (0, tN.useRef)({
+        t: ss
+      } = (0, bs.B)(), {
+        clientEscMenuOptions: ws
+      } = (0, Is.t)(["clientEscMenuOptions"]), Gs = (0, nu.p)(Gu.z), ns = (0, us.useRef)({
         landscape: !1,
         portrait: !1
       });
-      ON.current.landscape ||= (0, tt.b)(), ON.current.portrait ||= (0, tt.c)();
-      const VN = function(NN, nN, eN) {
-        return NN ? nN ? ["portrait", "landscape"] : ["portrait"] : eN ? ["landscape", "portrait"] : ["landscape"]
-      }(eN, ON.current.landscape, ON.current.portrait);
-      return (0, dN.jsx)(dN.Fragment, {
-        children: VN.map((eN => {
-          const tN = function(NN) {
-              return "portrait" === NN ? "cameraFOVPortrait" : "cameraFOV"
-            }(eN),
-            ON = "portrait" === eN || VN.length > 1,
-            uN = NN("portrait" === eN ? "fovSettings:portrait" : "fovSettings:landscape");
-          return (0, dN.jsx)(GN.i, {
-            name: ON ? `${NN("settingsMenu:fieldOfView")} (${uN})` : NN("settingsMenu:fieldOfView"),
-            min: et.i,
-            max: et.f,
+      ns.current.landscape ||= (0, uu.c)(), ns.current.portrait ||= (0, uu.e)();
+      const cs = function(ss, ws, Gs) {
+        return ss ? ws ? ["portrait", "landscape"] : ["portrait"] : Gs ? ["landscape", "portrait"] : ["landscape"]
+      }(Gs, ns.current.landscape, ns.current.portrait);
+      return (0, Ps.jsx)(Ps.Fragment, {
+        children: cs.map((Gs => {
+          const us = function(ss) {
+              return "portrait" === ss ? "cameraFOVPortrait" : "cameraFOV"
+            }(Gs),
+            ns = "portrait" === Gs || cs.length > 1,
+            Es = ss("portrait" === Gs ? "fovSettings:portrait" : "fovSettings:landscape");
+          return (0, Ps.jsx)(Os.k, {
+            name: ns ? `${ss("settingsMenu:fieldOfView")} (${Es})` : ss("settingsMenu:fieldOfView"),
+            min: Gu.j,
+            max: Gu.i,
             step: 1,
-            initValue: nN[tN],
-            onChange: NN => {
-              sN.d.setClientEscMenuOptions("cameraFOVPortrait" === tN ? {
-                cameraFOVPortrait: NN
+            initValue: ws[us],
+            onChange: ss => {
+              Is.e.setClientEscMenuOptions("cameraFOVPortrait" === us ? {
+                cameraFOVPortrait: ss
               } : {
-                cameraFOV: NN
+                cameraFOV: ss
               })
             }
-          }, eN)
+          }, Gs)
         }))
       })
     }
-    var ut = eN(1060),
-      Kt = eN(2378),
-      Ht = eN(6378),
-      Ft = eN(6274);
-    const ft = new Map([
+    var Eu = Gs(987),
+      Ju = Gs(2269),
+      Ku = Gs(6211),
+      ju = Gs(6110);
+    const bu = new Map([
       ["chunkHorizAddDist", "horizontal"],
       ["chunkVertAddDist", "vertical"]
     ]);
 
-    function rt(NN) {
-      return ft.has(NN) ? JN.gameBridge.lookup("LJ", null) : null
+    function ou(ss) {
+      return bu.has(ss) ? rs.gameBridge.lookup("Jm", null) : null
     }
 
-    function dt(NN) {
-      if (!(0, Nt.G)(sN.d.get("clientEscMenuOptions")[NN])) return sN.d.get("clientEscMenuOptions")[NN];
-      const nN = rt(NN);
-      return null !== nN ? nN[ft.get(NN)] : ve.h.getItem(NN)
+    function Zu(ss) {
+      if (!(0, su.H)(Is.e.get("clientEscMenuOptions")[ss])) return Is.e.get("clientEscMenuOptions")[ss];
+      const ws = ou(ss);
+      return null !== ws ? ws[bu.get(ss)] : SG.f.getItem(ss)
     }
 
-    function Lt(NN, nN, eN) {
-      return null !== eN && NN >= nN && eN > NN
+    function Uu(ss, ws, Gs) {
+      return null !== Gs && ss >= ws && Gs > ss
     }
 
-    function Bt(NN) {
-      let nN, eN = null;
-      const tN = {
-        own(tN) {
-          const ON = function(NN, nN) {
-            if ((0, Nt.G)(ve.h.getItem(NN))) return null;
-            const eN = "vertical" === ft.get(NN) ? 1 : 0;
-            return (0, Kt.g)((0, Ht.e)()[eN], nN[eN], (0, Pe.f)(nN)[eN])
-          }(NN, tN);
-          return void 0 !== nN && ON === nN || (eN = ON), eN
+    function Pu(ss) {
+      let ws, Gs = null;
+      const us = {
+        own(us) {
+          const ns = function(ss, ws) {
+            if ((0, su.H)(SG.f.getItem(ss))) return null;
+            const Gs = "vertical" === bu.get(ss) ? 1 : 0;
+            return (0, Ju.e)((0, Ku.e)()[Gs], ws[Gs], (0, aG.g)(ws)[Gs])
+          }(ss, us);
+          return void 0 !== ws && ns === ws || (Gs = ns), Gs
         },
-        toSave(NN, eN, ON) {
-          const VN = tN.own(ON);
-          return nN = Lt(NN, eN, VN) ? VN : NN, nN
+        toSave(ss, Gs, ns) {
+          const cs = us.own(ns);
+          return ws = Uu(ss, Gs, cs) ? cs : ss, ws
         }
       };
-      return tN
+      return us
     }
 
-    function jt(NN, nN, eN) {
-      return tN => {
-        const ON = nN.own(eN);
-        return Lt(tN, NN, ON) ? `\u2066${`${ON}\xa0\u2192\xa0${tN}`}\u2069` : String(tN)
+    function xu(ss, ws, Gs) {
+      return us => {
+        const ns = ws.own(Gs);
+        return Uu(us, ss, ns) ? `\u2066${`${ns}\xa0\u2192\xa0${us}`}\u2069` : String(us)
       }
     }
 
-    function Tt(NN, nN) {
-      let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : nN;
-      if ("useTouchControls" === NN) return void(0, Ft.e)(nN);
-      NN in sN.d.get("clientEscMenuOptions") && sN.d.setClientEscMenuOptions({
-        [NN]: nN
+    function qu(ss, ws) {
+      let Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : ws;
+      if ("useTouchControls" === ss) return void(0, ju.d)(ws);
+      ss in Is.e.get("clientEscMenuOptions") && Is.e.setClientEscMenuOptions({
+        [ss]: ws
       });
-      const tN = rt(NN);
-      null !== tN && JN.gameBridge.send("setChunkAddDistance", {
-        ...tN,
-        [ft.get(NN)]: nN
-      }), ve.h.setItem(NN, eN)
+      const us = ou(ss);
+      null !== us && rs.gameBridge.send("setChunkAddDistance", {
+        ...us,
+        [bu.get(ss)]: ws
+      }), SG.f.setItem(ss, Gs)
     }
-    var ht = eN(6382),
-      Rt = eN(37328);
+    var ku = Gs(6220),
+      Qu = Gs(37211);
 
-    function Xt() {
-      var NN;
+    function Mu() {
+      var ss;
       const {
-        t: nN
-      } = (0, HN.D)(), {
-        clientEscMenuOptions: eN
-      } = (0, sN.s)(["clientEscMenuOptions"]), [ON, VN] = (0, tN.useState)(!1), [uN, KN] = (0, tN.useState)(!1), FN = () => {
-        VN((0, Rt.v)()), KN((0, ht.i)("pixelScale"))
+        t: ws
+      } = (0, bs.B)(), {
+        clientEscMenuOptions: Gs
+      } = (0, Is.t)(["clientEscMenuOptions"]), [ns, cs] = (0, us.useState)(!1), [Es, Ks] = (0, us.useState)(!1), os = () => {
+        cs((0, Qu.z)()), Ks((0, ku.h)("pixelScale"))
       };
-      let fN;
-      if ((0, tN.useEffect)((() => (FN(), (0, Rt.E)(FN))), []), (0, Ge.e)("appManagerUpdated|clientEscMenuOptions", FN), ut.F) {
-        fN = eN.pixelSmoothing && (uN || ON) ? (0, dN.jsx)(Yt, {
-          on: !uN
+      let Zs;
+      if ((0, us.useEffect)((() => (os(), (0, Qu.I)(os))), []), (0, FG.i)("appManagerUpdated|clientEscMenuOptions", os), Eu.B) {
+        Zs = Gs.pixelSmoothing && (Es || ns) ? (0, Ps.jsx)(lu, {
+          on: !Es
         }) : null
       }
-      return (0, dN.jsx)(GN.i, {
-        name: nN("settingsMenu:pixelScale"),
+      return (0, Ps.jsx)(Os.k, {
+        name: ws("settingsMenu:pixelScale"),
         min: 1,
         max: 8,
         step: 1,
-        initValue: null !== (NN = eN.pixelScale) && void 0 !== NN ? NN : 1,
-        onChange: NN => {
-          const nN = NN !== sN.d.get("clientEscMenuOptions").pixelScale || (0, Rt.t)();
-          nN && (0, ht.j)("pixelScale"), sN.d.setClientEscMenuOptions({
-            pixelScale: NN
-          }), nN && (0, Rt.f)()
+        initValue: null !== (ss = Gs.pixelScale) && void 0 !== ss ? ss : 1,
+        onChange: ss => {
+          const ws = ss !== Is.e.get("clientEscMenuOptions").pixelScale || (0, Qu.x)();
+          ws && (0, ku.l)("pixelScale"), Is.e.setClientEscMenuOptions({
+            pixelScale: ss
+          }), ws && (0, Qu.h)()
         },
-        circleInfoText: nN("settingsMenu:pixelScaleInfo"),
-        note: ON ? nN("settingsMenu:pixelScaleLowered") : void 0,
-        format: NN => `${NN}x`,
-        labelAction: fN
+        circleInfoText: ws("settingsMenu:pixelScaleInfo"),
+        note: ns ? ws("settingsMenu:pixelScaleLowered") : void 0,
+        format: ss => `${ss}x`,
+        labelAction: Zs
       })
     }
 
-    function Yt(NN) {
+    function lu(ss) {
       let {
-        on: nN
-      } = NN;
+        on: ws
+      } = ss;
       const {
-        t: eN
-      } = (0, HN.D)();
-      return (0, dN.jsx)(fN.bb, {
-        ariaLabel: eN("settingsMenu:pixelScaleAutoLabel"),
-        active: nN,
-        pressed: nN,
+        t: Gs
+      } = (0, bs.B)();
+      return (0, Ps.jsx)(Zs.cb, {
+        ariaLabel: Gs("settingsMenu:pixelScaleAutoLabel"),
+        active: ws,
+        pressed: ws,
         onClick: () => {
-          nN ? (0, ht.j)("pixelScale") : ((0, ht.e)("pixelScale"), sN.d.setClientEscMenuOptions({
-            pixelScale: (0, gN.getDeviceDefaultPixelScale)()
-          })), (0, Rt.f)()
+          ws ? (0, ku.l)("pixelScale") : ((0, ku.d)("pixelScale"), Is.e.setClientEscMenuOptions({
+            pixelScale: (0, gs.getDeviceDefaultPixelScale)()
+          })), (0, Qu.h)()
         },
-        children: eN("settingsMenu:pixelScaleAuto")
+        children: Gs("settingsMenu:pixelScaleAuto")
       })
     }
-    var gt = eN(37337),
-      Jt = eN(6454),
-      it = eN(37339);
+    var Cu = Gs(37233),
+      mu = Gs(6304),
+      gu = Gs(37236);
 
-    function wt(NN) {
+    function ru(ss) {
       let {
-        hitFreeze: nN,
-        hitFreezeFull: eN
-      } = NN;
-      return nN ? eN ? "full" : "light" : "off"
+        hitFreeze: ws,
+        hitFreezeFull: Gs
+      } = ss;
+      return ws ? Gs ? "full" : "light" : "off"
     }
 
-    function Zt(NN) {
-      var nN, ON, VN;
+    function Du(ss) {
+      var ws, ns, cs;
       let {
-        minChunkAddDist: KN,
-        getValue: FN,
-        onChange: fN,
-        setApplySettingsCallback: rN
-      } = NN;
+        minChunkAddDist: Ks,
+        getValue: os,
+        onChange: Zs,
+        setApplySettingsCallback: Us
+      } = ss;
       const {
-        t: LN
-      } = (0, HN.D)(), {
-        clientEscMenuOptions: BN
-      } = (0, sN.s)(["clientEscMenuOptions", "showDistantNametags"]), jN = (0, tN.useRef)(FN("showFog")), TN = (0, tN.useRef)(BN.antiAliasing), hN = (0, tN.useRef)(BN.useWebGpu), [RN, YN] = (0, tN.useState)(null), [JN, iN] = (0, tN.useState)(!1), [wN, ZN] = (0, tN.useState)(!1), [bN, oN] = (0, tN.useState)(!1), [yN, CN] = (0, tN.useState)((() => (0, qe.h)(gN.featureFlags.settings.canUseShaderPacks))), [MN] = (0, tN.useState)((() => sN.d.isWebGpuDefaultOff())), [DN] = (0, tN.useState)(me.k), [pN] = (0, tN.useState)(We.f), [vN] = (0, tN.useState)((() => {
-        const NN = ve.h.getItem(ne.nc);
-        return "boolean" === typeof NN ? NN : null
-      })), IN = !0 === vN, [SN] = (0, tN.useState)((() => sN.d.isWebGpuOnStored()));
-      (0, tN.useEffect)((() => {
-        let NN = !1;
-        return (0, gN.hasUsableWebGpuAdapter)().then((async nN => {
-          const eN = IN || SN,
-            tN = !nN && ut.F && await (0, it.g)(eN),
-            ON = function(NN, nN, eN) {
-              return NN ? {
+        t: xs
+      } = (0, bs.B)(), {
+        clientEscMenuOptions: qs
+      } = (0, Is.t)(["clientEscMenuOptions", "showDistantNametags"]), ks = (0, us.useRef)(os("showFog")), Qs = (0, us.useRef)(qs.antiAliasing), Ms = (0, us.useRef)(qs.useWebGpu), [ls, ms] = (0, us.useState)(null), [rs, Ds] = (0, us.useState)(!1), [ys, Fs] = (0, us.useState)(!1), [zs, Bs] = (0, us.useState)(!1), [Hs, Ts] = (0, us.useState)((() => (0, dG.e)(gs.featureFlags.settings.canUseShaderPacks))), [hs] = (0, us.useState)((() => Is.e.isWebGpuDefaultOff())), [Ss] = (0, us.useState)(NG.j), [ts] = (0, us.useState)(XG.f), [Rs] = (0, us.useState)((() => {
+        const ss = SG.f.getItem(wG.kc);
+        return "boolean" === typeof ss ? ss : null
+      })), Ws = !0 === Rs, [Vs] = (0, us.useState)((() => Is.e.isWebGpuOnStored()));
+      (0, us.useEffect)((() => {
+        let ss = !1;
+        return (0, gs.hasUsableWebGpuAdapter)().then((async ws => {
+          const Gs = Ws || Vs,
+            us = !ws && Eu.B && await (0, gu.h)(Gs),
+            ns = function(ss, ws, Gs) {
+              return ss ? {
                 usable: !0,
                 compatibilityOnly: !1,
                 onceTicked: !1
-              } : nN ? {
+              } : ws ? {
                 usable: !0,
                 compatibilityOnly: !0,
                 onceTicked: !1
               } : {
-                usable: eN,
-                compatibilityOnly: eN,
-                onceTicked: eN
+                usable: Gs,
+                compatibilityOnly: Gs,
+                onceTicked: Gs
               }
-            }(nN, tN, !nN && !tN && !eN && ut.F && await (0, it.g)(!0));
-          NN || (YN(ON.usable), iN(ON.compatibilityOnly), ZN(ON.onceTicked))
-        })), (0, qe.k)(gN.featureFlags.settings.canUseShaderPacks) && (0, ze.e)().then((async nN => {
-          const tN = null !== nN && await async function(NN) {
+            }(ws, us, !ws && !us && !Gs && Eu.B && await (0, gu.h)(!0));
+          ss || (ms(ns.usable), Ds(ns.compatibilityOnly), Fs(ns.onceTicked))
+        })), (0, dG.i)(gs.featureFlags.settings.canUseShaderPacks) && (0, AG.c)().then((async ws => {
+          const us = null !== ws && await async function(ss) {
             const [{
-              isShaderPackActive: nN
+              isShaderPackActive: ws
             }, {
-              loadPageShaderPackCompiler: tN
-            }] = await Promise.all([eN.e(167).then((() => eN(9140))), Promise.all([eN.e(101), eN.e(163)]).then((() => eN(9100)))]);
-            return nN(NN, await tN())
-          }(nN);
-          NN || CN(tN)
+              loadPageShaderPackCompiler: us
+            }] = await Promise.all([Gs.e(167).then((() => Gs(8924))), Promise.all([Gs.e(101), Gs.e(163)]).then((() => Gs(8875)))]);
+            return ws(ss, await us())
+          }(ws);
+          ss || Ts(us)
         })), () => {
-          NN = !0
+          ss = !0
         }
-      }), [IN, SN]);
-      const kN = (!(yN && !IN) || !JN) && RN,
-        UN = wN ? bN : BN.useWebGpu,
-        QN = !wN && hN.current,
-        lN = function(NN, nN, eN, tN, ON, VN) {
-          return VN ? {
+      }), [Ws, Vs]);
+      const Ls = (!(Hs && !Ws) || !rs) && ls,
+        ps = ys ? zs : qs.useWebGpu,
+        vs = !ys && Ms.current,
+        Ys = function(ss, ws, Gs, us, ns, cs) {
+          return cs ? {
             translationKey: "ios27WebGpuPause:graphicsLabel",
             checked: !1,
             disabled: !0
-          } : (0, Ae.b)(eN, tN) && !0 === nN ? {
+          } : (0, iG.d)(Gs, us) && !0 === ws ? {
             translationKey: "settingsMenu:newWebGpuForcedOnByShaderPack",
             checked: !0,
             disabled: !0
           } : {
-            translationKey: !1 !== nN ? "settingsMenu:newWebGpu" : ON ? "settingsMenu:newWebGpuDisabledUntilRestart" : "settingsMenu:newWebGpuUnsupported",
-            checked: NN && !1 !== nN,
-            disabled: !0 !== nN
+            translationKey: !1 !== ws ? "settingsMenu:newWebGpu" : ns ? "settingsMenu:newWebGpuDisabledUntilRestart" : "settingsMenu:newWebGpuUnsupported",
+            checked: ss && !1 !== ws,
+            disabled: !0 !== ws
           }
-        }(UN, kN, yN, MN, DN, pN),
-        xN = (BN.useWebGpu || (0, Ae.b)(yN, MN)) && yN && !0 === kN,
-        aN = (0, XN.k)("lightingOverride"),
-        PN = !(0, Nt.G)(aN);
-      let EN = "settingsMenu:enableLighting";
-      PN && (EN = aN ? "settingsMenu:enableLightingForcedOn" : "settingsMenu:enableLightingForcedOff");
-      const mN = NN => {
-          var nN, eN, tN;
-          const ON = null !== (nN = NN.showFog) && void 0 !== nN ? nN : FN("showFog"),
-            VN = null !== (eN = NN.antiAliasing) && void 0 !== eN ? eN : BN.antiAliasing,
-            uN = null !== (tN = NN.useWebGpu) && void 0 !== tN ? tN : UN,
-            KN = !ut.F && ON !== jN.current || VN !== TN.current || uN !== QN;
-          rN(KN ? () => GN.m : null)
+        }(ps, Ls, Hs, hs, Ss, ts),
+        as = (qs.useWebGpu || (0, iG.d)(Hs, hs)) && Hs && !0 === Ls,
+        fs = (0, Cs.i)("lightingOverride"),
+        Ns = !(0, su.H)(fs);
+      let Xs = "settingsMenu:enableLighting";
+      Ns && (Xs = fs ? "settingsMenu:enableLightingForcedOn" : "settingsMenu:enableLightingForcedOff");
+      const As = ss => {
+          var ws, Gs, us;
+          const ns = null !== (ws = ss.showFog) && void 0 !== ws ? ws : os("showFog"),
+            cs = null !== (Gs = ss.antiAliasing) && void 0 !== Gs ? Gs : qs.antiAliasing,
+            Es = null !== (us = ss.useWebGpu) && void 0 !== us ? us : ps,
+            Ks = !Eu.B && ns !== ks.current || cs !== Qs.current || Es !== vs;
+          Us(Ks ? () => Os.n : null)
         },
-        WN = (0, XN.k)("fogChunkDistanceOverride"),
-        zN = (0, XN.k)("fogBlockDistanceOverride"),
-        qN = !(0, Nt.G)(WN) || !(0, Nt.G)(zN),
-        AN = qN ? "settingsMenu:showFogForcedOn" : "settingsMenu:showFog",
-        [Nn, nn] = (0, Pe.f)(KN),
-        [en, tn] = (0, Jt.m)(KN),
-        On = LN("settingsMenu:chunkLoadDistanceDeviceLimit"),
-        Vn = Math.min(null !== (nN = FN("chunkHorizAddDist")) && void 0 !== nN ? nN : KN[0], en),
-        [un] = (0, tN.useState)((() => Bt("chunkHorizAddDist"))),
-        [Kn] = (0, tN.useState)((() => Bt("chunkVertAddDist"))),
-        Hn = !qN && function(NN, nN) {
-          return !0 === NN.showFog && NN.fogChunkDistance > nN
-        }(BN, Vn);
-      return (0, dN.jsxs)("div", {
+        ds = (0, Cs.i)("fogChunkDistanceOverride"),
+        is = (0, Cs.i)("fogBlockDistanceOverride"),
+        sw = !(0, su.H)(ds) || !(0, su.H)(is),
+        ww = sw ? "settingsMenu:showFogForcedOn" : "settingsMenu:showFog",
+        [Gw, uw] = (0, aG.g)(Ks),
+        [nw, Ew] = (0, mu.j)(Ks),
+        Jw = xs("settingsMenu:chunkLoadDistanceDeviceLimit"),
+        Kw = Math.min(null !== (ws = os("chunkHorizAddDist")) && void 0 !== ws ? ws : Ks[0], nw),
+        [jw] = (0, us.useState)((() => Pu("chunkHorizAddDist"))),
+        [bw] = (0, us.useState)((() => Pu("chunkVertAddDist"))),
+        ow = !sw && function(ss, ws) {
+          return !0 === ss.showFog && ss.fogChunkDistance > ws
+        }(qs, Kw);
+      return (0, Ps.jsxs)("div", {
         className: "SettingsMenuRightInner",
-        children: [(0, dN.jsx)(GN.i, {
-          name: LN("settingsMenu:horizontalChunkLoadDistance"),
-          min: KN[0],
-          max: Nn,
-          selectableMax: en,
-          cappedNote: On,
+        children: [(0, Ps.jsx)(Os.k, {
+          name: xs("settingsMenu:horizontalChunkLoadDistance"),
+          min: Ks[0],
+          max: Gw,
+          selectableMax: nw,
+          cappedNote: Jw,
           cappedNoteOnPush: !0,
-          formatLabel: jt(en, un, KN),
+          formatLabel: xu(nw, jw, Ks),
           step: 1,
-          initValue: Vn,
-          onChange: NN => {
-            !0 === FN("showFog") && NN < FN("fogChunkDistance") && fN("fogChunkDistance", NN), fN("chunkHorizAddDist", NN, un.toSave(NN, en, KN)), nt.k.dr("updatedChunkLoadDist")
+          initValue: Kw,
+          onChange: ss => {
+            !0 === os("showFog") && ss < os("fogChunkDistance") && Zs("fogChunkDistance", ss), Zs("chunkHorizAddDist", ss, jw.toSave(ss, nw, Ks)), wu.j.bo("updatedChunkLoadDist")
           },
-          circleInfoText: LN("settingsMenu:chunkLoadDistanceInfo")
-        }), (0, dN.jsx)(GN.i, {
-          name: LN("settingsMenu:verticalChunkLoadDistance"),
-          min: KN[1],
-          max: nn,
-          selectableMax: tn,
-          cappedNote: On,
+          circleInfoText: xs("settingsMenu:chunkLoadDistanceInfo")
+        }), (0, Ps.jsx)(Os.k, {
+          name: xs("settingsMenu:verticalChunkLoadDistance"),
+          min: Ks[1],
+          max: uw,
+          selectableMax: Ew,
+          cappedNote: Jw,
           cappedNoteOnPush: !0,
-          formatLabel: jt(tn, Kn, KN),
+          formatLabel: xu(Ew, bw, Ks),
           step: 1,
-          initValue: Math.min(null !== (ON = FN("chunkVertAddDist")) && void 0 !== ON ? ON : KN[1], tn),
-          onChange: NN => {
-            fN("chunkVertAddDist", NN, Kn.toSave(NN, tn, KN)), nt.k.dr("updatedChunkLoadDist")
+          initValue: Math.min(null !== (ns = os("chunkVertAddDist")) && void 0 !== ns ? ns : Ks[1], Ew),
+          onChange: ss => {
+            Zs("chunkVertAddDist", ss, bw.toSave(ss, Ew, Ks)), wu.j.bo("updatedChunkLoadDist")
           },
-          circleInfoText: LN("settingsMenu:chunkLoadDistanceInfo"),
+          circleInfoText: xs("settingsMenu:chunkLoadDistanceInfo"),
           className: "VerticalChunkLoadSlider"
-        }), (0, dN.jsx)(GN.e, {
-          label: LN("settingsMenu:chunkFadeIn"),
-          checked: BN.chunkFadeIn,
-          onClick: NN => {
-            sN.d.setClientEscMenuOptions({
-              chunkFadeIn: NN
+        }), (0, Ps.jsx)(Os.d, {
+          label: xs("settingsMenu:chunkFadeIn"),
+          checked: qs.chunkFadeIn,
+          onClick: ss => {
+            Is.e.setClientEscMenuOptions({
+              chunkFadeIn: ss
             })
           },
-          circleInfoText: LN("settingsMenu:chunkFadeInInfo")
-        }), cN.devTools.supports("chunkBorders") && (0, dN.jsx)(GN.e, {
-          label: LN("settingsMenu:showChunkBorders"),
-          checked: BN.showChunkBorders,
-          onClick: NN => {
-            sN.d.setClientEscMenuOptions({
-              showChunkBorders: NN
+          circleInfoText: xs("settingsMenu:chunkFadeInInfo")
+        }), es.devTools.supports("chunkBorders") && (0, Ps.jsx)(Os.d, {
+          label: xs("settingsMenu:showChunkBorders"),
+          checked: qs.showChunkBorders,
+          onClick: ss => {
+            Is.e.setClientEscMenuOptions({
+              showChunkBorders: ss
             })
           },
-          circleInfoText: LN("settingsMenu:showChunkBordersInfo")
-        }), (0, dN.jsx)(GN.e, {
-          label: LN(EN),
-          checked: BN.enableLighting,
-          onClick: NN => {
-            sN.d.setClientEscMenuOptions({
-              enableLighting: NN
+          circleInfoText: xs("settingsMenu:showChunkBordersInfo")
+        }), (0, Ps.jsx)(Os.d, {
+          label: xs(Xs),
+          checked: qs.enableLighting,
+          onClick: ss => {
+            Is.e.setClientEscMenuOptions({
+              enableLighting: ss
             })
           },
-          disabled: PN
-        }), (0, dN.jsxs)("div", {
+          disabled: Ns
+        }), (0, Ps.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [(0, dN.jsx)(GN.e, {
-            label: LN(AN),
-            checked: BN.showFog,
-            onClick: NN => {
-              mN({
-                showFog: NN
-              }), sN.d.setClientEscMenuOptions({
-                showFog: NN
+          children: [(0, Ps.jsx)(Os.d, {
+            label: xs(ww),
+            checked: qs.showFog,
+            onClick: ss => {
+              As({
+                showFog: ss
+              }), Is.e.setClientEscMenuOptions({
+                showFog: ss
               })
             },
-            disabled: qN,
-            className: uN()({
-              SettingBoxWarning: Hn
+            disabled: sw,
+            className: Es()({
+              SettingBoxWarning: ow
             })
-          }), (0, dN.jsx)(GN.i, {
-            name: LN("settingsMenu:fogChunkDistance"),
-            min: KN[0],
-            max: Ee.d.maxChunkHorizAddDistance,
+          }), (0, Ps.jsx)(Os.k, {
+            name: xs("settingsMenu:fogChunkDistance"),
+            min: Ks[0],
+            max: fG.i.maxChunkHorizAddDistance,
             step: 1,
-            initValue: null !== (VN = BN.fogChunkDistance) && void 0 !== VN ? VN : KN[0],
-            onChange: NN => {
-              sN.d.setClientEscMenuOptions({
-                fogChunkDistance: NN
-              }), nt.k.dr("fogChunkDistanceChanged", NN)
+            initValue: null !== (cs = qs.fogChunkDistance) && void 0 !== cs ? cs : Ks[0],
+            onChange: ss => {
+              Is.e.setClientEscMenuOptions({
+                fogChunkDistance: ss
+              }), wu.j.bo("fogChunkDistanceChanged", ss)
             },
-            circleInfoText: LN("settingsMenu:fogChunkDistanceInfo"),
-            disabled: qN || !1 === FN("showFog"),
-            className: uN()({
-              SettingBoxWarning: Hn
+            circleInfoText: xs("settingsMenu:fogChunkDistanceInfo"),
+            disabled: sw || !1 === os("showFog"),
+            className: Es()({
+              SettingBoxWarning: ow
             })
-          }), Hn && (0, dN.jsx)("div", {
+          }), ow && (0, Ps.jsx)("div", {
             className: "SettingBox SettingsBoxWarning",
-            children: LN("settingsMenu:fogChunkDistanceInfo")
+            children: xs("settingsMenu:fogChunkDistanceInfo")
           })]
-        }), !ut.F && (0, dN.jsx)(GN.e, {
-          label: LN(xN ? "settingsMenu:disableBlockTextureAtlasUnavailableWithShaderPack" : "settingsMenu:disableBlockTextureAtlas"),
-          checked: !xN && BN.disableTexAtlas,
-          onClick: NN => {
-            sN.d.setClientEscMenuOptions({
-              disableTexAtlas: NN
+        }), !Eu.B && (0, Ps.jsx)(Os.d, {
+          label: xs(as ? "settingsMenu:disableBlockTextureAtlasUnavailableWithShaderPack" : "settingsMenu:disableBlockTextureAtlas"),
+          checked: !as && qs.disableTexAtlas,
+          onClick: ss => {
+            Is.e.setClientEscMenuOptions({
+              disableTexAtlas: ss
             })
           },
-          circleInfoText: LN("settingsMenu:disableBlockTextureAtlasInfo"),
-          disabled: xN
-        }), (0, dN.jsx)(Vt, {}), (0, dN.jsx)(GN.e, {
-          label: LN("settingsMenu:disableViewBobbing"),
-          checked: BN.disableBobbing,
-          onClick: NN => {
-            sN.d.setClientEscMenuOptions({
-              disableBobbing: NN
+          circleInfoText: xs("settingsMenu:disableBlockTextureAtlasInfo"),
+          disabled: as
+        }), (0, Ps.jsx)(cu, {}), (0, Ps.jsx)(Os.d, {
+          label: xs("settingsMenu:disableViewBobbing"),
+          checked: qs.disableBobbing,
+          onClick: ss => {
+            Is.e.setClientEscMenuOptions({
+              disableBobbing: ss
             })
           },
-          circleInfoText: LN("settingsMenu:disableViewBobbingInfo")
-        }), ut.F && (0, dN.jsx)(GN.h, {
-          label: LN("settingsMenu:hitFreeze"),
+          circleInfoText: xs("settingsMenu:disableViewBobbingInfo")
+        }), Eu.B && (0, Ps.jsx)(Os.h, {
+          label: xs("settingsMenu:hitFreeze"),
           options: [{
             value: "off",
-            label: LN("general:off")
+            label: xs("general:off")
           }, {
             value: "light",
-            label: LN("settingsMenu:hitFreezeLight")
+            label: xs("settingsMenu:hitFreezeLight")
           }, {
             value: "full",
-            label: LN("settingsMenu:hitFreezeFull")
+            label: xs("settingsMenu:hitFreezeFull")
           }],
-          value: wt(BN),
-          onChange: NN => {
-            sN.d.setClientEscMenuOptions({
-              hitFreeze: "off" !== NN,
-              hitFreezeFull: "full" === NN
+          value: ru(qs),
+          onChange: ss => {
+            Is.e.setClientEscMenuOptions({
+              hitFreeze: "off" !== ss,
+              hitFreezeFull: "full" === ss
             })
           },
-          circleInfoText: LN("settingsMenu:hitFreezeInfo")
-        }), (0, dN.jsx)(GN.e, {
-          label: LN("settingsMenu:antiAliasing"),
-          checked: BN.antiAliasing,
-          onClick: NN => {
-            mN({
-              antiAliasing: NN
-            }), (0, ht.j)("antiAliasing"), sN.d.setClientEscMenuOptions({
-              antiAliasing: NN
+          circleInfoText: xs("settingsMenu:hitFreezeInfo")
+        }), (0, Ps.jsx)(Os.d, {
+          label: xs("settingsMenu:antiAliasing"),
+          checked: qs.antiAliasing,
+          onClick: ss => {
+            As({
+              antiAliasing: ss
+            }), (0, ku.l)("antiAliasing"), Is.e.setClientEscMenuOptions({
+              antiAliasing: ss
             })
           },
-          circleInfoText: LN("settingsMenu:antiAliasingInfo")
-        }), (0, dN.jsx)(Xt, {}), (0, dN.jsx)(GN.e, {
-          label: LN("settingsMenu:pixelSmoothing"),
-          checked: BN.pixelSmoothing,
-          onClick: NN => {
-            sN.d.setClientEscMenuOptions({
-              pixelSmoothing: NN
+          circleInfoText: xs("settingsMenu:antiAliasingInfo")
+        }), (0, Ps.jsx)(Mu, {}), (0, Ps.jsx)(Os.d, {
+          label: xs("settingsMenu:pixelSmoothing"),
+          checked: qs.pixelSmoothing,
+          onClick: ss => {
+            Is.e.setClientEscMenuOptions({
+              pixelSmoothing: ss
             })
           },
-          circleInfoText: LN("settingsMenu:pixelSmoothingInfo")
-        }), ut.F && (0, dN.jsx)(GN.e, {
-          label: LN("settingsMenu:distantNametags"),
-          checked: (0, gt.b)(),
-          onClick: NN => {
-            sN.d.set({
-              showDistantNametags: NN
+          circleInfoText: xs("settingsMenu:pixelSmoothingInfo")
+        }), Eu.B && (0, Ps.jsx)(Os.d, {
+          label: xs("settingsMenu:distantNametags"),
+          checked: (0, Cu.c)(),
+          onClick: ss => {
+            Is.e.set({
+              showDistantNametags: ss
             })
           },
-          circleInfoText: LN("settingsMenu:distantNametagsInfo")
-        }), (0, dN.jsx)(GN.e, {
-          label: LN(lN.translationKey),
-          checked: lN.checked,
-          onClick: NN => {
-            mN({
-              useWebGpu: NN
-            }), wN ? (oN(NN), sN.d.storeWebGpuTick(NN, vN)) : sN.d.setClientEscMenuOptions({
-              useWebGpu: NN
+          circleInfoText: xs("settingsMenu:distantNametagsInfo")
+        }), (0, Ps.jsx)(Os.d, {
+          label: xs(Ys.translationKey),
+          checked: Ys.checked,
+          onClick: ss => {
+            As({
+              useWebGpu: ss
+            }), ys ? (Bs(ss), Is.e.storeWebGpuTick(ss, Rs)) : Is.e.setClientEscMenuOptions({
+              useWebGpu: ss
             })
           },
-          circleInfoText: LN("settingsMenu:newWebGpuInfo"),
-          disabled: lN.disabled
+          circleInfoText: xs("settingsMenu:newWebGpuInfo"),
+          disabled: Ys.disabled
         })]
       })
     }
-    var bt = eN(11685),
-      Gt = eN(37347),
-      st = eN(11692),
-      ct = eN(11774),
-      ot = eN(37350);
-    const yt = {
+    var yu = Gs(11414),
+      Fu = Gs(37240),
+      zu = Gs(11421),
+      Ou = Gs(11491),
+      Iu = Gs(37246);
+    const eu = {
         color: 16777215,
         name: "white"
       },
-      Ct = {
+      Bu = {
         color: 0,
         name: "black"
       },
-      Mt = [yt, {
+      Hu = [eu, {
         color: 5046092,
         name: "green"
       }, {
@@ -2305,133 +2305,133 @@ export const modules = {
       }, {
         color: 16726843,
         name: "red"
-      }, Ct],
-      Dt = [Ct, yt];
+      }, Bu],
+      Tu = [Bu, eu];
 
-    function pt(NN) {
-      return `${NN} px`
+    function hu(ss) {
+      return `${ss} px`
     }
 
-    function vt(NN) {
-      return `${NN}%`
+    function Su(ss) {
+      return `${ss}%`
     }
 
-    function It(NN) {
+    function tu(ss) {
       let {
-        settings: nN,
-        onChange: eN
-      } = NN;
+        settings: ws,
+        onChange: Gs
+      } = ss;
       const {
-        t: tN
-      } = (0, HN.D)(), ON = (NN, tN) => {
-        eN((0, ot.s)(nN, NN, tN))
-      }, VN = function(NN, eN) {
-        let tN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : pt;
+        t: us
+      } = (0, bs.B)(), ns = (ss, us) => {
+        Gs((0, Iu.x)(ws, ss, us))
+      }, cs = function(ss, Gs) {
+        let us = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : hu;
         const {
-          min: VN,
-          max: uN,
-          step: KN
-        } = ot.d[NN];
-        return (0, dN.jsx)(GN.i, {
-          name: eN,
-          min: VN,
-          max: uN,
-          step: KN,
-          initValue: nN[NN],
-          format: tN,
-          onChange: nN => {
-            ON(NN, nN)
+          min: cs,
+          max: Es,
+          step: Ks
+        } = Iu.e[ss];
+        return (0, Ps.jsx)(Os.k, {
+          name: Gs,
+          min: cs,
+          max: Es,
+          step: Ks,
+          initValue: ws[ss],
+          format: us,
+          onChange: ws => {
+            ns(ss, ws)
           }
-        }, NN)
-      }, uN = (NN, eN, VN) => (0, dN.jsx)(ct.b, {
-        label: NN,
-        value: (0, ot.h)(nN[eN]),
-        swatches: VN.map((NN => {
+        }, ss)
+      }, Es = (ss, Gs, cs) => (0, Ps.jsx)(Ou.b, {
+        label: ss,
+        value: (0, Iu.m)(ws[Gs]),
+        swatches: cs.map((ss => {
           let {
-            color: nN,
-            name: eN
-          } = NN;
+            color: ws,
+            name: Gs
+          } = ss;
           return {
-            colour: (0, ot.h)(nN),
-            label: tN(`crosshairSettings:color_${eN}`)
+            colour: (0, Iu.m)(ws),
+            label: us(`crosshairSettings:color_${Gs}`)
           }
         })),
-        customLabel: tN("crosshairSettings:customColor"),
-        onChange: NN => {
-          const nN = (0, ot.l)(NN);
-          null !== nN && ON(eN, nN)
+        customLabel: us("crosshairSettings:customColor"),
+        onChange: ss => {
+          const ws = (0, Iu.s)(ss);
+          null !== ws && ns(Gs, ws)
         }
-      }), KN = ["lines", "dot", "circle"].filter((NN => nN[NN])), FN = (NN, eN, tN) => (0, dN.jsx)(GN.e, {
-        label: eN,
-        checked: nN[NN],
-        disabled: 1 === KN.length && KN[0] === NN,
-        circleInfoText: tN,
-        onClick: nN => {
-          ON(NN, nN)
+      }), Ks = ["lines", "dot", "circle"].filter((ss => ws[ss])), os = (ss, Gs, us) => (0, Ps.jsx)(Os.d, {
+        label: Gs,
+        checked: ws[ss],
+        disabled: 1 === Ks.length && Ks[0] === ss,
+        circleInfoText: us,
+        onClick: ws => {
+          ns(ss, ws)
         }
-      }, NN), fN = "shapes" === nN.style;
-      return (0, dN.jsxs)(dN.Fragment, {
-        children: [(0, dN.jsx)(GN.h, {
-          label: tN("crosshairSettings:style"),
+      }, ss), Zs = "shapes" === ws.style;
+      return (0, Ps.jsxs)(Ps.Fragment, {
+        children: [(0, Ps.jsx)(Os.h, {
+          label: us("crosshairSettings:style"),
           options: [{
             value: "classic",
-            label: tN("crosshairSettings:styleClassic")
+            label: us("crosshairSettings:styleClassic")
           }, {
             value: "shapes",
-            label: tN("crosshairSettings:styleShapes")
+            label: us("crosshairSettings:styleShapes")
           }],
-          value: nN.style,
-          onChange: NN => {
-            ON("style", NN)
+          value: ws.style,
+          onChange: ss => {
+            ns("style", ss)
           }
-        }), uN(tN("crosshairSettings:color"), "color", Mt), VN("opacity", tN("crosshairSettings:opacity"), vt), !fN && VN("size", tN("crosshairSettings:size"), vt), fN && (0, dN.jsxs)("div", {
+        }), Es(us("crosshairSettings:color"), "color", Hu), cs("opacity", us("crosshairSettings:opacity"), Su), !Zs && cs("size", us("crosshairSettings:size"), Su), Zs && (0, Ps.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [FN("lines", tN("crosshairSettings:lines")), nN.lines && VN("lineLength", tN("crosshairSettings:lineLength")), nN.lines && VN("lineThickness", tN("crosshairSettings:lineThickness")), nN.lines && VN("gap", tN("crosshairSettings:gap")), nN.lines && FN("tStyle", tN("crosshairSettings:tStyle"))]
-        }), fN && (0, dN.jsxs)("div", {
+          children: [os("lines", us("crosshairSettings:lines")), ws.lines && cs("lineLength", us("crosshairSettings:lineLength")), ws.lines && cs("lineThickness", us("crosshairSettings:lineThickness")), ws.lines && cs("gap", us("crosshairSettings:gap")), ws.lines && os("tStyle", us("crosshairSettings:tStyle"))]
+        }), Zs && (0, Ps.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [FN("dot", tN("crosshairSettings:dot")), nN.dot && VN("dotSize", tN("crosshairSettings:dotSize"))]
-        }), fN && (0, dN.jsxs)("div", {
+          children: [os("dot", us("crosshairSettings:dot")), ws.dot && cs("dotSize", us("crosshairSettings:dotSize"))]
+        }), Zs && (0, Ps.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [FN("circle", tN("crosshairSettings:circle")), nN.circle && VN("circleRadius", tN("crosshairSettings:circleRadius")), nN.circle && VN("circleThickness", tN("crosshairSettings:circleThickness"))]
-        }), (0, dN.jsxs)("div", {
+          children: [os("circle", us("crosshairSettings:circle")), ws.circle && cs("circleRadius", us("crosshairSettings:circleRadius")), ws.circle && cs("circleThickness", us("crosshairSettings:circleThickness"))]
+        }), (0, Ps.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [VN("outline", tN("crosshairSettings:outline"), (NN => NN > 0 ? pt(NN) : tN("crosshairSettings:off"))), nN.outline > 0 && uN(tN("crosshairSettings:outlineColor"), "outlineColor", Dt)]
-        }), FN("growOnClick", tN("crosshairSettings:growOnClick")), fN && FN("forGuns", tN("crosshairSettings:forGuns"), tN("crosshairSettings:forGunsInfo"))]
+          children: [cs("outline", us("crosshairSettings:outline"), (ss => ss > 0 ? hu(ss) : us("crosshairSettings:off"))), ws.outline > 0 && Es(us("crosshairSettings:outlineColor"), "outlineColor", Tu)]
+        }), os("growOnClick", us("crosshairSettings:growOnClick")), Zs && os("forGuns", us("crosshairSettings:forGuns"), us("crosshairSettings:forGunsInfo"))]
       })
     }
-    var St = eN(1507),
-      kt = eN(6801),
-      Ut = eN(6914),
-      Qt = eN(6952),
-      lt = eN(6965);
-    const xt = ["sky", "grass", "stone", "sand", "snow", "night"],
-      Pt = "4rem";
+    var Ru = Gs(1469),
+      Wu = Gs(6659),
+      Vu = Gs(6786),
+      Lu = Gs(6827),
+      pu = Gs(6834);
+    const vu = ["sky", "grass", "stone", "sand", "snow", "night"],
+      Yu = "4rem";
 
-    function Et(NN) {
+    function au(ss) {
       return {
-        backgroundImage: `url(${NN})`,
-        backgroundSize: `${Pt} ${Pt}`,
+        backgroundImage: `url(${ss})`,
+        backgroundSize: `${Yu} ${Yu}`,
         backgroundRepeat: "repeat",
         imageRendering: "pixelated"
       }
     }
 
-    function mt(NN) {
+    function fu(ss) {
       return {
         ...(() => {
-          switch (NN) {
+          switch (ss) {
             case "sky":
               return {
                 backgroundImage: "linear-gradient(#3d8fe0 0%, #8cc8f5 45%, #d6eefc 58%, #6fae4a 58.01%, #4f8a33 100%)", backgroundSize: "100vw 100vh", backgroundRepeat: "no-repeat"
               };
             case "grass":
-              return Et(kt);
+              return au(Wu);
             case "stone":
-              return Et(Ut);
+              return au(Vu);
             case "sand":
-              return Et(Qt);
+              return au(Lu);
             case "snow":
-              return Et(lt);
+              return au(pu);
             case "night":
               return {
                 backgroundImage: "radial-gradient(circle at 50% 50%, #1e2a4a 0%, #070b16 100vmax)", backgroundSize: "100vw 100vh", backgroundRepeat: "no-repeat"
@@ -2442,21 +2442,21 @@ export const modules = {
       }
     }
 
-    function Wt(NN) {
+    function Nu(ss) {
       return Object.freeze({
-        ...ot.e,
+        ...Iu.g,
         style: "shapes",
         outline: 1,
         lines: !1,
-        ...NN
+        ...ss
       })
     }
-    const zt = [{
+    const Xu = [{
         id: "default",
-        settings: ot.e
+        settings: Iu.g
       }, {
         id: "cross",
-        settings: Wt({
+        settings: Nu({
           color: 5046092,
           lines: !0,
           lineLength: 7,
@@ -2465,7 +2465,7 @@ export const modules = {
         })
       }, {
         id: "crossDot",
-        settings: Wt({
+        settings: Nu({
           color: 65535,
           lines: !0,
           lineLength: 6,
@@ -2476,13 +2476,13 @@ export const modules = {
         })
       }, {
         id: "dot",
-        settings: Wt({
+        settings: Nu({
           dot: !0,
           dotSize: 4
         })
       }, {
         id: "circle",
-        settings: Wt({
+        settings: Nu({
           circle: !0,
           circleRadius: 12,
           circleThickness: 1.5,
@@ -2491,7 +2491,7 @@ export const modules = {
         })
       }, {
         id: "tShape",
-        settings: Wt({
+        settings: Nu({
           color: 16731391,
           lines: !0,
           lineLength: 7,
@@ -2501,7 +2501,7 @@ export const modules = {
         })
       }, {
         id: "tiny",
-        settings: Wt({
+        settings: Nu({
           color: 16776960,
           lines: !0,
           lineLength: 3,
@@ -2510,7 +2510,7 @@ export const modules = {
         })
       }, {
         id: "bold",
-        settings: Wt({
+        settings: Nu({
           lines: !0,
           lineLength: 10,
           lineThickness: 3,
@@ -2518,575 +2518,575 @@ export const modules = {
           outline: 1.5
         })
       }],
-      qt = ["growOnClick", "forGuns"];
-    var At = eN(37359);
+      Au = ["growOnClick", "forGuns"];
+    var du = Gs(37255);
 
-    function NO(NN) {
+    function iu(ss) {
       let {
-        label: nN,
-        selected: eN,
-        onClick: tN,
-        className: ON,
-        style: VN,
-        children: KN
-      } = NN;
-      return (0, dN.jsx)("button", {
+        label: ws,
+        selected: Gs,
+        onClick: us,
+        className: ns,
+        style: cs,
+        children: Ks
+      } = ss;
+      return (0, Ps.jsx)("button", {
         type: "button",
         role: "radio",
-        "aria-checked": eN,
-        title: nN,
-        "aria-label": nN,
+        "aria-checked": Gs,
+        title: ws,
+        "aria-label": ws,
         "data-pad-focusable": !0,
-        className: uN()("CrosshairBackdropSwatch", ON, {
-          Selected: eN
+        className: Es()("CrosshairBackdropSwatch", ns, {
+          Selected: Gs
         }),
-        style: VN,
-        onClick: tN,
-        children: KN
+        style: cs,
+        onClick: us,
+        children: Ks
       })
     }
 
-    function nO(NN) {
+    function sn(ss) {
       let {
-        backdrop: nN,
-        onChange: eN,
-        game: tN
-      } = NN;
+        backdrop: ws,
+        onChange: Gs,
+        game: us
+      } = ss;
       const {
-        t: ON
-      } = (0, HN.D)();
-      return (0, dN.jsxs)("div", {
+        t: ns
+      } = (0, bs.B)();
+      return (0, Ps.jsxs)("div", {
         className: "CrosshairBackdrops",
         role: "radiogroup",
-        "aria-label": ON("crosshairSettings:background"),
-        children: [tN && (0, dN.jsx)(NO, {
-          label: ON("crosshairSettings:bg_game"),
-          selected: tN.selected,
-          onClick: tN.onSelect,
+        "aria-label": ns("crosshairSettings:background"),
+        children: [us && (0, Ps.jsx)(iu, {
+          label: ns("crosshairSettings:bg_game"),
+          selected: us.selected,
+          onClick: us.onSelect,
           className: "CrosshairGameSwatch",
-          children: (0, dN.jsx)(KN.d, {
+          children: (0, Ps.jsx)(Ks.e, {
             name: "cube"
           })
-        }), xt.map((NN => (0, dN.jsx)(NO, {
-          label: ON(`crosshairSettings:bg_${NN}`),
-          selected: !(null !== tN && void 0 !== tN && tN.selected) && NN === nN,
-          style: mt(NN),
+        }), vu.map((ss => (0, Ps.jsx)(iu, {
+          label: ns(`crosshairSettings:bg_${ss}`),
+          selected: !(null !== us && void 0 !== us && us.selected) && ss === ws,
+          style: fu(ss),
           onClick: () => {
-            eN(NN)
+            Gs(ss)
           }
-        }, NN)))]
+        }, ss)))]
       })
     }
 
-    function eO(NN) {
+    function wn(ss) {
       let {
-        settings: nN,
-        touch: eN,
-        backdrop: tN,
-        onChange: ON
-      } = NN;
+        settings: ws,
+        touch: Gs,
+        backdrop: us,
+        onChange: ns
+      } = ss;
       const {
-        t: VN
-      } = (0, HN.D)(), KN = function(NN) {
-        var nN;
-        return null !== (nN = zt.find((nN => (0, ot.p)(nN.settings, NN, qt)))) && void 0 !== nN ? nN : null
-      }(nN);
-      return (0, dN.jsx)("div", {
+        t: cs
+      } = (0, bs.B)(), Ks = function(ss) {
+        var ws;
+        return null !== (ws = Xu.find((ws => (0, Iu.v)(ws.settings, ss, Au)))) && void 0 !== ws ? ws : null
+      }(ws);
+      return (0, Ps.jsx)("div", {
         className: "CrosshairPresets",
         role: "radiogroup",
-        "aria-label": VN("crosshairSettings:presets"),
-        children: zt.map((NN => {
-          const HN = (null === KN || void 0 === KN ? void 0 : KN.id) === NN.id;
-          return (0, dN.jsxs)("button", {
+        "aria-label": cs("crosshairSettings:presets"),
+        children: Xu.map((ss => {
+          const bs = (null === Ks || void 0 === Ks ? void 0 : Ks.id) === ss.id;
+          return (0, Ps.jsxs)("button", {
             type: "button",
             role: "radio",
-            "aria-checked": HN,
+            "aria-checked": bs,
             "data-pad-focusable": !0,
-            className: uN()("CrosshairPreset", {
-              Selected: HN
+            className: Es()("CrosshairPreset", {
+              Selected: bs
             }),
             onClick: () => {
-              ON(function(NN, nN) {
+              ns(function(ss, ws) {
                 return {
-                  ...nN.settings,
-                  growOnClick: NN.growOnClick,
-                  forGuns: NN.forGuns
+                  ...ws.settings,
+                  growOnClick: ss.growOnClick,
+                  forGuns: ss.forGuns
                 }
-              }(nN, NN))
+              }(ws, ss))
             },
-            children: [(0, dN.jsx)("div", {
+            children: [(0, Ps.jsx)("div", {
               className: "CrosshairPresetStage",
-              style: mt(tN),
-              children: (0, dN.jsx)(At.e, {
-                settings: NN.settings,
-                touch: eN,
+              style: fu(us),
+              children: (0, Ps.jsx)(du.d, {
+                settings: ss.settings,
+                touch: Gs,
                 inPreview: !0
               })
-            }), (0, dN.jsx)("div", {
+            }), (0, Ps.jsx)("div", {
               className: "CrosshairPresetName",
-              children: VN(`crosshairSettings:preset_${NN.id}`)
+              children: cs(`crosshairSettings:preset_${ss.id}`)
             })]
-          }, NN.id)
+          }, ss.id)
         }))
       })
     }
-    var tO = eN(2084);
+    var Gn = Gs(2025);
 
-    function OO(NN, nN) {
-      const [eN, ON] = (0, tN.useState)(!1), VN = () => {
-        ON(!1)
-      }, [uN, KN] = (0, tN.useState)(!1), HN = (0, tN.useRef)({
-        growOnClick: NN.growOnClick,
-        forGuns: NN.forGuns
+    function un(ss, ws) {
+      const [Gs, ns] = (0, us.useState)(!1), cs = () => {
+        ns(!1)
+      }, [Es, Ks] = (0, us.useState)(!1), bs = (0, us.useRef)({
+        growOnClick: ss.growOnClick,
+        forGuns: ss.forGuns
       });
-      (0, tN.useEffect)((() => {
-        const nN = HN.current;
-        HN.current = {
-          growOnClick: NN.growOnClick,
-          forGuns: NN.forGuns
-        }, (NN.growOnClick && !nN.growOnClick || NN.forGuns && !nN.forGuns) && KN(!0)
-      }), [NN.growOnClick, NN.forGuns]), (0, tN.useEffect)((() => {
-        if (!uN) return;
-        const NN = setTimeout((() => {
-          KN(!1)
+      (0, us.useEffect)((() => {
+        const ws = bs.current;
+        bs.current = {
+          growOnClick: ss.growOnClick,
+          forGuns: ss.forGuns
+        }, (ss.growOnClick && !ws.growOnClick || ss.forGuns && !ws.forGuns) && Ks(!0)
+      }), [ss.growOnClick, ss.forGuns]), (0, us.useEffect)((() => {
+        if (!Es) return;
+        const ss = setTimeout((() => {
+          Ks(!1)
         }), 600);
         return () => {
-          clearTimeout(NN)
+          clearTimeout(ss)
         }
-      }), [uN]);
-      const FN = eN || uN;
+      }), [Es]);
+      const os = Gs || Es;
       return {
         view: {
-          pressed: FN,
-          spread: FN && NN.forGuns && !NN.growOnClick ? 6 : 0
+          pressed: os,
+          spread: os && ss.forGuns && !ss.growOnClick ? 6 : 0
         },
         handlers: {
-          onPointerDown: NN => {
-            !NN.target.closest(nN) && (0, tO.c)(NN.currentTarget, NN.pointerId) && ON(!0)
+          onPointerDown: ss => {
+            !ss.target.closest(ws) && (0, Gn.b)(ss.currentTarget, ss.pointerId) && ns(!0)
           },
-          onPointerUp: VN,
-          onPointerCancel: VN,
-          onLostPointerCapture: VN
+          onPointerUp: cs,
+          onPointerCancel: cs,
+          onLostPointerCapture: cs
         }
       }
     }
 
-    function VO(NN) {
+    function nn(ss) {
       let {
-        settings: nN,
-        touch: eN,
-        backdrop: tN,
-        className: ON,
-        children: VN,
-        label: KN
-      } = NN;
-      const HN = OO(nN, ".CrosshairStageControls");
-      return (0, dN.jsxs)("div", {
-        className: uN()("CrosshairStage", ON),
-        style: mt(tN),
-        ...HN.handlers,
-        children: [(0, dN.jsx)("div", {
+        settings: ws,
+        touch: Gs,
+        backdrop: us,
+        className: ns,
+        children: cs,
+        label: Ks
+      } = ss;
+      const bs = un(ws, ".CrosshairStageControls");
+      return (0, Ps.jsxs)("div", {
+        className: Es()("CrosshairStage", ns),
+        style: fu(us),
+        ...bs.handlers,
+        children: [(0, Ps.jsx)("div", {
           className: "CrosshairStageHold",
           role: "img",
-          "aria-label": KN,
-          children: (0, dN.jsx)(At.e, {
-            settings: nN,
-            touch: eN,
+          "aria-label": Ks,
+          children: (0, Ps.jsx)(du.d, {
+            settings: ws,
+            touch: Gs,
             inPreview: !0,
-            ...HN.view
+            ...bs.view
           })
-        }), VN]
+        }), cs]
       })
     }
-    const uO = "crosshairFullScreen";
+    const cn = "crosshairFullScreen";
 
-    function KO(NN) {
+    function En(ss) {
       let {
-        settings: nN,
-        touch: eN,
-        backdrop: VN,
-        onBackdrop: FN,
-        inGame: rN,
-        onChange: LN,
-        onClose: BN
-      } = NN;
+        settings: ws,
+        touch: Gs,
+        backdrop: cs,
+        onBackdrop: os,
+        inGame: Us,
+        onChange: xs,
+        onClose: qs
+      } = ss;
       const {
-        t: jN
-      } = (0, HN.D)(), TN = (0, tN.useRef)(null);
-      (0, St.p)("popup", TN, BN),
-      function(NN) {
-        const nN = (0, tN.useRef)(NN);
-        nN.current = NN, (0, tN.useEffect)((() => {
+        t: ks
+      } = (0, bs.B)(), Qs = (0, us.useRef)(null);
+      (0, Ru.m)("popup", Qs, qs),
+      function(ss) {
+        const ws = (0, us.useRef)(ss);
+        ws.current = ss, (0, us.useEffect)((() => {
           window.history.pushState({
             ...window.history.state,
-            [uO]: !0
+            [cn]: !0
           }, "");
-          let NN = !1;
-          const eN = () => {
-            NN = !0, nN.current()
+          let ss = !1;
+          const Gs = () => {
+            ss = !0, ws.current()
           };
-          return window.addEventListener("popstate", eN), () => {
-            var nN;
-            window.removeEventListener("popstate", eN), !NN && null !== (nN = window.history.state) && void 0 !== nN && nN[uO] && window.history.back()
+          return window.addEventListener("popstate", Gs), () => {
+            var ws;
+            window.removeEventListener("popstate", Gs), !ss && null !== (ws = window.history.state) && void 0 !== ws && ws[cn] && window.history.back()
           }
         }), [])
-      }(BN);
-      const hN = (0, tN.useRef)(BN);
-      hN.current = BN, (0, tN.useEffect)((() => {
-        function NN(NN) {
-          "Escape" === NN.key && (NN.stopPropagation(), hN.current())
+      }(qs);
+      const Ms = (0, us.useRef)(qs);
+      Ms.current = qs, (0, us.useEffect)((() => {
+        function ss(ss) {
+          "Escape" === ss.key && (ss.stopPropagation(), Ms.current())
         }
-        return window.addEventListener("keydown", NN, !0), () => {
-          window.removeEventListener("keydown", NN, !0)
+        return window.addEventListener("keydown", ss, !0), () => {
+          window.removeEventListener("keydown", ss, !0)
         }
       }), []);
-      const RN = OO(nN, ".CrosshairFullScreenPanel"),
-        [XN, YN] = (0, tN.useState)(!0),
-        gN = XN && rN;
-      (0, tN.useEffect)((() => {
-        if (gN) return sN.d.set({
+      const ls = un(ws, ".CrosshairFullScreenPanel"),
+        [Cs, ms] = (0, us.useState)(!0),
+        gs = Cs && Us;
+      (0, us.useEffect)((() => {
+        if (gs) return Is.e.set({
           crosshairGameView: !0
         }), () => {
-          sN.d.set({
+          Is.e.set({
             crosshairGameView: !1
           })
         }
-      }), [gN]);
-      const [JN, iN] = (0, tN.useState)(!0);
-      return (0, ON.createPortal)((0, dN.jsxs)("div", {
-        ref: TN,
+      }), [gs]);
+      const [rs, Ds] = (0, us.useState)(!0);
+      return (0, ns.createPortal)((0, Ps.jsxs)("div", {
+        ref: Qs,
         className: "CrosshairFullScreen",
-        style: gN ? void 0 : mt(VN),
-        ...RN.handlers,
-        children: [(0, dN.jsx)(At.e, {
-          settings: nN,
-          touch: eN,
+        style: gs ? void 0 : fu(cs),
+        ...ls.handlers,
+        children: [(0, Ps.jsx)(du.d, {
+          settings: ws,
+          touch: Gs,
           inEditor: !0,
-          ...RN.view
-        }), (0, dN.jsxs)("div", {
-          className: uN()("CrosshairFullScreenPanel", {
-            Collapsed: !JN
+          ...ls.view
+        }), (0, Ps.jsxs)("div", {
+          className: Es()("CrosshairFullScreenPanel", {
+            Collapsed: !rs
           }),
-          children: [(0, dN.jsxs)("div", {
+          children: [(0, Ps.jsxs)("div", {
             className: "CrosshairFullScreenBar",
-            children: [(0, dN.jsx)(nO, {
-              backdrop: VN,
-              onChange: NN => {
-                YN(!1), FN(NN)
+            children: [(0, Ps.jsx)(sn, {
+              backdrop: cs,
+              onChange: ss => {
+                ms(!1), os(ss)
               },
-              game: rN ? {
-                selected: gN,
+              game: Us ? {
+                selected: gs,
                 onSelect: () => {
-                  YN(!0)
+                  ms(!0)
                 }
               } : void 0
-            }), (0, dN.jsx)(fN.bb, {
+            }), (0, Ps.jsx)(Zs.cb, {
               className: "CrosshairPanelToggle",
-              ariaLabel: jN(JN ? "crosshairSettings:hideEditor" : "crosshairSettings:showEditor"),
+              ariaLabel: ks(rs ? "crosshairSettings:hideEditor" : "crosshairSettings:showEditor"),
               onClick: () => {
-                iN(!JN)
+                Ds(!rs)
               },
-              children: (0, dN.jsx)(KN.d, {
-                name: JN ? "caret-up" : "pen"
+              children: (0, Ps.jsx)(Ks.e, {
+                name: rs ? "caret-up" : "pen"
               })
-            }), (0, dN.jsx)(fN.f, {
+            }), (0, Ps.jsx)(Zs.h, {
               className: "CrosshairFullScreenDone",
-              onClick: BN,
+              onClick: qs,
               padDefaultFocus: !0,
-              children: jN("crosshairSettings:done")
+              children: ks("crosshairSettings:done")
             })]
-          }), JN && (0, dN.jsxs)("div", {
+          }), rs && (0, Ps.jsxs)("div", {
             className: "CrosshairFullScreenFields",
-            children: [(0, dN.jsx)(eO, {
-              settings: nN,
-              touch: eN,
-              backdrop: VN,
-              onChange: LN
-            }), (0, dN.jsx)(It, {
-              settings: nN,
-              onChange: LN
+            children: [(0, Ps.jsx)(wn, {
+              settings: ws,
+              touch: Gs,
+              backdrop: cs,
+              onChange: xs
+            }), (0, Ps.jsx)(tu, {
+              settings: ws,
+              onChange: xs
             })]
           })]
         })]
       }), document.body)
     }
-    var HO = eN(4990),
-      FO = eN(37372);
+    var Jn = Gs(4865),
+      Kn = Gs(37267);
 
-    function fO(NN) {
+    function jn(ss) {
       let {
-        settings: nN,
-        onChange: eN
-      } = NN;
+        settings: ws,
+        onChange: Gs
+      } = ss;
       const {
-        t: ON
-      } = (0, HN.D)(), VN = (0, FO.j)(nN), [FN, rN] = (0, HO.k)(), [LN, BN] = (0, tN.useState)(!1), jN = (0, tN.useRef)(null), [TN, hN] = (0, HO.k)(), [RN, XN] = (0, tN.useState)(!1);
-      return (0, dN.jsxs)("div", {
+        t: ns
+      } = (0, bs.B)(), cs = (0, Kn.g)(ws), [os, Us] = (0, Jn.h)(), [xs, qs] = (0, us.useState)(!1), ks = (0, us.useRef)(null), [Qs, Ms] = (0, Jn.h)(), [ls, Cs] = (0, us.useState)(!1);
+      return (0, Ps.jsxs)("div", {
         className: "SettingBox CrosshairShare",
-        children: [(0, dN.jsxs)("div", {
+        children: [(0, Ps.jsxs)("div", {
           className: "CrosshairShareRow",
-          children: [(0, dN.jsxs)(fN.bb, {
-            className: uN()("CrosshairCopy", {
-              ActiveSecondaryButton: FN
+          children: [(0, Ps.jsxs)(Zs.cb, {
+            className: Es()("CrosshairCopy", {
+              ActiveSecondaryButton: os
             }),
             onClick: () => {
-              (0, HO.i)(VN, {
+              (0, Jn.f)(cs, {
                 useShareSheet: !1,
-                onOutcome: NN => {
-                  BN("failed" === NN), "copied" === NN && rN()
+                onOutcome: ss => {
+                  qs("failed" === ss), "copied" === ss && Us()
                 }
               })
             },
-            children: [(0, dN.jsx)(KN.d, {
-              name: FN ? "check" : "copy"
-            }), " ", ON(FN ? "general:copied" : "crosshairSettings:copy")]
-          }), (0, dN.jsx)(ZN.d, {
+            children: [(0, Ps.jsx)(Ks.e, {
+              name: os ? "check" : "copy"
+            }), " ", ns(os ? "general:copied" : "crosshairSettings:copy")]
+          }), (0, Ps.jsx)(Fs.c, {
             className: "CrosshairPaste",
-            domRef: jN,
-            ariaLabel: ON("crosshairSettings:paste"),
-            placeholderText: ON("crosshairSettings:paste"),
-            onValueChange: NN => {
-              const nN = (0, FO.f)(NN);
-              XN(!nN && NN.trim().length >= FO.d), nN && (eN(nN), jN.current.value = "", hN())
+            domRef: ks,
+            ariaLabel: ns("crosshairSettings:paste"),
+            placeholderText: ns("crosshairSettings:paste"),
+            onValueChange: ss => {
+              const ws = (0, Kn.d)(ss);
+              Cs(!ws && ss.trim().length >= Kn.b), ws && (Gs(ws), ks.current.value = "", Ms())
             }
           })]
-        }), LN && (0, dN.jsx)("input", {
+        }), xs && (0, Ps.jsx)("input", {
           className: "CrosshairCode",
           readOnly: !0,
-          value: VN,
-          "aria-label": ON("crosshairSettings:copy"),
-          onFocus: NN => {
-            NN.currentTarget.select()
+          value: cs,
+          "aria-label": ns("crosshairSettings:copy"),
+          onFocus: ss => {
+            ss.currentTarget.select()
           }
-        }), (0, dN.jsxs)("div", {
+        }), (0, Ps.jsxs)("div", {
           "aria-live": "polite",
-          children: [RN && (0, dN.jsx)("div", {
+          children: [ls && (0, Ps.jsx)("div", {
             className: "CrosshairShareNote Error",
-            children: ON("crosshairSettings:pasteInvalid")
-          }), TN && !RN && (0, dN.jsx)("div", {
+            children: ns("crosshairSettings:pasteInvalid")
+          }), Qs && !ls && (0, Ps.jsx)("div", {
             className: "CrosshairShareNote",
-            children: ON("crosshairSettings:applied")
+            children: ns("crosshairSettings:applied")
           })]
         })]
       })
     }
-    var rO = eN(37375);
-    let dO = "sky";
+    var bn = Gs(37271);
+    let Zn = "sky";
 
-    function LO(NN) {
+    function Un(ss) {
       let {
-        showing: nN
-      } = NN;
+        showing: ws
+      } = ss;
       const {
-        t: eN
-      } = (0, HN.D)(), {
-        isTouchScreen: ON,
-        gameState: VN,
-        clientEscMenuOptions: uN
-      } = (0, sN.s)(["isTouchScreen", "gameState", "clientEscMenuOptions"]), FN = (0, rO.l)(), [rN, LN] = (0, tN.useState)(dO), BN = NN => {
-        dO = NN, LN(NN)
-      }, [jN, TN] = (0, tN.useState)(!1);
-      return (0, tN.useEffect)((() => {
-        nN || TN(!1)
-      }), [nN]), (0, dN.jsxs)("div", {
+        t: Gs
+      } = (0, bs.B)(), {
+        isTouchScreen: ns,
+        gameState: cs,
+        clientEscMenuOptions: Es
+      } = (0, Is.t)(["isTouchScreen", "gameState", "clientEscMenuOptions"]), os = (0, bn.m)(), [Us, xs] = (0, us.useState)(Zn), qs = ss => {
+        Zn = ss, xs(ss)
+      }, [ks, Qs] = (0, us.useState)(!1);
+      return (0, us.useEffect)((() => {
+        ws || Qs(!1)
+      }), [ws]), (0, Ps.jsxs)("div", {
         className: "SettingsMenuRightInner CrosshairCategory",
-        children: [(0, dN.jsx)("div", {
+        children: [(0, Ps.jsx)("div", {
           className: "CrosshairPreviewSticky",
-          children: (0, dN.jsx)(VO, {
+          children: (0, Ps.jsx)(nn, {
             className: "CrosshairPreviewStage",
-            settings: FN,
-            touch: ON,
-            backdrop: rN,
-            label: eN("crosshairSettings:preview"),
-            children: (0, dN.jsxs)("div", {
+            settings: os,
+            touch: ns,
+            backdrop: Us,
+            label: Gs("crosshairSettings:preview"),
+            children: (0, Ps.jsxs)("div", {
               className: "CrosshairPreviewBar CrosshairStageControls",
-              children: [(0, dN.jsx)(nO, {
-                backdrop: rN,
-                onChange: BN
-              }), (0, dN.jsxs)(fN.bb, {
+              children: [(0, Ps.jsx)(sn, {
+                backdrop: Us,
+                onChange: qs
+              }), (0, Ps.jsxs)(Zs.cb, {
                 className: "CrosshairFullScreenButton",
                 onClick: () => {
-                  TN(!0)
+                  Qs(!0)
                 },
-                children: [(0, dN.jsx)(KN.d, {
+                children: [(0, Ps.jsx)(Ks.e, {
                   name: "expand"
-                }), " ", eN("crosshairSettings:fullScreen")]
+                }), " ", Gs("crosshairSettings:fullScreen")]
               })]
             })
           })
-        }), (0, dN.jsx)("div", {
+        }), (0, Ps.jsx)("div", {
           className: "SettingBox",
-          children: (0, dN.jsx)(eO, {
-            settings: FN,
-            touch: ON,
-            backdrop: rN,
-            onChange: rO.h
+          children: (0, Ps.jsx)(wn, {
+            settings: os,
+            touch: ns,
+            backdrop: Us,
+            onChange: bn.g
           })
-        }), (0, dN.jsx)(fO, {
-          settings: FN,
-          onChange: rO.h
-        }), ON && (0, dN.jsx)(st.b, {
-          note: (0, Gt.i)(ON, uN.touchActionButtons) ? eN("crosshairSettings:touchNote") : void 0
-        }), (0, dN.jsx)(It, {
-          settings: FN,
-          onChange: rO.h
-        }), jN && (0, dN.jsx)(KO, {
-          settings: FN,
-          touch: ON,
-          backdrop: rN,
-          onBackdrop: BN,
-          inGame: "inGame" === VN,
-          onChange: rO.h,
+        }), (0, Ps.jsx)(jn, {
+          settings: os,
+          onChange: bn.g
+        }), ns && (0, Ps.jsx)(zu.c, {
+          note: (0, Fu.f)(ns, Es.touchActionButtons) ? Gs("crosshairSettings:touchNote") : void 0
+        }), (0, Ps.jsx)(tu, {
+          settings: os,
+          onChange: bn.g
+        }), ks && (0, Ps.jsx)(En, {
+          settings: os,
+          touch: ns,
+          backdrop: Us,
+          onBackdrop: qs,
+          inGame: "inGame" === cs,
+          onChange: bn.g,
           onClose: () => {
-            TN(!1)
+            Qs(!1)
           }
         })]
       })
     }
-    var BO = eN(11689),
-      jO = eN(1740),
-      TO = eN(7415),
-      hO = eN(37384),
-      RO = eN(6131),
-      XO = eN(2392),
-      YO = eN(37391),
-      gO = eN(11812),
-      JO = eN(1186);
-    const iO = (0, tN.memo)((function() {
+    var Pn = Gs(11417),
+      xn = Gs(1686),
+      qn = Gs(7270),
+      kn = Gs(37275),
+      Qn = Gs(5969),
+      Mn = Gs(2280),
+      Cn = Gs(37283),
+      mn = Gs(11531),
+      gn = Gs(1117);
+    const rn = (0, us.memo)((function() {
       const {
-        clientEscMenuOptions: NN
-      } = (0, sN.s)(["clientEscMenuOptions"]), {
-        recording: nN,
-        clipping: eN,
-        hasClipBuffer: ON
-      } = (0, Xe.k)("replayRecorder"), VN = (0, Xe.g)("connectedGame", (NN => NN.replay)), KN = (0, RO.k)(), HN = !1 === (0, XN.k)("canRecordReplays"), FN = !(0, YO.h)();
-      (0, tN.useEffect)((() => {
-        JN.gameBridge.send("setRecorderPrefs", {
-          clipping: NN.enableClipping,
-          clipSeconds: NN.clipDurationSeconds
+        clientEscMenuOptions: ss
+      } = (0, Is.t)(["clientEscMenuOptions"]), {
+        recording: ws,
+        clipping: Gs,
+        hasClipBuffer: ns
+      } = (0, MG.f)("replayRecorder"), cs = (0, MG.e)("connectedGame", (ss => ss.replay)), Ks = (0, Qn.k)(), bs = !1 === (0, Cs.i)("canRecordReplays"), os = !(0, Cn.i)();
+      (0, us.useEffect)((() => {
+        rs.gameBridge.send("setRecorderPrefs", {
+          clipping: ss.enableClipping,
+          clipSeconds: ss.clipDurationSeconds
         })
-      }), [NN.enableClipping, NN.clipDurationSeconds]);
-      const rN = KN || VN,
-        LN = !rN && !HN && !FN,
-        BN = nN || LN,
-        jN = LN,
-        TN = jN && eN && !nN;
+      }), [ss.enableClipping, ss.clipDurationSeconds]);
+      const Us = Ks || cs,
+        xs = !Us && !bs && !os,
+        qs = ws || xs,
+        ks = xs,
+        Qs = ks && Gs && !ws;
 
-      function hN() {
-        BN && JN.gameBridge.send("toggleRecording", null)
+      function Ms() {
+        qs && rs.gameBridge.send("toggleRecording", null)
       }
-      return (0, dN.jsxs)("div", {
+      return (0, Ps.jsxs)("div", {
         className: "SettingsMenuRightInner ReplayViewerCategory",
-        children: [(0, dN.jsxs)("div", {
+        children: [(0, Ps.jsxs)("div", {
           className: "SettingBox",
-          children: [(0, dN.jsx)("div", {
+          children: [(0, Ps.jsx)("div", {
             className: "ReplayViewerCategoryRecordingRow",
-            children: nN ? (0, dN.jsxs)(dN.Fragment, {
-              children: [(0, dN.jsxs)(fN.T, {
+            children: ws ? (0, Ps.jsxs)(Ps.Fragment, {
+              children: [(0, Ps.jsxs)(Zs.X, {
                 className: "ReplayViewerCategoryButton",
-                onClick: hN,
-                disabled: !BN,
-                children: [(0, dN.jsx)("span", {
+                onClick: Ms,
+                disabled: !qs,
+                children: [(0, Ps.jsx)("span", {
                   children: "Stop Recording"
-                }), (0, dN.jsx)(XO.b, {
+                }), (0, Ps.jsx)(Mn.c, {
                   noaAction: "recordGame"
                 })]
-              }), (0, dN.jsx)(hO.e, {
+              }), (0, Ps.jsx)(kn.e, {
                 className: "ReplayViewerCategoryRecordingIndicator"
               })]
-            }) : (0, dN.jsxs)(fN.f, {
+            }) : (0, Ps.jsxs)(Zs.h, {
               className: "ReplayViewerCategoryButton",
-              onClick: hN,
-              disabled: !BN,
-              children: [(0, dN.jsx)("span", {
+              onClick: Ms,
+              disabled: !qs,
+              children: [(0, Ps.jsx)("span", {
                 children: "Start Recording"
-              }), (0, dN.jsx)(XO.b, {
+              }), (0, Ps.jsx)(Mn.c, {
                 noaAction: "recordGame"
               })]
             })
-          }), FN && (0, dN.jsx)("div", {
+          }), os && (0, Ps.jsx)("div", {
             className: "ReplayViewerCategoryHint",
-            children: gO.e.appCantSave.text
-          }), HN && !FN && (0, dN.jsx)("div", {
+            children: mn.e.appCantSave.text
+          }), bs && !os && (0, Ps.jsx)("div", {
             className: "ReplayViewerCategoryHint",
             children: "Recording is turned off in this game."
-          }), rN && !nN && !FN && (0, dN.jsx)("div", {
+          }), Us && !ws && !os && (0, Ps.jsx)("div", {
             className: "ReplayViewerCategoryHint",
             children: "Close Replay Mode to start recording."
           })]
-        }), (0, dN.jsxs)("div", {
+        }), (0, Ps.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [(0, dN.jsx)(GN.e, {
+          children: [(0, Ps.jsx)(Os.d, {
             label: "Enable clipping",
-            checked: NN.enableClipping,
-            disabled: !jN,
-            onClick: function(NN) {
-              jN && sN.d.setClientEscMenuOptions({
-                enableClipping: NN
+            checked: ss.enableClipping,
+            disabled: !ks,
+            onClick: function(ss) {
+              ks && Is.e.setClientEscMenuOptions({
+                enableClipping: ss
               })
             },
-            className: uN()({
-              SettingBoxDisabled: !jN
+            className: Es()({
+              SettingBoxDisabled: !ks
             })
-          }), (0, dN.jsx)(GN.i, {
+          }), (0, Ps.jsx)(Os.k, {
             name: "Clip duration (seconds)",
-            min: JO.i,
-            max: JO.e,
-            step: JO.c,
-            initValue: NN.clipDurationSeconds,
-            onChange: function(NN) {
-              sN.d.setClientEscMenuOptions({
-                clipDurationSeconds: NN
+            min: gn.k,
+            max: gn.g,
+            step: gn.b,
+            initValue: ss.clipDurationSeconds,
+            onChange: function(ss) {
+              Is.e.setClientEscMenuOptions({
+                clipDurationSeconds: ss
               })
             },
             circleInfoText: "Longer clip durations use more memory and may affect performance.",
-            disabled: !jN || !NN.enableClipping
+            disabled: !ks || !ss.enableClipping
           })]
-        }), (0, dN.jsxs)("div", {
+        }), (0, Ps.jsxs)("div", {
           className: "SettingBox",
-          children: [(0, dN.jsxs)(fN.f, {
+          children: [(0, Ps.jsxs)(Zs.h, {
             className: "ReplayViewerCategoryButton",
             onClick: function() {
-              TN && JN.gameBridge.send("saveClip", null)
+              Qs && rs.gameBridge.send("saveClip", null)
             },
-            disabled: !TN,
-            children: [(0, dN.jsx)("span", {
+            disabled: !Qs,
+            children: [(0, Ps.jsx)("span", {
               children: "Record clip"
-            }), (0, dN.jsx)(XO.b, {
+            }), (0, Ps.jsx)(Mn.c, {
               noaAction: "recordClip"
             })]
-          }), NN.enableClipping && !ON && jN && !nN && (0, dN.jsx)("div", {
+          }), ss.enableClipping && !ns && ks && !ws && (0, Ps.jsx)("div", {
             className: "ReplayViewerCategoryHint",
             children: "Clip buffer is filling \u2014 play for a moment, then save."
-          }), nN && (0, dN.jsx)("div", {
+          }), ws && (0, Ps.jsx)("div", {
             className: "ReplayViewerCategoryHint",
             children: "Clipping pauses while a full recording is active."
           })]
-        }), (0, dN.jsxs)("div", {
+        }), (0, Ps.jsxs)("div", {
           className: "SettingBox",
-          children: [(0, dN.jsxs)(fN.f, {
+          children: [(0, Ps.jsxs)(Zs.h, {
             className: "ReplayViewerCategoryButton",
             onClick: function() {
-              (0, RO.g)(!0), sN.d.set({
+              (0, Qn.j)(!0), Is.e.set({
                 openEverythingMenuName: null
               })
             },
-            disabled: KN,
-            children: [(0, dN.jsx)("span", {
+            disabled: Ks,
+            children: [(0, Ps.jsx)("span", {
               children: "Open Replay Mode"
-            }), (0, dN.jsx)(XO.b, {
+            }), (0, Ps.jsx)(Mn.c, {
               noaAction: "replayViewerOpen"
             })]
-          }), KN && (0, dN.jsx)("div", {
+          }), Ks && (0, Ps.jsx)("div", {
             className: "ReplayViewerCategoryHint",
             children: "Replay Mode is already open."
           })]
-        }), (0, dN.jsxs)("div", {
+        }), (0, Ps.jsxs)("div", {
           className: "SettingBox",
-          children: [(0, dN.jsx)("div", {
+          children: [(0, Ps.jsx)("div", {
             className: "ReplayViewerCategoryTutorialTitle",
             children: "How to use Replay Mode"
-          }), (0, dN.jsx)("iframe", {
+          }), (0, Ps.jsx)("iframe", {
             className: "ReplayViewerCategoryTutorial",
             src: "https://www.youtube.com/embed/-FsT0rNSuYA?playsinline=1&rel=0",
             title: "How to use Replay Mode",
@@ -3097,120 +3097,120 @@ export const modules = {
         })]
       })
     }));
-    var wO = eN(4736);
+    var Dn = Gs(4580);
 
-    function ZO() {
-      return Promise.all([eN.e(101), eN.e(163), eN.e(161), eN.e(158)]).then((() => eN(45788))).then((NN => ({
-        default: NN.ShaderPackCategory
-      })), (NN => (console.error("Failed to load the shader pack settings", NN), {
-        default: bO
+    function yn() {
+      return Promise.all([Gs.e(101), Gs.e(163), Gs.e(161), Gs.e(158)]).then((() => Gs(45506))).then((ss => ({
+        default: ss.ShaderPackCategory
+      })), (ss => (console.error("Failed to load the shader pack settings", ss), {
+        default: Fn
       })))
     }
 
-    function bO() {
+    function Fn() {
       const {
-        t: NN
-      } = (0, HN.D)();
-      return (0, dN.jsx)("div", {
+        t: ss
+      } = (0, bs.B)();
+      return (0, Ps.jsx)("div", {
         className: "SettingsMenuRightInner",
-        children: NN("shaderPack:tabLoadFailed")
+        children: ss("shaderPack:tabLoadFailed")
       })
     }
-    var GO = eN(1729),
-      sO = eN(880);
-    const cO = /party\s*voice/i;
-    let oO = !1;
+    var zn = Gs(1675),
+      On = Gs(824);
+    const In = /party\s*voice/i;
+    let en = !1;
 
-    function yO(NN) {
-      return Object.keys(NN).some((NN => NN.startsWith("__reactFiber$")))
+    function Bn(ss) {
+      return Object.keys(ss).some((ss => ss.startsWith("__reactFiber$")))
     }
-    const CO = ".MenuSideBarBody, .MenuSideBarSection";
+    const Hn = ".MenuSideBarBody, .MenuSideBarSection";
 
-    function MO(NN) {
-      var nN;
-      return (null !== (nN = NN.textContent) && void 0 !== nN ? nN : "").replace(/\s+/g, " ").trim()
+    function Tn(ss) {
+      var ws;
+      return (null !== (ws = ss.textContent) && void 0 !== ws ? ws : "").replace(/\s+/g, " ").trim()
     }
 
-    function DO(NN) {
-      for (const nN of function(NN) {
-          const nN = new Set;
-          for (const eN of NN.querySelectorAll(".MenuSideBarBodyTab, [data-pad-tab]")) nN.add(eN);
-          for (const eN of [NN, ...NN.querySelectorAll(CO)])
-            for (const NN of eN.children) nN.add(NN);
-          return [...nN]
-        }(NN))
-        if (!yO(nN) || !nN.matches(CO) && cO.test(MO(nN))) return nN;
+    function hn(ss) {
+      for (const ws of function(ss) {
+          const ws = new Set;
+          for (const Gs of ss.querySelectorAll(".MenuSideBarBodyTab, [data-pad-tab]")) ws.add(Gs);
+          for (const Gs of [ss, ...ss.querySelectorAll(Hn)])
+            for (const ss of Gs.children) ws.add(ss);
+          return [...ws]
+        }(ss))
+        if (!Bn(ws) || !ws.matches(Hn) && In.test(Tn(ws))) return ws;
       return null
     }
 
-    function pO(NN) {
-      return NN.replace(/[^A-Za-z0-9_.-]+/g, "_").replace(/^_+|_+$/g, "")
+    function Sn(ss) {
+      return ss.replace(/[^A-Za-z0-9_.-]+/g, "_").replace(/^_+|_+$/g, "")
     }
-    const vO = new Set(["STYLE", "SCRIPT", "TITLE"]);
+    const tn = new Set(["STYLE", "SCRIPT", "TITLE"]);
 
-    function IO(NN) {
-      const nN = document.createTreeWalker(NN, NodeFilter.SHOW_TEXT, {
-        acceptNode: NN => {
-          var nN, eN;
-          return vO.has(null !== (nN = null === (eN = NN.parentElement) || void 0 === eN ? void 0 : eN.tagName.toUpperCase()) && void 0 !== nN ? nN : "") ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT
+    function Rn(ss) {
+      const ws = document.createTreeWalker(ss, NodeFilter.SHOW_TEXT, {
+        acceptNode: ss => {
+          var ws, Gs;
+          return tn.has(null !== (ws = null === (Gs = ss.parentElement) || void 0 === Gs ? void 0 : Gs.tagName.toUpperCase()) && void 0 !== ws ? ws : "") ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT
         }
       });
-      for (let VN = nN.nextNode(); null !== VN; VN = nN.nextNode()) {
-        var eN;
-        const NN = (null !== (eN = VN.textContent) && void 0 !== eN ? eN : "").normalize("NFC").replace(/^[^\p{L}]+/u, "");
-        if ("" !== NN) {
-          var tN, ON;
-          return (null !== (tN = null === (ON = NN.match(/^[\p{L}\p{M}\s]*/u)) || void 0 === ON ? void 0 : ON[0]) && void 0 !== tN ? tN : "").split(/\s+/).filter(Boolean).slice(0, 2).join(" ")
+      for (let cs = ws.nextNode(); null !== cs; cs = ws.nextNode()) {
+        var Gs;
+        const ss = (null !== (Gs = cs.textContent) && void 0 !== Gs ? Gs : "").normalize("NFC").replace(/^[^\p{L}]+/u, "");
+        if ("" !== ss) {
+          var us, ns;
+          return (null !== (us = null === (ns = ss.match(/^[\p{L}\p{M}\s]*/u)) || void 0 === ns ? void 0 : ns[0]) && void 0 !== us ? us : "").split(/\s+/).filter(Boolean).slice(0, 2).join(" ")
         }
       }
       return ""
     }
 
-    function SO(NN, nN) {
-      const eN = pO(nN).slice(0, 40) || "blank";
-      return `${(pO(NN.toLowerCase())||"none").slice(0,Math.max(23,sO.Y-1-eN.length))}:${eN}`.slice(0, sO.Y)
+    function Wn(ss, ws) {
+      const Gs = Sn(ws).slice(0, 40) || "blank";
+      return `${(Sn(ss.toLowerCase())||"none").slice(0,Math.max(23,On.V-1-Gs.length))}:${Gs}`.slice(0, On.V)
     }
 
-    function kO(NN, nN) {
-      const eN = 10 ** nN;
-      return Math.round(NN * eN) / eN
+    function Vn(ss, ws) {
+      const Gs = 10 ** ws;
+      return Math.round(ss * Gs) / Gs
     }
 
-    function UO(NN, nN) {
-      return `${kO(NN,1)}x${kO(nN,1)}`
+    function Ln(ss, ws) {
+      return `${Vn(ss,1)}x${Vn(ws,1)}`
     }
 
-    function QO(NN, nN, eN, tN) {
-      return `${UO(NN,nN)}+${kO(eN,1)}+${kO(tN,1)}`
+    function pn(ss, ws, Gs, us) {
+      return `${Ln(ss,ws)}+${Vn(Gs,1)}+${Vn(us,1)}`
     }
 
-    function lO() {
-      var NN, nN;
-      const eN = [`inner ${UO(window.innerWidth,window.innerHeight)}`, `screen ${UO(window.screen.width,window.screen.height)}`],
-        tN = window.visualViewport;
-      tN && eN.push(`visual ${QO(tN.width,tN.height,tN.offsetLeft,tN.offsetTop)}@${kO(tN.scale,2)}`), eN.push(`dpr ${kO(window.devicePixelRatio,2)}`, "fullscreen " + ((0, Re.k)() ? "yes" : "no"));
-      const ON = null === (NN = window.screen.orientation) || void 0 === NN ? void 0 : NN.type;
-      ON && eN.push(`orientation ${ON}`);
-      const VN = null !== (nN = document.getElementById("wasm-game-canvas")) && void 0 !== nN ? nN : document.getElementById("noa-canvas");
-      if (VN) {
-        const NN = VN.getBoundingClientRect(),
-          nN = "hidden" === getComputedStyle(VN).visibility ? " hidden" : "";
-        eN.push(`canvas ${QO(NN.width,NN.height,NN.left,NN.top)}${nN}`)
-      } else eN.push("canvas none");
-      return eN.join(" ")
+    function vn() {
+      var ss, ws;
+      const Gs = [`inner ${Ln(window.innerWidth,window.innerHeight)}`, `screen ${Ln(window.screen.width,window.screen.height)}`],
+        us = window.visualViewport;
+      us && Gs.push(`visual ${pn(us.width,us.height,us.offsetLeft,us.offsetTop)}@${Vn(us.scale,2)}`), Gs.push(`dpr ${Vn(window.devicePixelRatio,2)}`, "fullscreen " + ((0, QG.m)() ? "yes" : "no"));
+      const ns = null === (ss = window.screen.orientation) || void 0 === ss ? void 0 : ss.type;
+      ns && Gs.push(`orientation ${ns}`);
+      const cs = null !== (ws = document.getElementById("wasm-game-canvas")) && void 0 !== ws ? ws : document.getElementById("noa-canvas");
+      if (cs) {
+        const ss = cs.getBoundingClientRect(),
+          ws = "hidden" === getComputedStyle(cs).visibility ? " hidden" : "";
+        Gs.push(`canvas ${pn(ss.width,ss.height,ss.left,ss.top)}${ws}`)
+      } else Gs.push("canvas none");
+      return Gs.join(" ")
     }
-    let xO = null;
-    const aO = ["bug", "feedback"],
-      PO = ["performance", "connection", "gameplay", "controls", "graphics", "ui", "audio", "account", "shop", "worlds", "social", "other"],
-      EO = ["idea", "balance", "like", "dislike", "other"],
-      mO = {
-        bug: PO,
-        feedback: EO
+    let Yn = null;
+    const an = ["bug", "feedback"],
+      fn = ["performance", "connection", "gameplay", "controls", "graphics", "ui", "audio", "account", "shop", "worlds", "social", "other"],
+      Nn = ["idea", "balance", "like", "dislike", "other"],
+      Xn = {
+        bug: fn,
+        feedback: Nn
       },
-      WO = ["minor", "moderate", "urgent"];
-    const zO = ["image/png", "image/jpeg", "image/webp"],
-      qO = [...zO, "video/mp4", "video/webm"];
-    const AO = {
+      An = ["minor", "moderate", "urgent"];
+    const dn = ["image/png", "image/jpeg", "image/webp"],
+      sc = [...dn, "video/mp4", "video/webm"];
+    const wc = {
         stringLength: 200,
         userAgentLength: 500,
         routeLength: 300,
@@ -3220,265 +3220,265 @@ export const modules = {
         recentErrorMessageLength: 300,
         recentErrorFieldLength: 100
       },
-      NV = ["disabled", "rateLimited", "textTooShort", "textTooLong", "badCategory", "badSeverity", "tooManyAttachments", "attachmentTooLarge", "attachmentTypeNotAllowed", "invalid"];
-    var nV = eN(37396),
-      eV = eN(1459);
-    const tV = 1024 * Number.parseInt("32KB", 10),
-      OV = ["recentErrors", "deviceLines"];
+      Gc = ["disabled", "rateLimited", "textTooShort", "textTooLong", "badCategory", "badSeverity", "tooManyAttachments", "attachmentTooLarge", "attachmentTypeNotAllowed", "invalid"];
+    var uc = Gs(37291),
+      nc = Gs(1412);
+    const cc = 1024 * Number.parseInt("32KB", 10),
+      Ec = ["recentErrors", "deviceLines"];
 
-    function VV(NN) {
-      var nN;
-      return (new TextEncoder).encode(null !== (nN = JSON.stringify(NN)) && void 0 !== nN ? nN : "").length
+    function Jc(ss) {
+      var ws;
+      return (new TextEncoder).encode(null !== (ws = JSON.stringify(ss)) && void 0 !== ws ? ws : "").length
     }
 
-    function uV(NN) {
-      let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : function() {
-          var NN, nN;
-          const eN = null !== (NN = null === (nN = MN.userContextManager.peekCurrentUserContext()) || void 0 === nN ? void 0 : nN.getMetricsCookies()) && void 0 !== NN ? NN : null;
-          return tV - (null === eN ? 4096 : VV(eN) + 512)
+    function Kc(ss) {
+      let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : function() {
+          var ss, ws;
+          const Gs = null !== (ss = null === (ws = hs.userContextManager.peekCurrentUserContext()) || void 0 === ws ? void 0 : ws.getMetricsCookies()) && void 0 !== ss ? ss : null;
+          return cc - (null === Gs ? 4096 : Jc(Gs) + 512)
         }(),
-        eN = NN;
-      for (const tN of OV) {
-        if (VV(eN) <= nN) break;
-        const NN = {
-          ...eN.context
+        Gs = ss;
+      for (const us of Ec) {
+        if (Jc(Gs) <= ws) break;
+        const ss = {
+          ...Gs.context
         };
-        delete NN[tN], eN = {
-          ...eN,
-          context: NN
+        delete ss[us], Gs = {
+          ...Gs,
+          context: ss
         }
       }
-      return eN
+      return Gs
     }
-    var KV = eN(748),
-      HV = eN(423),
-      FV = eN(1845),
-      fV = eN(2103),
-      rV = eN(5531),
-      dV = eN(1650),
-      LV = eN(1087);
-    async function BV(NN, nN) {
-      let eN;
-      const tN = new Promise((NN => {
-        eN = setTimeout((() => {
-          NN(!1)
-        }), nN)
+    var jc = Gs(710),
+      bc = Gs(394),
+      oc = Gs(1784),
+      Zc = Gs(2045),
+      Uc = Gs(5413),
+      Pc = Gs(1593),
+      xc = Gs(1013);
+    async function qc(ss, ws) {
+      let Gs;
+      const us = new Promise((ss => {
+        Gs = setTimeout((() => {
+          ss(!1)
+        }), ws)
       }));
       try {
-        return await Promise.race([NN.then((() => !0)), tN])
+        return await Promise.race([ss.then((() => !0)), us])
       } finally {
-        clearTimeout(eN)
+        clearTimeout(Gs)
       }
     }
-    var jV = eN(1079),
-      TV = eN(1655),
-      hV = eN(2228);
-    async function RV(NN) {
-      const nN = AO,
-        tN = (0, LV.f)(),
-        ON = {
-          build: "" === tN ? String(KV.b) : `${KV.b}+${tN}`,
-          client: ut.q.client,
-          site: CN.siteUsed,
-          userAgent: navigator.userAgent.slice(0, nN.userAgentLength),
-          language: Jn.f.get().getCurrentLanguageCode()
+    var kc = Gs(1005),
+      Qc = Gs(1601),
+      Mc = Gs(2153);
+    async function lc(ss) {
+      const ws = wc,
+        us = (0, xc.f)(),
+        ns = {
+          build: "" === us ? String(jc.e) : `${jc.e}+${us}`,
+          client: Eu.o.client,
+          site: Ts.siteUsed,
+          userAgent: navigator.userAgent.slice(0, ws.userAgentLength),
+          language: Dw.f.get().getCurrentLanguageCode()
         },
-        VN = (0, jV.peekVisitSessionId)();
-      null !== VN && (ON.visitSessionId = VN);
-      const uN = (0, FV.d)().route.slice(0, nN.routeLength);
-      "" !== uN && (ON.route = uN), ON.viewport = function() {
-        var NN;
-        return null !== (NN = xO) && void 0 !== NN ? NN : lO()
-      }().slice(0, nN.stringLength);
-      const KN = (0, rV.i)();
-      null !== KN && (ON.replayRecordingId = KN);
-      const HN = fV.appBridge.appHello;
-      if (HN) {
-        ON.app = {
-          platform: HN.platform
+        cs = (0, kc.peekVisitSessionId)();
+      null !== cs && (ns.visitSessionId = cs);
+      const Es = (0, oc.d)().route.slice(0, ws.routeLength);
+      "" !== Es && (ns.route = Es), ns.viewport = function() {
+        var ss;
+        return null !== (ss = Yn) && void 0 !== ss ? ss : vn()
+      }().slice(0, ws.stringLength);
+      const Ks = (0, Uc.e)();
+      null !== Ks && (ns.replayRecordingId = Ks);
+      const bs = Zc.appBridge.appHello;
+      if (bs) {
+        ns.app = {
+          platform: bs.platform
         };
-        const NN = [HN.appVersion, "" === HN.build ? "" : `(${HN.build})`].filter(Boolean).join(" ");
-        "" !== NN && (ON.app.version = NN.slice(0, nN.stringLength))
+        const ss = [bs.appVersion, "" === bs.build ? "" : `(${bs.build})`].filter(Boolean).join(" ");
+        "" !== ss && (ns.app.version = ss.slice(0, ws.stringLength))
       }
-      const FN = (0, TV.i)();
-      null !== FN.renderBackend && (ON.renderBackend = FN.renderBackend.slice(0, nN.stringLength));
-      const fN = (0, dV.b)();
-      if (null !== fN.gameNameWithVariation) {
-        ON.game = fN.gameNameWithVariation, null !== fN.lobbyName && (ON.lobby = (0, HV.E)(fN.lobbyName) ? String(fN.lobbyName) : "private");
-        const NN = function(NN) {
-          if (null !== NN) try {
-            return new URL(NN).host || void 0
+      const os = (0, Qc.g)();
+      null !== os.renderBackend && (ns.renderBackend = os.renderBackend.slice(0, ws.stringLength));
+      const Zs = (0, Pc.b)();
+      if (null !== Zs.gameNameWithVariation) {
+        ns.game = Zs.gameNameWithVariation, null !== Zs.lobbyName && (ns.lobby = (0, bc.C)(Zs.lobbyName) ? String(Zs.lobbyName) : "private");
+        const ss = function(ss) {
+          if (null !== ss) try {
+            return new URL(ss).host || void 0
           } catch {
             return
           }
-        }(fN.websocketUrl);
-        void 0 !== NN && (ON.serverId = NN.slice(0, nN.stringLength)), null !== FN.fps && (ON.fps = Math.round(10 * FN.fps) / 10), null !== FN.pingMs && (ON.pingMs = Math.round(FN.pingMs))
-      } else void 0 !== NN && "" !== NN && (ON.game = NN.slice(0, nN.stringLength));
-      const rN = function() {
-        const NN = AO.recentErrorFieldLength;
-        return (0, hV.n)().slice(-AO.recentErrors).map((nN => {
+        }(Zs.websocketUrl);
+        void 0 !== ss && (ns.serverId = ss.slice(0, ws.stringLength)), null !== os.fps && (ns.fps = Math.round(10 * os.fps) / 10), null !== os.pingMs && (ns.pingMs = Math.round(os.pingMs))
+      } else void 0 !== ss && "" !== ss && (ns.game = ss.slice(0, ws.stringLength));
+      const Us = function() {
+        const ss = wc.recentErrorFieldLength;
+        return (0, Mc.l)().slice(-wc.recentErrors).map((ws => {
           let {
-            atMs: eN,
-            kind: tN,
-            code: ON,
-            message: VN,
-            fingerprint: uN
-          } = nN;
-          const KN = {
-            atMs: Math.round(eN),
-            kind: tN.slice(0, NN),
-            code: ON.slice(0, NN),
-            message: VN
+            atMs: Gs,
+            kind: us,
+            code: ns,
+            message: cs,
+            fingerprint: Es
+          } = ws;
+          const Ks = {
+            atMs: Math.round(Gs),
+            kind: us.slice(0, ss),
+            code: ns.slice(0, ss),
+            message: cs
           };
-          return null !== uN && (KN.fingerprint = uN), KN
+          return null !== Es && (Ks.fingerprint = Es), Ks
         }))
       }();
-      rN.length > 0 && (ON.recentErrors = rN);
-      const dN = await async function() {
-        let NN;
-        return await BV((async () => {
-          const nN = await eN.e(38).then((() => eN(37156)));
-          await BV(nN.clientHintsRead, 300), NN = nN.debugDeviceLines().slice(0, AO.deviceLines).map((NN => NN.slice(0, AO.deviceLineLength)))
-        })().catch((NN => {
-          console.warn("The player report's device lines didn't load", NN)
-        })), 1500), NN
+      Us.length > 0 && (ns.recentErrors = Us);
+      const Ps = await async function() {
+        let ss;
+        return await qc((async () => {
+          const ws = await Gs.e(38).then((() => Gs(37037)));
+          await qc(ws.clientHintsRead, 300), ss = ws.debugDeviceLines().slice(0, wc.deviceLines).map((ss => ss.slice(0, wc.deviceLineLength)))
+        })().catch((ss => {
+          console.warn("The player report's device lines didn't load", ss)
+        })), 1500), ss
       }();
-      return void 0 !== dN && (ON.deviceLines = dN), ON
+      return void 0 !== Ps && (ns.deviceLines = Ps), ns
     }
-    var XV = eN(980),
-      YV = eN(1596);
-    let gV = null,
-      JV = !1,
-      iV = null,
-      wV = 0;
-    const ZV = new Set;
+    var Cc = Gs(924),
+      mc = Gs(1546);
+    let gc = null,
+      rc = !1,
+      Dc = null,
+      yc = 0;
+    const Fc = new Set;
 
-    function bV() {
-      return !0 === gV && !JV
+    function zc() {
+      return !0 === gc && !rc
     }
 
-    function GV() {
-      for (const nN of [...ZV]) try {
-        nN()
-      } catch (NN) {
-        console.warn("A player report listener threw", NN)
+    function Oc() {
+      for (const ws of [...Fc]) try {
+        ws()
+      } catch (ss) {
+        console.warn("A player report listener threw", ss)
       }
     }
 
-    function sV() {
-      return null !== iV || null !== gV || performance.now() < wV || (iV = (0, YV.i)(XV.B).catch((NN => (console.warn("The player reports flag couldn't be read", NN), null))).then((NN => {
-        if (iV = null, null === NN) return void(wV = performance.now() + 6e4);
-        const nN = bV();
-        gV = NN, bV() !== nN && GV()
-      }))), bV()
+    function Ic() {
+      return null !== Dc || null !== gc || performance.now() < yc || (Dc = (0, mc.m)(Cc.y).catch((ss => (console.warn("The player reports flag couldn't be read", ss), null))).then((ss => {
+        if (Dc = null, null === ss) return void(yc = performance.now() + 6e4);
+        const ws = zc();
+        gc = ss, zc() !== ws && Oc()
+      }))), zc()
     }
 
-    function cV(NN) {
+    function ec(ss) {
       const {
-        maxAttachments: nN,
-        contentTypes: eN
-      } = function(NN) {
-        return NN ? {
+        maxAttachments: ws,
+        contentTypes: Gs
+      } = function(ss) {
+        return ss ? {
           maxAttachments: 2,
-          contentTypes: zO
+          contentTypes: dn
         } : {
           maxAttachments: 5,
-          contentTypes: qO
+          contentTypes: sc
         }
-      }(NN);
+      }(ss);
       return {
-        maxFiles: nN,
-        contentTypes: eN,
+        maxFiles: ws,
+        contentTypes: Gs,
         maxFileBytes: 10485760,
         minTextLength: 10,
         maxTextLength: 1e3
       }
     }
 
-    function oV() {
-      return cV(function() {
-        var NN;
-        const nN = null === (NN = MN.userContextManager.peekCurrentUserContext()) || void 0 === NN ? void 0 : NN.signedInAccountId();
-        return void 0 === nN || null === nN
+    function Bc() {
+      return ec(function() {
+        var ss;
+        const ws = null === (ss = hs.userContextManager.peekCurrentUserContext()) || void 0 === ss ? void 0 : ss.signedInAccountId();
+        return void 0 === ws || null === ws
       }())
     }
 
-    function yV(NN, nN) {
+    function Hc(ss, ws) {
       let {
-        kind: eN,
-        category: tN,
-        severity: ON,
-        text: VN,
-        files: uN
-      } = NN;
-      if (!(eN in mO)) return "invalid";
-      if (!mO[eN].includes(tN)) return "badCategory";
-      if (! function(NN, nN) {
-          return void 0 === nN || null === nN ? "bug" !== NN : WO.includes(nN)
-        }(eN, ON)) return "badSeverity";
-      if (VN.length < nN.minTextLength) return "textTooShort";
-      if (VN.length > nN.maxTextLength) return "textTooLong";
-      if (uN.length > nN.maxFiles) return "tooManyAttachments";
-      for (const KN of uN) {
-        if (!nN.contentTypes.includes(KN.type)) return "attachmentTypeNotAllowed";
-        if (KN.size < 1) return "invalid";
-        if (KN.size > nN.maxFileBytes) return "attachmentTooLarge"
+        kind: Gs,
+        category: us,
+        severity: ns,
+        text: cs,
+        files: Es
+      } = ss;
+      if (!(Gs in Xn)) return "invalid";
+      if (!Xn[Gs].includes(us)) return "badCategory";
+      if (! function(ss, ws) {
+          return void 0 === ws || null === ws ? "bug" !== ss : An.includes(ws)
+        }(Gs, ns)) return "badSeverity";
+      if (cs.length < ws.minTextLength) return "textTooShort";
+      if (cs.length > ws.maxTextLength) return "textTooLong";
+      if (Es.length > ws.maxFiles) return "tooManyAttachments";
+      for (const Ks of Es) {
+        if (!ws.contentTypes.includes(Ks.type)) return "attachmentTypeNotAllowed";
+        if (Ks.size < 1) return "invalid";
+        if (Ks.size > ws.maxFileBytes) return "attachmentTooLarge"
       }
       return null
     }
-    async function CV(NN, nN) {
-      const eN = new Set,
-        tN = new Set;
-      return await Promise.all(NN.map((async NN => {
-        const ON = nN[NN.index];
-        void 0 === ON || tN.has(NN.index) || (tN.add(NN.index), await async function(NN, nN) {
+    async function Tc(ss, ws) {
+      const Gs = new Set,
+        us = new Set;
+      return await Promise.all(ss.map((async ss => {
+        const ns = ws[ss.index];
+        void 0 === ns || us.has(ss.index) || (us.add(ss.index), await async function(ss, ws) {
           try {
-            const eN = await fetch(NN.uploadUrl, {
+            const Gs = await fetch(ss.uploadUrl, {
                 method: "PUT",
-                headers: NN.headers,
-                body: nN,
+                headers: ss.headers,
+                body: ws,
                 credentials: "omit",
                 referrerPolicy: "no-referrer",
-                signal: (0, eV.x)(nV.t + (0, nV.v)(nN.size))
+                signal: (0, nc.x)(uc.t + (0, uc.x)(ws.size))
               }),
-              tN = eN.ok || 412 === eN.status;
-            return tN || console.warn(`A player report attachment's upload was answered ${eN.status}`), tN
-          } catch (eN) {
-            return console.warn("A player report attachment didn't upload", eN instanceof Error ? eN.name : ""), !1
+              us = Gs.ok || 412 === Gs.status;
+            return us || console.warn(`A player report attachment's upload was answered ${Gs.status}`), us
+          } catch (Gs) {
+            return console.warn("A player report attachment didn't upload", Gs instanceof Error ? Gs.name : ""), !1
           }
-        }(NN, ON) && eN.add(NN.index))
-      }))), nN.flatMap(((NN, nN) => eN.has(nN) ? [] : [nN]))
+        }(ss, ns) && Gs.add(ss.index))
+      }))), ws.flatMap(((ss, ws) => Gs.has(ws) ? [] : [ws]))
     }
 
-    function MV(NN) {
-      if (!(NN instanceof AN.e)) return {
+    function hc(ss) {
+      if (!(ss instanceof ww.c)) return {
         ok: !1,
         reason: "failed"
       };
-      if (435 === NN.httpCode) {
-        const nN = NN.responseBody,
-          eN = function(NN) {
-            return "string" === typeof NN && NV.includes(NN)
-          }(null === nN || void 0 === nN ? void 0 : nN.reason) ? nN.reason : "invalid";
-        return "disabled" === eN ? (function() {
-          const NN = bV();
-          JV = !0, NN && GV()
+      if (435 === ss.httpCode) {
+        const ws = ss.responseBody,
+          Gs = function(ss) {
+            return "string" === typeof ss && Gc.includes(ss)
+          }(null === ws || void 0 === ws ? void 0 : ws.reason) ? ws.reason : "invalid";
+        return "disabled" === Gs ? (function() {
+          const ss = zc();
+          rc = !0, ss && Oc()
         }(), {
           ok: !1,
-          reason: eN
-        }) : "rateLimited" === eN ? {
+          reason: Gs
+        }) : "rateLimited" === Gs ? {
           ok: !1,
-          reason: eN
+          reason: Gs
         } : {
           ok: !1,
           reason: "refused",
-          refusal: eN
+          refusal: Gs
         }
       }
-      return 429 === NN.httpCode ? {
+      return 429 === ss.httpCode ? {
         ok: !1,
         reason: "rateLimited"
-      } : 413 === NN.httpCode || 400 === NN.httpCode ? {
+      } : 413 === ss.httpCode || 400 === ss.httpCode ? {
         ok: !1,
         reason: "refused",
         refusal: "invalid"
@@ -3488,73 +3488,73 @@ export const modules = {
       }
     }
 
-    function DV(NN) {
-      return (0, MN.postJsonWithMetricsCookiesAndJsonResponse)(`${An.clientSideServerUrls.indexUrl}/index/player-report/submit`, NN, {
+    function Sc(ss) {
+      return (0, hs.postJsonWithMetricsCookiesAndJsonResponse)(`${iw.clientSideServerUrls.indexUrl}/index/player-report/submit`, ss, {
         retries: 0
       })
     }
-    async function pV(NN) {
+    async function tc(ss) {
       try {
-        if (!1 === gV || JV) return {
+        if (!1 === gc || rc) return {
           ok: !1,
           reason: "disabled"
         };
-        const eN = {
-            ...NN,
-            text: NN.text.trim(),
-            files: [...NN.files]
+        const Gs = {
+            ...ss,
+            text: ss.text.trim(),
+            files: [...ss.files]
           },
-          tN = yV(eN, oV());
-        if (null !== tN) return {
+          us = Hc(Gs, Bc());
+        if (null !== us) return {
           ok: !1,
           reason: "refused",
-          refusal: tN
+          refusal: us
         };
-        const ON = eN.files.map((NN => ({
-            contentType: NN.type,
-            byteLength: NN.size
+        const ns = Gs.files.map((ss => ({
+            contentType: ss.type,
+            byteLength: ss.size
           }))),
-          VN = await RV(eN.game).catch((NN => (console.warn("A player report's context couldn't be read", NN), {}))),
-          uN = {
-            kind: eN.kind,
-            category: eN.category,
-            text: eN.text,
-            attachments: ON,
-            context: VN
+          cs = await lc(Gs.game).catch((ss => (console.warn("A player report's context couldn't be read", ss), {}))),
+          Es = {
+            kind: Gs.kind,
+            category: Gs.category,
+            text: Gs.text,
+            attachments: ns,
+            context: cs
           };
-        let KN;
-        void 0 !== eN.severity && (uN.severity = eN.severity);
+        let Ks;
+        void 0 !== Gs.severity && (Es.severity = Gs.severity);
         try {
-          KN = await async function(NN) {
-            const nN = uV(NN);
+          Ks = await async function(ss) {
+            const ws = Kc(ss);
             try {
-              return await DV(nN)
-            } catch (eN) {
-              const tN = uV(NN, 0);
-              if (!(eN instanceof AN.e) || 413 !== eN.httpCode || JSON.stringify(tN) === JSON.stringify(nN)) throw eN;
-              return await DV(tN)
+              return await Sc(ws)
+            } catch (Gs) {
+              const us = Kc(ss, 0);
+              if (!(Gs instanceof ww.c) || 413 !== Gs.httpCode || JSON.stringify(us) === JSON.stringify(ws)) throw Gs;
+              return await Sc(us)
             }
-          }(uN)
-        } catch (nN) {
-          return MV(nN)
+          }(Es)
+        } catch (ws) {
+          return hc(ws)
         }
-        const HN = !0 === KN.attachmentsRefused,
-          FN = HN ? [] : await CV(Array.isArray(KN.uploads) ? KN.uploads : [], eN.files);
+        const bs = !0 === Ks.attachmentsRefused,
+          os = bs ? [] : await Tc(Array.isArray(Ks.uploads) ? Ks.uploads : [], Gs.files);
         return {
           ok: !0,
-          reportId: String(KN.reportId),
-          attachmentsFailed: FN.length,
-          attachmentsRefused: HN
+          reportId: String(Ks.reportId),
+          attachmentsFailed: os.length,
+          attachmentsRefused: bs
         }
-      } catch (eN) {
-        return console.warn("A player report couldn't be sent", eN instanceof Error ? eN.name : ""), {
+      } catch (Gs) {
+        return console.warn("A player report couldn't be sent", Gs instanceof Error ? Gs.name : ""), {
           ok: !1,
           reason: "failed"
         }
       }
     }
-    var vV = eN(4695);
-    const IV = {
+    var Rc = Gs(4546);
+    const Wc = {
       kind: "bug",
       categories: {
         bug: null,
@@ -3567,48 +3567,48 @@ export const modules = {
       text: "",
       game: ""
     };
-    let SV = IV,
-      kV = null,
-      UV = 0;
+    let Vc = Wc,
+      Lc = null,
+      pc = 0;
 
-    function QV() {
-      var NN;
-      const nN = MN.userContextManager.peekCurrentUserContextOwner();
-      return null === nN ? null : null !== (NN = nN.signedInAccountId()) && void 0 !== NN ? NN : "guest"
+    function vc() {
+      var ss;
+      const ws = hs.userContextManager.peekCurrentUserContextOwner();
+      return null === ws ? null : null !== (ss = ws.signedInAccountId()) && void 0 !== ss ? ss : "guest"
     }
 
-    function lV(NN, nN) {
-      return NN.kind === nN.kind && NN.categories.bug === nN.categories.bug && NN.categories.feedback === nN.categories.feedback && NN.severities.bug === nN.severities.bug && NN.severities.feedback === nN.severities.feedback && NN.text === nN.text && NN.game === nN.game
+    function Yc(ss, ws) {
+      return ss.kind === ws.kind && ss.categories.bug === ws.categories.bug && ss.categories.feedback === ws.categories.feedback && ss.severities.bug === ws.severities.bug && ss.severities.feedback === ws.severities.feedback && ss.text === ws.text && ss.game === ws.game
     }
 
-    function xV() {
-      const NN = QV();
-      return null !== NN && null !== kV && NN !== kV && PV(), {
-        opened: SV,
-        owner: null !== NN && void 0 !== NN ? NN : kV,
-        confirmedSends: UV
+    function ac() {
+      const ss = vc();
+      return null !== ss && null !== Lc && ss !== Lc && Nc(), {
+        opened: Vc,
+        owner: null !== ss && void 0 !== ss ? ss : Lc,
+        confirmedSends: pc
       }
     }
 
-    function aV(NN, nN) {
-      SV = function(NN) {
+    function fc(ss, ws) {
+      Vc = function(ss) {
         let {
-          categories: nN,
-          text: eN,
-          game: tN
-        } = NN;
-        return null === nN.bug && null === nN.feedback && "" === eN && "" === tN
-      }(NN) ? IV : NN, kV = null !== nN && void 0 !== nN ? nN : QV()
+          categories: ws,
+          text: Gs,
+          game: us
+        } = ss;
+        return null === ws.bug && null === ws.feedback && "" === Gs && "" === us
+      }(ss) ? Wc : ss, Lc = null !== ws && void 0 !== ws ? ws : vc()
     }
 
-    function PV() {
-      SV = IV, kV = null
+    function Nc() {
+      Vc = Wc, Lc = null
     }
-    const EV = {
+    const Xc = {
         bug: "feedback:kindBug",
         feedback: "feedback:kindFeedback"
       },
-      mV = {
+      Ac = {
         performance: "feedback:bugPerformance",
         connection: "feedback:bugConnection",
         gameplay: "feedback:bugGameplay",
@@ -3622,36 +3622,36 @@ export const modules = {
         social: "feedback:bugSocial",
         other: "feedback:other"
       },
-      WV = {
+      dc = {
         idea: "feedback:feedbackIdea",
         balance: "feedback:feedbackBalance",
         like: "feedback:feedbackLike",
         dislike: "feedback:feedbackDislike",
         other: "feedback:other"
       },
-      zV = {
+      ic = {
         minor: "feedback:severityMinor",
         moderate: "feedback:severityModerate",
         urgent: "feedback:severityUrgent"
       },
-      qV = {
+      sE = {
         bug: "feedback:describeBug",
         feedback: "feedback:describeFeedback"
       },
-      AV = 1048576;
+      wE = 1048576;
 
-    function Nu(NN) {
-      return NN.contentTypes.some((NN => NN.startsWith("video/")))
+    function GE(ss) {
+      return ss.contentTypes.some((ss => ss.startsWith("video/")))
     }
 
-    function nu(NN) {
+    function uE(ss) {
       return {
-        min: String(NN.minTextLength),
-        max: String(NN.maxFiles),
-        size: String(Math.floor(NN.maxFileBytes / AV))
+        min: String(ss.minTextLength),
+        max: String(ss.maxFiles),
+        size: String(Math.floor(ss.maxFileBytes / wE))
       }
     }
-    const eu = {
+    const nE = {
       textTooShort: "feedback:tooShort",
       textTooLong: "feedback:invalid",
       badCategory: "feedback:invalid",
@@ -3662,11 +3662,11 @@ export const modules = {
       invalid: "feedback:invalid"
     };
 
-    function tu(NN, nN) {
-      return "attachmentTypeNotAllowed" !== NN || Nu(nN) ? eu[NN] : "feedback:fileTypeImages"
+    function cE(ss, ws) {
+      return "attachmentTypeNotAllowed" !== ss || GE(ws) ? nE[ss] : "feedback:fileTypeImages"
     }
-    var Ou = eN(5587);
-    const Vu = {
+    var EE = Gs(5461);
+    const JE = {
       png: "image/png",
       jpg: "image/jpeg",
       jpeg: "image/jpeg",
@@ -3675,753 +3675,753 @@ export const modules = {
       webm: "video/webm"
     };
 
-    function uu(NN) {
-      var nN;
-      const eN = null === (nN = /\.([a-z0-9]+)$/i.exec(NN.name)) || void 0 === nN ? void 0 : nN[1].toLowerCase(),
-        tN = "" === NN.type && void 0 !== eN ? Vu[eN] : void 0;
-      return void 0 === tN ? NN : new File([NN], NN.name, {
-        type: tN,
-        lastModified: NN.lastModified
+    function KE(ss) {
+      var ws;
+      const Gs = null === (ws = /\.([a-z0-9]+)$/i.exec(ss.name)) || void 0 === ws ? void 0 : ws[1].toLowerCase(),
+        us = "" === ss.type && void 0 !== Gs ? JE[Gs] : void 0;
+      return void 0 === us ? ss : new File([ss], ss.name, {
+        type: us,
+        lastModified: ss.lastModified
       })
     }
 
-    function Ku(NN, nN) {
-      return NN.contentTypes.some((NN => NN === nN))
+    function jE(ss, ws) {
+      return ss.contentTypes.some((ss => ss === ws))
     }
 
-    function Hu(NN) {
+    function bE(ss) {
       let {
-        files: nN,
-        onChange: eN,
-        limits: ON,
-        disabled: VN
-      } = NN;
+        files: ws,
+        onChange: Gs,
+        limits: ns,
+        disabled: cs
+      } = ss;
       const {
-        t: uN
-      } = (0, HN.D)(), FN = (0, tN.useRef)(null), [rN, LN] = (0, tN.useState)(null), BN = nu(ON);
-      return (0, dN.jsxs)("div", {
+        t: Es
+      } = (0, bs.B)(), os = (0, us.useRef)(null), [Us, xs] = (0, us.useState)(null), qs = uE(ns);
+      return (0, Ps.jsxs)("div", {
         className: "PlayerFeedbackAttachments",
-        children: [(0, dN.jsxs)("div", {
+        children: [(0, Ps.jsxs)("div", {
           className: "PlayerFeedbackAttachRow",
-          children: [(0, dN.jsxs)("div", {
+          children: [(0, Ps.jsxs)("div", {
             className: "PlayerFeedbackHint",
-            children: [Nu(ON) && uN("feedback:attachHintClips", BN), !Nu(ON) && uN("feedback:attachHintImages", BN)]
-          }), (0, dN.jsx)("input", {
-            ref: FN,
+            children: [GE(ns) && Es("feedback:attachHintClips", qs), !GE(ns) && Es("feedback:attachHintImages", qs)]
+          }), (0, Ps.jsx)("input", {
+            ref: os,
             type: "file",
-            accept: ON.contentTypes.join(","),
+            accept: ns.contentTypes.join(","),
             multiple: !0,
             hidden: !0,
-            onChange: NN => {
-              var tN;
-              const VN = Array.from(null !== (tN = NN.target.files) && void 0 !== tN ? tN : []);
-              NN.target.value = "";
-              const uN = function(NN, nN, eN) {
-                const tN = [...NN];
-                let ON = null;
-                for (const VN of nN.map(uu)) {
-                  let NN = null;
-                  Ku(eN, VN.type) ? 0 === VN.size ? NN = "invalid" : VN.size > eN.maxFileBytes ? NN = "attachmentTooLarge" : tN.length >= eN.maxFiles && (NN = "tooManyAttachments") : NN = "attachmentTypeNotAllowed", null === NN ? tN.push(VN) : ON ??= NN
+            onChange: ss => {
+              var us;
+              const cs = Array.from(null !== (us = ss.target.files) && void 0 !== us ? us : []);
+              ss.target.value = "";
+              const Es = function(ss, ws, Gs) {
+                const us = [...ss];
+                let ns = null;
+                for (const cs of ws.map(KE)) {
+                  let ss = null;
+                  jE(Gs, cs.type) ? 0 === cs.size ? ss = "invalid" : cs.size > Gs.maxFileBytes ? ss = "attachmentTooLarge" : us.length >= Gs.maxFiles && (ss = "tooManyAttachments") : ss = "attachmentTypeNotAllowed", null === ss ? us.push(cs) : ns ??= ss
                 }
                 return {
-                  files: tN,
-                  refusal: ON
+                  files: us,
+                  refusal: ns
                 }
-              }(nN, VN, ON);
-              LN(uN.refusal), eN(uN.files)
+              }(ws, cs, ns);
+              xs(Es.refusal), Gs(Es.files)
             }
-          }), (0, dN.jsx)(fN.f, {
+          }), (0, Ps.jsx)(Zs.h, {
             className: "PlayerFeedbackAttachButton",
-            disabled: VN || nN.length >= ON.maxFiles,
+            disabled: cs || ws.length >= ns.maxFiles,
             padMouseOnly: !0,
             onClick: () => {
-              (0, Ou.h)(FN.current)
+              (0, EE.f)(os.current)
             },
-            children: uN("feedback:attach")
+            children: Es("feedback:attach")
           })]
-        }), nN.length > 0 && (0, dN.jsx)("ul", {
+        }), ws.length > 0 && (0, Ps.jsx)("ul", {
           className: "PlayerFeedbackFiles",
           "data-replay-redact": !0,
-          children: nN.map(((NN, tN) => {
-            return (0, dN.jsxs)("li", {
+          children: ws.map(((ss, us) => {
+            return (0, Ps.jsxs)("li", {
               className: "PlayerFeedbackFile",
-              children: [(0, dN.jsx)("span", {
+              children: [(0, Ps.jsx)("span", {
                 className: "PlayerFeedbackFileName",
-                children: NN.name
-              }), (0, dN.jsx)("span", {
+                children: ss.name
+              }), (0, Ps.jsx)("span", {
                 className: "PlayerFeedbackFileSize",
-                children: (ON = NN.size, ON >= AV ? `${(ON/AV).toFixed(1)} MB` : `${Math.max(1,Math.round(ON/1024))} KB`)
-              }), (0, dN.jsx)("button", {
+                children: (ns = ss.size, ns >= wE ? `${(ns/wE).toFixed(1)} MB` : `${Math.max(1,Math.round(ns/1024))} KB`)
+              }), (0, Ps.jsx)("button", {
                 type: "button",
                 className: "PlayerFeedbackFileRemove",
-                "aria-label": uN("feedback:removeFile", {
-                  name: NN.name
+                "aria-label": Es("feedback:removeFile", {
+                  name: ss.name
                 }),
                 onClick: () => {
-                  LN(null), eN(nN.filter(((NN, nN) => nN !== tN)))
+                  xs(null), Gs(ws.filter(((ss, ws) => ws !== us)))
                 },
-                children: (0, dN.jsx)(KN.d, {
+                children: (0, Ps.jsx)(Ks.e, {
                   name: "xmark"
                 })
               })]
-            }, `${tN}:${NN.name}`);
-            var ON
+            }, `${us}:${ss.name}`);
+            var ns
           }))
-        }), null !== rN && (0, dN.jsx)("div", {
+        }), null !== Us && (0, Ps.jsx)("div", {
           className: "PlayerFeedbackFileRefusal",
           role: "alert",
-          children: uN(tu(rN, ON), BN)
+          children: Es(cE(Us, ns), qs)
         })]
       })
     }
 
-    function Fu(NN, nN) {
-      return NN.attachmentsRefused && nN > 0 ? "feedback:sentWithoutAttachments" : NN.attachmentsFailed > 0 ? "feedback:sentAttachmentFailed" : "feedback:sent"
+    function oE(ss, ws) {
+      return ss.attachmentsRefused && ws > 0 ? "feedback:sentWithoutAttachments" : ss.attachmentsFailed > 0 ? "feedback:sentAttachmentFailed" : "feedback:sent"
     }
 
-    function fu(NN) {
+    function ZE(ss) {
       let {
-        shown: nN,
-        onSent: eN
-      } = NN;
+        shown: ws,
+        onSent: Gs
+      } = ss;
       const {
-        t: ON
-      } = (0, HN.D)(), {
-        gameState: VN
-      } = (0, sN.s)(["gameState"]), uN = oV(), [KN] = (0, tN.useState)(xV), {
-        opened: FN
-      } = KN, [rN, LN] = (0, tN.useState)(FN.kind), [BN, jN] = (0, tN.useState)(FN.categories), [TN, hN] = (0, tN.useState)(FN.severities), [RN, XN] = (0, tN.useState)(FN.text), [YN, JN] = (0, tN.useState)(FN.game), [iN, wN] = (0, tN.useState)([]), [bN, GN] = (0, tN.useState)(!1), [cN, oN] = (0, tN.useState)(null), [yN, CN] = (0, tN.useState)(0), MN = (0, tN.useRef)(!0), DN = (0, tN.useRef)(nN);
-      DN.current = nN;
-      const pN = (0, tN.useRef)(!1),
-        vN = (0, tN.useRef)(FN);
-      vN.current = {
-        kind: rN,
-        categories: BN,
-        severities: TN,
-        text: RN,
-        game: YN
-      }, (0, tN.useEffect)((() => () => {
-        MN.current = !1, pN.current || function(NN, nN) {
-          nN.confirmedSends !== UV && lV(NN, nN.opened) || aV(NN, nN.owner)
-        }(vN.current, KN)
-      }), [KN]);
-      const IN = "bug" === rN,
-        SN = BN[rN],
-        kN = TN[rN],
-        UN = RN.trim(),
-        QN = UN.length >= uN.minTextLength,
-        lN = null !== SN && QN && !bN,
-        xN = "inGame" !== VN,
-        aN = !(0, gN.isMobileApp)(),
-        PN = nu(uN),
-        EN = async () => {
-          if (null === SN || !lN) return;
-          GN(!0), oN(null);
-          const NN = YN.trim(),
-            nN = {
-              kind: rN,
-              category: SN,
-              ...null === kN ? {} : {
-                severity: kN
+        t: ns
+      } = (0, bs.B)(), {
+        gameState: cs
+      } = (0, Is.t)(["gameState"]), Es = Bc(), [Ks] = (0, us.useState)(ac), {
+        opened: os
+      } = Ks, [Us, xs] = (0, us.useState)(os.kind), [qs, ks] = (0, us.useState)(os.categories), [Qs, Ms] = (0, us.useState)(os.severities), [ls, Cs] = (0, us.useState)(os.text), [ms, rs] = (0, us.useState)(os.game), [Ds, ys] = (0, us.useState)([]), [zs, Os] = (0, us.useState)(!1), [es, Bs] = (0, us.useState)(null), [Hs, Ts] = (0, us.useState)(0), hs = (0, us.useRef)(!0), Ss = (0, us.useRef)(ws);
+      Ss.current = ws;
+      const ts = (0, us.useRef)(!1),
+        Rs = (0, us.useRef)(os);
+      Rs.current = {
+        kind: Us,
+        categories: qs,
+        severities: Qs,
+        text: ls,
+        game: ms
+      }, (0, us.useEffect)((() => () => {
+        hs.current = !1, ts.current || function(ss, ws) {
+          ws.confirmedSends !== pc && Yc(ss, ws.opened) || fc(ss, ws.owner)
+        }(Rs.current, Ks)
+      }), [Ks]);
+      const Ws = "bug" === Us,
+        Vs = qs[Us],
+        Ls = Qs[Us],
+        ps = ls.trim(),
+        vs = ps.length >= Es.minTextLength,
+        Ys = null !== Vs && vs && !zs,
+        as = "inGame" !== cs,
+        fs = !(0, gs.isMobileApp)(),
+        Ns = uE(Es),
+        Xs = async () => {
+          if (null === Vs || !Ys) return;
+          Os(!0), Bs(null);
+          const ss = ms.trim(),
+            ws = {
+              kind: Us,
+              category: Vs,
+              ...null === Ls ? {} : {
+                severity: Ls
               },
-              text: UN,
-              files: iN,
-              ...xN && "" !== NN ? {
-                game: NN
+              text: ps,
+              files: Ds,
+              ...as && "" !== ss ? {
+                game: ss
               } : {}
             },
-            tN = vN.current;
-          let ON;
-          pN.current = !0, aV(tN, KN.owner);
+            us = Rs.current;
+          let ns;
+          ts.current = !0, fc(us, Ks.owner);
           try {
-            ON = await pV(nN)
-          } catch (HN) {
-            console.warn("The feedback form's report threw", HN), ON = {
+            ns = await tc(ws)
+          } catch (bs) {
+            console.warn("The feedback form's report threw", bs), ns = {
               ok: !1,
               reason: "failed"
             }
           }
-          if (!0 === ON.ok) return UV++, lV(SV, tN) && PV(), pe.i.showMessage({
-            translationKey: Fu(ON, iN.length)
-          }), void eN();
-          if (!MN.current || !DN.current) {
-            const NN = "disabled" === ON.reason ? "feedback:disabled" : function(NN) {
-              const nN = QV();
-              return lV(SV, NN) && (null === nN || null === kV || nN === kV)
-            }(tN) ? "feedback:failedKept" : "feedback:failed";
-            pe.i.showMessage({
-              translationKey: NN
+          if (!0 === ns.ok) return pc++, Yc(Vc, us) && Nc(), hG.g.showMessage({
+            translationKey: oE(ns, Ds.length)
+          }), void Gs();
+          if (!hs.current || !Ss.current) {
+            const ss = "disabled" === ns.reason ? "feedback:disabled" : function(ss) {
+              const ws = vc();
+              return Yc(Vc, ss) && (null === ws || null === Lc || ws === Lc)
+            }(us) ? "feedback:failedKept" : "feedback:failed";
+            hG.g.showMessage({
+              translationKey: ss
             })
           }
-          if (!MN.current) return;
-          const VN = function(NN, nN) {
-            switch (NN.reason) {
+          if (!hs.current) return;
+          const cs = function(ss, ws) {
+            switch (ss.reason) {
               case "rateLimited":
                 return "feedback:rateLimited";
               case "disabled":
                 return "feedback:disabled";
               case "refused":
-                return tu(NN.refusal, nN);
+                return cE(ss.refusal, ws);
               default:
                 return "feedback:failed"
             }
-          }(ON, uN);
-          pN.current = !1, GN(!1), oN(VN)
-        }, mN = IN ? PO.map((NN => ({
-          value: NN,
-          label: ON(mV[NN])
-        }))) : EO.map((NN => ({
-          value: NN,
-          label: ON(WV[NN])
+          }(ns, Es);
+          ts.current = !1, Os(!1), Bs(cs)
+        }, As = Ws ? fn.map((ss => ({
+          value: ss,
+          label: ns(Ac[ss])
+        }))) : Nn.map((ss => ({
+          value: ss,
+          label: ns(dc[ss])
         })));
-      return (0, dN.jsxs)("div", {
+      return (0, Ps.jsxs)("div", {
         className: "PlayerFeedbackForm",
-        children: [(0, dN.jsx)("fieldset", {
+        children: [(0, Ps.jsx)("fieldset", {
           className: "PlayerFeedbackFieldset",
-          disabled: bN,
-          children: (0, dN.jsxs)("div", {
+          disabled: zs,
+          children: (0, Ps.jsxs)("div", {
             className: "PlayerFeedbackFields",
-            children: [(0, dN.jsx)("div", {
+            children: [(0, Ps.jsx)("div", {
               className: "PlayerFeedbackRow",
-              children: (0, dN.jsx)(vV.b, {
+              children: (0, Ps.jsx)(Rc.e, {
                 className: "PlayerFeedbackKind",
-                ariaLabel: ON("feedback:title"),
-                options: aO.map((NN => ({
-                  value: NN,
-                  label: ON(EV[NN])
+                ariaLabel: ns("feedback:title"),
+                options: an.map((ss => ({
+                  value: ss,
+                  label: ns(Xc[ss])
                 }))),
-                value: rN,
-                onChange: LN
+                value: Us,
+                onChange: xs
               })
-            }), (0, dN.jsxs)("div", {
+            }), (0, Ps.jsxs)("div", {
               className: "PlayerFeedbackRow",
-              children: [(0, dN.jsx)("div", {
+              children: [(0, Ps.jsx)("div", {
                 className: "PlayerFeedbackLabel",
-                children: ON("feedback:type")
-              }), (0, dN.jsx)(he.c, {
-                options: mN,
-                value: null !== SN && void 0 !== SN ? SN : "",
-                placeholder: ON("feedback:chooseType"),
-                disabled: bN,
+                children: ns("feedback:type")
+              }), (0, Ps.jsx)(kG.b, {
+                options: As,
+                value: null !== Vs && void 0 !== Vs ? Vs : "",
+                placeholder: ns("feedback:chooseType"),
+                disabled: zs,
                 revealOnOpen: !0,
                 keyboard: !0,
-                onChange: NN => {
-                  if (IN && "social" === NN.value) return CN(yN + 1), void
-                  function(NN) {
-                    "inGame" === NN ? (sN.d.set({
-                      openEverythingMenuName: ne.o.LOBBY_LEADERBOARD
-                    }), pe.i.showMessage({
+                onChange: ss => {
+                  if (Ws && "social" === ss.value) return Ts(Hs + 1), void
+                  function(ss) {
+                    "inGame" === ss ? (Is.e.set({
+                      openEverythingMenuName: wG.u.LOBBY_LEADERBOARD
+                    }), hG.g.showMessage({
                       translationKey: "feedback:reportPlayerInGame"
-                    })) : gN.featureFlags.useSocialFeatures ? (sN.d.set({
-                      openEverythingMenuName: ne.o.SOCIAL
-                    }), pe.i.showMessage({
+                    })) : gs.featureFlags.useSocialFeatures ? (Is.e.set({
+                      openEverythingMenuName: wG.u.SOCIAL
+                    }), hG.g.showMessage({
                       translationKey: "feedback:reportPlayerOutOfGame"
-                    })) : pe.i.showMessage({
+                    })) : hG.g.showMessage({
                       translationKey: "general:reportFromGame"
                     })
-                  }(VN);
-                  jN(IN ? {
-                    ...BN,
-                    bug: NN.value
+                  }(cs);
+                  ks(Ws ? {
+                    ...qs,
+                    bug: ss.value
                   } : {
-                    ...BN,
-                    feedback: NN.value
+                    ...qs,
+                    feedback: ss.value
                   })
                 }
-              }, `${rN}-${yN}`)]
-            }), (0, dN.jsxs)("div", {
+              }, `${Us}-${Hs}`)]
+            }), (0, Ps.jsxs)("div", {
               className: "PlayerFeedbackRow",
-              children: [(0, dN.jsx)("div", {
+              children: [(0, Ps.jsx)("div", {
                 className: "PlayerFeedbackLabel",
-                children: ON("feedback:howBad")
-              }), (0, dN.jsx)(vV.b, {
+                children: ns("feedback:howBad")
+              }), (0, Ps.jsx)(Rc.e, {
                 className: "PlayerFeedbackSeverity",
-                ariaLabel: ON("feedback:howBad"),
-                options: WO.map((NN => ({
-                  value: NN,
-                  label: ON(zV[NN])
+                ariaLabel: ns("feedback:howBad"),
+                options: An.map((ss => ({
+                  value: ss,
+                  label: ns(ic[ss])
                 }))),
-                value: kN,
-                onChange: NN => {
-                  hN({
-                    ...TN,
-                    [rN]: NN
+                value: Ls,
+                onChange: ss => {
+                  Ms({
+                    ...Qs,
+                    [Us]: ss
                   })
                 }
               })]
-            }), xN && (0, dN.jsxs)("div", {
+            }), as && (0, Ps.jsxs)("div", {
               className: "PlayerFeedbackRow",
-              children: [(0, dN.jsx)("div", {
+              children: [(0, Ps.jsx)("div", {
                 className: "PlayerFeedbackLabel",
-                children: ON("general:game")
-              }), (0, dN.jsx)(ZN.d, {
+                children: ns("general:game")
+              }), (0, Ps.jsx)(Fs.c, {
                 className: "PlayerFeedbackGame",
                 maxLength: 40,
-                defaultValue: FN.game,
-                placeholderText: ON("feedback:gamePlaceholder"),
-                ariaLabel: ON("feedback:gamePlaceholder"),
-                onValueChange: JN
+                defaultValue: os.game,
+                placeholderText: ns("feedback:gamePlaceholder"),
+                ariaLabel: ns("feedback:gamePlaceholder"),
+                onValueChange: rs
               })]
-            }), (0, dN.jsx)(ZN.d, {
+            }), (0, Ps.jsx)(Fs.c, {
               className: "PlayerFeedbackText",
               useTextarea: !0,
-              maxLength: uN.maxTextLength,
-              defaultValue: FN.text,
-              placeholderText: ON(qV[rN]),
-              ariaLabel: ON(qV[rN]),
-              onValueChange: XN
-            }), (0, dN.jsxs)("div", {
+              maxLength: Es.maxTextLength,
+              defaultValue: os.text,
+              placeholderText: ns(sE[Us]),
+              ariaLabel: ns(sE[Us]),
+              onValueChange: Cs
+            }), (0, Ps.jsxs)("div", {
               className: "PlayerFeedbackUnderText",
-              children: [(0, dN.jsxs)("div", {
+              children: [(0, Ps.jsxs)("div", {
                 className: "PlayerFeedbackHint",
-                children: [!QN && ON("feedback:tooShort", PN), QN && null === SN && ON("feedback:chooseTypeToSend")]
-              }), (0, dN.jsx)("div", {
+                children: [!vs && ns("feedback:tooShort", Ns), vs && null === Vs && ns("feedback:chooseTypeToSend")]
+              }), (0, Ps.jsx)("div", {
                 className: "PlayerFeedbackCount",
-                children: `${RN.length} / ${uN.maxTextLength}`
+                children: `${ls.length} / ${Es.maxTextLength}`
               })]
-            }), aN && (0, dN.jsx)(Hu, {
-              files: iN,
-              onChange: wN,
-              limits: uN,
-              disabled: bN
-            }), IN && (0, dN.jsx)("div", {
+            }), fs && (0, Ps.jsx)(bE, {
+              files: Ds,
+              onChange: ys,
+              limits: Es,
+              disabled: zs
+            }), Ws && (0, Ps.jsx)("div", {
               className: "PlayerFeedbackHint",
-              children: ON("feedback:playerReportNote")
+              children: ns("feedback:playerReportNote")
             })]
           })
-        }), null !== cN && (0, dN.jsx)("div", {
+        }), null !== es && (0, Ps.jsx)("div", {
           className: "PlayerFeedbackError",
           role: "alert",
-          children: ON(cN, PN)
-        }), (0, dN.jsx)("div", {
+          children: ns(es, Ns)
+        }), (0, Ps.jsx)("div", {
           className: "PlayerFeedbackActions",
-          children: (0, dN.jsx)(fN.f, {
+          children: (0, Ps.jsx)(Zs.h, {
             className: "PlayerFeedbackSend",
             onClick: () => {
-              EN()
+              Xs()
             },
-            disabled: !lN,
-            loading: bN,
-            children: ON("feedback:send")
+            disabled: !Ys,
+            loading: zs,
+            children: ns("feedback:send")
           })
         })]
       })
     }
 
-    function ru(NN) {
+    function UE(ss) {
       let {
-        showing: nN
-      } = NN;
-      const [eN, ON] = (0, tN.useState)(0);
-      return (0, tN.useEffect)((() => {
-        nN && function() {
+        showing: ws
+      } = ss;
+      const [Gs, ns] = (0, us.useState)(0);
+      return (0, us.useEffect)((() => {
+        ws && function() {
           try {
-            xO = lO()
-          } catch (NN) {
-            xO = null, console.warn("The player report's viewport wasn't read", NN)
+            Yn = vn()
+          } catch (ss) {
+            Yn = null, console.warn("The player report's viewport wasn't read", ss)
           }
         }()
-      }), [nN]), (0, dN.jsx)("div", {
+      }), [ws]), (0, Ps.jsx)("div", {
         className: "SettingsMenuRightInner",
-        children: (0, dN.jsx)(fu, {
-          shown: nN,
+        children: (0, Ps.jsx)(ZE, {
+          shown: ws,
           onSent: () => {
-            ON((NN => NN + 1))
+            ns((ss => ss + 1))
           }
-        }, eN)
+        }, Gs)
       })
     }
 
-    function du() {
-      const [NN, nN] = (0, tN.useState)(sV);
-      return (0, tN.useEffect)((() => {
-        const NN = () => {
-          nN(sV())
+    function PE() {
+      const [ss, ws] = (0, us.useState)(Ic);
+      return (0, us.useEffect)((() => {
+        const ss = () => {
+          ws(Ic())
         };
-        return NN(), eN = NN, ZV.add(eN), () => {
-          ZV.delete(eN)
+        return ss(), Gs = ss, Fc.add(Gs), () => {
+          Fc.delete(Gs)
         };
-        var eN
-      }), []), NN
+        var Gs
+      }), []), ss
     }
-    const Lu = (0, tN.lazy)((() => eN.e(352).then((() => eN(45763))).then((NN => ({
-        default: NN.BloxdInformation
+    const xE = (0, us.lazy)((() => Gs.e(352).then((() => Gs(45491))).then((ss => ({
+        default: ss.BloxdInformation
       }))))),
-      Bu = (0, tN.lazy)(ZO);
+      qE = (0, us.lazy)(yn);
 
-    function ju(NN) {
-      return NN ? "general" : "account"
+    function kE(ss) {
+      return ss ? "general" : "account"
     }
-    const Tu = new Map,
-      hu = (0, tN.memo)((function(NN) {
+    const QE = new Map,
+      ME = (0, us.memo)((function(ss) {
         let {
-          show: nN,
-          setBeforeResumeCallback: eN
-        } = NN;
-        (0, YN.b)();
+          show: ws,
+          setBeforeResumeCallback: Gs
+        } = ss;
+        (0, ms.e)();
         const {
-          gameState: ON,
-          openSettingsCategory: VN
-        } = (0, sN.s)(["gameState", "openSettingsCategory"]), {
-          userContext: uN
-        } = (0, RN.b)(), {
-          t: FN
-        } = (0, HN.D)(), rN = (0, hN.c)(), LN = du(), BN = (0, XN.k)("minChunkAddDist"), jN = "inGame" === ON, [ZN, bN] = (0, tN.useState)(ju(jN)), [GN, cN] = (0, tN.useState)(null), [yN, MN] = (0, tN.useState)([]), DN = (0, tN.useRef)(function() {
-          const NN = new Date,
-            nN = 6 * (NN.getMonth() + NN.getDate()) % ne.x.length;
-          return [...ne.x, ...ne.x].slice(nN, nN + 6)
-        }()), pN = (0, tN.useRef)(null), vN = (0, tN.useRef)(null), IN = (0, Ge.f)(jO.k, (0, jO.e)()), SN = Object.keys(wO.b).filter((NN => {
-          switch (NN) {
+          gameState: ns,
+          openSettingsCategory: cs
+        } = (0, Is.t)(["gameState", "openSettingsCategory"]), {
+          userContext: Es
+        } = (0, ls.d)(), {
+          t: os
+        } = (0, bs.B)(), Us = (0, Ms.d)(), xs = PE(), qs = (0, Cs.i)("minChunkAddDist"), ks = "inGame" === ns, [Fs, zs] = (0, us.useState)(kE(ks)), [Os, es] = (0, us.useState)(null), [Hs, hs] = (0, us.useState)([]), Ss = (0, us.useRef)(function() {
+          const ss = new Date,
+            ws = 6 * (ss.getMonth() + ss.getDate()) % wG.G.length;
+          return [...wG.G, ...wG.G].slice(ws, ws + 6)
+        }()), ts = (0, us.useRef)(null), Rs = (0, us.useRef)(null), Ws = (0, FG.k)(xn.h, (0, xn.c)()), Vs = Object.keys(Dn.c).filter((ss => {
+          switch (ss) {
             case "replayViewer":
-              return jN;
+              return ks;
             case "developerTools":
-              return uN.playerHasRank("developer") || !1;
+              return Es.playerHasRank("developer") || !1;
             case "texturePack":
-              return gN.featureFlags.settings.canChangeTexturePack;
-            case "cB":
-              return gN.featureFlags.settings.canUseShaderPacks;
+              return gs.featureFlags.settings.canChangeTexturePack;
+            case "zP":
+              return gs.featureFlags.settings.canUseShaderPacks;
             case "notifications":
-              return gN.featureFlags.useSocialFeatures || null !== uN.dailyDrop;
+              return gs.featureFlags.useSocialFeatures || null !== Es.dailyDrop;
             case "alternativeDomains":
-              return "crazygames" !== CN.siteUsed;
+              return "crazygames" !== Ts.siteUsed;
             case "controller":
-              return gN.featureFlags.useControllerSupport && (IN || "controller" === ZN);
+              return gs.featureFlags.useControllerSupport && (Ws || "controller" === Fs);
             case "feedback":
-              return LN;
+              return xs;
             default:
               return !0
           }
         }));
-        (0, Ge.e)("toggleFullCoordinateOverlay", (() => {
-          const NN = dt("showCoordinates") && dt("showChunkCoordinates") && dt("showFPS");
-          Tt("showCoordinates", !NN), Tt("showChunkCoordinates", !NN), Tt("showFPS", !NN), rN()
-        })), (0, Ge.e)("updatedChunkLoadDist", (() => {
-          rN()
-        })), (0, tN.useEffect)((() => {
-          if (cN(null), null === sN.d.get("openSettingsCategory")) {
-            const NN = (0, GO.g)() ? Tu.get(jN) : void 0;
-            bN(NN && SN.includes(NN) ? NN : ju(jN))
+        (0, FG.i)("toggleFullCoordinateOverlay", (() => {
+          const ss = Zu("showCoordinates") && Zu("showChunkCoordinates") && Zu("showFPS");
+          qu("showCoordinates", !ss), qu("showChunkCoordinates", !ss), qu("showFPS", !ss), Us()
+        })), (0, FG.i)("updatedChunkLoadDist", (() => {
+          Us()
+        })), (0, us.useEffect)((() => {
+          if (es(null), null === Is.e.get("openSettingsCategory")) {
+            const ss = (0, zn.n)() ? QE.get(ks) : void 0;
+            zs(ss && Vs.includes(ss) ? ss : kE(ks))
           }
-        }), [nN]), (0, tN.useEffect)((() => {
-          if (nN && vN.current) return function(NN) {
-            if (oO) return () => {};
-            let nN = null,
-              eN = null;
-            const tN = () => {
-                var NN;
-                null !== eN && (clearTimeout(eN), eN = null), null === (NN = nN) || void 0 === NN || NN.disconnect(), nN = null
+        }), [ws]), (0, us.useEffect)((() => {
+          if (ws && Rs.current) return function(ss) {
+            if (en) return () => {};
+            let ws = null,
+              Gs = null;
+            const us = () => {
+                var ss;
+                null !== Gs && (clearTimeout(Gs), Gs = null), null === (ss = ws) || void 0 === ss || ss.disconnect(), ws = null
               },
-              ON = () => {
-                const nN = DO(NN);
-                null !== nN && (oO = !0, tN(), (0, Pn.reportAnalyticsClick)({
+              ns = () => {
+                const ws = hn(ss);
+                null !== ws && (en = !0, us(), (0, aw.reportAnalyticsClick)({
                   id: "settings.unknown_tab_seen",
-                  value: SO(window.location.hostname, IO(nN))
+                  value: Wn(window.location.hostname, Rn(ws))
                 }))
               };
-            return eN = setTimeout((() => {
-              eN = null, ON(), oO || (nN = new MutationObserver(ON), nN.observe(NN, {
+            return Gs = setTimeout((() => {
+              Gs = null, ns(), en || (ws = new MutationObserver(ns), ws.observe(ss, {
                 childList: !0,
                 subtree: !0
               }))
-            }), 2e3), tN
-          }(vN.current)
-        }), [nN]), (0, tN.useEffect)((() => {
-          null !== VN && (bN(VN), Tu.set(jN, VN), sN.d.set({
+            }), 2e3), us
+          }(Rs.current)
+        }), [ws]), (0, us.useEffect)((() => {
+          null !== cs && (zs(cs), QE.set(ks, cs), Is.e.set({
             openSettingsCategory: null
           }))
-        }), [VN, jN]), (0, tN.useLayoutEffect)((() => {
-          pN.current && (pN.current.scrollTop = 0)
-        }), [ZN, nN]), (0, tN.useEffect)((() => {
-          "updateLog" === ZN && (0, wN.c)().then(MN)
-        }), [ZN]), (0, tN.useEffect)((() => {
-          if ((0, Nt.G)(BN)) return;
-          const [NN, nN] = (0, Ht.e)(), [eN, tN] = (0, Pe.f)(BN), ON = (0, Kt.g)(BN[0], NN, eN), VN = (0, Kt.g)(BN[1], nN, tN);
-          JN.gameBridge.send("setChunkAddDistance", {
-            horizontal: ON,
-            vertical: VN
+        }), [cs, ks]), (0, us.useLayoutEffect)((() => {
+          ts.current && (ts.current.scrollTop = 0)
+        }), [Fs, ws]), (0, us.useEffect)((() => {
+          "updateLog" === Fs && (0, ys.b)().then(hs)
+        }), [Fs]), (0, us.useEffect)((() => {
+          if ((0, su.H)(qs)) return;
+          const [ss, ws] = (0, Ku.e)(), [Gs, us] = (0, aG.g)(qs), ns = (0, Ju.e)(qs[0], ss, Gs), cs = (0, Ju.e)(qs[1], ws, us);
+          rs.gameBridge.send("setChunkAddDistance", {
+            horizontal: ns,
+            vertical: cs
           })
-        }), [BN]);
-        const kN = (0, tN.useCallback)((async () => {
-          GN && (await GN(), cN(null))
-        }), [GN]);
+        }), [qs]);
+        const Ls = (0, us.useCallback)((async () => {
+          Os && (await Os(), es(null))
+        }), [Os]);
 
-        function UN() {
-          sN.d.set({
+        function ps() {
+          Is.e.set({
             openEverythingMenuName: null
           })
         }
-        return (0, tN.useEffect)((() => {
-          eN((() => kN))
-        }), [kN, eN]), (0, dN.jsxs)("div", {
+        return (0, us.useEffect)((() => {
+          Gs((() => Ls))
+        }), [Ls, Gs]), (0, Ps.jsxs)("div", {
           className: "SettingsMenu Menu",
-          style: nN ? {} : {
+          style: ws ? {} : {
             display: "none"
           },
-          children: [(0, dN.jsx)(TN, {
-            columnRef: vN,
-            shown: nN,
-            items: SN.map((NN => {
-              const nN = wO.b[NN].icon;
+          children: [(0, Ps.jsx)(Qs, {
+            columnRef: Rs,
+            shown: ws,
+            items: Vs.map((ss => {
+              const ws = Dn.c[ss].icon;
               return {
-                id: NN,
-                faIcon: "string" === typeof nN ? nN : void 0,
-                iconElement: "string" === typeof nN ? void 0 : (0, dN.jsx)(nN, {}),
-                title: FN(wO.b[NN].displayName),
+                id: ss,
+                faIcon: "string" === typeof ws ? ws : void 0,
+                iconElement: "string" === typeof ws ? void 0 : (0, Ps.jsx)(ws, {}),
+                title: os(Dn.c[ss].displayName),
                 redDot: !1
               }
             })),
-            selectedItemId: ZN,
-            onClick: NN => {
-              !async function(NN) {
-                await kN(), bN(NN), Tu.set(jN, NN)
-              }(NN)
+            selectedItemId: Fs,
+            onClick: ss => {
+              !async function(ss) {
+                await Ls(), zs(ss), QE.set(ks, ss)
+              }(ss)
             }
-          }), (0, dN.jsxs)("div", {
-            ref: pN,
+          }), (0, Ps.jsxs)("div", {
+            ref: ts,
             className: "MenuBody SettingsMenuRight",
-            children: ["account" === ZN && (0, dN.jsx)(Be, {
-              showing: nN,
-              inGame: jN
-            }), "general" === ZN && (0, dN.jsx)(we, {
-              inGame: jN
-            }), "audio" === ZN && (0, dN.jsx)(Ze, {}), "notifications" === ZN && (0, dN.jsx)(ae, {}), "graphics" === ZN && (0, dN.jsx)(Zt, {
-              minChunkAddDist: null !== BN && void 0 !== BN ? BN : [2, 2],
-              getValue: dt,
-              onChange: Tt,
-              setApplySettingsCallback: cN
-            }), "controls" === ZN && (0, dN.jsx)(bt.i, {}), "crosshair" === ZN && (0, dN.jsx)(LO, {
-              showing: nN
-            }), "controller" === ZN && gN.featureFlags.useControllerSupport && (0, dN.jsx)(BO.b, {}), gN.featureFlags.settings.canChangeTexturePack && "texturePack" === ZN && (0, dN.jsx)(TO.b, {
-              setApplySettingsCallback: cN
-            }), gN.featureFlags.settings.canUseShaderPacks && "cB" === ZN && (0, dN.jsx)(tN.Suspense, {
+            children: ["account" === Fs && (0, Ps.jsx)(PG, {
+              showing: ws,
+              inGame: ks
+            }), "general" === Fs && (0, Ps.jsx)(rG, {
+              inGame: ks
+            }), "audio" === Fs && (0, Ps.jsx)(DG, {}), "notifications" === Fs && (0, Ps.jsx)(YG, {}), "graphics" === Fs && (0, Ps.jsx)(Du, {
+              minChunkAddDist: null !== qs && void 0 !== qs ? qs : [2, 2],
+              getValue: Zu,
+              onChange: qu,
+              setApplySettingsCallback: es
+            }), "controls" === Fs && (0, Ps.jsx)(yu.d, {}), "crosshair" === Fs && (0, Ps.jsx)(Un, {
+              showing: ws
+            }), "controller" === Fs && gs.featureFlags.useControllerSupport && (0, Ps.jsx)(Pn.e, {}), gs.featureFlags.settings.canChangeTexturePack && "texturePack" === Fs && (0, Ps.jsx)(qn.e, {
+              setApplySettingsCallback: es
+            }), gs.featureFlags.settings.canUseShaderPacks && "zP" === Fs && (0, Ps.jsx)(us.Suspense, {
               fallback: null,
-              children: (0, dN.jsx)(Bu, {
-                setApplySettingsCallback: cN
+              children: (0, Ps.jsx)(qE, {
+                setApplySettingsCallback: es
               })
-            }), "updateLog" === ZN && (0, dN.jsx)("div", {
+            }), "updateLog" === Fs && (0, Ps.jsx)("div", {
               className: "SettingsMenuRightInner",
-              children: (0, dN.jsx)("div", {
+              children: (0, Ps.jsx)("div", {
                 className: "UpdateLogsContainer",
-                children: yN.map(((NN, nN) => (0, dN.jsx)(iN.e, {
-                  updateLog: NN,
-                  index: nN,
-                  close: UN
-                }, nN)))
+                children: Hs.map(((ss, ws) => (0, Ps.jsx)(Ds.e, {
+                  updateLog: ss,
+                  index: ws,
+                  close: ps
+                }, ws)))
               })
-            }), "information" === ZN && (0, dN.jsx)("div", {
+            }), "information" === Fs && (0, Ps.jsx)("div", {
               className: "SettingsMenuRightInner",
-              children: (0, dN.jsx)(tN.Suspense, {
+              children: (0, Ps.jsx)(us.Suspense, {
                 fallback: null,
-                children: (0, dN.jsx)(Lu, {})
+                children: (0, Ps.jsx)(xE, {})
               })
-            }), "alternativeDomains" === ZN && (0, dN.jsxs)("div", {
+            }), "alternativeDomains" === Fs && (0, Ps.jsxs)("div", {
               className: "SettingsMenuRightInner",
-              children: [(0, dN.jsx)("div", {
+              children: [(0, Ps.jsx)("div", {
                 className: "AlternativeDomainsTitle",
-                children: FN("settingsMenu:unblockedDomainsDescription")
-              }), (0, dN.jsx)("div", {
+                children: os("settingsMenu:unblockedDomainsDescription")
+              }), (0, Ps.jsx)("div", {
                 className: "AlternativeDomainsList",
-                children: DN.current.map((NN => (0, dN.jsxs)(fN.f, {
+                children: Ss.current.map((ss => (0, Ps.jsxs)(Zs.h, {
                   onClick: () => {
-                    window.open(`https://${NN}`)
+                    window.open(`https://${ss}`)
                   },
-                  children: [(0, dN.jsx)(KN.d, {
+                  children: [(0, Ps.jsx)(Ks.e, {
                     name: "arrow-up-right-from-square"
-                  }), " ", NN]
-                }, NN)))
+                  }), " ", ss]
+                }, ss)))
               })]
-            }), "replayViewer" === ZN && (0, dN.jsx)(iO, {}), "developerTools" === ZN && (0, dN.jsx)("div", {
+            }), "replayViewer" === Fs && (0, Ps.jsx)(rn, {}), "developerTools" === Fs && (0, Ps.jsx)("div", {
               className: "SettingsMenuRightInner",
-              children: (0, dN.jsx)(oN, {
-                setApplySettingsCallback: cN
+              children: (0, Ps.jsx)(Bs, {
+                setApplySettingsCallback: es
               })
-            }), "feedback" === ZN && (0, dN.jsx)(ru, {
-              showing: nN
-            }), null !== GN && (0, dN.jsx)("div", {
+            }), "feedback" === Fs && (0, Ps.jsx)(UE, {
+              showing: ws
+            }), null !== Os && (0, Ps.jsx)("div", {
               className: "SettingsMenuRightFooter",
-              children: (0, dN.jsx)(fN.f, {
+              children: (0, Ps.jsx)(Zs.h, {
                 className: "SettingsMenuRightFooterButton",
-                onClick: kN,
-                children: FN("general:apply")
+                onClick: Ls,
+                children: os("general:apply")
               })
             })]
           })]
         })
       }));
-    var Ru = eN(4534),
-      Xu = eN(3060),
-      Yu = eN(6258),
-      gu = eN(4906);
-    const Ju = (0, tN.lazy)((() => Promise.resolve().then((() => eN(6700))).then((NN => (NN.needGameClientAfterPaint(), (0, Ru.d)((NN => NN.loadCharacterCustomisationUI()), (NN => NN.CharacterCustomisationUI))))))),
-      iu = "openCustomisationTab";
+    var lE = Gs(4425),
+      CE = Gs(2921),
+      mE = Gs(6100),
+      gE = Gs(4759);
+    const rE = (0, us.lazy)((() => Promise.resolve().then((() => Gs(6538))).then((ss => (ss.needGameClientAfterPaint(), (0, lE.d)((ss => ss.loadCharacterCustomisationUI()), (ss => ss.CharacterCustomisationUI))))))),
+      DE = "openCustomisationTab";
 
-    function wu(NN) {
-      var nN, eN, ON;
+    function yE(ss) {
+      var ws, Gs, ns;
       let {
-        show: VN
-      } = NN;
+        show: cs
+      } = ss;
       const {
-        userContext: uN
-      } = (0, RN.b)(), KN = (0, Fn.usePurchasesAllowed)(), HN = (0, tN.useRef)(null);
-      var FN, fN;
-      uN !== MN.NULL_USER_CONTEXT && (null === (nN = HN.current) || void 0 === nN ? void 0 : nN.whamm) !== uN.whamm && (HN.current = {
-        whamm: uN.whamm,
-        mountKey: (null !== (FN = null === (fN = HN.current) || void 0 === fN ? void 0 : fN.mountKey) && void 0 !== FN ? FN : -1) + 1
+        userContext: Es
+      } = (0, ls.d)(), Ks = (0, Zw.usePurchasesAllowed)(), bs = (0, us.useRef)(null);
+      var os, Zs;
+      Es !== hs.NULL_USER_CONTEXT && (null === (ws = bs.current) || void 0 === ws ? void 0 : ws.whamm) !== Es.whamm && (bs.current = {
+        whamm: Es.whamm,
+        mountKey: (null !== (os = null === (Zs = bs.current) || void 0 === Zs ? void 0 : Zs.mountKey) && void 0 !== os ? os : -1) + 1
       });
-      const [rN, LN] = (0, tN.useState)("characters"), [BN, jN] = (0, tN.useState)({
+      const [Us, xs] = (0, us.useState)("characters"), [qs, ks] = (0, us.useState)({
         tab: "characters",
         seq: 0
-      }), hN = NN => {
-        jN((nN => ({
-          tab: NN,
-          seq: nN.seq + 1
+      }), Ms = ss => {
+        ks((ws => ({
+          tab: ss,
+          seq: ws.seq + 1
         })))
       };
-      (0, Ge.e)(iu, hN);
-      const XN = null !== (0, gu.g)(),
-        YN = uN.getOwnedCosmeticPacks(),
-        gN = ne.Vb.filter((NN => "pet" === NN || "aura" === NN || "hands" === NN || "walk" === NN ? XN || (0, Xu.r)(NN).some((nN => nN !== `${NN}_none` && (0, Xu.F)(NN, nN, YN))) : "cape" !== NN && "nameColour" !== NN || ((0, PN.b)(uN.getPlayerRanks()) || KN || "cape" === NN && (0, Xu.r)(NN).some((nN => !(0, Xu.w)(NN, nN) && (0, Xu.F)(NN, nN, YN)))))).join(),
-        JN = (0, tN.useMemo)((() => gN.split(",")), [gN]);
-      if (!VN) return null;
-      const iN = JN.map((NN => ({
-        id: NN,
-        faIcon: ne.E[NN],
-        title: ne.G[NN],
+      (0, FG.i)(DE, Ms);
+      const Cs = null !== (0, gE.j)(),
+        ms = Es.getOwnedCosmeticPacks(),
+        gs = wG.Nb.filter((ss => "pet" === ss || "aura" === ss || "hands" === ss || "walk" === ss ? Cs || (0, CE.w)(ss).some((ws => ws !== `${ss}_none` && (0, CE.J)(ss, ws, ms))) : "cape" !== ss && "nameColour" !== ss || ((0, Ns.b)(Es.getPlayerRanks()) || Ks || "cape" === ss && (0, CE.w)(ss).some((ws => !(0, CE.B)(ss, ws) && (0, CE.J)(ss, ws, ms)))))).join(),
+        rs = (0, us.useMemo)((() => gs.split(",")), [gs]);
+      if (!cs) return null;
+      const Ds = rs.map((ss => ({
+        id: ss,
+        faIcon: wG.O[ss],
+        title: wG.R[ss],
         redDot: !1
       })));
-      return (0, dN.jsxs)("div", {
+      return (0, Ps.jsxs)("div", {
         className: "Menu CharCustomisation",
-        children: [(0, dN.jsx)(TN, {
-          items: iN,
-          selectedItemId: rN,
-          onClick: NN => {
-            hN(NN)
+        children: [(0, Ps.jsx)(Qs, {
+          items: Ds,
+          selectedItemId: Us,
+          onClick: ss => {
+            Ms(ss)
           }
-        }), (0, dN.jsx)("div", {
+        }), (0, Ps.jsx)("div", {
           className: "MenuBody",
-          children: (0, dN.jsx)(tN.Suspense, {
-            fallback: (0, dN.jsx)("div", {
+          children: (0, Ps.jsx)(us.Suspense, {
+            fallback: (0, Ps.jsx)("div", {
               className: "CharacterCustomisationLoading",
-              children: (0, dN.jsx)(bN.c, {})
+              children: (0, Ps.jsx)(zs.d, {})
             }),
-            children: (0, dN.jsx)(Ju, {
-              sections: JN,
-              jump: BN,
-              onSectionShown: LN,
-              noWebGlFallback: bu
-            }, null !== (eN = null === (ON = HN.current) || void 0 === ON ? void 0 : ON.mountKey) && void 0 !== eN ? eN : 0)
+            children: (0, Ps.jsx)(rE, {
+              sections: rs,
+              jump: qs,
+              onSectionShown: xs,
+              noWebGlFallback: zE
+            }, null !== (Gs = null === (ns = bs.current) || void 0 === ns ? void 0 : ns.mountKey) && void 0 !== Gs ? Gs : 0)
           })
         })]
       })
     }
 
-    function Zu() {
+    function FE() {
       const {
-        t: NN
-      } = (0, HN.D)();
-      return (0, dN.jsx)("div", {
+        t: ss
+      } = (0, bs.B)();
+      return (0, Ps.jsx)("div", {
         className: "CharacterCustomisationNoWebGl SmallTextBold",
-        children: NN((0, Yu.g)((0, Yu.c)()))
+        children: ss((0, mE.d)((0, mE.b)()))
       })
     }
-    const bu = (0, dN.jsx)(Zu, {});
-    var Gu = eN(1829),
-      su = eN(1837),
-      cu = eN(37406),
-      ou = eN(6488),
-      yu = eN(5886),
-      Cu = eN(6004),
-      Mu = eN(11578),
-      Du = eN(37409),
-      pu = eN(37419),
-      vu = eN(2573),
-      Iu = eN(7313);
+    const zE = (0, Ps.jsx)(FE, {});
+    var OE = Gs(1768),
+      IE = Gs(1773),
+      eE = Gs(37308),
+      BE = Gs(6336),
+      HE = Gs(5740),
+      TE = Gs(5838),
+      hE = Gs(11312),
+      SE = Gs(37317),
+      tE = Gs(37326),
+      RE = Gs(2437),
+      WE = Gs(7185);
 
-    function Su(NN) {
+    function VE(ss) {
       let {
-        item: nN,
-        size: eN
-      } = NN;
+        item: ws,
+        size: Gs
+      } = ss;
       const {
-        image: tN,
-        schematicId: ON,
-        imageColour: VN
-      } = nN;
-      if (ON) return (0, dN.jsx)("div", {
+        image: us,
+        schematicId: ns,
+        imageColour: cs
+      } = ws;
+      if (ns) return (0, Ps.jsx)("div", {
         className: "ShopSchematic",
-        style: eN && {
-          width: `${eN.width}rem`,
-          height: `${eN.height}rem`
+        style: Gs && {
+          width: `${Gs.width}rem`,
+          height: `${Gs.height}rem`
         },
-        children: (0, dN.jsx)(Iu.e, {
+        children: (0, Ps.jsx)(WE.c, {
           game: {
-            schematicId: ON
+            schematicId: ns
           }
         })
       });
-      var uN, HN, FN;
-      if ((0, vu.h)(tN)) return eN ? (0, dN.jsx)("div", {
+      var Es, bs, os;
+      if ((0, RE.h)(us)) return Gs ? (0, Ps.jsx)("div", {
         className: "ShopBlock",
         style: {
-          minWidth: `${eN.width}rem`,
+          minWidth: `${Gs.width}rem`,
           height: "0",
-          minHeight: `${eN.height}rem`
+          minHeight: `${Gs.height}rem`
         },
-        children: (0, dN.jsx)(vu.e, {
-          itemName: tN,
-          amount: null !== (uN = nN.amount) && void 0 !== uN ? uN : 0,
-          amountFontSize: eN.height / 4 + "rem",
-          enchantmentTier: null === (HN = nN.enchant) || void 0 === HN ? void 0 : HN.tier
+        children: (0, Ps.jsx)(RE.e, {
+          itemName: us,
+          amount: null !== (Es = ws.amount) && void 0 !== Es ? Es : 0,
+          amountFontSize: Gs.height / 4 + "rem",
+          enchantmentTier: null === (bs = ws.enchant) || void 0 === bs ? void 0 : bs.tier
         })
-      }) : (0, dN.jsx)(vu.e, {
-        itemName: tN,
+      }) : (0, Ps.jsx)(RE.e, {
+        itemName: us,
         amount: 0,
-        enchantmentTier: null === (FN = nN.enchant) || void 0 === FN ? void 0 : FN.tier
+        enchantmentTier: null === (os = ws.enchant) || void 0 === os ? void 0 : os.tier
       });
-      const fN = tN.slice(-4);
-      return ".jpg" === fN || ".png" === fN ? (0, dN.jsx)(ku, {
-        image: tN,
-        width: null === eN || void 0 === eN ? void 0 : eN.width
-      }) : (0, dN.jsx)(KN.d, {
-        name: tN,
+      const Zs = us.slice(-4);
+      return ".jpg" === Zs || ".png" === Zs ? (0, Ps.jsx)(LE, {
+        image: us,
+        width: null === Gs || void 0 === Gs ? void 0 : Gs.width
+      }) : (0, Ps.jsx)(Ks.e, {
+        name: us,
         className: "SelectedItemImage",
         style: {
-          color: VN
+          color: cs
         }
       })
     }
 
-    function ku(NN) {
+    function LE(ss) {
       let {
-        image: nN,
-        width: eN
-      } = NN;
+        image: ws,
+        width: Gs
+      } = ss;
       const {
-        gameNameWithVariation: tN
-      } = (0, Xe.k)("connectedGame"), ON = nN.endsWith(".jpg");
-      return (0, dN.jsx)("img", {
-        className: uN()({
-          ShopPixelImage: !ON
+        gameNameWithVariation: us
+      } = (0, MG.f)("connectedGame"), ns = ws.endsWith(".jpg");
+      return (0, Ps.jsx)("img", {
+        className: Es()({
+          ShopPixelImage: !ns
         }),
-        style: void 0 === eN ? void 0 : {
-          width: `${ON?1.6*eN:eN}rem`,
+        style: void 0 === Gs ? void 0 : {
+          width: `${ns?1.6*Gs:Gs}rem`,
           height: "auto",
           fontSize: "1.25rem"
         },
-        src: `/textures/games/${(0,aN.sc)(tN)}/${nN}`,
-        alt: nN,
+        src: `/textures/games/${(0,fs.ac)(us)}/${ws}`,
+        alt: ws,
         draggable: !1
       })
     }
-    var Uu = eN(2386),
-      Qu = eN(37423),
-      lu = eN(1492),
-      xu = eN(2082),
-      au = eN(11670),
-      Pu = eN(4018),
-      Eu = eN(4024),
-      mu = eN(37431);
-    const Wu = [{
+    var pE = Gs(2277),
+      vE = Gs(37331),
+      YE = Gs(1449),
+      aE = Gs(2016),
+      fE = Gs(11399),
+      NE = Gs(3902),
+      XE = Gs(3911),
+      AE = Gs(37336);
+    const dE = [{
       threshold: 1e12,
       suffix: "T"
     }, {
@@ -4435,240 +4435,240 @@ export const modules = {
       suffix: "K"
     }];
 
-    function zu(NN) {
+    function iE(ss) {
       for (const {
-          threshold: nN,
-          suffix: eN
+          threshold: ws,
+          suffix: Gs
         }
-        of Wu)
-        if (NN >= nN) {
-          const tN = NN / nN;
-          return tN >= 100 ? `${Math.floor(tN)}${eN}` : tN >= 10 ? `${tN.toFixed(1).replace(/\.0$/,"")}${eN}` : `${tN.toFixed(2).replace(/\.?0+$/,"")}${eN}`
-        } return String(NN)
+        of dE)
+        if (ss >= ws) {
+          const us = ss / ws;
+          return us >= 100 ? `${Math.floor(us)}${Gs}` : us >= 10 ? `${us.toFixed(1).replace(/\.0$/,"")}${Gs}` : `${us.toFixed(2).replace(/\.?0+$/,"")}${Gs}`
+        } return String(ss)
     }
-    const qu = {
+    const sJ = {
         normal: "0.8em",
         big: "1em"
       },
-      Au = (0, tN.memo)((function(NN) {
+      wJ = (0, us.memo)((function(ss) {
         let {
-          item: nN,
-          amount: eN = 0,
-          size: tN = "normal",
-          tier: ON = null
-        } = NN;
-        return (0, dN.jsx)("div", {
-          className: uN()("SmpSlot", `SmpSlot-${tN}`),
-          children: nN && (0, dN.jsx)(vu.e, {
-            itemName: nN,
-            amount: eN > 1 ? eN : 0,
-            amountFontSize: qu[tN],
-            enchantmentTier: ON
+          item: ws,
+          amount: Gs = 0,
+          size: us = "normal",
+          tier: ns = null
+        } = ss;
+        return (0, Ps.jsx)("div", {
+          className: Es()("SmpSlot", `SmpSlot-${us}`),
+          children: ws && (0, Ps.jsx)(RE.e, {
+            itemName: ws,
+            amount: Gs > 1 ? Gs : 0,
+            amountFontSize: sJ[us],
+            enchantmentTier: ns
           })
         })
       }));
 
-    function NK(NN) {
+    function GJ(ss) {
       let {
-        amount: nN,
-        exact: eN = !1,
-        className: tN
-      } = NN;
-      return (0, dN.jsxs)("span", {
-        className: uN()("SmpGold", tN),
-        children: [(0, dN.jsx)("span", {
+        amount: ws,
+        exact: Gs = !1,
+        className: us
+      } = ss;
+      return (0, Ps.jsxs)("span", {
+        className: Es()("SmpGold", us),
+        children: [(0, Ps.jsx)("span", {
           className: "SmpCoin",
-          children: (0, dN.jsx)(vu.e, {
+          children: (0, Ps.jsx)(RE.e, {
             itemName: "Gold Coin",
             amount: 0
           })
-        }), eN ? nN.toLocaleString("en-US") : zu(nN)]
+        }), Gs ? ws.toLocaleString("en-US") : iE(ws)]
       })
     }
 
-    function nK(NN) {
+    function uJ(ss) {
       let {
-        count: nN = 5,
-        grid: eN = !1
-      } = NN;
-      return (0, dN.jsx)("div", {
-        className: eN ? "SmpCardGrid" : "SmpList",
+        count: ws = 5,
+        grid: Gs = !1
+      } = ss;
+      return (0, Ps.jsx)("div", {
+        className: Gs ? "SmpCardGrid" : "SmpList",
         "aria-hidden": "true",
         children: Array.from({
-          length: nN
-        }, ((NN, nN) => (0, dN.jsxs)("div", {
-          className: uN()(eN ? "SmpListingCard" : "SmpRow", "SmpSkeleton"),
-          children: [(0, dN.jsx)("div", {
-            className: uN()("SmpSlot", eN ? "SmpSlot-big" : "SmpSlot-normal")
-          }), (0, dN.jsxs)("div", {
+          length: ws
+        }, ((ss, ws) => (0, Ps.jsxs)("div", {
+          className: Es()(Gs ? "SmpListingCard" : "SmpRow", "SmpSkeleton"),
+          children: [(0, Ps.jsx)("div", {
+            className: Es()("SmpSlot", Gs ? "SmpSlot-big" : "SmpSlot-normal")
+          }), (0, Ps.jsxs)("div", {
             className: "SmpRowText",
-            children: [(0, dN.jsx)("b", {}), (0, dN.jsx)("small", {})]
-          }), (0, dN.jsx)("div", {
+            children: [(0, Ps.jsx)("b", {}), (0, Ps.jsx)("small", {})]
+          }), (0, Ps.jsx)("div", {
             className: "SmpSkeletonButton"
           })]
-        }, nN)))
+        }, ws)))
       })
     }
 
-    function eK(NN) {
+    function nJ(ss) {
       let {
-        title: nN,
-        children: eN
-      } = NN;
-      return (0, dN.jsxs)("div", {
+        title: ws,
+        children: Gs
+      } = ss;
+      return (0, Ps.jsxs)("div", {
         className: "SmpEmpty",
-        children: [(0, dN.jsx)("b", {
-          children: nN
-        }), eN && (0, dN.jsx)("small", {
-          children: eN
+        children: [(0, Ps.jsx)("b", {
+          children: ws
+        }), Gs && (0, Ps.jsx)("small", {
+          children: Gs
         })]
       })
     }
 
-    function tK(NN) {
+    function cJ(ss) {
       let {
-        entry: nN
-      } = NN;
-      return (0, dN.jsx)(eK, {
-        title: (0, dN.jsx)(Uu.b, {
-          text: nN.item.customTitle
+        entry: ws
+      } = ss;
+      return (0, Ps.jsx)(nJ, {
+        title: (0, Ps.jsx)(pE.b, {
+          text: ws.item.customTitle
         }),
-        children: (0, dN.jsx)(Uu.b, {
-          text: nN.item.description
+        children: (0, Ps.jsx)(pE.b, {
+          text: ws.item.description
         })
       })
     }
 
-    function OK(NN) {
-      return (0, dN.jsx)(vV.b, {
-        ...NN,
-        className: uN()("SmpChoice", NN.className),
+    function EJ(ss) {
+      return (0, Ps.jsx)(Rc.e, {
+        ...ss,
+        className: Es()("SmpChoice", ss.className),
         reselectable: !0
       })
     }
 
-    function VK() {
-      return (0, dN.jsx)("span", {
+    function JJ() {
+      return (0, Ps.jsx)("span", {
         className: "SmpLoader",
-        children: (0, dN.jsx)(bN.c, {})
+        children: (0, Ps.jsx)(zs.d, {})
       })
     }
 
-    function uK(NN) {
+    function KJ(ss) {
       let {
-        value: nN,
-        onChange: eN,
-        min: ON = 1,
-        max: VN,
-        step: uN = 1,
-        label: KN
-      } = NN;
-      const HN = (0, tN.useRef)(null),
-        FN = (0, tN.useRef)(nN);
-      FN.current = nN;
-      const [fN, rN] = (0, tN.useState)(null), LN = NN => Math.max(ON, Math.min(VN, Math.floor(NN))), BN = NN => {
-        const nN = FN.current,
-          tN = "function" === typeof uN ? uN(nN, NN) : uN,
-          ON = LN(nN + tN * NN);
-        FN.current = ON, eN(ON)
+        value: ws,
+        onChange: Gs,
+        min: ns = 1,
+        max: cs,
+        step: Es = 1,
+        label: Ks
+      } = ss;
+      const bs = (0, us.useRef)(null),
+        os = (0, us.useRef)(ws);
+      os.current = ws;
+      const [Zs, Us] = (0, us.useState)(null), xs = ss => Math.max(ns, Math.min(cs, Math.floor(ss))), qs = ss => {
+        const ws = os.current,
+          us = "function" === typeof Es ? Es(ws, ss) : Es,
+          ns = xs(ws + us * ss);
+        os.current = ns, Gs(ns)
       };
-      (0, tN.useEffect)((() => {
-        if (null === fN) return;
-        let NN;
-        const nN = () => {
-            rN(null)
+      (0, us.useEffect)((() => {
+        if (null === Zs) return;
+        let ss;
+        const ws = () => {
+            Us(null)
           },
-          eN = setTimeout((() => {
-            NN = setInterval((() => {
-              BN(fN);
-              const NN = FN.current;
-              (fN > 0 ? NN >= VN : NN <= ON) && nN()
+          Gs = setTimeout((() => {
+            ss = setInterval((() => {
+              qs(Zs);
+              const ss = os.current;
+              (Zs > 0 ? ss >= cs : ss <= ns) && ws()
             }), 70)
           }), 380);
-        return window.addEventListener("pointerup", nN), window.addEventListener("pointercancel", nN), window.addEventListener("blur", nN), () => {
-          clearTimeout(eN), clearInterval(NN), window.removeEventListener("pointerup", nN), window.removeEventListener("pointercancel", nN), window.removeEventListener("blur", nN)
+        return window.addEventListener("pointerup", ws), window.addEventListener("pointercancel", ws), window.addEventListener("blur", ws), () => {
+          clearTimeout(Gs), clearInterval(ss), window.removeEventListener("pointerup", ws), window.removeEventListener("pointercancel", ws), window.removeEventListener("blur", ws)
         }
-      }), [fN]), (0, tN.useEffect)((() => {
-        const NN = HN.current;
-        NN && document.activeElement !== NN && NN.value !== String(nN) && (NN.value = String(nN))
-      }), [nN]), (0, tN.useEffect)((() => {
-        const NN = HN.current;
-        if (!NN) return;
-        const nN = () => {
-          NN.value = String(FN.current)
+      }), [Zs]), (0, us.useEffect)((() => {
+        const ss = bs.current;
+        ss && document.activeElement !== ss && ss.value !== String(ws) && (ss.value = String(ws))
+      }), [ws]), (0, us.useEffect)((() => {
+        const ss = bs.current;
+        if (!ss) return;
+        const ws = () => {
+          ss.value = String(os.current)
         };
-        return NN.addEventListener("blur", nN), () => {
-          NN.removeEventListener("blur", nN)
+        return ss.addEventListener("blur", ws), () => {
+          ss.removeEventListener("blur", ws)
         }
       }), []);
-      const jN = NN => (0, dN.jsx)("button", {
+      const ks = ss => (0, Ps.jsx)("button", {
         type: "button",
         className: "SmpStepButton",
-        "aria-label": `${NN>0?"More":"Less"} ${KN}`,
-        disabled: NN > 0 ? nN >= VN : nN <= ON,
-        onPointerDown: nN => {
-          0 === nN.button && (BN(NN), rN(NN))
+        "aria-label": `${ss>0?"More":"Less"} ${Ks}`,
+        disabled: ss > 0 ? ws >= cs : ws <= ns,
+        onPointerDown: ws => {
+          0 === ws.button && (qs(ss), Us(ss))
         },
-        onKeyDown: nN => {
-          "Enter" !== nN.key && " " !== nN.key || BN(NN)
+        onKeyDown: ws => {
+          "Enter" !== ws.key && " " !== ws.key || qs(ss)
         },
-        onContextMenu: NN => {
-          NN.preventDefault()
+        onContextMenu: ss => {
+          ss.preventDefault()
         },
-        children: NN > 0 ? "+" : "\u2212"
+        children: ss > 0 ? "+" : "\u2212"
       });
-      return (0, dN.jsxs)("div", {
+      return (0, Ps.jsxs)("div", {
         className: "SmpStepper",
-        children: [jN(-1), (0, dN.jsx)(ZN.d, {
+        children: [ks(-1), (0, Ps.jsx)(Fs.c, {
           className: "SmpStepperInput",
-          domRef: HN,
-          defaultValue: String(nN),
-          ariaLabel: KN,
+          domRef: bs,
+          defaultValue: String(ws),
+          ariaLabel: Ks,
           type: "text",
           blurOnEnter: !0,
-          onValueChange: NN => {
-            const nN = NN.replace(/[^\d]/g, "");
-            HN.current && nN !== NN && (HN.current.value = nN), "" !== nN && eN(LN(Number(nN)))
+          onValueChange: ss => {
+            const ws = ss.replace(/[^\d]/g, "");
+            bs.current && ws !== ss && (bs.current.value = ws), "" !== ws && Gs(xs(Number(ws)))
           }
-        }), jN(1)]
+        }), ks(1)]
       })
     }
 
-    function KK(NN) {
-      return Math.max(1, 10 ** Math.max(0, Math.floor(Math.log10(Math.max(1, NN))) - 1))
+    function jJ(ss) {
+      return Math.max(1, 10 ** Math.max(0, Math.floor(Math.log10(Math.max(1, ss))) - 1))
     }
-    var HK = eN(37438),
-      FK = eN(772);
-    const fK = ["building", "colours", "nature", "decoration", "utility", "tools", "combat", "food", "mobs", "materials", "worldTools"];
-    FK.w, aN.qd.length;
+    var bJ = Gs(37345),
+      oJ = Gs(743);
+    const ZJ = ["building", "colours", "nature", "decoration", "utility", "tools", "combat", "food", "mobs", "materials", "worldTools"];
+    oJ.s, fs.Yc.length;
     new Map;
-    var rK = eN(5750);
+    var UJ = Gs(5624);
 
-    function dK(NN, nN) {
-      var eN;
-      return nN && (null === (eN = NN[nN]) || void 0 === eN ? void 0 : eN.smp) || null
+    function PJ(ss, ws) {
+      var Gs;
+      return ws && (null === (Gs = ss[ws]) || void 0 === Gs ? void 0 : Gs.smp) || null
     }
 
-    function LK(NN, nN) {
-      const eN = [];
-      for (const ON of (0, mu.t)(NN)) {
-        var tN;
-        const VN = NN[ON];
-        (null === (tN = VN.smp) || void 0 === tN ? void 0 : tN.kind) === nN && eN.push({
-          key: ON,
-          item: VN,
-          meta: VN.smp
+    function xJ(ss, ws) {
+      const Gs = [];
+      for (const ns of (0, AE.n)(ss)) {
+        var us;
+        const cs = ss[ns];
+        (null === (us = cs.smp) || void 0 === us ? void 0 : us.kind) === ws && Gs.push({
+          key: ns,
+          item: cs,
+          meta: cs.smp
         })
       }
-      return eN
+      return Gs
     }
 
-    function BK(NN, nN) {
-      var eN;
-      return null !== (eN = LK(NN, nN)[0]) && void 0 !== eN ? eN : null
+    function qJ(ss, ws) {
+      var Gs;
+      return null !== (Gs = xJ(ss, ws)[0]) && void 0 !== Gs ? Gs : null
     }
-    const jK = "50% 0% 50% 0%",
-      TK = [{
+    const kJ = "50% 0% 50% 0%",
+      QJ = [{
         divisor: 864e5,
         suffix: "d"
       }, {
@@ -4682,746 +4682,746 @@ export const modules = {
         suffix: "s"
       }];
 
-    function hK(NN) {
-      const nN = NN - (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now());
+    function MJ(ss) {
+      const ws = ss - (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now());
       for (const {
-          divisor: eN,
-          suffix: tN
+          divisor: Gs,
+          suffix: us
         }
-        of TK)
-        if (nN >= eN) return `${Math.floor(nN/eN)}${tN}`;
+        of QJ)
+        if (ws >= Gs) return `${Math.floor(ws/Gs)}${us}`;
       return "<1s"
     }
 
-    function RK(NN) {
-      const nN = NN.map(Mu.e),
-        eN = [];
-      return nN.forEach(((NN, tN) => {
-        const ON = function(NN) {
-            const nN = NN.match(/\d+/);
-            return nN ? Number(nN[0]) : 0
-          }(NN),
-          VN = tN === nN.length - 1;
-        (VN || 1 === ON || 10 === ON || 100 === ON) && eN.push({
-          label: NN,
-          quantity: ON,
-          isAll: VN
+    function lJ(ss) {
+      const ws = ss.map(hE.h),
+        Gs = [];
+      return ws.forEach(((ss, us) => {
+        const ns = function(ss) {
+            const ws = ss.match(/\d+/);
+            return ws ? Number(ws[0]) : 0
+          }(ss),
+          cs = us === ws.length - 1;
+        (cs || 1 === ns || 10 === ns || 100 === ns) && Gs.push({
+          label: ss,
+          quantity: ns,
+          isAll: cs
         })
-      })), eN
+      })), Gs
     }
-    let XK = null;
+    let CJ = null;
 
-    function YK(NN, nN) {
-      const eN = nN.trim().toLowerCase();
-      if (!eN) return [];
-      const tN = NN => {
-          if (NN === eN) return 0;
-          if (NN.startsWith(eN)) return 1;
-          const nN = NN.indexOf(eN);
-          return -1 === nN ? -1 : 2 + nN
+    function mJ(ss, ws) {
+      const Gs = ws.trim().toLowerCase();
+      if (!Gs) return [];
+      const us = ss => {
+          if (ss === Gs) return 0;
+          if (ss.startsWith(Gs)) return 1;
+          const ws = ss.indexOf(Gs);
+          return -1 === ws ? -1 : 2 + ws
         },
-        ON = [];
-      for (const KN of NN) {
-        const NN = [tN(KN.lowerLabel), tN(KN.lowerName)].filter((NN => -1 !== NN));
-        NN.length && ON.push({
-          item: KN,
-          rank: Math.min(...NN)
+        ns = [];
+      for (const Ks of ss) {
+        const ss = [us(Ks.lowerLabel), us(Ks.lowerName)].filter((ss => -1 !== ss));
+        ss.length && ns.push({
+          item: Ks,
+          rank: Math.min(...ss)
         })
       }
-      if (ON.length > 0) return ON.sort(((NN, nN) => NN.rank - nN.rank)).map((NN => NN.item));
-      const VN = [...eN],
-        uN = NN => {
-          let nN = 0;
-          for (const eN of VN) {
-            if (nN = NN.indexOf(eN, nN), -1 === nN) return !1;
-            nN++
+      if (ns.length > 0) return ns.sort(((ss, ws) => ss.rank - ws.rank)).map((ss => ss.item));
+      const cs = [...Gs],
+        Es = ss => {
+          let ws = 0;
+          for (const Gs of cs) {
+            if (ws = ss.indexOf(Gs, ws), -1 === ws) return !1;
+            ws++
           }
           return !0
         };
-      return NN.filter((NN => uN(NN.lowerLabel) || uN(NN.lowerName)))
+      return ss.filter((ss => Es(ss.lowerLabel) || Es(ss.lowerName)))
     }
 
-    function gK(NN, nN) {
-      var eN;
-      return null !== (eN = null === NN || void 0 === NN ? void 0 : NN[nN]) && void 0 !== eN ? eN : nN
+    function gJ(ss, ws) {
+      var Gs;
+      return null !== (Gs = null === ss || void 0 === ss ? void 0 : ss[ws]) && void 0 !== Gs ? Gs : ws
     }
 
-    function JK(NN, nN) {
-      const eN = NN.userInput;
-      return void 0 !== nN && "dropdown" === (null === eN || void 0 === eN ? void 0 : eN.type) && eN.dropdownOptions.map(Mu.e).includes(nN) ? nN : function(NN) {
-        const nN = NN.userInput;
-        if ("dropdown" !== (null === nN || void 0 === nN ? void 0 : nN.type) || 0 === nN.dropdownOptions.length) return null;
-        const eN = nN.dropdownOptions.map(Mu.e);
-        return nN.initialValue && eN.includes(nN.initialValue) ? nN.initialValue : eN[eN.length - 1]
-      }(NN)
+    function rJ(ss, ws) {
+      const Gs = ss.userInput;
+      return void 0 !== ws && "dropdown" === (null === Gs || void 0 === Gs ? void 0 : Gs.type) && Gs.dropdownOptions.map(hE.h).includes(ws) ? ws : function(ss) {
+        const ws = ss.userInput;
+        if ("dropdown" !== (null === ws || void 0 === ws ? void 0 : ws.type) || 0 === ws.dropdownOptions.length) return null;
+        const Gs = ws.dropdownOptions.map(hE.h);
+        return ws.initialValue && Gs.includes(ws.initialValue) ? ws.initialValue : Gs[Gs.length - 1]
+      }(ss)
     }
 
-    function iK(NN) {
-      return void 0 === NN ? "" : JSON.stringify(NN)
+    function DJ(ss) {
+      return void 0 === ss ? "" : JSON.stringify(ss)
     }
-    const wK = (0, tN.createContext)(null);
+    const yJ = (0, us.createContext)(null);
 
-    function ZK() {
-      return (0, tN.useContext)(wK)
+    function FJ() {
+      return (0, us.useContext)(yJ)
     }
-    var bK = eN(5061);
-    const GK = (0, tN.memo)((function(NN) {
+    var zJ = Gs(4930);
+    const OJ = (0, us.memo)((function(ss) {
         let {
-          name: nN,
-          label: eN,
-          onPick: tN
-        } = NN;
-        return (0, dN.jsxs)("button", {
+          name: ws,
+          label: Gs,
+          onPick: us
+        } = ss;
+        return (0, Ps.jsxs)("button", {
           type: "button",
           className: "SmpCatalogueTile",
-          title: eN,
+          title: Gs,
           onClick: () => {
-            tN(nN)
+            us(ws)
           },
-          children: [(0, dN.jsx)(Au, {
-            item: nN,
+          children: [(0, Ps.jsx)(wJ, {
+            item: ws,
             size: "big"
-          }), (0, dN.jsx)("span", {
-            children: eN
+          }), (0, Ps.jsx)("span", {
+            children: Gs
           })]
         })
       })),
-      sK = (0, tN.memo)((function(NN) {
+      IJ = (0, us.memo)((function(ss) {
         let {
-          items: nN,
-          query: eN,
-          onPick: ON
-        } = NN;
+          items: ws,
+          query: Gs,
+          onPick: ns
+        } = ss;
         const {
-          t: VN
-        } = (0, HN.D)(), [uN, KN] = (0, tN.useState)(new Set), FN = (0, tN.useMemo)((() => function(NN) {
-          const nN = new Map;
-          for (const eN of NN) {
-            let NN = nN.get(eN.category);
-            NN || (NN = [], nN.set(eN.category, NN)), NN.push(eN)
+          t: cs
+        } = (0, bs.B)(), [Es, Ks] = (0, us.useState)(new Set), os = (0, us.useMemo)((() => function(ss) {
+          const ws = new Map;
+          for (const Gs of ss) {
+            let ss = ws.get(Gs.category);
+            ss || (ss = [], ws.set(Gs.category, ss)), ss.push(Gs)
           }
-          return [...fK, "other"].filter((NN => nN.has(NN))).map((NN => ({
-            category: NN,
-            items: nN.get(NN)
+          return [...ZJ, "other"].filter((ss => ws.has(ss))).map((ss => ({
+            category: ss,
+            items: ws.get(ss)
           })))
-        }(nN)), [nN]), fN = (0, tN.useMemo)((() => YK(nN, eN).slice(0, 60)), [nN, eN]);
-        return eN.trim() ? 0 === fN.length ? (0, dN.jsx)(eK, {
-          title: VN("smpShop:noItemsFound", {
-            query: eN.trim()
+        }(ws)), [ws]), Zs = (0, us.useMemo)((() => mJ(ws, Gs).slice(0, 60)), [ws, Gs]);
+        return Gs.trim() ? 0 === Zs.length ? (0, Ps.jsx)(nJ, {
+          title: cs("smpShop:noItemsFound", {
+            query: Gs.trim()
           }),
-          children: VN("smpShop:tryShorterName")
-        }) : (0, dN.jsx)(bK.d, {
+          children: cs("smpShop:tryShorterName")
+        }) : (0, Ps.jsx)(zJ.d, {
           lazyLoadedClassName: "SmpCatalogueGrid",
           observerRoot: "SmpBody",
-          rootMargin: jK,
-          observerUpdateDeps: [eN],
-          children: fN.map((NN => (0, dN.jsx)(GK, {
-            name: NN.name,
-            label: NN.label,
-            onPick: ON
-          }, NN.name)))
-        }) : (0, dN.jsx)(dN.Fragment, {
-          children: FN.map((NN => {
+          rootMargin: kJ,
+          observerUpdateDeps: [Gs],
+          children: Zs.map((ss => (0, Ps.jsx)(OJ, {
+            name: ss.name,
+            label: ss.label,
+            onPick: ns
+          }, ss.name)))
+        }) : (0, Ps.jsx)(Ps.Fragment, {
+          children: os.map((ss => {
             let {
-              category: nN,
-              items: eN
-            } = NN;
-            const tN = uN.has(nN) || eN.length <= 48,
-              HN = tN ? eN : eN.slice(0, 48);
-            return (0, dN.jsxs)("section", {
+              category: ws,
+              items: Gs
+            } = ss;
+            const us = Es.has(ws) || Gs.length <= 48,
+              bs = us ? Gs : Gs.slice(0, 48);
+            return (0, Ps.jsxs)("section", {
               className: "SmpCatalogueSection",
-              children: [(0, dN.jsxs)("h4", {
-                children: [VN("other" === nN ? "smpShop:otherItems" : `creativeInventory:${nN}`), !tN && (0, dN.jsx)("button", {
+              children: [(0, Ps.jsxs)("h4", {
+                children: [cs("other" === ws ? "smpShop:otherItems" : `creativeInventory:${ws}`), !us && (0, Ps.jsx)("button", {
                   type: "button",
                   className: "SmpLink",
                   onClick: () => {
-                    KN(new Set([...uN, nN]))
+                    Ks(new Set([...Es, ws]))
                   },
-                  children: VN("smpShop:showAll", {
-                    count: eN.length
+                  children: cs("smpShop:showAll", {
+                    count: Gs.length
                   })
                 })]
-              }), (0, dN.jsx)(bK.d, {
+              }), (0, Ps.jsx)(zJ.d, {
                 lazyLoadedClassName: "SmpCatalogueGrid",
                 observerRoot: "SmpBody",
-                rootMargin: jK,
-                observerUpdateDeps: [tN],
-                children: HN.map((NN => (0, dN.jsx)(GK, {
-                  name: NN.name,
-                  label: NN.label,
-                  onPick: ON
-                }, NN.name)))
+                rootMargin: kJ,
+                observerUpdateDeps: [us],
+                children: bs.map((ss => (0, Ps.jsx)(OJ, {
+                  name: ss.name,
+                  label: ss.label,
+                  onPick: ns
+                }, ss.name)))
               })]
-            }, nN)
+            }, ws)
           }))
         })
       }));
 
-    function cK(NN, nN) {
+    function eJ(ss, ws) {
       const {
-        searched: eN,
-        shown: ON,
-        searchFor: VN,
-        loading: uN
-      } = function(NN, nN) {
-        var eN;
-        const ON = ZK(),
-          [VN, uN] = (0, tN.useState)(void 0),
-          KN = (0, tN.useRef)(void 0),
-          HN = (0, tN.useRef)(0),
-          FN = (0, tN.useRef)(void 0),
-          fN = null !== (eN = null === NN || void 0 === NN ? void 0 : NN.meta.item) && void 0 !== eN ? eN : null,
-          rN = !!NN && ON.isPending(NN.key);
-        (0, tN.useEffect)((() => {
-          if (!NN || rN || !nN || void 0 === VN || VN === fN) return;
-          const eN = VN === KN.current && ON.gaveUpAt(NN.key) > HN.current && FN.current !== VN;
-          (VN !== KN.current || eN) && ON.act(NN.key, null !== VN && void 0 !== VN ? VN : "*", eN) && (eN && (FN.current = VN), KN.current = VN, HN.current = Date.now())
-        }), [NN, rN, nN, VN, fN, ON]);
-        const dN = (0, tN.useCallback)((NN => {
-            KN.current = void 0, FN.current = void 0, uN(NN)
+        searched: Gs,
+        shown: ns,
+        searchFor: cs,
+        loading: Es
+      } = function(ss, ws) {
+        var Gs;
+        const ns = FJ(),
+          [cs, Es] = (0, us.useState)(void 0),
+          Ks = (0, us.useRef)(void 0),
+          bs = (0, us.useRef)(0),
+          os = (0, us.useRef)(void 0),
+          Zs = null !== (Gs = null === ss || void 0 === ss ? void 0 : ss.meta.item) && void 0 !== Gs ? Gs : null,
+          Us = !!ss && ns.isPending(ss.key);
+        (0, us.useEffect)((() => {
+          if (!ss || Us || !ws || void 0 === cs || cs === Zs) return;
+          const Gs = cs === Ks.current && ns.gaveUpAt(ss.key) > bs.current && os.current !== cs;
+          (cs !== Ks.current || Gs) && ns.act(ss.key, null !== cs && void 0 !== cs ? cs : "*", Gs) && (Gs && (os.current = cs), Ks.current = cs, bs.current = Date.now())
+        }), [ss, Us, ws, cs, Zs, ns]);
+        const Ps = (0, us.useCallback)((ss => {
+            Ks.current = void 0, os.current = void 0, Es(ss)
           }), []),
-          LN = void 0 !== VN && VN !== fN && (rN || KN.current !== VN);
+          xs = void 0 !== cs && cs !== Zs && (Us || Ks.current !== cs);
         return {
-          searched: fN,
-          shown: LN ? VN : fN,
-          searchFor: dN,
-          loading: LN || rN || null !== fN && !nN
+          searched: Zs,
+          shown: xs ? cs : Zs,
+          searchFor: Ps,
+          loading: xs || Us || null !== Zs && !ws
         }
-      }(NN, nN), KN = (0, tN.useMemo)((() => function() {
-        var NN;
-        let nN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [],
-          eN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [],
-          tN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        const ON = `${(0,rK.i)()}\x1f${nN.join("\x1e")}\x1f${eN.join("\x1e")}\x1f${JSON.stringify(tN)}`;
-        if ((null === (NN = XK) || void 0 === NN ? void 0 : NN.key) === ON) return XK.items;
-        const VN = new Set(eN),
-          uN = new Set,
-          KN = [],
-          HN = (NN, nN) => {
-            var eN;
-            if (!NN || uN.has(NN) || VN.has(NN)) return;
-            uN.add(NN);
-            const ON = null !== (eN = tN[NN]) && void 0 !== eN ? eN : NN;
-            KN.push({
-              name: NN,
-              label: ON,
-              lowerLabel: ON.toLowerCase(),
-              lowerName: NN.toLowerCase(),
-              category: nN
+      }(ss, ws), Ks = (0, us.useMemo)((() => function() {
+        var ss;
+        let ws = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [],
+          Gs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [],
+          us = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        const ns = `${(0,UJ.g)()}\x1f${ws.join("\x1e")}\x1f${Gs.join("\x1e")}\x1f${JSON.stringify(us)}`;
+        if ((null === (ss = CJ) || void 0 === ss ? void 0 : ss.key) === ns) return CJ.items;
+        const cs = new Set(Gs),
+          Es = new Set,
+          Ks = [],
+          bs = (ss, ws) => {
+            var Gs;
+            if (!ss || Es.has(ss) || cs.has(ss)) return;
+            Es.add(ss);
+            const ns = null !== (Gs = us[ss]) && void 0 !== Gs ? Gs : ss;
+            Ks.push({
+              name: ss,
+              label: ns,
+              lowerLabel: ns.toLowerCase(),
+              lowerName: ss.toLowerCase(),
+              category: ws
             })
           };
-        for (const fN of (0, HK.creativeItemIds)()) {
-          var FN;
-          (0, HK.itemIsDisabled)(fN, !0, !0, !1) || (0, HK.showOnlyInCreativeSearch)(fN) || HN((0, rK.h)(fN), null !== (FN = (0, HK.creativeCategoryOf)(fN)) && void 0 !== FN ? FN : "other")
+        for (const Zs of (0, bJ.creativeItemIds)()) {
+          var os;
+          (0, bJ.itemIsDisabled)(Zs, !0, !0, !1) || (0, bJ.showOnlyInCreativeSearch)(Zs) || bs((0, UJ.e)(Zs), null !== (os = (0, bJ.creativeCategoryOf)(Zs)) && void 0 !== os ? os : "other")
         }
-        for (const fN of nN) HN(fN, "other");
-        return XK = {
-          key: ON,
-          items: KN
-        }, KN
-      }(null === NN || void 0 === NN ? void 0 : NN.meta.extra, null === NN || void 0 === NN ? void 0 : NN.meta.excluded, null === NN || void 0 === NN ? void 0 : NN.meta.names)), [null === NN || void 0 === NN ? void 0 : NN.meta.extra, null === NN || void 0 === NN ? void 0 : NN.meta.excluded, null === NN || void 0 === NN ? void 0 : NN.meta.names]), [HN, FN] = (0, tN.useState)(""), [fN, rN] = (0, tN.useState)(0), [dN, LN] = (0, tN.useState)("recent"), BN = (0, tN.useCallback)((NN => {
-        FN(""), rN((NN => NN + 1)), VN(NN)
-      }), [VN]), jN = "browse" === dN || "" !== HN.trim();
+        for (const Zs of ws) bs(Zs, "other");
+        return CJ = {
+          key: ns,
+          items: Ks
+        }, Ks
+      }(null === ss || void 0 === ss ? void 0 : ss.meta.extra, null === ss || void 0 === ss ? void 0 : ss.meta.excluded, null === ss || void 0 === ss ? void 0 : ss.meta.names)), [null === ss || void 0 === ss ? void 0 : ss.meta.extra, null === ss || void 0 === ss ? void 0 : ss.meta.excluded, null === ss || void 0 === ss ? void 0 : ss.meta.names]), [bs, os] = (0, us.useState)(""), [Zs, Us] = (0, us.useState)(0), [Ps, xs] = (0, us.useState)("recent"), qs = (0, us.useCallback)((ss => {
+        os(""), Us((ss => ss + 1)), cs(ss)
+      }), [cs]), ks = "browse" === Ps || "" !== bs.trim();
       return {
-        searched: eN,
-        shown: ON,
-        searchFor: VN,
-        loading: uN,
-        catalogue: KN,
-        names: null === NN || void 0 === NN ? void 0 : NN.meta.names,
-        query: HN,
-        setQuery: FN,
-        searchBoxKey: fN,
-        pickItem: BN,
-        setView: LN,
-        browsing: jN
+        searched: Gs,
+        shown: ns,
+        searchFor: cs,
+        loading: Es,
+        catalogue: Ks,
+        names: null === ss || void 0 === ss ? void 0 : ss.meta.names,
+        query: bs,
+        setQuery: os,
+        searchBoxKey: Zs,
+        pickItem: qs,
+        setView: xs,
+        browsing: ks
       }
     }
 
-    function oK(NN) {
+    function BJ(ss) {
       let {
-        browser: nN,
-        children: eN
-      } = NN;
+        browser: ws,
+        children: Gs
+      } = ss;
       const {
-        t: tN
-      } = (0, HN.D)(), ON = ZK();
-      return (0, dN.jsxs)("div", {
+        t: us
+      } = (0, bs.B)(), ns = FJ();
+      return (0, Ps.jsxs)("div", {
         className: "SmpTopBar",
-        children: [(0, dN.jsx)("div", {
+        children: [(0, Ps.jsx)("div", {
           className: "SmpSearch",
-          children: (0, dN.jsx)(ZN.d, {
+          children: (0, Ps.jsx)(Fs.c, {
             className: "SmpSearchInput",
-            placeholderText: tN("smpShop:searchPlaceholder"),
-            defaultValue: nN.query,
-            onValueChange: NN => {
-              nN.setQuery(NN), nN.searched && NN.trim() && nN.searchFor(null)
+            placeholderText: us("smpShop:searchPlaceholder"),
+            defaultValue: ws.query,
+            onValueChange: ss => {
+              ws.setQuery(ss), ws.searched && ss.trim() && ws.searchFor(null)
             },
             blurOnEnter: !0,
             onEnter: () => {
-              const NN = YK(nN.catalogue, nN.query)[0];
-              NN ? nN.pickItem(NN.name) : nN.query.trim() && ON.notify(tN("smpShop:noItemsFound", {
-                query: nN.query.trim()
+              const ss = mJ(ws.catalogue, ws.query)[0];
+              ss ? ws.pickItem(ss.name) : ws.query.trim() && ns.notify(us("smpShop:noItemsFound", {
+                query: ws.query.trim()
               }))
             }
-          }, nN.searchBoxKey)
-        }), eN]
+          }, ws.searchBoxKey)
+        }), Gs]
       })
     }
 
-    function yK(NN) {
+    function HJ(ss) {
       let {
-        browser: nN,
-        recentLabel: eN,
-        children: tN
-      } = NN;
+        browser: ws,
+        recentLabel: Gs,
+        children: us
+      } = ss;
       const {
-        t: ON
-      } = (0, HN.D)();
-      return (0, dN.jsxs)("div", {
+        t: ns
+      } = (0, bs.B)();
+      return (0, Ps.jsxs)("div", {
         className: "SmpViewBar",
-        children: [(0, dN.jsx)(OK, {
+        children: [(0, Ps.jsx)(EJ, {
           options: [{
             value: "recent",
-            label: eN
+            label: Gs
           }, {
             value: "browse",
-            label: ON("smpShop:browseItems")
+            label: ns("smpShop:browseItems")
           }],
-          value: nN.browsing ? "browse" : "recent",
-          onChange: nN.setView,
-          ariaLabel: ON("smpShop:show")
-        }), !nN.browsing && tN]
+          value: ws.browsing ? "browse" : "recent",
+          onChange: ws.setView,
+          ariaLabel: ns("smpShop:show")
+        }), !ws.browsing && us]
       })
     }
 
-    function CK(NN) {
+    function TJ(ss) {
       let {
-        item: nN,
-        names: eN,
-        summary: tN,
-        onBack: ON,
-        children: VN
-      } = NN;
+        item: ws,
+        names: Gs,
+        summary: us,
+        onBack: ns,
+        children: cs
+      } = ss;
       const {
-        t: uN
-      } = (0, HN.D)();
-      return (0, dN.jsxs)("div", {
+        t: Es
+      } = (0, bs.B)();
+      return (0, Ps.jsxs)("div", {
         className: "SmpItemHeader",
-        children: [(0, dN.jsx)(fN.d, {
+        children: [(0, Ps.jsx)(Zs.d, {
           className: "SmpBackButton",
-          onClick: ON,
-          children: uN("general:back")
-        }), (0, dN.jsx)(Au, {
-          item: nN,
+          onClick: ns,
+          children: Es("general:back")
+        }), (0, Ps.jsx)(wJ, {
+          item: ws,
           size: "big"
-        }), (0, dN.jsxs)("div", {
+        }), (0, Ps.jsxs)("div", {
           className: "SmpItemHeaderText",
-          children: [(0, dN.jsx)("b", {
-            children: gK(eN, nN)
-          }), tN && (0, dN.jsx)("small", {
-            children: tN
+          children: [(0, Ps.jsx)("b", {
+            children: gJ(Gs, ws)
+          }), us && (0, Ps.jsx)("small", {
+            children: us
           })]
-        }), VN]
+        }), cs]
       })
     }
 
-    function MK(NN) {
+    function hJ(ss) {
       let {
-        browser: nN,
-        className: eN,
-        action: tN,
-        above: ON,
-        list: VN,
-        summary: KN,
-        recentLabel: HN,
-        listControls: FN,
-        onBack: fN
-      } = NN;
-      return (0, dN.jsxs)("div", {
-        className: uN()("SmpScreen", eN),
-        children: [(0, dN.jsx)(oK, {
-          browser: nN,
-          children: tN
-        }), nN.shown && (0, dN.jsx)(CK, {
-          item: nN.shown,
-          names: nN.names,
-          summary: !nN.loading && KN,
+        browser: ws,
+        className: Gs,
+        action: us,
+        above: ns,
+        list: cs,
+        summary: Ks,
+        recentLabel: bs,
+        listControls: os,
+        onBack: Zs
+      } = ss;
+      return (0, Ps.jsxs)("div", {
+        className: Es()("SmpScreen", Gs),
+        children: [(0, Ps.jsx)(BJ, {
+          browser: ws,
+          children: us
+        }), ws.shown && (0, Ps.jsx)(TJ, {
+          item: ws.shown,
+          names: ws.names,
+          summary: !ws.loading && Ks,
           onBack: () => {
-            null === fN || void 0 === fN || fN(), nN.searchFor(null)
+            null === Zs || void 0 === Zs || Zs(), ws.searchFor(null)
           },
-          children: FN
-        }), ON, nN.shown ? VN : (0, dN.jsxs)(dN.Fragment, {
-          children: [(0, dN.jsx)(yK, {
-            browser: nN,
-            recentLabel: HN,
-            children: FN
-          }), nN.browsing ? (0, dN.jsx)(sK, {
-            items: nN.catalogue,
-            query: nN.query,
-            onPick: nN.pickItem
-          }) : VN]
+          children: os
+        }), ns, ws.shown ? cs : (0, Ps.jsxs)(Ps.Fragment, {
+          children: [(0, Ps.jsx)(HJ, {
+            browser: ws,
+            recentLabel: bs,
+            children: os
+          }), ws.browsing ? (0, Ps.jsx)(IJ, {
+            items: ws.catalogue,
+            query: ws.query,
+            onPick: ws.pickItem
+          }) : cs]
         })]
       })
     }
 
-    function DK(NN, nN) {
-      const eN = NN.map((NN => {
+    function SJ(ss, ws) {
+      const Gs = ss.map((ss => {
         let {
-          meta: nN
-        } = NN;
-        return nN.pricePerItem
+          meta: ws
+        } = ss;
+        return ws.pricePerItem
       }));
-      return "min" === nN ? Math.min(...eN) : Math.max(...eN)
+      return "min" === ws ? Math.min(...Gs) : Math.max(...Gs)
     }
-    var pK = eN(9073);
-    const vK = (0, tN.memo)((function(NN) {
-      var nN;
+    var tJ = Gs(8835);
+    const RJ = (0, us.memo)((function(ss) {
+      var ws;
       const {
-        t: eN
-      } = (0, HN.D)(), tN = null === NN.seller, ON = NN.quantity * NN.pricePerItem;
-      return (0, dN.jsxs)("div", {
-        className: NN.grid ? "SmpListingCard" : "SmpRow SmpListingRow",
-        children: [(0, dN.jsx)(Au, {
-          item: NN.item,
-          amount: NN.quantity,
-          size: NN.grid ? "big" : "normal",
-          tier: NN.tier
-        }), (0, dN.jsxs)("div", {
+        t: Gs
+      } = (0, bs.B)(), us = null === ss.seller, ns = ss.quantity * ss.pricePerItem;
+      return (0, Ps.jsxs)("div", {
+        className: ss.grid ? "SmpListingCard" : "SmpRow SmpListingRow",
+        children: [(0, Ps.jsx)(wJ, {
+          item: ss.item,
+          amount: ss.quantity,
+          size: ss.grid ? "big" : "normal",
+          tier: ss.tier
+        }), (0, Ps.jsxs)("div", {
           className: "SmpRowText",
-          children: [(0, dN.jsx)("b", {
-            children: (0, dN.jsx)(Uu.b, {
-              text: null !== (nN = NN.title) && void 0 !== nN ? nN : `${NN.quantity}x ${NN.item}`
+          children: [(0, Ps.jsx)("b", {
+            children: (0, Ps.jsx)(pE.b, {
+              text: null !== (ws = ss.title) && void 0 !== ws ? ws : `${ss.quantity}x ${ss.item}`
             })
-          }), (0, dN.jsxs)("small", {
+          }), (0, Ps.jsxs)("small", {
             className: "SmpListingFacts",
-            children: [(0, dN.jsx)("span", {
-              children: tN ? eN("smpShop:you") : (0, dN.jsx)(Uu.b, {
+            children: [(0, Ps.jsx)("span", {
+              children: us ? Gs("smpShop:you") : (0, Ps.jsx)(pE.b, {
                 text: [{
-                  entityName: NN.seller
+                  entityName: ss.seller
                 }]
               })
-            }), (0, dN.jsx)("span", {
-              children: eN("smpShop:timeLeft", {
-                time: hK(NN.expiresAt)
+            }), (0, Ps.jsx)("span", {
+              children: Gs("smpShop:timeLeft", {
+                time: MJ(ss.expiresAt)
               })
             })]
           })]
-        }), (0, dN.jsxs)("div", {
+        }), (0, Ps.jsxs)("div", {
           className: "SmpRowPrice",
-          children: [(0, dN.jsx)(NK, {
-            amount: NN.pricePerItem
-          }), (0, dN.jsx)("small", {
-            children: eN("smpShop:each")
+          children: [(0, Ps.jsx)(GJ, {
+            amount: ss.pricePerItem
+          }), (0, Ps.jsx)("small", {
+            children: Gs("smpShop:each")
           })]
-        }), (0, dN.jsx)(fN.f, {
+        }), (0, Ps.jsx)(Zs.h, {
           className: "SmpBuyButton",
-          disabled: tN || !NN.canAfford && !NN.busy,
-          loading: NN.busy,
+          disabled: us || !ss.canAfford && !ss.busy,
+          loading: ss.busy,
           onClick: () => {
-            NN.onBuy(NN.itemKey)
+            ss.onBuy(ss.itemKey)
           },
-          children: tN ? eN("smpShop:yours") : (0, dN.jsx)(NK, {
-            amount: ON
+          children: us ? Gs("smpShop:yours") : (0, Ps.jsx)(GJ, {
+            amount: ns
           })
         })]
       })
     }));
 
-    function IK(NN) {
+    function WJ(ss) {
       let {
-        view: nN,
-        onChange: eN
-      } = NN;
+        view: ws,
+        onChange: Gs
+      } = ss;
       const {
-        t: tN
-      } = (0, HN.D)();
-      return (0, dN.jsx)(vV.b, {
+        t: us
+      } = (0, bs.B)();
+      return (0, Ps.jsx)(Rc.e, {
         className: "SmpChoice SmpViewToggle",
-        ariaLabel: tN("smpShop:layout"),
+        ariaLabel: us("smpShop:layout"),
         options: [{
           value: "list",
-          label: (0, dN.jsx)(KN.d, {
+          label: (0, Ps.jsx)(Ks.e, {
             name: "list"
           }),
-          ariaLabel: tN("smpShop:listView")
+          ariaLabel: us("smpShop:listView")
         }, {
           value: "grid",
-          label: (0, dN.jsx)(KN.d, {
+          label: (0, Ps.jsx)(Ks.e, {
             name: "grid-2"
           }),
-          ariaLabel: tN("smpShop:gridView")
+          ariaLabel: us("smpShop:gridView")
         }],
-        value: nN,
-        onChange: eN
+        value: ws,
+        onChange: Gs
       })
     }
 
-    function SK(NN) {
+    function VJ(ss) {
       let {
-        entries: nN,
-        view: eN
-      } = NN;
+        entries: ws,
+        view: Gs
+      } = ss;
       const {
-        t: tN
-      } = (0, HN.D)(), ON = ZK(), VN = "grid" === eN;
-      return (0, dN.jsxs)(dN.Fragment, {
-        children: [!VN && (0, dN.jsxs)("div", {
+        t: us
+      } = (0, bs.B)(), ns = FJ(), cs = "grid" === Gs;
+      return (0, Ps.jsxs)(Ps.Fragment, {
+        children: [!cs && (0, Ps.jsxs)("div", {
           className: "SmpColumns",
           "aria-hidden": "true",
-          children: [(0, dN.jsx)("span", {}), (0, dN.jsx)("span", {
-            children: tN("smpShop:columnItem")
-          }), (0, dN.jsx)("span", {
-            children: tN("smpShop:columnPriceEach")
-          }), (0, dN.jsx)("span", {
-            children: tN("smpShop:columnTotal")
+          children: [(0, Ps.jsx)("span", {}), (0, Ps.jsx)("span", {
+            children: us("smpShop:columnItem")
+          }), (0, Ps.jsx)("span", {
+            children: us("smpShop:columnPriceEach")
+          }), (0, Ps.jsx)("span", {
+            children: us("smpShop:columnTotal")
           })]
-        }), (0, dN.jsx)(bK.d, {
-          lazyLoadedClassName: VN ? "SmpCardGrid" : "SmpList",
+        }), (0, Ps.jsx)(zJ.d, {
+          lazyLoadedClassName: cs ? "SmpCardGrid" : "SmpList",
           observerRoot: "SmpBody",
-          rootMargin: jK,
-          observerUpdateDeps: [nN.length],
-          children: nN.map((NN => {
-            var nN, eN;
+          rootMargin: kJ,
+          observerUpdateDeps: [ws.length],
+          children: ws.map((ss => {
+            var ws, Gs;
             let {
-              key: tN,
-              item: uN,
-              meta: KN
-            } = NN;
-            const HN = KN.quantity * KN.pricePerItem;
-            return (0, dN.jsx)(vK, {
-              itemKey: tN,
-              item: KN.item,
-              title: uN.customTitle,
-              quantity: KN.quantity,
-              pricePerItem: KN.pricePerItem,
-              seller: KN.seller,
-              expiresAt: KN.expiresAt,
-              tier: null !== (nN = null === (eN = uN.enchant) || void 0 === eN ? void 0 : eN.tier) && void 0 !== nN ? nN : null,
-              busy: ON.isPending(tN) || null !== KN.seller && !1 === uN.canBuy,
-              canAfford: ON.canAfford(uN, HN),
-              grid: VN,
-              onBuy: ON.act
-            }, tN)
+              key: us,
+              item: Es,
+              meta: Ks
+            } = ss;
+            const bs = Ks.quantity * Ks.pricePerItem;
+            return (0, Ps.jsx)(RJ, {
+              itemKey: us,
+              item: Ks.item,
+              title: Es.customTitle,
+              quantity: Ks.quantity,
+              pricePerItem: Ks.pricePerItem,
+              seller: Ks.seller,
+              expiresAt: Ks.expiresAt,
+              tier: null !== (ws = null === (Gs = Es.enchant) || void 0 === Gs ? void 0 : Gs.tier) && void 0 !== ws ? ws : null,
+              busy: ns.isPending(us) || null !== Ks.seller && !1 === Es.canBuy,
+              canAfford: ns.canAfford(Es, bs),
+              grid: cs,
+              onBuy: ns.act
+            }, us)
           }))
-        }, eN)]
+        }, Gs)]
       })
     }
-    const kK = [1, 10, 100],
-      UK = [1, 10, 100, 999];
+    const LJ = [1, 10, 100],
+      pJ = [1, 10, 100, 999];
 
-    function QK(NN) {
-      var nN, eN, ON, VN, FN, rN, LN, BN, jN, TN;
+    function vJ(ss) {
+      var ws, Gs, ns, cs, os, Us, xs, qs, ks, Qs;
       const {
-        t: hN
-      } = (0, HN.D)(), RN = ZK(), {
-        creator: XN,
-        mode: YN
-      } = NN, [gN, JN] = (0, tN.useState)(null !== (nN = null === XN || void 0 === XN ? void 0 : XN.meta.item) && void 0 !== nN ? nN : null), [iN, wN] = (0, tN.useState)(1), [bN, GN] = (0, tN.useState)(0), [sN, cN] = (0, tN.useState)(""), [oN, yN] = (0, tN.useState)(0), CN = (0, tN.useRef)(gN), MN = (0, tN.useRef)(!1), [DN, pN] = (0, tN.useState)(!1), vN = null !== (eN = null === XN || void 0 === XN ? void 0 : XN.meta.item) && void 0 !== eN ? eN : null, IN = null !== (ON = null === XN || void 0 === XN ? void 0 : XN.meta.owned) && void 0 !== ON ? ON : 0;
-      (0, tN.useEffect)((() => {
-        NN.searching || null === vN || vN === CN.current || (CN.current = vN, MN.current = !1, JN(vN), GN(0), wN("list" === YN ? Math.max(1, IN) : 1))
-      }), [vN, NN.searching]);
-      const SN = !!XN && !!gN && XN.meta.item === gN,
-        kN = SN ? XN.meta.owned : null !== (VN = null === (FN = NN.inventory) || void 0 === FN || null === (rN = FN.find((NN => NN.item === gN))) || void 0 === rN ? void 0 : rN.quantity) && void 0 !== VN ? VN : 0,
-        UN = "list" === YN ? Math.max(1, kN) : 45954,
-        QN = null !== (LN = NN.prices[0]) && void 0 !== LN ? LN : null,
-        lN = NN.prices.length ? Math.round(NN.prices.reduce(((NN, nN) => NN + nN), 0) / NN.prices.length) : null,
-        xN = null === (BN = NN.inventory) || void 0 === BN || null === (jN = BN.find((NN => NN.item === gN))) || void 0 === jN ? void 0 : jN.sellPrice;
-      (0, tN.useEffect)((() => {
-        var NN;
-        SN && (wN((NN => "list" === YN ? Math.min(Math.max(1, NN), Math.max(1, kN)) : NN)), MN.current || GN(null !== (NN = null !== QN && void 0 !== QN ? QN : lN) && void 0 !== NN ? NN : Math.max(1, null !== xN && void 0 !== xN ? xN : 1)))
-      }), [SN, kN, gN, QN, lN]);
-      const aN = NN => {
-          MN.current = !0, GN(NN)
+        t: Ms
+      } = (0, bs.B)(), ls = FJ(), {
+        creator: Cs,
+        mode: ms
+      } = ss, [gs, rs] = (0, us.useState)(null !== (ws = null === Cs || void 0 === Cs ? void 0 : Cs.meta.item) && void 0 !== ws ? ws : null), [Ds, ys] = (0, us.useState)(1), [zs, Os] = (0, us.useState)(0), [Is, es] = (0, us.useState)(""), [Bs, Hs] = (0, us.useState)(0), Ts = (0, us.useRef)(gs), hs = (0, us.useRef)(!1), [Ss, ts] = (0, us.useState)(!1), Rs = null !== (Gs = null === Cs || void 0 === Cs ? void 0 : Cs.meta.item) && void 0 !== Gs ? Gs : null, Ws = null !== (ns = null === Cs || void 0 === Cs ? void 0 : Cs.meta.owned) && void 0 !== ns ? ns : 0;
+      (0, us.useEffect)((() => {
+        ss.searching || null === Rs || Rs === Ts.current || (Ts.current = Rs, hs.current = !1, rs(Rs), Os(0), ys("list" === ms ? Math.max(1, Ws) : 1))
+      }), [Rs, ss.searching]);
+      const Vs = !!Cs && !!gs && Cs.meta.item === gs,
+        Ls = Vs ? Cs.meta.owned : null !== (cs = null === (os = ss.inventory) || void 0 === os || null === (Us = os.find((ss => ss.item === gs))) || void 0 === Us ? void 0 : Us.quantity) && void 0 !== cs ? cs : 0,
+        ps = "list" === ms ? Math.max(1, Ls) : 45954,
+        vs = null !== (xs = ss.prices[0]) && void 0 !== xs ? xs : null,
+        Ys = ss.prices.length ? Math.round(ss.prices.reduce(((ss, ws) => ss + ws), 0) / ss.prices.length) : null,
+        as = null === (qs = ss.inventory) || void 0 === qs || null === (ks = qs.find((ss => ss.item === gs))) || void 0 === ks ? void 0 : ks.sellPrice;
+      (0, us.useEffect)((() => {
+        var ss;
+        Vs && (ys((ss => "list" === ms ? Math.min(Math.max(1, ss), Math.max(1, Ls)) : ss)), hs.current || Os(null !== (ss = null !== vs && void 0 !== vs ? vs : Ys) && void 0 !== ss ? ss : Math.max(1, null !== as && void 0 !== as ? as : 1)))
+      }), [Vs, Ls, gs, vs, Ys]);
+      const fs = ss => {
+          hs.current = !0, Os(ss)
         },
-        PN = nN => {
-          var eN, tN, ON;
-          CN.current = nN, MN.current = !1, pN(!1), cN(""), yN((NN => NN + 1)), JN(nN), GN(0), wN("list" === YN && null !== (eN = null === (tN = NN.inventory) || void 0 === tN || null === (ON = tN.find((NN => NN.item === nN))) || void 0 === ON ? void 0 : ON.quantity) && void 0 !== eN ? eN : 1), (null === XN || void 0 === XN ? void 0 : XN.meta.item) !== nN && NN.onPickItem(nN)
+        Ns = ws => {
+          var Gs, us, ns;
+          Ts.current = ws, hs.current = !1, ts(!1), es(""), Hs((ss => ss + 1)), rs(ws), Os(0), ys("list" === ms && null !== (Gs = null === (us = ss.inventory) || void 0 === us || null === (ns = us.find((ss => ss.item === ws))) || void 0 === ns ? void 0 : ns.quantity) && void 0 !== Gs ? Gs : 1), (null === Cs || void 0 === Cs ? void 0 : Cs.meta.item) !== ws && ss.onPickItem(ws)
         },
-        EN = iN * bN,
-        mN = "list" === YN && null !== XN && void 0 !== XN && XN.meta.fee ? function(NN, nN) {
-          const eN = Math.max(0, nN - NN.taxFreeAllowance);
-          return Math.ceil(Math.round(eN * NN.rate * 1e6) / 1e6)
-        }(XN.meta.fee, EN) : 0,
-        WN = !!XN && RN.isPending(XN.key),
-        zN = SN && !NN.searching && iN >= 1 && bN >= 1 && ("order" === YN || kN >= iN) && !WN,
-        qN = !!gN && !SN && !NN.searching && iN >= 1 && bN >= 1,
-        AN = () => {
-          zN ? RN.act(XN.key, `${iN}|${bN}`) : qN && (NN.onPickItem(gN), pN(!0))
+        Xs = Ds * zs,
+        As = "list" === ms && null !== Cs && void 0 !== Cs && Cs.meta.fee ? function(ss, ws) {
+          const Gs = Math.max(0, ws - ss.taxFreeAllowance);
+          return Math.ceil(Math.round(Gs * ss.rate * 1e6) / 1e6)
+        }(Cs.meta.fee, Xs) : 0,
+        ds = !!Cs && ls.isPending(Cs.key),
+        is = Vs && !ss.searching && Ds >= 1 && zs >= 1 && ("order" === ms || Ls >= Ds) && !ds,
+        sw = !!gs && !Vs && !ss.searching && Ds >= 1 && zs >= 1,
+        ww = () => {
+          is ? ls.act(Cs.key, `${Ds}|${zs}`) : sw && (ss.onPickItem(gs), ts(!0))
         };
-      (0, tN.useEffect)((() => {
-        DN && SN && !NN.searching && (pN(!1), AN())
-      }), [DN, SN, NN.searching]);
-      const Nn = !!gN && !SN && (NN.searching || DN),
-        nn = gN ? gK(NN.names, gN) : "",
-        en = (0, tN.useMemo)((() => YK(NN.catalogue, sN).slice(0, 8)), [NN.catalogue, sN]),
-        tn = ("list" === YN ? kK.filter((NN => NN < kN)) : UK).map((NN => ({
-          value: NN,
-          label: String(NN)
+      (0, us.useEffect)((() => {
+        Ss && Vs && !ss.searching && (ts(!1), ww())
+      }), [Ss, Vs, ss.searching]);
+      const Gw = !!gs && !Vs && (ss.searching || Ss),
+        uw = gs ? gJ(ss.names, gs) : "",
+        nw = (0, us.useMemo)((() => mJ(ss.catalogue, Is).slice(0, 8)), [ss.catalogue, Is]),
+        Ew = ("list" === ms ? LJ.filter((ss => ss < Ls)) : pJ).map((ss => ({
+          value: ss,
+          label: String(ss)
         })));
-      "list" === YN && kN > 0 && tn.push({
-        value: kN,
-        label: hN("smpShop:all", {
-          count: kN
+      "list" === ms && Ls > 0 && Ew.push({
+        value: Ls,
+        label: Ms("smpShop:all", {
+          count: Ls
         })
       });
-      const On = [];
-      return null !== QN && (QN > 1 && On.push({
-        value: QN - 1,
-        label: hN("smpShop:undercut", {
-          price: zu(QN - 1)
+      const Jw = [];
+      return null !== vs && (vs > 1 && Jw.push({
+        value: vs - 1,
+        label: Ms("smpShop:undercut", {
+          price: iE(vs - 1)
         })
-      }), On.push({
-        value: QN,
-        label: hN("smpShop:lowest", {
-          price: zu(QN)
+      }), Jw.push({
+        value: vs,
+        label: Ms("smpShop:lowest", {
+          price: iE(vs)
         })
-      })), null !== lN && lN !== QN && On.push({
-        value: lN,
-        label: hN("smpShop:average", {
-          price: zu(lN)
+      })), null !== Ys && Ys !== vs && Jw.push({
+        value: Ys,
+        label: Ms("smpShop:average", {
+          price: iE(Ys)
         })
-      }), (0, dN.jsxs)("div", {
+      }), (0, Ps.jsxs)("div", {
         className: "SmpTradeForm",
-        children: [(0, dN.jsxs)("div", {
+        children: [(0, Ps.jsxs)("div", {
           className: "SmpTradeFormHead",
-          children: [(0, dN.jsx)("b", {
-            children: hN("list" === YN ? "smpShop:sellOnMarket" : "smpShop:createOrder")
-          }), (0, dN.jsx)("button", {
+          children: [(0, Ps.jsx)("b", {
+            children: Ms("list" === ms ? "smpShop:sellOnMarket" : "smpShop:createOrder")
+          }), (0, Ps.jsx)("button", {
             type: "button",
             className: "SmpIconButton",
-            "aria-label": hN("smpShop:close"),
-            onClick: NN.onClose,
-            children: (0, dN.jsx)(KN.d, {
+            "aria-label": Ms("smpShop:close"),
+            onClick: ss.onClose,
+            children: (0, Ps.jsx)(Ks.e, {
               name: "xmark"
             })
           })]
-        }), "list" === YN && (0, dN.jsx)("div", {
+        }), "list" === ms && (0, Ps.jsx)("div", {
           className: "SmpPicker",
           role: "listbox",
-          children: null !== (TN = NN.inventory) && void 0 !== TN && TN.length ? NN.inventory.map((NN => {
+          children: null !== (Qs = ss.inventory) && void 0 !== Qs && Qs.length ? ss.inventory.map((ss => {
             let {
-              item: nN,
-              quantity: eN
-            } = NN;
-            return (0, dN.jsx)("button", {
+              item: ws,
+              quantity: Gs
+            } = ss;
+            return (0, Ps.jsx)("button", {
               type: "button",
-              title: nN,
-              className: uN()("SmpPickerSlot", {
-                SmpPickerSlotOn: nN === gN
+              title: ws,
+              className: Es()("SmpPickerSlot", {
+                SmpPickerSlotOn: ws === gs
               }),
               onClick: () => {
-                PN(nN)
+                Ns(ws)
               },
-              children: (0, dN.jsx)(Au, {
-                item: nN,
-                amount: eN
+              children: (0, Ps.jsx)(wJ, {
+                item: ws,
+                amount: Gs
               })
-            }, nN)
-          })) : (0, dN.jsx)("span", {
+            }, ws)
+          })) : (0, Ps.jsx)("span", {
             className: "SmpMuted",
-            children: hN("smpShop:nothingToList")
+            children: Ms("smpShop:nothingToList")
           })
-        }), ("list" === YN || !gN) && (0, dN.jsxs)("div", {
+        }), ("list" === ms || !gs) && (0, Ps.jsxs)("div", {
           className: "SmpItemSearch",
-          children: [(0, dN.jsx)(ZN.d, {
+          children: [(0, Ps.jsx)(Fs.c, {
             className: "SmpSearchInput",
-            placeholderText: hN("list" === YN ? "smpShop:listSearchPlaceholder" : "smpShop:orderSearchPlaceholder"),
-            defaultValue: sN,
-            onValueChange: cN,
+            placeholderText: Ms("list" === ms ? "smpShop:listSearchPlaceholder" : "smpShop:orderSearchPlaceholder"),
+            defaultValue: Is,
+            onValueChange: es,
             blurOnEnter: !0,
             onEnter: () => {
-              en[0] && PN(en[0].name)
+              nw[0] && Ns(nw[0].name)
             }
-          }, oN), en.length > 0 && (0, dN.jsx)("div", {
+          }, Bs), nw.length > 0 && (0, Ps.jsx)("div", {
             className: "SmpPicker",
-            children: en.map((NN => {
+            children: nw.map((ss => {
               let {
-                name: nN
-              } = NN;
-              return (0, dN.jsx)("button", {
+                name: ws
+              } = ss;
+              return (0, Ps.jsx)("button", {
                 type: "button",
-                title: nN,
-                className: uN()("SmpPickerSlot", {
-                  SmpPickerSlotOn: nN === gN
+                title: ws,
+                className: Es()("SmpPickerSlot", {
+                  SmpPickerSlotOn: ws === gs
                 }),
                 onClick: () => {
-                  PN(nN)
+                  Ns(ws)
                 },
-                children: (0, dN.jsx)(Au, {
-                  item: nN
+                children: (0, Ps.jsx)(wJ, {
+                  item: ws
                 })
-              }, nN)
+              }, ws)
             }))
           })]
-        }), gN && (0, dN.jsxs)(dN.Fragment, {
-          children: [(0, dN.jsxs)("div", {
+        }), gs && (0, Ps.jsxs)(Ps.Fragment, {
+          children: [(0, Ps.jsxs)("div", {
             className: "SmpPickedName",
-            children: [nn, Nn && (0, dN.jsx)(VK, {})]
-          }), (0, dN.jsxs)("div", {
+            children: [uw, Gw && (0, Ps.jsx)(JJ, {})]
+          }), (0, Ps.jsxs)("div", {
             className: "SmpFormGrid",
-            children: [(0, dN.jsxs)("div", {
+            children: [(0, Ps.jsxs)("div", {
               className: "SmpField",
-              children: [(0, dN.jsxs)("span", {
-                children: [hN("smpShop:quantity"), "list" === YN && SN && (0, dN.jsx)("small", {
-                  children: hN("smpShop:youHave", {
-                    count: kN
+              children: [(0, Ps.jsxs)("span", {
+                children: [Ms("smpShop:quantity"), "list" === ms && Vs && (0, Ps.jsx)("small", {
+                  children: Ms("smpShop:youHave", {
+                    count: Ls
                   })
                 })]
-              }), (0, dN.jsx)(uK, {
-                value: iN,
-                onChange: wN,
-                max: UN,
-                label: hN("smpShop:quantity")
-              }), (0, dN.jsx)(OK, {
-                options: tn,
-                value: iN,
-                onChange: wN,
-                ariaLabel: hN("smpShop:quantity")
+              }), (0, Ps.jsx)(KJ, {
+                value: Ds,
+                onChange: ys,
+                max: ps,
+                label: Ms("smpShop:quantity")
+              }), (0, Ps.jsx)(EJ, {
+                options: Ew,
+                value: Ds,
+                onChange: ys,
+                ariaLabel: Ms("smpShop:quantity")
               })]
-            }), (0, dN.jsxs)("div", {
+            }), (0, Ps.jsxs)("div", {
               className: "SmpField",
-              children: [(0, dN.jsx)("span", {
-                children: hN("smpShop:pricePerItem")
-              }), (0, dN.jsx)(uK, {
-                value: Math.max(1, bN),
-                onChange: aN,
+              children: [(0, Ps.jsx)("span", {
+                children: Ms("smpShop:pricePerItem")
+              }), (0, Ps.jsx)(KJ, {
+                value: Math.max(1, zs),
+                onChange: fs,
                 max: 9999999,
-                step: KK,
-                label: hN("smpShop:pricePerItem")
-              }), (0, dN.jsx)(OK, {
-                options: On,
-                value: bN,
-                onChange: aN,
-                ariaLabel: hN("smpShop:pricePerItem")
+                step: jJ,
+                label: Ms("smpShop:pricePerItem")
+              }), (0, Ps.jsx)(EJ, {
+                options: Jw,
+                value: zs,
+                onChange: fs,
+                ariaLabel: Ms("smpShop:pricePerItem")
               })]
             })]
-          }), "list" === YN && (0, dN.jsxs)("div", {
+          }), "list" === ms && (0, Ps.jsxs)("div", {
             className: "SmpTradeSummary",
-            children: [(0, dN.jsxs)("span", {
-              children: [hN("smpShop:youGet"), " ", (0, dN.jsx)(NK, {
-                amount: Math.max(0, EN - mN),
+            children: [(0, Ps.jsxs)("span", {
+              children: [Ms("smpShop:youGet"), " ", (0, Ps.jsx)(GJ, {
+                amount: Math.max(0, Xs - As),
                 exact: !0
               })]
-            }), (0, dN.jsx)("small", {
-              children: mN > 0 ? hN("smpShop:listingFee", {
-                fee: mN.toLocaleString("en-US")
-              }) : hN("smpShop:listingRules")
+            }), (0, Ps.jsx)("small", {
+              children: As > 0 ? Ms("smpShop:listingFee", {
+                fee: As.toLocaleString("en-US")
+              }) : Ms("smpShop:listingRules")
             })]
-          }), (0, dN.jsx)(fN.t, {
+          }), (0, Ps.jsx)(Zs.s, {
             className: "SmpSubmit",
-            disabled: !zN && !qN && !WN,
-            loading: WN || Nn || SN && NN.searching,
-            onClick: AN,
-            children: "list" === YN ? hN("smpShop:listButton", {
-              count: iN,
-              item: nn
-            }) : (0, dN.jsxs)(dN.Fragment, {
-              children: [hN("smpShop:orderButton", {
-                count: iN,
-                item: nn
-              }), " ", bN >= 1 && (0, dN.jsx)(NK, {
-                amount: EN
+            disabled: !is && !sw && !ds,
+            loading: ds || Gw || Vs && ss.searching,
+            onClick: ww,
+            children: "list" === ms ? Ms("smpShop:listButton", {
+              count: Ds,
+              item: uw
+            }) : (0, Ps.jsxs)(Ps.Fragment, {
+              children: [Ms("smpShop:orderButton", {
+                count: Ds,
+                item: uw
+              }), " ", zs >= 1 && (0, Ps.jsx)(GJ, {
+                amount: Xs
               })]
             })
           })]
@@ -5429,653 +5429,653 @@ export const modules = {
       })
     }
 
-    function lK() {
-      var NN;
+    function YJ() {
+      var ss;
       const {
-        t: nN
-      } = (0, HN.D)(), eN = ZK(), ON = null === (NN = eN.shopInfo[eN.categoryKey]) || void 0 === NN ? void 0 : NN.items, VN = BK(ON, "search"), uN = BK(ON, "creator"), KN = LK(ON, "enchantedCreator"), FN = LK(ON, "listing"), rN = BK(ON, "empty"), LN = cK(VN, FN.length > 0 || null !== rN), {
-        searched: BN,
-        shown: jN,
-        loading: TN
-      } = LN, [hN, RN] = (0, tN.useState)(!1), [XN, YN] = function() {
-        const [NN, nN] = (0, pK.c)("smpMarketView", "list");
-        return ["grid" === NN ? "grid" : "list", nN]
-      }(), gN = "grid" === XN, JN = (0, tN.useMemo)((() => FN.filter((NN => {
+        t: ws
+      } = (0, bs.B)(), Gs = FJ(), ns = null === (ss = Gs.shopInfo[Gs.categoryKey]) || void 0 === ss ? void 0 : ss.items, cs = qJ(ns, "search"), Es = qJ(ns, "creator"), Ks = xJ(ns, "enchantedCreator"), os = xJ(ns, "listing"), Us = qJ(ns, "empty"), xs = eJ(cs, os.length > 0 || null !== Us), {
+        searched: qs,
+        shown: ks,
+        loading: Qs
+      } = xs, [Ms, ls] = (0, us.useState)(!1), [Cs, ms] = function() {
+        const [ss, ws] = (0, tJ.e)("smpMarketView", "list");
+        return ["grid" === ss ? "grid" : "list", ws]
+      }(), gs = "grid" === Cs, rs = (0, us.useMemo)((() => os.filter((ss => {
         let {
-          meta: nN
-        } = NN;
-        return null !== nN.seller && nN.item === BN
-      })).map((NN => {
+          meta: ws
+        } = ss;
+        return null !== ws.seller && ws.item === qs
+      })).map((ss => {
         let {
-          meta: nN
-        } = NN;
-        return nN.pricePerItem
-      })).sort(((NN, nN) => NN - nN))), [FN, BN]), iN = (0, tN.useMemo)((() => {
-        const NN = new Set(LN.catalogue.map((NN => {
+          meta: ws
+        } = ss;
+        return ws.pricePerItem
+      })).sort(((ss, ws) => ss - ws))), [os, qs]), Ds = (0, us.useMemo)((() => {
+        const ss = new Set(xs.catalogue.map((ss => {
           let {
-            name: nN
-          } = NN;
-          return nN
+            name: ws
+          } = ss;
+          return ws
         })));
-        return function(NN) {
-          for (const nN in NN)
-            if ("sell" === NN[nN].smp) return LK(NN[nN].items, "sell").filter((NN => {
+        return function(ss) {
+          for (const ws in ss)
+            if ("sell" === ss[ws].smp) return xJ(ss[ws].items, "sell").filter((ss => {
               let {
-                item: nN
-              } = NN;
-              return !nN.enchant
-            })).map((NN => {
+                item: ws
+              } = ss;
+              return !ws.enchant
+            })).map((ss => {
               let {
-                meta: nN
-              } = NN;
+                meta: ws
+              } = ss;
               return {
-                item: nN.item,
-                quantity: nN.quantity,
-                sellPrice: nN.pricePerItem
+                item: ws.item,
+                quantity: ws.quantity,
+                sellPrice: ws.pricePerItem
               }
             }));
           return []
-        }(eN.shopInfo).filter((nN => {
+        }(Gs.shopInfo).filter((ws => {
           let {
-            item: eN
-          } = nN;
-          return NN.has(eN)
+            item: Gs
+          } = ws;
+          return ss.has(Gs)
         }))
-      }), [eN.shopInfo, LN.catalogue]);
-      return (0, dN.jsx)(MK, {
-        browser: LN,
+      }), [Gs.shopInfo, xs.catalogue]);
+      return (0, Ps.jsx)(hJ, {
+        browser: xs,
         className: "SmpMarketTab",
-        recentLabel: nN("smpShop:recentlyListed"),
-        action: (0, dN.jsx)(fN.t, {
+        recentLabel: ws("smpShop:recentlyListed"),
+        action: (0, Ps.jsx)(Zs.s, {
           className: "SmpSellButton",
           onClick: () => {
-            RN((NN => !NN))
+            ls((ss => !ss))
           },
-          children: nN("smpShop:sell")
+          children: ws("smpShop:sell")
         }),
-        above: hN && (0, dN.jsxs)(dN.Fragment, {
-          children: [(0, dN.jsx)(QK, {
+        above: Ms && (0, Ps.jsxs)(Ps.Fragment, {
+          children: [(0, Ps.jsx)(vJ, {
             mode: "list",
-            creator: uN,
-            inventory: iN,
-            catalogue: LN.catalogue,
-            names: LN.names,
-            searching: TN,
-            prices: JN,
-            onPickItem: LN.searchFor,
+            creator: Es,
+            inventory: Ds,
+            catalogue: xs.catalogue,
+            names: xs.names,
+            searching: Qs,
+            prices: rs,
+            onPickItem: xs.searchFor,
             onClose: () => {
-              RN(!1)
+              ls(!1)
             }
-          }), KN.length > 0 && (0, dN.jsx)(xK, {
-            entries: KN
+          }), Ks.length > 0 && (0, Ps.jsx)(aJ, {
+            entries: Ks
           })]
         }),
-        listControls: (0, dN.jsx)(IK, {
-          view: XN,
-          onChange: YN
+        listControls: (0, Ps.jsx)(WJ, {
+          view: Cs,
+          onChange: ms
         }),
-        summary: jN && (FN.length > 0 ? nN(1 === FN.length ? "smpShop:listingSummaryOne" : "smpShop:listingSummary", {
-          count: FN.length,
-          price: zu(DK(FN, "min"))
-        }) : nN("smpShop:noOneSelling", {
-          item: gK(LN.names, jN)
+        summary: ks && (os.length > 0 ? ws(1 === os.length ? "smpShop:listingSummaryOne" : "smpShop:listingSummary", {
+          count: os.length,
+          price: iE(SJ(os, "min"))
+        }) : ws("smpShop:noOneSelling", {
+          item: gJ(xs.names, ks)
         })),
-        list: TN ? (0, dN.jsx)(nK, {
-          grid: gN
-        }) : FN.length > 0 ? (0, dN.jsx)(SK, {
-          entries: FN,
-          view: XN
-        }) : rN ? (0, dN.jsx)(tK, {
-          entry: rN
-        }) : (0, dN.jsx)(nK, {
+        list: Qs ? (0, Ps.jsx)(uJ, {
+          grid: gs
+        }) : os.length > 0 ? (0, Ps.jsx)(VJ, {
+          entries: os,
+          view: Cs
+        }) : Us ? (0, Ps.jsx)(cJ, {
+          entry: Us
+        }) : (0, Ps.jsx)(uJ, {
           count: 3,
-          grid: gN
+          grid: gs
         })
       })
     }
 
-    function xK(NN) {
+    function aJ(ss) {
       let {
-        entries: nN
-      } = NN;
+        entries: ws
+      } = ss;
       const {
-        t: eN
-      } = (0, HN.D)(), ON = ZK(), [VN, uN] = (0, tN.useState)({});
-      return (0, dN.jsx)("div", {
+        t: Gs
+      } = (0, bs.B)(), ns = FJ(), [cs, Es] = (0, us.useState)({});
+      return (0, Ps.jsx)("div", {
         className: "SmpList",
-        children: nN.map((NN => {
-          var nN, tN, KN;
+        children: ws.map((ss => {
+          var ws, us, Ks;
           let {
-            key: HN,
-            item: FN,
-            meta: rN
-          } = NN;
-          const LN = null !== (nN = VN[HN]) && void 0 !== nN ? nN : 1;
-          return (0, dN.jsxs)("div", {
+            key: bs,
+            item: os,
+            meta: Us
+          } = ss;
+          const xs = null !== (ws = cs[bs]) && void 0 !== ws ? ws : 1;
+          return (0, Ps.jsxs)("div", {
             className: "SmpRow",
-            children: [(0, dN.jsx)(Au, {
-              item: rN.item,
-              amount: rN.quantity,
-              tier: null !== (tN = null === (KN = FN.enchant) || void 0 === KN ? void 0 : KN.tier) && void 0 !== tN ? tN : null
-            }), (0, dN.jsxs)("div", {
+            children: [(0, Ps.jsx)(wJ, {
+              item: Us.item,
+              amount: Us.quantity,
+              tier: null !== (us = null === (Ks = os.enchant) || void 0 === Ks ? void 0 : Ks.tier) && void 0 !== us ? us : null
+            }), (0, Ps.jsxs)("div", {
               className: "SmpRowText",
-              children: [(0, dN.jsx)("b", {
-                children: (0, dN.jsx)(Uu.b, {
-                  text: FN.customTitle
+              children: [(0, Ps.jsx)("b", {
+                children: (0, Ps.jsx)(pE.b, {
+                  text: os.customTitle
                 })
-              }), (0, dN.jsx)("small", {
-                children: eN("smpShop:enchantedListing")
+              }), (0, Ps.jsx)("small", {
+                children: Gs("smpShop:enchantedListing")
               })]
-            }), (0, dN.jsx)(uK, {
-              value: LN,
-              onChange: NN => {
-                uN({
-                  ...VN,
-                  [HN]: NN
+            }), (0, Ps.jsx)(KJ, {
+              value: xs,
+              onChange: ss => {
+                Es({
+                  ...cs,
+                  [bs]: ss
                 })
               },
               max: 9999999,
-              step: KK,
-              label: eN("smpShop:pricePerItem")
-            }), (0, dN.jsxs)(fN.t, {
-              loading: ON.isPending(HN),
+              step: jJ,
+              label: Gs("smpShop:pricePerItem")
+            }), (0, Ps.jsxs)(Zs.s, {
+              loading: ns.isPending(bs),
               onClick: () => {
-                ON.act(HN, String(LN))
+                ns.act(bs, String(xs))
               },
-              children: [eN("smpShop:list"), " ", (0, dN.jsx)(NK, {
-                amount: LN
+              children: [Gs("smpShop:list"), " ", (0, Ps.jsx)(GJ, {
+                amount: xs
               })]
             })]
-          }, HN)
+          }, bs)
         }))
       })
     }
-    const aK = (0, tN.memo)((function(NN) {
+    const fJ = (0, us.memo)((function(ss) {
       let {
-        itemKey: nN,
-        item: eN,
-        quantity: tN,
-        pricePerItem: ON,
-        tier: VN,
-        selected: KN,
-        onSelect: HN
-      } = NN;
-      return (0, dN.jsxs)("button", {
+        itemKey: ws,
+        item: Gs,
+        quantity: us,
+        pricePerItem: ns,
+        tier: cs,
+        selected: Ks,
+        onSelect: bs
+      } = ss;
+      return (0, Ps.jsxs)("button", {
         type: "button",
-        className: uN()("SmpInventorySlot", {
-          SmpInventorySlotOn: KN
+        className: Es()("SmpInventorySlot", {
+          SmpInventorySlotOn: Ks
         }),
-        title: eN,
+        title: Gs,
         onClick: () => {
-          HN(nN)
+          bs(ws)
         },
-        children: [(0, dN.jsx)(Au, {
-          item: eN,
-          amount: tN,
-          tier: VN
-        }), (0, dN.jsx)(NK, {
-          amount: ON
+        children: [(0, Ps.jsx)(wJ, {
+          item: Gs,
+          amount: us,
+          tier: cs
+        }), (0, Ps.jsx)(GJ, {
+          amount: ns
         })]
       })
     }));
 
-    function PK() {
-      var NN;
+    function NJ() {
+      var ss;
       const {
-        t: nN
-      } = (0, HN.D)(), eN = ZK(), ON = null === (NN = eN.shopInfo[eN.categoryKey]) || void 0 === NN ? void 0 : NN.items, VN = LK(ON, "sell"), KN = BK(ON, "empty"), [FN, fN] = (0, tN.useState)(null), [rN, LN] = (0, tN.useState)({}), BN = VN.find((NN => {
+        t: ws
+      } = (0, bs.B)(), Gs = FJ(), ns = null === (ss = Gs.shopInfo[Gs.categoryKey]) || void 0 === ss ? void 0 : ss.items, cs = xJ(ns, "sell"), Ks = qJ(ns, "empty"), [os, Zs] = (0, us.useState)(null), [Us, xs] = (0, us.useState)({}), qs = cs.find((ss => {
         let {
-          key: nN
-        } = NN;
-        return nN === FN
+          key: ws
+        } = ss;
+        return ws === os
       }));
-      return 0 === VN.length ? (0, dN.jsx)("div", {
+      return 0 === cs.length ? (0, Ps.jsx)("div", {
         className: "SmpScreen",
-        children: (0, dN.jsx)(eK, {
-          title: KN ? (0, dN.jsx)(Uu.b, {
-            text: KN.item.customTitle
-          }) : nN("smpShop:nothingToSell"),
-          children: KN && (0, dN.jsx)(Uu.b, {
-            text: KN.item.description
+        children: (0, Ps.jsx)(nJ, {
+          title: Ks ? (0, Ps.jsx)(pE.b, {
+            text: Ks.item.customTitle
+          }) : ws("smpShop:nothingToSell"),
+          children: Ks && (0, Ps.jsx)(pE.b, {
+            text: Ks.item.description
           })
         })
-      }) : (0, dN.jsxs)("div", {
+      }) : (0, Ps.jsxs)("div", {
         className: "SmpScreen SmpInstantSellTab",
-        children: [(0, dN.jsx)("div", {
+        children: [(0, Ps.jsx)("div", {
           className: "SmpInventoryGrid",
-          children: VN.map((NN => {
-            var nN, eN;
+          children: cs.map((ss => {
+            var ws, Gs;
             let {
-              key: tN,
-              item: ON,
-              meta: VN
-            } = NN;
-            return (0, dN.jsx)(aK, {
-              itemKey: tN,
-              item: VN.item,
-              quantity: VN.quantity,
-              pricePerItem: VN.pricePerItem,
-              tier: null !== (nN = null === (eN = ON.enchant) || void 0 === eN ? void 0 : eN.tier) && void 0 !== nN ? nN : null,
-              selected: tN === FN,
-              onSelect: fN
-            }, tN)
+              key: us,
+              item: ns,
+              meta: cs
+            } = ss;
+            return (0, Ps.jsx)(fJ, {
+              itemKey: us,
+              item: cs.item,
+              quantity: cs.quantity,
+              pricePerItem: cs.pricePerItem,
+              tier: null !== (ws = null === (Gs = ns.enchant) || void 0 === Gs ? void 0 : Gs.tier) && void 0 !== ws ? ws : null,
+              selected: us === os,
+              onSelect: Zs
+            }, us)
           }))
-        }), (0, dN.jsx)("div", {
-          className: uN()("SmpSellBar", {
-            SmpSellBarIdle: !BN
+        }), (0, Ps.jsx)("div", {
+          className: Es()("SmpSellBar", {
+            SmpSellBarIdle: !qs
           }),
-          children: BN ? (0, dN.jsx)(EK, {
-            entry: BN,
-            choice: JK(BN.item, rN[BN.key]),
-            onChoose: NN => {
-              LN({
-                ...rN,
-                [BN.key]: NN
+          children: qs ? (0, Ps.jsx)(XJ, {
+            entry: qs,
+            choice: rJ(qs.item, Us[qs.key]),
+            onChoose: ss => {
+              xs({
+                ...Us,
+                [qs.key]: ss
               })
             }
-          }) : (0, dN.jsx)("span", {
+          }) : (0, Ps.jsx)("span", {
             className: "SmpMuted",
-            children: nN("smpShop:tapToSell")
+            children: ws("smpShop:tapToSell")
           })
         })]
       })
     }
 
-    function EK(NN) {
-      var nN, eN, tN, ON;
+    function XJ(ss) {
+      var ws, Gs, us, ns;
       let {
-        entry: VN,
-        choice: uN,
-        onChoose: KN
-      } = NN;
+        entry: cs,
+        choice: Es,
+        onChoose: Ks
+      } = ss;
       const {
-        t: FN
-      } = (0, HN.D)(), rN = ZK(), {
-        key: LN,
-        item: BN,
-        meta: jN
-      } = VN, TN = RK("dropdown" === (null === (nN = BN.userInput) || void 0 === nN ? void 0 : nN.type) ? BN.userInput.dropdownOptions : []), hN = null === uN ? 0 : -(0, Mu.c)(BN, uN);
-      return (0, dN.jsxs)(dN.Fragment, {
-        children: [(0, dN.jsx)(Au, {
-          item: jN.item,
-          amount: jN.quantity,
-          tier: null !== (eN = null === (tN = BN.enchant) || void 0 === tN ? void 0 : tN.tier) && void 0 !== eN ? eN : null
-        }), (0, dN.jsxs)("div", {
+        t: os
+      } = (0, bs.B)(), Us = FJ(), {
+        key: xs,
+        item: qs,
+        meta: ks
+      } = cs, Qs = lJ("dropdown" === (null === (ws = qs.userInput) || void 0 === ws ? void 0 : ws.type) ? qs.userInput.dropdownOptions : []), Ms = null === Es ? 0 : -(0, hE.e)(qs, Es);
+      return (0, Ps.jsxs)(Ps.Fragment, {
+        children: [(0, Ps.jsx)(wJ, {
+          item: ks.item,
+          amount: ks.quantity,
+          tier: null !== (Gs = null === (us = qs.enchant) || void 0 === us ? void 0 : us.tier) && void 0 !== Gs ? Gs : null
+        }), (0, Ps.jsxs)("div", {
           className: "SmpRowText",
-          children: [(0, dN.jsx)("b", {
-            children: (0, dN.jsx)(Uu.b, {
-              text: null !== (ON = BN.customTitle) && void 0 !== ON ? ON : jN.item
+          children: [(0, Ps.jsx)("b", {
+            children: (0, Ps.jsx)(pE.b, {
+              text: null !== (ns = qs.customTitle) && void 0 !== ns ? ns : ks.item
             })
-          }), (0, dN.jsx)("small", {
-            children: FN("smpShop:sellEach", {
-              count: jN.quantity
+          }), (0, Ps.jsx)("small", {
+            children: os("smpShop:sellEach", {
+              count: ks.quantity
             })
           })]
-        }), (0, dN.jsx)(OK, {
-          options: TN.map((NN => {
+        }), (0, Ps.jsx)(EJ, {
+          options: Qs.map((ss => {
             let {
-              label: nN,
-              quantity: eN,
-              isAll: tN
-            } = NN;
+              label: ws,
+              quantity: Gs,
+              isAll: us
+            } = ss;
             return {
-              value: nN,
-              label: tN ? FN("smpShop:all", {
-                count: eN
-              }) : String(eN)
+              value: ws,
+              label: us ? os("smpShop:all", {
+                count: Gs
+              }) : String(Gs)
             }
           })),
-          value: uN,
-          onChange: KN,
-          ariaLabel: FN("smpShop:quantity")
-        }), (0, dN.jsxs)(fN.t, {
-          loading: rN.isPending(LN),
-          disabled: null === uN,
+          value: Es,
+          onChange: Ks,
+          ariaLabel: os("smpShop:quantity")
+        }), (0, Ps.jsxs)(Zs.s, {
+          loading: Us.isPending(xs),
+          disabled: null === Es,
           onClick: () => {
-            rN.act(LN, uN)
+            Us.act(xs, Es)
           },
-          children: [FN("smpShop:sellButton"), " ", (0, dN.jsx)(NK, {
-            amount: hN
+          children: [os("smpShop:sellButton"), " ", (0, Ps.jsx)(GJ, {
+            amount: Ms
           })]
         })]
       })
     }
-    var mK = eN(3753),
-      WK = eN(2594),
-      zK = eN(2528),
-      qK = eN(3748);
+    var AJ = Gs(3634),
+      dJ = Gs(2467),
+      iJ = Gs(2396),
+      sK = Gs(3630);
 
-    function AK(NN) {
+    function wK(ss) {
       let {
-        count: nN
-      } = NN;
+        count: ws
+      } = ss;
       const {
-        t: eN
-      } = (0, HN.D)(), tN = (0, RN.b)().userContext.getPlayerRanks().includes(PN.f.rank), ON = (0, zK.e)(), VN = tN ? mK.i : mK.e;
-      return (0, dN.jsxs)("h3", {
+        t: Gs
+      } = (0, bs.B)(), us = (0, ls.d)().userContext.getPlayerRanks().includes(Ns.e.rank), ns = (0, iJ.g)(), cs = us ? AJ.l : AJ.i;
+      return (0, Ps.jsxs)("h3", {
         className: "SmpSectionTitle SmpListingsTitle",
-        children: [eN(nN > VN ? "smpShop:listingsOverLimit" : "smpShop:activeListingsOfLimit", {
-          count: nN,
-          limit: VN
-        }), !tN && ON && (0, dN.jsxs)("button", {
+        children: [Gs(ws > cs ? "smpShop:listingsOverLimit" : "smpShop:activeListingsOfLimit", {
+          count: ws,
+          limit: cs
+        }), !us && ns && (0, Ps.jsxs)("button", {
           type: "button",
           className: "SmpLink SmpHyperLimit",
           onClick: () => {
-            (0, qK.p)("smpListings", "hyperLimit")
+            (0, sK.s)("smpListings", "hyperLimit")
           },
-          children: [(0, dN.jsx)(WK.e, {}), " ", eN("smpShop:hyperRankUpTo", {
-            count: mK.i
+          children: [(0, Ps.jsx)(dJ.d, {}), " ", Gs("smpShop:hyperRankUpTo", {
+            count: AJ.l
           })]
         })]
       })
     }
 
-    function NH() {
-      var NN;
+    function GK() {
+      var ss;
       const {
-        t: nN
-      } = (0, HN.D)(), eN = ZK(), tN = null === (NN = eN.shopInfo[eN.categoryKey]) || void 0 === NN ? void 0 : NN.items, ON = LK(tN, "collect"), VN = LK(tN, "myListing"), uN = (NN, nN) => eN.isPending(NN) || !1 === nN.canBuy;
-      return (0, dN.jsxs)("div", {
+        t: ws
+      } = (0, bs.B)(), Gs = FJ(), us = null === (ss = Gs.shopInfo[Gs.categoryKey]) || void 0 === ss ? void 0 : ss.items, ns = xJ(us, "collect"), cs = xJ(us, "myListing"), Es = (ss, ws) => Gs.isPending(ss) || !1 === ws.canBuy;
+      return (0, Ps.jsxs)("div", {
         className: "SmpScreen",
-        children: [(0, dN.jsx)("h3", {
+        children: [(0, Ps.jsx)("h3", {
           className: "SmpSectionTitle",
-          children: nN("smpShop:readyToCollect")
-        }), ON.length > 0 ? (0, dN.jsx)("div", {
+          children: ws("smpShop:readyToCollect")
+        }), ns.length > 0 ? (0, Ps.jsx)("div", {
           className: "SmpList",
-          children: ON.map((NN => {
-            var tN, ON;
+          children: ns.map((ss => {
+            var us, ns;
             let {
-              key: VN,
-              item: KN,
-              meta: HN
-            } = NN;
-            return (0, dN.jsxs)("div", {
+              key: cs,
+              item: Ks,
+              meta: bs
+            } = ss;
+            return (0, Ps.jsxs)("div", {
               className: "SmpRow",
-              children: [(0, dN.jsx)(Au, {
-                item: "sold" === HN.type ? "Gold Coin" : HN.item,
-                amount: "sold" === HN.type ? 0 : HN.quantity,
-                tier: null !== (tN = null === (ON = KN.enchant) || void 0 === ON ? void 0 : ON.tier) && void 0 !== tN ? tN : null
-              }), (0, dN.jsxs)("div", {
+              children: [(0, Ps.jsx)(wJ, {
+                item: "sold" === bs.type ? "Gold Coin" : bs.item,
+                amount: "sold" === bs.type ? 0 : bs.quantity,
+                tier: null !== (us = null === (ns = Ks.enchant) || void 0 === ns ? void 0 : ns.tier) && void 0 !== us ? us : null
+              }), (0, Ps.jsxs)("div", {
                 className: "SmpRowText",
-                children: [(0, dN.jsx)("b", {
-                  children: (0, dN.jsx)(Uu.b, {
-                    text: KN.customTitle
+                children: [(0, Ps.jsx)("b", {
+                  children: (0, Ps.jsx)(pE.b, {
+                    text: Ks.customTitle
                   })
-                }), (0, dN.jsx)("small", {
-                  children: (0, dN.jsx)(Uu.b, {
-                    text: KN.description
+                }), (0, Ps.jsx)("small", {
+                  children: (0, Ps.jsx)(pE.b, {
+                    text: Ks.description
                   })
                 })]
-              }), (0, dN.jsx)(fN.m, {
-                loading: uN(VN, KN),
+              }), (0, Ps.jsx)(Zs.q, {
+                loading: Es(cs, Ks),
                 onClick: () => {
-                  eN.act(VN)
+                  Gs.act(cs)
                 },
-                children: nN("smpShop:collect")
+                children: ws("smpShop:collect")
               })]
-            }, VN)
+            }, cs)
           }))
-        }) : (0, dN.jsx)(eK, {
-          title: nN("smpShop:nothingToCollect"),
-          children: nN("smpShop:nothingToCollectHint")
-        }), (0, dN.jsx)(AK, {
-          count: VN.length
-        }), VN.length > 0 ? (0, dN.jsx)("div", {
+        }) : (0, Ps.jsx)(nJ, {
+          title: ws("smpShop:nothingToCollect"),
+          children: ws("smpShop:nothingToCollectHint")
+        }), (0, Ps.jsx)(wK, {
+          count: cs.length
+        }), cs.length > 0 ? (0, Ps.jsx)("div", {
           className: "SmpList",
-          children: VN.map((NN => {
-            var tN, ON;
+          children: cs.map((ss => {
+            var us, ns;
             let {
-              key: VN,
-              item: KN,
-              meta: HN
-            } = NN;
-            return (0, dN.jsxs)("div", {
+              key: cs,
+              item: Ks,
+              meta: bs
+            } = ss;
+            return (0, Ps.jsxs)("div", {
               className: "SmpRow",
-              children: [(0, dN.jsx)(Au, {
-                item: HN.item,
-                amount: HN.quantity,
-                tier: null !== (tN = null === (ON = KN.enchant) || void 0 === ON ? void 0 : ON.tier) && void 0 !== tN ? tN : null
-              }), (0, dN.jsxs)("div", {
+              children: [(0, Ps.jsx)(wJ, {
+                item: bs.item,
+                amount: bs.quantity,
+                tier: null !== (us = null === (ns = Ks.enchant) || void 0 === ns ? void 0 : ns.tier) && void 0 !== us ? us : null
+              }), (0, Ps.jsxs)("div", {
                 className: "SmpRowText",
-                children: [(0, dN.jsx)("b", {
-                  children: (0, dN.jsx)(Uu.b, {
-                    text: KN.customTitle
+                children: [(0, Ps.jsx)("b", {
+                  children: (0, Ps.jsx)(pE.b, {
+                    text: Ks.customTitle
                   })
-                }), (0, dN.jsx)("small", {
-                  children: nN("smpShop:timeLeft", {
-                    time: hK(HN.expiresAt)
+                }), (0, Ps.jsx)("small", {
+                  children: ws("smpShop:timeLeft", {
+                    time: MJ(bs.expiresAt)
                   })
                 })]
-              }), (0, dN.jsxs)("div", {
+              }), (0, Ps.jsxs)("div", {
                 className: "SmpRowPrice",
-                children: [(0, dN.jsx)(NK, {
-                  amount: HN.pricePerItem
-                }), (0, dN.jsx)("small", {
-                  children: nN("smpShop:each")
+                children: [(0, Ps.jsx)(GJ, {
+                  amount: bs.pricePerItem
+                }), (0, Ps.jsx)("small", {
+                  children: ws("smpShop:each")
                 })]
-              }), (0, dN.jsx)(fN.T, {
-                loading: uN(VN, KN),
+              }), (0, Ps.jsx)(Zs.X, {
+                loading: Es(cs, Ks),
                 onClick: () => {
-                  eN.act(VN)
+                  Gs.act(cs)
                 },
-                children: nN("smpShop:cancel")
+                children: ws("smpShop:cancel")
               })]
-            }, VN)
+            }, cs)
           }))
-        }) : (0, dN.jsx)(eK, {
-          title: nN("smpShop:noActiveListings"),
-          children: nN("smpShop:noActiveListingsHint")
+        }) : (0, Ps.jsx)(nJ, {
+          title: ws("smpShop:noActiveListings"),
+          children: ws("smpShop:noActiveListingsHint")
         })]
       })
     }
 
-    function nH(NN) {
+    function uK(ss) {
       let {
-        done: nN,
-        of: eN
-      } = NN;
-      return (0, dN.jsx)("span", {
+        done: ws,
+        of: Gs
+      } = ss;
+      return (0, Ps.jsx)("span", {
         className: "SmpProgress",
-        children: (0, dN.jsx)("i", {
+        children: (0, Ps.jsx)("i", {
           style: {
-            width: `${Math.min(100,nN/Math.max(1,eN)*100)}%`
+            width: `${Math.min(100,ws/Math.max(1,Gs)*100)}%`
           }
         })
       })
     }
 
-    function eH(NN) {
-      var nN, eN, tN;
+    function nK(ss) {
+      var ws, Gs, us;
       let {
-        entry: ON,
-        choice: VN,
-        onChoose: uN
-      } = NN;
+        entry: ns,
+        choice: cs,
+        onChoose: Es
+      } = ss;
       const {
-        t: KN
-      } = (0, HN.D)(), FN = ZK(), {
-        key: rN,
-        item: LN,
-        meta: BN
-      } = ON, jN = "dropdown" === (null === (nN = LN.userInput) || void 0 === nN ? void 0 : nN.type) ? LN.userInput.dropdownOptions : [], TN = !0 === BN.processing, hN = null !== BN.creator && (BN.owned > 0 || TN), RN = hN && BN.owned > 0 ? RK(jN) : [], XN = null === VN ? 0 : null !== (eN = null === (tN = RN.find((NN => NN.label === VN))) || void 0 === tN ? void 0 : tN.quantity) && void 0 !== eN ? eN : 0;
-      return (0, dN.jsxs)("div", {
+        t: Ks
+      } = (0, bs.B)(), os = FJ(), {
+        key: Us,
+        item: xs,
+        meta: qs
+      } = ns, ks = "dropdown" === (null === (ws = xs.userInput) || void 0 === ws ? void 0 : ws.type) ? xs.userInput.dropdownOptions : [], Qs = !0 === qs.processing, Ms = null !== qs.creator && (qs.owned > 0 || Qs), ls = Ms && qs.owned > 0 ? lJ(ks) : [], Cs = null === cs ? 0 : null !== (Gs = null === (us = ls.find((ss => ss.label === cs))) || void 0 === us ? void 0 : us.quantity) && void 0 !== Gs ? Gs : 0;
+      return (0, Ps.jsxs)("div", {
         className: "SmpRow SmpOrderRow",
-        children: [(0, dN.jsx)(Au, {
-          item: BN.item
-        }), (0, dN.jsxs)("div", {
+        children: [(0, Ps.jsx)(wJ, {
+          item: qs.item
+        }), (0, Ps.jsxs)("div", {
           className: "SmpRowText",
-          children: [(0, dN.jsx)("b", {
-            children: (0, dN.jsx)(Uu.b, {
-              text: LN.customTitle
+          children: [(0, Ps.jsx)("b", {
+            children: (0, Ps.jsx)(pE.b, {
+              text: xs.customTitle
             })
-          }), (0, dN.jsxs)("small", {
-            children: [(0, dN.jsx)(NK, {
-              amount: BN.pricePerItem
-            }), " ", KN("smpShop:each"), " \xb7", " ", null === BN.creator ? KN("smpShop:you") : (0, dN.jsx)(Uu.b, {
+          }), (0, Ps.jsxs)("small", {
+            children: [(0, Ps.jsx)(GJ, {
+              amount: qs.pricePerItem
+            }), " ", Ks("smpShop:each"), " \xb7", " ", null === qs.creator ? Ks("smpShop:you") : (0, Ps.jsx)(pE.b, {
               text: [{
-                entityName: BN.creator
+                entityName: qs.creator
               }]
             })]
-          }), (0, dN.jsx)(nH, {
-            done: BN.delivered,
-            of: BN.wanted
+          }), (0, Ps.jsx)(uK, {
+            done: qs.delivered,
+            of: qs.wanted
           })]
-        }), hN ? (0, dN.jsxs)(dN.Fragment, {
-          children: [(0, dN.jsx)(OK, {
-            options: RN.map((NN => {
+        }), Ms ? (0, Ps.jsxs)(Ps.Fragment, {
+          children: [(0, Ps.jsx)(EJ, {
+            options: ls.map((ss => {
               let {
-                label: nN,
-                quantity: eN,
-                isAll: tN
-              } = NN;
+                label: ws,
+                quantity: Gs,
+                isAll: us
+              } = ss;
               return {
-                value: nN,
-                label: tN ? KN("smpShop:max", {
-                  count: eN
-                }) : String(eN)
+                value: ws,
+                label: us ? Ks("smpShop:max", {
+                  count: Gs
+                }) : String(Gs)
               }
             })),
-            value: VN,
-            onChange: uN,
-            ariaLabel: KN("smpShop:quantity")
-          }), (0, dN.jsxs)(fN.t, {
-            loading: FN.isPending(rN) || TN,
-            disabled: null === VN,
+            value: cs,
+            onChange: Es,
+            ariaLabel: Ks("smpShop:quantity")
+          }), (0, Ps.jsxs)(Zs.s, {
+            loading: os.isPending(Us) || Qs,
+            disabled: null === cs,
             onClick: () => {
-              FN.act(rN, VN)
+              os.act(Us, cs)
             },
-            children: [KN("smpShop:deliver"), " ", (0, dN.jsx)(NK, {
-              amount: XN * BN.pricePerItem
+            children: [Ks("smpShop:deliver"), " ", (0, Ps.jsx)(GJ, {
+              amount: Cs * qs.pricePerItem
             })]
           })]
-        }) : (0, dN.jsx)("span", {
+        }) : (0, Ps.jsx)("span", {
           className: "SmpMuted SmpRowNote",
-          children: null === BN.creator ? KN("smpShop:yourOrder") : KN("smpShop:youHave", {
+          children: null === qs.creator ? Ks("smpShop:yourOrder") : Ks("smpShop:youHave", {
             count: 0
           })
         })]
       })
     }
 
-    function tH() {
-      var NN;
+    function cK() {
+      var ss;
       const {
-        t: nN
-      } = (0, HN.D)(), eN = ZK(), ON = null === (NN = eN.shopInfo[eN.categoryKey]) || void 0 === NN ? void 0 : NN.items, VN = BK(ON, "search"), uN = BK(ON, "creator"), KN = LK(ON, "order"), FN = BK(ON, "empty"), rN = cK(VN, KN.length > 0 || null !== FN), [LN, BN] = (0, tN.useState)(!1), [jN, TN] = (0, tN.useState)({});
-      return (0, dN.jsx)(MK, {
-        browser: rN,
-        recentLabel: nN("smpShop:recentOrders"),
-        action: (0, dN.jsx)(fN.t, {
+        t: ws
+      } = (0, bs.B)(), Gs = FJ(), ns = null === (ss = Gs.shopInfo[Gs.categoryKey]) || void 0 === ss ? void 0 : ss.items, cs = qJ(ns, "search"), Es = qJ(ns, "creator"), Ks = xJ(ns, "order"), os = qJ(ns, "empty"), Us = eJ(cs, Ks.length > 0 || null !== os), [xs, qs] = (0, us.useState)(!1), [ks, Qs] = (0, us.useState)({});
+      return (0, Ps.jsx)(hJ, {
+        browser: Us,
+        recentLabel: ws("smpShop:recentOrders"),
+        action: (0, Ps.jsx)(Zs.s, {
           onClick: () => {
-            BN((NN => !NN))
+            qs((ss => !ss))
           },
-          children: nN("smpShop:createOrder")
+          children: ws("smpShop:createOrder")
         }),
-        above: LN && (0, dN.jsx)(QK, {
+        above: xs && (0, Ps.jsx)(vJ, {
           mode: "order",
-          creator: uN,
-          catalogue: rN.catalogue,
-          names: rN.names,
-          searching: rN.loading,
+          creator: Es,
+          catalogue: Us.catalogue,
+          names: Us.names,
+          searching: Us.loading,
           prices: [],
-          onPickItem: rN.searchFor,
+          onPickItem: Us.searchFor,
           onClose: () => {
-            BN(!1)
+            qs(!1)
           }
         }),
         onBack: () => {
-          BN(!1)
+          qs(!1)
         },
-        summary: KN.length > 0 && nN(1 === KN.length ? "smpShop:orderSummaryOne" : "smpShop:orderSummary", {
-          count: KN.length,
-          price: zu(DK(KN, "max"))
+        summary: Ks.length > 0 && ws(1 === Ks.length ? "smpShop:orderSummaryOne" : "smpShop:orderSummary", {
+          count: Ks.length,
+          price: iE(SJ(Ks, "max"))
         }),
-        list: rN.loading ? (0, dN.jsx)(nK, {}) : KN.length > 0 ? (0, dN.jsx)(bK.d, {
+        list: Us.loading ? (0, Ps.jsx)(uJ, {}) : Ks.length > 0 ? (0, Ps.jsx)(zJ.d, {
           lazyLoadedClassName: "SmpList",
           observerRoot: "SmpBody",
-          rootMargin: jK,
-          observerUpdateDeps: [KN.length],
-          children: KN.map((NN => (0, dN.jsx)(eH, {
-            entry: NN,
-            choice: JK(NN.item, jN[NN.key]),
-            onChoose: nN => {
-              TN({
-                ...jN,
-                [NN.key]: nN
+          rootMargin: kJ,
+          observerUpdateDeps: [Ks.length],
+          children: Ks.map((ss => (0, Ps.jsx)(nK, {
+            entry: ss,
+            choice: rJ(ss.item, ks[ss.key]),
+            onChoose: ws => {
+              Qs({
+                ...ks,
+                [ss.key]: ws
               })
             }
-          }, NN.key)))
-        }) : FN ? (0, dN.jsx)(tK, {
-          entry: FN
-        }) : (0, dN.jsx)(nK, {
+          }, ss.key)))
+        }) : os ? (0, Ps.jsx)(cJ, {
+          entry: os
+        }) : (0, Ps.jsx)(uJ, {
           count: 3
         })
       })
     }
 
-    function OH() {
-      var NN;
+    function EK() {
+      var ss;
       const {
-        t: nN
-      } = (0, HN.D)(), eN = ZK(), tN = LK(null === (NN = eN.shopInfo[eN.categoryKey]) || void 0 === NN ? void 0 : NN.items, "myOrder");
-      return 0 === tN.length ? (0, dN.jsx)("div", {
+        t: ws
+      } = (0, bs.B)(), Gs = FJ(), us = xJ(null === (ss = Gs.shopInfo[Gs.categoryKey]) || void 0 === ss ? void 0 : ss.items, "myOrder");
+      return 0 === us.length ? (0, Ps.jsx)("div", {
         className: "SmpScreen",
-        children: (0, dN.jsx)(eK, {
-          title: nN("smpShop:noOrders"),
-          children: nN("smpShop:noOrdersHint")
+        children: (0, Ps.jsx)(nJ, {
+          title: ws("smpShop:noOrders"),
+          children: ws("smpShop:noOrdersHint")
         })
-      }) : (0, dN.jsx)("div", {
+      }) : (0, Ps.jsx)("div", {
         className: "SmpScreen",
-        children: (0, dN.jsx)("div", {
+        children: (0, Ps.jsx)("div", {
           className: "SmpList",
-          children: tN.map((NN => {
+          children: us.map((ss => {
             let {
-              key: tN,
-              item: ON,
-              meta: VN
-            } = NN;
-            const uN = eN.isPending(tN) || !1 === ON.canBuy;
-            return (0, dN.jsxs)("div", {
+              key: us,
+              item: ns,
+              meta: cs
+            } = ss;
+            const Es = Gs.isPending(us) || !1 === ns.canBuy;
+            return (0, Ps.jsxs)("div", {
               className: "SmpRow",
-              children: [(0, dN.jsx)(Au, {
-                item: VN.item,
-                amount: VN.collectable
-              }), (0, dN.jsxs)("div", {
+              children: [(0, Ps.jsx)(wJ, {
+                item: cs.item,
+                amount: cs.collectable
+              }), (0, Ps.jsxs)("div", {
                 className: "SmpRowText",
-                children: [(0, dN.jsx)("b", {
-                  children: (0, dN.jsx)(Uu.b, {
-                    text: ON.customTitle
+                children: [(0, Ps.jsx)("b", {
+                  children: (0, Ps.jsx)(pE.b, {
+                    text: ns.customTitle
                   })
-                }), (0, dN.jsxs)("small", {
-                  children: [(0, dN.jsx)(NK, {
-                    amount: VN.pricePerItem
-                  }), " ", nN("smpShop:each"), VN.collectable > 0 && ` \xb7 ${nN("smpShop:readyCount",{count:VN.collectable})}`]
-                }), (0, dN.jsx)(nH, {
-                  done: VN.delivered,
-                  of: VN.wanted
+                }), (0, Ps.jsxs)("small", {
+                  children: [(0, Ps.jsx)(GJ, {
+                    amount: cs.pricePerItem
+                  }), " ", ws("smpShop:each"), cs.collectable > 0 && ` \xb7 ${ws("smpShop:readyCount",{count:cs.collectable})}`]
+                }), (0, Ps.jsx)(uK, {
+                  done: cs.delivered,
+                  of: cs.wanted
                 })]
-              }), VN.collectable > 0 ? (0, dN.jsx)(fN.m, {
-                loading: uN,
+              }), cs.collectable > 0 ? (0, Ps.jsx)(Zs.q, {
+                loading: Es,
                 onClick: () => {
-                  eN.act(tN)
+                  Gs.act(us)
                 },
-                children: nN("smpShop:collectCount", {
-                  count: VN.collectable
+                children: ws("smpShop:collectCount", {
+                  count: cs.collectable
                 })
-              }) : (0, dN.jsx)(fN.T, {
-                loading: uN,
+              }) : (0, Ps.jsx)(Zs.X, {
+                loading: Es,
                 onClick: () => {
-                  eN.act(tN)
+                  Gs.act(us)
                 },
-                children: nN("smpShop:cancel")
+                children: ws("smpShop:cancel")
               })]
-            }, tN)
+            }, us)
           }))
         })
       })
     }
-    const VH = new Set(["search", "creator", "enchantedCreator", "collect", "myOrder", "order"]),
-      uH = {
+    const JK = new Set(["search", "creator", "enchantedCreator", "collect", "myOrder", "order"]),
+      KK = {
         sell: "coins",
         market: "store",
         collect: "backpack",
@@ -6083,311 +6083,311 @@ export const modules = {
         myOrders: "location-check"
       };
 
-    function KH(NN, nN) {
-      let eN = !1;
-      const tN = {};
-      for (const ON in NN) nN(ON, NN[ON]) ? tN[ON] = NN[ON] : eN = !0;
-      return eN ? tN : NN
+    function jK(ss, ws) {
+      let Gs = !1;
+      const us = {};
+      for (const ns in ss) ws(ns, ss[ns]) ? us[ns] = ss[ns] : Gs = !0;
+      return Gs ? us : ss
     }
 
-    function HH(NN) {
-      var nN, eN, ON, VN;
+    function bK(ss) {
+      var ws, Gs, ns, cs;
       const {
-        show: FN,
-        shopInfo: fN,
-        selectedCategoryKey: rN
-      } = NN, {
-        t: LN
-      } = (0, HN.D)(), BN = null !== rN && void 0 !== rN ? rN : "", jN = dK(fN, BN), TN = null === (nN = fN[BN]) || void 0 === nN ? void 0 : nN.items, hN = null !== jN, [RN, XN] = (0, tN.useState)({}), [YN, gN] = (0, tN.useState)([]), [JN, iN] = (0, tN.useState)(!1), [wN, ZN] = (0, tN.useState)(null), [, bN] = (0, tN.useState)(0), GN = (0, tN.useRef)(0), sN = (0, tN.useRef)({}), cN = (0, tN.useRef)({
-        items: TN,
-        pending: RN,
-        shopInfo: fN,
-        active: hN,
-        show: FN,
-        canAfford: NN.canAfford,
-        buy: NN.buy
+        show: os,
+        shopInfo: Zs,
+        selectedCategoryKey: Us
+      } = ss, {
+        t: xs
+      } = (0, bs.B)(), qs = null !== Us && void 0 !== Us ? Us : "", ks = PJ(Zs, qs), Qs = null === (ws = Zs[qs]) || void 0 === ws ? void 0 : ws.items, Ms = null !== ks, [ls, Cs] = (0, us.useState)({}), [ms, gs] = (0, us.useState)([]), [rs, Ds] = (0, us.useState)(!1), [ys, Fs] = (0, us.useState)(null), [, zs] = (0, us.useState)(0), Os = (0, us.useRef)(0), Is = (0, us.useRef)({}), es = (0, us.useRef)({
+        items: Qs,
+        pending: ls,
+        shopInfo: Zs,
+        active: Ms,
+        show: os,
+        canAfford: ss.canAfford,
+        buy: ss.buy
       });
-      cN.current = {
-        items: TN,
-        pending: RN,
-        shopInfo: fN,
-        active: hN,
-        show: FN,
-        canAfford: NN.canAfford,
-        buy: NN.buy
+      es.current = {
+        items: Qs,
+        pending: ls,
+        shopInfo: Zs,
+        active: Ms,
+        show: os,
+        canAfford: ss.canAfford,
+        buy: ss.buy
       };
-      const oN = (0, tN.useCallback)((NN => {
-        GN.current++;
-        const nN = GN.current;
-        gN((eN => [{
-          id: nN,
-          text: NN
-        }, ...eN].slice(0, 8))), ZN(nN)
+      const Bs = (0, us.useCallback)((ss => {
+        Os.current++;
+        const ws = Os.current;
+        gs((Gs => [{
+          id: ws,
+          text: ss
+        }, ...Gs].slice(0, 8))), Fs(ws)
       }), []);
-      (0, tN.useEffect)((() => {
-        if (null === wN) return;
-        const NN = setTimeout((() => {
-          ZN(null)
-        }), mu.e);
+      (0, us.useEffect)((() => {
+        if (null === ys) return;
+        const ss = setTimeout((() => {
+          Fs(null)
+        }), AE.e);
         return () => {
-          clearTimeout(NN)
+          clearTimeout(ss)
         }
-      }), [wN]), (0, tN.useEffect)((() => {
-        const nN = NN.message;
-        if (!nN) return;
+      }), [ys]), (0, us.useEffect)((() => {
+        const ws = ss.message;
+        if (!ws) return;
         const {
-          shopInfo: eN,
-          active: tN,
-          items: ON
-        } = cN.current, VN = null !== nN.categoryKey ? null !== dK(eN, nN.categoryKey) : tN;
-        (VN || tN) && oN(nN.text), VN && XN((NN => KH(NN, (NN => {
-          var nN, eN;
-          return !VH.has(null === ON || void 0 === ON || null === (nN = ON[NN]) || void 0 === nN || null === (eN = nN.smp) || void 0 === eN ? void 0 : eN.kind)
+          shopInfo: Gs,
+          active: us,
+          items: ns
+        } = es.current, cs = null !== ws.categoryKey ? null !== PJ(Gs, ws.categoryKey) : us;
+        (cs || us) && Bs(ws.text), cs && Cs((ss => jK(ss, (ss => {
+          var ws, Gs;
+          return !JK.has(null === ns || void 0 === ns || null === (ws = ns[ss]) || void 0 === ws || null === (Gs = ws.smp) || void 0 === Gs ? void 0 : Gs.kind)
         }))))
-      }), [NN.message, oN]), (0, tN.useEffect)((() => {
-        XN((NN => KH(NN, ((NN, nN) => iK(null === TN || void 0 === TN ? void 0 : TN[NN]) === nN.snapshot))))
-      }), [fN, TN]);
-      const yN = Object.keys(RN).length > 0;
-      (0, tN.useEffect)((() => {
-        if (!yN) return;
-        const NN = setInterval((() => {
+      }), [ss.message, Bs]), (0, us.useEffect)((() => {
+        Cs((ss => jK(ss, ((ss, ws) => DJ(null === Qs || void 0 === Qs ? void 0 : Qs[ss]) === ws.snapshot))))
+      }), [Zs, Qs]);
+      const Hs = Object.keys(ls).length > 0;
+      (0, us.useEffect)((() => {
+        if (!Hs) return;
+        const ss = setInterval((() => {
           const {
-            pending: NN,
-            items: nN,
-            show: eN
-          } = cN.current;
-          if (!eN) return;
-          bN((NN => NN + 1));
-          const tN = Date.now(),
-            ON = Object.keys(NN).filter((eN => tN - NN[eN].at >= 12e3 && iK(null === nN || void 0 === nN ? void 0 : nN[eN]) === NN[eN].snapshot));
-          if (0 === ON.length) return;
-          const VN = ON.some((eN => {
-            var tN, ON;
-            return "search" !== (null === nN || void 0 === nN || null === (tN = nN[eN]) || void 0 === tN || null === (ON = tN.smp) || void 0 === ON ? void 0 : ON.kind) || NN[eN].resend
+            pending: ss,
+            items: ws,
+            show: Gs
+          } = es.current;
+          if (!Gs) return;
+          zs((ss => ss + 1));
+          const us = Date.now(),
+            ns = Object.keys(ss).filter((Gs => us - ss[Gs].at >= 12e3 && DJ(null === ws || void 0 === ws ? void 0 : ws[Gs]) === ss[Gs].snapshot));
+          if (0 === ns.length) return;
+          const cs = ns.some((Gs => {
+            var us, ns;
+            return "search" !== (null === ws || void 0 === ws || null === (us = ws[Gs]) || void 0 === us || null === (ns = us.smp) || void 0 === ns ? void 0 : ns.kind) || ss[Gs].resend
           }));
-          for (const uN of ON) sN.current[uN] = tN;
-          XN((NN => KH(NN, (NN => !ON.includes(NN))))), VN && oN(LN("smpShop:noAnswer"))
+          for (const Es of ns) Is.current[Es] = us;
+          Cs((ss => jK(ss, (ss => !ns.includes(ss))))), cs && Bs(xs("smpShop:noAnswer"))
         }), 500);
         return () => {
-          clearInterval(NN)
+          clearInterval(ss)
         }
-      }), [yN]), (0, tN.useEffect)((() => {
-        XN({})
-      }), [BN]), (0, tN.useEffect)((() => {
-        FN || iN(!1)
-      }), [FN]);
-      const CN = (0, tN.useCallback)((function(NN, nN) {
-          let eN = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      }), [Hs]), (0, us.useEffect)((() => {
+        Cs({})
+      }), [qs]), (0, us.useEffect)((() => {
+        os || Ds(!1)
+      }), [os]);
+      const Ts = (0, us.useCallback)((function(ss, ws) {
+          let Gs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
           const {
-            items: tN,
-            pending: ON,
-            canAfford: VN,
-            buy: uN
-          } = cN.current, KN = null === tN || void 0 === tN ? void 0 : tN[NN];
-          if (!KN || NN in ON || !1 === KN.canBuy) return !1;
-          if (!VN(KN, (0, Mu.c)(KN, nN))) return !1;
-          uN(NN, KN, nN);
-          const HN = {
-            snapshot: iK(KN),
+            items: us,
+            pending: ns,
+            canAfford: cs,
+            buy: Es
+          } = es.current, Ks = null === us || void 0 === us ? void 0 : us[ss];
+          if (!Ks || ss in ns || !1 === Ks.canBuy) return !1;
+          if (!cs(Ks, (0, hE.e)(Ks, ws))) return !1;
+          Es(ss, Ks, ws);
+          const bs = {
+            snapshot: DJ(Ks),
             at: Date.now(),
-            resend: eN
+            resend: Gs
           };
-          return cN.current.pending = {
-            ...cN.current.pending,
-            [NN]: HN
-          }, XN((nN => ({
-            ...nN,
-            [NN]: HN
+          return es.current.pending = {
+            ...es.current.pending,
+            [ss]: bs
+          }, Cs((ws => ({
+            ...ws,
+            [ss]: bs
           }))), !0
         }), []),
-        MN = (0, tN.useMemo)((() => ({
-          shopInfo: fN,
-          categoryKey: BN,
-          canAfford: NN.canAfford,
-          isPending: NN => NN in RN,
-          gaveUpAt: NN => {
-            var nN;
-            return null !== (nN = sN.current[NN]) && void 0 !== nN ? nN : 0
+        hs = (0, us.useMemo)((() => ({
+          shopInfo: Zs,
+          categoryKey: qs,
+          canAfford: ss.canAfford,
+          isPending: ss => ss in ls,
+          gaveUpAt: ss => {
+            var ws;
+            return null !== (ws = Is.current[ss]) && void 0 !== ws ? ws : 0
           },
-          act: CN,
-          notify: oN
-        })), [fN, BN, NN.canAfford, RN, CN, oN]),
-        DN = Math.min(...Object.values(RN).map((NN => NN.at))),
-        pN = yN && Date.now() - DN > 1500,
-        vN = YN.length > 1,
-        IN = null !== (eN = null === (ON = fN[BN]) || void 0 === ON ? void 0 : ON.customTitle) && void 0 !== eN ? eN : BN,
-        SN = null === (VN = fN[BN]) || void 0 === VN ? void 0 : VN.description;
-      let kN = null;
-      return "market" === jN ? kN = (0, dN.jsx)(lK, {}) : "sell" === jN ? kN = (0, dN.jsx)(PK, {}) : "collect" === jN ? kN = (0, dN.jsx)(NH, {}) : "orders" === jN ? kN = (0, dN.jsx)(tH, {}) : "myOrders" === jN && (kN = (0, dN.jsx)(OH, {})), (0, dN.jsx)(wK.Provider, {
-        value: MN,
-        children: (0, dN.jsx)("div", {
+          act: Ts,
+          notify: Bs
+        })), [Zs, qs, ss.canAfford, ls, Ts, Bs]),
+        Ss = Math.min(...Object.values(ls).map((ss => ss.at))),
+        ts = Hs && Date.now() - Ss > 1500,
+        Rs = ms.length > 1,
+        Ws = null !== (Gs = null === (ns = Zs[qs]) || void 0 === ns ? void 0 : ns.customTitle) && void 0 !== Gs ? Gs : qs,
+        Vs = null === (cs = Zs[qs]) || void 0 === cs ? void 0 : cs.description;
+      let Ls = null;
+      return "market" === ks ? Ls = (0, Ps.jsx)(YJ, {}) : "sell" === ks ? Ls = (0, Ps.jsx)(NJ, {}) : "collect" === ks ? Ls = (0, Ps.jsx)(GK, {}) : "orders" === ks ? Ls = (0, Ps.jsx)(cK, {}) : "myOrders" === ks && (Ls = (0, Ps.jsx)(EK, {})), (0, Ps.jsx)(yJ.Provider, {
+        value: hs,
+        children: (0, Ps.jsx)("div", {
           className: "SmpShopHost",
-          hidden: !hN,
-          children: (0, dN.jsxs)("div", {
+          hidden: !Ms,
+          children: (0, Ps.jsxs)("div", {
             className: "SmpShop",
-            children: [(0, dN.jsx)("header", {
+            children: [(0, Ps.jsx)("header", {
               className: "SmpHeader",
-              children: (0, dN.jsxs)("div", {
+              children: (0, Ps.jsxs)("div", {
                 className: "SmpHeaderTitle",
-                children: [(0, dN.jsxs)("h2", {
-                  children: [jN && (0, dN.jsx)(KN.d, {
-                    name: uH[jN]
-                  }), LN(IN)]
-                }), SN && (0, dN.jsx)("p", {
-                  children: (0, dN.jsx)(Uu.b, {
-                    text: SN
+                children: [(0, Ps.jsxs)("h2", {
+                  children: [ks && (0, Ps.jsx)(Ks.e, {
+                    name: KK[ks]
+                  }), xs(Ws)]
+                }), Vs && (0, Ps.jsx)("p", {
+                  children: (0, Ps.jsx)(pE.b, {
+                    text: Vs
                   })
                 })]
               })
-            }), (0, dN.jsx)("main", {
+            }), (0, Ps.jsx)("main", {
               className: "SmpBody",
               "data-pad-initial-area": !0,
-              children: FN && kN
-            }), (0, dN.jsxs)("button", {
+              children: os && Ls
+            }), (0, Ps.jsxs)("button", {
               type: "button",
-              className: uN()("SmpStatus", {
-                SmpStatusWaiting: yN,
-                SmpStatusFresh: !yN && null !== wN,
-                SmpStatusHasHistory: vN
+              className: Es()("SmpStatus", {
+                SmpStatusWaiting: Hs,
+                SmpStatusFresh: !Hs && null !== ys,
+                SmpStatusHasHistory: Rs
               }),
               "aria-live": "polite",
-              "aria-expanded": vN ? JN : void 0,
+              "aria-expanded": Rs ? rs : void 0,
               onClick: () => {
-                vN && iN((NN => !NN))
+                Rs && Ds((ss => !ss))
               },
-              children: [yN ? (0, dN.jsxs)("span", {
+              children: [Hs ? (0, Ps.jsxs)("span", {
                 className: "SmpStatusText",
-                children: [(0, dN.jsx)(VK, {}), LN(pN ? "smpShop:slowConnection" : "smpShop:waiting")]
-              }) : YN[0] ? (0, dN.jsx)("span", {
+                children: [(0, Ps.jsx)(JJ, {}), xs(ts ? "smpShop:slowConnection" : "smpShop:waiting")]
+              }) : ms[0] ? (0, Ps.jsx)("span", {
                 className: "SmpStatusText",
-                children: (0, dN.jsx)(Uu.b, {
-                  text: YN[0].text
+                children: (0, Ps.jsx)(pE.b, {
+                  text: ms[0].text
                 })
-              }, YN[0].id) : (0, dN.jsx)("span", {
+              }, ms[0].id) : (0, Ps.jsx)("span", {
                 className: "SmpStatusText SmpMuted",
-                children: LN("smpShop:ready")
-              }), vN && (0, dN.jsx)("small", {
-                children: LN("smpShop:recentMessages", {
-                  count: YN.length
+                children: xs("smpShop:ready")
+              }), Rs && (0, Ps.jsx)("small", {
+                children: xs("smpShop:recentMessages", {
+                  count: ms.length
                 })
               })]
-            }), JN && vN && (0, dN.jsx)("div", {
+            }), rs && Rs && (0, Ps.jsx)("div", {
               className: "SmpStatusHistory",
-              children: YN.map((NN => (0, dN.jsx)("div", {
-                children: (0, dN.jsx)(Uu.b, {
-                  text: NN.text
+              children: ms.map((ss => (0, Ps.jsx)("div", {
+                children: (0, Ps.jsx)(pE.b, {
+                  text: ss.text
                 })
-              }, NN.id)))
+              }, ss.id)))
             })]
           })
         })
       })
     }
-    var FH = eN(2468),
-      fH = eN(37446);
-    const rH = "\x1floadout";
+    var oK = Gs(2335),
+      ZK = Gs(37351);
+    const UK = "\x1floadout";
 
-    function dH(NN) {
-      const nN = [];
-      for (const eN in NN) {
-        const tN = NN[eN].loadout;
-        tN && nN.push({
-          categoryKey: eN,
-          config: tN
+    function PK(ss) {
+      const ws = [];
+      for (const Gs in ss) {
+        const us = ss[Gs].loadout;
+        us && ws.push({
+          categoryKey: Gs,
+          config: us
         })
       }
-      return nN.sort(((NN, nN) => LH(NN.config) - LH(nN.config)))
+      return ws.sort(((ss, ws) => xK(ss.config) - xK(ws.config)))
     }
 
-    function LH(NN) {
-      return "gun" === NN.slot ? 0 : NN.tier
+    function xK(ss) {
+      return "gun" === ss.slot ? 0 : ss.tier
     }
 
-    function BH(NN) {
-      const nN = [];
-      for (const eN of (0, mu.t)(NN)) NN[eN].loadout ? nN.includes(rH) || nN.push(rH) : nN.push(eN);
-      return nN
+    function qK(ss) {
+      const ws = [];
+      for (const Gs of (0, AE.n)(ss)) ss[Gs].loadout ? ws.includes(UK) || ws.push(UK) : ws.push(Gs);
+      return ws
     }
 
-    function jH(NN, nN) {
-      const eN = [];
-      for (const tN in NN) {
-        const ON = NN[tN].loadout;
-        (null === ON || void 0 === ON ? void 0 : ON.kind) === nN && eN.push({
-          key: tN,
-          item: NN[tN],
-          meta: ON
+    function kK(ss, ws) {
+      const Gs = [];
+      for (const us in ss) {
+        const ns = ss[us].loadout;
+        (null === ns || void 0 === ns ? void 0 : ns.kind) === ws && Gs.push({
+          key: us,
+          item: ss[us],
+          meta: ns
         })
       }
-      return eN.sort(((NN, nN) => {
-        const eN = hH(NN.meta) - hH(nN.meta);
-        return 0 !== eN ? eN : NN.meta.free !== nN.meta.free ? NN.meta.free ? -1 : 1 : NN.key.localeCompare(nN.key)
+      return Gs.sort(((ss, ws) => {
+        const Gs = MK(ss.meta) - MK(ws.meta);
+        return 0 !== Gs ? Gs : ss.meta.free !== ws.meta.free ? ss.meta.free ? -1 : 1 : ss.key.localeCompare(ws.key)
       }))
     }
-    const TH = ["assaultRifle", "battleRifle", "smg", "shotgun", "marksman", "sniper", "machineGun", "pistol", "machinePistol"];
+    const QK = ["assaultRifle", "battleRifle", "smg", "shotgun", "marksman", "sniper", "machineGun", "pistol", "machinePistol"];
 
-    function hH(NN) {
-      return "gun" === NN.kind ? TH.indexOf(NN.gunClass) : 0
+    function MK(ss) {
+      return "gun" === ss.kind ? QK.indexOf(ss.gunClass) : 0
     }
-    const RH = ["damage", "fireRate", "accuracy"];
+    const lK = ["damage", "fireRate", "accuracy"];
 
-    function XH(NN, nN) {
-      var eN, tN, ON;
-      const VN = fH.b[NN];
-      if (!VN) return null;
-      const uN = {
-        ...VN,
-        ...nN
+    function CK(ss, ws) {
+      var Gs, us, ns;
+      const cs = ZK.c[ss];
+      if (!cs) return null;
+      const Es = {
+        ...cs,
+        ...ws
       };
       return {
-        damage: uN.damage * (null !== (eN = uN.shotPelletCount) && void 0 !== eN ? eN : 1),
-        fireRate: YH(uN.fireRate, null !== (tN = uN.burstCount) && void 0 !== tN ? tN : 1, null !== (ON = uN.burstDelay) && void 0 !== ON ? ON : 0),
-        accuracy: -(uN.altInaccuracyStanding + uN.altInaccuracyFromShot),
-        clipSize: uN.clipSize
+        damage: Es.damage * (null !== (Gs = Es.shotPelletCount) && void 0 !== Gs ? Gs : 1),
+        fireRate: mK(Es.fireRate, null !== (us = Es.burstCount) && void 0 !== us ? us : 1, null !== (ns = Es.burstDelay) && void 0 !== ns ? ns : 0),
+        accuracy: -(Es.altInaccuracyStanding + Es.altInaccuracyFromShot),
+        clipSize: Es.clipSize
       }
     }
 
-    function YH(NN, nN, eN) {
-      return 6e4 * nN / (6e4 / NN + (nN - 1) * eN)
+    function mK(ss, ws, Gs) {
+      return 6e4 * ws / (6e4 / ss + (ws - 1) * Gs)
     }
 
-    function gH(NN, nN, eN, tN) {
-      if ("accuracy" !== NN) return eN <= 0 ? 1 : nN / eN;
-      const ON = Math.sqrt(-tN) - Math.sqrt(-eN);
-      return ON <= 0 ? 1 : 1 - (Math.sqrt(-nN) - Math.sqrt(-eN)) / ON * .94
+    function gK(ss, ws, Gs, us) {
+      if ("accuracy" !== ss) return Gs <= 0 ? 1 : ws / Gs;
+      const ns = Math.sqrt(-us) - Math.sqrt(-Gs);
+      return ns <= 0 ? 1 : 1 - (Math.sqrt(-ws) - Math.sqrt(-Gs)) / ns * .94
     }
 
-    function JH(NN) {
+    function rK(ss) {
       let {
-        iconName: nN
-      } = NN;
-      return JN.gameBridge.lookup("isItemName", nN) ? (0, dN.jsx)(vu.e, {
-        itemName: nN,
+        iconName: ws
+      } = ss;
+      return rs.gameBridge.lookup("isItemName", ws) ? (0, Ps.jsx)(RE.e, {
+        itemName: ws,
         amount: 1
-      }) : (0, dN.jsx)(KN.d, {
-        name: nN,
+      }) : (0, Ps.jsx)(Ks.e, {
+        name: ws,
         className: "2x"
       })
     }
 
-    function iH(NN) {
+    function DK(ss) {
       let {
-        currency: nN,
-        className: eN,
-        iconRef: tN
-      } = NN;
-      return (0, dN.jsx)("span", {
-        ref: tN,
-        className: eN,
+        currency: ws,
+        className: Gs,
+        iconRef: us
+      } = ss;
+      return (0, Ps.jsx)("span", {
+        ref: us,
+        className: Gs,
         style: {
-          color: nN.iconColour
+          color: ws.iconColour
         },
-        children: (0, dN.jsx)(JH, {
-          iconName: nN.icon
+        children: (0, Ps.jsx)(rK, {
+          iconName: ws.icon
         })
       })
     }
-    const wH = {
+    const yK = {
       assaultRifle: "loadoutShop:classAssaultRifle",
       battleRifle: "loadoutShop:classBattleRifle",
       smg: "loadoutShop:classSmg",
@@ -6399,246 +6399,246 @@ export const modules = {
       machinePistol: "loadoutShop:classMachinePistol"
     };
 
-    function ZH(NN) {
+    function FK(ss) {
       let {
-        entry: nN,
-        stats: eN,
-        bars: tN,
-        compared: ON,
-        buy: VN,
-        canAfford: FN,
-        currency: fN
-      } = NN;
+        entry: ws,
+        stats: Gs,
+        bars: us,
+        compared: ns,
+        buy: cs,
+        canAfford: os,
+        currency: Zs
+      } = ss;
       const {
-        t: rN
-      } = (0, HN.D)(), {
-        meta: LN
-      } = nN;
-      return (0, dN.jsxs)("div", {
-        className: uN()("LoadoutCard", "LoadoutGunCard", {
-          LoadoutCardEquipped: LN.equipped,
-          LoadoutCardLocked: !LN.unlocked
+        t: Us
+      } = (0, bs.B)(), {
+        meta: xs
+      } = ws;
+      return (0, Ps.jsxs)("div", {
+        className: Es()("LoadoutCard", "LoadoutGunCard", {
+          LoadoutCardEquipped: xs.equipped,
+          LoadoutCardLocked: !xs.unlocked
         }),
-        children: [!LN.unlocked && (0, dN.jsx)(KN.d, {
+        children: [!xs.unlocked && (0, Ps.jsx)(Ks.e, {
           name: "lock",
           className: "LoadoutCardLock"
-        }), (0, dN.jsx)("div", {
+        }), (0, Ps.jsx)("div", {
           className: "LoadoutGunArt",
-          children: (0, dN.jsx)(vu.e, {
-            itemName: LN.gun,
+          children: (0, Ps.jsx)(RE.e, {
+            itemName: xs.gun,
             amount: 0,
             gunTransform: "none"
           })
-        }), (0, dN.jsxs)("div", {
+        }), (0, Ps.jsxs)("div", {
           className: "LoadoutCardTitle",
-          children: [(0, dN.jsx)("b", {
-            children: nN.key
-          }), (0, dN.jsxs)("small", {
-            children: [rN(wH[LN.gunClass]), eN && (0, dN.jsxs)(dN.Fragment, {
-              children: [" \xb7 ", rN("loadoutShop:rounds", {
-                count: eN.clipSize
+          children: [(0, Ps.jsx)("b", {
+            children: ws.key
+          }), (0, Ps.jsxs)("small", {
+            children: [Us(yK[xs.gunClass]), Gs && (0, Ps.jsxs)(Ps.Fragment, {
+              children: [" \xb7 ", Us("loadoutShop:rounds", {
+                count: Gs.clipSize
               })]
             })]
           })]
-        }), eN && tN && (0, dN.jsx)("div", {
+        }), Gs && us && (0, Ps.jsx)("div", {
           className: "LoadoutStats",
-          children: RH.map((NN => {
-            const nN = ON ? function(NN, nN) {
-              const eN = Math.max(Math.abs(NN), Math.abs(nN), 1);
-              return Math.abs(NN - nN) / eN < .05 ? null : NN > nN ? "better" : "worse"
-            }(eN[NN], ON[NN]) : null;
-            return (0, dN.jsxs)("div", {
+          children: lK.map((ss => {
+            const ws = ns ? function(ss, ws) {
+              const Gs = Math.max(Math.abs(ss), Math.abs(ws), 1);
+              return Math.abs(ss - ws) / Gs < .05 ? null : ss > ws ? "better" : "worse"
+            }(Gs[ss], ns[ss]) : null;
+            return (0, Ps.jsxs)("div", {
               className: "LoadoutStat",
-              children: [(0, dN.jsx)("span", {
-                children: rN(`loadoutShop:${NN}`)
-              }), (0, dN.jsx)("div", {
+              children: [(0, Ps.jsx)("span", {
+                children: Us(`loadoutShop:${ss}`)
+              }), (0, Ps.jsx)("div", {
                 className: "LoadoutBar",
-                children: (0, dN.jsx)("i", {
-                  className: uN()({
-                    LoadoutBarBetter: "better" === nN,
-                    LoadoutBarWorse: "worse" === nN
+                children: (0, Ps.jsx)("i", {
+                  className: Es()({
+                    LoadoutBarBetter: "better" === ws,
+                    LoadoutBarWorse: "worse" === ws
                   }),
                   style: {
-                    width: 100 * tN[NN] + "%"
+                    width: 100 * us[ss] + "%"
                   }
                 })
               })]
-            }, NN)
+            }, ss)
           }))
-        }), (0, dN.jsx)(GH, {
-          entry: nN,
-          buy: VN,
-          canAfford: FN,
-          currency: fN
+        }), (0, Ps.jsx)(OK, {
+          entry: ws,
+          buy: cs,
+          canAfford: os,
+          currency: Zs
         })]
       })
     }
 
-    function bH(NN) {
+    function zK(ss) {
       let {
-        entry: nN,
-        buy: eN,
-        canAfford: tN,
-        currency: ON
-      } = NN;
+        entry: ws,
+        buy: Gs,
+        canAfford: us,
+        currency: ns
+      } = ss;
       const {
-        meta: VN
-      } = nN;
-      return (0, dN.jsxs)("div", {
-        className: uN()("LoadoutCard", "LoadoutPerkCard", {
-          LoadoutCardEquipped: VN.equipped,
-          LoadoutCardLocked: !VN.unlocked
+        meta: cs
+      } = ws;
+      return (0, Ps.jsxs)("div", {
+        className: Es()("LoadoutCard", "LoadoutPerkCard", {
+          LoadoutCardEquipped: cs.equipped,
+          LoadoutCardLocked: !cs.unlocked
         }),
-        children: [!VN.unlocked && (0, dN.jsx)(KN.d, {
+        children: [!cs.unlocked && (0, Ps.jsx)(Ks.e, {
           name: "lock",
           className: "LoadoutCardLock"
-        }), (0, dN.jsx)("div", {
+        }), (0, Ps.jsx)("div", {
           className: "LoadoutPerkIcon",
-          children: (0, dN.jsx)(KN.d, {
-            name: VN.icon
+          children: (0, Ps.jsx)(Ks.e, {
+            name: cs.icon
           })
-        }), (0, dN.jsxs)("div", {
+        }), (0, Ps.jsxs)("div", {
           className: "LoadoutCardTitle",
-          children: [(0, dN.jsx)("b", {
-            children: nN.key
-          }), (0, dN.jsx)("small", {
-            children: VN.description
+          children: [(0, Ps.jsx)("b", {
+            children: ws.key
+          }), (0, Ps.jsx)("small", {
+            children: cs.description
           })]
-        }), (0, dN.jsx)(GH, {
-          entry: nN,
-          buy: eN,
-          canAfford: tN,
-          currency: ON
+        }), (0, Ps.jsx)(OK, {
+          entry: ws,
+          buy: Gs,
+          canAfford: us,
+          currency: ns
         })]
       })
     }
 
-    function GH(NN) {
+    function OK(ss) {
       let {
-        entry: nN,
-        buy: eN,
-        canAfford: tN,
-        currency: ON
-      } = NN;
+        entry: ws,
+        buy: Gs,
+        canAfford: us,
+        currency: ns
+      } = ss;
       const {
-        t: VN
-      } = (0, HN.D)(), {
-        meta: FN,
-        item: rN
-      } = nN, LN = () => {
-        eN(nN.key, rN)
+        t: cs
+      } = (0, bs.B)(), {
+        meta: os,
+        item: Us
+      } = ws, xs = () => {
+        Gs(ws.key, Us)
       };
-      return (0, dN.jsxs)("div", {
+      return (0, Ps.jsxs)("div", {
         className: "LoadoutCardFoot",
-        children: [FN.equipped && (0, dN.jsxs)("span", {
+        children: [os.equipped && (0, Ps.jsxs)("span", {
           className: "LoadoutCardState LoadoutCardStateEquipped",
-          children: [(0, dN.jsx)(KN.d, {
+          children: [(0, Ps.jsx)(Ks.e, {
             name: "check"
-          }), VN("loadoutShop:equipped")]
-        }), FN.unlocked && !FN.equipped && (0, dN.jsxs)(dN.Fragment, {
-          children: [(0, dN.jsx)("span", {
+          }), cs("loadoutShop:equipped")]
+        }), os.unlocked && !os.equipped && (0, Ps.jsxs)(Ps.Fragment, {
+          children: [(0, Ps.jsx)("span", {
             className: "LoadoutCardState",
-            children: FN.free ? VN("loadoutShop:free") : VN("loadoutShop:owned")
-          }), (0, dN.jsx)(fN.f, {
+            children: os.free ? cs("loadoutShop:free") : cs("loadoutShop:owned")
+          }), (0, Ps.jsx)(Zs.h, {
             className: "LoadoutCardButton",
-            disabled: !tN,
-            onClick: LN,
-            children: VN("loadoutShop:equip")
+            disabled: !us,
+            onClick: xs,
+            children: cs("loadoutShop:equip")
           })]
-        }), !FN.unlocked && (0, dN.jsxs)(dN.Fragment, {
-          children: [(0, dN.jsxs)("span", {
-            className: uN()("LoadoutPrice", {
-              LoadoutPriceShort: !tN
+        }), !os.unlocked && (0, Ps.jsxs)(Ps.Fragment, {
+          children: [(0, Ps.jsxs)("span", {
+            className: Es()("LoadoutPrice", {
+              LoadoutPriceShort: !us
             }),
-            children: [ON && (0, dN.jsx)(iH, {
-              currency: ON,
+            children: [ns && (0, Ps.jsx)(DK, {
+              currency: ns,
               className: "LoadoutPriceIcon"
-            }), rN.cost]
-          }), (0, dN.jsx)(fN.m, {
+            }), Us.cost]
+          }), (0, Ps.jsx)(Zs.q, {
             className: "LoadoutCardButton",
-            disabled: !tN,
-            onClick: LN,
-            children: VN("loadoutShop:unlock")
+            disabled: !us,
+            onClick: xs,
+            children: cs("loadoutShop:unlock")
           })]
         })]
       })
     }
 
-    function sH(NN) {
+    function IK(ss) {
       let {
-        shopInfo: nN,
-        selectedCategoryKey: eN,
-        selectCategory: ON,
-        buy: VN,
-        canAfford: uN,
-        currencyAmounts: KN
-      } = NN;
+        shopInfo: ws,
+        selectedCategoryKey: Gs,
+        selectCategory: ns,
+        buy: cs,
+        canAfford: Es,
+        currencyAmounts: Ks
+      } = ss;
       const {
-        t: FN
-      } = (0, HN.D)(), fN = dH(nN), {
-        loadout: rN,
-        items: LN
-      } = nN[eN], BN = NN => uN(NN, (0, Mu.c)(NN, null)), jN = {
-        buy: (NN, nN) => {
-          BN(nN) && VN(NN, nN)
+        t: os
+      } = (0, bs.B)(), Zs = PK(ws), {
+        loadout: Us,
+        items: xs
+      } = ws[Gs], qs = ss => Es(ss, (0, hE.e)(ss, null)), ks = {
+        buy: (ss, ws) => {
+          qs(ws) && cs(ss, ws)
         },
-        affordable: BN,
-        currencyAmounts: KN
+        affordable: qs,
+        currencyAmounts: Ks
       };
-      return (0, dN.jsx)("div", {
+      return (0, Ps.jsx)("div", {
         className: "LoadoutShopHost",
-        children: (0, dN.jsxs)("div", {
+        children: (0, Ps.jsxs)("div", {
           className: "LoadoutShop",
-          children: [(0, dN.jsxs)("header", {
+          children: [(0, Ps.jsxs)("header", {
             className: "LoadoutHeader",
-            children: [(0, dN.jsx)("h2", {
-              children: FN("loadoutShop:title")
-            }), (0, dN.jsx)("p", {
-              children: FN("loadoutShop:subtitle")
+            children: [(0, Ps.jsx)("h2", {
+              children: os("loadoutShop:title")
+            }), (0, Ps.jsx)("p", {
+              children: os("loadoutShop:subtitle")
             })]
-          }), (0, dN.jsx)("nav", {
+          }), (0, Ps.jsx)("nav", {
             className: "LoadoutSlots",
             "data-pad-tabs": "3",
-            children: fN.map((NN => {
-              var VN, uN;
+            children: Zs.map((ss => {
+              var cs, Es;
               const {
-                config: HN
-              } = NN;
-              return (0, dN.jsxs)(tN.Fragment, {
-                children: ["perk" === HN.slot && (0, dN.jsx)(oH, {
-                  points: HN.points,
-                  reached: (null !== (VN = null === KN || void 0 === KN || null === (uN = KN[HN.pointsCurrency]) || void 0 === uN ? void 0 : uN.amount) && void 0 !== VN ? VN : 0) >= HN.points
-                }), (0, dN.jsx)(yH, {
-                  slot: NN,
-                  items: nN[NN.categoryKey].items,
-                  selected: NN.categoryKey === eN,
+                config: bs
+              } = ss;
+              return (0, Ps.jsxs)(us.Fragment, {
+                children: ["perk" === bs.slot && (0, Ps.jsx)(BK, {
+                  points: bs.points,
+                  reached: (null !== (cs = null === Ks || void 0 === Ks || null === (Es = Ks[bs.pointsCurrency]) || void 0 === Es ? void 0 : Es.amount) && void 0 !== cs ? cs : 0) >= bs.points
+                }), (0, Ps.jsx)(HK, {
+                  slot: ss,
+                  items: ws[ss.categoryKey].items,
+                  selected: ss.categoryKey === Gs,
                   onClick: () => {
-                    ON(NN.categoryKey)
+                    ns(ss.categoryKey)
                   }
                 })]
-              }, NN.categoryKey)
+              }, ss.categoryKey)
             }))
-          }), (0, dN.jsxs)("main", {
+          }), (0, Ps.jsxs)("main", {
             className: "LoadoutPicker",
             "data-pad-initial-area": !0,
-            children: ["gun" === (null === rN || void 0 === rN ? void 0 : rN.slot) && (0, dN.jsx)(MH, {
-              items: LN,
-              ...jN
-            }), "perk" === (null === rN || void 0 === rN ? void 0 : rN.slot) && (0, dN.jsxs)(dN.Fragment, {
-              children: [(0, dN.jsx)("p", {
+            children: ["gun" === (null === Us || void 0 === Us ? void 0 : Us.slot) && (0, Ps.jsx)(hK, {
+              items: xs,
+              ...ks
+            }), "perk" === (null === Us || void 0 === Us ? void 0 : Us.slot) && (0, Ps.jsxs)(Ps.Fragment, {
+              children: [(0, Ps.jsx)("p", {
                 className: "LoadoutPickerNote",
-                children: FN("loadoutShop:tierPicker", {
-                  tier: rN.tier,
-                  points: rN.points
+                children: os("loadoutShop:tierPicker", {
+                  tier: Us.tier,
+                  points: Us.points
                 })
-              }), (0, dN.jsx)("div", {
+              }), (0, Ps.jsx)("div", {
                 className: "LoadoutPerkGrid",
-                children: jH(LN, "perk").map((NN => (0, dN.jsx)(bH, {
-                  entry: NN,
-                  buy: jN.buy,
-                  canAfford: BN(NN.item),
-                  currency: cH(KN, NN.item)
-                }, NN.key)))
+                children: kK(xs, "perk").map((ss => (0, Ps.jsx)(zK, {
+                  entry: ss,
+                  buy: ks.buy,
+                  canAfford: qs(ss.item),
+                  currency: eK(Ks, ss.item)
+                }, ss.key)))
               })]
             })]
           })]
@@ -6646,420 +6646,420 @@ export const modules = {
       })
     }
 
-    function cH(NN, nN) {
-      return nN.currency ? null === NN || void 0 === NN ? void 0 : NN[nN.currency] : void 0
+    function eK(ss, ws) {
+      return ws.currency ? null === ss || void 0 === ss ? void 0 : ss[ws.currency] : void 0
     }
 
-    function oH(NN) {
+    function BK(ss) {
       let {
-        points: nN,
-        reached: eN
-      } = NN;
+        points: ws,
+        reached: Gs
+      } = ss;
       const {
-        t: tN
-      } = (0, HN.D)();
-      return (0, dN.jsxs)("div", {
-        className: uN()("LoadoutStep", {
-          LoadoutStepReached: eN
+        t: us
+      } = (0, bs.B)();
+      return (0, Ps.jsxs)("div", {
+        className: Es()("LoadoutStep", {
+          LoadoutStepReached: Gs
         }),
-        title: tN("loadoutShop:pointsTooltip", {
-          points: nN
+        title: us("loadoutShop:pointsTooltip", {
+          points: ws
         }),
-        children: [(0, dN.jsx)(KN.d, {
+        children: [(0, Ps.jsx)(Ks.e, {
           name: "arrow-right",
           className: "LoadoutStepArrow"
-        }), (0, dN.jsxs)("span", {
-          children: [eN && (0, dN.jsx)(KN.d, {
+        }), (0, Ps.jsxs)("span", {
+          children: [Gs && (0, Ps.jsx)(Ks.e, {
             name: "check"
-          }), tN("loadoutShop:points", {
-            points: nN
+          }), us("loadoutShop:points", {
+            points: ws
           })]
         })]
       })
     }
 
-    function yH(NN) {
+    function HK(ss) {
       let {
-        slot: nN,
-        items: eN,
-        selected: tN,
-        onClick: ON
-      } = NN;
+        slot: ws,
+        items: Gs,
+        selected: us,
+        onClick: ns
+      } = ss;
       const {
-        t: VN
-      } = (0, HN.D)(), {
-        config: FN
-      } = nN, fN = "gun" === FN.slot ? CH(jH(eN, "gun")) : CH(jH(eN, "perk")), rN = "gun" === FN.slot ? VN("loadoutShop:gun") : VN("loadoutShop:tier", {
-        tier: FN.tier
+        t: cs
+      } = (0, bs.B)(), {
+        config: os
+      } = ws, Zs = "gun" === os.slot ? TK(kK(Gs, "gun")) : TK(kK(Gs, "perk")), Us = "gun" === os.slot ? cs("loadoutShop:gun") : cs("loadoutShop:tier", {
+        tier: os.tier
       });
-      return (0, dN.jsxs)("button", {
+      return (0, Ps.jsxs)("button", {
         type: "button",
-        className: uN()("LoadoutSlot", {
-          LoadoutSlotSelected: tN,
-          LoadoutSlotEmpty: !fN
+        className: Es()("LoadoutSlot", {
+          LoadoutSlotSelected: us,
+          LoadoutSlotEmpty: !Zs
         }),
         "data-pad-tab": !0,
-        "data-pad-selected": tN ? "true" : void 0,
-        "aria-pressed": tN,
-        onClick: ON,
-        children: [(0, dN.jsxs)("span", {
+        "data-pad-selected": us ? "true" : void 0,
+        "aria-pressed": us,
+        onClick: ns,
+        children: [(0, Ps.jsxs)("span", {
           className: "LoadoutSlotArt",
-          children: ["gun" === (null === fN || void 0 === fN ? void 0 : fN.meta.kind) && (0, dN.jsx)(vu.e, {
-            itemName: fN.meta.gun,
+          children: ["gun" === (null === Zs || void 0 === Zs ? void 0 : Zs.meta.kind) && (0, Ps.jsx)(RE.e, {
+            itemName: Zs.meta.gun,
             amount: 0,
             gunTransform: "none"
-          }), "perk" === (null === fN || void 0 === fN ? void 0 : fN.meta.kind) && (0, dN.jsx)(KN.d, {
-            name: fN.meta.icon
-          }), !fN && (0, dN.jsx)(KN.d, {
+          }), "perk" === (null === Zs || void 0 === Zs ? void 0 : Zs.meta.kind) && (0, Ps.jsx)(Ks.e, {
+            name: Zs.meta.icon
+          }), !Zs && (0, Ps.jsx)(Ks.e, {
             name: "plus"
           })]
-        }), (0, dN.jsxs)("span", {
+        }), (0, Ps.jsxs)("span", {
           className: "LoadoutSlotText",
-          children: [(0, dN.jsx)("small", {
-            children: rN
-          }), (0, dN.jsx)("b", {
-            children: fN ? fN.key : VN("gun" === FN.slot ? "loadoutShop:noGun" : "loadoutShop:noPerk")
+          children: [(0, Ps.jsx)("small", {
+            children: Us
+          }), (0, Ps.jsx)("b", {
+            children: Zs ? Zs.key : cs("gun" === os.slot ? "loadoutShop:noGun" : "loadoutShop:noPerk")
           })]
         })]
       })
     }
 
-    function CH(NN) {
-      var nN;
-      return null !== (nN = NN.find((NN => NN.meta.equipped))) && void 0 !== nN ? nN : null
+    function TK(ss) {
+      var ws;
+      return null !== (ws = ss.find((ss => ss.meta.equipped))) && void 0 !== ws ? ws : null
     }
 
-    function MH(NN) {
+    function hK(ss) {
       let {
-        items: nN,
-        buy: eN,
-        affordable: tN,
-        currencyAmounts: ON
-      } = NN;
+        items: ws,
+        buy: Gs,
+        affordable: us,
+        currencyAmounts: ns
+      } = ss;
       const {
-        t: VN
-      } = (0, HN.D)(), uN = jH(nN, "gun"), KN = CH(uN), FN = {};
+        t: cs
+      } = (0, bs.B)(), Es = kK(ws, "gun"), Ks = TK(Es), os = {};
       for (const {
-          meta: HN
+          meta: bs
         }
-        of uN) {
-        const NN = FH.e.get(`${HN.gun}GunStats`),
-          nN = XH(HN.gun, NN);
-        nN && (FN[HN.gun] = nN)
+        of Es) {
+        const ss = oK.e.get(`${bs.gun}GunStats`),
+          ws = CK(bs.gun, ss);
+        ws && (os[bs.gun] = ws)
       }
-      const fN = function(NN) {
-          const nN = {},
-            eN = {};
-          for (const ON of RH) {
-            nN[ON] = -1 / 0, eN[ON] = 1 / 0;
-            for (const tN in NN) nN[ON] = Math.max(nN[ON], NN[tN][ON]), eN[ON] = Math.min(eN[ON], NN[tN][ON])
+      const Zs = function(ss) {
+          const ws = {},
+            Gs = {};
+          for (const ns of lK) {
+            ws[ns] = -1 / 0, Gs[ns] = 1 / 0;
+            for (const us in ss) ws[ns] = Math.max(ws[ns], ss[us][ns]), Gs[ns] = Math.min(Gs[ns], ss[us][ns])
           }
-          const tN = {};
-          for (const ON in NN) {
-            tN[ON] = {};
-            for (const VN of RH) tN[ON][VN] = Math.max(.06, gH(VN, NN[ON][VN], nN[VN], eN[VN]))
+          const us = {};
+          for (const ns in ss) {
+            us[ns] = {};
+            for (const cs of lK) us[ns][cs] = Math.max(.06, gK(cs, ss[ns][cs], ws[cs], Gs[cs]))
           }
-          return tN
-        }(FN),
-        rN = KN ? FN[KN.meta.gun] : void 0,
-        [LN, BN] = VN("loadoutShop:comparing", {
+          return us
+        }(os),
+        Us = Ks ? os[Ks.meta.gun] : void 0,
+        [xs, qs] = cs("loadoutShop:comparing", {
           gun: "\x01"
         }).split("\x01");
-      return (0, dN.jsxs)(dN.Fragment, {
-        children: [KN && (0, dN.jsxs)("p", {
+      return (0, Ps.jsxs)(Ps.Fragment, {
+        children: [Ks && (0, Ps.jsxs)("p", {
           className: "LoadoutPickerNote",
-          children: [LN, (0, dN.jsx)("b", {
+          children: [xs, (0, Ps.jsx)("b", {
             className: "LoadoutGold",
-            children: KN.key
-          }), BN]
-        }), (0, dN.jsx)("div", {
+            children: Ks.key
+          }), qs]
+        }), (0, Ps.jsx)("div", {
           className: "LoadoutGunGrid",
-          children: uN.map((NN => (0, dN.jsx)(ZH, {
-            entry: NN,
-            stats: FN[NN.meta.gun],
-            bars: fN[NN.meta.gun],
-            compared: NN.meta.equipped ? void 0 : rN,
-            buy: eN,
-            canAfford: tN(NN.item),
-            currency: cH(ON, NN.item)
-          }, NN.key)))
+          children: Es.map((ss => (0, Ps.jsx)(FK, {
+            entry: ss,
+            stats: os[ss.meta.gun],
+            bars: Zs[ss.meta.gun],
+            compared: ss.meta.equipped ? void 0 : Us,
+            buy: Gs,
+            canAfford: us(ss.item),
+            currency: eK(ns, ss.item)
+          }, ss.key)))
         })]
       })
     }
-    var DH = eN(2152);
-    const pH = (0, tN.createContext)((() => {
+    var SK = Gs(2090);
+    const tK = (0, us.createContext)((() => {
       console.warn("MenuCloseSlotContext used outside EverythingMenu")
     }));
-    var vH = eN(5881),
-      IH = eN(37449);
+    var RK = Gs(5738),
+      WK = Gs(37357);
 
-    function SH(NN, nN, eN) {
-      const tN = NN.filter((NN => NN !== nN));
-      return tN.splice(eN, 0, nN), tN
+    function VK(ss, ws, Gs) {
+      const us = ss.filter((ss => ss !== ws));
+      return us.splice(Gs, 0, ws), us
     }
 
-    function kH(NN, nN) {
-      return NN.length === nN.length && NN.every(((NN, eN) => NN === nN[eN]))
+    function LK(ss, ws) {
+      return ss.length === ws.length && ss.every(((ss, Gs) => ss === ws[Gs]))
     }
-    var UH = eN(37453);
+    var pK = Gs(37369);
 
-    function QH(NN) {
+    function vK(ss) {
       let {
-        count: nN,
-        max: eN,
-        canReset: ON,
-        onReset: VN,
-        onDone: FN
-      } = NN;
+        count: ws,
+        max: Gs,
+        canReset: ns,
+        onReset: cs,
+        onDone: os
+      } = ss;
       const {
-        t: fN
-      } = (0, HN.D)(), [rN, LN] = (0, tN.useState)(!1);
-      return (0, tN.useEffect)((() => {
-        if (!rN) return;
-        const NN = window.setTimeout((() => {
-          LN(!1)
+        t: Zs
+      } = (0, bs.B)(), [Us, xs] = (0, us.useState)(!1);
+      return (0, us.useEffect)((() => {
+        if (!Us) return;
+        const ss = window.setTimeout((() => {
+          xs(!1)
         }), 3e3);
         return () => {
-          window.clearTimeout(NN)
+          window.clearTimeout(ss)
         }
-      }), [rN]), (0, dN.jsxs)("div", {
+      }), [Us]), (0, Ps.jsxs)("div", {
         className: "BedwarsQuickBuyEditBar",
-        children: [(0, dN.jsx)("span", {
+        children: [(0, Ps.jsx)("span", {
           className: "BedwarsQuickBuyEditLabel",
-          children: fN("bedwarsShop:editing")
-        }), (0, dN.jsxs)("span", {
-          className: uN()("BedwarsQuickBuyEditCount", {
-            BedwarsQuickBuyEditCountFull: nN >= eN
+          children: Zs("bedwarsShop:editing")
+        }), (0, Ps.jsxs)("span", {
+          className: Es()("BedwarsQuickBuyEditCount", {
+            BedwarsQuickBuyEditCountFull: ws >= Gs
           }),
-          title: fN("bedwarsShop:pinnedCount", {
-            pinned: nN,
-            max: eN
+          title: Zs("bedwarsShop:pinnedCount", {
+            pinned: ws,
+            max: Gs
           }),
-          children: [(0, dN.jsx)(KN.d, {
+          children: [(0, Ps.jsx)(Ks.e, {
             name: "thumbs-up"
-          }), nN, "/", eN]
-        }), (0, dN.jsxs)("button", {
+          }), ws, "/", Gs]
+        }), (0, Ps.jsxs)("button", {
           type: "button",
-          className: uN()("BedwarsQuickBuyEditButton", {
-            BedwarsQuickBuyEditResetArmed: rN
+          className: Es()("BedwarsQuickBuyEditButton", {
+            BedwarsQuickBuyEditResetArmed: Us
           }),
-          disabled: !ON,
-          "aria-label": fN("bedwarsShop:resetQuickBuy"),
-          title: fN("bedwarsShop:resetQuickBuy"),
+          disabled: !ns,
+          "aria-label": Zs("bedwarsShop:resetQuickBuy"),
+          title: Zs("bedwarsShop:resetQuickBuy"),
           onClick: () => {
-            rN ? (LN(!1), VN()) : LN(!0)
+            Us ? (xs(!1), cs()) : xs(!0)
           },
-          children: [(0, dN.jsx)(KN.d, {
+          children: [(0, Ps.jsx)(Ks.e, {
             name: "rotate-left"
-          }), rN && fN("bedwarsShop:resetConfirm")]
-        }), (0, dN.jsxs)("button", {
+          }), Us && Zs("bedwarsShop:resetConfirm")]
+        }), (0, Ps.jsxs)("button", {
           type: "button",
           className: "BedwarsQuickBuyEditButton BedwarsQuickBuyEditDone",
-          onClick: FN,
-          children: [(0, dN.jsx)(KN.d, {
+          onClick: os,
+          children: [(0, Ps.jsx)(Ks.e, {
             name: "check"
-          }), fN("bedwarsShop:done")]
+          }), Zs("bedwarsShop:done")]
         })]
       })
     }
-    var lH = eN(37459);
+    var YK = Gs(37373);
 
-    function xH(NN) {
+    function aK(ss) {
       let {
-        item: nN,
-        state: eN,
-        currency: tN
-      } = NN;
+        item: ws,
+        state: Gs,
+        currency: us
+      } = ss;
       const {
-        t: ON
-      } = (0, HN.D)();
-      if ("done" === eN || "lost" === eN) {
-        var VN;
-        const NN = null === (VN = nN.bedwars) || void 0 === VN ? void 0 : VN.tiers,
-          tN = void 0 !== NN && NN.owned >= NN.total;
-        return (0, dN.jsxs)("span", {
+        t: ns
+      } = (0, bs.B)();
+      if ("done" === Gs || "lost" === Gs) {
+        var cs;
+        const ss = null === (cs = ws.bedwars) || void 0 === cs ? void 0 : cs.tiers,
+          us = void 0 !== ss && ss.owned >= ss.total;
+        return (0, Ps.jsxs)("span", {
           className: "BedwarsTilePrice",
-          children: [(0, dN.jsx)(KN.d, {
-            name: "done" === eN ? "check" : "xmark"
-          }), tN && ON("bedwarsShop:max"), !tN && nN.buyButtonText && (0, dN.jsx)(Uu.b, {
-            text: nN.buyButtonText
+          children: [(0, Ps.jsx)(Ks.e, {
+            name: "done" === Gs ? "check" : "xmark"
+          }), us && ns("bedwarsShop:max"), !us && ws.buyButtonText && (0, Ps.jsx)(pE.b, {
+            text: ws.buyButtonText
           })]
         })
       }
-      return (0, dN.jsxs)("span", {
+      return (0, Ps.jsxs)("span", {
         className: "BedwarsTilePrice",
-        children: [tN && (0, dN.jsx)(iH, {
-          currency: tN,
+        children: [us && (0, Ps.jsx)(DK, {
+          currency: us,
           className: "BedwarsTilePriceIcon"
-        }), (0, dN.jsx)("b", {
-          children: (0, Mu.c)(nN, null)
-        }), "short" === eN && (0, dN.jsx)(KN.d, {
+        }), (0, Ps.jsx)("b", {
+          children: (0, hE.e)(ws, null)
+        }), "short" === Gs && (0, Ps.jsx)(Ks.e, {
           name: "lock"
         })]
       })
     }
 
-    function aH(NN) {
-      var nN;
+    function fK(ss) {
+      var ws;
       let {
-        item: eN
-      } = NN;
-      return (0, dN.jsx)("span", {
+        item: Gs
+      } = ss;
+      return (0, Ps.jsx)("span", {
         className: "BedwarsTileArt",
-        children: (0, dN.jsxs)("span", {
+        children: (0, Ps.jsxs)("span", {
           className: "BedwarsTileArtBox",
-          children: [eN.image && (0, dN.jsx)(Su, {
-            item: eN
-          }), (null !== (nN = eN.amount) && void 0 !== nN ? nN : 0) > 1 && (0, dN.jsx)("b", {
+          children: [Gs.image && (0, Ps.jsx)(VE, {
+            item: Gs
+          }), (null !== (ws = Gs.amount) && void 0 !== ws ? ws : 0) > 1 && (0, Ps.jsx)("b", {
             className: "BedwarsTileAmount",
-            children: eN.amount
+            children: Gs.amount
           })]
         })
       })
     }
 
-    function PH(NN) {
-      var nN, eN, ON, VN, FN;
+    function NK(ss) {
+      var ws, Gs, ns, cs, os;
       let {
-        itemKey: fN,
-        keyCode: rN,
-        touch: LN,
-        item: BN,
-        state: jN,
-        currency: TN,
-        waiting: hN,
-        actions: RN
-      } = NN;
+        itemKey: Zs,
+        keyCode: Us,
+        touch: xs,
+        item: qs,
+        state: ks,
+        currency: Qs,
+        waiting: Ms,
+        actions: ls
+      } = ss;
       const {
-        t: XN
-      } = (0, HN.D)(), YN = (0, tN.useRef)(null), gN = (0, tN.useRef)({
-        itemKey: fN,
-        state: jN,
-        actions: RN
+        t: Cs
+      } = (0, bs.B)(), ms = (0, us.useRef)(null), gs = (0, us.useRef)({
+        itemKey: Zs,
+        state: ks,
+        actions: ls
       });
-      gN.current = {
-        itemKey: fN,
-        state: jN,
-        actions: RN
+      gs.current = {
+        itemKey: Zs,
+        state: ks,
+        actions: ls
       };
-      const JN = (0, tN.useRef)(null),
-        iN = (0, tN.useRef)(0),
-        wN = (0, tN.useRef)(0),
-        ZN = (0, tN.useRef)(null),
-        bN = (0, tN.useRef)(!1),
-        GN = !0 === (null === (nN = BN.bedwars) || void 0 === nN ? void 0 : nN.stackable),
-        sN = null === (eN = BN.bedwars) || void 0 === eN ? void 0 : eN.board,
-        cN = () => {
-          var NN, nN;
-          window.clearTimeout(iN.current), window.clearInterval(wN.current), null === (NN = ZN.current) || void 0 === NN || NN.abort(), ZN.current = null, JN.current = null, null === (nN = YN.current) || void 0 === nN || nN.classList.remove("BedwarsTileHolding")
+      const rs = (0, us.useRef)(null),
+        Ds = (0, us.useRef)(0),
+        ys = (0, us.useRef)(0),
+        Fs = (0, us.useRef)(null),
+        zs = (0, us.useRef)(!1),
+        Os = !0 === (null === (ws = qs.bedwars) || void 0 === ws ? void 0 : ws.stackable),
+        Is = null === (Gs = qs.bedwars) || void 0 === Gs ? void 0 : Gs.board,
+        es = () => {
+          var ss, ws;
+          window.clearTimeout(Ds.current), window.clearInterval(ys.current), null === (ss = Fs.current) || void 0 === ss || ss.abort(), Fs.current = null, rs.current = null, null === (ws = ms.current) || void 0 === ws || ws.classList.remove("BedwarsTileHolding")
         };
-      (0, tN.useEffect)((() => cN), []);
-      return (0, dN.jsxs)("button", {
-        ref: YN,
+      (0, us.useEffect)((() => es), []);
+      return (0, Ps.jsxs)("button", {
+        ref: ms,
         type: "button",
-        className: uN()("BedwarsTile", `BedwarsTile-${jN}`),
-        "data-key-code": null !== rN && void 0 !== rN ? rN : void 0,
-        "aria-disabled": "done" === jN || "lost" === jN || void 0,
-        "data-pad-repeat": null !== (ON = (0, au.c)(BN)) && void 0 !== ON ? ON : void 0,
-        "data-pad-repeat-wait": hN || void 0,
-        onPointerDown: NN => {
-          if (NN.button > 0 || (0, xu.r)(NN.nativeEvent)) return;
-          cN(), bN.current = !1, JN.current = {
-            x: NN.clientX,
-            y: NN.clientY
+        className: Es()("BedwarsTile", `BedwarsTile-${ks}`),
+        "data-key-code": null !== Us && void 0 !== Us ? Us : void 0,
+        "aria-disabled": "done" === ks || "lost" === ks || void 0,
+        "data-pad-repeat": null !== (ns = (0, fE.e)(qs)) && void 0 !== ns ? ns : void 0,
+        "data-pad-repeat-wait": Ms || void 0,
+        onPointerDown: ss => {
+          if (ss.button > 0 || (0, aE.t)(ss.nativeEvent)) return;
+          es(), zs.current = !1, rs.current = {
+            x: ss.clientX,
+            y: ss.clientY
           };
-          const nN = "mouse" !== NN.pointerType;
-          iN.current = window.setTimeout((() => {
-            (NN => {
-              const nN = YN.current;
-              if (!JN.current || !nN) return;
-              const eN = GN && "buy" === gN.current.state;
-              if ((eN || NN) && (bN.current = !0, NN && gN.current.actions.showTip(gN.current.itemKey, nN), eN && gN.current.actions.attempt(gN.current.itemKey, nN, !1))) {
-                nN.classList.add("BedwarsTileHolding");
-                const NN = new AbortController;
-                window.addEventListener("pointerdown", cN, {
+          const ws = "mouse" !== ss.pointerType;
+          Ds.current = window.setTimeout((() => {
+            (ss => {
+              const ws = ms.current;
+              if (!rs.current || !ws) return;
+              const Gs = Os && "buy" === gs.current.state;
+              if ((Gs || ss) && (zs.current = !0, ss && gs.current.actions.showTip(gs.current.itemKey, ws), Gs && gs.current.actions.attempt(gs.current.itemKey, ws, !1))) {
+                ws.classList.add("BedwarsTileHolding");
+                const ss = new AbortController;
+                window.addEventListener("pointerdown", es, {
                   capture: !0,
-                  signal: NN.signal
-                }), window.addEventListener("blur", cN, {
-                  signal: NN.signal
-                }), document.addEventListener("visibilitychange", cN, {
-                  signal: NN.signal
-                }), ZN.current = NN;
-                let eN = 0;
-                wN.current = window.setInterval((() => {
-                  (++eN > 16 || !gN.current.actions.attempt(gN.current.itemKey, nN, !0)) && cN()
+                  signal: ss.signal
+                }), window.addEventListener("blur", es, {
+                  signal: ss.signal
+                }), document.addEventListener("visibilitychange", es, {
+                  signal: ss.signal
+                }), Fs.current = ss;
+                let Gs = 0;
+                ys.current = window.setInterval((() => {
+                  (++Gs > 16 || !gs.current.actions.attempt(gs.current.itemKey, ws, !0)) && es()
                 }), 250)
               }
-            })(nN)
+            })(ws)
           }), 380)
         },
-        onPointerMove: NN => {
-          const nN = JN.current;
-          !nN || bN.current || (0, su.c)(nN, NN) || window.clearTimeout(iN.current)
+        onPointerMove: ss => {
+          const ws = rs.current;
+          !ws || zs.current || (0, IE.b)(ws, ss) || window.clearTimeout(Ds.current)
         },
-        onPointerUp: cN,
-        onPointerCancel: cN,
-        onPointerLeave: NN => {
-          cN(), "mouse" === NN.pointerType && RN.showTip(null, null)
+        onPointerUp: es,
+        onPointerCancel: es,
+        onPointerLeave: ss => {
+          es(), "mouse" === ss.pointerType && ls.showTip(null, null)
         },
-        onPointerEnter: NN => {
-          "mouse" === NN.pointerType && YN.current && RN.showTip(fN, YN.current)
+        onPointerEnter: ss => {
+          "mouse" === ss.pointerType && ms.current && ls.showTip(Zs, ms.current)
         },
-        onContextMenu: NN => {
-          NN.preventDefault()
+        onContextMenu: ss => {
+          ss.preventDefault()
         },
-        onClick: NN => {
-          const nN = bN.current && NN.detail > 0;
-          NN.detail > 0 && (bN.current = !1), nN || YN.current && RN.attempt(fN, YN.current, !1)
+        onClick: ss => {
+          const ws = zs.current && ss.detail > 0;
+          ss.detail > 0 && (zs.current = !1), ws || ms.current && ls.attempt(Zs, ms.current, !1)
         },
-        children: [(rN || LN || BN.badge) && (0, dN.jsxs)("span", {
+        children: [(Us || xs || qs.badge) && (0, Ps.jsxs)("span", {
           className: "BedwarsTileCorner",
-          children: [rN && (0, dN.jsx)(XO.b, {
-            keyCode: rN,
+          children: [Us && (0, Ps.jsx)(Mn.c, {
+            keyCode: Us,
             padHidesKey: !0
-          }), LN && (0, dN.jsx)("span", {
+          }), xs && (0, Ps.jsx)("span", {
             className: "BedwarsTileInfo",
             "aria-hidden": "true",
-            onPointerDown: NN => {
-              NN.stopPropagation()
+            onPointerDown: ss => {
+              ss.stopPropagation()
             },
-            onClick: NN => {
-              NN.stopPropagation(), RN.showTip(fN, YN.current)
+            onClick: ss => {
+              ss.stopPropagation(), ls.showTip(Zs, ms.current)
             },
-            children: (0, dN.jsx)(KN.d, {
+            children: (0, Ps.jsx)(Ks.e, {
               name: "circle-info"
             })
-          }), BN.badge && (0, dN.jsx)("span", {
+          }), qs.badge && (0, Ps.jsx)("span", {
             className: "BedwarsTileBadge",
-            children: (0, dN.jsx)(Uu.b, {
-              text: BN.badge.text
+            children: (0, Ps.jsx)(pE.b, {
+              text: qs.badge.text
             })
           })]
-        }), (null === (VN = BN.bedwars) || void 0 === VN ? void 0 : VN.tiers) && (0, dN.jsx)(lH.d, {
-          owned: BN.bedwars.tiers.owned,
-          total: BN.bedwars.tiers.total
-        }), (0, dN.jsx)(aH, {
-          item: BN
-        }), (0, dN.jsxs)("span", {
+        }), (null === (cs = qs.bedwars) || void 0 === cs ? void 0 : cs.tiers) && (0, Ps.jsx)(YK.c, {
+          owned: qs.bedwars.tiers.owned,
+          total: qs.bedwars.tiers.total
+        }), (0, Ps.jsx)(fK, {
+          item: qs
+        }), (0, Ps.jsxs)("span", {
           className: "BedwarsTileName",
-          children: [sN && XN(`bedwarsShop:${sN}`), !sN && (0, dN.jsx)(Uu.b, {
-            text: null !== (FN = BN.customTitle) && void 0 !== FN ? FN : fN
+          children: [Is && Cs(`bedwarsShop:${Is}`), !Is && (0, Ps.jsx)(pE.b, {
+            text: null !== (os = qs.customTitle) && void 0 !== os ? os : Zs
           })]
-        }), sN && (0, dN.jsx)("span", {
+        }), Is && (0, Ps.jsx)("span", {
           className: "BedwarsTileText",
-          children: (0, dN.jsx)(Uu.b, {
-            text: BN.description
+          children: (0, Ps.jsx)(pE.b, {
+            text: qs.description
           })
-        }), (0, dN.jsx)(xH, {
-          item: BN,
-          state: jN,
-          currency: TN
+        }), (0, Ps.jsx)(aK, {
+          item: qs,
+          state: ks,
+          currency: Qs
         })]
       })
     }
 
-    function EH(NN) {
-      NN.animate([{
+    function XK(ss) {
+      ss.animate([{
         translate: "0"
       }, {
         translate: "-6px"
@@ -7076,290 +7076,290 @@ export const modules = {
       })
     }
 
-    function mH(NN) {
-      var nN, eN;
+    function AK(ss) {
+      var ws, Gs;
       let {
-        itemKey: tN,
-        item: ON,
-        className: VN,
-        corner: KN,
-        extra: HN,
-        bar: FN,
-        ...fN
-      } = NN;
-      return (0, dN.jsxs)("button", {
+        itemKey: us,
+        item: ns,
+        className: cs,
+        corner: Ks,
+        extra: bs,
+        bar: os,
+        ...Zs
+      } = ss;
+      return (0, Ps.jsxs)("button", {
         type: "button",
-        className: uN()("BedwarsTile", "BedwarsEditTile", VN),
-        onContextMenu: NN => {
-          NN.preventDefault()
+        className: Es()("BedwarsTile", "BedwarsEditTile", cs),
+        onContextMenu: ss => {
+          ss.preventDefault()
         },
-        ...fN,
-        children: [(0, dN.jsx)("span", {
+        ...Zs,
+        children: [(0, Ps.jsx)("span", {
           className: "BedwarsTileCorner",
-          children: KN
-        }), HN, (null === (nN = ON.bedwars) || void 0 === nN ? void 0 : nN.tiers) && (0, dN.jsx)(lH.d, {
-          owned: ON.bedwars.tiers.owned,
-          total: ON.bedwars.tiers.total
-        }), (0, dN.jsx)(aH, {
-          item: ON
-        }), (0, dN.jsx)("span", {
+          children: Ks
+        }), bs, (null === (ws = ns.bedwars) || void 0 === ws ? void 0 : ws.tiers) && (0, Ps.jsx)(YK.c, {
+          owned: ns.bedwars.tiers.owned,
+          total: ns.bedwars.tiers.total
+        }), (0, Ps.jsx)(fK, {
+          item: ns
+        }), (0, Ps.jsx)("span", {
           className: "BedwarsTileName",
-          children: (0, dN.jsx)(Uu.b, {
-            text: null !== (eN = ON.customTitle) && void 0 !== eN ? eN : tN
+          children: (0, Ps.jsx)(pE.b, {
+            text: null !== (Gs = ns.customTitle) && void 0 !== Gs ? Gs : us
           })
-        }), FN]
+        }), os]
       })
     }
 
-    function WH(NN) {
+    function dK(ss) {
       let {
-        shopInfo: nN,
-        categoryKey: eN,
-        editable: ON,
-        draft: VN,
-        setDraft: FN,
-        touch: fN,
-        tileStateOf: rN,
-        currencyOf: LN,
-        keyCodes: BN
-      } = NN;
+        shopInfo: ws,
+        categoryKey: Gs,
+        editable: ns,
+        draft: cs,
+        setDraft: os,
+        touch: Zs,
+        tileStateOf: Us,
+        currencyOf: xs,
+        keyCodes: qs
+      } = ss;
       const {
-        t: jN
-      } = (0, HN.D)(), TN = ON.maxPins, [hN, RN] = (0, tN.useState)(null), XN = null !== hN && VN.includes(hN) ? hN : null, YN = function(NN) {
-        const [nN, eN] = (0, tN.useState)(null), ON = (0, tN.useRef)(null), VN = (0, tN.useRef)(null), uN = (0, tN.useRef)(!1), KN = (0, tN.useRef)(NN);
-        return KN.current = NN, (0, tN.useEffect)((() => () => {
-          var NN;
-          null === (NN = VN.current) || void 0 === NN || NN.abort()
+        t: ks
+      } = (0, bs.B)(), Qs = ns.maxPins, [Ms, ls] = (0, us.useState)(null), Cs = null !== Ms && cs.includes(Ms) ? Ms : null, ms = function(ss) {
+        const [ws, Gs] = (0, us.useState)(null), ns = (0, us.useRef)(null), cs = (0, us.useRef)(null), Es = (0, us.useRef)(!1), Ks = (0, us.useRef)(ss);
+        return Ks.current = ss, (0, us.useEffect)((() => () => {
+          var ss;
+          null === (ss = cs.current) || void 0 === ss || ss.abort()
         }), []), {
-          dragging: nN,
-          ghostRef: ON,
-          onPointerDown: (NN, nN) => {
-            var tN;
-            if (uN.current = !1, nN.button > 0 || (0, xu.r)(nN.nativeEvent)) return;
-            null === (tN = VN.current) || void 0 === tN || tN.abort();
-            const HN = new AbortController;
-            VN.current = HN;
-            const FN = {
-                x: nN.clientX,
-                y: nN.clientY
+          dragging: ws,
+          ghostRef: ns,
+          onPointerDown: (ss, ws) => {
+            var us;
+            if (Es.current = !1, ws.button > 0 || (0, aE.t)(ws.nativeEvent)) return;
+            null === (us = cs.current) || void 0 === us || us.abort();
+            const bs = new AbortController;
+            cs.current = bs;
+            const os = {
+                x: ws.clientX,
+                y: ws.clientY
               },
-              fN = nN.pointerId;
-            let rN = !1;
-            window.addEventListener("pointermove", (nN => {
-              if (nN.pointerId !== fN || !rN && (0, su.c)(FN, nN)) return;
-              rN || (rN = !0, eN({
-                pin: NN,
-                x: nN.clientX,
-                y: nN.clientY
+              Zs = ws.pointerId;
+            let Us = !1;
+            window.addEventListener("pointermove", (ws => {
+              if (ws.pointerId !== Zs || !Us && (0, IE.b)(os, ws)) return;
+              Us || (Us = !0, Gs({
+                pin: ss,
+                x: ws.clientX,
+                y: ws.clientY
               }));
-              const tN = ON.current;
-              tN && (tN.style.left = `${nN.clientX}px`, tN.style.top = `${nN.clientY}px`), KN.current(NN, nN.clientX, nN.clientY)
+              const us = ns.current;
+              us && (us.style.left = `${ws.clientX}px`, us.style.top = `${ws.clientY}px`), Ks.current(ss, ws.clientX, ws.clientY)
             }), {
-              signal: HN.signal
+              signal: bs.signal
             });
-            const dN = NN => {
-              NN.pointerId === fN && (HN.abort(), rN && (uN.current = !0, eN(null)))
+            const Ps = ss => {
+              ss.pointerId === Zs && (bs.abort(), Us && (Es.current = !0, Gs(null)))
             };
-            window.addEventListener("pointerup", dN, {
-              signal: HN.signal
-            }), window.addEventListener("pointercancel", dN, {
-              signal: HN.signal
+            window.addEventListener("pointerup", Ps, {
+              signal: bs.signal
+            }), window.addEventListener("pointercancel", Ps, {
+              signal: bs.signal
             })
           },
           endsDrag: () => {
-            const NN = uN.current;
-            return uN.current = !1, NN
+            const ss = Es.current;
+            return Es.current = !1, ss
           }
         }
-      }(((NN, nN, eN) => {
-        var tN;
-        const ON = null === (tN = document.elementFromPoint(nN, eN)) || void 0 === tN ? void 0 : tN.closest("[data-qb-slot]"),
-          uN = ON ? Math.min(Number(ON.dataset.qbSlot), VN.length - 1) : -1; - 1 !== uN && VN[uN] !== NN && FN(SH(VN, NN, uN))
-      })), gN = nN[eN].items;
-      if (eN !== ON.categoryKey) return (0, dN.jsx)("div", {
+      }(((ss, ws, Gs) => {
+        var us;
+        const ns = null === (us = document.elementFromPoint(ws, Gs)) || void 0 === us ? void 0 : us.closest("[data-qb-slot]"),
+          Es = ns ? Math.min(Number(ns.dataset.qbSlot), cs.length - 1) : -1; - 1 !== Es && cs[Es] !== ss && os(VK(cs, ss, Es))
+      })), gs = ws[Gs].items;
+      if (Gs !== ns.categoryKey) return (0, Ps.jsx)("div", {
         className: "BedwarsShopGrid",
-        children: (0, IH.u)(gN).map((NN => {
-          var nN;
-          const eN = gN[NN],
-            tN = null === (nN = eN.bedwars) || void 0 === nN ? void 0 : nN.pin,
-            ON = void 0 !== tN && VN.includes(tN);
-          return (0, dN.jsx)(mH, {
-            itemKey: NN,
-            item: eN,
-            className: uN()({
-              BedwarsEditTilePinned: ON,
-              BedwarsEditTileOff: void 0 === tN || !ON && VN.length >= TN
+        children: (0, WK.u)(gs).map((ss => {
+          var ws;
+          const Gs = gs[ss],
+            us = null === (ws = Gs.bedwars) || void 0 === ws ? void 0 : ws.pin,
+            ns = void 0 !== us && cs.includes(us);
+          return (0, Ps.jsx)(AK, {
+            itemKey: ss,
+            item: Gs,
+            className: Es()({
+              BedwarsEditTilePinned: ns,
+              BedwarsEditTileOff: void 0 === us || !ns && cs.length >= Qs
             }),
-            "aria-disabled": void 0 === tN || void 0,
-            "aria-pressed": ON,
+            "aria-disabled": void 0 === us || void 0,
+            "aria-pressed": ns,
             corner: null,
-            bar: (0, dN.jsxs)("span", {
+            bar: (0, Ps.jsxs)("span", {
               className: "BedwarsTilePrice",
-              children: [(0, dN.jsx)(KN.d, {
-                name: ON ? "check" : "plus"
-              }), jN(ON ? "bedwarsShop:pinned" : "bedwarsShop:pin")]
+              children: [(0, Ps.jsx)(Ks.e, {
+                name: ns ? "check" : "plus"
+              }), ks(ns ? "bedwarsShop:pinned" : "bedwarsShop:pin")]
             }),
-            onClick: NN => {
-              const nN = void 0 === tN ? null : function(NN, nN, eN) {
-                return NN.includes(nN) ? NN.filter((NN => NN !== nN)) : NN.length < eN ? [...NN, nN] : null
-              }(VN, tN, TN);
-              nN ? FN(nN) : EH(NN.currentTarget)
+            onClick: ss => {
+              const ws = void 0 === us ? null : function(ss, ws, Gs) {
+                return ss.includes(ws) ? ss.filter((ss => ss !== ws)) : ss.length < Gs ? [...ss, ws] : null
+              }(cs, us, Qs);
+              ws ? os(ws) : XK(ss.currentTarget)
             }
-          }, NN)
+          }, ss)
         }))
       });
-      const JN = function(NN) {
-          const nN = new Map;
+      const rs = function(ss) {
+          const ws = new Map;
           for (const {
-              categoryKey: tN,
-              tab: ON
+              categoryKey: us,
+              tab: ns
             }
-            of(0, IH.g)(NN)) {
-            if (null === ON || "quickBuy" === ON) continue;
-            const VN = NN[tN].items;
-            for (const NN in VN) {
-              var eN;
-              const ON = null === (eN = VN[NN].bedwars) || void 0 === eN ? void 0 : eN.pin;
-              void 0 === ON || nN.has(ON) || nN.set(ON, {
-                categoryKey: tN,
-                itemKey: NN
+            of(0, WK.h)(ss)) {
+            if (null === ns || "quickBuy" === ns) continue;
+            const cs = ss[us].items;
+            for (const ss in cs) {
+              var Gs;
+              const ns = null === (Gs = cs[ss].bedwars) || void 0 === Gs ? void 0 : Gs.pin;
+              void 0 === ns || ws.has(ns) || ws.set(ns, {
+                categoryKey: us,
+                itemKey: ss
               })
             }
           }
-          return nN
-        }(nN),
-        iN = VN.flatMap((NN => {
-          const eN = JN.get(NN);
-          return eN ? [{
-            pin: NN,
-            ...eN,
-            item: nN[eN.categoryKey].items[eN.itemKey]
+          return ws
+        }(ws),
+        Ds = cs.flatMap((ss => {
+          const Gs = rs.get(ss);
+          return Gs ? [{
+            pin: ss,
+            ...Gs,
+            item: ws[Gs.categoryKey].items[Gs.itemKey]
           }] : []
         })),
-        wN = function(NN) {
-          return (0, IH.u)(NN).filter((nN => {
-            var eN;
-            return void 0 === (null === (eN = NN[nN].bedwars) || void 0 === eN ? void 0 : eN.pin)
+        ys = function(ss) {
+          return (0, WK.u)(ss).filter((ws => {
+            var Gs;
+            return void 0 === (null === (Gs = ss[ws].bedwars) || void 0 === Gs ? void 0 : Gs.pin)
           }))
-        }(gN),
-        ZN = Math.max(0, TN - iN.length),
-        bN = YN.dragging && JN.get(YN.dragging.pin),
-        GN = NN => {
-          null !== XN && FN(SH(VN, XN, Math.min(NN, VN.length - 1))), RN(null)
+        }(gs),
+        Fs = Math.max(0, Qs - Ds.length),
+        zs = ms.dragging && rs.get(ms.dragging.pin),
+        Os = ss => {
+          null !== Cs && os(VK(cs, Cs, Math.min(ss, cs.length - 1))), ls(null)
         };
-      return (0, dN.jsxs)("div", {
+      return (0, Ps.jsxs)("div", {
         className: "BedwarsShopGrid BedwarsQuickBuyEditGrid",
-        children: [iN.map(((NN, nN) => {
-          var eN, tN;
+        children: [Ds.map(((ss, ws) => {
+          var Gs, us;
           let {
-            pin: ON,
-            itemKey: HN,
-            item: TN
-          } = NN;
-          const hN = fN ? null : null !== (eN = BN[nN]) && void 0 !== eN ? eN : null;
-          return (0, dN.jsx)(mH, {
-            itemKey: HN,
-            item: TN,
-            className: uN()("BedwarsEditTileMovable", `BedwarsTile-${rN(TN)}`, {
-              BedwarsEditTileSelected: XN === ON,
-              BedwarsEditTileDragging: (null === (tN = YN.dragging) || void 0 === tN ? void 0 : tN.pin) === ON
+            pin: ns,
+            itemKey: bs,
+            item: Qs
+          } = ss;
+          const Ms = Zs ? null : null !== (Gs = qs[ws]) && void 0 !== Gs ? Gs : null;
+          return (0, Ps.jsx)(AK, {
+            itemKey: bs,
+            item: Qs,
+            className: Es()("BedwarsEditTileMovable", `BedwarsTile-${Us(Qs)}`, {
+              BedwarsEditTileSelected: Cs === ns,
+              BedwarsEditTileDragging: (null === (us = ms.dragging) || void 0 === us ? void 0 : us.pin) === ns
             }),
-            "data-qb-slot": nN,
-            "data-pad-key": `quickBuy-${ON}`,
-            "aria-pressed": XN === ON,
-            corner: (0, dN.jsxs)(dN.Fragment, {
-              children: [hN && (0, dN.jsx)(XO.b, {
-                keyCode: hN,
+            "data-qb-slot": ws,
+            "data-pad-key": `quickBuy-${ns}`,
+            "aria-pressed": Cs === ns,
+            corner: (0, Ps.jsxs)(Ps.Fragment, {
+              children: [Ms && (0, Ps.jsx)(Mn.c, {
+                keyCode: Ms,
                 padHidesKey: !0
-              }), fN && (0, dN.jsx)(KN.d, {
+              }), Zs && (0, Ps.jsx)(Ks.e, {
                 name: "grip-dots-vertical"
               })]
             }),
-            extra: (0, dN.jsx)("span", {
+            extra: (0, Ps.jsx)("span", {
               className: "BedwarsEditRemove",
-              "aria-label": jN("bedwarsShop:removePin"),
+              "aria-label": ks("bedwarsShop:removePin"),
               "data-pad-secondary": "bedwarsShop:removePin",
-              onPointerDown: NN => {
-                NN.stopPropagation()
+              onPointerDown: ss => {
+                ss.stopPropagation()
               },
-              onClick: NN => {
-                NN.stopPropagation(), RN(null), FN(VN.filter((NN => NN !== ON)))
+              onClick: ss => {
+                ss.stopPropagation(), ls(null), os(cs.filter((ss => ss !== ns)))
               },
-              children: (0, dN.jsx)(KN.d, {
+              children: (0, Ps.jsx)(Ks.e, {
                 name: "xmark"
               })
             }),
-            bar: (0, dN.jsx)(xH, {
-              item: TN,
-              state: rN(TN),
-              currency: LN(TN)
+            bar: (0, Ps.jsx)(aK, {
+              item: Qs,
+              state: Us(Qs),
+              currency: xs(Qs)
             }),
-            onPointerDown: NN => {
-              YN.onPointerDown(ON, NN)
+            onPointerDown: ss => {
+              ms.onPointerDown(ns, ss)
             },
             onClick: () => {
-              YN.endsDrag() || (null === XN || XN === ON ? RN(XN === ON ? null : ON) : GN(nN))
+              ms.endsDrag() || (null === Cs || Cs === ns ? ls(Cs === ns ? null : ns) : Os(ws))
             }
-          }, ON)
-        })), wN.map(((NN, nN) => {
-          var eN;
-          const tN = gN[NN],
-            ON = fN ? null : null !== (eN = BN[iN.length + nN]) && void 0 !== eN ? eN : null;
-          return (0, dN.jsx)(mH, {
-            itemKey: NN,
-            item: tN,
-            className: uN()("BedwarsEditTileLocked", `BedwarsTile-${rN(tN)}`),
-            "data-qb-slot": iN.length + nN,
-            title: jN("bedwarsShop:luckyLocked"),
-            corner: (0, dN.jsxs)(dN.Fragment, {
-              children: [ON && (0, dN.jsx)(XO.b, {
-                keyCode: ON,
+          }, ns)
+        })), ys.map(((ss, ws) => {
+          var Gs;
+          const us = gs[ss],
+            ns = Zs ? null : null !== (Gs = qs[Ds.length + ws]) && void 0 !== Gs ? Gs : null;
+          return (0, Ps.jsx)(AK, {
+            itemKey: ss,
+            item: us,
+            className: Es()("BedwarsEditTileLocked", `BedwarsTile-${Us(us)}`),
+            "data-qb-slot": Ds.length + ws,
+            title: ks("bedwarsShop:luckyLocked"),
+            corner: (0, Ps.jsxs)(Ps.Fragment, {
+              children: [ns && (0, Ps.jsx)(Mn.c, {
+                keyCode: ns,
                 padHidesKey: !0
-              }), tN.badge && (0, dN.jsx)("span", {
+              }), us.badge && (0, Ps.jsx)("span", {
                 className: "BedwarsTileBadge",
-                children: (0, dN.jsx)(Uu.b, {
-                  text: tN.badge.text
+                children: (0, Ps.jsx)(pE.b, {
+                  text: us.badge.text
                 })
               })]
             }),
-            extra: (0, dN.jsx)("span", {
+            extra: (0, Ps.jsx)("span", {
               className: "BedwarsEditLock",
-              children: (0, dN.jsx)(KN.d, {
+              children: (0, Ps.jsx)(Ks.e, {
                 name: "lock"
               })
             }),
-            bar: (0, dN.jsx)(xH, {
-              item: tN,
-              state: rN(tN),
-              currency: LN(tN)
+            bar: (0, Ps.jsx)(aK, {
+              item: us,
+              state: Us(us),
+              currency: xs(us)
             }),
-            onClick: NN => {
-              null === XN ? EH(NN.currentTarget) : GN(VN.length - 1)
+            onClick: ss => {
+              null === Cs ? XK(ss.currentTarget) : Os(cs.length - 1)
             }
-          }, NN)
+          }, ss)
         })), Array.from({
-          length: ZN
-        }, ((NN, nN) => (0, dN.jsx)("span", {
+          length: Fs
+        }, ((ss, ws) => (0, Ps.jsx)("span", {
           className: "BedwarsEditFree",
-          "data-qb-slot": iN.length + wN.length + nN,
-          children: (0, dN.jsx)(KN.d, {
+          "data-qb-slot": Ds.length + ys.length + ws,
+          children: (0, Ps.jsx)(Ks.e, {
             name: "plus"
           })
-        }, nN))), YN.dragging && bN && (0, dN.jsx)("span", {
-          ref: YN.ghostRef,
+        }, ws))), ms.dragging && zs && (0, Ps.jsx)("span", {
+          ref: ms.ghostRef,
           className: "BedwarsEditGhost",
           style: {
-            left: YN.dragging.x,
-            top: YN.dragging.y
+            left: ms.dragging.x,
+            top: ms.dragging.y
           },
-          children: (0, dN.jsx)(Su, {
-            item: nN[bN.categoryKey].items[bN.itemKey]
+          children: (0, Ps.jsx)(VE, {
+            item: ws[zs.categoryKey].items[zs.itemKey]
           })
         })]
       })
     }
-    var zH = eN(2473);
-    const qH = {
+    var iK = Gs(2344);
+    const sj = {
         quickBuy: "thumbs-up",
         blocks: "cubes",
         combat: "sword",
@@ -7368,262 +7368,262 @@ export const modules = {
         lucky: "clover",
         luckyUpgrades: "angles-up"
       },
-      AH = new Map([
-        [zH.h, "shield-halved"],
-        [zH.i, "gavel"],
-        [zH.m, "hammer"]
+      wj = new Map([
+        [iK.j, "shield-halved"],
+        [iK.l, "gavel"],
+        [iK.m, "hammer"]
       ]);
 
-    function NF(NN) {
+    function Gj(ss) {
       let {
-        tabs: nN,
-        labels: eN,
-        named: tN,
-        selectedCategoryKey: ON,
-        selectCategory: VN,
-        quickBuyDot: fN,
-        disabled: rN,
-        editKey: LN,
-        manageLobby: BN
-      } = NN;
+        tabs: ws,
+        labels: Gs,
+        named: us,
+        selectedCategoryKey: ns,
+        selectCategory: cs,
+        quickBuyDot: Zs,
+        disabled: Us,
+        editKey: xs,
+        manageLobby: qs
+      } = ss;
       const {
-        t: jN
-      } = (0, HN.D)();
-      return (0, dN.jsxs)("nav", {
-        className: uN()("BedwarsShopTabs", {
-          BedwarsShopTabsNamed: tN
+        t: ks
+      } = (0, bs.B)();
+      return (0, Ps.jsxs)("nav", {
+        className: Es()("BedwarsShopTabs", {
+          BedwarsShopTabsNamed: us
         }),
         "data-pad-tabs": "2",
-        children: [nN.map(((NN, nN) => {
-          var HN;
+        children: [ws.map(((ss, ws) => {
+          var bs;
           const {
-            categoryKey: LN,
-            tab: BN
-          } = NN, jN = LN === ON, TN = eN[nN];
-          return (0, dN.jsxs)("button", {
+            categoryKey: xs,
+            tab: qs
+          } = ss, ks = xs === ns, Qs = Gs[ws];
+          return (0, Ps.jsxs)("button", {
             type: "button",
-            className: uN()("BedwarsShopTab", {
-              BedwarsShopTabSelected: jN
+            className: Es()("BedwarsShopTab", {
+              BedwarsShopTabSelected: ks
             }),
-            "aria-label": tN ? void 0 : TN,
-            title: tN ? void 0 : TN,
-            "aria-pressed": jN,
-            disabled: rN(NN),
+            "aria-label": us ? void 0 : Qs,
+            title: us ? void 0 : Qs,
+            "aria-pressed": ks,
+            disabled: Us(ss),
             "data-pad-tab": !0,
-            "data-pad-selected": jN ? "true" : void 0,
-            "data-pad-default-focus": jN && (0, au.g)(LN) || void 0,
+            "data-pad-selected": ks ? "true" : void 0,
+            "data-pad-default-focus": ks && (0, fE.f)(xs) || void 0,
             onClick: () => {
-              VN(LN)
+              cs(xs)
             },
-            children: [(0, dN.jsx)(KN.d, {
-              name: null === BN ? null !== (HN = AH.get(LN)) && void 0 !== HN ? HN : "list" : qH[BN]
-            }), tN && (0, dN.jsx)("span", {
+            children: [(0, Ps.jsx)(Ks.e, {
+              name: null === qs ? null !== (bs = wj.get(xs)) && void 0 !== bs ? bs : "list" : sj[qs]
+            }), us && (0, Ps.jsx)("span", {
               className: "BedwarsShopTabName",
-              children: TN
-            }), "quickBuy" === BN && !jN && fN && (0, dN.jsx)(FN.c, {
+              children: Qs
+            }), "quickBuy" === qs && !ks && Zs && (0, Ps.jsx)(os.d, {
               gold: !0,
               top: "3px",
               right: "3px"
             })]
-          }, LN)
-        })), LN && (0, dN.jsx)("button", {
+          }, xs)
+        })), xs && (0, Ps.jsx)("button", {
           type: "button",
-          className: uN()("BedwarsShopTab", {
-            BedwarsShopTabSelected: LN.editing
+          className: Es()("BedwarsShopTab", {
+            BedwarsShopTabSelected: xs.editing
           }),
-          "aria-label": jN(LN.editing ? "bedwarsShop:done" : "bedwarsShop:editQuickBuy"),
-          title: jN(LN.editing ? "bedwarsShop:done" : "bedwarsShop:editQuickBuy"),
-          "aria-pressed": LN.editing,
-          disabled: LN.disabled,
-          onClick: LN.toggle,
-          children: (0, dN.jsx)(KN.d, {
-            name: LN.editing ? "check" : "pen"
+          "aria-label": ks(xs.editing ? "bedwarsShop:done" : "bedwarsShop:editQuickBuy"),
+          title: ks(xs.editing ? "bedwarsShop:done" : "bedwarsShop:editQuickBuy"),
+          "aria-pressed": xs.editing,
+          disabled: xs.disabled,
+          onClick: xs.toggle,
+          children: (0, Ps.jsx)(Ks.e, {
+            name: xs.editing ? "check" : "pen"
           })
-        }), BN && (0, dN.jsx)("button", {
+        }), qs && (0, Ps.jsx)("button", {
           type: "button",
           className: "BedwarsShopTab",
-          "aria-label": jN("lobbyManageEntry:manageLobby"),
-          title: jN("lobbyManageEntry:manageLobby"),
-          onClick: BN,
+          "aria-label": ks("lobbyManageEntry:manageLobby"),
+          title: ks("lobbyManageEntry:manageLobby"),
+          onClick: qs,
           "data-pad-destructive": !0,
-          children: (0, dN.jsx)(KN.d, {
+          children: (0, Ps.jsx)(Ks.e, {
             name: "users-gear"
           })
         })]
       })
     }
 
-    function nF(NN) {
-      var nN;
-      const eN = function(NN) {
-          var nN;
-          const eN = (0, IH.g)(NN).find((NN => {
+    function uj(ss) {
+      var ws;
+      const Gs = function(ss) {
+          var ws;
+          const Gs = (0, WK.h)(ss).find((ss => {
               let {
-                tab: nN
-              } = NN;
-              return "quickBuy" === nN
+                tab: ws
+              } = ss;
+              return "quickBuy" === ws
             })),
-            tN = eN && (null === (nN = NN[eN.categoryKey].bedwars) || void 0 === nN ? void 0 : nN.quickBuy);
-          return eN && tN ? {
-            categoryKey: eN.categoryKey,
-            ...tN
+            us = Gs && (null === (ws = ss[Gs.categoryKey].bedwars) || void 0 === ws ? void 0 : ws.quickBuy);
+          return Gs && us ? {
+            categoryKey: Gs.categoryKey,
+            ...us
           } : null
-        }(NN),
-        [ON, VN] = (0, tN.useState)(null),
-        uN = (0, tN.useRef)(ON);
-      uN.current = ON;
-      const KN = null === eN || void 0 === eN ? void 0 : eN.pins,
-        HN = (0, tN.useRef)(KN);
-      HN.current = KN;
-      const [FN, fN] = (0, tN.useState)(null), rN = () => {
-        var NN;
-        const nN = uN.current;
-        if (!nN) return null;
-        const eN = null !== (NN = HN.current) && void 0 !== NN ? NN : nN.from;
-        return kH(nN.pins, nN.from) || kH(nN.pins, eN) ? null : (JN.gameBridge.send("saveBedwarsQuickBuy", {
-          pins: nN.pins
-        }), eN)
-      }, dN = () => {
-        const NN = rN();
-        NN && fN(NN), VN(null)
-      }, LN = null !== eN;
-      (0, tN.useEffect)((() => {
-        !LN && uN.current && dN()
-      }), [LN]), (0, tN.useEffect)((() => () => {
-        rN()
+        }(ss),
+        [ns, cs] = (0, us.useState)(null),
+        Es = (0, us.useRef)(ns);
+      Es.current = ns;
+      const Ks = null === Gs || void 0 === Gs ? void 0 : Gs.pins,
+        bs = (0, us.useRef)(Ks);
+      bs.current = Ks;
+      const [os, Zs] = (0, us.useState)(null), Us = () => {
+        var ss;
+        const ws = Es.current;
+        if (!ws) return null;
+        const Gs = null !== (ss = bs.current) && void 0 !== ss ? ss : ws.from;
+        return LK(ws.pins, ws.from) || LK(ws.pins, Gs) ? null : (rs.gameBridge.send("saveBedwarsQuickBuy", {
+          pins: ws.pins
+        }), Gs)
+      }, Ps = () => {
+        const ss = Us();
+        ss && Zs(ss), cs(null)
+      }, xs = null !== Gs;
+      (0, us.useEffect)((() => {
+        !xs && Es.current && Ps()
+      }), [xs]), (0, us.useEffect)((() => () => {
+        Us()
       }), []);
-      const BN = null !== FN && void 0 !== KN && kH(KN, FN);
-      return FN && !BN && fN(null), {
-        editable: eN,
-        saving: BN,
-        draft: null !== (nN = null === ON || void 0 === ON ? void 0 : ON.pins) && void 0 !== nN ? nN : null,
-        setDraft: NN => {
-          VN((nN => nN && {
-            from: nN.from,
-            pins: NN
+      const qs = null !== os && void 0 !== Ks && LK(Ks, os);
+      return os && !qs && Zs(null), {
+        editable: Gs,
+        saving: qs,
+        draft: null !== (ws = null === ns || void 0 === ns ? void 0 : ns.pins) && void 0 !== ws ? ws : null,
+        setDraft: ss => {
+          cs((ws => ws && {
+            from: ws.from,
+            pins: ss
           }))
         },
         start: () => {
-          eN && VN({
-            from: eN.pins,
-            pins: [...eN.pins]
+          Gs && cs({
+            from: Gs.pins,
+            pins: [...Gs.pins]
           })
         },
-        finish: dN
+        finish: Ps
       }
     }
 
-    function eF(NN) {
+    function nj(ss) {
       let {
-        scrollerRef: nN
-      } = NN;
-      const eN = (0, tN.useRef)(null),
-        ON = (0, tN.useRef)(null);
-      (0, tN.useEffect)((() => {
-        const NN = nN.current,
-          tN = eN.current,
-          VN = ON.current;
-        if (!NN || !tN || !VN) return;
-        const uN = () => {
-          const nN = NN.clientHeight / Math.max(1, NN.scrollHeight);
-          tN.classList.toggle("BedwarsShopScrollbarIdle", NN.scrollHeight - NN.clientHeight <= 1);
-          const eN = Math.max(28, Math.round(tN.clientHeight * Math.min(1, nN))),
-            ON = Math.max(1, NN.scrollHeight - NN.clientHeight);
-          VN.style.height = `${eN}px`, VN.style.transform = `translateY(${Math.round((tN.clientHeight-eN)*NN.scrollTop/ON)}px)`
+        scrollerRef: ws
+      } = ss;
+      const Gs = (0, us.useRef)(null),
+        ns = (0, us.useRef)(null);
+      (0, us.useEffect)((() => {
+        const ss = ws.current,
+          us = Gs.current,
+          cs = ns.current;
+        if (!ss || !us || !cs) return;
+        const Es = () => {
+          const ws = ss.clientHeight / Math.max(1, ss.scrollHeight);
+          us.classList.toggle("BedwarsShopScrollbarIdle", ss.scrollHeight - ss.clientHeight <= 1);
+          const Gs = Math.max(28, Math.round(us.clientHeight * Math.min(1, ws))),
+            ns = Math.max(1, ss.scrollHeight - ss.clientHeight);
+          cs.style.height = `${Gs}px`, cs.style.transform = `translateY(${Math.round((us.clientHeight-Gs)*ss.scrollTop/ns)}px)`
         };
-        uN(), NN.addEventListener("scroll", uN, {
+        Es(), ss.addEventListener("scroll", Es, {
           passive: !0
         });
-        const KN = new ResizeObserver(uN);
-        return KN.observe(NN), NN.firstElementChild && KN.observe(NN.firstElementChild), () => {
-          NN.removeEventListener("scroll", uN), KN.disconnect()
+        const Ks = new ResizeObserver(Es);
+        return Ks.observe(ss), ss.firstElementChild && Ks.observe(ss.firstElementChild), () => {
+          ss.removeEventListener("scroll", Es), Ks.disconnect()
         }
-      }), [nN]);
-      return (0, dN.jsx)("div", {
-        ref: eN,
+      }), [ws]);
+      return (0, Ps.jsx)("div", {
+        ref: Gs,
         className: "BedwarsShopScrollbar",
-        onPointerDown: NN => {
-          const eN = nN.current,
-            tN = ON.current;
-          if (!eN || !tN || NN.target !== NN.currentTarget) return;
-          const VN = NN.clientY < tN.getBoundingClientRect().top;
-          eN.scrollBy({
-            top: (VN ? -1 : 1) * eN.clientHeight * .8,
+        onPointerDown: ss => {
+          const Gs = ws.current,
+            us = ns.current;
+          if (!Gs || !us || ss.target !== ss.currentTarget) return;
+          const cs = ss.clientY < us.getBoundingClientRect().top;
+          Gs.scrollBy({
+            top: (cs ? -1 : 1) * Gs.clientHeight * .8,
             behavior: "smooth"
           })
         },
         "aria-hidden": !0,
-        children: (0, dN.jsx)("div", {
-          ref: ON,
+        children: (0, Ps.jsx)("div", {
+          ref: ns,
           className: "BedwarsShopScrollbarThumb",
-          onPointerDown: NN => {
-            const tN = nN.current,
-              VN = eN.current,
-              uN = ON.current;
-            if (!tN || !VN || !uN) return;
-            NN.preventDefault(), NN.stopPropagation(), uN.setPointerCapture(NN.pointerId);
-            const KN = NN.clientY,
-              HN = tN.scrollTop,
-              FN = (tN.scrollHeight - tN.clientHeight) / Math.max(1, VN.clientHeight - uN.offsetHeight),
-              fN = NN => {
-                tN.scrollTop = HN + (NN.clientY - KN) * FN
+          onPointerDown: ss => {
+            const us = ws.current,
+              cs = Gs.current,
+              Es = ns.current;
+            if (!us || !cs || !Es) return;
+            ss.preventDefault(), ss.stopPropagation(), Es.setPointerCapture(ss.pointerId);
+            const Ks = ss.clientY,
+              bs = us.scrollTop,
+              os = (us.scrollHeight - us.clientHeight) / Math.max(1, cs.clientHeight - Es.offsetHeight),
+              Zs = ss => {
+                us.scrollTop = bs + (ss.clientY - Ks) * os
               },
-              rN = () => {
-                uN.removeEventListener("pointermove", fN), uN.removeEventListener("pointerup", rN), uN.removeEventListener("pointercancel", rN)
+              Us = () => {
+                Es.removeEventListener("pointermove", Zs), Es.removeEventListener("pointerup", Us), Es.removeEventListener("pointercancel", Us)
               };
-            uN.addEventListener("pointermove", fN), uN.addEventListener("pointerup", rN), uN.addEventListener("pointercancel", rN)
+            Es.addEventListener("pointermove", Zs), Es.addEventListener("pointerup", Us), Es.addEventListener("pointercancel", Us)
           }
         })
       })
     }
-    var tF = eN(37474),
-      OF = eN(37462),
-      VF = eN(37468);
+    var cj = Gs(37389),
+      Ej = Gs(37375),
+      Jj = Gs(37381);
 
-    function uF(NN) {
+    function Kj(ss) {
       let {
-        currencyAmounts: nN,
-        fx: eN,
-        onFxEnd: tN
-      } = NN;
-      return (0, dN.jsx)("div", {
+        currencyAmounts: ws,
+        fx: Gs,
+        onFxEnd: us
+      } = ss;
+      return (0, Ps.jsx)("div", {
         className: "BedwarsShopWallet",
-        children: nN && KF(Object.keys(nN)).map((NN => {
-          const ON = nN[NN];
-          return ON.hidden ? null : (0, dN.jsx)(HF, {
-            currency: NN,
-            info: ON,
-            fx: eN.filter((nN => nN.currency === NN)),
-            onFxEnd: tN
-          }, NN)
+        children: ws && jj(Object.keys(ws)).map((ss => {
+          const ns = ws[ss];
+          return ns.hidden ? null : (0, Ps.jsx)(bj, {
+            currency: ss,
+            info: ns,
+            fx: Gs.filter((ws => ws.currency === ss)),
+            onFxEnd: us
+          }, ss)
         }))
       })
     }
 
-    function KF(NN) {
-      const nN = NN => {
-        const nN = VF.e.indexOf(NN);
-        return -1 === nN ? VF.e.length : nN
+    function jj(ss) {
+      const ws = ss => {
+        const ws = Jj.d.indexOf(ss);
+        return -1 === ws ? Jj.d.length : ws
       };
-      return [...NN].sort(((NN, eN) => nN(NN) - nN(eN)))
+      return [...ss].sort(((ss, Gs) => ws(ss) - ws(Gs)))
     }
 
-    function HF(NN) {
-      var nN;
+    function bj(ss) {
+      var ws;
       let {
-        currency: eN,
-        info: ON,
-        fx: VN,
-        onFxEnd: KN
-      } = NN;
-      const HN = (0, tN.useRef)(null),
-        FN = (0, tN.useRef)(null);
-      (0, OF.d)(eN, FN);
-      const fN = (0, OF.g)(eN, ON.amount),
-        rN = null === (nN = VN.findLast((NN => null === NN.amount))) || void 0 === nN ? void 0 : nN.id;
-      return (0, tN.useEffect)((() => {
-        var NN;
-        void 0 !== rN && (null === (NN = HN.current) || void 0 === NN || NN.animate([{
+        currency: Gs,
+        info: ns,
+        fx: cs,
+        onFxEnd: Ks
+      } = ss;
+      const bs = (0, us.useRef)(null),
+        os = (0, us.useRef)(null);
+      (0, Ej.h)(Gs, os);
+      const Zs = (0, Ej.k)(Gs, ns.amount),
+        Us = null === (ws = cs.findLast((ss => null === ss.amount))) || void 0 === ws ? void 0 : ws.id;
+      return (0, us.useEffect)((() => {
+        var ss;
+        void 0 !== Us && (null === (ss = bs.current) || void 0 === ss || ss.animate([{
           scale: "1"
         }, {
           scale: "1.12"
@@ -7636,110 +7636,110 @@ export const modules = {
         }], {
           duration: 700
         }))
-      }), [rN]), (0, dN.jsxs)("span", {
-        ref: HN,
-        className: uN()("BedwarsShopChip", {
-          BedwarsShopChipEmpty: 0 === fN
+      }), [Us]), (0, Ps.jsxs)("span", {
+        ref: bs,
+        className: Es()("BedwarsShopChip", {
+          BedwarsShopChipEmpty: 0 === Zs
         }),
-        title: eN,
-        children: [(0, dN.jsx)(iH, {
-          currency: ON,
+        title: Gs,
+        children: [(0, Ps.jsx)(DK, {
+          currency: ns,
           className: "BedwarsShopChipIcon",
-          iconRef: FN
-        }), (0, dN.jsx)("b", {
-          children: (0, tF.d)(fN, 4)
-        }), VN.map((NN => (0, dN.jsx)("i", {
-          className: null === NN.amount ? "BedwarsShopChipPulse" : "BedwarsShopSpend",
+          iconRef: os
+        }), (0, Ps.jsx)("b", {
+          children: (0, cj.b)(Zs, 4)
+        }), cs.map((ss => (0, Ps.jsx)("i", {
+          className: null === ss.amount ? "BedwarsShopChipPulse" : "BedwarsShopSpend",
           onAnimationEnd: () => {
-            KN(NN.id)
+            Ks(ss.id)
           },
-          children: null !== NN.amount && `-${NN.amount}`
-        }, NN.id)))]
+          children: null !== ss.amount && `-${ss.amount}`
+        }, ss.id)))]
       })
     }
-    const FF = ["BedwarsShopHost", "ShopBodyBedwars", "EverythingMenuBannerDivShop", "EverythingMenuBody"];
-    let fF = !1;
+    const oj = ["BedwarsShopHost", "ShopBodyBedwars", "EverythingMenuBannerDivShop", "EverythingMenuBody"];
+    let Zj = !1;
 
-    function rF() {
-      return !fF
+    function Uj() {
+      return !Zj
     }
-    const dF = ["upgrades", "luckyUpgrades"],
-      LF = ["Digit1", "Digit2", "Digit3", "Digit4", "Digit5", "Digit6", "Digit7", "Digit8", "Digit9"];
+    const Pj = ["upgrades", "luckyUpgrades"],
+      xj = ["Digit1", "Digit2", "Digit3", "Digit4", "Digit5", "Digit6", "Digit7", "Digit8", "Digit9"];
 
-    function BF(NN) {
-      var nN, eN, ON;
+    function qj(ss) {
+      var ws, Gs, ns;
       const {
-        shopInfo: VN,
-        selectedCategoryKey: KN,
-        selectCategory: FN,
-        canAfford: fN,
-        currencyAmounts: LN,
-        awaitingPurchase: BN,
-        message: jN,
-        renderCategoryRows: TN,
-        manageLobby: hN
-      } = NN, {
-        t: RN
-      } = (0, HN.D)(), {
-        isTouchScreen: XN
-      } = (0, sN.s)(["isTouchScreen"]), YN = !0 === (null === (nN = (0, UH.f)()) || void 0 === nN ? void 0 : nN.goldDot), gN = (0, tN.useContext)(pH), JN = (0, Ot.n)(rN.k) ? IH.b : IH.d, iN = (0, IH.n)(VN, JN), wN = iN > JN.maxRows, ZN = (0, tN.useRef)(null), bN = (0, tN.useRef)(0), [GN, cN] = (0, tN.useState)(null), [oN, yN] = (0, tN.useState)([]), [CN, MN] = (0, tN.useState)([]), DN = nF(VN), pN = DN.draft, vN = (0, IH.g)(VN), IN = (0, tN.useRef)(null), SN = vN.map((NN => {
-        var nN;
+        shopInfo: cs,
+        selectedCategoryKey: Ks,
+        selectCategory: os,
+        canAfford: Zs,
+        currencyAmounts: xs,
+        awaitingPurchase: qs,
+        message: ks,
+        renderCategoryRows: Qs,
+        manageLobby: Ms
+      } = ss, {
+        t: ls
+      } = (0, bs.B)(), {
+        isTouchScreen: Cs
+      } = (0, Is.t)(["isTouchScreen"]), ms = !0 === (null === (ws = (0, pK.f)()) || void 0 === ws ? void 0 : ws.goldDot), gs = (0, us.useContext)(tK), rs = (0, nu.p)(Us.l) ? WK.b : WK.e, Ds = (0, WK.q)(cs, rs), ys = Ds > rs.maxRows, Fs = (0, us.useRef)(null), zs = (0, us.useRef)(0), [Os, es] = (0, us.useState)(null), [Bs, Hs] = (0, us.useState)([]), [Ts, hs] = (0, us.useState)([]), Ss = uj(cs), ts = Ss.draft, Rs = (0, WK.h)(cs), Ws = (0, us.useRef)(null), Vs = Rs.map((ss => {
+        var ws;
         let {
-          categoryKey: eN,
-          tab: tN
-        } = NN;
-        return RN(null === tN ? null !== (nN = VN[eN].customTitle) && void 0 !== nN ? nN : eN : `bedwarsShop:${tN}`)
-      })), kN = function(NN, nN) {
-        const [eN, ON] = (0, tN.useState)(""), [VN, uN] = (0, tN.useState)("measureIcons"), KN = (0, tN.useRef)(0);
-        return (0, tN.useLayoutEffect)((() => {
-          const nN = NN.current,
-            eN = null === nN || void 0 === nN ? void 0 : nN.querySelector(".BedwarsShopWallet");
-          if (!nN || !eN) return;
-          const tN = new ResizeObserver((() => {
-            ON(`${nN.offsetWidth}:${eN.offsetWidth}`)
+          categoryKey: Gs,
+          tab: us
+        } = ss;
+        return ls(null === us ? null !== (ws = cs[Gs].customTitle) && void 0 !== ws ? ws : Gs : `bedwarsShop:${us}`)
+      })), Ls = function(ss, ws) {
+        const [Gs, ns] = (0, us.useState)(""), [cs, Es] = (0, us.useState)("measureIcons"), Ks = (0, us.useRef)(0);
+        return (0, us.useLayoutEffect)((() => {
+          const ws = ss.current,
+            Gs = null === ws || void 0 === ws ? void 0 : ws.querySelector(".BedwarsShopWallet");
+          if (!ws || !Gs) return;
+          const us = new ResizeObserver((() => {
+            ns(`${ws.offsetWidth}:${Gs.offsetWidth}`)
           }));
-          return tN.observe(nN), tN.observe(eN), () => {
-            tN.disconnect()
+          return us.observe(ws), us.observe(Gs), () => {
+            us.disconnect()
           }
-        }), [NN]), (0, tN.useLayoutEffect)((() => {
-          uN("measureIcons")
-        }), [eN, nN]), (0, tN.useLayoutEffect)((() => {
-          const nN = NN.current;
-          nN && 0 !== nN.offsetWidth && ("measureIcons" === VN ? (KN.current = nN.offsetHeight, uN("measureNames")) : "measureNames" === VN && uN(nN.offsetHeight > KN.current || nN.scrollWidth > nN.clientWidth + 1 ? "icons" : "names"))
-        }), [VN, eN, NN]), "names" === VN || "measureNames" === VN
-      }(IN, [...SN, hN && "manageLobby", DN.editable && "editQuickBuy", pN && "editing"].join()), UN = null === (eN = vN.find((NN => NN.categoryKey === KN))) || void 0 === eN ? void 0 : eN.tab, QN = null === UN, lN = VN[KN].items, xN = (0, IH.h)(lN), aN = NN => fN(NN, (0, Mu.c)(NN, null)), PN = NN => NN.currency ? null === LN || void 0 === LN ? void 0 : LN[NN.currency] : void 0, EN = (0, tN.useRef)({
-        props: NN,
-        items: lN,
-        selectedTab: UN
+        }), [ss]), (0, us.useLayoutEffect)((() => {
+          Es("measureIcons")
+        }), [Gs, ws]), (0, us.useLayoutEffect)((() => {
+          const ws = ss.current;
+          ws && 0 !== ws.offsetWidth && ("measureIcons" === cs ? (Ks.current = ws.offsetHeight, Es("measureNames")) : "measureNames" === cs && Es(ws.offsetHeight > Ks.current || ws.scrollWidth > ws.clientWidth + 1 ? "icons" : "names"))
+        }), [cs, Gs, ss]), "names" === cs || "measureNames" === cs
+      }(Ws, [...Vs, Ms && "manageLobby", Ss.editable && "editQuickBuy", ts && "editing"].join()), ps = null === (Gs = Rs.find((ss => ss.categoryKey === Ks))) || void 0 === Gs ? void 0 : Gs.tab, vs = null === ps, Ys = cs[Ks].items, as = (0, WK.k)(Ys), fs = ss => Zs(ss, (0, hE.e)(ss, null)), Ns = ss => ss.currency ? null === xs || void 0 === xs ? void 0 : xs[ss.currency] : void 0, Xs = (0, us.useRef)({
+        props: ss,
+        items: Ys,
+        selectedTab: ps
       });
-      EN.current = {
-        props: NN,
-        items: lN,
-        selectedTab: UN
-      }, (0, tN.useEffect)((() => {
-        var NN;
-        null === (NN = ZN.current) || void 0 === NN || NN.scrollTo({
+      Xs.current = {
+        props: ss,
+        items: Ys,
+        selectedTab: ps
+      }, (0, us.useEffect)((() => {
+        var ss;
+        null === (ss = Fs.current) || void 0 === ss || ss.scrollTo({
           top: 0
-        }), cN(null)
-      }), [KN]), (0, vH.d)((NN => !XN && LF.includes(NN.code) && !NN.ctrlKey && !NN.altKey && !NN.metaKey && !(0, DH.isTypingInInput)()), (NN => {
-        var nN, eN;
-        (NN.stopPropagation(), NN.repeat) || (null === (nN = ZN.current) || void 0 === nN || null === (eN = nN.querySelector(`.BedwarsTile[data-key-code="${NN.code}"]`)) || void 0 === eN || eN.click())
+        }), es(null)
+      }), [Ks]), (0, RK.c)((ss => !Cs && xj.includes(ss.code) && !ss.ctrlKey && !ss.altKey && !ss.metaKey && !(0, SK.isTypingInInput)()), (ss => {
+        var ws, Gs;
+        (ss.stopPropagation(), ss.repeat) || (null === (ws = Fs.current) || void 0 === ws || null === (Gs = ws.querySelector(`.BedwarsTile[data-key-code="${ss.code}"]`)) || void 0 === Gs || Gs.click())
       }));
-      const mN = NN => {
-          yN((nN => [...nN, NN]))
+      const As = ss => {
+          Hs((ws => [...ws, ss]))
         },
-        WN = {
-          attempt: (NN, nN, eN) => {
+        ds = {
+          attempt: (ss, ws, Gs) => {
             const {
-              props: tN,
-              items: ON,
-              selectedTab: VN
-            } = EN.current, uN = ON[NN];
-            if (!uN) return !1;
-            if (eN && tN.awaitingPurchase) return !0;
-            const KN = (0, Mu.c)(uN, null),
-              HN = (0, IH.w)(uN, tN.canAfford(uN, KN));
-            if ("buy" !== HN) return nN.animate([{
+              props: us,
+              items: ns,
+              selectedTab: cs
+            } = Xs.current, Es = ns[ss];
+            if (!Es) return !1;
+            if (Gs && us.awaitingPurchase) return !0;
+            const Ks = (0, hE.e)(Es, null),
+              bs = (0, WK.y)(Es, us.canAfford(Es, Ks));
+            if ("buy" !== bs) return ws.animate([{
               translate: "0"
             }, {
               translate: "-6px"
@@ -7753,930 +7753,930 @@ export const modules = {
               translate: "0"
             }], {
               duration: 420
-            }), "short" === HN && uN.currency && mN({
-              id: bN.current++,
-              currency: uN.currency,
+            }), "short" === bs && Es.currency && As({
+              id: zs.current++,
+              currency: Es.currency,
               amount: null
             }), !1;
-            tN.buy(NN, uN), nN.animate([{
+            us.buy(ss, Es), ws.animate([{
               filter: "brightness(1.7)"
             }, {
               filter: "brightness(1)"
             }], {
               duration: 450
-            }), uN.currency && KN > 0 && mN({
-              id: bN.current++,
-              currency: uN.currency,
-              amount: KN
+            }), Es.currency && Ks > 0 && As({
+              id: zs.current++,
+              currency: Es.currency,
+              amount: Ks
             });
-            const FN = nN.querySelector(".BedwarsTileArtBox");
-            if (FN && VN && !dF.includes(VN)) {
-              const NN = FN.getBoundingClientRect(),
-                nN = {
-                  id: bN.current++,
-                  item: uN,
-                  left: NN.left,
-                  top: NN.top,
-                  size: NN.width,
-                  drop: window.innerHeight - NN.top
+            const os = ws.querySelector(".BedwarsTileArtBox");
+            if (os && cs && !Pj.includes(cs)) {
+              const ss = os.getBoundingClientRect(),
+                ws = {
+                  id: zs.current++,
+                  item: Es,
+                  left: ss.left,
+                  top: ss.top,
+                  size: ss.width,
+                  drop: window.innerHeight - ss.top
                 };
-              MN((NN => [...NN, nN]))
+              hs((ss => [...ss, ws]))
             }
             return !0
           },
-          showTip: (NN, nN) => {
-            if (null === NN || null === nN) return void cN(null);
-            const eN = nN.getBoundingClientRect();
-            cN({
-              itemKey: NN,
-              left: eN.left + eN.width / 2,
-              top: eN.top,
-              bottom: eN.bottom
+          showTip: (ss, ws) => {
+            if (null === ss || null === ws) return void es(null);
+            const Gs = ws.getBoundingClientRect();
+            es({
+              itemKey: ss,
+              left: Gs.left + Gs.width / 2,
+              top: Gs.top,
+              bottom: Gs.bottom
             })
           }
         },
-        zN = (NN, nN, eN) => {
-          var tN;
-          const ON = lN[nN];
-          return (0, dN.jsx)(PH, {
-            itemKey: nN,
-            keyCode: null !== (tN = LF[eN]) && void 0 !== tN ? tN : null,
-            touch: XN,
-            item: ON,
-            state: (0, IH.w)(ON, aN(ON)),
-            currency: PN(ON),
-            waiting: BN,
-            actions: WN
-          }, NN)
+        is = (ss, ws, Gs) => {
+          var us;
+          const ns = Ys[ws];
+          return (0, Ps.jsx)(NK, {
+            itemKey: ws,
+            keyCode: null !== (us = xj[Gs]) && void 0 !== us ? us : null,
+            touch: Cs,
+            item: ns,
+            state: (0, WK.y)(ns, fs(ns)),
+            currency: Ns(ns),
+            waiting: qs,
+            actions: ds
+          }, ss)
         },
-        qN = DN.editable,
-        AN = qN && {
-          editing: null !== pN,
-          disabled: DN.saving,
+        sw = Ss.editable,
+        ww = sw && {
+          editing: null !== ts,
+          disabled: Ss.saving,
           toggle: () => {
-            null === pN ? DN.start() : DN.finish(), FN(qN.categoryKey)
+            null === ts ? Ss.start() : Ss.finish(), os(sw.categoryKey)
           }
         },
-        Nn = GN ? lN[GN.itemKey] : void 0;
-      ! function(NN, nN) {
-        const eN = (0, tN.useRef)(NN);
-        eN.current = NN, (0, tN.useEffect)((() => {
-          const NN = () => {
-            fF = eN.current, nN(null)
+        Gw = Os ? Ys[Os.itemKey] : void 0;
+      ! function(ss, ws) {
+        const Gs = (0, us.useRef)(ss);
+        Gs.current = ss, (0, us.useEffect)((() => {
+          const ss = () => {
+            Zj = Gs.current, ws(null)
           };
-          return window.addEventListener("pointerdown", NN, {
+          return window.addEventListener("pointerdown", ss, {
             capture: !0
           }), () => {
-            window.removeEventListener("pointerdown", NN, {
+            window.removeEventListener("pointerdown", ss, {
               capture: !0
-            }), fF = !1
+            }), Zj = !1
           }
-        }), [nN])
-      }(void 0 !== Nn, cN);
-      const nn = {
-        "--bwRows": Math.min(JN.maxRows, iN),
-        "--bwCols": JN.columns,
+        }), [ws])
+      }(void 0 !== Gw, es);
+      const uw = {
+        "--bwRows": Math.min(rs.maxRows, Ds),
+        "--bwCols": rs.columns,
         "--bwRepeat": "250ms"
       };
-      return (0, dN.jsxs)("div", {
-        className: uN()("BedwarsShopHost", {
-          BedwarsShopTouch: XN,
-          BedwarsShopScrolls: wN
+      return (0, Ps.jsxs)("div", {
+        className: Es()("BedwarsShopHost", {
+          BedwarsShopTouch: Cs,
+          BedwarsShopScrolls: ys
         }),
-        style: nn,
-        children: [(0, dN.jsxs)("div", {
-          className: uN()("BedwarsShop", {
-            BedwarsShopEditing: pN
+        style: uw,
+        children: [(0, Ps.jsxs)("div", {
+          className: Es()("BedwarsShop", {
+            BedwarsShopEditing: ts
           }),
-          children: [(0, dN.jsx)("div", {
-            ref: gN,
+          children: [(0, Ps.jsx)("div", {
+            ref: gs,
             className: "BedwarsShopClose"
-          }), (0, dN.jsxs)("header", {
-            ref: IN,
+          }), (0, Ps.jsxs)("header", {
+            ref: Ws,
             className: "BedwarsShopHead",
-            children: [(0, dN.jsx)(NF, {
-              tabs: vN,
-              labels: SN,
-              named: kN,
-              selectedCategoryKey: KN,
-              selectCategory: FN,
-              quickBuyDot: YN,
-              disabled: NN => {
+            children: [(0, Ps.jsx)(Gj, {
+              tabs: Rs,
+              labels: Vs,
+              named: Ls,
+              selectedCategoryKey: Ks,
+              selectCategory: os,
+              quickBuyDot: ms,
+              disabled: ss => {
                 let {
-                  categoryKey: nN,
-                  tab: eN
-                } = NN;
-                return null !== pN && ! function(NN, nN) {
-                  return "quickBuy" === NN || Object.values(nN).some((NN => {
-                    var nN;
-                    return void 0 !== (null === (nN = NN.bedwars) || void 0 === nN ? void 0 : nN.pin)
+                  categoryKey: ws,
+                  tab: Gs
+                } = ss;
+                return null !== ts && ! function(ss, ws) {
+                  return "quickBuy" === ss || Object.values(ws).some((ss => {
+                    var ws;
+                    return void 0 !== (null === (ws = ss.bedwars) || void 0 === ws ? void 0 : ws.pin)
                   }))
-                }(eN, VN[nN].items)
+                }(Gs, cs[ws].items)
               },
-              editKey: AN,
-              manageLobby: hN
-            }), pN && qN && AN && (0, dN.jsx)(QH, {
-              count: pN.length,
-              max: qN.maxPins,
-              canReset: !kH(pN, qN.defaults),
+              editKey: ww,
+              manageLobby: Ms
+            }), ts && sw && ww && (0, Ps.jsx)(vK, {
+              count: ts.length,
+              max: sw.maxPins,
+              canReset: !LK(ts, sw.defaults),
               onReset: () => {
-                DN.setDraft([...qN.defaults])
+                Ss.setDraft([...sw.defaults])
               },
-              onDone: AN.toggle
-            }), !pN && (0, dN.jsx)(uF, {
-              currencyAmounts: LN,
-              fx: oN,
-              onFxEnd: NN => {
-                yN((nN => nN.filter((nN => nN.id !== NN))))
+              onDone: ww.toggle
+            }), !ts && (0, Ps.jsx)(Kj, {
+              currencyAmounts: xs,
+              fx: Bs,
+              onFxEnd: ss => {
+                Hs((ws => ws.filter((ws => ws.id !== ss))))
               }
             })]
-          }), (0, dN.jsxs)("div", {
+          }), (0, Ps.jsxs)("div", {
             className: "BedwarsShopMain",
-            children: [(0, dN.jsx)("div", {
-              ref: ZN,
+            children: [(0, Ps.jsx)("div", {
+              ref: Fs,
               className: "BedwarsShopWell",
               "data-pad-initial-area": !0,
               onScroll: () => {
-                cN(null)
+                es(null)
               },
-              children: (0, dN.jsxs)("div", {
+              children: (0, Ps.jsxs)("div", {
                 className: "BedwarsShopWellInner",
-                children: [QN && (0, dN.jsx)("div", {
+                children: [vs && (0, Ps.jsx)("div", {
                   className: "BedwarsShopRows",
-                  children: TN()
-                }), xN.length > 0 && (0, dN.jsx)("div", {
+                  children: Qs()
+                }), as.length > 0 && (0, Ps.jsx)("div", {
                   className: "BedwarsShopBoard",
                   style: {
-                    "--bwStats": xN.length
+                    "--bwStats": as.length
                   },
-                  children: xN.map(((NN, nN) => {
+                  children: as.map(((ss, ws) => {
                     let {
-                      stat: eN,
-                      itemKey: tN
-                    } = NN;
-                    return zN(eN, tN, nN)
+                      stat: Gs,
+                      itemKey: us
+                    } = ss;
+                    return is(Gs, us, ws)
                   }))
-                }), pN && qN && !QN && (0, dN.jsx)(WH, {
-                  shopInfo: VN,
-                  categoryKey: KN,
-                  editable: qN,
-                  draft: pN,
-                  setDraft: DN.setDraft,
-                  touch: XN,
-                  tileStateOf: NN => (0, IH.w)(NN, aN(NN)),
-                  currencyOf: PN,
-                  keyCodes: LF
-                }, KN), !pN && !QN && (0, dN.jsx)("div", {
+                }), ts && sw && !vs && (0, Ps.jsx)(dK, {
+                  shopInfo: cs,
+                  categoryKey: Ks,
+                  editable: sw,
+                  draft: ts,
+                  setDraft: Ss.setDraft,
+                  touch: Cs,
+                  tileStateOf: ss => (0, WK.y)(ss, fs(ss)),
+                  currencyOf: Ns,
+                  keyCodes: xj
+                }, Ks), !ts && !vs && (0, Ps.jsx)("div", {
                   className: "BedwarsShopGrid",
-                  children: (0, IH.u)(lN).map(((NN, nN) => zN(NN, NN, xN.length + nN)))
+                  children: (0, WK.u)(Ys).map(((ss, ws) => is(ss, ss, as.length + ws)))
                 })]
               })
-            }), (0, dN.jsx)(eF, {
-              scrollerRef: ZN
+            }), (0, Ps.jsx)(nj, {
+              scrollerRef: Fs
             })]
-          }), jN]
-        }), GN && Nn && (0, dN.jsxs)("div", {
-          className: uN()("BedwarsShopTip", {
-            BedwarsShopTipBelow: GN.top < 120
+          }), ks]
+        }), Os && Gw && (0, Ps.jsxs)("div", {
+          className: Es()("BedwarsShopTip", {
+            BedwarsShopTipBelow: Os.top < 120
           }),
           style: {
-            "--bwTipX": `${GN.left}px`,
-            top: GN.top < 120 ? GN.bottom : GN.top
+            "--bwTipX": `${Os.left}px`,
+            top: Os.top < 120 ? Os.bottom : Os.top
           },
-          children: [(0, dN.jsx)("b", {
-            children: (0, dN.jsx)(Uu.b, {
-              text: null !== (ON = Nn.customTitle) && void 0 !== ON ? ON : GN.itemKey
+          children: [(0, Ps.jsx)("b", {
+            children: (0, Ps.jsx)(pE.b, {
+              text: null !== (ns = Gw.customTitle) && void 0 !== ns ? ns : Os.itemKey
             })
-          }), (0, dN.jsx)(Uu.b, {
-            text: Nn.description
+          }), (0, Ps.jsx)(pE.b, {
+            text: Gw.description
           })]
-        }), CN.map((NN => (0, dN.jsx)("span", {
+        }), Ts.map((ss => (0, Ps.jsx)("span", {
           className: "BedwarsShopFlyer",
           style: {
-            left: NN.left,
-            top: NN.top,
-            width: NN.size,
-            height: NN.size,
-            "--bwDrop": `${NN.drop}px`
+            left: ss.left,
+            top: ss.top,
+            width: ss.size,
+            height: ss.size,
+            "--bwDrop": `${ss.drop}px`
           },
           onAnimationEnd: () => {
-            MN((nN => nN.filter((nN => nN.id !== NN.id))))
+            hs((ws => ws.filter((ws => ws.id !== ss.id))))
           },
-          children: NN.item.image && (0, dN.jsx)(Su, {
-            item: NN.item
+          children: ss.item.image && (0, Ps.jsx)(VE, {
+            item: ss.item
           })
-        }, NN.id)))]
+        }, ss.id)))]
       })
     }
 
-    function jF(NN) {
+    function kj(ss) {
       let {
-        currency: nN,
-        info: eN,
-        smaller: ON,
-        show: VN
-      } = NN;
-      const KN = (0, tN.useRef)(null);
-      (0, OF.d)(nN, KN, VN);
-      const HN = (0, OF.g)(nN, eN.amount);
-      return (0, dN.jsxs)("div", {
-        className: uN()("ShopCurrencyDiv", {
-          SmallText: ON
+        currency: ws,
+        info: Gs,
+        smaller: ns,
+        show: cs
+      } = ss;
+      const Ks = (0, us.useRef)(null);
+      (0, Ej.h)(ws, Ks, cs);
+      const bs = (0, Ej.k)(ws, Gs.amount);
+      return (0, Ps.jsxs)("div", {
+        className: Es()("ShopCurrencyDiv", {
+          SmallText: ns
         }),
-        children: [(0, dN.jsxs)("div", {
+        children: [(0, Ps.jsxs)("div", {
           className: "ShopCurrencyDetails",
-          children: [(0, dN.jsx)("div", {
-            ref: KN,
+          children: [(0, Ps.jsx)("div", {
+            ref: Ks,
             className: "ShopCurrencyAmtIcon",
             style: {
-              color: eN.iconColour
+              color: Gs.iconColour
             },
-            children: (0, dN.jsx)(JH, {
-              iconName: eN.icon
+            children: (0, Ps.jsx)(rK, {
+              iconName: Gs.icon
             })
-          }), "\xa0", (0, tF.d)(HN, 6)]
-        }), void 0 !== eN.subtext && eN.subtext.length > 0 && (0, dN.jsx)("div", {
+          }), "\xa0", (0, cj.b)(bs, 6)]
+        }), void 0 !== Gs.subtext && Gs.subtext.length > 0 && (0, Ps.jsx)("div", {
           className: "ShopCurrencySubtext",
-          children: (0, dN.jsx)(Uu.b, {
-            text: eN.subtext
+          children: (0, Ps.jsx)(pE.b, {
+            text: Gs.subtext
           })
         })]
       })
     }
-    class TF {
-      constructor(NN) {
-        this.info = NN
+    class Qj {
+      constructor(ss) {
+        this.info = ss
       }
-      static fromShopInfo(NN) {
-        const nN = {};
-        for (const eN in NN) {
-          const tN = !0 === NN[eN].redDot && !0 !== NN[eN].forceRemoveRedDot;
-          nN[eN] = {
-            redDot: tN,
+      static fromShopInfo(ss) {
+        const ws = {};
+        for (const Gs in ss) {
+          const us = !0 === ss[Gs].redDot && !0 !== ss[Gs].forceRemoveRedDot;
+          ws[Gs] = {
+            redDot: us,
             items: {}
           };
-          for (const ON in NN[eN].items) {
-            const tN = NN[eN].items[ON],
-              VN = !0 === tN.redDot && !0 !== tN.forceRemoveRedDot;
-            nN[eN].items[ON] = {
-              redDot: VN
+          for (const ns in ss[Gs].items) {
+            const us = ss[Gs].items[ns],
+              cs = !0 === us.redDot && !0 !== us.forceRemoveRedDot;
+            ws[Gs].items[ns] = {
+              redDot: cs
             }
           }
         }
-        return new TF(nN)
+        return new Qj(ws)
       }
       anyCategoryHasRedDots() {
-        for (const NN in this.info)
-          if (this.categoryHasRedDot(NN)) return !0;
+        for (const ss in this.info)
+          if (this.categoryHasRedDot(ss)) return !0;
         return !1
       }
-      doesCategoryExist(NN) {
-        return !(0, Nt.G)(this.info[NN])
+      doesCategoryExist(ss) {
+        return !(0, su.H)(this.info[ss])
       }
-      categoryHasRedDot(NN) {
-        return !0 === this.info[NN].redDot
+      categoryHasRedDot(ss) {
+        return !0 === this.info[ss].redDot
       }
-      updateCategoryRedDot(NN, nN) {
-        this.info[NN].redDot = nN
+      updateCategoryRedDot(ss, ws) {
+        this.info[ss].redDot = ws
       }
-      doesItemExist(NN, nN) {
-        return this.doesCategoryExist(NN) && !(0, Nt.G)(this.info[NN].items[nN])
+      doesItemExist(ss, ws) {
+        return this.doesCategoryExist(ss) && !(0, su.H)(this.info[ss].items[ws])
       }
-      itemHasRedDot(NN, nN) {
-        return !0 === this.info[NN].items[nN].redDot
+      itemHasRedDot(ss, ws) {
+        return !0 === this.info[ss].items[ws].redDot
       }
-      updateItemRedDot(NN, nN, eN) {
-        this.info[NN].items[nN].redDot = eN
+      updateItemRedDot(ss, ws, Gs) {
+        this.info[ss].items[ws].redDot = Gs
       }
       shallowCopy() {
-        return new TF(this.info)
+        return new Qj(this.info)
       }
     }
 
-    function hF(NN, nN) {
-      return `${NN}\x1f${nN}`
+    function Mj(ss, ws) {
+      return `${ss}\x1f${ws}`
     }
 
-    function RF(NN, nN, eN) {
-      const tN = TF.fromShopInfo(NN);
-      for (const KN in NN) {
-        var ON;
-        if (eN.doesCategoryExist(KN)) {
-          (null === (ON = nN[KN]) || void 0 === ON ? void 0 : ON.redDot) === NN[KN].redDot && tN.updateCategoryRedDot(KN, eN.categoryHasRedDot(KN));
-          for (const ON in NN[KN].items) {
-            var VN, uN;
-            eN.doesItemExist(KN, ON) && ((null === (VN = nN[KN]) || void 0 === VN || null === (uN = VN.items[ON]) || void 0 === uN ? void 0 : uN.redDot) === NN[KN].items[ON].redDot && tN.updateItemRedDot(KN, ON, eN.itemHasRedDot(KN, ON)))
+    function lj(ss, ws, Gs) {
+      const us = Qj.fromShopInfo(ss);
+      for (const Ks in ss) {
+        var ns;
+        if (Gs.doesCategoryExist(Ks)) {
+          (null === (ns = ws[Ks]) || void 0 === ns ? void 0 : ns.redDot) === ss[Ks].redDot && us.updateCategoryRedDot(Ks, Gs.categoryHasRedDot(Ks));
+          for (const ns in ss[Ks].items) {
+            var cs, Es;
+            Gs.doesItemExist(Ks, ns) && ((null === (cs = ws[Ks]) || void 0 === cs || null === (Es = cs.items[ns]) || void 0 === Es ? void 0 : Es.redDot) === ss[Ks].items[ns].redDot && us.updateItemRedDot(Ks, ns, Gs.itemHasRedDot(Ks, ns)))
           }
         }
       }
-      return tN
+      return us
     }
 
-    function XF(NN, nN, eN, tN, ON) {
-      if (null !== nN && !tN) return nN;
-      if (null === eN || !NN[eN] || ON && !tN) {
-        const nN = (0, IH.k)(NN);
-        return nN.length > 0 ? nN[0] : null
+    function Cj(ss, ws, Gs, us, ns) {
+      if (null !== ws && !us) return ws;
+      if (null === Gs || !ss[Gs] || ns && !us) {
+        const ws = (0, WK.l)(ss);
+        return ws.length > 0 ? ws[0] : null
       }
-      return eN
+      return Gs
     }
 
-    function YF(NN, nN, eN) {
-      if ((0, Nt.G)(NN) || 0 === Object.keys(NN).length) return {
+    function mj(ss, ws, Gs) {
+      if ((0, su.H)(ss) || 0 === Object.keys(ss).length) return {
         shopInfo: {},
-        redDotInfo: TF.fromShopInfo({}),
+        redDotInfo: Qj.fromShopInfo({}),
         selectedCategoryKey: null
       };
       const {
-        shopInfo: tN,
-        autoSelectCategory: ON
-      } = function(NN) {
-        const nN = CN.siteUsedData[CN.siteUsed].adConfig.showRewardedAds,
-          eN = {};
-        let tN = null;
-        for (const ON in NN) {
-          const VN = NN[ON],
-            uN = {};
-          let KN = !1;
-          for (const NN in VN.items) {
-            const eN = VN.items[NN];
-            (0, Mu.i)(eN, nN) && (uN[NN] = eN, KN = !0)
+        shopInfo: us,
+        autoSelectCategory: ns
+      } = function(ss) {
+        const ws = Ts.siteUsedData[Ts.siteUsed].adConfig.showRewardedAds,
+          Gs = {};
+        let us = null;
+        for (const ns in ss) {
+          const cs = ss[ns],
+            Es = {};
+          let Ks = !1;
+          for (const ss in cs.items) {
+            const Gs = cs.items[ss];
+            (0, hE.o)(Gs, ws) && (Es[ss] = Gs, Ks = !0)
           }
-          KN && (eN[ON] = {
-            ...VN,
-            items: uN
-          }, !0 === VN.autoSelectCategory && (tN = ON))
+          Ks && (Gs[ns] = {
+            ...cs,
+            items: Es
+          }, !0 === cs.autoSelectCategory && (us = ns))
         }
         return {
-          shopInfo: eN,
-          autoSelectCategory: tN
+          shopInfo: Gs,
+          autoSelectCategory: us
         }
-      }(NN);
+      }(ss);
       return {
-        shopInfo: tN,
-        redDotInfo: RF(tN, nN.shopInfo, nN.redDotInfo),
-        selectedCategoryKey: XF(tN, ON, nN.selectedCategoryKey, eN, (0, IH.l)(tN) && !(0, IH.l)(nN.shopInfo))
+        shopInfo: us,
+        redDotInfo: lj(us, ws.shopInfo, ws.redDotInfo),
+        selectedCategoryKey: Cj(us, ns, ws.selectedCategoryKey, Gs, (0, WK.p)(us) && !(0, WK.p)(ws.shopInfo))
       }
     }
 
-    function gF(NN, nN, eN, tN, ON) {
-      const VN = {},
-        uN = (NN, nN, uN, KN) => {
-          var HN, FN;
-          const fN = hF(NN, nN),
-            rN = null !== (HN = eN[fN]) && void 0 !== HN ? HN : eN[nN];
-          if (null !== (FN = KN.userInput) && void 0 !== FN && FN.type) switch (KN.userInput.type) {
+    function gj(ss, ws, Gs, us, ns) {
+      const cs = {},
+        Es = (ss, ws, Es, Ks) => {
+          var bs, os;
+          const Zs = Mj(ss, ws),
+            Us = null !== (bs = Gs[Zs]) && void 0 !== bs ? bs : Gs[ws];
+          if (null !== (os = Ks.userInput) && void 0 !== os && os.type) switch (Ks.userInput.type) {
             case "dropdown": {
-              var dN;
-              const NN = !rN || !KN.userInput.dropdownOptions.some((NN => (0, Mu.e)(NN) === rN)),
-                nN = KN.userInput.shouldResetSelectionOnOptionsChange && ("dropdown" !== (null === uN || void 0 === uN || null === (dN = uN.userInput) || void 0 === dN ? void 0 : dN.type) || JSON.stringify(uN.userInput.dropdownOptions) !== JSON.stringify(KN.userInput.dropdownOptions)),
-                eN = KN.userInput,
-                tN = !(0, Nt.G)(eN.initialValue) && eN.dropdownOptions.some((NN => (0, Mu.e)(NN) === eN.initialValue));
-              var LN;
-              if (NN || nN)
-                if (tN) VN[fN] = null !== (LN = KN.userInput.initialValue) && void 0 !== LN ? LN : null;
-                else KN.userInput.dropdownOptions.length > 0 ? VN[fN] = (0, Mu.e)(KN.userInput.dropdownOptions[0]) : VN[fN] = null;
-              else VN[fN] = rN;
+              var Ps;
+              const ss = !Us || !Ks.userInput.dropdownOptions.some((ss => (0, hE.h)(ss) === Us)),
+                ws = Ks.userInput.shouldResetSelectionOnOptionsChange && ("dropdown" !== (null === Es || void 0 === Es || null === (Ps = Es.userInput) || void 0 === Ps ? void 0 : Ps.type) || JSON.stringify(Es.userInput.dropdownOptions) !== JSON.stringify(Ks.userInput.dropdownOptions)),
+                Gs = Ks.userInput,
+                us = !(0, su.H)(Gs.initialValue) && Gs.dropdownOptions.some((ss => (0, hE.h)(ss) === Gs.initialValue));
+              var xs;
+              if (ss || ws)
+                if (us) cs[Zs] = null !== (xs = Ks.userInput.initialValue) && void 0 !== xs ? xs : null;
+                else Ks.userInput.dropdownOptions.length > 0 ? cs[Zs] = (0, hE.h)(Ks.userInput.dropdownOptions[0]) : cs[Zs] = null;
+              else cs[Zs] = Us;
               return
             }
             case "text":
             case "number":
-              var BN, jN, TN;
-              if ((null === uN || void 0 === uN ? void 0 : uN.userInput) !== KN.userInput) VN[fN] = null !== (BN = null !== (jN = KN.userInput.initialValue) && void 0 !== jN ? jN : rN) && void 0 !== BN ? BN : "";
-              else VN[fN] = null !== (TN = null !== rN && void 0 !== rN ? rN : KN.userInput.initialValue) && void 0 !== TN ? TN : "";
+              var qs, ks, Qs;
+              if ((null === Es || void 0 === Es ? void 0 : Es.userInput) !== Ks.userInput) cs[Zs] = null !== (qs = null !== (ks = Ks.userInput.initialValue) && void 0 !== ks ? ks : Us) && void 0 !== qs ? qs : "";
+              else cs[Zs] = null !== (Qs = null !== Us && void 0 !== Us ? Us : Ks.userInput.initialValue) && void 0 !== Qs ? Qs : "";
               return;
             case "color":
-              var hN, RN, XN;
-              if ((null === uN || void 0 === uN ? void 0 : uN.userInput) !== KN.userInput) VN[fN] = null !== (hN = null !== (RN = KN.userInput.initialValue) && void 0 !== RN ? RN : rN) && void 0 !== hN ? hN : "#000000";
-              else VN[fN] = null !== (XN = null !== rN && void 0 !== rN ? rN : KN.userInput.initialValue) && void 0 !== XN ? XN : "#000000";
+              var Ms, ls, Cs;
+              if ((null === Es || void 0 === Es ? void 0 : Es.userInput) !== Ks.userInput) cs[Zs] = null !== (Ms = null !== (ls = Ks.userInput.initialValue) && void 0 !== ls ? ls : Us) && void 0 !== Ms ? Ms : "#000000";
+              else cs[Zs] = null !== (Cs = null !== Us && void 0 !== Us ? Us : Ks.userInput.initialValue) && void 0 !== Cs ? Cs : "#000000";
               return;
             case "player": {
-              const NN = (0, Mu.f)(tN, ON, KN.userInput);
-              return void(rN && NN.includes(rN) ? VN[fN] = rN : VN[fN] = NN.length > 0 ? NN[0] : null)
+              const ss = (0, hE.l)(us, ns, Ks.userInput);
+              return void(Us && ss.includes(Us) ? cs[Zs] = Us : cs[Zs] = ss.length > 0 ? ss[0] : null)
             }
           }
         };
-      for (const HN in NN)
-        for (const eN in NN[HN].items) {
-          var KN;
-          const tN = NN[HN].items[eN];
-          uN(HN, eN, null === (KN = nN[HN]) || void 0 === KN ? void 0 : KN.items[eN], tN)
+      for (const bs in ss)
+        for (const Gs in ss[bs].items) {
+          var Ks;
+          const us = ss[bs].items[Gs];
+          Es(bs, Gs, null === (Ks = ws[bs]) || void 0 === Ks ? void 0 : Ks.items[Gs], us)
         }
-      return VN
+      return cs
     }
-    const JF = (0, tN.memo)((function(NN) {
+    const rj = (0, us.memo)((function(ss) {
       let {
-        show: nN
-      } = NN;
-      const eN = (0, Xe.g)("players", bF),
-        ON = (0, Xe.g)("players", GF),
-        VN = (0, Pu.d)(),
-        [KN, HN] = (0, tN.useState)({
+        show: ws
+      } = ss;
+      const Gs = (0, MG.e)("players", zj),
+        ns = (0, MG.e)("players", Oj),
+        cs = (0, NE.b)(),
+        [Ks, bs] = (0, us.useState)({
           shopInfo: {},
           userInputsPerItem: {},
-          redDotInfo: TF.fromShopInfo({}),
+          redDotInfo: Qj.fromShopInfo({}),
           currencyAmounts: {},
           selectedCategoryKey: null,
           onBoughtInfo: null,
           awaitingPurchase: !1
         }),
-        rN = (0, tN.useRef)(""),
-        LN = (0, tN.useRef)(null),
-        jN = (0, tN.useRef)(0),
-        TN = (0, tN.useRef)(void 0),
-        hN = (0, tN.useRef)(null),
-        RN = (0, tN.useRef)(KN),
-        YN = (0, tN.useRef)(null),
-        gN = (0, tN.useRef)(!1),
-        iN = KN.redDotInfo.anyCategoryHasRedDots(),
-        [wN, ZN] = (0, tN.useState)(null),
-        bN = (0, tN.useRef)(!1);
-      let GN = !1,
-        cN = 0,
-        oN = 0;
-      if (KN.currencyAmounts) {
-        for (const NN in KN.currencyAmounts) {
-          var yN;
-          const nN = KN.currencyAmounts[NN];
-          nN.hidden || (cN++, (null === (yN = nN.subtext) || void 0 === yN ? void 0 : yN.length) > 0 && oN++)
+        Us = (0, us.useRef)(""),
+        xs = (0, us.useRef)(null),
+        ks = (0, us.useRef)(0),
+        Qs = (0, us.useRef)(void 0),
+        Ms = (0, us.useRef)(null),
+        ls = (0, us.useRef)(Ks),
+        ms = (0, us.useRef)(null),
+        gs = (0, us.useRef)(!1),
+        Ds = Ks.redDotInfo.anyCategoryHasRedDots(),
+        [ys, Fs] = (0, us.useState)(null),
+        zs = (0, us.useRef)(!1);
+      let Os = !1,
+        es = 0,
+        Bs = 0;
+      if (Ks.currencyAmounts) {
+        for (const ss in Ks.currencyAmounts) {
+          var Hs;
+          const ws = Ks.currencyAmounts[ss];
+          ws.hidden || (es++, (null === (Hs = ws.subtext) || void 0 === Hs ? void 0 : Hs.length) > 0 && Bs++)
         }
-        GN = cN + oN > 4
-      }(0, tN.useEffect)((() => {
-        nt.k.dr("showShopIconRedDot", iN, !0)
-      }), [iN]), (0, tN.useEffect)((() => {
-        JN.gameBridge.send("setShopOpen", nN), nN || (clearTimeout(TN.current), HN((NN => NN.awaitingPurchase ? {
-          ...NN,
+        Os = es + Bs > 4
+      }(0, us.useEffect)((() => {
+        wu.j.bo("showShopIconRedDot", Ds, !0)
+      }), [Ds]), (0, us.useEffect)((() => {
+        rs.gameBridge.send("setShopOpen", ws), ws || (clearTimeout(Qs.current), bs((ss => ss.awaitingPurchase ? {
+          ...ss,
           awaitingPurchase: !1
-        } : NN)))
-      }), [nN]), (0, tN.useEffect)((() => () => {
-        JN.gameBridge.send("setShopOpen", !1), clearTimeout(TN.current)
-      }), []), (0, tN.useEffect)((() => {
-        var NN;
-        RN.current = KN, (0, UH.b)((null !== (NN = YN.current) && void 0 !== NN ? NN : KN).shopInfo, KN.currencyAmounts)
-      }), [KN]), (0, tN.useEffect)((() => {
-        if (null === wN) return;
-        return (0, xu.b)("pointerdown", (NN => {
-          const nN = NN.target;
-          null !== nN && void 0 !== nN && nN.closest(".ShopItem") || ZN(null)
+        } : ss)))
+      }), [ws]), (0, us.useEffect)((() => () => {
+        rs.gameBridge.send("setShopOpen", !1), clearTimeout(Qs.current)
+      }), []), (0, us.useEffect)((() => {
+        var ss;
+        ls.current = Ks, (0, pK.c)((null !== (ss = ms.current) && void 0 !== ss ? ss : Ks).shopInfo, Ks.currencyAmounts)
+      }), [Ks]), (0, us.useEffect)((() => {
+        if (null === ys) return;
+        return (0, aE.d)("pointerdown", (ss => {
+          const ws = ss.target;
+          null !== ws && void 0 !== ws && ws.closest(".ShopItem") || Fs(null)
         }))
-      }), [wN]);
-      const CN = NN => {
-          HN((nN => ({
-            ...nN,
-            ...NN
+      }), [ys]);
+      const Ts = ss => {
+          bs((ws => ({
+            ...ws,
+            ...ss
           })))
         },
-        MN = NN => {
-          var nN;
-          clearTimeout(null === (nN = KN.onBoughtInfo) || void 0 === nN ? void 0 : nN.timeout);
-          const eN = setTimeout((() => {
-            CN({
+        hs = ss => {
+          var ws;
+          clearTimeout(null === (ws = Ks.onBoughtInfo) || void 0 === ws ? void 0 : ws.timeout);
+          const Gs = setTimeout((() => {
+            Ts({
               onBoughtInfo: null
             })
-          }), mu.e);
-          rN.current = NN, CN({
+          }), AE.e);
+          Us.current = ss, Ts({
             onBoughtInfo: {
-              text: NN,
-              timeout: eN,
-              categoryKey: LN.current
+              text: ss,
+              timeout: Gs,
+              categoryKey: xs.current
             }
           })
         },
-        DN = NN => {
-          const nN = YF(NN, KN, !0);
-          return (0 === Object.keys(nN.shopInfo).length || gN.current && !(0, IH.l)(nN.shopInfo)) && sN.d.set({
+        Ss = ss => {
+          const ws = mj(ss, Ks, !0);
+          return (0 === Object.keys(ws.shopInfo).length || gs.current && !(0, WK.p)(ws.shopInfo)) && Is.e.set({
             openEverythingMenuName: null
           }), {
-            ...nN,
-            userInputsPerItem: gF(nN.shopInfo, KN.shopInfo, KN.userInputsPerItem, eN, ON)
+            ...ws,
+            userInputsPerItem: gj(ws.shopInfo, Ks.shopInfo, Ks.userInputsPerItem, Gs, ns)
           }
         },
-        pN = () => {
-          var NN;
-          return null !== (NN = YN.current) && void 0 !== NN ? NN : KN
+        ts = () => {
+          var ss;
+          return null !== (ss = ms.current) && void 0 !== ss ? ss : Ks
         },
-        vN = NN => {
-          const nN = pN(),
-            eN = YF(NN, nN, !1);
-          YN.current = eN, (0, UH.b)(eN.shopInfo, RN.current.currencyAmounts);
-          const tN = eN.redDotInfo.anyCategoryHasRedDots();
-          tN !== nN.redDotInfo.anyCategoryHasRedDots() && nt.k.dr("showShopIconRedDot", tN, !0)
+        Rs = ss => {
+          const ws = ts(),
+            Gs = mj(ss, ws, !1);
+          ms.current = Gs, (0, pK.c)(Gs.shopInfo, ls.current.currencyAmounts);
+          const us = Gs.redDotInfo.anyCategoryHasRedDots();
+          us !== ws.redDotInfo.anyCategoryHasRedDots() && wu.j.bo("showShopIconRedDot", us, !0)
         },
-        IN = () => {
-          const NN = YN.current;
-          null !== NN && (YN.current = null, HN((nN => {
-            const tN = gF(NN.shopInfo, nN.shopInfo, nN.userInputsPerItem, eN, ON);
+        Ws = () => {
+          const ss = ms.current;
+          null !== ss && (ms.current = null, bs((ws => {
+            const us = gj(ss.shopInfo, ws.shopInfo, ws.userInputsPerItem, Gs, ns);
             return {
-              ...nN,
-              ...NN,
-              userInputsPerItem: tN
+              ...ws,
+              ...ss,
+              userInputsPerItem: us
             }
           })))
         },
-        SN = (NN, nN, eN) => {
-          const tN = KN.selectedCategoryKey,
-            ON = hF(tN, NN),
-            VN = null !== eN && void 0 !== eN ? eN : KN.userInputsPerItem[ON],
-            uN = {
-              categoryKey: tN,
-              itemKey: NN,
-              userInput: VN
+        Vs = (ss, ws, Gs) => {
+          const us = Ks.selectedCategoryKey,
+            ns = Mj(us, ss),
+            cs = null !== Gs && void 0 !== Gs ? Gs : Ks.userInputsPerItem[ns],
+            Es = {
+              categoryKey: us,
+              itemKey: ss,
+              userInput: cs
             };
-          if (LN.current = tN, nN.isRewardedAd) {
-            if (Date.now() - jN.current < 5e3) return;
-            (0, Ne.ab)((() => {
-              var eN, tN, VN;
+          if (xs.current = us, ws.isRewardedAd) {
+            if (Date.now() - ks.current < 5e3) return;
+            (0, sG.W)((() => {
+              var Gs, us, cs;
               console.log("bought rewarded ad");
-              const KN = YN.current,
-                HN = (null !== KN && void 0 !== KN ? KN : RN.current).shopInfo,
-                FN = uN.categoryKey ? null === (eN = HN[uN.categoryKey]) || void 0 === eN ? void 0 : eN.items[NN] : null;
-              if (!FN || !FN.isRewardedAd) return void console.warn("Shop item no longer valid or a rewarded ad, early out");
-              if (!((null === (tN = nN.userInput) || void 0 === tN ? void 0 : tN.type) === (null === FN || void 0 === FN || null === (VN = FN.userInput) || void 0 === VN ? void 0 : VN.type))) return void console.warn("Shop item input type changed, early out");
+              const Ks = ms.current,
+                bs = (null !== Ks && void 0 !== Ks ? Ks : ls.current).shopInfo,
+                os = Es.categoryKey ? null === (Gs = bs[Es.categoryKey]) || void 0 === Gs ? void 0 : Gs.items[ss] : null;
+              if (!os || !os.isRewardedAd) return void console.warn("Shop item no longer valid or a rewarded ad, early out");
+              if (!((null === (us = ws.userInput) || void 0 === us ? void 0 : us.type) === (null === os || void 0 === os || null === (cs = os.userInput) || void 0 === cs ? void 0 : cs.type))) return void console.warn("Shop item input type changed, early out");
               const {
-                shopInfo: fN,
-                userInputsPerItem: rN
-              } = RN.current, dN = QN.current;
-              uN.userInput = (null === KN ? rN : gF(KN.shopInfo, fN, rN, dN.playerIds, dN.localPlayerId))[ON], JN.gameBridge.send("buyShopItem", uN), nN.onBoughtMessage && MN(nN.onBoughtMessage)
-            })), jN.current = Date.now()
+                shopInfo: Zs,
+                userInputsPerItem: Us
+              } = ls.current, Ps = vs.current;
+              Es.userInput = (null === Ks ? Us : gj(Ks.shopInfo, Zs, Us, Ps.playerIds, Ps.localPlayerId))[ns], rs.gameBridge.send("buyShopItem", Es), ws.onBoughtMessage && hs(ws.onBoughtMessage)
+            })), ks.current = Date.now()
           } else {
-            JN.gameBridge.send("buyShopItem", uN), CN({
+            rs.gameBridge.send("buyShopItem", Es), Ts({
               awaitingPurchase: !0
-            }), clearTimeout(TN.current), TN.current = setTimeout((() => {
-              hN.current = null, CN({
+            }), clearTimeout(Qs.current), Qs.current = setTimeout((() => {
+              Ms.current = null, Ts({
                 awaitingPurchase: !1
               })
             }), 1e3);
-            const NN = (0, Mu.c)(nN, VN);
-            if (hN.current = null, !isNaN(NN) && (0, mu.l)(KN.currencyAmounts, nN.currency)) {
-              0 !== NN && (hN.current = {
-                currency: nN.currency,
-                amountBefore: KN.currencyAmounts[nN.currency].amount
+            const ss = (0, hE.e)(ws, cs);
+            if (Ms.current = null, !isNaN(ss) && (0, AE.i)(Ks.currencyAmounts, ws.currency)) {
+              0 !== ss && (Ms.current = {
+                currency: ws.currency,
+                amountBefore: Ks.currencyAmounts[ws.currency].amount
               });
-              const eN = {
-                ...KN.currencyAmounts
+              const Gs = {
+                ...Ks.currencyAmounts
               };
-              eN[nN.currency].amount -= NN, CN({
-                currencyAmounts: eN
+              Gs[ws.currency].amount -= ss, Ts({
+                currencyAmounts: Gs
               })
             }
-            nN.onBoughtMessage && MN(nN.onBoughtMessage)
+            ws.onBoughtMessage && hs(ws.onBoughtMessage)
           }
         },
-        kN = (NN, nN) => {
-          if (null === nN || !NN.shopInfo[nN]) return NN;
-          let eN = NN.redDotInfo;
-          return eN.categoryHasRedDot(nN) && (eN.updateCategoryRedDot(nN, !1), eN = eN.shallowCopy()), {
-            ...NN,
-            selectedCategoryKey: nN,
-            redDotInfo: eN
+        Ls = (ss, ws) => {
+          if (null === ws || !ss.shopInfo[ws]) return ss;
+          let Gs = ss.redDotInfo;
+          return Gs.categoryHasRedDot(ws) && (Gs.updateCategoryRedDot(ws, !1), Gs = Gs.shallowCopy()), {
+            ...ss,
+            selectedCategoryKey: ws,
+            redDotInfo: Gs
           }
         },
-        UN = NN => {
-          IN(), HN((nN => kN(nN, NN)))
+        ps = ss => {
+          Ws(), bs((ws => Ls(ws, ss)))
         };
-      (0, Ge.e)(au.k, (() => {
-        IN(), HN((NN => {
-          const nN = (0, au.o)((0, IH.k)(NN.shopInfo), NN.selectedCategoryKey, (nN => (0, au.j)(NN.shopInfo[nN].items)));
-          return nN === NN.selectedCategoryKey ? NN : kN(NN, nN)
+      (0, FG.i)(fE.i, (() => {
+        Ws(), bs((ss => {
+          const ws = (0, fE.j)((0, WK.l)(ss.shopInfo), ss.selectedCategoryKey, (ws => (0, fE.g)(ss.shopInfo[ws].items)));
+          return ws === ss.selectedCategoryKey ? ss : Ls(ss, ws)
         }))
-      })), (0, Ge.e)("showShopFromServer", (NN => {
+      })), (0, FG.i)("showShopFromServer", (ss => {
         let {
-          toggle: eN,
-          Ue: tN
-        } = NN;
-        const ON = 0 !== Object.keys(pN().shopInfo).length;
-        tN && UN(tN), !ON || eN && nN ? sN.d.set({
+          toggle: Gs,
+          pG: us
+        } = ss;
+        const ns = 0 !== Object.keys(ts().shopInfo).length;
+        us && ps(us), !ns || Gs && ws ? Is.e.set({
           openEverythingMenuName: null
-        }) : sN.d.set({
-          openEverythingMenuName: ne.o.SHOP
+        }) : Is.e.set({
+          openEverythingMenuName: wG.u.SHOP
         })
-      })), (0, Ge.e)(mu.p, (NN => {
-        UN(NN), sN.d.set({
-          openEverythingMenuName: ne.o.SHOP
+      })), (0, FG.i)(AE.l, (ss => {
+        ps(ss), Is.e.set({
+          openEverythingMenuName: wG.u.SHOP
         })
-      })), (0, Ge.e)("closeShopOnDamaged", (() => {
-        nN && sN.d.set({
+      })), (0, FG.i)("closeShopOnDamaged", (() => {
+        ws && Is.e.set({
           openEverythingMenuName: null
         })
-      })), (0, Ge.e)("overShopInfo", (NN => {
-        MN(NN)
-      })), (0, XN.i)("currencyAmounts", (NN => {
-        var nN;
-        const eN = hN.current;
-        eN && (null === NN || void 0 === NN || null === (nN = NN[eN.currency]) || void 0 === nN ? void 0 : nN.amount) === eN.amountBefore ? CN({
-          currencyAmounts: NN
-        }) : (hN.current = null, CN({
-          currencyAmounts: NN,
+      })), (0, FG.i)("overShopInfo", (ss => {
+        hs(ss)
+      })), (0, Cs.g)("currencyAmounts", (ss => {
+        var ws;
+        const Gs = Ms.current;
+        Gs && (null === ss || void 0 === ss || null === (ws = ss[Gs.currency]) || void 0 === ws ? void 0 : ws.amount) === Gs.amountBefore ? Ts({
+          currencyAmounts: ss
+        }) : (Ms.current = null, Ts({
+          currencyAmounts: ss,
           awaitingPurchase: !1
         }))
-      })), (0, XN.i)("shopInfo", (NN => {
-        nN ? CN({
-          ...DN(NN),
+      })), (0, Cs.g)("shopInfo", (ss => {
+        ws ? Ts({
+          ...Ss(ss),
           awaitingPurchase: !1
-        }) : vN(NN)
-      })), (0, tN.useLayoutEffect)((() => {
-        nN && (gN.current = (0, IH.l)(pN().shopInfo), IN())
-      }), [nN]);
-      const QN = (0, tN.useRef)({
-        playerIds: eN,
-        localPlayerId: ON
+        }) : Rs(ss)
+      })), (0, us.useLayoutEffect)((() => {
+        ws && (gs.current = (0, WK.p)(ts().shopInfo), Ws())
+      }), [ws]);
+      const vs = (0, us.useRef)({
+        playerIds: Gs,
+        localPlayerId: ns
       });
-      (0, tN.useEffect)((() => {
-        QN.current.playerIds === eN && QN.current.localPlayerId === ON || (QN.current = {
-          playerIds: eN,
-          localPlayerId: ON
-        }, nN ? HN((NN => {
-          const nN = DN(NN.shopInfo);
+      (0, us.useEffect)((() => {
+        vs.current.playerIds === Gs && vs.current.localPlayerId === ns || (vs.current = {
+          playerIds: Gs,
+          localPlayerId: ns
+        }, ws ? bs((ss => {
+          const ws = Ss(ss.shopInfo);
           return {
-            ...NN,
-            ...nN
+            ...ss,
+            ...ws
           }
-        })) : vN(pN().shopInfo))
-      }), [eN, ON]);
-      const lN = KN.selectedCategoryKey,
-        xN = (0, zK.e)(),
-        PN = (NN, nN) => (0, mu.h)(KN.currencyAmounts, NN, nN),
-        EN = (NN, nN) => {
-          var eN, tN, ON;
-          const VN = hF(lN, NN),
-            HN = KN.shopInfo[lN].items[NN],
-            rN = xN ? HN : function(NN) {
-              var nN, eN, tN, ON, VN;
-              const uN = NN.ifHyperRankUnsold;
-              if (!uN) return NN;
+        })) : Rs(ts().shopInfo))
+      }), [Gs, ns]);
+      const Ys = Ks.selectedCategoryKey,
+        as = (0, iJ.g)(),
+        Ns = (ss, ws) => (0, AE.h)(Ks.currencyAmounts, ss, ws),
+        Xs = (ss, ws) => {
+          var Gs, us, ns;
+          const cs = Mj(Ys, ss),
+            bs = Ks.shopInfo[Ys].items[ss],
+            Us = as ? bs : function(ss) {
+              var ws, Gs, us, ns, cs;
+              const Es = ss.ifHyperRankUnsold;
+              if (!Es) return ss;
               return {
-                ...NN,
-                canBuy: null !== (nN = uN.canBuy) && void 0 !== nN ? nN : NN.canBuy,
-                buyButtonText: null !== (eN = uN.buyButtonText) && void 0 !== eN ? eN : NN.buyButtonText,
-                customTitle: null !== (tN = uN.customTitle) && void 0 !== tN ? tN : NN.customTitle,
-                description: null !== (ON = uN.description) && void 0 !== ON ? ON : NN.description,
-                hidden: null !== (VN = uN.hidden) && void 0 !== VN ? VN : NN.hidden
+                ...ss,
+                canBuy: null !== (ws = Es.canBuy) && void 0 !== ws ? ws : ss.canBuy,
+                buyButtonText: null !== (Gs = Es.buyButtonText) && void 0 !== Gs ? Gs : ss.buyButtonText,
+                customTitle: null !== (us = Es.customTitle) && void 0 !== us ? us : ss.customTitle,
+                description: null !== (ns = Es.description) && void 0 !== ns ? ns : ss.description,
+                hidden: null !== (cs = Es.hidden) && void 0 !== cs ? cs : ss.hidden
               }
-            }(HN);
-          if (rN.hidden) return null;
-          const LN = KN.userInputsPerItem[VN],
-            BN = (0, Mu.c)(rN, LN),
-            jN = PN(rN, BN),
-            TN = rN.enchant,
-            hN = TN ? (0, aN.Lb)(null !== (eN = rN.customTitle) && void 0 !== eN ? eN : NN, {
-              colour: aN.Cb[TN.tier]
-            }) : null !== (tN = rN.customTitle) && void 0 !== tN ? tN : NN,
-            RN = nN => {
-              const eN = null !== nN && void 0 !== nN ? nN : LN,
-                tN = void 0 !== nN ? (0, Mu.c)(rN, nN) : BN;
-              PN(rN, tN) && null !== eN && SN(NN, rN, nN);
-              let ON = KN.redDotInfo;
-              ON.itemHasRedDot(lN, NN) && (ON.updateItemRedDot(lN, NN, !1), ON = ON.shallowCopy()), CN({
-                redDotInfo: ON
+            }(bs);
+          if (Us.hidden) return null;
+          const xs = Ks.userInputsPerItem[cs],
+            qs = (0, hE.e)(Us, xs),
+            ks = Ns(Us, qs),
+            Qs = Us.enchant,
+            Ms = Qs ? (0, fs.Ab)(null !== (Gs = Us.customTitle) && void 0 !== Gs ? Gs : ss, {
+              colour: fs.wb[Qs.tier]
+            }) : null !== (us = Us.customTitle) && void 0 !== us ? us : ss,
+            ls = ws => {
+              const Gs = null !== ws && void 0 !== ws ? ws : xs,
+                us = void 0 !== ws ? (0, hE.e)(Us, ws) : qs;
+              Ns(Us, us) && null !== Gs && Vs(ss, Us, ws);
+              let ns = Ks.redDotInfo;
+              ns.itemHasRedDot(Ys, ss) && (ns.updateItemRedDot(Ys, ss, !1), ns = ns.shallowCopy()), Ts({
+                redDotInfo: ns
               })
             };
-          return rN.hyperRankOffer && !rN.userInput ? (0, dN.jsx)(Qu.c, {
-            title: hN,
-            buttonText: rN.buyButtonText,
+          return Us.hyperRankOffer && !Us.userInput ? (0, Ps.jsx)(vE.d, {
+            title: Ms,
+            buttonText: Us.buyButtonText,
             onClick: () => {
-              RN()
+              ls()
             }
-          }, VN) : (0, dN.jsxs)("div", {
-            className: uN()("ShopItem", {
-              ShopItemNoInput: !rN.userInput,
-              ShopItemNoInputCanBuy: !rN.userInput && jN,
-              ShopItemNoInputSelected: rN.isSelected,
-              ShopItemEnchant: !!TN
+          }, cs) : (0, Ps.jsxs)("div", {
+            className: Es()("ShopItem", {
+              ShopItemNoInput: !Us.userInput,
+              ShopItemNoInputCanBuy: !Us.userInput && ks,
+              ShopItemNoInputSelected: Us.isSelected,
+              ShopItemEnchant: !!Qs
             }),
-            "data-pad-focusable": !rN.userInput || void 0,
-            "data-pad-unavailable": !rN.userInput && !jN || void 0,
-            "data-pad-repeat": null !== (ON = (0, au.c)(rN)) && void 0 !== ON ? ON : void 0,
-            "data-pad-repeat-wait": KN.awaitingPurchase || void 0,
+            "data-pad-focusable": !Us.userInput || void 0,
+            "data-pad-unavailable": !Us.userInput && !ks || void 0,
+            "data-pad-repeat": null !== (ns = (0, fE.e)(Us)) && void 0 !== ns ? ns : void 0,
+            "data-pad-repeat-wait": Ks.awaitingPurchase || void 0,
             onClick: () => {
-              if (TN && bN.current) {
-                if (wN !== VN) return void ZN(VN);
-                ZN(null)
+              if (Qs && zs.current) {
+                if (ys !== cs) return void Fs(cs);
+                Fs(null)
               }
-              rN.userInput || RN()
+              Us.userInput || ls()
             },
-            onPointerDown: NN => {
-              TN && (bN.current = (0, pu.r)(NN))
+            onPointerDown: ss => {
+              Qs && (zs.current = (0, tE.t)(ss))
             },
-            onPointerEnter: NN => {
-              TN && !(0, pu.r)(NN) && ZN(VN)
+            onPointerEnter: ss => {
+              Qs && !(0, tE.t)(ss) && Fs(cs)
             },
-            onPointerLeave: NN => {
-              TN && !(0, pu.r)(NN) && ZN((NN => NN === VN ? null : NN))
+            onPointerLeave: ss => {
+              Qs && !(0, tE.t)(ss) && Fs((ss => ss === cs ? null : ss))
             },
             style: {
-              zIndex: Object.keys(KN.shopInfo[lN].items).length - nN
+              zIndex: Object.keys(Ks.shopInfo[Ys].items).length - ws
             },
-            children: [KN.redDotInfo.itemHasRedDot(lN, NN) && (0, dN.jsx)(FN.c, {
+            children: [Ks.redDotInfo.itemHasRedDot(Ys, ss) && (0, Ps.jsx)(os.d, {
               top: "-6px",
               right: "-6px"
-            }), rN.badge && (0, dN.jsx)("div", {
+            }), Us.badge && (0, Ps.jsx)("div", {
               className: "ShopBadgeContainer",
-              children: (0, dN.jsx)("div", {
-                className: uN()("ShopBadgeMain", rN.badge.type),
-                children: (0, dN.jsx)(Uu.b, {
-                  text: rN.badge.text
+              children: (0, Ps.jsx)("div", {
+                className: Es()("ShopBadgeMain", Us.badge.type),
+                children: (0, Ps.jsx)(pE.b, {
+                  text: Us.badge.text
                 })
               })
-            }), (0, dN.jsx)("div", {
+            }), (0, Ps.jsx)("div", {
               className: "ShopItemLeft",
-              children: rN.image && (0, dN.jsx)(Su, {
-                item: rN,
+              children: Us.image && (0, Ps.jsx)(VE, {
+                item: Us,
                 size: {
                   width: 5,
                   height: 4.8
                 }
               })
-            }), (0, dN.jsxs)("div", {
+            }), (0, Ps.jsxs)("div", {
               className: "ShopItemRight",
-              children: [(0, dN.jsxs)("div", {
+              children: [(0, Ps.jsxs)("div", {
                 className: "ShopItemHeader",
-                children: [(0, dN.jsx)("div", {
+                children: [(0, Ps.jsx)("div", {
                   className: "ShopItemHeaderTitle",
-                  children: (0, dN.jsx)(Uu.b, {
-                    text: hN
+                  children: (0, Ps.jsx)(pE.b, {
+                    text: Ms
                   })
-                }), (0, dN.jsx)("div", {
+                }), (0, Ps.jsx)("div", {
                   className: "ShopItemHeaderDescription",
-                  children: (0, dN.jsx)(Uu.b, {
-                    text: rN.description
+                  children: (0, Ps.jsx)(pE.b, {
+                    text: Us.description
                   })
                 })]
-              }), rN.userInput && (0, dN.jsxs)("div", {
+              }), Us.userInput && (0, Ps.jsxs)("div", {
                 className: "ShopItemInputsContainer",
-                onClick: NN => {
-                  NN.stopPropagation()
+                onClick: ss => {
+                  ss.stopPropagation()
                 },
-                children: [(0, dN.jsx)(wF, {
-                  item: rN,
-                  currInput: LN,
-                  updateInput: nN => {
-                    ((NN, nN, eN) => {
-                      const tN = hF(NN, nN),
-                        ON = {
-                          ...KN.userInputsPerItem
+                children: [(0, Ps.jsx)(yj, {
+                  item: Us,
+                  currInput: xs,
+                  updateInput: ws => {
+                    ((ss, ws, Gs) => {
+                      const us = Mj(ss, ws),
+                        ns = {
+                          ...Ks.userInputsPerItem
                         };
-                      ON[tN] = eN, CN({
-                        userInputsPerItem: ON
+                      ns[us] = Gs, Ts({
+                        userInputsPerItem: ns
                       })
-                    })(lN, NN, nN)
+                    })(Ys, ss, ws)
                   },
-                  onSubmit: NN => {
-                    RN(NN)
+                  onSubmit: ss => {
+                    ls(ss)
                   }
-                }), ("dropdown" !== rN.userInput.type || !rN.userInput.autoSubmit) && (0, dN.jsx)(fN.f, {
+                }), ("dropdown" !== Us.userInput.type || !Us.userInput.autoSubmit) && (0, Ps.jsx)(Zs.h, {
                   className: "ItemCostButton",
-                  disabled: !jN && null !== LN,
+                  disabled: !ks && null !== xs,
                   onClick: () => {
-                    RN()
+                    ls()
                   },
-                  children: (0, dN.jsx)(iF, {
-                    item: rN,
-                    cost: BN,
-                    currencyAmounts: KN.currencyAmounts
+                  children: (0, Ps.jsx)(Dj, {
+                    item: Us,
+                    cost: qs,
+                    currencyAmounts: Ks.currencyAmounts
                   })
                 })]
               })]
-            }), !rN.userInput && (0, dN.jsx)("div", {
+            }), !Us.userInput && (0, Ps.jsx)("div", {
               className: "ShopItemNoInputCost",
-              children: (0, dN.jsx)(iF, {
-                item: rN,
-                cost: BN,
-                currencyAmounts: KN.currencyAmounts
+              children: (0, Ps.jsx)(Dj, {
+                item: Us,
+                cost: qs,
+                currencyAmounts: Ks.currencyAmounts
               })
-            }), TN && wN === VN && (0, dN.jsxs)("div", {
+            }), Qs && ys === cs && (0, Ps.jsxs)("div", {
               className: "ShopItemEnchantInfo SmallTextBold",
-              children: [(0, dN.jsx)(Uu.b, {
-                text: hN
-              }), (0, dN.jsx)("div", {
+              children: [(0, Ps.jsx)(pE.b, {
+                text: Ms
+              }), (0, Ps.jsx)("div", {
                 className: "ShopItemEnchantInfoDescription",
-                children: (0, dN.jsx)(Uu.b, {
-                  text: (0, Du.b)("", TN.enchantments, TN.enchantmentData)
+                children: (0, Ps.jsx)(pE.b, {
+                  text: (0, SE.d)("", Qs.enchantments, Qs.enchantmentData)
                 })
               })]
             })]
-          }, VN)
+          }, cs)
         },
-        mN = function(NN) {
-          for (const nN in NN)
-            if (NN[nN].smp) return !0;
+        As = function(ss) {
+          for (const ws in ss)
+            if (ss[ws].smp) return !0;
           return !1
-        }(KN.shopInfo),
-        WN = dK(KN.shopInfo, lN),
-        zN = function(NN, nN) {
-          var eN;
-          return !!nN && !(null === (eN = NN[nN]) || void 0 === eN || !eN.loadout)
-        }(KN.shopInfo, lN),
-        qN = () => {
-          (0, Eu.d)({
-            page: (0, Eu.b)(),
+        }(Ks.shopInfo),
+        ds = PJ(Ks.shopInfo, Ys),
+        is = function(ss, ws) {
+          var Gs;
+          return !!ws && !(null === (Gs = ss[ws]) || void 0 === Gs || !Gs.loadout)
+        }(Ks.shopInfo, Ys),
+        sw = () => {
+          (0, XE.e)({
+            page: (0, XE.d)(),
             source: "shop"
           })
         },
-        AN = (0, IH.l)(KN.shopInfo),
-        Nn = AN && nN,
-        nn = () => {
-          var NN, eN;
-          return (0, dN.jsxs)(dN.Fragment, {
-            children: [(null === (NN = KN.shopInfo[lN]) || void 0 === NN ? void 0 : NN.description) && (0, dN.jsx)("div", {
+        ww = (0, WK.p)(Ks.shopInfo),
+        Gw = ww && ws,
+        uw = () => {
+          var ss, Gs;
+          return (0, Ps.jsxs)(Ps.Fragment, {
+            children: [(null === (ss = Ks.shopInfo[Ys]) || void 0 === ss ? void 0 : ss.description) && (0, Ps.jsx)("div", {
               className: "ShopCategoryDescription",
-              children: (0, dN.jsx)(Uu.b, {
-                text: KN.shopInfo[lN].description
+              children: (0, Ps.jsx)(pE.b, {
+                text: Ks.shopInfo[Ys].description
               })
-            }), nN && (0, dN.jsx)("div", {
+            }), ws && (0, Ps.jsx)("div", {
               className: "ShopItems",
               "data-pad-initial-area": !0,
-              children: (0, mu.t)(null === (eN = KN.shopInfo[lN]) || void 0 === eN ? void 0 : eN.items).map(((NN, nN) => EN(NN, nN)))
+              children: (0, AE.n)(null === (Gs = Ks.shopInfo[Ys]) || void 0 === Gs ? void 0 : Gs.items).map(((ss, ws) => Xs(ss, ws)))
             })]
           })
         },
-        en = (0, dN.jsx)("div", {
-          className: uN()("ShopOnBoughtInfo", {
-            ShopOnBoughtInfoShow: null !== KN.onBoughtInfo
+        nw = (0, Ps.jsx)("div", {
+          className: Es()("ShopOnBoughtInfo", {
+            ShopOnBoughtInfoShow: null !== Ks.onBoughtInfo
           }),
-          children: (0, dN.jsx)(Uu.b, {
-            text: rN.current
+          children: (0, Ps.jsx)(pE.b, {
+            text: Us.current
           })
         });
-      return (0, dN.jsxs)(yu.c, {
-        className: uN()("Menu ShopBody", {
-          ShopBodyBedwars: Nn
+      return (0, Ps.jsxs)(HE.b, {
+        className: Es()("Menu ShopBody", {
+          ShopBodyBedwars: Gw
         }),
-        show: nN,
-        children: [Nn && KN.shopInfo[lN] && (0, dN.jsx)(BF, {
-          shopInfo: KN.shopInfo,
-          selectedCategoryKey: lN,
-          selectCategory: UN,
-          buy: SN,
-          canAfford: PN,
-          currencyAmounts: KN.currencyAmounts,
-          awaitingPurchase: KN.awaitingPurchase,
-          message: en,
-          renderCategoryRows: nn,
-          manageLobby: VN ? qN : null
-        }), 0 !== Object.keys(KN.shopInfo).length && !AN && (0, dN.jsxs)(dN.Fragment, {
-          children: [(0, dN.jsxs)("div", {
+        show: ws,
+        children: [Gw && Ks.shopInfo[Ys] && (0, Ps.jsx)(qj, {
+          shopInfo: Ks.shopInfo,
+          selectedCategoryKey: Ys,
+          selectCategory: ps,
+          buy: Vs,
+          canAfford: Ns,
+          currencyAmounts: Ks.currencyAmounts,
+          awaitingPurchase: Ks.awaitingPurchase,
+          message: nw,
+          renderCategoryRows: uw,
+          manageLobby: cs ? sw : null
+        }), 0 !== Object.keys(Ks.shopInfo).length && !ww && (0, Ps.jsxs)(Ps.Fragment, {
+          children: [(0, Ps.jsxs)("div", {
             className: "MenuSideBar",
-            children: [(0, dN.jsx)(BN, {
-              items: BH(KN.shopInfo).map((NN => {
-                var nN;
-                return NN === rH ? {
-                  id: NN,
+            children: [(0, Ps.jsx)(qs, {
+              items: qK(Ks.shopInfo).map((ss => {
+                var ws;
+                return ss === UK ? {
+                  id: ss,
                   title: "loadoutShop:title",
                   redDot: !1
                 } : {
-                  id: NN,
-                  title: null !== (nN = KN.shopInfo[NN].customTitle) && void 0 !== nN ? nN : NN,
-                  redDot: KN.redDotInfo.categoryHasRedDot(NN)
+                  id: ss,
+                  title: null !== (ws = Ks.shopInfo[ss].customTitle) && void 0 !== ws ? ws : ss,
+                  redDot: Ks.redDotInfo.categoryHasRedDot(ss)
                 }
               })),
-              link: VN ? {
+              link: cs ? {
                 faIcon: "users-gear",
                 title: "lobbyManageEntry:manageLobby",
-                onClick: qN
+                onClick: sw
               } : void 0,
-              selectedItemId: zN ? rH : lN,
-              onClick: NN => {
-                NN !== rH ? UN(NN) : zN || UN(dH(KN.shopInfo)[0].categoryKey)
+              selectedItemId: is ? UK : Ys,
+              onClick: ss => {
+                ss !== UK ? ps(ss) : is || ps(PK(Ks.shopInfo)[0].categoryKey)
               },
-              padStartsOnTab: (0, au.g)(lN)
-            }), (0, dN.jsx)("div", {
+              padStartsOnTab: (0, fE.f)(Ys)
+            }), (0, Ps.jsx)("div", {
               className: "MenuSideBarFooter",
-              children: KN.currencyAmounts && Object.keys(KN.currencyAmounts).map((NN => {
-                const eN = KN.currencyAmounts[NN];
-                return eN.hidden ? null : (0, dN.jsx)(jF, {
-                  currency: NN,
-                  info: eN,
-                  smaller: GN,
-                  show: nN
-                }, NN)
+              children: Ks.currencyAmounts && Object.keys(Ks.currencyAmounts).map((ss => {
+                const Gs = Ks.currencyAmounts[ss];
+                return Gs.hidden ? null : (0, Ps.jsx)(kj, {
+                  currency: ss,
+                  info: Gs,
+                  smaller: Os,
+                  show: ws
+                }, ss)
               }))
             })]
-          }), (0, dN.jsxs)("div", {
+          }), (0, Ps.jsxs)("div", {
             className: "MenuBody ShopMenuBody",
-            children: [mN && (0, dN.jsx)(HH, {
-              show: nN,
-              shopInfo: KN.shopInfo,
-              selectedCategoryKey: lN,
-              buy: (NN, nN, eN) => {
-                SN(NN, nN, eN)
+            children: [As && (0, Ps.jsx)(bK, {
+              show: ws,
+              shopInfo: Ks.shopInfo,
+              selectedCategoryKey: Ys,
+              buy: (ss, ws, Gs) => {
+                Vs(ss, ws, Gs)
               },
-              canAfford: PN,
-              message: KN.onBoughtInfo
-            }), zN && nN && (0, dN.jsxs)(dN.Fragment, {
-              children: [en, (0, dN.jsx)(sH, {
-                shopInfo: KN.shopInfo,
-                selectedCategoryKey: lN,
-                selectCategory: UN,
-                buy: SN,
-                canAfford: PN,
-                currencyAmounts: KN.currencyAmounts
+              canAfford: Ns,
+              message: Ks.onBoughtInfo
+            }), is && ws && (0, Ps.jsxs)(Ps.Fragment, {
+              children: [nw, (0, Ps.jsx)(IK, {
+                shopInfo: Ks.shopInfo,
+                selectedCategoryKey: Ys,
+                selectCategory: ps,
+                buy: Vs,
+                canAfford: Ns,
+                currencyAmounts: Ks.currencyAmounts
               })]
-            }), null === WN && !zN && (0, dN.jsxs)(dN.Fragment, {
-              children: [en, (0, dN.jsx)("div", {
+            }), null === ds && !is && (0, Ps.jsxs)(Ps.Fragment, {
+              children: [nw, (0, Ps.jsx)("div", {
                 className: "ShopItemsWrapper",
-                children: (0, dN.jsx)("div", {
+                children: (0, Ps.jsx)("div", {
                   className: "ShopItemsInner",
-                  children: nn()
+                  children: uw()
                 })
               })]
             })]
@@ -8685,272 +8685,272 @@ export const modules = {
       })
     }));
 
-    function iF(NN) {
+    function Dj(ss) {
       let {
-        item: nN,
-        cost: eN,
-        currencyAmounts: tN
-      } = NN;
-      const ON = !isNaN(eN) && 0 !== eN && (0, mu.l)(tN, nN.currency);
-      let VN = null;
-      return nN.buyButtonText ? VN = nN.buyButtonText : ON ? (VN = eN, nN.sell && (VN = -1 * eN), VN = VN.toString()) : 0 === eN ? VN = "Free" : nN.isRewardedAd && (VN = "Watch ad"), (0, Nt.G)(VN) || " " === VN ? null : (0, dN.jsxs)("div", {
+        item: ws,
+        cost: Gs,
+        currencyAmounts: us
+      } = ss;
+      const ns = !isNaN(Gs) && 0 !== Gs && (0, AE.i)(us, ws.currency);
+      let cs = null;
+      return ws.buyButtonText ? cs = ws.buyButtonText : ns ? (cs = Gs, ws.sell && (cs = -1 * Gs), cs = cs.toString()) : 0 === Gs ? cs = "Free" : ws.isRewardedAd && (cs = "Watch ad"), (0, su.H)(cs) || " " === cs ? null : (0, Ps.jsxs)("div", {
         className: "BuyItemCostAndIcon",
-        children: [ON && (0, dN.jsx)("div", {
+        children: [ns && (0, Ps.jsx)("div", {
           style: {
-            color: tN[nN.currency].iconColour
+            color: us[ws.currency].iconColour
           },
           className: "BuyItemIcon",
-          children: (0, dN.jsx)(JH, {
-            iconName: tN[nN.currency].icon
+          children: (0, Ps.jsx)(rK, {
+            iconName: us[ws.currency].icon
           })
-        }), (0, dN.jsx)("div", {
+        }), (0, Ps.jsx)("div", {
           className: "BuyItemCost",
-          children: (0, dN.jsx)(Uu.b, {
-            text: VN
+          children: (0, Ps.jsx)(pE.b, {
+            text: cs
           })
         })]
       })
     }
 
-    function wF(NN) {
+    function yj(ss) {
       let {
-        item: nN,
-        currInput: eN,
-        updateInput: ON,
-        onSubmit: VN
-      } = NN;
+        item: ws,
+        currInput: Gs,
+        updateInput: ns,
+        onSubmit: cs
+      } = ss;
       const {
-        t: uN
-      } = (0, HN.D)(), KN = (0, tN.useRef)(null);
-      if ((0, tN.useEffect)((() => {
-          const NN = KN.current;
-          NN && NN.value !== eN && document.activeElement !== NN && (NN.value = null !== eN && void 0 !== eN ? eN : "")
-        }), [eN]), !nN.userInput) return null;
-      let FN = nN.userInput;
-      if (gN.featureFlags.sanitizeShopInput && "text" === nN.userInput.type && (FN = {
+        t: Es
+      } = (0, bs.B)(), Ks = (0, us.useRef)(null);
+      if ((0, us.useEffect)((() => {
+          const ss = Ks.current;
+          ss && ss.value !== Gs && document.activeElement !== ss && (ss.value = null !== Gs && void 0 !== Gs ? Gs : "")
+        }), [Gs]), !ws.userInput) return null;
+      let os = ws.userInput;
+      if (gs.featureFlags.sanitizeShopInput && "text" === ws.userInput.type && (os = {
           type: "number",
           placeholderText: "Numbers Only"
-        }), "text" === FN.type || "number" === FN.type) {
-        var fN, rN;
-        console.assert(void 0 !== eN, `Rendered ItemUserInput but currInput is undefined. Item: ${JSON.stringify(nN)}`);
-        const NN = "text" === FN.type && FN.wordCharsOnly;
-        return (0, dN.jsx)("div", {
+        }), "text" === os.type || "number" === os.type) {
+        var Zs, Us;
+        console.assert(void 0 !== Gs, `Rendered ItemUserInput but currInput is undefined. Item: ${JSON.stringify(ws)}`);
+        const ss = "text" === os.type && os.wordCharsOnly;
+        return (0, Ps.jsx)("div", {
           className: "ShopItemUserInput ShopItemUserInputTextWrapper",
-          children: (0, dN.jsx)(ZN.d, {
+          children: (0, Ps.jsx)(Fs.c, {
             className: "ShopItemUserInputText",
-            placeholderText: uN(FN.placeholderText),
-            defaultValue: eN,
-            domRef: KN,
-            onValueChange: (nN, eN) => {
-              !0 === NN && (nN = (0, HV._)(nN)), KN.current.value = nN, ON(nN)
+            placeholderText: Es(os.placeholderText),
+            defaultValue: Gs,
+            domRef: Ks,
+            onValueChange: (ws, Gs) => {
+              !0 === ss && (ws = (0, bc.bb)(ws)), Ks.current.value = ws, ns(ws)
             },
-            onEnter: VN,
-            type: FN.type
-          }, (null !== (fN = FN.initialValue) && void 0 !== fN ? fN : "") + (null !== (rN = FN.placeholderText) && void 0 !== rN ? rN : ""))
+            onEnter: cs,
+            type: os.type
+          }, (null !== (Zs = os.initialValue) && void 0 !== Zs ? Zs : "") + (null !== (Us = os.placeholderText) && void 0 !== Us ? Us : ""))
         })
       }
-      if ("dropdown" === FN.type) {
-        console.assert(void 0 !== eN, `Rendered ItemUserInput but currInput is undefined. Item: ${JSON.stringify(nN)}`);
-        const NN = FN.autoSubmit;
-        return (0, dN.jsx)("div", {
+      if ("dropdown" === os.type) {
+        console.assert(void 0 !== Gs, `Rendered ItemUserInput but currInput is undefined. Item: ${JSON.stringify(ws)}`);
+        const ss = os.autoSubmit;
+        return (0, Ps.jsx)("div", {
           className: "ShopItemUserInput ShopItemUserInputDropdown",
-          children: (0, dN.jsx)(he.c, {
+          children: (0, Ps.jsx)(kG.b, {
             revealOnOpen: !0,
-            options: FN.dropdownOptions.map((NN => (0, Mu.e)(NN))),
-            value: eN,
-            onChange: nN => {
+            options: os.dropdownOptions.map((ss => (0, hE.h)(ss))),
+            value: Gs,
+            onChange: ws => {
               let {
-                value: eN
-              } = nN;
-              ON(eN), NN && VN(eN)
+                value: Gs
+              } = ws;
+              ns(Gs), ss && cs(Gs)
             }
           })
         })
       }
-      return "player" === FN.type ? (0, dN.jsx)(ZF, {
-        userInput: FN,
-        currInput: eN,
-        updateInput: ON
-      }) : "color" === FN.type ? (0, dN.jsx)("div", {
+      return "player" === os.type ? (0, Ps.jsx)(Fj, {
+        userInput: os,
+        currInput: Gs,
+        updateInput: ns
+      }) : "color" === os.type ? (0, Ps.jsx)("div", {
         className: "ShopItemUserInput ShopItemUserInputColor",
-        children: (0, dN.jsx)("input", {
+        children: (0, Ps.jsx)("input", {
           type: "color",
-          value: eN,
-          onChange: NN => {
-            ON(NN.target.value)
+          value: Gs,
+          onChange: ss => {
+            ns(ss.target.value)
           }
         })
       }) : null
     }
 
-    function ZF(NN) {
+    function Fj(ss) {
       let {
-        userInput: nN,
-        currInput: eN,
-        updateInput: tN
-      } = NN;
-      const ON = (0, Xe.k)("players"),
-        VN = (0, Xe.k)("hiddenPlayerNames"),
-        uN = (0, Mu.f)(ON.ids, ON.localId, nN);
-      return (0, dN.jsx)("div", {
+        userInput: ws,
+        currInput: Gs,
+        updateInput: us
+      } = ss;
+      const ns = (0, MG.f)("players"),
+        cs = (0, MG.f)("hiddenPlayerNames"),
+        Es = (0, hE.l)(ns.ids, ns.localId, ws);
+      return (0, Ps.jsx)("div", {
         className: "ShopItemUserInput ShopItemUserInputDropdown",
-        children: (0, dN.jsx)(he.c, {
+        children: (0, Ps.jsx)(kG.b, {
           revealOnOpen: !0,
-          options: uN.map((NN => {
+          options: Es.map((ss => {
             const {
-              name: nN
-            } = ON.byId[NN];
+              name: ws
+            } = ns.byId[ss];
             return {
-              value: NN,
-              label: null === nN ? "" : (0, lu.f)(nN, VN)
+              value: ss,
+              label: null === ws ? "" : (0, YE.g)(ws, cs)
             }
           })),
-          value: eN,
-          onChange: NN => {
+          value: Gs,
+          onChange: ss => {
             let {
-              value: nN
-            } = NN;
-            tN(nN)
+              value: ws
+            } = ss;
+            us(ws)
           }
         })
       })
     }
 
-    function bF(NN) {
+    function zj(ss) {
       let {
-        ids: nN
-      } = NN;
-      return nN
+        ids: ws
+      } = ss;
+      return ws
     }
 
-    function GF(NN) {
+    function Oj(ss) {
       let {
-        localId: nN
-      } = NN;
-      return nN
+        localId: ws
+      } = ss;
+      return ws
     }
-    var sF = eN(2004);
-    const cF = (0, eN(1745).i)((NN => NN.PadLobbyShortcuts)),
-      oF = (0, tN.lazy)((() => Promise.resolve().then((() => eN(6700))).then((NN => ({
-        default: NN.Lobbyleaderboard
+    var Ij = Gs(1935);
+    const ej = (0, Gs(1690).f)((ss => ss.PadLobbyShortcuts)),
+      Bj = (0, us.lazy)((() => Promise.resolve().then((() => Gs(6538))).then((ss => ({
+        default: ss.Lobbyleaderboard
       }))))),
-      yF = (0, tN.lazy)((() => eN.e(295).then((() => eN(45797))).then((NN => ({
-        default: NN.LobbyManageView
+      Hj = (0, us.lazy)((() => Gs.e(295).then((() => Gs(45512))).then((ss => ({
+        default: ss.LobbyManageView
       })))));
 
-    function CF(NN) {
+    function Tj(ss) {
       let {
-        show: nN
-      } = NN;
-      return nN ? (0, dN.jsx)(MF, {}) : null
+        show: ws
+      } = ss;
+      return ws ? (0, Ps.jsx)(hj, {}) : null
     }
 
-    function MF() {
-      const NN = (0, Pu.d)();
-      return (0, dN.jsxs)(dN.Fragment, {
-        children: [(0, dN.jsx)(cF, {}), (0, dN.jsxs)(tN.Suspense, {
-          fallback: (0, dN.jsx)("div", {
+    function hj() {
+      const ss = (0, NE.b)();
+      return (0, Ps.jsxs)(Ps.Fragment, {
+        children: [(0, Ps.jsx)(ej, {}), (0, Ps.jsxs)(us.Suspense, {
+          fallback: (0, Ps.jsx)("div", {
             className: "CharacterCustomisationLoading",
-            children: (0, dN.jsx)(bN.c, {})
+            children: (0, Ps.jsx)(zs.d, {})
           }),
-          children: [NN && (0, dN.jsx)(yF, {
-            leaderboard: (0, dN.jsx)(oF, {})
-          }), !NN && (0, dN.jsx)(oF, {})]
+          children: [ss && (0, Ps.jsx)(Hj, {
+            leaderboard: (0, Ps.jsx)(Bj, {})
+          }), !ss && (0, Ps.jsx)(Bj, {})]
         })]
       })
     }
-    eN(4380);
-    var DF = eN(1916),
-      pF = eN(3927),
-      vF = eN(4415),
-      IF = eN(1803),
-      SF = eN(4502),
-      kF = eN(4418),
-      UF = eN(4699),
-      QF = eN(3084),
-      lF = eN(4835),
-      xF = eN(3079),
-      aF = eN(6710),
-      PF = eN(906),
-      EF = eN(2883);
-    const mF = ["pointerdown", "pointermove", "keydown", "wheel", "touchstart", "scroll", "blur", "focus"];
-    var WF = eN(2992),
-      zF = eN(4826),
-      qF = eN(4850),
-      AF = eN(4799),
-      Nf = eN(1924),
-      nf = eN(6090),
-      ef = eN(5554),
-      tf = eN(5174);
+    Gs(4272);
+    var Sj = Gs(1852),
+      tj = Gs(3813),
+      Rj = Gs(4306),
+      Wj = Gs(1740),
+      Vj = Gs(4390),
+      Lj = Gs(4308),
+      pj = Gs(4548),
+      vj = Gs(2946),
+      Yj = Gs(4675),
+      aj = Gs(2944),
+      fj = Gs(6547),
+      Nj = Gs(868),
+      Xj = Gs(2743);
+    const Aj = ["pointerdown", "pointermove", "keydown", "wheel", "touchstart", "scroll", "blur", "focus"];
+    var dj = Gs(2850),
+      ij = Gs(4662),
+      sb = Gs(4684),
+      wb = Gs(4642),
+      Gb = Gs(1862),
+      ub = Gs(5926),
+      nb = Gs(5434),
+      cb = Gs(5048);
 
-    function Of(NN) {
+    function Eb(ss) {
       let {
-        wearer: nN
-      } = NN;
-      return (0, dN.jsx)(tf.e, {
+        wearer: ws
+      } = ss;
+      return (0, Ps.jsx)(cb.c, {
         className: "HyperRankShowcase",
-        wearer: nN,
+        wearer: ws,
         active: !0,
         glow: !1,
         turnable: !0
       })
     }
-    var Vf = eN(4778),
-      uf = eN(3015);
-    const Kf = eN.p + "static/media/superRankPreviewPoster.e64783181b692cc31e08.webp";
+    var Jb = Gs(4623),
+      Kb = Gs(2872);
+    const jb = Gs.p + "static/media/superRankPreviewPoster.e64783181b692cc31e08.webp";
 
-    function Hf() {
-      (0, uf.h)(Kf, {
+    function bb() {
+      (0, Kb.h)(jb, {
         lowPriority: !1
       })
     }
 
-    function Ff() {
+    function ob() {
       const {
-        t: NN
-      } = (0, HN.D)(), [nN, eN] = (0, tN.useState)("starting"), ON = (0, tN.useRef)(null), VN = (0, oe.e)(), uN = (0, tN.useRef)(null), FN = (0, tN.useCallback)((() => {
-        const NN = ON.current;
-        null !== NN.error && NN.load();
-        const nN = NN.play();
-        uN.current = nN, nN.catch((NN => {
-          (0, nf.d)("Failed to play Super Rank video", NN), VN.current && uN.current === nN && eN("failed")
+        t: ss
+      } = (0, bs.B)(), [ws, Gs] = (0, us.useState)("starting"), ns = (0, us.useRef)(null), cs = (0, IG.e)(), Es = (0, us.useRef)(null), os = (0, us.useCallback)((() => {
+        const ss = ns.current;
+        null !== ss.error && ss.load();
+        const ws = ss.play();
+        Es.current = ws, ws.catch((ss => {
+          (0, ub.d)("Failed to play Super Rank video", ss), cs.current && Es.current === ws && Gs("failed")
         }))
-      }), [VN]);
-      return (0, tN.useEffect)((() => {
-        const NN = ON.current;
-        let nN;
+      }), [cs]);
+      return (0, us.useEffect)((() => {
+        const ss = ns.current;
+        let ws;
 
-        function eN() {
-          clearTimeout(nN), nN = setTimeout(FN, 3e3)
+        function Gs() {
+          clearTimeout(ws), ws = setTimeout(os, 3e3)
         }
-        return FN(), NN.addEventListener("ended", eN), () => {
-          clearTimeout(nN), NN.removeEventListener("ended", eN)
+        return os(), ss.addEventListener("ended", Gs), () => {
+          clearTimeout(ws), ss.removeEventListener("ended", Gs)
         }
-      }), [FN]), (0, dN.jsxs)("div", {
+      }), [os]), (0, Ps.jsxs)("div", {
         className: "StoreSuperRankVideo",
-        children: [(0, dN.jsx)("video", {
-          ref: ON,
-          src: `${An.clientSideServerUrls.staticUrl}/videos/SuperRankPreview.mp4`,
-          poster: Kf,
+        children: [(0, Ps.jsx)("video", {
+          ref: ns,
+          src: `${iw.clientSideServerUrls.staticUrl}/videos/SuperRankPreview.mp4`,
+          poster: jb,
           muted: !0,
           playsInline: !0,
-          controls: "playing" === nN,
+          controls: "playing" === ws,
           onPlaying: () => {
-            eN("playing")
+            Gs("playing")
           },
           onError: () => {
-            eN("failed")
+            Gs("failed")
           }
-        }), ("failed" === nN || "loading" === nN) && (0, dN.jsx)("div", {
+        }), ("failed" === ws || "loading" === ws) && (0, Ps.jsx)("div", {
           className: "StoreSuperRankPlay",
-          children: (0, dN.jsx)(fN.f, {
-            ariaLabel: NN("general:play"),
-            loading: "loading" === nN,
+          children: (0, Ps.jsx)(Zs.h, {
+            ariaLabel: ss("general:play"),
+            loading: "loading" === ws,
             onClick: () => {
-              eN("loading"), FN()
+              Gs("loading"), os()
             },
             touchPressOn: "pointerup",
-            children: (0, dN.jsx)(KN.d, {
+            children: (0, Ps.jsx)(Ks.e, {
               name: "play"
             })
           })
@@ -8958,563 +8958,564 @@ export const modules = {
       })
     }
 
-    function ff(NN) {
+    function Zb(ss) {
       let {
-        tierId: nN,
-        wearer: eN,
-        onBack: tN,
-        cta: ON,
-        recipient: VN,
-        afterCta: KN
-      } = NN;
+        tierId: ws,
+        wearer: Gs,
+        onBack: us,
+        cta: ns,
+        recipient: cs,
+        afterCta: Ks
+      } = ss;
       const {
-        t: FN
-      } = (0, HN.D)(), rN = "hyper" === (0, EN.n)(nN).look;
-      return (0, dN.jsxs)("div", {
-        className: uN()("StoreSuperRankDetail", {
-          StoreHyperRankDetail: rN
+        t: os
+      } = (0, bs.B)(), Us = "hyper" === (0, Xs.j)(ws).look;
+      return (0, Ps.jsxs)("div", {
+        className: Es()("StoreSuperRankDetail", {
+          StoreHyperRankDetail: Us
         }),
-        children: [(0, dN.jsxs)("div", {
+        children: [(0, Ps.jsxs)("div", {
           className: "StoreDetailHeader",
-          children: [(0, dN.jsx)(fN.d, {
+          children: [(0, Ps.jsx)(Zs.d, {
             className: "StoreDetailBackButton",
-            onClick: tN,
+            onClick: us,
             padBack: !0,
-            children: FN("general:back")
-          }), (0, dN.jsx)("div", {
+            children: os("general:back")
+          }), (0, Ps.jsx)("div", {
             className: "StoreTileTitle StoreSuperRankTitle",
-            children: (0, dN.jsx)(EN.d, {
-              tierId: nN
+            children: (0, Ps.jsx)(Xs.c, {
+              tierId: ws
             })
-          }), VN]
-        }), (0, dN.jsxs)("div", {
+          }), cs]
+        }), (0, Ps.jsxs)("div", {
           className: "StoreSuperRankDetailBody",
-          children: [rN && (0, dN.jsx)(Of, {
-            wearer: eN
-          }), !rN && (0, dN.jsx)(Ff, {}), (0, dN.jsxs)("div", {
+          children: [Us && (0, Ps.jsx)(Eb, {
+            wearer: Gs
+          }), !Us && (0, Ps.jsx)(ob, {}), (0, Ps.jsxs)("div", {
             className: "StoreSuperRankDetailSide",
-            children: [rN && (0, dN.jsx)(Vf.d, {}), !rN && (0, dN.jsx)("div", {
+            children: [Us && (0, Ps.jsx)(Jb.d, {}), !Us && (0, Ps.jsx)("div", {
               className: "StoreSuperRankDetailTable",
-              children: (0, dN.jsx)(ef.d, {
-                tierId: nN
+              children: (0, Ps.jsx)(nb.e, {
+                tierId: ws
               })
-            }), (0, dN.jsxs)("div", {
+            }), (0, Ps.jsxs)("div", {
               className: "StoreTileActions",
-              children: [ON, KN]
+              children: [ns, Ks]
             })]
           })]
         })]
       })
     }
 
-    function rf() {
+    function Ub() {
       const {
-        t: NN
-      } = (0, HN.D)();
-      return (0, dN.jsxs)("ul", {
+        t: ss
+      } = (0, bs.B)();
+      return (0, Ps.jsxs)("ul", {
         className: "StorePerks",
-        children: [(0, dN.jsxs)("li", {
-          children: [(0, dN.jsx)(KN.d, {
+        children: [(0, Ps.jsxs)("li", {
+          children: [(0, Ps.jsx)(Ks.e, {
             name: "check"
-          }), (0, dN.jsx)(AF.g, {
-            text: NN("store:colourfulNames")
+          }), (0, Ps.jsx)(wb.f, {
+            text: ss("store:colourfulNames")
           })]
-        }), (0, dN.jsxs)("li", {
-          children: [(0, dN.jsx)(KN.d, {
+        }), (0, Ps.jsxs)("li", {
+          children: [(0, Ps.jsx)(Ks.e, {
             name: "check"
-          }), NN("store:perkCapes")]
-        }), (0, dN.jsxs)("li", {
-          children: [(0, dN.jsx)(KN.d, {
+          }), ss("store:perkCapes")]
+        }), (0, Ps.jsxs)("li", {
+          children: [(0, Ps.jsx)(Ks.e, {
             name: "check"
-          }), NN("store:perkNoAdverts")]
-        }), (0, dN.jsxs)("li", {
-          children: [(0, dN.jsx)(KN.d, {
+          }), ss("store:perkNoAdverts")]
+        }), (0, Ps.jsxs)("li", {
+          children: [(0, Ps.jsx)(Ks.e, {
             name: "check"
-          }), NN("store:perkFriends", {
-            count: (0, qN.b)(["super"])
+          }), ss("store:perkFriends", {
+            count: (0, sw.b)(["super"])
           })]
         })]
       })
     }
 
-    function df(NN, nN) {
-      return 1 === nN ? NN("store:oneDayLeft") : NN("store:daysLeft", {
-        days: nN
+    function Pb(ss, ws) {
+      return 1 === ws ? ss("store:oneDayLeft") : ss("store:daysLeft", {
+        days: ws
       })
     }
 
-    function Lf(NN) {
+    function xb(ss) {
       let {
-        daysLeft: nN,
-        totalDays: eN,
-        urgent: tN
-      } = NN;
+        daysLeft: ws,
+        totalDays: Gs,
+        urgent: us
+      } = ss;
       const {
-        t: ON
-      } = (0, HN.D)(), VN = eN > 0 ? Math.min(1, Math.max(.03, nN / eN)) : 1;
-      return (0, dN.jsxs)("div", {
-        className: uN()("StoreSuperRankMeterArea", {
-          StoreSuperRankMeterUrgent: tN
+        t: ns
+      } = (0, bs.B)(), cs = Gs > 0 ? Math.min(1, Math.max(.03, ws / Gs)) : 1;
+      return (0, Ps.jsxs)("div", {
+        className: Es()("StoreSuperRankMeterArea", {
+          StoreSuperRankMeterUrgent: us
         }),
-        children: [(0, dN.jsx)("span", {
+        children: [(0, Ps.jsx)("span", {
           className: "StoreSuperRankDaysLeft",
-          children: df(ON, nN)
-        }), (0, dN.jsx)("div", {
+          children: Pb(ns, ws)
+        }), (0, Ps.jsx)("div", {
           className: "StoreSuperRankMeter",
-          children: (0, dN.jsx)("i", {
+          children: (0, Ps.jsx)("i", {
             style: {
-              width: 100 * VN + "%"
+              width: 100 * cs + "%"
             }
           })
         })]
       })
     }
 
-    function Bf(NN) {
-      var nN;
+    function qb(ss) {
+      var ws;
       let {
-        state: eN,
-        urgent: ON,
-        daysLeft: VN,
-        totalDays: KN,
-        recipientHasSuperRank: FN,
-        busy: fN,
-        highlight: rN,
-        onOpen: LN,
-        onAct: BN,
-        onNeedRecipient: jN,
-        wearer: TN,
-        live: hN,
-        portrait: RN
-      } = NN;
+        state: Gs,
+        urgent: ns,
+        daysLeft: cs,
+        totalDays: Ks,
+        recipientHasSuperRank: os,
+        busy: Zs,
+        highlight: Us,
+        onOpen: xs,
+        onAct: qs,
+        onNeedRecipient: ks,
+        wearer: Qs,
+        live: Ms,
+        portrait: ls
+      } = ss;
       const {
-        t: XN
-      } = (0, HN.D)(), YN = Date.now(), JN = (0, EN.t)(YN), iN = "hyper" === JN.look, wN = iN ? void 0 : Hf, ZN = (0, AF.q)(eN), bN = (0, EN.u)(YN), {
-        days: GN
-      } = bN.product, sN = XN("store:recipientHasSuperRank", {
-        giftDays: GN
-      }), cN = null === (nN = kn("subscribed" === eN)) || void 0 === nN ? void 0 : nN.text, oN = iN && !ZN && "subscribed" !== eN && "pending" !== eN && (0, Fn.subscriptionsSold)() && !(0, gN.isMobileApp)(), [yN, CN] = (0, tN.useState)(!0);
-      return (0, dN.jsxs)("div", {
-        className: uN()("StoreTile StoreSuperRankTile", {
-          StoreTileGift: ZN,
-          StoreSuperRankTileUrgent: "recharge" === eN && ON,
-          StoreSuperRankTileWithChip: FN,
-          StoreSuperRankTileGiftReady: "gift" === eN,
-          StoreHyperRankTile: iN
+        t: Cs
+      } = (0, bs.B)(), ms = Date.now(), rs = (0, Xs.l)(ms), Ds = "hyper" === rs.look, ys = Ds ? void 0 : bb, Fs = (0, wb.p)(Gs), zs = (0, Xs.p)(ms), {
+        days: Os
+      } = zs.product, Is = Cs("store:recipientHasSuperRank", {
+        giftDays: Os
+      }), es = null === (ws = Vw("subscribed" === Gs)) || void 0 === ws ? void 0 : ws.text, Bs = Ds && !Fs && "subscribed" !== Gs && "pending" !== Gs && (0, Zw.subscriptionsSold)() && !(0, gs.isMobileApp)(), [Hs, Ts] = (0, us.useState)(!0);
+      return (0, Ps.jsxs)("div", {
+        className: Es()("StoreTile StoreSuperRankTile", {
+          StoreTileGift: Fs,
+          StoreSuperRankTileUrgent: "recharge" === Gs && ns,
+          StoreSuperRankTileWithChip: os,
+          StoreSuperRankTileGiftReady: "gift" === Gs,
+          StoreHyperRankTile: Ds
         }),
-        ...(0, AF.m)(XN(JN.nameKey)),
+        ...(0, wb.n)(Cs(rs.nameKey)),
         "data-store-item": "superRank",
-        onPointerEnter: wN,
-        onFocus: wN,
-        onClick: LN,
-        children: [iN && (0, dN.jsx)(tf.e, {
+        onPointerEnter: ys,
+        onFocus: ys,
+        onClick: xs,
+        children: [Ds && (0, Ps.jsx)(cb.c, {
           className: "StoreHyperRankTileStage",
-          wearer: TN,
-          active: hN,
+          wearer: Qs,
+          active: Ms,
           turnable: !0
-        }), !iN && (0, dN.jsx)("div", {
+        }), !Ds && (0, Ps.jsx)("div", {
           className: "StoreSuperRankArt",
           style: {
-            backgroundImage: `url(${JN.artUrl})`
+            backgroundImage: `url(${rs.artUrl})`
           }
-        }), ZN && (0, dN.jsx)("div", {
+        }), Fs && (0, Ps.jsx)("div", {
           className: "StoreGiftRibbon"
-        }), (0, dN.jsxs)("div", {
+        }), (0, Ps.jsxs)("div", {
           className: "StoreTileContent",
-          children: [FN && (0, dN.jsx)("span", {
+          children: [os && (0, Ps.jsx)("span", {
             className: "StoreChip StoreChipGift",
-            title: sN,
-            children: sN
-          }), (0, dN.jsx)("div", {
+            title: Is,
+            children: Is
+          }), (0, Ps.jsx)("div", {
             className: "StoreTileTitle StoreSuperRankTitle",
-            children: (0, dN.jsx)(EN.d, {
-              tierId: (0, mN.m)(YN).id
+            children: (0, Ps.jsx)(Xs.c, {
+              tierId: (0, As.f)(ms).id
             })
-          }), ZN && (0, dN.jsx)("div", {
+          }), Fs && (0, Ps.jsx)("div", {
             className: "StoreTilePitch",
-            children: XN("store:giftPitch", {
-              days: GN
+            children: Cs("store:giftPitch", {
+              days: Os
             })
-          }), "recharge" === eN && (0, dN.jsx)(Lf, {
-            daysLeft: VN,
-            totalDays: KN,
-            urgent: ON
-          }), cN && (0, dN.jsx)("div", {
+          }), "recharge" === Gs && (0, Ps.jsx)(xb, {
+            daysLeft: cs,
+            totalDays: Ks,
+            urgent: ns
+          }), es && (0, Ps.jsx)("div", {
             className: "StoreSuperRankMeterArea",
-            children: (0, dN.jsx)("span", {
+            children: (0, Ps.jsx)("span", {
               className: "StoreSuperRankDaysLeft",
-              children: cN
+              children: es
             })
-          }), iN && (0, dN.jsx)(Vf.g, {
-            portrait: RN
-          }), !iN && (0, dN.jsx)(rf, {}), (0, dN.jsxs)("div", {
+          }), Ds && (0, Ps.jsx)(Jb.g, {
+            portrait: ls
+          }), !Ds && (0, Ps.jsx)(Ub, {}), (0, Ps.jsxs)("div", {
             className: "StoreTileActions",
-            children: [oN && (0, dN.jsx)(Qn.e, {
-              onOfferedChange: CN
-            }), (0, Nf.f)(bN.product.tierId, YN) && (0, dN.jsx)(AF.k, {
-              state: eN,
+            children: [Bs && (0, Ps.jsx)(pw.c, {
+              onOfferedChange: Ts
+            }), (0, Gb.d)(zs.product.tierId, ms) && (0, Ps.jsx)(wb.j, {
+              state: Gs,
               item: "superRank",
-              price: bN.price,
-              busy: fN,
-              highlight: rN,
-              quiet: oN && yN,
-              onAct: BN,
-              onNeedRecipient: jN
-            }), "needsRecipient" === eN && (0, dN.jsx)("span", {
+              price: zs.price,
+              busy: Zs,
+              highlight: Us,
+              quiet: Bs && Hs,
+              onAct: qs,
+              onNeedRecipient: ks
+            }), "needsRecipient" === Gs && (0, Ps.jsx)("span", {
               className: "StoreTileNote StoreTileNoteGift",
-              children: XN("store:pickRecipientFirst")
-            }), "recharge" === eN && ON && (0, dN.jsx)("span", {
+              children: Cs("store:pickRecipientFirst")
+            }), "recharge" === Gs && ns && (0, Ps.jsx)("span", {
               className: "StoreTileNote StoreSuperRankEnding",
-              children: 1 === VN ? XN("store:endsInOneDay") : XN("store:endsInDays", {
-                days: VN
+              children: 1 === cs ? Cs("store:endsInOneDay") : Cs("store:endsInDays", {
+                days: cs
               })
             })]
           })]
         })]
       })
     }
-    var jf = eN(1914),
-      Tf = eN(1823),
-      hf = eN(4741);
+    var kb = Gs(1848),
+      Qb = Gs(1760),
+      Mb = Gs(4587);
 
-    function Rf() {
-      return (0, dN.jsx)("span", {
+    function lb() {
+      return (0, Ps.jsx)("span", {
         className: "NewBadge",
         children: "NEW"
       })
     }
-    var Xf = eN(1817),
-      Yf = eN(1918),
-      gf = eN(37488),
-      Jf = eN(4529);
+    var Cb = Gs(1757),
+      mb = Gs(1860),
+      gb = Gs(37396),
+      rb = Gs(4416);
 
-    function wf(NN) {
+    function Db(ss) {
       let {
-        character: nN,
-        drawn: eN,
-        onDrawn: ON
-      } = NN;
-      const VN = (0, tN.useRef)(null),
-        KN = (0, gf.b)(nN);
-      return (0, dN.jsx)("div", {
-        className: uN()("StoreCharacterLive", {
-          StoreCharacterLiveDrawn: eN
+        character: ws,
+        drawn: Gs,
+        onDrawn: ns
+      } = ss;
+      const cs = (0, us.useRef)(null),
+        Ks = (0, gb.e)(ws);
+      return (0, Ps.jsx)("div", {
+        className: Es()("StoreCharacterLive", {
+          StoreCharacterLiveDrawn: Gs
         }),
-        children: (0, dN.jsx)(tN.Suspense, {
+        children: (0, Ps.jsx)(us.Suspense, {
           fallback: null,
-          children: (0, dN.jsx)(Jf.b, {
-            ref: VN,
+          children: (0, Ps.jsx)(rb.e, {
+            ref: cs,
             framing: "store",
-            turntableFromYaw: eN ? KN.yaw : null,
+            turntableFromYaw: Gs ? Ks.yaw : null,
             onReady: () => {
-              var NN, eN;
-              null === (NN = VN.current) || void 0 === NN || NN.setOrbit(KN), null === (eN = VN.current) || void 0 === eN || eN.setAllCosmetics(Yf.c[nN].cosmetics)
+              var ss, Gs;
+              null === (ss = cs.current) || void 0 === ss || ss.setOrbit(Ks), null === (Gs = cs.current) || void 0 === Gs || Gs.setAllCosmetics(mb.d[ws].cosmetics)
             },
-            onDrawn: ON
+            onDrawn: ns
           })
         })
       })
     }
-    var Zf = eN(4614),
-      bf = eN(4622),
-      Gf = eN(4629),
-      sf = eN(4758);
-    const of = {
-      common: "StoreCharacterCardCommon",
-      uncommon: "StoreCharacterCardUncommon",
-      rare: "StoreCharacterCardRare",
-      epic: "StoreCharacterCardEpic",
-      legendary: "StoreCharacterCardLegendary",
-      mythic: "StoreCharacterCardMythic",
-      ultra: "StoreCharacterCardUltra"
-    }, yf = new Set(["infernal", "bubbles", "yeti", "snorkleson", "edgar", "sable", "camilla", "ron", "robin", "seasonPass1SnowmanSet", "seasonPass1JollySweater"]);
+    var yb = Gs(4481),
+      Fb = Gs(4484),
+      zb = Gs(4491),
+      Ob = Gs(4604);
+    const Ib = {
+        common: "StoreCharacterCardCommon",
+        uncommon: "StoreCharacterCardUncommon",
+        rare: "StoreCharacterCardRare",
+        epic: "StoreCharacterCardEpic",
+        legendary: "StoreCharacterCardLegendary",
+        mythic: "StoreCharacterCardMythic",
+        ultra: "StoreCharacterCardUltra"
+      },
+      eb = new Set(["infernal", "bubbles", "yeti", "snorkleson", "edgar", "sable", "camilla", "ron", "robin", "seasonPass1SnowmanSet", "seasonPass1JollySweater"]);
 
-    function Cf(NN) {
-      var nN;
+    function Bb(ss) {
+      var ws;
       let {
-        tile: eN,
-        seasonPass: ON,
-        canGoLive: VN,
-        live: FN,
-        busy: fN,
-        highlight: rN,
-        onLiveStart: LN,
-        onLiveEnd: BN,
-        onOpen: jN,
-        onAct: TN,
-        onNeedRecipient: hN
-      } = NN;
+        tile: Gs,
+        seasonPass: ns,
+        canGoLive: cs,
+        live: os,
+        busy: Zs,
+        highlight: Us,
+        onLiveStart: xs,
+        onLiveEnd: qs,
+        onOpen: ks,
+        onAct: Qs,
+        onNeedRecipient: Ms
+      } = ss;
       const {
-        t: RN
-      } = (0, HN.D)(), {
-        pack: XN,
-        state: YN
-      } = eN, gN = DF.b[XN], JN = (0, DF.d)(XN), iN = (0, WF.o)(XN), wN = SF.f[iN], ZN = yf.has(iN), {
-        tier: bN
-      } = gN, GN = (0, Gf.f)(XN), sN = "legendary" === bN || "mythic" === bN || "ultra" === bN, cN = (0, tN.useRef)(null);
-      (0, Xf.c)(cN, "epic" === bN || sN || ZN);
-      const [oN, yN] = (0, tN.useState)(!1);
-      return !FN && oN && yN(!1), (0, dN.jsxs)("div", {
-        ref: cN,
-        className: uN()("StoreCharacterCard", of [bN], {
-          StoreCharacterCardOwned: "owned" === YN || "recipientOwns" === YN,
-          StoreCharacterCardGift: (0, AF.q)(YN),
-          StoreCharacterCardItem: void 0 === JN
+        t: ls
+      } = (0, bs.B)(), {
+        pack: Cs,
+        state: ms
+      } = Gs, gs = Sj.d[Cs], rs = (0, Sj.e)(Cs), Ds = (0, dj.m)(Cs), ys = Vj.j[Ds], Fs = eb.has(Ds), {
+        tier: zs
+      } = gs, Os = (0, zb.f)(Cs), Is = "legendary" === zs || "mythic" === zs || "ultra" === zs, es = (0, us.useRef)(null);
+      (0, Cb.b)(es, "epic" === zs || Is || Fs);
+      const [Bs, Hs] = (0, us.useState)(!1);
+      return !os && Bs && Hs(!1), (0, Ps.jsxs)("div", {
+        ref: es,
+        className: Es()("StoreCharacterCard", Ib[zs], {
+          StoreCharacterCardOwned: "owned" === ms || "recipientOwns" === ms,
+          StoreCharacterCardGift: (0, wb.p)(ms),
+          StoreCharacterCardItem: void 0 === rs
         }),
-        onPointerMove: NN => {
-          "mouse" !== NN.pointerType || 0 === NN.movementX && 0 === NN.movementY || !VN || FN || void 0 === JN || LN()
+        onPointerMove: ss => {
+          "mouse" !== ss.pointerType || 0 === ss.movementX && 0 === ss.movementY || !cs || os || void 0 === rs || xs()
         },
-        onPointerLeave: BN,
-        children: [(0, dN.jsx)("div", {
+        onPointerLeave: qs,
+        children: [(0, Ps.jsx)("div", {
           className: "StoreCharacterBackdrop",
-          children: wN && (0, dN.jsx)(wN, {
+          children: ys && (0, Ps.jsx)(ys, {
             simple: !0
           })
-        }), sN && (0, dN.jsx)("div", {
+        }), Is && (0, Ps.jsx)("div", {
           className: "StoreCharacterRays"
-        }), (0, dN.jsxs)(SN.LinkPreserveSearch, {
+        }), (0, Ps.jsxs)(Vs.LinkPreserveSearch, {
           className: "StoreCharacterLink",
-          to: (0, jf.f)({
+          to: (0, kb.d)({
             kind: "pack",
-            pack: XN
+            pack: Cs
           }, Date.now()),
-          "data-store-item": XN,
-          onClick: NN => {
-            (0, Tf.c)(NN) && (NN.preventDefault(), jN())
+          "data-store-item": Cs,
+          onClick: ss => {
+            (0, Qb.d)(ss) && (ss.preventDefault(), ks())
           },
-          children: [(0, dN.jsxs)("div", {
+          children: [(0, Ps.jsxs)("div", {
             className: "StoreCharacterStage",
-            children: [(0, dN.jsx)("div", {
+            children: [(0, Ps.jsx)("div", {
               className: "StoreCharacterHalo"
-            }), (0, dN.jsx)("div", {
-              className: uN()("StoreCharacterFigure", {
-                StoreCharacterFigureCovered: oN
+            }), (0, Ps.jsx)("div", {
+              className: Es()("StoreCharacterFigure", {
+                StoreCharacterFigureCovered: Bs
               }),
               style: {
-                backgroundImage: `url(${(0,WF.w)(XN)})`
+                backgroundImage: `url(${(0,dj.y)(Cs)})`
               }
-            }), FN && void 0 !== JN && (0, dN.jsx)(wf, {
-              character: JN,
-              drawn: oN,
+            }), os && void 0 !== rs && (0, Ps.jsx)(Db, {
+              character: rs,
+              drawn: Bs,
               onDrawn: () => {
-                yN(!0)
+                Hs(!0)
               }
             })]
-          }), (0, dN.jsx)("div", {
+          }), (0, Ps.jsx)("div", {
             className: "StoreCharacterName",
-            children: null !== (nN = gN.displayName) && void 0 !== nN ? nN : XN
-          }), (0, dN.jsxs)("div", {
+            children: null !== (ws = gs.displayName) && void 0 !== ws ? ws : Cs
+          }), (0, Ps.jsxs)("div", {
             className: "StoreCharacterTierLine",
-            children: [(0, dN.jsx)(Zf.d, {
-              tier: bN
-            }), GN && (0, dN.jsxs)("span", {
+            children: [(0, Ps.jsx)(yb.d, {
+              tier: zs
+            }), Os && (0, Ps.jsxs)("span", {
               className: "StoreTierLabel StoreCharacterAnimated",
-              children: [(0, dN.jsx)(KN.d, {
+              children: [(0, Ps.jsx)(Ks.e, {
                 name: "film"
-              }), RN("packPerks:badgeAnimated")]
-            }), null !== ON && (0, hf.I)(ON, XN) && (0, dN.jsx)("span", {
+              }), ls("packPerks:badgeAnimated")]
+            }), null !== ns && (0, Mb.M)(ns, Cs) && (0, Ps.jsx)("span", {
               className: "StoreTierLabel StoreCharacterInSeasonPass",
-              children: RN("store:inBlockPass", {
-                emoji: ON.emoji
+              children: ls("store:inBlockPass", {
+                emoji: ns.emoji
               })
             })]
           })]
-        }), (0, dN.jsx)("div", {
+        }), (0, Ps.jsx)("div", {
           className: "StoreCharacterScrim"
-        }), ZN && (0, dN.jsx)("span", {
+        }), Fs && (0, Ps.jsx)("span", {
           className: "StoreCharacterNew",
-          children: (0, dN.jsx)(Rf, {})
-        }), (0, dN.jsx)(bf.c, {
-          pack: XN,
+          children: (0, Ps.jsx)(lb, {})
+        }), (0, Ps.jsx)(Fb.b, {
+          pack: Cs,
           iconOnly: !0,
-          className: uN()({
-            PackAnimatedBadgeBelowOwned: "owned" === YN
+          className: Es()({
+            PackAnimatedBadgeBelowOwned: "owned" === ms
           })
-        }), "owned" === YN && (0, dN.jsx)("span", {
+        }), "owned" === ms && (0, Ps.jsx)("span", {
           className: "StoreCharacterOwned",
-          title: RN("general:owned"),
-          "aria-label": RN("general:owned"),
-          children: (0, dN.jsx)(KN.d, {
+          title: ls("general:owned"),
+          "aria-label": ls("general:owned"),
+          children: (0, Ps.jsx)(Ks.e, {
             name: "check"
           })
-        }), (0, dN.jsx)("div", {
+        }), (0, Ps.jsx)("div", {
           className: "StoreCharacterPlate",
-          children: (0, dN.jsx)(AF.k, {
-            state: YN,
-            item: XN,
-            price: (0, pF.d)(XN),
-            busy: fN,
-            highlight: rN,
-            onAct: TN,
-            onNeedRecipient: hN
+          children: (0, Ps.jsx)(wb.j, {
+            state: ms,
+            item: Cs,
+            price: (0, tj.e)(Cs),
+            busy: Zs,
+            highlight: Us,
+            onAct: Qs,
+            onNeedRecipient: Ms
           })
         })]
       })
     }
 
-    function Mf(NN) {
+    function Hb(ss) {
       let {
-        tiles: nN,
-        busy: eN,
-        highlightItem: ON,
-        onOpen: VN,
-        onAct: uN,
-        onNeedRecipient: KN,
-        livePack: HN,
-        setLivePack: FN
-      } = NN;
-      const [fN] = (0, tN.useState)(EF.m), rN = (0, sf.e)();
-      return (0, dN.jsx)("div", {
+        tiles: ws,
+        busy: Gs,
+        highlightItem: ns,
+        onOpen: cs,
+        onAct: Es,
+        onNeedRecipient: Ks,
+        livePack: bs,
+        setLivePack: os
+      } = ss;
+      const [Zs] = (0, us.useState)(Xj.h), Us = (0, Ob.e)();
+      return (0, Ps.jsx)("div", {
         className: "StoreCharacterGrid",
-        children: nN.map((NN => (0, dN.jsx)(Cf, {
-          tile: NN,
-          seasonPass: rN,
-          canGoLive: !fN,
-          live: HN === NN.pack,
-          busy: eN,
-          highlight: ON === NN.pack,
+        children: ws.map((ss => (0, Ps.jsx)(Bb, {
+          tile: ss,
+          seasonPass: Us,
+          canGoLive: !Zs,
+          live: bs === ss.pack,
+          busy: Gs,
+          highlight: ns === ss.pack,
           onLiveStart: () => {
-            FN(NN.pack)
+            os(ss.pack)
           },
           onLiveEnd: () => {
-            FN((nN => nN === NN.pack ? null : nN))
+            os((ws => ws === ss.pack ? null : ws))
           },
           onOpen: () => {
-            VN(NN.pack)
+            cs(ss.pack)
           },
           onAct: () => {
-            uN(NN.pack)
+            Es(ss.pack)
           },
-          onNeedRecipient: KN
-        }, NN.pack)))
+          onNeedRecipient: Ks
+        }, ss.pack)))
       })
     }
-    var Df = eN(37502);
+    var Tb = Gs(37412);
 
-    function pf(NN) {
+    function hb(ss) {
       let {
-        title: nN
-      } = NN;
-      return (0, dN.jsx)("h2", {
+        title: ws
+      } = ss;
+      return (0, Ps.jsx)("h2", {
         className: "StoreSectionDivider",
-        children: (0, dN.jsx)("span", {
+        children: (0, Ps.jsx)("span", {
           className: "StoreSectionDividerTitle",
-          children: nN
+          children: ws
         })
       })
     }
 
-    function vf(NN) {
+    function Sb(ss) {
       let {
-        mountAtOnce: nN,
-        children: eN
-      } = NN;
-      const ON = (0, tN.useRef)(null),
-        [VN, uN] = (0, tN.useState)(nN),
-        KN = (0, Df.d)();
-      return (0, tN.useLayoutEffect)((() => {
-        const NN = ON.current;
-        NN && NN.getBoundingClientRect().top < NN.parentElement.getBoundingClientRect().bottom && uN(!0)
-      }), []), VN || KN ? (0, dN.jsx)(dN.Fragment, {
-        children: eN
-      }) : (0, dN.jsx)("div", {
-        ref: ON
+        mountAtOnce: ws,
+        children: Gs
+      } = ss;
+      const ns = (0, us.useRef)(null),
+        [cs, Es] = (0, us.useState)(ws),
+        Ks = (0, Tb.c)();
+      return (0, us.useLayoutEffect)((() => {
+        const ss = ns.current;
+        ss && ss.getBoundingClientRect().top < ss.parentElement.getBoundingClientRect().bottom && Es(!0)
+      }), []), cs || Ks ? (0, Ps.jsx)(Ps.Fragment, {
+        children: Gs
+      }) : (0, Ps.jsx)("div", {
+        ref: ns
       })
     }
 
-    function If(NN) {
+    function tb(ss) {
       let {
-        layout: nN,
-        mountAtOnce: eN,
-        bundleGift: ON,
-        superRankTotalDays: VN,
-        busy: uN,
-        highlightItem: KN,
-        onOpen: FN,
-        onAct: fN,
-        onNeedRecipient: rN,
-        dailyDropTile: LN,
-        dealBanner: BN,
-        rankWearer: jN,
-        portrait: TN
-      } = NN;
+        layout: ws,
+        mountAtOnce: Gs,
+        bundleGift: ns,
+        superRankTotalDays: cs,
+        busy: Es,
+        highlightItem: Ks,
+        onOpen: os,
+        onAct: Zs,
+        onNeedRecipient: Us,
+        dailyDropTile: xs,
+        dealBanner: qs,
+        rankWearer: ks,
+        portrait: Qs
+      } = ss;
       const {
-        t: hN
-      } = (0, HN.D)(), RN = nN.packs.filter((NN => void 0 === (0, DF.d)(NN.pack) && !(0, DF.h)(NN.pack))), XN = nN.packs.filter((NN => void 0 !== (0, DF.d)(NN.pack))), YN = nN.packs.filter((NN => (0, DF.h)(NN.pack))), [gN, JN] = (0, tN.useState)(null), iN = null === gN;
-      return (0, dN.jsxs)(dN.Fragment, {
-        children: [(0, dN.jsx)(Mn.b, {
+        t: Ms
+      } = (0, bs.B)(), ls = ws.packs.filter((ss => void 0 === (0, Sj.e)(ss.pack) && !(0, Sj.g)(ss.pack))), Cs = ws.packs.filter((ss => void 0 !== (0, Sj.e)(ss.pack))), ms = ws.packs.filter((ss => (0, Sj.g)(ss.pack))), [gs, rs] = (0, us.useState)(null), Ds = null === gs;
+      return (0, Ps.jsxs)(Ps.Fragment, {
+        children: [(0, Ps.jsx)(Tw.b, {
           className: "StoreSuperGems",
-          gift: ON,
-          highlightSku: KN,
-          leadingTile: LN,
-          afterLeadingTile: BN
-        }), null !== nN.superRank && (0, dN.jsxs)(dN.Fragment, {
-          children: [(0, dN.jsx)(pf, {
-            title: hN("store:rank")
-          }), (0, dN.jsx)(Bf, {
-            state: nN.superRank.state,
-            urgent: nN.superRank.urgent,
-            daysLeft: nN.superRankDaysLeft,
-            totalDays: VN,
-            recipientHasSuperRank: nN.recipientHasSuperRank,
-            wearer: jN,
-            live: iN,
-            portrait: TN,
-            busy: uN,
-            highlight: "superRank" === KN,
+          gift: ns,
+          highlightSku: Ks,
+          leadingTile: xs,
+          afterLeadingTile: qs
+        }), null !== ws.superRank && (0, Ps.jsxs)(Ps.Fragment, {
+          children: [(0, Ps.jsx)(hb, {
+            title: Ms("store:rank")
+          }), (0, Ps.jsx)(qb, {
+            state: ws.superRank.state,
+            urgent: ws.superRank.urgent,
+            daysLeft: ws.superRankDaysLeft,
+            totalDays: cs,
+            recipientHasSuperRank: ws.recipientHasSuperRank,
+            wearer: ks,
+            live: Ds,
+            portrait: Qs,
+            busy: Es,
+            highlight: "superRank" === Ks,
             onOpen: () => {
-              FN("superRank")
+              os("superRank")
             },
             onAct: () => {
-              fN("superRank")
+              Zs("superRank")
             },
-            onNeedRecipient: rN
+            onNeedRecipient: Us
           })]
-        }), (0, dN.jsxs)(vf, {
-          mountAtOnce: eN,
-          children: [RN.length > 0 && (0, dN.jsxs)(dN.Fragment, {
-            children: [(0, dN.jsx)(pf, {
-              title: hN("store:bundles")
-            }), (0, dN.jsx)("div", {
+        }), (0, Ps.jsxs)(Sb, {
+          mountAtOnce: Gs,
+          children: [ls.length > 0 && (0, Ps.jsxs)(Ps.Fragment, {
+            children: [(0, Ps.jsx)(hb, {
+              title: Ms("store:bundles")
+            }), (0, Ps.jsx)("div", {
               className: "StorePackGrid",
-              children: RN.map((NN => (0, dN.jsx)(AF.d, {
-                pack: NN.pack,
-                state: NN.state,
-                busy: uN,
+              children: ls.map((ss => (0, Ps.jsx)(wb.b, {
+                pack: ss.pack,
+                state: ss.state,
+                busy: Es,
                 onOpen: () => {
-                  FN(NN.pack)
+                  os(ss.pack)
                 },
                 onAct: () => {
-                  fN(NN.pack)
+                  Zs(ss.pack)
                 },
-                onNeedRecipient: rN
-              }, NN.pack)))
+                onNeedRecipient: Us
+              }, ss.pack)))
             })]
-          }), (0, dN.jsxs)(vf, {
-            mountAtOnce: eN,
-            children: [(0, dN.jsx)(pf, {
-              title: hN("store:characters")
-            }), (0, dN.jsx)(Mf, {
-              tiles: XN,
-              busy: uN,
-              highlightItem: KN,
-              onOpen: FN,
-              onAct: fN,
-              onNeedRecipient: rN,
-              livePack: gN,
-              setLivePack: JN
-            }), YN.length > 0 && (0, dN.jsxs)(dN.Fragment, {
-              children: [(0, dN.jsx)(pf, {
-                title: hN("store:premiumItems")
-              }), (0, dN.jsx)(Mf, {
-                tiles: YN,
-                busy: uN,
-                highlightItem: KN,
-                onOpen: FN,
-                onAct: fN,
-                onNeedRecipient: rN,
-                livePack: gN,
-                setLivePack: JN
+          }), (0, Ps.jsxs)(Sb, {
+            mountAtOnce: Gs,
+            children: [(0, Ps.jsx)(hb, {
+              title: Ms("store:characters")
+            }), (0, Ps.jsx)(Hb, {
+              tiles: Cs,
+              busy: Es,
+              highlightItem: Ks,
+              onOpen: os,
+              onAct: Zs,
+              onNeedRecipient: Us,
+              livePack: gs,
+              setLivePack: rs
+            }), ms.length > 0 && (0, Ps.jsxs)(Ps.Fragment, {
+              children: [(0, Ps.jsx)(hb, {
+                title: Ms("store:premiumItems")
+              }), (0, Ps.jsx)(Hb, {
+                tiles: ms,
+                busy: Es,
+                highlightItem: Ks,
+                onOpen: os,
+                onAct: Zs,
+                onNeedRecipient: Us,
+                livePack: gs,
+                setLivePack: rs
               })]
             })]
           })]
@@ -9522,457 +9523,457 @@ export const modules = {
       })
     }
 
-    function Sf(NN) {
+    function Rb(ss) {
       let {
-        giftName: nN,
-        onChooseRecipient: eN
-      } = NN;
+        giftName: ws,
+        onChooseRecipient: Gs
+      } = ss;
       const {
-        t: tN
-      } = (0, HN.D)();
-      return nN ? (0, dN.jsxs)("span", {
+        t: us
+      } = (0, bs.B)();
+      return ws ? (0, Ps.jsxs)("span", {
         className: "StoreDetailRecipient",
-        title: tN("store:giftFor", {
-          name: nN
+        title: us("store:giftFor", {
+          name: ws
         }),
-        children: [QF.d, " ", tN("store:giftFor", {
-          name: nN
+        children: [vj.b, " ", us("store:giftFor", {
+          name: ws
         })]
-      }) : (0, dN.jsxs)("div", {
-        ...(0, fN.kb)(),
+      }) : (0, Ps.jsxs)("div", {
+        ...(0, Zs.lb)(),
         className: "StoreDetailRecipient StoreDetailRecipientChoose",
-        onClick: eN,
-        children: [QF.d, " ", tN("store:chooseRecipient")]
+        onClick: Gs,
+        children: [vj.b, " ", us("store:chooseRecipient")]
       })
     }
 
-    function kf(NN) {
-      return (0, mN.e)(Date.now()) ? (0, dN.jsx)(Qf, {
-        ...NN
-      }) : (0, dN.jsx)(Uf, {
-        ...NN
+    function Wb(ss) {
+      return (0, As.c)(Date.now()) ? (0, Ps.jsx)(Lb, {
+        ...ss
+      }) : (0, Ps.jsx)(Vb, {
+        ...ss
       })
     }
 
-    function Uf(NN) {
+    function Vb(ss) {
       let {
-        state: nN,
-        wearer: eN,
-        mode: tN,
-        giftName: ON,
-        busy: VN,
-        highlight: uN,
-        purchaseError: KN,
-        onBack: FN,
-        onChooseRecipient: fN,
-        onAct: rN
-      } = NN;
+        state: ws,
+        wearer: Gs,
+        mode: us,
+        giftName: ns,
+        busy: cs,
+        highlight: Es,
+        purchaseError: Ks,
+        onBack: os,
+        onChooseRecipient: Zs,
+        onAct: Us
+      } = ss;
       const {
-        t: LN
-      } = (0, HN.D)(), BN = kn("gift" !== tN);
-      return (0, dN.jsx)(ff, {
-        tierId: PN.q.id,
-        wearer: eN,
-        onBack: FN,
-        recipient: "gift" === tN && (0, dN.jsx)(Sf, {
-          giftName: ON,
-          onChooseRecipient: fN
+        t: xs
+      } = (0, bs.B)(), qs = Vw("gift" !== us);
+      return (0, Ps.jsx)(Zb, {
+        tierId: Ns.p.id,
+        wearer: Gs,
+        onBack: os,
+        recipient: "gift" === us && (0, Ps.jsx)(Rb, {
+          giftName: ns,
+          onChooseRecipient: Zs
         }),
-        cta: (0, dN.jsx)(AF.k, {
-          state: nN,
+        cta: (0, Ps.jsx)(wb.j, {
+          state: ws,
           item: "superRank",
-          price: (0, EN.u)(Date.now()).price,
-          busy: VN,
-          highlight: uN,
-          onAct: rN,
-          onNeedRecipient: fN
+          price: (0, Xs.p)(Date.now()).price,
+          busy: cs,
+          highlight: Es,
+          onAct: Us,
+          onNeedRecipient: Zs
         }),
-        afterCta: (0, dN.jsxs)(dN.Fragment, {
-          children: [BN && (0, dN.jsx)("span", {
+        afterCta: (0, Ps.jsxs)(Ps.Fragment, {
+          children: [qs && (0, Ps.jsx)("span", {
             className: "StoreTileNote",
-            children: BN.text
-          }), (null === BN || void 0 === BN ? void 0 : BN.manageUrl) && (0, dN.jsx)("a", {
+            children: qs.text
+          }), (null === qs || void 0 === qs ? void 0 : qs.manageUrl) && (0, Ps.jsx)("a", {
             className: "StoreTileNote StoreManageSubscription",
-            href: BN.manageUrl,
+            href: qs.manageUrl,
             target: "_blank",
             rel: "noreferrer",
-            onClick: NN => {
-              (0, wn.e)(NN, BN.manageUrl)
+            onClick: ss => {
+              (0, yw.e)(ss, qs.manageUrl)
             },
-            children: LN("payments:manageSubscription")
-          }), KN && (0, dN.jsx)("span", {
+            children: xs("payments:manageSubscription")
+          }), Ks && (0, Ps.jsx)("span", {
             className: "StoreTileNote StoreTileNoteError",
-            children: LN(KN)
+            children: xs(Ks)
           })]
         })
       })
     }
 
-    function Qf(NN) {
+    function Lb(ss) {
       let {
-        state: nN,
-        daysLeft: eN,
-        wearer: ON,
-        mode: VN,
-        giftName: uN,
-        busy: KN,
-        highlight: FN,
-        purchaseError: fN,
-        onBack: rN,
-        onChooseRecipient: LN,
-        onAct: BN
-      } = NN;
+        state: ws,
+        daysLeft: Gs,
+        wearer: ns,
+        mode: cs,
+        giftName: Es,
+        busy: Ks,
+        highlight: os,
+        purchaseError: Zs,
+        onBack: Us,
+        onChooseRecipient: xs,
+        onAct: qs
+      } = ss;
       const {
-        t: jN
-      } = (0, HN.D)(), TN = Date.now(), hN = "gift" !== VN, RN = hN && "subscribed" === nN, XN = hN && !RN && "pending" !== nN && (0, Fn.subscriptionsSold)(), [YN, gN] = (0, tN.useState)(!0);
-      return (0, dN.jsx)(ff, {
-        tierId: PN.f.id,
-        wearer: ON,
-        onBack: rN,
-        recipient: !hN && (0, dN.jsx)(Sf, {
-          giftName: uN,
-          onChooseRecipient: LN
+        t: ks
+      } = (0, bs.B)(), Qs = Date.now(), Ms = "gift" !== cs, ls = Ms && "subscribed" === ws, Cs = Ms && !ls && "pending" !== ws && (0, Zw.subscriptionsSold)(), [ms, gs] = (0, us.useState)(!0);
+      return (0, Ps.jsx)(Zb, {
+        tierId: Ns.e.id,
+        wearer: ns,
+        onBack: Us,
+        recipient: !Ms && (0, Ps.jsx)(Rb, {
+          giftName: Es,
+          onChooseRecipient: xs
         }),
-        cta: (0, dN.jsxs)(dN.Fragment, {
-          children: ["recharge" === nN && eN > 0 && (0, dN.jsx)("span", {
+        cta: (0, Ps.jsxs)(Ps.Fragment, {
+          children: ["recharge" === ws && Gs > 0 && (0, Ps.jsx)("span", {
             className: "StoreTileNote StoreDetailNote",
-            children: df(jN, eN)
-          }), XN && (0, dN.jsx)(Qn.e, {
-            onOfferedChange: gN
-          }), hN && (0, dN.jsx)(pn, {
+            children: Pb(ks, Gs)
+          }), Cs && (0, Ps.jsx)(pw.c, {
+            onOfferedChange: gs
+          }), Ms && (0, Ps.jsx)(Sw, {
             showing: !0
-          }), !RN && (0, Nf.f)(PN.f.id, TN) && (0, dN.jsx)(AF.k, {
-            state: nN,
+          }), !ls && (0, Gb.d)(Ns.e.id, Qs) && (0, Ps.jsx)(wb.j, {
+            state: ws,
             item: "superRank",
-            price: (0, EN.u)(TN).price,
-            busy: KN,
-            highlight: FN,
-            quiet: XN && YN,
-            onAct: BN,
-            onNeedRecipient: LN
+            price: (0, Xs.p)(Qs).price,
+            busy: Ks,
+            highlight: os,
+            quiet: Cs && ms,
+            onAct: qs,
+            onNeedRecipient: xs
           })]
         }),
-        afterCta: fN && (0, dN.jsx)("span", {
+        afterCta: Zs && (0, Ps.jsx)("span", {
           className: "StoreTileNote StoreDetailNote StoreTileNoteError",
-          children: jN(fN)
+          children: ks(Zs)
         })
       })
     }
-    var lf = eN(4521);
-    var xf = eN(4283);
+    var pb = Gs(4402);
+    var vb = Gs(4181);
 
-    function af(NN) {
+    function Yb(ss) {
       let {
-        state: nN,
-        view: eN,
-        claiming: ON,
-        onOpen: VN
-      } = NN;
+        state: ws,
+        view: Gs,
+        claiming: ns,
+        onOpen: cs
+      } = ss;
       const {
-        t: KN
-      } = (0, HN.D)(), rN = (0, tN.useRef)(null), LN = "ready" === eN.kind;
-      return (0, Xf.c)(rN, LN), (0, dN.jsxs)("div", {
-        ref: rN,
-        className: uN()("DailyDropTile", {
-          DailyDropTileReady: LN
+        t: Ks
+      } = (0, bs.B)(), Us = (0, us.useRef)(null), xs = "ready" === Gs.kind;
+      return (0, Cb.b)(Us, xs), (0, Ps.jsxs)("div", {
+        ref: Us,
+        className: Es()("DailyDropTile", {
+          DailyDropTileReady: xs
         }),
-        children: [LN && (0, dN.jsx)(FN.c, {
+        children: [xs && (0, Ps.jsx)(os.d, {
           top: "0.25rem",
           right: "0.25rem"
-        }), (0, dN.jsx)("div", {
+        }), (0, Ps.jsx)("div", {
           className: "DailyDropTileTitle",
-          children: KN("dailyDrop:name")
-        }), (0, dN.jsxs)("div", {
+          children: Ks("dailyDrop:name")
+        }), (0, Ps.jsxs)("div", {
           className: "DailyDropTileArt",
-          children: [(0, dN.jsx)(xf.b, {
+          children: [(0, Ps.jsx)(vb.d, {
             className: "DailyDropTileBlock"
-          }), (0, dN.jsxs)("div", {
+          }), (0, Ps.jsxs)("div", {
             className: "DailyDropTileInfo SmallTextLight",
-            children: [(0, dN.jsx)("span", {
-              children: KN("dailyDrop:basicItems")
-            }), " ", (0, dN.jsx)("span", {
-              children: KN("dailyDrop:collected", {
-                count: nN.collected.length,
-                total: nN.total
+            children: [(0, Ps.jsx)("span", {
+              children: Ks("dailyDrop:basicItems")
+            }), " ", (0, Ps.jsx)("span", {
+              children: Ks("dailyDrop:collected", {
+                count: ws.collected.length,
+                total: ws.total
               })
             })]
           })]
-        }), "ready" === eN.kind && (0, dN.jsx)(fN.m, {
+        }), "ready" === Gs.kind && (0, Ps.jsx)(Zs.q, {
           className: "DailyDropTileOpen",
-          onClick: VN,
-          loading: ON,
-          children: KN("dailyDrop:open")
-        }), "waiting" === eN.kind && (0, dN.jsx)("div", {
+          onClick: cs,
+          loading: ns,
+          children: Ks("dailyDrop:open")
+        }), "waiting" === Gs.kind && (0, Ps.jsx)("div", {
           className: "DailyDropTileWait SmallTextBold",
-          children: KN("dailyDrop:nextIn", {
-            count: eN.hours
+          children: Ks("dailyDrop:nextIn", {
+            count: Gs.hours
           })
         })]
       })
     }
-    var Pf = eN(3064),
-      Ef = eN(2725);
-    const mf = Math.PI / 180;
+    var ab = Gs(2930),
+      fb = Gs(2608);
+    const Nb = Math.PI / 180;
 
-    function Wf(NN) {
-      return NN / (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 24) * 2 * Math.PI
+    function Xb(ss) {
+      return ss / (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 24) * 2 * Math.PI
     }
 
-    function zf(NN, nN) {
-      let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 24;
-      const tN = (NN / (2 * Math.PI / eN) % eN + eN) % eN;
-      let ON = null,
-        VN = 1 / 0;
-      for (let uN = 0; uN < eN; uN++) {
-        if (!nN[uN]) continue;
-        const NN = Math.abs(uN - tN),
-          KN = Math.min(NN, eN - NN);
-        KN < VN && (ON = uN, VN = KN)
+    function Ab(ss, ws) {
+      let Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 24;
+      const us = (ss / (2 * Math.PI / Gs) % Gs + Gs) % Gs;
+      let ns = null,
+        cs = 1 / 0;
+      for (let Es = 0; Es < Gs; Es++) {
+        if (!ws[Es]) continue;
+        const ss = Math.abs(Es - us),
+          Ks = Math.min(ss, Gs - ss);
+        Ks < cs && (ns = Es, cs = Ks)
       }
-      return ON
+      return ns
     }
 
-    function qf(NN, nN) {
-      let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 24;
-      const tN = zf(NN, nN, eN);
-      if (null === tN) return NN;
-      const ON = Wf(tN, eN) - NN;
-      return NN + ON - 2 * Math.PI * Math.round(ON / (2 * Math.PI))
+    function db(ss, ws) {
+      let Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 24;
+      const us = Ab(ss, ws, Gs);
+      if (null === us) return ss;
+      const ns = Xb(us, Gs) - ss;
+      return ss + ns - 2 * Math.PI * Math.round(ns / (2 * Math.PI))
     }
-    const Af = 32;
+    const ib = 32;
 
-    function Nr(NN) {
-      if (0 === NN.width || 0 === NN.height) return !0;
-      const nN = document.createElement("canvas");
-      nN.width = Af, nN.height = Af;
-      const eN = nN.getContext("2d", {
+    function so(ss) {
+      if (0 === ss.width || 0 === ss.height) return !0;
+      const ws = document.createElement("canvas");
+      ws.width = ib, ws.height = ib;
+      const Gs = ws.getContext("2d", {
         willReadFrequently: !0
       });
-      if (!eN) return !0;
-      eN.drawImage(NN, 0, 0, Af, Af);
+      if (!Gs) return !0;
+      Gs.drawImage(ss, 0, 0, ib, ib);
       const {
-        data: tN
-      } = eN.getImageData(0, 0, Af, Af);
-      for (let ON = 3; ON < tN.length; ON += 4)
-        if (tN[ON] > 0) return !1;
+        data: us
+      } = Gs.getImageData(0, 0, ib, ib);
+      for (let ns = 3; ns < us.length; ns += 4)
+        if (us[ns] > 0) return !1;
       return !0
     }
 
-    function nr(NN) {
-      NN.width = 0, NN.height = 0
+    function wo(ss) {
+      ss.width = 0, ss.height = 0
     }
 
-    function er() {
+    function Go() {
       return "hidden" === document.visibilityState
     }
-    async function tr(NN) {
-      let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => 1e3;
+    async function uo(ss) {
+      let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => 1e3;
       for (;;) {
-        await (er() ? new Promise((NN => {
-          const nN = () => {
-            er() || (document.removeEventListener("visibilitychange", nN), NN())
+        await (Go() ? new Promise((ss => {
+          const ws = () => {
+            Go() || (document.removeEventListener("visibilitychange", ws), ss())
           };
-          document.addEventListener("visibilitychange", nN)
+          document.addEventListener("visibilitychange", ws)
         })) : Promise.resolve());
-        const eN = Math.min(nN(), 1e3);
-        if (eN <= 0) return null;
-        const tN = await NN.captureFrame(eN);
-        if (null !== tN || !er()) return null !== tN && Nr(tN) ? (nr(tN), null) : tN
+        const Gs = Math.min(ws(), 1e3);
+        if (Gs <= 0) return null;
+        const us = await ss.captureFrame(Gs);
+        if (null !== us || !Go()) return null !== us && so(us) ? (wo(us), null) : us
       }
     }
-    async function Or(NN, nN) {
-      const eN = performance.now();
-      let tN = 0,
-        ON = er() ? eN : null;
-      const VN = () => {
-          er() ? ON ??= performance.now() : null !== ON && (tN += performance.now() - ON, ON = null)
+    async function no(ss, ws) {
+      const Gs = performance.now();
+      let us = 0,
+        ns = Go() ? Gs : null;
+      const cs = () => {
+          Go() ? ns ??= performance.now() : null !== ns && (us += performance.now() - ns, ns = null)
         },
-        uN = () => {
-          const NN = performance.now();
-          return 3e3 - (NN - eN - tN - (null === ON ? 0 : NN - ON))
+        Es = () => {
+          const ss = performance.now();
+          return 3e3 - (ss - Gs - us - (null === ns ? 0 : ss - ns))
         };
-      document.addEventListener("visibilitychange", VN);
+      document.addEventListener("visibilitychange", cs);
       try {
-        let eN = await tr(NN);
-        for (; null === eN && nN() && uN() > 0;) eN = await tr(NN, uN);
-        return eN
+        let Gs = await uo(ss);
+        for (; null === Gs && ws() && Es() > 0;) Gs = await uo(ss, Es);
+        return Gs
       } finally {
-        document.removeEventListener("visibilitychange", VN)
+        document.removeEventListener("visibilitychange", cs)
       }
     }
-    var Vr = eN(3953);
+    var co = Gs(3841);
 
-    function ur(NN) {
+    function Eo(ss) {
       let {
-        cosmetics: nN
-      } = NN;
-      return (0, dN.jsx)("div", {
+        cosmetics: ws
+      } = ss;
+      return (0, Ps.jsx)("div", {
         className: "DailyDropRevealHead",
-        children: (0, dN.jsx)(Vr.e, {
-          cosmetics: nN
+        children: (0, Ps.jsx)(co.e, {
+          cosmetics: ws
         })
       })
     }
 
-    function Kr(NN) {
+    function Jo(ss) {
       let {
-        worn: nN,
-        eO: eN,
-        tO: ON,
-        prompting: VN,
-        className: FN
-      } = NN;
+        worn: ws,
+        au: Gs,
+        fu: ns,
+        prompting: cs,
+        className: os
+      } = ss;
       const {
-        t: fN
-      } = (0, HN.D)(), rN = (0, tN.useRef)(null), [LN, BN] = (0, tN.useState)(null), [jN, TN] = (0, tN.useState)(!1), [hN, RN] = (0, tN.useState)(!1), XN = (0, tN.useRef)([]), YN = (0, tN.useRef)(null), gN = (0, tN.useRef)(0), JN = (0, tN.useRef)(null), iN = (0, tN.useRef)(!0), wN = (0, tN.useCallback)((() => {
-        const NN = YN.current,
-          nN = XN.current,
-          eN = zf(gN.current, nN),
-          tN = null === eN ? null : nN[eN],
-          ON = null === NN || void 0 === NN ? void 0 : NN.getContext("2d");
-        NN && tN && ON && (NN.width === tN.width && NN.height === tN.height || (NN.width = tN.width, NN.height = tN.height), ON.clearRect(0, 0, NN.width, NN.height), ON.drawImage(tN, 0, 0))
+        t: Zs
+      } = (0, bs.B)(), Us = (0, us.useRef)(null), [xs, qs] = (0, us.useState)(null), [ks, Qs] = (0, us.useState)(!1), [Ms, ls] = (0, us.useState)(!1), Cs = (0, us.useRef)([]), ms = (0, us.useRef)(null), gs = (0, us.useRef)(0), rs = (0, us.useRef)(null), Ds = (0, us.useRef)(!0), ys = (0, us.useCallback)((() => {
+        const ss = ms.current,
+          ws = Cs.current,
+          Gs = Ab(gs.current, ws),
+          us = null === Gs ? null : ws[Gs],
+          ns = null === ss || void 0 === ss ? void 0 : ss.getContext("2d");
+        ss && us && ns && (ss.width === us.width && ss.height === us.height || (ss.width = us.width, ss.height = us.height), ns.clearRect(0, 0, ss.width, ss.height), ns.drawImage(us, 0, 0))
       }), []);
-      async function ZN(NN, nN) {
-        const eN = performance.now(),
-          tN = () => rN.current === NN;
-        let ON = 0;
-        for (const VN of function() {
-            let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 24;
-            const nN = [],
-              eN = new Set;
-            for (let tN = NN / 2; tN >= 1 && Number.isInteger(tN); tN /= 2)
-              for (let ON = 0; ON < NN; ON += tN) eN.has(ON) || (eN.add(ON), nN.push(ON));
-            for (let tN = 0; tN < NN; tN++) eN.has(tN) || nN.push(tN);
-            return nN
+      async function Fs(ss, ws) {
+        const Gs = performance.now(),
+          us = () => Us.current === ss;
+        let ns = 0;
+        for (const cs of function() {
+            let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 24;
+            const ws = [],
+              Gs = new Set;
+            for (let us = ss / 2; us >= 1 && Number.isInteger(us); us /= 2)
+              for (let ns = 0; ns < ss; ns += us) Gs.has(ns) || (Gs.add(ns), ws.push(ns));
+            for (let us = 0; us < ss; us++) Gs.has(us) || ws.push(us);
+            return ws
           }()) {
-          if (!tN()) break;
-          NN.turnCamera(Wf(VN));
-          const eN = 0 === VN ? await Or(nN, tN) : await tr(nN);
-          if (!tN()) {
-            null !== eN && nr(eN);
+          if (!us()) break;
+          ss.turnCamera(Xb(cs));
+          const Gs = 0 === cs ? await no(ws, us) : await uo(ws);
+          if (!us()) {
+            null !== Gs && wo(Gs);
             break
           }
-          if (null !== eN) XN.current[VN] = eN, ON++, 0 === VN && BN("stills");
-          else if (0 === VN) break
+          if (null !== Gs) Cs.current[cs] = Gs, ns++, 0 === cs && qs("stills");
+          else if (0 === cs) break
         }
-        ON > 0 && console.info(`Lucky Skin Block's Before: ${ON} stills in ${Math.round(performance.now()-eN)} ms`)
+        ns > 0 && console.info(`Lucky Skin Block's Before: ${ns} stills in ${Math.round(performance.now()-Gs)} ms`)
       }
 
-      function GN(NN) {
-        var nN, eN;
-        (null === (nN = JN.current) || void 0 === nN ? void 0 : nN.pointerId) === NN.pointerId && (JN.current = null, iN.current || (gN.current = qf(gN.current, XN.current), wN(), null === (eN = rN.current) || void 0 === eN || eN.turnCamera(gN.current)))
-      }(0, tN.useEffect)((() => {
-        "stills" === LN && wN()
-      }), [LN, wN]), (0, tN.useEffect)((() => () => {
-        for (const NN of XN.current) NN && nr(NN);
-        XN.current = []
+      function Os(ss) {
+        var ws, Gs;
+        (null === (ws = rs.current) || void 0 === ws ? void 0 : ws.pointerId) === ss.pointerId && (rs.current = null, Ds.current || (gs.current = db(gs.current, Cs.current), ys(), null === (Gs = Us.current) || void 0 === Gs || Gs.turnCamera(gs.current)))
+      }(0, us.useEffect)((() => {
+        "stills" === xs && ys()
+      }), [xs, ys]), (0, us.useEffect)((() => () => {
+        for (const ss of Cs.current) ss && wo(ss);
+        Cs.current = []
       }), []);
-      const sN = VN && !hN,
-        cN = sN ? {
-          onPointerDown: NN => {
-            null === JN.current && (NN.currentTarget.setPointerCapture(NN.pointerId), JN.current = {
-              pointerId: NN.pointerId,
-              startX: NN.clientX,
-              startTurn: gN.current
+      const Is = cs && !Ms,
+        es = Is ? {
+          onPointerDown: ss => {
+            null === rs.current && (ss.currentTarget.setPointerCapture(ss.pointerId), rs.current = {
+              pointerId: ss.pointerId,
+              startX: ss.clientX,
+              startTurn: gs.current
             })
           },
-          onPointerMove: NN => {
-            const nN = JN.current;
-            var eN;
-            null !== nN && nN.pointerId === NN.pointerId && (gN.current = nN.startTurn - (NN.clientX - nN.startX) * mf, wN(), iN.current || null === (eN = rN.current) || void 0 === eN || eN.turnCamera(gN.current))
+          onPointerMove: ss => {
+            const ws = rs.current;
+            var Gs;
+            null !== ws && ws.pointerId === ss.pointerId && (gs.current = ws.startTurn - (ss.clientX - ws.startX) * Nb, ys(), Ds.current || null === (Gs = Us.current) || void 0 === Gs || Gs.turnCamera(gs.current))
           },
-          onPointerUp: GN,
-          onPointerCancel: GN
+          onPointerUp: Os,
+          onPointerCancel: Os
         } : {};
-      return (0, dN.jsxs)("div", {
-        className: uN()("DailyDropRevealFigures", {
-          DailyDropRevealFiguresTurnable: sN
-        }, FN),
-        children: [(0, dN.jsxs)("div", {
+      return (0, Ps.jsxs)("div", {
+        className: Es()("DailyDropRevealFigures", {
+          DailyDropRevealFiguresTurnable: Is
+        }, os),
+        children: [(0, Ps.jsxs)("div", {
           className: "DailyDropRevealFigure",
-          children: [(0, dN.jsxs)("div", {
+          children: [(0, Ps.jsxs)("div", {
             className: "DailyDropRevealFigureArt",
-            ...cN,
-            children: ["stills" === LN && (0, dN.jsx)("canvas", {
-              ref: YN,
+            ...es,
+            children: ["stills" === xs && (0, Ps.jsx)("canvas", {
+              ref: ms,
               className: "DailyDropRevealBeforeStill"
-            }), "head" === LN && (0, dN.jsx)(ur, {
-              cosmetics: nN
-            }), null === LN && (0, dN.jsx)(bN.c, {})]
-          }), (0, dN.jsx)("span", {
+            }), "head" === xs && (0, Ps.jsx)(Eo, {
+              cosmetics: ws
+            }), null === xs && (0, Ps.jsx)(zs.d, {})]
+          }), (0, Ps.jsx)("span", {
             className: "DailyDropRevealFigureLabel SmallTextBold",
-            children: fN("dailyDrop:before")
+            children: Zs("dailyDrop:before")
           })]
-        }), (0, dN.jsx)(KN.d, {
+        }), (0, Ps.jsx)(Ks.e, {
           name: "arrow-right",
           className: "DailyDropRevealArrow"
-        }), (0, dN.jsxs)("div", {
+        }), (0, Ps.jsxs)("div", {
           className: "DailyDropRevealFigure DailyDropRevealAfter",
-          children: [(0, dN.jsxs)("div", {
+          children: [(0, Ps.jsxs)("div", {
             className: "DailyDropRevealFigureArt",
-            children: [(0, dN.jsx)("div", {
-              className: uN()("DailyDropRevealLive", {
-                DailyDropRevealLiveDrawn: jN
+            children: [(0, Ps.jsx)("div", {
+              className: Es()("DailyDropRevealLive", {
+                DailyDropRevealLiveDrawn: ks
               }),
-              children: (0, dN.jsx)(tN.Suspense, {
+              children: (0, Ps.jsx)(us.Suspense, {
                 fallback: null,
-                children: (0, dN.jsx)(Jf.b, {
+                children: (0, Ps.jsx)(rb.e, {
                   onNoWebGl: () => {
-                    BN("head"), RN(!0)
+                    qs("head"), ls(!0)
                   },
-                  ref: rN,
+                  ref: Us,
                   onReady: () => {
-                    var NN, eN;
-                    null === (NN = rN.current) || void 0 === NN || NN.resetCamera(), null === (eN = rN.current) || void 0 === eN || eN.setAllCosmetics(nN)
+                    var ss, Gs;
+                    null === (ss = Us.current) || void 0 === ss || ss.resetCamera(), null === (Gs = Us.current) || void 0 === Gs || Gs.setAllCosmetics(ws)
                   },
                   onDrawn: () => {
                     requestAnimationFrame((() => {
                       !async function() {
-                        const NN = rN.current;
-                        if (!NN) return;
-                        const nN = NN.getDevTools();
+                        const ss = Us.current;
+                        if (!ss) return;
+                        const ws = ss.getDevTools();
                         try {
-                          nN && await ZN(NN, nN)
-                        } catch (VN) {
-                          console.warn("Couldn't read the character preview for the Lucky Skin Block's Before", VN)
+                          ws && await Fs(ss, ws)
+                        } catch (cs) {
+                          console.warn("Couldn't read the character preview for the Lucky Skin Block's Before", cs)
                         } finally {
-                          iN.current = !1
+                          Ds.current = !1
                         }
-                        if (rN.current !== NN) return;
-                        XN.current[0] || (console.warn("The character preview gave no front still: the Lucky Skin Block's Before shows the head"), (0, Me.w)("daily_drop.before_head", "no_front_still"), BN("head")), null === JN.current && (gN.current = qf(gN.current, XN.current)), NN.turnCamera(gN.current), wN(), NN.updateCosmetic(eN, ON);
-                        const tN = new Promise((NN => {
-                          setTimeout(NN, 1e4)
+                        if (Us.current !== ss) return;
+                        Cs.current[0] || (console.warn("The character preview gave no front still: the Lucky Skin Block's Before shows the head"), (0, HG.v)("daily_drop.before_head", "no_front_still"), qs("head")), null === rs.current && (gs.current = db(gs.current, Cs.current)), ss.turnCamera(gs.current), ys(), ss.updateCosmetic(Gs, ns);
+                        const us = new Promise((ss => {
+                          setTimeout(ss, 1e4)
                         }));
-                        await Promise.race([NN.ensureReadyForCapture(eN), tN]).catch((NN => {
-                          console.error("Failed to draw the Lucky Skin Block's piece on the character preview", NN)
-                        })), rN.current === NN && TN(!0)
+                        await Promise.race([ss.ensureReadyForCapture(Gs), us]).catch((ss => {
+                          console.error("Failed to draw the Lucky Skin Block's piece on the character preview", ss)
+                        })), Us.current === ss && Qs(!0)
                       }()
                     }))
                   }
                 })
               })
-            }), hN && (FK.L.includes(eN) ? (0, dN.jsx)(ur, {
+            }), Ms && (oJ.H.includes(Gs) ? (0, Ps.jsx)(Eo, {
               cosmetics: {
-                ...nN,
-                [eN]: ON
+                ...ws,
+                [Gs]: ns
               }
-            }) : (0, dN.jsx)("img", {
+            }) : (0, Ps.jsx)("img", {
               className: "DailyDropRevealAfterPiece",
-              src: `/textures/charSkins/previews/${(0,Pf.n)(eN,ON).previewTex}.png`,
+              src: `/textures/charSkins/previews/${(0,ab.n)(Gs,ns).previewTex}.png`,
               alt: "",
               draggable: !1
-            })), !jN && !hN && (0, dN.jsx)(bN.c, {}), (0, dN.jsx)("div", {
+            })), !ks && !Ms && (0, Ps.jsx)(zs.d, {}), (0, Ps.jsx)("div", {
               className: "DailyDropRevealTurn",
-              ...cN
+              ...es
             })]
-          }), (0, dN.jsx)("span", {
+          }), (0, Ps.jsx)("span", {
             className: "DailyDropRevealFigureLabel SmallTextBold",
-            children: fN("dailyDrop:after")
+            children: Zs("dailyDrop:after")
           })]
         })]
       })
     }
-    const Hr = {
+    const Ko = {
         closed: "opening",
         opening: "revealed",
         revealed: "shrinking",
@@ -9980,209 +9981,209 @@ export const modules = {
         equip: "equip",
         remind: "remind"
       },
-      Fr = {
+      jo = {
         opening: 900,
         shrinking: 700
       };
 
-    function fr(NN) {
+    function bo(ss) {
       let {
-        drop: nN,
-        onClose: eN
-      } = NN;
+        drop: ws,
+        onClose: Gs
+      } = ss;
       const {
-        t: ON
-      } = (0, HN.D)(), {
-        userContext: VN
-      } = (0, RN.b)(), {
-        state: FN,
-        view: rN
-      } = (0, Me.D)(), [LN, BN] = (0, tN.useState)("closed"), [jN] = (0, tN.useState)((() => ({
-        ...VN.getPlayerCosmetics()
-      }))), [TN] = (0, tN.useState)((() => (0, Me.k)(nN, jN))), [hN, XN] = (0, tN.useState)(!1), [YN, gN] = (0, tN.useState)(!1), [JN] = (0, tN.useState)((() => null === FN ? Promise.resolve(null) : Se(FN))), [iN, wN] = (0, tN.useState)(null), ZN = (0, oe.e)(), {
-        gameState: bN
-      } = (0, sN.s)(["gameState"]);
-      async function GN() {
-        const NN = await JN;
-        ZN.current && (null === NN ? (eN(), async function(NN) {
-          let nN = null;
+        t: ns
+      } = (0, bs.B)(), {
+        userContext: cs
+      } = (0, ls.d)(), {
+        state: os,
+        view: Us
+      } = (0, HG.B)(), [xs, qs] = (0, us.useState)("closed"), [ks] = (0, us.useState)((() => ({
+        ...cs.getPlayerCosmetics()
+      }))), [Qs] = (0, us.useState)((() => (0, HG.k)(ws, ks))), [Ms, Cs] = (0, us.useState)(!1), [ms, gs] = (0, us.useState)(!1), [rs] = (0, us.useState)((() => null === os ? Promise.resolve(null) : RG(os))), [Ds, ys] = (0, us.useState)(null), Fs = (0, IG.e)(), {
+        gameState: zs
+      } = (0, Is.t)(["gameState"]);
+      async function Os() {
+        const ss = await rs;
+        Fs.current && (null === ss ? (Gs(), async function(ss) {
+          let ws = null;
           try {
-            const eN = await Ie();
-            null === NN || NN.remindersOn || null !== ve.h.getItem(eN) || (nN = eN)
-          } catch (tN) {
-            console.error("Failed to tell whether Lucky Skin Block reminders were ever chosen:", tN)
+            const Gs = await tG();
+            null === ss || ss.remindersOn || null !== SG.f.getItem(Gs) || (ws = Gs)
+          } catch (us) {
+            console.error("Failed to tell whether Lucky Skin Block reminders were ever chosen:", us)
           }
-          if (null === nN) return void await (0, De.j)("dailyDrop");
-          const eN = nN;
-          await (0, De.j)("dailyDrop", {
+          if (null === ws) return void await (0, TG.l)("dailyDrop");
+          const Gs = ws;
+          await (0, TG.l)("dailyDrop", {
             copy: {
               title: "mobilePushNotifications:optInTitle",
               subtitle: "mobilePushNotifications:offerSubtitleDailyDrop"
             },
             onAllow: () => {
-              ve.h.setItem(eN, !0), Ue(null)
+              SG.f.setItem(Gs, !0), VG(null)
             }
           })
-        }(FN)) : ((0, De.f)(), wN(NN), BN("remind")))
+        }(os)) : ((0, TG.g)(), ys(ss), qs("remind")))
       }
 
-      function cN(NN) {
-        null !== iN && function(NN, nN) {
-          ve.h.setItem(NN.askedKey, !0), (0, ce.j)(), (0, Me.w)("daily_drop.remind", nN ? "yes" : "no"), nN && Ue(NN.requester)
-        }(iN, NN), eN()
-      }(0, tN.useEffect)((() => {
-        (0, Me.w)("daily_drop.reveal_step", LN)
-      }), [LN]), (0, tN.useEffect)((() => {
-        const NN = Fr[LN];
-        if (void 0 === NN) return;
-        const nN = setTimeout((() => {
-          BN(Hr[LN])
-        }), NN);
+      function es(ss) {
+        null !== Ds && function(ss, ws) {
+          SG.f.setItem(ss.askedKey, !0), (0, OG.j)(), (0, HG.v)("daily_drop.remind", ws ? "yes" : "no"), ws && VG(ss.requester)
+        }(Ds, ss), Gs()
+      }(0, us.useEffect)((() => {
+        (0, HG.v)("daily_drop.reveal_step", xs)
+      }), [xs]), (0, us.useEffect)((() => {
+        const ss = jo[xs];
+        if (void 0 === ss) return;
+        const ws = setTimeout((() => {
+          qs(Ko[xs])
+        }), ss);
         return () => {
-          clearTimeout(nN)
+          clearTimeout(ws)
         }
-      }), [LN]);
-      const oN = ON(`dailyDrop:kind_${TN.eO}`),
-        yN = FN && ON("dailyDrop:collected", {
-          count: FN.collected.length,
-          total: FN.total
+      }), [xs]);
+      const Bs = ns(`dailyDrop:kind_${Qs.au}`),
+        Hs = os && ns("dailyDrop:collected", {
+          count: os.collected.length,
+          total: os.total
         }),
-        CN = "revealed" === LN || "shrinking" === LN,
-        MN = "equip" !== LN && "remind" !== LN;
-      return (0, dN.jsx)(ou.c, {
+        Ts = "revealed" === xs || "shrinking" === xs,
+        hs = "equip" !== xs && "remind" !== xs;
+      return (0, Ps.jsx)(BE.b, {
         className: "DailyDropRevealScreen",
-        close: "remind" === LN ? () => {
-          cN(!1)
-        } : eN,
+        close: "remind" === xs ? () => {
+          es(!1)
+        } : Gs,
         togglePointerLock: !1,
         closeOnPressBackground: !1,
-        children: (0, dN.jsxs)("div", {
-          className: uN()("DailyDropReveal", {
-            DailyDropRevealOpening: "opening" === LN,
-            DailyDropRevealShrinking: "shrinking" === LN,
-            DailyDropRevealFiguresShown: "shrinking" === LN || "equip" === LN || "remind" === LN
+        children: (0, Ps.jsxs)("div", {
+          className: Es()("DailyDropReveal", {
+            DailyDropRevealOpening: "opening" === xs,
+            DailyDropRevealShrinking: "shrinking" === xs,
+            DailyDropRevealFiguresShown: "shrinking" === xs || "equip" === xs || "remind" === xs
           }),
-          children: [(0, dN.jsxs)("div", {
+          children: [(0, Ps.jsxs)("div", {
             className: "DailyDropRevealStage",
-            children: [(0, dN.jsx)(Kr, {
+            children: [(0, Ps.jsx)(Jo, {
               className: "DailyDropRevealStageFigures",
-              worn: jN,
-              eO: TN.eO,
-              tO: TN.tO,
-              prompting: !MN
-            }), ("closed" === LN || "opening" === LN) && (0, dN.jsx)(xf.b, {
+              worn: ks,
+              au: Qs.au,
+              fu: Qs.fu,
+              prompting: !hs
+            }), ("closed" === xs || "opening" === xs) && (0, Ps.jsx)(vb.d, {
               className: "DailyDropRevealBlock",
-              open: "opening" === LN
-            }), CN && (0, dN.jsx)("div", {
+              open: "opening" === xs
+            }), Ts && (0, Ps.jsx)("div", {
               className: "DailyDropRevealPiece",
-              children: (0, dN.jsx)("img", {
-                src: `/textures/charSkins/previews/${(0,Pf.n)(TN.eO,TN.tO).previewTex}.png`,
-                alt: oN,
+              children: (0, Ps.jsx)("img", {
+                src: `/textures/charSkins/previews/${(0,ab.n)(Qs.au,Qs.fu).previewTex}.png`,
+                alt: Bs,
                 draggable: !1
               })
             })]
-          }), MN && (0, dN.jsxs)(dN.Fragment, {
-            children: [(0, dN.jsxs)("div", {
+          }), hs && (0, Ps.jsxs)(Ps.Fragment, {
+            children: [(0, Ps.jsxs)("div", {
               className: "DailyDropRevealCaption",
-              children: [(0, dN.jsx)("div", {
+              children: [(0, Ps.jsx)("div", {
                 className: "DailyDropRevealTitle SmallTextBold",
-                children: CN ? oN : ON("dailyDrop:name")
-              }), "closed" === LN && (0, dN.jsx)("div", {
+                children: Ts ? Bs : ns("dailyDrop:name")
+              }), "closed" === xs && (0, Ps.jsx)("div", {
                 className: "DailyDropRevealHint SmallTextLight",
-                children: ON("dailyDrop:tapToOpen")
-              }), "revealed" === LN && (0, dN.jsx)("div", {
+                children: ns("dailyDrop:tapToOpen")
+              }), "revealed" === xs && (0, Ps.jsx)("div", {
                 className: "DailyDropRevealHint SmallTextLight",
-                children: ON("dailyDrop:tapToContinue")
+                children: ns("dailyDrop:tapToContinue")
               })]
-            }), (0, dN.jsx)("button", {
+            }), (0, Ps.jsx)("button", {
               type: "button",
               className: "DailyDropRevealTap",
               "data-pad-default-focus": !0,
-              "aria-label": ON("closed" === LN ? "dailyDrop:tapToOpen" : "dailyDrop:tapToContinue"),
+              "aria-label": ns("closed" === xs ? "dailyDrop:tapToOpen" : "dailyDrop:tapToContinue"),
               onClick: () => {
-                BN(Hr[LN])
+                qs(Ko[xs])
               }
             })]
-          }), "equip" === LN && (0, dN.jsxs)("div", {
+          }), "equip" === xs && (0, Ps.jsxs)("div", {
             className: "DailyDropRevealEquip",
-            children: [(0, dN.jsx)("div", {
+            children: [(0, Ps.jsx)("div", {
               className: "DailyDropRevealKind SmallTextLight",
-              children: oN
-            }), (0, dN.jsx)("div", {
+              children: Bs
+            }), (0, Ps.jsx)("div", {
               className: "DailyDropRevealQuestion SmallTextBold",
-              children: ON("dailyDrop:equipQuestion")
-            }), (0, dN.jsxs)("div", {
+              children: ns("dailyDrop:equipQuestion")
+            }), (0, Ps.jsxs)("div", {
               className: "DailyDropRevealButtons",
-              children: [(0, dN.jsx)(fN.f, {
+              children: [(0, Ps.jsx)(Zs.h, {
                 className: "DailyDropRevealButton",
-                disabled: hN,
+                disabled: Ms,
                 touchPressOn: "pointerup",
                 onClick: () => {
-                  (0, Me.w)("daily_drop.not_now", nN), GN()
+                  (0, HG.v)("daily_drop.not_now", ws), Os()
                 },
-                children: ON("dailyDrop:notNow")
-              }), (0, dN.jsx)(fN.f, {
+                children: ns("dailyDrop:notNow")
+              }), (0, Ps.jsx)(Zs.h, {
                 className: "DailyDropRevealButton",
-                loading: hN,
+                loading: Ms,
                 padDefaultFocus: !0,
                 touchPressOn: "pointerup",
                 onClick: () => {
                   !async function() {
-                    (0, Me.w)("daily_drop.equip", nN), XN(!0), gN(!1);
+                    (0, HG.v)("daily_drop.equip", ws), Cs(!0), gs(!1);
                     try {
-                      await (0, Me.g)(VN, TN.eO, TN.tO)
-                    } catch (NN) {
-                      return console.error("Failed to equip the Lucky Skin Block's piece", NN), XN(!1), void gN(!0)
+                      await (0, HG.h)(cs, Qs.au, Qs.fu)
+                    } catch (ss) {
+                      return console.error("Failed to equip the Lucky Skin Block's piece", ss), Cs(!1), void gs(!0)
                     }
-                    await GN()
+                    await Os()
                   }()
                 },
-                children: ON("dailyDrop:equip")
+                children: ns("dailyDrop:equip")
               })]
-            }), YN && (0, dN.jsx)("div", {
+            }), ms && (0, Ps.jsx)("div", {
               className: "DailyDropRevealError SmallTextBold",
-              children: ON("dailyDrop:equipFailed")
-            }), !(0, sN.h)(bN) && (0, dN.jsxs)(Ef.c, {
-              disabled: hN,
+              children: ns("dailyDrop:equipFailed")
+            }), !(0, Is.i)(zs) && (0, Ps.jsxs)(fb.c, {
+              disabled: Ms,
               onClick: () => {
-                var NN;
-                (0, Me.w)("daily_drop.customise", nN), NN = TN.eO, nt.k.dr(iu, NN), sN.d.set({
-                  openEverythingMenuName: ne.o.CUSTOMISATION
-                }), eN()
+                var ss;
+                (0, HG.v)("daily_drop.customise", ws), ss = Qs.au, wu.j.bo(DE, ss), Is.e.set({
+                  openEverythingMenuName: wG.u.CUSTOMISATION
+                }), Gs()
               },
-              children: [ON("dailyDrop:customise"), " ", (0, dN.jsx)(KN.d, {
+              children: [ns("dailyDrop:customise"), " ", (0, Ps.jsx)(Ks.e, {
                 name: "arrow-right",
                 className: "DailyDropRevealCustomiseArrow"
               })]
-            }), yN && (0, dN.jsxs)("div", {
+            }), Hs && (0, Ps.jsxs)("div", {
               className: "DailyDropRevealProgress SmallTextLight",
-              children: [yN, "waiting" === (null === rN || void 0 === rN ? void 0 : rN.kind) && ` \xb7 ${ON("dailyDrop:nextInInline",{count:rN.hours})}`]
+              children: [Hs, "waiting" === (null === Us || void 0 === Us ? void 0 : Us.kind) && ` \xb7 ${ns("dailyDrop:nextInInline",{count:Us.hours})}`]
             })]
-          }), "remind" === LN && (0, dN.jsxs)("div", {
+          }), "remind" === xs && (0, Ps.jsxs)("div", {
             className: "DailyDropRevealEquip",
-            children: [(0, dN.jsx)("div", {
+            children: [(0, Ps.jsx)("div", {
               className: "DailyDropRevealQuestion SmallTextBold",
-              children: ON("dailyDrop:remindTitle")
-            }), (0, dN.jsx)("div", {
+              children: ns("dailyDrop:remindTitle")
+            }), (0, Ps.jsx)("div", {
               className: "DailyDropRevealKind SmallTextLight",
-              children: ON("dailyDrop:remindSubtitle")
-            }), (0, dN.jsxs)("div", {
+              children: ns("dailyDrop:remindSubtitle")
+            }), (0, Ps.jsxs)("div", {
               className: "DailyDropRevealButtons",
-              children: [(0, dN.jsx)(fN.f, {
+              children: [(0, Ps.jsx)(Zs.h, {
                 className: "DailyDropRevealButton",
                 padDefaultFocus: !0,
                 touchPressOn: "pointerup",
                 onClick: () => {
-                  cN(!1)
+                  es(!1)
                 },
-                children: ON("dailyDrop:remindNo")
-              }), (0, dN.jsx)(fN.m, {
+                children: ns("dailyDrop:remindNo")
+              }), (0, Ps.jsx)(Zs.q, {
                 className: "DailyDropRevealButton",
                 touchPressOn: "pointerup",
                 onClick: () => {
-                  cN(!0)
+                  es(!0)
                 },
-                children: ON("dailyDrop:remindYes")
+                children: ns("dailyDrop:remindYes")
               })]
             })]
           })]
@@ -10190,749 +10191,749 @@ export const modules = {
       })
     }
 
-    function rr() {
-      const NN = null !== fV.appBridge.appHello && null === (0, Fn.appHelloStore)(),
-        [nN, eN] = (0, tN.useState)((() => NN && !0 === (0, YV.e)(XV.E)));
-      return (0, tN.useEffect)((() => {
-        if (!NN) return;
-        let nN = !0;
-        return (0, YV.i)(XV.E).then((NN => {
-          nN && null !== NN && eN(NN)
+    function oo() {
+      const ss = null !== Zc.appBridge.appHello && null === (0, Zw.appHelloStore)(),
+        [ws, Gs] = (0, us.useState)((() => ss && !0 === (0, mc.h)(Cc.C)));
+      return (0, us.useEffect)((() => {
+        if (!ss) return;
+        let ws = !0;
+        return (0, mc.m)(Cc.C).then((ss => {
+          ws && null !== ss && Gs(ss)
         })), () => {
-          nN = !1
+          ws = !1
         }
-      }), [NN]), NN && nN
+      }), [ss]), ss && ws
     }
 
-    function dr() {
+    function Zo() {
       const {
-        t: NN
-      } = (0, HN.D)();
-      return rr() ? (0, dN.jsx)("div", {
+        t: ss
+      } = (0, bs.B)();
+      return oo() ? (0, Ps.jsx)("div", {
         className: "StoreAppUpdateLine SmallTextLight",
-        children: NN("dailyDrop:updateAppToBuy")
+        children: ss("dailyDrop:updateAppToBuy")
       }) : null
     }
 
-    function Lr(NN, nN) {
+    function Uo(ss, ws) {
       const {
-        t: eN
-      } = (0, HN.D)(), ON = function(NN, nN) {
+        t: Gs
+      } = (0, bs.B)(), ns = function(ss, ws) {
         const {
-          state: eN,
-          view: ON
-        } = (0, Me.D)(), [VN, uN] = (0, tN.useState)(!1), [KN, HN] = (0, tN.useState)(!1), [FN, fN] = (0, tN.useState)(null), rN = (0, tN.useRef)(null), dN = (0, tN.useRef)(!1), LN = nN && "ready" === (null === ON || void 0 === ON ? void 0 : ON.kind);
-        (0, tN.useEffect)((() => {
-          NN ? LN && !dN.current && (dN.current = !0, (0, Me.w)("daily_drop.shown", "tile")) : dN.current = !1
-        }), [NN, LN]), (0, tN.useEffect)((() => {
-          NN || (hN(), HN(!1))
-        }), [NN]);
-        const BN = NN && null === FN && !(0, Me.t)(ON);
-        (0, tN.useEffect)((() => {
-          BN && sN.d.set({
-            openEverythingMenuName: ne.o.CUSTOMISATION
+          state: Gs,
+          view: ns
+        } = (0, HG.B)(), [cs, Es] = (0, us.useState)(!1), [Ks, bs] = (0, us.useState)(!1), [os, Zs] = (0, us.useState)(null), Us = (0, us.useRef)(null), Ps = (0, us.useRef)(!1), xs = ws && "ready" === (null === ns || void 0 === ns ? void 0 : ns.kind);
+        (0, us.useEffect)((() => {
+          ss ? xs && !Ps.current && (Ps.current = !0, (0, HG.v)("daily_drop.shown", "tile")) : Ps.current = !1
+        }), [ss, xs]), (0, us.useEffect)((() => {
+          ss || (Ms(), bs(!1))
+        }), [ss]);
+        const qs = ss && null === os && !(0, HG.s)(ns);
+        (0, us.useEffect)((() => {
+          qs && Is.e.set({
+            openEverythingMenuName: wG.u.CUSTOMISATION
           })
-        }), [BN]);
-        const jN = (0, tN.useRef)(!1),
-          TN = (0, tN.useRef)(NN);
+        }), [qs]);
+        const ks = (0, us.useRef)(!1),
+          Qs = (0, us.useRef)(ss);
 
-        function hN() {
-          null !== rN.current && (rN.current = null, fN(null))
+        function Ms() {
+          null !== Us.current && (Us.current = null, Zs(null))
         }
-        return TN.current = NN, {
-          state: eN,
-          view: ON,
-          claiming: VN,
-          claimFailed: KN,
-          reveal: FN,
+        return Qs.current = ss, {
+          state: Gs,
+          view: ns,
+          claiming: cs,
+          claimFailed: Ks,
+          reveal: os,
           open: async function() {
-            if (!jN.current) {
-              jN.current = !0, uN(!0), HN(!1);
+            if (!ks.current) {
+              ks.current = !0, Es(!0), bs(!1);
               try {
                 const {
-                  state: NN,
-                  drop: nN
-                } = await (0, Me.d)();
-                if (null === NN || null === nN) return;
-                if (!TN.current) return;
-                (0, Me.w)("daily_drop.open", nN), rN.current = {
-                  state: NN,
-                  drop: nN
-                }, fN(rN.current)
-              } catch (NN) {
-                console.error("Failed to claim the Lucky Skin Block", NN), TN.current && HN(!0)
+                  state: ss,
+                  drop: ws
+                } = await (0, HG.e)();
+                if (null === ss || null === ws) return;
+                if (!Qs.current) return;
+                (0, HG.v)("daily_drop.open", ws), Us.current = {
+                  state: ss,
+                  drop: ws
+                }, Zs(Us.current)
+              } catch (ss) {
+                console.error("Failed to claim the Lucky Skin Block", ss), Qs.current && bs(!0)
               } finally {
-                jN.current = !1, uN(!1)
+                ks.current = !1, Es(!1)
               }
             }
           },
-          closeReveal: hN
+          closeReveal: Ms
         }
-      }(NN, nN);
+      }(ss, ws);
       return {
-        shown: (0, Me.t)(ON.view) || null !== ON.reveal,
-        tile: ON.state && ON.view && (0, dN.jsx)(af, {
-          state: ON.state,
-          view: ON.view,
-          claiming: ON.claiming,
-          onOpen: ON.open
+        shown: (0, HG.s)(ns.view) || null !== ns.reveal,
+        tile: ns.state && ns.view && (0, Ps.jsx)(Yb, {
+          state: ns.state,
+          view: ns.view,
+          claiming: ns.claiming,
+          onOpen: ns.open
         }),
-        claimFailed: ON.claimFailed && (0, dN.jsx)("div", {
+        claimFailed: ns.claimFailed && (0, Ps.jsx)("div", {
           className: "StoreNotice StoreNoticeError",
-          children: eN("dailyDrop:claimFailed")
+          children: Gs("dailyDrop:claimFailed")
         }),
-        reveal: ON.reveal && (0, dN.jsx)(fr, {
-          drop: ON.reveal.drop,
-          onClose: ON.closeReveal
+        reveal: ns.reveal && (0, Ps.jsx)(bo, {
+          drop: ns.reveal.drop,
+          onClose: ns.closeReveal
         })
       }
     }
 
-    function Br(NN) {
+    function Po(ss) {
       let {
-        show: nN
-      } = NN;
-      const eN = Lr(nN, nN);
-      return (0, vn.E)(nN && eN.shown, (0, vn.I)(), (NN => {
-        (0, Me.w)("daily_drop.store_only_open", NN)
-      })), nN && eN.shown ? (0, dN.jsxs)("div", {
+        show: ws
+      } = ss;
+      const Gs = Uo(ws, ws);
+      return (0, tw.B)(ws && Gs.shown, (0, tw.F)(), (ss => {
+        (0, HG.v)("daily_drop.store_only_open", ss)
+      })), ws && Gs.shown ? (0, Ps.jsxs)("div", {
         className: "Store StoreDailyDropOnly",
-        children: [eN.claimFailed, eN.tile && (0, dN.jsxs)("div", {
+        children: [Gs.claimFailed, Gs.tile && (0, Ps.jsxs)("div", {
           className: "StoreDailyDropOnlyTile",
-          children: [eN.tile, (0, dN.jsx)(dr, {})]
-        }), eN.reveal]
+          children: [Gs.tile, (0, Ps.jsx)(Zo, {})]
+        }), Gs.reveal]
       }) : null
     }
-    var jr = eN(4295),
-      Tr = eN(4679),
-      hr = eN(37506),
-      Rr = eN(37514);
+    var xo = Gs(4191),
+      qo = Gs(4532),
+      ko = Gs(37416),
+      Qo = Gs(37431);
 
-    function Xr(NN) {
+    function Mo(ss) {
       let {
-        view: nN,
-        highlight: eN,
-        scrollSignal: ON,
-        onScrolledIntoView: VN
-      } = NN;
+        view: ws,
+        highlight: Gs,
+        scrollSignal: ns,
+        onScrolledIntoView: cs
+      } = ss;
       const {
-        t: uN
-      } = (0, HN.D)(), {
-        purchaseUnderWay: KN,
-        notice: FN,
-        needsLogin: fN,
-        buyPack: rN
-      } = (0, Rr.e)("banner");
-      (0, jr.W)(nN.arm, "banner");
-      const LN = (0, tN.useRef)(null);
-      return (0, tN.useEffect)((() => {
-        var NN;
-        ON > 0 && (null === (NN = LN.current) || void 0 === NN || NN.scrollIntoView({
+        t: Es
+      } = (0, bs.B)(), {
+        purchaseUnderWay: Ks,
+        notice: os,
+        needsLogin: Zs,
+        buyPack: Us
+      } = (0, Qo.e)("banner");
+      (0, xo.X)(ws.arm, "banner");
+      const xs = (0, us.useRef)(null);
+      return (0, us.useEffect)((() => {
+        var ss;
+        ns > 0 && (null === (ss = xs.current) || void 0 === ss || ss.scrollIntoView({
           block: "nearest"
-        }), VN())
-      }), [ON]), (0, dN.jsxs)("div", {
-        ref: LN,
+        }), cs())
+      }), [ns]), (0, Ps.jsxs)("div", {
+        ref: xs,
         className: "NewPlayerDealBanner",
-        children: [(0, dN.jsxs)("div", {
+        children: [(0, Ps.jsxs)("div", {
           className: "NewPlayerDealBannerHead",
-          children: [(0, dN.jsx)("div", {
+          children: [(0, Ps.jsx)("div", {
             className: "NewPlayerDealBannerTitle",
-            children: uN("newPlayerDeal:title")
-          }), (0, dN.jsx)(hr.d, {
-            endsAt: nN.endsAt
+            children: Es("newPlayerDeal:title")
+          }), (0, Ps.jsx)(ko.e, {
+            endsAt: ws.endsAt
           })]
-        }), (0, dN.jsx)(hr.g, {
-          view: nN,
-          needsLogin: fN,
-          busy: KN,
-          highlight: eN,
-          onBuy: NN => {
-            rN(nN, NN)
+        }), (0, Ps.jsx)(ko.h, {
+          view: ws,
+          needsLogin: Zs,
+          busy: Ks,
+          highlight: Gs,
+          onBuy: ss => {
+            Us(ws, ss)
           }
-        }), (0, dN.jsx)(Tr.h, {
-          notice: FN,
+        }), (0, Ps.jsx)(qo.f, {
+          notice: os,
           className: "SmallTextBold NewPlayerDealNotice"
         })]
       })
     }
-    eN(37508);
-    var Yr = eN(3964),
-      gr = eN(4297);
+    Gs(37422);
+    var Co = Gs(3850),
+      mo = Gs(4198);
 
-    function Jr(NN) {
+    function go(ss) {
       let {
-        wallet: nN,
-        close: eN
-      } = NN;
+        wallet: ws,
+        close: Gs
+      } = ss;
       const {
-        t: tN
-      } = (0, HN.D)();
-      return (0, dN.jsxs)("div", {
+        t: us
+      } = (0, bs.B)();
+      return (0, Ps.jsxs)("div", {
         className: "NewPlayerDealGiftNotice",
-        children: [(0, dN.jsxs)("div", {
+        children: [(0, Ps.jsxs)("div", {
           className: "NewPlayerDealGiftNoticeRows",
-          children: [(0, dN.jsx)("span", {
-            children: tN("newPlayerDeal:giftable")
-          }), (0, dN.jsx)(Yr.e, {
-            amount: (0, en.getGiftableBalance)(nN)
-          }), (0, dN.jsx)("span", {
-            children: tN("newPlayerDeal:ungiftable")
-          }), (0, dN.jsx)(Yr.e, {
-            amount: nN.ungiftable
+          children: [(0, Ps.jsx)("span", {
+            children: us("newPlayerDeal:giftable")
+          }), (0, Ps.jsx)(Co.d, {
+            amount: (0, nw.getGiftableBalance)(ws)
+          }), (0, Ps.jsx)("span", {
+            children: us("newPlayerDeal:ungiftable")
+          }), (0, Ps.jsx)(Co.d, {
+            amount: ws.ungiftable
           })]
-        }), (0, dN.jsx)("div", {
+        }), (0, Ps.jsx)("div", {
           className: "NewPlayerDealGiftNoticeWhy",
-          children: tN("newPlayerDeal:ungiftableWhy")
-        }), (0, dN.jsx)(fN.m, {
+          children: us("newPlayerDeal:ungiftableWhy")
+        }), (0, Ps.jsx)(Zs.q, {
           className: "NewPlayerDealGiftNoticeOk",
-          onClick: eN,
-          children: tN("general:ok")
+          onClick: Gs,
+          children: us("general:ok")
         })]
       })
     }
 
-    function ir(NN) {
-      nn.NotificationProvider.showCustomPopup({
-        body: nN => (0, dN.jsx)(Jr, {
-          wallet: NN,
-          close: nN
+    function ro(ss) {
+      uw.NotificationProvider.showCustomPopup({
+        body: ws => (0, Ps.jsx)(go, {
+          wallet: ss,
+          close: ws
         }),
         middleScreenPopupClassName: "NewPlayerDealGiftNoticePopup",
         disableExitButton: !0
       })
     }
-    const wr = {
+    const Do = {
       kind: "board"
     };
-    let Zr = !1;
-    (0, vn.s)(Gn.prefetchBillingOfferings);
-    const br = (0, tN.memo)((function(NN) {
-      var nN;
+    let yo = !1;
+    (0, tw.v)(Ow.prefetchBillingOfferings);
+    const Fo = (0, us.memo)((function(ss) {
+      var ws;
       let {
-        show: ON
-      } = NN;
+        show: ns
+      } = ss;
       const {
-        t: VN
-      } = (0, HN.D)(), {
-        userContext: KN
-      } = (0, RN.b)(), FN = (0, Fn.usePurchasesAllowed)(), fN = KN !== MN.NULL_USER_CONTEXT, rN = (0, lF.l)(KN, ON), [LN, BN] = (0, YN.b)(), {
-        page: jN,
-        urlMode: TN,
-        goTo: hN
-      } = (0, xF.f)(), XN = function(NN) {
-        return "superRank" === NN.kind ? "superRank" : "pack" === NN.kind ? NN.pack : null
-      }(jN), {
-        openEverythingMenuName: gN,
-        gameState: JN
-      } = (0, sN.s)(["openEverythingMenuName", "gameState"]), iN = null !== gN, wN = "landingPage" === JN;
-      ! function(NN, nN) {
-        const [ON] = (0, tN.useState)(EF.m), [VN, uN] = (0, tN.useState)(!1);
-        ON && nN && !VN && uN(!0);
-        const KN = (0, GO.x)(),
-          HN = ON && VN && NN && !KN;
-        (0, tN.useEffect)((() => {
-          if (!HN) return;
-          let NN = null,
-            nN = null,
-            tN = null;
-          const ON = () => !document.hasFocus() || document.activeElement instanceof HTMLIFrameElement || (0, Ln.getBillingClient)().purchaseUnderWay,
-            VN = () => {
-              var eN;
-              null === (eN = tN) || void 0 === eN || eN(), tN = null, null !== NN && (clearTimeout(NN), NN = null), null !== nN && (clearTimeout(nN), nN = null)
+        t: cs
+      } = (0, bs.B)(), {
+        userContext: Ks
+      } = (0, ls.d)(), os = (0, Zw.usePurchasesAllowed)(), Zs = Ks !== hs.NULL_USER_CONTEXT, Us = (0, Yj.j)(Ks, ns), [xs, qs] = (0, ms.e)(), {
+        page: ks,
+        urlMode: Qs,
+        goTo: Ms
+      } = (0, aj.d)(), Cs = function(ss) {
+        return "superRank" === ss.kind ? "superRank" : "pack" === ss.kind ? ss.pack : null
+      }(ks), {
+        openEverythingMenuName: gs,
+        gameState: rs
+      } = (0, Is.t)(["openEverythingMenuName", "gameState"]), Ds = null !== gs, ys = "landingPage" === rs;
+      ! function(ss, ws) {
+        const [ns] = (0, us.useState)(Xj.h), [cs, Es] = (0, us.useState)(!1);
+        ns && ws && !cs && Es(!0);
+        const Ks = (0, zn.E)(),
+          bs = ns && cs && ss && !Ks;
+        (0, us.useEffect)((() => {
+          if (!bs) return;
+          let ss = null,
+            ws = null,
+            us = null;
+          const ns = () => !document.hasFocus() || document.activeElement instanceof HTMLIFrameElement || (0, qw.getBillingClient)().purchaseUnderWay,
+            cs = () => {
+              var Gs;
+              null === (Gs = us) || void 0 === Gs || Gs(), us = null, null !== ss && (clearTimeout(ss), ss = null), null !== ws && (clearTimeout(ws), ws = null)
             },
-            uN = () => {
-              (0, aF.s)(!1), (0, aF.q)(!1), VN(), NN = setTimeout((() => {
-                NN = null, tN = (0, PF.b)((() => {
-                  tN = null, ON() ? uN() : ((0, aF.s)(!0), nN = setTimeout((() => {
-                    nN = null, tN = (0, PF.b)((() => {
-                      tN = null, ON() ? uN() : (0, aF.q)(!0)
+            Es = () => {
+              (0, fj.q)(!1), (0, fj.n)(!1), cs(), ss = setTimeout((() => {
+                ss = null, us = (0, Nj.e)((() => {
+                  us = null, ns() ? Es() : ((0, fj.q)(!0), ws = setTimeout((() => {
+                    ws = null, us = (0, Nj.e)((() => {
+                      us = null, ns() ? Es() : (0, fj.n)(!0)
                     }))
-                  }), 3e3), Promise.resolve().then((() => eN(6700))).then((NN => {
-                    NN.startBackgroundGameSetup()
-                  }), (NN => {
-                    console.warn("Background game setup: its chunk failed to load", NN)
+                  }), 3e3), Promise.resolve().then((() => Gs(6538))).then((ss => {
+                    ss.startBackgroundGameSetup()
+                  }), (ss => {
+                    console.warn("Background game setup: its chunk failed to load", ss)
                   })))
                 }))
               }), 2e3)
             };
-          for (const eN of mF) window.addEventListener(eN, uN, {
+          for (const Gs of Aj) window.addEventListener(Gs, Es, {
             capture: !0,
             passive: !0
           });
-          return uN(), () => {
-            for (const NN of mF) window.removeEventListener(NN, uN, {
+          return Es(), () => {
+            for (const ss of Aj) window.removeEventListener(ss, Es, {
               capture: !0
             });
-            VN(), (0, aF.s)(!1), (0, aF.q)(!1)
+            cs(), (0, fj.q)(!1), (0, fj.n)(!1)
           }
-        }), [HN])
-      }(ON && iN && wN, "pack" === jN.kind), (0, Hn.h)(ON), (0, tN.useEffect)((() => {
-        iN && (0, Gn.prefetchBillingOfferings)()
-      }), [iN]), (0, tN.useEffect)((() => {
-        iN && !ON && wN && (0, WF.y)()
-      }), [iN, ON, wN]);
-      const [ZN, bN] = (0, tN.useState)(0), [GN, cN] = (0, tN.useState)(null), [oN, yN] = (0, tN.useState)(null), [CN, DN] = (0, tN.useState)(null), [pN, vN] = (0, tN.useState)(null), [SN, kN] = (0, tN.useState)(0), UN = (0, tN.useRef)(null), QN = (0, tN.useRef)(null), lN = (0, tN.useRef)(null), xN = (0, tN.useRef)(null), aN = (0, tN.useRef)(!1), PN = (0, vn.I)(), mN = (0, tN.useRef)(0);
+        }), [bs])
+      }(ns && Ds && ys, "pack" === ks.kind), (0, ow.l)(ns), (0, us.useEffect)((() => {
+        Ds && (0, Ow.prefetchBillingOfferings)()
+      }), [Ds]), (0, us.useEffect)((() => {
+        Ds && !ns && ys && (0, dj.z)()
+      }), [Ds, ns, ys]);
+      const [Fs, zs] = (0, us.useState)(0), [Os, es] = (0, us.useState)(null), [Bs, Hs] = (0, us.useState)(null), [Ts, Ss] = (0, us.useState)(null), [ts, Rs] = (0, us.useState)(null), [Vs, Ls] = (0, us.useState)(0), ps = (0, us.useRef)(null), vs = (0, us.useRef)(null), Ys = (0, us.useRef)(null), as = (0, us.useRef)(null), fs = (0, us.useRef)(!1), Ns = (0, tw.F)(), As = (0, us.useRef)(0);
 
-      function WN() {
-        bN((NN => NN + 1))
-      }(0, tN.useEffect)((() => {
-        if (ON) {
-          if (Zr = !0, (0, vn.k)(), PN && PN.seq !== mN.current) {
-            var NN;
-            mN.current = PN.seq, "loginResume" !== PN.source && (0, vn.A)();
-            const nN = (0, vn.e)(PN);
-            TN || hN(nN), vN(null !== (NN = PN.highlight) && void 0 !== NN ? NN : null);
-            const eN = "newPlayerDeal" === PN.source || "loginResume" === PN.source && void 0 !== PN.highlight && (0, jr.h)(KN).includes(PN.highlight);
-            kN((NN => eN ? NN + 1 : 0)), yN(null), "gift" === PN.mode && PN.giftRecipientName ? rN.choose(PN.giftRecipientName, "prefilled") : rN.clear(), "gift" !== PN.mode || PN.giftRecipientName || WN()
+      function ds() {
+        zs((ss => ss + 1))
+      }(0, us.useEffect)((() => {
+        if (ns) {
+          if (yo = !0, (0, tw.l)(), Ns && Ns.seq !== As.current) {
+            var ss;
+            As.current = Ns.seq, "loginResume" !== Ns.source && (0, tw.z)();
+            const ws = (0, tw.c)(Ns);
+            Qs || Ms(ws), Rs(null !== (ss = Ns.highlight) && void 0 !== ss ? ss : null);
+            const Gs = "newPlayerDeal" === Ns.source || "loginResume" === Ns.source && void 0 !== Ns.highlight && (0, xo.d)(Ks).includes(Ns.highlight);
+            Ls((ss => Gs ? ss + 1 : 0)), Hs(null), "gift" === Ns.mode && Ns.giftRecipientName ? Us.choose(Ns.giftRecipientName, "prefilled") : Us.clear(), "gift" !== Ns.mode || Ns.giftRecipientName || ds()
           }
-        } else kN(0)
-      }), [ON, PN]), (0, vn.E)(ON, PN, (NN => {
-        (0, Pn.reportAnalyticsClick)({
+        } else Ls(0)
+      }), [ns, Ns]), (0, tw.B)(ns, Ns, (ss => {
+        (0, aw.reportAnalyticsClick)({
           id: "store.open",
-          value: NN
+          value: ss
         })
       }));
-      const zN = (0, jr.S)(),
-        qN = null !== pN && null === zN && null === (0, jr.i)((0, jr.d)(KN)) && (0, jr.h)(KN).includes(pN);
-      (0, tN.useEffect)((() => {
-        if (!pN) return;
-        const NN = setTimeout((() => {
-          vN(null)
-        }), qN ? 15e3 : 4e3);
+      const is = (0, xo.V)(),
+        sw = null !== ts && null === is && null === (0, xo.h)((0, xo.c)(Ks)) && (0, xo.d)(Ks).includes(ts);
+      (0, us.useEffect)((() => {
+        if (!ts) return;
+        const ss = setTimeout((() => {
+          Rs(null)
+        }), sw ? 15e3 : 4e3);
         return () => {
-          clearTimeout(NN)
+          clearTimeout(ss)
         }
-      }), [pN, qN]), (0, tN.useLayoutEffect)((() => {
-        const NN = UN.current;
-        if (!ON || !NN) return lN.current = null, void(xN.current = null);
-        var nN;
-        if (XN) lN.current = XN, null === (nN = NN.querySelector(".StoreDetailBackButton, .CosmeticShopDetailBackButton")) || void 0 === nN || nN.focus();
-        else if (lN.current) {
-          const nN = xN.current;
-          null !== nN && (NN.scrollTop = nN);
-          const eN = NN.querySelector(`[data-store-item="${lN.current}"]`);
-          if (eN) {
-            const tN = eN.getBoundingClientRect(),
-              ON = NN.getBoundingClientRect();
-            eN.focus({
-              preventScroll: null !== nN && tN.bottom > ON.top && tN.top < ON.bottom
+      }), [ts, sw]), (0, us.useLayoutEffect)((() => {
+        const ss = ps.current;
+        if (!ns || !ss) return Ys.current = null, void(as.current = null);
+        var ws;
+        if (Cs) Ys.current = Cs, null === (ws = ss.querySelector(".StoreDetailBackButton, .CosmeticShopDetailBackButton")) || void 0 === ws || ws.focus();
+        else if (Ys.current) {
+          const ws = as.current;
+          null !== ws && (ss.scrollTop = ws);
+          const Gs = ss.querySelector(`[data-store-item="${Ys.current}"]`);
+          if (Gs) {
+            const us = Gs.getBoundingClientRect(),
+              ns = ss.getBoundingClientRect();
+            Gs.focus({
+              preventScroll: null !== ws && us.bottom > ns.top && us.top < ns.bottom
             })
           }
-          lN.current = null
+          Ys.current = null
         }
-      }), [XN, ON]), (0, tN.useEffect)((() => {
-        yN(null)
-      }), [rN.query, XN]), (0, tN.useEffect)((() => {
-        if (!CN) return;
-        const NN = setTimeout((() => {
-          DN(null)
+      }), [Cs, ns]), (0, us.useEffect)((() => {
+        Hs(null)
+      }), [Us.query, Cs]), (0, us.useEffect)((() => {
+        if (!Ts) return;
+        const ss = setTimeout((() => {
+          Ss(null)
         }), 8e3);
         return () => {
-          clearTimeout(NN)
+          clearTimeout(ss)
         }
-      }), [CN]);
-      const AN = KN.superRankInfo,
-        Nn = KN.getOwnedCosmeticPacks(),
-        nn = (0, QF.t)(rN.query),
-        tn = (0, QF.g)({
-          mode: nn,
-          playerKnown: fN,
-          superRankInfo: AN,
-          soldTierId: (0, EN.u)(Date.now()).product.tierId,
+      }), [Ts]);
+      const ww = Ks.superRankInfo,
+        Gw = Ks.getOwnedCosmeticPacks(),
+        uw = (0, vj.k)(Us.query),
+        Ew = (0, vj.c)({
+          mode: uw,
+          playerKnown: Zs,
+          superRankInfo: ww,
+          soldTierId: (0, Xs.p)(Date.now()).product.tierId,
           now: Date.now(),
-          ownedPacks: Nn,
-          packs: DF.q,
-          recipient: rN.recipient
+          ownedPacks: Gw,
+          packs: Sj.n,
+          recipient: Us.recipient
         }),
-        On = KN.isLoggedIn();
-      (0, tN.useEffect)((() => {
-        if (!On || !ON) return;
-        const NN = (0, jr.h)(KN),
-          nN = (0, vn.A)((nN => !0 !== nN.newPlayerDeal && !NN.includes(nN.item))),
-          eN = nN && (0, QF.r)(nN, DF.q);
-        nN && eN && ((0, Pn.reportAnalyticsClick)({
+        Jw = Ks.isLoggedIn();
+      (0, us.useEffect)((() => {
+        if (!Jw || !ns) return;
+        const ss = (0, xo.d)(Ks),
+          ws = (0, tw.z)((ws => !0 !== ws.newPlayerDeal && !ss.includes(ws.item))),
+          Gs = ws && (0, vj.g)(ws, Sj.n);
+        ws && Gs && ((0, aw.reportAnalyticsClick)({
           id: "store.login_resume",
-          value: nN.item
-        }), (0, vn.m)(eN))
-      }), [On, ON]);
-      const Vn = ON && "gift" === nn,
-        un = (0, tN.useRef)(Vn);
-      un.current = Vn;
-      const Kn = "none" !== rN.recipient.status,
-        fn = (0, tN.useRef)(!1);
-      (0, tN.useEffect)((() => {
-        Vn ? Kn && !fn.current && (fn.current = !0, async function(NN) {
-          var nN;
-          if ("gift" === (null === (nN = (0, gr.l)()) || void 0 === nN ? void 0 : nN.show)) return void ir(gr.d);
-          const eN = await (0, en.getPremiumCurrencyWallet)();
-          null !== eN && eN.ungiftable > 0 && NN() && ir(eN)
-        }((() => un.current))) : fn.current = !1
-      }), [Vn, Kn]);
-      const rn = (0, QF.v)({
-        superRankDaysLeft: tn.superRankDaysLeft,
-        openedThisSession: Zr || ON,
-        seenNewItems: (0, vn.i)()
+          value: ws.item
+        }), (0, tw.n)(Gs))
+      }), [Jw, ns]);
+      const Kw = ns && "gift" === uw,
+        jw = (0, us.useRef)(Kw);
+      jw.current = Kw;
+      const bw = "none" !== Us.recipient.status,
+        Uw = (0, us.useRef)(!1);
+      (0, us.useEffect)((() => {
+        Kw ? bw && !Uw.current && (Uw.current = !0, async function(ss) {
+          var ws;
+          if ("gift" === (null === (ws = (0, mo.j)()) || void 0 === ws ? void 0 : ws.show)) return void ro(mo.d);
+          const Gs = await (0, nw.getPremiumCurrencyWallet)();
+          null !== Gs && Gs.ungiftable > 0 && ss() && ro(Gs)
+        }((() => jw.current))) : Uw.current = !1
+      }), [Kw, bw]);
+      const Pw = (0, vj.o)({
+        superRankDaysLeft: Ew.superRankDaysLeft,
+        openedThisSession: yo || ns,
+        seenNewItems: (0, tw.i)()
       });
-      (0, tN.useEffect)((() => {
-        (0, vn.w)(rn)
-      }), [rn]);
-      const dn = "self" === nn,
-        Bn = Lr(ON, ON && dn && "board" === jN.kind);
-      if (!ON || !FN) return null;
-      const jn = BN > LN && LN <= 700,
-        Tn = !jn && BN <= 420,
-        hn = "gift" === nn ? (0, QF.n)(rN.recipient) : null,
-        Rn = null !== GN,
-        Xn = "gift" === nn ? {
-          name: hn,
-          cosmetics: rN.recipientCosmetics,
+      (0, us.useEffect)((() => {
+        (0, tw.y)(Pw)
+      }), [Pw]);
+      const xw = "self" === uw,
+        kw = Uo(ns, ns && xw && "board" === ks.kind);
+      if (!ns || !os) return null;
+      const Qw = qs > xs && xs <= 700,
+        Mw = !Qw && qs <= 420,
+        lw = "gift" === uw ? (0, vj.e)(Us.recipient) : null,
+        Cw = null !== Os,
+        mw = "gift" === uw ? {
+          name: lw,
+          cosmetics: Us.recipientCosmetics,
           gift: !0
         } : {
-          name: fN && KN.getPlayerName() || null,
-          cosmetics: KN.getPlayerCosmetics(),
+          name: Zs && Ks.getPlayerName() || null,
+          cosmetics: Ks.getPlayerCosmetics(),
           gift: !1
         };
 
-      function Yn(NN, nN) {
-        (0, Pn.reportAnalyticsClick)({
+      function gw(ss, ws) {
+        (0, aw.reportAnalyticsClick)({
           id: "store.purchase_done",
-          value: `${nN?"gift":"self"}:${NN}`
-        }), nN && (rN.recordGift(nN.name, NN), gn(nN))
+          value: `${ws?"gift":"self"}:${ss}`
+        }), ws && (Us.recordGift(ws.name, ss), rw(ws))
       }
 
-      function gn(NN) {
-        (0, lF.h)({
-          name: NN.name,
-          cosmetics: NN.cosmetics
-        }), hN(wr), DN((nN => {
-          var eN;
+      function rw(ss) {
+        (0, Yj.g)({
+          name: ss.name,
+          cosmetics: ss.cosmetics
+        }), Ms(Do), Ss((ws => {
+          var Gs;
           return {
-            name: NN.name,
-            seq: (null !== (eN = null === nN || void 0 === nN ? void 0 : nN.seq) && void 0 !== eN ? eN : 0) + 1
+            name: ss.name,
+            seq: (null !== (Gs = null === ws || void 0 === ws ? void 0 : ws.seq) && void 0 !== Gs ? Gs : 0) + 1
           }
         }))
       }
-      async function Jn(NN) {
-        var nN, eN;
-        if (aN.current) return;
-        yN(null), vN(null);
-        const tN = "gift" === nn ? {
-          name: (0, QF.n)(rN.recipient),
-          cosmetics: rN.recipientCosmetics
+      async function Dw(ss) {
+        var ws, Gs;
+        if (fs.current) return;
+        Hs(null), Rs(null);
+        const us = "gift" === uw ? {
+          name: (0, vj.e)(Us.recipient),
+          cosmetics: Us.recipientCosmetics
         } : null;
-        if (tN && !tN.name) return void WN();
-        const ON = "superRank" === NN ? (0, EN.u)(Date.now()).id : (0, pF.b)(NN),
-          VN = (0, vn.h)();
-        aN.current = !0;
-        const uN = await (0, kF.f)(ON, null !== (nN = null === tN || void 0 === tN ? void 0 : tN.name) && void 0 !== nN ? nN : null, IN.f, VN);
-        if (aN.current = !1, !uN) return;
-        cN(NN);
-        const KN = await en.premiumCurrencyWalletStore.purchase(ON, null !== (eN = null === tN || void 0 === tN ? void 0 : tN.name) && void 0 !== eN ? eN : null, uN, VN);
-        if (cN(null), KN) return KN === vF.e.rankTierNotSold && (0, Hn.d)(ON), void yN(KN);
-        Yn(NN, tN), tN ? (0, UF.e)(uN) : (0, lf.b)(ON)
+        if (us && !us.name) return void ds();
+        const ns = "superRank" === ss ? (0, Xs.p)(Date.now()).id : (0, tj.d)(ss),
+          cs = (0, tw.h)();
+        fs.current = !0;
+        const Es = await (0, Lj.h)(ns, null !== (ws = null === us || void 0 === us ? void 0 : us.name) && void 0 !== ws ? ws : null, Ws.h, cs);
+        if (fs.current = !1, !Es) return;
+        es(ss);
+        const Ks = await nw.premiumCurrencyWalletStore.purchase(ns, null !== (Gs = null === us || void 0 === us ? void 0 : us.name) && void 0 !== Gs ? Gs : null, Es, cs);
+        if (es(null), Ks) return Ks === Rj.c.rankTierNotSold && (0, ow.d)(ns), void Hs(Ks);
+        gw(ss, us), us ? (0, pj.g)(Es) : (0, pb.e)(ns)
       }
-      const wn = uN()("Store", {
-        StoreGift: "gift" === nn,
-        StorePortrait: jn,
-        StoreCompact: Tn
+      const yw = Es()("Store", {
+        StoreGift: "gift" === uw,
+        StorePortrait: Qw,
+        StoreCompact: Mw
       });
-      if ("pack" === jN.kind) {
-        const NN = jN.pack,
-          nN = tn.packs.find((nN => nN.pack === NN)),
-          eN = "error" === rN.recipient.status ? rN.recipient.error : null,
-          tN = null !== oN && void 0 !== oN ? oN : eN;
-        return (0, dN.jsx)("div", {
-          ref: UN,
+      if ("pack" === ks.kind) {
+        const ss = ks.pack,
+          ws = Ew.packs.find((ws => ws.pack === ss)),
+          Gs = "error" === Us.recipient.status ? Us.recipient.error : null,
+          us = null !== Bs && void 0 !== Bs ? Bs : Gs;
+        return (0, Ps.jsx)("div", {
+          ref: ps,
           className: "CosmeticShopContainer",
-          children: (0, dN.jsx)(SF.b, {
-            pack: NN,
+          children: (0, Ps.jsx)(Vj.c, {
+            pack: ss,
             onBack: () => {
-              hN(wr)
+              Ms(Do)
             },
             onPurchased: () => {
-              Yn(NN, null)
+              gw(ss, null)
             },
-            giftCta: nN && (0, dN.jsx)(AF.k, {
-              state: "gift" === nn ? nN.state : "needsRecipient",
-              item: NN,
-              price: (Zn = NN, "superRank" === Zn ? (0, EN.u)(Date.now()).price : (0, pF.d)(Zn)),
-              busy: Rn,
+            giftCta: ws && (0, Ps.jsx)(wb.j, {
+              state: "gift" === uw ? ws.state : "needsRecipient",
+              item: ss,
+              price: (Fw = ss, "superRank" === Fw ? (0, Xs.p)(Date.now()).price : (0, tj.e)(Fw)),
+              busy: Cw,
               onAct: () => {
-                Jn(NN)
+                Dw(ss)
               },
               onNeedRecipient: () => {
-                QN.current ? QN.current.focus() : (hN(wr), WN())
+                vs.current ? vs.current.focus() : (Ms(Do), ds())
               },
-              highlight: pN === NN
+              highlight: ts === ss
             }),
-            giftNote: tN && VN(tN),
-            recipientInput: (0, dN.jsx)(qF.e, {
+            giftNote: us && cs(us),
+            recipientInput: (0, Ps.jsx)(sb.e, {
               className: "CosmeticShopGiftRecipientInput",
-              placeholderText: VN("socialBar:enterPlayerName"),
-              giftRecipient: rN,
-              inputRef: QN,
-              text: rN.query
+              placeholderText: cs("socialBar:enterPlayerName"),
+              giftRecipient: Us,
+              inputRef: vs,
+              text: Us.query
             }),
-            onBuyForYourself: rN.clear,
-            ownedPacks: Nn,
-            startAsGift: "gift" === nn,
-            highlightCta: pN === NN
-          }, NN)
+            onBuyForYourself: Us.clear,
+            ownedPacks: Gw,
+            startAsGift: "gift" === uw,
+            highlightCta: ts === ss
+          }, ss)
         })
       }
-      var Zn;
-      return "superRank" === jN.kind && null !== tn.superRank ? (0, dN.jsx)("div", {
-        ref: UN,
-        className: uN()(wn, "StoreDetailView"),
-        children: (0, dN.jsx)(kf, {
-          state: tn.superRank.state,
-          daysLeft: tn.superRankDaysLeft,
-          wearer: Xn,
-          mode: nn,
-          giftName: hn,
-          busy: Rn,
-          highlight: "superRank" === pN,
-          purchaseError: oN,
+      var Fw;
+      return "superRank" === ks.kind && null !== Ew.superRank ? (0, Ps.jsx)("div", {
+        ref: ps,
+        className: Es()(yw, "StoreDetailView"),
+        children: (0, Ps.jsx)(Wb, {
+          state: Ew.superRank.state,
+          daysLeft: Ew.superRankDaysLeft,
+          wearer: mw,
+          mode: uw,
+          giftName: lw,
+          busy: Cw,
+          highlight: "superRank" === ts,
+          purchaseError: Bs,
           onBack: () => {
-            hN(wr)
+            Ms(Do)
           },
           onChooseRecipient: () => {
-            hN(wr), WN()
+            Ms(Do), ds()
           },
           onAct: () => {
-            Jn("superRank")
+            Dw("superRank")
           }
         })
-      }) : (0, dN.jsxs)("div", {
-        ref: UN,
-        className: wn,
-        onScroll: NN => {
-          xN.current = NN.currentTarget.scrollTop
+      }) : (0, Ps.jsxs)("div", {
+        ref: ps,
+        className: yw,
+        onScroll: ss => {
+          as.current = ss.currentTarget.scrollTop
         },
-        children: [(0, dN.jsx)("div", {
+        children: [(0, Ps.jsx)("div", {
           className: "StoreTopRow",
-          children: (0, dN.jsx)(zF.e, {
-            selfName: fN ? KN.getPlayerName() : "",
-            giftRecipient: rN,
-            suggestionsVersion: null !== (nN = null === CN || void 0 === CN ? void 0 : CN.seq) && void 0 !== nN ? nN : 0,
-            pulseSignal: ZN,
-            disabled: Rn || !fN
+          children: (0, Ps.jsx)(ij.e, {
+            selfName: Zs ? Ks.getPlayerName() : "",
+            giftRecipient: Us,
+            suggestionsVersion: null !== (ws = null === Ts || void 0 === Ts ? void 0 : Ts.seq) && void 0 !== ws ? ws : 0,
+            pulseSignal: Fs,
+            disabled: Cw || !Zs
           })
-        }), CN && (0, dN.jsxs)("div", {
+        }), Ts && (0, Ps.jsxs)("div", {
           className: "StoreNotice StoreNoticeGiftSent",
           onClick: () => {
-            DN(null)
+            Ss(null)
           },
-          children: [(0, dN.jsx)(IF.c, {
-            showSignal: CN.seq
-          }), QF.d, " ", VN("store:giftSent", {
-            name: CN.name
+          children: [(0, Ps.jsx)(Wj.e, {
+            showSignal: Ts.seq
+          }), vj.b, " ", cs("store:giftSent", {
+            name: Ts.name
           })]
-        }, CN.seq), !CN && oN && (0, dN.jsx)("div", {
+        }, Ts.seq), !Ts && Bs && (0, Ps.jsx)("div", {
           className: "StoreNotice StoreNoticeError",
-          children: VN(oN)
-        }), dn && Bn.claimFailed, (0, dN.jsx)(If, {
-          layout: tn,
-          mountAtOnce: null !== lN.current,
-          bundleGift: "gift" === nn ? {
-            recipientName: hn,
-            lookingUp: "pending" === rN.recipient.status,
-            busy: Rn,
-            onNeedRecipient: WN,
-            onSent: NN => {
-              (0, Pn.reportAnalyticsClick)({
+          children: cs(Bs)
+        }), xw && kw.claimFailed, (0, Ps.jsx)(tb, {
+          layout: Ew,
+          mountAtOnce: null !== Ys.current,
+          bundleGift: "gift" === uw ? {
+            recipientName: lw,
+            lookingUp: "pending" === Us.recipient.status,
+            busy: Cw,
+            onNeedRecipient: ds,
+            onSent: ss => {
+              (0, aw.reportAnalyticsClick)({
                 id: "store.purchase_done",
                 value: "gift:superGems"
-              }), gn({
-                name: NN,
-                cosmetics: rN.recipientCosmetics
+              }), rw({
+                name: ss,
+                cosmetics: Us.recipientCosmetics
               })
             }
           } : null,
-          superRankTotalDays: (0, QF.x)(AN),
-          busy: Rn,
-          highlightItem: pN,
-          onOpen: function(NN) {
-            (0, Pn.reportAnalyticsClick)({
+          superRankTotalDays: (0, vj.p)(ww),
+          busy: Cw,
+          highlightItem: ts,
+          onOpen: function(ss) {
+            (0, aw.reportAnalyticsClick)({
               id: "store.item_open",
-              value: NN
-            }), hN((0, vn.g)(NN))
+              value: ss
+            }), Ms((0, tw.g)(ss))
           },
-          onAct: Jn,
-          onNeedRecipient: WN,
-          dailyDropTile: dn && Bn.tile,
-          rankWearer: Xn,
-          portrait: jn,
-          dealBanner: "self" === nn && null !== zN && (0, dN.jsx)(Xr, {
-            view: zN,
-            highlight: pN,
-            scrollSignal: SN,
+          onAct: Dw,
+          onNeedRecipient: ds,
+          dailyDropTile: xw && kw.tile,
+          rankWearer: mw,
+          portrait: Qw,
+          dealBanner: "self" === uw && null !== is && (0, Ps.jsx)(Mo, {
+            view: is,
+            highlight: ts,
+            scrollSignal: Vs,
             onScrolledIntoView: () => {
-              kN(0)
+              Ls(0)
             }
           })
-        }), Bn.reveal]
+        }), kw.reveal]
       })
     }));
-    var Gr = eN(4327),
-      sr = eN(11664),
-      cr = eN(11449),
-      or = eN(5222),
-      yr = eN(2863),
-      Cr = eN(1676),
-      Mr = eN(4935),
-      Dr = eN(5053),
-      pr = eN(4940),
-      vr = eN(5091),
-      Ir = eN(5065),
-      Sr = eN(5117),
-      kr = eN(4968),
-      Ur = eN(3943),
-      Qr = eN(2822),
-      lr = eN(2919),
-      xr = eN(2514),
-      ar = eN(5036),
-      Pr = eN(5031),
-      Er = eN(2969),
-      mr = eN(1276);
+    var zo = Gs(4221),
+      Oo = Gs(11395),
+      Io = Gs(11198),
+      eo = Gs(5097),
+      Bo = Gs(2728),
+      Ho = Gs(1629),
+      To = Gs(4793),
+      ho = Gs(4921),
+      So = Gs(4802),
+      to = Gs(4954),
+      Ro = Gs(4938),
+      Wo = Gs(4987),
+      Vo = Gs(4825),
+      Lo = Gs(3826),
+      po = Gs(2684),
+      vo = Gs(2771),
+      Yo = Gs(2375),
+      ao = Gs(4901),
+      fo = Gs(4899),
+      No = Gs(2827),
+      Xo = Gs(1234);
 
-    function Wr(NN) {
+    function Ao(ss) {
       let {
-        show: nN
-      } = NN;
-      return nN ? (0, dN.jsx)(zr, {}) : null
+        show: ws
+      } = ss;
+      return ws ? (0, Ps.jsx)(io, {}) : null
     }
 
-    function zr() {
+    function io() {
       const {
-        t: NN
-      } = (0, HN.D)(), {
-        followsLeader: nN,
-        partyInformation: eN
-      } = (0, yr.l)(), {
-        loading: ON,
-        friends: VN,
-        requests: FN,
-        invites: rN,
-        sameNetwork: LN
-      } = (0, gn.i)(), {
-        userContext: BN
-      } = (0, RN.b)(), {
-        hideSocialLocationFrom: jN
-      } = (0, sN.s)(["hideSocialLocationFrom"]), TN = mr.q && (0, qN.m)(jN), [hN, XN] = (0, tN.useState)(Er.g);
-      (0, tN.useEffect)((() => {
-        (0, Er.d)()
+        t: ss
+      } = (0, bs.B)(), {
+        followsLeader: ws,
+        partyInformation: Gs
+      } = (0, Bo.i)(), {
+        loading: ns,
+        friends: cs,
+        requests: os,
+        invites: Us,
+        sameNetwork: xs
+      } = (0, rw.n)(), {
+        userContext: qs
+      } = (0, ls.d)(), {
+        hideSocialLocationFrom: ks
+      } = (0, Is.t)(["hideSocialLocationFrom"]), Qs = Xo.j && (0, sw.m)(ks), [Ms, Cs] = (0, us.useState)(No.o);
+      (0, us.useEffect)((() => {
+        (0, No.e)()
       }), []);
-      const YN = FN.map((NN => NN.name)),
+      const ms = os.map((ss => ss.name)),
         {
-          state: gN,
-          recentRequesters: JN
-        } = (0, kr.j)(),
-        iN = new Map([...("loaded" === gN.status ? gN.recentPlayers : []).map((NN => [NN.preview.name, NN])), ...JN.map((NN => [NN.name, NN]))]);
-      return (0, dN.jsx)("div", {
+          state: gs,
+          recentRequesters: rs
+        } = (0, Vo.h)(),
+        Ds = new Map([...("loaded" === gs.status ? gs.recentPlayers : []).map((ss => [ss.preview.name, ss])), ...rs.map((ss => [ss.name, ss]))]);
+      return (0, Ps.jsx)("div", {
         className: "SocialMenu",
-        children: (0, dN.jsxs)("div", {
+        children: (0, Ps.jsxs)("div", {
           className: "SocialMenuInner",
-          children: [(0, dN.jsxs)("div", {
+          children: [(0, Ps.jsxs)("div", {
             className: "SocialMenuColumn",
-            children: [(0, dN.jsxs)("div", {
+            children: [(0, Ps.jsxs)("div", {
               className: "SocialMenuBox SocialMenuAddFriend",
-              children: [(0, dN.jsx)(Ir.d, {
-                label: NN("socialBar:addFriend")
-              }), (0, dN.jsx)(Pr.c, {
+              children: [(0, Ps.jsx)(Ro.e, {
+                label: ss("socialBar:addFriend")
+              }), (0, Ps.jsx)(fo.c, {
                 analyticsValue: "social_menu"
-              }), (0, dN.jsx)(ar.d, {
+              }), (0, Ps.jsx)(ao.e, {
                 surface: "social_menu",
                 prefetchOnMount: !0
               })]
-            }), rN.length > 0 && (0, dN.jsxs)("div", {
+            }), Us.length > 0 && (0, Ps.jsxs)("div", {
               className: "SocialMenuBox SocialMenuInvites",
-              children: [(0, dN.jsx)(Ir.d, {
-                label: NN("socialBar:invites"),
-                meta: rN.length
-              }), rN.map((nN => (0, dN.jsxs)("div", {
+              children: [(0, Ps.jsx)(Ro.e, {
+                label: ss("socialBar:invites"),
+                meta: Us.length
+              }), Us.map((ws => (0, Ps.jsxs)("div", {
                 className: "SocialMenuInvite",
-                children: [(0, dN.jsx)("div", {
+                children: [(0, Ps.jsx)("div", {
                   className: "SocialMenuInviteIcon",
-                  children: (0, dN.jsx)(Ur.d, {
-                    invite: nN
+                  children: (0, Ps.jsx)(Lo.b, {
+                    invite: ws
                   })
-                }), (0, dN.jsx)("div", {
+                }), (0, Ps.jsx)("div", {
                   className: "SocialMenuInviteText",
-                  children: (0, dN.jsx)(Ur.g, {
-                    invite: nN
+                  children: (0, Ps.jsx)(Lo.d, {
+                    invite: ws
                   })
-                }), (0, dN.jsx)(fN.m, {
+                }), (0, Ps.jsx)(Zs.q, {
                   className: "SocialMenuInviteJoin SmallTextLight",
                   onClick: () => {
-                    (0, Qr.f)(nN)
+                    (0, po.f)(ws)
                   },
-                  analyticsClick: (0, Qr.i)(nN, !0, "social_menu"),
-                  children: "playRequest" === nN.destination.kind ? NN("general:accept") : NN("general:join")
-                }), (0, dN.jsx)(Cr.g, {
-                  tooltipInner: (0, dN.jsx)(dN.Fragment, {
-                    children: NN("general:decline")
+                  analyticsClick: (0, po.j)(ws, !0, "social_menu"),
+                  children: "playRequest" === ws.destination.kind ? ss("general:accept") : ss("general:join")
+                }), (0, Ps.jsx)(Ho.e, {
+                  tooltipInner: (0, Ps.jsx)(Ps.Fragment, {
+                    children: ss("general:decline")
                   }),
                   delayShow: 0,
-                  children: (0, dN.jsx)(fN.h, {
+                  children: (0, Ps.jsx)(Zs.k, {
                     className: "SocialMenuInviteDecline",
-                    padDefaultFocus: "invite" === (null === hN || void 0 === hN ? void 0 : hN.kind) && hN.inviteId === nN.id,
+                    padDefaultFocus: "invite" === (null === Ms || void 0 === Ms ? void 0 : Ms.kind) && Ms.inviteId === ws.id,
                     onClick: () => {
-                      gn.d.declineInvite(nN.id)
+                      rw.e.declineInvite(ws.id)
                     },
-                    analyticsClick: (0, Qr.i)(nN, !1, "social_menu"),
-                    children: (0, dN.jsx)(KN.d, {
+                    analyticsClick: (0, po.j)(ws, !1, "social_menu"),
+                    children: (0, Ps.jsx)(Ks.e, {
                       name: "xmark"
                     })
                   })
                 })]
-              }, nN.id)))]
-            }), (0, dN.jsxs)("div", {
-              className: uN()("SocialMenuBox SocialMenuRequests", {
-                SocialMenuBoxEmpty: !ON && 0 === FN.length
+              }, ws.id)))]
+            }), (0, Ps.jsxs)("div", {
+              className: Es()("SocialMenuBox SocialMenuRequests", {
+                SocialMenuBoxEmpty: !ns && 0 === os.length
               }),
-              children: [(0, dN.jsx)(Ir.d, {
-                label: (0, dN.jsxs)(dN.Fragment, {
-                  children: [(0, dN.jsx)(KN.d, {
-                    name: xr.f
-                  }), " ", NN("socialBar:requests")]
+              children: [(0, Ps.jsx)(Ro.e, {
+                label: (0, Ps.jsxs)(Ps.Fragment, {
+                  children: [(0, Ps.jsx)(Ks.e, {
+                    name: Yo.g
+                  }), " ", ss("socialBar:requests")]
                 }),
-                meta: (0, dN.jsxs)(dN.Fragment, {
-                  children: [FN.length, FN.length === qN.q && (0, dN.jsx)("span", {
+                meta: (0, Ps.jsxs)(Ps.Fragment, {
+                  children: [os.length, os.length === sw.t && (0, Ps.jsx)("span", {
                     className: "SocialSectionTitleLimit",
-                    children: NN("socialBar:limitReached")
+                    children: ss("socialBar:limitReached")
                   })]
                 })
-              }), ON && (0, dN.jsx)("div", {
+              }), ns && (0, Ps.jsx)("div", {
                 className: "SocialMenuLoading",
-                children: (0, dN.jsx)(bN.c, {})
-              }), !ON && 0 === FN.length && (0, dN.jsx)("div", {
+                children: (0, Ps.jsx)(zs.d, {})
+              }), !ns && 0 === os.length && (0, Ps.jsx)("div", {
                 className: "SocialMenuEmpty",
-                children: NN("socialBar:noFriendRequests")
-              }), !ON && FN.length > 0 && (0, dN.jsx)("div", {
+                children: ss("socialBar:noFriendRequests")
+              }), !ns && os.length > 0 && (0, Ps.jsx)("div", {
                 className: "PlayerRows",
-                children: (0, dN.jsx)(bK.d, {
+                children: (0, Ps.jsx)(zJ.d, {
                   lazyLoadedClassName: "SocialMenuRequestsLazy",
-                  observerUpdateDeps: [FN],
-                  children: FN.map(((nN, eN) => {
-                    const tN = iN.get(nN.name);
-                    return (0, dN.jsxs)(pr.c, {
-                      playerSocialPreview: nN,
-                      zIndex: FN.length - eN,
-                      padDefaultFocus: (0, Er.f)(hN, nN.name, eN),
-                      status: tN && (0, dN.jsx)(Sr.d, {
-                        gameNameWithVariation: tN.gameNameWithVariation,
-                        isPrivateLobby: tN.isPrivateLobby
+                  observerUpdateDeps: [os],
+                  children: os.map(((ws, Gs) => {
+                    const us = Ds.get(ws.name);
+                    return (0, Ps.jsxs)(So.e, {
+                      playerSocialPreview: ws,
+                      zIndex: os.length - Gs,
+                      padDefaultFocus: (0, No.l)(Ms, ws.name, Gs),
+                      status: us && (0, Ps.jsx)(Wo.b, {
+                        gameNameWithVariation: us.gameNameWithVariation,
+                        isPrivateLobby: us.isPrivateLobby
                       }),
-                      children: [(0, dN.jsx)(Cr.g, {
-                        tooltipInner: (0, dN.jsx)(dN.Fragment, {
-                          children: NN("general:accept")
+                      children: [(0, Ps.jsx)(Ho.e, {
+                        tooltipInner: (0, Ps.jsx)(Ps.Fragment, {
+                          children: ss("general:accept")
                         }),
                         delayShow: 0,
-                        children: (0, dN.jsx)(fN.f, {
+                        children: (0, Ps.jsx)(Zs.h, {
                           className: "FriendRequestButton",
                           onClick: () => {
-                            XN((0, Er.e)(YN, eN)), (0, lr.h)(nN.name, !0, {
+                            Cs((0, No.i)(ms, Gs)), (0, vo.d)(ws.name, !0, {
                               source: "social_menu",
                               announceFriend: !1
                             })
@@ -10941,19 +10942,19 @@ export const modules = {
                             id: "social.accept_friend_request",
                             value: "social_menu"
                           },
-                          children: (0, dN.jsx)(KN.d, {
+                          children: (0, Ps.jsx)(Ks.e, {
                             name: "check"
                           })
                         })
-                      }), (0, dN.jsx)(Cr.g, {
-                        tooltipInner: (0, dN.jsx)(dN.Fragment, {
-                          children: NN("general:decline")
+                      }), (0, Ps.jsx)(Ho.e, {
+                        tooltipInner: (0, Ps.jsx)(Ps.Fragment, {
+                          children: ss("general:decline")
                         }),
                         delayShow: 0,
-                        children: (0, dN.jsx)(fN.h, {
+                        children: (0, Ps.jsx)(Zs.k, {
                           className: "FriendRequestButton",
                           onClick: () => {
-                            XN((0, Er.e)(YN, eN)), (0, lr.h)(nN.name, !1, {
+                            Cs((0, No.i)(ms, Gs)), (0, vo.d)(ws.name, !1, {
                               source: "social_menu"
                             })
                           },
@@ -10961,93 +10962,93 @@ export const modules = {
                             id: "social.decline_friend_request",
                             value: "social_menu"
                           },
-                          children: (0, dN.jsx)(KN.d, {
+                          children: (0, Ps.jsx)(Ks.e, {
                             name: "xmark"
                           })
                         })
                       })]
-                    }, `${nN.name}_${nN.isError}`)
+                    }, `${ws.name}_${ws.isError}`)
                   }))
                 })
               })]
-            }), (0, dN.jsx)(Sr.i, {})]
-          }), (0, dN.jsxs)("div", {
+            }), (0, Ps.jsx)(Wo.g, {})]
+          }), (0, Ps.jsxs)("div", {
             className: "SocialMenuColumn",
-            children: [(0, dN.jsxs)("div", {
+            children: [(0, Ps.jsxs)("div", {
               className: "SocialMenuBox SocialMenuParty",
-              children: [(0, dN.jsx)(Ir.d, {
-                label: NN("socialBar:party")
-              }), (0, dN.jsx)(Mr.c, {}), (0, dN.jsx)(Dr.e, {
-                title: NN("socialBar:inviteFriendsToParty"),
-                players: (0, Dr.j)(VN, eN),
+              children: [(0, Ps.jsx)(Ro.e, {
+                label: ss("socialBar:party")
+              }), (0, Ps.jsx)(To.d, {}), (0, Ps.jsx)(ho.e, {
+                title: ss("socialBar:inviteFriendsToParty"),
+                players: (0, ho.j)(cs, Gs),
                 areFriends: !0,
                 surface: "party_box",
                 shownBeforeMore: 3
               })]
-            }), mr.q && !ON && LN.length > 0 && (0, dN.jsxs)("div", {
+            }), Xo.j && !ns && xs.length > 0 && (0, Ps.jsxs)("div", {
               className: "SocialMenuBox SocialMenuSameNetwork",
-              children: [(0, dN.jsx)(Ir.d, {
-                label: (0, dN.jsxs)(dN.Fragment, {
-                  children: [(0, dN.jsx)(KN.d, {
+              children: [(0, Ps.jsx)(Ro.e, {
+                label: (0, Ps.jsxs)(Ps.Fragment, {
+                  children: [(0, Ps.jsx)(Ks.e, {
                     name: "wifi"
-                  }), " ", NN("socialBar:sameNetwork")]
+                  }), " ", ss("socialBar:sameNetwork")]
                 }),
-                meta: LN.length
-              }), (0, dN.jsx)(vr.c, {
-                players: LN,
-                friends: VN,
-                followsLeader: nN
+                meta: xs.length
+              }), (0, Ps.jsx)(to.d, {
+                players: xs,
+                friends: cs,
+                followsLeader: ws
               })]
-            }), (0, dN.jsxs)("div", {
+            }), (0, Ps.jsxs)("div", {
               className: "SocialMenuBox SocialMenuFriends",
-              children: [TN && (0, dN.jsxs)("div", {
+              children: [Qs && (0, Ps.jsxs)("div", {
                 className: "SocialMenuHiddenLocationWarning",
-                children: [(0, dN.jsx)("div", {
+                children: [(0, Ps.jsx)("div", {
                   className: "SocialMenuHiddenLocationWarningIcon",
-                  children: (0, dN.jsx)(KN.d, {
+                  children: (0, Ps.jsx)(Ks.e, {
                     name: "info-circle"
                   })
-                }), (0, dN.jsx)("div", {
+                }), (0, Ps.jsx)("div", {
                   className: "SocialMenuHiddenLocationWarningText",
-                  children: NN("socialBar:locationIsHidden")
+                  children: ss("socialBar:locationIsHidden")
                 })]
-              }), (0, dN.jsx)(Ir.d, {
-                label: (0, dN.jsxs)(dN.Fragment, {
-                  children: [(0, dN.jsx)(KN.d, {
-                    name: xr.b
-                  }), " ", NN("socialBar:friends")]
+              }), (0, Ps.jsx)(Ro.e, {
+                label: (0, Ps.jsxs)(Ps.Fragment, {
+                  children: [(0, Ps.jsx)(Ks.e, {
+                    name: Yo.c
+                  }), " ", ss("socialBar:friends")]
                 }),
-                meta: (0, dN.jsxs)(dN.Fragment, {
-                  children: [VN.length, VN.length >= (0, qN.b)(BN.getPlayerRanks()) && (0, dN.jsx)("span", {
+                meta: (0, Ps.jsxs)(Ps.Fragment, {
+                  children: [cs.length, cs.length >= (0, sw.b)(qs.getPlayerRanks()) && (0, Ps.jsx)("span", {
                     className: "SocialSectionTitleLimit",
-                    children: NN("socialBar:limitReached")
+                    children: ss("socialBar:limitReached")
                   })]
                 })
-              }), ON && (0, dN.jsx)("div", {
+              }), ns && (0, Ps.jsx)("div", {
                 className: "SocialMenuLoading",
-                children: (0, dN.jsx)(bN.c, {})
-              }), !ON && 0 === VN.length && (0, dN.jsx)("div", {
+                children: (0, Ps.jsx)(zs.d, {})
+              }), !ns && 0 === cs.length && (0, Ps.jsx)("div", {
                 className: "SocialMenuEmpty",
-                children: NN("socialBar:noFriends")
-              }), !ON && VN.length > 0 && (0, dN.jsx)("div", {
+                children: ss("socialBar:noFriends")
+              }), !ns && cs.length > 0 && (0, Ps.jsx)("div", {
                 className: "PlayerRows",
-                children: (0, dN.jsx)(bK.d, {
+                children: (0, Ps.jsx)(zJ.d, {
                   lazyLoadedClassName: "SocialMenuFriendsLazy",
-                  observerUpdateDeps: [VN],
-                  children: VN.map(((NN, eN) => (0, dN.jsx)(pr.c, {
-                    playerSocialPreview: NN,
+                  observerUpdateDeps: [cs],
+                  children: cs.map(((ss, Gs) => (0, Ps.jsx)(So.e, {
+                    playerSocialPreview: ss,
                     isFriend: !0,
                     hideFriendBadge: !0,
-                    onFriendRemoved: NN => {
-                      gn.d.removeFriendFromState(NN)
+                    onFriendRemoved: ss => {
+                      rw.e.removeFriendFromState(ss)
                     },
-                    zIndex: VN.length - eN,
-                    children: (0, dN.jsx)(pr.b, {
-                      friend: NN,
-                      followsLeader: nN,
+                    zIndex: cs.length - Gs,
+                    children: (0, Ps.jsx)(So.b, {
+                      friend: ss,
+                      followsLeader: ws,
                       analyticsSurface: "social_menu"
                     })
-                  }, `${NN.name}_${NN.isError}`)))
+                  }, `${ss.name}_${ss.isError}`)))
                 })
               })]
             })]
@@ -11055,322 +11056,322 @@ export const modules = {
         })
       })
     }
-    var qr = eN(4919),
-      Ar = eN(4228),
-      Nd = eN(2973),
-      nd = eN(4895),
-      ed = eN(1929);
-    let td = null,
-      Od = 0;
-    var Vd = eN(37522),
-      ud = eN(1425),
-      Kd = eN(4750);
+    var sZ = Gs(4777),
+      wZ = Gs(4129),
+      GZ = Gs(2832),
+      uZ = Gs(4740),
+      nZ = Gs(1864);
+    let cZ = null,
+      EZ = 0;
+    var JZ = Gs(37437),
+      KZ = Gs(1375),
+      jZ = Gs(4589);
 
-    function Hd(NN) {
+    function bZ(ss) {
       let {
-        count: nN,
-        claiming: eN
-      } = NN;
+        count: ws,
+        claiming: Gs
+      } = ss;
       const {
-        t: tN
-      } = (0, HN.D)();
-      return 0 === nN ? null : (0, dN.jsx)(fN.m, {
+        t: us
+      } = (0, bs.B)();
+      return 0 === ws ? null : (0, Ps.jsx)(Zs.q, {
         className: "SeasonPassClaimAllButton",
-        loading: eN,
+        loading: Gs,
         onClick: () => {
-          gu.c.claimAll().catch((NN => {
-            console.error("Failed to claim all season pass rewards", NN)
+          gE.b.claimAll().catch((ss => {
+            console.error("Failed to claim all season pass rewards", ss)
           }))
         },
-        children: tN("seasonPass:claimAll", {
-          count: nN
+        children: us("seasonPass:claimAll", {
+          count: ws
         })
       })
     }
 
-    function Fd(NN) {
+    function oZ(ss) {
       let {
-        view: nN,
-        claiming: eN,
-        tabs: tN
-      } = NN;
+        view: ws,
+        claiming: Gs,
+        tabs: us
+      } = ss;
       const {
-        t: ON
-      } = (0, HN.D)(), {
-        userContext: VN
-      } = (0, RN.b)(), {
-        config: FN,
-        state: fN,
-        tier: rN,
-        xpIntoTier: LN,
-        xpForNextTier: BN,
-        placeholder: jN
-      } = nN, TN = Date.now(), hN = (0, nd.t)(nN, TN), XN = rN >= FN.tierCount, YN = !jN && hN && !XN && BN > 0, gN = BN > 0 && !XN ? Math.min(100, LN / BN * 100) : 100, JN = (0, nd.l)(nN, TN);
-      return (0, dN.jsxs)("header", {
-        className: uN()("SeasonPassHeader", {
-          SeasonPassHeaderWithTabs: null !== tN
+        t: ns
+      } = (0, bs.B)(), {
+        userContext: cs
+      } = (0, ls.d)(), {
+        config: os,
+        state: Zs,
+        tier: Us,
+        xpIntoTier: xs,
+        xpForNextTier: qs,
+        placeholder: ks
+      } = ws, Qs = Date.now(), Ms = (0, uZ.l)(ws, Qs), Cs = Us >= os.tierCount, ms = !ks && Ms && !Cs && qs > 0, gs = qs > 0 && !Cs ? Math.min(100, xs / qs * 100) : 100, rs = (0, uZ.f)(ws, Qs);
+      return (0, Ps.jsxs)("header", {
+        className: Es()("SeasonPassHeader", {
+          SeasonPassHeaderWithTabs: null !== us
         }),
-        children: [(0, dN.jsxs)("div", {
+        children: [(0, Ps.jsxs)("div", {
           className: "SeasonPassHeaderTitleBlock",
-          children: [(0, dN.jsxs)("div", {
+          children: [(0, Ps.jsxs)("div", {
             className: "SeasonPassHeaderTitleRow",
-            children: [(0, dN.jsx)("h1", {
+            children: [(0, Ps.jsx)("h1", {
               className: "SeasonPassHeaderTitle",
-              children: ON("seasonPass:titleSeason", {
-                season: (0, hf.G)(ON, fN.seasonId)
+              children: ns("seasonPass:titleSeason", {
+                season: (0, Mb.G)(ns, Zs.seasonId)
               })
-            }), (0, dN.jsx)(Cr.c, {
+            }), (0, Ps.jsx)(Ho.b, {
               className: "SeasonPassHeaderInfo",
               icon: "circle-question",
-              hoverInfo: (0, dN.jsxs)("ul", {
+              hoverInfo: (0, Ps.jsxs)("ul", {
                 className: "SeasonPassInfoTooltip",
-                children: [(0, dN.jsx)("li", {
-                  children: ON("seasonPass:infoEarnXp", {
-                    xp: Vd.d
+                children: [(0, Ps.jsx)("li", {
+                  children: ns("seasonPass:infoEarnXp", {
+                    xp: JZ.d
                   })
-                }), (0, dN.jsx)("li", {
-                  children: ON("seasonPass:infoTiers", {
-                    xp: FN.xpPerTier,
-                    tiers: FN.tierCount
+                }), (0, Ps.jsx)("li", {
+                  children: ns("seasonPass:infoTiers", {
+                    xp: os.xpPerTier,
+                    tiers: os.tierCount
                   })
-                }), (0, dN.jsx)("li", {
-                  children: ON("seasonPass:infoTracks")
-                }), (0, dN.jsx)("li", {
-                  children: ON("seasonPass:infoHyperLater")
+                }), (0, Ps.jsx)("li", {
+                  children: ns("seasonPass:infoTracks")
+                }), (0, Ps.jsx)("li", {
+                  children: ns("seasonPass:infoHyperLater")
                 })]
               })
             })]
-          }), (0, dN.jsxs)("span", {
+          }), (0, Ps.jsxs)("span", {
             className: "SeasonPassHeaderTimeLeft",
-            children: [(0, dN.jsx)(KN.d, {
+            children: [(0, Ps.jsx)(Ks.e, {
               name: "hourglass"
-            }), " ", hN ? ON("seasonPass:endsIn", {
-              time: (0, Kd.b)((nN.endsAtMs - TN) / 6e4)
-            }) : (0, hf.b)(nN.claimEndsAtMs, ON, TN)]
+            }), " ", Ms ? ns("seasonPass:endsIn", {
+              time: (0, jZ.c)((ws.endsAtMs - Qs) / 6e4)
+            }) : (0, Mb.e)(ws.claimEndsAtMs, ns, Qs)]
           })]
-        }), (0, dN.jsxs)("div", {
+        }), (0, Ps.jsxs)("div", {
           className: "SeasonPassHeaderProgress",
-          children: [(0, dN.jsxs)("div", {
+          children: [(0, Ps.jsxs)("div", {
             className: "SeasonPassHeaderProgressRow",
-            children: [(0, dN.jsx)("span", {
+            children: [(0, Ps.jsx)("span", {
               className: "SeasonPassHeaderTierBadge",
-              title: ON("seasonPass:tier"),
-              "aria-label": jN ? void 0 : `${ON("seasonPass:tier")} ${rN}`,
-              children: !jN && rN
-            }), (0, dN.jsxs)("div", {
+              title: ns("seasonPass:tier"),
+              "aria-label": ks ? void 0 : `${ns("seasonPass:tier")} ${Us}`,
+              children: !ks && Us
+            }), (0, Ps.jsxs)("div", {
               className: "SeasonPassHeaderBar",
               role: "progressbar",
               "aria-valuemin": 0,
               "aria-valuemax": 100,
-              "aria-valuenow": jN ? void 0 : Math.round(gN),
-              "aria-busy": jN,
-              children: [(0, dN.jsx)("div", {
+              "aria-valuenow": ks ? void 0 : Math.round(gs),
+              "aria-busy": ks,
+              children: [(0, Ps.jsx)("div", {
                 className: "SeasonPassHeaderBarFill",
                 style: {
-                  width: `${gN}%`
+                  width: `${gs}%`
                 }
-              }), (0, dN.jsxs)("span", {
+              }), (0, Ps.jsxs)("span", {
                 className: "SeasonPassHeaderBarText SmallTextBold",
-                children: [!jN && XN && ON("seasonPass:passComplete"), YN && ON("seasonPass:xpProgress", {
-                  xp: LN,
-                  xpForNextTier: BN
+                children: [!ks && Cs && ns("seasonPass:passComplete"), ms && ns("seasonPass:xpProgress", {
+                  xp: xs,
+                  xpForNextTier: qs
                 })]
               })]
-            }), YN && (0, dN.jsxs)(dN.Fragment, {
-              children: [(0, dN.jsx)(KN.d, {
+            }), ms && (0, Ps.jsxs)(Ps.Fragment, {
+              children: [(0, Ps.jsx)(Ks.e, {
                 className: "SeasonPassHeaderNextArrow",
                 name: "caret-right"
-              }), (0, dN.jsx)("span", {
+              }), (0, Ps.jsx)("span", {
                 className: "SeasonPassHeaderNextTier",
-                children: rN + 1
+                children: Us + 1
               })]
             })]
-          }), (0, dN.jsxs)("div", {
+          }), (0, Ps.jsxs)("div", {
             className: "SeasonPassHeaderFootnotes",
-            children: [hN && !XN && JN && (0, dN.jsxs)("span", {
+            children: [Ms && !Cs && rs && (0, Ps.jsxs)("span", {
               className: "SeasonPassHeaderBoost",
-              children: [(0, dN.jsx)(KN.d, {
+              children: [(0, Ps.jsx)(Ks.e, {
                 name: "angles-up"
-              }), " ", ON("seasonPass:xpBoostActive", {
-                multiplier: JN.multiplier,
-                time: (0, Kd.b)(Math.ceil((JN.endsAtMs - TN) / 6e4))
+              }), " ", ns("seasonPass:xpBoostActive", {
+                multiplier: rs.multiplier,
+                time: (0, jZ.c)(Math.ceil((rs.endsAtMs - Qs) / 6e4))
               })]
-            }), hN && !XN && !JN && (0, dN.jsx)("span", {
+            }), Ms && !Cs && !rs && (0, Ps.jsx)("span", {
               className: "SeasonPassHeaderHint",
-              children: ON("seasonPass:playToEarn")
-            }), VN.type === ud.e.ANONYMOUS && (0, dN.jsx)("span", {
+              children: ns("seasonPass:playToEarn")
+            }), cs.type === KZ.b.ANONYMOUS && (0, Ps.jsx)("span", {
               className: "SeasonPassHeaderGuest",
-              children: ON("seasonPass:logInToKeep")
+              children: ns("seasonPass:logInToKeep")
             })]
           })]
-        }), (0, dN.jsx)(Hd, {
-          count: nN.claimable.length,
-          claiming: eN
-        }), null !== tN && (0, dN.jsx)(vV.b, {
+        }), (0, Ps.jsx)(bZ, {
+          count: ws.claimable.length,
+          claiming: Gs
+        }), null !== us && (0, Ps.jsx)(Rc.e, {
           className: "SeasonPassHeaderTabs",
-          ariaLabel: ON("seasonPass:title"),
+          ariaLabel: ns("seasonPass:title"),
           options: [{
             value: "pass",
-            label: ON("seasonPass:passTab")
+            label: ns("seasonPass:passTab")
           }, {
             value: "gifting",
-            label: `\ud83c\udf81 ${ON("seasonPass:giftingTab")}`
+            label: `\ud83c\udf81 ${ns("seasonPass:giftingTab")}`
           }],
-          value: tN.value,
-          onChange: tN.onChange,
+          value: us.value,
+          onChange: us.onChange,
           padTabs: "2"
         })]
       })
     }
-    var fd = eN(4782),
-      rd = eN(4673),
-      dd = eN(4771),
-      Ld = eN(37495),
-      Bd = eN(728);
-    var jd = eN(4788),
-      Td = eN(4548),
-      hd = eN(4597),
-      Rd = eN(37524),
-      Xd = eN(4252),
-      Yd = eN(4256);
+    var ZZ = Gs(4628),
+      UZ = Gs(4524),
+      PZ = Gs(4619),
+      xZ = Gs(37408),
+      qZ = Gs(674);
+    var kZ = Gs(4630),
+      QZ = Gs(4431),
+      MZ = Gs(4474),
+      lZ = Gs(37444),
+      CZ = Gs(4151),
+      mZ = Gs(4159);
 
-    function gd(NN) {
+    function gZ(ss) {
       let {
-        reward: nN
-      } = NN;
+        reward: ws
+      } = ss;
       const {
-        t: eN
-      } = (0, HN.D)(), {
-        userContext: tN
-      } = (0, RN.b)(), ON = (0, hN.c)(), VN = tN.getOwnedCosmeticPacks(), uN = (0, hf.u)(nN);
-      if ("cosmetic" !== nN.kind || null === nN.pack || !VN.includes(nN.pack) || null === uN) return null;
-      const FN = function(NN, nN, eN) {
-        if (0 === Object.keys(eN.cosmetics).length) return null === eN.emote ? null : (0, Xd.p)(NN).includes(eN.emote) ? [] : [
-          ["emote", (0, Xd.h)(NN, eN.emote)]
+        t: Gs
+      } = (0, bs.B)(), {
+        userContext: us
+      } = (0, ls.d)(), ns = (0, Ms.d)(), cs = us.getOwnedCosmeticPacks(), Es = (0, Mb.y)(ws);
+      if ("cosmetic" !== ws.kind || null === ws.pack || !cs.includes(ws.pack) || null === Es) return null;
+      const os = function(ss, ws, Gs) {
+        if (0 === Object.keys(Gs.cosmetics).length) return null === Gs.emote ? null : (0, CZ.t)(ss).includes(Gs.emote) ? [] : [
+          ["emote", (0, CZ.n)(ss, Gs.emote)]
         ];
-        const tN = (0, Yd.b)(NN.dailyDrop, nN);
-        return (0, Xd.l)(eN.cosmetics, NN.getPlayerCosmetics(), nN, ((NN, nN) => (0, Yd.c)(tN, NN, nN)))
-      }(tN, VN, uN);
-      if (null === FN) return null;
-      const rN = 0 === FN.length;
-      return (0, dN.jsxs)(fN.f, {
+        const us = (0, mZ.d)(ss.dailyDrop, ws);
+        return (0, CZ.p)(Gs.cosmetics, ss.getPlayerCosmetics(), ws, ((ss, ws) => (0, mZ.h)(us, ss, ws)))
+      }(us, cs, Es);
+      if (null === os) return null;
+      const Us = 0 === os.length;
+      return (0, Ps.jsxs)(Zs.h, {
         className: "SeasonPassRewardPreviewEquip",
-        disabled: rN,
+        disabled: Us,
         onClick: () => {
-          (0, Rd.b)(tN, FN), ON()
+          (0, lZ.d)(us, os), ns()
         },
-        children: [rN && (0, dN.jsx)(KN.d, {
+        children: [Us && (0, Ps.jsx)(Ks.e, {
           name: "check"
-        }), eN(rN ? "seasonPass:equipped" : "seasonPass:equip")]
+        }), Gs(Us ? "seasonPass:equipped" : "seasonPass:equip")]
       })
     }
-    eN(4888);
+    Gs(4733);
 
-    function Jd(NN, nN, eN, tN, ON) {
-      const VN = (0, dN.jsxs)(dN.Fragment, {
-        children: [(0, dN.jsx)("div", {
+    function rZ(ss, ws, Gs, us, ns) {
+      const cs = (0, Ps.jsxs)(Ps.Fragment, {
+        children: [(0, Ps.jsx)("div", {
           className: "PremiumCurrencyPurchaseIcon SeasonPassSkipCardIcon",
-          children: (0, dN.jsx)(fd.d, {
-            reward: eN
+          children: (0, Ps.jsx)(ZZ.c, {
+            reward: Gs
           })
-        }), (0, dN.jsxs)("div", {
+        }), (0, Ps.jsxs)("div", {
           className: "PremiumCurrencyPurchaseCardText",
-          children: [(0, dN.jsx)("b", {
-            children: NN("seasonPass:skipCardTitle", {
-              tier: tN
+          children: [(0, Ps.jsx)("b", {
+            children: ss("seasonPass:skipCardTitle", {
+              tier: us
             })
-          }), (0, dN.jsx)("span", {
-            children: NN("seasonPass:skipCardDetail", {
-              reward: (0, hf.n)(eN, NN, nN)
+          }), (0, Ps.jsx)("span", {
+            children: ss("seasonPass:skipCardDetail", {
+              reward: (0, Mb.r)(Gs, ss, ws)
             })
           })]
         })]
       });
-      return (0, kF.h)(NN("seasonPass:skipTitle"), VN, ON, "seasonPassSkip")
+      return (0, Lj.j)(ss("seasonPass:skipTitle"), cs, ns, "seasonPassSkip")
     }
-    async function wd(NN, nN) {
-      const eN = await gu.c.skipToTier(NN, nN);
-      return en.premiumCurrencyWalletStore.refresh(), null === eN && (0, Pn.reportAnalyticsClick)({
+    async function DZ(ss, ws) {
+      const Gs = await gE.b.skipToTier(ss, ws);
+      return nw.premiumCurrencyWalletStore.refresh(), null === Gs && (0, aw.reportAnalyticsClick)({
         id: "season_pass.skip_done",
-        value: `${NN}:${nN}`
-      }), eN
+        value: `${ss}:${ws}`
+      }), Gs
     }
-    var Zd = eN(4886);
+    var yZ = Gs(4729);
 
-    function bd(NN, nN) {
-      (0, Fn.usePurchasesAllowed)(), (0, Hn.h)();
-      const eN = nN && (0, Nf.f)(PN.f.id, Date.now());
-      return (0, qK.j)() && (!NN || eN)
+    function FZ(ss, ws) {
+      (0, Zw.usePurchasesAllowed)(), (0, ow.l)();
+      const Gs = ws && (0, Gb.d)(Ns.e.id, Date.now());
+      return (0, sK.j)() && (!ss || Gs)
     }
 
-    function Gd(NN) {
+    function zZ(ss) {
       let {
-        waitingCount: nN,
-        hasHyperRank: eN,
-        accruing: tN
-      } = NN;
+        waitingCount: ws,
+        hasHyperRank: Gs,
+        accruing: us
+      } = ss;
       const {
-        t: ON
-      } = (0, HN.D)(), VN = bd(eN, tN), KN = tN && (0, Nf.f)(PN.f.id, Date.now()), FN = (0, Zd.e)(VN && KN);
-      if (!VN) return null;
-      const rN = () => {
-          (0, In.e)({
-            productId: pF.k.id,
+        t: ns
+      } = (0, bs.B)(), cs = FZ(Gs, us), Ks = us && (0, Gb.d)(Ns.e.id, Date.now()), os = (0, yZ.f)(cs && Ks);
+      if (!cs) return null;
+      const Us = () => {
+          (0, Rw.c)({
+            productId: tj.k.id,
             start: "ask",
             source: "seasonPassGift"
           })
         },
-        LN = uN()("SeasonPassHyperUpsell", {
-          SeasonPassHyperUpsellWithTierGift: FN
+        xs = Es()("SeasonPassHyperUpsell", {
+          SeasonPassHyperUpsellWithTierGift: os
         });
-      return eN ? (0, dN.jsxs)("div", {
-        className: LN,
-        children: [(0, dN.jsxs)(fN.v, {
+      return Gs ? (0, Ps.jsxs)("div", {
+        className: xs,
+        children: [(0, Ps.jsxs)(Zs.w, {
           className: "SeasonPassHyperUpsellButton",
-          onClick: rN,
-          children: [QF.d, " ", ON("homePage:giftHyperRank")]
-        }), FN && (0, dN.jsx)(Zd.b, {
+          onClick: Us,
+          children: [vj.b, " ", ns("homePage:giftHyperRank")]
+        }), os && (0, Ps.jsx)(yZ.d, {
           className: "SeasonPassHyperUpsellButtonTierGift",
           source: "seasonPassTierGift"
         })]
-      }) : (0, dN.jsxs)("div", {
-        className: LN,
-        children: [nN > 0 && (0, dN.jsx)("span", {
+      }) : (0, Ps.jsxs)("div", {
+        className: xs,
+        children: [ws > 0 && (0, Ps.jsx)("span", {
           className: "SeasonPassHyperUpsellText",
-          children: 1 === nN ? ON("seasonPass:hyperRewardWaiting") : ON("seasonPass:hyperRewardsWaiting", {
-            count: nN
+          children: 1 === ws ? ns("seasonPass:hyperRewardWaiting") : ns("seasonPass:hyperRewardsWaiting", {
+            count: ws
           })
-        }), (0, dN.jsxs)("span", {
+        }), (0, Ps.jsxs)("span", {
           className: "SeasonPassHyperUpsellButtonWrapper",
-          children: [(0, dN.jsxs)(fN.v, {
+          children: [(0, Ps.jsxs)(Zs.w, {
             className: "SeasonPassHyperUpsellButton",
             onClick: () => {
-              sd("seasonPass")
+              OZ("seasonPass")
             },
-            children: [(0, dN.jsx)(WK.e, {}), " ", ON("homePage:getHyperRank")]
-          }), nN > 0 && (0, dN.jsx)("span", {
+            children: [(0, Ps.jsx)(dJ.d, {}), " ", ns("homePage:getHyperRank")]
+          }), ws > 0 && (0, Ps.jsx)("span", {
             className: "SeasonPassHyperUpsellCount",
-            children: nN
+            children: ws
           })]
-        }), KN && (0, dN.jsxs)("span", {
+        }), Ks && (0, Ps.jsxs)("span", {
           className: "SeasonPassHyperUpsellGifts",
-          children: [(0, dN.jsxs)(fN.bb, {
+          children: [(0, Ps.jsxs)(Zs.cb, {
             className: "SeasonPassHyperUpsellGift",
-            ariaLabel: ON("homePage:giftHyperRank"),
-            onClick: rN,
-            children: [QF.d, FN ? (0, dN.jsxs)(dN.Fragment, {
-              children: [(0, dN.jsxs)("span", {
+            ariaLabel: ns("homePage:giftHyperRank"),
+            onClick: Us,
+            children: [vj.b, os ? (0, Ps.jsxs)(Ps.Fragment, {
+              children: [(0, Ps.jsxs)("span", {
                 className: "SeasonPassHyperUpsellGiftText SeasonPassHyperUpsellGiftTextFull",
-                children: [" ", ON("homePage:giftHyperRank")]
-              }), (0, dN.jsxs)("span", {
+                children: [" ", ns("homePage:giftHyperRank")]
+              }), (0, Ps.jsxs)("span", {
                 className: "SeasonPassHyperUpsellGiftText SeasonPassHyperUpsellGiftTextShort",
-                children: [" ", ON("general:gift")]
+                children: [" ", ns("general:gift")]
               })]
-            }) : (0, dN.jsxs)("span", {
+            }) : (0, Ps.jsxs)("span", {
               className: "SeasonPassHyperUpsellGiftText",
-              children: [" ", ON("general:gift")]
+              children: [" ", ns("general:gift")]
             })]
-          }), FN && (0, dN.jsx)(Zd.b, {
+          }), os && (0, Ps.jsx)(yZ.d, {
             className: "SeasonPassHyperUpsellTierGift",
             source: "seasonPassTierGift"
           })]
@@ -11378,1710 +11379,1710 @@ export const modules = {
       })
     }
 
-    function sd(NN) {
-      (0, Nf.f)(PN.f.id, Date.now()) ? (0, In.e)({
-        productId: pF.k.id,
+    function OZ(ss) {
+      (0, Gb.d)(Ns.e.id, Date.now()) ? (0, Rw.c)({
+        productId: tj.k.id,
         start: "me",
-        source: NN
-      }) : (0, vn.m)({
+        source: ss
+      }) : (0, tw.n)({
         mode: "self",
-        source: NN,
+        source: ss,
         openItem: "superRank"
       })
     }
 
-    function cd(NN) {
+    function IZ(ss) {
       let {
-        reward: nN,
-        rewardKey: eN,
-        tileState: ON,
-        claiming: VN,
-        hasHyperRank: uN,
-        skipPrice: FN,
-        confirmedSkipPrice: rN,
-        onClaim: LN,
-        closePreview: BN,
-        reopenPreview: jN
-      } = NN;
+        reward: ws,
+        rewardKey: Gs,
+        tileState: ns,
+        claiming: cs,
+        hasHyperRank: Es,
+        skipPrice: os,
+        confirmedSkipPrice: Us,
+        onClaim: xs,
+        closePreview: qs,
+        reopenPreview: ks
+      } = ss;
       const {
-        t: TN,
-        selectedLanguage: hN
-      } = (0, HN.D)(), RN = (0, Fn.usePurchasesAllowed)(), [XN, YN] = (0, tN.useState)(!1), [gN, JN] = (0, tN.useState)(null), iN = (0, tN.useRef)(!1), wN = (0, tN.useRef)(!0), {
-        tier: ZN
-      } = eN;
-      (0, tN.useEffect)((() => (wN.current = !0, () => {
-        wN.current = !1
-      })), []), (0, tN.useEffect)((() => {
-        null === rN || iN.current || (iN.current = !0, YN(!0), wd(ZN, rN).then((NN => {
-          wN.current ? (YN(!1), JN(NN)) : null !== NN && pe.i.showMessage({
-            translationKey: NN
+        t: Qs,
+        selectedLanguage: Ms
+      } = (0, bs.B)(), ls = (0, Zw.usePurchasesAllowed)(), [Cs, ms] = (0, us.useState)(!1), [gs, rs] = (0, us.useState)(null), Ds = (0, us.useRef)(!1), ys = (0, us.useRef)(!0), {
+        tier: Fs
+      } = Gs;
+      (0, us.useEffect)((() => (ys.current = !0, () => {
+        ys.current = !1
+      })), []), (0, us.useEffect)((() => {
+        null === Us || Ds.current || (Ds.current = !0, ms(!0), DZ(Fs, Us).then((ss => {
+          ys.current ? (ms(!1), rs(ss)) : null !== ss && hG.g.showMessage({
+            translationKey: ss
           })
         })))
-      }), [rN, ZN]);
-      return (0, dN.jsxs)(dN.Fragment, {
-        children: [(0, dN.jsxs)("div", {
+      }), [Us, Fs]);
+      return (0, Ps.jsxs)(Ps.Fragment, {
+        children: [(0, Ps.jsxs)("div", {
           className: "SeasonPassRewardPreviewActions",
-          children: ["claimed" === ON && (0, dN.jsx)(gd, {
-            reward: nN
-          }), "claimable" === ON && (0, dN.jsx)(fN.m, {
-            loading: VN,
+          children: ["claimed" === ns && (0, Ps.jsx)(gZ, {
+            reward: ws
+          }), "claimable" === ns && (0, Ps.jsx)(Zs.q, {
+            loading: cs,
             padDefaultFocus: !0,
-            onClick: LN,
-            children: TN("seasonPass:claimShort")
-          }), (null !== FN || XN) && (0, dN.jsx)(fN.m, {
+            onClick: xs,
+            children: Qs("seasonPass:claimShort")
+          }), (null !== os || Cs) && (0, Ps.jsx)(Zs.q, {
             className: "SeasonPassRewardPreviewSkip",
-            loading: XN,
+            loading: Cs,
             padDefaultFocus: !0,
             onClick: () => {
-              null !== FN && (async NN => {
-                BN();
-                const eN = await Jd(TN, hN.code, nN, ZN, NN);
-                jN(eN ? NN : null)
-              })(FN)
+              null !== os && (async ss => {
+                qs();
+                const Gs = await rZ(Qs, Ms.code, ws, Fs, ss);
+                ks(Gs ? ss : null)
+              })(os)
             },
             analyticsClick: {
               id: "season_pass.skip",
-              value: `${ZN}:${FN}`
+              value: `${Fs}:${os}`
             },
-            children: (0, dN.jsxs)("span", {
+            children: (0, Ps.jsxs)("span", {
               className: "SeasonPassRewardPreviewSkipLabel",
-              children: [TN("seasonPass:skipToTier", {
-                tier: ZN
-              }), (0, dN.jsx)("span", {
+              children: [Qs("seasonPass:skipToTier", {
+                tier: Fs
+              }), (0, Ps.jsx)("span", {
                 children: "\xb7"
-              }), (0, dN.jsx)(Yr.e, {
-                amount: null !== FN && void 0 !== FN ? FN : rN
+              }), (0, Ps.jsx)(Co.d, {
+                amount: null !== os && void 0 !== os ? os : Us
               })]
             })
-          }), !uN && RN && (0, dN.jsxs)(fN.v, {
+          }), !Es && ls && (0, Ps.jsxs)(Zs.w, {
             className: "SeasonPassRewardPreviewHyper",
             onClick: () => {
-              BN(), sd("seasonPassLocked")
+              qs(), OZ("seasonPassLocked")
             },
             analyticsClick: {
               id: "season_pass.get_hyper",
-              value: "cosmetic" === nN.kind ? nN.id : nN.kind
+              value: "cosmetic" === ws.kind ? ws.id : ws.kind
             },
-            children: [(0, dN.jsx)(WK.e, {}), " ", TN("homePage:getHyperRank")]
+            children: [(0, Ps.jsx)(dJ.d, {}), " ", Qs("homePage:getHyperRank")]
           })]
-        }), null !== gN && (0, dN.jsxs)("div", {
+        }), null !== gs && (0, Ps.jsxs)("div", {
           className: "SeasonPassRewardPreviewError SmallTextBold",
-          children: [(0, dN.jsx)(KN.d, {
+          children: [(0, Ps.jsx)(Ks.e, {
             name: "triangle-exclamation"
-          }), " ", TN(gN)]
+          }), " ", Qs(gs)]
         })]
       })
     }
-    let od = null;
+    let eZ = null;
 
-    function yd(NN, nN) {
-      let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      Cd((0, dN.jsx)(pd, {
-        reward: NN,
-        rewardKey: nN,
-        confirmedSkipPrice: eN
+    function BZ(ss, ws) {
+      let Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      HZ((0, Ps.jsx)(SZ, {
+        reward: ss,
+        rewardKey: ws,
+        confirmedSkipPrice: Gs
       }))
     }
 
-    function Cd(NN) {
-      const nN = nn.NotificationProvider.showCustomPopup({
-        body: NN
+    function HZ(ss) {
+      const ws = uw.NotificationProvider.showCustomPopup({
+        body: ss
       });
-      od = nN, nN.getResult().finally((() => {
-        od === nN && (od = null)
+      eZ = ws, ws.getResult().finally((() => {
+        eZ === ws && (eZ = null)
       }))
     }
 
-    function Md() {
-      var NN;
-      null === (NN = od) || void 0 === NN || NN.tearDownNotification()
+    function TZ() {
+      var ss;
+      null === (ss = eZ) || void 0 === ss || ss.tearDownNotification()
     }
-    const Dd = {
+    const hZ = {
       claimed: "check",
       claimable: "gift",
       needsHyper: "lock",
       locked: "lock"
     };
 
-    function pd(NN) {
-      var nN;
+    function SZ(ss) {
+      var ws;
       let {
-        reward: eN,
-        rewardKey: ON,
-        confirmedSkipPrice: VN
-      } = NN;
+        reward: Gs,
+        rewardKey: ns,
+        confirmedSkipPrice: cs
+      } = ss;
       const {
-        t: FN,
-        selectedLanguage: fN
-      } = (0, HN.D)(), {
-        userContext: rN
-      } = (0, RN.b)(), LN = (0, gu.d)("listen"), BN = "loaded" === LN.status ? LN.view : null, jN = (0, hf.y)(eN), TN = (0, tN.useMemo)((() => null === jN ? (0, hf.u)(eN) : null), [eN, jN]), {
-        tier: hN,
-        track: XN
-      } = ON, YN = null !== BN && hN === BN.config.tierCount, gN = null !== (nN = null === BN || void 0 === BN ? void 0 : BN.tileState(ON)) && void 0 !== nN ? nN : null, JN = (0, jd.g)((0, hf.p)(eN));
-      return (0, dN.jsxs)("div", {
-        className: uN()("PromptGenericPopup SeasonPassRewardPreview", `SeasonPassRewardPreview-${XN}`, {
-          SeasonPassRewardPreviewFinal: YN
+        t: os,
+        selectedLanguage: Zs
+      } = (0, bs.B)(), {
+        userContext: Us
+      } = (0, ls.d)(), xs = (0, gE.f)("listen"), qs = "loaded" === xs.status ? xs.view : null, ks = (0, Mb.C)(Gs), Qs = (0, us.useMemo)((() => null === ks ? (0, Mb.y)(Gs) : null), [Gs, ks]), {
+        tier: Ms,
+        track: Cs
+      } = ns, ms = null !== qs && Ms === qs.config.tierCount, gs = null !== (ws = null === qs || void 0 === qs ? void 0 : qs.tileState(ns)) && void 0 !== ws ? ws : null, rs = (0, kZ.h)((0, Mb.s)(Gs));
+      return (0, Ps.jsxs)("div", {
+        className: Es()("PromptGenericPopup SeasonPassRewardPreview", `SeasonPassRewardPreview-${Cs}`, {
+          SeasonPassRewardPreviewFinal: ms
         }),
-        children: [(0, dN.jsxs)("div", {
+        children: [(0, Ps.jsxs)("div", {
           className: "SeasonPassRewardPreviewHeader",
-          children: [(0, dN.jsx)("span", {
+          children: [(0, Ps.jsx)("span", {
             className: "SeasonPassRewardPreviewTier SmallTextBold",
-            children: FN("seasonPass:previewTier", {
-              tier: hN
+            children: os("seasonPass:previewTier", {
+              tier: Ms
             })
-          }), (0, dN.jsxs)("span", {
+          }), (0, Ps.jsxs)("span", {
             className: "SeasonPassRewardPreviewTrack SmallTextBold",
-            children: ["hyper" === XN ? (0, dN.jsx)(WK.e, {}) : (0, dN.jsx)(KN.d, {
+            children: ["hyper" === Cs ? (0, Ps.jsx)(dJ.d, {}) : (0, Ps.jsx)(Ks.e, {
               name: "star"
-            }), FN("hyper" === XN ? "seasonPass:hyperTrack" : "seasonPass:freeTrack")]
-          }), YN && (0, dN.jsx)("span", {
+            }), os("hyper" === Cs ? "seasonPass:hyperTrack" : "seasonPass:freeTrack")]
+          }), ms && (0, Ps.jsx)("span", {
             className: "SeasonPassRewardPreviewFinalTag SmallTextBold",
-            children: FN("seasonPass:finalReward")
+            children: os("seasonPass:finalReward")
           })]
-        }), (0, dN.jsx)("div", {
+        }), (0, Ps.jsx)("div", {
           className: "PromptGenericPopupTitle SmallTextBold",
-          children: (0, hf.n)(eN, FN, fN.code)
-        }), (0, dN.jsxs)("div", {
-          className: uN()("SeasonPassRewardPreviewStage", {
-            SeasonPassRewardPreviewStageGameArt: null !== JN.src
+          children: (0, Mb.r)(Gs, os, Zs.code)
+        }), (0, Ps.jsxs)("div", {
+          className: Es()("SeasonPassRewardPreviewStage", {
+            SeasonPassRewardPreviewStageGameArt: null !== rs.src
           }),
-          style: null !== JN.src ? {
-            "--previewGameArt": `url("${JN.src}")`
+          style: null !== rs.src ? {
+            "--previewGameArt": `url("${rs.src}")`
           } : void 0,
-          children: [null !== jN && (0, dN.jsx)("div", {
+          children: [null !== ks && (0, Ps.jsx)("div", {
             className: "SeasonPassRewardPreviewProfileEffect",
-            children: (0, dN.jsx)(Td.b, {
-              profileEffect: jN,
-              name: rN.getPlayerName(),
-              cosmetics: rN.getPlayerCosmetics()
+            children: (0, Ps.jsx)(QZ.d, {
+              profileEffect: ks,
+              name: Us.getPlayerName(),
+              cosmetics: Us.getPlayerCosmetics()
             })
-          }), null !== TN && (0, dN.jsx)(Sd, {
-            outfit: TN
-          }), null === jN && null === TN && (0, dN.jsx)("div", {
+          }), null !== Qs && (0, Ps.jsx)(WZ, {
+            outfit: Qs
+          }), null === ks && null === Qs && (0, Ps.jsx)("div", {
             className: "SeasonPassRewardPreviewIcon",
-            children: (0, dN.jsx)(fd.d, {
-              reward: eN
+            children: (0, Ps.jsx)(ZZ.c, {
+              reward: Gs
             })
           })]
-        }), null !== BN && null !== gN && "empty" !== gN && (0, dN.jsxs)(dN.Fragment, {
-          children: [(0, dN.jsxs)("div", {
-            className: uN()("SeasonPassRewardPreviewState SmallTextBold", `SeasonPassRewardPreviewState-${gN}`),
-            children: [(0, dN.jsx)(KN.d, {
-              name: Dd[gN]
-            }), vd(FN, BN, ON, gN)]
-          }), (0, dN.jsx)(cd, {
-            reward: eN,
-            rewardKey: ON,
-            tileState: gN,
-            claiming: "loaded" === LN.status && LN.claimingKeys.has((0, nd.x)(ON)),
-            hasHyperRank: BN.state.hasHyperRank,
-            skipPrice: (0, nd.t)(BN) && ("free" === XN || BN.state.hasHyperRank) ? (0, dd.l)(BN.config, BN.state.xp, hN) : null,
-            confirmedSkipPrice: VN,
+        }), null !== qs && null !== gs && "empty" !== gs && (0, Ps.jsxs)(Ps.Fragment, {
+          children: [(0, Ps.jsxs)("div", {
+            className: Es()("SeasonPassRewardPreviewState SmallTextBold", `SeasonPassRewardPreviewState-${gs}`),
+            children: [(0, Ps.jsx)(Ks.e, {
+              name: hZ[gs]
+            }), tZ(os, qs, ns, gs)]
+          }), (0, Ps.jsx)(IZ, {
+            reward: Gs,
+            rewardKey: ns,
+            tileState: gs,
+            claiming: "loaded" === xs.status && xs.claimingKeys.has((0, uZ.p)(ns)),
+            hasHyperRank: qs.state.hasHyperRank,
+            skipPrice: (0, uZ.l)(qs) && ("free" === Cs || qs.state.hasHyperRank) ? (0, PZ.g)(qs.config, qs.state.xp, Ms) : null,
+            confirmedSkipPrice: cs,
             onClaim: () => {
-              gu.c.claim(ON)
+              gE.b.claim(ns)
             },
-            closePreview: Md,
-            reopenPreview: NN => {
-              yd(eN, ON, NN)
+            closePreview: TZ,
+            reopenPreview: ss => {
+              BZ(Gs, ns, ss)
             }
           })]
         })]
       })
     }
 
-    function vd(NN, nN, eN, tN) {
+    function tZ(ss, ws, Gs, us) {
       let {
-        tier: ON,
-        track: VN
-      } = eN;
-      const uN = "hyper" === VN && !nN.state.hasHyperRank;
-      switch (tN) {
+        tier: ns,
+        track: cs
+      } = Gs;
+      const Es = "hyper" === cs && !ws.state.hasHyperRank;
+      switch (us) {
         case "claimed":
-          return NN("seasonPass:claimed");
+          return ss("seasonPass:claimed");
         case "claimable":
-          return NN("seasonPass:previewClaimable");
+          return ss("seasonPass:previewClaimable");
         case "needsHyper":
-          return NN("seasonPass:previewNeedsHyper");
+          return ss("seasonPass:previewNeedsHyper");
         default:
-          return (0, nd.t)(nN) ? NN(uN ? "seasonPass:previewLockedHyper" : "seasonPass:previewLocked", {
-            tier: ON
-          }) : NN("seasonPass:seasonOver")
+          return (0, uZ.l)(ws) ? ss(Es ? "seasonPass:previewLockedHyper" : "seasonPass:previewLocked", {
+            tier: ns
+          }) : ss("seasonPass:seasonOver")
       }
     }
 
-    function Id(NN) {
-      return void 0 !== NN && !((nN = NN).endsWith("_none") || nN === Bd.e);
-      var nN
+    function RZ(ss) {
+      return void 0 !== ss && !((ws = ss).endsWith("_none") || ws === qZ.f);
+      var ws
     }
 
-    function Sd(NN) {
+    function WZ(ss) {
       let {
-        outfit: nN
-      } = NN;
+        outfit: ws
+      } = ss;
       const {
-        userContext: eN
-      } = (0, RN.b)(), ON = (0, tN.useRef)(null), {
-        previewEmote: VN,
-        playEmote: uN
-      } = (0, hd.b)(), KN = nN.emote;
-      return (0, dN.jsx)("div", {
+        userContext: Gs
+      } = (0, ls.d)(), ns = (0, us.useRef)(null), {
+        previewEmote: cs,
+        playEmote: Es
+      } = (0, MZ.e)(), Ks = ws.emote;
+      return (0, Ps.jsx)("div", {
         className: "SeasonPassRewardPreviewCharacter",
-        children: (0, dN.jsx)(tN.Suspense, {
-          fallback: (0, dN.jsx)(bN.c, {}),
-          children: (0, dN.jsx)(Jf.b, {
-            ref: ON,
+        children: (0, Ps.jsx)(us.Suspense, {
+          fallback: (0, Ps.jsx)(zs.d, {}),
+          children: (0, Ps.jsx)(rb.e, {
+            ref: ns,
             framing: "showcase",
-            forcedCosmetics: nN.cosmetics,
-            turntableFromYaw: Id(nN.cosmetics.cape) || Id(nN.cosmetics.back) ? Ld.e.showcase.yaw : null,
-            Nr: VN.id,
-            emotePlaySeq: VN.seq,
+            forcedCosmetics: ws.cosmetics,
+            turntableFromYaw: RZ(ws.cosmetics.cape) || RZ(ws.cosmetics.back) ? xZ.e.showcase.yaw : null,
+            Ab: cs.id,
+            emotePlaySeq: cs.seq,
             onReady: () => {
-              var NN, nN;
-              null === (NN = ON.current) || void 0 === NN || NN.resetCamera(), null === (nN = ON.current) || void 0 === nN || nN.setAllCosmetics(eN.getPlayerCosmetics())
+              var ss, ws;
+              null === (ss = ns.current) || void 0 === ss || ss.resetCamera(), null === (ws = ns.current) || void 0 === ws || ws.setAllCosmetics(Gs.getPlayerCosmetics())
             },
             onDrawn: () => {
-              null !== KN && uN(KN)
+              null !== Ks && Es(Ks)
             }
           })
         })
       })
     }
 
-    function kd(NN) {
+    function VZ(ss) {
       let {
-        view: nN
-      } = NN;
+        view: ws
+      } = ss;
       const {
-        t: eN,
-        selectedLanguage: ON
-      } = (0, HN.D)(), {
-        config: VN,
-        state: uN
-      } = nN, KN = VN.tierCount, FN = (0, nd.t)(nN) ? (0, dd.l)(VN, uN.xp, KN) : null, [rN, LN] = (0, tN.useState)(null), BN = (0, tN.useRef)(!0);
-      if ((0, tN.useEffect)((() => (BN.current = !0, () => {
-          BN.current = !1
-        })), []), null === FN && null === rN) return null;
-      return (0, dN.jsx)("div", {
+        t: Gs,
+        selectedLanguage: ns
+      } = (0, bs.B)(), {
+        config: cs,
+        state: Es
+      } = ws, Ks = cs.tierCount, os = (0, uZ.l)(ws) ? (0, PZ.g)(cs, Es.xp, Ks) : null, [Us, xs] = (0, us.useState)(null), qs = (0, us.useRef)(!0);
+      if ((0, us.useEffect)((() => (qs.current = !0, () => {
+          qs.current = !1
+        })), []), null === os && null === Us) return null;
+      return (0, Ps.jsx)("div", {
         className: "SeasonPassTrackUnlockAll",
-        children: (0, dN.jsx)(Cr.g, {
-          tooltipInner: (0, dN.jsx)("div", {
+        children: (0, Ps.jsx)(Ho.e, {
+          tooltipInner: (0, Ps.jsx)("div", {
             className: "CircleInfoTooltip",
-            children: eN(uN.hasHyperRank ? "seasonPass:unlockAllTooltipHyper" : "seasonPass:unlockAllTooltip")
+            children: Gs(Es.hasHyperRank ? "seasonPass:unlockAllTooltipHyper" : "seasonPass:unlockAllTooltip")
           }),
           placement: "top",
-          children: (0, dN.jsx)(fN.m, {
-            loading: null !== rN,
+          children: (0, Ps.jsx)(Zs.q, {
+            loading: null !== Us,
             onClick: () => {
-              null !== FN && null === rN && (async NN => {
-                const nN = (0, dd.h)(VN, {
-                  tier: KN,
-                  track: uN.hasHyperRank ? "hyper" : "free"
+              null !== os && null === Us && (async ss => {
+                const ws = (0, PZ.d)(cs, {
+                  tier: Ks,
+                  track: Es.hasHyperRank ? "hyper" : "free"
                 });
-                if (!await Jd(eN, ON.code, nN, KN, NN)) return;
-                LN(NN);
-                const tN = await wd(KN, NN);
-                BN.current && LN(null), null !== tN && pe.i.showMessage({
-                  translationKey: tN
+                if (!await rZ(Gs, ns.code, ws, Ks, ss)) return;
+                xs(ss);
+                const us = await DZ(Ks, ss);
+                qs.current && xs(null), null !== us && hG.g.showMessage({
+                  translationKey: us
                 })
-              })(FN)
+              })(os)
             },
             analyticsClick: {
               id: "season_pass.skip",
-              value: `${KN}:${FN}`
+              value: `${Ks}:${os}`
             },
-            children: (0, dN.jsxs)("span", {
+            children: (0, Ps.jsxs)("span", {
               className: "SeasonPassTrackUnlockAllLabel",
-              children: [eN("seasonPass:unlockAll"), (0, dN.jsx)("span", {
+              children: [Gs("seasonPass:unlockAll"), (0, Ps.jsx)("span", {
                 children: "\xb7"
-              }), (0, dN.jsx)(Yr.e, {
-                amount: null !== FN && void 0 !== FN ? FN : rN
+              }), (0, Ps.jsx)(Co.d, {
+                amount: null !== os && void 0 !== os ? os : Us
               })]
             })
           })
         })
       })
     }
-    var Ud = eN(37533),
-      Qd = eN(37535);
+    var LZ = Gs(37451),
+      pZ = Gs(37456);
 
-    function ld(NN) {
-      var nN, eN;
+    function vZ(ss) {
+      var ws, Gs;
       let {
-        view: ON,
-        claimingKeys: VN,
-        hyperWaitingCount: KN,
-        onClaim: FN
-      } = NN;
+        view: ns,
+        claimingKeys: cs,
+        hyperWaitingCount: Ks,
+        onClaim: os
+      } = ss;
       const {
-        t: fN
-      } = (0, HN.D)(), rN = (0, tN.useRef)(null), LN = (0, tN.useRef)(null);
-      (0, Xf.c)(LN);
+        t: Zs
+      } = (0, bs.B)(), Us = (0, us.useRef)(null), xs = (0, us.useRef)(null);
+      (0, Cb.b)(xs);
       const {
-        config: BN,
-        tier: jN,
-        xpIntoTier: TN,
-        xpForNextTier: hN,
-        state: XN
-      } = ON, YN = (0, RN.b)().userContext.getOwnedCosmeticPacks(), gN = (0, nd.t)(ON), JN = bd(XN.hasHyperRank, gN), iN = (0, tN.useRef)(!1);
-      (0, tN.useLayoutEffect)((() => {
-        ON.placeholder || (iN.current = !1)
-      }), [ON.placeholder]);
-      const wN = null !== (nN = null === (eN = ON.claimable[0]) || void 0 === eN ? void 0 : eN.tier) && void 0 !== nN ? nN : Math.min(jN + 1, BN.tierCount),
-        [ZN, bN] = (0, tN.useState)(xd),
-        GN = (0, tN.useRef)(!1),
-        sN = (0, tN.useRef)(null);
-      (0, tN.useLayoutEffect)((() => {
-        const NN = rN.current;
-        if (!iN.current) {
-          const nN = NN.querySelector(`[data-tier="${wN}"]`).getBoundingClientRect(),
-            eN = NN.getBoundingClientRect();
-          NN.scrollLeft += nN.left - eN.left - .3 * NN.clientWidth, NN.scrollTop += nN.top - eN.top - .3 * NN.clientHeight, sN.current = {
-            left: NN.scrollLeft,
-            top: NN.scrollTop
+        config: qs,
+        tier: ks,
+        xpIntoTier: Qs,
+        xpForNextTier: Ms,
+        state: Cs
+      } = ns, ms = (0, ls.d)().userContext.getOwnedCosmeticPacks(), gs = (0, uZ.l)(ns), rs = FZ(Cs.hasHyperRank, gs), Ds = (0, us.useRef)(!1);
+      (0, us.useLayoutEffect)((() => {
+        ns.placeholder || (Ds.current = !1)
+      }), [ns.placeholder]);
+      const ys = null !== (ws = null === (Gs = ns.claimable[0]) || void 0 === Gs ? void 0 : Gs.tier) && void 0 !== ws ? ws : Math.min(ks + 1, qs.tierCount),
+        [Fs, zs] = (0, us.useState)(YZ),
+        Os = (0, us.useRef)(!1),
+        Is = (0, us.useRef)(null);
+      (0, us.useLayoutEffect)((() => {
+        const ss = Us.current;
+        if (!Ds.current) {
+          const ws = ss.querySelector(`[data-tier="${ys}"]`).getBoundingClientRect(),
+            Gs = ss.getBoundingClientRect();
+          ss.scrollLeft += ws.left - Gs.left - .3 * ss.clientWidth, ss.scrollTop += ws.top - Gs.top - .3 * ss.clientHeight, Is.current = {
+            left: ss.scrollLeft,
+            top: ss.scrollTop
           }
         }
-        if (GN.current) return;
-        const nN = function(NN) {
-          const nN = NN.getBoundingClientRect();
-          let eN = 1 / 0,
-            tN = -1 / 0;
-          for (const ON of NN.querySelectorAll(".SeasonPassTrackColumn:not(.SeasonPassTrackColumnFinal)")) {
-            const NN = ON.getBoundingClientRect();
-            if (NN.right > nN.left && NN.left < nN.right && NN.bottom > nN.top && NN.top < nN.bottom) {
-              const NN = Number(ON.getAttribute("data-tier"));
-              eN = Math.min(eN, NN - 1), tN = Math.max(tN, NN + 1)
+        if (Os.current) return;
+        const ws = function(ss) {
+          const ws = ss.getBoundingClientRect();
+          let Gs = 1 / 0,
+            us = -1 / 0;
+          for (const ns of ss.querySelectorAll(".SeasonPassTrackColumn:not(.SeasonPassTrackColumnFinal)")) {
+            const ss = ns.getBoundingClientRect();
+            if (ss.right > ws.left && ss.left < ws.right && ss.bottom > ws.top && ss.top < ws.bottom) {
+              const ss = Number(ns.getAttribute("data-tier"));
+              Gs = Math.min(Gs, ss - 1), us = Math.max(us, ss + 1)
             }
           }
           return {
-            from: eN,
-            to: tN
+            from: Gs,
+            to: us
           }
-        }(NN);
-        bN((NN => nN.from >= NN.from && nN.to <= NN.to ? NN : {
-          from: Math.min(NN.from, nN.from),
-          to: Math.max(NN.to, nN.to)
+        }(ss);
+        zs((ss => ws.from >= ss.from && ws.to <= ss.to ? ss : {
+          from: Math.min(ss.from, ws.from),
+          to: Math.max(ss.to, ws.to)
         }))
-      }), [wN, ON.placeholder]);
-      const cN = BN.tierCount;
-      (0, Qd.c)((() => {
-        let NN, nN = Math.ceil(cN / Ed),
-          eN = 0;
-        return function tN() {
-          if (nN--, nN <= 0) return GN.current = !0, void bN(Pd);
-          bN((NN => Number.isFinite(NN.from) ? {
-            from: NN.from - Ed,
-            to: NN.to + Ed
-          } : Pd)), eN = requestAnimationFrame((() => {
-            NN = setTimeout(tN, 0)
+      }), [ys, ns.placeholder]);
+      const es = qs.tierCount;
+      (0, pZ.d)((() => {
+        let ss, ws = Math.ceil(es / fZ),
+          Gs = 0;
+        return function us() {
+          if (ws--, ws <= 0) return Os.current = !0, void zs(aZ);
+          zs((ss => Number.isFinite(ss.from) ? {
+            from: ss.from - fZ,
+            to: ss.to + fZ
+          } : aZ)), Gs = requestAnimationFrame((() => {
+            ss = setTimeout(us, 0)
           }))
         }(), () => {
-          cancelAnimationFrame(eN), clearTimeout(NN)
+          cancelAnimationFrame(Gs), clearTimeout(ss)
         }
-      }), [cN]), (0, tN.useEffect)((() => {
-        const NN = rN.current;
+      }), [es]), (0, us.useEffect)((() => {
+        const ss = Us.current;
 
-        function nN(nN) {
-          iN.current = !0, Math.abs(nN.deltaY) <= Math.abs(nN.deltaX) || NN.scrollWidth <= NN.clientWidth || (nN.preventDefault(), NN.scrollLeft += nN.deltaY)
+        function ws(ws) {
+          Ds.current = !0, Math.abs(ws.deltaY) <= Math.abs(ws.deltaX) || ss.scrollWidth <= ss.clientWidth || (ws.preventDefault(), ss.scrollLeft += ws.deltaY)
         }
-        return NN.addEventListener("wheel", nN, {
+        return ss.addEventListener("wheel", ws, {
           passive: !1
         }), () => {
-          NN.removeEventListener("wheel", nN)
+          ss.removeEventListener("wheel", ws)
         }
       }), []);
-      const oN = hN > 0 ? TN / hN : 1;
-      return (0, dN.jsxs)("div", {
-        className: uN()("SeasonPassTrack", {
-          SeasonPassTrackHyperLocked: !XN.hasHyperRank
+      const Bs = Ms > 0 ? Qs / Ms : 1;
+      return (0, Ps.jsxs)("div", {
+        className: Es()("SeasonPassTrack", {
+          SeasonPassTrackHyperLocked: !Cs.hasHyperRank
         }),
-        children: [(0, dN.jsxs)("div", {
+        children: [(0, Ps.jsxs)("div", {
           className: "SeasonPassTrackLabels",
-          children: [(0, dN.jsxs)("div", {
-            className: uN()("SeasonPassTrackLabel SeasonPassTrackLabelHyper", {
-              SeasonPassTrackLabelWithUpsell: !XN.hasHyperRank || JN
+          children: [(0, Ps.jsxs)("div", {
+            className: Es()("SeasonPassTrackLabel SeasonPassTrackLabelHyper", {
+              SeasonPassTrackLabelWithUpsell: !Cs.hasHyperRank || rs
             }),
-            ref: LN,
-            children: [(0, dN.jsx)(rd.e, {
+            ref: xs,
+            children: [(0, Ps.jsx)(UZ.d, {
               track: "hyper",
-              name: fN("seasonPass:hyperTrack"),
-              locked: !XN.hasHyperRank
-            }), (0, dN.jsx)(Gd, {
-              waitingCount: KN,
-              hasHyperRank: XN.hasHyperRank,
-              accruing: gN
+              name: Zs("seasonPass:hyperTrack"),
+              locked: !Cs.hasHyperRank
+            }), (0, Ps.jsx)(zZ, {
+              waitingCount: Ks,
+              hasHyperRank: Cs.hasHyperRank,
+              accruing: gs
             })]
-          }), (0, dN.jsx)("div", {
+          }), (0, Ps.jsx)("div", {
             className: "SeasonPassTrackLabel SeasonPassTrackLabelFree",
-            children: (0, dN.jsx)(rd.e, {
+            children: (0, Ps.jsx)(UZ.d, {
               track: "free",
-              name: fN("seasonPass:freeTrack")
+              name: Zs("seasonPass:freeTrack")
             })
           })]
-        }), (0, dN.jsx)("div", {
+        }), (0, Ps.jsx)("div", {
           className: "SeasonPassTrackScroller",
-          ref: rN,
+          ref: Us,
           onPointerDown: () => {
-            iN.current = !0
+            Ds.current = !0
           },
-          onScroll: NN => {
-            const nN = sN.current,
+          onScroll: ss => {
+            const ws = Is.current,
               {
-                scrollLeft: eN,
-                scrollTop: tN
-              } = NN.currentTarget;
-            GN.current || (null === nN || void 0 === nN ? void 0 : nN.left) === eN && nN.top === tN || (GN.current = !0, bN(Pd))
+                scrollLeft: Gs,
+                scrollTop: us
+              } = ss.currentTarget;
+            Os.current || (null === ws || void 0 === ws ? void 0 : ws.left) === Gs && ws.top === us || (Os.current = !0, zs(aZ))
           },
-          children: (0, dN.jsxs)("div", {
+          children: (0, Ps.jsxs)("div", {
             className: "SeasonPassTrackRow",
-            children: [BN.tiers.map((NN => {
-              const nN = NN.tier,
-                eN = function(NN, nN, eN) {
-                  if (NN <= nN) return "reached";
-                  return eN && NN === nN + 1 ? "earning" : "locked"
-                }(nN, jN, gN),
-                tN = "earning" === eN,
-                uN = nN === BN.tierCount;
-              return (0, dN.jsx)(md, {
-                tierRewards: NN,
-                final: uN,
-                drawTiles: uN || nN >= ZN.from && nN <= ZN.to,
-                nodeState: eN,
-                progress: tN ? oN : 0,
-                freeState: ON.tileState({
-                  tier: nN,
+            children: [qs.tiers.map((ss => {
+              const ws = ss.tier,
+                Gs = function(ss, ws, Gs) {
+                  if (ss <= ws) return "reached";
+                  return Gs && ss === ws + 1 ? "earning" : "locked"
+                }(ws, ks, gs),
+                us = "earning" === Gs,
+                Es = ws === qs.tierCount;
+              return (0, Ps.jsx)(NZ, {
+                tierRewards: ss,
+                final: Es,
+                drawTiles: Es || ws >= Fs.from && ws <= Fs.to,
+                nodeState: Gs,
+                progress: us ? Bs : 0,
+                freeState: ns.tileState({
+                  tier: ws,
                   track: "free"
                 }),
-                hyperState: ON.tileState({
-                  tier: nN,
+                hyperState: ns.tileState({
+                  tier: ws,
                   track: "hyper"
                 }),
-                freeClaiming: VN.has((0, nd.x)({
-                  tier: nN,
+                freeClaiming: cs.has((0, uZ.p)({
+                  tier: ws,
                   track: "free"
                 })),
-                hyperClaiming: VN.has((0, nd.x)({
-                  tier: nN,
+                hyperClaiming: cs.has((0, uZ.p)({
+                  tier: ws,
                   track: "hyper"
                 })),
-                freeOwnedSuperGems: (0, hf.h)(BN, {
-                  tier: nN,
+                freeOwnedSuperGems: (0, Mb.k)(qs, {
+                  tier: ws,
                   track: "free"
-                }, YN),
-                hyperOwnedSuperGems: (0, hf.h)(BN, {
-                  tier: nN,
+                }, ms),
+                hyperOwnedSuperGems: (0, Mb.k)(qs, {
+                  tier: ws,
                   track: "hyper"
-                }, YN),
-                hasHyperRank: XN.hasHyperRank,
-                onClaim: FN
-              }, nN)
-            })), !ON.placeholder && (0, dN.jsx)(kd, {
-              view: ON
+                }, ms),
+                hasHyperRank: Cs.hasHyperRank,
+                onClaim: os
+              }, ws)
+            })), !ns.placeholder && (0, Ps.jsx)(VZ, {
+              view: ns
             })]
           })
         })]
       })
     }
-    const xd = {
+    const YZ = {
         from: 1 / 0,
         to: -1 / 0
       },
-      Pd = {
+      aZ = {
         from: -1 / 0,
         to: 1 / 0
       },
-      Ed = 3;
-    const md = (0, tN.memo)((function(NN) {
+      fZ = 3;
+    const NZ = (0, us.memo)((function(ss) {
       let {
-        tierRewards: nN,
-        final: eN,
-        drawTiles: tN,
-        nodeState: ON,
-        progress: VN,
-        freeState: KN,
-        hyperState: HN,
-        freeClaiming: FN,
-        hyperClaiming: fN,
-        freeOwnedSuperGems: rN,
-        hyperOwnedSuperGems: LN,
-        hasHyperRank: BN,
-        onClaim: jN
-      } = NN;
+        tierRewards: ws,
+        final: Gs,
+        drawTiles: us,
+        nodeState: ns,
+        progress: cs,
+        freeState: Ks,
+        hyperState: bs,
+        freeClaiming: os,
+        hyperClaiming: Zs,
+        freeOwnedSuperGems: Us,
+        hyperOwnedSuperGems: xs,
+        hasHyperRank: qs,
+        onClaim: ks
+      } = ss;
       const {
-        tier: TN
-      } = nN;
-      return (0, dN.jsxs)("div", {
-        className: uN()("SeasonPassTrackColumn", {
-          SeasonPassTrackColumnFinal: eN
+        tier: Qs
+      } = ws;
+      return (0, Ps.jsxs)("div", {
+        className: Es()("SeasonPassTrackColumn", {
+          SeasonPassTrackColumnFinal: Gs
         }),
-        "data-tier": TN,
-        children: [(0, dN.jsx)(zd, {
-          tier: TN,
+        "data-tier": Qs,
+        children: [(0, Ps.jsx)(AZ, {
+          tier: Qs,
           track: "hyper",
-          reward: tN ? nN.hyper : null,
-          tileState: HN,
-          claiming: fN,
-          ownedSuperGems: LN,
-          hyperMark: Wd(BN, HN),
-          final: eN,
-          onClaim: jN
-        }), (0, dN.jsxs)("div", {
+          reward: us ? ws.hyper : null,
+          tileState: bs,
+          claiming: Zs,
+          ownedSuperGems: xs,
+          hyperMark: XZ(qs, bs),
+          final: Gs,
+          onClaim: ks
+        }), (0, Ps.jsxs)("div", {
           className: "SeasonPassTrackRoad",
-          children: [(0, dN.jsx)("span", {
-            className: uN()("SeasonPassTrackRoadHalf SeasonPassTrackRoadLeft", {
-              SeasonPassTrackRoadFilled: "reached" === ON
+          children: [(0, Ps.jsx)("span", {
+            className: Es()("SeasonPassTrackRoadHalf SeasonPassTrackRoadLeft", {
+              SeasonPassTrackRoadFilled: "reached" === ns
             }),
-            children: "earning" === ON && (0, dN.jsx)("span", {
+            children: "earning" === ns && (0, Ps.jsx)("span", {
               className: "SeasonPassTrackRoadProgress",
               style: {
-                "--seasonPassRoadProgress": 100 * VN + "%"
+                "--seasonPassRoadProgress": 100 * cs + "%"
               }
             })
-          }), (0, dN.jsx)("span", {
-            className: uN()("SeasonPassTrackRoadHalf SeasonPassTrackRoadRight", {
-              SeasonPassTrackRoadFilled: "reached" === ON
+          }), (0, Ps.jsx)("span", {
+            className: Es()("SeasonPassTrackRoadHalf SeasonPassTrackRoadRight", {
+              SeasonPassTrackRoadFilled: "reached" === ns
             })
-          }), (0, dN.jsx)(Ud.c, {
-            tier: TN,
-            state: ON,
-            progress: VN
+          }), (0, Ps.jsx)(LZ.d, {
+            tier: Qs,
+            state: ns,
+            progress: cs
           })]
-        }), (0, dN.jsx)(zd, {
-          tier: TN,
+        }), (0, Ps.jsx)(AZ, {
+          tier: Qs,
           track: "free",
-          reward: tN ? nN.free : null,
-          tileState: KN,
-          claiming: FN,
-          ownedSuperGems: rN,
+          reward: us ? ws.free : null,
+          tileState: Ks,
+          claiming: os,
+          ownedSuperGems: Us,
           hyperMark: null,
-          final: eN,
-          onClaim: jN
+          final: Gs,
+          onClaim: ks
         })]
       })
     }));
 
-    function Wd(NN, nN) {
-      return NN ? null : "claimed" === nN ? "bolt" : "padlock"
+    function XZ(ss, ws) {
+      return ss ? null : "claimed" === ws ? "bolt" : "padlock"
     }
 
-    function zd(NN) {
+    function AZ(ss) {
       let {
-        tier: nN,
-        track: eN,
-        reward: tN,
-        tileState: ON,
-        claiming: VN,
-        ownedSuperGems: uN,
-        hyperMark: KN,
-        final: FN,
-        onClaim: fN
-      } = NN;
+        tier: ws,
+        track: Gs,
+        reward: us,
+        tileState: ns,
+        claiming: cs,
+        ownedSuperGems: Es,
+        hyperMark: Ks,
+        final: os,
+        onClaim: Zs
+      } = ss;
       const {
-        t: rN
-      } = (0, HN.D)();
-      return tN ? (0, dN.jsx)("div", {
-        className: `SeasonPassTrackSlot SeasonPassTrackSlot-${eN}`,
-        children: (0, dN.jsx)(fd.e, {
-          reward: tN,
-          tileState: ON,
-          track: eN,
+        t: Us
+      } = (0, bs.B)();
+      return us ? (0, Ps.jsx)("div", {
+        className: `SeasonPassTrackSlot SeasonPassTrackSlot-${Gs}`,
+        children: (0, Ps.jsx)(ZZ.e, {
+          reward: us,
+          tileState: ns,
+          track: Gs,
           size: "large",
           onClaim: () => {
-            fN({
-              tier: nN,
-              track: eN
+            Zs({
+              tier: ws,
+              track: Gs
             })
           },
-          claiming: VN,
-          hyperMark: KN,
-          ownedSuperGems: uN,
+          claiming: cs,
+          hyperMark: Ks,
+          ownedSuperGems: Es,
           onPreview: () => {
-            yd(tN, {
-              tier: nN,
-              track: eN
+            BZ(us, {
+              tier: ws,
+              track: Gs
             })
           },
-          children: FN && (0, dN.jsx)("span", {
+          children: os && (0, Ps.jsx)("span", {
             className: "SeasonPassTrackFinalRibbon",
-            children: rN("seasonPass:finalReward")
+            children: Us("seasonPass:finalReward")
           })
         })
-      }) : (0, dN.jsx)("div", {
-        className: `SeasonPassTrackSlot SeasonPassTrackSlot-${eN}`
+      }) : (0, Ps.jsx)("div", {
+        className: `SeasonPassTrackSlot SeasonPassTrackSlot-${Gs}`
       })
     }
-    var qd = eN(6633),
-      Ad = eN(4635);
+    var dZ = Gs(6479),
+      iZ = Gs(4495);
 
-    function NL(NN, nN) {
-      return null === NN ? {
-        name: nN("seasonPass:giftingUltraCharacter"),
+    function sU(ss, ws) {
+      return null === ss ? {
+        name: ws("seasonPass:giftingUltraCharacter"),
         previewUrl: null
-      } : nL(NN)
+      } : wU(ss)
     }
 
-    function nL(NN) {
-      var nN;
+    function wU(ss) {
+      var ws;
       return {
-        name: null !== (nN = DF.b[NN].displayName) && void 0 !== nN ? nN : NN,
-        previewUrl: (0, Ad.d)(NN)
+        name: null !== (ws = Sj.d[ss].displayName) && void 0 !== ws ? ws : ss,
+        previewUrl: (0, iZ.d)(ss)
       }
     }
 
-    function eL(NN) {
+    function GU(ss) {
       let {
-        className: nN,
-        onBeforeOpen: eN
-      } = NN;
+        className: ws,
+        onBeforeOpen: Gs
+      } = ss;
       const {
-        t: tN
-      } = (0, HN.D)();
-      return (0, Fn.usePurchasesAllowed)() ? (0, dN.jsxs)(fN.m, {
-        className: nN,
+        t: us
+      } = (0, bs.B)();
+      return (0, Zw.usePurchasesAllowed)() ? (0, Ps.jsxs)(Zs.q, {
+        className: ws,
         onClick: () => {
-          null === eN || void 0 === eN || eN(), (0, vn.m)({
+          null === Gs || void 0 === Gs || Gs(), (0, tw.n)({
             mode: "gift",
             source: "seasonPass"
           })
         },
-        children: [(0, dN.jsx)(KN.d, {
+        children: [(0, Ps.jsx)(Ks.e, {
           name: "gift"
-        }), " ", tN("store:sendGift")]
+        }), " ", us("store:sendGift")]
       }) : null
     }
 
-    function tL(NN, nN, eN) {
-      let tN = null;
-      return null !== eN && (tN = eN.unlocked[nN] ? 0 : NN.superGems - eN.superGems), {
-        pack: NN.pack,
-        earnedBy: (0, dN.jsx)(Yr.e, {
-          amount: NN.superGems
+    function uU(ss, ws, Gs) {
+      let us = null;
+      return null !== Gs && (us = Gs.unlocked[ws] ? 0 : ss.superGems - Gs.superGems), {
+        pack: ss.pack,
+        earnedBy: (0, Ps.jsx)(Co.d, {
+          amount: ss.superGems
         }),
-        toGo: tN
+        toGo: us
       }
     }
 
-    function OL(NN, nN) {
-      Cd((0, dN.jsx)(VL, {
-        prize: NN,
-        accruing: nN
+    function nU(ss, ws) {
+      HZ((0, Ps.jsx)(cU, {
+        prize: ss,
+        accruing: ws
       }))
     }
 
-    function VL(NN) {
+    function cU(ss) {
       let {
         prize: {
-          pack: nN,
-          earnedBy: eN,
-          toGo: ON,
-          topPlaces: VN
+          pack: ws,
+          earnedBy: Gs,
+          toGo: ns,
+          topPlaces: cs
         },
-        accruing: FN
-      } = NN;
+        accruing: os
+      } = ss;
       const {
-        t: fN
-      } = (0, HN.D)(), rN = NL(nN, fN), LN = (0, tN.useMemo)((() => null === nN ? null : (0, hf.k)(nN)), [nN]), BN = function(NN, nN, eN) {
-        if (null === nN) return null;
-        if (0 === nN) return NN("seasonPass:giftingUnlocked");
-        return eN ? NN("seasonPass:giftingPreviewLocked", {
-          superGems: nN.toLocaleString()
-        }) : NN("seasonPass:seasonOver")
-      }(fN, ON, FN);
-      return (0, dN.jsxs)("div", {
+        t: Zs
+      } = (0, bs.B)(), Us = sU(ws, Zs), xs = (0, us.useMemo)((() => null === ws ? null : (0, Mb.n)(ws)), [ws]), qs = function(ss, ws, Gs) {
+        if (null === ws) return null;
+        if (0 === ws) return ss("seasonPass:giftingUnlocked");
+        return Gs ? ss("seasonPass:giftingPreviewLocked", {
+          superGems: ws.toLocaleString()
+        }) : ss("seasonPass:seasonOver")
+      }(Zs, ns, os);
+      return (0, Ps.jsxs)("div", {
         className: "PromptGenericPopup SeasonPassRewardPreview",
-        children: [(0, dN.jsxs)("div", {
+        children: [(0, Ps.jsxs)("div", {
           className: "SeasonPassRewardPreviewHeader",
-          children: [(0, dN.jsx)("span", {
+          children: [(0, Ps.jsx)("span", {
             className: "SeasonPassRewardPreviewTier SmallTextBold",
-            children: eN
-          }), (0, dN.jsxs)("span", {
+            children: Gs
+          }), (0, Ps.jsxs)("span", {
             className: "SeasonPassRewardPreviewTrack SmallTextBold",
-            children: [(0, dN.jsx)(KN.d, {
+            children: [(0, Ps.jsx)(Ks.e, {
               name: "gift"
-            }), fN("seasonPass:giftingTab")]
+            }), Zs("seasonPass:giftingTab")]
           })]
-        }), (0, dN.jsx)("div", {
+        }), (0, Ps.jsx)("div", {
           className: "PromptGenericPopupTitle SmallTextBold",
-          children: rN.name
-        }), (0, dN.jsxs)("div", {
+          children: Us.name
+        }), (0, Ps.jsxs)("div", {
           className: "SeasonPassRewardPreviewStage",
-          children: [null !== LN && (0, dN.jsx)(Sd, {
-            outfit: LN
-          }), null === LN && (0, dN.jsx)("div", {
+          children: [null !== xs && (0, Ps.jsx)(WZ, {
+            outfit: xs
+          }), null === xs && (0, Ps.jsx)("div", {
             className: "SeasonPassRewardPreviewIcon",
-            children: (0, dN.jsxs)("span", {
+            children: (0, Ps.jsxs)("span", {
               className: "SeasonPassRewardIcon",
-              children: [null !== rN.previewUrl && (0, dN.jsx)("img", {
+              children: [null !== Us.previewUrl && (0, Ps.jsx)("img", {
                 className: "SeasonPassRewardIconPreview",
-                src: rN.previewUrl,
+                src: Us.previewUrl,
                 alt: "",
                 draggable: !1
-              }), null === rN.previewUrl && (0, dN.jsx)(KN.d, {
+              }), null === Us.previewUrl && (0, Ps.jsx)(Ks.e, {
                 name: "crown"
               })]
             })
           })]
-        }), null === nN && (0, dN.jsx)("p", {
+        }), null === ws && (0, Ps.jsx)("p", {
           className: "SeasonPassRewardPreviewDescription",
-          children: fN("seasonPass:giftingUltraCharacterText")
-        }), null !== nN && void 0 !== VN && (0, dN.jsxs)("p", {
+          children: Zs("seasonPass:giftingUltraCharacterText")
+        }), null !== ws && void 0 !== cs && (0, Ps.jsxs)("p", {
           className: "SeasonPassRewardPreviewDescription SeasonGiftingPrizeTopPlaces",
-          children: [(0, dN.jsx)(Zf.d, {
-            tier: DF.b[nN].tier
-          }), fN("seasonPass:giftingTopPrizeText", {
-            places: VN
+          children: [(0, Ps.jsx)(yb.d, {
+            tier: Sj.d[ws].tier
+          }), Zs("seasonPass:giftingTopPrizeText", {
+            places: cs
           })]
-        }), null !== BN && (0, dN.jsxs)("div", {
-          className: uN()("SeasonPassRewardPreviewState SmallTextBold", {
-            "SeasonPassRewardPreviewState-claimed": 0 === ON
+        }), null !== qs && (0, Ps.jsxs)("div", {
+          className: Es()("SeasonPassRewardPreviewState SmallTextBold", {
+            "SeasonPassRewardPreviewState-claimed": 0 === ns
           }),
-          children: [(0, dN.jsx)(KN.d, {
-            name: 0 === ON ? "check" : "lock"
-          }), BN]
-        }), 0 !== ON && FN && (0, dN.jsx)("div", {
+          children: [(0, Ps.jsx)(Ks.e, {
+            name: 0 === ns ? "check" : "lock"
+          }), qs]
+        }), 0 !== ns && os && (0, Ps.jsx)("div", {
           className: "SeasonPassRewardPreviewActions",
-          children: (0, dN.jsx)(eL, {
-            onBeforeOpen: Md
+          children: (0, Ps.jsx)(GU, {
+            onBeforeOpen: TZ
           })
         })]
       })
     }
 
-    function uL(NN) {
+    function EU(ss) {
       let {
-        config: nN,
-        own: eN,
-        accruing: tN
-      } = NN;
+        config: ws,
+        own: Gs,
+        accruing: us
+      } = ss;
       const {
-        t: ON
-      } = (0, HN.D)(), VN = (0, Fn.usePurchasesAllowed)(), uN = (0, Zd.e)(tN && VN);
-      return (0, dN.jsxs)("aside", {
+        t: ns
+      } = (0, bs.B)(), cs = (0, Zw.usePurchasesAllowed)(), Es = (0, yZ.f)(us && cs);
+      return (0, Ps.jsxs)("aside", {
         className: "SeasonGiftingCard SeasonGiftingExplainer",
-        children: [(0, dN.jsxs)("div", {
-          children: [(0, dN.jsxs)("div", {
+        children: [(0, Ps.jsxs)("div", {
+          children: [(0, Ps.jsxs)("div", {
             className: "SeasonGiftingExplainerTitleRow",
-            children: [(0, dN.jsx)("h2", {
+            children: [(0, Ps.jsx)("h2", {
               className: "SeasonGiftingCardTitle",
-              children: ON("seasonPass:giftingExplainerTitle")
-            }), (0, dN.jsx)(Cr.c, {
+              children: ns("seasonPass:giftingExplainerTitle")
+            }), (0, Ps.jsx)(Ho.b, {
               className: "SeasonGiftingExplainerInfo",
               icon: "circle-question",
-              hoverInfo: (0, dN.jsxs)("ul", {
+              hoverInfo: (0, Ps.jsxs)("ul", {
                 className: "SeasonPassInfoTooltip",
-                children: [(0, dN.jsx)("li", {
-                  children: ON("seasonPass:giftingUltraCharacterText")
-                }), (0, dN.jsx)("li", {
-                  children: ON("seasonPass:giftingFootnote")
+                children: [(0, Ps.jsx)("li", {
+                  children: ns("seasonPass:giftingUltraCharacterText")
+                }), (0, Ps.jsx)("li", {
+                  children: ns("seasonPass:giftingFootnote")
                 })]
               })
             })]
-          }), (0, dN.jsx)("p", {
+          }), (0, Ps.jsx)("p", {
             className: "SeasonGiftingExplainerText",
-            children: ON("seasonPass:giftingExplainerText")
+            children: ns("seasonPass:giftingExplainerText")
           })]
-        }), (0, dN.jsxs)("div", {
+        }), (0, Ps.jsxs)("div", {
           className: "SeasonGiftingExplainerPrizes",
-          children: [nN.tiers.map(((NN, nN) => (0, dN.jsx)(KL, {
-            prize: tL(NN, nN, eN),
-            accruing: tN
-          }, NN.pack))), (0, dN.jsx)("hr", {
+          children: [ws.tiers.map(((ss, ws) => (0, Ps.jsx)(JU, {
+            prize: uU(ss, ws, Gs),
+            accruing: us
+          }, ss.pack))), (0, Ps.jsx)("hr", {
             className: "SeasonGiftingExplainerDivider"
-          }), nN.topPacks.map(((NN, nN) => {
+          }), ws.topPacks.map(((ss, ws) => {
             let {
-              pack: VN,
-              places: uN
-            } = NN;
-            return (0, dN.jsx)(KL, {
+              pack: cs,
+              places: Es
+            } = ss;
+            return (0, Ps.jsx)(JU, {
               prize: {
-                pack: VN,
-                earnedBy: ON("seasonPass:giftingTopPlaces", {
-                  places: uN
+                pack: cs,
+                earnedBy: ns("seasonPass:giftingTopPlaces", {
+                  places: Es
                 }),
-                toGo: null !== eN && void 0 !== eN && eN.topPacksOwned[nN] ? 0 : null,
-                topPlaces: uN
+                toGo: null !== Gs && void 0 !== Gs && Gs.topPacksOwned[ws] ? 0 : null,
+                topPlaces: Es
               },
-              accruing: tN
-            }, VN)
-          })), (0, dN.jsx)(KL, {
+              accruing: us
+            }, cs)
+          })), (0, Ps.jsx)(JU, {
             prize: {
               pack: null,
-              earnedBy: ON("seasonPass:giftingFirstPlace"),
+              earnedBy: ns("seasonPass:giftingFirstPlace"),
               toGo: null
             },
-            accruing: tN
+            accruing: us
           })]
-        }), tN && (0, dN.jsx)(eL, {
+        }), us && (0, Ps.jsx)(GU, {
           className: "SeasonGiftingExplainerCta"
-        }), uN && (0, dN.jsx)(Zd.b, {
+        }), Es && (0, Ps.jsx)(yZ.d, {
           className: "SeasonGiftingExplainerCta SeasonGiftingExplainerTierGift",
           source: "seasonGiftingTierGift"
         })]
       })
     }
 
-    function KL(NN) {
+    function JU(ss) {
       let {
-        prize: nN,
-        accruing: eN
-      } = NN;
+        prize: ws,
+        accruing: Gs
+      } = ss;
       const {
-        t: tN
-      } = (0, HN.D)(), ON = NL(nN.pack, tN);
-      return (0, dN.jsxs)("button", {
+        t: us
+      } = (0, bs.B)(), ns = sU(ws.pack, us);
+      return (0, Ps.jsxs)("button", {
         type: "button",
-        className: uN()("SeasonGiftingExplainerPrize", {
-          SeasonGiftingExplainerPrizeUltra: null === nN.pack
+        className: Es()("SeasonGiftingExplainerPrize", {
+          SeasonGiftingExplainerPrizeUltra: null === ws.pack
         }),
         onClick: () => {
-          OL(nN, eN)
+          nU(ws, Gs)
         },
-        children: [(0, dN.jsxs)("span", {
+        children: [(0, Ps.jsxs)("span", {
           className: "SeasonGiftingExplainerThumb",
-          children: [null !== ON.previewUrl && (0, dN.jsx)("img", {
-            src: ON.previewUrl,
+          children: [null !== ns.previewUrl && (0, Ps.jsx)("img", {
+            src: ns.previewUrl,
             alt: "",
             draggable: !1
-          }), null === ON.previewUrl && (0, dN.jsx)(KN.d, {
+          }), null === ns.previewUrl && (0, Ps.jsx)(Ks.e, {
             name: "crown"
           })]
-        }), (0, dN.jsx)("span", {
+        }), (0, Ps.jsx)("span", {
           className: "SeasonGiftingExplainerPrizeName",
-          children: ON.name
-        }), (0, dN.jsx)("span", {
+          children: ns.name
+        }), (0, Ps.jsx)("span", {
           className: "SeasonGiftingExplainerEarnedBy",
-          children: nN.earnedBy
+          children: ws.earnedBy
         })]
       })
     }
-    var HL = eN(6640),
-      FL = eN(4763),
-      fL = eN(4551);
+    var KU = Gs(6486),
+      jU = Gs(4613),
+      bU = Gs(4439);
 
-    function rL(NN) {
+    function oU(ss) {
       let {
-        leaderboard: nN,
-        config: eN,
-        accruing: tN
-      } = NN;
+        leaderboard: ws,
+        config: Gs,
+        accruing: us
+      } = ss;
       const {
-        t: ON
-      } = (0, HN.D)(), VN = (0, qd.h)(nN), FN = (0, Ad.d)((0, HL.h)(eN).pack), {
-        userContext: fN
-      } = (0, RN.b)(), rN = (0, HL.i)(eN.tiers, nN.own.superGems, fN.playerHasRank("developer"), !0 === nN.totalsForAll) ? nN.own.superGems : null, LN = eN.tiers.length;
-      return (0, dN.jsxs)("section", {
+        t: ns
+      } = (0, bs.B)(), cs = (0, dZ.f)(ws), os = (0, iZ.d)((0, KU.g)(Gs).pack), {
+        userContext: Zs
+      } = (0, ls.d)(), Us = (0, KU.j)(Gs.tiers, ws.own.superGems, Zs.playerHasRank("developer"), !0 === ws.totalsForAll) ? ws.own.superGems : null, xs = Gs.tiers.length;
+      return (0, Ps.jsxs)("section", {
         className: "SeasonGiftingCard SeasonGiftingLeaderboard",
-        children: [(0, dN.jsx)("h2", {
+        children: [(0, Ps.jsx)("h2", {
           className: "SeasonGiftingCardTitle",
-          children: ON("seasonPass:giftingLeaderboard")
-        }), 0 === nN.entries.length && (0, dN.jsx)("p", {
+          children: ns("seasonPass:giftingLeaderboard")
+        }), 0 === ws.entries.length && (0, Ps.jsx)("p", {
           className: "SeasonGiftingLeaderboardEmpty",
-          children: ON("seasonPass:giftingEmpty")
-        }), nN.entries.length > 0 && (0, dN.jsx)("ol", {
+          children: ns("seasonPass:giftingEmpty")
+        }), ws.entries.length > 0 && (0, Ps.jsx)("ol", {
           className: "SeasonGiftingRows",
-          children: nN.entries.map((NN => (0, dN.jsxs)("li", {
-            className: uN()("SeasonGiftingRow", {
-              SeasonGiftingRowOwn: NN.isOwn,
-              SeasonGiftingRowTop: null !== NN.topPlace
+          children: ws.entries.map((ss => (0, Ps.jsxs)("li", {
+            className: Es()("SeasonGiftingRow", {
+              SeasonGiftingRowOwn: ss.isOwn,
+              SeasonGiftingRowTop: null !== ss.topPlace
             }),
-            children: [(0, dN.jsx)("span", {
+            children: [(0, Ps.jsx)("span", {
               className: "SeasonGiftingRank",
-              children: NN.rank
-            }), (0, dN.jsx)("div", {
+              children: ss.rank
+            }), (0, Ps.jsx)("div", {
               className: "SeasonGiftingPlayer",
-              children: (0, dN.jsx)(fL.c, {
+              children: (0, Ps.jsx)(bU.f, {
                 playerSocialPreview: {
-                  ...NN.player,
+                  ...ss.player,
                   location: {
                     status: "offline"
                   }
                 },
                 showLocation: !1
               })
-            }), !0 === nN.totalsForAll && (0, dN.jsx)(LL, {
-              topPlace: NN.topPlace,
-              config: eN,
-              accruing: tN
-            }), !0 !== nN.totalsForAll && (0, dN.jsxs)(dN.Fragment, {
-              children: [1 === NN.topPlace && (0, dN.jsx)("span", {
+            }), !0 === ws.totalsForAll && (0, Ps.jsx)(UU, {
+              topPlace: ss.topPlace,
+              config: Gs,
+              accruing: us
+            }), !0 !== ws.totalsForAll && (0, Ps.jsxs)(Ps.Fragment, {
+              children: [1 === ss.topPlace && (0, Ps.jsx)("span", {
                 className: "SeasonGiftingRowCrown",
-                title: ON("seasonPass:giftingWinsCharacter"),
-                "aria-label": ON("seasonPass:giftingWinsCharacter"),
+                title: ns("seasonPass:giftingWinsCharacter"),
+                "aria-label": ns("seasonPass:giftingWinsCharacter"),
                 role: "img",
-                children: (0, dN.jsx)(KN.d, {
+                children: (0, Ps.jsx)(Ks.e, {
                   name: "crown"
                 })
-              }), null !== NN.topPlace && null !== FN && (0, dN.jsx)("img", {
+              }), null !== ss.topPlace && null !== os && (0, Ps.jsx)("img", {
                 className: "SeasonGiftingRowCape",
-                src: FN,
-                alt: ON("seasonPass:giftingWinsCape"),
-                title: ON("seasonPass:giftingWinsCape"),
+                src: os,
+                alt: ns("seasonPass:giftingWinsCape"),
+                title: ns("seasonPass:giftingWinsCape"),
                 draggable: !1
               })]
-            }), (0, dN.jsx)(BL, {
-              superGems: NN.superGems,
-              lastTier: LN
+            }), (0, Ps.jsx)(PU, {
+              superGems: ss.superGems,
+              lastTier: xs
             })]
-          }, NN.player.name)))
-        }), null !== VN && (0, dN.jsxs)("div", {
-          className: uN()("SeasonGiftingRow SeasonGiftingRowOwn SeasonGiftingOwnRow", {
-            SeasonGiftingOwnRowPinned: !0 === nN.totalsForAll
+          }, ss.player.name)))
+        }), null !== cs && (0, Ps.jsxs)("div", {
+          className: Es()("SeasonGiftingRow SeasonGiftingRowOwn SeasonGiftingOwnRow", {
+            SeasonGiftingOwnRowPinned: !0 === ws.totalsForAll
           }),
-          children: ["number" === typeof VN && (0, dN.jsxs)(dN.Fragment, {
-            children: [(0, dN.jsx)("span", {
+          children: ["number" === typeof cs && (0, Ps.jsxs)(Ps.Fragment, {
+            children: [(0, Ps.jsx)("span", {
               className: "SeasonGiftingRank",
-              children: VN.toLocaleString()
-            }), (0, dN.jsx)("span", {
+              children: cs.toLocaleString()
+            }), (0, Ps.jsx)("span", {
               className: "SeasonGiftingPlayer",
-              children: ON("seasonPass:giftingYou")
+              children: ns("seasonPass:giftingYou")
             })]
-          }), "unnumbered" === VN && (0, dN.jsx)("span", {
+          }), "unnumbered" === cs && (0, Ps.jsx)("span", {
             className: "SeasonGiftingPlayer",
-            children: ON("seasonPass:giftingYou")
-          }), "unranked" === VN && (0, dN.jsx)("span", {
+            children: ns("seasonPass:giftingYou")
+          }), "unranked" === cs && (0, Ps.jsx)("span", {
             className: "SeasonGiftingPlayer",
-            children: ON("seasonPass:giftingNotRanked", {
-              places: FL.e.toLocaleString()
+            children: ns("seasonPass:giftingNotRanked", {
+              places: jU.g.toLocaleString()
             })
-          }), (0, dN.jsx)(BL, {
-            superGems: rN,
-            lastTier: LN
+          }), (0, Ps.jsx)(PU, {
+            superGems: Us,
+            lastTier: xs
           })]
         })]
       })
     }
-    const dL = {
+    const ZU = {
       seasonGifting1GiftBot: "robot"
     };
 
-    function LL(NN) {
+    function UU(ss) {
       let {
-        topPlace: nN,
-        config: eN,
-        accruing: tN
-      } = NN;
+        topPlace: ws,
+        config: Gs,
+        accruing: us
+      } = ss;
       const {
-        t: ON
-      } = (0, HN.D)(), VN = (0, RN.b)().userContext.getOwnedCosmeticPacks();
-      if (null === nN) return null;
-      const FN = [];
-      1 === nN && FN.push({
+        t: ns
+      } = (0, bs.B)(), cs = (0, ls.d)().userContext.getOwnedCosmeticPacks();
+      if (null === ws) return null;
+      const os = [];
+      1 === ws && os.push({
         key: "ultra",
-        name: ON("seasonPass:giftingUltraCharacter"),
+        name: ns("seasonPass:giftingUltraCharacter"),
         previewUrl: null,
         icon: "crown",
         prize: {
           pack: null,
-          earnedBy: ON("seasonPass:giftingFirstPlace"),
+          earnedBy: ns("seasonPass:giftingFirstPlace"),
           toGo: null
         }
       });
-      const fN = [...eN.topPacks].sort(((NN, nN) => NN.places - nN.places));
+      const Zs = [...Gs.topPacks].sort(((ss, ws) => ss.places - ws.places));
       for (const {
-          pack: uN,
-          places: KN
+          pack: Es,
+          places: Ks
         }
-        of fN)
-        if (nN <= KN) {
-          var rN;
-          const NN = nL(uN);
-          FN.push({
-            key: uN,
-            name: NN.name,
-            previewUrl: NN.previewUrl,
-            icon: null !== (rN = dL[uN]) && void 0 !== rN ? rN : null,
+        of Zs)
+        if (ws <= Ks) {
+          var Us;
+          const ss = wU(Es);
+          os.push({
+            key: Es,
+            name: ss.name,
+            previewUrl: ss.previewUrl,
+            icon: null !== (Us = ZU[Es]) && void 0 !== Us ? Us : null,
             prize: {
-              pack: uN,
-              earnedBy: ON("seasonPass:giftingTopPlaces", {
-                places: KN
+              pack: Es,
+              earnedBy: ns("seasonPass:giftingTopPlaces", {
+                places: Ks
               }),
-              toGo: VN.includes(uN) ? 0 : null,
-              topPlaces: KN
+              toGo: cs.includes(Es) ? 0 : null,
+              topPlaces: Ks
             }
           })
-        } return (0, dN.jsx)(dN.Fragment, {
-        children: FN.map((NN => {
+        } return (0, Ps.jsx)(Ps.Fragment, {
+        children: os.map((ss => {
           let {
-            key: nN,
-            name: eN,
-            previewUrl: ON,
-            icon: VN,
-            prize: HN
-          } = NN;
-          return (0, dN.jsxs)("button", {
+            key: ws,
+            name: Gs,
+            previewUrl: ns,
+            icon: cs,
+            prize: bs
+          } = ss;
+          return (0, Ps.jsxs)("button", {
             type: "button",
-            className: uN()("SeasonGiftingRowPrize", {
-              SeasonGiftingRowCrown: "crown" === VN
+            className: Es()("SeasonGiftingRowPrize", {
+              SeasonGiftingRowCrown: "crown" === cs
             }),
-            title: eN,
-            "aria-label": eN,
+            title: Gs,
+            "aria-label": Gs,
             onClick: () => {
-              OL(HN, tN)
+              nU(bs, us)
             },
-            children: [null !== VN && (0, dN.jsx)(KN.d, {
-              name: VN
-            }), null === VN && null !== ON && (0, dN.jsx)("img", {
+            children: [null !== cs && (0, Ps.jsx)(Ks.e, {
+              name: cs
+            }), null === cs && null !== ns && (0, Ps.jsx)("img", {
               className: "SeasonGiftingRowCape",
-              src: ON,
+              src: ns,
               alt: "",
               draggable: !1
             })]
-          }, nN)
+          }, ws)
         }))
       })
     }
 
-    function BL(NN) {
+    function PU(ss) {
       let {
-        superGems: nN,
-        lastTier: eN
-      } = NN;
+        superGems: ws,
+        lastTier: Gs
+      } = ss;
       const {
-        t: tN
-      } = (0, HN.D)();
-      return null === nN ? (0, dN.jsx)(Cr.c, {
+        t: us
+      } = (0, bs.B)();
+      return null === ws ? (0, Ps.jsx)(Ho.b, {
         className: "SeasonGiftingRowGemsHidden",
         icon: "circle-question",
-        hoverInfo: tN("seasonPass:giftingTotalsHidden", {
-          tier: eN
+        hoverInfo: us("seasonPass:giftingTotalsHidden", {
+          tier: Gs
         })
-      }) : (0, dN.jsx)(Yr.e, {
+      }) : (0, Ps.jsx)(Co.d, {
         className: "SeasonGiftingRowGems SmallTextBold",
-        amount: nN
+        amount: ws
       })
     }
 
-    function jL(NN) {
-      var nN, eN;
+    function xU(ss) {
+      var ws, Gs;
       let {
-        config: ON,
-        own: VN,
-        accruing: FN
-      } = NN;
+        config: ns,
+        own: cs,
+        accruing: os
+      } = ss;
       const {
-        t: fN
-      } = (0, HN.D)(), rN = null !== (nN = null === VN || void 0 === VN ? void 0 : VN.superGems) && void 0 !== nN ? nN : 0, LN = null !== (eN = null === VN || void 0 === VN ? void 0 : VN.unlocked) && void 0 !== eN ? eN : [], BN = ON.tiers[ON.tiers.length - 1], jN = null !== VN && LN.every(Boolean), TN = Math.min((0, HL.e)(ON.tiers, rN), ON.tiers.length - 1);
-      return (0, dN.jsxs)("section", {
+        t: Zs
+      } = (0, bs.B)(), Us = null !== (ws = null === cs || void 0 === cs ? void 0 : cs.superGems) && void 0 !== ws ? ws : 0, xs = null !== (Gs = null === cs || void 0 === cs ? void 0 : cs.unlocked) && void 0 !== Gs ? Gs : [], qs = ns.tiers[ns.tiers.length - 1], ks = null !== cs && xs.every(Boolean), Qs = Math.min((0, KU.d)(ns.tiers, Us), ns.tiers.length - 1);
+      return (0, Ps.jsxs)("section", {
         className: "SeasonGiftingCard SeasonGiftingRoad",
-        children: [(0, dN.jsxs)("div", {
+        children: [(0, Ps.jsxs)("div", {
           className: "SeasonGiftingRoadHeader",
-          children: [(0, dN.jsx)("h2", {
+          children: [(0, Ps.jsx)("h2", {
             className: "SeasonGiftingCardTitle",
-            children: fN("seasonPass:giftingYourGifts")
-          }), jN && FN && (0, dN.jsx)("span", {
+            children: Zs("seasonPass:giftingYourGifts")
+          }), ks && os && (0, Ps.jsx)("span", {
             className: "SeasonGiftingRoadStatus",
-            children: fN("seasonPass:giftingAllUnlocked")
-          }), !FN && (0, dN.jsx)("span", {
+            children: Zs("seasonPass:giftingAllUnlocked")
+          }), !os && (0, Ps.jsx)("span", {
             className: "SeasonGiftingRoadStatus",
-            children: fN("seasonPass:seasonOver")
+            children: Zs("seasonPass:seasonOver")
           })]
-        }), null !== VN && (0, dN.jsx)("div", {
+        }), null !== cs && (0, Ps.jsx)("div", {
           className: "VisuallyHidden",
           role: "progressbar",
-          "aria-label": fN("seasonPass:giftingYourGifts"),
+          "aria-label": Zs("seasonPass:giftingYourGifts"),
           "aria-valuemin": 0,
-          "aria-valuemax": BN.superGems,
-          "aria-valuenow": Math.min(rN, BN.superGems),
-          "aria-valuetext": fN("seasonPass:giftingTotalA11y", {
-            superGems: rN.toLocaleString()
+          "aria-valuemax": qs.superGems,
+          "aria-valuenow": Math.min(Us, qs.superGems),
+          "aria-valuetext": Zs("seasonPass:giftingTotalA11y", {
+            superGems: Us.toLocaleString()
           })
-        }), (0, dN.jsx)("div", {
+        }), (0, Ps.jsx)("div", {
           className: "SeasonGiftingRoadStops",
-          children: ON.tiers.map(((NN, nN) => {
-            const eN = nL(NN.pack),
-              HN = (0, qd.e)(ON.tiers, nN, rN);
-            return (0, dN.jsxs)(tN.Fragment, {
-              children: [(0, dN.jsxs)("div", {
+          children: ns.tiers.map(((ss, ws) => {
+            const Gs = wU(ss.pack),
+              bs = (0, dZ.b)(ns.tiers, ws, Us);
+            return (0, Ps.jsxs)(us.Fragment, {
+              children: [(0, Ps.jsxs)("div", {
                 className: "SeasonGiftingRoadSegment",
-                children: [(0, dN.jsx)("div", {
+                children: [(0, Ps.jsx)("div", {
                   "aria-hidden": !0,
                   className: "SeasonGiftingRoadFill",
                   style: {
-                    width: 100 * HN + "%"
+                    width: 100 * bs + "%"
                   }
-                }), null !== VN && nN === TN && (0, dN.jsx)("span", {
+                }), null !== cs && ws === Qs && (0, Ps.jsx)("span", {
                   "aria-hidden": !0,
                   className: "SeasonGiftingRoadTotal SmallTextBold",
                   style: {
-                    "--gifting-fill": HN
+                    "--gifting-fill": bs
                   },
-                  children: (0, dN.jsx)(Yr.e, {
-                    amount: rN
+                  children: (0, Ps.jsx)(Co.d, {
+                    amount: Us
                   })
                 })]
-              }), (0, dN.jsxs)("button", {
+              }), (0, Ps.jsxs)("button", {
                 type: "button",
-                className: uN()("SeasonGiftingRoadPrize", {
-                  SeasonGiftingRoadPrizeUnlocked: LN[nN]
+                className: Es()("SeasonGiftingRoadPrize", {
+                  SeasonGiftingRoadPrizeUnlocked: xs[ws]
                 }),
                 onClick: () => {
-                  OL(tL(NN, nN, VN), FN)
+                  nU(uU(ss, ws, cs), os)
                 },
-                children: [(0, dN.jsxs)("span", {
+                children: [(0, Ps.jsxs)("span", {
                   className: "SeasonGiftingRoadCard",
-                  children: [(0, dN.jsx)("span", {
+                  children: [(0, Ps.jsx)("span", {
                     className: "SeasonGiftingRoadTier SmallTextBold",
-                    children: fN("seasonPass:previewTier", {
-                      tier: nN + 1
+                    children: Zs("seasonPass:previewTier", {
+                      tier: ws + 1
                     })
-                  }), null !== eN.previewUrl && (0, dN.jsx)("img", {
-                    src: eN.previewUrl,
+                  }), null !== Gs.previewUrl && (0, Ps.jsx)("img", {
+                    src: Gs.previewUrl,
                     alt: "",
                     draggable: !1
-                  }), LN[nN] && (0, dN.jsx)("span", {
+                  }), xs[ws] && (0, Ps.jsx)("span", {
                     className: "SeasonGiftingRoadCheck",
-                    title: fN("seasonPass:giftingUnlocked"),
-                    children: (0, dN.jsx)(KN.d, {
+                    title: Zs("seasonPass:giftingUnlocked"),
+                    children: (0, Ps.jsx)(Ks.e, {
                       name: "check"
                     })
                   })]
-                }), (0, dN.jsx)("span", {
+                }), (0, Ps.jsx)("span", {
                   className: "SeasonGiftingRoadName SmallTextBold",
-                  children: eN.name
-                }), (0, dN.jsx)(Yr.e, {
+                  children: Gs.name
+                }), (0, Ps.jsx)(Co.d, {
                   className: "SeasonGiftingRoadAmount",
-                  amount: NN.superGems
+                  amount: ss.superGems
                 })]
               })]
-            }, NN.pack)
+            }, ss.pack)
           }))
         })]
       })
     }
 
-    function TL(NN) {
+    function qU(ss) {
       let {
-        message: nN,
-        onRetry: eN
-      } = NN;
+        message: ws,
+        onRetry: Gs
+      } = ss;
       const {
-        t: tN
-      } = (0, HN.D)();
-      return (0, dN.jsxs)("div", {
+        t: us
+      } = (0, bs.B)();
+      return (0, Ps.jsxs)("div", {
         className: "SeasonPassScreenNotice",
-        children: [(0, dN.jsx)("p", {
+        children: [(0, Ps.jsx)("p", {
           className: "SeasonPassScreenMessage",
-          children: nN
-        }), (0, dN.jsx)(fN.f, {
+          children: ws
+        }), (0, Ps.jsx)(Zs.h, {
           className: "SeasonPassScreenRetry",
-          onClick: eN,
-          children: tN("seasonPass:retry")
+          onClick: Gs,
+          children: us("seasonPass:retry")
         })]
       })
     }
-    var hL = eN(6649);
+    var kU = Gs(6488);
 
-    function RL(NN) {
+    function QU(ss) {
       let {
-        seasonId: nN,
-        config: eN,
-        accruing: tN
-      } = NN;
+        seasonId: ws,
+        config: Gs,
+        accruing: us
+      } = ss;
       const {
-        t: ON
-      } = (0, HN.D)(), {
-        state: VN,
-        retry: uN
-      } = (0, hL.e)(nN, !0), KN = (0, RN.b)().userContext.getOwnedCosmeticPacks(), FN = "loaded" === VN.status ? {
-        superGems: VN.leaderboard.own.superGems,
-        unlocked: (0, qd.i)(eN.tiers, VN.leaderboard.own.superGems, KN),
-        topPacksOwned: eN.topPacks.map((NN => {
+        t: ns
+      } = (0, bs.B)(), {
+        state: cs,
+        retry: Es
+      } = (0, kU.c)(ws, !0), Ks = (0, ls.d)().userContext.getOwnedCosmeticPacks(), os = "loaded" === cs.status ? {
+        superGems: cs.leaderboard.own.superGems,
+        unlocked: (0, dZ.j)(Gs.tiers, cs.leaderboard.own.superGems, Ks),
+        topPacksOwned: Gs.topPacks.map((ss => {
           let {
-            pack: nN
-          } = NN;
-          return KN.includes(nN)
+            pack: ws
+          } = ss;
+          return Ks.includes(ws)
         }))
       } : null;
-      return (0, dN.jsxs)("div", {
+      return (0, Ps.jsxs)("div", {
         className: "SeasonGifting",
-        children: [(0, dN.jsxs)("div", {
+        children: [(0, Ps.jsxs)("div", {
           className: "SeasonGiftingMain",
-          children: ["loading" === VN.status && (0, dN.jsxs)(dN.Fragment, {
-            children: [(0, dN.jsx)(jL, {
-              config: eN,
+          children: ["loading" === cs.status && (0, Ps.jsxs)(Ps.Fragment, {
+            children: [(0, Ps.jsx)(xU, {
+              config: Gs,
               own: null,
-              accruing: tN
-            }), (0, dN.jsx)("div", {
+              accruing: us
+            }), (0, Ps.jsx)("div", {
               className: "SeasonGiftingStatus",
-              children: (0, dN.jsx)(bN.c, {})
+              children: (0, Ps.jsx)(zs.d, {})
             })]
-          }), "error" === VN.status && (0, dN.jsx)("div", {
+          }), "error" === cs.status && (0, Ps.jsx)("div", {
             className: "SeasonGiftingStatus",
-            children: (0, dN.jsx)(TL, {
-              message: ON("seasonPass:errorLoadGifting"),
-              onRetry: uN
+            children: (0, Ps.jsx)(qU, {
+              message: ns("seasonPass:errorLoadGifting"),
+              onRetry: Es
             })
-          }), "loaded" === VN.status && null !== FN && (0, dN.jsxs)(dN.Fragment, {
-            children: [(0, dN.jsx)(jL, {
-              config: eN,
-              own: FN,
-              accruing: tN
-            }), (0, dN.jsx)(rL, {
-              leaderboard: VN.leaderboard,
-              config: eN,
-              accruing: tN
+          }), "loaded" === cs.status && null !== os && (0, Ps.jsxs)(Ps.Fragment, {
+            children: [(0, Ps.jsx)(xU, {
+              config: Gs,
+              own: os,
+              accruing: us
+            }), (0, Ps.jsx)(oU, {
+              leaderboard: cs.leaderboard,
+              config: Gs,
+              accruing: us
             })]
           })]
-        }), (0, dN.jsx)(uL, {
-          config: eN,
-          own: FN,
-          accruing: tN
+        }), (0, Ps.jsx)(EU, {
+          config: Gs,
+          own: os,
+          accruing: us
         })]
       })
     }
 
-    function XL(NN) {
+    function MU(ss) {
       let {
-        show: nN
-      } = NN;
-      return nN ? (0, dN.jsx)(YL, {}) : null
+        show: ws
+      } = ss;
+      return ws ? (0, Ps.jsx)(lU, {}) : null
     }
 
-    function YL() {
+    function lU() {
       const {
-        t: NN
-      } = (0, HN.D)(), nN = (0, gu.d)();
-      (0, tN.useEffect)((() => Md), []);
-      const [eN, ON] = (0, Nd.f)((NN => {
-        (0, Pn.reportAnalyticsClick)({
+        t: ss
+      } = (0, bs.B)(), ws = (0, gE.f)();
+      (0, us.useEffect)((() => TZ), []);
+      const [Gs, ns] = (0, GZ.i)((ss => {
+        (0, aw.reportAnalyticsClick)({
           id: "season_pass.open",
-          value: NN
+          value: ss
         })
       })), {
-        userContext: VN
-      } = (0, RN.b)(), uN = "loaded" === nN.status ? nN.view : "noSeason" === nN.status ? null : function(NN) {
-        var nN;
-        let eN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
-        const tN = (0, sf.A)(eN),
-          ON = (0, ed.k)(tN);
-        if (null === ON) return null;
-        if ((null === (nN = td) || void 0 === nN ? void 0 : nN.config) !== ON || td.state.hasHyperRank !== NN || Od !== (0, sf.f)()) {
-          Od = (0, sf.f)();
-          const nN = {
-            seasonId: ON.seasonId,
-            seasonNumber: ON.seasonNumber,
+        userContext: cs
+      } = (0, ls.d)(), Es = "loaded" === ws.status ? ws.view : "noSeason" === ws.status ? null : function(ss) {
+        var ws;
+        let Gs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
+        const us = (0, Ob.s)(Gs),
+          ns = (0, nZ.j)(us);
+        if (null === ns) return null;
+        if ((null === (ws = cZ) || void 0 === ws ? void 0 : ws.config) !== ns || cZ.state.hasHyperRank !== ss || EZ !== (0, Ob.g)()) {
+          EZ = (0, Ob.g)();
+          const ws = {
+            seasonId: ns.seasonId,
+            seasonNumber: ns.seasonNumber,
             xp: 0,
-            endsInMs: ON.endsAtMs - tN,
-            claimEndsInMs: ON.endsAtMs + ON.claimGraceMs - tN,
-            hasHyperRank: NN,
+            endsInMs: ns.endsAtMs - us,
+            claimEndsInMs: ns.endsAtMs + ns.claimGraceMs - us,
+            hasHyperRank: ss,
             claimedFree: [],
             claimedHyper: [],
             xpBoost: null
           };
-          td = {
-            ...(0, nd.i)(ON, nN, eN),
+          cZ = {
+            ...(0, uZ.d)(ns, ws, Gs),
             claimable: [],
             placeholder: !0
           }
         }
-        return td
-      }(VN.getPlayerRanks().includes("hyper"));
-      return (0, dN.jsxs)("div", {
+        return cZ
+      }(cs.getPlayerRanks().includes("hyper"));
+      return (0, Ps.jsxs)("div", {
         className: "SeasonPassScreen",
-        children: [null === uN && "loading" === nN.status && (0, dN.jsx)(bN.c, {}), null === uN && "error" === nN.status && (0, dN.jsx)(gL, {}), "noSeason" === nN.status && (0, dN.jsx)("div", {
+        children: [null === Es && "loading" === ws.status && (0, Ps.jsx)(zs.d, {}), null === Es && "error" === ws.status && (0, Ps.jsx)(CU, {}), "noSeason" === ws.status && (0, Ps.jsx)("div", {
           className: "SeasonPassScreenNotice",
-          children: (0, dN.jsx)("p", {
+          children: (0, Ps.jsx)("p", {
             className: "SeasonPassScreenMessage",
-            children: (0, hf.e)(NN)
+            children: (0, Mb.h)(ss)
           })
-        }), null !== uN && (0, dN.jsx)(iL, {
-          view: uN,
-          claimingKeys: "loaded" === nN.status ? nN.claimingKeys : JL,
-          loadFailed: "error" === nN.status,
-          tab: eN,
-          onTabChange: ON
+        }), null !== Es && (0, Ps.jsx)(gU, {
+          view: Es,
+          claimingKeys: "loaded" === ws.status ? ws.claimingKeys : mU,
+          loadFailed: "error" === ws.status,
+          tab: Gs,
+          onTabChange: ns
         })]
       })
     }
 
-    function gL() {
+    function CU() {
       const {
-        t: NN
-      } = (0, HN.D)();
-      return (0, dN.jsx)(TL, {
-        message: NN("seasonPass:errorLoad"),
+        t: ss
+      } = (0, bs.B)();
+      return (0, Ps.jsx)(qU, {
+        message: ss("seasonPass:errorLoad"),
         onRetry: () => {
-          gu.c.retry()
+          gE.b.retry()
         }
       })
     }
-    const JL = new Set;
+    const mU = new Set;
 
-    function iL(NN) {
+    function gU(ss) {
       let {
-        view: nN,
-        claimingKeys: eN,
-        loadFailed: tN,
-        tab: ON,
-        onTabChange: VN
-      } = NN;
-      const KN = nN.config.gifting,
-        HN = null !== KN && "gifting" === ON,
-        FN = nN.config.tiers.filter((NN => "needsHyper" === nN.tileState({
-          tier: NN.tier,
+        view: ws,
+        claimingKeys: Gs,
+        loadFailed: us,
+        tab: ns,
+        onTabChange: cs
+      } = ss;
+      const Ks = ws.config.gifting,
+        bs = null !== Ks && "gifting" === ns,
+        os = ws.config.tiers.filter((ss => "needsHyper" === ws.tileState({
+          tier: ss.tier,
           track: "hyper"
         }))).length,
-        fN = eN.size > 0;
-      return (0, dN.jsxs)("div", {
-        className: uN()("SeasonPassScreenLoaded", {
-          SeasonPassScreenLoadedGifting: HN,
-          SeasonPassScreenPlaceholder: nN.placeholder
+        Zs = Gs.size > 0;
+      return (0, Ps.jsxs)("div", {
+        className: Es()("SeasonPassScreenLoaded", {
+          SeasonPassScreenLoadedGifting: bs,
+          SeasonPassScreenPlaceholder: ws.placeholder
         }),
-        children: [(0, dN.jsx)(Fd, {
-          view: nN,
-          claiming: fN,
-          tabs: null !== KN ? {
-            value: ON,
-            onChange: VN
+        children: [(0, Ps.jsx)(oZ, {
+          view: ws,
+          claiming: Zs,
+          tabs: null !== Ks ? {
+            value: ns,
+            onChange: cs
           } : null
-        }), HN && (0, dN.jsx)(RL, {
-          seasonId: nN.state.seasonId,
-          config: KN,
-          accruing: (0, nd.t)(nN)
-        }, nN.state.seasonId), !HN && tN && (0, dN.jsx)(gL, {}), !HN && !tN && (0, dN.jsxs)(dN.Fragment, {
-          children: [(0, dN.jsx)(ld, {
-            view: nN,
-            claimingKeys: eN,
-            hyperWaitingCount: FN,
-            onClaim: wL
-          }), (0, dN.jsxs)("div", {
+        }), bs && (0, Ps.jsx)(QU, {
+          seasonId: ws.state.seasonId,
+          config: Ks,
+          accruing: (0, uZ.l)(ws)
+        }, ws.state.seasonId), !bs && us && (0, Ps.jsx)(CU, {}), !bs && !us && (0, Ps.jsxs)(Ps.Fragment, {
+          children: [(0, Ps.jsx)(vZ, {
+            view: ws,
+            claimingKeys: Gs,
+            hyperWaitingCount: os,
+            onClaim: rU
+          }), (0, Ps.jsxs)("div", {
             className: "SeasonPassScreenActions",
-            children: [(0, dN.jsx)(Hd, {
-              count: nN.claimable.length,
-              claiming: fN
-            }), (0, dN.jsx)(Gd, {
-              waitingCount: FN,
-              hasHyperRank: nN.state.hasHyperRank,
-              accruing: (0, nd.t)(nN)
+            children: [(0, Ps.jsx)(bZ, {
+              count: ws.claimable.length,
+              claiming: Zs
+            }), (0, Ps.jsx)(zZ, {
+              waitingCount: os,
+              hasHyperRank: ws.state.hasHyperRank,
+              accruing: (0, uZ.l)(ws)
             })]
           })]
         })]
       })
     }
 
-    function wL(NN) {
-      gu.c.claim(NN).catch((NN => {
-        console.error("Failed to claim season pass reward", NN)
+    function rU(ss) {
+      gE.b.claim(ss).catch((ss => {
+        console.error("Failed to claim season pass reward", ss)
       }))
     }
-    var ZL = eN(3904),
-      bL = eN(37542),
-      GL = eN(5466),
-      sL = eN(37548);
-    const cL = (0, eN(4192).c)() ? {
-        Label: (0, tN.lazy)((() => Promise.all([eN.e(287), eN.e(350), eN.e(286), eN.e(297), eN.e(351), eN.e(349)]).then((() => eN(45626))).then((NN => ({
-          default: NN.AchievementsTabLabel
+    var DU = Gs(3774),
+      yU = Gs(37460),
+      FU = Gs(5346),
+      zU = Gs(37462);
+    const OU = (0, Gs(4096).d)() ? {
+        Label: (0, us.lazy)((() => Promise.all([Gs.e(287), Gs.e(350), Gs.e(286), Gs.e(297), Gs.e(351), Gs.e(349)]).then((() => Gs(45341))).then((ss => ({
+          default: ss.AchievementsTabLabel
         }))))),
-        Shown: (0, tN.lazy)((() => Promise.all([eN.e(287), eN.e(350), eN.e(286), eN.e(297), eN.e(351), eN.e(349)]).then((() => eN(45626))).then((NN => ({
-          default: NN.AchievementsTabShown
+        Shown: (0, us.lazy)((() => Promise.all([Gs.e(287), Gs.e(350), Gs.e(286), Gs.e(297), Gs.e(351), Gs.e(349)]).then((() => Gs(45341))).then((ss => ({
+          default: ss.AchievementsTabShown
         }))))),
-        Body: (0, tN.lazy)((() => Promise.all([eN.e(287), eN.e(350), eN.e(286), eN.e(297), eN.e(351), eN.e(349)]).then((() => eN(45626)))))
+        Body: (0, us.lazy)((() => Promise.all([Gs.e(287), Gs.e(350), Gs.e(286), Gs.e(297), Gs.e(351), Gs.e(349)]).then((() => Gs(45341)))))
       } : null,
-      oL = NN => {
+      IU = ss => {
         let {
-          action: nN,
-          padAction: eN
-        } = NN;
+          action: ws,
+          padAction: Gs
+        } = ss;
         const {
-          isTouchScreen: tN
-        } = (0, sN.s)(["isTouchScreen"]), ON = (0, GO.x)();
-        return tN && !ON ? null : (0, dN.jsx)(XO.b, {
+          isTouchScreen: us
+        } = (0, Is.t)(["isTouchScreen"]), ns = (0, zn.E)();
+        return us && !ns ? null : (0, Ps.jsx)(Mn.c, {
           className: "EverythingMenuTabKey",
-          noaAction: nN,
+          noaAction: ws,
           padHidesKey: !0,
-          padMenuShortcut: eN
+          padMenuShortcut: Gs
         })
       },
-      yL = (0, tN.memo)((function() {
+      eU = (0, us.memo)((function() {
         const {
-          t: NN
-        } = (0, HN.D)(), {
-          gameState: nN,
-          openEverythingMenuName: eN,
-          crosshairGameView: VN,
-          everythingMenuOverLoadingScreen: KN
-        } = (0, sN.s)(["gameState", "openEverythingMenuName", "crosshairGameView", "everythingMenuOverLoadingScreen"]), {
-          userContext: FN
-        } = (0, RN.b)(), rN = (0, gu.g)(), LN = (0, Fn.usePurchasesAllowed)(), BN = (0, vn.L)(), {
-          view: jN
-        } = (0, Me.D)(), TN = "dot" === BN || null === BN && "ready" === (null === jN || void 0 === jN ? void 0 : jN.kind), hN = (NN, nN) => (0, dN.jsx)(oL, {
-          action: NN,
-          padAction: nN
-        }), [XN, YN] = (0, tN.useState)(null), [JN, iN] = (0, tN.useState)(null), wN = (0, tN.useRef)(null), ZN = (0, tN.useRef)(null);
-        (0, tN.useEffect)((() => {
-          var NN;
-          const nN = null === (NN = ZN.current) || void 0 === NN ? void 0 : NN.querySelector(".EverythingMenuTabActive");
-          null === nN || void 0 === nN || nN.scrollIntoView({
+          t: ss
+        } = (0, bs.B)(), {
+          gameState: ws,
+          openEverythingMenuName: Gs,
+          crosshairGameView: cs,
+          everythingMenuOverLoadingScreen: Ks
+        } = (0, Is.t)(["gameState", "openEverythingMenuName", "crosshairGameView", "everythingMenuOverLoadingScreen"]), {
+          userContext: os
+        } = (0, ls.d)(), Us = (0, gE.j)(), xs = (0, Zw.usePurchasesAllowed)(), qs = (0, tw.H)(), {
+          view: ks
+        } = (0, HG.B)(), Qs = "dot" === qs || null === qs && "ready" === (null === ks || void 0 === ks ? void 0 : ks.kind), Ms = (ss, ws) => (0, Ps.jsx)(IU, {
+          action: ss,
+          padAction: ws
+        }), [Cs, ms] = (0, us.useState)(null), [rs, Ds] = (0, us.useState)(null), ys = (0, us.useRef)(null), Fs = (0, us.useRef)(null);
+        (0, us.useEffect)((() => {
+          var ss;
+          const ws = null === (ss = Fs.current) || void 0 === ss ? void 0 : ss.querySelector(".EverythingMenuTabActive");
+          null === ws || void 0 === ws || ws.scrollIntoView({
             block: "nearest",
             inline: "nearest"
           })
-        }), [eN]);
-        const bN = {
-            ..."inGame" === nN ? {} : (0, fN.kb)({
+        }), [Gs]);
+        const zs = {
+            ..."inGame" === ws ? {} : (0, Zs.lb)({
               focusOnClick: !1
             }),
-            ...Gu.d
+            ...OE.g
           },
-          GN = NN => {
-            const nN = (0, su.e)((nN => {
-              (0, fN.ib)(nN.currentTarget), sN.d.set({
-                openEverythingMenuName: NN
+          Os = ss => {
+            const ws = (0, IE.f)((ws => {
+              (0, Zs.ib)(ws.currentTarget), Is.e.set({
+                openEverythingMenuName: ss
               })
             }), "pointerup");
             return {
-              ...bN,
-              onPointerDown: NN => {
-                bN.onPointerDown(NN), nN.onPointerDown(NN)
+              ...zs,
+              onPointerDown: ss => {
+                zs.onPointerDown(ss), ws.onPointerDown(ss)
               },
-              onPointerUp: NN => {
-                bN.onPointerUp(NN), nN.onPointerUp(NN)
+              onPointerUp: ss => {
+                zs.onPointerUp(ss), ws.onPointerUp(ss)
               },
-              onClick: nN.onClick
+              onClick: ws.onClick
             }
           },
-          cN = cL && (0, dN.jsx)("div", {
-            ...GN(ne.w),
+          es = OU && (0, Ps.jsx)("div", {
+            ...Os(wG.C),
             "data-pad-tab": !0,
-            "data-pad-selected": eN === ne.w ? "true" : void 0,
-            className: uN()("EverythingMenuTab EverythingMenuTabAchievements", {
-              EverythingMenuTabActive: eN === ne.w
+            "data-pad-selected": Gs === wG.C ? "true" : void 0,
+            className: Es()("EverythingMenuTab EverythingMenuTabAchievements", {
+              EverythingMenuTabActive: Gs === wG.C
             }),
-            children: (0, dN.jsx)(tN.Suspense, {
+            children: (0, Ps.jsx)(us.Suspense, {
               fallback: null,
-              children: (0, dN.jsx)(cL.Label, {})
+              children: (0, Ps.jsx)(OU.Label, {})
             })
           }),
-          oN = null !== eN;
-        (0, tN.useEffect)((() => {
-          eN === ne.o.CUSTOMISATION ? (0, Pn.reportAnalyticsClick)({
+          Bs = null !== Gs;
+        (0, us.useEffect)((() => {
+          Gs === wG.u.CUSTOMISATION ? (0, aw.reportAnalyticsClick)({
             id: "customise.open",
-            value: (0, ZL.g)()
-          }) : null === eN && sN.d.get("everythingMenuOverLoadingScreen") && sN.d.set({
+            value: (0, DU.g)()
+          }) : null === Gs && Is.e.get("everythingMenuOverLoadingScreen") && Is.e.set({
             everythingMenuOverLoadingScreen: !1
           })
-        }), [eN]);
-        const yN = eN !== ne.o.COSMETIC_SHOP && !VN,
-          MN = eN === ne.o.SHOP;
-        async function DN() {
+        }), [Gs]);
+        const Hs = Gs !== wG.u.COSMETIC_SHOP && !cs,
+          hs = Gs === wG.u.SHOP;
+        async function Ss() {
           await async function() {
-            if (!XN) return;
-            await XN(), YN(null)
-          }(), sN.d.set({
+            if (!Cs) return;
+            await Cs(), ms(null)
+          }(), Is.e.set({
             openEverythingMenuName: null
           })
         }
-        const pN = (0, tN.useRef)(null),
-          vN = (0, tN.useCallback)((() => null !== pN.current && (0, cr.e)(pN.current)), []);
+        const ts = (0, us.useRef)(null),
+          Rs = (0, us.useCallback)((() => null !== ts.current && (0, Io.d)(ts.current)), []);
 
-        function IN() {
-          vN() || DN()
-        }(0, tN.useEffect)((() => (0, sF.O)(vN)), [vN]);
-        const SN = (0, tN.useMemo)((() => "inGame" === nN ? {
-            text: NN("settingsMenu:exitGame"),
+        function Ws() {
+          Rs() || Ss()
+        }(0, us.useEffect)((() => (0, Ij.F)(Rs)), [Rs]);
+        const Vs = (0, us.useMemo)((() => "inGame" === ws ? {
+            text: ss("settingsMenu:exitGame"),
             onClick: () => {
-              (0, sr.e)()
+              (0, Oo.b)()
             }
-          } : (0, CN.isDiscordClient)() ? {
-            text: NN("settingsMenu:exitGame"),
+          } : (0, Ts.isDiscordClient)() ? {
+            text: ss("settingsMenu:exitGame"),
             onClick: () => {
-              Ne.bloxdSdkManager.discordActivity().then((NN => {
-                NN.exit("User exited the game")
+              sG.bloxdSdkManager.discordActivity().then((ss => {
+                ss.exit("User exited the game")
               }))
             }
-          } : null), [nN, NN]),
-          kN = oN && !VN,
-          UN = "inGame" !== nN,
-          QN = kN && UN,
-          lN = UN || eN === ne.w;
-        (0, tN.useLayoutEffect)((() => {
-          if (QN) return sN.d.set({
+          } : null), [ws, ss]),
+          Ls = Bs && !cs,
+          ps = "inGame" !== ws,
+          vs = Ls && ps,
+          Ys = ps || Gs === wG.C;
+        (0, us.useLayoutEffect)((() => {
+          if (vs) return Is.e.set({
             menuCoversPage: !0
           }), () => {
-            sN.d.set({
+            Is.e.set({
               menuCoversPage: !1
             })
           }
-        }), [QN]);
-        const xN = (0, tN.useRef)(null),
-          aN = kN && !(0, sF.n)(eN) && "inGame" === nN;
-        (0, bL.e)(xN, aN, ".EverythingMenuBackButton", "leave"), (0, bL.e)(xN, aN, ".EverythingMenuBody", "menu");
-        const PN = (0, dN.jsx)("div", {
-          className: uN()("EverythingMenuCloseButtonClickZone", {
-            EverythingMenuCloseButtonInSlot: null !== JN
+        }), [vs]);
+        const as = (0, us.useRef)(null),
+          fs = Ls && !(0, Ij.f)(Gs) && "inGame" === ws;
+        (0, yU.h)(as, fs, ".EverythingMenuBackButton", "leave"), (0, yU.h)(as, fs, ".EverythingMenuBody", "menu");
+        const Ns = (0, Ps.jsx)("div", {
+          className: Es()("EverythingMenuCloseButtonClickZone", {
+            EverythingMenuCloseButtonInSlot: null !== rs
           }),
-          onClick: IN,
-          children: (0, dN.jsx)(fN.i, {
+          onClick: Ws,
+          children: (0, Ps.jsx)(Zs.n, {
             className: "EverythingMenuCloseButton"
           })
         });
-        return (0, dN.jsx)(cu.e, {
-          showing: oN,
+        return (0, Ps.jsx)(eE.e, {
+          showing: Bs,
           globallyUniqueKey: "EverythingMenu",
           alwaysMountChildren: !0,
-          keepsMovement: MN,
-          doGameplayStartStopOnShow: "inGame" === nN,
-          children: (0, dN.jsx)(yu.c, {
-            className: uN()("EverythingMenuContainer", {
-              EverythingMenuOverLoadingScreen: KN
+          keepsMovement: hs,
+          doGameplayStartStopOnShow: "inGame" === ws,
+          children: (0, Ps.jsx)(HE.b, {
+            className: Es()("EverythingMenuContainer", {
+              EverythingMenuOverLoadingScreen: Ks
             }),
-            show: kN,
-            children: (0, dN.jsx)(ou.c, {
-              close: IN,
+            show: Ls,
+            children: (0, Ps.jsx)(BE.b, {
+              close: Ws,
               togglePointerLock: !1,
-              closeClassnameList: null !== JN ? FF : void 0,
-              closeOnPressBackground: rF,
-              children: (0, dN.jsxs)("div", {
+              closeClassnameList: null !== rs ? oj : void 0,
+              closeOnPressBackground: Uj,
+              children: (0, Ps.jsxs)("div", {
                 className: "EverythingMenu",
-                ref: xN,
+                ref: as,
                 style: {
-                  "--everythingMenuBodyBackgroundOpacity": lN ? "1" : "0.85"
+                  "--everythingMenuBodyBackgroundOpacity": Ys ? "1" : "0.85"
                 },
-                children: [!(0, sF.n)(eN) && (0, dN.jsxs)("div", {
+                children: [!(0, Ij.f)(Gs) && (0, Ps.jsxs)("div", {
                   className: "EverythingMenuTabList",
-                  children: [(0, dN.jsxs)("div", {
+                  children: [(0, Ps.jsxs)("div", {
                     className: "EverythingMenuTabListButtonContainer EverythingMenuTabListButtonContainerStart",
-                    children: [SN && (0, dN.jsx)(fN.d, {
+                    children: [Vs && (0, Ps.jsx)(Zs.d, {
                       className: "EverythingMenuBackButton",
                       padDestructive: !0,
-                      onClick: SN.onClick,
-                      children: SN.text
-                    }), (0, dN.jsx)(qr.i, {}), oN && LN && (0, dN.jsx)("div", {
-                      ...bN,
+                      onClick: Vs.onClick,
+                      children: Vs.text
+                    }), (0, Ps.jsx)(sZ.i, {}), Bs && xs && (0, Ps.jsx)("div", {
+                      ...zs,
                       className: "EverythingMenuWallet",
-                      title: NN("homePage:getPremiumCurrency"),
+                      title: ss("homePage:getPremiumCurrency"),
                       onClick: () => {
-                        (0, vn.m)({
+                        (0, tw.n)({
                           mode: "self",
                           source: "menuWallet"
                         })
                       },
-                      children: (0, dN.jsx)(Gr.d, {})
+                      children: (0, Ps.jsx)(zo.h, {})
                     })]
-                  }), (0, dN.jsxs)("div", {
+                  }), (0, Ps.jsxs)("div", {
                     className: "EverythingMenuTabListInner",
-                    ref: ZN,
+                    ref: Fs,
                     "data-pad-tabs": "1",
-                    children: [(0, dN.jsxs)("div", {
-                      ...GN(ne.o.SETTINGS),
+                    children: [(0, Ps.jsxs)("div", {
+                      ...Os(wG.u.SETTINGS),
                       "data-pad-tab": !0,
-                      "data-pad-selected": eN === ne.o.SETTINGS ? "true" : void 0,
-                      className: uN()("EverythingMenuTab", {
-                        EverythingMenuTabActive: eN === ne.o.SETTINGS
+                      "data-pad-selected": Gs === wG.u.SETTINGS ? "true" : void 0,
+                      className: Es()("EverythingMenuTab", {
+                        EverythingMenuTabActive: Gs === wG.u.SETTINGS
                       }),
-                      children: [NN("general:settings"), hN("OpenSettings", "pause")]
-                    }), (0, dN.jsxs)("div", {
-                      ...GN(ne.o.CUSTOMISATION),
+                      children: [ss("general:settings"), Ms("OpenSettings", "pause")]
+                    }), (0, Ps.jsxs)("div", {
+                      ...Os(wG.u.CUSTOMISATION),
                       "data-pad-tab": !0,
-                      "data-pad-selected": eN === ne.o.CUSTOMISATION ? "true" : void 0,
-                      className: uN()("EverythingMenuTab", {
-                        EverythingMenuTabActive: eN === ne.o.CUSTOMISATION
+                      "data-pad-selected": Gs === wG.u.CUSTOMISATION ? "true" : void 0,
+                      className: Es()("EverythingMenuTab", {
+                        EverythingMenuTabActive: Gs === wG.u.CUSTOMISATION
                       }),
-                      children: [NN("general:player"), hN("OpenCharacterCustomization")]
-                    }), gN.featureFlags.useSocialFeatures && (0, dN.jsxs)("div", {
-                      ...GN(ne.o.SOCIAL),
+                      children: [ss("general:player"), Ms("OpenCharacterCustomization")]
+                    }), gs.featureFlags.useSocialFeatures && (0, Ps.jsxs)("div", {
+                      ...Os(wG.u.SOCIAL),
                       "data-pad-tab": !0,
-                      "data-pad-selected": eN === ne.o.SOCIAL ? "true" : void 0,
-                      className: uN()("EverythingMenuTab", {
-                        EverythingMenuTabActive: eN === ne.o.SOCIAL
+                      "data-pad-selected": Gs === wG.u.SOCIAL ? "true" : void 0,
+                      className: Es()("EverythingMenuTab", {
+                        EverythingMenuTabActive: Gs === wG.u.SOCIAL
                       }),
-                      ...(0, Pn.getAnalyticsClickAttributes)({
+                      ...(0, aw.getAnalyticsClickAttributes)({
                         id: "social.open_menu",
                         value: "menu_tab"
-                      }, eN === ne.o.SOCIAL),
-                      children: [NN("socialBar:social"), (0, dN.jsx)(Ar.b, {})]
-                    }), rN && (0, dN.jsx)("div", {
-                      ...GN(ne.o.SEASON_PASS),
+                      }, Gs === wG.u.SOCIAL),
+                      children: [ss("socialBar:social"), (0, Ps.jsx)(wZ.b, {})]
+                    }), Us && (0, Ps.jsx)("div", {
+                      ...Os(wG.u.SEASON_PASS),
                       "data-pad-tab": !0,
-                      "data-pad-selected": eN === ne.o.SEASON_PASS ? "true" : void 0,
-                      className: uN()("EverythingMenuTab", {
-                        EverythingMenuTabActive: eN === ne.o.SEASON_PASS
+                      "data-pad-selected": Gs === wG.u.SEASON_PASS ? "true" : void 0,
+                      className: Es()("EverythingMenuTab", {
+                        EverythingMenuTabActive: Gs === wG.u.SEASON_PASS
                       }),
-                      children: (0, hf.G)(NN, rN.seasonId)
-                    }), cN && cL && (0, dN.jsx)(tN.Suspense, {
-                      fallback: cN,
-                      children: (0, dN.jsx)(cL.Shown, {
-                        children: cN
+                      children: (0, Mb.G)(ss, Us.seasonId)
+                    }), es && OU && (0, Ps.jsx)(us.Suspense, {
+                      fallback: es,
+                      children: (0, Ps.jsx)(OU.Shown, {
+                        children: es
                       })
-                    }), (0, Me.t)(jN) && (0, dN.jsxs)("div", {
-                      ...GN(ne.o.COSMETIC_SHOP),
+                    }), (0, HG.s)(ks) && (0, Ps.jsxs)("div", {
+                      ...Os(wG.u.COSMETIC_SHOP),
                       "data-pad-tab": !0,
-                      "data-pad-selected": eN === ne.o.COSMETIC_SHOP ? "true" : void 0,
-                      className: uN()("EverythingMenuTab EverythingMenuTabCosmeticShop", {
-                        EverythingMenuTabActive: eN === ne.o.COSMETIC_SHOP
+                      "data-pad-selected": Gs === wG.u.COSMETIC_SHOP ? "true" : void 0,
+                      className: Es()("EverythingMenuTab EverythingMenuTabCosmeticShop", {
+                        EverythingMenuTabActive: Gs === wG.u.COSMETIC_SHOP
                       }),
-                      children: [(0, dN.jsx)("span", {
+                      children: [(0, Ps.jsx)("span", {
                         className: "EverythingMenuTabCosmeticShopText",
-                        children: NN("store:title")
-                      }), "new" === BN && (0, dN.jsx)(Rf, {}), TN && (0, dN.jsx)("span", {
+                        children: ss("store:title")
+                      }), "new" === qs && (0, Ps.jsx)(lb, {}), Qs && (0, Ps.jsx)("span", {
                         className: "EverythingMenuTabStoreDot"
                       })]
-                    }), "inGame" === nN && (0, dN.jsxs)("div", {
-                      ...GN(ne.o.LOBBY_LEADERBOARD),
+                    }), "inGame" === ws && (0, Ps.jsxs)("div", {
+                      ...Os(wG.u.LOBBY_LEADERBOARD),
                       "data-pad-tab": !0,
-                      "data-pad-selected": eN === ne.o.LOBBY_LEADERBOARD ? "true" : void 0,
-                      className: uN()("EverythingMenuTab", {
-                        EverythingMenuTabActive: eN === ne.o.LOBBY_LEADERBOARD
+                      "data-pad-selected": Gs === wG.u.LOBBY_LEADERBOARD ? "true" : void 0,
+                      className: Es()("EverythingMenuTab", {
+                        EverythingMenuTabActive: Gs === wG.u.LOBBY_LEADERBOARD
                       }),
-                      children: [NN("general:lobby"), hN("OpenLobbyLeaderboard", "leaderboard")]
+                      children: [ss("general:lobby"), Ms("OpenLobbyLeaderboard", "leaderboard")]
                     })]
-                  }), (0, dN.jsx)("div", {
+                  }), (0, Ps.jsx)("div", {
                     className: "EverythingMenuTabListButtonContainer EverythingMenuTabListButtonContainerEnd",
-                    children: PN
+                    children: Ns
                   })]
-                }), (0, sF.n)(eN) && null === JN && PN, (0, sF.n)(eN) && null !== JN && (0, ON.createPortal)(PN, JN), (0, dN.jsxs)("div", {
-                  ref: pN,
+                }), (0, Ij.f)(Gs) && null === rs && Ns, (0, Ij.f)(Gs) && null !== rs && (0, ns.createPortal)(Ns, rs), (0, Ps.jsxs)("div", {
+                  ref: ts,
                   className: "EverythingMenuBody",
                   "data-pad-initial-area": !0,
-                  children: [(0, dN.jsx)(hu, {
-                    show: eN === ne.o.SETTINGS,
-                    setBeforeResumeCallback: YN
-                  }), (0, dN.jsx)(wu, {
-                    show: eN === ne.o.CUSTOMISATION
-                  }), (0, dN.jsx)(pH.Provider, {
-                    value: iN,
-                    children: (0, dN.jsx)(tN.Suspense, {
+                  children: [(0, Ps.jsx)(ME, {
+                    show: Gs === wG.u.SETTINGS,
+                    setBeforeResumeCallback: ms
+                  }), (0, Ps.jsx)(yE, {
+                    show: Gs === wG.u.CUSTOMISATION
+                  }), (0, Ps.jsx)(tK.Provider, {
+                    value: Ds,
+                    children: (0, Ps.jsx)(us.Suspense, {
                       fallback: null,
-                      children: (0, dN.jsx)(JF, {
-                        show: eN === ne.o.SHOP
+                      children: (0, Ps.jsx)(rj, {
+                        show: Gs === wG.u.SHOP
                       })
                     })
-                  }), (0, dN.jsx)(CF, {
-                    show: eN === ne.o.LOBBY_LEADERBOARD
-                  }), LN && (0, dN.jsx)(br, {
-                    show: eN === ne.o.COSMETIC_SHOP
-                  }), !LN && (0, dN.jsx)(Br, {
-                    show: eN === ne.o.COSMETIC_SHOP
-                  }), (0, dN.jsx)(Wr, {
-                    show: eN === ne.o.SOCIAL
-                  }), (0, dN.jsx)(XL, {
-                    show: eN === ne.o.SEASON_PASS
-                  }), cL && eN === ne.w && (0, dN.jsx)(tN.Suspense, {
+                  }), (0, Ps.jsx)(Tj, {
+                    show: Gs === wG.u.LOBBY_LEADERBOARD
+                  }), xs && (0, Ps.jsx)(Fo, {
+                    show: Gs === wG.u.COSMETIC_SHOP
+                  }), !xs && (0, Ps.jsx)(Po, {
+                    show: Gs === wG.u.COSMETIC_SHOP
+                  }), (0, Ps.jsx)(Ao, {
+                    show: Gs === wG.u.SOCIAL
+                  }), (0, Ps.jsx)(MU, {
+                    show: Gs === wG.u.SEASON_PASS
+                  }), OU && Gs === wG.C && (0, Ps.jsx)(us.Suspense, {
                     fallback: null,
-                    children: (0, dN.jsx)(cL.Body, {})
+                    children: (0, Ps.jsx)(OU.Body, {})
                   })]
-                }), (0, dN.jsx)(tN.Suspense, {
+                }), (0, Ps.jsx)(us.Suspense, {
                   fallback: null,
-                  children: (0, dN.jsx)(sL.c, {})
-                }), !(0, gN.isMobileApp)() && (0, GL.h)() && (0, Cu.f)(FN.getPlayerRanks()) && (0, dN.jsx)(yu.c, {
-                  ref: wN,
-                  className: uN()("EverythingMenuBannerDiv", {
-                    EverythingMenuBannerDivShop: MN
+                  children: (0, Ps.jsx)(zU.i, {})
+                }), !(0, gs.isMobileApp)() && (0, FU.h)() && (0, TE.e)(os.getPlayerRanks()) && (0, Ps.jsx)(HE.b, {
+                  ref: ys,
+                  className: Es()("EverythingMenuBannerDiv", {
+                    EverythingMenuBannerDivShop: hs
                   }),
-                  show: yN,
+                  show: Hs,
                   "data-pad-hint-bar-avoid": !0,
                   "data-pad-no-step-in": !0,
-                  children: (0, dN.jsx)(or.d, {
+                  children: (0, Ps.jsx)(eo.e, {
                     info: {
                       adId: 2,
                       adType: "leaderboard",
                       adAlias: "banner_shop"
                     },
                     sizeInfo: {
-                      parentRef: wN
+                      parentRef: ys
                     },
-                    showing: oN && yN,
+                    showing: Bs && Hs,
                     verticalAlign: "center",
-                    horizontalAlign: MN ? "end" : "center",
+                    horizontalAlign: hs ? "end" : "center",
                     noFillShowBloxdAdProbability: 1
                   })
                 })]
@@ -13091,343 +13092,343 @@ export const modules = {
         })
       }))
   },
-  37506: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => BN,
-      g: () => TN
+  37416: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => qs,
+      h: () => Qs
     });
-    eN(37508);
-    var tN = eN(77),
-      ON = eN(1354),
-      VN = eN.n(ON),
-      uN = eN(1441),
-      KN = eN(1797),
-      HN = eN(4321),
-      FN = eN(1709),
-      fN = eN(3964),
-      rN = eN(4660),
-      dN = eN(2992),
-      LN = eN(1521);
+    Gs(37422);
+    var us = Gs(67),
+      ns = Gs(1294),
+      cs = Gs.n(ns),
+      Es = Gs(1389),
+      Ks = Gs(1733),
+      bs = Gs(4216),
+      os = Gs(1656),
+      Zs = Gs(3850),
+      Us = Gs(4513),
+      Ps = Gs(2850),
+      xs = Gs(1481);
 
-    function BN(NN) {
+    function qs(ss) {
       let {
-        endsAt: nN,
-        className: eN,
-        children: tN
-      } = NN;
-      return (0, LN.jsxs)("span", {
-        className: VN()("NewPlayerDealClock", eN),
-        children: [(0, LN.jsx)(FN.d, {
+        endsAt: ws,
+        className: Gs,
+        children: us
+      } = ss;
+      return (0, xs.jsxs)("span", {
+        className: cs()("NewPlayerDealClock", Gs),
+        children: [(0, xs.jsx)(os.e, {
           name: "hourglass"
-        }), (0, LN.jsx)(HN.d, {
-          toTime: nN
-        }), tN]
+        }), (0, xs.jsx)(bs.f, {
+          toTime: ws
+        }), us]
       })
     }
 
-    function jN(NN) {
+    function ks(ss) {
       let {
-        offered: nN,
-        needsLogin: eN,
-        busy: tN,
-        highlight: ON,
-        lit: HN,
-        onBuy: FN
-      } = NN;
+        offered: ws,
+        needsLogin: Gs,
+        busy: us,
+        highlight: ns,
+        lit: bs,
+        onBuy: os
+      } = ss;
       const {
-        t: BN
-      } = (0, uN.D)(), {
-        pack: jN
-      } = nN, TN = (0, rN.f)(nN.package);
-      return (0, LN.jsxs)("div", {
-        className: VN()("NewPlayerDealPack", {
-          NewPlayerDealPackHighlight: ON
+        t: qs
+      } = (0, Es.B)(), {
+        pack: ks
+      } = ws, Qs = (0, Us.d)(ws.package);
+      return (0, xs.jsxs)("div", {
+        className: cs()("NewPlayerDealPack", {
+          NewPlayerDealPackHighlight: ns
         }),
-        children: [(0, LN.jsxs)("div", {
+        children: [(0, xs.jsxs)("div", {
           className: "NewPlayerDealPackArt",
-          children: [HN && (0, LN.jsxs)("span", {
+          children: [bs && (0, xs.jsxs)("span", {
             className: "NewPlayerDealPackLight",
             "aria-hidden": !0,
-            children: [(0, LN.jsx)("span", {
+            children: [(0, xs.jsx)("span", {
               className: "NewPlayerDealPackRays"
-            }), (0, LN.jsx)("i", {
+            }), (0, xs.jsx)("i", {
               className: "NewPlayerDealPackSparkle"
-            }), (0, LN.jsx)("i", {
+            }), (0, xs.jsx)("i", {
               className: "NewPlayerDealPackSparkle"
-            }), (0, LN.jsx)("i", {
+            }), (0, xs.jsx)("i", {
               className: "NewPlayerDealPackSparkle"
             })]
-          }), (0, LN.jsx)("img", {
-            src: dN.e[nN.tier],
+          }), (0, xs.jsx)("img", {
+            src: Ps.c[ws.tier],
             alt: "",
             draggable: !1
-          }), (0, LN.jsx)("span", {
+          }), (0, xs.jsx)("span", {
             className: "NewPlayerDealTag",
-            children: BN("newPlayerDeal:tag")
+            children: qs("newPlayerDeal:tag")
           })]
-        }), (0, LN.jsxs)("div", {
+        }), (0, xs.jsxs)("div", {
           className: "NewPlayerDealPackText",
-          children: [(0, LN.jsx)(fN.e, {
+          children: [(0, xs.jsx)(Zs.d, {
             className: "NewPlayerDealPackAmount",
-            amount: jN.gems
-          }), (0, LN.jsx)("span", {
+            amount: ks.gems
+          }), (0, xs.jsx)("span", {
             className: "NewPlayerDealSplit",
-            children: BN("newPlayerDeal:split", {
-              usual: jN.usualGems.toLocaleString(),
-              bonus: (jN.gems - jN.usualGems).toLocaleString()
+            children: qs("newPlayerDeal:split", {
+              usual: ks.usualGems.toLocaleString(),
+              bonus: (ks.gems - ks.usualGems).toLocaleString()
             })
           })]
-        }), (0, LN.jsx)(KN.m, {
+        }), (0, xs.jsx)(Ks.q, {
           className: "NewPlayerDealBuy",
-          loading: tN,
-          onClick: FN,
-          ariaLabel: BN("newPlayerDeal:buyLabel", {
-            amount: jN.gems.toLocaleString(),
-            price: TN
+          loading: us,
+          onClick: os,
+          ariaLabel: qs("newPlayerDeal:buyLabel", {
+            amount: ks.gems.toLocaleString(),
+            price: Qs
           }),
-          children: BN(eN ? "newPlayerDeal:logInToBuy" : "newPlayerDeal:buy", {
-            price: TN
+          children: qs(Gs ? "newPlayerDeal:logInToBuy" : "newPlayerDeal:buy", {
+            price: Qs
           })
         })]
       })
     }
 
-    function TN(NN) {
+    function Qs(ss) {
       let {
-        view: nN,
-        needsLogin: eN,
-        busy: ON,
-        highlight: KN,
-        lit: HN = !1,
-        limitBelow: FN = !0,
-        onBuy: fN
-      } = NN;
+        view: ws,
+        needsLogin: Gs,
+        busy: ns,
+        highlight: Ks,
+        lit: bs = !1,
+        limitBelow: os = !0,
+        onBuy: Zs
+      } = ss;
       const {
-        t: rN
-      } = (0, uN.D)();
-      return (0, LN.jsxs)("div", {
-        className: VN()("NewPlayerDealPacks", nN.packs.length > 1 ? "NewPlayerDealPacksTwo" : "NewPlayerDealPacksOne"),
-        children: [nN.packs.map(((NN, nN) => (0, LN.jsxs)(tN.Fragment, {
-          children: [nN > 0 && (0, LN.jsx)("div", {
+        t: Us
+      } = (0, Es.B)();
+      return (0, xs.jsxs)("div", {
+        className: cs()("NewPlayerDealPacks", ws.packs.length > 1 ? "NewPlayerDealPacksTwo" : "NewPlayerDealPacksOne"),
+        children: [ws.packs.map(((ss, ws) => (0, xs.jsxs)(us.Fragment, {
+          children: [ws > 0 && (0, xs.jsx)("div", {
             className: "NewPlayerDealDivider",
             "aria-hidden": !0,
-            children: (0, LN.jsx)("i", {})
-          }), (0, LN.jsx)(jN, {
-            offered: NN,
-            needsLogin: eN,
-            busy: ON,
-            highlight: KN === NN.pack.packageId,
-            lit: HN,
+            children: (0, xs.jsx)("i", {})
+          }), (0, xs.jsx)(ks, {
+            offered: ss,
+            needsLogin: Gs,
+            busy: ns,
+            highlight: Ks === ss.pack.packageId,
+            lit: bs,
             onBuy: () => {
-              fN(NN)
+              Zs(ss)
             }
           })]
-        }, NN.pack.packageId))), FN && (0, LN.jsx)("div", {
+        }, ss.pack.packageId))), os && (0, xs.jsx)("div", {
           className: "NewPlayerDealUnder",
-          children: (0, LN.jsx)("span", {
+          children: (0, xs.jsx)("span", {
             className: "NewPlayerDealLimit",
-            children: rN("newPlayerDeal:limit")
+            children: Us("newPlayerDeal:limit")
           })
         })]
       })
     }
   },
-  37514: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => JN,
-      e: () => wN
+  37431: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => rs,
+      e: () => ys
     });
-    eN(37508);
-    var tN = eN(4415),
-      ON = eN(1842),
-      VN = eN(4403),
-      uN = eN(4450),
-      KN = eN(4484),
-      HN = eN(4428),
-      FN = eN(1441),
-      fN = eN(1666),
-      rN = eN(1373),
-      dN = eN(1797),
-      LN = eN(1709),
-      BN = eN(3964),
-      jN = eN(4334),
-      TN = eN(4295),
-      hN = eN(4297),
-      RN = eN(4305),
-      XN = eN(1521);
-    const YN = new KN.e(HN.getBillingClient, HN.addPurchaseRecordListener);
+    Gs(37422);
+    var us = Gs(4306),
+      ns = Gs(1781),
+      cs = Gs(4295),
+      Es = Gs(4335),
+      Ks = Gs(4364),
+      bs = Gs(4318),
+      os = Gs(1389),
+      Zs = Gs(1618),
+      Us = Gs(1311),
+      Ps = Gs(1733),
+      xs = Gs(1656),
+      qs = Gs(3850),
+      ks = Gs(4230),
+      Qs = Gs(4191),
+      Ms = Gs(4198),
+      ls = Gs(4204),
+      Cs = Gs(1481);
+    const ms = new Ks.c(bs.getBillingClient, bs.addPurchaseRecordListener);
 
-    function gN(NN, nN) {
-      null !== NN && (0, TN.n)(NN) || ((0, ON.reportAnalyticsClick)({
+    function gs(ss, ws) {
+      null !== ss && (0, Qs.q)(ss) || ((0, ns.reportAnalyticsClick)({
         id: "store.purchase_done",
-        value: `self:${nN.pack.packageId}`
-      }), null !== NN && (0, TN.s)(NN), JN(nN.pack.gems))
+        value: `self:${ws.pack.packageId}`
+      }), null !== ss && (0, Qs.y)(ss), rs(ws.pack.gems))
     }
 
-    function JN(NN) {
-      fN.NotificationProvider.showCustomPopup({
-        body: nN => (0, XN.jsx)(iN, {
-          gems: NN,
-          close: nN
+    function rs(ss) {
+      Zs.NotificationProvider.showCustomPopup({
+        body: ws => (0, Cs.jsx)(Ds, {
+          gems: ss,
+          close: ws
         }),
         middleScreenPopupClassName: "NewPlayerDealAddedPopup",
         disableExitButton: !0
       })
     }
 
-    function iN(NN) {
+    function Ds(ss) {
       let {
-        gems: nN,
-        close: eN
-      } = NN;
+        gems: ws,
+        close: Gs
+      } = ss;
       const {
-        t: tN
-      } = (0, FN.D)();
-      return (0, XN.jsxs)("div", {
+        t: us
+      } = (0, os.B)();
+      return (0, Cs.jsxs)("div", {
         className: "NewPlayerDealAdded",
-        children: [(0, XN.jsxs)("div", {
+        children: [(0, Cs.jsxs)("div", {
           className: "NewPlayerDealAddedHead",
-          children: [(0, XN.jsx)(LN.d, {
+          children: [(0, Cs.jsx)(xs.e, {
             name: "circle-check"
-          }), (0, XN.jsx)(BN.e, {
-            amount: nN
-          }), (0, XN.jsx)("span", {
-            children: tN("newPlayerDeal:added")
+          }), (0, Cs.jsx)(qs.d, {
+            amount: ws
+          }), (0, Cs.jsx)("span", {
+            children: us("newPlayerDeal:added")
           })]
-        }), (0, XN.jsx)(dN.m, {
+        }), (0, Cs.jsx)(Ps.q, {
           className: "NewPlayerDealAddedOk",
-          onClick: eN,
-          children: tN("general:ok")
+          onClick: Gs,
+          children: us("general:ok")
         })]
       })
     }
 
-    function wN(NN) {
-      let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => {};
+    function ys(ss) {
+      let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => {};
       const {
-        userContext: eN
-      } = (0, rN.b)(), ON = (NN, eN) => {
-        nN(), (0, VN.c)(NN, eN, {
+        userContext: Gs
+      } = (0, Us.d)(), ns = (ss, Gs) => {
+        ws(), (0, cs.c)(ss, Gs, {
           newPlayerDeal: !0
         })
       }, {
-        purchaseUnderWay: KN,
-        notice: FN,
-        buy: fN
-      } = (0, uN.c)(ON), dN = (0, HN.usePageBillingEligible)(eN), LN = (0, hN.l)(), BN = null === LN ? !dN : LN.guest && !eN.isLoggedIn();
+        purchaseUnderWay: Ks,
+        notice: os,
+        buy: Zs
+      } = (0, Es.d)(ns), Ps = (0, bs.usePageBillingEligible)(Gs), xs = (0, Ms.j)(), qs = null === xs ? !Ps : xs.guest && !Gs.isLoggedIn();
       return {
-        purchaseUnderWay: KN,
-        notice: FN,
-        needsLogin: BN,
-        buyPack: function(nN, VN) {
-          (0, TN.D)("new_player_deal.buy", (0, RN.d)(nN.arm, NN, VN.pack.packageId)), null === LN ? fN(function(NN) {
+        purchaseUnderWay: Ks,
+        notice: os,
+        needsLogin: qs,
+        buyPack: function(ws, cs) {
+          (0, Qs.F)("new_player_deal.buy", (0, ls.c)(ws.arm, ss, cs.pack.packageId)), null === xs ? Zs(function(ss) {
             return {
-              sku: NN.pack.packageId,
-              tier: NN.tier,
-              amount: NN.pack.gems,
+              sku: ss.pack.packageId,
+              tier: ss.tier,
+              amount: ss.pack.gems,
               bonusPercent: 0,
-              package: NN.package
+              package: ss.package
             }
-          }(VN), null, "newPlayerDeal", {
+          }(cs), null, "newPlayerDeal", {
             followPending: !1
-          }).then((NN => {
-            ! function(NN, nN, eN) {
-              const ON = (0, TN.d)(nN);
-              switch (NN.kind) {
+          }).then((ss => {
+            ! function(ss, ws, Gs) {
+              const ns = (0, Qs.c)(ws);
+              switch (ss.kind) {
                 case "completed":
-                  gN(ON, eN);
+                  gs(ns, Gs);
                   break;
                 case "pending":
                 case "blocked":
-                  YN.followForPage(NN.intentId, (() => {
-                    jN.premiumCurrencyWalletStore.refresh(), gN(ON, eN)
+                  ms.followForPage(ss.intentId, (() => {
+                    ks.premiumCurrencyWalletStore.refresh(), gs(ns, Gs)
                   }));
                   break;
                 case "unknownPackage":
-                  (0, TN.M)(nN, null);
+                  (0, Qs.O)(ws, null);
                   break;
                 case "failed":
-                  NN.errorKey === tN.e.newPlayerDealUnavailable && (0, TN.M)(nN, null)
+                  ss.errorKey === us.c.newPlayerDealUnavailable && (0, Qs.O)(ws, null)
               }
-            }(NN, eN, VN)
-          })) : BN ? ON(VN.pack.packageId, null) : gN((0, TN.d)(eN), VN)
+            }(ss, Gs, cs)
+          })) : qs ? ns(cs.pack.packageId, null) : gs((0, Qs.c)(Gs), cs)
         }
       }
     }
   },
-  37423: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => rN
+  37331: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => Us
     });
-    var tN = eN(1354),
-      ON = eN.n(tN),
-      VN = eN(1842),
-      uN = eN(1837),
-      KN = eN(2594),
-      HN = eN(2386),
-      FN = eN(1521);
+    var us = Gs(1294),
+      ns = Gs.n(us),
+      cs = Gs(1781),
+      Es = Gs(1773),
+      Ks = Gs(2467),
+      bs = Gs(2277),
+      os = Gs(1481);
 
-    function fN(NN) {
-      return Array.isArray(NN) ? NN.map((NN => "object" === typeof NN && "style" in NN && NN.style ? {
-        ...NN,
+    function Zs(ss) {
+      return Array.isArray(ss) ? ss.map((ss => "object" === typeof ss && "style" in ss && ss.style ? {
+        ...ss,
         style: {
-          ...NN.style,
+          ...ss.style,
           colour: void 0,
           color: void 0
         }
-      } : NN)) : NN
+      } : ss)) : ss
     }
 
-    function rN(NN) {
-      var nN, eN;
+    function Us(ss) {
+      var ws, Gs;
       let {
-        title: tN,
-        buttonText: rN,
-        onClick: dN,
-        analyticsClick: LN,
-        touchPressOn: BN,
-        compact: jN = !1
-      } = NN;
-      return (0, FN.jsxs)("div", {
-        className: ON()("ShopHyperOffer", {
-          Compact: jN
+        title: us,
+        buttonText: Us,
+        onClick: Ps,
+        analyticsClick: xs,
+        touchPressOn: qs,
+        compact: ks = !1
+      } = ss;
+      return (0, os.jsxs)("div", {
+        className: ns()("ShopHyperOffer", {
+          Compact: ks
         }),
         "data-pad-focusable": !0,
-        ...(0, VN.getAnalyticsClickAttributes)(LN),
-        ...BN ? (0, uN.e)(dN, BN) : {
-          onClick: dN
+        ...(0, cs.getAnalyticsClickAttributes)(xs),
+        ...qs ? (0, Es.f)(Ps, qs) : {
+          onClick: Ps
         },
-        children: [(0, FN.jsx)(KN.e, {
+        children: [(0, os.jsx)(Ks.d, {
           className: "ShopHyperOfferLogo"
-        }), (0, FN.jsx)("div", {
+        }), (0, os.jsx)("div", {
           className: "ShopHyperOfferTitle",
-          children: (0, FN.jsx)(HN.b, {
-            text: null !== (nN = fN(tN)) && void 0 !== nN ? nN : ""
+          children: (0, os.jsx)(bs.b, {
+            text: null !== (ws = Zs(us)) && void 0 !== ws ? ws : ""
           })
-        }), !jN && void 0 !== rN && (0, FN.jsx)("div", {
+        }), !ks && void 0 !== Us && (0, os.jsx)("div", {
           className: "ShopHyperOfferButton",
-          children: (0, FN.jsx)(HN.b, {
-            text: null !== (eN = fN(rN)) && void 0 !== eN ? eN : ""
+          children: (0, os.jsx)(bs.b, {
+            text: null !== (Gs = Zs(Us)) && void 0 !== Gs ? Gs : ""
           })
         })]
       })
     }
   },
-  37283: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => TN
+  37162: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => Qs
     });
-    var tN = eN(1354),
-      ON = eN.n(tN),
-      VN = eN(6595),
-      uN = eN(1441),
-      KN = eN(1709),
-      HN = eN(1797),
-      FN = eN(1862),
-      fN = eN(1666),
-      rN = eN(4153),
-      dN = eN(1521);
-    const LN = {
+    var us = Gs(1294),
+      ns = Gs.n(us),
+      cs = Gs(6452),
+      Es = Gs(1389),
+      Ks = Gs(1656),
+      bs = Gs(1733),
+      os = Gs(1798),
+      Zs = Gs(1618),
+      Us = Gs(4056),
+      Ps = Gs(1481);
+    const xs = {
       youtube: {
         icon: "youtube",
         color: "#FF0033",
@@ -13455,479 +13456,479 @@ export const modules = {
       }
     };
 
-    function BN(NN) {
+    function qs(ss) {
       let {
-        platform: nN
-      } = NN;
-      const eN = "youtube" === nN;
-      return (0, dN.jsxs)("span", {
-        className: ON()("PlayerProfileSocialLinkIcon", {
-          PlayerProfileSocialLinkIconYoutube: eN
+        platform: ws
+      } = ss;
+      const Gs = "youtube" === ws;
+      return (0, Ps.jsxs)("span", {
+        className: ns()("PlayerProfileSocialLinkIcon", {
+          PlayerProfileSocialLinkIconYoutube: Gs
         }),
-        children: [eN && (0, dN.jsx)(rN.b, {
+        children: [Gs && (0, Ps.jsx)(Us.e, {
           variant: "white"
-        }), !eN && (0, dN.jsx)(KN.d, {
-          name: LN[nN].icon,
+        }), !Gs && (0, Ps.jsx)(Ks.e, {
+          name: xs[ws].icon,
           kit: "brands"
         })]
       })
     }
 
-    function jN(NN) {
+    function ks(ss) {
       let {
-        platform: nN,
-        link: eN,
-        editable: tN,
-        userContext: ON,
-        onLinksUpdated: rN
-      } = NN;
+        platform: ws,
+        link: Gs,
+        editable: us,
+        userContext: ns,
+        onLinksUpdated: Us
+      } = ss;
       const {
-        t: jN
-      } = (0, uN.D)(), TN = LN[nN];
-      if (!eN && !tN) return null;
+        t: ks
+      } = (0, Es.B)(), Qs = xs[ws];
+      if (!Gs && !us) return null;
 
-      function hN() {
-        var NN;
-        if (!ON || !rN) return;
-        fN.NotificationProvider.showInputPopup({
+      function Ms() {
+        var ss;
+        if (!ns || !Us) return;
+        Zs.NotificationProvider.showInputPopup({
           title: "homePage:profileSocialLinkEditTitle",
           textOpts: {
             title: {
-              platform: TN.name
+              platform: Qs.name
             }
           },
-          prefixText: VN.u[nN],
+          prefixText: cs.u[ws],
           placeholderText: "playBloxd",
-          initialValue: null !== (NN = null === eN || void 0 === eN ? void 0 : eN.handle) && void 0 !== NN ? NN : "",
+          initialValue: null !== (ss = null === Gs || void 0 === Gs ? void 0 : Gs.handle) && void 0 !== ss ? ss : "",
           maxLength: 30,
           submitText: "general:save",
-          secondaryButtonText: eN ? "general:remove" : void 0
-        }).getResult().then((async NN => {
-          if ("notificationTornDown" !== NN && null !== NN) try {
-            "submit" === NN.type ? await FN.d.setSocialLink(ON, nN, NN.value) : await FN.d.clearSocialLink(ON, nN), rN()
-          } catch (eN) {
-            console.error("Failed to update social link", eN), fN.NotificationProvider.showAlertPopup({
-              title: eN.errorMessageForUser,
+          secondaryButtonText: Gs ? "general:remove" : void 0
+        }).getResult().then((async ss => {
+          if ("notificationTornDown" !== ss && null !== ss) try {
+            "submit" === ss.type ? await os.e.setSocialLink(ns, ws, ss.value) : await os.e.clearSocialLink(ns, ws), Us()
+          } catch (Gs) {
+            console.error("Failed to update social link", Gs), Zs.NotificationProvider.showAlertPopup({
+              title: Gs.errorMessageForUser,
               confirmText: "general:ok"
             })
           }
         }))
       }
-      if (eN) {
-        const NN = `@${eN.handle}`;
-        return (0, dN.jsxs)("a", {
+      if (Gs) {
+        const ss = `@${Gs.handle}`;
+        return (0, Ps.jsxs)("a", {
           className: "PlayerProfileSocialLink",
           style: {
-            background: TN.color
+            background: Qs.color
           },
-          href: eN.profileUrl,
+          href: Gs.profileUrl,
           target: "_blank",
           rel: "noopener noreferrer",
-          children: [(0, dN.jsxs)("div", {
+          children: [(0, Ps.jsxs)("div", {
             className: "PlayerProfileSocialLinkMain",
-            children: [(0, dN.jsx)(BN, {
-              platform: nN
-            }), (0, dN.jsx)("span", {
+            children: [(0, Ps.jsx)(qs, {
+              platform: ws
+            }), (0, Ps.jsx)("span", {
               className: "PlayerProfileSocialLinkText",
-              children: (0, dN.jsx)("span", {
+              children: (0, Ps.jsx)("span", {
                 className: "PlayerProfileSocialLinkName SmallTextBold",
-                children: NN
+                children: ss
               })
             })]
-          }), tN && (0, dN.jsx)("button", {
+          }), us && (0, Ps.jsx)("button", {
             type: "button",
             className: "PlayerProfileSocialLinkEditButton",
-            ...(0, HN.kb)({
+            ...(0, bs.lb)({
               stopPropagation: !0
             }),
-            onClick: NN => {
-              NN.stopPropagation(), NN.preventDefault(), hN()
+            onClick: ss => {
+              ss.stopPropagation(), ss.preventDefault(), Ms()
             },
-            children: (0, dN.jsx)(KN.d, {
+            children: (0, Ps.jsx)(Ks.e, {
               name: "pen-to-square"
             })
-          }), !tN && (0, dN.jsx)("span", {
+          }), !us && (0, Ps.jsx)("span", {
             className: "PlayerProfileSocialLinkArrow",
-            children: (0, dN.jsx)(KN.d, {
+            children: (0, Ps.jsx)(Ks.e, {
               name: "arrow-up-right-from-square"
             })
           })]
         })
       }
-      return (0, dN.jsxs)("button", {
+      return (0, Ps.jsxs)("button", {
         type: "button",
         className: "PlayerProfileSocialLink PlayerProfileSocialLinkUnlinked",
         style: {
-          background: TN.color
+          background: Qs.color
         },
-        ...(0, HN.kb)(),
+        ...(0, bs.lb)(),
         onClick: () => {
-          hN()
+          Ms()
         },
-        children: [(0, dN.jsx)(BN, {
-          platform: nN
-        }), (0, dN.jsxs)("span", {
+        children: [(0, Ps.jsx)(qs, {
+          platform: ws
+        }), (0, Ps.jsxs)("span", {
           className: "PlayerProfileSocialLinkText",
-          children: [(0, dN.jsx)("span", {
+          children: [(0, Ps.jsx)("span", {
             className: "PlayerProfileSocialLinkName SmallTextBold",
-            children: TN.name
-          }), (0, dN.jsx)("span", {
+            children: Qs.name
+          }), (0, Ps.jsx)("span", {
             className: "PlayerProfileSocialLinkCount SmallTextLight",
-            children: jN("homePage:profileSocialLinkAdd")
+            children: ks("homePage:profileSocialLinkAdd")
           })]
-        }), (0, dN.jsx)("span", {
+        }), (0, Ps.jsx)("span", {
           className: "PlayerProfileSocialLinkEditButton",
-          children: (0, dN.jsx)(KN.d, {
+          children: (0, Ps.jsx)(Ks.e, {
             name: "pen-to-square"
           })
         })]
       })
     }
 
-    function TN(NN) {
+    function Qs(ss) {
       let {
-        socialLinks: nN,
-        editable: eN = !1,
-        userContext: tN,
-        onLinksUpdated: ON
-      } = NN;
-      if (!eN && 0 === nN.length) return null;
-      const uN = new Map(nN.map((NN => [NN.platform, NN]))),
-        KN = eN ? VN.s : nN.map((NN => NN.platform));
-      return (0, dN.jsx)("div", {
+        socialLinks: ws,
+        editable: Gs = !1,
+        userContext: us,
+        onLinksUpdated: ns
+      } = ss;
+      if (!Gs && 0 === ws.length) return null;
+      const Es = new Map(ws.map((ss => [ss.platform, ss]))),
+        Ks = Gs ? cs.r : ws.map((ss => ss.platform));
+      return (0, Ps.jsx)("div", {
         className: "PlayerProfileSocialLinks",
-        children: (0, dN.jsx)("div", {
+        children: (0, Ps.jsx)("div", {
           className: "PlayerProfileSocialLinksList",
-          children: KN.map((NN => (0, dN.jsx)(jN, {
-            platform: NN,
-            link: uN.get(NN),
-            editable: eN,
-            userContext: tN,
-            onLinksUpdated: ON
-          }, NN)))
+          children: Ks.map((ss => (0, Ps.jsx)(ks, {
+            platform: ss,
+            link: Es.get(ss),
+            editable: Gs,
+            userContext: us,
+            onLinksUpdated: ns
+          }, ss)))
         })
       })
     }
   },
-  37459: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => uN
+  37373: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => Es
     });
-    var tN = eN(1354),
-      ON = eN.n(tN),
-      VN = eN(1521);
+    var us = Gs(1294),
+      ns = Gs.n(us),
+      cs = Gs(1481);
 
-    function uN(NN) {
+    function Es(ss) {
       let {
-        owned: nN,
-        total: eN
-      } = NN;
-      return eN <= 1 ? null : (0, VN.jsx)("span", {
+        owned: ws,
+        total: Gs
+      } = ss;
+      return Gs <= 1 ? null : (0, cs.jsx)("span", {
         className: "TierPips",
         children: Array.from({
-          length: eN
-        }, ((NN, eN) => (0, VN.jsx)("span", {
-          className: ON()("TierPip", {
-            Filled: eN < nN
+          length: Gs
+        }, ((ss, Gs) => (0, cs.jsx)("span", {
+          className: ns()("TierPip", {
+            Filled: Gs < ws
           })
-        }, eN)))
+        }, Gs)))
       })
     }
   },
-  37502: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => VN
+  37412: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => cs
     });
-    var tN = eN(77),
-      ON = eN(5911);
+    var us = Gs(67),
+      ns = Gs(5767);
 
-    function VN() {
-      const [NN, nN] = (0, tN.useState)(!1);
-      return (0, tN.useLayoutEffect)((() => {
-        let NN = !0;
-        return (0, ON.d)().then((() => {
-          NN && nN(!0)
+    function cs() {
+      const [ss, ws] = (0, us.useState)(!1);
+      return (0, us.useLayoutEffect)((() => {
+        let ss = !0;
+        return (0, ns.c)().then((() => {
+          ss && ws(!0)
         })), () => {
-          NN = !1
+          ss = !1
         }
-      }), []), NN
+      }), []), ss
     }
   },
-  37524: (NN, nN, eN) => {
-    eN.d(nN, {
-      b: () => uN
+  37444: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => Es
     });
-    var tN = eN(2428),
-      ON = eN(1862);
-    const VN = new class {
+    var us = Gs(2309),
+      ns = Gs(1798);
+    const cs = new class {
       constructor() {
         this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1
       }
-      save(NN, nN) {
-        NN !== this.userContext && this.sendHeld(), this.userContext = NN;
-        for (const [tN, ON] of nN) this.pending.set(tN, ON);
+      save(ss, ws) {
+        ss !== this.userContext && this.sendHeld(), this.userContext = ss;
+        for (const [us, ns] of ws) this.pending.set(us, ns);
         if (null !== this.timer) return;
-        const eN = this.lastSentAt + 1100 - Date.now();
-        eN <= 0 ? this.send(NN) : (this.timer = setTimeout((() => {
+        const Gs = this.lastSentAt + 1100 - Date.now();
+        Gs <= 0 ? this.send(ss) : (this.timer = setTimeout((() => {
           this.sendHeld()
-        }), eN), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
+        }), Gs), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
           "hidden" === document.visibilityState && this.sendHeld()
         }))))
       }
       sendHeld() {
         null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
       }
-      send(NN) {
-        const nN = Array.from(this.pending, (NN => {
-          let [nN, eN] = NN;
+      send(ss) {
+        const ws = Array.from(this.pending, (ss => {
+          let [ws, Gs] = ss;
           return {
-            eO: nN,
-            tO: eN
+            au: ws,
+            fu: Gs
           }
         }));
-        this.pending.clear(), this.lastSentAt = Date.now(), ON.d.updateCosmetics(NN, nN).catch((NN => {
-          console.error("Failed to update cosmetics", NN)
+        this.pending.clear(), this.lastSentAt = Date.now(), ns.e.updateCosmetics(ss, ws).catch((ss => {
+          console.error("Failed to update cosmetics", ss)
         }))
       }
     };
 
-    function uN(NN, nN) {
-      for (const [eN, tN] of nN) NN.setPlayerCosmetics(eN, tN);
-      if (null === tN.gameBridge.latest("connectedGame").websocketUrl) VN.save(NN, nN);
+    function Es(ss, ws) {
+      for (const [Gs, us] of ws) ss.setPlayerCosmetics(Gs, us);
+      if (null === us.gameBridge.latest("connectedGame").websocketUrl) cs.save(ss, ws);
       else
-        for (const [eN, ON] of nN) tN.gameBridge.send("updateMyCosmetic", {
-          eO: eN,
-          tO: ON
+        for (const [Gs, ns] of ws) us.gameBridge.send("updateMyCosmetic", {
+          au: Gs,
+          fu: ns
         })
     }
   },
-  37359: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => jN,
-      g: () => BN
+  37255: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => ks,
+      h: () => qs
     });
-    eN(37365);
-    var tN = eN(1354),
-      ON = eN.n(tN),
-      VN = eN(77),
-      uN = eN(37350);
+    Gs(37259);
+    var us = Gs(1294),
+      ns = Gs.n(us),
+      cs = Gs(67),
+      Es = Gs(37246);
 
-    function KN(NN, nN) {
-      return Math.max(1, Math.round(NN * nN))
+    function Ks(ss, ws) {
+      return Math.max(1, Math.round(ss * ws))
     }
 
-    function HN(NN, nN) {
-      const eN = nN * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
-        tN = function(NN, nN) {
-          if (NN.lines) return KN(NN.lineThickness, nN) % 2;
-          if (NN.dot) return KN(NN.dotSize, nN) % 2;
-          return FN(NN, nN) % 2
-        }(NN, nN),
-        ON = fN(NN.lineThickness * eN, tN),
-        VN = KN(NN.lineLength, eN),
-        uN = Math.round(NN.gap * eN),
-        HN = NN.outline > 0 ? KN(NN.outline, eN) : 0,
-        dN = [];
-      if (NN.lines && (dN.push({
-          x: ON + uN,
+    function bs(ss, ws) {
+      const Gs = ws * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
+        us = function(ss, ws) {
+          if (ss.lines) return Ks(ss.lineThickness, ws) % 2;
+          if (ss.dot) return Ks(ss.dotSize, ws) % 2;
+          return os(ss, ws) % 2
+        }(ss, ws),
+        ns = Zs(ss.lineThickness * Gs, us),
+        cs = Ks(ss.lineLength, Gs),
+        Es = Math.round(ss.gap * Gs),
+        bs = ss.outline > 0 ? Ks(ss.outline, Gs) : 0,
+        Ps = [];
+      if (ss.lines && (Ps.push({
+          x: ns + Es,
           y: 0,
-          w: VN,
-          h: ON,
+          w: cs,
+          h: ns,
           arm: "right"
-        }), dN.push({
-          x: -uN - VN,
+        }), Ps.push({
+          x: -Es - cs,
           y: 0,
-          w: VN,
-          h: ON,
+          w: cs,
+          h: ns,
           arm: "left"
-        }), dN.push({
+        }), Ps.push({
           x: 0,
-          y: ON + uN,
-          w: ON,
-          h: VN,
+          y: ns + Es,
+          w: ns,
+          h: cs,
           arm: "down"
-        }), NN.tStyle || dN.push({
+        }), ss.tStyle || Ps.push({
           x: 0,
-          y: -uN - VN,
-          w: ON,
-          h: VN,
+          y: -Es - cs,
+          w: ns,
+          h: cs,
           arm: "up"
-        }), 0 === uN && dN.push({
+        }), 0 === Es && Ps.push({
           x: 0,
           y: 0,
-          w: ON,
-          h: ON
-        })), NN.dot) {
-        const nN = fN(NN.dotSize * eN, tN),
-          VN = NN.lines && 0 === uN && NN.dotSize > NN.lineThickness ? Math.max(nN, ON + 2) : nN,
-          KN = (ON - VN) / 2;
-        dN.push({
-          x: KN,
-          y: KN,
-          w: VN,
-          h: VN
+          w: ns,
+          h: ns
+        })), ss.dot) {
+        const ws = Zs(ss.dotSize * Gs, us),
+          cs = ss.lines && 0 === Es && ss.dotSize > ss.lineThickness ? Math.max(ws, ns + 2) : ws,
+          Ks = (ns - cs) / 2;
+        Ps.push({
+          x: Ks,
+          y: Ks,
+          w: cs,
+          h: cs
         })
       }
-      const LN = dN.map((NN => ({
-        ...NN,
-        x: NN.x - HN,
-        y: NN.y - HN,
-        w: NN.w + 2 * HN,
-        h: NN.h + 2 * HN
+      const xs = Ps.map((ss => ({
+        ...ss,
+        x: ss.x - bs,
+        y: ss.y - bs,
+        w: ss.w + 2 * bs,
+        h: ss.h + 2 * bs
       })));
-      let BN = null,
-        jN = null;
-      if (NN.circle) {
-        const nN = KN(NN.circleThickness, eN),
-          VN = function(NN, nN) {
-            return NN + (NN % 2 === nN ? 0 : 1)
-          }(FN(NN, eN), tN),
-          uN = (ON - VN) / 2;
-        BN = rN(uN, VN, nN), HN > 0 && (jN = rN(uN - HN, VN + 2 * HN, nN + 2 * HN))
+      let qs = null,
+        ks = null;
+      if (ss.circle) {
+        const ws = Ks(ss.circleThickness, Gs),
+          cs = function(ss, ws) {
+            return ss + (ss % 2 === ws ? 0 : 1)
+          }(os(ss, Gs), us),
+          Es = (ns - cs) / 2;
+        qs = Us(Es, cs, ws), bs > 0 && (ks = Us(Es - bs, cs + 2 * bs, ws + 2 * bs))
       }
       return {
-        cell: ON,
-        fills: dN,
-        outlines: HN > 0 ? LN : [],
-        ring: BN,
-        ringOutline: jN
+        cell: ns,
+        fills: Ps,
+        outlines: bs > 0 ? xs : [],
+        ring: qs,
+        ringOutline: ks
       }
     }
 
-    function FN(NN, nN) {
-      return Math.round(NN.circleRadius * nN * 2 + KN(NN.circleThickness, nN))
+    function os(ss, ws) {
+      return Math.round(ss.circleRadius * ws * 2 + Ks(ss.circleThickness, ws))
     }
 
-    function fN(NN, nN) {
-      return Math.max(2 - nN, 2 * Math.round((NN - nN) / 2) + nN)
+    function Zs(ss, ws) {
+      return Math.max(2 - ws, 2 * Math.round((ss - ws) / 2) + ws)
     }
 
-    function rN(NN, nN, eN) {
-      const tN = 2 * eN >= nN - 1;
+    function Us(ss, ws, Gs) {
+      const us = 2 * Gs >= ws - 1;
       return {
-        x: NN,
-        y: NN,
-        size: nN,
-        border: Math.min(eN, Math.floor(nN / 2)),
-        filled: tN
+        x: ss,
+        y: ss,
+        size: ws,
+        border: Math.min(Gs, Math.floor(ws / 2)),
+        filled: us
       }
     }
-    var dN = eN(1521);
-    const LN = 1.4;
+    var Ps = Gs(1481);
+    const xs = 1.4;
 
-    function BN(NN, nN) {
-      return NN && nN ? `scale(${LN})` : "scale(1)"
+    function qs(ss, ws) {
+      return ss && ws ? `scale(${xs})` : "scale(1)"
     }
 
-    function jN(NN) {
-      return "classic" === NN.settings.style ? (0, dN.jsx)(RN, {
-        ...NN
-      }) : (0, dN.jsx)(ZN, {
-        ...NN
+    function ks(ss) {
+      return "classic" === ss.settings.style ? (0, Ps.jsx)(ls, {
+        ...ss
+      }) : (0, Ps.jsx)(Fs, {
+        ...ss
       })
     }
-    const TN = .125;
+    const Qs = .125;
 
-    function hN(NN, nN) {
-      const eN = {};
-      if (NN.color !== uN.e.color && (eN.color = (0, uN.h)(NN.color)), NN.opacity !== uN.e.opacity && (eN.opacity = NN.opacity / 100), NN.outline !== uN.e.outline || NN.outlineColor !== uN.e.outlineColor) {
-        const nN = NN.outline,
-          tN = (0, uN.h)(NN.outlineColor);
-        eN.textShadow = nN > 0 ? `-${nN}px 0 ${tN}, 0 ${nN}px ${tN}, ${nN}px 0 ${tN}, 0 -${nN}px ${tN}` : "none"
+    function Ms(ss, ws) {
+      const Gs = {};
+      if (ss.color !== Es.g.color && (Gs.color = (0, Es.m)(ss.color)), ss.opacity !== Es.g.opacity && (Gs.opacity = ss.opacity / 100), ss.outline !== Es.g.outline || ss.outlineColor !== Es.g.outlineColor) {
+        const ws = ss.outline,
+          us = (0, Es.m)(ss.outlineColor);
+        Gs.textShadow = ws > 0 ? `-${ws}px 0 ${us}, 0 ${ws}px ${us}, ${ws}px 0 ${us}, 0 -${ws}px ${us}` : "none"
       }
-      if (NN.size !== uN.e.size) {
-        const tN = NN.size / 100;
-        eN.fontSize = nN ? `calc(max(1.3rem, 18px) * ${tN})` : `calc(1.3rem * ${tN})`, eN.marginTop = `-${TN}em`, eN.transformOrigin = `50% calc(50% + ${TN}em)`
+      if (ss.size !== Es.g.size) {
+        const us = ss.size / 100;
+        Gs.fontSize = ws ? `calc(max(1.3rem, 18px) * ${us})` : `calc(1.3rem * ${us})`, Gs.marginTop = `-${Qs}em`, Gs.transformOrigin = `50% calc(50% + ${Qs}em)`
       }
-      return eN
+      return Gs
     }
 
-    function RN(NN) {
+    function ls(ss) {
       let {
-        settings: nN,
-        touch: eN,
-        inPreview: tN,
-        inEditor: VN,
-        pressed: uN = !1,
-        pressRef: KN
-      } = NN;
-      return (0, dN.jsx)("div", {
-        className: ON()("Crosshair", {
-          Touch: eN,
-          CrosshairInPreview: tN,
-          CrosshairInEditor: VN || tN
+        settings: ws,
+        touch: Gs,
+        inPreview: us,
+        inEditor: cs,
+        pressed: Es = !1,
+        pressRef: Ks
+      } = ss;
+      return (0, Ps.jsx)("div", {
+        className: ns()("Crosshair", {
+          Touch: Gs,
+          CrosshairInPreview: us,
+          CrosshairInEditor: cs || us
         }),
-        ref: KN,
+        ref: Ks,
         style: {
-          transform: BN(uN, nN.growOnClick),
-          ...hN(nN, eN)
+          transform: qs(Es, ws.growOnClick),
+          ...Ms(ws, Gs)
         },
         children: "+"
       })
     }
 
-    function XN(NN, nN) {
-      return NN / nN + "px"
+    function Cs(ss, ws) {
+      return ss / ws + "px"
     }
 
-    function YN(NN, nN, eN, tN) {
+    function ms(ss, ws, Gs, us) {
       return {
-        ...iN(NN, nN, eN),
-        width: XN(NN.w, eN),
-        height: XN(NN.h, eN),
-        background: tN
+        ...Ds(ss, ws, Gs),
+        width: Cs(ss.w, Gs),
+        height: Cs(ss.h, Gs),
+        background: us
       }
     }
 
-    function gN(NN, nN, eN) {
+    function gs(ss, ws, Gs) {
       return {
-        left: XN(NN.x, nN),
-        top: XN(NN.y, nN),
-        width: XN(NN.size, nN),
-        height: XN(NN.size, nN),
-        borderWidth: XN(NN.border, nN),
-        borderColor: eN,
-        background: NN.filled ? eN : void 0
+        left: Cs(ss.x, ws),
+        top: Cs(ss.y, ws),
+        width: Cs(ss.size, ws),
+        height: Cs(ss.size, ws),
+        borderWidth: Cs(ss.border, ws),
+        borderColor: Gs,
+        background: ss.filled ? Gs : void 0
       }
     }
-    const JN = {
+    const rs = {
       left: [-1, 0],
       right: [1, 0],
       up: [0, -1],
       down: [0, 1]
     };
 
-    function iN(NN, nN, eN) {
-      const [tN, ON] = NN.arm ? JN[NN.arm] : [0, 0], VN = Math.round(nN * eN);
+    function Ds(ss, ws, Gs) {
+      const [us, ns] = ss.arm ? rs[ss.arm] : [0, 0], cs = Math.round(ws * Gs);
       return {
-        left: XN(NN.x + tN * VN, eN),
-        top: XN(NN.y + ON * VN, eN)
+        left: Cs(ss.x + us * cs, Gs),
+        top: Cs(ss.y + ns * cs, Gs)
       }
     }
 
-    function wN(NN) {
-      return NN.arm ? {
-        "data-arm": NN.arm,
-        "data-x": NN.x,
-        "data-y": NN.y
+    function ys(ss) {
+      return ss.arm ? {
+        "data-arm": ss.arm,
+        "data-x": ss.x,
+        "data-y": ss.y
       } : {}
     }
 
-    function ZN(NN) {
+    function Fs(ss) {
       let {
-        settings: nN,
-        inPreview: eN,
-        inEditor: tN,
-        pressed: KN = !1,
-        spread: FN,
-        spreadRef: fN
-      } = NN;
-      const rN = (0, VN.useRef)(null),
+        settings: ws,
+        inPreview: Gs,
+        inEditor: us,
+        pressed: Ks = !1,
+        spread: os,
+        spreadRef: Zs
+      } = ss;
+      const Us = (0, cs.useRef)(null),
         {
-          box: BN,
-          dpr: jN
-        } = function(NN) {
-          const [nN, eN] = (0, VN.useState)({
+          box: qs,
+          dpr: ks
+        } = function(ss) {
+          const [ws, Gs] = (0, cs.useState)({
             box: {
               left: 0,
               top: 0,
@@ -13936,200 +13937,200 @@ export const modules = {
             },
             dpr: 1
           });
-          return (0, VN.useLayoutEffect)((() => {
-            const nN = NN.current;
-            if (!nN) return;
-            const tN = () => {
-              const NN = nN.getBoundingClientRect(),
-                tN = window.devicePixelRatio || 1;
-              eN((nN => nN.dpr === tN && nN.box.left === NN.left && nN.box.top === NN.top && nN.box.width === NN.width && nN.box.height === NN.height ? nN : {
+          return (0, cs.useLayoutEffect)((() => {
+            const ws = ss.current;
+            if (!ws) return;
+            const us = () => {
+              const ss = ws.getBoundingClientRect(),
+                us = window.devicePixelRatio || 1;
+              Gs((ws => ws.dpr === us && ws.box.left === ss.left && ws.box.top === ss.top && ws.box.width === ss.width && ws.box.height === ss.height ? ws : {
                 box: {
-                  left: NN.left,
-                  top: NN.top,
-                  width: NN.width,
-                  height: NN.height
+                  left: ss.left,
+                  top: ss.top,
+                  width: ss.width,
+                  height: ss.height
                 },
-                dpr: tN
+                dpr: us
               }))
             };
-            tN();
-            const ON = new ResizeObserver(tN);
-            return ON.observe(nN), window.addEventListener("resize", tN), window.addEventListener("scroll", tN, !0), () => {
-              ON.disconnect(), window.removeEventListener("resize", tN), window.removeEventListener("scroll", tN, !0)
+            us();
+            const ns = new ResizeObserver(us);
+            return ns.observe(ws), window.addEventListener("resize", us), window.addEventListener("scroll", us, !0), () => {
+              ns.disconnect(), window.removeEventListener("resize", us), window.removeEventListener("scroll", us, !0)
             }
-          }), [NN]), nN
-        }(rN),
-        TN = (0, VN.useRef)(jN);
-      TN.current = jN;
-      const hN = HN(nN, jN, KN && nN.growOnClick ? LN : 1),
-        RN = function(NN, nN, eN) {
-          const tN = Math.round((NN.left + NN.width / 2) * eN - nN / 2),
-            ON = Math.round((NN.top + NN.height / 2) * eN - nN / 2);
+          }), [ss]), ws
+        }(Us),
+        Qs = (0, cs.useRef)(ks);
+      Qs.current = ks;
+      const Ms = bs(ws, ks, Ks && ws.growOnClick ? xs : 1),
+        ls = function(ss, ws, Gs) {
+          const us = Math.round((ss.left + ss.width / 2) * Gs - ws / 2),
+            ns = Math.round((ss.top + ss.height / 2) * Gs - ws / 2);
           return {
-            x: tN / eN - NN.left,
-            y: ON / eN - NN.top
+            x: us / Gs - ss.left,
+            y: ns / Gs - ss.top
           }
-        }(BN, hN.cell, jN),
-        XN = (0, uN.h)(nN.color),
-        JN = (0, uN.h)(nN.outlineColor),
-        ZN = (0, VN.useRef)(0);
-      (0, VN.useLayoutEffect)((() => {
-        if (fN) return fN.current = NN => {
-          var nN;
-          ZN.current = NN, null === (nN = rN.current) || void 0 === nN || nN.querySelectorAll("[data-arm]").forEach((nN => {
-            Object.assign(nN.style, iN(function(NN) {
+        }(qs, Ms.cell, ks),
+        Cs = (0, Es.m)(ws.color),
+        rs = (0, Es.m)(ws.outlineColor),
+        Fs = (0, cs.useRef)(0);
+      (0, cs.useLayoutEffect)((() => {
+        if (Zs) return Zs.current = ss => {
+          var ws;
+          Fs.current = ss, null === (ws = Us.current) || void 0 === ws || ws.querySelectorAll("[data-arm]").forEach((ws => {
+            Object.assign(ws.style, Ds(function(ss) {
               return {
-                x: Number(NN.dataset.x),
-                y: Number(NN.dataset.y),
-                arm: NN.dataset.arm
+                x: Number(ss.dataset.x),
+                y: Number(ss.dataset.y),
+                arm: ss.dataset.arm
               }
-            }(nN), NN, TN.current))
+            }(ws), ss, Qs.current))
           }))
         }, () => {
-          fN.current = null
+          Zs.current = null
         }
-      }), [fN]);
-      const bN = null !== FN && void 0 !== FN ? FN : ZN.current;
-      return (0, dN.jsx)("div", {
-        ref: rN,
-        className: ON()("CrosshairShapes", {
-          CrosshairInPreview: eN,
-          CrosshairInEditor: tN || eN,
-          CrosshairSpreads: void 0 !== fN
+      }), [Zs]);
+      const zs = null !== os && void 0 !== os ? os : Fs.current;
+      return (0, Ps.jsx)("div", {
+        ref: Us,
+        className: ns()("CrosshairShapes", {
+          CrosshairInPreview: Gs,
+          CrosshairInEditor: us || Gs,
+          CrosshairSpreads: void 0 !== Zs
         }),
-        children: (0, dN.jsx)("div", {
+        children: (0, Ps.jsx)("div", {
           className: "CrosshairShapesOrigin",
           style: {
-            left: RN.x,
-            top: RN.y,
-            opacity: nN.opacity / 100
+            left: ls.x,
+            top: ls.y,
+            opacity: ws.opacity / 100
           },
-          children: (0, dN.jsxs)("div", {
+          children: (0, Ps.jsxs)("div", {
             className: "CrosshairShapesPress",
-            children: [hN.ringOutline && (0, dN.jsx)("div", {
+            children: [Ms.ringOutline && (0, Ps.jsx)("div", {
               className: "CrosshairRing",
-              style: gN(hN.ringOutline, jN, JN)
-            }), hN.outlines.map(((NN, nN) => (0, dN.jsx)("div", {
+              style: gs(Ms.ringOutline, ks, rs)
+            }), Ms.outlines.map(((ss, ws) => (0, Ps.jsx)("div", {
               className: "CrosshairPart",
-              ...wN(NN),
-              style: YN(NN, bN, jN, JN)
-            }, `o${nN}`))), hN.ring && (0, dN.jsx)("div", {
+              ...ys(ss),
+              style: ms(ss, zs, ks, rs)
+            }, `o${ws}`))), Ms.ring && (0, Ps.jsx)("div", {
               className: "CrosshairRing",
-              style: gN(hN.ring, jN, XN)
-            }), hN.fills.map(((NN, nN) => (0, dN.jsx)("div", {
+              style: gs(Ms.ring, ks, Cs)
+            }), Ms.fills.map(((ss, ws) => (0, Ps.jsx)("div", {
               className: "CrosshairPart",
-              ...wN(NN),
-              style: YN(NN, bN, jN, XN)
-            }, `f${nN}`)))]
+              ...ys(ss),
+              style: ms(ss, zs, ks, Cs)
+            }, `f${ws}`)))]
           })
         })
       })
     }
   },
-  37372: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => fN,
-      f: () => TN,
-      j: () => jN
+  37267: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => Zs,
+      d: () => Qs,
+      g: () => ks
     });
-    var tN = eN(37350);
-    const ON = "XH1-",
-      VN = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
-      uN = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
-      KN = ["color", "outlineColor"],
-      HN = 1 + 3 * KN.length + uN.length + 1,
-      FN = Math.ceil(8 * HN / Math.log2(62)),
-      fN = ON.length + FN;
+    var us = Gs(37246);
+    const ns = "XH1-",
+      cs = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
+      Es = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
+      Ks = ["color", "outlineColor"],
+      bs = 1 + 3 * Ks.length + Es.length + 1,
+      os = Math.ceil(8 * bs / Math.log2(62)),
+      Zs = ns.length + os;
 
-    function rN(NN) {
-      let nN = 90;
-      for (const eN of NN) nN = 31 * nN + eN & 255;
-      return nN
+    function Us(ss) {
+      let ws = 90;
+      for (const Gs of ss) ws = 31 * ws + Gs & 255;
+      return ws
     }
-    const dN = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
-      LN = BigInt(dN.length);
+    const Ps = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
+      xs = BigInt(Ps.length);
 
-    function BN(NN, nN) {
-      let eN = 0n;
-      for (const ON of NN) {
-        const NN = dN.indexOf(ON);
-        if (NN < 0) return null;
-        eN = eN * LN + BigInt(NN)
+    function qs(ss, ws) {
+      let Gs = 0n;
+      for (const ns of ss) {
+        const ss = Ps.indexOf(ns);
+        if (ss < 0) return null;
+        Gs = Gs * xs + BigInt(ss)
       }
-      if (eN >> BigInt(8 * nN) !== 0n) return null;
-      const tN = [];
-      for (let ON = 0; ON < nN; ON++) tN.unshift(Number(0xffn & eN)), eN >>= 8n;
-      return tN
+      if (Gs >> BigInt(8 * ws) !== 0n) return null;
+      const us = [];
+      for (let ns = 0; ns < ws; ns++) us.unshift(Number(0xffn & Gs)), Gs >>= 8n;
+      return us
     }
 
-    function jN(NN) {
-      let nN = "shapes" === NN.style ? 1 : 0;
-      VN.forEach(((eN, tN) => {
-        NN[eN] && (nN |= 1 << tN + 1)
+    function ks(ss) {
+      let ws = "shapes" === ss.style ? 1 : 0;
+      cs.forEach(((Gs, us) => {
+        ss[Gs] && (ws |= 1 << us + 1)
       }));
-      const eN = [nN];
-      for (const ON of KN) {
-        const nN = (0, tN.g)(ON, NN[ON]);
-        eN.push(nN >> 16 & 255, nN >> 8 & 255, 255 & nN)
+      const Gs = [ws];
+      for (const ns of Ks) {
+        const ws = (0, us.k)(ns, ss[ns]);
+        Gs.push(ws >> 16 & 255, ws >> 8 & 255, 255 & ws)
       }
-      for (const ON of uN) {
+      for (const ns of Es) {
         const {
-          min: nN,
-          step: VN
-        } = tN.d[ON];
-        eN.push(Math.round(((0, tN.g)(ON, NN[ON]) - nN) / VN))
+          min: ws,
+          step: cs
+        } = us.e[ns];
+        Gs.push(Math.round(((0, us.k)(ns, ss[ns]) - ws) / cs))
       }
-      return eN.push(rN(eN)), ON + function(NN, nN) {
-        let eN = 0n;
-        for (const ON of NN) eN = eN << 8n | BigInt(ON);
-        let tN = "";
-        for (let ON = 0; ON < nN; ON++) tN = dN[Number(eN % LN)] + tN, eN /= LN;
-        return tN
-      }(eN, FN)
+      return Gs.push(Us(Gs)), ns + function(ss, ws) {
+        let Gs = 0n;
+        for (const ns of ss) Gs = Gs << 8n | BigInt(ns);
+        let us = "";
+        for (let ns = 0; ns < ws; ns++) us = Ps[Number(Gs % xs)] + us, Gs /= xs;
+        return us
+      }(Gs, os)
     }
 
-    function TN(NN) {
-      for (const nN of NN.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${FN}})`, "gi"))) {
-        const NN = hN(BN(nN[1], HN));
-        if (NN) return NN
+    function Qs(ss) {
+      for (const ws of ss.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${os}})`, "gi"))) {
+        const ss = Ms(qs(ws[1], bs));
+        if (ss) return ss
       }
       return null
     }
 
-    function hN(NN) {
-      if (!NN || NN.length !== HN || rN(NN.slice(0, -1)) !== NN[NN.length - 1]) return null;
-      const nN = NN[0],
-        eN = {
-          ...tN.e,
-          style: 1 & nN ? "shapes" : "classic"
+    function Ms(ss) {
+      if (!ss || ss.length !== bs || Us(ss.slice(0, -1)) !== ss[ss.length - 1]) return null;
+      const ws = ss[0],
+        Gs = {
+          ...us.g,
+          style: 1 & ws ? "shapes" : "classic"
         };
-      VN.forEach(((NN, tN) => {
-        eN[NN] = 0 !== (nN & 1 << tN + 1)
+      cs.forEach(((ss, us) => {
+        Gs[ss] = 0 !== (ws & 1 << us + 1)
       }));
-      let ON = 1;
-      for (const tN of KN) eN[tN] = NN[ON] << 16 | NN[ON + 1] << 8 | NN[ON + 2], ON += 3;
-      for (const VN of uN) {
+      let ns = 1;
+      for (const us of Ks) Gs[us] = ss[ns] << 16 | ss[ns + 1] << 8 | ss[ns + 2], ns += 3;
+      for (const cs of Es) {
         const {
-          min: nN,
-          step: uN
-        } = tN.d[VN];
-        eN[VN] = (0, tN.g)(VN, nN + NN[ON] * uN), ON++
+          min: ws,
+          step: Es
+        } = us.e[cs];
+        Gs[cs] = (0, us.k)(cs, ws + ss[ns] * Es), ns++
       }
-      return eN
+      return Gs
     }
   },
-  37350: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => tN,
-      e: () => ON,
-      g: () => VN,
-      h: () => FN,
-      k: () => HN,
-      l: () => fN,
-      p: () => KN,
-      s: () => uN
+  37246: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => us,
+      g: () => ns,
+      k: () => cs,
+      m: () => os,
+      q: () => bs,
+      s: () => Zs,
+      v: () => Ks,
+      x: () => Es
     });
-    const tN = {
+    const us = {
         opacity: {
           min: 5,
           max: 100,
@@ -14186,7 +14187,7 @@ export const modules = {
           step: 1
         }
       },
-      ON = Object.freeze({
+      ns = Object.freeze({
         style: "classic",
         color: 16777215,
         opacity: 100,
@@ -14207,187 +14208,187 @@ export const modules = {
         forGuns: !1
       });
 
-    function VN(NN, nN) {
-      var eN;
+    function cs(ss, ws) {
+      var Gs;
       const {
-        min: VN,
-        max: uN,
-        step: KN
-      } = tN[NN];
-      if (!Number.isFinite(nN)) return ON[NN];
-      const HN = (null !== (eN = String(KN).split(".")[1]) && void 0 !== eN ? eN : "").length,
-        FN = Number((Math.round(nN / KN) * KN).toFixed(HN));
-      return Math.min(uN, Math.max(VN, FN))
+        min: cs,
+        max: Es,
+        step: Ks
+      } = us[ss];
+      if (!Number.isFinite(ws)) return ns[ss];
+      const bs = (null !== (Gs = String(Ks).split(".")[1]) && void 0 !== Gs ? Gs : "").length,
+        os = Number((Math.round(ws / Ks) * Ks).toFixed(bs));
+      return Math.min(Es, Math.max(cs, os))
     }
 
-    function uN(NN, nN, eN) {
-      const tN = "number" === typeof eN ? VN(nN, eN) : eN;
+    function Es(ss, ws, Gs) {
+      const us = "number" === typeof Gs ? cs(ws, Gs) : Gs;
       return {
-        ...NN,
-        [nN]: tN
+        ...ss,
+        [ws]: us
       }
     }
 
-    function KN(NN, nN) {
-      let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
-      return Object.keys(ON).every((tN => eN.includes(tN) || NN[tN] === nN[tN]))
+    function Ks(ss, ws) {
+      let Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
+      return Object.keys(ns).every((us => Gs.includes(us) || ss[us] === ws[us]))
     }
 
-    function HN(NN) {
-      return KN(NN, ON)
+    function bs(ss) {
+      return Ks(ss, ns)
     }
 
-    function FN(NN) {
-      return `#${NN.toString(16).padStart(6,"0")}`
+    function os(ss) {
+      return `#${ss.toString(16).padStart(6,"0")}`
     }
 
-    function fN(NN) {
-      const nN = /^#?([0-9a-f]{6})$/i.exec(NN.trim());
-      return nN ? parseInt(nN[1], 16) : null
+    function Zs(ss) {
+      const ws = /^#?([0-9a-f]{6})$/i.exec(ss.trim());
+      return ws ? parseInt(ws[1], 16) : null
     }
   },
-  37375: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => fN,
-      h: () => rN,
-      j: () => dN,
-      l: () => LN
+  37271: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => Zs,
+      g: () => Us,
+      i: () => Ps,
+      m: () => xs
     });
-    var tN = eN(77),
-      ON = eN(40),
-      VN = eN(37372),
-      uN = eN(37350);
-    const KN = "crosshairCode";
-    let HN = null;
-    const FN = new Set;
+    var us = Gs(67),
+      ns = Gs(41),
+      cs = Gs(37267),
+      Es = Gs(37246);
+    const Ks = "crosshairCode";
+    let bs = null;
+    const os = new Set;
 
-    function fN() {
-      if (null === HN) {
-        var NN;
-        const nN = ON.h.getItem(KN);
-        HN = null !== (NN = "string" === typeof nN ? (0, VN.f)(nN) : null) && void 0 !== NN ? NN : uN.e
+    function Zs() {
+      if (null === bs) {
+        var ss;
+        const ws = ns.f.getItem(Ks);
+        bs = null !== (ss = "string" === typeof ws ? (0, cs.d)(ws) : null) && void 0 !== ss ? ss : Es.g
       }
-      return HN
+      return bs
     }
 
-    function rN(NN) {
-      HN = NN, (0, uN.k)(NN) ? ON.h.removeItem(KN) : ON.h.setItem(KN, (0, VN.j)(NN));
-      for (const nN of FN) nN()
+    function Us(ss) {
+      bs = ss, (0, Es.q)(ss) ? ns.f.removeItem(Ks) : ns.f.setItem(Ks, (0, cs.g)(ss));
+      for (const ws of os) ws()
     }
 
-    function dN(NN) {
-      return FN.add(NN), () => {
-        FN.delete(NN)
+    function Ps(ss) {
+      return os.add(ss), () => {
+        os.delete(ss)
       }
     }
 
-    function LN() {
-      const [NN, nN] = (0, tN.useState)(fN);
-      return (0, tN.useEffect)((() => {
-        const NN = () => {
-          nN(fN())
+    function xs() {
+      const [ss, ws] = (0, us.useState)(Zs);
+      return (0, us.useEffect)((() => {
+        const ss = () => {
+          ws(Zs())
         };
-        return NN(), dN(NN)
-      }), []), NN
+        return ss(), Ps(ss)
+      }), []), ss
     }
   },
-  37462: (NN, nN, eN) => {
-    eN.d(nN, {
-      b: () => ON,
-      d: () => uN,
-      g: () => VN
+  37375: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => ns,
+      h: () => Es,
+      k: () => cs
     });
-    var tN = eN(77);
-    const ON = new class {
+    var us = Gs(67);
+    const ns = new class {
       constructor() {
         this.inFlight = new Map, this.landings = new Map, this.listeners = new Set
       }
-      getInFlight(NN) {
-        var nN;
-        return null !== (nN = this.inFlight.get(NN)) && void 0 !== nN ? nN : 0
+      getInFlight(ss) {
+        var ws;
+        return null !== (ws = this.inFlight.get(ss)) && void 0 !== ws ? ws : 0
       }
-      setInFlight(NN, nN) {
-        this.getInFlight(NN) !== nN && (this.inFlight.set(NN, nN), this.notify())
+      setInFlight(ss, ws) {
+        this.getInFlight(ss) !== ws && (this.inFlight.set(ss, ws), this.notify())
       }
-      subscribe(NN) {
-        return this.listeners.add(NN), () => {
-          this.listeners.delete(NN)
+      subscribe(ss) {
+        return this.listeners.add(ss), () => {
+          this.listeners.delete(ss)
         }
       }
-      getLanding(NN) {
-        var nN, eN;
-        return null !== (nN = null === (eN = this.landings.get(NN)) || void 0 === eN ? void 0 : eN.at(-1)) && void 0 !== nN ? nN : null
+      getLanding(ss) {
+        var ws, Gs;
+        return null !== (ws = null === (Gs = this.landings.get(ss)) || void 0 === Gs ? void 0 : Gs.at(-1)) && void 0 !== ws ? ws : null
       }
-      hasLanding(NN, nN) {
-        var eN, tN;
-        return null !== (eN = null === (tN = this.landings.get(NN)) || void 0 === tN ? void 0 : tN.includes(nN)) && void 0 !== eN && eN
+      hasLanding(ss, ws) {
+        var Gs, us;
+        return null !== (Gs = null === (us = this.landings.get(ss)) || void 0 === us ? void 0 : us.includes(ws)) && void 0 !== Gs && Gs
       }
-      addLanding(NN, nN) {
-        var eN;
-        const tN = null !== (eN = this.landings.get(NN)) && void 0 !== eN ? eN : [];
-        return this.landings.set(NN, [...tN, nN]), this.notify(), () => {
-          this.landings.set(NN, this.landings.get(NN).filter((NN => NN !== nN))), this.notify()
+      addLanding(ss, ws) {
+        var Gs;
+        const us = null !== (Gs = this.landings.get(ss)) && void 0 !== Gs ? Gs : [];
+        return this.landings.set(ss, [...us, ws]), this.notify(), () => {
+          this.landings.set(ss, this.landings.get(ss).filter((ss => ss !== ws))), this.notify()
         }
       }
       notify() {
-        for (const NN of this.listeners) NN()
+        for (const ss of this.listeners) ss()
       }
     };
 
-    function VN(NN, nN) {
-      const [eN, VN] = (0, tN.useState)((() => ON.getInFlight(NN)));
-      return (0, tN.useLayoutEffect)((() => {
-        const nN = () => {
-          VN(ON.getInFlight(NN))
+    function cs(ss, ws) {
+      const [Gs, cs] = (0, us.useState)((() => ns.getInFlight(ss)));
+      return (0, us.useLayoutEffect)((() => {
+        const ws = () => {
+          cs(ns.getInFlight(ss))
         };
-        return nN(), ON.subscribe(nN)
-      }), [NN]), Math.max(0, nN - eN)
+        return ws(), ns.subscribe(ws)
+      }), [ss]), Math.max(0, ws - Gs)
     }
 
-    function uN(NN, nN) {
-      let eN = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
-      (0, tN.useLayoutEffect)((() => {
-        if (eN) return ON.addLanding(NN, nN.current)
-      }), [NN, nN, eN])
+    function Es(ss, ws) {
+      let Gs = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+      (0, us.useLayoutEffect)((() => {
+        if (Gs) return ns.addLanding(ss, ws.current)
+      }), [ss, ws, Gs])
     }
   },
-  37391: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => VN,
-      g: () => uN,
-      h: () => HN,
-      j: () => FN,
-      k: () => KN
+  37283: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => cs,
+      g: () => Es,
+      i: () => bs,
+      j: () => os,
+      l: () => Ks
     });
-    var tN = eN(125),
-      ON = eN(2169);
-    const VN = ".bloxdreplay",
-      uN = "application/octet-stream";
+    var us = Gs(100),
+      ns = Gs(2110);
+    const cs = ".bloxdreplay",
+      Es = "application/octet-stream";
 
-    function KN() {
-      return `game-recording-${(arguments.length>0&&void 0!==arguments[0]?arguments[0]:new Date).toISOString()}${VN}`
+    function Ks() {
+      return `game-recording-${(arguments.length>0&&void 0!==arguments[0]?arguments[0]:new Date).toISOString()}${cs}`
     }
 
-    function HN() {
-      return !(0, tN.isMobileApp)()
+    function bs() {
+      return !(0, us.isMobileApp)()
     }
 
-    function FN(NN) {
-      let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : KN();
-      return (0, ON.d)(new Blob([NN], {
-        type: uN
-      }), nN), nN
+    function os(ss) {
+      let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ks();
+      return (0, ns.b)(new Blob([ss], {
+        type: Es
+      }), ws), ws
     }
   },
-  37575: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => uN,
-      f: () => VN
+  37492: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => Es,
+      g: () => cs
     });
-    var tN = eN(11812);
-    let ON = {
+    var us = Gs(11531);
+    let ns = {
       open: async () => {
-        throw new Error(tN.e.viewerLoadFailed.text)
+        throw new Error(us.e.viewerLoadFailed.text)
       },
       replayKey: () => (console.warn("No game client has loaded to save a replay from"), null),
       encode: async () => null,
@@ -14395,25 +14396,25 @@ export const modules = {
       markSaved: () => {}
     };
 
-    function VN(NN) {
-      ON = NN
+    function cs(ss) {
+      ns = ss
     }
 
-    function uN() {
-      return ON
+    function Es() {
+      return ns
     }
   },
-  11812: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => uN,
-      f: () => FN,
-      h: () => fN,
-      i: () => HN
+  11531: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => Es,
+      g: () => os,
+      j: () => Zs,
+      n: () => bs
     });
-    var tN = eN(27);
-    const ON = 1500,
-      VN = 1e3,
-      uN = {
+    var us = Gs(25);
+    const ns = 1500,
+      cs = 1e3,
+      Es = {
         recordingStarted: {
           text: "Started recording",
           type: "Success"
@@ -14522,97 +14523,97 @@ export const modules = {
           type: "Error"
         }
       },
-      KN = new Set(Object.values(uN).filter((NN => "Error" === NN.type)).map((NN => NN.text)));
+      Ks = new Set(Object.values(Es).filter((ss => "Error" === ss.type)).map((ss => ss.text)));
 
-    function HN(NN) {
-      return NN instanceof Error && KN.has(NN.message) ? NN.message : void 0
+    function bs(ss) {
+      return ss instanceof Error && Ks.has(ss.message) ? ss.message : void 0
     }
 
-    function FN(NN) {
-      tN.k.dr("hideBottomMessage", NN.text)
+    function os(ss) {
+      us.j.bo("hideBottomMessage", ss.text)
     }
 
-    function fN(NN) {
-      var nN;
-      const eN = null !== (nN = NN.timeoutMs) && void 0 !== nN ? nN : "Error" === NN.type ? ON : VN;
-      tN.k.dr("showBottomMessage", {
-        message: NN.text,
-        timeoutLength: eN,
-        type: NN.type
+    function Zs(ss) {
+      var ws;
+      const Gs = null !== (ws = ss.timeoutMs) && void 0 !== ws ? ws : "Error" === ss.type ? ns : cs;
+      us.j.bo("showBottomMessage", {
+        message: ss.text,
+        timeoutLength: Gs,
+        type: ss.type
       })
     }
   },
-  37347: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => VN,
-      i: () => ON
+  37240: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => cs,
+      f: () => ns
     });
-    var tN = eN(21);
+    var us = Gs(22);
 
-    function ON(NN, nN) {
-      return NN && !nN
+    function ns(ss, ws) {
+      return ss && !ws
     }
 
-    function VN() {
-      return ON(tN.d.get("isTouchScreen"), tN.d.get("clientEscMenuOptions").touchActionButtons)
+    function cs() {
+      return ns(us.e.get("isTouchScreen"), us.e.get("clientEscMenuOptions").touchActionButtons)
     }
   },
-  37468: (NN, nN, eN) => {
-    eN.d(nN, {
-      C: () => dN,
-      F: () => HN,
-      G: () => fN,
-      I: () => hN,
-      e: () => VN,
-      h: () => ON,
-      l: () => KN,
-      n: () => rN,
-      r: () => FN,
-      s: () => uN,
-      v: () => BN,
-      w: () => jN,
-      z: () => RN
+  37381: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      B: () => ls,
+      E: () => Ps,
+      H: () => bs,
+      L: () => Zs,
+      O: () => Ms,
+      d: () => cs,
+      g: () => ns,
+      k: () => Ks,
+      l: () => Us,
+      n: () => os,
+      r: () => Es,
+      v: () => qs,
+      z: () => ks
     });
-    var tN = eN(448);
-    const ON = "bedwarsHud:",
-      VN = ["Coal", "Iron Bar", "Diamond", "Moonstone"];
+    var us = Gs(418);
+    const ns = "bedwarsHud:",
+      cs = ["Coal", "Iron Bar", "Diamond", "Moonstone"];
 
-    function uN(NN) {
-      if ("" !== NN) return {
-        "--team": (0, tN.eb)(NN),
-        "--teamText": (0, tN.gb)(NN)
+    function Es(ss) {
+      if ("" !== ss) return {
+        "--team": (0, us._)(ss),
+        "--teamText": (0, us.cb)(ss)
       }
     }
 
-    function KN(NN) {
-      return `${(0,tN.bb)(NN)} Bed`
+    function Ks(ss) {
+      return `${(0,us.X)(ss)} Bed`
     }
 
-    function HN(NN) {
-      const nN = /^_?(\w+) Bed$/.exec(NN);
-      return nN ? (0, tN.W)(nN[1]) : null
+    function bs(ss) {
+      const ws = /^_?(\w+) Bed$/.exec(ss);
+      return ws ? (0, us.Q)(ws[1]) : null
     }
 
-    function FN(NN, nN) {
-      return NN(`${ON}team_${nN}`)
+    function os(ss, ws) {
+      return ss(`${ns}team_${ws}`)
     }
 
-    function fN(NN, nN) {
-      return [...NN.filter((NN => {
-        let [eN] = NN;
-        return eN === nN
-      })), ...NN.filter((NN => {
-        let [eN] = NN;
-        return eN !== nN
+    function Zs(ss, ws) {
+      return [...ss.filter((ss => {
+        let [Gs] = ss;
+        return Gs === ws
+      })), ...ss.filter((ss => {
+        let [Gs] = ss;
+        return Gs !== ws
       }))]
     }
 
-    function rN(NN, nN) {
-      return NN(`${ON}phase_${nN}`)
+    function Us(ss, ws) {
+      return ss(`${ns}phase_${ws}`)
     }
 
-    function dN(NN) {
-      switch (NN) {
+    function Ps(ss) {
+      switch (ss) {
         case "moonstone2":
         case "moonstone3":
           return "Moonstone";
@@ -14625,78 +14626,78 @@ export const modules = {
           return null
       }
     }
-    const LN = new Set(["armour", "damage", "generator"]);
+    const xs = new Set(["armour", "damage", "generator"]);
 
-    function BN(NN, nN, eN) {
-      return LN.has(nN) ? NN(`${ON}upgrade_${nN}`, {
-        level: (0, tN.Z)(eN)
-      }) : NN("alarm" === nN && eN >= 2 ? `${ON}upgrade_recallAlarm` : `${ON}upgrade_${nN}`)
+    function qs(ss, ws, Gs) {
+      return xs.has(ws) ? ss(`${ns}upgrade_${ws}`, {
+        level: (0, us.S)(Gs)
+      }) : ss("alarm" === ws && Gs >= 2 ? `${ns}upgrade_recallAlarm` : `${ns}upgrade_${ws}`)
     }
 
-    function jN(NN) {
-      return NN.chest ? null : VN.map((nN => {
-        let eN = 0;
-        for (const ON of NN.player) {
-          var tN;
-          if ((null === ON || void 0 === ON ? void 0 : ON.name) === nN) eN += null !== (tN = ON.amount) && void 0 !== tN ? tN : 1
+    function ks(ss) {
+      return ss.chest ? null : cs.map((ws => {
+        let Gs = 0;
+        for (const ns of ss.player) {
+          var us;
+          if ((null === ns || void 0 === ns ? void 0 : ns.name) === ws) Gs += null !== (us = ns.amount) && void 0 !== us ? us : 1
         }
-        return eN
+        return Gs
       })).join(",")
     }
 
-    function TN(NN) {
-      return NN.split(",").map(Number)
+    function Qs(ss) {
+      return ss.split(",").map(Number)
     }
 
-    function hN(NN, nN) {
-      const eN = null === nN ? void 0 : TN(nN);
-      return Object.fromEntries(VN.map(((nN, tN) => {
-        var ON;
-        const VN = NN[nN],
-          uN = null !== (ON = null === VN || void 0 === VN ? void 0 : VN.amount) && void 0 !== ON ? ON : 0,
-          KN = null === VN || void 0 === VN ? void 0 : VN.inventoryAmount;
-        return [nN, eN && void 0 !== KN ? Math.max(0, uN + eN[tN] - KN) : uN]
+    function Ms(ss, ws) {
+      const Gs = null === ws ? void 0 : Qs(ws);
+      return Object.fromEntries(cs.map(((ws, us) => {
+        var ns;
+        const cs = ss[ws],
+          Es = null !== (ns = null === cs || void 0 === cs ? void 0 : cs.amount) && void 0 !== ns ? ns : 0,
+          Ks = null === cs || void 0 === cs ? void 0 : cs.inventoryAmount;
+        return [ws, Gs && void 0 !== Ks ? Math.max(0, Es + Gs[us] - Ks) : Es]
       })))
     }
 
-    function RN(NN, nN) {
-      const eN = TN(nN);
-      return VN.every(((nN, tN) => {
-        var ON;
-        return (null === (ON = NN[nN]) || void 0 === ON ? void 0 : ON.inventoryAmount) === eN[tN]
+    function ls(ss, ws) {
+      const Gs = Qs(ws);
+      return cs.every(((ws, us) => {
+        var ns;
+        return (null === (ns = ss[ws]) || void 0 === ns ? void 0 : ns.inventoryAmount) === Gs[us]
       }))
     }
   },
-  37321: (NN, nN, eN) => {
-    function tN(NN, nN) {
-      return NN && !nN
+  37202: (ss, ws, Gs) => {
+    function us(ss, ws) {
+      return ss && !ws
     }
-    eN.d(nN, {
-      b: () => tN
+    Gs.d(ws, {
+      d: () => us
     })
   },
-  37335: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => VN
+  37224: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => cs
     });
-    var tN = eN(1546);
+    var us = Gs(1510);
 
-    function ON() {
-      var NN, nN;
-      return null !== (NN = null === (nN = screen.orientation) || void 0 === nN ? void 0 : nN.type) && void 0 !== NN ? NN : innerWidth > innerHeight ? "landscape" : "portrait"
+    function ns() {
+      var ss, ws;
+      return null !== (ss = null === (ws = screen.orientation) || void 0 === ws ? void 0 : ws.type) && void 0 !== ss ? ss : innerWidth > innerHeight ? "landscape" : "portrait"
     }
-    const VN = new class {
+    const cs = new class {
       constructor() {
         this.holding = !1, this.heldOrientation = "", this.releaseTimer = void 0, this.longHoldTimer = void 0, this.resizers = new Set, this.releaseWhenShown = () => {
           document.hidden || (document.removeEventListener("visibilitychange", this.releaseWhenShown), this.release())
         }
       }
       isHeld() {
-        return this.holding && ON() !== this.heldOrientation && (this.holding = !1), this.holding
+        return this.holding && ns() !== this.heldOrientation && (this.holding = !1), this.holding
       }
       hold() {
-        this.heldOrientation = ON(), this.holding = !0, clearTimeout(this.releaseTimer), document.removeEventListener("visibilitychange", this.releaseWhenShown), clearTimeout(this.longHoldTimer), this.longHoldTimer = setTimeout((() => {
-          this.holding && (0, tN.Qj)(new Error("Game view size held for 60 s"))
+        this.heldOrientation = ns(), this.holding = !0, clearTimeout(this.releaseTimer), document.removeEventListener("visibilitychange", this.releaseWhenShown), clearTimeout(this.longHoldTimer), this.longHoldTimer = setTimeout((() => {
+          this.holding && (0, us.Yx)(new Error("Game view size held for 60 s"))
         }), 6e4)
       }
       release() {
@@ -14704,194 +14705,194 @@ export const modules = {
           if (document.hidden) document.addEventListener("visibilitychange", this.releaseWhenShown);
           else {
             this.holding = !1;
-            for (const NN of this.resizers) NN()
+            for (const ss of this.resizers) ss()
           }
         }), 1e3)
       }
-      heldSizer(NN) {
-        let nN = !1;
+      heldSizer(ss) {
+        let ws = !1;
         return () => {
-          if (nN && this.isHeld()) return null;
-          const eN = NN();
-          return nN ||= null !== eN, eN
+          if (ws && this.isHeld()) return null;
+          const Gs = ss();
+          return ws ||= null !== Gs, Gs
         }
       }
-      onRelease(NN) {
-        return this.resizers.add(NN), () => {
-          this.resizers.delete(NN)
+      onRelease(ss) {
+        return this.resizers.add(ss), () => {
+          this.resizers.delete(ss)
         }
       }
     }
   },
-  37276: (NN, nN, eN) => {
-    eN.d(nN, {
-      b: () => RN,
-      f: () => FN,
-      i: () => jN,
-      j: () => BN
+  37157: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => ls,
+      f: () => os,
+      g: () => ks,
+      h: () => qs
     });
-    var tN = eN(730),
-      ON = eN(1496),
-      VN = eN(1448),
-      uN = eN(1375),
-      KN = eN(2146);
-    const HN = {
+    var us = Gs(676),
+      ns = Gs(1454),
+      cs = Gs(1396),
+      Es = Gs(1315),
+      Ks = Gs(2088);
+    const bs = {
       offline: "homePage:onboardingNameNoAccount",
       outdated: "general:updatedReloading",
       busy: "homePage:changeNameTooFast",
       server: "homePage:changeNameFailed"
     };
 
-    function FN(NN) {
-      return HN[NN]
+    function os(ss) {
+      return bs[ss]
     }
 
-    function fN(NN) {
-      return (0, KN.d)(NN) ? "outdated" : NN instanceof tN.e ? 429 === NN.httpCode ? "busy" : "server" : "offline"
+    function Zs(ss) {
+      return (0, Ks.b)(ss) ? "outdated" : ss instanceof us.c ? 429 === ss.httpCode ? "busy" : "server" : "offline"
     }
 
-    function rN(NN, nN, eN) {
-      return (0, uN.postJsonWithMetricsCookiesAndJsonResponse)(`${VN.clientSideServerUrls.indexUrl}${nN}`, eN, {
+    function Us(ss, ws, Gs) {
+      return (0, Es.postJsonWithMetricsCookiesAndJsonResponse)(`${cs.clientSideServerUrls.indexUrl}${ws}`, Gs, {
         retries: 3
-      }, NN.getMetricsCookies()).catch((NN => (console.error("Bad response from the server when trying to change name:", nN, NN), {
+      }, ss.getMetricsCookies()).catch((ss => (console.error("Bad response from the server when trying to change name:", ws, ss), {
         outcome: "failed",
-        failure: fN(NN)
+        failure: Zs(ss)
       })))
     }
 
-    function dN(NN) {
-      return "outcome" in NN && "failed" === NN.outcome
+    function Ps(ss) {
+      return "outcome" in ss && "failed" === ss.outcome
     }
 
-    function LN(NN) {
-      return console.error("Error when trying to get with new name from DB", NN), {
+    function xs(ss) {
+      return console.error("Error when trying to get with new name from DB", ss), {
         outcome: "refused",
-        message: NN
+        message: ss
       }
     }
-    async function BN(NN) {
-      const nN = await rN(NN, "/index/name/random", {});
-      return dN(nN) ? nN : "err" in nN ? LN(nN.err) : (NN.setPlayerName(nN.name), {
+    async function qs(ss) {
+      const ws = await Us(ss, "/index/name/random", {});
+      return Ps(ws) ? ws : "err" in ws ? xs(ws.err) : (ss.setPlayerName(ws.name), {
         outcome: "changed",
-        name: nN.name
+        name: ws.name
       })
     }
-    async function jN(NN, nN) {
-      const eN = await rN(NN, "/index/name/update", {
-        name: nN
+    async function ks(ss, ws) {
+      const Gs = await Us(ss, "/index/name/update", {
+        name: ws
       });
-      return dN(eN) ? eN : "err" in eN ? LN(eN.err) : eN.nameExists ? {
+      return Ps(Gs) ? Gs : "err" in Gs ? xs(Gs.err) : Gs.nameExists ? {
         outcome: "taken"
-      } : (NN.setPlayerName(nN), {
+      } : (ss.setPlayerName(ws), {
         outcome: "changed",
-        name: nN
+        name: ws
       })
     }
 
-    function TN(NN, nN) {
-      let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
-      const tN = 1 === nN ? 1 : 10 ** (nN - 1),
-        VN = String(tN + Math.floor(eN() * (10 ** nN - tN)));
-      return `${NN.slice(0,ON.h-nN)}${VN}`
+    function Qs(ss, ws) {
+      let Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
+      const us = 1 === ws ? 1 : 10 ** (ws - 1),
+        cs = String(us + Math.floor(Gs() * (10 ** ws - us)));
+      return `${ss.slice(0,ns.i-ws)}${cs}`
     }
-    const hN = [1, 2, 3, 4];
-    async function RN(NN, nN) {
-      const eN = await jN(NN, nN);
-      if ("taken" !== eN.outcome) return eN;
-      for (const tN of hN) {
-        const eN = TN(nN, tN),
-          ON = await jN(NN, eN);
-        if ("taken" !== ON.outcome) return ON
+    const Ms = [1, 2, 3, 4];
+    async function ls(ss, ws) {
+      const Gs = await ks(ss, ws);
+      if ("taken" !== Gs.outcome) return Gs;
+      for (const us of Ms) {
+        const Gs = Qs(ws, us),
+          ns = await ks(ss, Gs);
+        if ("taken" !== ns.outcome) return ns
       }
       return {
         outcome: "taken"
       }
     }
   },
-  37337: (NN, nN, eN) => {
-    eN.d(nN, {
-      b: () => KN,
-      d: () => HN
+  37233: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => Ks,
+      e: () => bs
     });
-    var tN = eN(21);
-    const ON = 24,
-      VN = "farNametags",
-      uN = 1e5;
+    var us = Gs(22);
+    const ns = 24,
+      cs = "farNametags",
+      Es = 1e5;
 
-    function KN() {
-      var NN;
-      return null === (NN = tN.d.get("showDistantNametags")) || void 0 === NN || NN
+    function Ks() {
+      var ss;
+      return null === (ss = us.e.get("showDistantNametags")) || void 0 === ss || ss
     }
 
-    function HN() {
-      var NN;
-      return null !== (NN = function() {
-        const NN = new URLSearchParams(window.location.search).get(VN),
-          nN = null === NN || "" === NN ? NaN : Number(NN);
-        return Number.isFinite(nN) && nN >= 0 ? Math.min(nN, uN) : null
-      }()) && void 0 !== NN ? NN : KN() ? 0 : ON
+    function bs() {
+      var ss;
+      return null !== (ss = function() {
+        const ss = new URLSearchParams(window.location.search).get(cs),
+          ws = null === ss || "" === ss ? NaN : Number(ss);
+        return Number.isFinite(ws) && ws >= 0 ? Math.min(ws, Es) : null
+      }()) && void 0 !== ss ? ss : Ks() ? 0 : ns
     }
   },
-  37339: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => FN,
-      g: () => dN,
-      h: () => fN
+  37236: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => os,
+      h: () => Ps,
+      k: () => Zs
     });
-    var tN = eN(921),
-      ON = eN(125),
-      VN = eN(804),
-      uN = eN(1047);
-    const KN = new Set(["mali_bifrost"]);
+    var us = Gs(884),
+      ns = Gs(100),
+      cs = Gs(755),
+      Es = Gs(980);
+    const Ks = new Set(["mali_bifrost"]);
 
-    function HN() {
+    function bs() {
       return !1
     }
 
-    function FN() {
-      if (uN.e) return;
-      const NN = (0, ON.pageOperatingSystem)();
-      if ("android" !== NN && "windows" !== NN) return;
-      if ("windows" === NN) {
-        if ((0, uN.b)("webgl_default")) return;
-        return NN => "qualcomm" === (0, ON.normaliseGpuVendor)((0, VN.c)(NN).vendor)
+    function os() {
+      if (Es.g) return;
+      const ss = (0, ns.pageOperatingSystem)();
+      if ("android" !== ss && "windows" !== ss) return;
+      if ("windows" === ss) {
+        if ((0, Es.c)("webgl_default")) return;
+        return ss => "qualcomm" === (0, ns.normaliseGpuVendor)((0, cs.c)(ss).vendor)
       }
-      const nN = (0, tN.q)();
-      return null !== nN && KN.has(nN) ? (0, uN.b)("bifrost_webgl2") ? void 0 : NN => (0, tN.p)((0, VN.c)(NN).vendor, nN) : (0, uN.b)("webgl_default") ? void 0 : HN
+      const ws = (0, us.r)();
+      return null !== ws && Ks.has(ws) ? (0, Es.c)("bifrost_webgl2") ? void 0 : ss => (0, us.n)((0, cs.c)(ss).vendor, ws) : (0, Es.c)("webgl_default") ? void 0 : bs
     }
 
-    function fN(NN, nN) {
-      return "override" === NN ? () => !0 : "setting" === NN ? rN : nN()
+    function Zs(ss, ws) {
+      return "override" === ss ? () => !0 : "setting" === ss ? Us : ws()
     }
 
-    function rN(NN) {
+    function Us(ss) {
       const {
-        vendor: nN,
-        architecture: eN
-      } = (0, VN.c)(NN);
-      return "powervr_rogue" !== (0, tN.k)(nN, eN) || "powervr_b_d" === (0, tN.q)()
+        vendor: ws,
+        architecture: Gs
+      } = (0, cs.c)(ss);
+      return "powervr_rogue" !== (0, us.j)(ws, Gs) || "powervr_b_d" === (0, us.r)()
     }
-    async function dN(NN) {
+    async function Ps(ss) {
       try {
-        const nN = fN(NN ? "setting" : "default", FN),
-          eN = navigator.gpu;
-        if (void 0 === nN || nN === HN || void 0 === eN) return !1;
-        const tN = await (0, VN.m)(eN, {
+        const ws = Zs(ss ? "setting" : "default", os),
+          Gs = navigator.gpu;
+        if (void 0 === ws || ws === bs || void 0 === Gs) return !1;
+        const us = await (0, cs.k)(Gs, {
           seed: !1,
-          compatibility: nN
+          compatibility: ws
         });
-        return "string" !== typeof tN && tN.compatibility && !(0, VN.j)(tN.adapter)
-      } catch (nN) {
-        return console.error("WebGPU compatibility-mode adapter request failed.", nN), !1
+        return "string" !== typeof us && us.compatibility && !(0, cs.h)(us.adapter)
+      } catch (ws) {
+        return console.error("WebGPU compatibility-mode adapter request failed.", ws), !1
       }
     }
   },
-  37474: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => ON,
-      e: () => uN
+  37389: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => ns,
+      e: () => Es
     });
-    const tN = [{
+    const us = [{
       threshold: 10n ** 180n,
       suffix: "NoQig"
     }, {
@@ -15073,79 +15074,79 @@ export const modules = {
       suffix: "K"
     }];
 
-    function ON(NN) {
-      let nN, eN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
-      if ("number" === typeof NN) {
-        if (!Number.isFinite(NN)) return "0";
-        if (Math.abs(NN) < 100) {
-          const nN = NN < 0 ? "-" : "",
-            eN = Math.abs(NN);
-          return eN >= 10 ? `${nN}${eN.toFixed(1).replace(/\.0$/,"")}` : `${nN}${eN.toFixed(2).replace(/\.?0+$/,"")}`
+    function ns(ss) {
+      let ws, Gs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
+      if ("number" === typeof ss) {
+        if (!Number.isFinite(ss)) return "0";
+        if (Math.abs(ss) < 100) {
+          const ws = ss < 0 ? "-" : "",
+            Gs = Math.abs(ss);
+          return Gs >= 10 ? `${ws}${Gs.toFixed(1).replace(/\.0$/,"")}` : `${ws}${Gs.toFixed(2).replace(/\.?0+$/,"")}`
         }
-        nN = BigInt(Math.floor(NN))
-      } else nN = NN;
-      const ON = nN < 0n ? -nN : nN,
-        VN = nN < 0n ? "-" : "",
-        uN = ON.toString();
-      if (uN.length <= eN) return `${VN}${uN}`;
-      const KN = 3 * Math.floor((uN.length - 1) / 3);
-      if (KN < 3) return `${VN}${uN}`;
-      if (KN > 3 * tN.length) {
-        const NN = uN[0],
-          nN = uN.slice(1, 3).replace(/0+$/, "");
-        return `${VN}${nN?`${NN}.${nN}`:NN}e${uN.length-1}`
+        ws = BigInt(Math.floor(ss))
+      } else ws = ss;
+      const ns = ws < 0n ? -ws : ws,
+        cs = ws < 0n ? "-" : "",
+        Es = ns.toString();
+      if (Es.length <= Gs) return `${cs}${Es}`;
+      const Ks = 3 * Math.floor((Es.length - 1) / 3);
+      if (Ks < 3) return `${cs}${Es}`;
+      if (Ks > 3 * us.length) {
+        const ss = Es[0],
+          ws = Es.slice(1, 3).replace(/0+$/, "");
+        return `${cs}${ws?`${ss}.${ws}`:ss}e${Es.length-1}`
       }
       const {
-        threshold: HN,
-        suffix: FN
-      } = tN[tN.length - KN / 3], fN = ON / HN, rN = Number(1000n * (ON % HN) / HN), dN = Number(fN) + rN / 1e3;
-      let LN;
-      return LN = dN >= 100 ? Math.floor(dN).toString() : dN >= 10 ? dN.toFixed(1).replace(/\.0$/, "") : dN.toFixed(2).replace(/\.?0+$/, ""), `${VN}${LN}${FN}`
+        threshold: bs,
+        suffix: os
+      } = us[us.length - Ks / 3], Zs = ns / bs, Us = Number(1000n * (ns % bs) / bs), Ps = Number(Zs) + Us / 1e3;
+      let xs;
+      return xs = Ps >= 100 ? Math.floor(Ps).toString() : Ps >= 10 ? Ps.toFixed(1).replace(/\.0$/, "") : Ps.toFixed(2).replace(/\.?0+$/, ""), `${cs}${xs}${os}`
     }
-    const VN = tN.map((NN => {
+    const cs = us.map((ss => {
       let {
-        threshold: nN,
-        suffix: eN
-      } = NN;
+        threshold: ws,
+        suffix: Gs
+      } = ss;
       return {
-        threshold: Number(nN),
-        suffix: eN
+        threshold: Number(ws),
+        suffix: Gs
       }
-    })).filter((NN => {
+    })).filter((ss => {
       let {
-        threshold: nN
-      } = NN;
-      return Number.isFinite(nN)
+        threshold: ws
+      } = ss;
+      return Number.isFinite(ws)
     }));
 
-    function uN(NN) {
-      const nN = Math.abs(NN),
-        eN = NN < 0 ? "-" : "";
+    function Es(ss) {
+      const ws = Math.abs(ss),
+        Gs = ss < 0 ? "-" : "";
       for (const {
-          threshold: tN,
-          suffix: ON
+          threshold: us,
+          suffix: ns
         }
-        of VN)
-        if (nN >= tN) {
-          const NN = nN / tN;
-          if (NN >= 1e3) return `${eN}${nN.toExponential(2).replace("e+","e")}`;
-          let VN;
-          return VN = NN >= 100 ? Math.floor(NN).toString() : NN >= 10 ? NN.toFixed(1).replace(/\.0$/, "") : NN.toFixed(2).replace(/\.?0+$/, ""), `${eN}${VN}${ON}`
-        } return `${eN}${nN}`
+        of cs)
+        if (ws >= us) {
+          const ss = ws / us;
+          if (ss >= 1e3) return `${Gs}${ws.toExponential(2).replace("e+","e")}`;
+          let cs;
+          return cs = ss >= 100 ? Math.floor(ss).toString() : ss >= 10 ? ss.toFixed(1).replace(/\.0$/, "") : ss.toFixed(2).replace(/\.?0+$/, ""), `${Gs}${cs}${ns}`
+        } return `${Gs}${ws}`
     }
   },
-  37414: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => fN,
-      h: () => dN,
-      i: () => rN,
-      k: () => uN,
-      l: () => FN,
-      p: () => HN
+  37319: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => Zs,
+      g: () => Ps,
+      j: () => Us,
+      m: () => Es,
+      q: () => os,
+      s: () => bs
     });
-    var tN = eN(448);
-    const ON = ["Wood Enchanting Table", "Stone Enchanting Table", "Iron Enchanting Table", "Gold Enchanting Table", "Diamond Enchanting Table"],
-      VN = {
+    var us = Gs(418);
+    const ns = ["Wood Enchanting Table", "Stone Enchanting Table", "Iron Enchanting Table", "Gold Enchanting Table", "Diamond Enchanting Table"],
+      cs = {
         Damage: {
           translationKey: "enchantments:damageDescription"
         },
@@ -15220,13 +15221,13 @@ export const modules = {
         }
       };
 
-    function uN(NN) {
-      var nN;
-      return null !== (nN = VN[NN]) && void 0 !== nN ? nN : {
+    function Es(ss) {
+      var ws;
+      return null !== (ws = cs[ss]) && void 0 !== ws ? ws : {
         translationKey: ""
       }
     }
-    const KN = {
+    const Ks = {
       "Wood Enchanting Table": [{
         min: 1,
         max: 2
@@ -15279,109 +15280,109 @@ export const modules = {
       }]
     };
 
-    function HN(NN) {
-      return ON.includes(NN)
+    function bs(ss) {
+      return ns.includes(ss)
     }
 
-    function FN(NN) {
-      var nN;
-      return !0 === (null === NN || void 0 === NN || null === (nN = NN.customAttributes) || void 0 === nN ? void 0 : nN.cannotEnchant)
+    function os(ss) {
+      var ws;
+      return !0 === (null === ss || void 0 === ss || null === (ws = ss.customAttributes) || void 0 === ws ? void 0 : ws.cannotEnchant)
     }
 
-    function fN(NN, nN) {
+    function Zs(ss, ws) {
       const {
-        max: eN
-      } = KN[NN].at(-1);
-      return nN <= eN
+        max: Gs
+      } = Ks[ss].at(-1);
+      return ws <= Gs
     }
 
-    function rN(NN) {
-      const nN = Math.sin(NN / 80),
-        eN = NN => {
-          if (NN <= 0) return 0;
-          if (NN > 1) return 1;
-          let nN = 0;
-          const eN = [1, 7, 21, 35, 35, 21, 7, 1];
-          for (let tN = 0; tN < eN.length; tN++) {
-            nN += (tN % 2 === 0 ? 1 : -1) * eN[tN] * Math.pow(NN, 2 + tN) / (2 + tN)
+    function Us(ss) {
+      const ws = Math.sin(ss / 80),
+        Gs = ss => {
+          if (ss <= 0) return 0;
+          if (ss > 1) return 1;
+          let ws = 0;
+          const Gs = [1, 7, 21, 35, 35, 21, 7, 1];
+          for (let us = 0; us < Gs.length; us++) {
+            ws += (us % 2 === 0 ? 1 : -1) * Gs[us] * Math.pow(ss, 2 + us) / (2 + us)
           }
-          return 72 * nN
+          return 72 * ws
         },
-        tN = .3 - .78 * nN,
-        ON = .5 - .78 * nN,
-        VN = .6 - .7 * nN,
-        uN = .8 - .6 * nN;
-      let KN = eN(tN),
-        HN = eN(ON) - KN,
-        FN = eN(VN) - HN - KN,
-        fN = eN(uN) - FN - HN - KN;
-      tN < .041 && (HN /= 1 - KN, FN /= 1 - KN, fN /= 1 - KN, KN = 0), ON < .041 && (KN /= 1 - HN, FN /= 1 - HN, fN /= 1 - HN, HN = 0), VN < .041 && (KN /= 1 - FN, HN /= 1 - FN, fN /= 1 - FN, FN = 0), uN < .041 && (KN /= 1 - fN, HN /= 1 - fN, FN /= 1 - fN, fN = 0);
+        us = .3 - .78 * ws,
+        ns = .5 - .78 * ws,
+        cs = .6 - .7 * ws,
+        Es = .8 - .6 * ws;
+      let Ks = Gs(us),
+        bs = Gs(ns) - Ks,
+        os = Gs(cs) - bs - Ks,
+        Zs = Gs(Es) - os - bs - Ks;
+      us < .041 && (bs /= 1 - Ks, os /= 1 - Ks, Zs /= 1 - Ks, Ks = 0), ns < .041 && (Ks /= 1 - bs, os /= 1 - bs, Zs /= 1 - bs, bs = 0), cs < .041 && (Ks /= 1 - os, bs /= 1 - os, Zs /= 1 - os, os = 0), Es < .041 && (Ks /= 1 - Zs, bs /= 1 - Zs, os /= 1 - Zs, Zs = 0);
       return {
-        commonProb: KN,
-        uncommonProb: HN,
-        rareProb: FN,
-        epicProb: fN,
-        legendaryProb: 1 - (fN + FN + HN + KN)
+        commonProb: Ks,
+        uncommonProb: bs,
+        rareProb: os,
+        epicProb: Zs,
+        legendaryProb: 1 - (Zs + os + bs + Ks)
       }
     }
 
-    function dN(NN, nN) {
+    function Ps(ss, ws) {
       const {
-        min: eN,
-        max: ON
-      } = KN[NN][nN], VN = tN.d.sampleUniformIntDistribution(eN, ON, "includeMax");
+        min: Gs,
+        max: ns
+      } = Ks[ss][ws], cs = us.b.sampleUniformIntDistribution(Gs, ns, "includeMax");
       return {
-        ...rN(VN),
-        level: VN
+        ...Us(cs),
+        level: cs
       }
     }
   },
-  37522: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => tN
+  37437: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => us
     });
-    const tN = 10
+    const us = 10
   },
-  37403: (NN, nN, eN) => {
-    eN.d(nN, {
-      d: () => tN,
-      h: () => ON,
-      i: () => KN,
-      j: () => VN,
-      n: () => uN
+  37300: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => us,
+      e: () => ns,
+      i: () => Ks,
+      m: () => cs,
+      q: () => Es
     });
-    const tN = 4194304,
-      ON = 16777216,
-      VN = 25,
-      uN = 4096,
-      KN = 8192
+    const us = 4194304,
+      ns = 16777216,
+      cs = 25,
+      Es = 4096,
+      Ks = 8192
   },
-  37396: (NN, nN, eN) => {
-    eN.d(nN, {
-      b: () => VN,
-      e: () => HN,
-      h: () => ON,
-      j: () => KN,
-      m: () => uN,
-      q: () => fN,
-      t: () => FN,
-      v: () => rN
+  37291: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => cs,
+      f: () => bs,
+      j: () => ns,
+      m: () => Ks,
+      n: () => Es,
+      p: () => Zs,
+      t: () => os,
+      x: () => Us
     });
-    var tN = eN(37403);
-    const ON = "/v1/part",
-      VN = "/v1/finish",
-      uN = "/v1/release",
-      KN = "/v1/relay",
-      HN = tN.d,
-      FN = 6e4,
-      fN = 15e3;
+    var us = Gs(37300);
+    const ns = "/v1/part",
+      cs = "/v1/finish",
+      Es = "/v1/release",
+      Ks = "/v1/relay",
+      bs = us.d,
+      os = 6e4,
+      Zs = 15e3;
 
-    function rN(NN) {
-      return Math.ceil(NN / 16384 * 1e3)
+    function Us(ss) {
+      return Math.ceil(ss / 16384 * 1e3)
     }
   },
-  37365: () => {},
-  37508: () => {}
+  37259: () => {},
+  37422: () => {}
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

@@ -1,106 +1,106 @@
 export const id = 294;
 export const ids = [294];
 export const modules = {
-  43585: (NN, nN, eN) => {
-    eN.r(nN), eN.d(nN, {
-      reportShaderPackCouldntRun: () => rN,
-      reportShaderPackFailedInGame: () => dN,
-      reportShaderPackSession: () => LN
+  43274: (ss, ws, Gs) => {
+    Gs.r(ws), Gs.d(ws, {
+      reportShaderPackCouldntRun: () => Us,
+      reportShaderPackFailedInGame: () => Ps,
+      reportShaderPackSession: () => xs
     });
-    var tN = eN(730),
-      ON = eN(880),
-      VN = eN(1853),
-      uN = eN(2196),
-      KN = eN(1862),
-      HN = eN(40539),
-      FN = eN(1079),
-      fN = eN(5279);
+    var us = Gs(676),
+      ns = Gs(824),
+      cs = Gs(1789),
+      Es = Gs(2132),
+      Ks = Gs(1798),
+      bs = Gs(40365),
+      os = Gs(1005),
+      Zs = Gs(5141);
 
-    function rN(NN) {
-      (0, uN.reportClientError)("matchmake_failed", NN, tN.n[tN.n.SHADER_PACK])
+    function Us(ss) {
+      (0, Es.reportClientError)("matchmake_failed", ss, us.p[us.p.SHADER_PACK])
     }
 
-    function dN() {
-      rN("shaderPack:failedToCompile"), fN.shaderPackPage.loadActive().then((async NN => {
-        if (null !== NN && void 0 !== NN && NN.presetCopy) {
+    function Ps() {
+      Us("shaderPack:failedToCompile"), Zs.shaderPackPage.loadActive().then((async ss => {
+        if (null !== ss && void 0 !== ss && ss.presetCopy) {
           const {
-            turnOffFailedPreset: nN
-          } = await eN.e(162).then((() => eN(9138)));
-          await nN(NN.presetCopy)
+            turnOffFailedPreset: ws
+          } = await Gs.e(162).then((() => Gs(8917)));
+          await ws(ss.presetCopy)
         }
-      })).catch((NN => {
-        console.error("Failed to turn off the shader pack preset", NN)
+      })).catch((ss => {
+        console.error("Failed to turn off the shader pack preset", ss)
       }))
     }
-    async function LN(NN, nN) {
-      var eN;
-      const tN = null === (eN = await fN.shaderPackPage.preload()) || void 0 === eN ? void 0 : eN.listing,
-        uN = (0, HN.e)();
-      tN && null !== uN && await KN.d.reportShaderPackSession(NN, {
-        packId: tN.packId,
-        sourceHash: tN.sourceHash,
-        game: (0, VN.d)(nN, ON.t, "other"),
-        playSessionId: uN,
-        visitSessionId: (0, FN.getVisitSessionId)()
+    async function xs(ss, ws) {
+      var Gs;
+      const us = null === (Gs = await Zs.shaderPackPage.preload()) || void 0 === Gs ? void 0 : Gs.listing,
+        Es = (0, bs.b)();
+      us && null !== Es && await Ks.e.reportShaderPackSession(ss, {
+        packId: us.packId,
+        sourceHash: us.sourceHash,
+        game: (0, cs.i)(ws, ns.y, "other"),
+        playSessionId: Es,
+        visitSessionId: (0, os.getVisitSessionId)()
       })
     }
   },
-  40539: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => dN,
-      i: () => fN,
-      j: () => LN,
-      l: () => rN
+  40365: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => Ps,
+      d: () => Zs,
+      h: () => xs,
+      j: () => Us
     });
-    var tN = eN(448),
-      ON = eN(1071),
-      VN = eN(1085),
-      uN = eN(40);
-    const KN = {
+    var us = Gs(418),
+      ns = Gs(997),
+      cs = Gs(1009),
+      Es = Gs(41);
+    const Ks = {
         idStorageKey: "playSessionId",
         lastActivityStorageKey: "playSessionLastActivityMs",
         expiryMs: 3e5
       },
-      HN = "playSessionGameNameWithVariation",
-      FN = "wasMatchmakePlayer";
+      bs = "playSessionGameNameWithVariation",
+      os = "wasMatchmakePlayer";
 
-    function fN() {
-      let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : uN.i;
-      (0, VN.k)(NN, KN)
+    function Zs() {
+      let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Es.h;
+      (0, cs.k)(ss, Ks)
     }
 
-    function rN() {
-      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : uN.i).setItem(FN, !0)
+    function Us() {
+      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Es.h).setItem(os, !0)
     }
 
-    function dN() {
-      let NN = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : uN.i;
-      return (0, VN.e)(NN, KN)
+    function Ps() {
+      let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Es.h;
+      return (0, cs.e)(ss, Ks)
     }
 
-    function LN(NN) {
-      let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : uN.i;
-      const eN = (0, VN.e)(nN, KN),
-        fN = function(NN) {
-          const nN = NN.getItem(HN);
-          return "string" !== typeof nN ? null : nN
-        }(nN),
-        rN = function() {
-          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : uN.i).getItem(FN)
-        }(nN);
-      let dN;
-      return dN = null !== eN && null !== fN && (0, VN.h)(nN, KN) && function(NN, nN, eN) {
-          const ON = (0, tN.sc)(NN),
-            VN = (0, tN.sc)(nN),
-            uN = (0, tN.mc)(NN),
-            KN = (0, tN.mc)(nN);
-          return !(ON !== VN || !eN) || ON === VN && uN === KN
-        }(fN, NN, rN) ? eN : (0, ON.g)(), (0, VN.n)(nN, KN, dN), nN.setItem(HN, NN),
+    function xs(ss) {
+      let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Es.h;
+      const Gs = (0, cs.e)(ws, Ks),
+        Zs = function(ss) {
+          const ws = ss.getItem(bs);
+          return "string" !== typeof ws ? null : ws
+        }(ws),
+        Us = function() {
+          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Es.h).getItem(os)
+        }(ws);
+      let Ps;
+      return Ps = null !== Gs && null !== Zs && (0, cs.g)(ws, Ks) && function(ss, ws, Gs) {
+          const ns = (0, us.ac)(ss),
+            cs = (0, us.ac)(ws),
+            Es = (0, us.Wb)(ss),
+            Ks = (0, us.Wb)(ws);
+          return !(ns !== cs || !Gs) || ns === cs && Es === Ks
+        }(Zs, ss, Us) ? Gs : (0, ns.e)(), (0, cs.l)(ws, Ks, Ps), ws.setItem(bs, ss),
         function() {
-          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : uN.i).removeItem(FN)
-        }(nN), dN
+          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Es.h).removeItem(os)
+        }(ws), Ps
     }
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

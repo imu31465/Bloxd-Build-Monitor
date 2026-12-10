@@ -1,272 +1,272 @@
 export const id = 107;
 export const ids = [107, 123];
 export const modules = {
-    7261: (NN, nN, eN) => {
-      eN.d(nN, {
-        d: () => TN,
-        f: () => hN
+    7107: (ss, ws, Gs) => {
+      Gs.d(ws, {
+        d: () => Qs,
+        g: () => Ms
       });
-      var tN = eN(1354),
-        ON = eN.n(tN),
-        VN = eN(77),
-        uN = eN(1441),
-        KN = eN(7265),
-        HN = eN(2386),
-        FN = eN(4004),
-        fN = eN(7273),
-        rN = eN(1521);
-      const dN = new WeakMap;
-      let LN = 0;
+      var us = Gs(1294),
+        ns = Gs.n(us),
+        cs = Gs(67),
+        Es = Gs(1389),
+        Ks = Gs(7115),
+        bs = Gs(2277),
+        os = Gs(3882),
+        Zs = Gs(7121),
+        Us = Gs(1481);
+      const Ps = new WeakMap;
+      let xs = 0;
 
-      function BN(NN) {
-        let nN = dN.get(NN);
-        return void 0 === nN && (nN = LN++, dN.set(NN, nN)), nN
+      function qs(ss) {
+        let ws = Ps.get(ss);
+        return void 0 === ws && (ws = xs++, Ps.set(ss, ws)), ws
       }
 
-      function jN(NN) {
+      function ks(ss) {
         let {
-          piece: nN
-        } = NN;
-        return "space" === nN.kind ? (0, rN.jsx)(rN.Fragment, {
-          children: nN.text
-        }) : (0, rN.jsx)("span", {
+          piece: ws
+        } = ss;
+        return "space" === ws.kind ? (0, Us.jsx)(Us.Fragment, {
+          children: ws.text
+        }) : (0, Us.jsx)("span", {
           className: "DialogueWord",
           style: {
-            "--word-delay": `${nN.delayMs}ms`
+            "--word-delay": `${ws.delayMs}ms`
           },
-          children: (0, rN.jsx)(KN.d, {
-            text: "icon" === nN.kind ? `[[${nN.icon}]]` : nN.text
+          children: (0, Us.jsx)(Ks.d, {
+            text: "icon" === ws.kind ? `[[${ws.icon}]]` : ws.text
           })
         })
       }
 
-      function TN(NN) {
+      function Qs(ss) {
         let {
-          display: nN
-        } = NN;
+          display: ws
+        } = ss;
         const {
-          selectedLanguage: eN
-        } = (0, uN.D)(), tN = (0, VN.useMemo)((() => (0, fN.c)((0, fN.e)(nN).plan.pieces)), [nN, eN.code]);
-        return (0, rN.jsxs)("div", {
-          className: ON()("Dialogue", {
-            DialogueAnimateIn: !1 !== nN.animateIn
+          selectedLanguage: Gs
+        } = (0, Es.B)(), us = (0, cs.useMemo)((() => (0, Zs.e)((0, Zs.h)(ws).plan.pieces)), [ws, Gs.code]);
+        return (0, Us.jsxs)("div", {
+          className: ns()("Dialogue", {
+            DialogueAnimateIn: !1 !== ws.animateIn
           }),
-          children: [nN.speakerName && (0, rN.jsx)(HN.b, {
-            text: nN.speakerName,
+          children: [ws.speakerName && (0, Us.jsx)(bs.b, {
+            text: ws.speakerName,
             className: "DialogueSpeaker"
-          }), (0, rN.jsx)("p", {
+          }), (0, Us.jsx)("p", {
             className: "DialogueLine",
-            children: tN.map(((NN, nN) => 1 === NN.length && "space" === NN[0].kind ? NN[0].text : (0, rN.jsx)("span", {
+            children: us.map(((ss, ws) => 1 === ss.length && "space" === ss[0].kind ? ss[0].text : (0, Us.jsx)("span", {
               className: "DialogueGlue",
-              children: NN.map(((NN, nN) => (0, rN.jsx)(jN, {
-                piece: NN
-              }, nN)))
-            }, nN)))
+              children: ss.map(((ss, ws) => (0, Us.jsx)(ks, {
+                piece: ss
+              }, ws)))
+            }, ws)))
           })]
         })
       }
-      const hN = (0, VN.memo)((function() {
-        const NN = (0, FN.k)("dialogue");
-        return (0, rN.jsx)("div", {
+      const Ms = (0, cs.memo)((function() {
+        const ss = (0, os.i)("dialogue");
+        return (0, Us.jsx)("div", {
           className: "DialogueAnchor",
           "data-camera-keeper": "",
           role: "status",
           "aria-live": "polite",
           "aria-atomic": "true",
-          children: NN && (0, rN.jsx)(TN, {
-            display: NN
-          }, BN(NN))
+          children: ss && (0, Us.jsx)(Qs, {
+            display: ss
+          }, qs(ss))
         })
       }))
     },
-    7124: (NN, nN, eN) => {
-        eN.r(nN), eN.d(nN, {
-          default: () => eu
+    6987: (ss, ws, Gs) => {
+        Gs.r(ws), Gs.d(ws, {
+          default: () => nE
         });
-        var tN = eN(77),
-          ON = eN(1354),
-          VN = eN.n(ON),
-          uN = eN(1880),
-          KN = eN(1886),
-          HN = eN(21),
-          FN = eN(99),
-          fN = eN(7127),
-          rN = eN(7140),
-          dN = eN(7149),
-          LN = eN(4955),
-          BN = eN(1521);
-        const jN = "/textures/docs/icons";
+        var us = Gs(67),
+          ns = Gs(1294),
+          cs = Gs.n(ns),
+          Es = Gs(1822),
+          Ks = Gs(1826),
+          bs = Gs(22),
+          os = Gs(81),
+          Zs = Gs(6991),
+          Us = Gs(7e3),
+          Ps = Gs(7002),
+          xs = Gs(4814),
+          qs = Gs(1481);
+        const ks = "/textures/docs/icons";
 
-        function TN(NN) {
+        function Qs(ss) {
           let {
-            name: nN,
-            isTinted: eN,
-            className: tN,
-            style: ON
-          } = NN;
-          const uN = `${jN}/${nN}.png`;
-          return eN ? (0, BN.jsxs)("span", {
-            className: VN()("DocsPixelIcon", "Tinted", tN),
+            name: ws,
+            isTinted: Gs,
+            className: us,
+            style: ns
+          } = ss;
+          const Es = `${ks}/${ws}.png`;
+          return Gs ? (0, qs.jsxs)("span", {
+            className: cs()("DocsPixelIcon", "Tinted", us),
             "aria-hidden": "true",
-            style: ON,
-            children: [(0, BN.jsx)("span", {
+            style: ns,
+            children: [(0, qs.jsx)("span", {
               className: "DocsPixelIconTint",
               style: {
-                maskImage: `url("${uN}")`,
-                WebkitMaskImage: `url("${uN}")`
+                maskImage: `url("${Es}")`,
+                WebkitMaskImage: `url("${Es}")`
               }
-            }), (0, BN.jsx)("img", {
-              src: uN,
+            }), (0, qs.jsx)("img", {
+              src: Es,
               alt: ""
             })]
-          }) : (0, BN.jsx)("img", {
-            className: VN()("DocsPixelIcon", tN),
-            src: uN,
+          }) : (0, qs.jsx)("img", {
+            className: cs()("DocsPixelIcon", us),
+            src: Es,
             alt: "",
             "aria-hidden": "true",
-            style: ON
+            style: ns
           })
         }
-        const hN = 1500;
+        const Ms = 1500;
 
-        function RN() {
-          const [NN, nN] = (0, tN.useState)(null);
-          (0, tN.useEffect)((() => {
-            if (null === NN) return;
-            const eN = setTimeout((() => {
-              nN(null)
-            }), hN);
+        function ls() {
+          const [ss, ws] = (0, us.useState)(null);
+          (0, us.useEffect)((() => {
+            if (null === ss) return;
+            const Gs = setTimeout((() => {
+              ws(null)
+            }), Ms);
             return () => {
-              clearTimeout(eN)
+              clearTimeout(Gs)
             }
-          }), [NN]);
-          return [NN, NN => {
-            (0, LN.d)(NN).then((() => {
-              nN({
-                text: NN,
+          }), [ss]);
+          return [ss, ss => {
+            (0, xs.f)(ss).then((() => {
+              ws({
+                text: ss,
                 failed: !1
               })
-            }), (eN => {
-              console.error("Could not copy to the clipboard", eN), nN({
-                text: NN,
+            }), (Gs => {
+              console.error("Could not copy to the clipboard", Gs), ws({
+                text: ss,
                 failed: !0
               })
             }))
           }]
         }
 
-        function XN(NN) {
+        function Cs(ss) {
           let {
-            text: nN,
-            label: eN,
-            className: tN
-          } = NN;
-          const [ON, uN] = RN(), KN = !1 === (null === ON || void 0 === ON ? void 0 : ON.failed);
-          return (0, BN.jsxs)("button", {
+            text: ws,
+            label: Gs,
+            className: us
+          } = ss;
+          const [ns, Es] = ls(), Ks = !1 === (null === ns || void 0 === ns ? void 0 : ns.failed);
+          return (0, qs.jsxs)("button", {
             type: "button",
-            className: VN()("DocsCopyButton", tN, {
-              Copied: KN
+            className: cs()("DocsCopyButton", us, {
+              Copied: Ks
             }),
             title: "Copy to clipboard",
-            "aria-label": eN ? void 0 : `Copy ${nN}`,
-            onClick: NN => {
-              NN.stopPropagation(), uN(nN)
+            "aria-label": Gs ? void 0 : `Copy ${ws}`,
+            onClick: ss => {
+              ss.stopPropagation(), Es(ws)
             },
-            children: [(0, BN.jsx)(TN, {
-              name: KN ? "check" : "copy"
-            }), eN && (0, BN.jsx)("span", {
-              children: KN ? "Copied" : null !== ON && void 0 !== ON && ON.failed ? "Copy failed" : eN
+            children: [(0, qs.jsx)(Qs, {
+              name: Ks ? "check" : "copy"
+            }), Gs && (0, qs.jsx)("span", {
+              children: Ks ? "Copied" : null !== ns && void 0 !== ns && ns.failed ? "Copy failed" : Gs
             })]
           })
         }
-        fN.c.registerLanguage("javascript", rN.e), fN.c.registerLanguage("typescript", dN.d);
-        const YN = {
+        Zs.d.registerLanguage("javascript", Us.e), Zs.d.registerLanguage("typescript", Ps.d);
+        const ms = {
             js: "javascript",
             ts: "typescript",
             javascript: "javascript",
             typescript: "typescript"
           },
-          gN = {
+          gs = {
             javascript: "JavaScript",
             typescript: "TypeScript"
           },
-          JN = 24;
+          rs = 24;
 
-        function iN(NN) {
+        function Ds(ss) {
           let {
-            code: nN,
-            lang: eN,
-            compact: ON = !1
-          } = NN;
-          const uN = (0, tN.useMemo)((() => function(NN, nN) {
-              const eN = YN[nN];
-              return eN ? fN.c.highlight(NN, {
-                language: eN
-              }).value : NN.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
-            }(nN, eN)), [nN, eN]),
-            KN = nN.split("\n").length,
-            HN = !ON && KN > JN + 6,
-            [FN, rN] = (0, tN.useState)(!1),
-            dN = YN[eN];
-          return (0, BN.jsxs)("div", {
-            className: VN()("DocsCodeBlock", {
-              Compact: ON,
-              Collapsed: HN && !FN
+            code: ws,
+            lang: Gs,
+            compact: ns = !1
+          } = ss;
+          const Es = (0, us.useMemo)((() => function(ss, ws) {
+              const Gs = ms[ws];
+              return Gs ? Zs.d.highlight(ss, {
+                language: Gs
+              }).value : ss.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+            }(ws, Gs)), [ws, Gs]),
+            Ks = ws.split("\n").length,
+            bs = !ns && Ks > rs + 6,
+            [os, Us] = (0, us.useState)(!1),
+            Ps = ms[Gs];
+          return (0, qs.jsxs)("div", {
+            className: cs()("DocsCodeBlock", {
+              Compact: ns,
+              Collapsed: bs && !os
             }),
-            children: [!ON && (0, BN.jsxs)("div", {
+            children: [!ns && (0, qs.jsxs)("div", {
               className: "DocsCodeBlockHeader",
-              children: [(0, BN.jsx)("span", {
+              children: [(0, qs.jsx)("span", {
                 className: "DocsCodeBlockLanguage",
-                children: dN ? gN[dN] : "Text"
-              }), (0, BN.jsx)(XN, {
-                text: nN,
+                children: Ps ? gs[Ps] : "Text"
+              }), (0, qs.jsx)(Cs, {
+                text: ws,
                 label: "Copy"
               })]
-            }), (0, BN.jsx)("pre", {
-              children: (0, BN.jsx)("code", {
+            }), (0, qs.jsx)("pre", {
+              children: (0, qs.jsx)("code", {
                 className: "hljs",
                 dangerouslySetInnerHTML: {
-                  __html: uN
+                  __html: Es
                 }
               })
-            }), HN && (0, BN.jsxs)("button", {
+            }), bs && (0, qs.jsxs)("button", {
               type: "button",
               className: "DocsCodeBlockExpand",
-              "aria-expanded": FN,
+              "aria-expanded": os,
               onClick: () => {
-                rN(!FN)
+                Us(!os)
               },
-              children: [(0, BN.jsx)(TN, {
-                name: FN ? "chevron-up" : "chevron-down"
-              }), FN ? "Show less" : `Show all ${KN} lines`]
+              children: [(0, qs.jsx)(Qs, {
+                name: os ? "chevron-up" : "chevron-down"
+              }), os ? "Show less" : `Show all ${Ks} lines`]
             })]
           })
         }
-        var wN = eN(7171);
-        var ZN = eN(7158);
-        const bN = /^(?:export\s+)?(?:declare\s+)?(?:type|interface|enum|const enum)\s+([A-Za-z_$][\w$]*)/;
+        var ys = Gs(7030);
+        var Fs = Gs(7005);
+        const zs = /^(?:export\s+)?(?:declare\s+)?(?:type|interface|enum|const enum)\s+([A-Za-z_$][\w$]*)/;
 
-        function GN(NN) {
-          const nN = new Map;
-          let eN, tN = [],
-            ON = !1;
-          const VN = () => {
-            eN && nN.set(eN.name, eN.lines.join("\n").trimEnd())
+        function Os(ss) {
+          const ws = new Map;
+          let Gs, us = [],
+            ns = !1;
+          const cs = () => {
+            Gs && ws.set(Gs.name, Gs.lines.join("\n").trimEnd())
           };
-          for (const uN of NN.split("\n")) {
-            const NN = uN.match(bN);
-            ON || uN.startsWith("/*") ? (ON || (VN(), eN = void 0), tN.push(uN), ON = !uN.includes("*/")) : NN ? (VN(), eN = {
-              name: NN[1],
-              lines: [...tN, uN]
-            }, tN = []) : eN && (uN.startsWith(" ") || uN.startsWith("\t") || /^[}\])|]/.test(uN)) ? eN.lines.push(uN) : eN && "" !== uN.trim() && (VN(), eN = void 0)
+          for (const Es of ss.split("\n")) {
+            const ss = Es.match(zs);
+            ns || Es.startsWith("/*") ? (ns || (cs(), Gs = void 0), us.push(Es), ns = !Es.includes("*/")) : ss ? (cs(), Gs = {
+              name: ss[1],
+              lines: [...us, Es]
+            }, us = []) : Gs && (Es.startsWith(" ") || Es.startsWith("\t") || /^[}\])|]/.test(Es)) ? Gs.lines.push(Es) : Gs && "" !== Es.trim() && (cs(), Gs = void 0)
           }
-          return VN(), nN
+          return cs(), ws
         }
 
-        function sN(NN) {
-          return "methods" === NN || "callbacks" === NN || "settings" === NN
+        function Is(ss) {
+          return "methods" === ss || "callbacks" === ss || "settings" === ss
         }
-        const cN = {
+        const es = {
             readme: {
               icon: "code-block",
               summary: "Code blocks, boards and World Code, and the globals your code can use.",
@@ -302,25 +302,25 @@ export const modules = {
               icon: "player",
               summary: "Per-player options such as speed, health and camera.",
               layout: "settings",
-              setterSnippet: (NN, nN) => `api.setClientOption(playerId, "${NN}", ${nN})`
+              setterSnippet: (ss, ws) => `api.setClientOption(playerId, "${ss}", ${ws})`
             },
             entitySettings: {
               icon: "eye",
               summary: "How one player sees and interacts with another entity.",
               layout: "settings",
-              setterSnippet: (NN, nN) => `api.setOtherEntitySetting(playerId, targetedEntityId, "${NN}", ${nN})`
+              setterSnippet: (ss, ws) => `api.setOtherEntitySetting(playerId, targetedEntityId, "${ss}", ${ws})`
             },
             mobSettings: {
               icon: "mob",
               summary: "Health, movement, combat and AI settings for mobs.",
               layout: "settings",
-              setterSnippet: (NN, nN) => `api.setMobSetting(mobId, "${NN}", ${nN})`
+              setterSnippet: (ss, ws) => `api.setMobSetting(mobId, "${ss}", ${ws})`
             },
             vehicleSettings: {
               icon: "car",
               summary: "Movement, physics and camera settings for vehicles.",
               layout: "settings",
-              setterSnippet: (NN, nN) => `api.setVehicleSetting(vehicleId, "${NN}", ${nN})`
+              setterSnippet: (ss, ws) => `api.setVehicleSetting(vehicleId, "${ss}", ${ws})`
             },
             meshEntities: {
               icon: "mesh",
@@ -377,7 +377,7 @@ export const modules = {
               gallery: "items"
             }
           },
-          oN = {
+          Bs = {
             Variations: {
               icon: "layers",
               summary: "Alternate versions of a custom game, and matchmaking players between them."
@@ -404,20 +404,20 @@ export const modules = {
             }
           };
 
-        function yN(NN) {
-          return NN.replace(/([a-z])([A-Z])/g, "$1-$2").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "")
+        function Hs(ss) {
+          return ss.replace(/([a-z])([A-Z])/g, "$1-$2").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "")
         }
 
-        function CN(NN) {
-          let nN = !1;
-          return NN.split("\n").map((NN => (NN.startsWith("```") && (nN = !nN), !nN && /^#{3,} /.test(NN) ? NN.slice(1) : NN))).join("\n")
+        function Ts(ss) {
+          let ws = !1;
+          return ss.split("\n").map((ss => (ss.startsWith("```") && (ws = !ws), !ws && /^#{3,} /.test(ss) ? ss.slice(1) : ss))).join("\n")
         }
 
-        function MN(NN) {
-          return "readme" === NN ? "getting-started" : yN(NN)
+        function hs(ss) {
+          return "readme" === ss ? "getting-started" : Hs(ss)
         }
-        const DN = "## Glossary of Referenced Types";
-        const pN = [{
+        const Ss = "## Glossary of Referenced Types";
+        const ts = [{
             id: "welcome",
             slug: "",
             title: "Welcome",
@@ -425,28 +425,28 @@ export const modules = {
             summary: "Run JavaScript in Bloxd, from a single block to a whole custom game.",
             layout: "article",
             markdown: "# Welcome to the Bloxd Code API\n\nWrite JavaScript that runs inside Bloxd: make a block launch players into the sky, give your world its own shop, or build a whole custom game with rounds, teams and a winner.\n\n## New to coding in Bloxd?\n\nStart with [Getting started](#readme), which explains code blocks, boards and World Code, and where each one runs. Then copy something from [Snippets](#snippets) into a code block and change it to see what happens.\n\n## Building a game\n\n[Callbacks](#callbacks) let your World Code react to players joining, chatting, breaking blocks and more. The [How-Tos](#howTo) walk through bigger features step by step, from plugins to a complete team game.\n\n## Looking something up\n\nThe [API Reference](#apiReference) lists every method on `api`. Settings for players, entities, mobs and vehicles each have their own page, and the Assets pages list every block, item, sound, particle, icon and skin name you can use. Press Ctrl K, or \u2318 K on a Mac, to search all of it.\n\n## What's new\n\nThe [Changelog](#changelog) lists what has changed in the Code API, newest first.\n\n## Get help\n\nAsk questions, report problems and suggest features on [our Discord](https://discord.gg/playbloxd)."
-          }, ...ZN.b.flatMap((NN => {
-            const nN = {
-              id: NN.id,
-              slug: MN(NN.id),
-              title: NN.title,
-              markdown: NN.content,
-              ...cN[NN.id]
+          }, ...Fs.d.flatMap((ss => {
+            const ws = {
+              id: ss.id,
+              slug: hs(ss.id),
+              title: ss.title,
+              markdown: ss.content,
+              ...es[ss.id]
             };
-            if ("readme" === NN.id) return function(NN) {
-              const nN = NN.markdown.indexOf(DN),
-                eN = NN.markdown.indexOf("\n```", nN),
-                tN = NN.markdown.indexOf("\n```", eN + 1);
-              if (-1 === nN || -1 === eN || -1 === tN) throw new Error(`Getting started has no "${DN}" section with a code block`);
-              const ON = NN.markdown.slice(nN + 31, eN).trim(),
-                VN = [...GN(NN.markdown.slice(NN.markdown.indexOf("\n", eN + 1) + 1, tN))].map((NN => {
-                  let [nN, eN] = NN;
-                  return `## ${nN}\n\n\`\`\`ts\n${eN}\n\`\`\`\n`
+            if ("readme" === ss.id) return function(ss) {
+              const ws = ss.markdown.indexOf(Ss),
+                Gs = ss.markdown.indexOf("\n```", ws),
+                us = ss.markdown.indexOf("\n```", Gs + 1);
+              if (-1 === ws || -1 === Gs || -1 === us) throw new Error(`Getting started has no "${Ss}" section with a code block`);
+              const ns = ss.markdown.slice(ws + 31, Gs).trim(),
+                cs = [...Os(ss.markdown.slice(ss.markdown.indexOf("\n", Gs + 1) + 1, us))].map((ss => {
+                  let [ws, Gs] = ss;
+                  return `## ${ws}\n\n\`\`\`ts\n${Gs}\n\`\`\`\n`
                 })),
-                uN = NN.markdown.slice(NN.markdown.indexOf("\n", tN + 1) + 1);
+                Es = ss.markdown.slice(ss.markdown.indexOf("\n", us + 1) + 1);
               return [{
-                ...NN,
-                markdown: `${NN.markdown.slice(0,nN)}${uN}`
+                ...ss,
+                markdown: `${ss.markdown.slice(0,ws)}${Es}`
               }, {
                 id: "types",
                 slug: "types",
@@ -454,57 +454,57 @@ export const modules = {
                 icon: "tag",
                 summary: "The types the API Reference's parameters and return values refer to.",
                 layout: "article",
-                markdown: `# Types\n\n${ON}\n\n${VN.join("\n")}`
+                markdown: `# Types\n\n${ns}\n\n${cs.join("\n")}`
               }]
-            }(nN);
-            if ("howTo" === NN.id) {
+            }(ws);
+            if ("howTo" === ss.id) {
               const {
-                parent: NN,
-                guides: eN
-              } = function(NN) {
-                const [nN, ...eN] = NN.markdown.split(/^(?=## )/m), tN = [nN], ON = [];
-                for (const uN of eN) {
-                  var VN;
-                  const nN = uN.indexOf("\n"),
-                    eN = uN.slice(3, nN).trim(),
-                    KN = uN.slice(nN + 1);
-                  if (!KN.includes("```")) {
-                    tN.push(uN);
+                parent: ss,
+                guides: Gs
+              } = function(ss) {
+                const [ws, ...Gs] = ss.markdown.split(/^(?=## )/m), us = [ws], ns = [];
+                for (const Es of Gs) {
+                  var cs;
+                  const ws = Es.indexOf("\n"),
+                    Gs = Es.slice(3, ws).trim(),
+                    Ks = Es.slice(ws + 1);
+                  if (!Ks.includes("```")) {
+                    us.push(Es);
                     continue
                   }
-                  const HN = null !== (VN = oN[eN]) && void 0 !== VN ? VN : {
+                  const bs = null !== (cs = Bs[Gs]) && void 0 !== cs ? cs : {
                     icon: "lightbulb",
-                    summary: `How to use ${eN.toLowerCase()} in World Code.`
+                    summary: `How to use ${Gs.toLowerCase()} in World Code.`
                   };
-                  ON.push({
-                    id: `${NN.id}${eN.split(/[^A-Za-z0-9]+/).map((NN=>NN.charAt(0).toUpperCase()+NN.slice(1))).join("")}`,
-                    slug: `${NN.slug}-${yN(eN)}`,
-                    title: eN,
+                  ns.push({
+                    id: `${ss.id}${Gs.split(/[^A-Za-z0-9]+/).map((ss=>ss.charAt(0).toUpperCase()+ss.slice(1))).join("")}`,
+                    slug: `${ss.slug}-${Hs(Gs)}`,
+                    title: Gs,
                     layout: "article",
-                    sourceAnchor: (0, wN.p)(eN),
-                    markdown: `# ${eN}\n\n${CN(KN)}`,
-                    ...HN
+                    sourceAnchor: (0, ys.s)(Gs),
+                    markdown: `# ${Gs}\n\n${Ts(Ks)}`,
+                    ...bs
                   })
                 }
                 return {
                   parent: {
-                    ...NN,
-                    markdown: tN.join(""),
-                    childPageIds: ON.map((NN => NN.id))
+                    ...ss,
+                    markdown: us.join(""),
+                    childPageIds: ns.map((ss => ss.id))
                   },
-                  guides: ON
+                  guides: ns
                 }
-              }(nN);
-              return [NN, ...eN]
+              }(ws);
+              return [ss, ...Gs]
             }
-            return [nN]
+            return [ws]
           }))],
-          vN = [{
+          Rs = [{
             title: "Get started",
             pageIds: ["welcome", "readme", "snippets", "changelog"]
           }, {
             title: "How-Tos",
-            pageIds: ["howTo", ...pN.filter((NN => void 0 !== NN.sourceAnchor)).map((NN => NN.id))]
+            pageIds: ["howTo", ...ts.filter((ss => void 0 !== ss.sourceAnchor)).map((ss => ss.id))]
           }, {
             title: "Reference",
             pageIds: ["apiReference", "callbacks", "clientOptions", "types"]
@@ -519,42 +519,42 @@ export const modules = {
             pageIds: ["particles", "sounds", "icons", "skins", "blockNames", "itemNames"]
           }];
 
-        function IN(NN) {
-          return pN.find((nN => nN.id === NN))
+        function Ws(ss) {
+          return ts.find((ws => ws.id === ss))
         }
-        const SN = new Map;
+        const Vs = new Map;
 
-        function kN(NN) {
-          let nN = SN.get(NN.id);
-          return nN || (nN = (0, wN.u)(NN.markdown, "changelog" === NN.layout ? 3 : 2), SN.set(NN.id, nN)), nN
-        }
-
-        function UN(NN, nN) {
-          return kN(NN).sections.some((NN => NN.heading.anchor === nN || NN.blocks.some((NN => "heading" === NN.kind && NN.anchor === nN))))
+        function Ls(ss) {
+          let ws = Vs.get(ss.id);
+          return ws || (ws = (0, ys.x)(ss.markdown, "changelog" === ss.layout ? 3 : 2), Vs.set(ss.id, ws)), ws
         }
 
-        function QN(NN) {
-          const [nN, ...eN] = NN.replace(/^#/, "").split("-"), tN = pN.find((NN => NN.id === nN));
-          if (!tN) return null;
-          const ON = eN.length > 0 ? (0, wN.p)(eN.join("-")) : "";
-          for (const uN of null !== (VN = tN.childPageIds) && void 0 !== VN ? VN : []) {
-            var VN;
-            const NN = IN(uN);
-            if (NN.sourceAnchor === ON) return {
-              page: NN,
+        function ps(ss, ws) {
+          return Ls(ss).sections.some((ss => ss.heading.anchor === ws || ss.blocks.some((ss => "heading" === ss.kind && ss.anchor === ws))))
+        }
+
+        function vs(ss) {
+          const [ws, ...Gs] = ss.replace(/^#/, "").split("-"), us = ts.find((ss => ss.id === ws));
+          if (!us) return null;
+          const ns = Gs.length > 0 ? (0, ys.s)(Gs.join("-")) : "";
+          for (const Es of null !== (cs = us.childPageIds) && void 0 !== cs ? cs : []) {
+            var cs;
+            const ss = Ws(Es);
+            if (ss.sourceAnchor === ns) return {
+              page: ss,
               anchor: ""
             };
-            if (UN(NN, ON)) return {
-              page: NN,
-              anchor: ON
+            if (ps(ss, ns)) return {
+              page: ss,
+              anchor: ns
             }
           }
           return {
-            page: tN,
-            anchor: ON
+            page: us,
+            anchor: ns
           }
         }
-        const lN = {
+        const Ys = {
           Examples: {
             pageId: "snippets",
             anchor: ""
@@ -569,182 +569,182 @@ export const modules = {
           }
         };
 
-        function xN(NN, nN) {
-          let eN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
-          const tN = nN.slug ? `${NN}/${nN.slug}` : NN;
-          return eN ? `${tN}#${eN}` : tN
+        function as(ss, ws) {
+          let Gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
+          const us = ws.slug ? `${ss}/${ws.slug}` : ss;
+          return Gs ? `${us}#${Gs}` : us
         }
-        var aN = eN(7179);
-        const PN = /^export\s+(?:declare\s+)?(?:type|interface|enum|const enum|class)\s+([A-Za-z_$][\w$]*)/,
-          EN = new Set(["GameApi", "Console", "_TypeOf"]),
-          mN = 4;
+        var fs = Gs(7039);
+        const Ns = /^export\s+(?:declare\s+)?(?:type|interface|enum|const enum|class)\s+([A-Za-z_$][\w$]*)/,
+          Xs = new Set(["GameApi", "Console", "_TypeOf"]),
+          As = 4;
 
-        function WN(NN) {
-          let nN = NN.length;
-          for (; nN > 0 && "" === NN[nN - 1].trim();) nN--;
-          return NN.slice(0, nN)
+        function ds(ss) {
+          let ws = ss.length;
+          for (; ws > 0 && "" === ss[ws - 1].trim();) ws--;
+          return ss.slice(0, ws)
         }
 
-        function zN(NN) {
-          var nN;
-          const eN = WN(NN);
-          if (null === (nN = eN.at(-1)) || void 0 === nN || !nN.trimEnd().endsWith("*/")) return {
-            lines: eN,
+        function is(ss) {
+          var ws;
+          const Gs = ds(ss);
+          if (null === (ws = Gs.at(-1)) || void 0 === ws || !ws.trimEnd().endsWith("*/")) return {
+            lines: Gs,
             doc: ""
           };
-          const tN = eN.findLastIndex((NN => NN.startsWith("/**")));
-          return -1 === tN ? {
-            lines: eN,
+          const us = Gs.findLastIndex((ss => ss.startsWith("/**")));
+          return -1 === us ? {
+            lines: Gs,
             doc: ""
           } : {
-            lines: WN(eN.slice(0, tN)),
-            doc: eN.slice(tN).join("\n")
+            lines: ds(Gs.slice(0, us)),
+            doc: Gs.slice(us).join("\n")
           }
         }
 
-        function qN(NN) {
-          var nN;
-          const eN = NN.split("\n"),
-            tN = eN.flatMap(((NN, nN) => PN.test(NN) ? [nN] : []));
-          let ON = zN(eN.slice(0, null !== (nN = tN[0]) && void 0 !== nN ? nN : eN.length)).doc;
-          return tN.map(((NN, nN) => {
-            var VN;
-            const uN = zN(eN.slice(NN, null !== (VN = tN[nN + 1]) && void 0 !== VN ? VN : eN.length)),
-              KN = {
-                name: eN[NN].match(PN)[1],
-                doc: ON,
-                lines: uN.lines
+        function sw(ss) {
+          var ws;
+          const Gs = ss.split("\n"),
+            us = Gs.flatMap(((ss, ws) => Ns.test(ss) ? [ws] : []));
+          let ns = is(Gs.slice(0, null !== (ws = us[0]) && void 0 !== ws ? ws : Gs.length)).doc;
+          return us.map(((ss, ws) => {
+            var cs;
+            const Es = is(Gs.slice(ss, null !== (cs = us[ws + 1]) && void 0 !== cs ? cs : Gs.length)),
+              Ks = {
+                name: Gs[ss].match(Ns)[1],
+                doc: ns,
+                lines: Es.lines
               };
-            return ON = uN.doc, KN
+            return ns = Es.doc, Ks
           }))
         }
 
-        function AN(NN) {
-          var nN;
-          const eN = NN.match(/^readonly \[([\s\S]*)\]$/);
-          return eN ? null !== (nN = eN[1].match(/"(?:[^"\\]|\\.)*"/g)) && void 0 !== nN ? nN : [] : null
+        function ww(ss) {
+          var ws;
+          const Gs = ss.match(/^readonly \[([\s\S]*)\]$/);
+          return Gs ? null !== (ws = Gs[1].match(/"(?:[^"\\]|\\.)*"/g)) && void 0 !== ws ? ws : [] : null
         }
 
-        function Nn(NN) {
-          if (!NN.startsWith("{") || !NN.endsWith("}")) return null;
-          const nN = {
+        function Gw(ss) {
+          if (!ss.startsWith("{") || !ss.endsWith("}")) return null;
+          const ws = {
               keys: [],
               values: []
             },
-            eN = NN => {
-              const eN = NN.trim().match(/^(?:readonly\s+)?("[^"]*"|[\w$]+)\??:\s*([\s\S]*)$/);
-              eN && (nN.keys.push(eN[1].startsWith('"') ? eN[1] : `"${eN[1]}"`), nN.values.push(eN[2].trim()))
+            Gs = ss => {
+              const Gs = ss.trim().match(/^(?:readonly\s+)?("[^"]*"|[\w$]+)\??:\s*([\s\S]*)$/);
+              Gs && (ws.keys.push(Gs[1].startsWith('"') ? Gs[1] : `"${Gs[1]}"`), ws.values.push(Gs[2].trim()))
             };
-          let tN = 0,
-            ON = "";
-          for (const VN of NN.slice(1, -1)) "{[(".includes(VN) ? tN++ : "}])".includes(VN) && tN--, ";" === VN && 0 === tN ? (eN(ON), ON = "") : ON += VN;
-          return eN(ON), nN
+          let us = 0,
+            ns = "";
+          for (const cs of ss.slice(1, -1)) "{[(".includes(cs) ? us++ : "}])".includes(cs) && us--, ";" === cs && 0 === us ? (Gs(ns), ns = "") : ns += cs;
+          return Gs(ns), ws
         }
 
-        function nn(NN) {
-          return NN.length > mN ? `\n\t| ${NN.join("\n\t| ")}` : NN.join(" | ")
+        function uw(ss) {
+          return ss.length > As ? `\n\t| ${ss.join("\n\t| ")}` : ss.join(" | ")
         }
 
-        function en(NN, nN) {
-          const eN = function(NN, nN) {
-            return NN.replace(/\(_TypeOf\["([\w$]+)"\]\)\[keyof _TypeOf\["\1"\]\]/g, ((NN, eN) => {
-              var tN;
-              const ON = null === (tN = nN.get(eN)) || void 0 === tN ? void 0 : tN.object;
-              return ON ? nn(ON.values) : NN
-            })).replace(/\(_TypeOf\["([\w$]+)"\]\)\[[A-Za-z_$][\w$]*\]\[number\]/g, ((NN, eN) => {
-              var tN, ON;
-              const VN = null === (tN = nN.get(eN)) || void 0 === tN || null === (ON = tN.object) || void 0 === ON ? void 0 : ON.values.map(AN);
-              return null !== VN && void 0 !== VN && VN.every((NN => null !== NN)) ? nn([...new Set(VN.flat())]) : NN
-            })).replace(/\(_TypeOf\["([\w$]+)"\]\)\[number\]/g, ((NN, eN) => {
-              var tN;
-              const ON = null === (tN = nN.get(eN)) || void 0 === tN ? void 0 : tN.members;
-              return ON ? nn(ON) : NN
-            })).replace(/keyof _TypeOf\["([\w$]+)"\]/g, ((NN, eN) => {
-              var tN;
-              const ON = null === (tN = nN.get(eN)) || void 0 === tN ? void 0 : tN.object;
-              return ON ? nn(ON.keys) : NN
-            })).replace(/_TypeOf\["([\w$]+)"\]/g, ((NN, eN) => {
-              var tN, ON;
-              return null !== (tN = null === (ON = nN.get(eN)) || void 0 === ON ? void 0 : ON.text) && void 0 !== tN ? tN : NN
+        function nw(ss, ws) {
+          const Gs = function(ss, ws) {
+            return ss.replace(/\(_TypeOf\["([\w$]+)"\]\)\[keyof _TypeOf\["\1"\]\]/g, ((ss, Gs) => {
+              var us;
+              const ns = null === (us = ws.get(Gs)) || void 0 === us ? void 0 : us.object;
+              return ns ? uw(ns.values) : ss
+            })).replace(/\(_TypeOf\["([\w$]+)"\]\)\[[A-Za-z_$][\w$]*\]\[number\]/g, ((ss, Gs) => {
+              var us, ns;
+              const cs = null === (us = ws.get(Gs)) || void 0 === us || null === (ns = us.object) || void 0 === ns ? void 0 : ns.values.map(ww);
+              return null !== cs && void 0 !== cs && cs.every((ss => null !== ss)) ? uw([...new Set(cs.flat())]) : ss
+            })).replace(/\(_TypeOf\["([\w$]+)"\]\)\[number\]/g, ((ss, Gs) => {
+              var us;
+              const ns = null === (us = ws.get(Gs)) || void 0 === us ? void 0 : us.members;
+              return ns ? uw(ns) : ss
+            })).replace(/keyof _TypeOf\["([\w$]+)"\]/g, ((ss, Gs) => {
+              var us;
+              const ns = null === (us = ws.get(Gs)) || void 0 === us ? void 0 : us.object;
+              return ns ? uw(ns.keys) : ss
+            })).replace(/_TypeOf\["([\w$]+)"\]/g, ((ss, Gs) => {
+              var us, ns;
+              return null !== (us = null === (ns = ws.get(Gs)) || void 0 === ns ? void 0 : ns.text) && void 0 !== us ? us : ss
             }))
-          }(NN.lines.join("\n").replace(/^export\s+(?:declare\s+)?/, ""), nN);
-          return [NN.doc, eN].filter(Boolean).join("\n").replace(/\\(`|\$\{)/g, "$1").replace(/ +\n/g, "\n")
+          }(ss.lines.join("\n").replace(/^export\s+(?:declare\s+)?/, ""), ws);
+          return [ss.doc, Gs].filter(Boolean).join("\n").replace(/\\(`|\$\{)/g, "$1").replace(/ +\n/g, "\n")
         }
 
-        function tn(NN) {
-          const nN = qN(NN),
-            eN = function(NN) {
-              const nN = new Map,
-                eN = NN.find((NN => "_TypeOf" === NN.name));
-              let tN = null;
-              const ON = () => {
-                if (tN) {
-                  const NN = tN.lines.join("\n");
-                  nN.set(tN.name, {
-                    text: NN,
-                    members: AN(NN),
-                    object: Nn(NN)
+        function Ew(ss) {
+          const ws = sw(ss),
+            Gs = function(ss) {
+              const ws = new Map,
+                Gs = ss.find((ss => "_TypeOf" === ss.name));
+              let us = null;
+              const ns = () => {
+                if (us) {
+                  const ss = us.lines.join("\n");
+                  ws.set(us.name, {
+                    text: ss,
+                    members: ww(ss),
+                    object: Gw(ss)
                   })
                 }
               };
-              for (const VN of eN.lines.slice(1, -1)) {
-                const NN = VN.match(/^\t([\w$]+): (.+)$/);
-                NN ? (ON(), tN = {
-                  name: NN[1],
-                  lines: [NN[2]]
-                }) : tN && tN.lines.push(VN.replace(/^\t/, ""))
+              for (const cs of Gs.lines.slice(1, -1)) {
+                const ss = cs.match(/^\t([\w$]+): (.+)$/);
+                ss ? (ns(), us = {
+                  name: ss[1],
+                  lines: [ss[2]]
+                }) : us && us.lines.push(cs.replace(/^\t/, ""))
               }
-              return ON(), nN
-            }(nN),
-            tN = new Map;
-          for (const ON of nN) EN.has(ON.name) || tN.has(ON.name) || tN.set(ON.name, en(ON, eN));
-          return tN
+              return ns(), ws
+            }(ws),
+            us = new Map;
+          for (const ns of ws) Xs.has(ns.name) || us.has(ns.name) || us.set(ns.name, nw(ns, Gs));
+          return us
         }
-        let On, Vn, un;
+        let Jw, Kw, jw;
 
-        function Kn() {
-          return Vn ??= function(NN) {
-            const nN = qN(NN).find((NN => "GameApi" === NN.name)),
-              eN = new Map,
-              tN = nN.lines;
-            for (let VN = 0; VN < tN.length; VN++) {
-              var ON;
-              if (!tN[VN].trimStart().startsWith("/**")) continue;
-              const NN = VN;
-              for (; VN < tN.length && !tN[VN].includes("*/");) VN++;
-              const nN = null === (ON = tN[VN + 1]) || void 0 === ON ? void 0 : ON.match(/^\s*([A-Za-z_$][\w$]*)\s*[<(]/);
-              if (!nN) continue;
-              let uN = null;
-              const KN = [];
-              let HN = "description",
-                FN = !1;
-              for (const eN of tN.slice(NN, VN + 1).join("\n").split("\n").map((NN => NN.replace(/^\s*\/\*\*\s?/, "").replace(/\s*\*\/\s*$/, "").replace(/^\s*\*\s?/, "").replace(/\\(`|\$\{)/g, "$1")))) {
-                const NN = eN.match(/^@deprecated\s*(?:-\s*)?(.*)$/);
-                NN ? (uN = NN[1].trim(), HN = "deprecation") : eN.startsWith("@") ? (HN = "otherTag", FN = !0) : "" === eN.trim() ? FN || (HN = "description", KN.push(eN)) : "deprecation" !== HN || /^[A-Z]/.test(eN.trim()) ? "otherTag" !== HN && (HN = "description", KN.push(eN)) : uN = `${uN} ${eN.trim()}`.trim()
+        function bw() {
+          return Kw ??= function(ss) {
+            const ws = sw(ss).find((ss => "GameApi" === ss.name)),
+              Gs = new Map,
+              us = ws.lines;
+            for (let cs = 0; cs < us.length; cs++) {
+              var ns;
+              if (!us[cs].trimStart().startsWith("/**")) continue;
+              const ss = cs;
+              for (; cs < us.length && !us[cs].includes("*/");) cs++;
+              const ws = null === (ns = us[cs + 1]) || void 0 === ns ? void 0 : ns.match(/^\s*([A-Za-z_$][\w$]*)\s*[<(]/);
+              if (!ws) continue;
+              let Es = null;
+              const Ks = [];
+              let bs = "description",
+                os = !1;
+              for (const Gs of us.slice(ss, cs + 1).join("\n").split("\n").map((ss => ss.replace(/^\s*\/\*\*\s?/, "").replace(/\s*\*\/\s*$/, "").replace(/^\s*\*\s?/, "").replace(/\\(`|\$\{)/g, "$1")))) {
+                const ss = Gs.match(/^@deprecated\s*(?:-\s*)?(.*)$/);
+                ss ? (Es = ss[1].trim(), bs = "deprecation") : Gs.startsWith("@") ? (bs = "otherTag", os = !0) : "" === Gs.trim() ? os || (bs = "description", Ks.push(Gs)) : "deprecation" !== bs || /^[A-Z]/.test(Gs.trim()) ? "otherTag" !== bs && (bs = "description", Ks.push(Gs)) : Es = `${Es} ${Gs.trim()}`.trim()
               }
-              eN.set(nN[1], {
-                deprecation: uN,
-                description: KN.join("\n").trim()
+              Gs.set(ws[1], {
+                deprecation: Es,
+                description: Ks.join("\n").trim()
               })
             }
-            return eN
-          }(aN.default), Vn
+            return Gs
+          }(fs.default), Kw
         }
 
-        function Hn() {
-          if (!un) {
-            un = new Map;
-            for (const NN of pN) {
-              const nN = (0, wN.s)(kN(NN)).flatMap((NN => NN.blocks));
-              for (const NN of (0, wN.k)(nN))
-                if ("ts" === NN.lang || "typescript" === NN.lang)
-                  for (const [nN, eN] of GN(NN.code)) un.set(nN, eN)
+        function ow() {
+          if (!jw) {
+            jw = new Map;
+            for (const ss of ts) {
+              const ws = (0, ys.w)(Ls(ss)).flatMap((ss => ss.blocks));
+              for (const ss of (0, ys.l)(ws))
+                if ("ts" === ss.lang || "typescript" === ss.lang)
+                  for (const [ws, Gs] of Os(ss.code)) jw.set(ws, Gs)
             }
-            for (const [NN, nN] of(On ??= tn(aN.default), On)) un.has(NN) || un.set(NN, nN)
+            for (const [ss, ws] of(Jw ??= Ew(fs.default), Jw)) jw.has(ss) || jw.set(ss, ws)
           }
-          return un
+          return jw
         }
-        const Fn = {
+        const Zw = {
           BlockName: "blockNames",
           BlockNameOrId: "blockNames",
           ItemName: "itemNames",
@@ -761,332 +761,332 @@ export const modules = {
           VehicleSetting: "vehicleSettings",
           SettableVehicleSetting: "vehicleSettings"
         };
-        let fn;
+        let Uw;
 
-        function rn() {
-          if (!fn) {
-            fn = new Map;
-            for (const NN of pN)
-              if (sN(NN.layout))
-                for (const nN of kN(NN).sections) fn.has(nN.heading.text) || fn.set(nN.heading.text, {
-                  pageId: NN.id,
-                  anchor: nN.heading.anchor
+        function Pw() {
+          if (!Uw) {
+            Uw = new Map;
+            for (const ss of ts)
+              if (Is(ss.layout))
+                for (const ws of Ls(ss).sections) Uw.has(ws.heading.text) || Uw.set(ws.heading.text, {
+                  pageId: ss.id,
+                  anchor: ws.heading.anchor
                 })
           }
-          return fn
+          return Uw
         }
 
-        function dn(NN) {
-          const nN = NN.trim().match(/^(?:api\.)?([A-Za-z_$][\w$]*)(?:\(.*\))?$/);
-          return nN ? rn().get(nN[1]) : void 0
+        function xw(ss) {
+          const ws = ss.trim().match(/^(?:api\.)?([A-Za-z_$][\w$]*)(?:\(.*\))?$/);
+          return ws ? Pw().get(ws[1]) : void 0
         }
-        var Ln = eN(1518);
-        const Bn = (0, tN.createContext)("/docs"),
-          jn = (0, tN.createContext)(null),
-          Tn = (0, tN.createContext)(!1),
-          hn = /#(?=\d*[a-fA-F])[0-9a-fA-F]{6}\b/g;
+        var qw = Gs(1477);
+        const kw = (0, us.createContext)("/docs"),
+          Qw = (0, us.createContext)(null),
+          Mw = (0, us.createContext)(!1),
+          lw = /#(?=\d*[a-fA-F])[0-9a-fA-F]{6}\b/g;
 
-        function Rn(NN) {
-          const nN = NN.match(/^["']?(#[0-9a-fA-F]{6})["']?$/);
-          return nN ? nN[1] : null
+        function Cw(ss) {
+          const ws = ss.match(/^["']?(#[0-9a-fA-F]{6})["']?$/);
+          return ws ? ws[1] : null
         }
 
-        function Xn(NN) {
+        function mw(ss) {
           let {
-            colour: nN
-          } = NN;
-          return (0, BN.jsx)("span", {
+            colour: ws
+          } = ss;
+          return (0, qs.jsx)("span", {
             className: "DocsColourSwatch",
             style: {
-              background: nN
+              background: ws
             },
             "aria-hidden": "true"
           })
         }
 
-        function Yn(NN) {
-          const nN = [];
-          let eN = 0;
-          for (const tN of NN.matchAll(hn)) nN.push(NN.slice(eN, tN.index), (0, BN.jsx)(Xn, {
-            colour: tN[0]
-          }), tN[0]), eN = tN.index + tN[0].length;
-          return nN.push(NN.slice(eN)), nN
+        function gw(ss) {
+          const ws = [];
+          let Gs = 0;
+          for (const us of ss.matchAll(lw)) ws.push(ss.slice(Gs, us.index), (0, qs.jsx)(mw, {
+            colour: us[0]
+          }), us[0]), Gs = us.index + us[0].length;
+          return ws.push(ss.slice(Gs)), ws
         }
 
-        function gn(NN) {
+        function rw(ss) {
           let {
-            href: nN,
-            children: eN
-          } = NN;
-          const ON = (0, tN.useContext)(Bn);
-          if (nN.startsWith("#")) {
-            const NN = QN(nN);
-            if (NN) return (0, BN.jsx)(uN.c, {
-              to: xN(ON, NN.page, NN.anchor),
-              children: (0, BN.jsx)(Tn.Provider, {
+            href: ws,
+            children: Gs
+          } = ss;
+          const ns = (0, us.useContext)(kw);
+          if (ws.startsWith("#")) {
+            const ss = vs(ws);
+            if (ss) return (0, qs.jsx)(Es.e, {
+              to: as(ns, ss.page, ss.anchor),
+              children: (0, qs.jsx)(Mw.Provider, {
                 value: !0,
-                children: eN
+                children: Gs
               })
             })
           }
-          return (0, BN.jsx)("a", {
-            href: nN,
+          return (0, qs.jsx)("a", {
+            href: ws,
             target: "_blank",
             rel: "noopener noreferrer",
-            children: (0, BN.jsx)(Tn.Provider, {
+            children: (0, qs.jsx)(Mw.Provider, {
               value: !0,
-              children: eN
+              children: Gs
             })
           })
         }
 
-        function Jn(NN) {
+        function Dw(ss) {
           let {
-            code: nN
-          } = NN;
-          const eN = (0, tN.useContext)(Bn);
-          if ((0, tN.useContext)(Tn)) return (0, BN.jsx)("code", {
+            code: ws
+          } = ss;
+          const Gs = (0, us.useContext)(kw);
+          if ((0, us.useContext)(Mw)) return (0, qs.jsx)("code", {
             className: "DocsInlineCode",
-            children: nN
+            children: ws
           });
-          if (Hn().has(nN)) return (0, BN.jsx)(Gn, {
-            type: nN
+          if (ow().has(ws)) return (0, qs.jsx)(Ow, {
+            type: ws
           });
-          const ON = dn(nN);
-          if (ON) return (0, BN.jsx)(uN.c, {
+          const ns = xw(ws);
+          if (ns) return (0, qs.jsx)(Es.e, {
             className: "DocsInlineCode DocsSymbolLink",
-            to: xN(eN, IN(ON.pageId), ON.anchor),
-            children: nN
+            to: as(Gs, Ws(ns.pageId), ns.anchor),
+            children: ws
           });
-          const VN = Rn(nN);
-          return (0, BN.jsxs)("code", {
+          const cs = Cw(ws);
+          return (0, qs.jsxs)("code", {
             className: "DocsInlineCode",
-            children: [VN && (0, BN.jsx)(Xn, {
-              colour: VN
-            }), nN]
+            children: [cs && (0, qs.jsx)(mw, {
+              colour: cs
+            }), ws]
           })
         }
 
-        function wn(NN) {
+        function yw(ss) {
           let {
-            text: nN
-          } = NN;
-          const eN = [];
-          let ON = 0;
-          for (const tN of nN.matchAll(wN.d)) {
-            tN.index > ON && eN.push(...Yn(nN.slice(ON, tN.index)));
-            const [, NN, VN, uN, KN, HN] = tN;
-            NN ? eN.push((0, BN.jsx)(Jn, {
-              code: (0, wN.l)(NN, VN)
-            })) : uN ? eN.push((0, BN.jsx)("strong", {
-              children: (0, BN.jsx)(wn, {
-                text: uN
+            text: ws
+          } = ss;
+          const Gs = [];
+          let ns = 0;
+          for (const us of ws.matchAll(ys.d)) {
+            us.index > ns && Gs.push(...gw(ws.slice(ns, us.index)));
+            const [, ss, cs, Es, Ks, bs] = us;
+            ss ? Gs.push((0, qs.jsx)(Dw, {
+              code: (0, ys.n)(ss, cs)
+            })) : Es ? Gs.push((0, qs.jsx)("strong", {
+              children: (0, qs.jsx)(yw, {
+                text: Es
               })
-            })) : eN.push((0, BN.jsx)(gn, {
-              href: HN,
-              children: (0, BN.jsx)(wn, {
-                text: KN
+            })) : Gs.push((0, qs.jsx)(rw, {
+              href: bs,
+              children: (0, qs.jsx)(yw, {
+                text: Ks
               })
-            })), ON = tN.index + tN[0].length
+            })), ns = us.index + us[0].length
           }
-          return ON < nN.length && eN.push(...Yn(nN.slice(ON))), (0, BN.jsx)(BN.Fragment, {
-            children: eN.map(((NN, nN) => (0, BN.jsx)(tN.Fragment, {
-              children: NN
-            }, nN)))
+          return ns < ws.length && Gs.push(...gw(ws.slice(ns))), (0, qs.jsx)(qs.Fragment, {
+            children: Gs.map(((ss, ws) => (0, qs.jsx)(us.Fragment, {
+              children: ss
+            }, ws)))
           })
         }
-        const Zn = /("[^"]*"|'[^']*'|`[^`]*`)|([A-Za-z_$][\w$]*)|(\d+(?:\.\d+)?)|(\s+)|([^\w\s"'`$]+)/g,
-          bn = new Set(["string", "number", "boolean", "null", "undefined", "void", "any", "unknown", "never", "object", "true", "false", "keyof", "typeof", "in", "extends", "readonly"]);
+        const Fw = /("[^"]*"|'[^']*'|`[^`]*`)|([A-Za-z_$][\w$]*)|(\d+(?:\.\d+)?)|(\s+)|([^\w\s"'`$]+)/g,
+          zw = new Set(["string", "number", "boolean", "null", "undefined", "void", "any", "unknown", "never", "object", "true", "false", "keyof", "typeof", "in", "extends", "readonly"]);
 
-        function Gn(NN) {
+        function Ow(ss) {
           let {
-            type: nN
-          } = NN;
-          const eN = Hn(),
-            ON = [];
-          for (const tN of nN.trim().matchAll(Zn)) {
-            const [NN, nN, VN, uN, KN] = tN;
-            nN ? ON.push((0, BN.jsx)("span", {
+            type: ws
+          } = ss;
+          const Gs = ow(),
+            ns = [];
+          for (const us of ws.trim().matchAll(Fw)) {
+            const [ss, ws, cs, Es, Ks] = us;
+            ws ? ns.push((0, qs.jsx)("span", {
               className: "DocsTypeString",
-              children: NN
-            })) : VN && eN.has(VN) ? ON.push((0, BN.jsx)(Cn, {
-              name: VN,
-              definition: eN.get(VN)
-            })) : VN ? ON.push((0, BN.jsx)("span", {
-              className: bn.has(VN) ? "DocsTypeKeyword" : "DocsTypeName",
-              children: NN
-            })) : uN ? ON.push((0, BN.jsx)("span", {
+              children: ss
+            })) : cs && Gs.has(cs) ? ns.push((0, qs.jsx)(Hw, {
+              name: cs,
+              definition: Gs.get(cs)
+            })) : cs ? ns.push((0, qs.jsx)("span", {
+              className: zw.has(cs) ? "DocsTypeKeyword" : "DocsTypeName",
+              children: ss
+            })) : Es ? ns.push((0, qs.jsx)("span", {
               className: "DocsTypeNumber",
-              children: NN
-            })) : KN ? ON.push(" ") : ON.push((0, BN.jsx)("span", {
+              children: ss
+            })) : Ks ? ns.push(" ") : ns.push((0, qs.jsx)("span", {
               className: "DocsTypePunctuation",
-              children: NN
+              children: ss
             }))
           }
-          return (0, BN.jsx)("code", {
+          return (0, qs.jsx)("code", {
             className: "DocsInlineCode DocsTypeText",
-            children: ON.map(((NN, nN) => (0, BN.jsx)(tN.Fragment, {
-              children: NN
-            }, nN)))
+            children: ns.map(((ss, ws) => (0, qs.jsx)(us.Fragment, {
+              children: ss
+            }, ws)))
           })
         }
-        const sn = 480,
-          cn = 6;
-        let yn = 0;
+        const Iw = 480,
+          ew = 6;
+        let Bw = 0;
 
-        function Cn(NN) {
+        function Hw(ss) {
           let {
-            name: nN,
-            definition: eN
-          } = NN;
-          const ON = (0, tN.useContext)(Bn),
-            VN = Fn[nN],
-            KN = (0, tN.useRef)(null),
-            HN = (0, tN.useRef)(null),
-            fN = (0, tN.useRef)(null),
-            [rN, dN] = (0, tN.useState)(!1),
-            [LN, jN] = (0, tN.useState)(null),
-            hN = (0, tN.useRef)(),
-            RN = (0, tN.useContext)(jn),
-            [XN] = (0, tN.useState)((() => "DocsTypePopover-" + yn++)),
-            YN = () => {
-              clearTimeout(hN.current), dN(!0)
+            name: ws,
+            definition: Gs
+          } = ss;
+          const ns = (0, us.useContext)(kw),
+            cs = Zw[ws],
+            Ks = (0, us.useRef)(null),
+            bs = (0, us.useRef)(null),
+            Zs = (0, us.useRef)(null),
+            [Us, Ps] = (0, us.useState)(!1),
+            [xs, ks] = (0, us.useState)(null),
+            Ms = (0, us.useRef)(),
+            ls = (0, us.useContext)(Qw),
+            [Cs] = (0, us.useState)((() => "DocsTypePopover-" + Bw++)),
+            ms = () => {
+              clearTimeout(Ms.current), Ps(!0)
             },
-            gN = () => {
-              clearTimeout(hN.current), hN.current = setTimeout((() => {
-                dN(!1)
+            gs = () => {
+              clearTimeout(Ms.current), Ms.current = setTimeout((() => {
+                Ps(!1)
               }), 120)
             };
-          return (0, tN.useEffect)((() => {
-            if (!rN) return;
-            const NN = NN => {
-              if ("Escape" === NN.key) {
-                var nN, eN;
-                if (null !== (nN = HN.current) && void 0 !== nN && nN.contains(document.activeElement)) null === (eN = KN.current) || void 0 === eN || eN.focus();
-                dN(!1)
+          return (0, us.useEffect)((() => {
+            if (!Us) return;
+            const ss = ss => {
+              if ("Escape" === ss.key) {
+                var ws, Gs;
+                if (null !== (ws = bs.current) && void 0 !== ws && ws.contains(document.activeElement)) null === (Gs = Ks.current) || void 0 === Gs || Gs.focus();
+                Ps(!1)
               }
             };
-            return document.addEventListener("keydown", NN), () => {
-              document.removeEventListener("keydown", NN)
+            return document.addEventListener("keydown", ss), () => {
+              document.removeEventListener("keydown", ss)
             }
-          }), [rN]), (0, tN.useEffect)((() => () => {
-            clearTimeout(hN.current)
-          }), []), (0, tN.useLayoutEffect)((() => {
-            if (!rN || !KN.current || !HN.current) return void jN(null);
-            const NN = KN.current.getBoundingClientRect(),
-              nN = HN.current.offsetHeight,
-              eN = Math.min(sn, window.innerWidth - 32),
-              tN = Math.min(Math.max(16, NN.left), window.innerWidth - eN - 16),
-              ON = NN.bottom + cn + nN < window.innerHeight;
-            jN({
-              left: tN,
-              top: ON ? NN.bottom + cn : Math.max(16, NN.top - cn - nN)
+          }), [Us]), (0, us.useEffect)((() => () => {
+            clearTimeout(Ms.current)
+          }), []), (0, us.useLayoutEffect)((() => {
+            if (!Us || !Ks.current || !bs.current) return void ks(null);
+            const ss = Ks.current.getBoundingClientRect(),
+              ws = bs.current.offsetHeight,
+              Gs = Math.min(Iw, window.innerWidth - 32),
+              us = Math.min(Math.max(16, ss.left), window.innerWidth - Gs - 16),
+              ns = ss.bottom + ew + ws < window.innerHeight;
+            ks({
+              left: us,
+              top: ns ? ss.bottom + ew : Math.max(16, ss.top - ew - ws)
             })
-          }), [rN]), (0, BN.jsxs)(BN.Fragment, {
-            children: [(0, BN.jsx)("button", {
+          }), [Us]), (0, qs.jsxs)(qs.Fragment, {
+            children: [(0, qs.jsx)("button", {
               type: "button",
-              ref: KN,
+              ref: Ks,
               className: "DocsTypeLink",
-              "aria-expanded": rN,
-              "aria-describedby": rN ? XN : void 0,
-              onMouseEnter: YN,
-              onMouseLeave: gN,
-              onFocus: YN,
-              onBlur: gN,
-              onKeyDown: NN => {
-                "Tab" === NN.key && !NN.shiftKey && fN.current && (NN.preventDefault(), fN.current.focus())
+              "aria-expanded": Us,
+              "aria-describedby": Us ? Cs : void 0,
+              onMouseEnter: ms,
+              onMouseLeave: gs,
+              onFocus: ms,
+              onBlur: gs,
+              onKeyDown: ss => {
+                "Tab" === ss.key && !ss.shiftKey && Zs.current && (ss.preventDefault(), Zs.current.focus())
               },
-              onClick: YN,
-              children: nN
-            }), rN && (0, FN.createPortal)((0, BN.jsxs)("span", {
-              ref: HN,
-              id: XN,
+              onClick: ms,
+              children: ws
+            }), Us && (0, os.createPortal)((0, qs.jsxs)("span", {
+              ref: bs,
+              id: Cs,
               className: "DocsTypePopover",
               role: "tooltip",
-              style: LN ? {
-                left: LN.left,
-                top: LN.top,
-                maxWidth: sn
+              style: xs ? {
+                left: xs.left,
+                top: xs.top,
+                maxWidth: Iw
               } : {
                 visibility: "hidden"
               },
-              onMouseEnter: YN,
-              onMouseLeave: gN,
-              onFocus: YN,
-              onBlur: gN,
-              children: [(0, BN.jsxs)("span", {
+              onMouseEnter: ms,
+              onMouseLeave: gs,
+              onFocus: ms,
+              onBlur: gs,
+              children: [(0, qs.jsxs)("span", {
                 className: "DocsTypePopoverHeader",
-                children: [(0, BN.jsx)("span", {
+                children: [(0, qs.jsx)("span", {
                   className: "DocsTypePopoverTitle",
-                  children: nN
-                }), VN && (0, BN.jsxs)(uN.c, {
-                  ref: fN,
+                  children: ws
+                }), cs && (0, qs.jsxs)(Es.e, {
+                  ref: Zs,
                   className: "DocsTypePopoverLink",
-                  to: xN(ON, IN(VN)),
+                  to: as(ns, Ws(cs)),
                   onClick: () => {
-                    dN(!1)
+                    Ps(!1)
                   },
-                  onKeyDown: NN => {
-                    if ("Tab" === NN.key) {
-                      var nN;
-                      if (NN.preventDefault(), NN.shiftKey || !KN.current || ! function(NN, nN) {
-                          const eN = [...document.querySelectorAll(Ln.c)],
-                            tN = eN.slice(eN.indexOf(NN) + 1).find((NN => NN.getClientRects().length > 0 && !(null !== nN && void 0 !== nN && nN.contains(NN))));
-                          return null === tN || void 0 === tN || tN.focus(), void 0 !== tN
-                        }(KN.current, HN.current)) null === (nN = KN.current) || void 0 === nN || nN.focus();
-                      NN.shiftKey || dN(!1)
+                  onKeyDown: ss => {
+                    if ("Tab" === ss.key) {
+                      var ws;
+                      if (ss.preventDefault(), ss.shiftKey || !Ks.current || ! function(ss, ws) {
+                          const Gs = [...document.querySelectorAll(qw.e)],
+                            us = Gs.slice(Gs.indexOf(ss) + 1).find((ss => ss.getClientRects().length > 0 && !(null !== ws && void 0 !== ws && ws.contains(ss))));
+                          return null === us || void 0 === us || us.focus(), void 0 !== us
+                        }(Ks.current, bs.current)) null === (ws = Ks.current) || void 0 === ws || ws.focus();
+                      ss.shiftKey || Ps(!1)
                     }
                   },
-                  children: [IN(VN).title, (0, BN.jsx)(TN, {
+                  children: [Ws(cs).title, (0, qs.jsx)(Qs, {
                     name: "arrow-right"
                   })]
                 })]
-              }), (0, BN.jsx)(iN, {
+              }), (0, qs.jsx)(Ds, {
                 lang: "ts",
-                code: eN,
+                code: Gs,
                 compact: !0
               })]
-            }), null !== RN && void 0 !== RN ? RN : document.body)]
+            }), null !== ls && void 0 !== ls ? ls : document.body)]
           })
         }
-        var Mn = eN(888),
-          Dn = eN(7184),
-          pn = eN(7193),
-          vn = eN(7200);
-        const In = {
+        var Tw = Gs(838),
+          hw = Gs(7047),
+          Sw = Gs(7050),
+          tw = Gs(7055);
+        const Rw = {
           progressBar: {
-            vO: 30,
-            IO: .075,
-            SO: 5,
-            kO: !1,
+            Bn: 30,
+            Hn: .075,
+            Tn: 5,
+            hn: !1,
             description: [{
               str: "Click repeatedly to complete!"
             }],
-            UO: "fa-solid fa-computer-mouse",
+            Sn: "fa-solid fa-computer-mouse",
             scale: 3,
             rotation: 15
           },
           timedClick: {
-            lO: 3e3,
+            Rn: 3e3,
             icon: "fa-solid fa-computer-mouse",
             label: [{
               str: "Click to complete the QTE!"
             }],
-            xO: !0,
+            Wn: !0,
             scale: 3,
             rotation: 15,
-            aO: !1
+            Vn: !1
           },
           gravityBar: {
-            vO: 30,
-            EO: .25,
-            mO: 3,
-            WO: .8,
+            Bn: 30,
+            pn: .25,
+            vn: 3,
+            Yn: .8,
             gravity: 1,
-            zO: 1.5,
-            qO: 8,
-            AO: 4,
-            kO: !1,
+            fn: 1.5,
+            Nn: 8,
+            Xn: 4,
+            hn: !1,
             description: [{
               str: "Hold to catch!"
             }],
@@ -1094,7 +1094,7 @@ export const modules = {
           },
           precisionBar: {
             speed: .5,
-            nV: .15,
+            sc: .15,
             label: [{
               str: "Click when the marker is within the green zone."
             }],
@@ -1103,30 +1103,30 @@ export const modules = {
             rotation: 0
           },
           rhythmClick: {
-            tV: 5,
-            OV: 1200,
-            VV: .15,
-            uV: 3,
+            Gc: 5,
+            uc: 1200,
+            nc: .15,
+            Ec: 3,
             label: [{
               str: "Click when the circles align!"
             }],
             icon: ""
           }
         };
-        var Sn = eN(435),
-          kn = eN(2409);
+        var Ww = Gs(405),
+          Vw = Gs(2289);
 
-        function Un(NN) {
-          return NN.startsWith("fa-")
+        function Lw(ss) {
+          return ss.startsWith("fa-")
         }
-        const Qn = {
+        const pw = {
             text: "Text",
             icon: "Icon",
             progressBar: "Progress bar",
             keyBinding: "Key binding",
             other: "Other"
           },
-          xn = {
+          vw = {
             text: "Text",
             icon: {
               icon: "Pixelated Heart"
@@ -1141,10 +1141,10 @@ export const modules = {
             }
           };
 
-        function an(NN) {
-          return "string" === typeof NN ? "text" : "entityName" in NN || "translationKey" in NN ? "other" : (0, Sn.Cb)(NN) ? "progressBar" : (0, Sn.Bb)(NN) ? "keyBinding" : "icon" in NN ? "icon" : "str" in NN && "string" === typeof NN.str ? "text" : "other"
+        function Yw(ss) {
+          return "string" === typeof ss ? "text" : "entityName" in ss || "translationKey" in ss ? "other" : (0, Ww.xb)(ss) ? "progressBar" : (0, Ww.vb)(ss) ? "keyBinding" : "icon" in ss ? "icon" : "str" in ss && "string" === typeof ss.str ? "text" : "other"
         }
-        const Pn = [{
+        const aw = [{
             path: ["style", "color"],
             label: "Colour",
             field: {
@@ -1182,7 +1182,7 @@ export const modules = {
             },
             defaultText: "1"
           }],
-          En = {
+          fw = {
             text: [{
               path: ["str"],
               label: "Text",
@@ -1191,7 +1191,7 @@ export const modules = {
                 multiline: !0
               },
               isRequired: !0
-            }, ...Pn],
+            }, ...aw],
             icon: [{
               path: ["icon"],
               label: "Icon",
@@ -1262,360 +1262,360 @@ export const modules = {
               label: "Action",
               field: {
                 kind: "choice",
-                options: kn.m
+                options: Vw.k
               },
               isRequired: !0
-            }, ...Pn],
+            }, ...aw],
             other: []
           };
 
-        function mn(NN) {
-          return "string" === typeof NN ? {
-            str: NN
-          } : NN
+        function Nw(ss) {
+          return "string" === typeof ss ? {
+            str: ss
+          } : ss
         }
 
-        function Wn(NN, nN) {
-          let eN = mn(NN);
-          for (const tN of nN) eN = eN && "object" === typeof eN ? eN[tN] : void 0;
-          return eN
+        function Xw(ss, ws) {
+          let Gs = Nw(ss);
+          for (const us of ws) Gs = Gs && "object" === typeof Gs ? Gs[us] : void 0;
+          return Gs
         }
 
-        function zn(NN, nN, eN) {
-          const tN = (NN, ON) => {
-            var VN;
-            const uN = nN[ON],
-              KN = {
-                ...NN
+        function Aw(ss, ws, Gs) {
+          const us = (ss, ns) => {
+            var cs;
+            const Es = ws[ns],
+              Ks = {
+                ...ss
               };
-            if (ON === nN.length - 1) return void 0 === eN ? delete KN[uN] : KN[uN] = eN, KN;
-            const HN = tN(null !== (VN = NN[uN]) && void 0 !== VN ? VN : {}, ON + 1);
-            return 0 === Object.keys(HN).length ? delete KN[uN] : KN[uN] = HN, KN
+            if (ns === ws.length - 1) return void 0 === Gs ? delete Ks[Es] : Ks[Es] = Gs, Ks;
+            const bs = us(null !== (cs = ss[Es]) && void 0 !== cs ? cs : {}, ns + 1);
+            return 0 === Object.keys(bs).length ? delete Ks[Es] : Ks[Es] = bs, Ks
           };
-          return function(NN) {
-            const nN = Object.keys(NN);
-            return "string" === typeof NN.str && 1 === nN.length ? NN.str : NN
-          }(tN(mn(NN), 0))
+          return function(ss) {
+            const ws = Object.keys(ss);
+            return "string" === typeof ss.str && 1 === ws.length ? ss.str : ss
+          }(us(Nw(ss), 0))
         }
 
-        function qn(NN, nN) {
-          const eN = an(NN),
-            tN = En[eN].find((NN => NN.path.join(".") === nN.join("."))),
-            ON = null !== tN && void 0 !== tN && tN.isRequired && "other" !== eN ? Wn(xn[eN], nN) : void 0;
-          return zn(NN, nN, ON)
+        function dw(ss, ws) {
+          const Gs = Yw(ss),
+            us = fw[Gs].find((ss => ss.path.join(".") === ws.join("."))),
+            ns = null !== us && void 0 !== us && us.isRequired && "other" !== Gs ? Xw(vw[Gs], ws) : void 0;
+          return Aw(ss, ws, ns)
         }
 
-        function An(NN) {
-          switch (an(NN)) {
+        function iw(ss) {
+          switch (Yw(ss)) {
             case "text":
-              return String(Wn(NN, ["str"]));
+              return String(Xw(ss, ["str"]));
             case "icon":
-              return String(Wn(NN, ["icon"]));
+              return String(Xw(ss, ["icon"]));
             case "progressBar":
-              return `${Math.round(100*Number(Wn(NN,["progress"])))}%`;
+              return `${Math.round(100*Number(Xw(ss,["progress"])))}%`;
             case "keyBinding":
-              return String(Wn(NN, ["action"]));
+              return String(Xw(ss, ["action"]));
             case "other":
-              return JSON.stringify(NN)
+              return JSON.stringify(ss)
           }
         }
-        const Ne = /^[A-Za-z_$][\w$]*$/;
+        const sG = /^[A-Za-z_$][\w$]*$/;
 
-        function ne(NN) {
-          if (Array.isArray(NN)) return `[${NN.map(ne).join(", ")}]`;
-          if (NN && "object" === typeof NN) {
-            const nN = Object.entries(NN).map((NN => {
-              let [nN, eN] = NN;
-              return `${Ne.test(nN)?nN:JSON.stringify(nN)}: ${ne(eN)}`
+        function wG(ss) {
+          if (Array.isArray(ss)) return `[${ss.map(wG).join(", ")}]`;
+          if (ss && "object" === typeof ss) {
+            const ws = Object.entries(ss).map((ss => {
+              let [ws, Gs] = ss;
+              return `${sG.test(ws)?ws:JSON.stringify(ws)}: ${wG(Gs)}`
             }));
-            return 0 === nN.length ? "{}" : `{ ${nN.join(", ")} }`
+            return 0 === ws.length ? "{}" : `{ ${ws.join(", ")} }`
           }
-          return JSON.stringify(NN)
+          return JSON.stringify(ss)
         }
 
-        function ee(NN) {
-          const nN = NN.map(ne),
-            eN = `[${nN.join(", ")}]`;
-          return eN.length <= 60 ? eN : `[\n${nN.map((NN=>`    ${NN},`)).join("\n")}\n]`
+        function GG(ss) {
+          const ws = ss.map(wG),
+            Gs = `[${ws.join(", ")}]`;
+          return Gs.length <= 60 ? Gs : `[\n${ws.map((ss=>`    ${ss},`)).join("\n")}\n]`
         }
-        const te = {
+        const uG = {
           "\n": "\\n",
           "\r": "\\r",
           "\t": "\\t"
         };
 
-        function Oe(NN) {
-          let nN = "";
-          for (let ON = 0; ON < NN.length; ON++) {
-            const VN = NN[ON];
-            if ("\\" === VN) {
-              var eN;
-              const tN = null !== (eN = NN[ON + 1]) && void 0 !== eN ? eN : "";
-              nN += "'" === tN ? "'" : VN + tN, ON++
-            } else if ('"' === VN) nN += '\\"';
+        function nG(ss) {
+          let ws = "";
+          for (let ns = 0; ns < ss.length; ns++) {
+            const cs = ss[ns];
+            if ("\\" === cs) {
+              var Gs;
+              const us = null !== (Gs = ss[ns + 1]) && void 0 !== Gs ? Gs : "";
+              ws += "'" === us ? "'" : cs + us, ns++
+            } else if ('"' === cs) ws += '\\"';
             else {
-              var tN;
-              nN += null !== (tN = te[VN]) && void 0 !== tN ? tN : VN
+              var us;
+              ws += null !== (us = uG[cs]) && void 0 !== us ? us : cs
             }
           }
-          return `"${nN}"`
+          return `"${ws}"`
         }
 
-        function Ve(NN) {
-          if ("string" === typeof NN) return !0;
-          if (!NN || "object" !== typeof NN || Array.isArray(NN)) return !1;
-          const nN = NN;
-          return "ProgressBar" === nN.type ? "number" === typeof nN.progress : "StyledKeyBinding" === nN.type ? kn.m.includes(nN.action) : "string" === typeof nN.icon || "string" === typeof nN.str || "string" === typeof nN.entityName || "string" === typeof nN.translationKey
+        function cG(ss) {
+          if ("string" === typeof ss) return !0;
+          if (!ss || "object" !== typeof ss || Array.isArray(ss)) return !1;
+          const ws = ss;
+          return "ProgressBar" === ws.type ? "number" === typeof ws.progress : "StyledKeyBinding" === ws.type ? Vw.k.includes(ws.action) : "string" === typeof ws.icon || "string" === typeof ws.str || "string" === typeof ws.entityName || "string" === typeof ws.translationKey
         }
 
-        function ue(NN) {
-          let nN;
+        function EG(ss) {
+          let ws;
           try {
-            nN = function(NN) {
-              let nN = "",
-                eN = "",
-                tN = 0;
-              const ON = () => {
-                nN += eN.replace(/([A-Za-z_$][\w$]*)\s*:/g, '"$1":').replace(/,(\s*[\]}])/g, "$1"), eN = ""
+            ws = function(ss) {
+              let ws = "",
+                Gs = "",
+                us = 0;
+              const ns = () => {
+                ws += Gs.replace(/([A-Za-z_$][\w$]*)\s*:/g, '"$1":').replace(/,(\s*[\]}])/g, "$1"), Gs = ""
               };
-              for (; tN < NN.length;) {
-                const VN = NN.slice(tN).search(/["'`]|\/\//);
-                if (-1 === VN) {
-                  eN += NN.slice(tN);
+              for (; us < ss.length;) {
+                const cs = ss.slice(us).search(/["'`]|\/\//);
+                if (-1 === cs) {
+                  Gs += ss.slice(us);
                   break
                 }
-                eN += NN.slice(tN, tN + VN);
-                const uN = tN + VN,
-                  KN = NN[uN];
-                if ("/" === KN) {
-                  const nN = NN.indexOf("\n", uN);
-                  tN = -1 === nN ? NN.length : nN;
+                Gs += ss.slice(us, us + cs);
+                const Es = us + cs,
+                  Ks = ss[Es];
+                if ("/" === Ks) {
+                  const ws = ss.indexOf("\n", Es);
+                  us = -1 === ws ? ss.length : ws;
                   continue
                 }
-                if (ON(), "`" === KN) throw new Error("Use quotes rather than template strings.");
-                let HN = uN + 1;
-                for (; HN < NN.length && NN[HN] !== KN;) HN += "\\" === NN[HN] ? 2 : 1;
-                if (HN >= NN.length) throw new Error("A string is missing its closing quote.");
-                const FN = NN.slice(uN + 1, HN);
-                nN += Oe(FN), tN = HN + 1
+                if (ns(), "`" === Ks) throw new Error("Use quotes rather than template strings.");
+                let bs = Es + 1;
+                for (; bs < ss.length && ss[bs] !== Ks;) bs += "\\" === ss[bs] ? 2 : 1;
+                if (bs >= ss.length) throw new Error("A string is missing its closing quote.");
+                const os = ss.slice(Es + 1, bs);
+                ws += nG(os), us = bs + 1
               }
-              return ON(), JSON.parse(nN)
-            }(NN.trim())
-          } catch (tN) {
+              return ns(), JSON.parse(ws)
+            }(ss.trim())
+          } catch (us) {
             return {
               parts: null,
-              error: tN instanceof SyntaxError ? "This isn't a valid array yet." : tN.message
+              error: us instanceof SyntaxError ? "This isn't a valid array yet." : us.message
             }
           }
-          if (!Array.isArray(nN)) return {
+          if (!Array.isArray(ws)) return {
             parts: null,
             error: 'Styled text is an array, e.g. ["Hello ", { str: "world" }]'
           };
-          const eN = nN.findIndex((NN => !Ve(NN)));
-          return -1 !== eN ? {
+          const Gs = ws.findIndex((ss => !cG(ss)));
+          return -1 !== Gs ? {
             parts: null,
-            error: `Part ${eN+1} isn't one Bloxd draws: use a string, { str }, { icon }, a ProgressBar or a StyledKeyBinding.`
+            error: `Part ${Gs+1} isn't one Bloxd draws: use a string, { str }, { icon }, a ProgressBar or a StyledKeyBinding.`
           } : {
-            parts: nN,
+            parts: ws,
             error: null
           }
         }
-        const Ke = 1 / Mn.d.clientTicksPerSecond,
-          He = 700,
-          Fe = {
+        const JG = 1 / Tw.i.clientTicksPerSecond,
+          KG = 700,
+          jG = {
             type: null,
             parameters: null,
             state: null,
             isActive: !1
           },
-          fe = {
-            progressBar: In.progressBar.UO,
-            timedClick: In.timedClick.icon,
-            gravityBar: In.gravityBar.icon,
-            precisionBar: In.precisionBar.icon,
-            rhythmClick: In.rhythmClick.icon
+          bG = {
+            progressBar: Rw.progressBar.Sn,
+            timedClick: Rw.timedClick.icon,
+            gravityBar: Rw.gravityBar.icon,
+            precisionBar: Rw.precisionBar.icon,
+            rhythmClick: Rw.rhythmClick.icon
           };
 
-        function re(NN) {
+        function oG(ss) {
           let {
-            type: nN
-          } = NN;
-          const [eN, ON] = (0, tN.useState)("ready"), [uN, KN] = (0, tN.useState)(1), [HN, FN] = (0, tN.useState)(!0), fN = (0, tN.useRef)(null), rN = (0, tN.useRef)(null), dN = (0, tN.useRef)(null), LN = (0, tN.useRef)(new Set), jN = (0, tN.useRef)(!1), hN = fe[nN], RN = (0, tN.useMemo)((() => ({
+            type: ws
+          } = ss;
+          const [Gs, ns] = (0, us.useState)("ready"), [Es, Ks] = (0, us.useState)(1), [bs, os] = (0, us.useState)(!0), Zs = (0, us.useRef)(null), Us = (0, us.useRef)(null), Ps = (0, us.useRef)(null), xs = (0, us.useRef)(new Set), ks = (0, us.useRef)(!1), Ms = bG[ws], ls = (0, us.useMemo)((() => ({
             getState: () => {
-              var NN, nN;
-              return null !== (NN = null === (nN = dN.current) || void 0 === nN ? void 0 : nN.getState()) && void 0 !== NN ? NN : Fe
+              var ss, ws;
+              return null !== (ss = null === (ws = Ps.current) || void 0 === ws ? void 0 : ws.getState()) && void 0 !== ss ? ss : jG
             },
-            onFrame: NN => (LN.current.add(NN), () => {
-              LN.current.delete(NN)
+            onFrame: ss => (xs.current.add(ss), () => {
+              xs.current.delete(ss)
             })
           })), []);
-          (0, tN.useEffect)((() => {
-            const NN = fN.current,
-              nN = rN.current;
-            if (!NN || !nN) return;
-            const eN = new ResizeObserver((() => {
-              KN(NN.clientWidth / Math.max(1, nN.offsetWidth))
+          (0, us.useEffect)((() => {
+            const ss = Zs.current,
+              ws = Us.current;
+            if (!ss || !ws) return;
+            const Gs = new ResizeObserver((() => {
+              Ks(ss.clientWidth / Math.max(1, ws.offsetWidth))
             }));
-            return eN.observe(NN), () => {
-              eN.disconnect()
+            return Gs.observe(ss), () => {
+              Gs.disconnect()
             }
-          }), []), (0, tN.useEffect)((() => {
-            var NN;
-            if ("playing" !== eN) return;
-            let tN = !1;
-            const VN = new vn.c[nN](In[nN], (NN => {
-              tN = !0, FN(!1), ON(NN ? "succeeded" : "failed")
+          }), []), (0, us.useEffect)((() => {
+            var ss;
+            if ("playing" !== Gs) return;
+            let us = !1;
+            const cs = new tw.g[ws](Rw[ws], (ss => {
+              us = !0, os(!1), ns(ss ? "succeeded" : "failed")
             }), (() => {}));
-            dN.current = VN;
-            let uN = 0,
-              KN = performance.now(),
-              HN = requestAnimationFrame((function NN(nN) {
-                for (uN += Math.min(.25, (nN - KN) / 1e3), KN = nN; uN >= Ke && !tN;) uN -= Ke, VN.handleTick(Ke);
-                for (const eN of LN.current) eN();
-                tN || (HN = requestAnimationFrame(NN))
+            Ps.current = cs;
+            let Es = 0,
+              Ks = performance.now(),
+              bs = requestAnimationFrame((function ss(ws) {
+                for (Es += Math.min(.25, (ws - Ks) / 1e3), Ks = ws; Es >= JG && !us;) Es -= JG, cs.handleTick(JG);
+                for (const Gs of xs.current) Gs();
+                us || (bs = requestAnimationFrame(ss))
               }));
-            return null === (NN = fN.current) || void 0 === NN || NN.focus({
+            return null === (ss = Zs.current) || void 0 === ss || ss.focus({
               preventScroll: !0
             }), () => {
-              cancelAnimationFrame(HN), VN.tearDown(), dN.current = null, jN.current = !1
+              cancelAnimationFrame(bs), cs.tearDown(), Ps.current = null, ks.current = !1
             }
-          }), [eN, nN]), (0, tN.useEffect)((() => {
-            if (HN) return;
-            const NN = setTimeout((() => {
-              FN(!0)
-            }), He);
+          }), [Gs, ws]), (0, us.useEffect)((() => {
+            if (bs) return;
+            const ss = setTimeout((() => {
+              os(!0)
+            }), KG);
             return () => {
-              clearTimeout(NN)
+              clearTimeout(ss)
             }
-          }), [HN]);
-          const XN = NN => {
-            var nN;
-            "playing" === eN && jN.current !== NN && (jN.current = NN, null === (nN = dN.current) || void 0 === nN || nN.handleMouseInput(NN))
+          }), [bs]);
+          const Cs = ss => {
+            var ws;
+            "playing" === Gs && ks.current !== ss && (ks.current = ss, null === (ws = Ps.current) || void 0 === ws || ws.handleMouseInput(ss))
           };
-          return (0, BN.jsxs)("div", {
+          return (0, qs.jsxs)("div", {
             className: "DocsQteDemo",
-            children: [(0, BN.jsxs)("div", {
-              ref: fN,
-              className: VN()("DocsQteStage", {
-                Playing: "playing" === eN
+            children: [(0, qs.jsxs)("div", {
+              ref: Zs,
+              className: cs()("DocsQteStage", {
+                Playing: "playing" === Gs
               }),
-              tabIndex: "playing" === eN ? 0 : -1,
-              role: "playing" === eN ? "button" : void 0,
-              "aria-label": "playing" === eN ? `${nN} quick time event: click or press Space` : void 0,
-              onPointerDown: NN => {
-                0 === NN.button && XN(!0)
+              tabIndex: "playing" === Gs ? 0 : -1,
+              role: "playing" === Gs ? "button" : void 0,
+              "aria-label": "playing" === Gs ? `${ws} quick time event: click or press Space` : void 0,
+              onPointerDown: ss => {
+                0 === ss.button && Cs(!0)
               },
               onPointerUp: () => {
-                XN(!1)
+                Cs(!1)
               },
               onPointerLeave: () => {
-                XN(!1)
+                Cs(!1)
               },
               onPointerCancel: () => {
-                XN(!1)
+                Cs(!1)
               },
-              onKeyDown: NN => {
-                "playing" !== eN || " " !== NN.key && "Enter" !== NN.key || (NN.preventDefault(), XN(!0))
+              onKeyDown: ss => {
+                "playing" !== Gs || " " !== ss.key && "Enter" !== ss.key || (ss.preventDefault(), Cs(!0))
               },
-              onKeyUp: NN => {
-                "playing" !== eN || " " !== NN.key && "Enter" !== NN.key || XN(!1)
+              onKeyUp: ss => {
+                "playing" !== Gs || " " !== ss.key && "Enter" !== ss.key || Cs(!1)
               },
-              children: [(0, BN.jsx)("div", {
-                ref: rN,
+              children: [(0, qs.jsx)("div", {
+                ref: Us,
                 className: "DocsQteScreen",
                 style: {
-                  transform: `scale(${uN})`
+                  transform: `scale(${Es})`
                 },
-                children: "playing" === eN && (0, BN.jsx)(pn.b.Provider, {
-                  value: RN,
-                  children: (0, BN.jsx)(Dn.b, {
+                children: "playing" === Gs && (0, qs.jsx)(Sw.b.Provider, {
+                  value: ls,
+                  children: (0, qs.jsx)(hw.d, {
                     qte: {
-                      type: nN,
-                      parameters: In[nN]
+                      type: ws,
+                      parameters: Rw[ws]
                     }
                   })
                 })
-              }), "playing" !== eN && (0, BN.jsxs)("div", {
+              }), "playing" !== Gs && (0, qs.jsxs)("div", {
                 className: "DocsQteOverlay",
-                children: ["ready" !== eN && (0, BN.jsxs)("div", {
-                  className: VN()("DocsQteResult", "succeeded" === eN ? "Succeeded" : "Failed"),
-                  children: [(0, BN.jsx)(TN, {
-                    name: "succeeded" === eN ? "check" : "cross",
+                children: ["ready" !== Gs && (0, qs.jsxs)("div", {
+                  className: cs()("DocsQteResult", "succeeded" === Gs ? "Succeeded" : "Failed"),
+                  children: [(0, qs.jsx)(Qs, {
+                    name: "succeeded" === Gs ? "check" : "cross",
                     isTinted: !0
-                  }), (0, BN.jsx)("span", {
-                    children: "succeeded" === eN ? "Succeeded: onPlayerFinishQTE gets true" : "Failed: onPlayerFinishQTE gets false"
+                  }), (0, qs.jsx)("span", {
+                    children: "succeeded" === Gs ? "Succeeded: onPlayerFinishQTE gets true" : "Failed: onPlayerFinishQTE gets false"
                   })]
-                }), (0, BN.jsxs)("button", {
+                }), (0, qs.jsxs)("button", {
                   type: "button",
                   className: "DocsQtePlay",
-                  disabled: !HN,
+                  disabled: !bs,
                   onClick: () => {
-                    ON("playing")
+                    ns("playing")
                   },
-                  children: [(0, BN.jsx)(TN, {
-                    name: "ready" === eN ? "play" : "replay"
-                  }), (0, BN.jsx)("span", {
-                    children: "ready" === eN ? `Try ${nN}` : "Play again"
+                  children: [(0, qs.jsx)(Qs, {
+                    name: "ready" === Gs ? "play" : "replay"
+                  }), (0, qs.jsx)("span", {
+                    children: "ready" === Gs ? `Try ${ws}` : "Play again"
                   })]
                 })]
               })]
-            }), hN && !Un(hN) && (0, BN.jsxs)("p", {
+            }), Ms && !Lw(Ms) && (0, qs.jsxs)("p", {
               className: "DocsQteCaption",
-              children: ["The ", (0, BN.jsx)("code", {
-                children: hN
+              children: ["The ", (0, qs.jsx)("code", {
+                children: Ms
               }), " icon is a Bloxd item, so it shows in game only."]
             })]
           })
         }
 
-        function de(NN) {
+        function ZG(ss) {
           let {
-            level: nN,
-            text: eN,
-            anchor: tN,
-            className: ON
-          } = NN;
-          const uN = `h${Math.min(nN,6)}`;
-          return (0, BN.jsxs)(uN, {
-                id: tN,
-                className: VN()("DocsHeading", ON),
-                children: [(0, BN.jsx)(wn, {
-                      text: eN
-                    }), (0, BN.jsx)("a", {
+            level: ws,
+            text: Gs,
+            anchor: us,
+            className: ns
+          } = ss;
+          const Es = `h${Math.min(ws,6)}`;
+          return (0, qs.jsxs)(Es, {
+                id: us,
+                className: cs()("DocsHeading", ns),
+                children: [(0, qs.jsx)(yw, {
+                      text: Gs
+                    }), (0, qs.jsx)("a", {
                         className: "DocsHeadingAnchor",
-                        href: `#${tN}`,
-                        "aria-label": `Link to ${eN.replace(/`/g,"")}`,children:"#"})]})}function Le(NN){let{items:nN,ordered:eN}=NN;const tN=eN?"ol":"ul";return(0,BN.jsx)(tN,{className:"DocsList",children:nN.map(((NN,nN)=>(0,BN.jsxs)("li",{children:[(0,BN.jsx)(wn,{text:NN.text}),NN.children.length>0&&(0,BN.jsx)(Le,{items:NN.children,ordered:eN})]},nN)))})}function Be(NN){const nN=NN[0],eN="paragraph"===(null===nN||void 0===nN?void 0:nN.kind)?nN.text.toLowerCase():"";return/^\*\*(warning|important|caution)/.test(eN)?"warning":/^\*\*(tip|prefer)/.test(eN)?"tip":"note"}function je(NN){let{block:nN}=NN;switch(nN.kind){case"heading":return(0,BN.jsx)(de,{level:nN.level,text:nN.text,anchor:nN.anchor});case"paragraph":return(0,BN.jsx)("p",{children:(0,BN.jsx)(wn,{text:nN.text})});case"code":{const NN="ts"===nN.lang?function(NN){const nN=NN.match(/^api\.addQTE\(playerId, \{\s*type: "(\w+)"/);return nN&&Object.hasOwn(In,nN[1])?nN[1]:null}(nN.code):null;return(0,BN.jsxs)(BN.Fragment,{children:[(0,BN.jsx)(iN,{code:nN.code,lang:nN.lang}),NN&&(0,BN.jsx)(re,{type:NN})]})}case"table":return(0,BN.jsx)("div",{className:"DocsTableScroll",children:(0,BN.jsxs)("table",{className:"DocsTable",children:[(0,BN.jsx)("thead",{children:(0,BN.jsx)("tr",{children:nN.header.map(((NN,nN)=>(0,BN.jsx)("th",{children:(0,BN.jsx)(wn,{text:NN})},nN)))})}),(0,BN.jsx)("tbody",{children:nN.rows.map(((NN,nN)=>(0,BN.jsx)("tr",{children:NN.map(((NN,nN)=>(0,BN.jsx)("td",{children:(0,BN.jsx)(wn,{text:NN})},nN)))},nN)))})]})});case"list":return(0,BN.jsx)(Le,{items:nN.items,ordered:nN.ordered});case"quote":return(0,BN.jsx)("aside",{className:VN()("DocsCallout",Be(nN.blocks)),children:(0,BN.jsx)(Te,{blocks:nN.blocks})});case"rule":return(0,BN.jsx)("hr",{className:"DocsRule"})}}function Te(NN){let{blocks:nN}=NN;return(0,BN.jsx)(BN.Fragment,{children:nN.map(((NN,nN)=>(0,BN.jsx)(je,{block:NN},nN)))})}var he=eN(7160),Re=eN(7162);function Xe(NN){return"blocks"===NN||"items"===NN}const Ye=new Map;function ge(NN){let nN=Ye.get(NN);return nN||(nN=function(NN){const nN={entries:[],legend:[],notes:[],examples:[]};let eN=!1;for(const VN of NN.split(/\r?\n/).slice(1)){if(VN.startsWith("#")){const NN=VN.replace(/^# ?/,""),tN=NN.match(/^\s+([A-Z]+)\s+=\s+(\w+)\s+->\s+(.+)$/);tN?nN.legend.push({code:tN[1],meaning:tN[2],usage:tN[3].trim()}):/^Examples:/.test(NN.trim())?eN=!0:eN&&NN.trim()?nN.examples.push(NN.trim()):NN.trim()&&!/^\s/.test(NN)&&nN.notes.push(NN.trim());continue}const NN=VN.trim().match(/^(.+?)(?:\s+\[([A-Z,]+)\])?$/);var tN,ON;NN&&nN.entries.push({name:NN[1],variants:null!==(tN=null===(ON=NN[2])||void 0===ON?void 0:ON.split(","))&&void 0!==tN?tN:[]})}return nN}("blocks"===NN?he:Re),Ye.set(NN,nN)),nN}function Je(NN){let{className:nN,value:eN,placeholder:tN,label:ON,onChange:VN,count:uN,children:KN}=NN;return(0,BN.jsxs)("div",{className:nN,children:[(0,BN.jsx)(TN,{name:"magnifying-glass"}),(0,BN.jsx)("input",{type:"search",value:eN,placeholder:tN,"aria-label":ON,onChange:NN=>{VN(NN.target.value)}}),KN,uN&&(0,BN.jsxs)("span",{className:"DocsFilterCount",children:[uN.visible," of ",uN.total]})]})}var ie=eN(1709);function we(NN){const nN=NN.trim().match(/^(` {
+                        href: `#${us}`,
+                        "aria-label": `Link to ${Gs.replace(/`/g,"")}`,children:"#"})]})}function UG(ss){let{items:ws,ordered:Gs}=ss;const us=Gs?"ol":"ul";return(0,qs.jsx)(us,{className:"DocsList",children:ws.map(((ss,ws)=>(0,qs.jsxs)("li",{children:[(0,qs.jsx)(yw,{text:ss.text}),ss.children.length>0&&(0,qs.jsx)(UG,{items:ss.children,ordered:Gs})]},ws)))})}function PG(ss){const ws=ss[0],Gs="paragraph"===(null===ws||void 0===ws?void 0:ws.kind)?ws.text.toLowerCase():"";return/^\*\*(warning|important|caution)/.test(Gs)?"warning":/^\*\*(tip|prefer)/.test(Gs)?"tip":"note"}function xG(ss){let{block:ws}=ss;switch(ws.kind){case"heading":return(0,qs.jsx)(ZG,{level:ws.level,text:ws.text,anchor:ws.anchor});case"paragraph":return(0,qs.jsx)("p",{children:(0,qs.jsx)(yw,{text:ws.text})});case"code":{const ss="ts"===ws.lang?function(ss){const ws=ss.match(/^api\.addQTE\(playerId, \{\s*type: "(\w+)"/);return ws&&Object.hasOwn(Rw,ws[1])?ws[1]:null}(ws.code):null;return(0,qs.jsxs)(qs.Fragment,{children:[(0,qs.jsx)(Ds,{code:ws.code,lang:ws.lang}),ss&&(0,qs.jsx)(oG,{type:ss})]})}case"table":return(0,qs.jsx)("div",{className:"DocsTableScroll",children:(0,qs.jsxs)("table",{className:"DocsTable",children:[(0,qs.jsx)("thead",{children:(0,qs.jsx)("tr",{children:ws.header.map(((ss,ws)=>(0,qs.jsx)("th",{children:(0,qs.jsx)(yw,{text:ss})},ws)))})}),(0,qs.jsx)("tbody",{children:ws.rows.map(((ss,ws)=>(0,qs.jsx)("tr",{children:ss.map(((ss,ws)=>(0,qs.jsx)("td",{children:(0,qs.jsx)(yw,{text:ss})},ws)))},ws)))})]})});case"list":return(0,qs.jsx)(UG,{items:ws.items,ordered:ws.ordered});case"quote":return(0,qs.jsx)("aside",{className:cs()("DocsCallout",PG(ws.blocks)),children:(0,qs.jsx)(qG,{blocks:ws.blocks})});case"rule":return(0,qs.jsx)("hr",{className:"DocsRule"})}}function qG(ss){let{blocks:ws}=ss;return(0,qs.jsx)(qs.Fragment,{children:ws.map(((ss,ws)=>(0,qs.jsx)(xG,{block:ss},ws)))})}var kG=Gs(7014),QG=Gs(7022);function MG(ss){return"blocks"===ss||"items"===ss}const lG=new Map;function CG(ss){let ws=lG.get(ss);return ws||(ws=function(ss){const ws={entries:[],legend:[],notes:[],examples:[]};let Gs=!1;for(const cs of ss.split(/\r?\n/).slice(1)){if(cs.startsWith("#")){const ss=cs.replace(/^# ?/,""),us=ss.match(/^\s+([A-Z]+)\s+=\s+(\w+)\s+->\s+(.+)$/);us?ws.legend.push({code:us[1],meaning:us[2],usage:us[3].trim()}):/^Examples:/.test(ss.trim())?Gs=!0:Gs&&ss.trim()?ws.examples.push(ss.trim()):ss.trim()&&!/^\s/.test(ss)&&ws.notes.push(ss.trim());continue}const ss=cs.trim().match(/^(.+?)(?:\s+\[([A-Z,]+)\])?$/);var us,ns;ss&&ws.entries.push({name:ss[1],variants:null!==(us=null===(ns=ss[2])||void 0===ns?void 0:ns.split(","))&&void 0!==us?us:[]})}return ws}("blocks"===ss?kG:QG),lG.set(ss,ws)),ws}function mG(ss){let{className:ws,value:Gs,placeholder:us,label:ns,onChange:cs,count:Es,children:Ks}=ss;return(0,qs.jsxs)("div",{className:ws,children:[(0,qs.jsx)(Qs,{name:"magnifying-glass"}),(0,qs.jsx)("input",{type:"search",value:Gs,placeholder:us,"aria-label":ns,onChange:ss=>{cs(ss.target.value)}}),Ks,Es&&(0,qs.jsxs)("span",{className:"DocsFilterCount",children:[Es.visible," of ",Es.total]})]})}var gG=Gs(1656);function rG(ss){const ws=ss.trim().match(/^(` {
                           1,
                           2
-                        })\ s * ([ ^ `]+?)\s*\1$/);return nN?nN[2]:null}function Ze(NN){return"paragraph"===NN.kind&&""===NN.text.trim()}function be(NN){const nN={name:NN.heading.text,description:[],params:[],returns:null};let eN="description";for(const ON of NN.blocks)if(!Ze(ON))if("heading"===ON.kind&&/^Parameters:?$/.test(ON.text))eN="params";else if("heading"===ON.kind&&/^Returns:?$/.test(ON.text))eN="returns",nN.returns={type:"",description:[]};else if("params"!==eN||"table"!==ON.kind){if("returns"===eN&&"paragraph"===ON.kind&&""===nN.returns.type){const NN=we(ON.text);if(null!==NN){nN.returns.type=NN.replaceAll("\\|","|");continue}}"returns"===eN?nN.returns.description.push(ON):nN.description.push(ON)}else for(const[NN,eN,VN]of ON.rows){var tN;nN.params.push({name:NN,type:null!==(tN=we(eN))&&void 0!==tN?tN:eN,description:null!==VN&&void 0!==VN?VN:""})}return nN}const Ge=/^\*\*(Type|Default|Example):\*\*\s*(.*)$/;function se(NN){return NN.filter((NN=>!Ze(NN)))}const ce=/^[\w][\w .'&!:()-]*$/,oe=/^` [ ^ `]+`( ? : [\s, ] * `[^`] + `)*$/;function ye(NN){var nN;if("code"===NN.kind&&"text"===NN.lang){const nN=NN.code.split("\n").map((NN=>NN.trim())).filter(Boolean);return nN.length>0&&nN.every((NN=>ce.test(NN)))?nN.map((NN=>({name:NN}))):null}return"paragraph"===NN.kind&&oe.test(NN.text.trim())?[...NN.text.matchAll(/`([ ^ `]+)` / g)].flatMap((NN => NN[1].split(/,\s*/).map((NN => ({
-                              name: NN.trim()
-                            }))))): "table" === NN.kind && null !== (nN = NN.header[0]) && void 0 !== nN && nN.startsWith("Song") ? NN.rows.map((NN => {
-                              let [nN, eN] = NN;
+                        })\ s * ([ ^ `]+?)\s*\1$/);return ws?ws[2]:null}function DG(ss){return"paragraph"===ss.kind&&""===ss.text.trim()}function yG(ss){const ws={name:ss.heading.text,description:[],params:[],returns:null};let Gs="description";for(const ns of ss.blocks)if(!DG(ns))if("heading"===ns.kind&&/^Parameters:?$/.test(ns.text))Gs="params";else if("heading"===ns.kind&&/^Returns:?$/.test(ns.text))Gs="returns",ws.returns={type:"",description:[]};else if("params"!==Gs||"table"!==ns.kind){if("returns"===Gs&&"paragraph"===ns.kind&&""===ws.returns.type){const ss=rG(ns.text);if(null!==ss){ws.returns.type=ss.replaceAll("\\|","|");continue}}"returns"===Gs?ws.returns.description.push(ns):ws.description.push(ns)}else for(const[ss,Gs,cs]of ns.rows){var us;ws.params.push({name:ss,type:null!==(us=rG(Gs))&&void 0!==us?us:Gs,description:null!==cs&&void 0!==cs?cs:""})}return ws}const FG=/^\*\*(Type|Default|Example):\*\*\s*(.*)$/;function zG(ss){return ss.filter((ss=>!DG(ss)))}const OG=/^[\w][\w .'&!:()-]*$/,IG=/^` [ ^ `]+`( ? : [\s, ] * `[^`] + `)*$/;function eG(ss){var ws;if("code"===ss.kind&&"text"===ss.lang){const ws=ss.code.split("\n").map((ss=>ss.trim())).filter(Boolean);return ws.length>0&&ws.every((ss=>OG.test(ss)))?ws.map((ss=>({name:ss}))):null}return"paragraph"===ss.kind&&IG.test(ss.text.trim())?[...ss.text.matchAll(/`([ ^ `]+)` / g)].flatMap((ss => ss[1].split(/,\s*/).map((ss => ({
+                              name: ss.trim()
+                            }))))): "table" === ss.kind && null !== (ws = ss.header[0]) && void 0 !== ws && ws.startsWith("Song") ? ss.rows.map((ss => {
+                              let [ws, Gs] = ss;
                               return {
-                                name: nN.replace(/`/g, ""),
-                                caption: eN
+                                name: ws.replace(/`/g, ""),
+                                caption: Gs
                               }
                             })) : null
                           }
 
-                          function Ce(NN) {
-                            const nN = [];
-                            for (const eN of NN) {
-                              const NN = ye(eN),
-                                tN = nN.at(-1),
-                                ON = "table" === eN.kind;
-                              NN ? "names" === (null === tN || void 0 === tN ? void 0 : tN.kind) && tN.isSongs === ON ? tN.names.push(...NN) : nN.push({
+                          function BG(ss) {
+                            const ws = [];
+                            for (const Gs of ss) {
+                              const ss = eG(Gs),
+                                us = ws.at(-1),
+                                ns = "table" === Gs.kind;
+                              ss ? "names" === (null === us || void 0 === us ? void 0 : us.kind) && us.isSongs === ns ? us.names.push(...ss) : ws.push({
                                 kind: "names",
-                                names: NN,
-                                isSongs: ON
-                              }) : nN.push({
+                                names: ss,
+                                isSongs: ns
+                              }) : ws.push({
                                 kind: "block",
-                                block: eN
+                                block: Gs
                               })
                             }
-                            return nN
+                            return ws
                           }
-                          const Me = {
+                          const HG = {
                             icons: "icon",
                             particles: "particle",
                             sounds: "sound",
@@ -1624,58 +1624,58 @@ export const modules = {
                             items: "item"
                           };
 
-                          function De(NN, nN) {
-                            return `${Me[NN]}-${(0,wN.p)(nN)}`
+                          function TG(ss, ws) {
+                            return `${HG[ss]}-${(0,ys.s)(ws)}`
                           }
-                          const pe = new WeakMap;
+                          const hG = new WeakMap;
 
-                          function ve(NN, nN, eN) {
-                            let tN = pe.get(nN);
-                            if (!tN) {
-                              tN = new Map;
-                              const eN = new Set;
-                              for (const ON of (0, wN.s)(nN)) {
-                                const nN = Ce(se(ON.blocks)).map((nN => {
-                                  if ("block" === nN.kind) return nN;
+                          function SG(ss, ws, Gs) {
+                            let us = hG.get(ws);
+                            if (!us) {
+                              us = new Map;
+                              const Gs = new Set;
+                              for (const ns of (0, ys.w)(ws)) {
+                                const ws = BG(zG(ns.blocks)).map((ws => {
+                                  if ("block" === ws.kind) return ws;
                                   return {
                                     kind: "names",
-                                    names: nN.names.map((nN => {
-                                      var tN, VN;
-                                      const uN = De(NN, nN.name);
-                                      let KN = uN;
-                                      for (let NN = 2; eN.has(KN); NN++) KN = `${uN}-${NN}`;
-                                      return eN.add(KN), {
-                                        ...nN,
-                                        anchor: KN,
-                                        heading: null !== (tN = null === (VN = ON.heading) || void 0 === VN ? void 0 : VN.text) && void 0 !== tN ? tN : ""
+                                    names: ws.names.map((ws => {
+                                      var us, cs;
+                                      const Es = TG(ss, ws.name);
+                                      let Ks = Es;
+                                      for (let ss = 2; Gs.has(Ks); ss++) Ks = `${Es}-${ss}`;
+                                      return Gs.add(Ks), {
+                                        ...ws,
+                                        anchor: Ks,
+                                        heading: null !== (us = null === (cs = ns.heading) || void 0 === cs ? void 0 : cs.text) && void 0 !== us ? us : ""
                                       }
                                     })),
-                                    isSongs: nN.isSongs
+                                    isSongs: ws.isSongs
                                   }
                                 }));
-                                tN.set(ON.blocks, nN)
+                                us.set(ns.blocks, ws)
                               }
-                              pe.set(nN, tN)
+                              hG.set(ws, us)
                             }
-                            const ON = tN.get(eN);
-                            if (!ON) throw new Error("Gallery blocks must be the page's intro or one of its sections");
-                            return ON
+                            const ns = us.get(Gs);
+                            if (!ns) throw new Error("Gallery blocks must be the page's intro or one of its sections");
+                            return ns
                           }
-                          const Ie = "/textures/docs/skinPreviews",
-                            Se = [{
+                          const tG = "/textures/docs/skinPreviews",
+                            RG = [{
                               heading: "NPC Skins",
                               prefix: "npc"
                             }, {
                               heading: "Poses",
                               prefix: "pose"
                             }];
-                          var ke = eN(3711),
-                            Ue = eN(3723);
+                          var WG = Gs(3589),
+                            VG = Gs(3603);
 
-                          function Qe(NN) {
-                            return Object.hasOwn(ke.g, NN) ? ke.g[NN] : null
+                          function LG(ss) {
+                            return Object.hasOwn(WG.g, ss) ? WG.g[ss] : null
                           }
-                          const le = {
+                          const pG = {
                             dir1: [-1, -1, -1],
                             dir2: [1, 1, 1],
                             texture: "bubble",
@@ -1697,453 +1697,453 @@ export const modules = {
                               factor: 1,
                               factor2: 1
                             }],
-                            blendMode: Ue.g.Standard
+                            blendMode: VG.e.Standard
                           };
 
-                          function xe(NN, nN, eN) {
-                            return nN + (eN - nN) * NN()
+                          function vG(ss, ws, Gs) {
+                            return ws + (Gs - ws) * ss()
                           }
 
-                          function ae(NN, nN, eN) {
-                            return NN + (nN - NN) * eN
+                          function YG(ss, ws, Gs) {
+                            return ss + (ws - ss) * Gs
                           }
 
-                          function Pe(NN) {
-                            return NN.length > 0 && "timeFraction" in NN[0]
+                          function aG(ss) {
+                            return ss.length > 0 && "timeFraction" in ss[0]
                           }
 
-                          function Ee(NN, nN) {
-                            if (0 === NN.colorGradients.length) return [{
+                          function fG(ss, ws) {
+                            if (0 === ss.colorGradients.length) return [{
                               at: 0,
                               colour: [1, 1, 1, 1]
                             }];
-                            if (!Pe(NN.colorGradients)) {
-                              const eN = NN.colorGradients,
+                            if (!aG(ss.colorGradients)) {
+                              const Gs = ss.colorGradients,
                                 {
-                                  color: tN
-                                } = eN[Math.floor(nN() * eN.length) % eN.length];
+                                  color: us
+                                } = Gs[Math.floor(ws() * Gs.length) % Gs.length];
                               return [{
                                 at: 0,
-                                colour: [tN[0] / 255, tN[1] / 255, tN[2] / 255, 1]
+                                colour: [us[0] / 255, us[1] / 255, us[2] / 255, 1]
                               }]
                             }
-                            return [...NN.colorGradients].sort(((NN, nN) => NN.timeFraction - nN.timeFraction)).map((NN => {
-                              var eN, tN, ON;
-                              const VN = NN.minColor,
-                                uN = null !== (eN = NN.maxColor) && void 0 !== eN ? eN : VN,
-                                KN = nN(),
-                                HN = [ae(VN[0], uN[0], KN) / 255, ae(VN[1], uN[1], KN) / 255, ae(VN[2], uN[2], KN) / 255, ae(null !== (tN = VN[3]) && void 0 !== tN ? tN : 1, null !== (ON = uN[3]) && void 0 !== ON ? ON : 1, KN)];
+                            return [...ss.colorGradients].sort(((ss, ws) => ss.timeFraction - ws.timeFraction)).map((ss => {
+                              var Gs, us, ns;
+                              const cs = ss.minColor,
+                                Es = null !== (Gs = ss.maxColor) && void 0 !== Gs ? Gs : cs,
+                                Ks = ws(),
+                                bs = [YG(cs[0], Es[0], Ks) / 255, YG(cs[1], Es[1], Ks) / 255, YG(cs[2], Es[2], Ks) / 255, YG(null !== (us = cs[3]) && void 0 !== us ? us : 1, null !== (ns = Es[3]) && void 0 !== ns ? ns : 1, Ks)];
                               return {
-                                at: NN.timeFraction,
-                                colour: HN
+                                at: ss.timeFraction,
+                                colour: bs
                               }
                             }))
                           }
 
-                          function me(NN, nN, eN, tN) {
-                            const ON = xe(tN, NN.minEmitPower, NN.maxEmitPower),
-                              VN = nN => xe(tN, Math.min(NN.dir1[nN], NN.dir2[nN]), Math.max(NN.dir1[nN], NN.dir2[nN])) * ON,
-                              uN = [...NN.velocityGradients].sort(((NN, nN) => NN.timeFraction - nN.timeFraction)).map((NN => ({
-                                at: NN.timeFraction,
-                                factor: xe(tN, NN.factor, NN.factor2)
+                          function NG(ss, ws, Gs, us) {
+                            const ns = vG(us, ss.minEmitPower, ss.maxEmitPower),
+                              cs = ws => vG(us, Math.min(ss.dir1[ws], ss.dir2[ws]), Math.max(ss.dir1[ws], ss.dir2[ws])) * ns,
+                              Es = [...ss.velocityGradients].sort(((ss, ws) => ss.timeFraction - ws.timeFraction)).map((ss => ({
+                                at: ss.timeFraction,
+                                factor: vG(us, ss.factor, ss.factor2)
                               })));
                             return {
-                              pos: [xe(tN, nN[0], eN[0]), xe(tN, nN[1], eN[1]), xe(tN, nN[2], eN[2])],
-                              dir: [VN(0), VN(1), VN(2)],
+                              pos: [vG(us, ws[0], Gs[0]), vG(us, ws[1], Gs[1]), vG(us, ws[2], Gs[2])],
+                              dir: [cs(0), cs(1), cs(2)],
                               age: 0,
-                              life: xe(tN, NN.minLifeTime, NN.maxLifeTime),
-                              size: xe(tN, NN.minSize, NN.maxSize),
-                              colours: Ee(NN, tN),
-                              velocityFactors: uN
+                              life: vG(us, ss.minLifeTime, ss.maxLifeTime),
+                              size: vG(us, ss.minSize, ss.maxSize),
+                              colours: fG(ss, us),
+                              velocityFactors: Es
                             }
                           }
 
-                          function We(NN, nN, eN, tN) {
-                            if (nN < NN[0].at) return eN(Math.min(1, NN.length - 1));
-                            for (let ON = 0; ON < NN.length - 1; ON++)
-                              if (nN <= NN[ON + 1].at) {
-                                const VN = NN[ON + 1].at - NN[ON].at;
-                                return tN(eN(ON), eN(ON + 1), VN > 0 ? (nN - NN[ON].at) / VN : 1)
-                              } return eN(NN.length - 1)
+                          function XG(ss, ws, Gs, us) {
+                            if (ws < ss[0].at) return Gs(Math.min(1, ss.length - 1));
+                            for (let ns = 0; ns < ss.length - 1; ns++)
+                              if (ws <= ss[ns + 1].at) {
+                                const cs = ss[ns + 1].at - ss[ns].at;
+                                return us(Gs(ns), Gs(ns + 1), cs > 0 ? (ws - ss[ns].at) / cs : 1)
+                              } return Gs(ss.length - 1)
                           }
 
-                          function ze(NN) {
-                            return We(NN.colours, NN.age / NN.life, (nN => NN.colours[nN].colour), ((NN, nN, eN) => [ae(NN[0], nN[0], eN), ae(NN[1], nN[1], eN), ae(NN[2], nN[2], eN), ae(NN[3], nN[3], eN)]))
+                          function AG(ss) {
+                            return XG(ss.colours, ss.age / ss.life, (ws => ss.colours[ws].colour), ((ss, ws, Gs) => [YG(ss[0], ws[0], Gs), YG(ss[1], ws[1], Gs), YG(ss[2], ws[2], Gs), YG(ss[3], ws[3], Gs)]))
                           }
 
-                          function qe(NN, nN, eN) {
-                            if (NN.age += eN, NN.age >= NN.life) return !1;
-                            const tN = function(NN) {
-                              return 0 === NN.velocityFactors.length ? 1 : We(NN.velocityFactors, NN.age / NN.life, (nN => NN.velocityFactors[nN].factor), ae)
-                            }(NN) * eN;
-                            for (let VN = 0; VN < 3; VN++) {
-                              var ON;
-                              NN.pos[VN] += NN.dir[VN] * tN, NN.dir[VN] += (null !== (ON = nN[VN]) && void 0 !== ON ? ON : 0) * eN
+                          function dG(ss, ws, Gs) {
+                            if (ss.age += Gs, ss.age >= ss.life) return !1;
+                            const us = function(ss) {
+                              return 0 === ss.velocityFactors.length ? 1 : XG(ss.velocityFactors, ss.age / ss.life, (ws => ss.velocityFactors[ws].factor), YG)
+                            }(ss) * Gs;
+                            for (let cs = 0; cs < 3; cs++) {
+                              var ns;
+                              ss.pos[cs] += ss.dir[cs] * us, ss.dir[cs] += (null !== (ns = ws[cs]) && void 0 !== ns ? ns : 0) * Gs
                             }
                             return !0
                           }
 
-                          function Ae(NN) {
-                            return String(Math.round(1e6 * NN) / 1e6)
+                          function iG(ss) {
+                            return String(Math.round(1e6 * ss) / 1e6)
                           }
 
-                          function Nt(NN) {
-                            return `[${NN.map(Ae).join(", ")}]`
+                          function su(ss) {
+                            return `[${ss.map(iG).join(", ")}]`
                           }
 
-                          function nt(NN, nN) {
-                            const eN = `${nN}    `;
-                            return `[\n${(Pe(NN)?NN.map((NN=>{const nN=[`${eN}    timeFraction: ${Ae(NN.timeFraction)},`,`${eN}    minColor: ${Nt(NN.minColor)},`];return NN.maxColor&&nN.push(`${eN}    maxColor: ${Nt(NN.maxColor)},`),`${eN}{\n${nN.join("\n")}\n${eN}},`})):NN.map((NN=>`
+                          function wu(ss, ws) {
+                            const Gs = `${ws}    `;
+                            return `[\n${(aG(ss)?ss.map((ss=>{const ws=[`${Gs}    timeFraction: ${iG(ss.timeFraction)},`,`${Gs}    minColor: ${su(ss.minColor)},`];return ss.maxColor&&ws.push(`${Gs}    maxColor: ${su(ss.maxColor)},`),`${Gs}{\n${ws.join("\n")}\n${Gs}},`})):ss.map((ss=>`
                             $ {
-                              eN
+                              Gs
                             } {
                               color: $ {
-                                Nt(NN.color)
+                                su(ss.color)
                               }
-                            }, `))).join("\n")}\n${nN}]`
+                            }, `))).join("\n")}\n${ws}]`
                           }
-                          const et = "let [x, y, z] = thisPos\ny += 1\napi.playParticleEffect({\n",
-                            tt = "    pos1: [x, y, z],\n    pos2: [x + 1, y + 1, z + 1],";
-                          const Ot = .6;
+                          const Gu = "let [x, y, z] = thisPos\ny += 1\napi.playParticleEffect({\n",
+                            uu = "    pos1: [x, y, z],\n    pos2: [x + 1, y + 1, z + 1],";
+                          const nu = .6;
 
-                          function Vt(NN, nN) {
-                            return `${nN?"song":"sound"}:${NN}`
+                          function cu(ss, ws) {
+                            return `${ws?"song":"sound"}:${ss}`
                           }
-                          let ut = {
+                          let Eu = {
                               track: null,
-                              volume: Ot
+                              volume: nu
                             },
-                            Kt = null,
-                            Ht = 0,
-                            Ft = 0;
-                          const ft = new Set;
+                            Ju = null,
+                            Ku = 0,
+                            ju = 0;
+                          const bu = new Set;
 
-                          function rt(NN) {
-                            ut = {
-                              ...ut,
-                              ...NN
-                            }, ft.forEach((NN => {
-                              NN()
+                          function ou(ss) {
+                            Eu = {
+                              ...Eu,
+                              ...ss
+                            }, bu.forEach((ss => {
+                              ss()
                             }))
                           }
 
-                          function dt(NN) {
-                            ut.track && rt({
+                          function Zu(ss) {
+                            Eu.track && ou({
                               track: {
-                                ...ut.track,
-                                ...NN
+                                ...Eu.track,
+                                ...ss
                               }
                             })
                           }
 
-                          function Lt(NN) {
-                            const [nN, eN] = (0, tN.useState)((() => NN(ut))), ON = (0, tN.useRef)(NN);
-                            return ON.current = NN, (0, tN.useEffect)((() => {
-                              const NN = () => {
-                                eN((() => ON.current(ut)))
+                          function Uu(ss) {
+                            const [ws, Gs] = (0, us.useState)((() => ss(Eu))), ns = (0, us.useRef)(ss);
+                            return ns.current = ss, (0, us.useEffect)((() => {
+                              const ss = () => {
+                                Gs((() => ns.current(Eu)))
                               };
-                              return ft.add(NN), NN(), () => {
-                                ft.delete(NN)
+                              return bu.add(ss), ss(), () => {
+                                bu.delete(ss)
                               }
-                            }), []), nN
+                            }), []), ws
                           }
 
-                          function Bt() {
-                            Ht++;
-                            const NN = Kt;
-                            Kt = null, null === NN || void 0 === NN || NN.stop()
+                          function Pu() {
+                            Ku++;
+                            const ss = Ju;
+                            Ju = null, null === ss || void 0 === ss || ss.stop()
                           }
 
-                          function jt(NN, nN) {
-                            let tN = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-                            Bt();
-                            const ON = Ht,
+                          function xu(ss, ws) {
+                            let us = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+                            Pu();
+                            const ns = Ku,
                               {
-                                track: VN
-                              } = ut,
-                              uN = VN && VN.name === NN && VN.isSong === nN ? VN.duration : 0;
-                            Ft = tN, rt({
+                                track: cs
+                              } = Eu,
+                              Es = cs && cs.name === ss && cs.isSong === ws ? cs.duration : 0;
+                            ju = us, ou({
                               track: {
-                                name: NN,
-                                isSong: nN,
+                                name: ss,
+                                isSong: ws,
                                 status: "loading",
-                                duration: uN
+                                duration: Es
                               }
-                            }), Promise.all([eN.e(289), eN.e(324)]).then((() => eN(44592))).then((eN => {
+                            }), Promise.all([Gs.e(289), Gs.e(324)]).then((() => Gs(44330))).then((Gs => {
                               let {
-                                playDocsSound: VN
-                              } = eN;
-                              ON === Ht && (Kt = VN(NN, nN, ut.volume, tN, {
-                                onPlay: NN => {
-                                  ON === Ht && dt({
+                                playDocsSound: cs
+                              } = Gs;
+                              ns === Ku && (Ju = cs(ss, ws, Eu.volume, us, {
+                                onPlay: ss => {
+                                  ns === Ku && Zu({
                                     status: "playing",
-                                    duration: NN
+                                    duration: ss
                                   })
                                 },
-                                onEnd: NN => {
-                                  var nN, eN;
-                                  ON === Ht && (Kt = null, NN ? rt({
+                                onEnd: ss => {
+                                  var ws, Gs;
+                                  ns === Ku && (Ju = null, ss ? ou({
                                     track: null
-                                  }) : (Ft = null !== (nN = null === (eN = ut.track) || void 0 === eN ? void 0 : eN.duration) && void 0 !== nN ? nN : 0, dt({
+                                  }) : (ju = null !== (ws = null === (Gs = Eu.track) || void 0 === Gs ? void 0 : Gs.duration) && void 0 !== ws ? ws : 0, Zu({
                                     status: "paused"
                                   })))
                                 }
                               }))
-                            })).catch((nN => {
-                              console.error(`Could not play docs sound ${NN}`, nN), ON === Ht && rt({
+                            })).catch((ws => {
+                              console.error(`Could not play docs sound ${ss}`, ws), ns === Ku && ou({
                                 track: null
                               })
                             }))
                           }
 
-                          function Tt() {
+                          function qu() {
                             const {
-                              track: NN
-                            } = ut;
-                            if (!NN) return;
-                            if ("playing" === NN.status && Kt) return Ft = Kt.EY(), Kt.pause(), void dt({
+                              track: ss
+                            } = Eu;
+                            if (!ss) return;
+                            if ("playing" === ss.status && Ju) return ju = Ju.zC(), Ju.pause(), void Zu({
                               status: "paused"
                             });
-                            if ("loading" === NN.status) return Bt(), void dt({
+                            if ("loading" === ss.status) return Pu(), void Zu({
                               status: "paused"
                             });
-                            if (Kt) return void Kt.resume();
-                            const nN = NN.duration > 0 && Ft >= NN.duration - .05;
-                            jt(NN.name, NN.isSong, nN ? 0 : Ft)
+                            if (Ju) return void Ju.resume();
+                            const ws = ss.duration > 0 && ju >= ss.duration - .05;
+                            xu(ss.name, ss.isSong, ws ? 0 : ju)
                           }
 
-                          function ht() {
-                            var NN;
-                            return Kt && "playing" === (null === (NN = ut.track) || void 0 === NN ? void 0 : NN.status) ? Kt.EY() : Ft
+                          function ku() {
+                            var ss;
+                            return Ju && "playing" === (null === (ss = Eu.track) || void 0 === ss ? void 0 : ss.status) ? Ju.zC() : ju
                           }
 
-                          function Rt(NN) {
-                            var nN;
-                            null === (nN = Kt) || void 0 === nN || nN.setVolume(NN), rt({
-                              volume: NN
+                          function Qu(ss) {
+                            var ws;
+                            null === (ws = Ju) || void 0 === ws || ws.setVolume(ss), ou({
+                              volume: ss
                             })
                           }
 
-                          function Xt() {
-                            Bt(), Ft = 0, rt({
+                          function Mu() {
+                            Pu(), ju = 0, ou({
                               track: null
                             })
                           }
-                          const Yt = (0, tN.createContext)(null);
-                          let gt = null;
+                          const lu = (0, us.createContext)(null);
+                          let Cu = null;
 
-                          function Jt() {
-                            const [NN, nN] = (0, tN.useState)(null);
-                            return (0, tN.useEffect)((() => {
-                              let NN = !1;
-                              return gt ??= Promise.all([eN.e(94), eN.e(98), eN.e(95), eN.e(99), eN.e(96), eN.e(97), eN.e(229), eN.e(39), eN.e(299)]).then((() => eN(44590))), gt.then((eN => {
-                                NN || nN(eN)
-                              }), (NN => {
-                                console.error("Could not load the docs gallery's textures", NN), gt = null
+                          function mu() {
+                            const [ss, ws] = (0, us.useState)(null);
+                            return (0, us.useEffect)((() => {
+                              let ss = !1;
+                              return Cu ??= Promise.all([Gs.e(94), Gs.e(98), Gs.e(95), Gs.e(99), Gs.e(96), Gs.e(97), Gs.e(229), Gs.e(39), Gs.e(299)]).then((() => Gs(44327))), Cu.then((Gs => {
+                                ss || ws(Gs)
+                              }), (ss => {
+                                console.error("Could not load the docs gallery's textures", ss), Cu = null
                               })), () => {
-                                NN = !0
+                                ss = !0
                               }
-                            }), []), NN
+                            }), []), ss
                           }
-                          const it = 24,
-                            wt = /^[a-z]+_(\d+(_\d+)?|none)$/;
+                          const gu = 24,
+                            ru = /^[a-z]+_(\d+(_\d+)?|none)$/;
 
-                          function Zt(NN, nN) {
-                            const eN = "skins" === NN ? function(NN, nN) {
-                              const eN = Se.find((nN => NN.startsWith(nN.heading)));
-                              return eN ? function(NN, nN) {
-                                return `${NN}-${nN}`
-                              }(eN.prefix, nN) : null
-                            }(nN.heading, nN.name) : null;
-                            return null === eN ? null : `${Ie}/${eN}.webp`
+                          function Du(ss, ws) {
+                            const Gs = "skins" === ss ? function(ss, ws) {
+                              const Gs = RG.find((ws => ss.startsWith(ws.heading)));
+                              return Gs ? function(ss, ws) {
+                                return `${ss}-${ws}`
+                              }(Gs.prefix, ws) : null
+                            }(ws.heading, ws.name) : null;
+                            return null === Gs ? null : `${tG}/${Gs}.webp`
                           }
 
-                          function bt(NN) {
+                          function yu(ss) {
                             let {
-                              kind: nN,
-                              entry: eN,
-                              assets: ON,
-                              renderedUrl: uN
-                            } = NN;
+                              kind: ws,
+                              entry: Gs,
+                              assets: ns,
+                              renderedUrl: Es
+                            } = ss;
                             const {
-                              name: KN
-                            } = eN, [HN, FN] = (0, tN.useState)(!1);
-                            if ("icons" === nN && Un(KN)) return (0, BN.jsx)(ie.d, {
+                              name: Ks
+                            } = Gs, [bs, os] = (0, us.useState)(!1);
+                            if ("icons" === ws && Lw(Ks)) return (0, qs.jsx)(gG.e, {
                               className: "DocsTileIcon",
-                              name: KN
+                              name: Ks
                             });
-                            let fN = null;
-                            var rN;
-                            if ("icons" === nN) fN = null !== (rN = null === ON || void 0 === ON ? void 0 : ON.getIngameIconUrl(KN)) && void 0 !== rN ? rN : null;
-                            else if ("particles" === nN) {
-                              var dN, LN, jN;
-                              fN = null !== (dN = null === ON || void 0 === ON ? void 0 : ON.getParticleTextureUrl(null !== (LN = null === (jN = Qe(KN)) || void 0 === jN ? void 0 : jN.texture) && void 0 !== LN ? LN : KN)) && void 0 !== dN ? dN : null
-                            } else "skins" === nN && (fN = null !== uN && void 0 !== uN ? uN : wt.test(KN) ? `/textures/charSkins/previews/${KN}_preview.png` : null);
-                            return !fN || HN ? (0, BN.jsx)(TN, {
+                            let Zs = null;
+                            var Us;
+                            if ("icons" === ws) Zs = null !== (Us = null === ns || void 0 === ns ? void 0 : ns.getIngameIconUrl(Ks)) && void 0 !== Us ? Us : null;
+                            else if ("particles" === ws) {
+                              var Ps, xs, ks;
+                              Zs = null !== (Ps = null === ns || void 0 === ns ? void 0 : ns.getParticleTextureUrl(null !== (xs = null === (ks = LG(Ks)) || void 0 === ks ? void 0 : ks.texture) && void 0 !== xs ? xs : Ks)) && void 0 !== Ps ? Ps : null
+                            } else "skins" === ws && (Zs = null !== Es && void 0 !== Es ? Es : ru.test(Ks) ? `/textures/charSkins/previews/${Ks}_preview.png` : null);
+                            return !Zs || bs ? (0, qs.jsx)(Qs, {
                               className: "DocsTileIcon Placeholder",
-                              name: "skins" === nN ? "person" : "image"
-                            }) : (0, BN.jsx)("img", {
-                              className: VN()("DocsTileImage", {
-                                Pixelated: "skins" !== nN
+                              name: "skins" === ws ? "person" : "image"
+                            }) : (0, qs.jsx)("img", {
+                              className: cs()("DocsTileImage", {
+                                Pixelated: "skins" !== ws
                               }),
-                              src: fN,
-                              srcSet: fN === uN ? `${fN} 2x` : void 0,
+                              src: Zs,
+                              srcSet: Zs === Es ? `${Zs} 2x` : void 0,
                               alt: "",
                               loading: "lazy",
                               onError: () => {
-                                console.warn(`Docs gallery: could not load ${fN}`), FN(!0)
+                                console.warn(`Docs gallery: could not load ${Zs}`), os(!0)
                               }
                             })
                           }
 
-                          function Gt(NN) {
+                          function Fu(ss) {
                             let {
-                              entry: nN,
-                              isSong: eN
-                            } = NN;
-                            const tN = Lt((NN => {
+                              entry: ws,
+                              isSong: Gs
+                            } = ss;
+                            const us = Uu((ss => {
                                 let {
-                                  track: tN
-                                } = NN;
-                                return (null === tN || void 0 === tN ? void 0 : tN.name) === nN.name && tN.isSong === eN ? tN.status : null
+                                  track: us
+                                } = ss;
+                                return (null === us || void 0 === us ? void 0 : us.name) === ws.name && us.isSong === Gs ? us.status : null
                               })),
-                              ON = null !== tN && "paused" !== tN;
-                            return (0, BN.jsxs)("button", {
+                              ns = null !== us && "paused" !== us;
+                            return (0, qs.jsxs)("button", {
                               type: "button",
-                              id: nN.anchor,
-                              className: VN()("DocsSoundTile", {
-                                Playing: ON
+                              id: ws.anchor,
+                              className: cs()("DocsSoundTile", {
+                                Playing: ns
                               }),
-                              "data-docs-track": Vt(nN.name, eN),
-                              "aria-label": ON ? `Pause ${nN.name}` : `Play ${nN.name}`,
+                              "data-docs-track": cu(ws.name, Gs),
+                              "aria-label": ns ? `Pause ${ws.name}` : `Play ${ws.name}`,
                               onClick: () => {
-                                null !== tN ? Tt() : jt(nN.name, eN)
+                                null !== us ? qu() : xu(ws.name, Gs)
                               },
-                              children: [(0, BN.jsx)("span", {
+                              children: [(0, qs.jsx)("span", {
                                 className: "DocsSoundPlay",
-                                children: (0, BN.jsx)(TN, {
-                                  name: ON ? "pause" : "play"
+                                children: (0, qs.jsx)(Qs, {
+                                  name: ns ? "pause" : "play"
                                 })
-                              }), (0, BN.jsx)("code", {
+                              }), (0, qs.jsx)("code", {
                                 className: "DocsSoundName",
-                                children: nN.name
-                              }), nN.caption && (0, BN.jsx)("span", {
+                                children: ws.name
+                              }), ws.caption && (0, qs.jsx)("span", {
                                 className: "DocsSoundCaption",
-                                children: nN.caption
+                                children: ws.caption
                               })]
                             })
                           }
 
-                          function st(NN) {
+                          function zu(ss) {
                             let {
-                              kind: nN,
-                              names: eN,
-                              isSongs: ON
-                            } = NN;
-                            const uN = Jt(),
-                              [KN, HN] = RN(),
-                              FN = !1 === (null === KN || void 0 === KN ? void 0 : KN.failed) ? KN.text : null,
-                              fN = (0, tN.useContext)(Yt),
-                              [rN, dN] = (0, tN.useState)(""),
-                              LN = rN.trim().toLowerCase(),
-                              jN = LN ? eN.filter((NN => NN.name.toLowerCase().includes(LN))) : eN;
-                            return (0, BN.jsxs)("div", {
+                              kind: ws,
+                              names: Gs,
+                              isSongs: ns
+                            } = ss;
+                            const Es = mu(),
+                              [Ks, bs] = ls(),
+                              os = !1 === (null === Ks || void 0 === Ks ? void 0 : Ks.failed) ? Ks.text : null,
+                              Zs = (0, us.useContext)(lu),
+                              [Us, Ps] = (0, us.useState)(""),
+                              xs = Us.trim().toLowerCase(),
+                              ks = xs ? Gs.filter((ss => ss.name.toLowerCase().includes(xs))) : Gs;
+                            return (0, qs.jsxs)("div", {
                               className: "DocsGallery",
-                              children: [eN.length > it && (0, BN.jsx)(Je, {
+                              children: [Gs.length > gu && (0, qs.jsx)(mG, {
                                 className: "DocsGalleryFilter",
-                                value: rN,
-                                placeholder: `Filter ${eN.length} names\u2026`,
+                                value: Us,
+                                placeholder: `Filter ${Gs.length} names\u2026`,
                                 label: "Filter names",
-                                onChange: dN,
-                                count: LN ? {
-                                  visible: jN.length,
-                                  total: eN.length
+                                onChange: Ps,
+                                count: xs ? {
+                                  visible: ks.length,
+                                  total: Gs.length
                                 } : null
-                              }), (0, BN.jsx)("div", {
-                                className: VN()("DocsGalleryGrid", `Kind-${nN}`, {
-                                  Songs: ON
+                              }), (0, qs.jsx)("div", {
+                                className: cs()("DocsGalleryGrid", `Kind-${ws}`, {
+                                  Songs: ns
                                 }),
-                                children: jN.map((NN => {
-                                  if ("sounds" === nN) return (0, BN.jsx)(Gt, {
-                                    entry: NN,
-                                    isSong: ON
-                                  }, NN.anchor);
-                                  if (fN && "particles" === nN && Qe(NN.name)) return (0, BN.jsxs)("button", {
+                                children: ks.map((ss => {
+                                  if ("sounds" === ws) return (0, qs.jsx)(Fu, {
+                                    entry: ss,
+                                    isSong: ns
+                                  }, ss.anchor);
+                                  if (Zs && "particles" === ws && LG(ss.name)) return (0, qs.jsxs)("button", {
                                     type: "button",
-                                    id: NN.anchor,
-                                    className: VN()("DocsTile Previewable", {
-                                      Copied: FN === NN.name
+                                    id: ss.anchor,
+                                    className: cs()("DocsTile Previewable", {
+                                      Copied: os === ss.name
                                     }),
-                                    title: `Play "${NN.name}" in the playground and copy its name`,
+                                    title: `Play "${ss.name}" in the playground and copy its name`,
                                     onClick: () => {
-                                      fN(NN.name), HN(NN.name)
+                                      Zs(ss.name), bs(ss.name)
                                     },
-                                    children: [(0, BN.jsxs)("span", {
+                                    children: [(0, qs.jsxs)("span", {
                                       className: "DocsTilePreview",
-                                      children: [(0, BN.jsx)(bt, {
-                                        kind: nN,
-                                        entry: NN,
-                                        assets: uN,
+                                      children: [(0, qs.jsx)(yu, {
+                                        kind: ws,
+                                        entry: ss,
+                                        assets: Es,
                                         renderedUrl: null
-                                      }), (0, BN.jsx)("span", {
+                                      }), (0, qs.jsx)("span", {
                                         className: "DocsTilePlayBadge",
-                                        children: (0, BN.jsx)(TN, {
+                                        children: (0, qs.jsx)(Qs, {
                                           name: "play"
                                         })
                                       })]
-                                    }), (0, BN.jsx)("span", {
+                                    }), (0, qs.jsx)("span", {
                                       className: "DocsTileName",
-                                      children: FN === NN.name ? "Copied!" : NN.name
+                                      children: os === ss.name ? "Copied!" : ss.name
                                     })]
-                                  }, NN.anchor);
-                                  const eN = Zt(nN, NN);
-                                  return (0, BN.jsxs)("button", {
+                                  }, ss.anchor);
+                                  const Gs = Du(ws, ss);
+                                  return (0, qs.jsxs)("button", {
                                     type: "button",
-                                    id: NN.anchor,
-                                    className: VN()("DocsTile", {
-                                      Copied: FN === NN.name
+                                    id: ss.anchor,
+                                    className: cs()("DocsTile", {
+                                      Copied: os === ss.name
                                     }),
-                                    title: `Copy "${NN.name}"`,
+                                    title: `Copy "${ss.name}"`,
                                     onClick: () => {
-                                      HN(NN.name)
+                                      bs(ss.name)
                                     },
-                                    children: [(0, BN.jsx)("span", {
-                                      className: VN()("DocsTilePreview", {
-                                        Rendered: null !== eN
+                                    children: [(0, qs.jsx)("span", {
+                                      className: cs()("DocsTilePreview", {
+                                        Rendered: null !== Gs
                                       }),
-                                      children: (0, BN.jsx)(bt, {
-                                        kind: nN,
-                                        entry: NN,
-                                        assets: uN,
-                                        renderedUrl: eN
+                                      children: (0, qs.jsx)(yu, {
+                                        kind: ws,
+                                        entry: ss,
+                                        assets: Es,
+                                        renderedUrl: Gs
                                       })
-                                    }), (0, BN.jsx)("span", {
+                                    }), (0, qs.jsx)("span", {
                                       className: "DocsTileName",
-                                      children: FN === NN.name ? "Copied!" : NN.name
+                                      children: os === ss.name ? "Copied!" : ss.name
                                     })]
-                                  }, NN.anchor)
+                                  }, ss.anchor)
                                 }))
                               })]
                             })
                           }
 
-                          function ct(NN) {
+                          function Ou(ss) {
                             let {
-                              kind: nN,
-                              content: eN,
-                              blocks: tN
-                            } = NN;
-                            return (0, BN.jsx)(BN.Fragment, {
-                              children: ve(nN, eN, tN).map(((NN, eN) => "block" === NN.kind ? (0, BN.jsx)(je, {
-                                block: NN.block
-                              }, eN) : (0, BN.jsx)(st, {
-                                kind: nN,
-                                names: NN.names,
-                                isSongs: NN.isSongs
-                              }, eN)))
+                              kind: ws,
+                              content: Gs,
+                              blocks: us
+                            } = ss;
+                            return (0, qs.jsx)(qs.Fragment, {
+                              children: SG(ws, Gs, us).map(((ss, Gs) => "block" === ss.kind ? (0, qs.jsx)(xG, {
+                                block: ss.block
+                              }, Gs) : (0, qs.jsx)(zu, {
+                                kind: ws,
+                                names: ss.names,
+                                isSongs: ss.isSongs
+                              }, Gs)))
                             })
                           }
-                          const ot = [{
+                          const Iu = [{
                             pageId: "readme"
                           }, {
                             pageId: "snippets",
@@ -2161,782 +2161,782 @@ export const modules = {
                             countNoun: "options"
                           }];
 
-                          function yt(NN) {
+                          function eu(ss) {
                             let {
-                              cards: nN = ot,
-                              label: eN = "Start here"
-                            } = NN;
-                            const ON = (0, tN.useContext)(Bn);
-                            return (0, BN.jsx)("nav", {
+                              cards: ws = Iu,
+                              label: Gs = "Start here"
+                            } = ss;
+                            const ns = (0, us.useContext)(kw);
+                            return (0, qs.jsx)("nav", {
                               className: "DocsLandingCards",
-                              "aria-label": eN,
-                              children: nN.map((NN => {
+                              "aria-label": Gs,
+                              children: ws.map((ss => {
                                 let {
-                                  pageId: nN,
-                                  countNoun: eN
-                                } = NN;
-                                const tN = IN(nN);
-                                return (0, BN.jsxs)(uN.c, {
-                                  to: xN(ON, tN),
+                                  pageId: ws,
+                                  countNoun: Gs
+                                } = ss;
+                                const us = Ws(ws);
+                                return (0, qs.jsxs)(Es.e, {
+                                  to: as(ns, us),
                                   className: "DocsLandingCard",
-                                  children: [(0, BN.jsx)("span", {
+                                  children: [(0, qs.jsx)("span", {
                                     className: "DocsLandingCardIcon",
-                                    children: (0, BN.jsx)(TN, {
-                                      name: tN.icon
+                                    children: (0, qs.jsx)(Qs, {
+                                      name: us.icon
                                     })
-                                  }), (0, BN.jsx)("span", {
+                                  }), (0, qs.jsx)("span", {
                                     className: "DocsLandingCardTitle",
-                                    children: tN.title
-                                  }), (0, BN.jsx)("span", {
+                                    children: us.title
+                                  }), (0, qs.jsx)("span", {
                                     className: "DocsLandingCardSummary",
-                                    children: tN.summary
-                                  }), eN && (0, BN.jsxs)("span", {
+                                    children: us.summary
+                                  }), Gs && (0, qs.jsxs)("span", {
                                     className: "DocsLandingCardCount",
-                                    children: [kN(tN).sections.length, " ", eN]
+                                    children: [Ls(us).sections.length, " ", Gs]
                                   })]
-                                }, nN)
+                                }, ws)
                               }))
                             })
                           }
-                          const Ct = 240;
+                          const Bu = 240;
 
-                          function Mt(NN) {
+                          function Hu(ss) {
                             let {
-                              faces: nN
-                            } = NN;
-                            return (0, BN.jsxs)("span", {
+                              faces: ws
+                            } = ss;
+                            return (0, qs.jsxs)("span", {
                               className: "DocsCube",
                               "aria-hidden": "true",
-                              children: [(0, BN.jsx)("span", {
+                              children: [(0, qs.jsx)("span", {
                                 className: "DocsCubeFace Top",
                                 style: {
-                                  backgroundImage: `url("${nN.top}")`
+                                  backgroundImage: `url("${ws.top}")`
                                 }
-                              }), (0, BN.jsx)("span", {
+                              }), (0, qs.jsx)("span", {
                                 className: "DocsCubeFace Left",
                                 style: {
-                                  backgroundImage: `url("${nN.left}")`
+                                  backgroundImage: `url("${ws.left}")`
                                 }
-                              }), (0, BN.jsx)("span", {
+                              }), (0, qs.jsx)("span", {
                                 className: "DocsCubeFace Right",
                                 style: {
-                                  backgroundImage: `url("${nN.right}")`
+                                  backgroundImage: `url("${ws.right}")`
                                 }
                               })]
                             })
                           }
 
-                          function Dt(NN) {
+                          function Tu(ss) {
                             let {
-                              src: nN
-                            } = NN;
-                            const [eN, ON] = (0, tN.useState)(!1);
-                            return eN ? null : (0, BN.jsx)("img", {
-                              src: nN,
+                              src: ws
+                            } = ss;
+                            const [Gs, ns] = (0, us.useState)(!1);
+                            return Gs ? null : (0, qs.jsx)("img", {
+                              src: ws,
                               alt: "",
                               loading: "lazy",
                               onError: () => {
-                                console.warn(`Docs catalogue: could not load ${nN}`), ON(!0)
+                                console.warn(`Docs catalogue: could not load ${ws}`), ns(!0)
                               }
                             })
                           }
 
-                          function pt(NN) {
+                          function hu(ss) {
                             let {
-                              kind: nN
-                            } = NN;
-                            const eN = ge(nN),
-                              ON = Jt(),
-                              uN = (0, KN.w)(),
-                              [HN, FN] = (0, tN.useState)(""),
-                              [fN, rN] = (0, tN.useState)(null),
-                              [dN, LN] = (0, tN.useState)(Ct),
-                              [jN, hN] = (0, tN.useState)(null),
-                              RN = (0, tN.useRef)(null),
-                              YN = HN.trim().toLowerCase();
-                            (0, tN.useEffect)((() => {
-                              const NN = (0, wN.n)(uN.hash),
-                                tN = eN.entries.find((eN => De(nN, eN.name) === NN));
-                              if (tN) RN.current = tN.name, FN(tN.name), rN(null), hN(tN.name);
-                              else if (null !== RN.current) {
-                                const NN = RN.current;
-                                RN.current = null, FN((nN => nN === NN ? "" : nN)), hN(null)
+                              kind: ws
+                            } = ss;
+                            const Gs = CG(ws),
+                              ns = mu(),
+                              Es = (0, Ks.p)(),
+                              [bs, os] = (0, us.useState)(""),
+                              [Zs, Us] = (0, us.useState)(null),
+                              [Ps, xs] = (0, us.useState)(Bu),
+                              [ks, Ms] = (0, us.useState)(null),
+                              ls = (0, us.useRef)(null),
+                              ms = bs.trim().toLowerCase();
+                            (0, us.useEffect)((() => {
+                              const ss = (0, ys.p)(Es.hash),
+                                us = Gs.entries.find((Gs => TG(ws, Gs.name) === ss));
+                              if (us) ls.current = us.name, os(us.name), Us(null), Ms(us.name);
+                              else if (null !== ls.current) {
+                                const ss = ls.current;
+                                ls.current = null, os((ws => ws === ss ? "" : ws)), Ms(null)
                               }
-                            }), [eN, nN, uN.hash, uN.key]), (0, tN.useEffect)((() => {
-                              var NN;
-                              null !== jN && (null === (NN = document.getElementById(De(nN, jN))) || void 0 === NN || NN.scrollIntoView({
+                            }), [Gs, ws, Es.hash, Es.key]), (0, us.useEffect)((() => {
+                              var ss;
+                              null !== ks && (null === (ss = document.getElementById(TG(ws, ks))) || void 0 === ss || ss.scrollIntoView({
                                 block: "center"
                               }))
-                            }), [nN, jN]);
-                            const gN = eN.entries.filter((NN => (!YN || NN.name.toLowerCase().includes(YN)) && (!fN || NN.variants.includes(fN))));
-                            return (0, BN.jsxs)("div", {
+                            }), [ws, ks]);
+                            const gs = Gs.entries.filter((ss => (!ms || ss.name.toLowerCase().includes(ms)) && (!Zs || ss.variants.includes(Zs))));
+                            return (0, qs.jsxs)("div", {
                               className: "DocsCatalogue",
-                              children: [eN.notes.length > 0 && (0, BN.jsx)("div", {
+                              children: [Gs.notes.length > 0 && (0, qs.jsx)("div", {
                                 className: "DocsProse",
-                                children: eN.notes.map((NN => (0, BN.jsx)("p", {
-                                  children: NN
-                                }, NN)))
-                              }), eN.legend.length > 0 && (0, BN.jsx)("div", {
+                                children: Gs.notes.map((ss => (0, qs.jsx)("p", {
+                                  children: ss
+                                }, ss)))
+                              }), Gs.legend.length > 0 && (0, qs.jsx)("div", {
                                 className: "DocsTableScroll",
-                                children: (0, BN.jsxs)("table", {
+                                children: (0, qs.jsxs)("table", {
                                   className: "DocsTable DocsVariantLegend",
-                                  children: [(0, BN.jsx)("thead", {
-                                    children: (0, BN.jsxs)("tr", {
-                                      children: [(0, BN.jsx)("th", {
+                                  children: [(0, qs.jsx)("thead", {
+                                    children: (0, qs.jsxs)("tr", {
+                                      children: [(0, qs.jsx)("th", {
                                         children: "Code"
-                                      }), (0, BN.jsx)("th", {
+                                      }), (0, qs.jsx)("th", {
                                         children: "Variant"
-                                      }), (0, BN.jsx)("th", {
+                                      }), (0, qs.jsx)("th", {
                                         children: "Name to use"
                                       })]
                                     })
-                                  }), (0, BN.jsx)("tbody", {
-                                    children: eN.legend.map((NN => (0, BN.jsxs)("tr", {
-                                      children: [(0, BN.jsx)("td", {
-                                        children: (0, BN.jsx)("button", {
+                                  }), (0, qs.jsx)("tbody", {
+                                    children: Gs.legend.map((ss => (0, qs.jsxs)("tr", {
+                                      children: [(0, qs.jsx)("td", {
+                                        children: (0, qs.jsx)("button", {
                                           type: "button",
-                                          className: VN()("DocsVariantChip", {
-                                            Active: fN === NN.code
+                                          className: cs()("DocsVariantChip", {
+                                            Active: Zs === ss.code
                                           }),
-                                          "aria-pressed": fN === NN.code,
-                                          title: `Show only ${nN} with ${NN.meaning} variants`,
+                                          "aria-pressed": Zs === ss.code,
+                                          title: `Show only ${ws} with ${ss.meaning} variants`,
                                           onClick: () => {
-                                            rN(fN === NN.code ? null : NN.code)
+                                            Us(Zs === ss.code ? null : ss.code)
                                           },
-                                          children: NN.code
+                                          children: ss.code
                                         })
-                                      }), (0, BN.jsx)("td", {
-                                        children: NN.meaning
-                                      }), (0, BN.jsx)("td", {
-                                        children: (0, BN.jsx)("code", {
+                                      }), (0, qs.jsx)("td", {
+                                        children: ss.meaning
+                                      }), (0, qs.jsx)("td", {
+                                        children: (0, qs.jsx)("code", {
                                           className: "DocsInlineCode",
-                                          children: NN.usage
+                                          children: ss.usage
                                         })
                                       })]
-                                    }, NN.code)))
+                                    }, ss.code)))
                                   })]
                                 })
-                              }), eN.examples.length > 0 && (0, BN.jsx)(iN, {
+                              }), Gs.examples.length > 0 && (0, qs.jsx)(Ds, {
                                 lang: "text",
-                                code: eN.examples.join("\n")
-                              }), (0, BN.jsx)(Je, {
+                                code: Gs.examples.join("\n")
+                              }), (0, qs.jsx)(mG, {
                                 className: "DocsFilterBar",
-                                value: HN,
-                                placeholder: `Search ${eN.entries.length} ${nN}\u2026`,
-                                label: `Search ${nN}`,
-                                onChange: NN => {
-                                  FN(NN), LN(Ct)
+                                value: bs,
+                                placeholder: `Search ${Gs.entries.length} ${ws}\u2026`,
+                                label: `Search ${ws}`,
+                                onChange: ss => {
+                                  os(ss), xs(Bu)
                                 },
-                                count: YN || fN ? {
-                                  visible: gN.length,
-                                  total: eN.entries.length
+                                count: ms || Zs ? {
+                                  visible: gs.length,
+                                  total: Gs.entries.length
                                 } : null,
-                                children: fN && (0, BN.jsxs)("button", {
+                                children: Zs && (0, qs.jsxs)("button", {
                                   type: "button",
                                   className: "DocsVariantChip Active",
                                   onClick: () => {
-                                    rN(null)
+                                    Us(null)
                                   },
-                                  children: [fN, " ", (0, BN.jsx)(TN, {
+                                  children: [Zs, " ", (0, qs.jsx)(Qs, {
                                     name: "cross"
                                   })]
                                 })
-                              }), (0, BN.jsx)("div", {
+                              }), (0, qs.jsx)("div", {
                                 className: "DocsCatalogueGrid",
-                                children: gN.slice(0, dN).map((NN => {
-                                  const eN = "blocks" === nN ? null === ON || void 0 === ON ? void 0 : ON.getBlockFaces(NN.name) : null,
-                                    tN = ON && !eN ? ON.getItemTextureUrl(NN.name) : null;
-                                  return (0, BN.jsxs)("div", {
-                                    id: De(nN, NN.name),
-                                    className: VN()("DocsCatalogueTile", {
-                                      Linked: NN.name === jN
+                                children: gs.slice(0, Ps).map((ss => {
+                                  const Gs = "blocks" === ws ? null === ns || void 0 === ns ? void 0 : ns.getBlockFaces(ss.name) : null,
+                                    us = ns && !Gs ? ns.getItemTextureUrl(ss.name) : null;
+                                  return (0, qs.jsxs)("div", {
+                                    id: TG(ws, ss.name),
+                                    className: cs()("DocsCatalogueTile", {
+                                      Linked: ss.name === ks
                                     }),
-                                    children: [(0, BN.jsxs)("span", {
+                                    children: [(0, qs.jsxs)("span", {
                                       className: "DocsCatalogueTexture",
-                                      children: [eN && (0, BN.jsx)(Mt, {
-                                        faces: eN
-                                      }), tN && (0, BN.jsx)(Dt, {
-                                        src: tN
+                                      children: [Gs && (0, qs.jsx)(Hu, {
+                                        faces: Gs
+                                      }), us && (0, qs.jsx)(Tu, {
+                                        src: us
                                       })]
-                                    }), (0, BN.jsx)("span", {
+                                    }), (0, qs.jsx)("span", {
                                       className: "DocsCatalogueName",
-                                      children: NN.name
-                                    }), NN.variants.length > 0 && (0, BN.jsx)("span", {
+                                      children: ss.name
+                                    }), ss.variants.length > 0 && (0, qs.jsx)("span", {
                                       className: "DocsCatalogueVariants",
-                                      children: NN.variants.map((NN => (0, BN.jsx)("span", {
-                                        children: NN
-                                      }, NN)))
-                                    }), (0, BN.jsx)(XN, {
-                                      text: NN.name,
+                                      children: ss.variants.map((ss => (0, qs.jsx)("span", {
+                                        children: ss
+                                      }, ss)))
+                                    }), (0, qs.jsx)(Cs, {
+                                      text: ss.name,
                                       className: "DocsCatalogueCopy"
                                     })]
-                                  }, NN.name)
+                                  }, ss.name)
                                 }))
-                              }), gN.length > dN && (0, BN.jsxs)("button", {
+                              }), gs.length > Ps && (0, qs.jsxs)("button", {
                                 type: "button",
                                 className: "DocsShowMore",
                                 onClick: () => {
-                                  LN(gN.length)
+                                  xs(gs.length)
                                 },
-                                children: ["Show all ", gN.length]
-                              }), 0 === gN.length && (0, BN.jsxs)("p", {
+                                children: ["Show all ", gs.length]
+                              }), 0 === gs.length && (0, qs.jsxs)("p", {
                                 className: "DocsEmpty",
-                                children: ["No ", nN, " match."]
+                                children: ["No ", ws, " match."]
                               })]
                             })
                           }
-                          var vt = eN(7243),
-                            It = eN(781);
-                          const St = .95 * vt.c;
+                          var Su = Gs(7095),
+                            tu = Gs(746);
+                          const Ru = .95 * Su.c;
 
-                          function kt(NN) {
-                            return /^\s*```/.test(NN)
+                          function Wu(ss) {
+                            return /^\s*```/.test(ss)
                           }
 
-                          function Ut(NN, nN) {
-                            const eN = [
+                          function Vu(ss, ws) {
+                            const Gs = [
                               []
                             ];
-                            let tN = !1;
-                            for (const ON of NN.split("\n")) !tN && nN(ON) && eN.at(-1).length > 0 && eN.push([]), kt(ON) && (tN = !tN), eN.at(-1).push(ON);
-                            return eN.map((NN => NN.join("\n").trim())).filter(Boolean)
+                            let us = !1;
+                            for (const ns of ss.split("\n")) !us && ws(ns) && Gs.at(-1).length > 0 && Gs.push([]), Wu(ns) && (us = !us), Gs.at(-1).push(ns);
+                            return Gs.map((ss => ss.join("\n").trim())).filter(Boolean)
                           }
 
-                          function Qt(NN, nN) {
-                            const eN = `${"#".repeat(nN)} `,
-                              tN = [];
-                            let ON = !1;
-                            for (const VN of NN.split("\n")) kt(VN) ? ON = !ON : !ON && VN.startsWith(eN) && tN.push(VN.slice(eN.length).trim());
-                            return tN
+                          function Lu(ss, ws) {
+                            const Gs = `${"#".repeat(ws)} `,
+                              us = [];
+                            let ns = !1;
+                            for (const cs of ss.split("\n")) Wu(cs) ? ns = !ns : !ns && cs.startsWith(Gs) && us.push(cs.slice(Gs.length).trim());
+                            return us
                           }
 
-                          function lt(NN) {
-                            return NN.markdown.replace(/^\s*# .*\n/, "").trim()
+                          function pu(ss) {
+                            return ss.markdown.replace(/^\s*# .*\n/, "").trim()
                           }
-                          class xt {
-                            constructor(NN, nN) {
-                              this.origin = nN, this.pages = void 0, this.partPaths = new Map;
-                              const eN = NN.map((NN => {
-                                const nN = nN => this.resolveLinks(NN, nN).length,
-                                  eN = function(NN, nN) {
-                                    const eN = NN.map((NN => nN(NN.markdown) + 2)),
-                                      tN = eN.reduce(((NN, nN) => NN + nN), 0),
-                                      ON = tN / Math.ceil(tN / St),
-                                      VN = [];
-                                    let uN = 0;
-                                    return NN.forEach(((NN, nN) => {
-                                      const tN = eN[nN];
-                                      (0 === VN.length || uN + tN > St || uN + tN / 2 > ON) && (VN.push([]), uN = 0), VN.at(-1).push(NN), uN += tN
-                                    })), VN
-                                  }(function(NN, nN) {
-                                    return Ut(NN, (NN => NN.startsWith("## "))).flatMap((NN => {
-                                      var eN;
-                                      const tN = null !== (eN = Qt(NN, 2)[0]) && void 0 !== eN ? eN : "";
-                                      if (nN(NN) <= St) return [{
-                                        markdown: NN,
-                                        section: tN
+                          class vu {
+                            constructor(ss, ws) {
+                              this.origin = ws, this.pages = void 0, this.partPaths = new Map;
+                              const Gs = ss.map((ss => {
+                                const ws = ws => this.resolveLinks(ss, ws).length,
+                                  Gs = function(ss, ws) {
+                                    const Gs = ss.map((ss => ws(ss.markdown) + 2)),
+                                      us = Gs.reduce(((ss, ws) => ss + ws), 0),
+                                      ns = us / Math.ceil(us / Ru),
+                                      cs = [];
+                                    let Es = 0;
+                                    return ss.forEach(((ss, ws) => {
+                                      const us = Gs[ws];
+                                      (0 === cs.length || Es + us > Ru || Es + us / 2 > ns) && (cs.push([]), Es = 0), cs.at(-1).push(ss), Es += us
+                                    })), cs
+                                  }(function(ss, ws) {
+                                    return Vu(ss, (ss => ss.startsWith("## "))).flatMap((ss => {
+                                      var Gs;
+                                      const us = null !== (Gs = Lu(ss, 2)[0]) && void 0 !== Gs ? Gs : "";
+                                      if (ws(ss) <= Ru) return [{
+                                        markdown: ss,
+                                        section: us
                                       }];
-                                      let ON = !1,
-                                        VN = "";
-                                      return Ut(NN, (NN => {
-                                        const nN = ON && "" !== NN.trim();
-                                        return ON = "" === NN.trim(), nN
-                                      })).map((NN => {
-                                        var nN;
-                                        const eN = Qt(NN, 3),
-                                          ON = NN.startsWith("### ") ? eN[0] : VN;
-                                        return VN = null !== (nN = eN.at(-1)) && void 0 !== nN ? nN : VN, {
-                                          markdown: NN,
-                                          section: tN || ON
+                                      let ns = !1,
+                                        cs = "";
+                                      return Vu(ss, (ss => {
+                                        const ws = ns && "" !== ss.trim();
+                                        return ns = "" === ss.trim(), ws
+                                      })).map((ss => {
+                                        var ws;
+                                        const Gs = Lu(ss, 3),
+                                          ns = ss.startsWith("### ") ? Gs[0] : cs;
+                                        return cs = null !== (ws = Gs.at(-1)) && void 0 !== ws ? ws : cs, {
+                                          markdown: ss,
+                                          section: us || ns
                                         }
                                       }))
                                     }))
-                                  }(lt(NN), nN), nN);
+                                  }(pu(ss), ws), ws);
                                 return {
-                                  page: NN,
-                                  groups: eN.length > 1 ? eN : []
+                                  page: ss,
+                                  groups: Gs.length > 1 ? Gs : []
                                 }
                               }));
                               for (const {
-                                  page: tN,
-                                  groups: ON
+                                  page: us,
+                                  groups: ns
                                 }
-                                of eN) ON.forEach(((NN, nN) => {
-                                const eN = (0, vt.w)(tN.slug, nN);
-                                for (const ON of NN.flatMap((NN => [...Qt(NN.markdown, 2), ...Qt(NN.markdown, 3)]))) {
-                                  const NN = `${tN.id}#${(0,wN.p)(ON)}`;
-                                  this.partPaths.has(NN) || this.partPaths.set(NN, eN)
+                                of Gs) ns.forEach(((ss, ws) => {
+                                const Gs = (0, Su.s)(us.slug, ws);
+                                for (const ns of ss.flatMap((ss => [...Lu(ss.markdown, 2), ...Lu(ss.markdown, 3)]))) {
+                                  const ss = `${us.id}#${(0,ys.s)(ns)}`;
+                                  this.partPaths.has(ss) || this.partPaths.set(ss, Gs)
                                 }
                               }));
-                              this.pages = eN.map((NN => {
+                              this.pages = Gs.map((ss => {
                                 let {
-                                  page: nN,
-                                  groups: eN
-                                } = NN;
+                                  page: ws,
+                                  groups: Gs
+                                } = ss;
                                 return {
-                                  page: nN,
-                                  path: (0, vt.t)(nN.slug),
-                                  markdown: `# ${nN.title}\n\n${this.resolveLinks(nN,lt(nN))}\n`,
-                                  parts: eN.map(((NN, tN) => this.renderPart(nN, NN, tN, eN.length)))
+                                  page: ws,
+                                  path: (0, Su.q)(ws.slug),
+                                  markdown: `# ${ws.title}\n\n${this.resolveLinks(ws,pu(ws))}\n`,
+                                  parts: Gs.map(((ss, us) => this.renderPart(ws, ss, us, Gs.length)))
                                 }
                               }))
                             }
-                            url(NN) {
-                              return `${this.origin}${NN}`
+                            url(ss) {
+                              return `${this.origin}${ss}`
                             }
-                            getPage(NN) {
-                              return this.pages.find((nN => nN.page.id === NN))
+                            getPage(ss) {
+                              return this.pages.find((ws => ws.page.id === ss))
                             }
                             oversizedFiles() {
-                              return this.pages.flatMap((NN => (NN.parts.length > 0 ? NN.parts : [{
-                                path: NN.path,
+                              return this.pages.flatMap((ss => (ss.parts.length > 0 ? ss.parts : [{
+                                path: ss.path,
                                 label: "",
-                                markdown: NN.markdown
-                              }]).filter((NN => NN.markdown.length > vt.c))))
+                                markdown: ss.markdown
+                              }]).filter((ss => ss.markdown.length > Su.c))))
                             }
-                            markdownUrl(NN, nN) {
-                              const eN = nN && this.partPaths.get(`${NN.id}#${nN}`) || (0, vt.t)(NN.slug);
-                              return this.url(nN ? `${eN}#${nN}` : eN)
+                            markdownUrl(ss, ws) {
+                              const Gs = ws && this.partPaths.get(`${ss.id}#${ws}`) || (0, Su.q)(ss.slug);
+                              return this.url(ws ? `${Gs}#${ws}` : Gs)
                             }
-                            resolveLinks(NN, nN) {
-                              return nN.replace(/\]\((#[^)]+)\)/g, ((nN, eN) => {
-                                var tN;
-                                const ON = null !== (tN = QN(eN)) && void 0 !== tN ? tN : this.samePageTarget(NN, eN);
-                                return ON ? `](${this.markdownUrl(ON.page,ON.anchor)})` : nN
+                            resolveLinks(ss, ws) {
+                              return ws.replace(/\]\((#[^)]+)\)/g, ((ws, Gs) => {
+                                var us;
+                                const ns = null !== (us = vs(Gs)) && void 0 !== us ? us : this.samePageTarget(ss, Gs);
+                                return ns ? `](${this.markdownUrl(ns.page,ns.anchor)})` : ws
                               }))
                             }
-                            samePageTarget(NN, nN) {
-                              const eN = (0, wN.p)(nN.slice(1));
-                              return UN(NN, eN) ? {
-                                page: NN,
-                                anchor: eN
+                            samePageTarget(ss, ws) {
+                              const Gs = (0, ys.s)(ws.slice(1));
+                              return ps(ss, Gs) ? {
+                                page: ss,
+                                anchor: Gs
                               } : null
                             }
-                            renderPart(NN, nN, eN, tN) {
-                              const ON = function(NN) {
-                                  const nN = NN.map((NN => NN.section)).filter(Boolean);
-                                  if (0 === nN.length) return "";
-                                  const eN = nN[0],
-                                    tN = nN.at(-1);
-                                  return eN === tN ? eN : `${eN} to ${tN}`
-                                }(nN),
-                                VN = nN.map((NN => NN.markdown)).join("\n\n"),
-                                uN = ON ? `It covers ${ON}. ` : "",
-                                KN = `Part ${eN+1} of ${tN} of [${NN.title}](${this.url((0,vt.t)(NN.slug))}). ${uN}[llms.txt](${this.url(vt.h)}) lists every part.`;
+                            renderPart(ss, ws, Gs, us) {
+                              const ns = function(ss) {
+                                  const ws = ss.map((ss => ss.section)).filter(Boolean);
+                                  if (0 === ws.length) return "";
+                                  const Gs = ws[0],
+                                    us = ws.at(-1);
+                                  return Gs === us ? Gs : `${Gs} to ${us}`
+                                }(ws),
+                                cs = ws.map((ss => ss.markdown)).join("\n\n"),
+                                Es = ns ? `It covers ${ns}. ` : "",
+                                Ks = `Part ${Gs+1} of ${us} of [${ss.title}](${this.url((0,Su.q)(ss.slug))}). ${Es}[llms.txt](${this.url(Su.e)}) lists every part.`;
                               return {
-                                path: (0, vt.w)(NN.slug, eN),
-                                label: ON,
-                                markdown: `# ${NN.title}, part ${eN+1} of ${tN}\n\n${KN}\n\n${this.resolveLinks(NN,VN)}\n`
+                                path: (0, Su.s)(ss.slug, Gs),
+                                label: ns,
+                                markdown: `# ${ss.title}, part ${Gs+1} of ${us}\n\n${Ks}\n\n${this.resolveLinks(ss,cs)}\n`
                               }
                             }
-                            llmsTxt(NN) {
-                              const nN = ["# Bloxd Code API", "", "> JavaScript that runs inside Bloxd, in code blocks, boards and World Code: from a block that launches players into the sky to a whole custom game. Code calls methods on the `api` object and defines callbacks that react to game events.", "", `Each link is a page of the docs as Markdown. A page longer than about ${Pt(vt.c)} tokens is also split into parts, listed under it, so that each fits a small context window. People read the same docs at ${this.url("/docs")}.`];
-                              for (const eN of vN) {
-                                nN.push("", `## ${eN.title}`, "");
-                                for (const NN of eN.pageIds) {
-                                  const eN = this.getPage(NN),
+                            llmsTxt(ss) {
+                              const ws = ["# Bloxd Code API", "", "> JavaScript that runs inside Bloxd, in code blocks, boards and World Code: from a block that launches players into the sky to a whole custom game. Code calls methods on the `api` object and defines callbacks that react to game events.", "", `Each link is a page of the docs as Markdown. A page longer than about ${Yu(Su.c)} tokens is also split into parts, listed under it, so that each fits a small context window. People read the same docs at ${this.url("/docs")}.`];
+                              for (const Gs of Rs) {
+                                ws.push("", `## ${Gs.title}`, "");
+                                for (const ss of Gs.pageIds) {
+                                  const Gs = this.getPage(ss),
                                     {
-                                      page: tN,
-                                      parts: ON
-                                    } = eN,
-                                    VN = `About ${Pt(eN.markdown.length)} tokens${ON.length>0?`, in ${ON.length} parts:`:"."}`;
-                                  nN.push(`- [${tN.title}](${this.url(eN.path)}): ${tN.summary} ${VN}`), ON.forEach(((NN, eN) => {
-                                    nN.push(`  - [Part ${eN+1}${NN.label?`: ${NN.label}`:""}](${this.url(NN.path)})`)
+                                      page: us,
+                                      parts: ns
+                                    } = Gs,
+                                    cs = `About ${Yu(Gs.markdown.length)} tokens${ns.length>0?`, in ${ns.length} parts:`:"."}`;
+                                  ws.push(`- [${us.title}](${this.url(Gs.path)}): ${us.summary} ${cs}`), ns.forEach(((ss, Gs) => {
+                                    ws.push(`  - [Part ${Gs+1}${ss.label?`: ${ss.label}`:""}](${this.url(ss.path)})`)
                                   }))
                                 }
                               }
-                              return nN.push("", "## Optional", "", `- [Every page in one file](${this.url(vt.e)}): About ${Pt(NN.length)} tokens, for a model with a large context window.`, ""), nN.join("\n")
+                              return ws.push("", "## Optional", "", `- [Every page in one file](${this.url(Su.d)}): About ${Yu(ss.length)} tokens, for a model with a large context window.`, ""), ws.join("\n")
                             }
                             llmsFullTxt() {
-                              return vN.flatMap((NN => NN.pageIds.map((NN => this.getPage(NN).markdown)))).join("\n---\n\n")
+                              return Rs.flatMap((ss => ss.pageIds.map((ss => this.getPage(ss).markdown)))).join("\n---\n\n")
                             }
                             files() {
-                              const NN = this.llmsFullTxt(),
-                                nN = this.llmsTxt(NN),
-                                eN = new Map([
-                                  [vt.n, nN],
-                                  [vt.h, nN],
-                                  [vt.e, NN]
+                              const ss = this.llmsFullTxt(),
+                                ws = this.llmsTxt(ss),
+                                Gs = new Map([
+                                  [Su.l, ws],
+                                  [Su.e, ws],
+                                  [Su.d, ss]
                                 ]);
-                              for (const tN of this.pages) {
-                                eN.set(tN.path, tN.markdown);
-                                for (const NN of tN.parts) eN.set(NN.path, NN.markdown)
+                              for (const us of this.pages) {
+                                Gs.set(us.path, us.markdown);
+                                for (const ss of us.parts) Gs.set(ss.path, ss.markdown)
                               }
-                              return eN
+                              return Gs
                             }
                           }
 
-                          function Pt(NN) {
-                            return `${Math.max(1,Math.round(NN/4e3))}K`
+                          function Yu(ss) {
+                            return `${Math.max(1,Math.round(ss/4e3))}K`
                           }
-                          let Et = null;
+                          let au = null;
 
-                          function mt() {
-                            return Et ??= new xt(pN, It.e), Et
+                          function fu() {
+                            return au ??= new vu(ts, tu.e), au
                           }
-                          var Wt = eN(7245);
-                          const zt = [Wt.h, Wt.q];
+                          var Nu = Gs(7099);
+                          const Xu = [Nu.f, Nu.o];
 
-                          function qt(NN) {
-                            return mt().getPage(NN.id).parts.length > 0 ? `Read ${vt.j}, then the parts of the Bloxd Code API's ${NN.title} page it lists, so I can ask questions about it.` : `Read ${It.e}${(0,vt.t)(NN.slug)} so I can ask questions about it. ${Wt.n}`
+                          function Au(ss) {
+                            return fu().getPage(ss.id).parts.length > 0 ? `Read ${Su.i}, then the parts of the Bloxd Code API's ${ss.title} page it lists, so I can ask questions about it.` : `Read ${tu.e}${(0,Su.q)(ss.slug)} so I can ask questions about it. ${Nu.l}`
                           }
 
-                          function At(NN) {
+                          function du(ss) {
                             let {
-                              page: nN
-                            } = NN;
-                            const [eN, tN] = RN();
-                            return (0, BN.jsxs)("div", {
+                              page: ws
+                            } = ss;
+                            const [Gs, us] = ls();
+                            return (0, qs.jsxs)("div", {
                               className: "DocsPageAgentActions",
-                              children: [(0, BN.jsxs)("button", {
+                              children: [(0, qs.jsxs)("button", {
                                 type: "button",
                                 className: "DocsPageAgentAction",
                                 onClick: () => {
-                                  tN(mt().getPage(nN.id).markdown)
+                                  us(fu().getPage(ws.id).markdown)
                                 },
-                                children: [(0, BN.jsx)(TN, {
-                                  name: !1 === (null === eN || void 0 === eN ? void 0 : eN.failed) ? "check" : "copy"
-                                }), (0, BN.jsx)("span", {
-                                  children: eN ? eN.failed ? "Copy failed" : "Copied" : "Copy page"
+                                children: [(0, qs.jsx)(Qs, {
+                                  name: !1 === (null === Gs || void 0 === Gs ? void 0 : Gs.failed) ? "check" : "copy"
+                                }), (0, qs.jsx)("span", {
+                                  children: Gs ? Gs.failed ? "Copy failed" : "Copied" : "Copy page"
                                 })]
-                              }), zt.map((NN => (0, BN.jsxs)("a", {
+                              }), Xu.map((ss => (0, qs.jsxs)("a", {
                                 className: "DocsPageAgentAction",
-                                href: (0, Wt.d)(NN, qt(nN)),
+                                href: (0, Nu.c)(ss, Au(ws)),
                                 target: "_blank",
                                 rel: "noreferrer",
-                                children: [(0, BN.jsx)(TN, {
+                                children: [(0, qs.jsx)(Qs, {
                                   name: "external-link"
-                                }), (0, BN.jsxs)("span", {
-                                  children: ["Open in ", NN.name]
+                                }), (0, qs.jsxs)("span", {
+                                  children: ["Open in ", ss.name]
                                 })]
-                              }, NN.name)))]
+                              }, ss.name)))]
                             })
                           }
-                          var NO = eN(7253);
+                          var iu = Gs(7103);
 
-                          function nO(NN) {
+                          function sn(ss) {
                             let {
-                              label: nN,
-                              min: eN,
-                              max: tN,
-                              step: ON,
-                              low: VN,
-                              high: uN,
-                              onChange: KN
-                            } = NN;
-                            return (0, BN.jsxs)("div", {
+                              label: ws,
+                              min: Gs,
+                              max: us,
+                              step: ns,
+                              low: cs,
+                              high: Es,
+                              onChange: Ks
+                            } = ss;
+                            return (0, qs.jsxs)("div", {
                               className: "DocsControl",
-                              children: [(0, BN.jsxs)("div", {
+                              children: [(0, qs.jsxs)("div", {
                                 className: "DocsControlLabel",
-                                children: [(0, BN.jsx)("span", {
-                                  children: nN
-                                }), (0, BN.jsx)("span", {
+                                children: [(0, qs.jsx)("span", {
+                                  children: ws
+                                }), (0, qs.jsx)("span", {
                                   className: "DocsControlValue",
-                                  children: VN === uN ? VN : `${VN}\u2013${uN}`
+                                  children: cs === Es ? cs : `${cs}\u2013${Es}`
                                 })]
-                              }), (0, BN.jsxs)("div", {
+                              }), (0, qs.jsxs)("div", {
                                 className: "DocsParticleRange",
-                                children: [(0, BN.jsx)("input", {
+                                children: [(0, qs.jsx)("input", {
                                   type: "range",
-                                  min: eN,
-                                  max: tN,
-                                  step: ON,
-                                  value: Math.min(tN, VN),
-                                  "aria-label": `Minimum ${nN.toLowerCase()}`,
-                                  onChange: NN => {
-                                    const nN = Number(NN.target.value);
-                                    KN(nN, Math.max(nN, uN))
+                                  min: Gs,
+                                  max: us,
+                                  step: ns,
+                                  value: Math.min(us, cs),
+                                  "aria-label": `Minimum ${ws.toLowerCase()}`,
+                                  onChange: ss => {
+                                    const ws = Number(ss.target.value);
+                                    Ks(ws, Math.max(ws, Es))
                                   }
-                                }), (0, BN.jsx)("input", {
+                                }), (0, qs.jsx)("input", {
                                   type: "range",
-                                  min: eN,
-                                  max: tN,
-                                  step: ON,
-                                  value: Math.min(tN, uN),
-                                  "aria-label": `Maximum ${nN.toLowerCase()}`,
-                                  onChange: NN => {
-                                    const nN = Number(NN.target.value);
-                                    KN(Math.min(nN, VN), nN)
+                                  min: Gs,
+                                  max: us,
+                                  step: ns,
+                                  value: Math.min(us, Es),
+                                  "aria-label": `Maximum ${ws.toLowerCase()}`,
+                                  onChange: ss => {
+                                    const ws = Number(ss.target.value);
+                                    Ks(Math.min(ws, cs), ws)
                                   }
                                 })]
                               })]
                             })
                           }
 
-                          function eO(NN) {
+                          function wn(ss) {
                             let {
-                              label: nN,
-                              min: eN,
-                              max: tN,
-                              step: ON,
-                              value: VN,
-                              onChange: uN,
-                              format: KN = String
-                            } = NN;
-                            return (0, BN.jsxs)("div", {
+                              label: ws,
+                              min: Gs,
+                              max: us,
+                              step: ns,
+                              value: cs,
+                              onChange: Es,
+                              format: Ks = String
+                            } = ss;
+                            return (0, qs.jsxs)("div", {
                               className: "DocsControl",
-                              children: [(0, BN.jsxs)("div", {
+                              children: [(0, qs.jsxs)("div", {
                                 className: "DocsControlLabel",
-                                children: [(0, BN.jsx)("span", {
-                                  children: nN
-                                }), (0, BN.jsx)("span", {
+                                children: [(0, qs.jsx)("span", {
+                                  children: ws
+                                }), (0, qs.jsx)("span", {
                                   className: "DocsControlValue",
-                                  children: KN(VN)
+                                  children: Ks(cs)
                                 })]
-                              }), (0, BN.jsx)("input", {
+                              }), (0, qs.jsx)("input", {
                                 type: "range",
-                                min: eN,
-                                max: tN,
-                                step: ON,
-                                value: Math.min(tN, Math.max(eN, VN)),
-                                "aria-label": nN,
-                                onChange: NN => {
-                                  uN(Number(NN.target.value))
+                                min: Gs,
+                                max: us,
+                                step: ns,
+                                value: Math.min(us, Math.max(Gs, cs)),
+                                "aria-label": ws,
+                                onChange: ss => {
+                                  Es(Number(ss.target.value))
                                 }
                               })]
                             })
                           }
 
-                          function tO(NN) {
+                          function Gn(ss) {
                             let {
-                              opts: nN,
-                              onChange: eN
-                            } = NN;
-                            const tN = nN.colorGradients;
-                            if (!Pe(tN)) return (0, BN.jsxs)("div", {
+                              opts: ws,
+                              onChange: Gs
+                            } = ss;
+                            const us = ws.colorGradients;
+                            if (!aG(us)) return (0, qs.jsxs)("div", {
                               className: "DocsControl",
-                              children: [(0, BN.jsx)("div", {
+                              children: [(0, qs.jsx)("div", {
                                 className: "DocsControlLabel",
-                                children: (0, BN.jsx)("span", {
+                                children: (0, qs.jsx)("span", {
                                   children: "Colours, one per particle"
                                 })
-                              }), (0, BN.jsx)("div", {
+                              }), (0, qs.jsx)("div", {
                                 className: "DocsParticleSwatches",
-                                children: tN.map(((NN, nN) => (0, BN.jsx)("input", {
+                                children: us.map(((ss, ws) => (0, qs.jsx)("input", {
                                   type: "color",
-                                  value: (0, NO.f)(NN.color),
-                                  "aria-label": `Colour ${nN+1}`,
-                                  onChange: NN => {
-                                    const ON = [...tN];
-                                    ON[nN] = {
-                                      color: (0, NO.b)(NN.target.value)
-                                    }, eN(ON)
+                                  value: (0, iu.d)(ss.color),
+                                  "aria-label": `Colour ${ws+1}`,
+                                  onChange: ss => {
+                                    const ns = [...us];
+                                    ns[ws] = {
+                                      color: (0, iu.b)(ss.target.value)
+                                    }, Gs(ns)
                                   }
-                                }, nN)))
+                                }, ws)))
                               })]
                             });
-                            const ON = (NN, nN) => {
-                              const ON = [...tN];
-                              ON[NN] = nN, eN(ON)
+                            const ns = (ss, ws) => {
+                              const ns = [...us];
+                              ns[ss] = ws, Gs(ns)
                             };
-                            return (0, BN.jsxs)("div", {
+                            return (0, qs.jsxs)("div", {
                               className: "DocsControl",
-                              children: [(0, BN.jsxs)("div", {
+                              children: [(0, qs.jsxs)("div", {
                                 className: "DocsControlLabel",
-                                children: [(0, BN.jsx)("span", {
+                                children: [(0, qs.jsx)("span", {
                                   children: "Colour over lifetime"
-                                }), (0, BN.jsx)("span", {
+                                }), (0, qs.jsx)("span", {
                                   className: "DocsControlValue",
                                   children: "min \xb7 max"
                                 })]
-                              }), tN.map(((NN, nN) => {
-                                var eN;
-                                const tN = null !== (eN = NN.maxColor) && void 0 !== eN ? eN : NN.minColor;
-                                return (0, BN.jsxs)("div", {
+                              }), us.map(((ss, ws) => {
+                                var Gs;
+                                const us = null !== (Gs = ss.maxColor) && void 0 !== Gs ? Gs : ss.minColor;
+                                return (0, qs.jsxs)("div", {
                                   className: "DocsParticleStop",
-                                  children: [(0, BN.jsxs)("span", {
+                                  children: [(0, qs.jsxs)("span", {
                                     className: "DocsParticleStopTime",
-                                    children: [Math.round(100 * NN.timeFraction), "%"]
-                                  }), (0, BN.jsx)("span", {
+                                    children: [Math.round(100 * ss.timeFraction), "%"]
+                                  }), (0, qs.jsx)("span", {
                                     className: "DocsParticleStopBar",
                                     style: {
-                                      background: `linear-gradient(90deg, ${(0,NO.f)(NN.minColor)}, ${(0,NO.f)(tN)})`
+                                      background: `linear-gradient(90deg, ${(0,iu.d)(ss.minColor)}, ${(0,iu.d)(us)})`
                                     }
-                                  }), (0, BN.jsx)("input", {
+                                  }), (0, qs.jsx)("input", {
                                     type: "color",
-                                    value: (0, NO.f)(NN.minColor),
-                                    "aria-label": `Minimum colour at ${Math.round(100*NN.timeFraction)}%`,
-                                    onChange: eN => {
-                                      ON(nN, {
-                                        ...NN,
-                                        minColor: [...(0, NO.b)(eN.target.value), NN.minColor[3]]
+                                    value: (0, iu.d)(ss.minColor),
+                                    "aria-label": `Minimum colour at ${Math.round(100*ss.timeFraction)}%`,
+                                    onChange: Gs => {
+                                      ns(ws, {
+                                        ...ss,
+                                        minColor: [...(0, iu.b)(Gs.target.value), ss.minColor[3]]
                                       })
                                     }
-                                  }), (0, BN.jsx)("input", {
+                                  }), (0, qs.jsx)("input", {
                                     type: "color",
-                                    value: (0, NO.f)(tN),
-                                    "aria-label": `Maximum colour at ${Math.round(100*NN.timeFraction)}%`,
-                                    onChange: eN => {
-                                      ON(nN, {
-                                        ...NN,
-                                        maxColor: [...(0, NO.b)(eN.target.value), tN[3]]
+                                    value: (0, iu.d)(us),
+                                    "aria-label": `Maximum colour at ${Math.round(100*ss.timeFraction)}%`,
+                                    onChange: Gs => {
+                                      ns(ws, {
+                                        ...ss,
+                                        maxColor: [...(0, iu.b)(Gs.target.value), us[3]]
                                       })
                                     }
                                   })]
-                                }, nN)
+                                }, ws)
                               }))]
                             })
                           }
-                          const OO = [-.5, -.5, -.5],
-                            VO = [.5, .5, .5],
-                            uO = [0, 1, 2, 3, 4, 5, 6, 7].map((NN => [1 & NN ? VO[0] : OO[0], 2 & NN ? VO[1] : OO[1], 4 & NN ? VO[2] : OO[2]]));class KO {
+                          const un = [-.5, -.5, -.5],
+                            nn = [.5, .5, .5],
+                            cn = [0, 1, 2, 3, 4, 5, 6, 7].map((ss => [1 & ss ? nn[0] : un[0], 2 & ss ? nn[1] : un[1], 4 & ss ? nn[2] : un[2]]));class En {
                             constructor() {
                               this.tints = new WeakMap
                             }
-                            get(NN, nN, eN, tN) {
-                              const ON = Math.round(31 * nN),
-                                VN = Math.round(31 * eN),
-                                uN = Math.round(31 * tN),
-                                KN = `${ON}|${VN}|${uN}`;
-                              let HN = this.tints.get(NN);
-                              (!HN || HN.size > 2e3) && (HN = new Map, this.tints.set(NN, HN));
-                              let FN = HN.get(KN);
-                              if (FN) return FN;
-                              FN = document.createElement("canvas"), FN.width = NN.naturalWidth || 16, FN.height = NN.naturalHeight || 16;
-                              const fN = FN.getContext("2d");
-                              return fN ? (fN.imageSmoothingEnabled = !1, fN.drawImage(NN, 0, 0, FN.width, FN.height), fN.globalCompositeOperation = "multiply", fN.fillStyle = `rgb(${ON/31*255}, ${VN/31*255}, ${uN/31*255})`, fN.fillRect(0, 0, FN.width, FN.height), fN.globalCompositeOperation = "destination-in", fN.drawImage(NN, 0, 0, FN.width, FN.height)) : console.warn("Particle preview: no 2D canvas context to tint a texture with"), HN.set(KN, FN), FN
+                            get(ss, ws, Gs, us) {
+                              const ns = Math.round(31 * ws),
+                                cs = Math.round(31 * Gs),
+                                Es = Math.round(31 * us),
+                                Ks = `${ns}|${cs}|${Es}`;
+                              let bs = this.tints.get(ss);
+                              (!bs || bs.size > 2e3) && (bs = new Map, this.tints.set(ss, bs));
+                              let os = bs.get(Ks);
+                              if (os) return os;
+                              os = document.createElement("canvas"), os.width = ss.naturalWidth || 16, os.height = ss.naturalHeight || 16;
+                              const Zs = os.getContext("2d");
+                              return Zs ? (Zs.imageSmoothingEnabled = !1, Zs.drawImage(ss, 0, 0, os.width, os.height), Zs.globalCompositeOperation = "multiply", Zs.fillStyle = `rgb(${ns/31*255}, ${cs/31*255}, ${Es/31*255})`, Zs.fillRect(0, 0, os.width, os.height), Zs.globalCompositeOperation = "destination-in", Zs.drawImage(ss, 0, 0, os.width, os.height)) : console.warn("Particle preview: no 2D canvas context to tint a texture with"), bs.set(Ks, os), os
                             }
                           }
 
-                          function HO(NN) {
+                          function Jn(ss) {
                             let {
-                              opts: nN,
-                              textureUrl: eN,
-                              burst: ON,
-                              paused: VN
-                            } = NN;
-                            const uN = (0, tN.useRef)(null),
-                              KN = (0, tN.useRef)(nN);
-                            KN.current = nN;
-                            const HN = (0, tN.useRef)(VN);
-                            HN.current = VN;
-                            const FN = (0, tN.useRef)(null),
-                              fN = (0, tN.useRef)(null),
-                              rN = (0, tN.useMemo)((() => Math.min(16, Math.max(1.6, 1.05 * function(NN) {
-                                let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.random;
-                                const eN = [-.5, -.5, -.5],
-                                  tN = [.5, .5, .5];
-                                let ON = .5;
-                                for (let VN = 0; VN < 40; VN++) {
-                                  const VN = me(NN, eN, tN, nN),
-                                    uN = Math.max(VN.life / 30, .001);
-                                  for (; qe(VN, NN.gravity, uN);) ON = Math.max(ON, Math.hypot(VN.pos[0], VN.pos[1], VN.pos[2]) + VN.size / 2)
+                              opts: ws,
+                              textureUrl: Gs,
+                              burst: ns,
+                              paused: cs
+                            } = ss;
+                            const Es = (0, us.useRef)(null),
+                              Ks = (0, us.useRef)(ws);
+                            Ks.current = ws;
+                            const bs = (0, us.useRef)(cs);
+                            bs.current = cs;
+                            const os = (0, us.useRef)(null),
+                              Zs = (0, us.useRef)(null),
+                              Us = (0, us.useMemo)((() => Math.min(16, Math.max(1.6, 1.05 * function(ss) {
+                                let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.random;
+                                const Gs = [-.5, -.5, -.5],
+                                  us = [.5, .5, .5];
+                                let ns = .5;
+                                for (let cs = 0; cs < 40; cs++) {
+                                  const cs = NG(ss, Gs, us, ws),
+                                    Es = Math.max(cs.life / 30, .001);
+                                  for (; dG(cs, ss.gravity, Es);) ns = Math.max(ns, Math.hypot(cs.pos[0], cs.pos[1], cs.pos[2]) + cs.size / 2)
                                 }
-                                return ON
-                              }(nN)))), [nN]),
-                              dN = (0, tN.useRef)(rN);
-                            return dN.current = rN, (0, tN.useEffect)((() => {
-                              if (FN.current = null, !eN) return;
-                              const NN = new Image;
-                              let nN = !1;
-                              return NN.onload = () => {
-                                nN || (FN.current = NN)
-                              }, NN.onerror = () => {
-                                console.warn(`Particle preview: could not load the texture ${eN}`)
-                              }, NN.src = eN, () => {
-                                nN = !0
+                                return ns
+                              }(ws)))), [ws]),
+                              Ps = (0, us.useRef)(Us);
+                            return Ps.current = Us, (0, us.useEffect)((() => {
+                              if (os.current = null, !Gs) return;
+                              const ss = new Image;
+                              let ws = !1;
+                              return ss.onload = () => {
+                                ws || (os.current = ss)
+                              }, ss.onerror = () => {
+                                console.warn(`Particle preview: could not load the texture ${Gs}`)
+                              }, ss.src = Gs, () => {
+                                ws = !0
                               }
-                            }), [eN]), (0, tN.useEffect)((() => {
-                              var NN;
-                              null === (NN = fN.current) || void 0 === NN || NN.call(fN)
-                            }), [nN, ON]), (0, tN.useEffect)((() => {
-                              const NN = uN.current,
-                                nN = null === NN || void 0 === NN ? void 0 : NN.getContext("2d");
-                              if (!NN || !nN) return void console.warn("Particle preview: no 2D canvas context to draw on");
-                              const eN = new KO;
-                              let tN = [],
-                                ON = 0,
-                                VN = -.7,
-                                rN = dN.current,
-                                LN = performance.now(),
-                                BN = 0,
-                                jN = !0,
-                                TN = null;
-                              const hN = () => {
-                                const NN = KN.current,
-                                  nN = Math.min(400, Math.max(0, Math.ceil(NN.manualEmitCount)));
-                                tN = [];
-                                for (let eN = 0; eN < nN; eN++) tN.push(me(NN, OO, VO, Math.random));
-                                ON = 0
+                            }), [Gs]), (0, us.useEffect)((() => {
+                              var ss;
+                              null === (ss = Zs.current) || void 0 === ss || ss.call(Zs)
+                            }), [ws, ns]), (0, us.useEffect)((() => {
+                              const ss = Es.current,
+                                ws = null === ss || void 0 === ss ? void 0 : ss.getContext("2d");
+                              if (!ss || !ws) return void console.warn("Particle preview: no 2D canvas context to draw on");
+                              const Gs = new En;
+                              let us = [],
+                                ns = 0,
+                                cs = -.7,
+                                Us = Ps.current,
+                                xs = performance.now(),
+                                qs = 0,
+                                ks = !0,
+                                Qs = null;
+                              const Ms = () => {
+                                const ss = Ks.current,
+                                  ws = Math.min(400, Math.max(0, Math.ceil(ss.manualEmitCount)));
+                                us = [];
+                                for (let Gs = 0; Gs < ws; Gs++) us.push(NG(ss, un, nn, Math.random));
+                                ns = 0
                               };
-                              fN.current = hN, hN();
-                              const RN = uN => {
-                                BN = requestAnimationFrame(RN);
-                                const fN = Math.min(.05, (uN - LN) / 1e3);
-                                if (LN = uN, !jN) return;
-                                const XN = window.devicePixelRatio || 1,
-                                  YN = Math.round(NN.clientWidth * XN),
-                                  gN = Math.round(NN.clientHeight * XN);
-                                if (0 === YN || 0 === gN) return;
-                                NN.width === YN && NN.height === gN || (NN.width = YN, NN.height = gN);
-                                const JN = KN.current;
-                                null === TN && (VN += .18 * fN), rN += (dN.current - rN) * Math.min(1, 4 * fN);
-                                const iN = .6 * fN;
-                                tN = tN.filter((NN => qe(NN, JN.gravity, iN))), 0 !== tN.length || HN.current || (ON += fN, ON > .6 && hN());
-                                const wN = function(NN, nN, eN, tN) {
-                                  const ON = 3.2 * tN,
-                                    VN = .44 * Math.min(NN, nN) * ON / tN,
-                                    uN = Math.cos(eN),
-                                    KN = Math.sin(eN),
-                                    HN = Math.cos(.42),
-                                    FN = Math.sin(.42);
-                                  return (eN, tN, fN) => {
-                                    const rN = eN * KN + fN * uN,
-                                      dN = ON - (tN * FN + rN * HN);
-                                    if (dN < .05) return null;
-                                    const LN = VN / dN;
+                              Zs.current = Ms, Ms();
+                              const ls = Es => {
+                                qs = requestAnimationFrame(ls);
+                                const Zs = Math.min(.05, (Es - xs) / 1e3);
+                                if (xs = Es, !ks) return;
+                                const Cs = window.devicePixelRatio || 1,
+                                  ms = Math.round(ss.clientWidth * Cs),
+                                  gs = Math.round(ss.clientHeight * Cs);
+                                if (0 === ms || 0 === gs) return;
+                                ss.width === ms && ss.height === gs || (ss.width = ms, ss.height = gs);
+                                const rs = Ks.current;
+                                null === Qs && (cs += .18 * Zs), Us += (Ps.current - Us) * Math.min(1, 4 * Zs);
+                                const Ds = .6 * Zs;
+                                us = us.filter((ss => dG(ss, rs.gravity, Ds))), 0 !== us.length || bs.current || (ns += Zs, ns > .6 && Ms());
+                                const ys = function(ss, ws, Gs, us) {
+                                  const ns = 3.2 * us,
+                                    cs = .44 * Math.min(ss, ws) * ns / us,
+                                    Es = Math.cos(Gs),
+                                    Ks = Math.sin(Gs),
+                                    bs = Math.cos(.42),
+                                    os = Math.sin(.42);
+                                  return (Gs, us, Zs) => {
+                                    const Us = Gs * Ks + Zs * Es,
+                                      Ps = ns - (us * os + Us * bs);
+                                    if (Ps < .05) return null;
+                                    const xs = cs / Ps;
                                     return {
-                                      x: NN / 2 + (eN * uN - fN * KN) * LN,
-                                      y: nN / 2 - (tN * HN - rN * FN) * LN,
-                                      scale: LN,
-                                      depth: dN
+                                      x: ss / 2 + (Gs * Es - Zs * Ks) * xs,
+                                      y: ws / 2 - (us * bs - Us * os) * xs,
+                                      scale: xs,
+                                      depth: Ps
                                     }
                                   }
-                                }(YN, gN, VN, rN);
-                                ! function(NN, nN, eN, tN, ON) {
-                                  const VN = NN.createLinearGradient(0, 0, 0, eN);
-                                  VN.addColorStop(0, "#23262d"), VN.addColorStop(1, "#16181c"), NN.globalCompositeOperation = "source-over", NN.globalAlpha = 1, NN.fillStyle = VN, NN.fillRect(0, 0, nN, eN);
-                                  const uN = (nN, eN) => {
-                                      const ON = tN(nN[0], nN[1], nN[2]),
-                                        VN = tN(eN[0], eN[1], eN[2]);
-                                      ON && VN && (NN.beginPath(), NN.moveTo(ON.x, ON.y), NN.lineTo(VN.x, VN.y), NN.stroke())
+                                }(ms, gs, cs, Us);
+                                ! function(ss, ws, Gs, us, ns) {
+                                  const cs = ss.createLinearGradient(0, 0, 0, Gs);
+                                  cs.addColorStop(0, "#23262d"), cs.addColorStop(1, "#16181c"), ss.globalCompositeOperation = "source-over", ss.globalAlpha = 1, ss.fillStyle = cs, ss.fillRect(0, 0, ws, Gs);
+                                  const Es = (ws, Gs) => {
+                                      const ns = us(ws[0], ws[1], ws[2]),
+                                        cs = us(Gs[0], Gs[1], Gs[2]);
+                                      ns && cs && (ss.beginPath(), ss.moveTo(ns.x, ns.y), ss.lineTo(cs.x, cs.y), ss.stroke())
                                     },
-                                    KN = Math.ceil(ON) + 1,
-                                    HN = OO[1];
-                                  NN.lineWidth = 1, NN.strokeStyle = "rgba(255, 255, 255, 0.07)";
-                                  for (let FN = -KN; FN <= KN; FN++) uN([FN + .5, HN, .5 - KN], [FN + .5, HN, KN + .5]), uN([.5 - KN, HN, FN + .5], [KN + .5, HN, FN + .5]);
-                                  NN.strokeStyle = "rgba(255, 255, 255, 0.28)", NN.setLineDash([4, 4]);
-                                  for (const FN of uO)
-                                    for (const NN of uO) {
-                                      const nN = [0, 1, 2].filter((nN => FN[nN] !== NN[nN]));
-                                      1 === nN.length && FN[nN[0]] < NN[nN[0]] && uN(FN, NN)
+                                    Ks = Math.ceil(ns) + 1,
+                                    bs = un[1];
+                                  ss.lineWidth = 1, ss.strokeStyle = "rgba(255, 255, 255, 0.07)";
+                                  for (let os = -Ks; os <= Ks; os++) Es([os + .5, bs, .5 - Ks], [os + .5, bs, Ks + .5]), Es([.5 - Ks, bs, os + .5], [Ks + .5, bs, os + .5]);
+                                  ss.strokeStyle = "rgba(255, 255, 255, 0.28)", ss.setLineDash([4, 4]);
+                                  for (const os of cn)
+                                    for (const ss of cn) {
+                                      const ws = [0, 1, 2].filter((ws => os[ws] !== ss[ws]));
+                                      1 === ws.length && os[ws[0]] < ss[ws[0]] && Es(os, ss)
                                     }
-                                  NN.setLineDash([])
-                                }(nN, YN, gN, wN, rN);
-                                const ZN = FN.current,
-                                  bN = tN.map((NN => ({
-                                    particle: NN,
-                                    at: wN(NN.pos[0], NN.pos[1], NN.pos[2])
-                                  }))).filter((NN => null !== NN.at)).sort(((NN, nN) => nN.at.depth - NN.at.depth));
-                                nN.imageSmoothingEnabled = !1;
-                                for (const NN of function(NN) {
-                                    switch (NN) {
-                                      case Ue.g.OneOne:
+                                  ss.setLineDash([])
+                                }(ws, ms, gs, ys, Us);
+                                const Fs = os.current,
+                                  zs = us.map((ss => ({
+                                    particle: ss,
+                                    at: ys(ss.pos[0], ss.pos[1], ss.pos[2])
+                                  }))).filter((ss => null !== ss.at)).sort(((ss, ws) => ws.at.depth - ss.at.depth));
+                                ws.imageSmoothingEnabled = !1;
+                                for (const ss of function(ss) {
+                                    switch (ss) {
+                                      case VG.e.OneOne:
                                         return [{
                                           operation: "lighter",
                                           usesAlpha: !1
                                         }];
-                                      case Ue.g.Add:
+                                      case VG.e.Add:
                                         return [{
                                           operation: "lighter",
                                           usesAlpha: !0
                                         }];
-                                      case Ue.g.Multiply:
+                                      case VG.e.Multiply:
                                         return [{
                                           operation: "multiply",
                                           usesAlpha: !0
                                         }];
-                                      case Ue.g.MultiplyAdd:
+                                      case VG.e.MultiplyAdd:
                                         return [{
                                           operation: "multiply",
                                           usesAlpha: !0
@@ -2950,665 +2950,665 @@ export const modules = {
                                           usesAlpha: !0
                                         }]
                                     }
-                                  }(JN.blendMode)) {
-                                  nN.globalCompositeOperation = NN.operation;
+                                  }(rs.blendMode)) {
+                                  ws.globalCompositeOperation = ss.operation;
                                   for (const {
-                                      particle: tN,
-                                      at: ON
+                                      particle: us,
+                                      at: ns
                                     }
-                                    of bN) {
-                                    const [VN, uN, KN, HN] = ze(tN), FN = Math.max(1, tN.size * ON.scale);
-                                    nN.globalAlpha = NN.usesAlpha ? Math.min(1, Math.max(0, HN)) : 1, ZN ? nN.drawImage(eN.get(ZN, VN, uN, KN), ON.x - FN / 2, ON.y - FN / 2, FN, FN) : (nN.fillStyle = `rgb(${255*VN}, ${255*uN}, ${255*KN})`, nN.fillRect(ON.x - FN / 2, ON.y - FN / 2, FN, FN))
+                                    of zs) {
+                                    const [cs, Es, Ks, bs] = AG(us), os = Math.max(1, us.size * ns.scale);
+                                    ws.globalAlpha = ss.usesAlpha ? Math.min(1, Math.max(0, bs)) : 1, Fs ? ws.drawImage(Gs.get(Fs, cs, Es, Ks), ns.x - os / 2, ns.y - os / 2, os, os) : (ws.fillStyle = `rgb(${255*cs}, ${255*Es}, ${255*Ks})`, ws.fillRect(ns.x - os / 2, ns.y - os / 2, os, os))
                                   }
                                 }
-                                nN.globalCompositeOperation = "source-over", nN.globalAlpha = 1
+                                ws.globalCompositeOperation = "source-over", ws.globalAlpha = 1
                               };
-                              BN = requestAnimationFrame(RN);
-                              const XN = new IntersectionObserver((NN => {
-                                let [nN] = NN;
-                                jN = nN.isIntersecting
+                              qs = requestAnimationFrame(ls);
+                              const Cs = new IntersectionObserver((ss => {
+                                let [ws] = ss;
+                                ks = ws.isIntersecting
                               }));
-                              XN.observe(NN);
-                              const YN = nN => {
-                                  TN = nN.clientX, NN.setPointerCapture(nN.pointerId)
+                              Cs.observe(ss);
+                              const ms = ws => {
+                                  Qs = ws.clientX, ss.setPointerCapture(ws.pointerId)
                                 },
-                                gN = NN => {
-                                  null !== TN && (VN += .01 * (NN.clientX - TN), TN = NN.clientX)
+                                gs = ss => {
+                                  null !== Qs && (cs += .01 * (ss.clientX - Qs), Qs = ss.clientX)
                                 },
-                                JN = () => {
-                                  TN = null
+                                rs = () => {
+                                  Qs = null
                                 };
-                              return NN.addEventListener("pointerdown", YN), NN.addEventListener("pointermove", gN), NN.addEventListener("pointerup", JN), NN.addEventListener("pointercancel", JN), () => {
-                                cancelAnimationFrame(BN), XN.disconnect(), fN.current = null, NN.removeEventListener("pointerdown", YN), NN.removeEventListener("pointermove", gN), NN.removeEventListener("pointerup", JN), NN.removeEventListener("pointercancel", JN)
+                              return ss.addEventListener("pointerdown", ms), ss.addEventListener("pointermove", gs), ss.addEventListener("pointerup", rs), ss.addEventListener("pointercancel", rs), () => {
+                                cancelAnimationFrame(qs), Cs.disconnect(), Zs.current = null, ss.removeEventListener("pointerdown", ms), ss.removeEventListener("pointermove", gs), ss.removeEventListener("pointerup", rs), ss.removeEventListener("pointercancel", rs)
                               }
-                            }), []), (0, BN.jsx)("canvas", {
-                              ref: uN,
+                            }), []), (0, qs.jsx)("canvas", {
+                              ref: Es,
                               className: "DocsParticleCanvas",
                               role: "img",
-                              "aria-label": `Preview of a ${nN.texture} particle effect. Drag to turn the view.`
+                              "aria-label": `Preview of a ${ws.texture} particle effect. Drag to turn the view.`
                             })
                           }
-                          const FO = ["aura", "stomp", "brainRot", "mobTameSuccess", "mango", "redFirecrackerLarge"],
-                            fO = [{
-                              mode: Ue.g.OneOne,
+                          const Kn = ["aura", "stomp", "brainRot", "mobTameSuccess", "mango", "redFirecrackerLarge"],
+                            jn = [{
+                              mode: VG.e.OneOne,
                               label: "0 \xb7 OneOne (glow)"
                             }, {
-                              mode: Ue.g.Standard,
+                              mode: VG.e.Standard,
                               label: "1 \xb7 Standard"
                             }, {
-                              mode: Ue.g.Add,
+                              mode: VG.e.Add,
                               label: "2 \xb7 Add"
                             }, {
-                              mode: Ue.g.Multiply,
+                              mode: VG.e.Multiply,
                               label: "3 \xb7 Multiply"
                             }, {
-                              mode: Ue.g.MultiplyAdd,
+                              mode: VG.e.MultiplyAdd,
                               label: "4 \xb7 MultiplyAdd"
                             }],
-                            rO = (0, tN.forwardRef)((function(NN, nN) {
-                              var eN, ON;
+                            bn = (0, us.forwardRef)((function(ss, ws) {
+                              var Gs, ns;
                               let {
-                                textures: uN
-                              } = NN;
-                              const KN = Jt(),
-                                HN = (0, tN.useRef)(null),
-                                [FN, fN] = (0, tN.useState)(le),
-                                [rN, dN] = (0, tN.useState)("example"),
-                                [LN, jN] = (0, tN.useState)(0),
-                                [hN, RN] = (0, tN.useState)(!1),
-                                YN = NN => {
-                                  const nN = "example" === NN ? le : Qe(NN);
-                                  nN && (fN(nN), dN(NN))
+                                textures: Es
+                              } = ss;
+                              const Ks = mu(),
+                                bs = (0, us.useRef)(null),
+                                [os, Zs] = (0, us.useState)(pG),
+                                [Us, Ps] = (0, us.useState)("example"),
+                                [xs, ks] = (0, us.useState)(0),
+                                [Ms, ls] = (0, us.useState)(!1),
+                                ms = ss => {
+                                  const ws = "example" === ss ? pG : LG(ss);
+                                  ws && (Zs(ws), Ps(ss))
                                 };
-                              (0, tN.useImperativeHandle)(nN, (() => ({
-                                preview: NN => {
-                                  var nN;
-                                  YN(NN), null === (nN = HN.current) || void 0 === nN || nN.scrollIntoView({
+                              (0, us.useImperativeHandle)(ws, (() => ({
+                                preview: ss => {
+                                  var ws;
+                                  ms(ss), null === (ws = bs.current) || void 0 === ws || ws.scrollIntoView({
                                     behavior: "smooth",
                                     block: "start"
                                   })
                                 }
                               })));
-                              const gN = NN => {
-                                  fN({
-                                    ...FN,
-                                    ...NN
-                                  }), dN(null)
+                              const gs = ss => {
+                                  Zs({
+                                    ...os,
+                                    ...ss
+                                  }), Ps(null)
                                 },
-                                JN = function(NN, nN) {
-                                  if (null !== nN) return `${et}    presetId: "${nN}",\n${tt}\n})`;
-                                  const eN = NN.velocityGradients.map((NN => `        {\n            timeFraction: ${Ae(NN.timeFraction)},\n            factor: ${Ae(NN.factor)},\n            factor2: ${Ae(NN.factor2)},\n        },`)),
-                                    tN = [`    dir1: ${Nt(NN.dir1)},`, `    dir2: ${Nt(NN.dir2)},`, tt, `    texture: "${NN.texture}",`, `    minLifeTime: ${Ae(NN.minLifeTime)},`, `    maxLifeTime: ${Ae(NN.maxLifeTime)},`, `    minEmitPower: ${Ae(NN.minEmitPower)},`, `    maxEmitPower: ${Ae(NN.maxEmitPower)},`, `    minSize: ${Ae(NN.minSize)},`, `    maxSize: ${Ae(NN.maxSize)},`, `    manualEmitCount: ${Ae(NN.manualEmitCount)},`, `    gravity: ${Nt(NN.gravity)},`, `    colorGradients: ${nt(NN.colorGradients,"    ")},`, `    velocityGradients: ${eN.length>0?`[\n${eN.join("\n")}\n    ]`:"[]"},`, `    blendMode: ${Ae(NN.blendMode)},`];
-                                  return void 0 !== NN.hideDist && tN.push(`    hideDist: ${Ae(NN.hideDist)},`), `${et}${tN.join("\n")}\n})`
-                                }(FN, null === rN || "example" === rN ? null : rN),
-                                wN = uN.includes(FN.texture) ? uN : [...uN, FN.texture];
-                              return (0, BN.jsxs)("section", {
-                                ref: HN,
+                                rs = function(ss, ws) {
+                                  if (null !== ws) return `${Gu}    presetId: "${ws}",\n${uu}\n})`;
+                                  const Gs = ss.velocityGradients.map((ss => `        {\n            timeFraction: ${iG(ss.timeFraction)},\n            factor: ${iG(ss.factor)},\n            factor2: ${iG(ss.factor2)},\n        },`)),
+                                    us = [`    dir1: ${su(ss.dir1)},`, `    dir2: ${su(ss.dir2)},`, uu, `    texture: "${ss.texture}",`, `    minLifeTime: ${iG(ss.minLifeTime)},`, `    maxLifeTime: ${iG(ss.maxLifeTime)},`, `    minEmitPower: ${iG(ss.minEmitPower)},`, `    maxEmitPower: ${iG(ss.maxEmitPower)},`, `    minSize: ${iG(ss.minSize)},`, `    maxSize: ${iG(ss.maxSize)},`, `    manualEmitCount: ${iG(ss.manualEmitCount)},`, `    gravity: ${su(ss.gravity)},`, `    colorGradients: ${wu(ss.colorGradients,"    ")},`, `    velocityGradients: ${Gs.length>0?`[\n${Gs.join("\n")}\n    ]`:"[]"},`, `    blendMode: ${iG(ss.blendMode)},`];
+                                  return void 0 !== ss.hideDist && us.push(`    hideDist: ${iG(ss.hideDist)},`), `${Gu}${us.join("\n")}\n})`
+                                }(os, null === Us || "example" === Us ? null : Us),
+                                ys = Es.includes(os.texture) ? Es : [...Es, os.texture];
+                              return (0, qs.jsxs)("section", {
+                                ref: bs,
                                 className: "DocsPlayground DocsParticlePlayground",
                                 "aria-label": "Particle effect playground",
-                                children: [(0, BN.jsxs)("header", {
+                                children: [(0, qs.jsxs)("header", {
                                   className: "DocsPlaygroundHeader",
-                                  children: [(0, BN.jsxs)("div", {
-                                    children: [(0, BN.jsx)("div", {
+                                  children: [(0, qs.jsxs)("div", {
+                                    children: [(0, qs.jsx)("div", {
                                       className: "DocsPlaygroundTitle",
                                       children: "Try it: particle effects"
-                                    }), (0, BN.jsx)("div", {
+                                    }), (0, qs.jsx)("div", {
                                       className: "DocsPlaygroundHint",
                                       children: "Pick a preset or change the settings, and the burst replays. Drag the preview to turn it."
                                     })]
-                                  }), (0, BN.jsx)(XN, {
-                                    text: JN,
+                                  }), (0, qs.jsx)(Cs, {
+                                    text: rs,
                                     label: "Copy code"
                                   })]
-                                }), (0, BN.jsxs)("div", {
+                                }), (0, qs.jsxs)("div", {
                                   className: "DocsPlaygroundPresets",
-                                  children: [(0, BN.jsx)("button", {
+                                  children: [(0, qs.jsx)("button", {
                                     type: "button",
-                                    className: VN()("DocsVariantChip", {
-                                      Active: "example" === rN
+                                    className: cs()("DocsVariantChip", {
+                                      Active: "example" === Us
                                     }),
                                     onClick: () => {
-                                      YN("example")
+                                      ms("example")
                                     },
                                     children: "Example"
-                                  }), FO.filter((NN => null !== Qe(NN))).map((NN => (0, BN.jsx)("button", {
+                                  }), Kn.filter((ss => null !== LG(ss))).map((ss => (0, qs.jsx)("button", {
                                     type: "button",
-                                    className: VN()("DocsVariantChip", {
-                                      Active: rN === NN
+                                    className: cs()("DocsVariantChip", {
+                                      Active: Us === ss
                                     }),
                                     onClick: () => {
-                                      YN(NN)
+                                      ms(ss)
                                     },
-                                    children: NN
-                                  }, NN))), (0, BN.jsxs)("select", {
+                                    children: ss
+                                  }, ss))), (0, qs.jsxs)("select", {
                                     className: "DocsParticleSelect",
-                                    value: null !== rN && void 0 !== rN ? rN : "custom",
+                                    value: null !== Us && void 0 !== Us ? Us : "custom",
                                     "aria-label": "Preset",
-                                    onChange: NN => {
-                                      YN(NN.target.value)
+                                    onChange: ss => {
+                                      ms(ss.target.value)
                                     },
-                                    children: [(0, BN.jsx)("option", {
+                                    children: [(0, qs.jsx)("option", {
                                       value: "example",
                                       children: "Example effect"
-                                    }), null === rN && (0, BN.jsx)("option", {
+                                    }), null === Us && (0, qs.jsx)("option", {
                                       value: "custom",
                                       children: "Custom"
-                                    }), ke.c.map((NN => (0, BN.jsx)("option", {
-                                      value: NN,
-                                      children: NN
-                                    }, NN)))]
+                                    }), WG.e.map((ss => (0, qs.jsx)("option", {
+                                      value: ss,
+                                      children: ss
+                                    }, ss)))]
                                   })]
-                                }), (0, BN.jsxs)("div", {
+                                }), (0, qs.jsxs)("div", {
                                   className: "DocsParticleBody",
-                                  children: [(0, BN.jsxs)("div", {
+                                  children: [(0, qs.jsxs)("div", {
                                     className: "DocsParticleStageWrap",
-                                    children: [(0, BN.jsx)(HO, {
-                                      opts: FN,
-                                      textureUrl: null !== (eN = null === KN || void 0 === KN ? void 0 : KN.getParticleTextureUrl(FN.texture)) && void 0 !== eN ? eN : null,
-                                      burst: LN,
-                                      paused: hN
-                                    }), (0, BN.jsxs)("div", {
+                                    children: [(0, qs.jsx)(Jn, {
+                                      opts: os,
+                                      textureUrl: null !== (Gs = null === Ks || void 0 === Ks ? void 0 : Ks.getParticleTextureUrl(os.texture)) && void 0 !== Gs ? Gs : null,
+                                      burst: xs,
+                                      paused: Ms
+                                    }), (0, qs.jsxs)("div", {
                                       className: "DocsParticleStageButtons",
-                                      children: [(0, BN.jsxs)("button", {
+                                      children: [(0, qs.jsxs)("button", {
                                         type: "button",
                                         className: "DocsParticleStageButton",
                                         onClick: () => {
-                                          jN(LN + 1)
+                                          ks(xs + 1)
                                         },
-                                        children: [(0, BN.jsx)(TN, {
+                                        children: [(0, qs.jsx)(Qs, {
                                           name: "replay"
-                                        }), (0, BN.jsx)("span", {
+                                        }), (0, qs.jsx)("span", {
                                           children: "Replay"
                                         })]
-                                      }), (0, BN.jsxs)("button", {
+                                      }), (0, qs.jsxs)("button", {
                                         type: "button",
                                         className: "DocsParticleStageButton",
-                                        "aria-pressed": hN,
+                                        "aria-pressed": Ms,
                                         onClick: () => {
-                                          RN(!hN)
+                                          ls(!Ms)
                                         },
-                                        children: [(0, BN.jsx)(TN, {
-                                          name: hN ? "play" : "pause"
-                                        }), (0, BN.jsx)("span", {
-                                          children: hN ? "Loop" : "Stop looping"
+                                        children: [(0, qs.jsx)(Qs, {
+                                          name: Ms ? "play" : "pause"
+                                        }), (0, qs.jsx)("span", {
+                                          children: Ms ? "Loop" : "Stop looping"
                                         })]
                                       })]
                                     })]
-                                  }), (0, BN.jsxs)("div", {
+                                  }), (0, qs.jsxs)("div", {
                                     className: "DocsParticleControls",
-                                    children: [(0, BN.jsxs)("div", {
+                                    children: [(0, qs.jsxs)("div", {
                                       className: "DocsControl",
-                                      children: [(0, BN.jsxs)("div", {
+                                      children: [(0, qs.jsxs)("div", {
                                         className: "DocsControlLabel",
-                                        children: [(0, BN.jsx)("span", {
+                                        children: [(0, qs.jsx)("span", {
                                           children: "Texture"
-                                        }), (0, BN.jsx)("code", {
+                                        }), (0, qs.jsx)("code", {
                                           className: "DocsControlValue",
-                                          children: FN.texture
+                                          children: os.texture
                                         })]
-                                      }), (0, BN.jsx)("div", {
+                                      }), (0, qs.jsx)("div", {
                                         className: "DocsParticleTextures",
-                                        children: wN.map((NN => {
-                                          var nN;
-                                          const eN = null !== (nN = null === KN || void 0 === KN ? void 0 : KN.getParticleTextureUrl(NN)) && void 0 !== nN ? nN : null;
-                                          return (0, BN.jsx)("button", {
+                                        children: ys.map((ss => {
+                                          var ws;
+                                          const Gs = null !== (ws = null === Ks || void 0 === Ks ? void 0 : Ks.getParticleTextureUrl(ss)) && void 0 !== ws ? ws : null;
+                                          return (0, qs.jsx)("button", {
                                             type: "button",
-                                            className: VN()("DocsParticleTexture", {
-                                              Active: FN.texture === NN
+                                            className: cs()("DocsParticleTexture", {
+                                              Active: os.texture === ss
                                             }),
-                                            title: NN,
-                                            "aria-label": NN,
-                                            "aria-pressed": FN.texture === NN,
+                                            title: ss,
+                                            "aria-label": ss,
+                                            "aria-pressed": os.texture === ss,
                                             onClick: () => {
-                                              gN({
-                                                texture: NN
+                                              gs({
+                                                texture: ss
                                               })
                                             },
-                                            children: eN ? (0, BN.jsx)("img", {
-                                              src: eN,
+                                            children: Gs ? (0, qs.jsx)("img", {
+                                              src: Gs,
                                               alt: ""
-                                            }) : (0, BN.jsx)(TN, {
+                                            }) : (0, qs.jsx)(Qs, {
                                               name: "image"
                                             })
-                                          }, NN)
+                                          }, ss)
                                         }))
                                       })]
-                                    }), (0, BN.jsx)(eO, {
+                                    }), (0, qs.jsx)(wn, {
                                       label: "Particles",
                                       min: 1,
                                       max: 400,
                                       step: 1,
-                                      value: FN.manualEmitCount,
-                                      onChange: NN => {
-                                        gN({
-                                          manualEmitCount: NN
+                                      value: os.manualEmitCount,
+                                      onChange: ss => {
+                                        gs({
+                                          manualEmitCount: ss
                                         })
                                       }
-                                    }), (0, BN.jsx)(nO, {
+                                    }), (0, qs.jsx)(sn, {
                                       label: "Lifetime",
                                       min: .05,
                                       max: 3,
                                       step: .05,
-                                      low: FN.minLifeTime,
-                                      high: FN.maxLifeTime,
-                                      onChange: (NN, nN) => {
-                                        gN({
-                                          minLifeTime: NN,
-                                          maxLifeTime: nN
+                                      low: os.minLifeTime,
+                                      high: os.maxLifeTime,
+                                      onChange: (ss, ws) => {
+                                        gs({
+                                          minLifeTime: ss,
+                                          maxLifeTime: ws
                                         })
                                       }
-                                    }), (0, BN.jsx)(nO, {
+                                    }), (0, qs.jsx)(sn, {
                                       label: "Emit power",
                                       min: 0,
                                       max: 40,
                                       step: .5,
-                                      low: FN.minEmitPower,
-                                      high: FN.maxEmitPower,
-                                      onChange: (NN, nN) => {
-                                        gN({
-                                          minEmitPower: NN,
-                                          maxEmitPower: nN
+                                      low: os.minEmitPower,
+                                      high: os.maxEmitPower,
+                                      onChange: (ss, ws) => {
+                                        gs({
+                                          minEmitPower: ss,
+                                          maxEmitPower: ws
                                         })
                                       }
-                                    }), (0, BN.jsx)(nO, {
+                                    }), (0, qs.jsx)(sn, {
                                       label: "Size",
                                       min: .05,
                                       max: 2,
                                       step: .05,
-                                      low: FN.minSize,
-                                      high: FN.maxSize,
-                                      onChange: (NN, nN) => {
-                                        gN({
-                                          minSize: NN,
-                                          maxSize: nN
+                                      low: os.minSize,
+                                      high: os.maxSize,
+                                      onChange: (ss, ws) => {
+                                        gs({
+                                          minSize: ss,
+                                          maxSize: ws
                                         })
                                       }
-                                    }), (0, BN.jsx)(eO, {
+                                    }), (0, qs.jsx)(wn, {
                                       label: "Gravity (up)",
                                       min: -40,
                                       max: 40,
                                       step: 1,
-                                      value: null !== (ON = FN.gravity[1]) && void 0 !== ON ? ON : 0,
-                                      onChange: NN => {
-                                        var nN, eN;
-                                        gN({
-                                          gravity: [null !== (nN = FN.gravity[0]) && void 0 !== nN ? nN : 0, NN, null !== (eN = FN.gravity[2]) && void 0 !== eN ? eN : 0]
+                                      value: null !== (ns = os.gravity[1]) && void 0 !== ns ? ns : 0,
+                                      onChange: ss => {
+                                        var ws, Gs;
+                                        gs({
+                                          gravity: [null !== (ws = os.gravity[0]) && void 0 !== ws ? ws : 0, ss, null !== (Gs = os.gravity[2]) && void 0 !== Gs ? Gs : 0]
                                         })
                                       }
-                                    }), (0, BN.jsxs)("div", {
+                                    }), (0, qs.jsxs)("div", {
                                       className: "DocsControl",
-                                      children: [(0, BN.jsx)("div", {
+                                      children: [(0, qs.jsx)("div", {
                                         className: "DocsControlLabel",
-                                        children: (0, BN.jsx)("span", {
+                                        children: (0, qs.jsx)("span", {
                                           children: "Blend mode"
                                         })
-                                      }), (0, BN.jsx)("select", {
+                                      }), (0, qs.jsx)("select", {
                                         className: "DocsParticleSelect",
-                                        value: FN.blendMode,
+                                        value: os.blendMode,
                                         "aria-label": "Blend mode",
-                                        onChange: NN => {
-                                          gN({
-                                            blendMode: Number(NN.target.value)
+                                        onChange: ss => {
+                                          gs({
+                                            blendMode: Number(ss.target.value)
                                           })
                                         },
-                                        children: fO.map((NN => {
+                                        children: jn.map((ss => {
                                           let {
-                                            mode: nN,
-                                            label: eN
-                                          } = NN;
-                                          return (0, BN.jsx)("option", {
-                                            value: nN,
-                                            children: eN
-                                          }, nN)
+                                            mode: ws,
+                                            label: Gs
+                                          } = ss;
+                                          return (0, qs.jsx)("option", {
+                                            value: ws,
+                                            children: Gs
+                                          }, ws)
                                         }))
                                       })]
-                                    }), (0, BN.jsx)(tO, {
-                                      opts: FN,
-                                      onChange: NN => {
-                                        gN({
-                                          colorGradients: NN
+                                    }), (0, qs.jsx)(Gn, {
+                                      opts: os,
+                                      onChange: ss => {
+                                        gs({
+                                          colorGradients: ss
                                         })
                                       }
                                     })]
                                   })]
-                                }), (0, BN.jsx)(iN, {
-                                  code: JN,
+                                }), (0, qs.jsx)(Ds, {
+                                  code: rs,
                                   lang: "ts"
                                 })]
                               })
                             }));
-                          var dO = eN(6430),
-                            LO = eN(2386);
+                          var Zn = Gs(6278),
+                            Un = Gs(2277);
 
-                          function BO(NN, nN) {
-                            return NN ? dO.b.includes(nN) ? NN.getIngameIconUrl(nN) : NN.getItemIconUrl(nN) : null
+                          function Pn(ss, ws) {
+                            return ss ? Zn.e.includes(ws) ? ss.getIngameIconUrl(ws) : ss.getItemIconUrl(ws) : null
                           }
 
-                          function jO(NN) {
-                            var nN, eN, tN;
+                          function xn(ss) {
+                            var ws, Gs, us;
                             let {
-                              part: ON,
-                              assets: uN
-                            } = NN;
-                            const KN = BO(uN, ON.icon),
-                              HN = null !== (nN = null === (eN = ON.style) || void 0 === eN ? void 0 : eN.fontSize) && void 0 !== nN ? nN : "1.8em",
-                              FN = (0, Sn.ac)(ON.style);
-                            return (0, BN.jsxs)("span", {
-                              className: VN()("DocsBloxdTextIcon", {
-                                Missing: !KN
+                              part: ns,
+                              assets: Es
+                            } = ss;
+                            const Ks = Pn(Es, ns.icon),
+                              bs = null !== (ws = null === (Gs = ns.style) || void 0 === Gs ? void 0 : Gs.fontSize) && void 0 !== ws ? ws : "1.8em",
+                              os = (0, Ww.$b)(ns.style);
+                            return (0, qs.jsxs)("span", {
+                              className: cs()("DocsBloxdTextIcon", {
+                                Missing: !Ks
                               }),
                               style: {
-                                width: HN,
-                                height: HN,
-                                opacity: null === (tN = ON.style) || void 0 === tN ? void 0 : tN.opacity
+                                width: bs,
+                                height: bs,
+                                opacity: null === (us = ns.style) || void 0 === us ? void 0 : us.opacity
                               },
-                              title: KN ? void 0 : "No Bloxd icon, item or block has this name",
-                              children: [KN && FN && (0, BN.jsx)("span", {
+                              title: Ks ? void 0 : "No Bloxd icon, item or block has this name",
+                              children: [Ks && os && (0, qs.jsx)("span", {
                                 className: "DocsBloxdTextIconTint",
                                 style: {
-                                  background: FN,
-                                  maskImage: `url("${KN}")`,
-                                  WebkitMaskImage: `url("${KN}")`
+                                  background: os,
+                                  maskImage: `url("${Ks}")`,
+                                  WebkitMaskImage: `url("${Ks}")`
                                 }
-                              }), KN ? (0, BN.jsx)("img", {
-                                src: KN,
+                              }), Ks ? (0, qs.jsx)("img", {
+                                src: Ks,
                                 alt: "",
-                                className: VN()({
-                                  Tinted: FN
+                                className: cs()({
+                                  Tinted: os
                                 })
-                              }) : (0, BN.jsx)(TN, {
+                              }) : (0, qs.jsx)(Qs, {
                                 name: "image"
                               })]
                             })
                           }
 
-                          function TO(NN) {
+                          function qn(ss) {
                             let {
-                              parts: nN,
-                              className: eN
-                            } = NN;
-                            const tN = Jt(),
-                              ON = [];
-                            let uN = [];
-                            const KN = NN => {
-                              uN.length > 0 && (ON.push((0, BN.jsx)(LO.b, {
-                                text: uN
-                              }, `run-${NN}`)), uN = [])
+                              parts: ws,
+                              className: Gs
+                            } = ss;
+                            const us = mu(),
+                              ns = [];
+                            let Es = [];
+                            const Ks = ss => {
+                              Es.length > 0 && (ns.push((0, qs.jsx)(Un.b, {
+                                text: Es
+                              }, `run-${ss}`)), Es = [])
                             };
-                            return nN.forEach(((NN, nN) => {
-                              "icon" !== an(NN) || Un(NN.icon) ? uN.push(NN) : (KN(nN), ON.push((0, BN.jsx)(jO, {
-                                part: NN,
-                                assets: tN
-                              }, `icon-${nN}`)))
-                            })), KN(nN.length), (0, BN.jsx)("div", {
-                              className: VN()("DocsStyledTextPreview", eN),
-                              children: ON
+                            return ws.forEach(((ss, ws) => {
+                              "icon" !== Yw(ss) || Lw(ss.icon) ? Es.push(ss) : (Ks(ws), ns.push((0, qs.jsx)(xn, {
+                                part: ss,
+                                assets: us
+                              }, `icon-${ws}`)))
+                            })), Ks(ws.length), (0, qs.jsx)("div", {
+                              className: cs()("DocsStyledTextPreview", Gs),
+                              children: ns
                             })
                           }
-                          const hO = ["0.75em", "1em", "1.25em", "1.5em", "2em", "3em"];
-                          let RO = null;
+                          const kn = ["0.75em", "1em", "1.25em", "1.5em", "2em", "3em"];
+                          let Qn = null;
 
-                          function XO(NN) {
-                            if (RO ??= document.createElement("canvas").getContext("2d"), !RO) return "#000000";
-                            RO.fillStyle = "#000000", RO.fillStyle = NN;
-                            const nN = RO.fillStyle;
-                            return nN.startsWith("#") ? nN : "#000000"
+                          function Mn(ss) {
+                            if (Qn ??= document.createElement("canvas").getContext("2d"), !Qn) return "#000000";
+                            Qn.fillStyle = "#000000", Qn.fillStyle = ss;
+                            const ws = Qn.fillStyle;
+                            return ws.startsWith("#") ? ws : "#000000"
                           }
 
-                          function YO(NN) {
+                          function Cn(ss) {
                             let {
-                              value: nN,
-                              label: eN,
-                              onChange: tN
-                            } = NN;
-                            return (0, BN.jsxs)("span", {
+                              value: ws,
+                              label: Gs,
+                              onChange: us
+                            } = ss;
+                            return (0, qs.jsxs)("span", {
                               className: "DocsColourInput",
-                              children: [(0, BN.jsx)("input", {
+                              children: [(0, qs.jsx)("input", {
                                 type: "color",
-                                value: XO(nN),
-                                "aria-label": `${eN} picker`,
-                                onChange: NN => {
-                                  tN(NN.target.value)
+                                value: Mn(ws),
+                                "aria-label": `${Gs} picker`,
+                                onChange: ss => {
+                                  us(ss.target.value)
                                 }
-                              }), (0, BN.jsx)("input", {
+                              }), (0, qs.jsx)("input", {
                                 type: "text",
-                                value: nN,
+                                value: ws,
                                 placeholder: "#ffb914 or gold",
-                                "aria-label": eN,
+                                "aria-label": Gs,
                                 spellCheck: !1,
-                                onChange: NN => {
-                                  tN(NN.target.value)
+                                onChange: ss => {
+                                  us(ss.target.value)
                                 }
                               })]
                             })
                           }
 
-                          function gO(NN) {
+                          function mn(ss) {
                             let {
-                              value: nN,
-                              fontAwesomeIcons: eN,
-                              onChange: ON
-                            } = NN;
-                            const uN = Jt(),
-                              [KN, HN] = (0, tN.useState)(Un(nN) ? "fontAwesome" : "bloxd"),
-                              [FN, fN] = (0, tN.useState)(""),
-                              rN = FN.trim().toLowerCase(),
-                              dN = "bloxd" === KN ? dO.b : eN,
-                              LN = rN ? dN.filter((NN => NN.toLowerCase().includes(rN))) : dN;
-                            return (0, BN.jsxs)("div", {
+                              value: ws,
+                              fontAwesomeIcons: Gs,
+                              onChange: ns
+                            } = ss;
+                            const Es = mu(),
+                              [Ks, bs] = (0, us.useState)(Lw(ws) ? "fontAwesome" : "bloxd"),
+                              [os, Zs] = (0, us.useState)(""),
+                              Us = os.trim().toLowerCase(),
+                              Ps = "bloxd" === Ks ? Zn.e : Gs,
+                              xs = Us ? Ps.filter((ss => ss.toLowerCase().includes(Us))) : Ps;
+                            return (0, qs.jsxs)("div", {
                               className: "DocsIconPicker",
-                              children: [(0, BN.jsx)("input", {
+                              children: [(0, qs.jsx)("input", {
                                 type: "text",
-                                value: nN,
+                                value: ws,
                                 "aria-label": "Icon name",
                                 spellCheck: !1,
-                                onChange: NN => {
-                                  ON(NN.target.value)
+                                onChange: ss => {
+                                  ns(ss.target.value)
                                 }
-                              }), (0, BN.jsx)("p", {
+                              }), (0, qs.jsx)("p", {
                                 className: "DocsTextFieldHint",
                                 children: "Pick one below, or type any item or block name."
-                              }), (0, BN.jsxs)("div", {
+                              }), (0, qs.jsxs)("div", {
                                 className: "DocsIconPickerTabs",
                                 role: "tablist",
                                 children: [
-                                  ["bloxd", "fontAwesome"].map((NN => (0, BN.jsx)("button", {
+                                  ["bloxd", "fontAwesome"].map((ss => (0, qs.jsx)("button", {
                                     type: "button",
                                     role: "tab",
-                                    "aria-selected": KN === NN,
-                                    className: VN()("DocsVariantChip", {
-                                      Active: KN === NN
+                                    "aria-selected": Ks === ss,
+                                    className: cs()("DocsVariantChip", {
+                                      Active: Ks === ss
                                     }),
                                     onClick: () => {
-                                      HN(NN)
+                                      bs(ss)
                                     },
-                                    children: "bloxd" === NN ? `Bloxd icons (${dO.b.length})` : `Font Awesome (${eN.length})`
-                                  }, NN))), (0, BN.jsx)("input", {
+                                    children: "bloxd" === ss ? `Bloxd icons (${Zn.e.length})` : `Font Awesome (${Gs.length})`
+                                  }, ss))), (0, qs.jsx)("input", {
                                     type: "search",
-                                    value: FN,
+                                    value: os,
                                     placeholder: "Filter\u2026",
                                     "aria-label": "Filter icons",
-                                    onChange: NN => {
-                                      fN(NN.target.value)
+                                    onChange: ss => {
+                                      Zs(ss.target.value)
                                     }
                                   })
                                 ]
-                              }), (0, BN.jsxs)("div", {
+                              }), (0, qs.jsxs)("div", {
                                 className: "DocsIconPickerGrid",
                                 role: "tabpanel",
-                                children: [LN.map((NN => {
-                                  const eN = "bloxd" === KN ? BO(uN, NN) : null;
-                                  return (0, BN.jsx)("button", {
+                                children: [xs.map((ss => {
+                                  const Gs = "bloxd" === Ks ? Pn(Es, ss) : null;
+                                  return (0, qs.jsx)("button", {
                                     type: "button",
-                                    title: NN,
-                                    "aria-label": NN,
-                                    "aria-pressed": NN === nN,
-                                    className: VN()("DocsIconPickerOption", {
-                                      Active: NN === nN
+                                    title: ss,
+                                    "aria-label": ss,
+                                    "aria-pressed": ss === ws,
+                                    className: cs()("DocsIconPickerOption", {
+                                      Active: ss === ws
                                     }),
                                     onClick: () => {
-                                      ON(NN)
+                                      ns(ss)
                                     },
-                                    children: "fontAwesome" === KN ? (0, BN.jsx)(ie.d, {
-                                      name: NN
-                                    }) : eN ? (0, BN.jsx)("img", {
-                                      src: eN,
+                                    children: "fontAwesome" === Ks ? (0, qs.jsx)(gG.e, {
+                                      name: ss
+                                    }) : Gs ? (0, qs.jsx)("img", {
+                                      src: Gs,
                                       alt: ""
-                                    }) : (0, BN.jsx)(TN, {
+                                    }) : (0, qs.jsx)(Qs, {
                                       name: "image"
                                     })
-                                  }, NN)
-                                })), 0 === LN.length && (0, BN.jsxs)("p", {
+                                  }, ss)
+                                })), 0 === xs.length && (0, qs.jsxs)("p", {
                                   className: "DocsTextFieldHint",
-                                  children: ["No icons match \u201c", FN, "\u201d."]
+                                  children: ["No icons match \u201c", os, "\u201d."]
                                 })]
                               })]
                             })
                           }
 
-                          function JO(NN) {
+                          function gn(ss) {
                             let {
-                              property: nN,
-                              value: eN,
-                              fontAwesomeIcons: tN,
-                              onChange: ON
-                            } = NN;
+                              property: ws,
+                              value: Gs,
+                              fontAwesomeIcons: us,
+                              onChange: ns
+                            } = ss;
                             const {
-                              field: VN,
-                              label: uN
-                            } = nN, KN = NN => "" !== NN || nN.isRequired ? NN : void 0;
-                            switch (VN.kind) {
+                              field: cs,
+                              label: Es
+                            } = ws, Ks = ss => "" !== ss || ws.isRequired ? ss : void 0;
+                            switch (cs.kind) {
                               case "text":
-                                return VN.multiline ? (0, BN.jsx)("textarea", {
-                                  value: String(null !== eN && void 0 !== eN ? eN : ""),
+                                return cs.multiline ? (0, qs.jsx)("textarea", {
+                                  value: String(null !== Gs && void 0 !== Gs ? Gs : ""),
                                   rows: 2,
-                                  "aria-label": uN,
-                                  onChange: NN => {
-                                    ON(NN.target.value)
+                                  "aria-label": Es,
+                                  onChange: ss => {
+                                    ns(ss.target.value)
                                   }
-                                }) : (0, BN.jsx)("input", {
+                                }) : (0, qs.jsx)("input", {
                                   type: "text",
-                                  value: String(null !== eN && void 0 !== eN ? eN : ""),
-                                  "aria-label": uN,
-                                  onChange: NN => {
-                                    ON(KN(NN.target.value))
+                                  value: String(null !== Gs && void 0 !== Gs ? Gs : ""),
+                                  "aria-label": Es,
+                                  onChange: ss => {
+                                    ns(Ks(ss.target.value))
                                   }
                                 });
                               case "size":
-                                return (0, BN.jsx)("input", {
+                                return (0, qs.jsx)("input", {
                                   type: "text",
-                                  value: String(null !== eN && void 0 !== eN ? eN : ""),
-                                  placeholder: nN.defaultText,
+                                  value: String(null !== Gs && void 0 !== Gs ? Gs : ""),
+                                  placeholder: ws.defaultText,
                                   list: "DocsTextSizeSuggestions",
-                                  "aria-label": uN,
+                                  "aria-label": Es,
                                   spellCheck: !1,
-                                  onChange: NN => {
-                                    ON(KN(NN.target.value.trim()))
+                                  onChange: ss => {
+                                    ns(Ks(ss.target.value.trim()))
                                   }
                                 });
                               case "colour":
-                                return (0, BN.jsx)(YO, {
-                                  value: String(null !== eN && void 0 !== eN ? eN : ""),
-                                  label: uN,
-                                  onChange: NN => {
-                                    ON(KN(NN))
+                                return (0, qs.jsx)(Cn, {
+                                  value: String(null !== Gs && void 0 !== Gs ? Gs : ""),
+                                  label: Es,
+                                  onChange: ss => {
+                                    ns(Ks(ss))
                                   }
                                 });
                               case "colours": {
-                                const NN = Array.isArray(eN) ? eN : [],
-                                  nN = NN => {
-                                    ON(NN.length > 0 ? NN : void 0)
+                                const ss = Array.isArray(Gs) ? Gs : [],
+                                  ws = ss => {
+                                    ns(ss.length > 0 ? ss : void 0)
                                   };
-                                return (0, BN.jsxs)("div", {
+                                return (0, qs.jsxs)("div", {
                                   className: "DocsColourList",
-                                  children: [NN.map(((eN, tN) => (0, BN.jsxs)("span", {
+                                  children: [ss.map(((Gs, us) => (0, qs.jsxs)("span", {
                                     className: "DocsColourListRow",
-                                    children: [(0, BN.jsx)(YO, {
-                                      value: eN,
-                                      label: `${uN} ${tN+1}`,
-                                      onChange: eN => {
-                                        nN(NN.map(((NN, nN) => nN === tN ? eN : NN)))
+                                    children: [(0, qs.jsx)(Cn, {
+                                      value: Gs,
+                                      label: `${Es} ${us+1}`,
+                                      onChange: Gs => {
+                                        ws(ss.map(((ss, ws) => ws === us ? Gs : ss)))
                                       }
-                                    }), (0, BN.jsx)("button", {
+                                    }), (0, qs.jsx)("button", {
                                       type: "button",
                                       className: "DocsTextIconButton",
-                                      "aria-label": `Remove colour ${tN+1}`,
+                                      "aria-label": `Remove colour ${us+1}`,
                                       onClick: () => {
-                                        nN(NN.filter(((NN, nN) => nN !== tN)))
+                                        ws(ss.filter(((ss, ws) => ws !== us)))
                                       },
-                                      children: (0, BN.jsx)(TN, {
+                                      children: (0, qs.jsx)(Qs, {
                                         name: "cross"
                                       })
                                     })]
-                                  }, tN))), (0, BN.jsxs)("button", {
+                                  }, us))), (0, qs.jsxs)("button", {
                                     type: "button",
                                     className: "DocsTextAddButton",
                                     onClick: () => {
-                                      var eN;
-                                      nN([...NN, null !== (eN = NN.at(-1)) && void 0 !== eN ? eN : "#ffffff"])
+                                      var Gs;
+                                      ws([...ss, null !== (Gs = ss.at(-1)) && void 0 !== Gs ? Gs : "#ffffff"])
                                     },
-                                    children: [(0, BN.jsx)(TN, {
+                                    children: [(0, qs.jsx)(Qs, {
                                       name: "plus"
-                                    }), 0 === NN.length ? "Add a colour" : "Add a colour to the gradient"]
+                                    }), 0 === ss.length ? "Add a colour" : "Add a colour to the gradient"]
                                   })]
                                 })
                               }
                               case "fraction": {
-                                var HN;
-                                const NN = "number" === typeof eN ? eN : Number(null !== (HN = nN.defaultText) && void 0 !== HN ? HN : 0);
-                                return (0, BN.jsxs)("span", {
+                                var bs;
+                                const ss = "number" === typeof Gs ? Gs : Number(null !== (bs = ws.defaultText) && void 0 !== bs ? bs : 0);
+                                return (0, qs.jsxs)("span", {
                                   className: "DocsFractionInput",
-                                  children: [(0, BN.jsx)("input", {
+                                  children: [(0, qs.jsx)("input", {
                                     type: "range",
                                     min: 0,
                                     max: 1,
                                     step: .01,
-                                    value: NN,
-                                    "aria-label": uN,
-                                    onChange: NN => {
-                                      ON(Number(NN.target.value))
+                                    value: ss,
+                                    "aria-label": Es,
+                                    onChange: ss => {
+                                      ns(Number(ss.target.value))
                                     }
-                                  }), (0, BN.jsx)("output", {
-                                    children: NN.toFixed(2)
+                                  }), (0, qs.jsx)("output", {
+                                    children: ss.toFixed(2)
                                   })]
                                 })
                               }
                               case "choice":
-                                return (0, BN.jsxs)("select", {
-                                  value: String(null !== eN && void 0 !== eN ? eN : ""),
-                                  "aria-label": uN,
-                                  onChange: NN => {
-                                    ON(KN(NN.target.value))
+                                return (0, qs.jsxs)("select", {
+                                  value: String(null !== Gs && void 0 !== Gs ? Gs : ""),
+                                  "aria-label": Es,
+                                  onChange: ss => {
+                                    ns(Ks(ss.target.value))
                                   },
-                                  children: [!nN.isRequired && (0, BN.jsxs)("option", {
+                                  children: [!ws.isRequired && (0, qs.jsxs)("option", {
                                     value: "",
-                                    children: ["Default (", nN.defaultText, ")"]
-                                  }), VN.options.map((NN => (0, BN.jsx)("option", {
-                                    value: NN,
-                                    children: NN
-                                  }, NN)))]
+                                    children: ["Default (", ws.defaultText, ")"]
+                                  }), cs.options.map((ss => (0, qs.jsx)("option", {
+                                    value: ss,
+                                    children: ss
+                                  }, ss)))]
                                 });
                               case "icon":
-                                return (0, BN.jsx)(gO, {
-                                  value: String(null !== eN && void 0 !== eN ? eN : ""),
-                                  fontAwesomeIcons: tN,
-                                  onChange: ON
+                                return (0, qs.jsx)(mn, {
+                                  value: String(null !== Gs && void 0 !== Gs ? Gs : ""),
+                                  fontAwesomeIcons: us,
+                                  onChange: ns
                                 })
                             }
                           }
 
-                          function iO(NN) {
-                            let nN;
+                          function rn(ss) {
+                            let ws;
                             try {
-                              nN = JSON.parse(NN)
-                            } catch (eN) {
+                              ws = JSON.parse(ss)
+                            } catch (Gs) {
                               return {
                                 part: null,
-                                error: `Not valid JSON yet: ${eN.message}`
+                                error: `Not valid JSON yet: ${Gs.message}`
                               }
                             }
-                            return Ve(nN) ? {
-                              part: nN,
+                            return cG(ws) ? {
+                              part: ws,
                               error: null
                             } : {
                               part: null,
@@ -3616,150 +3616,150 @@ export const modules = {
                             }
                           }
 
-                          function wO(NN) {
+                          function Dn(ss) {
                             let {
-                              parts: nN,
-                              index: eN,
-                              fontAwesomeIcons: ON,
-                              onChange: VN,
-                              FQ: uN,
-                              onClose: KN
-                            } = NN;
-                            const HN = (0, tN.useContext)(jn),
-                              fN = (0, tN.useRef)(null),
-                              rN = nN[eN],
-                              dN = an(rN),
-                              [LN, jN] = (0, tN.useState)((() => JSON.stringify(rN, null, 2))),
-                              hN = (0, tN.useMemo)((() => "other" === dN ? iO(LN).error : null), [dN, LN]);
-                            (0, tN.useEffect)((() => {
-                              var NN;
-                              null === (NN = fN.current) || void 0 === NN || NN.focus()
+                              parts: ws,
+                              index: Gs,
+                              fontAwesomeIcons: ns,
+                              onChange: cs,
+                              uL: Es,
+                              onClose: Ks
+                            } = ss;
+                            const bs = (0, us.useContext)(Qw),
+                              Zs = (0, us.useRef)(null),
+                              Us = ws[Gs],
+                              Ps = Yw(Us),
+                              [xs, ks] = (0, us.useState)((() => JSON.stringify(Us, null, 2))),
+                              Ms = (0, us.useMemo)((() => "other" === Ps ? rn(xs).error : null), [Ps, xs]);
+                            (0, us.useEffect)((() => {
+                              var ss;
+                              null === (ss = Zs.current) || void 0 === ss || ss.focus()
                             }), []);
-                            const RN = (0, BN.jsx)("div", {
+                            const ls = (0, qs.jsx)("div", {
                               className: "DocsTextDialogOverlay",
-                              onMouseDown: NN => {
-                                NN.target === NN.currentTarget && KN()
+                              onMouseDown: ss => {
+                                ss.target === ss.currentTarget && Ks()
                               },
-                              children: (0, BN.jsxs)("div", {
-                                ref: fN,
+                              children: (0, qs.jsxs)("div", {
+                                ref: Zs,
                                 className: "DocsTextDialog",
                                 role: "dialog",
                                 "aria-modal": "true",
-                                "aria-label": `Edit part ${eN+1}: ${Qn[dN]}`,
+                                "aria-label": `Edit part ${Gs+1}: ${pw[Ps]}`,
                                 tabIndex: -1,
-                                onKeyDown: NN => {
-                                  "Escape" === NN.key ? (NN.stopPropagation(), KN()) : "Tab" === NN.key && fN.current && function(NN, nN) {
-                                    const eN = Array.from(NN.querySelectorAll(Ln.c)),
-                                      tN = eN[0],
-                                      ON = eN.at(-1);
-                                    if (!tN || !ON) return;
-                                    const VN = document.activeElement;
-                                    !nN.shiftKey || VN !== tN && VN !== NN ? nN.shiftKey || VN !== ON || (nN.preventDefault(), tN.focus()) : (nN.preventDefault(), ON.focus())
-                                  }(fN.current, NN)
+                                onKeyDown: ss => {
+                                  "Escape" === ss.key ? (ss.stopPropagation(), Ks()) : "Tab" === ss.key && Zs.current && function(ss, ws) {
+                                    const Gs = Array.from(ss.querySelectorAll(qw.e)),
+                                      us = Gs[0],
+                                      ns = Gs.at(-1);
+                                    if (!us || !ns) return;
+                                    const cs = document.activeElement;
+                                    !ws.shiftKey || cs !== us && cs !== ss ? ws.shiftKey || cs !== ns || (ws.preventDefault(), us.focus()) : (ws.preventDefault(), ns.focus())
+                                  }(Zs.current, ss)
                                 },
-                                children: [(0, BN.jsxs)("header", {
+                                children: [(0, qs.jsxs)("header", {
                                   className: "DocsTextDialogHeader",
-                                  children: [(0, BN.jsxs)("div", {
-                                    children: [(0, BN.jsxs)("div", {
+                                  children: [(0, qs.jsxs)("div", {
+                                    children: [(0, qs.jsxs)("div", {
                                       className: "DocsTextDialogKind",
-                                      children: ["Part ", eN + 1]
-                                    }), (0, BN.jsx)("div", {
+                                      children: ["Part ", Gs + 1]
+                                    }), (0, qs.jsx)("div", {
                                       className: "DocsTextDialogTitle",
-                                      children: Qn[dN]
+                                      children: pw[Ps]
                                     })]
-                                  }), (0, BN.jsx)("button", {
+                                  }), (0, qs.jsx)("button", {
                                     type: "button",
                                     className: "DocsTextIconButton",
                                     "aria-label": "Close",
-                                    onClick: KN,
-                                    children: (0, BN.jsx)(TN, {
+                                    onClick: Ks,
+                                    children: (0, qs.jsx)(Qs, {
                                       name: "cross"
                                     })
                                   })]
-                                }), (0, BN.jsx)(TO, {
-                                  parts: nN,
+                                }), (0, qs.jsx)(qn, {
+                                  parts: ws,
                                   className: "DocsTextDialogPreview"
-                                }), (0, BN.jsx)("div", {
+                                }), (0, qs.jsx)("div", {
                                   className: "DocsTextDialogFields",
-                                  children: "other" === dN ? (0, BN.jsxs)("label", {
+                                  children: "other" === Ps ? (0, qs.jsxs)("label", {
                                     className: "DocsTextField",
-                                    children: [(0, BN.jsx)("span", {
+                                    children: [(0, qs.jsx)("span", {
                                       className: "DocsTextFieldLabel",
                                       children: "JSON"
-                                    }), (0, BN.jsx)("textarea", {
+                                    }), (0, qs.jsx)("textarea", {
                                       className: "DocsTextJson",
-                                      value: LN,
+                                      value: xs,
                                       rows: 6,
                                       spellCheck: !1,
-                                      onChange: NN => {
-                                        jN(NN.target.value);
-                                        const nN = iO(NN.target.value);
-                                        null !== nN.part && VN(nN.part)
+                                      onChange: ss => {
+                                        ks(ss.target.value);
+                                        const ws = rn(ss.target.value);
+                                        null !== ws.part && cs(ws.part)
                                       }
-                                    }), hN && (0, BN.jsx)("span", {
+                                    }), Ms && (0, qs.jsx)("span", {
                                       className: "DocsTextFieldError",
-                                      children: hN
+                                      children: Ms
                                     })]
-                                  }) : En[dN].map((NN => {
-                                    const nN = Wn(rN, NN.path),
-                                      eN = NN.isRequired ? JSON.stringify(qn(rN, NN.path)) === JSON.stringify(rN) : void 0 === nN;
-                                    return (0, BN.jsxs)("div", {
+                                  }) : fw[Ps].map((ss => {
+                                    const ws = Xw(Us, ss.path),
+                                      Gs = ss.isRequired ? JSON.stringify(dw(Us, ss.path)) === JSON.stringify(Us) : void 0 === ws;
+                                    return (0, qs.jsxs)("div", {
                                       className: "DocsTextField",
-                                      children: [(0, BN.jsxs)("div", {
+                                      children: [(0, qs.jsxs)("div", {
                                         className: "DocsTextFieldLabel",
-                                        children: [(0, BN.jsx)("span", {
-                                          children: NN.label
-                                        }), (0, BN.jsxs)("button", {
+                                        children: [(0, qs.jsx)("span", {
+                                          children: ss.label
+                                        }), (0, qs.jsxs)("button", {
                                           type: "button",
                                           className: "DocsTextResetButton",
-                                          disabled: eN,
-                                          "aria-label": `Reset ${NN.label.toLowerCase()} to default`,
+                                          disabled: Gs,
+                                          "aria-label": `Reset ${ss.label.toLowerCase()} to default`,
                                           onClick: () => {
-                                            VN(qn(rN, NN.path))
+                                            cs(dw(Us, ss.path))
                                           },
-                                          children: [(0, BN.jsx)(TN, {
+                                          children: [(0, qs.jsx)(Qs, {
                                             name: "replay"
                                           }), "Reset"]
                                         })]
-                                      }), (0, BN.jsx)(JO, {
-                                        property: NN,
-                                        value: nN,
-                                        fontAwesomeIcons: ON,
-                                        onChange: nN => {
-                                          VN(zn(rN, NN.path, nN))
+                                      }), (0, qs.jsx)(gn, {
+                                        property: ss,
+                                        value: ws,
+                                        fontAwesomeIcons: ns,
+                                        onChange: ws => {
+                                          cs(Aw(Us, ss.path, ws))
                                         }
-                                      }), !NN.isRequired && (0, BN.jsxs)("span", {
+                                      }), !ss.isRequired && (0, qs.jsxs)("span", {
                                         className: "DocsTextFieldHint",
-                                        children: ["Default: ", NN.defaultText]
+                                        children: ["Default: ", ss.defaultText]
                                       })]
-                                    }, NN.path.join("."))
+                                    }, ss.path.join("."))
                                   }))
-                                }), (0, BN.jsxs)("footer", {
+                                }), (0, qs.jsxs)("footer", {
                                   className: "DocsTextDialogFooter",
-                                  children: [(0, BN.jsxs)("button", {
+                                  children: [(0, qs.jsxs)("button", {
                                     type: "button",
                                     className: "DocsTextRemoveButton",
-                                    onClick: uN,
-                                    children: [(0, BN.jsx)(TN, {
+                                    onClick: Es,
+                                    children: [(0, qs.jsx)(Qs, {
                                       name: "trash"
                                     }), "Remove part"]
-                                  }), (0, BN.jsx)("button", {
+                                  }), (0, qs.jsx)("button", {
                                     type: "button",
                                     className: "DocsTextDoneButton",
-                                    onClick: KN,
+                                    onClick: Ks,
                                     children: "Done"
                                   })]
-                                }), (0, BN.jsx)("datalist", {
+                                }), (0, qs.jsx)("datalist", {
                                   id: "DocsTextSizeSuggestions",
-                                  children: hO.map((NN => (0, BN.jsx)("option", {
-                                    value: NN
-                                  }, NN)))
+                                  children: kn.map((ss => (0, qs.jsx)("option", {
+                                    value: ss
+                                  }, ss)))
                                 })]
                               })
                             });
-                            return HN ? (0, FN.createPortal)(RN, HN) : RN
+                            return bs ? (0, os.createPortal)(ls, bs) : ls
                           }
-                          const ZO = [{
+                          const yn = [{
                               label: "Icon and text",
                               parts: [{
                                 icon: "Pixelated Heart"
@@ -3803,265 +3803,265 @@ export const modules = {
                                 action: "jump"
                               }]
                             }],
-                            bO = Object.keys(xn);
+                            Fn = Object.keys(vw);
 
-                          function GO(NN) {
+                          function zn(ss) {
                             let {
-                              fontAwesomeIcons: nN
-                            } = NN;
-                            const [eN, ON] = (0, tN.useState)(ZO[0].parts), [uN, KN] = (0, tN.useState)((() => ee(ZO[0].parts))), [HN, FN] = (0, tN.useState)(null), [fN, rN] = (0, tN.useState)(!1), [dN, LN] = (0, tN.useState)(null), [jN, hN] = (0, tN.useState)(!1), [RN, XN] = (0, tN.useState)(null), YN = (0, tN.useRef)(null), gN = ee(eN);
-                            (0, tN.useLayoutEffect)((() => {
-                              var NN;
-                              if (!RN) return;
-                              const nN = NN => {
-                                  var nN;
-                                  return null === (nN = YN.current) || void 0 === nN ? void 0 : nN.querySelector(`[data-focus-key="${NN}"]`)
+                              fontAwesomeIcons: ws
+                            } = ss;
+                            const [Gs, ns] = (0, us.useState)(yn[0].parts), [Es, Ks] = (0, us.useState)((() => GG(yn[0].parts))), [bs, os] = (0, us.useState)(null), [Zs, Us] = (0, us.useState)(!1), [Ps, xs] = (0, us.useState)(null), [ks, Ms] = (0, us.useState)(!1), [ls, Cs] = (0, us.useState)(null), ms = (0, us.useRef)(null), gs = GG(Gs);
+                            (0, us.useLayoutEffect)((() => {
+                              var ss;
+                              if (!ls) return;
+                              const ws = ss => {
+                                  var ws;
+                                  return null === (ws = ms.current) || void 0 === ws ? void 0 : ws.querySelector(`[data-focus-key="${ss}"]`)
                                 },
-                                eN = nN(RN.key);
-                              null === (NN = eN && !eN.disabled ? eN : nN(RN.fallback)) || void 0 === NN || NN.focus(), XN(null)
-                            }), [RN]);
-                            const JN = NN => {
-                                ON(NN), KN(ee(NN)), FN(null)
+                                Gs = ws(ls.key);
+                              null === (ss = Gs && !Gs.disabled ? Gs : ws(ls.fallback)) || void 0 === ss || ss.focus(), Cs(null)
+                            }), [ls]);
+                            const rs = ss => {
+                                ns(ss), Ks(GG(ss)), os(null)
                               },
-                              wN = NN => {
-                                JN(eN.filter(((nN, eN) => eN !== NN))), XN({
-                                  key: `edit-${Math.min(NN,eN.length-2)}`,
+                              ys = ss => {
+                                rs(Gs.filter(((ws, Gs) => Gs !== ss))), Cs({
+                                  key: `edit-${Math.min(ss,Gs.length-2)}`,
                                   fallback: "add"
                                 })
                               },
-                              ZN = (NN, nN) => {
-                                const tN = [...eN],
-                                  [ON] = tN.splice(NN, 1);
-                                tN.splice(NN + nN, 0, ON), JN(tN);
-                                XN({
-                                  key: `${nN<0?"up":"down"}-${NN+nN}`,
-                                  fallback: `edit-${NN+nN}`
+                              Fs = (ss, ws) => {
+                                const us = [...Gs],
+                                  [ns] = us.splice(ss, 1);
+                                us.splice(ss + ws, 0, ns), rs(us);
+                                Cs({
+                                  key: `${ws<0?"up":"down"}-${ss+ws}`,
+                                  fallback: `edit-${ss+ws}`
                                 })
                               };
-                            return (0, BN.jsxs)("section", {
-                              ref: YN,
+                            return (0, qs.jsxs)("section", {
+                              ref: ms,
                               className: "DocsPlayground DocsTextEditor",
                               "aria-label": "Styled text editor",
-                              children: [(0, BN.jsx)("header", {
+                              children: [(0, qs.jsx)("header", {
                                 className: "DocsPlaygroundHeader",
-                                children: (0, BN.jsxs)("div", {
-                                  children: [(0, BN.jsx)("div", {
+                                children: (0, qs.jsxs)("div", {
+                                  children: [(0, qs.jsx)("div", {
                                     className: "DocsPlaygroundTitle",
                                     children: "Styled text editor"
-                                  }), (0, BN.jsx)("div", {
+                                  }), (0, qs.jsx)("div", {
                                     className: "DocsPlaygroundHint",
                                     children: "Add parts, click one to style it, and copy the code. The preview draws it as the game does."
                                   })]
                                 })
-                              }), (0, BN.jsx)("div", {
+                              }), (0, qs.jsx)("div", {
                                 className: "DocsPlaygroundPresets",
-                                children: ZO.map((NN => (0, BN.jsx)("button", {
+                                children: yn.map((ss => (0, qs.jsx)("button", {
                                   type: "button",
-                                  className: VN()("DocsVariantChip", {
-                                    Active: gN === ee(NN.parts)
+                                  className: cs()("DocsVariantChip", {
+                                    Active: gs === GG(ss.parts)
                                   }),
                                   onClick: () => {
-                                    JN(NN.parts)
+                                    rs(ss.parts)
                                   },
-                                  children: NN.label
-                                }, NN.label)))
-                              }), (0, BN.jsx)(TO, {
-                                parts: eN,
+                                  children: ss.label
+                                }, ss.label)))
+                              }), (0, qs.jsx)(qn, {
+                                parts: Gs,
                                 className: "DocsTextEditorPreview"
-                              }), (0, BN.jsxs)("div", {
+                              }), (0, qs.jsxs)("div", {
                                 className: "DocsTextEditorBody",
-                                children: [(0, BN.jsxs)("div", {
+                                children: [(0, qs.jsxs)("div", {
                                   className: "DocsTextEditorPanel",
-                                  children: [(0, BN.jsx)("div", {
+                                  children: [(0, qs.jsx)("div", {
                                     className: "DocsTextEditorPanelTitle",
                                     children: "Parts"
-                                  }), (0, BN.jsxs)("ol", {
+                                  }), (0, qs.jsxs)("ol", {
                                     className: "DocsTextParts",
-                                    children: [eN.map(((NN, nN) => {
-                                      const tN = an(NN);
-                                      return (0, BN.jsxs)("li", {
+                                    children: [Gs.map(((ss, ws) => {
+                                      const us = Yw(ss);
+                                      return (0, qs.jsxs)("li", {
                                         className: "DocsTextPart",
-                                        children: [(0, BN.jsxs)("button", {
+                                        children: [(0, qs.jsxs)("button", {
                                           type: "button",
                                           className: "DocsTextPartMain",
-                                          "data-focus-key": `edit-${nN}`,
-                                          "aria-label": `Edit part ${nN+1}, ${Qn[tN]}`,
+                                          "data-focus-key": `edit-${ws}`,
+                                          "aria-label": `Edit part ${ws+1}, ${pw[us]}`,
                                           onClick: () => {
-                                            LN(nN)
+                                            xs(ws)
                                           },
-                                          children: [(0, BN.jsx)("span", {
+                                          children: [(0, qs.jsx)("span", {
                                             className: "DocsTextPartKind",
-                                            children: Qn[tN]
-                                          }), (0, BN.jsx)(TO, {
-                                            parts: [NN],
+                                            children: pw[us]
+                                          }), (0, qs.jsx)(qn, {
+                                            parts: [ss],
                                             className: "DocsTextPartPreview"
-                                          }), "text" !== tN && (0, BN.jsx)("code", {
+                                          }), "text" !== us && (0, qs.jsx)("code", {
                                             className: "DocsTextPartName",
-                                            children: An(NN)
+                                            children: iw(ss)
                                           })]
-                                        }), (0, BN.jsxs)("span", {
+                                        }), (0, qs.jsxs)("span", {
                                           className: "DocsTextPartActions",
-                                          children: [(0, BN.jsx)("button", {
+                                          children: [(0, qs.jsx)("button", {
                                             type: "button",
                                             className: "DocsTextIconButton",
-                                            "aria-label": `Move part ${nN+1} up`,
-                                            "data-focus-key": `up-${nN}`,
-                                            disabled: 0 === nN,
+                                            "aria-label": `Move part ${ws+1} up`,
+                                            "data-focus-key": `up-${ws}`,
+                                            disabled: 0 === ws,
                                             onClick: () => {
-                                              ZN(nN, -1)
+                                              Fs(ws, -1)
                                             },
-                                            children: (0, BN.jsx)(TN, {
+                                            children: (0, qs.jsx)(Qs, {
                                               name: "chevron-up"
                                             })
-                                          }), (0, BN.jsx)("button", {
+                                          }), (0, qs.jsx)("button", {
                                             type: "button",
                                             className: "DocsTextIconButton",
-                                            "aria-label": `Move part ${nN+1} down`,
-                                            "data-focus-key": `down-${nN}`,
-                                            disabled: nN === eN.length - 1,
+                                            "aria-label": `Move part ${ws+1} down`,
+                                            "data-focus-key": `down-${ws}`,
+                                            disabled: ws === Gs.length - 1,
                                             onClick: () => {
-                                              ZN(nN, 1)
+                                              Fs(ws, 1)
                                             },
-                                            children: (0, BN.jsx)(TN, {
+                                            children: (0, qs.jsx)(Qs, {
                                               name: "chevron-down"
                                             })
-                                          }), (0, BN.jsx)("button", {
+                                          }), (0, qs.jsx)("button", {
                                             type: "button",
                                             className: "DocsTextIconButton",
-                                            "aria-label": `Remove part ${nN+1}`,
+                                            "aria-label": `Remove part ${ws+1}`,
                                             onClick: () => {
-                                              wN(nN)
+                                              ys(ws)
                                             },
-                                            children: (0, BN.jsx)(TN, {
+                                            children: (0, qs.jsx)(Qs, {
                                               name: "cross"
                                             })
                                           })]
                                         })]
-                                      }, nN)
-                                    })), 0 === eN.length && (0, BN.jsx)("li", {
+                                      }, ws)
+                                    })), 0 === Gs.length && (0, qs.jsx)("li", {
                                       className: "DocsTextPartsEmpty",
                                       children: "No parts yet. Add one below."
                                     })]
-                                  }), (0, BN.jsxs)("div", {
+                                  }), (0, qs.jsxs)("div", {
                                     className: "DocsTextAddPart",
-                                    onKeyDown: NN => {
-                                      "Escape" === NN.key && jN && (NN.stopPropagation(), hN(!1), XN({
+                                    onKeyDown: ss => {
+                                      "Escape" === ss.key && ks && (ss.stopPropagation(), Ms(!1), Cs({
                                         key: "add",
                                         fallback: "add"
                                       }))
                                     },
-                                    children: [(0, BN.jsxs)("button", {
+                                    children: [(0, qs.jsxs)("button", {
                                       type: "button",
                                       className: "DocsTextAddPartButton",
                                       "data-focus-key": "add",
-                                      "aria-expanded": jN,
+                                      "aria-expanded": ks,
                                       "aria-controls": "DocsTextAddPartMenu",
                                       onClick: () => {
-                                        hN(!jN)
+                                        Ms(!ks)
                                       },
-                                      children: [(0, BN.jsx)(TN, {
+                                      children: [(0, qs.jsx)(Qs, {
                                         name: "plus"
-                                      }), "Add a part", (0, BN.jsx)(TN, {
-                                        name: jN ? "chevron-up" : "chevron-down"
+                                      }), "Add a part", (0, qs.jsx)(Qs, {
+                                        name: ks ? "chevron-up" : "chevron-down"
                                       })]
-                                    }), jN && (0, BN.jsx)("ul", {
+                                    }), ks && (0, qs.jsx)("ul", {
                                       id: "DocsTextAddPartMenu",
                                       className: "DocsTextAddPartMenu",
-                                      children: bO.map((NN => (0, BN.jsx)("li", {
-                                        children: (0, BN.jsx)("button", {
+                                      children: Fn.map((ss => (0, qs.jsx)("li", {
+                                        children: (0, qs.jsx)("button", {
                                           type: "button",
                                           onClick: () => {
-                                            (NN => {
-                                              JN([...eN, xn[NN]]), hN(!1), LN(eN.length)
-                                            })(NN)
+                                            (ss => {
+                                              rs([...Gs, vw[ss]]), Ms(!1), xs(Gs.length)
+                                            })(ss)
                                           },
-                                          children: Qn[NN]
+                                          children: pw[ss]
                                         })
-                                      }, NN)))
+                                      }, ss)))
                                     })]
                                   })]
-                                }), (0, BN.jsxs)("div", {
+                                }), (0, qs.jsxs)("div", {
                                   className: "DocsTextEditorPanel",
-                                  children: [(0, BN.jsxs)("div", {
+                                  children: [(0, qs.jsxs)("div", {
                                     className: "DocsTextEditorPanelTitle",
-                                    children: ["Code", (0, BN.jsxs)("button", {
+                                    children: ["Code", (0, qs.jsxs)("button", {
                                       type: "button",
                                       className: "DocsTextEditCodeButton",
-                                      "aria-pressed": fN,
+                                      "aria-pressed": Zs,
                                       onClick: () => {
-                                        rN(!fN)
+                                        Us(!Zs)
                                       },
-                                      children: [(0, BN.jsx)(TN, {
-                                        name: fN ? "check" : "pencil"
-                                      }), fN ? "Done" : "Edit"]
+                                      children: [(0, qs.jsx)(Qs, {
+                                        name: Zs ? "check" : "pencil"
+                                      }), Zs ? "Done" : "Edit"]
                                     })]
-                                  }), fN ? (0, BN.jsxs)(BN.Fragment, {
-                                    children: [(0, BN.jsx)("textarea", {
+                                  }), Zs ? (0, qs.jsxs)(qs.Fragment, {
+                                    children: [(0, qs.jsx)("textarea", {
                                       className: "DocsPlaygroundInput",
-                                      value: uN,
+                                      value: Es,
                                       spellCheck: !1,
                                       "aria-label": "Styled text as code",
-                                      onChange: NN => {
-                                        KN(NN.target.value);
-                                        const nN = ue(NN.target.value);
-                                        FN(nN.error), nN.parts && ON(nN.parts)
+                                      onChange: ss => {
+                                        Ks(ss.target.value);
+                                        const ws = EG(ss.target.value);
+                                        os(ws.error), ws.parts && ns(ws.parts)
                                       }
-                                    }), HN && (0, BN.jsx)("p", {
+                                    }), bs && (0, qs.jsx)("p", {
                                       className: "DocsPlaygroundError",
-                                      children: HN
+                                      children: bs
                                     })]
-                                  }) : (0, BN.jsx)(iN, {
+                                  }) : (0, qs.jsx)(Ds, {
                                     lang: "js",
-                                    code: `api.sendMessage(playerId, ${gN})`
+                                    code: `api.sendMessage(playerId, ${gs})`
                                   })]
                                 })]
-                              }), null !== dN && dN < eN.length && (0, BN.jsx)(wO, {
-                                parts: eN,
-                                index: dN,
-                                fontAwesomeIcons: nN,
-                                onChange: NN => {
-                                  ((NN, nN) => {
-                                    JN(eN.map(((eN, tN) => tN === NN ? nN : eN)))
-                                  })(dN, NN)
+                              }), null !== Ps && Ps < Gs.length && (0, qs.jsx)(Dn, {
+                                parts: Gs,
+                                index: Ps,
+                                fontAwesomeIcons: ws,
+                                onChange: ss => {
+                                  ((ss, ws) => {
+                                    rs(Gs.map(((Gs, us) => us === ss ? ws : Gs)))
+                                  })(Ps, ss)
                                 },
-                                FQ: () => {
-                                  wN(dN), LN(null)
+                                uL: () => {
+                                  ys(Ps), xs(null)
                                 },
                                 onClose: () => {
-                                  LN(null), XN({
-                                    key: `edit-${dN}`,
+                                  xs(null), Cs({
+                                    key: `edit-${Ps}`,
                                     fallback: "add"
                                   })
                                 }
                               })]
                             })
                           }
-                          var sO = eN(7275),
-                            cO = eN(7261),
-                            oO = eN(7273),
-                            yO = eN(7279);
-                          const CO = 40,
-                            MO = 800,
-                            DO = 150,
-                            pO = 8e3,
-                            vO = 2e3;
+                          var On = Gs(7128),
+                            In = Gs(7107),
+                            en = Gs(7121),
+                            Bn = Gs(7136);
+                          const Hn = 40,
+                            Tn = 800,
+                            hn = 150,
+                            Sn = 8e3,
+                            tn = 2e3;
 
-                          function IO(NN, nN) {
-                            return 12 * Math.log2(nN / NN)
+                          function Rn(ss, ws) {
+                            return 12 * Math.log2(ws / ss)
                           }
 
-                          function SO(NN, nN) {
-                            return Math.round(NN * 2 ** (nN / 12) * 10) / 10
+                          function Wn(ss, ws) {
+                            return Math.round(ss * 2 ** (ws / 12) * 10) / 10
                           }
 
-                          function kO(NN) {
-                            return `${NN} ms`
+                          function Vn(ss) {
+                            return `${ss} ms`
                           }
 
-                          function UO(NN) {
-                            return `${NN} st`
+                          function Ln(ss) {
+                            return `${ss} st`
                           }
-                          const QO = [{
+                          const pn = [{
                             key: "variationSemitones",
                             label: "Word variation",
                             max: 6
@@ -4079,769 +4079,769 @@ export const modules = {
                             max: 12
                           }];
 
-                          function lO(NN) {
+                          function vn(ss) {
                             let {
-                              synth: nN,
-                              onChange: eN
-                            } = NN;
-                            const tN = (0, sO.k)(nN);
-                            return (0, BN.jsxs)("div", {
+                              synth: ws,
+                              onChange: Gs
+                            } = ss;
+                            const us = (0, On.j)(ws);
+                            return (0, qs.jsxs)("div", {
                               className: "DocsVoiceControls",
-                              children: [(0, BN.jsxs)("div", {
+                              children: [(0, qs.jsxs)("div", {
                                 className: "DocsVoiceGroup",
-                                children: [(0, BN.jsx)("div", {
+                                children: [(0, qs.jsx)("div", {
                                   className: "DocsVoiceGroupTitle",
                                   children: "Voice"
-                                }), (0, BN.jsxs)("div", {
+                                }), (0, qs.jsxs)("div", {
                                   className: "DocsControl",
-                                  children: [(0, BN.jsx)("div", {
+                                  children: [(0, qs.jsx)("div", {
                                     className: "DocsControlLabel",
-                                    children: (0, BN.jsx)("span", {
+                                    children: (0, qs.jsx)("span", {
                                       children: "Tone"
                                     })
-                                  }), (0, BN.jsx)("div", {
+                                  }), (0, qs.jsx)("div", {
                                     className: "DocsVoiceWaveforms",
-                                    children: sO.f.map((NN => (0, BN.jsx)("button", {
+                                    children: On.e.map((ss => (0, qs.jsx)("button", {
                                       type: "button",
-                                      className: VN()("DocsVariantChip", {
-                                        Active: nN.waveform === NN
+                                      className: cs()("DocsVariantChip", {
+                                        Active: ws.waveform === ss
                                       }),
-                                      "aria-pressed": nN.waveform === NN,
+                                      "aria-pressed": ws.waveform === ss,
                                       onClick: () => {
-                                        eN({
-                                          waveform: NN
+                                        Gs({
+                                          waveform: ss
                                         })
                                       },
-                                      children: NN
-                                    }, NN)))
+                                      children: ss
+                                    }, ss)))
                                   })]
-                                }), (0, BN.jsx)(eO, {
+                                }), (0, qs.jsx)(wn, {
                                   label: "Pitch",
                                   min: 0,
-                                  max: IO(CO, MO),
+                                  max: Rn(Hn, Tn),
                                   step: .1,
-                                  value: IO(CO, nN.pitchHz),
-                                  format: () => `${nN.pitchHz} Hz`,
-                                  onChange: NN => {
-                                    eN({
-                                      pitchHz: SO(CO, NN)
+                                  value: Rn(Hn, ws.pitchHz),
+                                  format: () => `${ws.pitchHz} Hz`,
+                                  onChange: ss => {
+                                    Gs({
+                                      pitchHz: Wn(Hn, ss)
                                     })
                                   }
-                                }), (0, BN.jsx)(eO, {
+                                }), (0, qs.jsx)(wn, {
                                   label: "Time per syllable",
                                   min: 25,
                                   max: 200,
                                   step: 1,
-                                  value: nN.syllableMs,
-                                  format: kO,
-                                  onChange: NN => {
-                                    eN({
-                                      syllableMs: NN
+                                  value: ws.syllableMs,
+                                  format: Vn,
+                                  onChange: ss => {
+                                    Gs({
+                                      syllableMs: ss
                                     })
                                   }
-                                }), (0, BN.jsx)(eO, {
+                                }), (0, qs.jsx)(wn, {
                                   label: "Volume",
                                   min: 0,
                                   max: 2,
                                   step: .05,
-                                  value: nN.volume,
-                                  onChange: NN => {
-                                    eN({
-                                      volume: NN
+                                  value: ws.volume,
+                                  onChange: ss => {
+                                    Gs({
+                                      volume: ss
                                     })
                                   }
                                 })]
-                              }), (0, BN.jsxs)("div", {
+                              }), (0, qs.jsxs)("div", {
                                 className: "DocsVoiceGroup",
-                                children: [(0, BN.jsx)("div", {
+                                children: [(0, qs.jsx)("div", {
                                   className: "DocsVoiceGroupTitle",
                                   children: "Each blip"
-                                }), (0, BN.jsx)(eO, {
+                                }), (0, qs.jsx)(wn, {
                                   label: "Length",
                                   min: 10,
                                   max: 300,
                                   step: 1,
-                                  value: nN.durationMs,
-                                  format: kO,
-                                  onChange: NN => {
-                                    eN({
-                                      durationMs: NN
+                                  value: ws.durationMs,
+                                  format: Vn,
+                                  onChange: ss => {
+                                    Gs({
+                                      durationMs: ss
                                     })
                                   }
-                                }), (0, BN.jsx)(eO, {
+                                }), (0, qs.jsx)(wn, {
                                   label: "Fade in",
                                   min: 0,
-                                  max: tN.durationMs,
+                                  max: us.durationMs,
                                   step: 1,
-                                  value: tN.attackMs,
-                                  format: kO,
-                                  onChange: NN => {
-                                    eN({
-                                      attackMs: NN
+                                  value: us.attackMs,
+                                  format: Vn,
+                                  onChange: ss => {
+                                    Gs({
+                                      attackMs: ss
                                     })
                                   }
-                                }), (0, BN.jsx)(eO, {
+                                }), (0, qs.jsx)(wn, {
                                   label: "Fade out",
                                   min: 0,
-                                  max: tN.durationMs - tN.attackMs,
+                                  max: us.durationMs - us.attackMs,
                                   step: 1,
-                                  value: tN.releaseMs,
-                                  format: kO,
-                                  onChange: NN => {
-                                    eN({
-                                      releaseMs: NN
+                                  value: us.releaseMs,
+                                  format: Vn,
+                                  onChange: ss => {
+                                    Gs({
+                                      releaseMs: ss
                                     })
                                   }
-                                }), (0, BN.jsx)(eO, {
+                                }), (0, qs.jsx)(wn, {
                                   label: "Glide",
                                   min: -12,
                                   max: 12,
                                   step: .1,
-                                  value: nN.glideSemitones,
-                                  format: UO,
-                                  onChange: NN => {
-                                    eN({
-                                      glideSemitones: NN
+                                  value: ws.glideSemitones,
+                                  format: Ln,
+                                  onChange: ss => {
+                                    Gs({
+                                      glideSemitones: ss
                                     })
                                   }
-                                }), (0, BN.jsxs)("label", {
+                                }), (0, qs.jsxs)("label", {
                                   className: "DocsVoiceToggle",
-                                  children: [(0, BN.jsx)("input", {
+                                  children: [(0, qs.jsx)("input", {
                                     type: "checkbox",
-                                    checked: null !== nN.lowpassHz,
-                                    onChange: NN => {
-                                      eN({
-                                        lowpassHz: NN.target.checked ? vO : null
+                                    checked: null !== ws.lowpassHz,
+                                    onChange: ss => {
+                                      Gs({
+                                        lowpassHz: ss.target.checked ? tn : null
                                       })
                                     }
-                                  }), (0, BN.jsx)("span", {
+                                  }), (0, qs.jsx)("span", {
                                     children: "Muffle with a filter"
                                   })]
-                                }), null !== nN.lowpassHz && (0, BN.jsx)(eO, {
+                                }), null !== ws.lowpassHz && (0, qs.jsx)(wn, {
                                   label: "Filter",
                                   min: 0,
-                                  max: IO(DO, pO),
+                                  max: Rn(hn, Sn),
                                   step: .1,
-                                  value: IO(DO, nN.lowpassHz),
-                                  format: () => `${nN.lowpassHz} Hz`,
-                                  onChange: NN => {
-                                    eN({
-                                      lowpassHz: SO(DO, NN)
+                                  value: Rn(hn, ws.lowpassHz),
+                                  format: () => `${ws.lowpassHz} Hz`,
+                                  onChange: ss => {
+                                    Gs({
+                                      lowpassHz: Wn(hn, ss)
                                     })
                                   }
                                 })]
-                              }), (0, BN.jsxs)("div", {
+                              }), (0, qs.jsxs)("div", {
                                 className: "DocsVoiceGroup",
-                                children: [(0, BN.jsx)("div", {
+                                children: [(0, qs.jsx)("div", {
                                   className: "DocsVoiceGroupTitle",
                                   children: "Intonation"
-                                }), QO.map((NN => {
+                                }), pn.map((ss => {
                                   let {
-                                    key: tN,
-                                    label: ON,
-                                    max: VN
-                                  } = NN;
-                                  return (0, BN.jsx)(eO, {
-                                    label: ON,
+                                    key: us,
+                                    label: ns,
+                                    max: cs
+                                  } = ss;
+                                  return (0, qs.jsx)(wn, {
+                                    label: ns,
                                     min: 0,
-                                    max: VN,
+                                    max: cs,
                                     step: .1,
-                                    value: nN.intonation[tN],
-                                    format: UO,
-                                    onChange: NN => {
-                                      eN({
+                                    value: ws.intonation[us],
+                                    format: Ln,
+                                    onChange: ss => {
+                                      Gs({
                                         intonation: {
-                                          ...nN.intonation,
-                                          [tN]: NN
+                                          ...ws.intonation,
+                                          [us]: ss
                                         }
                                       })
                                     }
-                                  }, tN)
+                                  }, us)
                                 }))]
                               })]
                             })
                           }
-                          const xO = Object.keys(sO.h),
-                            aO = ["Welcome, traveller. The road ahead is long.", "Have you seen my lost sheep anywhere?", "Watch out, the bridge is about to collapse!"];
+                          const Yn = Object.keys(On.f),
+                            an = ["Welcome, traveller. The road ahead is long.", "Have you seen my lost sheep anywhere?", "Watch out, the bridge is about to collapse!"];
 
-                          function PO(NN) {
-                            var nN;
-                            const eN = JSON.stringify((0, sO.k)(NN));
-                            return null !== (nN = xO.find((NN => JSON.stringify((0, sO.k)(sO.h[NN])) === eN))) && void 0 !== nN ? nN : null
+                          function fn(ss) {
+                            var ws;
+                            const Gs = JSON.stringify((0, On.j)(ss));
+                            return null !== (ws = Yn.find((ss => JSON.stringify((0, On.j)(On.f[ss])) === Gs))) && void 0 !== ws ? ws : null
                           }
 
-                          function EO(NN) {
-                            let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "";
-                            if ("object" !== typeof NN || null === NN) return JSON.stringify(NN);
-                            return `{\n${Object.entries(NN).map((NN=>{let[eN,tN]=NN;return`${nN}    ${eN}: ${EO(tN,`${nN}    `)},`})).join("\n")}\n${nN}}`
+                          function Nn(ss) {
+                            let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "";
+                            if ("object" !== typeof ss || null === ss) return JSON.stringify(ss);
+                            return `{\n${Object.entries(ss).map((ss=>{let[Gs,us]=ss;return`${ws}    ${Gs}: ${Nn(us,`${ws}    `)},`})).join("\n")}\n${ws}}`
                           }
 
-                          function mO(NN, nN, eN) {
-                            const tN = PO(NN),
-                              ON = [`    line: ${JSON.stringify(nN)},`];
-                            return eN && ON.push(`    speakerName: ${JSON.stringify(eN)},`), ON.push("    voice,"), `const voice = ${tN?JSON.stringify(tN):EO((0,sO.k)(NN))}\n\napi.setClientOption(playerId, "dialogue", {\n${ON.join("\n")}\n})`
+                          function Xn(ss, ws, Gs) {
+                            const us = fn(ss),
+                              ns = [`    line: ${JSON.stringify(ws)},`];
+                            return Gs && ns.push(`    speakerName: ${JSON.stringify(Gs)},`), ns.push("    voice,"), `const voice = ${us?JSON.stringify(us):Nn((0,On.j)(ss))}\n\napi.setClientOption(playerId, "dialogue", {\n${ns.join("\n")}\n})`
                           }
-                          const WO = 400,
-                            zO = 90;
-                          let qO = null;
+                          const An = 400,
+                            dn = 90;
+                          let sc = null;
 
-                          function AO(NN, nN, eN) {
-                            return qO ??= new AudioContext, qO.resume(), (0, yO.d)(qO, qO.destination, NN, nN, eN, (() => {}))
+                          function wc(ss, ws, Gs) {
+                            return sc ??= new AudioContext, sc.resume(), (0, Bn.c)(sc, sc.destination, ss, ws, Gs, (() => {}))
                           }
 
-                          function NV() {
-                            const [NN, nN] = (0, tN.useState)(sO.h.regular), [eN, ON] = (0, tN.useState)(aO[0]), [uN, KN] = (0, tN.useState)("Innkeeper"), [HN, FN] = (0, tN.useState)(0), fN = Lt((NN => NN.volume)), rN = (0, tN.useRef)(null), dN = (0, tN.useRef)(0), LN = (0, tN.useRef)(0), jN = () => {
-                              var NN;
-                              null === (NN = rN.current) || void 0 === NN || NN.call(rN), rN.current = null
+                          function Gc() {
+                            const [ss, ws] = (0, us.useState)(On.f.regular), [Gs, ns] = (0, us.useState)(an[0]), [Es, Ks] = (0, us.useState)("Innkeeper"), [bs, os] = (0, us.useState)(0), Zs = Uu((ss => ss.volume)), Us = (0, us.useRef)(null), Ps = (0, us.useRef)(0), xs = (0, us.useRef)(0), ks = () => {
+                              var ss;
+                              null === (ss = Us.current) || void 0 === ss || ss.call(Us), Us.current = null
                             };
-                            (0, tN.useEffect)((() => () => {
-                              var NN;
-                              null === (NN = rN.current) || void 0 === NN || NN.call(rN), window.clearTimeout(dN.current)
+                            (0, us.useEffect)((() => () => {
+                              var ss;
+                              null === (ss = Us.current) || void 0 === ss || ss.call(Us), window.clearTimeout(Ps.current)
                             }), []);
-                            const hN = (0, tN.useMemo)((() => ({
-                                line: eN,
-                                speakerName: uN || void 0,
-                                voice: NN
-                              })), [eN, uN, NN]),
-                              RN = (0, tN.useRef)(hN);
-                            RN.current = hN;
-                            const YN = PO(NN),
-                              gN = NN => {
-                                window.clearTimeout(dN.current), jN();
+                            const Ms = (0, us.useMemo)((() => ({
+                                line: Gs,
+                                speakerName: Es || void 0,
+                                voice: ss
+                              })), [Gs, Es, ss]),
+                              ls = (0, us.useRef)(Ms);
+                            ls.current = Ms;
+                            const ms = fn(ss),
+                              gs = ss => {
+                                window.clearTimeout(Ps.current), ks();
                                 const {
-                                  plan: nN,
-                                  synth: eN
-                                } = (0, oO.e)(NN);
-                                eN && (rN.current = AO(eN, nN.blips, fN)), FN((NN => NN + 1))
+                                  plan: ws,
+                                  synth: Gs
+                                } = (0, en.h)(ss);
+                                Gs && (Us.current = wc(Gs, ws.blips, Zs)), os((ss => ss + 1))
                               },
-                              JN = mO(NN, eN, uN);
-                            return (0, BN.jsxs)("section", {
+                              rs = Xn(ss, Gs, Es);
+                            return (0, qs.jsxs)("section", {
                               className: "DocsPlayground DocsVoicePlayground",
                               "aria-label": "Voice playground",
-                              children: [(0, BN.jsxs)("header", {
+                              children: [(0, qs.jsxs)("header", {
                                 className: "DocsPlaygroundHeader",
-                                children: [(0, BN.jsxs)("div", {
-                                  children: [(0, BN.jsx)("div", {
+                                children: [(0, qs.jsxs)("div", {
+                                  children: [(0, qs.jsx)("div", {
                                     className: "DocsPlaygroundTitle",
                                     children: "Try it: voices"
-                                  }), (0, BN.jsx)("div", {
+                                  }), (0, qs.jsx)("div", {
                                     className: "DocsPlaygroundHint",
                                     children: "Start from a preset and change it to suit your character. The line replays as you go."
                                   })]
-                                }), (0, BN.jsx)(XN, {
-                                  text: JN,
+                                }), (0, qs.jsx)(Cs, {
+                                  text: rs,
                                   label: "Copy code"
                                 })]
-                              }), (0, BN.jsxs)("div", {
+                              }), (0, qs.jsxs)("div", {
                                 className: "DocsPlaygroundPresets",
-                                children: [xO.map((NN => (0, BN.jsx)("button", {
+                                children: [Yn.map((ss => (0, qs.jsx)("button", {
                                   type: "button",
-                                  className: VN()("DocsVariantChip", {
-                                    Active: YN === NN
+                                  className: cs()("DocsVariantChip", {
+                                    Active: ms === ss
                                   }),
-                                  "aria-pressed": YN === NN,
+                                  "aria-pressed": ms === ss,
                                   onClick: () => {
-                                    (NN => {
-                                      const eN = sO.h[NN];
-                                      nN(eN), gN({
-                                        ...hN,
-                                        voice: eN
+                                    (ss => {
+                                      const Gs = On.f[ss];
+                                      ws(Gs), gs({
+                                        ...Ms,
+                                        voice: Gs
                                       })
-                                    })(NN)
+                                    })(ss)
                                   },
-                                  children: NN
-                                }, NN))), !YN && (0, BN.jsx)("span", {
+                                  children: ss
+                                }, ss))), !ms && (0, qs.jsx)("span", {
                                   className: "DocsVariantChip Active DocsVoiceCustomChip",
                                   children: "custom"
                                 })]
-                              }), (0, BN.jsxs)("div", {
+                              }), (0, qs.jsxs)("div", {
                                 className: "DocsVoiceBody",
-                                children: [(0, BN.jsxs)("div", {
+                                children: [(0, qs.jsxs)("div", {
                                   className: "DocsVoiceScene",
-                                  children: [(0, BN.jsx)("div", {
+                                  children: [(0, qs.jsx)("div", {
                                     className: "DocsVoiceStage",
-                                    children: (0, BN.jsx)(cO.d, {
-                                      display: hN
-                                    }, HN)
-                                  }), (0, BN.jsxs)("form", {
+                                    children: (0, qs.jsx)(In.d, {
+                                      display: Ms
+                                    }, bs)
+                                  }), (0, qs.jsxs)("form", {
                                     className: "DocsVoiceLineRow",
-                                    onSubmit: NN => {
-                                      NN.preventDefault(), gN(hN)
+                                    onSubmit: ss => {
+                                      ss.preventDefault(), gs(Ms)
                                     },
-                                    children: [(0, BN.jsx)("input", {
-                                      value: eN,
+                                    children: [(0, qs.jsx)("input", {
+                                      value: Gs,
                                       "aria-label": "Line",
                                       placeholder: "Type a line to hear it",
-                                      onChange: NN => {
-                                        ON(NN.target.value)
+                                      onChange: ss => {
+                                        ns(ss.target.value)
                                       }
-                                    }), (0, BN.jsxs)("button", {
+                                    }), (0, qs.jsxs)("button", {
                                       type: "submit",
                                       className: "DocsVoiceSpeakButton",
-                                      children: [(0, BN.jsx)(TN, {
+                                      children: [(0, qs.jsx)(Qs, {
                                         name: "play"
-                                      }), (0, BN.jsx)("span", {
+                                      }), (0, qs.jsx)("span", {
                                         children: "Speak"
                                       })]
                                     })]
-                                  }), (0, BN.jsx)("div", {
+                                  }), (0, qs.jsx)("div", {
                                     className: "DocsVoiceSamples",
-                                    children: aO.map((NN => (0, BN.jsx)("button", {
+                                    children: an.map((ss => (0, qs.jsx)("button", {
                                       type: "button",
-                                      className: VN()("DocsVariantChip", {
-                                        Active: eN === NN
+                                      className: cs()("DocsVariantChip", {
+                                        Active: Gs === ss
                                       }),
                                       onClick: () => {
-                                        var nN;
-                                        ON(nN = NN), gN({
-                                          ...hN,
-                                          line: nN
+                                        var ws;
+                                        ns(ws = ss), gs({
+                                          ...Ms,
+                                          line: ws
                                         })
                                       },
-                                      children: NN
-                                    }, NN)))
-                                  }), (0, BN.jsxs)("label", {
+                                      children: ss
+                                    }, ss)))
+                                  }), (0, qs.jsxs)("label", {
                                     className: "DocsVoiceSpeaker",
-                                    children: [(0, BN.jsx)("span", {
+                                    children: [(0, qs.jsx)("span", {
                                       children: "Speaker"
-                                    }), (0, BN.jsx)("input", {
-                                      value: uN,
+                                    }), (0, qs.jsx)("input", {
+                                      value: Es,
                                       placeholder: "No name",
-                                      onChange: NN => {
-                                        KN(NN.target.value)
+                                      onChange: ss => {
+                                        Ks(ss.target.value)
                                       }
                                     })]
                                   })]
-                                }), (0, BN.jsx)(lO, {
-                                  synth: NN,
-                                  onChange: eN => {
-                                    const tN = {
-                                      ...NN,
-                                      ...eN
+                                }), (0, qs.jsx)(vn, {
+                                  synth: ss,
+                                  onChange: Gs => {
+                                    const us = {
+                                      ...ss,
+                                      ...Gs
                                     };
-                                    nN(tN);
-                                    const ON = {
-                                        ...hN,
-                                        voice: tN
+                                    ws(us);
+                                    const ns = {
+                                        ...Ms,
+                                        voice: us
                                       },
-                                      VN = performance.now();
-                                    if (VN - LN.current >= zO) {
-                                      LN.current = VN, jN();
-                                      const NN = (0, oO.e)(ON).plan.blips[0];
-                                      NN && (rN.current = AO((0, sO.k)(tN), [{
-                                        ...NN,
+                                      cs = performance.now();
+                                    if (cs - xs.current >= dn) {
+                                      xs.current = cs, ks();
+                                      const ss = (0, en.h)(ns).plan.blips[0];
+                                      ss && (Us.current = wc((0, On.j)(us), [{
+                                        ...ss,
                                         atMs: 0
-                                      }], fN))
+                                      }], Zs))
                                     }
-                                    window.clearTimeout(dN.current), dN.current = window.setTimeout((() => {
-                                      gN(RN.current)
-                                    }), WO)
+                                    window.clearTimeout(Ps.current), Ps.current = window.setTimeout((() => {
+                                      gs(ls.current)
+                                    }), An)
                                   }
                                 })]
-                              }), (0, BN.jsx)(iN, {
-                                code: JN,
+                              }), (0, qs.jsx)(Ds, {
+                                code: rs,
                                 lang: "ts"
                               })]
                             })
                           }
-                          var nV = eN(7294);
-                          const eV = /(`{1,2})\s*(.+?)\s*\1(?!`)/g,
-                            tV = String.raw`(?:async\s+)?(?:function\b|\(|[A-Za-z_$][\w$]*\s*=>)`,
-                            OV = [
-                              [new RegExp(String.raw`([A-Za-z_$][\w$]*)\s*(?:=(?![=>])|:)\s*${tV}`, "g"), nV.m],
+                          var uc = Gs(7152);
+                          const nc = /(`{1,2})\s*(.+?)\s*\1(?!`)/g,
+                            cc = String.raw`(?:async\s+)?(?:function\b|\(|[A-Za-z_$][\w$]*\s*=>)`,
+                            Ec = [
+                              [new RegExp(String.raw`([A-Za-z_$][\w$]*)\s*(?:=(?![=>])|:)\s*${cc}`, "g"), uc.m],
                               [/\bfunction\s+([A-Za-z_$][\w$]*)\s*\(/g],
-                              [/([A-Za-z_$][\w$]*)\s*\([^()]*\)\s*\{/g, nV.m]
+                              [/([A-Za-z_$][\w$]*)\s*\([^()]*\)\s*\{/g, uc.m]
                             ];
 
-                          function VV(NN) {
-                            return `${NN.pageId}#${NN.anchor}`
+                          function Jc(ss) {
+                            return `${ss.pageId}#${ss.anchor}`
                           }
-                          let uV, KV, HV;
+                          let Kc, jc, bc;
 
-                          function FV(NN) {
-                            const nN = (0, wN.g)(NN),
-                              eN = new Set;
-                            for (const [, , tN] of nN.matchAll(wN.c)) {
-                              const NN = tN.startsWith("#") ? QN(tN) : null,
-                                nN = NN ? VV({
-                                  pageId: NN.page.id,
-                                  anchor: NN.anchor
+                          function oc(ss) {
+                            const ws = (0, ys.h)(ss),
+                              Gs = new Set;
+                            for (const [, , us] of ws.matchAll(ys.b)) {
+                              const ss = us.startsWith("#") ? vs(us) : null,
+                                ws = ss ? Jc({
+                                  pageId: ss.page.id,
+                                  anchor: ss.anchor
                                 }) : null;
-                              null !== nN && (uV || (uV = new Set(pN.flatMap((NN => sN(NN.layout) ? kN(NN).sections.map((nN => VV({
-                                pageId: NN.id,
-                                anchor: nN.heading.anchor
-                              }))) : [])))), uV).has(nN) && eN.add(nN)
+                              null !== ws && (Kc || (Kc = new Set(ts.flatMap((ss => Is(ss.layout) ? Ls(ss).sections.map((ws => Jc({
+                                pageId: ss.id,
+                                anchor: ws.heading.anchor
+                              }))) : [])))), Kc).has(ws) && Gs.add(ws)
                             }
-                            for (const [, , tN] of nN.matchAll(eV)) {
-                              const NN = dn(tN);
-                              NN && eN.add(VV(NN))
+                            for (const [, , us] of ws.matchAll(nc)) {
+                              const ss = xw(us);
+                              ss && Gs.add(Jc(ss))
                             }
-                            return eN
+                            return Gs
                           }
 
-                          function fV(NN, nN) {
-                            const eN = new Set,
-                              tN = function(NN) {
-                                return NN.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\/\/.*$/gm, "").replace(/"(?:[^"\\\n]|\\.)*"|'(?:[^'\\\n]|\\.)*'/g, '""')
-                              }(NN);
-                            for (const [, ON] of tN.matchAll(/\bapi\.([A-Za-z_$][\w$]*)/g)) eN.add(ON);
-                            for (const [ON, VN] of OV)
-                              for (const [, NN] of(0, nV.c)(tN, ON, VN)) nN.has(NN) && eN.add(NN);
-                            return eN
+                          function Zc(ss, ws) {
+                            const Gs = new Set,
+                              us = function(ss) {
+                                return ss.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\/\/.*$/gm, "").replace(/"(?:[^"\\\n]|\\.)*"|'(?:[^'\\\n]|\\.)*'/g, '""')
+                              }(ss);
+                            for (const [, ns] of us.matchAll(/\bapi\.([A-Za-z_$][\w$]*)/g)) Gs.add(ns);
+                            for (const [ns, cs] of Ec)
+                              for (const [, ss] of(0, uc.e)(us, ns, cs)) ws.has(ss) && Gs.add(ss);
+                            return Gs
                           }
 
-                          function rV(NN, nN, eN, tN) {
-                            const ON = NN.get(nN);
-                            ON ? !tN && ON.some((NN => NN.pageId === eN.pageId)) || ON.push(eN) : NN.set(nN, [eN])
+                          function Uc(ss, ws, Gs, us) {
+                            const ns = ss.get(ws);
+                            ns ? !us && ns.some((ss => ss.pageId === Gs.pageId)) || ns.push(Gs) : ss.set(ws, [Gs])
                           }
-                          const dV = /^[A-Za-z_$][\w$]*$/;
+                          const Pc = /^[A-Za-z_$][\w$]*$/;
 
-                          function LV(NN) {
-                            return dV.test(NN.name) ? NN.name : "options"
-                          }
-
-                          function BV(NN, nN) {
-                            const eN = NN.params.map(LV).join(", ");
-                            return nN ? `${NN.name} = (${eN}) => {\n\t\n}` : `api.${NN.name}(${eN})`
+                          function xc(ss) {
+                            return Pc.test(ss.name) ? ss.name : "options"
                           }
 
-                          function jV(NN) {
+                          function qc(ss, ws) {
+                            const Gs = ss.params.map(xc).join(", ");
+                            return ws ? `${ss.name} = (${Gs}) => {\n\t\n}` : `api.${ss.name}(${Gs})`
+                          }
+
+                          function kc(ss) {
                             let {
-                              method: nN,
-                              isCallback: eN
-                            } = NN;
-                            return (0, BN.jsxs)("div", {
+                              method: ws,
+                              isCallback: Gs
+                            } = ss;
+                            return (0, qs.jsxs)("div", {
                               className: "DocsSignature",
-                              children: [(0, BN.jsxs)("span", {
+                              children: [(0, qs.jsxs)("span", {
                                 className: "DocsSignatureCode",
-                                children: [eN ? (0, BN.jsxs)(BN.Fragment, {
-                                  children: [(0, BN.jsx)("span", {
+                                children: [Gs ? (0, qs.jsxs)(qs.Fragment, {
+                                  children: [(0, qs.jsx)("span", {
                                     className: "DocsSignatureName",
-                                    children: nN.name
-                                  }), (0, BN.jsx)("span", {
+                                    children: ws.name
+                                  }), (0, qs.jsx)("span", {
                                     className: "DocsTypePunctuation",
                                     children: " = ("
                                   })]
-                                }) : (0, BN.jsxs)(BN.Fragment, {
-                                  children: [(0, BN.jsx)("span", {
+                                }) : (0, qs.jsxs)(qs.Fragment, {
+                                  children: [(0, qs.jsx)("span", {
                                     className: "DocsSignatureObject",
                                     children: "api."
-                                  }), (0, BN.jsx)("span", {
+                                  }), (0, qs.jsx)("span", {
                                     className: "DocsSignatureName",
-                                    children: nN.name
-                                  }), (0, BN.jsx)("span", {
+                                    children: ws.name
+                                  }), (0, qs.jsx)("span", {
                                     className: "DocsTypePunctuation",
                                     children: "("
                                   })]
-                                }), nN.params.map(((NN, eN) => (0, BN.jsxs)(tN.Fragment, {
-                                  children: [eN > 0 && (0, BN.jsx)("span", {
+                                }), ws.params.map(((ss, Gs) => (0, qs.jsxs)(us.Fragment, {
+                                  children: [Gs > 0 && (0, qs.jsx)("span", {
                                     className: "DocsTypePunctuation",
                                     children: ", "
-                                  }), (0, BN.jsx)("a", {
+                                  }), (0, qs.jsx)("a", {
                                     className: "DocsSignatureParam",
-                                    href: `#${nN.name}-${LV(NN)}`,
-                                    children: NN.name
+                                    href: `#${ws.name}-${xc(ss)}`,
+                                    children: ss.name
                                   })]
-                                }, NN.name))), (0, BN.jsx)("span", {
+                                }, ss.name))), (0, qs.jsx)("span", {
                                   className: "DocsTypePunctuation",
-                                  children: eN ? ") => " : ")"
-                                }), eN && !nN.returns && (0, BN.jsx)("span", {
+                                  children: Gs ? ") => " : ")"
+                                }), Gs && !ws.returns && (0, qs.jsx)("span", {
                                   className: "DocsTypeKeyword",
                                   children: "void"
                                 })]
-                              }), nN.returns && nN.returns.type && (0, BN.jsxs)("span", {
+                              }), ws.returns && ws.returns.type && (0, qs.jsxs)("span", {
                                 className: "DocsSignatureReturns",
-                                children: [!eN && (0, BN.jsx)("span", {
+                                children: [!Gs && (0, qs.jsx)("span", {
                                   className: "DocsSignatureArrow",
                                   children: "\u2192"
-                                }), (0, BN.jsx)(Gn, {
-                                  type: nN.returns.type
+                                }), (0, qs.jsx)(Ow, {
+                                  type: ws.returns.type
                                 })]
                               })]
                             })
                           }
 
-                          function TV(NN) {
+                          function Qc(ss) {
                             let {
-                              title: nN,
-                              references: eN
-                            } = NN;
-                            const ON = (0, tN.useContext)(Bn);
-                            return (0, BN.jsxs)("div", {
+                              title: ws,
+                              references: Gs
+                            } = ss;
+                            const ns = (0, us.useContext)(kw);
+                            return (0, qs.jsxs)("div", {
                               className: "DocsCardReferences",
-                              children: [(0, BN.jsx)("span", {
+                              children: [(0, qs.jsx)("span", {
                                 className: "DocsCardReferencesTitle",
-                                children: nN
-                              }), eN.map((NN => (0, BN.jsx)(uN.c, {
-                                to: xN(ON, IN(NN.pageId), NN.anchor),
-                                children: NN.label
-                              }, `${NN.pageId}#${NN.anchor}`)))]
+                                children: ws
+                              }), Gs.map((ss => (0, qs.jsx)(Es.e, {
+                                to: as(ns, Ws(ss.pageId), ss.anchor),
+                                children: ss.label
+                              }, `${ss.pageId}#${ss.anchor}`)))]
                             })
                           }
 
-                          function hV(NN) {
-                            var nN, eN;
+                          function Mc(ss) {
+                            var ws, Gs;
                             let {
-                              pageId: tN,
-                              anchor: ON
-                            } = NN;
-                            const VN = VV({
-                                pageId: tN,
-                                anchor: ON
+                              pageId: us,
+                              anchor: ns
+                            } = ss;
+                            const cs = Jc({
+                                pageId: us,
+                                anchor: ns
                               }),
-                              uN = null !== (nN = function() {
-                                if (!HV) {
-                                  HV = new Map;
-                                  const tN = new Set(pN.filter((NN => "callbacks" === NN.layout)).flatMap((NN => kN(NN).sections.map((NN => NN.heading.text)))));
-                                  for (const ON of pN)
-                                    if ("article" === ON.layout || "snippets" === ON.layout)
-                                      for (const VN of (0, wN.s)(kN(ON)))
+                              Es = null !== (ws = function() {
+                                if (!bc) {
+                                  bc = new Map;
+                                  const us = new Set(ts.filter((ss => "callbacks" === ss.layout)).flatMap((ss => Ls(ss).sections.map((ss => ss.heading.text)))));
+                                  for (const ns of ts)
+                                    if ("article" === ns.layout || "snippets" === ns.layout)
+                                      for (const cs of (0, ys.w)(Ls(ns)))
                                         for (const {
-                                            code: uN
+                                            code: Es
                                           }
-                                          of(0, wN.k)(VN.blocks))
-                                          for (const KN of fV(uN, tN)) {
-                                            const tN = rn().get(KN);
-                                            if (tN) {
-                                              var NN, nN, eN;
-                                              const uN = {
-                                                pageId: ON.id,
-                                                anchor: null !== (NN = null === (nN = VN.heading) || void 0 === nN ? void 0 : nN.anchor) && void 0 !== NN ? NN : "",
-                                                label: null !== (eN = ON.navTitle) && void 0 !== eN ? eN : ON.title
+                                          of(0, ys.l)(cs.blocks))
+                                          for (const Ks of Zc(Es, us)) {
+                                            const us = Pw().get(Ks);
+                                            if (us) {
+                                              var ss, ws, Gs;
+                                              const Es = {
+                                                pageId: ns.id,
+                                                anchor: null !== (ss = null === (ws = cs.heading) || void 0 === ws ? void 0 : ws.anchor) && void 0 !== ss ? ss : "",
+                                                label: null !== (Gs = ns.navTitle) && void 0 !== Gs ? Gs : ns.title
                                               };
-                                              rV(HV, VV(tN), uN, !1)
+                                              Uc(bc, Jc(us), Es, !1)
                                             }
                                           }
                                 }
-                                return HV
-                              }().get(VN)) && void 0 !== nN ? nN : [],
-                              KN = null !== (eN = function() {
-                                if (!KV) {
-                                  KV = new Map;
-                                  const NN = IN("changelog");
-                                  for (const nN of kN(NN).sections) {
-                                    const eN = new Set(nN.blocks.flatMap((NN => [...FV(NN)])));
-                                    for (const tN of eN) {
-                                      const eN = {
-                                        pageId: NN.id,
-                                        anchor: nN.heading.anchor,
-                                        label: nN.heading.text
+                                return bc
+                              }().get(cs)) && void 0 !== ws ? ws : [],
+                              Ks = null !== (Gs = function() {
+                                if (!jc) {
+                                  jc = new Map;
+                                  const ss = Ws("changelog");
+                                  for (const ws of Ls(ss).sections) {
+                                    const Gs = new Set(ws.blocks.flatMap((ss => [...oc(ss)])));
+                                    for (const us of Gs) {
+                                      const Gs = {
+                                        pageId: ss.id,
+                                        anchor: ws.heading.anchor,
+                                        label: ws.heading.text
                                       };
-                                      rV(KV, tN, eN, !0)
+                                      Uc(jc, us, Gs, !0)
                                     }
                                   }
                                 }
-                                return KV
-                              }().get(VN)) && void 0 !== eN ? eN : [];
-                            return 0 === uN.length && 0 === KN.length ? null : (0, BN.jsxs)("footer", {
+                                return jc
+                              }().get(cs)) && void 0 !== Gs ? Gs : [];
+                            return 0 === Es.length && 0 === Ks.length ? null : (0, qs.jsxs)("footer", {
                               className: "DocsCardFooter",
-                              children: [uN.length > 0 && (0, BN.jsx)(TV, {
+                              children: [Es.length > 0 && (0, qs.jsx)(Qc, {
                                 title: "Used in",
-                                references: uN
-                              }), KN.length > 0 && (0, BN.jsx)(TV, {
+                                references: Es
+                              }), Ks.length > 0 && (0, qs.jsx)(Qc, {
                                 title: "Changelog",
-                                references: KN
+                                references: Ks
                               })]
                             })
                           }
 
-                          function RV(NN) {
+                          function lc(ss) {
                             let {
-                              method: nN,
-                              pageId: eN,
-                              anchor: tN,
-                              isCallback: ON
-                            } = NN;
-                            const VN = ON ? void 0 : Kn().get(nN.name),
-                              uN = nN.description.length > 0 || null === VN || void 0 === VN || !VN.description ? nN.description : (0, wN.y)(VN.description);
-                            return (0, BN.jsxs)("article", {
+                              method: ws,
+                              pageId: Gs,
+                              anchor: us,
+                              isCallback: ns
+                            } = ss;
+                            const cs = ns ? void 0 : bw().get(ws.name),
+                              Es = ws.description.length > 0 || null === cs || void 0 === cs || !cs.description ? ws.description : (0, ys.y)(cs.description);
+                            return (0, qs.jsxs)("article", {
                               className: "DocsCard DocsMethodCard",
-                              children: [(0, BN.jsxs)("header", {
+                              children: [(0, qs.jsxs)("header", {
                                 className: "DocsCardHeader",
-                                children: [(0, BN.jsx)(de, {
+                                children: [(0, qs.jsx)(ZG, {
                                   level: 2,
-                                  text: nN.name,
-                                  anchor: tN,
+                                  text: ws.name,
+                                  anchor: us,
                                   className: "DocsCardTitle"
-                                }), (0, BN.jsx)(XN, {
-                                  text: BV(nN, ON),
-                                  label: ON ? "Copy handler" : "Copy call",
+                                }), (0, qs.jsx)(Cs, {
+                                  text: qc(ws, ns),
+                                  label: ns ? "Copy handler" : "Copy call",
                                   className: "DocsCardCopy"
                                 })]
-                              }), (0, BN.jsx)(jV, {
-                                method: nN,
-                                isCallback: ON
-                              }), VN && null !== VN.deprecation && (0, BN.jsxs)("aside", {
+                              }), (0, qs.jsx)(kc, {
+                                method: ws,
+                                isCallback: ns
+                              }), cs && null !== cs.deprecation && (0, qs.jsxs)("aside", {
                                 className: "DocsCallout warning DocsDeprecation",
-                                children: [(0, BN.jsx)("strong", {
+                                children: [(0, qs.jsx)("strong", {
                                   children: "Deprecated"
-                                }), VN.deprecation && (0, BN.jsxs)(BN.Fragment, {
-                                  children: [": ", (0, BN.jsx)(wn, {
-                                    text: (KN = VN.deprecation, (0, nV.x)(KN, /[a-z][\w$]*[A-Z][\w$]*\b/g, (0, nV.i)("`\\w"), (NN => {
-                                      let [nN] = NN;
-                                      return rn().has(nN) ? `\`${nN}\`` : nN
+                                }), cs.deprecation && (0, qs.jsxs)(qs.Fragment, {
+                                  children: [": ", (0, qs.jsx)(yw, {
+                                    text: (Ks = cs.deprecation, (0, uc.x)(Ks, /[a-z][\w$]*[A-Z][\w$]*\b/g, (0, uc.j)("`\\w"), (ss => {
+                                      let [ws] = ss;
+                                      return Pw().has(ws) ? `\`${ws}\`` : ws
                                     })))
                                   })]
                                 })]
-                              }), uN.length > 0 && (0, BN.jsx)("div", {
+                              }), Es.length > 0 && (0, qs.jsx)("div", {
                                 className: "DocsProse DocsCardBody",
-                                children: (0, BN.jsx)(Te, {
-                                  blocks: uN
+                                children: (0, qs.jsx)(qG, {
+                                  blocks: Es
                                 })
-                              }), nN.params.length > 0 && (0, BN.jsxs)("section", {
+                              }), ws.params.length > 0 && (0, qs.jsxs)("section", {
                                 className: "DocsCardPart",
-                                children: [(0, BN.jsx)("h3", {
+                                children: [(0, qs.jsx)("h3", {
                                   className: "DocsCardPartTitle",
                                   children: "Parameters"
-                                }), (0, BN.jsx)("dl", {
+                                }), (0, qs.jsx)("dl", {
                                   className: "DocsParamList",
-                                  children: nN.params.map((NN => (0, BN.jsxs)("div", {
-                                    id: `${nN.name}-${LV(NN)}`,
+                                  children: ws.params.map((ss => (0, qs.jsxs)("div", {
+                                    id: `${ws.name}-${xc(ss)}`,
                                     className: "DocsParam",
-                                    children: [(0, BN.jsxs)("dt", {
-                                      children: [(0, BN.jsx)("code", {
+                                    children: [(0, qs.jsxs)("dt", {
+                                      children: [(0, qs.jsx)("code", {
                                         className: "DocsParamName",
-                                        children: NN.name
-                                      }), (0, BN.jsx)(Gn, {
-                                        type: NN.type
+                                        children: ss.name
+                                      }), (0, qs.jsx)(Ow, {
+                                        type: ss.type
                                       })]
-                                    }), NN.description && (0, BN.jsx)("dd", {
-                                      children: (0, BN.jsx)(wn, {
-                                        text: NN.description
+                                    }), ss.description && (0, qs.jsx)("dd", {
+                                      children: (0, qs.jsx)(yw, {
+                                        text: ss.description
                                       })
                                     })]
-                                  }, NN.name)))
+                                  }, ss.name)))
                                 })]
-                              }), nN.returns && (nN.returns.type || nN.returns.description.length > 0) && (0, BN.jsxs)("section", {
+                              }), ws.returns && (ws.returns.type || ws.returns.description.length > 0) && (0, qs.jsxs)("section", {
                                 className: "DocsCardPart",
-                                children: [(0, BN.jsx)("h3", {
+                                children: [(0, qs.jsx)("h3", {
                                   className: "DocsCardPartTitle",
                                   children: "Returns"
-                                }), (0, BN.jsxs)("div", {
+                                }), (0, qs.jsxs)("div", {
                                   className: "DocsReturns",
-                                  children: [nN.returns.type && (0, BN.jsx)(Gn, {
-                                    type: nN.returns.type
-                                  }), nN.returns.description.length > 0 && (0, BN.jsx)("div", {
+                                  children: [ws.returns.type && (0, qs.jsx)(Ow, {
+                                    type: ws.returns.type
+                                  }), ws.returns.description.length > 0 && (0, qs.jsx)("div", {
                                     className: "DocsProse",
-                                    children: (0, BN.jsx)(Te, {
-                                      blocks: nN.returns.description
+                                    children: (0, qs.jsx)(qG, {
+                                      blocks: ws.returns.description
                                     })
                                   })]
                                 })]
-                              }), (0, BN.jsx)(hV, {
-                                pageId: eN,
-                                anchor: tN
+                              }), (0, qs.jsx)(Mc, {
+                                pageId: Gs,
+                                anchor: us
                               })]
                             });
-                            var KN
+                            var Ks
                           }
 
-                          function XV(NN) {
-                            var nN;
-                            return null !== NN.defaultValue && "undefined" !== NN.defaultValue ? NN.defaultValue : null !== (nN = NN.example) && void 0 !== nN ? nN : "value"
+                          function Cc(ss) {
+                            var ws;
+                            return null !== ss.defaultValue && "undefined" !== ss.defaultValue ? ss.defaultValue : null !== (ws = ss.example) && void 0 !== ws ? ws : "value"
                           }
 
-                          function YV(NN) {
+                          function mc(ss) {
                             let {
-                              setting: nN,
-                              pageId: eN,
-                              anchor: tN,
-                              setterSnippet: ON
-                            } = NN;
-                            const VN = null === nN.defaultValue ? null : Rn(nN.defaultValue);
-                            return (0, BN.jsxs)("article", {
+                              setting: ws,
+                              pageId: Gs,
+                              anchor: us,
+                              setterSnippet: ns
+                            } = ss;
+                            const cs = null === ws.defaultValue ? null : Cw(ws.defaultValue);
+                            return (0, qs.jsxs)("article", {
                               className: "DocsCard DocsSettingCard",
-                              children: [(0, BN.jsxs)("header", {
+                              children: [(0, qs.jsxs)("header", {
                                 className: "DocsCardHeader",
-                                children: [(0, BN.jsx)(de, {
+                                children: [(0, qs.jsx)(ZG, {
                                   level: 2,
-                                  text: nN.name,
-                                  anchor: tN,
+                                  text: ws.name,
+                                  anchor: us,
                                   className: "DocsCardTitle"
-                                }), (0, BN.jsx)(XN, {
-                                  text: ON(nN.name, XV(nN)),
+                                }), (0, qs.jsx)(Cs, {
+                                  text: ns(ws.name, Cc(ws)),
                                   label: "Copy setter",
                                   className: "DocsCardCopy"
                                 })]
-                              }), (0, BN.jsxs)("dl", {
+                              }), (0, qs.jsxs)("dl", {
                                 className: "DocsSettingFacts",
-                                children: [(0, BN.jsxs)("div", {
-                                  children: [(0, BN.jsx)("dt", {
+                                children: [(0, qs.jsxs)("div", {
+                                  children: [(0, qs.jsx)("dt", {
                                     children: "Type"
-                                  }), (0, BN.jsx)("dd", {
-                                    children: (0, BN.jsx)(Gn, {
-                                      type: nN.type
+                                  }), (0, qs.jsx)("dd", {
+                                    children: (0, qs.jsx)(Ow, {
+                                      type: ws.type
                                     })
                                   })]
-                                }), null !== nN.defaultValue && (0, BN.jsxs)("div", {
-                                  children: [(0, BN.jsx)("dt", {
+                                }), null !== ws.defaultValue && (0, qs.jsxs)("div", {
+                                  children: [(0, qs.jsx)("dt", {
                                     children: "Default"
-                                  }), (0, BN.jsx)("dd", {
-                                    children: (0, BN.jsxs)("code", {
+                                  }), (0, qs.jsx)("dd", {
+                                    children: (0, qs.jsxs)("code", {
                                       className: "DocsInlineCode DocsDefaultValue",
-                                      children: [VN && (0, BN.jsx)(Xn, {
-                                        colour: VN
-                                      }), nN.defaultValue]
+                                      children: [cs && (0, qs.jsx)(mw, {
+                                        colour: cs
+                                      }), ws.defaultValue]
                                     })
                                   })]
-                                }), null !== nN.example && (0, BN.jsxs)("div", {
-                                  children: [(0, BN.jsx)("dt", {
+                                }), null !== ws.example && (0, qs.jsxs)("div", {
+                                  children: [(0, qs.jsx)("dt", {
                                     children: "Example"
-                                  }), (0, BN.jsx)("dd", {
-                                    children: (0, BN.jsx)("code", {
+                                  }), (0, qs.jsx)("dd", {
+                                    children: (0, qs.jsx)("code", {
                                       className: "DocsInlineCode",
-                                      children: nN.example
+                                      children: ws.example
                                     })
                                   })]
                                 })]
-                              }), nN.description.length > 0 && (0, BN.jsx)("div", {
+                              }), ws.description.length > 0 && (0, qs.jsx)("div", {
                                 className: "DocsProse DocsCardBody",
-                                children: (0, BN.jsx)(Te, {
-                                  blocks: nN.description
+                                children: (0, qs.jsx)(qG, {
+                                  blocks: ws.description
                                 })
-                              }), (0, BN.jsx)(hV, {
-                                pageId: eN,
-                                anchor: tN
+                              }), (0, qs.jsx)(Mc, {
+                                pageId: Gs,
+                                anchor: us
                               })]
                             })
                           }
 
-                          function gV(NN) {
+                          function gc(ss) {
                             let {
-                              section: nN
-                            } = NN;
-                            return (0, BN.jsxs)("article", {
+                              section: ws
+                            } = ss;
+                            return (0, qs.jsxs)("article", {
                               className: "DocsCard DocsSnippetCard",
-                              children: [(0, BN.jsx)(de, {
+                              children: [(0, qs.jsx)(ZG, {
                                 level: 2,
-                                text: nN.heading.text,
-                                anchor: nN.heading.anchor,
+                                text: ws.heading.text,
+                                anchor: ws.heading.anchor,
                                 className: "DocsCardTitle"
-                              }), (0, BN.jsx)("div", {
+                              }), (0, qs.jsx)("div", {
                                 className: "DocsProse",
-                                children: (0, BN.jsx)(Te, {
-                                  blocks: nN.blocks
+                                children: (0, qs.jsx)(qG, {
+                                  blocks: ws.blocks
                                 })
                               })]
                             })
                           }
 
-                          function JV(NN) {
+                          function rc(ss) {
                             let {
-                              section: nN
-                            } = NN;
-                            return (0, BN.jsxs)("section", {
+                              section: ws
+                            } = ss;
+                            return (0, qs.jsxs)("section", {
                               className: "DocsProse DocsArticleSection",
-                              children: [(0, BN.jsx)(de, {
-                                level: nN.heading.level,
-                                text: nN.heading.text,
-                                anchor: nN.heading.anchor
-                              }), (0, BN.jsx)(Te, {
-                                blocks: nN.blocks
+                              children: [(0, qs.jsx)(ZG, {
+                                level: ws.heading.level,
+                                text: ws.heading.text,
+                                anchor: ws.heading.anchor
+                              }), (0, qs.jsx)(qG, {
+                                blocks: ws.blocks
                               })]
                             })
                           }
-                          const iV = {
+                          const Dc = {
                             methods: "methods",
                             callbacks: "callbacks",
                             settings: "settings",
@@ -4850,337 +4850,337 @@ export const modules = {
                             article: "sections"
                           };
 
-                          function wV(NN) {
+                          function yc(ss) {
                             let {
-                              page: nN,
-                              section: eN
-                            } = NN;
-                            if ("methods" === nN.layout || "callbacks" === nN.layout) return (0, BN.jsx)(RV, {
-                              method: be(eN),
-                              pageId: nN.id,
-                              anchor: eN.heading.anchor,
-                              isCallback: "callbacks" === nN.layout
+                              page: ws,
+                              section: Gs
+                            } = ss;
+                            if ("methods" === ws.layout || "callbacks" === ws.layout) return (0, qs.jsx)(lc, {
+                              method: yG(Gs),
+                              pageId: ws.id,
+                              anchor: Gs.heading.anchor,
+                              isCallback: "callbacks" === ws.layout
                             });
-                            if ("settings" === nN.layout) {
-                              const NN = function(NN) {
-                                const nN = {
-                                  name: NN.heading.text,
+                            if ("settings" === ws.layout) {
+                              const ss = function(ss) {
+                                const ws = {
+                                  name: ss.heading.text,
                                   type: "",
                                   defaultValue: null,
                                   example: null,
                                   description: []
                                 };
-                                for (const tN of NN.blocks) {
-                                  var eN;
-                                  if (Ze(tN)) continue;
-                                  const NN = "paragraph" === tN.kind ? tN.text.match(Ge) : null;
-                                  if (!NN) {
-                                    nN.description.push(tN);
+                                for (const us of ss.blocks) {
+                                  var Gs;
+                                  if (DG(us)) continue;
+                                  const ss = "paragraph" === us.kind ? us.text.match(FG) : null;
+                                  if (!ss) {
+                                    ws.description.push(us);
                                     continue
                                   }
-                                  const ON = null !== (eN = we(NN[2])) && void 0 !== eN ? eN : NN[2];
-                                  "Type" === NN[1] ? nN.type = ON : "Default" === NN[1] ? nN.defaultValue = ON : "" !== ON && (nN.example = ON)
+                                  const ns = null !== (Gs = rG(ss[2])) && void 0 !== Gs ? Gs : ss[2];
+                                  "Type" === ss[1] ? ws.type = ns : "Default" === ss[1] ? ws.defaultValue = ns : "" !== ns && (ws.example = ns)
                                 }
-                                return nN.type ? nN : null
-                              }(eN);
-                              if (NN) return (0, BN.jsx)(YV, {
-                                setting: NN,
-                                pageId: nN.id,
-                                anchor: eN.heading.anchor,
-                                setterSnippet: nN.setterSnippet
+                                return ws.type ? ws : null
+                              }(Gs);
+                              if (ss) return (0, qs.jsx)(mc, {
+                                setting: ss,
+                                pageId: ws.id,
+                                anchor: Gs.heading.anchor,
+                                setterSnippet: ws.setterSnippet
                               })
                             }
-                            return "snippets" === nN.layout ? (0, BN.jsx)(gV, {
-                              section: eN
-                            }) : "changelog" === nN.layout ? (0, BN.jsxs)("section", {
+                            return "snippets" === ws.layout ? (0, qs.jsx)(gc, {
+                              section: Gs
+                            }) : "changelog" === ws.layout ? (0, qs.jsxs)("section", {
                               className: "DocsChangelogEntry",
-                              children: [(0, BN.jsx)("div", {
+                              children: [(0, qs.jsx)("div", {
                                 className: "DocsChangelogDate",
-                                children: (0, BN.jsx)(de, {
+                                children: (0, qs.jsx)(ZG, {
                                   level: 2,
-                                  text: eN.heading.text,
-                                  anchor: eN.heading.anchor
+                                  text: Gs.heading.text,
+                                  anchor: Gs.heading.anchor
                                 })
-                              }), (0, BN.jsx)("div", {
+                              }), (0, qs.jsx)("div", {
                                 className: "DocsProse DocsChangelogBody",
-                                children: (0, BN.jsx)(Te, {
-                                  blocks: se(eN.blocks)
+                                children: (0, qs.jsx)(qG, {
+                                  blocks: zG(Gs.blocks)
                                 })
                               })]
-                            }) : nN.gallery ? (0, BN.jsxs)("section", {
+                            }) : ws.gallery ? (0, qs.jsxs)("section", {
                               className: "DocsProse DocsArticleSection",
-                              children: [(0, BN.jsx)(de, {
-                                level: eN.heading.level,
-                                text: eN.heading.text,
-                                anchor: eN.heading.anchor
-                              }), (0, BN.jsx)(ct, {
-                                kind: nN.gallery,
-                                content: kN(nN),
-                                blocks: eN.blocks
+                              children: [(0, qs.jsx)(ZG, {
+                                level: Gs.heading.level,
+                                text: Gs.heading.text,
+                                anchor: Gs.heading.anchor
+                              }), (0, qs.jsx)(Ou, {
+                                kind: ws.gallery,
+                                content: Ls(ws),
+                                blocks: Gs.blocks
                               })]
-                            }) : (0, BN.jsx)(JV, {
-                              section: eN
+                            }) : (0, qs.jsx)(rc, {
+                              section: Gs
                             })
                           }
 
-                          function ZV(NN) {
+                          function Fc(ss) {
                             let {
-                              page: nN,
-                              onTocChange: eN
-                            } = NN;
-                            const ON = kN(nN),
-                              [VN, uN] = (0, tN.useState)(""),
-                              KN = "article" !== nN.layout,
-                              HN = Xe(nN.gallery) ? nN.gallery : null,
-                              FN = null !== HN,
-                              fN = VN.trim().toLowerCase(),
-                              rN = (0, tN.useRef)(null),
-                              dN = (0, tN.useCallback)((NN => {
-                                var nN;
-                                null === (nN = rN.current) || void 0 === nN || nN.preview(NN)
+                              page: ws,
+                              onTocChange: Gs
+                            } = ss;
+                            const ns = Ls(ws),
+                              [cs, Es] = (0, us.useState)(""),
+                              Ks = "article" !== ws.layout,
+                              bs = MG(ws.gallery) ? ws.gallery : null,
+                              os = null !== bs,
+                              Zs = cs.trim().toLowerCase(),
+                              Us = (0, us.useRef)(null),
+                              Ps = (0, us.useCallback)((ss => {
+                                var ws;
+                                null === (ws = Us.current) || void 0 === ws || ws.preview(ss)
                               }), []),
-                              LN = (0, tN.useMemo)((() => {
-                                if (!nN.hasParticlePlayground) return [];
-                                const NN = Ce(ON.intro).find((NN => "names" === NN.kind && !NN.names.some((NN => null !== Qe(NN.name)))));
-                                return "names" === (null === NN || void 0 === NN ? void 0 : NN.kind) ? NN.names.map((NN => NN.name)) : []
-                              }), [nN, ON]),
-                              jN = (0, tN.useMemo)((() => {
-                                if (!nN.hasTextPlayground) return [];
-                                const NN = ON.sections.flatMap((NN => NN.blocks.flatMap((NN => {
-                                  var nN;
-                                  return (null !== (nN = ye(NN)) && void 0 !== nN ? nN : []).flatMap((NN => Un(NN.name) ? [NN.name] : []))
+                              xs = (0, us.useMemo)((() => {
+                                if (!ws.hasParticlePlayground) return [];
+                                const ss = BG(ns.intro).find((ss => "names" === ss.kind && !ss.names.some((ss => null !== LG(ss.name)))));
+                                return "names" === (null === ss || void 0 === ss ? void 0 : ss.kind) ? ss.names.map((ss => ss.name)) : []
+                              }), [ws, ns]),
+                              ks = (0, us.useMemo)((() => {
+                                if (!ws.hasTextPlayground) return [];
+                                const ss = ns.sections.flatMap((ss => ss.blocks.flatMap((ss => {
+                                  var ws;
+                                  return (null !== (ws = eG(ss)) && void 0 !== ws ? ws : []).flatMap((ss => Lw(ss.name) ? [ss.name] : []))
                                 }))));
-                                return [...new Set(NN)]
-                              }), [nN, ON]),
-                              TN = (0, tN.useMemo)((() => fN ? ON.sections.filter((NN => function(NN, nN) {
-                                return !!NN.heading.text.toLowerCase().includes(nN) || NN.blocks.some((NN => (0, wN.g)(NN).toLowerCase().includes(nN)))
-                              }(NN, fN))) : ON.sections), [ON, fN]),
-                              hN = (0, tN.useMemo)((() => function(NN, nN) {
-                                return "article" !== NN.layout ? nN.map((NN => ({
-                                  anchor: NN.heading.anchor,
-                                  text: NN.heading.text,
+                                return [...new Set(ss)]
+                              }), [ws, ns]),
+                              Qs = (0, us.useMemo)((() => Zs ? ns.sections.filter((ss => function(ss, ws) {
+                                return !!ss.heading.text.toLowerCase().includes(ws) || ss.blocks.some((ss => (0, ys.h)(ss).toLowerCase().includes(ws)))
+                              }(ss, Zs))) : ns.sections), [ns, Zs]),
+                              Ms = (0, us.useMemo)((() => function(ss, ws) {
+                                return "article" !== ss.layout ? ws.map((ss => ({
+                                  anchor: ss.heading.anchor,
+                                  text: ss.heading.text,
                                   level: 2
-                                }))) : nN.flatMap((NN => {
-                                  const nN = NN.blocks.flatMap((NN => "heading" === NN.kind && 3 === NN.level ? [{
-                                    anchor: NN.anchor,
-                                    text: NN.text,
+                                }))) : ws.flatMap((ss => {
+                                  const ws = ss.blocks.flatMap((ss => "heading" === ss.kind && 3 === ss.level ? [{
+                                    anchor: ss.anchor,
+                                    text: ss.text,
                                     level: 3
                                   }] : []));
                                   return [{
-                                    anchor: NN.heading.anchor,
-                                    text: NN.heading.text,
+                                    anchor: ss.heading.anchor,
+                                    text: ss.heading.text,
                                     level: 2
-                                  }, ...nN]
+                                  }, ...ws]
                                 }))
-                              }(nN, TN)), [nN, TN]);
-                            return (0, tN.useEffect)((() => {
-                              eN(hN)
-                            }), [hN, eN]), (0, BN.jsxs)("article", {
+                              }(ws, Qs)), [ws, Qs]);
+                            return (0, us.useEffect)((() => {
+                              Gs(Ms)
+                            }), [Ms, Gs]), (0, qs.jsxs)("article", {
                               className: "DocsPage",
-                              children: [(0, BN.jsxs)("header", {
+                              children: [(0, qs.jsxs)("header", {
                                 className: "DocsPageHeader",
-                                children: [(0, BN.jsx)("h1", {
+                                children: [(0, qs.jsx)("h1", {
                                   className: "DocsPageTitle",
-                                  children: ON.title || nN.title
-                                }), (0, BN.jsx)("p", {
+                                  children: ns.title || ws.title
+                                }), (0, qs.jsx)("p", {
                                   className: "DocsPageSummary",
-                                  children: nN.summary
-                                }), (0, BN.jsx)(At, {
-                                  page: nN
-                                }), KN && (0, BN.jsx)("div", {
+                                  children: ws.summary
+                                }), (0, qs.jsx)(du, {
+                                  page: ws
+                                }), Ks && (0, qs.jsx)("div", {
                                   className: "DocsPageStats",
-                                  children: (0, BN.jsxs)("span", {
-                                    children: [(0, BN.jsx)("strong", {
-                                      children: ON.sections.length
-                                    }), " ", iV[nN.layout]]
+                                  children: (0, qs.jsxs)("span", {
+                                    children: [(0, qs.jsx)("strong", {
+                                      children: ns.sections.length
+                                    }), " ", Dc[ws.layout]]
                                   })
                                 })]
-                              }), "" === nN.slug && (0, BN.jsx)(yt, {}), HN && (0, BN.jsx)(pt, {
-                                kind: HN
-                              }, HN), nN.hasParticlePlayground && (0, BN.jsx)(rO, {
-                                ref: rN,
-                                textures: LN
-                              }), !FN && ON.intro.length > 0 && (0, BN.jsx)("div", {
+                              }), "" === ws.slug && (0, qs.jsx)(eu, {}), bs && (0, qs.jsx)(hu, {
+                                kind: bs
+                              }, bs), ws.hasParticlePlayground && (0, qs.jsx)(bn, {
+                                ref: Us,
+                                textures: xs
+                              }), !os && ns.intro.length > 0 && (0, qs.jsx)("div", {
                                 className: "DocsProse DocsPageIntro",
-                                children: nN.gallery ? (0, BN.jsx)(Yt.Provider, {
-                                  value: nN.hasParticlePlayground ? dN : null,
-                                  children: (0, BN.jsx)(ct, {
-                                    kind: nN.gallery,
-                                    content: ON,
-                                    blocks: ON.intro
+                                children: ws.gallery ? (0, qs.jsx)(lu.Provider, {
+                                  value: ws.hasParticlePlayground ? Ps : null,
+                                  children: (0, qs.jsx)(Ou, {
+                                    kind: ws.gallery,
+                                    content: ns,
+                                    blocks: ns.intro
                                   })
-                                }) : (0, BN.jsx)(Te, {
-                                  blocks: se(ON.intro)
+                                }) : (0, qs.jsx)(qG, {
+                                  blocks: zG(ns.intro)
                                 })
-                              }), nN.hasTextPlayground && (0, BN.jsx)(GO, {
-                                fontAwesomeIcons: jN
-                              }), nN.hasVoicePlayground && (0, BN.jsx)(NV, {}), nN.childPageIds && (0, BN.jsx)(yt, {
-                                cards: nN.childPageIds.map((NN => ({
-                                  pageId: NN
+                              }), ws.hasTextPlayground && (0, qs.jsx)(zn, {
+                                fontAwesomeIcons: ks
+                              }), ws.hasVoicePlayground && (0, qs.jsx)(Gc, {}), ws.childPageIds && (0, qs.jsx)(eu, {
+                                cards: ws.childPageIds.map((ss => ({
+                                  pageId: ss
                                 }))),
-                                label: nN.title
-                              }), KN && (0, BN.jsx)(Je, {
+                                label: ws.title
+                              }), Ks && (0, qs.jsx)(mG, {
                                 className: "DocsFilterBar",
-                                value: VN,
-                                placeholder: `Filter ${ON.sections.length} ${iV[nN.layout]}\u2026`,
-                                label: `Filter ${iV[nN.layout]}`,
-                                onChange: uN,
-                                count: fN ? {
-                                  visible: TN.length,
-                                  total: ON.sections.length
+                                value: cs,
+                                placeholder: `Filter ${ns.sections.length} ${Dc[ws.layout]}\u2026`,
+                                label: `Filter ${Dc[ws.layout]}`,
+                                onChange: Es,
+                                count: Zs ? {
+                                  visible: Qs.length,
+                                  total: ns.sections.length
                                 } : null
-                              }), !FN && (0, BN.jsxs)("div", {
-                                className: `DocsSections Layout-${nN.layout}`,
-                                children: [TN.map((NN => (0, BN.jsx)(wV, {
-                                  page: nN,
-                                  section: NN
-                                }, NN.heading.anchor))), 0 === TN.length && (0, BN.jsxs)("p", {
+                              }), !os && (0, qs.jsxs)("div", {
+                                className: `DocsSections Layout-${ws.layout}`,
+                                children: [Qs.map((ss => (0, qs.jsx)(yc, {
+                                  page: ws,
+                                  section: ss
+                                }, ss.heading.anchor))), 0 === Qs.length && (0, qs.jsxs)("p", {
                                   className: "DocsEmpty",
-                                  children: ["No ", iV[nN.layout], " match \u201c", VN, "\u201d."]
+                                  children: ["No ", Dc[ws.layout], " match \u201c", cs, "\u201d."]
                                 })]
                               })]
                             })
                           }
-                          const bV = /^(\d+)(?:st|nd|rd|th)?\s+([A-Za-z]+)\s+(\d{4})$/;
+                          const zc = /^(\d+)(?:st|nd|rd|th)?\s+([A-Za-z]+)\s+(\d{4})$/;
 
-                          function GV(NN) {
+                          function Oc(ss) {
                             let {
-                              entry: nN,
-                              isActive: eN,
-                              onNavigate: tN,
-                              label: ON,
-                              children: uN
-                            } = NN;
-                            return (0, BN.jsx)("a", {
-                              href: `#${nN.anchor}`,
-                              "aria-label": ON,
-                              className: VN()(`Level${nN.level}`, {
-                                Active: eN
+                              entry: ws,
+                              isActive: Gs,
+                              onNavigate: us,
+                              label: ns,
+                              children: Es
+                            } = ss;
+                            return (0, qs.jsx)("a", {
+                              href: `#${ws.anchor}`,
+                              "aria-label": ns,
+                              className: cs()(`Level${ws.level}`, {
+                                Active: Gs
                               }),
-                              "aria-current": eN ? "location" : void 0,
-                              onClick: NN => {
-                                NN.preventDefault(), tN(nN.anchor)
+                              "aria-current": Gs ? "location" : void 0,
+                              onClick: ss => {
+                                ss.preventDefault(), us(ws.anchor)
                               },
-                              children: uN
+                              children: Es
                             })
                           }
 
-                          function sV(NN) {
+                          function Ic(ss) {
                             let {
-                              toc: nN,
-                              activeAnchor: eN,
-                              onNavigate: ON
-                            } = NN;
-                            const uN = Math.max(0, nN.findIndex((NN => NN.anchor === eN))),
-                              KN = (0, tN.useRef)(null),
-                              HN = (0, tN.useRef)(!1);
-                            (0, tN.useEffect)((() => {
-                              var NN, eN;
-                              const tN = null === (NN = KN.current) || void 0 === NN ? void 0 : NN.closest(".DocsToc"),
-                                ON = null === (eN = KN.current) || void 0 === eN ? void 0 : eN.querySelector(".DocsTimelineNotch.Active");
-                              if (!tN || !ON) return;
-                              let VN = 0;
-                              if (uN === nN.length - 1) VN = tN.scrollHeight;
-                              else if (uN > 0) {
-                                const NN = tN.getBoundingClientRect(),
-                                  nN = ON.getBoundingClientRect();
-                                VN = tN.scrollTop + nN.top + nN.height / 2 - (NN.top + tN.clientHeight / 2)
+                              toc: ws,
+                              activeAnchor: Gs,
+                              onNavigate: ns
+                            } = ss;
+                            const Es = Math.max(0, ws.findIndex((ss => ss.anchor === Gs))),
+                              Ks = (0, us.useRef)(null),
+                              bs = (0, us.useRef)(!1);
+                            (0, us.useEffect)((() => {
+                              var ss, Gs;
+                              const us = null === (ss = Ks.current) || void 0 === ss ? void 0 : ss.closest(".DocsToc"),
+                                ns = null === (Gs = Ks.current) || void 0 === Gs ? void 0 : Gs.querySelector(".DocsTimelineNotch.Active");
+                              if (!us || !ns) return;
+                              let cs = 0;
+                              if (Es === ws.length - 1) cs = us.scrollHeight;
+                              else if (Es > 0) {
+                                const ss = us.getBoundingClientRect(),
+                                  ws = ns.getBoundingClientRect();
+                                cs = us.scrollTop + ws.top + ws.height / 2 - (ss.top + us.clientHeight / 2)
                               }
-                              tN.scrollTo({
-                                top: VN,
-                                behavior: HN.current ? "smooth" : "auto"
-                              }), HN.current = !0
-                            }), [uN, nN.length]);
-                            const FN = [];
-                            return nN.forEach(((NN, nN) => {
-                              var eN, tN, ON;
-                              const VN = function(NN) {
-                                  const nN = NN.trim().match(bV);
-                                  return nN ? {
-                                    day: nN[1],
-                                    month: `${nN[2]} ${nN[3]}`
+                              us.scrollTo({
+                                top: cs,
+                                behavior: bs.current ? "smooth" : "auto"
+                              }), bs.current = !0
+                            }), [Es, ws.length]);
+                            const os = [];
+                            return ws.forEach(((ss, ws) => {
+                              var Gs, us, ns;
+                              const cs = function(ss) {
+                                  const ws = ss.trim().match(zc);
+                                  return ws ? {
+                                    day: ws[1],
+                                    month: `${ws[2]} ${ws[3]}`
                                   } : null
-                                }(NN.text),
-                                uN = null !== (eN = null === VN || void 0 === VN ? void 0 : VN.month) && void 0 !== eN ? eN : null;
-                              null !== uN && (null === (tN = FN.at(-1)) || void 0 === tN ? void 0 : tN.month) === uN || FN.push({
-                                month: uN,
+                                }(ss.text),
+                                Es = null !== (Gs = null === cs || void 0 === cs ? void 0 : cs.month) && void 0 !== Gs ? Gs : null;
+                              null !== Es && (null === (us = os.at(-1)) || void 0 === us ? void 0 : us.month) === Es || os.push({
+                                month: Es,
                                 entries: []
-                              }), FN.at(-1).entries.push({
-                                entry: NN,
-                                day: null !== (ON = null === VN || void 0 === VN ? void 0 : VN.day) && void 0 !== ON ? ON : null,
-                                index: nN
+                              }), os.at(-1).entries.push({
+                                entry: ss,
+                                day: null !== (ns = null === cs || void 0 === cs ? void 0 : cs.day) && void 0 !== ns ? ns : null,
+                                index: ws
                               })
-                            })), (0, BN.jsx)("ol", {
-                              ref: KN,
+                            })), (0, qs.jsx)("ol", {
+                              ref: Ks,
                               className: "DocsTimeline",
-                              children: FN.map((NN => {
+                              children: os.map((ss => {
                                 let {
-                                  month: nN,
-                                  entries: eN
-                                } = NN;
-                                return (0, BN.jsxs)("li", {
+                                  month: ws,
+                                  entries: Gs
+                                } = ss;
+                                return (0, qs.jsxs)("li", {
                                   className: "DocsTimelineMonth",
-                                  children: [nN && (0, BN.jsx)("span", {
+                                  children: [ws && (0, qs.jsx)("span", {
                                     className: "DocsTimelineMonthName",
-                                    children: nN
-                                  }), (0, BN.jsx)("ol", {
-                                    children: eN.map((NN => {
+                                    children: ws
+                                  }), (0, qs.jsx)("ol", {
+                                    children: Gs.map((ss => {
                                       let {
-                                        entry: nN,
-                                        day: eN,
-                                        index: tN
-                                      } = NN;
-                                      return (0, BN.jsx)("li", {
-                                        className: VN()("DocsTimelineNotch", {
-                                          Passed: tN < uN,
-                                          Active: tN === uN
+                                        entry: ws,
+                                        day: Gs,
+                                        index: us
+                                      } = ss;
+                                      return (0, qs.jsx)("li", {
+                                        className: cs()("DocsTimelineNotch", {
+                                          Passed: us < Es,
+                                          Active: us === Es
                                         }),
-                                        children: (0, BN.jsx)(GV, {
-                                          entry: nN,
-                                          isActive: tN === uN,
-                                          onNavigate: ON,
-                                          label: nN.text,
-                                          children: (0, BN.jsx)("span", {
+                                        children: (0, qs.jsx)(Oc, {
+                                          entry: ws,
+                                          isActive: us === Es,
+                                          onNavigate: ns,
+                                          label: ws.text,
+                                          children: (0, qs.jsx)("span", {
                                             className: "DocsTimelineDay",
-                                            children: null !== eN && void 0 !== eN ? eN : nN.text
+                                            children: null !== Gs && void 0 !== Gs ? Gs : ws.text
                                           })
                                         })
-                                      }, nN.anchor)
+                                      }, ws.anchor)
                                     }))
                                   })]
-                                }, eN[0].entry.anchor)
+                                }, Gs[0].entry.anchor)
                               }))
                             })
                           }
 
-                          function cV(NN) {
+                          function ec(ss) {
                             let {
-                              isChangelog: nN,
-                              toc: eN,
-                              activeAnchor: tN,
-                              onNavigate: ON
-                            } = NN;
-                            return 0 === eN.length ? null : (0, BN.jsxs)(BN.Fragment, {
-                              children: [(0, BN.jsx)("div", {
+                              isChangelog: ws,
+                              toc: Gs,
+                              activeAnchor: us,
+                              onNavigate: ns
+                            } = ss;
+                            return 0 === Gs.length ? null : (0, qs.jsxs)(qs.Fragment, {
+                              children: [(0, qs.jsx)("div", {
                                 className: "DocsTocTitle",
-                                children: nN ? "Updates" : "On this page"
-                              }), nN ? (0, BN.jsx)(sV, {
-                                toc: eN,
-                                activeAnchor: tN,
-                                onNavigate: ON
-                              }) : (0, BN.jsx)("ul", {
-                                children: eN.map((NN => (0, BN.jsx)("li", {
-                                  children: (0, BN.jsx)(GV, {
-                                    entry: NN,
-                                    isActive: NN.anchor === tN,
-                                    onNavigate: ON,
-                                    children: NN.text.replace(/`/g, "")
+                                children: ws ? "Updates" : "On this page"
+                              }), ws ? (0, qs.jsx)(Ic, {
+                                toc: Gs,
+                                activeAnchor: us,
+                                onNavigate: ns
+                              }) : (0, qs.jsx)("ul", {
+                                children: Gs.map((ss => (0, qs.jsx)("li", {
+                                  children: (0, qs.jsx)(Oc, {
+                                    entry: ss,
+                                    isActive: ss.anchor === us,
+                                    onNavigate: ns,
+                                    children: ss.text.replace(/`/g, "")
                                   })
-                                }, NN.anchor)))
+                                }, ss.anchor)))
                               })]
                             })
                           }
-                          const oV = {
+                          const Bc = {
                               methods: "Method",
                               callbacks: "Callback",
                               settings: "Setting",
@@ -5188,7 +5188,7 @@ export const modules = {
                               snippets: "Snippet",
                               article: "Section"
                             },
-                            yV = {
+                            Hc = {
                               icons: "Icon",
                               particles: "Particle",
                               sounds: "Sound",
@@ -5196,862 +5196,862 @@ export const modules = {
                               blocks: "Block",
                               items: "Item"
                             },
-                            CV = 20,
-                            MV = 10,
-                            DV = 40,
-                            pV = 120;
-                          let vV;
+                            Tc = 20,
+                            hc = 10,
+                            Sc = 40,
+                            tc = 120;
+                          let Rc;
 
-                          function IV(NN) {
-                            const nN = NN.gallery;
-                            if (!nN) return [];
-                            if (Xe(nN)) return function(NN) {
-                              return ge(NN).entries.map((NN => NN.name))
-                            }(nN).map((eN => ({
-                              page: NN,
-                              anchor: De(nN, eN),
-                              title: eN,
-                              kind: yV[nN],
+                          function Wc(ss) {
+                            const ws = ss.gallery;
+                            if (!ws) return [];
+                            if (MG(ws)) return function(ss) {
+                              return CG(ss).entries.map((ss => ss.name))
+                            }(ws).map((Gs => ({
+                              page: ss,
+                              anchor: TG(ws, Gs),
+                              title: Gs,
+                              kind: Hc[ws],
                               text: "",
-                              listedUnder: NN.title
+                              listedUnder: ss.title
                             })));
-                            const eN = kN(NN);
-                            return (0, wN.s)(eN).flatMap((tN => {
-                              const ON = tN.heading ? `${NN.title} \u203a ${tN.heading.text.replace(/\s*\(\d+[^)]*\)$/,"")}` : NN.title;
-                              return ve(nN, eN, tN.blocks).flatMap((eN => "names" !== eN.kind ? [] : eN.names.map((tN => {
-                                const VN = eN.isSongs ? "Song" : yV[nN];
+                            const Gs = Ls(ss);
+                            return (0, ys.w)(Gs).flatMap((us => {
+                              const ns = us.heading ? `${ss.title} \u203a ${us.heading.text.replace(/\s*\(\d+[^)]*\)$/,"")}` : ss.title;
+                              return SG(ws, Gs, us.blocks).flatMap((Gs => "names" !== Gs.kind ? [] : Gs.names.map((us => {
+                                const cs = Gs.isSongs ? "Song" : Hc[ws];
                                 return {
-                                  page: NN,
-                                  anchor: tN.anchor,
-                                  title: tN.name,
-                                  kind: VN,
+                                  page: ss,
+                                  anchor: us.anchor,
+                                  title: us.name,
+                                  kind: cs,
                                   text: "",
-                                  listedUnder: ON
+                                  listedUnder: ns
                                 }
                               }))))
                             }))
                           }
 
-                          function SV(NN, nN, eN) {
-                            const tN = NN.title.toLowerCase();
-                            let ON = 0;
-                            if (tN === nN) ON = 100;
-                            else if (tN.startsWith(nN)) ON = 80;
-                            else if (tN.includes(nN)) ON = 60;
-                            else if (eN.every((NN => tN.includes(NN)))) ON = 45;
+                          function Vc(ss, ws, Gs) {
+                            const us = ss.title.toLowerCase();
+                            let ns = 0;
+                            if (us === ws) ns = 100;
+                            else if (us.startsWith(ws)) ns = 80;
+                            else if (us.includes(ws)) ns = 60;
+                            else if (Gs.every((ss => us.includes(ss)))) ns = 45;
                             else {
-                              if (!NN.text.toLowerCase().includes(nN)) return 0;
-                              ON = 20
+                              if (!ss.text.toLowerCase().includes(ws)) return 0;
+                              ns = 20
                             }
-                            return ON - Math.min(tN.length / 10, 9) + ("Page" === NN.kind ? 8 : "Method" === NN.kind ? 3 : 0) - (NN.listedUnder ? CV : 0)
+                            return ns - Math.min(us.length / 10, 9) + ("Page" === ss.kind ? 8 : "Method" === ss.kind ? 3 : 0) - (ss.listedUnder ? Tc : 0)
                           }
 
-                          function kV(NN, nN) {
-                            const eN = NN.toLowerCase().indexOf(nN),
-                              tN = Math.max(0, eN - pV / 3);
-                            return `${tN>0?"\u2026":""}${NN.slice(tN,tN+pV)}${tN+pV<NN.length?"\u2026":""}`
+                          function Lc(ss, ws) {
+                            const Gs = ss.toLowerCase().indexOf(ws),
+                              us = Math.max(0, Gs - tc / 3);
+                            return `${us>0?"\u2026":""}${ss.slice(us,us+tc)}${us+tc<ss.length?"\u2026":""}`
                           }
 
-                          function UV(NN) {
+                          function pc(ss) {
                             let {
-                              text: nN,
-                              query: eN
-                            } = NN;
-                            const tN = eN ? nN.toLowerCase().indexOf(eN) : -1;
-                            return -1 === tN ? (0, BN.jsx)(BN.Fragment, {
-                              children: nN
-                            }) : (0, BN.jsxs)(BN.Fragment, {
-                              children: [nN.slice(0, tN), (0, BN.jsx)("mark", {
-                                children: nN.slice(tN, tN + eN.length)
-                              }), nN.slice(tN + eN.length)]
+                              text: ws,
+                              query: Gs
+                            } = ss;
+                            const us = Gs ? ws.toLowerCase().indexOf(Gs) : -1;
+                            return -1 === us ? (0, qs.jsx)(qs.Fragment, {
+                              children: ws
+                            }) : (0, qs.jsxs)(qs.Fragment, {
+                              children: [ws.slice(0, us), (0, qs.jsx)("mark", {
+                                children: ws.slice(us, us + Gs.length)
+                              }), ws.slice(us + Gs.length)]
                             })
                           }
 
-                          function QV(NN) {
+                          function vc(ss) {
                             let {
-                              basePath: nN,
-                              onClose: eN
-                            } = NN;
-                            const ON = (0, KN.A)(),
-                              [uN, HN] = (0, tN.useState)(""),
-                              [FN, fN] = (0, tN.useState)(0),
-                              rN = (0, tN.useRef)(null),
-                              dN = (0, tN.useRef)(null),
-                              LN = uN.trim().toLowerCase(),
-                              jN = (0, tN.useMemo)((() => {
-                                const NN = (vV || (vV = pN.flatMap((NN => {
-                                  const nN = kN(NN);
+                              basePath: ws,
+                              onClose: Gs
+                            } = ss;
+                            const ns = (0, Ks.t)(),
+                              [Es, bs] = (0, us.useState)(""),
+                              [os, Zs] = (0, us.useState)(0),
+                              Us = (0, us.useRef)(null),
+                              Ps = (0, us.useRef)(null),
+                              xs = Es.trim().toLowerCase(),
+                              ks = (0, us.useMemo)((() => {
+                                const ss = (Rc || (Rc = ts.flatMap((ss => {
+                                  const ws = Ls(ss);
                                   return [{
-                                    page: NN,
+                                    page: ss,
                                     anchor: "",
-                                    title: NN.title,
+                                    title: ss.title,
                                     kind: "Page",
-                                    text: NN.summary
-                                  }, ...nN.sections.flatMap((nN => {
-                                    const eN = nN.blocks.filter((NN => "paragraph" === NN.kind)).map(wN.g).join(" ").replace(/[`*]/g, ""),
-                                      tN = {
-                                        page: NN,
-                                        anchor: nN.heading.anchor,
-                                        title: nN.heading.text.replace(/`/g, ""),
-                                        kind: oV[NN.layout],
-                                        text: eN
+                                    text: ss.summary
+                                  }, ...ws.sections.flatMap((ws => {
+                                    const Gs = ws.blocks.filter((ss => "paragraph" === ss.kind)).map(ys.h).join(" ").replace(/[`*]/g, ""),
+                                      us = {
+                                        page: ss,
+                                        anchor: ws.heading.anchor,
+                                        title: ws.heading.text.replace(/`/g, ""),
+                                        kind: Bc[ss.layout],
+                                        text: Gs
                                       },
-                                      ON = nN.blocks.flatMap((nN => "article" === NN.layout && "heading" === nN.kind && 3 === nN.level ? [{
-                                        page: NN,
-                                        anchor: nN.anchor,
-                                        title: nN.text.replace(/`/g, ""),
+                                      ns = ws.blocks.flatMap((ws => "article" === ss.layout && "heading" === ws.kind && 3 === ws.level ? [{
+                                        page: ss,
+                                        anchor: ws.anchor,
+                                        title: ws.text.replace(/`/g, ""),
                                         kind: "Section",
-                                        text: tN.title
+                                        text: us.title
                                       }] : []));
-                                    return [tN, ...ON]
-                                  })), ...IV(NN)]
-                                }))), vV);
-                                if (!LN) return NN.filter((NN => "Page" === NN.kind));
-                                const nN = LN.split(/\s+/);
-                                let eN = 0;
-                                return NN.map((NN => ({
-                                  entry: NN,
-                                  score: SV(NN, LN, nN)
-                                }))).filter((NN => NN.score > 0)).sort(((NN, nN) => nN.score - NN.score)).filter((NN => !NN.entry.listedUnder || (eN++, eN <= MV))).slice(0, DV).map((NN => NN.entry))
-                              }), [LN]);
-                            (0, tN.useEffect)((() => {
-                              fN(0)
-                            }), [LN]), (0, tN.useEffect)((() => {
-                              const NN = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+                                    return [us, ...ns]
+                                  })), ...Wc(ss)]
+                                }))), Rc);
+                                if (!xs) return ss.filter((ss => "Page" === ss.kind));
+                                const ws = xs.split(/\s+/);
+                                let Gs = 0;
+                                return ss.map((ss => ({
+                                  entry: ss,
+                                  score: Vc(ss, xs, ws)
+                                }))).filter((ss => ss.score > 0)).sort(((ss, ws) => ws.score - ss.score)).filter((ss => !ss.entry.listedUnder || (Gs++, Gs <= hc))).slice(0, Sc).map((ss => ss.entry))
+                              }), [xs]);
+                            (0, us.useEffect)((() => {
+                              Zs(0)
+                            }), [xs]), (0, us.useEffect)((() => {
+                              const ss = document.activeElement instanceof HTMLElement ? document.activeElement : null;
                               return () => {
-                                null === NN || void 0 === NN || NN.focus()
+                                null === ss || void 0 === ss || ss.focus()
                               }
-                            }), []), (0, tN.useEffect)((() => {
-                              var NN, nN;
-                              null === (NN = rN.current) || void 0 === NN || null === (nN = NN.querySelector(".Active")) || void 0 === nN || nN.scrollIntoView({
+                            }), []), (0, us.useEffect)((() => {
+                              var ss, ws;
+                              null === (ss = Us.current) || void 0 === ss || null === (ws = ss.querySelector(".Active")) || void 0 === ws || ws.scrollIntoView({
                                 block: "nearest"
                               })
-                            }), [FN]);
-                            const hN = NN => {
-                              ON(xN(nN, NN.page, NN.anchor)), eN()
+                            }), [os]);
+                            const Ms = ss => {
+                              ns(as(ws, ss.page, ss.anchor)), Gs()
                             };
-                            return (0, BN.jsx)("div", {
+                            return (0, qs.jsx)("div", {
                               className: "DocsSearchOverlay",
-                              onMouseDown: NN => {
-                                NN.target === NN.currentTarget && eN()
+                              onMouseDown: ss => {
+                                ss.target === ss.currentTarget && Gs()
                               },
-                              children: (0, BN.jsxs)("div", {
+                              children: (0, qs.jsxs)("div", {
                                 className: "DocsSearchDialog",
                                 role: "dialog",
                                 "aria-modal": "true",
                                 "aria-label": "Search the docs",
-                                onMouseDown: NN => {
-                                  NN.target !== dN.current && NN.preventDefault()
+                                onMouseDown: ss => {
+                                  ss.target !== Ps.current && ss.preventDefault()
                                 },
-                                onKeyDown: NN => {
-                                  if ("Escape" === NN.key) eN();
-                                  else if ("Tab" === NN.key) {
-                                    var nN;
-                                    NN.preventDefault(), null === (nN = dN.current) || void 0 === nN || nN.focus()
+                                onKeyDown: ss => {
+                                  if ("Escape" === ss.key) Gs();
+                                  else if ("Tab" === ss.key) {
+                                    var ws;
+                                    ss.preventDefault(), null === (ws = Ps.current) || void 0 === ws || ws.focus()
                                   }
                                 },
-                                children: [(0, BN.jsxs)("div", {
+                                children: [(0, qs.jsxs)("div", {
                                   className: "DocsSearchInputRow",
-                                  children: [(0, BN.jsx)(TN, {
+                                  children: [(0, qs.jsx)(Qs, {
                                     name: "magnifying-glass"
-                                  }), (0, BN.jsx)("input", {
-                                    ref: dN,
+                                  }), (0, qs.jsx)("input", {
+                                    ref: Ps,
                                     autoFocus: !0,
-                                    value: uN,
+                                    value: Es,
                                     placeholder: "Search methods, callbacks, settings and guides\u2026",
                                     "aria-label": "Search the docs",
                                     "aria-controls": "DocsSearchResults",
-                                    "aria-activedescendant": jN.length > 0 ? `DocsSearchResult-${FN}` : void 0,
-                                    onChange: NN => {
-                                      HN(NN.target.value)
+                                    "aria-activedescendant": ks.length > 0 ? `DocsSearchResult-${os}` : void 0,
+                                    onChange: ss => {
+                                      bs(ss.target.value)
                                     },
-                                    onKeyDown: NN => {
-                                      if ("ArrowDown" === NN.key || "ArrowUp" === NN.key) {
-                                        NN.preventDefault();
-                                        const nN = "ArrowDown" === NN.key ? 1 : -1;
-                                        fN((FN + nN + jN.length) % Math.max(jN.length, 1))
-                                      } else "Enter" === NN.key && jN[FN] && hN(jN[FN])
+                                    onKeyDown: ss => {
+                                      if ("ArrowDown" === ss.key || "ArrowUp" === ss.key) {
+                                        ss.preventDefault();
+                                        const ws = "ArrowDown" === ss.key ? 1 : -1;
+                                        Zs((os + ws + ks.length) % Math.max(ks.length, 1))
+                                      } else "Enter" === ss.key && ks[os] && Ms(ks[os])
                                     }
-                                  }), (0, BN.jsx)("kbd", {
+                                  }), (0, qs.jsx)("kbd", {
                                     children: "Esc"
                                   })]
-                                }), (0, BN.jsxs)("ul", {
+                                }), (0, qs.jsxs)("ul", {
                                   id: "DocsSearchResults",
-                                  ref: rN,
+                                  ref: Us,
                                   className: "DocsSearchResults",
                                   role: "listbox",
-                                  children: [!LN && (0, BN.jsx)("li", {
+                                  children: [!xs && (0, qs.jsx)("li", {
                                     className: "DocsSearchHint",
                                     children: "Jump to a page"
-                                  }), jN.map(((NN, nN) => {
-                                    var eN;
-                                    return (0, BN.jsxs)("li", {
-                                      id: `DocsSearchResult-${nN}`,
+                                  }), ks.map(((ss, ws) => {
+                                    var Gs;
+                                    return (0, qs.jsxs)("li", {
+                                      id: `DocsSearchResult-${ws}`,
                                       role: "option",
-                                      "aria-selected": nN === FN,
-                                      className: VN()("DocsSearchResult", {
-                                        Active: nN === FN
+                                      "aria-selected": ws === os,
+                                      className: cs()("DocsSearchResult", {
+                                        Active: ws === os
                                       }),
                                       onMouseMove: () => {
-                                        fN(nN)
+                                        Zs(ws)
                                       },
                                       onClick: () => {
-                                        hN(NN)
+                                        Ms(ss)
                                       },
-                                      children: [(0, BN.jsx)(TN, {
-                                        name: NN.page.icon
-                                      }), (0, BN.jsxs)("div", {
+                                      children: [(0, qs.jsx)(Qs, {
+                                        name: ss.page.icon
+                                      }), (0, qs.jsxs)("div", {
                                         className: "DocsSearchResultText",
-                                        children: [(0, BN.jsx)("div", {
+                                        children: [(0, qs.jsx)("div", {
                                           className: "DocsSearchResultTitle",
-                                          children: (0, BN.jsx)(UV, {
-                                            text: NN.title,
-                                            query: LN
+                                          children: (0, qs.jsx)(pc, {
+                                            text: ss.title,
+                                            query: xs
                                           })
-                                        }), NN.text && (0, BN.jsx)("div", {
+                                        }), ss.text && (0, qs.jsx)("div", {
                                           className: "DocsSearchResultSnippet",
-                                          children: (0, BN.jsx)(UV, {
-                                            text: kV(NN.text, LN),
-                                            query: LN
+                                          children: (0, qs.jsx)(pc, {
+                                            text: Lc(ss.text, xs),
+                                            query: xs
                                           })
                                         })]
-                                      }), (0, BN.jsx)("span", {
+                                      }), (0, qs.jsx)("span", {
                                         className: "DocsSearchResultMeta",
-                                        children: "Page" === NN.kind ? "Page" : null !== (eN = NN.listedUnder) && void 0 !== eN ? eN : `${NN.kind} \xb7 ${NN.page.title}`
+                                        children: "Page" === ss.kind ? "Page" : null !== (Gs = ss.listedUnder) && void 0 !== Gs ? Gs : `${ss.kind} \xb7 ${ss.page.title}`
                                       })]
-                                    }, `${NN.page.id}#${NN.anchor}`)
-                                  })), LN && 0 === jN.length && (0, BN.jsxs)("li", {
+                                    }, `${ss.page.id}#${ss.anchor}`)
+                                  })), xs && 0 === ks.length && (0, qs.jsxs)("li", {
                                     className: "DocsSearchHint",
-                                    children: ["Nothing matches \u201c", uN, "\u201d."]
+                                    children: ["Nothing matches \u201c", Es, "\u201d."]
                                   })]
                                 })]
                               })
                             })
                           }
 
-                          function lV(NN, nN) {
-                            if (nN < 10) return `${NN.toFixed(1)}s`;
-                            const eN = Math.floor(NN);
-                            return `${Math.floor(eN/60)}:${String(eN%60).padStart(2,"0")}`
+                          function Yc(ss, ws) {
+                            if (ws < 10) return `${ss.toFixed(1)}s`;
+                            const Gs = Math.floor(ss);
+                            return `${Math.floor(Gs/60)}:${String(Gs%60).padStart(2,"0")}`
                           }
 
-                          function xV() {
-                            const NN = Lt((NN => NN.track)),
-                              nN = Lt((NN => NN.volume)),
-                              [eN, ON] = (0, tN.useState)(0),
-                              uN = (0, tN.useRef)(Ot);
-                            if ((0, tN.useEffect)((() => {
-                                if (!NN) return;
-                                if (ON(ht()), "playing" !== NN.status) return;
-                                let nN = 0;
-                                const eN = () => {
-                                  ON(ht()), nN = requestAnimationFrame(eN)
+                          function ac() {
+                            const ss = Uu((ss => ss.track)),
+                              ws = Uu((ss => ss.volume)),
+                              [Gs, ns] = (0, us.useState)(0),
+                              Es = (0, us.useRef)(nu);
+                            if ((0, us.useEffect)((() => {
+                                if (!ss) return;
+                                if (ns(ku()), "playing" !== ss.status) return;
+                                let ws = 0;
+                                const Gs = () => {
+                                  ns(ku()), ws = requestAnimationFrame(Gs)
                                 };
-                                return nN = requestAnimationFrame(eN), () => {
-                                  cancelAnimationFrame(nN)
+                                return ws = requestAnimationFrame(Gs), () => {
+                                  cancelAnimationFrame(ws)
                                 }
-                              }), [NN]), !NN) return null;
-                            const KN = "paused" !== NN.status,
-                              HN = Math.min(eN, NN.duration);
-                            return (0, BN.jsx)("div", {
+                              }), [ss]), !ss) return null;
+                            const Ks = "paused" !== ss.status,
+                              bs = Math.min(Gs, ss.duration);
+                            return (0, qs.jsx)("div", {
                               className: "DocsSoundPlayerDock",
-                              children: (0, BN.jsxs)("section", {
+                              children: (0, qs.jsxs)("section", {
                                 className: "DocsSoundPlayer",
                                 "aria-label": "Sound player",
-                                children: [(0, BN.jsx)("button", {
+                                children: [(0, qs.jsx)("button", {
                                   type: "button",
                                   className: "DocsSoundPlayerToggle",
-                                  "aria-label": KN ? `Pause ${NN.name}` : `Play ${NN.name}`,
-                                  onClick: Tt,
-                                  children: (0, BN.jsx)(TN, {
-                                    name: KN ? "pause" : "play"
+                                  "aria-label": Ks ? `Pause ${ss.name}` : `Play ${ss.name}`,
+                                  onClick: qu,
+                                  children: (0, qs.jsx)(Qs, {
+                                    name: Ks ? "pause" : "play"
                                   })
-                                }), (0, BN.jsxs)("div", {
+                                }), (0, qs.jsxs)("div", {
                                   className: "DocsSoundPlayerTrack",
-                                  children: [(0, BN.jsxs)("div", {
+                                  children: [(0, qs.jsxs)("div", {
                                     className: "DocsSoundPlayerTitle",
-                                    children: [(0, BN.jsx)("code", {
-                                      children: NN.name
-                                    }), (0, BN.jsx)("span", {
-                                      children: NN.isSong ? "Song" : "Sound"
+                                    children: [(0, qs.jsx)("code", {
+                                      children: ss.name
+                                    }), (0, qs.jsx)("span", {
+                                      children: ss.isSong ? "Song" : "Sound"
                                     })]
-                                  }), (0, BN.jsxs)("div", {
+                                  }), (0, qs.jsxs)("div", {
                                     className: "DocsSoundPlayerScrubber",
-                                    children: [(0, BN.jsx)("span", {
-                                      children: lV(HN, NN.duration)
-                                    }), (0, BN.jsx)("input", {
+                                    children: [(0, qs.jsx)("span", {
+                                      children: Yc(bs, ss.duration)
+                                    }), (0, qs.jsx)("input", {
                                       type: "range",
                                       min: 0,
-                                      max: NN.duration || 1,
+                                      max: ss.duration || 1,
                                       step: .01,
-                                      value: HN,
-                                      disabled: 0 === NN.duration,
+                                      value: bs,
+                                      disabled: 0 === ss.duration,
                                       "aria-label": "Position",
-                                      "aria-valuetext": `${lV(HN,NN.duration)} of ${lV(NN.duration,NN.duration)}`,
-                                      onChange: NN => {
-                                        const nN = Number(NN.target.value);
-                                        ! function(NN) {
-                                          var nN;
-                                          Ft = NN, null === (nN = Kt) || void 0 === nN || nN.seek(NN)
-                                        }(nN), ON(nN)
+                                      "aria-valuetext": `${Yc(bs,ss.duration)} of ${Yc(ss.duration,ss.duration)}`,
+                                      onChange: ss => {
+                                        const ws = Number(ss.target.value);
+                                        ! function(ss) {
+                                          var ws;
+                                          ju = ss, null === (ws = Ju) || void 0 === ws || ws.seek(ss)
+                                        }(ws), ns(ws)
                                       }
-                                    }), (0, BN.jsx)("span", {
-                                      children: NN.duration > 0 ? lV(NN.duration, NN.duration) : "\u2013"
+                                    }), (0, qs.jsx)("span", {
+                                      children: ss.duration > 0 ? Yc(ss.duration, ss.duration) : "\u2013"
                                     })]
                                   })]
-                                }), (0, BN.jsxs)("div", {
+                                }), (0, qs.jsxs)("div", {
                                   className: "DocsSoundPlayerVolume",
-                                  children: [(0, BN.jsx)("button", {
+                                  children: [(0, qs.jsx)("button", {
                                     type: "button",
-                                    "aria-label": 0 === nN ? "Unmute" : "Mute",
+                                    "aria-label": 0 === ws ? "Unmute" : "Mute",
                                     onClick: () => {
-                                      0 === nN ? Rt(uN.current) : (uN.current = nN, Rt(0))
+                                      0 === ws ? Qu(Es.current) : (Es.current = ws, Qu(0))
                                     },
-                                    children: (0, BN.jsx)(TN, {
+                                    children: (0, qs.jsx)(Qs, {
                                       name: "volume",
-                                      className: VN()({
-                                        Muted: 0 === nN
+                                      className: cs()({
+                                        Muted: 0 === ws
                                       })
                                     })
-                                  }), (0, BN.jsx)("input", {
+                                  }), (0, qs.jsx)("input", {
                                     type: "range",
                                     min: 0,
                                     max: 1,
                                     step: .01,
-                                    value: nN,
+                                    value: ws,
                                     "aria-label": "Volume",
-                                    onChange: NN => {
-                                      Rt(Number(NN.target.value))
+                                    onChange: ss => {
+                                      Qu(Number(ss.target.value))
                                     }
                                   })]
-                                }), (0, BN.jsx)("button", {
+                                }), (0, qs.jsx)("button", {
                                   type: "button",
                                   className: "DocsSoundPlayerClose",
                                   "aria-label": "Close the player",
                                   onClick: () => {
-                                    var nN;
-                                    null === (nN = document.querySelector(`[data-docs-track="${CSS.escape(Vt(NN.name,NN.isSong))}"]`)) || void 0 === nN || nN.focus(), Xt()
+                                    var ws;
+                                    null === (ws = document.querySelector(`[data-docs-track="${CSS.escape(cu(ss.name,ss.isSong))}"]`)) || void 0 === ws || ws.focus(), Mu()
                                   },
-                                  children: (0, BN.jsx)(TN, {
+                                  children: (0, qs.jsx)(Qs, {
                                     name: "cross"
                                   })
                                 })]
                               })
                             })
                           }
-                          var aV = eN(40);
-                          const PV = "docsTheme",
-                            EV = window.matchMedia("(prefers-color-scheme: light)");
+                          var fc = Gs(41);
+                          const Nc = "docsTheme",
+                            Xc = window.matchMedia("(prefers-color-scheme: light)");
 
-                          function mV(NN) {
+                          function Ac(ss) {
                             let {
-                              theme: nN,
-                              onChange: eN
-                            } = NN;
-                            const tN = "dark" === nN ? "light" : "dark";
-                            return (0, BN.jsx)("button", {
+                              theme: ws,
+                              onChange: Gs
+                            } = ss;
+                            const us = "dark" === ws ? "light" : "dark";
+                            return (0, qs.jsx)("button", {
                               type: "button",
                               className: "DocsIconButton DocsThemeToggle",
-                              "aria-label": `Switch to ${tN} theme`,
-                              title: `Switch to ${tN} theme`,
+                              "aria-label": `Switch to ${us} theme`,
+                              title: `Switch to ${us} theme`,
                               onClick: () => {
-                                eN(tN)
+                                Gs(us)
                               },
-                              children: (0, BN.jsx)(TN, {
-                                name: "dark" === nN ? "moon" : "sun"
+                              children: (0, qs.jsx)(Qs, {
+                                name: "dark" === ws ? "moon" : "sun"
                               })
                             })
                           }
-                          const WV = "https://github.com/Bloxdy/code-api",
-                            zV = "https://discord.gg/playbloxd",
-                            qV = 180,
-                            AV = /Mac|iPhone|iPad/.test(navigator.userAgent);
+                          const dc = "https://github.com/Bloxdy/code-api",
+                            ic = "https://discord.gg/playbloxd",
+                            sE = 180,
+                            wE = /Mac|iPhone|iPad/.test(navigator.userAgent);
 
-                          function Nu(NN) {
+                          function GE(ss) {
                             let {
-                              basePath: nN,
-                              activePageId: eN,
-                              onNavigate: tN
-                            } = NN;
-                            return (0, BN.jsx)("nav", {
+                              basePath: ws,
+                              activePageId: Gs,
+                              onNavigate: us
+                            } = ss;
+                            return (0, qs.jsx)("nav", {
                               className: "DocsNav",
                               "aria-label": "Documentation",
-                              children: vN.map((NN => (0, BN.jsxs)("div", {
+                              children: Rs.map((ss => (0, qs.jsxs)("div", {
                                 className: "DocsNavGroup",
-                                children: [(0, BN.jsx)("div", {
+                                children: [(0, qs.jsx)("div", {
                                   className: "DocsNavGroupTitle",
-                                  children: NN.title
-                                }), NN.pageIds.map((NN => {
-                                  var ON;
-                                  const KN = IN(NN);
-                                  return (0, BN.jsxs)(uN.c, {
-                                    to: xN(nN, KN),
-                                    className: VN()("DocsNavLink", {
-                                      Active: KN.id === eN
+                                  children: ss.title
+                                }), ss.pageIds.map((ss => {
+                                  var ns;
+                                  const Ks = Ws(ss);
+                                  return (0, qs.jsxs)(Es.e, {
+                                    to: as(ws, Ks),
+                                    className: cs()("DocsNavLink", {
+                                      Active: Ks.id === Gs
                                     }),
-                                    "aria-current": KN.id === eN ? "page" : void 0,
-                                    onClick: tN,
-                                    children: [(0, BN.jsx)(TN, {
-                                      name: KN.icon
-                                    }), (0, BN.jsx)("span", {
-                                      children: null !== (ON = KN.navTitle) && void 0 !== ON ? ON : KN.title
+                                    "aria-current": Ks.id === Gs ? "page" : void 0,
+                                    onClick: us,
+                                    children: [(0, qs.jsx)(Qs, {
+                                      name: Ks.icon
+                                    }), (0, qs.jsx)("span", {
+                                      children: null !== (ns = Ks.navTitle) && void 0 !== ns ? ns : Ks.title
                                     })]
-                                  }, KN.id)
+                                  }, Ks.id)
                                 }))]
-                              }, NN.title)))
+                              }, ss.title)))
                             })
                           }
 
-                          function nu(NN) {
+                          function uE(ss) {
                             let {
-                              basePath: nN,
-                              pageId: eN
-                            } = NN;
-                            const tN = vN.flatMap((NN => NN.pageIds)),
-                              ON = tN.indexOf(eN),
-                              VN = ON > 0 ? IN(tN[ON - 1]) : null,
-                              KN = ON < tN.length - 1 ? IN(tN[ON + 1]) : null;
-                            return (0, BN.jsxs)("nav", {
+                              basePath: ws,
+                              pageId: Gs
+                            } = ss;
+                            const us = Rs.flatMap((ss => ss.pageIds)),
+                              ns = us.indexOf(Gs),
+                              cs = ns > 0 ? Ws(us[ns - 1]) : null,
+                              Ks = ns < us.length - 1 ? Ws(us[ns + 1]) : null;
+                            return (0, qs.jsxs)("nav", {
                               className: "DocsPager",
                               "aria-label": "Pages",
-                              children: [VN ? (0, BN.jsxs)(uN.c, {
+                              children: [cs ? (0, qs.jsxs)(Es.e, {
                                 className: "DocsPagerLink Previous",
-                                to: xN(nN, VN),
-                                children: [(0, BN.jsx)("span", {
+                                to: as(ws, cs),
+                                children: [(0, qs.jsx)("span", {
                                   className: "DocsPagerLabel",
                                   children: "Previous"
-                                }), (0, BN.jsx)("span", {
+                                }), (0, qs.jsx)("span", {
                                   className: "DocsPagerTitle",
-                                  children: VN.title
+                                  children: cs.title
                                 })]
-                              }) : (0, BN.jsx)("span", {}), KN && (0, BN.jsxs)(uN.c, {
+                              }) : (0, qs.jsx)("span", {}), Ks && (0, qs.jsxs)(Es.e, {
                                 className: "DocsPagerLink Next",
-                                to: xN(nN, KN),
-                                children: [(0, BN.jsx)("span", {
+                                to: as(ws, Ks),
+                                children: [(0, qs.jsx)("span", {
                                   className: "DocsPagerLabel",
                                   children: "Next"
-                                }), (0, BN.jsx)("span", {
+                                }), (0, qs.jsx)("span", {
                                   className: "DocsPagerTitle",
-                                  children: KN.title
+                                  children: Ks.title
                                 })]
                               })]
                             })
                           }
 
-                          function eu(NN) {
+                          function nE(ss) {
                             let {
-                              basePath: nN,
-                              embedded: eN = !1
-                            } = NN;
+                              basePath: ws,
+                              embedded: Gs = !1
+                            } = ss;
                             const {
-                              pageSlug: ON = ""
-                            } = (0, KN.I)(), FN = (0, KN.w)(), fN = (0, KN.A)(), rN = (dN = ON, pN.find((NN => NN.slug === dN)));
-                            var dN;
-                            const [LN, jN] = function() {
-                              const [NN, nN] = (0, tN.useState)((() => {
-                                const NN = aV.h.getItem(PV);
-                                return "dark" === NN || "light" === NN ? NN : null
-                              })), [eN, ON] = (0, tN.useState)(EV.matches ? "light" : "dark");
-                              return (0, tN.useEffect)((() => {
-                                const NN = () => {
-                                  ON(EV.matches ? "light" : "dark")
+                              pageSlug: ns = ""
+                            } = (0, Ks.y)(), os = (0, Ks.p)(), Zs = (0, Ks.t)(), Us = (Ps = ns, ts.find((ss => ss.slug === Ps)));
+                            var Ps;
+                            const [xs, ks] = function() {
+                              const [ss, ws] = (0, us.useState)((() => {
+                                const ss = fc.f.getItem(Nc);
+                                return "dark" === ss || "light" === ss ? ss : null
+                              })), [Gs, ns] = (0, us.useState)(Xc.matches ? "light" : "dark");
+                              return (0, us.useEffect)((() => {
+                                const ss = () => {
+                                  ns(Xc.matches ? "light" : "dark")
                                 };
-                                return EV.addEventListener("change", NN), () => {
-                                  EV.removeEventListener("change", NN)
+                                return Xc.addEventListener("change", ss), () => {
+                                  Xc.removeEventListener("change", ss)
                                 }
-                              }), []), [null !== NN && void 0 !== NN ? NN : eN, NN => {
-                                aV.h.setItem(PV, NN), nN(NN)
+                              }), []), [null !== ss && void 0 !== ss ? ss : Gs, ss => {
+                                fc.f.setItem(Nc, ss), ws(ss)
                               }]
-                            }(), [hN, RN] = (0, tN.useState)(null), [XN, YN] = (0, tN.useState)(!1), [gN, JN] = (0, tN.useState)(!1), [iN, ZN] = (0, tN.useState)([]), bN = function(NN, nN) {
-                              const [eN, ON] = (0, tN.useState)("");
-                              return (0, tN.useEffect)((() => {
-                                if (!nN) return;
-                                let eN = 0;
-                                const tN = () => {
-                                    var tN, VN;
-                                    eN = 0;
-                                    const uN = nN.getBoundingClientRect().top + qV;
-                                    let KN = null !== (tN = null === (VN = NN[0]) || void 0 === VN ? void 0 : VN.anchor) && void 0 !== tN ? tN : "";
-                                    for (const nN of NN) {
-                                      const NN = document.getElementById(nN.anchor);
-                                      NN && NN.getBoundingClientRect().top <= uN && (KN = nN.anchor)
+                            }(), [Ms, ls] = (0, us.useState)(null), [Cs, ms] = (0, us.useState)(!1), [gs, rs] = (0, us.useState)(!1), [Ds, Fs] = (0, us.useState)([]), zs = function(ss, ws) {
+                              const [Gs, ns] = (0, us.useState)("");
+                              return (0, us.useEffect)((() => {
+                                if (!ws) return;
+                                let Gs = 0;
+                                const us = () => {
+                                    var us, cs;
+                                    Gs = 0;
+                                    const Es = ws.getBoundingClientRect().top + sE;
+                                    let Ks = null !== (us = null === (cs = ss[0]) || void 0 === cs ? void 0 : cs.anchor) && void 0 !== us ? us : "";
+                                    for (const ws of ss) {
+                                      const ss = document.getElementById(ws.anchor);
+                                      ss && ss.getBoundingClientRect().top <= Es && (Ks = ws.anchor)
                                     }
-                                    nN.scrollTop + nN.clientHeight >= nN.scrollHeight - 2 && nN.scrollTop > 0 && NN.length > 0 && (KN = NN[NN.length - 1].anchor), ON(KN)
+                                    ws.scrollTop + ws.clientHeight >= ws.scrollHeight - 2 && ws.scrollTop > 0 && ss.length > 0 && (Ks = ss[ss.length - 1].anchor), ns(Ks)
                                   },
-                                  VN = () => {
-                                    eN || (eN = requestAnimationFrame(tN))
+                                  cs = () => {
+                                    Gs || (Gs = requestAnimationFrame(us))
                                   };
-                                return tN(), nN.addEventListener("scroll", VN, {
+                                return us(), ws.addEventListener("scroll", cs, {
                                   passive: !0
                                 }), () => {
-                                  cancelAnimationFrame(eN), nN.removeEventListener("scroll", VN)
+                                  cancelAnimationFrame(Gs), ws.removeEventListener("scroll", cs)
                                 }
-                              }), [NN, nN]), eN
-                            }(iN, hN), GN = "" === ON && FN.hash ? function(NN) {
-                              const nN = (0, wN.n)(NN);
-                              if (UN(IN("welcome"), nN)) return null;
-                              const eN = Object.hasOwn(lN, nN) ? lN[nN] : null;
-                              if (eN) return {
-                                page: IN(eN.pageId),
-                                anchor: eN.anchor
+                              }), [ss, ws]), Gs
+                            }(Ds, Ms), Os = "" === ns && os.hash ? function(ss) {
+                              const ws = (0, ys.p)(ss);
+                              if (ps(Ws("welcome"), ws)) return null;
+                              const Gs = Object.hasOwn(Ys, ws) ? Ys[ws] : null;
+                              if (Gs) return {
+                                page: Ws(Gs.pageId),
+                                anchor: Gs.anchor
                               };
-                              const tN = IN("readme");
-                              return UN(tN, nN) ? {
-                                page: tN,
-                                anchor: nN
-                              } : QN(`#${nN}`)
-                            }(FN.hash) : null;
-                            (0, tN.useEffect)((() => (HN.d.set({
+                              const us = Ws("readme");
+                              return ps(us, ws) ? {
+                                page: us,
+                                anchor: ws
+                              } : vs(`#${ws}`)
+                            }(os.hash) : null;
+                            (0, us.useEffect)((() => (bs.e.set({
                               musicOnFromPage: !1
                             }), () => {
-                              HN.d.set({
+                              bs.e.set({
                                 musicOnFromPage: !0
-                              }), Xt()
-                            })), []), (0, tN.useEffect)((() => {
-                              const NN = NN => {
-                                const nN = NN.target;
-                                if (nN.closest(".DocsTextDialog")) return;
-                                const eN = nN.isContentEditable || ["INPUT", "TEXTAREA", "SELECT"].includes(nN.tagName);
-                                "k" === NN.key && (NN.metaKey || NN.ctrlKey) || "/" === NN.key && !eN ? (NN.preventDefault(), JN(!0)) : "Escape" === NN.key && YN(!1)
+                              }), Mu()
+                            })), []), (0, us.useEffect)((() => {
+                              const ss = ss => {
+                                const ws = ss.target;
+                                if (ws.closest(".DocsTextDialog")) return;
+                                const Gs = ws.isContentEditable || ["INPUT", "TEXTAREA", "SELECT"].includes(ws.tagName);
+                                "k" === ss.key && (ss.metaKey || ss.ctrlKey) || "/" === ss.key && !Gs ? (ss.preventDefault(), rs(!0)) : "Escape" === ss.key && ms(!1)
                               };
-                              return window.addEventListener("keydown", NN), () => {
-                                window.removeEventListener("keydown", NN)
+                              return window.addEventListener("keydown", ss), () => {
+                                window.removeEventListener("keydown", ss)
                               }
                             }), []);
-                            const sN = (0, tN.useRef)(null);
-                            (0, tN.useLayoutEffect)((() => {
-                              var NN, nN;
-                              if (!hN) return;
-                              const eN = sN.current === FN.pathname;
-                              sN.current = FN.pathname;
-                              const tN = (0, wN.n)(FN.hash),
-                                ON = tN ? document.getElementById(tN) : null;
-                              if (null === (NN = hN.querySelector(".DocsTargeted")) || void 0 === NN || NN.classList.remove("DocsTargeted"), null === ON || void 0 === ON || null === (nN = ON.closest(".DocsCard, .DocsParam, .DocsTile, .DocsSoundTile")) || void 0 === nN || nN.classList.add("DocsTargeted"), ON) {
-                                var VN;
-                                const NN = ON.matches(".DocsTile, .DocsSoundTile, .DocsCatalogueTile");
-                                (null !== (VN = ON.closest(".DocsChangelogEntry")) && void 0 !== VN ? VN : ON).scrollIntoView({
-                                  block: NN ? "center" : "start",
-                                  behavior: eN ? "smooth" : "auto"
+                            const Is = (0, us.useRef)(null);
+                            (0, us.useLayoutEffect)((() => {
+                              var ss, ws;
+                              if (!Ms) return;
+                              const Gs = Is.current === os.pathname;
+                              Is.current = os.pathname;
+                              const us = (0, ys.p)(os.hash),
+                                ns = us ? document.getElementById(us) : null;
+                              if (null === (ss = Ms.querySelector(".DocsTargeted")) || void 0 === ss || ss.classList.remove("DocsTargeted"), null === ns || void 0 === ns || null === (ws = ns.closest(".DocsCard, .DocsParam, .DocsTile, .DocsSoundTile")) || void 0 === ws || ws.classList.add("DocsTargeted"), ns) {
+                                var cs;
+                                const ss = ns.matches(".DocsTile, .DocsSoundTile, .DocsCatalogueTile");
+                                (null !== (cs = ns.closest(".DocsChangelogEntry")) && void 0 !== cs ? cs : ns).scrollIntoView({
+                                  block: ss ? "center" : "start",
+                                  behavior: Gs ? "smooth" : "auto"
                                 })
-                              } else eN || hN.scrollTo({
+                              } else Gs || Ms.scrollTo({
                                 top: 0
                               })
-                            }), [hN, FN.pathname, FN.hash, FN.key]);
-                            const cN = (0, tN.useCallback)((() => {
-                                YN(!1)
+                            }), [Ms, os.pathname, os.hash, os.key]);
+                            const es = (0, us.useCallback)((() => {
+                                ms(!1)
                               }), []),
-                              oN = (0, tN.useCallback)((NN => {
-                                fN({
-                                  hash: NN
+                              Bs = (0, us.useCallback)((ss => {
+                                Zs({
+                                  hash: ss
                                 })
-                              }), [fN]);
-                            if (GN) return (0, BN.jsx)(KN.e, {
+                              }), [Zs]);
+                            if (Os) return (0, qs.jsx)(Ks.b, {
                               replace: !0,
-                              to: xN(nN, GN.page, GN.anchor)
+                              to: as(ws, Os.page, Os.anchor)
                             });
-                            if (!rN) return (0, BN.jsx)(KN.e, {
+                            if (!Us) return (0, qs.jsx)(Ks.b, {
                               replace: !0,
-                              to: nN
+                              to: ws
                             });
-                            const yN = eN ? "div" : "main";
-                            return (0, BN.jsx)(Bn.Provider, {
-                              value: nN,
-                              children: (0, BN.jsx)(jn.Provider, {
-                                value: hN,
-                                children: (0, BN.jsxs)("div", {
-                                  ref: RN,
-                                  className: VN()("DocsSite", {
-                                    Embedded: eN,
-                                    NavOpen: XN
+                            const Hs = Gs ? "div" : "main";
+                            return (0, qs.jsx)(kw.Provider, {
+                              value: ws,
+                              children: (0, qs.jsx)(Qw.Provider, {
+                                value: Ms,
+                                children: (0, qs.jsxs)("div", {
+                                  ref: ls,
+                                  className: cs()("DocsSite", {
+                                    Embedded: Gs,
+                                    NavOpen: Cs
                                   }),
-                                  "data-theme": LN,
-                                  children: [(0, BN.jsxs)("header", {
+                                  "data-theme": xs,
+                                  children: [(0, qs.jsxs)("header", {
                                     className: "DocsTopBar",
-                                    children: [(0, BN.jsx)("button", {
+                                    children: [(0, qs.jsx)("button", {
                                       type: "button",
                                       className: "DocsIconButton DocsMenuButton",
-                                      "aria-label": XN ? "Close menu" : "Open menu",
-                                      "aria-expanded": XN,
+                                      "aria-label": Cs ? "Close menu" : "Open menu",
+                                      "aria-expanded": Cs,
                                       onClick: () => {
-                                        YN(!XN)
+                                        ms(!Cs)
                                       },
-                                      children: (0, BN.jsx)(TN, {
-                                        name: XN ? "cross" : "menu"
+                                      children: (0, qs.jsx)(Qs, {
+                                        name: Cs ? "cross" : "menu"
                                       })
-                                    }), (0, BN.jsxs)(uN.c, {
-                                      to: nN,
+                                    }), (0, qs.jsxs)(Es.e, {
+                                      to: ws,
                                       className: "DocsBrand",
-                                      children: [(0, BN.jsx)("img", {
+                                      children: [(0, qs.jsx)("img", {
                                         src: "/favicon.svg",
                                         alt: "",
                                         width: 28,
                                         height: 28
-                                      }), (0, BN.jsx)("span", {
+                                      }), (0, qs.jsx)("span", {
                                         className: "DocsBrandName",
                                         children: "Bloxd"
-                                      }), (0, BN.jsx)("span", {
+                                      }), (0, qs.jsx)("span", {
                                         className: "DocsBrandTag",
                                         children: "Code API"
                                       })]
-                                    }), (0, BN.jsxs)("button", {
+                                    }), (0, qs.jsxs)("button", {
                                       type: "button",
                                       className: "DocsSearchTrigger",
                                       onClick: () => {
-                                        JN(!0)
+                                        rs(!0)
                                       },
-                                      children: [(0, BN.jsx)(TN, {
+                                      children: [(0, qs.jsx)(Qs, {
                                         name: "magnifying-glass"
-                                      }), (0, BN.jsx)("span", {
+                                      }), (0, qs.jsx)("span", {
                                         className: "DocsSearchTriggerLabel",
                                         children: "Search docs"
-                                      }), (0, BN.jsxs)("kbd", {
-                                        children: [AV ? "\u2318" : "Ctrl", " K"]
+                                      }), (0, qs.jsxs)("kbd", {
+                                        children: [wE ? "\u2318" : "Ctrl", " K"]
                                       })]
-                                    }), (0, BN.jsxs)("div", {
+                                    }), (0, qs.jsxs)("div", {
                                       className: "DocsTopBarLinks",
-                                      children: [(0, BN.jsxs)("a", {
-                                        href: zV,
+                                      children: [(0, qs.jsxs)("a", {
+                                        href: ic,
                                         target: "_blank",
                                         rel: "noopener noreferrer",
                                         className: "DocsTopBarLink",
-                                        children: [(0, BN.jsx)(TN, {
+                                        children: [(0, qs.jsx)(Qs, {
                                           name: "discord"
-                                        }), (0, BN.jsx)("span", {
+                                        }), (0, qs.jsx)("span", {
                                           children: "Discord"
                                         })]
-                                      }), (0, BN.jsxs)("a", {
-                                        href: WV,
+                                      }), (0, qs.jsxs)("a", {
+                                        href: dc,
                                         target: "_blank",
                                         rel: "noopener noreferrer",
                                         className: "DocsTopBarLink",
-                                        children: [(0, BN.jsx)(TN, {
+                                        children: [(0, qs.jsx)(Qs, {
                                           name: "external-link"
-                                        }), (0, BN.jsx)("span", {
+                                        }), (0, qs.jsx)("span", {
                                           children: "GitHub"
                                         })]
-                                      }), !eN && (0, BN.jsxs)(uN.c, {
+                                      }), !Gs && (0, qs.jsxs)(Es.e, {
                                         to: "/",
                                         className: "DocsTopBarLink DocsPlayLink",
-                                        children: [(0, BN.jsx)(TN, {
+                                        children: [(0, qs.jsx)(Qs, {
                                           name: "play"
-                                        }), (0, BN.jsx)("span", {
+                                        }), (0, qs.jsx)("span", {
                                           children: "Play Bloxd"
                                         })]
-                                      }), (0, BN.jsx)(mV, {
-                                        theme: LN,
-                                        onChange: jN
+                                      }), (0, qs.jsx)(Ac, {
+                                        theme: xs,
+                                        onChange: ks
                                       })]
                                     })]
-                                  }), (0, BN.jsxs)("div", {
+                                  }), (0, qs.jsxs)("div", {
                                     className: "DocsSiteBody",
-                                    children: [(0, BN.jsx)("aside", {
+                                    children: [(0, qs.jsx)("aside", {
                                       className: "DocsSidebar",
-                                      children: (0, BN.jsx)(Nu, {
-                                        basePath: nN,
-                                        activePageId: rN.id,
-                                        onNavigate: cN
+                                      children: (0, qs.jsx)(GE, {
+                                        basePath: ws,
+                                        activePageId: Us.id,
+                                        onNavigate: es
                                       })
-                                    }), (0, BN.jsx)("div", {
+                                    }), (0, qs.jsx)("div", {
                                       className: "DocsNavScrim",
-                                      onClick: cN
-                                    }), (0, BN.jsxs)(yN, {
+                                      onClick: es
+                                    }), (0, qs.jsxs)(Hs, {
                                       className: "DocsMain",
-                                      children: [(0, BN.jsx)(ZV, {
-                                        page: rN,
-                                        onTocChange: ZN
-                                      }, rN.id), (0, BN.jsx)(nu, {
-                                        basePath: nN,
-                                        pageId: rN.id
+                                      children: [(0, qs.jsx)(Fc, {
+                                        page: Us,
+                                        onTocChange: Fs
+                                      }, Us.id), (0, qs.jsx)(uE, {
+                                        basePath: ws,
+                                        pageId: Us.id
                                       })]
-                                    }), (0, BN.jsx)("aside", {
-                                      className: VN()("DocsToc", {
-                                        Timeline: "changelog" === rN.layout
+                                    }), (0, qs.jsx)("aside", {
+                                      className: cs()("DocsToc", {
+                                        Timeline: "changelog" === Us.layout
                                       }),
                                       "aria-label": "On this page",
-                                      children: (0, BN.jsx)(cV, {
-                                        isChangelog: "changelog" === rN.layout,
-                                        toc: iN,
-                                        activeAnchor: bN,
-                                        onNavigate: oN
+                                      children: (0, qs.jsx)(ec, {
+                                        isChangelog: "changelog" === Us.layout,
+                                        toc: Ds,
+                                        activeAnchor: zs,
+                                        onNavigate: Bs
                                       })
                                     })]
-                                  }), (0, BN.jsx)(xV, {}), gN && (0, BN.jsx)(QV, {
-                                    basePath: nN,
+                                  }), (0, qs.jsx)(ac, {}), gs && (0, qs.jsx)(vc, {
+                                    basePath: ws,
                                     onClose: () => {
-                                      JN(!1)
+                                      rs(!1)
                                     }
                                   })]
                                 })
                               })
                             })
                           }
-                        }, 7265: (NN, nN, eN) => {
-                          eN.d(nN, {
-                            d: () => KN
+                        }, 7115: (ss, ws, Gs) => {
+                          Gs.d(ws, {
+                            d: () => Ks
                           });
-                          var tN = eN(77),
-                            ON = eN(435),
-                            VN = eN(2573),
-                            uN = eN(1521);
+                          var us = Gs(67),
+                            ns = Gs(405),
+                            cs = Gs(2437),
+                            Es = Gs(1481);
 
-                          function KN(NN) {
+                          function Ks(ss) {
                             let {
-                              text: nN
-                            } = NN;
-                            const eN = [];
-                            let KN = "";
-                            return (0, ON.jc)(nN).forEach(((NN, nN) => {
-                              if ("string" === typeof NN || !(0, VN.h)(NN.icon)) return void(KN += "string" === typeof NN ? NN : NN.icon);
-                              const ON = Math.max(0, KN.trimEnd().search(/\S{1,12}$/));
-                              eN.push((0, uN.jsxs)(tN.Fragment, {
-                                children: [KN.slice(0, ON), (0, uN.jsxs)("span", {
+                              text: ws
+                            } = ss;
+                            const Gs = [];
+                            let Ks = "";
+                            return (0, ns.gc)(ws).forEach(((ss, ws) => {
+                              if ("string" === typeof ss || !(0, cs.h)(ss.icon)) return void(Ks += "string" === typeof ss ? ss : ss.icon);
+                              const ns = Math.max(0, Ks.trimEnd().search(/\S{1,12}$/));
+                              Gs.push((0, Es.jsxs)(us.Fragment, {
+                                children: [Ks.slice(0, ns), (0, Es.jsxs)("span", {
                                   className: "InlineIconTextGlue",
-                                  children: [KN.slice(ON), (0, uN.jsx)("span", {
+                                  children: [Ks.slice(ns), (0, Es.jsx)("span", {
                                     className: "InlineIconTextIcon",
                                     role: "img",
-                                    "aria-label": NN.icon,
-                                    children: (0, uN.jsx)(VN.e, {
-                                      itemName: NN.icon,
+                                    "aria-label": ss.icon,
+                                    children: (0, Es.jsx)(cs.e, {
+                                      itemName: ss.icon,
                                       amount: 0
                                     })
                                   })]
                                 })]
-                              }, nN)), KN = ""
-                            })), eN.push(KN), (0, uN.jsx)(uN.Fragment, {
-                              children: eN
+                              }, ws)), Ks = ""
+                            })), Gs.push(Ks), (0, Es.jsx)(Es.Fragment, {
+                              children: Gs
                             })
                           }
-                        }, 7184: (NN, nN, eN) => {
-                          eN.d(nN, {
-                            e: () => RN,
-                            b: () => hN
+                        }, 7047: (ss, ws, Gs) => {
+                          Gs.d(ws, {
+                            e: () => ls,
+                            d: () => Ms
                           });
-                          var tN = eN(77),
-                            ON = eN(1791),
-                            VN = eN(2386),
-                            uN = eN(7193),
-                            KN = eN(1521);
-                          const HN = (0, tN.memo)((function(NN) {
+                          var us = Gs(67),
+                            ns = Gs(1730),
+                            cs = Gs(2277),
+                            Es = Gs(7050),
+                            Ks = Gs(1481);
+                          const bs = (0, us.memo)((function(ss) {
                             let {
-                              initialParameters: nN
-                            } = NN;
-                            const eN = (0, tN.useRef)(null),
-                              ON = (0, tN.useRef)(null),
-                              HN = (0, tN.useRef)(0),
-                              FN = (0, tN.useRef)(null),
-                              fN = nN.description,
-                              rN = nN.UO,
+                              initialParameters: ws
+                            } = ss;
+                            const Gs = (0, us.useRef)(null),
+                              ns = (0, us.useRef)(null),
+                              bs = (0, us.useRef)(0),
+                              os = (0, us.useRef)(null),
+                              Zs = ws.description,
+                              Us = ws.Sn,
                               {
-                                scale: dN,
-                                rotation: LN
-                              } = null !== nN && void 0 !== nN ? nN : {},
-                              BN = (0, uN.c)();
-                            return (0, tN.useEffect)((() => {
-                              const NN = BN.onFrame((() => {
-                                const NN = BN.getState();
-                                if (!NN.isActive || !eN.current || !ON.current) return;
-                                const nN = NN.state;
-                                if (eN.current.value = nN.progress, nN.clickCount > HN.current) {
-                                  HN.current = nN.clickCount;
-                                  const NN = ON.current;
-                                  NN.classList.add("pulse"), FN.current = setTimeout((() => {
-                                    NN.classList.remove("pulse")
+                                scale: Ps,
+                                rotation: xs
+                              } = null !== ws && void 0 !== ws ? ws : {},
+                              qs = (0, Es.c)();
+                            return (0, us.useEffect)((() => {
+                              const ss = qs.onFrame((() => {
+                                const ss = qs.getState();
+                                if (!ss.isActive || !Gs.current || !ns.current) return;
+                                const ws = ss.state;
+                                if (Gs.current.value = ws.progress, ws.clickCount > bs.current) {
+                                  bs.current = ws.clickCount;
+                                  const ss = ns.current;
+                                  ss.classList.add("pulse"), os.current = setTimeout((() => {
+                                    ss.classList.remove("pulse")
                                   }), 100)
                                 }
                               }));
                               return () => {
-                                clearTimeout(FN.current), NN()
+                                clearTimeout(os.current), ss()
                               }
-                            }), [BN]), (0, KN.jsx)(KN.Fragment, {
-                              children: (0, KN.jsxs)("div", {
+                            }), [qs]), (0, Ks.jsx)(Ks.Fragment, {
+                              children: (0, Ks.jsxs)("div", {
                                 className: "QTEProgressBarWrapper",
                                 style: {
-                                  ...null !== dN && {
-                                    "--scale": dN
+                                  ...null !== Ps && {
+                                    "--scale": Ps
                                   },
-                                  ...null !== LN && {
-                                    "--rotation": `${LN}deg`
+                                  ...null !== xs && {
+                                    "--rotation": `${xs}deg`
                                   }
                                 },
-                                children: [(0, KN.jsx)("progress", {
+                                children: [(0, Ks.jsx)("progress", {
                                   id: "catch",
                                   max: 100,
                                   className: "QTEProgressBar",
-                                  ref: eN
-                                }), (0, KN.jsx)("span", {
+                                  ref: Gs
+                                }), (0, Ks.jsx)("span", {
                                   className: "QTEProgressBarInteractionIndicator",
-                                  ref: ON,
-                                  children: (0, KN.jsx)(VN.b, {
+                                  ref: ns,
+                                  children: (0, Ks.jsx)(cs.b, {
                                     text: [{
-                                      icon: rN
+                                      icon: Us
                                     }]
                                   })
-                                }), (0, KN.jsx)("div", {
+                                }), (0, Ks.jsx)("div", {
                                   className: "QTEProgressBarDescription",
-                                  children: (0, KN.jsx)(VN.b, {
-                                    text: fN
+                                  children: (0, Ks.jsx)(cs.b, {
+                                    text: Zs
                                   })
                                 })]
                               })
                             })
                           }));
-                          var FN = eN(1354),
-                            fN = eN.n(FN);
-                          const rN = 2 * Math.PI * 90,
-                            dN = (0, tN.memo)((function(NN) {
+                          var os = Gs(1294),
+                            Zs = Gs.n(os);
+                          const Us = 2 * Math.PI * 90,
+                            Ps = (0, us.memo)((function(ss) {
                               let {
-                                initialParameters: nN
-                              } = NN;
-                              const eN = (0, tN.useRef)(null),
-                                ON = (0, tN.useRef)(null),
-                                HN = (0, tN.useRef)(null),
-                                FN = nN.label,
-                                dN = nN.icon,
-                                LN = nN.xO,
+                                initialParameters: ws
+                              } = ss;
+                              const Gs = (0, us.useRef)(null),
+                                ns = (0, us.useRef)(null),
+                                bs = (0, us.useRef)(null),
+                                os = ws.label,
+                                Ps = ws.icon,
+                                xs = ws.Wn,
                                 {
-                                  scale: BN,
-                                  rotation: jN,
-                                  aO: TN
-                                } = null !== nN && void 0 !== nN ? nN : {},
-                                hN = (0, uN.c)();
-                              return (0, tN.useEffect)((() => {
-                                const NN = hN.onFrame((() => {
-                                  var NN, nN;
-                                  const tN = hN.getState();
-                                  if (!tN.isActive || !ON.current) return;
-                                  const VN = tN.state,
-                                    uN = null !== (NN = VN.timeRemaining) && void 0 !== NN ? NN : 0,
-                                    KN = null !== (nN = VN.lO) && void 0 !== nN ? nN : 1,
-                                    FN = rN * (1 - uN / KN);
-                                  ON.current.style.strokeDashoffset = `${FN}`, eN.current && (eN.current.style.opacity = uN > 0 ? "1" : "0"), HN.current && LN && (HN.current.textContent = `${(uN/1e3).toFixed(1)}s`)
+                                  scale: qs,
+                                  rotation: ks,
+                                  Vn: Qs
+                                } = null !== ws && void 0 !== ws ? ws : {},
+                                Ms = (0, Es.c)();
+                              return (0, us.useEffect)((() => {
+                                const ss = Ms.onFrame((() => {
+                                  var ss, ws;
+                                  const us = Ms.getState();
+                                  if (!us.isActive || !ns.current) return;
+                                  const cs = us.state,
+                                    Es = null !== (ss = cs.timeRemaining) && void 0 !== ss ? ss : 0,
+                                    Ks = null !== (ws = cs.Rn) && void 0 !== ws ? ws : 1,
+                                    os = Us * (1 - Es / Ks);
+                                  ns.current.style.strokeDashoffset = `${os}`, Gs.current && (Gs.current.style.opacity = Es > 0 ? "1" : "0"), bs.current && xs && (bs.current.textContent = `${(Es/1e3).toFixed(1)}s`)
                                 }));
                                 return () => {
-                                  NN()
+                                  ss()
                                 }
-                              }), [hN, LN]), (0, KN.jsxs)("div", {
+                              }), [Ms, xs]), (0, Ks.jsxs)("div", {
                                 className: "QTETimedClick",
-                                ref: eN,
+                                ref: Gs,
                                 style: {
-                                  ...null !== BN && {
-                                    "--scale": BN
+                                  ...null !== qs && {
+                                    "--scale": qs
                                   },
-                                  ...null !== jN && {
-                                    "--rotation": `${jN}deg`
+                                  ...null !== ks && {
+                                    "--rotation": `${ks}deg`
                                   }
                                 },
-                                children: [(0, KN.jsxs)("div", {
+                                children: [(0, Ks.jsxs)("div", {
                                   className: "QTETimedClickCircleContainer",
-                                  children: [(0, KN.jsxs)("svg", {
+                                  children: [(0, Ks.jsxs)("svg", {
                                     className: "QTETimedClickCircularProgress",
                                     viewBox: "0 0 200 200",
-                                    children: [(0, KN.jsx)("circle", {
+                                    children: [(0, Ks.jsx)("circle", {
                                       className: "QTETimedClickProgressTrack",
                                       cx: "100",
                                       cy: "100",
                                       r: 90,
                                       fill: "none",
                                       strokeWidth: "12"
-                                    }), (0, KN.jsx)("circle", {
+                                    }), (0, Ks.jsx)("circle", {
                                       className: "QTETimedClickProgressArc",
                                       cx: "100",
                                       cy: "100",
@@ -6059,80 +6059,80 @@ export const modules = {
                                       fill: "none",
                                       strokeWidth: "12",
                                       strokeLinecap: "square",
-                                      strokeDasharray: rN,
-                                      ref: ON
+                                      strokeDasharray: Us,
+                                      ref: ns
                                     })]
-                                  }), (0, KN.jsx)("div", {
+                                  }), (0, Ks.jsx)("div", {
                                     className: "QTETimedClickCenterContent",
-                                    children: (0, KN.jsx)(VN.b, {
+                                    children: (0, Ks.jsx)(cs.b, {
                                       text: [{
-                                        icon: dN
+                                        icon: Ps
                                       }],
-                                      className: fN()("QTETimedClickInnerText", {
-                                        QTETimedClickBreathe: TN
+                                      className: Zs()("QTETimedClickInnerText", {
+                                        QTETimedClickBreathe: Qs
                                       })
                                     })
                                   })]
-                                }), (0, KN.jsxs)("div", {
+                                }), (0, Ks.jsxs)("div", {
                                   className: "QTETimedClickRightTextContainer",
-                                  children: [(0, KN.jsx)(VN.b, {
-                                    text: FN,
+                                  children: [(0, Ks.jsx)(cs.b, {
+                                    text: os,
                                     className: "QTETimedClickLabelText"
-                                  }), LN && (0, KN.jsx)("span", {
+                                  }), xs && (0, Ks.jsx)("span", {
                                     className: "QTETimedClickTimeText",
-                                    ref: HN
+                                    ref: bs
                                   })]
                                 })]
                               })
                             })),
-                            LN = (0, tN.memo)((function(NN) {
+                            xs = (0, us.memo)((function(ss) {
                               let {
-                                initialParameters: nN
-                              } = NN;
-                              const eN = (0, tN.useRef)(null),
-                                ON = (0, tN.useRef)(null),
-                                HN = (0, tN.useRef)(null),
-                                FN = (0, tN.useRef)(!1),
-                                fN = nN.description,
-                                rN = null === nN || void 0 === nN ? void 0 : nN.icon,
-                                dN = (0, uN.c)();
-                              return (0, tN.useEffect)((() => {
-                                const NN = dN.onFrame((() => {
-                                  const NN = dN.getState();
-                                  if (!NN.isActive) return;
-                                  const nN = NN.state;
-                                  if (eN.current) {
-                                    const NN = 100 * (nN.catchZonePosition - nN.EO / 2);
-                                    eN.current.style.left = `${NN}%`, eN.current.style.width = 100 * nN.EO + "%", nN.isCatching !== FN.current && (FN.current = nN.isCatching, nN.isCatching ? eN.current.classList.add("catching") : eN.current.classList.remove("catching"))
+                                initialParameters: ws
+                              } = ss;
+                              const Gs = (0, us.useRef)(null),
+                                ns = (0, us.useRef)(null),
+                                bs = (0, us.useRef)(null),
+                                os = (0, us.useRef)(!1),
+                                Zs = ws.description,
+                                Us = null === ws || void 0 === ws ? void 0 : ws.icon,
+                                Ps = (0, Es.c)();
+                              return (0, us.useEffect)((() => {
+                                const ss = Ps.onFrame((() => {
+                                  const ss = Ps.getState();
+                                  if (!ss.isActive) return;
+                                  const ws = ss.state;
+                                  if (Gs.current) {
+                                    const ss = 100 * (ws.catchZonePosition - ws.pn / 2);
+                                    Gs.current.style.left = `${ss}%`, Gs.current.style.width = 100 * ws.pn + "%", ws.isCatching !== os.current && (os.current = ws.isCatching, ws.isCatching ? Gs.current.classList.add("catching") : Gs.current.classList.remove("catching"))
                                   }
-                                  ON.current && (ON.current.style.left = 100 * nN.moverPosition + "%"), HN.current && (HN.current.value = nN.progress)
+                                  ns.current && (ns.current.style.left = 100 * ws.moverPosition + "%"), bs.current && (bs.current.value = ws.progress)
                                 }));
                                 return () => {
-                                  NN()
+                                  ss()
                                 }
-                              }), [dN]), (0, KN.jsxs)("div", {
+                              }), [Ps]), (0, Ks.jsxs)("div", {
                                 className: "QTEGravityBar",
-                                children: [(0, KN.jsx)("div", {
+                                children: [(0, Ks.jsx)("div", {
                                   className: "QTEGravityBarDescription",
-                                  children: (0, KN.jsx)(VN.b, {
-                                    text: fN
+                                  children: (0, Ks.jsx)(cs.b, {
+                                    text: Zs
                                   })
-                                }), (0, KN.jsx)("progress", {
+                                }), (0, Ks.jsx)("progress", {
                                   max: 100,
                                   className: "QTEGravityBarProgress",
-                                  ref: HN
-                                }), (0, KN.jsxs)("div", {
+                                  ref: bs
+                                }), (0, Ks.jsxs)("div", {
                                   className: "QTEGravityBarTrack",
-                                  children: [(0, KN.jsx)("div", {
+                                  children: [(0, Ks.jsx)("div", {
                                     className: "QTEGravityBarCatchZone",
-                                    ref: eN
-                                  }), (0, KN.jsx)("div", {
+                                    ref: Gs
+                                  }), (0, Ks.jsx)("div", {
                                     className: "QTEGravityBarMover",
-                                    ref: ON,
-                                    children: (0, KN.jsx)("span", {
-                                      children: rN && (0, KN.jsx)(VN.b, {
+                                    ref: ns,
+                                    children: (0, Ks.jsx)("span", {
+                                      children: Us && (0, Ks.jsx)(cs.b, {
                                         text: [{
-                                          icon: rN,
+                                          icon: Us,
                                           style: {
                                             fontSize: "4rem"
                                           }
@@ -6143,1073 +6143,1073 @@ export const modules = {
                                 })]
                               })
                             }));
-                          var BN = eN(742);
-                          const jN = (0, tN.memo)((function(NN) {
+                          var qs = Gs(701);
+                          const ks = (0, us.memo)((function(ss) {
                               let {
-                                initialParameters: nN
-                              } = NN;
-                              const eN = (0, tN.useRef)(null),
-                                ON = nN.label,
-                                HN = nN.nV,
+                                initialParameters: ws
+                              } = ss;
+                              const Gs = (0, us.useRef)(null),
+                                ns = ws.label,
+                                bs = ws.sc,
                                 {
-                                  icon: FN,
-                                  scale: fN,
-                                  rotation: rN
-                                } = null !== nN && void 0 !== nN ? nN : {},
-                                dN = 100 * (.5 - HN / 2),
-                                LN = 100 * HN,
-                                jN = (0, uN.c)();
-                              return (0, tN.useEffect)((() => {
-                                const NN = jN.onFrame((() => {
-                                  const NN = jN.getState();
-                                  if (!NN.isActive || !eN.current) return;
-                                  const nN = NN.state;
-                                  eN.current.style.left = 100 * nN.markerPosition + "%"
+                                  icon: os,
+                                  scale: Zs,
+                                  rotation: Us
+                                } = null !== ws && void 0 !== ws ? ws : {},
+                                Ps = 100 * (.5 - bs / 2),
+                                xs = 100 * bs,
+                                ks = (0, Es.c)();
+                              return (0, us.useEffect)((() => {
+                                const ss = ks.onFrame((() => {
+                                  const ss = ks.getState();
+                                  if (!ss.isActive || !Gs.current) return;
+                                  const ws = ss.state;
+                                  Gs.current.style.left = 100 * ws.markerPosition + "%"
                                 }));
                                 return () => {
-                                  NN()
+                                  ss()
                                 }
-                              }), [jN]), (0, KN.jsxs)("div", {
+                              }), [ks]), (0, Ks.jsxs)("div", {
                                 className: "QTEPrecisionBarWrapper",
                                 style: {
-                                  ...!(0, BN.G)(fN) && {
-                                    "--scale": fN
+                                  ...!(0, qs.H)(Zs) && {
+                                    "--scale": Zs
                                   },
-                                  ...!(0, BN.G)(rN) && {
-                                    "--rotation": `${rN}deg`
+                                  ...!(0, qs.H)(Us) && {
+                                    "--rotation": `${Us}deg`
                                   }
                                 },
-                                children: [FN && (0, KN.jsx)(VN.b, {
+                                children: [os && (0, Ks.jsx)(cs.b, {
                                   text: [{
-                                    icon: FN
+                                    icon: os
                                   }],
                                   className: "QTEPrecisionBarIcon"
-                                }), (0, KN.jsxs)("div", {
+                                }), (0, Ks.jsxs)("div", {
                                   className: "QTEPrecisionBarTrack",
-                                  children: [(0, KN.jsx)("div", {
+                                  children: [(0, Ks.jsx)("div", {
                                     className: "QTEPrecisionBarSuccessZone",
                                     style: {
-                                      left: `${dN}%`,
-                                      width: `${LN}%`
+                                      left: `${Ps}%`,
+                                      width: `${xs}%`
                                     }
-                                  }), (0, KN.jsx)("div", {
+                                  }), (0, Ks.jsx)("div", {
                                     className: "QTEPrecisionBarMarker",
-                                    ref: eN
+                                    ref: Gs
                                   })]
-                                }), (0, KN.jsx)("div", {
+                                }), (0, Ks.jsx)("div", {
                                   className: "QTEPrecisionBarLabel",
-                                  children: (0, KN.jsx)(VN.b, {
-                                    text: ON
+                                  children: (0, Ks.jsx)(cs.b, {
+                                    text: ns
                                   })
                                 })]
                               })
                             })),
-                            TN = (0, tN.memo)((function(NN) {
+                            Qs = (0, us.memo)((function(ss) {
                               let {
-                                initialParameters: nN
-                              } = NN;
-                              const eN = (0, tN.useRef)(null),
-                                [ON, HN] = (0, tN.useState)((() => new Array(nN.tV).fill("pending"))),
-                                [FN, fN] = (0, tN.useState)((() => {
-                                  const NN = nN.uV;
-                                  return (0, BN.G)(NN) || NN <= 0 ? [] : new Array(NN).fill("pending")
+                                initialParameters: ws
+                              } = ss;
+                              const Gs = (0, us.useRef)(null),
+                                [ns, bs] = (0, us.useState)((() => new Array(ws.Gc).fill("pending"))),
+                                [os, Zs] = (0, us.useState)((() => {
+                                  const ss = ws.Ec;
+                                  return (0, qs.H)(ss) || ss <= 0 ? [] : new Array(ss).fill("pending")
                                 })),
-                                rN = nN.label,
+                                Us = ws.label,
                                 {
-                                  icon: dN
-                                } = nN,
-                                LN = (0, tN.useRef)(0),
-                                jN = (0, tN.useRef)(0),
-                                TN = (0, tN.useRef)([]),
-                                hN = (0, uN.c)();
-                              return (0, tN.useEffect)((() => {
-                                const NN = hN.onFrame((() => {
-                                  const NN = hN.getState();
-                                  if (!NN.isActive || !eN.current) return;
-                                  const nN = NN.state,
-                                    tN = 30 + 60 * nN.outerCircleProgress;
-                                  if (eN.current.setAttribute("r", String(tN)), !0 === nN.lastClickResult && nN.successes > LN.current) {
-                                    eN.current.classList.remove("QTERhythmClickOuterCircle--miss"), eN.current.classList.add("QTERhythmClickOuterCircle--hit");
-                                    const NN = setTimeout((() => {
-                                      var NN;
-                                      null === (NN = eN.current) || void 0 === NN || NN.classList.remove("QTERhythmClickOuterCircle--hit")
+                                  icon: Ps
+                                } = ws,
+                                xs = (0, us.useRef)(0),
+                                ks = (0, us.useRef)(0),
+                                Qs = (0, us.useRef)([]),
+                                Ms = (0, Es.c)();
+                              return (0, us.useEffect)((() => {
+                                const ss = Ms.onFrame((() => {
+                                  const ss = Ms.getState();
+                                  if (!ss.isActive || !Gs.current) return;
+                                  const ws = ss.state,
+                                    us = 30 + 60 * ws.outerCircleProgress;
+                                  if (Gs.current.setAttribute("r", String(us)), !0 === ws.lastClickResult && ws.successes > xs.current) {
+                                    Gs.current.classList.remove("QTERhythmClickOuterCircle--miss"), Gs.current.classList.add("QTERhythmClickOuterCircle--hit");
+                                    const ss = setTimeout((() => {
+                                      var ss;
+                                      null === (ss = Gs.current) || void 0 === ss || ss.classList.remove("QTERhythmClickOuterCircle--hit")
                                     }), 200);
-                                    TN.current.push(NN)
-                                  } else if (!1 === nN.lastClickResult && nN.misses > jN.current) {
-                                    eN.current.classList.remove("QTERhythmClickOuterCircle--hit"), eN.current.classList.add("QTERhythmClickOuterCircle--miss");
-                                    const NN = setTimeout((() => {
-                                      var NN;
-                                      null === (NN = eN.current) || void 0 === NN || NN.classList.remove("QTERhythmClickOuterCircle--miss")
+                                    Qs.current.push(ss)
+                                  } else if (!1 === ws.lastClickResult && ws.misses > ks.current) {
+                                    Gs.current.classList.remove("QTERhythmClickOuterCircle--hit"), Gs.current.classList.add("QTERhythmClickOuterCircle--miss");
+                                    const ss = setTimeout((() => {
+                                      var ss;
+                                      null === (ss = Gs.current) || void 0 === ss || ss.classList.remove("QTERhythmClickOuterCircle--miss")
                                     }), 200);
-                                    TN.current.push(NN)
+                                    Qs.current.push(ss)
                                   }
-                                  nN.successes === LN.current && nN.misses === jN.current || (LN.current = nN.successes, jN.current = nN.misses, HN((NN => {
-                                    const eN = [...NN];
-                                    for (let tN = 0; tN < nN.tV; tN++) eN[tN] = tN < nN.successes ? "success" : "pending";
-                                    return eN
-                                  })), fN((NN => {
-                                    if (0 === NN.length) return NN;
-                                    const eN = [...NN];
-                                    for (let tN = 0; tN < eN.length; tN++) eN[tN] = tN < nN.misses ? "miss" : "pending";
-                                    return eN
+                                  ws.successes === xs.current && ws.misses === ks.current || (xs.current = ws.successes, ks.current = ws.misses, bs((ss => {
+                                    const Gs = [...ss];
+                                    for (let us = 0; us < ws.Gc; us++) Gs[us] = us < ws.successes ? "success" : "pending";
+                                    return Gs
+                                  })), Zs((ss => {
+                                    if (0 === ss.length) return ss;
+                                    const Gs = [...ss];
+                                    for (let us = 0; us < Gs.length; us++) Gs[us] = us < ws.misses ? "miss" : "pending";
+                                    return Gs
                                   })))
                                 }));
                                 return () => {
-                                  NN();
-                                  for (const NN of TN.current) clearTimeout(NN);
-                                  TN.current = []
+                                  ss();
+                                  for (const ss of Qs.current) clearTimeout(ss);
+                                  Qs.current = []
                                 }
-                              }), [hN]), (0, KN.jsxs)("div", {
+                              }), [Ms]), (0, Ks.jsxs)("div", {
                                 className: "QTERhythmClickWrapper",
-                                children: [(0, KN.jsx)("div", {
+                                children: [(0, Ks.jsx)("div", {
                                   className: "QTERhythmClickProgress",
-                                  children: ON.map(((NN, nN) => (0, KN.jsx)("div", {
-                                    className: "QTERhythmClickDot" + ("success" === NN ? " QTERhythmClickDot--success" : " QTERhythmClickDot--pendingSuccess")
-                                  }, nN)))
-                                }), (0, KN.jsxs)("div", {
+                                  children: ns.map(((ss, ws) => (0, Ks.jsx)("div", {
+                                    className: "QTERhythmClickDot" + ("success" === ss ? " QTERhythmClickDot--success" : " QTERhythmClickDot--pendingSuccess")
+                                  }, ws)))
+                                }), (0, Ks.jsxs)("div", {
                                   className: "QTERhythmClickCircleContainer",
-                                  children: [(0, KN.jsxs)("svg", {
+                                  children: [(0, Ks.jsxs)("svg", {
                                     className: "QTERhythmClickSvg",
                                     viewBox: "0 0 200 200",
-                                    children: [(0, KN.jsx)("circle", {
+                                    children: [(0, Ks.jsx)("circle", {
                                       className: "QTERhythmClickInnerCircle",
                                       cx: "100",
                                       cy: "100",
                                       r: 30
-                                    }), (0, KN.jsx)("circle", {
+                                    }), (0, Ks.jsx)("circle", {
                                       className: "QTERhythmClickOuterCircle",
                                       cx: "100",
                                       cy: "100",
                                       r: 90,
-                                      ref: eN
+                                      ref: Gs
                                     })]
-                                  }), dN && (0, KN.jsx)("div", {
+                                  }), Ps && (0, Ks.jsx)("div", {
                                     className: "QTERhythmClickCenterContent",
-                                    children: (0, KN.jsx)(VN.b, {
+                                    children: (0, Ks.jsx)(cs.b, {
                                       text: [{
-                                        icon: dN
+                                        icon: Ps
                                       }],
                                       className: "QTERhythmClickIcon"
                                     })
                                   })]
-                                }), FN.length > 0 && (0, KN.jsx)("div", {
+                                }), os.length > 0 && (0, Ks.jsx)("div", {
                                   className: "QTERhythmClickProgress",
-                                  children: FN.map(((NN, nN) => (0, KN.jsx)("div", {
-                                    className: "QTERhythmClickDot" + ("miss" === NN ? " QTERhythmClickDot--miss" : " QTERhythmClickDot--pendingMiss")
-                                  }, nN)))
-                                }), (0, KN.jsx)("div", {
+                                  children: os.map(((ss, ws) => (0, Ks.jsx)("div", {
+                                    className: "QTERhythmClickDot" + ("miss" === ss ? " QTERhythmClickDot--miss" : " QTERhythmClickDot--pendingMiss")
+                                  }, ws)))
+                                }), (0, Ks.jsx)("div", {
                                   className: "QTERhythmClickLabel",
-                                  children: (0, KN.jsx)(VN.b, {
-                                    text: rN
+                                  children: (0, Ks.jsx)(cs.b, {
+                                    text: Us
                                   })
                                 })]
                               })
                             }));
 
-                          function hN(NN) {
+                          function Ms(ss) {
                             let {
-                              qte: nN
-                            } = NN;
-                            switch (nN.type) {
+                              qte: ws
+                            } = ss;
+                            switch (ws.type) {
                               case "progressBar":
-                                return (0, KN.jsx)(HN, {
-                                  initialParameters: nN.parameters
+                                return (0, Ks.jsx)(bs, {
+                                  initialParameters: ws.parameters
                                 });
                               case "timedClick":
-                                return (0, KN.jsx)(dN, {
-                                  initialParameters: nN.parameters
+                                return (0, Ks.jsx)(Ps, {
+                                  initialParameters: ws.parameters
                                 });
                               case "gravityBar":
-                                return (0, KN.jsx)(LN, {
-                                  initialParameters: nN.parameters
+                                return (0, Ks.jsx)(xs, {
+                                  initialParameters: ws.parameters
                                 });
                               case "precisionBar":
-                                return (0, KN.jsx)(jN, {
-                                  initialParameters: nN.parameters
+                                return (0, Ks.jsx)(ks, {
+                                  initialParameters: ws.parameters
                                 });
                               case "rhythmClick":
-                                return (0, KN.jsx)(TN, {
-                                  initialParameters: nN.parameters
+                                return (0, Ks.jsx)(Qs, {
+                                  initialParameters: ws.parameters
                                 });
                               default:
                                 return console.warn("Unknown QTE type"), null
                             }
                           }
-                          const RN = (0, tN.memo)((function() {
-                            const [NN, nN] = (0, tN.useState)({
+                          const ls = (0, us.memo)((function() {
+                            const [ss, ws] = (0, us.useState)({
                               type: null,
                               parameters: null,
                               state: null,
                               isActive: !1
                             });
-                            return (0, ON.e)("qteStateUpdated", (NN => {
-                              nN(NN)
-                            })), NN.isActive && NN.type ? (0, KN.jsx)("div", {
+                            return (0, ns.i)("qteStateUpdated", (ss => {
+                              ws(ss)
+                            })), ss.isActive && ss.type ? (0, Ks.jsx)("div", {
                               className: "QTE",
                               "data-camera-keeper": "",
-                              children: (0, KN.jsx)(hN, {
-                                qte: NN
+                              children: (0, Ks.jsx)(Ms, {
+                                qte: ss
                               })
                             }) : null
                           }))
-                        }, 7193: (NN, nN, eN) => {
-                          eN.d(nN, {
-                            b: () => KN,
-                            c: () => HN
+                        }, 7050: (ss, ws, Gs) => {
+                          Gs.d(ws, {
+                            b: () => Ks,
+                            c: () => bs
                           });
-                          var tN = eN(77),
-                            ON = eN(1542),
-                            VN = eN(7200);
-                          const uN = {
-                              getState: () => VN.b.getCurrentState(),
-                              onFrame: ON.K
+                          var us = Gs(67),
+                            ns = Gs(1505),
+                            cs = Gs(7055);
+                          const Es = {
+                              getState: () => cs.c.getCurrentState(),
+                              onFrame: ns.S
                             },
-                            KN = (0, tN.createContext)(uN);
+                            Ks = (0, us.createContext)(Es);
 
-                          function HN() {
-                            return (0, tN.useContext)(KN)
+                          function bs() {
+                            return (0, us.useContext)(Ks)
                           }
-                        }, 7273: (NN, nN, eN) => {
-                          eN.d(nN, {
-                            c: () => MN,
-                            e: () => CN
+                        }, 7121: (ss, ws, Gs) => {
+                          Gs.d(ws, {
+                            e: () => hs,
+                            h: () => Ts
                           });
-                          var tN = eN(7275),
-                            ON = eN(435);
-                          const VN = 120,
-                            uN = 260,
-                            KN = 1.15,
-                            HN = 1.2,
-                            FN = 2,
-                            fN = 1.08,
-                            rN = .8,
-                            dN = .95,
-                            LN = 8,
-                            BN = "[\"')\\]\u300d\u300f\uff09]*",
-                            jN = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${BN}$`),
-                            TN = new RegExp(`[?\uff1f]${BN}$`),
-                            hN = new RegExp(`[!\uff01]${BN}$`),
-                            RN = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
-                            XN = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
-                            YN = new RegExp(`[${XN}]`),
-                            gN = new RegExp(`[${XN}]|[^${XN}]+`, "g"),
-                            JN = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
+                          var us = Gs(7128),
+                            ns = Gs(405);
+                          const cs = 120,
+                            Es = 260,
+                            Ks = 1.15,
+                            bs = 1.2,
+                            os = 2,
+                            Zs = 1.08,
+                            Us = .8,
+                            Ps = .95,
+                            xs = 8,
+                            qs = "[\"')\\]\u300d\u300f\uff09]*",
+                            ks = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${qs}$`),
+                            Qs = new RegExp(`[?\uff1f]${qs}$`),
+                            Ms = new RegExp(`[!\uff01]${qs}$`),
+                            ls = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
+                            Cs = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
+                            ms = new RegExp(`[${Cs}]`),
+                            gs = new RegExp(`[${Cs}]|[^${Cs}]+`, "g"),
+                            rs = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
 
-                          function iN(NN) {
-                            let nN = 2166136261;
-                            for (let eN = 0; eN < NN.length; eN++) nN ^= NN.charCodeAt(eN), nN = Math.imul(nN, 16777619);
-                            return (nN >>> 0) / 4294967295 * 2 - 1
+                          function Ds(ss) {
+                            let ws = 2166136261;
+                            for (let Gs = 0; Gs < ss.length; Gs++) ws ^= ss.charCodeAt(Gs), ws = Math.imul(ws, 16777619);
+                            return (ws >>> 0) / 4294967295 * 2 - 1
                           }
 
-                          function wN(NN) {
-                            var nN;
-                            if (YN.test(NN)) return 1;
-                            const eN = NN.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
-                              tN = eN.replace(/[^0-9]/g, "");
-                            if (tN.length > 0 && !/\p{L}/u.test(eN)) return Math.min(tN.length, 4);
-                            const ON = null !== (nN = eN.match(JN)) && void 0 !== nN ? nN : [];
-                            if (0 === ON.length) {
-                              var VN, uN;
-                              const NN = null !== (VN = null === (uN = eN.match(/\p{L}/gu)) || void 0 === uN ? void 0 : uN.length) && void 0 !== VN ? VN : 0;
-                              return 0 === NN ? 0 : Math.min(Math.max(1, Math.round(NN / 2.5)), LN)
+                          function ys(ss) {
+                            var ws;
+                            if (ms.test(ss)) return 1;
+                            const Gs = ss.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
+                              us = Gs.replace(/[^0-9]/g, "");
+                            if (us.length > 0 && !/\p{L}/u.test(Gs)) return Math.min(us.length, 4);
+                            const ns = null !== (ws = Gs.match(rs)) && void 0 !== ws ? ws : [];
+                            if (0 === ns.length) {
+                              var cs, Es;
+                              const ss = null !== (cs = null === (Es = Gs.match(/\p{L}/gu)) || void 0 === Es ? void 0 : Es.length) && void 0 !== cs ? cs : 0;
+                              return 0 === ss ? 0 : Math.min(Math.max(1, Math.round(ss / 2.5)), xs)
                             }
-                            const KN = eN.replace(/[^\p{L}]/gu, ""),
-                              HN = ON.length > 1 && "e" === ON.at(-1) && KN.endsWith("e") && !KN.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(NN.replace(/[^\p{L}]/gu, ""));
-                            return Math.min(ON.length - (HN ? 1 : 0), LN)
+                            const Ks = Gs.replace(/[^\p{L}]/gu, ""),
+                              bs = ns.length > 1 && "e" === ns.at(-1) && Ks.endsWith("e") && !Ks.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(ss.replace(/[^\p{L}]/gu, ""));
+                            return Math.min(ns.length - (bs ? 1 : 0), xs)
                           }
 
-                          function ZN(NN) {
-                            return NN.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
+                          function Fs(ss) {
+                            return ss.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
                           }
 
-                          function bN(NN) {
-                            const nN = NN.replace(/[^\p{L}]/gu, "");
-                            return nN.length >= 2 && nN === nN.toUpperCase() && nN !== nN.toLowerCase()
+                          function zs(ss) {
+                            const ws = ss.replace(/[^\p{L}]/gu, "");
+                            return ws.length >= 2 && ws === ws.toUpperCase() && ws !== ws.toLowerCase()
                           }
 
-                          function GN(NN, nN) {
-                            var eN;
-                            const LN = nN && (0, tN.k)(nN),
-                              BN = null !== (eN = null === LN || void 0 === LN ? void 0 : LN.syllableMs) && void 0 !== eN ? eN : tN.b,
-                              XN = function(NN) {
-                                const nN = [];
-                                for (const tN of (0, ON.jc)(NN))
-                                  if ("string" === typeof tN)
-                                    for (const NN of tN.split(/(\s+)/)) {
-                                      if ("" === NN) continue;
-                                      if (/^\s+$/.test(NN)) {
-                                        nN.push({
+                          function Os(ss, ws) {
+                            var Gs;
+                            const xs = ws && (0, us.j)(ws),
+                              qs = null !== (Gs = null === xs || void 0 === xs ? void 0 : xs.syllableMs) && void 0 !== Gs ? Gs : us.b,
+                              Cs = function(ss) {
+                                const ws = [];
+                                for (const us of (0, ns.gc)(ss))
+                                  if ("string" === typeof us)
+                                    for (const ss of us.split(/(\s+)/)) {
+                                      if ("" === ss) continue;
+                                      if (/^\s+$/.test(ss)) {
+                                        ws.push({
                                           kind: "space",
-                                          text: NN
+                                          text: ss
                                         });
                                         continue
                                       }
-                                      if (!YN.test(NN)) {
-                                        nN.push({
+                                      if (!ms.test(ss)) {
+                                        ws.push({
                                           kind: "word",
-                                          text: NN,
+                                          text: ss,
                                           delayMs: 0
                                         });
                                         continue
                                       }
-                                      let tN = !0;
-                                      for (const ON of null !== (eN = NN.match(gN)) && void 0 !== eN ? eN : []) {
-                                        var eN;
-                                        const NN = nN.at(-1);
-                                        tN || "word" !== (null === NN || void 0 === NN ? void 0 : NN.kind) || YN.test(ON) || /[\p{L}\p{N}]/u.test(ON) ? (tN || nN.push({
+                                      let us = !0;
+                                      for (const ns of null !== (Gs = ss.match(gs)) && void 0 !== Gs ? Gs : []) {
+                                        var Gs;
+                                        const ss = ws.at(-1);
+                                        us || "word" !== (null === ss || void 0 === ss ? void 0 : ss.kind) || ms.test(ns) || /[\p{L}\p{N}]/u.test(ns) ? (us || ws.push({
                                           kind: "space",
                                           text: "\u200b"
-                                        }), nN.push({
+                                        }), ws.push({
                                           kind: "word",
-                                          text: ON,
+                                          text: ns,
                                           delayMs: 0
-                                        }), tN = !1) : NN.text += ON
+                                        }), us = !1) : ss.text += ns
                                       }
-                                    } else nN.push({
+                                    } else ws.push({
                                       kind: "icon",
-                                      text: tN.icon,
+                                      text: us.icon,
                                       delayMs: 0
                                     });
-                                return nN
-                              }(NN),
-                              JN = [];
-                            let GN = [];
-                            for (const tN of XN) "space" !== tN.kind && (GN.push(tN), jN.test(tN.text) && (JN.push(GN), GN = []));
-                            JN.push(GN);
-                            const sN = [];
-                            let cN = 0;
-                            for (const tN of JN) {
-                              var oN, yN;
-                              const NN = null !== (oN = null === (yN = tN.at(-1)) || void 0 === yN ? void 0 : yN.text) && void 0 !== oN ? oN : "",
-                                nN = TN.test(NN),
-                                eN = hN.test(NN),
-                                ON = tN.map((NN => "word" === NN.kind ? wN(NN.text) : 1)),
-                                XN = ON.findLastIndex((NN => NN > 0));
-                              for (const [TN, hN] of tN.entries()) {
-                                const NN = "word" === hN.kind,
-                                  tN = ON[TN];
-                                hN.delayMs = cN;
-                                for (let ON = 0; LN && ON < tN; ON++) {
+                                return ws
+                              }(ss),
+                              rs = [];
+                            let Os = [];
+                            for (const us of Cs) "space" !== us.kind && (Os.push(us), ks.test(us.text) && (rs.push(Os), Os = []));
+                            rs.push(Os);
+                            const Is = [];
+                            let es = 0;
+                            for (const us of rs) {
+                              var Bs, Hs;
+                              const ss = null !== (Bs = null === (Hs = us.at(-1)) || void 0 === Hs ? void 0 : Hs.text) && void 0 !== Bs ? Bs : "",
+                                ws = Qs.test(ss),
+                                Gs = Ms.test(ss),
+                                ns = us.map((ss => "word" === ss.kind ? ys(ss.text) : 1)),
+                                Cs = ns.findLastIndex((ss => ss > 0));
+                              for (const [Qs, Ms] of us.entries()) {
+                                const ss = "word" === Ms.kind,
+                                  us = ns[Qs];
+                                Ms.delayMs = es;
+                                for (let ns = 0; xs && ns < us; ns++) {
                                   const {
-                                    intonation: VN
-                                  } = LN;
-                                  let uN = XN > 0 ? -VN.declineSemitones * (TN / XN) : 0;
-                                  uN += iN(`${ZN(hN.text)}|${ON}`) * VN.variationSemitones;
-                                  const jN = Math.min(1, VN.variationSemitones);
-                                  let RN = LN.glideSemitones,
-                                    YN = 1;
-                                  eN && (uN += VN.exclaimLiftSemitones, YN *= KN), nN && TN === XN && (uN += VN.questionRiseSemitones * (tN > 1 ? .5 + .5 * ON / (tN - 1) : 1), ON === tN - 1 && (RN = Math.abs(RN) + VN.questionRiseSemitones / 2)), NN && bN(hN.text) && (uN += FN * jN, YN *= HN), tN > 1 && 0 === ON && (uN += rN * jN, YN *= fN), sN.push({
-                                    atMs: cN + ON * BN,
-                                    semitones: uN,
-                                    glideSemitones: RN,
-                                    durationMs: ON < tN - 1 ? Math.min(LN.durationMs, BN * dN) : LN.durationMs,
-                                    level: YN
+                                    intonation: cs
+                                  } = xs;
+                                  let Es = Cs > 0 ? -cs.declineSemitones * (Qs / Cs) : 0;
+                                  Es += Ds(`${Fs(Ms.text)}|${ns}`) * cs.variationSemitones;
+                                  const ks = Math.min(1, cs.variationSemitones);
+                                  let ls = xs.glideSemitones,
+                                    ms = 1;
+                                  Gs && (Es += cs.exclaimLiftSemitones, ms *= Ks), ws && Qs === Cs && (Es += cs.questionRiseSemitones * (us > 1 ? .5 + .5 * ns / (us - 1) : 1), ns === us - 1 && (ls = Math.abs(ls) + cs.questionRiseSemitones / 2)), ss && zs(Ms.text) && (Es += os * ks, ms *= bs), us > 1 && 0 === ns && (Es += Us * ks, ms *= Zs), Is.push({
+                                    atMs: es + ns * qs,
+                                    semitones: Es,
+                                    glideSemitones: ls,
+                                    durationMs: ns < us - 1 ? Math.min(xs.durationMs, qs * Ps) : xs.durationMs,
+                                    level: ms
                                   })
                                 }
-                                cN += tN * BN + (jN.test(hN.text) ? uN : RN.test(hN.text) ? VN : 0)
+                                es += us * qs + (ks.test(Ms.text) ? Es : ls.test(Ms.text) ? cs : 0)
                               }
                             }
                             return {
-                              pieces: XN.map((NN => "space" === NN.kind ? NN : "icon" === NN.kind ? {
+                              pieces: Cs.map((ss => "space" === ss.kind ? ss : "icon" === ss.kind ? {
                                 kind: "icon",
-                                icon: NN.text,
-                                delayMs: NN.delayMs
+                                icon: ss.text,
+                                delayMs: ss.delayMs
                               } : {
                                 kind: "word",
-                                text: NN.text,
-                                delayMs: NN.delayMs
+                                text: ss.text,
+                                delayMs: ss.delayMs
                               })),
-                              blips: sN
+                              blips: Is
                             }
                           }
-                          var sN = eN(1441),
-                            cN = eN(1485),
-                            oN = eN(2435);
+                          var Is = Gs(1389),
+                            es = Gs(1436),
+                            Bs = Gs(2314);
 
-                          function yN(NN) {
-                            if ("string" === typeof NN) return NN;
-                            const nN = cN.f.get().getCurrentLanguageCode();
-                            return (0, sN.r)(nN, NN.translationKey, (0, sN.n)(NN.params, oN.d.shown))
+                          function Hs(ss) {
+                            if ("string" === typeof ss) return ss;
+                            const ws = es.f.get().getCurrentLanguageCode();
+                            return (0, Is.w)(ws, ss.translationKey, (0, Is.u)(ss.params, Bs.b.shown))
                           }
 
-                          function CN(NN) {
-                            const nN = void 0 === NN.voice ? null : (0, tN.n)(NN.voice),
-                              eN = nN && (0, tN.k)(nN);
+                          function Ts(ss) {
+                            const ws = void 0 === ss.voice ? null : (0, us.m)(ss.voice),
+                              Gs = ws && (0, us.j)(ws);
                             return {
-                              plan: GN(yN(NN.line), eN),
-                              synth: eN
+                              plan: Os(Hs(ss.line), Gs),
+                              synth: Gs
                             }
                           }
 
-                          function MN(NN) {
-                            const nN = [];
-                            let eN = [];
-                            for (const [ON, VN] of NN.entries()) {
-                              var tN;
-                              "space" === VN.kind && (" " !== VN.text || "icon" !== (null === (tN = NN[ON + 1]) || void 0 === tN ? void 0 : tN.kind)) ? (eN.length > 0 && nN.push(eN), nN.push([VN]), eN = []) : eN.push(VN)
+                          function hs(ss) {
+                            const ws = [];
+                            let Gs = [];
+                            for (const [ns, cs] of ss.entries()) {
+                              var us;
+                              "space" === cs.kind && (" " !== cs.text || "icon" !== (null === (us = ss[ns + 1]) || void 0 === us ? void 0 : us.kind)) ? (Gs.length > 0 && ws.push(Gs), ws.push([cs]), Gs = []) : Gs.push(cs)
                             }
-                            return eN.length > 0 && nN.push(eN), nN
+                            return Gs.length > 0 && ws.push(Gs), ws
                           }
-                        }, 7279: (NN, nN, eN) => {
-                          eN.d(nN, {
-                            d: () => fN,
-                            h: () => rN
+                        }, 7136: (ss, ws, Gs) => {
+                          Gs.d(ws, {
+                            c: () => Zs,
+                            d: () => Us
                           });
-                          var tN = eN(7287),
-                            ON = eN(21);
-                          const VN = .25,
-                            uN = .85,
-                            KN = .02,
-                            HN = .01;
+                          var us = Gs(7143),
+                            ns = Gs(22);
+                          const cs = .25,
+                            Es = .85,
+                            Ks = .02,
+                            bs = .01;
 
-                          function FN(NN, nN, eN, tN, ON, VN, KN) {
+                          function os(ss, ws, Gs, us, ns, cs, Ks) {
                             const {
-                              waveform: HN,
-                              pitchHz: FN,
-                              attackMs: fN,
-                              releaseMs: rN,
-                              lowpassHz: dN
-                            } = eN, LN = ON + tN.durationMs / 1e3, BN = FN * 2 ** (tN.semitones / 12), jN = NN.createOscillator();
-                            jN.type = HN, jN.frequency.setValueAtTime(BN, ON), jN.frequency.exponentialRampToValueAtTime(BN * 2 ** (tN.glideSemitones / 12), LN);
-                            const TN = ON + Math.min(fN, tN.durationMs) / 1e3,
-                              hN = NN.createGain();
-                            hN.gain.setValueAtTime(0, ON), hN.gain.linearRampToValueAtTime(VN, TN), hN.gain.linearRampToValueAtTime(VN * uN, Math.max(TN, LN - rN / 1e3)), hN.gain.linearRampToValueAtTime(0, LN);
-                            const RN = [jN];
-                            if (null !== dN) {
-                              const nN = NN.createBiquadFilter();
-                              nN.type = "lowpass", nN.frequency.value = dN, RN.push(nN)
+                              waveform: bs,
+                              pitchHz: os,
+                              attackMs: Zs,
+                              releaseMs: Us,
+                              lowpassHz: Ps
+                            } = Gs, xs = ns + us.durationMs / 1e3, qs = os * 2 ** (us.semitones / 12), ks = ss.createOscillator();
+                            ks.type = bs, ks.frequency.setValueAtTime(qs, ns), ks.frequency.exponentialRampToValueAtTime(qs * 2 ** (us.glideSemitones / 12), xs);
+                            const Qs = ns + Math.min(Zs, us.durationMs) / 1e3,
+                              Ms = ss.createGain();
+                            Ms.gain.setValueAtTime(0, ns), Ms.gain.linearRampToValueAtTime(cs, Qs), Ms.gain.linearRampToValueAtTime(cs * Es, Math.max(Qs, xs - Us / 1e3)), Ms.gain.linearRampToValueAtTime(0, xs);
+                            const ls = [ks];
+                            if (null !== Ps) {
+                              const ws = ss.createBiquadFilter();
+                              ws.type = "lowpass", ws.frequency.value = Ps, ls.push(ws)
                             }
-                            RN.push(hN, nN);
-                            for (let uN = 1; uN < RN.length; uN++) RN[uN - 1].connect(RN[uN]);
-                            return jN.onended = () => {
-                              for (const NN of RN.slice(0, -1)) NN.disconnect();
-                              KN()
-                            }, jN.start(ON), jN.stop(LN), jN
+                            ls.push(Ms, ws);
+                            for (let Es = 1; Es < ls.length; Es++) ls[Es - 1].connect(ls[Es]);
+                            return ks.onended = () => {
+                              for (const ss of ls.slice(0, -1)) ss.disconnect();
+                              Ks()
+                            }, ks.start(ns), ks.stop(xs), ks
                           }
 
-                          function fN(NN, nN, eN, tN, ON, uN) {
-                            if (0 === tN.length) return uN(), () => {};
-                            const fN = VN * eN.volume * ON,
-                              rN = NN.createGain();
-                            rN.connect(nN);
-                            const dN = NN.currentTime + KN,
-                              LN = new Set;
-                            for (const VN of tN) {
-                              const nN = FN(NN, rN, eN, VN, dN + VN.atMs / 1e3, fN * VN.level, (() => {
-                                LN.delete(nN), 0 === LN.size && (rN.disconnect(), uN())
+                          function Zs(ss, ws, Gs, us, ns, Es) {
+                            if (0 === us.length) return Es(), () => {};
+                            const Zs = cs * Gs.volume * ns,
+                              Us = ss.createGain();
+                            Us.connect(ws);
+                            const Ps = ss.currentTime + Ks,
+                              xs = new Set;
+                            for (const cs of us) {
+                              const ws = os(ss, Us, Gs, cs, Ps + cs.atMs / 1e3, Zs * cs.level, (() => {
+                                xs.delete(ws), 0 === xs.size && (Us.disconnect(), Es())
                               }));
-                              LN.add(nN)
+                              xs.add(ws)
                             }
                             return () => {
-                              const nN = NN.currentTime;
-                              rN.gain.setTargetAtTime(0, nN, HN);
-                              for (const NN of LN) try {
-                                NN.stop(nN + 5 * HN)
+                              const ws = ss.currentTime;
+                              Us.gain.setTargetAtTime(0, ws, bs);
+                              for (const ss of xs) try {
+                                ss.stop(ws + 5 * bs)
                               } catch {}
                             }
                           }
 
-                          function rN(NN, nN) {
-                            var eN;
-                            const VN = tN.Howler.ctx,
-                              uN = tN.Howler.masterGain;
-                            if (!VN || !uN || !ON.d.get("soundOnFromAd")) return () => {};
-                            const KN = tN.Howler;
-                            return null === (eN = KN._autoResume) || void 0 === eN || eN.call(KN), fN(VN, uN, NN, nN, ON.d.get("soundVolume"), (() => {
-                              var NN;
-                              null === (NN = KN._autoSuspend) || void 0 === NN || NN.call(KN)
+                          function Us(ss, ws) {
+                            var Gs;
+                            const cs = us.Howler.ctx,
+                              Es = us.Howler.masterGain;
+                            if (!cs || !Es || !ns.e.get("soundOnFromAd")) return () => {};
+                            const Ks = us.Howler;
+                            return null === (Gs = Ks._autoResume) || void 0 === Gs || Gs.call(Ks), Zs(cs, Es, ss, ws, ns.e.get("soundVolume"), (() => {
+                              var ss;
+                              null === (ss = Ks._autoSuspend) || void 0 === ss || ss.call(Ks)
                             }))
                           }
-                        }, 7245: (NN, nN, eN) => {
-                          eN.d(nN, {
-                            d: () => KN,
-                            h: () => ON,
-                            l: () => HN,
-                            n: () => uN,
-                            q: () => VN
+                        }, 7099: (ss, ws, Gs) => {
+                          Gs.d(ws, {
+                            c: () => Ks,
+                            f: () => ns,
+                            i: () => bs,
+                            l: () => Es,
+                            o: () => cs
                           });
-                          var tN = eN(7243);
-                          const ON = {
+                          var us = Gs(7095);
+                          const ns = {
                               name: "ChatGPT",
                               url: "https://chatgpt.com/?hints=search&q="
                             },
-                            VN = {
+                            cs = {
                               name: "Claude",
                               url: "https://claude.ai/new?q="
                             },
-                            uN = `${tN.j} lists every page of the Bloxd Code API docs.`;
+                            Es = `${us.i} lists every page of the Bloxd Code API docs.`;
 
-                          function KN(NN, nN) {
-                            return `${NN.url}${encodeURIComponent(nN.toWellFormed())}`
+                          function Ks(ss, ws) {
+                            return `${ss.url}${encodeURIComponent(ws.toWellFormed())}`
                           }
 
-                          function HN(NN) {
-                            const nN = KN(ON, NN);
-                            return nN.length <= 3e4 ? {
-                              url: nN,
+                          function bs(ss) {
+                            const ws = Ks(ns, ss);
+                            return ws.length <= 3e4 ? {
+                              url: ws,
                               sendsPrompt: !0
                             } : {
-                              url: new URL(ON.url).origin,
+                              url: new URL(ns.url).origin,
                               sendsPrompt: !1
                             }
                           }
-                        }, 7253: (NN, nN, eN) => {
-                          function tN(NN) {
-                            return `#${[0,1,2].map((nN=>Math.round(Math.min(255,Math.max(0,NN[nN]))).toString(16).padStart(2,"0"))).join("")}`
+                        }, 7103: (ss, ws, Gs) => {
+                          function us(ss) {
+                            return `#${[0,1,2].map((ws=>Math.round(Math.min(255,Math.max(0,ss[ws]))).toString(16).padStart(2,"0"))).join("")}`
                           }
 
-                          function ON(NN) {
-                            return [parseInt(NN.slice(1, 3), 16), parseInt(NN.slice(3, 5), 16), parseInt(NN.slice(5, 7), 16)]
+                          function ns(ss) {
+                            return [parseInt(ss.slice(1, 3), 16), parseInt(ss.slice(3, 5), 16), parseInt(ss.slice(5, 7), 16)]
                           }
-                          eN.d(nN, {
-                            b: () => ON,
-                            f: () => tN
+                          Gs.d(ws, {
+                            b: () => ns,
+                            d: () => us
                           })
-                        }, 7287: (NN, nN, eN) => {
-                          eN.r(nN), eN.d(nN, {
-                            Howl: () => ON.Howl,
-                            Howler: () => ON.Howler,
-                            howlerOutput: () => HN,
-                            howlerResumed: () => iN,
-                            musicOutput: () => YN,
-                            readyAudioContext: () => ZN,
-                            resumeHowler: () => JN,
-                            whenAudioOutput: () => TN
+                        }, 7143: (ss, ws, Gs) => {
+                          Gs.r(ws), Gs.d(ws, {
+                            Howl: () => ns.Howl,
+                            Howler: () => ns.Howler,
+                            howlerOutput: () => bs,
+                            howlerResumed: () => Ds,
+                            musicOutput: () => ms,
+                            readyAudioContext: () => Fs,
+                            resumeHowler: () => rs,
+                            whenAudioOutput: () => Qs
                           });
-                          var tN, ON = eN(7289),
-                            VN = eN(5911),
-                            uN = eN(6675);
-                          const KN = ON.Howler,
-                            HN = KN;
+                          var us, ns = Gs(7147),
+                            cs = Gs(5767),
+                            Es = Gs(6523);
+                          const Ks = ns.Howler,
+                            bs = Ks;
 
-                          function FN() {
-                            var NN, nN;
-                            if (KN.ctx || !KN.usingWebAudio || "undefined" === typeof AudioContext || !(0, uN.j)()) return;
-                            const eN = navigator.audioSession;
-                            let tN;
-                            "auto" === (null === eN || void 0 === eN ? void 0 : eN.type) && (eN.type = "ambient");
+                          function os() {
+                            var ss, ws;
+                            if (Ks.ctx || !Ks.usingWebAudio || "undefined" === typeof AudioContext || !(0, Es.l)()) return;
+                            const Gs = navigator.audioSession;
+                            let us;
+                            "auto" === (null === Gs || void 0 === Gs ? void 0 : Gs.type) && (Gs.type = "ambient");
                             try {
-                              tN = new AudioContext({
+                              us = new AudioContext({
                                 sampleRate: 44100
                               })
                             } catch {
                               return
                             }
-                            const ON = tN.createGain();
-                            ON.gain.setValueAtTime(KN._muted ? 0 : null !== (NN = KN._volume) && void 0 !== NN ? NN : 1, tN.currentTime), ON.connect(tN.destination), KN.ctx = tN, KN.masterGain = ON, null === (nN = KN._setup) || void 0 === nN || nN.call(KN)
+                            const ns = us.createGain();
+                            ns.gain.setValueAtTime(Ks._muted ? 0 : null !== (ss = Ks._volume) && void 0 !== ss ? ss : 1, us.currentTime), ns.connect(us.destination), Ks.ctx = us, Ks.masterGain = ns, null === (ws = Ks._setup) || void 0 === ws || ws.call(Ks)
                           }
-                          KN._mobileUnloaded = !0;
-                          const fN = KN.volume.bind(ON.Howler);
-                          KN.volume = function() {
-                            return FN(), fN(...arguments)
+                          Ks._mobileUnloaded = !0;
+                          const Zs = Ks.volume.bind(ns.Howler);
+                          Ks.volume = function() {
+                            return os(), Zs(...arguments)
                           };
-                          const rN = KN.mute.bind(ON.Howler);
-                          KN.mute = NN => (FN(), rN(NN));
-                          const dN = ON.Howl.prototype,
-                            LN = dN.init;
-                          dN.init = function(NN) {
-                            return FN(), LN.call(this, NN)
+                          const Us = Ks.mute.bind(ns.Howler);
+                          Ks.mute = ss => (os(), Us(ss));
+                          const Ps = ns.Howl.prototype,
+                            xs = Ps.init;
+                          Ps.init = function(ss) {
+                            return os(), xs.call(this, ss)
                           };
-                          let BN = [];
-                          const jN = KN._setup;
+                          let qs = [];
+                          const ks = Ks._setup;
 
-                          function TN(NN) {
-                            KN.ctx && KN.masterGain ? NN() : BN.push(NN)
+                          function Qs(ss) {
+                            Ks.ctx && Ks.masterGain ? ss() : qs.push(ss)
                           }
 
-                          function hN() {
-                            for (; KN._html5AudioPool.length < KN.html5PoolSize;) {
-                              const NN = new Audio;
-                              NN._unlocked = !0, KN._releaseHtml5Audio(NN)
+                          function Ms() {
+                            for (; Ks._html5AudioPool.length < Ks.html5PoolSize;) {
+                              const ss = new Audio;
+                              ss._unlocked = !0, Ks._releaseHtml5Audio(ss)
                             }
-                            for (const nN of KN._howls)
-                              if (!nN._webAudio)
-                                for (const eN of nN._getSoundIds()) {
-                                  var NN;
-                                  const tN = null === (NN = nN._soundById(eN)) || void 0 === NN ? void 0 : NN._node;
-                                  tN && !tN._unlocked && (tN._unlocked = !0, tN.load())
+                            for (const ws of Ks._howls)
+                              if (!ws._webAudio)
+                                for (const Gs of ws._getSoundIds()) {
+                                  var ss;
+                                  const us = null === (ss = ws._soundById(Gs)) || void 0 === ss ? void 0 : ss._node;
+                                  us && !us._unlocked && (us._unlocked = !0, us.load())
                                 }
                           }
-                          KN._setup = function() {
-                            if (null === jN || void 0 === jN || jN.call(this), KN.ctx && KN.masterGain && BN.length > 0) {
-                              const nN = BN;
-                              BN = [];
-                              for (const eN of nN) try {
-                                eN()
-                              } catch (NN) {
-                                console.error("Audio output waiter failed", NN)
+                          Ks._setup = function() {
+                            if (null === ks || void 0 === ks || ks.call(this), Ks.ctx && Ks.masterGain && qs.length > 0) {
+                              const ws = qs;
+                              qs = [];
+                              for (const Gs of ws) try {
+                                Gs()
+                              } catch (ss) {
+                                console.error("Audio output waiter failed", ss)
                               }
                             }
-                          }, (0, uN.j)() && (KN._unlockAudio = () => {
-                            const NN = KN.ctx;
-                            if (KN._audioUnlocked || !NN) return;
-                            KN.autoUnlock = !1;
-                            const nN = NN.createBuffer(1, 1, 22050);
-                            KN._scratchBuffer = nN;
-                            const eN = new AbortController;
-                            let tN = "afterPaint";
-                            const ON = () => {
-                                var tN;
-                                if (KN._audioUnlocked) return;
-                                null === (tN = KN._autoResume) || void 0 === tN || tN.call(KN);
-                                const ON = NN.createBufferSource();
-                                ON.buffer = nN, ON.connect(NN.destination), ON.start(0), NN.resume().catch((() => {})), ON.onended = () => {
-                                  ON.disconnect(0), KN._audioUnlocked = !0, eN.abort();
-                                  for (const NN of KN._howls) NN._emit("unlock")
+                          }, (0, Es.l)() && (Ks._unlockAudio = () => {
+                            const ss = Ks.ctx;
+                            if (Ks._audioUnlocked || !ss) return;
+                            Ks.autoUnlock = !1;
+                            const ws = ss.createBuffer(1, 1, 22050);
+                            Ks._scratchBuffer = ws;
+                            const Gs = new AbortController;
+                            let us = "afterPaint";
+                            const ns = () => {
+                                var us;
+                                if (Ks._audioUnlocked) return;
+                                null === (us = Ks._autoResume) || void 0 === us || us.call(Ks);
+                                const ns = ss.createBufferSource();
+                                ns.buffer = ws, ns.connect(ss.destination), ns.start(0), ss.resume().catch((() => {})), ns.onended = () => {
+                                  ns.disconnect(0), Ks._audioUnlocked = !0, Gs.abort();
+                                  for (const ss of Ks._howls) ss._emit("unlock")
                                 }
                               },
-                              HN = () => {
-                                hN(), ON()
+                              bs = () => {
+                                Ms(), ns()
                               },
-                              FN = nN => {
-                                if (hN(), "inTap" === tN) {
-                                  if ("running" === NN.state) return;
-                                  console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), ON()
-                                } else "afterPaint" === tN && (tN = "queued", (0, VN.b)(nN.timeStamp, (() => {
-                                  tN = "inTap", ON()
+                              os = ws => {
+                                if (Ms(), "inTap" === us) {
+                                  if ("running" === ss.state) return;
+                                  console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), ns()
+                                } else "afterPaint" === us && (us = "queued", (0, cs.b)(ws.timeStamp, (() => {
+                                  us = "inTap", ns()
                                 })))
                               };
-                            for (const VN of ["touchstart", "touchend"]) document.addEventListener(VN, HN, {
+                            for (const cs of ["touchstart", "touchend"]) document.addEventListener(cs, bs, {
                               capture: !0,
-                              signal: eN.signal
+                              signal: Gs.signal
                             });
-                            for (const VN of uN.b) document.addEventListener(VN, FN, {
+                            for (const cs of Es.d) document.addEventListener(cs, os, {
                               capture: !0,
-                              signal: eN.signal
+                              signal: Gs.signal
                             })
                           });
-                          let RN = 0;
-                          const XN = null === (tN = KN._autoSuspend) || void 0 === tN ? void 0 : tN.bind(ON.Howler);
+                          let ls = 0;
+                          const Cs = null === (us = Ks._autoSuspend) || void 0 === us ? void 0 : us.bind(ns.Howler);
 
-                          function YN() {
-                            ZN();
+                          function ms() {
+                            Fs();
                             const {
-                              ctx: NN,
-                              masterGain: nN
-                            } = KN;
-                            return NN && nN ? {
-                              ctx: NN,
-                              destination: nN,
-                              holdAwake: NN => {
-                                var nN, eN;
-                                (RN += NN ? 1 : -1, NN) ? null === (nN = KN._autoResume) || void 0 === nN || nN.call(KN): null === (eN = KN._autoSuspend) || void 0 === eN || eN.call(KN)
+                              ctx: ss,
+                              masterGain: ws
+                            } = Ks;
+                            return ss && ws ? {
+                              ctx: ss,
+                              destination: ws,
+                              holdAwake: ss => {
+                                var ws, Gs;
+                                (ls += ss ? 1 : -1, ss) ? null === (ws = Ks._autoResume) || void 0 === ws || ws.call(Ks): null === (Gs = Ks._autoSuspend) || void 0 === Gs || Gs.call(Ks)
                               },
                               sleep: () => {
-                                var nN;
-                                if (RN > 0 || "suspending" === KN.state || "running" !== NN.state) return;
-                                gN(), null === (nN = KN._autoSuspend) || void 0 === nN || nN.call(KN);
-                                const eN = KN._suspendTimer;
-                                if (null === eN || void 0 === eN) return;
-                                clearTimeout(eN), KN._suspendTimer = null, KN.state = "suspending";
-                                const tN = () => {
-                                  var NN, nN;
-                                  (KN.state = "suspended", KN._resumeAfterSuspend) && (delete KN._resumeAfterSuspend, null === (NN = KN._autoResume) || void 0 === NN || NN.call(KN), null === (nN = KN._autoSuspend) || void 0 === nN || nN.call(KN))
+                                var ws;
+                                if (ls > 0 || "suspending" === Ks.state || "running" !== ss.state) return;
+                                gs(), null === (ws = Ks._autoSuspend) || void 0 === ws || ws.call(Ks);
+                                const Gs = Ks._suspendTimer;
+                                if (null === Gs || void 0 === Gs) return;
+                                clearTimeout(Gs), Ks._suspendTimer = null, Ks.state = "suspending";
+                                const us = () => {
+                                  var ss, ws;
+                                  (Ks.state = "suspended", Ks._resumeAfterSuspend) && (delete Ks._resumeAfterSuspend, null === (ss = Ks._autoResume) || void 0 === ss || ss.call(Ks), null === (ws = Ks._autoSuspend) || void 0 === ws || ws.call(Ks))
                                 };
-                                NN.suspend().then(tN, tN)
+                                ss.suspend().then(us, us)
                               },
-                              wake: JN
+                              wake: rs
                             } : null
                           }
 
-                          function gN() {
-                            KN._suspendTimer && (clearTimeout(KN._suspendTimer), KN._suspendTimer = null)
+                          function gs() {
+                            Ks._suspendTimer && (clearTimeout(Ks._suspendTimer), Ks._suspendTimer = null)
                           }
 
-                          function JN() {
-                            const NN = KN.ctx;
-                            if (NN && "running" !== NN.state) {
-                              if ("suspending" === KN.state) return KN._resumeAfterSuspend = !0, void NN.resume().catch((() => {}));
-                              gN(), NN.resume().then(wN, (() => {}))
+                          function rs() {
+                            const ss = Ks.ctx;
+                            if (ss && "running" !== ss.state) {
+                              if ("suspending" === Ks.state) return Ks._resumeAfterSuspend = !0, void ss.resume().catch((() => {}));
+                              gs(), ss.resume().then(ys, (() => {}))
                             }
                           }
 
-                          function iN() {
-                            "suspending" !== KN.state ? wN() : KN._resumeAfterSuspend = !0
+                          function Ds() {
+                            "suspending" !== Ks.state ? ys() : Ks._resumeAfterSuspend = !0
                           }
 
-                          function wN() {
-                            var NN;
-                            KN.state = "running";
-                            for (const nN of KN._howls) nN._emit("resume");
-                            null === (NN = KN._autoSuspend) || void 0 === NN || NN.call(KN)
+                          function ys() {
+                            var ss;
+                            Ks.state = "running";
+                            for (const ws of Ks._howls) ws._emit("resume");
+                            null === (ss = Ks._autoSuspend) || void 0 === ss || ss.call(Ks)
                           }
 
-                          function ZN() {
-                            var NN;
-                            (KN.volume(), KN.ctx && KN.autoUnlock) && (null === (NN = KN._unlockAudio) || void 0 === NN || NN.call(KN))
+                          function Fs() {
+                            var ss;
+                            (Ks.volume(), Ks.ctx && Ks.autoUnlock) && (null === (ss = Ks._unlockAudio) || void 0 === ss || ss.call(Ks))
                           }
-                          XN && (KN._autoSuspend = () => RN > 0 ? ON.Howler : XN())
-                        }, 7171: (NN, nN, eN) => {
-                          eN.d(nN, {
-                            c: () => tN,
-                            d: () => uN,
-                            g: () => TN,
-                            k: () => jN,
-                            l: () => KN,
-                            n: () => ON,
-                            p: () => VN,
-                            s: () => BN,
-                            u: () => LN,
-                            y: () => dN
+                          Cs && (Ks._autoSuspend = () => ls > 0 ? ns.Howler : Cs())
+                        }, 7030: (ss, ws, Gs) => {
+                          Gs.d(ws, {
+                            b: () => us,
+                            d: () => Es,
+                            h: () => Qs,
+                            l: () => ks,
+                            n: () => Ks,
+                            p: () => ns,
+                            s: () => cs,
+                            w: () => qs,
+                            x: () => xs,
+                            y: () => Ps
                           });
-                          const tN = /\[([^\]]+)\]\((#[^)]+|[^)\s]+)\)/g;
+                          const us = /\[([^\]]+)\]\((#[^)]+|[^)\s]+)\)/g;
 
-                          function ON(NN) {
+                          function ns(ss) {
                             try {
-                              return decodeURIComponent(NN.slice(1))
+                              return decodeURIComponent(ss.slice(1))
                             } catch {
-                              return NN.slice(1)
+                              return ss.slice(1)
                             }
                           }
 
-                          function VN(NN) {
-                            return NN.replace(/`/g, "").trim().replace(/[^\w{}$-]+/g, "-").replace(/^-+|-+$/g, "")
+                          function cs(ss) {
+                            return ss.replace(/`/g, "").trim().replace(/[^\w{}$-]+/g, "-").replace(/^-+|-+$/g, "")
                           }
-                          const uN = new RegExp(`${/(`{1,2})(.+?)\1(?!`)|\*\*(.+?)\*\*|/.source}${tN.source}`, "g");
+                          const Es = new RegExp(`${/(`{1,2})(.+?)\1(?!`)|\*\*(.+?)\*\*|/.source}${us.source}`, "g");
 
-                          function KN(NN, nN) {
-                            return 2 === NN.length ? nN.replace(/^ (.*) $/, "$1") : nN
-                          }
-
-                          function HN(NN) {
-                            return "" === NN.trim()
+                          function Ks(ss, ws) {
+                            return 2 === ss.length ? ws.replace(/^ (.*) $/, "$1") : ws
                           }
 
-                          function FN(NN) {
-                            const nN = [];
-                            for (const eN of NN.trim().replace(/^\|/, "").replace(/\|$/, "").split("|")) nN.length > 0 && nN[nN.length - 1].endsWith("\\") ? nN[nN.length - 1] += `|${eN}` : nN.push(eN);
-                            return nN.map((NN => NN.trim().replaceAll("\\|", "|")))
+                          function bs(ss) {
+                            return "" === ss.trim()
                           }
-                          const fN = /^([ \t]*)([-*]|\d+\.)[ \t]+(.*)$/;
 
-                          function rN(NN) {
-                            const nN = [],
-                              eN = [{
+                          function os(ss) {
+                            const ws = [];
+                            for (const Gs of ss.trim().replace(/^\|/, "").replace(/\|$/, "").split("|")) ws.length > 0 && ws[ws.length - 1].endsWith("\\") ? ws[ws.length - 1] += `|${Gs}` : ws.push(Gs);
+                            return ws.map((ss => ss.trim().replaceAll("\\|", "|")))
+                          }
+                          const Zs = /^([ \t]*)([-*]|\d+\.)[ \t]+(.*)$/;
+
+                          function Us(ss) {
+                            const ws = [],
+                              Gs = [{
                                 indent: -1,
-                                items: nN
+                                items: ws
                               }];
-                            let tN = null;
-                            for (const ON of NN) {
-                              const NN = ON.match(fN);
-                              if (!NN) {
-                                tN && (tN.text += ` ${ON.trim()}`);
+                            let us = null;
+                            for (const ns of ss) {
+                              const ss = ns.match(Zs);
+                              if (!ss) {
+                                us && (us.text += ` ${ns.trim()}`);
                                 continue
                               }
-                              const nN = NN[1].replace(/\t/g, "  ").length;
-                              for (; nN <= eN[eN.length - 1].indent;) eN.pop();
-                              tN = {
-                                text: NN[3].trim(),
+                              const ws = ss[1].replace(/\t/g, "  ").length;
+                              for (; ws <= Gs[Gs.length - 1].indent;) Gs.pop();
+                              us = {
+                                text: ss[3].trim(),
                                 children: []
-                              }, eN[eN.length - 1].items.push(tN), eN.push({
-                                indent: nN,
-                                items: tN.children
+                              }, Gs[Gs.length - 1].items.push(us), Gs.push({
+                                indent: ws,
+                                items: us.children
                               })
                             }
-                            return nN
+                            return ws
                           }
 
-                          function dN(NN) {
-                            const nN = NN.replace(/\r\n/g, "\n").split("\n"),
-                              eN = [];
-                            let tN = 0;
-                            for (; tN < nN.length;) {
-                              const NN = nN[tN];
-                              if (HN(NN)) {
-                                tN++;
+                          function Ps(ss) {
+                            const ws = ss.replace(/\r\n/g, "\n").split("\n"),
+                              Gs = [];
+                            let us = 0;
+                            for (; us < ws.length;) {
+                              const ss = ws[us];
+                              if (bs(ss)) {
+                                us++;
                                 continue
                               }
-                              const ON = NN.match(/^\s*```\s*(\w*)\s*$/);
-                              if (ON) {
-                                const NN = [];
-                                for (tN++; tN < nN.length && !/^\s*```\s*$/.test(nN[tN]);) NN.push(nN[tN]), tN++;
-                                tN++, eN.push({
+                              const ns = ss.match(/^\s*```\s*(\w*)\s*$/);
+                              if (ns) {
+                                const ss = [];
+                                for (us++; us < ws.length && !/^\s*```\s*$/.test(ws[us]);) ss.push(ws[us]), us++;
+                                us++, Gs.push({
                                   kind: "code",
-                                  lang: ON[1] || "text",
-                                  code: NN.join("\n").replace(/\s+$/, "")
+                                  lang: ns[1] || "text",
+                                  code: ss.join("\n").replace(/\s+$/, "")
                                 });
                                 continue
                               }
-                              const uN = NN.match(/^(#{1,6})\s+(.+?)\s*#*$/);
-                              if (uN) {
-                                const NN = uN[2].trim();
-                                eN.push({
+                              const Es = ss.match(/^(#{1,6})\s+(.+?)\s*#*$/);
+                              if (Es) {
+                                const ss = Es[2].trim();
+                                Gs.push({
                                   kind: "heading",
-                                  level: uN[1].length,
-                                  text: NN,
-                                  anchor: VN(NN)
-                                }), tN++;
+                                  level: Es[1].length,
+                                  text: ss,
+                                  anchor: cs(ss)
+                                }), us++;
                                 continue
                               }
-                              if (/^\s*(-{3,}|\*{3,})\s*$/.test(NN)) {
-                                eN.push({
+                              if (/^\s*(-{3,}|\*{3,})\s*$/.test(ss)) {
+                                Gs.push({
                                   kind: "rule"
-                                }), tN++;
+                                }), us++;
                                 continue
                               }
-                              if (NN.trim().startsWith("|") && tN + 1 < nN.length && /^\s*\|[\s:|-]+\|\s*$/.test(nN[tN + 1])) {
-                                const ON = FN(NN),
-                                  VN = [];
-                                for (tN += 2; tN < nN.length && nN[tN].trim().startsWith("|");) VN.push(FN(nN[tN])), tN++;
-                                eN.push({
+                              if (ss.trim().startsWith("|") && us + 1 < ws.length && /^\s*\|[\s:|-]+\|\s*$/.test(ws[us + 1])) {
+                                const ns = os(ss),
+                                  cs = [];
+                                for (us += 2; us < ws.length && ws[us].trim().startsWith("|");) cs.push(os(ws[us])), us++;
+                                Gs.push({
                                   kind: "table",
-                                  header: ON,
-                                  rows: VN
+                                  header: ns,
+                                  rows: cs
                                 });
                                 continue
                               }
-                              if (NN.startsWith(">")) {
-                                const NN = [];
-                                for (; tN < nN.length && nN[tN].startsWith(">");) NN.push(nN[tN].replace(/^>\s?/, "")), tN++;
-                                eN.push({
+                              if (ss.startsWith(">")) {
+                                const ss = [];
+                                for (; us < ws.length && ws[us].startsWith(">");) ss.push(ws[us].replace(/^>\s?/, "")), us++;
+                                Gs.push({
                                   kind: "quote",
-                                  blocks: dN(NN.join("\n"))
+                                  blocks: Ps(ss.join("\n"))
                                 });
                                 continue
                               }
-                              if (fN.test(NN)) {
-                                const ON = [],
-                                  VN = /^\s*\d+\./.test(NN);
-                                for (; tN < nN.length && !HN(nN[tN]) && (fN.test(nN[tN]) || /^\s+\S/.test(nN[tN]));) ON.push(nN[tN]), tN++;
-                                eN.push({
+                              if (Zs.test(ss)) {
+                                const ns = [],
+                                  cs = /^\s*\d+\./.test(ss);
+                                for (; us < ws.length && !bs(ws[us]) && (Zs.test(ws[us]) || /^\s+\S/.test(ws[us]));) ns.push(ws[us]), us++;
+                                Gs.push({
                                   kind: "list",
-                                  ordered: VN,
-                                  items: rN(ON)
+                                  ordered: cs,
+                                  items: Us(ns)
                                 });
                                 continue
                               }
-                              const KN = [];
-                              for (; tN < nN.length && !HN(nN[tN]) && !/^\s*```/.test(nN[tN]) && !/^#{1,6}\s/.test(nN[tN]) && !nN[tN].startsWith(">") && !fN.test(nN[tN]) && (!nN[tN].trim().startsWith("|") || 0 !== KN.length);) KN.push(nN[tN].trim()), tN++;
-                              0 === KN.length && (KN.push(nN[tN].trim()), tN++), eN.push({
+                              const Ks = [];
+                              for (; us < ws.length && !bs(ws[us]) && !/^\s*```/.test(ws[us]) && !/^#{1,6}\s/.test(ws[us]) && !ws[us].startsWith(">") && !Zs.test(ws[us]) && (!ws[us].trim().startsWith("|") || 0 !== Ks.length);) Ks.push(ws[us].trim()), us++;
+                              0 === Ks.length && (Ks.push(ws[us].trim()), us++), Gs.push({
                                 kind: "paragraph",
-                                text: KN.join(" ")
+                                text: Ks.join(" ")
                               })
                             }
-                            return eN
+                            return Gs
                           }
 
-                          function LN(NN) {
-                            let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2;
-                            const eN = dN(NN);
-                            let tN = "";
-                            const ON = [],
-                              VN = [],
-                              uN = new Map;
-                            for (const FN of eN) {
-                              if ("heading" === FN.kind) {
-                                var KN;
-                                const NN = (null !== (KN = uN.get(FN.anchor)) && void 0 !== KN ? KN : 0) + 1;
-                                uN.set(FN.anchor, NN), NN > 1 && (FN.anchor = `${FN.anchor}-${NN}`)
+                          function xs(ss) {
+                            let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2;
+                            const Gs = Ps(ss);
+                            let us = "";
+                            const ns = [],
+                              cs = [],
+                              Es = new Map;
+                            for (const os of Gs) {
+                              if ("heading" === os.kind) {
+                                var Ks;
+                                const ss = (null !== (Ks = Es.get(os.anchor)) && void 0 !== Ks ? Ks : 0) + 1;
+                                Es.set(os.anchor, ss), ss > 1 && (os.anchor = `${os.anchor}-${ss}`)
                               }
-                              if ("heading" === FN.kind && 1 === FN.level && !tN) {
-                                tN = FN.text;
+                              if ("heading" === os.kind && 1 === os.level && !us) {
+                                us = os.text;
                                 continue
                               }
-                              if ("heading" === FN.kind && FN.level <= nN) {
-                                VN.push({
-                                  heading: FN,
+                              if ("heading" === os.kind && os.level <= ws) {
+                                cs.push({
+                                  heading: os,
                                   blocks: []
                                 });
                                 continue
                               }
-                              const NN = VN.at(-1);
-                              NN ? NN.blocks.push(FN) : ON.push(FN)
+                              const ss = cs.at(-1);
+                              ss ? ss.blocks.push(os) : ns.push(os)
                             }
-                            const HN = NN => {
+                            const bs = ss => {
                               for (;
-                                "rule" === (null === (nN = NN.at(-1)) || void 0 === nN ? void 0 : nN.kind);) {
-                                var nN;
-                                NN.pop()
+                                "rule" === (null === (ws = ss.at(-1)) || void 0 === ws ? void 0 : ws.kind);) {
+                                var ws;
+                                ss.pop()
                               }
                             };
-                            HN(ON);
-                            for (const FN of VN) HN(FN.blocks);
+                            bs(ns);
+                            for (const os of cs) bs(os.blocks);
                             return {
-                              title: tN,
-                              intro: ON,
-                              sections: VN
+                              title: us,
+                              intro: ns,
+                              sections: cs
                             }
                           }
 
-                          function BN(NN) {
+                          function qs(ss) {
                             return [{
                               heading: null,
-                              blocks: NN.intro
-                            }, ...NN.sections.map((NN => ({
-                              heading: NN.heading,
-                              blocks: NN.blocks
+                              blocks: ss.intro
+                            }, ...ss.sections.map((ss => ({
+                              heading: ss.heading,
+                              blocks: ss.blocks
                             })))]
                           }
 
-                          function jN(NN) {
-                            return NN.flatMap((NN => "code" === NN.kind ? [NN] : "quote" === NN.kind ? jN(NN.blocks) : []))
+                          function ks(ss) {
+                            return ss.flatMap((ss => "code" === ss.kind ? [ss] : "quote" === ss.kind ? ks(ss.blocks) : []))
                           }
 
-                          function TN(NN) {
-                            switch (NN.kind) {
+                          function Qs(ss) {
+                            switch (ss.kind) {
                               case "heading":
                               case "paragraph":
-                                return NN.text;
+                                return ss.text;
                               case "code":
-                                return NN.code;
+                                return ss.code;
                               case "table":
-                                return [NN.header, ...NN.rows].map((NN => NN.join(" "))).join(" ");
+                                return [ss.header, ...ss.rows].map((ss => ss.join(" "))).join(" ");
                               case "list": {
-                                const nN = NN => NN.map((NN => `${NN.text} ${nN(NN.children)}`)).join(" ");
-                                return nN(NN.items)
+                                const ws = ss => ss.map((ss => `${ss.text} ${ws(ss.children)}`)).join(" ");
+                                return ws(ss.items)
                               }
                               case "quote":
-                                return NN.blocks.map(TN).join(" ");
+                                return ss.blocks.map(Qs).join(" ");
                               case "rule":
                                 return ""
                             }
                           }
-                        }, 7243: (NN, nN, eN) => {
-                          eN.d(nN, {
-                            C: () => LN,
-                            c: () => ON,
-                            e: () => HN,
-                            h: () => VN,
-                            j: () => uN,
-                            n: () => KN,
-                            r: () => TN,
-                            t: () => fN,
-                            w: () => rN,
-                            y: () => jN
+                        }, 7095: (ss, ws, Gs) => {
+                          Gs.d(ws, {
+                            c: () => ns,
+                            d: () => bs,
+                            e: () => cs,
+                            i: () => Es,
+                            l: () => Ks,
+                            o: () => Qs,
+                            q: () => Zs,
+                            s: () => Us,
+                            t: () => ks,
+                            w: () => xs
                           });
-                          var tN = eN(781);
-                          const ON = 24e3,
-                            VN = "/docs/llms.txt",
-                            uN = `${tN.e}${VN}`,
-                            KN = "/llms.txt",
-                            HN = "/docs/llms-full.txt";
+                          var us = Gs(746);
+                          const ns = 24e3,
+                            cs = "/docs/llms.txt",
+                            Es = `${us.e}${cs}`,
+                            Ks = "/llms.txt",
+                            bs = "/docs/llms-full.txt";
 
-                          function FN(NN) {
-                            return NN || "index"
+                          function os(ss) {
+                            return ss || "index"
                           }
 
-                          function fN(NN) {
-                            return `/docs/${FN(NN)}.md`
+                          function Zs(ss) {
+                            return `/docs/${os(ss)}.md`
                           }
 
-                          function rN(NN, nN) {
-                            return `/docs/${FN(NN)}/${nN+1}.md`
+                          function Us(ss, ws) {
+                            return `/docs/${os(ss)}/${ws+1}.md`
                           }
-                          const dN = /^\/docs\/([a-z0-9-]+)(?:\/(\d+))?\.md$/;
+                          const Ps = /^\/docs\/([a-z0-9-]+)(?:\/(\d+))?\.md$/;
 
-                          function LN(NN) {
-                            const nN = dN.exec(NN);
-                            return null === nN ? null : {
-                              name: nN[1],
-                              part: void 0 === nN[2] ? null : Number(nN[2])
+                          function xs(ss) {
+                            const ws = Ps.exec(ss);
+                            return null === ws ? null : {
+                              name: ws[1],
+                              part: void 0 === ws[2] ? null : Number(ws[2])
                             }
                           }
-                          const BN = /^(?:\/studio)?\/docs(?:\/([a-z0-9-]+)(?:\/(\d+))?)?\/?$/;
+                          const qs = /^(?:\/studio)?\/docs(?:\/([a-z0-9-]+)(?:\/(\d+))?)?\/?$/;
 
-                          function jN(NN) {
-                            const nN = BN.exec(NN);
-                            if (null === nN) return null;
-                            const [, eN = "", tN] = nN;
-                            return void 0 === tN ? fN(eN) : rN(eN, Number(tN) - 1)
+                          function ks(ss) {
+                            const ws = qs.exec(ss);
+                            if (null === ws) return null;
+                            const [, Gs = "", us] = ws;
+                            return void 0 === us ? Zs(Gs) : Us(Gs, Number(us) - 1)
                           }
 
-                          function TN(NN) {
-                            return `/docsHtml/${FN(NN)}.html`
+                          function Qs(ss) {
+                            return `/docsHtml/${os(ss)}.html`
                           }
-                        }, 7294: (NN, nN, eN) => {
-                          function tN(NN) {
+                        }, 7152: (ss, ws, Gs) => {
+                          function us(ss) {
                             return {
-                              notAfter: NN
+                              notAfter: ss
                             }
                           }
-                          eN.d(nN, {
-                            b: () => HN,
-                            c: () => FN,
-                            e: () => KN,
-                            i: () => tN,
-                            m: () => ON,
-                            q: () => VN,
-                            t: () => uN,
-                            x: () => fN,
-                            y: () => rN
+                          Gs.d(ws, {
+                            A: () => Us,
+                            b: () => bs,
+                            e: () => os,
+                            g: () => Ks,
+                            j: () => us,
+                            m: () => ns,
+                            q: () => cs,
+                            u: () => Es,
+                            x: () => Zs
                           });
-                          const ON = tN("\\w$."),
-                            VN = tN("\\w.,");
+                          const ns = us("\\w$."),
+                            cs = us("\\w.,");
 
-                          function uN(NN) {
-                            return nN => HN(nN, NN)
+                          function Es(ss) {
+                            return ws => bs(ws, ss)
                           }
 
-                          function KN(NN) {
-                            return nN => !NN.test(nN.input.slice(0, nN.index))
+                          function Ks(ss) {
+                            return ws => !ss.test(ws.input.slice(0, ws.index))
                           }
 
-                          function HN(NN, nN) {
-                            return NN.index > 0 && new RegExp(`[${nN}]`).test(NN.input[NN.index - 1])
+                          function bs(ss, ws) {
+                            return ss.index > 0 && new RegExp(`[${ws}]`).test(ss.input[ss.index - 1])
                           }
 
-                          function FN(NN, nN, eN) {
-                            return function(NN) {
-                              return void 0 !== NN && "function" !== typeof NN
-                            }(eN) ? function(NN, nN, eN) {
-                              const tN = nN.flags.replace(/[gy]/g, ""),
-                                ON = new RegExp(`[^${eN}](?:${nN.source})`, `${tN}g`),
-                                VN = [],
-                                uN = eN => {
-                                  const tN = eN.index + eN[0].length;
-                                  return ("" === eN[0] ? dN(NN, nN, tN) : tN) - 1
+                          function os(ss, ws, Gs) {
+                            return function(ss) {
+                              return void 0 !== ss && "function" !== typeof ss
+                            }(Gs) ? function(ss, ws, Gs) {
+                              const us = ws.flags.replace(/[gy]/g, ""),
+                                ns = new RegExp(`[^${Gs}](?:${ws.source})`, `${us}g`),
+                                cs = [],
+                                Es = Gs => {
+                                  const us = Gs.index + Gs[0].length;
+                                  return ("" === Gs[0] ? Ps(ss, ws, us) : us) - 1
                                 },
-                                KN = new RegExp(`(?:${nN.source})`, `${tN}y`).exec(NN);
-                              if (KN) {
-                                if (VN.push(KN), !nN.global) return VN;
-                                ON.lastIndex = uN(KN)
+                                Ks = new RegExp(`(?:${ws.source})`, `${us}y`).exec(ss);
+                              if (Ks) {
+                                if (cs.push(Ks), !ws.global) return cs;
+                                ns.lastIndex = Es(Ks)
                               }
-                              for (let HN = ON.exec(NN); HN; HN = ON.exec(NN)) {
-                                const eN = dN(NN, nN, HN.index) - HN.index;
-                                if (HN[0] = HN[0].slice(eN), HN.index += eN, VN.push(HN), !nN.global) break;
-                                ON.lastIndex = uN(HN)
+                              for (let bs = ns.exec(ss); bs; bs = ns.exec(ss)) {
+                                const Gs = Ps(ss, ws, bs.index) - bs.index;
+                                if (bs[0] = bs[0].slice(Gs), bs.index += Gs, cs.push(bs), !ws.global) break;
+                                ns.lastIndex = Es(bs)
                               }
-                              return VN
-                            }(NN, nN, eN.notAfter) : function(NN, nN, eN) {
-                              const tN = new RegExp(nN.source, `${nN.flags.replace(/[gy]/g,"")}g`),
-                                ON = [];
-                              for (let VN = tN.exec(NN); VN; VN = tN.exec(NN))
-                                if (!eN || eN(VN)) {
-                                  if (ON.push(VN), !nN.global) break;
-                                  "" === VN[0] && (tN.lastIndex = dN(NN, nN, tN.lastIndex))
-                                } else tN.lastIndex = dN(NN, nN, VN.index);
-                              return ON
-                            }(NN, nN, eN)
+                              return cs
+                            }(ss, ws, Gs.notAfter) : function(ss, ws, Gs) {
+                              const us = new RegExp(ws.source, `${ws.flags.replace(/[gy]/g,"")}g`),
+                                ns = [];
+                              for (let cs = us.exec(ss); cs; cs = us.exec(ss))
+                                if (!Gs || Gs(cs)) {
+                                  if (ns.push(cs), !ws.global) break;
+                                  "" === cs[0] && (us.lastIndex = Ps(ss, ws, us.lastIndex))
+                                } else us.lastIndex = Ps(ss, ws, cs.index);
+                              return ns
+                            }(ss, ws, Gs)
                           }
 
-                          function fN(NN, nN, eN, tN) {
-                            let ON = "",
-                              VN = 0;
-                            for (const uN of FN(NN, nN, eN)) ON += NN.slice(VN, uN.index) + tN(uN), VN = uN.index + uN[0].length;
-                            return ON + NN.slice(VN)
+                          function Zs(ss, ws, Gs, us) {
+                            let ns = "",
+                              cs = 0;
+                            for (const Es of os(ss, ws, Gs)) ns += ss.slice(cs, Es.index) + us(Es), cs = Es.index + Es[0].length;
+                            return ns + ss.slice(cs)
                           }
 
-                          function rN(NN, nN, eN) {
-                            const tN = [];
-                            let ON = 0;
-                            for (const VN of FN(NN, nN, eN)) tN.push(NN.slice(ON, VN.index)), ON = VN.index + VN[0].length;
-                            return [...tN, NN.slice(ON)]
+                          function Us(ss, ws, Gs) {
+                            const us = [];
+                            let ns = 0;
+                            for (const cs of os(ss, ws, Gs)) us.push(ss.slice(ns, cs.index)), ns = cs.index + cs[0].length;
+                            return [...us, ss.slice(ns)]
                           }
 
-                          function dN(NN, nN, eN) {
-                            var tN;
-                            return eN + (nN.unicode && (null !== (tN = NN.codePointAt(eN)) && void 0 !== tN ? tN : 0) > 65535 ? 2 : 1)
+                          function Ps(ss, ws, Gs) {
+                            var us;
+                            return Gs + (ws.unicode && (null !== (us = ss.codePointAt(Gs)) && void 0 !== us ? us : 0) > 65535 ? 2 : 1)
                           }
-                        }, 7275: (NN, nN, eN) => {
-                          eN.d(nN, {
-                            b: () => ON,
-                            f: () => tN,
-                            h: () => VN,
-                            k: () => HN,
-                            n: () => uN
+                        }, 7128: (ss, ws, Gs) => {
+                          Gs.d(ws, {
+                            b: () => ns,
+                            e: () => us,
+                            f: () => cs,
+                            j: () => bs,
+                            m: () => Es
                           });
-                          const tN = ["sine", "triangle", "square", "sawtooth"],
-                            ON = 55,
-                            VN = {
+                          const us = ["sine", "triangle", "square", "sawtooth"],
+                            ns = 55,
+                            cs = {
                               soft: {
                                 waveform: "sine",
                                 pitchHz: 300,
@@ -7348,38 +7348,38 @@ export const modules = {
                               }
                             };
 
-                          function uN(NN) {
-                            return "string" !== typeof NN ? NN : Object.hasOwn(VN, NN) ? VN[NN] : null
+                          function Es(ss) {
+                            return "string" !== typeof ss ? ss : Object.hasOwn(cs, ss) ? cs[ss] : null
                           }
 
-                          function KN(NN, nN, eN) {
-                            return Math.min(eN, Math.max(nN, NN))
+                          function Ks(ss, ws, Gs) {
+                            return Math.min(Gs, Math.max(ws, ss))
                           }
 
-                          function HN(NN) {
-                            const nN = KN(NN.durationMs, 10, 500),
-                              eN = KN(NN.attackMs, 0, nN),
+                          function bs(ss) {
+                            const ws = Ks(ss.durationMs, 10, 500),
+                              Gs = Ks(ss.attackMs, 0, ws),
                               {
-                                intonation: ON
-                              } = NN;
+                                intonation: ns
+                              } = ss;
                             return {
-                              waveform: tN.includes(NN.waveform) ? NN.waveform : "sine",
-                              pitchHz: KN(NN.pitchHz, 20, 4e3),
-                              glideSemitones: KN(NN.glideSemitones, -24, 24),
-                              durationMs: nN,
-                              attackMs: eN,
-                              releaseMs: KN(NN.releaseMs, 0, nN - eN),
-                              lowpassHz: null === NN.lowpassHz ? null : KN(NN.lowpassHz, 20, 2e4),
-                              volume: KN(NN.volume, 0, 2),
+                              waveform: us.includes(ss.waveform) ? ss.waveform : "sine",
+                              pitchHz: Ks(ss.pitchHz, 20, 4e3),
+                              glideSemitones: Ks(ss.glideSemitones, -24, 24),
+                              durationMs: ws,
+                              attackMs: Gs,
+                              releaseMs: Ks(ss.releaseMs, 0, ws - Gs),
+                              lowpassHz: null === ss.lowpassHz ? null : Ks(ss.lowpassHz, 20, 2e4),
+                              volume: Ks(ss.volume, 0, 2),
                               intonation: {
-                                variationSemitones: KN(ON.variationSemitones, 0, 6),
-                                declineSemitones: KN(ON.declineSemitones, 0, 12),
-                                questionRiseSemitones: KN(ON.questionRiseSemitones, 0, 12),
-                                exclaimLiftSemitones: KN(ON.exclaimLiftSemitones, 0, 12)
+                                variationSemitones: Ks(ns.variationSemitones, 0, 6),
+                                declineSemitones: Ks(ns.declineSemitones, 0, 12),
+                                questionRiseSemitones: Ks(ns.questionRiseSemitones, 0, 12),
+                                exclaimLiftSemitones: Ks(ns.exclaimLiftSemitones, 0, 12)
                               },
-                              syllableMs: KN(NN.syllableMs, 25, 200)
+                              syllableMs: Ks(ss.syllableMs, 25, 200)
                             }
                           }
                         }
                       }; Object.freeze(modules);
-                      for (const NN in modules) Object.freeze(modules[NN]);
+                      for (const ss in modules) Object.freeze(modules[ss]);

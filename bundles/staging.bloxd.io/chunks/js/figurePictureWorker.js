@@ -1,104 +1,104 @@
 (() => {
   (() => {
     if ("undefined" !== typeof __webpack_require__) {
-      var NN = __webpack_require__.u,
-        nN = __webpack_require__.e,
-        eN = {},
-        tN = {};
-      __webpack_require__.u = function(nN) {
-        return NN(nN) + (eN.hasOwnProperty(nN) ? "?" + eN[nN] : "")
-      }, __webpack_require__.e = function(ON) {
-        return nN(ON).catch((function(nN) {
-          var VN = tN.hasOwnProperty(ON) ? tN[ON] : 4;
-          if (VN < 1) {
-            var uN = NN(ON);
-            if (nN.message = "Loading chunk " + ON + " failed after 4 retries.\n(" + uN + ")", nN.request = uN, eN[ON] = "cache-bust=" + Date.now(), setTimeout((function() {
-                delete tN[ON]
-              }), 0), "CSS_CHUNK_LOAD_FAILED" === nN.code) {
-              var KN = __webpack_require__.miniCssF(ON);
-              nN.message = nN.message.replace("Loading chunk", "Loading CSS chunk").replace(uN, KN), nN.request = KN, "function" === typeof reportError ? reportError(nN) : console.error(nN);
-              var HN = [];
-              return __webpack_require__.f.j(ON, HN), Promise.all(HN)
+      var ss = __webpack_require__.u,
+        ws = __webpack_require__.e,
+        Gs = {},
+        us = {};
+      __webpack_require__.u = function(ws) {
+        return ss(ws) + (Gs.hasOwnProperty(ws) ? "?" + Gs[ws] : "")
+      }, __webpack_require__.e = function(ns) {
+        return ws(ns).catch((function(ws) {
+          var cs = us.hasOwnProperty(ns) ? us[ns] : 4;
+          if (cs < 1) {
+            var Es = ss(ns);
+            if (ws.message = "Loading chunk " + ns + " failed after 4 retries.\n(" + Es + ")", ws.request = Es, Gs[ns] = "cache-bust=" + Date.now(), setTimeout((function() {
+                delete us[ns]
+              }), 0), "CSS_CHUNK_LOAD_FAILED" === ws.code) {
+              var Ks = __webpack_require__.miniCssF(ns);
+              ws.message = ws.message.replace("Loading chunk", "Loading CSS chunk").replace(Es, Ks), ws.request = Ks, "function" === typeof reportError ? reportError(ws) : console.error(ws);
+              var bs = [];
+              return __webpack_require__.f.j(ns, bs), Promise.all(bs)
             }
-            throw nN
+            throw ws
           }
-          return new Promise((function(NN) {
-            var nN = 4 - VN + 1;
+          return new Promise((function(ss) {
+            var ws = 4 - cs + 1;
             setTimeout((function() {
-              var nN = "cache-bust=" + Date.now();
-              eN[ON] = nN, tN[ON] = VN - 1, NN(__webpack_require__.e(ON))
-            }), function(NN) {
-              return 500 * Math.pow(2, NN)
-            }(nN))
+              var ws = "cache-bust=" + Date.now();
+              Gs[ns] = ws, us[ns] = cs - 1, ss(__webpack_require__.e(ns))
+            }), function(ss) {
+              return 500 * Math.pow(2, ss)
+            }(ws))
           }))
         }))
       }
     }
   })();
-  const NN = {
-      draw(NN, nN, eN, tN) {
-        const ON = new OffscreenCanvas(eN, tN),
-          VN = ON.getContext("2d", {
+  const ss = {
+      draw(ss, ws, Gs, us) {
+        const ns = new OffscreenCanvas(Gs, us),
+          cs = ns.getContext("2d", {
             willReadFrequently: !0
           });
-        return VN ? (VN.drawImage(NN, nN.x, 0, nN.width, NN.height, 0, 0, eN, tN), {
-          pixels: VN.getImageData(0, 0, eN, tN).data,
+        return cs ? (cs.drawImage(ss, ws.x, 0, ws.width, ss.height, 0, 0, Gs, us), {
+          pixels: cs.getImageData(0, 0, Gs, us).data,
           encode: async () => {
-            const NN = await ON.convertToBlob({
+            const ss = await ns.convertToBlob({
               type: "image/webp",
               quality: .85
             });
-            return new Promise(((nN, eN) => {
-              const tN = new FileReader;
-              tN.onload = () => {
-                nN(tN.result)
-              }, tN.onerror = () => {
-                var NN;
-                eN(null !== (NN = tN.error) && void 0 !== NN ? NN : new Error("the picture did not encode"))
-              }, tN.readAsDataURL(NN)
+            return new Promise(((ws, Gs) => {
+              const us = new FileReader;
+              us.onload = () => {
+                ws(us.result)
+              }, us.onerror = () => {
+                var ss;
+                Gs(null !== (ss = us.error) && void 0 !== ss ? ss : new Error("the picture did not encode"))
+              }, us.readAsDataURL(ss)
             }))
           }
         }) : null
       }
     },
-    nN = globalThis.WorkerGlobalScope;
-  void 0 !== nN && globalThis instanceof nN && function(NN, nN) {
-    let eN = Promise.resolve();
-    NN.onmessage = tN => {
+    ws = globalThis.WorkerGlobalScope;
+  void 0 !== ws && globalThis instanceof ws && function(ss, ws) {
+    let Gs = Promise.resolve();
+    ss.onmessage = us => {
       let {
-        data: ON
-      } = tN;
-      eN = eN.then((async () => {
+        data: ns
+      } = us;
+      Gs = Gs.then((async () => {
         const {
-          id: eN,
-          bitmap: tN,
-          crop: VN,
-          width: uN,
-          height: KN
-        } = ON;
+          id: Gs,
+          bitmap: us,
+          crop: cs,
+          width: Es,
+          height: Ks
+        } = ns;
         try {
-          const ON = nN.draw(tN, VN, uN, KN),
-            HN = null !== ON && function(NN) {
-              for (let nN = 3; nN < NN.length; nN += 4)
-                if (0 !== NN[nN]) return !0;
+          const ns = ws.draw(us, cs, Es, Ks),
+            bs = null !== ns && function(ss) {
+              for (let ws = 3; ws < ss.length; ws += 4)
+                if (0 !== ss[ws]) return !0;
               return !1
-            }(ON.pixels) ? await ON.encode() : null;
-          NN.postMessage({
+            }(ns.pixels) ? await ns.encode() : null;
+          ss.postMessage({
             type: "pictured",
-            id: eN,
-            url: HN
+            id: Gs,
+            url: bs
           })
-        } catch (HN) {
-          NN.postMessage({
+        } catch (bs) {
+          ss.postMessage({
             type: "failed",
-            message: String(HN)
+            message: String(bs)
           })
         } finally {
-          tN.close()
+          us.close()
         }
       }))
-    }, NN.postMessage({
+    }, ss.postMessage({
       type: "started"
     })
-  }(globalThis, NN)
+  }(globalThis, ss)
 })();

@@ -1,115 +1,115 @@
 export const id = 58;
 export const ids = [58, 266];
 export const modules = {
-  37635: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => jN,
-      i: () => BN,
-      j: () => hN,
-      l: () => uN,
-      p: () => KN,
-      s: () => VN,
-      v: () => TN,
-      y: () => dN,
-      B: () => LN,
-      C: () => HN,
-      E: () => rN
+  37560: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => ks,
+      h: () => qs,
+      l: () => Ms,
+      n: () => Es,
+      r: () => Ks,
+      v: () => cs,
+      x: () => Qs,
+      B: () => Ps,
+      E: () => xs,
+      F: () => bs,
+      H: () => Us
     });
-    const tN = 1179937895,
-      ON = 1313821514;
-    class VN extends Error {
-      constructor(NN) {
-        super(`GLB refused: it ${NN}`), this.reason = NN, this.name = "GlbRefused"
+    const us = 1179937895,
+      ns = 1313821514;
+    class cs extends Error {
+      constructor(ss) {
+        super(`GLB refused: it ${ss}`), this.reason = ss, this.name = "GlbRefused"
       }
     }
-    class uN extends Error {
-      constructor(NN) {
-        super(NN), this.name = "GlbError"
+    class Es extends Error {
+      constructor(ss) {
+        super(ss), this.name = "GlbError"
       }
     }
-    class KN extends uN {
-      constructor(NN, nN, eN) {
-        super(`fetching ${NN} failed: ${0===nN?eN:`${nN} ${eN}`}`), this.status = nN
+    class Ks extends Es {
+      constructor(ss, ws, Gs) {
+        super(`fetching ${ss} failed: ${0===ws?Gs:`${ws} ${Gs}`}`), this.status = ws
       }
     }
 
-    function HN(NN) {
-      return Reflect.get(NN, "scene")
+    function bs(ss) {
+      return Reflect.get(ss, "scene")
     }
-    const FN = 5130562,
-      fN = "is not a binary glTF 2.0 file";
+    const os = 5130562,
+      Zs = "is not a binary glTF 2.0 file";
 
-    function rN(NN) {
-      var nN;
-      const eN = NN instanceof Uint8Array ? NN : new Uint8Array(NN),
-        uN = function(NN) {
-          const nN = new DataView(NN.buffer, NN.byteOffset, NN.byteLength);
-          if (NN.byteLength < 20 || nN.getUint32(0, !0) !== tN || 2 !== nN.getUint32(4, !0)) return null;
-          const eN = Math.min(nN.getUint32(8, !0), NN.byteLength),
-            VN = nN.getUint32(12, !0);
-          if (nN.getUint32(16, !0) !== ON || 20 + VN > eN) return null;
-          let uN;
+    function Us(ss) {
+      var ws;
+      const Gs = ss instanceof Uint8Array ? ss : new Uint8Array(ss),
+        Es = function(ss) {
+          const ws = new DataView(ss.buffer, ss.byteOffset, ss.byteLength);
+          if (ss.byteLength < 20 || ws.getUint32(0, !0) !== us || 2 !== ws.getUint32(4, !0)) return null;
+          const Gs = Math.min(ws.getUint32(8, !0), ss.byteLength),
+            cs = ws.getUint32(12, !0);
+          if (ws.getUint32(16, !0) !== ns || 20 + cs > Gs) return null;
+          let Es;
           try {
-            uN = JSON.parse((new TextDecoder).decode(NN.subarray(20, 20 + VN)))
+            Es = JSON.parse((new TextDecoder).decode(ss.subarray(20, 20 + cs)))
           } catch {
             return null
           }
-          return "object" === typeof uN && null !== uN ? {
-            json: uN,
-            jsonEnd: 20 + VN,
-            length: eN
+          return "object" === typeof Es && null !== Es ? {
+            json: Es,
+            jsonEnd: 20 + cs,
+            length: Gs
           } : null
-        }(eN);
-      if (null === uN) throw new VN(fN);
-      const KN = uN.json,
+        }(Gs);
+      if (null === Es) throw new cs(Zs);
+      const Ks = Es.json,
         {
-          jsonEnd: HN,
-          length: rN
-        } = uN,
-        dN = new DataView(eN.buffer, eN.byteOffset, eN.byteLength);
-      let LN = -1,
-        BN = 0;
-      for (let tN = HN; tN < rN;) {
-        if (tN + 8 > rN) throw new VN(fN);
-        const NN = dN.getUint32(tN, !0),
-          nN = dN.getUint32(tN + 4, !0);
-        if (tN + 8 + NN > rN || nN === ON || nN === FN && -1 !== LN) throw new VN(fN);
-        nN === FN && (LN = tN + 8, BN = NN), tN += 8 + NN
+          jsonEnd: bs,
+          length: Us
+        } = Es,
+        Ps = new DataView(Gs.buffer, Gs.byteOffset, Gs.byteLength);
+      let xs = -1,
+        qs = 0;
+      for (let us = bs; us < Us;) {
+        if (us + 8 > Us) throw new cs(Zs);
+        const ss = Ps.getUint32(us, !0),
+          ws = Ps.getUint32(us + 4, !0);
+        if (us + 8 + ss > Us || ws === ns || ws === os && -1 !== xs) throw new cs(Zs);
+        ws === os && (xs = us + 8, qs = ss), us += 8 + ss
       }
-      let jN = null;
-      const TN = null === (nN = KN.buffers) || void 0 === nN ? void 0 : nN[0];
-      if (-1 !== LN && TN && void 0 === TN.uri) {
-        if (!(TN.byteLength >= 0) || TN.byteLength > BN) throw new VN(fN);
-        jN = new Uint8Array(eN.buffer, eN.byteOffset + LN, TN.byteLength)
+      let ks = null;
+      const Qs = null === (ws = Ks.buffers) || void 0 === ws ? void 0 : ws[0];
+      if (-1 !== xs && Qs && void 0 === Qs.uri) {
+        if (!(Qs.byteLength >= 0) || Qs.byteLength > qs) throw new cs(Zs);
+        ks = new Uint8Array(Gs.buffer, Gs.byteOffset + xs, Qs.byteLength)
       }
       return {
-        json: KN,
-        bin: jN,
-        fileBytes: eN.byteLength
+        json: Ks,
+        bin: ks,
+        fileBytes: Gs.byteLength
       }
     }
 
-    function dN(NN) {
-      const nN = NN.slice(NN.indexOf(",") + 1),
-        eN = Uint8Array.fromBase64;
-      if (eN) return eN(nN).buffer;
-      const tN = atob(nN),
-        ON = new Uint8Array(tN.length);
-      for (let VN = 0; VN < tN.length; VN++) ON[VN] = tN.charCodeAt(VN);
-      return ON.buffer
+    function Ps(ss) {
+      const ws = ss.slice(ss.indexOf(",") + 1),
+        Gs = Uint8Array.fromBase64;
+      if (Gs) return Gs(ws).buffer;
+      const us = atob(ws),
+        ns = new Uint8Array(us.length);
+      for (let cs = 0; cs < us.length; cs++) ns[cs] = us.charCodeAt(cs);
+      return ns.buffer
     }
-    async function LN(NN) {
-      if (NN.startsWith("data:")) return dN(NN);
-      const nN = await fetch(NN);
-      if (!nN.ok) throw new KN(NN, nN.status, nN.statusText);
+    async function xs(ss) {
+      if (ss.startsWith("data:")) return Ps(ss);
+      const ws = await fetch(ss);
+      if (!ws.ok) throw new Ks(ss, ws.status, ws.statusText);
       try {
-        return await nN.arrayBuffer()
-      } catch (eN) {
-        if (eN instanceof TypeError) throw new KN(NN, 0, `its download was cut off: ${eN.message}`);
-        throw eN
+        return await ws.arrayBuffer()
+      } catch (Gs) {
+        if (Gs instanceof TypeError) throw new Ks(ss, 0, `its download was cut off: ${Gs.message}`);
+        throw Gs
       }
     }
-    const BN = {
+    const qs = {
         5120: "i8",
         5121: "u8",
         5122: "i16",
@@ -117,7 +117,7 @@ export const modules = {
         5125: "u32",
         5126: "f32"
       },
-      jN = {
+      ks = {
         5120: 1,
         5121: 1,
         5122: 2,
@@ -125,7 +125,7 @@ export const modules = {
         5125: 4,
         5126: 4
       },
-      TN = {
+      Qs = {
         SCALAR: 1,
         VEC2: 2,
         VEC3: 3,
@@ -134,7 +134,7 @@ export const modules = {
         MAT3: 9,
         MAT4: 16
       },
-      hN = [
+      Ms = [
         ["POSITION", "position"],
         ["NORMAL", "normal"],
         ["TANGENT", "tangent"],
@@ -147,291 +147,291 @@ export const modules = {
         ["COLOR_0", "color"]
       ]
   },
-  37629: (NN, nN, eN) => {
-    eN.r(nN), eN.d(nN, {
-      packDisplayName: () => jN,
-      packModelMessage: () => TN,
-      packModelSummary: () => RN,
-      refusedPackModels: () => hN
+  37551: (ss, ws, Gs) => {
+    Gs.r(ws), Gs.d(ws, {
+      packDisplayName: () => ks,
+      packModelMessage: () => Qs,
+      packModelSummary: () => ls,
+      refusedPackModels: () => Ms
     });
-    var tN = eN(37632),
-      ON = eN(37635);
-    const VN = "DRACO",
-      uN = 0,
-      KN = 1,
-      HN = 0,
-      FN = 1,
-      fN = 32768;
+    var us = Gs(37553),
+      ns = Gs(37560);
+    const cs = "DRACO",
+      Es = 0,
+      Ks = 1,
+      bs = 0,
+      os = 1,
+      Zs = 32768;
 
-    function rN(NN) {
-      const nN = new DataView(NN.buffer, NN.byteOffset, NN.byteLength);
-      let eN = 0;
-      const tN = () => {
-          if (eN >= NN.byteLength) throw new RangeError("past the stream");
-          return NN[eN++]
+    function Us(ss) {
+      const ws = new DataView(ss.buffer, ss.byteOffset, ss.byteLength);
+      let Gs = 0;
+      const us = () => {
+          if (Gs >= ss.byteLength) throw new RangeError("past the stream");
+          return ss[Gs++]
         },
-        ON = () => {
-          if (eN + 4 > NN.byteLength) throw new RangeError("past the stream");
-          const tN = nN.getUint32(eN, !0);
-          return eN += 4, tN
+        ns = () => {
+          if (Gs + 4 > ss.byteLength) throw new RangeError("past the stream");
+          const us = ws.getUint32(Gs, !0);
+          return Gs += 4, us
         },
-        rN = () => {
-          let NN = 0;
-          for (let nN = 0; nN < 35; nN += 7) {
-            const eN = tN();
-            if (NN += (127 & eN) * 2 ** nN, 0 === (128 & eN)) return NN
+        Us = () => {
+          let ss = 0;
+          for (let ws = 0; ws < 35; ws += 7) {
+            const Gs = us();
+            if (ss += (127 & Gs) * 2 ** ws, 0 === (128 & Gs)) return ss
           }
           throw new RangeError("varint too long")
         };
       try {
-        for (let NN = 0; NN < VN.length; NN++)
-          if (tN() !== VN.charCodeAt(NN)) return null;
-        const nN = tN(),
-          dN = tN(),
-          LN = tN(),
-          BN = tN(),
-          jN = tN() | tN() << 8;
-        if (2 !== nN) return null;
-        0 !== (jN & fN) && function(NN, nN, eN) {
-          const tN = () => {
-              nN(eN())
+        for (let ss = 0; ss < cs.length; ss++)
+          if (us() !== cs.charCodeAt(ss)) return null;
+        const ws = us(),
+          Ps = us(),
+          xs = us(),
+          qs = us(),
+          ks = us() | us() << 8;
+        if (2 !== ws) return null;
+        0 !== (ks & Zs) && function(ss, ws, Gs) {
+          const us = () => {
+              ws(Gs())
             },
-            ON = () => {
-              let eN = 1,
-                ON = !0;
-              for (; eN > 0;) {
-                eN--, ON || tN(), ON = !1;
-                const VN = NN();
-                for (let eN = 0; eN < VN; eN++) tN(), nN(NN());
-                eN += NN()
+            ns = () => {
+              let Gs = 1,
+                ns = !0;
+              for (; Gs > 0;) {
+                Gs--, ns || us(), ns = !1;
+                const cs = ss();
+                for (let Gs = 0; Gs < cs; Gs++) us(), ws(ss());
+                Gs += ss()
               }
             },
-            VN = NN();
-          for (let uN = 0; uN < VN; uN++) NN(), ON();
-          ON()
-        }(rN, (nN => {
-          if (eN + nN > NN.byteLength) throw new RangeError("past the stream");
-          eN += nN
-        }), tN);
-        const TN = dN < 2 ? ON : rN;
-        if (LN === uN) return {
+            cs = ss();
+          for (let Es = 0; Es < cs; Es++) ss(), ns();
+          ns()
+        }(Us, (ws => {
+          if (Gs + ws > ss.byteLength) throw new RangeError("past the stream");
+          Gs += ws
+        }), us);
+        const Qs = Ps < 2 ? ns : Us;
+        if (xs === Es) return {
           faces: 0,
-          vertices: ON(),
-          minor: dN
+          vertices: ns(),
+          minor: Ps
         };
-        if (LN !== KN) return null;
-        if (BN === HN) {
+        if (xs !== Ks) return null;
+        if (qs === bs) {
           return {
-            faces: TN(),
-            vertices: TN(),
-            minor: dN
+            faces: Qs(),
+            vertices: Qs(),
+            minor: Ps
           }
         }
-        if (BN !== FN) return null;
-        tN(), dN < 2 && rN();
-        const hN = rN();
+        if (qs !== os) return null;
+        us(), Ps < 2 && Us();
+        const Ms = Us();
         return {
-          faces: rN(),
-          vertices: hN,
-          minor: dN
+          faces: Us(),
+          vertices: Ms,
+          minor: Ps
         }
       } catch {
         return null
       }
     }
 
-    function dN(NN, nN, eN) {
-      var tN, ON;
-      if (null === (tN = null === (ON = NN.extensionsUsed) || void 0 === ON ? void 0 : ON.includes("KHR_draco_mesh_compression")) || void 0 === tN || !tN) return null;
-      for (const jN of null !== (VN = NN.meshes) && void 0 !== VN ? VN : []) {
-        var VN;
-        for (const tN of jN.primitives) {
-          var uN, KN, HN, FN, fN, dN;
-          const ON = null === (uN = tN.extensions) || void 0 === uN ? void 0 : uN.KHR_draco_mesh_compression;
-          if ("object" !== typeof ON || null === ON) continue;
-          const VN = null === (KN = NN.bufferViews) || void 0 === KN ? void 0 : KN[ON.bufferView];
-          if (null === nN || void 0 === VN) return LN;
-          const jN = null !== (HN = VN.byteOffset) && void 0 !== HN ? HN : 0,
-            TN = rN(nN.subarray(jN, jN + VN.byteLength));
-          if (null === TN && !eN) continue;
-          const hN = null !== (FN = NN.accessors) && void 0 !== FN ? FN : [],
-            RN = null === (fN = hN[tN.attributes.POSITION]) || void 0 === fN ? void 0 : fN.count,
-            XN = void 0 === tN.indices ? 0 : null === (dN = hN[tN.indices]) || void 0 === dN ? void 0 : dN.count;
-          if (null === TN || void 0 === RN || void 0 === XN || 3 * TN.faces !== XN || TN.vertices > RN) return LN;
-          if (eN && TN.minor < 2) return BN
+    function Ps(ss, ws, Gs) {
+      var us, ns;
+      if (null === (us = null === (ns = ss.extensionsUsed) || void 0 === ns ? void 0 : ns.includes("KHR_draco_mesh_compression")) || void 0 === us || !us) return null;
+      for (const ks of null !== (cs = ss.meshes) && void 0 !== cs ? cs : []) {
+        var cs;
+        for (const us of ks.primitives) {
+          var Es, Ks, bs, os, Zs, Ps;
+          const ns = null === (Es = us.extensions) || void 0 === Es ? void 0 : Es.KHR_draco_mesh_compression;
+          if ("object" !== typeof ns || null === ns) continue;
+          const cs = null === (Ks = ss.bufferViews) || void 0 === Ks ? void 0 : Ks[ns.bufferView];
+          if (null === ws || void 0 === cs) return xs;
+          const ks = null !== (bs = cs.byteOffset) && void 0 !== bs ? bs : 0,
+            Qs = Us(ws.subarray(ks, ks + cs.byteLength));
+          if (null === Qs && !Gs) continue;
+          const Ms = null !== (os = ss.accessors) && void 0 !== os ? os : [],
+            ls = null === (Zs = Ms[us.attributes.POSITION]) || void 0 === Zs ? void 0 : Zs.count,
+            Cs = void 0 === us.indices ? 0 : null === (Ps = Ms[us.indices]) || void 0 === Ps ? void 0 : Ps.count;
+          if (null === Qs || void 0 === ls || void 0 === Cs || 3 * Qs.faces !== Cs || Qs.vertices > ls) return xs;
+          if (Gs && Qs.minor < 2) return qs
         }
       }
       return null
     }
-    const LN = "has a Draco stream whose counts don't match its accessors",
-      BN = "has a Draco stream too old to decode: export it again";
+    const xs = "has a Draco stream whose counts don't match its accessors",
+      qs = "has a Draco stream too old to decode: export it again";
 
-    function jN(NN) {
-      var nN;
-      return null !== (nN = NN.name) && void 0 !== nN ? nN : NN.fromFolderName || NN.id
+    function ks(ss) {
+      var ws;
+      return null !== (ws = ss.name) && void 0 !== ws ? ws : ss.fromFolderName || ss.id
     }
 
-    function TN(NN, nN, eN) {
-      return `Texture pack "${NN}": model "${nN}" was not loaded because it ${eN}. The default model is used instead.`
+    function Qs(ss, ws, Gs) {
+      return `Texture pack "${ss}": model "${ws}" was not loaded because it ${Gs}. The default model is used instead.`
     }
 
-    function hN(NN, nN, eN) {
+    function Ms(ss, ws, Gs) {
       let {
-        strictDraco: VN = !1
+        strictDraco: cs = !1
       } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const uN = {};
-      for (const [KN, HN] of Object.entries(nN)) {
-        let nN;
-        if (HN.startsWith("data:")) try {
-          const NN = new Uint8Array((0, ON.y)(HN));
-          if (nN = (0, tN.c)(NN), null === nN) {
+      const Es = {};
+      for (const [Ks, bs] of Object.entries(ws)) {
+        let ws;
+        if (bs.startsWith("data:")) try {
+          const ss = new Uint8Array((0, ns.B)(bs));
+          if (ws = (0, us.d)(ss), null === ws) {
             const {
-              json: eN,
-              bin: tN
-            } = (0, ON.E)(NN);
-            nN = dN(eN, tN, VN)
+              json: Gs,
+              bin: us
+            } = (0, ns.H)(ss);
+            ws = Ps(Gs, us, cs)
           }
         } catch {
-          nN = "is not a binary glTF 2.0 file"
-        } else nN = "loads data from outside the file";
-        nN && (uN[KN] = nN, eN && console.warn(TN(NN, KN, nN)))
+          ws = "is not a binary glTF 2.0 file"
+        } else ws = "loads data from outside the file";
+        ws && (Es[Ks] = ws, Gs && console.warn(Qs(ss, Ks, ws)))
       }
-      return uN
+      return Es
     }
 
-    function RN(NN, nN) {
-      const eN = Object.keys(nN);
-      if (0 === eN.length) return null;
-      if (1 === eN.length) return TN(NN, eN[0], nN[eN[0]]);
-      const tN = eN.map((NN => `"${NN}" ${nN[NN]}`)).join("; ");
-      return `Texture pack "${NN}": ${eN.length} models were not loaded (${tN}). The default models are used instead.`
+    function ls(ss, ws) {
+      const Gs = Object.keys(ws);
+      if (0 === Gs.length) return null;
+      if (1 === Gs.length) return Qs(ss, Gs[0], ws[Gs[0]]);
+      const us = Gs.map((ss => `"${ss}" ${ws[ss]}`)).join("; ");
+      return `Texture pack "${ss}": ${Gs.length} models were not loaded (${us}). The default models are used instead.`
     }
   },
-  68753: (NN, nN, eN) => {
-    eN.d(nN, {
-      packAssets: () => hN
+  68442: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      packAssets: () => Ms
     });
-    var tN = eN(2788),
-      ON = eN(2768),
-      VN = eN(37629),
-      uN = eN(5680),
-      KN = eN(5712);
+    var us = Gs(2667),
+      ns = Gs(2657),
+      cs = Gs(37551),
+      Es = Gs(5555),
+      Ks = Gs(5588);
 
-    function HN(NN, nN, eN, tN) {
-      const ON = `${(0,uN.d)(NN,nN)}|sheets${eN}`;
-      return tN === KN.b ? ON : `${ON}|layers${tN}`
+    function bs(ss, ws, Gs, us) {
+      const ns = `${(0,Es.b)(ss,ws)}|sheets${Gs}`;
+      return us === Ks.e ? ns : `${ns}|layers${us}`
     }
-    var FN = eN(5718),
-      fN = eN(5652),
-      rN = eN(5645),
-      dN = eN(5688);
-    var LN = eN(58835);
-    const BN = 256;
-    let jN = null,
-      TN = null;
+    var os = Gs(5597),
+      Zs = Gs(5525),
+      Us = Gs(5513),
+      Ps = Gs(5559);
+    var xs = Gs(58480);
+    const qs = 256;
+    let ks = null,
+      Qs = null;
 
-    function hN(NN) {
-      var nN;
-      let eN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : KN.b;
-      if ((null === (nN = jN) || void 0 === nN ? void 0 : nN.pack) === NN.pack && jN.maxLayerWidth === eN) return jN.assets;
-      const hN = (0, LN.e)(NN.pack, (0, LN.l)(NN));
-      if (null === hN || !(0, ON.e)(hN)) return Promise.resolve(null);
-      const XN = async function(NN, nN, eN) {
-        var LN;
-        const jN = null !== (LN = NN.textureOverrides) && void 0 !== LN ? LN : {},
+    function Ms(ss) {
+      var ws;
+      let Gs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ks.e;
+      if ((null === (ws = ks) || void 0 === ws ? void 0 : ws.pack) === ss.pack && ks.maxLayerWidth === Gs) return ks.assets;
+      const Ms = (0, xs.g)(ss.pack, (0, xs.o)(ss));
+      if (null === Ms || !(0, ns.g)(Ms)) return Promise.resolve(null);
+      const Cs = async function(ss, ws, Gs) {
+        var xs;
+        const ks = null !== (xs = ss.textureOverrides) && void 0 !== xs ? xs : {},
           {
-            id: hN,
-            version: XN
-          } = NN.metaData,
-          YN = nN && hN !== tN.s.CUSTOM,
-          gN = {};
-        YN && (TN = gN);
-        let JN, iN, wN = YN ? await async function(NN, nN, eN, tN) {
-          const ON = HN(NN, nN, eN, KN.b),
-            VN = HN(NN, nN, eN, tN),
-            FN = await (0, uN.g)((NN => NN === ON || NN === VN));
-          return null !== FN && (tN === KN.b || FN.blockAtlasWidth <= tN) ? FN : null
-        }(hN, XN, BN, eN): null;
-        if (null === wN) {
+            id: Ms,
+            version: Cs
+          } = ss.metaData,
+          ms = ws && Ms !== us.r.CUSTOM,
+          gs = {};
+        ms && (Qs = gs);
+        let rs, Ds, ys = ms ? await async function(ss, ws, Gs, us) {
+          const ns = bs(ss, ws, Gs, Ks.e),
+            cs = bs(ss, ws, Gs, us),
+            os = await (0, Es.g)((ss => ss === ns || ss === cs));
+          return null !== os && (us === Ks.e || os.blockAtlasWidth <= us) ? os : null
+        }(Ms, Cs, qs, Gs): null;
+        if (null === ys) {
           const {
-            blockMetadata: NN,
-            getDefaultTexture: nN,
-            textureNameToIndex: VN
-          } = await (0, ON.i)(), KN = (0, fN.d)(NN, ((NN, eN) => ({
-            url: RN(jN, nN, NN, "block" === eN ? rN.d.BLOCK : rN.d.ITEM)
-          }))), FN = await
-          function(NN, nN, eN, tN, ON, VN) {
-            return (0, dN.b)((uN => uN.WasmTextureWorker.generateRequired(NN, nN, eN, tN, ON, VN)))
-          }(NN, VN, KN, hN === tN.d, eN, BN), LN = FN.assets;
-          wN = {
-            ...LN,
+            blockMetadata: ss,
+            getDefaultTexture: ws,
+            textureNameToIndex: cs
+          } = await (0, ns.i)(), Ks = (0, Zs.e)(ss, ((ss, Gs) => ({
+            url: ls(ks, ws, ss, "block" === Gs ? Us.f.BLOCK : Us.f.ITEM)
+          }))), os = await
+          function(ss, ws, Gs, us, ns, cs) {
+            return (0, Ps.d)((Es => Es.WasmTextureWorker.generateRequired(ss, ws, Gs, us, ns, cs)))
+          }(ss, cs, Ks, Ms === us.e, Gs, qs), xs = os.assets;
+          ys = {
+            ...xs,
             averageColors: {}
-          }, JN = FN.averageColors(), YN && (iN = JN.then((async NN => {
-            null !== NN && TN === gN && await
-            function(NN, nN, eN, tN, ON) {
-              return (0, uN.n)(HN(NN, nN, tN, ON), eN)
-            }(hN, XN, {
-              ...LN,
-              averageColors: NN
-            }, BN, FN.layerCap)
+          }, rs = os.averageColors(), ms && (Ds = rs.then((async ss => {
+            null !== ss && Qs === gs && await
+            function(ss, ws, Gs, us, ns) {
+              return (0, Es.j)(bs(ss, ws, us, ns), Gs)
+            }(Ms, Cs, {
+              ...xs,
+              averageColors: ss
+            }, qs, os.layerCap)
           })))
         }
-        return function(NN, nN) {
-          var eN, tN;
-          let ON = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Promise.resolve((KN = NN.averageColors, 0 === Object.keys(null !== KN && void 0 !== KN ? KN : {}).length ? null : NN.averageColors)),
-            uN = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Promise.resolve();
-          var KN;
-          const HN = null !== (eN = nN.textureOverrides) && void 0 !== eN ? eN : {},
-            fN = null !== (tN = nN.modelOverrides) && void 0 !== tN ? tN : {},
-            rN = 0 === Object.keys(fN).length ? {} : (0, VN.refusedPackModels)((0, VN.packDisplayName)(nN.metaData), fN, !0, {
+        return function(ss, ws) {
+          var Gs, us;
+          let ns = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Promise.resolve((Ks = ss.averageColors, 0 === Object.keys(null !== Ks && void 0 !== Ks ? Ks : {}).length ? null : ss.averageColors)),
+            Es = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Promise.resolve();
+          var Ks;
+          const bs = null !== (Gs = ws.textureOverrides) && void 0 !== Gs ? Gs : {},
+            Zs = null !== (us = ws.modelOverrides) && void 0 !== us ? us : {},
+            Us = 0 === Object.keys(Zs).length ? {} : (0, cs.refusedPackModels)((0, cs.packDisplayName)(ws.metaData), Zs, !0, {
               strictDraco: !0
             }),
             {
-              animatedBlockTextures: dN,
-              rotatedBlockTextures: LN
-            } = NN,
-            BN = NN => {
-              var nN, eN;
-              return null !== (nN = null !== (eN = dN[NN]) && void 0 !== eN ? eN : LN[NN]) && void 0 !== nN ? nN : null
+              animatedBlockTextures: Ps,
+              rotatedBlockTextures: xs
+            } = ss,
+            qs = ss => {
+              var ws, Gs;
+              return null !== (ws = null !== (Gs = Ps[ss]) && void 0 !== Gs ? Gs : xs[ss]) && void 0 !== ws ? ws : null
             };
           return {
             terrain: {
-              atlasSheets: NN.blockAtlasArr,
-              texture: BN
+              atlasSheets: ss.blockAtlasArr,
+              texture: qs
             },
-            sheetPixels: [...NN.blockAtlasPixels],
-            heldUntil: uN,
-            sheetLayout: NN.imagesPerAtlas,
-            sheetWidth: NN.blockAtlasWidth,
-            armourAtlasUrl: NN.armourAtlas,
-            texture: NN => {
-              var nN, eN;
-              return null !== (nN = null !== (eN = BN(NN)) && void 0 !== eN ? eN : (0, FN.c)(HN, NN)) && void 0 !== nN ? nN : null
+            sheetPixels: [...ss.blockAtlasPixels],
+            heldUntil: Es,
+            sheetLayout: ss.imagesPerAtlas,
+            sheetWidth: ss.blockAtlasWidth,
+            armourAtlasUrl: ss.armourAtlas,
+            texture: ss => {
+              var ws, Gs;
+              return null !== (ws = null !== (Gs = qs(ss)) && void 0 !== Gs ? Gs : (0, os.b)(bs, ss)) && void 0 !== ws ? ws : null
             },
-            model: NN => void 0 === rN[NN] && fN[NN] || null,
-            averageColours: ON
+            model: ss => void 0 === Us[ss] && Zs[ss] || null,
+            averageColours: ns
           }
-        }(wN, NN, JN, iN)
-      }(hN, null === NN.gameSource, eN), YN = {
-        pack: NN.pack,
-        maxLayerWidth: eN,
-        assets: XN
+        }(ys, ss, rs, Ds)
+      }(Ms, null === ss.gameSource, Gs), ms = {
+        pack: ss.pack,
+        maxLayerWidth: Gs,
+        assets: Cs
       };
-      return jN = YN, XN.catch((() => {
-        jN === YN && (jN = null)
-      })), XN
+      return ks = ms, Cs.catch((() => {
+        ks === ms && (ks = null)
+      })), Cs
     }
 
-    function RN(NN, nN, tN, ON) {
-      const VN = (0, FN.c)(NN, tN);
-      if (VN) return VN;
+    function ls(ss, ws, us, ns) {
+      const cs = (0, os.b)(ss, us);
+      if (cs) return cs;
       try {
-        return nN(tN, ON).url
+        return ws(us, ns).url
       } catch {
-        return eN(5779)
+        return Gs(5646)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

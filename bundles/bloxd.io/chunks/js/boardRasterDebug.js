@@ -1,25 +1,25 @@
 export const id = 9;
 export const ids = [9];
 export const modules = {
-  7103: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => KN,
-      e: () => HN,
-      i: () => dN,
-      m: () => uN,
-      p: () => LN,
-      s: () => BN
+  6967: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => Ks,
+      f: () => bs,
+      j: () => Ps,
+      l: () => Es,
+      o: () => xs,
+      s: () => qs
     });
-    var tN = eN(1650),
-      ON = eN(7106);
-    const VN = "skyblock_hub";
+    var us = Gs(1593),
+      ns = Gs(6974);
+    const cs = "skyblock_hub";
 
-    function uN() {
-      var NN;
-      const nN = (0, tN.b)();
-      return nN.gameNameWithVariation !== VN || null === nN.websocketUrl ? null : `${nN.websocketUrl} ${null!==(NN=nN.lobbyName)&&void 0!==NN?NN:""}`
+    function Es() {
+      var ss;
+      const ws = (0, us.b)();
+      return ws.gameNameWithVariation !== cs || null === ws.websocketUrl ? null : `${ws.websocketUrl} ${null!==(ss=ws.lobbyName)&&void 0!==ss?ss:""}`
     }
-    const KN = new Map([
+    const Ks = new Map([
         ["richest", "rich"],
         ["skill_level_v2_foraging", "forag"],
         ["skill_level_v2_combat", "combat"],
@@ -27,32 +27,32 @@ export const modules = {
         ["skill_level_v2_farming", "farm"],
         ["skill_level_v2_fishing", "fish"]
       ]),
-      HN = "other",
-      FN = new Map;
-    let fN = null,
-      rN = new Map;
+      bs = "other",
+      os = new Map;
+    let Zs = null,
+      Us = new Map;
 
-    function dN() {
-      FN.clear(), fN = null
+    function Ps() {
+      os.clear(), Zs = null
     }
 
-    function LN(NN, nN, eN, tN) {
-      var VN, dN;
-      const LN = uN();
-      if (null === LN) return;
-      LN !== fN && (FN.clear(), fN = LN);
-      const BN = (0, ON.n)(NN, {}),
-        jN = "string" === typeof BN.opts ? BN.opts : null,
-        TN = "string" === typeof BN.top ? BN.top : null,
-        hN = JSON.stringify(null !== (VN = BN.around) && void 0 !== VN ? VN : null),
-        RN = function(NN) {
-          var nN;
-          const eN = null === (nN = (0, ON.n)(NN, null)) || void 0 === nN ? void 0 : nN.leaderboard;
-          return "string" === typeof eN ? eN : ""
-        }(jN),
-        XN = null !== (dN = KN.get(RN)) && void 0 !== dN ? dN : HN;
-      let YN = rN.get(XN);
-      void 0 === YN && (YN = {
+    function xs(ss, ws, Gs, us) {
+      var cs, Ps;
+      const xs = Es();
+      if (null === xs) return;
+      xs !== Zs && (os.clear(), Zs = xs);
+      const qs = (0, ns.n)(ss, {}),
+        ks = "string" === typeof qs.opts ? qs.opts : null,
+        Qs = "string" === typeof qs.top ? qs.top : null,
+        Ms = JSON.stringify(null !== (cs = qs.around) && void 0 !== cs ? cs : null),
+        ls = function(ss) {
+          var ws;
+          const Gs = null === (ws = (0, ns.n)(ss, null)) || void 0 === ws ? void 0 : ws.leaderboard;
+          return "string" === typeof Gs ? Gs : ""
+        }(ks),
+        Cs = null !== (Ps = Ks.get(ls)) && void 0 !== Ps ? Ps : bs;
+      let ms = Us.get(Cs);
+      void 0 === ms && (ms = {
         rasters: 0,
         first: 0,
         same: 0,
@@ -61,258 +61,258 @@ export const modules = {
         opts: 0,
         pixels: 0,
         ms: 0
-      }, rN.set(XN, YN)), YN.rasters++, YN.pixels += nN * eN, YN.ms += tN;
-      const gN = FN.get(RN);
-      void 0 === gN ? YN.first++ : gN.text === NN ? YN.same++ : gN.top !== TN ? YN.top++ : gN.around !== hN ? YN.around++ : YN.opts++, FN.set(RN, {
-        text: NN,
-        top: TN,
-        around: hN
+      }, Us.set(Cs, ms)), ms.rasters++, ms.pixels += ws * Gs, ms.ms += us;
+      const gs = os.get(ls);
+      void 0 === gs ? ms.first++ : gs.text === ss ? ms.same++ : gs.top !== Qs ? ms.top++ : gs.around !== Ms ? ms.around++ : ms.opts++, os.set(ls, {
+        text: ss,
+        top: Qs,
+        around: Ms
       })
     }
 
-    function BN() {
-      const NN = rN;
-      return rN = new Map, NN
+    function qs() {
+      const ss = Us;
+      return Us = new Map, ss
     }
   },
-  7096: (NN, nN, eN) => {
-    eN.r(nN), eN.d(nN, {
-      startBoardRasterDebug: () => jN
+  6962: (ss, ws, Gs) => {
+    Gs.r(ws), Gs.d(ws, {
+      startBoardRasterDebug: () => ks
     });
-    var tN = eN(7103);
-    const ON = 6e4,
-      VN = 5,
-      uN = [...tN.c.values(), tN.e];
-    var KN = eN(2892);
-    const HN = 1e3,
-      FN = [];
-    let fN = 0,
-      rN = 0,
-      dN = 0,
-      LN = 0,
-      BN = !1;
+    var us = Gs(6967);
+    const ns = 6e4,
+      cs = 5,
+      Es = [...us.c.values(), us.f];
+    var Ks = Gs(2745);
+    const bs = 1e3,
+      os = [];
+    let Zs = 0,
+      Us = 0,
+      Ps = 0,
+      xs = 0,
+      qs = !1;
 
-    function jN() {
-      (0, KN.p)() && (0, KN.x)((() => {
-        hN(), RN()
-      })), LN = Date.now(), document.addEventListener("visibilitychange", (() => {
-        BN ||= document.hidden
-      })), setInterval(TN, HN)
+    function ks() {
+      (0, Ks.q)() && (0, Ks.w)((() => {
+        Ms(), ls()
+      })), xs = Date.now(), document.addEventListener("visibilitychange", (() => {
+        qs ||= document.hidden
+      })), setInterval(Qs, bs)
     }
 
-    function TN() {
-      const NN = Date.now(),
-        nN = Math.max(0, NN - LN);
-      LN = NN;
-      const eN = BN || document.hidden;
-      if (BN = document.hidden, null === (0, tN.m)()) return hN(), void(0, tN.i)();
-      rN += nN, eN && (dN += nN), rN >= ON && hN()
+    function Qs() {
+      const ss = Date.now(),
+        ws = Math.max(0, ss - xs);
+      xs = ss;
+      const Gs = qs || document.hidden;
+      if (qs = document.hidden, null === (0, us.l)()) return Ms(), void(0, us.j)();
+      Us += ws, Gs && (Ps += ws), Us >= ns && Ms()
     }
 
-    function hN() {
-      const NN = (0, tN.s)();
-      if (0 === NN.size && (0 === rN || dN >= rN)) return rN = 0, void(dN = 0);
-      const nN = function(NN) {
+    function Ms() {
+      const ss = (0, us.s)();
+      if (0 === ss.size && (0 === Us || Ps >= Us)) return Us = 0, void(Ps = 0);
+      const ws = function(ss) {
         let {
-          minute: nN,
-          hubMs: eN,
-          hiddenMs: tN,
-          counts: ON
-        } = NN;
-        const VN = [`boards v1 min=${nN} hubS=${Math.round(eN/1e3)} hidS=${Math.round(tN/1e3)}`];
-        for (const KN of uN) {
-          const NN = ON.get(KN);
-          if (void 0 === NN || 0 === NN.rasters) continue;
-          const nN = (NN.pixels / 1e6).toFixed(1);
-          VN.push(`${KN}=${NN.rasters}/${NN.first}/${NN.same}/${NN.top}/${NN.around}/${NN.opts}/${nN}/${Math.round(NN.ms)}`)
+          minute: ws,
+          hubMs: Gs,
+          hiddenMs: us,
+          counts: ns
+        } = ss;
+        const cs = [`boards v1 min=${ws} hubS=${Math.round(Gs/1e3)} hidS=${Math.round(us/1e3)}`];
+        for (const Ks of Es) {
+          const ss = ns.get(Ks);
+          if (void 0 === ss || 0 === ss.rasters) continue;
+          const ws = (ss.pixels / 1e6).toFixed(1);
+          cs.push(`${Ks}=${ss.rasters}/${ss.first}/${ss.same}/${ss.top}/${ss.around}/${ss.opts}/${ws}/${Math.round(ss.ms)}`)
         }
-        return 1 === VN.length && VN.push("none"), VN.join(" ")
+        return 1 === cs.length && cs.push("none"), cs.join(" ")
       }({
-        minute: fN,
-        hubMs: rN,
-        hiddenMs: dN,
-        counts: NN
+        minute: Zs,
+        hubMs: Us,
+        hiddenMs: Ps,
+        counts: ss
       });
-      fN++, rN = 0, dN = 0, (0, KN.p)() ? (FN.push(nN), FN.length >= VN && RN()) : (0, KN.l)("boards", nN)
+      Zs++, Us = 0, Ps = 0, (0, Ks.q)() ? (os.push(ws), os.length >= cs && ls()) : (0, Ks.l)("boards", ws)
     }
 
-    function RN() {
-      for (const NN of FN.splice(0))(0, KN.l)("boards", NN)
+    function ls() {
+      for (const ss of os.splice(0))(0, Ks.l)("boards", ss)
     }
   },
-  7106: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => jN,
-      g: () => BN,
-      k: () => dN,
-      n: () => fN,
-      q: () => rN
+  6974: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => ks,
+      h: () => qs,
+      l: () => Ps,
+      n: () => Zs,
+      o: () => Us
     });
-    var tN = eN(3723),
-      ON = eN(448);
-    const VN = 1024,
-      uN = 1536,
-      KN = 2 * tN.k + 1,
-      HN = new Intl.NumberFormat("en", {
+    var us = Gs(3603),
+      ns = Gs(418);
+    const cs = 1024,
+      Es = 1536,
+      Ks = 2 * us.l + 1,
+      bs = new Intl.NumberFormat("en", {
         maximumSignificantDigits: 15
       }),
-      FN = 1.5;
+      os = 1.5;
 
-    function fN(NN, nN, eN) {
-      if ("string" !== typeof NN) return nN;
+    function Zs(ss, ws, Gs) {
+      if ("string" !== typeof ss) return ws;
       try {
-        const eN = JSON.parse(NN);
-        return eN && "object" === typeof eN ? eN : nN
-      } catch (tN) {
-        return void 0 !== eN && console.error(`Couldn't parse ${eN}`, tN), nN
+        const Gs = JSON.parse(ss);
+        return Gs && "object" === typeof Gs ? Gs : ws
+      } catch (us) {
+        return void 0 !== Gs && console.error(`Couldn't parse ${Gs}`, us), ws
       }
     }
 
-    function rN(NN) {
-      return fN(NN, null, "a leaderboard's rows")
+    function Us(ss) {
+      return Zs(ss, null, "a leaderboard's rows")
     }
 
-    function dN(NN, nN) {
-      var eN, tN;
-      return null !== nN && void 0 !== nN ? nN : {
-        status: null !== (eN = NN.status) && void 0 !== eN ? eN : "loading",
-        entries: null !== (tN = NN.entries) && void 0 !== tN ? tN : []
+    function Ps(ss, ws) {
+      var Gs, us;
+      return null !== ws && void 0 !== ws ? ws : {
+        status: null !== (Gs = ss.status) && void 0 !== Gs ? Gs : "loading",
+        entries: null !== (us = ss.entries) && void 0 !== us ? us : []
       }
     }
 
-    function LN(NN, nN) {
-      return "number" === typeof NN && Number.isFinite(NN) && NN > 0 ? NN : nN
+    function xs(ss, ws) {
+      return "number" === typeof ss && Number.isFinite(ss) && ss > 0 ? ss : ws
     }
 
-    function BN(NN, nN) {
-      const eN = LN(NN.size, 1);
-      let tN = LN(NN.width, LN(2.5 * eN, 2.5)),
-        ON = LN(NN.height, LN(3.75 * eN, 3.75));
-      Number.isFinite(VN * ON / tN) && Number.isFinite(uN * tN / ON) || (tN = 2.5, ON = 3.75);
-      const KN = ON / tN,
-        HN = Math.max(1, Math.min(VN, nN / KN));
+    function qs(ss, ws) {
+      const Gs = xs(ss.size, 1);
+      let us = xs(ss.width, xs(2.5 * Gs, 2.5)),
+        ns = xs(ss.height, xs(3.75 * Gs, 3.75));
+      Number.isFinite(cs * ns / us) && Number.isFinite(Es * us / ns) || (us = 2.5, ns = 3.75);
+      const Ks = ns / us,
+        bs = Math.max(1, Math.min(cs, ws / Ks));
       return {
-        width: tN,
-        height: ON,
-        layoutWidth: Math.max(VN, uN / KN),
-        layoutHeight: Math.max(uN, VN * KN),
-        pixelWidth: Math.round(HN),
-        pixelHeight: Math.round(Math.max(1, Math.min(nN, HN * KN)))
+        width: us,
+        height: ns,
+        layoutWidth: Math.max(cs, Es / Ks),
+        layoutHeight: Math.max(Es, cs * Ks),
+        pixelWidth: Math.round(bs),
+        pixelHeight: Math.round(Math.max(1, Math.min(ws, bs * Ks)))
       }
     }
 
-    function jN(NN, nN, eN, uN, fN, rN) {
-      NN.setTransform(1, 0, 0, 1, 0, 0), NN.fillStyle = ON.S.defaultNameTagBackground, NN.fillRect(0, 0, nN, eN), NN.scale(nN / uN.layoutWidth, eN / uN.layoutHeight), NN.translate((uN.layoutWidth - VN) / 2, 0),
-        function(NN, nN, eN, VN) {
-          var uN, fN, rN, dN;
+    function ks(ss, ws, Gs, Es, Zs, Us) {
+      ss.setTransform(1, 0, 0, 1, 0, 0), ss.fillStyle = ns.L.defaultNameTagBackground, ss.fillRect(0, 0, ws, Gs), ss.scale(ws / Es.layoutWidth, Gs / Es.layoutHeight), ss.translate((Es.layoutWidth - cs) / 2, 0),
+        function(ss, ws, Gs, cs) {
+          var Es, Zs, Us, Ps;
           const {
-            top: LN,
-            around: BN,
-            showPlayerText: jN,
-            localPlayerDbId: RN
-          } = eN, {
-            whiteUiText: XN,
-            grayUiText: YN,
-            yellowUiText: gN
-          } = ON.S;
-          NN.textBaseline = "middle";
-          const JN = function(nN, eN, tN, ON, VN, uN) {
-              let KN = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
-              NN.font = `bold ${ON}px 'Jetbrains Mono', monospace`, NN.fillStyle = VN, NN.textAlign = KN;
-              let HN = nN.replace(/[\r\n\t]/g, " ");
-              if (NN.measureText(HN).width > uN) {
-                for (; HN.length > 0 && NN.measureText(`${HN}\u2026`).width > uN;) HN = HN.slice(0, -1);
-                HN += "\u2026"
+            top: xs,
+            around: qs,
+            showPlayerText: ks,
+            localPlayerDbId: ls
+          } = Gs, {
+            whiteUiText: Cs,
+            grayUiText: ms,
+            yellowUiText: gs
+          } = ns.L;
+          ss.textBaseline = "middle";
+          const rs = function(ws, Gs, us, ns, cs, Es) {
+              let Ks = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
+              ss.font = `bold ${ns}px 'Jetbrains Mono', monospace`, ss.fillStyle = cs, ss.textAlign = Ks;
+              let bs = ws.replace(/[\r\n\t]/g, " ");
+              if (ss.measureText(bs).width > Es) {
+                for (; bs.length > 0 && ss.measureText(`${bs}\u2026`).width > Es;) bs = bs.slice(0, -1);
+                bs += "\u2026"
               }
-              NN.fillText(HN, eN, tN)
+              ss.fillText(bs, Gs, us)
             },
-            iN = nN => {
-              NN.fillStyle = XN, NN.globalAlpha = .15, NN.fillRect(24, nN, 976, 2), NN.globalAlpha = 1
+            Ds = ws => {
+              ss.fillStyle = Cs, ss.globalAlpha = .15, ss.fillRect(24, ws, 976, 2), ss.globalAlpha = 1
             },
-            wN = null === RN ? null : (0, ON.Tc)(RN),
-            ZN = NN => null !== wN && NN.playerHash === wN,
-            bN = TN(LN.entries, tN.l),
-            GN = "ready" === LN.status && bN.length > 0,
-            sN = null === BN ? [] : TN(BN.entries, KN),
-            cN = bN.some(ZN),
-            oN = null === BN ? null : function(NN) {
-              const nN = NN;
-              if (!nN || !Number.isFinite(nN.rank) || !Number.isFinite(nN.tied) || !Number.isFinite(nN.total)) return null;
-              return nN
-            }(BN.standing),
-            yN = sN.find(ZN),
-            CN = bN.find(ZN),
-            MN = null === oN || void 0 === yN ? null : {
-              value: yN.value,
-              rank: oN.rank
+            ys = null === ls ? null : (0, ns.xc)(ls),
+            Fs = ss => null !== ys && ss.playerHash === ys,
+            zs = Qs(xs.entries, us.m),
+            Os = "ready" === xs.status && zs.length > 0,
+            Is = null === qs ? [] : Qs(qs.entries, Ks),
+            es = zs.some(Fs),
+            Bs = null === qs ? null : function(ss) {
+              const ws = ss;
+              if (!ws || !Number.isFinite(ws.rank) || !Number.isFinite(ws.tied) || !Number.isFinite(ws.total)) return null;
+              return ws
+            }(qs.standing),
+            Hs = Is.find(Fs),
+            Ts = zs.find(Fs),
+            hs = null === Bs || void 0 === Hs ? null : {
+              value: Hs.value,
+              rank: Bs.rank
             },
-            DN = hN(bN, void 0 === CN || CN.value === (null === MN || void 0 === MN ? void 0 : MN.value) ? MN : null),
-            pN = hN(sN, MN),
-            vN = (NN, nN) => {
-              const eN = NN.findIndex(ZN);
-              return eN >= 0 ? nN[eN] : null
+            Ss = Ms(zs, void 0 === Ts || Ts.value === (null === hs || void 0 === hs ? void 0 : hs.value) ? hs : null),
+            ts = Ms(Is, hs),
+            Rs = (ss, ws) => {
+              const Gs = ss.findIndex(Fs);
+              return Gs >= 0 ? ws[Gs] : null
             },
-            IN = null !== (uN = null !== (fN = null === oN || void 0 === oN ? void 0 : oN.rank) && void 0 !== fN ? fN : vN(sN, pN)) && void 0 !== uN ? uN : vN(bN, DN);
-          NN.font = "bold 34px 'Jetbrains Mono', monospace";
-          const SN = [...GN ? DN : [], ...cN ? [] : pN],
-            kN = Math.min(280, Math.max(0, ...SN.map((nN => NN.measureText(HN.format(nN)).width)))),
-            UN = kN <= 80,
-            QN = UN ? 80 : 32 + kN,
-            lN = UN ? 148 : QN + 28,
-            xN = 660 - lN;
-          JN(`TOP ${tN.l}  /  ALL TIME`, 24, 52, 28, YN, 976), JN(jN ? String(null !== (rN = nN.title) && void 0 !== rN ? rN : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, XN, 976), JN("RANK", 32, 174, 28, YN, lN - 40), JN("PLAYER", lN, 174, 28, YN, xN), JN(jN ? String(null !== (dN = nN.scoreLabel) && void 0 !== dN ? dN : "Score").slice(0, 24) : "Score", 992, 174, 28, YN, 304, "right"), iN(202);
-          const aN = (VN - 232) / (tN.l + FN + KN),
-            PN = 208 + tN.l * aN,
-            EN = PN + FN * aN,
-            mN = (nN, eN, tN, ON) => {
-              const VN = ZN(nN);
-              NN.fillStyle = VN ? gN : XN, NN.globalAlpha = VN ? .15 : ON ? .035 : 0, NN.fillRect(24, tN - aN / 2 + 1, 976, aN - 2), NN.globalAlpha = 1;
-              const uN = VN ? gN : XN;
-              JN(HN.format(eN), QN, tN, 34, uN, UN ? 80 : kN, UN ? "center" : "right"), JN(jN ? String(nN.name).slice(0, 64) : "Player", lN, tN, 34, uN, xN);
-              const KN = HN.format(nN.value);
-              JN(NN.measureText(KN).width > 304 ? nN.value.toExponential(6) : KN, 992, tN, 34, uN, 304, "right")
+            Ws = null !== (Es = null !== (Zs = null === Bs || void 0 === Bs ? void 0 : Bs.rank) && void 0 !== Zs ? Zs : Rs(Is, ts)) && void 0 !== Es ? Es : Rs(zs, Ss);
+          ss.font = "bold 34px 'Jetbrains Mono', monospace";
+          const Vs = [...Os ? Ss : [], ...es ? [] : ts],
+            Ls = Math.min(280, Math.max(0, ...Vs.map((ws => ss.measureText(bs.format(ws)).width)))),
+            ps = Ls <= 80,
+            vs = ps ? 80 : 32 + Ls,
+            Ys = ps ? 148 : vs + 28,
+            as = 660 - Ys;
+          rs(`TOP ${us.m}  /  ALL TIME`, 24, 52, 28, ms, 976), rs(ks ? String(null !== (Us = ws.title) && void 0 !== Us ? Us : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, Cs, 976), rs("RANK", 32, 174, 28, ms, Ys - 40), rs("PLAYER", Ys, 174, 28, ms, as), rs(ks ? String(null !== (Ps = ws.scoreLabel) && void 0 !== Ps ? Ps : "Score").slice(0, 24) : "Score", 992, 174, 28, ms, 304, "right"), Ds(202);
+          const fs = (cs - 232) / (us.m + os + Ks),
+            Ns = 208 + us.m * fs,
+            Xs = Ns + os * fs,
+            As = (ws, Gs, us, ns) => {
+              const cs = Fs(ws);
+              ss.fillStyle = cs ? gs : Cs, ss.globalAlpha = cs ? .15 : ns ? .035 : 0, ss.fillRect(24, us - fs / 2 + 1, 976, fs - 2), ss.globalAlpha = 1;
+              const Es = cs ? gs : Cs;
+              rs(bs.format(Gs), vs, us, 34, Es, ps ? 80 : Ls, ps ? "center" : "right"), rs(ks ? String(ws.name).slice(0, 64) : "Player", Ys, us, 34, Es, as);
+              const Ks = bs.format(ws.value);
+              rs(ss.measureText(Ks).width > 304 ? ws.value.toExponential(6) : Ks, 992, us, 34, Es, 304, "right")
             };
-          if (GN)
-            for (const [tN, ON] of bN.entries()) mN(ON, DN[tN], 208 + (tN + .5) * aN, tN % 2 === 0);
+          if (Os)
+            for (const [us, ns] of zs.entries()) As(ns, Ss[us], 208 + (us + .5) * fs, us % 2 === 0);
           else {
-            const NN = "error" === LN.status,
-              nN = NN ? "Couldn't load leaderboard" : "ready" === LN.status ? "No scores yet" : "Loading leaderboard\u2026",
-              eN = NN ? "Trying again shortly" : "ready" === LN.status ? "Be the first on the board!" : "Fetching the top players",
-              tN = (208 + PN) / 2;
-            JN(nN, 512, tN - 28, 40, NN ? ON.S.redUiText : XN, 960, "center"), JN(eN, 512, tN + 27, 30, YN, 960, "center")
+            const ss = "error" === xs.status,
+              ws = ss ? "Couldn't load leaderboard" : "ready" === xs.status ? "No scores yet" : "Loading leaderboard\u2026",
+              Gs = ss ? "Trying again shortly" : "ready" === xs.status ? "Be the first on the board!" : "Fetching the top players",
+              us = (208 + Ns) / 2;
+            rs(ws, 512, us - 28, 40, ss ? ns.L.redUiText : Cs, 960, "center"), rs(Gs, 512, us + 27, 30, ms, 960, "center")
           }
-          const WN = PN + FN * aN / 2;
-          if (null === IN) iN(WN);
+          const ds = Ns + os * fs / 2;
+          if (null === Ws) Ds(ds);
           else {
-            const nN = null === oN ? 0 : oN.tied - 1,
-              eN = `YOUR RANK #${HN.format(IN)}${null===oN?"":` of ${HN.format(oN.total)}`}`;
-            NN.font = "bold 36px 'Jetbrains Mono', monospace";
-            const tN = Math.max(20, Math.min(36, Math.floor(34560 / NN.measureText(eN).width)));
-            JN(eN, 512, WN - (nN > 0 ? 15 : 0), tN, gN, 960, "center"), nN > 0 && JN(`Tied with ${HN.format(nN)} other${1===nN?"":"s"}`, 512, WN + 24, 24, YN, 960, "center")
+            const ws = null === Bs ? 0 : Bs.tied - 1,
+              Gs = `YOUR RANK #${bs.format(Ws)}${null===Bs?"":` of ${bs.format(Bs.total)}`}`;
+            ss.font = "bold 36px 'Jetbrains Mono', monospace";
+            const us = Math.max(20, Math.min(36, Math.floor(34560 / ss.measureText(Gs).width)));
+            rs(Gs, 512, ds - (ws > 0 ? 15 : 0), us, gs, 960, "center"), ws > 0 && rs(`Tied with ${bs.format(ws)} other${1===ws?"":"s"}`, 512, ds + 24, 24, ms, 960, "center")
           }
-          if (null === BN) return;
-          const zN = EN + KN * aN / 2;
-          if (cN) JN(`You're in the top ${tN.l}!`, 512, zN, 40, gN, 960, "center");
-          else if (0 === sN.length) JN("You're not on this board yet", 512, zN, 34, YN, 960, "center");
+          if (null === qs) return;
+          const is = Xs + Ks * fs / 2;
+          if (es) rs(`You're in the top ${us.m}!`, 512, is, 40, gs, 960, "center");
+          else if (0 === Is.length) rs("You're not on this board yet", 512, is, 34, ms, 960, "center");
           else
-            for (const [tN, ON] of sN.entries()) mN(ON, pN[tN], EN + (tN + .5) * aN, tN % 2 === 0)
-        }(NN, fN, rN, uN.layoutHeight)
+            for (const [us, ns] of Is.entries()) As(ns, ts[us], Xs + (us + .5) * fs, us % 2 === 0)
+        }(ss, Zs, Us, Es.layoutHeight)
     }
 
-    function TN(NN, nN) {
-      return Array.isArray(NN) ? NN.slice(0, nN).filter((NN => NN && Number.isFinite(NN.rank) && Number.isFinite(NN.value))) : []
+    function Qs(ss, ws) {
+      return Array.isArray(ss) ? ss.slice(0, ws).filter((ss => ss && Number.isFinite(ss.rank) && Number.isFinite(ss.value))) : []
     }
 
-    function hN(NN, nN) {
-      const eN = [];
-      let tN = !1;
-      return NN.forEach(((ON, VN) => {
-        if (null !== nN && ON.value === nN.value) return void eN.push(nN.rank);
-        const uN = VN > 0 && ON.value === NN[VN - 1].value;
-        uN || (tN = 0 === VN && 1 !== ON.rank), eN.push(uN && !tN ? eN[VN - 1] : ON.rank)
-      })), eN
+    function Ms(ss, ws) {
+      const Gs = [];
+      let us = !1;
+      return ss.forEach(((ns, cs) => {
+        if (null !== ws && ns.value === ws.value) return void Gs.push(ws.rank);
+        const Es = cs > 0 && ns.value === ss[cs - 1].value;
+        Es || (us = 0 === cs && 1 !== ns.rank), Gs.push(Es && !us ? Gs[cs - 1] : ns.rank)
+      })), Gs
     }
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

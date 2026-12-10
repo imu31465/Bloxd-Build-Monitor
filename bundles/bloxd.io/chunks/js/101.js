@@ -1,598 +1,598 @@
 export const id = 101;
 export const ids = [101];
 export const modules = {
-  7028: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => FN,
-      d: () => KN,
-      h: () => HN,
-      k: () => ON,
-      m: () => VN
+  6905: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => os,
+      c: () => Ks,
+      g: () => bs,
+      j: () => ns,
+      k: () => cs
     });
-    var tN = eN(7037);
+    var us = Gs(6909);
 
-    function ON(NN, nN) {
-      return "load" === nN ? `wb:${NN}` : `wb:${NN}:${nN}`
+    function ns(ss, ws) {
+      return "load" === ws ? `wb:${ss}` : `wb:${ss}:${ws}`
     }
 
-    function VN(NN) {
-      if (NN.length < 2 || "w" !== NN[0] || "b" !== NN[1]) return null;
-      if (2 === NN.length) return "load";
-      if (3 === NN.length || ":" !== NN[2]) return null;
-      let nN = 3;
-      for (; nN < NN.length && ":" !== NN[nN];) nN++;
-      return nN === NN.length ? "load" : uN(NN, nN + 1, "ahead") ? "ahead" : uN(NN, nN + 1, "reload") ? "reload" : "optional"
+    function cs(ss) {
+      if (ss.length < 2 || "w" !== ss[0] || "b" !== ss[1]) return null;
+      if (2 === ss.length) return "load";
+      if (3 === ss.length || ":" !== ss[2]) return null;
+      let ws = 3;
+      for (; ws < ss.length && ":" !== ss[ws];) ws++;
+      return ws === ss.length ? "load" : Es(ss, ws + 1, "ahead") ? "ahead" : Es(ss, ws + 1, "reload") ? "reload" : "optional"
     }
 
-    function uN(NN, nN, eN) {
-      if (NN.length - nN !== eN.length) return !1;
-      for (let tN = 0; tN < eN.length; tN++)
-        if (NN[nN + tN] !== eN[tN]) return !1;
+    function Es(ss, ws, Gs) {
+      if (ss.length - ws !== Gs.length) return !1;
+      for (let us = 0; us < Gs.length; us++)
+        if (ss[ws + us] !== Gs[us]) return !1;
       return !0
     }
 
-    function KN(NN) {
-      if (null === VN(NN) || 2 === NN.length) return null;
-      const nN = NN.indexOf(":", 3),
-        eN = -1 === nN ? NN.slice(3) : NN.slice(3, nN);
-      return Object.prototype.hasOwnProperty.call(tN.b, eN) ? eN : "other"
+    function Ks(ss) {
+      if (null === cs(ss) || 2 === ss.length) return null;
+      const ws = ss.indexOf(":", 3),
+        Gs = -1 === ws ? ss.slice(3) : ss.slice(3, ws);
+      return Object.prototype.hasOwnProperty.call(us.b, Gs) ? Gs : "other"
     }
 
-    function HN(NN) {
-      const nN = "bloxd_wasm_";
-      return "bloxd_wasm" === NN ? "core" : NN.startsWith(nN) ? NN.slice(11) : NN
+    function bs(ss) {
+      const ws = "bloxd_wasm_";
+      return "bloxd_wasm" === ss ? "core" : ss.startsWith(ws) ? ss.slice(11) : ss
     }
 
-    function FN(NN) {
-      return "load" === VN(NN)
+    function os(ss) {
+      return "load" === cs(ss)
     }
   },
-  7037: (NN, nN, eN) => {
-    eN.d(nN, {
-      b: () => tN
+  6909: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => us
     });
-    const tN = {
-      bloxd_wasm: () => "b1bc232b392fae4ecaf757daace0445b1b0a1031cf6f4947b17a48b4b8bd39fb",
-      bloxd_wasm_client: () => "a351240a1fd6df2ce12bbf1018059f1ae15f3c05441d9b54bbe55119c599ed56",
-      bloxd_wasm_workers: () => "e3d44b9462305765cf96a9a00a4b8e16f562a6810f269cd3d0f1d60e4826ad92",
-      bloxd_wasm_models: () => "758616167326c925f7ababcdec370a1a7d44abb2bcb0f08efa9449faca098145",
-      bloxd_wasm_webgpu: () => "285bce5eb2472943abdffbdea6af58b9b00ea5e8429eccc8e00730a6421d51d2",
-      bloxd_wasm_webgl: () => "5b828c12067a55fc7e1c91adb491f16071d8b2fdfc6e85faeed5169a5df46658",
-      bloxd_wasm_webgl1: () => "36d6f512a975ea1ab44f76a5eac68aefb82547b3a6d353aadc0a1e38ff7b1380",
-      bloxd_wasm_replay: () => "81b31e6230802fdf39385d6bb6ecf23347dbfd16ee0d0a5590b9f111fea5f597",
-      bloxd_wasm_recorder: () => "7d50b4d40deaa3d41cd1d960960d02ede7c9cb1aa11f0e6de70a762fc56a1cfe",
-      bloxd_wasm_anim: () => "1c60276d6031e665e48c156e2df4236604f74dab0feab8b293b11b4c7b1a24bb",
-      bloxd_wasm_textures: () => "4861a396a28c94df8ff3cd5e2c9bdd0e5b9b83666b9b47f0ea257272ead9d830",
-      bloxd_wasm_shader_pack: () => "d034ccf54c26b6fda1db7be6d66e5857f00eef9416148578ea063d7826a82020"
+    const us = {
+      bloxd_wasm: () => "9a04b7f6ca817878dba524e14ebf3f86da5b88e7142b1ea6704ac178373d7bdc",
+      bloxd_wasm_client: () => "b8b9070b0fecf96a0710ac385073147110aad52d427c4641f86284f6a4ffd452",
+      bloxd_wasm_workers: () => "d88e047787fa3c36c4832a66da84abf024d780459bfd123d09688cb98bad4ee6",
+      bloxd_wasm_models: () => "07a53f599733333e028a4dccfc3c5bd4cb317147ac48cf34a08569767b29ad79",
+      bloxd_wasm_webgpu: () => "a92df0eeda071d8ac8c51924eb6dd527db327aa56e3769d15335ff1e6d3335df",
+      bloxd_wasm_webgl: () => "56bdf0f76c4e67a0e49a99e0d39dea6f1304a688a2d2d81289c957b46d479863",
+      bloxd_wasm_webgl1: () => "0d4cf8ca57d26c6ae1b75e44dbc5334464b261e26de15fddb122d7d3ec96b2ae",
+      bloxd_wasm_replay: () => "027ba95470b2d200927a0092a4ae197f971043dd626939618f93fbc49266bf53",
+      bloxd_wasm_recorder: () => "fcb4c986ebfdfb7a0f846036845c972c30691a5187c1bc0f07a2acc91e5f3148",
+      bloxd_wasm_anim: () => "c76bd5d2dca283f326f82ebbf1a281ef4aebfc1b071ff6acda25877cd503f2fa",
+      bloxd_wasm_textures: () => "3044672eccffdda7c098bac78af7da84f9a39cfda1baf255deae6464c36f0d88",
+      bloxd_wasm_shader_pack: () => "b01caf3f66713d2385971a0fea8e8de4f0b6eefe39b0abf8c2fa6c6c1eb7e036"
     }
   },
-  7024: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => Pn,
-      f: () => ge,
-      j: () => ee,
-      k: () => ue,
-      n: () => An,
-      r: () => te,
-      u: () => Un,
-      w: () => Wn,
-      x: () => Cn,
-      z: () => Ye,
-      A: () => Xe,
-      D: () => zn,
-      F: () => kn
+  6900: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      e: () => aw,
+      g: () => CG,
+      i: () => GG,
+      m: () => EG,
+      q: () => iw,
+      u: () => uG,
+      x: () => Lw,
+      B: () => Xw,
+      F: () => Hw,
+      I: () => lG,
+      K: () => MG,
+      N: () => Aw,
+      O: () => Vw
     });
-    var tN = eN(3143);
-    const ON = Function.prototype.toString,
-      VN = RegExp.prototype.exec,
-      uN = Reflect.apply,
-      KN = Function.prototype.call,
-      HN = Function.prototype.apply,
-      FN = Function.prototype.bind,
-      fN = Object.defineProperty,
-      rN = Uint8Array;
-    let dN, LN;
+    var us = Gs(3018);
+    const ns = Function.prototype.toString,
+      cs = RegExp.prototype.exec,
+      Es = Reflect.apply,
+      Ks = Function.prototype.call,
+      bs = Function.prototype.apply,
+      os = Function.prototype.bind,
+      Zs = Object.defineProperty,
+      Us = Uint8Array;
+    let Ps, xs;
     try {
-      dN = globalThis.crypto, LN = void 0 === dN || null === dN ? void 0 : dN.getRandomValues
+      Ps = globalThis.crypto, xs = void 0 === Ps || null === Ps ? void 0 : Ps.getRandomValues
     } catch {}
-    const BN = "bloxdBindApply";
-    let jN;
+    const qs = "bloxdBindApply";
+    let ks;
     try {
-      const NN = KN;
-      fN(NN, BN, {
+      const ss = Ks;
+      Zs(ss, qs, {
         __proto__: null,
-        value: FN,
+        value: os,
         configurable: !0
       });
       try {
-        jN = NN[BN](HN)
+        ks = ss[qs](bs)
       } finally {
-        delete NN[BN]
+        delete ss[qs]
       }
     } catch {}
-    const TN = 16,
-      hN = 256,
-      RN = 0,
-      XN = 1,
-      YN = 2,
-      gN = 3;
-    let JN, iN = RN,
-      wN = uN,
-      ZN = 0;
+    const Qs = 16,
+      Ms = 256,
+      ls = 0,
+      Cs = 1,
+      ms = 2,
+      gs = 3;
+    let rs, Ds = ls,
+      ys = Es,
+      Fs = 0;
 
-    function bN(NN, nN) {
-      return NN === `function ${nN}() { [native code] }` || NN === `function ${nN}() {\n    [native code]\n}`
+    function zs(ss, ws) {
+      return ss === `function ${ws}() { [native code] }` || ss === `function ${ws}() {\n    [native code]\n}`
     }
-    const GN = 0,
-      sN = 1,
-      cN = 2;
-    let oN = GN;
+    const Os = 0,
+      Is = 1,
+      es = 2;
+    let Bs = Os;
 
-    function yN(NN, nN, eN) {
-      if (oN === cN && iN === XN && ! function() {
-          const NN = JN;
-          return ZN >= hN && (wN(LN, dN, [NN]), ZN = 0), NN[ZN++] < 256 / TN
-        }()) return function(NN, nN, eN) {
-        return wN(NN, nN, eN ?? 0)
+    function Hs(ss, ws, Gs) {
+      if (Bs === es && Ds === Cs && ! function() {
+          const ss = rs;
+          return Fs >= Ms && (ys(xs, Ps, [ss]), Fs = 0), ss[Fs++] < 256 / Qs
+        }()) return function(ss, ws, Gs) {
+        return ys(ss, ws, Gs ?? 0)
       }(...arguments);
-      if (oN === GN || iN === YN) return uN(NN, nN, eN);
-      let tN;
-      oN = GN;
+      if (Bs === Os || Ds === ms) return Es(ss, ws, Gs);
+      let us;
+      Bs = Os;
       try {
-        iN === RN && (iN = gN, iN = function() {
-          const NN = uN(ON, uN, []);
-          if (bN(NN, "apply")) return YN;
-          if (null === uN(VN, /\(\.\.\.arguments\)/, [NN]) && null === uN(VN, /^function\s*\(\.\.\.[\w$]+\)/, [NN])) return YN;
-          if ("function" !== typeof jN || "function" !== typeof KN || "function" !== typeof HN || "function" !== typeof FN || "function" !== typeof fN || "function" !== typeof LN || "function" !== typeof rN || !bN(uN(ON, KN, []), "call") || !bN(uN(ON, HN, []), "apply") || !bN(uN(ON, FN, []), "bind") || !bN(uN(ON, fN, []), "defineProperty") || !bN(uN(ON, LN, []), "getRandomValues") || !bN(uN(ON, rN, []), "Uint8Array")) return YN;
-          const nN = jN,
-            eN = {},
-            tN = function(NN) {
-              return this === eN && NN === eN
+        Ds === ls && (Ds = gs, Ds = function() {
+          const ss = Es(ns, Es, []);
+          if (zs(ss, "apply")) return ms;
+          if (null === Es(cs, /\(\.\.\.arguments\)/, [ss]) && null === Es(cs, /^function\s*\(\.\.\.[\w$]+\)/, [ss])) return ms;
+          if ("function" !== typeof ks || "function" !== typeof Ks || "function" !== typeof bs || "function" !== typeof os || "function" !== typeof Zs || "function" !== typeof xs || "function" !== typeof Us || !zs(Es(ns, Ks, []), "call") || !zs(Es(ns, bs, []), "apply") || !zs(Es(ns, os, []), "bind") || !zs(Es(ns, Zs, []), "defineProperty") || !zs(Es(ns, xs, []), "getRandomValues") || !zs(Es(ns, Us, []), "Uint8Array")) return ms;
+          const ws = ks,
+            Gs = {},
+            us = function(ss) {
+              return this === Gs && ss === Gs
             };
           try {
-            if (!0 !== nN(tN, eN, [eN])) return YN;
-            const NN = new rN(hN);
-            nN(LN, dN, [NN]), JN = NN
+            if (!0 !== ws(us, Gs, [Gs])) return ms;
+            const ss = new Us(Ms);
+            ws(xs, Ps, [ss]), rs = ss
           } catch {
-            return YN
+            return ms
           }
-          return wN = nN, XN
-        }()), tN = uN(NN, nN, eN)
-      } catch (BN) {
-        throw iN = YN, BN
+          return ys = ws, Cs
+        }()), us = Es(ss, ws, Gs)
+      } catch (qs) {
+        throw Ds = ms, qs
       }
-      return oN = cN, tN
+      return Bs = es, us
     }
-    let CN = uN;
+    let Ts = Es;
 
-    function MN() {
-      return (CN === uN ? 0 : 3) + oN
-    }
-
-    function DN() {
-      const NN = MN();
-      return CN = uN, NN
+    function hs() {
+      return (Ts === Es ? 0 : 3) + Bs
     }
 
-    function pN(NN) {
-      CN = NN >= 3 ? yN : uN, oN = NN % 3
-    }
-    const vN = Function.prototype.toString,
-      IN = Object.getOwnPropertyDescriptor,
-      SN = Object.prototype.hasOwnProperty,
-      kN = RegExp.prototype.exec,
-      UN = TextEncoder.prototype.encodeInto,
-      QN = String.prototype.startsWith,
-      lN = Number.prototype.toString,
-      xN = WeakMap.prototype.get,
-      aN = WeakMap.prototype.set,
-      PN = /^function ([\w$ ]*)\(\) \{\s*\[native code\]\s*\}$/,
-      EN = new TextEncoder,
-      mN = new Uint8Array(1024),
-      WN = 9999999,
-      zN = /^(wh:[^#]+)#[abnps]\d{1,7}\.[0-9a-z]{1,7}$/,
-      qN = new WeakMap;
-
-    function AN(NN) {
-      if ("function" !== typeof NN) return "#a0.0";
-      const nN = CN(xN, qN, [NN]);
-      if (void 0 !== nN) return nN;
-      const eN = CN(vN, NN, []),
-        tN = eN.length > WN ? WN : eN.length,
-        ON = `#${function(NN,nN){const eN=CN(kN,PN,[nN]);if(null===eN)return"s";const tN=eN[1];if("ProxyObject"===tN)return"p";if(""!==tN)return CN(QN,tN,["bound "])?"b":"n";try{const nN=IN(NN,"name"),eN=void 0!==nN&&CN(SN,nN,["value"])?nN.value:void 0;return"string"===typeof eN&&CN(QN,eN,["bound "])?"b":"p"}catch{return"p"}}(NN,eN)}${tN}.${function(NN){const{written:nN}=CN(UN,EN,[NN,mN]);let eN=2166136261;for(let tN=0;tN<nN;tN++)eN=(eN^mN[tN])>>>0,eN=eN+(eN<<1)+(eN<<4)+(eN<<7)+(eN<<8)+(eN<<24)>>>0;return CN(lN,eN,[36])}(eN)}`;
-      return CN(aN, qN, [NN, ON]), ON
+    function Ss() {
+      const ss = hs();
+      return Ts = Es, ss
     }
 
-    function Nn(NN) {
-      const nN = CN(kN, zN, [NN]);
-      return null === nN ? NN : nN[1]
+    function ts(ss) {
+      Ts = ss >= 3 ? Hs : Es, Bs = ss % 3
     }
-    var nn = eN(3157),
-      en = eN(7028);
-    const tn = Function.prototype.toString,
-      On = Object.getOwnPropertyDescriptor,
-      Vn = RegExp.prototype.exec,
-      un = Object.prototype.hasOwnProperty,
-      Kn = Set.prototype.has,
-      Hn = WeakMap.prototype.get,
-      Fn = WeakMap.prototype.set,
-      fn = Reflect.get,
-      rn = Object.getPrototypeOf,
-      dn = Date.now,
-      Ln = "undefined" === typeof WebAssembly ? void 0 : WebAssembly;
+    const Rs = Function.prototype.toString,
+      Ws = Object.getOwnPropertyDescriptor,
+      Vs = Object.prototype.hasOwnProperty,
+      Ls = RegExp.prototype.exec,
+      ps = TextEncoder.prototype.encodeInto,
+      vs = String.prototype.startsWith,
+      Ys = Number.prototype.toString,
+      as = WeakMap.prototype.get,
+      fs = WeakMap.prototype.set,
+      Ns = /^function ([\w$ ]*)\(\) \{\s*\[native code\]\s*\}$/,
+      Xs = new TextEncoder,
+      As = new Uint8Array(1024),
+      ds = 9999999,
+      is = /^(wh:[^#]+)#[abnps]\d{1,7}\.[0-9a-z]{1,7}$/,
+      sw = new WeakMap;
 
-    function Bn(NN, nN, eN) {
+    function ww(ss) {
+      if ("function" !== typeof ss) return "#a0.0";
+      const ws = Ts(as, sw, [ss]);
+      if (void 0 !== ws) return ws;
+      const Gs = Ts(Rs, ss, []),
+        us = Gs.length > ds ? ds : Gs.length,
+        ns = `#${function(ss,ws){const Gs=Ts(Ls,Ns,[ws]);if(null===Gs)return"s";const us=Gs[1];if("ProxyObject"===us)return"p";if(""!==us)return Ts(vs,us,["bound "])?"b":"n";try{const ws=Ws(ss,"name"),Gs=void 0!==ws&&Ts(Vs,ws,["value"])?ws.value:void 0;return"string"===typeof Gs&&Ts(vs,Gs,["bound "])?"b":"p"}catch{return"p"}}(ss,Gs)}${us}.${function(ss){const{written:ws}=Ts(ps,Xs,[ss,As]);let Gs=2166136261;for(let us=0;us<ws;us++)Gs=(Gs^As[us])>>>0,Gs=Gs+(Gs<<1)+(Gs<<4)+(Gs<<7)+(Gs<<8)+(Gs<<24)>>>0;return Ts(Ys,Gs,[36])}(Gs)}`;
+      return Ts(fs, sw, [ss, ns]), ns
+    }
+
+    function Gw(ss) {
+      const ws = Ts(Ls, is, [ss]);
+      return null === ws ? ss : ws[1]
+    }
+    var uw = Gs(3036),
+      nw = Gs(6905);
+    const Ew = Function.prototype.toString,
+      Jw = Object.getOwnPropertyDescriptor,
+      Kw = RegExp.prototype.exec,
+      jw = Object.prototype.hasOwnProperty,
+      bw = Set.prototype.has,
+      ow = WeakMap.prototype.get,
+      Zw = WeakMap.prototype.set,
+      Uw = Reflect.get,
+      Pw = Object.getPrototypeOf,
+      xw = Date.now,
+      qw = "undefined" === typeof WebAssembly ? void 0 : WebAssembly;
+
+    function kw(ss, ws, Gs) {
       return {
-        code: NN,
-        holder: nN,
-        key: eN,
+        code: ss,
+        holder: ws,
+        key: Gs,
         ...arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {},
-        native: new RegExp(`^function (get )?${eN}\\(\\) \\{\\s*\\[native code\\]\\s*\\}$`)
+        native: new RegExp(`^function (get )?${Gs}\\(\\) \\{\\s*\\[native code\\]\\s*\\}$`)
       }
     }
 
-    function jn() {
-      return Ln
+    function Qw() {
+      return qw
     }
-    const Tn = Ln?.Instance.prototype,
-      hn = Ln?.Memory.prototype;
+    const Mw = qw?.Instance.prototype,
+      lw = qw?.Memory.prototype;
 
-    function Rn() {
-      return hn
+    function Cw() {
+      return lw
     }
-    let Xn, Yn;
+    let mw, gw;
     try {
-      const NN = globalThis.crypto,
-        nN = NN?.subtle;
-      Xn = NN ? rn(NN) : void 0, Yn = nN ? rn(nN) : void 0
+      const ss = globalThis.crypto,
+        ws = ss?.subtle;
+      mw = ss ? Pw(ss) : void 0, gw = ws ? Pw(ws) : void 0
     } catch {}
 
-    function gn(NN, nN) {
-      for (let eN = NN; void 0 !== eN && null !== eN; eN = rn(eN)) {
-        const NN = On(eN, nN);
-        if (NN) return NN
+    function rw(ss, ws) {
+      for (let Gs = ss; void 0 !== Gs && null !== Gs; Gs = Pw(Gs)) {
+        const ss = Jw(Gs, ws);
+        if (ss) return ss
       }
     }
-    const Jn = [Bn("in", jn, "instantiate", {
+    const Dw = [kw("in", Qw, "instantiate", {
       tier: "weighted",
       onNamespace: !0
-    }), Bn("is", jn, "instantiateStreaming", {
+    }), kw("is", Qw, "instantiateStreaming", {
       tier: "weighted",
       onNamespace: !0
-    }), Bn("co", jn, "compile", {
+    }), kw("co", Qw, "compile", {
       tier: "weighted",
       onNamespace: !0
-    }), Bn("cs", jn, "compileStreaming", {
+    }), kw("cs", Qw, "compileStreaming", {
       tier: "weighted",
       onNamespace: !0
-    }), Bn("mo", jn, "Module", {
+    }), kw("mo", Qw, "Module", {
       isConstructor: !0,
       tier: "punished",
       onNamespace: !0
-    }), Bn("it", jn, "Instance", {
+    }), kw("it", Qw, "Instance", {
       isConstructor: !0,
       tier: "punished",
       onNamespace: !0
-    }), Bn("me", jn, "Memory", {
+    }), kw("me", Qw, "Memory", {
       isConstructor: !0,
       tier: "punished",
       onNamespace: !0
-    }), Bn("ex", (function() {
-      return Tn
+    }), kw("ex", (function() {
+      return Mw
     }), "exports", {
       isGetter: !0,
       tier: "punished"
-    }), Bn("bu", Rn, "buffer", {
+    }), kw("bu", Cw, "buffer", {
       isGetter: !0,
       tier: "punished"
-    }), Bn("gr", Rn, "grow", {
+    }), kw("gr", Cw, "grow", {
       tier: "punished"
-    }), Bn("rc", (function() {
+    }), kw("rc", (function() {
       return "undefined" === typeof Response ? void 0 : Response.prototype
-    }), "clone"), Bn("cr", (function() {
+    }), "clone"), kw("cr", (function() {
       return globalThis
     }), "crypto", {
       isGetter: !0,
       tier: "punished",
       inSecureContext: !0
-    }), Bn("su", (function() {
-      return Xn
+    }), kw("su", (function() {
+      return mw
     }), "subtle", {
       isGetter: !0,
       tier: "punished",
       inSecureContext: !0
-    }), Bn("dg", (function() {
-      return Yn
+    }), kw("dg", (function() {
+      return gw
     }), "digest", {
       tier: "punished",
       inSecureContext: !0
     })];
 
-    function wn(NN) {
-      let nN;
+    function yw(ss) {
+      let ws;
       try {
-        const eN = fn(globalThis, NN);
-        nN = "function" === typeof eN ? eN.prototype : void 0
+        const Gs = Uw(globalThis, ss);
+        ws = "function" === typeof Gs ? Gs.prototype : void 0
       } catch {}
-      return () => nN
+      return () => ws
     }
 
-    function Zn(NN, nN, eN) {
-      return eN.map((eN => Bn(NN, nN, eN)))
+    function Fw(ss, ws, Gs) {
+      return Gs.map((Gs => kw(ss, ws, Gs)))
     }
-    const bn = Bn("rx", wn("HTMLCanvasElement"), "getContext"),
-      Gn = ["createShader", "shaderSource", "compileShader", "createProgram", "linkProgram", "useProgram", "drawArrays", "drawElements", "depthFunc", "depthMask", "enable", "disable", "blendFuncSeparate", "colorMask"],
-      sn = {
-        webgpu: [...Zn("gd", wn("GPUDevice"), ["createShaderModule", "createRenderPipeline", "createCommandEncoder"]), ...Zn("gq", wn("GPUQueue"), ["submit", "writeBuffer"]), ...Zn("ge", wn("GPUCommandEncoder"), ["beginRenderPass", "finish"]), ...Zn("gp", wn("GPURenderPassEncoder"), ["setPipeline", "setBindGroup", "draw", "drawIndexed", "drawIndirect", "drawIndexedIndirect", "executeBundles"]), bn],
-        webgl: [...Zn("g2", wn("WebGL2RenderingContext"), [...Gn, "drawArraysInstanced", "drawElementsInstanced"]), bn],
-        webgl1: [...Zn("g1", wn("WebGLRenderingContext"), Gn), bn]
+    const zw = kw("rx", yw("HTMLCanvasElement"), "getContext"),
+      Ow = ["createShader", "shaderSource", "compileShader", "createProgram", "linkProgram", "useProgram", "drawArrays", "drawElements", "depthFunc", "depthMask", "enable", "disable", "blendFuncSeparate", "colorMask"],
+      Iw = {
+        webgpu: [...Fw("gd", yw("GPUDevice"), ["createShaderModule", "createRenderPipeline", "createCommandEncoder"]), ...Fw("gq", yw("GPUQueue"), ["submit", "writeBuffer"]), ...Fw("ge", yw("GPUCommandEncoder"), ["beginRenderPass", "finish"]), ...Fw("gp", yw("GPURenderPassEncoder"), ["setPipeline", "setBindGroup", "draw", "drawIndexed", "drawIndirect", "drawIndexedIndirect", "executeBundles"]), zw],
+        webgl: [...Fw("g2", yw("WebGL2RenderingContext"), [...Ow, "drawArraysInstanced", "drawElementsInstanced"]), zw],
+        webgl1: [...Fw("g1", yw("WebGLRenderingContext"), Ow), zw]
       };
-    let cn = [];
-    const yn = new WeakMap;
+    let ew = [];
+    const Bw = new WeakMap;
 
-    function Cn(NN, nN) {
-      const eN = DN();
+    function Hw(ss, ws) {
+      const Gs = Ss();
       try {
-        CN(Fn, yn, [NN, nN])
+        Ts(Zw, Bw, [ss, ws])
       } finally {
-        pN(eN)
+        ts(Gs)
       }
     }
 
-    function Mn(NN) {
+    function Tw(ss) {
       try {
-        const nN = he(NN),
-          eN = CN(Hn, yn, [nN]);
-        return Ve(eN, NN) ? Dn(NN, !0) : `${Dn(NN,!1)}${AN(eN??nN)}`
+        const ws = kG(ss),
+          Gs = Ts(ow, Bw, [ws]);
+        return cG(Gs, ss) ? hw(ss, !0) : `${hw(ss,!1)}${ww(Gs??ws)}`
       } catch {
-        return `${Dn(NN,!1)}${AN(void 0)}`
+        return `${hw(ss,!1)}${ww(void 0)}`
       }
     }
 
-    function Dn(NN, nN) {
+    function hw(ss, ws) {
       let {
-        code: eN,
-        key: tN
-      } = NN;
-      return `wh:${eN}${nN?"-dbg":""}:${tN}`
+        code: Gs,
+        key: us
+      } = ss;
+      return `wh:${Gs}${ws?"-dbg":""}:${us}`
     }
 
-    function pn(NN) {
-      return Object.values(sn).flatMap((nN => nN.map((nN => Dn(nN, NN)))))
+    function Sw(ss) {
+      return Object.values(Iw).flatMap((ws => ws.map((ws => hw(ws, ss)))))
     }
-    const vn = new Set(pn(!0)),
-      In = new Set([...pn(!1), ...vn]),
-      Sn = Dn(bn, !1);
+    const tw = new Set(Sw(!0)),
+      Rw = new Set([...Sw(!1), ...tw]),
+      Ww = hw(zw, !1);
 
-    function kn(NN) {
-      cn = sn[NN]
+    function Vw(ss) {
+      ew = Iw[ss]
     }
 
-    function Un(NN) {
-      const nN = DN();
+    function Lw(ss) {
+      const ws = Ss();
       try {
-        return Qn(NN) || Qn(Nn(NN))
+        return pw(ss) || pw(Gw(ss))
       } finally {
-        pN(nN)
+        ts(ws)
       }
     }
 
-    function Qn(NN) {
-      return CN(Kn, In, [NN])
+    function pw(ss) {
+      return Ts(bw, Rw, [ss])
     }
 
-    function xn(NN) {
-      return new Set(Jn.filter((nN => nN.tier === NN)).map((NN => `wh:${NN.code}`)))
+    function vw(ss) {
+      return new Set(Dw.filter((ws => ws.tier === ss)).map((ss => `wh:${ss.code}`)))
     }
-    const an = xn("punished"),
-      Pn = !1,
-      En = new Set(nn.b),
-      mn = xn("weighted");
+    const Yw = vw("punished"),
+      aw = !1,
+      fw = new Set(uw.d),
+      Nw = vw("weighted");
 
-    function Wn(NN) {
-      const nN = DN();
+    function Xw(ss) {
+      const ws = Ss();
       try {
-        return qn(Nn(NN))
+        return dw(Gw(ss))
       } finally {
-        pN(nN)
+        ts(ws)
       }
     }
 
-    function zn(NN) {
-      const nN = DN();
+    function Aw(ss) {
+      const ws = Ss();
       try {
-        return Nn(NN)
+        return Gw(ss)
       } finally {
-        pN(nN)
+        ts(ws)
       }
     }
 
-    function qn(NN) {
-      return CN(Kn, mn, [NN])
+    function dw(ss) {
+      return Ts(bw, Nw, [ss])
     }
 
-    function An(NN) {
-      const nN = DN();
+    function iw(ss) {
+      const ws = Ss();
       try {
-        return Ne(NN)
+        return sG(ss)
       } finally {
-        pN(nN)
+        ts(ws)
       }
     }
 
-    function Ne(NN) {
-      return CN(Kn, En, [NN])
+    function sG(ss) {
+      return Ts(bw, fw, [ss])
     }
 
-    function ne(NN) {
-      return (0, en.c)(NN) || CN(Kn, an, [NN])
+    function wG(ss) {
+      return (0, nw.b)(ss) || Ts(bw, Yw, [ss])
     }
 
-    function ee(NN) {
-      const nN = DN();
+    function GG(ss) {
+      const ws = Ss();
       try {
-        return ne(NN) || Ne(NN)
+        return wG(ss) || sG(ss)
       } finally {
-        pN(nN)
+        ts(ws)
       }
     }
 
-    function te(NN) {
-      const nN = DN();
+    function uG(ss) {
+      const ws = Ss();
       try {
-        return (0, en.c)(NN) || Pn && ne(NN)
+        return (0, nw.b)(ss) || aw && wG(ss)
       } finally {
-        pN(nN)
+        ts(ws)
       }
     }
 
-    function Oe(NN, nN) {
+    function nG(ss, ws) {
       let {
-        isGetter: eN
-      } = nN;
-      const tN = On(NN, eN ? "get" : "value");
-      return void 0 === tN ? void 0 : tN.value
+        isGetter: Gs
+      } = ws;
+      const us = Jw(ss, Gs ? "get" : "value");
+      return void 0 === us ? void 0 : us.value
     }
 
-    function Ve(NN, nN) {
+    function cG(ss, ws) {
       let {
-        isConstructor: eN,
-        native: tN
-      } = nN;
-      return "function" === typeof NN && (!(!eN && CN(un, NN, ["prototype"])) && null !== CN(Vn, tN, [CN(tn, NN, [])]))
+        isConstructor: Gs,
+        native: us
+      } = ws;
+      return "function" === typeof ss && (!(!Gs && Ts(jw, ss, ["prototype"])) && null !== Ts(Kw, us, [Ts(Ew, ss, [])]))
     }
 
-    function ue(NN, nN) {
-      return Ve(NN, Bn("", (() => {}), nN, arguments.length > 2 && void 0 !== arguments[2] && arguments[2] ? {
+    function EG(ss, ws) {
+      return cG(ss, kw("", (() => {}), ws, arguments.length > 2 && void 0 !== arguments[2] && arguments[2] ? {
         isConstructor: !0
       } : {}))
     }
-    let Ke = null,
-      He = null;
-    const Fe = {
+    let JG = null,
+      KG = null;
+    const jG = {
       __proto__: null
     };
-    let fe = 0,
-      re = null;
-    const de = 24,
-      Le = 2e4;
+    let bG = 0,
+      oG = null;
+    const ZG = 24,
+      UG = 2e4;
 
-    function Be() {
+    function PG() {
       try {
-        return globalThis.WebAssembly === Ln
+        return globalThis.WebAssembly === qw
       } catch {
         return !1
       }
     }
 
-    function je(NN) {
+    function xG(ss) {
       try {
-        return function(NN) {
+        return function(ss) {
           const {
-            holder: nN,
-            key: eN,
-            onNamespace: tN,
-            inSecureContext: ON
-          } = NN, VN = nN(), uN = gn(VN, eN);
-          if (!uN) return !(ON && !0 === globalThis.isSecureContext);
-          const KN = Oe(uN, NN);
-          if (!Ve(KN, NN)) return !1;
-          if (tN) {
-            const nN = globalThis.WebAssembly;
-            if (nN !== VN && null !== nN && ("object" === typeof nN || "function" === typeof nN)) {
-              const tN = fn(nN, eN);
-              return tN === KN || void 0 === tN || Ve(tN, NN)
+            holder: ws,
+            key: Gs,
+            onNamespace: us,
+            inSecureContext: ns
+          } = ss, cs = ws(), Es = rw(cs, Gs);
+          if (!Es) return !(ns && !0 === globalThis.isSecureContext);
+          const Ks = nG(Es, ss);
+          if (!cG(Ks, ss)) return !1;
+          if (us) {
+            const ws = globalThis.WebAssembly;
+            if (ws !== cs && null !== ws && ("object" === typeof ws || "function" === typeof ws)) {
+              const us = Uw(ws, Gs);
+              return us === Ks || void 0 === us || cG(us, ss)
             }
           }
           return !0
-        }(NN)
+        }(ss)
       } catch {
         return !1
       }
     }
 
-    function Te(NN) {
-      const nN = `wh:${NN.code}`;
-      if ("punished" === NN.tier) return nN;
+    function qG(ss) {
+      const ws = `wh:${ss.code}`;
+      if ("punished" === ss.tier) return ws;
       try {
-        return `${nN}${AN(he(NN))}`
+        return `${ws}${ww(kG(ss))}`
       } catch {
-        return `${nN}${AN(void 0)}`
+        return `${ws}${ww(void 0)}`
       }
     }
 
-    function he(NN) {
-      const nN = gn(NN.holder(), NN.key),
-        eN = void 0 === nN ? void 0 : Oe(nN, NN);
-      return NN.onNamespace && !Be() && Ve(eN, NN) ? fn(globalThis.WebAssembly, NN.key) : eN
+    function kG(ss) {
+      const ws = rw(ss.holder(), ss.key),
+        Gs = void 0 === ws ? void 0 : nG(ws, ss);
+      return ss.onNamespace && !PG() && cG(Gs, ss) ? Uw(globalThis.WebAssembly, ss.key) : Gs
     }
 
-    function Re(NN) {
-      if (ne(NN)) return 5;
-      const nN = Nn(NN);
-      return qn(nN) ? 4 : Ne(NN) ? 3 : Qn(nN) ? function(NN) {
-        return CN(Kn, vn, [NN])
-      }(nN) ? -1 : nN === Sn ? 0 : 1 : 2
+    function QG(ss) {
+      if (wG(ss)) return 5;
+      const ws = Gw(ss);
+      return dw(ws) ? 4 : sG(ss) ? 3 : pw(ws) ? function(ss) {
+        return Ts(bw, tw, [ss])
+      }(ws) ? -1 : ws === Ww ? 0 : 1 : 2
     }
 
-    function Xe() {
-      const NN = function() {
-        const NN = MN();
-        return iN === RN || iN === XN ? (CN = yN, oN = sN) : CN = uN, NN
+    function MG() {
+      const ss = function() {
+        const ss = hs();
+        return Ds === ls || Ds === Cs ? (Ts = Hs, Bs = Is) : Ts = Es, ss
       }();
       try {
-        if (null === Ke || !ne(Ke)) {
-          const NN = function() {
-            if (void 0 === Ln) return null;
-            let NN = Be() ? null : "wh:wa";
-            const nN = nN => {
-              null !== nN && (null === NN || Re(nN) > Re(NN)) && (NN = nN)
+        if (null === JG || !wG(JG)) {
+          const ss = function() {
+            if (void 0 === qw) return null;
+            let ss = PG() ? null : "wh:wa";
+            const ws = ws => {
+              null !== ws && (null === ss || QG(ws) > QG(ss)) && (ss = ws)
             };
-            for (let eN = 0; eN < Jn.length; eN++) {
-              const NN = Jn[eN];
-              void 0 === NN || je(NN) || nN(Te(NN))
+            for (let Gs = 0; Gs < Dw.length; Gs++) {
+              const ss = Dw[Gs];
+              void 0 === ss || xG(ss) || ws(qG(ss))
             }
-            nN((0, nn.j)());
-            for (let eN = 0; eN < cn.length; eN++) {
-              const NN = cn[eN];
-              void 0 === NN || je(NN) || nN(Mn(NN))
+            ws((0, uw.m)());
+            for (let Gs = 0; Gs < ew.length; Gs++) {
+              const ss = ew[Gs];
+              void 0 === ss || xG(ss) || ws(Tw(ss))
             }
-            return NN
+            return ss
           }();
-          (null === Ke || null !== NN && Re(NN) > Re(Ke)) && (Ke = NN)
+          (null === JG || null !== ss && QG(ss) > QG(JG)) && (JG = ss)
         }
       } finally {
-        pN(NN)
+        ts(ss)
       }
     }
 
-    function Ye(NN, nN) {
-      if ("load" === nN) return void(He ??= (0, en.k)(NN, nN));
-      const eN = (0, en.k)(NN, nN);
-      for (let tN = 0; tN < fe; tN++)
-        if (Fe[tN] === eN) return;
-      fe < de && (Fe[fe++] = eN)
+    function lG(ss, ws) {
+      if ("load" === ws) return void(KG ??= (0, nw.j)(ss, ws));
+      const Gs = (0, nw.j)(ss, ws);
+      for (let us = 0; us < bG; us++)
+        if (jG[us] === Gs) return;
+      bG < ZG && (jG[bG++] = Gs)
     }
 
-    function ge() {
-      let NN = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-      if (null !== He) return He;
-      if (NN && Xe(), null !== Ke) return Ke;
-      if (void 0 === Ln) return "wn:unsupported";
-      const nN = (0, tN.m)();
-      return null === nN ? function(NN) {
-        if (0 === fe) return null;
-        if (NN || null === re) {
-          let NN = 0;
+    function CG() {
+      let ss = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+      if (null !== KG) return KG;
+      if (ss && MG(), null !== JG) return JG;
+      if (void 0 === qw) return "wn:unsupported";
+      const ws = (0, us.m)();
+      return null === ws ? function(ss) {
+        if (0 === bG) return null;
+        if (ss || null === oG) {
+          let ss = 0;
           try {
-            NN = (dn() / Le | 0) % fe
+            ss = (xw() / UG | 0) % bG
           } catch {}
-          re = Fe[NN] ?? Fe[0]
+          oG = jG[ss] ?? jG[0]
         }
-        return re
-      }(NN) : `wn:${nN}`
+        return oG
+      }(ss) : `wn:${ws}`
     }
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

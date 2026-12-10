@@ -1,348 +1,348 @@
 export const id = 27;
 export const ids = [27];
 export const modules = {
-  37602: (NN, nN, eN) => {
-    eN.d(nN, {
-      b: () => HN,
-      f: () => FN,
-      j: () => fN,
-      n: () => rN,
-      q: () => dN,
-      s: () => XN
+  37527: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => bs,
+      g: () => os,
+      i: () => Zs,
+      l: () => Us,
+      p: () => Ps,
+      q: () => Cs
     });
-    var tN = eN(77),
-      ON = eN(4651),
-      VN = eN(4130),
-      uN = eN(27),
-      KN = eN(6145);
-    const HN = 8,
-      FN = "InGameHeaderContainer",
-      fN = "TopRightElements",
-      rN = "TopRightAlerts";
+    var us = Gs(67),
+      ns = Gs(4504),
+      cs = Gs(4020),
+      Es = Gs(25),
+      Ks = Gs(5979);
+    const bs = 8,
+      os = "InGameHeaderContainer",
+      Zs = "TopRightElements",
+      Us = "TopRightAlerts";
 
-    function dN(NN) {
-      const [nN] = (0, ON.b)(), [eN, VN] = (0, tN.useState)(!1);
-      return (0, tN.useLayoutEffect)((() => {
-        if (!NN) return;
-        const nN = document.querySelector(`.${FN}`),
-          eN = document.querySelector(`.${fN}`),
-          tN = () => {
-            const tN = NN.getBoundingClientRect(),
-              ON = nN ? nN.getBoundingClientRect().right : 0,
-              uN = eN ? eN.getBoundingClientRect().left : window.innerWidth,
-              KN = tN.left < ON + HN,
-              FN = tN.right > uN - HN;
-            VN(KN || FN)
+    function Ps(ss) {
+      const [ws] = (0, ns.e)(), [Gs, cs] = (0, us.useState)(!1);
+      return (0, us.useLayoutEffect)((() => {
+        if (!ss) return;
+        const ws = document.querySelector(`.${os}`),
+          Gs = document.querySelector(`.${Zs}`),
+          us = () => {
+            const us = ss.getBoundingClientRect(),
+              ns = ws ? ws.getBoundingClientRect().right : 0,
+              Es = Gs ? Gs.getBoundingClientRect().left : window.innerWidth,
+              Ks = us.left < ns + bs,
+              os = us.right > Es - bs;
+            cs(Ks || os)
           };
-        tN();
-        const ON = new ResizeObserver(tN);
-        return ON.observe(NN), nN && ON.observe(nN), eN && ON.observe(eN), () => {
-          ON.disconnect()
+        us();
+        const ns = new ResizeObserver(us);
+        return ns.observe(ss), ws && ns.observe(ws), Gs && ns.observe(Gs), () => {
+          ns.disconnect()
         }
-      }), [NN, nN]), eN
+      }), [ss, ws]), Gs
     }
-    const LN = `.InGameUi .${FN}`,
-      BN = [LN, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      jN = `.InGameUi .${fN}`,
-      TN = `${jN} .${KN.b}`,
-      hN = 1e3,
-      RN = {
+    const xs = `.InGameUi .${os}`,
+      qs = [xs, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      ks = `.InGameUi .${Zs}`,
+      Qs = `${ks} .${Ks.b}`,
+      Ms = 1e3,
+      ls = {
         top: null,
         bottom: null,
         belowToasts: null
       };
 
-    function XN(NN) {
-      let nN = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : NN,
-        eN = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        ON = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const [KN, FN] = (0, tN.useState)(RN), fN = (0, tN.useRef)(null);
-      return (0, tN.useLayoutEffect)((() => {
-        if (!NN) return;
-        const tN = new ResizeObserver((() => {
-          YN()
+    function Cs(ss) {
+      let ws = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ss,
+        Gs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        ns = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const [Ks, os] = (0, us.useState)(ls), Zs = (0, us.useRef)(null);
+      return (0, us.useLayoutEffect)((() => {
+        if (!ss) return;
+        const us = new ResizeObserver((() => {
+          ms()
         }));
-        tN.observe(NN), nN && nN !== NN && tN.observe(nN);
-        let KN = [],
-          dN = null;
+        us.observe(ss), ws && ws !== ss && us.observe(ws);
+        let Ks = [],
+          Ps = null;
 
-        function RN(NN, nN, eN) {
-          FN((tN => tN.top === NN && tN.bottom === nN && tN.belowToasts === eN ? tN : {
-            top: NN,
-            bottom: nN,
-            belowToasts: eN
+        function ls(ss, ws, Gs) {
+          os((us => us.top === ss && us.bottom === ws && us.belowToasts === Gs ? us : {
+            top: ss,
+            bottom: ws,
+            belowToasts: Gs
           }))
         }
 
-        function XN(NN) {
-          var eN, tN;
-          const ON = null !== (eN = null === nN || void 0 === nN || null === (tN = nN.offsetParent) || void 0 === tN ? void 0 : tN.getBoundingClientRect().top) && void 0 !== eN ? eN : 0;
-          return Math.ceil(NN + HN / 2) - Math.round(ON)
+        function Cs(ss) {
+          var Gs, us;
+          const ns = null !== (Gs = null === ws || void 0 === ws || null === (us = ws.offsetParent) || void 0 === us ? void 0 : us.getBoundingClientRect().top) && void 0 !== Gs ? Gs : 0;
+          return Math.ceil(ss + bs / 2) - Math.round(ns)
         }
 
-        function YN() {
-          var nN;
-          const VN = NN.getBoundingClientRect(),
-            uN = Math.ceil(VN.bottom),
-            FN = function() {
-              var NN, nN;
-              const eN = BN.map((NN => document.querySelector(NN))).filter((NN => null !== NN));
-              dN = ON ? document.querySelector(TN) : null;
-              const VN = null === (NN = dN) || void 0 === NN ? void 0 : NN.closest(jN),
-                uN = null === (nN = dN) || void 0 === nN ? void 0 : nN.closest(`.${rN}`),
-                HN = dN && VN && uN ? [...eN, dN, VN, uN] : eN;
-              for (const ON of HN) KN.includes(ON) || tN.observe(ON);
-              for (const ON of KN) HN.includes(ON) || tN.unobserve(ON);
-              return KN = HN, eN
+        function ms() {
+          var ws;
+          const cs = ss.getBoundingClientRect(),
+            Es = Math.ceil(cs.bottom),
+            os = function() {
+              var ss, ws;
+              const Gs = qs.map((ss => document.querySelector(ss))).filter((ss => null !== ss));
+              Ps = ns ? document.querySelector(Qs) : null;
+              const cs = null === (ss = Ps) || void 0 === ss ? void 0 : ss.closest(ks),
+                Es = null === (ws = Ps) || void 0 === ws ? void 0 : ws.closest(`.${Us}`),
+                bs = Ps && cs && Es ? [...Gs, Ps, cs, Es] : Gs;
+              for (const ns of bs) Ks.includes(ns) || us.observe(ns);
+              for (const ns of Ks) bs.includes(ns) || us.unobserve(ns);
+              return Ks = bs, Gs
             }(),
-            fN = function(NN) {
-              if (!dN) return null;
-              const nN = dN.getBoundingClientRect();
-              return nN.height <= 0 ? null : Array.from(dN.querySelectorAll(".NotificationToast")).some((nN => {
-                const eN = nN.getBoundingClientRect();
-                return eN.width > 0 && NN.left < eN.right + HN && NN.right > eN.left - HN
-              })) ? XN(nN.bottom) : null
-            }(VN),
-            hN = FN.filter((NN => {
-              const nN = NN.getBoundingClientRect();
-              return nN.width > 0 && nN.height > 0 && VN.left < nN.right + HN && VN.right > nN.left - HN
+            Zs = function(ss) {
+              if (!Ps) return null;
+              const ws = Ps.getBoundingClientRect();
+              return ws.height <= 0 ? null : Array.from(Ps.querySelectorAll(".NotificationToast")).some((ws => {
+                const Gs = ws.getBoundingClientRect();
+                return Gs.width > 0 && ss.left < Gs.right + bs && ss.right > Gs.left - bs
+              })) ? Cs(ws.bottom) : null
+            }(cs),
+            Ms = os.filter((ss => {
+              const ws = ss.getBoundingClientRect();
+              return ws.width > 0 && ws.height > 0 && cs.left < ws.right + bs && cs.right > ws.left - bs
             }));
-          if (0 === hN.length && !eN) return void RN(null, uN, fN);
-          const YN = FN.find((NN => NN.matches(LN)));
-          RN(XN(Math.max(null !== (nN = null === YN || void 0 === YN ? void 0 : YN.getBoundingClientRect().bottom) && void 0 !== nN ? nN : 0, ...hN.map((NN => NN.getBoundingClientRect().bottom)))), uN, fN)
+          if (0 === Ms.length && !Gs) return void ls(null, Es, Zs);
+          const ms = os.find((ss => ss.matches(xs)));
+          ls(Cs(Math.max(null !== (ws = null === ms || void 0 === ms ? void 0 : ms.getBoundingClientRect().bottom) && void 0 !== ws ? ws : 0, ...Ms.map((ss => ss.getBoundingClientRect().bottom)))), Es, Zs)
         }
-        fN.current = YN;
-        const gN = setInterval(YN, hN);
-        YN(), window.addEventListener("resize", YN);
-        const JN = (0, uN.l)(VN.f, YN);
+        Zs.current = ms;
+        const gs = setInterval(ms, Ms);
+        ms(), window.addEventListener("resize", ms);
+        const rs = (0, Es.n)(cs.f, ms);
         return () => {
-          fN.current = null, tN.disconnect(), clearInterval(gN), window.removeEventListener("resize", YN), JN()
+          Zs.current = null, us.disconnect(), clearInterval(gs), window.removeEventListener("resize", ms), rs()
         }
-      }), [NN, nN, eN, ON]), (0, tN.useLayoutEffect)((() => {
-        var NN;
-        null === (NN = fN.current) || void 0 === NN || NN.call(fN)
-      }), [KN.top, KN.belowToasts]), KN
+      }), [ss, ws, Gs, ns]), (0, us.useLayoutEffect)((() => {
+        var ss;
+        null === (ss = Zs.current) || void 0 === ss || ss.call(Zs)
+      }), [Ks.top, Ks.belowToasts]), Ks
     }
   },
-  42750: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => HN,
-      i: () => uN,
-      m: () => KN,
-      p: () => FN,
-      r: () => rN,
-      u: () => dN,
-      y: () => fN
+  42505: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => bs,
+      c: () => Es,
+      g: () => Ks,
+      k: () => os,
+      n: () => Us,
+      o: () => Ps,
+      r: () => Zs
     });
-    const tN = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
-      ON = [0, 1, 2, 0, 2, 3],
-      VN = [4, 5];
+    const us = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
+      ns = [0, 1, 2, 0, 2, 3],
+      cs = [4, 5];
 
-    function uN(NN, nN, eN, tN, ON) {
-      for (let uN = 0; uN < 6; uN++) VN.includes(uN) === ON && LN(NN, nN, eN, tN, uN)
+    function Es(ss, ws, Gs, us, ns) {
+      for (let Es = 0; Es < 6; Es++) cs.includes(Es) === ns && xs(ss, ws, Gs, us, Es)
     }
 
-    function KN(NN, nN, eN, tN) {
-      for (let ON = 0; ON < 6; ON++) LN(NN, nN, eN, tN, ON)
+    function Ks(ss, ws, Gs, us) {
+      for (let ns = 0; ns < 6; ns++) xs(ss, ws, Gs, us, ns)
     }
 
-    function HN(NN, nN, eN, tN, ON) {
-      for (let VN = 0; VN < 3; VN++) {
-        const [uN, HN] = [(VN + 1) % 3, (VN + 2) % 3];
-        for (const FN of [-1, 1])
-          for (const fN of [-1, 1]) {
-            const rN = [eN[0], eN[1], eN[2]];
-            rN[uN] += FN * tN[uN] / 2, rN[HN] += fN * tN[HN] / 2;
-            const dN = [ON, ON, ON];
-            dN[VN] = tN[VN] + ON, KN(NN, nN, rN, dN)
+    function bs(ss, ws, Gs, us, ns) {
+      for (let cs = 0; cs < 3; cs++) {
+        const [Es, bs] = [(cs + 1) % 3, (cs + 2) % 3];
+        for (const os of [-1, 1])
+          for (const Zs of [-1, 1]) {
+            const Us = [Gs[0], Gs[1], Gs[2]];
+            Us[Es] += os * us[Es] / 2, Us[bs] += Zs * us[bs] / 2;
+            const Ps = [ns, ns, ns];
+            Ps[cs] = us[cs] + ns, Ks(ss, ws, Us, Ps)
           }
       }
     }
 
-    function FN(NN, nN, eN, VN, uN) {
-      for (let KN = 0; KN < 6; KN++)
-        for (const HN of [0, 1]) {
-          const [FN, fN, rN] = [HN + 2, HN + 1, (HN + 3) % 4], dN = NN.length / 3;
-          for (const [nN, ON] of [
-              [HN, fN],
-              [FN, fN],
-              [FN, rN],
-              [HN, rN]
+    function os(ss, ws, Gs, cs, Es) {
+      for (let Ks = 0; Ks < 6; Ks++)
+        for (const bs of [0, 1]) {
+          const [os, Zs, Us] = [bs + 2, bs + 1, (bs + 3) % 4], Ps = ss.length / 3;
+          for (const [ws, ns] of [
+              [bs, Zs],
+              [os, Zs],
+              [os, Us],
+              [bs, Us]
             ])
-            for (let HN = 0; HN < 3; HN++) {
-              const FN = tN[3 * (4 * KN + nN) + HN],
-                fN = tN[3 * (4 * KN + ON) + HN];
-              NN.push((FN + (fN - FN) * uN) * VN / 2 + eN[HN])
+            for (let bs = 0; bs < 3; bs++) {
+              const os = us[3 * (4 * Ks + ws) + bs],
+                Zs = us[3 * (4 * Ks + ns) + bs];
+              ss.push((os + (Zs - os) * Es) * cs / 2 + Gs[bs])
             }
-          for (const NN of ON) nN.push(dN + NN)
+          for (const ss of ns) ws.push(Ps + ss)
         }
     }
 
-    function fN(NN, nN, eN) {
-      const tN = [nN[0] - NN[0], nN[1] - NN[1], nN[2] - NN[2]],
-        ON = [(NN[0] + nN[0]) / 2, (NN[1] + nN[1]) / 2, (NN[2] + nN[2]) / 2],
-        VN = [];
-      for (let uN = 0; uN < 3; uN++) {
-        const KN = (uN + 1) % 3,
-          HN = (uN + 2) % 3;
-        for (const FN of [NN[KN], nN[KN]])
-          for (const fN of [NN[HN], nN[HN]]) {
-            const NN = [0, 0, 0],
-              nN = [eN, eN, eN];
-            NN[uN] = ON[uN], nN[uN] = tN[uN] + eN, NN[KN] = FN, NN[HN] = fN, VN.push([NN, nN])
+    function Zs(ss, ws, Gs) {
+      const us = [ws[0] - ss[0], ws[1] - ss[1], ws[2] - ss[2]],
+        ns = [(ss[0] + ws[0]) / 2, (ss[1] + ws[1]) / 2, (ss[2] + ws[2]) / 2],
+        cs = [];
+      for (let Es = 0; Es < 3; Es++) {
+        const Ks = (Es + 1) % 3,
+          bs = (Es + 2) % 3;
+        for (const os of [ss[Ks], ws[Ks]])
+          for (const Zs of [ss[bs], ws[bs]]) {
+            const ss = [0, 0, 0],
+              ws = [Gs, Gs, Gs];
+            ss[Es] = ns[Es], ws[Es] = us[Es] + Gs, ss[Ks] = os, ss[bs] = Zs, cs.push([ss, ws])
           }
       }
-      return VN
+      return cs
     }
 
-    function rN(NN, nN, eN) {
-      const tN = nN[0][0],
-        ON = [],
-        VN = [];
-      for (const [uN, HN] of nN) KN(ON, VN, [uN[0] - tN[0], uN[1] - tN[1], uN[2] - tN[2]], HN);
-      return NN.createGameMesh({
-        positions: ON,
-        indices: VN
-      }, eN, tN)
+    function Us(ss, ws, Gs) {
+      const us = ws[0][0],
+        ns = [],
+        cs = [];
+      for (const [Es, bs] of ws) Ks(ns, cs, [Es[0] - us[0], Es[1] - us[1], Es[2] - us[2]], bs);
+      return ss.createGameMesh({
+        positions: ns,
+        indices: cs
+      }, Gs, us)
     }
 
-    function dN(NN, nN, eN, tN) {
-      const ON = [],
-        VN = [];
-      for (const [uN, HN, FN, fN, rN, dN] of nN) KN(ON, VN, [fN + .5, rN + .5, dN + .5], [uN, HN, FN]);
-      return NN.createGameMesh({
-        positions: ON,
-        indices: VN
-      }, eN, tN)
+    function Ps(ss, ws, Gs, us) {
+      const ns = [],
+        cs = [];
+      for (const [Es, bs, os, Zs, Us, Ps] of ws) Ks(ns, cs, [Zs + .5, Us + .5, Ps + .5], [Es, bs, os]);
+      return ss.createGameMesh({
+        positions: ns,
+        indices: cs
+      }, Gs, us)
     }
 
-    function LN(NN, nN, eN, VN, uN) {
-      let [KN, HN, FN] = eN, [fN, rN, dN] = VN;
-      const LN = NN.length / 3;
-      for (let ON = 4 * uN; ON < 4 * uN + 4; ON++) NN.push(tN[3 * ON] * fN / 2 + KN, tN[3 * ON + 1] * rN / 2 + HN, tN[3 * ON + 2] * dN / 2 + FN);
-      for (const tN of ON) nN.push(LN + tN)
+    function xs(ss, ws, Gs, cs, Es) {
+      let [Ks, bs, os] = Gs, [Zs, Us, Ps] = cs;
+      const xs = ss.length / 3;
+      for (let ns = 4 * Es; ns < 4 * Es + 4; ns++) ss.push(us[3 * ns] * Zs / 2 + Ks, us[3 * ns + 1] * Us / 2 + bs, us[3 * ns + 2] * Ps / 2 + os);
+      for (const us of ns) ws.push(xs + us)
     }
   },
-  43969: (NN, nN, eN) => {
-    eN.r(nN), eN.d(nN, {
-      default: () => DN
+  43700: (ss, ws, Gs) => {
+    Gs.r(ws), Gs.d(ws, {
+      default: () => Ss
     });
-    var tN = eN(77),
-      ON = eN(4036),
-      VN = eN(43977);
-    const uN = [1, .62, .05],
-      KN = [.35, .45, .55, .65, .55, .45].map((NN => ({
+    var us = Gs(67),
+      ns = Gs(3925),
+      cs = Gs(43706);
+    const Es = [1, .62, .05],
+      Ks = [.35, .45, .55, .65, .55, .45].map((ss => ({
         size: .85,
-        alpha: NN,
+        alpha: ss,
         crossed: !1
       })));
-    class HN {
-      constructor(NN) {
-        this.api = NN, this.cells = [], this.meshes = void 0, this.pulseMs = 0, this.shown = "", this.meshes = new VN.p(NN)
+    class bs {
+      constructor(ss) {
+        this.api = ss, this.cells = [], this.meshes = void 0, this.pulseMs = 0, this.shown = "", this.meshes = new cs.m(ss)
       }
-      vr(NN) {
-        this.cells = NN, this.shown = "", 0 === NN.length && this.meshes.dispose()
+      Wo(ss) {
+        this.cells = ss, this.shown = "", 0 === ss.length && this.meshes.dispose()
       }
-      afterRender(NN) {
+      afterRender(ss) {
         if (0 === this.cells.length) return;
-        this.pulseMs += NN;
-        const nN = KN[Math.floor(this.pulseMs / 160) % KN.length],
-          eN = new VN.o,
-          tN = [];
-        for (let VN = 0; VN < this.cells.length; VN += 3) {
-          const [NN, ON, KN] = [this.cells[VN], this.cells[VN + 1], this.cells[VN + 2]];
-          this.api.isBlockInLoadedChunk(NN, ON, KN) && 0 === this.api.getBlockId(NN, ON, KN) && (eN.add(NN, ON, KN, uN, nN), tN.push(NN, ON, KN))
+        this.pulseMs += ss;
+        const ws = Ks[Math.floor(this.pulseMs / 160) % Ks.length],
+          Gs = new cs.j,
+          us = [];
+        for (let cs = 0; cs < this.cells.length; cs += 3) {
+          const [ss, ns, Ks] = [this.cells[cs], this.cells[cs + 1], this.cells[cs + 2]];
+          this.api.isBlockInLoadedChunk(ss, ns, Ks) && 0 === this.api.getBlockId(ss, ns, Ks) && (Gs.add(ss, ns, Ks, Es, ws), us.push(ss, ns, Ks))
         }
-        const ON = `${KN.indexOf(nN)}|${tN.join(",")}`;
-        ON !== this.shown && (this.shown = ON, this.meshes.show(eN.toArray()))
+        const ns = `${Ks.indexOf(ws)}|${us.join(",")}`;
+        ns !== this.shown && (this.shown = ns, this.meshes.show(Gs.toArray()))
       }
       dispose() {
         this.meshes.dispose(), this.cells = []
       }
     }
-    var FN = eN(27),
-      fN = eN(42727);
-    const rN = "obQuestCardChanged",
-      dN = "obBlockPop",
-      LN = "obPhaseParty";
-    class BN {
-      constructor(NN) {
-        this.getOneBlockPos = NN, this.card = ["none"], this.pointer = null, this.pending = null, this.holdTimeout = null
+    var os = Gs(25),
+      Zs = Gs(42474);
+    const Us = "obQuestCardChanged",
+      Ps = "obBlockPop",
+      xs = "obPhaseParty";
+    class qs {
+      constructor(ss) {
+        this.getOneBlockPos = ss, this.card = ["none"], this.pointer = null, this.pending = null, this.holdTimeout = null
       }
       getCard() {
         return this.card
       }
-      receiveCard(NN) {
-        null === this.holdTimeout ? (this.card = NN, FN.k.dr(rN, NN, !0), "task" === NN[0] && NN[4] && (this.holdTimeout = setTimeout((() => {
+      receiveCard(ss) {
+        null === this.holdTimeout ? (this.card = ss, os.j.bo(Us, ss, !0), "task" === ss[0] && ss[4] && (this.holdTimeout = setTimeout((() => {
           this.holdTimeout = null;
-          const NN = this.pending;
-          this.pending = null, null !== NN && this.receiveCard(NN)
-        }), 1e3))) : this.pending = NN
+          const ss = this.pending;
+          this.pending = null, null !== ss && this.receiveCard(ss)
+        }), 1e3))) : this.pending = ss
       }
       dispose() {
         null !== this.holdTimeout && (clearTimeout(this.holdTimeout), this.holdTimeout = null), this.pending = null
       }
-      receivePop(NN) {
-        FN.k.dr(dN, NN, !0)
+      receivePop(ss) {
+        os.j.bo(Ps, ss, !0)
       }
-      receiveParty(NN) {
-        FN.k.dr(LN, NN, !0)
+      receiveParty(ss) {
+        os.j.bo(xs, ss, !0)
       }
-      setPointer(NN) {
-        this.pointer = NN
+      setPointer(ss) {
+        this.pointer = ss
       }
-      afterRender(NN) {
-        const nN = this.pointer;
-        if (null === nN) return;
-        const eN = this.getOneBlockPos(),
-          tN = null === eN ? null : NN.projectWorldPosToViewport([eN[0] + .5, eN[1] + 1.9, eN[2] + .5]),
-          ON = null !== tN && tN.x >= 0 && tN.x <= 100 && tN.y >= 0 && tN.y <= 100;
-        (0, fN.g)(nN, !ON), ON && (0, fN.e)(nN, Math.round(100 * tN.x) / 100, Math.round(100 * tN.y) / 100)
+      afterRender(ss) {
+        const ws = this.pointer;
+        if (null === ws) return;
+        const Gs = this.getOneBlockPos(),
+          us = null === Gs ? null : ss.projectWorldPosToViewport([Gs[0] + .5, Gs[1] + 1.9, Gs[2] + .5]),
+          ns = null !== us && us.x >= 0 && us.x <= 100 && us.y >= 0 && us.y <= 100;
+        (0, Zs.e)(ws, !ns), ns && (0, Zs.c)(ws, Math.round(100 * us.x) / 100, Math.round(100 * us.y) / 100)
       }
     }
-    var jN = eN(2573),
-      TN = eN(1791),
-      hN = eN(1441),
-      RN = eN(1521);
-    let XN = 1;
+    var ks = Gs(2437),
+      Qs = Gs(1730),
+      Ms = Gs(1389),
+      ls = Gs(1481);
+    let Cs = 1;
 
-    function YN() {
-      const [NN, nN] = (0, tN.useState)([]), [eN, ON] = (0, tN.useState)(null);
-      return (0, TN.e)(dN, (() => {
-        const NN = {
-          id: XN++,
+    function ms() {
+      const [ss, ws] = (0, us.useState)([]), [Gs, ns] = (0, us.useState)(null);
+      return (0, Qs.i)(Ps, (() => {
+        const ss = {
+          id: Cs++,
           driftRem: 6 * (Math.random() - .5)
         };
-        nN((nN => [...nN.slice(-4), NN])), setTimeout((() => {
-          nN((nN => nN.filter((nN => nN.id !== NN.id))))
+        ws((ws => [...ws.slice(-4), ss])), setTimeout((() => {
+          ws((ws => ws.filter((ws => ws.id !== ss.id))))
         }), 900)
-      })), (0, TN.e)(LN, (NN => {
-        ON({
-          id: XN++,
-          wire: NN
+      })), (0, Qs.i)(xs, (ss => {
+        ns({
+          id: Cs++,
+          wire: ss
         })
-      })), (0, RN.jsxs)(RN.Fragment, {
-        children: [(0, RN.jsx)("div", {
+      })), (0, ls.jsxs)(ls.Fragment, {
+        children: [(0, ls.jsx)("div", {
           className: "OBBlockPops",
-          children: NN.map((NN => (0, RN.jsx)("div", {
+          children: ss.map((ss => (0, ls.jsx)("div", {
             className: "OBBlockPop",
             style: {
-              "--ob-pop-drift": `${NN.driftRem}rem`
+              "--ob-pop-drift": `${ss.driftRem}rem`
             },
-            children: (0, RN.jsx)("span", {
+            children: (0, ls.jsx)("span", {
               className: "OBBlockPopPlus",
               children: "+1"
             })
-          }, NN.id)))
-        }), null !== eN && (0, RN.jsx)(JN, {
-          wire: eN.wire,
+          }, ss.id)))
+        }), null !== Gs && (0, ls.jsx)(rs, {
+          wire: Gs.wire,
           onDone: () => {
-            ON((NN => (null === NN || void 0 === NN ? void 0 : NN.id) === eN.id ? null : NN))
+            ns((ss => (null === ss || void 0 === ss ? void 0 : ss.id) === Gs.id ? null : ss))
           }
-        }, eN.id)]
+        }, Gs.id)]
       })
     }
-    const gN = {
+    const gs = {
       Forest: "oneblockGame:phaseForest",
       Plains: "oneblockGame:phasePlains",
       Hills: "oneblockGame:phaseHills",
@@ -364,74 +364,74 @@ export const modules = {
       Abyss: "oneblockGame:phaseAbyss"
     };
 
-    function JN(NN) {
+    function rs(ss) {
       let {
-        wire: nN,
-        onDone: eN
-      } = NN;
+        wire: ws,
+        onDone: Gs
+      } = ss;
       const {
-        t: ON
-      } = (0, hN.D)(), [VN, uN, KN, HN] = nN, FN = Object.hasOwn(gN, VN) ? ON(gN[VN]) : VN, fN = (0, tN.useRef)(eN);
-      return fN.current = eN, (0, tN.useEffect)((() => {
-        const NN = setTimeout((() => {
-          fN.current()
+        t: ns
+      } = (0, Ms.B)(), [cs, Es, Ks, bs] = ws, os = Object.hasOwn(gs, cs) ? ns(gs[cs]) : cs, Zs = (0, us.useRef)(Gs);
+      return Zs.current = Gs, (0, us.useEffect)((() => {
+        const ss = setTimeout((() => {
+          Zs.current()
         }), 5200);
         return () => {
-          clearTimeout(NN)
+          clearTimeout(ss)
         }
-      }), []), (0, RN.jsxs)("div", {
+      }), []), (0, ls.jsxs)("div", {
         className: "OBPhaseParty",
         role: "status",
-        children: [(0, RN.jsx)("div", {
+        children: [(0, ls.jsx)("div", {
           className: "OBPhasePartyConfetti",
           children: Array.from({
             length: 26
-          }, ((NN, nN) => (0, RN.jsx)("span", {
+          }, ((ss, ws) => (0, ls.jsx)("span", {
             style: {
-              "--ob-confetti-x": 37 * nN % 100 + "%",
-              "--ob-confetti-delay": nN % 7 * 90 + "ms",
-              "--ob-confetti-spin": "" + (nN % 2 === 0 ? 1 : -1)
+              "--ob-confetti-x": 37 * ws % 100 + "%",
+              "--ob-confetti-delay": ws % 7 * 90 + "ms",
+              "--ob-confetti-spin": "" + (ws % 2 === 0 ? 1 : -1)
             }
-          }, nN)))
-        }), (0, RN.jsxs)("div", {
+          }, ws)))
+        }), (0, ls.jsxs)("div", {
           className: "OBPhasePartyPanel",
           style: {
-            "--ob-phase-colour": uN
+            "--ob-phase-colour": Es
           },
-          children: [(0, RN.jsx)("div", {
+          children: [(0, ls.jsx)("div", {
             className: "OBPhasePartyTitle",
-            children: ON("oneblockGame:obPartyUnlocked", {
-              phase: FN
+            children: ns("oneblockGame:obPartyUnlocked", {
+              phase: os
             })
-          }), KN.length > 0 && (0, RN.jsxs)("div", {
+          }), Ks.length > 0 && (0, ls.jsxs)("div", {
             className: "OBPhasePartyNew",
-            children: [(0, RN.jsx)("span", {
+            children: [(0, ls.jsx)("span", {
               className: "OBPhasePartyNewLabel",
-              children: ON("oneblockGame:obPartyNewBlocks")
-            }), KN.map((NN => (0, RN.jsx)("span", {
+              children: ns("oneblockGame:obPartyNewBlocks")
+            }), Ks.map((ss => (0, ls.jsx)("span", {
               className: "OBPhasePartyBlock",
-              children: (0, RN.jsx)(jN.e, {
-                itemName: NN,
+              children: (0, ls.jsx)(ks.e, {
+                itemName: ss,
                 amount: 1
               })
-            }, NN)))]
-          }), HN && (0, RN.jsxs)("div", {
+            }, ss)))]
+          }), bs && (0, ls.jsxs)("div", {
             className: "OBPhasePartyGift",
-            children: [(0, RN.jsx)("span", {
+            children: [(0, ls.jsx)("span", {
               className: "OBPhasePartyBlock",
-              children: (0, RN.jsx)(jN.e, {
+              children: (0, ls.jsx)(ks.e, {
                 itemName: "Chest",
                 amount: 1
               })
-            }), ON("oneblockGame:obPartyGift")]
+            }), ns("oneblockGame:obPartyGift")]
           })]
         })]
       })
     }
-    var iN = eN(1354),
-      wN = eN.n(iN),
-      ZN = eN(37602);
-    const bN = {
+    var Ds = Gs(1294),
+      ys = Gs.n(Ds),
+      Fs = Gs(37527);
+    const zs = {
       mine_1: {
         icon: "Wood Pickaxe",
         key: "oneblockGame:obCardMineFirst",
@@ -469,145 +469,145 @@ export const modules = {
       }
     };
 
-    function GN(NN) {
+    function Os(ss) {
       let {
-        hud: nN
-      } = NN;
-      const eN = (0, TN.f)(rN, nN.getCard());
-      if ("none" === eN[0] || void 0 === bN[eN[1]]) return null;
-      const [, tN, ON, VN, uN, KN, HN, FN, fN, dN] = eN;
-      return (0, RN.jsxs)(RN.Fragment, {
-        children: [(0, RN.jsx)(sN, {
-          task: bN[tN],
-          progress: ON,
-          goal: VN,
-          completed: uN,
-          mineFirst: KN,
-          pickBlockKey: dN,
-          plains: "reach_plains" === tN ? null : {
-            blocksMined: HN,
-            plainsAt: FN
+        hud: ws
+      } = ss;
+      const Gs = (0, Qs.k)(Us, ws.getCard());
+      if ("none" === Gs[0] || void 0 === zs[Gs[1]]) return null;
+      const [, us, ns, cs, Es, Ks, bs, os, Zs, Ps] = Gs;
+      return (0, ls.jsxs)(ls.Fragment, {
+        children: [(0, ls.jsx)(Is, {
+          task: zs[us],
+          progress: ns,
+          goal: cs,
+          completed: Es,
+          mineFirst: Ks,
+          pickBlockKey: Ps,
+          plains: "reach_plains" === us ? null : {
+            blocksMined: bs,
+            plainsAt: os
           },
-          touch: fN
-        }, tN), "mine_1" === tN && 0 === ON && !uN && (0, RN.jsx)(oN, {
-          hud: nN
+          touch: Zs
+        }, us), "mine_1" === us && 0 === ns && !Es && (0, ls.jsx)(Bs, {
+          hud: ws
         })]
       })
     }
 
-    function sN(NN) {
+    function Is(ss) {
       let {
-        task: nN,
-        progress: eN,
-        goal: ON,
-        completed: VN,
-        mineFirst: uN,
-        pickBlockKey: KN,
-        plains: HN,
-        touch: FN
-      } = NN;
+        task: ws,
+        progress: Gs,
+        goal: ns,
+        completed: cs,
+        mineFirst: Es,
+        pickBlockKey: Ks,
+        plains: bs,
+        touch: os
+      } = ss;
       const {
-        t: fN
-      } = (0, hN.D)(), [rN, dN] = (0, tN.useState)(null), LN = (0, ZN.q)(rN);
-      let BN = fN(FN && nN.touchKey ? nN.touchKey : nN.key);
-      return null !== KN ? BN = fN("oneblockGame:obPickABlock", {
-        key: KN
-      }) : uN > 0 && (BN = fN("oneblockGame:obMineFirst", {
-        count: uN
-      })), (0, RN.jsx)("div", {
-        className: wN()("OBQuestCardContainer", {
-          Below: LN
+        t: Zs
+      } = (0, Ms.B)(), [Us, Ps] = (0, us.useState)(null), xs = (0, Fs.p)(Us);
+      let qs = Zs(os && ws.touchKey ? ws.touchKey : ws.key);
+      return null !== Ks ? qs = Zs("oneblockGame:obPickABlock", {
+        key: Ks
+      }) : Es > 0 && (qs = Zs("oneblockGame:obMineFirst", {
+        count: Es
+      })), (0, ls.jsx)("div", {
+        className: ys()("OBQuestCardContainer", {
+          Below: xs
         }),
-        children: (0, RN.jsxs)("div", {
-          ref: dN,
-          className: wN()("OBQuestCard", {
-            Completed: VN,
-            Short: uN > 0 || null !== KN
+        children: (0, ls.jsxs)("div", {
+          ref: Ps,
+          className: ys()("OBQuestCard", {
+            Completed: cs,
+            Short: Es > 0 || null !== Ks
           }),
           role: "status",
-          children: [(0, RN.jsxs)("span", {
+          children: [(0, ls.jsxs)("span", {
             className: "OBQuestCardIcon",
-            children: [(0, RN.jsx)(jN.e, {
-              itemName: nN.icon,
+            children: [(0, ls.jsx)(ks.e, {
+              itemName: ws.icon,
               amount: 1
-            }), VN && (0, RN.jsx)("span", {
+            }), cs && (0, ls.jsx)("span", {
               className: "OBQuestCardTick"
             })]
-          }), (0, RN.jsxs)("div", {
+          }), (0, ls.jsxs)("div", {
             className: "OBQuestCardBody",
-            children: [(0, RN.jsx)("div", {
+            children: [(0, ls.jsx)("div", {
               className: "OBQuestCardLine SmallTextBold",
-              children: BN
-            }), ON > 1 && (0, RN.jsx)(cN, {
+              children: qs
+            }), ns > 1 && (0, ls.jsx)(es, {
               className: "OBQuestCardTaskBar",
-              progress: eN,
-              goal: ON
-            }), null !== HN && HN.blocksMined < HN.plainsAt && (0, RN.jsxs)("div", {
+              progress: Gs,
+              goal: ns
+            }), null !== bs && bs.blocksMined < bs.plainsAt && (0, ls.jsxs)("div", {
               className: "OBQuestCardPlains",
-              children: [(0, RN.jsx)("span", {
+              children: [(0, ls.jsx)("span", {
                 className: "OBQuestCardPlainsLabel",
-                children: fN("oneblockGame:obCardPlainsIn", {
-                  count: HN.plainsAt - HN.blocksMined
+                children: Zs("oneblockGame:obCardPlainsIn", {
+                  count: bs.plainsAt - bs.blocksMined
                 })
-              }), (0, RN.jsx)(cN, {
+              }), (0, ls.jsx)(es, {
                 className: "OBQuestCardPlainsBar",
-                progress: HN.blocksMined,
-                goal: HN.plainsAt,
+                progress: bs.blocksMined,
+                goal: bs.plainsAt,
                 hideCount: !0
               })]
             })]
-          }), VN && (0, RN.jsx)("span", {
+          }), cs && (0, ls.jsx)("span", {
             className: "OBQuestCardBurst"
           })]
         })
       })
     }
 
-    function cN(NN) {
+    function es(ss) {
       let {
-        className: nN,
-        progress: eN,
-        goal: tN,
-        hideCount: ON = !1
-      } = NN;
-      const VN = Math.min(eN, tN);
-      return (0, RN.jsxs)("div", {
-        className: wN()("OBQuestCardBar", nN),
-        children: [(0, RN.jsx)("div", {
+        className: ws,
+        progress: Gs,
+        goal: us,
+        hideCount: ns = !1
+      } = ss;
+      const cs = Math.min(Gs, us);
+      return (0, ls.jsxs)("div", {
+        className: ys()("OBQuestCardBar", ws),
+        children: [(0, ls.jsx)("div", {
           className: "OBQuestCardBarTrack",
           role: "progressbar",
           "aria-valuemin": 0,
-          "aria-valuemax": tN,
-          "aria-valuenow": VN,
-          children: (0, RN.jsx)("div", {
+          "aria-valuemax": us,
+          "aria-valuenow": cs,
+          children: (0, ls.jsx)("div", {
             className: "OBQuestCardBarFill",
             style: {
-              transform: `scaleX(${tN>0?VN/tN:0})`
+              transform: `scaleX(${us>0?cs/us:0})`
             }
           })
-        }), !ON && (0, RN.jsxs)("span", {
+        }), !ns && (0, ls.jsxs)("span", {
           className: "OBQuestCardBarCount",
-          children: [VN, "/", tN]
+          children: [cs, "/", us]
         })]
       })
     }
 
-    function oN(NN) {
+    function Bs(ss) {
       let {
-        hud: nN
-      } = NN;
-      return (0, RN.jsx)("div", {
-        ref: NN => {
-          nN.setPointer(NN)
+        hud: ws
+      } = ss;
+      return (0, ls.jsx)("div", {
+        ref: ss => {
+          ws.setPointer(ss)
         },
         className: "OBBlockPointer",
         hidden: !0,
-        children: (0, RN.jsx)("span", {
+        children: (0, ls.jsx)("span", {
           className: "OBBlockPointerArrow"
         })
       })
     }
-    const yN = {
+    const Hs = {
       Maverick: "Portal Config",
       "Bling Bling": "Bank",
       Fred: "Farmer",
@@ -616,243 +616,243 @@ export const modules = {
       Gill: "Farmer's Guild",
       Wren: "Travelling Trader"
     };
-    const CN = 6400;
+    const Ts = 6400;
 
-    function MN(NN, nN) {
-      const eN = Math.ceil((NN - 3200) / CN);
-      if (eN !== Math.ceil((nN - 3200) / CN) || eN <= 0) return null;
-      const tN = eN * CN + 6;
-      return [tN, 10, tN]
+    function hs(ss, ws) {
+      const Gs = Math.ceil((ss - 3200) / Ts);
+      if (Gs !== Math.ceil((ws - 3200) / Ts) || Gs <= 0) return null;
+      const us = Gs * Ts + 6;
+      return [us, 10, us]
     }
-    const DN = function(NN, nN, eN, VN) {
-      let uN, {
-          localPlayerId: KN
-        } = VN,
-        FN = [],
-        fN = null,
-        rN = null;
-      const dN = new BN((() => {
-        const NN = uN.getPositionView(KN);
-        return null === NN ? null : MN(NN[0], NN[2])
+    const Ss = function(ss, ws, Gs, cs) {
+      let Es, {
+          localPlayerId: Ks
+        } = cs,
+        os = [],
+        Zs = null,
+        Us = null;
+      const Ps = new qs((() => {
+        const ss = Es.getPositionView(Ks);
+        return null === ss ? null : hs(ss[0], ss[2])
       }));
       return {
-        onCreate: NN => {
-          uN = NN, fN = new HN(uN), rN = (0, ON.R)((0, tN.createElement)(tN.Fragment, null, (0, tN.createElement)(GN, {
-            hud: dN
-          }), (0, tN.createElement)(YN)))
+        onCreate: ss => {
+          Es = ss, Zs = new bs(Es), Us = (0, ns.Z)((0, us.createElement)(us.Fragment, null, (0, us.createElement)(Os, {
+            hud: Ps
+          }), (0, us.createElement)(ms)))
         },
         onClose: () => {
-          var NN, nN;
-          null === (NN = rN) || void 0 === NN || NN(), dN.dispose(), null === (nN = fN) || void 0 === nN || nN.dispose(), fN = null
+          var ss, ws;
+          null === (ss = Us) || void 0 === ss || ss(), Ps.dispose(), null === (ws = Zs) || void 0 === ws || ws.dispose(), Zs = null
         },
-        onReceivedMessageFromServer: (NN, nN) => {
-          if ("oneBlockNextBlocks" === NN) FN = nN.blocks.map((NN => uN.blockNameToBlockId(NN)));
-          else if ("obQuestCard" === NN) dN.receiveCard(nN);
-          else if ("obGhostLedge" === NN) {
-            var eN;
-            null === (eN = fN) || void 0 === eN || eN.vr(nN)
-          } else "obBlockPop" === NN ? dN.receivePop(nN) : "obPhaseParty" === NN && dN.receiveParty(nN)
+        onReceivedMessageFromServer: (ss, ws) => {
+          if ("oneBlockNextBlocks" === ss) os = ws.blocks.map((ss => Es.blockNameToBlockId(ss)));
+          else if ("obQuestCard" === ss) Ps.receiveCard(ws);
+          else if ("obGhostLedge" === ss) {
+            var Gs;
+            null === (Gs = Zs) || void 0 === Gs || Gs.Wo(ws)
+          } else "obBlockPop" === ss ? Ps.receivePop(ws) : "obPhaseParty" === ss && Ps.receiveParty(ws)
         },
-        onAfterRender: (NN, nN) => {
-          var eN;
-          null === (eN = fN) || void 0 === eN || eN.afterRender(NN), dN.afterRender(nN)
+        onAfterRender: (ss, ws) => {
+          var Gs;
+          null === (Gs = Zs) || void 0 === Gs || Gs.afterRender(ss), Ps.afterRender(ws)
         },
-        kr: () => {
-          if (0 === FN.length) return;
-          const NN = uN.getPositionView(KN),
-            nN = MN(NN[0], NN[2]);
-          if (!nN) return;
-          const [eN, tN, ON] = nN;
-          if (uN.isBlockInLoadedChunk(eN, tN, ON) && 0 === uN.getBlockId(eN, tN, ON)) {
-            const NN = FN.shift();
-            uN.setBlockId(eN, tN, ON, NN)
+        vo: () => {
+          if (0 === os.length) return;
+          const ss = Es.getPositionView(Ks),
+            ws = hs(ss[0], ss[2]);
+          if (!ws) return;
+          const [Gs, us, ns] = ws;
+          if (Es.isBlockInLoadedChunk(Gs, us, ns) && 0 === Es.getBlockId(Gs, us, ns)) {
+            const ss = os.shift();
+            Es.setBlockId(Gs, us, ns, ss)
           }
         },
-        onPlayerAltAction: (NN, nN, eN, tN, ON, VN) => {
-          ! function(NN, nN, eN, tN) {
-            if (!eN || "Mesh" !== NN.getEntityType(eN)) return !1;
-            const ON = yN[NN.getEntityName(eN)];
-            !!ON && NN.openShop(nN, tN, ON)
-          }(uN, NN, VN, !1)
+        onPlayerAltAction: (ss, ws, Gs, us, ns, cs) => {
+          ! function(ss, ws, Gs, us) {
+            if (!Gs || "Mesh" !== ss.getEntityType(Gs)) return !1;
+            const ns = Hs[ss.getEntityName(Gs)];
+            !!ns && ss.openShop(ws, us, ns)
+          }(Es, ss, cs, !1)
         }
       }
     }
   },
-  43977: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => KN,
-      g: () => HN,
-      k: () => uN,
-      o: () => FN,
-      p: () => fN
+  43706: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      b: () => Ks,
+      f: () => bs,
+      g: () => Es,
+      j: () => os,
+      m: () => Zs
     });
-    var tN = eN(43979),
-      ON = eN(42750);
-    const VN = .35,
-      uN = {
+    var us = Gs(43709),
+      ns = Gs(42505);
+    const cs = .35,
+      Es = {
         size: .9,
         alpha: .35,
         crossed: !1
       },
-      KN = {
+      Ks = {
         size: 1.04,
         alpha: .45,
         crossed: !0
       },
-      HN = [.95, .2, .15];
-    class FN {
+      bs = [.95, .2, .15];
+    class os {
       constructor() {
         this.groups = []
       }
-      add(NN, nN, eN, ON, VN) {
-        let uN = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : tN.c;
-        for (const tN of this.groups)
-          if (dN(tN, ON, VN)) return tN.cells.push(NN, nN, eN), void tN.boxes.push(uN);
+      add(ss, ws, Gs, ns, cs) {
+        let Es = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : us.d;
+        for (const us of this.groups)
+          if (Ps(us, ns, cs)) return us.cells.push(ss, ws, Gs), void us.boxes.push(Es);
         this.groups.push({
-          rgb: ON,
-          look: VN,
-          cells: [NN, nN, eN],
-          boxes: [uN]
+          rgb: ns,
+          look: cs,
+          cells: [ss, ws, Gs],
+          boxes: [Es]
         })
       }
       toArray() {
         return this.groups
       }
     }
-    class fN {
-      constructor(NN) {
-        this.api = NN, this.shown = []
+    class Zs {
+      constructor(ss) {
+        this.api = ss, this.shown = []
       }
-      show(NN) {
-        const nN = [];
-        for (const eN of NN) {
-          const NN = this.shown.findIndex((NN => {
+      show(ss) {
+        const ws = [];
+        for (const Gs of ss) {
+          const ss = this.shown.findIndex((ss => {
             let {
-              group: nN
-            } = NN;
-            return dN(nN, eN.rgb, eN.look) && LN(nN, eN)
-          })); - 1 === NN ? nN.push(this.build(eN)) : (nN.push(this.shown[NN]), this.shown.splice(NN, 1))
+              group: ws
+            } = ss;
+            return Ps(ws, Gs.rgb, Gs.look) && xs(ws, Gs)
+          })); - 1 === ss ? ws.push(this.build(Gs)) : (ws.push(this.shown[ss]), this.shown.splice(ss, 1))
         }
-        this.dispose(), this.shown = nN
+        this.dispose(), this.shown = ws
       }
       dispose() {
         for (const {
-            meshes: NN
+            meshes: ss
           }
           of this.shown)
-          for (const nN of NN) this.api.disposeGameMesh(nN);
+          for (const ws of ss) this.api.disposeGameMesh(ws);
         this.shown = []
       }
-      build(NN) {
+      build(ss) {
         const {
-          rgb: nN,
-          look: eN,
-          boxes: tN
-        } = NN, uN = [nN[0] + (1 - nN[0]) * VN, nN[1] + (1 - nN[1]) * VN, nN[2] + (1 - nN[2]) * VN], KN = [this.buildMesh(NN.cells, nN, eN.alpha, ((NN, nN, ON, VN) => {
-          rN(NN, nN, ON, tN[VN], eN.size, !1)
-        })), this.buildMesh(NN.cells, uN, eN.alpha, ((NN, nN, ON, VN) => {
-          rN(NN, nN, ON, tN[VN], eN.size, !0)
+          rgb: ws,
+          look: Gs,
+          boxes: us
+        } = ss, Es = [ws[0] + (1 - ws[0]) * cs, ws[1] + (1 - ws[1]) * cs, ws[2] + (1 - ws[2]) * cs], Ks = [this.buildMesh(ss.cells, ws, Gs.alpha, ((ss, ws, ns, cs) => {
+          Us(ss, ws, ns, us[cs], Gs.size, !1)
+        })), this.buildMesh(ss.cells, Es, Gs.alpha, ((ss, ws, ns, cs) => {
+          Us(ss, ws, ns, us[cs], Gs.size, !0)
         }))];
-        return eN.crossed && KN.push(this.buildMesh(NN.cells, nN, .9, ((NN, nN, tN) => {
-          (0, ON.p)(NN, nN, tN, eN.size + .01, .12)
+        return Gs.crossed && Ks.push(this.buildMesh(ss.cells, ws, .9, ((ss, ws, us) => {
+          (0, ns.k)(ss, ws, us, Gs.size + .01, .12)
         }))), {
-          group: NN,
-          meshes: KN
+          group: ss,
+          meshes: Ks
         }
       }
-      buildMesh(NN, nN, eN, tN) {
-        const ON = [NN[0], NN[1], NN[2]],
-          VN = [],
-          uN = [];
-        for (let KN = 0; KN < NN.length; KN += 3) tN(VN, uN, [NN[KN] - ON[0] + .5, NN[KN + 1] - ON[1] + .5, NN[KN + 2] - ON[2] + .5], KN / 3);
+      buildMesh(ss, ws, Gs, us) {
+        const ns = [ss[0], ss[1], ss[2]],
+          cs = [],
+          Es = [];
+        for (let Ks = 0; Ks < ss.length; Ks += 3) us(cs, Es, [ss[Ks] - ns[0] + .5, ss[Ks + 1] - ns[1] + .5, ss[Ks + 2] - ns[2] + .5], Ks / 3);
         return this.api.createGameMesh({
-          positions: VN,
-          indices: uN
+          positions: cs,
+          indices: Es
         }, {
-          rgb: [nN[0], nN[1], nN[2]],
-          alpha: eN
-        }, ON)
+          rgb: [ws[0], ws[1], ws[2]],
+          alpha: Gs
+        }, ns)
       }
     }
 
-    function rN(NN, nN, eN, tN, VN, uN) {
-      for (let KN = 0; KN < tN.length; KN += 6) {
-        const HN = [0, 0, 0],
-          FN = [0, 0, 0];
-        for (let NN = 0; NN < 3; NN++) HN[NN] = eN[NN] + ((tN[KN + NN] + tN[KN + NN + 3]) / 2 - .5) * VN, FN[NN] = (tN[KN + NN + 3] - tN[KN + NN]) * VN;
-        (0, ON.i)(NN, nN, HN, FN, uN)
+    function Us(ss, ws, Gs, us, cs, Es) {
+      for (let Ks = 0; Ks < us.length; Ks += 6) {
+        const bs = [0, 0, 0],
+          os = [0, 0, 0];
+        for (let ss = 0; ss < 3; ss++) bs[ss] = Gs[ss] + ((us[Ks + ss] + us[Ks + ss + 3]) / 2 - .5) * cs, os[ss] = (us[Ks + ss + 3] - us[Ks + ss]) * cs;
+        (0, ns.c)(ss, ws, bs, os, Es)
       }
     }
 
-    function dN(NN, nN, eN) {
-      return NN.rgb[0] === nN[0] && NN.rgb[1] === nN[1] && NN.rgb[2] === nN[2] && NN.look === eN
+    function Ps(ss, ws, Gs) {
+      return ss.rgb[0] === ws[0] && ss.rgb[1] === ws[1] && ss.rgb[2] === ws[2] && ss.look === Gs
     }
 
-    function LN(NN, nN) {
-      if (NN.cells.length !== nN.cells.length) return !1;
-      for (let eN = 0; eN < NN.cells.length; eN++)
-        if (NN.cells[eN] !== nN.cells[eN]) return !1;
-      return NN.boxes.every(((NN, eN) => NN === nN.boxes[eN]))
+    function xs(ss, ws) {
+      if (ss.cells.length !== ws.cells.length) return !1;
+      for (let Gs = 0; Gs < ss.cells.length; Gs++)
+        if (ss.cells[Gs] !== ws.cells[Gs]) return !1;
+      return ss.boxes.every(((ss, Gs) => ss === ws.boxes[Gs]))
     }
   },
-  42727: (NN, nN, eN) => {
-    eN.d(nN, {
-      e: () => uN,
-      g: () => VN
+  42474: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      c: () => Es,
+      e: () => cs
     });
-    const tN = new WeakMap;
+    const us = new WeakMap;
 
-    function ON(NN) {
-      let nN = tN.get(NN);
-      return nN || (nN = {
-        hidden: NN.hidden,
+    function ns(ss) {
+      let ws = us.get(ss);
+      return ws || (ws = {
+        hidden: ss.hidden,
         x: NaN,
         y: NaN
-      }, tN.set(NN, nN)), nN
+      }, us.set(ss, ws)), ws
     }
 
-    function VN(NN, nN) {
-      const eN = ON(NN);
-      eN.hidden !== nN && (eN.hidden = nN, NN.hidden = nN)
+    function cs(ss, ws) {
+      const Gs = ns(ss);
+      Gs.hidden !== ws && (Gs.hidden = ws, ss.hidden = ws)
     }
 
-    function uN(NN, nN, eN) {
-      const tN = ON(NN);
-      tN.x === nN && tN.y === eN || (tN.x = nN, tN.y = eN, NN.style.translate = `${nN}vw ${eN}vh`)
+    function Es(ss, ws, Gs) {
+      const us = ns(ss);
+      us.x === ws && us.y === Gs || (us.x = ws, us.y = Gs, ss.style.translate = `${ws}vw ${Gs}vh`)
     }
   },
-  43979: (NN, nN, eN) => {
-    eN.d(nN, {
-      c: () => uN,
-      e: () => rN
+  43709: (ss, ws, Gs) => {
+    Gs.d(ws, {
+      d: () => Es,
+      e: () => Us
     });
-    var tN = eN(12141),
-      ON = eN(12175),
-      VN = eN(12191);
-    const uN = [0, 0, 0, 1, 1, 1],
-      KN = (0, ON.c)([
+    var us = Gs(11861),
+      ns = Gs(11889),
+      cs = Gs(11912);
+    const Es = [0, 0, 0, 1, 1, 1],
+      Ks = (0, ns.b)([
         [2, 0, 2, 6, 6, 6]
       ]),
-      HN = (0, ON.c)([
+      bs = (0, ns.b)([
         [3, 0, 3, 5, 5, 5]
       ]),
-      FN = (0, ON.c)([
+      os = (0, ns.b)([
         [3, 3, 3, 5, 8, 5]
       ]),
-      fN = [0, 1, 2, 3].map((NN => (0, ON.c)((0, ON.o)([
+      Zs = [0, 1, 2, 3].map((ss => (0, ns.b)((0, ns.j)([
         [3, 2, 0, 5, 7, 3]
-      ], NN))));
+      ], ss))));
 
-    function rN(NN) {
+    function Us(ss) {
       const {
-        GT: nN,
-        model: eN,
-        blockModel: ON,
-        meta: rN
-      } = tN.j[NN];
-      return void 0 !== nN ? nN : "CentreCross" === eN ? KN : null !== ON && void 0 !== ON && ON.startsWith("torch") ? rN.halfblockPlacement === VN.d.side ? fN[rN.rot - 1] : rN.halfblockPlacement === VN.d.top ? FN : HN : uN
+        tq: ws,
+        model: Gs,
+        blockModel: ns,
+        meta: Us
+      } = us.i[ss];
+      return void 0 !== ws ? ws : "CentreCross" === Gs ? Ks : null !== ns && void 0 !== ns && ns.startsWith("torch") ? Us.halfblockPlacement === cs.c.side ? Zs[Us.rot - 1] : Us.halfblockPlacement === cs.c.top ? os : bs : Es
     }
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

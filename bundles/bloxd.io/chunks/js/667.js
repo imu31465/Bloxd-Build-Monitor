@@ -1,55 +1,55 @@
 export const id = 667;
 export const ids = [667];
 export const modules = {
-  57574: (NN, nN, eN) => {
-    eN.r(nN), eN.d(nN, {
-      default: () => JN
+  57200: (ss, ws, Gs) => {
+    Gs.r(ws), Gs.d(ws, {
+      default: () => rs
     });
-    var tN = eN(77),
-      ON = eN(7158),
-      VN = eN(2092),
-      uN = eN(1354),
-      KN = eN.n(uN),
-      HN = eN(1797),
-      FN = eN(1441),
-      fN = eN(7127),
-      rN = eN(7140),
-      dN = eN(7149),
-      LN = eN(1521);
+    var us = Gs(67),
+      ns = Gs(7005),
+      cs = Gs(2034),
+      Es = Gs(1294),
+      Ks = Gs.n(Es),
+      bs = Gs(1733),
+      os = Gs(1389),
+      Zs = Gs(6991),
+      Us = Gs(7e3),
+      Ps = Gs(7002),
+      xs = Gs(1481);
 
-    function BN(NN) {
-      return NN.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    function qs(ss) {
+      return ss.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
     }
-    fN.c.registerLanguage("javascript", rN.e), fN.c.registerLanguage("typescript", dN.d);
+    Zs.d.registerLanguage("javascript", Us.e), Zs.d.registerLanguage("typescript", Ps.d);
 
-    function jN(NN, nN) {
-      const eN = BN(NN).replace(/"/g, "&quot;");
-      return `<button type="button" class="DocsCopyButton ${nN}" title="${eN}" aria-label="${eN}"><svg class="DocsCopyIcon" viewBox="0 0 16 16" aria-hidden="true"><rect x="5.5" y="5.5" width="8.5" height="8.5"/><path d="M10.5 3.5V1.5H1.5v9h2"/></svg><svg class="DocsCopiedIcon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-7.5"/></svg></button>`
+    function ks(ss, ws) {
+      const Gs = qs(ss).replace(/"/g, "&quot;");
+      return `<button type="button" class="DocsCopyButton ${ws}" title="${Gs}" aria-label="${Gs}"><svg class="DocsCopyIcon" viewBox="0 0 16 16" aria-hidden="true"><rect x="5.5" y="5.5" width="8.5" height="8.5"/><path d="M10.5 3.5V1.5H1.5v9h2"/></svg><svg class="DocsCopiedIcon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-7.5"/></svg></button>`
     }
 
-    function TN(NN, nN) {
-      const eN = [],
-        tN = NN.toLowerCase(),
-        ON = nN.toLowerCase();
-      let VN = 0;
-      for (; VN < NN.length;) {
-        const uN = tN.indexOf(ON, VN);
-        if (-1 === uN) {
-          eN.push(NN.slice(VN));
+    function Qs(ss, ws) {
+      const Gs = [],
+        us = ss.toLowerCase(),
+        ns = ws.toLowerCase();
+      let cs = 0;
+      for (; cs < ss.length;) {
+        const Es = us.indexOf(ns, cs);
+        if (-1 === Es) {
+          Gs.push(ss.slice(cs));
           break
         }
-        uN > VN && eN.push(NN.slice(VN, uN)), eN.push((0, LN.jsx)("mark", {
+        Es > cs && Gs.push(ss.slice(cs, Es)), Gs.push((0, xs.jsx)("mark", {
           className: "DocsHighlight",
-          children: NN.slice(uN, uN + nN.length)
-        }, uN)), VN = uN + nN.length
+          children: ss.slice(Es, Es + ws.length)
+        }, Es)), cs = Es + ws.length
       }
-      return eN
+      return Gs
     }
-    var hN = eN(1709),
-      RN = eN(1676),
-      XN = eN(41056),
-      YN = eN(41065);
-    const gN = {
+    var Ms = Gs(1656),
+      ls = Gs(1629),
+      Cs = Gs(40883),
+      ms = Gs(40890);
+    const gs = {
         clientOptions: {
           tabStep: "docsClientOptionsTab",
           tabText: "codeEditor:tutorialClientOptionsTab",
@@ -69,351 +69,351 @@ export const modules = {
           pageText: "codeEditor:tutorialCallbacks"
         }
       },
-      JN = (0, tN.memo)((function(NN) {
-        var nN, eN, uN, rN, dN, JN, iN;
+      rs = (0, us.memo)((function(ss) {
+        var ws, Gs, Es, Us, Ps, rs, Ds;
         let {
-          popOutDocs: wN,
-          hideDocs: ZN,
-          tutorialEnabled: bN
-        } = NN;
-        const [GN, sN] = (0, tN.useState)(ON.b[0].id), cN = (0, tN.useRef)(null), oN = (0, tN.useRef)(null), [yN, CN] = (0, tN.useState)(""), [MN, DN] = (0, tN.useState)(0), [pN, vN] = (0, tN.useState)(null), [IN, SN] = (0, tN.useState)(!1), [kN, UN] = (0, tN.useState)(160), QN = (0, tN.useRef)(!1), lN = (0, tN.useRef)(null), xN = (0, XN.k)("docsOverview"), [aN, PN] = (0, tN.useState)(0), EN = Object.values(gN).some((NN => (null === NN || void 0 === NN ? void 0 : NN.tabStep) === xN));
-        (0, tN.useEffect)((() => {
-          EN && yN.length > 0 && (CN(""), PN((NN => NN + 1)))
-        }), [EN, yN]);
-        const mN = yN.length > 0,
-          WN = (0, tN.useMemo)((() => function(NN) {
-            if (!NN) return [];
-            const nN = NN.toLowerCase(),
-              eN = [];
-            for (const tN of ON.b) {
-              const NN = tN.content.toLowerCase();
-              let ON = 0,
-                VN = -1,
-                uN = 0,
-                KN = NN.indexOf(nN, uN);
-              for (; - 1 !== KN;) - 1 === VN && (VN = KN), ON++, uN = KN + nN.length, KN = NN.indexOf(nN, uN);
-              if (0 === ON) continue;
-              const HN = Math.max(0, VN - 40),
-                FN = Math.min(tN.content.length, VN + nN.length + 40),
-                fN = (HN > 0 ? "..." : "") + tN.content.slice(HN, FN).replace(/\n/g, " ") + (FN < tN.content.length ? "..." : "");
-              eN.push({
-                doc: tN,
-                matchCount: ON,
-                snippet: fN
+          popOutDocs: ys,
+          hideDocs: Fs,
+          tutorialEnabled: zs
+        } = ss;
+        const [Os, Is] = (0, us.useState)(ns.d[0].id), es = (0, us.useRef)(null), Bs = (0, us.useRef)(null), [Hs, Ts] = (0, us.useState)(""), [hs, Ss] = (0, us.useState)(0), [ts, Rs] = (0, us.useState)(null), [Ws, Vs] = (0, us.useState)(!1), [Ls, ps] = (0, us.useState)(160), vs = (0, us.useRef)(!1), Ys = (0, us.useRef)(null), as = (0, Cs.j)("docsOverview"), [fs, Ns] = (0, us.useState)(0), Xs = Object.values(gs).some((ss => (null === ss || void 0 === ss ? void 0 : ss.tabStep) === as));
+        (0, us.useEffect)((() => {
+          Xs && Hs.length > 0 && (Ts(""), Ns((ss => ss + 1)))
+        }), [Xs, Hs]);
+        const As = Hs.length > 0,
+          ds = (0, us.useMemo)((() => function(ss) {
+            if (!ss) return [];
+            const ws = ss.toLowerCase(),
+              Gs = [];
+            for (const us of ns.d) {
+              const ss = us.content.toLowerCase();
+              let ns = 0,
+                cs = -1,
+                Es = 0,
+                Ks = ss.indexOf(ws, Es);
+              for (; - 1 !== Ks;) - 1 === cs && (cs = Ks), ns++, Es = Ks + ws.length, Ks = ss.indexOf(ws, Es);
+              if (0 === ns) continue;
+              const bs = Math.max(0, cs - 40),
+                os = Math.min(us.content.length, cs + ws.length + 40),
+                Zs = (bs > 0 ? "..." : "") + us.content.slice(bs, os).replace(/\n/g, " ") + (os < us.content.length ? "..." : "");
+              Gs.push({
+                doc: us,
+                matchCount: ns,
+                snippet: Zs
               })
             }
-            return eN.sort(((NN, nN) => nN.matchCount - NN.matchCount)), eN
-          }(yN)), [yN]),
-          zN = mN ? null !== (nN = null !== (eN = null === (uN = WN.find((NN => NN.doc.id === GN))) || void 0 === uN ? void 0 : uN.doc) && void 0 !== eN ? eN : null === (rN = WN[0]) || void 0 === rN ? void 0 : rN.doc) && void 0 !== nN ? nN : null : null !== (dN = ON.b.find((NN => NN.id === GN))) && void 0 !== dN ? dN : ON.b[0],
+            return Gs.sort(((ss, ws) => ws.matchCount - ss.matchCount)), Gs
+          }(Hs)), [Hs]),
+          is = As ? null !== (ws = null !== (Gs = null === (Es = ds.find((ss => ss.doc.id === Os))) || void 0 === Es ? void 0 : Es.doc) && void 0 !== Gs ? Gs : null === (Us = ds[0]) || void 0 === Us ? void 0 : Us.doc) && void 0 !== ws ? ws : null : null !== (Ps = ns.d.find((ss => ss.id === Os))) && void 0 !== Ps ? Ps : ns.d[0],
           {
-            t: qN
-          } = (0, FN.D)(),
-          AN = qN("codeEditor:copySnippet"),
-          Nn = (0, tN.useMemo)((() => zN ? function(NN, nN, eN, tN) {
-            let ON = nN;
-            ON = ON.replace(/\r\n/g, "\n");
-            const VN = [];
-            ON = ON.replace(/```(\w*)\n([\s\S]*?)```/g, ((NN, nN, tN) => {
-              const ON = VN.length;
-              let uN = BN(tN);
+            t: sw
+          } = (0, os.B)(),
+          ww = sw("codeEditor:copySnippet"),
+          Gw = (0, us.useMemo)((() => is ? function(ss, ws, Gs, us) {
+            let ns = ws;
+            ns = ns.replace(/\r\n/g, "\n");
+            const cs = [];
+            ns = ns.replace(/```(\w*)\n([\s\S]*?)```/g, ((ss, ws, us) => {
+              const ns = cs.length;
+              let Es = qs(us);
               try {
-                uN = fN.c.highlight(tN.trimEnd(), {
-                  language: nN
+                Es = Zs.d.highlight(us.trimEnd(), {
+                  language: ws
                 }).value
-              } catch (KN) {
-                console.warn("Could not highlight documentation code block", KN)
+              } catch (Ks) {
+                console.warn("Could not highlight documentation code block", Ks)
               }
-              return VN.push(`<div class="DocsCodeBlockRow"><pre class="DocsCodeBlock" data-lang="${nN}"><code>${uN}</code></pre>${jN(eN,"DocsCopyBlock")}</div>`), `\0PLACEHOLDER_${ON}\0`
-            })), ON = ON.replace(/(`{1,2})([^\n]+?)\1(?!`)/g, ((nN, tN, ON) => {
-              const uN = VN.length,
-                KN = 2 === tN.length ? ON.replace(/^ (.*) $/, "$1") : ON;
-              let HN = BN(KN);
+              return cs.push(`<div class="DocsCodeBlockRow"><pre class="DocsCodeBlock" data-lang="${ws}"><code>${Es}</code></pre>${ks(Gs,"DocsCopyBlock")}</div>`), `\0PLACEHOLDER_${ns}\0`
+            })), ns = ns.replace(/(`{1,2})([^\n]+?)\1(?!`)/g, ((ws, us, ns) => {
+              const Es = cs.length,
+                Ks = 2 === us.length ? ns.replace(/^ (.*) $/, "$1") : ns;
+              let bs = qs(Ks);
               try {
-                "apiReference" !== NN && "callbacks" !== NN || (HN = fN.c.highlight(KN.trimEnd().replaceAll("\\|", "|"), {
+                "apiReference" !== ss && "callbacks" !== ss || (bs = Zs.d.highlight(Ks.trimEnd().replaceAll("\\|", "|"), {
                   language: "typescript"
                 }).value)
-              } catch (FN) {
-                console.warn("Could not highlight documentation snippet", FN)
+              } catch (os) {
+                console.warn("Could not highlight documentation snippet", os)
               }
-              return VN.push(`<span class="DocsInlineCodeRow"><code class="DocsInlineCode">${HN}</code>${jN(eN,"DocsCopyInline")}</span>`), `\0PLACEHOLDER_${uN}\0`
-            })), ON = BN(ON), ON = ON.replace(/^#### (.+)$/gm, '<h4 class="DocsH4">$1</h4>'), ON = ON.replace(/^### (.+)$/gm, '<h3 class="DocsH3">$1</h3>'), ON = ON.replace(/^## (.+)$/gm, '<h2 class="DocsH2">$1</h2>'), ON = ON.replace(/^# (.+)$/gm, '<h1 class="DocsH1">$1</h1>'), ON = ON.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>"), ON = ON.replace(/\[([^\]]+)\]\(([^)]+)\)/g, ((NN, nN, eN) => eN.startsWith("#") ? `<a class="DocsAnchor" data-id="${eN}">${nN}</a>` : `<a href="${eN}" target="_blank" rel="noopener noreferrer">${nN}</a>`)), ON = ON.replace(/^(\|.+\|)\n(\|[\s:\-|]+\|)\n((?:\|.+\|\s*\r?\n?)*)/gm, ((NN, nN, eN, tN) => `<table class="DocsTable"><thead><tr>${nN.split("|").slice(1,-1).map((NN=>`<th>${NN.trim()}</th>`)).join("")}</tr></thead><tbody>${tN.trim().split("\n").map((NN=>`<tr>${NN.split("|").slice(1,-1).map((NN=>`<td>${NN.trim()}</td>`)).join("")}</tr>`)).join("")}</tbody></table>`)), ON = ON.replace(/(?:^[ \t]*([*-])[ \t]+.+(?:\n|$))+/gm, ((NN, nN) => function(NN, nN) {
-              const eN = "*" === nN,
-                tN = [];
-              for (const KN of NN.split("\n")) {
-                const NN = KN.match(/^([ \t]*)(?:[*-])[ \t]+(.+)$/);
-                NN && tN.push({
-                  indent: NN[1].replace(/\t/g, "  ").length,
-                  content: NN[2]
+              return cs.push(`<span class="DocsInlineCodeRow"><code class="DocsInlineCode">${bs}</code>${ks(Gs,"DocsCopyInline")}</span>`), `\0PLACEHOLDER_${Es}\0`
+            })), ns = qs(ns), ns = ns.replace(/^#### (.+)$/gm, '<h4 class="DocsH4">$1</h4>'), ns = ns.replace(/^### (.+)$/gm, '<h3 class="DocsH3">$1</h3>'), ns = ns.replace(/^## (.+)$/gm, '<h2 class="DocsH2">$1</h2>'), ns = ns.replace(/^# (.+)$/gm, '<h1 class="DocsH1">$1</h1>'), ns = ns.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>"), ns = ns.replace(/\[([^\]]+)\]\(([^)]+)\)/g, ((ss, ws, Gs) => Gs.startsWith("#") ? `<a class="DocsAnchor" data-id="${Gs}">${ws}</a>` : `<a href="${Gs}" target="_blank" rel="noopener noreferrer">${ws}</a>`)), ns = ns.replace(/^(\|.+\|)\n(\|[\s:\-|]+\|)\n((?:\|.+\|\s*\r?\n?)*)/gm, ((ss, ws, Gs, us) => `<table class="DocsTable"><thead><tr>${ws.split("|").slice(1,-1).map((ss=>`<th>${ss.trim()}</th>`)).join("")}</tr></thead><tbody>${us.trim().split("\n").map((ss=>`<tr>${ss.split("|").slice(1,-1).map((ss=>`<td>${ss.trim()}</td>`)).join("")}</tr>`)).join("")}</tbody></table>`)), ns = ns.replace(/(?:^[ \t]*([*-])[ \t]+.+(?:\n|$))+/gm, ((ss, ws) => function(ss, ws) {
+              const Gs = "*" === ws,
+                us = [];
+              for (const Ks of ss.split("\n")) {
+                const ss = Ks.match(/^([ \t]*)(?:[*-])[ \t]+(.+)$/);
+                ss && us.push({
+                  indent: ss[1].replace(/\t/g, "  ").length,
+                  content: ss[2]
                 })
               }
-              let ON = "";
-              const VN = [],
-                uN = eN ? "ol" : "ul";
+              let ns = "";
+              const cs = [],
+                Es = Gs ? "ol" : "ul";
               for (const {
-                  indent: KN,
-                  content: HN
+                  indent: Ks,
+                  content: bs
                 }
-                of tN) {
-                for (; VN.length > 0 && KN < VN[VN.length - 1];) ON += `</${uN}></li>`, VN.pop();
-                (0 === VN.length || KN > VN[VN.length - 1]) && (VN.length > 0 && (ON = ON.replace(/<\/li>$/, "")), ON += `<${uN} class="DocsList">`, VN.push(KN)), ON += `<li class="DocsListItem">${HN}</li>`
+                of us) {
+                for (; cs.length > 0 && Ks < cs[cs.length - 1];) ns += `</${Es}></li>`, cs.pop();
+                (0 === cs.length || Ks > cs[cs.length - 1]) && (cs.length > 0 && (ns = ns.replace(/<\/li>$/, "")), ns += `<${Es} class="DocsList">`, cs.push(Ks)), ns += `<li class="DocsListItem">${bs}</li>`
               }
-              for (; VN.length > 0;) ON += `</${uN}>`, VN.pop(), VN.length > 0 && (ON += "</li>");
-              return ON
-            }(NN, nN))), ON = ON.replace(/\n{2,}/g, "\n<br/>\n");
-            for (let uN = 0; uN < VN.length; uN++) ON = ON.replace(`\0PLACEHOLDER_${uN}\0`, VN[uN]);
-            if (tN) {
-              const NN = BN(tN).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"),
-                nN = new RegExp(NN, "gi");
-              ON = ON.replace(/([^<>]+)(?=<|$)/g, (NN => NN.replace(nN, (NN => `<mark class="DocsHighlight">${NN}</mark>`))))
+              for (; cs.length > 0;) ns += `</${Es}>`, cs.pop(), cs.length > 0 && (ns += "</li>");
+              return ns
+            }(ss, ws))), ns = ns.replace(/\n{2,}/g, "\n<br/>\n");
+            for (let Es = 0; Es < cs.length; Es++) ns = ns.replace(`\0PLACEHOLDER_${Es}\0`, cs[Es]);
+            if (us) {
+              const ss = qs(us).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"),
+                ws = new RegExp(ss, "gi");
+              ns = ns.replace(/([^<>]+)(?=<|$)/g, (ss => ss.replace(ws, (ss => `<mark class="DocsHighlight">${ss}</mark>`))))
             }
-            return ON
-          }(zN.id, zN.content, AN, mN ? yN : void 0) : ""), [zN, AN, mN, yN]);
-        (0, tN.useEffect)((() => {
-          const NN = oN.current;
-          if (!NN) return;
-          const nN = NN => {
-            var nN, eN, tN, ON, VN;
-            const uN = null === (nN = (eN = NN.target).closest) || void 0 === nN ? void 0 : nN.call(eN, ".DocsCopyButton");
-            if (!uN) return;
-            NN.preventDefault(), NN.stopPropagation();
-            const KN = null !== (tN = null === (ON = uN.parentElement) || void 0 === ON || null === (VN = ON.querySelector("code")) || void 0 === VN ? void 0 : VN.textContent) && void 0 !== tN ? tN : "";
-            navigator.clipboard.writeText(KN.trimEnd()).then((() => {
-              uN.classList.add("Copied"), setTimeout((() => {
-                uN.classList.remove("Copied")
+            return ns
+          }(is.id, is.content, ww, As ? Hs : void 0) : ""), [is, ww, As, Hs]);
+        (0, us.useEffect)((() => {
+          const ss = Bs.current;
+          if (!ss) return;
+          const ws = ss => {
+            var ws, Gs, us, ns, cs;
+            const Es = null === (ws = (Gs = ss.target).closest) || void 0 === ws ? void 0 : ws.call(Gs, ".DocsCopyButton");
+            if (!Es) return;
+            ss.preventDefault(), ss.stopPropagation();
+            const Ks = null !== (us = null === (ns = Es.parentElement) || void 0 === ns || null === (cs = ns.querySelector("code")) || void 0 === cs ? void 0 : cs.textContent) && void 0 !== us ? us : "";
+            navigator.clipboard.writeText(Ks.trimEnd()).then((() => {
+              Es.classList.add("Copied"), setTimeout((() => {
+                Es.classList.remove("Copied")
               }), 1500)
-            })).catch((NN => {
-              console.warn("Could not copy documentation code", NN)
+            })).catch((ss => {
+              console.warn("Could not copy documentation code", ss)
             }))
           };
-          return NN.addEventListener("click", nN, !0), () => {
-            NN.removeEventListener("click", nN, !0)
+          return ss.addEventListener("click", ws, !0), () => {
+            ss.removeEventListener("click", ws, !0)
           }
         }), []);
-        const [nn, en] = (0, tN.useState)(0);
-        (0, tN.useEffect)((() => {
-          if (!mN || !oN.current) return void en(0);
-          const NN = oN.current.querySelectorAll(".DocsHighlight").length;
-          en(NN)
-        }), [mN, Nn]), (0, tN.useEffect)((() => {
-          if (null === pN || !oN.current) return;
-          vN(null);
-          const NN = oN.current.querySelectorAll(".DocsHighlight");
-          if (0 === NN.length) return;
-          const nN = Math.min(pN, NN.length - 1);
-          DN(nN), NN.forEach((NN => {
-            NN.classList.remove("DocsHighlightActive")
-          })), NN[nN].classList.add("DocsHighlightActive"), NN[nN].scrollIntoView({
+        const [uw, nw] = (0, us.useState)(0);
+        (0, us.useEffect)((() => {
+          if (!As || !Bs.current) return void nw(0);
+          const ss = Bs.current.querySelectorAll(".DocsHighlight").length;
+          nw(ss)
+        }), [As, Gw]), (0, us.useEffect)((() => {
+          if (null === ts || !Bs.current) return;
+          Rs(null);
+          const ss = Bs.current.querySelectorAll(".DocsHighlight");
+          if (0 === ss.length) return;
+          const ws = Math.min(ts, ss.length - 1);
+          Ss(ws), ss.forEach((ss => {
+            ss.classList.remove("DocsHighlightActive")
+          })), ss[ws].classList.add("DocsHighlightActive"), ss[ws].scrollIntoView({
             block: "center",
             behavior: "smooth"
           })
-        }), [pN, Nn]);
-        const tn = (0, tN.useCallback)((NN => {
-            if (!oN.current) return;
-            const nN = oN.current.querySelectorAll(".DocsHighlight");
-            if (0 === nN.length) return;
-            const eN = (MN + NN + nN.length) % nN.length;
-            DN(eN), vN(eN)
-          }), [MN]),
-          On = (0, tN.useCallback)((NN => {
-            var nN;
-            const eN = null === (nN = gN[NN]) || void 0 === nN ? void 0 : nN.tabStep;
-            eN && eN === xN && (0, YN.g)(eN), NN !== GN ? (SN(!0), sN(NN), DN(0), oN.current && (oN.current.scrollTop = 0), mN && vN(0)) : SN(!IN)
-          }), [mN, GN, IN, xN]),
-          Vn = (0, tN.useCallback)((NN => {
-            var nN;
-            const eN = Array.from((null === (nN = oN.current) || void 0 === nN ? void 0 : nN.querySelectorAll(".DocsH2, .DocsH3")) || []).find((nN => {
-              var eN;
-              return null === (eN = nN.textContent) || void 0 === eN ? void 0 : eN.includes(NN)
+        }), [ts, Gw]);
+        const Ew = (0, us.useCallback)((ss => {
+            if (!Bs.current) return;
+            const ws = Bs.current.querySelectorAll(".DocsHighlight");
+            if (0 === ws.length) return;
+            const Gs = (hs + ss + ws.length) % ws.length;
+            Ss(Gs), Rs(Gs)
+          }), [hs]),
+          Jw = (0, us.useCallback)((ss => {
+            var ws;
+            const Gs = null === (ws = gs[ss]) || void 0 === ws ? void 0 : ws.tabStep;
+            Gs && Gs === as && (0, ms.f)(Gs), ss !== Os ? (Vs(!0), Is(ss), Ss(0), Bs.current && (Bs.current.scrollTop = 0), As && Rs(0)) : Vs(!Ws)
+          }), [As, Os, Ws, as]),
+          Kw = (0, us.useCallback)((ss => {
+            var ws;
+            const Gs = Array.from((null === (ws = Bs.current) || void 0 === ws ? void 0 : ws.querySelectorAll(".DocsH2, .DocsH3")) || []).find((ws => {
+              var Gs;
+              return null === (Gs = ws.textContent) || void 0 === Gs ? void 0 : Gs.includes(ss)
             }));
-            eN && eN.scrollIntoView({
+            Gs && Gs.scrollIntoView({
               block: "start",
               behavior: "smooth"
             })
-          }), [oN]),
-          un = (0, tN.useCallback)((NN => {
-            var nN, eN;
-            const tN = null !== (nN = null === (eN = cN.current) || void 0 === eN ? void 0 : eN.clientWidth) && void 0 !== nN ? nN : window.innerWidth,
-              ON = Math.max(120, tN - 200);
-            return Math.min(Math.max(NN, 120), ON)
+          }), [Bs]),
+          jw = (0, us.useCallback)((ss => {
+            var ws, Gs;
+            const us = null !== (ws = null === (Gs = es.current) || void 0 === Gs ? void 0 : Gs.clientWidth) && void 0 !== ws ? ws : window.innerWidth,
+              ns = Math.max(120, us - 200);
+            return Math.min(Math.max(ss, 120), ns)
           }), []),
-          Kn = (0, tN.useCallback)((() => {
-            var NN;
-            QN.current && (QN.current = !1, null === (NN = cN.current) || void 0 === NN || NN.classList.remove("DocsSidebarResizing"))
+          bw = (0, us.useCallback)((() => {
+            var ss;
+            vs.current && (vs.current = !1, null === (ss = es.current) || void 0 === ss || ss.classList.remove("DocsSidebarResizing"))
           }), []),
-          Hn = (0, tN.useCallback)((NN => {
-            var nN;
-            NN.preventDefault(), QN.current = !0, null === (nN = cN.current) || void 0 === nN || nN.classList.add("DocsSidebarResizing")
+          ow = (0, us.useCallback)((ss => {
+            var ws;
+            ss.preventDefault(), vs.current = !0, null === (ws = es.current) || void 0 === ws || ws.classList.add("DocsSidebarResizing")
           }), []);
-        (0, tN.useEffect)((() => {
-          const NN = cN.current,
-            nN = NN => {
-              if (!QN.current || !cN.current) return;
-              const nN = cN.current.getBoundingClientRect().left;
-              UN(un(NN.clientX - nN))
+        (0, us.useEffect)((() => {
+          const ss = es.current,
+            ws = ss => {
+              if (!vs.current || !es.current) return;
+              const ws = es.current.getBoundingClientRect().left;
+              ps(jw(ss.clientX - ws))
             };
-          return window.addEventListener("mousemove", nN), window.addEventListener("mouseup", Kn), () => {
-            window.removeEventListener("mousemove", nN), window.removeEventListener("mouseup", Kn), null === NN || void 0 === NN || NN.classList.remove("DocsSidebarResizing")
+          return window.addEventListener("mousemove", ws), window.addEventListener("mouseup", bw), () => {
+            window.removeEventListener("mousemove", ws), window.removeEventListener("mouseup", bw), null === ss || void 0 === ss || ss.classList.remove("DocsSidebarResizing")
           }
-        }), [un, Kn]);
-        const Fn = (0, tN.useCallback)((NN => {
-          if (NN) {
-            const [nN, eN] = NN.slice(1).split("-");
-            eN && (lN.current = {
-              docId: nN,
-              subsection: eN
-            }), nN && On(nN)
+        }), [jw, bw]);
+        const Zw = (0, us.useCallback)((ss => {
+          if (ss) {
+            const [ws, Gs] = ss.slice(1).split("-");
+            Gs && (Ys.current = {
+              docId: ws,
+              subsection: Gs
+            }), ws && Jw(ws)
           }
-        }), [On]);
-        (0, tN.useEffect)((() => {
-          const NN = lN.current;
-          NN && GN === NN.docId && (setTimeout((() => {
-            Vn(NN.subsection)
-          }), 0), lN.current = null)
-        })), (0, tN.useEffect)((() => {
-          if (!oN.current) return;
-          oN.current.querySelectorAll("a.DocsAnchor").forEach((NN => {
-            NN.addEventListener("click", (nN => {
-              nN.preventDefault(), Fn(NN.dataset.id)
+        }), [Jw]);
+        (0, us.useEffect)((() => {
+          const ss = Ys.current;
+          ss && Os === ss.docId && (setTimeout((() => {
+            Kw(ss.subsection)
+          }), 0), Ys.current = null)
+        })), (0, us.useEffect)((() => {
+          if (!Bs.current) return;
+          Bs.current.querySelectorAll("a.DocsAnchor").forEach((ss => {
+            ss.addEventListener("click", (ws => {
+              ws.preventDefault(), Zw(ss.dataset.id)
             }))
           }))
-        }), [GN, Fn]);
-        const fn = Object.values(gN).find((NN => (null === NN || void 0 === NN ? void 0 : NN.pageStep) === xN));
-        return (0, LN.jsx)(XN.i, {
+        }), [Os, Zw]);
+        const Uw = Object.values(gs).find((ss => (null === ss || void 0 === ss ? void 0 : ss.pageStep) === as));
+        return (0, xs.jsx)(Cs.h, {
           tutorial: "docsOverview",
-          step: null !== (JN = null === fn || void 0 === fn ? void 0 : fn.pageStep) && void 0 !== JN ? JN : "docsPanel",
-          text: qN(null !== (iN = null === fn || void 0 === fn ? void 0 : fn.pageText) && void 0 !== iN ? iN : "codeEditor:tutorialDocsPanel"),
-          enabled: bN,
+          step: null !== (rs = null === Uw || void 0 === Uw ? void 0 : Uw.pageStep) && void 0 !== rs ? rs : "docsPanel",
+          text: sw(null !== (Ds = null === Uw || void 0 === Uw ? void 0 : Uw.pageText) && void 0 !== Ds ? Ds : "codeEditor:tutorialDocsPanel"),
+          enabled: zs,
           placement: "left",
-          onPrevious: fn ? void 0 : ZN,
-          children: (0, LN.jsxs)("div", {
+          onPrevious: Uw ? void 0 : Fs,
+          children: (0, xs.jsxs)("div", {
             className: "DocsPanel",
-            ref: cN,
-            children: [(0, LN.jsx)("div", {
+            ref: es,
+            children: [(0, xs.jsx)("div", {
               className: "DocsPanelHeader",
               "data-panel-drag": !0,
-              children: (0, LN.jsx)("span", {
+              children: (0, xs.jsx)("span", {
                 className: "DocsPanelTitle",
-                children: qN("general:docs")
+                children: sw("general:docs")
               })
-            }), (0, LN.jsxs)("div", {
+            }), (0, xs.jsxs)("div", {
               className: "DocsPanelBody",
-              children: [(0, LN.jsxs)("div", {
+              children: [(0, xs.jsxs)("div", {
                 className: "DocsSidebar",
                 style: {
-                  width: kN,
-                  minWidth: kN,
-                  maxWidth: kN
+                  width: Ls,
+                  minWidth: Ls,
+                  maxWidth: Ls
                 },
-                children: [(0, LN.jsx)(VN.d, {
+                children: [(0, xs.jsx)(cs.c, {
                   className: "DocsSearch",
                   placeholderText: "\ud83d\udd0e Search docs...",
-                  onValueChange: NN => {
-                    CN(NN), DN(0), vN(0)
+                  onValueChange: ss => {
+                    Ts(ss), Ss(0), Rs(0)
                   }
-                }, aN), (0, LN.jsx)("div", {
+                }, fs), (0, xs.jsx)("div", {
                   className: "DocsNavList",
-                  children: mN ? WN.map((NN => (0, LN.jsxs)("div", {
-                    className: KN()("DocsNavItem", "SearchResult", {
-                      Active: NN.doc.id === (null === zN || void 0 === zN ? void 0 : zN.id)
+                  children: As ? ds.map((ss => (0, xs.jsxs)("div", {
+                    className: Ks()("DocsNavItem", "SearchResult", {
+                      Active: ss.doc.id === (null === is || void 0 === is ? void 0 : is.id)
                     }),
                     "data-pad-focusable": !0,
                     onClick: () => {
-                      On(NN.doc.id)
+                      Jw(ss.doc.id)
                     },
-                    children: [(0, LN.jsxs)("div", {
+                    children: [(0, xs.jsxs)("div", {
                       className: "SearchResultTitle",
-                      children: [NN.doc.title, (0, LN.jsx)("span", {
+                      children: [ss.doc.title, (0, xs.jsx)("span", {
                         className: "SearchResultCount",
-                        children: NN.matchCount
+                        children: ss.matchCount
                       })]
-                    }), (0, LN.jsx)("div", {
+                    }), (0, xs.jsx)("div", {
                       className: "SearchResultSnippet",
-                      children: TN(NN.snippet, yN)
+                      children: Qs(ss.snippet, Hs)
                     })]
-                  }, NN.doc.id))) : ON.b.map((NN => {
-                    const nN = (0, LN.jsxs)("div", {
-                        className: KN()("DocsNavItem", {
-                          Active: NN.id === (null === zN || void 0 === zN ? void 0 : zN.id)
+                  }, ss.doc.id))) : ns.d.map((ss => {
+                    const ws = (0, xs.jsxs)("div", {
+                        className: Ks()("DocsNavItem", {
+                          Active: ss.id === (null === is || void 0 === is ? void 0 : is.id)
                         }),
                         "data-pad-focusable": !0,
                         onClick: () => {
-                          On(NN.id)
+                          Jw(ss.id)
                         },
-                        children: [(0, LN.jsx)("span", {
+                        children: [(0, xs.jsx)("span", {
                           className: "DocsNavItemTitle",
-                          children: NN.title
-                        }), NN.subsections && NN.id === (null === zN || void 0 === zN ? void 0 : zN.id) && IN && (0, LN.jsx)("span", {
+                          children: ss.title
+                        }), ss.subsections && ss.id === (null === is || void 0 === is ? void 0 : is.id) && Ws && (0, xs.jsx)("span", {
                           className: "DocsNavItemSubsectionArrow",
-                          children: (0, LN.jsx)(hN.d, {
+                          children: (0, xs.jsx)(Ms.e, {
                             name: "angle-down"
                           })
-                        }), NN.subsections && (NN.id !== (null === zN || void 0 === zN ? void 0 : zN.id) || !IN) && (0, LN.jsx)("span", {
+                        }), ss.subsections && (ss.id !== (null === is || void 0 === is ? void 0 : is.id) || !Ws) && (0, xs.jsx)("span", {
                           className: "DocsNavItemSubsectionArrow",
-                          children: (0, LN.jsx)(hN.d, {
+                          children: (0, xs.jsx)(Ms.e, {
                             name: "angle-up"
                           })
                         })]
                       }),
-                      eN = gN[NN.id];
-                    return (0, LN.jsxs)(tN.Fragment, {
-                      children: [eN && (0, LN.jsx)(XN.i, {
+                      Gs = gs[ss.id];
+                    return (0, xs.jsxs)(us.Fragment, {
+                      children: [Gs && (0, xs.jsx)(Cs.h, {
                         tutorial: "docsOverview",
-                        step: eN.tabStep,
-                        text: qN(eN.tabText),
-                        enabled: bN,
+                        step: Gs.tabStep,
+                        text: sw(Gs.tabText),
+                        enabled: zs,
                         placement: "left",
                         waitForClick: !0,
-                        children: nN
-                      }), !eN && nN, IN && NN.subsections && NN.id === (null === zN || void 0 === zN ? void 0 : zN.id) && NN.subsections.map((NN => (0, LN.jsx)("div", {
+                        children: ws
+                      }), !Gs && ws, Ws && ss.subsections && ss.id === (null === is || void 0 === is ? void 0 : is.id) && ss.subsections.map((ss => (0, xs.jsx)("div", {
                         className: "DocsNavItem DocsSubsection",
                         "data-pad-focusable": !0,
                         onClick: () => {
-                          Vn(NN)
+                          Kw(ss)
                         },
-                        children: NN
-                      }, NN)))]
-                    }, NN.id)
+                        children: ss
+                      }, ss)))]
+                    }, ss.id)
                   }))
-                }), (0, LN.jsx)("div", {
+                }), (0, xs.jsx)("div", {
                   className: "DocsSidebarButtonContainer",
-                  children: (0, LN.jsx)(RN.g, {
-                    tooltipInner: qN("codeEditor:popOutDocsTooltip"),
+                  children: (0, xs.jsx)(ls.e, {
+                    tooltipInner: sw("codeEditor:popOutDocsTooltip"),
                     placement: "top",
-                    children: (0, LN.jsx)(HN.f, {
+                    children: (0, xs.jsx)(bs.h, {
                       className: "DocsSidebarButton",
-                      onClick: wN,
-                      children: qN("codeEditor:popOutDocs")
+                      onClick: ys,
+                      children: sw("codeEditor:popOutDocs")
                     })
                   })
                 })]
-              }), (0, LN.jsx)("div", {
+              }), (0, xs.jsx)("div", {
                 className: "DocsSidebarResizeHandle",
-                onMouseDown: Hn
-              }), (0, LN.jsxs)("div", {
+                onMouseDown: ow
+              }), (0, xs.jsxs)("div", {
                 className: "DocsContentWrapper",
-                children: [mN && nn > 0 && (0, LN.jsxs)("div", {
+                children: [As && uw > 0 && (0, xs.jsxs)("div", {
                   className: "DocsMatchNav",
-                  children: [(0, LN.jsxs)("span", {
+                  children: [(0, xs.jsxs)("span", {
                     className: "DocsMatchNavLabel",
-                    children: [MN + 1, " / ", nn]
-                  }), (0, LN.jsx)("button", {
+                    children: [hs + 1, " / ", uw]
+                  }), (0, xs.jsx)("button", {
                     className: "DocsMatchNavButton",
                     onClick: () => {
-                      tn(-1)
+                      Ew(-1)
                     },
                     children: "\u25b2"
-                  }), (0, LN.jsx)("button", {
+                  }), (0, xs.jsx)("button", {
                     className: "DocsMatchNavButton",
                     onClick: () => {
-                      tn(1)
+                      Ew(1)
                     },
                     children: "\u25bc"
                   })]
-                }), (0, LN.jsx)("div", {
+                }), (0, xs.jsx)("div", {
                   className: "DocsContent",
-                  ref: oN,
+                  ref: Bs,
                   dangerouslySetInnerHTML: {
-                    __html: Nn
+                    __html: Gw
                   }
                 })]
               })]
@@ -424,4 +424,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);

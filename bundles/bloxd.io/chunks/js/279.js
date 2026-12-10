@@ -1,39 +1,39 @@
 export const id = 279;
 export const ids = [279];
 export const modules = {
-  39767: (NN, nN, eN) => {
-    eN.r(nN), eN.d(nN, {
-      rasterNametag: () => uN
+  39626: (ss, ws, Gs) => {
+    Gs.r(ws), Gs.d(ws, {
+      rasterNametag: () => Es
     });
-    var tN = eN(39770),
-      ON = eN(39772),
-      VN = eN(39880);
-    async function uN(NN) {
-      var nN;
-      await VN.m.load();
-      const eN = {
-          name: NN.name,
+    var us = Gs(39631),
+      ns = Gs(39638),
+      cs = Gs(39735);
+    async function Es(ss) {
+      var ws;
+      await cs.n.load();
+      const Gs = {
+          name: ss.name,
           info: null,
-          colour: null !== (nN = NN.nameColour) && void 0 !== nN ? nN : "default",
-          ranks: NN.ranks,
+          colour: null !== (ws = ss.nameColour) && void 0 !== ws ? ws : "default",
+          ranks: ss.ranks,
           effects: [],
           health: null,
-          Uu: null,
+          YE: null,
           hideNameSeed: null,
-          player: !NN.isYou && void 0 === NN.relation
+          player: !ss.isYou && void 0 === ss.relation
         },
-        uN = document.createElement("canvas");
-      uN.getContext("2d", {
+        Es = document.createElement("canvas");
+      Es.getContext("2d", {
         willReadFrequently: !0
       });
-      const [KN, HN] = (0, ON.c)((0, ON.g)(tN.b.Nametag, eN), uN, !0);
-      return 0 === KN || 0 === HN ? null : {
-        src: uN.toDataURL("image/png"),
-        width: KN,
-        height: HN
+      const [Ks, bs] = (0, ns.c)((0, ns.e)(us.c.Nametag, Gs), Es, !0);
+      return 0 === Ks || 0 === bs ? null : {
+        src: Es.toDataURL("image/png"),
+        width: Ks,
+        height: bs
       }
     }
   }
 };
 Object.freeze(modules);
-for (const NN in modules) Object.freeze(modules[NN]);
+for (const ss in modules) Object.freeze(modules[ss]);
