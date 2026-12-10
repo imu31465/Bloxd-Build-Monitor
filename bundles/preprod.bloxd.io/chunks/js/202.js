@@ -1,40 +1,107 @@
 export const id = 202;
 export const ids = [202];
 export const modules = {
-  11671: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      pageBody: () => Lt
+  11549: (rr, Wr, or) => {
+    or.d(Wr, {
+      d: () => Vr,
+      f: () => dr
     });
-    const Lt = {
-      whatIs: ["Your gear is completely random, and only one player makes it out of the madness. Bloxd Lucky Towers is a last-player-standing PvP mode where everyone spawns on their own pillar. Rounds are quick, chaotic and pretty unpredictable. There are no Lucky Blocks to open here, which is the big difference from Lucky Blocks Battlegrounds. Your items just turn up every 3 seconds."],
-      howToPlay: ["Up to 15 players spawn on pillars spaced out across the map. You start in a glass cage for 3 seconds. After that, everyone gets a random item every 3 seconds. It could be blocks, food, a weapon, armour, a potion or something that explodes. Build bridges over to your rivals, knock them off their pillars and be the last one alive.", "Keep an eye on the announcements, because random events can flip a whole fight. A chest might drop with a guaranteed weapon and armour inside. Jump Boost lets everyone jump higher for a bit, and Double Speed makes items spawn twice as fast. During Lava Rise the ground starts creeping up beneath you. If a Bombardment is announced, get under cover fast. Holding a Respawn Totem saves you from a fall into the void. Knocked out? You can still spectate the rest of the match."],
-      features: ["Up to 15 Players per Match", "A Random Item Every 3 Seconds", "Weapons, Armour, Potions, Arrows and Explosives", "Special Items Like Updraft, SnowDash, Steal Ball, Bouncy Bomb and Chaos Potion", "Respawn Totems for an Extra Life", "Five Random Events, From Chest Drops to Bombardment", "Craft Sticks, Reinforced Pebbles, Floor Creators and More", "Maps: The OG, Desert, Icy, Space and Forest, Plus Seasonal Spooky and Holiday Maps"],
-      tips: ["Use your first few blocks to wall up your pillar", "Hang on to explosives for breaking your rivals' bridges", "If a chest drops, race for it. There's a guaranteed weapon and two pieces of armour inside", "When the ground starts rising, build upwards", "Get under cover the moment a Bombardment is announced", "Hold a Respawn Totem whenever you might fall, because it puts you back on your pillar", "The pillars on the Icy map are further apart, since jumps on ice go further"],
-      similarGames: ["skywars", "luckyBedwars", "luckyBattlegrounds", "bedwars"],
-      faq: [{
-        question: "What is Lucky Towers?",
-        answer: "A fast PvP mode for up to 15 players. Everyone starts on their own pillar, gets a random item every 3 seconds and fights to be the last one standing."
-      }, {
-        question: "How do you win in Bloxd Lucky Towers?",
-        answer: "Be the last player alive. Use whatever random items you get to knock rivals off their pillars or take them out. If you're eliminated, you can spectate untill the match ends."
-      }, {
-        question: "How often do you get items in Lucky Towers?",
-        answer: "Every 3 seconds. During the Double Speed event they spawn twice as fast for a short while."
-      }, {
-        question: "What items can you get in Lucky Towers?",
-        answer: "Blocks, seedlings, beds, food, potions, weapons, arrows, armour and explosives. There are special items too, like the Bouncy Bomb, Respawn Totem, Floor Creator, SnowDash, Updraft, Steal Ball, Chaos Potion and Moonstone Remote Explosive."
-      }, {
-        question: "Which random events can happen in Lucky Towers?",
-        answer: "Chest Drop, Jump Boost, Double Speed, Lava Rise and Bombardment. You'll get an announcement when each one starts."
-      }, {
-        question: "Which maps are in Lucky Towers?",
-        answer: "The OG, Desert, Icy, Space and Forest. There's also a Spooky map in October and a Holiday map in December and January."
-      }, {
-        question: "How is Lucky Towers different from Lucky Blocks Battlegrounds?",
-        answer: "Lucky Towers is last player standing. Items arrive on their own, and once you're knocked out you spectate. Lucky Blocks Battlegrounds is a kills race in a shared arena where you open Lucky Blocks, and the top player wins when it resets."
-      }]
+    var mr = or(852),
+      xr = or(1981);
+    class Vr {
+      constructor() {
+        this.marks = new Map, this.asks = new Map, this.fromTap = !1
+      }
+      mark(rr) {
+        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
+        this.marks.has(rr) || this.marks.set(rr, Wr)
+      }
+      markAnswer(rr, Wr) {
+        this.mark("ahead" === rr ? "phase_ahead_answered" : "phase_own_answered", Wr.at);
+        const or = "ahead" === rr ? "phase_ahead_arrived" : "phase_own_arrived";
+        void 0 === Wr.askedAt || this.asks.has(or) || this.asks.set(or, {
+          sentAtMs: Wr.askedAt,
+          readAtMs: Wr.at
+        })
+      }
+      arrivals() {
+        return mr.J.flatMap((rr => {
+          const Wr = this.asks.get(rr),
+            or = void 0 === Wr ? void 0 : (0, xr.c)(Wr.sentAtMs, Wr.readAtMs);
+          return void 0 === or ? [] : [
+            [rr, or]
+          ]
+        }))
+      }
+      marked() {
+        return mr.J.flatMap((rr => {
+          var Wr;
+          const or = null !== (Wr = this.marks.get(rr)) && void 0 !== Wr ? Wr : Zr.marks.get(rr);
+          return void 0 === or ? [] : [
+            [rr, or]
+          ]
+        }))
+      }
+    }
+    const Zr = new Vr;
+
+    function dr(rr) {
+      Zr.mark(rr)
+    }
+  },
+  11543: (rr, Wr, or) => {
+    or.r(Wr), or.d(Wr, {
+      importClientLoad: () => nr,
+      loadWasmPlay: () => Br,
+      loadWasmPlayAhead: () => Nr,
+      loadWasmPreviews: () => Ur
+    });
+    var mr = or(5505),
+      xr = or(2902),
+      Vr = or(2654),
+      Zr = or(6430),
+      dr = or(4717),
+      Rr = or(6469),
+      gr = or(11549);
+    let Xr = null;
+
+    function nr() {
+      return Promise.all([or.e(104), or.e(119), or.e(272), or.e(155), or.e(174), or.e(173), or.e(81)]).then((() => or(42006)))
+    }
+
+    function Sr() {
+      return Promise.all([or.e(100), or.e(104), or.e(119), or.e(272), or.e(155), or.e(174), or.e(251), or.e(173), or.e(103), or.e(275), or.e(282), or.e(123), or.e(310), or.e(88)]).then((() => or(42053)))
+    }
+
+    function Er() {
+      Promise.all([or.e(97), or.e(101), or.e(98), or.e(100), or.e(102), or.e(99), or.e(119), or.e(308), or.e(309), or.e(118), or.e(290), or.e(278), or.e(123), or.e(61)]).then((() => or(42239))).catch((() => {}))
+    }
+
+    function Br() {
+      return Zr.c.cancelDownloadForJoin(), (0, dr.d)(), (0, xr.d)(), (0, Rr.e)(), (0, Vr.f)(), Er(), nr().then((rr => {
+        let {
+          startJoinLoad: Wr
+        } = rr;
+        Wr()
+      }), (() => {})), Xr ??= Sr().then((rr => ((0, gr.f)("phase_chunk"), rr.startWasmPlay(), (0, gr.f)("phase_start"), rr.followPageUiPack((rr => {
+        mr.c.showGamePack(rr)
+      })), rr)), (rr => {
+        throw Xr = null, rr
+      })), Xr
+    }
+
+    function Nr() {
+      return Er(), or.e(149).then((() => or(42300))).catch((() => {})), Sr().then((() => {
+        (0, gr.f)("phase_chunk")
+      }))
+    }
+
+    function Ur() {
+      return Sr().then((rr => {
+        rr.startWasmPreviews(), rr.prefetchWasmPreviews()
+      }))
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const rr in modules) Object.freeze(modules[rr]);

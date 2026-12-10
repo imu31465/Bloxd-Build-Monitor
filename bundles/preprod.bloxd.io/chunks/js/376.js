@@ -1,9 +1,19 @@
 export const id = 376;
 export const ids = [376];
 export const modules = {
-  55779: tt => {
-    tt.exports = JSON.parse('{"texture":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAUAAAACCAYAAACQahZdAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAAAAhSURBVAiZY7RyWfafgYGB4dieKEYTs1n/GRgYGJgYsAAAxYYGBwfNrmYAAAAASUVORK5CYII=","alphaCutoff":0.05,"vertices":[0,0.28828,-0.2437,0,0.28828,-0.2437,0,0.28828,-0.2437,0,0.40418,-0.3062,0,0.40418,-0.3062,0,0.40418,-0.3062,0.00001,0.78269,0.3062,0.00001,0.78269,0.3062,0.00001,0.78269,0.3062,0.8421,0.78269,0.3062,0.8421,0.78269,0.3062,0.8421,0.78269,0.3062,0.8421,0.6668,0.3687,0.8421,0.6668,0.3687,0.8421,0.6668,0.3687,0.00001,0.6668,0.3687,0.00001,0.6668,0.3687,0.00001,0.6668,0.3687,0.68422,0.3332,-0.421,0.68422,0.3332,-0.421,0.68422,0.3332,-0.421,0.26316,0.52247,-0.1148,0.26316,0.52247,-0.1148,0.26316,0.52247,-0.1148,0.68422,0.21731,-0.3585,0.68422,0.21731,-0.3585,0.68422,0.21731,-0.3585,0.26316,0.40657,-0.0523,0.26316,0.40657,-0.0523,0.26316,0.40657,-0.0523,0.57894,0.66441,0.1148,0.57894,0.66441,0.1148,0.57894,0.66441,0.1148,1,0.47514,-0.1914,1,0.47514,-0.1914,1,0.47514,-0.1914,1,0.35925,-0.1289,1,0.35925,-0.1289,1,0.35925,-0.1289,0.57894,0.54851,0.1773,0.57894,0.54851,0.1773,0.57894,0.54851,0.1773],"uvs":[0.802853,0.447443,0.10625,0.265625,0.706236,0.447443,0.10625,0.265625,0.802853,0.598016,0.706236,0.598016,0.89375,0.598016,0.706236,0.598016,0.206472,0.265625,0.206472,0.51618,0.89375,0.598016,0.706236,0.598016,0.706236,0.447443,0.89375,0.447443,0.293764,0.265625,0.89375,0.447443,0.293764,0.734409,0.706236,0.447443,0.10625,0.598016,0.802853,0.416198,0.706236,0.416198,0.706236,0.416198,0.10625,0.265625,0.839193,0.416198,0.802853,0.265625,0.10625,0.265625,0.706236,0.265625,0.839193,0.265625,0.10625,0.598016,0.706236,0.265625,0.802853,0.416198,0.706236,0.416198,0.202819,0.265625,0.202819,0.598016,0.839193,0.416198,0.706236,0.416198,0.706236,0.265625,0.839193,0.265625,0.293764,0.265625,0.802853,0.265625,0.293764,0.598016,0.706236,0.265625],"indices":[2,5,6,14,1,16,2,6,15,7,10,17,29,21,30,38,25,40,25,28,40,29,30,39,31,34,41,37,41,34,13,17,10],"shades":[0.85,1,0.85,0.7,0.85,1,1,0.85,0.7,0.7,0.7]}')
+  64763: (rr, Wr, or) => {
+    or.r(Wr), or.d(Wr, {
+      passCubePixelShaderWGSL: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "passCubePixelShader",
+      Vr = "varying vUV: vec2f;var textureSamplerSampler: sampler;var textureSampler: texture_cube<f32>;\n#define CUSTOM_FRAGMENT_DEFINITIONS\n@fragment\nfn main(input: FragmentInputs)->FragmentOutputs {var uv: vec2f=input.vUV*2.0-1.0;\n#ifdef POSITIVEX\nfragmentOutputs.color=textureSample(textureSampler,textureSamplerSampler,vec3f(1.001,uv.y,uv.x));\n#endif\n#ifdef NEGATIVEX\nfragmentOutputs.color=textureSample(textureSampler,textureSamplerSampler,vec3f(-1.001,uv.y,uv.x));\n#endif\n#ifdef POSITIVEY\nfragmentOutputs.color=textureSample(textureSampler,textureSamplerSampler,vec3f(uv.y,1.001,uv.x));\n#endif\n#ifdef NEGATIVEY\nfragmentOutputs.color=textureSample(textureSampler,textureSamplerSampler,vec3f(uv.y,-1.001,uv.x));\n#endif\n#ifdef POSITIVEZ\nfragmentOutputs.color=textureSample(textureSampler,textureSamplerSampler,vec3f(uv,1.001));\n#endif\n#ifdef NEGATIVEZ\nfragmentOutputs.color=textureSample(textureSampler,textureSamplerSampler,vec3f(uv,-1.001));\n#endif\n}";
+    mr.b.ShadersStoreWGSL[xr] || (mr.b.ShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
+    }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const rr in modules) Object.freeze(modules[rr]);

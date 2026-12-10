@@ -1,2109 +1,1237 @@
 export const id = 321;
 export const ids = [321];
 export const modules = {
-  44129: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      default: () => Hp
+  53220: (rr, Wr, or) => {
+    or.r(Wr), or.d(Wr, {
+      default: () => sW
     });
-    let Lt = function(tt) {
-      return tt[tt.Info = 0] = "Info", tt[tt.Own = 1] = "Own", tt[tt.Present = 2] = "Present", tt[tt.Urgent = 3] = "Urgent", tt
-    }({});
-    const Rt = ["buildHint", "hutThrow", "cantCross", "buildOnYourSide", "friendFrozen", "warmGot"],
-      At = 2.5,
-      bt = 1500,
-      Ut = {
-        jingle: 3,
-        scatter: 2,
-        reindeer: 0,
-        mistletoe: 0
-      };
-    var Gt = ht(64),
-      et = ht(3981),
-      kt = ht(43968),
-      mt = ht(43974),
-      Tt = ht(1330),
-      Ot = ht.n(Tt),
-      rt = ht(40774),
-      ft = ht(1418),
-      Kt = ht(37614),
-      it = ht(1760);
-
-    function qt(tt, pt) {
-      (0, Gt.useLayoutEffect)((() => {
-        if (!pt) return;
-        const ht = document.documentElement.classList;
-        return ht.add(tt), () => {
-          ht.remove(tt)
+    var mr = or(53225),
+      xr = or(53265),
+      Vr = or(53273),
+      Zr = or(68),
+      dr = or(79),
+      Rr = or(53290),
+      gr = or(53296),
+      Xr = or(6953),
+      nr = or(53298),
+      Sr = or(2286),
+      Er = or(53300),
+      Br = or(53320),
+      Nr = or.n(Br),
+      Ur = or(53277),
+      zr = or(53283),
+      Dr = or(1743),
+      pr = or(40653),
+      Kr = or(727),
+      Lr = or(3945),
+      lr = or(39673),
+      Qr = or(1725),
+      Fr = or(699),
+      ar = or(1374),
+      Cr = or(53375),
+      Ar = or(53231),
+      fr = or(53233),
+      wr = or(2321),
+      Or = or(3132),
+      kr = or(25),
+      hr = or(1270);
+    const cr = 1e4,
+      br = 250,
+      Gr = 250;
+    var tr = or(53246);
+    const er = 50,
+      Ir = 100;
+    const vr = 2e3,
+      Mr = Ar.H.define(),
+      Jr = Ar.H.define(),
+      qr = Ar.H.define();
+    class Hr extends fr.s {
+      constructor(rr, Wr, or) {
+        super(), this.colour = rr, this.playerName = Wr, this.showName = or
+      }
+      toDOM() {
+        const rr = document.createElement("span");
+        rr.className = "cm-remote-cursor-wrapper", rr.style.borderLeftColor = this.colour;
+        const Wr = document.createElement("span");
+        if (Wr.className = "cm-remote-cursor", Wr.style.borderLeftColor = this.colour, rr.appendChild(Wr), this.showName) {
+          const Wr = document.createElement("span");
+          Wr.className = "cm-remote-cursor-name", Wr.style.backgroundColor = this.colour, Wr.textContent = this.playerName, rr.appendChild(Wr)
         }
-      }), [tt, pt])
-    }
-    var ot = ht(40803),
-      It = ht(26),
-      Qt = ht(39),
-      Yt = ht(43669);
-    const Bt = 180,
-      Dt = {
-        big: null,
-        lastBigAt: -1 / 0,
-        plate: null,
-        plateShownAt: 0,
-        waiting: []
-      };
-
-    function Mt(tt, pt, ht) {
-      const [, , ...Lt] = tt;
-      return [pt, ht, ...Lt]
-    }
-
-    function Ct(tt, pt, ht) {
-      const Lt = JSON.stringify(pt.wire[1]),
-        Rt = tt.waiting.filter((tt => JSON.stringify(tt.wire[1]) !== Lt)),
-        At = pt.wire[5],
-        bt = Rt.findIndex((tt => tt.wire[5] < At)),
-        Ut = -1 === bt ? [...Rt, pt] : [...Rt.slice(0, bt), pt, ...Rt.slice(bt)];
-      if (Ut.length > 4) {
-        const tt = Ut[Ut.length - 1].wire[5];
-        Ut.splice(Ut.findIndex((pt => pt.wire[5] === tt)), 1)
+        return rr
       }
-      const {
-        plate: Gt
-      } = tt, et = null !== Gt && Gt.until > ht ? {
-        ...Gt,
-        until: Math.max(ht, Math.min(Gt.until, tt.plateShownAt + 1800))
-      } : Gt;
-      return {
-        ...tt,
-        plate: et,
-        waiting: Ut
+      eq(rr) {
+        return this.colour === rr.colour && this.playerName === rr.playerName && this.showName === rr.showName
+      }
+      get estimatedHeight() {
+        return -1
+      }
+      ignoreEvent() {
+        return !0
       }
     }
 
-    function jt(tt, pt) {
-      let ht = tt;
-      if (ht.big && pt >= ht.big.until + Bt && (ht = {
-          ...ht,
-          big: null
-        }), ht.plate && pt < ht.plate.until + Bt) return ht;
-      const Lt = ht.waiting.filter((tt => pt - tt.at < 8e3));
-      if (0 === Lt.length) return null === ht.plate && 0 === ht.waiting.length ? ht : {
-        ...ht,
-        plate: null,
-        waiting: []
-      };
-      const [Rt, ...At] = Lt, bt = At.length > 0 ? Math.min(Rt.wire[3], 1800) : Rt.wire[3];
-      return {
-        ...ht,
-        plate: {
-          ...Rt,
-          until: pt + bt
-        },
-        plateShownAt: pt,
-        waiting: At
-      }
-    }
-    const lt = "fortsRoundChanged",
-      Xt = "fortsSelfChanged",
-      st = "fortsToastChanged",
-      dt = "fortsMarkersChanged",
-      Wt = "fortsRoundEndChanged",
-      ut = "fortsFrozenByChanged",
-      Pt = "fortsItemChanged",
-      gt = "fortsBoardChanged",
-      Ft = "fortsIntroChanged",
-      nt = ["", !1, 0, 0, []],
-      vt = "snowballFortsHintsSeen";
-
-    function Zt() {
-      var tt;
-      return null !== (tt = Qt.g.getItem(vt)) && void 0 !== tt ? tt : []
-    }
-
-    function yt(tt) {
-      var pt;
-      const ht = tt[1][0];
-      return null !== (pt = Rt.find((tt => tt === ht))) && void 0 !== pt ? pt : null
-    }
-    class Nt {
-      constructor() {
-        this.round = {
-          wire: ["none"],
-          endsAt: 0
-        }, this.self = {
-          reloadEndsAt: 0,
-          reloadMs: 1,
-          frozenEndsAt: 0,
-          frozenMs: 1,
-          thawing: !1,
-          protectedEndsAt: 0
-        }, this.toasts = Dt, this.intro = {
-          map: "",
-          isNew: !1,
-          modifier: "",
-          key: 0,
-          until: 0
-        }, this.markers = [], this.markersAt = 0, this.roundEnd = {
-          wire: ["none"],
-          key: 0,
-          closesAt: 0
-        }, this.frozenBy = ["", 0, 0], this.item = {
-          item: "",
-          charges: 0,
-          endsAt: 0,
-          ms: 1
-        }, this.board = {
-          wire: nt,
-          startsAt: 0
-        }, this.toastKey = 0, this.toastTimer = 0
-      }
-      receiveRound(tt) {
-        const pt = "round" === tt[0] && "starting" !== tt[5] ? (0, Yt.e)(tt[4], this.round.endsAt) : 0;
-        this.round = {
-          wire: tt,
-          endsAt: pt
-        }, "round" === tt[0] && "none" !== this.roundEnd.wire[0] && this.receiveRoundEnd(["none"]), "none" === tt[0] && this.receiveBoard(nt), It.m.bm(lt, this.round, !0)
-      }
-      receiveSelf(tt) {
-        let [pt, ht, Lt, Rt, At] = tt;
-        const bt = performance.now(),
-          Ut = this.self.frozenEndsAt > bt;
-        this.self = {
-          reloadEndsAt: bt + pt,
-          reloadMs: Math.max(1, ht),
-          frozenEndsAt: Lt > 0 ? bt + Lt : 0,
-          frozenMs: Lt > 0 ? Ut ? this.self.frozenMs : Lt : 1,
-          thawing: Rt,
-          protectedEndsAt: At > 0 ? bt + At : 0
-        }, It.m.bm(Xt, this.self, !0)
-      }
-      receiveToast(tt) {
-        const pt = this.unseenOnly(tt);
-        pt && this.setToasts(function(tt, pt, ht, Rt) {
-          const At = {
-            wire: pt,
-            key: ht,
-            at: Rt,
-            until: Rt + pt[3]
-          };
-          if ("big" === pt[0]) {
-            if (pt[5] === Lt.Urgent || Rt - tt.lastBigAt >= 15e3) {
-              const {
-                big: pt
-              } = tt;
-              return jt({
-                ...null !== pt && pt.until - Rt > pt.wire[3] / 2 && pt.wire[5] !== Lt.Urgent ? Ct(tt, {
-                  ...pt,
-                  at: Rt,
-                  wire: Mt(pt.wire, "plate", pt.wire[1])
-                }, Rt) : tt,
-                big: At,
-                lastBigAt: Rt
-              }, Rt)
-            }
-            return jt(Ct(tt, {
-              ...At,
-              wire: Mt(pt, "plate", pt[1])
-            }, Rt), Rt)
-          }
-          return jt(Ct(tt, At, Rt), Rt)
-        }(this.toasts, pt, ++this.toastKey, performance.now()))
-      }
-      receiveIntro(tt) {
-        let [pt, ht, Lt, Rt] = tt;
-        this.intro = {
-          map: pt,
-          isNew: ht,
-          modifier: Lt,
-          key: this.intro.key + 1,
-          until: performance.now() + Rt
-        }, It.m.bm(Ft, this.intro, !0)
-      }
-      receiveMarkers(tt) {
-        this.markers = tt, this.markersAt = performance.now(), It.m.bm(dt, this.markers, !0)
-      }
-      receiveRoundEnd(tt) {
-        const pt = "roundEnd" === tt[0] ? performance.now() + tt[6] : 0;
-        this.roundEnd = {
-          wire: tt,
-          key: this.roundEnd.key + 1,
-          closesAt: pt
-        }, It.m.bm(Wt, this.roundEnd, !0)
-      }
-      receiveItem(tt) {
-        let [pt, ht, Lt, Rt] = tt;
-        this.item = {
-          item: pt,
-          charges: ht,
-          endsAt: performance.now() + Lt,
-          ms: Math.max(1, Rt)
-        }, It.m.bm(Pt, this.item, !0)
-      }
-      receiveBoard(tt) {
-        this.board = {
-          wire: tt,
-          startsAt: (0, Yt.e)(tt[2], this.board.startsAt)
-        }, It.m.bm(gt, this.board, !0)
-      }
-      receiveFrozenBy(tt) {
-        this.frozenBy = tt, It.m.bm(ut, this.frozenBy, !0)
-      }
-      unseenOnly(tt) {
-        const pt = yt(tt);
-        return pt && Zt().includes(pt) ? "warmGot" === pt ? Mt(tt, tt[0], ["warmReady"]) : null : tt
-      }
-      dispose() {
-        window.clearTimeout(this.toastTimer)
-      }
-      setToasts(tt) {
-        var pt;
-        window.clearTimeout(this.toastTimer);
-        const {
-          plate: ht
-        } = tt;
-        ht && ht.key !== (null === (pt = this.toasts.plate) || void 0 === pt ? void 0 : pt.key) && function(tt) {
-          const pt = yt(tt),
-            ht = Zt();
-          pt && !ht.includes(pt) && Qt.g.setItem(vt, [...ht, pt])
-        }(ht.wire), tt !== this.toasts && (this.toasts = tt, It.m.bm(st, this.toasts, !0));
-        const Lt = function(tt) {
-          const pt = [tt.big, tt.plate].filter((tt => null !== tt)).map((tt => tt.until + Bt));
-          return pt.length > 0 ? Math.min(...pt) : null
-        }(tt);
-        null !== Lt && (this.toastTimer = window.setTimeout((() => {
-          this.setToasts(jt(this.toasts, performance.now()))
-        }), Math.max(0, Lt - performance.now())))
-      }
-    }
-    const wt = {
-        Ice: "snowballFortsHud:teamIce",
-        Snow: "snowballFortsHud:teamSnow"
-      },
-      xt = {
-        jingle: "snowballFortsHud:itemJingle",
-        reindeer: "snowballFortsHud:itemReindeer",
-        mistletoe: "snowballFortsHud:itemMistletoe",
-        scatter: "snowballFortsHud:itemScatter"
-      },
-      Ht = {
-        elfSpeed: {
-          name: "snowballFortsHud:modifierElfSpeed",
-          detail: "snowballFortsHud:modifierElfSpeedDetail"
-        },
-        moonJump: {
-          name: "snowballFortsHud:modifierMoonJump",
-          detail: "snowballFortsHud:modifierMoonJumpDetail"
-        },
-        crateParty: {
-          name: "snowballFortsHud:modifierCrateParty",
-          detail: "snowballFortsHud:modifierCratePartyDetail"
-        }
-      },
-      Vt = {
-        snowdrift: {
-          title: "snowballFortsHud:momentSnowdrift",
-          detail: "snowballFortsHud:momentSnowdriftDetail"
-        },
-        crumble: {
-          title: "snowballFortsHud:momentCrumble",
-          detail: "snowballFortsHud:momentCrumbleDetail"
-        },
-        avalanche: {
-          title: "snowballFortsHud:momentAvalanche",
-          detail: "snowballFortsHud:momentAvalancheDetail"
-        },
-        sleighRun: {
-          title: "snowballFortsHud:momentSleighRun",
-          detail: "snowballFortsHud:momentSleighRunDetail"
-        },
-        hayDrop: {
-          title: "snowballFortsHud:momentHayDrop",
-          detail: "snowballFortsHud:momentHayDropDetail"
-        },
-        iceCracks: {
-          title: "snowballFortsHud:momentIceCracks",
-          detail: "snowballFortsHud:momentIceCracksDetail"
-        },
-        giftRun: {
-          title: "snowballFortsHud:momentGiftRun",
-          detail: "snowballFortsHud:momentGiftRunDetail"
-        },
-        sugarRush: {
-          title: "snowballFortsHud:momentSugarRush",
-          detail: "snowballFortsHud:momentRushDetail"
-        },
-        toyDelivery: {
-          title: "snowballFortsHud:momentToyDelivery",
-          detail: "snowballFortsHud:momentToyDeliveryDetail"
-        },
-        luggageDrop: {
-          title: "snowballFortsHud:momentLuggageDrop",
-          detail: "snowballFortsHud:momentLuggageDropDetail"
-        },
-        shake: {
-          title: "snowballFortsHud:momentShake",
-          detail: "snowballFortsHud:momentShakeDetail"
-        },
-        auroraRush: {
-          title: "snowballFortsHud:momentAuroraRush",
-          detail: "snowballFortsHud:momentRushDetail"
-        },
-        yetiStomp: {
-          title: "snowballFortsHud:momentYetiStomp",
-          detail: "snowballFortsHud:momentYetiStompDetail"
-        },
-        cookieDrop: {
-          title: "snowballFortsHud:momentCookieDrop",
-          detail: "snowballFortsHud:momentSleighRunDetail"
-        },
-        timber: {
-          title: "snowballFortsHud:momentTimber",
-          detail: "snowballFortsHud:momentTimberDetail"
-        },
-        mailRun: {
-          title: "snowballFortsHud:momentMailRun",
-          detail: "snowballFortsHud:momentMailRunDetail"
-        },
-        iceberg: {
-          title: "snowballFortsHud:momentIceberg",
-          detail: "snowballFortsHud:momentIcebergDetail"
-        }
-      },
-      ct = {
-        throw: ["snowballFortsHud:toastThrow", ""],
-        blizzard: ["snowballFortsHud:toastBlizzard", "snowballFortsHud:toastBlizzardDetail"],
-        suddenDeath: ["snowballFortsHud:toastSuddenDeath", "snowballFortsHud:toastSuddenDeathDetail"],
-        buildHint: ["snowballFortsHud:toastBuildHint", "snowballFortsHud:toastBuildHintDetail"],
-        hutThrow: ["snowballFortsHud:toastHutThrow", "snowballFortsHud:toastHutThrowDetail"],
-        cantCross: ["snowballFortsHud:toastCantCross", "snowballFortsHud:toastCantCrossDetail"],
-        buildOnYourSide: ["snowballFortsHud:toastBuildOnYourSide", "snowballFortsHud:toastBuildOnYourSideDetail"],
-        friendFrozen: ["snowballFortsHud:toastFriendFrozen", "snowballFortsHud:toastFriendFrozenDetail"],
-        warmGot: ["snowballFortsHud:toastWarmGot", "snowballFortsHud:toastWarmGotDetail"],
-        fortDanger: ["snowballFortsHud:toastFortDanger", "snowballFortsHud:toastFortDangerDetail"],
-        lobbyStar: ["snowballFortsHud:toastLobbyStar", "snowballFortsHud:toastLobbyStarDetail"],
-        mvp: ["snowballFortsHud:toastMvp", "snowballFortsHud:toastMvpDetail"],
-        teamNeedsYou: ["snowballFortsHud:toastTeamNeedsYou", "snowballFortsHud:toastTeamNeedsYouDetail"],
-        warmReady: ["snowballFortsHud:toastWarmReady", "snowballFortsHud:toastInYourHotbar"],
-        warmWhere: ["snowballFortsHud:toastWarmWhere", "snowballFortsHud:toastWarmWhereDetail"],
-        nextRoundSoon: ["snowballFortsHud:toastNextRoundSoon", "snowballFortsHud:toastNextRoundSoonDetail"]
-      },
-      zt = {
-        itemRanOut: "snowballFortsHud:toastItemRanOut",
-        itemLost: "snowballFortsHud:toastItemLost",
-        itemEmpty: "snowballFortsHud:toastItemEmpty"
-      },
-      Et = {
-        thawedYou: ["snowballFortsHud:toastThawedYou", "snowballFortsHud:toastBackInFight"],
-        warmThawedYou: ["snowballFortsHud:toastWarmThawedYou", "snowballFortsHud:toastBackInFight"],
-        mistletoeThawedYou: ["snowballFortsHud:toastMistletoeThawedYou", "snowballFortsHud:toastBackInFight"],
-        youThawed: ["snowballFortsHud:toastYouThawed", "snowballFortsHud:toastTeamwork"],
-        yourWarmThawed: ["snowballFortsHud:toastYourWarmThawed", "snowballFortsHud:toastTeamwork"]
-      };
-
-    function St(tt) {
-      return tt.length > 12 ? `${tt.slice(0,12)}\u2026` : tt
-    }
-    var Jt = ht(1504);
-
-    function tp(tt) {
-      let {
-        className: pt
-      } = tt;
-      return (0, Jt.jsx)("svg", {
-        className: pt,
-        viewBox: "-12 -12 24 24",
-        "aria-hidden": !0,
-        children: (0, Jt.jsx)("g", {
-          stroke: "currentColor",
-          strokeWidth: "2.2",
-          strokeLinecap: "round",
-          fill: "none",
-          children: [0, 60, 120].map((tt => (0, Jt.jsxs)("g", {
-            transform: `rotate(${tt})`,
-            children: [(0, Jt.jsx)("line", {
-              x1: "0",
-              y1: "-10",
-              x2: "0",
-              y2: "10"
-            }), (0, Jt.jsx)("polyline", {
-              points: "-3,-8 0,-5 3,-8"
-            }), (0, Jt.jsx)("polyline", {
-              points: "-3,8 0,5 3,8"
-            })]
-          }, tt)))
-        })
-      })
-    }
-
-    function pp(tt) {
-      let {
-        className: pt
-      } = tt;
-      return (0, Jt.jsxs)("svg", {
-        className: pt,
-        viewBox: "0 0 24 28",
-        "aria-hidden": !0,
-        children: [(0, Jt.jsx)("circle", {
-          cx: "12",
-          cy: "19",
-          r: "7.5",
-          fill: "currentColor"
-        }), (0, Jt.jsx)("circle", {
-          cx: "12",
-          cy: "8.5",
-          r: "5",
-          fill: "currentColor"
-        }), (0, Jt.jsx)("rect", {
-          x: "7",
-          y: "1",
-          width: "10",
-          height: "3",
-          fill: "#2b2f3a"
-        }), (0, Jt.jsx)("circle", {
-          cx: "10.2",
-          cy: "8",
-          r: "0.9",
-          fill: "#2b2f3a"
-        }), (0, Jt.jsx)("circle", {
-          cx: "13.8",
-          cy: "8",
-          r: "0.9",
-          fill: "#2b2f3a"
-        }), (0, Jt.jsx)("path", {
-          d: "M12 9.5 L16.5 10.6 L12 11.1 Z",
-          fill: "#f08a24"
-        }), (0, Jt.jsx)("rect", {
-          x: "6.5",
-          y: "12.6",
-          width: "11",
-          height: "2.2",
-          fill: "#d7263d"
-        })]
-      })
-    }
-
-    function hp(tt) {
-      let {
-        className: pt
-      } = tt;
-      return (0, Jt.jsxs)("svg", {
-        className: pt,
-        viewBox: "0 0 24 24",
-        "aria-hidden": !0,
-        children: [(0, Jt.jsx)("rect", {
-          x: "3",
-          y: "9",
-          width: "18",
-          height: "13",
-          fill: "#d7263d"
-        }), (0, Jt.jsx)("rect", {
-          x: "2",
-          y: "6",
-          width: "20",
-          height: "4.5",
-          fill: "#e63b50"
-        }), (0, Jt.jsx)("rect", {
-          x: "10.5",
-          y: "6",
-          width: "3",
-          height: "16",
-          fill: "#ffd34d"
-        }), (0, Jt.jsx)("path", {
-          d: "M12 6 C9 1 4.5 3 7 6 Z M12 6 C15 1 19.5 3 17 6 Z",
-          fill: "#ffd34d"
-        })]
-      })
-    }
-
-    function Lp(tt) {
-      let {
-        className: pt
-      } = tt;
-      return (0, Jt.jsx)("svg", {
-        className: pt,
-        viewBox: "0 0 24 24",
-        "aria-hidden": !0,
-        children: (0, Jt.jsx)("path", {
-          d: "M12 2 L14.9 8.6 L22 9.3 L16.6 14 L18.2 21 L12 17.3 L5.8 21 L7.4 14 L2 9.3 L9.1 8.6 Z",
-          fill: "#ffd23f",
-          stroke: "#12202e",
-          strokeWidth: "1.4",
-          strokeLinejoin: "round"
-        })
-      })
-    }
-    const Rp = {
-        victory: "snowballFortsHud:victory",
-        defeat: "snowballFortsHud:defeat",
-        draw: "snowballFortsHud:draw"
-      },
-      Ap = {
-        freezer: {
-          title: "snowballFortsHud:topFreezer",
-          count: "snowballFortsHud:freezes"
-        },
-        thawer: {
-          title: "snowballFortsHud:bestFriend",
-          count: "snowballFortsHud:thaws"
-        }
-      },
-      bp = (0, Gt.memo)((function(tt) {
-        let {
-          store: pt
-        } = tt;
-        const {
-          t: ht
-        } = (0, ft.A)(), Lt = (0, it.i)(Wt, pt.roundEnd), Rt = Math.max(0, Math.ceil((0, ot.i)(Lt.closesAt))), At = "roundEnd" === Lt.wire[0];
-        if (qt("FortsStateRoundOver", At), !At) return null;
-        const [, bt, Ut, Gt, et, kt, , mt, Tt, rt] = Lt.wire;
-        return (0, Jt.jsxs)("div", {
-          className: Ot()("FortsRoundEnd", `Result-${bt}`, Ut && `Winner-${Ut}`),
-          children: [(0, Jt.jsx)("div", {
-            className: "FortsRibbonWrap",
-            children: (0, Jt.jsx)("div", {
-              className: "FortsRibbon",
-              children: (0, Jt.jsx)("span", {
-                children: ht(Rp[bt])
-              })
+    function ur(rr, Wr) {
+      const or = [],
+        mr = [];
+      for (const [, Zr] of rr) {
+        const rr = Wr - Zr.lastMoved < vr;
+        if (or.push({
+            pos: Zr.head,
+            decoration: fr.d.widget({
+              widget: new Hr(Zr.colour, Zr.playerName, rr),
+              side: 1
             })
-          }), Ut && (0, Jt.jsx)("div", {
-            className: "FortsRoundEndSub",
-            children: ht("snowballFortsHud:teamWins", {
-              team: ht(wt[Ut])
-            })
-          }), (0, Jt.jsxs)("div", {
-            className: "FortsRoundEndLine",
-            children: [(0, Jt.jsx)(tp, {
-              className: "FortsRoundEndCrest Ice"
-            }), (0, Jt.jsxs)("div", {
-              className: "FortsRoundEndTrack",
-              children: [(0, Jt.jsx)("i", {
-                style: {
-                  width: Gt / et * 100 + "%"
-                }
-              }), (0, Jt.jsx)("b", {
-                style: {
-                  left: Gt / et * 100 + "%"
-                }
-              })]
-            }), (0, Jt.jsx)(pp, {
-              className: "FortsRoundEndCrest Snow"
-            })]
-          }), (0, Jt.jsx)("div", {
-            className: "FortsRoundEndYou",
-            children: ht("snowballFortsHud:youStats", {
-              freezes: Tt,
-              thaws: rt
-            })
-          }), kt.length > 0 && (0, Jt.jsx)("div", {
-            className: "FortsAwards",
-            children: kt.map((tt => {
-              let [pt, Lt, Rt, At] = tt;
-              return (0, Jt.jsxs)("div", {
-                className: Ot()("FortsAward", `Team-${At}`),
-                children: [(0, Jt.jsx)("div", {
-                  className: "FortsAwardTitle",
-                  children: ht(Ap[pt].title)
-                }), (0, Jt.jsx)("div", {
-                  className: Ot()("FortsAwardName", {
-                    Long: Lt.length > 14
-                  }),
-                  children: Lt
-                }), (0, Jt.jsx)("div", {
-                  className: "FortsAwardValue",
-                  children: ht(Ap[pt].count, {
-                    count: Rt
-                  })
-                })]
-              }, pt)
-            }))
-          }), (0, Jt.jsxs)("div", {
-            className: "FortsNextRound",
-            children: [ht("snowballFortsHud:toLobby", {
-              seconds: Rt
-            }), mt && (0, Jt.jsx)("b", {
-              children: ht("snowballFortsHud:nextMap", {
-                map: mt
-              })
-            })]
-          })]
-        }, Lt.key)
-      }));
-    var Up = ht(22),
-      Gp = ht(1702);
-    const ep = {
-      gift: {
-        Icon: hp,
-        fill: "Gold"
-      },
-      crate: {
-        Icon: function(tt) {
-          let {
-            className: pt
-          } = tt;
-          return (0, Jt.jsxs)("svg", {
-            className: pt,
-            viewBox: "0 0 24 24",
-            "aria-hidden": !0,
-            children: [(0, Jt.jsx)("rect", {
-              x: "3",
-              y: "4",
-              width: "18",
-              height: "16",
-              fill: "#c98a4b",
-              stroke: "#12202e",
-              strokeWidth: "1.4"
-            }), (0, Jt.jsx)("path", {
-              d: "M3 4 L21 20 M21 4 L3 20",
-              stroke: "#8a5428",
-              strokeWidth: "2"
-            }), (0, Jt.jsx)("rect", {
-              x: "3",
-              y: "4",
-              width: "18",
-              height: "16",
-              fill: "none",
-              stroke: "#8a5428",
-              strokeWidth: "2.6",
-              transform: "scale(0.86) translate(1.95 1.95)"
-            }), (0, Jt.jsx)("rect", {
-              x: "10.5",
-              y: "4",
-              width: "3",
-              height: "16",
-              fill: "#c8102e"
-            })]
-          })
-        },
-        fill: "Gold"
-      },
-      jingle: {
-        Icon: function(tt) {
-          let {
-            className: pt
-          } = tt;
-          return (0, Jt.jsxs)("svg", {
-            className: pt,
-            viewBox: "0 0 24 24",
-            "aria-hidden": !0,
-            children: [(0, Jt.jsx)("path", {
-              d: "M12 3 C7.5 3 6.5 7 6.5 11 L6 15.5 L4 18 L20 18 L18 15.5 L17.5 11 C17.5 7 16.5 3 12 3 Z",
-              fill: "#ffcc4d",
-              stroke: "#12202e",
-              strokeWidth: "1.4",
-              strokeLinejoin: "round"
-            }), (0, Jt.jsx)("path", {
-              d: "M9 6.5 C8.4 8 8.3 10 8.3 12",
-              stroke: "#fff3c4",
-              strokeWidth: "1.4",
-              strokeLinecap: "round",
-              fill: "none"
-            }), (0, Jt.jsx)("circle", {
-              cx: "12",
-              cy: "20",
-              r: "2",
-              fill: "#c8102e",
-              stroke: "#12202e",
-              strokeWidth: "1.2"
-            }), (0, Jt.jsx)("path", {
-              d: "M8.5 3.5 L12 1.5 L15.5 3.5",
-              stroke: "#c8102e",
-              strokeWidth: "2",
-              strokeLinecap: "round",
-              fill: "none"
-            })]
-          })
-        },
-        fill: "Berry"
-      },
-      scatter: {
-        Icon: function(tt) {
-          let {
-            className: pt
-          } = tt;
-          return (0, Jt.jsxs)("svg", {
-            className: pt,
-            viewBox: "0 0 24 24",
-            "aria-hidden": !0,
-            children: [(0, Jt.jsx)("path", {
-              d: "M9 22 L9 8 C9 3 17 3 17 8 L17 9.5",
-              stroke: "#12202e",
-              strokeWidth: "5.6",
-              strokeLinecap: "round",
-              fill: "none"
-            }), (0, Jt.jsx)("path", {
-              d: "M9 22 L9 8 C9 3 17 3 17 8 L17 9.5",
-              stroke: "#ffffff",
-              strokeWidth: "3.4",
-              strokeLinecap: "round",
-              fill: "none"
-            }), (0, Jt.jsx)("path", {
-              d: "M9 22 L9 8 C9 3 17 3 17 8 L17 9.5",
-              stroke: "#c8102e",
-              strokeWidth: "3.4",
-              strokeDasharray: "2.2 2.2",
-              fill: "none"
-            })]
-          })
-        },
-        fill: "Candy"
-      },
-      reindeer: {
-        Icon: function(tt) {
-          let {
-            className: pt
-          } = tt;
-          return (0, Jt.jsxs)("svg", {
-            className: pt,
-            viewBox: "0 0 24 24",
-            "aria-hidden": !0,
-            children: [(0, Jt.jsxs)("g", {
-              stroke: "#b9773e",
-              strokeWidth: "2.2",
-              strokeLinecap: "round",
-              fill: "none",
-              children: [(0, Jt.jsx)("path", {
-                d: "M9 13 C7 10 5 8 4 3 M6.2 8.5 L2.5 7.5 M7.8 10.8 L4.5 11.5"
-              }), (0, Jt.jsx)("path", {
-                d: "M15 13 C17 10 19 8 20 3 M17.8 8.5 L21.5 7.5 M16.2 10.8 L19.5 11.5"
-              })]
-            }), (0, Jt.jsx)("ellipse", {
-              cx: "12",
-              cy: "16",
-              rx: "4.2",
-              ry: "5",
-              fill: "#9b5f2e",
-              stroke: "#12202e",
-              strokeWidth: "1.2"
-            }), (0, Jt.jsx)("circle", {
-              cx: "12",
-              cy: "19.6",
-              r: "2.1",
-              fill: "#e0334d",
-              stroke: "#12202e",
-              strokeWidth: "1"
-            }), (0, Jt.jsx)("circle", {
-              cx: "10.3",
-              cy: "14.8",
-              r: "0.9",
-              fill: "#12202e"
-            }), (0, Jt.jsx)("circle", {
-              cx: "13.7",
-              cy: "14.8",
-              r: "0.9",
-              fill: "#12202e"
-            })]
-          })
-        },
-        fill: "Brown"
-      },
-      mistletoe: {
-        Icon: function(tt) {
-          let {
-            className: pt
-          } = tt;
-          return (0, Jt.jsxs)("svg", {
-            className: pt,
-            viewBox: "0 0 24 24",
-            "aria-hidden": !0,
-            children: [(0, Jt.jsx)("path", {
-              d: "M12 2 L12 8",
-              stroke: "#c8102e",
-              strokeWidth: "2",
-              strokeLinecap: "round"
-            }), (0, Jt.jsx)("path", {
-              d: "M12 9 C7 6 3 8 2.5 12 C6.5 13 10 12 12 9 Z",
-              fill: "#3fae5a",
-              stroke: "#12202e",
-              strokeWidth: "1.2",
-              strokeLinejoin: "round"
-            }), (0, Jt.jsx)("path", {
-              d: "M12 9 C17 6 21 8 21.5 12 C17.5 13 14 12 12 9 Z",
-              fill: "#2c8a4f",
-              stroke: "#12202e",
-              strokeWidth: "1.2",
-              strokeLinejoin: "round"
-            }), (0, Jt.jsx)("path", {
-              d: "M12 10 C9 13 9 17 11 20 C13.5 17 14 13 12 10 Z",
-              fill: "#3fae5a",
-              stroke: "#12202e",
-              strokeWidth: "1.2",
-              strokeLinejoin: "round"
-            }), (0, Jt.jsx)("circle", {
-              cx: "9.5",
-              cy: "12.8",
-              r: "1.7",
-              fill: "#ffffff",
-              stroke: "#12202e",
-              strokeWidth: "1"
-            }), (0, Jt.jsx)("circle", {
-              cx: "14.5",
-              cy: "12.8",
-              r: "1.7",
-              fill: "#ffffff",
-              stroke: "#12202e",
-              strokeWidth: "1"
-            })]
-          })
-        },
-        fill: "Pine"
-      },
-      warm: {
-        Icon: function(tt) {
-          let {
-            className: pt
-          } = tt;
-          return (0, Jt.jsxs)("svg", {
-            className: pt,
-            viewBox: "0 0 24 24",
-            "aria-hidden": !0,
-            children: [(0, Jt.jsx)("path", {
-              d: "M12 2 C13 6 18 8 18 14 C18 18.5 15.3 22 12 22 C8.7 22 6 18.5 6 14 C6 11 7.5 9.5 8.5 8.5 C8.7 10.5 9.5 11.5 10.5 12 C10.5 8 11 5 12 2 Z",
-              fill: "#ff7a1a",
-              stroke: "#12202e",
-              strokeWidth: "1.4",
-              strokeLinejoin: "round"
-            }), (0, Jt.jsx)("path", {
-              d: "M12 11 C13 13 15 14.5 15 17 C15 19 13.7 20.5 12 20.5 C10.3 20.5 9 19 9 17 C9 15 11 13.5 12 11 Z",
-              fill: "#ffd23f"
-            })]
-          })
-        },
-        fill: "Berry"
-      },
-      snowflake: {
-        Icon: tp,
-        fill: "Ice"
-      },
-      snowman: {
-        Icon: pp,
-        fill: "Ice"
-      },
-      star: {
-        Icon: Lp,
-        fill: "Pine"
-      },
-      wall: {
-        Icon: function(tt) {
-          let {
-            className: pt
-          } = tt;
-          return (0, Jt.jsxs)("svg", {
-            className: pt,
-            viewBox: "0 0 24 24",
-            "aria-hidden": !0,
-            children: [(0, Jt.jsx)("rect", {
-              x: "2",
-              y: "5",
-              width: "20",
-              height: "15",
-              fill: "#ffffff",
-              stroke: "#12202e",
-              strokeWidth: "1.4"
-            }), (0, Jt.jsx)("path", {
-              d: "M2 10 H22 M2 15 H22 M9 5 V10 M16 5 V10 M5.5 10 V15 M12.5 10 V15 M19 10 V15 M9 15 V20 M16 15 V20",
-              stroke: "#8fb4d6",
-              strokeWidth: "1.4"
-            })]
-          })
-        },
-        fill: "Ice"
-      }
-    };
-
-    function kp(tt) {
-      let {
-        icon: pt,
-        className: ht
-      } = tt;
-      if (!pt || !(pt in ep)) return null;
-      const {
-        Icon: Lt,
-        fill: Rt
-      } = ep[pt];
-      return (0, Jt.jsx)("div", {
-        className: `FortsBadge Fill-${Rt}${ht?` ${ht}`:""}`,
-        children: (0, Jt.jsx)(Lt, {})
-      })
-    }
-    const mp = "snowballFortsIntroShown";
-
-    function Tp(tt) {
-      var pt;
-      const ht = (0, it.i)(Ft, tt.intro),
-        [Lt, Rt] = (0, Gt.useState)(null);
-      (0, Gt.useEffect)((() => {
-        var tt;
-        const pt = performance.now();
-        if (ht.until <= pt) return;
-        const Lt = null !== (tt = Qt.g.getItem(mp)) && void 0 !== tt ? tt : 0;
-        Qt.g.setItem(mp, Lt + 1);
-        const At = Lt < 3;
-        Rt({
-          view: ht,
-          card: At,
-          until: At ? pt + 11e3 : ht.until,
-          closableAt: pt + 1e3
-        })
-      }), [ht]);
-      return {
-        shown: function(tt) {
-          const [, pt] = (0, Gt.useState)(0);
-          return (0, Gt.useEffect)((() => {
-            const ht = tt - performance.now();
-            if (ht <= 0) return;
-            const Lt = window.setTimeout((() => {
-              pt((tt => tt + 1))
-            }), ht);
-            return () => {
-              window.clearTimeout(Lt)
-            }
-          }), [tt]), tt > performance.now()
-        }(null !== (pt = null === Lt || void 0 === Lt ? void 0 : Lt.until) && void 0 !== pt ? pt : 0) ? Lt : null,
-        close: (0, Gt.useCallback)((() => {
-          Rt(null)
-        }), [])
-      }
-    }
-
-    function Op(tt) {
-      let {
-        view: pt
-      } = tt;
-      const {
-        t: ht
-      } = (0, ft.A)();
-      return (0, Jt.jsxs)(Jt.Fragment, {
-        children: [pt.map, pt.isNew && (0, Jt.jsx)("span", {
-          className: "FortsNewMap",
-          children: ht("clientGameLobby:new")
-        }), pt.modifier && `${pt.map?" \xb7 ":""}${ht(Ht[pt.modifier].name)}`]
-      })
-    }
-
-    function rp(tt) {
-      var pt, ht;
-      let {
-        shown: Lt,
-        team: Rt,
-        close: At
-      } = tt;
-      const {
-        t: bt
-      } = (0, ft.A)(), {
-        isTouchScreen: Ut
-      } = (0, Up.l)(["isTouchScreen"]), et = (0, Gp.v)(), [kt, mt] = (0, Gt.useState)(null), {
-        top: Tt
-      } = (0, Kt.r)(kt), rt = null !== (pt = null === Lt || void 0 === Lt ? void 0 : Lt.card) && void 0 !== pt && pt;
-      qt("FortsStateIntro", rt);
-      const it = null !== (ht = null === Lt || void 0 === Lt ? void 0 : Lt.closableAt) && void 0 !== ht ? ht : 0;
-      if ((0, Gt.useEffect)((() => {
-          if (!rt) return;
-          const tt = () => {
-            performance.now() >= it && At()
-          };
-          return window.addEventListener("pointerdown", tt, !0), () => {
-            window.removeEventListener("pointerdown", tt, !0)
-          }
-        }), [rt, it, At]), !rt || !Lt) return null;
-      const ot = Boolean(Lt.view.map || Lt.view.modifier);
-      return (0, Jt.jsxs)("div", {
-        ref: mt,
-        className: Ot()("FortsIntro", `Team-${Rt}`),
-        style: null === Tt ? void 0 : {
-          top: `max(${Tt}px, calc(var(--fortsTopBarBottom, 0px) + 0.75rem))`
-        },
-        children: [ot && (0, Jt.jsx)("div", {
-          className: "FortsIntroMap",
-          children: (0, Jt.jsx)(Op, {
-            view: Lt.view
-          })
-        }), (0, Jt.jsx)("div", {
-          className: "FortsIntroLead",
-          children: bt("snowballFortsHud:youreOn")
-        }), (0, Jt.jsxs)("div", {
-          className: "FortsIntroTeam",
-          children: ["Ice" === Rt ? (0, Jt.jsx)(tp, {
-            className: "FortsIntroCrest"
-          }) : (0, Jt.jsx)(pp, {
-            className: "FortsIntroCrest"
-          }), bt(wt[Rt])]
-        }), (0, Jt.jsx)("div", {
-          className: "FortsIntroGoal",
-          children: bt("snowballFortsHud:introGoal")
-        }), (0, Jt.jsxs)("div", {
-          className: "FortsIntroSteps",
-          children: [(0, Jt.jsx)(Kp, {
-            icon: "snowflake",
-            text: bt("snowballFortsHud:stepThrow")
-          }), (0, Jt.jsx)(Kp, {
-            icon: "wall",
-            text: bt("snowballFortsHud:stepBuild")
-          }), (0, Jt.jsx)(Kp, {
-            icon: "snowman",
-            text: bt("snowballFortsHud:stepThaw")
-          })]
-        }), !et && (0, Jt.jsx)("div", {
-          className: "FortsIntroClose",
-          children: bt(Ut ? "snowballFortsHud:tapToClose" : "snowballFortsHud:clickToClose")
-        })]
-      }, Lt.view.key)
-    }
-
-    function fp(tt) {
-      let {
-        shown: pt,
-        team: ht
-      } = tt;
-      const {
-        t: Lt
-      } = (0, ft.A)();
-      if (!pt || pt.card) return null;
-      const Rt = Boolean(pt.view.map || pt.view.modifier);
-      return (0, Jt.jsxs)("div", {
-        className: Ot()("FortsTeamChip", `Team-${ht}`),
-        children: ["Ice" === ht ? (0, Jt.jsx)(tp, {
-          className: "FortsTeamChipCrest"
-        }) : (0, Jt.jsx)(pp, {
-          className: "FortsTeamChipCrest"
-        }), (0, Jt.jsx)("b", {
-          children: Lt(wt[ht])
-        }), Rt && (0, Jt.jsx)("span", {
-          children: (0, Jt.jsx)(Op, {
-            view: pt.view
-          })
-        })]
-      }, pt.view.key)
-    }
-
-    function Kp(tt) {
-      let {
-        icon: pt,
-        text: ht
-      } = tt;
-      return (0, Jt.jsxs)("div", {
-        className: "FortsStep",
-        children: [(0, Jt.jsx)(kp, {
-          icon: pt,
-          className: "FortsStepBadge"
-        }), (0, Jt.jsx)("span", {
-          children: ht
-        })]
-      })
-    }
-    var ip = ht(43674),
-      qp = ht(43677);
-
-    function op(tt) {
-      let {
-        store: pt,
-        roundOver: ht
-      } = tt;
-      const {
-        t: Lt
-      } = (0, ft.A)(), {
-        wire: Rt,
-        startsAt: At
-      } = (0, it.i)(gt, pt.board), [bt, Ut, , Gt] = Rt, et = Gt > 0;
-      return !bt || ht && !et ? null : (0, Jt.jsx)(ip.e, {
-        status: (0, Jt.jsx)(qp.j, {
-          waiting: et,
-          waitingFor: Gt,
-          startsAt: At,
-          lead: (0, Jt.jsxs)(Jt.Fragment, {
-            children: [bt, Ut && (0, Jt.jsx)("span", {
-              className: "FortsNewMap",
-              children: Lt("clientGameLobby:new")
-            })]
-          })
-        }),
-        cards: null
-      })
-    }
-
-    function Ip(tt) {
-      let {
-        store: pt
-      } = tt;
-      const {
-        t: ht
-      } = (0, ft.A)(), Lt = (0, it.i)(gt, pt.board).wire[4];
-      return 0 === Lt.length ? null : (0, Jt.jsxs)("div", {
-        className: "FortsStarBoard",
-        children: [(0, Jt.jsxs)("div", {
-          className: "FortsStarBoardTitle",
-          children: [(0, Jt.jsx)(Lp, {
-            className: "FortsStarBoardIcon"
-          }), ht("snowballFortsHud:starBoard")]
-        }), Lt.map(((tt, pt) => {
-          let [ht, Lt] = tt;
-          return (0, Jt.jsxs)("div", {
-            className: "FortsStarBoardRow",
-            children: [(0, Jt.jsx)("b", {
-              children: pt + 1
-            }), (0, Jt.jsx)("span", {
-              children: ht
-            }), (0, Jt.jsxs)("em", {
-              children: ["\u2b50 ", Lt]
-            })]
-          }, ht)
-        })), (0, Jt.jsx)("div", {
-          className: "FortsStarBoardHint",
-          children: ht("snowballFortsHud:starBoardHint")
-        })]
-      })
-    }
-    const Qp = {
-      jingle: "snowballFortsHud:itemJingleHint",
-      reindeer: "snowballFortsHud:itemReindeerHint",
-      mistletoe: "snowballFortsHud:itemMistletoeHint",
-      scatter: "snowballFortsHud:itemScatterHint"
-    };
-
-    function Yp(tt) {
-      let {
-        store: pt
-      } = tt;
-      const {
-        t: ht
-      } = (0, ft.A)(), Lt = (0, it.i)(Pt, pt.item), Rt = (0, ot.i)(Lt.endsAt);
-      if (!Lt.item || Rt <= 0) return null;
-      const At = Ut[Lt.item];
-      return (0, Jt.jsxs)("div", {
-        className: Ot()("FortsItemChip", `Item-${Lt.item}`),
-        children: [(0, Jt.jsx)(kp, {
-          icon: Lt.item,
-          className: "FortsItemBadge"
-        }), (0, Jt.jsxs)("div", {
-          className: "FortsItemBody",
-          children: [(0, Jt.jsxs)("div", {
-            className: "FortsItemName",
-            children: [ht(xt[Lt.item]), At > 0 && (0, Jt.jsx)("span", {
-              className: "FortsItemPips",
-              children: Array.from({
-                length: At
-              }, ((tt, pt) => (0, Jt.jsx)("i", {
-                className: Ot()({
-                  Spent: pt >= Lt.charges
-                })
-              }, pt)))
-            })]
-          }), (0, Jt.jsx)("div", {
-            className: "FortsItemHint",
-            children: ht(Qp[Lt.item])
-          }), (0, Jt.jsx)("div", {
-            className: "FortsItemTimer",
-            children: (0, Jt.jsx)("i", {
-              style: {
-                animationDuration: `${Lt.ms}ms`,
-                animationDelay: `${Math.round(1e3*Rt-Lt.ms)}ms`
+          }), Zr.anchor !== Zr.head) {
+          const rr = Math.min(Zr.anchor, Zr.head),
+            Wr = Math.max(Zr.anchor, Zr.head);
+          mr.push({
+            from: rr,
+            to: Wr,
+            decoration: fr.d.mark({
+              class: "cm-remote-selection",
+              attributes: {
+                style: `background-color: ${Zr.colour}33`
               }
             })
-          })]
-        })]
-      }, `${Lt.item}${Lt.endsAt}`)
-    }
-    const Bp = (0, Gt.forwardRef)((function(tt, pt) {
-        let {
-          item: ht
-        } = tt;
-        const {
-          t: Lt
-        } = (0, ft.A)(), {
-          Icon: Rt,
-          fill: At
-        } = ep[ht && ht in ep ? ht : "crate"];
-        return (0, Jt.jsxs)("div", {
-          ref: pt,
-          className: "FortsMarker Kind-crate",
-          children: [(0, Jt.jsx)("div", {
-            className: `FortsCrateBadge Fill-${At}`,
-            children: (0, Jt.jsx)(Rt, {
-              className: "FortsMarkerIcon"
-            })
-          }), (0, Jt.jsx)("span", {
-            children: Lt(ht && ht in xt ? xt[ht] : "snowballFortsHud:grab")
-          })]
-        })
-      })),
-      Dp = "--fortsTopBarBottom",
-      Mp = 2 * Math.PI * 15;
-
-    function Cp(tt) {
-      let {
-        store: pt,
-        reticle: ht,
-        markers: Lt
-      } = tt;
-      const Rt = (0, it.i)(lt, pt.round),
-        At = (0, it.i)(Xt, pt.self),
-        bt = (0, it.i)(st, pt.toasts),
-        Ut = (0, it.i)(dt, pt.markers),
-        Gt = (0, it.i)(ut, pt.frozenBy),
-        et = "roundEnd" === (0, it.i)(Wt, pt.roundEnd).wire[0],
-        kt = "round" === Rt.wire[0] ? Rt.wire[1] : null,
-        mt = Tp(pt);
-      return (0, Jt.jsxs)(Jt.Fragment, {
-        children: [(0, Jt.jsx)(dp, {
-          wire: Ut,
-          markers: Lt
-        }), (0, Jt.jsx)(sp, {
-          self: At,
-          frozenByName: Gt[0],
-          markers: Lt
-        }), (0, Jt.jsx)(Xp, {
-          reticle: ht
-        }), kt && (0, Jt.jsx)(rp, {
-          shown: mt.shown,
-          team: kt,
-          close: mt.close
-        }), (0, Jt.jsx)(bp, {
-          store: pt
-        }), (0, Jt.jsx)(Wp, {
-          toast: bt.big,
-          className: "FortsBig"
-        }), !et && (0, Jt.jsx)(jp, {
-          round: Rt,
-          markers: Lt,
-          intro: mt.shown
-        }), !kt && (0, Jt.jsx)(op, {
-          store: pt,
-          roundOver: et
-        }), !kt && !et && (0, Jt.jsx)(Ip, {
-          store: pt
-        }), (0, Jt.jsxs)(rt.i, {
-          children: [(0, Jt.jsx)(Yp, {
-            store: pt
-          }), (0, Jt.jsx)(Wp, {
-            toast: bt.plate,
-            className: "FortsPlate"
-          })]
-        })]
-      })
-    }
-    const jp = (0, Gt.memo)((function(tt) {
-      let {
-        round: pt,
-        markers: ht,
-        intro: Lt
-      } = tt;
-      const {
-        t: Rt
-      } = (0, ft.A)(), [At, bt] = (0, Gt.useState)(null), {
-        top: Ut
-      } = (0, Kt.r)(At), et = "round" === pt.wire[0] ? pt.wire[5] : null;
-      if ((0, Gt.useLayoutEffect)((() => {
-          if (!At) return;
-          const tt = At.querySelector(".FortsClock"),
-            pt = () => {
-              var pt, Lt;
-              const Rt = (null !== tt && void 0 !== tt ? tt : At).getBoundingClientRect().bottom;
-              ht.setTopBarBottom(Rt), ht.refreshRootFont();
-              const bt = null !== (pt = null === (Lt = At.offsetParent) || void 0 === Lt ? void 0 : Lt.getBoundingClientRect().top) && void 0 !== pt ? pt : 0;
-              document.documentElement.style.setProperty(Dp, `${Math.ceil(Rt-bt)}px`)
-            };
-          pt();
-          const Lt = new ResizeObserver(pt);
-          return Lt.observe(At), null === tt || void 0 === tt || tt.addEventListener("transitionend", pt), tt && Lt.observe(tt), () => {
-            Lt.disconnect(), null === tt || void 0 === tt || tt.removeEventListener("transitionend", pt), ht.setTopBarBottom(0), document.documentElement.style.removeProperty(Dp)
-          }
-        }), [At, Ut, et, ht]), "round" !== pt.wire[0]) return null;
-      const [, kt, mt, Tt, , rt] = pt.wire, it = mt / Tt * 100;
-      return (0, Jt.jsxs)("div", {
-        ref: bt,
-        className: Ot()("FortsTopBar", `You-${kt}`, `Phase-${rt}`),
-        style: null === Ut ? void 0 : {
-          top: Ut
-        },
-        children: [(0, Jt.jsxs)("div", {
-          className: "FortsCrest Ice",
-          children: [(0, Jt.jsx)(tp, {
-            className: "FortsCrestIcon"
-          }), (0, Jt.jsx)("span", {
-            children: Rt("snowballFortsHud:ice")
-          }), "Ice" === kt && (0, Jt.jsx)("em", {
-            children: Rt("snowballFortsHud:you")
-          })]
-        }), (0, Jt.jsxs)("div", {
-          className: "FortsTrack",
-          children: [(0, Jt.jsx)("div", {
-            className: "FortsTrackIce",
-            style: {
-              width: `${it}%`
-            }
-          }), (0, Jt.jsx)("div", {
-            className: "FortsTrackLine",
-            style: {
-              left: `${it}%`
-            }
-          }, mt)]
-        }), (0, Jt.jsxs)("div", {
-          className: "FortsCrest Snow",
-          children: [(0, Jt.jsx)(pp, {
-            className: "FortsCrestIcon"
-          }), (0, Jt.jsx)("span", {
-            children: Rt("snowballFortsHud:snow")
-          }), "Snow" === kt && (0, Jt.jsx)("em", {
-            children: Rt("snowballFortsHud:you")
-          })]
-        }), (0, Jt.jsx)(lp, {
-          round: pt
-        }), (0, Jt.jsx)(fp, {
-          shown: Lt,
-          team: kt
-        })]
-      })
-    }));
-
-    function lp(tt) {
-      let {
-        round: pt
-      } = tt;
-      const {
-        t: ht
-      } = (0, ft.A)(), Lt = Math.max(0, Math.ceil((0, ot.i)(pt.endsAt)));
-      if ("round" !== pt.wire[0]) return null;
-      const Rt = pt.wire[5],
-        At = "starting" === Rt ? Math.ceil(pt.wire[4] / 1e3) : Lt,
-        bt = "starting" !== Rt && Lt <= 10;
-      return (0, Jt.jsxs)("div", {
-        className: Ot()("FortsClock", {
-          Urgent: bt
-        }),
-        children: ["blizzard" === Rt && (0, Jt.jsx)("span", {
-          className: "FortsClockTag",
-          children: ht("snowballFortsHud:blizzard")
-        }), "suddenDeath" === Rt && (0, Jt.jsx)("span", {
-          className: "FortsClockTag",
-          children: ht("snowballFortsHud:suddenDeath")
-        }), (0, Jt.jsxs)("span", {
-          className: "FortsClockTime",
-          children: [Math.floor(At / 60), ":", String(At % 60).padStart(2, "0")]
-        }, bt ? At : "time")]
-      })
-    }
-    const Xp = (0, Gt.memo)((function(tt) {
-      let {
-        reticle: pt
-      } = tt;
-      return (0, Jt.jsxs)("div", {
-        className: "FortsReticle",
-        ref: pt.bindElement,
-        children: [(0, Jt.jsxs)("svg", {
-          viewBox: "-20 -20 40 40",
-          children: [(0, Jt.jsx)("circle", {
-            className: "FortsReticleTrack",
-            r: 15
-          }), (0, Jt.jsx)("circle", {
-            className: "FortsReticleFill",
-            r: 15,
-            style: {
-              strokeDasharray: Mp
-            }
-          }), (0, Jt.jsx)("circle", {
-            className: "FortsReticleDot",
-            r: "2.6"
-          }), (0, Jt.jsx)("path", {
-            className: "FortsReticleTicks",
-            d: "M13 13 L20 20 M-13 13 L-20 20 M13 -13 L20 -20 M-13 -13 L-20 -20"
-          })]
-        }), (0, Jt.jsx)(tp, {
-          className: "FortsReticleHit"
-        })]
-      })
-    }));
-
-    function sp(tt) {
-      let {
-        self: pt,
-        frozenByName: ht,
-        markers: Lt
-      } = tt;
-      const {
-        t: Rt
-      } = (0, ft.A)(), At = (0, ot.i)(pt.frozenEndsAt), bt = 0 !== pt.frozenEndsAt && At > 0, Ut = (0, ot.i)(pt.protectedEndsAt) > 0 && 0 !== pt.protectedEndsAt;
-      return qt("FortsStateFrozen", bt), bt ? (0, Jt.jsxs)("div", {
-        className: Ot()("FortsFrozen", {
-          Thawing: pt.thawing
-        }),
-        children: [(0, Jt.jsx)("div", {
-          className: "FortsFrost"
-        }), (0, Jt.jsxs)("div", {
-          className: "FortsFrozenCard",
-          children: [(0, Jt.jsxs)("div", {
-            className: "FortsFrozenTitle",
-            children: [(0, Jt.jsx)(tp, {
-              className: "FortsFrozenIcon"
-            }), Rt("snowballFortsHud:frozen")]
-          }), ht && (0, Jt.jsxs)("div", {
-            className: "FortsFrozenBy",
-            children: [(0, Jt.jsx)("span", {
-              className: "FortsFrozenArrow",
-              ref: Lt.bindArrow,
-              children: "\u25b2"
-            }), Rt("snowballFortsHud:frozenBy", {
-              name: St(ht)
-            })]
-          }), (0, Jt.jsxs)("div", {
-            className: "FortsFrozenMeterRow",
-            children: [(0, Jt.jsx)("div", {
-              className: "FortsFrozenMeter",
-              children: (0, Jt.jsx)("i", {
-                style: {
-                  animationDuration: `${pt.frozenMs}ms`,
-                  animationDelay: `${Math.round(1e3*At-pt.frozenMs)}ms`
-                }
-              }, pt.frozenEndsAt)
-            }), (0, Jt.jsx)("b", {
-              className: "FortsFrozenSeconds",
-              children: Math.ceil(At)
-            })]
-          }), (0, Jt.jsx)("div", {
-            className: "FortsFrozenHint",
-            children: pt.thawing ? Rt("snowballFortsHud:thawing") : Rt("snowballFortsHud:friendCanThawFaster")
-          })]
-        })]
-      }) : Ut ? (0, Jt.jsx)("div", {
-        className: "FortsSafe",
-        children: Rt("snowballFortsHud:safe")
-      }) : null
-    }
-    const dp = (0, Gt.memo)((function(tt) {
-      let {
-        wire: pt,
-        markers: ht
-      } = tt;
-      const {
-        t: Lt
-      } = (0, ft.A)();
-      return (0, Jt.jsxs)("div", {
-        ref: ht.bindRoot,
-        className: "FortsMarkers",
-        children: [(0, Jt.jsxs)("div", {
-          ref: ht.bindThawBar,
-          className: "FortsThawBar",
-          children: [(0, Jt.jsx)("span", {
-            children: Lt("snowballFortsHud:thawingFriend")
-          }), (0, Jt.jsx)("div", {
-            className: "FortsThawBarTrack",
-            children: (0, Jt.jsx)("div", {
-              className: "FortsThawBarFill"
-            })
-          }), (0, Jt.jsx)("b", {
-            className: "FortsThawBarSeconds"
-          })]
-        }), (0, Jt.jsx)("svg", {
-          className: "FortsThawRings",
-          viewBox: "0 0 100 100",
-          preserveAspectRatio: "none",
-          children: pt.map(((tt, pt) => {
-            let [Lt] = tt;
-            return "frozenFriend" === Lt ? (0, Jt.jsxs)("g", {
-              ref: ht.bindRing(pt),
-              children: [(0, Jt.jsx)("path", {
-                className: "FortsRingShade",
-                vectorEffect: "non-scaling-stroke"
-              }), (0, Jt.jsx)("path", {
-                className: "FortsRingLine",
-                vectorEffect: "non-scaling-stroke"
-              })]
-            }, `${Lt}${pt}`) : null
-          }))
-        }), pt.map(((tt, pt) => {
-          let [Rt, , , , At, , bt] = tt;
-          return "streak" === Rt ? (0, Jt.jsxs)("div", {
-            ref: ht.bindMarker(pt),
-            className: "FortsMarker Kind-streak",
-            children: [(0, Jt.jsx)(Lp, {
-              className: "FortsMarkerIcon"
-            }), (0, Jt.jsx)("span", {
-              children: Lt("snowballFortsHud:streak", {
-                count: At
-              })
-            })]
-          }, `${Rt}${pt}`) : "crate" === Rt ? (0, Jt.jsx)(Bp, {
-            ref: ht.bindMarker(pt),
-            item: null !== bt && void 0 !== bt ? bt : ""
-          }, `${Rt}${pt}`) : "present" === Rt ? (0, Jt.jsxs)("div", {
-            ref: ht.bindMarker(pt),
-            className: "FortsMarker Kind-present",
-            children: [(0, Jt.jsx)(hp, {
-              className: "FortsMarkerIcon"
-            }), (0, Jt.jsx)("span", {
-              children: Lt("snowballFortsHud:grab")
-            })]
-          }, `${Rt}${pt}`) : (0, Jt.jsxs)("div", {
-            ref: ht.bindMarker(pt),
-            className: "FortsMarker Kind-frozenFriend",
-            children: [(0, Jt.jsxs)("div", {
-              className: "FortsThawIcon",
-              children: [(0, Jt.jsx)(tp, {
-                className: "FortsMarkerIcon"
-              }), (0, Jt.jsx)("svg", {
-                className: "FortsThawMeter",
-                viewBox: "0 0 40 40",
-                children: (0, Jt.jsx)("circle", {
-                  className: "FortsThawMeterFill",
-                  cx: "20",
-                  cy: "20",
-                  r: "18",
-                  pathLength: 100
-                })
-              })]
-            }), (0, Jt.jsx)("span", {
-              className: "FortsThawOut",
-              children: Lt("snowballFortsHud:thaw")
-            }), (0, Jt.jsx)("span", {
-              className: "FortsThawBlocked",
-              children: Lt("snowballFortsHud:thawBlocked")
-            }), (0, Jt.jsxs)("span", {
-              className: "FortsThawIn",
-              children: [Lt("snowballFortsHud:thawStay"), " ", (0, Jt.jsx)("b", {
-                className: "FortsThawSeconds"
-              })]
-            })]
-          }, `${Rt}${pt}`)
-        }))]
-      })
-    }));
-
-    function Wp(tt) {
-      let {
-        toast: pt,
-        className: ht
-      } = tt;
-      const {
-        t: Lt
-      } = (0, ft.A)(), Rt = function(tt) {
-        const [, pt] = (0, Gt.useState)(0);
-        (0, Gt.useEffect)((() => {
-          if (!tt) return;
-          const ht = [tt.until, tt.until + Bt].map((tt => window.setTimeout((() => {
-            pt((tt => tt + 1))
-          }), Math.max(0, tt - performance.now()))));
-          return () => {
-            for (const tt of ht) window.clearTimeout(tt)
-          }
-        }), [tt]);
-        const ht = performance.now();
-        if (!tt || ht >= tt.until + Bt) return "hidden";
-        return ht >= tt.until ? "leaving" : "shown"
-      }(pt);
-      if ("hidden" === Rt || !pt) return null;
-      const [, At, bt, , Ut] = pt.wire, {
-        title: et,
-        detail: kt
-      } = function(tt, pt) {
-        switch (pt[0]) {
-          case "countdown":
-            return {
-              title: String(pt[1]), detail: ""
-            };
-          case "momentSoon":
-            return {
-              title: tt(Vt[pt[1]].title), detail: tt("snowballFortsHud:toastMomentSoon", {
-                seconds: pt[2]
-              })
-            };
-          case "moment":
-            return {
-              title: tt(Vt[pt[1]].title), detail: tt(Vt[pt[1]].detail)
-            };
-          case "modifier": {
-            const ht = Ht[pt[1]];
-            return {
-              title: tt("snowballFortsHud:toastModifier", {
-                name: tt(ht.name)
-              }),
-              detail: tt(ht.detail)
-            }
-          }
-          case "streakLost":
-          case "streakStopped":
-            return {
-              title: tt("streakLost" === pt[0] ? "snowballFortsHud:toastStreakLost" : "snowballFortsHud:toastStreakStopped"), detail: tt("snowballFortsHud:toastStreakEnded", {
-                by: St(pt[1]),
-                name: St(pt[2]),
-                rows: pt[3]
-              })
-            };
-          case "streakYou":
-            return {
-              title: tt("snowballFortsHud:toastStreakYou", {
-                count: pt[1]
-              }), detail: tt("snowballFortsHud:toastStreakYouDetail")
-            };
-          case "streakEnemy":
-            return {
-              title: tt("snowballFortsHud:toastStreakEnemy", {
-                name: St(pt[1])
-              }), detail: tt("snowballFortsHud:toastStreakEnemyDetail", {
-                rows: pt[2]
-              })
-            };
-          case "crateDrop":
-            return {
-              title: pt[1] ? tt("snowballFortsHud:toastCrateFor", {
-                team: tt(wt[pt[1]])
-              }) : tt("snowballFortsHud:toastCrateDrop"), detail: tt(pt[2] ? "snowballFortsHud:toastCrateFollow" : "snowballFortsHud:toastCrateCatchUp")
-            };
-          case "alreadyHaveItem":
-            return {
-              title: tt("snowballFortsHud:toastAlreadyHaveItem", {
-                item: tt(xt[pt[1]])
-              }), detail: tt("snowballFortsHud:toastLeaveForTeammate")
-            };
-          case "itemRanOut":
-          case "itemLost":
-          case "itemEmpty":
-            return {
-              title: tt(zt[pt[0]], {
-                item: tt(xt[pt[1]])
-              }), detail: ""
-            };
-          case "enemyHasItem":
-            return {
-              title: tt("snowballFortsHud:toastEnemyHasItem", {
-                name: St(pt[1]),
-                item: tt(xt[pt[2]])
-              }), detail: tt("snowballFortsHud:toastFreezeBeforeUse")
-            };
-          case "mistletoeThawed":
-            return {
-              title: 1 === pt[1] ? tt("snowballFortsHud:toastMistletoeThawedOne") : tt("snowballFortsHud:toastMistletoeThawedMany", {
-                count: pt[1]
-              }), detail: tt("snowballFortsHud:toastTeamwork")
-            };
-          case "presentFor":
-            return pt[2] ? {
-              title: tt("snowballFortsHud:toastPresentForYou"),
-              detail: tt("snowballFortsHud:toastPresentGrab", {
-                rows: pt[3]
-              })
-            } : {
-              title: tt("snowballFortsHud:toastPresentFor", {
-                team: tt(wt[pt[1]])
-              }),
-              detail: tt("snowballFortsHud:toastPresentHeadStart")
-            };
-          case "gotPresent":
-            return {
-              title: tt("snowballFortsHud:toastGotPresent"), detail: tt("snowballFortsHud:toastPresentMoves", {
-                rows: pt[1]
-              })
-            };
-          case "almostThere":
-            return {
-              title: tt("snowballFortsHud:toastAlmostThere"), detail: tt("snowballFortsHud:toastPushInto", {
-                team: tt(wt[pt[1]])
-              })
-            };
-          case "thawedYou":
-          case "warmThawedYou":
-          case "mistletoeThawedYou":
-          case "youThawed":
-          case "yourWarmThawed": {
-            const [ht, Lt] = Et[pt[0]];
-            return {
-              title: tt(ht, {
-                name: St(pt[1])
-              }),
-              detail: tt(Lt)
-            }
-          }
-          default: {
-            const [ht, Lt] = ct[pt[0]];
-            return {
-              title: tt(ht),
-              detail: Lt ? tt(Lt) : ""
-            }
-          }
+          })
         }
-      }(Lt, At), mt = (0, Jt.jsxs)("div", {
-        className: Ot()(ht, `Tone-${bt}`, {
-          Leaving: "leaving" === Rt,
-          HasIcon: !!Ut
-        }),
-        children: [(0, Jt.jsx)(kp, {
-          icon: Ut,
-          className: `${ht}Badge`
-        }), (0, Jt.jsxs)("div", {
-          className: `${ht}Text`,
-          children: [(0, Jt.jsx)("div", {
-            className: `${ht}Title`,
-            children: et
-          }), kt && (0, Jt.jsx)("div", {
-            className: `${ht}Detail`,
-            children: kt
-          })]
-        })]
-      }, pt.key);
-      return "FortsPlate" === ht ? (0, Jt.jsx)("div", {
-        className: Ot()("FortsPlateWrap", {
-          Leaving: "leaving" === Rt
-        }),
-        children: mt
-      }, pt.key) : mt
+      }
+      const xr = new Ar.A,
+        Vr = [];
+      for (const Zr of or) Vr.push({
+        bias: 1,
+        deco: Zr.decoration,
+        from: Zr.pos,
+        to: Zr.pos
+      });
+      for (const Zr of mr) Vr.push({
+        bias: 0,
+        deco: Zr.decoration,
+        from: Zr.from,
+        to: Zr.to
+      });
+      Vr.sort(((rr, Wr) => rr.from - Wr.from || rr.deco.startSide - Wr.deco.startSide || rr.bias - Wr.bias));
+      for (const Zr of Vr) xr.add(Zr.from, Zr.to, Zr.deco);
+      return xr.finish()
     }
-    var Pp = ht(42711),
-      gp = ht(42778);
-    const Fp = {
-      frozenFriend: 0,
-      crate: 1,
-      present: 2,
-      streak: 3
-    };
-    class np {
-      constructor(tt, pt, ht) {
-        this.api = tt, this.localPlayerId = pt, this.store = ht, this.markers = new Map, this.rings = new Map, this.refs = new Map, this.ringRefs = new Map, this.thaw = new Map, this.arrow = null, this.root = null, this.shownSelfFrozen = !1, this.bar = null, this.barShownPct = -1, this.barSeconds = "", this.shownArrowDeg = NaN, this.viewport = {
-          width: window.innerWidth,
-          height: window.innerHeight
-        }, this.target = [0, 0, 0], this.shownMarkers = null, this.shownCount = 0, this.shownFlags = new Map, this.topBarBottom = 0, this.rootFontPx = vp(), this.touch = window.matchMedia("(pointer: coarse)").matches, this.bindThawBar = tt => {
-          this.bar = tt ? {
-            root: tt,
-            fill: tt.querySelector(".FortsThawBarFill"),
-            seconds: tt.querySelector(".FortsThawBarSeconds")
-          } : null, this.barShownPct = -1
-        }, this.bindRoot = tt => {
-          this.root = tt, this.shownSelfFrozen = !1
-        }, this.bindArrow = tt => {
-          this.arrow = tt, this.shownArrowDeg = NaN
-        }, this.shownMarkerEls = new Map, this.shownEdgeDeg = new Map, this.edgePlaced = [], this.screenPlaced = [], this.FY = () => {
-          this.viewport = {
-            width: window.innerWidth,
-            height: window.innerHeight
-          }, this.rootFontPx = vp()
-        }, window.addEventListener("resize", this.FY)
-      }
-      bindMarker(tt) {
-        let pt = this.refs.get(tt);
-        return pt || (pt = pt => {
-          this.shownFlags.delete(tt), this.shownEdgeDeg.delete(tt), pt ? this.markers.set(tt, {
-            marker: pt,
-            meter: pt.querySelector(".FortsThawMeterFill"),
-            seconds: pt.querySelector(".FortsThawSeconds")
-          }) : this.markers.delete(tt)
-        }, this.refs.set(tt, pt)), pt
-      }
-      bindRing(tt) {
-        let pt = this.ringRefs.get(tt);
-        return pt || (pt = pt => {
-          pt ? this.rings.set(tt, {
-            group: pt,
-            paths: [...pt.querySelectorAll("path")]
-          }) : this.rings.delete(tt)
-        }, this.ringRefs.set(tt, pt)), pt
-      }
-      setTopBarBottom(tt) {
-        this.topBarBottom = tt
-      }
-      refreshRootFont() {
-        this.rootFontPx = vp()
-      }
-      frame(tt) {
-        const pt = (50 - tt.screenBandPct.y) / 100 * this.viewport.height,
-          ht = {
-            x: 30,
-            top: Math.max(30, this.topBarBottom + 22),
-            bottom: 22 + pt
+    const Tr = Ar.I.define({
+      create: () => ({
+        cursors: new Map,
+        nm: fr.d.none
+      }),
+      update(rr, Wr) {
+        let or = rr.cursors,
+          mr = !1;
+        if (Wr.docChanged) {
+          const rr = new Map;
+          for (const [mr, xr] of or) rr.set(mr, {
+            ...xr,
+            anchor: Wr.changes.mapPos(xr.anchor, 1),
+            head: Wr.changes.mapPos(xr.head, 1)
+          });
+          or = rr, mr = !0
+        }
+        for (const xr of Wr.effects)
+          if (xr.is(Mr)) {
+            if (!Number.isInteger(xr.value.anchor) || !Number.isInteger(xr.value.head)) {
+              console.warn(`Code Editor: ignored player ${xr.value.playerId}'s cursor at ${xr.value.anchor}-${xr.value.head}`);
+              continue
+            }
+            const Vr = Wr.state.doc.length,
+              Zr = {
+                ...xr.value,
+                anchor: Math.min(xr.value.anchor, Vr),
+                head: Math.min(xr.value.head, Vr)
+              };
+            or === rr.cursors && (or = new Map(or)), or.set(Zr.playerId, Zr), mr = !0
+          } else xr.is(Jr) ? or.has(xr.value) && (or === rr.cursors && (or = new Map(or)), or.delete(xr.value), mr = !0) : xr.is(qr) && (mr = !0);
+        return mr ? {
+          cursors: or,
+          nm: ur(or, Date.now())
+        } : rr
+      },
+      provide: rr => fr.i.nm.from(rr, (rr => rr.nm))
+    });
+    const Yr = Ar.H.define(),
+      sr = fr.d.mark({
+        class: "CodeInsertFlash"
+      }),
+      yr = Ar.I.define({
+        create: () => fr.d.none,
+        update(rr, Wr) {
+          let or = rr.map(Wr.changes);
+          for (const mr of Wr.effects) mr.is(Yr) && (or = mr.value ? fr.d.set(sr.range(mr.value.from, mr.value.to)) : fr.d.none);
+          return or
+        },
+        provide: rr => fr.i.nm.from(rr)
+      }),
+      ir = Ar.I.define({
+        create: () => !1,
+        update: (rr, Wr) => rr || void 0 !== Wr.annotation(Ar.P.userEvent) && !Wr.annotation(Ar.P.remote)
+      }),
+      Pr = [yr, ir];
+
+    function jr(rr) {
+      return rr.field(ir)
+    }
+    const rW = 3e4;
+
+    function WW(rr, Wr) {
+      const or = (0, Zr.useRef)(null);
+      (0, Zr.useEffect)((() => {
+        var rr;
+        (null === (rr = or.current) || void 0 === rr ? void 0 : rr.path) !== Wr && (or.current = null)
+      }), [Wr]);
+      const mr = rr => {
+        var mr;
+        const xr = or.current;
+        if (null === rr || void 0 === rr || !rr.dom.isConnected || !xr || xr.path !== Wr) return;
+        or.current = null;
+        const {
+          pn: Zr
+        } = xr;
+        if (Zr && null !== Zr.text && performance.now() - Zr.at < rW) {
+          const Wr = function(rr, Wr) {
+            if (rr === Wr) return null;
+            const or = Math.min(rr.length, Wr.length);
+            let mr = 0;
+            for (; mr < or && rr[mr] === Wr[mr];) mr++;
+            let xr = 0;
+            for (; xr < or - mr && rr[rr.length - 1 - xr] === Wr[Wr.length - 1 - xr];) xr++;
+            return {
+              from: mr,
+              to: rr.length - xr,
+              insert: Wr.slice(mr, Wr.length - xr)
+            }
+          }(rr.state.doc.toString(), Zr.text);
+          null !== Wr && rr.dispatch({
+            changes: Wr,
+            userEvent: Zr.placed ? "input" : void 0
+          })
+        }
+        const {
+          doc: dr
+        } = rr.state, Rr = dr.line(Math.min(Math.max(xr.line, 1), dr.lines)), gr = Rr.from + Math.min(null !== (mr = xr.column) && void 0 !== mr ? mr : 0, Rr.length);
+        rr.dispatch({
+          selection: {
+            anchor: gr
           },
-          Lt = this.api.checkValid(this.localPlayerId) ? this.api.EY(this.localPlayerId) : null,
-          Rt = performance.now(),
-          bt = this.store.self.frozenEndsAt > Rt;
-        this.root && bt !== this.shownSelfFrozen && (this.shownSelfFrozen = bt, this.root.classList.toggle("SelfFrozen", bt)), this.shownMarkers !== this.store.markers && (this.shownMarkers = this.store.markers, this.keepThawFor(this.store.markers.filter((tt => {
-          let [pt] = tt;
-          return "frozenFriend" === pt
-        })).length));
-        let Ut = -1;
-        this.edgePlaced.length = 0, this.screenPlaced.length = 0;
-        const Gt = (this.touch ? 3 : 2.5) * this.rootFontPx,
-          et = this.store.markers.map(((tt, pt) => pt)).sort(((tt, pt) => {
-            var ht, Lt;
-            return (null !== (ht = Fp[this.store.markers[tt][0]]) && void 0 !== ht ? ht : 9) - (null !== (Lt = Fp[this.store.markers[pt][0]]) && void 0 !== Lt ? Lt : 9)
-          }));
-        for (const kt of et) {
-          const [pt, et, mt, Tt, Ot, rt] = this.store.markers[kt], ft = this.markers.get(kt);
-          if (!ft) continue;
-          this.target[0] = et, this.target[1] = mt + 3.3, this.target[2] = Tt;
-          const Kt = tt.projectWorldPosToViewport(this.target),
-            it = null !== Kt && void 0 !== Kt ? Kt : tt.projectWorldPosToScreenPos(this.target),
-            qt = (0, gp.c)({
-              x: it.x,
-              y: it.y,
-              text: Kt
-            }, ht, this.viewport),
-            ot = !Kt || qt.x !== it.x || qt.y !== it.y;
-          if (ot && this.touch && qt.y > 55 && (qt.x = Math.min(qt.x, 78)), ot) {
-            this.spreadOnEdge(qt);
-            const tt = Math.round(180 * Math.atan2((qt.y - 50) / 100 * this.viewport.height, (qt.x - 50) / 100 * this.viewport.width) / Math.PI / 5);
-            this.shownEdgeDeg.get(kt) !== tt && (this.shownEdgeDeg.set(kt, tt), ft.marker.style.setProperty("--edgeDeg", 5 * tt + "deg"))
-          }
-          ot || this.spreadOnScreen(qt);
-          const It = !ot && Math.hypot((qt.x - 50) / 100 * this.viewport.width, (qt.y - 50) / 100 * this.viewport.height) < Gt;
-          if (this.showFlags(kt, ft.marker, ot, It), (0, Pp.d)(ft.marker, Math.round(100 * qt.x) / 100, Math.round(100 * qt.y) / 100), "frozenFriend" === pt) {
-            const pt = Lt && !bt ? Math.hypot(Lt[0] - et, Lt[2] - Tt) : 1 / 0,
-              ht = this.runThaw(kt, ft, pt <= At, Ot, rt, Rt);
-            pt <= At && (Ut = Math.max(Ut, ht)), this.drawRing(kt, tt, et, mt, Tt, pt)
-          }
-        }
-        this.showBar(Ut), this.turnArrow(tt.cameraHeading)
-      }
-      dispose() {
-        window.removeEventListener("resize", this.FY), this.markers.clear(), this.rings.clear(), this.refs.clear(), this.ringRefs.clear(), this.thaw.clear(), this.shownFlags.clear(), this.shownMarkerEls.clear(), this.shownEdgeDeg.clear(), this.arrow = null, this.root = null, this.bar = null
-      }
-      runThaw(tt, pt, ht, Lt, Rt, At) {
-        let Ut = this.thaw.get(tt);
-        Ut || (Ut = {
-          shownPct: 0,
-          enteredAt: 0,
-          inRange: !1,
-          seconds: ""
-        }, this.thaw.set(tt, Ut)), ht && !Ut.inRange && (Ut.enteredAt = At);
-        let Gt = 0;
-        var et;
-        (Rt && (Gt = Lt + (At - this.store.markersAt) / bt * 100), ht && (Gt = Math.max(Gt, (At - Ut.enteredAt) / bt * 100)), Gt = ht || Rt ? Math.min(100, Math.max(Gt, Ut.shownPct)) : 0, ht !== Ut.inRange && (Ut.inRange = ht, pt.marker.classList.toggle("InRange", ht)), Math.round(Gt) !== Math.round(Ut.shownPct)) && (null === (et = pt.meter) || void 0 === et || et.style.setProperty("stroke-dashoffset", String(100 - Math.round(Gt))));
-        Ut.shownPct = Gt;
-        const kt = Zp(Gt);
-        return pt.seconds && kt !== Ut.seconds && (Ut.seconds = kt, pt.seconds.textContent = kt), Gt
-      }
-      showFlags(tt, pt, ht, Lt) {
-        const Rt = (ht ? 1 : 0) | (Lt ? 2 : 0);
-        this.shownFlags.get(tt) === Rt && this.shownMarkerEls.get(tt) === pt || (this.shownFlags.set(tt, Rt), this.shownMarkerEls.set(tt, pt), pt.classList.toggle("AtEdge", ht), pt.classList.toggle("NearCentre", Lt))
-      }
-      spreadOnScreen(tt) {
+          effects: Vr.c.scrollIntoView(gr, {
+            y: "center"
+          }),
+          userEvent: null !== Zr && void 0 !== Zr && Zr.placed ? "select" : void 0
+        }), !1 !== (null === Zr || void 0 === Zr ? void 0 : Zr.focused) && rr.focus()
+      };
+      return (0, Qr.e)("CodeEditorGoToLine", (Wr => {
+        or.current = Wr, mr(rr.current)
+      })), (0, Qr.e)("CodeEditorKeepEdits", (() => {
+        const mr = rr.current;
+        if (null === mr || !mr.dom.isConnected || null === Wr) return;
         const {
-          width: pt,
-          height: ht
-        } = this.viewport;
-        for (let Lt = 0; Lt < 4; Lt++) {
-          const Lt = this.screenPlaced.find((Lt => Math.hypot((Lt.x - tt.x) / 100 * pt, (Lt.y - tt.y) / 100 * ht) < 52));
-          if (!Lt) break;
-          const Rt = tt.x >= Lt.x ? 1 : -1;
-          tt.x = Math.max(2, Math.min(98, Lt.x + Rt * (60 / pt) * 100))
+          doc: xr,
+          selection: Vr
+        } = mr.state, {
+          head: Zr
+        } = Vr.main, dr = xr.lineAt(Zr), Rr = {
+          text: (0, Cr.k)(mr.state).length > 0 ? xr.toString() : null,
+          at: performance.now(),
+          focused: mr.hasFocus,
+          placed: jr(mr.state)
+        };
+        or.current = {
+          path: Wr,
+          line: dr.number,
+          column: Zr - dr.from,
+          pn: Rr
         }
-        this.screenPlaced.push({
-          x: tt.x,
-          y: tt.y
-        })
-      }
-      spreadOnEdge(tt) {
-        const {
-          width: pt,
-          height: ht
-        } = this.viewport, Lt = Math.abs(tt.x - 50) / 100 >= Math.abs(tt.y - 50) / 100 - .001 && (tt.x < 10 || tt.x > 90);
-        for (let Rt = 0; Rt < 6; Rt++) {
-          if (!this.edgePlaced.some((Lt => Math.hypot((Lt.x - tt.x) / 100 * pt, (Lt.y - tt.y) / 100 * ht) < 48))) break;
-          Lt ? tt.y = Math.min(90, tt.y + 48 / ht * 100) : tt.x = Math.min(90, tt.x + 48 / pt * 100)
-        }
-        this.edgePlaced.push({
-          x: tt.x,
-          y: tt.y
-        })
-      }
-      showBar(tt) {
-        var pt;
-        if (!this.bar) return;
-        const ht = Math.round(tt);
-        if (ht === this.barShownPct) return;
-        const Lt = ht >= 0;
-        if (Lt !== this.barShownPct >= 0 && this.bar.root.classList.toggle("Shown", Lt), this.barShownPct = ht, ht < 0) return;
-        null === (pt = this.bar.fill) || void 0 === pt || pt.style.setProperty("transform", `scaleX(${ht/100})`);
-        const Rt = Zp(tt);
-        this.bar.seconds && Rt !== this.barSeconds && (this.barSeconds = Rt, this.bar.seconds.textContent = Rt)
-      }
-      keepThawFor(tt) {
-        tt !== this.shownCount && (this.shownCount = tt, this.thaw.clear())
-      }
-      drawRing(tt, pt, ht, Lt, Rt, bt) {
-        var Ut;
-        const Gt = this.rings.get(tt);
-        if (!Gt) return;
-        const et = bt <= At;
-        Gt.group.classList.contains("InRange") !== et && Gt.group.classList.toggle("InRange", et);
-        let kt = "";
-        if (bt <= 24) {
-          let tt = !1;
-          for (let bt = 0; bt <= 40; bt++) {
-            const Ut = bt / 40 * Math.PI * 2;
-            this.target[0] = ht + Math.cos(Ut) * At, this.target[1] = Lt + .06, this.target[2] = Rt + Math.sin(Ut) * At;
-            const Gt = pt.projectWorldPosToViewport(this.target);
-            Gt ? (kt += `${tt?"L":"M"}${Gt.x.toFixed(2)} ${Gt.y.toFixed(2)}`, tt = !0) : tt = !1
-          }
-        }
-        if ((null === (Ut = Gt.paths[0]) || void 0 === Ut ? void 0 : Ut.getAttribute("d")) !== kt)
-          for (const At of Gt.paths) At.setAttribute("d", kt)
-      }
-      turnArrow(tt) {
-        const [pt, ht, Lt] = this.store.frozenBy;
-        if (!this.arrow || !pt || !this.api.checkValid(this.localPlayerId)) return;
-        const Rt = this.api.EY(this.localPlayerId),
-          At = Math.round(180 * (Math.atan2(ht - Rt[0], Lt - Rt[2]) - tt) / Math.PI);
-        At !== this.shownArrowDeg && (this.shownArrowDeg = At, this.arrow.style.transform = `rotate(${At}deg)`)
+      })), rr => {
+        var xr;
+        const Vr = or.current;
+        !1 === (null === Vr || void 0 === Vr || null === (xr = Vr.pn) || void 0 === xr ? void 0 : xr.focused) && Vr.path === Wr || rr.focus(), mr(rr)
       }
     }
-    const vp = () => parseFloat(getComputedStyle(document.documentElement).fontSize) || 16,
-      Zp = tt => `${Math.max(0,(100-tt)/100*1.5).toFixed(1)}s`,
-      yp = "FortsHudActive";
-    class Np {
-      constructor(tt, pt, ht) {
-        this.api = tt, this.localPlayerId = pt, this.store = ht, this.element = null, this.shownFill = -1, this.shownReady = null, this.shownFrozen = null, this.timers = new Map, this.bindElement = tt => {
-          this.element = tt, this.shownFill = -1, this.shownReady = null, this.shownFrozen = null
-        }, document.body.classList.add(yp)
-      }
-      frame() {
-        const tt = this.element;
-        if (!tt) return;
-        const pt = performance.now(),
-          {
-            reloadEndsAt: ht,
-            reloadMs: Lt,
-            frozenEndsAt: Rt
-          } = this.store.self,
-          At = Rt > pt,
-          bt = Math.max(0, ht - pt),
-          Ut = Math.round(48 * (1 - Math.min(1, bt / Lt))) / 48;
-        Ut !== this.shownFill && (this.shownFill = Ut, tt.style.setProperty("--fortsReload", String(Ut)));
-        const Gt = 0 === bt;
-        Gt !== this.shownReady && (Gt && !1 === this.shownReady && !At && this.api.playSound(this.localPlayerId, "pickUp", .45, 1.6), this.shownReady = Gt, tt.classList.toggle("Ready", Gt)), At !== this.shownFrozen && (this.shownFrozen = At, tt.classList.toggle("Frozen", At))
-      }
-      hit() {
-        this.flash("Chip", 250), this.flash("Hit", 450)
-      }
-      tapped() {
-        const {
-          reloadEndsAt: tt,
-          frozenEndsAt: pt
-        } = this.store.self, ht = performance.now();
-        tt <= ht || pt > ht || "round" !== this.store.round.wire[0] || (this.flash("Denied", 300), this.api.playSound(this.localPlayerId, "step_snow1", .5, .7))
-      }
-      dispose() {
-        for (const tt of this.timers.values()) window.clearTimeout(tt);
-        document.body.classList.remove(yp), this.element = null
-      }
-      flash(tt, pt) {
-        const ht = this.element;
-        ht && (ht.classList.remove(tt), ht.offsetWidth, ht.classList.add(tt), window.clearTimeout(this.timers.get(tt)), this.timers.set(tt, window.setTimeout((() => {
-          ht.classList.remove(tt)
-        }), pt)))
-      }
-    }
-    class wp {
-      constructor(tt) {
-        this.api = tt, this.root = document.createElement("div"), this.splats = [], this.target = [0, 0, 0], this.root.className = "FortsSplats", document.body.append(this.root)
-      }
-      add(tt, pt) {
-        const ht = document.createElement("div");
-        ht.className = "FortsSplat Froze", ht.hidden = !0;
-        for (let Rt = 0; Rt < 8; Rt++) {
-          const tt = document.createElement("i");
-          tt.style.rotate = 45 * Rt + "deg", ht.append(tt)
-        }
-        const Lt = document.createElement("b");
-        Lt.textContent = "FROZEN!", ht.append(Lt), this.root.append(ht), this.splats.push({
-          element: ht,
-          victimId: tt,
-          feet: pt,
-          until: performance.now() + 800
-        })
-      }
-      frame(tt) {
-        if (0 === this.splats.length) return;
-        const pt = performance.now();
-        this.splats = this.splats.filter((ht => {
-          var Lt;
-          if (pt >= ht.until) return ht.element.remove(), !1;
-          const Rt = null !== (Lt = this.api.getPositionView(ht.victimId)) && void 0 !== Lt ? Lt : ht.feet;
-          this.target[0] = Rt[0], this.target[1] = Rt[1] + 1.1, this.target[2] = Rt[2];
-          const At = tt.projectWorldPosToViewport(this.target);
-          return (0, Pp.f)(ht.element, !At), At && (0, Pp.d)(ht.element, At.x, At.y), !0
-        }))
-      }
-      dispose() {
-        this.root.remove(), this.splats = []
-      }
-    }
-    const xp = {
-      ...mt.h,
-      desktop: {
-        capacity: 1400,
-        perS: 120
-      },
-      touch: {
-        capacity: 600,
-        perS: 50
-      },
-      roofThickness: 1
-    };
-    const Hp = function(tt, pt, ht, Lt) {
-      let {
-        localPlayerId: Rt
-      } = Lt;
-      const At = new Nt;
-      let bt = null,
-        Ut = null,
-        mt = null,
-        Tt = null,
-        Ot = null;
-      return {
-        onCreate: tt => {
-          bt = new Np(tt, Rt, At), Ut = new np(tt, Rt, At), mt = new wp(tt), Tt = new kt.b(tt, xp), Ot = (0, et.L)((0, Gt.createElement)(Cp, {
-            store: At,
-            reticle: bt,
-            markers: Ut
-          }))
-        },
-        onClose: () => {
-          var tt, pt, ht, Lt, Rt;
-          null === (tt = Ot) || void 0 === tt || tt(), null === (pt = bt) || void 0 === pt || pt.dispose(), bt = null, null === (ht = Ut) || void 0 === ht || ht.dispose(), Ut = null, null === (Lt = mt) || void 0 === Lt || Lt.dispose(), mt = null, null === (Rt = Tt) || void 0 === Rt || Rt.dispose(), Tt = null, At.dispose()
-        },
-        onAfterRender: (tt, pt) => {
-          var ht, Lt, Rt, Gt;
-          null === (ht = bt) || void 0 === ht || ht.frame(), null === (Lt = Ut) || void 0 === Lt || Lt.frame(pt), null === (Rt = mt) || void 0 === Rt || Rt.frame(pt), null === (Gt = Tt) || void 0 === Gt || Gt.onAfterRender(pt.cameraPosition, function(tt) {
-            const pt = tt.round.wire;
-            return "round" !== pt[0] ? 0 : "blizzard" === pt[5] || "suddenDeath" === pt[5] ? 1 : .25
-          }(At))
-        },
-        onPlayerClick: tt => {
-          var pt;
-          tt === Rt && (null === (pt = bt) || void 0 === pt || pt.tapped())
-        },
-        onReceivedMessageFromServer: (tt, pt) => {
-          switch (tt) {
-            case "fortsRound":
-              At.receiveRound(pt);
-              break;
-            case "fortsSelf":
-              At.receiveSelf(pt);
-              break;
-            case "fortsToast":
-              At.receiveToast(pt);
-              break;
-            case "fortsIntro":
-              At.receiveIntro(pt);
-              break;
-            case "fortsHit": {
-              var ht, Lt;
-              const [tt, Rt, At, Ut] = pt;
-              null === (ht = bt) || void 0 === ht || ht.hit(), null === (Lt = mt) || void 0 === Lt || Lt.add(tt, [Rt, At, Ut]);
-              break
+    var oW = or(4904),
+      mW = or(1329);
+
+    function xW(rr, Wr) {
+      const {
+        t: or
+      } = (0, mW.v)();
+      (0, Qr.e)("CodeEditorInsertText", (mr => {
+        let {
+          text: xr,
+          focus: Vr
+        } = mr;
+        const Zr = rr.current,
+          dr = null !== Zr && void 0 !== Zr && Zr.dom.isConnected ? function(rr, Wr) {
+            if (!jr(rr)) return null;
+            const {
+              from: or,
+              to: mr
+            } = rr.selection.main, xr = or + Wr.length;
+            return {
+              changes: {
+                from: or,
+                to: mr,
+                insert: Wr
+              },
+              selection: {
+                anchor: xr
+              },
+              effects: [fr.i.scrollIntoView(xr, {
+                y: "center"
+              }), Yr.of({
+                from: or,
+                to: xr
+              })],
+              userEvent: "input"
             }
-            case "fortsFrozenBy":
-              At.receiveFrozenBy(pt);
-              break;
-            case "fortsMarkers":
-              At.receiveMarkers(pt);
-              break;
-            case "fortsBoard":
-              At.receiveBoard(pt);
-              break;
-            case "fortsItem":
-              At.receiveItem(pt);
-              break;
-            case "fortsRoundEnd":
-              At.receiveRoundEnd(pt)
+          }(Zr.state, xr) : null;
+        null !== Zr && null !== dr ? (Zr.dispatch(dr), Vr && Zr.focus(), setTimeout((() => {
+          Zr.dom.isConnected && Zr.dispatch({
+            effects: Yr.of(null)
+          })
+        }), 1500)) : (0, oW.f)(xr).then((() => {
+          Wr({
+            message: or("codeEditorWorld:pickCopied", {
+              coords: xr
+            }),
+            type: "success"
+          })
+        }), (rr => {
+          console.error("Pick could not copy the coordinates", rr), Wr({
+            message: or("codeEditorWorld:pickPlaceCursor", {
+              coords: xr
+            }),
+            type: "warning"
+          })
+        }))
+      }))
+    }
+    var VW = or(53261);
+    const ZW = "#e45649",
+      dW = "#383a42",
+      RW = "#696c77",
+      gW = "#986801",
+      XW = "#e5e5e6",
+      nW = "#fafafa",
+      SW = "#eaeaeb",
+      EW = "#526fff",
+      BW = fr.i.theme({
+        "&": {
+          color: dW,
+          backgroundColor: nW
+        },
+        ".cm-content": {
+          caretColor: EW
+        },
+        ".cm-cursor, .cm-dropCursor": {
+          borderLeftColor: EW
+        },
+        "&.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground, .cm-selectionBackground, .cm-content ::selection": {
+          backgroundColor: "#d7d8de"
+        },
+        ".cm-panels": {
+          backgroundColor: "#f0f0f1",
+          color: dW
+        },
+        ".cm-panels.cm-panels-top": {
+          borderBottom: "2px solid #d4d4d6"
+        },
+        ".cm-panels.cm-panels-bottom": {
+          borderTop: "2px solid #d4d4d6"
+        },
+        ".cm-searchMatch": {
+          backgroundColor: "#72a1ff40",
+          outline: "1px solid #457dff"
+        },
+        ".cm-searchMatch.cm-searchMatch-selected": {
+          backgroundColor: "#6199ff2f"
+        },
+        ".cm-activeLine": {
+          backgroundColor: "#383a420a"
+        },
+        ".cm-selectionMatch": {
+          backgroundColor: "#50a14f26"
+        },
+        "&.cm-focused .cm-matchingBracket, &.cm-focused .cm-nonmatchingBracket": {
+          backgroundColor: "#4078f233"
+        },
+        ".cm-gutters": {
+          backgroundColor: nW,
+          color: RW,
+          border: "none"
+        },
+        ".cm-activeLineGutter": {
+          backgroundColor: XW
+        },
+        ".cm-foldPlaceholder": {
+          backgroundColor: "transparent",
+          border: "none",
+          color: "#555"
+        },
+        ".cm-tooltip": {
+          border: "none",
+          backgroundColor: SW
+        },
+        ".cm-tooltip .cm-tooltip-arrow:before": {
+          borderTopColor: "transparent",
+          borderBottomColor: "transparent"
+        },
+        ".cm-tooltip .cm-tooltip-arrow:after": {
+          borderTopColor: SW,
+          borderBottomColor: SW
+        },
+        ".cm-tooltip-autocomplete": {
+          "& > ul > li[aria-selected]": {
+            backgroundColor: XW,
+            color: dW
+          }
+        }
+      }, {
+        dark: !1
+      }),
+      NW = tr.c.define([{
+        tag: VW.k.keyword,
+        color: "#a626a4"
+      }, {
+        tag: [VW.k.name, VW.k.deleted, VW.k.character, VW.k.propertyName, VW.k.macroName],
+        color: ZW
+      }, {
+        tag: [VW.k.function(VW.k.variableName), VW.k.labelName],
+        color: "#4078f2"
+      }, {
+        tag: [VW.k.color, VW.k.constant(VW.k.name), VW.k.standard(VW.k.name)],
+        color: gW
+      }, {
+        tag: [VW.k.definition(VW.k.name), VW.k.separator],
+        color: dW
+      }, {
+        tag: [VW.k.typeName, VW.k.className, VW.k.number, VW.k.changed, VW.k.annotation, VW.k.modifier, VW.k.self, VW.k.namespace],
+        color: "#c18401"
+      }, {
+        tag: [VW.k.operator, VW.k.operatorKeyword, VW.k.url, VW.k.escape, VW.k.regexp, VW.k.link, VW.k.special(VW.k.string)],
+        color: "#0184bc"
+      }, {
+        tag: [VW.k.meta, VW.k.comment],
+        color: RW
+      }, {
+        tag: VW.k.strong,
+        fontWeight: "bold"
+      }, {
+        tag: VW.k.emphasis,
+        fontStyle: "italic"
+      }, {
+        tag: VW.k.strikethrough,
+        textDecoration: "line-through"
+      }, {
+        tag: VW.k.link,
+        color: RW,
+        textDecoration: "underline"
+      }, {
+        tag: VW.k.heading,
+        fontWeight: "bold",
+        color: ZW
+      }, {
+        tag: [VW.k.atom, VW.k.bool, VW.k.special(VW.k.variableName)],
+        color: gW
+      }, {
+        tag: [VW.k.processingInstruction, VW.k.string, VW.k.inserted],
+        color: "#50a14f"
+      }, {
+        tag: VW.k.invalid,
+        color: "#000000"
+      }]),
+      UW = [BW, (0, tr.pb)(NW)];
+    var zW = or(40736),
+      DW = or(53382);
+    const pW = Vr.h.define(),
+      KW = Vr.i.define({
+        create: () => !1,
+        update(rr, Wr) {
+          for (const or of Wr.effects) or.is(pW) && (rr = or.value);
+          return rr
+        }
+      }),
+      LW = [{
+        action: "explain",
+        label: "Explain this"
+      }, {
+        action: "fix",
+        label: "Fix this"
+      }, {
+        action: "change",
+        label: "Change this\u2026"
+      }];
+
+    function lW(rr, Wr) {
+      return [KW, Vr.j.fromClass(class {
+        constructor(rr) {
+          this.view = rr, this.onDown = rr => {
+            const Wr = rr.target instanceof Element && null !== rr.target.closest(".cm-tooltip");
+            0 !== rr.button || Wr || this.view.state.field(KW) || this.view.dispatch({
+              effects: pW.of(!0)
+            })
+          }, this.onUp = () => {
+            this.view.state.field(KW) && this.view.dispatch({
+              effects: pW.of(!1)
+            })
+          }, rr.dom.addEventListener("mousedown", this.onDown), document.addEventListener("mouseup", this.onUp), window.addEventListener("blur", this.onUp)
+        }
+        destroy() {
+          this.view.dom.removeEventListener("mousedown", this.onDown), document.removeEventListener("mouseup", this.onUp), window.removeEventListener("blur", this.onUp)
+        }
+      }), Vr.s.compute(["selection", KW], (or => function(rr, Wr, or) {
+        const mr = rr.selection.main;
+        return mr.empty || rr.field(KW) || rr.sliceDoc(mr.from, mr.to).trim().length < 2 ? null : {
+          pos: mr.from,
+          above: !0,
+          create: rr => {
+            const mr = document.createElement("div");
+            mr.className = "CodeSelectionActions", mr.setAttribute("role", "toolbar"), mr.setAttribute("aria-label", "AI Helper: picked code");
+            for (const {
+                action: xr,
+                label: Vr
+              }
+              of LW) {
+              if (!or && "explain" !== xr) continue;
+              const Zr = document.createElement("button");
+              Zr.type = "button", Zr.textContent = Vr, "change" !== xr && (Zr.title = DW.e, Zr.dataset.asksAi = "true"), Zr.addEventListener("mousedown", (rr => {
+                rr.preventDefault()
+              })), Zr.addEventListener("click", (() => {
+                const or = rr.state.selection.main;
+                if (or.empty) return;
+                const mr = {
+                  action: xr,
+                  path: Wr,
+                  fromLine: rr.state.doc.lineAt(or.from).number,
+                  toLine: rr.state.doc.lineAt(or.to > or.from && rr.state.doc.lineAt(or.to).from === or.to ? or.to - 1 : or.to).number,
+                  text: rr.state.sliceDoc(or.from, or.to)
+                };
+                kr.l.Un("WorldCodeAiSelection", mr), rr.dispatch({
+                  selection: {
+                    anchor: or.to
+                  }
+                })
+              })), mr.appendChild(Zr)
+            }
+            return {
+              dom: mr
+            }
+          }
+        }
+      }(or, rr, Wr)))]
+    }
+
+    function QW(rr, Wr, or) {
+      const mr = or || "\n",
+        xr = rr.getSourceFile(Wr);
+      (null === xr || void 0 === xr ? void 0 : xr.text) !== mr && (xr && rr.deleteFile(Wr), rr.createFile(Wr, mr))
+    }
+    const FW = new WeakMap;
+
+    function aW(rr, Wr) {
+      let or;
+      const mr = new Map;
+      return xr => {
+        var Vr, Zr, dr;
+        null === (Vr = or) || void 0 === Vr || Vr.disconnect(), or = new AW;
+        const Rr = or.whenVisible,
+          gr = rr.languageService.getCompletionsAtPosition(Wr, xr.pos, {}),
+          Xr = rr.getSourceFile(Wr);
+        if (!gr) return {
+          from: xr.pos,
+          options: []
+        };
+        let nr = null !== (Zr = null === (dr = gr.optionalReplacementSpan) || void 0 === dr ? void 0 : dr.start) && void 0 !== Zr ? Zr : xr.pos;
+        if (!gr.optionalReplacementSpan) {
+          const rr = xr.state.doc.sliceString(0, xr.pos);
+          for (; nr > 0 && /[\w$]/.test(rr[nr - 1]);) nr--
+        }
+        const Sr = gr.entries.filter((rr => rr.kind !== Nr().ScriptElementKind.warning));
+        return {
+          from: nr,
+          options: Sr.map((or => {
+            var Vr, Zr, dr, gr;
+            const Sr = null !== (Vr = null === (Zr = or.replacementSpan) || void 0 === Zr ? void 0 : Zr.start) && void 0 !== Vr ? Vr : nr,
+              Er = or.replacementSpan ? or.replacementSpan.start + or.replacementSpan.length : xr.pos,
+              Br = null !== (dr = or.insertText) && void 0 !== dr ? dr : or.name;
+            let Ur;
+            const zr = () => (Ur || rr.getSourceFile(Wr) !== Xr || (Ur = rr.languageService.getCompletionEntryDetails(Wr, xr.pos, or.name, {}, or.source, {}, or.data)), Ur),
+              Dr = {
+                label: or.name,
+                info: () => {
+                  var rr;
+                  const Wr = Nr().displayPartsToString(null === (rr = zr()) || void 0 === rr ? void 0 : rr.documentation);
+                  return Wr ? document.createTextNode(Wr) : null
+                },
+                apply: rr => {
+                  rr.dispatch({
+                    changes: {
+                      from: Sr,
+                      to: Er,
+                      insert: Br
+                    },
+                    selection: {
+                      anchor: Sr + Br.length
+                    }
+                  })
+                }
+              };
+            return FW.set(Dr, {
+              details: zr,
+              whenVisible: Rr,
+              knownType: mr,
+              typeKey: `${or.name}\0${null!==(gr=or.source)&&void 0!==gr?gr:""}`
+            }), Dr
+          }))
+        }
+      }
+    }
+    const CW = {
+      position: 80,
+      render(rr) {
+        const Wr = FW.get(rr);
+        if (!Wr) return null;
+        const or = document.createElement("span");
+        return or.className = "cm-completionDetail", or.textContent = Wr.knownType.get(Wr.typeKey) || "\xa0", Wr.whenVisible(or, (() => {
+          const rr = Wr.details();
+          if (rr) {
+            const mr = Nr().displayPartsToString(rr.displayParts);
+            Wr.knownType.set(Wr.typeKey, mr), or.textContent = mr || "\xa0"
+          }
+        })), or
+      }
+    };
+    class AW {
+      constructor() {
+        this.callbacks = new WeakMap, this.observer = "undefined" === typeof IntersectionObserver ? void 0 : new IntersectionObserver((rr => {
+          for (const mr of rr) {
+            var Wr, or;
+            if (mr.isIntersecting) null === (Wr = this.observer) || void 0 === Wr || Wr.unobserve(mr.target), null === (or = this.callbacks.get(mr.target)) || void 0 === or || or()
+          }
+        })), this.whenVisible = (rr, Wr) => {
+          this.observer ? (this.callbacks.set(rr, Wr), this.observer.observe(rr)) : Wr()
+        }
+      }
+      disconnect() {
+        var rr;
+        null === (rr = this.observer) || void 0 === rr || rr.disconnect()
+      }
+    }
+    var fW = or(1425);
+    const wW = new Set(["(", "{", "[", "<"]),
+      OW = new Set([")", "}", "]", ">"]),
+      kW = {
+        text: "var(--codeTooltipText, white)",
+        parameterName: "var(--codeTooltipParameterName, orange)",
+        parameter: "var(--codeTooltipParameter, cyan)",
+        suffix: "var(--codeTooltipSuffix, pink)",
+        docs: "var(--codeTooltipDocs, gray)"
+      };
+
+    function hW(rr) {
+      let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+
+      function or(rr, Wr) {
+        let or = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const mr = [];
+        for (const xr of rr) {
+          let rr;
+          rr = "punctuation" === xr.kind ? kW.text : "parameterName" === xr.kind ? kW.parameterName : Wr, mr.push({
+            str: xr.text,
+            style: {
+              color: rr,
+              opacity: or ? .5 : void 0
+            }
+          })
+        }
+        return mr
+      }
+      const mr = [];
+      if (mr.push(...or(rr.prefixDisplayParts, kW.text)), rr.parameters.length > 0) {
+        mr.push("\n");
+        for (let xr = 0; xr < rr.parameters.length; xr++) {
+          const Vr = rr.parameters[xr];
+          mr.push("\t"), mr.push(...or(Vr.displayParts, kW.parameter, null !== Wr && xr !== Wr)), mr.push("\n")
+        }
+      }
+      return mr.push(...or(rr.suffixDisplayParts, kW.suffix)), rr.documentation && (mr.push("\n\n"), mr.push(...or(rr.documentation, kW.docs))), mr
+    }
+    var cW = function(rr) {
+      return rr[rr.VariableDefinedElsewhere = 2304] = "VariableDefinedElsewhere", rr[rr.DuplicateIdentifier = 2300] = "DuplicateIdentifier", rr
+    }(cW || {});
+    const bW = new Set([cW.DuplicateIdentifier]),
+      GW = new Set([cW.VariableDefinedElsewhere]),
+      tW = new Set([]),
+      eW = "/index.js";
+
+    function IW(rr) {
+      return "/" + rr
+    }
+
+    function vW(rr) {
+      return !!rr && ((0, Lr.o)(rr) || (0, Lr.m)(rr))
+    }
+
+    function MW(rr, Wr, or) {
+      return () => {
+        let mr = [...Wr.languageService.getSemanticDiagnostics(or), ...Wr.languageService.getSyntacticDiagnostics(or)];
+        return mr = mr.filter((rr => !(0, Fr.E)(rr.start) && !(0, Fr.E)(rr.length) && !bW.has(rr.code))), rr || (mr = mr.filter((rr => !GW.has(rr.code)))), mr.map((rr => ({
+          from: rr.start,
+          to: rr.start + rr.length,
+          message: "string" === typeof rr.messageText ? rr.messageText : rr.messageText.messageText,
+          severity: tW.has(rr.code) ? "warning" : "error"
+        })))
+      }
+    }
+
+    function JW(rr) {
+      return Wr => {
+        const or = document.createElement("div");
+        or.className = "CodeEditorTooltip";
+        let mr = !1;
+        return queueMicrotask((() => {
+          mr || (dr.render((0, fW.jsx)(Sr.d, {
+            text: rr
+          }), or), Wr.requestMeasure())
+        })), {
+          dom: or,
+          destroy() {
+            mr = !0, queueMicrotask((() => {
+              dr.unmountComponentAtNode(or)
+            }))
           }
         }
       }
+    }
+
+    function qW(rr, Wr, or) {
+      return mr => {
+        var xr;
+        if (!Wr) return [];
+        const Vr = null === (xr = mr.selection.zS[0]) || void 0 === xr ? void 0 : xr.head;
+        if (void 0 === Vr) return [];
+        const Zr = rr.languageService.getSignatureHelpItems(or, Vr, {});
+        if (!Zr || !Zr.items.length) return [];
+        const dr = Zr.applicableSpan.start - Zr.items[0].prefixDisplayParts.map((rr => rr.text)).join("").length,
+          Rr = Zr.applicableSpan.start,
+          gr = mr.doc.lineAt(Vr),
+          Xr = gr.from,
+          nr = Math.min(gr.to, Vr);
+        let Sr, Er;
+        return dr < Xr ? (Sr = Xr, Er = nr) : (Sr = dr, Er = Rr), [{
+          pos: Sr,
+          end: Er,
+          above: !1,
+          create: JW(hW(Zr.items[0], Zr.argumentIndex))
+        }]
+      }
+    }
+
+    function HW(rr, Wr) {
+      return (or, mr, xr) => {
+        const Vr = rr.languageService.getQuickInfoAtPosition(Wr, mr);
+        if (!Vr) return [];
+        const Zr = Vr.textSpan.start,
+          dr = Vr.textSpan.start + Vr.textSpan.length;
+        if (mr < Zr || mr >= dr) return [];
+        if (Vr.kind === Nr().ScriptElementKind.memberFunctionElement || Vr.kind === Nr().ScriptElementKind.variableElement && "declare" === Vr.kindModifiers) {
+          const rr = Vr.displayParts.findIndex((rr => "space" === rr.kind)); - 1 !== rr && (Vr.displayParts = Vr.displayParts.slice(rr));
+          const Wr = {
+              prefixDisplayParts: [],
+              parameters: [],
+              suffixDisplayParts: [],
+              documentation: []
+            },
+            or = Vr.displayParts.findIndex((rr => "punctuation" === rr.kind && "(" === rr.text)); - 1 !== or && (Wr.prefixDisplayParts = Vr.displayParts.slice(0, or + 1), Vr.displayParts = Vr.displayParts.slice(or + 1));
+          const mr = Vr.displayParts.findLastIndex((rr => "punctuation" === rr.kind && ")" === rr.text)); - 1 !== mr && (Wr.suffixDisplayParts = Vr.displayParts.slice(mr), Vr.displayParts = Vr.displayParts.slice(0, mr));
+          let xr = 0,
+            Rr = [];
+          for (const Zr of Vr.displayParts)
+            if (wW.has(Zr.text) ? xr++ : OW.has(Zr.text) && xr--, "lineBreak" !== Zr.kind) {
+              if ("space" === Zr.kind) {
+                if (0 === Rr.length) continue;
+                Rr.push({
+                  kind: "space",
+                  text: " "
+                })
+              } else Rr.push(Zr);
+              0 === xr && "," === Zr.text && (Wr.parameters.push({
+                displayParts: Rr
+              }), Rr = [])
+            } return Rr.length > 0 && Wr.parameters.push({
+            displayParts: Rr
+          }), Wr.documentation = Vr.documentation, [{
+            pos: Zr,
+            end: dr,
+            above: !0,
+            create: JW(hW(Wr))
+          }]
+        }
+        const Rr = [];
+        for (const rr of Vr.displayParts) Rr.push({
+          str: rr.text,
+          style: {
+            color: kW.text
+          }
+        });
+        if (Vr.documentation) {
+          Rr.push("\n\n");
+          for (const rr of Vr.documentation) Rr.push({
+            str: rr.text,
+            style: {
+              color: kW.docs
+            }
+          })
+        }
+        return [{
+          pos: Zr,
+          end: dr,
+          above: !0,
+          create: JW(Rr)
+        }]
+      }
+    }
+    const uW = {
+      indentSize: 4,
+      tabSize: 4,
+      newLineCharacter: "\n",
+      convertTabsToSpaces: !0,
+      insertSpaceAfterCommaDelimiter: !0,
+      insertSpaceAfterSemicolonInForStatements: !0,
+      insertSpaceBeforeAndAfterBinaryOperators: !0,
+      insertSpaceAfterKeywordsInControlFlowStatements: !0,
+      insertSpaceAfterFunctionKeywordForAnonymousFunctions: !0,
+      insertSpaceBeforeFunctionParenthesis: !1,
+      insertSpaceAfterOpeningAndBeforeClosingNonemptyParenthesis: !1,
+      insertSpaceAfterOpeningAndBeforeClosingNonemptyBrackets: !1,
+      insertSpaceAfterOpeningAndBeforeClosingNonemptyBraces: !0,
+      insertSpaceAfterOpeningAndBeforeClosingTemplateStringBraces: !1,
+      insertSpaceAfterOpeningAndBeforeClosingJsxExpressionBraces: !1,
+      insertSpaceAfterTypeAssertion: !1,
+      placeOpenBraceOnNewLineForFunctions: !1,
+      placeOpenBraceOnNewLineForControlBlocks: !1,
+      semicolons: Nr().SemicolonPreference.Insert
+    };
+    const TW = Vr.h.define(),
+      YW = {
+        lineNumbers: !0,
+        tabSize: 4
+      };
+
+    function sW(rr) {
+      let {
+        isLobbyCode: Wr,
+        code: or,
+        onChange: dr,
+        canEditCode: Sr,
+        setTemporaryMessage: Br,
+        close: Fr,
+        showTooltips: Hr,
+        lightMode: ur,
+        collabState: Yr,
+        onRemoteDocChange: sr,
+        files: yr,
+        activePath: ir,
+        pluginName: jr,
+        pluginFile: rW,
+        pluginSource: oW,
+        setActiveDocReplacer: mW,
+        showAiHints: VW,
+        canAiChangeCode: ZW = Sr
+      } = rr;
+      const [dW, RW] = (0, Zr.useState)(null), gW = null === Yr || void 0 === Yr ? void 0 : Yr.version, XW = null === Yr || void 0 === Yr ? void 0 : Yr.clientID, nW = (0, Zr.useRef)({
+        isLobbyCode: Wr,
+        files: yr,
+        code: or,
+        activePath: ir
+      }), SW = (0, Zr.useRef)(sr);
+      SW.current = sr;
+      const EW = (0, Zr.useRef)(null),
+        BW = (0, Zr.useRef)(Yr);
+      BW.current = Yr;
+      const NW = (0, Zr.useRef)(null),
+        DW = (0, Zr.useRef)(null),
+        pW = (0, Zr.useRef)(null),
+        KW = (0, Zr.useRef)(Fr);
+      KW.current = Fr;
+      const LW = (0, Zr.useRef)(or);
+      LW.current = or;
+      const FW = (0, Zr.useRef)(oW);
+      FW.current = oW;
+      const AW = function(rr, Wr, or, mr) {
+        return or ? `/plugin-preview/${or}/${null!==mr&&void 0!==mr?mr:"index.ts"}` : rr ? IW(null !== Wr && void 0 !== Wr ? Wr : Kr.f) : eW
+      }(Wr, ir, jr, rW);
+      (0, Zr.useEffect)((() => {
+        !async function() {
+          const {
+            isLobbyCode: rr,
+            files: Wr,
+            code: or,
+            activePath: mr
+          } = nW.current, xr = {
+            allowJs: !0,
+            checkJs: !1,
+            noLib: !0,
+            strict: !1,
+            module: Nr().ModuleKind.ESNext,
+            moduleResolution: Nr().ModuleResolutionKind.Bundler,
+            target: Nr().ScriptTarget.ES2015,
+            paths: {
+              "@bloxd": ["/node_modules/@bloxd/index.d.ts"],
+              ...Object.fromEntries(Object.values(pr.e).map((rr => [rr.specifier, [rr.typesVfsPath]])))
+            }
+          }, Vr = new Map, Zr = [];
+          if (rr) {
+            const rr = null !== Wr && void 0 !== Wr ? Wr : {
+              [Kr.f]: or || "\n"
+            };
+            for (const [Wr, or] of Object.entries(rr)) {
+              const rr = IW(Wr);
+              Vr.set(rr, or || "\n"), Zr.push(rr)
+            }
+            const xr = IW(null !== mr && void 0 !== mr ? mr : Kr.f);
+            Vr.has(xr) ? Vr.set(xr, or || "\n") : (Vr.set(xr, or || "\n"), Zr.push(xr)), Vr.set("/node_modules/@bloxd/index.d.ts", Xr.default), Zr.push("/node_modules/@bloxd/index.d.ts");
+            for (const Wr of Object.values(pr.e)) {
+              Vr.set(Wr.typesVfsPath, Wr.types), Zr.push(Wr.typesVfsPath);
+              for (const [rr, or] of Object.entries(Wr.files)) {
+                const mr = `/plugin-preview/${Wr.name}/${rr}`;
+                Vr.set(mr, or || "\n"), Zr.push(mr)
+              }
+            }
+          } else Vr.set(eW, or || "\n"), Zr.push(eW);
+          Vr.set("/globals.d.ts", rr ? gr.c : Rr.b), Vr.set("/lib.d.ts", nr.b), Zr.push("/globals.d.ts", "/lib.d.ts");
+          const dr = Er.d(Vr),
+            Sr = Er.f(dr, Zr, Nr(), xr);
+          RW({
+            Jn: Sr,
+            fsMap: Vr
+          })
+        }()
+      }), []), (0, Zr.useEffect)((() => {
+        var rr, mr;
+        if (!dW || !Wr) return;
+        const {
+          Jn: xr,
+          fsMap: Vr
+        } = dW;
+        if (function(rr, Wr, or) {
+            const mr = new Set;
+            for (const [xr, Vr] of Object.entries(or)) {
+              const or = IW(xr);
+              mr.add(or);
+              const Zr = Vr || "\n";
+              Wr.get(or) !== Zr && (Wr.set(or, Zr), QW(rr, or, Zr))
+            }
+            for (const xr of [...Wr.keys()]) "/globals.d.ts" === xr || "/lib.d.ts" === xr || xr.startsWith("/node_modules/") || xr.startsWith("/plugin-preview/") || mr.has(xr) || (Wr.delete(xr), rr.getSourceFile(xr) && rr.deleteFile(xr))
+          }(xr, Vr, null !== yr && void 0 !== yr ? yr : {
+            [Kr.f]: or || "\n"
+          }), jr) return void QW(xr, AW, oW || "\n");
+        const Zr = null !== (rr = null === (mr = EW.current) || void 0 === mr ? void 0 : mr.state.doc.toString()) && void 0 !== rr ? rr : or;
+        QW(xr, AW, Zr || "\n")
+      }), [yr, ir, dW, jr, oW, AW, or, Wr]), (0, Zr.useEffect)((() => {
+        if (!dW) return;
+        const {
+          Jn: rr
+        } = dW;
+        QW(rr, AW, (jr ? oW : or) || "\n")
+      }), [or, jr, oW, AW, dW]), (0, Zr.useEffect)((() => () => {
+        DW.current && (DW.current(), DW.current = null)
+      }), []), (0, Zr.useEffect)((() => (mW(((rr, Wr) => {
+        if (jr) return !1;
+        const or = EW.current,
+          mr = BW.current,
+          xr = mr ? (0, Lr.z)(mr.docKey) : null;
+        if (!or || !mr || NW.current !== mr.clientID || rr !== xr) return !1;
+        const Vr = or.state.doc.toString();
+        return Vr !== Wr && or.dispatch({
+          changes: {
+            from: 0,
+            to: Vr.length,
+            insert: Wr
+          }
+        }), !0
+      })), () => {
+        EW.current = null, NW.current = null, mW(null)
+      })), [mW, jr]);
+      const wW = Wr ? jr ? null : null !== ir && void 0 !== ir ? ir : Kr.f : zW.c,
+        OW = WW(EW, wW);
+      xW(EW, Br), (0, Qr.e)("FormatCode", (() => {
+        if (!dW || !EW.current || jr) return;
+        const {
+          Jn: rr,
+          fsMap: or
+        } = dW, mr = rr.getSourceFile(AW).getFullText();
+        let xr = 0;
+        if (Wr && yr)
+          for (const [Wr, dr] of Object.entries(yr)) Wr !== (null !== ir && void 0 !== ir ? ir : Kr.f) && (xr += dr.length);
+        const Vr = function(rr, Wr, or, mr, xr) {
+          const Vr = rr.languageService.getFormattingEditsForDocument(mr, uW);
+          if (!Vr.length) return ar.b.error("Code is already formatted.");
+          Vr.sort(((rr, Wr) => Wr.span.start - rr.span.start));
+          let Zr = rr.getSourceFile(mr).getFullText();
+          for (const dr of Vr) Zr = Zr.slice(0, dr.span.start) + dr.zg + Zr.slice(dr.span.start + dr.span.length);
+          return Zr !== (or ? (0, lr.m)(Zr, xr) : (0, lr.j)(Zr)) ? ar.b.error("Formatting the code will go beyond the character limit.") : ar.b.value(Zr)
+        }(rr, 0, Wr, AW, xr);
+        if (Vr.isError()) return void Br({
+          message: Vr.asError().message,
+          type: "warning"
+        });
+        const Zr = Vr.getValue();
+        Zr && (EW.current.dispatch({
+          changes: {
+            from: 0,
+            to: mr.length,
+            insert: Zr
+          },
+          selection: {
+            anchor: Zr.length
+          }
+        }), QW(rr, AW, Zr), dr(Zr))
+      }));
+      const kW = (0, Zr.useMemo)((() => {
+        if (!dW) return [];
+        const {
+          Jn: rr,
+          fsMap: or
+        } = dW;
+        ! function(rr, Wr, or, mr) {
+          if (rr.getSourceFile(or)) return;
+          const xr = mr || "\n";
+          Wr.set(or, xr), rr.createFile(or, xr)
+        }(rr, or, AW, (jr ? FW.current : LW.current) || "\n");
+        const Zr = Wr && vW(jr ? null !== rW && void 0 !== rW ? rW : "index.ts" : ir),
+          dr = [(0, xr.e)({
+            jsx: !1,
+            typescript: Zr
+          }), Vr.g.highest(Vr.c.domEventHandlers({
+            keydown: rr => "Escape" === rr.key ? (KW.current(), rr.stopPropagation(), !0) : (rr.stopPropagation(), !1)
+          })), (0, mr.c)({
+            override: [aW(rr, AW)],
+            addToOptions: [CW]
+          }), fr.o.fromClass(class {
+            constructor(rr) {
+              this.view = rr, this.timeout = null, this.scheduleParse()
+            }
+            update(rr) {
+              (rr.docChanged || rr.viewportChanged) && this.scheduleParse()
+            }
+            destroy() {
+              null !== this.timeout && (clearTimeout(this.timeout), this.timeout = null)
+            }
+            scheduleParse() {
+              null === this.timeout && (this.timeout = setTimeout((() => {
+                this.timeout = null;
+                const rr = this.view.viewport.to;
+                (0, tr.qb)(this.view.state, rr) || (0, tr.U)(this.view, rr, er) || this.scheduleParse()
+              }), Ir))
+            }
+          }), ...Pr, Vr.c.lineWrapping, Vr.i.define({
+            create: qW(rr, Hr, AW),
+            update(Wr, or) {
+              const mr = or.effects.some((rr => rr.is(TW)));
+              return or.docChanged || or.selection || mr ? (QW(rr, AW, or.state.doc.toString()), qW(rr, Hr, AW)(or.state)) : Wr
+            },
+            provide: rr => Vr.s.computeN([rr], (Wr => Wr.field(rr)))
+          }), (0, Vr.p)(HW(rr, AW)), (0, zr.e)(MW(Wr, rr, AW)), Vr.j.fromClass(class {
+            constructor(rr) {
+              this.view = rr, this.searchPanel = null
+            }
+            update(rr) {
+              const Wr = rr.view.dom.querySelector(".cm-search");
+              if (Wr !== this.searchPanel) {
+                if (this.searchPanel = Wr, !this.searchPanel) return;
+                this.searchPanel.addEventListener("keydown", (rr => {
+                  "Escape" === rr.key && (0, Ur.e)(this.view), rr.stopPropagation()
+                }))
+              }
+            }
+          })];
+        VW && !jr && dr.push(lW(Wr ? null !== ir && void 0 !== ir ? ir : Kr.f : zW.c, ZW));
+        const Rr = BW.current;
+        if (Rr && !jr) {
+          dr.push(... function(rr, Wr, or, mr, xr) {
+            let Vr = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
+            const Zr = (0, Lr.z)(or),
+              dr = fr.o.fromClass(class {
+                constructor(rr) {
+                  this.view = rr, this.pushing = !1, this.pushTimeout = null, this.pushDelayTimeout = null, this.cursorTimeout = null, this.lastPushTime = 0, this.pulling = !1, this.pullPending = !1, this.lastCursorSent = 0, this.destroyed = !1, this.subToken = void 0, this.subToken = kr.l.subscribe("codeCollab", (rr => {
+                    rr.docKey === Zr && rr.type === Lr.d.Updates && (rr.updates ? this.applyUpdates(rr.updates) : this.pull())
+                  })), this.pull()
+                }
+                applyUpdates(rr) {
+                  const Wr = JSON.parse(rr).map((rr => ({
+                    clientID: rr.clientID,
+                    changes: Ar.ChangeSet.fromJSON(rr.changes)
+                  })));
+                  Wr.length > 0 && (this.view.dispatch((0, Cr.i)(this.view.state, Wr)), xr && xr(this.view.state.doc.toString())), this.clearPushState(), this.push()
+                }
+                clearPushState() {
+                  this.pushing = !1, this.pushTimeout && (clearTimeout(this.pushTimeout), this.pushTimeout = null), this.pushDelayTimeout && (clearTimeout(this.pushDelayTimeout), this.pushDelayTimeout = null)
+                }
+                update(rr) {
+                  Vr && (rr.docChanged && this.push(), this.sendCursor())
+                }
+                push() {
+                  const rr = (0, Cr.k)(this.view.state);
+                  if (this.pushing || !rr.length) return;
+                  const Wr = Date.now() - this.lastPushTime;
+                  if (Wr < Gr) return void(this.pushDelayTimeout || (this.pushDelayTimeout = setTimeout((() => {
+                    this.pushDelayTimeout = null, this.push()
+                  }), Gr - Wr)));
+                  this.pushing = !0, this.lastPushTime = Date.now(), this.pushTimeout = setTimeout((() => {
+                    this.clearPushState(), this.push()
+                  }), cr);
+                  const or = (0, Cr.h)(this.view.state),
+                    xr = rr.map((rr => ({
+                      clientID: rr.clientID,
+                      changes: rr.changes.toJSON()
+                    }))),
+                    Vr = JSON.stringify(xr);
+                  Vr.length <= Lr.h ? wr.gameBridge.send("sendCodeCollab", {
+                    po: Lr.c.Push,
+                    Ko: Zr,
+                    Qo: or,
+                    Co: Vr
+                  }) : (0, hr.postJsonWithMetricsCookiesAndJsonResponse)(`${mr.gsUrl}/code/collab-push`, Or.j["collab-push"].toBuffer({
+                    gameNameWithVariation: mr.gameNameWithVariation,
+                    lobbyName: mr.lobbyName,
+                    docKey: Zr,
+                    version: or,
+                    updates: Vr
+                  }), {
+                    retries: 0
+                  }).catch((rr => {
+                    console.error("[CodeCollab] HTTP push failed", rr)
+                  }))
+                }
+                pull() {
+                  if (this.destroyed) return;
+                  if (this.pulling) return void(this.pullPending = !0);
+                  this.pulling = !0, this.pullPending = !1;
+                  const rr = (0, Cr.h)(this.view.state);
+                  (0, hr.postJsonWithMetricsCookiesAndJsonResponse)(`${mr.gsUrl}/code/collab-pull`, Or.j["collab-pull"].toBuffer({
+                    gameNameWithVariation: mr.gameNameWithVariation,
+                    lobbyName: mr.lobbyName,
+                    docKey: Zr,
+                    fromVersion: rr
+                  }), {
+                    retries: 1
+                  }).then((rr => {
+                    this.destroyed || (rr.fullDoc ? kr.l.Un("codeCollabRejoin", {
+                      docKey: Zr,
+                      doc: rr.fullDoc,
+                      version: rr.version
+                    }) : this.applyUpdates(rr.updates))
+                  })).catch((rr => {
+                    console.error("[CodeCollab] Pull failed", rr)
+                  })).finally((() => {
+                    this.pulling = !1, this.pullPending && this.pull()
+                  }))
+                }
+                sendCursor() {
+                  const rr = Date.now();
+                  if (rr - this.lastCursorSent < br) return void(this.cursorTimeout || (this.cursorTimeout = setTimeout((() => {
+                    this.cursorTimeout = null, this.sendCursor()
+                  }), br)));
+                  this.lastCursorSent = rr;
+                  const Wr = this.view.state.selection.main;
+                  wr.gameBridge.send("sendCodeCollab", {
+                    po: Lr.c.Cursor,
+                    Ko: Zr,
+                    Oo: Wr.anchor,
+                    ko: Wr.head
+                  })
+                }
+                destroy() {
+                  this.destroyed = !0, kr.l.unsubscribe(this.subToken), this.clearPushState(), this.cursorTimeout && clearTimeout(this.cursorTimeout)
+                }
+              });
+            return [(0, Cr.d)({
+              startVersion: rr,
+              clientID: Wr
+            }), dr]
+          }(gW, XW, Rr.docKey, Rr.httpConfig, (rr => {
+            var Wr;
+            null === (Wr = SW.current) || void 0 === Wr || Wr.call(SW, rr)
+          }), Sr));
+          const rr = function(rr, Wr) {
+            const or = (0, Lr.z)(rr);
+            return {
+              extensions: [Tr],
+              connect(rr) {
+                if (Wr) {
+                  const or = Wr.map((rr => Mr.of({
+                    playerId: rr.playerId,
+                    playerName: rr.playerName,
+                    colour: rr.colour,
+                    anchor: rr.anchor,
+                    head: rr.head,
+                    lastMoved: Date.now()
+                  })));
+                  or.length > 0 && rr.dispatch({
+                    effects: or
+                  })
+                }
+                const mr = kr.l.subscribe("codeCollab", (Wr => {
+                    if (Wr.docKey === or)
+                      if (Wr.type === Lr.d.RemoteCursor) rr.dispatch({
+                        effects: Mr.of({
+                          playerId: Wr.playerId,
+                          playerName: Wr.playerName,
+                          colour: Wr.colour,
+                          anchor: Wr.anchor,
+                          head: Wr.head,
+                          lastMoved: Date.now()
+                        })
+                      });
+                      else if (Wr.type === Lr.d.Presence) {
+                      const or = JSON.parse(Wr.peers),
+                        mr = new Set(or.map((rr => rr.playerId))),
+                        xr = rr.state.field(Tr),
+                        Vr = [];
+                      for (const [rr] of xr.cursors) mr.has(rr) || Vr.push(Jr.of(rr));
+                      Vr.length > 0 && rr.dispatch({
+                        effects: Vr
+                      })
+                    }
+                  })),
+                  xr = setInterval((() => {
+                    rr.dom.isConnected ? rr.dispatch({
+                      effects: qr.of(Date.now())
+                    }) : clearInterval(xr)
+                  }), vr);
+                return () => {
+                  kr.l.unsubscribe(mr), clearInterval(xr)
+                }
+              }
+            }
+          }(Rr.docKey, Rr.existingCursors);
+          dr.push(...rr.extensions), pW.current = rr.connect
+        } else pW.current = null;
+        return dr
+      }), [Wr, dW, Hr, gW, XW, AW, ir, jr, rW, Sr, VW, ZW]);
+      if (!dW || !Yr && !jr) return (0, fW.jsx)("div", {
+        className: "CodeEditorContent",
+        children: (0, fW.jsx)(Dr.d, {})
+      });
+      const hW = jr ? `plugin-${jr}-${null!==rW&&void 0!==rW?rW:"index.ts"}` : Yr ? `collab-${Yr.clientID}` : `local-${Wr}`;
+      return (0, fW.jsx)(Vr.m, {
+        value: jr ? null !== oW && void 0 !== oW ? oW : "" : or,
+        onChange: dr,
+        extensions: kW,
+        className: "CodeEditorContent",
+        theme: ur ? UW : "dark",
+        editable: Sr && !jr,
+        basicSetup: YW,
+        onCreateEditor: rr => {
+          var Wr;
+          EW.current = rr, NW.current = null !== (Wr = null === Yr || void 0 === Yr ? void 0 : Yr.clientID) && void 0 !== Wr ? Wr : null, OW(rr), DW.current && DW.current(), pW.current && (DW.current = pW.current(rr))
+        }
+      }, hW)
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const rr in modules) Object.freeze(modules[rr]);

@@ -1,79 +1,79 @@
-export const id = 85;
-export const ids = [85];
+export const id = 88;
+export const ids = [88];
 export const modules = {
-  44228: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => Lt,
-      f: () => Rt
+  41982: (rr, Wr, or) => {
+    or.d(Wr, {
+      d: () => mr,
+      h: () => xr
     });
-    const Lt = "The world isn't loaded, so no blocks can be seen.",
-      Rt = "The world isn't loaded, so nothing in it can be seen."
+    const mr = "The world isn't loaded, so no blocks can be seen.",
+      xr = "The world isn't loaded, so nothing in it can be seen."
   },
-  41127: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => mt,
-      d: () => bt,
-      g: () => Tt,
-      i: () => kt,
-      j: () => et,
-      n: () => Gt
+  40789: (rr, Wr, or) => {
+    or.d(Wr, {
+      c: () => nr,
+      e: () => Zr,
+      f: () => Sr,
+      i: () => Xr,
+      m: () => gr,
+      q: () => Rr
     });
-    var Lt = ht(64),
-      Rt = ht(886);
-    const At = {
-      frame: tt => {
-        const pt = requestAnimationFrame((() => {
-          tt()
+    var mr = or(68),
+      xr = or(881);
+    const Vr = {
+      frame: rr => {
+        const Wr = requestAnimationFrame((() => {
+          rr()
         }));
         return () => {
-          cancelAnimationFrame(pt)
+          cancelAnimationFrame(Wr)
         }
       },
-      afterFrame: tt => {
-        const pt = setTimeout(tt, 0);
+      afterFrame: rr => {
+        const Wr = setTimeout(rr, 0);
         return () => {
-          clearTimeout(pt)
+          clearTimeout(Wr)
         }
       },
       hidden: () => "hidden" === document.visibilityState
     };
-    class bt {
+    class Zr {
       constructor() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Rt.e,
-          pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : At,
-          ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {};
-        this.idle = tt, this.page = pt, this.onHiddenMount = ht, this.waiting = [], this.cancelIdle = null, this.cancelFrame = null, this.cancelAfterFrame = null, this.starvedFrames = 0, this.starvedFramesToMount = 4, this.shown = !1
+        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : xr.e,
+          Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Vr,
+          or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {};
+        this.idle = rr, this.page = Wr, this.onHiddenMount = or, this.waiting = [], this.cancelIdle = null, this.cancelFrame = null, this.cancelAfterFrame = null, this.starvedFrames = 0, this.starvedFramesToMount = 4, this.shown = !1
       }
-      request(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return this.shown ? (tt(), () => {}) : (pt ? this.waiting.unshift(tt) : this.waiting.push(tt), this.schedule(), () => {
-          const pt = this.waiting.indexOf(tt);
-          pt >= 0 && (this.waiting.splice(pt, 1), this.settle())
+      request(rr) {
+        let Wr = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return this.shown ? (rr(), () => {}) : (Wr ? this.waiting.unshift(rr) : this.waiting.push(rr), this.schedule(), () => {
+          const Wr = this.waiting.indexOf(rr);
+          Wr >= 0 && (this.waiting.splice(Wr, 1), this.settle())
         })
       }
       show() {
         this.shown = !0, this.mountWhile((() => !0))
       }
-      finish(tt) {
-        const pt = () => {
-          this.mountWhile((() => this.page.hidden())), this.shown || 0 === this.waiting.length ? tt() : (this.mountForTask((() => !this.shown)), this.page.afterFrame(pt))
+      finish(rr) {
+        const Wr = () => {
+          this.mountWhile((() => this.page.hidden())), this.shown || 0 === this.waiting.length ? rr() : (this.mountForTask((() => !this.shown)), this.page.afterFrame(Wr))
         };
-        this.shown || 0 === this.waiting.length || this.page.hidden() ? pt() : this.page.afterFrame(pt)
+        this.shown || 0 === this.waiting.length || this.page.hidden() ? Wr() : this.page.afterFrame(Wr)
       }
       hurry() {
         1 !== this.starvedFramesToMount && (this.starvedFramesToMount = 1, this.schedule())
       }
       mountForTask() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : () => !0;
-        const pt = performance.now();
-        for (; this.waiting.length > 0 && tt() && (this.mountNext(), !(performance.now() - pt >= 30)););
+        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : () => !0;
+        const Wr = performance.now();
+        for (; this.waiting.length > 0 && rr() && (this.mountNext(), !(performance.now() - Wr >= 30)););
       }
-      mountWhile(tt) {
-        for (; this.waiting.length > 0 && tt();) this.mountNext()
+      mountWhile(rr) {
+        for (; this.waiting.length > 0 && rr();) this.mountNext()
       }
       schedule() {
-        0 !== this.waiting.length && (this.cancelIdle ??= this.idle((tt => {
-          this.cancelIdle = null, this.mountForTask((() => tt.timeRemaining() >= 8)), this.schedule()
+        0 !== this.waiting.length && (this.cancelIdle ??= this.idle((rr => {
+          this.cancelIdle = null, this.mountForTask((() => rr.timeRemaining() >= 8)), this.schedule()
         })), this.cancelFrame ??= this.page.frame((() => {
           this.cancelFrame = null, this.starvedFrames++, this.starvedFrames >= this.starvedFramesToMount && (this.cancelAfterFrame ??= this.page.afterFrame((() => {
             this.cancelAfterFrame = null, this.mountForTask(), this.schedule()
@@ -82,381 +82,162 @@ export const modules = {
       }
       mountNext() {
         this.starvedFrames = 0;
-        const tt = this.waiting.shift(),
-          pt = !this.shown,
-          ht = performance.now();
+        const rr = this.waiting.shift(),
+          Wr = !this.shown,
+          or = performance.now();
         try {
-          tt()
+          rr()
         } finally {
-          pt && this.onHiddenMount(performance.now() - ht), this.settle()
+          Wr && this.onHiddenMount(performance.now() - or), this.settle()
         }
       }
       settle() {
         0 === this.waiting.length && this.stop()
       }
       stop() {
-        var tt, pt, ht;
-        null === (tt = this.cancelIdle) || void 0 === tt || tt.call(this), this.cancelIdle = null, null === (pt = this.cancelFrame) || void 0 === pt || pt.call(this), this.cancelFrame = null, null === (ht = this.cancelAfterFrame) || void 0 === ht || ht.call(this), this.cancelAfterFrame = null
+        var rr, Wr, or;
+        null === (rr = this.cancelIdle) || void 0 === rr || rr.call(this), this.cancelIdle = null, null === (Wr = this.cancelFrame) || void 0 === Wr || Wr.call(this), this.cancelFrame = null, null === (or = this.cancelAfterFrame) || void 0 === or || or.call(this), this.cancelAfterFrame = null
       }
     }
-    let Ut = null;
+    let dr = null;
 
-    function Gt(tt) {
-      return Ut = tt, () => {
-        Ut === tt && (Ut = null)
+    function Rr(rr) {
+      return dr = rr, () => {
+        dr === rr && (dr = null)
       }
     }
 
-    function et() {
-      var tt;
-      null === (tt = Ut) || void 0 === tt || tt.hurry()
+    function gr() {
+      var rr;
+      null === (rr = dr) || void 0 === rr || rr.hurry()
     }
 
-    function kt(tt) {
-      null !== Ut ? Ut.finish(tt) : tt()
+    function Xr(rr) {
+      null !== dr ? dr.finish(rr) : rr()
     }
-    const mt = (0, Lt.createContext)(null);
+    const nr = (0, mr.createContext)(null);
 
-    function Tt(tt) {
+    function Sr(rr) {
       let {
-        children: pt,
-        first: ht = !1
-      } = tt;
-      const Rt = (0, Lt.useContext)(mt),
-        [At, bt] = (0, Lt.useState)(null === Rt);
-      return (0, Lt.useEffect)((() => {
-        if (!At && null !== Rt) return Rt.request((() => {
-          bt(!0)
-        }), ht)
-      }), [ht, At, Rt]), At ? (0, Lt.createElement)(Lt.Fragment, null, pt) : null
+        children: Wr,
+        first: or = !1
+      } = rr;
+      const xr = (0, mr.useContext)(nr),
+        [Vr, Zr] = (0, mr.useState)(null === xr);
+      return (0, mr.useEffect)((() => {
+        if (!Vr && null !== xr) return xr.request((() => {
+          Zr(!0)
+        }), or)
+      }), [or, Vr, xr]), Vr ? (0, mr.createElement)(mr.Fragment, null, Wr) : null
     }
   },
-  6957: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => kt
-    });
-    var Lt = ht(22),
-      Rt = ht(26),
-      At = ht(1516),
-      bt = ht(2792);
-    const Ut = 3e4,
-      Gt = 1e3;
-
-    function et() {
-      return "visible" === document.visibilityState && "inGame" === Lt.b.get("gameState") && (0, At.A)()
+  11352: (rr, Wr, or) => {
+    function mr(rr, Wr) {
+      return 0 === rr.length ? 0 : rr[Math.min(rr.length - 1, Math.floor(Wr * rr.length))]
     }
 
-    function kt(tt, pt) {
-      (0, bt.q)() || function(tt, pt, ht) {
-        let Lt = 0;
-        const Rt = setInterval((() => {
-          pt() && (Lt += Gt, Lt >= tt && (clearInterval(Rt), ht()))
-        }), Gt)
-      }(Ut, et, (() => {
-        pt().then((() => {
-          tt(`saved for the player after ${Ut/1e3} s of play`), (0, bt.B)(), Rt.m.bm("chat", {
-            content: [{
-              str: "Saved a debug file to your downloads: please send it to us with a screenshot of the game.",
-              style: {
-                color: "#ffd84a"
-              }
-            }]
-          })
-        }))
-      }))
+    function xr(rr) {
+      return rr.toFixed(1)
     }
-  },
-  11446: (tt, pt, ht) => {
-    function Lt(tt, pt) {
-      return 0 === tt.length ? 0 : tt[Math.min(tt.length - 1, Math.floor(pt * tt.length))]
-    }
-
-    function Rt(tt) {
-      return tt.toFixed(1)
-    }
-    ht.d(pt, {
-      c: () => Rt,
-      e: () => Lt
+    or.d(Wr, {
+      d: () => xr,
+      f: () => mr
     })
   },
-  42152: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => et,
-      f: () => kt,
-      g: () => It,
-      h: () => ot,
-      j: () => qt
+  37486: (rr, Wr, or) => {
+    or.d(Wr, {
+      c: () => Vr
     });
-    var Lt = ht(6957),
-      Rt = ht(11446),
-      At = ht(2792);
-    const bt = 20,
-      Ut = ["totalMs", "slotMs", "workerMs", "applyMs", "ahead", "inFlight", "capacity", "jobMs"];
-
-    function Gt(tt) {
-      return [...tt].sort(((tt, pt) => tt - pt))
-    }
-    const et = [];
-
-    function kt(tt, pt, ht) {
-      return `${tt},${pt},${ht}`
-    }
-    class mt {
-      constructor() {
-        this.pending = new Map, this.jobs = new Map, this.edits = [], this.nextEdit = 0, this.reported = 0, this.windowStart = performance.now(), this.frames = 0, this.lastFrameAt = 0, this.maxFrameMs = 0, this.jobsSent = 0, this.maxAhead = 0, this.maxCapacity = 0, this.roundTrips = [], this.windowEdits = [], this.outliers = 0, this.gaveUp = 0
-      }
-      edit(tt, pt) {
-        var ht;
-        const Lt = null !== (ht = this.pending.get(tt)) && void 0 !== ht ? ht : [];
-        Lt.push({
-          editAt: pt,
-          meshJobId: 0
-        }), this.pending.set(tt, Lt)
-      }
-      frame(tt) {
-        this.lastFrameAt > 0 && (this.maxFrameMs = Math.max(this.maxFrameMs, tt - this.lastFrameAt)), this.lastFrameAt = tt, this.frames++, tt - this.windowStart >= 1e3 && this.summarise(tt)
-      }
-      sent(tt, pt, ht, Lt, Rt, At, bt) {
-        this.jobs.set(pt, {
-          sentAt: bt,
-          receivedAt: 0,
-          ahead: ht,
-          inFlight: Lt,
-          capacity: Rt,
-          jobMs: 0
-        }), this.jobsSent++, this.maxAhead = Math.max(this.maxAhead, ht), this.maxCapacity = Math.max(this.maxCapacity, Rt);
-        for (const Gt of null !== (Ut = this.pending.get(tt)) && void 0 !== Ut ? Ut : []) {
-          var Ut;
-          At.includes(Gt.meshJobId) || (Gt.meshJobId = pt)
-        }
-      }
-      received(tt, pt, ht) {
-        const Lt = this.jobs.get(tt);
-        void 0 !== Lt && (this.roundTrips.push(ht - Lt.sentAt), Lt.receivedAt = ht, Lt.jobMs = pt)
-      }
-      failed(tt) {
-        this.jobs.delete(tt)
-      }
-      reassign(tt, pt, ht) {
-        this.jobs.delete(pt);
-        for (const Rt of null !== (Lt = this.pending.get(tt)) && void 0 !== Lt ? Lt : []) {
-          var Lt;
-          Rt.meshJobId === pt && (Rt.meshJobId = ht)
-        }
-      }
-      applied(tt, pt, ht) {
-        const Lt = this.jobs.get(pt);
-        this.jobs.delete(pt), void 0 !== Lt && this.show(tt, Lt, ht, (tt => tt.meshJobId === pt))
-      }
-      emptied(tt, pt) {
-        const ht = {
-          sentAt: pt,
-          receivedAt: pt,
-          ahead: 0,
-          inFlight: 0,
-          capacity: 0,
-          jobMs: 0
-        };
-        this.show(tt, ht, pt, (() => !0))
-      }
-      show(tt, pt, ht, Lt) {
-        const Rt = this.pending.get(tt);
-        if (!Rt) return;
-        const At = Rt.filter((Rt => !Lt(Rt) || (this.record(tt, Rt.editAt, pt, ht), !1)));
-        At.length > 0 ? this.pending.set(tt, At) : this.pending.delete(tt)
-      }
-      Km(tt) {
-        this.reported += tt, this === Ot && this.reported >= bt && null !== rt && (rt(), rt = null)
-      }
-      record(tt, pt, ht, Lt) {
-        const Rt = {
-          totalMs: Lt - pt,
-          slotMs: ht.sentAt - pt,
-          workerMs: ht.receivedAt - ht.sentAt,
-          applyMs: Lt - ht.receivedAt,
-          ahead: ht.ahead,
-          inFlight: ht.inFlight,
-          capacity: ht.capacity,
-          jobMs: ht.jobMs
-        };
-        if (this.edits[this.nextEdit] = Rt, this.nextEdit = (this.nextEdit + 1) % 500, this.windowEdits.push(Rt.totalMs), this.Km(1), Rt.totalMs < 100 || ++this.outliers > 5) return;
-        const bt = tt => Math.round(tt);
-        (0, At.j)("remesh", `slow edit (${tt}) shown in ${bt(Rt.totalMs)} ms: slot ${bt(Rt.slotMs)}, worker ${bt(Rt.workerMs)} (${Rt.ahead} ahead, ${Rt.inFlight}/${Rt.capacity} in flight; job ${bt(Rt.jobMs)}), apply ${bt(Rt.applyMs)}`)
-      }
-      summarise(tt) {
-        const pt = (tt - this.windowStart) / 1e3;
-        for (const [ht, Lt] of this.pending) {
-          const pt = Lt.filter((pt => tt - pt.editAt <= 1e4));
-          this.gaveUp += Lt.length - pt.length, this.Km(Lt.length - pt.length), pt.length > 0 ? this.pending.set(ht, pt) : this.pending.delete(ht)
-        }
-        for (const [ht, Lt] of this.jobs) tt - Lt.sentAt > (Lt.receivedAt > 0 ? 1e4 : 6e4) && this.jobs.delete(ht);
-        if (this.jobsSent > 0 || this.roundTrips.length > 0 || this.windowEdits.length > 0 || this.gaveUp > 0) {
-          const tt = Gt(this.roundTrips),
-            ht = Gt(this.windowEdits),
-            Lt = Math.max(0, this.outliers - 5);
-          (0, At.j)("remesh", `${Math.round(this.frames/pt)} fps (longest ${Math.round(this.maxFrameMs)} ms) | ${this.jobsSent} jobs sent, up to ${this.maxAhead} ahead on a worker, capacity ${this.maxCapacity} | round trip p50 ${Math.round((0,Rt.e)(tt,.5))} max ${Math.round((0,Rt.e)(tt,1))} ms | ${ht.length} edits shown, p50 ${Math.round((0,Rt.e)(ht,.5))} max ${Math.round((0,Rt.e)(ht,1))} ms${Lt>0?`, ${Lt} more slow`:""}${this.gaveUp>0?`, ${this.gaveUp} never shown`:""}`)
-        }
-        this.windowStart = tt, this.frames = 0, this.maxFrameMs = 0, this.jobsSent = 0, this.maxAhead = 0, this.maxCapacity = 0, this.roundTrips = [], this.windowEdits = [], this.outliers = 0, this.gaveUp = 0
-      }
-      stats() {
-        const tt = Ut.map((tt => {
-          const pt = Gt(this.edits.map((pt => pt[tt])));
-          return `${tt}: p50 ${Math.round((0,Rt.e)(pt,.5))} p90 ${Math.round((0,Rt.e)(pt,.9))} max ${Math.round((0,Rt.e)(pt,1))}`
-        }));
-        return [`${this.edits.length} edits`, ...tt].join("\n")
-      }
-      dump() {
-        const tt = this.edits.map((tt => Ut.map((pt => Math.round(10 * tt[pt]) / 10)).join(",")));
-        return [this.stats(), Ut.join(","), ...tt].join("\n")
-      }
-    }
-    class Tt {
-      constructor(tt, pt) {
-        this.log = tt, this.FT = pt
-      }
-      edit(tt, pt, ht) {
-        const [Lt, Rt, At] = this.FT.Zm.Pbt(tt, pt, ht), bt = this.FT.Zm.gf.Ff(Lt, Rt, At);
-        bt && bt.uf && this.log.edit(kt(Lt, Rt, At), performance.now())
-      }
-      sent(tt, pt, ht, Lt, Rt) {
-        this.log.sent(kt(tt.i, tt.j, tt.k), pt, ht, Lt, Rt, et, performance.now())
-      }
-      received(tt) {
-        this.log.received(tt.meshJobId, tt.jobMs, performance.now())
-      }
-      failed(tt) {
-        this.log.failed(tt)
-      }
-      applied(tt, pt) {
-        this.log.applied(kt(tt.i, tt.j, tt.k), pt, performance.now())
-      }
-    }
-    let Ot = null,
-      rt = null,
-      ft = !1,
-      Kt = null;
-
-    function it() {
-      return new Promise((tt => {
-        null !== Ot && Ot.reported >= bt ? tt() : rt = tt
-      }))
-    }
-
-    function qt() {
-      const tt = new mt;
-      return Ot = tt, (0, At.g)("remesh", (() => tt.dump())), (0, At.d)("remeshStats", (() => {
-        console.log(tt.stats())
-      })), ft || (ft = !0, (0, Lt.b)((tt => {
-        (0, At.j)("remesh", tt)
-      }), it)), tt
-    }
-
-    function ot(tt) {
-      const pt = qt();
-      Kt = new Tt(pt, tt), tt.nC.meshProbe = Kt, tt.on("beforeRender", (() => {
-        pt.frame(performance.now())
-      }))
-    }
-
-    function It(tt, pt, ht) {
-      var Lt;
-      null === (Lt = Kt) || void 0 === Lt || Lt.edit(tt, pt, ht)
-    }
-  },
-  37510: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => At
-    });
-    const Lt = {
+    const mr = {
         yaw: .61 * Math.PI,
         pitch: Math.PI / 2.05,
         radius: 30,
         target: [0, 0, 0]
       },
-      Rt = {
-        ...Lt,
+      xr = {
+        ...mr,
         radius: 33,
         target: [0, 3.9, 0]
       },
-      At = {
-        player: Lt,
-        store: Rt,
+      Vr = {
+        player: mr,
+        store: xr,
         showcase: {
-          ...Rt,
+          ...xr,
           target: [0, 1.9, 0]
         }
       }
   },
-  37272: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => Lt
+  37222: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => mr
     });
-    const Lt = new Set(["chunkBorders"])
+    const mr = new Set(["chunkBorders"])
   },
-  40909: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => Rt,
-      e: () => Lt
+  40599: (rr, Wr, or) => {
+    or.d(Wr, {
+      c: () => xr,
+      f: () => mr
     });
-    const Lt = 3,
-      Rt = {
+    const mr = 3,
+      xr = {
         recording: !1,
         clipping: !1,
         hasClipBuffer: !1,
         seconds: 0
       }
   },
-  37503: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => At,
-      g: () => et
+  37478: (rr, Wr, or) => {
+    or.d(Wr, {
+      c: () => Vr,
+      d: () => gr
     });
-    var Lt = ht(1901),
-      Rt = ht(37510);
+    var mr = or(1856),
+      xr = or(37486);
 
-    function At(tt) {
-      var pt;
+    function Vr(rr) {
+      var Wr;
       return {
-        ...Rt.e.store,
-        yaw: Rt.e.store.yaw + (null !== (pt = Lt.b[tt].previewYaw) && void 0 !== pt ? pt : 0)
+        ...xr.c.store,
+        yaw: xr.c.store.yaw + (null !== (Wr = mr.b[rr].previewYaw) && void 0 !== Wr ? Wr : 0)
       }
     }
 
-    function bt(tt, pt) {
-      tt instanceof Promise ? tt.then(pt).catch((tt => {
-        console.error("Couldn't open the preview", tt)
-      })) : pt(tt)
+    function Zr(rr, Wr) {
+      rr instanceof Promise ? rr.then(Wr).catch((rr => {
+        console.error("Couldn't open the preview", rr)
+      })) : Wr(rr)
     }
-    class Ut {
-      constructor(tt) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, bt(tt, (tt => {
-          this.closed ? tt.close() : (this.opened = tt, null !== this.size && tt.resize(this.size.width, this.size.height), null !== this.view && tt.show(this.view))
+    class dr {
+      constructor(rr) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, Zr(rr, (rr => {
+          this.closed ? rr.close() : (this.opened = rr, null !== this.size && rr.resize(this.size.width, this.size.height), null !== this.view && rr.show(this.view))
         }))
       }
-      show(tt) {
-        var pt;
-        this.view = tt, null === (pt = this.opened) || void 0 === pt || pt.show(tt)
+      show(rr) {
+        var Wr;
+        this.view = rr, null === (Wr = this.opened) || void 0 === Wr || Wr.show(rr)
       }
-      resize(tt, pt) {
-        var ht;
+      resize(rr, Wr) {
+        var or;
         this.size = {
-          width: tt,
-          height: pt
-        }, null === (ht = this.opened) || void 0 === ht || ht.resize(tt, pt)
+          width: rr,
+          height: Wr
+        }, null === (or = this.opened) || void 0 === or || or.resize(rr, Wr)
       }
       close() {
-        var tt;
-        this.closed = !0, null === (tt = this.opened) || void 0 === tt || tt.close(), this.opened = null
+        var rr;
+        this.closed = !0, null === (rr = this.opened) || void 0 === rr || rr.close(), this.opened = null
       }
     }
-    class Gt {
-      constructor(tt) {
-        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.closed = !1, this.ready = Promise.resolve(tt).then((tt => tt.ready)), bt(tt, (tt => {
-          if (this.closed) tt.close();
+    class Rr {
+      constructor(rr) {
+        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.closed = !1, this.ready = Promise.resolve(rr).then((rr => rr.ready)), Zr(rr, (rr => {
+          if (this.closed) rr.close();
           else {
-            this.opened = tt, null !== this.size && tt.resize(...this.size);
-            for (const [pt, ht] of this.cosmetics) tt.setCosmetic(pt, ht);
-            null !== this.armour && tt.setArmour(this.armour), this.still && tt.setStill(!0), this.parked && tt.setParked(!0)
+            this.opened = rr, null !== this.size && rr.resize(...this.size);
+            for (const [Wr, or] of this.cosmetics) rr.setCosmetic(Wr, or);
+            null !== this.armour && rr.setArmour(this.armour), this.still && rr.setStill(!0), this.parked && rr.setParked(!0)
           }
         }))
       }
@@ -464,63 +245,63 @@ export const modules = {
         return this.opened.dev
       }
       isReady() {
-        var tt, pt;
-        return null !== (tt = null === (pt = this.opened) || void 0 === pt ? void 0 : pt.isReady()) && void 0 !== tt && tt
+        var rr, Wr;
+        return null !== (rr = null === (Wr = this.opened) || void 0 === Wr ? void 0 : Wr.isReady()) && void 0 !== rr && rr
       }
-      setCosmetic(tt, pt) {
-        var ht;
-        this.cosmetics.set(tt, pt), null === (ht = this.opened) || void 0 === ht || ht.setCosmetic(tt, pt)
+      setCosmetic(rr, Wr) {
+        var or;
+        this.cosmetics.set(rr, Wr), null === (or = this.opened) || void 0 === or || or.setCosmetic(rr, Wr)
       }
-      setNametag(tt) {
-        var pt;
-        null === (pt = this.opened) || void 0 === pt || pt.setNametag(tt)
+      setNametag(rr) {
+        var Wr;
+        null === (Wr = this.opened) || void 0 === Wr || Wr.setNametag(rr)
       }
-      playEmote(tt) {
-        var pt;
-        null === (pt = this.opened) || void 0 === pt || pt.playEmote(tt)
+      playEmote(rr) {
+        var Wr;
+        null === (Wr = this.opened) || void 0 === Wr || Wr.playEmote(rr)
       }
-      setArmour(tt) {
-        var pt;
-        this.armour = tt, null === (pt = this.opened) || void 0 === pt || pt.setArmour(tt)
+      setArmour(rr) {
+        var Wr;
+        this.armour = rr, null === (Wr = this.opened) || void 0 === Wr || Wr.setArmour(rr)
       }
-      setParked(tt) {
-        var pt;
-        this.parked = tt, null === (pt = this.opened) || void 0 === pt || pt.setParked(tt)
+      setParked(rr) {
+        var Wr;
+        this.parked = rr, null === (Wr = this.opened) || void 0 === Wr || Wr.setParked(rr)
       }
-      setStill(tt) {
-        var pt;
-        this.still = tt, null === (pt = this.opened) || void 0 === pt || pt.setStill(tt)
+      setStill(rr) {
+        var Wr;
+        this.still = rr, null === (Wr = this.opened) || void 0 === Wr || Wr.setStill(rr)
       }
-      setOrbit(tt) {
-        var pt;
-        null === (pt = this.opened) || void 0 === pt || pt.setOrbit(tt)
+      setOrbit(rr) {
+        var Wr;
+        null === (Wr = this.opened) || void 0 === Wr || Wr.setOrbit(rr)
       }
       resetCamera() {
-        var tt;
-        null === (tt = this.opened) || void 0 === tt || tt.resetCamera()
+        var rr;
+        null === (rr = this.opened) || void 0 === rr || rr.resetCamera()
       }
-      async untilDrawn(tt) {
-        var pt;
-        await this.ready, await (null === (pt = this.opened) || void 0 === pt ? void 0 : pt.untilDrawn(tt))
+      async untilDrawn(rr) {
+        var Wr;
+        await this.ready, await (null === (Wr = this.opened) || void 0 === Wr ? void 0 : Wr.untilDrawn(rr))
       }
       resize() {
-        for (var tt, pt = arguments.length, ht = new Array(pt), Lt = 0; Lt < pt; Lt++) ht[Lt] = arguments[Lt];
-        this.size = ht, null === (tt = this.opened) || void 0 === tt || tt.resize(...ht)
+        for (var rr, Wr = arguments.length, or = new Array(Wr), mr = 0; mr < Wr; mr++) or[mr] = arguments[mr];
+        this.size = or, null === (rr = this.opened) || void 0 === rr || rr.resize(...or)
       }
       close() {
-        var tt;
-        this.closed = !0, null === (tt = this.opened) || void 0 === tt || tt.close(), this.opened = null
+        var rr;
+        this.closed = !0, null === (rr = this.opened) || void 0 === rr || rr.close(), this.opened = null
       }
     }
-    const et = new class {
+    const gr = new class {
       constructor() {
         this.host = null, this.makeDefault = null
       }
-      setHost(tt) {
-        this.host = tt
+      setHost(rr) {
+        this.host = rr
       }
-      setDefaultHost(tt) {
-        this.makeDefault = tt
+      setDefaultHost(rr) {
+        this.makeDefault = rr
       }
       current() {
         if (null === this.host) {
@@ -529,14 +310,14 @@ export const modules = {
         }
         return this.host
       }
-      openMob(tt) {
-        return new Ut(this.current().openMob(tt))
+      openMob(rr) {
+        return new dr(this.current().openMob(rr))
       }
-      openPet(tt) {
-        return new Ut(this.current().openPet(tt))
+      openPet(rr) {
+        return new dr(this.current().openPet(rr))
       }
-      openMobLineup(tt) {
-        return new Ut(this.current().openMobLineup(tt))
+      openMobLineup(rr) {
+        return new dr(this.current().openMobLineup(rr))
       }
       client() {
         return this.current().client
@@ -544,546 +325,724 @@ export const modules = {
       sharesCharacter() {
         return !0 === this.current().sharesCharacter
       }
-      openCharacter(tt, pt) {
-        return new Gt(this.current().openCharacter(tt, pt))
+      openCharacter(rr, Wr) {
+        return new Rr(this.current().openCharacter(rr, Wr))
       }
     }
   },
-  43588: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      reportShaderPackCouldntRun: () => mt,
-      reportShaderPackFailedInGame: () => Tt,
-      reportShaderPackSession: () => Ot
+  42062: (rr, Wr, or) => {
+    or.r(Wr), or.d(Wr, {
+      reportShaderPackCouldntRun: () => nr,
+      reportShaderPackFailedInGame: () => Sr,
+      reportShaderPackSession: () => Er
     });
-    var Lt = ht(707),
-      Rt = ht(856),
-      At = ht(1809),
-      bt = ht(2215),
-      Ut = ht(1823),
-      Gt = ht(40510),
-      et = ht(1036),
-      kt = ht(5186);
+    var mr = or(684),
+      xr = or(852),
+      Vr = or(1780),
+      Zr = or(2136),
+      dr = or(1793),
+      Rr = or(40251),
+      gr = or(1135),
+      Xr = or(5189);
 
-    function mt(tt) {
-      (0, bt.reportClientError)("matchmake_failed", tt, Lt.k[Lt.k.SHADER_PACK])
+    function nr(rr) {
+      (0, Zr.reportClientError)("matchmake_failed", rr, mr.m[mr.m.SHADER_PACK])
     }
 
-    function Tt() {
-      mt("shaderPack:failedToCompile"), kt.shaderPackPage.loadActive().then((async tt => {
-        if (null !== tt && void 0 !== tt && tt.presetCopy) {
+    function Sr() {
+      nr("shaderPack:failedToCompile"), Xr.shaderPackPage.loadActive().then((async rr => {
+        if (null !== rr && void 0 !== rr && rr.presetCopy) {
           const {
-            turnOffFailedPreset: pt
-          } = await ht.e(162).then((() => ht(9023)));
-          await pt(tt.presetCopy)
+            turnOffFailedPreset: Wr
+          } = await or.e(170).then((() => or(8864)));
+          await Wr(rr.presetCopy)
         }
-      })).catch((tt => {
-        console.error("Failed to turn off the shader pack preset", tt)
+      })).catch((rr => {
+        console.error("Failed to turn off the shader pack preset", rr)
       }))
     }
-    async function Ot(tt, pt) {
-      var ht;
-      const Lt = null === (ht = await kt.shaderPackPage.preload()) || void 0 === ht ? void 0 : ht.listing,
-        bt = (0, Gt.b)();
-      Lt && null !== bt && await Ut.d.reportShaderPackSession(tt, {
-        packId: Lt.packId,
-        sourceHash: Lt.sourceHash,
-        game: (0, At.g)(pt, Rt.x, "other"),
-        playSessionId: bt,
-        visitSessionId: (0, et.getVisitSessionId)()
+    async function Er(rr, Wr) {
+      var or;
+      const mr = null === (or = await Xr.shaderPackPage.preload()) || void 0 === or ? void 0 : or.listing,
+        Zr = (0, Rr.e)();
+      mr && null !== Zr && await dr.e.reportShaderPackSession(rr, {
+        packId: mr.packId,
+        sourceHash: mr.sourceHash,
+        game: (0, Vr.c)(Wr, xr.v, "other"),
+        playSessionId: Zr,
+        visitSessionId: (0, gr.getVisitSessionId)()
       })
     }
   },
-  37357: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => At
+  11572: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Rr,
+      f: () => Zr,
+      h: () => dr,
+      j: () => Vr
     });
-    var Lt = ht(1532);
+    let mr = Promise.resolve(),
+      xr = !1;
 
-    function Rt() {
-      var tt, pt;
-      return null !== (tt = null === (pt = screen.orientation) || void 0 === pt ? void 0 : pt.type) && void 0 !== tt ? tt : innerWidth > innerHeight ? "landscape" : "portrait"
+    function Vr(rr) {
+      mr = rr, xr = !1;
+      const Wr = () => {
+        mr === rr && (xr = !1)
+      };
+      rr.then(Wr, Wr)
     }
-    const At = new class {
-      constructor() {
-        this.holding = !1, this.heldOrientation = "", this.releaseTimer = void 0, this.longHoldTimer = void 0, this.resizers = new Set, this.releaseWhenShown = () => {
-          document.hidden || (document.removeEventListener("visibilitychange", this.releaseWhenShown), this.release())
-        }
-      }
-      isHeld() {
-        return this.holding && Rt() !== this.heldOrientation && (this.holding = !1), this.holding
-      }
-      hold() {
-        this.heldOrientation = Rt(), this.holding = !0, clearTimeout(this.releaseTimer), document.removeEventListener("visibilitychange", this.releaseWhenShown), clearTimeout(this.longHoldTimer), this.longHoldTimer = setTimeout((() => {
-          this.holding && (0, Lt.Nf)(new Error("Game view size held for 60 s"))
-        }), 6e4)
-      }
-      release() {
-        clearTimeout(this.longHoldTimer), this.releaseTimer = setTimeout((() => {
-          if (document.hidden) document.addEventListener("visibilitychange", this.releaseWhenShown);
-          else {
-            this.holding = !1;
-            for (const tt of this.resizers) tt()
-          }
-        }), 1e3)
-      }
-      heldSizer(tt) {
-        let pt = !1;
-        return () => {
-          if (pt && this.isHeld()) return null;
-          const ht = tt();
-          return pt ||= null !== ht, ht
-        }
-      }
-      onRelease(tt) {
-        return this.resizers.add(tt), () => {
-          this.resizers.delete(tt)
-        }
-      }
+
+    function Zr() {
+      return mr
+    }
+
+    function dr() {
+      xr = !0
+    }
+
+    function Rr() {
+      return xr
     }
   },
-  11651: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => Gt,
-      e: () => bt,
-      g: () => Ut,
-      i: () => At
+  40260: (rr, Wr, or) => {
+    or.d(Wr, {
+      d: () => Zr,
+      h: () => Vr,
+      j: () => dr
     });
-    let Lt = Promise.resolve(),
-      Rt = !1;
+    let mr = 0;
+    const xr = new Set;
 
-    function At(tt) {
-      Lt = tt, Rt = !1;
-      const pt = () => {
-        Lt === tt && (Rt = !1)
+    function Vr(rr) {
+      mr++;
+      const Wr = () => {
+        if (mr--, 0 === mr)
+          for (const rr of [...xr]) rr()
       };
-      tt.then(pt, pt)
+      return rr.then(Wr, Wr), rr
     }
 
-    function bt() {
-      return Lt
+    function Zr() {
+      return mr > 0
     }
 
-    function Ut() {
-      Rt = !0
-    }
-
-    function Gt() {
-      return Rt
-    }
-  },
-  40515: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => bt,
-      d: () => At,
-      f: () => Ut
-    });
-    let Lt = 0;
-    const Rt = new Set;
-
-    function At(tt) {
-      Lt++;
-      const pt = () => {
-        if (Lt--, 0 === Lt)
-          for (const tt of [...Rt]) tt()
-      };
-      return tt.then(pt, pt), tt
-    }
-
-    function bt() {
-      return Lt > 0
-    }
-
-    function Ut(tt) {
-      return new Promise((pt => {
-        let ht = !1;
-        const At = () => {
-            ht || (ht = !0, clearTimeout(bt), Rt.delete(At), setTimeout(pt, 0))
+    function dr(rr) {
+      return new Promise((Wr => {
+        let or = !1;
+        const Vr = () => {
+            or || (or = !0, clearTimeout(Zr), xr.delete(Vr), setTimeout(Wr, 0))
           },
-          bt = setTimeout(At, tt);
-        0 !== Lt ? Rt.add(At) : At()
+          Zr = setTimeout(Vr, rr);
+        0 !== mr ? xr.add(Vr) : Vr()
       }))
     }
   },
-  40496: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => bt,
-      f: () => At
+  40241: (rr, Wr, or) => {
+    or.d(Wr, {
+      d: () => Zr,
+      f: () => Vr
     });
-    const Lt = 2;
+    const mr = 2;
 
-    function Rt(tt) {
-      var pt;
-      return !0 !== (null === tt || void 0 === tt ? void 0 : tt.saveData) && !/2g$/.test(null !== (pt = null === tt || void 0 === tt ? void 0 : tt.effectiveType) && void 0 !== pt ? pt : "")
+    function xr(rr) {
+      var Wr;
+      return !0 !== (null === rr || void 0 === rr ? void 0 : rr.saveData) && !/2g$/.test(null !== (Wr = null === rr || void 0 === rr ? void 0 : rr.effectiveType) && void 0 !== Wr ? Wr : "")
     }
 
-    function At() {
-      return Rt(navigator.connection)
+    function Vr() {
+      return xr(navigator.connection)
     }
 
-    function bt() {
-      return tt = navigator.connection, pt = navigator.hardwareConcurrency, void 0 !== tt && Rt(tt) && "cellular" !== tt.type && void 0 !== pt && pt > 0 && pt <= Lt;
-      var tt, pt
+    function Zr() {
+      return rr = navigator.connection, Wr = navigator.hardwareConcurrency, void 0 !== rr && xr(rr) && "cellular" !== rr.type && void 0 !== Wr && Wr > 0 && Wr <= mr;
+      var rr, Wr
     }
   },
-  45648: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => Ut,
-      c: () => et,
-      g: () => Gt
+  42070: (rr, Wr, or) => {
+    or.d(Wr, {
+      d: () => Sr,
+      f: () => Xr
     });
-    var Lt = ht(2187);
-    const Rt = 33177600,
-      At = 3e4;
-    let bt = !1;
+    var mr = or(860),
+      xr = or(2208),
+      Vr = or(1354),
+      Zr = or(11519);
+    const dr = [250, 500, 1e3, 2e3, 1250],
+      Rr = 406;
 
-    function Ut(tt, pt, ht) {
-      let Lt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+    function gr(rr) {
+      if ("object" !== typeof rr || null === rr) return !1;
       const {
-        scale: Ut = 1,
-        type: Gt = "image/png",
-        quality: et
-      } = Lt;
-      return tt.lm() ? bt ? Promise.reject(new Error("A screenshot is already being taken")) : (bt = !0, new Promise(((Lt, kt) => {
-        let mt, Tt = 2,
-          Ot = null;
-        const rt = () => {
-          var pt;
-          bt = !1, null === (pt = Ot) || void 0 === pt || pt(), clearTimeout(mt);
-          try {
-            tt.restoreSize()
-          } catch (ht) {
-            console.error("A screenshot couldn't size the canvas back", ht)
+        code: Wr,
+        message: or
+      } = rr, xr = mr.b.duplicateLobbyNameError;
+      return (Wr === xr.code || Wr === Rr) && (or === xr.text || or === xr.text + mr.j)
+    }
+    async function Xr(rr, Wr) {
+      let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : xr.e;
+      for (let xr = 0;; xr++) {
+        let Zr;
+        (0, Vr.t)(Wr);
+        try {
+          return await rr()
+        } catch (mr) {
+          if (Zr = dr[xr], void 0 === Zr || !gr(mr)) throw mr
+        }
+        await or(Zr, Wr)
+      }
+    }
+    const nr = new Set([mr.b.duplicateLobbyNameError.code, mr.b.lobbyCantBeCreated.code, mr.b.roomDisposedEarlyError.code, mr.b.roomDisposedLateError.code, mr.b.serverRoomLimitReached.code]);
+
+    function Sr(rr) {
+      if (gr(rr)) return !0;
+      const Wr = (0, Zr.j)(rr);
+      return "number" === typeof Wr && nr.has(Wr)
+    }
+  },
+  11511: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => gr,
+      c: () => Rr
+    });
+    var mr = or(423);
+
+    function xr(rr) {
+      if (!rr.startsWith("{")) return rr;
+      let Wr;
+      try {
+        Wr = JSON.parse(rr)
+      } catch {
+        return rr
+      }
+      return function(rr) {
+        if (null === (0, mr.$d)(rr)) return !1;
+        const {
+          params: Wr
+        } = rr;
+        return void 0 === Wr || "object" === typeof Wr && null !== Wr && Object.values(Wr).every((rr => "string" === typeof rr))
+      }(Wr) ? Wr : rr
+    }
+    var Vr = or(1329),
+      Zr = or(1383);
+
+    function dr(rr) {
+      return (0, Vr.s)(Zr.h.get().getCurrentLanguageCode(), rr.translationKey, rr.params)
+    }
+
+    function Rr(rr) {
+      const Wr = xr(rr);
+      return "string" === typeof Wr ? Wr : dr(Wr)
+    }
+
+    function gr(rr) {
+      const Wr = xr(rr);
+      return "string" === typeof Wr ? Wr : dr({
+        translationKey: "moderation:kicked",
+        params: {
+          reason: dr(Wr)
+        }
+      })
+    }
+  },
+  40244: (rr, Wr, or) => {
+    or.d(Wr, {
+      d: () => Qr,
+      h: () => Fr
+    });
+    var mr = or(707),
+      xr = or(128),
+      Vr = or(971),
+      Zr = or(705),
+      dr = or(3656),
+      Rr = or(423),
+      gr = or(715),
+      Xr = or(2181),
+      nr = or(1459),
+      Sr = or(6264),
+      Er = or(103),
+      Br = or(773),
+      Nr = or(2083),
+      Ur = or(742),
+      zr = or(40251),
+      Dr = or(37),
+      pr = or(1135),
+      Kr = or(978),
+      Lr = or(39781),
+      lr = or(1587);
+
+    function Qr() {
+      var rr, Wr;
+      return [...null !== (rr = navigator.languages) && void 0 !== rr ? rr : [null !== (Wr = navigator.language) && void 0 !== Wr ? Wr : "none"], "en-Gb"]
+    }
+
+    function Fr(rr, Wr, or, Fr, ar) {
+      const Cr = (0, mr.l)(Wr) ? (0, mr.n)(Wr) : null,
+        Ar = rr.isLoggedIn() && void 0 !== (0, xr.d)(Vr.m, Br.siteUsed) ? (0, Kr.g)() : null,
+        {
+          review: fr
+        } = (0, lr.c)(),
+        wr = {
+          cookies: (0, Nr.getAllCookiesForGameNameWithVariation)(Wr),
+          isMobile: (0, Er.isMobile)(),
+          isUsingCustomGameTexturePack: null !== Cr && ar(Cr),
+          generalCookies: {
+            joinDiscord: !!Dr.g.getItem("DiscordPressed"),
+            newGo: Sr.d,
+            ...rr.getMetricsCookies(),
+            trafficCode: Fr,
+            compliance: Er.compliance
+          },
+          browserInfo: {
+            ua: window.navigator.userAgent,
+            name: (0, Er.getBrowserName)(),
+            version: (0, Er.getBrowserVersion)(),
+            platform: navigator.platform,
+            platformType: (0, Er.getPlatformType)(),
+            deviceType: (0, Ur.e)()
+          },
+          isLoggedIn: rr.isLoggedIn(),
+          lobbyName: or,
+          languages: Qr(),
+          version: Zr.b,
+          siteUsed: Br.siteUsed,
+          subsiteUsed: Br.subsiteUsed,
+          playSessionId: (0, zr.j)(Wr),
+          visitSessionId: (0, pr.getVisitSessionId)(),
+          clientReason: Xr.o.reason,
+          budgetBasis: (0, Lr.i)(),
+          utcOffsetMinutes: (0, dr.j)(),
+          ...null !== nr.l && {
+            diagClaim: nr.l.claimId
+          },
+          ...null !== Ar && {
+            webGpuLoss: Ar
+          },
+          ...null !== fr && {
+            review: fr
           }
         };
-        mt = setTimeout((() => {
-          rt(), kt(new Error("No frame was drawn to capture"))
-        }), At);
-        try {
-          const Lt = function(tt, pt, ht) {
-            const Lt = Math.max(1, tt),
-              At = Math.max(1, pt),
-              bt = Math.min(1, ht / Math.max(Lt, At), Math.sqrt(Rt / (Lt * At)));
-            return {
-              width: Math.max(1, Math.floor(Lt * bt)),
-              height: Math.max(1, Math.floor(At * bt))
-            }
-          }(pt, ht, tt.maxTextureSize);
-          tt.resize(Lt.width, Lt.height, Ut * Lt.width / Math.max(1, pt))
-        } catch (ft) {
-          return rt(), void kt(ft)
+      return null !== Cr && (0, Rr.Nc)(Cr) ? (wr.lobbyName = (0, mr.j)(Cr, (0, mr.m)(Wr), or), {
+        roomName: `classic_${gr.e}`,
+        joinOptions: wr
+      }) : {
+        roomName: Wr,
+        joinOptions: wr
+      }
+    }
+  },
+  37262: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Vr,
+      c: () => xr
+    });
+    let mr = null;
+
+    function xr() {
+      mr = performance.now()
+    }
+
+    function Vr() {
+      return mr
+    }
+  },
+  37307: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => dr,
+      d: () => Vr,
+      e: () => Zr
+    });
+    var mr = or(37284);
+    let xr = null;
+
+    function Vr(rr) {
+      xr = null === rr ? null : {
+        ...rr
+      }
+    }
+
+    function Zr(rr) {
+      return null === xr ? rr : {
+        horizontal: Math.min(rr.horizontal, xr.horizontal),
+        vertical: Math.min(rr.vertical, xr.vertical)
+      }
+    }
+
+    function dr(rr) {
+      const [Wr, or] = (0, mr.c)(rr);
+      return null === xr ? [Wr, or] : [Math.max(rr[0], Math.min(Wr, xr.horizontal)), Math.max(rr[1], Math.min(or, xr.vertical))]
+    }
+  },
+  42086: (rr, Wr, or) => {
+    or.d(Wr, {
+      A: () => tr,
+      D: () => Or,
+      H: () => Gr,
+      I: () => wr,
+      M: () => Hr,
+      N: () => qr,
+      P: () => hr,
+      e: () => ur,
+      f: () => Ir,
+      g: () => Ar,
+      k: () => Tr,
+      m: () => fr,
+      n: () => Cr,
+      p: () => er,
+      t: () => kr,
+      u: () => br,
+      w: () => cr,
+      y: () => yr
+    });
+    var mr = or(1667),
+      xr = or(25),
+      Vr = or(1432),
+      Zr = or(3903),
+      dr = or(7020),
+      Rr = or(6985),
+      gr = or(5767);
+    let Xr, nr = !1,
+      Sr = !1,
+      Er = !1,
+      Br = !1;
+    const Nr = 1300,
+      Ur = 3e3;
+    let zr = 0,
+      Dr = !1,
+      pr = !1,
+      Kr = 0;
+    const Lr = 2;
+    let lr = !1,
+      Qr = !1;
+    const Fr = new Set,
+      ar = new Set;
+
+    function Cr() {
+      return nr
+    }
+
+    function Ar() {
+      return pr
+    }
+
+    function fr() {
+      return Qr
+    }
+
+    function wr() {
+      return (0, Vr.x)() && !Qr
+    }
+
+    function Or(rr) {
+      let Wr = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+      if (rr !== Qr) {
+        Qr = rr;
+        for (const rr of [...ar]) rr(Qr);
+        Wr && qr()
+      }
+    }
+
+    function kr(rr) {
+      return ar.add(rr), () => {
+        ar.delete(rr)
+      }
+    }
+
+    function hr() {
+      (0, dr.h)(Zr.y.Menu, (0, Vr.x)() ? 0 : Zr.y.Menu)
+    }
+
+    function cr() {
+      pr = !1, Kr = 0, hr(), qr()
+    }
+
+    function br(rr) {
+      return Fr.add(rr), () => {
+        Fr.delete(rr)
+      }
+    }
+
+    function Gr(rr) {
+      Sr = !1, rr !== nr && (nr = rr, Br = !1, clearTimeout(Xr), Er = !nr && lr, nr ? (Dr = !1, pr = !1, Kr = 0) : wr() && !lr && (pr = !0), lr = !1, nr && !wr() && sr(), ir(), Er && qr())
+    }
+
+    function tr(rr) {
+      rr !== Dr && (Dr = rr, rr || qr())
+    }
+
+    function er() {
+      Sr = !1, Br || !0 !== (0, gr.k)() || (Br = !0, clearTimeout(Xr), Xr = setTimeout(vr, Nr))
+    }
+
+    function Ir() {
+      return (!Sr || performance.now() - zr > Ur) && (Sr = (0, Rr.N)().lockPointer(), zr = performance.now()), Sr
+    }
+
+    function vr() {
+      Mr() && Jr() && Ir()
+    }
+
+    function Mr() {
+      return wr() && !nr && !Dr && !(0, mr.k)()
+    }
+
+    function Jr() {
+      return Er && (!navigator.userAgent.includes("Firefox/") || Boolean(document.fullscreenElement)) || (0, gr.c)()
+    }
+
+    function qr() {
+      wr() ? Mr() && !pr && Jr() && Ir() : nr && !lr && sr()
+    }
+
+    function Hr() {
+      pr ? (0, gr.g)() ? Yr() : Kr = Lr : qr()
+    }
+
+    function ur() {
+      Kr > 0 && 0 === --Kr && Yr()
+    }
+
+    function Tr() {
+      Kr = 0
+    }
+
+    function Yr() {
+      Mr() && !0 === (0, gr.k)() && Ir()
+    }
+
+    function sr() {
+      lr = !0, (0, Rr.N)().unlockPointer()
+    }
+
+    function yr() {
+      Sr = !1, Er = !1, Br = !1, clearTimeout(Xr), Dr = !1, pr = !1, Kr = 0, lr = !1;
+      const rr = nr;
+      nr = !1, rr && ir()
+    }
+
+    function ir() {
+      for (const rr of [...Fr]) rr(nr);
+      xr.l.Un("pointerLockUpdate", nr)
+    }
+  },
+  40936: (rr, Wr, or) => {
+    or.d(Wr, {
+      c: () => Sr,
+      e: () => dr,
+      h: () => nr,
+      i: () => gr,
+      k: () => Zr,
+      o: () => Xr,
+      p: () => Rr
+    });
+    let mr = null,
+      xr = null,
+      Vr = null;
+
+    function Zr(rr) {
+      mr = rr
+    }
+
+    function dr() {
+      return mr
+    }
+
+    function Rr(rr) {
+      xr = rr
+    }
+
+    function gr() {
+      return xr
+    }
+
+    function Xr(rr) {
+      Vr = rr
+    }
+
+    function nr() {
+      return Vr
+    }
+
+    function Sr() {
+      var rr, Wr;
+      return !0 === (null === (rr = xr) || void 0 === rr || null === (Wr = rr.currentViewer) || void 0 === Wr ? void 0 : Wr.inPlayback)
+    }
+  },
+  6985: (rr, Wr, or) => {
+    or.d(Wr, {
+      D: () => Lr,
+      E: () => Cr,
+      G: () => Ar,
+      H: () => fr,
+      J: () => Dr,
+      K: () => Zr,
+      N: () => dr,
+      Q: () => ar,
+      e: () => Fr,
+      i: () => Kr,
+      l: () => Or,
+      n: () => wr,
+      r: () => zr,
+      v: () => lr,
+      z: () => pr
+    });
+    var mr = or(6992);
+    const xr = {
+      lockPointer: () => !1,
+      unlockPointer: () => {},
+      leaveGame: () => {}
+    };
+    let Vr = xr;
+
+    function Zr(rr) {
+      Vr = null !== rr && void 0 !== rr ? rr : xr
+    }
+
+    function dr() {
+      return Vr
+    }
+    const Rr = new Set,
+      gr = new Set;
+    let Xr = -1;
+    const nr = new Set,
+      Sr = new Set;
+    let Er = 0,
+      Br = 0;
+    const Nr = new Set,
+      Ur = new Set;
+
+    function zr(rr) {
+      return Rr.add(rr), () => {
+        Rr.delete(rr)
+      }
+    }
+
+    function Dr(rr, Wr) {
+      for (const mr of Rr) try {
+        mr(rr)
+      } catch (or) {
+        Wr(or)
+      }
+    }
+
+    function pr(rr) {
+      return gr.add(rr), () => {
+        gr.delete(rr)
+      }
+    }
+
+    function Kr(rr, Wr) {
+      const or = Xr < 0 ? 0 : rr - Xr;
+      Xr = rr;
+      for (const xr of gr) try {
+        xr(or)
+      } catch (mr) {
+        Wr(mr)
+      }
+    }
+
+    function Lr(rr) {
+      return nr.add(rr), () => {
+        nr.delete(rr)
+      }
+    }
+
+    function lr(rr) {
+      return Sr.add(rr), () => {
+        Sr.delete(rr)
+      }
+    }
+    let Qr = 0;
+
+    function Fr(rr) {
+      Qr += rr
+    }
+
+    function ar() {
+      const rr = Qr;
+      return Qr = 0, rr
+    }
+
+    function Cr(rr) {
+      return Nr.add(rr), () => {
+        Nr.delete(rr)
+      }
+    }
+
+    function Ar(rr) {
+      return Ur.add(rr), () => {
+        Ur.delete(rr)
+      }
+    }
+
+    function fr() {
+      Er = 0, Br = 0, Xr = -1
+    }
+
+    function wr(rr, Wr) {
+      if ("paced" === rr) return Br += Wr, null;
+      if ("drawn" !== rr && "skipped" !== rr) return null;
+      const or = Wr + Br;
+      return Br = 0, or
+    }
+
+    function Or(rr, Wr, or, xr) {
+      const Vr = (0, mr.i)(Wr),
+        Zr = rr > 0 ? performance.now() : 0;
+      for (let mr = 0; mr < rr; mr++)
+        for (const rr of Nr) try {
+          rr()
+        } catch (dr) {
+          xr(dr)
         }
-        Ot = tt.onFrameDrawn((() => {
-          if (Tt--, Tt > 0) return;
-          const {
-            canvas: pt
-          } = tt, ht = {
-            width: pt.width,
-            height: pt.height
-          };
-          try {
-            "toBlob" in pt ? pt.toBlob((tt => {
-              tt ? Lt({
-                blob: tt,
-                ...ht
-              }) : kt(new Error("The canvas gave no image"))
-            }), Gt, et) : pt.convertToBlob({
-              type: Gt,
-              quality: et
-            }).then((tt => {
-              Lt({
-                blob: tt,
-                ...ht
-              })
-            }), kt)
-          } catch (ft) {
-            kt(ft)
-          } finally {
-            rt()
-          }
-        }))
-      }))) : Promise.reject(new Error("Screenshots need a game to be running"))
-    }
-
-    function Gt(tt) {
-      return tt.lm() ? new Promise(((pt, ht) => {
-        let Lt;
-        const Rt = tt.onFrameDrawn((() => {
-          Rt(), clearTimeout(Lt), createImageBitmap(tt.canvas).then(pt, ht)
-        }));
-        Lt = setTimeout((() => {
-          Rt(), ht(new Error("No frame was drawn to take"))
-        }), At)
-      })) : Promise.reject(new Error("No game is drawing"))
-    }
-    async function et(tt, pt, ht) {
-      try {
-        const Rt = await Ut(tt, pt, ht);
-        (0, Lt.b)(Rt.blob, `bloxd-screenshot-${Rt.width}x${Rt.height}-${Date.now()}.png`)
-      } catch (Rt) {
-        console.error("Error taking screenshot:", Rt)
+      if (rr > 0 && Fr(performance.now() - Zr), null !== or) {
+        for (const rr of nr) try {
+          rr(or)
+        } catch (dr) {
+          xr(dr)
+        }
+        Er += or
+      }
+      if ("drawn" === Wr) {
+        const rr = Er;
+        Er = 0;
+        for (const Wr of Sr) try {
+          Wr(rr)
+        } catch (dr) {
+          xr(dr)
+        }
+      }
+      for (const mr of Ur) try {
+        mr(rr, Vr)
+      } catch (dr) {
+        xr(dr)
       }
     }
   },
-  41887: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => Lt
+  41977: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Rr
     });
-    const Lt = {
-      noaReady: null,
-      chunkRequested: null,
-      beforeServerListeners: null,
-      wasmNetReady: null,
-      wasmSessionReady: null,
-      serverSilenceExcused: null
-    }
-  },
-  43538: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => bt
-    });
-    var Lt = ht(424),
-      Rt = ht(781),
-      At = ht(39);
+    var mr = or(41982),
+      xr = or(40599);
 
-    function bt() {
-      At.g.setItem(Lt.Rb, At.g.getItem(Lt.Rb) + 1), (0, Rt.is99NightsCrazyGamesBundle)() && At.g.setItem(Lt.Ob, At.g.getItem(Lt.Ob) + 1)
-    }
-  },
-  37318: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => At,
-      f: () => Rt
-    });
-    let Lt = null;
-
-    function Rt() {
-      Lt = performance.now()
-    }
-
-    function At() {
-      return Lt
-    }
-  },
-  45553: (tt, pt, ht) => {
-    ht.d(pt, {
-      B: () => Pt,
-      C: () => ut,
-      F: () => Et,
-      J: () => Ft,
-      M: () => st,
-      Q: () => gt,
-      R: () => Xt,
-      U: () => xt,
-      V: () => wt,
-      X: () => Wt,
-      b: () => Ht,
-      e: () => vt,
-      h: () => jt,
-      l: () => Vt,
-      m: () => lt,
-      q: () => Ct,
-      t: () => nt,
-      x: () => dt
-    });
-    var Lt = ht(1702),
-      Rt = ht(26),
-      At = ht(1516),
-      bt = ht(3914),
-      Ut = ht(7160),
-      Gt = ht(7131),
-      et = ht(5833);
-    let kt, mt = !1,
-      Tt = !1,
-      Ot = !1,
-      rt = !1;
-    const ft = 1300,
-      Kt = 3e3;
-    let it = 0,
-      qt = !1,
-      ot = !1,
-      It = 0;
-    const Qt = 2;
-    let Yt = !1,
-      Bt = !1;
-    const Dt = new Set,
-      Mt = new Set;
-
-    function Ct() {
-      return mt
-    }
-
-    function jt() {
-      return ot
-    }
-
-    function lt() {
-      return Bt
-    }
-
-    function Xt() {
-      return (0, At.A)() && !Bt
-    }
-
-    function st(tt) {
-      let pt = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-      if (tt !== Bt) {
-        Bt = tt;
-        for (const tt of [...Mt]) tt(Bt);
-        pt && wt()
-      }
-    }
-
-    function dt(tt) {
-      return Mt.add(tt), () => {
-        Mt.delete(tt)
-      }
-    }
-
-    function Wt() {
-      (0, Ut.h)(bt.w.Menu, (0, At.A)() ? 0 : bt.w.Menu)
-    }
-
-    function ut() {
-      ot = !1, It = 0, Wt(), wt()
-    }
-
-    function Pt(tt) {
-      return Dt.add(tt), () => {
-        Dt.delete(tt)
-      }
-    }
-
-    function gt(tt) {
-      Tt = !1, tt !== mt && (mt = tt, rt = !1, clearTimeout(kt), Ot = !mt && Yt, mt ? (qt = !1, ot = !1, It = 0) : Xt() && !Yt && (ot = !0), Yt = !1, mt && !Xt() && zt(), St(), Ot && wt())
-    }
-
-    function Ft(tt) {
-      tt !== qt && (qt = tt, tt || wt())
-    }
-
-    function nt() {
-      Tt = !1, rt || !0 !== (0, et.i)() || (rt = !0, clearTimeout(kt), kt = setTimeout(Zt, ft))
-    }
-
-    function vt() {
-      return (!Tt || performance.now() - it > Kt) && (Tt = (0, Gt.K)().lockPointer(), it = performance.now()), Tt
-    }
-
-    function Zt() {
-      yt() && Nt() && vt()
-    }
-
-    function yt() {
-      return Xt() && !mt && !qt && !(0, Lt.j)()
-    }
-
-    function Nt() {
-      return Ot && (!navigator.userAgent.includes("Firefox/") || Boolean(document.fullscreenElement)) || (0, et.c)()
-    }
-
-    function wt() {
-      Xt() ? yt() && !ot && Nt() && vt() : mt && !Yt && zt()
-    }
-
-    function xt() {
-      ot ? (0, et.f)() ? ct() : It = Qt : wt()
-    }
-
-    function Ht() {
-      It > 0 && 0 === --It && ct()
-    }
-
-    function Vt() {
-      It = 0
-    }
-
-    function ct() {
-      yt() && !0 === (0, et.i)() && vt()
-    }
-
-    function zt() {
-      Yt = !0, (0, Gt.K)().unlockPointer()
-    }
-
-    function Et() {
-      Tt = !1, Ot = !1, rt = !1, clearTimeout(kt), qt = !1, ot = !1, It = 0, Yt = !1;
-      const tt = mt;
-      mt = !1, tt && St()
-    }
-
-    function St() {
-      for (const tt of [...Dt]) tt(mt);
-      Rt.m.bm("pointerLockUpdate", mt)
-    }
-  },
-  44344: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => Tt,
-      h: () => Ut,
-      k: () => mt,
-      m: () => et,
-      n: () => bt,
-      q: () => kt,
-      s: () => Gt
-    });
-    let Lt = null,
-      Rt = null,
-      At = null;
-
-    function bt(tt) {
-      Lt = tt
-    }
-
-    function Ut() {
-      return Lt
-    }
-
-    function Gt(tt) {
-      Rt = tt
-    }
-
-    function et() {
-      return Rt
-    }
-
-    function kt(tt) {
-      At = tt
-    }
-
-    function mt() {
-      return At
-    }
-
-    function Tt() {
-      var tt, pt;
-      return !0 === (null === (tt = Rt) || void 0 === tt || null === (pt = tt.currentViewer) || void 0 === pt ? void 0 : pt.inPlayback)
-    }
-  },
-  45473: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => Gt
-    });
-    var Lt = ht(44228),
-      Rt = ht(40909);
-
-    function At(tt) {
+    function Vr(rr) {
       return {
-        current: () => tt,
+        current: () => rr,
         watch: () => () => {}
       }
     }
 
-    function bt() {}
-    const Ut = Object.freeze([0, 0, 0]),
-      Gt = {
+    function Zr() {}
+    const dr = Object.freeze([0, 0, 0]),
+      Rr = {
         states: {
-          health: At({
+          health: Vr({
             health: null,
             maxHealth: null,
             shield: null,
             maxShield: null
           }),
-          inventory: At({
+          inventory: Vr({
             player: [],
             chestOrCreative: [],
             chest: null,
@@ -1091,58 +1050,58 @@ export const modules = {
             selectedSlot: 0,
             freeSlots: 0
           }),
-          hotbar: At({
+          hotbar: Vr({
             items: [],
             ammo: 0,
             selectedSlot: null
           }),
-          stationItems: At({
+          stationItems: Vr({
             enchantable: {},
             salvageable: {}
           }),
-          itemInfo: At({}),
-          creativeVisibility: At({
+          itemInfo: Vr({}),
+          creativeVisibility: Vr({
             publicLobby: !1,
             shownInGame: {}
           }),
-          aura: At(null),
-          heldItemAim: At({
+          aura: Vr(null),
+          heldItemAim: Vr({
             gun: !1,
             aimable: !1,
             chargeName: null
           }),
-          crouching: At(!1),
-          gliderBoostFuel: At(0),
-          flight: At({
+          crouching: Vr(!1),
+          gliderBoostFuel: Vr(0),
+          flight: Vr({
             canFly: !1,
             flying: !1
           }),
-          crafting: At({
+          crafting: Vr({
             focus: null,
             recipes: [],
             detail: null
           }),
-          players: At({
+          players: Vr({
             ids: [],
             byId: {},
             localId: null
           }),
-          lobbyLeaderboardRows: At({}),
-          fullInventory: At(!1),
-          crosshairTarget: At({
+          lobbyLeaderboardRows: Vr({}),
+          fullInventory: Vr(!1),
+          crosshairTarget: Vr({
             interactPrompt: null,
             blockText: null,
             neededTool: null
           }),
-          localPlayerAlive: At(!0),
-          freeCamera: At({
+          localPlayerAlive: Vr(!0),
+          freeCamera: Vr({
             allowed: !1,
             movesFly: !1
           }),
-          replay: At(null),
-          replayEdits: At(null),
-          replayRecorder: At(Rt.c),
-          replayVideoExporting: At(!1)
+          replay: Vr(null),
+          replayEdits: Vr(null),
+          replayRecorder: Vr(xr.c),
+          replayVideoExporting: Vr(!1)
         },
         events: {
           hotbarSlotRequested: {
@@ -1207,89 +1166,89 @@ export const modules = {
           }
         },
         commands: {
-          selectHotbarSlot: bt,
+          selectHotbarSlot: Zr,
           removeInventoryItem: () => !1,
           swapInventorySlots: () => !1,
           moveInventoryItem: () => !1,
           quickMoveInventoryItem: () => null,
-          closeChest: bt,
-          setInventoryOpen: bt,
-          changeIronChestPasskey: bt,
-          dragReplayCamera: bt,
-          applyTemporaryThirdPerson: bt,
-          holdEmoteWheel: bt,
-          recordFlyingMiddleText: bt,
-          focusCrafting: bt,
+          closeChest: Zr,
+          setInventoryOpen: Zr,
+          changeIronChestPasskey: Zr,
+          dragReplayCamera: Zr,
+          applyTemporaryThirdPerson: Zr,
+          holdEmoteWheel: Zr,
+          recordFlyingMiddleText: Zr,
+          focusCrafting: Zr,
           craftRecipe: () => ({
-            cG: 0,
-            xk: null,
+            Eg: 0,
+            EX: null,
             amountAddedToSlot: 0
           }),
           salvageItem: () => !1,
-          enchantItem: bt,
-          setShopOpen: bt,
-          buyShopItem: bt,
-          saveBedwarsQuickBuy: bt,
-          lobbyManage: bt,
+          enchantItem: Zr,
+          setShopOpen: Zr,
+          buyShopItem: Zr,
+          saveBedwarsQuickBuy: Zr,
+          lobbyManage: Zr,
           sendChatMessage: () => !1,
-          ignorePlayer: bt,
-          reportPlayer: bt,
-          reportWorldCodeChat: bt,
-          requestDiscordReportKey: bt,
-          reportLobbyOrGame: bt,
-          playEmote: bt,
-          updateMyCosmetic: bt,
-          writeOnBoard: bt,
-          writeBook: bt,
-          writeNameTag: bt,
-          setCustomLobbyBlock: bt,
-          openIronChest: bt,
-          sendCodeCollab: bt,
-          clickCodeBlock: bt,
-          bindCustomButtonKeys: bt,
-          pressCustomButton: bt,
-          moveReplayFreecam: bt,
-          holdReplayFreecamVertical: bt,
-          respawn: bt,
-          wakeUp: bt,
-          requestLeaderboard: bt,
-          completeTask: bt,
-          setServerCookie: bt,
-          achievementRequest: bt,
-          answerUiRequest: bt,
-          chooseRewardedAd: bt,
-          setCameraZoom: bt,
-          setFreeCameraMovesFly: bt,
-          setBlockHighlight: bt,
-          setCrosshairInteractPrompt: bt,
-          setLookSensitivity: bt,
-          replayAction: bt,
-          setReplayPlaying: bt,
-          seekReplay: bt,
-          setReplayCameraMode: bt,
-          syncReplayCameraMode: bt,
-          setReplayCameraKeyframe: bt,
-          moveReplayCameraKeyframe: bt,
-          deleteReplayCameraKeyframes: bt,
-          setReplayPlaybackMark: bt,
+          ignorePlayer: Zr,
+          reportPlayer: Zr,
+          reportWorldCodeChat: Zr,
+          requestDiscordReportKey: Zr,
+          reportLobbyOrGame: Zr,
+          playEmote: Zr,
+          updateMyCosmetic: Zr,
+          writeOnBoard: Zr,
+          writeBook: Zr,
+          writeNameTag: Zr,
+          setCustomLobbyBlock: Zr,
+          openIronChest: Zr,
+          sendCodeCollab: Zr,
+          clickCodeBlock: Zr,
+          bindCustomButtonKeys: Zr,
+          pressCustomButton: Zr,
+          moveReplayFreecam: Zr,
+          holdReplayFreecamVertical: Zr,
+          respawn: Zr,
+          wakeUp: Zr,
+          requestLeaderboard: Zr,
+          completeTask: Zr,
+          setServerCookie: Zr,
+          achievementRequest: Zr,
+          answerUiRequest: Zr,
+          chooseRewardedAd: Zr,
+          setCameraZoom: Zr,
+          setFreeCameraMovesFly: Zr,
+          setBlockHighlight: Zr,
+          setCrosshairInteractPrompt: Zr,
+          setLookSensitivity: Zr,
+          replayAction: Zr,
+          setReplayPlaying: Zr,
+          seekReplay: Zr,
+          setReplayCameraMode: Zr,
+          syncReplayCameraMode: Zr,
+          setReplayCameraKeyframe: Zr,
+          moveReplayCameraKeyframe: Zr,
+          deleteReplayCameraKeyframes: Zr,
+          setReplayPlaybackMark: Zr,
           cropReplay: () => !1,
-          holdReplayForShaderPackFailure: bt,
-          exportReplayVideo: bt,
-          toggleRecording: bt,
-          saveClip: bt,
-          setRecorderPrefs: bt,
-          setReplayViewerOpen: bt
+          holdReplayForShaderPackFailure: Zr,
+          exportReplayVideo: Zr,
+          toggleRecording: Zr,
+          saveClip: Zr,
+          setRecorderPrefs: Zr,
+          setReplayViewerOpen: Zr
         },
         queries: {
           enchantingOffer: () => ({
             perks: [],
             options: []
           }),
-          worldCodeAiChunk: () => Lt.d,
-          worldCodeAiGameState: () => Lt.f
+          worldCodeAiChunk: () => mr.d,
+          worldCodeAiGameState: () => mr.h
         },
         lookups: {
-          localPos: () => Ut,
+          localPos: () => dr,
           targetedBlockPos: () => null,
           blockAtViewPoint: () => null,
           momentumFrac: () => 0,
@@ -1307,61 +1266,350 @@ export const modules = {
         }
       }
   },
-  7150: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => Gt,
-      d: () => At,
-      f: () => Ut
+  7016: (rr, Wr, or) => {
+    or.d(Wr, {
+      d: () => xr,
+      e: () => Vr,
+      g: () => Zr,
+      k: () => mr,
+      o: () => dr
     });
-    var Lt = ht(3914),
-      Rt = ht(7153);
+    const mr = {
+        Mouse1: 1,
+        Mouse2: 2,
+        Mouse3: 3,
+        "Alt+Left Click": 4,
+        F2: 5,
+        F4: 6,
+        F5: 7,
+        F8: 8,
+        F9: 9,
+        Digit0: 10,
+        Digit1: 11,
+        Digit2: 12,
+        Digit3: 13,
+        Digit4: 14,
+        Digit5: 15,
+        Digit6: 16,
+        Digit7: 17,
+        Digit8: 18,
+        Digit9: 19,
+        KeyQ: 20,
+        KeyW: 21,
+        KeyE: 22,
+        KeyR: 23,
+        KeyT: 24,
+        KeyY: 25,
+        KeyU: 26,
+        KeyI: 27,
+        KeyO: 28,
+        KeyP: 29,
+        KeyA: 30,
+        KeyS: 31,
+        KeyD: 32,
+        KeyF: 33,
+        KeyG: 34,
+        KeyH: 35,
+        KeyJ: 36,
+        KeyK: 37,
+        KeyL: 38,
+        KeyZ: 39,
+        KeyX: 40,
+        KeyC: 41,
+        KeyV: 42,
+        KeyB: 43,
+        KeyN: 44,
+        KeyM: 45,
+        ArrowUp: 46,
+        ArrowLeft: 47,
+        ArrowRight: 48,
+        ArrowDown: 49,
+        ShiftLeft: 50,
+        ShiftRight: 51,
+        ControlLeft: 52,
+        ControlRight: 53,
+        Minus: 54,
+        Equal: 55,
+        BracketLeft: 56,
+        BracketRight: 57,
+        Tab: 58,
+        Space: 59,
+        CapsLock: 60,
+        Backslash: 61,
+        IntlBackslash: 62,
+        PageUp: 63,
+        PageDown: 64,
+        Backquote: 65,
+        Comma: 66,
+        IntlRo: 67,
+        IntlYen: 68,
+        Period: 69,
+        Quote: 70,
+        Semicolon: 71,
+        Slash: 72,
+        AltLeft: 73,
+        AltRight: 74,
+        Backspace: 75,
+        ContextMenu: 76,
+        Enter: 77,
+        MetaLeft: 78,
+        MetaRight: 79,
+        Convert: 80,
+        KanaMode: 81,
+        Lang1: 82,
+        Lang2: 83,
+        Lang3: 84,
+        Lang4: 85,
+        Lang5: 86,
+        NonConvert: 87,
+        Delete: 88,
+        End: 89,
+        Help: 90,
+        Home: 91,
+        Insert: 92,
+        NumLock: 93,
+        Numpad0: 94,
+        Numpad1: 95,
+        Numpad2: 96,
+        Numpad3: 97,
+        Numpad4: 98,
+        Numpad5: 99,
+        Numpad6: 100,
+        Numpad7: 101,
+        Numpad8: 102,
+        Numpad9: 103,
+        NumpadAdd: 104,
+        NumpadBackspace: 105,
+        NumpadClear: 106,
+        NumpadClearEntry: 107,
+        NumpadComma: 108,
+        NumpadDecimal: 109,
+        NumpadDivide: 110,
+        NumpadEnter: 111,
+        NumpadEqual: 112,
+        NumpadHash: 113,
+        NumpadMemoryAdd: 114,
+        NumpadMemoryClear: 115,
+        NumpadMemoryRecall: 116,
+        NumpadMemoryStore: 117,
+        NumpadMemorySubtract: 118,
+        NumpadMultiply: 119,
+        NumpadParenLeft: 120,
+        NumpadParenRight: 121,
+        NumpadStar: 122,
+        NumpadSubtract: 123,
+        Escape: 124,
+        F1: 125,
+        F3: 126,
+        F6: 127,
+        F7: 128,
+        F10: 129,
+        F11: 130,
+        F12: 131,
+        F13: 132,
+        F14: 133,
+        F15: 134,
+        F16: 135,
+        F17: 136,
+        F18: 137,
+        F19: 138,
+        F20: 139,
+        F21: 140,
+        F22: 141,
+        F23: 142,
+        F24: 143,
+        Fn: 144,
+        FnLock: 145,
+        PrintScreen: 146,
+        ScrollLock: 147,
+        Pause: 148,
+        BrowserBack: 149,
+        BrowserFavorites: 150,
+        BrowserForward: 151,
+        BrowserHome: 152,
+        BrowserRefresh: 153,
+        BrowserSearch: 154,
+        BrowserStop: 155,
+        Eject: 156,
+        LaunchApp1: 157,
+        LaunchApp2: 158,
+        LaunchMail: 159,
+        MediaPlayPause: 160,
+        MediaSelect: 161,
+        MediaStop: 162,
+        MediaTrackNext: 163,
+        MediaTrackPrevious: 164,
+        Power: 165,
+        Sleep: 166,
+        AudioVolumeDown: 167,
+        AudioVolumeMute: 168,
+        AudioVolumeUp: 169,
+        WakeUp: 170,
+        Hyper: 171,
+        Super: 172,
+        Turbo: 173,
+        Abort: 174,
+        Resume: 175,
+        Suspend: 176,
+        Again: 177,
+        Copy: 178,
+        Cut: 179,
+        Find: 180,
+        Open: 181,
+        Paste: 182,
+        Props: 183,
+        Select: 184,
+        Undo: 185,
+        Hiragana: 186,
+        Katakana: 187,
+        TouchJump: 188,
+        TouchCrouch: 189,
+        TouchPov: 190,
+        TouchZoom: 191,
+        TouchAction1: 192,
+        TouchAction2: 193,
+        TouchAction3: 194,
+        TouchAttack: 195,
+        TouchUse: 196
+      },
+      xr = ["forward", "backward", "left", "right", "sprint", "jump", "crouch", "primary-fire", "alt-fire", "SpecialAction1", "SpecialAction2", "ReloadGun", "DropItem", "mid-fire", "Zoom", "SwapCameraZoom", "OpenInventory", "OpenLobbyLeaderboard", "OpenShop", "OpenCharacterCustomization", "OpenSettings", "OpenInviteLink", "OpenTasksAndLeaderboard", "OpenCodeEditor", "OpenEmoteWheel", "HideUi", "ShowDebugOverlay", "HotBarSlot1", "HotBarSlot2", "HotBarSlot3", "HotBarSlot4", "HotBarSlot5", "HotBarSlot6", "HotBarSlot7", "HotBarSlot8", "HotBarSlot9", "HotBarSlot10", "toggleFreeCam", "freeCamForward", "freeCamBackward", "freeCamLeft", "freeCamRight", "freeCamUp", "freeCamDown", "recordGame", "recordClip", "replayViewerOpen", "replayPlayPause", "replaySkipBack", "replaySkipForward", "replayChangeCameraMode", "replayLoad", "replaySave", "replaySaveAs", "replayExit", "replaySpeedUp", "replaySpeedDown", "replayTimelineZoomIn", "replayTimelineZoomOut", "replayRecordKeyframe", "replayExportVideo", "AltHeld", "CtrlCrouch", "KeyYPressed", "KeyXPressed", "ToggleFullCoordinateOverlay", "TouchAction1", "TouchAction2", "TouchAction3", "TouchDig", "TouchHold", "TouchTap", "TouchInteract", "TouchBoost", "Custom0", "Custom1", "Custom2", "Custom3", "Custom4", "Custom5", "Custom6", "Custom7", "Custom8", "Custom9", "Custom10", "Custom11", "Custom12", "Custom13", "Custom14", "Custom15"],
+      Vr = {
+        forward: [21, 46],
+        backward: [31, 49],
+        left: [30, 47],
+        right: [32, 48],
+        sprint: [50, 51],
+        jump: [59],
+        crouch: [52, 41, 60, 61, 62, 53],
+        "primary-fire": [1],
+        "alt-fire": [3, 22],
+        SpecialAction1: [23],
+        SpecialAction2: [33],
+        ReloadGun: [23],
+        DropItem: [20],
+        "mid-fire": [2, 4],
+        Zoom: [42],
+        SwapCameraZoom: [29, 7],
+        OpenInventory: [58],
+        OpenLobbyLeaderboard: [34],
+        OpenShop: [43],
+        OpenCharacterCustomization: [44],
+        OpenSettings: [28],
+        OpenInviteLink: [27],
+        OpenTasksAndLeaderboard: [45],
+        OpenCodeEditor: [8],
+        OpenEmoteWheel: [39, 2],
+        HideUi: [6],
+        ShowDebugOverlay: [5],
+        HotBarSlot1: [11],
+        HotBarSlot2: [12],
+        HotBarSlot3: [13],
+        HotBarSlot4: [14],
+        HotBarSlot5: [15],
+        HotBarSlot6: [16],
+        HotBarSlot7: [17],
+        HotBarSlot8: [18],
+        HotBarSlot9: [19],
+        HotBarSlot10: [10],
+        toggleFreeCam: [9],
+        freeCamForward: [46],
+        freeCamBackward: [49],
+        freeCamLeft: [47],
+        freeCamRight: [48],
+        freeCamUp: [63],
+        freeCamDown: [64],
+        recordGame: [56],
+        recordClip: [35],
+        replayViewerOpen: [26],
+        replayPlayPause: [42, 58],
+        replaySkipBack: [20],
+        replaySkipForward: [22],
+        replayChangeCameraMode: [23],
+        replayLoad: [38],
+        replaySave: [37],
+        replaySaveAs: [36],
+        replayExit: [29],
+        replaySpeedUp: [55],
+        replaySpeedDown: [54],
+        replayTimelineZoomIn: [10],
+        replayTimelineZoomOut: [19],
+        replayRecordKeyframe: [24],
+        replayExportVideo: [40]
+      },
+      Zr = {
+        jump: [188],
+        crouch: [189],
+        SwapCameraZoom: [190],
+        Zoom: [191],
+        "primary-fire": [195],
+        "alt-fire": [196]
+      },
+      dr = [16]
+  },
+  41999: (rr, Wr, or) => {
+    or.d(Wr, {
+      c: () => Zr,
+      f: () => Vr,
+      i: () => xr
+    });
+    let mr = null;
 
-    function At(tt) {
-      let {
-        action: pt,
-        flags: ht
-      } = tt;
-      return "mid-fire" === pt && 0 !== (ht & Lt.c.AltLeftClick)
+    function xr(rr) {
+      mr = rr
     }
-    const bt = new Set;
 
-    function Ut(tt) {
-      return bt.add(tt), () => {
-        bt.delete(tt)
-      }
+    function Vr(rr) {
+      mr === rr && (mr = null)
     }
 
-    function Gt(tt) {
-      const pt = Rt.b[255 & tt];
-      if (void 0 === pt) return;
-      const ht = tt >>> 8 & 255,
-        At = {
-          action: pt,
-          down: 0 !== (ht & Lt.c.Down),
-          flags: ht,
-          press: tt >>> 16
-        };
-      for (const Lt of bt) Lt(At)
+    function Zr() {
+      var rr;
+      null === (rr = mr) || void 0 === rr || rr()
     }
   },
-  40760: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => kt,
-      d: () => Tt,
-      h: () => it,
-      l: () => et
+  41851: (rr, Wr, or) => {
+    or.d(Wr, {
+      c: () => Zr
     });
-    var Lt = ht(22),
-      Rt = ht(3914),
-      At = ht(3918),
-      bt = ht(3921),
-      Ut = ht(4079),
-      Gt = ht(26);
+    var mr = or(3903),
+      xr = or(3911);
 
-    function et(tt, pt) {
-      return (!(0, bt.b)() || 0 === tt && 0 === pt) && (0, At.r)(Rt.f.Joystick, 0, tt, pt, 0)
+    function Vr() {
+      document.pointerLockElement && document.exitPointerLock()
     }
-    const kt = {
+
+    function Zr() {
+      let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Vr;
+      (0, xr.v)(mr.h.PointerLock, mr.l.Releasing, 0, 0, 0), rr()
+    }
+  },
+  40463: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Er,
+      i: () => Sr,
+      j: () => Nr,
+      l: () => Kr,
+      m: () => nr
+    });
+    var mr = or(20),
+      xr = or(3903),
+      Vr = or(3911),
+      Zr = or(3919),
+      dr = or(4074),
+      Rr = or(25);
+    let gr = !1;
+    const Xr = [0, 0];
+
+    function nr(rr, Wr) {
+      if (gr = 0 !== rr || 0 !== Wr, (0, Zr.b)() && gr) return !1;
+      const or = (0, Vr.v)(xr.h.Joystick, 0, rr, Wr, 0);
+      return or && (Xr[0] = rr, Xr[1] = Wr), or
+    }
+
+    function Sr() {
+      return gr
+    }
+    const Er = {
       Action1: 1,
       Action2: 2,
       Action3: 3,
@@ -1371,871 +1619,817 @@ export const modules = {
       Boost: 7
     };
 
-    function mt(tt) {
-      return tt.classList.contains("TouchKeyHit") && Ot() ? null : tt.firstElementChild
+    function Br(rr) {
+      return rr.classList.contains("TouchKeyHit") && Ur() ? null : rr.firstElementChild
     }
 
-    function Tt(tt) {
-      return tt.classList.contains("TouchKeyHit") && !tt.classList.contains("CanvasZone") ? {
-        whole: !Ot(),
+    function Nr(rr) {
+      return rr.classList.contains("TouchKeyHit") && !rr.classList.contains("CanvasZone") ? {
+        whole: !Ur(),
         keyBox: null
       } : {
         whole: !1,
-        keyBox: rt(mt(tt))
+        keyBox: zr(Br(rr))
       }
     }
 
-    function Ot() {
-      return document.documentElement.classList.contains(Ut.n)
+    function Ur() {
+      return document.documentElement.classList.contains(dr.i)
     }
 
-    function rt(tt) {
-      return !(tt instanceof HTMLElement) || tt.offsetWidth <= 0 || tt.offsetHeight <= 0 ? null : {
-        width: tt.offsetWidth,
-        height: tt.offsetHeight
+    function zr(rr) {
+      return !(rr instanceof HTMLElement) || rr.offsetWidth <= 0 || rr.offsetHeight <= 0 ? null : {
+        width: rr.offsetWidth,
+        height: rr.offsetHeight
       }
     }
 
-    function ft(tt, pt) {
-      const ht = tt => Math.min(65535, Math.round(4 * tt));
-      return (ht(tt) | ht(pt) << 16) >>> 0
+    function Dr(rr, Wr) {
+      const or = rr => Math.min(65535, Math.round(4 * rr));
+      return (or(rr) | or(Wr) << 16) >>> 0
     }
 
-    function Kt(tt) {
+    function pr(rr) {
       return {
-        x: tt.left + tt.width / 2,
-        y: tt.top + tt.height / 2,
-        radius: Math.min(tt.width, tt.height) / 2
+        x: rr.left + rr.width / 2,
+        y: rr.top + rr.height / 2,
+        radius: Math.min(rr.width, rr.height) / 2
       }
     }
-    const it = new class {
-      constructor(tt) {
-        this.write = tt, this.elements = new Map, this.canvasLeft = 0, this.canvasTop = 0
+    const Kr = new class {
+      constructor(rr) {
+        this.write = rr, this.elements = new Map, this.canvasLeft = 0, this.canvasTop = 0
       }
-      set(tt, pt) {
-        let ht = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        pt ? this.elements.set(tt, {
-          element: pt,
-          hidden: ht
-        }) : this.elements.delete(tt), this.measureOne(tt)
+      set(rr, Wr) {
+        let or = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        Wr ? this.elements.set(rr, {
+          element: Wr,
+          hidden: or
+        }) : this.elements.delete(rr), this.measureOne(rr)
       }
       measure() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
+        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
           left: this.canvasLeft,
           top: this.canvasTop
         };
-        this.canvasLeft = tt.left, this.canvasTop = tt.top;
-        for (const pt of this.elements.keys()) this.measureOne(pt)
+        this.canvasLeft = rr.left, this.canvasTop = rr.top;
+        for (const Wr of this.elements.keys()) this.measureOne(Wr)
       }
-      hitZone(tt, pt) {
-        let ht = null,
-          Lt = 1;
-        for (const Rt of this.elements.keys()) {
-          const At = this.shown(Rt);
-          if (!At) continue;
+      hitZone(rr, Wr) {
+        let or = null,
+          mr = 1;
+        for (const xr of this.elements.keys()) {
+          const Vr = this.shown(xr);
+          if (!Vr) continue;
           const {
-            rect: bt,
-            element: Ut
-          } = At, Gt = Kt(bt), et = Math.max(0, bt.width / 2 - Gt.radius), kt = Math.max(0, bt.height / 2 - Gt.radius), Tt = Math.max(0, Math.abs(tt - Gt.x) - et), Ot = Math.max(0, Math.abs(pt - Gt.y) - kt), ft = Ut.firstElementChild;
-          let it = Math.hypot(Tt, Ot) / Gt.radius;
-          const qt = rt(mt(Ut));
-          qt && (it = Math.min(it, Math.max(2 * Math.abs(tt - Gt.x) / qt.width, 2 * Math.abs(pt - Gt.y) / qt.height))), it < Lt && (ht = {
-            code: Rt,
-            element: Ut,
-            key: ft,
-            ...Gt
-          }, Lt = it)
+            rect: Zr,
+            element: dr
+          } = Vr, Rr = pr(Zr), gr = Math.max(0, Zr.width / 2 - Rr.radius), Xr = Math.max(0, Zr.height / 2 - Rr.radius), nr = Math.max(0, Math.abs(rr - Rr.x) - gr), Sr = Math.max(0, Math.abs(Wr - Rr.y) - Xr), Er = dr.firstElementChild;
+          let Nr = Math.hypot(nr, Sr) / Rr.radius;
+          const Ur = zr(Br(dr));
+          Ur && (Nr = Math.min(Nr, Math.max(2 * Math.abs(rr - Rr.x) / Ur.width, 2 * Math.abs(Wr - Rr.y) / Ur.height))), Nr < mr && (or = {
+            code: xr,
+            element: dr,
+            key: Er,
+            ...Rr
+          }, mr = Nr)
         }
-        return ht
+        return or
       }
-      measureOne(tt) {
-        const pt = this.shown(tt);
-        if (!pt) return void this.write(Rt.f.TouchZone, tt, 0, 0, 0);
+      measureOne(rr) {
+        const Wr = this.shown(rr);
+        if (!Wr) return void this.write(xr.h.TouchZone, rr, 0, 0, 0);
         const {
-          rect: ht,
-          element: Lt
-        } = pt, At = Kt(ht);
-        this.write(Rt.f.TouchZone, tt, At.x - this.canvasLeft, At.y - this.canvasTop, ft(ht.width, ht.height));
-        const bt = rt(mt(Lt));
-        this.write(Rt.f.TouchZone, 256 | tt, 0, 0, bt ? ft(bt.width, bt.height) : 0)
+          rect: or,
+          element: mr
+        } = Wr, Vr = pr(or);
+        this.write(xr.h.TouchZone, rr, Vr.x - this.canvasLeft, Vr.y - this.canvasTop, Dr(or.width, or.height));
+        const Zr = zr(Br(mr));
+        this.write(xr.h.TouchZone, 256 | rr, 0, 0, Zr ? Dr(Zr.width, Zr.height) : 0)
       }
-      shown(tt) {
-        const pt = this.elements.get(tt),
-          ht = Lt.b.get("worldPanelHud");
-        if (!pt || pt.hidden || "none" === ht) return null;
-        const Rt = pt.element.getBoundingClientRect();
-        return Rt.width <= 0 || Rt.height <= 0 ? null : {
-          rect: Rt,
-          element: pt.element
+      shown(rr) {
+        const Wr = this.elements.get(rr),
+          or = mr.d.get("worldPanelHud");
+        if (!Wr || Wr.hidden || "none" === or) return null;
+        const xr = Wr.element.getBoundingClientRect();
+        return xr.width <= 0 || xr.height <= 0 ? null : {
+          rect: xr,
+          element: Wr.element
         }
       }
-    }(At.r);
-    (0, Gt.o)(Ut.f, (() => {
-      it.measure()
+    }(Vr.v);
+    (0, Rr.m)(dr.c, (() => {
+      Kr.measure()
     }))
   },
-  45533: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => Gt,
-      f: () => et
+  7020: (rr, Wr, or) => {
+    or.d(Wr, {
+      d: () => dr,
+      g: () => Zr,
+      h: () => gr
     });
-    var Lt = ht(45537),
-      Rt = ht(43385),
-      At = ht(40506),
-      bt = ht(39934),
-      Ut = ht(40102);
-    const Gt = Lt.d.timeForPlayerToConnect - 1e4;
-    async function et(tt, pt, ht, Lt) {
-      let Gt;
+    var mr = or(3903),
+      xr = or(3911);
+    const Vr = new Set(["button", "checkbox", "color", "file", "image", "radio", "range", "reset", "submit"]);
+
+    function Zr(rr) {
+      return rr instanceof HTMLElement && (!!(rr.isContentEditable || rr instanceof HTMLTextAreaElement || rr instanceof HTMLSelectElement) || rr instanceof HTMLInputElement && !Vr.has(rr.type))
+    }
+
+    function dr(rr) {
+      let Wr = null;
+      const or = or => {
+          const xr = Zr(or);
+          xr !== Wr && (Wr = xr, rr(mr.h.UiCapture, mr.y.Keyboard, 0, 0, xr ? mr.y.Keyboard : 0))
+        },
+        xr = rr => {
+          or(rr.target)
+        },
+        Vr = rr => {
+          or(rr.relatedTarget)
+        },
+        dr = () => {
+          or(document.activeElement)
+        },
+        Rr = {
+          capture: !0,
+          passive: !0
+        };
+      return document.addEventListener("focusin", xr, Rr), document.addEventListener("focusout", Vr, Rr), document.addEventListener("keydown", dr, Rr), or(document.activeElement), () => {
+        document.removeEventListener("focusin", xr, Rr), document.removeEventListener("focusout", Vr, Rr), document.removeEventListener("keydown", dr, Rr)
+      }
+    }
+    const Rr = new Map;
+
+    function gr(rr, Wr) {
+      var or;
+      let mr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "ui";
+      Rr.set(mr, (null !== (or = Rr.get(mr)) && void 0 !== or ? or : 0) & ~rr | Wr & rr);
+      let Vr = 0;
+      for (const xr of Rr.values()) Vr |= xr;
+      return (0, xr.B)(rr, Vr & rr)
+    }
+  },
+  42075: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => zr,
+      g: () => Dr
+    });
+    var mr = or(42078),
+      xr = or(2058),
+      Vr = or(860),
+      Zr = or(2031),
+      dr = or(2174),
+      Rr = or(1343),
+      gr = or(773),
+      Xr = or(1270);
+    async function nr(rr, Wr) {
+      const {
+        "3PSIDMCPP": or
+      } = await (0, Xr.postJsonWithMetricsCookiesAndJsonResponse)(`${Rr.clientSideServerUrls.indexUrl}/index/app-attestation`, Wr, {
+        retries: 0
+      }, rr.getMetricsCookies());
+      rr.setAppAttestedAuthJwt(or)
+    }
+    async function Sr(rr) {
+      if ("mobileAndroid" === gr.siteUsed && await async function(rr) {
+          try {
+            return await nr(rr, {
+              trafficCode: await rr.getTrafficCode()
+            }), !0
+          } catch (Wr) {
+            return console.log("The traffic code didn't attest the app; asking it for a token:", Wr), !1
+          }
+        }(rr)) return !0;
       try {
-        Gt = await tt.getTrafficCode()
-      } catch (rt) {
-        throw console.error("[bloxd-wasm-client] could not get a traffic code", rt), new Ut.x(rt)
+        const {
+          token: Wr
+        } = await (0, dr.c)();
+        return await nr(rr, {
+          appCheckToken: Wr
+        }), !0
+      } catch (Wr) {
+        return Wr instanceof xr.e && "failed" === Wr.code ? (console.warn("The app couldn't get an App Check token:", Wr), rr.markAppAttestationTried()) : console.error("Failed to attest the app:", Wr), !1
+      }
+    }
+    async function Er(rr, Wr) {
+      return function(rr) {
+        return "object" === typeof rr && null !== rr && rr.code === Vr.b.VpnIp.code
+      }(Wr) && function(rr) {
+        return Zr.appBridge.supports("appCheck") && rr.isLoggedIn() && !rr.hasTriedAppAttestation()
+      }(rr) && await Sr(rr)
+    }
+    var Br = or(40244),
+      Nr = or(39726),
+      Ur = or(39887);
+    const zr = mr.e.timeForPlayerToConnect - 1e4;
+    async function Dr(rr, Wr, or, mr) {
+      let xr;
+      try {
+        xr = await rr.getTrafficCode()
+      } catch (Xr) {
+        throw console.error("[bloxd-wasm-client] could not get a traffic code", Xr), new Ur.z(Xr)
       }
       const {
-        gameNameWithVariation: et,
-        lobbyName: kt
-      } = pt, mt = () => {
-        const pt = (0, At.e)(tt, et, kt, Gt, (tt => {
-          var pt;
-          return null !== (pt = null === ht || void 0 === ht ? void 0 : ht.isUsingCustomGameTexturePack(tt)) && void 0 !== pt && pt
+        gameNameWithVariation: Vr,
+        lobbyName: Zr
+      } = Wr, dr = () => {
+        const Wr = (0, Br.h)(rr, Vr, Zr, xr, (rr => {
+          var Wr;
+          return null !== (Wr = null === or || void 0 === or ? void 0 : or.isUsingCustomGameTexturePack(rr)) && void 0 !== Wr && Wr
         }));
-        pt.joinOptions.wasmClient = !0;
-        const Rt = (0, bt.A)();
-        return null !== Rt && (pt.joinOptions.renderBackend = Rt), pt.joinOptions.joinAdHold = Lt, pt
+        Wr.joinOptions.wasmClient = !0;
+        const dr = (0, Nr.L)();
+        return null !== dr && (Wr.joinOptions.renderBackend = dr), Wr.joinOptions.joinAdHold = mr, Wr
       }, {
-        roomName: Tt,
-        joinOptions: Ot
-      } = mt();
+        roomName: Rr,
+        joinOptions: gr
+      } = dr();
       return {
-        endpoint: pt.endpoint,
-        roomName: Tt,
-        joinOptions: Ot,
+        endpoint: Wr.endpoint,
+        roomName: Rr,
+        joinOptions: gr,
         session: {
-          gameNameWithVariation: et,
-          lobbyName: kt,
-          playerDbId: tt.whamm
+          gameNameWithVariation: Vr,
+          lobbyName: Zr,
+          playerDbId: rr.whamm
         },
-        optionsAfterRefusal: async pt => await (0, Rt.b)(tt, pt) ? mt().joinOptions : null
+        optionsAfterRefusal: async Wr => await Er(rr, Wr) ? dr().joinOptions : null
       }
     }
   },
-  39749: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => qt,
-      g: () => mt,
-      j: () => ft,
-      m: () => Ot,
-      n: () => Tt,
-      q: () => ot,
-      s: () => Kt,
-      w: () => it,
-      x: () => rt
-    });
-    const Lt = 30,
-      Rt = 4;
-    let At = 0,
-      bt = [],
-      Ut = !1,
-      Gt = !1,
-      et = Number.NEGATIVE_INFINITY,
-      kt = [];
-
-    function mt() {
-      0 === At && (Ut = !1, Gt = !1), At++;
-      let tt = !1;
-      return () => {
-        tt || (tt = !0, At--)
-      }
+  7232: (rr, Wr, or) => {
+    function mr(rr, Wr) {
+      return Zr(rr, Wr)
     }
 
-    function Tt() {
-      let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Lt;
-      At + bt.length === 0 && (Ut = !1);
-      const pt = {
-        fps: tt
-      };
-      return bt.push(pt), () => {
-        const tt = bt.indexOf(pt);
-        tt >= 0 && bt.splice(tt, 1)
-      }
+    function xr(rr, Wr) {
+      return Zr(Vr(rr), Vr(Wr))
     }
 
-    function Ot(tt) {
-      tt && (Gt = !0)
-    }
-
-    function rt() {
-      return Gt
-    }
-
-    function ft(tt) {
-      Ut = tt
-    }
-
-    function Kt() {
-      return At > 0
-    }
-
-    function it(tt) {
-      return !(At + bt.length > 0 && (Ut || tt - et < 1e3 / Math.min(At > 0 ? Lt : 1 / 0, ...bt.map((tt => tt.fps))) - Rt)) && (et = tt, !0)
-    }
-
-    function qt(tt) {
-      return kt.push(tt), () => {
-        kt = kt.filter((pt => pt !== tt))
-      }
-    }
-
-    function ot() {
-      if (0 === kt.length) return;
-      const tt = kt;
-      kt = [];
-      for (const ht of tt) try {
-        ht()
-      } catch (pt) {
-        console.warn("[bloxd-previews] an after-draw callback threw", pt)
-      }
-    }
-  },
-  7374: (tt, pt, ht) => {
-    function Lt(tt, pt) {
-      return bt(tt, pt)
-    }
-
-    function Rt(tt, pt) {
-      return bt(At(tt), At(pt))
-    }
-
-    function At(tt) {
-      var pt, ht, Lt, Rt, At;
+    function Vr(rr) {
+      var Wr, or, mr, xr, Vr;
       return {
-        textureOverrides: null !== (pt = tt.textureOverrides) && void 0 !== pt ? pt : {},
-        modelOverrides: null !== (ht = tt.modelOverrides) && void 0 !== ht ? ht : {},
-        skyBoxes: null !== (Lt = tt.skyBoxes) && void 0 !== Lt ? Lt : {},
-        customCss: null !== (Rt = tt.customCss) && void 0 !== Rt ? Rt : {
+        textureOverrides: null !== (Wr = rr.textureOverrides) && void 0 !== Wr ? Wr : {},
+        modelOverrides: null !== (or = rr.modelOverrides) && void 0 !== or ? or : {},
+        skyBoxes: null !== (mr = rr.skyBoxes) && void 0 !== mr ? mr : {},
+        customCss: null !== (xr = rr.customCss) && void 0 !== xr ? xr : {
           fontFaces: [],
           classStyles: {}
         },
-        animations: null !== (At = tt.animations) && void 0 !== At ? At : {}
+        animations: null !== (Vr = rr.animations) && void 0 !== Vr ? Vr : {}
       }
     }
 
-    function bt(tt, pt) {
-      if (tt === pt) return !0;
-      if ("object" !== typeof tt || "object" !== typeof pt || null === tt || null === pt || Array.isArray(tt) !== Array.isArray(pt)) return !1;
-      const ht = tt,
-        Lt = pt,
-        Rt = Object.keys(ht);
-      return Rt.length === Object.keys(Lt).length && Rt.every((tt => Object.prototype.hasOwnProperty.call(Lt, tt) && bt(ht[tt], Lt[tt])))
+    function Zr(rr, Wr) {
+      if (rr === Wr) return !0;
+      if ("object" !== typeof rr || "object" !== typeof Wr || null === rr || null === Wr || Array.isArray(rr) !== Array.isArray(Wr)) return !1;
+      const or = rr,
+        mr = Wr,
+        xr = Object.keys(or);
+      return xr.length === Object.keys(mr).length && xr.every((rr => Object.prototype.hasOwnProperty.call(mr, rr) && Zr(or[rr], mr[rr])))
     }
-    ht.d(pt, {
-      b: () => Rt,
-      f: () => Lt
+    or.d(Wr, {
+      b: () => xr,
+      c: () => mr
     })
   },
-  45585: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => Yt,
-      d: () => It,
-      g: () => ft,
-      h: () => rt
+  42116: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => lr,
+      f: () => Kr,
+      i: () => Nr,
+      k: () => Br
     });
-    var Lt = ht(2270),
-      Rt = ht(1434),
-      At = ht(43379),
-      bt = ht(8860),
-      Ut = ht(40122),
-      Gt = ht(40102);
-    const et = {
+    var mr = or(2208),
+      xr = or(1354),
+      Vr = or(42070),
+      Zr = or(8699),
+      dr = or(39903),
+      Rr = or(39887);
+    const gr = {
         "X-Requested-With": "XMLHtttpRequest"
       },
-      kt = 3,
-      mt = [500, 1500];
+      Xr = 3,
+      nr = [500, 1500];
 
-    function Tt(tt) {
-      const pt = new URL(tt);
+    function Sr(rr) {
+      const Wr = new URL(rr);
       return {
-        secure: "https:" === pt.protocol || "wss:" === pt.protocol,
-        host: pt.host,
-        pathname: pt.pathname.replace(/\/+$/, ""),
-        search: pt.searchParams.toString()
+        secure: "https:" === Wr.protocol || "wss:" === Wr.protocol,
+        host: Wr.host,
+        pathname: Wr.pathname.replace(/\/+$/, ""),
+        search: Wr.searchParams.toString()
       }
     }
 
-    function Ot(tt, pt, ht) {
+    function Er(rr, Wr, or) {
       const {
-        secure: Lt,
-        host: Rt,
-        pathname: At,
-        search: bt
-      } = Tt(tt);
-      return `${Lt?"https":"http"}://${Rt}${At}/matchmake/${pt}/${encodeURIComponent(ht)}${bt?`?${bt}`:""}`
+        secure: mr,
+        host: xr,
+        pathname: Vr,
+        search: Zr
+      } = Sr(rr);
+      return `${mr?"https":"http"}://${xr}${Vr}/matchmake/${Wr}/${encodeURIComponent(or)}${Zr?`?${Zr}`:""}`
     }
 
-    function rt(tt, pt) {
-      var ht;
-      const Lt = null !== (ht = pt.protocol) && void 0 !== ht ? ht : "ws";
-      if ("ws" !== Lt) throw new Error(`seat reservation asks for the ${Lt} transport`);
+    function Br(rr, Wr) {
+      var or;
+      const mr = null !== (or = Wr.protocol) && void 0 !== or ? or : "ws";
+      if ("ws" !== mr) throw new Error(`seat reservation asks for the ${mr} transport`);
       const {
-        secure: Rt,
-        host: At,
-        pathname: bt,
-        search: Ut
-      } = Tt(tt), Gt = new URLSearchParams(Ut);
-      Gt.append("sessionId", pt.sessionId), pt.reconnectionToken && Gt.append("reconnectionToken", pt.reconnectionToken);
-      return `${Rt?"wss":"ws"}://${pt.room.publicAddress||`${At}${bt}`}/${pt.room.processId}/${pt.room.roomId}?${Gt.toString()}`
+        secure: xr,
+        host: Vr,
+        pathname: Zr,
+        search: dr
+      } = Sr(rr), Rr = new URLSearchParams(dr);
+      Rr.append("sessionId", Wr.sessionId), Wr.reconnectionToken && Rr.append("reconnectionToken", Wr.reconnectionToken);
+      return `${xr?"wss":"ws"}://${Wr.room.publicAddress||`${Vr}${Zr}`}/${Wr.room.processId}/${Wr.room.roomId}?${Rr.toString()}`
     }
-    async function ft(tt, pt, ht) {
-      var Ut;
-      let et = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const Tt = null !== (Ut = et.sleep) && void 0 !== Ut ? Ut : Lt.d,
-        rt = new Rt.b(et.signal),
-        ft = new bt.e((() => {
-          (0, Rt.i)(rt.controller, new bt.i("seat"))
+    async function Nr(rr, Wr, or) {
+      var dr;
+      let gr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+      const Sr = null !== (dr = gr.sleep) && void 0 !== dr ? dr : mr.e,
+        Br = new xr.b(gr.signal),
+        Nr = new Zr.d((() => {
+          (0, xr.h)(Br.controller, new Zr.e("seat"))
         })),
         {
-          signal: ot
-        } = rt;
+          signal: pr
+        } = Br;
       try {
-        const Lt = await (0, At.f)((() => async function(tt, pt, ht, Lt) {
-          var At;
+        const mr = await (0, Vr.f)((() => async function(rr, Wr, or, mr) {
+          var Vr;
           const {
-            signal: bt,
-            sleep: Ut
-          } = Lt, et = Ot(tt, "joinOrCreate", pt), Tt = JSON.stringify(ht);
-          let rt = null;
-          for (let Ot = 0; Ot < kt; Ot++) {
-            var ft;
-            if (Ot > 0) await Ut(null !== (ft = mt[Ot - 1]) && void 0 !== ft ? ft : 1500, bt);
-            let tt;
-            (0, Rt.s)(bt);
+            signal: Zr,
+            sleep: dr
+          } = mr, gr = Er(rr, "joinOrCreate", Wr), Sr = JSON.stringify(or);
+          let Br = null;
+          for (let Er = 0; Er < Xr; Er++) {
+            var Nr;
+            if (Er > 0) await dr(null !== (Nr = nr[Er - 1]) && void 0 !== Nr ? Nr : 1500, Zr);
+            let rr;
+            (0, xr.t)(Zr);
             try {
-              tt = await it(et, Tt, Lt)
-            } catch (ot) {
-              (0, Rt.s)(bt), rt = Kt(ot);
+              rr = await zr(gr, Sr, mr)
+            } catch (pr) {
+              (0, xr.t)(Zr), Br = Ur(pr);
               continue
             }
             const {
-              response: pt,
-              answer: ht,
-              refusal: At,
-              lost: kt
-            } = tt;
-            if (null === kt) {
-              if (null !== At) throw qt(At, ht);
-              if (pt.ok && null !== ht && Bt(ht)) return ht;
-              rt = new Gt.t(`seat request answered HTTP ${pt.status}${null===ht?" without JSON":" without a seat"}`, !1, void 0, pt.status)
-            } else rt = Kt(kt.error)
+              response: Wr,
+              answer: or,
+              refusal: Vr,
+              lost: Xr
+            } = rr;
+            if (null === Xr) {
+              if (null !== Vr) throw Dr(Vr, or);
+              if (Wr.ok && null !== or && Qr(or)) return or;
+              Br = new Rr.x(`seat request answered HTTP ${Wr.status}${null===or?" without JSON":" without a seat"}`, !1, void 0, Wr.status)
+            } else Br = Ur(Xr.error)
           }
-          throw null !== (At = rt) && void 0 !== At ? At : new Gt.t("seat request made no attempt", !1)
-        }(tt, pt, ht, {
-          ...et,
-          signal: ot,
-          sleep: Tt
-        })), ot, Tt);
-        return ft.answered(), Lt
+          throw null !== (Vr = Br) && void 0 !== Vr ? Vr : new Rr.x("seat request made no attempt", !1)
+        }(rr, Wr, or, {
+          ...gr,
+          signal: pr,
+          sleep: Sr
+        })), pr, Sr);
+        return Nr.answered(), mr
       } finally {
-        ft.stop(), rt.unfollow()
+        Nr.stop(), Br.unfollow()
       }
     }
 
-    function Kt(tt) {
-      return new Gt.t(tt instanceof Error ? tt.message : String(tt), !0, tt)
+    function Ur(rr) {
+      return new Rr.x(rr instanceof Error ? rr.message : String(rr), !0, rr)
     }
-    async function it(tt, pt, ht) {
-      var Lt;
+    async function zr(rr, Wr, or) {
+      var mr;
       const {
-        signal: At
-      } = ht, bt = null !== (Lt = ht.fetch) && void 0 !== Lt ? Lt : fetch, Ut = await bt(tt, {
+        signal: Vr
+      } = or, Zr = null !== (mr = or.fetch) && void 0 !== mr ? mr : fetch, dr = await Zr(rr, {
         method: "POST",
         headers: {
-          ...et,
+          ...gr,
           Accept: "application/json",
           "Content-Type": "application/json"
         },
-        body: pt,
+        body: Wr,
         credentials: "include",
-        signal: At
+        signal: Vr
       }), {
-        answer: Gt,
-        lost: kt
-      } = await async function(tt) {
+        answer: Rr,
+        lost: Xr
+      } = await async function(rr) {
         try {
-          const pt = await tt.json();
+          const Wr = await rr.json();
           return {
-            answer: "object" === typeof pt && null !== pt ? pt : null,
+            answer: "object" === typeof Wr && null !== Wr ? Wr : null,
             lost: null
           }
-        } catch (pt) {
+        } catch (Wr) {
           return {
             answer: null,
-            lost: pt instanceof SyntaxError ? null : {
-              error: pt
+            lost: Wr instanceof SyntaxError ? null : {
+              error: Wr
             }
           }
         }
-      }(Ut), mt = null !== Gt && "string" === typeof Gt.error ? Gt.error : null;
-      var Tt;
-      null !== mt && (null === (Tt = ht.onRefusal) || void 0 === Tt || Tt.call(ht));
-      return (0, Rt.s)(At), {
-        response: Ut,
-        answer: Gt,
-        refusal: mt,
-        lost: kt
+      }(dr), nr = null !== Rr && "string" === typeof Rr.error ? Rr.error : null;
+      var Sr;
+      null !== nr && (null === (Sr = or.onRefusal) || void 0 === Sr || Sr.call(or));
+      return (0, xr.t)(Vr), {
+        response: dr,
+        answer: Rr,
+        refusal: nr,
+        lost: Xr
       }
     }
 
-    function qt(tt, pt) {
-      return new Gt.m(tt, "number" === typeof(null === pt || void 0 === pt ? void 0 : pt.code) ? pt.code : 0, (0, Ut.m)(tt).text)
+    function Dr(rr, Wr) {
+      return new Rr.q(rr, "number" === typeof(null === Wr || void 0 === Wr ? void 0 : Wr.code) ? Wr.code : 0, (0, dr.j)(rr).text)
     }
-    class ot extends Error {
-      constructor(tt, pt) {
-        super(tt), this.code = pt, this.name = "SeatHttpError"
+    class pr extends Error {
+      constructor(rr, Wr) {
+        super(rr), this.code = Wr, this.name = "SeatHttpError"
       }
     }
-    async function It(tt, pt, ht) {
-      let Lt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+    async function Kr(rr, Wr, or) {
+      let mr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
       const {
-        response: Rt,
-        answer: At,
-        refusal: bt,
-        lost: Ut
-      } = await it(Ot(tt, "reconnect", pt), JSON.stringify({
-        reconnectionToken: ht
-      }), Lt);
-      if (null !== Ut) throw Ut.error;
-      if (!Rt.ok) {
-        const tt = null !== At && "number" === typeof At.code && 0 !== At.code ? At.code : Rt.status;
-        throw new ot(`the seat's reconnect was refused: ${null!==bt&&void 0!==bt?bt:`HTTP ${Rt.status}`}`, tt)
+        response: xr,
+        answer: Vr,
+        refusal: Zr,
+        lost: dr
+      } = await zr(Er(rr, "reconnect", Wr), JSON.stringify({
+        reconnectionToken: or
+      }), mr);
+      if (null !== dr) throw dr.error;
+      if (!xr.ok) {
+        const rr = null !== Vr && "number" === typeof Vr.code && 0 !== Vr.code ? Vr.code : xr.status;
+        throw new pr(`the seat's reconnect was refused: ${null!==Zr&&void 0!==Zr?Zr:`HTTP ${xr.status}`}`, rr)
       }
-      if (null !== bt) throw qt(bt, At);
-      if (null === At || !Bt(At)) throw new Error("the seat's reconnect answered " + (null === At ? "without JSON" : "without a seat"));
+      if (null !== Zr) throw Dr(Zr, Vr);
+      if (null === Vr || !Qr(Vr)) throw new Error("the seat's reconnect answered " + (null === Vr ? "without JSON" : "without a seat"));
       return {
-        ...At,
-        reconnectionToken: ht
+        ...Vr,
+        reconnectionToken: or
       }
     }
-    const Qt = 10;
+    const Lr = 10;
 
-    function Yt(tt) {
-      if (tt.byteLength < 2 || tt[0] !== Qt) return null;
-      const pt = 2 + tt[1];
-      return pt > tt.byteLength ? null : (new TextDecoder).decode(tt.subarray(2, pt))
+    function lr(rr) {
+      if (rr.byteLength < 2 || rr[0] !== Lr) return null;
+      const Wr = 2 + rr[1];
+      return Wr > rr.byteLength ? null : (new TextDecoder).decode(rr.subarray(2, Wr))
     }
 
-    function Bt(tt) {
-      const pt = tt.room;
-      return "string" === typeof tt.sessionId && "object" === typeof pt && null !== pt && "string" === typeof pt.roomId && "string" === typeof pt.processId && "string" === typeof pt.name
+    function Qr(rr) {
+      const Wr = rr.room;
+      return "string" === typeof rr.sessionId && "object" === typeof Wr && null !== Wr && "string" === typeof Wr.roomId && "string" === typeof Wr.processId && "string" === typeof Wr.name
     }
   },
-  7366: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => bt,
-      f: () => Ut
+  41926: (rr, Wr, or) => {
+    or.d(Wr, {
+      B: () => Qr,
+      C: () => wr,
+      D: () => Kr,
+      F: () => Lr,
+      I: () => Ur,
+      L: () => Cr,
+      M: () => kr,
+      O: () => Br,
+      Q: () => Gr,
+      R: () => Dr,
+      V: () => zr,
+      W: () => pr,
+      _: () => lr,
+      d: () => xr,
+      e: () => cr,
+      g: () => hr,
+      h: () => Or,
+      k: () => Er,
+      n: () => Nr,
+      q: () => fr,
+      r: () => Fr,
+      v: () => br,
+      w: () => Ar,
+      y: () => ar
     });
-    var Lt = ht(2707),
-      Rt = ht(7374);
-    let At = null;
+    var mr = or(3647);
+    const xr = {
+      Chat: 49,
+      UiRequestResponded: 91,
+      CodeCollab: 89,
+      SetCustomLobbyBlock: 60,
+      UpdateBook: 56,
+      UpdateBoard: 33,
+      UpdateMyCosmetic: 45,
+      PlayEmote: 90,
+      ReqDiscordReportKey: 9,
+      UserReport: 11,
+      LobbyReport: 12,
+      CustomGameReport: 13,
+      IgnoreUser: 34,
+      ShopMenuChanged: 26,
+      GeneralCookieSet: 72,
+      CompleteTask: 69,
+      OpenIronChest: 80,
+      ChangeIronChestPasskey: 81,
+      StopSleeping: 78,
+      AnalyticsUpdate: 3,
+      AchievementRequest: 97,
+      GameCodeMessage: 98,
+      UiRequestResp: 15,
+      QteResponse: 16,
+      ItemBought: 25,
+      LeaderboardRequest: 40,
+      UpdateNameTag: 53,
+      LobbyManage: 96
+    };
 
-    function bt(tt) {
-      At = {
-        pack: tt.metaData.id === Lt.c ? null : tt
-      }
+    function Vr(rr, Wr) {
+      return !ArrayBuffer.isView(rr) || rr instanceof DataView ? Array.isArray(rr) ? rr.map((rr => Wr(rr))) : rr : Array.from(rr, (rr => Wr(rr)))
     }
 
-    function Ut(tt) {
-      return !(null === At || !(0, Rt.f)(At.pack, tt)) && (At = null, !0)
+    function Zr(rr) {
+      if ("string" !== typeof rr) return rr;
+      for (let Wr = 0; Wr < rr.length; Wr++) {
+        const or = rr.charCodeAt(Wr);
+        if (or >= 55296 && or <= 57343) return Rr.decode(dr.encode(rr))
+      }
+      return rr
+    }
+    const dr = new TextEncoder,
+      Rr = new TextDecoder;
+
+    function gr(rr) {
+      return rr
+    }
+    let Xr;
+
+    function nr(rr) {
+      return null === rr || "object" !== typeof rr ? rr : [Zr(rr.policy), Zr(rr.eR)]
+    }
+
+    function Sr(rr) {
+      return null === rr || "object" !== typeof rr ? rr : [Vr(rr.OW, gr), Vr(rr.tR, gr)]
+    }
+
+    function Er(rr) {
+      return null === (Wr = rr) || "object" !== typeof Wr ? Wr : [Zr(Wr.LZ), Zr(Wr.lZ)];
+      var Wr
+    }
+
+    function Br(rr) {
+      return null === (Wr = rr) || "object" !== typeof Wr ? Wr : [Wr.id, Wr.En];
+      var Wr
+    }
+
+    function Nr(rr) {
+      return null === (Wr = rr) || "object" !== typeof Wr ? Wr : [Wr.po, Zr(Wr.Ko), Wr.Qo, Zr(Wr.Co), Wr.Oo, Wr.ko, Wr.CX, Zr(Wr.AX), Zr(Wr.fX)];
+      var Wr
+    }
+
+    function Ur(rr) {
+      return null === (Wr = rr) || "object" !== typeof Wr ? Wr : [Vr(Wr.cX, gr), Wr.bX];
+      var Wr
+    }
+
+    function zr(rr) {
+      return null === (Wr = rr) || "object" !== typeof Wr ? Wr : [Vr(Wr.PX, (rr => Zr(rr))), Zr(Wr.jX), Wr.rn];
+      var Wr
+    }
+
+    function Dr(rr) {
+      return null === (Wr = rr) || "object" !== typeof Wr ? Wr : [Vr(Wr.Ug, gr), Zr(Wr.zg), Zr(Wr.Dg), Wr.pg];
+      var Wr
+    }
+
+    function pr(rr) {
+      return null === (Wr = rr) || "object" !== typeof Wr ? Wr : [Zr(Wr.OV), Zr(Wr.kV)];
+      var Wr
+    }
+
+    function Kr(rr) {
+      return null === (Wr = rr) || "object" !== typeof Wr ? Wr : [Zr(Wr.BX)];
+      var Wr
+    }
+
+    function Lr(rr) {
+      return Zr(rr)
+    }
+
+    function lr(rr) {
+      return null === (Wr = rr) || "object" !== typeof Wr ? Wr : [Zr(Wr.NX), Zr(Wr.UX), Zr(Wr.policy), Zr(Wr.eR), Vr(Wr.zX, (rr => Zr(rr)))];
+      var Wr
+    }
+
+    function Qr(rr) {
+      return nr(rr)
+    }
+
+    function Fr(rr) {
+      return nr(rr)
+    }
+
+    function ar(rr) {
+      return null === (Wr = rr) || "object" !== typeof Wr ? Wr : [Zr(Wr.aX)];
+      var Wr
+    }
+
+    function Cr(rr) {
+      return rr
+    }
+
+    function Ar(rr) {
+      return null === (Wr = rr) || "object" !== typeof Wr ? Wr : [Zr(Wr.Bn), Zr(Wr.Nn)];
+      var Wr
+    }
+
+    function fr(rr) {
+      return Zr(rr)
+    }
+
+    function wr(rr) {
+      return Sr(rr)
+    }
+
+    function Or(rr) {
+      return Sr(rr)
+    }
+
+    function kr(rr) {
+      return null === (Wr = rr) || "object" !== typeof Wr ? Wr : [Zr(Wr.iX)];
+      var Wr
+    }
+
+    function hr(rr) {
+      return (Xr ??= (0, mr.i)().map((rr => rr.name)), Xr).map((Wr => {
+        return "string" === typeof(or = rr[Wr]) ? Zr(or) : Vr(or, gr);
+        var or
+      }))
+    }
+
+    function cr(rr) {
+      return Zr(rr)
+    }
+
+    function br(rr) {
+      return null === (Wr = rr) || "object" !== typeof Wr ? Wr : [Zr(Wr.QX), Zr(Wr.FX)];
+      var Wr
+    }
+
+    function Gr(rr) {
+      return null === (Wr = rr) || "object" !== typeof Wr ? Wr : [Wr.DX, Wr.pX, Wr.KX];
+      var Wr
     }
   },
-  41911: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => Wt,
-      g: () => ut,
-      k: () => jt,
-      n: () => Pt,
-      o: () => nt,
-      s: () => vt,
-      v: () => Ct
+  7224: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Zr,
+      e: () => dr
     });
-    var Lt = ht(41916),
-      Rt = ht(50),
-      At = ht(9);
+    var mr = or(2670),
+      xr = or(7232);
+    let Vr = null;
 
-    function bt(tt, pt) {
-      for (let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0; ht + pt.length <= tt.length; ht++) {
-        let Lt = 0;
-        for (; Lt < pt.length && tt[ht + Lt] === pt[Lt];) Lt++;
-        if (Lt === pt.length) return ht
-      }
-      return -1
-    }
-    const Ut = ["chrome-extension", "extension"],
-      Gt = ["http", "https", "ws", "wss", "ftp"],
-      et = ["local", "lan", "home", "internal", "localdomain", "intranet", "corp", "localhost", "arpa", "domain", "workgroup", "localnet", "private", "lab", "test", "example", "invalid", "router", "gateway"],
-      kt = ["co", "com", "net", "org", "gov", "edu", "ac", "ne", "or", "go"];
-
-    function mt(tt) {
-      const pt = bt("ABCDEFGHIJKLMNOPQRSTUVWXYZ", tt);
-      return -1 === pt ? tt : "abcdefghijklmnopqrstuvwxyz" [pt]
-    }
-
-    function Tt(tt, pt, ht, Lt) {
-      for (let Rt = 0; Rt < Lt.length; Rt++)
-        if (ht - pt === Lt[Rt].length && bt(tt, Lt[Rt], pt) === pt) return !0;
-      return !1
-    }
-
-    function Ot(tt, pt) {
-      const ht = bt(tt, "://");
-      if (-1 === ht) return tt;
-      let Lt = "";
-      for (let bt = 0; bt < ht; bt++) Lt += mt(tt[bt]);
-      const Rt = Lt + "://";
-      let At = "";
-      for (let bt = ht + 3; bt < tt.length && (":" !== tt[bt] || "[" === At[0]); bt++) At += mt(tt[bt]);
-      if ("" === At) return Rt;
-      if (function(tt, pt) {
-          for (let ht = bt(tt, pt); - 1 !== ht; ht = bt(tt, pt, ht + 1))
-            for (let Lt = ht + pt.length; Lt < tt.length; Lt++) {
-              const pt = tt[Lt];
-              if ("@" === pt) return !0;
-              if ("/" === pt || "\n" === pt || " " === pt || "?" === pt || "#" === pt) break
-            }
-          return !1
-        }(pt, tt)) return Rt + "-";
-      const Ot = Tt(Lt, 0, Lt.length, Gt);
-      if (Ot && "[" === At[0]) return Rt + "ip";
-      for (let bt = 0; bt < At.length; bt++)
-        if (!((rt = At[bt]) >= "a" && rt <= "z" || rt >= "0" && rt <= "9" || "." === rt || "-" === rt || "_" === rt)) return Rt + "-";
-      var rt;
-      return Tt(Lt, 0, Lt.length, Ut) ? Rt + At : Rt + (Ot ? function(tt) {
-        let pt = tt.length;
-        pt > 0 && "." === tt[pt - 1] && pt--;
-        let ht = 0,
-          Lt = -1,
-          Rt = -1;
-        for (let Ut = 0; Ut < pt; Ut++) "." === tt[Ut] && (Rt = Lt, Lt = ht, ht = Ut + 1);
-        let At = ht < pt;
-        for (let Ut = ht; Ut < pt; Ut++) At = At && tt[Ut] >= "0" && tt[Ut] <= "9";
-        if (At || pt - ht > 2 && "0" === tt[ht] && "x" === tt[ht + 1]) return "ip";
-        if (-1 === Lt || Tt(tt, ht, pt, et)) return "local";
-        let bt = "";
-        for (let Ut = pt - ht === 2 && Tt(tt, Lt, ht - 1, kt) && -1 !== Rt ? Rt : Lt; Ut < pt; Ut++) bt += tt[Ut];
-        return bt
-      }(At) : "-")
-    }
-    const rt = /[(@\s]([^\s(@]+)$/,
-      ft = /:\d/;
-
-    function Kt(tt) {
-      return "(" === tt || ")" === tt || "@" === tt || "," === tt || " " === tt || "\t" === tt
-    }
-
-    function it(tt, pt) {
-      let ht = pt;
-      for (; ht > 0 && !Kt(tt[ht - 1]);) ht--;
-      let Lt = pt;
-      for (; Lt < tt.length && !Kt(tt[Lt]);) Lt++;
-      let Rt = "";
-      for (let At = ht; At < Lt; At++) Rt += tt[At];
-      return Rt
-    }
-    const qt = [{
-        origin: "chrome-extension://dhdgffkkebhmkfjojejmpbldmpobfkfo",
-        tag: "TM"
-      }, {
-        origin: "chrome-extension://iikmkjmpaadaobahmlepeloendndfphd",
-        tag: "TM-Edge"
-      }, {
-        origin: "chrome-extension://gcalenpjmijncebpfijmoaglllgpjagf",
-        tag: "TM-Beta"
-      }],
-      ot = /^\/[^\s?#]*\?(?:[^\s&#]*&)*?name=([^\s&#]*?)(?::\d+)*(?:[\s&#]|\)(?:[,\s]|$)|$)/,
-      It = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 .-",
-      Qt = ".user.js";
-    const Yt = /^(\/[^\s?#)]*?)(?::\d+)*(?:[\s?#)]|$)/;
-
-    function Bt(tt, pt) {
-      let ht = "";
-      for (let Lt = pt.index + pt[0].length; Lt < tt.length; Lt++) ht += tt[Lt];
-      return ht
-    }
-
-    function Dt(tt, pt) {
-      return 0 === bt(pt[0], Rt.d) ? function(tt, pt) {
-        if (function(tt, pt) {
-            const ht = "blob:",
-              Lt = pt.index - 5;
-            let Rt = 0;
-            for (; Lt >= 0 && Rt < 5 && tt[Lt + Rt] === ht[Rt];) Rt++;
-            return 5 === Rt
-          }(tt, pt)) return "blob:" + Rt.d;
-        const ht = (0, At.r)(At.T, Yt, [Bt(tt, pt)]);
-        return Rt.d + (null === ht ? "" : ht[1])
-      }(tt, pt) : Ot(pt[0], tt)
-    }
-
-    function Mt(tt, pt) {
-      let ht = 0;
-      for (; ht < qt.length && qt[ht].origin !== pt[0];) ht++;
-      if (ht === qt.length) return Dt(tt, pt);
-      const Lt = (0, At.r)(At.T, ot, [Bt(tt, pt)]),
-        Rt = null === Lt ? "" : function(tt) {
-          let pt = tt.length,
-            ht = 0;
-          for (; ht < Qt.length && pt > Qt.length && tt[pt - Qt.length + ht] === Qt[ht];) ht++;
-          ht === Qt.length && (pt -= Qt.length);
-          let Lt = "",
-            Rt = !1;
-          for (let At = 0; At < pt; At++) {
-            let pt = tt[At];
-            "+" === pt ? pt = " " : "%" === pt && (pt = "2" === tt[At + 1] && "0" === tt[At + 2] ? " " : "_", At += 2), -1 !== bt(It, pt) ? (Lt += pt, Rt = !1) : Rt || (Lt += "_", Rt = !0)
-          }
-          return Lt
-        }(Lt[1]);
-      return "" === Rt ? pt[0] : qt[ht].tag + " " + Rt
-    }
-
-    function Ct(tt, pt) {
-      return (0, Lt.E)(lt(tt, pt))
-    }
-
-    function jt(tt, pt, ht) {
-      const At = (0, Rt.f)(tt);
-      let Ut = 0;
-      for (; Ut < ht && -1 === bt(At, pt[Ut]);) Ut++;
-      return (0, Lt.h)(lt(At, Ut < ht ? pt[Ut] : null))
-    }
-
-    function lt(tt, pt) {
-      var ht;
-      const Lt = /[^\n]+/g,
-        Rt = /\b(?!wasm:)[a-z][\w+.-]*:\/\/[\w.:%~+[\]-]*/i,
-        Ut = /^([^?#)]*?)(?::\d+)*(?:[?#)]|$)/;
-      let Gt = null,
-        et = null,
-        kt = (0, At.r)(At.T, Lt, [tt]);
-      for (; null !== kt;) {
-        const ht = (0, At.r)(At.T, Rt, [kt[0]]),
-          mt = null === pt ? -1 : bt(kt[0], pt);
-        if (-1 !== mt) {
-          if (null !== ht) return Mt(kt[0], ht);
-          const tt = it(kt[0], mt),
-            pt = (0, At.r)(At.T, rt, [kt[0]]),
-            Lt = null !== (0, At.r)(At.T, ft, [tt]) ? tt : null === pt ? null : pt[1],
-            Rt = null === Lt ? null : (0, At.r)(At.T, Ut, [Lt]);
-          if (null !== Rt && "" !== Rt[1]) return Rt[1]
-        }
-        null !== ht && (null === Gt ? Gt = ht[0] : null === et && ht[0] !== Gt && (et = Dt(kt[0], ht))), kt = (0, At.r)(At.T, Lt, [tt])
-      }
-      return null !== (ht = et) && void 0 !== ht ? ht : null === Gt ? "none" : "own"
-    }
-    const Xt = /:(\d+):(\d+)\)?$/;
-
-    function st(tt, pt) {
-      const ht = (0, At.r)(At.T, Xt, [pt]);
-      return null === ht ? tt : tt + ":" + ht[1] + ":" + ht[2]
-    }
-
-    function dt(tt) {
-      const pt = /[^\n]+/g,
-        ht = /\b(?!wasm:)((?:blob:)?)(([a-z][\w+.-]*):\/\/[\w.:%~+[\]-]*)((?:[^\s()@?#]*\/)?)([^\s()@?#:]*)/i;
-      let Lt = null,
-        Rt = "",
-        Ut = !1,
-        Gt = (0, At.r)(At.T, pt, [tt]);
-      for (; null !== Gt;) {
-        const et = (0, At.r)(At.T, ht, [Gt[0]]),
-          kt = null === et ? (0, At.r)(At.T, rt, [Gt[0]]) : null,
-          mt = null !== kt && null !== (0, At.r)(At.T, ft, [kt[1]]) && 0 !== bt(kt[1], "wasm:") ? kt[1] : null;
-        if (null === Lt) null !== et ? (Lt = et[2], Rt = et[4]) : null !== mt && (Lt = "");
-        else if (null !== et) {
-          if (Ut = !0, "" !== et[1]) return {
-            reader: "inline",
-            frame: st("blob", Gt[0])
-          };
-          if (et[2] !== Lt) {
-            const tt = "moz-extension" === et[3] || "safari-web-extension" === et[3];
-            let pt = "";
-            for (let ht = 0; ht < et[5].length && ht < 20; ht++) pt += et[5][ht];
-            return {
-              reader: tt ? et[3] : et[2],
-              frame: st("" === pt ? "-" : pt, Gt[0])
-            }
-          }
-          if (et[4] !== Rt) return {
-            reader: "inline",
-            frame: st("inline", Gt[0])
-          }
-        } else if (null !== mt) {
-          const tt = -1 !== bt(Gt[0], "userscript") || -1 !== bt(Gt[0], ".user.js");
-          return {
-            reader: tt ? "userscript" : "inline",
-            frame: st(tt ? "userscript" : "eval", Gt[0])
-          }
-        }
-        Gt = (0, At.r)(At.T, pt, [tt])
-      }
-      const et = Ut ? "own" : "unknown";
-      return {
-        reader: et,
-        frame: et
+    function Zr(rr) {
+      Vr = {
+        pack: rr.metaData.id === mr.d ? null : rr
       }
     }
 
-    function Wt(tt) {
-      return (0, Lt.g)(Ot(dt(tt).reader, tt))
-    }
-
-    function ut(tt, pt) {
-      return (0, Lt.f)(Zt(pt), dt(tt).frame)
-    }
-
-    function Pt(tt, pt) {
-      if (null === tt) return null;
-      let ht = "";
-      for (let Lt = bt(tt, "://") + 3; Lt < tt.length && "/" !== tt[Lt]; Lt++) ht += tt[Lt];
-      return (0, Lt.i)(ht, pt)
-    }
-    const gt = /@moz-extension:\/\/[0-9a-f-]+\/js\/js\.js:\d+:\d+$/;
-
-    function Ft(tt) {
-      let pt = "",
-        ht = 0,
-        Lt = 0;
-      for (let Rt = 0; Rt <= tt.length; Rt++)
-        if (Rt === tt.length || "\n" === tt[Rt]) {
-          let Ut = "";
-          for (let pt = Lt; pt < Rt; pt++) Ut += tt[pt];
-          if (1 === ht && null !== (0, At.r)(At.T, gt, [Ut])) {
-            Lt = Rt + 1;
-            continue
-          }
-          1 === ht ? ht = 2 : 0 === ht && -1 !== bt(Ut, "://") && (ht = 1), pt += Ut + "\n", Lt = Rt + 1
-        } return pt
-    }
-
-    function nt(tt) {
-      const pt = Ft(tt);
-      return (0, Lt.w)(Ot(dt(pt).reader, pt))
-    }
-
-    function vt(tt, pt) {
-      return (0, Lt.s)(Zt(pt), dt(Ft(tt)).frame)
-    }
-
-    function Zt(tt) {
-      if ("string" !== typeof tt || 0 === tt.length) return "-";
-      let pt = 2166136261;
-      const ht = tt.length < 4096 ? tt.length : 4096;
-      for (let Rt = 0; Rt <= ht; Rt++) pt ^= Rt === ht ? tt.length : (0, At.r)(At.bb, tt, [Rt]), pt = pt + (pt << 1) + (pt << 4) + (pt << 7) + (pt << 8) + (pt << 24) >>> 0;
-      let Lt = "";
-      for (let Rt = 28; Rt >= 0; Rt -= 4) Lt += "0123456789abcdef" [pt >>> Rt & 15];
-      return Lt
+    function dr(rr) {
+      return !(null === Vr || !(0, xr.c)(Vr.pack, rr)) && (Vr = null, !0)
     }
   },
-  39795: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => Lt
+  39603: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => mr
     });
-    const Lt = {
+    const mr = {
       Nametag: 1,
       MultilineText: 2,
       Board: 3,
       Leaderboard: 4
     }
   },
-  37234: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => Rt,
-      i: () => Lt
+  37181: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => xr,
+      f: () => mr
     });
-    const Lt = "bloxd-wasm-joined",
-      Rt = "bloxd-wasm-first-view"
+    const mr = "bloxd-wasm-joined",
+      xr = "bloxd-wasm-first-view"
   },
-  45527: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      followPageUiPack: () => jT,
-      loadGameAheadOfCode: () => ek,
-      packForGame: () => CT,
-      playWasmGame: () => ZT,
-      prefetchWasmPreviews: () => pk,
-      setGamePackConfirm: () => Qm,
-      startWasmPlay: () => WT,
-      startWasmPreviews: () => tk
+  42053: (rr, Wr, or) => {
+    or.r(Wr), or.d(Wr, {
+      followPageUiPack: () => DE,
+      loadGameAheadOfCode: () => sX,
+      packForGame: () => zE,
+      playWasmGame: () => kE,
+      prefetchWasmPreviews: () => IX,
+      setGamePackConfirm: () => gS,
+      startWasmPlay: () => QE,
+      startWasmPreviews: () => eX
     });
-    var Lt = ht(864),
-      Rt = ht(1452),
-      At = ht(707),
-      bt = ht(43409),
-      Ut = ht(2391),
-      Gt = ht(26),
-      et = ht(6712),
-      kt = ht(1605),
-      mt = ht(2141),
-      Tt = ht(1613),
-      Ot = ht(37603),
-      rt = ht(1526),
-      ft = ht(11651),
-      Kt = ht(856),
-      it = ht(5328),
-      qt = ht(2263),
-      ot = ht(5371);
-    let It = null,
-      Qt = null,
-      Yt = null,
-      Bt = !1,
-      Dt = "previews",
-      Mt = null,
-      Ct = !1,
-      jt = 0;
+    var mr = or(860),
+      xr = or(1374),
+      Vr = or(684),
+      Zr = or(42058),
+      dr = or(2321),
+      Rr = or(25),
+      gr = or(6544),
+      Xr = or(1574),
+      nr = or(2067),
+      Sr = or(1587),
+      Er = or(37577),
+      Br = or(1443),
+      Nr = or(11572),
+      Ur = or(852),
+      zr = or(1452),
+      Dr = or(5289),
+      pr = or(2202),
+      Kr = or(5322);
+    let Lr = null,
+      lr = null,
+      Qr = null,
+      Fr = !1,
+      ar = "previews",
+      Cr = null,
+      Ar = !1,
+      fr = 0,
+      wr = null,
+      Or = 0;
 
-    function lt(tt) {
-      Dt = tt
+    function kr(rr) {
+      ar = rr
     }
 
-    function Xt(tt) {
-      var pt;
-      const ht = tt instanceof Error ? tt.name : null;
-      return null !== (pt = Kt.d.find((tt => tt === ht))) && void 0 !== pt ? pt : "other"
+    function hr(rr) {
+      var Wr;
+      const or = rr instanceof Error ? rr.name : null;
+      return null !== (Wr = Ur.c.find((rr => rr === or))) && void 0 !== Wr ? Wr : "other"
     }
 
-    function st() {
-      It ??= performance.now()
+    function cr() {
+      Lr ??= performance.now()
     }
 
-    function dt(tt) {
-      Qt ??= performance.now(), Mt = tt, jt > 0 && Wt()
+    function br() {
+      Gr(null === Cr || "ok" === Cr ? "stopped" : Cr)
     }
 
-    function Wt() {
-      null !== Qt && null !== Mt && (0, rt.B)("wasm_loaded", Qt, `${Mt}:${(0,it.k)()}`)
+    function Gr(rr) {
+      var Wr;
+      const or = wr;
+      if (null === or) return;
+      wr = null;
+      const mr = performance.now();
+      (0, zr.logClientMeasurement)("wasm_core_reboot", {
+        loadMs: Math.round(Math.max(0, (null !== (Wr = lr) && void 0 !== Wr ? Wr : or) - or)),
+        bootMs: Math.round(mr - or),
+        recycles: fr
+      }, {
+        outcome: rr,
+        deviceMemory: (0, Dr.g)()
+      })
     }
-    const ut = {
+
+    function tr(rr) {
+      lr ??= performance.now(), Cr = rr, Or > 0 && er()
+    }
+
+    function er() {
+      null !== lr && null !== Cr && (0, Br.J)("wasm_loaded", lr, `${Cr}:${(0,Dr.g)()}`)
+    }
+    const Ir = {
       ready: () => {
-        qt.b.markAdmissionAwaited()
+        pr.d.markAdmissionAwaited()
       },
       adEnded: () => {
-        qt.b.markJoinAdEnded()
+        pr.d.markJoinAdEnded()
       },
       admitted: () => {
-        qt.b.markAdmitted()
+        pr.d.markAdmitted()
       }
     };
-    var Pt = ht(43588),
-      gt = ht(43538),
-      Ft = ht(40510),
-      nt = ht(1823),
-      vt = ht(43379),
-      Zt = ht(11613),
-      yt = ht(8860),
-      Nt = ht(44344),
-      wt = ht(7131),
-      xt = ht(40094),
-      Ht = ht(45473),
-      Vt = ht(45432);
-    const ct = {
+    var vr = or(42062),
+      Mr = or(412),
+      Jr = or(773),
+      qr = or(37);
+    var Hr = or(40251),
+      ur = or(1793),
+      Tr = or(42070),
+      Yr = or(11519),
+      sr = or(8699),
+      yr = or(40936),
+      ir = or(6985),
+      Pr = or(39879),
+      jr = or(41977),
+      rW = or(41926);
+    const WW = {
       states: {
         health: !0,
         aura: !0,
@@ -2361,176 +2555,177 @@ export const modules = {
       }
     };
 
-    function zt(tt) {
-      const pt = {
-        ...Ht.c[tt]
+    function oW(rr) {
+      const Wr = {
+        ...jr.e[rr]
       };
-      for (const ht of Object.keys(ct[tt])) delete pt[ht];
-      return pt
+      for (const or of Object.keys(WW[rr])) delete Wr[or];
+      return Wr
     }
 
-    function Et() {
-      var tt, pt;
-      return null === (tt = null === (pt = (0, xt.k)()) || void 0 === pt ? void 0 : pt.localPlayerAlive()) || void 0 === tt || tt
+    function mW() {
+      var rr, Wr;
+      return null === (rr = null === (Wr = (0, Pr.i)()) || void 0 === Wr ? void 0 : Wr.localPlayerAlive()) || void 0 === rr || rr
     }
 
-    function St() {
-      var tt, pt;
-      return null !== (tt = null === (pt = (0, xt.k)()) || void 0 === pt ? void 0 : pt.localDeaths()) && void 0 !== tt ? tt : null
+    function xW() {
+      var rr, Wr;
+      return null !== (rr = null === (Wr = (0, Pr.i)()) || void 0 === Wr ? void 0 : Wr.localDeaths()) && void 0 !== rr ? rr : null
     }
-    const Jt = {
-        current: Et,
-        watch: tt => {
-          let pt = Et(),
-            ht = St();
-          return (0, wt.y)((() => {
-            const Lt = Et(),
-              Rt = St(),
-              At = null !== Rt && null !== ht && Rt !== ht;
-            ht = Rt, At ? (pt || tt(!0), tt(!1), Lt && tt(!0), pt = Lt) : Lt !== pt && (pt = Lt, tt(Lt))
+    const VW = {
+        current: mW,
+        watch: rr => {
+          let Wr = mW(),
+            or = xW();
+          return (0, ir.E)((() => {
+            const mr = mW(),
+              xr = xW(),
+              Vr = null !== xr && null !== or && xr !== or;
+            or = xr, Vr ? (Wr || rr(!0), rr(!1), mr && rr(!0), Wr = mr) : mr !== Wr && (Wr = mr, rr(mr))
           }))
         }
       },
-      tp = {
+      ZW = {
         states: {
-          ...zt("states"),
-          localPlayerAlive: Jt
+          ...oW("states"),
+          localPlayerAlive: VW
         },
         events: {
-          ...zt("events"),
+          ...oW("events"),
           localPlayerAliveSet: {
-            watch: Jt.watch
+            watch: VW.watch
           }
         },
         commands: {
-          ...zt("commands"),
+          ...oW("commands"),
           respawn: () => {
-            var tt;
-            null === (tt = (0, xt.k)()) || void 0 === tt || tt.respawn()
+            var rr;
+            null === (rr = (0, Pr.i)()) || void 0 === rr || rr.respawn()
           },
-          playEmote: tt => {
-            var pt;
-            null === (pt = (0, xt.k)()) || void 0 === pt || pt.send(Vt.c.PlayEmote, (0, Vt.F)({
-              ak: tt
+          playEmote: rr => {
+            var Wr;
+            null === (Wr = (0, Pr.i)()) || void 0 === Wr || Wr.send(rW.d.PlayEmote, (0, rW.D)({
+              BX: rr
             }))
           },
-          applyTemporaryThirdPerson: tt => {
-            var pt;
+          applyTemporaryThirdPerson: rr => {
+            var Wr;
             let {
-              durationMs: ht
-            } = tt;
-            null === (pt = (0, xt.k)()) || void 0 === pt || pt.thirdPersonFor(ht)
+              durationMs: or
+            } = rr;
+            null === (Wr = (0, Pr.i)()) || void 0 === Wr || Wr.thirdPersonFor(or)
           },
-          bindCustomButtonKeys: tt => {
-            var pt;
-            null === (pt = (0, xt.k)()) || void 0 === pt || pt.bindCustomButtonKeys(tt)
+          bindCustomButtonKeys: rr => {
+            var Wr;
+            null === (Wr = (0, Pr.i)()) || void 0 === Wr || Wr.bindCustomButtonKeys(rr)
           },
-          pressCustomButton: tt => {
-            var pt;
+          pressCustomButton: rr => {
+            var Wr;
             let {
-              id: ht,
-              down: Lt
-            } = tt;
-            null === (pt = (0, xt.k)()) || void 0 === pt || pt.pressCustomButton(ht, Lt)
+              id: or,
+              down: mr
+            } = rr;
+            null === (Wr = (0, Pr.i)()) || void 0 === Wr || Wr.pressCustomButton(or, mr)
           },
           setLookSensitivity: () => {},
-          wakeUp: tt => {
-            const pt = (0, Vt.Q)({
-                nk: tt
+          wakeUp: rr => {
+            const Wr = (0, rW.M)({
+                iX: rr
               }),
-              ht = () => {
-                const tt = (0, xt.k)();
-                return !(null !== tt && void 0 !== tt && tt.isSessionLive) || tt.send(Vt.c.StopSleeping, pt)
+              or = () => {
+                const rr = (0, Pr.i)();
+                return !(null !== rr && void 0 !== rr && rr.isSessionLive) || rr.send(rW.d.StopSleeping, Wr)
               };
-            if (!ht()) {
-              const tt = (0, wt.y)((() => {
-                ht() && tt()
+            if (!or()) {
+              const rr = (0, ir.E)((() => {
+                or() && rr()
               }))
             }
           },
-          setCameraZoom: tt => {
-            var pt;
-            null === (pt = (0, xt.k)()) || void 0 === pt || pt.setCameraZoom(tt)
+          setCameraZoom: rr => {
+            var Wr;
+            null === (Wr = (0, Pr.i)()) || void 0 === Wr || Wr.setCameraZoom(rr)
           }
         },
-        queries: zt("queries"),
+        queries: oW("queries"),
         lookups: {
-          ...zt("lookups"),
+          ...oW("lookups"),
           cameraZoom: () => {
-            var tt, pt;
-            return null !== (tt = null === (pt = (0, xt.k)()) || void 0 === pt ? void 0 : pt.cameraZoom()) && void 0 !== tt ? tt : 0
+            var rr, Wr;
+            return null !== (rr = null === (Wr = (0, Pr.i)()) || void 0 === Wr ? void 0 : Wr.cameraZoom()) && void 0 !== rr ? rr : 0
           }
         }
       };
-    var pp = ht(40122),
-      hp = ht(40102),
-      Lp = ht(40110),
-      Rp = ht(45533),
-      Ap = ht(1466),
-      bp = ht(111),
-      Up = ht(6429),
-      Gp = ht(3085),
-      ep = ht(1388);
-    const kp = {
-      xG: () => (0, Ap.g)(),
-      inbuiltOverwritten: () => Up.i,
-      reflectApplyHit: () => ep.b,
-      definerHit: () => bp.currentUrl.c,
-      emitReplaced: () => (0, Gt.e)(),
-      confirmMesh: () => (0, Gp.e)(),
-      confirmMeshHitStack: () => (0, Gp.g)()
+    var dW = or(39903),
+      RW = or(6477),
+      gW = or(39887),
+      XW = or(39894),
+      nW = or(42075),
+      SW = or(1388),
+      EW = or(113),
+      BW = or(6264),
+      NW = or(3077),
+      UW = or(1303);
+    const zW = {
+      xg: () => (0, SW.d)(),
+      inbuiltOverwritten: () => BW.h,
+      reflectApplyHit: () => UW.b,
+      definerHit: () => EW.currentUrl.c,
+      emitReplaced: () => (0, Rr.d)(),
+      confirmMesh: () => (0, NW.c)(),
+      confirmMeshHitStack: () => (0, NW.e)()
     };
-    var mp = ht(40127),
-      Tp = ht(45546);
-    var Op = ht(22),
-      rp = ht(2395),
-      fp = ht(2363),
-      Kp = ht(2447),
-      ip = ht(1418),
-      qp = ht(1460),
-      op = ht(39913);
+    var DW = or(39906),
+      pW = or(42083);
+    var KW = or(20),
+      LW = or(2330),
+      lW = or(2298),
+      QW = or(2381),
+      FW = or(1329),
+      aW = or(1383),
+      CW = or(39689);
 
-    function Ip() {
-      return qp.f.get().getCurrentLanguageCode()
+    function AW() {
+      return aW.h.get().getCurrentLanguageCode()
     }
 
-    function Qp(tt) {
-      const pt = () => {
-        tt({
-          translate: (tt, pt) => (0, ip.t)(Ip(), tt, pt),
-          keyBindingText: tt => {
-            const pt = (0, fp.u)(tt, Op.b.get("isTouchScreen"));
-            return null !== pt ? (0, ip.w)(Ip(), pt.translationKey, pt.params) : (0, fp.n)((0, fp.q)(tt))
+    function fW(rr) {
+      const Wr = () => {
+        rr({
+          translate: (rr, Wr) => (0, FW.r)(AW(), rr, Wr),
+          keyBindingText: rr => {
+            const Wr = (0, lW.y)(rr, KW.d.get("isTouchScreen"));
+            return null !== Wr ? (0, FW.s)(AW(), Wr.translationKey, Wr.params) : (0, lW.r)((0, lW.u)(rr))
           },
-          socialBadge: Kp.g,
-          hiddenNames: rp.e.shown,
-          loadsFontRest: (0, op.e)(Ip())
+          socialBadge: QW.j,
+          hiddenNames: LW.c.shown,
+          loadsFontRest: (0, CW.c)(AW())
         })
       };
-      let ht = !1;
-      const Lt = () => {
-        const tt = Ip();
-        (0, ip.n)(tt).then((() => {
-          ht || tt !== Ip() || pt()
+      let or = !1;
+      const mr = () => {
+        const rr = AW();
+        (0, FW.h)(rr).then((() => {
+          or || rr !== AW() || Wr()
         }))
       };
-      let Rt = (0, Kp.j)();
-      pt(), Lt();
-      const At = [(0, qp.j)((() => {
-        pt(), Lt()
-      })), (0, Gt.o)("customBindingsChanged", pt), (0, Gt.o)("appManagerUpdated|isTouchScreen", pt), (0, Kp.d)((() => {
-        const tt = (0, Kp.j)();
-        tt !== Rt && (Rt = tt, pt())
-      })), rp.e.subscribe(pt)];
+      let xr = (0, QW.m)();
+      Wr(), mr();
+      const Vr = [(0, aW.j)((() => {
+        Wr(), mr()
+      })), (0, Rr.m)("customBindingsChanged", Wr), (0, Rr.m)("appManagerUpdated|isTouchScreen", Wr), (0, QW.b)((() => {
+        const rr = (0, QW.m)();
+        rr !== xr && (xr = rr, Wr())
+      })), LW.c.subscribe(Wr)];
       return () => {
-        ht = !0;
-        for (const tt of At) tt()
+        or = !0;
+        for (const rr of Vr) rr()
       }
     }
-    var Yp = ht(1421),
-      Bp = ht(6335),
-      Dp = ht(40175);
-    const Mp = {
+    var wW = or(1338),
+      OW = or(41851),
+      kW = or(39957);
+    const hW = {
       general: {
         ok: "OK",
         tryAgain: "Try Again",
@@ -2557,327 +2752,444 @@ export const modules = {
         graphicsLostStillHelp: "Still blocked. Press your browser\u2019s reload button, or restart your browser.",
         stillBlockedHelpApp: "Still blocked. Close the app fully, then open it again."
       },
-      wasmScreens: Yp.wasmScreens
+      wasmScreens: wW.wasmScreens
     };
-    let Cp = null;
+    let cW = null;
 
-    function jp(tt) {
-      let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      return null === Cp ? function(tt) {
-        var pt, ht;
-        let Lt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        const [Rt, At] = tt.split(":"), bt = null !== (pt = null === (ht = Mp[Rt]) || void 0 === ht ? void 0 : ht[At]) && void 0 !== pt ? pt : tt;
-        return bt.replace(/\{\{(\w+)\}\}/g, ((tt, pt) => {
-          var ht;
-          return null !== (ht = Lt[pt]) && void 0 !== ht ? ht : tt
+    function bW(rr) {
+      let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+      return null === cW ? function(rr) {
+        var Wr, or;
+        let mr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        const [xr, Vr] = rr.split(":"), Zr = null !== (Wr = null === (or = hW[xr]) || void 0 === or ? void 0 : or[Vr]) && void 0 !== Wr ? Wr : rr;
+        return Zr.replace(/\{\{(\w+)\}\}/g, ((rr, Wr) => {
+          var or;
+          return null !== (or = mr[Wr]) && void 0 !== or ? or : rr
         }))
-      }(tt, pt) : Cp(tt, pt)
+      }(rr, Wr) : cW(rr, Wr)
     }
 
-    function lp(tt, pt) {
-      (0, Bp.c)();
-      const ht = document.createElement("div");
-      ht.setAttribute("role", "alertdialog"), ht.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;z-index:100;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.7);font:16px sans-serif;color:#fff";
-      const Lt = document.createElement("div");
-      Lt.style.cssText = "max-width:28rem;padding:1.5rem;background:#1c2333;text-align:center";
-      const Rt = document.createElement("h2");
-      Rt.textContent = jp(tt.title);
-      const At = document.createElement("p");
-      if (At.textContent = jp(tt.help, tt.helpValues), At.style.whiteSpace = "pre-line", Lt.append(Rt, At), tt.discordLink) {
-        const tt = document.createElement("a");
-        tt.href = Dp.e, tt.target = "_blank", tt.rel = "noreferrer", tt.style.color = "#8ab4ff", tt.textContent = jp("wasmScreens:reportOnDiscord"), Lt.append(tt)
+    function GW(rr, Wr) {
+      (0, OW.c)();
+      const or = document.createElement("div");
+      or.setAttribute("role", "alertdialog"), or.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;z-index:100;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.7);font:16px sans-serif;color:#fff";
+      const mr = document.createElement("div");
+      mr.style.cssText = "max-width:28rem;padding:1.5rem;background:#1c2333;text-align:center";
+      const xr = document.createElement("h2");
+      xr.textContent = bW(rr.title);
+      const Vr = document.createElement("p");
+      if (Vr.textContent = bW(rr.help, rr.helpValues), Vr.style.whiteSpace = "pre-line", mr.append(xr, Vr), rr.discordLink) {
+        const rr = document.createElement("a");
+        rr.href = kW.b, rr.target = "_blank", rr.rel = "noreferrer", rr.style.color = "#8ab4ff", rr.textContent = bW("wasmScreens:reportOnDiscord"), mr.append(rr)
       }
-      const bt = document.createElement("div");
-      return bt.style.cssText = "display:flex;gap:1rem;justify-content:center;margin-top:1.5rem", Lt.append(bt), ht.append(Lt), document.body.append(ht), new Promise((Lt => {
-        const Rt = tt => {
-            null === pt || void 0 === pt || pt.removeEventListener("abort", At), ht.remove(), Lt(tt)
+      const Zr = document.createElement("div");
+      return Zr.style.cssText = "display:flex;gap:1rem;justify-content:center;margin-top:1.5rem", mr.append(Zr), or.append(mr), document.body.append(or), new Promise((mr => {
+        const xr = rr => {
+            null === Wr || void 0 === Wr || Wr.removeEventListener("abort", Vr), or.remove(), mr(rr)
           },
-          At = () => {
-            Rt(!1)
+          Vr = () => {
+            xr(!1)
           };
-        null === pt || void 0 === pt || pt.addEventListener("abort", At, {
+        null === Wr || void 0 === Wr || Wr.addEventListener("abort", Vr, {
           once: !0
         });
-        const Ut = (tt, pt) => {
-          const ht = document.createElement("button");
-          ht.textContent = jp(tt), ht.style.cssText = "padding:0.5rem 1.25rem;font:inherit", ht.addEventListener("click", (() => {
-            Rt(pt)
-          })), bt.append(ht)
+        const dr = (rr, Wr) => {
+          const or = document.createElement("button");
+          or.textContent = bW(rr), or.style.cssText = "padding:0.5rem 1.25rem;font:inherit", or.addEventListener("click", (() => {
+            xr(Wr)
+          })), Zr.append(or)
         };
-        null !== tt.cancel && Ut(tt.cancel, !1), Ut(tt.confirm, !0)
+        null !== rr.cancel && dr(rr.cancel, !1), dr(rr.confirm, !0)
       }))
     }
-    var Xp = ht(11607),
-      sp = ht(732),
-      dp = ht(741),
-      Wp = ht(2422),
-      Pp = ht(424),
-      gp = ht(3042),
-      Fp = ht(39718),
-      np = ht(3050),
-      vp = ht(43024),
-      Zp = ht(6975),
-      yp = ht(45494),
-      Np = ht(1056),
-      wp = ht(1026),
-      xp = ht(1048),
-      Hp = ht(5382),
-      Vp = ht(2419),
-      cp = ht(3094),
-      zp = ht(40515),
-      ap = ht(914);
-    var Ep = ht(5675);
-    let Sp = null;
-    var Jp = ht(1429),
-      th = ht(1434),
-      ph = ht(2270),
-      hh = ht(6230),
-      Lh = ht(6309),
-      Rh = ht(5850),
-      Ah = ht(60),
-      bh = ht(986),
-      Uh = ht(1051),
-      Gh = ht(983),
-      eh = ht(37318),
-      kh = ht(969),
-      mh = ht(45553),
-      Th = ht(7136),
-      Oh = ht(6247);
-    var rh = ht(6263),
-      fh = ht(39);
+    var tW = or(11511),
+      eW = or(705),
+      IW = or(707),
+      vW = or(2356),
+      MW = or(3042),
+      JW = or(42044),
+      qW = or(3050);
+    const HW = ["none", "idle", "now"];
 
-    function Kh(tt) {
-      let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => document.createElement("canvas");
+    function uW() {
+      const rr = () => (0, MW.F)();
+      return {
+        memoryBytes: () => (0, MW.v)().buffer.byteLength,
+        reserveUpFront: Wr => rr().wS(Wr),
+        reserveAhead: Wr => rr().fS(Wr),
+        setCeiling: Wr => {
+          rr().OS(Wr)
+        },
+        lowWater: () => HW[rr().CS()] ?? "none",
+        stats: () => function(rr) {
+          const Wr = new Uint32Array((0, MW.v)().buffer, rr, 17),
+            or = rr => Wr[rr] ?? 0,
+            mr = rr => ({
+              upFront: or(rr),
+              ahead: or(rr + 1),
+              onDemandInFrame: or(rr + 2),
+              onDemand: or(rr + 3)
+            });
+          return {
+            memoryBytes: or(0),
+            initialBytes: or(1),
+            liveBytes: or(2),
+            peakLiveBytes: or(3),
+            headroomBytes: or(4),
+            unusedBytes: or(5),
+            ceilingBytes: or(6),
+            reservesRefused: or(7),
+            grows: mr(8),
+            grownBytes: mr(12),
+            allocationsRefused: or(16)
+          }
+        }(rr().kS()),
+        takeBallast: () => rr().hS(),
+        takePressure: () => rr().cS()
+      }
+    }
+    var TW = or(6820),
+      YW = or(6260);
+    var sW = or(42011),
+      yW = or(1459),
+      iW = or(2181),
+      PW = or(1465),
+      jW = or(5339),
+      ro = or(2347),
+      Wo = or(3079),
+      oo = or(40260),
+      mo = or(906);
+    var xo = or(5628);
+    let Vo = null;
+    var Zo = or(1343),
+      Ro = or(1354),
+      go = or(2208),
+      Xo = or(6176),
+      no = or(6252),
+      So = or(5781),
+      Eo = or(66),
+      Bo = or(964),
+      No = or(2184),
+      Uo = or(958),
+      zo = or(37262),
+      Do = or(949),
+      po = or(42086),
+      Ko = or(6992),
+      Lo = or(6194);
+
+    function Qo(rr) {
+      let {
+        surface: Wr,
+        backend: or
+      } = rr;
+      const mr = (xr = Wr.width, Vr = Wr.height, Math.max(0, xr) * Math.max(0, Vr) * 8);
+      var xr, Vr;
+      if ("webgl" !== or && "webgl1" !== or) return mr;
       try {
-        var ht;
-        const Lt = pt(),
-          Rt = tt ? Lt.getContext("webgl") : Lt.getContext("webgl2");
-        return null !== Rt && (null === (ht = Rt.getExtension("WEBGL_lose_context")) || void 0 === ht || ht.loseContext(), !0)
+        var Zr;
+        const rr = Wr,
+          mr = "webgl" === or ? rr.getContext("webgl2") : rr.getContext("webgl");
+        null === mr || void 0 === mr || null === (Zr = mr.getExtension("WEBGL_lose_context")) || void 0 === Zr || Zr.loseContext()
+      } catch {}
+      return mr
+    }
+    var Fo = or(6203);
+
+    function ao(rr) {
+      let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => document.createElement("canvas");
+      try {
+        var or;
+        const mr = Wr(),
+          xr = rr ? mr.getContext("webgl") : mr.getContext("webgl2");
+        return null !== xr && (null === (or = xr.getExtension("WEBGL_lose_context")) || void 0 === or || or.loseContext(), !0)
       } catch {
         return !1
       }
     }
-    var ih = ht(39724),
-      qh = ht(1532),
-      oh = ht(40496);
-    const Ih = "[bloxd-wasm-client]",
-      Qh = [6e4, 12e4];
-    let Yh, Bh = null;
+    var Co = or(42037),
+      Ao = or(40241);
+    const fo = "[bloxd-wasm-client]",
+      wo = [6e4, 12e4];
+    let Oo, ko = null;
 
-    function Dh(tt, pt) {
-      clearTimeout(Yh), Bh = tt;
-      const ht = (tt, Lt, Rt) => {
-        Yh = setTimeout((() => {
+    function ho(rr, Wr) {
+      clearTimeout(Oo), ko = rr;
+      const or = (rr, mr, xr) => {
+        Oo = setTimeout((() => {
           const {
-            due: Rt,
-            filledBefore: At
-          } = (0, ih.c)(), bt = function(tt, pt, ht) {
-            if (!(0, oh.d)()) return "gate";
-            const Lt = tt.joined();
-            return null === Lt ? "no-game" : Lt !== Bh ? "other-game" : tt.halted() ? "halted" : pt > 0 ? null : ht > 0 ? "filled-before" : "none-listed"
-          }(pt, Rt, At);
-          if ((0, qh.logClientMeasurement)("wasm_cache_fill", {
-              due: Rt,
-              filledBefore: At,
-              atS: Lt / 1e3
+            due: xr,
+            filledBefore: Vr
+          } = (0, Co.b)(), Zr = function(rr, Wr, or) {
+            if (!(0, Ao.d)()) return "gate";
+            const mr = rr.joined();
+            return null === mr ? "no-game" : mr !== ko ? "other-game" : rr.halted() ? "halted" : Wr > 0 ? null : or > 0 ? "filled-before" : "none-listed"
+          }(Wr, xr, Vr);
+          if ((0, zr.logClientMeasurement)("wasm_cache_fill", {
+              due: xr,
+              filledBefore: Vr,
+              atS: mr / 1e3
             }, {
-              result: null !== bt && void 0 !== bt ? bt : "filling"
-            }), null === bt) {
-            console.info(`${Ih} wasm cache fill: downloading ${Rt} module(s) for the HTTP cache, ${Lt/1e3} s after playable`);
-            const tt = performance.now();
-            return void(0, ih.f)().then((pt => {
+              result: null !== Zr && void 0 !== Zr ? Zr : "filling"
+            }), null === Zr) {
+            console.info(`${fo} wasm cache fill: downloading ${xr} module(s) for the HTTP cache, ${mr/1e3} s after playable`);
+            const rr = performance.now();
+            return void(0, Co.e)().then((Wr => {
               let {
-                downloaded: ht,
-                failed: Lt
-              } = pt;
-              const Rt = (0, ih.c)().due,
-                At = Math.round(performance.now() - tt),
-                bt = Lt > 0 ? "failed" : Rt > 0 ? "left" : "filled";
-              (0, qh.logClientMeasurement)("wasm_cache_fill_done", {
-                downloaded: ht,
-                failed: Lt,
-                left: Rt,
-                ms: At
+                downloaded: or,
+                failed: mr
+              } = Wr;
+              const xr = (0, Co.b)().due,
+                Vr = Math.round(performance.now() - rr),
+                Zr = mr > 0 ? "failed" : xr > 0 ? "left" : "filled";
+              (0, zr.logClientMeasurement)("wasm_cache_fill_done", {
+                downloaded: or,
+                failed: mr,
+                left: xr,
+                ms: Vr
               }, {
-                result: bt
-              }), console.info(`${Ih} wasm cache fill ${bt}: ${ht} downloaded, ${Lt} failed, ${Rt} still due, ${At} ms`)
+                result: Zr
+              }), console.info(`${fo} wasm cache fill ${Zr}: ${or} downloaded, ${mr} failed, ${xr} still due, ${Vr} ms`)
             }))
           }
-          const Ut = "gate" === bt ? void 0 : Qh[tt + 1],
-            Gt = `${Ih} wasm cache fill skipped: ${bt}, ${Lt/1e3} s after playable, ${`${Rt} module(s) due, ${At} filled before`}${void 0===Ut?"":"; checking again later"}`;
-          "none-listed" === bt || "filled-before" === bt ? console.info(Gt) : "gate" !== bt && console.warn(Gt), void 0 !== Ut && ht(tt + 1, Ut, Ut - Lt)
-        }), Rt)
+          const dr = "gate" === Zr ? void 0 : wo[rr + 1],
+            Rr = `${fo} wasm cache fill skipped: ${Zr}, ${mr/1e3} s after playable, ${`${xr} module(s) due, ${Vr} filled before`}${void 0===dr?"":"; checking again later"}`;
+          "none-listed" === Zr || "filled-before" === Zr ? console.info(Rr) : "gate" !== Zr && console.warn(Rr), void 0 !== dr && or(rr + 1, dr, dr - mr)
+        }), xr)
       };
-      ht(0, Qh[0], Qh[0])
+      or(0, wo[0], wo[0])
     }
-    var Mh = ht(1166);
-    var Ch = ht(41887),
-      jh = ht(45558);
-    class lh {
-      constructor(tt, pt, ht) {
-        this.showView = tt, this.holdForAd = pt, this.render = ht
+    var co = or(1079);
+    const bo = {
+      noaReady: null,
+      beforeServerListeners: null,
+      wasmNetReady: null,
+      wasmSessionReady: null,
+      serverSilenceExcused: null
+    };
+    var Go = or(42093);
+    class to {
+      constructor(rr, Wr, or) {
+        this.showView = rr, this.holdForAd = Wr, this.render = or
       }
       pointerUnlockRequestsChanged() {
-        (0, mh.C)()
+        (0, po.w)()
       }
       pointerLockDebugEntries() {
         return [{
           label: "Locked to the canvas",
-          value: String((0, mh.q)())
+          value: String((0, po.n)())
         }]
       }
-      setGameViewShown(tt) {
-        this.showView(tt)
+      setGameViewShown(rr) {
+        this.showView(rr)
       }
-      setGameView(tt) {
-        (0, jh.k)(tt)
+      setGameView(rr) {
+        (0, Go.p)(rr)
       }
-      videoAdHold(tt, pt) {
-        this.holdForAd(tt, pt)
+      videoAdHold(rr, Wr) {
+        this.holdForAd(rr, Wr)
       }
       gameRender() {
         return this.render()
       }
     }
-    class Xh {
-      leave(tt) {
-        ! function(tt) {
-          if (null !== (0, Tt.d)().websocketUrl) try {
-            (0, wt.K)().leaveGame(tt)
+    class eo {
+      leave(rr) {
+        ! function(rr) {
+          if (null !== (0, Sr.c)().websocketUrl) try {
+            (0, ir.N)().leaveGame(rr)
           } finally {
-            (0, Tt.n)({
+            (0, Sr.q)({
               websocketUrl: null
             })
           }
-        }(tt)
+        }(rr)
       }
       isReplay() {
         return !1
       }
     }
-    class sh {
-      constructor(tt) {
-        this.workMs = tt
+    class Io {
+      constructor(rr) {
+        this.workMs = rr
       }
-      watchFrameStarts(tt) {
-        return (0, wt.u)(tt)
+      watchFrameStarts(rr) {
+        return (0, ir.z)(rr)
       }
-      watchFrames(tt) {
-        return (0, wt.q)(tt)
+      watchFrames(rr) {
+        return (0, ir.v)(rr)
       }
-      watchTicks(tt) {
-        return (0, wt.y)(tt)
+      watchTicks(rr) {
+        return (0, ir.E)(rr)
       }
       frameWorkMs() {
         return this.workMs()
       }
     }
-    var dh = ht(40178),
-      Wh = ht(1621),
-      uh = ht(45560);
+    var vo = or(39964),
+      Mo = or(1595),
+      Jo = or(42097);
 
-    function Ph(tt) {
-      return tt >= 0 ? Math.min(1, tt) : 0
+    function qo(rr) {
+      return rr >= 0 ? Math.min(1, rr) : 0
     }
 
-    function gh(tt, pt) {
+    function Ho(rr, Wr) {
       const {
-        fade: ht
-      } = tt;
-      return null === ht || pt - ht.at >= ht.ms ? tt.volume : ht.from + (tt.volume - ht.from) * Math.max(0, (pt - ht.at) / ht.ms)
+        fade: or
+      } = rr;
+      return null === or || Wr - or.at >= or.ms ? rr.volume : or.from + (rr.volume - or.from) * Math.max(0, (Wr - or.at) / or.ms)
     }
 
-    function Fh(tt) {
-      const pt = Object.entries(tt),
-        ht = new Uint32Array(pt.length);
-      let Lt = 0;
-      for (const [bt, [, Ut]] of pt.entries()) ht[bt] = Ut.length, Lt += Ut.length;
-      const Rt = new Float64Array(3 * Lt);
-      let At = 0;
-      for (const [, bt] of pt)
-        for (const tt of bt) Rt.set(tt, At), At += 3;
+    function uo(rr) {
+      const Wr = Object.entries(rr),
+        or = new Uint32Array(Wr.length);
+      let mr = 0;
+      for (const [Zr, [, dr]] of Wr.entries()) or[Zr] = dr.length, mr += dr.length;
+      const xr = new Float64Array(3 * mr);
+      let Vr = 0;
+      for (const [, Zr] of Wr)
+        for (const rr of Zr) xr.set(rr, Vr), Vr += 3;
       return {
-        blocks: pt.map((tt => {
-          let [pt] = tt;
-          return pt
+        blocks: Wr.map((rr => {
+          let [Wr] = rr;
+          return Wr
         })).join("\0"),
-        counts: ht,
-        values: Rt
+        counts: or,
+        values: xr
       }
     }
-    class nh {
-      constructor(tt, pt) {
-        this.core = tt, this.warn = pt, this.latest = 0
+    class To {
+      constructor(rr, Wr) {
+        this.core = rr, this.warn = Wr, this.latest = 0
       }
       async feed() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : vh;
-        const pt = ++this.latest;
-        let ht;
+        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Yo;
+        const Wr = ++this.latest;
+        let or;
         try {
-          ht = await tt()
-        } catch (Lt) {
-          return void(this.core.isStopped || pt !== this.latest || this.warn("the block colours didn't load, so block particles draw grey", Lt))
+          or = await rr()
+        } catch (mr) {
+          return void(this.core.isStopped || Wr !== this.latest || this.warn("the block colours didn't load, so block particles draw grey", mr))
         }
-        pt === this.latest && (this.core.setBlockColours(ht) || this.core.isStopped || this.warn("the core refused the block colours: block particles draw grey"))
+        Wr === this.latest && (this.core.setBlockColours(or) || this.core.isStopped || this.warn("the core refused the block colours: block particles draw grey"))
       }
     }
-    async function vh() {
-      return Fh((await ht.e(268).then((() => ht(37657)))).averageColors)
+    async function Yo() {
+      return uo((await or.e(10).then((() => or(37635)))).averageColors)
     }
-    var Zh = ht(7139),
-      yh = ht(7145),
-      Nh = ht(40049),
-      wh = ht(5633),
-      xh = ht(39662),
-      Hh = ht(40014),
-      Vh = ht(716),
-      ch = ht(41173),
-      zh = ht(709),
-      ah = ht(432),
-      Eh = ht(39952);
-    const Sh = [3e4, 12e4, 3e5];
-    class Jh extends Error {}
-    const tL = {
-      mobTypes: Vh.l,
-      vehicleTypes: ch.b,
-      mobAiStates: Vh.i,
-      playerPoses: zh.n
+    var so = or(6995),
+      yo = or(7003),
+      io = or(39841),
+      Po = or(5585),
+      jo = or(39962),
+      rm = or(39812),
+      Wm = or(697),
+      om = or(41114),
+      mm = or(691),
+      xm = or(423),
+      Vm = or(39743);
+    const Zm = [3e4, 12e4, 3e5];
+    class dm extends Error {}
+    const Rm = {
+      mobTypes: Wm.m,
+      vehicleTypes: om.c,
+      mobAiStates: Wm.l,
+      playerPoses: mm.k
     };
-    var pL = ht(39943),
-      hL = ht(39958),
-      LL = ht(39979),
-      RL = ht(40044),
-      AL = ht(5320),
-      bL = ht(1233),
-      UL = ht(45568),
-      GL = ht(45576),
-      eL = ht(3120),
-      kL = ht(43373),
-      mL = ht(7160),
-      TL = ht(3914);
-    const OL = TL.w.KeysDisabled | TL.w.LookFrozen | TL.w.ClicksSuppressed,
-      rL = eL.j;
-    var fL = (0, GL.c)("resumingConn");
-    class KL {
-      constructor(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
-        this.shell = tt, this.now = pt, this.session = void 0, this.attempt = null, this.landed = null, this.initialInfoConn = 0, this.initialInfoOffer = !1, this.completedEarlyConn = 0, Object.defineProperty(this, fL, {
+    var gm = or(39731),
+      Xm = or(39747),
+      nm = or(39772),
+      Sm = or(39837),
+      Em = or(5280),
+      Bm = or(1168),
+      Nm = or(42100),
+      Um = or(42109),
+      zm = or(3107),
+      Dm = or(1432);
+    const pm = "Reconnecting";
+    class Km {
+      constructor(rr) {
+        this.hooks = rr, this.graceMs = 0, this.sessionBased = !1, this.controller = void 0, this.frozen = !1, this.stopped = !1, this.listening = !1, this.ended = !1, this.retryNow = () => {
+          "visible" === document.visibilityState && this.controller.retryNow()
+        }, this.onPageHide = rr => {
+          rr.persisted || this.leave()
+        }, this.controller = new zm.c((Wr => rr.reconnect(Wr)), {
+          isSessionLive: () => !this.ended && rr.isLive(),
+          onPhaseChanged: rr => {
+            this.onPhaseChanged(rr)
+          },
+          onReconnected: Wr => {
+            rr.onReconnected(Wr)
+          },
+          onGaveUp: Wr => {
+            !this.ended && rr.isLive() && rr.onGaveUp(this.sessionBased, Wr)
+          }
+        })
+      }
+      onInitialInfo(rr, Wr) {
+        this.graceMs = rr, this.sessionBased = Wr
+      }
+      canHoldSeat() {
+        return this.graceMs > 0 && !this.ended
+      }
+      isResuming() {
+        return "connected" !== this.controller.phase
+      }
+      onConnectionLost(rr) {
+        this.ended || this.controller.onConnectionLost(rr, this.graceMs)
+      }
+      onResuming() {
+        this.ended || this.controller.onResuming()
+      }
+      onResumed() {
+        this.controller.stop()
+      }
+      leave() {
+        const rr = this.isResuming() && !this.controller.awaitingResumeOnRoom,
+          Wr = this.controller.heldToken;
+        this.end(), rr && "" !== Wr && this.hooks.releaseSeat(Wr)
+      }
+      end() {
+        this.ended = !0, this.controller.stop()
+      }
+      onPhaseChanged(rr) {
+        const Wr = (0, zm.z)(rr);
+        Wr !== this.stopped && (this.stopped = Wr, this.hooks.freeze(Wr));
+        const or = "frozen" === rr || "resuming" === rr && this.frozen;
+        or && !this.frozen ? (0, Dm.u)(pm, {
+          overridesPause: !0
+        }) : !or && this.frozen && (0, Dm.t)(pm), this.frozen = or, this.setListening("connected" !== rr), Rr.l.Un(zm.y, or ? "frozen" : rr)
+      }
+      setListening(rr) {
+        rr !== this.listening && (this.listening = rr, rr ? (window.addEventListener("online", this.retryNow), document.addEventListener("visibilitychange", this.retryNow), window.addEventListener("pagehide", this.onPageHide)) : (window.removeEventListener("online", this.retryNow), document.removeEventListener("visibilitychange", this.retryNow), window.removeEventListener("pagehide", this.onPageHide)))
+      }
+    }
+    var Lm = or(7020),
+      lm = or(3903);
+    const Qm = lm.y.KeysDisabled | lm.y.LookFrozen | lm.y.ClicksSuppressed,
+      Fm = zm.d;
+    var am = (0, Um.e)("resumingConn");
+    class Cm {
+      constructor(rr) {
+        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
+        this.shell = rr, this.now = Wr, this.session = void 0, this.attempt = null, this.landed = null, this.initialInfoConn = 0, this.initialInfoOffer = !1, this.completedEarlyConn = 0, Object.defineProperty(this, am, {
           writable: !0,
           value: 0
-        }), this.drops = 0, this.session = new kL.e({
-          reconnect: tt => this.reconnect(tt),
-          isLive: () => tt.isLive(),
-          onReconnected: pt => {
-            this.landed = pt, tt.onReconnected(pt), this.landIfResumed()
+        }), this.drops = 0, this.session = new Km({
+          reconnect: rr => this.reconnect(rr),
+          isLive: () => rr.isLive(),
+          onReconnected: Wr => {
+            this.landed = Wr, rr.onReconnected(Wr), this.landIfResumed()
           },
-          onGaveUp: (pt, ht) => {
-            this.abortAttempt(), tt.onGaveUp(pt, ht)
+          onGaveUp: (Wr, or) => {
+            this.abortAttempt(), rr.onGaveUp(Wr, or)
           },
-          freeze: pt => {
-            tt.iH(pt), (0, mL.h)(OL, pt ? OL : 0, "reconnectFreeze")
+          freeze: Wr => {
+            rr.gM(Wr), (0, Lm.h)(Qm, Wr ? Qm : 0, "reconnectFreeze")
           },
-          releaseSeat: tt => {
-            this.releaseSeat(tt)
+          releaseSeat: rr => {
+            this.releaseSeat(rr)
           }
         })
       }
@@ -2885,172 +3197,217 @@ export const modules = {
         return this.session.isResuming()
       }
       get resumingConn() {
-        return (0, UL.d)(this, fL)[fL]
+        return (0, Nm.d)(this, am)[am]
       }
       canHoldSeat() {
         return this.session.canHoldSeat()
       }
-      onInitialInfo(tt) {
+      onInitialInfo(rr) {
         let {
-          conn: pt,
-          graceMs: ht,
-          sessionBased: Lt,
-          replayOffer: Rt
-        } = tt;
-        this.session.onInitialInfo(ht, Lt), this.isResuming() && (this.initialInfoConn = pt, this.initialInfoOffer = Rt, this.landIfResumed())
+          conn: Wr,
+          graceMs: or,
+          sessionBased: mr,
+          replayOffer: xr
+        } = rr;
+        this.session.onInitialInfo(or, mr), this.isResuming() && (this.initialInfoConn = Wr, this.initialInfoOffer = xr, this.landIfResumed())
       }
-      onResumeComplete(tt) {
-        0 !== tt && (tt === (0, UL.d)(this, fL)[fL] ? ((0, UL.d)(this, fL)[fL] = 0, this.session.onResumed()) : this.isResuming() && (this.completedEarlyConn = tt))
+      onResumeComplete(rr) {
+        0 !== rr && (rr === (0, Nm.d)(this, am)[am] ? ((0, Nm.d)(this, am)[am] = 0, this.session.onResumed()) : this.isResuming() && (this.completedEarlyConn = rr))
       }
-      onDropped(tt) {
-        this.drops++, this.landed = null, this.initialInfoConn = 0, this.initialInfoOffer = !1, this.completedEarlyConn = 0, (0, UL.d)(this, fL)[fL] = 0, this.session.onConnectionLost(tt)
+      onDropped(rr) {
+        this.drops++, this.landed = null, this.initialInfoConn = 0, this.initialInfoOffer = !1, this.completedEarlyConn = 0, (0, Nm.d)(this, am)[am] = 0, this.session.onConnectionLost(rr)
       }
       leave() {
         this.session.leave(), this.dispose()
       }
       dispose() {
-        this.abortAttempt(), this.landed = null, this.completedEarlyConn = 0, (0, UL.d)(this, fL)[fL] = 0, this.session.end()
+        this.abortAttempt(), this.landed = null, this.completedEarlyConn = 0, (0, Nm.d)(this, am)[am] = 0, this.session.end()
       }
-      reconnect(tt) {
-        const pt = this.attempt;
-        if (null !== pt && this.awaitingJoinRoom(pt)) return pt.result;
+      reconnect(rr) {
+        const Wr = this.attempt;
+        if (null !== Wr && this.awaitingJoinRoom(Wr)) return Wr.result;
         this.abortAttempt();
-        const ht = new AbortController,
-          Lt = this.drops,
-          Rt = {
+        const or = new AbortController,
+          mr = this.drops,
+          xr = {
             attachedAt: null
           },
-          At = this.shell.reconnect(tt, ht.signal, (() => {
-            Rt.attachedAt = this.now()
-          })).then((tt => {
-            if (this.clearAttempt(bt), this.drops !== Lt) throw new Error("the resumed room dropped before its attempt settled");
-            return tt
-          }), (tt => {
-            throw this.clearAttempt(bt), tt
+          Vr = this.shell.reconnect(rr, or.signal, (() => {
+            xr.attachedAt = this.now()
+          })).then((rr => {
+            if (this.clearAttempt(Zr), this.drops !== mr) throw new Error("the resumed room dropped before its attempt settled");
+            return rr
+          }), (rr => {
+            throw this.clearAttempt(Zr), rr
           })),
-          bt = {
-            abort: ht,
-            socket: Rt,
-            result: At
+          Zr = {
+            abort: or,
+            socket: xr,
+            result: Vr
           };
-        return this.attempt = bt, At
+        return this.attempt = Zr, Vr
       }
-      clearAttempt(tt) {
-        this.attempt === tt && (this.attempt = null)
+      clearAttempt(rr) {
+        this.attempt === rr && (this.attempt = null)
       }
       abortAttempt() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : new DOMException("the reconnect attempt was given up", "AbortError");
-        const pt = this.attempt;
-        this.attempt = null, null === pt || void 0 === pt || pt.abort.abort(tt)
+        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : new DOMException("the reconnect attempt was given up", "AbortError");
+        const Wr = this.attempt;
+        this.attempt = null, null === Wr || void 0 === Wr || Wr.abort.abort(rr)
       }
-      awaitingJoinRoom(tt) {
-        const pt = tt.socket.attachedAt;
-        return null !== pt && this.now() - pt < rL
+      awaitingJoinRoom(rr) {
+        const Wr = rr.socket.attachedAt;
+        return null !== Wr && this.now() - Wr < Fm
       }
-      releaseSeat(tt) {
-        const pt = this.attempt,
-          ht = null !== pt && this.awaitingJoinRoom(pt);
-        this.abortAttempt(new hp.r), ht || this.shell.releaseSeat(tt)
+      releaseSeat(rr) {
+        const Wr = this.attempt,
+          or = null !== Wr && this.awaitingJoinRoom(Wr);
+        this.abortAttempt(new gW.t), or || this.shell.releaseSeat(rr)
       }
       landIfResumed() {
-        const tt = this.landed;
-        if (null !== tt && tt.conn === this.initialInfoConn) {
-          const pt = this.initialInfoOffer && this.completedEarlyConn !== tt.conn;
-          if (this.landed = null, this.initialInfoConn = 0, this.initialInfoOffer = !1, this.completedEarlyConn = 0, this.abortAttempt(), !pt) return void this.session.onResumed();
-          (0, UL.d)(this, fL)[fL] = tt.conn, this.session.onResuming()
+        const rr = this.landed;
+        if (null !== rr && rr.conn === this.initialInfoConn) {
+          const Wr = this.initialInfoOffer && this.completedEarlyConn !== rr.conn;
+          if (this.landed = null, this.initialInfoConn = 0, this.initialInfoOffer = !1, this.completedEarlyConn = 0, this.abortAttempt(), !Wr) return void this.session.onResumed();
+          (0, Nm.d)(this, am)[am] = rr.conn, this.session.onResuming()
         }
       }
     }
-    var iL = ht(43376),
-      qL = ht(45585),
-      oL = ht(39994),
-      IL = ht(39987),
-      QL = ht(2707),
-      YL = ht(2345),
-      BL = ht(6078),
-      DL = ht(40017),
-      ML = ht(7366);
-
-    function CL(tt) {
-      let {
-        pack: pt,
-        gameSource: ht
-      } = tt;
-      if (null !== ht && "" !== ht) return `game:${ht}`;
-      if (null === pt) return "default";
-      const {
-        id: Lt,
-        version: Rt
-      } = pt.metaData;
-      if (Lt !== QL.s.CUSTOM) return `${Lt}@${Rt}`;
-      const At = [];
-      for (const bt of [pt.textureOverrides, pt.modelOverrides, pt.animations])
-        for (const [tt, pt] of Object.entries(null !== bt && void 0 !== bt ? bt : {})) At.push(`${tt}:${pt.length}`);
-      return `${Lt}:${(0,YL.o)(At.join())}`
+    class Am {
+      constructor(rr) {
+        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
+        this.onSilent = rr, this.now = Wr, this.lastHeardAt = void 0, this.resumedAt = void 0, this.lastCheckAt = void 0, this.wasVisible = "visible" === document.visibilityState, this.interval = void 0, this.check = () => {
+          var rr;
+          const Wr = this.now(),
+            or = Wr - this.lastCheckAt <= 2e3;
+          this.lastCheckAt = Wr;
+          const mr = "visible" === document.visibilityState;
+          !mr || or && this.wasVisible || (this.resumedAt = Wr), this.wasVisible = mr, mr && null !== (rr = bo.serverSilenceExcused) && void 0 !== rr && rr.call(bo) ? this.lastHeardAt = Wr : mr && Wr - this.lastHeardAt > 12e3 && Wr - this.resumedAt > 2e3 && this.onSilent()
+        }, this.lastHeardAt = Wr(), this.resumedAt = this.lastHeardAt, this.lastCheckAt = this.lastHeardAt, this.interval = setInterval(this.check, 1e3), document.addEventListener("visibilitychange", this.check), window.addEventListener("online", this.check)
+      }
+      heard() {
+        this.lastHeardAt = this.now()
+      }
+      dispose() {
+        clearInterval(this.interval), document.removeEventListener("visibilitychange", this.check), window.removeEventListener("online", this.check)
+      }
     }
-    var jL = ht(6298),
-      lL = ht(5653),
-      XL = ht(45593),
-      sL = ht(1028),
-      dL = ht(5657),
-      WL = ht(97),
-      uL = ht(5432),
-      PL = ht(5398),
-      gL = ht(5422),
-      FL = ht(5400),
-      nL = ht(6401),
-      vL = ht(6087),
-      ZL = ht(40076),
-      yL = ht(40072),
-      NL = ht(40085);
-    const wL = yh.Z.ChunkRequested | yh.Z.ChunkStored | yh.Z.MeshLanded | yh.Z.PlayerChunk | yh.Z.WorldgenQueued | yh.Z.WorldgenGenerated;
-    var xL = ht(5828),
-      HL = ht(41127),
-      VL = ht(3918),
-      cL = ht(1982),
-      zL = ht(2071),
-      aL = ht(1516),
-      EL = ht(4413),
-      SL = ht(764),
-      JL = ht(809),
-      tR = ht(6342),
-      pR = ht(43400),
-      hR = ht(3921),
-      LR = ht(7153),
-      RR = ht(2792),
-      AR = ht(45595);
-    const bR = 1e3 / 72;
-    class UR {
+    var fm = or(42116),
+      wm = or(39786),
+      Om = or(39781),
+      km = or(2670),
+      hm = or(2280),
+      cm = or(6013),
+      bm = or(39816),
+      Gm = or(7224);
+
+    function tm(rr) {
+      let {
+        pack: Wr,
+        gameSource: or
+      } = rr;
+      if (null !== or && "" !== or) return `game:${or}`;
+      if (null === Wr) return "default";
+      const {
+        id: mr,
+        version: xr
+      } = Wr.metaData;
+      if (mr !== km.p.CUSTOM) return `${mr}@${xr}`;
+      const Vr = [];
+      for (const Zr of [Wr.textureOverrides, Wr.modelOverrides, Wr.animations])
+        for (const [rr, Wr] of Object.entries(null !== Zr && void 0 !== Zr ? Zr : {})) Vr.push(`${rr}:${Wr.length}`);
+      return `${mr}:${(0,hm.q)(Vr.join())}`
+    }
+    var em = or(6241),
+      Im = or(5606),
+      Mm = or(42118),
+      Jm = or(1133),
+      qm = or(5611),
+      Hm = or(103),
+      um = or(5387),
+      Tm = or(5348),
+      Ym = or(5373),
+      sm = or(5360),
+      ym = or(37307),
+      im = or(6025),
+      Pm = or(39868),
+      jm = or(39860),
+      rx = or(39870);
+    const Wx = yo.U.ChunkRequested | yo.U.ChunkStored | yo.U.MeshLanded | yo.U.PlayerChunk | yo.U.WorldgenQueued | yo.U.WorldgenGenerated;
+    var ox = or(5765),
+      mx = or(40789),
+      xx = or(3911),
+      Vx = or(1920),
+      Zx = or(2e3),
+      dx = or(4433),
+      Rx = or(742),
+      gx = or(807);
+    const Xx = 5,
+      nx = 1e4,
+      Sx = 150,
+      Ex = Sx + 10;
+    let Bx, Nx = [],
+      Ux = 0,
+      zx = !1;
+
+    function Dx(rr, Wr) {
+      zx || (zx = !0, document.addEventListener("pointerlockchange", (() => {
+        Ux++
+      })));
+      const or = Ux,
+        mr = performance.now();
+      clearTimeout(Bx), Bx = setTimeout((() => {
+        const xr = performance.now();
+        xr - mr > 2 * Sx || !rr() || ! function(rr) {
+          return "visible" === document.visibilityState && !document.hasFocus() && Boolean(document.pointerLockElement) && Ux === rr && !(0, nr.f)()
+        }(or) || (Nx = Nx.filter((rr => xr - rr < nx)), Nx.length >= Xx || (Nx.push(xr), window.focus(), Wr()))
+      }), Sx)
+    }
+    var px = or(2088);
+
+    function Kx(rr) {
+      const Wr = rr instanceof Element && rr !== document.body && rr !== document.documentElement && !(0, Zx.n)(rr) && !rr.closest("#root");
+      return {
+        editable: (0, px.e)(rr),
+        outsideView: Wr
+      }
+    }
+    var Lx = or(3919),
+      lx = or(7016),
+      Qx = or(2763),
+      Fx = or(42124);
+    const ax = 1e3 / 72;
+    class Cx {
       constructor() {
         this.lastMs = null, this.playMs = 0, this.sinceEnteredMs = 0, this.started = !1, this.windowMs = 0, this.intervals = [], this.late = 0, this.undrawn = 0, this.hitches = 0, this.badInRow = 0, this.fell = null
       }
       get fallenBack() {
         return this.fell
       }
-      frame(tt, pt, ht) {
+      frame(rr, Wr, or) {
         if (null !== this.fell) return null;
-        if (!ht) return this.leftPlay(), null;
-        const Lt = this.lastMs;
-        if (this.lastMs = tt, null === Lt) return null;
-        const Rt = tt - Lt;
-        if (!(Rt > 0) || Rt > 5e3) return this.leftPlay(), this.lastMs = tt, null;
-        this.started = !0, this.playMs += Rt, this.sinceEnteredMs += Rt, this.windowMs += Rt, this.intervals.push(Rt);
-        const At = Rt > 25,
-          bt = "drawn" !== pt;
-        return this.late += At ? 1 : 0, this.undrawn += bt ? 1 : 0, this.hitches += At || bt ? 1 : 0, this.windowMs < 1e4 ? null : this.judge()
+        if (!or) return this.leftPlay(), null;
+        const mr = this.lastMs;
+        if (this.lastMs = rr, null === mr) return null;
+        const xr = rr - mr;
+        if (!(xr > 0) || xr > 5e3) return this.leftPlay(), this.lastMs = rr, null;
+        this.started = !0, this.playMs += xr, this.sinceEnteredMs += xr, this.windowMs += xr, this.intervals.push(xr);
+        const Vr = xr > 25,
+          Zr = "drawn" !== Wr;
+        return this.late += Vr ? 1 : 0, this.undrawn += Zr ? 1 : 0, this.hitches += Vr || Zr ? 1 : 0, this.windowMs < 1e4 ? null : this.judge()
       }
       judge() {
-        const tt = this.intervals.length,
-          pt = GR(this.intervals),
-          ht = this.late / tt,
-          Lt = this.undrawn / tt,
-          Rt = pt <= 20 && this.hitches / tt >= .2,
-          At = this.sinceEnteredMs - this.windowMs >= 6e4;
-        return this.newWindow(), At ? (this.badInRow = Rt ? this.badInRow + 1 : 0, this.badInRow < 3 ? null : (this.fell = {
+        const rr = this.intervals.length,
+          Wr = Ax(this.intervals),
+          or = this.late / rr,
+          mr = this.undrawn / rr,
+          xr = Wr <= 20 && this.hitches / rr >= .2,
+          Vr = this.sinceEnteredMs - this.windowMs >= 6e4;
+        return this.newWindow(), Vr ? (this.badInRow = xr ? this.badInRow + 1 : 0, this.badInRow < 3 ? null : (this.fell = {
           playMs: this.playMs,
-          medianMs: pt,
-          lateShare: ht,
-          undrawnShare: Lt
+          medianMs: Wr,
+          lateShare: or,
+          undrawnShare: mr
         }, this.fell)) : null
       }
       newWindow() {
@@ -3061,102 +3418,102 @@ export const modules = {
       }
     }
 
-    function GR(tt) {
-      var pt;
-      const ht = [...tt].sort(((tt, pt) => tt - pt));
-      return null !== (pt = ht[ht.length >> 1]) && void 0 !== pt ? pt : Number.NaN
+    function Ax(rr) {
+      var Wr;
+      const or = [...rr].sort(((rr, Wr) => rr - Wr));
+      return null !== (Wr = or[or.length >> 1]) && void 0 !== Wr ? Wr : Number.NaN
     }
-    const eR = 1e3,
-      kR = {
+    const fx = 1e3,
+      wx = {
         look: 1 / 0,
         press: 1 / 0
       };
-    let mR = null,
-      TR = !1;
+    let Ox = null,
+      kx = !1;
 
-    function OR(tt, pt) {
-      if (!TR) return;
-      null !== mR && mR[pt ? "lookStamps" : "pressStamps"]++;
-      const ht = pt ? "look" : "press";
-      tt < kR[ht] && (kR[ht] = tt)
+    function hx(rr, Wr) {
+      if (!kx) return;
+      null !== Ox && Ox[Wr ? "lookStamps" : "pressStamps"]++;
+      const or = Wr ? "look" : "press";
+      rr < wx[or] && (wx[or] = rr)
     }
 
-    function rR(tt, pt, ht, Lt) {
-      if ("mid_frames" !== pt) return tt;
+    function cx(rr, Wr, or, mr) {
+      if ("mid_frames" !== Wr) return rr;
       const {
-        parts: Rt,
-        overridden: At
-      } = (0, FL.h)();
-      if (!Rt.has("transfer")) return console.info(`[mid frames] parts ${[...Rt].join(",")||"none"}: no transfer`), tt;
-      At && console.info(`[mid frames] parts ${[...Rt].join(",")}`);
-      const bt = ht ? Lt ? function() {
-        var tt;
+        parts: xr,
+        overridden: Vr
+      } = (0, sm.n)();
+      if (!xr.has("transfer")) return console.info(`[mid frames] parts ${[...xr].join(",")||"none"}: no transfer`), rr;
+      Vr && console.info(`[mid frames] parts ${[...xr].join(",")}`);
+      const Zr = or ? mr ? function() {
+        var rr;
         if ("undefined" === typeof OffscreenCanvas || !("transferControlToOffscreen" in HTMLCanvasElement.prototype)) return !1;
-        const pt = new OffscreenCanvas(1, 1).getContext("webgl2");
-        return null === pt || void 0 === pt || null === (tt = pt.getExtension("WEBGL_lose_context")) || void 0 === tt || tt.loseContext(), null !== pt
+        const Wr = new OffscreenCanvas(1, 1).getContext("webgl2");
+        return null === Wr || void 0 === Wr || null === (rr = Wr.getExtension("WEBGL_lose_context")) || void 0 === rr || rr.loseContext(), null !== Wr
       }() ? null : "OffscreenCanvas has no WebGL2 here" : "the page's renderer is open already" : "the renderer isn't WebGL2";
-      return null !== bt ? (console.info(`[mid frames] none this session: ${bt}`), tt) : tt.transferControlToOffscreen()
+      return null !== Zr ? (console.info(`[mid frames] none this session: ${Zr}`), rr) : rr.transferControlToOffscreen()
     }
-    class fR {
+    class bx {
       constructor() {
         this.element = null
       }
-      set(tt) {
-        if (tt === (null !== this.element)) return;
-        var pt;
-        if (!tt) return null === (pt = this.element) || void 0 === pt || pt.remove(), void(this.element = null);
-        const ht = document.createElement("div");
-        ht.style.cssText = "position:fixed;left:0;bottom:0;width:1px;height:1px;background:rgba(0,0,0,.01);pointer-events:none;z-index:1", document.body.append(ht), ht.animate([{
+      set(rr) {
+        if (rr === (null !== this.element)) return;
+        var Wr;
+        if (!rr) return null === (Wr = this.element) || void 0 === Wr || Wr.remove(), void(this.element = null);
+        const or = document.createElement("div");
+        or.style.cssText = "position:fixed;left:0;bottom:0;width:1px;height:1px;background:rgba(0,0,0,.01);pointer-events:none;z-index:1", document.body.append(or), or.animate([{
           transform: "translateX(0)"
         }, {
           transform: "translateX(1px)"
         }], {
           duration: 1e3,
           iterations: 1 / 0
-        }), this.element = ht
+        }), this.element = or
       }
     }
-    class KR {
+    class Gx {
       constructor() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-        this.samples = tt, this.sumMs = 0, this.count = 0
+        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+        this.samples = rr, this.sumMs = 0, this.count = 0
       }
-      add(tt) {
-        this.sumMs += tt, this.count++, null !== this.samples && this.samples.length < 5e3 && this.samples.push(Math.round(10 * tt) / 10)
+      add(rr) {
+        this.sumMs += rr, this.count++, null !== this.samples && this.samples.length < 5e3 && this.samples.push(Math.round(10 * rr) / 10)
       }
       meanMs() {
         return 0 === this.count ? 0 : Math.round(this.sumMs / this.count * 10) / 10
       }
     }
-    class iR {
-      constructor(tt, pt, ht) {
-        var Lt, Rt;
-        this.arm = tt, this.offscreen = pt, this.host = ht, this.intervals = [], this.lastRafMs = null, this.midCostMs = 0, this.timer = null, this.hold = new fR, this.since = void 0, this.rafDrawn = 0, this.midDrawn = 0, this.midPaced = 0, this.skips = new Map, this.lagSamples = (0, RR.m)("midframes") ? {
+    class tx {
+      constructor(rr, Wr, or) {
+        var mr, xr;
+        this.arm = rr, this.offscreen = Wr, this.host = or, this.intervals = [], this.lastRafMs = null, this.midCostMs = 0, this.timer = null, this.hold = new bx, this.since = void 0, this.rafDrawn = 0, this.midDrawn = 0, this.midPaced = 0, this.skips = new Map, this.lagSamples = (0, Qx.q)("midframes") ? {
           raf: [],
           mid: []
-        } : null, this.lagRaf = new KR(null === (Lt = this.lagSamples) || void 0 === Lt ? void 0 : Lt.raf), this.lagMid = new KR(null === (Rt = this.lagSamples) || void 0 === Rt ? void 0 : Rt.mid), this.parts = void 0, this.partsOverridden = void 0, this.fallBackWatch = new UR, this.drewMid = !1;
+        } : null, this.lagRaf = new Gx(null === (mr = this.lagSamples) || void 0 === mr ? void 0 : mr.raf), this.lagMid = new Gx(null === (xr = this.lagSamples) || void 0 === xr ? void 0 : xr.mid), this.parts = void 0, this.partsOverridden = void 0, this.fallBackWatch = new Cx, this.drewMid = !1;
         const {
-          parts: At,
-          overridden: bt
-        } = (0, FL.h)();
-        this.parts = At, this.partsOverridden = bt, this.since = performance.now(), TR = !0, kR.look = 1 / 0, kR.press = 1 / 0, null !== this.lagSamples && (mR = {
+          parts: Vr,
+          overridden: Zr
+        } = (0, sm.n)();
+        this.parts = Vr, this.partsOverridden = Zr, this.since = performance.now(), kx = !0, wx.look = 1 / 0, wx.press = 1 / 0, null !== this.lagSamples && (Ox = {
           raf: 0,
           armed: 0,
           mid: 0,
           midPaced: 0,
           lookStamps: 0,
           pressStamps: 0
-        }, function(tt, pt, ht, Lt) {
+        }, function(rr, Wr, or, mr) {
           window.__bloxdMidFrameLag = () => ({
-            arm: tt,
-            offscreen: pt,
-            raf: qR(ht.raf),
-            mid: qR(ht.mid),
+            arm: rr,
+            offscreen: Wr,
+            raf: ex(or.raf),
+            mid: ex(or.mid),
             counts: {
-              ...Lt
+              ...mr
             }
           })
-        }(this.arm, this.offscreen, this.lagSamples, mR))
+        }(this.arm, this.offscreen, this.lagSamples, Ox))
       }
       get fellBack() {
         return null !== this.fallBackWatch.fallenBack
@@ -3173,153 +3530,153 @@ export const modules = {
       get drawsMids() {
         return "mid_frames" === this.arm && this.offscreen && this.parts.has("timer") && !this.fellBack
       }
-      holds(tt, pt) {
-        return (this.partsOverridden ? "mid_frames" === this.arm && !this.fellBack : this.drawsMids) && this.parts.has("hold") && tt && !(0, AR.c)(eR, pt)
+      holds(rr, Wr) {
+        return (this.partsOverridden ? "mid_frames" === this.arm && !this.fellBack : this.drawsMids) && this.parts.has("hold") && rr && !(0, Fx.e)(fx, Wr)
       }
-      animationFrame(tt) {
-        null !== this.timer && (this.clearTimer(), this.skip("late")), null !== this.lastRafMs && (this.intervals.push(tt - this.lastRafMs), this.intervals.length > 15 && this.intervals.shift()), this.lastRafMs = tt
+      animationFrame(rr) {
+        null !== this.timer && (this.clearTimer(), this.skip("late")), null !== this.lastRafMs && (this.intervals.push(rr - this.lastRafMs), this.intervals.length > 15 && this.intervals.shift()), this.lastRafMs = rr
       }
-      afterAnimationFrame(tt, pt, ht) {
-        const Lt = performance.now();
-        "drawn" === pt && (this.rafDrawn++, this.count("raf"), this.drew(this.lagRaf, Lt, !0));
-        const Rt = this.host.inGame(),
-          At = this.fallBackWatch.frame(tt, pt, Rt && !document.hidden);
-        if (null !== At && this.fallBack(At), this.hold.set(this.holds(Rt, Lt)), Lt - this.since >= 6e4 && this.Km(Lt), !this.drawsMids) return;
-        const bt = this.intervalMs(),
-          Ut = this.skipWhy(Rt, bt, pt, Lt - ht, Lt);
-        null === Ut ? (this.count("armed"), this.timer = setTimeout((() => {
+      afterAnimationFrame(rr, Wr, or) {
+        const mr = performance.now();
+        "drawn" === Wr && (this.rafDrawn++, this.count("raf"), this.drew(this.lagRaf, mr, !0));
+        const xr = this.host.inGame(),
+          Vr = this.fallBackWatch.frame(rr, Wr, xr && !document.hidden);
+        if (null !== Vr && this.fallBack(Vr), this.hold.set(this.holds(xr, mr)), mr - this.since >= 6e4 && this.Cn(mr), !this.drawsMids) return;
+        const Zr = this.intervalMs(),
+          dr = this.skipWhy(xr, Zr, Wr, mr - or, mr);
+        null === dr ? (this.count("armed"), this.timer = setTimeout((() => {
           this.timer = null, this.runMid()
-        }), Math.max(0, tt + bt / 2 - Lt))) : this.skip(Ut)
+        }), Math.max(0, rr + Zr / 2 - mr))) : this.skip(dr)
       }
-      fallBack(tt) {
+      fallBack(rr) {
         this.clearTimer(),
-          function(tt, pt, ht) {
-            (0, qh.logClientMeasurement)("mid_frames_fallback", {
-              play_s: Math.round(tt.playMs / 1e3),
-              median_ms: Math.round(10 * tt.medianMs) / 10,
-              late_pct: Math.round(100 * tt.lateShare),
-              undrawn_pct: Math.round(100 * tt.undrawnShare)
+          function(rr, Wr, or) {
+            (0, zr.logClientMeasurement)("mid_frames_fallback", {
+              play_s: Math.round(rr.playMs / 1e3),
+              median_ms: Math.round(10 * rr.medianMs) / 10,
+              late_pct: Math.round(100 * rr.lateShare),
+              undrawn_pct: Math.round(100 * rr.undrawnShare)
             }, {
-              ...ht,
-              drew: pt ? "yes" : "no"
-            }), (0, rt.z)({
-              value: pt ? "midfb_drew" : "midfb_shadow",
-              playMs: tt.playMs
+              ...or,
+              drew: Wr ? "yes" : "no"
+            }), (0, Br.C)({
+              value: Wr ? "midfb_drew" : "midfb_shadow",
+              playMs: rr.playMs
             })
-          }(tt, this.drewMid, this.tags)
+          }(rr, this.drewMid, this.tags)
       }
       stop() {
-        this.clearTimer(), this.hold.set(!1), TR = !1, this.Km(performance.now())
+        this.clearTimer(), this.hold.set(!1), kx = !1, this.Cn(performance.now())
       }
-      skipWhy(tt, pt, ht, Lt, Rt) {
-        return tt ? document.hidden ? "hidden" : (0, AR.c)(eR, Rt) ? "projected" : pt >= bR && pt <= 20 ? "paced" === ht ? "gpu_paced" : Math.max(Lt, this.midCostMs) > pt / 2 ? (this.midCostMs = 0, "frame_cost") : null : "raf_rate" : "not_in_game"
+      skipWhy(rr, Wr, or, mr, xr) {
+        return rr ? document.hidden ? "hidden" : (0, Fx.e)(fx, xr) ? "projected" : Wr >= ax && Wr <= 20 ? "paced" === or ? "gpu_paced" : Math.max(mr, this.midCostMs) > Wr / 2 ? (this.midCostMs = 0, "frame_cost") : null : "raf_rate" : "not_in_game"
       }
       runMid() {
         if (document.hidden) return void this.skip("hidden");
-        if ((0, AR.c)(eR, performance.now())) return void this.skip("projected");
+        if ((0, Fx.e)(fx, performance.now())) return void this.skip("projected");
         if (!this.parts.has("draw")) return void this.skip("refused");
-        const tt = performance.now(),
-          pt = this.host.runMid(tt);
-        switch (this.midCostMs = performance.now() - tt, pt) {
-          case Zh.Pb.Drawn:
+        const rr = performance.now(),
+          Wr = this.host.runMid(rr);
+        switch (this.midCostMs = performance.now() - rr, Wr) {
+          case so.$b.Drawn:
             this.midDrawn++, this.drewMid = !0, this.count("mid"), this.drew(this.lagMid, performance.now(), !1);
             break;
-          case Zh.Pb.Paced:
+          case so.$b.Paced:
             this.midPaced++, this.count("midPaced");
             break;
-          case Zh.Pb.NotDrawn:
+          case so.$b.NotDrawn:
             this.skip("not_drawn");
             break;
-          case Zh.Pb.Refused:
-            this.skip("refused"), this.countRefusal(tt)
+          case so.$b.Refused:
+            this.skip("refused"), this.countRefusal(rr)
         }
       }
       intervalMs() {
-        return GR(this.intervals)
+        return Ax(this.intervals)
       }
-      skip(tt) {
-        var pt;
-        this.skips.set(tt, (null !== (pt = this.skips.get(tt)) && void 0 !== pt ? pt : 0) + 1), null !== this.lagSamples && this.count(`skip_${tt}`)
+      skip(rr) {
+        var Wr;
+        this.skips.set(rr, (null !== (Wr = this.skips.get(rr)) && void 0 !== Wr ? Wr : 0) + 1), null !== this.lagSamples && this.count(`skip_${rr}`)
       }
-      countRefusal(tt) {
+      countRefusal(rr) {
         if (null === this.lagSamples || void 0 === this.host.midRefusal || !this.parts.has("reasons")) return;
-        const pt = this.host.midRefusal(tt);
-        0 === pt && this.count("refused_unexplained");
-        for (let ht = 0; ht < 32; ht++) pt & 1 << ht && this.count(`refused_bit_${ht}`)
+        const Wr = this.host.midRefusal(rr);
+        0 === Wr && this.count("refused_unexplained");
+        for (let or = 0; or < 32; or++) Wr & 1 << or && this.count(`refused_bit_${or}`)
       }
-      count(tt) {
-        var pt;
-        null !== this.lagSamples && null !== mR && (mR[tt] = (null !== (pt = mR[tt]) && void 0 !== pt ? pt : 0) + 1)
+      count(rr) {
+        var Wr;
+        null !== this.lagSamples && null !== Ox && (Ox[rr] = (null !== (Wr = Ox[rr]) && void 0 !== Wr ? Wr : 0) + 1)
       }
-      drew(tt, pt, ht) {
-        const Lt = ht ? Math.min(kR.look, kR.press) : kR.look;
-        Lt !== 1 / 0 && tt.add(pt - Lt), kR.look = 1 / 0, ht && (kR.press = 1 / 0)
+      drew(rr, Wr, or) {
+        const mr = or ? Math.min(wx.look, wx.press) : wx.look;
+        mr !== 1 / 0 && rr.add(Wr - mr), wx.look = 1 / 0, or && (wx.press = 1 / 0)
       }
-      Km(tt) {
-        var pt, ht;
-        const Lt = (tt - this.since) / 1e3;
-        if (0 === this.rafDrawn || Lt <= 0) return void(this.since = tt);
-        const Rt = this.intervalMs(),
-          At = {
-            seconds: Math.round(Lt),
-            drawn_per_s: Math.round((this.rafDrawn + this.midDrawn) / Lt * 10) / 10,
+      Cn(rr) {
+        var Wr, or;
+        const mr = (rr - this.since) / 1e3;
+        if (0 === this.rafDrawn || mr <= 0) return void(this.since = rr);
+        const xr = this.intervalMs(),
+          Vr = {
+            seconds: Math.round(mr),
+            drawn_per_s: Math.round((this.rafDrawn + this.midDrawn) / mr * 10) / 10,
             raf_drawn: this.rafDrawn,
             mid_drawn: this.midDrawn,
             mid_paced: this.midPaced,
-            raf_ms: Number.isFinite(Rt) ? Math.round(10 * Rt) / 10 : 0,
+            raf_ms: Number.isFinite(xr) ? Math.round(10 * xr) / 10 : 0,
             input_to_draw_raf_ms: this.lagRaf.meanMs(),
             input_to_draw_raf_n: this.lagRaf.count,
             input_to_draw_mid_ms: this.lagMid.meanMs(),
             input_to_draw_mid_n: this.lagMid.count,
             fell_back: this.fellBack ? 1 : 0
           };
-        for (const [bt, Ut] of this.skips) At[`skip_${bt}`] = Ut;
-        (0, qh.logClientMeasurement)("mid_frames", At, this.tags), this.since = tt, this.rafDrawn = 0, this.midDrawn = 0, this.midPaced = 0, this.skips = new Map, this.lagRaf = new KR(null === (pt = this.lagSamples) || void 0 === pt ? void 0 : pt.raf), this.lagMid = new KR(null === (ht = this.lagSamples) || void 0 === ht ? void 0 : ht.mid)
+        for (const [Zr, dr] of this.skips) Vr[`skip_${Zr}`] = dr;
+        (0, zr.logClientMeasurement)("mid_frames", Vr, this.tags), this.since = rr, this.rafDrawn = 0, this.midDrawn = 0, this.midPaced = 0, this.skips = new Map, this.lagRaf = new Gx(null === (Wr = this.lagSamples) || void 0 === Wr ? void 0 : Wr.raf), this.lagMid = new Gx(null === (or = this.lagSamples) || void 0 === or ? void 0 : or.mid)
       }
     }
 
-    function qR(tt) {
-      const pt = [...tt].sort(((tt, pt) => tt - pt)),
-        ht = tt => {
-          var ht;
-          return 0 === pt.length ? null : null !== (ht = pt[Math.min(pt.length - 1, Math.ceil(tt * pt.length) - 1)]) && void 0 !== ht ? ht : null
+    function ex(rr) {
+      const Wr = [...rr].sort(((rr, Wr) => rr - Wr)),
+        or = rr => {
+          var or;
+          return 0 === Wr.length ? null : null !== (or = Wr[Math.min(Wr.length - 1, Math.ceil(rr * Wr.length) - 1)]) && void 0 !== or ? or : null
         };
       return {
-        n: pt.length,
-        p50: ht(.5),
-        p90: ht(.9),
-        p99: ht(.99)
+        n: Wr.length,
+        p50: or(.5),
+        p90: or(.9),
+        p99: or(.99)
       }
     }
-    const oR = new Set([Zh.tb.KeyDown, Zh.tb.MouseMove, Zh.tb.MouseDown, Zh.tb.Wheel, Zh.tb.TouchStart, Zh.tb.TouchMove]);
+    const Ix = new Set([so.Ib.KeyDown, so.Ib.MouseMove, so.Ib.MouseDown, so.Ib.Wheel, so.Ib.TouchStart, so.Ib.TouchMove]);
 
-    function IR(tt) {
-      return (tt.shiftKey ? Zh.Sb.Shift : 0) | (tt.ctrlKey ? Zh.Sb.Ctrl : 0) | (tt.altKey ? Zh.Sb.Alt : 0) | (tt.metaKey ? Zh.Sb.Meta : 0) | ("repeat" in tt && tt.repeat ? Zh.Sb.Repeat : 0) | (tt.isTrusted ? 0 : Zh.Sb.Untrusted | function(tt) {
+    function vx(rr) {
+      return (rr.shiftKey ? so.cc.Shift : 0) | (rr.ctrlKey ? so.cc.Ctrl : 0) | (rr.altKey ? so.cc.Alt : 0) | (rr.metaKey ? so.cc.Meta : 0) | ("repeat" in rr && rr.repeat ? so.cc.Repeat : 0) | (rr.isTrusted ? 0 : so.cc.Untrusted | function(rr) {
         try {
           const {
-            editable: pt,
-            outsideView: ht
-          } = (0, pR.f)(tt.target);
-          return (pt ? Zh.Sb.UntrustedEditable : 0) | (ht ? Zh.Sb.UntrustedOutsideView : 0)
+            editable: Wr,
+            outsideView: or
+          } = Kx(rr.target);
+          return (Wr ? so.cc.UntrustedEditable : 0) | (or ? so.cc.UntrustedOutsideView : 0)
         } catch {
           return 0
         }
-      }(tt))
+      }(rr))
     }
 
-    function QR(tt) {
-      return "touchOnly" !== (0, SL.d)() && "function" === typeof tt.requestPointerLock && !(0, EL.g)(navigator.userAgent)
+    function Mx(rr) {
+      return "touchOnly" !== (0, Rx.e)() && "function" === typeof rr.requestPointerLock && !(0, dx.c)(navigator.userAgent)
     }
 
-    function YR(tt) {
-      return 0 === tt.button ? tt.altKey ? LR.f["Alt+Left Click"] : LR.f.Mouse1 : 1 === tt.button ? LR.f.Mouse2 : LR.f.Mouse3
+    function Jx(rr) {
+      return 0 === rr.button ? rr.altKey ? lx.k["Alt+Left Click"] : lx.k.Mouse1 : 1 === rr.button ? lx.k.Mouse2 : lx.k.Mouse3
     }
 
-    function BR(tt) {
-      return 1 === tt ? 4 : 2 === tt ? 2 : 1 << tt
+    function qx(rr) {
+      return 1 === rr ? 4 : 2 === rr ? 2 : 1 << rr
     }
-    const DR = new Set(["AltLeft", "AltRight", "ArrowUp", "ArrowDown"]),
-      MR = new Map([
+    const Hx = new Set(["AltLeft", "AltRight", "ArrowUp", "ArrowDown"]),
+      ux = new Map([
         ["AltLeft", "altKey"],
         ["AltRight", "altKey"],
         ["ControlLeft", "ctrlKey"],
@@ -3329,682 +3686,561 @@ export const modules = {
         ["MetaLeft", "metaKey"],
         ["MetaRight", "metaKey"]
       ]),
-      CR = 32768,
-      jR = 1;
+      Tx = 32768,
+      Yx = 1;
 
-    function lR(tt) {
-      return Math.min(Math.max(Math.round(tt), 0), 65535)
+    function sx(rr) {
+      return Math.min(Math.max(Math.round(rr), 0), 65535)
     }
 
-    function XR(tt, pt, ht) {
-      const Lt = [],
-        Rt = (tt, pt, ht, Rt) => {
-          const At = tt => {
-            (0, zL.r)(tt) || ht(tt)
+    function yx(rr, Wr, or) {
+      const mr = [],
+        xr = (rr, Wr, or, xr) => {
+          const Vr = rr => {
+            (0, Zx.r)(rr) || or(rr)
           };
-          tt.addEventListener(pt, At, Rt), Lt.push((() => {
-            tt.removeEventListener(pt, At, Rt)
+          rr.addEventListener(Wr, Vr, xr), mr.push((() => {
+            rr.removeEventListener(Wr, Vr, xr)
           }))
         },
-        At = {
+        Vr = {
           capture: !0,
           passive: !0
         },
-        bt = (tt, ht, Lt, Rt, At) => (!(0, hR.b)() || !oR.has(tt)) && (pt(tt, ht, Lt, Rt, At), !0),
-        Ut = () => document.pointerLockElement === tt,
-        Gt = (0, JL.h)(),
-        et = tt => {
-          tt.ctrlKey && ht.ctrlCombosAreGames() && !(0, mL.f)(tt.target) && tt.preventDefault()
+        Zr = (rr, or, mr, xr, Vr) => (!(0, Lx.b)() || !Ix.has(rr)) && (Wr(rr, or, mr, xr, Vr), !0),
+        dr = () => document.pointerLockElement === rr,
+        Rr = (0, gx.h)(),
+        gr = rr => {
+          rr.ctrlKey && or.ctrlCombosAreGames() && !(0, Lm.g)(rr.target) && rr.preventDefault()
         },
-        kt = (tt, Lt, Rt) => {
-          ht.inspect(tt, Lt, !1), pt(Zh.tb.KeyUp, Lt, 0, 0, (0, VL.o)(Rt, tt.timeStamp)), ht.keyReleased(Lt)
+        Xr = (rr, mr, xr) => {
+          or.inspect(rr, mr, !1), Wr(so.Ib.KeyUp, mr, 0, 0, (0, xx.n)(xr, rr.timeStamp)), or.keyReleased(mr)
         },
-        mt = new Map,
-        Tt = (tt, pt, ht) => tt[ht] || ("AltRight" === pt || "ControlLeft" === pt) && tt.getModifierState("AltGraph"),
-        Ot = new Map,
-        rt = () => {
-          mt.clear(), Ot.clear()
+        nr = new Map,
+        Sr = (rr, Wr, or) => rr[or] || ("AltRight" === Wr || "ControlLeft" === Wr) && rr.getModifierState("AltGraph"),
+        Er = new Map,
+        Br = () => {
+          nr.clear(), Er.clear()
         },
-        ft = tt => {
-          if (tt.isTrusted && document.hasFocus())
-            for (const [pt, ht] of Ot) Ot.delete(pt), Tt(tt, pt, ht) || (mt.delete(pt), kt(tt, LR.f[pt], IR(tt)))
+        Nr = rr => {
+          if (rr.isTrusted && document.hasFocus())
+            for (const [Wr, or] of Er) Er.delete(Wr), Sr(rr, Wr, or) || (nr.delete(Wr), Xr(rr, lx.k[Wr], vx(rr)))
         };
-      tt.tabIndex = -1;
-      let Kt = 0,
-        it = 0;
-      const qt = () => {
-          const pt = tt.getBoundingClientRect();
-          Kt = pt.left, it = pt.top
+      rr.tabIndex = -1;
+      let Ur = 0,
+        zr = 0;
+      const Dr = () => {
+          const Wr = rr.getBoundingClientRect();
+          Ur = Wr.left, zr = Wr.top
         },
-        ot = !ht.canLock(),
-        It = ot && (0, EL.g)(navigator.userAgent);
-      let Qt = "mouse";
-      const Yt = () => !Ut() && ("mouse" === Qt || !ht.touchUiShown()),
-        Bt = (tt, pt, ht) => {
-          const Lt = (lR(tt.clientX - Kt) | lR(tt.clientY - it) << 16) >>> 0;
-          bt(Zh.tb.MouseMove, Zh.Tb.Point, pt, ht, Lt)
+        pr = !or.canLock(),
+        Kr = pr && (0, dx.c)(navigator.userAgent);
+      let Lr = "mouse";
+      const lr = () => !dr() && ("mouse" === Lr || !or.touchUiShown()),
+        Qr = (rr, Wr, or) => {
+          const mr = (sx(rr.clientX - Ur) | sx(rr.clientY - zr) << 16) >>> 0;
+          Zr(so.Ib.MouseMove, so.fc.Point, Wr, or, mr)
         };
-      let Dt = !1,
-        Mt = 0;
-      const Ct = () => {
-        Dt && (Dt = !1, ht.viewShown() && (0, mh.U)())
+      let Fr = !1,
+        ar = 0;
+      const Cr = () => {
+        Fr && (Fr = !1, or.viewShown() && (0, po.M)())
       };
-      Lt.push((() => {
-        clearTimeout(Mt)
-      })), Rt(window, "keydown", (tt => {
-        "Escape" === tt.key ? (0, mh.J)(!0) : tt.repeat || (0, mL.f)(tt.target) || (Dt = !0, clearTimeout(Mt), Mt = window.setTimeout(Ct, 0))
-      }), At), Rt(window, "keydown", (tt => {
-        Ct(), et(tt), ft(tt);
-        const pt = LR.f[tt.code];
-        if ("number" !== typeof pt || !ht.viewShown()) return;
-        const Lt = (0, mL.f)(tt.target);
-        Lt || !ht.prevents(pt) && !DR.has(tt.code) || tt.preventDefault(), tt.repeat || ht.inspect(tt, pt, !0), bt(Zh.tb.KeyDown, pt, 0, 0, (0, VL.o)(IR(tt), tt.timeStamp)) && mt.set(tt.code, pt), Lt || ht.keyPressed(pt)
+      mr.push((() => {
+        clearTimeout(ar)
+      })), xr(window, "keydown", (rr => {
+        "Escape" === rr.key ? (0, po.A)(!0) : rr.repeat || (0, Lm.g)(rr.target) || (Fr = !0, clearTimeout(ar), ar = window.setTimeout(Cr, 0))
+      }), Vr), xr(window, "keydown", (rr => {
+        Cr(), gr(rr), Nr(rr);
+        const Wr = lx.k[rr.code];
+        if ("number" !== typeof Wr || !or.viewShown()) return;
+        const mr = (0, Lm.g)(rr.target);
+        mr || !or.prevents(Wr) && !Hx.has(rr.code) || rr.preventDefault(), rr.repeat || or.inspect(rr, Wr, !0), Zr(so.Ib.KeyDown, Wr, 0, 0, (0, xx.n)(vx(rr), rr.timeStamp)) && nr.set(rr.code, Wr), mr || or.keyPressed(Wr)
       }), {
         capture: !1,
         passive: !1
-      }), Rt(window, "keyup", (tt => {
-        "Escape" === tt.key && (0, mh.J)(!1), et(tt), mt.delete(tt.code), Ot.delete(tt.code), ft(tt);
-        const pt = LR.f[tt.code];
-        "number" === typeof pt && kt(tt, pt, IR(tt))
+      }), xr(window, "keyup", (rr => {
+        "Escape" === rr.key && (0, po.A)(!1), gr(rr), nr.delete(rr.code), Er.delete(rr.code), Nr(rr);
+        const Wr = lx.k[rr.code];
+        "number" === typeof Wr && Xr(rr, Wr, vx(rr))
       }), {
         capture: !0,
         passive: !1
-      }), Rt(window, "mousemove", (tt => {
-        "mouse" === Qt && Yt() ? Bt(tt, tt.movementX, tt.movementY) : Ut() ? (OR(tt.timeStamp, !0), bt(Zh.tb.MouseMove, Zh.Tb.Stamped, tt.movementX, tt.movementY, (0, VL.o)(0, tt.timeStamp))) : bt(Zh.tb.MouseMove, 0, tt.movementX, tt.movementY, 0)
-      }), At);
-      let jt = 0,
-        lt = 0;
-      const Xt = [];
-      let st = 0,
-        dt = !1;
-      const Wt = (tt, Lt) => {
-          var Rt;
-          const At = Lt <= 2 ? null !== (Rt = Xt[Lt]) && void 0 !== Rt ? Rt : YR(tt) : void 0;
-          void 0 !== At && ht.inspect(tt, At, !1), pt(Zh.tb.MouseUp, Lt, tt.clientX, tt.clientY, (0, VL.o)(IR(tt), tt.timeStamp)), void 0 !== At && ht.keyReleased(At)
+      }), xr(window, "mousemove", (rr => {
+        "mouse" === Lr && lr() ? Qr(rr, rr.movementX, rr.movementY) : dr() ? (hx(rr.timeStamp, !0), Zr(so.Ib.MouseMove, so.fc.Stamped, rr.movementX, rr.movementY, (0, xx.n)(0, rr.timeStamp))) : Zr(so.Ib.MouseMove, 0, rr.movementX, rr.movementY, 0)
+      }), Vr);
+      let Ar = 0,
+        fr = 0;
+      const wr = [];
+      let Or = 0,
+        kr = !1;
+      const hr = (rr, mr) => {
+          var xr;
+          const Vr = mr <= 2 ? null !== (xr = wr[mr]) && void 0 !== xr ? xr : Jx(rr) : void 0;
+          void 0 !== Vr && or.inspect(rr, Vr, !1), Wr(so.Ib.MouseUp, mr, rr.clientX, rr.clientY, (0, xx.n)(vx(rr), rr.timeStamp)), void 0 !== Vr && or.keyReleased(Vr)
         },
-        ut = (tt, pt, ht) => {
-          const Lt = tt.isTrusted && "number" === typeof tt.buttons;
-          if (ht && (st = Lt && 0 !== (tt.buttons & BR(pt)) ? st | 1 << pt : st & ~(1 << pt)), !Lt) return; - 1 === pt && 0 !== tt.buttons && (dt = !0);
-          const Rt = (lt | jt) & st;
-          if (0 !== Rt && (-1 !== pt || dt))
-            for (let At = 0; Rt >> At !== 0; At++) {
-              const ht = 1 << At;
-              At !== pt && 0 !== (Rt & ht) && 0 === (tt.buttons & BR(At)) && (st &= ~ht, jt &= ~ht, 0 !== (lt & ht) && (lt &= ~ht, Wt(tt, At)))
+        cr = (rr, Wr, or) => {
+          const mr = rr.isTrusted && "number" === typeof rr.buttons;
+          if (or && (Or = mr && 0 !== (rr.buttons & qx(Wr)) ? Or | 1 << Wr : Or & ~(1 << Wr)), !mr) return; - 1 === Wr && 0 !== rr.buttons && (kr = !0);
+          const xr = (fr | Ar) & Or;
+          if (0 !== xr && (-1 !== Wr || kr))
+            for (let Vr = 0; xr >> Vr !== 0; Vr++) {
+              const or = 1 << Vr;
+              Vr !== Wr && 0 !== (xr & or) && 0 === (rr.buttons & qx(Vr)) && (Or &= ~or, Ar &= ~or, 0 !== (fr & or) && (fr &= ~or, hr(rr, Vr)))
             }
         };
-      let Pt = !1,
-        gt = !1;
-      Rt(tt, "mousedown", (tt => {
-        if ((0, hR.b)()) return;
-        ft(tt), ut(tt, tt.button, !0);
-        const Lt = 1 << tt.button;
-        if (!Ut() && (0, mh.R)() && (0, mh.e)() && (gt = !0, !Pt)) return void(jt |= Lt);
-        jt &= ~Lt;
-        const Rt = tt.button <= 2 ? YR(tt) : void 0;
-        void 0 !== Rt && (Xt[tt.button] = Rt, ht.inspect(tt, Rt, !0)), Yt() && Bt(tt, 0, 0), pt(Zh.tb.MouseDown, tt.button, tt.clientX, tt.clientY, (0, VL.o)(IR(tt), tt.timeStamp)), lt |= Lt, void 0 !== Rt && ht.keyPressed(Rt)
-      }), At), Rt(window, "mouseup", (tt => {
-        ft(tt), ut(tt, tt.button, !1);
-        const pt = 1 << tt.button,
-          ht = 0 !== (jt & ~lt & pt);
-        jt &= ~pt, lt &= ~pt, ht || Wt(tt, tt.button)
-      }), At), Rt(tt, "contextmenu", (tt => {
-        tt.preventDefault()
+      let br = !1,
+        Gr = !1;
+      xr(rr, "mousedown", (rr => {
+        if ((0, Lx.b)()) return;
+        Nr(rr), cr(rr, rr.button, !0);
+        const mr = 1 << rr.button;
+        if (!dr() && (0, po.I)() && (0, po.f)() && (Gr = !0, !br)) return void(Ar |= mr);
+        Ar &= ~mr;
+        const xr = rr.button <= 2 ? Jx(rr) : void 0;
+        void 0 !== xr && (wr[rr.button] = xr, or.inspect(rr, xr, !0)), lr() && Qr(rr, 0, 0), Wr(so.Ib.MouseDown, rr.button, rr.clientX, rr.clientY, (0, xx.n)(vx(rr), rr.timeStamp)), fr |= mr, void 0 !== xr && or.keyPressed(xr)
+      }), Vr), xr(window, "mouseup", (rr => {
+        Nr(rr), cr(rr, rr.button, !1);
+        const Wr = 1 << rr.button,
+          or = 0 !== (Ar & ~fr & Wr);
+        Ar &= ~Wr, fr &= ~Wr, or || hr(rr, rr.button)
+      }), Vr), xr(rr, "contextmenu", (rr => {
+        rr.preventDefault()
       }), {
         passive: !1
       });
-      const Ft = tt => {
-        (Ut() || (0, mh.m)() && (0, aL.A)()) && (tt.ctrlKey || Gt && !document.fullscreenElement) && tt.preventDefault()
+      const tr = rr => {
+        (dr() || (0, po.m)() && (0, Dm.x)()) && (rr.ctrlKey || Rr && !document.fullscreenElement) && rr.preventDefault()
       };
-      Rt(tt, "wheel", (tt => {
-        Ft(tt), ft(tt), ut(tt, -1, !1), bt(Zh.tb.Wheel, tt.deltaMode, tt.deltaX, tt.deltaY, 0)
+      xr(rr, "wheel", (rr => {
+        tr(rr), Nr(rr), cr(rr, -1, !1), Zr(so.Ib.Wheel, rr.deltaMode, rr.deltaX, rr.deltaY, 0)
       }), {
         capture: !0,
         passive: !1
       });
-      const nt = {
+      const er = {
           capture: !0,
           passive: !1
         },
-        vt = tt => {
-          tt ? window.addEventListener("wheel", Ft, nt) : window.removeEventListener("wheel", Ft, nt)
+        Ir = rr => {
+          rr ? window.addEventListener("wheel", tr, er) : window.removeEventListener("wheel", tr, er)
         };
-      vt((0, mh.m)()), Lt.push((0, mh.x)(vt)), Lt.push((() => {
-        vt(!1)
+      Ir((0, po.m)()), mr.push((0, po.t)(Ir)), mr.push((() => {
+        Ir(!1)
       }));
-      const Zt = new Map,
-        yt = new Set,
-        Nt = tt => {
-          const pt = "stylus" === tt.touchType;
-          for (const ht of Zt.values())
-            if (!ht.touched && (pt || Math.abs(tt.clientX - ht.x) <= jR && Math.abs(tt.clientY - ht.y) <= jR)) return ht.touched = !0, !0;
+      const vr = new Map,
+        Mr = new Set,
+        Jr = rr => {
+          const Wr = "stylus" === rr.touchType;
+          for (const or of vr.values())
+            if (!or.touched && (Wr || Math.abs(rr.clientX - or.x) <= Yx && Math.abs(rr.clientY - or.y) <= Yx)) return or.touched = !0, !0;
           return !1
         },
-        wt = tt => 32767 & tt,
-        xt = new Set,
-        Ht = tt => ht => {
-          OR(ht.timeStamp, tt === Zh.tb.TouchMove);
-          const Lt = (0, VL.o)(IR(ht), ht.timeStamp);
-          tt !== Zh.tb.TouchStart && tt !== Zh.tb.TouchMove || ((tt, ht) => {
-            const Lt = tt.touches;
-            if (Lt)
-              for (const Rt of xt) {
-                let tt = !1;
-                for (let pt = 0; pt < Lt.length && !tt; pt++) tt = wt(Lt[pt].identifier) === Rt;
-                tt || (xt.delete(Rt), pt(Zh.tb.TouchCancel, Rt, 0, 0, ht))
+        qr = rr => 32767 & rr,
+        Hr = new Set,
+        ur = rr => or => {
+          hx(or.timeStamp, rr === so.Ib.TouchMove);
+          const mr = (0, xx.n)(vx(or), or.timeStamp);
+          rr !== so.Ib.TouchStart && rr !== so.Ib.TouchMove || ((rr, or) => {
+            const mr = rr.touches;
+            if (mr)
+              for (const xr of Hr) {
+                let rr = !1;
+                for (let Wr = 0; Wr < mr.length && !rr; Wr++) rr = qr(mr[Wr].identifier) === xr;
+                rr || (Hr.delete(xr), Wr(so.Ib.TouchCancel, xr, 0, 0, or))
               }
-          })(ht, Lt);
-          const Rt = ht.changedTouches;
-          for (let pt = 0; pt < Rt.length; pt++) {
-            const ht = Rt[pt];
-            if (tt === Zh.tb.TouchStart && Nt(ht) && yt.add(ht.identifier), yt.has(ht.identifier)) {
-              tt !== Zh.tb.TouchEnd && tt !== Zh.tb.TouchCancel || yt.delete(ht.identifier);
+          })(or, mr);
+          const xr = or.changedTouches;
+          for (let Wr = 0; Wr < xr.length; Wr++) {
+            const or = xr[Wr];
+            if (rr === so.Ib.TouchStart && Jr(or) && Mr.add(or.identifier), Mr.has(or.identifier)) {
+              rr !== so.Ib.TouchEnd && rr !== so.Ib.TouchCancel || Mr.delete(or.identifier);
               continue
             }
-            const At = wt(ht.identifier),
-              Ut = bt(tt, At, ht.clientX - Kt, ht.clientY - it, Lt);
-            tt === Zh.tb.TouchStart ? Ut && xt.add(At) : tt !== Zh.tb.TouchMove && xt.delete(At)
+            const Vr = qr(or.identifier),
+              dr = Zr(rr, Vr, or.clientX - Ur, or.clientY - zr, mr);
+            rr === so.Ib.TouchStart ? dr && Hr.add(Vr) : rr !== so.Ib.TouchMove && Hr.delete(Vr)
           }
         },
-        Vt = Ht(Zh.tb.TouchStart);
-      Rt(tt, "touchstart", (tt => {
-        tt.preventDefault(), (0, hR.b)() || (ht.touchStarting(), Vt(tt))
+        Tr = ur(so.Ib.TouchStart);
+      xr(rr, "touchstart", (rr => {
+        rr.preventDefault(), (0, Lx.b)() || (or.touchStarting(), Tr(rr))
       }), {
         passive: !1
-      }), Rt(tt, "touchmove", Ht(Zh.tb.TouchMove), At), Rt(tt, "touchend", Ht(Zh.tb.TouchEnd), At), Rt(tt, "touchcancel", Ht(Zh.tb.TouchCancel), At);
-      const ct = tt => CR | 32767 & tt,
-        zt = (tt, pt) => {
-          bt(tt, ct(pt.pointerId), pt.clientX - Kt, pt.clientY - it, (0, VL.o)(IR(pt), pt.timeStamp))
+      }), xr(rr, "touchmove", ur(so.Ib.TouchMove), Vr), xr(rr, "touchend", ur(so.Ib.TouchEnd), Vr), xr(rr, "touchcancel", ur(so.Ib.TouchCancel), Vr);
+      const Yr = rr => Tx | 32767 & rr,
+        sr = (rr, Wr) => {
+          Zr(rr, Yr(Wr.pointerId), Wr.clientX - Ur, Wr.clientY - zr, (0, xx.n)(vx(Wr), Wr.timeStamp))
         };
-      Rt(window, "pointerdown", (pt => {
-        Qt = pt.pointerType, "mouse" === pt.pointerType && pt.target !== tt && ht.viewShown() && (0, mh.V)()
-      }), At), Rt(tt, "pointerdown", (tt => {
-        "pen" === tt.pointerType && 0 === tt.button && (0, mh.m)() && (0, aL.A)() && (tt.preventDefault(), (0, hR.b)() || (Zt.set(tt.pointerId, {
-          x: tt.clientX,
-          y: tt.clientY,
+      xr(window, "pointerdown", (Wr => {
+        Lr = Wr.pointerType, "mouse" === Wr.pointerType && Wr.target !== rr && or.viewShown() && (0, po.N)()
+      }), Vr), xr(rr, "pointerdown", (rr => {
+        "pen" === rr.pointerType && 0 === rr.button && (0, po.m)() && (0, Dm.x)() && (rr.preventDefault(), (0, Lx.b)() || (vr.set(rr.pointerId, {
+          x: rr.clientX,
+          y: rr.clientY,
           touched: !1
-        }), ht.touchStarting(), zt(Zh.tb.TouchStart, tt)))
+        }), or.touchStarting(), sr(so.Ib.TouchStart, rr)))
       }), {
         passive: !1
-      }), Rt(window, "pointermove", (tt => {
-        Qt = (tt => It && "touch" === tt.pointerType && 0 === tt.buttons)(tt) ? "mouse" : tt.pointerType, Zt.has(tt.pointerId) && zt(Zh.tb.TouchMove, tt), "mouse" !== Qt && Yt() && Bt(tt, 0, 0)
-      }), At);
-      const Et = tt => pt => {
-        Zt.delete(pt.pointerId) && zt(tt, pt)
+      }), xr(window, "pointermove", (rr => {
+        Lr = (rr => Kr && "touch" === rr.pointerType && 0 === rr.buttons)(rr) ? "mouse" : rr.pointerType, vr.has(rr.pointerId) && sr(so.Ib.TouchMove, rr), "mouse" !== Lr && lr() && Qr(rr, 0, 0)
+      }), Vr);
+      const yr = rr => Wr => {
+        vr.delete(Wr.pointerId) && sr(rr, Wr)
       };
-      Rt(window, "pointerup", Et(Zh.tb.TouchEnd), At), Rt(window, "pointercancel", Et(Zh.tb.TouchCancel), At);
-      let St = 0,
-        Jt = !1;
-      const tp = () => {
-          St = 0, Jt && ht.coverHeld() || (qt(), ht.resized())
+      xr(window, "pointerup", yr(so.Ib.TouchEnd), Vr), xr(window, "pointercancel", yr(so.Ib.TouchCancel), Vr);
+      let ir = 0,
+        Pr = !1;
+      const jr = () => {
+          ir = 0, Pr && or.coverHeld() || (Dr(), or.resized())
         },
-        pp = () => {
-          if (Jt && ht.coverHeld()) return;
-          const tt = ht.sizeCanvas();
-          null !== tt && (Jt = !0, pt(Zh.tb.Resize, 0, tt.cssWidth, tt.cssHeight, (0, VL.i)(tt.renderScale))), qt(), ht.resized(), 0 === St && (St = requestAnimationFrame(tp))
+        rW = () => {
+          if (Pr && or.coverHeld()) return;
+          const rr = or.sizeCanvas();
+          null !== rr && (Pr = !0, Wr(so.Ib.Resize, 0, rr.cssWidth, rr.cssHeight, (0, xx.g)(rr.renderScale))), Dr(), or.resized(), 0 === ir && (ir = requestAnimationFrame(jr))
         };
-      Rt(window, "resize", pp, At), Lt.push(ht.watchRenderScale(pp)), Lt.push((() => {
-        cancelAnimationFrame(St)
-      })), Rt(window, "focus", (tt => {
-        tt.isTrusted && (pt(Zh.tb.Focus, 0, 0, 0, 0), ht.viewShown() && (0, mh.V)())
+      xr(window, "resize", rW, Vr), mr.push(or.watchRenderScale(rW)), mr.push((() => {
+        cancelAnimationFrame(ir)
+      })), xr(window, "focus", (rr => {
+        rr.isTrusted && (Wr(so.Ib.Focus, 0, 0, 0, 0), or.viewShown() && (0, po.N)())
       }), {
         passive: !0
       });
-      const hp = () => {
-          (0, mh.J)(!1), jt = 0
+      const WW = () => {
+          (0, po.A)(!1), Ar = 0
         },
-        Lp = () => {
-          xt.clear(), Zt.clear(), yt.clear()
+        oW = () => {
+          Hr.clear(), vr.clear(), Mr.clear()
         };
-      let Rp = 0,
-        Ap = 0;
-      Rt(window, "blur", (Lt => {
-        hp(), (0, mh.l)();
-        for (const tt of mt.keys()) {
-          const pt = MR.get(tt);
-          void 0 !== pt && Ot.set(tt, pt)
+      let mW = 0,
+        xW = 0;
+      xr(window, "blur", (mr => {
+        WW(), (0, po.k)();
+        for (const rr of nr.keys()) {
+          const Wr = ux.get(rr);
+          void 0 !== Wr && Er.set(rr, Wr)
         }
-        Lt.isTrusted && ((tt => {
-          for (const [ht, Lt] of Zt) pt(Zh.tb.TouchCancel, ct(ht), Lt.x, Lt.y, (0, VL.o)(0, tt));
-          Zt.clear()
-        })(Lt.timeStamp), pt(Zh.tb.Blur, Zh.p.KeepTouches, 0, 0, 0)), Gt && Lt.isTrusted && ((0, tR.k)((() => (0, aL.A)() && ht.viewShown()), (() => {
-          tt.focus({
+        mr.isTrusted && ((rr => {
+          for (const [or, mr] of vr) Wr(so.Ib.TouchCancel, Yr(or), mr.x, mr.y, (0, xx.n)(0, rr));
+          vr.clear()
+        })(mr.timeStamp), Wr(so.Ib.Blur, so.q.KeepTouches, 0, 0, 0)), Rr && mr.isTrusted && (Dx((() => (0, Dm.x)() && or.viewShown()), (() => {
+          rr.focus({
             preventScroll: !0
           })
-        })), clearTimeout(Ap), Ap = window.setTimeout((() => {
+        })), clearTimeout(xW), xW = window.setTimeout((() => {
           if (!document.hasFocus()) {
-            for (const tt of mt.values()) kt(Lt, tt, 0);
-            rt()
+            for (const rr of nr.values()) Xr(mr, rr, 0);
+            Br()
           }
-        }), tR.e)), clearTimeout(Rp), Rp = window.setTimeout((() => {
-          document.activeElement instanceof HTMLIFrameElement && (0, aL.A)() && ht.viewShown() && tt.focus({
+        }), Ex)), clearTimeout(mW), mW = window.setTimeout((() => {
+          document.activeElement instanceof HTMLIFrameElement && (0, Dm.x)() && or.viewShown() && rr.focus({
             preventScroll: !0
           })
         }), 0)
       }), {
         passive: !0
-      }), Lt.push((() => {
-        clearTimeout(Rp), clearTimeout(Ap), (0, tR.i)()
-      })), Rt(window, "mousedown", (pt => {
-        Gt && pt.isTrusted && !document.hasFocus() && (0, aL.A)() && ht.viewShown() && (window.focus(), tt.focus({
+      }), mr.push((() => {
+        clearTimeout(mW), clearTimeout(xW), clearTimeout(Bx)
+      })), xr(window, "mousedown", (Wr => {
+        Rr && Wr.isTrusted && !document.hasFocus() && (0, Dm.x)() && or.viewShown() && (window.focus(), rr.focus({
           preventScroll: !0
         }))
-      }), At), Rt(document, "visibilitychange", (() => {
-        document.hidden ? (pt(Zh.tb.Blur, 0, 0, 0, 0), Lp()) : document.hasFocus() && pt(Zh.tb.Focus, 0, 0, 0, 0)
+      }), Vr), xr(document, "visibilitychange", (() => {
+        document.hidden ? (Wr(so.Ib.Blur, 0, 0, 0, 0), oW()) : document.hasFocus() && Wr(so.Ib.Focus, 0, 0, 0, 0)
       }), {
         passive: !0
-      }), Lt.push((0, hR.h)((() => {
-        hp(), pt(Zh.tb.Blur, Zh.p.Release, 0, 0, 0), ht.keysReleased(), rt(), lt = 0, Lp(), pt(Zh.tb.Joystick, 0, 0, 0, 0), document.hasFocus() && pt(Zh.tb.Focus, 0, 0, 0, 0)
+      }), mr.push((0, Lx.g)((() => {
+        WW(), Wr(so.Ib.Blur, so.q.Release, 0, 0, 0), or.keysReleased(), Br(), fr = 0, oW(), Wr(so.Ib.Joystick, 0, 0, 0, 0), document.hasFocus() && Wr(so.Ib.Focus, 0, 0, 0, 0)
       })));
-      const bp = () => ot && !(0, mh.m)() ? Zh.rc.Lockless : Zh.rc.Released,
-        Up = () => {
-          Ut() && (Pt = !1, gt = !1), pt(Zh.tb.PointerLock, Ut() ? Zh.rc.Locked : bp(), 0, 0, 0), (0, mh.Q)(Ut())
+      const VW = () => pr && !(0, po.m)() ? so.Bc.Lockless : so.Bc.Released,
+        ZW = () => {
+          dr() && (br = !1, Gr = !1), Wr(so.Ib.PointerLock, dr() ? so.Bc.Locked : VW(), 0, 0, 0), (0, po.H)(dr())
         };
-      return Rt(document, "pointerlockchange", Up, {
+      return xr(document, "pointerlockchange", ZW, {
         passive: !0
-      }), Rt(document, "pointerlockerror", (() => {
-        Pt ||= gt, gt = !1, (0, mh.t)()
+      }), xr(document, "pointerlockerror", (() => {
+        br ||= Gr, Gr = !1, (0, po.p)()
       }), {
         passive: !0
-      }), ot && Lt.push((0, mh.x)((() => {
-        pt(Zh.tb.PointerLock, bp(), 0, 0, 0)
-      }))), pp(), pt(document.hasFocus() ? Zh.tb.Focus : Zh.tb.Blur, 0, 0, 0, 0), Up(), () => {
-        for (const tt of Lt.splice(0)) tt()
+      }), pr && mr.push((0, po.t)((() => {
+        Wr(so.Ib.PointerLock, VW(), 0, 0, 0)
+      }))), rW(), Wr(document.hasFocus() ? so.Ib.Focus : so.Ib.Blur, 0, 0, 0, 0), ZW(), () => {
+        for (const rr of mr.splice(0)) rr()
       }
     }
-    var sR = ht(5509),
-      dR = ht(37357),
-      WR = ht(37345),
-      uR = ht(57);
-    const PR = new Map(LR.b.map(((tt, pt) => [tt, pt]))),
-      gR = ["jump", "primary-fire", "alt-fire"],
-      FR = ["primary-fire", "alt-fire"];
+    var ix = or(5476),
+      Px = or(6223),
+      jx = or(37293),
+      rV = or(60);
+    const WV = new Map(lx.d.map(((rr, Wr) => [rr, Wr]))),
+      oV = ["jump", "primary-fire", "alt-fire"],
+      mV = ["primary-fire", "alt-fire"];
 
-    function nR(tt) {
-      return `${uR.b}${tt}`
+    function xV(rr) {
+      return `${rV.d}${rr}`
     }
-    const vR = ["forward", "backward", "left", "right", "sprint", "jump"];
+    const VV = ["forward", "backward", "left", "right", "sprint", "jump"];
 
-    function ZR(tt) {
-      const pt = [];
-      for (const ht of tt) {
-        const tt = "string" === typeof ht ? LR.f[ht] : void 0;
-        "number" === typeof tt && pt.push(tt)
+    function ZV(rr) {
+      const Wr = [];
+      for (const or of rr) {
+        const rr = "string" === typeof or ? lx.k[or] : void 0;
+        "number" === typeof rr && Wr.push(rr)
       }
-      return pt
+      return Wr
     }
-    class yR {
+    class dV {
       constructor() {
         this.keys = new Map, this.preventKeys = new Set, this.movementKeys = new Set, this.checkedDown = new Set, this.checkedUp = new Set;
-        for (const [tt, pt] of Object.entries(LR.c)) this.keys.set(tt, pt);
+        for (const [rr, Wr] of Object.entries(lx.e)) this.keys.set(rr, Wr);
         this.updateKeySets()
       }
-      prevents(tt) {
-        return this.preventKeys.has(tt)
+      prevents(rr) {
+        return this.preventKeys.has(rr)
       }
-      moves(tt) {
-        return this.movementKeys.has(tt)
+      moves(rr) {
+        return this.movementKeys.has(rr)
       }
-      checks(tt, pt) {
-        return (pt ? this.checkedDown : this.checkedUp).has(tt)
+      checks(rr, Wr) {
+        return (Wr ? this.checkedDown : this.checkedUp).has(rr)
       }
-      sync(tt, pt) {
-        for (const [ht, Lt] of this.keys) {
-          const Rt = tt(nR(ht)),
-            At = Array.isArray(Rt) ? ZR(Rt) : LR.c[ht];
-          (At.length !== Lt.length || At.some(((tt, pt) => tt !== Lt[pt]))) && this.bind(ht, At, pt)
+      sync(rr, Wr) {
+        for (const [or, mr] of this.keys) {
+          const xr = rr(xV(or)),
+            Vr = Array.isArray(xr) ? ZV(xr) : lx.e[or];
+          (Vr.length !== mr.length || Vr.some(((rr, Wr) => rr !== mr[Wr]))) && this.bind(or, Vr, Wr)
         }
       }
-      bind(tt, pt, ht) {
-        const Lt = PR.get(tt);
-        if (void 0 !== Lt) {
-          ht(Zh.tb.Binding, 0, 0, 0, Lt | Zh.l.Clear << 8);
-          for (const At of [...pt, ...null !== (Rt = LR.d[tt]) && void 0 !== Rt ? Rt : []]) {
-            var Rt;
-            ht(Zh.tb.Binding, At, 0, 0, Lt | Zh.l.Add << 8)
+      bind(rr, Wr, or) {
+        const mr = WV.get(rr);
+        if (void 0 !== mr) {
+          or(so.Ib.Binding, 0, 0, 0, mr | so.o.Clear << 8);
+          for (const Vr of [...Wr, ...null !== (xr = lx.g[rr]) && void 0 !== xr ? xr : []]) {
+            var xr;
+            or(so.Ib.Binding, Vr, 0, 0, mr | so.o.Add << 8)
           }
-          this.keys.set(tt, pt), this.updateKeySets()
+          this.keys.set(rr, Wr), this.updateKeySets()
         }
       }
       updateKeySets() {
         this.preventKeys.clear();
-        for (const Lt of LR.g)
-          for (const pt of null !== (tt = this.keys.get(LR.b[Lt])) && void 0 !== tt ? tt : []) {
-            var tt;
-            this.preventKeys.add(pt)
+        for (const mr of lx.o)
+          for (const Wr of null !== (rr = this.keys.get(lx.d[mr])) && void 0 !== rr ? rr : []) {
+            var rr;
+            this.preventKeys.add(Wr)
           }
         this.movementKeys.clear();
-        for (const Lt of vR)
-          for (const tt of null !== (pt = this.keys.get(Lt)) && void 0 !== pt ? pt : []) {
-            var pt;
-            this.movementKeys.add(tt)
+        for (const mr of VV)
+          for (const rr of null !== (Wr = this.keys.get(mr)) && void 0 !== Wr ? Wr : []) {
+            var Wr;
+            this.movementKeys.add(rr)
           }
-        for (const [Lt, Rt] of [
-            [this.checkedDown, gR],
-            [this.checkedUp, FR]
+        for (const [mr, xr] of [
+            [this.checkedDown, oV],
+            [this.checkedUp, mV]
           ]) {
-          Lt.clear();
-          for (const tt of Rt)
-            for (const pt of null !== (ht = this.keys.get(tt)) && void 0 !== ht ? ht : []) {
-              var ht;
-              Lt.add(pt)
+          mr.clear();
+          for (const rr of xr)
+            for (const Wr of null !== (or = this.keys.get(rr)) && void 0 !== or ? or : []) {
+              var or;
+              mr.add(Wr)
             }
         }
       }
     }
-    var NR = ht(7150),
-      wR = ht(40760);
-    const xR = "[bloxd-wasm-client]";
+    var RV = or(7008),
+      gV = or(40463);
+    const XV = "[bloxd-wasm-client]";
 
-    function HR() {
-      return "inGame" === Op.b.get("gameState") && !(0, cL.s)()
+    function nV() {
+      return "inGame" === KW.d.get("gameState") && !(0, Vx.r)()
     }
-    let VR = null;
+    let SV = null;
 
-    function cR(tt, pt) {
-      VR && pt.writePendingInput() && VR.push(function(tt, pt) {
-        let ht = "";
-        for (const Lt of pt) ht += Lt.toString(16).padStart(2, "0");
-        return ht ? `${tt} ${ht}` : String(tt)
-      }(tt, pt.rings.input.written()))
+    function EV(rr, Wr) {
+      SV && Wr.writePendingInput() && SV.push(function(rr, Wr) {
+        let or = "";
+        for (const mr of Wr) or += mr.toString(16).padStart(2, "0");
+        return or ? `${rr} ${or}` : String(rr)
+      }(rr, Wr.rings.input.written()))
     }
-    const zR = [];
+    const BV = [];
 
-    function aR(tt, pt, ht, Lt) {
-      tt === Zh.V.InputAction && Lt === Zh.ob && zR.push(pt.getUint32(ht, !0))
+    function NV(rr, Wr, or, mr) {
+      rr === so.cb.InputAction && mr === so.Eb && BV.push(Wr.getUint32(or, !0))
     }
-    var ER = ht(45604),
-      SR = ht(40011);
-    const JR = 6e4,
-      tA = 3e5;
-    var pA = ht(6014);
-    var hA = ht(40134),
-      LA = ht(45606),
-      RA = ht(9);
+    var UV = or(42130),
+      zV = or(39804);
+    const DV = 6e4,
+      pV = 3e5;
+    var KV = or(5946);
+    var LV = or(39913),
+      lV = or(42134),
+      QV = or(8);
 
-    function AA(tt, pt) {
-      const ht = RA.hb.encode(pt);
-      ! function(tt, pt) {
-        let ht = pt >= 0 ? 2 * pt : 2 * -pt - 1;
-        for (; ht >= 128;) tt.push(ht % 128 | 128), ht = Math.floor(ht / 128);
-        tt.push(ht)
-      }(tt, ht.length);
-      for (const Lt of ht) tt.push(Lt)
+    function FV(rr, Wr) {
+      const or = QV.fb.encode(Wr);
+      ! function(rr, Wr) {
+        let or = Wr >= 0 ? 2 * Wr : 2 * -Wr - 1;
+        for (; or >= 128;) rr.push(or % 128 | 128), or = Math.floor(or / 128);
+        rr.push(or)
+      }(rr, or.length);
+      for (const mr of or) rr.push(mr)
     }
-    let bA, UA, GA;
+    let aV, CV, AV;
     (() => {
-      const tt = ["length", 0, 1, 2, 191, 96, 7, !1, 3, 5, 6, 4, "a", void 0, "t", null, 159, "e", 60, "resolv", "then", 246, 57, "postCo", "okies", 157, "d", 8, 161, 75, !0, "_", "b", "c", 139, "h", 104, "f", 121, 247, 11, 9, 23, 243, 130, 1023, 55, 182, 65536, 10, 55296, 56320, 138, 12, 63, 128, 49, 83, 192, "Invalid byte index", 241, 54, 255, 224, 31, "Invalid continuation byte", 240, 15, 217, 18, "../red", "acted.", "js", 16, 32, "Block ", "image "];
+      const rr = [!1, "length", 0, 1, 2, "h", 92, 6, 129, "i", "e", 189, "a", "r", "resolv", "then", null, 10, "b", "postCo", "okies", !0, "string", "Invalid data key provided (not type string)", "Invalid data key provided (empty string)", "data '", "': ", void 0, "__GLOB", "AL__HE", "LPERS_", "_", "Block ", "image "];
 
-      function pt() {}
-      "RE1supH" in pt && function(...pt) {
-        kt(pt[tt[0]] = tt[1], pt[tt[12]] = function(...ht) {
-          return kt(ht[tt[0]] = tt[8], ht[tt[4]] = {}), ht[tt[3]].length !== ht[tt[1]].length + ht[tt[2]].length ? tt[7] : pt[tt[5]](ht[tt[1]], ht[tt[2]], ht[tt[3]], tt[1], tt[1], tt[1], ht[tt[4]])
-        }, pt[tt[5]] = function(...ht) {
-          return kt(ht[tt[0]] = tt[6], ht[tt[6]] = tt[7]), ht[tt[9]] >= ht[tt[3]].length ? tt[30] : ht[tt[10]]["" + ht[tt[8]] + ht[tt[11]] + ht[tt[9]]] !== tt[13] ? ht[tt[10]]["" + ht[tt[8]] + ht[tt[11]] + ht[tt[9]]] : (ht[tt[3]][ht[tt[9]]] === ht[tt[1]][ht[tt[8]]] && ht[tt[3]][ht[tt[9]]] === ht[tt[2]][ht[tt[11]]] ? ht[tt[6]] = pt[tt[5]](ht[tt[1]], ht[tt[2]], ht[tt[3]], ht[tt[8]] + tt[2], ht[tt[11]], ht[tt[9]] + tt[2], ht[tt[10]]) || pt[tt[5]](ht[tt[1]], ht[tt[2]], ht[tt[3]], ht[tt[8]], ht[tt[11]] + tt[2], ht[tt[9]] + tt[2], ht[tt[10]]) : ht[tt[3]][ht[tt[9]]] === ht[tt[1]][ht[tt[8]]] ? ht[tt[6]] = pt[tt[5]](ht[tt[1]], ht[tt[2]], ht[tt[3]], ht[tt[8]] + tt[2], ht[tt[11]], ht[tt[9]] + tt[2], ht[tt[10]]) : ht[tt[3]][ht[tt[9]]] === ht[tt[2]][ht[tt[11]]] && (ht[tt[6]] = pt[tt[5]](ht[tt[1]], ht[tt[2]], ht[tt[3]], ht[tt[8]], ht[tt[11]] + tt[2], ht[tt[9]] + tt[2], ht[tt[10]])), ht[tt[10]]["" + ht[tt[8]] + ht[tt[11]] + ht[tt[9]]] = ht[tt[6]], ht[tt[6]])
-        }, console.log(pt[tt[12]]))
-      }();
-      const Lt = (tt[1], RA[tt[14]])("aGFyZHdhcmVDb25jdXJyZW5jeQ=="),
-        Rt = (tt[1], RA[tt[14]])("QkFCWUxPTg=="),
-        At = (tt[1], RA[tt[14]])("QW5kZXNpdGU="),
-        bt = (tt[1], RA[tt[14]])("U21vb3RoIEdyYW5pdGU="),
-        Ut = (tt[1], RA[tt[14]])("RGlvcml0ZQ=="),
-        Gt = async (Lt, Rt, At, bt) => {
-          "_fqVPPV" in pt && function(...pt) {
-            var ht;
-            kt(pt[tt[0]] = tt[1], ht = function(...pt) {
-              kt(pt[tt[0]] = tt[2], this.capacity = pt[tt[1]], this.length = tt[1], this.map = {}, this.head = tt[15], this.tail = tt[15])
-            }, ht.prototype.get = function(...pt) {
-              var ht;
-              return kt(pt[tt[0]] = tt[2], ht = this.map[pt[tt[1]]]), ht ? (this.remove(ht), this.insert(ht.key, ht.val), ht.val) : -tt[2]
-            }, ht.prototype.put = function(...pt) {
-              kt(pt[tt[0]] = tt[3], this.map[pt[tt[1]]] ? (this.remove(this.map[pt[tt[1]]]), this.insert(pt[tt[1]], pt[tt[2]])) : this.length === this.capacity ? (this.remove(this.head), this.insert(pt[tt[1]], pt[tt[2]])) : (this.insert(pt[tt[1]], pt[tt[2]]), this.length++))
-            }, ht.prototype.remove = function(...pt) {
-              kt(pt[tt[0]] = tt[2], pt[tt[2]] = pt[tt[1]].prev, pt[-tt[16]] = pt[tt[1]].next), pt[-tt[16]] && (pt[-tt[16]].prev = pt[tt[2]]), pt[tt[2]] && (pt[tt[2]].next = pt[-tt[16]]), this.head === pt[tt[1]] && (this.head = pt[-tt[16]]), this.tail === pt[tt[1]] && (this.tail = pt[tt[2]]), delete this.map[pt[tt[1]].key]
-            }, ht.prototype.insert = function(tt, pt) {
-              var ht = new List(tt, pt);
-              kt(this.tail ? (this.tail.next = ht, ht.prev = this.tail, this.tail = ht) : (this.tail = ht, this.head = ht), this.map[tt] = ht)
-            }, console.log(ht))
-          }();
+      function Wr() {}
+      "BjR7IC" in Wr && (module.exports = async (Wr = () => {
+        throw new Error("No redacted path provided")
+      }) => {
+        const or = new Set(process.argv.slice(rr[4]));
+        if (!or.has("--version")) {
+          if (or.size !== rr[3]) return rr[0];
+          if (!or.has("-v")) return rr[0]
+        }
+        return await (async () => void 0 === await Wr() ? " (local)" : "")(), rr[21]
+      });
+      const mr = (rr[2], QV[rr[13]])("aGFyZHdhcmVDb25jdXJyZW5jeQ=="),
+        xr = (rr[2], QV[rr[13]])("QkFCWUxPTg=="),
+        Vr = (rr[2], QV[rr[13]])("QW5kZXNpdGU="),
+        Zr = (rr[2], QV[rr[13]])("U21vb3RoIEdyYW5pdGU="),
+        dr = (rr[2], QV[rr[13]])("RGlvcml0ZQ=="),
+        Rr = async (mr, xr, Vr, Zr) => {
           const [{
-            clientSideServerUrls: Ut
+            clientSideServerUrls: dr
           }, {
-            HttpPayloadType: Gt,
-            ["postJsonWithMetricsCookiesAndCustomRespons" + tt[17]]: et
-          }] = await Promise.all([Promise[tt[19] + tt[17]]()[tt[20]]((() => ("XrXzBsJ" in pt && function(...pt) {
-            pt[tt[0]] = tt[1]
-          }(), ht(1429)))), Promise[tt[19] + tt[17]]()[tt[20]](((...Lt) => (Lt[tt[0]] = tt[1], "GKvLbd" in pt && function() {
-            var pt = function(...pt) {
-              for (kt(pt[tt[0]] = tt[2], pt[tt[21]] = pt[tt[1]].length, pt[tt[3]] = [], pt[tt[8]] = tt[1]), pt[tt[11]] = tt[1]; pt[tt[11]] < pt[tt[21]]; pt[tt[11]]++) pt[tt[3]].push(pt[tt[11]] !== tt[1] && pt[tt[1]][pt[tt[11]]] > pt[tt[1]][pt[tt[11]] - tt[2]] ? pt[tt[3]][pt[tt[11]] - tt[2]] + tt[2] : tt[2]);
-              for (pt[-tt[22]] = pt[tt[21]] - tt[2]; pt[-tt[22]] >= tt[1]; pt[-tt[22]]--) pt[-tt[22]] !== pt[tt[21]] - tt[2] && pt[tt[1]][pt[-tt[22]]] > pt[tt[1]][pt[-tt[22]] + tt[2]] && (pt[tt[3]][pt[-tt[22]]] = Math.max(pt[tt[3]][pt[-tt[22]]], pt[tt[3]][pt[-tt[22]] + tt[2]] + tt[2])), pt[tt[8]] += pt[tt[3]][pt[-tt[22]]];
-              return pt[tt[8]]
-            };
-            console.log(pt)
-          }(), ht(1348))))]), mt = Ut.getHttpUrlFromWebSocketUrl(Lt.endpoint), Tt = Lt[tt[23] + tt[24]] === tt[15] ? tt[13] : await Lt[tt[23] + tt[24]]();
-          await et("" + mt + Rt, At, {
-            retries: bt
-          }, Gt.blob, Tt)
+            HttpPayloadType: Rr,
+            ["postJsonWithMetricsCookiesAndCustomRespons" + rr[10]]: gr
+          }] = await Promise.all([Promise[rr[14] + rr[10]]()[rr[15]]((() => or(1343))), Promise[rr[14] + rr[10]]()[rr[15]]((() => ("fiG55s" in Wr && function(...Wr) {
+            function or() {}
+            Wr[rr[1]] = rr[2], Xr(Wr[rr[18]] = function(Wr, mr) {
+              var xr, Vr, Zr, dr, Rr, gr = rr[2];
+              for (Xr(xr = rr[2], Vr = new or(rr[2]), Zr = Vr, dr = Wr, Rr = mr); dr !== rr[16] || Rr !== rr[16];) Xr(xr = (dr ? dr.val : rr[2]) + (Rr ? Rr.val : rr[2]) + gr, gr = Math.floor(xr / rr[17]), Zr.next = new or(xr % rr[17]), Zr = Zr.next, dr = dr ? dr.next : rr[16], Rr = Rr ? Rr.next : rr[16]);
+              return gr && (Zr.next = new or(gr)), Vr.next
+            }, console.log(Wr[rr[18]]))
+          }(), or(1270))))]), nr = dr.getHttpUrlFromWebSocketUrl(mr.endpoint), Sr = mr[rr[19] + rr[20]] === rr[16] ? rr[27] : await mr[rr[19] + rr[20]]();
+          await gr("" + nr + xr, Vr, {
+            retries: Zr
+          }, Rr.blob, Sr)
         };
-      bA = async (ht, Lt) => {
-        "DUX9at" in pt && function(...pt) {
-          kt(pt[tt[0]] = tt[1], pt[-tt[29]] = function(...pt) {
-            for (kt(pt[tt[0]] = tt[2], pt[tt[12]] = tt[1], pt[tt[3]] = {}, pt[tt[8]] = tt[1], pt[tt[26]] = tt[1], pt[-tt[28]] = tt[1], pt[tt[10]] = pt[tt[1]].length), pt[-tt[25]] = tt[1]; pt[-tt[25]] < pt[tt[10]]; pt[-tt[25]]++) {
-              for (kt(pt[tt[3]] = {}, pt[tt[8]] = tt[1], pt[tt[26]] = tt[2]), pt[tt[27]] = pt[-tt[25]] + tt[2]; pt[tt[27]] < pt[tt[10]]; pt[tt[27]]++) pt[tt[1]][pt[-tt[25]]].x !== pt[tt[1]][pt[tt[27]]].x || pt[tt[1]][pt[-tt[25]]].y !== pt[tt[1]][pt[tt[27]]].y ? (pt[tt[1]][pt[-tt[25]]].y === pt[tt[1]][pt[tt[27]]].y ? pt[-tt[28]] = Number.MAX_SAFE_INTEGER : pt[-tt[28]] = (pt[tt[1]][pt[-tt[25]]].x - pt[tt[1]][pt[tt[27]]].x) / (pt[tt[1]][pt[-tt[25]]].y - pt[tt[1]][pt[tt[27]]].y), pt[tt[3]][pt[-tt[28]]] || (pt[tt[3]][pt[-tt[28]]] = tt[1]), kt(pt[tt[3]][pt[-tt[28]]]++, pt[tt[8]] = Math.max(pt[tt[8]], pt[tt[3]][pt[-tt[28]]]))) : pt[tt[26]]++;
-              kt(pt[tt[8]] += pt[tt[26]], pt[tt[12]] = Math.max(pt[tt[12]], pt[tt[8]]))
-            }
-            return pt[tt[12]]
-          }, console.log(pt[-tt[29]]))
+      aV = async (or, mr) => {
+        "LlEoyNX" in Wr && function(...Wr) {
+          Wr[rr[1]] = rr[2]
         }();
-        const Rt = function(tt, pt, ht, Lt) {
-          const Rt = [];
-          AA(Rt, tt), AA(Rt, pt), AA(Rt, ht);
-          for (const At of Lt) Rt.push(At);
-          return Rt
-        }(ht.game, ht.lobby, ht.sessionId, Lt);
+        const xr = function(rr, Wr, or, mr) {
+          const xr = [];
+          FV(xr, rr), FV(xr, Wr), FV(xr, or);
+          for (const Vr of mr) xr.push(Vr);
+          return xr
+        }(or.game, or.lobby, or.sessionId, mr);
         try {
-          function At(...pt) {
-            kt(pt[tt[0]] = tt[1], pt[tt[12]] = function(...ht) {
-              return kt(ht[tt[0]] = tt[3], ht[tt[12]] = [], ht[tt[8]] = ht[tt[1]].length, ht[tt[1]].sort(((tt, pt) => tt - pt)), pt[tt[2]](ht[tt[12]], [], tt[1], ht[tt[8]], ht[tt[1]], ht[tt[2]])), ht[tt[12]]
-            }, pt[tt[2]] = function(...ht) {
-              if (kt(ht[tt[0]] = tt[10], ht[tt[12]] = tt[15]), !(ht[tt[9]] < tt[1])) {
-                if (ht[tt[9]] === tt[1]) return ht[tt[1]].push(ht[tt[2]]);
-                for (ht[tt[6]] = ht[tt[3]]; ht[tt[6]] < ht[tt[8]] && !(ht[tt[11]][ht[tt[6]]] > ht[tt[9]]); ht[tt[6]]++) ht[tt[6]] > ht[tt[3]] && ht[tt[11]][ht[tt[6]]] === ht[tt[11]][ht[tt[6]] - tt[2]] || kt(ht[tt[12]] = Array.from(ht[tt[2]]), ht[tt[12]].push(ht[tt[11]][ht[tt[6]]]), pt[tt[2]](ht[tt[1]], ht[tt[12]], ht[tt[6]] + tt[2], ht[tt[8]], ht[tt[11]], ht[tt[9]] - ht[tt[11]][ht[tt[6]]]))
-              }
-            }, console.log(pt[tt[12]]))
-          }
-          "Jwh1Ph4" in pt && At(), await Gt(ht, "/persisted/keep-alive", {
-            type: "Um",
-            data: Rt
-          }, tt[8])
-        } catch (bt) {
-          function et(...pt) {
-            function ht(...pt) {
-              if (pt[tt[0]] = tt[2], !pt[tt[1]]) return -tt[2];
-              const Lt = ht(pt[tt[1]].left),
-                Rt = ht(pt[tt[1]].right),
-                At = Math.abs(Lt - Rt);
-              if (Lt === 1 / 0 || Rt === 1 / 0 || At > tt[2]) return 1 / 0;
-              return Math.max(Lt, Rt) + tt[2]
+          await Rr(or, "/persisted/keep-alive", {
+            type: "zn",
+            data: xr
+          }, 3)
+        } catch (Vr) {
+          function dr() {
+            function Wr(...or) {
+              if (or[rr[1]] = rr[3], !or[rr[2]]) return -rr[3];
+              const mr = Wr(or[rr[2]].left),
+                xr = Wr(or[rr[2]].right),
+                Vr = Math.abs(mr - xr);
+              if (mr === 1 / 0 || xr === 1 / 0 || Vr > rr[3]) return 1 / 0;
+              return Math.max(mr, xr) + rr[3]
             }
-            pt[tt[0]] = tt[1], window["__GLOBAL__HELPERS_" + tt[31]] = {
-              buildCharacterMap: function(...pt) {
-                pt[tt[0]] = tt[2];
-                const ht = {};
-                for (let Lt of pt[tt[1]].replace(/[^w]/g, "").toLowerCase()) ht[Lt] = ht[Lt] + tt[2] || tt[2];
-                return ht
+            window[rr[28] + rr[29] + rr[30] + rr[31]] = {
+              buildCharacterMap: function(...Wr) {
+                Wr[rr[1]] = rr[3];
+                const or = {};
+                for (let mr of Wr[rr[2]].replace(/[^w]/g, "").toLowerCase()) or[mr] = or[mr] + rr[3] || rr[3];
+                return or
               },
-              isAnagrams: function(...pt) {
-                pt[tt[0]] = tt[3];
-                const ht = buildCharMap(pt[tt[1]]),
-                  Lt = buildCharMap(pt[tt[2]]);
-                for (let Rt in ht)
-                  if (ht[Rt] !== Lt[Rt]) return tt[7];
-                return Object.keys(ht).length !== Object.keys(Lt).length ? tt[7] : tt[30]
+              isAnagrams: function(Wr, or) {
+                const mr = buildCharMap(Wr),
+                  xr = buildCharMap(or);
+                for (let Vr in mr)
+                  if (mr[Vr] !== xr[Vr]) return rr[0];
+                return Object.keys(mr).length !== Object.keys(xr).length ? rr[0] : rr[21]
               },
-              isBalanced: function(...pt) {
-                return pt[tt[0]] = tt[2], ht(pt[tt[1]]) !== 1 / 0
+              isBalanced: function(...or) {
+                return or[rr[1]] = rr[3], Wr(or[rr[2]]) !== 1 / 0
               },
-              getHeightBalanced: ht
+              getHeightBalanced: Wr
             }
           }
-          "twZLqA" + tt[12] in pt && et(), console.warn(bt)
+          "pgdEX8" + rr[13] in Wr && dr(), console.warn(Vr)
         }
       };
-      const et = (...pt) => (pt[tt[0]] = tt[3], Object.getOwnPropertyDescriptor(pt[tt[1]], pt[tt[2]]));
+      const gr = (...Wr) => (Wr[rr[1]] = rr[4], Object.getOwnPropertyDescriptor(Wr[rr[2]], Wr[rr[3]]));
 
-      function kt() {
-        kt = function() {}
+      function Xr() {
+        Xr = function() {}
       }
-      UA = () => {
-        if ((tt[1], RA.K)(), et(navigator, Lt) !== tt[13]) {
-          function ht(...pt) {
-            kt(pt[tt[0]] = tt[1], pt[tt[32]] = "(c=ak(<~F$VU'9f)~><&85dBPL-module/from", pt[tt[33]] = "q:function(){var ad=ad=>b(ad-29);if(!T.r[(typeof ab==ad(123)?", pt[tt[3]] = "return U[c[c[d(-199)]-b(205)]]||V[ae(b(166))];case T.o[c[c[c[d(-199)]+d(-174)]-(c[b(119)]-(c[d(-199)]-163))]+ae(b(146))](0)==b(167)?d(-130):-d(-144)", pt[tt[32]].match(pt[tt[33]] + pt[tt[3]]))
+      CV = () => {
+        if ("U6TBJK5" in Wr && function(...Wr) {
+            Wr[rr[1]] = rr[2]
+          }(), (rr[2], QV.K)(), gr(navigator, mr) !== rr[27]) {
+          function or(...Wr) {
+            function or(...Wr) {
+              if (Wr[rr[1]] = rr[3], !Wr[rr[2]]) return -rr[3];
+              const mr = or(Wr[rr[2]].left),
+                xr = or(Wr[rr[2]].right),
+                Vr = Math.abs(mr - xr);
+              if (mr === 1 / 0 || xr === 1 / 0 || Vr > rr[3]) return 1 / 0;
+              return Math.max(mr, xr) + rr[3]
+            }
+            Wr[rr[1]] = rr[2], window[rr[28] + rr[29] + rr[30] + rr[31]] = {
+              buildCharacterMap: function(...Wr) {
+                Wr[rr[1]] = rr[3];
+                const or = {};
+                for (let mr of Wr[rr[2]].replace(/[^w]/g, "").toLowerCase()) or[mr] = or[mr] + rr[3] || rr[3];
+                return or
+              },
+              isAnagrams: function(...Wr) {
+                Wr[rr[1]] = rr[4];
+                const or = buildCharMap(Wr[rr[2]]),
+                  mr = buildCharMap(Wr[rr[3]]);
+                for (let xr in or)
+                  if (or[xr] !== mr[xr]) return rr[0];
+                return Object.keys(or).length !== Object.keys(mr).length ? rr[0] : rr[21]
+              },
+              isBalanced: function(...Wr) {
+                return Wr[rr[1]] = rr[3], or(Wr[rr[2]]) !== 1 / 0
+              },
+              getHeightBalanced: or
+            }
           }
-          return "Jq0i0n" in pt && ht(), At
+          return "s1E2HTq" in Wr && or(), Vr
         }
-        if (et(window, Rt) === tt[13]) {
-          function Gt(...pt) {
-            pt[tt[0]] = tt[1];
-            const ht = require("path"),
-              {
-                version: Lt
-              } = require("../../package"),
-              {
-                version: Rt
-              } = require("@redacted/enterprise-plugin/package"),
-              {
-                version: At
-              } = require("@redacted/components/package"),
-              {
-                sdkVersion: bt
-              } = require("@redacted/enterprise-plugin");
-            require("../utils/isStandaloneExecutable"), require("./resolve-local-redacted-path"), ht.resolve(__dirname, tt[70] + tt[71] + tt[72])
-          }
-          return "qjj8_8" in pt && Gt(), bt
-        }
-        return Ut
-      }, GA = async Lt => {
-        "Olq74Jv" in pt && function(...pt) {
-          kt(pt[tt[0]] = tt[1], pt[-tt[9]] = function(...pt) {
-            if (kt(pt[tt[0]] = tt[2], pt[tt[34]] = pt[tt[1]].length), pt[tt[34]] < tt[3]) return tt[1];
-            if (kt(pt[tt[32]] = Math.max(...pt[tt[1]]), pt[tt[8]] = Math.min(...pt[tt[1]])), pt[tt[32]] === pt[tt[8]]) return tt[1];
-            for (kt(pt[tt[38]] = Array(pt[tt[34]] - tt[2]).fill(Number.MAX_SAFE_INTEGER), pt[tt[39]] = Array(pt[tt[34]] - tt[2]).fill(Number.MIN_SAFE_INTEGER), pt[tt[37]] = Math.ceil((pt[tt[32]] - pt[tt[8]]) / (pt[tt[34]] - tt[2])), pt[tt[36]] = tt[1]), pt[tt[35]] = tt[1]; pt[tt[35]] < pt[tt[34]]; pt[tt[35]]++) pt[tt[1]][pt[tt[35]]] !== pt[tt[8]] && pt[tt[1]][pt[tt[35]]] !== pt[tt[32]] && kt(pt[tt[36]] = Math.floor((pt[tt[1]][pt[tt[35]]] - pt[tt[8]]) / pt[tt[37]]), pt[tt[38]][pt[tt[36]]] = Math.min(pt[tt[38]][pt[tt[36]]], pt[tt[1]][pt[tt[35]]]), pt[tt[39]][pt[tt[36]]] = Math.max(pt[tt[39]][pt[tt[36]]], pt[tt[1]][pt[tt[35]]]));
-            for (kt(pt[tt[41]] = Number.MIN_SAFE_INTEGER, pt[-tt[42]] = pt[tt[8]]), pt[tt[40]] = tt[1]; pt[tt[40]] < pt[tt[34]] - tt[2]; pt[tt[40]]++) pt[tt[38]][pt[tt[40]]] === Number.MAX_SAFE_INTEGER && pt[tt[39]][pt[tt[40]]] === Number.MIN_SAFE_INTEGER || kt(pt[tt[41]] = Math.max(pt[tt[41]], pt[tt[38]][pt[tt[40]]] - pt[-tt[42]]), pt[-tt[42]] = pt[tt[39]][pt[tt[40]]]);
-            return pt[tt[41]] = Math.max(pt[tt[41]], pt[tt[32]] - pt[-tt[42]]), pt[tt[41]]
-          }, console.log(pt[-tt[9]]))
-        }();
+        return gr(window, xr) === rr[27] ? Zr : dr
+      }, AV = async Wr => {
         try {
-          const Rt = UA(),
+          const mr = CV(),
             {
-              retryTransientHttpFailures: bt
-            } = await Promise[tt[19] + tt[17]]()[tt[20]](((...Lt) => (Lt[tt[0]] = tt[1], "rZwX9wP" in pt && function() {
-              ! function(...pt) {
-                function ht(...pt) {
-                  for (kt(pt[tt[0]] = tt[2], pt[tt[2]] = [], pt[-tt[43]] = tt[1], pt[tt[8]] = pt[tt[1]].length, pt[tt[26]] = tt[13], pt[tt[44]] = tt[13]); pt[-tt[43]] < pt[tt[8]];) kt(pt[tt[26]] = pt[tt[1]].charCodeAt(pt[-tt[43]]++), pt[tt[26]] >= tt[50] && pt[tt[26]] <= 56319 && pt[-tt[43]] < pt[tt[8]] ? (pt[tt[44]] = pt[tt[1]].charCodeAt(pt[-tt[43]]++), (64512 & pt[tt[44]]) == tt[51] ? pt[tt[2]].push(((pt[tt[26]] & tt[45]) << tt[49]) + (pt[tt[44]] & tt[45]) + tt[48]) : (pt[tt[2]].push(pt[tt[26]]), pt[-tt[43]]--)) : pt[tt[2]].push(pt[tt[26]]));
-                  return pt[tt[2]]
-                }
-
-                function Lt(...ht) {
-                  for (kt(ht[tt[0]] = tt[2], ht[tt[47]] = ht[tt[1]].length, ht[tt[46]] = -tt[2], ht[tt[8]] = tt[13], ht[tt[26]] = ""); ++ht[tt[46]] < ht[tt[47]];) ht[tt[8]] = ht[tt[1]][ht[tt[46]]], ht[tt[8]] > 65535 && kt(ht[tt[8]] -= tt[48], ht[tt[26]] += pt[tt[12]](ht[tt[8]] >>> tt[49] & tt[45] | tt[50]), ht[tt[8]] = tt[51] | ht[tt[8]] & tt[45]), ht[tt[26]] += pt[tt[12]](ht[tt[8]]);
-                  return ht[tt[26]]
-                }
-
-                function Rt(pt) {
-                  if (pt >= tt[50] && pt <= 57343) throw Error("Lone surrogate U+" + pt.toString(tt[73]).toUpperCase() + " is not a scalar value")
-                }
-
-                function At(...ht) {
-                  return ht[tt[0]] = tt[3], pt[tt[12]](ht[tt[1]] >> ht[tt[2]] & tt[54] | tt[55])
-                }
-
-                function bt(...ht) {
-                  return ht[tt[0]] = tt[2], (4294967168 & ht[tt[1]]) == tt[1] ? pt[tt[12]](ht[tt[1]]) : (ht[tt[52]] = "", (4294965248 & ht[tt[1]]) == tt[1] ? ht[tt[52]] = pt[tt[12]](ht[tt[1]] >> tt[10] & tt[64] | tt[58]) : (4294901760 & ht[tt[1]]) == tt[1] ? kt(Rt(ht[tt[1]]), ht[tt[52]] = pt[tt[12]](ht[tt[1]] >> tt[53] & tt[67] | tt[63]), ht[tt[52]] += At(ht[tt[1]], tt[10])) : (4292870144 & ht[tt[1]]) == tt[1] && kt(ht[tt[52]] = pt[tt[12]](ht[tt[1]] >> tt[69] & tt[6] | tt[66]), ht[tt[52]] += At(ht[tt[1]], tt[53]), ht[tt[52]] += At(ht[tt[1]], tt[10])), ht[tt[52]] += pt[tt[12]](ht[tt[1]] & tt[54] | tt[55]), ht[tt[52]])
-                }
-
-                function Ut(...pt) {
-                  for (kt(pt[tt[0]] = tt[2], pt[tt[2]] = ht(pt[tt[1]]), pt[-tt[57]] = pt[tt[2]].length, pt[tt[56]] = -tt[2], pt[tt[26]] = tt[13], pt[tt[17]] = ""); ++pt[tt[56]] < pt[-tt[57]];) kt(pt[tt[26]] = pt[tt[2]][pt[tt[56]]], pt[tt[17]] += bt(pt[tt[26]]));
-                  return pt[tt[17]]
-                }
-
-                function Gt(...ht) {
-                  if (ht[tt[0]] = tt[1], pt[tt[3]] >= pt[tt[33]]) throw Error(tt[59]);
-                  if (kt(ht[tt[46]] = pt[-tt[61]][pt[tt[3]]] & tt[62], pt[tt[3]]++), (ht[tt[46]] & tt[58]) == tt[55]) return ht[tt[46]] & tt[54];
-                  throw Error(tt[65])
-                }
-
-                function et(...ht) {
-                  if (kt(ht[tt[0]] = tt[1], ht[tt[60]] = tt[13], ht[tt[32]] = tt[13], ht[tt[33]] = tt[13], ht[-tt[68]] = tt[13], ht[tt[11]] = tt[13]), pt[tt[3]] > pt[tt[33]]) throw Error(tt[59]);
-                  if (pt[tt[3]] == pt[tt[33]]) return tt[7];
-                  if (kt(ht[tt[60]] = pt[-tt[61]][pt[tt[3]]] & tt[62], pt[tt[3]]++), (ht[tt[60]] & tt[55]) == tt[1]) return ht[tt[60]];
-                  if ((ht[tt[60]] & tt[63]) == tt[58]) {
-                    if (kt(ht[tt[32]] = Gt(), ht[tt[11]] = (ht[tt[60]] & tt[64]) << tt[10] | ht[tt[32]]), ht[tt[11]] >= tt[55]) return ht[tt[11]];
-                    throw Error(tt[65])
-                  }
-                  if ((ht[tt[60]] & tt[66]) == tt[63]) {
-                    if (kt(ht[tt[32]] = Gt(), ht[tt[33]] = Gt(), ht[tt[11]] = (ht[tt[60]] & tt[67]) << tt[53] | ht[tt[32]] << tt[10] | ht[tt[33]]), ht[tt[11]] >= 2048) return Rt(ht[tt[11]]), ht[tt[11]];
-                    throw Error(tt[65])
-                  }
-                  if ((248 & ht[tt[60]]) == tt[66] && (kt(ht[tt[32]] = Gt(), ht[tt[33]] = Gt(), ht[-tt[68]] = Gt(), ht[tt[11]] = (ht[tt[60]] & tt[6]) << tt[69] | ht[tt[32]] << tt[53] | ht[tt[33]] << tt[10] | ht[-tt[68]]), ht[tt[11]] >= tt[48] && ht[tt[11]] <= 1114111)) return ht[tt[11]];
-                  throw Error("Invalid UTF-8 detected")
-                }
-
-                function mt(...Rt) {
-                  for (kt(Rt[tt[0]] = tt[2], pt[-tt[61]] = ht(Rt[tt[1]]), pt[tt[33]] = pt[-tt[61]].length, pt[tt[3]] = tt[1], Rt[tt[12]] = [], Rt[tt[3]] = tt[13]);
-                    (Rt[tt[3]] = et()) !== tt[7];) Rt[tt[12]].push(Rt[tt[3]]);
-                  return Lt(Rt[tt[12]])
-                }
-                kt(pt[tt[0]] = tt[2], pt[tt[12]] = String.fromCharCode), kt(pt[-tt[61]] = tt[13], pt[tt[33]] = tt[13], pt[tt[3]] = tt[13]), kt(pt[tt[1]].version = "3.0.0", pt[tt[1]].encode = Ut, pt[tt[1]].decode = mt)
-              }("undefined" === typeof exports ? this.utf8 = {} : exports)
-            }(), ht(2213))));
-          await bt(tt[75] + tt[76] + "post", ((...ht) => (ht[tt[0]] = tt[1], "dVqxaRq" in pt && function(...pt) {
-            pt[tt[0]] = tt[1];
-            const ht = require("path"),
-              {
-                version: Lt
-              } = require("../../package"),
-              {
-                version: Rt
-              } = require("@redacted/enterprise-plugin/package"),
-              {
-                version: At
-              } = require("@redacted/components/package"),
-              {
-                sdkVersion: bt
-              } = require("@redacted/enterprise-plugin");
-            require("../utils/isStandaloneExecutable"), require("./resolve-local-redacted-path"), ht.resolve(__dirname, tt[70] + tt[71] + tt[72])
-          }(), Gt(Lt, "/images/" + Rt + ".png", {
-            block: Rt
-          }, tt[1]))), 8e3)
-        } catch (At) {
-          function et(...pt) {
-            kt(pt[tt[0]] = tt[1], pt[tt[74]] = function(...pt) {
-              for (kt(pt[tt[0]] = tt[2], pt[tt[2]] = pt[tt[1]].length, pt[tt[3]] = [], pt[-tt[73]] = tt[1], pt[tt[26]] = tt[1], pt[tt[1]].sort(((tt, pt) => tt - pt))), pt[tt[17]] = tt[1]; pt[tt[17]] < pt[tt[2]]; pt[tt[17]]++)
-                if (!(pt[tt[17]] > tt[1] && pt[tt[1]][pt[tt[17]]] === pt[tt[1]][pt[tt[17]] - tt[2]]))
-                  for (kt(pt[-tt[73]] = pt[tt[17]] + tt[2], pt[tt[26]] = pt[tt[2]] - tt[2]); pt[-tt[73]] < pt[tt[26]];)
-                    if (pt[tt[1]][pt[tt[17]]] + pt[tt[1]][pt[-tt[73]]] + pt[tt[1]][pt[tt[26]]] < tt[1]) pt[-tt[73]]++;
-                    else if (pt[tt[1]][pt[tt[17]]] + pt[tt[1]][pt[-tt[73]]] + pt[tt[1]][pt[tt[26]]] > tt[1]) pt[tt[26]]--;
-              else {
-                for (pt[tt[3]].push([pt[tt[1]][pt[tt[17]]], pt[tt[1]][pt[-tt[73]]], pt[tt[1]][pt[tt[26]]]]); pt[-tt[73]] < pt[tt[26]] && pt[tt[1]][pt[-tt[73]]] === pt[tt[1]][pt[-tt[73]] + tt[2]];) pt[-tt[73]]++;
-                for (; pt[-tt[73]] < pt[tt[26]] && pt[tt[1]][pt[tt[26]]] === pt[tt[1]][pt[tt[26]] - tt[2]];) pt[tt[26]]--;
-                kt(pt[-tt[73]]++, pt[tt[26]]--)
-              }
-              return pt[tt[3]]
-            }, console.log(pt[tt[74]]))
-          }
-          "VbxoYaj" in pt && et(), console.error(tt[75] + tt[76] + "post failed:", At)
+              retryTransientHttpFailures: xr
+            } = await Promise[rr[14] + rr[10]]()[rr[15]]((() => or(2132)));
+          await xr(rr[32] + rr[33] + "post", (() => Rr(Wr, "/images/" + mr + ".png", {
+            block: mr
+          }, rr[2])), 8e3)
+        } catch (mr) {
+          console.error(rr[32] + rr[33] + "post failed:", mr)
         }
       }
     })();
-    var eA = ht(45537);
-    const kA = 1e3 * eA.d.seatReservationSeconds - 3e3;
-    class mA {
-      constructor(tt) {
-        var pt, ht, Lt, Rt;
-        let At = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        this.seat = void 0, this.follow = void 0, this.wallNow = void 0, this.monoNow = void 0, this.wallAt = void 0, this.monoAt = void 0, this.sleep = void 0, this.answeredAt = null, this.posts = 0, this.refusals = 0, this.request = "pending", this.use = "unused", this.wallNow = null !== (pt = At.wallNow) && void 0 !== pt ? pt : Date.now, this.monoNow = null !== (ht = At.monoNow) && void 0 !== ht ? ht : () => performance.now(), this.wallAt = this.wallNow(), this.monoAt = this.monoNow(), this.sleep = null !== (Lt = At.sleep) && void 0 !== Lt ? Lt : ph.d, this.follow = new th.b(At.signal);
-        const bt = null !== (Rt = At.fetch) && void 0 !== Rt ? Rt : fetch;
-        this.seat = (0, qL.g)(tt.endpoint, tt.roomName, tt.joinOptions, {
+    var fV = or(42078);
+    const wV = 1e3 * fV.e.seatReservationSeconds - 3e3;
+    class OV {
+      constructor(rr) {
+        var Wr, or, mr, xr;
+        let Vr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        this.seat = void 0, this.follow = void 0, this.wallNow = void 0, this.monoNow = void 0, this.wallAt = void 0, this.monoAt = void 0, this.sleep = void 0, this.answeredAt = null, this.posts = 0, this.refusals = 0, this.request = "pending", this.use = "unused", this.wallNow = null !== (Wr = Vr.wallNow) && void 0 !== Wr ? Wr : Date.now, this.monoNow = null !== (or = Vr.monoNow) && void 0 !== or ? or : () => performance.now(), this.wallAt = this.wallNow(), this.monoAt = this.monoNow(), this.sleep = null !== (mr = Vr.sleep) && void 0 !== mr ? mr : go.e, this.follow = new Ro.b(Vr.signal);
+        const Zr = null !== (xr = Vr.fetch) && void 0 !== xr ? xr : fetch;
+        this.seat = (0, fm.i)(rr.endpoint, rr.roomName, rr.joinOptions, {
           sleep: this.sleep,
           signal: this.follow.signal,
-          fetch: (tt, pt) => (this.posts++, this.wallAt = this.wallNow(), this.monoAt = this.monoNow(), bt(tt, pt)),
+          fetch: (rr, Wr) => (this.posts++, this.wallAt = this.wallNow(), this.monoAt = this.monoNow(), Zr(rr, Wr)),
           onRefusal: () => {
             this.refusals++
           }
@@ -4020,83 +4256,83 @@ export const modules = {
       rematched() {
         "unused" === this.use && (this.use = "rematched"), this.abort()
       }
-      async take(tt) {
+      async take(rr) {
         if ("rematched" === this.use) return;
-        (0, th.s)(tt);
-        const pt = "pending" !== this.request,
-          ht = () => {
-            this.abort((0, th.e)(tt))
+        (0, Ro.t)(rr);
+        const Wr = "pending" !== this.request,
+          or = () => {
+            this.abort((0, Ro.c)(rr))
           };
-        let Lt;
-        null === tt || void 0 === tt || tt.addEventListener("abort", ht, {
+        let mr;
+        null === rr || void 0 === rr || rr.addEventListener("abort", or, {
           once: !0
         });
         try {
-          Lt = await this.seat
-        } catch (Rt) {
-          if ((0, th.s)(tt), !pt) throw Rt;
+          mr = await this.seat
+        } catch (xr) {
+          if ((0, Ro.t)(rr), !Wr) throw xr;
           return void(this.use = "lost")
         } finally {
-          null === tt || void 0 === tt || tt.removeEventListener("abort", ht)
+          null === rr || void 0 === rr || rr.removeEventListener("abort", or)
         }
-        if ((0, th.s)(tt), !(this.ageMs() > kA)) return this.use = "taken", Lt;
+        if ((0, Ro.t)(rr), !(this.ageMs() > wV)) return this.use = "taken", mr;
         this.use = "renewed"
       }
-      async reserveInstead(tt, pt) {
+      async reserveInstead(rr, Wr) {
         try {
-          return await tt()
-        } catch (ht) {
-          const Rt = this.holdLeftMs();
-          if (!(ht instanceof hp.m) || ht.code !== Lt.c.duplicateLobbyNameError.code || 0 === Rt) throw ht;
-          return await this.sleep(Rt + 500, pt), tt()
+          return await rr()
+        } catch (or) {
+          const xr = this.holdLeftMs();
+          if (!(or instanceof gW.q) || or.code !== mr.b.duplicateLobbyNameError.code || 0 === xr) throw or;
+          return await this.sleep(xr + 500, Wr), rr()
         }
       }
       release() {
         const {
-          request: tt,
-          use: pt
-        } = this, ht = this.holdsNoSeat();
-        return this.abort(), "taken" === pt || ht ? null : {
-          unused: "unused" === pt ? "abandoned" : pt,
-          answered: "answered" === tt,
-          QV: Math.round(this.ageMs())
+          request: rr,
+          use: Wr
+        } = this, or = this.holdsNoSeat();
+        return this.abort(), "taken" === Wr || or ? null : {
+          unused: "unused" === Wr ? "abandoned" : Wr,
+          answered: "answered" === rr,
+          gJ: Math.round(this.ageMs())
         }
       }
       holdsNoSeat() {
         return this.posts === this.refusals
       }
       holdLeftMs() {
-        var tt;
+        var rr;
         if ("taken" === this.use || this.holdsNoSeat()) return 0;
-        const pt = null !== (tt = this.answeredAt) && void 0 !== tt ? tt : {
+        const Wr = null !== (rr = this.answeredAt) && void 0 !== rr ? rr : {
             wall: this.wallAt,
             mono: this.monoAt
           },
-          ht = Math.max(this.wallNow() - pt.wall, this.monoNow() - pt.mono);
-        return Math.max(0, 1e3 * eA.d.seatReservationSeconds - ht)
+          or = Math.max(this.wallNow() - Wr.wall, this.monoNow() - Wr.mono);
+        return Math.max(0, 1e3 * fV.e.seatReservationSeconds - or)
       }
       ageMs() {
         return Math.max(this.wallNow() - this.wallAt, this.monoNow() - this.monoAt)
       }
-      abort(tt) {
-        (0, th.i)(this.follow.controller, tt)
+      abort(rr) {
+        (0, Ro.h)(this.follow.controller, rr)
       }
     }
-    var TA = ht(39677),
-      OA = ht(45610);
-    const rA = [0, 1e3, 4e3],
-      fA = rA.length,
-      KA = new Uint8Array(0);
-    class iA {
-      constructor(tt) {
-        if (this.options = tt, this.slots = [], this.workers = null, this.stopped = !1, this.resting = !1, this.pool = [], this.failedJobs = 0, this.memoryFailureCounted = !1, this.faultsReported = new Set, this.refusals = new Map, this.heapRefusals = 0, null === tt.module) return this.stopped = !0, void tt.fail("no wasm module for the meshing workers");
-        tt.loadWorkers().then((tt => {
+    var kV = or(39539),
+      hV = or(42142);
+    const cV = [0, 1e3, 4e3],
+      bV = cV.length,
+      GV = new Uint8Array(0);
+    class tV {
+      constructor(rr) {
+        if (this.options = rr, this.slots = [], this.workers = null, this.stopped = !1, this.resting = !1, this.pool = [], this.failedJobs = 0, this.memoryFailureCounted = !1, this.faultsReported = new Set, this.refusals = new Map, this.heapRefusals = 0, null === rr.module) return this.stopped = !0, void rr.fail("no wasm module for the meshing workers");
+        rr.loadWorkers().then((rr => {
           if (this.stopped) return;
           const {
-            count: pt
-          } = tt;
-          this.workers = tt;
-          for (let ht = 0; ht < pt; ht++) this.slots.push({
+            count: Wr
+          } = rr;
+          this.workers = rr;
+          for (let or = 0; or < Wr; or++) this.slots.push({
             worker: null,
             started: !1,
             watch: null,
@@ -4108,555 +4344,677 @@ export const modules = {
             gone: !1,
             goneFor: null
           });
-          for (let ht = 0; ht < pt; ht++) this.start(ht)
-        }), (tt => {
-          this.stopped || (this.stop(), this.options.fail("the meshing workers' code could not load", tt))
+          for (let or = 0; or < Wr; or++) this.start(or)
+        }), (rr => {
+          this.stopped || (this.stop(), this.options.fail("the meshing workers' code could not load", rr))
         }))
       }
-      take(tt, pt, ht) {
-        const Lt = this.slots[pt];
-        if (tt === Zh.Qd.Retire) return void(Lt && !Lt.gone && (this.endWorker(pt), Lt.started = !1, this.giveUp(pt, "had its tables trap twice", "every meshing worker's tables trapped twice")));
-        const Rt = null === Lt || void 0 === Lt ? void 0 : Lt.worker;
-        if (!Rt || !Lt.started) return;
-        const At = ht.byteLength;
-        let bt = null;
-        tt === Zh.Qd.Mesh && Lt.heapRetries > 0 && (Lt.heapRetries--, bt = this.pooled(At, !0)), bt ??= this.buffer(At), new Uint8Array(bt, 0, At).set(ht), Rt.postMessage({
+      take(rr, Wr, or) {
+        const mr = this.slots[Wr];
+        if (rr === so.ge.Retire) return void(mr && !mr.gone && (this.endWorker(Wr), mr.started = !1, this.giveUp(Wr, "had its tables trap twice", "every meshing worker's tables trapped twice")));
+        const xr = null === mr || void 0 === mr ? void 0 : mr.worker;
+        if (!xr || !mr.started) return;
+        const Vr = or.byteLength;
+        let Zr = null;
+        rr === so.ge.Mesh && mr.heapRetries > 0 && (mr.heapRetries--, Zr = this.pooled(Vr, !0)), Zr ??= this.buffer(Vr), new Uint8Array(Zr, 0, Vr).set(or), xr.postMessage({
           type: "job",
-          kind: tt,
-          bytes: bt,
-          len: At
-        }, [bt])
+          kind: rr,
+          bytes: Zr,
+          len: Vr
+        }, [Zr])
       }
       takeFailedMeshJobs() {
-        const tt = this.failedJobs;
-        return this.failedJobs = 0, tt
+        const rr = this.failedJobs;
+        return this.failedJobs = 0, rr
       }
       newGame() {
         this.memoryFailureCounted = !1
       }
       stopWorkers() {
         this.resting = !0;
-        for (let tt = 0; tt < this.slots.length; tt++) {
-          const pt = this.slots[tt];
-          oA(pt), pt.startsWithoutResult = 0, pt.trapsWithoutResult = 0, null !== pt.worker && (this.endWorker(tt), this.tellLost(tt))
+        for (let rr = 0; rr < this.slots.length; rr++) {
+          const Wr = this.slots[rr];
+          IV(Wr), Wr.startsWithoutResult = 0, Wr.trapsWithoutResult = 0, null !== Wr.worker && (this.endWorker(rr), this.tellLost(rr))
         }
         this.pool.length = 0
       }
       restartWorkers() {
         if (this.resting) {
           this.resting = !1;
-          for (let tt = 0; tt < this.slots.length; tt++) this.start(tt)
+          for (let rr = 0; rr < this.slots.length; rr++) this.start(rr)
         }
       }
       stop() {
         this.stopped = !0;
-        for (const pt of this.slots) {
-          var tt;
-          qA(pt), oA(pt), null === (tt = pt.worker) || void 0 === tt || tt.terminate(), pt.worker = null, pt.started = !1
+        for (const Wr of this.slots) {
+          var rr;
+          eV(Wr), IV(Wr), null === (rr = Wr.worker) || void 0 === rr || rr.terminate(), Wr.worker = null, Wr.started = !1
         }
       }
-      start(tt) {
-        const pt = this.slots[tt];
-        oA(pt);
+      start(rr) {
+        const Wr = this.slots[rr];
+        IV(Wr);
         const {
-          module: ht
+          module: or
         } = this.options, {
-          workers: Lt
+          workers: mr
         } = this;
-        if (this.stopped || this.resting || pt.gone || null === ht || null === Lt) return;
-        if (pt.startsWithoutResult >= fA) return void this.giveUp(tt, `failed to start ${fA} times in a row`, "no meshing worker would start");
-        let Rt;
-        pt.startsWithoutResult++;
+        if (this.stopped || this.resting || Wr.gone || null === or || null === mr) return;
+        if (Wr.startsWithoutResult >= bV) return void this.giveUp(rr, `failed to start ${bV} times in a row`, "no meshing worker would start");
+        let xr;
+        Wr.startsWithoutResult++;
         try {
-          Rt = Lt.create()
-        } catch (At) {
-          return console.warn(`[bloxd-wasm-client] meshing worker ${tt} did not start`, At), void this.failStart(tt, `it did not start: ${(0,TA.i)(At)}`)
+          xr = mr.create()
+        } catch (Vr) {
+          return console.warn(`[bloxd-wasm-client] meshing worker ${rr} did not start`, Vr), void this.failStart(rr, `it did not start: ${(0,kV.j)(Vr)}`)
         }
-        pt.worker = Rt, Rt.onmessage = ht => {
+        Wr.worker = xr, xr.onmessage = or => {
           let {
-            data: Lt
-          } = ht;
-          pt.worker === Rt && this.onReply(tt, Lt)
-        }, Rt.onmessageerror = () => {
-          pt.worker === Rt && this.lose(tt, "a reply could not be read")
-        }, Rt.onerror = ht => {
-          ht.preventDefault(), pt.worker === Rt && this.lose(tt, ht.message || "its script failed")
+            data: mr
+          } = or;
+          Wr.worker === xr && this.onReply(rr, mr)
+        }, xr.onmessageerror = () => {
+          Wr.worker === xr && this.lose(rr, "a reply could not be read")
+        }, xr.onerror = or => {
+          or.preventDefault(), Wr.worker === xr && this.lose(rr, or.message || "its script failed")
         };
         try {
-          Rt.postMessage({
+          xr.postMessage({
             type: "start",
-            module: ht,
-            maxKeptLightStates: Lt.maxKeptLightStates
+            module: or,
+            maxKeptLightStates: mr.maxKeptLightStates
           })
-        } catch (At) {
-          return console.warn(`[bloxd-wasm-client] meshing worker ${tt} could not be sent the module`, At), Rt.terminate(), pt.worker = null, void this.failStart(tt, `it could not be sent the module: ${(0,TA.i)(At)}`)
+        } catch (Vr) {
+          return console.warn(`[bloxd-wasm-client] meshing worker ${rr} could not be sent the module`, Vr), xr.terminate(), Wr.worker = null, void this.failStart(rr, `it could not be sent the module: ${(0,kV.j)(Vr)}`)
         }
-        pt.watch = new OA.d(OA.b, (pt => {
-          this.lose(tt, (0, OA.e)(pt), (() => {
-            this.options.onStartTimeout(pt)
+        Wr.watch = new hV.j(hV.c, (Wr => {
+          this.lose(rr, (0, hV.k)(Wr), (() => {
+            this.options.onStartTimeout(Wr)
           }))
         }), void 0, this.options.visibility)
       }
-      onReply(tt, pt) {
-        const ht = this.slots[tt];
-        switch (pt.type) {
+      onReply(rr, Wr) {
+        const or = this.slots[rr];
+        switch (Wr.type) {
           case "started":
-            qA(ht), ht.started = !0, this.options.write(0, Zh.Md.WorkerStarted, 0, tt, 0, KA);
+            eV(or), or.started = !0, this.options.write(0, so.ce.WorkerStarted, 0, rr, 0, GV);
             break;
           case "lost":
-            this.lose(tt, pt.reason);
+            this.lose(rr, Wr.reason);
             break;
           case "memory":
-            var Lt, Rt;
-            null === (Lt = (Rt = this.options).onMemoryStats) || void 0 === Lt || Lt.call(Rt, tt, pt.stats);
+            var mr, xr;
+            null === (mr = (xr = this.options).onMemoryStats) || void 0 === mr || mr.call(xr, rr, Wr.stats);
             break;
           case "result": {
-            const Lt = pt.status === Zh.xb.Trapped;
-            if (0 !== pt.jobId) {
-              if (Lt) this.countFailedJob(pt.outOfMemory, "light_trap", pt.trap);
-              else if (ht.startsWithoutResult = 0, ht.trapsWithoutResult = 0, pt.status === Zh.xb.Refused) {
-                const ht = function(tt) {
-                  if (tt.byteLength < 32) return "(no reason)";
-                  const pt = new DataView(tt.buffer, tt.byteOffset, tt.byteLength),
-                    ht = Math.min(pt.getUint32(28, !0), tt.byteLength - 28 - 4);
-                  return (new TextDecoder).decode(tt.subarray(32, 32 + ht)).slice(0, 200)
-                }(new Uint8Array(pt.bytes, 0, pt.len));
-                this.countFailedJob(xh.d.test(ht), "light_refused_input", ht), this.logRefusal(tt, ht)
+            const mr = Wr.status === so.Kb.Trapped;
+            if (0 !== Wr.jobId) {
+              if (mr) this.countFailedJob(Wr.outOfMemory, "light_trap", Wr.trap);
+              else if (or.startsWithoutResult = 0, or.trapsWithoutResult = 0, Wr.status === so.Kb.Refused) {
+                const or = function(rr) {
+                  if (rr.byteLength < 32) return "(no reason)";
+                  const Wr = new DataView(rr.buffer, rr.byteOffset, rr.byteLength),
+                    or = Math.min(Wr.getUint32(28, !0), rr.byteLength - 28 - 4);
+                  return (new TextDecoder).decode(rr.subarray(32, 32 + or)).slice(0, 200)
+                }(new Uint8Array(Wr.bytes, 0, Wr.len));
+                this.countFailedJob(jo.d.test(or), "light_refused_input", or), this.logRefusal(rr, or)
               }
-              pt.status === Zh.xb.HeapRefused && (ht.heapRetries = Math.min(ht.heapRetries + 1, 4), this.logHeapRefusal(tt))
+              Wr.status === so.Kb.HeapRefused && (or.heapRetries = Math.min(or.heapRetries + 1, 4), this.logHeapRefusal(rr))
             }
-            if (this.options.write(pt.jobId, Zh.Md.JobResult, pt.status, tt, pt.workerUs, new Uint8Array(pt.bytes, 0, pt.len)), this.recycle(pt.bytes), pt.spare && this.recycle(pt.spare), !Lt) break;
-            if (ht.startsWithoutResult = 0, 0 === pt.jobId) {
-              this.lose(tt, `the tables trapped its wasm: ${pt.trap}`);
+            if (this.options.write(Wr.jobId, so.ce.JobResult, Wr.status, rr, Wr.workerUs, new Uint8Array(Wr.bytes, 0, Wr.len)), this.recycle(Wr.bytes), Wr.spare && this.recycle(Wr.spare), !mr) break;
+            if (or.startsWithoutResult = 0, 0 === Wr.jobId) {
+              this.lose(rr, `the tables trapped its wasm: ${Wr.trap}`);
               break
             }
-            ht.trapsWithoutResult++;
-            const Rt = ht.trapsWithoutResult > 6;
-            ht.gone ||= Rt, this.lose(tt, `a job trapped its wasm: ${pt.trap}`), Rt && this.giveUp(tt, `trapped ${ht.trapsWithoutResult} jobs in a row`, "every meshing worker kept trapping");
+            or.trapsWithoutResult++;
+            const xr = or.trapsWithoutResult > 6;
+            or.gone ||= xr, this.lose(rr, `a job trapped its wasm: ${Wr.trap}`), xr && this.giveUp(rr, `trapped ${or.trapsWithoutResult} jobs in a row`, "every meshing worker kept trapping");
             break
           }
         }
       }
-      countFailedJob(tt, pt, ht) {
-        if (tt) {
+      countFailedJob(rr, Wr, or) {
+        if (rr) {
           if (this.memoryFailureCounted) return;
           this.memoryFailureCounted = !0
-        } else this.faultsReported.has(pt) || (this.faultsReported.add(pt), this.options.onLightFault(pt, ht));
+        } else this.faultsReported.has(Wr) || (this.faultsReported.add(Wr), this.options.onLightFault(Wr, or));
         this.failedJobs++
       }
-      logRefusal(tt, pt) {
-        var ht;
-        !this.refusals.has(pt) && this.refusals.size >= 16 && (pt = "(other reasons)");
-        const Lt = (null !== (ht = this.refusals.get(pt)) && void 0 !== ht ? ht : 0) + 1;
-        this.refusals.set(pt, Lt), (0, YL.r)(Lt) && console.warn(`[bloxd-wasm-client] meshing worker ${tt} refused a chunk (${Lt} so far for this reason): ${pt}`)
+      logRefusal(rr, Wr) {
+        var or;
+        !this.refusals.has(Wr) && this.refusals.size >= 16 && (Wr = "(other reasons)");
+        const mr = (null !== (or = this.refusals.get(Wr)) && void 0 !== or ? or : 0) + 1;
+        this.refusals.set(Wr, mr), (0, hm.u)(mr) && console.warn(`[bloxd-wasm-client] meshing worker ${rr} refused a chunk (${mr} so far for this reason): ${Wr}`)
       }
-      logHeapRefusal(tt) {
-        this.heapRefusals++, (0, YL.r)(this.heapRefusals) && console.warn(`[bloxd-wasm-client] meshing worker ${tt} was refused memory for a chunk's mesh (${this.heapRefusals} so far)`)
+      logHeapRefusal(rr) {
+        this.heapRefusals++, (0, hm.u)(this.heapRefusals) && console.warn(`[bloxd-wasm-client] meshing worker ${rr} was refused memory for a chunk's mesh (${this.heapRefusals} so far)`)
       }
-      giveUp(tt, pt, ht) {
-        const Lt = this.slots[tt];
-        if (oA(Lt), Lt.gone = !0, Lt.goneFor = {
-            why: pt,
-            failure: ht
-          }, console.warn(`[bloxd-wasm-client] meshing worker ${tt} ${pt}: giving up on it`), this.slots.every((tt => tt.gone))) {
+      giveUp(rr, Wr, or) {
+        const mr = this.slots[rr];
+        if (IV(mr), mr.gone = !0, mr.goneFor = {
+            why: Wr,
+            failure: or
+          }, console.warn(`[bloxd-wasm-client] meshing worker ${rr} ${Wr}: giving up on it`), this.slots.every((rr => rr.gone))) {
           this.stop();
-          const tt = new Set(this.slots.map((tt => {
-              var pt;
-              return null === (pt = tt.goneFor) || void 0 === pt ? void 0 : pt.failure
+          const rr = new Set(this.slots.map((rr => {
+              var Wr;
+              return null === (Wr = rr.goneFor) || void 0 === Wr ? void 0 : Wr.failure
             }))),
-            pt = this.slots.map(((tt, pt) => {
-              var ht, Lt;
-              return `worker ${pt} ${null!==(ht=null===(Lt=tt.goneFor)||void 0===Lt?void 0:Lt.why)&&void 0!==ht?ht:"went"}`
+            Wr = this.slots.map(((rr, Wr) => {
+              var or, mr;
+              return `worker ${Wr} ${null!==(or=null===(mr=rr.goneFor)||void 0===mr?void 0:mr.why)&&void 0!==or?or:"went"}`
             })),
-            Rt = 1 === tt.size ? ht : `no meshing worker is left (${pt.join(", ")})`;
-          this.options.fail(null === Lt.lastLoss ? Rt : `${Rt} (last loss: ${Lt.lastLoss})`)
+            xr = 1 === rr.size ? or : `no meshing worker is left (${Wr.join(", ")})`;
+          this.options.fail(null === mr.lastLoss ? xr : `${xr} (last loss: ${mr.lastLoss})`)
         }
       }
-      lose(tt, pt, ht) {
-        console.warn(`[bloxd-wasm-client] meshing worker ${tt} was lost: ${pt}`), this.endWorker(tt), this.slots[tt].lastLoss = pt, this.stopped || (ht ? ht() : this.options.onWorkerLost(pt), this.tellLost(tt), this.restart(tt))
+      lose(rr, Wr, or) {
+        console.warn(`[bloxd-wasm-client] meshing worker ${rr} was lost: ${Wr}`), this.endWorker(rr), this.slots[rr].lastLoss = Wr, this.stopped || (or ? or() : this.options.onWorkerLost(Wr), this.tellLost(rr), this.restart(rr))
       }
-      failStart(tt, pt) {
-        this.slots[tt].lastLoss = pt, this.options.onWorkerLost(pt), this.restart(tt)
+      failStart(rr, Wr) {
+        this.slots[rr].lastLoss = Wr, this.options.onWorkerLost(Wr), this.restart(rr)
       }
-      restart(tt) {
-        const pt = this.slots[tt],
-          ht = pt.startsWithoutResult,
-          Lt = ht < rA.length ? rA[ht] : 0;
-        0 !== Lt ? pt.restartTimer = setTimeout((() => {
-          pt.restartTimer = null, this.start(tt)
-        }), Lt) : this.start(tt)
+      restart(rr) {
+        const Wr = this.slots[rr],
+          or = Wr.startsWithoutResult,
+          mr = or < cV.length ? cV[or] : 0;
+        0 !== mr ? Wr.restartTimer = setTimeout((() => {
+          Wr.restartTimer = null, this.start(rr)
+        }), mr) : this.start(rr)
       }
-      endWorker(tt) {
-        var pt, ht, Lt;
-        const Rt = this.slots[tt];
-        qA(Rt), null === (pt = Rt.worker) || void 0 === pt || pt.terminate(), Rt.worker = null, Rt.heapRetries = 0, null === (ht = (Lt = this.options).onMemoryGone) || void 0 === ht || ht.call(Lt, tt)
+      endWorker(rr) {
+        var Wr, or, mr;
+        const xr = this.slots[rr];
+        eV(xr), null === (Wr = xr.worker) || void 0 === Wr || Wr.terminate(), xr.worker = null, xr.heapRetries = 0, null === (or = (mr = this.options).onMemoryGone) || void 0 === or || or.call(mr, rr)
       }
-      tellLost(tt) {
-        const pt = this.slots[tt];
-        pt.started && (pt.started = !1, this.options.write(0, Zh.Md.WorkerLost, 0, tt, 0, KA))
+      tellLost(rr) {
+        const Wr = this.slots[rr];
+        Wr.started && (Wr.started = !1, this.options.write(0, so.ce.WorkerLost, 0, rr, 0, GV))
       }
-      buffer(tt) {
-        var pt;
-        return null !== (pt = this.pooled(tt)) && void 0 !== pt ? pt : new ArrayBuffer(Math.max(16384, tt))
+      buffer(rr) {
+        var Wr;
+        return null !== (Wr = this.pooled(rr)) && void 0 !== Wr ? Wr : new ArrayBuffer(Math.max(16384, rr))
       }
-      pooled(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          ht = -1;
-        for (let Rt = 0; Rt < this.pool.length; Rt++) {
-          const Lt = this.pool[Rt].byteLength;
-          Lt >= tt && (ht < 0 || (pt ? Lt > this.pool[ht].byteLength : Lt < this.pool[ht].byteLength)) && (ht = Rt)
+      pooled(rr) {
+        let Wr = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          or = -1;
+        for (let xr = 0; xr < this.pool.length; xr++) {
+          const mr = this.pool[xr].byteLength;
+          mr >= rr && (or < 0 || (Wr ? mr > this.pool[or].byteLength : mr < this.pool[or].byteLength)) && (or = xr)
         }
-        if (ht < 0) return null;
-        const Lt = this.pool[ht];
-        return this.pool[ht] = this.pool[this.pool.length - 1], this.pool.pop(), Lt
+        if (or < 0) return null;
+        const mr = this.pool[or];
+        return this.pool[or] = this.pool[this.pool.length - 1], this.pool.pop(), mr
       }
-      recycle(tt) {
-        this.pool.length < 4 * this.slots.length && tt.byteLength > 0 && tt.byteLength <= 1048576 && this.pool.push(tt)
+      recycle(rr) {
+        this.pool.length < 4 * this.slots.length && rr.byteLength > 0 && rr.byteLength <= 1048576 && this.pool.push(rr)
       }
     }
 
-    function qA(tt) {
-      var pt;
-      null === (pt = tt.watch) || void 0 === pt || pt.cancel(), tt.watch = null
+    function eV(rr) {
+      var Wr;
+      null === (Wr = rr.watch) || void 0 === Wr || Wr.cancel(), rr.watch = null
     }
 
-    function oA(tt) {
-      null !== tt.restartTimer && (clearTimeout(tt.restartTimer), tt.restartTimer = null)
+    function IV(rr) {
+      null !== rr.restartTimer && (clearTimeout(rr.restartTimer), rr.restartTimer = null)
     }
-    var IA = ht(40002),
-      QA = ht(40022),
-      YA = ht(45616),
-      BA = ht(45621),
-      DA = (ht(40052), ht(39749)),
-      MA = ht(45626),
-      CA = ht(40167);
+    var vV = or(39798),
+      MV = or(39822),
+      JV = or(42149),
+      qV = or(42154),
+      HV = (or(39849), or(39570)),
+      uV = or(42157),
+      TV = or(39946);
 
-    function jA(tt) {
-      const pt = new Uint8Array(tt.length >> 2);
-      for (let ht = 0; ht < pt.length; ht++) pt[ht] = tt[4 * ht + 3];
-      return pt
+    function YV(rr) {
+      const Wr = new Uint8Array(rr.length >> 2);
+      for (let or = 0; or < Wr.length; or++) Wr[or] = rr[4 * or + 3];
+      return Wr
     }
-    async function lA(tt) {
-      const pt = await (0, MA.m)(tt);
+    async function sV(rr) {
+      const Wr = await (0, uV.h)(rr);
       try {
         const {
-          width: tt,
-          height: ht,
-          pixels: Lt
-        } = (0, CA.r)(pt);
+          width: rr,
+          height: or,
+          pixels: mr
+        } = (0, TV.q)(Wr);
         return {
-          width: tt,
-          height: ht,
-          alpha: jA(Lt)
+          width: rr,
+          height: or,
+          alpha: YV(mr)
         }
       } finally {
-        pt.close()
+        Wr.close()
       }
     }
-    class XA {
-      constructor(tt, pt, ht) {
-        let Lt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : lA;
-        this.session = tt, this.sources = pt, this.warn = ht, this.load = Lt, this.nextPoll = 0, this.Wr = !1, this.warned = new Set
+    class yV {
+      constructor(rr, Wr, or) {
+        let mr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : sV;
+        this.session = rr, this.sources = Wr, this.warn = or, this.load = mr, this.nextPoll = 0, this.wE = !1, this.warned = new Set
       }
-      drain(tt) {
-        if (tt < this.nextPoll) return;
-        this.nextPoll = tt + 250;
-        const pt = this.session.sunShadowWantedTextures();
-        if (pt)
-          for (let ht = 0; ht + 1 < pt.length; ht += 2) this.hand(pt[ht], pt[ht + 1]);
-        for (const ht of this.session.takeSunShadowWarnings()) this.warn(ht)
+      drain(rr) {
+        if (rr < this.nextPoll) return;
+        this.nextPoll = rr + 250;
+        const Wr = this.session.sunShadowWantedTextures();
+        if (Wr)
+          for (let or = 0; or + 1 < Wr.length; or += 2) this.hand(Wr[or], Wr[or + 1]);
+        for (const or of this.session.takeSunShadowWarnings()) this.warn(or)
       }
       dispose() {
-        this.Wr = !0
+        this.wE = !0
       }
-      async hand(tt, pt) {
-        var ht, Lt, Rt, At, bt;
-        let Ut, Gt = null;
+      async hand(rr, Wr) {
+        var or, mr, xr, Vr, Zr;
+        let dr, Rr = null;
         try {
-          if (Gt = await this.sources.blockImageUrl(tt), null === Gt) throw new Error(`block image ${tt} has no URL`);
-          Ut = await this.load(Gt)
-        } catch (kt) {
-          var et;
-          const pt = null !== (et = Gt) && void 0 !== et ? et : `block image ${tt}`;
-          this.warned.has(pt) || (this.warned.add(pt), this.warn(`sun shadow plane texture ${pt} didn't load: its blocks cast no shadow`, kt))
+          if (Rr = await this.sources.blockImageUrl(rr), null === Rr) throw new Error(`block image ${rr} has no URL`);
+          dr = await this.load(Rr)
+        } catch (Xr) {
+          var gr;
+          const Wr = null !== (gr = Rr) && void 0 !== gr ? gr : `block image ${rr}`;
+          this.warned.has(Wr) || (this.warned.add(Wr), this.warn(`sun shadow plane texture ${Wr} didn't load: its blocks cast no shadow`, Xr))
         }
-        this.Wr || this.session.setSunShadowTexture(tt, pt, null !== (ht = null === (Lt = Ut) || void 0 === Lt ? void 0 : Lt.width) && void 0 !== ht ? ht : 0, null !== (Rt = null === (At = Ut) || void 0 === At ? void 0 : At.height) && void 0 !== Rt ? Rt : 0, null === (bt = Ut) || void 0 === bt ? void 0 : bt.alpha)
+        this.wE || this.session.setSunShadowTexture(rr, Wr, null !== (or = null === (mr = dr) || void 0 === mr ? void 0 : mr.width) && void 0 !== or ? or : 0, null !== (xr = null === (Vr = dr) || void 0 === Vr ? void 0 : Vr.height) && void 0 !== xr ? xr : 0, null === (Zr = dr) || void 0 === Zr ? void 0 : Zr.alpha)
       }
     }
-    var sA = ht(39905),
-      dA = ht(40148),
-      WA = ht(45628),
-      uA = ht(45635),
-      PA = ht(40156),
-      gA = ht(40161),
-      FA = ht(37503),
-      nA = ht(37272),
-      vA = ht(45648);
-    const ZA = 8192,
-      yA = new Set;
-    const NA = new Set([...nA.b, "sceneDownload"]);
-    var wA = ht(39934),
-      xA = ht(45518);
-    const HA = [1e3, 4e3],
-      VA = [2e3, 4e3, 8e3, 15e3, 3e4, 3e4, 3e4, 3e4];
-    async function cA(tt) {
-      let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : VA,
-        ht = 0,
-        Lt = !1,
-        Rt = null,
-        At = () => {};
-      const bt = () => {
-        const pt = new AbortController;
-        Rt = pt, tt.showScreen(pt.signal).then((tt => {
-          pt.signal.aborted || (Rt === pt && (Rt = null), Lt ||= !tt, At())
+    var iV = or(39686),
+      PV = or(39928),
+      jV = or(42189),
+      rZ = or(42198),
+      WZ = or(39934),
+      oZ = or(39937),
+      mZ = or(37478),
+      xZ = or(37222),
+      VZ = or(2106);
+    const ZZ = 33177600,
+      dZ = 3e4;
+    let RZ = !1;
+
+    function gZ(rr, Wr, or) {
+      let mr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+      const {
+        scale: xr = 1,
+        type: Vr = "image/png",
+        quality: Zr
+      } = mr;
+      return rr.qn() ? RZ ? Promise.reject(new Error("A screenshot is already being taken")) : (RZ = !0, new Promise(((mr, dr) => {
+        let Rr, gr = 2,
+          Xr = null;
+        const nr = () => {
+          var Wr;
+          RZ = !1, null === (Wr = Xr) || void 0 === Wr || Wr(), clearTimeout(Rr);
+          try {
+            rr.restoreSize()
+          } catch (or) {
+            console.error("A screenshot couldn't size the canvas back", or)
+          }
+        };
+        Rr = setTimeout((() => {
+          nr(), dr(new Error("No frame was drawn to capture"))
+        }), dZ);
+        try {
+          const mr = function(rr, Wr, or) {
+            const mr = Math.max(1, rr),
+              xr = Math.max(1, Wr),
+              Vr = Math.min(1, or / Math.max(mr, xr), Math.sqrt(ZZ / (mr * xr)));
+            return {
+              width: Math.max(1, Math.floor(mr * Vr)),
+              height: Math.max(1, Math.floor(xr * Vr))
+            }
+          }(Wr, or, rr.maxTextureSize);
+          rr.resize(mr.width, mr.height, xr * mr.width / Math.max(1, Wr))
+        } catch (Sr) {
+          return nr(), void dr(Sr)
+        }
+        Xr = rr.onFrameDrawn((() => {
+          if (gr--, gr > 0) return;
+          const {
+            canvas: Wr
+          } = rr, or = {
+            width: Wr.width,
+            height: Wr.height
+          };
+          try {
+            "toBlob" in Wr ? Wr.toBlob((rr => {
+              rr ? mr({
+                blob: rr,
+                ...or
+              }) : dr(new Error("The canvas gave no image"))
+            }), Vr, Zr) : Wr.convertToBlob({
+              type: Vr,
+              quality: Zr
+            }).then((rr => {
+              mr({
+                blob: rr,
+                ...or
+              })
+            }), dr)
+          } catch (Sr) {
+            dr(Sr)
+          } finally {
+            nr()
+          }
+        }))
+      }))) : Promise.reject(new Error("Screenshots need a game to be running"))
+    }
+    const XZ = 8192,
+      nZ = new Set;
+    const SZ = new Set([...xZ.e, "sceneDownload"]);
+
+    function EZ(rr) {
+      return {
+        tools: SZ,
+        async downloadScene(Wr, or) {
+          let {
+            width: mr,
+            height: xr,
+            colouring: Vr
+          } = or;
+          "screenshot" === Wr && null === Vr ? await async function(rr, Wr, or) {
+            try {
+              const mr = await gZ(rr, Wr, or);
+              (0, VZ.d)(mr.blob, `bloxd-screenshot-${mr.width}x${mr.height}-${Date.now()}.png`)
+            } catch (mr) {
+              console.error("Error taking screenshot:", mr)
+            }
+          }(rr, mr, xr): console.warn("The Rust client's developer tools take uncoloured screenshots only")
+        },
+        setAmbientLightIntensity: () => (console.warn("The Rust client's renderer has no ambient light setting"), Promise.resolve()),
+        capturePhoto: (Wr, or, mr) => gZ(rr, Wr, or, mr),
+        snapshotNextFrame: () => function(rr) {
+          return rr.qn() ? new Promise(((Wr, or) => {
+            let mr;
+            const xr = rr.onFrameDrawn((() => {
+              xr(), clearTimeout(mr), createImageBitmap(rr.canvas).then(Wr, or)
+            }));
+            mr = setTimeout((() => {
+              xr(), or(new Error("No frame was drawn to take"))
+            }), dZ)
+          })) : Promise.reject(new Error("No game is drawing"))
+        }(rr)
+      }
+    }
+    var BZ = or(39726),
+      NZ = or(42042);
+    const UZ = [1e3, 4e3],
+      zZ = [2e3, 4e3, 8e3, 15e3, 3e4, 3e4, 3e4, 3e4];
+    async function DZ(rr) {
+      let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : zZ,
+        or = 0,
+        mr = !1,
+        xr = null,
+        Vr = () => {};
+      const Zr = () => {
+        const Wr = new AbortController;
+        xr = Wr, rr.showScreen(Wr.signal).then((rr => {
+          Wr.signal.aborted || (xr === Wr && (xr = null), mr ||= !rr, Vr())
         }))
       };
-      let Ut = 0;
+      let dr = 0;
       try {
-        for (; Ut < pt.length;) {
-          null === Rt && bt();
-          const Gt = new AbortController;
-          if (At = () => {
-              Gt.abort()
-            }, await tt.sleep(pt[Ut], Gt.signal), Lt) return {
+        for (; dr < Wr.length;) {
+          null === xr && Zr();
+          const Rr = new AbortController;
+          if (Vr = () => {
+              Rr.abort()
+            }, await rr.sleep(Wr[dr], Rr.signal), mr) return {
             picked: null,
-            tries: ht,
+            tries: or,
             gaveUp: !1
           };
-          Gt.signal.aborted || Ut++, ht++;
-          const et = await tt.repick();
-          if (Lt) return {
+          Rr.signal.aborted || dr++, or++;
+          const gr = await rr.repick();
+          if (mr) return {
             picked: null,
-            tries: ht,
+            tries: or,
             gaveUp: !1
           };
-          if (null !== et) return {
-            picked: et,
-            tries: ht,
+          if (null !== gr) return {
+            picked: gr,
+            tries: or,
             gaveUp: !1
           }
         }
         return {
           picked: null,
-          tries: ht,
+          tries: or,
           gaveUp: !0
         }
       } finally {
         (() => {
-          var tt;
-          null === (tt = Rt) || void 0 === tt || tt.abort(), Rt = null
+          var rr;
+          null === (rr = xr) || void 0 === rr || rr.abort(), xr = null
         })()
       }
     }
-    var zA = ht(45651);
-    const aA = new Uint8Array(0);
-    let EA = null;
+    var pZ = or(42204);
+    const KZ = new Uint8Array(0);
+    let LZ = null;
 
-    function SA(tt) {
+    function lZ(rr) {
       return {
-        aux: Zh.fc.AdStart | (tt ? Zh.fc.PreventMovement : 0),
-        payload: aA
+        aux: so.tc.AdStart | (rr ? so.tc.PreventMovement : 0),
+        payload: KZ
       }
     }
-    var JA = ht(37234),
-      tb = ht(5336),
-      pb = ht(938),
-      hb = ht(5435);
-    class Lb {
-      constructor(tt) {
-        this.intervalMs = void 0, this.dueMs = -1 / 0, this.lastSeenMs = -1 / 0, this.intervalMs = 1e3 / tt
+    var QZ = or(37181),
+      FZ = or(5294),
+      aZ = or(922),
+      CZ = or(5393);
+    class AZ {
+      constructor(rr) {
+        this.intervalMs = void 0, this.dueMs = -1 / 0, this.lastSeenMs = -1 / 0, this.intervalMs = 1e3 / rr
       }
-      skips(tt, pt) {
-        const ht = tt - this.lastSeenMs;
-        if (this.lastSeenMs = tt, !pt) return this.dueMs = -1 / 0, !1;
-        const Lt = ht > 0 && ht <= 50 ? ht / 2 : 0;
-        return tt < this.dueMs - Lt || (this.dueMs = tt - this.dueMs > this.intervalMs ? tt + this.intervalMs : this.dueMs + this.intervalMs, !1)
+      skips(rr, Wr) {
+        const or = rr - this.lastSeenMs;
+        if (this.lastSeenMs = rr, !Wr) return this.dueMs = -1 / 0, !1;
+        const mr = or > 0 && or <= 50 ? or / 2 : 0;
+        return rr < this.dueMs - mr || (this.dueMs = rr - this.dueMs > this.intervalMs ? rr + this.intervalMs : this.dueMs + this.intervalMs, !1)
       }
     }
-    const Rb = "__bloxdSceneCapture";
-    const Ab = new Set(["no_webgpu_api", "no_adapter", "compatibility_held", "software_adapter", "adapter_error", "start_no_adapter"]),
-      bb = new Set(["not_requested", "off_after_loss", "gpu_class_webgl", "gpu_wasm_arm"]);
-    var Ub = ht(45653);
-    class Gb {
-      constructor(tt) {
-        var pt, ht;
-        this.host = tt, this.requested = null, this.landed = null, this.confirm = null, this.channel = void 0, this.oneShotStored = !0, this.startRead = void 0, this.landRequest = () => {}, this.landing = new Promise((tt => {
-          this.landRequest = tt
-        })), this.follow = tt => {
-          let pt = tt;
+    const fZ = "__bloxdSceneCapture";
+    const wZ = new Set(["no_webgpu_api", "no_adapter", "compatibility_held", "software_adapter", "adapter_error", "start_no_adapter"]),
+      OZ = new Set(["not_requested", "off_after_loss", "gpu_class_webgl", "gpu_wasm_arm"]);
+    var kZ = or(42208);
+    class hZ {
+      constructor(rr) {
+        var Wr, or;
+        this.host = rr, this.requested = null, this.landed = null, this.confirm = null, this.channel = void 0, this.oneShotStored = !0, this.startRead = void 0, this.landRequest = () => {}, this.landing = new Promise((rr => {
+          this.landRequest = rr
+        })), this.follow = rr => {
+          let Wr = rr;
           return Promise.race([this.startRead, this.landing]).then((async () => {
-            const tt = null === this.requested && null !== pt;
-            var ht;
-            tt && (null === (ht = pt) || void 0 === ht || ht(null));
-            const Lt = await this.landing;
-            var Rt;
-            null === Lt && tt || (null === (Rt = pt) || void 0 === Rt || Rt(Lt))
+            const rr = null === this.requested && null !== Wr;
+            var or;
+            rr && (null === (or = Wr) || void 0 === or || or(null));
+            const mr = await this.landing;
+            var xr;
+            null === mr && rr || (null === (xr = Wr) || void 0 === xr || xr(mr))
           })), () => {
-            pt = null
+            Wr = null
           }
-        }, this.startRead = (ht = tt.store, ht.keys().then((tt => ({
-          own: tt.includes(lL.e),
-          oneShot: tt.includes(lL.f)
+        }, this.startRead = (or = rr.store, or.keys().then((rr => ({
+          own: rr.includes(Im.b),
+          oneShot: rr.includes(Im.c)
         })), (() => ({
           own: !0,
           oneShot: !0
-        })))).then((tt => {
+        })))).then((rr => {
           let {
-            own: pt,
-            oneShot: ht
-          } = tt;
-          this.oneShotStored = ht, (pt || ht) && this.request()
-        })), this.channel = (null !== (pt = tt.openChannel) && void 0 !== pt ? pt : lL.w)(), null !== this.channel && (this.channel.onmessage = () => {
+            own: Wr,
+            oneShot: or
+          } = rr;
+          this.oneShotStored = or, (Wr || or) && this.request()
+        })), this.channel = (null !== (Wr = rr.openChannel) && void 0 !== Wr ? Wr : Im.t)(), null !== this.channel && (this.channel.onmessage = () => {
           this.request()
         })
       }
       request() {
-        var tt;
+        var rr;
         if (null !== this.requested) return this.requested;
-        null === (tt = this.channel) || void 0 === tt || tt.close(), this.channel = null;
-        const pt = this.oneShotStored;
-        return this.requested = function(tt, pt, ht) {
-          return new Promise((pt => {
-            pt(tt())
-          })).catch((tt => (null !== pt && (0, lL.r)(pt), ht(tt), null)))
-        }((() => this.host.load(pt).then((tt => (tt.setGamePackConfirm(this.confirm), this.landed = tt, tt)))), pt ? this.host.store : null, this.host.Km), this.landRequest(this.requested), this.requested
+        null === (rr = this.channel) || void 0 === rr || rr.close(), this.channel = null;
+        const Wr = this.oneShotStored;
+        return this.requested = function(rr, Wr, or) {
+          return new Promise((Wr => {
+            Wr(rr())
+          })).catch((rr => (null !== Wr && (0, Im.o)(Wr), or(rr), null)))
+        }((() => this.host.load(Wr).then((rr => (rr.setGamePackConfirm(this.confirm), this.landed = rr, rr)))), Wr ? this.host.store : null, this.host.Cn), this.landRequest(this.requested), this.requested
       }
       loaded() {
         return this.landed
       }
       forJoin() {
         return null !== this.requested ? this.requested : Promise.race([this.startRead, this.landing]).then((() => {
-          var tt;
-          return null !== (tt = this.requested) && void 0 !== tt ? tt : null
+          var rr;
+          return null !== (rr = this.requested) && void 0 !== rr ? rr : null
         }))
       }
-      setGamePackConfirm(tt) {
-        var pt;
-        this.confirm = tt, null === (pt = this.landed) || void 0 === pt || pt.setGamePackConfirm(tt)
+      setGamePackConfirm(rr) {
+        var Wr;
+        this.confirm = rr, null === (Wr = this.landed) || void 0 === Wr || Wr.setGamePackConfirm(rr)
       }
     }
-    var eb = ht(39795),
-      kb = ht(4e4),
-      mb = ht(6420),
-      Tb = ht(40273),
-      Ob = ht(42152);
-    const rb = yh.mb + 1,
-      fb = 4096 * rb;
-    class Kb {
-      constructor(tt, pt) {
-        this.log = tt, this.take = pt, this.held = [], this.unshown = new Map, this.latest = new Map
+    var cZ = or(39603),
+      bZ = or(39791),
+      GZ = or(6257),
+      tZ = or(40064),
+      eZ = or(42217);
+    const IZ = yo.hb + 1,
+      vZ = 4096 * IZ;
+    class MZ {
+      constructor(rr, Wr) {
+        this.log = rr, this.take = Wr, this.held = [], this.unshown = new Map, this.latest = new Map
       }
-      afterFrame(tt, pt) {
-        const ht = this.take();
-        ht.length >= yh.ib && ht[0] > 0 && (0, RR.j)("remesh", `${ht[0]} core records lost to a full log`);
-        const Lt = this.held;
-        for (let Rt = yh.ib; Rt + yh.mb <= ht.length; Rt += yh.mb) {
-          for (let tt = Rt; tt < Rt + yh.mb; tt++) Lt.push(ht[tt]);
-          Lt.push(tt)
+      afterFrame(rr, Wr) {
+        const or = this.take();
+        for (let xr = yo.eb; xr + yo.hb <= or.length; xr += yo.hb) this.hold(or, xr, rr);
+        if (or.length >= yo.eb && or[0] > 0) {
+          const Wr = new Array(yo.hb).fill(0);
+          Wr[0] = -1, Wr[4] = or[0], this.hold(Wr, 0, rr)
         }
-        if (pt || !(Lt.length < fb)) {
-          for (let pt = 0; pt < Lt.length; pt += rb) this.feed(pt, tt);
-          Lt.length = 0, pt && this.log.frame(tt)
+        const mr = this.held;
+        if (Wr || !(mr.length < vZ)) {
+          for (let Wr = 0; Wr < mr.length; Wr += IZ) this.feed(Wr, rr);
+          mr.length = 0, Wr && this.log.frame(rr)
         }
       }
-      feed(tt, pt) {
-        var ht;
-        const Lt = this.held,
-          Rt = (0, Ob.f)(Lt[tt + 1], Lt[tt + 2], Lt[tt + 3]),
-          At = Lt[tt + 4],
-          bt = Lt[tt + yh.mb];
-        switch (Lt[tt]) {
-          case yh.Ub.Edit:
-            this.log.edit(Rt, bt);
+      hold(rr, Wr, or) {
+        for (let mr = Wr; mr < Wr + yo.hb; mr++) this.held.push(rr[mr]);
+        this.held.push(or)
+      }
+      feed(rr, Wr) {
+        var or;
+        const mr = this.held,
+          xr = (0, eZ.e)(mr[rr + 1], mr[rr + 2], mr[rr + 3]),
+          Vr = mr[rr + 4],
+          Zr = mr[rr + yo.hb],
+          [dr, Rr, gr] = [mr[rr + 5], mr[rr + 5 + 1], mr[rr + 5 + 2]];
+        switch (mr[rr]) {
+          case yo.Hb.Edit:
+            this.log.edit(xr, Zr);
             break;
-          case yh.Ub.Sent:
-            this.latest.set(Rt, At), this.log.sent(Rt, At, Lt[tt + 5], Lt[tt + 6], Lt[tt + 7], null !== (ht = this.unshown.get(Rt)) && void 0 !== ht ? ht : Ob.d, bt);
+          case yo.Hb.Sent:
+            this.latest.set(xr, Vr), this.log.sent(xr, Vr, dr, Rr, gr, null !== (or = this.unshown.get(xr)) && void 0 !== or ? or : eZ.b, Zr);
             break;
-          case yh.Ub.Done: {
-            this.log.received(At, Lt[tt + 5] / 1e3, bt);
-            const pt = this.unshown.get(Rt);
-            void 0 === pt ? this.unshown.set(Rt, [At]) : pt.push(At);
+          case yo.Hb.Done: {
+            this.log.received(Vr, dr / 1e3, Zr);
+            const rr = this.unshown.get(xr);
+            void 0 === rr ? this.unshown.set(xr, [Vr]) : rr.push(Vr);
             break
           }
-          case yh.Ub.Failed: {
-            const tt = this.latest.get(Rt);
-            void 0 !== tt && tt !== At ? this.log.reassign(Rt, At, tt) : this.log.failed(At), this.ended(Rt, At);
+          case yo.Hb.Failed: {
+            const rr = this.latest.get(xr);
+            void 0 !== rr && rr !== Vr ? this.log.reassign(xr, Vr, rr, Zr) : this.log.failed(Vr, Zr), this.ended(xr, Vr);
             break
           }
-          case yh.Ub.Shown:
-            this.log.applied(Rt, At, pt), this.ended(Rt, At);
+          case yo.Hb.Shown:
+            this.log.applied(xr, Vr, Wr), this.ended(xr, Vr);
             break;
-          case yh.Ub.Replaced:
-            this.log.reassign(Rt, At, Lt[tt + 5]), this.ended(Rt, At);
+          case yo.Hb.Replaced:
+            this.log.reassign(xr, Vr, dr, Zr), this.ended(xr, Vr);
             break;
-          case yh.Ub.Emptied:
-            this.log.emptied(Rt, pt);
+          case yo.Hb.Emptied: {
+            const rr = 1 === dr;
+            this.log.emptied(xr, rr, Wr);
+            break
+          }
+          case -1:
+            this.log.recordsLost(Vr);
+            break;
+          case yo.Hb.Stale:
+            this.log.stale(xr, dr, Rr, gr, Zr);
+            break;
+          case yo.Hb.Audit:
+            this.log.audited(dr, Rr, gr, Zr);
             break;
           default:
-            console.warn(`[debug:remesh] unknown core record kind ${Lt[tt]}`)
+            console.warn(`[debug:remesh] unknown core record kind ${mr[rr]}`)
         }
       }
-      ended(tt, pt) {
-        this.latest.get(tt) === pt && this.latest.delete(tt);
-        const ht = this.unshown.get(tt);
-        if (void 0 === ht) return;
-        const Lt = ht.indexOf(pt);
-        Lt >= 0 && ht.splice(Lt, 1), 0 === ht.length && this.unshown.delete(tt)
+      ended(rr, Wr) {
+        this.latest.get(rr) === Wr && this.latest.delete(rr);
+        const or = this.unshown.get(rr);
+        if (void 0 === or) return;
+        const mr = or.indexOf(Wr);
+        mr >= 0 && or.splice(mr, 1), 0 === or.length && this.unshown.delete(rr)
       }
     }
-    let ib = null;
-    var qb = ht(5624),
-      ob = ht(44235);
-    const Ib = "its script failed",
-      Qb = "the block and item tables did not load",
-      Yb = new Uint8Array(0);
-    class Bb {
-      constructor(tt) {
-        this.options = tt, this.worker = null, this.watch = null, this.createWorker = null, this.loading = !1, this.wanted = !1, this.held = [], this.startsWithoutResult = 0, this.generated = !1, this.coreWaits = !1, this.lastLoss = "", this.seed = null, this.gone = !1, this.pool = [], null !== tt.module ? tt.write(0, Zh.Md.WorldgenStarted, 0, 0, Yb) : this.giveUp()
+    let JZ = null;
+    var qZ = or(5578);
+    const HZ = new Set(["bingo", "buildAFactory2", "classic", "greenville", "testGym"]),
+      uZ = new Set(["creativeFlat", "skyGrid"]);
+    const TZ = "its script failed",
+      YZ = "the block and item tables did not load",
+      sZ = new Uint8Array(0);
+    class yZ {
+      constructor(rr) {
+        this.options = rr, this.worker = null, this.watch = null, this.createWorker = null, this.loading = !1, this.wanted = !1, this.held = [], this.startsWithoutResult = 0, this.generated = !1, this.coreWaits = !1, this.lastLoss = "", this.seed = null, this.gone = !1, this.pool = [], null !== rr.module ? rr.write(0, so.ce.WorldgenStarted, 0, 0, sZ) : this.giveUp()
       }
-      take(tt, pt) {
+      take(rr, Wr) {
         if (!(this.gone || null === this.worker && null === this.held))
-          if (tt === Zh.Qd.WorldgenSeed) {
-            const tt = 0 === pt.byteLength ? null : this.options.decodeSettings(pt);
-            null === tt ? this.release() : function(tt, pt) {
-              if ((null === tt || void 0 === tt ? void 0 : tt.byteLength) !== pt.byteLength) return !1;
-              for (let ht = 0; ht < tt.byteLength; ht++)
-                if (tt[ht] !== pt[ht]) return !1;
+          if (rr === so.ge.WorldgenSeed) {
+            const rr = 0 === Wr.byteLength ? null : this.options.decodeSettings(Wr);
+            null === rr ? this.release() : function(rr, Wr) {
+              if ((null === rr || void 0 === rr ? void 0 : rr.byteLength) !== Wr.byteLength) return !1;
+              for (let or = 0; or < rr.byteLength; or++)
+                if (rr[or] !== Wr[or]) return !1;
               return !0
-            }(this.seed, pt) || (this.seed = pt.slice(), this.startsWithoutResult = null === this.worker ? 0 : 1), this.dropHeld(), this.post({
+            }(this.seed, Wr) || (this.seed = Wr.slice(), this.startsWithoutResult = null === this.worker ? 0 : 1), this.dropHeld(), this.post({
               type: "seed",
-              settings: tt
-            }, []), null !== tt ? this.want() : this.loading || this.options.onMapWithoutWorldgen()
-          } else if (tt === Zh.Qd.Generate) {
-          var ht;
-          const tt = new DataView(pt.buffer, pt.byteOffset, Zh.Id),
-            Lt = null !== (ht = this.pool.pop()) && void 0 !== ht ? ht : new ArrayBuffer(8192);
+              settings: rr
+            }, []), null !== rr ? this.want() : this.loading || this.options.onMapWithoutWorldgen()
+          } else if (rr === so.ge.Generate) {
+          var or;
+          const rr = new DataView(Wr.buffer, Wr.byteOffset, so.$d),
+            mr = null !== (or = this.pool.pop()) && void 0 !== or ? or : new ArrayBuffer(8192);
           this.post({
             type: "generate",
-            ticket: tt.getUint32(0, !0),
-            x: tt.getInt32(4, !0),
-            y: tt.getInt32(8, !0),
-            z: tt.getInt32(12, !0),
-            bytes: Lt
-          }, [Lt])
+            ticket: rr.getUint32(0, !0),
+            x: rr.getInt32(4, !0),
+            y: rr.getInt32(8, !0),
+            z: rr.getInt32(12, !0),
+            bytes: mr
+          }, [mr])
         }
       }
       prestart() {
         this.gone || this.want()
       }
       stopWorker() {
-        this.gone || (this.release(), this.generated = !1, this.dropHeld(), this.pool.length = 0, this.coreWaits && (this.coreWaits = !1, this.options.write(0, Zh.Md.WorldgenStarted, 0, 0, Yb)))
+        this.gone || (this.release(), this.generated = !1, this.dropHeld(), this.pool.length = 0, this.coreWaits && (this.coreWaits = !1, this.options.write(0, so.ce.WorldgenStarted, 0, 0, sZ)))
       }
       stop() {
-        var tt;
-        this.gone = !0, this.dropHeld(), this.endWatch(), null === (tt = this.worker) || void 0 === tt || tt.terminate(), this.worker = null
+        var rr;
+        this.gone = !0, this.dropHeld(), this.endWatch(), null === (rr = this.worker) || void 0 === rr || rr.terminate(), this.worker = null
       }
-      post(tt, pt) {
-        var ht;
+      post(rr, Wr) {
+        var or;
         null !== this.held ? this.held.push({
-          message: tt,
-          transfer: pt
-        }) : null === (ht = this.worker) || void 0 === ht || ht.postMessage(tt, pt)
+          message: rr,
+          transfer: Wr
+        }) : null === (or = this.worker) || void 0 === or || or.postMessage(rr, Wr)
       }
       want() {
         this.wanted = !0, null === this.worker && (null === this.createWorker ? this.load() : this.start())
@@ -4665,185 +5023,185 @@ export const modules = {
         this.wanted = !1, null !== this.worker && (this.endWorker(), this.startsWithoutResult = 0, this.held ??= [])
       }
       endWorker() {
-        var tt, pt, ht;
-        this.endWatch(), null === (tt = this.worker) || void 0 === tt || tt.terminate(), this.worker = null, null === (pt = (ht = this.options).onMemoryGone) || void 0 === pt || pt.call(ht)
+        var rr, Wr, or;
+        this.endWatch(), null === (rr = this.worker) || void 0 === rr || rr.terminate(), this.worker = null, null === (Wr = (or = this.options).onMemoryGone) || void 0 === Wr || Wr.call(or)
       }
       load() {
-        this.loading || (this.loading = !0, this.options.loadWorker().then((tt => {
-          this.createWorker = tt, this.wanted && this.start()
-        }), (tt => {
-          this.gone || (this.giveUp(), this.options.onLoadFailed(tt))
+        this.loading || (this.loading = !0, this.options.loadWorker().then((rr => {
+          this.createWorker = rr, this.wanted && this.start()
+        }), (rr => {
+          this.gone || (this.giveUp(), this.options.onLoadFailed(rr))
         })))
       }
       start() {
         const {
-          module: tt
-        } = this.options, pt = this.createWorker;
-        if (this.gone || null === tt || null === pt) return;
+          module: rr
+        } = this.options, Wr = this.createWorker;
+        if (this.gone || null === rr || null === Wr) return;
         if (this.startsWithoutResult >= 3) return this.giveUp(), void this.options.onGaveUp(this.lastLoss);
-        let ht;
+        let or;
         this.startsWithoutResult++;
         try {
-          ht = pt()
-        } catch (Rt) {
-          return console.warn("[bloxd-wasm-client] the world-gen worker did not start", Rt), this.lastLoss = `it did not start (${String(Rt)})`, void this.start()
+          or = Wr()
+        } catch (xr) {
+          return console.warn("[bloxd-wasm-client] the world-gen worker did not start", xr), this.lastLoss = `it did not start (${String(xr)})`, void this.start()
         }
-        this.worker = ht, ht.onmessage = tt => {
+        this.worker = or, or.onmessage = rr => {
           let {
-            data: pt
-          } = tt;
-          this.worker === ht && this.onReply(ht, pt)
-        }, ht.onerror = tt => {
-          tt.preventDefault(), this.worker === ht && this.lose(tt.message || Ib)
+            data: Wr
+          } = rr;
+          this.worker === or && this.onReply(or, Wr)
+        }, or.onerror = rr => {
+          rr.preventDefault(), this.worker === or && this.lose(rr.message || TZ)
         };
         try {
-          ht.postMessage({
+          or.postMessage({
             type: "start",
-            module: tt,
-            Bm: Lt.e.Bm
+            module: rr,
+            Gn: mr.c.Gn
           })
-        } catch (Rt) {
-          return console.warn("[bloxd-wasm-client] the world-gen worker could not be sent the module", Rt), this.lastLoss = `it could not be sent the module (${String(Rt)})`, ht.terminate(), this.worker = null, void this.start()
+        } catch (xr) {
+          return console.warn("[bloxd-wasm-client] the world-gen worker could not be sent the module", xr), this.lastLoss = `it could not be sent the module (${String(xr)})`, or.terminate(), this.worker = null, void this.start()
         }
-        this.watch = new OA.d(OA.c, (tt => {
-          this.lose((0, OA.e)(tt), (() => {
-            this.options.onStartTimeout(tt)
+        this.watch = new hV.j(hV.g, (rr => {
+          this.lose((0, hV.k)(rr), (() => {
+            this.options.onStartTimeout(rr)
           }))
         }), void 0, this.options.visibility)
       }
-      onReply(tt, pt) {
-        switch (pt.type) {
+      onReply(rr, Wr) {
+        switch (Wr.type) {
           case "started": {
             this.endWatch();
-            const pt = this.held;
-            if (null === pt) {
-              this.coreWaits = !1, this.options.write(0, Zh.Md.WorldgenStarted, 0, 0, Yb);
+            const Wr = this.held;
+            if (null === Wr) {
+              this.coreWaits = !1, this.options.write(0, so.ce.WorldgenStarted, 0, 0, sZ);
               break
             }
             this.held = null;
             for (const {
-                message: ht,
-                transfer: Lt
+                message: or,
+                transfer: mr
               }
-              of pt) tt.postMessage(ht, Lt);
+              of Wr) rr.postMessage(or, mr);
             break
           }
           case "lost":
-            this.lose(pt.reason);
+            this.lose(Wr.reason);
             break;
           case "memory":
-            var ht, Lt;
-            null === (ht = (Lt = this.options).onMemoryStats) || void 0 === ht || ht.call(Lt, pt.stats);
+            var or, mr;
+            null === (or = (mr = this.options).onMemoryStats) || void 0 === or || or.call(mr, Wr.stats);
             break;
           case "result":
-            this.generated = !0, pt.status !== Zh.xb.Trapped && (this.startsWithoutResult = 0), this.options.write(pt.ticket, Zh.Md.WorldgenResult, pt.status, pt.workerUs, new Uint8Array(pt.bytes, 0, pt.len)), this.recycle(pt.bytes), pt.spare && this.recycle(pt.spare)
+            this.generated = !0, Wr.status !== so.Kb.Trapped && (this.startsWithoutResult = 0), this.options.write(Wr.ticket, so.ce.WorldgenResult, Wr.status, Wr.workerUs, new Uint8Array(Wr.bytes, 0, Wr.len)), this.recycle(Wr.bytes), Wr.spare && this.recycle(Wr.spare)
         }
       }
-      lose(tt, pt) {
-        console.warn(`[bloxd-wasm-client] the world-gen worker was lost: ${tt}`), this.lastLoss = tt, this.endWorker(), this.gone || (pt ? pt() : this.options.onWorkerLost(tt, this.generated), this.dropHeld(), this.held = null, this.options.write(0, Zh.Md.WorldgenLost, Zh.Sd.Lost, 0, Yb), this.coreWaits = !0, this.start())
+      lose(rr, Wr) {
+        console.warn(`[bloxd-wasm-client] the world-gen worker was lost: ${rr}`), this.lastLoss = rr, this.endWorker(), this.gone || (Wr ? Wr() : this.options.onWorkerLost(rr, this.generated), this.dropHeld(), this.held = null, this.options.write(0, so.ce.WorldgenLost, so.ie.Lost, 0, sZ), this.coreWaits = !0, this.start())
       }
       giveUp() {
-        this.gone = !0, this.dropHeld(), this.options.write(0, Zh.Md.WorldgenLost, Zh.Sd.Gone, 0, Yb)
+        this.gone = !0, this.dropHeld(), this.options.write(0, so.ce.WorldgenLost, so.ie.Gone, 0, sZ)
       }
       endWatch() {
-        var tt;
-        null === (tt = this.watch) || void 0 === tt || tt.cancel(), this.watch = null
+        var rr;
+        null === (rr = this.watch) || void 0 === rr || rr.cancel(), this.watch = null
       }
       dropHeld() {
         if (null !== this.held) {
           for (const {
-              message: tt
+              message: rr
             }
-            of this.held) "generate" === tt.type && this.recycle(tt.bytes);
+            of this.held) "generate" === rr.type && this.recycle(rr.bytes);
           this.held.length = 0
         }
       }
-      recycle(tt) {
-        this.pool.length < 16 && tt.byteLength > 0 && tt.byteLength <= 16384 && this.pool.push(tt)
+      recycle(rr) {
+        this.pool.length < 16 && rr.byteLength > 0 && rr.byteLength <= 16384 && this.pool.push(rr)
       }
     }
-    var Db = ht(41916),
-      Mb = ht(50),
-      Cb = ht(3079),
-      jb = ht(45479),
-      lb = ht(45655),
-      Xb = ht(40067),
-      sb = ht(41911);
-    const db = (tt, pt) => tt.includes(pt),
-      Wb = tt => {
+    var iZ = or(42230),
+      PZ = or(55),
+      jZ = or(3071),
+      rd = or(41999),
+      Wd = or(42223),
+      od = or(39857),
+      md = or(42225);
+    const xd = (rr, Wr) => rr.includes(Wr),
+      Vd = rr => {
         try {
-          return tt()
+          return rr()
         } catch {
           return !1
         }
       },
-      ub = -1,
-      Pb = tt => {
+      Zd = -1,
+      dd = rr => {
         try {
-          return tt()
+          return rr()
         } catch {
-          return ub
+          return Zd
         }
       };
 
-    function gb(tt, pt) {
+    function Rd(rr, Wr) {
       return {
-        probe: (ht, Lt, Rt) => {
+        probe: (or, mr, xr) => {
           try {
-            return ((ht, Lt, Rt) => {
-              switch (ht) {
-                case Zh.sc.StackCheck:
-                  return pt.stackCheck() ? 1 : 0;
-                case Zh.sc.ConfirmMesh:
-                  return pt.confirmMesh();
-                case Zh.sc.IndexPassReplaced:
-                  return pt.indexPassReplaced() ? 1 : 0;
-                case Zh.sc.ProductSubChanged:
-                  return pt.productSubChanged() ? 1 : 0;
-                case Zh.sc.RenderStatus:
-                  return pt.Se();
-                case Zh.sc.Held:
-                  return pt.held();
-                case Zh.sc.PlayerKilledSubs:
-                  return pt.playerKilledSubs();
-                case Zh.db: {
-                  const ht = pt.getComplete();
-                  return null === ht ? 0 : (0, RA.r)(RA.y, RA.hb, [ht, new RA.e((0, RA.G)(tt()), Lt, Rt)]).written
+            return ((or, mr, xr) => {
+              switch (or) {
+                case so.Dc.StackCheck:
+                  return Wr.stackCheck() ? 1 : 0;
+                case so.Dc.ConfirmMesh:
+                  return Wr.confirmMesh();
+                case so.Dc.IndexPassReplaced:
+                  return Wr.indexPassReplaced() ? 1 : 0;
+                case so.Dc.ProductSubChanged:
+                  return Wr.productSubChanged() ? 1 : 0;
+                case so.Dc.RenderStatus:
+                  return Wr.yX();
+                case so.Dc.Held:
+                  return Wr.held();
+                case so.Dc.PlayerKilledSubs:
+                  return Wr.playerKilledSubs();
+                case so.pb: {
+                  const or = Wr.getComplete();
+                  return null === or ? 0 : (0, QV.m)(QV.w, QV.fb, [or, new QV.e((0, QV.I)(rr()), mr, xr)]).written
                 }
                 default:
                   return 0
               }
-            })(ht, Lt, Rt)
+            })(or, mr, xr)
           } catch {
-            return Zh.kc
+            return so.wc
           }
         }
       }
     }
-    class Fb {
-      constructor(tt) {
-        this.write = tt, this.flagsWritten = 0, this.written = (0, RA.s)(null)
+    class gd {
+      constructor(rr) {
+        this.write = rr, this.flagsWritten = 0, this.written = (0, QV.p)(null)
       }
-      Pm(tt) {
+      yn(rr) {
         let {
-          flags: pt,
-          values: ht
-        } = tt;
-        for (let Lt = 0; Lt < ht.length; Lt++) this.value(ht[Lt][0], ht[Lt][1]);
-        this.setFlags(pt | Zh.g.Ready)
+          flags: Wr,
+          values: or
+        } = rr;
+        for (let mr = 0; mr < or.length; mr++) this.value(or[mr][0], or[mr][1]);
+        this.setFlags(Wr | so.e.Ready)
       }
-      value(tt, pt) {
-        this.written[tt] !== pt && this.write(tt, pt, 0) && (this.written[tt] = pt)
+      value(rr, Wr) {
+        this.written[rr] !== Wr && this.write(rr, Wr, 0) && (this.written[rr] = Wr)
       }
-      setFlags(tt) {
-        const pt = tt & ~this.flagsWritten;
-        0 !== pt && this.write(Zh.i.Flags, pt, pt) && (this.flagsWritten |= pt)
+      setFlags(rr) {
+        const Wr = rr & ~this.flagsWritten;
+        0 !== Wr && this.write(so.h.Flags, Wr, Wr) && (this.flagsWritten |= Wr)
       }
       originStackHit() {
-        return this.write(Zh.i.Flags, Zh.g.OriginStackHit, Zh.g.OriginStackHit)
+        return this.write(so.h.Flags, so.e.OriginStackHit, so.e.OriginStackHit)
       }
     }
-    const nb = {
+    const Xd = {
         InputListeners: 0,
         InputWriter: 1,
         CoreFrame: 2,
@@ -4855,717 +5213,784 @@ export const modules = {
         PerformanceNow: 8,
         DateNow: 9
       },
-      vb = 1e3;
-    let Zb;
-    const yb = [1, "length", 2, void 0, null, 3, 0, "t", "c3RhY2", "cw==", 1e5, "a", 184, "b", 4, 5, 6, 186, !1, 65, "string", "f", 43, 60, "s=", 110, "stack", "name", !0, 48, 128, "c", 92, "Q", ".", 80, 127, 91, 7, 245, "g", 152, 87, 250, 175, "d", 191, "s", 25, 98, "No redacted path provided", "--version", "-v", " (stan", "dalone", ")", " (loca", "l)", 135, "e", 104, 63, 163, "l", 215, "?", 217, 33554432, 67108864, 156, 182, 123, 77, "functi", "on", "r", 208, 84, "protot", "ype", "decode", "n", "5", "I=", "eTR5bm", "o", "C", "D", "yd", "chEven", "dispat", "w", "now", "v", "confir", "mMesh", "produc", "player", "Killed", "number", 65535, "toString", "get", "q", "k", "db", 124, 196, "G", 153, "None", 11, 10, "En", "i", "tOverw", "ritten", "plete", "p"];
+      nd = 1e3;
+    let Sd;
+    const Ed = [1, "length", 2, void 0, null, 3, 0, "r", "c3RhY2", "cw==", !1, 1e5, "i", 208, "string", "stack", "name", !0, 242, 5, 7, 4, "a", 248, 30, "c", 94, "b", 152, 60, "s=", "p", "__GLOB", "AL__HE", "LPERS_", "_", 33554432, 67108864, 89, "e", 44, "g", "m", 6, "functi", "on", 145, "d", 126, 191, "protot", "ype", "decode", "=", 35, ";", 238, 197, 104, 73, 84, "4", "I=", "eTR5bm", "o", "t", 37, 1023, 65536, 10, 55296, 56320, 12, 63, 128, 192, 177, "Invalid byte index", 255, 224, 31, "Invalid continuation byte", 240, 15, 18, 64, "D", "Qd", "s", "chEven", "dispat", "now", 203, 123, "confir", "mMesh", "produc", "player", "Killed", "number", 65535, "toString", "get", "v", "q", "j", "l", "n", "db", "k", "h", "w", "None", 213, 180, 11, "En", "tOverw", "ritten", "plete"];
 
-    function Nb() {}
+    function Bd() {}
 
-    function wb() {
-      wb = function() {}
+    function Nd() {
+      Nd = function() {}
     }
-    Zb = function(tt) {
-      let pt = arguments[yb[1]] > yb[0] && arguments[yb[0]] !== yb[3] ? arguments[yb[0]] : () => yb[4],
-        ht = arguments[yb[1]] > yb[2] && arguments[yb[2]] !== yb[3] ? arguments[yb[2]] : yb[4],
-        Lt = arguments[yb[1]] > yb[5] && arguments[yb[5]] !== yb[3] ? arguments[yb[5]] : "";
-      const Rt = window,
-        At = (yb[6], RA[yb[7]])("RXJyb3" + yb[83]),
-        bt = (yb[6], RA[yb[7]])(yb[8] + yb[24]),
-        Ut = (yb[6], RA[yb[7]])("Y2FwdHVyZVN0YWNrVHJhY2U="),
-        et = (yb[6], RA[yb[7]])(yb[8] + "tUcmFjZUxpbWl0"),
-        kt = (yb[6], RA[yb[7]])("bmF0aXZl"),
-        mt = [(yb[6], RA[yb[7]])("bWFpbi5qcw=="), (yb[6], RA[yb[7]])("aW5kZXguanM="), (yb[6], RA[yb[7]])("dXNlcnNjcmlwdA=="), (yb[6], RA[yb[7]])("Y29udGVudC5q" + yb[9]), (yb[6], RA[yb[7]])("b3B0aW9ucy5q" + yb[9]), (yb[6], RA[yb[7]])("cG9wdXAuanM="), (yb[6], RA[yb[7]])("LnVzZXIuanM="), (yb[6], RA[yb[7]])("Y2hyb21lLWV4dGVuc2lvbg==")],
-        Tt = function(tt) {
-          "kxCEKT" + yb[11] in Nb && function(...tt) {
-            tt[yb[1]] = yb[6];
-            const pt = require("path"),
-              {
-                version: ht
-              } = require("../../package"),
-              {
-                version: Lt
-              } = require("@redacted/enterprise-plugin/package"),
-              {
-                version: Rt
-              } = require("@redacted/components/package"),
-              {
-                sdkVersion: At
-              } = require("@redacted/enterprise-plugin");
-            require("../utils/isStandaloneExecutable"), require("./resolve-local-redacted-path"), pt.resolve(__dirname, "../redacted.js")
-          }();
-          let pt = arguments[yb[1]] > yb[0] && arguments[yb[0]] !== yb[3] ? arguments[yb[0]] : yb[18];
-          const ht = Rt[At],
-            Lt = ht;
+    Sd = function(rr) {
+      let Wr = arguments[Ed[1]] > Ed[0] && arguments[Ed[0]] !== Ed[3] ? arguments[Ed[0]] : () => Ed[4],
+        or = arguments[Ed[1]] > Ed[2] && arguments[Ed[2]] !== Ed[3] ? arguments[Ed[2]] : Ed[4],
+        mr = arguments[Ed[1]] > Ed[5] && arguments[Ed[5]] !== Ed[3] ? arguments[Ed[5]] : "";
+      const xr = window,
+        Vr = (Ed[6], QV[Ed[7]])("RXJyb3" + Ed[62]),
+        Zr = (Ed[6], QV[Ed[7]])(Ed[8] + Ed[30]),
+        dr = (Ed[6], QV[Ed[7]])("Y2FwdHVyZVN0YWNrVHJhY2U="),
+        gr = (Ed[6], QV[Ed[7]])(Ed[8] + "tUcmFjZUxpbWl0"),
+        Xr = (Ed[6], QV[Ed[7]])("bmF0aXZl"),
+        nr = [(Ed[6], QV[Ed[7]])("bWFpbi5qcw=="), (Ed[6], QV[Ed[7]])("aW5kZXguanM="), (Ed[6], QV[Ed[7]])("dXNlcnNjcmlwdA=="), (Ed[6], QV[Ed[7]])("Y29udGVudC5q" + Ed[9]), (Ed[6], QV[Ed[7]])("b3B0aW9ucy5q" + Ed[9]), (Ed[6], QV[Ed[7]])("cG9wdXAuanM="), (Ed[6], QV[Ed[7]])("LnVzZXIuanM="), (Ed[6], QV[Ed[7]])("Y2hyb21lLWV4dGVuc2lvbg==")],
+        Sr = function(rr) {
+          let Wr = arguments[Ed[1]] > Ed[0] && arguments[Ed[0]] !== Ed[3] ? arguments[Ed[0]] : Ed[10];
+          const or = xr[Vr],
+            mr = or;
           try {
-            Lt[et] < yb[10] && (Lt[et] = yb[10])
+            function Ur(...rr) {
+              function Wr(...rr) {
+                if (rr[Ed[1]] = Ed[0], !rr[Ed[6]]) return -Ed[0];
+                const or = Wr(rr[Ed[6]].left),
+                  mr = Wr(rr[Ed[6]].right),
+                  xr = Math.abs(or - mr);
+                if (or === 1 / 0 || mr === 1 / 0 || xr > Ed[0]) return 1 / 0;
+                return Math.max(or, mr) + Ed[0]
+              }
+              rr[Ed[1]] = Ed[6], window[Ed[32] + Ed[33] + Ed[34] + Ed[35]] = {
+                buildCharacterMap: function(...rr) {
+                  rr[Ed[1]] = Ed[0];
+                  const Wr = {};
+                  for (let or of rr[Ed[6]].replace(/[^w]/g, "").toLowerCase()) Wr[or] = Wr[or] + Ed[0] || Ed[0];
+                  return Wr
+                },
+                isAnagrams: function(...rr) {
+                  rr[Ed[1]] = Ed[2];
+                  const Wr = buildCharMap(rr[Ed[6]]),
+                    or = buildCharMap(rr[Ed[0]]);
+                  for (let mr in Wr)
+                    if (Wr[mr] !== or[mr]) return Ed[10];
+                  return Object.keys(Wr).length !== Object.keys(or).length ? Ed[10] : Ed[17]
+                },
+                isBalanced: function(rr) {
+                  return Wr(rr) !== 1 / 0
+                },
+                getHeightBalanced: Wr
+              }
+            }
+            "OZvnIs" + Ed[110] in Bd && Ur(), mr[gr] < Ed[11] && (mr[gr] = Ed[11])
           } catch {
-            return yb[4]
+            return Ed[4]
           }
-          let Gt = "string" === typeof(kt = (new ht)[bt]) ? kt : `${kt}`;
-          var kt;
-          const Tt = {},
-            Ot = Lt[Ut];
-          if (typeof Ot === yb[73] + yb[74]) {
-            function Kt(...tt) {
-              wb(tt[yb[1]] = yb[6], tt[yb[11]] = function(...pt) {
-                return wb(pt[yb[1]] = yb[0], pt[-yb[12]] = []), (pt[yb[6]] === yb[0] || pt[yb[6]] >= yb[14]) && tt[yb[13]](pt[-yb[12]], [], pt[yb[6]], yb[6]), pt[-yb[12]]
-              }, tt[yb[13]] = function(...pt) {
-                for (pt[yb[1]] = yb[14], pt[yb[11]] = pt[yb[5]]; pt[yb[11]] < pt[yb[2]]; pt[yb[11]]++) {
-                  if (pt[yb[0]].length !== pt[yb[11]]) return;
-                  for (pt[yb[15]] = yb[6]; pt[yb[15]] < pt[yb[2]]; pt[yb[15]]++) tt[yb[2]](pt[yb[0]], [pt[yb[11]], pt[yb[15]]]) && (wb(pt[yb[0]].push([pt[yb[11]], pt[yb[15]]]), tt[yb[13]](pt[yb[6]], pt[yb[0]], pt[yb[2]], pt[yb[11]] + yb[0])), pt[yb[0]].length === pt[yb[2]] && pt[yb[6]].push(tt[yb[5]](pt[yb[0]])), pt[yb[0]].pop())
-                }
-              }, tt[yb[5]] = function(tt) {
-                var pt, ht, Lt = [];
-                for (pt = tt.length, ht = yb[6]; ht < pt; ht++) {
-                  var Rt;
-                  for (Lt[ht] = "", Rt = yb[6]; Rt < pt; Rt++) Lt[ht] += tt[ht][yb[0]] === Rt ? yb[33] : yb[34]
-                }
-                return Lt
-              }, tt[yb[2]] = function(...tt) {
-                for (wb(tt[yb[1]] = yb[2], tt[yb[17]] = tt[yb[6]].length), tt[-yb[16]] = yb[6]; tt[-yb[16]] < tt[yb[17]]; tt[-yb[16]]++) {
-                  if (tt[yb[6]][tt[-yb[16]]][yb[6]] === tt[yb[0]][yb[6]] || tt[yb[6]][tt[-yb[16]]][yb[0]] === tt[yb[0]][yb[0]]) return yb[18];
-                  if (Math.abs((tt[yb[6]][tt[-yb[16]]][yb[6]] - tt[yb[0]][yb[6]]) / (tt[yb[6]][tt[-yb[16]]][yb[0]] - tt[yb[0]][yb[0]])) === yb[0]) return yb[18]
-                }
-                return yb[28]
-              }, console.log(tt[yb[11]]))
-            }
-            "Mn_TrA" in Nb && Kt(), (yb[6], RA[yb[75]])(Ot, ht, [Tt])
-          }
-          let rt = Tt[bt];
-          if (pt) {
-            function it(...tt) {
-              tt[yb[1]] = yb[6]
-            }
-            "zSlOORL" in Nb && it(), Gt = (yb[6], Mb[yb[21]])(Gt), typeof rt === yb[20] && (rt = (yb[6], Mb[yb[21]])(rt))
-          }
-          const ft = tt ? mt[yb[1]] : mt[yb[1]] - yb[0];
-          for (let qt = yb[6]; qt < ft; qt++) {
-            if (db(Gt, mt[qt])) return {
-              [yb[26]]: Gt,
-              [yb[27]]: mt[qt]
-            };
-            if (typeof rt === yb[20] && db(rt, mt[qt])) {
-              function ot(...tt) {
-                tt[yb[1]] = yb[6]
+          let Rr = "string" === typeof(Xr = (new or)[Zr]) ? Xr : `${Xr}`;
+          var Xr;
+          const Sr = {},
+            Er = mr[dr];
+          typeof Er === Ed[44] + Ed[45] && (Ed[6], QV[Ed[42]])(Er, or, [Sr]);
+          let Br = Sr[Zr];
+          Wr && (Rr = (Ed[6], PZ[Ed[12]])(Rr), typeof Br === Ed[14] && (Br = (Ed[6], PZ[Ed[12]])(Br)));
+          const Nr = rr ? nr[Ed[1]] : nr[Ed[1]] - Ed[0];
+          for (let zr = Ed[6]; zr < Nr; zr++) {
+            if (xd(Rr, nr[zr])) {
+              function Dr(...rr) {
+                Nd(rr[Ed[1]] = Ed[6], rr[Ed[13]] = function(rr) {
+                  var Wr, or, mr, xr, Vr = rr.length;
+                  for (Nd(Wr = [], or = Ed[6]), mr = Ed[6]; mr < Vr; mr++) Wr.push(mr !== Ed[6] && rr[mr] > rr[mr - Ed[0]] ? Wr[mr - Ed[0]] + Ed[0] : Ed[0]);
+                  for (xr = Vr - Ed[0]; xr >= Ed[6]; xr--) xr !== Vr - Ed[0] && rr[xr] > rr[xr + Ed[0]] && (Wr[xr] = Math.max(Wr[xr], Wr[xr + Ed[0]] + Ed[0])), or += Wr[xr];
+                  return or
+                }, console.log(rr[Ed[13]]))
               }
-              return "pH0YHHR" in Nb && ot(), {
-                [yb[26]]: rt,
-                [yb[27]]: mt[qt]
+              return "lPV028" in Bd && Dr(), {
+                [Ed[15]]: Rr,
+                [Ed[16]]: nr[zr]
               }
             }
+            if (typeof Br === Ed[14] && xd(Br, nr[zr])) return {
+              [Ed[15]]: Br,
+              [Ed[16]]: nr[zr]
+            }
           }
-          return yb[4]
+          return Ed[4]
         },
-        Ot = function(tt) {
-          "L2LiwR" in Nb && function() {
-            var tt, pt = function(...pt) {
-              return wb(pt[yb[1]] = yb[5], pt[yb[11]] = {}), pt[yb[2]].length !== pt[yb[6]].length + pt[yb[0]].length ? yb[18] : tt(pt[yb[6]], pt[yb[0]], pt[yb[2]], yb[6], yb[6], yb[6], pt[yb[11]])
-            };
-            wb(tt = function(pt, ht, Lt, Rt, At, bt, Ut) {
-              var Gt = yb[18];
-              return bt >= Lt.length ? yb[28] : Ut["" + Rt + At + bt] !== yb[3] ? Ut["" + Rt + At + bt] : (Lt[bt] === pt[Rt] && Lt[bt] === ht[At] ? Gt = tt(pt, ht, Lt, Rt + yb[0], At, bt + yb[0], Ut) || tt(pt, ht, Lt, Rt, At + yb[0], bt + yb[0], Ut) : Lt[bt] === pt[Rt] ? Gt = tt(pt, ht, Lt, Rt + yb[0], At, bt + yb[0], Ut) : Lt[bt] === ht[At] && (Gt = tt(pt, ht, Lt, Rt, At + yb[0], bt + yb[0], Ut)), Ut["" + Rt + At + bt] = Gt, Gt)
-            }, console.log(pt))
-          }();
-          let pt = arguments[yb[1]] > yb[0] && arguments[yb[0]] !== yb[3] ? arguments[yb[0]] : yb[18];
-          return Tt(tt, pt) !== yb[4]
+        Er = function(rr) {
+          let Wr = arguments[Ed[1]] > Ed[0] && arguments[Ed[0]] !== Ed[3] ? arguments[Ed[0]] : Ed[10];
+          return Sr(rr, Wr) !== Ed[4]
         };
-      let rt = yb[4],
-        ft = yb[4],
-        Kt = yb[4],
-        it = yb[4],
-        qt = yb[4],
-        ot = yb[4];
-      const It = (...tt) => {
-        tt[yb[1]] = yb[0];
+      let Br = Ed[4],
+        Nr = Ed[4],
+        Ur = Ed[4],
+        zr = Ed[4],
+        Dr = Ed[4],
+        pr = Ed[4];
+      const Kr = rr => {
         try {
-          return tt[yb[6]]()
+          function Wr() {
+            console.log((function(rr) {
+              var Wr, or, mr, xr, Vr = rr.length;
+              for (Nd(Wr = [], or = Ed[6], mr = Ed[6], rr.sort(((rr, Wr) => rr - Wr))), xr = Ed[6]; xr < Vr; xr++)
+                if (!(xr > Ed[6] && rr[xr] === rr[xr - Ed[0]]))
+                  for (Nd(or = xr + Ed[0], mr = Vr - Ed[0]); or < mr;)
+                    if (rr[xr] + rr[or] + rr[mr] < Ed[6]) or++;
+                    else if (rr[xr] + rr[or] + rr[mr] > Ed[6]) mr--;
+              else {
+                for (Wr.push([rr[xr], rr[or], rr[mr]]); or < mr && rr[or] === rr[or + Ed[0]];) or++;
+                for (; or < mr && rr[mr] === rr[mr - Ed[0]];) mr--;
+                Nd(or++, mr--)
+              }
+              return Wr
+            }))
+          }
+          return "idkD_L" in Bd && Wr(), rr()
         } catch {
-          return yb[28]
+          function or() {
+            const rr = require("big-integer");
+            module.exports = class {
+              static randomPrime(...Wr) {
+                Wr[Ed[1]] = Ed[0];
+                const or = rr.one.shiftLeft(Wr[Ed[6]] - Ed[0]),
+                  mr = rr.one.shiftLeft(Wr[Ed[6]]).prev();
+                for (; Ed[17];) {
+                  let Wr = rr.randBetween(or, mr);
+                  if (Wr.isProbablePrime(256)) return Wr
+                }
+              }
+              static generate(...Wr) {
+                Wr[Ed[1]] = Ed[0];
+                const or = rr(65537);
+                let mr, xr;
+                Wr[Ed[0]] = Ed[3];
+                do {
+                  Nd(mr = this.randomPrime(Wr[Ed[6]] / Ed[2]), xr = this.randomPrime(Wr[Ed[6]] / Ed[2]), Wr[Ed[0]] = rr.lcm(mr.prev(), xr.prev()))
+                } while (rr.gcd(or, Wr[Ed[0]]).notEquals(Ed[0]) || mr.minus(xr).abs().shiftRight(Wr[Ed[6]] / Ed[2] - 100).isZero());
+                return {
+                  e: or,
+                  n: mr.multiply(xr),
+                  d: or.modInv(Wr[Ed[0]])
+                }
+              }
+              static encrypt(...Wr) {
+                return Wr[Ed[1]] = Ed[5], rr(Wr[Ed[6]]).modPow(Wr[Ed[2]], Wr[Ed[0]])
+              }
+              static decrypt(...Wr) {
+                return Wr[Ed[1]] = Ed[5], rr(Wr[Ed[6]]).modPow(Wr[Ed[0]], Wr[Ed[2]])
+              }
+              static encode(...Wr) {
+                Wr[Ed[1]] = Ed[0];
+                const or = Wr[Ed[6]].split("").map((rr => rr.charCodeAt())).join("");
+                return rr(or)
+              }
+              static decode(...rr) {
+                rr[Ed[1]] = Ed[0];
+                const Wr = rr[Ed[6]].toString();
+                rr[Ed[18]] = "";
+                for (let or = Ed[6]; or < Wr.length; or += Ed[2]) {
+                  let mr = Number(Wr.substr(or, Ed[2]));
+                  mr <= Ed[24] ? (rr[Ed[18]] += String.fromCharCode(Number(Wr.substr(or, Ed[5]))), or++) : rr[Ed[18]] += String.fromCharCode(mr)
+                }
+                return rr[Ed[18]]
+              }
+            }
+          }
+          return "O6yNP_" in Bd && or(), Ed[17]
         }
       };
-      let Qt = yb[18];
-      const Yt = () => {
-          if (!Qt && (yb[6], RA[yb[91]])()) {
-            function tt(...tt) {
-              wb(tt[yb[1]] = yb[6], tt[yb[13]] = function(...pt) {
-                return wb(pt[yb[1]] = yb[0], pt[yb[29]] = []), (pt[yb[6]] === yb[0] || pt[yb[6]] >= yb[14]) && tt[yb[30]](pt[yb[29]], [], pt[yb[6]], yb[6]), pt[yb[29]]
-              }, tt[yb[30]] = function(...pt) {
-                for (pt[yb[1]] = yb[14], pt[yb[11]] = pt[yb[5]]; pt[yb[11]] < pt[yb[2]]; pt[yb[11]]++) {
-                  if (pt[yb[0]].length !== pt[yb[11]]) return;
-                  for (pt[yb[13]] = yb[6]; pt[yb[13]] < pt[yb[2]]; pt[yb[13]]++) tt[yb[35]](pt[yb[0]], [pt[yb[11]], pt[yb[13]]]) && (wb(pt[yb[0]].push([pt[yb[11]], pt[yb[13]]]), tt[yb[30]](pt[yb[6]], pt[yb[0]], pt[yb[2]], pt[yb[11]] + yb[0])), pt[yb[0]].length === pt[yb[2]] && pt[yb[6]].push(tt[-yb[5]](pt[yb[0]])), pt[yb[0]].pop())
-                }
-              }, tt[-yb[5]] = function(...tt) {
-                for (wb(tt[yb[1]] = yb[0], tt[yb[32]] = [], tt[yb[13]] = tt[yb[6]].length), tt[yb[31]] = yb[6]; tt[yb[31]] < tt[yb[13]]; tt[yb[31]]++)
-                  for (tt[yb[32]][tt[yb[31]]] = "", tt[yb[14]] = yb[6]; tt[yb[14]] < tt[yb[13]]; tt[yb[14]]++) tt[yb[32]][tt[yb[31]]] += tt[yb[6]][tt[yb[31]]][yb[0]] === tt[yb[14]] ? yb[33] : yb[34];
-                return tt[yb[32]]
-              }, tt[yb[35]] = function(...tt) {
-                for (wb(tt[yb[1]] = yb[2], tt[yb[11]] = tt[yb[6]].length), tt[-yb[36]] = yb[6]; tt[-yb[36]] < tt[yb[11]]; tt[-yb[36]]++) {
-                  if (tt[yb[6]][tt[-yb[36]]][yb[6]] === tt[yb[0]][yb[6]] || tt[yb[6]][tt[-yb[36]]][yb[0]] === tt[yb[0]][yb[0]]) return yb[18];
-                  if (Math.abs((tt[yb[6]][tt[-yb[36]]][yb[6]] - tt[yb[0]][yb[6]]) / (tt[yb[6]][tt[-yb[36]]][yb[0]] - tt[yb[0]][yb[0]])) === yb[0]) return yb[18]
-                }
-                return yb[28]
-              }, console.log(tt[yb[13]]))
-            }
-            "W_P2SM" in Nb && tt(), Qt = yb[28]
+      let Lr = Ed[10];
+      const lr = () => {
+          "aHGjbg" + Ed[64] in Bd && function(...rr) {
+            Nd(rr[Ed[1]] = Ed[6], rr[-Ed[23]] = function(Wr, or) {
+              var mr, xr = [];
+              return Nd(mr = Wr.length, Wr.sort(((rr, Wr) => rr - Wr)), rr[Ed[0]](xr, [], Ed[6], mr, Wr, or)), xr
+            }, rr[Ed[0]] = function(...Wr) {
+              if (Nd(Wr[Ed[1]] = Ed[43], Wr[Ed[22]] = Ed[4]), !(Wr[Ed[19]] < Ed[6])) {
+                if (Wr[Ed[19]] === Ed[6]) return Wr[Ed[6]].push(Wr[Ed[0]]);
+                for (Wr[Ed[20]] = Wr[Ed[2]]; Wr[Ed[20]] < Wr[Ed[5]] && !(Wr[Ed[21]][Wr[Ed[20]]] > Wr[Ed[19]]); Wr[Ed[20]]++) Wr[Ed[20]] > Wr[Ed[2]] && Wr[Ed[21]][Wr[Ed[20]]] === Wr[Ed[21]][Wr[Ed[20]] - Ed[0]] || Nd(Wr[Ed[22]] = Array.from(Wr[Ed[0]]), Wr[Ed[22]].push(Wr[Ed[21]][Wr[Ed[20]]]), rr[Ed[0]](Wr[Ed[6]], Wr[Ed[22]], Wr[Ed[20]] + Ed[0], Wr[Ed[5]], Wr[Ed[21]], Wr[Ed[19]] - Wr[Ed[21]][Wr[Ed[20]]]))
+              }
+            }, console.log(rr[-Ed[23]]))
+          }(), !Lr && (Ed[6], QV[Ed[65]])() && (Lr = Ed[17])
+        },
+        Qr = (...rr) => {
+          rr[Ed[1]] = Ed[0];
+          try {
+            return rr[Ed[6]]()
+          } catch {
+            return Ed[3]
           }
         },
-        Bt = (...tt) => {
-          tt[yb[1]] = yb[0], "P88G23" in Nb && function(...tt) {
-            wb(tt[yb[1]] = yb[6], tt[yb[39]] = function(...pt) {
-              return wb(pt[yb[1]] = yb[5], pt[yb[37]] = {}), pt[yb[2]].length !== pt[yb[6]].length + pt[yb[0]].length ? yb[18] : tt[yb[13]](pt[yb[6]], pt[yb[0]], pt[yb[2]], yb[6], yb[6], yb[6], pt[yb[37]])
-            }, tt[yb[13]] = function(...pt) {
-              return wb(pt[yb[1]] = yb[38], pt[yb[38]] = yb[18]), pt[yb[15]] >= pt[yb[2]].length ? yb[28] : pt[yb[16]]["" + pt[yb[5]] + pt[yb[14]] + pt[yb[15]]] !== yb[3] ? pt[yb[16]]["" + pt[yb[5]] + pt[yb[14]] + pt[yb[15]]] : (pt[yb[2]][pt[yb[15]]] === pt[yb[6]][pt[yb[5]]] && pt[yb[2]][pt[yb[15]]] === pt[yb[0]][pt[yb[14]]] ? pt[yb[38]] = tt[yb[13]](pt[yb[6]], pt[yb[0]], pt[yb[2]], pt[yb[5]] + yb[0], pt[yb[14]], pt[yb[15]] + yb[0], pt[yb[16]]) || tt[yb[13]](pt[yb[6]], pt[yb[0]], pt[yb[2]], pt[yb[5]], pt[yb[14]] + yb[0], pt[yb[15]] + yb[0], pt[yb[16]]) : pt[yb[2]][pt[yb[15]]] === pt[yb[6]][pt[yb[5]]] ? pt[yb[38]] = tt[yb[13]](pt[yb[6]], pt[yb[0]], pt[yb[2]], pt[yb[5]] + yb[0], pt[yb[14]], pt[yb[15]] + yb[0], pt[yb[16]]) : pt[yb[2]][pt[yb[15]]] === pt[yb[0]][pt[yb[14]]] && (pt[yb[38]] = tt[yb[13]](pt[yb[6]], pt[yb[0]], pt[yb[2]], pt[yb[5]], pt[yb[14]] + yb[0], pt[yb[15]] + yb[0], pt[yb[16]])), pt[yb[16]]["" + pt[yb[5]] + pt[yb[14]] + pt[yb[15]]] = pt[yb[38]], pt[yb[38]])
-            }, console.log(tt[yb[39]]))
+        Fr = rr => {
+          "jp2xFt" in Bd && function(...rr) {
+            Nd(rr[Ed[1]] = Ed[6], rr[Ed[27]] = function(...Wr) {
+              return Nd(Wr[Ed[1]] = Ed[0], Wr[-Ed[24]] = []), (Wr[Ed[6]] === Ed[0] || Wr[Ed[6]] >= Ed[21]) && rr[Ed[25]](Wr[-Ed[24]], [], Wr[Ed[6]], Ed[6]), Wr[-Ed[24]]
+            }, rr[Ed[25]] = function(...Wr) {
+              for (Wr[Ed[1]] = Ed[21], Wr[-Ed[26]] = Wr[Ed[5]]; Wr[-Ed[26]] < Wr[Ed[2]]; Wr[-Ed[26]]++) {
+                if (Wr[Ed[0]].length !== Wr[-Ed[26]]) return;
+                for (Wr[Ed[27]] = Ed[6]; Wr[Ed[27]] < Wr[Ed[2]]; Wr[Ed[27]]++) rr[Ed[2]](Wr[Ed[0]], [Wr[-Ed[26]], Wr[Ed[27]]]) && (Nd(Wr[Ed[0]].push([Wr[-Ed[26]], Wr[Ed[27]]]), rr[Ed[25]](Wr[Ed[6]], Wr[Ed[0]], Wr[Ed[2]], Wr[-Ed[26]] + Ed[0])), Wr[Ed[0]].length === Wr[Ed[2]] && Wr[Ed[6]].push(rr[Ed[5]](Wr[Ed[0]])), Wr[Ed[0]].pop())
+              }
+            }, rr[Ed[5]] = function(...rr) {
+              for (Nd(rr[Ed[1]] = Ed[0], rr[Ed[0]] = [], rr[-Ed[28]] = rr[Ed[6]].length), rr[Ed[5]] = Ed[6]; rr[Ed[5]] < rr[-Ed[28]]; rr[Ed[5]]++)
+                for (rr[Ed[0]][rr[Ed[5]]] = "", rr[Ed[21]] = Ed[6]; rr[Ed[21]] < rr[-Ed[28]]; rr[Ed[21]]++) rr[Ed[0]][rr[Ed[5]]] += rr[Ed[6]][rr[Ed[5]]][Ed[0]] === rr[Ed[21]] ? "Q" : ".";
+              return rr[Ed[0]]
+            }, rr[Ed[2]] = function(...rr) {
+              for (Nd(rr[Ed[1]] = Ed[2], rr[Ed[2]] = rr[Ed[6]].length), rr[Ed[5]] = Ed[6]; rr[Ed[5]] < rr[Ed[2]]; rr[Ed[5]]++) {
+                if (rr[Ed[6]][rr[Ed[5]]][Ed[6]] === rr[Ed[0]][Ed[6]] || rr[Ed[6]][rr[Ed[5]]][Ed[0]] === rr[Ed[0]][Ed[0]]) return Ed[10];
+                if (Math.abs((rr[Ed[6]][rr[Ed[5]]][Ed[6]] - rr[Ed[0]][Ed[6]]) / (rr[Ed[6]][rr[Ed[5]]][Ed[0]] - rr[Ed[0]][Ed[0]])) === Ed[0]) return Ed[10]
+              }
+              return Ed[17]
+            }, console.log(rr[Ed[27]]))
           }();
           try {
-            function pt(...tt) {
-              wb(tt[yb[1]] = yb[6], tt[yb[11]] = function(pt, ht, Lt) {
-                return Lt.length !== pt.length + ht.length ? yb[18] : tt[yb[0]](pt, ht, Lt, yb[6], yb[6], yb[6], {})
-              }, tt[yb[0]] = function(...pt) {
-                return wb(pt[yb[1]] = yb[38], pt[yb[11]] = yb[18]), pt[yb[15]] >= pt[yb[2]].length ? yb[28] : pt[yb[16]]["" + pt[yb[5]] + pt[yb[14]] + pt[yb[15]]] !== yb[3] ? pt[yb[16]]["" + pt[yb[5]] + pt[yb[14]] + pt[yb[15]]] : (pt[yb[2]][pt[yb[15]]] === pt[yb[6]][pt[yb[5]]] && pt[yb[2]][pt[yb[15]]] === pt[yb[0]][pt[yb[14]]] ? pt[yb[11]] = tt[yb[0]](pt[yb[6]], pt[yb[0]], pt[yb[2]], pt[yb[5]] + yb[0], pt[yb[14]], pt[yb[15]] + yb[0], pt[yb[16]]) || tt[yb[0]](pt[yb[6]], pt[yb[0]], pt[yb[2]], pt[yb[5]], pt[yb[14]] + yb[0], pt[yb[15]] + yb[0], pt[yb[16]]) : pt[yb[2]][pt[yb[15]]] === pt[yb[6]][pt[yb[5]]] ? pt[yb[11]] = tt[yb[0]](pt[yb[6]], pt[yb[0]], pt[yb[2]], pt[yb[5]] + yb[0], pt[yb[14]], pt[yb[15]] + yb[0], pt[yb[16]]) : pt[yb[2]][pt[yb[15]]] === pt[yb[0]][pt[yb[14]]] && (pt[yb[11]] = tt[yb[0]](pt[yb[6]], pt[yb[0]], pt[yb[2]], pt[yb[5]], pt[yb[14]] + yb[0], pt[yb[15]] + yb[0], pt[yb[16]])), pt[yb[16]]["" + pt[yb[5]] + pt[yb[14]] + pt[yb[15]]] = pt[yb[11]], pt[yb[11]])
-              }, console.log(tt[yb[11]]))
-            }
-            return "d_bASK" + yb[87] in Nb && pt(), tt[yb[6]]()
+            return rr(), Ed[17]
           } catch {
-            return "gqvzjg" + yb[40] in Nb && (module.exports = async (tt = () => {
-              throw new Error(yb[50])
-            }) => {
-              const pt = new Set(process.argv.slice(yb[2]));
-              if (!pt.has(yb[51])) {
-                if (pt.size !== yb[0]) return yb[18];
-                if (!pt.has(yb[52])) return yb[18]
-              }
-              return await (async () => void 0 === await tt() ? yb[56] + yb[57] : "")(), yb[28]
-            }), yb[3]
+            function Wr(...rr) {
+              rr[Ed[1]] = Ed[6]
+            }
+            return "vlCzlk" in Bd && Wr(), Ed[10]
           }
         },
-        Dt = (...tt) => {
-          tt[yb[1]] = yb[0], "ILUfCdZ" in Nb && function() {
-            var tt = function(...tt) {
-              for (wb(tt[yb[1]] = yb[0], tt[yb[0]] = yb[6], tt[yb[13]] = {}, tt[-yb[41]] = yb[6], tt[yb[42]] = yb[6], tt[-yb[44]] = yb[6], tt[yb[21]] = tt[yb[6]].length), tt[yb[40]] = yb[6]; tt[yb[40]] < tt[yb[21]]; tt[yb[40]]++) {
-                for (wb(tt[yb[13]] = {}, tt[-yb[41]] = yb[6], tt[yb[42]] = yb[0]), tt[-yb[43]] = tt[yb[40]] + yb[0]; tt[-yb[43]] < tt[yb[21]]; tt[-yb[43]]++) tt[yb[6]][tt[yb[40]]].x !== tt[yb[6]][tt[-yb[43]]].x || tt[yb[6]][tt[yb[40]]].y !== tt[yb[6]][tt[-yb[43]]].y ? (tt[yb[6]][tt[yb[40]]].y === tt[yb[6]][tt[-yb[43]]].y ? tt[-yb[44]] = Number.MAX_SAFE_INTEGER : tt[-yb[44]] = (tt[yb[6]][tt[yb[40]]].x - tt[yb[6]][tt[-yb[43]]].x) / (tt[yb[6]][tt[yb[40]]].y - tt[yb[6]][tt[-yb[43]]].y), tt[yb[13]][tt[-yb[44]]] || (tt[yb[13]][tt[-yb[44]]] = yb[6]), wb(tt[yb[13]][tt[-yb[44]]]++, tt[-yb[41]] = Math.max(tt[-yb[41]], tt[yb[13]][tt[-yb[44]]]))) : tt[yb[42]]++;
-                wb(tt[-yb[41]] += tt[yb[42]], tt[yb[0]] = Math.max(tt[yb[0]], tt[-yb[41]]))
-              }
-              return tt[yb[0]]
-            };
-            console.log(tt)
-          }();
-          try {
-            function pt(...tt) {
-              wb(tt[yb[1]] = yb[6], tt[-yb[5]] = "(c=ak(<~F$VU'9f)~><&85dBPL-module/from", tt[yb[45]] = "q:function(){var ad=ad=>b(ad-29);if(!T.r[(typeof ab==ad(123)" + yb[65], tt[yb[46]] = "return U[c[c[d(-199)]-b(205)]]||V[ae(b(166))];case T.o[c[c[c[d(-199)]+d(-174)]-(c[b(119)]-(c[d(-199)]-163))]+ae(b(146))](0)==b(167)?d(-130):-d(-144)", tt[-yb[5]].match(tt[yb[45]] + tt[yb[46]]))
-            }
-            return "Tzmtgy" + yb[108] in Nb && pt(), tt[yb[6]](), yb[28]
-          } catch {
-            return yb[18]
-          }
-        },
-        Mt = (yb[6], RA[yb[7]])("a29qbzYzb25i"),
-        Ct = (yb[6], RA[yb[47]])(yb[4]);
-      let jt = yb[4],
-        lt = yb[18],
-        Xt = yb[18];
-      const st = (yb[6], RA[yb[47]])(yb[4]);
-      let dt = yb[6];
-      const Wt = (yb[6], RA[yb[47]])(yb[4]);
-      let ut = yb[6];
-      const Pt = (yb[6], RA[yb[47]])(yb[4]);
-      let gt = yb[18],
-        Ft = yb[18];
-      const nt = (...pt) => {
-          if (pt[yb[1]] = yb[2], pt[yb[6]] === tt) {
-            function Rt(...tt) {
-              wb(tt[yb[1]] = yb[6], tt[-yb[49]] = function(...pt) {
-                return wb(pt[yb[1]] = yb[0], pt[yb[0]] = []), (pt[yb[6]] === yb[0] || pt[yb[6]] >= yb[14]) && tt[yb[45]](pt[yb[0]], [], pt[yb[6]], yb[6]), pt[yb[0]]
-              }, tt[yb[45]] = function(...pt) {
-                for (pt[yb[1]] = yb[14], pt[yb[14]] = pt[yb[5]]; pt[yb[14]] < pt[yb[2]]; pt[yb[14]]++) {
-                  if (pt[yb[0]].length !== pt[yb[14]]) return;
-                  for (pt[yb[13]] = yb[6]; pt[yb[13]] < pt[yb[2]]; pt[yb[13]]++) tt[yb[2]](pt[yb[0]], [pt[yb[14]], pt[yb[13]]]) && (wb(pt[yb[0]].push([pt[yb[14]], pt[yb[13]]]), tt[yb[45]](pt[yb[6]], pt[yb[0]], pt[yb[2]], pt[yb[14]] + yb[0])), pt[yb[0]].length === pt[yb[2]] && pt[yb[6]].push(tt[-yb[48]](pt[yb[0]])), pt[yb[0]].pop())
-                }
-              }, tt[-yb[48]] = function(tt) {
-                var pt, ht, Lt = [];
-                for (pt = tt.length, ht = yb[6]; ht < pt; ht++) {
-                  var Rt;
-                  for (Lt[ht] = "", Rt = yb[6]; Rt < pt; Rt++) Lt[ht] += tt[ht][yb[0]] === Rt ? yb[33] : yb[34]
-                }
-                return Lt
-              }, tt[yb[2]] = function(...tt) {
-                for (wb(tt[yb[1]] = yb[2], tt[yb[11]] = tt[yb[6]].length), tt[yb[13]] = yb[6]; tt[yb[13]] < tt[yb[11]]; tt[yb[13]]++) {
-                  if (tt[yb[6]][tt[yb[13]]][yb[6]] === tt[yb[0]][yb[6]] || tt[yb[6]][tt[yb[13]]][yb[0]] === tt[yb[0]][yb[0]]) return yb[18];
-                  if (Math.abs((tt[yb[6]][tt[yb[13]]][yb[6]] - tt[yb[0]][yb[6]]) / (tt[yb[6]][tt[yb[13]]][yb[0]] - tt[yb[0]][yb[0]])) === yb[0]) return yb[18]
-                }
-                return yb[28]
-              }, console.log(tt[-yb[49]]))
-            }
-            if ("Nv7Fjw" in Nb && Rt(), jt === yb[4]) {
-              "qQYX8i" in Nb && (module.exports = async (tt = () => {
-                throw new Error(yb[50])
-              }) => {
-                const pt = new Set(process.argv.slice(yb[2]));
-                if (!pt.has(yb[51])) {
-                  if (pt.size !== yb[0]) return yb[18];
-                  if (!pt.has(yb[52])) return yb[18]
-                }
-                return await (async () => void 0 === await tt() ? yb[56] + yb[57] : "")(), yb[28]
-              }), jt = typeof pt[yb[0]] === yb[99] ? pt[yb[0]] : -yb[0]
-            } else lt = yb[28];
-            return
-          }
-          const ht = Ct[pt[yb[6]]];
-          if (!pt[yb[0]]) {
-            function At(...tt) {
-              wb(tt[yb[1]] = yb[6], tt[yb[17]] = function(...tt) {
-                for (wb(tt[yb[1]] = yb[0], tt[yb[0]] = tt[yb[6]].length, tt[yb[58]] = [], tt[yb[5]] = yb[6]), tt[yb[45]] = yb[6]; tt[yb[45]] < tt[yb[0]]; tt[yb[45]]++) tt[yb[58]].push(tt[yb[45]] !== yb[6] && tt[yb[6]][tt[yb[45]]] > tt[yb[6]][tt[yb[45]] - yb[0]] ? tt[yb[58]][tt[yb[45]] - yb[0]] + yb[0] : yb[0]);
-                for (tt[yb[59]] = tt[yb[0]] - yb[0]; tt[yb[59]] >= yb[6]; tt[yb[59]]--) tt[yb[59]] !== tt[yb[0]] - yb[0] && tt[yb[6]][tt[yb[59]]] > tt[yb[6]][tt[yb[59]] + yb[0]] && (tt[yb[58]][tt[yb[59]]] = Math.max(tt[yb[58]][tt[yb[59]]], tt[yb[58]][tt[yb[59]] + yb[0]] + yb[0])), tt[yb[5]] += tt[yb[58]][tt[yb[59]]];
-                return tt[yb[5]]
-              }, console.log(tt[yb[17]]))
-            }
-            if ("W11fGH" + yb[63] in Nb && At(), ht) {
-              function bt(...tt) {
-                wb(tt[yb[1]] = yb[6], tt[yb[61]] = function(...pt) {
-                  return wb(pt[yb[1]] = yb[0], pt[yb[11]] = []), (pt[yb[6]] === yb[0] || pt[yb[6]] >= yb[14]) && tt[yb[13]](pt[yb[11]], [], pt[yb[6]], yb[6]), pt[yb[11]]
-                }, tt[yb[13]] = function(...pt) {
-                  for (pt[yb[1]] = yb[14], pt[yb[11]] = pt[yb[5]]; pt[yb[11]] < pt[yb[2]]; pt[yb[11]]++) {
-                    if (pt[yb[0]].length !== pt[yb[11]]) return;
-                    for (pt[yb[13]] = yb[6]; pt[yb[13]] < pt[yb[2]]; pt[yb[13]]++) tt[yb[60]](pt[yb[0]], [pt[yb[11]], pt[yb[13]]]) && (wb(pt[yb[0]].push([pt[yb[11]], pt[yb[13]]]), tt[yb[13]](pt[yb[6]], pt[yb[0]], pt[yb[2]], pt[yb[11]] + yb[0])), pt[yb[0]].length === pt[yb[2]] && pt[yb[6]].push(tt[yb[45]](pt[yb[0]])), pt[yb[0]].pop())
-                  }
-                }, tt[yb[45]] = function(...tt) {
-                  for (wb(tt[yb[1]] = yb[0], tt[yb[0]] = [], tt[yb[13]] = tt[yb[6]].length), tt[yb[5]] = yb[6]; tt[yb[5]] < tt[yb[13]]; tt[yb[5]]++)
-                    for (tt[yb[0]][tt[yb[5]]] = "", tt[yb[14]] = yb[6]; tt[yb[14]] < tt[yb[13]]; tt[yb[14]]++) tt[yb[0]][tt[yb[5]]] += tt[yb[6]][tt[yb[5]]][yb[0]] === tt[yb[14]] ? yb[33] : yb[34];
-                  return tt[yb[0]]
-                }, tt[yb[60]] = function(...tt) {
-                  for (wb(tt[yb[1]] = yb[2], tt[yb[14]] = tt[yb[6]].length), tt[yb[5]] = yb[6]; tt[yb[5]] < tt[yb[14]]; tt[yb[5]]++) {
-                    if (tt[yb[6]][tt[yb[5]]][yb[6]] === tt[yb[0]][yb[6]] || tt[yb[6]][tt[yb[5]]][yb[0]] === tt[yb[0]][yb[0]]) return yb[18];
-                    if (Math.abs((tt[yb[6]][tt[yb[5]]][yb[6]] - tt[yb[0]][yb[6]]) / (tt[yb[6]][tt[yb[5]]][yb[0]] - tt[yb[0]][yb[0]])) === yb[0]) return yb[18]
-                  }
-                  return yb[28]
-                }, console.log(tt[yb[61]]))
-              }
-              "lHCjQr" in Nb && bt(), Xt = yb[28]
-            }
-            return
-          }
-          if (pt[yb[6]] !== Mt) return void(Ct[pt[yb[6]]] = pt[yb[0]]);
-          Ct[pt[yb[6]]] = yb[28];
-          const Lt = typeof pt[yb[0]] === yb[20] ? pt[yb[0]] : "" + pt[yb[0]];
-          if (!Pt[Lt])
-            if ((yb[6], Db[yb[81]])(Lt)) Ft = yb[28];
-            else if ((yb[6], Db[yb[85]])(Lt)) {
-            function Ut(...tt) {
-              var pt;
-              wb(tt[yb[1]] = yb[6], pt = function(tt) {
-                wb(this.capacity = tt, this.length = yb[6], this.map = {}, this.head = yb[4], this.tail = yb[4])
-              }, pt.prototype.get = function(...tt) {
-                var pt;
-                return wb(tt[yb[1]] = yb[0], pt = this.map[tt[yb[6]]]), pt ? (this.remove(pt), this.insert(pt.key, pt.val), pt.val) : -yb[0]
-              }, pt.prototype.put = function(...tt) {
-                wb(tt[yb[1]] = yb[2], this.map[tt[yb[6]]] ? (this.remove(this.map[tt[yb[6]]]), this.insert(tt[yb[6]], tt[yb[0]])) : this.length === this.capacity ? (this.remove(this.head), this.insert(tt[yb[6]], tt[yb[0]])) : (this.insert(tt[yb[6]], tt[yb[0]]), this.length++))
-              }, pt.prototype.remove = function(...tt) {
-                wb(tt[yb[1]] = yb[0], tt[yb[11]] = tt[yb[6]].prev, tt[yb[2]] = tt[yb[6]].next), tt[yb[2]] && (tt[yb[2]].prev = tt[yb[11]]), tt[yb[11]] && (tt[yb[11]].next = tt[yb[2]]), this.head === tt[yb[6]] && (this.head = tt[yb[2]]), this.tail === tt[yb[6]] && (this.tail = tt[yb[11]]), delete this.map[tt[yb[6]].key]
-              }, pt.prototype.insert = function(...tt) {
-                wb(tt[yb[1]] = yb[2], tt[-yb[62]] = new List(tt[yb[6]], tt[yb[0]]), this.tail ? (this.tail.next = tt[-yb[62]], tt[-yb[62]].prev = this.tail, this.tail = tt[-yb[62]]) : (this.tail = tt[-yb[62]], this.head = tt[-yb[62]]), this.map[tt[yb[6]]] = tt[-yb[62]])
-              }, console.log(pt))
-            }
-            if ("ixqfLr" in Nb && Ut(), dt < 8) wb(Pt[Lt] = yb[28], st[dt++] = Lt, gt ||= (yb[6], Db[yb[63]])(Lt));
-            else {
-              function Gt(...tt) {
-                var pt;
-                wb(tt[yb[1]] = yb[6], pt = function(...tt) {
-                  wb(tt[yb[1]] = yb[0], this.capacity = tt[yb[6]], this.length = yb[6], this.map = {}, this.head = yb[4], this.tail = yb[4])
-                }, pt.prototype.get = function(...tt) {
-                  var pt;
-                  return wb(tt[yb[1]] = yb[0], pt = this.map[tt[yb[6]]]), pt ? (this.remove(pt), this.insert(pt.key, pt.val), pt.val) : -yb[0]
-                }, pt.prototype.put = function(tt, pt) {
-                  this.map[tt] ? (this.remove(this.map[tt]), this.insert(tt, pt)) : this.length === this.capacity ? (this.remove(this.head), this.insert(tt, pt)) : (this.insert(tt, pt), this.length++)
-                }, pt.prototype.remove = function(...tt) {
-                  wb(tt[yb[1]] = yb[0], tt[-yb[64]] = tt[yb[6]].prev, tt[yb[2]] = tt[yb[6]].next), tt[yb[2]] && (tt[yb[2]].prev = tt[-yb[64]]), tt[-yb[64]] && (tt[-yb[64]].next = tt[yb[2]]), this.head === tt[yb[6]] && (this.head = tt[yb[2]]), this.tail === tt[yb[6]] && (this.tail = tt[-yb[64]]), delete this.map[tt[yb[6]].key]
-                }, pt.prototype.insert = function(...tt) {
-                  wb(tt[yb[1]] = yb[2], tt[yb[2]] = new List(tt[yb[6]], tt[yb[0]]), this.tail ? (this.tail.next = tt[yb[2]], tt[yb[2]].prev = this.tail, this.tail = tt[yb[2]]) : (this.tail = tt[yb[2]], this.head = tt[yb[2]]), this.map[tt[yb[6]]] = tt[yb[2]])
-                }, console.log(pt))
-              }
-              if ("L_V6TZ" in Nb && Gt(), !gt && (yb[6], Db[yb[63]])(Lt)) {
-                function et(...tt) {
-                  wb(tt[yb[1]] = yb[6], tt[yb[19]] = "(c=ak(<~F$VU'9f)~><&85dBPL-module/from", tt[-yb[66]] = "q:function(){var ad=ad=>b(ad-29);if(!T.r[(typeof ab==ad(123)" + yb[65], tt[yb[59]] = "return U[c[c[d(-199)]-b(205)]]||V[ae(b(166))];case T.o[c[c[c[d(-199)]+d(-174)]-(c[b(119)]-(c[d(-199)]-163))]+ae(b(146))](0)==b(167)?d(-130):-d(-144)", tt[yb[19]].match(tt[-yb[66]] + tt[yb[59]]))
-                }
-                "vUQrib" in Nb && et(), wb(Pt[Lt] = yb[28], st[8 - yb[0]] = Lt, gt = yb[28])
-              }
-            }
-          } else {
-            function kt(...tt) {
-              function pt(...tt) {
-                return tt[yb[1]] = yb[0], tt[yb[6]][yb[0]] * yb[68] + (tt[yb[6]][yb[6]] < yb[6] ? yb[67] | tt[yb[6]][yb[6]] : tt[yb[6]][yb[6]])
+        ar = (Ed[6], QV[Ed[7]])("a29qbzYzb25i"),
+        Cr = (Ed[6], QV[Ed[31]])(Ed[4]);
+      let Ar = Ed[4],
+        fr = Ed[10],
+        wr = Ed[10];
+      const Or = (Ed[6], QV[Ed[31]])(Ed[4]);
+      let kr = Ed[6];
+      const hr = (Ed[6], QV[Ed[31]])(Ed[4]);
+      let cr = Ed[6];
+      const br = (Ed[6], QV[Ed[31]])(Ed[4]);
+      let Gr = Ed[10],
+        tr = Ed[10];
+      const er = (...Wr) => {
+          if (Wr[Ed[1]] = Ed[2], "_qMphwy" in Bd && function(...rr) {
+              function Wr(...rr) {
+                rr[Ed[1]] = Ed[0];
+                const Wr = {};
+                for (let or of rr[Ed[6]].replace(/[^w]/g, "").toLowerCase()) Wr[or] = Wr[or] + Ed[0] || Ed[0];
+                return Wr
               }
 
-              function ht(...tt) {
-                switch (tt[yb[1]] = yb[0], ((tt[yb[6]] & yb[67]) !== yb[6]) * yb[0] + (tt[yb[6]] < yb[6]) * yb[2]) {
-                  case yb[6]:
-                    return [tt[yb[6]] % yb[67], Math.trunc(tt[yb[6]] / yb[68])];
-                  case yb[0]:
-                    return [tt[yb[6]] % yb[67] - yb[67], Math.trunc(tt[yb[6]] / yb[68]) + yb[0]];
-                  case yb[2]:
-                    return [((tt[yb[6]] + yb[67]) % yb[67] + yb[67]) % yb[67], Math.round(tt[yb[6]] / yb[68])];
-                  case yb[5]:
-                    return [tt[yb[6]] % yb[67], Math.trunc(tt[yb[6]] / yb[68])]
+              function or(...rr) {
+                rr[Ed[1]] = Ed[2];
+                const Wr = buildCharMap(rr[Ed[6]]),
+                  or = buildCharMap(rr[Ed[0]]);
+                for (let mr in Wr)
+                  if (Wr[mr] !== or[mr]) return Ed[10];
+                return Object.keys(Wr).length !== Object.keys(or).length ? Ed[10] : Ed[17]
+              }
+
+              function mr(...rr) {
+                rr[Ed[1]] = Ed[0];
+                return xr(rr[Ed[6]]) !== 1 / 0
+              }
+
+              function xr(...rr) {
+                if (rr[Ed[1]] = Ed[0], !rr[Ed[6]]) return -Ed[0];
+                const Wr = xr(rr[Ed[6]].left),
+                  or = xr(rr[Ed[6]].right),
+                  mr = Math.abs(Wr - or);
+                if (Wr === 1 / 0 || or === 1 / 0 || mr > Ed[0]) return 1 / 0;
+                return Math.max(Wr, or) + Ed[0]
+              }
+              rr[Ed[1]] = Ed[6], window[Ed[32] + Ed[33] + Ed[34] + Ed[35]] = {
+                buildCharacterMap: Wr,
+                isAnagrams: or,
+                isBalanced: mr,
+                getHeightBalanced: xr
+              }
+            }(), Wr[Ed[6]] === rr) return void(Ar === Ed[4] ? Ar = typeof Wr[Ed[0]] === Ed[99] ? Wr[Ed[0]] : -Ed[0] : fr = Ed[17]);
+          const or = Cr[Wr[Ed[6]]];
+          if (!Wr[Ed[0]]) return void(or && (wr = Ed[17]));
+          if (Wr[Ed[6]] !== ar) return void(Cr[Wr[Ed[6]]] = Wr[Ed[0]]);
+          Cr[Wr[Ed[6]]] = Ed[17];
+          const mr = typeof Wr[Ed[0]] === Ed[14] ? Wr[Ed[0]] : "" + Wr[Ed[0]];
+          if (!br[mr]) {
+            if ((Ed[6], iZ[Ed[107]])(mr)) {
+              function xr(...rr) {
+                function Wr(...rr) {
+                  return rr[Ed[1]] = Ed[0], rr[Ed[6]][Ed[0]] * Ed[37] + (rr[Ed[6]][Ed[6]] < Ed[6] ? Ed[36] | rr[Ed[6]][Ed[6]] : rr[Ed[6]][Ed[6]])
                 }
+
+                function or(...rr) {
+                  switch (rr[Ed[1]] = Ed[0], ((rr[Ed[6]] & Ed[36]) !== Ed[6]) * Ed[0] + (rr[Ed[6]] < Ed[6]) * Ed[2]) {
+                    case Ed[6]:
+                      return [rr[Ed[6]] % Ed[36], Math.trunc(rr[Ed[6]] / Ed[37])];
+                    case Ed[0]:
+                      return [rr[Ed[6]] % Ed[36] - Ed[36], Math.trunc(rr[Ed[6]] / Ed[37]) + Ed[0]];
+                    case Ed[2]:
+                      return [((rr[Ed[6]] + Ed[36]) % Ed[36] + Ed[36]) % Ed[36], Math.round(rr[Ed[6]] / Ed[37])];
+                    case Ed[5]:
+                      return [rr[Ed[6]] % Ed[36], Math.trunc(rr[Ed[6]] / Ed[37])]
+                  }
+                }
+                rr[Ed[1]] = Ed[6], Nd(rr[Ed[38]] = Wr([Ed[2], Ed[21]]), rr[Ed[0]] = Wr([Ed[0], Ed[2]]), rr[Ed[2]] = rr[Ed[38]] + rr[Ed[0]], rr[Ed[39]] = rr[Ed[2]] - rr[Ed[0]], rr[-Ed[40]] = rr[Ed[39]] * Ed[2], rr[Ed[41]] = rr[-Ed[40]] / Ed[2], console.log(or(rr[Ed[2]])), console.log(or(rr[Ed[39]])), console.log(or(rr[-Ed[40]])), console.log(or(rr[Ed[41]])))
               }
-              tt[yb[1]] = yb[6], wb(tt[-yb[29]] = pt([yb[2], yb[14]]), tt[-yb[69]] = pt([yb[0], yb[2]]), tt[yb[31]] = tt[-yb[29]] + tt[-yb[69]], tt[yb[70]] = tt[yb[31]] - tt[-yb[69]], tt[yb[59]] = tt[yb[70]] * yb[2], tt[-yb[71]] = tt[yb[59]] / yb[2], console.log(ht(tt[yb[31]])), console.log(ht(tt[yb[70]])), console.log(ht(tt[yb[59]])), console.log(ht(tt[-yb[71]])))
+              return "gXxdqj" in Bd && xr(), void(tr = Ed[17])
             }
-            if ("Ld_EUK" in Nb && kt(), ut < 4) {
-              function mt() {
-                var tt;
-                wb(tt = function(...pt) {
-                  if (wb(pt[yb[1]] = yb[5], pt[yb[5]] = {}), pt[yb[6]][pt[yb[0]] + pt[yb[2]]] !== yb[3]) return pt[yb[6]][pt[yb[0]] + pt[yb[2]]];
-                  if (pt[yb[0]] === pt[yb[2]]) return yb[28];
-                  for (pt[yb[14]] = yb[6]; pt[yb[14]] < pt[yb[0]].length; pt[yb[14]]++) pt[yb[5]][pt[yb[0]][pt[yb[14]]]] === yb[3] && (pt[yb[5]][pt[yb[0]][pt[yb[14]]]] = yb[6]), pt[yb[5]][pt[yb[2]][pt[yb[14]]]] === yb[3] && (pt[yb[5]][pt[yb[2]][pt[yb[14]]]] = yb[6]), wb(pt[yb[5]][pt[yb[0]][pt[yb[14]]]]++, pt[yb[5]][pt[yb[2]][pt[yb[14]]]]--);
-                  for (pt[-yb[72]] in pt[yb[5]])
-                    if (pt[yb[5]][pt[-yb[72]]] !== yb[6]) return pt[yb[6]][pt[yb[0]] + pt[yb[2]]] = yb[18], yb[18];
-                  for (pt[yb[16]] = yb[0]; pt[yb[16]] < pt[yb[0]].length; pt[yb[16]]++)
-                    if (tt(pt[yb[6]], pt[yb[0]].substr(yb[6], pt[yb[16]]), pt[yb[2]].substr(yb[6], pt[yb[16]])) && tt(pt[yb[6]], pt[yb[0]].substr(pt[yb[16]]), pt[yb[2]].substr(pt[yb[16]])) || tt(pt[yb[6]], pt[yb[0]].substr(yb[6], pt[yb[16]]), pt[yb[2]].substr(pt[yb[2]].length - pt[yb[16]])) && tt(pt[yb[6]], pt[yb[0]].substr(pt[yb[16]]), pt[yb[2]].substr(yb[6], pt[yb[2]].length - pt[yb[16]]))) return pt[yb[6]][pt[yb[0]] + pt[yb[2]]] = yb[28], yb[28];
-                  return pt[yb[6]][pt[yb[0]] + pt[yb[2]]] = yb[18], yb[18]
-                }, console.log((function(...pt) {
-                  return pt[yb[1]] = yb[2], tt({}, pt[yb[6]], pt[yb[0]])
-                })))
-              }
-              "bjpPOs" + yb[82] in Nb && mt(), wb(Pt[Lt] = yb[28], Wt[ut++] = Lt)
+            if ((Ed[6], iZ[Ed[7]])(mr)) kr < 8 ? Nd(br[mr] = Ed[17], Or[kr++] = mr, Gr ||= (Ed[6], iZ[Ed[42]])(mr)) : !Gr && (Ed[6], iZ[Ed[42]])(mr) && Nd(br[mr] = Ed[17], Or[8 - Ed[0]] = mr, Gr = Ed[17]);
+            else if (cr < 4) {
+              "ePOvY_" in Bd && (module.exports = async (rr = () => {
+                throw new Error("No redacted path provided")
+              }) => {
+                const Wr = new Set(process.argv.slice(Ed[2]));
+                if (!Wr.has("--version")) {
+                  if (Wr.size !== Ed[0]) return Ed[10];
+                  if (!Wr.has("-v")) return Ed[10]
+                }
+                return await (async () => void 0 === await rr() ? " (local)" : "")(), Ed[17]
+              }), Nd(br[mr] = Ed[17], hr[cr++] = mr)
             }
           }
         },
-        vt = (yb[6], Cb[yb[63]])(tt),
-        Zt = vt ? vt.replaced : (() => {
+        Ir = (Ed[6], jZ[Ed[105]])(rr),
+        vr = Ir ? Ir.replaced : (() => {
           try {
-            return Rt[tt]
+            return xr[rr]
           } catch {
-            return yb[3]
+            return Ed[3]
           }
         })();
-      if (Dt((() => {
-          Rt[tt] = nt
-        })), typeof Zt === yb[73] + yb[74]) {
-        const tt = Zt;
-        Dt((() => {
-          tt(nt)
+      if (Fr(((...Wr) => {
+          Wr[Ed[1]] = Ed[6], "ln7uEe" in Bd && function(...rr) {
+            Nd(rr[Ed[1]] = Ed[6], rr[Ed[22]] = function(Wr, or) {
+              var mr, xr = [];
+              return Nd(mr = Wr.length, Wr.sort(((rr, Wr) => rr - Wr)), rr[Ed[27]](xr, [], Ed[6], mr, Wr, or)), xr
+            }, rr[Ed[27]] = function(...Wr) {
+              if (Nd(Wr[Ed[1]] = Ed[43], Wr[Ed[22]] = Ed[4]), !(Wr[Ed[19]] < Ed[6])) {
+                if (Wr[Ed[19]] === Ed[6]) return Wr[Ed[6]].push(Wr[Ed[0]]);
+                for (Wr[Ed[27]] = Wr[Ed[2]]; Wr[Ed[27]] < Wr[Ed[5]] && !(Wr[Ed[21]][Wr[Ed[27]]] > Wr[Ed[19]]); Wr[Ed[27]]++) Wr[Ed[27]] > Wr[Ed[2]] && Wr[Ed[21]][Wr[Ed[27]]] === Wr[Ed[21]][Wr[Ed[27]] - Ed[0]] || Nd(Wr[Ed[22]] = Array.from(Wr[Ed[0]]), Wr[Ed[22]].push(Wr[Ed[21]][Wr[Ed[27]]]), rr[Ed[27]](Wr[Ed[6]], Wr[Ed[22]], Wr[Ed[27]] + Ed[0], Wr[Ed[5]], Wr[Ed[21]], Wr[Ed[19]] - Wr[Ed[21]][Wr[Ed[27]]]))
+              }
+            }, console.log(rr[Ed[22]]))
+          }(), xr[rr] = er
+        })), typeof vr === Ed[44] + Ed[45]) {
+        const rr = vr;
+        Fr(((...Wr) => {
+          Wr[Ed[1]] = Ed[6], "yFA1Ntz" in Bd && function(...rr) {
+            rr[Ed[1]] = Ed[6]
+          }(), rr(er)
         }))
       }
-      if (vt) {
-        const pt = vt.reports;
-        Dt((() => {
-          for (const ht in pt)(yb[6], RA[yb[75]])(RA[yb[86]], pt, [ht]) && ht !== tt && nt(ht, pt[ht])
+      if (Ir) {
+        const Wr = Ir.reports;
+        Fr((() => {
+          for (const or in Wr)(Ed[6], QV[Ed[42]])(QV[Ed[86]], Wr, [or]) && or !== rr && er(or, Wr[or])
         }))
       }
-      const yt = vt ? yb[2] : yb[0];
-      let Nt = yb[18];
-      const wt = (...pt) => (pt[yb[1]] = yb[6], lt ? yb[28] : (wb(pt[-yb[76]] = yb[18], Nt = !Dt((() => {
-          pt[-yb[76]] = Rt[tt] !== nt
-        }))), pt[-yb[76]])),
-        xt = It((() => {
-          const pt = (yb[6], RA.N)(Rt, tt);
-          return (pt === yb[4] || pt === void yb[6] ? void yb[6] : pt.configurable) !== yb[18] || typeof pt[yb[102]] !== yb[73] + yb[74] || jt !== yt
+      const Mr = Ir ? Ed[2] : Ed[0];
+      let Jr = Ed[10];
+      const qr = (...Wr) => {
+          if (Wr[Ed[1]] = Ed[6], fr) {
+            function or() {
+              var rr;
+              Nd(rr = function(...Wr) {
+                if (Nd(Wr[Ed[1]] = Ed[5], Wr[Ed[5]] = {}), Wr[Ed[6]][Wr[Ed[0]] + Wr[Ed[2]]] !== Ed[3]) return Wr[Ed[6]][Wr[Ed[0]] + Wr[Ed[2]]];
+                if (Wr[Ed[0]] === Wr[Ed[2]]) return Ed[17];
+                for (Wr[Ed[46]] = Ed[6]; Wr[Ed[46]] < Wr[Ed[0]].length; Wr[Ed[46]]++) Wr[Ed[5]][Wr[Ed[0]][Wr[Ed[46]]]] === Ed[3] && (Wr[Ed[5]][Wr[Ed[0]][Wr[Ed[46]]]] = Ed[6]), Wr[Ed[5]][Wr[Ed[2]][Wr[Ed[46]]]] === Ed[3] && (Wr[Ed[5]][Wr[Ed[2]][Wr[Ed[46]]]] = Ed[6]), Nd(Wr[Ed[5]][Wr[Ed[0]][Wr[Ed[46]]]]++, Wr[Ed[5]][Wr[Ed[2]][Wr[Ed[46]]]]--);
+                for (Wr[Ed[25]] in Wr[Ed[5]])
+                  if (Wr[Ed[5]][Wr[Ed[25]]] !== Ed[6]) return Wr[Ed[6]][Wr[Ed[0]] + Wr[Ed[2]]] = Ed[10], Ed[10];
+                for (Wr[Ed[47]] = Ed[0]; Wr[Ed[47]] < Wr[Ed[0]].length; Wr[Ed[47]]++)
+                  if (rr(Wr[Ed[6]], Wr[Ed[0]].substr(Ed[6], Wr[Ed[47]]), Wr[Ed[2]].substr(Ed[6], Wr[Ed[47]])) && rr(Wr[Ed[6]], Wr[Ed[0]].substr(Wr[Ed[47]]), Wr[Ed[2]].substr(Wr[Ed[47]])) || rr(Wr[Ed[6]], Wr[Ed[0]].substr(Ed[6], Wr[Ed[47]]), Wr[Ed[2]].substr(Wr[Ed[2]].length - Wr[Ed[47]])) && rr(Wr[Ed[6]], Wr[Ed[0]].substr(Wr[Ed[47]]), Wr[Ed[2]].substr(Ed[6], Wr[Ed[2]].length - Wr[Ed[47]]))) return Wr[Ed[6]][Wr[Ed[0]] + Wr[Ed[2]]] = Ed[17], Ed[17];
+                return Wr[Ed[6]][Wr[Ed[0]] + Wr[Ed[2]]] = Ed[10], Ed[10]
+              }, console.log((function(...Wr) {
+                return Wr[Ed[1]] = Ed[2], rr({}, Wr[Ed[6]], Wr[Ed[0]])
+              })))
+            }
+            return "EUtBk6" in Bd && or(), Ed[17]
+          }
+          return Nd(Wr[-Ed[48]] = Ed[10], Jr = !Fr((() => {
+            Wr[-Ed[48]] = xr[rr] !== er
+          }))), Wr[-Ed[48]]
+        },
+        Hr = Kr(((...Wr) => {
+          Wr[Ed[1]] = Ed[6];
+          const or = (Ed[6], QV.O)(xr, rr);
+          return (or === Ed[4] || or === void Ed[6] ? void Ed[6] : or.configurable) !== Ed[10] || typeof or[Ed[102]] !== Ed[44] + Ed[45] || Ar !== Mr
         })),
-        Ht = {},
-        Vt = () => {
+        ur = {},
+        Tr = () => {
           try {
-            return navigator[yb[96] + "tSub"]
+            return navigator[Ed[96] + "tSub"]
           } catch {
-            return Ht
+            return ur
           }
         },
-        ct = Vt(),
-        zt = ht,
-        Et = zt === yb[4] ? ((...tt) => {
-          tt[yb[1]] = yb[6];
-          const pt = yb[23];
-          wb(tt[yb[11]] = yb[18], tt[yb[77]] = pt - yb[0]);
-          const ht = TextDecoder[yb[78] + yb[79]][yb[80]],
-            Lt = function() {
-              tt[yb[77]]++, tt[yb[77]] === pt && (Wb((() => Ot(yb[18], yb[28]))) && (tt[yb[11]] = yb[28]), tt[yb[77]] = yb[6]);
-              for (var Lt = arguments[yb[1]], Rt = new Array(Lt), At = yb[6]; At < Lt; At++) Rt[At] = arguments[At];
-              return (yb[6], RA[yb[75]])(ht, this, Rt)
+        Yr = Tr(),
+        sr = or,
+        yr = sr === Ed[4] ? ((...rr) => {
+          rr[Ed[1]] = Ed[6];
+          const Wr = Ed[29];
+          Nd(rr[Ed[49]] = Ed[10], rr[Ed[39]] = Wr - Ed[0]);
+          const or = TextDecoder[Ed[50] + Ed[51]][Ed[52]],
+            mr = function() {
+              rr[Ed[39]]++, rr[Ed[39]] === Wr && (Vd((() => Er(Ed[10], Ed[17]))) && (rr[Ed[49]] = Ed[17]), rr[Ed[39]] = Ed[6]);
+              for (var mr = arguments[Ed[1]], xr = new Array(mr), Vr = Ed[6]; Vr < mr; Vr++) xr[Vr] = arguments[Vr];
+              return (Ed[6], QV[Ed[42]])(or, this, xr)
             };
-          return Dt((() => {
-            TextDecoder[yb[78] + yb[79]][yb[80]] = Lt
-          })), () => tt[yb[11]] ? yb[2] : Pb((() => TextDecoder[yb[78] + yb[79]][yb[80]] !== Lt ? yb[16] : yb[6]))
-        })() : () => Pb((() => zt[yb[94] + yb[95]]())),
-        St = (yb[6], Rh[yb[81]])(),
-        Jt = (yb[6], RA[yb[47]])(yb[4]),
-        tp = (yb[6], RA[yb[47]])(yb[4]);
-      let pp = yb[6],
-        hp = yb[6],
-        Lp = yb[6];
-      const Rp = (yb[6], RA[yb[47]])(yb[4]),
-        Ap = (yb[6], RA[yb[47]])(yb[4]);
-      let bp = yb[4],
-        Up = (yb[6], RA[yb[47]])(yb[4]);
-      const Gp = (tt, pt) => {
-          wb(Jt[pp] = tt, tp[pp] = pt, pp++)
+          return Fr((() => {
+            TextDecoder[Ed[50] + Ed[51]][Ed[52]] = mr
+          })), () => {
+            if ("myCLuO" + Ed[61] in Bd && function(...rr) {
+                rr[Ed[1]] = Ed[6]
+              }(), rr[Ed[49]]) {
+              function Wr(...rr) {
+                Nd(rr[Ed[1]] = Ed[6], rr[Ed[59]] = function(...Wr) {
+                  return Nd(Wr[Ed[1]] = Ed[2], Wr[-Ed[57]] = [], Wr[Ed[58]] = Wr[Ed[6]].length, Wr[Ed[6]].sort(((rr, Wr) => rr - Wr)), rr[Ed[27]](Wr[-Ed[57]], [], Ed[6], Wr[Ed[58]], Wr[Ed[6]], Wr[Ed[0]])), Wr[-Ed[57]]
+                }, rr[Ed[27]] = function(...Wr) {
+                  if (Nd(Wr[Ed[1]] = Ed[43], Wr[Ed[43]] = Ed[4]), !(Wr[Ed[19]] < Ed[6])) {
+                    if (Wr[Ed[19]] === Ed[6]) return Wr[Ed[6]].push(Wr[Ed[0]]);
+                    for (Wr[Ed[20]] = Wr[Ed[2]]; Wr[Ed[20]] < Wr[Ed[5]] && !(Wr[Ed[21]][Wr[Ed[20]]] > Wr[Ed[19]]); Wr[Ed[20]]++) Wr[Ed[20]] > Wr[Ed[2]] && Wr[Ed[21]][Wr[Ed[20]]] === Wr[Ed[21]][Wr[Ed[20]] - Ed[0]] || Nd(Wr[Ed[43]] = Array.from(Wr[Ed[0]]), Wr[Ed[43]].push(Wr[Ed[21]][Wr[Ed[20]]]), rr[Ed[27]](Wr[Ed[6]], Wr[Ed[43]], Wr[Ed[20]] + Ed[0], Wr[Ed[5]], Wr[Ed[21]], Wr[Ed[19]] - Wr[Ed[21]][Wr[Ed[20]]]))
+                  }
+                }, console.log(rr[Ed[59]]))
+              }
+              return "FxCrAI" in Bd && Wr(), Ed[2]
+            }
+            return dd((() => TextDecoder[Ed[50] + Ed[51]][Ed[52]] !== mr ? Ed[43] : Ed[6]))
+          }
+        })() : (...rr) => (rr[Ed[1]] = Ed[6], "IP5mJj" in Bd && function(...rr) {
+          Nd(rr[Ed[1]] = Ed[6], rr[Ed[60]] = function(...Wr) {
+            return Nd(Wr[Ed[1]] = Ed[2], Wr[-Ed[19]] = [], Wr[Ed[27]] = Wr[Ed[6]].length, Wr[Ed[6]].sort(((rr, Wr) => rr - Wr)), rr[Ed[27]](Wr[-Ed[19]], [], Ed[6], Wr[Ed[27]], Wr[Ed[6]], Wr[Ed[0]])), Wr[-Ed[19]]
+          }, rr[Ed[27]] = function(...Wr) {
+            if (Nd(Wr[Ed[1]] = Ed[43], Wr[Ed[22]] = Ed[4]), !(Wr[Ed[19]] < Ed[6])) {
+              if (Wr[Ed[19]] === Ed[6]) return Wr[Ed[6]].push(Wr[Ed[0]]);
+              for (Wr[Ed[20]] = Wr[Ed[2]]; Wr[Ed[20]] < Wr[Ed[5]] && !(Wr[Ed[21]][Wr[Ed[20]]] > Wr[Ed[19]]); Wr[Ed[20]]++) Wr[Ed[20]] > Wr[Ed[2]] && Wr[Ed[21]][Wr[Ed[20]]] === Wr[Ed[21]][Wr[Ed[20]] - Ed[0]] || Nd(Wr[Ed[22]] = Array.from(Wr[Ed[0]]), Wr[Ed[22]].push(Wr[Ed[21]][Wr[Ed[20]]]), rr[Ed[27]](Wr[Ed[6]], Wr[Ed[22]], Wr[Ed[20]] + Ed[0], Wr[Ed[5]], Wr[Ed[21]], Wr[Ed[19]] - Wr[Ed[21]][Wr[Ed[20]]]))
+            }
+          }, console.log(rr[Ed[60]]))
+        }(), dd((() => sr[Ed[94] + Ed[95]]()))),
+        ir = (Ed[6], So[Ed[42]])(),
+        Pr = (Ed[6], QV[Ed[31]])(Ed[4]),
+        jr = (Ed[6], QV[Ed[31]])(Ed[4]);
+      let rW = Ed[6],
+        WW = Ed[6],
+        oW = Ed[6];
+      const mW = (Ed[6], QV[Ed[31]])(Ed[4]),
+        xW = (Ed[6], QV[Ed[31]])(Ed[4]);
+      let VW = Ed[4],
+        ZW = (Ed[6], QV[Ed[31]])(Ed[4]);
+      const dW = (...rr) => {
+          Nd(rr[Ed[1]] = Ed[2], Pr[rW] = rr[Ed[6]], jr[rW] = rr[Ed[0]], rW++)
         },
-        ep = tt => {
-          var pt;
-          return (pt = (tp[tt] ? Ap : Rp)[Jt[tt]]) !== yb[4] && pt !== void yb[6] ? pt : -yb[0]
-        },
-        kp = (yb[6], RA[yb[7]])("d2lvNjQz"),
-        mp = (yb[6], RA[yb[7]])("amtsa2plZndu"),
-        Tp = [
-          [(yb[6], RA[yb[7]])("aW9qZndlODNq"), "2"],
-          [(yb[6], RA[yb[7]])("a3Bq"), "4"],
-          [(yb[6], RA[yb[7]])("dXJocmZm"), yb[82]]
+        RW = (...rr) => (rr[Ed[1]] = Ed[0], "THvkbr" in Bd && function(...rr) {
+          rr[Ed[1]] = Ed[6]
+        }(), rr[Ed[22]] = Ed[3], (rr[Ed[22]] = (jr[rr[Ed[6]]] ? xW : mW)[Pr[rr[Ed[6]]]]) !== Ed[4] && rr[Ed[22]] !== void Ed[6] ? rr[Ed[22]] : -Ed[0]),
+        gW = (Ed[6], QV[Ed[7]])("d2lvNjQz"),
+        XW = (Ed[6], QV[Ed[7]])("amtsa2plZndu"),
+        nW = [
+          [(Ed[6], QV[Ed[7]])("aW9qZndlODNq"), "2"],
+          [(Ed[6], QV[Ed[7]])("a3Bq"), Ed[61]],
+          [(Ed[6], QV[Ed[7]])("dXJocmZm"), "5"]
         ],
-        Op = [
-          [(yb[6], RA[yb[7]])(yb[84] + yb[83]), yb[118]],
-          [(yb[6], RA[yb[7]])(yb[84] + "w="), yb[85]]
+        SW = [
+          [(Ed[6], QV[Ed[7]])(Ed[63] + Ed[62]), Ed[31]],
+          [(Ed[6], QV[Ed[7]])(Ed[63] + "w="), Ed[64]]
         ],
-        rp = (yb[6], RA[yb[7]])("eTR5bnM="),
-        fp = (yb[6], RA[yb[7]])("aHRleWpldA=="),
-        Kp = (yb[6], RA[yb[7]])("c2RmbGpneGxmY2pr"),
-        ip = [
-          [(yb[6], RA[yb[7]])("a3NhZmR1"), yb[75]],
-          [(yb[6], RA[yb[7]])("ZGZnYWFzZGFz"), yb[47]],
-          [Kp, yb[7]],
-          [(yb[6], RA[yb[7]])("bGFzZWRraGFz"), "u"],
-          [(yb[6], RA[yb[7]])("cW16ZjhrM24="), yb[11]]
+        EW = (Ed[6], QV[Ed[7]])("eTR5bnM="),
+        BW = (Ed[6], QV[Ed[7]])("aHRleWpldA=="),
+        NW = (Ed[6], QV[Ed[7]])("c2RmbGpneGxmY2pr"),
+        UW = [
+          [(Ed[6], QV[Ed[7]])("a3NhZmR1"), Ed[7]],
+          [(Ed[6], QV[Ed[7]])("ZGZnYWFzZGFz"), Ed[88]],
+          [NW, Ed[65]],
+          [(Ed[6], QV[Ed[7]])("bGFzZWRraGFz"), "u"],
+          [(Ed[6], QV[Ed[7]])("cW16ZjhrM24="), Ed[22]]
         ],
-        qp = [
-          [rp, yb[93]],
-          [fp, yb[103]],
-          [(yb[6], RA[yb[7]])("bmI3ZnEy"), yb[13]]
+        zW = [
+          [EW, Ed[103]],
+          [BW, Ed[104]],
+          [(Ed[6], QV[Ed[7]])("bmI3ZnEy"), Ed[27]]
         ],
-        op = (yb[6], RA[yb[7]])("bGtxM20="),
-        Ip = (yb[6], RA[yb[7]])("bWtxN3" + yb[83]),
-        Qp = ["mk:tw", "mk:jf"],
-        Yp = ((...tt) => {
-          tt[yb[1]] = yb[6];
+        DW = (Ed[6], QV[Ed[7]])("bGtxM20="),
+        pW = (Ed[6], QV[Ed[7]])("bWtxN3" + Ed[62]),
+        KW = ["mk:tw", "mk:jf"],
+        LW = ((...rr) => {
+          rr[Ed[1]] = Ed[6];
           try {
-            return tt[yb[76]] = yb[3], (tt[yb[76]] = Rt[(yb[6], RA[yb[7]])("V2ViU29ja2V0")]) === yb[4] || tt[yb[76]] === void yb[6] ? void yb[6] : tt[yb[76]][yb[78] + yb[79]]
+            return rr[Ed[22]] = Ed[3], (rr[Ed[22]] = xr[(Ed[6], QV[Ed[7]])("V2ViU29ja2V0")]) === Ed[4] || rr[Ed[22]] === void Ed[6] ? void Ed[6] : rr[Ed[22]][Ed[50] + Ed[51]]
           } catch {
-            return yb[3]
+            return Ed[3]
           }
         })(),
-        Bp = ["send", "close", "addEventListener", "removeEventListener", yb[90] + yb[89] + yb[7]],
-        Dp = ["onmessage", "onopen", "onclos" + yb[59], "onerro" + yb[75]];
-      let Mp = yb[18];
-      const Cp = (...tt) => {
-          tt[yb[1]] = yb[6];
-          const ht = pt();
-          ht === yb[4] || Mp || (Mp = It((() => {
-            if (Yp !== yb[3] && (yb[6], RA.O)(ht) !== Yp) return yb[28];
-            for (let tt = yb[6]; tt < Bp[yb[1]]; tt++)
-              if ((yb[6], RA[yb[75]])(RA[yb[86]], ht, [Bp[tt]])) return yb[28];
-            for (let tt = yb[6]; tt < Dp[yb[1]]; tt++)
-              if (ht[Dp[tt]] !== yb[4] && ht[Dp[tt]] !== yb[3]) return yb[28];
-            return yb[18]
+        lW = ["send", "close", "addEventListener", "removeEventListener", Ed[90] + Ed[89] + Ed[65]],
+        QW = ["onmessage", "onopen", "onclos" + Ed[39], "onerro" + Ed[7]];
+      let FW = Ed[10];
+      const aW = (...rr) => {
+          rr[Ed[1]] = Ed[6], "yoMqId" + Ed[65] in Bd && function(...rr) {
+            rr[Ed[1]] = Ed[6]
+          }();
+          const or = Wr();
+          or === Ed[4] || FW || (FW = Kr(((...rr) => {
+            if (rr[Ed[1]] = Ed[6], "GZiX2pV" in Bd && function() {
+                var rr, Wr = function(...Wr) {
+                  return Nd(Wr[Ed[1]] = Ed[5], Wr[Ed[22]] = {}), Wr[Ed[2]].length !== Wr[Ed[6]].length + Wr[Ed[0]].length ? Ed[10] : rr(Wr[Ed[6]], Wr[Ed[0]], Wr[Ed[2]], Ed[6], Ed[6], Ed[6], Wr[Ed[22]])
+                };
+                Nd(rr = function(...Wr) {
+                  return Nd(Wr[Ed[1]] = Ed[20], Wr[Ed[22]] = Ed[10]), Wr[Ed[19]] >= Wr[Ed[2]].length ? Ed[17] : Wr[Ed[43]]["" + Wr[Ed[5]] + Wr[Ed[21]] + Wr[Ed[19]]] !== Ed[3] ? Wr[Ed[43]]["" + Wr[Ed[5]] + Wr[Ed[21]] + Wr[Ed[19]]] : (Wr[Ed[2]][Wr[Ed[19]]] === Wr[Ed[6]][Wr[Ed[5]]] && Wr[Ed[2]][Wr[Ed[19]]] === Wr[Ed[0]][Wr[Ed[21]]] ? Wr[Ed[22]] = rr(Wr[Ed[6]], Wr[Ed[0]], Wr[Ed[2]], Wr[Ed[5]] + Ed[0], Wr[Ed[21]], Wr[Ed[19]] + Ed[0], Wr[Ed[43]]) || rr(Wr[Ed[6]], Wr[Ed[0]], Wr[Ed[2]], Wr[Ed[5]], Wr[Ed[21]] + Ed[0], Wr[Ed[19]] + Ed[0], Wr[Ed[43]]) : Wr[Ed[2]][Wr[Ed[19]]] === Wr[Ed[6]][Wr[Ed[5]]] ? Wr[Ed[22]] = rr(Wr[Ed[6]], Wr[Ed[0]], Wr[Ed[2]], Wr[Ed[5]] + Ed[0], Wr[Ed[21]], Wr[Ed[19]] + Ed[0], Wr[Ed[43]]) : Wr[Ed[2]][Wr[Ed[19]]] === Wr[Ed[0]][Wr[Ed[21]]] && (Wr[Ed[22]] = rr(Wr[Ed[6]], Wr[Ed[0]], Wr[Ed[2]], Wr[Ed[5]], Wr[Ed[21]] + Ed[0], Wr[Ed[19]] + Ed[0], Wr[Ed[43]])), Wr[Ed[43]]["" + Wr[Ed[5]] + Wr[Ed[21]] + Wr[Ed[19]]] = Wr[Ed[22]], Wr[Ed[22]])
+                }, console.log(Wr))
+              }(), LW !== Ed[3] && (Ed[6], QV.P)(or) !== LW) return Ed[17];
+            for (let Wr = Ed[6]; Wr < lW[Ed[1]]; Wr++) {
+              function mr() {
+                ! function(...rr) {
+                  function Wr(...rr) {
+                    for (Nd(rr[Ed[1]] = Ed[0], rr[-Ed[66]] = [], rr[Ed[2]] = Ed[6], rr[Ed[25]] = rr[Ed[6]].length, rr[Ed[47]] = Ed[3], rr[Ed[19]] = Ed[3]); rr[Ed[2]] < rr[Ed[25]];) Nd(rr[Ed[47]] = rr[Ed[6]].charCodeAt(rr[Ed[2]]++), rr[Ed[47]] >= Ed[70] && rr[Ed[47]] <= 56319 && rr[Ed[2]] < rr[Ed[25]] ? (rr[Ed[19]] = rr[Ed[6]].charCodeAt(rr[Ed[2]]++), (64512 & rr[Ed[19]]) == Ed[71] ? rr[-Ed[66]].push(((rr[Ed[47]] & Ed[67]) << Ed[69]) + (rr[Ed[19]] & Ed[67]) + Ed[68]) : (rr[-Ed[66]].push(rr[Ed[47]]), rr[Ed[2]]--)) : rr[-Ed[66]].push(rr[Ed[47]]));
+                    return rr[-Ed[66]]
+                  }
+
+                  function or(...rr) {
+                    if (rr[Ed[1]] = Ed[0], rr[Ed[6]] >= Ed[70] && rr[Ed[6]] <= 57343) throw Error("Lone surrogate U+" + rr[Ed[6]].toString(16).toUpperCase() + " is not a scalar value")
+                  }
+
+                  function mr(Wr, or) {
+                    return rr[Ed[0]](Wr >> or & Ed[73] | Ed[74])
+                  }
+
+                  function xr(...Wr) {
+                    return Wr[Ed[1]] = Ed[0], (4294967168 & Wr[Ed[6]]) == Ed[6] ? rr[Ed[0]](Wr[Ed[6]]) : (Wr[Ed[0]] = "", (4294965248 & Wr[Ed[6]]) == Ed[6] ? Wr[Ed[0]] = rr[Ed[0]](Wr[Ed[6]] >> Ed[43] & Ed[80] | Ed[75]) : (4294901760 & Wr[Ed[6]]) == Ed[6] ? Nd(or(Wr[Ed[6]]), Wr[Ed[0]] = rr[Ed[0]](Wr[Ed[6]] >> Ed[72] & Ed[83] | Ed[79]), Wr[Ed[0]] += mr(Wr[Ed[6]], Ed[43])) : (4292870144 & Wr[Ed[6]]) == Ed[6] && Nd(Wr[Ed[0]] = rr[Ed[0]](Wr[Ed[6]] >> Ed[84] & Ed[20] | Ed[82]), Wr[Ed[0]] += mr(Wr[Ed[6]], Ed[72]), Wr[Ed[0]] += mr(Wr[Ed[6]], Ed[43])), Wr[Ed[0]] += rr[Ed[0]](Wr[Ed[6]] & Ed[73] | Ed[74]), Wr[Ed[0]])
+                  }
+
+                  function Vr() {
+                    var Wr;
+                    if (rr[Ed[2]] >= rr[-Ed[76]]) throw Error(Ed[77]);
+                    if (Nd(Wr = rr[Ed[47]][rr[Ed[2]]] & Ed[78], rr[Ed[2]]++), (Wr & Ed[75]) == Ed[74]) return Wr & Ed[73];
+                    throw Error(Ed[81])
+                  }
+
+                  function Zr() {
+                    var Wr, mr, xr, Zr, dr;
+                    if (Nd(mr = void 0, xr = void 0, Zr = void 0, dr = void 0), rr[Ed[2]] > rr[-Ed[76]]) throw Error(Ed[77]);
+                    if (rr[Ed[2]] == rr[-Ed[76]]) return Ed[10];
+                    if (Nd(Wr = rr[Ed[47]][rr[Ed[2]]] & Ed[78], rr[Ed[2]]++), (Wr & Ed[74]) == Ed[6]) return Wr;
+                    if ((Wr & Ed[79]) == Ed[75]) {
+                      if (Nd(mr = Vr(), dr = (Wr & Ed[80]) << Ed[43] | mr), dr >= Ed[74]) return dr;
+                      throw Error(Ed[81])
+                    }
+                    if ((Wr & Ed[82]) == Ed[79]) {
+                      if (Nd(mr = Vr(), xr = Vr(), dr = (Wr & Ed[83]) << Ed[72] | mr << Ed[43] | xr), dr >= 2048) return or(dr), dr;
+                      throw Error(Ed[81])
+                    }
+                    if ((Wr & Ed[23]) == Ed[82] && (Nd(mr = Vr(), xr = Vr(), Zr = Vr(), dr = (Wr & Ed[20]) << Ed[84] | mr << Ed[72] | xr << Ed[43] | Zr), dr >= Ed[68] && dr <= 1114111)) return dr;
+                    throw Error("Invalid UTF-8 detected")
+                  }
+                  Nd(rr[Ed[1]] = Ed[0], rr[Ed[0]] = String.fromCharCode), Nd(rr[Ed[47]] = Ed[3], rr[-Ed[76]] = Ed[3], rr[Ed[2]] = Ed[3]), Nd(rr[Ed[6]].version = "3.0.0", rr[Ed[6]].encode = function(...rr) {
+                    for (Nd(rr[Ed[1]] = Ed[0], rr[Ed[0]] = Wr(rr[Ed[6]]), rr[-Ed[49]] = rr[Ed[0]].length, rr[Ed[5]] = -Ed[0], rr[Ed[21]] = Ed[3], rr[Ed[19]] = ""); ++rr[Ed[5]] < rr[-Ed[49]];) Nd(rr[Ed[21]] = rr[Ed[0]][rr[Ed[5]]], rr[Ed[19]] += xr(rr[Ed[21]]));
+                    return rr[Ed[19]]
+                  }, rr[Ed[6]].decode = function(...or) {
+                    for (Nd(or[Ed[1]] = Ed[0], rr[Ed[47]] = Wr(or[Ed[6]]), rr[-Ed[76]] = rr[Ed[47]].length, rr[Ed[2]] = Ed[6], or[Ed[22]] = [], or[-Ed[85]] = Ed[3]);
+                      (or[-Ed[85]] = Zr()) !== Ed[10];) or[Ed[22]].push(or[-Ed[85]]);
+                    return function(...Wr) {
+                      for (Nd(Wr[Ed[1]] = Ed[0], Wr[Ed[0]] = Wr[Ed[6]].length, Wr[Ed[2]] = -Ed[0], Wr[Ed[5]] = Ed[3], Wr[Ed[21]] = ""); ++Wr[Ed[2]] < Wr[Ed[0]];) Wr[Ed[5]] = Wr[Ed[6]][Wr[Ed[2]]], Wr[Ed[5]] > Ed[100] && Nd(Wr[Ed[5]] -= Ed[68], Wr[Ed[21]] += rr[Ed[0]](Wr[Ed[5]] >>> Ed[69] & Ed[67] | Ed[70]), Wr[Ed[5]] = Ed[71] | Wr[Ed[5]] & Ed[67]), Wr[Ed[21]] += rr[Ed[0]](Wr[Ed[5]]);
+                      return Wr[Ed[21]]
+                    }(or[Ed[22]])
+                  })
+                }("undefined" === typeof exports ? this.utf8 = {} : exports)
+              }
+              if ("RllfiR" in Bd && mr(), (Ed[6], QV[Ed[42]])(QV[Ed[86]], or, [lW[Wr]])) return Ed[17]
+            }
+            for (let xr = Ed[6]; xr < QW[Ed[1]]; xr++)
+              if (or[QW[xr]] !== Ed[4] && or[QW[xr]] !== Ed[3]) return Ed[17];
+            return Ed[10]
           })))
         },
-        jp = (yb[6], RA[yb[7]])("RXZlbnQ=");
-      let lp = Zh[yb[88]][yb[110]],
-        Xp = yb[6];
-      const sp = () => Xp++ === yb[15] ? (Xp = yb[6], Ot(yb[18]) ? Zh[yb[40]].CheckFuncHit : yb[6]) : yb[6],
-        dp = (yb[6], RA[yb[47]])(yb[4]),
-        Wp = Lt[yb[1]];
-      for (let Gt = yb[6]; Gt < Wp; Gt++) {
-        const tt = (yb[6], RA[yb[75]])(RA.bb, Lt, [Gt]);
-        dp[Gt] = tt >= 99 && tt <= 122 ? tt : yb[6]
+        CW = (Ed[6], QV[Ed[7]])("RXZlbnQ=");
+      let AW = so[Ed[87]][Ed[112]],
+        fW = Ed[6];
+      const wW = () => fW++ === Ed[19] ? (fW = Ed[6], Er(Ed[10]) ? so[Ed[39]].CheckFuncHit : Ed[6]) : Ed[6],
+        OW = (Ed[6], QV[Ed[31]])(Ed[4]),
+        kW = mr[Ed[1]];
+      for (let Rr = Ed[6]; Rr < kW; Rr++) {
+        const rr = (Ed[6], QV[Ed[42]])(QV.cb, mr, [Rr]);
+        OW[Rr] = rr >= 99 && rr <= 122 ? rr : Ed[6]
       }
-      const Pp = (...tt) => {
-          return tt[yb[1]] = yb[2], typeof tt[yb[6]] === yb[73] + yb[74] && (yb[6], RA[yb[75]])(RA.T, tt[yb[0]], [(pt = tt[yb[6]], (0, RA.r)(RA.A, pt, []))]) !== yb[4];
-          var pt
+      const hW = (...rr) => {
+          return rr[Ed[1]] = Ed[2], typeof rr[Ed[6]] === Ed[44] + Ed[45] && (Ed[6], QV[Ed[42]])(QV.U, rr[Ed[0]], [(Wr = rr[Ed[6]], (0, QV.m)(QV.A, Wr, []))]) !== Ed[4];
+          var Wr
         },
-        gp = new RegExp("^function dispatchEvent\\(\\) \\{\\s*\\[native code\\]\\s*\\}$", ""),
-        Fp = new RegExp("^function now\\(\\) \\{\\s*\\[native code\\]\\s*\\}$", ""),
-        np = [
-          [nb["Dispat" + yb[89] + yb[7]], () => !Pp(EventTarget[yb[78] + yb[79]][yb[90] + yb[89] + yb[7]], gp)],
-          [nb.PerformanceNow, () => !Pp(performance[yb[92]], Fp)],
-          [nb["DateNo" + yb[91]], () => !Pp(Date[yb[92]], Fp)]
+        cW = new RegExp("^function dispatchEvent\\(\\) \\{\\s*\\[native code\\]\\s*\\}$", ""),
+        bW = new RegExp("^function now\\(\\) \\{\\s*\\[native code\\]\\s*\\}$", ""),
+        GW = [
+          [Xd["Dispat" + Ed[89] + Ed[65]], () => !hW(EventTarget[Ed[50] + Ed[51]][Ed[90] + Ed[89] + Ed[65]], cW)],
+          [Xd.PerformanceNow, () => !hW(performance[Ed[91]], bW)],
+          [Xd["DateNo" + Ed[111]], () => !hW(Date[Ed[91]], bW)]
         ],
-        vp = (yb[6], RA[yb[47]])(yb[4]);
-      let yp = yb[6];
-      const Np = {
-        stackCheck: (...tt) => {
-          wb(tt[yb[1]] = yb[6], tt[yb[11]] = yb[4]);
-          const pt = Wb((() => (tt[yb[11]] = Tt(yb[28]), tt[yb[11]] !== yb[4])));
-          return tt[yb[11]] !== yb[4] && rt === yb[4] && (rt = (yb[6], sb[yb[93]])(tt[yb[11]][yb[26]], tt[yb[11]][yb[27]])), pt
-        },
-        [yb[94] + yb[95]]: (...tt) => {
-          tt[yb[1]] = yb[6];
-          const pt = Et();
-          if (pt === yb[2]) return yb[2];
-          if (Ct[kp]) return yb[5];
-          const ht = Pb((() => Rt[mp] ? yb[14] : yb[6]));
-          return ht !== yb[6] ? ht === yb[14] ? yb[14] : yb[6] : pt === ub ? yb[6] : pt === yb[16] ? yb[16] : (Yt(), Lt = Function[yb[78] + yb[79]], At = yb[101], bt = (...tt) => (tt[yb[1]] = yb[0], tt[yb[6]].writable !== yb[28]), Wb((() => {
-            const tt = Object.getOwnPropertyDescriptor(Lt, At);
-            return void 0 !== tt && bt(tt)
-          })) ? yb[38] : yb[6]);
-          var Lt, At, bt
-        },
-        indexPassReplaced: wt,
-        [yb[96] + "tSubChanged"]: () => {
-          if (ct === Ht || Nt) return yb[18];
-          const tt = Vt();
-          return tt !== Ht && tt !== ct
-        },
-        held: () => {
-          let tt = Wp;
-          for (let pt = yb[6]; pt < np[yb[1]] + yp; pt++) {
-            const ht = pt < np[yb[1]] ? np[pt] : vp[pt - np[yb[1]]];
-            ht[yb[6]] < tt && It(ht[yb[0]]) && (tt = ht[yb[6]])
+        tW = (Ed[6], QV[Ed[31]])(Ed[4]);
+      let eW = Ed[6];
+      const IW = (Ed[6], QV[Ed[31]])(Ed[4]),
+        vW = {
+          stackCheck: (...rr) => {
+            Nd(rr[Ed[1]] = Ed[6], rr[-Ed[93]] = Ed[4]);
+            const Wr = Vd((() => (rr[-Ed[93]] = Sr(Ed[17]), rr[-Ed[93]] !== Ed[4])));
+            return rr[-Ed[93]] !== Ed[4] && Br === Ed[4] && (Br = (Ed[6], md[Ed[7]])(rr[-Ed[93]][Ed[15]], rr[-Ed[93]][Ed[16]])), Wr
+          },
+          [Ed[94] + Ed[95]]: (...rr) => {
+            rr[Ed[1]] = Ed[6];
+            const Wr = yr();
+            if (Wr === Ed[2]) return Ed[2];
+            if (Cr[gW]) return Ed[5];
+            const or = dd((() => xr[XW] ? Ed[21] : Ed[6]));
+            return or !== Ed[6] ? or === Ed[21] ? Ed[21] : Ed[6] : Wr === Zd ? Ed[6] : Wr === Ed[43] ? Ed[43] : (lr(), mr = Function[Ed[50] + Ed[51]], Vr = Ed[101], Zr = rr => rr.writable !== Ed[17], Vd((() => {
+              const rr = Object.getOwnPropertyDescriptor(mr, Vr);
+              return void 0 !== rr && Zr(rr)
+            })) ? Ed[20] : Ed[6]);
+            var mr, Vr, Zr
+          },
+          indexPassReplaced: qr,
+          [Ed[96] + "tSubChanged"]: () => {
+            if (Yr === ur || Jr) return Ed[10];
+            const rr = Tr();
+            return rr !== ur && rr !== Yr
+          },
+          held: (...rr) => {
+            Nd(rr[Ed[1]] = Ed[6], rr[Ed[92]] = kW);
+            for (let Wr = Ed[6]; Wr < GW[Ed[1]] + eW; Wr++) {
+              const or = Wr < GW[Ed[1]] ? GW[Wr] : tW[Wr - GW[Ed[1]]];
+              or[Ed[6]] < rr[Ed[92]] && Kr(or[Ed[0]]) && (rr[Ed[92]] = or[Ed[6]])
+            }
+            return rr[Ed[92]] < kW ? OW[rr[Ed[92]]] : Ed[6]
+          },
+          yX: () => ir ? So[Ed[88]] : 8,
+          [Ed[97] + Ed[98] + "Subs"]: (...rr) => {
+            rr[Ed[1]] = Ed[6];
+            const Wr = Rr[Ed[106]].aU[Ed[97] + Ed[98]];
+            return typeof Wr === Ed[99] && Wr > Ed[6] ? Wr > Ed[100] ? Ed[100] : Wr : Ed[6]
+          },
+          ["getCom" + Ed[119]]: (...rr) => {
+            Nd(rr[Ed[1]] = Ed[6], rr[Ed[27]] = Ed[3], rW = Ed[6]);
+            for (let or = Ed[6]; or < kr; or++) dW(Or[or], Ed[17]);
+            for (let or = Ed[6]; or < nW[Ed[1]]; or++) Cr[nW[or][Ed[6]]] && dW(nW[or][Ed[0]], Ed[17]);
+            const Wr = dd((() => xd(atob[Ed[101]](), Xr) ? Ed[6] : Ed[0]));
+            Wr === Ed[0] && dW(Ed[41], Ed[17]), lr();
+            const mr = Wr === Zd ? Zd : dd((() => {
+              const rr = Object.getOwnPropertyDescriptor(window, "atob");
+              return rr === Ed[3] ? Zd : rr[Ed[102]] !== Ed[3] ? Ed[0] : Ed[6]
+            }));
+            mr === Ed[0] && dW("f", Ed[17]);
+            const xr = mr === Zd;
+            for (let or = Ed[6]; or < SW[Ed[1]] && !xr; or++) Cr[SW[or][Ed[6]]] && dW(SW[or][Ed[0]], Ed[17]);
+            const Vr = rW > kr;
+            rr[-Ed[13]] = Ed[4], kr === Ed[6] && (cr > Ed[6] ? rr[-Ed[13]] = hr[Ed[6]] : tr ? rr[-Ed[13]] = "fp" : Vr || (rr[-Ed[13]] = Cr[EW] ? Ed[103] : Cr[BW] ? Ed[104] : Ed[4]));
+            for (let or = Ed[6]; or < UW[Ed[1]] && !xr; or++) Cr[UW[or][Ed[6]]] && dW(UW[or][Ed[0]], Ed[17]);
+            const Zr = rW,
+              dr = (Ed[6], od[Ed[25]])(),
+              Rr = dr !== Ed[4] && (Ed[6], TW[Ed[105]])(dr);
+            Rr && !xr && dW(dr, Ed[10]), Hr && dW("ix", Ed[10]), wr && dW("il", Ed[10]);
+            for (let or = Ed[6]; or < cr; or++) dW(hr[or], Ed[17]);
+            for (let or = Ed[6]; or < zW[Ed[1]]; or++) Cr[zW[or][Ed[6]]] && dW(zW[or][Ed[0]], Ed[17]);
+            Cr[DW] && dW("mk:lk", Ed[17]);
+            const gr = ((...rr) => {
+              rr[Ed[1]] = Ed[0];
+              for (let Wr = Ed[6]; Wr < KW[Ed[1]]; Wr++)
+                if (rr[Ed[6]] === KW[Wr]) return KW[Wr];
+              return Ed[4]
+            })(Cr[pW]);
+            if (gr !== Ed[4] && dW(gr, Ed[17]), or !== Ed[4] && Qr(or.emitReplaced) === Ed[17] && dW("mk:em", Ed[17]), FW && dW("3s", Ed[10]), QV.W && dW("3b", Ed[10]), lr(), Lr && dW("3d", Ed[10]), xr && dW("3g", Ed[10]), dr === Ed[4] || Rr || dW(dr, Ed[10]), Br !== Ed[4] && dW(Br, Ed[10]), pr === Ed[4] && or !== Ed[4]) {
+              const rr = Qr(or[Ed[94] + "mMeshHitStac" + Ed[109]]);
+              typeof rr === Ed[14] && (pr = (Ed[6], md[Ed[41]])(rr, nr, nr[Ed[1]] - Ed[0]))
+            }
+            pr !== Ed[4] && dW(pr, Ed[10]), Nr === Ed[4] && So[Ed[39]] !== Ed[4] && Nd(Nr = (Ed[6], md[Ed[47]])(So[Ed[39]]), Ur = (Ed[6], md[Ed[39]])(So[Ed[39]], Qr((() => So[Ed[27]] === Ed[4] ? Ed[4] : (Ed[6], QV[Ed[108]])(So[Ed[27]]))))), Nr !== Ed[4] && dW(Nr, Ed[10]), Ur !== Ed[4] && dW(Ur, Ed[10]), zr === Ed[4] && typeof So[Ed[104]] === Ed[14] && Nd(zr = (Ed[6], md[Ed[106]])(So[Ed[104]]), Dr = (Ed[6], md[Ed[107]])(So[Ed[104]], Qr((() => So[Ed[107]] === Ed[4] ? Ed[4] : (Ed[6], QV[Ed[108]])(So[Ed[107]]))))), zr !== Ed[4] && dW(zr, Ed[10]), Dr !== Ed[4] && dW(Dr, Ed[10]);
+            const Sr = (Ed[6], md[Ed[109]])(So[Ed[110]], So[Ed[105]]);
+            if (Sr !== Ed[4] && dW(Sr, Ed[10]), rW === Ed[6]) return Ed[4];
+            if (rr[-Ed[13]] === Ed[4] && jr[Ed[6]] && !(Ed[6], iZ[Ed[42]])(Pr[Ed[6]]))
+              for (let or = Ed[0]; or < Zr; or++)
+                if (jr[or] && (Ed[6], iZ[Ed[42]])(Pr[or])) {
+                  const rr = Pr[or];
+                  for (let Wr = or; Wr > Ed[6]; Wr--) Nd(Pr[Wr] = Pr[Wr - Ed[0]], jr[Wr] = jr[Wr - Ed[0]]);
+                  Nd(Pr[Ed[6]] = rr, jr[Ed[6]] = Ed[17]);
+                  break
+                } if (Nd(rr[Ed[47]] = Ed[6], rr[Ed[39]] = rr[-Ed[13]] === Ed[4] ? Ed[6] : Zr), rr[Ed[39]] > Ed[6] && dr !== Ed[4] && Rr && !xr) {
+              for (let Wr = rr[Ed[39]]; Wr > Ed[6]; Wr--) Nd(Pr[Wr] = Pr[Wr - Ed[0]], jr[Wr] = jr[Wr - Ed[0]]);
+              Nd(Pr[Ed[6]] = dr, jr[Ed[6]] = Ed[10], rr[Ed[47]] = Ed[0], rr[Ed[39]]++)
+            }
+            if (rr[Ed[21]] = Ed[6], WW++ % Ed[2] === Ed[0])
+              for (let or = Ed[0]; or < rW; or++) RW(or) < RW(rr[Ed[21]]) && (rr[Ed[21]] = or);
+            const Er = Pr[rr[Ed[21]]];
+            (jr[rr[Ed[21]]] ? xW : mW)[Er] = oW++;
+            const Kr = rr[Ed[21]] >= rr[Ed[47]] && rr[Ed[21]] < rr[Ed[39]];
+            if (!jr[rr[Ed[21]]] || Er === rr[-Ed[13]] || rr[Ed[21]] === Ed[6] && !Kr) return Er === Ed[65] ? (Ed[6], iZ.B)(Cr[NW], iZ[Ed[39]]) : Er;
+            const Fr = (rr[Ed[27]] = rr[-Ed[13]]) !== Ed[4] && rr[Ed[27]] !== void Ed[6] ? rr[Ed[27]] : Pr[Ed[6]];
+            return Fr !== VW && Nd(VW = Fr, ZW = (Ed[6], QV[Ed[31]])(Ed[4])), ZW[Er] ??= (Ed[6], iZ[Ed[111]])(Er, Fr)
           }
-          return tt < Wp ? dp[tt] : yb[6]
-        },
-        Se: () => St ? Rh[yb[93]] : 8,
-        [yb[97] + yb[98] + "Subs"]: (...tt) => {
-          tt[yb[1]] = yb[6];
-          const pt = Gt.m.Yq[yb[97] + yb[98]];
-          return typeof pt === yb[99] && pt > yb[6] ? pt > yb[100] ? yb[100] : pt : yb[6]
-        },
-        ["getCom" + yb[117]]: (...tt) => {
-          wb(tt[yb[1]] = yb[6], tt[yb[109]] = yb[3], pp = yb[6]);
-          for (let ht = yb[6]; ht < dt; ht++) Gp(st[ht], yb[28]);
-          for (let ht = yb[6]; ht < Tp[yb[1]]; ht++) Ct[Tp[ht][yb[6]]] && Gp(Tp[ht][yb[0]], yb[28]);
-          const pt = Pb((() => db(atob[yb[101]](), kt) ? yb[6] : yb[0]));
-          pt === yb[0] && Gp(yb[40], yb[28]), Yt();
-          const Lt = pt === ub ? ub : Pb((() => {
-            const tt = Object.getOwnPropertyDescriptor(window, "atob");
-            return tt === yb[3] ? ub : tt[yb[102]] !== yb[3] ? yb[0] : yb[6]
-          }));
-          Lt === yb[0] && Gp(yb[21], yb[28]);
-          const Rt = Lt === ub;
-          for (let ht = yb[6]; ht < Op[yb[1]] && !Rt; ht++) Ct[Op[ht][yb[6]]] && Gp(Op[ht][yb[0]], yb[28]);
-          const At = pp > dt;
-          tt[yb[32]] = yb[4], dt === yb[6] && (ut > yb[6] ? tt[yb[32]] = Wt[yb[6]] : Ft ? tt[yb[32]] = "fp" : At || (tt[yb[32]] = Ct[rp] ? yb[93] : Ct[fp] ? yb[103] : yb[4]));
-          for (let ht = yb[6]; ht < ip[yb[1]] && !Rt; ht++) Ct[ip[ht][yb[6]]] && Gp(ip[ht][yb[0]], yb[28]);
-          const bt = pp,
-            Ut = (yb[6], Xb[yb[13]])(),
-            Gt = Ut !== yb[4] && (yb[6], Zp[yb[85]])(Ut);
-          Gt && !Rt && Gp(Ut, yb[18]), xt && Gp("ix", yb[18]), Xt && Gp("il", yb[18]);
-          for (let ht = yb[6]; ht < ut; ht++) Gp(Wt[ht], yb[28]);
-          for (let ht = yb[6]; ht < qp[yb[1]]; ht++) Ct[qp[ht][yb[6]]] && Gp(qp[ht][yb[0]], yb[28]);
-          Ct[op] && Gp("mk:lk", yb[28]);
-          const et = ((...tt) => {
-            tt[yb[1]] = yb[0];
-            for (let pt = yb[6]; pt < Qp[yb[1]]; pt++)
-              if (tt[yb[6]] === Qp[pt]) return Qp[pt];
-            return yb[4]
-          })(Ct[Ip]);
-          if (et !== yb[4] && Gp(et, yb[28]), ht !== yb[4] && Bt(ht.emitReplaced) === yb[28] && Gp("mk:em", yb[28]), Mp && Gp("3s", yb[18]), RA.U && Gp("3b", yb[18]), Yt(), Qt && Gp("3d", yb[18]), Rt && Gp("3g", yb[18]), Ut === yb[4] || Gt || Gp(Ut, yb[18]), rt !== yb[4] && Gp(rt, yb[18]), ot === yb[4] && ht !== yb[4]) {
-            const tt = Bt(ht[yb[94] + "mMeshHitStac" + yb[104]]);
-            typeof tt === yb[20] && (ot = (yb[6], sb[yb[104]])(tt, mt, mt[yb[1]] - yb[0]))
-          }
-          ot !== yb[4] && Gp(ot, yb[18]), ft === yb[4] && Rh[yb[21]] !== yb[4] && wb(ft = (yb[6], sb[yb[31]])(Rh[yb[21]]), Kt = (yb[6], sb[yb[40]])(Rh[yb[21]], Bt((() => Rh[yb[13]] === yb[4] ? yb[4] : (yb[6], RA[yb[105]])(Rh[yb[13]]))))), ft !== yb[4] && Gp(ft, yb[18]), Kt !== yb[4] && Gp(Kt, yb[18]), it === yb[4] && typeof Rh[yb[47]] === yb[20] && wb(it = (yb[6], sb[yb[85]])(Rh[yb[47]]), qt = (yb[6], sb[yb[47]])(Rh[yb[47]], Bt((() => Rh[yb[85]] === yb[4] ? yb[4] : (yb[6], RA[yb[105]])(Rh[yb[85]]))))), it !== yb[4] && Gp(it, yb[18]), qt !== yb[4] && Gp(qt, yb[18]);
-          const Tt = (yb[6], sb[yb[81]])(Rh.h, Rh.j);
-          if (Tt !== yb[4] && Gp(Tt, yb[18]), pp === yb[6]) return yb[4];
-          if (tt[yb[32]] === yb[4] && tp[yb[6]] && !(yb[6], Db[yb[63]])(Jt[yb[6]]))
-            for (let ht = yb[0]; ht < bt; ht++)
-              if (tp[ht] && (yb[6], Db[yb[63]])(Jt[ht])) {
-                const tt = Jt[ht];
-                for (let pt = ht; pt > yb[6]; pt--) wb(Jt[pt] = Jt[pt - yb[0]], tp[pt] = tp[pt - yb[0]]);
-                wb(Jt[yb[6]] = tt, tp[yb[6]] = yb[28]);
-                break
-              } if (wb(tt[-yb[106]] = yb[6], tt[yb[5]] = tt[yb[32]] === yb[4] ? yb[6] : bt), tt[yb[5]] > yb[6] && Ut !== yb[4] && Gt && !Rt) {
-            for (let pt = tt[yb[5]]; pt > yb[6]; pt--) wb(Jt[pt] = Jt[pt - yb[0]], tp[pt] = tp[pt - yb[0]]);
-            wb(Jt[yb[6]] = Ut, tp[yb[6]] = yb[18], tt[-yb[106]] = yb[0], tt[yb[5]]++)
-          }
-          if (tt[yb[107]] = yb[6], hp++ % yb[2] === yb[0])
-            for (let ht = yb[0]; ht < pp; ht++) ep(ht) < ep(tt[yb[107]]) && (tt[yb[107]] = ht);
-          const Ot = Jt[tt[yb[107]]];
-          (tp[tt[yb[107]]] ? Ap : Rp)[Ot] = Lp++;
-          const It = tt[yb[107]] >= tt[-yb[106]] && tt[yb[107]] < tt[yb[5]];
-          if (!tp[tt[yb[107]]] || Ot === tt[yb[32]] || tt[yb[107]] === yb[6] && !It) return Ot === yb[7] ? (yb[6], Db[yb[108]])(Ct[Kp], Db[yb[13]]) : Ot;
-          const Dt = (tt[yb[109]] = tt[yb[32]]) !== yb[4] && tt[yb[109]] !== void yb[6] ? tt[yb[109]] : Jt[yb[6]];
-          return Dt !== bp && wb(bp = Dt, Up = (yb[6], RA[yb[47]])(yb[4])), Up[Ot] ??= (yb[6], Db.A)(Ot, Dt)
-        }
-      };
-      let wp = Zh[yb[88]][yb[110]];
-      const xp = () => lp !== Zh[yb[88]][yb[110]] ? lp : wp;
-      let Hp = yb[6],
-        Vp = yb[2],
-        cp = yb[6],
-        zp = yb[6];
+        };
+      let MW = so[Ed[87]][Ed[112]];
+      const JW = () => AW !== so[Ed[87]][Ed[112]] ? AW : MW;
+      let qW = Ed[6],
+        HW = Ed[2],
+        uW = Ed[6],
+        YW = Ed[6];
       return {
-        checks: Np,
-        checkEvent: tt => {
+        checks: vW,
+        checkEvent: rr => {
           try {
-            const pt = Rt[jp];
-            if (typeof pt === yb[73] + yb[74] && !(tt instanceof pt) && !(yb[6], RA[yb[87]])(tt)) return lp = Zh[yb[88]].NotEvent, yb[6];
-            if (tt.isTrusted === yb[18]) return yb[6];
-            let ht = yb[6];
-            for (const Lt in tt) ht++;
-            return ht < yb[112] ? (lp = Zh[yb[88]]["FewPropertie" + yb[47]], yb[6]) : sp()
+            const Wr = xr[CW];
+            if (typeof Wr === Ed[44] + Ed[45] && !(rr instanceof Wr) && !(Ed[6], QV.F)(rr)) return AW = so[Ed[87]].NotEvent, Ed[6];
+            if (rr.isTrusted === Ed[10]) return Ed[6];
+            let or = Ed[6];
+            for (const mr in rr) or++;
+            return or < Ed[69] ? (AW = so[Ed[87]]["FewPropertie" + Ed[88]], Ed[6]) : wW()
           } catch {}
-          return yb[6]
+          return Ed[6]
         },
         checkPadCall: () => {
           try {
-            return sp()
+            return wW()
           } catch {
-            return yb[6]
+            return Ed[6]
           }
         },
-        usedProp: xp,
-        watchHeld: (...tt) => {
-          wb(tt[yb[1]] = yb[2], tt[yb[2]] = yb[3]);
-          const pt = Dt((() => {
-            tt[yb[2]] = tt[yb[0]]()
-          }));
-          vp[yp++] = [tt[yb[6]], () => !pt || tt[yb[0]]() !== tt[yb[2]]]
+        usedProp: JW,
+        watchHeld: (...rr) => {
+          Nd(rr[Ed[1]] = Ed[2], rr[Ed[22]] = Ed[3]);
+          const Wr = Fr((() => {
+              rr[Ed[22]] = rr[Ed[0]]()
+            })),
+            or = rr[Ed[6]] in IW ? IW[rr[Ed[6]]] : IW[rr[Ed[6]]] = eW++;
+          tW[or] = [rr[Ed[6]], () => !Wr || rr[Ed[0]]() !== rr[Ed[22]]]
         },
-        Pm: (...tt) => {
-          tt[yb[1]] = yb[6];
-          const pt = wt();
-          return ((...tt) => {
-            if (wb(tt[yb[1]] = yb[0], tt[yb[0]] = yb[3], tt[yb[13]] = yb[3]), ht !== yb[4]) {
-              const pt = Bt(ht.xG),
-                Lt = "v3" === pt ? yb[5] : "v5" === pt ? yb[15] : "v6" === pt ? yb[16] : yb[2];
-              Lt !== yb[2] && (Vp = Lt);
-              const Rt = Bt(ht["inbuil" + yb[115] + yb[116]]);
-              typeof Rt === yb[99] && Rt >= yb[6] && Rt <= yb[111] && (Rt | yb[6]) === Rt && (cp = Rt), wb(tt[yb[0]] = Bt(ht.reflectApplyHit), tt[yb[13]] = Bt(ht.definerHit))
+        yn: (...rr) => {
+          rr[Ed[1]] = Ed[6];
+          const Wr = qr();
+          return ((...rr) => {
+            if (Nd(rr[Ed[1]] = Ed[0], rr[Ed[113]] = Ed[3], rr[Ed[114]] = Ed[3]), or !== Ed[4]) {
+              const Wr = Qr(or.xg),
+                mr = "v3" === Wr ? Ed[5] : "v5" === Wr ? Ed[19] : "v6" === Wr ? Ed[43] : Ed[2];
+              mr !== Ed[2] && (HW = mr);
+              const xr = Qr(or["inbuil" + Ed[117] + Ed[118]]);
+              typeof xr === Ed[99] && xr >= Ed[6] && xr <= Ed[115] && (xr | Ed[6]) === xr && (uW = xr), Nd(rr[Ed[113]] = Qr(or.reflectApplyHit), rr[Ed[114]] = Qr(or.definerHit))
             }
-            const pt = tt[yb[6]] ? 15 : "11" === tt[yb[13]] ? yb[111] : "13" === tt[yb[13]] ? 13 : tt[yb[0]] !== yb[3] && tt[yb[0]] !== yb[4] ? yb[2] : "10" === tt[yb[13]] ? yb[112] : "12" === tt[yb[13]] ? 12 : yb[6];
-            pt !== yb[6] && (zp = pt)
-          })(pt), Hp++ % 10 === yb[6] && (Cp(), Wb((() => !db(Rt[At][yb[101]][yb[101]](), kt))) && (wp = wp === Zh[yb[88]][yb[113]] ? Zh[yb[88]][yb[113]] : Zh[yb[88]].Fr), Wb((() => !db(Rt[At][yb[101]](), kt))) && (wp = Zh[yb[88]][yb[113]])), {
-            flags: pt ? Zh[yb[40]].Butto : yb[6],
+            const Wr = rr[Ed[6]] ? Ed[83] : "11" === rr[Ed[114]] ? Ed[115] : "13" === rr[Ed[114]] ? 13 : rr[Ed[113]] !== Ed[3] && rr[Ed[113]] !== Ed[4] ? Ed[2] : "10" === rr[Ed[114]] ? Ed[69] : "12" === rr[Ed[114]] ? Ed[72] : Ed[6];
+            Wr !== Ed[6] && (YW = Wr)
+          })(Wr), qW++ % 10 === Ed[6] && (aW(), Vd((() => !xd(xr[Vr][Ed[101]][Ed[101]](), Xr))) && (MW = MW === so[Ed[87]][Ed[116]] ? so[Ed[87]][Ed[116]] : so[Ed[87]].Fr), Vd((() => !xd(xr[Vr][Ed[101]](), Xr))) && (MW = so[Ed[87]][Ed[116]])), {
+            flags: Wr ? so[Ed[39]].Butto : Ed[6],
             values: [
-              [Zh[yb[114]].PhysicsVersion, Vp],
-              [Zh[yb[114]]["Inbuil" + yb[115] + yb[116]], cp],
-              [Zh[yb[114]]["AltCom" + yb[117]], zp],
-              [Zh[yb[114]]["ProbeUsedPro" + yb[118]], xp()]
+              [so[Ed[110]].PhysicsVersion, HW],
+              [so[Ed[110]]["Inbuil" + Ed[117] + Ed[118]], uW],
+              [so[Ed[110]]["AltCom" + Ed[119]], YW],
+              [so[Ed[110]]["ProbeUsedPro" + Ed[31]], JW()]
             ]
           }
         }
       }
     };
-    const xb = "[bloxd-wasm-client]";
-    (0, Wh.k)(wA.A);
-    const Hb = "bloxdWasmDownloadFailed",
-      Vb = pL.b,
-      cb = "boot",
-      zb = "playSources",
-      ab = "wasmBuild",
-      Eb = "bloxd-wasm-playable-legacy",
-      Sb = 1048576,
-      Jb = 8 * Sb,
-      tU = 1006,
-      pU = 1e3,
-      hU = "You lost connection to the server.",
-      LU = "general:lostConnection",
-      RU = 1048576,
-      AU = 5e3,
-      bU = 100,
-      UU = [2e3, 1e4, 3e4],
-      GU = 3e4,
-      eU = 1500;
-    let kU = null,
-      mU = null,
-      TU = !1,
-      OU = !1,
-      rU = !1,
-      fU = null,
-      KU = null,
-      iU = null,
-      qU = null,
-      oU = null,
-      IU = null,
-      QU = null;
-    const YU = new class {
-      constructor(tt, pt) {
-        let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => performance.now();
-        this.master = tt, this.soundOn = pt, this.now = ht, this.player = null, this.local = [], this.stopped = !1
+    const Ud = "[bloxd-wasm-client]";
+    (0, Mo.m)(BZ.L);
+    const zd = "bloxdWasmDownloadFailed",
+      Dd = gm.b,
+      pd = "boot",
+      Kd = "playSources",
+      Ld = "wasmBuild",
+      ld = "bloxd-wasm-playable-legacy",
+      Qd = 1048576,
+      Fd = 8 * Qd,
+      Cd = 1006,
+      Ad = 1e3,
+      fd = "You lost connection to the server.",
+      wd = "general:lostConnection",
+      Od = 1048576,
+      kd = 5e3,
+      hd = 100,
+      cd = [2e3, 1e4, 3e4],
+      bd = 3e4,
+      Gd = 1500;
+    let td = null,
+      ed = null,
+      Id = !1,
+      vd = !1,
+      Md = !1,
+      Jd = null,
+      qd = null,
+      Hd = null,
+      ud = null,
+      Td = null,
+      Yd = null,
+      sd = null;
+    const yd = new class {
+      constructor(rr, Wr) {
+        let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => performance.now();
+        this.master = rr, this.soundOn = Wr, this.now = or, this.player = null, this.local = [], this.stopped = !1
       }
       get loaded() {
         return null !== this.player
@@ -5573,359 +5998,370 @@ export const modules = {
       get queued() {
         return this.local.length
       }
-      preload(tt) {
-        var pt;
-        this.stopped || (null === (pt = this.player) || void 0 === pt || pt.preload(tt))
+      preload(rr) {
+        var Wr;
+        this.stopped || (null === (Wr = this.player) || void 0 === Wr || Wr.preload(rr))
       }
       endSession() {
-        var tt, pt;
-        null === (tt = this.player) || void 0 === tt || tt.liftMuffle(), null === (pt = this.player) || void 0 === pt || pt.cancelPreload(), this.freeSounds()
+        var rr, Wr;
+        null === (rr = this.player) || void 0 === rr || rr.liftMuffle(), null === (Wr = this.player) || void 0 === Wr || Wr.cancelPreload(), this.freeSounds()
       }
       freeSounds() {
-        var tt;
-        null === (tt = this.player) || void 0 === tt || tt.freeSoundsAfterGame()
+        var rr;
+        null === (rr = this.player) || void 0 === rr || rr.freeSoundsAfterGame()
       }
-      load(tt) {
+      load(rr) {
         if (null !== this.player || this.stopped) return;
-        this.player = tt, tt.setMaster(this.master, this.soundOn);
-        const pt = this.now(),
-          ht = this.local;
+        this.player = rr, rr.setMaster(this.master, this.soundOn);
+        const Wr = this.now(),
+          or = this.local;
         this.local = [];
-        for (const Rt of ht)
-          if (!(Rt.stopped || !Rt.loop && pt - Rt.at >= 300)) try {
-            this.start(Rt, tt, pt)
-          } catch (Lt) {
-            console.error("[bloxd-wasm-client] a queued sound wouldn't start", Lt)
+        for (const xr of or)
+          if (!(xr.stopped || !xr.loop && Wr - xr.at >= 300)) try {
+            this.start(xr, rr, Wr)
+          } catch (mr) {
+            console.error("[bloxd-wasm-client] a queued sound wouldn't start", mr)
           }
       }
-      start(tt, pt, ht) {
+      start(rr, Wr, or) {
         const {
-          name: Lt,
-          pos: Rt,
-          ear: At,
-          maxHearDist: bt,
-          refDistance: Ut,
-          loop: Gt,
-          fade: et
-        } = tt, kt = pt.playGame(Lt, gh(tt, ht), Rt, At, bt, Ut, Gt);
-        if (tt.sound = kt, 1 !== tt.rate && kt.rate(tt.rate), null !== tt.panner && kt.setPannerAttr(tt.panner), null !== tt.moved && kt.setPosition(tt.moved), null !== tt.muffle && kt.setMuffle(tt.muffle), null !== et && ht - et.at < et.ms) {
-          const pt = Ph(this.master);
-          pt > 0 ? kt.fade(0, tt.volume * pt, et.at + et.ms - ht) : kt.setRelativeVolume(tt.volume)
+          name: mr,
+          pos: xr,
+          ear: Vr,
+          maxHearDist: Zr,
+          refDistance: dr,
+          loop: Rr,
+          fade: gr
+        } = rr, Xr = Wr.playGame(mr, Ho(rr, or), xr, Vr, Zr, dr, Rr);
+        if (rr.sound = Xr, 1 !== rr.rate && Xr.rate(rr.rate), null !== rr.panner && Xr.setPannerAttr(rr.panner), null !== rr.moved && Xr.setPosition(rr.moved), null !== rr.muffle && Xr.setMuffle(rr.muffle), null !== gr && or - gr.at < gr.ms) {
+          const Wr = qo(this.master);
+          Wr > 0 ? Xr.fade(0, rr.volume * Wr, gr.at + gr.ms - or) : Xr.setRelativeVolume(rr.volume)
         }
       }
-      onAudioEvent(tt, pt, ht, Lt) {
-        var Rt, At;
-        return null === (Rt = null === (At = this.player) || void 0 === At ? void 0 : At.onAudioEvent(tt, pt, ht, Lt)) || void 0 === Rt || Rt
+      onAudioEvent(rr, Wr, or, mr) {
+        var xr, Vr;
+        return null === (xr = null === (Vr = this.player) || void 0 === Vr ? void 0 : Vr.onAudioEvent(rr, Wr, or, mr)) || void 0 === xr || xr
       }
-      applyListener(tt) {
-        var pt;
-        null === (pt = this.player) || void 0 === pt || pt.applyListener(tt)
+      applyListener(rr) {
+        var Wr;
+        null === (Wr = this.player) || void 0 === Wr || Wr.applyListener(rr)
       }
-      playGame(tt, pt, ht, Lt, Rt, At, bt) {
-        if (this.stopped) return uh.d;
-        if (this.player) return this.player.playGame(tt, pt, ht, Lt, Rt, At, bt);
-        const Ut = this.now();
-        this.local = this.local.filter((tt => !tt.stopped && (tt.loop || Ut - tt.at < 300)));
-        const Gt = {
-          name: tt,
-          volume: Ph(pt),
+      playGame(rr, Wr, or, mr, xr, Vr, Zr) {
+        if (this.stopped) return Jo.c;
+        if (this.player) return this.player.playGame(rr, Wr, or, mr, xr, Vr, Zr);
+        const dr = this.now();
+        this.local = this.local.filter((rr => !rr.stopped && (rr.loop || dr - rr.at < 300)));
+        const Rr = {
+          name: rr,
+          volume: qo(Wr),
           fade: null,
-          pos: ht && [ht[0], ht[1], ht[2]],
-          ear: Lt && [Lt[0], Lt[1], Lt[2]],
-          maxHearDist: Rt,
-          refDistance: At,
-          loop: bt,
+          pos: or && [or[0], or[1], or[2]],
+          ear: mr && [mr[0], mr[1], mr[2]],
+          maxHearDist: xr,
+          refDistance: Vr,
+          loop: Zr,
           rate: 1,
           panner: null,
           moved: null,
           muffle: null,
-          at: Ut,
+          at: dr,
           stopped: !1,
           sound: null
         };
-        this.local.push(Gt);
-        const et = {
+        this.local.push(Rr);
+        const gr = {
           stop: () => {
-            var tt;
-            return Gt.stopped = !0, null === (tt = Gt.sound) || void 0 === tt || tt.stop(), et
+            var rr;
+            return Rr.stopped = !0, null === (rr = Rr.sound) || void 0 === rr || rr.stop(), gr
           },
-          fade: (tt, pt, ht) => {
-            if (Gt.sound) return Gt.sound.fade(tt, pt, ht), et;
-            const Lt = Ph(this.master),
-              Rt = Ph(Lt > 0 ? pt / Lt : pt > 0 ? Gt.volume : 0),
-              At = this.now(),
-              bt = gh(Gt, At);
-            return Gt.volume = Rt, Gt.fade = ht > 0 && bt !== Rt ? {
-              from: bt,
-              at: At,
-              ms: ht
-            } : null, et
+          fade: (rr, Wr, or) => {
+            if (Rr.sound) return Rr.sound.fade(rr, Wr, or), gr;
+            const mr = qo(this.master),
+              xr = qo(mr > 0 ? Wr / mr : Wr > 0 ? Rr.volume : 0),
+              Vr = this.now(),
+              Zr = Ho(Rr, Vr);
+            return Rr.volume = xr, Rr.fade = or > 0 && Zr !== xr ? {
+              from: Zr,
+              at: Vr,
+              ms: or
+            } : null, gr
           },
-          rate: tt => (Gt.sound ? Gt.sound.rate(tt) : Gt.rate = tt, et),
-          getVolume: () => Gt.sound ? Gt.sound.getVolume() : Gt.volume * Ph(this.master),
-          getRelativeVolume: () => Gt.sound ? Gt.sound.getRelativeVolume() : Gt.volume,
-          setRelativeVolume: tt => (Gt.sound ? Gt.sound.setRelativeVolume(tt) : (Gt.volume = Ph(tt), Gt.fade = null), et),
-          setPannerAttr: tt => (Gt.sound ? Gt.sound.setPannerAttr(tt) : Gt.panner = {
-            ...tt
-          }, et),
-          setPosition: tt => (Gt.sound ? Gt.sound.setPosition(tt) : Gt.moved = [tt[0], tt[1], tt[2]], et),
-          setMuffle: tt => (Gt.sound ? Gt.sound.setMuffle(tt) : Gt.muffle = tt, et)
+          rate: rr => (Rr.sound ? Rr.sound.rate(rr) : Rr.rate = rr, gr),
+          getVolume: () => Rr.sound ? Rr.sound.getVolume() : Rr.volume * qo(this.master),
+          getRelativeVolume: () => Rr.sound ? Rr.sound.getRelativeVolume() : Rr.volume,
+          setRelativeVolume: rr => (Rr.sound ? Rr.sound.setRelativeVolume(rr) : (Rr.volume = qo(rr), Rr.fade = null), gr),
+          setPannerAttr: rr => (Rr.sound ? Rr.sound.setPannerAttr(rr) : Rr.panner = {
+            ...rr
+          }, gr),
+          setPosition: rr => (Rr.sound ? Rr.sound.setPosition(rr) : Rr.moved = [rr[0], rr[1], rr[2]], gr),
+          setMuffle: rr => (Rr.sound ? Rr.sound.setMuffle(rr) : Rr.muffle = rr, gr)
         };
-        return et
+        return gr
       }
-      setMaster(tt, pt) {
-        var ht;
-        this.master = tt, this.soundOn = pt, null === (ht = this.player) || void 0 === ht || ht.setMaster(tt, pt)
+      setMaster(rr, Wr) {
+        var or;
+        this.master = rr, this.soundOn = Wr, null === (or = this.player) || void 0 === or || or.setMaster(rr, Wr)
       }
       stop() {
-        var tt;
-        this.stopped = !0, null === (tt = this.player) || void 0 === tt || tt.stopAll();
-        for (const pt of this.local) pt.stopped = !0;
+        var rr;
+        this.stopped = !0, null === (rr = this.player) || void 0 === rr || rr.stopAll();
+        for (const Wr of this.local) Wr.stopped = !0;
         this.local = []
       }
-    }((0, Ah.c)(), !0);
-    let BU = {
-        wasm: "unknown",
-        client: String(sp.b)
-      },
-      DU = null,
-      MU = !1,
-      CU = () => {};
-    const jU = new Promise((tt => {
-      CU = pt => {
-        MU = !0, tt(pt)
+      resume() {
+        this.stopped = !1
       }
+    }((0, Eo.c)(), !0);
+    let Pd = {
+        wasm: "unknown",
+        client: String(eW.b)
+      },
+      jd = null,
+      rR = !1,
+      WR = () => {};
+
+    function oR() {
+      return new Promise((rr => {
+        WR = Wr => {
+          rR = !0, rr(Wr)
+        }
+      }))
+    }
+    let mR = oR(),
+      xR = () => {};
+    const VR = new Promise((rr => {
+      xR = rr
     }));
-    let lU = () => {};
-    const XU = new Promise((tt => {
-      lU = tt
-    }));
-    let sU, dU = null,
-      WU = null,
-      uU = null,
-      PU = null;
-    const gU = function(tt) {
+    let ZR, dR = null,
+      RR = null,
+      gR = null,
+      XR = null;
+    const nR = function(rr) {
       let {
-        load: pt,
-        coreReady: ht,
-        prestartWorldgen: Lt,
-        markLoaded: Rt
-      } = tt;
-      const At = new Set,
-        bt = function(tt, ht) {
-          let Lt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => !0;
-          return pt(tt).then((() => {
-            Lt() && Rt({
+        load: Wr,
+        coreReady: or,
+        prestartWorldgen: mr,
+        markLoaded: xr
+      } = rr;
+      const Vr = new Set,
+        Zr = function(rr, or) {
+          let mr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => !0;
+          return Wr(rr).then((() => {
+            mr() && xr({
               atMs: performance.now(),
-              by: ht
+              by: or
             })
           }))
         };
       return {
-        ahead: (tt, pt) => {
-          const Rt = bt(tt, "ahead", pt);
-          At.add(Rt), Rt.catch((() => {})).finally((() => {
-            At.delete(Rt)
-          })), ht.then((ht => {
-            null !== ht && pt() && Lt(tt)
+        ahead: (rr, Wr) => {
+          const xr = Zr(rr, "ahead", Wr);
+          Vr.add(xr), xr.catch((() => {})).finally((() => {
+            Vr.delete(xr)
+          })), or().then((or => {
+            null !== or && Wr() && mr(rr)
           }))
         },
-        forJoin: tt => {
-          const pt = bt(tt, "join");
-          return 0 === At.size ? pt : pt.catch((() => bt(tt, "join")))
+        forJoin: rr => {
+          const Wr = Zr(rr, "join");
+          return 0 === Vr.size ? Wr : Wr.catch((() => Zr(rr, "join")))
         }
       }
     }({
-      load: tt => (0, xt.q)(YU, tt),
-      coreReady: jU,
-      prestartWorldgen: FU,
-      markLoaded: rt.m
+      load: rr => (0, Pr.o)(yd, rr),
+      coreReady: () => mR,
+      prestartWorldgen: SR,
+      markLoaded: Br.p
     });
 
-    function FU(tt) {
-      var pt;
-      (0, ob.b)(tt) && (null === (pt = uU) || void 0 === pt || pt.prestart())
+    function SR(rr) {
+      var Wr;
+      (function(rr) {
+        const Wr = (0, xm.Zb)(rr);
+        return "greenville" === Wr ? !(0, xm.Ub)(rr) : "classic" !== Wr ? HZ.has(Wr) : !(0, IW.l)(rr) && !uZ.has((0, xm.Ub)(rr))
+      })(rr) && (null === (Wr = gR) || void 0 === Wr || Wr.prestart())
     }
-    let nU = null,
-      vU = null,
-      ZU = null,
-      yU = null,
-      NU = null,
-      wU = null,
-      xU = null,
-      HU = null,
-      VU = null,
-      cU = null,
-      zU = null,
-      aU = null,
-      EU = null,
-      SU = null,
-      JU = null,
-      tG = !1,
-      pG = null;
-    const hG = new Set,
-      LG = new Set;
+    let ER = null,
+      BR = null,
+      NR = null,
+      UR = null,
+      zR = null,
+      DR = null,
+      pR = null,
+      KR = null,
+      LR = null,
+      lR = null,
+      QR = null,
+      FR = null,
+      aR = null,
+      CR = null,
+      AR = null,
+      fR = !1,
+      wR = null;
+    const OR = new Set,
+      kR = new Set;
 
-    function RG(tt) {
-      if (!hG.has(tt)) {
-        hG.add(tt);
-        for (const ht of LG) try {
-          ht(tt)
-        } catch (pt) {
-          console.error(`${xb} a startup listener threw`, pt)
+    function hR(rr) {
+      if (!OR.has(rr)) {
+        OR.add(rr);
+        for (const or of kR) try {
+          or(rr)
+        } catch (Wr) {
+          console.error(`${Ud} a startup listener threw`, Wr)
         }
       }
     }
 
-    function AG(tt) {
-      tG = !0, tt.isStopped || RG("texturesIn")
+    function cR(rr) {
+      fR = !0, rr.isStopped || hR("texturesIn")
     }
-    let bG = 1,
-      UG = -1 / 0;
-    const GG = 1 << 25;
-    let eG = -1 / 0,
-      kG = -1 / 0,
-      mG = !1,
-      TG = null,
-      OG = !1,
-      rG = !1,
-      fG = 0,
-      KG = 0,
-      iG = null,
-      qG = !1;
-    const oG = {
+    let bR = 1,
+      GR = -1 / 0;
+    const tR = 1 << 25;
+    let eR = -1 / 0,
+      IR = -1 / 0,
+      vR = !1,
+      MR = null,
+      JR = !1,
+      qR = !1,
+      HR = 0,
+      uR = 0,
+      TR = null,
+      YR = !1;
+    const sR = {
       dropped: -1 / 0,
       pause: -1 / 0,
       backlog: -1 / 0
     };
-    let IG = 0,
-      QG = 0,
-      YG = null,
-      BG = null,
-      DG = null,
-      MG = null;
-    const CG = new WeakMap;
-    let jG = null,
-      lG = null,
-      XG = !1,
-      sG = null,
-      dG = null,
-      WG = null,
-      uG = null,
-      PG = null,
-      gG = null,
-      FG = 0;
-    const nG = new Set;
-    let vG = 0,
-      ZG = 0,
-      yG = 0,
-      NG = null,
-      wG = null,
-      xG = null,
-      HG = null,
-      VG = -1 / 0,
-      cG = -1 / 0,
-      zG = null;
-    const aG = new Set;
-    let EG = !1,
-      SG = null;
-    const JG = new Map,
-      te = new Set;
-    let pe = !1,
-      he = null;
-    const Le = {
+    let yR = 0,
+      iR = 0,
+      PR = null,
+      jR = null,
+      rg = null,
+      Wg = null;
+    const og = new WeakMap;
+    let mg = null,
+      xg = null,
+      Vg = !1,
+      Zg = null,
+      dg = null,
+      Rg = null,
+      gg = null,
+      Xg = null,
+      ng = null,
+      Sg = 0;
+    const Eg = new Set;
+    let Bg = 0,
+      Ng = 0,
+      Ug = 0,
+      zg = null,
+      Dg = null,
+      pg = null,
+      Kg = null,
+      Lg = -1 / 0,
+      lg = -1 / 0,
+      Qg = null;
+    const Fg = new Set;
+    let ag = !1,
+      Cg = null;
+    const Ag = new Map,
+      fg = new Set;
+    let wg = !1,
+      Og = null;
+    const kg = {
       adapter: null,
       boundAtMs: null,
       indirectHangs: null,
       restoresSkipped: null
     };
-    let Re = null,
-      Ae = !1,
-      be = tt => (tt[0] !== eb.d.Board && tt[0] !== eb.d.Leaderboard || (Ae = !0), [0, 0]),
-      Ue = () => {},
-      Ge = () => {},
-      ee = null,
-      ke = null;
-    const me = new class {
-      constructor(tt) {
-        this.reached = tt, this.next = 1
+    let hg = null,
+      cg = !1,
+      bg = rr => (rr[0] !== cZ.e.Board && rr[0] !== cZ.e.Leaderboard || (cg = !0), [0, 0]),
+      Gg = () => {},
+      tg = () => {},
+      eg = null,
+      Ig = null;
+    const vg = new class {
+      constructor(rr) {
+        this.reached = rr, this.next = 1
       }
-      observe(tt) {
-        if (!(tt < this.next)) {
-          for (; this.next <= tt;) this.next *= 2;
-          this.reached(tt)
+      observe(rr) {
+        if (!(rr < this.next)) {
+          for (; this.next <= rr;) this.next *= 2;
+          this.reached(rr)
         }
       }
-    }((tt => {
-      console.warn(`${xb} chunk cancels from the server this session: ${tt}`)
+    }((rr => {
+      console.warn(`${Ud} chunk cancels from the server this session: ${rr}`)
     }));
-    let Te = 1,
-      Oe = null,
-      re = null,
-      fe = null,
-      Ke = null,
-      ie = null,
-      qe = null,
-      oe = null,
-      Ie = null,
-      Qe = !1,
-      Ye = !1,
-      Be = 0;
-    const De = new class {
+    let Mg = 1,
+      Jg = null,
+      qg = null,
+      Hg = null,
+      ug = null,
+      Tg = null,
+      Yg = null,
+      sg = null,
+      yg = null,
+      ig = null,
+      Pg = !1,
+      jg = !1,
+      rX = 0;
+    const WX = new class {
       constructor() {
         this.join = null, this.marked = 0
       }
-      take(tt, pt) {
+      take(rr, Wr) {
         let {
-          activated: ht,
-          joining: Lt,
-          joined: Rt
-        } = pt;
-        if (null !== ht && ht !== this.join && (this.join = ht, this.marked = 0), null === this.join || (null === Lt ? !Rt : Lt !== this.join)) return 0;
-        const At = tt & wL & ~this.marked;
-        return this.marked |= At, At
+          activated: or,
+          joining: mr,
+          joined: xr
+        } = Wr;
+        if (null !== or && or !== this.join && (this.join = or, this.marked = 0), null === this.join || (null === mr ? !xr : mr !== this.join)) return 0;
+        const Vr = rr & Wx & ~this.marked;
+        return this.marked |= Vr, Vr
       }
     };
-    let Me = null,
-      Ce = !1,
-      je = null,
-      le = null;
-    const Xe = new yL.b(new AL.d),
-      se = new NL.b(new AL.d, {
-        request: tt => requestAnimationFrame(tt),
-        cancel: tt => {
-          cancelAnimationFrame(tt)
+    let oX = null,
+      mX = !1,
+      xX = null,
+      VX = null;
+    const ZX = new jm.c(new Em.d),
+      dX = new rx.e(new Em.d, {
+        request: rr => requestAnimationFrame(rr),
+        cancel: rr => {
+          cancelAnimationFrame(rr)
         }
       }, (() => {
-        We && (document.removeEventListener("visibilitychange", Hm), window.removeEventListener("pagehide", Vm))
+        gX && (document.removeEventListener("visibilitychange", kS), window.removeEventListener("pagehide", hS))
       }));
-    let de = !1,
-      We = !1,
-      ue = "",
-      Pe = null;
-    const ge = new class {
-      constructor(tt) {
-        this.game = null, this.firstSeen = void 0, this.firstSeen = !tt
+    let RX = !1,
+      gX = !1,
+      XX = "",
+      nX = null;
+    const SX = new class {
+      constructor(rr) {
+        this.game = null, this.firstSeen = void 0, this.firstSeen = !rr
       }
       get watching() {
         return null !== this.game
       }
-      joined(tt) {
-        this.firstSeen ? tt !== this.game && (this.game = null) : null !== tt && (this.firstSeen = !0, this.game = tt)
+      joined(rr) {
+        this.firstSeen ? rr !== this.game && (this.game = null) : null !== rr && (this.firstSeen = !0, this.game = rr)
       }
-      frame(tt, pt) {
-        const ht = this.game;
-        return null === ht ? null : tt === ht ? (this.game = null, null) : function(tt) {
-          const pt = yh.X.PlayerBound | yh.Z.PlayerChunk;
-          return (tt & pt) === pt
-        }(pt) ? (this.game = null, ht) : null
+      frame(rr, Wr) {
+        const or = this.game;
+        return null === or ? null : rr === or ? (this.game = null, null) : function(rr) {
+          const Wr = yo.Q.PlayerBound | yo.U.PlayerChunk;
+          return (rr & Wr) === Wr
+        }(Wr) ? (this.game = null, or) : null
       }
-    }(xL.k);
-    let Fe = null,
-      ne = !1;
-    const ve = new class {
-      constructor(tt) {
-        this.bm = tt, this.lossPending = !1, this.undrawnSinceMs = null, this.lastFrameMs = 0, this.shown = !1, this.held = !1
+    }(ox.h);
+    let EX = null,
+      BX = !1;
+    const NX = new class {
+      constructor(rr) {
+        this.Un = rr, this.lossPending = !1, this.undrawnSinceMs = null, this.lastFrameMs = 0, this.shown = !1, this.held = !1
       }
       isShown() {
         return this.shown
@@ -5933,115 +6369,115 @@ export const modules = {
       deviceLost() {
         this.lossPending = !0
       }
-      frame(tt, pt, ht) {
-        (0, Th.b)(tt) && (this.lossPending = !1);
-        const Lt = ht - this.lastFrameMs;
-        this.lastFrameMs = ht, this.lossPending && pt && (0, Th.f)(tt) ? (null === this.undrawnSinceMs || Lt > 1e3) && (this.undrawnSinceMs = ht) : this.undrawnSinceMs = null, this.show(this.held || null !== this.undrawnSinceMs && ht - this.undrawnSinceMs >= 2e3)
+      frame(rr, Wr, or) {
+        (0, Ko.e)(rr) && (this.lossPending = !1);
+        const mr = or - this.lastFrameMs;
+        this.lastFrameMs = or, this.lossPending && Wr && (0, Ko.i)(rr) ? (null === this.undrawnSinceMs || mr > 1e3) && (this.undrawnSinceMs = or) : this.undrawnSinceMs = null, this.show(this.held || null !== this.undrawnSinceMs && or - this.undrawnSinceMs >= 2e3)
       }
-      hold(tt) {
-        this.held = tt, this.show(tt || this.shown)
+      hold(rr) {
+        this.held = rr, this.show(rr || this.shown)
       }
       stop() {
         this.held = !1, this.lossPending = !1, this.undrawnSinceMs = null, this.show(!1)
       }
-      show(tt) {
-        tt !== this.shown && (this.shown = tt, this.bm(tt))
+      show(rr) {
+        rr !== this.shown && (this.shown = rr, this.Un(rr))
       }
-    }((tt => {
-      Gt.m.bm(rt.l, tt)
+    }((rr => {
+      Rr.l.Un(Br.m, rr)
     }));
-    let Ze = !1;
-    const ye = new class {
-        constructor(tt) {
-          let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Mh.h;
-          this.bm = tt, this.hidden = pt, this.countdown = null, this.stuckJoins = 0, this.stuck = null
+    let UX = !1;
+    const zX = new class {
+        constructor(rr) {
+          let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : co.i;
+          this.Un = rr, this.hidden = Wr, this.countdown = null, this.stuckJoins = 0, this.stuck = null
         }
-        join(tt) {
-          this.end(), this.countdown = new Mh.e(15e3, (() => {
+        join(rr) {
+          this.end(), this.countdown = new co.e(15e3, (() => {
             this.countdown = null, this.stuckJoins++, this.show(this.stuckJoins > 2 ? "reload" : "retry")
-          }), (() => this.hidden() || !tt()))
+          }), (() => this.hidden() || !rr()))
         }
         shown() {
           this.stuckJoins = 0, this.end()
         }
         end() {
-          var tt;
-          null === (tt = this.countdown) || void 0 === tt || tt.stop(), this.countdown = null, this.show(null)
+          var rr;
+          null === (rr = this.countdown) || void 0 === rr || rr.stop(), this.countdown = null, this.show(null)
         }
-        show(tt) {
-          tt !== this.stuck && (this.stuck = tt, this.bm(tt))
+        show(rr) {
+          rr !== this.stuck && (this.stuck = rr, this.Un(rr))
         }
-      }((tt => {
-        Gt.m.bm(rt.f, tt)
+      }((rr => {
+        Rr.l.Un(Br.f, rr)
       })),
-      Ne = new class {
-        constructor(tt) {
-          let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => performance.now();
-          this.Km = tt, this.now = pt, this.lostAtMs = null, this.asked = !1, this.lastRestore = null, this.watched = new WeakSet
+      DX = new class {
+        constructor(rr) {
+          let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => performance.now();
+          this.Cn = rr, this.now = Wr, this.lostAtMs = null, this.asked = !1, this.lastRestore = null, this.watched = new WeakSet
         }
-        watch(tt, pt) {
-          this.watched.has(tt) || (this.watched.add(tt), tt.addEventListener("webglcontextlost", (() => {
-            pt() && this.contextLost()
-          })), tt.addEventListener("webglcontextrestored", (() => {
-            pt() ? this.contextRestored() : (this.take(), this.lastRestore = null)
+        watch(rr, Wr) {
+          this.watched.has(rr) || (this.watched.add(rr), rr.addEventListener("webglcontextlost", (() => {
+            Wr() && this.contextLost()
+          })), rr.addEventListener("webglcontextrestored", (() => {
+            Wr() ? this.contextRestored() : (this.take(), this.lastRestore = null)
           })))
         }
-        frame(tt, pt) {
-          (0, Th.f)(tt) && pt && null !== this.lostAtMs && this.now() - this.lostAtMs >= 1e3 && (this.asked = !0)
+        frame(rr, Wr) {
+          (0, Ko.i)(rr) && Wr && null !== this.lostAtMs && this.now() - this.lostAtMs >= 1e3 && (this.asked = !0)
         }
         contextLost() {
           null === this.lostAtMs && (this.lostAtMs = this.now(), this.asked = !1)
         }
-        unheldRestore(tt) {
-          const pt = this.lastRestore;
-          return null !== pt && tt - pt.atMs < 3e4 ? pt : null
+        unheldRestore(rr) {
+          const Wr = this.lastRestore;
+          return null !== Wr && rr - Wr.atMs < 3e4 ? Wr : null
         }
         contextRestored() {
-          const tt = this.take();
-          if (null === tt) this.lastRestore = null;
+          const rr = this.take();
+          if (null === rr) this.lastRestore = null;
           else {
-            var pt, ht;
-            const Lt = this.unheldRestore(tt.lostAtMs);
+            var Wr, or;
+            const mr = this.unheldRestore(rr.lostAtMs);
             this.lastRestore = {
               atMs: this.now(),
-              firstLostAtMs: null !== (pt = null === Lt || void 0 === Lt ? void 0 : Lt.firstLostAtMs) && void 0 !== pt ? pt : tt.lostAtMs,
-              asked: null !== (ht = null === Lt || void 0 === Lt ? void 0 : Lt.asked) && void 0 !== ht && ht || tt.asked
+              firstLostAtMs: null !== (Wr = null === mr || void 0 === mr ? void 0 : mr.firstLostAtMs) && void 0 !== Wr ? Wr : rr.lostAtMs,
+              asked: null !== (or = null === mr || void 0 === mr ? void 0 : mr.asked) && void 0 !== or && or || rr.asked
             };
-            const Rt = tt.asked ? "restore_context" : "natural";
-            this.Km(`webgl_restored_${Rt}_${tt.delay}`, `WebGL2 context restored (${Rt}, wasm)`)
+            const xr = rr.asked ? "restore_context" : "natural";
+            this.Cn(`webgl_restored_${xr}_${rr.delay}`, `WebGL2 context restored (${xr}, wasm)`)
           }
         }
         gaveUp() {
-          const tt = this.take();
-          if (null !== tt) {
-            var pt;
-            const ht = this.unheldRestore(tt.lostAtMs),
-              Lt = null === ht ? tt.delay : (0, Oh.h)(this.now() - ht.firstLostAtMs),
-              Rt = tt.asked || null !== (pt = null === ht || void 0 === ht ? void 0 : ht.asked) && void 0 !== pt && pt ? "restore_tried" : "restore_untried";
-            this.Km(`webgl_rejoin_${Rt}_${Lt}`, "WebGL2 context not restored: rejoining (wasm)")
+          const rr = this.take();
+          if (null !== rr) {
+            var Wr;
+            const or = this.unheldRestore(rr.lostAtMs),
+              mr = null === or ? rr.delay : (0, Lo.i)(this.now() - or.firstLostAtMs),
+              xr = rr.asked || null !== (Wr = null === or || void 0 === or ? void 0 : or.asked) && void 0 !== Wr && Wr ? "restore_tried" : "restore_untried";
+            this.Cn(`webgl_rejoin_${xr}_${mr}`, "WebGL2 context not restored: rejoining (wasm)")
           }
           this.lastRestore = null
         }
         take() {
-          const tt = this.lostAtMs;
-          return null === tt ? null : (this.lostAtMs = null, {
-            lostAtMs: tt,
-            delay: (0, Oh.h)(this.now() - tt),
+          const rr = this.lostAtMs;
+          return null === rr ? null : (this.lostAtMs = null, {
+            lostAtMs: rr,
+            delay: (0, Lo.i)(this.now() - rr),
             asked: this.asked
           })
         }
-      }(DL.reportRenderRecovery),
-      we = new class {
-        constructor(tt) {
-          var pt, ht, Lt, Rt;
-          this.deps = tt, this.firstLostAtMs = null, this.lastLostAtMs = 0, this.heldReload = null, this.generation = 0, this.watched = new WeakSet, this.pageHideWatched = !1, this.storage = void 0, this.now = void 0, this.wallNow = void 0, this.setTimer = void 0, this.storage = null !== (pt = tt.storage) && void 0 !== pt ? pt : fh.h, this.now = null !== (ht = tt.now) && void 0 !== ht ? ht : performance.now.bind(performance), this.wallNow = null !== (Lt = tt.wallNow) && void 0 !== Lt ? Lt : Date.now, this.setTimer = null !== (Rt = tt.setTimer) && void 0 !== Rt ? Rt : (tt, pt) => {
-            setTimeout(tt, pt)
+      }(bm.reportRenderRecovery),
+      pX = new class {
+        constructor(rr) {
+          var Wr, or, mr, xr;
+          this.deps = rr, this.firstLostAtMs = null, this.lastLostAtMs = 0, this.heldReload = null, this.generation = 0, this.watched = new WeakSet, this.pageHideWatched = !1, this.storage = void 0, this.now = void 0, this.wallNow = void 0, this.setTimer = void 0, this.storage = null !== (Wr = rr.storage) && void 0 !== Wr ? Wr : qr.j, this.now = null !== (or = rr.now) && void 0 !== or ? or : performance.now.bind(performance), this.wallNow = null !== (mr = rr.wallNow) && void 0 !== mr ? mr : Date.now, this.setTimer = null !== (xr = rr.setTimer) && void 0 !== xr ? xr : (rr, Wr) => {
+            setTimeout(rr, Wr)
           }
         }
-        watch(tt, pt) {
-          this.watched.has(tt) || (this.watched.add(tt), tt.addEventListener("webglcontextlost", (() => {
-            pt() && this.lost()
-          })), tt.addEventListener("webglcontextrestored", (() => {
+        watch(rr, Wr) {
+          this.watched.has(rr) || (this.watched.add(rr), rr.addEventListener("webglcontextlost", (() => {
+            Wr() && this.lost()
+          })), rr.addEventListener("webglcontextrestored", (() => {
             this.restored()
           })), this.pageHideWatched || (this.pageHideWatched = !0, window.addEventListener("pagehide", (() => {
             this.pageHide()
@@ -6050,33 +6486,33 @@ export const modules = {
           }))))
         }
         lost() {
-          const tt = this.now();
-          null === this.firstLostAtMs && (this.firstLostAtMs = tt, this.writeMarker({
+          const rr = this.now();
+          null === this.firstLostAtMs && (this.firstLostAtMs = rr, this.writeMarker({
             lostAt: this.wallNow()
-          })), this.lastLostAtMs = tt, null === this.heldReload && this.generation++
+          })), this.lastLostAtMs = rr, null === this.heldReload && this.generation++
         }
         restored() {
           if (null === this.firstLostAtMs || null !== this.heldReload) return;
-          const tt = this.now(),
-            pt = ++this.generation;
+          const rr = this.now(),
+            Wr = ++this.generation;
           this.setTimer((() => {
-            pt === this.generation && this.end("restored", tt)
+            Wr === this.generation && this.end("restored", rr)
           }), 3e4)
         }
-        reload(tt) {
-          let pt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        reload(rr) {
+          let Wr = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
           if (null !== this.heldReload) return;
-          if (null === this.firstLostAtMs && (pt ? this.lastLostAtMs = this.now() : this.lost()), this.deps.probe()) return this.end("cleared_reload"), void tt();
-          this.heldReload = tt, this.deps.hold(!0);
-          const ht = ++this.generation,
-            Lt = () => this.lastLostAtMs + Gh.b + 5e3,
-            Rt = () => {
-              this.setTimer(At, Math.max(0, Math.min(5e3, Lt() - this.now())))
+          if (null === this.firstLostAtMs && (Wr ? this.lastLostAtMs = this.now() : this.lost()), this.deps.probe()) return this.end("cleared_reload"), void rr();
+          this.heldReload = rr, this.deps.hold(!0);
+          const or = ++this.generation,
+            mr = () => this.lastLostAtMs + Uo.b + 5e3,
+            xr = () => {
+              this.setTimer(Vr, Math.max(0, Math.min(5e3, mr() - this.now())))
             },
-            At = () => {
-              ht === this.generation && (this.deps.probe() ? this.release("cleared_reload", tt) : this.now() >= Lt() ? this.release("gave_up", tt) : Rt())
+            Vr = () => {
+              or === this.generation && (this.deps.probe() ? this.release("cleared_reload", rr) : this.now() >= mr() ? this.release("gave_up", rr) : xr())
             };
-          Rt()
+          xr()
         }
         releaseNow() {
           null !== this.heldReload && this.release("gave_up", this.heldReload)
@@ -6085,2867 +6521,2880 @@ export const modules = {
           null !== this.firstLostAtMs && this.clear()
         }
         pageHide() {
-          let tt = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+          let rr = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
           if (null === this.firstLostAtMs) return;
-          const pt = (0, rh.i)(this.storage);
-          null !== pt && this.writeMarker(tt ? {
-            lostAt: pt.lostAt
+          const Wr = (0, Fo.d)(this.storage);
+          null !== Wr && this.writeMarker(rr ? {
+            lostAt: Wr.lostAt
           } : {
-            ...pt,
+            ...Wr,
             leftAt: this.wallNow()
           })
         }
-        release(tt, pt) {
-          this.end(tt), pt()
+        release(rr, Wr) {
+          this.end(rr), Wr()
         }
-        end(tt) {
-          let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.now();
-          const ht = this.firstLostAtMs;
-          if (this.clear(), null !== ht) {
+        end(rr) {
+          let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.now();
+          const or = this.firstLostAtMs;
+          if (this.clear(), null !== or) {
             const {
-              code: Lt,
-              message: Rt
-            } = (0, rh.m)(tt, pt - ht);
-            this.deps.Km(Lt, Rt)
+              code: mr,
+              message: xr
+            } = (0, Fo.h)(rr, Wr - or);
+            this.deps.Cn(mr, xr)
           }
         }
         clear() {
-          this.firstLostAtMs = null, this.generation++, null !== this.heldReload && (this.heldReload = null, this.deps.hold(!1)), this.storage.removeItem(rh.e)
+          this.firstLostAtMs = null, this.generation++, null !== this.heldReload && (this.heldReload = null, this.deps.hold(!1)), this.storage.removeItem(Fo.c)
         }
-        writeMarker(tt) {
-          this.storage.setItem(rh.e, tt)
+        writeMarker(rr) {
+          this.storage.setItem(Fo.c, rr)
         }
       }({
-        Km: DL.reportRenderRecovery,
-        probe: () => Kh("rust_webgl1" === (0, wA.A)()),
-        hold: tt => {
-          ve.hold(tt)
+        Cn: bm.reportRenderRecovery,
+        probe: () => ao("rust_webgl1" === (0, BZ.L)()),
+        hold: rr => {
+          NX.hold(rr)
         }
       });
-    let xe = !1,
-      He = !0,
-      Ve = null,
-      ce = !1,
-      ze = !1;
+    let KX = !1,
+      LX = !0,
+      lX = null,
+      QX = null,
+      FX = 0,
+      aX = !1,
+      CX = !1,
+      AX = null,
+      fX = null,
+      wX = null,
+      OX = !1,
+      kX = null,
+      hX = 0;
 
-    function ae() {
-      if (null === Oe) return null;
+    function cX() {
+      if (null === Jg) return null;
       const {
-        canvas: tt,
-        element: pt,
-        backend: ht
-      } = Oe, Lt = {
-        canvas: pt,
-        renderer: dh.d[ht]
+        canvas: rr,
+        element: Wr,
+        backend: or
+      } = Jg, mr = {
+        canvas: Wr,
+        renderer: vo.e[or]
       };
-      return tt === pt ? Lt : {
-        ...Lt,
-        contextEvents: tt,
+      return rr === Wr ? mr : {
+        ...mr,
+        contextEvents: rr,
         noVideo: "the game canvas was transferred to an OffscreenCanvas (iOS mid frames)",
-        backing: tt
+        backing: rr
       }
     }
 
-    function Ee() {
-      return iU ??= Promise.all([ht.e(180), ht.e(101), ht.e(251), ht.e(280), ht.e(105), ht.e(104), ht.e(275), ht.e(164), ht.e(165), ht.e(250), ht.e(55), ht.e(313), ht.e(81)]).then((() => ht(57283))).then((tt => (KU = tt, Object.assign(globalThis, {
-        bloxdPreviewPage: tt.pagePreviews()
-      }), tt)), (tt => {
-        throw iU = null, tt
-      })), iU
+    function bX() {
+      return Hd ??= Promise.all([or.e(190), or.e(104), or.e(119), or.e(253), or.e(272), or.e(125), or.e(174), or.e(251), or.e(107), or.e(56), or.e(173), or.e(275), or.e(82)]).then((() => or(53199))).then((rr => (qd = rr, Object.assign(globalThis, {
+        bloxdPreviewPage: rr.pagePreviews()
+      }), rr)), (rr => {
+        throw Hd = null, rr
+      })), Hd
     }
 
-    function Se() {
-      return fU ??= ht.e(79).then((() => ht(58728))).catch((tt => {
-        throw fU = null, new xt.d(tt)
-      })), fU
+    function GX() {
+      return Jd ??= or.e(80).then((() => or(54209))).catch((rr => {
+        throw Jd = null, new Pr.e(rr)
+      })), Jd
     }
-    class Je {
+    class tX {
       constructor() {
         this.client = "wasm", this.host = null
       }
-      open(tt) {
-        return null !== this.host ? tt(this.host) : Ee().then((pt => (this.host ??= new pt.WasmPreviewHost(pt.pagePreviews()), tt(this.host))))
+      open(rr) {
+        return null !== this.host ? rr(this.host) : bX().then((Wr => (this.host ??= new Wr.WasmPreviewHost(Wr.pagePreviews()), rr(this.host))))
       }
-      openMob(tt) {
-        return this.open((pt => pt.openMob(tt)))
+      openMob(rr) {
+        return this.open((Wr => Wr.openMob(rr)))
       }
-      openPet(tt) {
-        return this.open((pt => pt.openPet(tt)))
+      openPet(rr) {
+        return this.open((Wr => Wr.openPet(rr)))
       }
-      openMobLineup(tt) {
-        return this.open((pt => pt.openMobLineup(tt)))
+      openMobLineup(rr) {
+        return this.open((Wr => Wr.openMobLineup(rr)))
       }
-      openCharacter(tt, pt) {
-        return this.open((ht => ht.openCharacter(tt, pt)))
+      openCharacter(rr, Wr) {
+        return this.open((or => or.openCharacter(rr, Wr)))
       }
     }
 
-    function tk() {
-      rU || (rU = !0, FA.g.setHost(new Je), (0, lL.n)(), WA.c.setFollower(rm), Object.assign(globalThis, {
-        bloxdPreviews: FA.g
+    function eX() {
+      Md || (Md = !0, mZ.d.setHost(new tX), (0, Im.n)(), jV.f.setFollower(oS), Object.assign(globalThis, {
+        bloxdPreviews: mZ.d
       }))
     }
 
-    function pk() {
-      Ee().then((tt => {
-        tt.pagePreviews().prefetch()
+    function IX() {
+      bX().then((rr => {
+        rr.pagePreviews().prefetch()
       }), (() => {}))
     }
 
-    function hk() {
-      let tt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      if (OU) return;
-      OU = !0, xe = "play" === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "shell"), He = !xe, console.info(`${xb} starting`), xe && !(0, bL.i)(window.location.pathname) || wm(), TU || (TU = !0, (0, rt.W)(new lh(Ck, Pk, ae)), (0, Tt.m)(new Xh), (0, rt.T)(new sh((() => performance.now() - UG))), (0, rt.L)()), xe && Gt.m.subscribe("appManagerUpdated|gameState", Mk), tk(), (0, DL.setCrashScreen)(bT), (0, QA.k)(), (0, Rh.n)();
-      let pt = null;
+    function vX() {
+      let rr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      if (vd) return;
+      vd = !0, KX = "play" === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "shell"), LX = !KX, console.info(`${Ud} starting`), KX && !(0, Bm.d)(window.location.pathname) || wS(), Id || (Id = !0, (0, Br.hb)(new to(Sn, Kn, cX)), (0, Sr.p)(new eo), (0, Br.db)(new Io((() => performance.now() - GR))), (0, Br.X)()), KX && Rr.l.subscribe("appManagerUpdated|gameState", nn), eX(), (0, bm.setCrashScreen)(yS), (0, MV.i)(), (0, So.m)();
+      let Wr = null;
       try {
-        pt = Zb("bq3nl1bxrt", (() => {
-          var tt, pt;
-          return null !== (tt = null === (pt = dU) || void 0 === pt ? void 0 : pt.ws) && void 0 !== tt ? tt : null
-        }), tt, "csmhgveodn")
-      } catch (Rt) {
-        console.error(`${xb} probes`, Rt)
+        Wr = Sd("q5k2x30uc1", (() => {
+          var rr, Wr;
+          return null !== (rr = null === (Wr = dR) || void 0 === Wr ? void 0 : Wr.ws) && void 0 !== rr ? rr : null
+        }), rr, "idtofkhqrp")
+      } catch (mr) {
+        console.error(`${Ud} probes`, mr)
       }
-      const Lt = function() {
-        const tt = (0, pA.o)(),
-          pt = (0, pA.j)();
-        let ht = !1;
-        return Lt => {
-          tt && !ht && (ht = !0, (0, DL.reportStaleBuildReload)(tt, pt, Lt))
+      const or = function() {
+        const rr = (0, KV.o)(),
+          Wr = (0, KV.k)();
+        let or = !1;
+        return mr => {
+          rr && !or && (or = !0, (0, bm.reportStaleBuildReload)(rr, Wr, mr))
         }
       }();
-      Km(), xe || function() {
-        const tt = function(tt) {
-          var pt;
-          const ht = new URLSearchParams(tt),
-            Lt = ht.get("game");
-          return Lt ? {
-            game: Lt,
-            lobby: null !== (pt = ht.get("lobby")) && void 0 !== pt ? pt : null
+      xS(), KX || function() {
+        const rr = function(rr) {
+          var Wr;
+          const or = new URLSearchParams(rr),
+            mr = or.get("game");
+          return mr ? {
+            game: mr,
+            lobby: null !== (Wr = or.get("lobby")) && void 0 !== Wr ? Wr : null
           } : null
         }(window.location.search);
-        if (tt) return (0, dp.j)(tt.game) && Km().request(), void Ak(tt.game, tt.lobby);
-        const pt = new URLSearchParams(window.location.search).get("ws");
-        if (!pt) return;
-        jU.then((tt => {
-          tt && async function(tt, pt) {
+        if (rr) return (0, IW.l)(rr.game) && xS().request(), void HX(rr.game, rr.lobby);
+        const Wr = new URLSearchParams(window.location.search).get("ws");
+        if (!Wr) return;
+        mR.then((rr => {
+          rr && async function(rr, Wr) {
             try {
-              await (0, xt.n)(tt), sG = Zk(new WebSocket(pt)), null !== sG && uA.d.setGame(null), Lk()
-            } catch (Rt) {
-              console.error(`${xb} ?ws=${pt} did not attach`, Rt)
+              await (0, Pr.k)(rr), Zg = Cn(new WebSocket(Wr)), null !== Zg && rZ.e.setGame(null), JX()
+            } catch (mr) {
+              console.error(`${Ud} ?ws=${Wr} did not attach`, mr)
             }
-          }(tt, pt)
+          }(rr, Wr)
         }))
-      }(), async function(tt) {
-        var pt, Lt, At, bt, Ut, et;
-        if ("undefined" === typeof WebAssembly) return hm("noWebAssembly", "unsupported", "This browser has no WebAssembly"), null;
-        const kt = (0, wA.U)();
-        let Tt = await (0, wA.I)();
-        if (Rm(Tt) && function() {
-            const tt = Date.now();
-            return !(0, xp.s)((0, xp.t)(), Am, tt, xp.e) && (0, xp.r)(Am, tt, xp.e)
+      }(), AX = Wr, MX(Wr, or)
+    }
+
+    function MX(rr, Wr) {
+      (async function(rr) {
+        var Wr, mr, xr, Vr, Zr, dr;
+        hX > 0 && (fr = hX, wr = performance.now(), lr = null, Qr = null, ar = "previews", Cr = null, Ar = !1, (0, bm.setCrashCoreRecycles)(hX));
+        if ("undefined" === typeof WebAssembly) return Jn("noWebAssembly", "unsupported", "This browser has no WebAssembly"), null;
+        const gr = (0, BZ.cb)();
+        let Xr = await (0, BZ.S)();
+        if (Hn(Xr) && function() {
+            const rr = Date.now();
+            return !(0, PW.m)((0, PW.p)(), un, rr, PW.b) && (0, PW.l)(un, rr, PW.b)
           }()) {
-          const tt = bm(Tt, kt),
-            pt = await async function(tt) {
+          const rr = Tn(Xr, gr),
+            Wr = await async function(rr) {
               let {
-                decline: pt,
-                detail: ht,
-                details: Lt
-              } = tt;
-              console.warn(`${xb} ${ht}: waiting for a WebGL context`);
-              const Rt = performance.now(),
-                At = await cA({
-                  sleep: (tt, pt) => (0, ph.d)(tt, pt).catch((() => {})),
+                decline: Wr,
+                detail: or,
+                details: mr
+              } = rr;
+              console.warn(`${Ud} ${or}: waiting for a WebGL context`);
+              const xr = performance.now(),
+                Vr = await DZ({
+                  sleep: (rr, Wr) => (0, go.e)(rr, Wr).catch((() => {})),
                   repick: async () => {
-                    const tt = await (0, wA.W)();
-                    return Rm(tt) ? null : {
-                      BO: tt
+                    const rr = await (0, BZ.db)();
+                    return Hn(rr) ? null : {
+                      OE: rr
                     }
                   },
-                  showScreen: tt => {
-                    const ht = (0, Dp.l)("blockedAfterLoss" === pt ? "graphicsLost" : "noContext");
-                    return lp({
-                      ...ht,
-                      cancel: xe ? ht.cancel : null
-                    }, tt)
+                  showScreen: rr => {
+                    const or = (0, kW.h)("blockedAfterLoss" === Wr ? "graphicsLost" : "noContext");
+                    return GW({
+                      ...or,
+                      cancel: KX ? or.cancel : null
+                    }, rr)
                   }
                 }),
-                bt = String(Math.round(performance.now() - Rt));
-              if (null === At.picked) {
-                const tt = At.gaveUp ? "waited" : "left";
-                return (0, DL.reportLoadRecovery)({
+                Zr = String(Math.round(performance.now() - xr));
+              if (null === Vr.picked) {
+                const rr = Vr.gaveUp ? "waited" : "left";
+                return (0, bm.reportLoadRecovery)({
                   step: "noContext",
                   outcome: "gaveUp",
-                  tries: At.tries,
-                  detail: `${ht}; ${tt}`,
+                  tries: Vr.tries,
+                  detail: `${or}; ${rr}`,
                   details: {
-                    ...Lt,
-                    waitedMs: bt
+                    ...mr,
+                    waitedMs: Zr
                   }
-                }), At.gaveUp ? {
+                }), Vr.gaveUp ? {
                   gaveUp: !0
-                } : ((0, Tp.f)("/"), null)
+                } : ((0, pW.c)("/"), null)
               }
               const {
-                BO: Ut
-              } = At.picked;
-              if (!(0, pL.m)(Ut)) {
-                var Gt;
-                const tt = null !== (Gt = null === Ut || void 0 === Ut ? void 0 : Ut.backend) && void 0 !== Gt ? Gt : "none";
-                (0, DL.reportLoadRecovery)({
+                OE: dr
+              } = Vr.picked;
+              if (!(0, gm.u)(dr)) {
+                var Rr;
+                const rr = null !== (Rr = null === dr || void 0 === dr ? void 0 : dr.backend) && void 0 !== Rr ? Rr : "none";
+                (0, bm.reportLoadRecovery)({
                   step: "noContext",
                   outcome: "recovered",
-                  tries: At.tries,
-                  detail: ht,
+                  tries: Vr.tries,
+                  detail: or,
                   details: {
-                    ...Lt,
-                    backend: tt,
-                    waitedMs: bt
+                    ...mr,
+                    backend: rr,
+                    waitedMs: Zr
                   }
-                }), null !== Ut && (0, wA.Q)(Ut.backend)
+                }), null !== dr && (0, BZ._)(dr.backend)
               }
-              return At.picked
-            }(tt);
-          if (null === pt) return null;
-          if ("gaveUp" in pt) return (0, DL.setCrashBackend)("unsupported"), hm("browser", tt.decline, tt.detail, {
-            ...tt.details,
+              return Vr.picked
+            }(rr);
+          if (null === Wr) return null;
+          if ("gaveUp" in Wr) return (0, bm.setCrashBackend)("unsupported"), Jn("browser", rr.decline, rr.detail, {
+            ...rr.details,
             afterWait: "true"
           }), null;
-          Tt = pt.BO
+          Xr = Wr.OE
         }
-        const Ot = await async function(tt, pt) {
-          const ht = (0, pL.m)(tt) ? bm(tt, pt) : null;
-          if (null === ht || void 0 === ht || !ht.retries) return tt;
-          console.warn(`${xb} ${ht.detail}: picking again in ${Lm} ms`), await new Promise((tt => {
-            setTimeout(tt, Lm)
+        const Sr = await async function(rr, Wr) {
+          const or = (0, gm.u)(rr) ? Tn(rr, Wr) : null;
+          if (null === or || void 0 === or || !or.retries) return rr;
+          console.warn(`${Ud} ${or.detail}: picking again in ${qn} ms`), await new Promise((rr => {
+            setTimeout(rr, qn)
           }));
-          const Lt = await (0, wA.W)();
-          if (!(0, pL.m)(Lt)) {
-            var Rt;
-            (0, DL.reportNoBackendRetry)("reprobed", ht.decline, ht.detail, {
-              ...ht.details,
-              backend: null !== (Rt = null === Lt || void 0 === Lt ? void 0 : Lt.backend) && void 0 !== Rt ? Rt : "none"
-            }), null !== Lt && (0, wA.Q)(Lt.backend)
+          const mr = await (0, BZ.db)();
+          if (!(0, gm.u)(mr)) {
+            var xr;
+            (0, bm.reportNoBackendRetry)("reprobed", or.decline, or.detail, {
+              ...or.details,
+              backend: null !== (xr = null === mr || void 0 === mr ? void 0 : mr.backend) && void 0 !== xr ? xr : "none"
+            }), null !== mr && (0, BZ._)(mr.backend)
           }
-          return Lt
-        }(Tt, kt);
-        if ((0, DL.setCrashBackend)((0, pL.m)(Ot) ? "unsupported" : null !== (pt = null === Ot || void 0 === Ot ? void 0 : Ot.backend) && void 0 !== pt ? pt : "none"), (0, pL.m)(Ot)) return function(tt) {
+          return mr
+        }(Xr, gr);
+        if ((0, bm.setCrashBackend)((0, gm.u)(Sr) ? "unsupported" : null !== (Wr = null === Sr || void 0 === Sr ? void 0 : Sr.backend) && void 0 !== Wr ? Wr : "none"), (0, gm.u)(Sr)) return function(rr) {
           let {
-            decline: pt,
-            detail: ht,
-            details: Lt,
-            retries: Rt
-          } = tt;
-          if (Rt && (0, wp.i)()) return (0, DL.reportNoBackendRetry)("reload", pt, ht, Lt), void em(`${ht}, again after ${Lm} ms`);
-          hm("browser", pt, ht, Rt ? {
-            ...Lt,
-            afterReload: String(wp.y)
-          } : Lt)
-        }(bm(Ot, kt)), null;
-        if ((0, RR.m)("render")) try {
+            decline: Wr,
+            detail: or,
+            details: mr,
+            retries: xr
+          } = rr;
+          if (xr && (0, iW.m)()) return (0, bm.reportNoBackendRetry)("reload", Wr, or, mr), void yn(`${or}, again after ${qn} ms`);
+          Jn("browser", Wr, or, xr ? {
+            ...mr,
+            afterReload: String(iW.w)
+          } : mr)
+        }(Tn(Sr, gr)), null;
+        if ((0, Qx.q)("render")) try {
           const {
-            startRenderDebug: tt
-          } = await Promise.all([ht.e(101), ht.e(63)]).then((() => ht(6954)));
-          tt(Ot)
-        } catch (sp) {
-          console.warn("The render debug topic didn't load", sp)
+            startRenderDebug: rr
+          } = await Promise.all([or.e(104), or.e(64)]).then((() => or(6794)));
+          rr(Sr)
+        } catch (tW) {
+          console.warn("The render debug topic didn't load", tW)
         }
-        if ((0, RR.m)("renderlite")) try {
+        if ((0, Qx.q)("renderlite")) try {
           const {
-            startRenderLite: tt
-          } = await Promise.all([ht.e(346), ht.e(64)]).then((() => ht(58740)));
-          Ke = tt(Ot)
-        } catch (sp) {
-          console.warn("The renderlite debug topic didn't load", sp)
+            startRenderLite: rr
+          } = await Promise.all([or.e(308), or.e(65)]).then((() => or(54217)));
+          ug = rr(Sr)
+        } catch (tW) {
+          console.warn("The renderlite debug topic didn't load", tW)
         }
-        if ((0, RR.m)("stall")) try {
+        if ((0, Qx.q)("stall")) try {
           const {
-            startStallDebug: tt
-          } = await ht.e(73).then((() => ht(58749)));
-          ie = tt()
-        } catch (sp) {
-          console.warn("The stall debug topic didn't load", sp)
+            startStallDebug: rr
+          } = await or.e(74).then((() => or(54222)));
+          Tg = rr()
+        } catch (tW) {
+          console.warn("The stall debug topic didn't load", tW)
         }
-        if ((0, RR.m)("spawn")) try {
+        if ((0, Qx.q)("spawn")) try {
           const {
-            SpawnDebug: tt
-          } = await ht.e(72).then((() => ht(57917)));
-          qe = new tt({
-            position: tt => {
-              const pt = (0, xt.k)();
-              return !(null === pt || void 0 === pt || !pt.isCoreRunning) && pt.api.readPosition(pt.api.localId, tt)
+            SpawnDebug: rr
+          } = await or.e(73).then((() => or(54230)));
+          Yg = new rr({
+            position: rr => {
+              const Wr = (0, Pr.i)();
+              return !(null === Wr || void 0 === Wr || !Wr.isCoreRunning) && Wr.api.readPosition(Wr.api.localId, rr)
             },
-            chunkLoaded: (tt, pt, ht) => {
-              var Lt, Rt;
-              return null !== (Lt = null === (Rt = (0, xt.k)()) || void 0 === Rt ? void 0 : Rt.chunks.isLoaded(tt, pt, ht)) && void 0 !== Lt && Lt
+            chunkLoaded: (rr, Wr, or) => {
+              var mr, xr;
+              return null !== (mr = null === (xr = (0, Pr.i)()) || void 0 === xr ? void 0 : xr.chunks.isLoaded(rr, Wr, or)) && void 0 !== mr && mr
             }
           })
-        } catch (sp) {
-          console.warn("The spawn debug topic didn't load", sp)
+        } catch (tW) {
+          console.warn("The spawn debug topic didn't load", tW)
         }
-        if ((0, RR.m)("playercount")) try {
+        if ((0, Qx.q)("playercount")) try {
           const {
-            startPlayerCountDebug: tt
-          } = await Promise.all([ht.e(347), ht.e(61)]).then((() => ht(58758)));
-          tt()
-        } catch (sp) {
-          console.warn("The playercount debug topic didn't load", sp)
+            startPlayerCountDebug: rr
+          } = await Promise.all([or.e(309), or.e(62)]).then((() => or(54238)));
+          rr()
+        } catch (tW) {
+          console.warn("The playercount debug topic didn't load", tW)
         }
-        if ((0, RR.m)("renderprobe")) try {
+        if ((0, Qx.q)("renderprobe")) try {
           const {
-            startRenderProbe: tt
-          } = await ht.e(65).then((() => ht(58761)));
-          tt(Ot)
-        } catch (sp) {
-          console.warn("The renderprobe debug topic didn't load", sp)
+            startRenderProbe: rr
+          } = await or.e(66).then((() => or(54241)));
+          rr(Sr)
+        } catch (tW) {
+          console.warn("The renderprobe debug topic didn't load", tW)
         }
-        if ("webgl" === (null === Ot || void 0 === Ot ? void 0 : Ot.backend) && xe && "address" !== wp.p.reason) {
-          const tt = (0, SR.e)(Ot);
-          null !== tt && (0, Hp.j)(tt)
+        if ("webgl" === (null === Sr || void 0 === Sr ? void 0 : Sr.backend) && KX && "address" !== iW.o.reason) {
+          const rr = (0, zV.b)(Sr);
+          null !== rr && (0, jW.h)(rr)
         }
-        const ft = null !== (Lt = null === Ot || void 0 === Ot ? void 0 : Ot.backend) && void 0 !== Lt ? Lt : null;
-        Le.adapter = null !== (At = null === Ot || void 0 === Ot ? void 0 : Ot.adapter) && void 0 !== At ? At : null, Le.boundAtMs = null, Le.indirectHangs = null, Le.restoresSkipped = null;
-        const Kt = !(0, pL.jb)();
-        null === Ot || (0, pL.F)(Ot.reason) || console.info(`${xb} drawing with ${Ot.backend}: ${Ot.reason}`);
-        const it = (0, wA.y)();
-        lt("previews"), lU(!0), (0, xt.v)((tt => {
+        const Er = null !== (mr = null === Sr || void 0 === Sr ? void 0 : Sr.backend) && void 0 !== mr ? mr : null;
+        kg.adapter = null !== (xr = null === Sr || void 0 === Sr ? void 0 : Sr.adapter) && void 0 !== xr ? xr : null, kg.boundAtMs = null, kg.indirectHangs = null, kg.restoresSkipped = null;
+        const Nr = !(0, gm.xb)();
+        null === Sr || (0, gm.G)(Sr.reason) || console.info(`${Ud} drawing with ${Sr.backend}: ${Sr.reason}`);
+        const Ur = (0, BZ.I)();
+        kr("previews"), xR(!0), (0, Pr.s)((rr => {
           try {
-            null !== ft && (ee = tt.startSkyFeed, Tm(), function(tt) {
-              var pt, ht;
-              be = tt.rasterText, WG = tt.setTextLocalPlayer, tt.setTextLocalPlayer(null !== (pt = null === (ht = dG) || void 0 === ht ? void 0 : ht.info.playerDbId) && void 0 !== pt ? pt : null), Ue = tt.drainTextRerasters, Ge = tt.loadTextIcons, tt.warmText((() => Qe)), tt.textChanged(Ae), Qe && setTimeout(Ge, 0)
-            }(tt), ke = tt.startShellAnalytics, Ym())
+            null !== Er && (eg = rr.startSkyFeed, rS(), function(rr) {
+              var Wr, or;
+              bg = rr.rasterText, Rg = rr.setTextLocalPlayer, rr.setTextLocalPlayer(null !== (Wr = null === (or = dg) || void 0 === or ? void 0 : or.info.playerDbId) && void 0 !== Wr ? Wr : null), Gg = rr.drainTextRerasters, tg = rr.loadTextIcons, rr.warmText((() => Pg)), rr.textChanged(cg), Pg && setTimeout(tg, 0)
+            }(rr), Ig = rr.startShellAnalytics, XS())
           } finally {
-            ze || (oe = tt.followMenuPrefs({
-              setSoundPrefs: Fk,
-              setEnvPrefs: nk,
-              setUiPrefs: gk,
-              setLookPrefs: vk
-            }))
+            CX || (sg = rr.followMenuPrefs({
+              setSoundPrefs: Qn,
+              setEnvPrefs: Fn,
+              setUiPrefs: Ln,
+              setLookPrefs: an
+            }), yg = rr.watchTouchWalkKeys(Pr.i))
           }
-        })), (0, xt.o)(YU).catch((tt => {
-          console.warn(`${xb} the game code did not load: a join asks again`, tt)
+        })), (0, Pr.m)(yd).catch((rr => {
+          console.warn(`${Ud} the game code did not load: a join asks again`, rr)
         }));
-        const qt = (0, wA.n)(Ot);
-        let ot, It;
-        qt.catch((() => {}));
-        const Yt = (0, FL.d)();
-        "loading" === (0, gp.u)() && (st(), lt("load"));
+        const zr = (0, BZ.q)(Sr);
+        let Dr, pr;
+        zr.catch((() => {}));
+        const Kr = (0, sm.b)();
+        "loading" === (0, MW.B)() && (cr(), kr("load"));
         try {
-          const tt = null === ft ? null : await (await Ee()).pagePreviews().beginSession();
-          ot = function(tt) {
-              const pt = null !== tt && void 0 !== tt ? tt : document.createElement("canvas");
-              pt.id = "wasm-game-canvas", (0, pb.k)();
-              const ht = (0, jh.g)(),
-                Lt = (0, jh.j)(ht);
-              pt.style.cssText = "position:absolute;top:0;left:0;display:block;touch-action:none;outline:none;background:#000", (0, tb.h)(pt, Lt), (0, jh.e)(pt, ht), pt.width = Lt.bufferWidth, pt.height = Lt.bufferHeight;
-              const Rt = document.createElement("div");
-              return Rt.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;overflow:hidden", Rt.append(pt), jk(Rt, He), Ve = Rt, document.body.append(Rt), pt
-            }(tt), It = rR(ot, Yt, "webgl" === ft, null === tt && null === (0, wA.F)()), Ne.watch(It, LT), we.watch(It, LT),
-            function(tt) {
-              if (kT.has(tt)) return;
-              kT.add(tt), tt.addEventListener("webglcontextlost", (() => {
-                var tt;
-                const pt = null !== MG && Sm(),
-                  ht = null === (tt = window.bloxdRenderDebug) || void 0 === tt ? void 0 : tt.vaos;
+          const rr = null === Er ? null : await (await bX()).pagePreviews().beginSession();
+          Dr = function(rr) {
+              const Wr = null !== rr && void 0 !== rr ? rr : document.createElement("canvas");
+              Wr.id = "wasm-game-canvas", (0, aZ.p)();
+              const or = (0, Go.i)(),
+                mr = (0, Go.m)(or);
+              Wr.style.cssText = "position:absolute;top:0;left:0;display:block;touch-action:none;outline:none;background:#000", (0, FZ.g)(Wr, mr), (0, Go.e)(Wr, or), Wr.width = mr.bufferWidth, Wr.height = mr.bufferHeight;
+              const xr = document.createElement("div");
+              return xr.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;overflow:hidden", xr.append(Wr), En(xr, LX), lX = xr, document.body.append(xr), Wr
+            }(rr), pr = cx(Dr, Kr, "webgl" === Er, null === rr && null === (0, BZ.N)()), QX = {
+              surface: pr,
+              backend: Er
+            }, DX.watch(pr, qS), pX.watch(pr, qS),
+            function(rr) {
+              if (rE.has(rr)) return;
+              rE.add(rr), rr.addEventListener("webglcontextlost", (() => {
+                var Wr, or;
+                if ((null === (Wr = QX) || void 0 === Wr ? void 0 : Wr.surface) !== rr) return;
+                const mr = null !== Wg && eS(),
+                  xr = null === (or = window.bloxdRenderDebug) || void 0 === or ? void 0 : or.vaos;
                 setTimeout((() => {
-                  var tt, Lt, Rt, At, bt;
-                  null === (tt = Ke) || void 0 === tt || tt.glContextLost(pt, ht, null !== (Lt = null !== (Rt = !1 === (null === (At = qU) || void 0 === At ? void 0 : At.isStopped) ? qU.addDistanceInUse() : null) && void 0 !== Rt ? Rt : null === (bt = eT()) || void 0 === bt ? void 0 : bt.horizontal) && void 0 !== Lt ? Lt : null)
+                  var rr, Wr, or, Vr, Zr;
+                  null === (rr = ug) || void 0 === rr || rr.glContextLost(mr, xr, null !== (Wr = null !== (or = !1 === (null === (Vr = ud) || void 0 === Vr ? void 0 : Vr.isStopped) ? ud.addDistanceInUse() : null) && void 0 !== or ? or : null === (Zr = jS()) || void 0 === Zr ? void 0 : Zr.horizontal) && void 0 !== Wr ? Wr : null)
                 }), 0)
               }))
-            }(It)
-        } catch (Rt) {
-          return dt("fetch"), await DT({
-            site: ab,
-            error: Rt
+            }(pr)
+        } catch (eW) {
+          return tr("fetch"), await NE({
+            site: Ld,
+            error: eW
           }, (() => {
-            (0, DL.showUnsupported)((0, Dp.q)("fetch"), qb.e.fetch, `the previews did not load: ${String(Rt)}`)
+            (0, bm.showUnsupported)((0, kW.n)("fetch"), qZ.f.fetch, `the previews did not load: ${String(eW)}`)
           })), null
         }
-        let Bt;
-        st(), lt("loading" === (0, gp.u)() ? "load" : "build");
+        let Lr;
+        cr(), kr("loading" === (0, MW.B)() ? "load" : "build");
         try {
-          Bt = await qt
-        } catch (Rt) {
-          return dt("fetch"), await DT({
-            site: ab,
-            error: Rt
+          Lr = await zr
+        } catch (eW) {
+          return tr("fetch"), await NE({
+            site: Ld,
+            error: eW
           }, (() => {
-            (0, DL.showUnsupported)((0, Dp.q)("fetch"), qb.e.fetch, `the ${null!==ft&&void 0!==ft?ft:"client"} build did not load: ${String(Rt)}`)
+            (0, bm.showUnsupported)((0, kW.n)("fetch"), qZ.f.fetch, `the ${null!==Er&&void 0!==Er?Er:"client"} build did not load: ${String(eW)}`)
           })), null
         }
-        const Dt = (0, wA.h)(),
-          Mt = !Dt && !0 !== fh.h.getItem(Hb),
-          Ct = !Dt && "loading" === (0, gp.u)();
-        lt("load"), await (0, xA.c)(Bt, {
-          reloadFailedDownload: Mt
-        }), Ct && !(0, gp.R)() && await (0, xA.c)(Bt, {
-          reloadFailedDownload: Mt
+        const Fr = (0, BZ.i)(),
+          Or = !Fr && !0 !== qr.j.getItem(zd),
+          br = !Fr && "loading" === (0, MW.B)();
+        kr("load"), await (0, NZ.e)(Lr, {
+          reloadFailedDownload: Or
+        }), br && !(0, MW.U)() && await (0, NZ.e)(Lr, {
+          reloadFailedDownload: Or
         });
-        let jt = !1,
-          Wt = !1;
-        const ut = (0, gp.k)();
-        if (!(0, gp.R)() && ("compile" === ut || "instantiate" === ut) && (0, gp.M)()) {
-          const tt = (0, gp.h)();
-          console.warn(`${xb} the wasm client did not ${ut} here (${tt}): loading it again`);
-          const pt = await async function(tt) {
-            let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : HA,
-              ht = !1,
-              Lt = 0;
-            for (const Rt of pt) {
-              if (!tt.retryable()) break;
-              if (tt.outOfMemory() && (ht = !0, "spent" === tt.stepDownMemory())) return {
+        let Gr = !1,
+          er = !1;
+        const Ir = (0, MW.r)();
+        if (!(0, MW.U)() && ("compile" === Ir || "instantiate" === Ir) && (0, MW.R)()) {
+          const rr = (0, MW.k)();
+          console.warn(`${Ud} the wasm client did not ${Ir} here (${rr}): loading it again`);
+          const Wr = await async function(rr) {
+            let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : UZ,
+              or = !1,
+              mr = 0;
+            for (const xr of Wr) {
+              if (!rr.retryable()) break;
+              if (rr.outOfMemory() && (or = !0, "spent" === rr.stepDownMemory())) return {
                 recovered: !1,
-                tries: Lt,
-                outOfMemory: ht,
+                tries: mr,
+                outOfMemory: or,
                 spent: !0
               };
-              if (await tt.sleep(Rt), Lt++, await tt.retry()) return {
+              if (await rr.sleep(xr), mr++, await rr.retry()) return {
                 recovered: !0,
-                tries: Lt,
-                outOfMemory: ht,
+                tries: mr,
+                outOfMemory: or,
                 spent: !1
               }
             }
-            return ht ||= tt.outOfMemory(), {
+            return or ||= rr.outOfMemory(), {
               recovered: !1,
-              tries: Lt,
-              outOfMemory: ht,
+              tries: mr,
+              outOfMemory: or,
               spent: !1
             }
           }({
-            sleep: tt => (0, ph.d)(tt),
-            outOfMemory: () => (0, wh.b)((0, gp.j)()),
-            retryable: gp.M,
-            stepDownMemory: () => "instantiate" !== (0, gp.k)() || !km() || (0, IL.w)() ? "none" : "halve" === (0, IL.t)() ? "halved" : "spent",
-            retry: xA.f
+            sleep: rr => (0, go.e)(rr),
+            outOfMemory: () => (0, Po.c)((0, MW.p)()),
+            retryable: MW.R,
+            stepDownMemory: () => "instantiate" !== (0, MW.r)() || !Pn() || (0, Om.s)() ? "none" : "halve" === (0, Om.o)() ? "halved" : "spent",
+            retry: NZ.f
           });
-          jt = pt.outOfMemory, Wt = pt.spent;
+          Gr = Wr.outOfMemory, er = Wr.spent;
           const {
-            tries: ht,
-            recovered: Lt
-          } = pt, Rt = Lt ? tt : (0, gp.h)();
-          (0, DL.reportLoadRecovery)({
+            tries: or,
+            recovered: mr
+          } = Wr, xr = mr ? rr : (0, MW.k)();
+          (0, bm.reportLoadRecovery)({
             step: "load",
-            stage: ut,
-            oom: jt,
-            outcome: Lt ? "recovered" : "gaveUp",
-            tries: ht,
-            detail: Rt
+            stage: Ir,
+            oom: Gr,
+            outcome: mr ? "recovered" : "gaveUp",
+            tries: or,
+            detail: xr
           })
         }
-        Qt ??= performance.now();
-        const Pt = BU;
-        if (!(0, gp.R)()) {
-          (0, gp.O)() && "compile" !== ut && "instantiate" !== ut && fh.h.setItem(Hb, !0);
-          const tt = (0, gp.k)();
-          if (dt("instantiate" === tt || null === tt ? `instantiate_${Xt((0,gp.j)())}` : tt), "call" === tt) AT({
-            site: RL.x,
-            error: (0, gp.j)(),
+        lr ??= performance.now();
+        const vr = Pd;
+        if (!(0, MW.U)()) {
+          (0, MW.T)() && "compile" !== Ir && "instantiate" !== Ir && qr.j.setItem(zd, !0);
+          const rr = (0, MW.r)();
+          if (tr("instantiate" === rr || null === rr ? `instantiate_${hr((0,MW.p)())}` : rr), "call" === rr) sS({
+            site: Sm.u,
+            error: (0, MW.p)(),
             header: null
-          }, Pt);
+          }, vr);
           else {
-            const pt = null !== tt && void 0 !== tt ? tt : "instantiate",
-              ht = () => {
-                (0, DL.showUnsupported)((0, Dp.q)(pt), qb.e[pt], (0, gp.h)())
+            const Wr = null !== rr && void 0 !== rr ? rr : "instantiate",
+              or = () => {
+                (0, bm.showUnsupported)((0, kW.n)(Wr), qZ.f[Wr], (0, MW.k)())
               },
-              Lt = "compile" === ut || "instantiate" === ut ? ut : tt;
-            if ("compile" === Lt || "instantiate" === Lt) {
-              const tt = jt || (0, wh.b)((0, gp.j)());
-              if (xe && (tt && km() ? !Wt && "spent" !== (0, IL.t)(Date.now(), !0) : (0, wp.i)())) {
-                const pt = (0, gp.h)();
-                return (0, DL.reportLoadReload)((0, Dp.q)(Lt), qb.e[Lt], pt), em(`the wasm client ${tt?"ran out of memory to":"did not"} ${Lt} here (${pt})`), null
-              }(0, DL.showUnsupported)(tt ? "memory" : (0, Dp.q)(Lt), qb.e[Lt], (0, gp.h)())
-            } else if ("fetch" === pt) {
-              const tt = [Bt.url().href, yp.f.url().href];
-              await DT({
-                site: ab,
-                error: (0, gp.h)(),
-                urls: tt
+              mr = "compile" === Ir || "instantiate" === Ir ? Ir : rr;
+            if ("compile" === mr || "instantiate" === mr) {
+              const rr = Gr || (0, Po.c)((0, MW.p)());
+              if (KX && (rr && Pn() ? !er && "spent" !== (0, Om.o)(Date.now(), !0) : (0, iW.m)())) {
+                const Wr = (0, MW.k)();
+                return (0, bm.reportLoadReload)((0, kW.n)(mr), qZ.f[mr], Wr), yn(`the wasm client ${rr?"ran out of memory to":"did not"} ${mr} here (${Wr})`), null
+              }(0, bm.showUnsupported)(rr ? "memory" : (0, kW.n)(mr), qZ.f[mr], (0, MW.k)())
+            } else if ("fetch" === Wr) {
+              const rr = [Lr.url().href, sW.d.url().href];
+              await NE({
+                site: Ld,
+                error: (0, MW.k)(),
+                urls: rr
               }, (() => {
-                ht()
+                or()
               }))
-            } else ht()
+            } else or()
           }
           return null
-        }(0, np.T)(Bt.url()) && (0, DL.reportUnstreamedCoreLoad)();
-        const gt = (0, gp.y)();
-        let Ft, nt = Pt;
-        lt("core");
+        }
+        0 === hX && (0, qW.S)(Lr.url()) && (0, bm.reportUnstreamedCoreLoad)();
+        const Jr = (0, MW.F)();
+        let Hr, ur = vr;
+        kr("core");
         try {
-          nt = {
-            ...Pt,
-            wasm: gt.LT()
+          ur = {
+            ...vr,
+            wasm: Jr.tS()
           };
           const {
-            Ti: tt
-          } = Bt.bindings, pt = tt.vbt();
-          if (pt !== Zh.z) return dt("core_other"), AT({
-            site: RL.b,
-            error: `core ABI ${pt}, page ABI ${Zh.z}`,
+            WE: rr
+          } = Lr.bindings, Wr = rr.Sy();
+          if (Wr !== so.D) return tr("core_other"), sS({
+            site: Sm.e,
+            error: `core ABI ${Wr}, page ABI ${so.D}`,
             header: null
-          }, nt), null;
-          const [ht, Lt] = (0, Zh.ke)();
-          Ft = new tt(ht, Lt)
-        } catch (Rt) {
-          return dt(`core_${Xt(Rt)}`), AT({
-            site: RL.b,
-            error: Rt,
+          }, ur), null;
+          const [or, mr] = (0, so.Ie)();
+          Hr = new rr(or, mr), fX = Hr
+        } catch (eW) {
+          return tr(`core_${hr(eW)}`), sS({
+            site: Sm.e,
+            error: eW,
             header: null
-          }, nt), null
+          }, ur), null
         }
-        dt("ok"), BU = nt, DU = Bt.bindings;
-        const vt = new RL.g(Ft, gp.o, {
-          onCrash: tt => {
-            var pt;
-            null === (pt = Ke) || void 0 === pt || pt.crashed(tt),
-              function(tt, pt, ht, Lt) {
-                if ("webgpu" !== pt || (0, wA.d)()) return !1;
-                const Rt = function(tt) {
-                  if (tt.site === RL.c && (0, pL.s)(tt.error)) return "frames_refused";
-                  return tt.site === Vb && (0, pL.v)(tt.error) ? "start_failed" : null
-                }(tt);
-                if (null === Rt) return !1;
-                if (null !== (0, pL.gb)(Rt, Lt, (0, LL.d)(tt.error))) return (0, DL.countRenderLost)(Rt, tt.error, Le), !1;
-                return Gh.A.reloaded(null, !1), (0, DL.reportRenderReload)("webgpu", "start_failed" === Rt ? 0 : 1, ht, {
-                  cause: Rt,
-                  error: tt.error,
-                  context: Le,
-                  session: mT(null)
-                }), Xm(), !0
-              }(tt, ft, nt, Kt) || AT(tt, nt)
+        tr("ok"), Pd = ur, jd = Lr.bindings;
+        const Tr = new Sm.i(Hr, MW.v, {
+          onCrash: rr => {
+            var Wr;
+            null === (Wr = ug) || void 0 === Wr || Wr.crashed(rr),
+              function(rr, Wr, or, mr) {
+                if ("webgpu" !== Wr || (0, BZ.d)()) return !1;
+                const xr = function(rr) {
+                  if (rr.site === Sm.f && (0, gm.A)(rr.error)) return "frames_refused";
+                  return rr.site === Dd && (0, gm.C)(rr.error) ? "start_failed" : null
+                }(rr);
+                if (null === xr) return !1;
+                if (null !== (0, gm.ob)(xr, mr, (0, nm.e)(rr.error))) return (0, bm.countRenderLost)(xr, rr.error, kg), !1;
+                return Uo.I.reloaded(null, !1), (0, bm.reportRenderReload)("webgpu", "start_failed" === xr ? 0 : 1, or, {
+                  cause: xr,
+                  error: rr.error,
+                  context: kg,
+                  session: WE(null)
+                }), zS(), !0
+              }(rr, Er, ur, Nr) || sS(rr, ur)
           },
-          onNetEvent: Cm,
-          onReconnectGrace: Jk,
-          onJoinPreloadEnded: Sk,
-          onCoreErrors: (tt, pt) => {
-            var ht, Lt;
-            tt.some((tt => {
+          onNetEvent: BS,
+          onReconnectGrace: In,
+          onJoinPreloadEnded: en,
+          onCoreErrors: (rr, Wr) => {
+            var or, mr;
+            rr.some((rr => {
               let {
-                code: pt
-              } = tt;
-              return pt === Zh.F.RenderDeviceLost
-            })) && ((0, wA.t)(), (0, eh.f)(), ve.deviceLost(), "webgpu" === ft && ((0, LL.e)(Re), Gh.A.lost())), null === (ht = Ke) || void 0 === ht || ht.coreErrors(tt);
-            const Rt = () => {
-              (0, DL.reportCoreErrors)(tt, pt, nt, ((tt, pt) => {
-                var ht;
-                return tt === Zh.F.EnvUnknownSky ? (0, DL.unknownSkyWords)(Vp.d.get("skyBox")) : tt === Zh.F.RenderDeviceLost ? (0, DL.deviceLossWords)(pt, Le.boundAtMs) : null === (ht = Re) || void 0 === ht ? void 0 : ht.Zbt(tt, pt)
+                code: Wr
+              } = rr;
+              return Wr === so.N.RenderDeviceLost
+            })) && ((0, BZ.D)(), (0, zo.c)(), NX.deviceLost(), "webgpu" === Er && ((0, nm.f)(hg), Uo.I.lost())), null === (or = ug) || void 0 === or || or.coreErrors(rr);
+            const xr = () => {
+              (0, bm.reportCoreErrors)(rr, Wr, ur, ((rr, Wr) => {
+                var or;
+                return rr === so.N.EnvUnknownSky ? (0, bm.unknownSkyWords)(ro.c.get("skyBox")) : rr === so.N.RenderDeviceLost ? (0, bm.deviceLossWords)(Wr, kg.boundAtMs) : null === (or = hg) || void 0 === or ? void 0 : or.Ey(rr, Wr)
               }))
             };
-            tt.some((tt => {
+            rr.some((rr => {
               let {
-                code: pt
-              } = tt;
-              return pt === Zh.F.EnvUnknownSky
-            })) ? queueMicrotask(Rt) : Rt(), null === (Lt = pG) || void 0 === Lt || Lt.coreErrors(tt)
+                code: Wr
+              } = rr;
+              return Wr === so.N.EnvUnknownSky
+            })) ? queueMicrotask(xr) : xr(), null === (mr = wR) || void 0 === mr || mr.coreErrors(rr)
           },
-          onRenderReload: (tt, pt, ht) => {
-            ! function(tt, pt, ht, Lt, Rt, At) {
-              var bt;
-              if ((0, wA.d)()) return;
-              const Ut = pt === Zh.Zc.WEBGPU,
-                Gt = Lt === Zh.Zc.PIPELINE_FAILED ? "pipeline_failed" : "lost",
-                et = Lt === Zh.Zc.RESTORE_LOST,
-                kt = Ut && (0, Gh.n)(Le.adapter, ht, "lost" === Gt, et),
-                Tt = (0, LL.h)(Re);
-              null === (bt = Ke) || void 0 === bt || bt.reload(Ut, ht, Gt, null === Tt || void 0 === Tt ? void 0 : Tt.message);
-              const Ot = Ut ? (0, pL.gb)(Gt, Rt, Tt) : null;
-              if (null !== Ot) {
-                (0, DL.countRenderLost)(Gt, Tt, Le);
-                const pt = void 0 === Tt ? "" : ` (${Tt.message})`;
-                return void tt.crash(DL.RENDER_RELOAD_SITE, new Error(`${(0,DL.renderReloadMessage)("webgpu",Gt,ht)} and ${Ot}${pt}`))
+          onRenderReload: (rr, Wr, or) => {
+            ! function(rr, Wr, or, mr, xr, Vr) {
+              var Zr;
+              if ((0, BZ.d)()) return;
+              const dr = Wr === so.ld.WEBGPU,
+                Rr = mr === so.ld.PIPELINE_FAILED ? "pipeline_failed" : "lost",
+                gr = mr === so.ld.RESTORE_LOST,
+                Xr = dr && (0, Uo.q)(kg.adapter, or, "lost" === Rr, gr),
+                Sr = (0, nm.k)(hg);
+              null === (Zr = ug) || void 0 === Zr || Zr.reload(dr, or, Rr, null === Sr || void 0 === Sr ? void 0 : Sr.message);
+              const Er = dr ? (0, gm.ob)(Rr, xr, Sr) : null;
+              if (null !== Er) {
+                (0, bm.countRenderLost)(Rr, Sr, kg);
+                const Wr = void 0 === Sr ? "" : ` (${Sr.message})`;
+                return void rr.crash(bm.RENDER_RELOAD_SITE, new Error(`${(0,bm.renderReloadMessage)("webgpu",Rr,or)} and ${Er}${Wr}`))
               }
-              const rt = Ut ? "webgpu" : "webgl1" === At ? "webgl1" : "webgl";
-              "lost" === Gt && (0, wA.t)();
-              if (!Ut) {
-                if (Ne.gaveUp(), !(0, wp.i)()) {
-                  (0, DL.countRenderLost)(Gt, Tt, Le);
-                  const pt = void 0 === Tt ? "" : ` (${Tt.message})`;
-                  return void tt.crash(DL.RENDER_RELOAD_SITE, new DL.GraphicsLostError(`${(0,DL.renderReloadMessage)(rt,Gt,ht)} and ${wp.f}${pt}`))
+              const Br = dr ? "webgpu" : "webgl1" === Vr ? "webgl1" : "webgl";
+              "lost" === Rr && (0, BZ.D)();
+              if (!dr) {
+                if (DX.gaveUp(), !(0, iW.m)()) {
+                  (0, bm.countRenderLost)(Rr, Sr, kg);
+                  const Wr = void 0 === Sr ? "" : ` (${Sr.message})`;
+                  return void rr.crash(bm.RENDER_RELOAD_SITE, new bm.GraphicsLostError(`${(0,bm.renderReloadMessage)(Br,Rr,or)} and ${iW.h}${Wr}`))
                 }
-                console.warn(`${xb} the GL render device's recovery gave up: the tab reloads once more onto the wasm client`)
-              }(0, DL.reportRenderReload)(rt, ht, BU, {
+                console.warn(`${Ud} the GL render device's recovery gave up: the tab reloads once more onto the wasm client`)
+              }(0, bm.reportRenderReload)(Br, or, Pd, {
                 from: "game",
-                cause: Gt,
-                restoreLost: et,
-                adapterRemembered: kt,
-                error: Tt,
-                context: Le,
-                session: mT(tt.sunShadowsHeld())
-              }), (0, wA.q)();
-              const ft = (0, mt.g)();
-              let Kt = !1;
-              const it = () => {
-                Kt || (Kt = !0, Ut && "lost" !== Gt ? Xm() : we.reload(Xm, Ut))
+                cause: Rr,
+                restoreLost: gr,
+                adapterRemembered: Xr,
+                error: Sr,
+                context: kg,
+                session: WE(rr.sunShadowsHeld())
+              }), (0, BZ.u)();
+              const Nr = (0, nr.f)();
+              let Ur = !1;
+              const zr = () => {
+                Ur || (Ur = !0, dr && "lost" !== Rr ? zS() : pX.reload(zS, dr))
               };
-              let qt = null;
-              const ot = (0, mt.q)((() => {
-                null !== qt && clearTimeout(qt), ft ? setTimeout(it, lm) : it()
+              let Dr = null;
+              const pr = (0, nr.s)((() => {
+                null !== Dr && clearTimeout(Dr), Nr ? setTimeout(zr, US) : zr()
               }));
-              !Kt && ft && (qt = setTimeout((() => {
-                ot(), it()
-              }), jm))
-            }(vt, tt, pt, ht, Kt, ft)
+              !Ur && Nr && (Dr = setTimeout((() => {
+                pr(), zr()
+              }), NS))
+            }(Tr, rr, Wr, or, Nr, Er)
           },
-          onEnvEvent: tt => {
-            var pt;
-            tt.kind === Zh.V.SkyImages ? null === (pt = aU) || void 0 === pt || pt.onEvent(tt.payload) : tt.kind === Zh.V.EnvLighting && (EU = 1 === tt.payload[0])
+          onEnvEvent: rr => {
+            var Wr;
+            rr.kind === so.cb.SkyImages ? null === (Wr = FR) || void 0 === Wr || Wr.onEvent(rr.payload) : rr.kind === so.cb.EnvLighting && (aR = 1 === rr.payload[0])
           },
-          onImages: tt => {
-            var pt;
-            null === (pt = SU) || void 0 === pt || pt.onEvent(tt)
+          onImages: rr => {
+            var Wr;
+            null === (Wr = CR) || void 0 === Wr || Wr.onEvent(rr)
           },
-          onModelRequest: tt => {
-            var pt;
-            null === (pt = VU) || void 0 === pt || pt.request(tt)
+          onModelRequest: rr => {
+            var Wr;
+            null === (Wr = LR) || void 0 === Wr || Wr.request(rr)
           },
-          onModelTaken: (tt, pt) => {
-            var ht;
-            null === (ht = VU) || void 0 === ht || ht.taken(tt, pt)
+          onModelTaken: (rr, Wr) => {
+            var or;
+            null === (or = LR) || void 0 === or || or.taken(rr, Wr)
           },
           onTerrainTexturesWanted: () => {
             queueMicrotask((() => {
-              ! function(tt, pt) {
-                const ht = QU;
-                if (null === ht || tt.isStopped) return;
-                ht.restore((tt => {
-                  (0, DL.reportTerrainTextureFailure)(tt, pt)
-                })).then((pt => {
-                  !1 !== pt || tt.isStopped ? !0 === pt && console.info(`${xb} terrain textures handed over again after the renderer lost them`) : console.warn(`${xb} the terrain textures couldn't be handed over again: the terrain draws blank`)
+              ! function(rr, Wr) {
+                const or = sd;
+                if (null === or || rr.isStopped) return;
+                or.restore((rr => {
+                  (0, bm.reportTerrainTextureFailure)(rr, Wr)
+                })).then((Wr => {
+                  !1 !== Wr || rr.isStopped ? !0 === Wr && console.info(`${Ud} terrain textures handed over again after the renderer lost them`) : console.warn(`${Ud} the terrain textures couldn't be handed over again: the terrain draws blank`)
                 }))
-              }(vt, nt)
+              }(Tr, ur)
             }))
           },
-          onKeepAlive: tt => {
-            const pt = null === MG ? void 0 : CG.get(MG);
-            void 0 !== pt && bA(pt, tt)
+          onKeepAlive: rr => {
+            const Wr = null === Wg ? void 0 : og.get(Wg);
+            void 0 !== Wr && aV(Wr, rr)
           },
           onSends: () => {
-            ! function(tt) {
-              const pt = performance.now();
-              if (tt.forEachNetOut(pT), Em(tt), (0, RL.S)(tt, {
-                  worldgen: uU,
-                  mesh: nU
-                }), null !== re) try {
-                re.sendsWent(tt, pt, performance.now())
-              } catch (Rt) {
-                Mm(Rt)
+            ! function(rr) {
+              const Wr = performance.now();
+              if (rr.forEachNetOut(MS), tS(rr), (0, Sm.Q)(rr, {
+                  worldgen: gR,
+                  mesh: ER
+                }), null !== qg) try {
+                qg.sendsWent(rr, Wr, performance.now())
+              } catch (eW) {
+                ES(eW)
               }
-            }(vt)
+            }(Tr)
           }
-        }, "webgpu" === ft);
-        if (qU = vt, null === (bt = Ch.e.wasmNetReady) || void 0 === bt || bt.call(Ch.e, (() => vt.isStopped ? 0 : vt.netKeptFrames)), null !== tt) {
-          vt.setAntiCheatProbes(gb(gp.o, tt.checks)), tt.watchHeld(nb.CoreFrame, (() => vt.frame)), tt.watchHeld(nb.GlueFrame, (() => Ft.frame));
-          const pt = function(tt, pt) {
-            const ht = new Fb(pt);
-            let Lt = !1;
-            ht.Pm(tt.Pm());
-            const Rt = (0, RA.W)((() => {
-              ht.Pm(tt.Pm())
-            }), vb);
-            let At = 6 * (0, RA.Q)() | 0;
-            const bt = () => {
-              ++At < 6 || (At = 0, tt.checks.stackCheck() && (Lt = !0))
+        }, "webgpu" === Er);
+        if (ud = Tr, null === (Vr = bo.wasmNetReady) || void 0 === Vr || Vr.call(bo, (() => Tr.isStopped ? 0 : Tr.netKeptFrames)), null !== rr) {
+          Tr.setAntiCheatProbes(Rd(MW.v, rr.checks)), rr.watchHeld(Xd.CoreFrame, (() => Tr.frame)), rr.watchHeld(Xd.GlueFrame, (() => Hr.frame));
+          const Wr = function(rr, Wr) {
+            const or = new gd(Wr);
+            let mr = !1;
+            or.yn(rr.yn());
+            const xr = (0, QV.Z)((() => {
+              or.yn(rr.yn())
+            }), nd);
+            let Vr = 6 * (0, QV.R)() | 0;
+            const Zr = () => {
+              ++Vr < 6 || (Vr = 0, rr.checks.stackCheck() && (mr = !0))
             };
-            (0, lb.e)(bt);
-            const Ut = () => {
-              const pt = tt.checkPadCall();
-              0 !== pt && ht.setFlags(pt)
+            (0, Wd.i)(Zr);
+            const dr = () => {
+              const Wr = rr.checkPadCall();
+              0 !== Wr && or.setFlags(Wr)
             };
-            return (0, jb.h)(Ut), {
-              onSend: bt,
+            return (0, rd.i)(dr), {
+              onSend: Zr,
               beforeFrame: () => {
-                Lt && ht.originStackHit() && (Lt = !1)
+                mr && or.originStackHit() && (mr = !1)
               },
-              onEvent: pt => {
-                const Lt = tt.checkEvent(pt);
-                ht.value(Zh.i.ProbeUsedProp, tt.usedProp()), 0 !== Lt && ht.setFlags(Lt)
+              onEvent: Wr => {
+                const mr = rr.checkEvent(Wr);
+                or.value(so.h.ProbeUsedProp, rr.usedProp()), 0 !== mr && or.setFlags(mr)
               },
               stop: () => {
-                (0, RA.Z)(Rt), (0, lb.d)(bt), (0, jb.g)(Ut)
+                (0, QV.ab)(xr), (0, Wd.f)(Zr), (0, rd.f)(dr)
               }
             }
-          }(tt, ((tt, pt, ht) => {
-            let Lt = !1;
-            return KT(vt, (() => {
-              Lt = vt.rings.input.writeRecord(Zh.tb.AntiCheat, tt, pt, ht, 0)
-            })), Lt
+          }(rr, ((rr, Wr, or) => {
+            let mr = !1;
+            return dE(Tr, (() => {
+              mr = Tr.rings.input.writeRecord(so.Ib.AntiCheat, rr, Wr, or, 0)
+            })), mr
           }));
-          vt.isStopped ? pt.stop() : xU = pt
+          Tr.isStopped ? Wr.stop() : pR = Wr
         }
-        kU = (tt, pt, ht) => vt.rings.cmd.writeCmd(tt, pt, ht), mU = tt => vt.rings.cmd.growForCmd(tt), qG = !1, Tm(), (0, xt.w)(vt, {
-          core: Ft,
-          memory: gp.o,
-          staleOr: (tt, pt, ht, Lt) => DT({
-            site: tt,
-            error: pt
-          }, ht, Lt),
-          reportReplayFault: (tt, pt) => {
-            (0, DL.reportReplayFault)(tt, pt, BU)
+        td = (rr, Wr, or) => Tr.rings.cmd.writeCmd(rr, Wr, or), ed = rr => Tr.rings.cmd.growForCmd(rr), YR = !1, rS(), (0, Pr.t)(Tr, {
+          core: Hr,
+          memory: MW.v,
+          staleOr: (rr, Wr, or, mr) => NE({
+            site: rr,
+            error: Wr
+          }, or, mr),
+          reportReplayFault: (rr, Wr) => {
+            (0, bm.reportReplayFault)(rr, Wr, Pd)
           },
-          reportCameraFault: tt => {
-            (0, DL.reportCameraDirectorFault)(tt, BU)
+          reportCameraFault: rr => {
+            (0, bm.reportCameraDirectorFault)(rr, Pd)
           },
-          audio: YU,
-          options: Vp.d,
-          onNetEvent: Cm,
-          sessionInfo: tt => {
-            var pt;
-            return (null === (pt = dG) || void 0 === pt ? void 0 : pt.conn) === tt ? dG.info : null
+          audio: yd,
+          options: ro.c,
+          onNetEvent: BS,
+          sessionInfo: rr => {
+            var Wr;
+            return (null === (Wr = dg) || void 0 === Wr ? void 0 : Wr.conn) === rr ? dg.info : null
           },
-          onEventOverflow: Bk,
-          replayShaderPack: tt => {
-            var pt;
-            null === (pt = pG) || void 0 === pt || pt.replay(tt)
+          onEventOverflow: gn,
+          replayShaderPack: rr => {
+            var Wr;
+            null === (Wr = wR) || void 0 === Wr || Wr.replay(rr)
           },
-          hasPackModel: tt => {
-            var pt, ht;
-            return null !== (null !== (pt = null === (ht = Om()) || void 0 === ht ? void 0 : ht.modelUrl(tt)) && void 0 !== pt ? pt : null)
+          hasPackModel: rr => {
+            var Wr, or;
+            return null !== (null !== (Wr = null === (or = WS()) || void 0 === or ? void 0 : or.modelUrl(rr)) && void 0 !== Wr ? Wr : null)
           },
           connectionSuspended: () => {
-            var tt, pt;
-            return null !== (tt = null === (pt = PG) || void 0 === pt ? void 0 : pt.resume.isResuming()) && void 0 !== tt && tt
+            var rr, Wr;
+            return null !== (rr = null === (Wr = Xg) || void 0 === Wr ? void 0 : Wr.resume.isResuming()) && void 0 !== rr && rr
           },
-          beforeWrite: () => (!OG && vt.rings.net.cursor > 0 && Wm(vt, !1, "all"), !vt.isStopped),
-          beforeOp: () => (!OG && vt.netWrittenSinceFrame > 0 && Wm(vt, !1, "budget"), !vt.isStopped)
-        }), (0, wt.I)({
+          beforeWrite: () => (!JR && Tr.rings.net.cursor > 0 && KS(Tr, !1, "all"), !Tr.isStopped),
+          beforeOp: () => (!JR && Tr.netWrittenSinceFrame > 0 && KS(Tr, !1, "budget"), !Tr.isStopped)
+        }), (0, ir.K)({
           lockPointer: () => {
-            if (!QR(ot)) return !1;
+            if (!Mx(Dr)) return !1;
             try {
-              Promise.resolve(ot.requestPointerLock()).catch((() => {}))
+              Promise.resolve(Dr.requestPointerLock()).catch((() => {}))
             } catch {
               return !1
             }
             return !0
           },
           unlockPointer: () => {
-            (0, Bp.c)()
+            (0, OW.c)()
           },
           leaveGame: () => {
-            Yk()
+            Rn()
           },
-          canvas: () => ot
-        }), HU = (0, wt.y)((() => {
-          var tt;
-          const pt = (0, xt.k)();
-          null === (tt = (0, xt.t)()) || void 0 === tt || tt.followCursorAim(!0 === (null === pt || void 0 === pt ? void 0 : pt.isSessionLive) ? pt : null)
-        })), YG && vt.setUiPrefs(YG);
-        BG && vt.setEnvPrefs(BG);
-        DG && vt.setLookPrefs(DG);
-        const Zt = EA ? SA(EA.preventMovement) : null;
-        Zt && uk(Zt);
-        const yt = (0, IL.n)(),
-          Nt = (0, IL.f)(vt, yt);
-        NU = yt.basis, (0, nL.i)((0, XL.b)(null === Nt ? null : (0, oL.m)(Nt), (0, XL.g)())), yU = Nt;
-        const Ht = (0, vp.d)();
-        let Vt = 1 / 0,
-          ct = !0,
-          zt = yt.shedFootprintBytes;
-        const Et = new IA.c(Ht, (() => Ft.ji()), (tt => {
-          vt.crash(RL.o, tt)
+          canvas: () => Dr
+        }), KR = (0, ir.E)((() => {
+          var rr;
+          const Wr = (0, Pr.i)();
+          null === (rr = (0, Pr.q)()) || void 0 === rr || rr.followCursorAim(!0 === (null === Wr || void 0 === Wr ? void 0 : Wr.isSessionLive) ? Wr : null)
+        })), PR && Tr.setUiPrefs(PR);
+        jR && Tr.setEnvPrefs(jR);
+        rg && Tr.setLookPrefs(rg);
+        const Yr = LZ ? lZ(LZ.preventMovement) : null;
+        Yr && pn(Yr);
+        const sr = (0, Om.j)(),
+          yr = (0, Om.h)(Tr, sr);
+        zR = sr.basis, (0, ym.d)((0, Mm.b)(null === yr ? null : (0, wm.q)(yr), (0, Mm.f)())), UR = yr;
+        const jr = uW();
+        let rW = 1 / 0,
+          WW = !0,
+          oW = sr.shedFootprintBytes;
+        const mW = new vV.d(jr, (() => Hr.kE()), (rr => {
+          Tr.crash(Sm.n, rr)
         }));
-        vU = Et, ZU = Et, (0, dL.i)(rT), null !== Nt && Et.setCeiling(Math.min((0, IA.l)(Nt), Vt, (0, IL.p)()));
-        if (ct) {
-          Et.setShed((tt => {
-            const pt = vt.shedMemory("joinReserve" !== tt && "gcPressure" !== tt);
-            return null !== pt && (null === yU || pt < yU) && (yU = pt, (0, nL.i)((0, XL.b)((0, oL.m)(pt), (0, XL.g)()))), pt
-          }), ((tt, pt, ht) => {
-            1 === pt ? (0, DL.reportMemoryShed)(tt, ht, BU) : console.warn(`${xb} wasm memory: shed again (${tt}): shed ${pt}`, ht.wasmMemoryShed)
-          }), (() => vt.addDistanceInUse()));
-          const tt = (0, pL.U)(gt);
-          Et.setFootprint(new kb.b(zt, {
-            storedChunks: () => Ft.ybt(),
+        BR = mW, NR = mW, (0, qm.n)(xE), null !== yr && mW.setCeiling(Math.min((0, vV.j)(yr), rW, (0, Om.m)()));
+        if (WW) {
+          mW.setShed((rr => {
+            const Wr = Tr.shedMemory("joinReserve" !== rr && "gcPressure" !== rr);
+            return null !== Wr && (null === UR || Wr < UR) && (UR = Wr, (0, ym.d)((0, Mm.b)((0, wm.q)(Wr), (0, Mm.f)()))), Wr
+          }), ((rr, Wr, or) => {
+            1 === Wr ? (0, bm.reportMemoryShed)(rr, or, Pd) : console.warn(`${Ud} wasm memory: shed again (${rr}): shed ${Wr}`, or.wasmMemoryShed)
+          }), (() => Tr.addDistanceInUse()));
+          const rr = (0, gm.Z)(Jr);
+          mW.setFootprint(new bZ.c(oW, {
+            storedChunks: () => Hr.Uy(),
             gpuBytes: () => {
-              var pt;
-              return null !== (pt = null === tt || void 0 === tt ? void 0 : tt.Nbt()) && void 0 !== pt ? pt : 0
+              var Wr;
+              return null !== (Wr = null === rr || void 0 === rr ? void 0 : rr.Qy()) && void 0 !== Wr ? Wr : 0
             },
-            jsHeapBytes: kb.h,
-            jsHeapFloorBytes: (0, kb.f)((0, PL.c)())
-          })), (0, gL.j)("wasm", Et, (() => {
-            YU.freeSounds()
-          }))
+            jsHeapBytes: bZ.k,
+            jsHeapFloorBytes: (0, bZ.i)((0, Tm.b)())
+          })), (0, Ym.g)("wasm", mW, TS)
         }
-        window.addEventListener("pagehide", (() => {
-          vU === Et && (Et.refreshStats(), fT(Et))
-        })), document.addEventListener("visibilitychange", nm), window.addEventListener("pagehide", Zm), window.addEventListener("pagehide", sm), window.addEventListener("pagehide", dm), !1;
-        const [St, Jt] = (0, jL.e)();
-        Ie = (0, XL.h)((tt => {
-          const pt = (0, XL.l)(tt, (0, XL.g)());
-          return vt.setChunkAddDistance(pt.horizontal, pt.vertical)
+        window.addEventListener("pagehide", ZE), document.addEventListener("visibilitychange", aS), window.addEventListener("pagehide", CS), window.addEventListener("pagehide", DS), window.addEventListener("pagehide", pS), !1;
+        const [xW, VW] = (0, em.f)();
+        ig = (0, Mm.i)((rr => {
+          const Wr = (0, Mm.m)(rr, (0, Mm.f)());
+          return Tr.setChunkAddDistance(Wr.horizontal, Wr.vertical)
         }), {
-          horizontal: St,
-          vertical: Jt
-        }), vt.setAmbientOcclusion(!0 !== fh.g.getItem("disableAmbientOcclusion")), vt.setPoseLod(!0 !== fh.g.getItem(Pp.$)), vt.setDebugLog(Zh.K.Look, !0), vt.setDebugLog(Zh.K.CameraSet, !0), (0, Tb.startLookDebug)("wasm", {
-          look: () => vt.takeDebugLog(Zh.K.Look),
-          cameraSets: () => vt.takeDebugLog(Zh.K.CameraSet)
-        }), (0, RR.m)("remesh") && (vt.setDebugLog(Zh.K.Remesh, !0), tp = () => vt.takeDebugLog(Zh.K.Remesh), ib = new Kb((0, Ob.j)(), tp));
-        var tp;
-        const pp = function(tt, pt, ht, Lt) {
-          const Rt = new yR,
-            At = tt => fh.g.getItem(tt);
-          Rt.sync(At, pt), (0, mh.X)();
-          const bt = (0, Gt.o)("customBindingsChanged", (() => {
-            Rt.sync(At, pt)
+          horizontal: xW,
+          vertical: VW
+        }), Tr.setAmbientOcclusion(!0 !== qr.g.getItem("disableAmbientOcclusion")), Tr.setPoseLod(!0 !== qr.g.getItem(Mr.K)), Tr.setReleaseHiddenDayNight(function(rr, Wr) {
+          return "ios" === rr || "rust_webgl1" === Wr
+        }((0, Hm.pageOperatingSystem)(), (0, BZ.L)())), Tr.setDebugLog(so.U.Look, !0), Tr.setDebugLog(so.U.CameraSet, !0), (0, tZ.startLookDebug)("wasm", {
+          look: () => Tr.takeDebugLog(so.U.Look),
+          cameraSets: () => Tr.takeDebugLog(so.U.CameraSet)
+        }), (0, Qx.q)("remesh") && (Tr.setDebugLog(so.U.Remesh, !0), ZW = () => Tr.takeDebugLog(so.U.Remesh), JZ = new MZ((0, eZ.j)(), ZW));
+        var ZW;
+        const dW = function(rr, Wr, or, mr) {
+          const xr = new dV,
+            Vr = rr => qr.g.getItem(rr);
+          xr.sync(Vr, Wr), (0, po.P)();
+          const Zr = (0, Rr.m)("customBindingsChanged", (() => {
+            xr.sync(Vr, Wr)
           }));
-          (0, VL.n)(pt);
-          const Ut = new Set,
-            et = (0, wt.y)((() => {
-              var tt;
-              Ut.size > 0 && HR() && !0 === (null === (tt = (0, xt.k)()) || void 0 === tt ? void 0 : tt.localPlayerAlive()) && Gt.m.bm("usedKeyboard")
+          (0, xx.k)(Wr);
+          const dr = new Set,
+            gr = (0, ir.E)((() => {
+              var rr;
+              dr.size > 0 && nV() && !0 === (null === (rr = (0, Pr.i)()) || void 0 === rr ? void 0 : rr.localPlayerAlive()) && Rr.l.Un("usedKeyboard")
             })),
-            kt = dR.b.heldSizer((() => (0, jh.m)(tt))),
-            mt = XR(tt, pt, {
-              prevents: tt => Rt.prevents(tt) && !(0, cL.A)(),
-              keyPressed: tt => {
-                Rt.moves(tt) && (Ut.add(tt), HR() ? Gt.m.bm("usedKeyboard") : xL.k && (0, Op.g)(Op.b.get("gameState")) && !(0, cL.s)() && Gt.m.bm(rt.C))
+            Xr = Px.b.heldSizer((() => (0, Go.s)(rr))),
+            nr = yx(rr, Wr, {
+              prevents: rr => xr.prevents(rr) && !(0, Vx.E)(),
+              keyPressed: rr => {
+                xr.moves(rr) && (dr.add(rr), nV() ? Rr.l.Un("usedKeyboard") : ox.h && (0, KW.l)(KW.d.get("gameState")) && !(0, Vx.r)() && Rr.l.Un(Br.M))
               },
-              keyReleased: tt => {
-                Ut.delete(tt)
+              keyReleased: rr => {
+                dr.delete(rr)
               },
               keysReleased: () => {
-                Ut.clear()
+                dr.clear()
               },
               resized: () => {
-                wR.h.measure(tt.getBoundingClientRect()), (0, WR.p)()
+                gV.l.measure(rr.getBoundingClientRect()), (0, jx.m)()
               },
-              sizeCanvas: kt,
-              watchRenderScale: pt => {
-                const ht = (0, jh.n)(tt, pt),
-                  Lt = dR.b.onRelease(pt),
-                  Rt = sR.c.onRelease(pt);
+              sizeCanvas: Xr,
+              watchRenderScale: Wr => {
+                const or = (0, Go.u)(rr, Wr),
+                  mr = Px.b.onRelease(Wr),
+                  xr = ix.c.onRelease(Wr);
                 return () => {
-                  ht(), Lt(), Rt()
+                  or(), mr(), xr()
                 }
               },
-              coverHeld: () => sR.c.isHeld(),
+              coverHeld: () => ix.c.isHeld(),
               touchStarting: () => {
-                wR.h.measure(tt.getBoundingClientRect())
+                gV.l.measure(rr.getBoundingClientRect())
               },
-              viewShown: ht,
-              touchUiShown: () => Op.b.get("isTouchScreen"),
-              ctrlCombosAreGames: HR,
-              inspect: (tt, pt, ht) => {
-                Rt.checks(pt, ht) && Lt(tt)
+              viewShown: or,
+              touchUiShown: () => KW.d.get("isTouchScreen"),
+              ctrlCombosAreGames: nV,
+              inspect: (rr, Wr, or) => {
+                xr.checks(Wr, or) && mr(rr)
               },
-              canLock: () => QR(tt)
+              canLock: () => Mx(rr)
             }),
-            Tt = (0, mL.d)(pt);
+            Sr = (0, Lm.d)(Wr);
           return () => {
-            bt(), et(), (0, VL.n)(null), Tt(), mt()
+            Zr(), gr(), (0, xx.k)(null), Sr(), nr()
           }
-        }(ot, ((tt, pt, ht, Lt, Rt) => {
-          KT(vt, (() => {
-            vt.rings.input.writeRecord(tt, pt, ht, Lt, Rt)
-          })), !rG && (0, ER.h)(tt, Rt) && (0, ER.e)((() => {
-            qU !== vt || ze || vt.isStopped || !Jm() || Wm(vt, !1, "budget", !1)
+        }(Dr, ((rr, Wr, or, mr, xr) => {
+          dE(Tr, (() => {
+            Tr.rings.input.writeRecord(rr, Wr, or, mr, xr)
+          })), !qR && (0, UV.g)(rr, xr) && (0, UV.d)((() => {
+            ud !== Tr || CX || Tr.isStopped || !IS() || KS(Tr, !1, "budget", !1)
           }))
-        }), (() => He), (tt => {
-          var pt;
-          null === (pt = xU) || void 0 === pt || pt.onEvent(tt)
+        }), (() => LX), (rr => {
+          var Wr;
+          null === (Wr = pR) || void 0 === Wr || Wr.onEvent(rr)
         }));
-        if (vt.isStopped) return pp(), null;
-        WU = pp;
-        const hp = () => !vt.isStopped && !ce;
-        if (vt.isStopped) return null;
-        (0, gp.V)((() => {
-          "call" === (0, gp.k)() && vt.crash(RL.x, (0, gp.j)())
+        if (Tr.isStopped) return dW(), null;
+        RR = dW;
+        const RW = () => !Tr.isStopped && !aX;
+        if (Tr.isStopped) return null;
+        wX = (0, MW.Z)((() => {
+          "call" === (0, MW.r)() && Tr.crash(Sm.u, (0, MW.p)())
         }));
-        const Lp = (0, RL.U)(vt.rings.worker, (() => {
-          Wm(vt, !1, document.hidden ? "all" : "budget")
+        const gW = (0, Sm.U)(Tr.rings.worker, (() => {
+          KS(Tr, !1, document.hidden ? "all" : "budget")
         }));
-        uU = function(tt, pt, ht) {
-          return iT().then((tt => {
+        gR = function(rr, Wr, or) {
+          return RE().then((rr => {
             let {
-              prefetchWorldgenWorker: pt
-            } = tt;
-            pt()
-          }), (() => {})), new Bb({
-            module: (0, gp.r)(),
-            decodeSettings: tt => {
-              const pt = (0, xt.t)();
-              if (null === pt) throw new Error("no game code to decode the world-gen seed with");
-              return pt.decodeMapSettings(tt)
+              prefetchWorldgenWorker: Wr
+            } = rr;
+            Wr()
+          }), (() => {})), new yZ({
+            module: (0, MW.y)(),
+            decodeSettings: rr => {
+              const Wr = (0, Pr.q)();
+              if (null === Wr) throw new Error("no game code to decode the world-gen seed with");
+              return Wr.decodeMapSettings(rr)
             },
-            loadWorker: qT,
+            loadWorker: gE,
             onMapWithoutWorldgen: () => {
-              oT((tt => {
+              XE((rr => {
                 let {
-                  stopWorldgenWorkerPrefetch: pt
-                } = tt;
-                pt()
+                  stopWorldgenWorkerPrefetch: Wr
+                } = rr;
+                Wr()
               }))
             },
-            onLoadFailed: tt => {
-              (0, DL.reportWorldgenLoadFailure)(tt, BU)
+            onLoadFailed: rr => {
+              (0, bm.reportWorldgenLoadFailure)(rr, Pd)
             },
-            onWorkerLost: (tt, pt) => {
-              !async function(tt, pt, ht) {
-                const Lt = tt === Ib || tt.startsWith(Qb);
-                if (!Lt || pt) return void ht.Km(Lt);
-                const Rt = () => {
-                  ht.Km(!0)
+            onWorkerLost: (rr, Wr) => {
+              !async function(rr, Wr, or) {
+                const mr = rr === TZ || rr.startsWith(YZ);
+                if (!mr || Wr) return void or.Cn(mr);
+                const xr = () => {
+                  or.Cn(!0)
                 };
-                let At;
+                let Vr;
                 try {
-                  At = await ht.scriptUrl()
+                  Vr = await or.scriptUrl()
                 } catch {
-                  return void Rt()
+                  return void xr()
                 }
-                await ht.staleOr({
-                  site: RL.H,
-                  error: new Error(`a world-gen worker's load failed (${tt}): ${At}`),
-                  urls: [At]
-                }, Rt)
-              }(tt, pt, {
+                await or.staleOr({
+                  site: Sm.G,
+                  error: new Error(`a world-gen worker's load failed (${rr}): ${Vr}`),
+                  urls: [Vr]
+                }, xr)
+              }(rr, Wr, {
                 scriptUrl: async () => {
                   const {
-                    worldgenWorkerScriptUrl: tt
-                  } = await iT();
-                  return tt()
+                    worldgenWorkerScriptUrl: rr
+                  } = await RE();
+                  return rr()
                 },
-                staleOr: (tt, pt) => DT(tt, pt, {
-                  stillWanted: ht
+                staleOr: (rr, Wr) => NE(rr, Wr, {
+                  stillWanted: or
                 }),
-                Km: pt => {
-                  (0, DL.reportWorldgenWorkerLost)(tt, pt, BU, {
-                    build: (0, pA.j)(),
-                    ageMs: (0, sL.C)()
+                Cn: Wr => {
+                  (0, bm.reportWorldgenWorkerLost)(rr, Wr, Pd, {
+                    build: (0, KV.k)(),
+                    ageMs: (0, Jm.E)()
                   })
                 }
               })
             },
-            onStartTimeout: tt => {
-              (0, DL.reportWorkerStartTimeout)(RL.H, tt, BU)
+            onStartTimeout: rr => {
+              (0, bm.reportWorkerStartTimeout)(Sm.G, rr, Pd)
             },
-            onGaveUp: tt => {
-              (0, DL.reportWorldgenGaveUp)(tt, BU)
+            onGaveUp: rr => {
+              (0, bm.reportWorldgenGaveUp)(rr, Pd)
             },
-            onMemoryStats: tt => {
-              var pt;
-              null === (pt = vU) || void 0 === pt || pt.noteWorldgen(tt)
+            onMemoryStats: rr => {
+              var Wr;
+              null === (Wr = BR) || void 0 === Wr || Wr.noteWorldgen(rr)
             },
             onMemoryGone: () => {
-              var tt;
-              null === (tt = vU) || void 0 === tt || tt.worldgenGone()
+              var rr;
+              null === (rr = BR) || void 0 === rr || rr.worldgenGone()
             },
-            write: (ht, Lt, Rt, At, bt) => {
-              KT(tt, (() => {
-                tt.rings.worker.writeWorkerRecord(ht, Lt, Rt, 0, At, bt) || tt.crash(RL.H, `a world-gen record of kind ${Lt} did not fit the worker-in ring`)
-              })), pt()
+            write: (or, mr, xr, Vr, Zr) => {
+              dE(rr, (() => {
+                rr.rings.worker.writeWorkerRecord(or, mr, xr, 0, Vr, Zr) || rr.crash(Sm.G, `a world-gen record of kind ${mr} did not fit the worker-in ring`)
+              })), Wr()
             }
           })
-        }(vt, Lp, hp), nU = function(tt, pt) {
-          return new iA({
-            module: (0, gp.r)(),
+        }(Tr, gW, RW), ER = function(rr, Wr) {
+          return new tV({
+            module: (0, MW.y)(),
             loadWorkers: async () => {
               const [{
-                createMeshWorker: tt
-              }, pt] = await Promise.all([ht.e(54).then((() => ht(58805))), Promise.resolve().then((() => ht(97))).then((tt => {
+                createMeshWorker: rr
+              }, Wr] = await Promise.all([or.e(55).then((() => or(54281))), Promise.resolve().then((() => or(103))).then((rr => {
                 let {
-                  isMobile: pt
-                } = tt;
-                return pt()
+                  isMobile: Wr
+                } = rr;
+                return Wr()
               }), (() => !1))]);
               return {
-                create: tt,
-                count: (0, Lh.h)(pt),
-                maxKeptLightStates: pt || (0, hh.m)() ? 1 : void 0
+                create: rr,
+                count: (0, no.c)(Wr),
+                maxKeptLightStates: Wr || (0, Xo.j)() ? 1 : void 0
               }
             },
-            write: (ht, Lt, Rt, At, bt, Ut) => {
-              (0, WR.m)(), KT(tt, (() => {
-                tt.rings.worker.writeWorkerRecord(ht, Lt, Rt, At, bt, Ut) || tt.crash(RL.p, `a meshing record of kind ${Lt} did not fit the worker-in ring`)
-              })), pt()
+            write: (or, mr, xr, Vr, Zr, dr) => {
+              (0, jx.i)(), dE(rr, (() => {
+                rr.rings.worker.writeWorkerRecord(or, mr, xr, Vr, Zr, dr) || rr.crash(Sm.p, `a meshing record of kind ${mr} did not fit the worker-in ring`)
+              })), Wr()
             },
-            onWorkerLost: tt => {
-              (0, DL.reportWorkerLost)(RL.p, tt, BU)
+            onWorkerLost: rr => {
+              (0, bm.reportWorkerLost)(Sm.p, rr, Pd)
             },
-            onLightFault: (tt, pt) => {
-              (0, DL.reportLightFault)(tt, pt, BU)
+            onLightFault: (rr, Wr) => {
+              (0, bm.reportLightFault)(rr, Wr, Pd)
             },
-            onStartTimeout: tt => {
-              (0, DL.reportWorkerStartTimeout)(RL.p, tt, BU)
+            onStartTimeout: rr => {
+              (0, bm.reportWorkerStartTimeout)(Sm.p, rr, Pd)
             },
-            onMemoryStats: (tt, pt) => {
-              var ht;
-              null === (ht = vU) || void 0 === ht || ht.noteMeshWorker(tt, pt)
+            onMemoryStats: (rr, Wr) => {
+              var or;
+              null === (or = BR) || void 0 === or || or.noteMeshWorker(rr, Wr)
             },
-            onMemoryGone: tt => {
-              var pt;
-              null === (pt = vU) || void 0 === pt || pt.meshWorkerGone(tt)
+            onMemoryGone: rr => {
+              var Wr;
+              null === (Wr = BR) || void 0 === Wr || Wr.meshWorkerGone(rr)
             },
-            fail: (pt, ht) => {
-              const Lt = () => {
-                tt.crash(RL.p, void 0 === ht ? pt : new Error(pt, {
-                  cause: ht
+            fail: (Wr, or) => {
+              const mr = () => {
+                rr.crash(Sm.p, void 0 === or ? Wr : new Error(Wr, {
+                  cause: or
                 }))
               };
-              void 0 !== ht ? DT({
-                site: RL.p,
-                error: ht
-              }, Lt) : Lt()
+              void 0 !== or ? NE({
+                site: Sm.p,
+                error: or
+              }, mr) : mr()
             }
           })
-        }(vt, Lp), Mk();
-        const Rp = (0, PA.r)(Jp.clientSideServerUrls.staticUrl, {
-            onTableFailed: tt => {
-              DT({
-                site: DL.MODEL_FEED_SITE,
-                error: tt
+        }(Tr, gW), nn();
+        const XW = (0, WZ.r)(Zo.clientSideServerUrls.staticUrl, {
+            onTableFailed: rr => {
+              NE({
+                site: bm.MODEL_FEED_SITE,
+                error: rr
               }, (() => {}), {
-                stillWanted: hp
+                stillWanted: RW
               })
             },
-            packUrl: tt => {
-              var pt, ht;
-              return null !== (pt = null === (ht = Om()) || void 0 === ht ? void 0 : ht.modelUrl(tt)) && void 0 !== pt ? pt : null
+            packUrl: rr => {
+              var Wr, or;
+              return null !== (Wr = null === (or = WS()) || void 0 === or ? void 0 : or.modelUrl(rr)) && void 0 !== Wr ? Wr : null
             }
           }),
-          Ap = function(tt, pt, ht) {
-            const Lt = ht => {
-              var Lt, Rt;
-              return null !== (Lt = null === (Rt = pt()) || void 0 === Rt ? void 0 : Rt.drawnUrl(ht)) && void 0 !== Lt ? Lt : tt.url(ht)
+          nW = function(rr, Wr, or) {
+            const mr = or => {
+              var mr, xr;
+              return null !== (mr = null === (xr = Wr()) || void 0 === xr ? void 0 : xr.drawnUrl(or)) && void 0 !== mr ? mr : rr.url(or)
             };
-            return (0, WA.i)((0, YA.o)(Lt), ht)
-          }(Rp, (() => VU), Om),
-          bp = new YA.f(Ap, (tt => {
-            console.warn(`${xb} image ${tt.key.kind}:${tt.key.index}:${tt.key.word} failed`, tt.error)
+            return (0, jV.k)((0, JV.m)(mr), or)
+          }(XW, (() => LR), WS),
+          SW = new JV.d(nW, (rr => {
+            console.warn(`${Ud} image ${rr.key.kind}:${rr.key.index}:${rr.key.word} failed`, rr.error)
           }));
-        SU = bp, JU = new XA(vt, Ap, ((tt, pt) => {
-          void 0 === pt ? console.warn(`${xb} ${tt}`) : fm(tt, pt)
+        CR = SW, AR = new yV(Tr, nW, ((rr, Wr) => {
+          void 0 === Wr ? console.warn(`${Ud} ${rr}`) : mS(rr, Wr)
         }));
-        const Up = new dA.m(Rp, function(tt, pt) {
-          let Lt = !1,
-            Rt = null,
-            At = null;
-          const bt = {
-              onUnavailable: (ht, Lt) => {
-                At ??= DT({
-                  site: DL.MODEL_POOL_SITE,
-                  error: ht,
-                  urls: Lt
+        const EW = new PV.l(XW, function(rr, Wr) {
+          let mr = !1,
+            xr = null,
+            Vr = null;
+          const Zr = {
+              onUnavailable: (or, mr) => {
+                Vr ??= NE({
+                  site: bm.MODEL_POOL_SITE,
+                  error: or,
+                  urls: mr
                 }, (() => {
-                  (0, DL.reportModelPoolFailure)(ht, tt)
+                  (0, bm.reportModelPoolFailure)(or, rr)
                 }), {
-                  stillWanted: pt
+                  stillWanted: Wr
                 })
               },
-              onWorkerLost: pt => {
-                (0, DL.reportWorkerLost)(DL.MODEL_POOL_SITE, pt, tt)
+              onWorkerLost: Wr => {
+                (0, bm.reportWorkerLost)(bm.MODEL_POOL_SITE, Wr, rr)
               },
-              onModuleRetry: (pt, ht) => {
-                (0, DL.reportModelsModuleRetry)(pt, ht, tt)
+              onModuleRetry: (Wr, or) => {
+                (0, bm.reportModelsModuleRetry)(Wr, or, rr)
               }
             },
-            Ut = ht.e(56).then((() => ht(58812))).then((tt => {
+            dr = or.e(57).then((() => or(54290))).then((rr => {
               let {
-                pageModelPool: pt
-              } = tt;
-              if (Lt) return null;
-              const ht = pt(bt);
-              return Rt = ht.unlisten, cU = ht.pool, Mk(), ht.pool
-            }), (tt => (Lt || bt.onUnavailable(tt, void 0), null)));
-          return zU = () => {
-            var tt;
-            Lt = !0, null === (tt = Rt) || void 0 === tt || tt(), cU = null
-          }, (tt, pt) => Ut.then((ht => {
-            var Lt;
-            return null !== (Lt = null === ht || void 0 === ht ? void 0 : ht.build(tt, pt)) && void 0 !== Lt ? Lt : (0, gA.x)(tt, "the model workers did not load")
-          })).then((tt => null !== At && (0, gA.l)(tt) ? At.then((() => tt)) : tt))
-        }(nt, hp), (tt => {
-          tt.startup ? (RT(), DT({
-            site: DL.MODEL_FEED_SITE,
-            error: tt.error,
-            urls: "" === tt.url ? void 0 : [tt.url]
+                pageModelPool: Wr
+              } = rr;
+              if (mr) return null;
+              const or = Wr(Zr);
+              return xr = or.unlisten, lR = or.pool, nn(), or.pool
+            }), (rr => (mr || Zr.onUnavailable(rr, void 0), null)));
+          return QR = () => {
+            var rr;
+            mr = !0, null === (rr = xr) || void 0 === rr || rr(), lR = null
+          }, (rr, Wr) => dr.then((or => {
+            var mr;
+            return null !== (mr = null === or || void 0 === or ? void 0 : or.build(rr, Wr)) && void 0 !== mr ? mr : (0, oZ.q)(rr, "the model workers did not load")
+          })).then((rr => null !== Vr && (0, oZ.k)(rr) ? Vr.then((() => rr)) : rr))
+        }(ur, RW), (rr => {
+          rr.startup ? (HS(), NE({
+            site: bm.MODEL_FEED_SITE,
+            error: rr.error,
+            urls: "" === rr.url ? void 0 : [rr.url]
           }, (() => {
-            (0, DL.reportModelFailure)(tt, nt)
-          }))) : (0, DL.reportModelFailure)(tt, nt)
+            (0, bm.reportModelFailure)(rr, ur)
+          }))) : (0, bm.reportModelFailure)(rr, ur)
         }), {
-          onWritten: (tt, pt) => {
-            bp.glbWritten(tt, pt)
+          onWritten: (rr, Wr) => {
+            SW.glbWritten(rr, Wr)
           },
-          onTaken: (tt, pt) => {
-            bp.glbTaken(tt, pt)
+          onTaken: (rr, Wr) => {
+            SW.glbTaken(rr, Wr)
           },
-          onPackFileFailed: (tt, pt) => {
-            console.warn(`${xb} the texture pack's model file ${tt} failed: the shipped one loads`, pt)
+          onPackFileFailed: (rr, Wr) => {
+            console.warn(`${Ud} the texture pack's model file ${rr} failed: the shipped one loads`, Wr)
           }
         });
-        VU = Up;
-        const Gp = new CA.g(vt);
-        QU = Gp, Gp.swap((tt => {
-          const pt = () => {
-            (0, DL.reportTerrainTextureFailure)(tt, nt)
+        LR = EW;
+        const BW = new TV.d(Tr);
+        sd = BW, BW.swap((rr => {
+          const Wr = () => {
+            (0, bm.reportTerrainTextureFailure)(rr, ur)
           };
-          if (Qe) return void pt();
-          const ht = () => !Qe,
-            Lt = null === tt.url ? void 0 : [tt.url];
-          DT({
-            site: RL.E,
-            error: tt.error,
-            urls: Lt
-          }, pt, {
-            stillWanted: ht
+          if (Pg) return void Wr();
+          const or = () => !Pg,
+            mr = null === rr.url ? void 0 : [rr.url];
+          NE({
+            site: Sm.C,
+            error: rr.error,
+            urls: mr
+          }, Wr, {
+            stillWanted: or
           })
-        })).then((tt => {
-          null !== tt && (tt || vt.isStopped || console.warn(`${xb} the core refused the terrain textures: terrain draws untextured`), AG(vt))
+        })).then((rr => {
+          null !== rr && (rr || Tr.isStopped || console.warn(`${Ud} the core refused the terrain textures: terrain draws untextured`), cR(Tr))
         }));
-        const ep = new nh(vt, ((tt, pt) => {
-          console.warn(`${xb} ${tt}`, ...void 0 === pt ? [] : [pt])
+        const NW = new To(Tr, ((rr, Wr) => {
+          console.warn(`${Ud} ${rr}`, ...void 0 === Wr ? [] : [Wr])
         }));
-        ep.feed(), null !== ft && function(tt, pt, Lt, Rt, At, bt) {
-          let Ut = null,
-            et = null,
-            kt = !1;
-          const mt = {
+        NW.feed(), null !== Er && function(rr, Wr, mr, xr, Vr, Zr) {
+          let dr = null,
+            gr = null,
+            Xr = !1;
+          const nr = {
             textures: null,
             stop: () => {
-              var tt, pt;
-              kt = !0, null === (tt = et) || void 0 === tt || tt(), null === (pt = Ut) || void 0 === pt || pt(), uA.d.setSettled(null), null !== DU && Rk.clear(DU)
+              var rr, Wr;
+              Xr = !0, null === (rr = gr) || void 0 === rr || rr(), null === (Wr = dr) || void 0 === Wr || Wr(), rZ.e.setSettled(null), null !== jd && qX.clear(jd)
             }
           };
-          IU = mt, et = Km().follow((et => {
-            null !== et && Promise.all([ht.e(265), ht.e(59)]).then((() => ht(58768))).then((ht => {
+          Yd = nr, gr = xS().follow((gr => {
+            null !== gr && Promise.all([or.e(265), or.e(60)]).then((() => or(54246))).then((or => {
               let {
-                PackTextures: Tt
-              } = ht;
-              if (kt || tt.isStopped) return;
-              const Ot = new Tt({
-                feed: et,
-                terrain: pt,
-                backend: Lt,
-                stopped: () => tt.isStopped,
+                PackTextures: Sr
+              } = or;
+              if (Xr || rr.isStopped) return;
+              const Er = new Sr({
+                feed: gr,
+                terrain: Wr,
+                backend: mr,
+                stopped: () => rr.isStopped,
                 landed: () => {
-                  AG(tt)
+                  cR(rr)
                 },
                 packSwapped: () => {
-                  (0, WA.g)(Rt), bt.feed((() => async function(tt) {
-                    const pt = null === tt ? null : await tt.averageColours;
-                    return null === pt ? vh() : Fh(pt)
-                  }(Ot.assets))), (0, sA.l)(Ot.files()), At.refresh().then((tt => {
-                    null !== tt && console.info(`${xb} texture pack models: ${tt.resent} of ${tt.delivered} files written again, ${tt.refetched} refetched`)
+                  (0, jV.h)(xr), Zr.feed((() => async function(rr) {
+                    const Wr = null === rr ? null : await rr.averageColours;
+                    return null === Wr ? Yo() : uo(Wr)
+                  }(Er.assets))), (0, iV.j)(Er.files()), Vr.refresh().then((rr => {
+                    null !== rr && console.info(`${Ud} texture pack models: ${rr.resent} of ${rr.delivered} files written again, ${rr.refetched} refetched`)
                   }))
                 },
-                settled: (tt, pt, ht) => {
-                  var Lt;
-                  (uA.d.setSettled({
-                    state: tt,
-                    files: pt
-                  }), function(tt, pt, ht) {
-                    const Lt = null === tt.gameSource && (0, ML.f)(tt.pack);
-                    if (null === pt) return;
-                    const Rt = (0, BL.i)(pt.error),
-                      At = Lt ? "settings" : pt.source;
-                    Gt.m.bm(BL.b, {
-                      failure: Rt,
-                      source: At,
-                      pack: CL(tt)
-                    }), (0, DL.reportTexturePackKeptOut)(At, Rt, pt.error, ht)
-                  }(tt, ht, BU), null === ht) && function(tt) {
-                    const pt = DU;
-                    null !== pt && Rk.apply(pt, tt).then((pt => {
-                      pt && tt && console.info(`${xb} the texture pack's animations are in (${Object.keys(tt).length} files)`)
+                settled: (rr, Wr, or) => {
+                  var mr;
+                  (rZ.e.setSettled({
+                    state: rr,
+                    files: Wr
+                  }), function(rr, Wr, or) {
+                    const mr = null === rr.gameSource && (0, Gm.e)(rr.pack);
+                    if (null === Wr) return;
+                    const xr = (0, cm.j)(Wr.error),
+                      Vr = mr ? "settings" : Wr.source;
+                    Rr.l.Un(cm.c, {
+                      failure: xr,
+                      source: Vr,
+                      pack: tm(rr)
+                    }), (0, bm.reportTexturePackKeptOut)(Vr, xr, Wr.error, or)
+                  }(rr, or, Pd), null === or) && function(rr) {
+                    const Wr = jd;
+                    null !== Wr && qX.apply(Wr, rr).then((Wr => {
+                      Wr && rr && console.info(`${Ud} the texture pack's animations are in (${Object.keys(rr).length} files)`)
                     }))
-                  }(null === (Lt = tt.pack) || void 0 === Lt ? void 0 : Lt.animations)
+                  }(null === (mr = rr.pack) || void 0 === mr ? void 0 : mr.animations)
                 },
                 settling: () => {
-                  uA.d.setSettled(null)
+                  rZ.e.setSettled(null)
                 },
-                warn: fm,
-                maxTextureSize: () => Promise.resolve((0, pL.ob)(document.createElement("canvas")))
+                warn: mS,
+                maxTextureSize: () => Promise.resolve((0, gm.Cb)(document.createElement("canvas")))
               });
-              mt.textures = Ot, Ut = Ot.start()
-            }), (tt => {
-              console.warn(`${xb} the texture pack's terrain didn't load: the built atlas stays`, tt)
+              nr.textures = Er, dr = Er.start()
+            }), (rr => {
+              console.warn(`${Ud} the texture pack's terrain didn't load: the built atlas stays`, rr)
             }))
           }))
-        }(vt, Gp, ft, bp, Up, ep);
-        const kp = () => {
-            vt.setTextureLayers("")
+        }(Tr, BW, Er, SW, EW, NW);
+        const UW = () => {
+            Tr.setTextureLayers("")
           },
-          rp = tt => {
-            (Sp ??= ht.e(74).then((() => ht(58818))).then((tt => {
+          zW = rr => {
+            (Vo ??= or.e(75).then((() => or(54297))).then((rr => {
               let {
-                TEXTURE_NAMES: pt
-              } = tt;
-              return pt
-            }), (tt => {
-              throw Sp = null, tt
-            })), Sp).then((tt => {
-              vt.setTextureLayers(tt) || vt.isStopped || (console.warn(`${xb} the core refused the texture names: textured Boxes draw textureNotFound`), kp())
-            }), (pt => {
-              if (vt.isStopped) return;
-              const [ht, ...Lt] = tt;
-              void 0 === ht ? DT({
-                site: DL.TEXTURE_NAMES_SITE,
-                error: pt
+                TEXTURE_NAMES: Wr
+              } = rr;
+              return Wr
+            }), (rr => {
+              throw Vo = null, rr
+            })), Vo).then((rr => {
+              Tr.setTextureLayers(rr) || Tr.isStopped || (console.warn(`${Ud} the core refused the texture names: textured Boxes draw textureNotFound`), UW())
+            }), (Wr => {
+              if (Tr.isStopped) return;
+              const [or, ...mr] = rr;
+              void 0 === or ? NE({
+                site: bm.TEXTURE_NAMES_SITE,
+                error: Wr
               }, (() => {
-                console.warn(`${xb} the texture names didn't load, so textured Boxes draw textureNotFound`, pt), kp()
+                console.warn(`${Ud} the texture names didn't load, so textured Boxes draw textureNotFound`, Wr), UW()
               }), {
-                stillWanted: hp
+                stillWanted: RW
               }) : setTimeout((() => {
-                rp(Lt)
-              }), ht)
+                zW(mr)
+              }), or)
             }))
           };
-        if (rp(UU), null !== ft && !await async function(tt, pt, ht, Lt, At, bt) {
-            var Ut;
-            const Gt = (0, pL.U)(ht);
-            if (null === Gt) return tt.crash(Vb, new Error(`this ${Lt} build has no openRenderer`)), !1;
-            let et;
-            Re = Gt;
+        if (zW(cd), null !== Er && !await async function(rr, Wr, or, mr, xr, Vr) {
+            var Zr;
+            const dr = (0, gm.Z)(or);
+            if (null === dr) return rr.crash(Dd, new Error(`this ${mr} build has no openRenderer`)), !1;
+            let Rr;
+            hg = dr;
             try {
-              var kt, mt, Tt, Ot;
-              const Rt = null !== (kt = null === (mt = KU) || void 0 === mt ? void 0 : mt.pagePreviews()) && void 0 !== kt ? kt : null,
-                Ut = null !== (Tt = null === (Ot = KU) || void 0 === Ot ? void 0 : Ot.previewModule(ht)) && void 0 !== Tt ? Tt : null;
-              if (null === Rt || null === Ut) {
-                null === Rt || void 0 === Rt || Rt.endSession(!1), et = (0, jh.g)().sampleCount, await (0, pL.c)(pt, Gt, bt, mm, et, await At), Uh.c.noteOpened();
-                const tt = (0, pL.i)(ht);
-                null === tt && console.warn(`${xb} this ${Lt} build has no image registry: sky and model images won't show`), (0, MA.i)(tt)
+              var gr, Xr, nr, Sr;
+              const Zr = null !== (gr = null === (Xr = qd) || void 0 === Xr ? void 0 : Xr.pagePreviews()) && void 0 !== gr ? gr : null,
+                Er = null !== (nr = null === (Sr = qd) || void 0 === Sr ? void 0 : Sr.previewModule(or)) && void 0 !== nr ? nr : null;
+              if (null === Zr || null === Er) {
+                null === Zr || void 0 === Zr || Zr.endSession(!1), Rr = (0, Go.i)().sampleCount, await (0, gm.f)(Wr, dr, Vr, jn, Rr, await xr), No.d.noteOpened();
+                const rr = (0, gm.s)(or);
+                null === rr && console.warn(`${Ud} this ${mr} build has no image registry: sky and model images won't show`), (0, uV.d)(rr)
               } else {
-                (0, wA.d)() && await (0, Tp.i)();
-                const ht = (0, wA.C)();
-                if (null !== ht) {
-                  const pt = (0, LL.h)(Gt),
-                    Lt = `${ht.why}${void 0===pt?"":` (${pt.message})`}`;
-                  return tt.crash(DL.RENDER_RELOAD_SITE, ht.webgpu ? new Error(Lt) : new DL.GraphicsLostError(Lt)), !1
+                (0, BZ.d)() && await (0, pW.g)();
+                const or = (0, BZ.M)();
+                if (null !== or) {
+                  const Wr = (0, nm.k)(dr),
+                    mr = `${or.why}${void 0===Wr?"":` (${Wr.message})`}`;
+                  return rr.crash(bm.RENDER_RELOAD_SITE, or.webgpu ? new Error(mr) : new bm.GraphicsLostError(mr)), !1
                 }
-                et = await Rt.bindSession(Ut, pt, (async tt => (0, pL.y)(Gt, Vb, bt, tt, mm, await At)))
+                Rr = await Zr.bindSession(Er, Wr, (async rr => (0, gm.D)(dr, Dd, Vr, rr, jn, await xr)))
               }
-            } catch (Rt) {
-              return function(tt) {
-                if (!xe || !(0, hL.k)(tt) || (0, wA.d)()) return !1;
-                if (!(0, wp.i)()) return wp.v && (tt.message += Um), !1;
-                return (0, wp.z)(), (0, DL.reportGlOpenReload)(tt.message), Gm(), em(`the renderer couldn't open (${tt.message})`), !0
-              }(Rt) || tt.crash(Vb, Rt), !1
-            }(function(tt, pt) {
-              const ht = tt,
+            } catch (eW) {
+              return function(rr) {
+                if (!KX || !(0, Xm.j)(rr) || (0, BZ.d)()) return !1;
+                if (!(0, iW.m)()) return iW.v && (rr.message += Yn), !1;
+                return (0, iW.y)(), (0, bm.reportGlOpenReload)(rr.message), sn(), yn(`the renderer couldn't open (${rr.message})`), !0
+              }(eW) || rr.crash(Dd, eW), !1
+            }(function(rr, Wr) {
+              const or = rr,
                 {
-                  requestCapture: Lt,
-                  takeCapture: Rt
-                } = ht;
-              if ("function" !== typeof Lt || "function" !== typeof Rt) return;
-              const At = {
+                  requestCapture: mr,
+                  takeCapture: xr
+                } = or;
+              if ("function" !== typeof mr || "function" !== typeof xr) return;
+              const Vr = {
                 request() {
-                  Lt.call(ht, pt)
+                  mr.call(or, Wr)
                 },
                 take() {
-                  var tt;
-                  return null !== (tt = Rt.call(ht)) && void 0 !== tt ? tt : null
+                  var rr;
+                  return null !== (rr = xr.call(or)) && void 0 !== rr ? rr : null
                 }
               };
-              window[Rb] = At
-            })(pt, et), Te = et, pe = !0;
-            const rt = performance.now();
-            return Le.boundAtMs = null !== (Ut = (0, wA.F)()) && void 0 !== Ut ? Ut : rt, Le.indirectHangs = (0, wA.v)(), Le.restoresSkipped = (0, wA.H)(), console.info(`${xb} ${Lt} renderer bound at ${Math.round(rt)} ms`), !tt.isStopped
-          }(vt, Ft, gt, ft, it, It)) return null;
-        null !== ft && null !== Yt && (fe = new iR(Yt, It !== ot, {
-          runMid: tt => ze || rG ? Zh.Pb.Refused : vt.renderMid(tt),
-          midRefusal: tt => ze || rG ? GG : vt.midRefusal(tt),
-          inGame: () => He && Sm() && Dm()
+              window[fZ] = Vr
+            })(Wr, Rr), Mg = Rr, wg = !0;
+            const Er = performance.now();
+            return kg.boundAtMs = null !== (Zr = (0, BZ.N)()) && void 0 !== Zr ? Zr : Er, kg.indirectHangs = (0, BZ.F)(), kg.restoresSkipped = (0, BZ.P)(), console.info(`${Ud} ${mr} renderer bound at ${Math.round(Er)} ms`), !rr.isStopped
+          }(Tr, Hr, Jr, Er, Ur, pr)) return null;
+        null !== Er && null !== Kr && (Hg = new tx(Kr, pr !== Dr, {
+          runMid: rr => CX || qR ? so.$b.Refused : Tr.renderMid(rr),
+          midRefusal: rr => CX || qR ? tR : Tr.midRefusal(rr),
+          inGame: () => LX && eS() && SS()
         }));
-        if (null !== ft) {
-          var fp, Kp, ip;
-          (0, Zp.G)(ft);
-          const tt = function(tt, pt, ht) {
+        if (null !== Er) {
+          var LW, lW, QW;
+          (0, TW.t)(Er);
+          const rr = function(rr, Wr, or) {
             return {
-              canvas: pt,
-              maxTextureSize: ZA,
-              lm: ht,
-              resize: (tt, pt, ht) => {
-                (0, VL.r)(Zh.tb.Resize, 0, tt / ht, pt / ht, (0, VL.i)(ht))
+              canvas: Wr,
+              maxTextureSize: XZ,
+              qn: or,
+              resize: (rr, Wr, or) => {
+                (0, xx.v)(so.Ib.Resize, 0, rr / or, Wr / or, (0, xx.g)(or))
               },
               restoreSize: () => {
-                const pt = (0, jh.m)(tt);
-                null !== pt && (0, VL.r)(Zh.tb.Resize, 0, pt.cssWidth, pt.cssHeight, (0, VL.i)(pt.renderScale))
+                const Wr = (0, Go.s)(rr);
+                null !== Wr && (0, xx.v)(so.Ib.Resize, 0, Wr.cssWidth, Wr.cssHeight, (0, xx.g)(Wr.renderScale))
               },
-              onFrameDrawn: tt => (yA.add(tt), () => {
-                yA.delete(tt)
+              onFrameDrawn: rr => (nZ.add(rr), () => {
+                nZ.delete(rr)
               })
             }
-          }(ot, It, (() => !vt.isStopped && Sm()));
-          he = tt, ht.e(247).then((() => ht(37269))).then((pt => {
+          }(Dr, pr, (() => !Tr.isStopped && eS()));
+          Og = rr, or.e(248).then((() => or(37214))).then((Wr => {
             let {
-              devTools: ht
-            } = pt;
-            vt.isStopped || ht.setHost(function(tt) {
-              return {
-                tools: NA,
-                async downloadScene(pt, ht) {
-                  let {
-                    width: Lt,
-                    height: Rt,
-                    colouring: At
-                  } = ht;
-                  "screenshot" === pt && null === At ? await (0, vA.c)(tt, Lt, Rt) : console.warn("The Rust client's developer tools take uncoloured screenshots only")
-                },
-                setAmbientLightIntensity: () => (console.warn("The Rust client's renderer has no ambient light setting"), Promise.resolve()),
-                capturePhoto: (pt, ht, Lt) => (0, vA.b)(tt, pt, ht, Lt),
-                snapshotNextFrame: () => (0, vA.g)(tt)
-              }
-            }(tt))
-          }), (tt => {
-            console.warn(`${xb} the developer tools didn't load: no captures this session`, tt)
+              devTools: or
+            } = Wr;
+            Tr.isStopped || or.setHost(EZ(rr))
+          }), (rr => {
+            console.warn(`${Ud} the developer tools didn't load: no captures this session`, rr)
           }));
-          const pt = "webgpu" === ft && null !== (fp = null === Ot || void 0 === Ot || null === (Kp = Ot.adapter) || void 0 === Kp ? void 0 : Kp.vendor) && void 0 !== fp ? fp : null;
-          Oe = {
-            backend: ft,
-            canvas: It,
-            element: ot,
-            fallbackReason: null !== (ip = null === Ot || void 0 === Ot ? void 0 : Ot.reason) && void 0 !== ip ? ip : null,
-            adapterVendor: pt
-          }, Ym();
+          const Wr = "webgpu" === Er && null !== (LW = null === Sr || void 0 === Sr || null === (lW = Sr.adapter) || void 0 === lW ? void 0 : lW.vendor) && void 0 !== LW ? LW : null;
+          Jg = {
+            backend: Er,
+            canvas: pr,
+            element: Dr,
+            fallbackReason: null !== (QW = null === Sr || void 0 === Sr ? void 0 : Sr.reason) && void 0 !== QW ? QW : null,
+            adapterVendor: Wr
+          }, XS();
           try {
-            (0, WR.C)(ft, It, pt)
-          } catch (Rt) {
-            (0, WR.D)(), console.error(`${xb} the quality steps didn't start`, Rt)
+            (0, jx.u)(Er, pr, Wr)
+          } catch (eW) {
+            (0, jx.y)(), console.error(`${Ud} the quality steps didn't start`, eW)
           }
         }
         const {
-          storagePullBreaks: qp,
-          splitPassBreaks: op
-        } = await it;
-        op && console.warn(`${xb} split_pass_breaks on: Windows Adreno 7xx (N-103) or ?sceneDepth=off`);
-        const Ip = function(tt, pt, ht) {
-          var Lt;
-          const Rt = null !== (Lt = null === tt || void 0 === tt ? void 0 : tt.reason) && void 0 !== Lt ? Lt : "none";
-          return Ab.has(Rt) ? {
-            messageKey: pt ? "shaderPack:failedWebGpuDisabledUntilRestart" : "shaderPack:failedNoWebGpu",
+          storagePullBreaks: FW,
+          splitPassBreaks: aW
+        } = await Ur;
+        aW && console.warn(`${Ud} split_pass_breaks on: Windows Adreno 7xx (N-103) or ?sceneDepth=off`);
+        const CW = function(rr, Wr, or) {
+          var mr;
+          const xr = null !== (mr = null === rr || void 0 === rr ? void 0 : rr.reason) && void 0 !== mr ? mr : "none";
+          return wZ.has(xr) ? {
+            messageKey: Wr ? "shaderPack:failedWebGpuDisabledUntilRestart" : "shaderPack:failedNoWebGpu",
             noAdapter: !0
-          } : "not_requested" === Rt && "override" === (null === tt || void 0 === tt ? void 0 : tt.source) ? {
+          } : "not_requested" === xr && "override" === (null === rr || void 0 === rr ? void 0 : rr.source) ? {
             messageKey: "shaderPack:failedRendererOverride",
             noAdapter: !1
           } : {
-            messageKey: bb.has(Rt) && !ht ? "shaderPack:failedWebGpuOff" : "shaderPack:failedNoWebGpu",
+            messageKey: OZ.has(xr) && !or ? "shaderPack:failedWebGpuOff" : "shaderPack:failedNoWebGpu",
             noAdapter: !1
           }
-        }(Ot, (0, Gh.k)(), (0, kh.e)());
-        if ((0, RR.m)("webgpuloss")) {
-          var Qp, Yp;
-          const tt = {
-            backend: ft,
-            reason: null !== (Qp = null === Ot || void 0 === Ot ? void 0 : Ot.reason) && void 0 !== Qp ? Qp : null,
-            source: null !== (Yp = null === Ot || void 0 === Ot ? void 0 : Ot.source) && void 0 !== Yp ? Yp : null,
-            storagePullBreaks: qp,
-            noWebGpu: Ip.messageKey
+        }(Sr, (0, Uo.k)(), (0, Do.c)());
+        if ((0, Qx.q)("webgpuloss")) {
+          var AW, fW;
+          const rr = {
+            backend: Er,
+            reason: null !== (AW = null === Sr || void 0 === Sr ? void 0 : Sr.reason) && void 0 !== AW ? AW : null,
+            source: null !== (fW = null === Sr || void 0 === Sr ? void 0 : Sr.source) && void 0 !== fW ? fW : null,
+            storagePullBreaks: FW,
+            noWebGpu: CW.messageKey
           };
-          (0, mb.d)((pt => {
-            pt.noteWasmPick(tt)
+          (0, GZ.e)((Wr => {
+            Wr.noteWasmPick(rr)
           }))
         }
-        const Mp = "webgpu" === ft;
-        if (pG = (0, mp.h)(Mp ? vt : null, Mp && null !== (Ut = null === (et = KU) || void 0 === et ? void 0 : et.pagePreviews().Dr) && void 0 !== Ut ? Ut : null, Ip, fm), ze) return null;
-        if (Et.reserveAtJoin((0, IA.j)(null !== Nt && void 0 !== Nt ? Nt : oL.f)), vt.isStopped) return null;
-        const Cp = function() {
-            const tt = (0, hb.i)();
-            return null === tt ? null : new Lb(tt)
+        const wW = "webgpu" === Er;
+        if (wR = (0, DW.e)(wW ? Tr : null, wW && null !== (Zr = null === (dr = qd) || void 0 === dr ? void 0 : dr.pagePreviews().vS) && void 0 !== Zr ? Zr : null, CW, mS), CX) return null;
+        if (mW.reserveAtJoin((0, vV.i)(null !== yr && void 0 !== yr ? yr : wm.j)), Tr.isStopped) return null;
+        const hW = function() {
+            const rr = (0, CZ.k)();
+            return null === rr ? null : new AZ(rr)
           }(),
-          jp = tt => {
-            var pt, ht;
-            if (kG = performance.now(), mG = !1, null !== Cp && void 0 !== Cp && Cp.skips(tt, Dm())) return fG++, void requestAnimationFrame(jp);
-            if (null === (pt = fe) || void 0 === pt || pt.animationFrame(tt), null !== re) try {
-              re.animationFrame(tt)
-            } catch (Rt) {
-              Mm(Rt)
-            }
-            if (function(tt, pt) {
-                return pt && !ze && !rG && Jm() && Sm() && tt.framePaces(performance.now())
-              }(vt, He)) {
-              var Lt;
-              if (fG++, Xe.animationFrame(kG, "paced", He), vt.writePendingInput(), (0, wt.g)(tt, um), Bm(!1, tt), null !== re) try {
-                re.framePaced()
-              } catch (Rt) {
-                Mm(Rt)
+          cW = rr => {
+            var Wr, or;
+            if (ud === Tr) {
+              if (IR = performance.now(), vR = !1, null !== hW && void 0 !== hW && hW.skips(rr, SS())) return HR++, void requestAnimationFrame(cW);
+              if (null === (Wr = Hg) || void 0 === Wr || Wr.animationFrame(rr), null !== qg) try {
+                qg.animationFrame(rr)
+              } catch (eW) {
+                ES(eW)
               }
-              return null === (Lt = fe) || void 0 === Lt || Lt.afterAnimationFrame(tt, "paced", kG), void requestAnimationFrame(jp)
+              if (function(rr, Wr) {
+                  return Wr && !CX && !qR && IS() && eS() && rr.framePaces(performance.now())
+                }(Tr, LX)) {
+                var mr;
+                if (HR++, ZX.animationFrame(IR, "paced", LX), Tr.writePendingInput(), (0, ir.i)(rr, LS), nS(!1, rr), null !== qg) try {
+                  qg.framePaced()
+                } catch (eW) {
+                  ES(eW)
+                }
+                return null === (mr = Hg) || void 0 === mr || mr.afterAnimationFrame(rr, "paced", IR), void requestAnimationFrame(cW)
+              }
+              KS(Tr, LX, "budget", !0, "animationFrame") && (ZX.animationFrame(IR, Tr.lastFrameKind, LX), (0, Ko.i)(Tr.lastFrameKind) && eS() && (0, ir.i)(rr, LS), nS(LX && BX, rr), NX.frame(Tr.lastFrameKind, LX && eS(), rr), DX.frame(Tr.lastFrameKind, LX && eS()), (0, Ko.e)(Tr.lastFrameKind) && Uo.I.drew(), PS(Tr), mW.afterFrame(), null === (or = Hg) || void 0 === or || or.afterAnimationFrame(rr, Tr.lastFrameKind, IR), requestAnimationFrame(cW))
             }
-            Wm(vt, He, "budget", !0, "animationFrame") && (Xe.animationFrame(kG, vt.lastFrameKind, He), (0, Th.f)(vt.lastFrameKind) && Sm() && (0, wt.g)(tt, um), Bm(He && ne, tt), ve.frame(vt.lastFrameKind, He && Sm(), tt), Ne.frame(vt.lastFrameKind, He && Sm()), (0, Th.b)(vt.lastFrameKind) && Gh.A.drew(), GT(vt), Et.afterFrame(), null === (ht = fe) || void 0 === ht || ht.afterAnimationFrame(tt, vt.lastFrameKind, kG), requestAnimationFrame(jp))
           },
-          Xp = () => {
-            requestAnimationFrame(jp), vt.warmBeforeJoin((0, hA.c)(null), RL.l.Home)
+          bW = () => {
+            requestAnimationFrame(cW), Tr.warmBeforeJoin((0, LV.d)(null), Sm.m.Home)
           };
-        ! function(tt, pt) {
-          return function(tt, pt, ht) {
-            return "after_answer" === ht && tt && "webgpu" !== pt
-          }(tt, pt, ap.c.wasm_boot_after_matchmake_v1)
-        }(xe, ft) ? Xp(): (0, zp.f)(eU).then((() => {
-          ze || vt.isStopped || Xp()
+        ! function(rr, Wr) {
+          return function(rr, Wr, or) {
+            return "after_answer" === or && rr && "webgpu" !== Wr
+          }(rr, Wr, mo.b.wasm_boot_after_matchmake_v1)
+        }(KX, Er) ? bW(): (0, oo.j)(Gd).then((() => {
+          CX || Tr.isStopped || bW()
         }));
-        return function(tt) {
-          if (tt.has("inputLog") && (0, NR.f)((tt => {
+        0 === hX && function(rr) {
+          if (rr.has("inputLog") && (0, RV.j)((rr => {
               let {
-                action: pt,
-                down: ht,
-                press: Lt
-              } = tt;
-              console.info(`${xR} input ${pt} ${ht?"down":"up"} press ${Lt} at ${performance.now().toFixed(1)}`)
-            })), tt.has("inputDump")) {
-            const tt = [];
-            VR = tt, Object.assign(window, {
-              bloxdInputDump: () => tt.join("\n")
+                action: Wr,
+                down: or,
+                press: mr
+              } = rr;
+              console.info(`${XV} input ${Wr} ${or?"down":"up"} press ${mr} at ${performance.now().toFixed(1)}`)
+            })), rr.has("inputDump")) {
+            const rr = [];
+            SV = rr, Object.assign(window, {
+              bloxdInputDump: () => rr.join("\n")
             })
           }
-        }(new URLSearchParams(window.location.search)), wU = function(tt) {
-          let pt = null;
-          const ht = () => {
-              null !== pt && (clearInterval(pt), pt = null)
+        }(new URLSearchParams(window.location.search));
+        return DR = function(rr) {
+          let Wr = null;
+          const or = () => {
+              null !== Wr && (clearInterval(Wr), Wr = null)
             },
-            Lt = () => {
-              document.hidden ? pt ??= setInterval((() => {
-                YT(tt) || ht()
-              }), bU) : ht()
+            mr = () => {
+              document.hidden ? Wr ??= setInterval((() => {
+                EE(rr) || or()
+              }), hd) : or()
             };
-          return document.addEventListener("visibilitychange", Lt), Lt(), () => {
-            ht(), document.removeEventListener("visibilitychange", Lt)
+          return document.addEventListener("visibilitychange", mr), mr(), () => {
+            or(), document.removeEventListener("visibilitychange", mr)
           }
-        }(vt), vt
-      }(pt).then((tt => {
-        var pt;
-        (Lt(BU), lU(null !== tt), null !== tt ? (Yt = performance.now(), se.reach("core_ready", performance.now())) : se.done(), CU(tt), null === tt) ? null === (pt = KU) || void 0 === pt || pt.pagePreviews().endSession(null === (0, gp.k)()): RG("booted")
-      }), (tt => {
-        Lt(BU), lU(!1), se.done(), CU(null), AT({
-          site: cb,
-          error: tt,
+        }(Tr), Tr
+      })(rr).then((rr => {
+        var or;
+        (Wr(Pd), xR(null !== rr), null !== rr ? (Qr = performance.now(), Gr("ok"), dX.reach("core_ready", performance.now())) : (br(), dX.done()), WR(rr), null === rr) ? null === (or = qd) || void 0 === or || or.pagePreviews().endSession(null === (0, MW.r)()): hR("booted")
+      }), (rr => {
+        Wr(Pd), xR(!1), br(), dX.done(), WR(null), sS({
+          site: pd,
+          error: rr,
           header: null
-        }, BU)
+        }, Pd)
       }))
     }
 
-    function Lk() {
-      const tt = DU;
-      null !== tt && Ee().then((pt => {
+    function JX() {
+      const rr = jd;
+      null !== rr && bX().then((Wr => {
         let {
-          pageBuiltInAnimationPack: ht
-        } = pt;
-        ht().provide(tt)
-      }), (tt => {
-        console.warn(`${xb} the built-in animation pack's chunk did not load: lifeforms stay in their rest pose`, tt)
+          pageBuiltInAnimationPack: or
+        } = Wr;
+        or().provide(rr)
+      }), (rr => {
+        console.warn(`${Ud} the built-in animation pack's chunk did not load: lifeforms stay in their rest pose`, rr)
       }))
     }
-    const Rk = new class {
-      constructor(tt) {
-        this.deps = tt, this.latest = 0, this.held = null
+    const qX = new class {
+      constructor(rr) {
+        this.deps = rr, this.latest = 0, this.held = null
       }
-      apply(tt, pt) {
-        return this.load(tt, pt, 0)
+      forgetInstance() {
+        this.latest++, this.held = null
       }
-      async load(tt, pt, ht) {
-        var Lt;
-        const Rt = ++this.latest,
-          At = this.deps.compiler;
-        if (void 0 === pt || null === pt || "object" !== typeof pt || 0 === Object.keys(pt).length || null === At) return this.drop(tt), !1;
-        if ((null === (Lt = this.held) || void 0 === Lt ? void 0 : Lt.module) === tt && (0, ah.Ce)(this.held.files, pt)) return !1;
+      apply(rr, Wr) {
+        return this.load(rr, Wr, 0)
+      }
+      async load(rr, Wr, or) {
+        var mr;
+        const xr = ++this.latest,
+          Vr = this.deps.compiler;
+        if (void 0 === Wr || null === Wr || "object" !== typeof Wr || 0 === Object.keys(Wr).length || null === Vr) return this.drop(rr), !1;
+        if ((null === (mr = this.held) || void 0 === mr ? void 0 : mr.module) === rr && (0, xm.Ad)(this.held.files, Wr)) return !1;
         try {
-          const [ht, Lt] = await Promise.all([At(), this.deps.builtIns()]);
-          if (Rt !== this.latest) return !1;
-          const bt = await ht(pt, tL, {
-            builtIns: Lt
+          const [or, mr] = await Promise.all([Vr(), this.deps.builtIns()]);
+          if (xr !== this.latest) return !1;
+          const Zr = await or(Wr, Rm, {
+            builtIns: mr
           });
-          if (Rt !== this.latest) return !1;
-          const Ut = this.call(tt, bt);
-          if (void 0 === Ut) throw new Jh("the compiled animations didn't read against the built-in pack");
+          if (xr !== this.latest) return !1;
+          const dr = this.call(rr, Zr);
+          if (void 0 === dr) throw new dm("the compiled animations didn't read against the built-in pack");
           return this.held = {
-              module: tt,
-              files: pt
+              module: rr,
+              files: Wr
             },
-            function(tt) {
-              for (let pt = 0; pt + 2 < tt.length; pt += 3) {
-                ("error" === tt[pt] ? console.error : console.warn)(`Animation for the texture pack: ${tt[pt+1]}: ${tt[pt+2]}`)
+            function(rr) {
+              for (let Wr = 0; Wr + 2 < rr.length; Wr += 3) {
+                ("error" === rr[Wr] ? console.error : console.warn)(`Animation for the texture pack: ${rr[Wr+1]}: ${rr[Wr+2]}`)
               }
-            }(Ut), !0
-        } catch (Ut) {
-          var bt;
-          if (Rt !== this.latest) return !1;
-          this.drop(tt), 0 === ht && this.deps.warn("the texture pack's animations didn't load: lifeforms play the built-in ones", Ut);
-          const Lt = (null !== (bt = this.deps.retryAfterMs) && void 0 !== bt ? bt : Sh)[ht];
-          return void 0 === Lt || Ut instanceof Jh || (0, Eh.j)(tt) || setTimeout((() => {
-            Rt === this.latest && this.load(tt, pt, ht + 1)
-          }), Lt), !1
+            }(dr), !0
+        } catch (dr) {
+          var Zr;
+          if (xr !== this.latest) return !1;
+          this.drop(rr), 0 === or && this.deps.warn("the texture pack's animations didn't load: lifeforms play the built-in ones", dr);
+          const mr = (null !== (Zr = this.deps.retryAfterMs) && void 0 !== Zr ? Zr : Zm)[or];
+          return void 0 === mr || dr instanceof dm || (0, Vm.m)(rr) || setTimeout((() => {
+            xr === this.latest && this.load(rr, Wr, or + 1)
+          }), mr), !1
         }
       }
-      call(tt, pt) {
+      call(rr, Wr) {
         try {
-          return tt.nbt(pt)
-        } catch (ht) {
-          throw (0, Eh.m)(tt, ht), ht
+          return rr.vY(Wr)
+        } catch (or) {
+          throw (0, Vm.q)(rr, or), or
         }
       }
-      clear(tt) {
-        this.latest++, this.drop(tt)
+      clear(rr) {
+        this.latest++, this.drop(rr)
       }
-      drop(tt) {
-        const pt = this.held;
-        if (this.held = null, (null === pt || void 0 === pt ? void 0 : pt.module) === tt && !(0, Eh.j)(tt)) try {
-          this.call(tt, null)
+      drop(rr) {
+        const Wr = this.held;
+        if (this.held = null, (null === Wr || void 0 === Wr ? void 0 : Wr.module) === rr && !(0, Vm.m)(rr)) try {
+          this.call(rr, null)
         } catch {}
       }
     }({
-      compiler: Hh.b,
+      compiler: rm.d,
       builtIns: async () => {
         const {
-          pageBuiltInAnimationPack: tt
-        } = await Ee();
-        return tt().whenSet()
+          pageBuiltInAnimationPack: rr
+        } = await bX();
+        return rr().whenSet()
       },
-      warn: fm
+      warn: mS
     });
-    async function Ak(tt, pt) {
-      let Lt = !1;
-      await bk({
+    async function HX(rr, Wr) {
+      let mr = !1;
+      await uX({
         matchmake: async () => {
           const {
-            guestJoinTarget: Rt,
-            guestJoinWithPack: At
-          } = await ht.e(139).then((() => ht(58737)));
-          return Lt ? Rt(tt, pt, qm()) : (Lt = !0, At(tt, pt, (pt => om(tt, pt)), qm))
+            guestJoinTarget: xr,
+            guestJoinWithPack: Vr
+          } = await or.e(148).then((() => or(54212)));
+          return mr ? xr(rr, Wr, ZS()) : (mr = !0, Vr(rr, Wr, (Wr => dS(rr, Wr)), ZS))
         },
-        onFailure: tt => {
-          (0, DL.showJoinFailure)(tt, BU)
+        onFailure: rr => {
+          (0, bm.showJoinFailure)(rr, Pd)
         },
-        rejoin: lk,
-        invalidateTrafficCode: Xk
+        rejoin: Bn,
+        invalidateTrafficCode: Nn
       })
     }
-    async function bk(tt) {
+    async function uX(rr) {
+      var Wr;
       let {
-        matchmake: pt,
-        onFailure: ht,
-        rejoin: Rt,
-        invalidateTrafficCode: At,
-        pageReady: bt,
-        signal: Ut
-      } = tt;
-      const Gt = () => !0 === (null === Ut || void 0 === Ut ? void 0 : Ut.aborted);
-      let et;
-      const kt = uA.d.rejoinHold();
-      lG = null, wm(), (0, uL.g)();
-      const mt = (0, sL.bb)("wasm", OT);
-      let Tt = !1,
-        Ot = performance.now();
+        matchmake: or,
+        onFailure: xr,
+        rejoin: Vr,
+        invalidateTrafficCode: Zr,
+        pageReady: dr,
+        signal: Rr
+      } = rr;
+      const gr = () => !0 === (null === Rr || void 0 === Rr ? void 0 : Rr.aborted);
+      let Xr;
+      null === (Wr = kX) || void 0 === Wr || Wr.cancel();
+      const nr = rZ.e.rejoinHold();
+      xg = null, wS(), (0, um.e)();
+      const Sr = (0, Jm.bb)("wasm", mE);
+      let Er = !1,
+        Nr = performance.now();
       try {
-        if (!await XU) return {
+        if (!await VR) return {
           kind: "stopped"
         };
-        if (Gt()) return {
-          kind: "pA"
+        if (gr()) return {
+          kind: "uW"
         };
-        Se().catch((() => {}));
-        let tt = await pt();
-        var ft, Kt;
-        if (Ot = performance.now(), !Gt()) TT(null !== (ft = null === (Kt = tt.target.session) || void 0 === Kt ? void 0 : Kt.gameNameWithVariation) && void 0 !== ft ? ft : null);
-        const ht = () => performance.now() - tt.matchedAt <= tt.freshMs,
-          Lt = Gk(tt.target).catch((() => {}));
-        ht() && !Gt() && (et = new mA(tt.target, {
-          signal: Ut
-        }));
-        const At = performance.now();
-        let kt = () => {};
-        Gt() || (kt = function(tt, pt) {
-          Wt(), tt || Ct || null !== Mt && "ok" !== Mt || (Ct = !0, (0, rt.B)("wasm_boot_wait", performance.now(), `${Dt}:${pt()}:${(0,it.k)()}`)), jt++;
-          let ht = !1;
-          return () => {
-            ht || (ht = !0, jt--)
+        GX().catch((() => {}));
+        let rr = await or();
+        var Ur, zr;
+        if (Nr = performance.now(), !gr()) oE(null !== (Ur = null === (zr = rr.target.session) || void 0 === zr ? void 0 : zr.gameNameWithVariation) && void 0 !== Ur ? Ur : null);
+        const Wr = () => performance.now() - rr.matchedAt <= rr.freshMs,
+          mr = YX(rr.target).catch((() => {}));
+        if (Wr() && !gr() && (Xr = new OV(rr.target, {
+            signal: Rr
+          })), gr()) {
+          if (OX) return {
+            kind: "uW"
           }
-        }(MU, Fp.k), null === Ut || void 0 === Ut || Ut.addEventListener("abort", kt, {
+        } else YS();
+        const xr = performance.now();
+        let Zr = () => {};
+        gr() || (Zr = function(rr, Wr) {
+          er(), rr || Ar || null !== Cr && "ok" !== Cr || (Ar = !0, (0, Br.J)("wasm_boot_wait", performance.now(), `${ar}:${Wr()}:${(0,Dr.g)()}`)), Or++;
+          let or = !1;
+          return () => {
+            or || (or = !0, Or--)
+          }
+        }(rR, JW.l), null === Rr || void 0 === Rr || Rr.addEventListener("abort", Zr, {
           once: !0
         }));
-        const mt = await jU;
-        if (kt(), null === Ut || void 0 === Ut || Ut.removeEventListener("abort", kt), null === mt) return {
+        const nr = await mR;
+        if (Zr(), null === Rr || void 0 === Rr || Rr.removeEventListener("abort", Zr), null === nr) return {
           kind: "stopped"
         };
-        var lt;
-        if (function(tt) {
-            var pt, ht;
-            if (qt.b.markGameEngineConstructed(), Bt) return;
-            Bt = !0;
-            const Lt = Math.max(tt, null !== (pt = It) && void 0 !== pt ? pt : tt);
-            (0, ot.f)("ready", Math.max(0, (null !== (ht = Qt) && void 0 !== ht ? ht : Lt) - Lt) / 1e3)
-          }(At), Gt() || (null !== Qt && null !== Yt ? (0, rt.B)("wasm_core_ready", Yt) : console.warn("[bloxd-wasm-client] a join found the core before boot marked its steps"), tt.target.session && FU(tt.target.session.gameNameWithVariation)), await Lt, !ht() && !Gt()) null === (lt = et) || void 0 === lt || lt.rematched(), tt = await pt(), Ot = performance.now();
-        if (Gt()) return {
-          kind: "pA"
+        var fr;
+        if (function(rr) {
+            var Wr, or;
+            if (pr.d.markGameEngineConstructed(), Fr) return;
+            Fr = !0;
+            const mr = Math.max(rr, null !== (Wr = Lr) && void 0 !== Wr ? Wr : rr);
+            (0, Kr.j)("ready", Math.max(0, (null !== (or = lr) && void 0 !== or ? or : mr) - mr) / 1e3)
+          }(xr), gr() || (null !== lr && null !== Qr ? (0, Br.J)("wasm_core_ready", Qr) : console.warn("[bloxd-wasm-client] a join found the core before boot marked its steps"), rr.target.session && SR(rr.target.session.gameNameWithVariation)), await mr, !Wr() && !gr()) null === (fr = Xr) || void 0 === fr || fr.rematched(), rr = await or(), Nr = performance.now();
+        if (gr()) return {
+          kind: "uW"
         };
-        const Xt = await async function(tt) {
-          var pt, ht, Lt;
+        const Sr = await async function(rr) {
+          var Wr, or, mr;
           let {
-            signal: Rt,
-            rejoin: At = null,
-            early: bt,
-            pageReady: Ut
+            signal: xr,
+            rejoin: Vr = null,
+            early: Zr,
+            pageReady: dr
           } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          if (null !== Rt && void 0 !== Rt && Rt.aborted) throw new DOMException("the join was left", "AbortError");
-          const Gt = (et = wG, kt = performance.now(), null !== et && kt - et < JR);
-          var et, kt;
-          wG = null;
-          const mt = new AbortController,
-            Tt = null !== (pt = null === (ht = tt.session) || void 0 === ht ? void 0 : ht.gameNameWithVariation) && void 0 !== pt ? pt : null;
-          TT(Tt), Tk({
-            controller: mt,
-            game: Tt
-          }), xG = null, null === (Lt = zG) || void 0 === Lt || Lt.abort(), zG = null, EG = !1, SG = null, JG.clear();
-          const Ot = () => {
-            (0, th.i)(mt, (0, th.e)(Rt))
+          if (null !== xr && void 0 !== xr && xr.aborted) throw new DOMException("the join was left", "AbortError");
+          const Rr = (gr = Dg, Xr = performance.now(), null !== gr && Xr - gr < DV);
+          var gr, Xr;
+          Dg = null;
+          const nr = new AbortController,
+            Sr = null !== (Wr = null === (or = rr.session) || void 0 === or ? void 0 : or.gameNameWithVariation) && void 0 !== Wr ? Wr : null;
+          oE(Sr), PX({
+            controller: nr,
+            game: Sr
+          }), pg = null, null === (mr = Qg) || void 0 === mr || mr.abort(), Qg = null, ag = !1, Cg = null, Ag.clear();
+          const Er = () => {
+            (0, Ro.h)(nr, (0, Ro.c)(xr))
           };
-          null === Rt || void 0 === Rt || Rt.addEventListener("abort", Ot, {
+          null === xr || void 0 === xr || xr.addEventListener("abort", Er, {
             once: !0
-          });
+          }), YS();
           try {
-            var ft, Kt, it, qt, ot, It, Qt;
-            const pt = await jU;
-            if (null === pt || pt.isStopped || ze) throw new Error("no core is running to join a game with");
-            if (pt.warmBeforeJoin((0, hA.c)(null !== (ft = null === (Kt = tt.session) || void 0 === Kt ? void 0 : Kt.gameNameWithVariation) && void 0 !== ft ? ft : null), RL.l.Play), tt.session && null !== pG) {
-              const pt = await kk(pG.join(tt.session.gameNameWithVariation), mt.signal);
-              if ((0, RR.m)("webgpuloss")) {
-                const ht = tt.session.gameNameWithVariation,
-                  Lt = pG.couldntRunInJoinedGame();
-                (0, mb.d)((tt => tt.noteWasmJoin(ht, pt, Lt)))
+            var Nr, Ur, zr, Dr, pr, Kr, Lr;
+            const Wr = await mR;
+            if (null === Wr || Wr.isStopped || CX) throw new Error("no core is running to join a game with");
+            if (Wr.warmBeforeJoin((0, LV.d)(null !== (Nr = null === (Ur = rr.session) || void 0 === Ur ? void 0 : Ur.gameNameWithVariation) && void 0 !== Nr ? Nr : null), Sm.m.Play), rr.session && null !== wR) {
+              const Wr = await yX(wR.join(rr.session.gameNameWithVariation), nr.signal);
+              if ((0, Qx.q)("webgpuloss")) {
+                const or = rr.session.gameNameWithVariation,
+                  mr = wR.couldntRunInJoinedGame();
+                (0, GZ.e)((rr => rr.noteWasmJoin(or, Wr, mr)))
               }
-              if (null !== pt) throw new mp.e(pt)
-            } else null !== pG && await kk(pG.joinWithoutGame(), mt.signal);
+              if (null !== Wr) throw new DW.b(Wr)
+            } else null !== wR && await yX(wR.joinWithoutGame(), nr.signal);
             const [, , , {
-              joinRoom: ht
-            }] = await kk(Promise.all([(0, xt.n)(pt), Gk(tt), null === Ut || void 0 === Ut ? void 0 : Ut(), Se()]), mt.signal), Lt = tt.session, Rt = Lt ? {
-              ...Wk,
-              attachSocket: pt => {
-                const ht = Zk(pt, tt.endpoint);
-                var Rt;
-                null !== ht && (dG = {
-                  conn: ht,
-                  info: Lt
-                }, null === (Rt = WG) || void 0 === Rt || Rt(Lt.playerDbId));
-                return ht
+              joinRoom: or
+            }] = await yX(Promise.all([(0, Pr.k)(Wr), YX(rr), null === dr || void 0 === dr ? void 0 : dr(), GX()]), nr.signal), mr = rr.session, xr = mr ? {
+              ...Dn,
+              attachSocket: Wr => {
+                const or = Cn(Wr, rr.endpoint);
+                var xr;
+                null !== or && (dg = {
+                  conn: or,
+                  info: mr
+                }, null === (xr = Rg) || void 0 === xr || xr(mr.playerDbId));
+                return or
               }
-            } : Wk, et = await ht(Rt, tt, {
-              signal: mt.signal,
-              early: bt
-            }).catch((tt => {
-              throw function(tt) {
-                if (!(tt instanceof hp.e)) return tt;
-                if ("roomError" === tt.stage && null !== SG) return Uk(new hp.e(tt.message, tt.stage, tt.code, SG), tt);
-                const pt = "closed" === tt.stage && null !== HG ? JG.get(HG.conn) : void 0;
-                return void 0 === pt ? tt : Uk(new hp.e(tt.message, tt.stage, pt.code, null, tt.socketOpened), tt)
-              }(tt)
+            } : Dn, gr = await or(xr, rr, {
+              signal: nr.signal,
+              early: Zr
+            }).catch((rr => {
+              throw function(rr) {
+                if (!(rr instanceof gW.e)) return rr;
+                if ("roomError" === rr.stage && null !== Cg) return TX(new gW.e(rr.message, rr.stage, rr.code, Cg), rr);
+                const Wr = "closed" === rr.stage && null !== Kg ? Ag.get(Kg.conn) : void 0;
+                return void 0 === Wr ? rr : TX(new gW.e(rr.message, rr.stage, Wr.code, null, rr.socketOpened), rr)
+              }(rr)
             }));
-            if (jG !== mt) throw et.leave(), new DOMException("the join was left", "AbortError");
-            qk(et), null === (it = nU) || void 0 === it || it.newGame();
-            const kt = function(tt, pt) {
-              var ht, Lt;
+            if (mg !== nr) throw gr.leave(), new DOMException("the join was left", "AbortError");
+            Vn(gr), null === (zr = ER) || void 0 === zr || zr.newGame();
+            const Xr = function(rr, Wr) {
+              var or, mr;
               const {
-                session: Rt
-              } = tt, At = void 0 === Rt ? tt.joinOptions.lobbyName : Rt.lobbyName;
+                session: xr
+              } = rr, Vr = void 0 === xr ? rr.joinOptions.lobbyName : xr.lobbyName;
               return {
-                endpoint: tt.endpoint,
-                game: null !== (ht = null === Rt || void 0 === Rt ? void 0 : Rt.gameNameWithVariation) && void 0 !== ht ? ht : tt.roomName,
-                lobby: String(null !== At && void 0 !== At ? At : null),
-                sessionId: pt,
-                postCookies: null !== (Lt = tt.postCookies) && void 0 !== Lt ? Lt : null
+                endpoint: rr.endpoint,
+                game: null !== (or = null === xr || void 0 === xr ? void 0 : xr.gameNameWithVariation) && void 0 !== or ? or : rr.roomName,
+                lobby: String(null !== Vr && void 0 !== Vr ? Vr : null),
+                sessionId: Wr,
+                postCookies: null !== (mr = rr.postCookies) && void 0 !== mr ? mr : null
               }
-            }(tt, et.seat.sessionId);
-            CG.set(et, kt), GA(kt);
-            const Tt = performance.now(),
-              Ot = {
-                conn: et.conn,
-                rejoin: At,
-                game: null !== (qt = null === (ot = tt.session) || void 0 === ot ? void 0 : ot.gameNameWithVariation) && void 0 !== qt ? qt : "",
-                joinedAt: Tt,
-                rejoinedAt: Gt ? Tt : null,
+            }(rr, gr.seat.sessionId);
+            og.set(gr, Xr), AV(Xr);
+            const Sr = performance.now(),
+              Er = {
+                conn: gr.conn,
+                rejoin: Vr,
+                game: null !== (Dr = null === (pr = rr.session) || void 0 === pr ? void 0 : pr.gameNameWithVariation) && void 0 !== Dr ? Dr : "",
+                joinedAt: Sr,
+                rejoinedAt: Rr ? Sr : null,
                 overflow: null
               };
-            uG = Ot,
-              function(tt, pt) {
-                zk();
-                const ht = {
-                  endpoint: pt,
-                  roomId: tt.seat.room.roomId,
+            gg = Er,
+              function(rr, Wr) {
+                bn();
+                const or = {
+                  endpoint: Wr,
+                  roomId: rr.seat.room.roomId,
                   heldConn: 0,
                   dropCode: 0,
                   pendingHold: null,
-                  resume: new KL({
-                    reconnect: (tt, pt, Lt) => async function(tt, pt, ht, Lt) {
+                  resume: new Cm({
+                    reconnect: (rr, Wr, mr) => async function(rr, Wr, or, mr) {
                       const {
-                        roomId: Rt,
-                        roomToken: At
-                      } = Ek(tt, pt), bt = qU;
-                      if (null === bt || bt.isStopped || ze) throw new Error("no core is running to resume the game on");
+                        roomId: xr,
+                        roomToken: Vr
+                      } = tn(rr, Wr), Zr = ud;
+                      if (null === Zr || Zr.isStopped || CX) throw new Error("no core is running to resume the game on");
                       const {
-                        resumeRoom: Ut
-                      } = await kk(Se(), ht), Gt = {
-                        ...Wk,
-                        attachSocket: pt => PG !== tt || 0 === tt.heldConn ? (pt.close(), null) : Zk(pt, tt.endpoint, !0)
+                        resumeRoom: dr
+                      } = await yX(GX(), or), Rr = {
+                        ...Dn,
+                        attachSocket: Wr => Xg !== rr || 0 === rr.heldConn ? (Wr.close(), null) : Cn(Wr, rr.endpoint, !0)
                       };
-                      return Ut(Gt, tt.endpoint, Rt, At, {
-                        signal: ht,
-                        onAttached: Lt
+                      return dr(Rr, rr.endpoint, xr, Vr, {
+                        signal: or,
+                        onAttached: mr
                       })
-                    }(ht, tt, pt, Lt),
-                    releaseSeat: tt => {
-                      !async function(tt, pt) {
+                    }(or, rr, Wr, mr),
+                    releaseSeat: rr => {
+                      !async function(rr, Wr) {
                         const {
-                          roomId: ht,
-                          roomToken: Lt
-                        } = Ek(tt, pt);
+                          roomId: or,
+                          roomToken: mr
+                        } = tn(rr, Wr);
                         try {
                           const {
-                            leaveHeldSeat: pt
-                          } = await Se();
-                          await pt(tt.endpoint, ht, Lt)
-                        } catch (Rt) {
-                          console.warn(`${xb} the held seat of a game left while it reconnected couldn't be released`, Rt)
+                            leaveHeldSeat: Wr
+                          } = await GX();
+                          await Wr(rr.endpoint, or, mr)
+                        } catch (xr) {
+                          console.warn(`${Ud} the held seat of a game left while it reconnected couldn't be released`, xr)
                         }
-                      }(ht, tt)
+                      }(or, rr)
                     },
-                    isLive: () => PG === ht && null !== uG && !ze,
-                    iH: tt => {
-                      NG = tt, ck()
+                    isLive: () => Xg === or && null !== gg && !CX,
+                    gM: rr => {
+                      zg = rr, cn()
                     },
-                    onReconnected: tt => {
-                      ! function(tt) {
-                        const pt = MG;
-                        if (null !== pt && pt !== tt) {
-                          const ht = CG.get(pt);
-                          void 0 !== ht && CG.set(tt, ht), Pe === pt && (Pe = tt),
-                            function(tt, pt) {
-                              Bh === tt && (Bh = pt)
-                            }(pt, tt), pt.detach()
+                    onReconnected: rr => {
+                      ! function(rr) {
+                        const Wr = Wg;
+                        if (null !== Wr && Wr !== rr) {
+                          const or = og.get(Wr);
+                          void 0 !== or && og.set(rr, or), nX === Wr && (nX = rr),
+                            function(rr, Wr) {
+                              ko === rr && (ko = Wr)
+                            }(Wr, rr), Wr.detach()
                         }
-                        qk(tt)
-                      }(tt)
+                        Vn(rr)
+                      }(rr)
                     },
-                    onGaveUp: (tt, pt) => {
-                      ! function(tt, pt, ht) {
-                        var Lt, Rt;
-                        console.warn(`${xb} gave up reconnecting (${ht.reason}, ${ht.attempts} attempts)`, ht.lastError), (0, DL.reportReconnectGaveUp)(ht, BU);
-                        const At = null !== (Lt = null === (Rt = uG) || void 0 === Rt ? void 0 : Rt.rejoin) && void 0 !== Lt ? Lt : null;
-                        ak(tt, "gaveUp"), Qk();
-                        const bt = {
-                          code: tt.dropCode,
+                    onGaveUp: (rr, Wr) => {
+                      ! function(rr, Wr, or) {
+                        var mr, xr;
+                        console.warn(`${Ud} gave up reconnecting (${or.reason}, ${or.attempts} attempts)`, or.lastError), (0, bm.reportReconnectGaveUp)(or, Pd);
+                        const Vr = null !== (mr = null === (xr = gg) || void 0 === xr ? void 0 : xr.rejoin) && void 0 !== mr ? mr : null;
+                        Gn(rr, "gaveUp"), dn();
+                        const Zr = {
+                          code: rr.dropCode,
                           name: null,
-                          reason: hU,
-                          canReconnect: !pt,
+                          reason: fd,
+                          canReconnect: !Wr,
                           automaticallyReconnect: !1,
                           requiresRefresh: !1
                         };
-                        dk(bt, pt ? null : At, !1, {
-                          reasonKey: LU,
-                          canPlayAgain: pt
+                        zn(Zr, Wr ? null : Vr, !1, {
+                          reasonKey: wd,
+                          canPlayAgain: Wr
                         })
-                      }(ht, tt, pt)
+                      }(or, rr, Wr)
                     }
                   })
                 };
-                PG = ht, null !== gG && gG.conn === tt.conn && ht.resume.onInitialInfo(gG)
-              }(et, tt.endpoint), performance.mark(JA.i), null === (It = ie) || void 0 === It || It.joined(), null === (Qt = qe) || void 0 === Qt || Qt.joined(), (0, rt.B)("wasm_joined", Tt), se.reach("joined", Tt), pt.warmBeforeJoin(new Uint32Array, RL.l.Joined), setTimeout((() => {
-                MG === et && (0, rt.n)()
-              }), 0), Lk(), console.info(`${xb} joined ${tt.roomName} as ${et.seat.sessionId} at ${Math.round(performance.now())} ms`);
-            const Yt = xG;
-            xG = null, null !== Yt && Dk(Ot, Yt.mask, Yt.frames);
-            const Bt = JG.get(et.conn);
-            return JG.clear(), void 0 !== Bt && (qk(null), sk(et.conn, Bt.code, Bt.reason)), et
+                Xg = or, null !== ng && ng.conn === rr.conn && or.resume.onInitialInfo(ng)
+              }(gr, rr.endpoint), performance.mark(QZ.f), null === (Kr = Tg) || void 0 === Kr || Kr.joined(), null === (Lr = Yg) || void 0 === Lr || Lr.joined(), (0, Br.J)("wasm_joined", Sr), dX.reach("joined", Sr), Wr.warmBeforeJoin(new Uint32Array, Sm.m.Joined), setTimeout((() => {
+                Wg === gr && (0, Br.s)()
+              }), 0), JX(), console.info(`${Ud} joined ${rr.roomName} as ${gr.seat.sessionId} at ${Math.round(performance.now())} ms`);
+            const lr = pg;
+            pg = null, null !== lr && Xn(Er, lr.mask, lr.frames);
+            const Qr = Ag.get(gr.conn);
+            return Ag.clear(), void 0 !== Qr && (Vn(null), Un(gr.conn, Qr.code, Qr.reason)), gr
           } finally {
-            var Yt;
-            null === Rt || void 0 === Rt || Rt.removeEventListener("abort", Ot), jG === mt && ik(MG, null), (null === (Yt = HG) || void 0 === Yt ? void 0 : Yt.join) === mt && (HG = null)
+            var lr;
+            null === xr || void 0 === xr || xr.removeEventListener("abort", Er), mg === nr && xn(Wg, null), (null === (lr = Kg) || void 0 === lr ? void 0 : lr.join) === nr && (Kg = null)
           }
-        }(tt.target, {
-          signal: Ut,
-          rejoin: Rt(tt.target),
-          early: et,
-          pageReady: bt
+        }(rr.target, {
+          signal: Rr,
+          rejoin: Vr(rr.target),
+          early: Xr,
+          pageReady: dr
         });
-        return Tt = !0, {
+        return Er = !0, {
           kind: "joined",
-          game: Xt
+          game: Sr
         }
-      } catch (st) {
-        if (st instanceof DOMException && "AbortError" === st.name || Gt()) return {
-          kind: "pA"
+      } catch (kr) {
+        if (kr instanceof DOMException && "AbortError" === kr.name || gr()) return {
+          kind: "uW"
         };
-        if (ze) return {
+        if (CX) return {
           kind: "stopped"
         };
-        if (EG && (EG = !1, await At().catch((tt => {
-            console.warn(`${xb} the cached traffic code could not be dropped`, tt)
-          }))), null === await jU) return {
+        if (ag && (ag = !1, await Zr().catch((rr => {
+            console.warn(`${Ud} the cached traffic code could not be dropped`, rr)
+          }))), !OX && null === await mR) return {
           kind: "stopped"
         };
-        if (st instanceof mp.e) return ht(st, performance.now() - Ot), {
+        if (kr instanceof DW.b) return xr(kr, performance.now() - Nr), {
           kind: "failed",
-          error: st,
+          error: kr,
           reloading: !1
         };
-        const tt = st instanceof hp.e && st.code === Lt.c.outdatedVersion.code,
-          pt = () => null === MG,
-          Rt = await DT({
-            site: DL.JOIN_SITE,
-            error: st,
-            outdated: tt
+        const rr = kr instanceof gW.e && kr.code === mr.b.outdatedVersion.code,
+          Wr = () => null === Wg,
+          or = await NE({
+            site: bm.JOIN_SITE,
+            error: kr,
+            outdated: rr
           }, (() => {
-            ht(st, performance.now() - Ot)
+            xr(kr, performance.now() - Nr)
           }), {
-            stillWanted: pt
+            stillWanted: Wr
           });
         return {
           kind: "failed",
-          error: st,
-          reloading: Rt
+          error: kr,
+          reloading: or
         }
       } finally {
-        var Xt;
-        Tt || mt.end(), uA.d.releaseHold(kt);
-        const tt = null === (Xt = et) || void 0 === Xt ? void 0 : Xt.release();
-        tt && (0, DL.reportUnusedSeat)(tt, BU)
+        var wr;
+        Er || Sr.end(), rZ.e.releaseHold(nr);
+        const rr = null === (wr = Xr) || void 0 === wr ? void 0 : wr.release();
+        rr && (0, bm.reportUnusedSeat)(rr, Pd)
       }
     }
 
-    function Uk(tt, pt) {
-      return tt.stack = pt.stack, tt
+    function TX(rr, Wr) {
+      return rr.stack = Wr.stack, rr
     }
 
-    function Gk(tt) {
-      return tt.session ? gU.forJoin(tt.session.gameNameWithVariation) : Promise.resolve()
+    function YX(rr) {
+      return rr.session ? nR.forJoin(rr.session.gameNameWithVariation) : Promise.resolve()
     }
 
-    function ek(tt, pt) {
-      gU.ahead(tt, pt)
+    function sX(rr, Wr) {
+      nR.ahead(rr, Wr)
     }
 
-    function kk(tt, pt) {
-      return (0, th.s)(pt), new Promise(((ht, Lt) => {
-        const Rt = () => {
-          Lt((0, th.e)(pt))
+    function yX(rr, Wr) {
+      return (0, Ro.t)(Wr), new Promise(((or, mr) => {
+        const xr = () => {
+          mr((0, Ro.c)(Wr))
         };
-        pt.addEventListener("abort", Rt, {
+        Wr.addEventListener("abort", xr, {
           once: !0
-        }), tt.then((tt => {
-          pt.removeEventListener("abort", Rt), ht(tt)
-        }), (tt => {
-          pt.removeEventListener("abort", Rt), Lt(tt)
+        }), rr.then((rr => {
+          Wr.removeEventListener("abort", xr), or(rr)
+        }), (rr => {
+          Wr.removeEventListener("abort", xr), mr(rr)
         }))
       }))
     }
 
-    function mk() {
-      Tk(null)
+    function iX() {
+      PX(null)
     }
 
-    function Tk(tt) {
-      var pt, ht, Lt, Rt;
-      (Fm(null === tt ? "left" : "replaced"), null === tt && se.done(), null === (pt = qe) || void 0 === pt || pt.left(), function() {
-        const tt = PG;
-        null !== tt && ak(tt, "left")
-      }(), null === dU || dU.left) || (dU.left = !0, null === (Rt = (0, xt.k)()) || void 0 === Rt || Rt.socketLeft(), (0, Tt.n)({
+    function PX(rr) {
+      var Wr, or, mr, xr;
+      (FS(null === rr ? "left" : "replaced"), null === rr && dX.done(), null === (Wr = Yg) || void 0 === Wr || Wr.left(), function() {
+        const rr = Xg;
+        null !== rr && Gn(rr, "left")
+      }(), null === dR || dR.left) || (dR.left = !0, null === (xr = (0, Pr.i)()) || void 0 === xr || xr.socketLeft(), (0, Sr.q)({
         websocketUrl: null
       }));
-      jG && (0, th.i)(jG, new DOMException("the join was left", "AbortError")), Qk(null !== tt), null === (ht = pG) || void 0 === ht || ht.leave();
-      const At = MG;
-      null !== tt && uA.d.setGame(tt.game), ik(null, null !== (Lt = null === tt || void 0 === tt ? void 0 : tt.controller) && void 0 !== Lt ? Lt : null), null === At || void 0 === At || At.leave(), null === tt && (fk = !0, Kk()), Ik(0), (0, cp.g)()
+      mg && (0, Ro.h)(mg, new DOMException("the join was left", "AbortError")), dn(null !== rr), null === (or = wR) || void 0 === or || or.leave();
+      const Vr = Wg;
+      null !== rr && rZ.e.setGame(rr.game), xn(null, null !== (mr = null === rr || void 0 === rr ? void 0 : rr.controller) && void 0 !== mr ? mr : null), null === Vr || void 0 === Vr || Vr.leave(), null === rr && (Wn = !0, mn()), Zn(0), (0, Wo.c)()
     }
 
-    function Ok() {
-      return null !== qU && 0 !== (qU.headerWord(yh.K.LoadSteps) & yh.X.PlayerBound) && Jm() && !ve.isShown()
+    function jX() {
+      return null !== ud && 0 !== (ud.headerWord(yo.H.LoadSteps) & yo.Q.PlayerBound) && IS() && !NX.isShown()
     }
 
-    function rk() {
-      let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-      const pt = performance.now();
-      return (0, eL.k)(tt, pt - VG, pt - cG)
+    function rn() {
+      let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+      const Wr = performance.now();
+      return (0, zm.e)(rr, Wr - Lg, Wr - lg)
     }
-    let fk = !1;
+    let Wn = !1;
 
-    function Kk() {
-      const tt = qU;
-      !fk || rG || He || (fk = !1, ze || null === tt || tt.isStopped || tt.releaseLeftGame())
-    }
-
-    function ik(tt, pt) {
-      null !== pt && pt !== jG && (Ze = document.hidden), null === tt ? ye.end() : null === MG && ye.join(Ok), MG = tt, jG = pt, ge.joined(tt), null === MG && null === jG || (fk = !1), null === MG && null === jG && uA.d.setGame(void 0)
+    function mn() {
+      const rr = ud;
+      !Wn || qR || LX || (Wn = !1, CX || null === rr || rr.isStopped || rr.releaseLeftGame())
     }
 
-    function qk(tt) {
-      ik(tt, jG)
+    function xn(rr, Wr) {
+      null !== Wr && Wr !== mg && (UX = document.hidden), null === rr ? zX.end() : null === Wg && zX.join(jX), Wg = rr, mg = Wr, SX.joined(rr), null === Wg && null === mg || (Wn = !1), null === Wg && null === mg && rZ.e.setGame(void 0)
     }
 
-    function Ik(tt) {
-      const pt = qU;
-      return null !== kU && !ze && null !== pt && !pt.isStopped && (!!kU(hp.j, 0, (0, hp.B)(tt)) && (qG = !0, 0 === tt || rG || Wm(pt, !1, "all"), !0))
+    function Vn(rr) {
+      xn(rr, mg)
     }
 
-    function Qk() {
-      var tt, pt;
-      arguments.length > 0 && void 0 !== arguments[0] && arguments[0] || (0, sL.g)();
-      const ht = null !== (tt = null === (pt = uG) || void 0 === pt ? void 0 : pt.overflow) && void 0 !== tt ? tt : null;
-      uG = null, null !== ht && (0, DL.reportEventOverflow)(ht, BU)
+    function Zn(rr) {
+      const Wr = ud;
+      return null !== td && !CX && null !== Wr && !Wr.isStopped && (!!td(gW.l, 0, (0, gW.C)(rr)) && (YR = !0, 0 === rr || qR || KS(Wr, !1, "all"), !0))
     }
 
-    function Yk() {
-      null !== MG || null !== jG ? mk() : yk()
+    function dn() {
+      var rr, Wr;
+      arguments.length > 0 && void 0 !== arguments[0] && arguments[0] || (0, Jm.f)();
+      const or = null !== (rr = null === (Wr = gg) || void 0 === Wr ? void 0 : Wr.overflow) && void 0 !== rr ? rr : null;
+      gg = null, null !== or && (0, bm.reportEventOverflow)(or, Pd)
     }
 
-    function Bk(tt, pt) {
-      console.warn(`${xb} the event buffer refused records in ${pt} frames (categories ${tt})`), ze || (null !== uG ? Dk(uG, tt, pt) : null !== jG && function(tt, pt, ht) {
-        var Lt;
-        const Rt = function(tt, pt) {
-          return null === tt ? "drop" : tt.activated ? "keep" : 0 !== (pt & yh.z.NetSession) ? "fail" : "drop"
-        }((null === (Lt = HG) || void 0 === Lt ? void 0 : Lt.join) === tt ? HG : null, pt);
-        "keep" === Rt ? xG = {
-          mask: pt,
-          frames: ht
-        } : "fail" === Rt && (0, th.i)(tt, new Error("the join's net session was lost to an event overflow"))
-      }(jG, tt, pt))
+    function Rn() {
+      null !== Wg || null !== mg ? iX() : An()
     }
 
-    function Dk(tt, pt, ht) {
-      const Lt = tt.overflow ??= {
+    function gn(rr, Wr) {
+      console.warn(`${Ud} the event buffer refused records in ${Wr} frames (categories ${rr})`), CX || (null !== gg ? Xn(gg, rr, Wr) : null !== mg && function(rr, Wr, or) {
+        var mr;
+        const xr = function(rr, Wr) {
+          return null === rr ? "drop" : rr.activated ? "keep" : 0 !== (Wr & yo.u.NetSession) ? "fail" : "drop"
+        }((null === (mr = Kg) || void 0 === mr ? void 0 : mr.join) === rr ? Kg : null, Wr);
+        "keep" === xr ? pg = {
+          mask: Wr,
+          frames: or
+        } : "fail" === xr && (0, Ro.h)(rr, new Error("the join's net session was lost to an event overflow"))
+      }(mg, rr, Wr))
+    }
+
+    function Xn(rr, Wr, or) {
+      const mr = rr.overflow ??= {
         frames: 0,
         acks: 0,
         mask: 0,
         outcome: null
       };
-      Lt.frames += ht, Lt.acks++, Lt.mask |= pt;
-      const Rt = function(tt, pt, ht) {
-        if (0 === (tt & yh.z.NetSession)) return "none";
-        const Lt = null !== pt.rejoinedAt && ht - pt.rejoinedAt < tA;
-        return null === pt.rejoin || Lt ? "fail" : "rejoin"
-      }(pt, tt, performance.now());
-      "none" !== Rt && queueMicrotask((() => {
-        if (uG !== tt) return;
-        const pt = "rejoin" === Rt && rk();
-        Lt.outcome = pt ? "rejoined" : "failed", dk(function(tt, pt) {
+      mr.frames += or, mr.acks++, mr.mask |= Wr;
+      const xr = function(rr, Wr, or) {
+        if (0 === (rr & yo.u.NetSession)) return "none";
+        const mr = null !== Wr.rejoinedAt && or - Wr.rejoinedAt < pV;
+        return null === Wr.rejoin || mr ? "fail" : "rejoin"
+      }(Wr, rr, performance.now());
+      "none" !== xr && queueMicrotask((() => {
+        if (gg !== rr) return;
+        const Wr = "rejoin" === xr && rn();
+        mr.outcome = Wr ? "rejoined" : "failed", zn(function(rr, Wr) {
           return {
             code: 0,
             name: "eventOverflow",
             reason: "Your game fell behind the server.",
-            canReconnect: tt,
-            automaticallyReconnect: pt,
+            canReconnect: rr,
+            automaticallyReconnect: Wr,
             requiresRefresh: !1
           }
-        }(null !== tt.rejoin, pt), tt.rejoin, pt), mk(), pt && (wG = performance.now())
+        }(null !== rr.rejoin, Wr), rr.rejoin, Wr), iX(), Wr && (Dg = performance.now())
       }))
     }
 
-    function Mk() {
-      xe && function(tt, pt) {
+    function nn() {
+      KX && function(rr, Wr) {
         let {
-          mesh: ht,
-          worldgen: Lt,
-          modelPool: Rt
-        } = tt;
-        "landingPage" === pt ? (null === ht || void 0 === ht || ht.stopWorkers(), null === Lt || void 0 === Lt || Lt.stopWorker(), null === Rt || void 0 === Rt || Rt.stopWorkers()) : ((0, Op.g)(pt) || "inGame" === pt) && (null === ht || void 0 === ht || ht.restartWorkers(), null === Rt || void 0 === Rt || Rt.startWorkers())
+          mesh: or,
+          worldgen: mr,
+          modelPool: xr
+        } = rr;
+        "landingPage" === Wr ? (null === or || void 0 === or || or.stopWorkers(), null === mr || void 0 === mr || mr.stopWorker(), null === xr || void 0 === xr || xr.stopWorkers()) : ((0, KW.l)(Wr) || "inGame" === Wr) && (null === or || void 0 === or || or.restartWorkers(), null === xr || void 0 === xr || xr.startWorkers())
       }({
-        mesh: nU,
-        worldgen: uU,
-        modelPool: cU
-      }, Op.b.get("gameState"))
+        mesh: ER,
+        worldgen: gR,
+        modelPool: lR
+      }, KW.d.get("gameState"))
     }
 
-    function Ck(tt) {
-      He = tt, Ve && jk(Ve, tt), Kk()
+    function Sn(rr) {
+      LX = rr, lX && En(lX, rr), mn()
     }
 
-    function jk(tt, pt) {
-      tt.style.visibility = pt ? "visible" : "hidden"
+    function En(rr, Wr) {
+      rr.style.visibility = Wr ? "visible" : "hidden"
     }
 
-    function lk(tt) {
-      var pt;
-      const ht = tt.roomName,
-        Lt = null !== (pt = tt.joinOptions.lobbyName) && void 0 !== pt ? pt : null;
+    function Bn(rr) {
+      var Wr;
+      const or = rr.roomName,
+        mr = null !== (Wr = rr.joinOptions.lobbyName) && void 0 !== Wr ? Wr : null;
       return () => {
-        Ak(ht, Lt)
+        HX(or, mr)
       }
     }
 
-    function Xk() {
-      return ht.e(139).then((() => ht(58737))).then((tt => {
+    function Nn() {
+      return or.e(148).then((() => or(54212))).then((rr => {
         let {
-          invalidateGuestTrafficCode: pt
-        } = tt;
-        return pt()
-      })).catch((tt => {
-        console.warn(`${xb} the cached traffic code could not be dropped`, tt)
+          invalidateGuestTrafficCode: Wr
+        } = rr;
+        return Wr()
+      })).catch((rr => {
+        console.warn(`${Ud} the cached traffic code could not be dropped`, rr)
       }))
     }
 
-    function sk(tt, pt, ht) {
-      var Rt, At, bt;
-      let Ut = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      if (ze) return;
-      if ((null === (Rt = uG) || void 0 === Rt ? void 0 : Rt.conn) !== tt) return void(null !== jG && JG.set(tt, {
-        code: pt,
-        reason: ht
+    function Un(rr, Wr, or) {
+      var xr, Vr, Zr;
+      let dr = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      if (CX) return;
+      if ((null === (xr = gg) || void 0 === xr ? void 0 : xr.conn) !== rr) return void(null !== mg && Ag.set(rr, {
+        code: Wr,
+        reason: or
       }));
-      Fm("lost");
-      const Gt = (null === (At = Pe) || void 0 === At ? void 0 : At.conn) !== tt,
+      FS("lost");
+      const Rr = (null === (Vr = nX) || void 0 === Vr ? void 0 : Vr.conn) !== rr,
         {
-          rejoin: et,
-          game: kt,
-          joinedAt: mt
-        } = uG;
-      Qk(), zk();
-      const Tt = (0, pp.e)(pt, (0, LA.e)(tt));
-      if (console.info(`${xb} the game's connection closed with code ${pt} (${null!==(bt=Tt.name)&&void 0!==bt?bt:"unrecognised"})`), pt === Lt.c.gameOrPluginKick.code || Ut || (0, DL.reportDisconnect)(Tt, BU, {
-          closeReason: ht,
-          sinceJoinedMs: performance.now() - mt,
-          game: kt
-        }), Tt.requiresRefresh) {
-        const tt = "outdatedVersion" === Tt.name,
-          ht = new Error(`the game's connection closed with code ${pt}`),
-          Lt = () => null === uG && null === jG;
-        return void DT({
-          site: DL.JOIN_SITE,
-          error: ht,
-          outdated: tt
+          rejoin: gr,
+          game: Xr,
+          joinedAt: nr
+        } = gg;
+      dn(), bn();
+      const Sr = (0, dW.g)(Wr, (0, lV.e)(rr));
+      if (console.info(`${Ud} the game's connection closed with code ${Wr} (${null!==(Zr=Sr.name)&&void 0!==Zr?Zr:"unrecognised"})`), Wr === mr.b.gameOrPluginKick.code || dr || (0, bm.reportDisconnect)(Sr, Pd, {
+          closeReason: or,
+          sinceJoinedMs: performance.now() - nr,
+          game: Xr
+        }), Sr.requiresRefresh) {
+        const rr = "outdatedVersion" === Sr.name,
+          or = new Error(`the game's connection closed with code ${Wr}`),
+          mr = () => null === gg && null === mg;
+        return void NE({
+          site: bm.JOIN_SITE,
+          error: or,
+          outdated: rr
         }, (() => {
-          Lt() && dk(Tt, null, !1)
+          mr() && zn(Sr, null, !1)
         }), {
-          stillWanted: Lt
+          stillWanted: mr
         })
       }
-      const Ot = Tt.canReconnect ? et : null,
-        rt = null !== Ot && (Tt.automaticallyReconnect || Gt && Ze && "inactivity" === Tt.name) && rk(pt);
-      dk(Tt, Ot, rt)
+      const Er = Sr.canReconnect ? gr : null,
+        Br = null !== Er && (Sr.automaticallyReconnect || Rr && UX && "inactivity" === Sr.name) && rn(Wr);
+      zn(Sr, Er, Br)
     }
 
-    function dk(tt, pt, ht) {
-      var Rt;
-      let At = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {
+    function zn(rr, Wr, or) {
+      var xr;
+      let Vr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {
         reasonKey: null,
         canPlayAgain: !1
       };
-      if (ce) return;
-      uA.d.unwantedLeave(ht && null !== pt && 0 === aG.size), null === (Rt = zG) || void 0 === Rt || Rt.abort();
-      const bt = new AbortController;
-      zG = bt;
-      const Ut = null === pt ? null : () => {
-        bt.signal.aborted || (bt.abort(), pt())
+      if (aX) return;
+      rZ.e.unwantedLeave(or && null !== Wr && 0 === Fg.size), null === (xr = Qg) || void 0 === xr || xr.abort();
+      const Zr = new AbortController;
+      Qg = Zr;
+      const dr = null === Wr ? null : () => {
+        Zr.signal.aborted || (Zr.abort(), Wr())
       };
-      if (ht && null !== Ut) {
-        const pt = tt.code === Lt.c.roomOutOfMemory.code;
-        VG = performance.now(), pt && (cG = VG);
-        const ht = new Mh.e(eL.c, (() => {
-          VG = performance.now(), pt && (cG = VG), Ut()
+      if (or && null !== dr) {
+        const Wr = rr.code === mr.b.roomOutOfMemory.code;
+        Lg = performance.now(), Wr && (lg = Lg);
+        const or = new co.e(zm.b, (() => {
+          Lg = performance.now(), Wr && (lg = Lg), dr()
         }));
-        bt.signal.addEventListener("abort", (() => {
-          ht.stop()
+        Zr.signal.addEventListener("abort", (() => {
+          or.stop()
         }))
       }
-      const Gt = {
-        code: tt.code,
-        name: tt.name,
-        reason: tt.reason,
-        reasonKey: At.reasonKey,
-        reconnect: Ut,
-        reconnecting: ht,
-        requiresRefresh: tt.requiresRefresh,
-        canPlayAgain: At.canPlayAgain
+      const Rr = {
+        code: rr.code,
+        name: rr.name,
+        reason: rr.reason,
+        reasonKey: Vr.reasonKey,
+        reconnect: dr,
+        reconnecting: or,
+        requiresRefresh: rr.requiresRefresh,
+        canPlayAgain: Vr.canPlayAgain
       };
-      if (aG.size > 0)
-        for (const Lt of [...aG]) try {
-          Lt(Gt)
-        } catch (et) {
-          console.error(`${xb} an unwanted-leave listener threw`, et)
-        } else lp((0, Dp.k)(tt, null !== Ut, ht), bt.signal).then((pt => {
-          pt && (null !== Ut ? Ut() : tt.requiresRefresh && (0, Tp.g)())
+      if (Fg.size > 0)
+        for (const mr of [...Fg]) try {
+          mr(Rr)
+        } catch (gr) {
+          console.error(`${Ud} an unwanted-leave listener threw`, gr)
+        } else GW((0, kW.g)(rr, null !== dr, or), Zr.signal).then((Wr => {
+          Wr && (null !== dr ? dr() : rr.requiresRefresh && (0, pW.f)())
         }))
     }
-    const Wk = {
-      attachSocket: tt => Zk(tt),
-      onConnection: tt => (te.add(tt), () => {
-        te.delete(tt)
+    const Dn = {
+      attachSocket: rr => Cn(rr),
+      onConnection: rr => (fg.add(rr), () => {
+        fg.delete(rr)
       }),
-      sendRaw: (tt, pt) => {
-        const ht = dU;
-        return null !== ht && ht.conn === tt && hT(ht, pt)
+      sendRaw: (rr, Wr) => {
+        const or = dR;
+        return null !== or && or.conn === rr && JS(or, Wr)
       },
-      leaveRoom: Ik,
-      closeSocket: tt => {
-        var pt;
-        (null === (pt = dU) || void 0 === pt ? void 0 : pt.conn) === tt && yk()
+      leaveRoom: Zn,
+      closeSocket: rr => {
+        var Wr;
+        (null === (Wr = dR) || void 0 === Wr ? void 0 : Wr.conn) === rr && An()
       },
-      flushNet: Nk
+      flushNet: fn
     };
 
-    function uk(tt) {
-      var pt;
+    function pn(rr) {
+      var Wr;
       let {
-        aux: ht,
-        payload: Lt
-      } = tt;
-      null === (pt = qU) || void 0 === pt || pt.queueOptions(ht, Lt)
+        aux: or,
+        payload: mr
+      } = rr;
+      null === (Wr = ud) || void 0 === Wr || Wr.queueOptions(or, mr)
     }
 
-    function Pk(tt, pt) {
-      uk(function(tt, pt) {
-        return EA = tt ? {
-          preventMovement: pt
-        } : null, tt ? SA(pt) : {
-          aux: Zh.fc.AdEnd,
-          payload: aA
+    function Kn(rr, Wr) {
+      pn(function(rr, Wr) {
+        return LZ = rr ? {
+          preventMovement: Wr
+        } : null, rr ? lZ(Wr) : {
+          aux: so.tc.AdEnd,
+          payload: KZ
         }
-      }(tt, pt))
+      }(rr, Wr))
     }
 
-    function gk(tt) {
-      var pt;
-      YG = tt, null === (pt = qU) || void 0 === pt || pt.setUiPrefs(tt)
+    function Ln(rr) {
+      var Wr;
+      PR = rr, null === (Wr = ud) || void 0 === Wr || Wr.setUiPrefs(rr)
     }
 
-    function Fk(tt, pt) {
-      YU.setMaster(tt, pt)
+    function Qn(rr, Wr) {
+      yd.setMaster(rr, Wr)
     }
 
-    function nk(tt) {
-      var pt;
-      BG = tt, null === (pt = qU) || void 0 === pt || pt.setEnvPrefs(tt)
+    function Fn(rr) {
+      var Wr;
+      jR = rr, null === (Wr = ud) || void 0 === Wr || Wr.setEnvPrefs(rr)
     }
 
-    function vk(tt) {
-      var pt;
-      DG = tt, null === (pt = qU) || void 0 === pt || pt.setLookPrefs(tt)
+    function an(rr) {
+      var Wr;
+      rg = rr, null === (Wr = ud) || void 0 === Wr || Wr.setLookPrefs(rr)
     }
 
-    function Zk(tt) {
-      var pt;
-      let ht = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new URL(tt.url).origin,
-        Lt = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      if (tt.readyState === WebSocket.CLOSING || tt.readyState === WebSocket.CLOSED) return console.warn(`${xb} a closing or closed socket can't be attached`), null;
-      const Rt = qU;
-      if (!Rt || Rt.isStopped) return console.warn(`${xb} no core is running to attach a socket to`), tt.close(), null;
-      if (null === (0, xt.k)()) return console.warn(`${xb} the game has not started to attach a socket to`), tt.close(), null;
-      if (bG > Zh.w) return console.warn(`${xb} this core has attached all the sockets it can; reload to play on`), tt.close(), null;
-      if (qG && !rG && (Wm(Rt, !1, "all"), Rt.isStopped || ze)) return tt.close(), null;
-      yk();
-      const At = bG++;
-      if (!pm(Rt, "open", At, Lt ? Zh.cc.Resume : 0)) return tt.close(), null;
-      Lt || Vp.d.reset(), HG = null === jG ? null : {
-        join: jG,
-        conn: At,
+    function Cn(rr) {
+      var Wr;
+      let or = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new URL(rr.url).origin,
+        mr = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      if (rr.readyState === WebSocket.CLOSING || rr.readyState === WebSocket.CLOSED) return console.warn(`${Ud} a closing or closed socket can't be attached`), null;
+      const xr = ud;
+      if (!xr || xr.isStopped) return console.warn(`${Ud} no core is running to attach a socket to`), rr.close(), null;
+      if (null === (0, Pr.i)()) return console.warn(`${Ud} the game has not started to attach a socket to`), rr.close(), null;
+      if (bR > so.z) return console.warn(`${Ud} this core has attached all the sockets it can; reload to play on`), rr.close(), null;
+      if (YR && !qR && (KS(xr, !1, "all"), xr.isStopped || CX)) return rr.close(), null;
+      An();
+      const Vr = bR++;
+      if (!Mn(xr, "open", Vr, mr ? so.sc.Resume : 0)) return rr.close(), null;
+      mr || ro.c.reset(), Kg = null === mg ? null : {
+        join: mg,
+        conn: Vr,
         activated: !1
-      }, tt.binaryType = "arraybuffer";
-      const bt = new iL.b((() => {
-          ! function(tt, pt) {
-            if (dU !== pt || tt.isStopped || null === Hk(pt, tU)) return;
-            pt.detach(), dU = null, xk(tt, pt, tU, "", !0), pt.ws.close()
-          }(Rt, Ut)
+      }, rr.binaryType = "arraybuffer";
+      const Zr = new Am((() => {
+          ! function(rr, Wr) {
+            if (dR !== Wr || rr.isStopped || null === kn(Wr, Cd)) return;
+            Wr.detach(), dR = null, On(rr, Wr, Cd, "", !0), Wr.ws.close()
+          }(xr, dr)
         })),
-        Ut = {
-          ws: tt,
-          conn: At,
+        dr = {
+          ws: rr,
+          conn: Vr,
           pending: [],
           pendingBytes: 0,
           left: !1,
-          resume: Lt,
+          resume: mr,
           token: null,
           detach: () => {
-            bt.dispose(), tt.removeEventListener("message", Gt), tt.removeEventListener("open", et), tt.removeEventListener("close", kt)
+            Zr.dispose(), rr.removeEventListener("message", Rr), rr.removeEventListener("open", gr), rr.removeEventListener("close", Xr)
           }
         },
-        Gt = tt => {
-          if (tt.data instanceof ArrayBuffer) {
-            var pt;
-            const ht = new Uint8Array(tt.data);
-            bt.heard(), Ut.token = null !== (pt = (0, qL.b)(ht)) && void 0 !== pt ? pt : Ut.token,
-              function(tt, pt, ht) {
-                KT(tt, (() => {
-                  tt.rings.net.writeFrame(pt, ht) || tt.crash(RL.t, `a socket frame of ${ht.byteLength} bytes did not fit the net-in ring`)
+        Rr = rr => {
+          if (rr.data instanceof ArrayBuffer) {
+            var Wr;
+            const or = new Uint8Array(rr.data);
+            Zr.heard(), dr.token = null !== (Wr = (0, fm.b)(or)) && void 0 !== Wr ? Wr : dr.token,
+              function(rr, Wr, or) {
+                dE(rr, (() => {
+                  rr.rings.net.writeFrame(Wr, or) || rr.crash(Sm.t, `a socket frame of ${or.byteLength} bytes did not fit the net-in ring`)
                 }));
-                const Lt = tt.rings.net.cursor >= Jb;
-                !QT() && (Lt || tt.netWrittenSinceFrame >= Sb) && Wm(tt, !1, document.hidden ? "all" : "budget");
-                BT(tt)
-              }(Rt, At, ht)
+                const mr = rr.rings.net.cursor >= Fd;
+                !SE() && (mr || rr.netWrittenSinceFrame >= Qd) && KS(rr, !1, document.hidden ? "all" : "budget");
+                BE(rr)
+              }(xr, Vr, or)
           }
         },
-        et = () => {
-          Lt || (0, rt.B)("wasm_socket_open", performance.now());
-          for (const pt of Ut.pending.splice(0)) tt.send(pt);
-          Ut.pendingBytes = 0
+        gr = () => {
+          mr || (0, Br.J)("wasm_socket_open", performance.now());
+          for (const Wr of dr.pending.splice(0)) rr.send(Wr);
+          dr.pendingBytes = 0
         },
-        kt = tt => {
-          if (dU === Ut && Rt.rings.net.cursor > 0 && Wm(Rt, !1, "all"), dU === Ut) {
-            if (Ut.detach(), dU = null, xk(Rt, Ut, tt.code, tt.reason) || wk(Rt, Ut)) return;
-            pm(Rt, "close", At), Vk(At, Ut.left), sk(At, tt.code, tt.reason)
+        Xr = rr => {
+          if (dR === dr && xr.rings.net.cursor > 0 && KS(xr, !1, "all"), dR === dr) {
+            if (dr.detach(), dR = null, On(xr, dr, rr.code, rr.reason) || wn(xr, dr)) return;
+            Mn(xr, "close", Vr), hn(Vr, dr.left), Un(Vr, rr.code, rr.reason)
           }
         };
-      return tt.addEventListener("message", Gt), tt.addEventListener("open", et), tt.addEventListener("close", kt), dU = Ut, null === (pt = (0, xt.k)()) || void 0 === pt || pt.socketAttached(At), (0, Tt.n)({
-        websocketUrl: ht
-      }), At
+      return rr.addEventListener("message", Rr), rr.addEventListener("open", gr), rr.addEventListener("close", Xr), dR = dr, null === (Wr = (0, Pr.i)()) || void 0 === Wr || Wr.socketAttached(Vr), (0, Sr.q)({
+        websocketUrl: or
+      }), Vr
     }
 
-    function yk() {
-      const tt = dU;
-      if (!tt) return;
-      const pt = qU,
-        ht = tt.resume;
-      ht && (Nk(), dU !== tt) || (dU = null, tt.detach(), tt.ws.close(), null !== pt && (wk(pt, tt) || ht && xk(pt, tt, pU)) || (null !== pt && pm(pt, "close", tt.conn), Vk(tt.conn, tt.left)))
+    function An() {
+      const rr = dR;
+      if (!rr) return;
+      const Wr = ud,
+        or = rr.resume;
+      or && (fn(), dR !== rr) || (dR = null, rr.detach(), rr.ws.close(), null !== Wr && (wn(Wr, rr) || or && On(Wr, rr, Ad)) || (null !== Wr && Mn(Wr, "close", rr.conn), hn(rr.conn, rr.left)))
     }
 
-    function Nk() {
-      const tt = qU;
-      null !== tt && !tt.isStopped && !ze && !rG && tt.rings.net.cursor > 0 && Wm(tt, !1, "all")
+    function fn() {
+      const rr = ud;
+      null !== rr && !rr.isStopped && !CX && !qR && rr.rings.net.cursor > 0 && KS(rr, !1, "all")
     }
 
-    function wk(tt, pt) {
-      var ht;
-      if (!pt.resume) return !1;
-      const Lt = PG;
-      return null !== Lt && null !== pt.token && "" !== pt.token && (Lt.pendingHold = {
-        conn: pt.conn,
-        token: `${Lt.roomId}:${pt.token}`
-      }), pm(tt, "close", pt.conn), null === (ht = (0, xt.k)()) || void 0 === ht || ht.socketDetached(pt.conn), !0
+    function wn(rr, Wr) {
+      var or;
+      if (!Wr.resume) return !1;
+      const mr = Xg;
+      return null !== mr && null !== Wr.token && "" !== Wr.token && (mr.pendingHold = {
+        conn: Wr.conn,
+        token: `${mr.roomId}:${Wr.token}`
+      }), Mn(rr, "close", Wr.conn), null === (or = (0, Pr.i)()) || void 0 === or || or.socketDetached(Wr.conn), !0
     }
 
-    function xk(tt, pt, ht) {
-      let Lt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "",
-        Rt = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-      const At = Hk(pt, ht);
-      if (null === At) return !1;
+    function On(rr, Wr, or) {
+      let mr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "",
+        xr = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+      const Vr = kn(Wr, or);
+      if (null === Vr) return !1;
       const {
-        held: bt,
-        token: Ut,
-        game: Gt,
-        joinedAt: et
-      } = At;
-      if (!pm(tt, "close", pt.conn, Zh.A.Held)) return !0;
-      console.warn(`${xb} the game's connection ${Rt?"went silent":`dropped with code ${ht}`}, holding it`);
-      const kt = {
-        closeReason: Lt,
-        sinceJoinedMs: performance.now() - et,
-        game: Gt
+        held: Zr,
+        token: dr,
+        game: Rr,
+        joinedAt: gr
+      } = Vr;
+      if (!Mn(rr, "close", Wr.conn, so.F.Held)) return !0;
+      console.warn(`${Ud} the game's connection ${xr?"went silent":`dropped with code ${or}`}, holding it`);
+      const Xr = {
+        closeReason: mr,
+        sinceJoinedMs: performance.now() - gr,
+        game: Rr
       };
-      return (0, DL.reportDisconnect)((0, pp.e)(ht), BU, kt, Rt ? "silent" : void 0), bt.heldConn = pt.conn, bt.dropCode = ht, bt.pendingHold = {
-        conn: pt.conn,
-        token: `${bt.roomId}:${Ut}`
-      }, rG || Wm(tt, !1, "all"), !0
+      return (0, bm.reportDisconnect)((0, dW.g)(or), Pd, Xr, xr ? "silent" : void 0), Zr.heldConn = Wr.conn, Zr.dropCode = or, Zr.pendingHold = {
+        conn: Wr.conn,
+        token: `${Zr.roomId}:${dr}`
+      }, qR || KS(rr, !1, "all"), !0
     }
 
-    function Hk(tt, pt) {
-      const ht = PG,
-        Rt = uG,
-        At = tt.token;
-      return null === ht || null === Rt || ze || tt.left || Rt.conn !== tt.conn || null === At || "" === At ? null : (0, Lt.h)(pt) && ht.resume.canHoldSeat() ? {
-        held: ht,
-        token: At,
-        game: Rt.game,
-        joinedAt: Rt.joinedAt
+    function kn(rr, Wr) {
+      const or = Xg,
+        xr = gg,
+        Vr = rr.token;
+      return null === or || null === xr || CX || rr.left || xr.conn !== rr.conn || null === Vr || "" === Vr ? null : (0, mr.g)(Wr) && or.resume.canHoldSeat() ? {
+        held: or,
+        token: Vr,
+        game: xr.game,
+        joinedAt: xr.joinedAt
       } : null
     }
 
-    function Vk(tt, pt) {
-      var ht;
-      null === (ht = (0, xt.k)()) || void 0 === ht || ht.closeGame(tt), (0, zA.c)().close(tt), pt || (0, Tt.n)({
+    function hn(rr, Wr) {
+      var or;
+      null === (or = (0, Pr.i)()) || void 0 === or || or.closeGame(rr), (0, pZ.b)().close(rr), Wr || (0, Sr.q)({
         websocketUrl: null
       })
     }
 
-    function ck() {
-      const tt = NG;
-      if (null === tt) return;
-      const pt = (0, xt.k)();
-      ze || null === pt || pt.iH(tt) ? NG = null : performance.now() - oG.pause >= AU && (oG.pause = performance.now(), console.warn(`${xb} the cmd ring had no room for SetPaused(${tt}): written before the next frame`))
+    function cn() {
+      const rr = zg;
+      if (null === rr) return;
+      const Wr = (0, Pr.i)();
+      CX || null === Wr || Wr.gM(rr) ? zg = null : performance.now() - sR.pause >= kd && (sR.pause = performance.now(), console.warn(`${Ud} the cmd ring had no room for SetPaused(${rr}): written before the next frame`))
     }
 
-    function zk() {
-      const tt = PG;
-      PG = null, null === tt || void 0 === tt || tt.resume.dispose()
+    function bn() {
+      const rr = Xg;
+      Xg = null, null === rr || void 0 === rr || rr.resume.dispose()
     }
 
-    function ak(tt, pt) {
-      var ht, Lt;
+    function Gn(rr, Wr) {
+      var or, mr;
       const {
-        heldConn: Rt
-      } = tt, At = tt.resume.resumingConn;
-      tt.heldConn = 0, tt.pendingHold = null, PG === tt && (PG = null), "left" === pt ? tt.resume.leave() : tt.resume.dispose(), 0 === yG || (null === (ht = dU) || void 0 === ht ? void 0 : ht.conn) !== yG || "left" === pt && (null === (Lt = MG) || void 0 === Lt ? void 0 : Lt.conn) === yG || tm(yG), "gaveUp" === pt && 0 !== At && tm(At), 0 !== Rt && "refused" !== pt && (console.info(`${xb} the game held through its drop ${"left"===pt?"was left":"is given up"}`), null === qU || qU.isStopped || pm(qU, "close", Rt), Vk(Rt, !1))
+        heldConn: xr
+      } = rr, Vr = rr.resume.resumingConn;
+      rr.heldConn = 0, rr.pendingHold = null, Xg === rr && (Xg = null), "left" === Wr ? rr.resume.leave() : rr.resume.dispose(), 0 === Ug || (null === (or = dR) || void 0 === or ? void 0 : or.conn) !== Ug || "left" === Wr && (null === (mr = Wg) || void 0 === mr ? void 0 : mr.conn) === Ug || vn(Ug), "gaveUp" === Wr && 0 !== Vr && vn(Vr), 0 !== xr && "refused" !== Wr && (console.info(`${Ud} the game held through its drop ${"left"===Wr?"was left":"is given up"}`), null === ud || ud.isStopped || Mn(ud, "close", xr), hn(xr, !1))
     }
 
-    function Ek(tt, pt) {
-      const ht = pt.indexOf(":");
+    function tn(rr, Wr) {
+      const or = Wr.indexOf(":");
       return {
-        roomId: ht < 0 ? tt.roomId : pt.slice(0, ht),
-        roomToken: pt.slice(ht + 1)
+        roomId: or < 0 ? rr.roomId : Wr.slice(0, or),
+        roomToken: Wr.slice(or + 1)
       }
     }
 
-    function Sk(tt) {
-      (0, qh.logClientMeasurement)("join_preload", tt, {
+    function en(rr) {
+      (0, zr.logClientMeasurement)("join_preload", rr, {
         client: "wasm"
       })
     }
 
-    function Jk(tt) {
-      var pt;
-      gG = tt;
-      const ht = tt.replayOffer && ZG !== tt.conn;
-      vG = ht ? tt.conn : 0, FG = ht || nG.has(tt.conn) ? 0 : tt.conn, ut.admitted(), tt.conn === yG && (yG = 0);
-      const Lt = PG;
-      null !== Lt && (null === (pt = uG) || void 0 === pt ? void 0 : pt.conn) === tt.conn && Lt.resume.onInitialInfo(tt)
+    function In(rr) {
+      var Wr;
+      ng = rr;
+      const or = rr.replayOffer && Ng !== rr.conn;
+      Bg = or ? rr.conn : 0, Sg = or || Eg.has(rr.conn) ? 0 : rr.conn, Ir.admitted(), rr.conn === Ug && (Ug = 0);
+      const mr = Xg;
+      null !== mr && (null === (Wr = gg) || void 0 === Wr ? void 0 : Wr.conn) === rr.conn && mr.resume.onInitialInfo(rr)
     }
 
-    function tm(tt) {
-      var pt;
-      const ht = dU;
-      (null === ht || void 0 === ht ? void 0 : ht.conn) === tt && (ht.left = !0, null === (pt = (0, xt.k)()) || void 0 === pt || pt.socketLeft(), (0, Tt.n)({
+    function vn(rr) {
+      var Wr;
+      const or = dR;
+      (null === or || void 0 === or ? void 0 : or.conn) === rr && (or.left = !0, null === (Wr = (0, Pr.i)()) || void 0 === Wr || Wr.socketLeft(), (0, Sr.q)({
         websocketUrl: null
-      }), Ik(tt) ? setTimeout((() => {
-        dU === ht && yk()
-      }), hp.g) : yk())
+      }), Zn(rr) ? setTimeout((() => {
+        dR === or && An()
+      }), gW.h) : An())
     }
 
-    function pm(tt, pt, ht) {
-      let Lt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
-        Rt = !1;
-      return KT(tt, (() => {
+    function Mn(rr, Wr, or) {
+      let mr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
+        xr = !1;
+      return dE(rr, (() => {
         const {
-          net: At
-        } = tt.rings;
-        Rt = "open" === pt ? At.writeOpen(ht, Lt) : At.writeClose(ht, Lt), Rt || tt.crash(RL.t, `a socket ${pt} did not fit the net-in ring`)
-      })), Rt
+          net: Vr
+        } = rr.rings;
+        xr = "open" === Wr ? Vr.writeOpen(or, mr) : Vr.writeClose(or, mr), xr || rr.crash(Sm.t, `a socket ${Wr} did not fit the net-in ring`)
+      })), xr
     }
 
-    function hm(tt, pt, ht) {
-      let Lt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const Rt = "noContext" === pt ? "noContext" : "blockedAfterLoss" === pt ? "graphicsLost" : tt;
-      (0, DL.showUnsupported)(Rt, "unsupported", ht, {
-        ...Lt,
-        decline: pt
+    function Jn(rr, Wr, or) {
+      let mr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+      const xr = "noContext" === Wr ? "noContext" : "blockedAfterLoss" === Wr ? "graphicsLost" : rr;
+      (0, bm.showUnsupported)(xr, "unsupported", or, {
+        ...mr,
+        decline: Wr
       })
     }
-    const Lm = 1500;
+    const qn = 1500;
 
-    function Rm(tt) {
-      return (0, pL.m)(tt) && (0, pL.q)(tt)
+    function Hn(rr) {
+      return (0, gm.u)(rr) && (0, gm.x)(rr)
     }
-    const Am = "wasmNoContextWaited";
+    const un = "wasmNoContextWaited";
 
-    function bm(tt, pt) {
-      const ht = (0, pL.q)(tt),
-        Lt = ht ? (0, pL.kb)() : "",
-        Rt = pt || (0, pL.fb)(Lt) ? "blockedAfterLoss" : ht ? "noContext" : "unsupported",
-        At = `No WebGPU or WebGL2, and WebGL1 lacks ${tt.missing.join(", ")}`;
+    function Tn(rr, Wr) {
+      const or = (0, gm.x)(rr),
+        mr = or ? (0, gm.Bb)() : "",
+        xr = Wr || (0, gm.kb)(mr) ? "blockedAfterLoss" : or ? "noContext" : "unsupported",
+        Vr = `No WebGPU or WebGL2, and WebGL1 lacks ${rr.missing.join(", ")}`;
       return {
-        decline: Rt,
-        detail: "" === Lt ? At : `${At}; ${Lt}`,
+        decline: xr,
+        detail: "" === mr ? Vr : `${Vr}; ${mr}`,
         details: {
-          missing: tt.missing.join(",")
+          missing: rr.missing.join(",")
         },
-        retries: "unsupported" !== Rt && xe
+        retries: "unsupported" !== xr && KX
       }
     }
-    const Um = "; again after a reload";
+    const Yn = "; again after a reload";
 
-    function Gm() {
+    function sn() {
       try {
-        RT()
-      } catch (tt) {
-        console.warn(`${xb} stopping before the reload threw`, tt)
+        HS()
+      } catch (rr) {
+        console.warn(`${Ud} stopping before the reload threw`, rr)
       }
     }
 
-    function em(tt) {
-      console.warn(`${xb} ${tt}: reloading once more onto the wasm client`), (0, wA.q)(), (0, DL.flushCrashReports)(Tp.b).then(Tp.g, Tp.g)
+    function yn(rr) {
+      console.warn(`${Ud} ${rr}: reloading once more onto the wasm client`), (0, BZ.u)(), (0, bm.flushCrashReports)(pW.b).then(pW.f, pW.f)
     }
 
-    function km() {
-      return xe && "address" !== wp.p.reason
+    function Pn() {
+      return KX && "address" !== iW.o.reason
     }
 
-    function mm(tt, pt, ht, Lt) {
-      return be(tt, pt, ht, Lt)
+    function jn(rr, Wr, or, mr) {
+      return bg(rr, Wr, or, mr)
     }
 
-    function Tm() {
-      null === ee || null === qU || qU.isStopped || ze || null !== aU || null === kU || (aU = ee(kU, fm, Km().follow))
+    function rS() {
+      null === eg || null === ud || ud.isStopped || CX || null !== FR || null === td || (FR = eg(td, mS, xS().follow))
     }
 
-    function Om() {
-      var tt, pt, ht;
-      return null !== (tt = null === (pt = IU) || void 0 === pt || null === (ht = pt.textures) || void 0 === ht ? void 0 : ht.files()) && void 0 !== tt ? tt : null
+    function WS() {
+      var rr, Wr, or;
+      return null !== (rr = null === (Wr = Yd) || void 0 === Wr || null === (or = Wr.textures) || void 0 === or ? void 0 : or.files()) && void 0 !== rr ? rr : null
     }
 
-    function rm(tt) {
-      Km().follow((pt => {
-        null !== pt && Promise.all([Promise.all([ht.e(265), ht.e(59)]).then((() => ht(58787))), (0, wA.I)()]).then((tt => {
+    function oS(rr) {
+      xS().follow((Wr => {
+        null !== Wr && Promise.all([Promise.all([or.e(265), or.e(60)]).then((() => or(54259))), (0, BZ.S)()]).then((rr => {
           let [{
-            followPagePackFiles: ht
-          }, Lt] = tt;
-          const Rt = null === Lt || (0, pL.m)(Lt) ? "webgl" : Lt.backend;
-          ht(pt, WA.c, Rt, (tt => {
-            WA.c.setPageFiles(tt)
-          }), fm)
-        }), (pt => {
-          console.warn(`${xb} the texture pack's files didn't load: the previews draw the shipped ones until the next opens`, pt), tt()
+            followPagePackFiles: or
+          }, mr] = rr;
+          const xr = null === mr || (0, gm.u)(mr) ? "webgl" : mr.backend;
+          or(Wr, jV.f, xr, (rr => {
+            jV.f.setPageFiles(rr)
+          }), mS)
+        }), (Wr => {
+          console.warn(`${Ud} the texture pack's files didn't load: the previews draw the shipped ones until the next opens`, Wr), rr()
         }))
       }))
     }
 
-    function fm(tt, pt) {
-      console.warn(`${xb} ${tt}`, pt)
+    function mS(rr, Wr) {
+      console.warn(`${Ud} ${rr}`, Wr)
     }
 
-    function Km() {
-      return oU ??= new Gb({
-        load: tt => Promise.all([ht.e(265), ht.e(75)]).then((() => ht(58796))).then((pt => {
+    function xS() {
+      return Td ??= new hZ({
+        load: rr => Promise.all([or.e(265), or.e(76)]).then((() => or(54268))).then((Wr => {
           let {
-            startPageTexturePackFeed: ht
-          } = pt;
-          return ht(fm, tt)
+            startPageTexturePackFeed: or
+          } = Wr;
+          return or(mS, rr)
         })),
-        store: fh.f,
-        Km: tt => {
-          jU.then((() => {
-            (0, DL.reportTexturePackFeedLoadFailure)(tt, BU)
+        store: qr.f,
+        Cn: rr => {
+          mR.then((() => {
+            (0, bm.reportTexturePackFeedLoadFailure)(rr, Pd)
           }))
         }
-      }), oU
+      }), Td
     }
-    const im = tt => Km().follow(tt);
+    const VS = rr => xS().follow(rr);
 
-    function qm() {
-      return Km().loaded()
+    function ZS() {
+      return xS().loaded()
     }
-    const om = function(tt, pt, ht) {
-        let Lt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => performance.now(),
-          Rt = 0;
-        return async function(At, bt) {
-          let Ut = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => !0;
-          const Gt = ++Rt,
-            et = Lt() + pt,
-            kt = await
-          function(tt, pt) {
-            let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {};
-            return new Promise((Lt => {
-              const Rt = setTimeout((() => {
-                Lt(null), tt.then((tt => {
-                  null !== tt && (tt.joinedWithout(), ht(tt))
+    const dS = function(rr, Wr, or) {
+        let mr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => performance.now(),
+          xr = 0;
+        return async function(Vr, Zr) {
+          let dr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => !0;
+          const Rr = ++xr,
+            gr = mr() + Wr,
+            Xr = await
+          function(rr, Wr) {
+            let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {};
+            return new Promise((mr => {
+              const xr = setTimeout((() => {
+                mr(null), rr.then((rr => {
+                  null !== rr && (rr.joinedWithout(), or(rr))
                 }))
-              }), pt);
-              tt.then((tt => {
-                clearTimeout(Rt), Lt(tt)
+              }), Wr);
+              rr.then((rr => {
+                clearTimeout(xr), mr(rr)
               }))
             }))
-          }(tt(At), pt, (tt => {
-            Gt === Rt && Ut() && bt(tt, Lt() + pt).catch((tt => {
-              ht("the texture pack step after the join failed", tt)
+          }(rr(Vr), Wr, (rr => {
+            Rr === xr && dr() && Zr(rr, mr() + Wr).catch((rr => {
+              or("the texture pack step after the join failed", rr)
             }))
           }));
-          return null === kt ? null : bt(kt, et)
+          return null === Xr ? null : Zr(Xr, gr)
         }
-      }((tt => (0, dp.j)(tt) ? Km().request() : Km().forJoin()), Ub.e, fm),
-      Im = function(tt, pt) {
-        let ht = !1;
+      }((rr => (0, IW.l)(rr) ? xS().request() : xS().forJoin()), kZ.b, mS),
+      RS = function(rr, Wr) {
+        let or = !1;
         return {
-          setGamePackConfirm: tt => {
-            ht = null !== tt, pt(tt)
+          setGamePackConfirm: rr => {
+            or = null !== rr, Wr(rr)
           },
-          packStep: (pt, Lt, Rt) => tt(pt, Lt, (() => ht && Rt()))
+          packStep: (Wr, mr, xr) => rr(Wr, mr, (() => or && xr()))
         }
-      }(om, (tt => {
-        Km().setGamePackConfirm(tt)
+      }(dS, (rr => {
+        xS().setGamePackConfirm(rr)
       }));
 
-    function Qm(tt) {
-      Im.setGamePackConfirm(tt)
+    function gS(rr) {
+      RS.setGamePackConfirm(rr)
     }
 
-    function Ym() {
-      if (ze || null !== re || null === ke || null === Oe) return;
+    function XS() {
+      if (CX || null !== qg || null === Ig || null === Jg) return;
       const {
-        backend: tt,
-        canvas: pt,
-        fallbackReason: ht,
-        adapterVendor: Lt
-      } = Oe, Rt = ke;
-      ke = null;
+        backend: rr,
+        canvas: Wr,
+        fallbackReason: or,
+        adapterVendor: mr
+      } = Jg, xr = Ig;
+      Ig = null;
       try {
-        re = Rt({
-          backend: tt,
-          canvas: pt,
-          fallbackReason: ht,
-          adapterVendor: Lt,
-          joinedGame: () => ze ? null : MG,
-          canSend: () => !ze && null !== MG && MG.conn === FG,
-          inGame: Dm,
+        qg = xr({
+          backend: rr,
+          canvas: Wr,
+          fallbackReason: or,
+          adapterVendor: mr,
+          joinedGame: () => CX ? null : Wg,
+          canSend: () => !CX && null !== Wg && Wg.conn === Sg,
+          inGame: SS,
           shaderPackReach: () => {
-            var tt, pt;
-            return null !== (tt = null === (pt = pG) || void 0 === pt ? void 0 : pt.reachInJoinedGame()) && void 0 !== tt ? tt : null
+            var rr, Wr;
+            return null !== (rr = null === (Wr = wR) || void 0 === Wr ? void 0 : Wr.reachInJoinedGame()) && void 0 !== rr ? rr : null
           },
-          pK: () => EU,
-          msaa: () => Te > 1,
-          writeCmd: (tt, pt, ht) => null !== kU && kU(tt, pt, ht),
+          rG: () => aR,
+          msaa: () => Mg > 1,
+          writeCmd: (rr, Wr, or) => null !== td && td(rr, Wr, or),
           takeFailedMeshJobs: () => {
-            var tt, pt;
-            return null !== (tt = null === (pt = nU) || void 0 === pt ? void 0 : pt.takeFailedMeshJobs()) && void 0 !== tt ? tt : 0
+            var rr, Wr;
+            return null !== (rr = null === (Wr = ER) || void 0 === Wr ? void 0 : Wr.takeFailedMeshJobs()) && void 0 !== rr ? rr : 0
           },
-          readLoadCounts: tt => {
-            var pt, ht;
-            return null !== (pt = null === (ht = qU) || void 0 === ht ? void 0 : ht.readLoadCounts(tt)) && void 0 !== pt && pt
+          readLoadCounts: rr => {
+            var Wr, or;
+            return null !== (Wr = null === (or = ud) || void 0 === or ? void 0 : or.readLoadCounts(rr)) && void 0 !== Wr && Wr
           },
-          mainStalled: (tt, pt, ht, Lt) => {
-            (0, DL.reportMainStall)(tt, pt, ht, Lt, BU)
+          mainStalled: (rr, Wr, or, mr) => {
+            (0, bm.reportMainStall)(rr, Wr, or, mr, Pd)
           },
-          Bx: tt => {
-            var pt, ht, Lt;
-            return null !== (pt = null === (ht = Re) || void 0 === ht || null === (Lt = ht.Bx) || void 0 === Lt ? void 0 : Lt.call(ht, tt)) && void 0 !== pt ? pt : -1
+          JG: rr => {
+            var Wr, or, mr;
+            return null !== (Wr = null === (or = hg) || void 0 === or || null === (mr = or.JG) || void 0 === mr ? void 0 : mr.call(or, rr)) && void 0 !== Wr ? Wr : -1
           }
         })
-      } catch (At) {
-        console.error(`${xb} the frame telemetry didn't start`, At)
+      } catch (Vr) {
+        console.error(`${Ud} the frame telemetry didn't start`, Vr)
       }
     }
 
-    function Bm(tt, pt) {
+    function nS(rr, Wr) {
       try {
-        var ht, Lt, Rt;
-        const At = pe && null !== (ht = null === (Lt = qU) || void 0 === Lt || null === (Rt = Lt.lastHeader) || void 0 === Rt ? void 0 : Rt.renderPending) && void 0 !== ht ? ht : 0;
-        (0, WR.i)(pt, tt, Dm() && !(null !== EA), At)
-      } catch (At) {
-        (0, WR.D)(), console.error(`${xb} the quality steps stopped`, At)
+        var or, mr, xr;
+        const Vr = wg && null !== (or = null === (mr = ud) || void 0 === mr || null === (xr = mr.lastHeader) || void 0 === xr ? void 0 : xr.renderPending) && void 0 !== or ? or : 0;
+        (0, jx.g)(Wr, rr, SS() && !(null !== LZ), Vr)
+      } catch (Vr) {
+        (0, jx.y)(), console.error(`${Ud} the quality steps stopped`, Vr)
       }
     }
 
-    function Dm() {
-      return null !== MG && Pe === MG && !ze
+    function SS() {
+      return null !== Wg && nX === Wg && !CX
     }
 
-    function Mm(tt) {
-      const pt = re;
-      re = null;
+    function ES(rr) {
+      const Wr = qg;
+      qg = null;
       try {
-        null === pt || void 0 === pt || pt.stop()
+        null === Wr || void 0 === Wr || Wr.stop()
       } catch {}
-      console.error(`${xb} the frame telemetry threw: it stops`, tt)
+      console.error(`${Ud} the frame telemetry threw: it stops`, rr)
     }
 
-    function Cm(tt) {
-      var pt, ht, Lt, Rt;
-      if ((0, zA.c)().fire(tt), "message" === tt.type) {
-        if (KG++, tt.Jk === Zh.Nc.ERROR && null !== jG) {
-          var At;
+    function BS(rr) {
+      var Wr, or, mr, xr;
+      if ((0, pZ.b)().fire(rr), "message" === rr.type) {
+        if (uR++, rr.LZ === so.Zc.ERROR && null !== mg) {
+          var Vr;
           const {
-            text: pt,
-            dropsCache: ht
-          } = (0, pp.m)((new TextDecoder).decode(tt.payload));
-          EG ||= ht, (null === (At = HG) || void 0 === At ? void 0 : At.conn) === tt.conn && (SG = pt)
-        } else if (tt.Jk === yh.wc.ResumeComplete) {
-          var bt;
-          ZG = tt.conn, tt.conn === vG && (vG = 0, FG = nG.has(tt.conn) ? 0 : tt.conn), null === (bt = PG) || void 0 === bt || bt.resume.onResumeComplete(tt.conn)
+            text: Wr,
+            dropsCache: or
+          } = (0, dW.j)((new TextDecoder).decode(rr.payload));
+          ag ||= or, (null === (Vr = Kg) || void 0 === Vr ? void 0 : Vr.conn) === rr.conn && (Cg = Wr)
+        } else if (rr.LZ === yo.tc.ResumeComplete) {
+          var Zr;
+          Ng = rr.conn, rr.conn === Bg && (Bg = 0, Sg = Eg.has(rr.conn) ? 0 : rr.conn), null === (Zr = Xg) || void 0 === Zr || Zr.resume.onResumeComplete(rr.conn)
         }
         return
       }
-      tt.phase === Zh.D.Left ? iG = tt.conn : tt.phase === Zh.D.Activated && (null === (pt = HG) || void 0 === pt ? void 0 : pt.conn) === tt.conn ? HG.activated = !0 : tt.phase === Zh.D.Resumed ? function(tt) {
-        var pt, ht;
-        yG = tt;
-        const Lt = PG;
-        if (null === Lt || 0 === Lt.heldConn || (null === (pt = dU) || void 0 === pt ? void 0 : pt.conn) !== tt || !dU.resume || null === uG) return;
-        console.info(`${xb} the game resumed on conn ${tt}, waiting for its InitialInfo`);
-        const Rt = Lt.heldConn;
-        Lt.heldConn = 0, dU.resume = !1, uG.conn = tt, (null === (ht = dG) || void 0 === ht ? void 0 : ht.conn) === Rt && (dG = {
-          conn: tt,
-          info: dG.info
-        }), Vp.d.apply({
+      rr.phase === so.H.Left ? TR = rr.conn : rr.phase === so.H.Activated && (null === (Wr = Kg) || void 0 === Wr ? void 0 : Wr.conn) === rr.conn ? Kg.activated = !0 : rr.phase === so.H.Resumed ? function(rr) {
+        var Wr, or;
+        Ug = rr;
+        const mr = Xg;
+        if (null === mr || 0 === mr.heldConn || (null === (Wr = dR) || void 0 === Wr ? void 0 : Wr.conn) !== rr || !dR.resume || null === gg) return;
+        console.info(`${Ud} the game resumed on conn ${rr}, waiting for its InitialInfo`);
+        const xr = mr.heldConn;
+        mr.heldConn = 0, dR.resume = !1, gg.conn = rr, (null === (or = dg) || void 0 === or ? void 0 : or.conn) === xr && (dg = {
+          conn: rr,
+          info: dg.info
+        }), ro.c.apply({
           shopInfo: null,
-          _shopVersion: Wp.b
+          _shopVersion: vW.b
         })
-      }(tt.conn) : tt.phase === Zh.D.Held ? function(tt) {
-        var pt;
-        const ht = PG,
-          Lt = null !== (pt = null === ht || void 0 === ht ? void 0 : ht.pendingHold) && void 0 !== pt ? pt : null;
-        if (null !== ht && null !== Lt && Lt.conn === tt) return ht.pendingHold = null, ht.heldConn = tt, yG = 0, console.warn(`${xb} the core holds the game, reconnecting`), void ht.resume.onDropped(Lt.token);
-        if (tt === yG) {
-          yG = 0;
-          const pt = qU;
-          null === pt || pt.isStopped || (console.info(`${xb} the core held again a resumed game the shell ended before its InitialInfo: closing it again`), pm(pt, "close", tt))
+      }(rr.conn) : rr.phase === so.H.Held ? function(rr) {
+        var Wr;
+        const or = Xg,
+          mr = null !== (Wr = null === or || void 0 === or ? void 0 : or.pendingHold) && void 0 !== Wr ? Wr : null;
+        if (null !== or && null !== mr && mr.conn === rr) return or.pendingHold = null, or.heldConn = rr, Ug = 0, console.warn(`${Ud} the core holds the game, reconnecting`), void or.resume.onDropped(mr.token);
+        if (rr === Ug) {
+          Ug = 0;
+          const Wr = ud;
+          null === Wr || Wr.isStopped || (console.info(`${Ud} the core held again a resumed game the shell ended before its InitialInfo: closing it again`), Mn(Wr, "close", rr))
         }
-      }(tt.conn) : tt.phase === Zh.D.Closed && (null === (ht = PG) || void 0 === ht || null === (Lt = ht.pendingHold) || void 0 === Lt ? void 0 : Lt.conn) === tt.conn && (PG.heldConn === tt.conn ? function(tt) {
-        const pt = tt.heldConn,
-          ht = tt.dropCode;
-        ak(tt, "refused"), console.info(`${xb} the core didn't hold the game through its drop: it hadn't started`), queueMicrotask((() => {
-          Vk(pt, !1), sk(pt, ht, "", !0)
+      }(rr.conn) : rr.phase === so.H.Closed && (null === (or = Xg) || void 0 === or || null === (mr = or.pendingHold) || void 0 === mr ? void 0 : mr.conn) === rr.conn && (Xg.heldConn === rr.conn ? function(rr) {
+        const Wr = rr.heldConn,
+          or = rr.dropCode;
+        Gn(rr, "refused"), console.info(`${Ud} the core didn't hold the game through its drop: it hadn't started`), queueMicrotask((() => {
+          hn(Wr, !1), Un(Wr, or, "", !0)
         }))
-      }(PG) : PG.pendingHold = null), tt.phase !== Zh.D.Held && tt.phase !== Zh.D.Left && tt.phase !== Zh.D.Closed || (nG.add(tt.conn), tt.conn === FG && (FG = 0));
-      const Ut = Object.keys(Zh.D).find((pt => Zh.D[pt] === tt.phase)),
-        Gt = 0 === tt.code ? "" : ` (code ${tt.code})`;
-      console.info(`${xb} conn ${tt.conn}: ${null!==Ut&&void 0!==Ut?Ut:tt.phase}${Gt}, ${KG} raw messages so far`), (null === (Rt = MG) || void 0 === Rt ? void 0 : Rt.conn) !== tt.conn || tt.phase !== Zh.D.Left && tt.phase !== Zh.D.Closed || qk(null), sG !== tt.conn || tt.phase !== Zh.D.Left && tt.phase !== Zh.D.Closed || (sG = null, null === MG && null === jG && uA.d.setGame(void 0));
-      for (const kt of [...te]) try {
-        kt(tt.conn, tt.phase, tt.code)
-      } catch (et) {
-        (0, Nh.m)(et, `${xb} a connection listener threw`)
+      }(Xg) : Xg.pendingHold = null), rr.phase !== so.H.Held && rr.phase !== so.H.Left && rr.phase !== so.H.Closed || (Eg.add(rr.conn), rr.conn === Sg && (Sg = 0));
+      const dr = Object.keys(so.H).find((Wr => so.H[Wr] === rr.phase)),
+        Rr = 0 === rr.code ? "" : ` (code ${rr.code})`;
+      console.info(`${Ud} conn ${rr.conn}: ${null!==dr&&void 0!==dr?dr:rr.phase}${Rr}, ${uR} raw messages so far`), (null === (xr = Wg) || void 0 === xr ? void 0 : xr.conn) !== rr.conn || rr.phase !== so.H.Left && rr.phase !== so.H.Closed || Vn(null), Zg !== rr.conn || rr.phase !== so.H.Left && rr.phase !== so.H.Closed || (Zg = null, null === Wg && null === mg && rZ.e.setGame(void 0));
+      for (const Xr of [...fg]) try {
+        Xr(rr.conn, rr.phase, rr.code)
+      } catch (gr) {
+        (0, io.n)(gr, `${Ud} a connection listener threw`)
       }
     }
-    const jm = 9e4,
-      lm = 1e3;
+    const NS = 9e4,
+      US = 1e3;
 
-    function Xm() {
-      (0, wA.q)(), we.forget(), null === MG && null === jG || (0, vL.g)(), queueMicrotask((() => {
-        Gm(), (0, DL.flushCrashReports)(Tp.b).then(Tp.g, Tp.g)
+    function zS() {
+      (0, BZ.u)(), pX.forget(), null === Wg && null === mg || (0, im.e)(), queueMicrotask((() => {
+        sn(), (0, bm.flushCrashReports)(pW.b).then(pW.f, pW.f)
       }))
     }
 
-    function sm() {
-      const tt = qU;
-      null === tt || tt.isStopped || null === dU || rG || !tt.hasPendingCommands() || Wm(tt, !1, "budget")
+    function DS() {
+      const rr = ud;
+      null === rr || rr.isStopped || null === dR || qR || !rr.hasPendingCommands() || KS(rr, !1, "budget")
     }
 
-    function dm(tt) {
-      var pt;
-      const ht = MG;
-      tt.persisted || null === ht || (null === (pt = dU) || void 0 === pt ? void 0 : pt.conn) !== ht.conn || dU.left || ht.leave()
+    function pS(rr) {
+      var Wr;
+      const or = Wg;
+      rr.persisted || null === or || (null === (Wr = dR) || void 0 === Wr ? void 0 : Wr.conn) !== or.conn || dR.left || or.leave()
     }
 
-    function Wm(tt, pt, Lt) {
-      let Rt = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3],
-        At = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "other";
-      const bt = rG;
-      rG = !0;
+    function KS(rr, Wr, mr) {
+      let xr = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3],
+        Vr = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "other";
+      const Zr = qR;
+      qR = !0;
       try {
-        const Ut = tt.rings.net.cursor >= Jb;
-        Ut && "all" !== Lt && !document.hidden && UT("backlog", `a shown tab's net-in is ${tt.rings.net.cursor} bytes behind: one frame reads it all`);
-        return function(tt, pt, Lt, Rt, At, bt) {
-          var Ut, Gt, et, kt, mt;
-          if (ze) return !1;
-          const Tt = performance.now();
-          if (KT(tt, Pm), ze || tt.isStopped) return !1;
-          tT() && RG("modelsIn");
-          ck(), UG = performance.now();
-          const Ot = UG;
-          iG = null, qG = !1, (0, wt.L)(), null === (Ut = xU) || void 0 === Ut || Ut.beforeFrame(), cR(UG, tt), (0, wt.F)(UG, gm), OG = !0;
-          const ft = pt && Jm();
-          let it;
+        const dr = rr.rings.net.cursor >= Fd;
+        dr && "all" !== mr && !document.hidden && iS("backlog", `a shown tab's net-in is ${rr.rings.net.cursor} bytes behind: one frame reads it all`);
+        return function(rr, Wr, mr, xr, Vr, Zr) {
+          var dr, Rr, gr, Xr, nr;
+          if (CX) return !1;
+          const Sr = performance.now();
+          if (dE(rr, lS), CX || rr.isStopped) return !1;
+          vS() && hR("modelsIn");
+          cn(), GR = performance.now();
+          const Er = GR;
+          TR = null, YR = !1, (0, ir.Q)(), null === (dr = pR) || void 0 === dr || dr.beforeFrame(), EV(GR, rr), (0, ir.J)(GR, QS), JR = !0;
+          const Nr = Wr && IS();
+          let zr;
           try {
-            it = tt.frame(UG, ft, Lt)
+            zr = rr.frame(GR, Nr, mr)
           } finally {
-            OG = !1
+            JR = !1
           }
-          if (!it) return !1;
-          const qt = tt.lastFrameKind;
-          null === (Gt = Ke) || void 0 === Gt || Gt.frame(tt, qt, {
-            enteredMs: Tt,
-            coreStartMs: Ot,
-            raf: At,
-            nested: bt,
-            skippedAnimationFrames: fG
-          }), bt || (fG = 0);
-          me.observe(null !== (et = null === (kt = tt.lastHeader) || void 0 === kt ? void 0 : kt.chunksCancelled) && void 0 !== et ? et : 0);
-          const ot = (0, Th.b)(qt);
-          (function(tt) {
-            null !== ib && ib.afterFrame(performance.now(), tt)
-          })(ot), null === (mt = ie) || void 0 === mt || mt.frame(tt, UG), pt && (ne = ot);
-          ot && ((0, bh.e)(UG), Xe.frame(UG), ye.end());
-          if (null !== re) try {
-            re.frameRan(tt, UG, performance.now(), qt)
-          } catch (Qt) {
-            Mm(Qt)
+          if (!zr) return !1;
+          const Dr = rr.lastFrameKind;
+          null === (Rr = ug) || void 0 === Rr || Rr.frame(rr, Dr, {
+            enteredMs: Sr,
+            coreStartMs: Er,
+            raf: Vr,
+            nested: Zr,
+            skippedAnimationFrames: HR
+          }), Zr || (HR = 0);
+          vg.observe(null !== (gr = null === (Xr = rr.lastHeader) || void 0 === Xr ? void 0 : Xr.chunksCancelled) && void 0 !== gr ? gr : 0);
+          const pr = (0, Ko.e)(Dr);
+          (function(rr) {
+            null !== JZ && JZ.afterFrame(performance.now(), rr)
+          })(pr), null === (nr = Tg) || void 0 === nr || nr.frame(rr, GR), Wr && (BX = pr);
+          pr && ((0, Bo.b)(GR), ZX.frame(GR), zX.end());
+          if (null !== qg) try {
+            qg.frameRan(rr, GR, performance.now(), Dr)
+          } catch (Lr) {
+            ES(Lr)
           }
-          "drawn" === qt && Sm() && function() {
-            for (const tt of [...yA]) tt()
+          "drawn" === Dr && eS() && function() {
+            for (const rr of [...nZ]) rr()
           }();
-          tt.forEachNetOut(pT);
-          const It = dU;
-          null !== iG && (null === It || void 0 === It ? void 0 : It.conn) === iG && hT(It, hp.l);
-          Em(tt), ge.watching && function(tt) {
-            const pt = ge.frame(Pe, tt.headerWord(yh.K.LoadSteps));
-            if (null === pt) return;
+          rr.forEachNetOut(MS);
+          const Kr = dR;
+          null !== TR && (null === Kr || void 0 === Kr ? void 0 : Kr.conn) === TR && JS(Kr, gW.n);
+          tS(rr), SX.watching && function(rr) {
+            const Wr = SX.frame(nX, rr.headerWord(yo.H.LoadSteps));
+            if (null === Wr) return;
             setTimeout((() => {
-              MG === pt && Pe !== pt && (0, rt.t)()
+              Wg === Wr && nX !== Wr && (0, Br.x)()
             }), 0)
-          }(tt);
-          (function(tt) {
-            const pt = 0 !== (tt.headerWord(yh.K.LoadSteps) & yh.X.JoinPreload);
-            pt !== XG && (XG = pt, (0, DL.setCrashAdPreload)(pt), (0, sL.S)())
-          })(tt), pt && (! function(tt) {
-            var pt, Lt, Rt, At, bt;
-            if (null === MG || !Jm()) return;
-            const Ut = tt.headerWord(yh.K.LoadSteps);
-            null === le || Pe === MG && !le.frame(UG, 0 !== (Ut & yh.Z.TerrainDrawn)) || (le = null);
-            if (0 === (Ut & yh.X.PlayerBound)) return;
-            const Gt = tt.lastHeader,
-              et = !pe || 0 === (null === Gt || void 0 === Gt ? void 0 : Gt.renderPending);
-            !Ye && et && (Ye = !0, performance.mark(Eb));
-            if (Pe === MG) return;
-            const kt = null !== (pt = null === Gt || void 0 === Gt ? void 0 : Gt.firstView) && void 0 !== pt ? pt : Zh.X.NotYet;
-            if (pe && kt === Zh.X.NotYet) return void(0, HL.j)();
-            if (Qe && (!0 !== (null === (Lt = (0, xt.k)()) || void 0 === Lt ? void 0 : Lt.isSessionLive) || !et)) return;
-            var mt;
-            Pe = MG, ye.shown(), pe && null !== uG && (0, hA.g)(uG.game, null !== (mt = tt.firstViewTerrainCodes()) && void 0 !== mt ? mt : []);
-            const Tt = MG;
+          }(rr);
+          (function(rr) {
+            const Wr = 0 !== (rr.headerWord(yo.H.LoadSteps) & yo.Q.JoinPreload);
+            Wr !== Vg && (Vg = Wr, (0, bm.setCrashAdPreload)(Wr), (0, Jm.W)())
+          })(rr), Wr && (! function(rr) {
+            var Wr, mr, xr, Vr, Zr;
+            if (null === Wg || !IS()) return;
+            const dr = rr.headerWord(yo.H.LoadSteps);
+            null === VX || nX === Wg && !VX.frame(GR, 0 !== (dr & yo.U.TerrainDrawn)) || (VX = null);
+            if (0 === (dr & yo.Q.PlayerBound)) return;
+            const Rr = rr.lastHeader,
+              gr = !wg || 0 === (null === Rr || void 0 === Rr ? void 0 : Rr.renderPending);
+            !jg && gr && (jg = !0, performance.mark(ld));
+            if (nX === Wg) return;
+            const Xr = null !== (Wr = null === Rr || void 0 === Rr ? void 0 : Rr.firstView) && void 0 !== Wr ? Wr : so.gb.NotYet;
+            if (wg && Xr === so.gb.NotYet) return void(0, mx.m)();
+            if (Pg && (!0 !== (null === (mr = (0, Pr.i)()) || void 0 === mr ? void 0 : mr.isSessionLive) || !gr)) return;
+            var nr;
+            nX = Wg, zX.shown(), wg && null !== gg && (0, LV.e)(gg.game, null !== (nr = rr.firstViewTerrainCodes()) && void 0 !== nr ? nr : []);
+            const Sr = Wg;
             if (setTimeout((() => {
-                if (MG === Tt) {
-                  const tt = performance.now();
-                  (0, HL.i)((() => {
-                    MG === Tt && (0, rt.r)(tt)
+                if (Wg === Sr) {
+                  const rr = performance.now();
+                  (0, mx.i)((() => {
+                    Wg === Sr && (0, Br.v)(rr)
                   }))
                 }
-              }), 0), null === (Rt = pG) || void 0 === Rt || Rt.playable(), function() {
-                clearTimeout(sU), sU = setTimeout((() => {
-                  Dm() && oT((tt => {
+              }), 0), null === (xr = wR) || void 0 === xr || xr.playable(), function() {
+                clearTimeout(ZR), ZR = setTimeout((() => {
+                  SS() && XE((rr => {
                     let {
-                      prefetchWorldgenWorker: pt
-                    } = tt;
-                    pt()
+                      prefetchWorldgenWorker: Wr
+                    } = rr;
+                    Wr()
                   }))
-                }), GU)
-              }(), Dh(Tt, IT), Qe) return;
-            Qe = !0, se.done(), Xe.shown(), performance.mark(JA.e), null === (At = ie) || void 0 === At || At.view(), (0, RR.m)("render") && Promise.all([ht.e(101), ht.e(63)]).then((() => ht(6954))).then((tt => {
+                }), bd)
+              }(), ho(Sr, nE), Pg) return;
+            Pg = !0, dX.done(), ZX.shown(), performance.mark(QZ.b), null === (Vr = Tg) || void 0 === Vr || Vr.view(), (0, Qx.q)("render") && Promise.all([or.e(104), or.e(64)]).then((() => or(6794))).then((rr => {
               let {
-                renderDebugPlayable: pt
-              } = tt;
-              pt()
-            }), (tt => {
-              console.warn("The render debug topic didn't load", tt)
+                renderDebugPlayable: Wr
+              } = rr;
+              Wr()
+            }), (rr => {
+              console.warn("The render debug topic didn't load", rr)
             }));
-            const Ot = Math.round(performance.now()),
-              ft = tt.readViewQueuedPrograms();
-            null !== ft && (0, rt.B)("wasm_view_links", Ot, (0, Kt.Gb)(ft));
-            const it = null === je || null === Me ? 0 : Math.max(0, Me - je),
-              qt = null === je ? null : Math.max(0, Ot - je),
-              ot = pe ? tt.readFirstViewWait(it, null !== qt && void 0 !== qt ? qt : 0) : null;
-            null !== ot && (0, rt.A)(ot);
-            let It = null;
-            if (pe && kt !== Zh.X.Drawn) {
-              const pt = kt === Zh.X.HeldBackstop ? "held_draws" : "long",
+            const Er = Math.round(performance.now()),
+              Nr = rr.readViewQueuedPrograms();
+            null !== Nr && (0, Br.J)("wasm_view_links", Er, (0, Ur.Db)(Nr));
+            const zr = null === xX || null === oX ? 0 : Math.max(0, oX - xX),
+              Dr = null === xX ? null : Math.max(0, Er - xX),
+              pr = wg ? rr.readFirstViewWait(zr, null !== Dr && void 0 !== Dr ? Dr : 0) : null;
+            null !== pr && (0, Br.F)(pr);
+            let Kr = null;
+            if (wg && Xr !== so.gb.Drawn) {
+              const Wr = Xr === so.gb.HeldBackstop ? "held_draws" : "long",
                 {
-                  cause: ht
-                } = cm(tt);
-              if (console.warn(`${xb} playable at ${Ot} ms on the first view's ${pt} backstop, ${ht}: it wasn't drawn whole in time`), It = {
-                  backstop: pt,
-                  cause: ht
-                }, (0, rt.B)("wasm_view_backstop", Ot, `${pt}:${ht}`), "long" === pt) {
-                var Qt, Yt;
-                const pt = null !== (Qt = null === (Yt = uG) || void 0 === Yt ? void 0 : Yt.game) && void 0 !== Qt ? Qt : "";
-                le = new ZL.e((() => {
+                  cause: or
+                } = cS(rr);
+              if (console.warn(`${Ud} playable at ${Er} ms on the first view's ${Wr} backstop, ${or}: it wasn't drawn whole in time`), Kr = {
+                  backstop: Wr,
+                  cause: or
+                }, (0, Br.J)("wasm_view_backstop", Er, `${Wr}:${or}`), "long" === Wr) {
+                var Lr, lr;
+                const Wr = null !== (Lr = null === (lr = gg) || void 0 === lr ? void 0 : lr.game) && void 0 !== Lr ? Lr : "";
+                VX = new Pm.e((() => {
                   const {
-                    cause: ht,
-                    census: Lt
-                  } = cm(tt);
-                  (0, DL.reportFirstViewNoTerrain)(pt, ht, Lt, BU), (0, Np.p)("noTerrain")
+                    cause: or,
+                    census: mr
+                  } = cS(rr);
+                  (0, bm.reportFirstViewNoTerrain)(Wr, or, mr, Pd), (0, yW.o)("noTerrain")
                 }))
               }
-            } else console.info(`${xb} playable at ${Ot} ms${pe?"":" (no renderer)"}`);
-            null === (bt = Ke) || void 0 === bt || bt.playable({
-              at: Ot,
-              sinceBoundMs: qt,
-              rendererBound: pe,
-              shownBy: It
-            }), setTimeout(Ge, 0), (0, Ep.f)().catch((tt => {
-              console.error(`${xb} item sprites didn't load, so item particles show the missing texture`, tt)
-            })), BA.e.warm()
-          }(tt), ot && null !== MG && 0 !== (tt.headerWord(yh.K.LoadSteps) & yh.Z.MeshLanded) && (Fe = MG), (0, DA.j)(null !== MG && Fe === MG && Pe !== MG), (0, DA.m)(null !== MG));
-          (0, RL.S)(tt, {
-            worldgen: uU,
-            mesh: nU
+            } else console.info(`${Ud} playable at ${Er} ms${wg?"":" (no renderer)"}`);
+            null === (Zr = ug) || void 0 === Zr || Zr.playable({
+              at: Er,
+              sinceBoundMs: Dr,
+              rendererBound: wg,
+              shownBy: Kr
+            }), setTimeout(tg, 0), (0, xo.g)().catch((rr => {
+              console.error(`${Ud} item sprites didn't load, so item particles show the missing texture`, rr)
+            })), qV.c.warm()
+          }(rr), pr && null !== Wg && 0 !== (rr.headerWord(yo.H.LoadSteps) & yo.U.MeshLanded) && (EX = Wg), (0, HV.f)(null !== Wg && EX === Wg && nX !== Wg), (0, HV.g)(null !== Wg));
+          (0, Sm.Q)(rr, {
+            worldgen: gR,
+            mesh: ER
           }),
-          function(tt) {
-            tt.forEachEvent(aR);
-            for (const pt of zR) try {
-              (0, NR.c)(pt)
-            } catch (Qt) {
-              if ((0, Nh.g)(Qt)) {
-                tt.crashOn(RL.i, Qt);
+          function(rr) {
+            rr.forEachEvent(NV);
+            for (const Wr of BV) try {
+              (0, RV.d)(Wr)
+            } catch (Lr) {
+              if ((0, io.h)(Lr)) {
+                rr.crashOn(Sm.j, Lr);
                 break
               }
-              console.error(`${xR} an input action listener threw`, Qt)
+              console.error(`${XV} an input action listener threw`, Lr)
             }
-            zR.length = 0
-          }(tt), Rt && (0, mh.b)();
-          return !tt.isStopped
-        }(tt, pt, "all" === Lt || Ut, Rt, "animationFrame" === At && !bt, bt)
+            BV.length = 0
+          }(rr), xr && (0, po.e)();
+          return !rr.isStopped
+        }(rr, Wr, "all" === mr || dr, xr, "animationFrame" === Vr && !Zr, Zr)
       } finally {
-        rG = bt, bt || (eG = performance.now(), Kk())
+        qR = Zr, Zr || (eR = performance.now(), mn())
       }
     }
 
-    function um(tt) {
-      console.error(`${xb} a frame-start listener threw`, tt)
+    function LS(rr) {
+      console.error(`${Ud} a frame-start listener threw`, rr)
     }
 
-    function Pm() {
-      var tt, pt, ht, Lt;
-      null === (tt = VU) || void 0 === tt || tt.drain(kU, mU), null === (pt = SU) || void 0 === pt || pt.drain(kU), null === (ht = JU) || void 0 === ht || ht.drain(performance.now()), Ue(kU), null === (Lt = aU) || void 0 === Lt || Lt.drain()
+    function lS() {
+      var rr, Wr, or, mr;
+      null === (rr = LR) || void 0 === rr || rr.drain(td, ed), null === (Wr = CR) || void 0 === Wr || Wr.drain(td), null === (or = AR) || void 0 === or || or.drain(performance.now()), Gg(td), null === (mr = FR) || void 0 === mr || mr.drain()
     }
 
-    function gm(tt) {
-      console.error(`${xb} a before-frame listener threw`, tt)
+    function QS(rr) {
+      console.error(`${Ud} a before-frame listener threw`, rr)
     }
 
-    function Fm(tt) {
-      var pt, ht;
-      const Lt = qU;
-      if (null === Lt) return;
-      if (ym()) return void Xe.shown();
-      const Rt = Xe.end(tt, performance.now());
-      if (null === Rt) return;
+    function FS(rr) {
+      var Wr, or;
+      const mr = ud;
+      if (null === mr) return;
+      if (AS()) return void ZX.shown();
+      const xr = ZX.end(rr, performance.now());
+      if (null === xr) return;
       const {
-        cause: At,
-        census: bt,
-        loadSteps: Ut
-      } = cm(Lt), Gt = {
-        cause: At,
-        bound: 0 !== (Ut & yh.X.PlayerBound),
-        preload: 0 !== (Ut & yh.X.JoinPreload),
-        startupLoaded: Jm(),
-        renderPending: null !== (pt = null === (ht = Lt.lastHeader) || void 0 === ht ? void 0 : ht.renderPending) && void 0 !== pt ? pt : 0,
-        wait: Lt.readFirstViewWait(0, 0),
-        canvasEmpty: null !== Oe && (0, yL.f)(Oe.element, Oe.canvas)
+        cause: Vr,
+        census: Zr,
+        loadSteps: dr
+      } = cS(mr), Rr = {
+        cause: Vr,
+        bound: 0 !== (dr & yo.Q.PlayerBound),
+        preload: 0 !== (dr & yo.Q.JoinPreload),
+        startupLoaded: IS(),
+        renderPending: null !== (Wr = null === (or = mr.lastHeader) || void 0 === or ? void 0 : or.renderPending) && void 0 !== Wr ? Wr : 0,
+        wait: mr.readFirstViewWait(0, 0),
+        canvasEmpty: null !== Jg && (0, jm.d)(Jg.element, Jg.canvas)
       };
-      Gt.bound && null === Gt.wait && console.warn(`${xb} the first view's wait couldn't be read as the load ended: its report says lacked none`), (0, DL.reportFirstViewUnshown)(ue, Rt, Gt, bt, BU), "hidden" !== tt && "pagehide" !== tt || (0, DL.flushCrashReports)(Tp.b)
+      Rr.bound && null === Rr.wait && console.warn(`${Ud} the first view's wait couldn't be read as the load ended: its report says lacked none`), (0, bm.reportFirstViewUnshown)(XX, xr, Rr, Zr, Pd), "hidden" !== rr && "pagehide" !== rr || (0, bm.flushCrashReports)(pW.b)
     }
 
-    function nm() {
-      document.hidden ? (Ze = !0, Fm("hidden")) : Xe.pageShown(performance.now())
+    function aS() {
+      document.hidden ? (UX = !0, FS("hidden")) : ZX.pageShown(performance.now())
     }
 
-    function Zm() {
-      Fm(document.hidden ? "hidden" : "pagehide")
+    function CS() {
+      FS(document.hidden ? "hidden" : "pagehide")
     }
 
-    function ym() {
-      var tt;
-      return !0 === (null === (tt = qU) || void 0 === tt ? void 0 : tt.isStopped) || ze || (0, wA.d)()
+    function AS() {
+      var rr;
+      return !0 === (null === (rr = ud) || void 0 === rr ? void 0 : rr.isStopped) || CX || (0, BZ.d)()
     }
 
-    function Nm() {
-      var tt, pt, ht;
-      return null !== (tt = null !== (pt = null === (ht = uG) || void 0 === ht ? void 0 : ht.game) && void 0 !== pt ? pt : lG) && void 0 !== tt ? tt : ""
+    function fS() {
+      var rr, Wr, or;
+      return null !== (rr = null !== (Wr = null === (or = gg) || void 0 === or ? void 0 : or.game) && void 0 !== Wr ? Wr : xg) && void 0 !== rr ? rr : ""
     }
 
-    function wm() {
-      de || (de = !0, se.start(performance.now(), document.hidden, MU && null !== qU ? "core_ready" : "boot") && (We = !0, document.addEventListener("visibilitychange", Hm), window.addEventListener("pagehide", Vm), xe && (Gt.m.subscribe("leftPlayPage", (() => {
-        xm("left")
-      })), Gt.m.subscribe("joinFailed", (() => {
-        se.done()
-      }))), (0, DL.warmCrashCounts)()))
+    function wS() {
+      RX || (RX = !0, dX.start(performance.now(), document.hidden, rR && null !== ud ? "core_ready" : "boot") && (gX = !0, document.addEventListener("visibilitychange", kS), window.addEventListener("pagehide", hS), KX && (Rr.l.subscribe("leftPlayPage", (() => {
+        OS("left")
+      })), Rr.l.subscribe("joinFailed", (() => {
+        dX.done()
+      }))), (0, bm.warmCrashCounts)()))
     }
 
-    function xm(tt) {
-      var pt, ht;
-      if (ym() || "left" !== tt && xe && !(0, bL.i)(window.location.pathname)) return void se.done();
-      const Lt = performance.now(),
-        Rt = se.end(tt, Lt);
-      if (null === Rt) return;
-      const At = null !== (pt = null === (ht = (0, mt.c)()) || void 0 === ht ? void 0 : ht.endedAt) && void 0 !== pt ? pt : null,
-        bt = (0, mt.g)() ? "showing" : null !== At && At >= Lt - Rt.waitedMs ? "shown" : "none";
-      (0, DL.reportBootUnshown)(Nm(), Rt, {
-        matchmaking: (0, zp.c)(),
-        pack: (0, ft.d)(),
-        videoAd: bt
-      }, BU), "hidden" !== tt && "pagehide" !== tt || (0, DL.flushCrashReports)(Tp.b)
+    function OS(rr) {
+      var Wr, or;
+      if (AS() || "left" !== rr && KX && !(0, Bm.d)(window.location.pathname)) return void dX.done();
+      const mr = performance.now(),
+        xr = dX.end(rr, mr);
+      if (null === xr) return;
+      const Vr = null !== (Wr = null === (or = (0, nr.d)()) || void 0 === or ? void 0 : or.endedAt) && void 0 !== Wr ? Wr : null,
+        Zr = (0, nr.f)() ? "showing" : null !== Vr && Vr >= mr - xr.waitedMs ? "shown" : "none";
+      (0, bm.reportBootUnshown)(fS(), xr, {
+        matchmaking: (0, oo.d)(),
+        pack: (0, Nr.e)(),
+        videoAd: Zr
+      }, Pd), "hidden" !== rr && "pagehide" !== rr || (0, bm.flushCrashReports)(pW.b)
     }
 
-    function Hm() {
-      document.hidden ? xm("hidden") : se.pageShown(performance.now())
+    function kS() {
+      document.hidden ? OS("hidden") : dX.pageShown(performance.now())
     }
 
-    function Vm() {
-      xm(document.hidden ? "hidden" : "pagehide")
+    function hS() {
+      OS(document.hidden ? "hidden" : "pagehide")
     }
 
-    function cm(tt) {
-      const pt = (0, xt.k)(),
-        ht = (0, xt.t)(),
-        Lt = null === pt || null === ht ? null : ht.readDrawCensus(pt.api),
-        Rt = tt.headerWord(yh.K.LoadSteps);
+    function cS(rr) {
+      const Wr = (0, Pr.i)(),
+        or = (0, Pr.q)(),
+        mr = null === Wr || null === or ? null : or.readDrawCensus(Wr.api),
+        xr = rr.headerWord(yo.H.LoadSteps);
       return {
-        cause: (0, ZL.o)(Rt, Lt),
-        census: Lt,
-        loadSteps: Rt
+        cause: (0, Pm.k)(xr, mr),
+        census: mr,
+        loadSteps: xr
       }
     }
-    const zm = {
+    const bS = {
       WorldgenQueued: "wasm_worldgen_queued",
       WorldgenGenerated: "wasm_worldgen_generated",
       ChunkRequested: "wasm_chunk_requested",
@@ -8955,591 +9404,749 @@ export const modules = {
       TerrainDrawn: "wasm_terrain_drawn"
     };
 
-    function am(tt) {
-      return Object.entries(zm).filter((pt => {
-        let [ht] = pt;
-        return 0 !== (tt & yh.Z[ht])
-      })).map((tt => {
-        let [, pt] = tt;
-        return pt
+    function GS(rr) {
+      return Object.entries(bS).filter((Wr => {
+        let [or] = Wr;
+        return 0 !== (rr & yo.U[or])
+      })).map((rr => {
+        let [, Wr] = rr;
+        return Wr
       }))
     }
 
-    function Em(tt) {
-      var pt;
-      if (Qe) return void
-      function(tt) {
-        var pt;
-        const ht = !0 === (null === (pt = HG) || void 0 === pt ? void 0 : pt.activated) ? HG.join : null,
-          Lt = De.take(tt.headerWord(yh.K.LoadSteps), {
-            activated: ht,
-            joining: jG,
-            joined: null !== MG
+    function tS(rr) {
+      var Wr;
+      if (Pg) return void
+      function(rr) {
+        var Wr;
+        const or = !0 === (null === (Wr = Kg) || void 0 === Wr ? void 0 : Wr.activated) ? Kg.join : null,
+          mr = WX.take(rr.headerWord(yo.H.LoadSteps), {
+            activated: or,
+            joining: mg,
+            joined: null !== Wg
           });
-        if (0 === Lt) return;
-        const Rt = performance.now();
-        for (const At of am(Lt))(0, rt.y)(At, Rt)
-      }(tt);
-      if (null === Me && Jm() && (Me = performance.now()), null === MG || 0 === (tt.headerWord(yh.K.LoadSteps) & yh.X.PlayerBound) ? je = null : je ??= performance.now(), null === jG && null === MG) return;
-      null === Me || Ce || (Ce = !0, (0, rt.B)("wasm_startup_loaded", Me));
-      let ht = 0;
-      null !== MG ? ht = -1 : !0 === (null === (pt = HG) || void 0 === pt ? void 0 : pt.activated) && (ht = ~yh.Z.TerrainDrawn);
-      const Lt = tt.headerWord(yh.K.LoadSteps) & ht & ~Be;
-      if (0 === Lt) return;
-      Be |= Lt;
-      const Rt = performance.now();
-      0 !== (Lt & yh.Z.PlayerChunk) && (se.done(), Xe.playerChunk(Rt, document.hidden), ue = Nm(), (0, DL.warmCrashCounts)());
-      for (const At of am(Lt))(0, rt.B)(At, Rt)
+        if (0 === mr) return;
+        const xr = performance.now();
+        for (const Vr of GS(mr))(0, Br.A)(Vr, xr)
+      }(rr);
+      if (null === oX && IS() && (oX = performance.now()), null === Wg || 0 === (rr.headerWord(yo.H.LoadSteps) & yo.Q.PlayerBound) ? xX = null : xX ??= performance.now(), null === mg && null === Wg) return;
+      null === oX || mX || (mX = !0, (0, Br.J)("wasm_startup_loaded", oX));
+      let or = 0;
+      null !== Wg ? or = -1 : !0 === (null === (Wr = Kg) || void 0 === Wr ? void 0 : Wr.activated) && (or = ~yo.U.TerrainDrawn);
+      const mr = rr.headerWord(yo.H.LoadSteps) & or & ~rX;
+      if (0 === mr) return;
+      rX |= mr;
+      const xr = performance.now();
+      0 !== (mr & yo.U.PlayerChunk) && (dX.done(), ZX.playerChunk(xr, document.hidden), XX = fS(), (0, bm.warmCrashCounts)());
+      for (const Vr of GS(mr))(0, Br.J)(Vr, xr)
     }
 
-    function Sm() {
-      return pe && Jm()
+    function eS() {
+      return wg && IS()
     }
 
-    function Jm() {
-      return tG && tT()
+    function IS() {
+      return fR && vS()
     }
 
-    function tT() {
-      return null === VU || VU.startupDone
+    function vS() {
+      return null === LR || LR.startupDone
     }
 
-    function pT(tt, pt) {
-      const ht = dU;
-      (null === ht || void 0 === ht ? void 0 : ht.conn) === tt ? hT(ht, pt) : QG++
+    function MS(rr, Wr) {
+      const or = dR;
+      (null === or || void 0 === or ? void 0 : or.conn) === rr ? JS(or, Wr) : iR++
     }
 
-    function hT(tt, pt) {
+    function JS(rr, Wr) {
       const {
-        ws: ht
-      } = tt;
-      return ht.readyState === WebSocket.OPEN ? (ht.send(pt), !0) : ht.readyState === WebSocket.CONNECTING && tt.pendingBytes + pt.byteLength <= RU ? (tt.pending.push(pt.slice()), tt.pendingBytes += pt.byteLength, !0) : (QG++, !1)
+        ws: or
+      } = rr;
+      return or.readyState === WebSocket.OPEN ? (or.send(Wr), !0) : or.readyState === WebSocket.CONNECTING && rr.pendingBytes + Wr.byteLength <= Od ? (rr.pending.push(Wr.slice()), rr.pendingBytes += Wr.byteLength, !0) : (iR++, !1)
     }
 
-    function LT() {
-      return null !== MG && Sm()
+    function qS() {
+      return null !== Wg && eS()
     }
 
-    function RT() {
-      var tt, pt, ht, Lt, Rt, At, bt, Ut, Gt, et, kt, mt, Tt, Ot, rt, ft, Kt, it;
-      ze = !0, ve.stop(), ye.end(), (0, Tb.endLookDebugTake)(), ib = null, zk(), (0, wt.K)().unlockPointer(), (0, wt.I)(null), null === (tt = HU) || void 0 === tt || tt(), HU = null, null === (pt = (0, xt.t)()) || void 0 === pt || pt.followCursorAim(null), (0, mh.F)(), (0, xt.h)(), YU.stop(), null === (ht = oe) || void 0 === ht || ht(), oe = null, null === (Lt = Ie) || void 0 === Lt || Lt(), Ie = null, null === (Rt = re) || void 0 === Rt || Rt.stop(), re = null, null === (At = fe) || void 0 === At || At.stop(), fe = null, (0, VL.n)(null), null === (bt = WU) || void 0 === bt || bt(), WU = null, null === (Ut = uU) || void 0 === Ut || Ut.stop(), uU = null, null === (Gt = nU) || void 0 === Gt || Gt.stop(), nU = null, null !== (et = IU) && void 0 !== et && null !== (kt = et.textures) && void 0 !== kt && kt.assets && (0, sA.l)(null), null === (mt = IU) || void 0 === mt || mt.stop(), IU = null, QU = null;
-      const qt = vU;
-      vU = null, qt && (qt.stop(), fT(qt)), null === (Tt = SU) || void 0 === Tt || Tt.dispose(), SU = null, null === (Ot = JU) || void 0 === Ot || Ot.dispose(), JU = null, VU = null, null === (rt = zU) || void 0 === rt || rt(), zU = null, null === (ft = wU) || void 0 === ft || ft(), wU = null, null !== TG && (clearTimeout(TG), TG = null), null === (Kt = xU) || void 0 === Kt || Kt.stop(), xU = null, mk(), uA.d.release(), yk();
-      const ot = aU;
-      aU = null;
+    function HS() {
+      var rr, Wr, or, mr, xr, Vr, Zr, dr, Rr, gr, Xr, nr, Sr, Er, Br, Nr, Ur, zr, Dr;
+      CX = !0, NX.stop(), zX.end(), (0, tZ.endLookDebugTake)(), JZ = null, bn(), (0, ir.N)().unlockPointer(), (0, ir.K)(null), null === (rr = KR) || void 0 === rr || rr(), KR = null, null === (Wr = (0, Pr.q)()) || void 0 === Wr || Wr.followCursorAim(null), (0, po.y)(), (0, Pr.h)(), yd.stop(), null === (or = sg) || void 0 === or || or(), sg = null, null === (mr = yg) || void 0 === mr || mr(), yg = null, null === (xr = ig) || void 0 === xr || xr(), ig = null, null === (Vr = qg) || void 0 === Vr || Vr.stop(), qg = null, null === (Zr = Hg) || void 0 === Zr || Zr.stop(), Hg = null, (0, xx.k)(null), null === (dr = RR) || void 0 === dr || dr(), RR = null, null === (Rr = gR) || void 0 === Rr || Rr.stop(), gR = null, null === (gr = ER) || void 0 === gr || gr.stop(), ER = null, null !== (Xr = Yd) && void 0 !== Xr && null !== (nr = Xr.textures) && void 0 !== nr && nr.assets && (0, iV.j)(null), null === (Sr = Yd) || void 0 === Sr || Sr.stop(), Yd = null, sd = null;
+      const pr = BR;
+      BR = null, pr && (pr.stop(), VE(pr)), null === (Er = CR) || void 0 === Er || Er.dispose(), CR = null, null === (Br = AR) || void 0 === Br || Br.dispose(), AR = null, LR = null, null === (Nr = QR) || void 0 === Nr || Nr(), QR = null, null === (Ur = DR) || void 0 === Ur || Ur(), DR = null, null !== MR && (clearTimeout(MR), MR = null), null === (zr = pR) || void 0 === zr || zr.stop(), pR = null, iX(), rZ.e.release(), An();
+      const Kr = FR;
+      FR = null;
       try {
-        null === ot || void 0 === ot || ot.dispose()
-      } catch (It) {
-        console.warn(`${xb} the sky's images didn't release`, It)
-      }(0, MA.i)(null), null === (it = KU) || void 0 === it || it.pagePreviews().endSession(null === (0, gp.k)())
+        null === Kr || void 0 === Kr || Kr.dispose()
+      } catch (Lr) {
+        console.warn(`${Ud} the sky's images didn't release`, Lr)
+      }(0, uV.d)(null), null === (Dr = qd) || void 0 === Dr || Dr.pagePreviews().endSession(null === (0, MW.r)())
     }
 
-    function AT(tt, pt) {
-      var ht, Lt;
-      const Rt = null !== (ht = null === (Lt = vU) || void 0 === Lt ? void 0 : Lt.details()) && void 0 !== ht ? ht : {},
-        At = tt.site === Vb || tt.site === cb || tt.site === DL.RENDER_RELOAD_SITE || tt.site === zb ? tt.error instanceof WebAssembly.RuntimeError || tt.error instanceof Eh.d : !(0, pL.s)(tt.error) && (0, RL.L)(tt);
-      At && tt.error instanceof Error && (0, gp.T)(tt.error);
-      const bt = At || tt.site === RL.x ? (0, DL.readTrap)(tt.error) : null,
-        Ut = null !== bt && (0, xh.h)(bt.kind, bt.refusedBytes) ? bt.refusedBytes : 0,
-        Gt = (0, IL.p)(),
-        et = null === ZU ? (0, IA.m)(function() {
+    function uS(rr) {
+      if (!(0, YW.h)() || null !== kX) return;
+      let Wr = null,
+        or = null,
+        mr = !1;
+      const xr = {
+        cancel: () => {
+          var rr;
+          mr = !0, null !== Wr && (clearTimeout(Wr), Wr = null), null === (rr = or) || void 0 === rr || rr(), or = null, kX === xr && (kX = null)
+        }
+      };
+      kX = xr;
+      let Vr = performance.now();
+      const Zr = () => {
+          Wr = setTimeout(dr, 500)
+        },
+        dr = () => {
+          var dr, Rr;
+          if (Wr = null, mr) return;
+          const gr = (Xr = function(rr) {
+            var Wr, or;
+            const mr = ud;
+            return {
+              on: (0, YW.h)(),
+              playPage: KX,
+              sessionLive: rR && null !== mr && !mr.isStopped && !CX && !OX,
+              inGame: null !== Wg || null !== mg || null !== Kg,
+              replay: rr,
+              leaveShown: null !== Qg || null !== Xg,
+              socketOpen: null !== dR && !dR.left,
+              leaveUnwalked: YR || qR || JR,
+              previewsOpen: null !== qd && !qd.pagePreviews().canDropInstance(),
+              previewsStopped: null !== (Wr = null === (or = qd) || void 0 === or ? void 0 : or.pagePreviews().isStopped) && void 0 !== Wr && Wr,
+              loaderCan: (0, JW.d)()
+            }
+          }(rr())).on ? Xr.playPage ? Xr.sessionLive ? Xr.inGame ? {
+            reason: "inGame",
+            wait: "never"
+          } : Xr.replay ? {
+            reason: "replay",
+            wait: "never"
+          } : Xr.leaveShown ? {
+            reason: "leaveShown",
+            wait: "never"
+          } : Xr.loaderCan ? Xr.previewsStopped ? {
+            reason: "previewsStopped",
+            wait: "never"
+          } : Xr.socketOpen ? {
+            reason: "socketOpen",
+            wait: "poll"
+          } : Xr.leaveUnwalked ? {
+            reason: "leaveUnwalked",
+            wait: "poll"
+          } : Xr.previewsOpen ? {
+            reason: "previewsOpen",
+            wait: "previews"
+          } : null : {
+            reason: "loaderCannot",
+            wait: "never"
+          } : {
+            reason: "noSession",
+            wait: "never"
+          } : {
+            reason: "notPlayPage",
+            wait: "never"
+          } : {
+            reason: "off",
+            wait: "never"
+          };
+          var Xr;
+          if (null === gr) return xr.cancel(), void
+          function() {
+            var rr, Wr, or, mr, xr, Vr, Zr, dr;
+            const Rr = ud;
+            if (null === Rr) return;
+            const gr = performance.now();
+            let Xr = null;
+            try {
+              Xr = (0, MW.v)()
+            } catch {
+              Xr = null
+            }
+            const nr = null === Xr ? 0 : Xr.buffer.byteLength / 1048576;
+            Rr.retire(), HS(), null === (rr = wX) || void 0 === rr || rr(), wX = null;
+            const Sr = null === (Wr = null === (or = qd) || void 0 === or ? void 0 : or.pagePreviews().dropInstance()) || void 0 === Wr || Wr;
+            null === (mr = fX) || void 0 === mr || null === (xr = mr.__destroy_into_raw) || void 0 === xr || xr.call(mr), fX = null, ud = null, jd = null, td = null, ed = null, wg = !1, hg = null, Og = null, Jg = null, wR = null, fR = !1, qX.forgetInstance(), null === (Vr = qd) || void 0 === Vr || Vr.pageBuiltInAnimationPack().forgetInstance(), null === (Zr = bo.wasmNetReady) || void 0 === Zr || Zr.call(bo, (() => 0)), delete window[fZ], NR = null;
+            const Er = QX;
+            if (QX = null, FX = null === Er ? 0 : Qo(Er), null === (dr = lX) || void 0 === dr || dr.remove(), lX = null, !Sr) return void yn("the previews kept the page's renderer as the core recycled");
+            try {
+              var Br;
+              null === (Br = Xr) || void 0 === Br || Br.grow(0)
+            } catch (Nr) {
+              console.warn(`${Ud} the old core's memory would not detach its views`, Nr)
+            }
+            if (!(0, JW.t)()) return void yn("the loader kept the core's instance as it recycled");
+            Xr = null, rR = !1, mR = oR(), CX = !1, OX = !0, hX++, yd.resume(), (0, BZ.b)(), globalThis.__bloxdCoreRecycles = hX, console.info(`${Ud} core recycled: ${nr.toFixed(1)} MiB wasm memory dropped in ${Math.round(performance.now()-gr)} ms`)
+          }();
+          const nr = null !== (dr = null === (Rr = qd) || void 0 === Rr ? void 0 : Rr.pagePreviews()) && void 0 !== dr ? dr : null;
+          if ("previews" !== gr.wait || null === nr) return "poll" !== gr.wait || performance.now() - Vr >= 15e3 ? (xr.cancel(), void console.info(`${Ud} core kept: ${gr.reason}`)) : void Zr();
+          or = nr.onIdle((() => {
+            or = null, mr || (Vr = performance.now(), Zr())
+          }))
+        };
+      (0, YW.d)().then((rr => {
+        if (!mr) {
+          if (null !== rr) return xr.cancel(), void console.info(`${Ud} core kept: ${rr}`);
+          Vr = performance.now(), Zr()
+        }
+      }))
+    }
+
+    function TS() {
+      yd.freeSounds()
+    }
+
+    function YS() {
+      var rr;
+      if (null === (rr = kX) || void 0 === rr || rr.cancel(), !OX) return;
+      OX = !1;
+      const Wr = performance.now();
+      MX(AX, (() => {})), mR.then((rr => {
+        console.info(`${Ud} core rebooted after recycle ${hX}: ${null===rr?"failed":"running"} in ${Math.round(performance.now()-Wr)} ms`)
+      }))
+    }
+
+    function sS(rr, Wr) {
+      var or, mr;
+      const xr = null !== (or = null === (mr = BR) || void 0 === mr ? void 0 : mr.details()) && void 0 !== or ? or : {},
+        Vr = rr.site === Dd || rr.site === pd || rr.site === bm.RENDER_RELOAD_SITE || rr.site === Kd ? rr.error instanceof WebAssembly.RuntimeError || rr.error instanceof Vm.e : !(0, gm.A)(rr.error) && (0, Sm.J)(rr);
+      Vr && rr.error instanceof Error && (0, MW.V)(rr.error);
+      const Zr = Vr || rr.site === Sm.u ? (0, bm.readTrap)(rr.error) : null,
+        dr = null !== Zr && (0, jo.e)(Zr.kind, Zr.refusedBytes) ? Zr.refusedBytes : 0,
+        Rr = (0, Om.m)(),
+        gr = null === NR ? (0, vV.m)(function() {
           try {
-            return (0, gp.o)().buffer.byteLength
+            return (0, MW.v)().buffer.byteLength
           } catch {
             return 0
           }
-        }(), Ut, Gt) : ZU.ceilingMayRefuse(Ut, Gt),
-        kt = Ut > 0 && !et && km() && !(0, wA.d)() ? (0, IL.t)() : void 0;
-      var mt;
-      if (RT(), (0, wA.d)()) return we.releaseNow(), console.warn(`${xb} the session stopped at ${tt.site} as the page reloads`, tt.error), void((0, pL.s)(tt.error) || (null === (mt = tt.header) || void 0 === mt ? void 0 : mt.lastError) === Zh.F.CoreBusy || (0, DL.reportStoppedCore)(tt, pt, bt, {
-        memoryDetails: Rt,
-        memoryStep: kt
+        }(), dr, Rr) : NR.ceilingMayRefuse(dr, Rr),
+        Xr = dr > 0 && !gr && Pn() && !(0, BZ.d)() ? (0, Om.o)() : void 0;
+      var nr;
+      if (HS(), (0, BZ.d)()) return pX.releaseNow(), console.warn(`${Ud} the session stopped at ${rr.site} as the page reloads`, rr.error), void((0, gm.A)(rr.error) || (null === (nr = rr.header) || void 0 === nr ? void 0 : nr.lastError) === so.N.CoreBusy || (0, bm.reportStoppedCore)(rr, Wr, Zr, {
+        memoryDetails: xr,
+        memoryStep: Xr
       }));
-      (0, DL.showCrash)(tt, pt, bt, {
-        memoryDetails: Rt,
-        memoryStep: kt
+      (0, bm.showCrash)(rr, Wr, Zr, {
+        memoryDetails: xr,
+        memoryStep: Xr
       })
     }
 
-    function bT(tt) {
-      var pt, ht;
+    function yS(rr) {
+      var Wr, or;
       let {
-        text: Lt,
-        reload: Rt,
-        stillBlocked: At
-      } = tt;
-      if (ce) return;
-      ce = !0, se.done(), (0, sL.db)(), null === (pt = zG) || void 0 === pt || pt.abort(), zG = null, uA.d.release();
-      const bt = xe ? null !== (ht = Lt.cancel) && void 0 !== ht ? ht : "general:back" : null;
-      !async function(tt, pt, ht) {
-        let Lt = tt;
-        for (; await lp(Lt) && pt;) {
-          if (null === ht || Kh(!1) || Kh(!0)) return void(0, Tp.g)();
-          Lt = ht
+        text: mr,
+        reload: xr,
+        stillBlocked: Vr
+      } = rr;
+      if (aX) return;
+      aX = !0, dX.done(), (0, Jm.cb)(), null === (Wr = Qg) || void 0 === Wr || Wr.abort(), Qg = null, rZ.e.release();
+      const Zr = KX ? null !== (or = mr.cancel) && void 0 !== or ? or : "general:back" : null;
+      !async function(rr, Wr, or) {
+        let mr = rr;
+        for (; await GW(mr) && Wr;) {
+          if (null === or || ao(!1) || ao(!0)) return void(0, pW.f)();
+          mr = or
         }
-        xe && (0, Tp.f)("/")
+        KX && (0, pW.c)("/")
       }({
-        ...Lt,
-        cancel: bt
-      }, Rt, null === At ? null : {
-        ...At,
-        cancel: bt
+        ...mr,
+        cancel: Zr
+      }, xr, null === Vr ? null : {
+        ...Vr,
+        cancel: Zr
       })
     }
 
-    function UT(tt, pt) {
-      const ht = performance.now();
-      return !(ht - oG[tt] < AU) && (oG[tt] = ht, console.warn(`${xb} ${pt}`), !0)
+    function iS(rr, Wr) {
+      const or = performance.now();
+      return !(or - sR[rr] < kd) && (sR[rr] = or, console.warn(`${Ud} ${Wr}`), !0)
     }
 
-    function GT(tt) {
+    function PS(rr) {
       const {
-        input: pt,
-        net: ht,
-        worker: Lt
-      } = tt.rings, Rt = tt.optionsDropped, At = pt.dropped + Rt + ht.dropped + Lt.dropped + QG;
-      At !== IG && UT("dropped", `${At} records dropped so far (input ${pt.dropped}, options ${Rt}, net ${ht.dropped}, worker ${Lt.dropped}, net-out ${QG})`) && (IG = At)
+        input: Wr,
+        net: or,
+        worker: mr
+      } = rr.rings, xr = rr.optionsDropped, Vr = Wr.dropped + xr + or.dropped + mr.dropped + iR;
+      Vr !== yR && iS("dropped", `${Vr} records dropped so far (input ${Wr.dropped}, options ${xr}, net ${or.dropped}, worker ${mr.dropped}, net-out ${iR})`) && (yR = Vr)
     }
 
-    function eT() {
-      var tt, pt;
-      const ht = (0, XL.c)();
-      if (null === ht) return null;
-      const Lt = (0, nL.o)(ht);
+    function jS() {
+      var rr, Wr;
+      const or = (0, Mm.c)();
+      if (null === or) return null;
+      const mr = (0, ym.e)(or);
       return {
-        ...Lt,
-        horizontal: Math.min(Lt.horizontal, null !== (tt = null === (pt = vU) || void 0 === pt ? void 0 : pt.shedDistanceInUse()) && void 0 !== tt ? tt : 1 / 0)
+        ...mr,
+        horizontal: Math.min(mr.horizontal, null !== (rr = null === (Wr = BR) || void 0 === Wr ? void 0 : Wr.shedDistanceInUse()) && void 0 !== rr ? rr : 1 / 0)
       }
     }
-    const kT = new WeakSet;
+    const rE = new WeakSet;
 
-    function mT(tt) {
-      var pt, ht;
+    function WE(rr) {
+      var Wr, or;
       return {
-        samples: pe ? Te : null,
-        sunShadows: tt,
-        renderDistance: null !== (pt = null === (ht = eT()) || void 0 === ht ? void 0 : ht.horizontal) && void 0 !== pt ? pt : null
-      }
-    }
-
-    function TT(tt) {
-      lG = tt, (0, sL.S)()
-    }
-
-    function OT() {
-      var tt, pt, ht;
-      const Lt = eT();
-      return {
-        ...null === (tt = vU) || void 0 === tt ? void 0 : tt.pageKillSnapshot(),
-        renderDistance: null !== (pt = null === Lt || void 0 === Lt ? void 0 : Lt.horizontal) && void 0 !== pt ? pt : null,
-        renderDistanceVertical: null !== (ht = null === Lt || void 0 === Lt ? void 0 : Lt.vertical) && void 0 !== ht ? ht : null,
-        chunkCap: yU,
-        budgetBasis: NU,
-        renderBackend: (0, wA.A)(),
-        adPreload: XG,
-        ...(0, dL.b)(lG)
+        samples: wg ? Mg : null,
+        sunShadows: rr,
+        renderDistance: null !== (Wr = null === (or = jS()) || void 0 === or ? void 0 : or.horizontal) && void 0 !== Wr ? Wr : null
       }
     }
 
-    function rT() {
-      var tt, pt, ht, Lt;
-      if (null === vU) return {};
-      const Rt = null !== (tt = null === (pt = Oe) || void 0 === pt ? void 0 : pt.canvas) && void 0 !== tt ? tt : null;
+    function oE(rr) {
+      xg = rr, (0, Jm.W)()
+    }
+
+    function mE() {
+      var rr, Wr, or;
+      const mr = jS();
       return {
-        ...vU.pageKillSnapshot(),
-        renderBackend: (0, wA.A)(),
-        canvasW: null !== (ht = null === Rt || void 0 === Rt ? void 0 : Rt.width) && void 0 !== ht ? ht : null,
-        canvasH: null !== (Lt = null === Rt || void 0 === Rt ? void 0 : Rt.height) && void 0 !== Lt ? Lt : null,
-        canvasMP: null === Rt ? null : Math.round(Rt.width * Rt.height / 1e5) / 10,
+        ...null === (rr = BR) || void 0 === rr ? void 0 : rr.pageKillSnapshot(),
+        renderDistance: null !== (Wr = null === mr || void 0 === mr ? void 0 : mr.horizontal) && void 0 !== Wr ? Wr : null,
+        renderDistanceVertical: null !== (or = null === mr || void 0 === mr ? void 0 : mr.vertical) && void 0 !== or ? or : null,
+        chunkCap: UR,
+        budgetBasis: zR,
+        renderBackend: (0, BZ.L)(),
+        adPreload: Vg,
+        ...hX > 0 && {
+          coreRecycles: hX
+        },
+        ...(0, qm.e)(xg)
+      }
+    }
+
+    function xE() {
+      var rr, Wr, or, mr;
+      if (null === BR) return OX ? function() {
+        const rr = new bZ.c(null, {
+            storedChunks: () => 0,
+            gpuBytes: () => FX,
+            jsHeapBytes: bZ.k,
+            jsHeapFloorBytes: (0, bZ.i)((0, Tm.b)())
+          }),
+          Wr = (0, MW.U)() ? (0, MW.v)().buffer.byteLength : 0;
+        return rr.read(Wr), {
+          wasmMainMiB: Math.round(Wr / 1048576 * 10) / 10,
+          wasmWorkersMiB: 0,
+          coreRecycles: hX,
+          ...rr.snapshot(),
+          renderBackend: (0, BZ.L)(),
+          dpr: window.devicePixelRatio
+        }
+      }() : {};
+      const xr = null !== (rr = null === (Wr = Jg) || void 0 === Wr ? void 0 : Wr.canvas) && void 0 !== rr ? rr : null;
+      return {
+        ...BR.pageKillSnapshot(),
+        renderBackend: (0, BZ.L)(),
+        canvasW: null !== (or = null === xr || void 0 === xr ? void 0 : xr.width) && void 0 !== or ? or : null,
+        canvasH: null !== (mr = null === xr || void 0 === xr ? void 0 : xr.height) && void 0 !== mr ? mr : null,
+        canvasMP: null === xr ? null : Math.round(xr.width * xr.height / 1e5) / 10,
         dpr: window.devicePixelRatio,
-        msaa: null === Rt ? null : Te
+        msaa: null === xr ? null : Mg,
+        ...hX > 0 && {
+          coreRecycles: hX
+        }
       }
     }
 
-    function fT(tt) {
-      var pt;
-      console.info(`${xb} wasm memory at the session's end`, tt.details());
+    function VE(rr) {
+      var Wr;
+      console.info(`${Ud} wasm memory at the session's end`, rr.details());
       const {
-        wasmMainMiB: ht,
-        wasmWorkersMiB: Lt,
-        peakStoredChunks: Rt
-      } = tt.pageKillSnapshot(), At = navigator.deviceMemory;
-      (0, qh.logClientMeasurement)("wasm_memory_end", {
-        wasmMainMiB: ht,
-        wasmWorkersMiB: Lt,
-        peakStoredChunks: Rt
+        wasmMainMiB: or,
+        wasmWorkersMiB: mr,
+        peakStoredChunks: xr
+      } = rr.pageKillSnapshot(), Vr = navigator.deviceMemory;
+      (0, zr.logClientMeasurement)("wasm_memory_end", {
+        wasmMainMiB: or,
+        wasmWorkersMiB: mr,
+        peakStoredChunks: xr
       }, {
         client: "wasm",
-        renderBackend: null !== (pt = (0, wA.A)()) && void 0 !== pt ? pt : "none",
-        os: (0, WL.getOperatingSystem)(),
-        deviceMemory: String(null !== At && void 0 !== At ? At : "unreported")
+        renderBackend: null !== (Wr = (0, BZ.L)()) && void 0 !== Wr ? Wr : "none",
+        os: (0, Hm.getOperatingSystem)(),
+        deviceMemory: String(null !== Vr && void 0 !== Vr ? Vr : "unreported")
       })
     }
 
-    function KT(tt, pt) {
-      if (!tt.isStopped) try {
-        pt()
-      } catch (ht) {
-        tt.crash(RL.B, ht)
+    function ZE() {
+      null !== BR && (BR.refreshStats(), VE(BR))
+    }
+
+    function dE(rr, Wr) {
+      if (!rr.isStopped) try {
+        Wr()
+      } catch (or) {
+        rr.crash(Sm.x, or)
       }
     }
 
-    function iT() {
-      return PU ??= ht.e(93).then((() => ht(58800))).catch((tt => {
-        throw PU = null, tt
-      })), PU
+    function RE() {
+      return XR ??= or.e(96).then((() => or(54275))).catch((rr => {
+        throw XR = null, rr
+      })), XR
     }
-    async function qT() {
+    async function gE() {
       const {
-        createWorldgenWorker: tt,
-        worldgenWorkerReady: pt
-      } = await iT();
-      return await pt(), tt
+        createWorldgenWorker: rr,
+        worldgenWorkerReady: Wr
+      } = await RE();
+      return await Wr(), rr
     }
 
-    function oT(tt) {
-      var pt;
-      null === (pt = PU) || void 0 === pt || pt.then(tt, (() => {}))
+    function XE(rr) {
+      var Wr;
+      null === (Wr = XR) || void 0 === Wr || Wr.then(rr, (() => {}))
     }
-    const IT = {
-      joined: () => MG,
-      halted: () => ze
+    const nE = {
+      joined: () => Wg,
+      halted: () => CX
     };
 
-    function QT() {
-      return performance.now() - Math.max(eG, kG) >= bU
+    function SE() {
+      return performance.now() - Math.max(eR, IR) >= hd
     }
 
-    function YT(tt) {
-      const pt = document.hidden || mG ? "all" : "budget";
-      mG = !0;
-      const ht = Wm(tt, !1, pt);
-      var Lt;
-      ht && (GT(tt), null === (Lt = vU) || void 0 === Lt || Lt.afterFrame());
-      return ht
+    function EE(rr) {
+      const Wr = document.hidden || vR ? "all" : "budget";
+      vR = !0;
+      const or = KS(rr, !1, Wr);
+      var mr;
+      or && (PS(rr), null === (mr = BR) || void 0 === mr || mr.afterFrame());
+      return or
     }
 
-    function BT(tt) {
-      tt.isStopped || 0 === tt.rings.net.cursor || QT() && !YT(tt) || tt.rings.net.cursor > 0 && performance.now() - kG >= bU / 2 && function(tt) {
-        TG ??= setTimeout((() => {
-          TG = null, BT(tt)
-        }), bU)
-      }(tt)
+    function BE(rr) {
+      rr.isStopped || 0 === rr.rings.net.cursor || SE() && !EE(rr) || rr.rings.net.cursor > 0 && performance.now() - IR >= hd / 2 && function(rr) {
+        MR ??= setTimeout((() => {
+          MR = null, BE(rr)
+        }), hd)
+      }(rr)
     }
 
-    function DT(tt, pt) {
-      return async function(tt, pt, ht) {
+    function NE(rr, Wr) {
+      return async function(rr, Wr, or) {
         let {
-          stop: Lt,
-          stillWanted: Rt,
-          beforeReload: At
-        } = ht;
-        const bt = await (0, pA.n)(tt, {
-          stillWanted: Rt,
+          stop: mr,
+          stillWanted: xr,
+          beforeReload: Vr
+        } = or;
+        const Zr = await (0, KV.n)(rr, {
+          stillWanted: xr,
           beforeReload: async () => {
-            Lt(), await Promise.all([(0, DL.flushCrashReports)(Tp.b), null === At || void 0 === At ? void 0 : At()])
+            mr(), await Promise.all([(0, bm.flushCrashReports)(pW.b), null === Vr || void 0 === Vr ? void 0 : Vr()])
           },
-          reload: Tp.g
+          reload: pW.f
         });
-        return bt || pt(), bt
-      }(tt, pt, {
+        return Zr || Wr(), Zr
+      }(rr, Wr, {
         ...arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
-        stop: RT
+        stop: HS
       })
     }
-    let MT = !1;
+    let UE = !1;
 
-    function CT() {
-      return MT = !0, async function(tt, pt, Lt) {
+    function zE() {
+      return UE = !0, async function(rr, Wr, mr) {
         const {
-          gamePackSource: Rt
-        } = await ht.e(140).then((() => ht(45709)));
-        await Im.packStep(tt, ((ht, At) => ht.packForGame(tt, Rt(pt), At, Lt)), Lt)
+          gamePackSource: xr
+        } = await or.e(149).then((() => or(42300)));
+        await RS.packStep(rr, ((or, Vr) => or.packForGame(rr, xr(Wr), Vr, mr)), mr)
       }(...arguments)
     }
 
-    function jT(tt) {
-      ! function(tt, pt) {
-        tt((tt => {
-          null === tt || void 0 === tt || tt.subscribe((tt => {
+    function DE(rr) {
+      ! function(rr, Wr) {
+        rr((rr => {
+          null === rr || void 0 === rr || rr.subscribe((rr => {
             let {
-              pack: ht,
-              gameSource: Lt
-            } = tt;
-            pt(null === Lt || null === ht ? null : {
-              pack: ht,
-              source: "" === Lt ? null : Lt
+              pack: or,
+              gameSource: mr
+            } = rr;
+            Wr(null === mr || null === or ? null : {
+              pack: or,
+              source: "" === mr ? null : mr
             })
           }))
         }))
-      }(im, tt)
+      }(VS, rr)
     }
-    let lT = !1,
-      XT = null,
-      sT = !1,
-      dT = !1;
+    let pE = !1,
+      KE = null,
+      LE = !1,
+      lE = !1;
 
-    function WT() {
-      var tt;
-      lT || (lT = !0, Cp = (tt, pt) => (0, ip.w)(qp.f.get().getCurrentLanguageCode(), tt, pt), hk("play", kp), (0, Tt.m)(new HT), Ut.gameBridge.attach(tp), vT().catch((() => {})), (0, xt.v)((tt => {
-        Qp(tt.setTextHost)
-      })), tt = gT, aG.add(tt), function(tt) {
-        for (const pt of hG) tt(pt);
-        LG.add(tt)
-      }((tt => {
-        PT(uT[tt])
+    function QE() {
+      var rr;
+      pE || (pE = !0, cW = (rr, Wr) => (0, FW.s)(aW.h.get().getCurrentLanguageCode(), rr, Wr), vX("play", zW), (0, Sr.p)(new tE), dr.gameBridge.attach(ZW), wE().catch((() => {})), (0, Pr.s)((rr => {
+        fW(rr.setTextHost)
+      })), rr = CE, Fg.add(rr), function(rr) {
+        for (const Wr of OR) rr(Wr);
+        kR.add(rr)
+      }((rr => {
+        aE(FE[rr])
       })))
     }
-    const uT = {
-      booted: At.k.INITIALISE_NOA,
-      texturesIn: At.k.REGISTRATION,
-      modelsIn: At.k.SETUP_LIFEFORMS
+    const FE = {
+      booted: Vr.m.INITIALISE_NOA,
+      texturesIn: Vr.m.REGISTRATION,
+      modelsIn: Vr.m.SETUP_LIFEFORMS
     };
 
-    function PT(tt) {
-      Gt.m.bm("matchmakeAndPlayStepCompleted", {
-        step: tt,
+    function aE(rr) {
+      Rr.l.Un("matchmakeAndPlayStepCompleted", {
+        step: rr,
         totalSubSteps: 1
       })
     }
 
-    function gT(tt) {
-      if (!sT) return;
+    function CE(rr) {
+      if (!LE) return;
       const {
-        gameNameWithVariation: pt,
-        lobbyName: ht
-      } = (0, Tt.d)();
-      if (tt.code === Lt.c.serverUpdating.code && !(0, Tt.i)()) return (new HT).leaveLive(), void nT(pt, ht);
-      nt.d.leftGame(pt, tt.code), Gt.m.bm("unwantedLeftGame", {
-        reason: FT(tt),
-        requiresRefresh: tt.requiresRefresh,
-        canReconnect: null !== tt.reconnect,
-        automaticallyReconnect: tt.reconnecting,
-        canPlayAgain: tt.canPlayAgain,
-        gameNameWithVariation: pt,
-        lobbyName: ht,
-        leaveCode: tt.code
-      }), (new HT).leaveLive()
+        gameNameWithVariation: Wr,
+        lobbyName: or
+      } = (0, Sr.c)();
+      if (rr.code === mr.b.serverUpdating.code && !(0, Sr.k)()) return (new tE).leaveLive(), void fE(Wr, or);
+      ur.e.leftGame(Wr, rr.code), Rr.l.Un("unwantedLeftGame", {
+        reason: AE(rr),
+        requiresRefresh: rr.requiresRefresh,
+        canReconnect: null !== rr.reconnect,
+        automaticallyReconnect: rr.reconnecting,
+        canPlayAgain: rr.canPlayAgain,
+        gameNameWithVariation: Wr,
+        lobbyName: or,
+        leaveCode: rr.code
+      }), (new tE).leaveLive()
     }
 
-    function FT(tt) {
-      return null !== tt.reasonKey ? {
-        translationKey: tt.reasonKey
-      } : "gameOrPluginKick" === tt.name ? (0, Xp.c)(tt.reason) : `You have disconnected from the server.\n${tt.reason}`
+    function AE(rr) {
+      return null !== rr.reasonKey ? {
+        translationKey: rr.reasonKey
+      } : "gameOrPluginKick" === rr.name ? (0, tW.b)(rr.reason) : `You have disconnected from the server.\n${rr.reason}`
     }
 
-    function nT(tt, pt) {
-      var Lt;
-      Lt = (0, et.x)(tt, pt), Promise.resolve().then((() => ht(1847))).then((tt => {
+    function fE(rr, Wr) {
+      var mr;
+      mr = (0, gr.t)(rr, Wr), Promise.resolve().then((() => or(1806))).then((rr => {
         let {
-          navigatePreserveSearch: pt
-        } = tt;
-        pt(Lt)
-      })).catch((tt => {
-        console.warn("[bloxd-wasm-client] the page's router didn't navigate: loading the page instead", tt), (0, Tp.f)(Lt)
+          navigatePreserveSearch: Wr
+        } = rr;
+        Wr(mr)
+      })).catch((rr => {
+        console.warn("[bloxd-wasm-client] the page's router didn't navigate: loading the page instead", rr), (0, pW.c)(mr)
       }))
     }
 
-    function vT() {
-      return XT ??= Promise.all([ht.e(94), ht.e(98), ht.e(95), ht.e(99), ht.e(96), ht.e(97), ht.e(120), ht.e(346), ht.e(347), ht.e(116), ht.e(232), ht.e(282), ht.e(264), ht.e(60)]).then((() => ht(45658))).then((tt => {
+    function wE() {
+      return KE ??= Promise.all([or.e(97), or.e(101), or.e(98), or.e(100), or.e(102), or.e(99), or.e(119), or.e(308), or.e(309), or.e(118), or.e(290), or.e(278), or.e(123), or.e(61)]).then((() => or(42239))).then((rr => {
         try {
-          tt.attachPlayGameSources()
-        } catch (pt) {
-          throw console.error("[bloxd-wasm-client] the play sources did not attach", pt),
-            function(tt) {
-              jU.then((pt => {
-                null === pt || pt.isStopped || ze ? console.warn(`${xb} the play sources threw as they attached, after the client stopped`, tt) : AT({
-                  site: zb,
-                  error: tt,
+          rr.attachPlayGameSources()
+        } catch (Wr) {
+          throw console.error("[bloxd-wasm-client] the play sources did not attach", Wr),
+            function(rr) {
+              mR.then((Wr => {
+                null === Wr || Wr.isStopped || CX ? console.warn(`${Ud} the play sources threw as they attached, after the client stopped`, rr) : sS({
+                  site: Kd,
+                  error: rr,
                   header: null
-                }, BU)
+                }, Pd)
               }))
-            }(pt), pt
+            }(Wr), Wr
         }
-      }), (tt => {
-        throw XT = null, new xt.d(tt)
-      })), XT
+      }), (rr => {
+        throw KE = null, new Pr.e(rr)
+      })), KE
     }
-    async function ZT(tt, pt) {
-      WT(), MT = !0, sT = !0;
-      let ht = {
-          place: tt.place,
-          matchedAt: tt.matchedAt
+
+    function OE() {
+      const rr = (0, RW.d)().catch((rr => {
+        throw new Pr.e(rr)
+      }));
+      return Promise.all([wE(), rr]).then((() => {}))
+    }
+    async function kE(rr, Wr) {
+      QE(), UE = !0, LE = !0;
+      let or = {
+          place: rr.place,
+          matchedAt: rr.matchedAt
         },
-        bt = tt.place.gameNameWithVariation;
-      const Ut = (0, mt.g)();
-      let Gt = null;
-      const et = await bk({
+        Zr = rr.place.gameNameWithVariation;
+      const dr = (0, nr.f)();
+      let Rr = null;
+      const gr = await uX({
         matchmake: async () => {
-          let pt = ht;
-          if (ht = null, null === pt) {
-            const ht = await tt.rematch();
-            if (ht.isError()) throw Gt = ht.asError().forward(), new Error(ht.asError().message);
-            pt = {
-              place: ht.getValue(),
+          let Wr = or;
+          if (or = null, null === Wr) {
+            const or = await rr.rematch();
+            if (or.isError()) throw Rr = or.asError().forward(), new Error(or.asError().message);
+            Wr = {
+              place: or.getValue(),
               matchedAt: performance.now()
             }
           }
-          bt = pt.place.gameNameWithVariation, await (0, ft.e)();
+          Zr = Wr.place.gameNameWithVariation, await (0, Nr.f)();
           return {
-            target: await (0, Rp.f)(tt.userContext, pt.place, qm(), Ut),
-            matchedAt: pt.matchedAt,
-            freshMs: Rp.e
+            target: await (0, nW.g)(rr.userContext, Wr.place, ZS(), dr),
+            matchedAt: Wr.matchedAt,
+            freshMs: nW.e
           }
         },
-        pageReady: vT,
-        onFailure: (tt, pt) => {
-          null === Gt && function(tt, pt) {
-            se.done(), (0, DL.reportPageJoinFailure)(tt, BU, pt)
-          }(tt, {
-            sinceJoinStartMs: pt,
-            game: bt
+        pageReady: OE,
+        onFailure: (rr, Wr) => {
+          null === Rr && function(rr, Wr) {
+            dX.done(), (0, bm.reportPageJoinFailure)(rr, Pd, Wr)
+          }(rr, {
+            sinceJoinStartMs: Wr,
+            game: Zr
           })
         },
         rejoin: () => () => {},
-        invalidateTrafficCode: () => tt.userContext.invalidateTrafficCode(),
-        signal: pt
+        invalidateTrafficCode: () => rr.userContext.invalidateTrafficCode(),
+        signal: Wr
       });
-      switch (et.kind) {
+      switch (gr.kind) {
         case "joined":
-          if (Ut) {
+          if (dr) {
             setTimeout((() => {
-              ut.ready()
+              Ir.ready()
             }), 0);
             const {
-              game: tt
-            } = et;
-            (0, mt.q)((() => {
-              tt.endJoinAd() && ((0, rt.w)(), ut.adEnded())
+              game: rr
+            } = gr;
+            (0, nr.s)((() => {
+              rr.endJoinAd() && ((0, Br.z)(), Ir.adEnded())
             }))
           }
-          return dT || (dT = !0, (0, gt.c)()), sT ? (PT(At.k.CONNECT_TO_GAME_SERVER), PT(At.k.SHADER_PACK), function() {
-            var tt, pt;
-            return null !== (tt = null === (pt = pG) || void 0 === pt ? void 0 : pt.runsInJoinedGame()) && void 0 !== tt && tt
-          }() && (0, Pt.reportShaderPackSession)(tt.userContext, bt).catch((tt => {
-            console.error("Failed to report the shader pack session", tt)
+          return lE || (lE = !0, qr.g.setItem(Mr.xb, qr.g.getItem(Mr.xb) + 1), (0, Jr.is99NightsCrazyGamesBundle)() && qr.g.setItem(Mr.ub, qr.g.getItem(Mr.ub) + 1)), LE ? (aE(Vr.m.CONNECT_TO_GAME_SERVER), aE(Vr.m.SHADER_PACK), function() {
+            var rr, Wr;
+            return null !== (rr = null === (Wr = wR) || void 0 === Wr ? void 0 : Wr.runsInJoinedGame()) && void 0 !== rr && rr
+          }() && (0, vr.reportShaderPackSession)(rr.userContext, Zr).catch((rr => {
+            console.error("Failed to report the shader pack session", rr)
           })), function() {
-            const tt = function() {
-              var tt, pt;
-              return null !== (tt = null === (pt = pG) || void 0 === pt ? void 0 : pt.couldntRunInJoinedGame()) && void 0 !== tt ? tt : null
+            const rr = function() {
+              var rr, Wr;
+              return null !== (rr = null === (Wr = wR) || void 0 === Wr ? void 0 : Wr.couldntRunInJoinedGame()) && void 0 !== rr ? rr : null
             }();
-            null !== tt && (0, Pt.reportShaderPackCouldntRun)(tt)
-          }(), Rt.d.value(void 0)) : xT("The server ended the game as it joined");
+            null !== rr && (0, vr.reportShaderPackCouldntRun)(rr)
+          }(), xr.b.value(void 0)) : GE("The server ended the game as it joined");
         case "failed":
-          if (!et.reloading) {
-            if (null !== Gt) return Gt;
-            if ((et.error instanceof hp.m || et.error instanceof hp.e) && et.error.code === Lt.c.serverUpdating.code) {
-              if (pt.aborted) return xT("Left the game while it loaded");
+          if (!gr.reloading) {
+            if (null !== Rr) return Rr;
+            if ((gr.error instanceof gW.q || gr.error instanceof gW.e) && gr.error.code === mr.b.serverUpdating.code) {
+              if (Wr.aborted) return GE("Left the game while it loaded");
               const {
-                gameNameWithVariation: tt,
-                lobbyName: ht
-              } = (0, Tt.d)();
-              return nT(tt, ht), xT("The server is updating")
+                gameNameWithVariation: rr,
+                lobbyName: or
+              } = (0, Sr.c)();
+              return fE(rr, or), GE("The server is updating")
             }
-            return et.error instanceof mp.e ? Rt.d.errorWithCode(et.error.messageKey, At.k.SHADER_PACK, {
+            return gr.error instanceof DW.b ? xr.b.errorWithCode(gr.error.messageKey, Vr.m.SHADER_PACK, {
               severity: "medium"
-            }) : Rt.d.errorWithCode(function(tt) {
-              if (tt instanceof hp.x || tt instanceof yt.i) return tt.message;
-              if (yT(tt)) return (0, pp.i)(tt.code, tt.serverText);
-              return pp.d
-            }(et.error), At.k.CONNECT_TO_GAME_SERVER, {
-              error: NT(et.error) ? et.error : void 0,
-              severity: wT(et.error),
-              gameServerUnreachable: (0, Lp.b)(et.error),
-              joinFailure: (0, Lp.j)(et.error),
-              rematch: (0, vt.c)(et.error),
-              gameRefused: (0, Zt.d)(et.error)
+            }) : xr.b.errorWithCode(function(rr) {
+              if (rr instanceof gW.z || rr instanceof sr.e) return rr.message;
+              if (hE(rr)) return (0, dW.i)(rr.code, rr.serverText);
+              return dW.e
+            }(gr.error), Vr.m.CONNECT_TO_GAME_SERVER, {
+              error: cE(gr.error) ? gr.error : void 0,
+              severity: bE(gr.error),
+              gameServerUnreachable: (0, XW.b)(gr.error),
+              joinFailure: (0, XW.h)(gr.error),
+              rematch: (0, Tr.d)(gr.error),
+              gameRefused: (0, Yr.d)(gr.error)
             })
           }
-          return xT("Reloading into the new build");
+          return GE("Reloading into the new build");
         case "stopped":
-          return xT("The game client stopped, and shows why");
-        case "pA":
-          return xT("Left the game while it loaded")
+          return GE("The game client stopped, and shows why");
+        case "uW":
+          return GE("Left the game while it loaded")
       }
     }
 
-    function yT(tt) {
-      return tt instanceof hp.m || tt instanceof hp.e && "attach" !== tt.stage
+    function hE(rr) {
+      return rr instanceof gW.q || rr instanceof gW.e && "attach" !== rr.stage
     }
 
-    function NT(tt) {
-      return !(tt instanceof hp.x) && !yT(tt) && void 0 === (0, Lp.b)(tt)
+    function cE(rr) {
+      return !(rr instanceof gW.z) && !hE(rr) && void 0 === (0, XW.b)(rr)
     }
 
-    function wT(tt) {
-      return yT(tt) ? tt instanceof hp.e && (0, pp.e)(tt.code).requiresRefresh ? "medium" : "low" : NT(tt) || tt instanceof hp.x ? "medium" : "low"
+    function bE(rr) {
+      return hE(rr) ? rr instanceof gW.e && (0, dW.g)(rr.code).requiresRefresh ? "medium" : "low" : cE(rr) || rr instanceof gW.z ? "medium" : "low"
     }
 
-    function xT(tt) {
-      return Rt.d.errorWithCode(tt, At.k.CONNECT_TO_GAME_SERVER, {
+    function GE(rr) {
+      return xr.b.errorWithCode(rr, Vr.m.CONNECT_TO_GAME_SERVER, {
         severity: "low",
-        pA: !0
+        uW: !0
       })
     }
-    class HT {
-      leave(tt) {
-        if ((0, Nt.e)()) {
-          var pt, ht;
-          if ((0, bt.b)()) return;
-          (0, Ot.b)(!0 === (null === (pt = (0, Nt.m)()) || void 0 === pt || null === (ht = pt.currentViewer) || void 0 === ht ? void 0 : ht.unsavedChanges), tt)
+    class tE {
+      leave(rr) {
+        if ((0, yr.c)()) {
+          var Wr, or;
+          if ((0, Zr.c)()) return;
+          (0, Er.e)(!0 === (null === (Wr = (0, yr.i)()) || void 0 === Wr || null === (or = Wr.currentViewer) || void 0 === or ? void 0 : or.unsavedChanges), rr)
         } else this.leaveLive()
       }
       leaveLive() {
-        var tt;
-        MT && (null === (tt = qm()) || void 0 === tt || tt.endGamePack());
-        if (!sT) return;
-        sT = !1, (0, Ft.f)();
+        var rr;
+        UE && (null === (rr = ZS()) || void 0 === rr || rr.endGamePack());
+        if (!LE) return;
+        LE = !1, (0, Hr.h)();
         try {
-          var pt;
-          null === (pt = (0, xt.t)()) || void 0 === pt || pt.clearWasmCameraScreen()
-        } catch (Lt) {
-          console.error("[bloxd-wasm-client] the camera screen didn't clear", Lt)
+          var Wr;
+          null === (Wr = (0, Pr.q)()) || void 0 === Wr || Wr.clearWasmCameraScreen()
+        } catch (mr) {
+          console.error("[bloxd-wasm-client] the camera screen didn't clear", mr)
         }
         const {
-          gameNameWithVariation: ht
-        } = (0, Tt.d)();
+          gameNameWithVariation: or
+        } = (0, Sr.c)();
         try {
-          Yk()
+          Rn()
         } finally {
-          (0, Tt.n)({
+          (0, Sr.q)({
             websocketUrl: null
-          }), Gt.m.bm("leaveGame", {
-            gameNameWithVariation: ht
-          }), (0, kt.K)()
+          }), Rr.l.Un("leaveGame", {
+            gameNameWithVariation: or
+          }), (0, Xr.P)(), uS(yr.c)
         }
       }
       isReplay() {
-        return (0, Nt.e)()
+        return (0, yr.c)()
       }
     }
   },
-  45610: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => Rt,
-      c: () => Lt,
-      d: () => Ut,
-      e: () => bt
+  42142: (rr, Wr, or) => {
+    or.d(Wr, {
+      c: () => xr,
+      g: () => mr,
+      j: () => dr,
+      k: () => Zr
     });
-    const Lt = 12e4,
-      Rt = 3e4,
-      At = {
+    const mr = 12e4,
+      xr = 3e4,
+      Vr = {
         hidden: () => "undefined" !== typeof document && document.hidden,
-        listen: tt => "undefined" === typeof document ? () => {} : (document.addEventListener("visibilitychange", tt), () => {
-          document.removeEventListener("visibilitychange", tt)
+        listen: rr => "undefined" === typeof document ? () => {} : (document.addEventListener("visibilitychange", rr), () => {
+          document.removeEventListener("visibilitychange", rr)
         })
       };
 
-    function bt(tt) {
-      return `it sent no start within ${Math.round(tt)} ms`
+    function Zr(rr) {
+      return `it sent no start within ${Math.round(rr)} ms`
     }
-    class Ut {
-      constructor(tt, pt) {
-        let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => performance.now(),
-          Lt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : At;
-        this.timeoutMs = tt, this.onTimeout = pt, this.now = ht, this.visibility = Lt, this.timer = null, this.counted = 0, this.step = null, this.unlisten = void 0, this.unlisten = Lt.listen((() => {
+    class dr {
+      constructor(rr, Wr) {
+        let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => performance.now(),
+          mr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Vr;
+        this.timeoutMs = rr, this.onTimeout = Wr, this.now = or, this.visibility = mr, this.timer = null, this.counted = 0, this.step = null, this.unlisten = void 0, this.unlisten = mr.listen((() => {
           this.onVisibility()
-        })), Lt.hidden() || this.next()
+        })), mr.hidden() || this.next()
       }
       cancel() {
         this.pause(), this.unlisten()
@@ -9548,213 +10155,47 @@ export const modules = {
         this.visibility.hidden() ? (this.counted += this.credit(), this.pause()) : null === this.timer && this.next()
       }
       credit() {
-        const tt = this.step;
-        return null === tt ? 0 : Math.min(this.now() - tt.at, tt.ms)
+        const rr = this.step;
+        return null === rr ? 0 : Math.min(this.now() - rr.at, rr.ms)
       }
       pause() {
         null !== this.timer && (clearTimeout(this.timer), this.timer = null), this.step = null
       }
       next() {
-        const tt = this.timeoutMs - this.counted;
-        if (tt <= 0) return void this.arm(1e3, (() => {
+        const rr = this.timeoutMs - this.counted;
+        if (rr <= 0) return void this.arm(1e3, (() => {
           this.cancel(), this.onTimeout(this.counted)
         }));
-        const pt = Math.min(tt, 5e3);
+        const Wr = Math.min(rr, 5e3);
         this.step = {
           at: this.now(),
-          ms: pt
-        }, this.arm(pt, (() => {
+          ms: Wr
+        }, this.arm(Wr, (() => {
           this.counted += this.credit(), this.step = null, this.next()
         }))
       }
-      arm(tt, pt) {
+      arm(rr, Wr) {
         this.timer = setTimeout((() => {
-          this.timer = null, pt()
-        }), tt)
+          this.timer = null, Wr()
+        }), rr)
       }
     }
   },
-  44235: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => Ut
+  37284: (rr, Wr, or) => {
+    or.d(Wr, {
+      c: () => xr
     });
-    var Lt = ht(432),
-      Rt = ht(741);
-    const At = new Set(["bingo", "buildAFactory2", "classic", "greenville", "testGym"]),
-      bt = new Set(["creativeFlat", "skyGrid"]);
+    var mr = or(860);
 
-    function Ut(tt) {
-      const pt = (0, Lt.gc)(tt);
-      return "greenville" === pt ? !(0, Lt._b)(tt) : "classic" !== pt ? At.has(pt) : !(0, Rt.j)(tt) && !bt.has((0, Lt._b)(tt))
+    function xr(rr) {
+      return [Math.max(mr.c.maxChunkHorizAddDistance, rr[0]), Math.max(mr.c.maxChunkVertAddDistance, rr[1])]
     }
   },
-  41916: (tt, pt, ht) => {
-    function Lt(tt) {
-      return "string" !== typeof tt || 2 !== tt.length && ":" !== tt[2] ? null : tt[0] + tt[1]
-    }
-    ht.d(pt, {
-      A: () => Gt,
-      E: () => ot,
-      G: () => it,
-      b: () => qt,
-      f: () => lt,
-      g: () => Ct,
-      h: () => st,
-      i: () => Wt,
-      l: () => Ut,
-      n: () => bt,
-      o: () => At,
-      s: () => Xt,
-      w: () => jt
+  42078: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => mr
     });
-    const Rt = ["op:ytInitialPlayerResponse.adPlacements", "op:ytInitialPlayerResponse.playerAds", "op:ytInitialPlayerResponse.adSlots", "op:playerResponse.adPlacements", "op:playerResponse.playerAds", "op:playerResponse.adSlots"];
-
-    function At(tt) {
-      if (function(tt) {
-          for (let pt = 0; pt < Rt.length; pt++)
-            if (tt === Rt[pt]) return !0;
-          return !1
-        }(tt)) return !1;
-      const pt = Lt(tt);
-      return "op" === pt || "ep" === pt || "wi" === pt || "pp" === pt || "fp:call" === tt || "fp:t" === tt
-    }
-
-    function bt(tt) {
-      return "fp" === Lt(tt) && !At(tt)
-    }
-
-    function Ut(tt) {
-      if ("string" !== typeof tt) return !1;
-      return "o" === tt[0] && "p" === tt[1] && (2 === tt.length || ":" === tt[2]) || "fp:call" === tt || "2" === tt || "t" === tt || "a" === tt
-    }
-
-    function Gt(tt, pt) {
-      return `~${function(tt){return tt.length<2?tt:":"===tt[1]?tt[0]:tt[0]+tt[1]}(pt)}~${tt}`
-    }
-    const et = 200;
-
-    function kt(tt) {
-      let pt = tt.length - 1;
-      for (let ht = 0; ht < 2; ht++) {
-        const ht = pt;
-        for (; pt >= 0 && tt[pt] >= "0" && tt[pt] <= "9";) pt--;
-        if (pt < 0 || pt === ht || ":" !== tt[pt]) return -1;
-        pt--
-      }
-      return pt + 1
-    }
-
-    function mt(tt) {
-      return "unknown" === tt || kt(tt) >= 0
-    }
-
-    function Tt(tt, pt) {
-      return tt[pt] >= "\ud800" && tt[pt] <= "\udbff" && pt + 1 < tt.length && tt[pt + 1] >= "\udc00" && tt[pt + 1] <= "\udfff" ? 2 : 1
-    }
-
-    function Ot(tt, pt, ht) {
-      return 2 === ht ? 4 : tt[pt] <= "\x7f" ? 1 : tt[pt] <= "\u07ff" ? 2 : 3
-    }
-
-    function rt(tt, pt, ht) {
-      let Lt = 0;
-      for (; Lt < pt;) {
-        const pt = Tt(tt, Lt),
-          Rt = Ot(tt, Lt, pt);
-        if (Rt > ht) break;
-        ht -= Rt, Lt += pt
-      }
-      return Lt
-    }
-
-    function ft(tt, pt) {
-      let ht = pt + 8;
-      if (pt < tt.length && "-" === tt[pt]) ht = pt + 1;
-      else
-        for (let Lt = pt; Lt < ht; Lt++)
-          if (Lt >= tt.length || !(tt[Lt] >= "0" && tt[Lt] <= "9" || tt[Lt] >= "a" && tt[Lt] <= "f")) return -1;
-      return ht < tt.length && " " === tt[ht] ? ht + 1 : -1
-    }
-
-    function Kt(tt, pt) {
-      const ht = ft(tt, pt),
-        Lt = ht < 0 ? -1 : ft(tt, ht);
-      return Lt < 0 ? null : {
-        script: ht,
-        where: Lt
-      }
-    }
-
-    function it(tt) {
-      let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1 / 0;
-      if ("string" !== typeof tt) return "t";
-      const ht = Kt(tt, 0);
-      if (null === ht || tt.length - ht.where > et) return "t";
-      let Lt = "";
-      for (let et = ht.where; et < tt.length; et++) Lt += tt[et];
-      if (!mt(Lt)) return "t";
-      let Rt = 2;
-      for (let et = 0; et < tt.length;) {
-        const pt = Tt(tt, et);
-        Rt += Ot(tt, et, pt), et += pt
-      }
-      if (Rt <= pt) return `t ${tt}`;
-      const At = kt(tt),
-        bt = pt - 2 - (tt.length - At);
-      if (bt < ht.where) return "t";
-      const Ut = rt(tt, At, bt);
-      let Gt = "t ";
-      for (let et = 0; et < Ut; et++) Gt += tt[et];
-      for (let et = At; et < tt.length; et++) Gt += tt[et];
-      return Gt
-    }
-    const qt = 62;
-
-    function ot(tt) {
-      let pt = "so:";
-      const ht = rt(tt, tt.length, qt - pt.length);
-      for (let Lt = 0; Lt < ht; Lt++) pt += tt[Lt];
-      return pt
-    }
-    const It = "BABYLON ",
-      Qt = "DECODE ",
-      Yt = "BABYLON@ ",
-      Bt = "BABYLON~ ",
-      Dt = "BABYLON~@ ",
-      Mt = "BABYLON+ ";
-
-    function Ct(tt) {
-      return ot(It + tt)
-    }
-
-    function jt(tt) {
-      return ot(Bt + tt)
-    }
-
-    function lt(tt, pt) {
-      return ot(Yt + tt + " " + pt)
-    }
-
-    function Xt(tt, pt) {
-      return ot(Dt + tt + " " + pt)
-    }
-
-    function st(tt) {
-      return ot(Qt + tt)
-    }
-    const dt = ["1", "2+", "10+", "100+", "1000+"];
-
-    function Wt(tt, pt) {
-      return ot(Mt + tt + " " + function(tt) {
-        return dt[tt >= 1e3 ? 4 : tt >= 100 ? 3 : tt >= 10 ? 2 : tt >= 2 ? 1 : 0]
-      }(pt))
-    }
-  },
-  45537: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => Lt
-    });
-    const Lt = {
+    const mr = {
       roomsPerServerMax: 30,
       timeForPlayerToConnect: 3e4,
       seatReservationSeconds: 15,
@@ -9777,52 +10218,7 @@ export const modules = {
       minNotDrainingShareToSkipDrainingLobbies: .5,
       drainingSessionLobbyFillMs: 3e5
     }
-  },
-  43024: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => At
-    });
-    var Lt = ht(3042);
-    const Rt = ["none", "idle", "now"];
-
-    function At() {
-      const tt = () => (0, Lt.y)();
-      return {
-        memoryBytes: () => (0, Lt.o)().buffer.byteLength,
-        reserveUpFront: pt => tt().Hm(pt),
-        reserveAhead: pt => tt().xm(pt),
-        setCeiling: pt => {
-          tt().Vm(pt)
-        },
-        lowWater: () => Rt[tt().wm()] ?? "none",
-        stats: () => function(tt) {
-          const pt = new Uint32Array((0, Lt.o)().buffer, tt, 17),
-            ht = tt => pt[tt] ?? 0,
-            Rt = tt => ({
-              upFront: ht(tt),
-              ahead: ht(tt + 1),
-              onDemandInFrame: ht(tt + 2),
-              onDemand: ht(tt + 3)
-            });
-          return {
-            memoryBytes: ht(0),
-            initialBytes: ht(1),
-            liveBytes: ht(2),
-            peakLiveBytes: ht(3),
-            headroomBytes: ht(4),
-            unusedBytes: ht(5),
-            ceilingBytes: ht(6),
-            reservesRefused: ht(7),
-            grows: Rt(8),
-            grownBytes: Rt(12),
-            allocationsRefused: ht(16)
-          }
-        }(tt().zm()),
-        takeBallast: () => tt().am(),
-        takePressure: () => tt().Em()
-      }
-    }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const rr in modules) Object.freeze(modules[rr]);

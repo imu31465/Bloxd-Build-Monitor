@@ -1,608 +1,1126 @@
 export const id = 309;
 export const ids = [309];
 export const modules = {
-  45848: (tt, pt, ht) => {
-    ht.d(pt, {
-      noaDevTools: () => mt
+  41956: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Rr,
+      d: () => dr,
+      h: () => Zr
     });
-    var Lt = ht(41615),
-      Rt = ht(41595),
-      At = ht(3028),
-      bt = ht(2169),
-      Ut = ht(45648);
+    var mr = or(41960),
+      xr = or(6995),
+      Vr = or(41963);
 
-    function Gt(tt) {
-      const {
-        Wm: pt
-      } = tt, ht = pt.engine, Lt = {
-        width: ht.getRenderWidth(),
-        height: ht.getRenderHeight()
-      };
-      return {
-        canvas: ht.getRenderingCanvas(),
-        maxTextureSize: ht.getCaps().maxTextureSize,
-        lm: () => !tt.um,
-        resize: (tt, pt) => {
-          ht.setSize(tt, pt)
-        },
-        restoreSize: () => {
-          ht.setSize(Lt.width, Lt.height), pt.resize()
-        },
-        onFrameDrawn: ht => {
-          const Lt = () => {
-            pt.JC && ht()
-          };
-          return tt.on("afterRender", Lt), () => {
-            tt.off("afterRender", Lt)
+    function Zr(rr) {
+      return rr.payloadKind === xr.Ac.Msgpack ? (0, mr.d)(rr.payload) : void 0
+    }
+
+    function dr(rr, Wr) {
+      if (Wr.payloadKind === xr.Ac.Bytes || Wr.payloadKind === xr.Ac.MsgpackBin) return (0, Vr.c)(rr, Wr.payload)
+    }
+
+    function Rr(rr) {
+      return null !== rr && "object" === typeof rr
+    }
+  },
+  41967: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => nr,
+      f: () => Sr,
+      i: () => Er,
+      m: () => Xr,
+      n: () => Ur
+    });
+    var mr = or(6995),
+      xr = or(39841);
+    const Vr = new Map,
+      Zr = new Set,
+      dr = new Set;
+    let Rr = 0,
+      gr = 0;
+
+    function Xr(rr, Wr) {
+      let or = Vr.get(rr);
+      return or || (or = new Set, Vr.set(rr, or)), or.add(Wr), () => {
+        or.delete(Wr)
+      }
+    }
+
+    function nr() {
+      return 0 !== Rr
+    }
+
+    function Sr(rr) {
+      return Zr.add(rr), () => {
+        Zr.delete(rr)
+      }
+    }
+
+    function Er(rr) {
+      return dr.add(rr), () => {
+        dr.delete(rr)
+      }
+    }
+    const Br = "A raw message listener threw";
+
+    function Nr(rr) {
+      let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Zr;
+      for (const mr of Wr) try {
+        mr()
+      } catch (or) {
+        rr ? (0, xr.n)(or, Br) : console.error(Br, or)
+      }
+    }
+    const Ur = {
+      fire: function(rr) {
+        if ("connection" === rr.type) {
+          const Wr = rr.phase === mr.H.Activated && rr.conn !== Rr && rr.conn > gr,
+            or = (rr.phase === mr.H.Left || rr.phase === mr.H.Closed) && rr.conn === Rr;
+          return void(Wr || or ? (Rr = Wr ? rr.conn : 0, Nr(!0)) : rr.phase === mr.H.Resumed && 0 !== Rr && rr.conn > gr && (Rr = rr.conn, Nr(!0, dr)))
+        }
+        const Wr = Vr.get(rr.LZ);
+        if (Wr && rr.conn === Rr && 0 !== Rr)
+          for (const mr of Wr) try {
+            mr(rr)
+          } catch (or) {
+            (0, xr.n)(or, Br)
           }
+      },
+      close: function(rr) {
+        gr = Math.max(gr, rr, Rr), 0 !== Rr && (Rr = 0, Nr(!1))
+      }
+    }
+  },
+  41960: (rr, Wr, or) => {
+    or.d(Wr, {
+      d: () => xr,
+      e: () => Xr
+    });
+    const mr = new TextDecoder;
+
+    function xr(rr) {
+      const Wr = new Vr(rr),
+        or = Wr.value();
+      if (Wr.at !== rr.length) throw new Error(`msgpack: ${rr.length-Wr.at} bytes after the value`);
+      return or
+    }
+    class Vr {
+      constructor(rr) {
+        this.bytes = rr, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(rr.buffer, rr.byteOffset, rr.byteLength)
+      }
+      value() {
+        const rr = this.u8();
+        if (rr <= 127) return rr;
+        if (rr >= 224) return rr - 256;
+        if (rr >= 128 && rr <= 143) return this.map(15 & rr);
+        if (rr >= 144 && rr <= 159) return this.array(15 & rr);
+        if (rr >= 160 && rr <= 191) return this.str(31 & rr);
+        switch (rr) {
+          case 192:
+            return null;
+          case 194:
+            return !1;
+          case 195:
+            return !0;
+          case 196:
+            return this.bin(this.u8());
+          case 197:
+            return this.bin(this.u16());
+          case 198:
+            return this.bin(this.u32());
+          case 199:
+            return this.ext(this.u8());
+          case 200:
+            return this.ext(this.u16());
+          case 201:
+            return this.ext(this.u32());
+          case 202:
+            return this.view.getFloat32(this.take(4), !1);
+          case 203:
+            return this.view.getFloat64(this.take(8), !1);
+          case 204:
+            return this.u8();
+          case 205:
+            return this.u16();
+          case 206:
+            return this.u32();
+          case 207:
+            return this.int64(!1);
+          case 208:
+            return this.view.getInt8(this.take(1));
+          case 209:
+            return this.view.getInt16(this.take(2), !1);
+          case 210:
+            return this.view.getInt32(this.take(4), !1);
+          case 211:
+            return this.int64(!0);
+          case 212:
+            return this.ext(1);
+          case 213:
+            return this.ext(2);
+          case 214:
+            return this.ext(4);
+          case 215:
+            return this.ext(8);
+          case 216:
+            return this.ext(16);
+          case 217:
+            return this.str(this.u8());
+          case 218:
+            return this.str(this.u16());
+          case 219:
+            return this.str(this.u32());
+          case 220:
+            return this.array(this.u16());
+          case 221:
+            return this.array(this.u32());
+          case 222:
+            return this.map(this.u16());
+          case 223:
+            return this.map(this.u32());
+          default:
+            throw new Error(`msgpack: unknown byte 0x${rr.toString(16)} at ${this.at-1}`)
+        }
+      }
+      take(rr) {
+        const Wr = this.at;
+        if (Wr + rr > this.bytes.length) throw new Error(`msgpack: ${rr} bytes past the end at ${Wr}`);
+        return this.at = Wr + rr, Wr
+      }
+      u8() {
+        return this.view.getUint8(this.take(1))
+      }
+      u16() {
+        return this.view.getUint16(this.take(2), !1)
+      }
+      u32() {
+        return this.view.getUint32(this.take(4), !1)
+      }
+      int64(rr) {
+        const Wr = this.take(8);
+        return rr ? this.view.getBigInt64(Wr, !1) : this.view.getBigUint64(Wr, !1)
+      }
+      str(rr) {
+        const Wr = this.take(rr),
+          or = this.bytes;
+        if (rr < 16) {
+          let xr = "";
+          for (let Vr = Wr; Vr < Wr + rr; Vr++) {
+            const Zr = or[Vr];
+            if (Zr >= 128) return mr.decode(or.subarray(Wr, Wr + rr));
+            xr += String.fromCharCode(Zr)
+          }
+          return xr
+        }
+        return mr.decode(or.subarray(Wr, Wr + rr))
+      }
+      bin(rr) {
+        const Wr = this.take(rr);
+        return this.bytes.subarray(Wr, Wr + rr)
+      }
+      enter() {
+        if (++this.depth > 512) throw new Error("msgpack: nested too deep")
+      }
+      array(rr) {
+        this.enter();
+        const Wr = [];
+        for (let or = 0; or < rr; or++) Wr.push(this.value());
+        return this.depth--, Wr
+      }
+      map(rr) {
+        this.enter();
+        const Wr = {};
+        for (let or = 0; or < rr; or++) {
+          const rr = this.value(),
+            or = this.value();
+          Wr["__proto__" === rr ? "__proto_" : String(rr)] = or
+        }
+        return this.depth--, Wr
+      }
+      ext(rr) {
+        const Wr = this.view.getInt8(this.take(1)),
+          or = this.take(rr);
+        if (0 !== Wr) {
+          if (-1 === Wr) {
+            if (1 === rr) return new Date(NaN);
+            if (4 === rr) return new Date(1e3 * this.view.getUint32(or, !1));
+            if (8 === rr) {
+              const rr = this.view.getUint32(or, !1),
+                Wr = rr >>> 2,
+                mr = 4294967296 * (3 & rr) + this.view.getUint32(or + 4, !1);
+              return new Date(1e3 * mr + Wr / 1e6)
+            }
+            if (12 === rr) {
+              const rr = this.view.getUint32(or, !1),
+                Wr = 4294967296 * this.view.getInt32(or + 4, !1) + this.view.getUint32(or + 8, !1);
+              return new Date(1e3 * Wr + rr / 1e6)
+            }
+          }
+          throw new Error(`msgpack: ext type ${Wr} of ${rr} bytes`)
         }
       }
     }
-    var et = ht(37269);
+    const Zr = new TextEncoder,
+      dr = -(2n ** 63n),
+      Rr = 2n ** 63n - 1n,
+      gr = 2n ** 64n - 1n;
 
-    function kt(tt, pt) {
-      let {
-        width: et,
-        height: kt,
-        colouring: mt
-      } = pt;
-      const Tt = "normals" === mt,
-        Ot = "depth" === mt;
-      return new Promise((pt => {
-        try {
-          const rt = (0, At.d)();
-          if (rt.Wm.ff) return "screenshot" !== tt || null !== mt ? (console.warn("GLB downloads and coloured screenshots need WebGPU off in Graphics settings"), void pt()) : void(0, Ut.c)(Gt(rt), et, kt).finally(pt);
-          const ft = rt.Wm.engine,
-            Kt = rt.Wm.bJ(),
-            it = et,
-            qt = kt;
-          Promise.all([Promise.all([ht.e(328), ht.e(329), ht.e(306)]).then((() => ht(68398))), Promise.all([ht.e(305), ht.e(304), ht.e(328), ht.e(329), ht.e(326), ht.e(330), ht.e(333), ht.e(677), ht.e(310)]).then((() => ht(68400))), Promise.all([ht.e(305), ht.e(304), ht.e(328), ht.e(329), ht.e(326), ht.e(336), ht.e(330), ht.e(338), ht.e(312)]).then((() => ht(68405))), ht.e(718).then((() => ht(68410))), Promise.all([ht.e(304), ht.e(300)]).then((() => ht(41223))), ht.e(327).then((() => ht(68414))), ht.e(308).then((() => ht(68422)))]).then((At => {
-            const {
-              CreateScreenshotUsingRenderTarget: Ut
-            } = At[1], {
-              ShaderMaterial: Gt
-            } = At[2], {
-              ShaderLanguage: et
-            } = At[3], {
-              ar: kt
-            } = At[4], {
-              registerDevtoolsShader: mt
-            } = At[6], rt = et.GLSL, ot = new Map, It = Kt.meshes.filter((tt => tt.material));
-            let Qt = !1,
-              Yt = null;
-
-            function Bt() {
-              var tt;
-              Qt && (Qt = !1, (0, Lt.h)(Kt.meshes, !1)), null === (tt = Yt) || void 0 === tt || tt(), Yt = null, It.forEach((tt => {
-                const pt = ot.get(tt);
-                pt && (tt.material = pt)
-              }))
-            }
-            if (Tt) {
-              const tt = [],
-                pt = [];
-              It.forEach((ht => {
-                const Lt = ht.name.toLowerCase(),
-                  Rt = ht.I6().boundingBox.center,
-                  At = Kt.activeCamera.position.subtract(Rt).length();
-                Lt.includes("sky") || Lt.includes("background") || Lt.includes("environment") || At > 1e3 ? pt.push(ht) : tt.push(ht)
-              })), mt("devtoolsNormal", rt);
-              const ht = new Gt("normalMaterial", Kt, "devtoolsNormal", {
-                attributes: ["position", "normal"],
-                uniforms: ["worldViewProjection", "world"],
-                shaderLanguage: rt
-              });
-              mt("devtoolsWhite", rt);
-              const Lt = new Gt("whiteMaterial", Kt, "devtoolsWhite", {
-                attributes: ["position"],
-                uniforms: ["worldViewProjection"],
-                shaderLanguage: rt
-              });
-              tt.forEach((tt => {
-                ot.set(tt, tt.material), tt.material = ht
-              })), pt.forEach((tt => {
-                ot.set(tt, tt.material), tt.material = Lt
-              }))
-            } else if (Ot) {
-              mt("devtoolsDepth", rt);
-              const tt = Kt.activeCamera.position;
-              let pt = 0,
-                ht = 1 / 0;
-              It.forEach((Lt => {
-                const Rt = Lt.name.toLowerCase();
-                if (Rt.includes("sky") || Rt.includes("background") || Rt.includes("environment")) return;
-                const At = Lt.I6().boundingBox.center,
-                  bt = kt.TransformCoordinates(At, Lt.getWorldMatrix()),
-                  Ut = tt.subtract(bt).length();
-                Ut > 1e3 || (pt = Math.max(pt, Ut), ht = Math.min(ht, Ut))
-              }));
-              const Lt = pt - ht;
-              pt += .1 * Lt, ht = Math.max(0, ht - .1 * Lt), console.log(`Depth range: min=${ht.toFixed(2)}, max=${pt.toFixed(2)}, range=${Lt.toFixed(2)}`), Lt < 1 && (pt = ht + 10);
-              const Rt = new Gt("depthMaterial", Kt, "devtoolsDepth", {
-                attributes: ["position"],
-                uniforms: ["worldViewProjection", "world", "cameraPosition", "maxDepth", "minDepth"],
-                shaderLanguage: rt
-              });
-              Rt.setVector3("cameraPosition", tt), Rt.setFloat("maxDepth", pt), Rt.setFloat("minDepth", ht), It.forEach((tt => {
-                ot.set(tt, tt.material), tt.material = Rt
-              }))
-            }
-            if ((0, Lt.h)(Kt.meshes, !0), Qt = !0, "glb" === tt && (Yt = (0, Rt.c)(Kt.meshes)), "screenshot" === tt) {
-              let tt = `bloxd-screenshot-${it}x${qt}-${Date.now()}.png`;
-              Tt ? tt = `bloxd-screenshot-normals-${it}x${qt}-${Date.now()}.png` : Ot && (tt = `bloxd-screenshot-depth-${it}x${qt}-${Date.now()}.png`), Ut(ft, Kt.activeCamera, {
-                width: it,
-                height: qt
-              }, (function(ht) {
-                Bt(), fetch(ht).then((function(tt) {
-                  return tt.blob()
-                })).then((function(ht) {
-                  (0, bt.downloadBlob)(ht, tt), pt()
-                })).catch((function(tt) {
-                  console.error("Error processing screenshot:", tt), pt()
-                }))
-              }), "image/png", void 0, void 0, void 0, void 0, void 0, void 0, void 0, void 0, void 0, void 0, (function() {
-                console.error("Screenshot timed out"), Bt(), pt()
-              }))
-            } else {
-              let tt = "bK";
-              Tt ? tt = "scene-normals" : Ot && (tt = "scene-depth"), Tt || Ot ? setTimeout((() => {
-                (async function() {
-                  const {
-                    StandardMaterial: tt
-                  } = await Promise.all([ht.e(305), ht.e(304), ht.e(328), ht.e(329), ht.e(326), ht.e(336), ht.e(335), ht.e(311)]).then((() => ht(45088))), {
-                    Color3: pt
-                  } = await Promise.all([ht.e(305), ht.e(307)]).then((() => ht(41327))), Lt = [], Rt = [];
-                  if (It.forEach((tt => {
-                      const pt = tt.name.toLowerCase(),
-                        ht = tt.I6().boundingBox.center,
-                        At = Kt.activeCamera.position.subtract(ht).length();
-                      pt.includes("sky") || pt.includes("background") || pt.includes("environment") || At > 1e3 ? Rt.push(tt) : Lt.push(tt)
-                    })), Tt) Lt.forEach(((ht, Lt) => {
-                    const Rt = ht.getVerticesData("normal");
-                    if (Rt) {
-                      const At = [];
-                      for (let tt = 0; tt < Rt.length; tt += 3) {
-                        const pt = Math.abs(Rt[tt]),
-                          ht = Math.abs(Rt[tt + 1]),
-                          Lt = Math.abs(Rt[tt + 2]);
-                        At.push(pt, ht, Lt, 1)
-                      }
-                      ht.setVerticesData("color", At);
-                      const bt = new tt(`vertexColorMat_${Lt}`, Kt);
-                      bt.disableLighting = !0, bt.emissiveColor = new pt(1, 1, 1), bt.specularColor = new pt(0, 0, 0), ht.material = bt
-                    }
-                  })), Rt.forEach(((ht, Lt) => {
-                    const Rt = ht.getVerticesData("position");
-                    if (Rt) {
-                      const At = [],
-                        bt = Rt.length / 3;
-                      for (let tt = 0; tt < bt; tt++) At.push(1, 1, 1, 1);
-                      ht.setVerticesData("color", At);
-                      const Ut = new tt(`whiteMat_${Lt}`, Kt);
-                      Ut.disableLighting = !0, Ut.emissiveColor = new pt(1, 1, 1), Ut.specularColor = new pt(0, 0, 0), ht.material = Ut
-                    }
-                  }));
-                  else if (Ot) {
-                    const ht = Kt.activeCamera.position;
-                    let Rt = 0,
-                      At = 1 / 0;
-                    Lt.forEach((tt => {
-                      const pt = tt.I6().boundingBox.center,
-                        Lt = kt.TransformCoordinates(pt, tt.getWorldMatrix()),
-                        bt = ht.subtract(Lt).length();
-                      Rt = Math.max(Rt, bt), At = Math.min(At, bt)
-                    }));
-                    const bt = Rt - At;
-                    Rt += .1 * bt, At = Math.max(0, At - .1 * bt), bt < 1 && (Rt = At + 10), It.forEach(((Lt, bt) => {
-                      const Ut = Lt.name.toLowerCase(),
-                        Gt = Lt.I6().boundingBox.center,
-                        et = kt.TransformCoordinates(Gt, Lt.getWorldMatrix()),
-                        mt = ht.subtract(et).length();
-                      if (!(Ut.includes("sky") || Ut.includes("background") || Ut.includes("environment") || mt > 1e3)) {
-                        const ht = 1 - Math.min(Math.max((mt - At) / (Rt - At), 0), 1),
-                          Ut = new tt(`depthMat_${bt}`, Kt);
-                        Ut.diffuseColor = new pt(ht, ht, ht), Ut.specularColor = new pt(0, 0, 0), Lt.material = Ut
-                      }
-                    }))
-                  }
-                })().then((() => Promise.all([ht.e(305), ht.e(304), ht.e(328), ht.e(329), ht.e(326), ht.e(336), ht.e(330), ht.e(335), ht.e(333), ht.e(325), ht.e(338), ht.e(354), ht.e(677), ht.e(316), ht.e(337), ht.e(303)]).then((() => ht(68425))))).then((pt => pt.GLTF2Export.GLBAsync(Kt, tt))).then((tt => {
-                  Bt(), tt.downloadFiles(), pt()
-                })).catch((tt => {
-                  console.error("Error exporting GLB:", tt), Bt(), pt()
-                }))
-              }), 100) : Promise.all([ht.e(305), ht.e(304), ht.e(328), ht.e(329), ht.e(326), ht.e(336), ht.e(330), ht.e(335), ht.e(333), ht.e(325), ht.e(338), ht.e(354), ht.e(677), ht.e(316), ht.e(337), ht.e(303)]).then((() => ht(68425))).then((ht => {
-                ht.GLTF2Export.GLBAsync(Kt, tt).then((tt => {
-                  Bt(), tt.downloadFiles(), pt()
-                })).catch((tt => {
-                  console.error("Error exporting GLB:", tt), Bt(), pt()
-                }))
-              })).catch((tt => {
-                console.error("Error importing serializers:", tt), Bt(), pt()
-              }))
-            }
-          })).catch((tt => {
-            console.error("Error downloading the scene:", tt), pt()
-          }))
-        } catch (rt) {
-          console.error("Error taking screenshot:", rt), pt()
-        }
-      }))
+    function Xr(rr) {
+      const Wr = new nr;
+      return Wr.value(rr, 0), Wr.bytes()
     }
-    const mt = new class {
+    class nr {
       constructor() {
-        this.tools = et.ALL_DEV_TOOLS
+        this.buf = new Uint8Array(64), this.view = new DataView(this.buf.buffer), this.at = 0
       }
-      downloadScene(tt, pt) {
-        return kt(tt, pt)
+      bytes() {
+        return this.buf.subarray(0, this.at)
       }
-      async setAmbientLightIntensity(tt) {
-        const {
-          Color3: pt
-        } = await Promise.all([ht.e(305), ht.e(307)]).then((() => ht(41327)));
-        (0, At.d)().Wm.bJ().ambientColor = pt.FromArray([tt, tt, tt])
+      value(rr, Wr) {
+        if (Wr > 512) throw new Error("msgpack: nested too deep");
+        switch (typeof rr) {
+          case "undefined":
+            return this.u8(212), this.u8(0), void this.u8(0);
+          case "boolean":
+            return void this.u8(rr ? 195 : 194);
+          case "number":
+            return void this.number(rr);
+          case "bigint":
+            return void this.bigint(rr);
+          case "string":
+            return void this.string(rr);
+          case "object":
+            if (null === rr) this.u8(192);
+            else if (rr instanceof Uint8Array) this.head(rr.length, 196, -1, 197, 198), this.room(rr.length), this.buf.set(rr, this.at), this.at += rr.length;
+            else if (Array.isArray(rr)) {
+              this.head(rr.length, 220, 144, 220, 221);
+              for (const or of rr) this.value(or, Wr + 1)
+            } else {
+              var or, mr;
+              if (Object.getPrototypeOf(rr) !== Object.prototype && null !== Object.getPrototypeOf(rr)) throw new Error(`msgpack: can't encode a ${null!==(or=null===(mr=rr.constructor)||void 0===mr?void 0:mr.name)&&void 0!==or?or:"object"}`);
+              {
+                const or = Object.keys(rr);
+                this.head(or.length, 222, 128, 222, 223);
+                for (const mr of or) this.string(mr), this.value(rr[mr], Wr + 1)
+              }
+            }
+            return;
+          default:
+            throw new Error("msgpack: can't encode a " + typeof rr)
+        }
       }
-      capturePhoto(tt, pt, ht) {
-        return function(tt, pt, ht, Lt) {
-          return (0, Ut.b)(Gt(tt), pt, ht, Lt)
-        }((0, At.d)(), tt, pt, ht)
+      number(rr) {
+        Number.isInteger(rr) && rr >= -2147483648 && rr <= 4294967295 ? rr >= 0 ? rr < 128 ? this.u8(rr) : rr < 256 ? (this.u8(204), this.u8(rr)) : rr < 65536 ? (this.u8(205), this.u16(rr)) : (this.u8(206), this.u32(rr)) : rr >= -32 ? this.u8(rr + 256) : rr >= -128 ? (this.u8(208), this.u8(rr + 256)) : rr >= -32768 ? (this.u8(209), this.u16(rr + 65536)) : (this.u8(210), this.u32(rr >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, rr, !1), this.at += 8)
       }
-      snapshotNextFrame() {
-        return (0, Ut.g)(Gt((0, At.d)()))
+      bigint(rr) {
+        const Wr = rr >= dr && rr <= Rr;
+        if (!Wr && (rr < 0n || rr > gr)) throw new Error("msgpack: a BigInt past 64 bits");
+        this.u8(Wr ? 211 : 207), this.room(8), Wr ? this.view.setBigInt64(this.at, rr, !1) : this.view.setBigUint64(this.at, rr, !1), this.at += 8
+      }
+      string(rr) {
+        const Wr = Zr.encode(rr);
+        this.head(Wr.length, 217, 160, 218, 219), this.room(Wr.length), this.buf.set(Wr, this.at), this.at += Wr.length
+      }
+      head(rr, Wr, or, mr, xr) {
+        or >= 0 && rr < (160 === or ? 32 : 16) ? this.u8(or | rr) : Wr !== mr && rr < 256 ? (this.u8(Wr), this.u8(rr)) : rr < 65536 ? (this.u8(mr), this.u16(rr)) : (this.u8(xr), this.u32(rr))
+      }
+      room(rr) {
+        if (this.at + rr <= this.buf.length) return;
+        let Wr = 2 * this.buf.length;
+        for (; Wr < this.at + rr;) Wr *= 2;
+        const or = new Uint8Array(Wr);
+        or.set(this.buf.subarray(0, this.at)), this.buf = or, this.view = new DataView(or.buffer)
+      }
+      u8(rr) {
+        this.room(1), this.buf[this.at++] = rr
+      }
+      u16(rr) {
+        this.room(2), this.view.setUint16(this.at, rr, !1), this.at += 2
+      }
+      u32(rr) {
+        this.room(4), this.view.setUint32(this.at, rr, !1), this.at += 4
       }
     }
   },
-  45648: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => Ut,
-      c: () => et,
-      g: () => Gt
+  41963: (rr, Wr, or) => {
+    or.d(Wr, {
+      c: () => Zr
     });
-    var Lt = ht(2187);
-    const Rt = 33177600,
-      At = 3e4;
-    let bt = !1;
-
-    function Ut(tt, pt, ht) {
-      let Lt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const {
-        scale: Ut = 1,
-        type: Gt = "image/png",
-        quality: et
-      } = Lt;
-      return tt.lm() ? bt ? Promise.reject(new Error("A screenshot is already being taken")) : (bt = !0, new Promise(((Lt, kt) => {
-        let mt, Tt = 2,
-          Ot = null;
-        const rt = () => {
-          var pt;
-          bt = !1, null === (pt = Ot) || void 0 === pt || pt(), clearTimeout(mt);
-          try {
-            tt.restoreSize()
-          } catch (ht) {
-            console.error("A screenshot couldn't size the canvas back", ht)
+    var mr = or(41947);
+    const xr = new TextDecoder("utf-8", {
+      ignoreBOM: !0
+    });
+    class Vr {
+      constructor(rr) {
+        this.buf = rr, this.at = 0, this.view = null
+      }
+      bool() {
+        return 0 !== this.u8()
+      }
+      long() {
+        let rr = this.u8(),
+          Wr = 127 & rr,
+          or = 128;
+        for (; 128 & rr;) {
+          if (or > 2 ** 63) throw new RangeError("avro: varint too long");
+          rr = this.u8(), Wr += (127 & rr) * or, or *= 128
+        }
+        return Wr % 2 === 1 ? -(Wr + 1) / 2 : Wr / 2
+      }
+      float() {
+        const rr = this.take(4);
+        return this.floats().getFloat32(rr, !0)
+      }
+      double() {
+        const rr = this.take(8);
+        return this.floats().getFloat64(rr, !0)
+      }
+      str() {
+        const rr = this.size(),
+          Wr = this.take(rr),
+          or = Wr + rr;
+        if (rr <= 32) {
+          let rr = "";
+          for (let mr = Wr; mr < or; mr++) {
+            const Vr = this.buf[mr];
+            if (Vr >= 128) return xr.decode(this.buf.subarray(Wr, or));
+            rr += String.fromCharCode(Vr)
           }
-        };
-        mt = setTimeout((() => {
-          rt(), kt(new Error("No frame was drawn to capture"))
-        }), At);
-        try {
-          const Lt = function(tt, pt, ht) {
-            const Lt = Math.max(1, tt),
-              At = Math.max(1, pt),
-              bt = Math.min(1, ht / Math.max(Lt, At), Math.sqrt(Rt / (Lt * At)));
+          return rr
+        }
+        return xr.decode(this.buf.subarray(Wr, or))
+      }
+      bytes() {
+        return this.fixed(this.size())
+      }
+      fixed(rr) {
+        const Wr = this.take(rr);
+        return this.buf.slice(Wr, Wr + rr)
+      }
+      index(rr) {
+        const Wr = this.long();
+        if (!(Wr >= 0 && Wr < rr)) throw new RangeError(`avro: index ${Wr} of ${rr}`);
+        return Wr
+      }
+      Qn(rr) {
+        const Wr = [];
+        for (let or = this.long(); 0 !== or; or = this.long()) {
+          or = this.block(or);
+          for (let mr = 0; mr < or; mr++) Wr.push(rr(this))
+        }
+        return Wr
+      }
+      map(rr) {
+        const Wr = {};
+        for (let or = this.long(); 0 !== or; or = this.long()) {
+          or = this.block(or);
+          for (let mr = 0; mr < or; mr++) {
+            Wr[this.str()] = rr(this)
+          }
+        }
+        return Wr
+      }
+      end() {
+        if (this.at !== this.buf.length) throw new RangeError(`avro: ${this.buf.length-this.at} bytes after the value`)
+      }
+      block(rr) {
+        let Wr = rr;
+        if (Wr < 0 && (Wr = -Wr, this.long()), Wr > this.buf.length - this.at) throw new RangeError(`avro: block of ${Wr} items in ${this.buf.length-this.at} bytes`);
+        return Wr
+      }
+      floats() {
+        return this.view ??= new DataView(this.buf.buffer, this.buf.byteOffset, this.buf.byteLength), this.view
+      }
+      size() {
+        const rr = this.long();
+        if (rr < 0) throw new RangeError(`avro: length ${rr}`);
+        return rr
+      }
+      u8() {
+        const rr = this.buf[this.at];
+        if (void 0 === rr) throw new RangeError("avro: truncated");
+        return this.at++, rr
+      }
+      take(rr) {
+        const Wr = this.at;
+        if (rr > this.buf.length - Wr) throw new RangeError("avro: truncated");
+        return this.at = Wr + rr, Wr
+      }
+    }
+
+    function Zr(rr, Wr) {
+      const or = new Vr(Wr),
+        xr = (0, mr.ub)(rr, or);
+      return or.end(), xr
+    }
+  },
+  41947: (rr, Wr, or) => {
+    or.d(Wr, {
+      $: () => Xr,
+      B: () => gr,
+      E: () => Zr,
+      I: () => Ar,
+      K: () => xr,
+      O: () => dr,
+      Q: () => Er,
+      S: () => ar,
+      V: () => Fr,
+      X: () => lr,
+      d: () => Lr,
+      db: () => nr,
+      e: () => Ur,
+      gb: () => Cr,
+      i: () => zr,
+      ib: () => Br,
+      jb: () => pr,
+      l: () => Dr,
+      n: () => Qr,
+      nb: () => Nr,
+      o: () => mr,
+      q: () => Vr,
+      rb: () => Rr,
+      u: () => Kr,
+      ub: () => fr,
+      y: () => Sr
+    });
+    const mr = 2,
+      xr = 12,
+      Vr = 27,
+      Zr = 40,
+      dr = 52,
+      Rr = 59,
+      gr = 63,
+      Xr = 83,
+      nr = 84,
+      Sr = 89,
+      Er = 91,
+      Br = 93,
+      Nr = 94,
+      Ur = 95,
+      zr = 97,
+      Dr = 101,
+      pr = 102,
+      Kr = 73,
+      Lr = 16,
+      lr = 86,
+      Qr = 60,
+      Fr = 17,
+      ar = 56,
+      Cr = 100,
+      Ar = 81;
+
+    function fr(rr, Wr) {
+      switch (rr) {
+        case mr:
+          return function(rr) {
             return {
-              width: Math.max(1, Math.floor(Lt * bt)),
-              height: Math.max(1, Math.floor(At * bt))
+              IW: sr(rr),
+              JW: rr.float(),
+              qW: rr.long()
             }
-          }(pt, ht, tt.maxTextureSize);
-          tt.resize(Lt.width, Lt.height, Ut * Lt.width / Math.max(1, pt))
-        } catch (ft) {
-          return rt(), void kt(ft)
-        }
-        Ot = tt.onFrameDrawn((() => {
-          if (Tt--, Tt > 0) return;
-          const {
-            canvas: pt
-          } = tt, ht = {
-            width: pt.width,
-            height: pt.height
-          };
-          try {
-            "toBlob" in pt ? pt.toBlob((tt => {
-              tt ? Lt({
-                blob: tt,
-                ...ht
-              }) : kt(new Error("The canvas gave no image"))
-            }), Gt, et) : pt.convertToBlob({
-              type: Gt,
-              quality: et
-            }).then((tt => {
-              Lt({
-                blob: tt,
-                ...ht
-              })
-            }), kt)
-          } catch (ft) {
-            kt(ft)
-          } finally {
-            rt()
-          }
-        }))
-      }))) : Promise.reject(new Error("Screenshots need a game to be running"))
-    }
-
-    function Gt(tt) {
-      return tt.lm() ? new Promise(((pt, ht) => {
-        let Lt;
-        const Rt = tt.onFrameDrawn((() => {
-          Rt(), clearTimeout(Lt), createImageBitmap(tt.canvas).then(pt, ht)
-        }));
-        Lt = setTimeout((() => {
-          Rt(), ht(new Error("No frame was drawn to take"))
-        }), At)
-      })) : Promise.reject(new Error("No game is drawing"))
-    }
-    async function et(tt, pt, ht) {
-      try {
-        const Rt = await Ut(tt, pt, ht);
-        (0, Lt.b)(Rt.blob, `bloxd-screenshot-${Rt.width}x${Rt.height}-${Date.now()}.png`)
-      } catch (Rt) {
-        console.error("Error taking screenshot:", Rt)
-      }
-    }
-  },
-  41615: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => et,
-      h: () => Ut,
-      j: () => bt
-    });
-    var Lt = ht(41607),
-      Rt = ht(41621);
-    let At = 0;
-
-    function bt(tt, pt) {
-      const ht = tt;
-      ht._noaFaceGroups = null !== pt && void 0 !== pt ? pt : null, ht._noaFaceEpoch = -1, ht._noaFaceMask = -1, ht._noaFaceCount = -1, ht._noaFaceMaterial = null;
-      const Lt = tt.FX;
-      Lt && 1 === Lt.length && (Lt[0].indexStart = 0, Lt[0].indexCount = tt.getTotalIndices())
-    }
-
-    function Ut(tt, pt) {
-      if (pt) {
-        At++;
-        for (const pt of tt) {
-          const tt = pt._noaFaceGroups;
-          tt && bt(pt, tt)
-        }
-      } else At = Math.max(0, At - 1)
-    }
-
-    function Gt(tt, pt, ht) {
-      let Rt = -1,
-        At = 0;
-      for (let bt = 0; bt < Lt.d; bt++) {
-        const ht = tt[bt],
-          Ut = tt[bt + 1];
-        Ut > ht && pt & 1 << Lt.c[bt] && (Rt < 0 && (Rt = ht), At = Ut)
-      }
-      return Rt < 0 ? (ht[0] = 0, ht[1] = 0, 0) : (ht[0] = Rt, ht[1] = At - Rt, At - Rt)
-    }
-    class et {
-      constructor(tt, pt) {
-        this.Bm = tt, this.engine = pt, this.epoch = 0, this.eyeX = NaN, this.eyeY = NaN, this.eyeZ = NaN, this.focalPx = NaN, this.culling = !1, this.range = new Int32Array(2)
-      }
-      apply(tt, pt) {
-        if (!pt) return;
-        const ht = pt.getProjectionMatrix().m,
-          bt = 0 === At && 0 === ht[15],
-          Ut = pt.globalPosition,
-          {
-            engine: et
-          } = this,
-          kt = bt ? (0, Rt.c)(ht, et.getRenderWidth(), et.getRenderHeight()) : 0;
-        Ut.x === this.eyeX && Ut.y === this.eyeY && Ut.z === this.eyeZ && kt === this.focalPx && bt === this.culling || (this.epoch++, this.eyeX = Ut.x, this.eyeY = Ut.y, this.eyeZ = Ut.z, this.focalPx = kt, this.culling = bt);
-        const {
-          epoch: mt,
-          range: Tt
-        } = this, Ot = this.Bm / 2, rt = Ot * Math.sqrt(3), ft = tt.data, Kt = tt.length;
-        let it = 0;
-        for (let At = 0; At < Kt; At++) {
-          const tt = ft[At],
-            pt = tt._noaFaceGroups;
-          if (pt && (tt._noaFaceEpoch !== mt || tt._noaFaceMaterial !== tt.material)) {
-            tt._noaFaceEpoch = mt, tt._noaFaceMaterial = tt.material;
-            const ht = tt.FX,
-              At = ht && 1 === ht.length ? ht[0] : null;
-            let et = -1;
-            if (bt && At && (0, Lt.o)(tt.material)) {
-              const ht = tt.position,
-                Lt = Ut.x - ht.x,
-                At = Ut.y - ht.y,
-                bt = Ut.z - ht.z,
-                Gt = Lt - Ot,
-                mt = At - Ot,
-                Tt = bt - Ot,
-                ft = Math.sqrt(Gt * Gt + mt * mt + Tt * Tt) + rt;
-              et = (0, Rt.k)(pt, Lt, At, bt, (0, Rt.e)(ft, kt))
+          }(Wr);
+        case xr:
+          return function(rr) {
+            return {
+              zx: cr(rr),
+              Dx: cr(rr)
             }
-            if (At && et !== tt._noaFaceMask) {
-              tt._noaFaceMask = et;
-              let ht = 0,
-                Rt = pt[Lt.d]; - 1 !== et && (Rt = Gt(pt, et, Tt), ht = Tt[0]), tt._noaFaceCount = Rt, At.indexStart = 6 * ht, At.indexCount = 6 * Rt, At.setBoundingInfo(tt.I6())
+          }(Wr);
+        case Vr:
+          return function(rr) {
+            return {
+              Ir: rr.bool(),
+              vr: cr(rr)
             }
-          }
-          pt && 0 === tt._noaFaceCount || (ft[it++] = tt)
-        }
-        tt.length = it
-      }
-    }
-  },
-  41595: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => Gt,
-      g: () => Ut
-    });
-    const Lt = new WeakSet;
-    let Rt = 0;
-    const At = new Set;
-
-    function bt(tt, pt) {
-      tt._data = pt
-    }
-
-    function Ut(tt) {
-      var pt, ht;
-      (null !== (pt = null === (ht = tt.getBuffer()) || void 0 === ht ? void 0 : ht.capacity) && void 0 !== pt ? pt : 0) > 0 && (Lt.add(tt), 0 === Rt ? bt(tt, null) : At.add(tt))
-    }
-
-    function Gt(tt) {
-      Rt++;
-      for (const ht of function(tt) {
-          const pt = new Set;
-          for (const Rt of tt) {
-            const tt = Rt.geometry;
-            for (const Rt of Object.values(null !== (ht = null === tt || void 0 === tt ? void 0 : tt.getVertexBuffers()) && void 0 !== ht ? ht : {})) {
-              var ht;
-              const tt = Rt.getWrapperBuffer();
-              Lt.has(tt) && pt.add(tt)
+          }(Wr);
+        case Zr:
+          return Wr.str();
+        case dr:
+          return function(rr) {
+            return {
+              id: rr.long(),
+              Qx: ZW(rr)
             }
-          }
-          return pt
-        }(tt)) ht.getData() || et(ht), At.add(ht);
-      let pt = !0;
-      return () => {
-        if (pt && (pt = !1, Rt--, 0 === Rt)) {
-          for (const tt of At) bt(tt, null);
-          At.clear()
+          }(Wr);
+        case Rr:
+          return function(rr) {
+            return {
+              Bo: cr(rr),
+              Uo: RW(rr)
+            }
+          }(Wr);
+        case gr:
+          return Wr.str();
+        case Xr:
+        case nr:
+          return Wr.long();
+        case Sr:
+          return function(rr) {
+            return {
+              aV: rr.long(),
+              CV: rr.bool(),
+              AV: rr.float()
+            }
+          }(Wr);
+        case Er:
+          return Wr.long();
+        case Br:
+          return function(rr) {
+            return {
+              VW: rr.bool(),
+              ZW: nW(rr)
+            }
+          }(Wr);
+        case Nr:
+          return function(rr) {
+            return {
+              id: rr.str(),
+              position: XW(rr),
+              qo: SW(rr),
+              style: vr(rr),
+              uo: rr.bool()
+            }
+          }(Wr);
+        case Ur:
+          return function(rr) {
+            return {
+              id: cr(rr)
+            }
+          }(Wr);
+        case zr:
+          return function(rr) {
+            return {
+              po: rr.long(),
+              Ko: rr.str(),
+              Qo: xW(rr),
+              Fo: xW(rr),
+              ao: cr(rr),
+              Co: cr(rr),
+              Ao: cr(rr),
+              fo: cr(rr),
+              wo: cr(rr),
+              Oo: xW(rr),
+              ko: xW(rr),
+              ho: cr(rr),
+              co: cr(rr),
+              bo: cr(rr)
+            }
+          }(Wr);
+        case Dr:
+          return Wr.str();
+        case pr:
+          return Wr.long();
+        case Kr:
+          return function(rr) {
+            return {
+              Pm: rr.long(),
+              jm: rr.str(),
+              Wx: rr.float()
+            }
+          }(Wr);
+        case Lr:
+          return function(rr) {
+            return {
+              AW: rr.bool(),
+              fW: cr(rr),
+              wW: rr.str(),
+              OW: BW(rr),
+              kW: BW(rr),
+              hW: rr.bool(),
+              cW: rr.long(),
+              bW: NW(rr)
+            }
+          }(Wr);
+        case lr:
+          return function(rr) {
+            return {
+              fV: cr(rr)
+            }
+          }(Wr);
+        case Qr:
+          return function(rr) {
+            return {
+              Ro: rr.str(),
+              Xo: rr.str(),
+              Eo: UW(rr),
+              SV: rr.str(),
+              EV: Pr(rr),
+              BV: rr.float()
+            }
+          }(Wr);
+        case Fr:
+          return function(rr) {
+            return {
+              Ro: rr.str(),
+              Xo: rr.str(),
+              Eo: UW(rr)
+            }
+          }(Wr);
+        case ar:
+          return function(rr) {
+            return rr.Qn(zW)
+          }(Wr);
+        case Cr:
+          return function(rr) {
+            return {
+              sV: pW(rr),
+              rZ: qr(rr)
+            }
+          }(Wr);
+        case Ar:
+          return function(rr) {
+            return {
+              Yo: rr.bool(),
+              yo: cr(rr),
+              Po: LW(rr),
+              rm: tW(rr)
+            }
+          }(Wr);
+        default:
+          throw new Error(`no reader for to-client message ${rr}`)
+      }
+    }
+
+    function wr(rr) {
+      return {
+        entityName: rr.str()
+      }
+    }
+
+    function Or(rr) {
+      const Wr = rr.index(4);
+      return 0 === Wr ? rr.str() : 1 === Wr ? rr.long() : 2 === Wr ? rr.bool() : wr(rr)
+    }
+
+    function kr(rr) {
+      return 0 === rr.index(2) ? null : function(rr) {
+        return rr.map(Or)
+      }(rr)
+    }
+
+    function hr(rr) {
+      return {
+        translationKey: rr.str(),
+        params: kr(rr)
+      }
+    }
+
+    function cr(rr) {
+      return 0 === rr.index(2) ? null : rr.str()
+    }
+
+    function br(rr) {
+      return 0 === rr.index(2) ? null : function(rr) {
+        return {
+          color: cr(rr),
+          colour: cr(rr),
+          fontSize: cr(rr)
         }
+      }(rr)
+    }
+
+    function Gr(rr) {
+      return {
+        icon: rr.str(),
+        style: br(rr)
       }
     }
 
-    function et(tt) {
-      const pt = tt.getBuffer();
-      if (!pt || !(pt.capacity > 0)) return;
-      const ht = tt._engine,
-        Lt = new Uint8Array(pt.capacity);
-      ht.bindArrayBuffer(pt), ht._gl.getBufferSubData(ht._gl.ARRAY_BUFFER, 0, Lt), ht._resetVertexBufferBinding(), bt(tt, Lt)
-    }
-  },
-  41607: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => bt,
-      d: () => At,
-      g: () => Gt,
-      i: () => Lt,
-      j: () => Ut,
-      l: () => Rt,
-      o: () => et
-    });
-    const Lt = 6,
-      Rt = [0, 2, 4, 1, 3, 5, 0, 2],
-      At = 6,
-      bt = [1, 0, 3, 2, 5, 4];
-    for (let kt = At; kt < Rt.length; kt++)
-      if (Rt[kt] !== Rt[kt - At]) throw new Error("FACE_LAYOUT must repeat a prefix of its base groups");
-    const Ut = Rt.length + 1,
-      Gt = (() => {
-        const tt = [];
-        for (let pt = 0; pt < At; pt++) tt[Rt[pt]] = pt;
-        return tt
-      })();
-
-    function et(tt) {
-      return !!tt && tt.backFaceCulling && (0 === tt.transparencyMode || 1 === tt.transparencyMode)
-    }
-  },
-  41621: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => Ut,
-      e: () => Gt,
-      h: () => kt,
-      k: () => et,
-      m: () => rt
-    });
-    var Lt = ht(41607);
-    const Rt = 1 / 16,
-      At = 1 / 64,
-      bt = 2048;
-    Lt.i;
-
-    function Ut(tt, pt, ht) {
-      return Math.min(Math.abs(tt[0] * pt), Math.abs(tt[5] * ht)) / 2
+    function tr(rr) {
+      const Wr = rr.index(3);
+      return 0 === Wr ? {
+        string: rr.str()
+      } : 1 === Wr ? {
+        styledEntityName: wr(rr)
+      } : {
+        styledTranslatedText: hr(rr)
+      }
     }
 
-    function Gt(tt, pt) {
-      return Rt + At * tt * tt / pt
+    function er(rr) {
+      const Wr = rr.index(3);
+      return 0 === Wr ? null : 1 === Wr ? rr.str() : rr.long()
     }
 
-    function et(tt, pt, ht, Rt, At) {
-      const bt = Lt.j;
-      return kt(tt[bt], tt[bt + 1], tt[bt + 2], tt[bt + 3], tt[bt + 4], tt[bt + 5], pt, ht, Rt, At)
+    function Ir(rr) {
+      return 0 === rr.index(2) ? null : rr.float()
     }
 
-    function kt(tt, pt, ht, Lt, Rt, At, bt, Ut, Gt, et) {
-      return (bt <= tt - et ? 0 : 1) | (bt >= pt + et ? 0 : 2) | (Ut <= ht - et ? 0 : 4) | (Ut >= Lt + et ? 0 : 8) | (Gt <= Rt - et ? 0 : 16) | (Gt >= At + et ? 0 : 32)
-    }
-    const mt = (() => {
-        const tt = [];
-        for (let pt = 0; pt < Lt.l.length; pt++) {
-          let ht = 0;
-          for (let Rt = pt + 1; Rt <= Lt.l.length; Rt++) {
-            const At = 1 << Lt.l[Rt - 1];
-            if (ht & At) break;
-            ht |= At, tt.push({
-              start: pt,
-              end: Rt,
-              Yh: ht
-            })
-          }
+    function vr(rr) {
+      return 0 === rr.index(2) ? null : function(rr) {
+        return {
+          color: cr(rr),
+          colour: cr(rr),
+          fontWeight: er(rr),
+          fontStyle: cr(rr),
+          fontSize: cr(rr),
+          opacity: Ir(rr)
         }
-        return tt
-      })(),
-      Tt = [];
-
-    function Ot(tt, pt) {
-      const ht = Lt.g[pt];
-      return tt[ht + 1] - tt[ht]
+      }(rr)
     }
 
-    function rt(tt, pt, ht) {
-      let Rt = 0;
-      for (let bt = 0; bt < Lt.i; bt++) Ot(tt, bt) > 0 && (Rt |= 1 << bt);
-      if (0 === (pt &= Rt)) return 0;
-      if (pt === Rt) return ht[0] = 0, ht[1] = tt[Lt.d], 1;
-      let At = null,
-        Ut = 1 / 0;
-      for (const et of function(tt) {
-          let pt = Tt[tt];
-          if (pt) return pt;
-          const ht = new Map,
-            Lt = (tt, pt) => {
-              const Lt = 4 * tt + pt.length / 2;
-              ht.has(Lt) || ht.set(Lt, {
-                Yh: tt,
-                windows: pt
-              })
-            };
-          for (const At of mt)
-            if ((At.Yh & tt) === tt && Lt(At.Yh, [At.start, At.end]), 0 !== (At.Yh & tt))
-              for (const pt of mt) pt.start < At.end || 0 !== (At.Yh & pt.Yh) || 0 === (pt.Yh & tt) || ((At.Yh | pt.Yh) & tt) !== tt || Lt(At.Yh | pt.Yh, [At.start, At.end, pt.start, pt.end]);
-          const Rt = [...ht.values()];
-          return pt = Rt.filter((tt => !Rt.some((pt => pt !== tt && (pt.Yh & tt.Yh) === pt.Yh && pt.windows.length <= tt.windows.length)))), Tt[tt] = pt, pt
-        }(pt)) {
-        let ht = (et.windows.length / 2 - 1) * bt;
-        const Gt = et.Yh & ~pt & Rt;
-        for (let pt = 0; pt < Lt.i; pt++) Gt & 1 << pt && (ht += Ot(tt, pt));
-        ht < Ut && (At = et, Ut = ht)
+    function Mr(rr) {
+      return {
+        str: tr(rr),
+        style: vr(rr),
+        clickableUrl: cr(rr)
       }
-      const Gt = At.windows;
-      for (let Lt = 0; Lt < Gt.length; Lt += 2) {
-        const pt = tt[Gt[Lt]];
-        ht[Lt] = pt, ht[Lt + 1] = tt[Gt[Lt + 1]] - pt
+    }
+
+    function Jr(rr) {
+      return rr.str()
+    }
+
+    function qr(rr) {
+      return rr.Qn(Jr)
+    }
+
+    function Hr(rr) {
+      return 0 === rr.index(2) ? null : qr(rr)
+    }
+
+    function ur(rr) {
+      return {
+        type: rr.str(),
+        progress: rr.float(),
+        width: cr(rr),
+        height: cr(rr),
+        colours: Hr(rr),
+        backgroundColour: cr(rr)
       }
-      return Gt.length / 2
+    }
+
+    function Tr(rr) {
+      return {
+        type: rr.str(),
+        action: rr.str(),
+        style: vr(rr)
+      }
+    }
+
+    function Yr(rr) {
+      const Wr = rr.index(7);
+      return 0 === Wr ? {
+        string: rr.str()
+      } : 1 === Wr ? {
+        entityName: wr(rr)
+      } : 2 === Wr ? {
+        translatedText: hr(rr)
+      } : 3 === Wr ? {
+        styledIcon: Gr(rr)
+      } : 4 === Wr ? {
+        vW: Mr(rr)
+      } : 5 === Wr ? {
+        styledProgressBar: ur(rr)
+      } : {
+        styledKeyBinding: Tr(rr)
+      }
+    }
+
+    function sr(rr) {
+      return rr.Qn(Yr)
+    }
+    const yr = ["progressBar", "timedClick", "gravityBar", "precisionBar", "rhythmClick"];
+
+    function ir(rr) {
+      return yr[rr.index(5)]
+    }
+
+    function Pr(rr) {
+      return 0 === rr.index(2) ? null : rr.double()
+    }
+
+    function jr(rr) {
+      return 0 === rr.index(2) ? null : function(rr) {
+        return {
+          wx: Pr(rr),
+          Ox: rr.double(),
+          kx: rr.double(),
+          hx: rr.bool(),
+          description: sr(rr),
+          bx: rr.str(),
+          scale: Pr(rr),
+          rotation: Pr(rr)
+        }
+      }(rr)
+    }
+
+    function rW(rr) {
+      return 0 === rr.index(2) ? null : rr.bool()
+    }
+
+    function WW(rr) {
+      return 0 === rr.index(2) ? null : function(rr) {
+        return {
+          Ix: rr.double(),
+          icon: rr.str(),
+          label: sr(rr),
+          vx: rr.bool(),
+          scale: Pr(rr),
+          rotation: Pr(rr),
+          Mx: rW(rr)
+        }
+      }(rr)
+    }
+
+    function oW(rr) {
+      return 0 === rr.index(2) ? null : function(rr) {
+        return {
+          wx: Pr(rr),
+          qx: rr.double(),
+          Hx: rr.double(),
+          ux: rr.double(),
+          gravity: rr.double(),
+          Tx: rr.double(),
+          Yx: rr.double(),
+          yx: rr.double(),
+          hx: rr.bool(),
+          description: sr(rr),
+          icon: cr(rr)
+        }
+      }(rr)
+    }
+
+    function mW(rr) {
+      return 0 === rr.index(2) ? null : function(rr) {
+        return {
+          speed: rr.double(),
+          Px: rr.double(),
+          label: sr(rr),
+          icon: cr(rr),
+          scale: Pr(rr),
+          rotation: Pr(rr)
+        }
+      }(rr)
+    }
+
+    function xW(rr) {
+      return 0 === rr.index(2) ? null : rr.long()
+    }
+
+    function VW(rr) {
+      return 0 === rr.index(2) ? null : function(rr) {
+        return {
+          rV: rr.long(),
+          WV: rr.double(),
+          oV: rr.double(),
+          mV: xW(rr),
+          label: sr(rr),
+          icon: cr(rr)
+        }
+      }(rr)
+    }
+
+    function ZW(rr) {
+      return {
+        type: ir(rr),
+        progressBar: jr(rr),
+        timedClick: WW(rr),
+        gravityBar: oW(rr),
+        precisionBar: mW(rr),
+        rhythmClick: VW(rr)
+      }
+    }
+    const dW = ["playerGone", "rateLimited"];
+
+    function RW(rr) {
+      return 0 === rr.index(2) ? null : function(rr) {
+        return dW[rr.index(2)]
+      }(rr)
+    }
+
+    function gW(rr) {
+      return rr.float()
+    }
+
+    function XW(rr) {
+      return rr.Qn(gW)
+    }
+
+    function nW(rr) {
+      return 0 === rr.index(2) ? null : XW(rr)
+    }
+
+    function SW(rr) {
+      return 0 === rr.index(2) ? null : sr(rr)
+    }
+
+    function EW(rr) {
+      return rr.long()
+    }
+
+    function BW(rr) {
+      return 0 === rr.index(2) ? null : function(rr) {
+        return rr.Qn(EW)
+      }(rr)
+    }
+
+    function NW(rr) {
+      return 0 === rr.index(2) ? null : function(rr) {
+        return {
+          tW: rr.str(),
+          eW: rr.long()
+        }
+      }(rr)
+    }
+
+    function UW(rr) {
+      const Wr = rr.index(3);
+      return 0 === Wr ? null : 1 === Wr ? rr.str() : hr(rr)
+    }
+
+    function zW(rr) {
+      return {
+        wV: rr.str(),
+        OV: rr.str(),
+        kV: rr.str()
+      }
+    }
+
+    function DW(rr) {
+      return {
+        yV: rr.str(),
+        iV: cr(rr),
+        PV: cr(rr),
+        jV: qr(rr)
+      }
+    }
+
+    function pW(rr) {
+      return rr.Qn(DW)
+    }
+
+    function KW(rr) {
+      return {
+        jo: rr.str(),
+        x: rr.long(),
+        y: rr.long(),
+        z: rr.long()
+      }
+    }
+
+    function LW(rr) {
+      return rr.Qn(KW)
+    }
+
+    function lW(rr) {
+      return 0 === rr.index(2) ? null : function(rr) {
+        return {
+          Lm: rr.float(),
+          lm: rr.long(),
+          Qm: rr.long()
+        }
+      }(rr)
+    }
+
+    function QW(rr) {
+      return {
+        blockName: rr.str(),
+        Em: rr.bool(),
+        Bm: rr.bool(),
+        Nm: rr.bool(),
+        Um: rr.float(),
+        zm: rr.float(),
+        Dm: rr.long(),
+        pm: lW(rr)
+      }
+    }
+
+    function FW(rr) {
+      return 0 === rr.index(2) ? null : function(rr) {
+        return rr.Qn(QW)
+      }(rr)
+    }
+
+    function aW(rr) {
+      return {
+        Xm: rr.str(),
+        nm: FW(rr)
+      }
+    }
+
+    function CW(rr) {
+      return {
+        blockName: rr.str(),
+        frequency: rr.float()
+      }
+    }
+
+    function AW(rr) {
+      return rr.Qn(CW)
+    }
+
+    function fW(rr) {
+      return {
+        Cm: rr.str(),
+        Am: rr.str(),
+        frequency: rr.float(),
+        fm: AW(rr)
+      }
+    }
+
+    function wW(rr) {
+      return rr.Qn(fW)
+    }
+
+    function OW(rr) {
+      return {
+        blockName: rr.str(),
+        radius: rr.long(),
+        hm: rr.long(),
+        xm: rr.long(),
+        Vm: rr.long(),
+        bm: rr.float()
+      }
+    }
+
+    function kW(rr) {
+      return rr.Qn(OW)
+    }
+
+    function hW(rr) {
+      return {
+        xm: rr.long(),
+        Vm: rr.long(),
+        Zm: rr.long(),
+        dm: rr.bool(),
+        Rm: aW(rr),
+        Fm: wW(rr),
+        Om: kW(rr)
+      }
+    }
+
+    function cW(rr) {
+      return rr.Qn(hW)
+    }
+
+    function bW(rr) {
+      return 0 === rr.index(2) ? null : function(rr) {
+        return {
+          name: rr.str(),
+          Mm: cr(rr)
+        }
+      }(rr)
+    }
+
+    function GW(rr) {
+      return 0 === rr.index(2) ? null : function(rr) {
+        return {
+          terrain: bW(rr),
+          Jm: kW(rr)
+        }
+      }(rr)
+    }
+
+    function tW(rr) {
+      return 0 === rr.index(2) ? null : function(rr) {
+        return {
+          layers: cW(rr),
+          Gm: GW(rr)
+        }
+      }(rr)
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const rr in modules) Object.freeze(modules[rr]);

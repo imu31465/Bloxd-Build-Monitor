@@ -1,9 +1,175 @@
 export const id = 357;
 export const ids = [357];
 export const modules = {
-  55675: tt => {
-    tt.exports = JSON.parse('{"texture":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAABACAYAAAATffeWAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAAALqSURBVFiF3Ze/T1NRFMc/73lb01IKija1TUv5MTgYojEsCungREiYnBxYHHUwLpLwBxhno4thYXDRyWCYHAiwSAyJMUQSWh4lLaQCJrVpoS3U4fU929De+2JNIH6X+3LuPd9+3733fU+PNv7mcdUlQgBMbqwAEAn42c7miAT8HPp+AjD68INGE+gA5UqmIbidzTWMMujKFSoCLW9Qr6JQOrbH2cFhNUFiP41FUqjoFEsVAHtUQQCkCm6iGKytpgHw3Or/o0rxksLl6aNc3KQauMtc3E0kEIJ3y+bsjX5nClyePpJbywz0hEllM2hjYVNV3gC/XIJ43hE2n+zRHIyjEkPBnZbnb6ElfeyyWylfSuAU/wGBMA5K0g1bnJmoSgmGenfaU/BoVwAQ9ZbsYNUXs5+n9BRI/EBEvSWqvhiiZiqncJKSK6j6YliOdP/7F7ziBIBkes9cMXpJSqC7RIiRhXkmN1bwihNevP0EQH/4ijTRJgDo6uq0A88e3IOaNyzFx5QEAuDjzREApnPrtg++v37buYJ2IMqVjL2J9bAsHoWniCk9ZR/VoQ+u+hoXqPxAfN261vIq+zu3FC8AulPjaEnQVva5IBCqBSo/aKnAOCi1mmpU8Lrjzw9YNRIgddENu4JXQbNGtvSDhlvYHbKrdBSDVEF9xKf2wCIs+0wS1T63nHWJEKL7jlLB2d+DBoKnmRWmc+uMLMw7JhD2dw98M3IEY9L1p6CpbprSDwByv3qbTjq5jdJNdOIV5+wY/wb/xg+cfvtNFfxIXkAzNjg69tvBZHqPpfgY5UqGqVpM2i8EY2byrmHWRSvZCfT6RIvIaTKAPjs4TDDmb+gTLNRbnFRBsz5Byzu0tHIlw9pqEur6hO1sBnBTLm4CETmBljeYi5s9A59NomgsTGI/jcvTB8g7F5HYTzPQEyZRxCZy1aQ7UaAtzkxUZSV+/MlLdb/QTok/+6/x7AmkfmAclNT9ApJ/Y0OdTcMN+A0wtxYL17jcCgAAAABJRU5ErkJggg==","alphaCutoff":0.05000000074505806,"vertices":[0.16347,0.71526,-0.5358,0.16347,0.71526,-0.5358,0.16347,0.71526,-0.5358,0.20306,0.69746,-0.6124,0.20306,0.69746,-0.6124,0.20306,0.69746,-0.6124,0.5198,0.83983,0,0.5198,0.83983,0,0.5198,0.83983,0,0.20306,0.34873,-0.1124,0.20306,0.34873,-0.1124,0.20306,0.34873,-0.1124,0.16347,0.36653,-0.0358,0.16347,0.36653,-0.0358,0.16347,0.36653,-0.0358,0.4802,0.5089,0.5765,0.4802,0.5089,0.5765,0.4802,0.5089,0.5765,0.4802,0.85763,0.0765,0.4802,0.85763,0.0765,0.4802,0.85763,0.0765,0.5198,0.4911,0.5,0.5198,0.4911,0.5,0.5198,0.4911,0.5,0.16347,0.36653,-0.0358,0.16347,0.36653,-0.0358,0.16347,0.36653,-0.0358,0.20306,0.34873,-0.1124,0.20306,0.34873,-0.1124,0.20306,0.34873,-0.1124,0.5198,0.4911,0.5,0.5198,0.4911,0.5,0.5198,0.4911,0.5,0.20306,0,0.3876,0.20306,0,0.3876,0.20306,0,0.3876,0.16347,0.0178,0.4642,0.16347,0.0178,0.4642,0.16347,0.0178,0.4642,0.4802,0.16017,1.0765,0.4802,0.16017,1.0765,0.4802,0.16017,1.0765,0.4802,0.5089,0.5765,0.4802,0.5089,0.5765,0.4802,0.5089,0.5765,0.5198,0.14237,1,0.5198,0.14237,1,0.5198,0.14237,1,0.4802,0.5089,0.5765,0.4802,0.5089,0.5765,0.4802,0.5089,0.5765,0.5198,0.4911,0.5,0.5198,0.4911,0.5,0.5198,0.4911,0.5,0.83653,0.63347,1.1124,0.83653,0.63347,1.1124,0.83653,0.63347,1.1124,0.5198,0.14237,1,0.5198,0.14237,1,0.5198,0.14237,1,0.4802,0.16017,1.0765,0.4802,0.16017,1.0765,0.4802,0.16017,1.0765,0.79694,0.30254,1.6889,0.79694,0.30254,1.6889,0.79694,0.30254,1.6889,0.79694,0.65127,1.1889,0.79694,0.65127,1.1889,0.79694,0.65127,1.1889,0.83653,0.28474,1.6124,0.83653,0.28474,1.6124,0.83653,0.28474,1.6124,0.4802,0.85763,0.0765,0.4802,0.85763,0.0765,0.4802,0.85763,0.0765,0.5198,0.83983,0,0.5198,0.83983,0,0.5198,0.83983,0,0.83653,0.9822,0.6124,0.83653,0.9822,0.6124,0.83653,0.9822,0.6124,0.5198,0.4911,0.5,0.5198,0.4911,0.5,0.5198,0.4911,0.5,0.4802,0.5089,0.5765,0.4802,0.5089,0.5765,0.4802,0.5089,0.5765,0.79694,0.65127,1.1889,0.79694,0.65127,1.1889,0.79694,0.65127,1.1889,0.79694,1,0.6889,0.79694,1,0.6889,0.79694,1,0.6889,0.83653,0.63347,1.1124,0.83653,0.63347,1.1124,0.83653,0.63347,1.1124],"uvs":[0.622708,0.123599,0.004605,0.123841,0.505609,0.23497,0.495366,0.24885,0.565007,0.123599,0.505609,0.249395,0.99443,0.249395,0.560097,0.123599,0.004605,0.24885,0.495366,0.12616,0.505609,0.219333,0.565007,0.001394,0.622708,0.001394,0.505609,0.233758,0.004605,0.001151,0.99443,0.233758,0.502457,0.001394,0.495366,0.001151,0.99443,0.23497,0.495366,0.123841,0.502457,0.123599,0.004605,0.12616,0.560097,0.001394,0.99443,0.219333,0.622708,0.373599,0.004605,0.373841,0.505609,0.48497,0.495366,0.49885,0.565007,0.373599,0.505609,0.499395,0.99443,0.499395,0.560097,0.373599,0.004605,0.49885,0.495366,0.37616,0.505609,0.469333,0.565007,0.251394,0.622708,0.251394,0.505609,0.483758,0.004605,0.251151,0.99443,0.483758,0.502457,0.251394,0.495366,0.251151,0.99443,0.48497,0.495366,0.373841,0.502457,0.373599,0.004605,0.37616,0.560097,0.251394,0.99443,0.469333,0.622708,0.623599,0.004605,0.623841,0.505609,0.73497,0.495366,0.74885,0.565007,0.623599,0.505609,0.749395,0.99443,0.749395,0.560097,0.623599,0.004605,0.74885,0.495366,0.62616,0.505609,0.719333,0.565007,0.501394,0.622708,0.501394,0.505609,0.733758,0.004605,0.501151,0.99443,0.733758,0.502457,0.501394,0.495366,0.501151,0.99443,0.73497,0.495366,0.623841,0.502457,0.623599,0.004605,0.62616,0.560097,0.501394,0.99443,0.719333,0.622708,0.873599,0.004605,0.873841,0.505609,0.98497,0.495366,0.99885,0.565007,0.873599,0.505609,0.999395,0.99443,0.999395,0.560097,0.873599,0.004605,0.99885,0.495366,0.87616,0.505609,0.969333,0.565007,0.751394,0.622708,0.751394,0.505609,0.983758,0.004605,0.751151,0.99443,0.983758,0.502457,0.751394,0.495366,0.751151,0.99443,0.98497,0.495366,0.873841,0.502457,0.873599,0.004605,0.87616,0.560097,0.751394,0.99443,0.969333],"indices":[2,5,6,8,3,9,4,0,11,11,0,12,17,14,19,14,1,19,2,6,18,20,7,22,8,9,21,10,13,23,13,15,23,20,22,16,26,29,30,32,27,33,28,24,35,35,24,36,41,38,43,38,25,43,26,30,42,44,31,46,32,33,45,34,37,47,37,39,47,44,46,40,50,53,54,56,51,57,52,48,59,59,48,60,65,62,67,62,49,67,50,54,66,68,55,70,56,57,69,58,61,71,61,63,71,68,70,64,74,77,78,80,75,81,76,72,83,83,72,84,89,86,91,86,73,91,74,78,90,92,79,94,80,81,93,82,85,95,85,87,95,92,94,88],"shades":[0.85,0.85,0.7,0.7,0.85,0.85,0.85,0.7,0.85,1,1,0.7,0.85,0.85,0.7,0.7,0.85,0.85,0.85,0.7,0.85,1,1,0.7,0.85,0.85,0.7,0.7,0.85,0.85,0.85,0.7,0.85,1,1,0.7,0.85,0.85,0.7,0.7,0.85,0.85,0.85,0.7,0.85,1,1,0.7]}')
+  54072: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "bakedVertexAnimation",
+      Vr = "#ifdef BAKED_VERTEX_ANIMATION_TEXTURE\n{\n#ifdef INSTANCES\nlet VATStartFrame: f32=vertexInputs.bakedVertexAnimationSettingsInstanced.x;let VATEndFrame: f32=vertexInputs.bakedVertexAnimationSettingsInstanced.y;let VATOffsetFrame: f32=vertexInputs.bakedVertexAnimationSettingsInstanced.z;let VATSpeed: f32=vertexInputs.bakedVertexAnimationSettingsInstanced.w;\n#else\nlet VATStartFrame: f32=uniforms.bakedVertexAnimationSettings.x;let VATEndFrame: f32=uniforms.bakedVertexAnimationSettings.y;let VATOffsetFrame: f32=uniforms.bakedVertexAnimationSettings.z;let VATSpeed: f32=uniforms.bakedVertexAnimationSettings.w;\n#endif\nlet totalFrames: f32=VATEndFrame-VATStartFrame+1.0;let time: f32=uniforms.bakedVertexAnimationTime*VATSpeed/totalFrames;let frameCorrection: f32=select(1.0,0.0,time<1.0);let numOfFrames: f32=totalFrames-frameCorrection;var VATFrameNum: f32=fract(time)*numOfFrames;VATFrameNum=(VATFrameNum+VATOffsetFrame) % numOfFrames;VATFrameNum=floor(VATFrameNum);VATFrameNum=VATFrameNum+VATStartFrame+frameCorrection;var VATInfluence : mat4x4<f32>;VATInfluence=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,vertexInputs.matricesIndices[0],VATFrameNum)*vertexInputs.matricesWeights[0];\n#if NUM_BONE_INFLUENCERS>1\nVATInfluence=VATInfluence+readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,vertexInputs.matricesIndices[1],VATFrameNum)*vertexInputs.matricesWeights[1];\n#endif\n#if NUM_BONE_INFLUENCERS>2\nVATInfluence=VATInfluence+readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,vertexInputs.matricesIndices[2],VATFrameNum)*vertexInputs.matricesWeights[2];\n#endif\n#if NUM_BONE_INFLUENCERS>3\nVATInfluence=VATInfluence+readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,vertexInputs.matricesIndices[3],VATFrameNum)*vertexInputs.matricesWeights[3];\n#endif\n#if NUM_BONE_INFLUENCERS>4\nVATInfluence=VATInfluence+readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,vertexInputs.matricesIndicesExtra[0],VATFrameNum)*vertexInputs.matricesWeightsExtra[0];\n#endif\n#if NUM_BONE_INFLUENCERS>5\nVATInfluence=VATInfluence+readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,vertexInputs.matricesIndicesExtra[1],VATFrameNum)*vertexInputs.matricesWeightsExtra[1];\n#endif\n#if NUM_BONE_INFLUENCERS>6\nVATInfluence=VATInfluence+readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,vertexInputs.matricesIndicesExtra[2],VATFrameNum)*vertexInputs.matricesWeightsExtra[2];\n#endif\n#if NUM_BONE_INFLUENCERS>7\nVATInfluence=VATInfluence+readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,vertexInputs.matricesIndicesExtra[3],VATFrameNum)*vertexInputs.matricesWeightsExtra[3];\n#endif\nfinalWorld=finalWorld*VATInfluence;}\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
+    }
+  },
+  54046: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "bakedVertexAnimationDeclaration",
+      Vr = "#ifdef BAKED_VERTEX_ANIMATION_TEXTURE\nuniform bakedVertexAnimationTime: f32;uniform bakedVertexAnimationSettings: vec4<f32>;var bakedVertexAnimationTexture : texture_2d<f32>;\n#ifdef INSTANCES\nattribute bakedVertexAnimationSettingsInstanced : vec4<f32>;\n#endif\nfn readMatrixFromRawSamplerVAT(smp : texture_2d<f32>,index : f32,frame : f32)->mat4x4<f32>\n{let offset=i32(index)*4;let frameUV=i32(frame);let m0=textureLoad(smp,vec2<i32>(offset+0,frameUV),0);let m1=textureLoad(smp,vec2<i32>(offset+1,frameUV),0);let m2=textureLoad(smp,vec2<i32>(offset+2,frameUV),0);let m3=textureLoad(smp,vec2<i32>(offset+3,frameUV),0);return mat4x4<f32>(m0,m1,m2,m3);}\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
+    }
+  },
+  54041: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "bonesDeclaration",
+      Vr = "#if NUM_BONE_INFLUENCERS>0\n#ifndef USE_VERTEX_PULLING\nattribute matricesIndices : vec4f;attribute matricesWeights : vec4f;\n#if NUM_BONE_INFLUENCERS>4\nattribute matricesIndicesExtra : vec4f;attribute matricesWeightsExtra : vec4f;\n#endif\n#endif\n#ifndef BAKED_VERTEX_ANIMATION_TEXTURE\n#ifdef BONETEXTURE\nvar boneSampler : texture_2d<f32>;uniform boneTextureInfo : vec2f;\n#else\nuniform mBones : array<mat4x4f,BonesPerMesh>;\n#endif\n#ifdef BONES_VELOCITY_ENABLED\nuniform mPreviousBones : array<mat4x4f,BonesPerMesh>;\n#endif\n#ifdef BONETEXTURE\nfn readMatrixFromRawSampler(smp : texture_2d<f32>,index : f32)->mat4x4f\n{let offset=i32(index)*4; \nlet textureWidth=i32(uniforms.boneTextureInfo.x);let y=offset/textureWidth;let x=offset % textureWidth;let m0=textureLoad(smp,vec2<i32>(x+0,y),0);let m1=textureLoad(smp,vec2<i32>(x+1,y),0);let m2=textureLoad(smp,vec2<i32>(x+2,y),0);let m3=textureLoad(smp,vec2<i32>(x+3,y),0);return mat4x4f(m0,m1,m2,m3);}\n#endif\n#endif\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
+    }
+  },
+  54069: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "bonesVertex",
+      Vr = "#ifndef BAKED_VERTEX_ANIMATION_TEXTURE\n#if NUM_BONE_INFLUENCERS>0\nvar influence : mat4x4<f32>;\n#ifdef BONETEXTURE\ninfluence=readMatrixFromRawSampler(boneSampler,vertexInputs.matricesIndices[0])*vertexInputs.matricesWeights[0];\n#if NUM_BONE_INFLUENCERS>1\ninfluence=influence+readMatrixFromRawSampler(boneSampler,vertexInputs.matricesIndices[1])*vertexInputs.matricesWeights[1];\n#endif \n#if NUM_BONE_INFLUENCERS>2\ninfluence=influence+readMatrixFromRawSampler(boneSampler,vertexInputs.matricesIndices[2])*vertexInputs.matricesWeights[2];\n#endif \n#if NUM_BONE_INFLUENCERS>3\ninfluence=influence+readMatrixFromRawSampler(boneSampler,vertexInputs.matricesIndices[3])*vertexInputs.matricesWeights[3];\n#endif \n#if NUM_BONE_INFLUENCERS>4\ninfluence=influence+readMatrixFromRawSampler(boneSampler,vertexInputs.matricesIndicesExtra[0])*vertexInputs.matricesWeightsExtra[0];\n#endif \n#if NUM_BONE_INFLUENCERS>5\ninfluence=influence+readMatrixFromRawSampler(boneSampler,vertexInputs.matricesIndicesExtra[1])*vertexInputs.matricesWeightsExtra[1];\n#endif \n#if NUM_BONE_INFLUENCERS>6\ninfluence=influence+readMatrixFromRawSampler(boneSampler,vertexInputs.matricesIndicesExtra[2])*vertexInputs.matricesWeightsExtra[2];\n#endif \n#if NUM_BONE_INFLUENCERS>7\ninfluence=influence+readMatrixFromRawSampler(boneSampler,vertexInputs.matricesIndicesExtra[3])*vertexInputs.matricesWeightsExtra[3];\n#endif \n#else \ninfluence=uniforms.mBones[i32(vertexInputs.matricesIndices[0])]*vertexInputs.matricesWeights[0];\n#if NUM_BONE_INFLUENCERS>1\ninfluence=influence+uniforms.mBones[i32(vertexInputs.matricesIndices[1])]*vertexInputs.matricesWeights[1];\n#endif \n#if NUM_BONE_INFLUENCERS>2\ninfluence=influence+uniforms.mBones[i32(vertexInputs.matricesIndices[2])]*vertexInputs.matricesWeights[2];\n#endif \n#if NUM_BONE_INFLUENCERS>3\ninfluence=influence+uniforms.mBones[i32(vertexInputs.matricesIndices[3])]*vertexInputs.matricesWeights[3];\n#endif \n#if NUM_BONE_INFLUENCERS>4\ninfluence=influence+uniforms.mBones[i32(vertexInputs.matricesIndicesExtra[0])]*vertexInputs.matricesWeightsExtra[0];\n#endif \n#if NUM_BONE_INFLUENCERS>5\ninfluence=influence+uniforms.mBones[i32(vertexInputs.matricesIndicesExtra[1])]*vertexInputs.matricesWeightsExtra[1];\n#endif \n#if NUM_BONE_INFLUENCERS>6\ninfluence=influence+uniforms.mBones[i32(vertexInputs.matricesIndicesExtra[2])]*vertexInputs.matricesWeightsExtra[2];\n#endif \n#if NUM_BONE_INFLUENCERS>7\ninfluence=influence+uniforms.mBones[i32(vertexInputs.matricesIndicesExtra[3])]*vertexInputs.matricesWeightsExtra[3];\n#endif \n#endif\nfinalWorld=finalWorld*influence;\n#endif\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
+    }
+  },
+  54080: (rr, Wr, or) => {
+    or.d(Wr, {
+      d: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "clipPlaneVertex",
+      Vr = "#ifdef CLIPPLANE\nvertexOutputs.fClipDistance=dot(worldPos,uniforms.vClipPlane);\n#endif\n#ifdef CLIPPLANE2\nvertexOutputs.fClipDistance2=dot(worldPos,uniforms.vClipPlane2);\n#endif\n#ifdef CLIPPLANE3\nvertexOutputs.fClipDistance3=dot(worldPos,uniforms.vClipPlane3);\n#endif\n#ifdef CLIPPLANE4\nvertexOutputs.fClipDistance4=dot(worldPos,uniforms.vClipPlane4);\n#endif\n#ifdef CLIPPLANE5\nvertexOutputs.fClipDistance5=dot(worldPos,uniforms.vClipPlane5);\n#endif\n#ifdef CLIPPLANE6\nvertexOutputs.fClipDistance6=dot(worldPos,uniforms.vClipPlane6);\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
+    }
+  },
+  54059: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "clipPlaneVertexDeclaration",
+      Vr = "#ifdef CLIPPLANE\nuniform vClipPlane: vec4<f32>;varying fClipDistance: f32;\n#endif\n#ifdef CLIPPLANE2\nuniform vClipPlane2: vec4<f32>;varying fClipDistance2: f32;\n#endif\n#ifdef CLIPPLANE3\nuniform vClipPlane3: vec4<f32>;varying fClipDistance3: f32;\n#endif\n#ifdef CLIPPLANE4\nuniform vClipPlane4: vec4<f32>;varying fClipDistance4: f32;\n#endif\n#ifdef CLIPPLANE5\nuniform vClipPlane5: vec4<f32>;varying fClipDistance5: f32;\n#endif\n#ifdef CLIPPLANE6\nuniform vClipPlane6: vec4<f32>;varying fClipDistance6: f32;\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
+    }
+  },
+  54087: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "fogVertex",
+      Vr = "#ifdef FOG\n#ifdef SCENE_UBO\nvertexOutputs.vFogDistance=(scene.view*worldPos).xyz;\n#else\nvertexOutputs.vFogDistance=(uniforms.view*worldPos).xyz;\n#endif\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
+    }
+  },
+  54061: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "fogVertexDeclaration",
+      Vr = "#ifdef FOG\nvarying vFogDistance: vec3f;\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
+    }
+  },
+  54050: (rr, Wr, or) => {
+    or.d(Wr, {
+      c: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "instancesDeclaration",
+      Vr = "#ifdef INSTANCES\nattribute world0 : vec4<f32>;attribute world1 : vec4<f32>;attribute world2 : vec4<f32>;attribute world3 : vec4<f32>;\n#ifdef INSTANCESCOLOR\nattribute instanceColor : vec4<f32>;\n#endif\n#if defined(THIN_INSTANCES) && !defined(WORLD_UBO)\nuniform world : mat4x4<f32>;\n#endif\n#if defined(VELOCITY) || defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nattribute previousWorld0 : vec4<f32>;attribute previousWorld1 : vec4<f32>;attribute previousWorld2 : vec4<f32>;attribute previousWorld3 : vec4<f32>;\n#ifdef THIN_INSTANCES\nuniform previousWorld : mat4x4<f32>;\n#endif\n#endif\n#else\n#if !defined(WORLD_UBO)\nuniform world : mat4x4<f32>;\n#endif\n#if defined(VELOCITY) || defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nuniform previousWorld : mat4x4<f32>;\n#endif\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
+    }
+  },
+  54066: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "instancesVertex",
+      Vr = "#ifdef INSTANCES\nvar finalWorld=mat4x4<f32>(vertexInputs.world0,vertexInputs.world1,vertexInputs.world2,vertexInputs.world3);\n#if defined(PREPASS_VELOCITY) || defined(VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nvar finalPreviousWorld=mat4x4<f32>(\nvertexInputs.previousWorld0,vertexInputs.previousWorld1,\nvertexInputs.previousWorld2,vertexInputs.previousWorld3);\n#endif\n#ifdef THIN_INSTANCES\n#if !defined(WORLD_UBO)\nfinalWorld=uniforms.world*finalWorld;\n#else\nfinalWorld=mesh.world*finalWorld;\n#endif\n#if defined(PREPASS_VELOCITY) || defined(VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nfinalPreviousWorld=uniforms.previousWorld*finalPreviousWorld;\n#endif\n#endif\n#else\n#if !defined(WORLD_UBO)\nvar finalWorld=uniforms.world;\n#else\nvar finalWorld=mesh.world;\n#endif\n#if defined(PREPASS_VELOCITY) || defined(VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nvar finalPreviousWorld=uniforms.previousWorld;\n#endif\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
+    }
+  },
+  54093: (rr, Wr, or) => {
+    or.d(Wr, {
+      c: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "vertexColorMixing",
+      Vr = "#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\nvertexOutputs.vColor=vec4f(1.0);\n#ifdef VERTEXCOLOR\n#ifdef VERTEXALPHA\nvertexOutputs.vColor*=colorUpdated;\n#else\nvertexOutputs.vColor=vec4f(vertexOutputs.vColor.rgb*colorUpdated.rgb,vertexOutputs.vColor.a);\n#endif\n#endif\n#ifdef INSTANCESCOLOR\nvertexOutputs.vColor*=vertexInputs.instanceColor;\n#endif\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
+    }
+  },
+  54182: (rr, Wr, or) => {
+    or.r(Wr), or.d(Wr, {
+      colorVertexShaderWGSL: () => Dr
+    });
+    var mr = or(41233),
+      xr = or(54041),
+      Vr = or(54046),
+      Zr = or(54059),
+      dr = or(54061),
+      Rr = or(54050),
+      gr = or(54066),
+      Xr = or(54069),
+      nr = or(54072),
+      Sr = or(54080),
+      Er = or(54087),
+      Br = or(54093);
+    const Nr = "colorVertexShader",
+      Ur = "attribute position: vec3f;\n#ifdef VERTEXCOLOR\nattribute color: vec4f;\n#endif\n#include<bonesDeclaration>\n#include<bakedVertexAnimationDeclaration>\n#include<clipPlaneVertexDeclaration>\n#include<fogVertexDeclaration>\n#ifdef FOG\nuniform view: mat4x4f;\n#endif\n#include<instancesDeclaration>\nuniform viewProjection: mat4x4f;\n#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\nvarying vColor: vec4f;\n#endif\n#define CUSTOM_VERTEX_DEFINITIONS\n@vertex\nfn main(input : VertexInputs)->FragmentInputs {\n#define CUSTOM_VERTEX_MAIN_BEGIN\n#ifdef VERTEXCOLOR\nvar colorUpdated: vec4f=vertexInputs.color;\n#endif\n#include<instancesVertex>\n#include<bonesVertex>\n#include<bakedVertexAnimation>\nvar worldPos: vec4f=finalWorld* vec4f(vertexInputs.position,1.0);vertexOutputs.position=uniforms.viewProjection*worldPos;\n#include<clipPlaneVertex>\n#include<fogVertex>\n#include<vertexColorMixing>\n#define CUSTOM_VERTEX_MAIN_END\n}";
+    mr.b.ShadersStoreWGSL[Nr] || (mr.b.ShadersStoreWGSL[Nr] = Ur);
+    const zr = [xr.b, Vr.e, Zr.e, dr.e, Rr.c, gr.e, Xr.b, nr.b, Sr.d, Er.b, Br.c];
+    for (const pr of zr) mr.b.IncludesShadersStoreWGSL[pr.name] || (mr.b.IncludesShadersStoreWGSL[pr.name] = pr.shader);
+    const Dr = {
+      name: Nr,
+      shader: Ur
+    }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const rr in modules) Object.freeze(modules[rr]);

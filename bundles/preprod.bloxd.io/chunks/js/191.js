@@ -1,1176 +1,1065 @@
 export const id = 191;
 export const ids = [191];
 export const modules = {
-  11446: (tt, pt, ht) => {
-    function Lt(tt, pt) {
-      return 0 === tt.length ? 0 : tt[Math.min(tt.length - 1, Math.floor(pt * tt.length))]
-    }
-
-    function Rt(tt) {
-      return tt.toFixed(1)
-    }
-    ht.d(pt, {
-      c: () => Rt,
-      e: () => Lt
-    })
-  },
-  45909: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => Kt,
-      c: () => Tt,
-      g: () => rt,
-      k: () => Ot,
-      o: () => ft
+  11310: (rr, Wr, or) => {
+    or.d(Wr, {
+      c: () => er,
+      f: () => br,
+      h: () => Gr
     });
-    var Lt = ht(417),
-      Rt = ht(2945),
-      At = ht(131),
-      bt = ht(41223),
-      Ut = ht(41448),
-      Gt = ht(41301),
-      et = ht(41707);
-    class kt {
-      constructor(tt, pt) {
-        this.pose = tt, this.nodes = void 0, this.nodes = tt.boneNames.map((tt => pt.get(tt)))
-      }
-      get lengthSeconds() {
-        return this.pose.clip.lengthSeconds
-      }
-      write(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        this.pose.pose(tt, pt), (0, et.s)(this.pose, this.nodes)
-      }
+    var mr = or(68),
+      xr = or(6278),
+      Vr = or(1267),
+      Zr = or(1725),
+      dr = or(25),
+      Rr = or(5739),
+      gr = or(2957),
+      Xr = or(727),
+      nr = or(2321),
+      Sr = or(2376),
+      Er = or(1329),
+      Br = or(20),
+      Nr = or(1920),
+      Ur = or(1247),
+      zr = or.n(Ur),
+      Dr = or(4561),
+      pr = or(11317),
+      Kr = or(1425);
+
+    function Lr(rr) {
+      return (0, pr.r)(rr, Xr.l, pr.f, pr.g, pr.h)
     }
 
-    function mt(tt) {
-      tt.unfreezeWorldMatrix();
-      for (const pt of tt.getChildren()) mt(pt)
-    }
-    async function Tt(tt, pt, ht, Lt) {
+    function lr(rr) {
       let {
-        keepTransforms: Rt,
-        backFaceCulling: At
-      } = Lt;
-      const bt = await (0, Gt.i)(pt, tt),
-        Ut = (0, Gt.f)(null !== ht && void 0 !== ht ? ht : pt, tt, void 0, At);
-      (0, Gt.k)(bt, Ut, {
-        keepTransforms: Rt,
-        backFaceCulling: At,
-        onProcessedMesh: pt => {
-          tt.LUt(pt, !1), pt.isVisible = !1
-        }
-      });
-      for (const Gt of bt.rootNodes) mt(Gt);
-      return bt
-    }
-
-    function Ot(tt, pt) {
-      for (const ht of [tt, ...tt.getChildMeshes()]) "isVisible" in ht && (ht.isVisible = pt)
-    }
-
-    function rt(tt) {
-      const pt = new Map;
-      for (const ht of tt.getNodes()) pt.set(ht.name, ht);
-      return pt
-    }
-
-    function ft(tt, pt, ht, Lt) {
-      Ot(tt, !0), (0, Gt.s)(tt, pt.overlayColour), ht.attachTransformNode(tt, Lt, ht.getNamedNode(Lt, pt.destNode))
-    }
-    class Kt {
-      constructor(tt, pt, ht) {
-        this.bK = tt, this.thinInstMgr = pt, this.dJ = ht, this.modelCache = {}, this.attachmentsByType = {}, this.shownBones = [], this.cosmeticNames = {}
-      }
-      loadModel(tt) {
-        const {
-          modelGlb: pt,
-          texture: ht,
-          animation: Lt
-        } = tt, Rt = (0, Gt.h)(pt, ht);
-        return Rt in this.modelCache || (this.modelCache[Rt] = (async () => {
-          try {
-            const Rt = rt(await Tt(this.bK, pt, ht, (0, Ut.g)(tt))),
-              At = void 0 === Lt ? null : (0, et.n)(Lt, (tt => {
-                const pt = Rt.get(tt);
-                return pt ? (0, et.k)(pt) : null
-              }));
-            return {
-              nodesByName: Rt,
-              bones: null === At ? null : new kt(At, Rt)
-            }
-          } catch (At) {
-            throw delete this.modelCache[Rt], console.error(`Failed to load preview attachment ${Rt}:`, At), At
-          }
-        })()), this.modelCache[Rt]
-      }
-      async update(tt, pt) {
-        var ht;
-        const {
-          thinInstMgr: At,
-          dJ: bt
-        } = this;
-        this.cosmeticNames[tt] = pt;
-        const Ut = this.attachmentsByType[tt];
-        if (Ut)
-          for (const {
-              mesh: Rt,
-              destNode: et,
-              bones: kt,
-              walkPosed: mt
-            }
-            of Ut) {
-            null !== kt && (0, Lt.eb)(this.shownBones, kt), null === mt || void 0 === mt || mt.write(0, 0), Ot(Rt, !1);
-            const tt = At.getNamedNode(bt, et);
-            At.detachTransformNodeIfFound(Rt, bt, tt)
-          }
-        this.attachmentsByType[tt] = [];
-        const Gt = (0, Rt.j)(tt, pt);
-        if (null !== Gt && void 0 !== Gt && null !== (ht = Gt.attachments) && void 0 !== ht && ht.length)
-          for (const Lt of Gt.attachments) {
-            let ht;
-            try {
-              ht = await this.loadModel(Lt)
-            } catch {
-              continue
-            }
-            if (this.cosmeticNames[tt] !== pt) return;
-            const Rt = ht.nodesByName.get(Lt.modelNode);
-            Rt ? (ft(Rt, Lt, At, bt), this.attachmentsByType[tt].push({
-              mesh: Rt,
-              modelGlb: Lt.modelGlb,
-              destNode: Lt.destNode,
-              nodesByName: ht.nodesByName,
-              bones: ht.bones,
-              walkBones: new Map,
-              walkPosed: null
-            }), null !== ht.bones && this.shownBones.push(ht.bones)) : console.error(`Preview attachment node ${Lt.modelNode} not found in ${Lt.modelGlb}`)
-          }
-      }
-      writeWalk(tt, pt, ht) {
-        for (const Lt in this.attachmentsByType)
-          for (const Rt of this.attachmentsByType[Lt]) {
-            const Lt = null === Rt.bones ? (0, At.b)(tt.attachmentClips, Rt.modelGlb) : void 0,
-              bt = void 0 === Lt ? null : it(Rt, Lt);
-            null !== bt && (bt.write(pt * bt.lengthSeconds, ht), Rt.walkPosed = 0 === ht ? null : bt)
-          }
-      }
-      writePoses(tt) {
-        for (const pt of this.shownBones) pt.write(tt)
-      }
-    }
-
-    function it(tt, pt) {
-      let ht = tt.walkBones.get(pt);
-      if (void 0 === ht) {
-        const {
-          nodesByName: Lt
-        } = tt, Rt = (0, et.n)(pt, (tt => {
-          const pt = Lt.get(tt);
-          return pt ? (pt.rotationQuaternion ??= bt.Quaternion.FromEulerVector(pt.rotation), (0, et.k)(pt)) : null
-        }));
-        ht = null === Rt ? null : new kt(Rt, Lt), tt.walkBones.set(pt, ht)
-      }
-      return ht
-    }
-  },
-  45871: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      openMobLineupPreview: () => xt,
-      openMobPreview: () => wt,
-      openPetPreview: () => Ht
-    });
-    var Lt = ht(44670),
-      Rt = ht(44918),
-      At = ht(45880),
-      bt = ht(41327),
-      Ut = ht(41223),
-      Gt = ht(45076),
-      et = ht(45901),
-      kt = ht(42676),
-      mt = ht(41299),
-      Tt = ht(40455),
-      Ot = ht(41214),
-      rt = ht(42588),
-      ft = ht(42586),
-      Kt = ht(42302),
-      it = ht(41448),
-      qt = ht(41301),
-      ot = ht(3028),
-      It = ht(45909),
-      Qt = ht(2945);
-    const Yt = new Map;
-
-    function Bt(tt, pt) {
-      const ht = function(tt) {
-        return tt.flatMap((tt => {
-          var pt;
-          let [ht, Lt] = tt;
-          const Rt = void 0 === Lt || null === (pt = (0, Qt.j)(ht, Lt)) || void 0 === pt ? void 0 : pt.attachments;
-          return null !== Rt && void 0 !== Rt ? Rt : []
-        }))
-      }(pt).map((pt => function(tt, pt) {
-        const {
-          modelGlb: ht,
-          texture: Lt
-        } = pt, Rt = (0, it.g)(pt), At = `${(0,qt.h)(ht,Lt)}|${Rt.keepTransforms}`;
-        let bt = Yt.get(At);
-        return bt || (bt = (0, It.c)(tt, ht, Lt, Rt).then(It.g, (tt => {
-          throw Yt.delete(At), tt
-        })), Yt.set(At, bt)), bt
-      }(tt, pt).then((tt => ({
-        attachment: pt,
-        nodes: tt
-      })), (tt => (console.error(`Mob preview: could not load ${pt.modelGlb}`, tt), null)))));
-      return Promise.all(ht).then((tt => tt.filter((tt => null !== tt))))
-    }
-    var Dt = ht(6627),
-      Mt = ht(42355),
-      Ct = ht(42322),
-      jt = ht(41988),
-      lt = ht(41808);
-    ht(45915), ht(45324), ht(45922);
-    const Xt = Math.PI - Math.PI / 16,
-      st = 6,
-      dt = Math.PI / 4;
-    let Wt = null;
-    const ut = {},
-      Pt = new Map;
-
-    function gt() {
-      if (null !== Wt) return Wt;
-      const tt = document.createElement("canvas");
-      tt.classList.add("MobPreviewCanvas");
-      const pt = new Lt.c(tt, !0, {
-        preserveDrawingBuffer: !0
-      });
-      pt.RUt = (0, ot.d)().Wm.engine.RUt;
-      const ht = new Rt.c(pt);
-      ht.clearColor = new bt.d(0, 0, 0, 0), ht.ambientColor = new bt.Color3(1, 1, 1);
-      const et = new At.e("qi", Math.PI / 2, Math.PI / 2, 1, Ut.ar.Zero(), ht),
-        kt = new Gt.c("light", new Ut.ar(-.1, 1, -.3), ht);
-      return kt.diffuse = new bt.Color3(1, 1, 1), kt.specular = new bt.Color3(1, 1, 1), kt.groundColor = new bt.Color3(.5, .5, .5), ht.onBeforeCameraRenderObservable.add((() => {
-        const tt = (0, ot.d)();
-        tt.um && tt.Wm.QJ.flushWithoutCulling()
-      })), Wt = {
-        engine: pt,
-        bK: ht,
-        canvas: tt,
-        camera: et
-      }, Wt
-    }
-
-    function Ft(tt) {
-      return ut[tt] ??= (0, Kt.w)(tt, gt().bK, !0).catch((pt => {
-        throw delete ut[tt], pt
-      })), ut[tt]
-    }
-
-    function nt(tt) {
-      let pt = Pt.get(tt);
-      return pt || (pt = jt.q[tt].loadModel(gt().bK, !1).then((tt => (tt.RD(!1), tt)), (pt => {
-        throw Pt.delete(tt), pt
-      })), Pt.set(tt, pt)), pt
-    }
-
-    function vt(tt) {
-      var pt, ht, Lt;
-      let {
-        mobType: Rt,
-        variation: At,
-        animation: bt
-      } = tt, Gt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, it = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, Qt = arguments.length > 3 ? arguments[3] : void 0;
-      const Yt = null !== (pt = null === Gt || void 0 === Gt ? void 0 : Gt.size) && void 0 !== pt ? pt : 1,
-        st = null !== (ht = null === Gt || void 0 === Gt ? void 0 : Gt.cosmetics) && void 0 !== ht ? ht : [],
-        dt = null !== (Lt = null === Gt || void 0 === Gt ? void 0 : Gt.bC) && void 0 !== Lt ? Lt : null;
-      let Wt = !1,
-        ut = null,
-        Pt = null;
+        slots: Wr,
+        highlightedSlotIdx: or,
+        centreLabel: mr,
+        onSelect: xr
+      } = rr;
       const {
-        engine: vt,
-        bK: Zt
-      } = gt(), yt = Zt.onBeforeRenderObservable.add((() => {
-        var tt;
-        null === (tt = Pt) || void 0 === tt || tt.render(vt.getDeltaTime())
-      })), Nt = null === dt ? null : nt(dt).catch((tt => (console.error(`Mob preview: could not load ${dt}`, tt), null)));
-      return Promise.all([Ft(Rt), Nt, Bt(gt().bK, st)]).then((tt => {
-        var pt, ht, Lt, Bt;
-        let [Ft, nt, vt] = tt;
-        if (Wt) return;
-        const Zt = (0, ot.d)().Wm.QJ,
-          {
-            hitBoxDimensions: yt
-          } = (0, kt.h)(Rt),
-          Nt = Dt.b / Math.max(yt.height, yt.width);
-        if (ut = (0, Kt.l)(Rt, Nt * Yt, !0, !0), Zt.setPosition(ut, it, -yt.height * Nt / 2 + (null !== (pt = null === Gt || void 0 === Gt ? void 0 : Gt.lift) && void 0 !== pt ? pt : 0) * Dt.c, 0), Zt.setRotationEulerY(ut, Xt), Ft.meshApi instanceof Ct.e && st.length > 0) {
-          for (const [tt, pt] of st) Ft.meshApi.updatePlayerCosmetic(null, ut, tt, pt, !0);
-          ! function(tt, pt) {
-            const ht = (0, ot.d)().Wm.QJ;
-            for (const {
-                attachment: At,
-                nodes: bt
-              }
-              of tt) {
-              const tt = bt.get(At.modelNode);
-              if (!tt) {
-                console.error(`Mob preview: attachment node ${At.modelNode} not found in ${At.modelGlb}`);
-                continue
-              }
-              let Ut = null;
-              try {
-                Ut = (0, qt.b)(tt, `${tt.name}Worn`), (0, It.o)(Ut, At, ht, pt)
-              } catch (Rt) {
-                var Lt;
-                console.error(`Mob preview: could not wear ${At.modelNode} of ${At.modelGlb}`, Rt), null === (Lt = Ut) || void 0 === Lt || Lt.dispose()
-              }
-            }
-          }(vt, ut)
-        } else Ft.meshApi.updateVariation(ut, Rt, null !== At && void 0 !== At ? At : "default");
-        null !== dt && null !== nt && function(tt, pt, ht, Lt) {
-          var Rt;
-          const At = jt.q[tt],
-            bt = (0, rt.l)();
-          (0, rt.e)(At, null === (Rt = (0, Mt.b)(ht).meshMetadata.heldItemPositionParams) || void 0 === Rt ? void 0 : Rt.itemOffset, bt);
-          const Gt = lt.e * bt.sm.y,
-            kt = bt.usesQuaternion ? bt.quaternion : Ut.Quaternion.FromEulerVector(bt.rotation),
-            mt = new et.e(`${pt.name}Hand`, gt().bK);
-          mt.position.Jw((0, ft.e)(bt.position, kt, Gt, At.heldModelOffsetY())), mt.rotationQuaternion = kt, mt.sm.set(bt.sm.x, Gt, bt.sm.z), pt.clone(`${pt.name}Held`, mt).RD(!0);
-          const Tt = (0, ot.d)().Wm.QJ;
-          Tt.attachTransformNode(mt, Lt, Tt.getNamedNode(Lt, "ArmRightMesh"))
-        }(dt, nt, Rt, ut), Zt.set(ut, "aOpacity", 1);
-        const wt = null !== (ht = (0, Mt.b)(Rt).meshMetadata.lifeformTypeForModelOverride) && void 0 !== ht ? ht : Rt;
-        Pt = new Ot.AnimatorState, Pt.thinInstMgr = Zt, Pt.dJ = ut, Pt.Ubt = Zt.Bbt(ut, 0), Pt.modelLifeformType = wt, Pt.nodeNameAliases = null !== (Lt = null === (Bt = (0, mt.b)(wt)) || void 0 === Bt ? void 0 : Bt.nodeNameAliases) && void 0 !== Lt ? Lt : null, Pt.startAnimation(bt, Tt.c.Movement), null === Qt || void 0 === Qt || Qt()
-      })).catch((tt => {
-        console.error(`Mob preview: could not load ${Rt}`, tt)
-      })), () => {
-        Wt = !0, Zt.onBeforeRenderObservable.remove(yt), null !== ut && (0, ot.d)().Wm.QJ.delete(ut)
-      }
-    }
-
-    function Zt(tt) {
-      let {
-        mobType: pt,
-        variation: ht,
-        metaInfo: Lt,
-        tamed: Rt
-      } = tt, At = !1, bt = null, Ut = 0;
-      const Gt = (0, ot.d)(),
-        et = Gt.Wm.QJ,
-        kt = tt => {
-          Ut += dt * (tt / 1e3) % (2 * Math.PI), et.setRotationEulerY(bt, Ut)
-        };
-      return Ft(pt).then((tt => {
-        if (At) return;
-        bt = (0, Kt.l)(pt, st, !0, !0), et.setPosition(bt, 0, -st, 0), tt.meshApi.updateVariation(bt, pt, ht);
-        const Ut = {
-          wool: "Sheared" !== Lt,
-          saddle: "Saddled" === Lt,
-          antlers: "Antlers" === Lt,
-          collar: Rt
-        };
-        for (const [pt, ht] of Object.entries(Ut)) et.hasGroup(bt, pt) && tt.meshApi.setMeshGroupVisibility(bt, pt, ht);
-        et.set(bt, "aOpacity", 1), Gt.on("renderTickBegin", kt)
-      })).catch((tt => {
-        console.error(`Pet preview: could not load ${pt}`, tt)
-      })), () => {
-        At = !0, Gt.off("renderTickBegin", kt), null !== bt && et.delete(bt)
-      }
-    }
-    class yt {
-      constructor(tt, pt) {
-        let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : .8;
-        this.place = pt, this.remove = null;
-        const {
-          engine: Lt,
-          bK: Rt,
-          canvas: At,
-          camera: bt
-        } = gt();
-        tt.appendChild(At), bt.fov = ht, bt.radius = Dt.c / (2 * Math.tan(ht / 2)), Lt.resize(), Lt.runRenderLoop((() => {
-          Rt.render()
-        }))
-      }
-      show(tt) {
-        var pt;
-        null === (pt = this.remove) || void 0 === pt || pt.call(this), this.remove = this.place(tt)
-      }
-      resize(tt, pt) {
-        const {
-          engine: ht,
-          canvas: Lt
-        } = gt();
-        Lt.width = tt, Lt.height = pt, ht.resize()
-      }
-      close() {
-        var tt;
-        gt().engine.stopRenderLoop(), null === (tt = this.remove) || void 0 === tt || tt.call(this), this.remove = null
-      }
-    }
-    class Nt {
-      constructor(tt) {
-        this.preview = void 0, this.view = {
-          figures: [],
-          shown: []
-        }, this.aspect = 1, this.placed = [], this.drawnView = null, this.preview = new yt(tt, (() => () => {}), .3)
-      }
-      show(tt) {
-        tt.figures !== this.view.figures && this.preload(tt.figures), this.view = tt, this.place()
-      }
-      resize(tt, pt) {
-        this.preview.resize(tt, pt), this.aspect = tt / pt, this.place()
-      }
-      close() {
-        this.preview.close();
-        for (const tt of this.placed) null === tt || void 0 === tt || tt.remove();
-        this.placed = [], this.drawnView = null
-      }
-      preload(tt) {
-        const pt = () => {};
-        Ft("NPC").catch(pt);
-        for (const {
-            bC: ht,
-            cosmetics: Lt
-          }
-          of tt) null !== ht && nt(ht).catch(pt), Bt(gt().bK, Lt).catch(pt)
-      }
-      place() {
-        const {
-          figures: tt,
-          shown: pt
-        } = this.view, ht = tt.map(((ht, Lt) => {
-          var Rt;
-          const At = null !== (Rt = this.placed[Lt]) && void 0 !== Rt ? Rt : null;
-          if (!pt[Lt]) return null === At || void 0 === At || At.remove(), null;
-          const bt = (Ut = (Lt + .5) / tt.length, Gt = this.aspect, (.5 - Ut) * Dt.c * Gt);
-          var Ut, Gt;
-          if (null !== At && At.figure === ht && At.x === bt) return At;
-          null === At || void 0 === At || At.remove();
-          const et = {
-            figure: ht,
-            x: bt,
-            placed: !1,
-            remove: () => {}
-          };
-          return et.remove = function(tt, pt, ht) {
-            return vt({
-              mobType: "NPC",
-              variation: null,
-              animation: tt.animation
-            }, tt, pt, ht)
-          }(ht, bt, (() => {
-            et.placed = !0, this.checkDrawn()
-          })), et
-        }));
-        for (const Lt of this.placed.slice(tt.length)) null === Lt || void 0 === Lt || Lt.remove();
-        this.placed = ht, this.checkDrawn()
-      }
-      checkDrawn() {
-        const {
-          view: tt
-        } = this;
-        this.placed.every(((pt, ht) => !tt.shown[ht] || !0 === (null === pt || void 0 === pt ? void 0 : pt.placed))) && this.drawnView !== tt && (this.drawnView = tt, gt().bK.onAfterRenderObservable.addOnce((() => {
-          var pt;
-          this.view === tt && this.drawnView === tt && (null === (pt = tt.onDrawn) || void 0 === pt || pt.call(tt))
-        })))
-      }
-    }
-
-    function wt(tt) {
-      return new yt(tt, vt)
-    }
-
-    function xt(tt) {
-      return new Nt(tt)
-    }
-
-    function Ht(tt) {
-      return new yt(tt, Zt)
-    }
-  },
-  43098: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => Tt
-    });
-    var Lt = ht(41340),
-      Rt = ht(41463),
-      At = ht(41439),
-      bt = ht(41356),
-      Ut = ht(41342);
-
-    function Gt(tt) {
-      return `\n\t\t\t\t${(0,Ut.o)(tt,"mat2","rotate",[{name:"ang",type:"float"}],`\
-      n\ t\ t\ t\ t\ t$ {
-        (0, Ut.s)(tt, "float", "s", "sin(ang)")
-      }\
-      n\ t\ t\ t\ t\ t$ {
-        (0, Ut.s)(tt, "float", "c", "cos(ang)")
-      }\
-      n\ t\ t\ t\ t\ treturn $ {
-        (0, Ut.h)(tt, "mat2", "c", "s", "-s", "c")
-      };\
-      n\ t\ t\ t\ t`)}\n\t\t\t`
-    }
-
-    function et(tt, pt) {
-      let ht = (0, Ut.xb)(tt, "skele" + (pt - 1));
-      for (let Rt = pt - 2; Rt >= 0; Rt--) ht = (0, Ut.kb)(tt, `boneIdx == ${Rt}`, (0, Ut.xb)(tt, `skele${Rt}`), ht);
-      const Lt = "bone.yz + rotate(bone.x) * pivot - pivot";
-      return `\n\t\t\t\t${(0,Ut.s)(tt,"int","boneIdx",(0,Ut.sb)(tt,"BLOXD_CAPE_MAX_Y - positionUpdated.y"))}\n\t\t\t\t${(0,Ut.s)(tt,"vec3","bone",ht)}\n\t\t\t\t${(0,Ut.s)(tt,"vec2","pivot",(0,Ut.h)(tt,"vec2","0.0",`${(0,Ut.Ib)(tt,"position")}.z`))}\n\t\t\t\t${(0,Ut.V)(tt)?`positionUpdated = vec3f(positionUpdated.x, positionUpdated.yz + (${Lt}));`:`positionUpdated.yz += ${Lt};`}\n\t\t`
-    }
-
-    function kt(tt) {
-      return `\n\t\t\t\t#ifdef NORMAL\n\t\t\t\tnormalUpdated = ${(0,Ut.h)(tt,"vec3","normalUpdated.x","rotate(bone.x) * normalUpdated.yz")};\n\t\t\t\t#endif\n\t\t`
-    }
-    const mt = {
-        x: 0,
-        y: 0,
-        z: 0,
-        Gm(tt, pt) {
-          return this.x = tt[pt], this.y = tt[pt + 1], this.z = tt[pt + 2], this
-        }
-      },
-      Tt = {
-        name: "Cape",
-        className: "CapeMaterialPlugin",
-        priority: 200,
-        defines: (tt, pt) => ({
-          ...(0, Lt.b)("CAPE"),
-          BLOXD_CAPE_BONES: `${tt}`,
-          BLOXD_CAPE_MAX_Y: (0, Rt.rb)(pt)
-        }),
-        getUniforms(tt) {
-          return (0, At.b)(function(tt) {
-            const pt = [];
-            for (let ht = 0; ht < tt; ht++) pt.push({
-              name: `skele${ht}`,
-              type: "highp vec3"
-            });
-            return pt
-          }(this.skeleLen), "vertex", tt)
+        t: Vr
+      } = (0, Er.v)();
+      return (0, Kr.jsxs)("div", {
+        className: "EmoteWheel",
+        style: {
+          width: 2 * pr.n + "rem",
+          height: 2 * pr.n + "rem"
         },
-        bind(tt) {
-          for (let pt = 0; pt < this.skeleLen; pt++) tt.updateVector3(`skele${pt}`, mt.Gm(this.skele, 3 * pt))
-        },
-        uniformsVersion() {
-          return this.bonesVersion
-        },
-        getCustomCode(tt, pt) {
-          return "vertex" !== tt ? null : {
-            CUSTOM_VERTEX_DEFINITIONS: Gt(pt),
-            CUSTOM_VERTEX_UPDATE_POSITION: et(pt, this.skeleLen),
-            CUSTOM_VERTEX_UPDATE_NORMAL: kt(pt)
-          }
-        }
-      };
-    (0, bt.j)(Tt)
-  },
-  42979: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => kt,
-      f: () => mt
-    });
-    var Lt = ht(41340),
-      Rt = ht(41439),
-      At = ht(41342),
-      bt = ht(41356);
-    const Ut = "bloxdTextLodBias",
-      Gt = [{
-        name: Ut,
-        type: "float"
-      }],
-      et = "bloxdTextSample",
-      kt = {
-        planes: -.5,
-        boards: -.5
-      },
-      mt = {
-        name: "TextSampler",
-        className: "TextSamplerMaterialPlugin",
-        priority: 60,
-        defines: () => (0, Lt.b)("TEXT_SAMPLER"),
-        getUniforms: tt => (0, Rt.b)(Gt, "fragment", tt),
-        bind(tt) {
-          tt.updateFloat(Ut, this.lodBias)
-        },
-        uniformsVersion: () => 0,
-        getCustomCode(tt, pt) {
-          if ("fragment" !== tt) return null;
-          const ht = (0, At.A)(pt, `vec4 ${et}(sampler2D s, vec2 uv, float bias)`, `fn ${et}(t: texture_2d<f32>, ts: sampler, uv: vec2f, bias: f32) -> vec4f`),
-            Lt = (0, At.A)(pt, "texture2D(s, uv, bias)", "textureSampleBias(t, ts, uv, bias)"),
-            Rt = `${(0,At.L)(pt,"vDiffuseUV")} + uvOffset`,
-            bt = (0, At.A)(pt, `${et}(diffuseSampler, ${Rt}, ${(0,At.xb)(pt,Ut)})`, `${et}(diffuseSampler, diffuseSamplerSampler, ${Rt}, ${(0,At.xb)(pt,Ut)})`);
-          return {
-            CUSTOM_FRAGMENT_DEFINITIONS: `\n\t\t\t\t${ht} {\n\t\t\t\t\t${(0,At.s)(pt,"vec4","texel",Lt)}\n\t\t\t\t\t// 8-bit premultiplied rounding can put the quotient just over 1; only alpha 0 hits the floor,\n\t\t\t\t\t// where the colour is 0 anyway.\n\t\t\t\t\treturn ${(0,At.h)(pt,"vec4",`clamp(texel.rgb / max(texel.a, 1.0 / 255.0), ${(0,At.h)(pt,"vec3","0.0")}, ${(0,At.h)(pt,"vec3","1.0")})`,"texel.a")};\n\t\t\t\t}\n\t\t\t`,
-            [(0, At.v)(pt)]: `baseColor = ${bt};`
-          }
-        }
-      };
-    (0, bt.j)(mt)
-  },
-  45922: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      CapeMaterialPlugin: () => It,
-      HueTintMaterialPlugin: () => Qt,
-      LifeformMaterialPlugin: () => Yt,
-      OverlayMaterialPlugin: () => Bt
-    });
-    var Lt = ht(45927),
-      Rt = ht(42218);
-    class At extends((0, Lt.d)(Rt.e)) {}(0, Lt.f)(Rt.e, At);
-    var bt = ht(41455);
-    class Ut extends((0, Lt.d)(bt.h)) {}(0, Lt.f)(bt.h, Ut);
-    var Gt = ht(42044);
-    class et extends((0, Lt.d)(Gt.h)) {}(0, Lt.f)(Gt.h, et);
-    var kt = ht(41478),
-      mt = ht(45088),
-      Tt = ht(41470);
-    class Ot extends((0, Lt.d)(Tt.g)) {
-      constructor(tt, pt, ht) {
-        super(tt, pt, ht), (0, kt.j)(tt)
-      }
-      dispose(tt) {
-        (0, kt.m)(this._material), super.dispose(tt)
-      }
-    }(0, Lt.f)(Tt.g, Ot), (0, Tt.j)({
-      disableUnusedSpecularTerm: Lt.c,
-      isLightingDisabled: tt => tt instanceof mt.StandardMaterial && tt.disableLighting
-    });
-    var rt = ht(42979);
-    class ft extends((0, Lt.d)(rt.f)) {}(0, Lt.f)(rt.f, ft);
-    var Kt = ht(43098),
-      it = ht(41332),
-      qt = ht(42326),
-      ot = ht(41465);
-    class It extends((0, Lt.d)(Kt.e)) {}(0, Lt.f)(Kt.e, It);
-    class Qt extends((0, Lt.d)(it.b)) {}(0, Lt.f)(it.b, Qt);
-    class Yt extends((0, Lt.d)(qt.k)) {}(0, Lt.f)(qt.k, Yt);
-    class Bt extends((0, Lt.d)(ot.b)) {}(0, Lt.f)(ot.b, Bt)
-  },
-  11523: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => Rt,
-      f: () => bt,
-      g: () => Ut,
-      i: () => Gt
-    });
-    var Lt = ht(26);
-    const Rt = "touchSprintChanged";
-    let At = !0;
-
-    function bt() {
-      return At
-    }
-
-    function Ut(tt) {
-      tt !== At && (At = tt, Lt.m.bm(Rt, tt))
-    }
-
-    function Gt(tt, pt) {
-      return null !== tt && null !== pt && tt > pt
-    }
-  },
-  45927: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => Nt,
-      d: () => ot,
-      f: () => Et
-    });
-    var Lt = ht(45088),
-      Rt = ht(45931),
-      At = ht(45983),
-      bt = ht(45939),
-      Ut = ht(42021),
-      Gt = ht(42024),
-      et = ht(42029),
-      kt = ht(42033),
-      mt = ht(41430),
-      Tt = ht(41384),
-      Ot = ht(41388),
-      rt = ht(45947),
-      ft = ht(41356),
-      Kt = ht(41376),
-      it = ht(41342);
-
-    function qt(tt, pt) {
-      return Object.assign((function(tt, ht, Lt, Rt) {
-        return pt(this.featureState, tt, ht, Lt, Rt)
-      }), {
-        fm: tt
+        children: [(0, Kr.jsxs)("svg", {
+          className: "EmoteWheelSvg",
+          viewBox: `0 0 ${pr.l} ${pr.l}`,
+          children: [Wr.map(((rr, Wr) => (0, Kr.jsx)("path", {
+            d: Lr(Wr),
+            className: zr()("EmoteWheelWedge", {
+              EmoteWheelWedgeHighlighted: Wr === or,
+              EmoteWheelWedgeDisabled: null === rr
+            }),
+            onClick: Wr => {
+              Wr.stopPropagation(), null !== rr && (null === xr || void 0 === xr || xr(rr))
+            },
+            "aria-label": null !== rr ? (0, gr.g)(rr).displayName : Vr("emotes:emptySlot")
+          }, Wr))), (0, Kr.jsx)("circle", {
+            className: "EmoteWheelOuterRing",
+            cx: pr.f,
+            cy: pr.f,
+            r: pr.h
+          }), (0, Kr.jsx)("circle", {
+            className: "EmoteWheelInnerRing",
+            cx: pr.f,
+            cy: pr.f,
+            r: pr.g
+          }), null !== or && (0, Kr.jsx)("path", {
+            className: "EmoteWheelWedgeOutline",
+            d: Lr(or)
+          })]
+        }), Wr.map(((rr, Wr) => {
+          const mr = (0, pr.x)(Wr, Xr.l),
+            xr = pr.c * Math.cos(mr),
+            Vr = pr.c * Math.sin(mr);
+          return (0, Kr.jsx)("div", {
+            className: zr()("EmoteWheelSlotIcon", {
+              EmoteWheelSlotIconHighlighted: Wr === or,
+              EmoteWheelSlotIconDisabled: null === rr
+            }),
+            style: {
+              left: `calc(50% + ${xr}rem)`,
+              top: `calc(50% + ${Vr}rem)`,
+              backgroundImage: null !== rr ? `url(${(0,Dr.f)("emote",rr)})` : void 0
+            },
+            "aria-hidden": !0
+          }, Wr)
+        })), (0, Kr.jsx)("div", {
+          className: "EmoteWheelHint SmallTextBold",
+          children: mr
+        })]
       })
     }
+    var Qr = or(11322),
+      Fr = or(11327),
+      ar = or(11226),
+      Cr = or(11336),
+      Ar = or(4193),
+      fr = or(11338),
+      wr = or(11341),
+      Or = or(11345),
+      kr = or(2763);
 
-    function ot(tt) {
-      const pt = class extends rt.e {
-          constructor(pt, ht) {
-            const Lt = (0, Kt.$)(pt),
-              Rt = Lt && (0, Kt.r)(Lt, tt.name);
-            for (var At = arguments.length, bt = new Array(At > 2 ? At - 2 : 0), Ut = 2; Ut < At; Ut++) bt[Ut - 2] = arguments[Ut];
-            super(pt, tt.name, tt.priority, Rt ? Rt.defines : tt.defines(...bt), !1), this.featureState = void 0, this.featureState = ht, this._pluginManager._addPlugin(this), this._enable(!0), (0, Kt.v)(this._material, tt, this.featureState, this._pluginDefineNames)
-          }
-          getClassName() {
-            return tt.className
-          }
-          isCompatible(tt) {
-            return tt === it.c.GLSL || tt === it.c.WGSL
-          }
-        },
-        ht = (0, ft.f)(tt);
-      for (const [Lt, Rt] of Object.entries(ft.c)) {
-        const At = tt[Lt];
-        if (At) {
-          const tt = ht[Lt];
-          Object.defineProperty(pt.prototype, Rt, {
-            value: qt(At, tt),
-            writable: !0,
-            configurable: !0
-          })
-        }
-      }
-      return pt
-    }
-    class It extends(ot(Ut.b)) {}
-    var Qt = ht(44670),
-      Yt = ht(45954),
-      Bt = ht(45962);
-
-    function Dt(tt, pt, ht) {
-      return (0, Bt.f)(ht, pt.urls, (() => async function(tt, pt, ht) {
-        const {
-          width: Lt
-        } = tt[0].getSize(), Rt = tt.map(((tt, ht) => {
-          var Rt;
-          const At = Math.round(tt.getSize().height / Lt),
-            bt = null === pt || void 0 === pt ? void 0 : pt[ht];
-          return {
-            pixels: bt && bt.byteLength === Lt * Lt * At * 4 ? bt : null !== (Rt = Mt.get(tt.getInternalTexture())) && void 0 !== Rt ? Rt : tt._readPixelsSync(),
-            layers: At
-          }
-        })), At = Math.min(ht.Vr().getCaps().texture2DArrayMaxLayerCount, 256), Ut = (0, Bt.e)(Rt, Lt, At).map((tt => {
-          let {
-            pixels: pt,
-            layers: Rt
-          } = tt;
-          return {
-            atlas: new Yt.e(pt, Lt, Lt, Rt, Qt.c.TEXTUREFORMAT_RGBA, ht, !0, !1, bt.b.NEAREST_NEAREST_MIPLINEAR),
-            layers: Rt
-          }
-        }));
-        return tt.forEach(((tt, pt) => {
-          const Lt = tt.getInternalTexture();
-          Mt.has(Lt) || (! function(tt, pt) {
-            const ht = pt.createRawTexture(new Uint8Array(4), 1, 1, Qt.c.TEXTUREFORMAT_RGBA, !1, !1, bt.b.NEAREST_SAMPLINGMODE);
-            tt._hardwareTexture.release(), pt.unbindAllTextures(), ht._swapAndDie(tt, !1)
-          }(Lt, ht.Vr()), Mt.set(Lt, Rt[pt].pixels))
-        })), Ut
-      }(tt, pt.pixels, ht)))
-    }
-    const Mt = new WeakMap;
-    var Ct = ht(42038);
-    class jt extends(ot(Gt.e)) {
-      constructor(tt, pt) {
-        super(tt, pt), this.loaded = new Set, this.mirrors = void 0, this.mirrors = pt.textures.map((tt => tt.mirror)), pt.useWebGL2 && !pt.imagesPerAtlas.length && pt.textureAtlases.splice(0, pt.textureAtlases.length, ...this.mirrors.map((() => null))), this.mirrors.forEach(((tt, pt) => {
-          tt.onLoadObservable.add((tt => {
-            this.setTextureArrayData(tt, pt).catch((tt => {
-              console.error(`Failed to build the texture arrays, at atlas ${pt}`, tt)
+    function hr(rr, Wr) {
+      const [or, xr] = (0, mr.useState)(!1), [Vr, Zr] = (0, mr.useState)(!1), [dr, Rr] = (0, mr.useState)(null), [gr, Xr] = (0, mr.useState)(0), nr = (0, mr.useRef)(null), Sr = (0, mr.useRef)(rr);
+      Sr.current = rr;
+      const Er = (0, mr.useRef)(Wr);
+      Er.current = Wr;
+      const Nr = (0, mr.useCallback)((() => {
+        const rr = nr.current;
+        null !== rr && (rr(), Xr((rr => rr + 1))), xr(!0)
+      }), []);
+      return (0, mr.useEffect)((() => {
+        const rr = function() {
+          const rr = (0, kr.n)("wheelClosedDraw");
+          return "zero" === rr || "off" === rr ? rr : "nearZero"
+        }();
+        if ("off" === rr) return void(0, Or.c)();
+        const Wr = "nearZero" === rr,
+          or = (0, fr.e)(),
+          mr = performance.now();
+        let Vr, dr = !1,
+          gr = () => {},
+          Xr = () => {};
+        const Nr = () => {
+            gr(), Xr(), clearTimeout(Vr)
+          },
+          Ur = rr => {
+            dr = !0, or.stop(), (0, Or.g)(rr, performance.now() - mr, Wr ? .004 : 0)
+          },
+          zr = rr => {
+            gr = (0, wr.o)(or, (() => {
+              Er.current() || Br.d.get("isAppSkipped") ? Vr = setTimeout((() => {
+                zr(rr)
+              }), 1e3) : rr()
+            }))
+          },
+          pr = () => {
+            zr((() => {
+              const rr = Sr.current.findIndex((rr => null !== rr));
+              if (rr < 0) return void Ur("with no emote to highlight");
+              const or = () => {
+                nr.current = null, Rr(null), Zr(!1)
+              };
+              nr.current = () => {
+                Nr(), or(), pr()
+              }, Zr(Wr), Rr(rr), Xr = (0, wr.f)((() => {
+                Vr = setTimeout((() => {
+                  or(), Ur("with its highlight")
+                }), 150)
+              }))
+            }))
+          };
+        return zr((() => {
+          xr(!0), Zr(Wr), Xr = (0, wr.f)((() => {
+            Zr(!1), (0, wr.h)(function(rr) {
+              return rr.flatMap((rr => {
+                const Wr = null !== rr ? (0, Dr.f)("emote", rr) : null;
+                return null !== Wr ? [Wr] : []
+              }))
+            }(Sr.current), wr.b).then((() => {
+              dr || pr()
             }))
           }))
-        })), (0, Ct.j)(pt, tt.shaderLanguage)
-      }
-      async setTextureArrayData(tt, pt) {
-        const ht = this.featureState,
-          {
-            width: Lt,
-            height: Rt
-          } = tt.getSize(),
-          At = this._material.shaderLanguage;
-        if (!ht.useWebGL2) return void(0, Ct.h)(this._material, ht, pt, Lt, Math.round(Rt / Lt), At);
-        if (this.loaded.add(pt), this.loaded.size < this.mirrors.length) return;
-        const bt = await Dt(this.mirrors, ht.sources, this._material.bJ());
-        (0, Ct.d)(this._material, ht, bt, Lt, At)
+        })), () => {
+          dr = !0, Nr(), or.stop(), nr.current = null
+        }
+      }), []), {
+        keptInPlace: or,
+        closedDrawing: Vr,
+        closedHighlightSlotIdx: dr,
+        faceKey: gr,
+        noteOpen: Nr
       }
     }
-    var lt = ht(45968),
-      Xt = ht(45141),
-      st = ht(41223),
-      dt = ht(45972),
-      Wt = ht(45254),
-      ut = ht(45129),
-      Pt = ht(45901),
-      gt = ht(41665),
-      Ft = ht(45978);
-    class nt extends lt.c {
-      getData() {
-        return null
-      }
-      _rebuild() {}
-      restore() {
-        super._rebuild()
-      }
-    }
-    const vt = {
-      Mesh: dt.d,
-      TransformNode: Pt.e,
-      Um: lt.c,
-      VertexBuffer: lt.g,
-      BoundingInfo: Xt.b,
-      ar: st.ar,
-      ArenaBuffer: nt,
-      SubMesh: ut.d,
-      VertexData: Wt.b,
-      MirroredGeometry: Ft.b,
-      meshFromArrays: Ft.c,
-      plainMeshFromArrays: Ft.e
-    };
-    (0, gt.f)(vt);
-    var Zt = ht(41478);
-    class yt extends(ot(kt.i)) {
-      constructor(tt, pt) {
-        if (super(tt, pt), tt instanceof Lt.StandardMaterial && pt.dirLightCount > 0) {
-          const pt = tt,
-            ht = pt._blockDirtyMechanism;
-          pt._blockDirtyMechanism = !0, tt.disableLighting = !0, pt._blockDirtyMechanism = ht;
-          const Lt = (0, Kt.$)(tt);
-          Lt && (Lt.disableLighting = !0, (0, Kt.Z)(Lt))
-        }(0, Zt.j)(tt)
-      }
-      dispose(tt) {
-        (0, Zt.m)(this._material), super.dispose(tt)
-      }
+    or(11355);
+    let cr = null;
+
+    function br() {
+      return null !== cr
     }
 
-    function Nt(tt, pt) {
-      if (!(pt instanceof Lt.StandardMaterial) || pt.specularTexture) return;
+    function Gr() {
+      return "pad" === cr
+    }
+
+    function tr() {
+      return "inGame" === Br.d.get("gameState") && !(0, Nr.p)()
+    }
+    const er = (0, mr.memo)((function() {
       const {
-        r: ht,
-        g: Rt,
-        b: At
-      } = pt.specularColor;
-      0 === ht && 0 === Rt && 0 === At && (tt.SPECULARTERM = !1)
-    }(0, kt.f)({
-      disableUnusedSpecularTerm: Nt
-    });
-    var wt = ht(41398),
-      xt = ht(41680);
-    const Ht = new RegExp(`^#define ${et.b}\\s*$`, "m");
-    class Vt extends(ot(et.d)) {
-      constructor(tt, pt) {
-        super(tt, pt), this.Wr = !1, pt.ditherOnlyWhileFading && (xt.e.add(tt), this.prewarmDitherTwins(tt))
-      }
-      prewarmDitherTwins(tt) {
-        const pt = new WeakSet;
-        tt.onEffectCreatedObservable.add((ht => {
-          let {
-            effect: Lt,
-            subMesh: Rt
-          } = ht;
-          if (this.featureState.prewarmingDither || pt.has(Lt)) return;
-          pt.add(Lt);
-          const At = null === Rt || void 0 === Rt ? void 0 : Rt.getMesh();
-          At && !Ht.test(Lt.defines) && tt.bJ().onAfterRenderObservable.addOnce((() => {
-            this.prewarmDither(At) || pt.delete(Lt)
-          }))
-        }))
-      }
-      prewarmDither(tt) {
-        if (this.Wr || tt.mF()) return !1;
-        const pt = new ut.d(0, 0, 0, 0, 0, tt, void 0, !1, !1);
-        this.featureState.prewarmingDither = !0;
-        try {
-          this._material.isReadyForSubMesh(tt, pt)
-        } finally {
-          this.featureState.prewarmingDither = !1
+        t: rr
+      } = (0, Er.v)(), {
+        userContext: Wr
+      } = (0, Vr.d)(), [or, Br] = (0, mr.useState)(null), [Ur, Dr] = (0, mr.useState)(null), Lr = (0, mr.useRef)(null), fr = (0, mr.useCallback)((rr => {
+        Lr.current = rr, Dr(rr)
+      }), []), wr = (0, mr.useRef)(0), Or = (0, mr.useRef)(null), kr = (0, mr.useRef)({
+        x: 0,
+        y: 0
+      }), Gr = (0, mr.useRef)(null), [er, Ir] = (0, mr.useState)(0), vr = (0, mr.useMemo)((() => function(rr) {
+        const Wr = [];
+        for (let mr = 0; mr < Xr.l; mr++) {
+          var or;
+          Wr.push(null !== (or = rr[mr]) && void 0 !== or ? or : null)
         }
-        return null !== pt.effect
-      }
-      dispose(tt) {
-        this.Wr = !0, super.dispose(tt)
-      }
-    }
-    class ct extends(ot(mt.c)) {}
-    const zt = new Map;
-
-    function Et(tt, pt) {
-      zt.set(tt, pt)
-    }
-    Et(Ut.b, It), Et(Gt.e, jt), Et(et.d, Vt), Et(kt.i, yt), Et(mt.c, ct), (0, Tt.b)({
-      create: (tt, pt) => {
-        const ht = new Lt.StandardMaterial(tt.name, pt);
-        return (0, wt.m)(tt, ht), ht.detailMap._pluginDefineNames
-      },
-      write: (tt, pt, ht) => {
-        (0, wt.V)(tt.mirror, pt, ht)
-      },
-      addFeature: (tt, pt, ht) => {
-        const Lt = zt.get(pt.feature);
-        if (!Lt) throw new Error(`${pt.feature.name} has no plugin class (registerPluginClass)`);
-        new Lt(tt.mirror, pt.state, ...ht)
-      },
-      texture: (tt, pt, ht) => {
-        let {
-          url: Lt,
-          noMipmap: Rt,
-          invertY: At,
-          samplingMode: Ut,
-          data: Gt,
-          sets: et
-        } = ht;
-        if (!Gt) {
-          const ht = new bt.b(Lt, pt, Rt, At, Ut, null, ((tt, pt) => {
-            (0, Ot.Q)(Lt, (0, Ot.ab)(tt, pt))
-          }));
-          return Object.assign(ht, et), void(0, Ot.F)(tt, ht)
-        }
-        const kt = {},
-          mt = new Promise(((tt, pt) => {
-            kt.onLoad = tt, kt.onError = (tt, ht) => {
-              pt(new Error(`${Gt.context}: ${(null===ht||void 0===ht?void 0:ht.message)||tt||"Failed to load texture"}`))
-            }
-          })),
-          {
-            mimeType: Tt,
-            bytes: rt,
-            label: ft
-          } = Gt,
-          Kt = {
-            noMipmap: Rt,
-            invertY: !1,
-            samplingMode: Ut,
-            ...kt,
-            mimeType: Tt,
-            loaderOptions: void 0,
-            useSRGBBuffer: !1
-          },
-          it = new bt.b(null, pt, Kt);
-        wt.q.set(it, mt), Object.assign(it, et), it.updateURL(Lt, rt);
-        const qt = it.getInternalTexture();
-        qt && (qt.label = ft), tt.uvSet = it.coordinatesIndex, tt.matrix.set((0, wt.M)(it)), (0, Ot.F)(tt, it)
-      },
-      cube: (tt, pt, ht) => {
-        let {
-          rootUrl: Lt,
-          files: At,
-          noMipmap: Ut,
-          luminance: Gt
-        } = ht;
-        const {
-          samplingMode: et
-        } = tt.sampler, kt = et === (0, Ot.x)(Ut) ? null : () => {
-          (0, wt.L)(mt, et)
-        }, mt = new Rt.d(Lt, pt, null, Ut, At, kt, null, (0, Ot.v)(Gt));
-        mt.coordinatesMode = bt.b.SKYBOX_MODE, (0, Ot.F)(tt, mt)
-      },
-      canvas: (tt, pt, ht) => {
-        let {
-          width: Lt,
-          height: Rt,
-          mipmaps: Ut,
-          samplingMode: Gt,
-          hasAlpha: et = !1,
-          wrap: kt = bt.b.CLAMP_ADDRESSMODE
-        } = ht;
-        const mt = new At.d(pt, {
-          width: Lt,
-          height: Rt
-        }, tt, Ut, Gt);
-        mt.hasAlpha = et, mt.wrapU = kt, mt.wrapV = kt;
-        const Tt = (0, wt.z)(mt);
-        return (0, wt.A)(Tt, mt), Tt
-      }
-    })
-  },
-  45978: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => kt,
-      c: () => mt,
-      e: () => Tt
-    });
-    var Lt = ht(45968),
-      Rt = ht(44897),
-      At = ht(45141),
-      bt = ht(45261),
-      Ut = ht(45972),
-      Gt = ht(45254),
-      et = ht(41533);
-    class kt extends bt.c {
-      constructor() {
-        super(...arguments), this.model = null, this.onGeometryUpdated = (tt, pt) => {
-          this.releaseUnlessInstanced(pt)
-        }, this.onLinked = null
-      }
-      link(tt) {
-        var pt;
-        (0, et.m)(tt), this.model = tt, null === (pt = this.onLinked) || void 0 === pt || pt.call(this, tt)
-      }
-      relink() {
-        this.release();
-        const tt = [];
-        for (const Rt of Object.values(this._vertexBuffers))
-          if (!Rt.getIsInstanced()) {
-            const {
-              byteOffset: pt,
-              byteStride: ht,
-              type: Lt,
-              normalized: At
-            } = Rt;
-            tt.push({
-              kind: Rt.getKind(),
-              data: Rt.getData(),
-              offset: pt,
-              stride: ht,
-              components: Rt.getSize(),
-              glType: Lt,
-              isNormalized: At
-            })
-          } const pt = this._indices.length ? this._indices : null,
-          {
-            minimum: ht,
-            maximum: Lt
-          } = this.extend;
-        this.link(new et.g(tt, pt, this.getTotalVertices(), new Float64Array(ht.bUt()), new Float64Array(Lt.bUt())))
-      }
-      copy(tt) {
-        if (!this.model) return super.copy(tt);
-        const pt = new kt(tt, this.bJ()),
-          ht = this.UUt(void 0, !0);
-        ht && pt.setIndices(ht);
-        let bt = !1;
-        for (const At in this._vertexBuffers) {
-          const tt = this._vertexBuffers[At],
-            ht = tt.getData();
-          if (!ht) continue;
-          const Ut = tt.getSize(),
-            {
-              type: Gt,
-              byteOffset: et,
-              byteStride: kt,
-              normalized: mt
-            } = tt;
-          bt ||= tt.isUpdatable();
-          const Tt = tt.getIsInstanced() ? (ht instanceof Array ? 4 * ht.length : ht.byteLength) / kt : this.getTotalVertices(),
-            Ot = (0, Rt.t)(ht, Ut, Gt, et, kt, Tt, !0),
-            rt = {
-              updatable: tt.isUpdatable(),
-              stride: Ut,
-              type: Gt,
-              normalized: mt,
-              takeBufferOwnership: !0,
-              instanced: tt.getIsInstanced()
-            };
-          pt.setVerticesBuffer(new Lt.g(this.Vr(), Ot, At, rt), Tt)
-        }
-        return pt._updatable = bt, pt._boundingInfo = new At.b(this.extend.minimum, this.extend.maximum), pt.relink(), pt
-      }
-      static mergeMeshes(tt, pt, ht, Lt, Rt, At) {
-        const Gt = tt[0].bJ(),
-          et = new Ut.d(tt[0].name + "_merged", Gt),
-          mt = new kt(bt.c.RandomId(), Gt, void 0, !1, et);
-        try {
-          if (!Ut.d.MergeMeshes(tt, pt, ht, et, Rt, At)) return et.dispose(), null
-        } catch (Tt) {
-          throw et.dispose(), Tt
-        }
-        return mt.relink(), et
-      }
-      removeVerticesData(tt) {
-        this.releaseUnlessInstanced(tt), super.removeVerticesData(tt)
-      }
-      dispose() {
-        this.release(), super.dispose()
-      }
-      releaseUnlessInstanced(tt) {
-        var pt;
-        tt && null !== (pt = this.getVertexBuffer(tt)) && void 0 !== pt && pt.getIsInstanced() || this.release()
-      }
-      release() {
-        this.model && ((0, et.q)(this.model), this.model = null)
-      }
-    }
-
-    function mt(tt, pt, ht) {
-      let Lt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new Ut.d(tt, ht);
-      const Rt = (0, et.k)(pt),
-        {
-          positions: At,
-          normals: mt,
-          uvs: Tt,
-          indices: Ot,
-          named: rt = {}
-        } = pt,
-        ft = new Gt.b;
-      ft.positions = At, ft.normals = null !== mt && void 0 !== mt ? mt : null, ft.uvs = null !== Tt && void 0 !== Tt ? Tt : null, ft.indices = Ot;
-      const Kt = new kt(bt.c.RandomId(), ht, ft, !1, Lt);
-      for (const {
-          kind: bt,
-          components: Ut
-        }
-        of Rt.vertexAttributes) bt in rt && Lt.setVerticesData(bt, rt[bt], !1, Ut);
-      return Kt.link(Rt), Lt
-    }
-
-    function Tt(tt, pt, ht) {
-      let Lt = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const Rt = new Ut.d(tt, ht),
-        {
-          positions: At,
-          normals: bt,
-          uvs: et,
-          indices: kt
-        } = pt;
-      return Object.assign(new Gt.b, {
-        positions: At,
-        normals: bt,
-        uvs: et,
-        indices: kt
-      }).applyToMesh(Rt, Lt), Rt
-    }
-  },
-  45962: (tt, pt, ht) => {
-    function Lt(tt, pt, ht) {
-      const Lt = pt * pt * 4,
-        Rt = tt[0].layers,
-        At = Rt * (tt.length - 1) + tt[tt.length - 1].layers,
-        bt = new Uint8Array(At * Lt);
-      tt.forEach(((pt, ht) => {
-        const At = ht + 1 < tt.length ? Math.min(pt.layers, Rt) : pt.layers;
-        bt.set(new Uint8Array(pt.pixels.buffer, pt.pixels.byteOffset, At * Lt), ht * Rt * Lt)
+        return Wr
+      }((0, Ar.v)(Wr))), [Wr, er, Wr.getOwnedCosmeticPacks(), Wr.dailyDrop]), {
+        keptInPlace: Mr,
+        closedDrawing: Jr,
+        closedHighlightSlotIdx: qr,
+        faceKey: Hr,
+        noteOpen: ur
+      } = hr(vr, br);
+      (0, Sr.c)("cosmeticsUpdated", (rr => {
+        rr.some((rr => rr.local && "emote" === rr.OV)) && Ir((rr => rr + 1))
       }));
-      const Ut = Math.max(1, Math.min(At, ht || At));
-      if (Ut === At) return [{
-        pixels: bt,
-        layers: At
-      }];
-      const Gt = [];
-      for (let et = 0; et < At; et += Ut) {
-        const tt = Math.min(At, et + Ut);
-        Gt.push({
-          pixels: bt.slice(et * Lt, tt * Lt),
-          layers: tt - et
-        })
-      }
-      return Gt
-    }
-    ht.d(pt, {
-      e: () => Lt,
-      f: () => At
-    });
-    const Rt = new WeakMap;
-
-    function At(tt, pt, ht) {
-      var Lt, At;
-      const bt = null !== (Lt = Rt.get(tt)) && void 0 !== Lt ? Lt : new Map;
-      Rt.set(tt, bt);
-      const Ut = null !== (At = bt.get(pt[0])) && void 0 !== At ? At : [];
-      bt.set(pt[0], Ut);
-      const Gt = Ut.find((tt => tt.urls.length === pt.length && tt.urls.every(((tt, ht) => tt === pt[ht]))));
-      if (Gt) return Gt.built;
-      const et = {
-        urls: [...pt],
-        built: ht()
+      const Tr = (0, mr.useRef)(!1),
+        Yr = (0, mr.useCallback)((function(rr) {
+          let Wr = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+          "pad" === rr && (0, Fr.f)(), Tr.current = Wr, ur(), kr.current = {
+            x: 0,
+            y: 0
+          }, fr(null), Br(rr)
+        }), [fr, ur]),
+        sr = (0, mr.useCallback)((() => {
+          Br(null), fr(null), kr.current = {
+            x: 0,
+            y: 0
+          }
+        }), [fr]),
+        yr = (0, mr.useCallback)((rr => {
+          if (Date.now() < wr.current) return;
+          const Wr = (0, gr.g)(rr),
+            or = !!Wr.holdUntilMove,
+            mr = or ? 600 : Math.ceil(1e3 * Wr.animation.animation_length / gr.b) + 200;
+          wr.current = Date.now() + mr, Or.current = rr, nr.gameBridge.send("playEmote", rr), nr.gameBridge.send("applyTemporaryThirdPerson", or ? {} : {
+            durationMs: mr
+          })
+        }), []);
+      (0, Zr.e)("requestToggleEmoteWheel", (() => {
+        null === or ? tr() && Yr("click") : sr()
+      })), (0, Zr.e)("requestEmoteWheelHoldOpen", (() => {
+        null === or && tr() && Yr((0, Qr.e)() ? "hold" : "click")
+      })), (0, Zr.e)("requestEmoteWheelPadOpen", (rr => {
+        null !== or || !tr() || (0, ar.c)() || (0, Cr.r)() || Yr("pad", rr)
+      })), (0, Zr.e)("requestEmoteRepeatLast", (() => {
+        if (null !== or || !tr() || (0, ar.c)() || (0, Cr.r)()) return;
+        const rr = Or.current;
+        null !== rr && vr.includes(rr) ? yr(rr) : Yr("pad", !0)
+      }));
+      const ir = () => {
+        const rr = Lr.current,
+          Wr = null !== rr ? vr[rr] : null;
+        null !== Wr && "pad" === or && Date.now() < wr.current || (sr(), null !== Wr && yr(Wr))
       };
-      return Ut.push(et), et.built.catch((() => {
-        Ut.splice(Ut.indexOf(et), 1)
-      })), et.built
+      (0, Zr.e)("emoteWheelPadAim", (rr => {
+        if ("pad" !== or) return;
+        const Wr = (0, pr.D)(rr, Xr.l, Lr.current);
+        fr(null !== Wr && null !== vr[Wr] ? Wr : null)
+      })), (0, Zr.e)("requestEmoteWheelPadCommit", (rr => {
+        "pad" !== or || rr && Tr.current || ir()
+      })), (0, Zr.e)("appManagerUpdated|activeInputDevice", (rr => {
+        null !== or && "pad" === or !== ("gamepad" === rr) && sr()
+      })), (0, mr.useLayoutEffect)((() => (cr = or, (0, Rr.t)("emoteWheel", "pad" === or), dr.l.Un(Rr.n), () => {
+        cr = null, (0, Rr.t)("emoteWheel", !1), dr.l.Un(Rr.n)
+      })), [or]), (0, Zr.e)("requestEmoteWheelHoldRelease", (() => {
+        "hold" === or && ir()
+      })), (0, Zr.e)("requestEmoteWheelClose", (() => {
+        null !== or && sr()
+      })), (0, Zr.e)("appManagerUpdated|gameState", (rr => {
+        "inGame" !== rr && sr()
+      }));
+      const Pr = () => {
+        (0, Nr.p)() && sr()
+      };
+      (0, Zr.e)("appManagerUpdated|openEverythingMenuName", Pr), (0, Zr.e)("appManagerUpdated|openInGameMenuName", Pr), (0, Zr.e)("pointerLockUpdate", (rr => {
+        rr || "hold" !== or || sr()
+      })), (0, mr.useEffect)((() => {
+        if (null === or) return;
+        const rr = rr => {
+          "Escape" === rr.key && (rr.stopImmediatePropagation(), rr.preventDefault(), sr())
+        };
+        return document.addEventListener("keydown", rr, !0), () => {
+          document.removeEventListener("keydown", rr, !0)
+        }
+      }), [or, sr]), (0, xr.b)(!0, "click" === or, "EmoteWheelOverlay"), (0, mr.useEffect)((() => {
+        if ("hold" === or) return nr.gameBridge.send("holdEmoteWheel", !0), () => {
+          nr.gameBridge.send("holdEmoteWheel", !1)
+        }
+      }), [or]), (0, mr.useEffect)((() => {
+        if ("hold" !== or) return;
+        const rr = parseFloat(window.getComputedStyle(document.documentElement).fontSize),
+          Wr = pr.n * rr,
+          mr = pr.m * rr,
+          xr = rr => {
+            let or = kr.current.x + rr.movementX,
+              xr = kr.current.y + rr.movementY;
+            const Vr = Math.hypot(or, xr);
+            if (Vr > Wr) {
+              const rr = Wr / Vr;
+              or *= rr, xr *= rr
+            }
+            kr.current = {
+              x: or,
+              y: xr
+            }, fr(function(rr, Wr, or, mr) {
+              if (Math.hypot(rr, Wr) < or) return null;
+              const xr = (0, pr.u)(rr, Wr, Xr.l);
+              return null === mr[xr] ? null : xr
+            }(or, xr, mr, vr))
+          };
+        return document.addEventListener("mousemove", xr), () => {
+          document.removeEventListener("mousemove", xr)
+        }
+      }), [or, vr, fr]);
+      const jr = null === or,
+        rW = !jr || Mr;
+      if ((0, mr.useLayoutEffect)((() => {
+          var rr;
+          null === (rr = Gr.current) || void 0 === rr || rr.toggleAttribute("inert", jr)
+        }), [jr, rW]), !rW) return null;
+      const WW = jr ? qr : "hold" === or || "pad" === or ? Ur : null,
+        oW = function(rr, Wr, or) {
+          const mr = null !== Wr ? rr[Wr] : null;
+          return null !== mr ? (0, gr.g)(mr).displayName : or("emotes:pickEmote")
+        }(vr, jr ? qr : Ur, rr);
+      return (0, Kr.jsx)("div", {
+        ref: Gr,
+        className: zr()("EmoteWheelOverlay EmoteWheelOverlayInPlace", {
+          EmoteWheelOverlayPad: "pad" === or,
+          EmoteWheelOverlayClosed: jr,
+          EmoteWheelOverlayClosedDrawing: jr && Jr,
+          EmoteWheelOverlayClosedHighlight: jr && null !== qr
+        }),
+        "aria-hidden": !!jr || void 0,
+        onMouseDown: jr ? void 0 : rr => {
+          rr.target === rr.currentTarget && sr()
+        },
+        children: (0, Kr.jsx)(lr, {
+          slots: vr,
+          highlightedSlotIdx: WW,
+          centreLabel: oW,
+          onSelect: jr ? void 0 : rr => {
+            sr(), yr(rr)
+          }
+        }, Hr)
+      })
+    }))
+  },
+  11263: (rr, Wr, or) => {
+    or.d(Wr, {
+      c: () => Zr,
+      d: () => Vr
+    });
+    var mr = or(2304);
+    const xr = /^(?:Key[A-Z]|Digit[0-9]|Arrow(?:Up|Down|Left|Right)|Space)$/,
+      Vr = rr => "string" === typeof rr.icon && "" !== rr.icon && "string" === typeof rr.keycode && xr.test(rr.keycode),
+      Zr = rr => "Space" === rr ? "_" : mr.f[rr]
+  },
+  11322: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => xr
+    });
+    var mr = or(20);
+
+    function xr() {
+      return !mr.d.get("isTouchScreen") && null !== document.pointerLockElement
     }
-  }
+  },
+  11341: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Xr,
+      f: () => Br,
+      h: () => Er,
+      k: () => Ur,
+      o: () => Nr
+    });
+    var mr = or(68),
+      xr = or(3954),
+      Vr = or(25),
+      Zr = or(20),
+      dr = or(11345),
+      Rr = or(11338),
+      gr = or(881);
+    const Xr = 2e3,
+      nr = 2,
+      Sr = 8;
+
+    function Er(rr, Wr) {
+      let {
+        lowPriority: or = !1
+      } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const mr = rr.map((rr => {
+        const Wr = new Image;
+        return or && (Wr.fetchPriority = "low"), Wr.src = rr, Wr.decode().catch((() => {}))
+      }));
+      return new Promise((rr => {
+        const or = setTimeout((() => {
+          rr("timed out")
+        }), Wr);
+        Promise.all(mr).then((() => {
+          clearTimeout(or), rr("decoded")
+        }))
+      }))
+    }
+
+    function Br(rr) {
+      let Wr = 0,
+        or = 0;
+      const mr = () => {
+        Wr++, Wr > nr ? rr() : or = requestAnimationFrame(mr)
+      };
+      return or = requestAnimationFrame(mr), () => {
+        cancelAnimationFrame(or)
+      }
+    }
+
+    function Nr(rr, Wr) {
+      let or, mr = !1,
+        xr = () => {};
+      const Vr = () => {
+        if (mr) return;
+        const Zr = rr.pollMsUntilIdle();
+        Zr > 0 ? or = setTimeout(Vr, Zr) : xr = (0, gr.e)((or => {
+          mr || (or.timeRemaining() < Sr || rr.pollMsUntilIdle() > 0 ? Vr() : Wr())
+        }))
+      };
+      return Vr(), () => {
+        mr = !0, clearTimeout(or), xr()
+      }
+    }
+
+    function Ur(rr, Wr) {
+      let {
+        drawsOnShow: or = !1
+      } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const gr = (0, xr.k)(),
+        [Xr, nr] = (0, mr.useState)((() => gr.shown || !or && Zr.d.get("isAppSkipped")));
+      return (0, mr.useEffect)((() => {
+        if (Xr) return;
+        let mr, xr = !1,
+          Sr = () => {},
+          Er = performance.now(),
+          Ur = () => {},
+          zr = !or,
+          Dr = null,
+          pr = null,
+          Kr = () => {};
+        const Lr = () => {
+            var rr;
+            Kr(), null === (rr = pr) || void 0 === rr || rr.stop(), pr = null
+          },
+          lr = Wr => {
+            xr || (xr = !0, Lr(), nr(!0), (0, dr.k)(rr, Wr, performance.now() - Er))
+          },
+          Qr = or ? () => {} : gr.whenShown((() => {
+            lr("cut short as the in-game UI showed")
+          })),
+          Fr = Vr.l.subscribe("appManagerUpdated|isAppSkipped", (rr => {
+            if (rr && zr) lr("cut short by a full-screen prompt");
+            else if (!rr && null !== Dr) {
+              const rr = Dr;
+              Dr = null, rr()
+            }
+          }));
+        return zr && Zr.d.get("isAppSkipped") && lr("cut short by a full-screen prompt"), xr || Wr({
+          over: () => xr,
+          afterFrames: rr => {
+            Sr = Br((() => {
+              xr || rr()
+            }))
+          },
+          whenShown: rr => {
+            const Wr = () => {
+              xr || (zr = !0, Er = performance.now(), rr())
+            };
+            Ur = gr.whenShown((() => {
+              Zr.d.get("isAppSkipped") ? Dr = Wr : Wr()
+            }))
+          },
+          whenIdle: rr => {
+            Kr = Nr(pr ??= (0, Rr.e)(), (() => {
+              xr || rr()
+            }))
+          },
+          after: (rr, Wr) => {
+            mr = setTimeout((() => {
+              xr || Wr()
+            }), rr)
+          },
+          finish: lr
+        }), () => {
+          xr = !0, clearTimeout(mr), Sr(), Lr(), Qr(), Ur(), Vr.l.unsubscribe(Fr)
+        }
+      }), []), !Xr
+    }
+  },
+  11317: (rr, Wr, or) => {
+    or.d(Wr, {
+      B: () => Sr,
+      D: () => Er,
+      c: () => Vr,
+      f: () => dr,
+      g: () => gr,
+      h: () => Rr,
+      l: () => Zr,
+      m: () => xr,
+      n: () => mr,
+      r: () => Br,
+      u: () => nr,
+      x: () => Xr
+    });
+    const mr = 14,
+      xr = 6,
+      Vr = (mr + xr) / 2,
+      Zr = 200,
+      dr = Zr / 2,
+      Rr = Zr / 2 - 1,
+      gr = xr / mr * (Zr / 2),
+      Xr = (rr, Wr) => -Math.PI / 2 + 2 * rr * Math.PI / Wr,
+      nr = (rr, Wr, or) => {
+        const mr = 2 * Math.PI / or;
+        return (Math.round((Math.atan2(Wr, rr) + Math.PI / 2) / mr) % or + or) % or
+      },
+      Sr = .5,
+      Er = (rr, Wr, or) => Math.hypot(rr.x, rr.y) < Sr ? or : nr(rr.x, rr.y, Wr),
+      Br = (rr, Wr, or, mr, xr) => {
+        const Vr = Math.PI / Wr,
+          Zr = Xr(rr, Wr),
+          dr = Zr - Vr,
+          Rr = Zr + Vr,
+          gr = (rr, Wr) => `${or+rr*Math.cos(Wr)} ${or+rr*Math.sin(Wr)}`;
+        return [`M ${gr(mr,dr)}`, `L ${gr(xr,dr)}`, `A ${xr} ${xr} 0 0 1 ${gr(xr,Rr)}`, `L ${gr(mr,Rr)}`, `A ${mr} ${mr} 0 0 0 ${gr(mr,dr)}`, "Z"].join(" ")
+      }
+  },
+  11369: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Zr
+    });
+    var mr = or(68),
+      xr = or(11290),
+      Vr = or(3951);
+
+    function Zr() {
+      const rr = (0, Vr.n)("shopInfo"),
+        [, Wr] = (0, mr.useState)((() => (0, xr.c)(rr)));
+      return (0, Vr.k)("shopInfo", (rr => {
+        Wr((0, xr.c)(rr))
+      })), !(0, xr.c)(rr)
+    }
+  },
+  11258: (rr, Wr, or) => {
+    or.d(Wr, {
+      d: () => Vr,
+      g: () => Zr,
+      j: () => dr,
+      k: () => xr
+    });
+    var mr = or(11263);
+    const xr = rr => {
+        const Wr = [];
+        rr.holdingGun && Wr.push({
+          kind: "reload"
+        }), rr.touchscreenActionButton && Wr.push({
+          kind: "touchButton",
+          label: rr.touchscreenActionButton
+        });
+        for (const Vr of null !== (or = null === (xr = rr.customButtons) || void 0 === xr ? void 0 : xr.filter(mr.d)) && void 0 !== or ? or : []) {
+          var or, xr;
+          Wr.push({
+            kind: "customButton",
+            id: Vr.id,
+            icon: Vr.icon,
+            description: Vr.description
+          })
+        }
+        return Wr
+      },
+      Vr = rr => rr.length >= 2,
+      Zr = rr => "specialAction" !== rr.kind,
+      dr = (rr, Wr) => {
+        if (null === rr || null === Wr) return rr === Wr;
+        if (rr.kind !== Wr.kind) return !1;
+        switch (rr.kind) {
+          case "reload":
+            return !0;
+          case "specialAction":
+            return rr.action === Wr.action;
+          case "customButton":
+            return rr.id === Wr.id && rr.icon === Wr.icon;
+          case "touchButton":
+            return rr.label === Wr.label
+        }
+      }
+  },
+  11253: (rr, Wr, or) => {
+    or.d(Wr, {
+      d: () => Xr,
+      f: () => Er,
+      h: () => nr,
+      j: () => Br
+    });
+    var mr = or(68),
+      xr = or(25),
+      Vr = or(1725),
+      Zr = or(11258),
+      dr = or(11270);
+    let Rr = null;
+    const gr = () => Rr,
+      Xr = rr => {
+        (0, Zr.j)(Rr, rr) || (Rr = rr, xr.l.Un(dr.e, Rr))
+      },
+      nr = () => {
+        const [rr, Wr] = (0, mr.useState)(gr);
+        return (0, Vr.e)(dr.e, Wr), rr
+      };
+    let Sr = !1;
+    const Er = rr => {
+        rr !== Sr && (Sr = rr, xr.l.Un(dr.i, rr))
+      },
+      Br = () => {
+        const [rr, Wr] = (0, mr.useState)(Sr);
+        return (0, Vr.e)(dr.i, Wr), rr
+      }
+  },
+  11270: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Vr,
+      e: () => mr,
+      i: () => xr,
+      k: () => dr,
+      n: () => Rr,
+      q: () => gr,
+      t: () => Zr
+    });
+    const mr = "controllerActionHintChanged",
+      xr = "controllerActionWheelHintChanged",
+      Vr = "controllerOpenChat",
+      Zr = "controllerSneakToggledChanged",
+      dr = "controllerAttackLatchedChanged",
+      Rr = "controllerDropStackHoldChanged",
+      gr = "controllerPickBlockHintChanged"
+  },
+  11206: (rr, Wr, or) => {
+    or.d(Wr, {
+      c: () => Zr,
+      g: () => Vr,
+      h: () => Rr,
+      k: () => dr
+    });
+    var mr = or(1725),
+      xr = or(1686);
+    const Vr = "controllerInventoryCursorChanged",
+      Zr = {
+        showing: !1,
+        kind: null,
+        holding: !1,
+        slotHasItem: !1,
+        pressHints: null,
+        hasCategories: !1,
+        hasList: !1,
+        openButtonCloses: !1,
+        steppingSlots: !1,
+        quickMoveToHotbar: !1,
+        dropStackHold: null,
+        hotbarPicking: !1
+      },
+      dr = () => {
+        var rr, Wr;
+        return (0, mr.i)(Vr, null !== (rr = null === (Wr = (0, xr.f)()) || void 0 === Wr ? void 0 : Wr.getInventoryCursorState()) && void 0 !== rr ? rr : Zr)
+      },
+      Rr = () => {
+        var rr, Wr;
+        return null !== (rr = null === (Wr = (0, xr.f)()) || void 0 === Wr ? void 0 : Wr.isPadSteppingSlots()) && void 0 !== rr && rr
+      }
+  },
+  11200: (rr, Wr, or) => {
+    or.d(Wr, {
+      c: () => Sr,
+      g: () => dr,
+      i: () => Rr,
+      k: () => Zr,
+      l: () => Vr,
+      p: () => Xr,
+      s: () => nr
+    });
+    let mr = null;
+    const xr = new Set,
+      Vr = rr => (mr = rr, () => {
+        if (mr === rr) {
+          mr = null;
+          for (const rr of xr) rr()
+        }
+      }),
+      Zr = rr => (xr.add(rr), () => {
+        xr.delete(rr)
+      }),
+      dr = () => mr,
+      Rr = () => null !== mr;
+    let gr = null;
+    const Xr = rr => {
+        gr = rr
+      },
+      nr = () => {
+        const rr = gr;
+        return gr = null, rr
+      },
+      Sr = (rr, Wr) => {
+        var or, mr;
+        return null !== (or = null !== (mr = rr.find((rr => rr.element === Wr))) && void 0 !== mr ? mr : rr.find((rr => rr.element.contains(Wr)))) && void 0 !== or ? or : null
+      }
+  },
+  11212: (rr, Wr, or) => {
+    or.d(Wr, {
+      d: () => Vr,
+      h: () => Zr
+    });
+    var mr = or(68);
+    const xr = new WeakMap,
+      Vr = rr => {
+        var Wr, or;
+        return null !== (Wr = null === (or = xr.get(rr)) || void 0 === or ? void 0 : or.current) && void 0 !== Wr ? Wr : null
+      },
+      Zr = (rr, Wr) => {
+        const or = (0, mr.useRef)(Wr);
+        or.current = Wr;
+        const Vr = (0, mr.useRef)(null);
+        (0, mr.useEffect)((() => {
+          const Wr = rr.current,
+            mr = Vr.current;
+          Wr !== mr && (mr && xr.get(mr) === or && xr.delete(mr), Vr.current = Wr, Wr && xr.set(Wr, or))
+        })), (0, mr.useEffect)((() => () => {
+          const rr = Vr.current;
+          rr && xr.get(rr) === or && xr.delete(rr), Vr.current = null
+        }), [])
+      }
+  },
+  11360: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Zr,
+      g: () => Rr,
+      i: () => dr
+    });
+    or(25);
+    var mr = or(2319),
+      xr = or(1686),
+      Vr = or(1667);
+    const Zr = rr => {
+        var Wr, or;
+        return (0, Vr.k)() && null !== (Wr = null === (or = (0, xr.f)()) || void 0 === or ? void 0 : or.getGlyphForNoaAction(rr)) && void 0 !== Wr ? Wr : null
+      },
+      dr = "controllerGlyph:",
+      Rr = rr => rr.startsWith(dr);
+    Vr.d, mr.e, mr.d
+  },
+  10645: (rr, Wr, or) => {
+    or.d(Wr, {
+      d: () => Zr,
+      e: () => Rr,
+      i: () => Vr
+    });
+    const mr = (rr, Wr) => {
+        var or, mr;
+        return null !== (or = rr && (null === (mr = Object.getOwnPropertyDescriptor(rr, Wr)) || void 0 === mr ? void 0 : mr.get)) && void 0 !== or ? or : null
+      },
+      xr = rr => {
+        const Wr = rr.vendorName;
+        return "string" === typeof Wr ? Wr : void 0
+      },
+      Vr = rr => {
+        const Wr = rr;
+        return {
+          index: Wr.index,
+          id: Wr.id,
+          connected: Wr.connected,
+          mapping: Wr.mapping,
+          buttons: Array.from(Wr.buttons, (rr => ({
+            pressed: rr.pressed,
+            value: rr.value
+          }))),
+          axes: Array.from(Wr.axes),
+          vendorName: xr(rr)
+        }
+      },
+      Zr = ((rr, Wr) => {
+        const or = mr(rr, "index"),
+          Vr = mr(rr, "id"),
+          Zr = mr(rr, "connected"),
+          dr = mr(rr, "mapping"),
+          Rr = mr(rr, "buttons"),
+          gr = mr(rr, "axes"),
+          Xr = mr(Wr, "pressed"),
+          nr = mr(Wr, "value");
+        return or && Vr && Zr && dr && Rr && gr && Xr && nr ? rr => {
+          const Wr = Rr.call(rr),
+            mr = gr.call(rr),
+            Sr = {
+              index: Number(or.call(rr)),
+              id: String(Vr.call(rr)),
+              connected: !0 === Zr.call(rr),
+              mapping: String(dr.call(rr)),
+              buttons: [],
+              axes: [],
+              vendorName: xr(rr)
+            };
+          for (let or = 0; or < Wr.length; or++) Sr.buttons.push({
+            pressed: !0 === Xr.call(Wr[or]),
+            value: Number(nr.call(Wr[or]))
+          });
+          for (let or = 0; or < mr.length; or++) Sr.axes.push(Number(mr[or]));
+          return Sr
+        } : null
+      })("undefined" === typeof Gamepad ? null : Gamepad.prototype, "undefined" === typeof GamepadButton ? null : GamepadButton.prototype),
+      dr = "undefined" === typeof Navigator ? null : Navigator.prototype.getGamepads,
+      Rr = () => dr ? dr.call(navigator) : []
+  },
+  10650: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => xr
+    });
+    const mr = rr => ({
+        pressed: rr,
+        value: rr ? 1 : 0
+      }),
+      xr = rr => {
+        const Wr = Wr => {
+            var or;
+            return null !== (or = rr.buttons[Wr]) && void 0 !== or ? or : mr(!1)
+          },
+          or = Wr => {
+            var or;
+            return null !== (or = rr.axes[Wr]) && void 0 !== or ? or : 0
+          },
+          xr = rr.axes.length > 9,
+          Vr = xr ? (rr => {
+            const Wr = 0 !== rr;
+            return {
+              up: Wr && (rr >= -1 && rr < -.7 || rr >= .95 && rr <= 1),
+              right: Wr && rr >= -.75 && rr < -.1,
+              down: Wr && rr >= -.2 && rr < .45,
+              left: Wr && rr >= .4 && rr <= 1
+            }
+          })(or(9)) : {
+            up: or(5) < -.5,
+            down: or(5) > .5,
+            left: or(4) < -.5,
+            right: or(4) > .5
+          };
+        return {
+          ...rr,
+          mapping: "standard",
+          buttons: [Wr(1), Wr(2), Wr(0), Wr(3), Wr(4), Wr(5), Wr(6), Wr(7), Wr(8), Wr(9), Wr(10), Wr(11), mr(Vr.up), mr(Vr.down), mr(Vr.left), mr(Vr.right), Wr(12)],
+          axes: [or(0), or(1), or(2), or(xr ? 5 : 3)]
+        }
+      }
+  },
+  11231: (rr, Wr, or) => {
+    or.d(Wr, {
+      c: () => Vr,
+      f: () => xr
+    });
+    let mr = null;
+    const xr = function(rr) {
+        const Wr = {
+          cycle: rr,
+          canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
+        };
+        return mr = Wr, () => {
+          mr === Wr && (mr = null)
+        }
+      },
+      Vr = () => {
+        var rr;
+        return null !== (rr = mr) && void 0 !== rr && rr.canCycle() ? mr.cycle : null
+      }
+  },
+  11336: (rr, Wr, or) => {
+    or.d(Wr, {
+      c: () => xr,
+      f: () => Zr,
+      g: () => Vr,
+      k: () => mr,
+      n: () => dr,
+      r: () => gr,
+      u: () => Xr
+    });
+    const mr = "controllerActionWheelOpen",
+      xr = "controllerActionWheelAim",
+      Vr = "controllerActionWheelCommit",
+      Zr = "controllerActionWheelClose",
+      dr = "controllerActionWheelPick";
+    let Rr = !1;
+    const gr = () => Rr,
+      Xr = rr => {
+        Rr = rr
+      }
+  },
+  11327: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Vr,
+      f: () => xr
+    });
+    let mr = 0;
+    const xr = () => {
+        mr++
+      },
+      Vr = () => mr
+  },
+  11226: (rr, Wr, or) => {
+    or.d(Wr, {
+      c: () => Rr,
+      e: () => xr,
+      h: () => Zr,
+      j: () => Vr,
+      l: () => mr,
+      p: () => gr
+    });
+    const mr = "controllerQuickChatWheelOpen",
+      xr = "controllerQuickChatWheelAim",
+      Vr = "controllerQuickChatWheelCommit",
+      Zr = "controllerQuickChatWheelClose";
+    let dr = !1;
+    const Rr = () => dr,
+      gr = rr => {
+        dr = rr
+      }
+  },
+  11345: (rr, Wr, or) => {
+    or.d(Wr, {
+      c: () => Er,
+      g: () => Sr,
+      k: () => nr,
+      o: () => Xr
+    });
+    var mr = or(25),
+      xr = or(11352),
+      Vr = or(2763);
+    const Zr = 40;
+    let dr = !1,
+      Rr = 0;
+
+    function gr() {
+      let rr = 0;
+      return Wr => {
+        rr >= Zr || (rr++, (0, Vr.k)("frame", `${Wr} at ${(0,xr.d)(performance.now())} ms${rr===Zr?" (last of these lines)":""}`))
+      }
+    }
+
+    function Xr() {
+      if (Rr = 0, dr) return;
+      dr = !0;
+      const rr = gr();
+      mr.l.subscribe("cameraZoomSet", (Wr => {
+        0 === Rr && Wr > 0 ? rr(`zoom left first person (to ${Wr.toFixed(1)})`) : Rr > 0 && 0 === Wr && rr("zoom back to first person"), Rr = Wr
+      }));
+      const Wr = gr(),
+        or = {
+          requestEmoteWheelHoldOpen: "held key",
+          requestToggleEmoteWheel: "toggle",
+          requestEmoteWheelPadOpen: "pad",
+          requestEmoteRepeatLast: "pad tap, or the last emote"
+        };
+      for (const [xr, Vr] of Object.entries(or)) mr.l.subscribe(xr, (() => {
+        Wr(`emote wheel asked for (${Vr})`)
+      }))
+    }
+
+    function nr(rr, Wr, or) {
+      (0, Vr.q)("frame") && (0, Vr.k)("frame", `${rr} prewarm ${Wr} after ${Math.round(or)} ms, at ${(0,xr.d)(performance.now())} ms`)
+    }
+
+    function Sr(rr, Wr, or) {
+      (0, Vr.q)("frame") && (0, Vr.k)("frame", `emote wheel drawn closed (opacity ${or}) ${rr} after ${Math.round(Wr)} ms, at ${(0,xr.d)(performance.now())} ms`)
+    }
+
+    function Er() {
+      (0, Vr.q)("frame") && (0, Vr.k)("frame", `emote wheel closed draw off (wheelClosedDraw=off), at ${(0,xr.d)(performance.now())} ms`)
+    }
+  },
+  11338: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Sr
+    });
+    var mr = or(1432),
+      xr = or(2088),
+      Vr = or(10645),
+      Zr = or(1701),
+      dr = or(10650);
+    const Rr = 2e3,
+      gr = 300,
+      Xr = .25,
+      nr = ["keydown", "keyup", "pointermove", "pointerdown", "pointerup", "pointercancel", "touchstart", "touchmove", "wheel"];
+
+    function Sr() {
+      let rr = performance.now();
+      const Wr = new Set,
+        or = new Set,
+        Sr = mr => {
+          rr = performance.now(), mr instanceof KeyboardEvent ? "keyup" === mr.type ? ("Meta" === mr.key && Wr.clear(), Wr.delete(mr.code)) : mr.metaKey || Wr.add(mr.code) : "pointerdown" === mr.type ? or.add(mr.pointerId) : "pointerup" !== mr.type && "pointercancel" !== mr.type || or.delete(mr.pointerId)
+        },
+        Er = () => {
+          Wr.clear(), or.clear()
+        };
+      for (const mr of nr) window.addEventListener(mr, Sr, {
+        capture: !0,
+        passive: !0
+      });
+      return window.addEventListener("blur", Er), {
+        pollMsUntilIdle: () => {
+          const nr = performance.now();
+          return (Wr.size > 0 || or.size > 0 || "visible" !== document.visibilityState || (0, xr.e)(document.activeElement) || function() {
+            let rr = [];
+            try {
+              rr = "function" === typeof navigator.getGamepads ? navigator.getGamepads() : []
+            } catch {
+              return !1
+            }
+            for (const Wr of rr) {
+              if (!Wr) continue;
+              const rr = (0, Vr.i)(Wr),
+                or = (0, Zr.d)(rr) ? (0, dr.e)(rr) : rr,
+                mr = "standard" === or.mapping ? or.axes.slice(0, 4) : [];
+              if (or.buttons.some((rr => rr.pressed)) || mr.some((rr => Math.abs(rr) > Xr))) return !0
+            }
+            return !1
+          }()) && (rr = nr), Math.max(0, rr + ((0, mr.j)() ? gr : Rr) - nr)
+        },
+        stop: () => {
+          for (const rr of nr) window.removeEventListener(rr, Sr, {
+            capture: !0
+          });
+          window.removeEventListener("blur", Er)
+        }
+      }
+    }
+  },
+  11290: (rr, Wr, or) => {
+    or.d(Wr, {
+      c: () => Zr
+    });
+    var mr = or(11297),
+      xr = or(699),
+      Vr = or(773);
+
+    function Zr(rr) {
+      var Wr, or;
+      if ((0, xr.E)(rr)) return !0;
+      const Zr = null !== (Wr = null === (or = Vr.siteUsedData[Vr.siteUsed]) || void 0 === or ? void 0 : or.adConfig.showRewardedAds) && void 0 !== Wr && Wr;
+      for (const xr in rr) {
+        const Wr = rr[xr];
+        if (null !== Wr && void 0 !== Wr && Wr.items)
+          for (const rr in Wr.items)
+            if ((0, mr.e)(Wr.items[rr], Zr)) return !1
+      }
+      return !0
+    }
+  },
+  11355: () => {}
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const rr in modules) Object.freeze(modules[rr]);

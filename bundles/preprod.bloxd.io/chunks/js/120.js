@@ -1,61 +1,62 @@
 export const id = 120;
 export const ids = [120];
 export const modules = {
-  7145: (tt, pt, ht) => {
-    ht.d(pt, {
-      $: () => Gt,
-      $b: () => nt,
-      Ab: () => Vt,
-      B: () => Bt,
-      Bb: () => xt,
-      E: () => bt,
-      Eb: () => yt,
-      G: () => Ut,
-      H: () => Lt,
-      Ib: () => gt,
-      K: () => At,
-      Mb: () => vt,
-      N: () => Qt,
-      Qb: () => Ft,
-      R: () => tp,
-      T: () => Tt,
-      Ub: () => it,
-      W: () => Ot,
-      Wb: () => Xt,
-      X: () => mt,
-      Z: () => kt,
-      Zb: () => lt,
-      c: () => ot,
-      db: () => Yt,
-      dc: () => Ht,
-      e: () => qt,
-      g: () => St,
-      gb: () => et,
-      hc: () => Zt,
-      ib: () => Kt,
-      ic: () => Nt,
-      jc: () => wt,
-      k: () => It,
-      lc: () => Ct,
-      m: () => Et,
-      mb: () => ft,
-      pc: () => jt,
-      q: () => rt,
-      qb: () => st,
-      qc: () => ct,
-      rb: () => Wt,
-      s: () => Mt,
-      sb: () => ut,
-      sc: () => Rt,
-      ub: () => dt,
-      w: () => zt,
-      wc: () => Jt,
-      yb: () => Pt,
-      z: () => Dt
+  7003: (rr, Wr, or) => {
+    or.d(Wr, {
+      $b: () => qr,
+      Ab: () => Jr,
+      B: () => dr,
+      Bb: () => tr,
+      F: () => mr,
+      Fb: () => vr,
+      Gb: () => er,
+      H: () => Vr,
+      Hb: () => zr,
+      I: () => lr,
+      L: () => rW,
+      Lb: () => Dr,
+      M: () => Sr,
+      N: () => Er,
+      Nb: () => Or,
+      Q: () => nr,
+      Rb: () => wr,
+      U: () => Xr,
+      Ub: () => Ir,
+      Vb: () => Tr,
+      X: () => Rr,
+      Y: () => Qr,
+      Yb: () => Mr,
+      ab: () => gr,
+      b: () => Kr,
+      dc: () => Hr,
+      e: () => pr,
+      eb: () => Ur,
+      g: () => Pr,
+      hb: () => Nr,
+      hc: () => Ar,
+      i: () => Lr,
+      jb: () => kr,
+      kc: () => fr,
+      m: () => ir,
+      nb: () => cr,
+      o: () => Br,
+      oc: () => sr,
+      p: () => Cr,
+      pc: () => xr,
+      qb: () => br,
+      t: () => yr,
+      tb: () => hr,
+      tc: () => jr,
+      u: () => ar,
+      vb: () => Gr,
+      w: () => Fr,
+      wb: () => Yr,
+      x: () => Zr,
+      xb: () => ur
     });
-    const Lt = 32,
-      Rt = 33.333333333333336,
-      At = {
+    const mr = 32,
+      xr = 33.333333333333336,
+      Vr = {
         AbiVersion: 0,
         Status: 1,
         LastError: 2,
@@ -89,30 +90,30 @@ export const modules = {
         PacingLagUs: 30,
         LoadSteps: 31
       },
-      bt = {
+      Zr = {
         NotYet: 0,
         Drawn: 1,
         Backstop: 2,
         HeldBackstop: 3
       },
-      Ut = {
+      dr = {
         NotDrawn: 0,
         Drawn: 1,
         Paced: 2
       },
-      Gt = {
+      Rr = {
         Refused: 0,
         Drawn: 1,
         Paced: 2,
         NotDrawn: 3
       },
-      et = {
+      gr = {
         AheadMask: 15,
         Defaulted: 128,
         LagsShift: 8,
         CountMask: 4095
       },
-      kt = {
+      Xr = {
         TerrainDrawn: 1,
         ChunkRequested: 2,
         ChunkStored: 4,
@@ -121,12 +122,12 @@ export const modules = {
         WorldgenQueued: 128,
         WorldgenGenerated: 256
       },
-      mt = {
+      nr = {
         PlayerBound: 32,
         JoinPreload: 64
       },
-      Tt = 14,
-      Ot = {
+      Sr = 14,
+      Er = {
         ChunksReceived: 0,
         ChunksStored: 1,
         JobsSent: 2,
@@ -142,32 +143,40 @@ export const modules = {
         FirstViewGaps: 12,
         FirstViewGapMs: 13
       },
-      rt = {
+      Br = {
         Look: 0,
         Remesh: 1,
         CameraSet: 2
       },
-      ft = 8,
-      Kt = 1,
-      it = {
+      Nr = 8,
+      Ur = 1,
+      zr = {
         Edit: 0,
         Sent: 1,
         Done: 2,
         Failed: 3,
         Shown: 4,
         Replaced: 5,
-        Emptied: 6
+        Emptied: 6,
+        Stale: 7,
+        Audit: 8
       },
-      qt = 6,
-      ot = 1,
-      It = {
+      Dr = {
+        Empty: 1,
+        OldGeneration: 2,
+        Waiting: 4,
+        KeptLast: 8
+      },
+      pr = 6,
+      Kr = 1,
+      Lr = {
         SetCamDir: 0,
         Forced: 1,
         ScriptedTake: 2,
         ScriptedPose: 3,
         ScriptedRelease: 4
       },
-      Qt = {
+      lr = {
         KeyDown: 1,
         KeyUp: 2,
         MouseMove: 3,
@@ -195,12 +204,12 @@ export const modules = {
         PadLook: 25,
         EnvPrefs: 32
       },
-      Yt = {
+      Qr = {
         Frame: 1,
         Open: 2,
         Close: 3
       },
-      Bt = {
+      Fr = {
         RawMessage: 1,
         CoreErrors: 2,
         LocalHurt: 16,
@@ -254,7 +263,7 @@ export const modules = {
         RenderReload: 3,
         TerrainTexturesWanted: 4
       },
-      Dt = {
+      ar = {
         EntityInfo: 1,
         EntityTable: 2,
         CoreErrors: 4,
@@ -264,10 +273,10 @@ export const modules = {
         PlayerHud: 64,
         GameCalls: 128
       },
-      Mt = 4,
-      Ct = 4,
-      jt = 65535,
-      lt = {
+      Cr = 4,
+      Ar = 4,
+      fr = 65535,
+      wr = {
         Open: 1,
         TooLarge: 2,
         NothingStaged: 3,
@@ -280,7 +289,7 @@ export const modules = {
         ModuleTrap: 10,
         Port: 11
       },
-      Xt = {
+      Or = {
         Busy: 0,
         Range: 1,
         OtherBody: 2,
@@ -288,12 +297,12 @@ export const modules = {
         Corrupt: 4,
         Ended: 5
       },
-      st = 88,
-      dt = 0,
-      Wt = 24,
-      ut = 48,
-      Pt = 80,
-      gt = {
+      kr = 88,
+      hr = 0,
+      cr = 24,
+      br = 48,
+      Gr = 80,
+      tr = {
         FilePartDone: 526,
         FileDone: 527,
         Control: 528,
@@ -304,18 +313,18 @@ export const modules = {
         Killfeed: 533,
         Session: 534
       },
-      Ft = {
+      er = {
         ToggleRecording: 0,
         SaveClip: 1,
         ViewerOpened: 2,
         ViewerClosed: 3
       },
-      nt = {
+      Ir = {
         Clip: 0,
         Recording: 1,
         Edited: 2
       },
-      vt = {
+      vr = {
         RecordingStarted: 0,
         RecordingStopped: 1,
         RecordingDiscarded: 2,
@@ -333,34 +342,34 @@ export const modules = {
         SaveFailed: 14,
         RecordingTurnedOff: 15
       },
-      Zt = {
+      Mr = {
         Cleared: 0,
         Text: 1,
         Int: 2,
         Double: 3
       },
-      yt = 65535,
-      Nt = {
+      Jr = 65535,
+      qr = {
         FlyingText: 1,
         PlayerKilled: 2,
         Killfeed: 3
       },
-      wt = {
+      Hr = {
         None: 0,
         Paused: 1,
         Playing: 2,
         Cropping: 3,
         Loading: 4
       },
-      xt = 2,
-      Ht = {
+      ur = 2,
+      Tr = {
         UiText: 0,
         Environment: 6,
         Hud: 12,
         Count: 19
       },
-      Vt = ["RightInfoText", "middleTextTop", "middleTextUpper", "middleTextLower", "crosshairText", "headerChips", "skyBox", "fogColourOverride", "fogChunkDistanceOverride", "cameraTint", "fogOnSkybox", "fogBlockDistanceOverride", "_health", "_totalMaxHealth", "_shield", "maxShield", "_aura", "auraPerLevel", "maxAuraLevel"],
-      ct = {
+      Yr = ["RightInfoText", "middleTextTop", "middleTextUpper", "middleTextLower", "crosshairText", "headerChips", "skyBox", "fogColourOverride", "fogChunkDistanceOverride", "cameraTint", "fogOnSkybox", "fogBlockDistanceOverride", "_health", "_totalMaxHealth", "_shield", "maxShield", "_aura", "auraPerLevel", "maxAuraLevel"],
+      sr = {
         SkyTable: 600,
         SkyImagesReady: 601,
         SkyTableHeaderBytes: 8,
@@ -374,7 +383,7 @@ export const modules = {
         CubeFaces: 6,
         Failed: 0
       },
-      zt = {
+      yr = {
         Bytes: 88,
         Inclination: 0,
         Turbidity: 1,
@@ -401,7 +410,7 @@ export const modules = {
         PresentAt: 80,
         FlagsAt: 84
       },
-      Et = {
+      ir = {
         None: 0,
         InputOverCapacity: 1,
         InputTruncated: 2,
@@ -559,8 +568,8 @@ export const modules = {
         ReplayDrops: 87,
         ReplayRecorderDrops: 304
       },
-      St = 8,
-      Jt = {
+      Pr = 8,
+      jr = {
         GameCodeMessage: 4,
         NewOtherEntitySettings: 23,
         NewClientOptions: 37,
@@ -586,408 +595,8 @@ export const modules = {
         WorldVariation: 5,
         EditItemCraftingRecipes: 78
       },
-      tp = ["interactionPrompt", "showDamageAmounts", "killfeedColour", "colorInLobbyLeaderboard", "lobbyLeaderboardValues", "lobbyLeaderboardTags", "alwaysInInterest"]
-  },
-  7139: (tt, pt, ht) => {
-    ht.d(pt, {
-      $b: () => Lt.db,
-      $c: () => Lt.Wb,
-      A: () => Wt,
-      Ab: () => hp,
-      Bc: () => Lt.sb,
-      Bd: () => mp,
-      Cb: () => St,
-      Cd: () => Zt,
-      D: () => Kp,
-      Dd: () => Nt,
-      E: () => Jt,
-      Ec: () => Lt.ub,
-      Ed: () => vt,
-      F: () => Lt.m,
-      Fb: () => Lt.T,
-      G: () => et,
-      Gb: () => Lp,
-      Ic: () => Lt.yb,
-      Id: () => Ht,
-      Jc: () => Lt.Eb,
-      K: () => Lt.q,
-      Kb: () => Ap,
-      Kc: () => ip,
-      Md: () => wt,
-      N: () => pp,
-      Nb: () => Lt.W,
-      Nc: () => Op,
-      O: () => Lt.s,
-      Pb: () => Lt.$,
-      Pc: () => Up,
-      Qd: () => ct,
-      R: () => Et,
-      Sb: () => Rt.e,
-      Sc: () => Lt.Ib,
-      Sd: () => Vt,
-      Tb: () => Mt,
-      Tc: () => Lt.Mb,
-      Ub: () => nt,
-      V: () => Lt.B,
-      Vd: () => kp,
-      Wb: () => st,
-      Wc: () => Lt.Qb,
-      X: () => Lt.E,
-      Z: () => Lt.G,
-      Zc: () => tp,
-      Zd: () => qp,
-      _b: () => lt,
-      _d: () => Qt,
-      ab: () => mt,
-      ad: () => Lt.Zb,
-      cc: () => dt,
-      ce: () => zt,
-      db: () => ot,
-      e: () => Rp,
-      ed: () => Lt.$b,
-      fc: () => Yt,
-      g: () => Kt,
-      gb: () => Lt.H,
-      gc: () => ep,
-      ge: () => gt,
-      hb: () => Lt.K,
-      i: () => ft,
-      id: () => Lt.hc,
-      ie: () => Pt,
-      je: () => ut,
-      k: () => Tp,
-      kc: () => It,
-      ke: () => Gt,
-      l: () => Ct,
-      lb: () => yt,
-      md: () => Lt.ic,
-      nc: () => rp,
-      nd: () => Lt.jc,
-      ob: () => Gp,
-      od: () => Tt,
-      oe: () => Ft,
-      p: () => Dt,
-      pb: () => kt,
-      pd: () => jt,
-      pe: () => op,
-      qe: () => rt,
-      rc: () => Rt.g,
-      rd: () => Lt.lc,
-      sc: () => qt,
-      t: () => Lt.g,
-      tb: () => Lt.N,
-      ud: () => Lt.pc,
-      v: () => fp,
-      vc: () => bp,
-      w: () => Xt,
-      wd: () => Lt.sc,
-      xb: () => xt,
-      xc: () => Lt.qb,
-      xd: () => At,
-      yd: () => it,
-      z: () => bt,
-      zc: () => Lt.rb
-    });
-    var Lt = ht(7145),
-      Rt = ht(3914);
-    const At = Math.round(1e3 / Lt.sc),
-      bt = 4,
-      Ut = 2;
-
-    function Gt() {
-      return crypto.getRandomValues(new Uint32Array(Ut))
-    }
-    const et = {
-        Ok: 0,
-        Errors: 1,
-        Fatal: 2
-      },
-      kt = 16,
-      mt = {
-        Draws: 1,
-        NetAll: 2,
-        StopForSends: 4
-      },
-      Tt = 3,
-      Ot = {
-        ShowFog: 1,
-        Lighting: 2,
-        ChunkFade: 4,
-        CellLight: 8,
-        CellLightUnlit: 16
-      };
-
-    function rt(tt) {
-      return (tt.nametagsHidden ? Bt.NametagsHidden : 0) | (tt.crouchToggle ? Bt.CrouchToggle : 0) | (tt.bhopDisabled ? Bt.BhopDisabled : 0) | (tt.disableBobbing ? Bt.DisableBobbing : 0) | (tt.hitFreezeOff ? Bt.HitFreezeOff : 0) | (tt.hitFreezeFull ? Bt.HitFreezeFull : 0) | (null !== tt.ezTowering ? Bt.EzTowering : 0) | ("jump" === tt.ezTowering ? Bt.EzTowerJump : 0) | (tt.ezBridging ? Bt.EzBridging : 0) | (tt.showChunkBorders ? Bt.ShowChunkBorders : 0) | (tt.touchWalk ? Bt.TouchWalk : 0) | (tt.edgeGuard ? Bt.EdgeGuard : 0) | (tt.edgeGuardLong ? Bt.EdgeGuardLong : 0)
-    }
-    const ft = {
-        Flags: 0,
-        PhysicsVersion: 1,
-        InbuiltOverwritten: 2,
-        AltComplete: 3,
-        ProbeUsedProp: 4
-      },
-      Kt = {
-        Ready: 1,
-        SendFnReplaced: 2,
-        Butto: 4,
-        IdentityChanged: 32,
-        CheckFuncHit: 128,
-        OriginStackHit: 256
-      },
-      it = {
-        None: 0,
-        Untrusted: 2,
-        FewProperties: 3,
-        CheckFunc: 4,
-        NotEvent: 5,
-        En: 6,
-        Fr: 7
-      },
-      qt = {
-        StackCheck: 0,
-        ConfirmMesh: 1,
-        IndexPassReplaced: 2,
-        ProductSubChanged: 3,
-        RenderStatus: 4,
-        Held: 6,
-        PlayerKilledSubs: 7
-      },
-      ot = 5,
-      It = 4294967295;
-
-    function Qt(tt) {
-      const pt = {
-        off: 0,
-        lit: Ot.CellLight,
-        all: Ot.CellLight | Ot.CellLightUnlit
-      } [tt.cellLight];
-      return (tt.showFog ? Ot.ShowFog : 0) | (tt.lighting ? Ot.Lighting : 0) | (tt.chunkFade ? Ot.ChunkFade : 0) | pt
-    }
-    const Yt = {
-        ResetFirst: 1,
-        AdStart: 2,
-        PreventMovement: 4,
-        AdEnd: 8,
-        PayloadMaxBytes: 1 << 20
-      },
-      Bt = {
-        NametagsHidden: 1,
-        CrouchToggle: 2,
-        BhopDisabled: 4,
-        DisableBobbing: 8,
-        EzTowering: 16,
-        EzBridging: 32,
-        ShowChunkBorders: 64,
-        TouchWalk: 128,
-        EdgeGuard: 256,
-        EdgeGuardLong: 512,
-        EzTowerJump: 1024,
-        HitFreezeOff: 2048,
-        HitFreezeFull: 4096,
-        All: 8191
-      },
-      Dt = {
-        Release: 1,
-        KeepTouches: 2
-      },
-      Mt = {
-        Point: 1,
-        Stamped: 2
-      },
-      Ct = {
-        Add: 1,
-        Clear: 2
-      },
-      jt = 1,
-      lt = 8,
-      Xt = 16777215,
-      st = 4,
-      dt = {
-        Resume: 1
-      },
-      Wt = {
-        Held: 1
-      };
-
-    function ut(tt, pt) {
-      return (tt | pt << 8) >>> 0
-    }
-
-    function Pt(tt) {
-      return 255 & tt
-    }
-
-    function gt(tt) {
-      return tt >>> 8
-    }
-
-    function Ft(tt) {
-      return tt + 3 & -4
-    }
-    const nt = 16777216,
-      vt = 20;
-    const Zt = 8,
-      yt = 8,
-      Nt = 16777216,
-      wt = {
-        JobResult: 1,
-        WorkerStarted: 2,
-        WorkerLost: 3,
-        WorldgenResult: 4,
-        WorldgenStarted: 5,
-        WorldgenLost: 6
-      },
-      xt = {
-        Ok: 0,
-        Refused: 1,
-        Trapped: 2,
-        NotHeld: 3,
-        HeapRefused: 4
-      },
-      Ht = 16,
-      Vt = {
-        Lost: 0,
-        Gone: 1
-      },
-      ct = {
-        Init: 1,
-        Mesh: 2,
-        WorldgenSeed: 3,
-        Generate: 4,
-        Retire: 5
-      };
-
-    function zt(tt) {
-      return tt === ct.WorldgenSeed || tt === ct.Generate
-    }
-    const Et = 4,
-      St = 99,
-      Jt = {
-        PAIRS_MAX: 16,
-        FIXED_WORDS: 2,
-        PAIR_WORDS: 2,
-        WORDS_MAX: 34
-      },
-      tp = {
-        BYTES: 12,
-        WEBGPU: 1,
-        GL: 2,
-        WEBGPU_LOSSES_MAX: 2,
-        LOST: 0,
-        PIPELINE_FAILED: 1,
-        RESTORE_LOST: 2
-      },
-      pp = {
-        FRAMES: 65535,
-        RESTORE_UNHELD: 65536,
-        LINKS_RUNNING: 1 << 17,
-        LINKS_IN_FLIGHT_SHIFT: 18,
-        LINKS_IN_FLIGHT_MAX: 15,
-        OLDEST_LINK_SHIFT: 22,
-        OLDEST_LINK_MAX: 1023,
-        OLDEST_LINK_UNIT_MS: 100
-      },
-      hp = {
-        BYTES: 20,
-        CHUNKS: 0,
-        BYTES_HELD: 1,
-        ASKED: 2,
-        REPLACED: 3,
-        DROPPED: 4
-      },
-      Lp = 12,
-      Rp = 16,
-      Ap = 4,
-      bp = 12,
-      Up = {
-        SessionBased: 1,
-        ReplayOffer: 2
-      },
-      Gp = 4,
-      ep = 8,
-      kp = 8,
-      mp = {
-        HEAD_BYTES: 28,
-        UPDATE: 1,
-        REMOVE: 2
-      },
-      Tp = {
-        Crit: 1,
-        HitSelf: 2
-      },
-      Op = {
-        BYTES: 16,
-        STRING_TYPE_BYTES: 24,
-        STRING_TYPE: 65535,
-        ERROR: 65534
-      },
-      rp = {
-        None: 0,
-        Bytes: 1,
-        Msgpack: 2,
-        MsgpackBin: 3
-      },
-      fp = 12,
-      Kp = {
-        Activated: 1,
-        Error: 2,
-        Left: 3,
-        Closed: 4,
-        Held: 5,
-        Resumed: 6,
-        ResumeRefused: 7
-      },
-      ip = 67108864;
-
-    function qp(tt) {
-      for (const [pt, ht] of Object.entries(Lt.m))
-        if (ht === tt) return pt;
-      return `Unknown${tt}`
-    }
-
-    function op(tt) {
-      return {
-        status: tt[Lt.K.Status],
-        lastError: tt[Lt.K.LastError],
-        lastErrorDetail: tt[Lt.K.LastErrorDetail],
-        errorCount: tt[Lt.K.ErrorCount],
-        frameIndex: tt[Lt.K.FrameIndex],
-        tickIndex: tt[Lt.K.TickIndex],
-        renderPending: tt[Lt.K.RenderPending],
-        firstView: tt[Lt.K.FirstView],
-        chunksCancelled: tt[Lt.K.ChunksCancelled]
-      }
-    }
-  },
-  7136: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => bt,
-      c: () => At,
-      f: () => Rt
-    });
-    var Lt = ht(7139);
-
-    function Rt(tt) {
-      return "none" !== tt
-    }
-
-    function At(tt, pt) {
-      if (!tt) return "none";
-      switch (pt) {
-        case Lt.Z.Drawn:
-          return "drawn";
-        case Lt.Z.Paced:
-          return "paced";
-        default:
-          return "skipped"
-      }
-    }
-
-    function bt(tt) {
-      return "drawn" === tt
-    }
+      rW = ["interactionPrompt", "showDamageAmounts", "killfeedColour", "colorInLobbyLeaderboard", "lobbyLeaderboardValues", "lobbyLeaderboardTags", "alwaysInInterest"]
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const rr in modules) Object.freeze(modules[rr]);

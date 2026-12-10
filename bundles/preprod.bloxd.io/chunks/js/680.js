@@ -1,176 +1,39 @@
 export const id = 680;
 export const ids = [680];
 export const modules = {
-  58025: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      _TGATextureLoader: () => Ut
+  66439: (rr, Wr, or) => {
+    or.r(Wr), or.d(Wr, {
+      particlesPixelShader: () => Lr
     });
-    var Lt = ht(42964);
-
-    function Rt(tt) {
-      let pt = 0;
-      return {
-        id_length: tt[pt++],
-        colormap_type: tt[pt++],
-        image_type: tt[pt++],
-        colormap_index: tt[pt++] | tt[pt++] << 8,
-        colormap_length: tt[pt++] | tt[pt++] << 8,
-        colormap_size: tt[pt++],
-        origin: [tt[pt++] | tt[pt++] << 8, tt[pt++] | tt[pt++] << 8],
-        width: tt[pt++] | tt[pt++] << 8,
-        height: tt[pt++] | tt[pt++] << 8,
-        pixel_size: tt[pt++],
-        flags: tt[17]
-      }
-    }
-
-    function At(tt, pt) {
-      if (pt.length < 19) return void Lt.c.Error("Unable to load TGA file - Not enough data to contain header");
-      let ht = 18;
-      const At = Rt(pt);
-      if (At.id_length + ht > pt.length) return void Lt.c.Error("Unable to load TGA file - Not enough data");
-      ht += At.id_length;
-      let Ut, Gt = !1,
-        et = !1,
-        kt = !1;
-      switch (At.image_type) {
-        case 9:
-          Gt = !0;
-        case 1:
-          et = !0;
-          break;
-        case 10:
-          Gt = !0;
-        case 2:
-          break;
-        case 11:
-          Gt = !0;
-        case 3:
-          kt = !0
-      }
-      const mt = At.pixel_size >> 3,
-        Tt = At.width * At.height * mt;
-      let Ot, rt, ft, Kt, it, qt, ot;
-      if (et && (Ot = pt.subarray(ht, ht += At.colormap_length * (At.colormap_size >> 3))), Gt) {
-        let tt, Lt, Rt;
-        Ut = new Uint8Array(Tt);
-        let At = 0;
-        const bt = new Uint8Array(mt);
-        for (; ht < Tt && At < Tt;)
-          if (tt = pt[ht++], Lt = 1 + (127 & tt), 128 & tt) {
-            for (Rt = 0; Rt < mt; ++Rt) bt[Rt] = pt[ht++];
-            for (Rt = 0; Rt < Lt; ++Rt) Ut.set(bt, At + Rt * mt);
-            At += mt * Lt
-          } else {
-            for (Lt *= mt, Rt = 0; Rt < Lt; ++Rt) Ut[At + Rt] = pt[ht++];
-            At += Lt
-          }
-      } else Ut = pt.subarray(ht, ht + (et ? At.width * At.height : Tt));
-      switch ((48 & At.flags) >> 4) {
-        default:
-        case 2:
-          rt = 0, Kt = 1, ot = At.width, ft = 0, it = 1, qt = At.height;
-          break;
-        case 0:
-          rt = 0, Kt = 1, ot = At.width, ft = At.height - 1, it = -1, qt = -1;
-          break;
-        case 3:
-          rt = At.width - 1, Kt = -1, ot = -1, ft = 0, it = 1, qt = At.height;
-          break;
-        case 1:
-          rt = At.width - 1, Kt = -1, ot = -1, ft = At.height - 1, it = -1, qt = -1
-      }
-      const It = "_getImageData" + (kt ? "Grey" : "") + At.pixel_size + "bits",
-        Qt = bt[It](At, Ot, Ut, ft, it, qt, rt, Kt, ot);
-      tt.Vr()._uploadDataToTextureDirectly(tt, Qt)
-    }
-    const bt = {
-      GetTGAHeader: Rt,
-      UploadContent: At,
-      _getImageData8bits: function(tt, pt, ht, Lt, Rt, At, bt, Ut, Gt) {
-        const et = ht,
-          kt = pt,
-          mt = tt.width,
-          Tt = tt.height;
-        let Ot, rt, ft, Kt = 0;
-        const it = new Uint8Array(mt * Tt * 4);
-        for (ft = Lt; ft !== At; ft += Rt)
-          for (rt = bt; rt !== Gt; rt += Ut, Kt++) Ot = et[Kt], it[4 * (rt + mt * ft) + 3] = 255, it[4 * (rt + mt * ft) + 2] = kt[3 * Ot + 0], it[4 * (rt + mt * ft) + 1] = kt[3 * Ot + 1], it[4 * (rt + mt * ft) + 0] = kt[3 * Ot + 2];
-        return it
+    var mr = or(41233),
+      xr = or(53964),
+      Vr = or(53966),
+      Zr = or(53983),
+      dr = or(53968),
+      Rr = or(53911),
+      gr = or(53871),
+      Xr = or(53977),
+      nr = or(53986),
+      Sr = or(53993),
+      Er = or(54002),
+      Br = or(54006);
+    const Nr = "geometryRenderingFragment",
+      Ur = "#ifdef PREPASS\n#if SCENE_MRT_COUNT>0\nfloat geometryCoverage=geometryColor.a>0.4 ? 1.0 : 0.0;\n#ifdef PREPASS_COLOR\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_COLOR_INDEX,geometryColor);\n#endif\n#ifdef PREPASS_POSITION\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_POSITION_INDEX,vec4(geometryPositionW,geometryCoverage));\n#endif\n#ifdef PREPASS_LOCAL_POSITION\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_LOCAL_POSITION_INDEX,vec4(geometryPositionL,geometryCoverage));\n#endif\n#ifdef PREPASS_DEPTH\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_DEPTH_INDEX,vec4(geometryViewDepth,0.0,0.0,geometryCoverage));\n#endif\n#ifdef PREPASS_NORMALIZED_VIEW_DEPTH\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_NORMALIZED_VIEW_DEPTH_INDEX,vec4(geometryNormalizedViewDepth,0.0,0.0,geometryCoverage));\n#endif\n#ifdef PREPASS_SCREENSPACE_DEPTH\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_SCREENSPACE_DEPTH_INDEX,vec4(gl_FragCoord.z,0.0,0.0,geometryCoverage));\n#endif\n#ifdef PREPASS_NORMAL\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_NORMAL_INDEX,vec4(geometryNormalV,geometryCoverage));\n#endif\n#ifdef PREPASS_WORLD_NORMAL\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_WORLD_NORMAL_INDEX,vec4(geometryNormalW*0.5+0.5,geometryCoverage));\n#endif\n#ifdef PREPASS_ALBEDO\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_ALBEDO_INDEX,vec4(geometryAlbedo,geometryCoverage));\n#endif\n#ifdef PREPASS_ALBEDO_SQRT\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_ALBEDO_SQRT_INDEX,vec4(sqrt(max(geometryAlbedo,vec3(0.0))),geometryCoverage));\n#endif\n#ifdef PREPASS_REFLECTIVITY\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_REFLECTIVITY_INDEX,vec4(0.0,0.0,0.0,geometryCoverage));\n#endif\n#ifdef PREPASS_IRRADIANCE\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_IRRADIANCE_INDEX,vec4(0.0,0.0,0.0,geometryCoverage));\n#endif\n#ifdef PREPASS_IRRADIANCE_LEGACY\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_IRRADIANCE_LEGACY_INDEX,vec4(0.0));\n#endif\n#if defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR)\n#ifdef PREPASS_VELOCITY_ZERO\nvec2 geometryMotion=vec2(0.0);\n#else\nvec2 geometryMotion=0.5*(geometryCurrentPosition.xy/geometryCurrentPosition.w-geometryPreviousPosition.xy/geometryPreviousPosition.w);\n#endif\n#ifdef PREPASS_VELOCITY\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_VELOCITY_INDEX,vec4(pow(abs(geometryMotion),vec2(1.0/3.0))*sign(geometryMotion)*0.5+0.5,0.0,geometryCoverage));\n#endif\n#ifdef PREPASS_VELOCITY_LINEAR\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_VELOCITY_LINEAR_INDEX,vec4(-geometryMotion,0.0,geometryCoverage));\n#endif\n#endif\n#ifdef PREPASS_OBJECT_ID\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_OBJECT_ID_INDEX,encodeObjectId(objectId)*geometryCoverage);\n#endif\n#ifdef PREPASS_MESH_BLEND_TAG\nmeshBlendTagOutput=geometryCoverage>0.0 ? uvec4(uint(meshBlendTag),0u,0u,0u) : uvec4(0u);\n#endif\n#endif\n#endif\n";
+    mr.b.IncludesShadersStore[Nr] || (mr.b.IncludesShadersStore[Nr] = Ur);
+    const zr = {
+        name: Nr,
+        shader: Ur
       },
-      _getImageData16bits: function(tt, pt, ht, Lt, Rt, At, bt, Ut, Gt) {
-        const et = ht,
-          kt = tt.width,
-          mt = tt.height;
-        let Tt, Ot, rt, ft = 0;
-        const Kt = new Uint8Array(kt * mt * 4);
-        for (rt = Lt; rt !== At; rt += Rt)
-          for (Ot = bt; Ot !== Gt; Ot += Ut, ft += 2) {
-            Tt = et[ft + 0] + (et[ft + 1] << 8);
-            const tt = 255 * ((31744 & Tt) >> 10) / 31 | 0,
-              pt = 255 * ((992 & Tt) >> 5) / 31 | 0,
-              ht = 255 * (31 & Tt) / 31 | 0;
-            Kt[4 * (Ot + kt * rt) + 0] = tt, Kt[4 * (Ot + kt * rt) + 1] = pt, Kt[4 * (Ot + kt * rt) + 2] = ht, Kt[4 * (Ot + kt * rt) + 3] = 32768 & Tt ? 0 : 255
-          }
-        return Kt
-      },
-      _getImageData24bits: function(tt, pt, ht, Lt, Rt, At, bt, Ut, Gt) {
-        const et = ht,
-          kt = tt.width,
-          mt = tt.height;
-        let Tt, Ot, rt = 0;
-        const ft = new Uint8Array(kt * mt * 4);
-        for (Ot = Lt; Ot !== At; Ot += Rt)
-          for (Tt = bt; Tt !== Gt; Tt += Ut, rt += 3) ft[4 * (Tt + kt * Ot) + 3] = 255, ft[4 * (Tt + kt * Ot) + 2] = et[rt + 0], ft[4 * (Tt + kt * Ot) + 1] = et[rt + 1], ft[4 * (Tt + kt * Ot) + 0] = et[rt + 2];
-        return ft
-      },
-      _getImageData32bits: function(tt, pt, ht, Lt, Rt, At, bt, Ut, Gt) {
-        const et = ht,
-          kt = tt.width,
-          mt = tt.height;
-        let Tt, Ot, rt = 0;
-        const ft = new Uint8Array(kt * mt * 4);
-        for (Ot = Lt; Ot !== At; Ot += Rt)
-          for (Tt = bt; Tt !== Gt; Tt += Ut, rt += 4) ft[4 * (Tt + kt * Ot) + 2] = et[rt + 0], ft[4 * (Tt + kt * Ot) + 1] = et[rt + 1], ft[4 * (Tt + kt * Ot) + 0] = et[rt + 2], ft[4 * (Tt + kt * Ot) + 3] = et[rt + 3];
-        return ft
-      },
-      _getImageDataGrey8bits: function(tt, pt, ht, Lt, Rt, At, bt, Ut, Gt) {
-        const et = ht,
-          kt = tt.width,
-          mt = tt.height;
-        let Tt, Ot, rt, ft = 0;
-        const Kt = new Uint8Array(kt * mt * 4);
-        for (rt = Lt; rt !== At; rt += Rt)
-          for (Ot = bt; Ot !== Gt; Ot += Ut, ft++) Tt = et[ft], Kt[4 * (Ot + kt * rt) + 0] = Tt, Kt[4 * (Ot + kt * rt) + 1] = Tt, Kt[4 * (Ot + kt * rt) + 2] = Tt, Kt[4 * (Ot + kt * rt) + 3] = 255;
-        return Kt
-      },
-      _getImageDataGrey16bits: function(tt, pt, ht, Lt, Rt, At, bt, Ut, Gt) {
-        const et = ht,
-          kt = tt.width,
-          mt = tt.height;
-        let Tt, Ot, rt = 0;
-        const ft = new Uint8Array(kt * mt * 4);
-        for (Ot = Lt; Ot !== At; Ot += Rt)
-          for (Tt = bt; Tt !== Gt; Tt += Ut, rt += 2) ft[4 * (Tt + kt * Ot) + 0] = et[rt + 0], ft[4 * (Tt + kt * Ot) + 1] = et[rt + 0], ft[4 * (Tt + kt * Ot) + 2] = et[rt + 0], ft[4 * (Tt + kt * Ot) + 3] = et[rt + 1];
-        return ft
-      }
-    };
-    class Ut {
-      constructor() {
-        this.supportCascades = !1
-      }
-      loadCubeData() {
-        throw ".env not supported in Cube."
-      }
-      loadData(tt, pt, ht) {
-        const Lt = new Uint8Array(tt.buffer, tt.byteOffset, tt.byteLength),
-          bt = Rt(Lt);
-        ht(bt.width, bt.height, pt.generateMipMaps, !1, (() => {
-          At(pt, Lt)
-        }))
-      }
+      Dr = "particlesPixelShader",
+      pr = "#ifdef LOGARITHMICDEPTH\n#extension GL_EXT_frag_depth : enable\n#endif\nvarying vec2 vUV;varying vec4 vColor;uniform vec4 textureMask;uniform sampler2D diffuseSampler;\n#ifdef PREPASS\nuniform float geometryZeroAlphaDiscard;\n#ifdef PREPASS_POSITION\nvarying vec3 vGeometryPositionW;\n#endif\n#ifdef PREPASS_WORLD_NORMAL\nvarying vec3 vGeometryNormalW;\n#endif\n#ifdef PREPASS_NORMAL\nvarying vec3 vGeometryNormalV;\n#endif\n#endif\n#define PREPASS_VELOCITY_ZERO\n#include<prePassDeclaration>[SCENE_MRT_COUNT]\n#include<clipPlaneFragmentDeclaration>\n#include<imageProcessingDeclaration>\n#include<logDepthDeclaration>\n#include<helperFunctions>\n#include<imageProcessingFunctions>\n#ifdef RAMPGRADIENT\nvarying vec4 remapRanges;uniform sampler2D rampSampler;\n#endif\n#include<fogFragmentDeclaration>\n#define CUSTOM_FRAGMENT_DEFINITIONS\nvoid main(void) {\n#define CUSTOM_FRAGMENT_MAIN_BEGIN\n#include<clipPlaneFragment>\nvec4 textureColor=texture2D(diffuseSampler,vUV);vec4 baseColor=(textureColor*textureMask+(vec4(1.,1.,1.,1.)-textureMask))*vColor;\n#ifdef PREPASS\nvec3 geometryAlbedo=toLinearSpace(baseColor.rgb);\n#endif\n#ifdef RAMPGRADIENT\nfloat alpha=baseColor.a;float remappedColorIndex=clamp((alpha-remapRanges.x)/remapRanges.y,0.0,1.0);vec4 rampColor=texture2D(rampSampler,vec2(1.0-remappedColorIndex,0.));baseColor.rgb*=rampColor.rgb;float finalAlpha=baseColor.a;baseColor.a=clamp((alpha*rampColor.a-remapRanges.z)/remapRanges.w,0.0,1.0);\n#endif\n#ifdef BLENDMULTIPLYMODE\nfloat sourceAlpha=vColor.a*textureColor.a;baseColor.rgb=baseColor.rgb*sourceAlpha+vec3(1.0)*(1.0-sourceAlpha);\n#endif\n#include<logDepthFragment>\n#include<fogFragment>(color,baseColor)\n#ifdef IMAGEPROCESSINGPOSTPROCESS\nbaseColor.rgb=toLinearSpace(baseColor.rgb);\n#else\n#ifdef IMAGEPROCESSING\nbaseColor.rgb=toLinearSpace(baseColor.rgb);baseColor=applyImageProcessing(baseColor);\n#endif\n#endif\ngl_FragColor=baseColor;\n#ifdef PREPASS\nvec4 geometryColor=gl_FragColor;if (geometryColor.a<=0.0 && geometryZeroAlphaDiscard>0.0) {discard;}\n#ifdef PREPASS_POSITION\nvec3 geometryPositionW=vGeometryPositionW;\n#endif\n#ifdef PREPASS_LOCAL_POSITION\nvec3 geometryPositionL=vPosition;\n#endif\n#ifdef PREPASS_DEPTH\nfloat geometryViewDepth=vViewPos.z;\n#endif\n#ifdef PREPASS_NORMALIZED_VIEW_DEPTH\nfloat geometryNormalizedViewDepth=vNormViewDepth;\n#endif\n#ifdef PREPASS_NORMAL\nvec3 geometryNormalV=normalize(vGeometryNormalV);\n#endif\n#ifdef PREPASS_WORLD_NORMAL\nvec3 geometryNormalW=normalize(vGeometryNormalW);\n#endif\n#include<geometryRenderingFragment>\n#endif\n#define CUSTOM_FRAGMENT_MAIN_END\n}";
+    mr.b.ShadersStore[Dr] || (mr.b.ShadersStore[Dr] = pr);
+    const Kr = [xr.b, Vr.e, Zr.c, dr.d, Rr.b, gr.e, Xr.c, nr.e, Sr.e, Er.b, Br.d, zr];
+    for (const lr of Kr) mr.b.IncludesShadersStore[lr.name] || (mr.b.IncludesShadersStore[lr.name] = lr.shader);
+    const Lr = {
+      name: Dr,
+      shader: pr
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const rr in modules) Object.freeze(modules[rr]);

@@ -1,17 +1,17 @@
-export const id = 15;
-export const ids = [15];
+export const id = 16;
+export const ids = [16];
 export const modules = {
-  43755: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => At,
-      f: () => bt,
-      i: () => Ut
+  64100: (rr, Wr, or) => {
+    or.d(Wr, {
+      d: () => Vr,
+      f: () => Zr,
+      i: () => dr
     });
-    var Lt = ht(43762),
-      Rt = ht(26);
-    const At = "smp2OnboardingView",
-      bt = 5e3;
-    class Ut {
+    var mr = or(64103),
+      xr = or(25);
+    const Vr = "smp2OnboardingView",
+      Zr = 5e3;
+    class dr {
       constructor() {
         this.view = {
           path: null,
@@ -21,121 +21,121 @@ export const modules = {
       get() {
         return this.view
       }
-      receivePath(tt) {
-        let [pt, ht, Rt] = tt;
-        const At = Lt.d[pt];
-        if (void 0 === At) return;
+      receivePath(rr) {
+        let [Wr, or, xr] = rr;
+        const Vr = mr.d[Wr];
+        if (void 0 === Vr) return;
         const {
-          title: bt,
-          steps: Ut
-        } = Lt.c[At];
-        this.bm({
+          title: Zr,
+          steps: dr
+        } = mr.b[Vr];
+        this.Un({
           ...this.view,
-          path: ht < Ut.length ? {
-            title: bt,
-            steps: Ut,
-            step: ht,
-            progress: Rt
+          path: or < dr.length ? {
+            title: Zr,
+            steps: dr,
+            step: or,
+            progress: xr
           } : null
         })
       }
-      receiveReward(tt) {
-        let [pt, ht] = tt;
-        const Rt = Lt.f[pt];
-        if (void 0 !== Rt && !this.seenRewardIds.has(ht)) {
-          var At;
-          if (this.seenRewardIds.add(ht), this.queued.push({
-              ...Rt,
-              id: ht
-            }), null === this.view.reward) this.bm({
+      receiveReward(rr) {
+        let [Wr, or] = rr;
+        const xr = mr.e[Wr];
+        if (void 0 !== xr && !this.seenRewardIds.has(or)) {
+          var Vr;
+          if (this.seenRewardIds.add(or), this.queued.push({
+              ...xr,
+              id: or
+            }), null === this.view.reward) this.Un({
             ...this.view,
-            reward: null !== (At = this.queued.shift()) && void 0 !== At ? At : null
+            reward: null !== (Vr = this.queued.shift()) && void 0 !== Vr ? Vr : null
           });
           this.runTimers()
         }
       }
-      setShowing(tt) {
-        this.showing = tt, this.runTimers()
+      setShowing(rr) {
+        this.showing = rr, this.runTimers()
       }
       dispose() {
         this.clearTimers()
       }
       runTimers() {
         this.showing ? this.view.reward && null === this.rewardTimer && (this.rewardTimer = setTimeout((() => {
-          var tt;
-          this.rewardTimer = null, this.bm({
+          var rr;
+          this.rewardTimer = null, this.Un({
             ...this.view,
-            reward: null !== (tt = this.queued.shift()) && void 0 !== tt ? tt : null
+            reward: null !== (rr = this.queued.shift()) && void 0 !== rr ? rr : null
           }), this.runTimers()
-        }), bt)) : this.clearTimers()
+        }), Zr)) : this.clearTimers()
       }
       clearTimers() {
         null !== this.rewardTimer && (clearTimeout(this.rewardTimer), this.rewardTimer = null)
       }
-      bm(tt) {
-        this.view = tt, Rt.m.bm(At, tt)
+      Un(rr) {
+        this.view = rr, xr.l.Un(Vr, rr)
       }
     }
   },
-  43752: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      makeSmp2ClientGame: () => mt
+  64095: (rr, Wr, or) => {
+    or.r(Wr), or.d(Wr, {
+      makeSmp2ClientGame: () => nr
     });
-    var Lt = ht(64);
-    const Rt = "smp2FirstSpawn",
-      At = "smp2Path",
-      bt = "smp2Reward";
-    var Ut = ht(2066),
-      Gt = ht(4455),
-      et = ht(3981),
-      kt = ht(43755);
+    var mr = or(68);
+    const xr = "smp2FirstSpawn",
+      Vr = "smp2Path",
+      Zr = "smp2Reward";
+    var dr = or(1992),
+      Rr = or(4485),
+      gr = or(3976),
+      Xr = or(64100);
 
-    function mt() {
-      let tt = !1,
-        pt = !1,
-        mt = "loading",
-        Tt = !1;
-      const Ot = () => {
-          !tt || pt || Tt || "loading" === mt || (pt = !0, (0, Ut.g)({
+    function nr() {
+      let rr = !1,
+        Wr = !1,
+        nr = "loading",
+        Sr = !1;
+      const Er = () => {
+          !rr || Wr || Sr || "loading" === nr || (Wr = !0, (0, dr.g)({
             id: "smp2.first_spawn",
-            value: mt
+            value: nr
           }))
         },
-        rt = new kt.i;
-      let ft = null;
+        Br = new Xr.i;
+      let Nr = null;
       return {
         onCreate: () => {
-          ht.e(187).then((() => ht(57923))).then((tt => {
+          or.e(195).then((() => or(66473))).then((rr => {
             let {
-              Smp2OnboardingUi: pt
-            } = tt;
-            Tt || (ft = (0, et.L)((0, Lt.createElement)(pt, {
-              store: rt
-            })), mt = "cards")
-          })).catch((tt => {
-            Tt || (mt = "no_cards", console.error("SMP: couldn't load the onboarding cards" + ((0, Gt.f)(tt) ? " (chunk load failed)" : ""), tt))
-          })).finally(Ot)
+              Smp2OnboardingUi: Wr
+            } = rr;
+            Sr || (Nr = (0, gr.P)((0, mr.createElement)(Wr, {
+              store: Br
+            })), nr = "cards")
+          })).catch((rr => {
+            Sr || (nr = "no_cards", console.error("SMP: couldn't load the onboarding cards" + ((0, Rr.d)(rr) ? " (chunk load failed)" : ""), rr))
+          })).finally(Er)
         },
         onClose: () => {
-          var tt;
-          "loading" === mt && (mt = "no_cards"), Ot(), Tt = !0, null === (tt = ft) || void 0 === tt || tt(), rt.dispose()
+          var rr;
+          "loading" === nr && (nr = "no_cards"), Er(), Sr = !0, null === (rr = Nr) || void 0 === rr || rr(), Br.dispose()
         },
-        onReceivedMessageFromServer: (pt, ht) => {
-          pt === Rt ? (tt = !0, Ot()) : pt === At ? rt.receivePath(ht) : pt === bt && rt.receiveReward(ht)
+        onReceivedMessageFromServer: (Wr, or) => {
+          Wr === xr ? (rr = !0, Er()) : Wr === Vr ? Br.receivePath(or) : Wr === Zr && Br.receiveReward(or)
         }
       }
     }
   },
-  43762: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => At,
-      d: () => Lt,
-      f: () => Ut,
-      j: () => bt
+  64103: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Vr,
+      d: () => mr,
+      e: () => dr,
+      h: () => Zr
     });
-    const Lt = ["starter_path", "portal_first"],
-      Rt = "Iron Pickaxe",
-      At = {
+    const mr = ["starter_path", "portal_first"],
+      xr = "Iron Pickaxe",
+      Vr = {
         starter_path: {
           title: "Starter Path",
           steps: [{
@@ -185,10 +185,10 @@ export const modules = {
         }
       };
 
-    function bt(tt) {
-      return "logs" === tt.goal ? tt.amount : 1
+    function Zr(rr) {
+      return "logs" === rr.goal ? rr.amount : 1
     }
-    const Ut = [{
+    const dr = [{
       title: "Starter Path done!",
       text: "+100 gold. The world is yours.",
       icon: "Gold Coin"
@@ -198,19 +198,19 @@ export const modules = {
       icon: "Wood Pickaxe"
     }, {
       title: "Come back tomorrow",
-      text: `A free ${Rt} is waiting for you`,
-      icon: Rt
+      text: `A free ${xr} is waiting for you`,
+      icon: xr
     }, {
       title: "Welcome back!",
-      text: `Here's your ${Rt}`,
-      icon: Rt
+      text: `Here's your ${xr}`,
+      icon: xr
     }, {
       title: "Nice!",
       text: "Keep exploring: the hub's traders buy what you find",
       icon: "Maple Log"
     }];
-    Lt.flatMap((tt => [...At[tt].steps.map((pt => `${tt}:${pt.key}`)), `${tt}:done`]))
+    mr.flatMap((rr => [...Vr[rr].steps.map((Wr => `${rr}:${Wr.key}`)), `${rr}:done`]))
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const rr in modules) Object.freeze(modules[rr]);

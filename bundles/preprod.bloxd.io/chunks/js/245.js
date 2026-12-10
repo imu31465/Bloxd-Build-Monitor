@@ -1,39 +1,31 @@
 export const id = 245;
 export const ids = [245];
 export const modules = {
-  37208: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      CAPPED_COUNTS_VISIT_CAP: () => At,
-      reportCappedWasmFailure: () => Gt,
-      reportUncappedWasmFailure: () => Ut,
-      reportWasmCrash: () => Rt,
-      reportWasmFailure: () => bt
+  37138: (rr, Wr, or) => {
+    or.d(Wr, {
+      parseShaderPack: () => mr
     });
-    var Lt = ht(2215);
 
-    function Rt(tt) {
-      (0, Lt.reportClientError)("wasm_load", tt.message, tt.code)
-    }
-    const At = Lt.MAX_ERRORS_PER_VISIT - 4;
-
-    function bt(tt, pt, ht, Rt) {
-      (0, Lt.reportClientError)(tt, pt, ht, !1, Lt.MAX_ERRORS_PER_VISIT, {
-        context: Rt
-      })
-    }
-
-    function Ut(tt, pt, ht, Rt) {
-      (0, Lt.reportClientError)(tt, pt, ht, !1, 1 / 0, {
-        context: Rt
-      })
-    }
-
-    function Gt(tt, pt, ht, Rt) {
-      (0, Lt.reportClientError)(tt, pt, ht, !1, At, {
-        context: Rt
-      })
+    function mr(rr) {
+      var Wr, or;
+      const mr = rr.get("shaderPackUrl"),
+        xr = null !== (Wr = rr.get("shaderPackMode")) && void 0 !== Wr ? Wr : "strict";
+      if (null === mr) {
+        if (rr.has("shaderPackMode")) throw new Error("shaderPackMode= needs shaderPackUrl=");
+        return null
+      }
+      if ("lite" !== rr.get("renderer")) throw new Error("shaderPackUrl= needs renderer=lite: shader packs run on Lite only");
+      if (! function(rr) {
+          return "strict" === rr || "allow" === rr
+        }(xr)) throw new Error(`Unknown shaderPackMode "${xr}" - use strict or allow`);
+      const Vr = (null !== (or = rr.get("variants")) && void 0 !== or ? or : "").split(",").find((rr => rr.trim().startsWith("liteShaderPack")));
+      if (void 0 !== Vr) throw new Error(`shaderPackUrl= runs its own pack: drop variants=${Vr.trim()}`);
+      return {
+        url: mr,
+        mode: xr
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const rr in modules) Object.freeze(modules[rr]);

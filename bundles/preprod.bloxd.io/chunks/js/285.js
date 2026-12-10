@@ -1,217 +1,229 @@
 export const id = 285;
 export const ids = [285];
 export const modules = {
-  40201: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      default: () => Bt
+  40181: (rr, Wr, or) => {
+    or.r(Wr), or.d(Wr, {
+      PartyStripFigures: () => Nr
     });
-    var Lt = ht(1330),
-      Rt = ht.n(Lt),
-      At = ht(1857),
-      bt = ht(1324),
-      Ut = ht(123),
-      Gt = ht(1418),
-      et = ht(1762),
-      kt = ht(1847),
-      mt = ht(5976),
-      Tt = ht(1679),
-      Ot = ht(5911),
-      rt = ht(1504);
-    const ft = 2;
+    var mr = or(68),
+      xr = or(6422),
+      Vr = or(37476),
+      Zr = or(40189),
+      dr = or(40216),
+      Rr = or(6405),
+      gr = or(39570),
+      Xr = or(39577),
+      nr = or(6413);
 
-    function Kt(tt) {
-      return "firstPartyGame" === tt.type ? {
-        type: "game",
-        gameNameWithVariation: tt.gameNameWithVariation
-      } : {
-        type: "preview",
-        preview: tt.preview
+    function Sr(rr) {
+      return (0, gr.b)(rr)
+    }
+    class Er {
+      constructor(rr, Wr, or) {
+        this.container = rr, this.onDone = or, this.keys = void 0, this.shownSince = new Map, this.frame = 0, this.cancelFrame = void 0, this.timeoutIds = [], this.drawnSeen = !1, this.stopped = !1, this.yn = () => {
+          this.frame++;
+          let rr = !1,
+            Wr = 0;
+          if (this.keys.forEach(((or, mr) => {
+              var xr;
+              if (void 0 !== nr.e.current().still(or)) return;
+              Wr++;
+              const Vr = function(rr, Wr, or) {
+                const mr = rr.getBoundingClientRect(),
+                  xr = mr.left + Wr * mr.width / or,
+                  Vr = mr.left + (Wr + 1) * mr.width / or,
+                  Zr = (xr + Vr) / 2;
+                let dr = null;
+                for (const Nr of rr.querySelectorAll("canvas")) {
+                  const rr = Nr.getBoundingClientRect();
+                  "hidden" === Nr.style.visibility || 0 === rr.width || Zr < rr.left || Zr >= rr.right || (null === dr || Math.abs(rr.left + rr.width / 2 - Zr) < Math.abs(dr.rect.left + dr.rect.width / 2 - Zr)) && (dr = {
+                    canvas: Nr,
+                    rect: rr
+                  })
+                }
+                if (null === dr) return null;
+                const {
+                  canvas: Rr,
+                  rect: gr
+                } = dr, Xr = Rr.width / gr.width, nr = Math.max(gr.top, mr.top), Sr = Math.min(gr.bottom, mr.bottom), Er = Math.round((Math.max(gr.left, xr) - gr.left) * Xr), Br = Math.round((nr - gr.top) * Xr);
+                return {
+                  canvas: Rr,
+                  x: Er,
+                  y: Br,
+                  width: Math.round((Math.min(gr.right, Vr) - gr.left) * Xr) - Er,
+                  height: Math.round((Sr - gr.top) * Xr) - Br
+                }
+              }(this.container, mr, this.keys.length);
+              if (null === Vr) return void this.shownSince.delete(mr);
+              const Zr = null !== (xr = this.shownSince.get(mr)) && void 0 !== xr ? xr : this.frame;
+              if (this.shownSince.set(mr, Zr), rr || this.frame - Zr < 20) return;
+              rr = !0;
+              const dr = (0, Xr.i)(Vr);
+              null !== dr ? (nr.e.keep(or, dr), Wr--) : this.shownSince.set(mr, this.frame)
+            })), 0 === Wr) return this.stop(), void this.onDone();
+          this.cancelFrame = Sr(this.yn)
+        }, this.keys = (0, nr.b)(Wr), this.endAfter(6e4), this.cancelFrame = Sr(this.yn)
+      }
+      drawn() {
+        this.drawnSeen || this.stopped || (this.drawnSeen = !0, this.endAfter(1e4))
+      }
+      stop() {
+        this.stopped = !0, this.timeoutIds.forEach(clearTimeout), this.cancelFrame()
+      }
+      endAfter(rr) {
+        this.timeoutIds.push(setTimeout((() => {
+          this.stop(), this.onDone()
+        }), rr))
       }
     }
-
-    function it(tt) {
+    var Br = or(1425);
+    const Nr = (0, mr.memo)((function(rr) {
       let {
-        game: pt,
-        showPlaceholder: ht
-      } = tt;
-      return null !== pt ? (0, rt.jsx)(Ot.g, {
-        source: Kt(pt),
-        gameWidth: "100%",
-        useLongRatio: !0,
-        entrySource: "customGamePlace"
-      }) : ht ? (0, rt.jsx)(Ot.e, {
-        gameWidth: "100%",
-        useLongRatio: !0
-      }) : null
-    }
-
-    function qt(tt) {
-      var pt;
-      let {
-        category: ht,
-        title: Lt,
-        tintColour: Rt,
-        layout: At,
-        gameCount: bt,
-        games: Ut,
-        landscape: Gt = !1
-      } = tt;
-      const et = null !== (pt = null === Ut || void 0 === Ut ? void 0 : Ut.slice(0, bt)) && void 0 !== pt ? pt : [],
-        mt = {
-          "--custom-game-place-tint": Rt
-        },
-        Ot = At.bigTiles ? "calc(var(--custom-game-place-tile-width) * 2 + var(--custom-game-place-inner-gap))" : "var(--custom-game-place-tile-width)",
-        Kt = At.bigTiles ? 1 : ft;
-      return (0, rt.jsxs)("div", {
-        className: "CustomGamePlacePanel AnimFadeIn",
-        style: mt,
-        children: [(0, rt.jsx)("h2", {
-          className: "CustomGamePlacePanelHeading",
-          children: (0, rt.jsxs)(kt.LinkPreserveSearch, {
-            to: `/custom-games/${encodeURIComponent(ht)}`,
-            className: "CustomGamePlacePanelTitle SmallTextBold",
-            children: [(0, rt.jsx)("span", {
-              children: Lt
-            }), (0, rt.jsx)(Tt.e, {
-              name: "arrow-up"
-            })]
-          })
-        }), (0, rt.jsx)("div", {
-          className: "CustomGamePlacePanelGames",
-          style: {
-            gridTemplateColumns: `repeat(${Gt?At.columnCount:Kt}, ${Gt?Ot:"minmax(0, 1fr)"})`,
-            rowGap: Gt && At.bigTiles ? "calc(var(--custom-game-place-inner-gap) * 5 / 3)" : void 0
-          },
-          children: Array.from({
-            length: bt
-          }, ((tt, pt) => {
-            var ht;
-            return (0, rt.jsx)(it, {
-              game: null !== (ht = et[pt]) && void 0 !== ht ? ht : null,
-              showPlaceholder: !Ut
-            }, pt)
-          }))
-        })]
-      })
-    }
-    const ot = {
-      parkourPlace: tt => (0, rt.jsxs)("div", {
-        className: "CustomGamePlaceMosaic CustomGamePlaceMosaicLandscape AnimFadeIn",
-        children: [(0, rt.jsxs)("div", {
-          className: "CustomGamePlaceUpper",
-          children: [(0, rt.jsxs)("div", {
-            className: "CustomGamePlaceMain",
-            children: [(0, rt.jsxs)("div", {
-              className: "CustomGamePlaceRow",
-              children: [tt(0), tt(2)]
-            }), tt(1)]
-          }), tt(4)]
-        }), (0, rt.jsxs)("div", {
-          className: "CustomGamePlaceRow",
-          children: [tt(3), tt(5)]
-        })]
-      }),
-      holidayPlace: tt => (0, rt.jsx)("div", {
-        className: "CustomGamePlaceMosaic CustomGamePlaceMosaicLandscape HolidayPlaceMosaic AnimFadeIn",
-        children: (0, rt.jsxs)("div", {
-          className: "CustomGamePlaceRow",
-          children: [tt(0), tt(1)]
-        })
-      })
-    };
-
-    function It(tt) {
-      let {
-        place: pt,
-        categories: ht
-      } = tt;
-      return ot[pt]((tt => {
-        const pt = ht[tt];
-        return (0, rt.jsx)(qt, {
-          ...pt,
-          landscape: !0
-        }, pt.id)
-      }))
-    }
-    const Qt = {
-      parkourPlace: [{
-        columnCount: 2
-      }, {
-        columnCount: 6
-      }, {
-        columnCount: 4
-      }, {
-        columnCount: 3
-      }, {
-        columnCount: 1
-      }, {
-        columnCount: 4
-      }],
-      holidayPlace: [{
-        columnCount: 1,
-        bigTiles: !0
-      }, {
-        columnCount: 5
-      }]
-    };
-    var Yt = ht(1339);
-
-    function Bt() {
-      var tt;
-      const {
-        t: pt
-      } = (0, Gt.A)(), ht = (0, At.w)(), Lt = (0, Yt.t)(), Tt = (0, mt.c)({
-        refresh: !0
-      }), Ot = ht.customGamePlace;
-      if (!(0, bt.j)(Ot)) return (0, rt.jsx)(kt.NavigatePreserveSearch, {
-        to: "/"
-      });
-      const ft = Ut.d[Ot],
-        Kt = bt.c[Ot],
-        it = null !== (tt = null === Tt || void 0 === Tt ? void 0 : Tt[Ot]) && void 0 !== tt ? tt : null,
-        ot = Qt[Ot],
-        Bt = Kt.map(((tt, ht) => {
-          var Lt;
+        people: Wr,
+        onShown: or,
+        onStills: gr
+      } = rr;
+      const Xr = (0, mr.useRef)(null),
+        nr = (0, mr.useRef)(or);
+      nr.current = or;
+      const Sr = (0, mr.useRef)(!1),
+        Nr = (0, mr.useRef)(null),
+        Ur = Wr.map((rr => Object.entries((0, xr.j)(rr.cosmetics)))),
+        zr = JSON.stringify(Ur),
+        Dr = (0, mr.useMemo)((() => {
+          const rr = Ur.map(((rr, Wr) => ({
+            cosmetics: rr,
+            size: 0 === Wr ? Rr.h : Rr.k,
+            eC: null,
+            animation: Zr.h,
+            lift: Rr.e
+          })));
           return {
-            id: tt.id,
-            category: tt.category,
-            title: pt(tt.displayTranslationKey),
-            tintColour: tt.tintColour,
-            layout: ot[ht],
-            gameCount: tt.maxGames,
-            games: null !== (Lt = null === it || void 0 === it ? void 0 : it[tt.id]) && void 0 !== Lt ? Lt : null
+            figures: rr,
+            shown: rr.map((() => !0)),
+            onDrawn: () => {
+              var rr, Wr;
+              Sr.current = !0, null === (rr = Nr.current) || void 0 === rr || rr.drawn(), null === (Wr = nr.current) || void 0 === Wr || Wr.call(nr, !0)
+            }
           }
-        }));
-      return (0, rt.jsxs)("div", {
-        className: Rt()("CustomGamePlaceContainer", "AnimFadeIn", {
-          HolidayPlace: "holidayPlace" === Ot
-        }),
-        children: [(0, rt.jsx)("div", {
-          className: "BackgroundImage",
-          style: {
-            backgroundImage: `url(/textures/games/${Ot}/${ft.largePicture}.png)`
-          }
-        }), (0, rt.jsx)("h1", {
-          className: "VisuallyHidden",
-          children: pt(ft.title)
-        }), (0, rt.jsx)("div", {
-          className: "CustomGamePlaceHeaderContainer",
-          children: (0, rt.jsx)(et.c, {
-            onClick: () => (0, kt.navigatePreserveSearch)("/"),
-            children: pt("homePage:backToGames")
-          })
-        }), !Lt && (0, rt.jsx)(It, {
-          place: Ot,
-          categories: Bt
-        }), Lt && (0, rt.jsx)("div", {
-          className: Rt()("CustomGamePlaceMosaic", "CustomGamePlaceMosaicPortrait"),
-          children: Bt.map((tt => (0, rt.jsx)(qt, {
-            ...tt
-          }, tt.id)))
-        })]
+        }), [zr]);
+      (0, dr.d)(Xr, Vr.f, Dr), (0, mr.useEffect)((() => {
+        var rr;
+        Sr.current = !1, null === (rr = nr.current) || void 0 === rr || rr.call(nr, !1)
+      }), [Dr]);
+      const pr = void 0 !== gr;
+      return (0, mr.useEffect)((() => {
+        if (!pr) return;
+        const rr = new Er(Xr.current, Wr, gr);
+        return Sr.current && rr.drawn(), Nr.current = rr, () => {
+          rr.stop(), Nr.current = null
+        }
+      }), [pr, zr]), (0, Br.jsx)("div", {
+        className: "PartyStripFigures",
+        ref: Xr
       })
+    }))
+  },
+  40216: (rr, Wr, or) => {
+    or.d(Wr, {
+      d: () => Vr
+    });
+    var mr = or(68),
+      xr = or(5164);
+
+    function Vr(rr, Wr, or) {
+      const Vr = (0, mr.useRef)(null),
+        {
+          width: Zr,
+          height: dr
+        } = (0, xr.d)(rr);
+      (0, mr.useEffect)((() => {
+        const or = Wr(rr.current);
+        return Vr.current = or, () => {
+          or.close(), Vr.current = null
+        }
+      }), [rr, Wr]), (0, mr.useEffect)((() => {
+        Zr <= 0 || dr <= 0 || Vr.current.resize(Zr, dr)
+      }), [Zr, dr]), (0, mr.useEffect)((() => {
+        Vr.current.show(or)
+      }), [or])
+    }
+  },
+  40189: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Sr,
+      g: () => nr,
+      h: () => Rr
+    });
+    var mr = or(40200),
+      xr = or(40192);
+
+    function Vr(rr, Wr) {
+      let [or, mr, xr] = rr;
+      return [0, .5, 1].map((rr => ({
+        timeFraction: rr,
+        rotation: {
+          EZ: "catmull-rom-spline",
+          point: [or, mr, xr + (.5 === rr ? Wr : 0)]
+        }
+      })))
+    }
+
+    function Zr(rr, Wr, or) {
+      return {
+        RZ: 3200,
+        loop: !0,
+        XZ: {
+          Root: {
+            timeline: [0, .5, 1].map((rr => ({
+              timeFraction: rr,
+              position: {
+                EZ: "catmull-rom-spline",
+                point: [0, .5 === rr ? .18 : 0, 0]
+              }
+            })))
+          },
+          HeadMesh: {
+            timeline: [0, .25, .75, 1].map((rr => ({
+              timeFraction: rr,
+              rotation: {
+                EZ: "catmull-rom-spline",
+                point: [0, .25 === rr ? .12 : .75 === rr ? -.12 : 0, 0]
+              }
+            })))
+          },
+          ArmLeftMesh: {
+            timeline: Vr(rr, or)
+          },
+          ArmRightMesh: {
+            timeline: Vr(Wr, -or)
+          }
+        }
+      }
+    }
+    const dr = Zr([0, 0, 0], [0, 0, 0], .07),
+      Rr = (0, xr.e)((0, mr.e)(dr), "mobIdle"),
+      gr = Zr([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      Xr = Zr([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      nr = (0, xr.e)((0, mr.e)(gr), "gunReady"),
+      Sr = (0, xr.e)((0, mr.e)(Xr), "gunAimed")
+  },
+  40192: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => xr,
+      f: () => Vr
+    });
+    const mr = new WeakMap;
+
+    function xr(rr, Wr) {
+      return mr.set(rr, Wr), rr
+    }
+
+    function Vr(rr) {
+      var Wr;
+      return null !== (Wr = mr.get(rr)) && void 0 !== Wr ? Wr : null
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const rr in modules) Object.freeze(modules[rr]);

@@ -1,687 +1,771 @@
 export const id = 250;
 export const ids = [250];
 export const modules = {
-  37345: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => hp,
-      e: () => Dp,
-      i: () => vp,
-      m: () => np,
-      p: () => yp,
-      t: () => op,
-      x: () => Yp,
-      A: () => Bp,
-      C: () => Cp,
-      D: () => Zp,
-      G: () => Mp
+  40069: (rr, Wr, or) => {
+    or.r(Wr), or.d(Wr, {
+      isMoreOptionsInFooter: () => Tr,
+      isOnboardingShort: () => Yr,
+      showOnboardingPopup: () => sr
     });
-    var Lt = ht(900),
-      Rt = ht(22),
-      At = ht(97),
-      bt = ht(1982),
-      Ut = ht(6304),
-      Gt = ht(5336),
-      et = ht(5341),
-      kt = ht(5438),
-      mt = ht(5435),
-      Tt = ht(39);
-    const {
-      windows: Ot,
-      target: rt,
-      stepDown: ft,
-      stepUp: Kt,
-      noGain: it,
-      probe: qt
-    } = et.b, ot = 1e3 / 60 * 1.08, It = 1e3 / 55, Qt = 1e3 / 45, Yt = 1e3 / 30 * .92, Bt = 1e3 / 30 * 1.08;
-    class Dt {
-      constructor() {
-        this.lastMs = -1, this.runBand = -1, this.runLength = 0, this.votes60 = 0, this.votesMid = 0, this.sumMidMs = 0, this.votes30 = 0, this.steadyVotes30 = 0, this.steadyFastAfter30 = 0, this.capRuledOut = !1
-      }
-      frame(tt, pt) {
-        const ht = tt - this.lastMs;
-        this.lastMs = tt;
-        const Lt = function(tt) {
-          if (tt <= 0 || tt > 100) return -1;
-          if (tt <= ot) return 0;
-          if (tt >= It && tt <= Qt) return 1;
-          return tt >= Yt && tt <= Bt ? 2 : -1
-        }(ht);
-        0 === Lt && 2 === this.runBand && pt && (this.steadyFastAfter30++, this.capRuledOut ||= this.steadyVotes30 >= 60 && this.steadyFastAfter30 >= .1 * this.steadyVotes30), Lt !== this.runBand && (this.runBand = Lt, this.runLength = 0), Lt < 0 || ++this.runLength < 3 || (0 === Lt ? this.votes60++ : 1 === Lt ? (this.votesMid++, this.sumMidMs += ht) : (this.votes30++, pt && this.steadyVotes30++))
-      }
-      hz() {
-        return this.votes60 >= 60 ? 60 : this.votesMid >= 60 ? 1e3 * this.votesMid / this.sumMidMs : this.votes30 >= 60 && !this.capRuledOut ? 30 : 60
-      }
-    }
+    var mr = or(68),
+      xr = or(1247),
+      Vr = or.n(xr),
+      Zr = or(1329),
+      dr = or(1415),
+      Rr = or(1604),
+      gr = or(2585),
+      Xr = or(1733),
+      nr = or(1090),
+      Sr = or(6046),
+      Er = or(1856),
+      Br = or(423),
+      Nr = or(1854),
+      Ur = or(2950),
+      zr = or(1270),
+      Dr = or(37520),
+      pr = or(3880),
+      Kr = or(2635),
+      Lr = or(1267),
+      lr = or(1644),
+      Qr = or(1425);
+    const Fr = "OnboardingMorePanel";
 
-    function Mt(tt, pt, ht) {
+    function ar(rr) {
+      let {
+        open: Wr,
+        onToggle: or
+      } = rr;
       const {
-        fast: Lt,
-        masked: Rt,
-        longFrame: At,
-        paced: bt
-      } = tt;
-      return !At && (Lt && !bt || pt) ? Rt && !ht ? "hold" : "rise" : Rt ? tt.dropping ? "break" : "hold" : (At ? Lt || pt : Lt && !ht) ? "hold" : "break"
-    }
-    const Ct = Ot.windowMs,
-      jt = Ot.settleMs,
-      lt = Ot.graceMs,
-      Xt = Ot.minIntervals,
-      st = 1e3 * Xt / Ct,
-      dt = Math.floor(1e4 / Ct),
-      Wt = it.backoffMs,
-      ut = it.maxMs;
-    class Pt {
-      constructor(tt, pt) {
-        let {
-          lowest: ht,
-          startStep: Lt = 0,
-          noGain: Rt = null,
-          storesNoGain: At = !0,
-          upWait: bt = null,
-          probeShare: Ut = 0,
-          fpsCap: Gt = null
-        } = pt;
-        this.hooks = tt, this.step = void 0, this.lowest = void 0, this.phase = {
-          kind: "watch"
-        }, this.noGain = void 0, this.storesNoGain = void 0, this.downUntilMs = void 0, this.downBackoffMs = void 0, this.noGainFps = void 0, this.keptFps = void 0, this.lenientUpFps = void 0, this.lenientUpAtMs = void 0, this.upFailures = void 0, this.upUntilMs = void 0, this.probeFailures = void 0, this.probeUntilMs = void 0, this.climbing = void 0, this.climbed = null, this.cleanRun = 0, this.dropRun = 0, this.dropRunMasked = !1, this.dropRunFpsSum = 0, this.dropRunClean = 0, this.dropRunCleanFpsSum = 0, this.probeShare = void 0, this.probeQuiet = 0, this.baseFps = new Float64Array(qt.baseWindows), this.baseCount = 0, this.baseNext = 0, this.refresh = new Dt, this.wasMeasuring = !1, this.lastFrameMs = -1, this.resizedMs = Number.NEGATIVE_INFINITY, this.quietUntilMs = 0, this.graceUntilMs = 0, this.windowStartMs = -1, this.lastDrawnMs = 0, this.windowIntervals = 0, this.windowHeld = 0, this.windowMaxIntervalMs = 0, this.windowMasked = !1, this.slowStartMs = -1, this.slowIntervals = 0, this.slowMasked = !1, this.log = [], this.windows = [], this.maxFps = void 0, this.lastTargetFps = void 0, this.maxFps = Math.min(rt.maxFps, null !== Gt && void 0 !== Gt ? Gt : rt.maxFps), this.lastTargetFps = this.maxFps, this.lowest = ht, this.probeShare = Ut, this.step = Math.min(Lt, ht), this.storesNoGain = At, this.noGain = At ? Rt : null, this.climbing = this.step > 0;
-        const et = ht + 1;
-        this.downUntilMs = new Array(et).fill(0), this.downBackoffMs = new Array(et).fill(0), this.noGainFps = new Array(et).fill(0), this.noGainFps[0] = null === this.noGain ? 0 : this.noGain.fps, this.keptFps = new Array(et).fill(0), this.lenientUpFps = new Array(et).fill(0), this.lenientUpAtMs = new Array(et).fill(0), this.upFailures = new Array(et).fill(0), this.upUntilMs = new Array(et).fill(0), this.probeFailures = new Array(et).fill(0), this.probeUntilMs = new Array(et).fill(0), null !== bt && bt.step >= 0 && bt.step < et && (this.upUntilMs[bt.step] = bt.untilMs)
-      }
-      currentStep() {
-        return this.step
-      }
-      frame(tt, pt, ht) {
-        let Lt = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        if (this.refresh.frame(tt, ht && !Lt), !ht) return void this.leave(tt);
-        const Rt = tt - this.lastFrameMs,
-          At = this.resizeStall(tt);
-        if (Rt > 2e3 && !At && this.leave(this.lastFrameMs), !this.wasMeasuring) return this.wasMeasuring = !0, this.lastFrameMs = tt, this.quietUntilMs = Math.max(this.quietUntilMs, tt + lt), this.graceUntilMs = tt + lt, this.windowStartMs = -1, void(this.slowStartMs = -1);
-        Rt > 500 && (this.hitch(tt), At && (this.slowStartMs = -1)), this.lastFrameMs = tt, tt >= this.quietUntilMs && this.countWindow(tt, pt, Lt) || pt && tt >= this.graceUntilMs && this.countSlow(tt, Lt)
-      }
-      countWindow(tt, pt, ht) {
-        if (this.windowStartMs < 0) return !!pt && (this.windowStartMs = tt, this.lastDrawnMs = tt, this.windowIntervals = 0, this.windowHeld = 0, this.windowMaxIntervalMs = 0, this.windowMasked = ht, !1);
-        if (this.windowMasked ||= ht, !pt) return this.windowHeld++, !1;
-        this.windowIntervals++, this.windowMaxIntervalMs = Math.max(this.windowMaxIntervalMs, tt - this.lastDrawnMs), this.lastDrawnMs = tt;
-        const Lt = tt - this.windowStartMs;
-        if (Lt < Ct) return !1;
-        const Rt = this.windowIntervals,
-          At = 1e3 * Rt / Lt,
-          bt = this.windowHeld,
-          Ut = this.windowMaxIntervalMs,
-          Gt = this.windowMasked;
-        if (this.windowStartMs = -1, Rt < Xt) return !1;
-        this.slowStartMs = -1;
-        const et = this.targetFps();
-        return this.decide(At, 1, {
-          fast: At >= et * rt.cleanShare,
-          dropping: At < et * rt.dropShare,
-          masked: Gt,
-          longFrame: Ut > rt.cleanMaxIntervalMs,
-          paced: bt > rt.maxHeldFrames && At < .999 * et
-        }, tt), !0
-      }
-      targetFps() {
-        return this.lastTargetFps = Math.min(this.maxFps, this.refresh.hz()), this.lastTargetFps
-      }
-      countSlow(tt, pt) {
-        if (this.slowStartMs < 0) return this.slowStartMs = tt, this.slowIntervals = 0, void(this.slowMasked = pt);
-        this.slowMasked ||= pt, this.slowIntervals++;
-        const ht = tt - this.slowStartMs;
-        if (ht < 1e4) return;
-        const Lt = 1e3 * this.slowIntervals / ht,
-          Rt = this.slowMasked;
-        this.slowStartMs = -1, this.countSlow(tt, pt), Lt < st && (this.windowStartMs = -1, this.decide(Lt, dt, {
-          fast: !1,
-          dropping: !0,
-          masked: Rt,
-          longFrame: !1,
-          paced: !1
-        }, tt))
-      }
-      resizeStall(tt) {
-        return this.lastFrameMs - this.resizedMs <= jt && tt - this.lastFrameMs <= 15e3
-      }
-      paused(tt) {
-        this.refresh.frame(tt, !1), tt - this.lastFrameMs > 2e3 && (this.quietUntilMs = Math.max(this.quietUntilMs, tt + lt), this.graceUntilMs = tt + lt), this.lastFrameMs = tt, this.slowStartMs = -1, this.hitch(tt)
-      }
-      resized(tt) {
-        this.resizedMs = tt, this.hitch(tt)
-      }
-      hidden() {
-        this.leave(this.lastFrameMs)
-      }
-      leave(tt) {
-        this.wasMeasuring && (this.wasMeasuring = !1, this.left(tt))
-      }
-      hitch(tt) {
-        this.windowStartMs = -1, this.quietUntilMs = Math.max(this.quietUntilMs, tt + jt)
-      }
-      left(tt) {
-        this.windowStartMs = -1, this.slowStartMs = -1, this.cleanRun = 0, this.probeQuiet = 0, this.resetDropRun();
-        const pt = this.phase;
-        "watch" !== pt.kind && (this.phase = {
-          kind: "watch"
-        }, "down" === pt.kind && (this.downUntilMs[pt.from] = tt + Wt, this.noGainFps[pt.from] = 0, 0 === pt.from && null !== this.noGain && (this.noGain = {
-          ...this.noGain,
-          untilMs: Math.min(this.noGain.untilMs, tt + Wt)
-        })), this.setStep(pt.from, 0, tt, "left"), "up" === pt.kind && (this.climbed = pt.fromClimbed))
-      }
-      decide(tt, pt, ht, Lt) {
-        const {
-          dropping: Rt,
-          masked: At
-        } = ht;
-        128 === this.windows.length && this.windows.shift(), this.windows.push({
-          atMs: Lt,
-          step: this.step,
-          fps: Math.round(10 * tt) / 10,
-          windows: pt,
-          masked: At,
-          dropping: Rt
-        });
-        const bt = this.phase;
-        switch (bt.kind) {
-          case "watch": {
-            At || 1 !== pt || (this.baseFps[this.baseNext] = tt, this.baseNext = (this.baseNext + 1) % this.baseFps.length, this.baseCount = Math.min(this.baseCount + 1, this.baseFps.length));
-            const bt = !Rt && this.keptAfterDip(this.step) && tt >= this.keptFps[this.step] * Kt.recoverGain;
-            return void this.watch(tt, pt, Mt(ht, bt, !1), Rt, At, Lt)
-          }
-          case "down": {
-            if (bt.judged += pt, bt.fpsSum += tt * pt, bt.minFps = Math.min(bt.minFps, tt), At || (bt.clean += pt, bt.cleanFpsSum += tt * pt, bt.cleanMinFps = Math.min(bt.cleanMinFps, tt)), bt.judged < ft.judgeWindows) return;
-            const ht = bt.clean > 0 ? bt.cleanFpsSum / bt.clean : bt.fpsSum / bt.judged;
-            if (ht >= bt.fromFps * ft.keepGain) {
-              const tt = bt.clean > 0 ? bt.cleanMinFps : bt.minFps;
-              this.keepDown(bt.from, bt.fromFps, ht, Math.min(tt, bt.fromFps * ft.keepGain), Lt)
-            } else this.noGainFrom(bt, ht, Lt);
-            return
-          }
-          case "up": {
-            const pt = this.keptAfterDip(bt.from),
-              Ut = Mt(ht, pt && !Rt, !0);
-            if ("hold" === Ut && (bt.maskedHolds += At ? 1 : 0, ++bt.holds <= Kt.trialHoldWindows)) return;
-            if ("rise" !== Ut) return At || "hold" === Ut && bt.maskedHolds > 0 ? this.spoilTrial(bt, tt, Lt) : this.failTrialOf(bt, tt, Lt), void(this.climbed = bt.fromClimbed);
-            if (bt.fpsSum += tt, At || (bt.cleanJudged++, bt.cleanFpsSum += tt), ++bt.judged >= Kt.trialWindows) {
-              const ht = bt.cleanJudged > 0,
-                Rt = ht ? bt.cleanFpsSum / bt.cleanJudged : bt.fpsSum / bt.judged;
-              if (pt && !this.probeBarMet(Rt, bt.baseFps)) return ht ? this.failTrialOf(bt, tt, Lt) : this.spoilTrial(bt, tt, Lt), void(this.climbed = bt.fromClimbed);
-              this.watchAt(this.step), this.climbed = {
-                from: bt.from,
-                heldWindows: 0,
-                below: bt.fromClimbed
-              }, this.lenientUpFps[this.step] = pt ? bt.fpsSum / bt.judged : 0, this.lenientUpAtMs[this.step] = Lt, this.record(Lt, tt, "up_kept")
-            }
-            return
-          }
-        }
-      }
-      watch(tt, pt, ht, Lt, Rt, At) {
-        const bt = this.climbed;
-        null !== bt && !Lt && !Rt && ++bt.heldWindows >= Kt.heldWindows && (this.climbed = null, this.record(At, tt, "held"), this.hooks.held(this.step)), Lt ? (this.dropRun += pt, this.dropRunFpsSum += tt * pt, this.dropRunMasked ||= Rt, Rt || (this.dropRunClean += pt, this.dropRunCleanFpsSum += tt * pt)) : this.resetDropRun(), "hold" !== ht && (this.cleanRun = "rise" === ht ? this.cleanRun + 1 : 0), Lt ? this.probeQuiet = 0 : Rt || this.probeQuiet++;
-        const Ut = null !== this.climbed ? Kt : ft;
-        if (this.dropRun >= (this.dropRunMasked ? Ut.maskedWindows : Ut.dropWindows)) {
-          const pt = this.dropRunClean > 0 ? this.dropRunCleanFpsSum / this.dropRunClean : this.dropRunFpsSum / this.dropRun,
-            ht = this.dropRunClean >= ft.dropWindows && pt < this.noGainFps[this.step] * it.heavierShare;
-          this.resetDropRun();
-          const Lt = this.climbed;
-          return void(null !== Lt ? (this.failUp(this.step, Lt.from, tt, At), this.climbed = Lt.below) : this.step < this.lowest && (ht || this.waitOver(At)) && (this.climbing = !1, this.phase = {
-            kind: "down",
-            from: this.step,
-            fromFps: pt,
-            early: !this.waitOver(At),
-            judged: 0,
-            fpsSum: 0,
-            minFps: 1 / 0,
-            clean: 0,
-            cleanFpsSum: 0,
-            cleanMinFps: 1 / 0
-          }, this.setStep(this.step + 1, pt, At, "down")))
-        }
-        const Gt = this.step - 1;
-        Gt < 0 || At < this.upUntilMs[Gt] || (this.cleanRun >= (this.climbing ? Kt.climbWindows : Kt.cleanWindows) ? this.tryUp(tt, At, "up") : this.probeShare > 0 && this.keptAfterDip(this.step) && this.probeQuiet >= qt.windows && this.baseCount > 0 && At >= this.probeUntilMs[Gt] && this.tryUp(tt, At, "probe"))
-      }
-      tryUp(tt, pt, ht) {
-        const Lt = this.probeShare > 0 ? this.baseMedian() : 0;
-        this.phase = {
-          kind: "up",
-          from: this.step,
-          judged: 0,
-          fpsSum: 0,
-          holds: 0,
-          maskedHolds: 0,
-          fromClimbed: this.climbed,
-          baseFps: Lt,
-          probe: "probe" === ht,
-          cleanJudged: 0,
-          cleanFpsSum: 0
-        }, this.setStep(this.step - 1, tt, pt, ht)
-      }
-      probeBarMet(tt, pt) {
-        return 0 === this.probeShare || 0 === pt || tt >= Math.min(pt, this.lastTargetFps) * this.probeShare
-      }
-      baseMedian() {
-        const tt = Array.from(this.baseFps.subarray(0, this.baseCount)).sort(((tt, pt) => tt - pt)),
-          pt = tt.length >> 1;
-        return 0 === tt.length ? 0 : tt.length % 2 === 1 ? tt[pt] : (tt[pt - 1] + tt[pt]) / 2
-      }
-      waitOver(tt) {
-        return !(0 === this.step && null !== this.noGain && tt < this.noGain.untilMs) && tt >= this.downUntilMs[this.step]
-      }
-      keptAfterDip(tt) {
-        return this.keptFps[tt] > 0
-      }
-      keepDown(tt, pt, ht, Lt, Rt) {
-        this.watchAt(this.step), this.keptFps[this.step] = Lt;
-        const At = this.lenientUpFps[tt];
-        At > 0 && Rt - this.lenientUpAtMs[tt] < Kt.lenientFailMs && pt * Kt.recoverGain >= At && this.failTrial(tt, Rt), this.downBackoffMs[tt] = 0, this.noGainFps[tt] = 0, this.record(Rt, ht, "down_kept"), 0 === tt && null !== this.noGain && (this.noGain = null, this.hooks.noGain(null)), this.hooks.km(this.step)
-      }
-      noGainFrom(tt, pt, ht) {
-        var Lt, Rt;
-        let {
-          from: At,
-          fromFps: bt,
-          early: Ut
-        } = tt;
-        const Gt = 0 === At && this.storesNoGain,
-          et = Gt ? null !== (Lt = null === (Rt = this.noGain) || void 0 === Rt ? void 0 : Rt.backoffMs) && void 0 !== Lt ? Lt : 0 : this.downBackoffMs[At],
-          kt = 0 === et ? Wt : Ut ? et : Math.min(2 * et, ut),
-          mt = Math.max(bt, pt);
-        this.downBackoffMs[At] = kt, this.downUntilMs[At] = ht + kt, this.noGainFps[At] = mt, Gt && (this.noGain = {
-          untilMs: ht + kt,
-          backoffMs: kt,
-          fps: mt
-        }, this.hooks.noGain(this.noGain)), this.watchAt(At), this.setStep(At, pt, ht, "no_gain")
-      }
-      spoilTrial(tt, pt, ht) {
-        tt.probe && (this.probeUntilMs[this.step] = ht + Kt.failWaitsMs[0]), this.watchAt(tt.from), this.setStep(tt.from, pt, ht, "spoiled")
-      }
-      failTrialOf(tt, pt, ht) {
-        if (!tt.probe) return void this.failUp(this.step, tt.from, pt, ht);
-        const Lt = Kt.failWaitsMs;
-        this.climbing = !1, this.lenientUpFps[this.step] = 0, this.probeUntilMs[this.step] = ht + Lt[Math.min(++this.probeFailures[this.step], Lt.length) - 1], this.watchAt(tt.from), this.setStep(tt.from, pt, ht, "up_failed")
-      }
-      failUp(tt, pt, ht, Lt) {
-        this.failTrial(tt, Lt), this.watchAt(pt), this.setStep(pt, ht, Lt, "up_failed")
-      }
-      failTrial(tt, pt) {
-        this.climbing = !1, this.lenientUpFps[tt] = 0;
-        const ht = Kt.failWaitsMs;
-        this.upUntilMs[tt] = pt + ht[Math.min(++this.upFailures[tt], ht.length) - 1], this.hooks.upFailed(tt)
-      }
-      watchAt(tt) {
-        this.phase = {
-          kind: "watch"
-        }, this.climbed = tt === this.step ? this.climbed : null, this.cleanRun = 0, this.probeQuiet = 0, this.resetDropRun()
-      }
-      resetDropRun() {
-        this.dropRun = 0, this.dropRunFpsSum = 0, this.dropRunMasked = !1, this.dropRunClean = 0, this.dropRunCleanFpsSum = 0
-      }
-      setStep(tt, pt, ht, Lt) {
-        const Rt = tt !== this.step;
-        Rt && (this.climbed = null, this.baseCount = 0, this.baseNext = 0), this.step = tt, this.record(ht, pt, Lt), Rt && (this.slowStartMs = -1, this.resized(ht), this.hooks.changed(tt))
-      }
-      record(tt, pt, ht) {
-        64 === this.log.length && this.log.shift(), this.log.push({
-          atMs: tt,
-          step: this.step,
-          fps: Math.round(10 * pt) / 10,
-          targetFps: Math.round(10 * this.lastTargetFps) / 10,
-          why: ht
-        })
-      }
-    }
-    var gt = ht(37353),
-      Ft = ht(2784),
-      nt = ht(5509),
-      vt = ht(37357);
-    const Zt = "autoGraphics",
-      yt = "autoGraphicsProbe",
-      Nt = 6048e5,
-      wt = "startScale";
-
-    function xt() {
-      return (0, Gt.S)(Rt.b.get("clientEscMenuOptions").pixelScale) * (0, Gt.N)()
-    }
-
-    function Ht() {
-      const tt = xt(),
-        pt = (0, Gt.x)(tt);
-      return (0, mt.b)() ? function(tt, pt) {
-        const ht = kp(tt, pt) + 1;
-        return tt.slice(ht < tt.length ? ht : 0)
-      }(pt, tt) : null === (0, mt.i)() ? pt : pt.slice(kp(pt, tt))
-    }
-    let Vt = null;
-
-    function ct() {
-      if (null === Vt) {
-        const tt = new URLSearchParams(window.location.search).get("stepProbe"),
-          {
-            keepShare: pt,
-            weakKeepShare: ht
-          } = et.b.probe;
-        if (null === tt) Vt = {
-          share: (0, kt.d)() ? ht : 0,
-          byUrl: !1
-        };
-        else {
-          const Lt = Number(tt),
-            Rt = 1 === Lt ? (0, Ft.i)() ? ht : pt : Lt > .5 && Lt < 1 ? Lt : 0;
-          0 !== Lt && 0 === Rt && console.warn(`?stepProbe=${tt} is not 0, 1 or a share over 0.5 and under 1: the probe is off`), Vt = {
-            share: Rt,
-            byUrl: Rt > 0
-          }
-        }
-      }
-      return Vt
-    }
-
-    function zt() {
-      return ct().share
-    }
-
-    function Et() {
-      return ct().byUrl ? yt : Zt
-    }
-
-    function St() {
-      const tt = Tt.g.getItem(Et());
-      return "object" !== typeof tt || null === tt || "string" !== typeof tt.gpu ? null : tt
-    }
-
-    function Jt(tt) {
-      return {
-        untilEpochMs: Date.now() + (tt.untilMs - performance.now()),
-        backoffMs: tt.backoffMs,
-        fps: tt.fps
-      }
-    }
-
-    function tp(tt) {
-      return void 0 === tt || "number" !== typeof tt.fps ? null : {
-        untilMs: performance.now() + (tt.untilEpochMs - Date.now()),
-        backoffMs: tt.backoffMs,
-        fps: tt.fps
-      }
-    }
-    let pp = null;
-
-    function hp() {
-      if (null === pp) {
-        const tt = new URLSearchParams(window.location.search).get("msaa");
-        pp = Rt.b.get("clientEscMenuOptions").antiAliasing && ("0" === tt || "1" !== tt && !(0, Ut.d)("antiAliasing") && (0, Ft.i)())
-      }
-      return pp
-    }
-
-    function Lp(tt) {
-      const pt = "number" === typeof tt ? Date.now() - tt : -1;
-      return pt >= 0 && pt < Nt
-    }
-    let Rp = null;
-
-    function Ap() {
-      return Rp ??= (0, At.getDeviceDefaultPixelScale)(), bp(Rp)
-    }
-
-    function bp(tt) {
-      const pt = Rt.b.get("clientEscMenuOptions");
-      return pt.pixelSmoothing && !(0, Ut.d)("pixelScale") && pt.pixelScale === tt
-    }
-    let Up = null,
-      Gp = 0;
-
-    function ep() {
-      if (null === Up || Gp !== xt()) {
-        var tt;
-        Gp = xt();
-        const pt = Number(null !== (tt = new URLSearchParams(window.location.search).get(wt)) && void 0 !== tt ? tt : ""),
-          ht = Ht();
-        if (pt > 0 && pt <= 1) Up = (0, Gt.K)(ht, ht[0] / pt);
-        else {
-          const tt = St(),
-            pt = kp(ht, xt()),
-            Lt = !(0, Ft.n)() && Lp(null === tt || void 0 === tt ? void 0 : tt.heldAt) && (null === tt || void 0 === tt ? void 0 : tt.heldTarget) === xt() ? null === tt || void 0 === tt ? void 0 : tt.heldN : void 0;
-          Up = "number" === typeof Lt ? Math.min(pt, (0, Gt.K)(ht, Lt)) : pt
-        }
-      }
-      return Up
-    }
-
-    function kp(tt, pt) {
-      return (0, Gt.K)(tt, (0, Gt.M)(pt))
-    }
-
-    function mp(tt, pt, ht) {
-      const Lt = tt.length - 1;
-      return !(0, At.isMobile)() || zt() > 0 && ((0, Ft.i)() || (0, kt.d)()) ? Lt : Math.min(Lt, Math.max(ht, kp(tt, pt) + et.b.pixels.mobileRungsBelowStart))
-    }
-
-    function Tp(tt, pt) {
-      var ht;
-      const Lt = pt.indexOf(null !== (ht = tt.failedUpN) && void 0 !== ht ? ht : -1);
-      return Lt >= 0 && Lp(tt.failedUpAt) ? {
-        step: Lt,
-        untilMs: performance.now() + et.b.stepUp.failWaitsMs[0]
-      } : null
-    }
-    let Op = null,
-      rp = !1,
-      fp = "";
-    const Kp = new Set;
-
-    function ip() {
-      for (const tt of Kp) tt()
-    }
-
-    function qp() {
-      return rp ? null : (sp(), null === Op ? (null !== Rp || null !== (0, At.peekGpuVendor)() ? Ap() : bp(1)) ? ep() : null : Ap() ? Op.currentStep() : null)
-    }
-
-    function op() {
-      const tt = qp();
-      if (null === tt) return null;
-      const pt = Ht(),
-        ht = pt[Math.min(tt, pt.length - 1)];
-      return ht === Ip() ? null : ht
-    }
-
-    function Ip() {
-      return (0, Gt.D)(Rt.b.get("clientEscMenuOptions").pixelScale, (0, Gt.N)())
-    }
-
-    function Qp() {
-      if (!(0, mt.b)()) return Ip();
-      const tt = Ht();
-      return tt[kp(tt, xt())]
-    }
-
-    function Yp() {
-      const tt = null === Op ? null : op();
-      return null !== tt && tt !== Qp()
-    }
-
-    function Bp() {
-      const tt = null === Op ? null : op();
-      return null !== tt && tt > Qp()
-    }
-
-    function Dp() {
-      ip()
-    }
-
-    function Mp(tt) {
-      return Kp.add(tt), () => {
-        Kp.delete(tt)
-      }
-    }
-
-    function Cp(tt, pt, ht) {
-      var Rt;
-      if (null !== Op || rp || (0, Ft.n)()) return;
-      const At = (0, gt.b)(tt, pt, ht);
-      null !== At && ((0, Ft.o)(At.vendor), "" !== At.renderer && (0, Lt.t)(At.vendor, At.renderer)), fp = `${tt}:${(null===At||void 0===At?void 0:At.renderer)||(null===At||void 0===At?void 0:At.vendor)||""}`, (null === (Rt = St()) || void 0 === Rt ? void 0 : Rt.gpu) !== fp && (Tt.g.setItem(Et(), {
-        gpu: fp
-      }), Up = null), Xp(), document.addEventListener("visibilitychange", (() => {
-        if (document.hidden) try {
-          var tt;
-          null === (tt = Op) || void 0 === tt || tt.hidden()
-        } catch (pt) {
-          Zp(), console.error("The quality steps stopped", pt)
-        }
-      }))
-    }
-    let jp = 0,
-      lp = !0;
-
-    function Xp() {
-      var tt;
-      const pt = null !== (tt = St()) && void 0 !== tt ? tt : {
-          gpu: fp
+        t: mr
+      } = (0, Zr.v)();
+      return (0, Qr.jsxs)("button", {
+        type: "button",
+        className: "OnboardingMoreOptions",
+        "aria-expanded": Wr,
+        "aria-controls": Wr ? Fr : void 0,
+        onClick: () => {
+          Wr || (0, Sr.n)("more"), or()
         },
-        ht = Ht();
-      jp = xt();
-      const Lt = ep();
-      lp = ht[0] === (0, Gt.x)(jp)[0] && null === (0, mt.i)(), Op = new Pt({
-          changed: ip,
-          km: () => {
-            dp({
-              heldN: void 0
-            })
-          },
-          held: tt => {
-            var pt;
-            const ht = Ht()[tt],
-              Lt = {
-                heldN: ht,
-                heldAt: Date.now(),
-                heldTarget: xt()
-              };
-            (null === (pt = St()) || void 0 === pt ? void 0 : pt.failedUpN) === ht && (Lt.failedUpN = void 0), dp(Lt)
-          },
-          upFailed: tt => {
-            dp({
-              failedUpN: Ht()[tt],
-              failedUpAt: Date.now()
-            })
-          },
-          noGain: tt => {
-            dp({
-              noGain: null === tt ? void 0 : Jt(tt)
-            })
-          }
-        }, {
-          lowest: mp(ht, jp, Lt),
-          startStep: Lt,
-          noGain: lp ? tp(pt.noGain) : null,
-          storesNoGain: lp,
-          upWait: Tp(pt, ht),
-          probeShare: zt(),
-          fpsCap: (0, mt.i)()
-        }),
-        function(tt) {
-          const pt = {
-            get step() {
-              return tt.currentStep()
-            },
-            get n() {
-              var tt;
-              return null !== (tt = op()) && void 0 !== tt ? tt : Ip()
-            },
-            get scale() {
-              var tt;
-              return (0, Gt.x)(xt())[0] / (null !== (tt = op()) && void 0 !== tt ? tt : Ip())
-            },
-            get msaaOff() {
-              return hp()
-            },
-            get probeShare() {
-              return zt()
-            },
-            log: tt.log,
-            windows: tt.windows
-          };
-          Object.defineProperty(window, "__qualitySteps", {
-            value: pt,
-            configurable: !0
-          })
-        }(Op), ip()
-    }
-
-    function sp() {
-      null !== Op && xt() !== jp && (Up = null, Xp())
-    }
-
-    function dp(tt) {
-      Tt.g.setItem(Et(), {
-        ...St(),
-        ...tt,
-        gpu: fp
+        children: [mr("homePage:onboardingMoreOptions"), (0, Qr.jsx)(lr.e, {
+          name: Wr ? "caret-up" : "caret-down"
+        })]
       })
     }
-    let Wp = 0,
-      Pp = 0,
-      gp = 0,
-      Fp = !1;
+    const Cr = Object.entries(Er.b).filter((rr => {
+      let [, Wr] = rr;
+      return "default" === Wr.cosmeticPack
+    }));
 
-    function np() {
-      Wp++
-    }
-
-    function vp(tt, pt, ht) {
-      let Lt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-      sp(), null !== Op && (tt - gp >= 1e3 && (Fp = Wp - Pp > et.b.sceneChange.meshesPerSecond, Pp = Wp, gp = tt), vt.b.isHeld() || nt.c.isHeld() ? Op.paused(tt) : Op.frame(tt, pt, ht && !document.hidden && Ap(), Fp || Lt > 0 || (0, bt.q)()))
-    }
-
-    function Zp() {
-      if (!rp) {
-        rp = !0, null !== Op && (Op = null, lp && dp({
-          noGain: void 0
-        }));
-        try {
-          ip()
-        } catch (tt) {
-          console.error("The quality steps' resize to the player's n failed", tt)
+    function Ar(rr) {
+      return Nr.d.default.colourGroups[rr].colours.map(((rr, Wr) => {
+        let {
+          rbg: or,
+          order: mr
+        } = rr;
+        return {
+          rbg: or,
+          order: mr,
+          index: Wr
         }
+      })).sort(((rr, Wr) => rr.order - Wr.order))
+    }
+    const fr = Ar("eyes"),
+      wr = Ar("skin");
+
+    function Or(rr, Wr) {
+      var or;
+      if (void 0 === Wr || "default" !== (null === (or = (0, Ur.m)(rr, Wr)) || void 0 === or ? void 0 : or.cosmeticPack)) return null;
+      const mr = (0, Ur.i)(Wr);
+      return mr && [mr[0], Number(mr[1])]
+    }
+
+    function kr(rr, Wr, or) {
+      return `${rr}_${Wr}_${or}`
+    }
+
+    function hr(rr) {
+      let {
+        label: Wr,
+        colours: or,
+        picked: mr,
+        onPick: xr
+      } = rr;
+      const {
+        t: dr
+      } = (0, Zr.v)();
+      return (0, Qr.jsxs)("div", {
+        className: "OnboardingColours",
+        children: [(0, Qr.jsx)("div", {
+          className: "OnboardingColoursLabel",
+          children: Wr
+        }), (0, Qr.jsx)("div", {
+          className: "OnboardingSwatches",
+          role: "radiogroup",
+          "aria-label": Wr,
+          children: or.map(((rr, Wr) => {
+            let {
+              rbg: or,
+              index: Zr
+            } = rr;
+            return (0, Qr.jsx)("button", {
+              type: "button",
+              className: Vr()("OnboardingSwatch", {
+                OnboardingSwatchSelected: Zr === mr
+              }),
+              style: {
+                backgroundColor: `rgb(${or.join(",")})`
+              },
+              role: "radio",
+              "aria-checked": Zr === mr,
+              "aria-label": dr("homePage:onboardingColour", {
+                number: Wr + 1
+              }),
+              onClick: () => {
+                xr(Zr)
+              }
+            }, Zr)
+          }))
+        })]
+      })
+    }
+
+    function cr(rr) {
+      let {
+        moreOptions: Wr,
+        onToggleMoreOptions: or,
+        moreOptionsBelowPresets: xr
+      } = rr;
+      const {
+        t: dr
+      } = (0, Zr.v)(), {
+        userContext: Rr,
+        isUserContextUpdating: gr
+      } = (0, Lr.d)(), [, Xr] = (0, mr.useReducer)((rr => rr + 1), 0), nr = (0, mr.useRef)({}), Er = (0, mr.useRef)(null), Nr = (0, mr.useRef)({}), Ur = (0, Kr.d)(), lr = {
+        ...Rr.getPlayerCosmetics(),
+        ...Er.current
+      }, Ar = (0, mr.useRef)(null);
+      (0, mr.useEffect)((() => {
+        var rr;
+        Wr && (null === (rr = Ar.current) || void 0 === rr || rr.scrollIntoView({
+          block: "nearest"
+        }))
+      }), [Wr]);
+      const cr = (rr, Wr) => {
+          (0, Dr.d)(rr, Object.entries(Wr)), Ur.current ? Xr() : rr.publishUpdateIfCurrent()
+        },
+        br = function(rr) {
+          let {
+            isDefault: Wr = !1
+          } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          const or = {
+            ...!gr && Rr.isLoggedIn() ? Nr.current : Er.current,
+            ...rr
+          };
+          if (!gr) return Er.current = null, Nr.current = {}, void cr(Rr, or);
+          Er.current = or, Wr || (Nr.current = {
+            ...Nr.current,
+            ...rr
+          }), Xr(), zr.userContextManager.getCurrentUserContext().then((rr => {
+            if (Er.current !== or) return;
+            Er.current = null;
+            const Wr = Nr.current;
+            Nr.current = {};
+            const mr = rr.isLoggedIn() ? Wr : or;
+            0 !== Object.keys(mr).length ? cr(rr, mr) : Ur.current && Xr()
+          })).catch((rr => {
+            console.warn("Couldn't put on the onboarding look held for the account", rr), Er.current === or && (Er.current = null, Nr.current = {}, Ur.current && Xr())
+          }))
+        },
+        Gr = (0, mr.useRef)(!1);
+      (0, mr.useEffect)((() => {
+        Gr.current || (Gr.current = !0, !gr && Rr.isLoggedIn() || br((0, Br.mc)(Cr)[1].cosmetics, {
+          isDefault: !0
+        }))
+      }), []), (0, mr.useEffect)((() => () => {
+        Rr.publishUpdateIfCurrent()
+      }), [Rr]);
+      const tr = Or("eyes", lr.eyes),
+        er = Or("skin", lr.skin);
+      return (0, Qr.jsxs)(Qr.Fragment, {
+        children: [(0, Qr.jsx)("div", {
+          className: "OnboardingPresets",
+          children: Cr.map(((rr, Wr) => {
+            let [or, {
+              cosmetics: mr
+            }] = rr;
+            const xr = function(rr, Wr) {
+              return Object.entries(Wr).every((Wr => {
+                let [or, mr] = Wr;
+                return "skin" === or || ("eyes" === or ? (null === (xr = Or("eyes", rr.eyes)) || void 0 === xr ? void 0 : xr[0]) === (null === (Vr = Or("eyes", mr)) || void 0 === Vr ? void 0 : Vr[0]) : rr[or] === mr);
+                var xr, Vr
+              }))
+            }(lr, mr);
+            return (0, Qr.jsx)("button", {
+              type: "button",
+              className: Vr()("OnboardingPreset", {
+                OnboardingPresetSelected: xr
+              }),
+              "aria-label": dr("homePage:onboardingPreset", {
+                number: Wr + 1
+              }),
+              "aria-pressed": xr,
+              onClick: () => {
+                (0, Sr.n)(`preset.${or}`);
+                const {
+                  eyes: rr,
+                  skin: Wr
+                } = nr.current;
+                br({
+                  ...mr,
+                  ...void 0 !== rr && {
+                    eyes: kr("eyes", Or("eyes", mr.eyes)[0], rr)
+                  },
+                  ...void 0 !== Wr && {
+                    skin: kr("skin", "0", Wr)
+                  }
+                })
+              },
+              children: (0, Qr.jsx)("div", {
+                className: "OnboardingPresetImage",
+                style: {
+                  backgroundImage: `url(/textures/charSkins/previews/character_${or}_preview.png)`
+                }
+              })
+            }, or)
+          }))
+        }), xr && (0, Qr.jsx)(ar, {
+          open: Wr,
+          onToggle: or
+        }), Wr && (0, Qr.jsxs)("div", {
+          ref: Ar,
+          id: Fr,
+          className: "OnboardingMore",
+          children: [(0, Qr.jsx)("div", {
+            className: "OnboardingMorePreview",
+            children: (0, Qr.jsx)(pr.e, {
+              cosmetics: lr
+            })
+          }), (0, Qr.jsxs)("div", {
+            className: "OnboardingMoreColours",
+            children: [(0, Qr.jsx)(hr, {
+              label: dr("homePage:onboardingEyeColour"),
+              colours: fr,
+              picked: null === tr || void 0 === tr ? void 0 : tr[1],
+              onPick: rr => {
+                var Wr;
+                (0, Sr.n)("eyes"), nr.current.eyes = rr, br({
+                  eyes: kr("eyes", null !== (Wr = null === tr || void 0 === tr ? void 0 : tr[0]) && void 0 !== Wr ? Wr : "0", rr)
+                })
+              }
+            }), (0, Qr.jsx)(hr, {
+              label: dr("homePage:onboardingSkinColour"),
+              colours: wr,
+              picked: null === er || void 0 === er ? void 0 : er[1],
+              onPick: rr => {
+                (0, Sr.n)("skin"), nr.current.skin = rr, br({
+                  skin: kr("skin", "0", rr)
+                })
+              }
+            })]
+          })]
+        })]
+      })
+    }
+    var br = or(906),
+      Gr = or(103),
+      tr = or(2568);
+
+    function er(rr) {
+      let {
+        disabled: Wr,
+        loading: or,
+        onPress: mr,
+        withIcon: xr
+      } = rr;
+      const {
+        t: Vr
+      } = (0, Zr.v)();
+      return (0, Qr.jsxs)(Xr.e, {
+        className: "OnboardingSignInButton",
+        disabled: Wr,
+        loading: or,
+        onClick: mr,
+        children: [xr && (0, Qr.jsx)(lr.e, {
+          name: "user"
+        }), Vr("appPrompts:signInAction")]
+      })
+    }
+
+    function Ir(rr) {
+      const {
+        t: Wr
+      } = (0, Zr.v)();
+      return (0, Qr.jsxs)("div", {
+        className: "OnboardingSignIn",
+        children: [(0, Qr.jsx)(lr.e, {
+          className: "OnboardingSignInIcon",
+          name: "user"
+        }), (0, Qr.jsxs)("div", {
+          className: "OnboardingSignInText",
+          children: [(0, Qr.jsx)("span", {
+            children: Wr("appPrompts:signInTitle")
+          }), (0, Qr.jsx)("span", {
+            className: "OnboardingSignInOptional",
+            children: Wr("appPrompts:optional")
+          })]
+        }), (0, Qr.jsx)(er, {
+          ...rr,
+          withIcon: !1
+        })]
+      })
+    }
+    var vr = or(1398),
+      Mr = or(20),
+      Jr = or(37225),
+      qr = or(1743),
+      Hr = or(2016);
+
+    function ur(rr) {
+      const {
+        t: Wr
+      } = (0, Zr.v)(), {
+        userContext: or,
+        isUserContextUpdating: xr
+      } = (0, Lr.d)(), Vr = xr ? null : or.getPlayerName(), dr = (0, mr.useRef)(null), [Rr, gr] = (0, mr.useState)((() => null === Vr ? (0, vr.h)() : null)), [nr, Er] = (0, mr.useState)(null), [Br, Nr] = (0, mr.useState)(!1), [Ur, zr] = (0, mr.useState)(!1), Dr = (0, mr.useRef)("pn"), pr = (0, Kr.d)(), Fr = (0, mr.useRef)(null !== Rr), ar = (0, mr.useRef)(!1), Cr = (0, mr.useRef)(null), Ar = null !== Rr && void 0 !== Rr ? Rr : Vr, fr = (0, mr.useRef)(null), wr = rr => {
+        dr.current && (dr.current.value = rr), gr(rr)
+      }, Or = (0, mr.useRef)(!1);
+      (0, mr.useEffect)((() => {
+        var rr, Wr;
+        !Ur && Or.current && (Or.current = !1, null === (rr = dr.current) || void 0 === rr || rr.focus(), null === (Wr = dr.current) || void 0 === Wr || Wr.select())
+      }), [Ur]);
+      const kr = (0, mr.useRef)(null);
+      (0, mr.useEffect)((() => {
+        var rr;
+        null !== nr && (null === (rr = kr.current) || void 0 === rr || rr.scrollIntoView({
+          block: "nearest"
+        }))
+      }), [nr]);
+      const hr = (rr, Wr) => {
+        const or = document.activeElement === dr.current || Or.current;
+        zr(!0), Er(null), rr.then((rr => {
+          pr.current && (zr(!1), Or.current = or, Wr(rr))
+        }))
+      };
+      (0, mr.useEffect)((() => {
+        var rr, Wr;
+        Mr.d.get("isTouchScreen") || (null === (rr = dr.current) || void 0 === rr || rr.focus(), null === (Wr = dr.current) || void 0 === Wr || Wr.select())
+      }), []);
+      const cr = () => {
+          (0, Sr.p)(Dr.current), rr()
+        },
+        br = (rr, Wr) => {
+          var or, mr;
+          if (Cr.current === rr) return Dr.current = null !== (or = null === (mr = fr.current) || void 0 === mr ? void 0 : mr.outcome) && void 0 !== or ? or : "pn", void cr();
+          Cr.current = rr, Er(Wr)
+        },
+        Gr = rr => "refused" === rr.outcome ? rr.message : Wr((0, Jr.g)(rr.failure)),
+        tr = rr => !(rr.length >= vr.n) && (Er({
+          kind: "error",
+          message: Wr("homePage:changeNameMinLengthError", {
+            length: vr.n
+          })
+        }), !0),
+        er = rr => {
+          var mr, xr, Zr;
+          rr.toLowerCase() !== (null === (mr = null !== (xr = null === (Zr = fr.current) || void 0 === Zr ? void 0 : Zr.name) && void 0 !== xr ? xr : Vr) || void 0 === mr ? void 0 : mr.toLowerCase()) ? tr(rr) || hr((0, Jr.c)(or, rr), (or => {
+            "taken" !== or.outcome ? "refused" !== or.outcome && "failed" !== or.outcome ? or.name !== rr ? (Dr.current = "suffixed", fr.current = {
+              name: or.name,
+              outcome: Dr.current
+            }, wr(or.name), Er({
+              kind: "suffixed",
+              taken: rr,
+              name: or.name
+            })) : cr() : br(rr, {
+              kind: "error",
+              message: Gr(or)
+            }) : br(rr, {
+              kind: "error",
+              message: Wr("homePage:onboardingNameAllTaken")
+            })
+          })) : cr()
+        };
+      (0, mr.useEffect)((() => {
+        if (!Ur || null !== Vr || !ar.current) return;
+        const rr = setTimeout((() => {
+          ar.current = !1, zr(!1), br(Ar, {
+            kind: "noAccount"
+          })
+        }), 2e4);
+        return () => {
+          clearTimeout(rr)
+        }
+      }), [Ur, Vr]), (0, mr.useEffect)((() => {
+        if (null === Vr) return;
+        const rr = Fr.current && "pn" === Dr.current && or.isLoggedIn();
+        Fr.current = !1, Cr.current = null, "noAccount" === (null === nr || void 0 === nr ? void 0 : nr.kind) && Er(null), rr && wr(Vr), ar.current && (ar.current = !1, zr(!1), er(rr ? Vr : Ar))
+      }), [Vr]);
+      const Ir = "error" === (null === nr || void 0 === nr ? void 0 : nr.kind) ? nr.message : "noAccount" === (null === nr || void 0 === nr ? void 0 : nr.kind) ? Wr("homePage:onboardingNameNoAccount") : null;
+      return {
+        field: (0, Qr.jsxs)("div", {
+          className: "OnboardingNameField",
+          ref: kr,
+          onFocus: rr => {
+            rr.target === dr.current && Nr(!0)
+          },
+          children: [(0, Qr.jsx)("div", {
+            className: "OnboardingSubtitle",
+            children: Wr("general:name")
+          }), null === Ar && (0, Qr.jsx)(qr.d, {}), null !== Ar && (0, Qr.jsxs)("div", {
+            className: "OnboardingNameRow",
+            children: [(0, Qr.jsx)(Hr.e, {
+              className: "OnboardingNameInput",
+              ariaLabel: Wr("general:name"),
+              maxLength: vr.l,
+              defaultValue: Ar,
+              domRef: dr,
+              forcedText: Ur ? Ar : null,
+              onEnter: () => {
+                var rr;
+                null === (rr = dr.current) || void 0 === rr || rr.blur()
+              },
+              onValueChange: rr => {
+                const or = (0, vr.r)(rr);
+                or !== rr && dr.current && (dr.current.value = or), Er(or !== rr ? {
+                  kind: "error",
+                  message: Wr("homePage:nameCharacters")
+                } : null), or !== Ar && (Dr.current = "changed"), gr(or)
+              }
+            }), (0, Qr.jsx)(Xr.e, {
+              className: "OnboardingRandomName",
+              ariaLabel: Wr("homePage:onboardingRandomName"),
+              disabled: Ur,
+              onClick: () => {
+                (() => {
+                  if (Er(null), null === Vr || or.isLoggedIn()) return wr((0, vr.h)()), void(Dr.current = "rolled");
+                  hr((0, Jr.l)(or), (rr => {
+                    var Wr, mr;
+                    if ("refused" === rr.outcome || "failed" === rr.outcome) return wr(or.getPlayerName()), Dr.current = null !== (Wr = null === (mr = fr.current) || void 0 === mr ? void 0 : mr.outcome) && void 0 !== Wr ? Wr : "pn", void Er({
+                      kind: "error",
+                      message: Gr(rr)
+                    });
+                    Dr.current = "rolled", fr.current = {
+                      name: rr.name,
+                      outcome: "rolled"
+                    }, wr(rr.name)
+                  }))
+                })()
+              },
+              children: (0, Qr.jsx)(lr.e, {
+                name: "dice"
+              })
+            })]
+          }), "suffixed" === (null === nr || void 0 === nr ? void 0 : nr.kind) && (0, Qr.jsx)("div", {
+            className: "OnboardingNameNote",
+            children: Wr("homePage:onboardingNameSuffixed", {
+              taken: nr.taken,
+              name: nr.name
+            })
+          }), null !== Ir && (0, Qr.jsx)("div", {
+            className: "OnboardingNameNote OnboardingNameError",
+            children: Ir
+          })]
+        }),
+        submit: () => {
+          if (!Ur && null !== Ar) {
+            if (null === Vr) {
+              if (tr(Ar)) return;
+              return Or.current = document.activeElement === dr.current, ar.current = !0, zr(!0), void Er(null)
+            }
+            er(Ar)
+          }
+        },
+        busy: Ur,
+        ready: null !== Ar,
+        hadFocus: Br
       }
     }
 
-    function yp() {
-      var tt;
-      null === (tt = Op) || void 0 === tt || tt.resized(performance.now())
+    function Tr(rr) {
+      return rr < 500
+    }
+
+    function Yr(rr) {
+      return rr < 320
+    }
+
+    function sr() {
+      const rr = {
+          finished: !1,
+          signIn: !1
+        },
+        Wr = {
+          press: null
+        };
+      return Rr.NotificationProvider.showCustomPopup({
+        body: or => (0, Qr.jsx)(yr, {
+          onFinish: Wr => {
+            rr.finished || ((0, Sr.j)(), Wr && (0, Sr.w)(), rr.finished = !0, rr.signIn = Wr, or())
+          },
+          doneRef: Wr
+        }),
+        middleScreenPopupClassName: "OnboardingPopup",
+        disableExitButton: !0,
+        ignoreBackgroundPress: !0,
+        aboveTouchKeyboard: !0,
+        dismiss: () => {
+          var rr;
+          null === (rr = Wr.press) || void 0 === rr || rr.call(Wr)
+        },
+        onClose: () => {
+          rr.finished || (0, Sr.f)(), rr.signIn && (0, gr.h)()
+        }
+      })
+    }
+
+    function yr(rr) {
+      let {
+        onFinish: Wr,
+        doneRef: or
+      } = rr;
+      const {
+        t: xr
+      } = (0, Zr.v)(), [Rr, gr] = (0, mr.useState)(!1), Er = (0, mr.useRef)(!1), Br = ur((() => {
+        Wr(Er.current)
+      })), Nr = rr => {
+        Er.current = rr, gr(rr), Br.submit()
+      };
+      (0, mr.useEffect)((() => {
+        !Br.busy && Rr && gr(!1)
+      }), [Br.busy, Rr]);
+      const Ur = Br.busy ? Rr ? "signIn" : "done" : null,
+        zr = rr => ({
+          loading: Ur === rr,
+          disabled: !Br.ready || null !== Ur && Ur !== rr
+        }),
+        Dr = Br.ready && !Br.busy ? () => {
+          Nr(!1)
+        } : null,
+        pr = function() {
+          const rr = "one_screen_signin" === br.b.onboarding_popup_v1 && (0, Gr.isMobileApp)(),
+            [Wr, or] = (0, mr.useState)(!1),
+            xr = (0, Kr.d)();
+          (0, mr.useEffect)((() => {
+            rr && (0, tr.g)().then((rr => {
+              xr.current && or(rr)
+            }))
+          }), [rr, xr]);
+          const {
+            userContext: Vr,
+            isUserContextUpdating: Zr
+          } = (0, Lr.d)(), [dr, Rr] = (0, mr.useState)(!Zr);
+          (0, mr.useEffect)((() => {
+            Zr || Rr(!0)
+          }), [Zr]);
+          const gr = rr && Wr && dr && !Vr.isLoggedIn(),
+            Xr = (0, mr.useRef)(!1);
+          return (0, mr.useEffect)((() => {
+            gr && !Xr.current && (Xr.current = !0, (0, Sr.v)())
+          }), [gr]), gr
+        }(),
+        lr = () => {
+          Nr(!0)
+        };
+      (0, mr.useEffect)((() => (or.press = Dr, () => {
+        or.press = null
+      })));
+      const [Fr, Cr] = (0, mr.useState)(!1), Ar = function(rr) {
+        const [Wr, or] = (0, mr.useState)(!1);
+        return (0, mr.useLayoutEffect)((() => {
+          if (rr) return (0, dr.d)((rr => {
+            let {
+              height: Wr
+            } = rr;
+            or(Yr(Wr))
+          }))
+        }), [rr]), rr && Wr
+      }(Br.hadFocus), fr = (0, mr.useRef)(null);
+      (0, mr.useLayoutEffect)((() => {
+        Ar && fr.current && (fr.current.scrollTop = 0)
+      }), [Ar]);
+      const wr = (0, nr.i)(((rr, Wr) => Tr(Wr))) || Ar,
+        Or = () => {
+          Cr(!Fr)
+        };
+      return (0, mr.useEffect)((() => {
+        (0, Sr.s)()
+      }), []), (0, Qr.jsxs)("div", {
+        className: Vr()("Onboarding", {
+          OnboardingShort: Ar
+        }),
+        children: [(0, Qr.jsx)("div", {
+          className: "OnboardingTitle",
+          children: xr("homePage:onboardingTitle")
+        }), (0, Qr.jsxs)("div", {
+          className: "OnboardingBody",
+          ref: fr,
+          children: [Br.field, (0, Qr.jsx)(cr, {
+            moreOptions: Fr,
+            onToggleMoreOptions: Or,
+            moreOptionsBelowPresets: !wr
+          })]
+        }), pr && !wr && (0, Qr.jsx)(Ir, {
+          ...zr("signIn"),
+          onPress: lr
+        }), (0, Qr.jsxs)("div", {
+          className: "OnboardingFooter",
+          children: [wr && (0, Qr.jsx)(ar, {
+            open: Fr,
+            onToggle: Or
+          }), pr && wr && (0, Qr.jsx)(er, {
+            ...zr("signIn"),
+            onPress: lr,
+            withIcon: !0
+          }), (0, Qr.jsx)(Xr.n, {
+            className: "OnboardingPrimaryButton",
+            padDefaultFocus: !0,
+            ...zr("done"),
+            onClick: () => {
+              Nr(!1)
+            },
+            children: xr("homePage:onboardingDone")
+          })]
+        })]
+      })
     }
   },
-  37353: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => At
+  37520: (rr, Wr, or) => {
+    or.d(Wr, {
+      d: () => Zr
     });
-    var Lt = ht(97),
-      Rt = ht(776);
-
-    function At(tt, pt, ht) {
-      if ("webgpu" === tt) return ht ? ((0, Lt.seedGpuVendor)(ht), {
-        vendor: ht,
-        renderer: ""
-      }) : null;
-      try {
-        const ht = function(tt, pt) {
-          if ("transferControlToOffscreen" in pt) return "webgl" === tt ? pt.getContext("webgl2") : pt.getContext("webgl");
-          return pt.getContext("webgl2")
-        }(tt, pt);
-        "webgl" === tt && ht && (0, Rt.D)(ht);
-        const At = null === ht || void 0 === ht ? void 0 : ht.getExtension("WEBGL_debug_renderer_info");
-        if (ht && At) {
-          const tt = String(ht.getParameter(At.UNMASKED_VENDOR_WEBGL)),
-            pt = String(ht.getParameter(At.UNMASKED_RENDERER_WEBGL));
-          return (0, Lt.seedGpuVendor)(tt), (0, Rt.H)(tt, pt), {
-            vendor: tt,
-            renderer: pt
+    var mr = or(2321),
+      xr = or(1793);
+    const Vr = new class {
+      constructor() {
+        this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1
+      }
+      save(rr, Wr) {
+        rr !== this.userContext && this.sendHeld(), this.userContext = rr;
+        for (const [mr, xr] of Wr) this.pending.set(mr, xr);
+        if (null !== this.timer) return;
+        const or = this.lastSentAt + 1100 - Date.now();
+        or <= 0 ? this.send(rr) : (this.timer = setTimeout((() => {
+          this.sendHeld()
+        }), or), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
+          "hidden" === document.visibilityState && this.sendHeld()
+        }))))
+      }
+      sendHeld() {
+        null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
+      }
+      send(rr) {
+        const Wr = Array.from(this.pending, (rr => {
+          let [Wr, or] = rr;
+          return {
+            OV: Wr,
+            kV: or
           }
-        }
-        ht && (0, Rt.H)(String(ht.getParameter(ht.VENDOR)), String(ht.getParameter(ht.RENDERER)))
-      } catch {}
-      return null
+        }));
+        this.pending.clear(), this.lastSentAt = Date.now(), xr.e.updateCosmetics(rr, Wr).catch((rr => {
+          console.error("Failed to update cosmetics", rr)
+        }))
+      }
+    };
+
+    function Zr(rr, Wr) {
+      for (const [or, mr] of Wr) rr.setPlayerCosmetics(or, mr);
+      if (null === mr.gameBridge.latest("connectedGame").websocketUrl) Vr.save(rr, Wr);
+      else
+        for (const [or, xr] of Wr) mr.gameBridge.send("updateMyCosmetic", {
+          OV: or,
+          kV: xr
+        })
+    }
+  },
+  37225: (rr, Wr, or) => {
+    or.d(Wr, {
+      c: () => Dr,
+      g: () => gr,
+      h: () => Nr,
+      l: () => Br
+    });
+    var mr = or(684),
+      xr = or(1398),
+      Vr = or(1343),
+      Zr = or(1270),
+      dr = or(2078);
+    const Rr = {
+      offline: "homePage:onboardingNameNoAccount",
+      outdated: "general:updatedReloading",
+      busy: "homePage:changeNameTooFast",
+      server: "homePage:changeNameFailed"
+    };
+
+    function gr(rr) {
+      return Rr[rr]
+    }
+
+    function Xr(rr) {
+      return (0, dr.e)(rr) ? "outdated" : rr instanceof mr.e ? 429 === rr.httpCode ? "busy" : "server" : "offline"
+    }
+
+    function nr(rr, Wr, or) {
+      return (0, Zr.postJsonWithMetricsCookiesAndJsonResponse)(`${Vr.clientSideServerUrls.indexUrl}${Wr}`, or, {
+        retries: 3
+      }, rr.getMetricsCookies()).catch((rr => (console.error("Bad response from the server when trying to change name:", Wr, rr), {
+        outcome: "failed",
+        failure: Xr(rr)
+      })))
+    }
+
+    function Sr(rr) {
+      return "outcome" in rr && "failed" === rr.outcome
+    }
+
+    function Er(rr) {
+      return console.error("Error when trying to get with new name from DB", rr), {
+        outcome: "refused",
+        message: rr
+      }
+    }
+    async function Br(rr) {
+      const Wr = await nr(rr, "/index/name/random", {});
+      return Sr(Wr) ? Wr : "err" in Wr ? Er(Wr.err) : (rr.setPlayerName(Wr.name), {
+        outcome: "changed",
+        name: Wr.name
+      })
+    }
+    async function Nr(rr, Wr) {
+      const or = await nr(rr, "/index/name/update", {
+        name: Wr
+      });
+      return Sr(or) ? or : "err" in or ? Er(or.err) : or.nameExists ? {
+        outcome: "taken"
+      } : (rr.setPlayerName(Wr), {
+        outcome: "changed",
+        name: Wr
+      })
+    }
+
+    function Ur(rr, Wr) {
+      let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
+      const mr = 1 === Wr ? 1 : 10 ** (Wr - 1),
+        Vr = String(mr + Math.floor(or() * (10 ** Wr - mr)));
+      return `${rr.slice(0,xr.l-Wr)}${Vr}`
+    }
+    const zr = [1, 2, 3, 4];
+    async function Dr(rr, Wr) {
+      const or = await Nr(rr, Wr);
+      if ("taken" !== or.outcome) return or;
+      for (const mr of zr) {
+        const or = Ur(Wr, mr),
+          xr = await Nr(rr, or);
+        if ("taken" !== xr.outcome) return xr
+      }
+      return {
+        outcome: "taken"
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const rr in modules) Object.freeze(modules[rr]);

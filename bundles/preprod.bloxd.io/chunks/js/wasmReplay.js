@@ -1,376 +1,413 @@
-export const id = 87;
-export const ids = [87];
+export const id = 90;
+export const ids = [90];
 export const modules = {
-  68453: (tt, pt, ht) => {
-    tt.exports = ht.p + "static/media/bloxd_wasm_replay_bg.bb3d06b270b20beae125.wasm"
+  63922: (rr, Wr, or) => {
+    rr.exports = or.p + "static/media/bloxd_wasm_replay_bg.76412cfc36f6b2cf1246.wasm"
   },
-  8997: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => bt
+  8829: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Zr
     });
-    var Lt = ht(3050),
-      Rt = ht(6987),
-      At = ht(6975);
+    var mr = or(3050);
+    const xr = {
+      bloxd_wasm: () => "a4c8704d29adfe0267e0d96530255885e198ec98940fa77e2aada430fbeacac3",
+      bloxd_wasm_client: () => "f830db2978ff6e58442eac4451b738b397013b41d2ea31cf3e49b66e2805757c",
+      bloxd_wasm_workers: () => "d1c52f34cc3f61aa7fae0ff5a866b0c43048422278f6387b9b910ac365b42b1f",
+      bloxd_wasm_models: () => "cc7a643c5649f6b29d2909e5d466e4576ce85365d3a693d25aa54e80e84a7952",
+      bloxd_wasm_webgpu: () => "a9b512bc8af0c995dd60b7c6475234bc72ddbdb19cc863e7885f074154aa799a",
+      bloxd_wasm_webgl: () => "aab589f7da56b5d09194fde2394bf9858eba8dac450560cf446b6d334cb0810e",
+      bloxd_wasm_webgl1: () => "f7df82f92f47441651e1e9df846117eeaa872aff64e72190b8506ebc7607de77",
+      bloxd_wasm_replay: () => "028e21db483a3e4bfa47cb07774b46a3d09b4b99f6c9e1b29031c305fa11559f",
+      bloxd_wasm_recorder: () => "0654b66492573bbd40e15fa85c311ff64969f0a131b872f1cc27e83d5230e88a",
+      bloxd_wasm_anim: () => "80ed336a09d71f06d680fd19a0c6f42a14c9ed7b4654129372c3ceaebe1db57f",
+      bloxd_wasm_textures: () => "e9d2e6ace2397773fbc010d29109d3ca1412086e83e6ce04ae5995578b106c18",
+      bloxd_wasm_shader_pack: () => "7257f78d4d2bf723e254e12433c400b4416fc4b2570ce0ed7847c6a27629180c"
+    };
+    var Vr = or(6820);
 
-    function bt(tt, pt) {
-      const ht = Object.prototype.hasOwnProperty.call(Rt.d, tt) ? Rt.d[tt]() : void 0;
-      if (void 0 !== ht) return {
-        sha256: ht,
+    function Zr(rr, Wr) {
+      const or = Object.prototype.hasOwnProperty.call(xr, rr) ? xr[rr]() : void 0;
+      if (void 0 !== or) return {
+        sha256: or,
         onMismatch: () => {
-          (0, At.y)(tt, pt)
+          (0, Vr.n)(rr, Wr)
         },
         onReloaded: () => {
-          (0, At.y)(tt, "reload")
+          (0, Vr.n)(rr, "reload")
         }
       };
-      throw new Lt.l(`${tt} has no release digest, so this build refuses it`)
+      throw new mr.i(`${rr} has no release digest, so this build refuses it`)
     }
   },
-  68447: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      BloxdReplayWasmError: () => ut,
-      loadReplayModule: () => yt,
-      markReplayTrapped: () => xt,
-      replayMemoryBytes: () => wt,
-      unloadReplayModule: () => Nt
+  63913: (rr, Wr, or) => {
+    or.r(Wr), or.d(Wr, {
+      BloxdReplayWasmError: () => tr,
+      loadReplayModule: () => Hr,
+      markReplayTrapped: () => Yr,
+      replayMemoryBytes: () => Tr,
+      unloadReplayModule: () => ur
     });
-    var Lt = {};
-    ht.r(Lt), ht.d(Lt, {
-      uet: () => Rt,
-      pmt: () => st,
-      ym: () => At,
-      default: () => Xt,
-      initSync: () => lt,
-      Nm: () => bt,
-      TGt: () => Ut,
-      Fet: () => Gt
+    var mr = {};
+    or.r(mr), or.d(mr, {
+      Qor: () => xr,
+      qS: () => cr,
+      do: () => Vr,
+      default: () => hr,
+      initSync: () => kr,
+      So: () => Zr,
+      yrr: () => dr,
+      aor: () => Rr
     });
-    class Rt {
+    class xr {
       __destroy_into_raw() {
-        const tt = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, kt.unregister(this), tt
+        this.__wbg_generation !== Xr && Sr("Qor");
+        const rr = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, Er.unregister(this), rr
       }
       free() {
-        const tt = this.__destroy_into_raw();
-        Mt.Ksum(tt, 0)
+        if (this.__wbg_generation !== Xr) return void(this.__wbg_ptr = 0);
+        const rr = this.__destroy_into_raw();
+        fr.q5Rz(rr, 0)
       }
-      xet(tt, pt, ht, Lt, Rt, At) {
-        Mt.h8Kp(this.__wbg_ptr, tt, pt, ht, Lt, Rt, At)
+      Aor(rr, Wr, or, mr, xr, Vr) {
+        this.__wbg_generation !== Xr && Sr("Qor"), fr.bNiJ(this.__wbg_ptr, rr, Wr, or, mr, xr, Vr)
       }
       close() {
-        Mt.sTJ2(this.__wbg_ptr)
+        this.__wbg_generation !== Xr && Sr("Qor"), fr.GP4l(this.__wbg_ptr)
       }
-      crop(tt, pt) {
-        Mt.O7fO(this.__wbg_ptr, tt, pt)
+      crop(rr, Wr) {
+        this.__wbg_generation !== Xr && Sr("Qor"), fr.K0Bb(this.__wbg_ptr, rr, Wr)
       }
-      cet(tt, pt) {
-        Mt.NM4E(this.__wbg_ptr, tt, pt)
+      kor(rr, Wr) {
+        this.__wbg_generation !== Xr && Sr("Qor"), fr.s1Ub(this.__wbg_ptr, rr, Wr)
       }
-      aet() {
-        return Mt.QEWV(this.__wbg_ptr) >>> 0
+      cor() {
+        this.__wbg_generation !== Xr && Sr("Qor");
+        return fr.LHA3(this.__wbg_ptr) >>> 0
       }
-      zet() {
-        return Mt.iCKr(this.__wbg_ptr) >>> 0
+      hor() {
+        this.__wbg_generation !== Xr && Sr("Qor");
+        return fr.GpIH(this.__wbg_ptr) >>> 0
       }
-      Eet() {
-        return Mt.gpbz(this.__wbg_ptr) >>> 0
+      bor() {
+        this.__wbg_generation !== Xr && Sr("Qor");
+        return fr.HSjz(this.__wbg_ptr) >>> 0
       }
-      tkt() {
-        return Mt.TbKK(this.__wbg_ptr) >>> 0
+      Gor() {
+        this.__wbg_generation !== Xr && Sr("Qor");
+        return fr.Gbgj(this.__wbg_ptr) >>> 0
       }
-      Vet(tt, pt) {
-        Mt.Xre0(this.__wbg_ptr, tt, pt)
+      Oor(rr, Wr) {
+        this.__wbg_generation !== Xr && Sr("Qor"), fr.goLE(this.__wbg_ptr, rr, Wr)
       }
       constructor() {
-        const tt = Mt.cXDf();
-        return this.__wbg_ptr = tt, kt.register(this, this.__wbg_ptr, this), this
+        const rr = fr.g8Cr();
+        return this.__wbg_ptr = rr, this.__wbg_generation = Xr, Er.register(this, this.__wbg_ptr, this), this
       }
       open() {
-        Mt.vDC7(this.__wbg_ptr)
+        this.__wbg_generation !== Xr && Sr("Qor"), fr.I55X(this.__wbg_ptr)
       }
-      Det() {
-        return Mt.CErh(this.__wbg_ptr) >>> 0
+      Dor() {
+        this.__wbg_generation !== Xr && Sr("Qor");
+        return fr.ENEb(this.__wbg_ptr) >>> 0
       }
       pause() {
-        Mt.EGGB(this.__wbg_ptr)
+        this.__wbg_generation !== Xr && Sr("Qor"), fr.R8sI(this.__wbg_ptr)
       }
       play() {
-        Mt.R2MY(this.__wbg_ptr)
+        this.__wbg_generation !== Xr && Sr("Qor"), fr.Re08(this.__wbg_ptr)
       }
       save() {
-        return Mt.OdN4(this.__wbg_ptr) >>> 0
+        this.__wbg_generation !== Xr && Sr("Qor");
+        return fr.sXFA(this.__wbg_ptr) >>> 0
       }
-      pkt() {
-        Mt.CCM6(this.__wbg_ptr)
+      tor() {
+        this.__wbg_generation !== Xr && Sr("Qor"), fr.QSZx(this.__wbg_ptr)
       }
-      seek(tt, pt) {
-        Mt.pIY4(this.__wbg_ptr, tt, pt)
+      seek(rr, Wr) {
+        this.__wbg_generation !== Xr && Sr("Qor"), fr.BamN(this.__wbg_ptr, rr, Wr)
       }
-      Lkt(tt) {
-        Mt.cz8L(this.__wbg_ptr, tt)
+      Mor(rr) {
+        this.__wbg_generation !== Xr && Sr("Qor"), fr.p6cX(this.__wbg_ptr, rr)
       }
-      Het(tt, pt) {
-        const ht = function(tt, pt) {
-            const ht = pt(8 * tt.length, 8) >>> 0;
+      wor(rr, Wr) {
+        this.__wbg_generation !== Xr && Sr("Qor");
+        const or = function(rr, Wr) {
+            const or = Wr(8 * rr.length, 8) >>> 0;
             return function() {
-              null !== Tt && 0 !== Tt.byteLength || (Tt = new Float64Array(Mt.memory.buffer));
-              return Tt
-            }().set(tt, ht / 8), Ct = tt.length, ht
-          }(pt, Mt.hNqn),
-          Lt = Ct;
-        Mt.V40C(this.__wbg_ptr, tt, ht, Lt)
+              null !== Nr && 0 !== Nr.byteLength || (Nr = new Float64Array(fr.memory.buffer));
+              return Nr
+            }().set(rr, or / 8), wr = rr.length, or
+          }(Wr, fr.ucjD),
+          mr = wr;
+        fr.NUgQ(this.__wbg_ptr, rr, or, mr)
       }
-      Zet(tt, pt) {
-        Mt.XAeH(this.__wbg_ptr, tt, pt)
+      Cor(rr, Wr) {
+        this.__wbg_generation !== Xr && Sr("Qor"), fr.LNp7(this.__wbg_ptr, rr, Wr)
       }
-      hkt(tt) {
-        Mt.iVrd(this.__wbg_ptr, tt)
+      vor(rr) {
+        this.__wbg_generation !== Xr && Sr("Qor"), fr.ZTr8(this.__wbg_ptr, rr)
       }
-      stage(tt) {
-        return Mt.aQ6d(this.__wbg_ptr, tt) >>> 0
+      stage(rr) {
+        this.__wbg_generation !== Xr && Sr("Qor");
+        return fr.P6Bj(this.__wbg_ptr, rr) >>> 0
       }
-      step(tt, pt) {
-        return Mt.wyPv(this.__wbg_ptr, tt, pt) >>> 0
+      step(rr, Wr) {
+        this.__wbg_generation !== Xr && Sr("Qor");
+        return fr.J8GH(this.__wbg_ptr, rr, Wr) >>> 0
       }
     }
 
-    function At(tt, pt) {
-      const ht = function(tt, pt, ht) {
-          if (void 0 === ht) {
-            const ht = Yt.encode(tt),
-              Lt = pt(ht.length, 1) >>> 0;
-            return ft().subarray(Lt, Lt + ht.length).set(ht), Ct = ht.length, Lt
+    function Vr(rr, Wr) {
+      const or = function(rr, Wr, or) {
+          if (void 0 === or) {
+            const or = ar.encode(rr),
+              mr = Wr(or.length, 1) >>> 0;
+            return Dr().subarray(mr, mr + or.length).set(or), wr = or.length, mr
           }
-          let Lt = tt.length,
-            Rt = pt(Lt, 1) >>> 0;
-          const At = ft();
-          let bt = 0;
-          for (; bt < Lt; bt++) {
-            const pt = tt.charCodeAt(bt);
-            if (pt > 127) break;
-            At[Rt + bt] = pt
+          let mr = rr.length,
+            xr = Wr(mr, 1) >>> 0;
+          const Vr = Dr();
+          let Zr = 0;
+          for (; Zr < mr; Zr++) {
+            const Wr = rr.charCodeAt(Zr);
+            if (Wr > 127) break;
+            Vr[xr + Zr] = Wr
           }
-          if (bt !== Lt) {
-            0 !== bt && (tt = tt.slice(bt)), Rt = ht(Rt, Lt, Lt = bt + 3 * tt.length, 1) >>> 0;
-            const pt = ft().subarray(Rt + bt, Rt + Lt);
-            bt += Yt.encodeInto(tt, pt).written, Rt = ht(Rt, Lt, bt, 1) >>> 0
+          if (Zr !== mr) {
+            0 !== Zr && (rr = rr.slice(Zr)), xr = or(xr, mr, mr = Zr + 3 * rr.length, 1) >>> 0;
+            const Wr = Dr().subarray(xr + Zr, xr + mr);
+            Zr += ar.encodeInto(rr, Wr).written, xr = or(xr, mr, Zr, 1) >>> 0
           }
-          return Ct = bt, Rt
-        }(tt, Mt.hNqn, Mt.lRwk),
-        Lt = Ct,
-        Rt = Mt.al4H(ht, Lt, pt);
-      if (Rt[1]) throw qt(Rt[0])
+          return wr = Zr, xr
+        }(rr, fr.ucjD, fr.ts8D),
+        mr = wr,
+        xr = fr.zruy(or, mr, Wr);
+      if (xr[1]) throw Lr(xr[0])
     }
 
-    function bt() {
-      Mt.DGaa()
+    function Zr() {
+      fr.sbBE()
     }
 
-    function Ut() {
-      return Mt.VgY6() >>> 0
+    function dr() {
+      return fr.YFsf() >>> 0
     }
 
-    function Gt() {
-      return qt(Mt.ZzNf())
+    function Rr() {
+      return Lr(fr.J1D6())
     }
 
-    function et() {
+    function gr() {
       return {
         __proto__: null,
-        JSla: {
+        A3aP: {
           __proto__: null,
-          mG8z: function(tt, pt) {
-            return mt(Error(Ot(tt, pt)))
+          vPfd: function(rr, Wr) {
+            return Br(Error(Ur(rr, Wr)))
           },
-          S608: function() {
-            return mt(Mt.memory)
+          My4d: function() {
+            return Br(fr.memory)
           },
-          I6nF: function(tt, pt) {
-            throw new Error(Ot(tt, pt))
+          ZWiZ: function(rr, Wr) {
+            throw new Error(Ur(rr, Wr))
           },
-          zhTS: function(tt, pt) {
-            console.error(Ot(tt, pt))
+          cobH: function(rr, Wr) {
+            console.error(Ur(rr, Wr))
           },
-          CxmA: function() {
+          JD26: function() {
             return performance.now()
           }
         }
       }
     }
-    Symbol.dispose && (Rt.prototype[Symbol.dispose] = Rt.prototype.free);
-    const kt = "undefined" === typeof FinalizationRegistry ? {
-      register: () => {},
-      unregister: () => {}
-    } : new FinalizationRegistry((tt => Mt?.__wbg_replaymodule_free(tt, 1)));
+    Symbol.dispose && (xr.prototype[Symbol.dispose] = xr.prototype.free);
+    let Xr = 0;
 
-    function mt(tt) {
-      it === Kt.length && Kt.push(Kt.length + 1);
-      const pt = it;
-      return it = Kt[pt], Kt[pt] = tt, pt
+    function nr(rr) {
+      if ("undefined" === typeof FinalizationRegistry) return {
+        register: () => {},
+        unregister: () => {}
+      };
+      const Wr = Xr;
+      return new FinalizationRegistry((or => {
+        Wr === Xr && void 0 !== fr && rr(or)
+      }))
     }
-    let Tt = null;
 
-    function Ot(tt, pt) {
-      return function(tt, pt) {
-        Qt += pt, Qt >= It && (ot = new TextDecoder("utf-8", {
+    function Sr(rr) {
+      throw new Error(`@bloxd/wasm: bloxd_wasm_replay's ${rr} was used after its instance was recycled (__wbg_reset)`)
+    }
+    let Er = nr((rr => fr.q5Rz(rr, 1)));
+
+    function Br(rr) {
+      Kr === pr.length && pr.push(pr.length + 1);
+      const Wr = Kr;
+      return Kr = pr[Wr], pr[Wr] = rr, Wr
+    }
+    let Nr = null;
+
+    function Ur(rr, Wr) {
+      return function(rr, Wr) {
+        Fr += Wr, Fr >= Qr && (lr = new TextDecoder("utf-8", {
           ignoreBOM: !0,
           fatal: !0
-        }), ot.decode(), Qt = pt);
-        return ot.decode(ft().subarray(tt, tt + pt))
-      }(tt >>> 0, pt)
+        }), lr.decode(), Fr = Wr);
+        return lr.decode(Dr().subarray(rr, rr + Wr))
+      }(rr >>> 0, Wr)
     }
-    let rt = null;
+    let zr = null;
 
-    function ft() {
-      return null !== rt && 0 !== rt.byteLength || (rt = new Uint8Array(Mt.memory.buffer)), rt
+    function Dr() {
+      return null !== zr && 0 !== zr.byteLength || (zr = new Uint8Array(fr.memory.buffer)), zr
     }
-    let Kt = new Array(1024).fill(void 0);
-    Kt.push(void 0, null, !0, !1);
-    let it = Kt.length;
+    let pr = new Array(1024).fill(void 0);
+    pr.push(void 0, null, !0, !1);
+    let Kr = pr.length;
 
-    function qt(tt) {
-      const pt = function(tt) {
-        return Kt[tt]
-      }(tt);
-      return function(tt) {
-        tt < 1028 || (Kt[tt] = it, it = tt)
-      }(tt), pt
+    function Lr(rr) {
+      const Wr = function(rr) {
+        return pr[rr]
+      }(rr);
+      return function(rr) {
+        rr < 1028 || (pr[rr] = Kr, Kr = rr)
+      }(rr), Wr
     }
-    let ot = new TextDecoder("utf-8", {
+    let lr = new TextDecoder("utf-8", {
       ignoreBOM: !0,
       fatal: !0
     });
-    ot.decode();
-    const It = 2146435072;
-    let Qt = 0;
-    const Yt = new TextEncoder;
-    "encodeInto" in Yt || (Yt.encodeInto = function(tt, pt) {
-      const ht = Yt.encode(tt);
-      return pt.set(ht), {
-        read: tt.length,
-        written: ht.length
+    lr.decode();
+    const Qr = 2146435072;
+    let Fr = 0;
+    const ar = new TextEncoder;
+    "encodeInto" in ar || (ar.encodeInto = function(rr, Wr) {
+      const or = ar.encode(rr);
+      return Wr.set(or), {
+        read: rr.length,
+        written: or.length
       }
     });
-    let Bt, Dt, Mt, Ct = 0;
+    let Cr, Ar, fr, wr = 0;
 
-    function jt(tt, pt) {
-      return Dt = tt, Mt = tt.exports, Bt = pt, Tt = null, rt = null, Mt.lrkO(), Mt
+    function Or(rr, Wr) {
+      return Ar = rr, fr = rr.exports, Cr = Wr, Nr = null, zr = null, fr.OdXN(), fr
     }
 
-    function lt(tt) {
-      if (void 0 !== Mt) return Mt;
-      void 0 !== tt && (Object.getPrototypeOf(tt) === Object.prototype ? ({
-        module: tt
-      } = tt) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
-      const pt = et();
-      tt instanceof WebAssembly.Module || (tt = new WebAssembly.Module(tt));
-      return jt(new WebAssembly.Instance(tt, pt), tt)
+    function kr(rr) {
+      if (void 0 !== fr) return fr;
+      void 0 !== rr && (Object.getPrototypeOf(rr) === Object.prototype ? ({
+        module: rr
+      } = rr) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
+      const Wr = gr();
+      rr instanceof WebAssembly.Module || (rr = new WebAssembly.Module(rr));
+      return Or(new WebAssembly.Instance(rr, Wr), rr)
     }
-    async function Xt(tt) {
-      if (void 0 !== Mt) return Mt;
-      void 0 !== tt && (Object.getPrototypeOf(tt) === Object.prototype ? ({
-        module_or_path: tt
-      } = tt) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
-      const pt = et();
-      ("string" === typeof tt || "function" === typeof Request && tt instanceof Request || "function" === typeof URL && tt instanceof URL) && (tt = fetch(tt));
+    async function hr(rr) {
+      if (void 0 !== fr) return fr;
+      void 0 !== rr && (Object.getPrototypeOf(rr) === Object.prototype ? ({
+        module_or_path: rr
+      } = rr) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
+      const Wr = gr();
+      ("string" === typeof rr || "function" === typeof Request && rr instanceof Request || "function" === typeof URL && rr instanceof URL) && (rr = fetch(rr));
       const {
-        instance: ht,
-        module: Lt
-      } = await async function(tt, pt) {
-        if ("function" === typeof Response && tt instanceof Response) {
-          if (!tt.ok) throw new Error(`failed to fetch Wasm: ${tt.status} ${tt.statusText} fetching '${tt.url}'`);
+        instance: or,
+        module: mr
+      } = await async function(rr, Wr) {
+        if ("function" === typeof Response && rr instanceof Response) {
+          if (!rr.ok) throw new Error(`failed to fetch Wasm: ${rr.status} ${rr.statusText} fetching '${rr.url}'`);
           if ("function" === typeof WebAssembly.instantiateStreaming) try {
-            return await WebAssembly.instantiateStreaming(tt, pt)
-          } catch (ht) {
-            if (! function(tt) {
-                switch (tt) {
+            return await WebAssembly.instantiateStreaming(rr, Wr)
+          } catch (or) {
+            if (! function(rr) {
+                switch (rr) {
                   case "basic":
                   case "cors":
                   case "default":
                     return !0
                 }
                 return !1
-              }(tt.type) || "application/wasm" === tt.headers.get("Content-Type")) throw ht;
-            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", ht)
+              }(rr.type) || "application/wasm" === rr.headers.get("Content-Type")) throw or;
+            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", or)
           }
-          const Lt = await tt.arrayBuffer();
-          return await WebAssembly.instantiate(Lt, pt)
+          const mr = await rr.arrayBuffer();
+          return await WebAssembly.instantiate(mr, Wr)
         } {
-          const ht = await WebAssembly.instantiate(tt, pt);
-          return ht instanceof WebAssembly.Instance ? {
-            instance: ht,
-            module: tt
-          } : ht
+          const or = await WebAssembly.instantiate(rr, Wr);
+          return or instanceof WebAssembly.Instance ? {
+            instance: or,
+            module: rr
+          } : or
         }
-      }(await tt, pt);
-      return jt(ht, Lt)
+      }(await rr, Wr);
+      return Or(or, mr)
     }
 
-    function st() {
-      Mt = void 0, Dt = void 0, Tt = null, rt = null, Kt = new Array(1024).fill(void 0), Kt.push(void 0, null, !0, !1), it = Kt.length
+    function cr() {
+      fr = void 0, Ar = void 0, Nr = null, zr = null, pr = new Array(1024).fill(void 0), pr.push(void 0, null, !0, !1), Kr = pr.length, Xr++, Er = nr((rr => fr.q5Rz(rr, 1)))
     }
-    var dt = ht(3050),
-      Wt = ht(8997);
-    class ut extends Error {
+    var br = or(3050),
+      Gr = or(8829);
+    class tr extends Error {
       stage;
-      constructor(tt, pt) {
-        super((0, dt.F)(tt, pt), {
-          cause: pt
-        }), this.name = "BloxdReplayWasmError", this.stage = tt
+      constructor(rr, Wr) {
+        super((0, br.D)(rr, Wr), {
+          cause: Wr
+        }), this.name = "BloxdReplayWasmError", this.stage = rr
       }
     }
-    let Pt = null,
-      gt = null,
-      Ft = Promise.resolve(),
-      nt = 0,
-      vt = null,
-      Zt = null;
+    let er = null,
+      Ir = null,
+      vr = Promise.resolve(),
+      Mr = 0,
+      Jr = null,
+      qr = null;
 
-    function yt() {
-      if (Zt) return Promise.reject(Zt);
-      if (gt) return gt;
-      const tt = nt,
-        pt = Ft,
-        Rt = (async () => {
-          let Rt;
-          await pt, Pt ??= (0, dt.H)(new ht.U(ht(68453)), (0, Wt.c)("bloxd_wasm_replay", "optional"));
+    function Hr() {
+      if (qr) return Promise.reject(qr);
+      if (Ir) return Ir;
+      const rr = Mr,
+        Wr = vr,
+        xr = (async () => {
+          let xr;
+          await Wr, er ??= (0, br.F)(new or.U(or(63922)), (0, Gr.b)("bloxd_wasm_replay", "optional"));
           try {
-            Rt = await Pt
-          } catch (At) {
-            throw Pt = null, new ut((0, dt.L)(At), At)
+            xr = await er
+          } catch (Vr) {
+            throw er = null, new tr((0, br.K)(Vr), Vr)
           }
-          if (tt !== nt) throw new ut("instantiate", new Error("unloaded while loading"));
+          if (rr !== Mr) throw new tr("instantiate", new Error("unloaded while loading"));
           try {
-            await Xt({
-              module_or_path: Rt
+            await hr({
+              module_or_path: xr
             })
-          } catch (At) {
-            throw st(), new ut("instantiate", At)
+          } catch (Vr) {
+            throw cr(), new tr("instantiate", Vr)
           }
-          if (tt !== nt) throw st(), new ut("instantiate", new Error("unloaded while loading"));
-          return vt = Gt(), Lt
+          if (rr !== Mr) throw cr(), new tr("instantiate", new Error("unloaded while loading"));
+          return Jr = Rr(), mr
         })();
-      return gt = Rt, Ft = Rt.catch((() => {})), Rt.catch((() => {
-        gt === Rt && (gt = null)
-      })), Rt
+      return Ir = xr, vr = xr.catch((() => {})), xr.catch((() => {
+        Ir === xr && (Ir = null)
+      })), xr
     }
 
-    function Nt() {
-      Zt || Ht()
+    function ur() {
+      qr || sr()
     }
 
-    function wt() {
-      return vt?.buffer.byteLength ?? 0
+    function Tr() {
+      return Jr?.buffer.byteLength ?? 0
     }
 
-    function xt(tt) {
-      return Zt || (Zt = new ut("call", tt), Ht()), Zt
+    function Yr(rr) {
+      return qr || (qr = new tr("call", rr), sr()), qr
     }
 
-    function Ht() {
-      nt++, st(), gt = null, vt = null
+    function sr() {
+      Mr++, cr(), Ir = null, Jr = null
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const rr in modules) Object.freeze(modules[rr]);

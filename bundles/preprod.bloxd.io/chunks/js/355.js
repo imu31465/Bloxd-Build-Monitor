@@ -1,68 +1,35 @@
 export const id = 355;
 export const ids = [355];
 export const modules = {
-  55356: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      default: () => Lt
+  54037: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Zr
     });
-    const Lt = {
-      welcome: ht.p + "static/media/welcome.be414805a7c783d387a7.svg",
-      games_10: ht.p + "static/media/games_10.dec8738350e8ca033dfd.svg",
-      games_25: ht.p + "static/media/games_25.ee8d0b5789e37a993e67.svg",
-      games_100: ht.p + "static/media/games_100.7c5a5363be5ad161affa.svg",
-      games_1000: ht.p + "static/media/games_1000.0fe023ec367e2a894903.svg",
-      play_hour: ht.p + "static/media/play_hour.e5c21282e59766955a85.svg",
-      play_3_hours: ht.p + "static/media/play_3_hours.e1ad1717a53c198adf24.svg",
-      play_10_hours: ht.p + "static/media/play_10_hours.6e77a3d24a27474ed76e.svg",
-      first_win: ht.p + "static/media/first_win.61235402b633372c130b.svg",
-      wins_25: ht.p + "static/media/wins_25.18a43f30215d6a26c84d.svg",
-      wins_250: ht.p + "static/media/wins_250.ddee71edf476f3b4f320.svg",
-      try_again: ht.p + "static/media/try_again.cc21320de2af593b8f51.svg",
-      losses_100: ht.p + "static/media/losses_100.f8513593a160579d325e.svg",
-      losses_1000: ht.p + "static/media/losses_1000.fdb33ec214bdc4028bcc.svg",
-      blocks_placed_100: ht.p + "static/media/blocks_placed_100.51ed3e3a13f9cbc7af1d.svg",
-      blocks_placed_10000: ht.p + "static/media/blocks_placed_10000.25722531aa0a3c7771a1.svg",
-      blocks_placed_100000: ht.p + "static/media/blocks_placed_100000.829cf36d13715ce86a82.svg",
-      blocks_broken_100: ht.p + "static/media/blocks_broken_100.67609902c89727f2d1b9.svg",
-      blocks_broken_10000: ht.p + "static/media/blocks_broken_10000.c223224b9f4135fa98d7.svg",
-      blocks_broken_100000: ht.p + "static/media/blocks_broken_100000.a3af8265e2b6ae086176.svg",
-      items_crafted_50: ht.p + "static/media/items_crafted_50.260acf199ebc90330cde.svg",
-      items_crafted_1000: ht.p + "static/media/items_crafted_1000.77df6f05c2a4ab7c6d62.svg",
-      items_crafted_10000: ht.p + "static/media/items_crafted_10000.aabc077dec977334d031.svg",
-      first_player_kill: ht.p + "static/media/first_player_kill.593c147ac61f82c6ad6b.svg",
-      player_kills_50: ht.p + "static/media/player_kills_50.1c5b92a998d50ac7bb72.svg",
-      player_kills_500: ht.p + "static/media/player_kills_500.6552bd9457d6c50dd8a9.svg",
-      mob_kills_10: ht.p + "static/media/mob_kills_10.f011f3a6869c1a4e0c6f.svg",
-      mob_kills_100: ht.p + "static/media/mob_kills_100.01d535b808780bfe697c.svg",
-      mob_kills_1000: ht.p + "static/media/mob_kills_1000.25fefa641895a995fc4b.svg",
-      fish_10: ht.p + "static/media/fish_10.2eea38882c1145e0de02.svg",
-      fish_100: ht.p + "static/media/fish_100.f5bbddc45dbee27edd22.svg",
-      fish_1000: ht.p + "static/media/fish_1000.accbc187a23d5e9d8a60.svg",
-      chests_10: ht.p + "static/media/chests_10.4f1f40e23ad15d3675e4.svg",
-      chests_100: ht.p + "static/media/chests_100.344a7b671f74c00ab43a.svg",
-      chests_1000: ht.p + "static/media/chests_1000.f7be606baccdfe1424f5.svg",
-      jumps_1000: ht.p + "static/media/jumps_1000.f1cb36fbada51ee59ebf.svg",
-      jumps_25000: ht.p + "static/media/jumps_25000.4b83d5d1ac6ed6084e95.svg",
-      jumps_250000: ht.p + "static/media/jumps_250000.d354b8bd68f90dabdc32.svg",
-      first_emote: ht.p + "static/media/first_emote.57cd0eaeea0433ed6f6e.svg",
-      emotes_100: ht.p + "static/media/emotes_100.210b7019e4f10c36f036.svg",
-      modes_2: ht.p + "static/media/modes_2.6d055f4f5217c2384aed.svg",
-      explorer: ht.p + "static/media/explorer.a28e3883f3853cd03199.svg",
-      globetrotter: ht.p + "static/media/globetrotter.813bd77bf01d55e1fbd4.svg",
-      logged_in: ht.p + "static/media/logged_in.80042bef1ccdfe377067.svg",
-      mobile_app: ht.p + "static/media/mobile_app.6233b3456250085ce385.svg",
-      own_world: ht.p + "static/media/own_world.1918ff2f185185c1bc61.svg",
-      party_game: ht.p + "static/media/party_game.07104669e18ad044c2d9.svg",
-      met_developer: ht.p + "static/media/met_developer.96923ec9807edf1bde09.svg",
-      defeat_founder: ht.p + "static/media/defeat_founder.decbf9e575954805a6c4.svg",
-      defeat_slushie: ht.p + "static/media/defeat_slushie.06b1acbbd08bad8033f6.svg",
-      create_party: ht.p + "static/media/create_party.192ad1529d898dcb1478.svg",
-      add_friend: ht.p + "static/media/add_friend.b63296fb5fdba9fef6fa.svg",
-      publish_game: ht.p + "static/media/publish_game.5d616e7be31f48a69c47.svg",
-      youtube_visit: ht.p + "static/media/youtube_visit.085ee85f211b35a307ef.svg",
-      discord_visit: ht.p + "static/media/discord_visit.4c449e9dcf239c66a558.svg"
+    var mr = or(41233);
+    const xr = "helperFunctions",
+      Vr = "const PI: f32=3.1415926535897932384626433832795;const TWO_PI: f32=6.283185307179586;const HALF_PI: f32=1.5707963267948966;const RECIPROCAL_PI: f32=0.3183098861837907;const RECIPROCAL_PI2: f32=0.15915494309189535;const RECIPROCAL_PI4: f32=0.07957747154594767;const HALF_MIN: f32=5.96046448e-08; \nconst LinearEncodePowerApprox: f32=2.2;const GammaEncodePowerApprox: f32=1.0/LinearEncodePowerApprox;const LuminanceEncodeApprox: vec3f=vec3f(0.2126,0.7152,0.0722);const Epsilon:f32=0.0000001;fn square(x: f32)->f32 {return x*x;}\nfn saturate(x: f32)->f32 {return clamp(x,0.0,1.0);}\nfn saturateVec3(x: vec3f)->vec3f {return clamp(x,vec3f(),vec3f(1.0));}\nfn saturateEps(x: f32)->f32 {return clamp(x,Epsilon,1.0);}\nfn maxEps(x: f32)->f32 {return max(x,Epsilon);}\nfn maxEpsVec3(x: vec3f)->vec3f {return max(x,vec3f(Epsilon));}\nfn absEps(x: f32)->f32 {return abs(x)+Epsilon;}\nfn transposeMat3(inMatrix: mat3x3f)->mat3x3f {let i0: vec3f=inMatrix[0];let i1: vec3f=inMatrix[1];let i2: vec3f=inMatrix[2];let outMatrix:mat3x3f=mat3x3f(\nvec3(i0.x,i1.x,i2.x),\nvec3(i0.y,i1.y,i2.y),\nvec3(i0.z,i1.z,i2.z)\n);return outMatrix;}\nfn inverseMat3(inMatrix: mat3x3f)->mat3x3f {let a00: f32=inMatrix[0][0];let a01: f32=inMatrix[0][1];let a02: f32=inMatrix[0][2];let a10: f32=inMatrix[1][0];let a11: f32=inMatrix[1][1];let a12: f32=inMatrix[1][2];let a20: f32=inMatrix[2][0];let a21: f32=inMatrix[2][1];let a22: f32=inMatrix[2][2];let b01: f32=a22*a11-a12*a21;let b11: f32=-a22*a10+a12*a20;let b21: f32=a21*a10-a11*a20;let det: f32=a00*b01+a01*b11+a02*b21;return mat3x3f(b01/det,(-a22*a01+a02*a21)/det,(a12*a01-a02*a11)/det,\nb11/det,(a22*a00-a02*a20)/det,(-a12*a00+a02*a10)/det,\nb21/det,(-a21*a00+a01*a20)/det,(a11*a00-a01*a10)/det);}\n#if USE_EXACT_SRGB_CONVERSIONS\nfn toLinearSpaceExact(color: vec3f)->vec3f\n{let nearZeroSection: vec3f=0.0773993808*color;let remainingSection: vec3f=pow(0.947867299*(color+vec3f(0.055)),vec3f(2.4));return select(remainingSection,nearZeroSection,color<=vec3f(0.04045));}\nfn toGammaSpaceExact(color: vec3f)->vec3f\n{let nearZeroSection: vec3f=12.92*color;let remainingSection: vec3f=1.055*pow(color,vec3f(0.41666))-vec3f(0.055);return select(remainingSection,nearZeroSection,color<=vec3f(0.0031308));}\n#endif\nfn toLinearSpace(color: f32)->f32\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nvar nearZeroSection=0.0773993808*color;var remainingSection=pow(0.947867299*(color+0.055),2.4);return select(remainingSection,nearZeroSection,color<=0.04045);\n#else\nreturn pow(color,LinearEncodePowerApprox);\n#endif\n}\nfn toLinearSpaceVec3(color: vec3f)->vec3f\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn toLinearSpaceExact(color);\n#else\nreturn pow(color,vec3f(LinearEncodePowerApprox));\n#endif\n}\nfn toLinearSpaceVec4(color: vec4<f32>)->vec4<f32>\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn vec4f(toLinearSpaceExact(color.rgb),color.a);\n#else\nreturn vec4f(pow(color.rgb,vec3f(LinearEncodePowerApprox)),color.a);\n#endif\n}\nfn toGammaSpace(color: vec4<f32>)->vec4<f32>\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn vec4<f32>(toGammaSpaceExact(color.rgb),color.a);\n#else\nreturn vec4<f32>(pow(color.rgb,vec3f(GammaEncodePowerApprox)),color.a);\n#endif\n}\nfn toGammaSpaceVec3(color: vec3f)->vec3f\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn toGammaSpaceExact(color);\n#else\nreturn pow(color,vec3f(GammaEncodePowerApprox));\n#endif\n}\nfn squareVec3(value: vec3f)->vec3f\n{return value*value;}\nfn pow5(value: f32)->f32 {let sq: f32=value*value;return sq*sq*value;}\nfn double_refract(I: vec3f,N: vec3f,eta: f32)->vec3f {let Tfront: vec3f=refract(I,N,1.0/eta);let Nback: vec3f=normalize(reflect(N,Tfront));return refract(Tfront,-Nback,eta);}\nfn getLuminanceUnclamped(color: vec3f)->f32\n{return dot(color,LuminanceEncodeApprox);}\nfn getLuminance(color: vec3f)->f32\n{return saturate(getLuminanceUnclamped(color));}\nfn getRand(seed: vec2<f32>)->f32 {return fract(sin(dot(seed.xy ,vec2<f32>(12.9898,78.233)))*43758.5453);}\nfn dither(seed: vec2<f32>,varianceAmount: f32)->f32 {let rand: f32=getRand(seed);let normVariance: f32=varianceAmount/255.0;let dither: f32=mix(-normVariance,normVariance,rand);return dither;}\nconst rgbdMaxRange: f32=255.0;fn toRGBD(color: vec3f)->vec4<f32> {let maxRGB: f32=max(max(color.r,max(color.g,color.b)),Epsilon);var D: f32 =max(rgbdMaxRange/maxRGB,1.);D =clamp(floor(D)/255.0,0.,1.);var rgb: vec3f =color.rgb*D;rgb=toGammaSpaceVec3(rgb);return vec4<f32>(saturateVec3(rgb),D);}\nfn fromRGBD(rgbd: vec4<f32>)->vec3f {let rgb=toLinearSpaceVec3(rgbd.rgb);return rgb/rgbd.a;}\nfn parallaxCorrectNormal(vertexPos: vec3f,origVec: vec3f,cubeSize: vec3f,cubePos: vec3f)->vec3f {let invOrigVec: vec3f=vec3f(1.)/origVec;let halfSize: vec3f=cubeSize*0.5;let intersecAtMaxPlane: vec3f=(cubePos+halfSize-vertexPos)*invOrigVec;let intersecAtMinPlane: vec3f=(cubePos-halfSize-vertexPos)*invOrigVec;let largestIntersec: vec3f=max(intersecAtMaxPlane,intersecAtMinPlane);let distance: f32=min(min(largestIntersec.x,largestIntersec.y),largestIntersec.z);let intersectPositionWS: vec3f=vertexPos+origVec*distance;return intersectPositionWS-cubePos;}\nfn equirectangularToCubemapDirection(uv : vec2f)->vec3f {var longitude : f32=uv.x*TWO_PI-PI;var latitude : f32=HALF_PI-uv.y*PI;var direction : vec3f;direction.x=cos(latitude)*sin(longitude);direction.y=sin(latitude);direction.z=cos(latitude)*cos(longitude);return direction;}\nfn sqrtClamped(value: f32)->f32 {return sqrt(max(value,0.));}\nfn avg(value: vec3f)->f32 {return dot(value,vec3f(0.333333333));}\nfn singleScatterToMultiScatterAlbedo(rho_ss: vec3f)->vec3f {let s: vec3f=sqrt(max(vec3f(1.0)-rho_ss,vec3f(0.0)));return (vec3f(1.0)-s)*(vec3f(1.0)-vec3f(0.139)*s)/(vec3f(1.0)+vec3f(1.17)*s);}\nfn multiScatterToSingleScatterAlbedo(rho_ms: vec3f)->vec3f {let s: vec3f=4.09712f+4.20863f*rho_ms-sqrt(9.59217f+41.6808f*rho_ms+17.7126f*rho_ms*rho_ms);return 1.0f-s*s;}\nfn multiScatterToSingleScatterAlbedoWithAniso(rho_ms: vec3f,aniso: f32)->vec3f {let s: vec3f=4.09712+4.20863f*rho_ms-sqrt(9.59217f+41.6808f*rho_ms+17.7126f*rho_ms*rho_ms);return (vec3f(1.0f)-s*s)/maxEpsVec3(vec3f(1.0f)-vec3f(aniso)*s*s);}\nfn min3(v: vec3f)->f32 {return min(v.x,min(v.y,v.z));}\nfn max3(v: vec3f)->f32 {return max(v.x,max(v.y,v.z));}\nfn uint2float(i: u32)->f32 {return bitcast<f32>(0x3F800000u | (i>>9u))-1.0;}\nfn plasticSequence(rstate: u32)->vec2f {return vec2f(uint2float(rstate*3242174889u),\nuint2float(rstate*2447445414u));}\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
+    }
+  },
+  64681: (rr, Wr, or) => {
+    or.r(Wr), or.d(Wr, {
+      rgbdDecodePixelShaderWGSL: () => Rr
+    });
+    var mr = or(41233),
+      xr = or(54037);
+    const Vr = "rgbdDecodePixelShader",
+      Zr = "varying vUV: vec2f;var textureSamplerSampler: sampler;var textureSampler: texture_2d<f32>;\n#include<helperFunctions>\n#define CUSTOM_FRAGMENT_DEFINITIONS\n@fragment\nfn main(input: FragmentInputs)->FragmentOutputs {fragmentOutputs.color=vec4f(fromRGBD(textureSample(textureSampler,textureSamplerSampler,input.vUV)),1.0);}";
+    mr.b.ShadersStoreWGSL[Vr] || (mr.b.ShadersStoreWGSL[Vr] = Zr);
+    const dr = [xr.e];
+    for (const gr of dr) mr.b.IncludesShadersStoreWGSL[gr.name] || (mr.b.IncludesShadersStoreWGSL[gr.name] = gr.shader);
+    const Rr = {
+      name: Vr,
+      shader: Zr
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const rr in modules) Object.freeze(modules[rr]);

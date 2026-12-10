@@ -1,338 +1,486 @@
+/*! For license information please see u5xdw.145.8c965468.chunk.js.LICENSE.txt */
 export const id = 145;
 export const ids = [145];
 export const modules = {
-  45388: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      startWasmPadGameplay: () => vt
+  39632: (rr, Wr) => {
+    var or = "anchor",
+      mr = [9875],
+      xr = "f13d",
+      Vr = "M288 64a32 32 0 1 0 0 64 32 32 0 1 0 0-64zM192 96c0-53 43-96 96-96s96 43 96 96c0 41.8-26.7 77.4-64 90.5l0 257.9c62.9-14.3 110.2-69.7 111.9-136.5l-16.1 14.1c-10 8.7-25.1 7.7-33.9-2.3s-7.7-25.1 2.3-33.9l64-56c9-7.9 22.6-7.9 31.6 0l64 56c10 8.7 11 23.9 2.3 33.9s-23.9 11-33.9 2.3L496 307.9C493.9 421 401.6 512 288 512S82.1 421 80 307.9L63.8 322.1c-10 8.7-25.1 7.7-33.9-2.3s-7.7-25.1 2.3-33.9l64-56c9-7.9 22.6-7.9 31.6 0l64 56c10 8.7 11 23.9 2.3 33.9s-23.9 11-33.9 2.3l-16.1-14.1c1.8 66.8 49.1 122.2 111.9 136.5l0-257.9c-37.3-13.2-64-48.7-64-90.5z";
+    Wr.d = {
+      prefix: "fas",
+      iconName: or,
+      icon: [576, 512, mr, xr, Vr]
+    }, Wr.g = Wr.d
+  },
+  9184: (rr, Wr) => {
+    Object.defineProperty(Wr, "__esModule", {
+      value: !0
     });
-    ht(45391);
-    var Lt = ht(45398),
-      Rt = ht(45420),
-      At = ht(2419),
-      bt = ht(45426),
-      Ut = ht(7145),
-      Gt = ht(7131),
-      et = ht(45428),
-      kt = ht(40094),
-      mt = ht(7153),
-      Tt = ht(45479),
-      Ot = ht(3918),
-      rt = ht(11483),
-      ft = ht(45406),
-      Kt = ht(11461),
-      it = ht(43441);
-    const qt = tt => {
-        const pt = mt.b.indexOf(tt);
-        if (pt < 0) throw new Error(`No core action "${tt}"`);
-        return pt
+    var or = "bolt",
+      mr = [9889, "zap"],
+      xr = "f0e7",
+      Vr = "M338.8-9.9c11.9 8.6 16.3 24.2 10.9 37.8L271.3 224 416 224c13.5 0 25.5 8.4 30.1 21.1s.7 26.9-9.6 35.5l-288 240c-11.3 9.4-27.4 9.9-39.3 1.3s-16.3-24.2-10.9-37.8L176.7 288 32 288c-13.5 0-25.5-8.4-30.1-21.1s-.7-26.9 9.6-35.5l288-240c11.3-9.4 27.4-9.9 39.3-1.3z";
+    Wr.definition = {
+      prefix: "fas",
+      iconName: or,
+      icon: [448, 512, mr, xr, Vr]
+    }, Wr.faBolt = Wr.definition, Wr.prefix = "fas", Wr.iconName = or, Wr.width = 448, Wr.height = 512, Wr.ligatures = mr, Wr.unicode = xr, Wr.svgPathData = Vr, Wr.aliases = mr
+  },
+  9276: (rr, Wr) => {
+    var or = "circle",
+      mr = [128308, 128309, 128992, 128993, 128994, 128995, 128996, 9679, 9898, 9899, 11044, 61708, 61915],
+      xr = "f111",
+      Vr = "M0 256a256 256 0 1 1 512 0 256 256 0 1 1 -512 0z";
+    Wr.d = {
+      prefix: "fas",
+      iconName: or,
+      icon: [512, 512, mr, xr, Vr]
+    }, Wr.g = Wr.d
+  },
+  39639: (rr, Wr) => {
+    var or = "cloud",
+      mr = [9729],
+      xr = "f0c2",
+      Vr = "M0 336c0 79.5 64.5 144 144 144l304 0c70.7 0 128-57.3 128-128 0-51.6-30.5-96.1-74.5-116.3 6.7-13.1 10.5-28 10.5-43.7 0-53-43-96-96-96-17.7 0-34.2 4.8-48.4 13.1-24.1-45.8-72.2-77.1-127.6-77.1-79.5 0-144 64.5-144 144 0 8 .7 15.9 1.9 23.5-56.9 19.2-97.9 73.1-97.9 136.5z";
+    Wr.b = {
+      prefix: "fas",
+      iconName: or,
+      icon: [576, 512, mr, xr, Vr]
+    }, Wr.d = Wr.b
+  },
+  39642: (rr, Wr) => {
+    var or = "club",
+      mr = [9827],
+      xr = "f327",
+      Vr = "M380 160.1c2.6-10.2 4-21 4-32.1 0-70.7-57.3-128-128-128S128 57.3 128 128c0 11.1 1.4 21.8 4 32.1-1.3 0-2.7-.1-4-.1-70.7 0-128 57.3-128 128S57.3 416 128 416c38.2 0 72.5-16.8 96-43.3l0 75.3-32 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l128 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-32 0 0-75.3c23.5 26.6 57.8 43.3 96 43.3 70.7 0 128-57.3 128-128S454.7 160 384 160c-1.4 0-2.7 0-4 .1z";
+    Wr.b = {
+      prefix: "fas",
+      iconName: or,
+      icon: [512, 512, mr, xr, Vr]
+    }, Wr.e = Wr.b
+  },
+  39649: (rr, Wr) => {
+    var or = "diamond",
+      mr = [9830],
+      xr = "f219",
+      Vr = "M17 215L215 17C225.9 6.1 240.6 0 256 0s30.1 6.1 41 17L495 215c10.9 10.9 17 25.6 17 41s-6.1 30.1-17 41L297 495c-10.9 10.9-25.6 17-41 17s-30.1-6.1-41-17L17 297C6.1 286.1 0 271.4 0 256s6.1-30.1 17-41z";
+    Wr.b = {
+      prefix: "fas",
+      iconName: or,
+      icon: [512, 512, mr, xr, Vr]
+    }, Wr.c = Wr.b
+  },
+  9618: (rr, Wr) => {
+    var or = "flag",
+      mr = [127988, 61725],
+      xr = "f024",
+      Vr = "M64 32C64 14.3 49.7 0 32 0S0 14.3 0 32L0 480c0 17.7 14.3 32 32 32s32-14.3 32-32l0-121.6 62.7-18.8c41.9-12.6 87.1-8.7 126.2 10.9 42.7 21.4 92.5 24 137.2 7.2l37.1-13.9c12.5-4.7 20.8-16.6 20.8-30l0-247.7c0-23-24.2-38-44.8-27.7l-11.8 5.9c-44.9 22.5-97.8 22.5-142.8 0-36.4-18.2-78.3-21.8-117.2-10.1L64 54.4 64 32z";
+    Wr.c = {
+      prefix: "fas",
+      iconName: or,
+      icon: [448, 512, mr, xr, Vr]
+    }, Wr.g = Wr.c
+  },
+  9740: (rr, Wr) => {
+    var or = "heart",
+      mr = [128153, 128154, 128155, 128156, 128420, 129293, 129294, 129505, 9829, 10084, 61578],
+      xr = "f004",
+      Vr = "M241 87.1l15 20.7 15-20.7C296 52.5 336.2 32 378.9 32 452.4 32 512 91.6 512 165.1l0 2.6c0 112.2-139.9 242.5-212.9 298.2-12.4 9.4-27.6 14.1-43.1 14.1s-30.8-4.6-43.1-14.1C139.9 410.2 0 279.9 0 167.7l0-2.6C0 91.6 59.6 32 133.1 32 175.8 32 216 52.5 241 87.1z";
+    Wr.c = {
+      prefix: "fas",
+      iconName: or,
+      icon: [512, 512, mr, xr, Vr]
+    }, Wr.g = Wr.c
+  },
+  39654: (rr, Wr) => {
+    var or = "hexagon",
+      mr = [11043],
+      xr = "f312",
+      Vr = "M33.5 220.3c-12.7 22.2-12.7 49.4 0 71.5l96.2 168.1c12.8 22.4 36.7 36.2 62.5 36.2l191.6 0c25.8 0 49.7-13.8 62.5-36.2l96.2-168.1c12.7-22.2 12.7-49.4 0-71.5L446.3 52.2C433.5 29.8 409.6 16 383.8 16L192.2 16c-25.8 0-49.7 13.8-62.5 36.2L33.5 220.3z";
+    Wr.c = {
+      prefix: "fas",
+      iconName: or,
+      icon: [576, 512, mr, xr, Vr]
+    }, Wr.f = Wr.c
+  },
+  9939: (rr, Wr) => {
+    var or = "moon",
+      mr = [127769, 9214],
+      xr = "f186",
+      Vr = "M256 0C114.6 0 0 114.6 0 256S114.6 512 256 512c68.8 0 131.3-27.2 177.3-71.4 7.3-7 9.4-17.9 5.3-27.1s-13.7-14.9-23.8-14.1c-4.9 .4-9.8 .6-14.8 .6-101.6 0-184-82.4-184-184 0-72.1 41.5-134.6 102.1-164.8 9.1-4.5 14.3-14.3 13.1-24.4S322.6 8.5 312.7 6.3C294.4 2.2 275.4 0 256 0z";
+    Wr.d = {
+      prefix: "fas",
+      iconName: or,
+      icon: [512, 512, mr, xr, Vr]
+    }, Wr.h = Wr.d
+  },
+  9029: (rr, Wr) => {
+    Object.defineProperty(Wr, "__esModule", {
+      value: !0
+    });
+    var or = "plus",
+      mr = [10133, 61543, "add"],
+      xr = "M256 64c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 160-160 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l160 0 0 160c0 17.7 14.3 32 32 32s32-14.3 32-32l0-160 160 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-160 0 0-160z";
+    Wr.definition = {
+      prefix: "fas",
+      iconName: or,
+      icon: [448, 512, mr, "2b", xr]
+    }, Wr.faPlus = Wr.definition, Wr.prefix = "fas", Wr.iconName = or, Wr.width = 448, Wr.height = 512, Wr.ligatures = mr, Wr.unicode = "2b", Wr.svgPathData = xr, Wr.aliases = mr
+  },
+  10191: (rr, Wr) => {
+    var or = "snowflake",
+      mr = [10052, 10054],
+      xr = "f2dc",
+      Vr = "M288.2 0c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 62.1-15-15c-9.4-9.4-24.6-9.4-33.9 0s-9.4 24.6 0 33.9l49 49 0 70.6-61.2-35.3-17.9-66.9c-3.4-12.8-16.6-20.4-29.4-17S95.3 98 98.7 110.8l5.5 20.5-53.7-31C35.2 91.5 15.6 96.7 6.8 112s-3.6 34.9 11.7 43.7l53.7 31-20.5 5.5c-12.8 3.4-20.4 16.6-17 29.4s16.6 20.4 29.4 17l66.9-17.9 61.2 35.3-61.2 35.3-66.9-17.9c-12.8-3.4-26 4.2-29.4 17s4.2 26 17 29.4l20.5 5.5-53.7 31C3.2 365.1-2 384.7 6.8 400s28.4 20.6 43.7 11.7l53.7-31-5.5 20.5c-3.4 12.8 4.2 26 17 29.4s26-4.2 29.4-17l17.9-66.9 61.2-35.3 0 70.6-49 49c-9.4 9.4-9.4 24.6 0 33.9s24.6 9.4 33.9 0l15-15 0 62.1c0 17.7 14.3 32 32 32s32-14.3 32-32l0-62.1 15 15c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-49-49 0-70.6 61.2 35.3 17.9 66.9c3.4 12.8 16.6 20.4 29.4 17s20.4-16.6 17-29.4l-5.5-20.5 53.7 31c15.3 8.8 34.9 3.6 43.7-11.7s3.6-34.9-11.7-43.7l-53.7-31 20.5-5.5c12.8-3.4 20.4-16.6 17-29.4s-16.6-20.4-29.4-17l-66.9 17.9-61.2-35.3 61.2-35.3 66.9 17.9c12.8 3.4 26-4.2 29.4-17s-4.2-26-17-29.4l-20.5-5.5 53.7-31c15.3-8.8 20.6-28.4 11.7-43.7s-28.4-20.5-43.7-11.7l-53.7 31 5.5-20.5c3.4-12.8-4.2-26-17-29.4s-26 4.2-29.4 17l-17.9 66.9-61.2 35.3 0-70.6 49-49c9.4-9.4 9.4-24.6 0-33.9s-24.6-9.4-33.9 0l-15 15 0-62.1z";
+    Wr.e = {
+      prefix: "fas",
+      iconName: or,
+      icon: [512, 512, mr, xr, Vr]
+    }, Wr.f = Wr.e
+  },
+  39662: (rr, Wr) => {
+    var or = "spade",
+      mr = [9824],
+      xr = "f2f4",
+      Vr = "M220.6 14.9C230.1 5.3 243 0 256.5 0s26.4 5.3 35.9 14.9L475 197.5c50 50 50 131 0 181s-131 50-181 0l-5.5-5.5 0 75 32 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-128 0c-17.7 0-32-14.3-32-32s14.3-32 32-32l32 0 0-75-5.5 5.5c-50 50-131 50-181 0s-50-131 0-181L220.6 14.9z";
+    Wr.d = {
+      prefix: "fas",
+      iconName: or,
+      icon: [512, 512, mr, xr, Vr]
+    }, Wr.e = Wr.d
+  },
+  39664: (rr, Wr) => {
+    var or = "square",
+      mr = [9632, 9723, 9724, 61590],
+      xr = "f0c8",
+      Vr = "M64 32l320 0c35.3 0 64 28.7 64 64l0 320c0 35.3-28.7 64-64 64L64 480c-35.3 0-64-28.7-64-64L0 96C0 60.7 28.7 32 64 32z";
+    Wr.d = {
+      prefix: "fas",
+      iconName: or,
+      icon: [448, 512, mr, xr, Vr]
+    }, Wr.h = Wr.d
+  },
+  10218: (rr, Wr) => {
+    var or = "star",
+      mr = [11088, 61446],
+      xr = "f005",
+      Vr = "M309.5-18.9c-4.1-8-12.4-13.1-21.4-13.1s-17.3 5.1-21.4 13.1L193.1 125.3 33.2 150.7c-8.9 1.4-16.3 7.7-19.1 16.3s-.5 18 5.8 24.4l114.4 114.5-25.2 159.9c-1.4 8.9 2.3 17.9 9.6 23.2s16.9 6.1 25 2L288.1 417.6 432.4 491c8 4.1 17.7 3.3 25-2s11-14.2 9.6-23.2L441.7 305.9 556.1 191.4c6.4-6.4 8.6-15.8 5.8-24.4s-10.1-14.9-19.1-16.3L383 125.3 309.5-18.9z";
+    Wr.b = {
+      prefix: "fas",
+      iconName: or,
+      icon: [576, 512, mr, xr, Vr]
+    }, Wr.c = Wr.b
+  },
+  39666: (rr, Wr) => {
+    var or = [9728],
+      mr = "f185",
+      xr = "M288-32c8.4 0 16.3 4.4 20.6 11.7L364.1 72.3 468.9 46c8.2-2 16.9 .4 22.8 6.3S500 67 498 75.1l-26.3 104.7 92.7 55.5c7.2 4.3 11.7 12.2 11.7 20.6s-4.4 16.3-11.7 20.6L471.7 332.1 498 436.8c2 8.2-.4 16.9-6.3 22.8S477 468 468.9 466l-104.7-26.3-55.5 92.7c-4.3 7.2-12.2 11.7-20.6 11.7s-16.3-4.4-20.6-11.7L211.9 439.7 107.2 466c-8.2 2-16.8-.4-22.8-6.3S76 445 78 436.8l26.2-104.7-92.6-55.5C4.4 272.2 0 264.4 0 256s4.4-16.3 11.7-20.6L104.3 179.9 78 75.1c-2-8.2 .3-16.8 6.3-22.8S99 44 107.2 46l104.7 26.2 55.5-92.6 1.8-2.6c4.5-5.7 11.4-9.1 18.8-9.1zm0 144a144 144 0 1 0 0 288 144 144 0 1 0 0-288zm0 240a96 96 0 1 1 0-192 96 96 0 1 1 0 192z";
+    Wr.c = {
+      prefix: "fas",
+      iconName: "sun",
+      icon: [576, 512, or, mr, xr]
+    }, Wr.d = Wr.c
+  },
+  39668: (rr, Wr) => {
+    var or = "triangle",
+      mr = [9650],
+      xr = "f2ec",
+      Vr = "M291.2 21C284.2 8.1 270.7 0 256 0s-28.2 8.1-35.2 21L4.8 421c-6.7 12.4-6.4 27.4 .8 39.5S25.9 480 40 480l432 0c14.1 0 27.1-7.4 34.4-19.5s7.5-27.1 .8-39.5L291.2 21z";
+    Wr.d = {
+      prefix: "fas",
+      iconName: or,
+      icon: [512, 512, mr, xr, Vr]
+    }, Wr.f = Wr.d
+  },
+  40311: (rr, Wr) => {
+    function or(rr) {
+      if (rr && "object" === typeof rr) {
+        var Wr = rr.which || rr.keyCode || rr.charCode;
+        Wr && (rr = Wr)
+      }
+      if ("number" === typeof rr) return Zr[rr];
+      var or, Vr = String(rr);
+      return (or = mr[Vr.toLowerCase()]) ? or : (or = xr[Vr.toLowerCase()]) || (1 === Vr.length ? Vr.charCodeAt(0) : void 0)
+    }
+    or.isEventKey = function(rr, Wr) {
+      if (rr && "object" === typeof rr) {
+        var or = rr.which || rr.keyCode || rr.charCode;
+        if (null === or || void 0 === or) return !1;
+        if ("string" === typeof Wr) {
+          var Vr;
+          if (Vr = mr[Wr.toLowerCase()]) return Vr === or;
+          if (Vr = xr[Wr.toLowerCase()]) return Vr === or
+        } else if ("number" === typeof Wr) return Wr === or;
+        return !1
+      }
+    };
+    var mr = (Wr = rr.exports = or).code = Wr.codes = {
+        backspace: 8,
+        tab: 9,
+        enter: 13,
+        shift: 16,
+        ctrl: 17,
+        alt: 18,
+        "pause/break": 19,
+        "caps lock": 20,
+        esc: 27,
+        space: 32,
+        "page up": 33,
+        "page down": 34,
+        end: 35,
+        home: 36,
+        left: 37,
+        up: 38,
+        right: 39,
+        down: 40,
+        insert: 45,
+        delete: 46,
+        command: 91,
+        "left command": 91,
+        "right command": 93,
+        "numpad *": 106,
+        "numpad +": 107,
+        "numpad -": 109,
+        "numpad .": 110,
+        "numpad /": 111,
+        "num lock": 144,
+        "scroll lock": 145,
+        "my computer": 182,
+        "my calculator": 183,
+        ";": 186,
+        "=": 187,
+        ",": 188,
+        "-": 189,
+        ".": 190,
+        "/": 191,
+        "`": 192,
+        "[": 219,
+        "\\": 220,
+        "]": 221,
+        "'": 222
       },
-      ot = qt("primary-fire"),
-      It = qt("alt-fire"),
-      Qt = qt("mid-fire"),
-      Yt = qt("jump"),
-      Bt = qt("ReloadGun"),
-      Dt = qt("SwapCameraZoom"),
-      Mt = qt("Zoom"),
-      Ct = qt("TouchAction1"),
-      jt = {
-        SpecialAction1: qt("SpecialAction1"),
-        SpecialAction2: qt("SpecialAction2")
-      },
-      lt = (tt, pt) => {
-        (0, Ot.p)(Ut.N.PadAction, tt, 0, 0, (0, Ot.o)(pt, performance.now()))
-      },
-      Xt = tt => {
-        lt(tt, bt.Hd.Down)
-      },
-      st = tt => {
-        lt(tt, 0)
-      },
-      dt = tt => {
-        Xt(tt), st(tt)
-      },
-      Wt = () => {
-        const tt = (0, kt.k)();
-        return null !== tt && void 0 !== tt && tt.isCoreRunning ? tt : null
-      },
-      ut = tt => bt.y.playerFlags(tt.api.apiView, 0),
-      Pt = tt => null !== tt && bt.y.targetBlockId(tt.api.apiView, 0) !== bt.kd,
-      gt = () => {
-        const tt = (0, rt.b)(),
-          pt = new ft.b;
-        let ht = !1;
-        const Lt = (tt, pt) => {
-            (0, Ot.p)(Ut.N.PadLook, bt.Od.Rate, tt, pt, 0)
-          },
-          Rt = () => {
-            ht = !1, pt.reset(), Lt(0, 0)
-          };
-        return {
-          update: (Rt, At, Gt) => {
-            ht || (tt.discardPending(), ht = !0);
-            const et = (0, ft.o)(pt, Rt, At, Gt, performance.now());
-            Lt(et.yawRadPerSec, et.pitchRadPerSec);
-            const kt = tt.drainLookDelta();
-            0 === kt.rV && 0 === kt.KV || (0, Ot.p)(Ut.N.PadLook, bt.Od.Gyro, kt.rV, kt.KV, 0)
-          },
-          release: Rt,
-          uninstall: Rt
-        }
-      },
-      Ft = () => {
-        const tt = Wt();
-        return null !== tt && 0 !== (ut(tt) & bt.Td.PadSneakToggled)
-      },
-      nt = () => {
-        const tt = (tt => {
-          const pt = tt => function() {
-            return (0, Tt.e)(), tt(...arguments)
-          };
-          return {
-            primaryFireDown: pt((tt => (lt(ot, bt.Hd.Down | (tt ? bt.Hd.Repeat : 0)), 0))),
-            primaryFireUp: pt((() => {
-              st(ot)
-            })),
-            altFireDown: pt((() => (Xt(It), 0))),
-            altFireUp: pt((() => {
-              st(It)
-            })),
-            jumpDown: pt((() => {
-              dt(Yt)
-            })),
-            specialActionDown: pt((tt => {
-              Xt(jt[tt])
-            })),
-            specialActionUp: pt((tt => {
-              st(jt[tt])
-            })),
-            reloadGun: pt((() => {
-              dt(Bt)
-            })),
-            dropItem: pt((tt => {
-              lt(bt.Jd.Drop, bt.Hd.Down | (tt ? bt.Hd.Stack : 0))
-            })),
-            swapCameraZoom: pt((() => {
-              dt(Dt)
-            })),
-            zoom: pt((tt => {
-              tt ? Xt(Mt) : st(Mt)
-            })),
-            pickBlock: pt((() => (dt(Qt), Pt(tt()))))
-          }
-        })(Wt);
-        let pt = !1,
-          ht = null;
-        const Lt = () => {
-          var tt;
-          null === (tt = ht) || void 0 === tt || tt(), ht = null
-        };
-        return {
-          bodies: () => tt,
-          look: gt(),
-          move: (tt, ht) => {
-            var Rt;
-            Lt();
-            const {
-              bits: At,
-              flips: Ut
-            } = (tt => {
-              if (null === tt) return {
-                bits: bt.Kd.Peek,
-                flips: 0
-              };
-              const pt = tt.sneakHeld ? bt.Kd.SneakHeld : 0;
-              return "hold" === tt.mode ? {
-                bits: pt | bt.Kd.SneakHoldMode,
-                flips: tt.sneakTogglePressed ? 1 : 0
-              } : {
-                bits: pt,
-                flips: tt.sneakPressed || tt.sneakTogglePressed ? 1 : 0
-              }
-            })(ht);
-            null !== (Rt = Wt()) && void 0 !== Rt && Rt.padMove(tt.x, tt.y, tt.magnitude, tt.headingOffset, (tt => bt.Kd.Active | (tt.jumpHeld ? bt.Kd.JumpHeld : 0) | (tt.jumpPressed ? bt.Kd.JumpPressed : 0) | (tt.running ? bt.Kd.Running : 0) | (tt.sprintHeld ? bt.Kd.SprintHeld : 0))(tt) | At, Ut) && (pt = !0), (0, Kt.d)(Ft())
-          },
-          stopMoving: () => {
-            var tt;
-            pt && (pt = !(null !== (tt = Wt()) && void 0 !== tt && tt.padMove(0, 0, 0, 0, 0, 0)), Lt(), ht = (0, Gt.y)((() => {
-              Lt(), (0, Kt.d)(Ft())
-            })))
-          },
-          uninstall: Lt,
-          deviceChanged: tt => {
-            var ht;
-            "touch" === tt ? ((0, Kt.d)(!1), null !== (ht = Wt()) && void 0 !== ht && ht.padMove(0, 0, 0, 0, bt.Kd.EndToggle, 0) && (pt = !1)) : "gamepad" === tt && (0, Kt.d)(Ft())
-          },
-          hasPlayer: () => null !== Wt(),
-          isPlayerDead: () => {
-            var tt;
-            return !1 === (null === (tt = Wt()) || void 0 === tt ? void 0 : tt.localPlayerAlive())
-          },
-          isReplayMode: () => {
-            const tt = Wt();
-            return null !== tt && 0 !== (ut(tt) & bt.Td.Replay)
-          },
-          isFreeCameraOn: () => {
-            const tt = Wt();
-            return null !== tt && 0 !== (ut(tt) & bt.Td.FreeCam)
-          },
-          targetsBlock: () => Pt(Wt()),
-          selectedSlotEmpty: () => {
-            var tt;
-            return !(null !== (tt = Wt()) && void 0 !== tt && tt.items.held())
-          },
-          pickBlockAllowed: () => !!At.d.get("creative") && !!At.d.get("canPickBlocks"),
-          zoomAllowed: () => !!At.d.get("canUseZoomKey"),
-          scrollHotbar: tt => {
-            lt(bt.Jd.Hotbar, bt.Hd.Down | (tt > 0 ? bt.Hd.Next : 0))
-          },
-          hasFullInventory: et.j,
-          hasLobbyTab: () => (0, it.c)({
-            lobbyLeaderboardInfo: At.d.get("lobbyLeaderboardInfo"),
-            lobbyManage: At.d.get("lobbyManage")
-          }),
-          contextActionInputs: () => {
-            var tt, pt, ht, Lt;
-            const Rt = Wt();
-            return {
-              holdingGun: !1 !== (null === Rt || void 0 === Rt ? void 0 : Rt.localPlayerAlive()) && "Gun" === (null === Rt || void 0 === Rt || null === (tt = Rt.items.held()) || void 0 === tt || null === (pt = tt.typeObj) || void 0 === pt ? void 0 : pt.type),
-              customButtons: null !== (ht = At.d.get("customButtons")) && void 0 !== ht ? ht : null,
-              touchscreenActionButton: null !== (Lt = At.d.get("touchscreenActionButton")) && void 0 !== Lt ? Lt : null
-            }
-          },
-          pressTouchButton: tt => {
-            tt ? Xt(Ct) : st(Ct)
-          }
-        }
-      },
-      vt = () => {
-        const tt = (0, Rt.e)(nt()),
-          pt = (0, Lt.c)(),
-          ht = null;
-        return () => {
-          tt(), pt(), null === ht || void 0 === ht || ht()
+      xr = Wr.aliases = {
+        windows: 91,
+        "\u21e7": 16,
+        "\u2325": 18,
+        "\u2303": 17,
+        "\u2318": 91,
+        ctl: 17,
+        control: 17,
+        option: 18,
+        pause: 19,
+        break: 19,
+        caps: 20,
+        return: 13,
+        escape: 27,
+        spc: 32,
+        spacebar: 32,
+        pgup: 33,
+        pgdn: 34,
+        ins: 45,
+        del: 46,
+        cmd: 91
+      };
+    for (Vr = 97; Vr < 123; Vr++) mr[String.fromCharCode(Vr)] = Vr - 32;
+    for (var Vr = 48; Vr < 58; Vr++) mr[Vr - 48] = Vr;
+    for (Vr = 1; Vr < 13; Vr++) mr["f" + Vr] = Vr + 111;
+    for (Vr = 0; Vr < 10; Vr++) mr["numpad " + Vr] = Vr + 96;
+    var Zr = Wr.names = Wr.title = {};
+    for (Vr in mr) Zr[mr[Vr]] = Vr;
+    for (var dr in xr) mr[dr] = xr[dr]
+  },
+  7176: (rr, Wr, or) => {
+    var mr = or(7179);
+
+    function xr() {}
+
+    function Vr() {}
+    Vr.resetWarningCache = xr, rr.exports = function() {
+      function rr(rr, Wr, or, xr, Vr, Zr) {
+        if (Zr !== mr) {
+          var dr = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
+          throw dr.name = "Invariant Violation", dr
         }
       }
+
+      function Wr() {
+        return rr
+      }
+      rr.isRequired = rr;
+      var or = {
+        array: rr,
+        bigint: rr,
+        bool: rr,
+        func: rr,
+        number: rr,
+        object: rr,
+        string: rr,
+        symbol: rr,
+        any: rr,
+        arrayOf: Wr,
+        element: rr,
+        elementType: rr,
+        instanceOf: Wr,
+        node: rr,
+        objectOf: Wr,
+        oneOf: Wr,
+        oneOfType: Wr,
+        shape: Wr,
+        exact: Wr,
+        checkPropTypes: Vr,
+        resetWarningCache: xr
+      };
+      return or.PropTypes = or, or
+    }
   },
-  45442: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => et,
-      f: () => Gt,
-      h: () => Ut
+  7174: (rr, Wr, or) => {
+    rr.exports = or(7176)()
+  },
+  7179: rr => {
+    rr.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
+  },
+  40548: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Zr
     });
-    var Lt = ht(1479),
-      Rt = ht(45426);
-    const At = new TextDecoder,
-      bt = new TextEncoder;
-
-    function Ut(tt, pt) {
-      const ht = tt.queries.entityName(pt);
-      if (ht === Rt.Vc) return;
-      const bt = tt.memoryData(tt.scratch(), 4 + ht, 4, "entity_name's answer");
-      if (!bt) return;
-      const Ut = bt.getUint32(0, !0),
-        Gt = At.decode(new Uint8Array(bt.buffer, bt.byteOffset + 4, ht));
-      return (0, Lt.b)(Gt, !1, Ut === Rt.ce ? null : Ut)
-    }
-
-    function Gt(tt, pt, ht) {
-      const Lt = bt.encode(ht);
-      if (Lt.length > Rt.Pb) return !1;
-      const At = tt.memoryView(Uint8Array, tt.scratch(), Lt.length, "has_effect's name");
-      return !!At && (At.set(Lt), 1 === tt.queries.hasEffect(pt, Lt.length))
-    }
-
-    function et(tt, pt, ht, Lt) {
-      const bt = tt.queries.blockData(pt, ht, Lt);
-      if (bt === Rt.Vc) return;
-      const Ut = tt.memoryView(Uint8Array, tt.scratch(), bt, "block_data's answer");
-      return Ut ? JSON.parse(At.decode(Ut)) : void 0
+    var mr = or(68);
+    const xr = mr.useLayoutEffect;
+    const Vr = function(rr) {
+      var Wr = (0, mr.useRef)(rr);
+      return xr((function() {
+        Wr.current = rr
+      })), Wr
+    };
+    var Zr = function(rr) {
+      var Wr = Vr(rr);
+      (0, mr.useEffect)((function() {
+        var rr = function(rr) {
+          var or;
+          if (null != Wr.current && (or = Wr.current(rr)), rr.defaultPrevented && (rr.returnValue = ""), "string" === typeof or) return rr.returnValue = or, or
+        };
+        return window.addEventListener("beforeunload", rr),
+          function() {
+            window.removeEventListener("beforeunload", rr)
+          }
+      }), [])
     }
   },
-  12051: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => Rt,
-      c: () => At
-    });
-    var Lt = ht(11984);
-    const Rt = "Air",
-      At = Object.freeze(new Lt.f(Rt, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
-  },
-  41070: (tt, pt, ht) => {
-    function Lt(tt) {
-      return tt.includes("Leaf Bed")
-    }
-
-    function Rt(tt) {
-      return / Bed(?: Head)?(?:\||$)/.test(tt) && !Lt(tt)
-    }
-
-    function At(tt) {
-      return tt.includes(" Strongbed")
-    }
-
-    function bt(tt) {
-      return Lt(tt) || Rt(tt) || At(tt)
-    }
-    ht.d(pt, {
-      d: () => bt,
-      h: () => Lt,
-      i: () => At,
-      j: () => Rt
-    })
-  },
-  41068: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => et
-    });
-    var Lt = ht(41070),
-      Rt = ht(11932);
-    const At = [],
-      bt = [],
-      Ut = [],
-      Gt = [];
-    for (const kt of Object.keys(Rt.l))(0, Lt.h)(kt) ? At.push(kt) : (0, Lt.j)(kt) && bt.push(kt), (0, Lt.i)(kt) && Ut.push(kt), (kt.includes(" Bed Head") || kt.includes(" Strongbed Head")) && Gt.push(kt);
-    const et = {
-      leafBeds: At,
-      woolBeds: bt,
-      strongBeds: Ut,
-      beds: [...At, ...bt, ...Ut],
-      bedHeads: Gt,
-      blockRemoveActionRoots: ["Chest", "Loot Chest", "Iron Chest", "Mailbox", "Bookshelf", "Empty Bookshelf"]
-    }
-  },
-  8831: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => bt,
-      e: () => Rt,
-      g: () => Gt,
-      h: () => At,
-      l: () => et,
-      o: () => Lt,
-      r: () => Ut
-    });
-    let Lt = function(tt) {
-        return tt[tt.DEFAULT = 0] = "DEFAULT", tt[tt.BOAT = 1] = "BOAT", tt[tt.GLIDER = 2] = "GLIDER", tt[tt.BALLOON = 3] = "BALLOON", tt[tt.SLEEPING = 4] = "SLEEPING", tt[tt.RIDING_MOB = 5] = "RIDING_MOB", tt[tt.CAR = 6] = "CAR", tt[tt.HOVERCRAFT = 7] = "HOVERCRAFT", tt
-      }({}),
-      Rt = function(tt) {
-        return tt[tt.WOOD = 0] = "WOOD", tt[tt.OBSIDIAN = 1] = "OBSIDIAN", tt[tt.SPEED = 2] = "SPEED", tt
-      }({}),
-      At = function(tt) {
-        return tt[tt.WOOD = 0] = "WOOD", tt[tt.IRON = 1] = "IRON", tt[tt.GOLD = 2] = "GOLD", tt[tt.DIAMOND = 3] = "DIAMOND", tt
-      }({}),
-      bt = function(tt) {
-        return tt[tt.YELLOW = 0] = "YELLOW", tt[tt.WHITE = 1] = "WHITE", tt[tt.RED = 2] = "RED", tt[tt.PURPLE = 3] = "PURPLE", tt[tt.PINK = 4] = "PINK", tt[tt.ORANGE = 5] = "ORANGE", tt[tt.MAGENTA = 6] = "MAGENTA", tt[tt.LIME = 7] = "LIME", tt[tt.LIGHT_GRAY = 8] = "LIGHT_GRAY", tt[tt.LIGHT_BLUE = 9] = "LIGHT_BLUE", tt[tt.GREEN = 10] = "GREEN", tt[tt.GRAY = 11] = "GRAY", tt[tt.CYAN = 12] = "CYAN", tt[tt.BROWN = 13] = "BROWN", tt[tt.BLUE = 14] = "BLUE", tt[tt.BLACK = 15] = "BLACK", tt
-      }({}),
-      Ut = function(tt) {
-        return tt[tt.ROTATION_1 = 0] = "ROTATION_1", tt[tt.ROTATION_2 = 1] = "ROTATION_2", tt[tt.ROTATION_3 = 2] = "ROTATION_3", tt[tt.ROTATION_4 = 3] = "ROTATION_4", tt
-      }({}),
-      Gt = function(tt) {
-        return tt[tt.KART = 0] = "KART", tt[tt.OFF_ROADER = 1] = "OFF_ROADER", tt[tt.CAR = 2] = "CAR", tt[tt.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", tt[tt.ARMORED_CAR = 4] = "ARMORED_CAR", tt[tt.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", tt[tt.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", tt[tt.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", tt
-      }({});
-    Lt.DEFAULT, Lt.BOAT, Rt.SPEED, Lt.GLIDER, At.DIAMOND, Lt.BALLOON, bt.BLACK, Lt.SLEEPING, Ut.ROTATION_4, Lt.RIDING_MOB, Lt.CAR, Gt.MOONSTONE_MINING_DRILL, Lt.HOVERCRAFT;
-    let et = function(tt) {
-      return tt[tt.NORMAL = 0] = "NORMAL", tt[tt.GLIDING = 1] = "GLIDING", tt[tt.FLOATING = 2] = "FLOATING", tt
-    }({})
+  40458: rr => {
+    var Wr, or = "undefined" !== typeof window ? window.navigator.userAgent : "",
+      mr = /OS X/.test(or),
+      xr = /Opera/.test(or),
+      Vr = !/like Gecko/.test(or) && !xr,
+      Zr = rr.exports = {
+        0: mr ? "<menu>" : "<UNK>",
+        1: "<mouse 1>",
+        2: "<mouse 2>",
+        3: "<break>",
+        4: "<mouse 3>",
+        5: "<mouse 4>",
+        6: "<mouse 5>",
+        8: "<backspace>",
+        9: "<tab>",
+        12: "<clear>",
+        13: "<enter>",
+        16: "<shift>",
+        17: "<control>",
+        18: "<alt>",
+        19: "<pause>",
+        20: "<caps-lock>",
+        21: "<ime-hangul>",
+        23: "<ime-junja>",
+        24: "<ime-final>",
+        25: "<ime-kanji>",
+        27: "<escape>",
+        28: "<ime-convert>",
+        29: "<ime-nonconvert>",
+        30: "<ime-accept>",
+        31: "<ime-mode-change>",
+        32: "<space>",
+        33: "<page-up>",
+        34: "<page-down>",
+        35: "<end>",
+        36: "<home>",
+        37: "<left>",
+        38: "<up>",
+        39: "<right>",
+        40: "<down>",
+        41: "<select>",
+        42: "<print>",
+        43: "<execute>",
+        44: "<snapshot>",
+        45: "<insert>",
+        46: "<delete>",
+        47: "<help>",
+        91: "<meta>",
+        92: "<meta>",
+        93: mr ? "<meta>" : "<menu>",
+        95: "<sleep>",
+        106: "<num-*>",
+        107: "<num-+>",
+        108: "<num-enter>",
+        109: "<num--\x3e",
+        110: "<num-.>",
+        111: "<num-/>",
+        144: "<num-lock>",
+        145: "<scroll-lock>",
+        160: "<shift-left>",
+        161: "<shift-right>",
+        162: "<control-left>",
+        163: "<control-right>",
+        164: "<alt-left>",
+        165: "<alt-right>",
+        166: "<browser-back>",
+        167: "<browser-forward>",
+        168: "<browser-refresh>",
+        169: "<browser-stop>",
+        170: "<browser-search>",
+        171: "<browser-favorites>",
+        172: "<browser-home>",
+        173: mr && Vr ? "-" : "<volume-mute>",
+        174: "<volume-down>",
+        175: "<volume-up>",
+        176: "<next-track>",
+        177: "<prev-track>",
+        178: "<stop>",
+        179: "<play-pause>",
+        180: "<launch-mail>",
+        181: "<launch-media-select>",
+        182: "<launch-app 1>",
+        183: "<launch-app 2>",
+        186: ";",
+        187: "=",
+        188: ",",
+        189: "-",
+        190: ".",
+        191: "/",
+        192: "`",
+        219: "[",
+        220: "\\",
+        221: "]",
+        222: "'",
+        223: "<meta>",
+        224: "<meta>",
+        226: "<alt-gr>",
+        229: "<ime-process>",
+        231: xr ? "`" : "<unicode>",
+        246: "<attention>",
+        247: "<crsel>",
+        248: "<exsel>",
+        249: "<erase-eof>",
+        250: "<play>",
+        251: "<zoom>",
+        252: "<no-name>",
+        253: "<pa-1>",
+        254: "<clear>"
+      };
+    for (Wr = 58; Wr < 65; ++Wr) Zr[Wr] = String.fromCharCode(Wr);
+    for (Wr = 48; Wr < 58; ++Wr) Zr[Wr] = Wr - 48 + "";
+    for (Wr = 65; Wr < 91; ++Wr) Zr[Wr] = String.fromCharCode(Wr);
+    for (Wr = 96; Wr < 106; ++Wr) Zr[Wr] = "<num-" + (Wr - 96) + ">";
+    for (Wr = 112; Wr < 136; ++Wr) Zr[Wr] = "F" + (Wr - 111)
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const rr in modules) Object.freeze(modules[rr]);

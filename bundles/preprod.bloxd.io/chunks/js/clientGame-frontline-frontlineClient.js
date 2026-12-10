@@ -1,289 +1,147 @@
-export const id = 20;
-export const ids = [20];
+export const id = 21;
+export const ids = [21];
 export const modules = {
-  40774: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => Kt,
-      i: () => qt,
-      j: () => Ot,
-      k: () => It,
-      l: () => Tt,
-      m: () => ot,
-      q: () => it
+  40486: (rr, Wr, or) => {
+    or.d(Wr, {
+      c: () => Ur,
+      d: () => Dr,
+      h: () => Er,
+      j: () => Kr,
+      k: () => Sr,
+      n: () => pr,
+      r: () => zr
     });
-    var Lt = ht(37430),
-      Rt = ht(3981),
-      At = ht(3986),
-      bt = ht(11320),
-      Ut = ht(1760),
-      Gt = ht(40267),
-      et = ht(64),
-      kt = ht(77),
-      mt = ht(1504);
+    var mr = or(37380),
+      xr = or(3976),
+      Vr = or(3978),
+      Zr = or(11231),
+      dr = or(1725),
+      Rr = or(40055),
+      gr = or(68),
+      Xr = or(79),
+      nr = or(1425);
 
-    function Tt() {
-      var tt;
-      return (0, Ut.i)(Rt.e, (0, Rt.v)()), (0, mt.jsx)(mt.Fragment, {
-        children: null === (tt = (0, Rt.v)()) || void 0 === tt ? void 0 : tt.content
+    function Sr() {
+      var rr;
+      return (0, dr.i)(xr.h, (0, xr.y)()), (0, nr.jsx)(nr.Fragment, {
+        children: null === (rr = (0, xr.y)()) || void 0 === rr ? void 0 : rr.content
       })
     }
 
-    function Ot(tt) {
-      var pt;
+    function Er(rr) {
+      var Wr;
       let {
-        show: ht
-      } = tt;
-      (0, Ut.i)(Rt.e, (0, Rt.v)());
-      const Gt = null === (pt = (0, Rt.v)()) || void 0 === pt ? void 0 : pt.menu;
-      return (0, et.useEffect)((() => {
-        var tt;
-        ht || (null === Gt || void 0 === Gt || null === (tt = Gt.onClose) || void 0 === tt || tt.call(Gt), (0, At.r)())
-      }), [ht, Gt]), (0, et.useEffect)((() => ht ? (0, bt.d)(At.B, At.g) : void 0), [ht]), (0, mt.jsx)(Lt.c, {
-        showing: ht,
+        show: or
+      } = rr;
+      (0, dr.i)(xr.h, (0, xr.y)());
+      const Rr = null === (Wr = (0, xr.y)()) || void 0 === Wr ? void 0 : Wr.menu;
+      return (0, gr.useEffect)((() => {
+        var rr;
+        or || (null === Rr || void 0 === Rr || null === (rr = Rr.onClose) || void 0 === rr || rr.call(Rr), (0, Vr.n)())
+      }), [or, Rr]), (0, gr.useEffect)((() => or ? (0, Zr.f)(Vr.w, Vr.e) : void 0), [or]), (0, nr.jsx)(mr.b, {
+        showing: or,
         globallyUniqueKey: "clientGameMenu",
-        children: null === Gt || void 0 === Gt ? void 0 : Gt.content
+        children: null === Rr || void 0 === Rr ? void 0 : Rr.content
       })
     }
-    const rt = new Map;
+    const Br = new Map;
 
-    function ft(tt) {
-      let pt = rt.get(tt);
-      return pt || (pt = new Gt.d, rt.set(tt, pt)), pt
+    function Nr(rr) {
+      let Wr = Br.get(rr);
+      return Wr || (Wr = new Rr.d, Br.set(rr, Wr)), Wr
     }
 
-    function Kt(tt) {
+    function Ur(rr) {
       let {
-        placement: pt = "bottom"
-      } = tt;
-      const ht = (0, et.useRef)(null);
-      return (0, et.useLayoutEffect)((() => ft(pt).claim(ht.current)), [pt]), (0, mt.jsx)("div", {
-        ref: ht,
-        id: `clientGameHud-${pt}`,
+        placement: Wr = "bottom"
+      } = rr;
+      const or = (0, gr.useRef)(null);
+      return (0, gr.useLayoutEffect)((() => Nr(Wr).claim(or.current)), [Wr]), (0, nr.jsx)("div", {
+        ref: or,
+        id: `clientGameHud-${Wr}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function it(tt) {
-      return (0, Gt.h)(ft(tt))
+    function zr(rr) {
+      return (0, Rr.h)(Nr(rr))
     }
 
-    function qt(tt) {
+    function Dr(rr) {
       let {
-        children: pt,
-        placement: ht = "bottom"
-      } = tt;
-      const Lt = it(ht);
-      return Lt ? (0, kt.createPortal)(pt, Lt) : null
+        children: Wr,
+        placement: or = "bottom"
+      } = rr;
+      const mr = zr(or);
+      return mr ? (0, Xr.createPortal)(Wr, mr) : null
     }
-    const ot = new Gt.d;
+    const pr = new Rr.d;
 
-    function It() {
-      const tt = (0, Gt.h)(ot);
-      return (0, mt.jsx)("div", {
+    function Kr() {
+      const rr = (0, Rr.h)(pr);
+      return (0, nr.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === tt ? void 0 : {
-          "--top-hud-floor": `${tt}px`
+        style: null === rr ? void 0 : {
+          "--top-hud-floor": `${rr}px`
         },
-        children: (0, mt.jsx)(Kt, {
+        children: (0, nr.jsx)(Ur, {
           placement: "topCentre"
         })
       })
     }
   },
-  37430: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => At
+  40518: (rr, Wr, or) => {
+    or.d(Wr, {
+      d: () => Zr,
+      g: () => xr,
+      i: () => Vr
     });
-    var Lt = ht(6443),
-      Rt = ht(6450);
+    var mr = or(68);
 
-    function At(tt) {
-      let {
-        children: pt,
-        showing: ht,
-        globallyUniqueKey: At,
-        alwaysMountChildren: bt = !1,
-        doGameplayStartStopOnShow: Ut = !0,
-        keepsMovement: Gt = !1
-      } = tt;
-      return (0, Rt.b)(!0, ht, At, Gt), (0, Lt.d)(Ut, ht), ht || bt ? pt : null
-    }
-  },
-  37614: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => Gt,
-      f: () => et,
-      i: () => kt,
-      k: () => mt,
-      o: () => Tt,
-      r: () => ot
-    });
-    var Lt = ht(64),
-      Rt = ht(4547),
-      At = ht(4079),
-      bt = ht(26),
-      Ut = ht(6046);
-    const Gt = 8,
-      et = "InGameHeaderContainer",
-      kt = "TopRightElements",
-      mt = "TopRightAlerts";
-
-    function Tt(tt) {
-      const [pt] = (0, Rt.c)(), [ht, At] = (0, Lt.useState)(!1);
-      return (0, Lt.useLayoutEffect)((() => {
-        if (!tt) return;
-        const pt = document.querySelector(`.${et}`),
-          ht = document.querySelector(`.${kt}`),
-          Lt = () => {
-            const Lt = tt.getBoundingClientRect(),
-              Rt = pt ? pt.getBoundingClientRect().right : 0,
-              bt = ht ? ht.getBoundingClientRect().left : window.innerWidth,
-              Ut = Lt.left < Rt + Gt,
-              et = Lt.right > bt - Gt;
-            At(Ut || et)
-          };
-        Lt();
-        const Rt = new ResizeObserver(Lt);
-        return Rt.observe(tt), pt && Rt.observe(pt), ht && Rt.observe(ht), () => {
-          Rt.disconnect()
-        }
-      }), [tt, pt]), ht
-    }
-    const Ot = `.InGameUi .${et}`,
-      rt = [Ot, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      ft = `.InGameUi .${kt}`,
-      Kt = `${ft} .${Ut.c}`,
-      it = 1e3,
-      qt = {
-        top: null,
-        bottom: null,
-        belowToasts: null
-      };
-
-    function ot(tt) {
-      let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : tt,
-        ht = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        Rt = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const [Ut, et] = (0, Lt.useState)(qt), kt = (0, Lt.useRef)(null);
-      return (0, Lt.useLayoutEffect)((() => {
-        if (!tt) return;
-        const Lt = new ResizeObserver((() => {
-          It()
-        }));
-        Lt.observe(tt), pt && pt !== tt && Lt.observe(pt);
-        let Ut = [],
-          Tt = null;
-
-        function qt(tt, pt, ht) {
-          et((Lt => Lt.top === tt && Lt.bottom === pt && Lt.belowToasts === ht ? Lt : {
-            top: tt,
-            bottom: pt,
-            belowToasts: ht
-          }))
-        }
-
-        function ot(tt) {
-          var ht, Lt;
-          const Rt = null !== (ht = null === pt || void 0 === pt || null === (Lt = pt.offsetParent) || void 0 === Lt ? void 0 : Lt.getBoundingClientRect().top) && void 0 !== ht ? ht : 0;
-          return Math.ceil(tt + Gt / 2) - Math.round(Rt)
-        }
-
-        function It() {
-          var pt;
-          const At = tt.getBoundingClientRect(),
-            bt = Math.ceil(At.bottom),
-            et = function() {
-              var tt, pt;
-              const ht = rt.map((tt => document.querySelector(tt))).filter((tt => null !== tt));
-              Tt = Rt ? document.querySelector(Kt) : null;
-              const At = null === (tt = Tt) || void 0 === tt ? void 0 : tt.closest(ft),
-                bt = null === (pt = Tt) || void 0 === pt ? void 0 : pt.closest(`.${mt}`),
-                Gt = Tt && At && bt ? [...ht, Tt, At, bt] : ht;
-              for (const Rt of Gt) Ut.includes(Rt) || Lt.observe(Rt);
-              for (const Rt of Ut) Gt.includes(Rt) || Lt.unobserve(Rt);
-              return Ut = Gt, ht
-            }(),
-            kt = function(tt) {
-              if (!Tt) return null;
-              const pt = Tt.getBoundingClientRect();
-              return pt.height <= 0 ? null : Array.from(Tt.querySelectorAll(".NotificationToast")).some((pt => {
-                const ht = pt.getBoundingClientRect();
-                return ht.width > 0 && tt.left < ht.right + Gt && tt.right > ht.left - Gt
-              })) ? ot(pt.bottom) : null
-            }(At),
-            it = et.filter((tt => {
-              const pt = tt.getBoundingClientRect();
-              return pt.width > 0 && pt.height > 0 && At.left < pt.right + Gt && At.right > pt.left - Gt
-            }));
-          if (0 === it.length && !ht) return void qt(null, bt, kt);
-          const It = et.find((tt => tt.matches(Ot)));
-          qt(ot(Math.max(null !== (pt = null === It || void 0 === It ? void 0 : It.getBoundingClientRect().bottom) && void 0 !== pt ? pt : 0, ...it.map((tt => tt.getBoundingClientRect().bottom)))), bt, kt)
-        }
-        kt.current = It;
-        const Qt = setInterval(It, it);
-        It(), window.addEventListener("resize", It);
-        const Yt = (0, bt.o)(At.f, It);
-        return () => {
-          kt.current = null, Lt.disconnect(), clearInterval(Qt), window.removeEventListener("resize", It), Yt()
-        }
-      }), [tt, pt, ht, Rt]), (0, Lt.useLayoutEffect)((() => {
-        var tt;
-        null === (tt = kt.current) || void 0 === tt || tt.call(kt)
-      }), [Ut.top, Ut.belowToasts]), Ut
-    }
-  },
-  40803: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => bt,
-      i: () => Rt,
-      l: () => At
-    });
-    var Lt = ht(64);
-
-    function Rt(tt) {
-      return Ut(tt, Gt)
+    function xr(rr) {
+      return dr(rr, Rr)
     }
 
-    function At(tt) {
-      return Ut(tt, et)
+    function Vr(rr) {
+      return dr(rr, gr)
     }
 
-    function bt(tt) {
-      return `${Math.floor(tt/60)}:${String(tt%60).padStart(2,"0")}`
+    function Zr(rr) {
+      return `${Math.floor(rr/60)}:${String(rr%60).padStart(2,"0")}`
     }
 
-    function Ut(tt, pt) {
-      const [, ht] = (0, Lt.useState)(null);
-      return (0, Lt.useEffect)((() => {
-        if (0 === tt) return;
-        const Lt = window.setInterval((() => {
-          const Lt = pt(tt);
-          ht((pt => (null === pt || void 0 === pt ? void 0 : pt.endsAt) === tt && pt.value === Lt ? pt : {
-            endsAt: tt,
-            value: Lt
+    function dr(rr, Wr) {
+      const [, or] = (0, mr.useState)(null);
+      return (0, mr.useEffect)((() => {
+        if (0 === rr) return;
+        const mr = window.setInterval((() => {
+          const mr = Wr(rr);
+          or((Wr => (null === Wr || void 0 === Wr ? void 0 : Wr.endsAt) === rr && Wr.value === mr ? Wr : {
+            endsAt: rr,
+            value: mr
           }))
         }), 250);
         return () => {
-          window.clearInterval(Lt)
+          window.clearInterval(mr)
         }
-      }), [tt, pt]), pt(tt)
+      }), [rr, Wr]), Wr(rr)
     }
 
-    function Gt(tt) {
-      return (tt - performance.now()) / 1e3
+    function Rr(rr) {
+      return (rr - performance.now()) / 1e3
     }
 
-    function et(tt) {
-      return Math.max(0, Math.ceil(Gt(tt)))
+    function gr(rr) {
+      return Math.max(0, Math.ceil(Rr(rr)))
     }
   },
-  40846: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => Rt
+  40535: (rr, Wr, or) => {
+    or.d(Wr, {
+      d: () => xr
     });
-    const Lt = [{
+    const mr = [{
       maxDist: 30,
       timeBetweenSoftChecks: 1e3,
       softUpdateDist: 2,
@@ -300,152 +158,152 @@ export const modules = {
       hardUpdateDist: 100
     }];
 
-    function Rt(tt, pt, ht) {
-      const Rt = Math.abs(tt - pt),
-        At = Date.now() - ht;
-      for (const bt of Lt)
-        if (tt < bt.maxDist) return Rt >= bt.hardUpdateDist || At > bt.timeBetweenSoftChecks && Rt >= bt.softUpdateDist;
+    function xr(rr, Wr, or) {
+      const xr = Math.abs(rr - Wr),
+        Vr = Date.now() - or;
+      for (const Zr of mr)
+        if (rr < Zr.maxDist) return xr >= Zr.hardUpdateDist || Vr > Zr.timeBetweenSoftChecks && xr >= Zr.softUpdateDist;
       return !1
     }
   },
-  11320: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => At,
-      d: () => Rt
+  11231: (rr, Wr, or) => {
+    or.d(Wr, {
+      c: () => Vr,
+      f: () => xr
     });
-    let Lt = null;
-    const Rt = function(tt) {
-        const pt = {
-          cycle: tt,
+    let mr = null;
+    const xr = function(rr) {
+        const Wr = {
+          cycle: rr,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return Lt = pt, () => {
-          Lt === pt && (Lt = null)
+        return mr = Wr, () => {
+          mr === Wr && (mr = null)
         }
       },
-      At = () => {
-        var tt;
-        return null !== (tt = Lt) && void 0 !== tt && tt.canCycle() ? Lt.cycle : null
+      Vr = () => {
+        var rr;
+        return null !== (rr = mr) && void 0 !== rr && rr.canCycle() ? mr.cycle : null
       }
   },
-  42778: (tt, pt, ht) => {
-    function Lt(tt, pt, ht) {
-      var Lt;
+  64303: (rr, Wr, or) => {
+    function mr(rr, Wr, or) {
+      var mr;
       const {
-        width: Rt,
-        height: At
-      } = ht, bt = null !== (Lt = tt.text) && void 0 !== Lt ? Lt : tt, Ut = (bt.x / 100 - .5) * Rt, Gt = (bt.y / 100 - .5) * At, et = Rt / 2 - pt.x;
-      if (null !== tt.text && Math.abs(Ut) <= et && Gt >= pt.top - At / 2 && Gt <= At / 2 - pt.bottom) return {
-        x: bt.x,
-        y: bt.y
+        width: xr,
+        height: Vr
+      } = or, Zr = null !== (mr = rr.text) && void 0 !== mr ? mr : rr, dr = (Zr.x / 100 - .5) * xr, Rr = (Zr.y / 100 - .5) * Vr, gr = xr / 2 - Wr.x;
+      if (null !== rr.text && Math.abs(dr) <= gr && Rr >= Wr.top - Vr / 2 && Rr <= Vr / 2 - Wr.bottom) return {
+        x: Zr.x,
+        y: Zr.y
       };
-      const kt = Math.min(0 === Ut ? 1 / 0 : et / Math.abs(Ut), Gt > 0 ? (At / 2 - pt.bottom) / Gt : Gt < 0 ? (pt.top - At / 2) / Gt : 1 / 0);
-      return !Number.isFinite(kt) || kt < 0 ? {
+      const Xr = Math.min(0 === dr ? 1 / 0 : gr / Math.abs(dr), Rr > 0 ? (Vr / 2 - Wr.bottom) / Rr : Rr < 0 ? (Wr.top - Vr / 2) / Rr : 1 / 0);
+      return !Number.isFinite(Xr) || Xr < 0 ? {
         x: 50,
         y: 50
       } : {
-        x: 50 + Ut * kt / Rt * 100,
-        y: 50 + Gt * kt / At * 100
+        x: 50 + dr * Xr / xr * 100,
+        y: 50 + Rr * Xr / Vr * 100
       }
     }
-    ht.d(pt, {
-      c: () => Lt
+    or.d(Wr, {
+      b: () => mr
     })
   },
-  43669: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => Rt
+  63976: (rr, Wr, or) => {
+    or.d(Wr, {
+      d: () => xr
     });
-    const Lt = 1e3;
+    const mr = 1e3;
 
-    function Rt(tt, pt) {
-      const ht = performance.now() + tt;
-      return 0 !== pt && Math.abs(ht - pt) < Lt ? pt : ht
+    function xr(rr, Wr) {
+      const or = performance.now() + rr;
+      return 0 !== Wr && Math.abs(or - Wr) < mr ? Wr : or
     }
   },
-  43918: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => Gt
+  64295: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Rr
     });
-    var Lt = ht(40846),
-      Rt = ht(1418),
-      At = ht(1460),
-      bt = ht(42711),
-      Ut = ht(42778);
-    class Gt {
-      constructor(tt, pt) {
-        var ht;
-        this.classes = tt, this.distanceKey = pt, this.markers = new Map, this.refs = new Map, this.viewport = {
+    var mr = or(40535),
+      xr = or(1329),
+      Vr = or(1383),
+      Zr = or(64064),
+      dr = or(64303);
+    class Rr {
+      constructor(rr, Wr) {
+        var or;
+        this.classes = rr, this.distanceKey = Wr, this.markers = new Map, this.refs = new Map, this.viewport = {
           width: window.innerWidth,
           height: window.innerHeight
-        }, this.render = null, this.Wr = !1, this.FY = () => {
+        }, this.render = null, this.wE = !1, this.Dp = () => {
           this.viewport = {
             width: window.innerWidth,
             height: window.innerHeight
           }
-        }, window.addEventListener("resize", this.FY), null === (ht = window.visualViewport) || void 0 === ht || ht.addEventListener("resize", this.FY)
+        }, window.addEventListener("resize", this.Dp), null === (or = window.visualViewport) || void 0 === or || or.addEventListener("resize", this.Dp)
       }
-      bindMarker(tt) {
-        const pt = this.refs.get(tt);
-        if (pt) return pt;
-        const ht = pt => {
-          var Lt;
-          null === (Lt = this.markers.get(tt)) || void 0 === Lt || Lt.stopObserving(), this.markers.delete(tt), pt && !this.Wr ? (this.markers.set(tt, this.mount(pt)), this.refs.set(tt, ht)) : this.refs.delete(tt)
+      bindMarker(rr) {
+        const Wr = this.refs.get(rr);
+        if (Wr) return Wr;
+        const or = Wr => {
+          var mr;
+          null === (mr = this.markers.get(rr)) || void 0 === mr || mr.stopObserving(), this.markers.delete(rr), Wr && !this.wE ? (this.markers.set(rr, this.mount(Wr)), this.refs.set(rr, or)) : this.refs.delete(rr)
         };
-        return this.refs.set(tt, ht), ht
+        return this.refs.set(rr, or), or
       }
       hasMarkers() {
         return this.markers.size > 0
       }
-      setRender(tt) {
-        this.render = tt
+      setRender(rr) {
+        this.render = rr
       }
-      update(tt, pt, ht, Lt, Rt) {
-        const At = this.markers.get(tt);
-        At && (At.target ??= [0, 0, 0], At.target[0] = pt, At.target[1] = ht, At.target[2] = Lt, this.place(At), this.pp(At, Rt && Math.hypot(pt - Rt[0], ht - Rt[1], Lt - Rt[2])))
+      update(rr, Wr, or, mr, xr) {
+        const Vr = this.markers.get(rr);
+        Vr && (Vr.target ??= [0, 0, 0], Vr.target[0] = Wr, Vr.target[1] = or, Vr.target[2] = mr, this.place(Vr), this.uo(Vr, xr && Math.hypot(Wr - xr[0], or - xr[1], mr - xr[2])))
       }
-      toggleClass(tt, pt, ht) {
-        var Lt;
-        null === (Lt = this.markers.get(tt)) || void 0 === Lt || Lt.root.classList.toggle(pt, ht)
+      toggleClass(rr, Wr, or) {
+        var mr;
+        null === (mr = this.markers.get(rr)) || void 0 === mr || mr.root.classList.toggle(Wr, or)
       }
       dispose() {
-        var tt;
-        this.Wr = !0, window.removeEventListener("resize", this.FY), null === (tt = window.visualViewport) || void 0 === tt || tt.removeEventListener("resize", this.FY);
-        for (const pt of this.markers.values()) pt.stopObserving();
+        var rr;
+        this.wE = !0, window.removeEventListener("resize", this.Dp), null === (rr = window.visualViewport) || void 0 === rr || rr.removeEventListener("resize", this.Dp);
+        for (const Wr of this.markers.values()) Wr.stopObserving();
         this.markers.clear(), this.refs.clear(), this.render = null
       }
-      place(tt) {
+      place(rr) {
         const {
-          render: pt,
-          viewport: ht
+          render: Wr,
+          viewport: or
         } = this;
-        if (!pt || !tt.target) return;
-        const Lt = (50 - pt.screenBandPct.y) / 100 * ht.height,
-          Rt = {
-            x: tt.halfSize.width + 8,
-            top: tt.halfSize.height + 8,
-            bottom: tt.halfSize.height + tt.labelsBelow + Lt
+        if (!Wr || !rr.target) return;
+        const mr = (50 - Wr.screenBandPct.y) / 100 * or.height,
+          xr = {
+            x: rr.halfSize.width + 8,
+            top: rr.halfSize.height + 8,
+            bottom: rr.halfSize.height + rr.labelsBelow + mr
           },
-          At = pt.projectWorldPosToViewport(tt.target),
-          Gt = null !== At && void 0 !== At ? At : pt.projectWorldPosToScreenPos(tt.target),
-          et = (0, Ut.c)({
-            x: Gt.x,
-            y: Gt.y,
-            text: At
-          }, Rt, ht);
-        (0, bt.d)(tt.root, Math.round(100 * et.x) / 100, Math.round(100 * et.y) / 100)
+          Vr = Wr.projectWorldPosToViewport(rr.target),
+          Rr = null !== Vr && void 0 !== Vr ? Vr : Wr.projectWorldPosToScreenPos(rr.target),
+          gr = (0, dr.b)({
+            x: Rr.x,
+            y: Rr.y,
+            text: Vr
+          }, xr, or);
+        (0, Zr.d)(rr.root, Math.round(100 * gr.x) / 100, Math.round(100 * gr.y) / 100)
       }
-      pp(tt, pt) {
-        if (null === pt) return void(null !== tt.metres && (tt.metres = null, tt.LO.textContent = ""));
-        const ht = Date.now();
-        (null === tt.metres || (0, Lt.c)(pt, tt.metres, tt.metresShownAt)) && (tt.metres = Math.round(pt), tt.metresShownAt = ht, tt.LO.textContent = (0, Rt.w)(At.f.get().getCurrentLanguageCode(), this.distanceKey, {
-          LO: String(tt.metres)
+      uo(rr, Wr) {
+        if (null === Wr) return void(null !== rr.metres && (rr.metres = null, rr.QS.textContent = ""));
+        const or = Date.now();
+        (null === rr.metres || (0, mr.d)(Wr, rr.metres, rr.metresShownAt)) && (rr.metres = Math.round(Wr), rr.metresShownAt = or, rr.QS.textContent = (0, xr.s)(Vr.h.get().getCurrentLanguageCode(), this.distanceKey, {
+          QS: String(rr.metres)
         }))
       }
-      mount(tt) {
-        const pt = {
-            root: tt,
-            LO: tt.querySelector(`.${this.classes.LO}`),
+      mount(rr) {
+        const Wr = {
+            root: rr,
+            QS: rr.querySelector(`.${this.classes.QS}`),
             halfSize: {
               width: 0,
               height: 0
@@ -456,36 +314,36 @@ export const modules = {
             metresShownAt: 0,
             stopObserving: () => {}
           },
-          ht = tt.querySelector(`.${this.classes.labels}`),
-          Lt = new ResizeObserver((() => {
-            pt.halfSize = {
-              width: Math.max(tt.offsetWidth, ht.offsetWidth) / 2,
-              height: tt.offsetHeight / 2
-            }, pt.labelsBelow = ht.offsetTop + ht.offsetHeight - tt.offsetHeight, this.place(pt)
+          or = rr.querySelector(`.${this.classes.labels}`),
+          mr = new ResizeObserver((() => {
+            Wr.halfSize = {
+              width: Math.max(rr.offsetWidth, or.offsetWidth) / 2,
+              height: rr.offsetHeight / 2
+            }, Wr.labelsBelow = or.offsetTop + or.offsetHeight - rr.offsetHeight, this.place(Wr)
           }));
-        return Lt.observe(tt, {
+        return mr.observe(rr, {
           box: "border-box"
-        }), Lt.observe(ht, {
+        }), mr.observe(or, {
           box: "border-box"
-        }), pt.stopObserving = () => {
-          Lt.disconnect()
-        }, pt
+        }), Wr.stopObserving = () => {
+          mr.disconnect()
+        }, Wr
       }
     }
   },
-  43905: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      default: () => kp
+  64283: (rr, Wr, or) => {
+    or.r(Wr), or.d(Wr, {
+      default: () => gW
     });
-    const Lt = ["skin", "head", "body", "legs", "shoes", "eyebrows", "eyes", "hat", "back", "hands"];
-    var Rt = ht(64),
-      At = ht(3981),
-      bt = ht(43910),
-      Ut = ht(41157),
-      Gt = ht(40813),
-      et = ht(2169),
-      kt = ht(26);
-    const mt = {
+    const mr = ["skin", "head", "body", "legs", "shoes", "eyebrows", "eyes", "hat", "back", "hands"];
+    var xr = or(68),
+      Vr = or(3976),
+      Zr = or(64287),
+      dr = or(41100),
+      Rr = or(40527),
+      gr = or(2083),
+      Xr = or(25);
+    const nr = {
       M1911: "pistol",
       Deagle: "pistol",
       "Block-19": "pistol",
@@ -511,187 +369,187 @@ export const modules = {
       "Splash Instant Healing Potion": "throwable",
       Snowdash: "throwable"
     };
-    const Tt = 32;
+    const Sr = 32;
 
-    function Ot(tt, pt, ht, Lt) {
+    function Er(rr, Wr, or, mr) {
       return {
         tag: "line",
         attrs: {
-          x1: tt,
-          y1: pt,
-          x2: ht,
-          y2: Lt,
+          x1: rr,
+          y1: Wr,
+          x2: or,
+          y2: mr,
           "stroke-width": arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 2
         }
       }
     }
 
-    function rt(tt) {
+    function Br(rr) {
       return {
         tag: "circle",
         attrs: {
-          cx: Tt,
-          cy: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Tt,
-          r: tt,
+          cx: Sr,
+          cy: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Sr,
+          r: rr,
           class: "Fill"
         }
       }
     }
 
-    function ft(tt, pt) {
+    function Nr(rr, Wr) {
       return {
         tag: "path",
         attrs: {
-          d: tt,
-          "stroke-width": pt
+          d: rr,
+          "stroke-width": Wr
         }
       }
     }
 
-    function Kt(tt, pt, ht) {
+    function Ur(rr, Wr, or) {
       return {
         tag: "circle",
         attrs: {
-          cx: Tt,
-          cy: Tt,
-          r: tt,
-          "stroke-width": pt,
-          class: ht
+          cx: Sr,
+          cy: Sr,
+          r: rr,
+          "stroke-width": Wr,
+          class: or
         }
       }
     }
 
-    function it(tt, pt, ht) {
+    function zr(rr, Wr, or) {
       return {
         tag: "text",
         attrs: {
-          x: tt,
-          y: pt,
+          x: rr,
+          y: Wr,
           class: "Fill Label"
         },
-        text: ht
+        text: or
       }
     }
-    const qt = {
-      pistol: tt => [Ot(Tt, Tt - tt - 5, Tt, Tt - tt), Ot(Tt - tt - 5, Tt, Tt - tt, Tt), Ot(Tt + tt, Tt, Tt + tt + 5, Tt), rt(1.4)],
-      rifle: tt => [Ot(Tt, Tt - tt - 8, Tt, Tt - tt), Ot(Tt, Tt + tt, Tt, Tt + tt + 8), Ot(Tt - tt - 8, Tt, Tt - tt, Tt), Ot(Tt + tt, Tt, Tt + tt + 8, Tt), rt(1)],
-      smg: tt => {
-        const pt = Math.PI / 2,
-          ht = [];
-        for (let bt = 0; bt < 4; bt++) ht.push((Rt = bt * pt + .35, At = (bt + 1) * pt - .35, ft(`M${Tt+(Lt=6+tt)*Math.cos(Rt)} ${Tt+Lt*Math.sin(Rt)} A${Lt} ${Lt} 0 0 1 ${Tt+Lt*Math.cos(At)} ${Tt+Lt*Math.sin(At)}`, 2)));
-        var Lt, Rt, At;
-        return [...ht, rt(1.4)]
+    const Dr = {
+      pistol: rr => [Er(Sr, Sr - rr - 5, Sr, Sr - rr), Er(Sr - rr - 5, Sr, Sr - rr, Sr), Er(Sr + rr, Sr, Sr + rr + 5, Sr), Br(1.4)],
+      rifle: rr => [Er(Sr, Sr - rr - 8, Sr, Sr - rr), Er(Sr, Sr + rr, Sr, Sr + rr + 8), Er(Sr - rr - 8, Sr, Sr - rr, Sr), Er(Sr + rr, Sr, Sr + rr + 8, Sr), Br(1)],
+      smg: rr => {
+        const Wr = Math.PI / 2,
+          or = [];
+        for (let Zr = 0; Zr < 4; Zr++) or.push((xr = Zr * Wr + .35, Vr = (Zr + 1) * Wr - .35, Nr(`M${Sr+(mr=6+rr)*Math.cos(xr)} ${Sr+mr*Math.sin(xr)} A${mr} ${mr} 0 0 1 ${Sr+mr*Math.cos(Vr)} ${Sr+mr*Math.sin(Vr)}`, 2)));
+        var mr, xr, Vr;
+        return [...or, Br(1.4)]
       },
-      shotgun: tt => [Kt(tt, 3, "Ring Outline"), Kt(tt, 1.5, "Ring")],
-      marksman: tt => [ft(`M${26-tt/2} ${39+tt/2} L32 33 L${38+tt/2} ${39+tt/2}`, 2), Ot(14 - tt, Tt, 24 - tt, Tt, 1.5), Ot(40 + tt, Tt, 50 + tt, Tt, 1.5), Ot(14 - tt, 30, 14 - tt, 34, 1.5), Ot(50 + tt, 30, 50 + tt, 34, 1.5)],
-      machineGun: tt => {
-        const pt = 10 + tt,
-          ht = [];
-        for (const [Lt, Rt] of [
+      shotgun: rr => [Ur(rr, 3, "Ring Outline"), Ur(rr, 1.5, "Ring")],
+      marksman: rr => [Nr(`M${26-rr/2} ${39+rr/2} L32 33 L${38+rr/2} ${39+rr/2}`, 2), Er(14 - rr, Sr, 24 - rr, Sr, 1.5), Er(40 + rr, Sr, 50 + rr, Sr, 1.5), Er(14 - rr, 30, 14 - rr, 34, 1.5), Er(50 + rr, 30, 50 + rr, 34, 1.5)],
+      machineGun: rr => {
+        const Wr = 10 + rr,
+          or = [];
+        for (const [mr, xr] of [
             [-1, -1],
             [1, -1],
             [-1, 1],
             [1, 1]
-          ]) ht.push(ft(`M${Tt+Lt*pt} ${Tt+Rt*(pt-5)} L${Tt+Lt*pt} ${Tt+Rt*pt} L${Tt+Lt*(pt-5)} ${Tt+Rt*pt}`, 2));
-        return [...ht, Ot(Tt, 28, Tt, 36, 1.5), Ot(28, Tt, 36, Tt, 1.5)]
+          ]) or.push(Nr(`M${Sr+mr*Wr} ${Sr+xr*(Wr-5)} L${Sr+mr*Wr} ${Sr+xr*Wr} L${Sr+mr*(Wr-5)} ${Sr+xr*Wr}`, 2));
+        return [...or, Er(Sr, 28, Sr, 36, 1.5), Er(28, Sr, 36, Sr, 1.5)]
       },
-      launcher: () => [Ot(14, 30, 50, 30, 1.5), Ot(Tt, 24, Tt, 52, 1.5), Ot(28, 38, 36, 38, 1.5), Ot(29, 44, 35, 44, 1.5), Ot(30, 50, 34, 50, 1.5), it(38, 40, "100"), it(37, 46, "200"), rt(1.4, 30)],
-      melee: () => [ft("M32 26 L38 32 L32 38 L26 32 Z", 1.5), rt(1.2)],
-      throwable: () => [rt(1.6)]
+      launcher: () => [Er(14, 30, 50, 30, 1.5), Er(Sr, 24, Sr, 52, 1.5), Er(28, 38, 36, 38, 1.5), Er(29, 44, 35, 44, 1.5), Er(30, 50, 34, 50, 1.5), zr(38, 40, "100"), zr(37, 46, "200"), Br(1.4, 30)],
+      melee: () => [Nr("M32 26 L38 32 L32 38 L26 32 Z", 1.5), Br(1.2)],
+      throwable: () => [Br(1.6)]
     };
 
-    function ot(tt) {
+    function pr(rr) {
       let {
-        tag: pt,
-        attrs: ht,
-        text: Lt
-      } = tt, Rt = `<${pt}`;
-      for (const [At, bt] of Object.entries(ht)) Rt += ` ${At}="${bt}"`;
-      return void 0 === Lt ? `${Rt}/>` : `${Rt}>${Lt}</${pt}>`
+        tag: Wr,
+        attrs: or,
+        text: mr
+      } = rr, xr = `<${Wr}`;
+      for (const [Vr, Zr] of Object.entries(or)) xr += ` ${Vr}="${Zr}"`;
+      return void 0 === mr ? `${xr}/>` : `${xr}>${mr}</${Wr}>`
     }
-    class It {
-      constructor(tt, pt) {
-        this.api = tt, this.localPlayerId = pt, this.element = null, this.drawnFamily = null, this.shapes = [], this.drawnGap = 0, this.coneDrawn = !1, this.drawnVisible = null, this.drawnPressed = null, this.shownRadius = 0, this.ownsCrosshair = !1, this.enabled = !0, this.sniperOverlay = !1, this.mouseDown = !1, this.gapPerVh = 0, this.tokens = void 0, this.bindElement = tt => {
-          this.element = tt, this.drawnFamily = null, this.drawnVisible = null, this.drawnPressed = null, tt && !this.enabled && (tt.style.display = "none")
+    class Kr {
+      constructor(rr, Wr) {
+        this.api = rr, this.localPlayerId = Wr, this.element = null, this.drawnFamily = null, this.shapes = [], this.drawnGap = 0, this.coneDrawn = !1, this.drawnVisible = null, this.drawnPressed = null, this.shownRadius = 0, this.ownsCrosshair = !1, this.enabled = !0, this.sniperOverlay = !1, this.mouseDown = !1, this.gapPerVh = 0, this.tokens = void 0, this.bindElement = rr => {
+          this.element = rr, this.drawnFamily = null, this.drawnVisible = null, this.drawnPressed = null, rr && !this.enabled && (rr.style.display = "none")
         }, this.measure = () => {
-          this.gapPerVh = window.innerHeight / 100 * (64 / (4 * (0, et.getRemInPx)()))
-        }, this.tokens = [kt.m.subscribe("aimingOverlay", (tt => {
-          this.sniperOverlay = "sniper" === tt
-        })), kt.m.subscribe("mouseState", (tt => {
+          this.gapPerVh = window.innerHeight / 100 * (64 / (4 * (0, gr.getRemInPx)()))
+        }, this.tokens = [Xr.l.subscribe("aimingOverlay", (rr => {
+          this.sniperOverlay = "sniper" === rr
+        })), Xr.l.subscribe("mouseState", (rr => {
           let {
-            isDown: pt
-          } = tt;
-          this.mouseDown = pt
+            isDown: Wr
+          } = rr;
+          this.mouseDown = Wr
         }))], window.addEventListener("resize", this.measure), this.measure()
       }
-      RD(tt) {
-        tt !== this.enabled && (this.enabled = tt, this.drawnVisible = null, tt || (this.setOwnsCrosshair(!1), this.element && (this.element.style.display = "none")))
+      YF(rr) {
+        rr !== this.enabled && (this.enabled = rr, this.drawnVisible = null, rr || (this.setOwnsCrosshair(!1), this.element && (this.element.style.display = "none")))
       }
-      frame(tt, pt) {
-        var ht, Lt;
+      frame(rr, Wr) {
+        var or, mr;
         if (!this.enabled) return;
         const {
-          api: Rt
-        } = this, At = Rt.isAlive(this.localPlayerId) && null !== (ht = null === (Lt = Rt.oAt(this.localPlayerId)) || void 0 === Lt ? void 0 : Lt.name) && void 0 !== ht ? ht : null, bt = (Ut = At) && mt[Ut] || null;
-        var Ut;
-        if (this.setOwnsCrosshair(null !== bt), !this.element) return;
-        const Gt = Rt.getHeldGunInaccuracy(),
-          et = null !== Gt,
-          kt = null !== bt && !this.sniperOverlay && Rt.isCrosshairShown();
-        if (kt !== this.drawnVisible && (this.drawnVisible = kt, this.element.style.display = kt ? "block" : "none"), !kt) return;
-        const Tt = et ? function(tt) {
-            return "launcher" === tt || "melee" === tt || "throwable" === tt ? "none" : "shotgun" === tt ? "cone" : "offset"
-          }(bt) : "none",
-          Ot = null !== Gt && void 0 !== Gt ? Gt : 0;
-        "cone" === Tt ? this.drawCone(bt, this.coneRadiusVh(Ot, pt) * this.gapPerVh, tt) : (this.coneDrawn = !1, this.draw(bt, "none" === Tt ? 2 : this.offsetGap(Ot)));
-        const rt = !et && this.mouseDown;
-        rt !== this.drawnPressed && (this.drawnPressed = rt, this.element.classList.toggle("Pressed", rt))
+          api: xr
+        } = this, Vr = xr.isAlive(this.localPlayerId) && null !== (or = null === (mr = xr.iH(this.localPlayerId)) || void 0 === mr ? void 0 : mr.name) && void 0 !== or ? or : null, Zr = (dr = Vr) && nr[dr] || null;
+        var dr;
+        if (this.setOwnsCrosshair(null !== Zr), !this.element) return;
+        const Rr = xr.getHeldGunInaccuracy(),
+          gr = null !== Rr,
+          Xr = null !== Zr && !this.sniperOverlay && xr.isCrosshairShown();
+        if (Xr !== this.drawnVisible && (this.drawnVisible = Xr, this.element.style.display = Xr ? "block" : "none"), !Xr) return;
+        const Sr = gr ? function(rr) {
+            return "launcher" === rr || "melee" === rr || "throwable" === rr ? "none" : "shotgun" === rr ? "cone" : "offset"
+          }(Zr) : "none",
+          Er = null !== Rr && void 0 !== Rr ? Rr : 0;
+        "cone" === Sr ? this.drawCone(Zr, this.coneRadiusVh(Er, Wr) * this.gapPerVh, rr) : (this.coneDrawn = !1, this.draw(Zr, "none" === Sr ? 2 : this.offsetGap(Er)));
+        const Br = !gr && this.mouseDown;
+        Br !== this.drawnPressed && (this.drawnPressed = Br, this.element.classList.toggle("Pressed", Br))
       }
       dispose() {
-        for (const tt of this.tokens) kt.m.unsubscribe(tt);
+        for (const rr of this.tokens) Xr.l.unsubscribe(rr);
         window.removeEventListener("resize", this.measure), this.setOwnsCrosshair(!1)
       }
-      draw(tt, pt) {
-        var ht, Lt;
-        tt !== this.drawnFamily ? (this.drawnFamily = tt, this.drawnGap = pt, this.element.innerHTML = function(tt, pt) {
-          return `<svg viewBox="0 0 64 64">${qt[tt](pt).map(ot).join("")}</svg>`
-        }(tt, pt), this.shapes = Array.from(null !== (ht = null === (Lt = this.element.firstElementChild) || void 0 === Lt ? void 0 : Lt.children) && void 0 !== ht ? ht : [])) : pt !== this.drawnGap && (this.drawnGap = pt, function(tt, pt, ht) {
-          const Lt = qt[pt](ht);
-          for (let Rt = 0; Rt < Lt.length; Rt++)
-            for (const [pt, ht] of Object.entries(Lt[Rt].attrs)) {
-              const Lt = String(ht);
-              tt[Rt].getAttribute(pt) !== Lt && tt[Rt].setAttribute(pt, Lt)
+      draw(rr, Wr) {
+        var or, mr;
+        rr !== this.drawnFamily ? (this.drawnFamily = rr, this.drawnGap = Wr, this.element.innerHTML = function(rr, Wr) {
+          return `<svg viewBox="0 0 64 64">${Dr[rr](Wr).map(pr).join("")}</svg>`
+        }(rr, Wr), this.shapes = Array.from(null !== (or = null === (mr = this.element.firstElementChild) || void 0 === mr ? void 0 : mr.children) && void 0 !== or ? or : [])) : Wr !== this.drawnGap && (this.drawnGap = Wr, function(rr, Wr, or) {
+          const mr = Dr[Wr](or);
+          for (let xr = 0; xr < mr.length; xr++)
+            for (const [Wr, or] of Object.entries(mr[xr].attrs)) {
+              const mr = String(or);
+              rr[xr].getAttribute(Wr) !== mr && rr[xr].setAttribute(Wr, mr)
             }
-        }(this.shapes, tt, pt))
+        }(this.shapes, rr, Wr))
       }
-      drawCone(tt, pt, ht) {
-        tt === this.drawnFamily && this.coneDrawn ? this.shownRadius += (pt - this.shownRadius) * (1 - Math.exp(-ht / 80)) : this.shownRadius = pt, this.coneDrawn = !0, this.draw(tt, Math.round(4 * this.shownRadius) / 4)
+      drawCone(rr, Wr, or) {
+        rr === this.drawnFamily && this.coneDrawn ? this.shownRadius += (Wr - this.shownRadius) * (1 - Math.exp(-or / 80)) : this.shownRadius = Wr, this.coneDrawn = !0, this.draw(rr, Math.round(4 * this.shownRadius) / 4)
       }
-      coneRadiusVh(tt, pt) {
-        if (!(pt > 0)) return 1;
-        const ht = tt * Ut.i / 2;
-        return Math.max(50 * Math.tan(ht) / pt, 1)
+      coneRadiusVh(rr, Wr) {
+        if (!(Wr > 0)) return 1;
+        const or = rr * dr.h / 2;
+        return Math.max(50 * Math.tan(or) / Wr, 1)
       }
-      offsetGap(tt) {
-        const pt = 2 + ((0, Gt.f)(tt) - 1) * this.gapPerVh;
-        return Math.min(24, Math.round(2 * pt) / 2)
+      offsetGap(rr) {
+        const Wr = 2 + ((0, Rr.d)(rr) - 1) * this.gapPerVh;
+        return Math.min(24, Math.round(2 * Wr) / 2)
       }
-      setOwnsCrosshair(tt) {
-        tt !== this.ownsCrosshair && (this.ownsCrosshair = tt, document.body.classList.toggle("FrontlineCustomCrosshair", tt))
+      setOwnsCrosshair(rr) {
+        rr !== this.ownsCrosshair && (this.ownsCrosshair = rr, document.body.classList.toggle("FrontlineCustomCrosshair", rr))
       }
     }
-    var Qt = ht(1330),
-      Yt = ht.n(Qt),
-      Bt = ht(40774),
-      Dt = ht(37614),
-      Mt = ht(1418),
-      Ct = ht(1760),
-      jt = ht(40803),
-      lt = ht(43914),
-      Xt = ht(43669);
-    const st = "frontlineHudChanged",
-      dt = "frontlineScoreboardChanged";
-    class Wt {
+    var Lr = or(1247),
+      lr = or.n(Lr),
+      Qr = or(40486),
+      Fr = or(37595),
+      ar = or(1329),
+      Cr = or(1725),
+      Ar = or(40518),
+      fr = or(64293),
+      wr = or(63976);
+    const Or = "frontlineHudChanged",
+      kr = "frontlineScoreboardChanged";
+    class hr {
       constructor() {
         this.wire = ["none"], this.scoreboard = {
           wire: ["none"],
@@ -704,85 +562,85 @@ export const modules = {
       getScoreboard() {
         return this.scoreboard
       }
-      dm(tt) {
-        this.wire = tt, kt.m.bm(st, tt, !0)
+      Tn(rr) {
+        this.wire = rr, Xr.l.Un(Or, rr, !0)
       }
-      receiveScoreboard(tt) {
-        const pt = "scoreboard" === tt[0] ? (0, Xt.e)(tt[5], this.scoreboard.endsAt) : 0;
+      receiveScoreboard(rr) {
+        const Wr = "scoreboard" === rr[0] ? (0, wr.d)(rr[5], this.scoreboard.endsAt) : 0;
         this.scoreboard = {
-          wire: tt,
-          endsAt: pt
-        }, kt.m.bm(dt, this.scoreboard, !0)
+          wire: rr,
+          endsAt: Wr
+        }, Xr.l.Un(kr, this.scoreboard, !0)
       }
     }
-    var ut = ht(1504);
-    const Pt = {
+    var cr = or(1425);
+    const br = {
       Red: "frontlineHud:teamRed",
       Blue: "frontlineHud:teamBlue"
     };
 
-    function gt(tt) {
+    function Gr(rr) {
       let {
-        className: pt,
-        point: ht
-      } = tt;
-      const [Lt, Rt, At, bt, Ut, Gt] = ht;
-      return (0, ut.jsxs)("div", {
-        className: Yt()(pt, `Owner-${Rt||"None"}`, `Leader-${bt||"None"}`, {
-          Contested: Ut,
-          Here: Gt
+        className: Wr,
+        point: or
+      } = rr;
+      const [mr, xr, Vr, Zr, dr, Rr] = or;
+      return (0, cr.jsxs)("div", {
+        className: lr()(Wr, `Owner-${xr||"None"}`, `Leader-${Zr||"None"}`, {
+          Contested: dr,
+          Here: Rr
         }),
-        children: [(0, ut.jsx)("span", {
+        children: [(0, cr.jsx)("span", {
           className: "FrontlinePointLetter",
-          children: Lt
-        }), (0, ut.jsx)("i", {
+          children: mr
+        }), (0, cr.jsx)("i", {
           className: "FrontlinePointFill",
           style: {
-            width: `${At}%`
+            width: `${Vr}%`
           }
         })]
       })
     }
-    const Ft = (0, Rt.memo)((function(tt) {
+    const tr = (0, xr.memo)((function(rr) {
         let {
-          points: pt,
-          markers: ht
-        } = tt;
+          points: Wr,
+          markers: or
+        } = rr;
         const {
-          t: Lt
-        } = (0, Mt.A)();
-        return pt ? (0, ut.jsx)("div", {
+          t: mr
+        } = (0, ar.v)();
+        return Wr ? (0, cr.jsx)("div", {
           className: "FrontlinePointMarkers",
-          children: pt.map((tt => {
-            const [pt, , , , , , , Rt] = tt;
-            return (0, ut.jsxs)("div", {
-              ref: ht.points.bindMarker(pt),
+          children: Wr.map((rr => {
+            const [Wr, , , , , , , xr] = rr;
+            return (0, cr.jsxs)("div", {
+              ref: or.points.bindMarker(Wr),
               className: "FrontlinePointMarker",
-              children: [(0, ut.jsx)(gt, {
+              children: [(0, cr.jsx)(Gr, {
                 className: "FrontlinePointMarkerTile",
-                point: tt
-              }), (0, ut.jsxs)("div", {
+                point: rr
+              }), (0, cr.jsxs)("div", {
                 className: "FrontlinePointMarkerLabels",
-                children: [Rt && (0, ut.jsx)("span", {
-                  className: Yt()("FrontlinePointMarkerHomeTurf", `Team-${Rt}`),
-                  children: Lt("frontlineHud:homeTurf", {
-                    team: Lt(Pt[Rt])
+                children: [xr && (0, cr.jsx)("span", {
+                  className: lr()("FrontlinePointMarkerHomeTurf", `Team-${xr}`),
+                  children: mr("frontlineHud:homeTurf", {
+                    team: mr(br[xr])
                   })
-                }), (0, ut.jsx)("span", {
+                }), (0, cr.jsx)("span", {
                   className: "FrontlinePointMarkerDistance"
                 })]
               })]
-            }, pt)
+            }, Wr)
           }))
         }) : null
       })),
-      nt = {
+      er = {
         capturing: "frontlineHud:capturing",
         contesting: "frontlineHud:contesting",
         defending: "frontlineHud:defending",
         captured: "frontlineHud:captured"
       },
-      vt = {
+      Ir = {
         captured: "frontlineHud:capturedTag",
         lost: "frontlineHud:lostTag",
         milestone: "frontlineHud:milestoneTag",
@@ -790,252 +648,252 @@ export const modules = {
         reinforcements: "frontlineHud:reinforcementsTag"
       };
 
-    function Zt(tt) {
+    function vr(rr) {
       let {
-        hud: pt,
-        crosshair: ht,
-        damage: Lt,
-        markers: Rt
-      } = tt;
-      const At = (0, Ct.i)(st, pt.getWire()),
-        bt = (0, Ct.i)(dt, pt.getScoreboard());
-      return (0, ut.jsxs)(ut.Fragment, {
-        children: [(0, ut.jsx)(lt.b, {
-          controller: Lt
-        }), (0, ut.jsx)(Ft, {
-          points: "scoreboard" === bt.wire[0] ? bt.wire[6] : null,
-          markers: Rt
-        }), (0, ut.jsx)(Nt, {
-          view: bt
-        }), (0, ut.jsx)("div", {
+        hud: Wr,
+        crosshair: or,
+        damage: mr,
+        markers: xr
+      } = rr;
+      const Vr = (0, Cr.i)(Or, Wr.getWire()),
+        Zr = (0, Cr.i)(kr, Wr.getScoreboard());
+      return (0, cr.jsxs)(cr.Fragment, {
+        children: [(0, cr.jsx)(fr.e, {
+          controller: mr
+        }), (0, cr.jsx)(tr, {
+          points: "scoreboard" === Zr.wire[0] ? Zr.wire[6] : null,
+          markers: xr
+        }), (0, cr.jsx)(Jr, {
+          view: Zr
+        }), (0, cr.jsx)("div", {
           className: "FrontlineReticle",
-          ref: ht.bindElement
-        }), (0, ut.jsx)(Bt.i, {
-          children: (0, ut.jsx)(yt, {
-            wire: At
+          ref: or.bindElement
+        }), (0, cr.jsx)(Qr.d, {
+          children: (0, cr.jsx)(Mr, {
+            wire: Vr
           })
         })]
       })
     }
-    const yt = (0, Rt.memo)((function(tt) {
+    const Mr = (0, xr.memo)((function(rr) {
         let {
-          wire: pt
-        } = tt;
+          wire: Wr
+        } = rr;
         const {
-          t: ht
-        } = (0, Mt.A)();
-        if ("capture" === pt[0]) {
-          const [, tt, Lt, Rt, At, bt, Ut] = pt, Gt = Math.round(Rt / 100 * 24);
-          return (0, ut.jsxs)("div", {
-            className: Yt()("FrontlinePlate", `Status-${Lt}`, `Leader-${At||"None"}`),
-            children: [(0, ut.jsx)(Vt, {}), (0, ut.jsxs)("div", {
+          t: or
+        } = (0, ar.v)();
+        if ("capture" === Wr[0]) {
+          const [, rr, mr, xr, Vr, Zr, dr] = Wr, Rr = Math.round(xr / 100 * 24);
+          return (0, cr.jsxs)("div", {
+            className: lr()("FrontlinePlate", `Status-${mr}`, `Leader-${Vr||"None"}`),
+            children: [(0, cr.jsx)(Tr, {}), (0, cr.jsxs)("div", {
               className: "FrontlinePlateRow",
-              children: [(0, ut.jsx)("span", {
+              children: [(0, cr.jsx)("span", {
                 className: "FrontlineObjective",
-                children: tt
-              }), (0, ut.jsxs)("div", {
+                children: rr
+              }), (0, cr.jsxs)("div", {
                 className: "FrontlinePlateMiddle",
-                children: [(0, ut.jsx)("div", {
+                children: [(0, cr.jsx)("div", {
                   className: "FrontlinePlateMeta",
-                  children: ht("frontlineHud:objective", {
-                    point: tt,
-                    friendly: bt,
-                    enemy: Ut
+                  children: or("frontlineHud:objective", {
+                    point: rr,
+                    friendly: Zr,
+                    enemy: dr
                   })
-                }), (0, ut.jsx)("div", {
+                }), (0, cr.jsx)("div", {
                   className: "FrontlinePlateStatus",
-                  children: ht(nt[Lt])
+                  children: or(er[mr])
                 })]
-              }), (0, ut.jsxs)("span", {
+              }), (0, cr.jsxs)("span", {
                 className: "FrontlinePercent",
-                children: [String(Rt).padStart(3, "0"), (0, ut.jsx)("small", {
+                children: [String(xr).padStart(3, "0"), (0, cr.jsx)("small", {
                   children: "%"
                 })]
               })]
-            }), (0, ut.jsx)(xt, {
+            }), (0, cr.jsx)(Hr, {
               segments: 24,
-              lit: Gt
+              lit: Rr
             })]
           })
         }
-        if ("alert" === pt[0]) {
-          const [, tt, Lt, Rt] = pt;
-          return (0, ut.jsxs)("div", {
-            className: Yt()("FrontlinePlate", "FrontlineAlert", `Tone-${Rt}`),
-            children: [(0, ut.jsx)(Vt, {}), (0, ut.jsx)("div", {
+        if ("alert" === Wr[0]) {
+          const [, rr, mr, xr] = Wr;
+          return (0, cr.jsxs)("div", {
+            className: lr()("FrontlinePlate", "FrontlineAlert", `Tone-${xr}`),
+            children: [(0, cr.jsx)(Tr, {}), (0, cr.jsx)("div", {
               className: "FrontlinePlateMeta",
-              children: ht(vt[tt])
-            }), (0, ut.jsx)("div", {
+              children: or(Ir[rr])
+            }), (0, cr.jsx)("div", {
               className: "FrontlinePlateStatus",
-              children: Lt
+              children: mr
             })]
           })
         }
         return null
       })),
-      Nt = (0, Rt.memo)((function(tt) {
+      Jr = (0, xr.memo)((function(rr) {
         let {
-          view: pt
-        } = tt;
+          view: Wr
+        } = rr;
         const {
-          t: ht
-        } = (0, Mt.A)(), Lt = (0, Rt.useRef)(null), At = function(tt, pt) {
-          const [ht, Lt] = (0, Rt.useState)(!1);
-          return (0, Rt.useLayoutEffect)((() => {
-            const pt = tt.current;
-            if (!pt) return;
-            const ht = document.querySelector(`.${Dt.f}`),
-              Rt = document.querySelector(`.${Dt.i}`),
-              At = () => {
-                var tt;
-                const At = pt.querySelector(".FrontlineTeamTrack"),
-                  bt = (0, et.getRemInPx)(),
-                  Ut = pt.getBoundingClientRect().width - 2 * (null !== (tt = null === At || void 0 === At ? void 0 : At.getBoundingClientRect().width) && void 0 !== tt ? tt : 0),
-                  Gt = window.innerWidth / 2,
-                  kt = ht ? ht.getBoundingClientRect().right : 0,
-                  mt = Rt ? Rt.getBoundingClientRect().left : window.innerWidth,
-                  Tt = Math.min(Gt - kt, mt - Gt) - Dt.c - Ut / 2,
-                  Ot = Tt < 6 * bt,
-                  rt = Ot ? (window.innerWidth - Ut) / 2 - Dt.c : Tt;
-                pt.style.setProperty("--frontlineTrackWidth", `${Math.max(0,Math.floor(Math.min(rt,14*bt)))}px`), Lt(Ot)
+          t: or
+        } = (0, ar.v)(), mr = (0, xr.useRef)(null), Vr = function(rr, Wr) {
+          const [or, mr] = (0, xr.useState)(!1);
+          return (0, xr.useLayoutEffect)((() => {
+            const Wr = rr.current;
+            if (!Wr) return;
+            const or = document.querySelector(`.${Fr.q}`),
+              xr = document.querySelector(`.${Fr.r}`),
+              Vr = () => {
+                var rr;
+                const Vr = Wr.querySelector(".FrontlineTeamTrack"),
+                  Zr = (0, gr.getRemInPx)(),
+                  dr = Wr.getBoundingClientRect().width - 2 * (null !== (rr = null === Vr || void 0 === Vr ? void 0 : Vr.getBoundingClientRect().width) && void 0 !== rr ? rr : 0),
+                  Rr = window.innerWidth / 2,
+                  Xr = or ? or.getBoundingClientRect().right : 0,
+                  nr = xr ? xr.getBoundingClientRect().left : window.innerWidth,
+                  Sr = Math.min(Rr - Xr, nr - Rr) - Fr.p - dr / 2,
+                  Er = Sr < 6 * Zr,
+                  Br = Er ? (window.innerWidth - dr) / 2 - Fr.p : Sr;
+                Wr.style.setProperty("--frontlineTrackWidth", `${Math.max(0,Math.floor(Math.min(Br,14*Zr)))}px`), mr(Er)
               };
-            At();
-            const bt = new ResizeObserver(At);
-            for (const tt of [pt, ht, Rt]) tt && bt.observe(tt);
-            return window.addEventListener("resize", At), () => {
-              bt.disconnect(), window.removeEventListener("resize", At)
+            Vr();
+            const Zr = new ResizeObserver(Vr);
+            for (const rr of [Wr, or, xr]) rr && Zr.observe(rr);
+            return window.addEventListener("resize", Vr), () => {
+              Zr.disconnect(), window.removeEventListener("resize", Vr)
             }
-          }), [tt, pt]), ht
-        }(Lt, "scoreboard" === pt.wire[0]);
-        if ("scoreboard" !== pt.wire[0]) return null;
-        const [, bt, Ut, Gt, kt, , mt] = pt.wire, Tt = "Red" === bt ? "Blue" : "Red";
-        return (0, ut.jsxs)("div", {
-          className: Yt()("FrontlineScoreboardContainer", {
-            Below: At
+          }), [rr, Wr]), or
+        }(mr, "scoreboard" === Wr.wire[0]);
+        if ("scoreboard" !== Wr.wire[0]) return null;
+        const [, Zr, dr, Rr, Xr, , nr] = Wr.wire, Sr = "Red" === Zr ? "Blue" : "Red";
+        return (0, cr.jsxs)("div", {
+          className: lr()("FrontlineScoreboardContainer", {
+            Below: Vr
           }),
-          children: [(0, ut.jsxs)("div", {
-            ref: Lt,
+          children: [(0, cr.jsxs)("div", {
+            ref: mr,
             className: "FrontlineScoreboard",
-            children: [(0, ut.jsx)(Vt, {}), (0, ut.jsx)(wt, {
-              team: bt,
-              tickets: Ut,
-              goal: kt,
+            children: [(0, cr.jsx)(Tr, {}), (0, cr.jsx)(qr, {
+              team: Zr,
+              tickets: dr,
+              goal: Xr,
               side: "Friendly"
-            }), (0, ut.jsx)("div", {
+            }), (0, cr.jsx)("div", {
               className: "FrontlinePoints",
-              children: mt.map((tt => (0, ut.jsx)(gt, {
+              children: nr.map((rr => (0, cr.jsx)(Gr, {
                 className: "FrontlinePoint",
-                point: tt
-              }, tt[0])))
-            }), (0, ut.jsx)(wt, {
-              team: Tt,
-              tickets: Gt,
-              goal: kt,
+                point: rr
+              }, rr[0])))
+            }), (0, cr.jsx)(qr, {
+              team: Sr,
+              tickets: Rr,
+              goal: Xr,
               side: "Enemy"
             })]
-          }), (0, ut.jsxs)("div", {
+          }), (0, cr.jsxs)("div", {
             className: "FrontlineClockTab",
-            children: [(0, ut.jsx)(Ht, {
-              endsAt: pt.endsAt
-            }), (0, ut.jsx)("div", {
+            children: [(0, cr.jsx)(ur, {
+              endsAt: Wr.endsAt
+            }), (0, cr.jsx)("div", {
               className: "FrontlinePlateMeta",
-              children: ht("frontlineHud:ticketGoal", {
-                goal: kt
+              children: or("frontlineHud:ticketGoal", {
+                goal: Xr
               })
             })]
           })]
         })
       }));
 
-    function wt(tt) {
+    function qr(rr) {
       let {
-        team: pt,
-        tickets: ht,
-        goal: Lt,
-        side: Rt
-      } = tt;
+        team: Wr,
+        tickets: or,
+        goal: mr,
+        side: xr
+      } = rr;
       const {
-        t: At
-      } = (0, Mt.A)(), bt = String(ht).padStart(3, "0"), Ut = bt.search(/[1-9]/), Gt = -1 === Ut ? bt : bt.slice(0, Ut), et = Math.min(20, Math.floor(ht / Lt * 20));
-      return (0, ut.jsxs)("div", {
-        className: Yt()("FrontlineTeamScore", Rt, `Team-${pt}`),
-        children: [(0, ut.jsxs)("div", {
+        t: Vr
+      } = (0, ar.v)(), Zr = String(or).padStart(3, "0"), dr = Zr.search(/[1-9]/), Rr = -1 === dr ? Zr : Zr.slice(0, dr), gr = Math.min(20, Math.floor(or / mr * 20));
+      return (0, cr.jsxs)("div", {
+        className: lr()("FrontlineTeamScore", xr, `Team-${Wr}`),
+        children: [(0, cr.jsxs)("div", {
           className: "FrontlineTickets",
-          children: [(0, ut.jsx)("span", {
+          children: [(0, cr.jsx)("span", {
             className: "Lead",
-            children: Gt
-          }), -1 !== Ut && bt.slice(Ut)]
-        }), (0, ut.jsxs)("div", {
+            children: Rr
+          }), -1 !== dr && Zr.slice(dr)]
+        }), (0, cr.jsxs)("div", {
           className: "FrontlineTeamTrack",
-          children: [(0, ut.jsx)("div", {
+          children: [(0, cr.jsx)("div", {
             className: "FrontlinePlateMeta",
-            children: At(Pt[pt])
-          }), (0, ut.jsx)(xt, {
+            children: Vr(br[Wr])
+          }), (0, cr.jsx)(Hr, {
             segments: 20,
-            lit: et
+            lit: gr
           })]
         })]
       })
     }
 
-    function xt(tt) {
+    function Hr(rr) {
       let {
-        segments: pt,
-        lit: ht
-      } = tt;
-      return (0, ut.jsx)("div", {
+        segments: Wr,
+        lit: or
+      } = rr;
+      return (0, cr.jsx)("div", {
         className: "FrontlineBar",
         children: Array.from({
-          length: pt
-        }, ((tt, pt) => (0, ut.jsx)("i", {
-          className: Yt()({
-            Lit: pt < ht
+          length: Wr
+        }, ((rr, Wr) => (0, cr.jsx)("i", {
+          className: lr()({
+            Lit: Wr < or
           })
-        }, pt)))
+        }, Wr)))
       })
     }
 
-    function Ht(tt) {
+    function ur(rr) {
       let {
-        endsAt: pt
-      } = tt;
-      const ht = (0, jt.l)(pt);
-      return (0, ut.jsx)("div", {
-        className: Yt()("FrontlineClock", {
-          Urgent: ht <= 60
+        endsAt: Wr
+      } = rr;
+      const or = (0, Ar.i)(Wr);
+      return (0, cr.jsx)("div", {
+        className: lr()("FrontlineClock", {
+          Urgent: or <= 60
         }),
-        children: (0, jt.e)(ht)
+        children: (0, Ar.d)(or)
       })
     }
 
-    function Vt() {
-      return (0, ut.jsxs)(ut.Fragment, {
-        children: [(0, ut.jsx)("i", {
+    function Tr() {
+      return (0, cr.jsxs)(cr.Fragment, {
+        children: [(0, cr.jsx)("i", {
           className: "FrontlineBracket TopRight"
-        }), (0, ut.jsx)("i", {
+        }), (0, cr.jsx)("i", {
           className: "FrontlineBracket BottomLeft"
         })]
       })
     }
-    var ct = ht(43918);
-    class zt {
-      constructor(tt) {
-        this.hud = tt, this.points = new ct.b({
+    var Yr = or(64295);
+    class sr {
+      constructor(rr) {
+        this.hud = rr, this.points = new Yr.b({
           labels: "FrontlinePointMarkerLabels",
-          LO: "FrontlinePointMarkerDistance"
+          QS: "FrontlinePointMarkerDistance"
         }, "frontlineHud:markerDistance")
       }
-      frame(tt, pt) {
-        this.points.setRender(tt);
-        const ht = this.hud.getScoreboard().wire;
-        if ("scoreboard" === ht[0] && this.points.hasMarkers())
-          for (const [Lt, , , , , , Rt] of ht[6]) Rt && this.points.update(Lt, Rt[0], Rt[1] + 2.5, Rt[2], pt)
+      frame(rr, Wr) {
+        this.points.setRender(rr);
+        const or = this.hud.getScoreboard().wire;
+        if ("scoreboard" === or[0] && this.points.hasMarkers())
+          for (const [mr, , , , , , xr] of or[6]) xr && this.points.update(mr, xr[0], xr[1] + 2.5, xr[2], Wr)
       }
     }
-    var Et = ht(8812),
-      St = ht(4455);
-    const Jt = "frontlineRoundEndChanged";
-    class tp {
+    var yr = or(8644),
+      ir = or(4485);
+    const Pr = "frontlineRoundEndChanged";
+    class jr {
       constructor() {
         this.view = {
           wire: ["none"],
@@ -1046,568 +904,286 @@ export const modules = {
       getView() {
         return this.view
       }
-      dm(tt) {
-        const pt = "roundEnd" === tt[0] ? performance.now() + tt[5] : 0;
+      Tn(rr) {
+        const Wr = "roundEnd" === rr[0] ? performance.now() + rr[5] : 0;
         this.view = {
-          wire: tt,
+          wire: rr,
           key: this.view.key + 1,
-          endsAt: pt
-        }, kt.m.bm(Jt, this.view, !0)
+          endsAt: Wr
+        }, Xr.l.Un(Pr, this.view, !0)
       }
     }
-    var pp = ht(3726);
-    const hp = (0, Rt.lazy)((() => (0, St.b)(Promise.all([ht.e(292), ht.e(255)]).then((() => ht(57930))), (tt => tt.FrontlineMvpLineup)))),
-      Lp = [4800, 4e3, 3200],
-      Rp = [1, 0, 2],
-      Ap = {
+    var rW = or(3732);
+    const WW = (0, xr.lazy)((() => (0, ir.b)(Promise.all([or.e(287), or.e(255)]).then((() => or(66476))), (rr => rr.FrontlineMvpLineup)))),
+      oW = [4800, 4e3, 3200],
+      mW = [1, 0, 2],
+      xW = {
         victory: "frontlineRoundEnd:victory",
         defeat: "frontlineRoundEnd:defeat",
         draw: "frontlineRoundEnd:draw"
       },
-      bp = ["frontlineRoundEnd:mvp", "frontlineRoundEnd:second", "frontlineRoundEnd:third"];
+      VW = ["frontlineRoundEnd:mvp", "frontlineRoundEnd:second", "frontlineRoundEnd:third"];
 
-    function Up(tt) {
+    function ZW(rr) {
       let {
-        controller: pt
-      } = tt;
-      const ht = (0, Ct.i)(Jt, pt.getView()),
-        Lt = (0, jt.i)(ht.endsAt);
-      return "roundEnd" !== ht.wire[0] || 1e3 * Lt < -2e3 ? null : (0, ut.jsx)(Gp, {
-        wire: ht.wire,
-        secondsLeft: Math.max(0, Math.ceil(Lt))
-      }, ht.key)
+        controller: Wr
+      } = rr;
+      const or = (0, Cr.i)(Pr, Wr.getView()),
+        mr = (0, Ar.g)(or.endsAt);
+      return "roundEnd" !== or.wire[0] || 1e3 * mr < -2e3 ? null : (0, cr.jsx)(dW, {
+        wire: or.wire,
+        secondsLeft: Math.max(0, Math.ceil(mr))
+      }, or.key)
     }
-    const Gp = (0, Rt.memo)((function(tt) {
+    const dW = (0, xr.memo)((function(rr) {
       let {
-        wire: pt,
-        secondsLeft: ht
-      } = tt;
+        wire: Wr,
+        secondsLeft: or
+      } = rr;
       const {
-        t: At
-      } = (0, Mt.A)();
-      (0, Rt.useEffect)((() => (0, pp.g)()), []);
-      const [, bt, Ut, Gt, et, , kt, mt] = pt, Tt = (0, Rt.useMemo)((() => Rp.filter((tt => tt < mt.length))), [mt]), Ot = (0, Rt.useMemo)((() => Tt.map((tt => {
-        const [, , , , , pt, ht] = mt[tt];
+        t: Vr
+      } = (0, ar.v)();
+      (0, xr.useEffect)((() => (0, rW.f)()), []);
+      const [, Zr, dr, Rr, gr, , Xr, nr] = Wr, Sr = (0, xr.useMemo)((() => mW.filter((rr => rr < nr.length))), [nr]), Er = (0, xr.useMemo)((() => Sr.map((rr => {
+        const [, , , , , Wr, or] = nr[rr];
         return {
-          cosmetics: Lt.map(((tt, ht) => [tt, pt[ht]])),
-          size: 0 === tt ? 1.15 : .85,
+          cosmetics: mr.map(((rr, or) => [rr, Wr[or]])),
+          size: 0 === rr ? 1.15 : .85,
           heldGun: {
-            name: ht,
-            aimed: 0 === tt
+            name: or,
+            aimed: 0 === rr
           },
-          showAfterMs: Lp[tt]
+          showAfterMs: oW[rr]
         }
-      }))), [mt, Tt]);
-      return (0, ut.jsxs)("div", {
-        className: Yt()("FrontlineRoundEnd", `Result-${bt}`),
+      }))), [nr, Sr]);
+      return (0, cr.jsxs)("div", {
+        className: lr()("FrontlineRoundEnd", `Result-${Zr}`),
         style: {
           "--titleRiseMs": "2600ms"
         },
-        children: [(0, ut.jsx)("div", {
+        children: [(0, cr.jsx)("div", {
           className: "FrontlineRoundEndVeil"
-        }), (0, ut.jsxs)("div", {
+        }), (0, cr.jsxs)("div", {
           className: "FrontlineRoundEndTitle",
-          children: [(0, ut.jsxs)("div", {
+          children: [(0, cr.jsxs)("div", {
             className: "FrontlineRoundEndResult",
-            children: [(0, ut.jsx)("i", {
+            children: [(0, cr.jsx)("i", {
               className: "FrontlineBracket TopLeft"
-            }), (0, ut.jsx)("i", {
+            }), (0, cr.jsx)("i", {
               className: "FrontlineBracket BottomRight"
-            }), (rt = At(Ap[bt]), /\p{Script=Arabic}/u.test(rt) ? [rt] : (0, Et.c)(rt)).map(((tt, pt) => (0, ut.jsx)("span", {
+            }), (Br = Vr(xW[Zr]), /\p{Script=Arabic}/u.test(Br) ? [Br] : (0, yr.e)(Br)).map(((rr, Wr) => (0, cr.jsx)("span", {
               style: {
-                "--letter": pt
+                "--letter": Wr
               },
-              children: tt
-            }, pt)))]
-          }), (0, ut.jsxs)("div", {
+              children: rr
+            }, Wr)))]
+          }), (0, cr.jsxs)("div", {
             className: "FrontlineRoundEndScore",
-            children: [Ut && "victory" === bt && (0, ut.jsx)("span", {
+            children: [dr && "victory" === Zr && (0, cr.jsx)("span", {
               className: "FrontlineRoundEndComeback",
-              children: At("frontlineRoundEnd:comeback")
-            }), (0, ut.jsxs)("span", {
+              children: Vr("frontlineRoundEnd:comeback")
+            }), (0, cr.jsxs)("span", {
               className: "FrontlineRoundEndTickets",
-              children: [(0, ut.jsx)("b", {
+              children: [(0, cr.jsx)("b", {
                 className: "Friendly",
-                children: Gt
-              }), " \u2013 ", (0, ut.jsx)("b", {
+                children: Rr
+              }), " \u2013 ", (0, cr.jsx)("b", {
                 className: "Enemy",
-                children: et
+                children: gr
               })]
             })]
           })]
-        }), Tt.length > 0 && (0, ut.jsxs)("div", {
+        }), Sr.length > 0 && (0, cr.jsxs)("div", {
           className: "FrontlineRoundEndMvps",
           style: {
-            "--columns": Tt.length
+            "--columns": Sr.length
           },
-          children: [(0, ut.jsx)(Rt.Suspense, {
+          children: [(0, cr.jsx)(xr.Suspense, {
             fallback: null,
-            children: (0, ut.jsx)(hp, {
+            children: (0, cr.jsx)(WW, {
               className: "FrontlineRoundEndLineup",
-              players: Ot
+              players: Er
             })
-          }), Tt.map((tt => (0, ut.jsx)(ep, {
-            mvp: mt[tt],
-            place: tt
-          }, tt)))]
-        }), (0, ut.jsx)("div", {
+          }), Sr.map((rr => (0, cr.jsx)(RW, {
+            mvp: nr[rr],
+            place: rr
+          }, rr)))]
+        }), (0, cr.jsx)("div", {
           className: "FrontlineRoundEndNext",
-          children: At("frontlineRoundEnd:nextFront", {
-            map: kt,
-            seconds: String(ht)
+          children: Vr("frontlineRoundEnd:nextFront", {
+            map: Xr,
+            seconds: String(or)
           })
         })]
       });
-      var rt
+      var Br
     }));
 
-    function ep(tt) {
+    function RW(rr) {
       let {
-        mvp: pt,
-        place: ht
-      } = tt;
+        mvp: Wr,
+        place: or
+      } = rr;
       const {
-        t: Lt
-      } = (0, Mt.A)(), [Rt, At, bt, Ut, Gt] = pt, [et, kt] = Lt(function(tt, pt) {
-        return 1 === pt && "damage" !== tt ? `frontlineRoundEnd:${tt}One` : `frontlineRoundEnd:${tt}`
-      }(bt, Ut), {
+        t: mr
+      } = (0, ar.v)(), [xr, Vr, Zr, dr, Rr] = Wr, [gr, Xr] = mr(function(rr, Wr) {
+        return 1 === Wr && "damage" !== rr ? `frontlineRoundEnd:${rr}One` : `frontlineRoundEnd:${rr}`
+      }(Zr, dr), {
         name: "\0",
-        count: Ut.toLocaleString()
+        count: dr.toLocaleString()
       }).split("\0");
-      return (0, ut.jsxs)("div", {
-        className: Yt()("FrontlineMvpCard", `Place-${ht+1}`, `Team-${At}`),
+      return (0, cr.jsxs)("div", {
+        className: lr()("FrontlineMvpCard", `Place-${or+1}`, `Team-${Vr}`),
         style: {
-          "--revealMs": `${Lp[ht]}ms`
+          "--revealMs": `${oW[or]}ms`
         },
-        children: [(0, ut.jsx)("i", {
+        children: [(0, cr.jsx)("i", {
           className: "FrontlineBracket TopRight"
-        }), (0, ut.jsx)("i", {
+        }), (0, cr.jsx)("i", {
           className: "FrontlineBracket BottomLeft"
-        }), (0, ut.jsx)("div", {
+        }), (0, cr.jsx)("div", {
           className: "FrontlineMvpPlace",
-          children: Lt(bp[ht])
-        }), (0, ut.jsxs)("div", {
+          children: mr(VW[or])
+        }), (0, cr.jsxs)("div", {
           className: "FrontlineMvpLine",
-          children: [et, (0, ut.jsx)("span", {
+          children: [gr, (0, cr.jsx)("span", {
             className: "FrontlineMvpName",
-            children: Rt
-          }), kt]
-        }), (0, ut.jsx)("div", {
+            children: xr
+          }), Xr]
+        }), (0, cr.jsx)("div", {
           className: "FrontlineMvpKit",
-          children: Gt
+          children: Rr
         })]
       })
     }
-    const kp = function(tt, pt, ht, Lt) {
+    const gW = function(rr, Wr, or, mr) {
       let {
-        localPlayerId: Ut
-      } = Lt;
-      const Gt = new Wt,
-        et = new tp;
-      let kt = null,
-        mt = null,
-        Tt = null,
-        Ot = null,
-        rt = null,
-        ft = [!1, !1];
-      const Kt = () => {
-        var tt, pt;
-        const [ht, Lt] = ft;
-        null === (tt = mt) || void 0 === tt || tt.RD(!ht), null === (pt = Tt) || void 0 === pt || pt.RD(!Lt)
+        localPlayerId: dr
+      } = mr;
+      const Rr = new hr,
+        gr = new jr;
+      let Xr = null,
+        nr = null,
+        Sr = null,
+        Er = null,
+        Br = null,
+        Nr = [!1, !1];
+      const Ur = () => {
+        var rr, Wr;
+        const [or, mr] = Nr;
+        null === (rr = nr) || void 0 === rr || rr.YF(!or), null === (Wr = Sr) || void 0 === Wr || Wr.YF(!mr)
       };
       return {
-        onCreate: tt => {
-          kt = tt, mt = new It(tt, Ut), Tt = new bt.b(tt, Ut), Ot = new zt(Gt), Kt(), rt = (0, At.L)((0, Rt.createElement)(Rt.Fragment, null, (0, Rt.createElement)(Zt, {
-            hud: Gt,
-            crosshair: mt,
-            damage: Tt,
-            markers: Ot
-          }), (0, Rt.createElement)(Up, {
-            controller: et
+        onCreate: rr => {
+          Xr = rr, nr = new Kr(rr, dr), Sr = new Zr.d(rr, dr), Er = new sr(Rr), Ur(), Br = (0, Vr.P)((0, xr.createElement)(xr.Fragment, null, (0, xr.createElement)(vr, {
+            hud: Rr,
+            crosshair: nr,
+            damage: Sr,
+            markers: Er
+          }), (0, xr.createElement)(ZW, {
+            controller: gr
           })))
         },
         onClose: () => {
-          var tt, pt, ht, Lt;
-          null === (tt = rt) || void 0 === tt || tt(), null === (pt = mt) || void 0 === pt || pt.dispose(), mt = null, null === (ht = Tt) || void 0 === ht || ht.dispose(), Tt = null, null === (Lt = Ot) || void 0 === Lt || Lt.points.dispose(), Ot = null, kt = null
+          var rr, Wr, or, mr;
+          null === (rr = Br) || void 0 === rr || rr(), null === (Wr = nr) || void 0 === Wr || Wr.dispose(), nr = null, null === (or = Sr) || void 0 === or || or.dispose(), Sr = null, null === (mr = Er) || void 0 === mr || mr.points.dispose(), Er = null, Xr = null
         },
-        onAfterRender: (tt, pt) => {
-          var ht, Lt, Rt, At, bt;
-          null === (ht = mt) || void 0 === ht || ht.frame(tt, pt.tanHalfFovY), null === (Lt = Tt) || void 0 === Lt || Lt.frame(pt.cameraHeading), null === (Rt = Ot) || void 0 === Rt || Rt.frame(pt, null !== (At = null === (bt = kt) || void 0 === bt ? void 0 : bt.getPositionView(Ut)) && void 0 !== At ? At : null)
+        onAfterRender: (rr, Wr) => {
+          var or, mr, xr, Vr, Zr;
+          null === (or = nr) || void 0 === or || or.frame(rr, Wr.tanHalfFovY), null === (mr = Sr) || void 0 === mr || mr.frame(Wr.cameraHeading), null === (xr = Er) || void 0 === xr || xr.frame(Wr, null !== (Vr = null === (Zr = Xr) || void 0 === Zr ? void 0 : Zr.getPositionView(dr)) && void 0 !== Vr ? Vr : null)
         },
-        onReceivedMessageFromServer: (tt, pt) => {
-          "frontlineHud" === tt ? Gt.dm(pt) : "frontlineScoreboard" === tt ? Gt.receiveScoreboard(pt) : "frontlineRoundEnd" === tt ? et.dm(pt) : "frontlinePrefs" === tt && (ft = pt, Kt())
+        onReceivedMessageFromServer: (rr, Wr) => {
+          "frontlineHud" === rr ? Rr.Tn(Wr) : "frontlineScoreboard" === rr ? Rr.receiveScoreboard(Wr) : "frontlineRoundEnd" === rr ? gr.Tn(Wr) : "frontlinePrefs" === rr && (Nr = Wr, Ur())
         }
       }
     }
   },
-  43914: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => At
+  40055: (rr, Wr, or) => {
+    or.d(Wr, {
+      d: () => xr,
+      h: () => Vr
     });
-    var Lt = ht(64),
-      Rt = ht(1504);
-    const At = (0, Lt.memo)((function(tt) {
-      let {
-        controller: pt
-      } = tt;
-      return (0, Rt.jsxs)("div", {
-        className: "DamageFeedback",
-        ref: pt.bindElement,
-        children: [(0, Rt.jsx)("div", {
-          className: "DamageFeedbackLow",
-          children: (0, Rt.jsx)("div", {
-            className: "DamageFeedbackShade"
-          })
-        }), (0, Rt.jsx)("div", {
-          className: "DamageFeedbackArcs"
-        })]
-      })
-    }))
-  },
-  43910: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => Gt
-    });
-    var Lt = ht(3953),
-      Rt = ht(26);
-    const At = "DamageFeedbackArcsShown",
-      bt = .45,
-      Ut = .2;
-    class Gt {
-      constructor(tt, pt) {
-        let {
-          arcs: ht = !0,
-          edgeGlow: Lt = !0,
-          lowHealthShade: At = !0,
-          enabled: bt = !0
-        } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        this.api = tt, this.localPlayerId = pt, this.root = null, this.lowLayer = null, this.arcLayer = null, this.arcs = [], this.flashes = [], this.lastHealthPool = null, this.lastDrop = {
-          frac: 0,
-          at: -1 / 0
-        }, this.maxHealth = null, this.Ih = 1, this.dead = !1, this.enabled = void 0, this.parts = void 0, this.cameraHeading = 0, this.token = void 0, this.readHealth = NaN, this.readShield = NaN, this.readMaxHealth = NaN, this.readWatching = void 0, this.bindElement = tt => {
-          var pt, ht;
-          this.clearHits(), this.root = tt, this.lowLayer = null !== (pt = null === tt || void 0 === tt ? void 0 : tt.querySelector(".DamageFeedbackLow")) && void 0 !== pt ? pt : null, this.arcLayer = null !== (ht = null === tt || void 0 === tt ? void 0 : tt.querySelector(".DamageFeedbackArcs")) && void 0 !== ht ? ht : null, this.showRoot(), this.drawLow()
-        }, this.parts = {
-          arcs: ht,
-          edgeGlow: Lt,
-          lowHealthShade: At
-        }, this.enabled = bt, this.token = Rt.m.subscribe("damagedByOtherPlayer", (tt => {
-          let {
-            direction: pt,
-            ih: ht
-          } = tt;
-          this.onHurt(pt, ht)
-        })), this.syncHealth(), this.showCustomDamage()
-      }
-      RD(tt) {
-        tt !== this.enabled && (this.enabled = tt, this.showCustomDamage(), tt || this.clearHits(), this.showRoot())
-      }
-      frame(tt) {
-        this.syncHealth(), this.cameraHeading = tt;
-        for (const pt of this.arcs) this.drawArcAngle(pt)
-      }
-      dispose() {
-        Rt.m.unsubscribe(this.token), this.clearHits(), document.body.classList.remove(At)
-      }
-      showCustomDamage() {
-        document.body.classList.toggle(At, this.enabled && this.parts.arcs)
-      }
-      showRoot() {
-        this.root && (this.root.style.display = this.enabled ? "" : "none")
-      }
-      syncHealth() {
-        var tt;
-        const pt = this.api.getClientOption(this.localPlayerId, "_spectatorHud"),
-          ht = null !== (tt = null === pt || void 0 === pt ? void 0 : pt.watchingId) && void 0 !== tt ? tt : null;
-        ht !== this.readWatching && (void 0 !== this.readWatching && (this.readHealth = NaN, this.lastHealthPool = null, this.lastDrop = {
-          frac: 0,
-          at: -1 / 0
-        }, this.clearHits()), this.readWatching = ht);
-        const Rt = (0, Lt.g)(pt, "_health", this.api.getClientOption(this.localPlayerId, "_health")),
-          At = (0, Lt.g)(pt, "_shield", this.api.getClientOption(this.localPlayerId, "_shield")),
-          bt = (0, Lt.g)(pt, "_totalMaxHealth", this.api.getClientOption(this.localPlayerId, "_totalMaxHealth"));
-        if (Object.is(Rt, this.readHealth) && Object.is(At, this.readShield) && Object.is(bt, this.readMaxHealth)) return;
-        if (this.readHealth = Rt, this.readShield = At, this.readMaxHealth = bt, null === Rt || void 0 === Rt || !bt) return this.lastHealthPool = null, this.maxHealth = null, this.Ih = 1, this.dead = !1, void this.drawLow();
-        const Ut = Rt + (null !== At && void 0 !== At ? At : 0);
-        if (null !== this.lastHealthPool && Ut < this.lastHealthPool) {
-          const tt = performance.now(),
-            pt = (this.lastHealthPool - Ut) / bt;
-          this.lastDrop = tt - this.lastDrop.at < 300 ? {
-            frac: this.lastDrop.frac + pt,
-            at: this.lastDrop.at
-          } : {
-            frac: pt,
-            at: tt
-          }
-        }
-        this.dead = Rt <= 0, this.dead && this.clearHits(), this.lastHealthPool = Ut, this.maxHealth = bt, this.Ih = Rt > 0 ? Rt / bt : 1, this.drawLow()
-      }
-      onHurt(tt, pt) {
-        if (this.syncHealth(), this.dead || !this.enabled) return;
-        const ht = Math.min(1, this.takeDamageFrac(pt) / .3);
-        null !== tt && this.parts.arcs && this.showArc(tt, ht), this.parts.edgeGlow && this.flashEdge(null === tt ? null : tt - this.cameraHeading, .4 + .6 * ht)
-      }
-      takeDamageFrac(tt) {
-        if (void 0 !== tt && this.maxHealth) return tt / this.maxHealth;
-        if (performance.now() - this.lastDrop.at >= 300) return .12;
-        const {
-          frac: pt
-        } = this.lastDrop;
-        return this.lastDrop = {
-          frac: 0,
-          at: -1 / 0
-        }, pt
-      }
-      drawLow() {
-        if (!this.lowLayer || !this.parts.lowHealthShade) return;
-        const tt = kt((bt - this.Ih) / .25),
-          pt = kt((Ut - this.Ih) / .15000000000000002),
-          ht = this.Ih < bt;
-        this.lowLayer.classList.toggle("Active", ht), this.lowLayer.classList.toggle("Critical", this.Ih < Ut), this.lowLayer.style.opacity = String(ht ? .55 + .3 * tt + .15 * pt : 0)
-      }
-      showArc(tt, pt) {
-        var ht, Lt;
-        if (!this.arcLayer) return;
-        let Rt = this.arcs.find((pt => et(pt.direction, tt) < .6));
-        if (!Rt) {
-          const pt = document.createElement("div");
-          pt.className = "DamageFeedbackArc", pt.appendChild(document.createElement("div")).className = "DamageFeedbackArcBand", this.arcLayer.appendChild(pt), Rt = {
-            element: pt,
-            direction: tt,
-            drawnAngle: null,
-            fade: null,
-            pop: null
-          }, this.arcs.push(Rt)
-        }
-        Rt.direction = tt, this.drawArcAngle(Rt);
-        const At = Rt.fade ? Number(getComputedStyle(Rt.element).opacity) : 0;
-        null === (ht = Rt.fade) || void 0 === ht || ht.cancel(), null === (Lt = Rt.pop) || void 0 === Lt || Lt.cancel(), Rt.element.style.opacity = "1";
-        const bt = Rt.element.animate([{
-          opacity: At
-        }, {
-          opacity: 1
-        }], 144);
-        Rt.fade = bt, Rt.pop = Rt.element.animate([{
-          scale: 1.1 + (1.16 - 1.1) * pt
-        }, {
-          scale: 1
-        }], {
-          duration: 160,
-          easing: "cubic-bezier(0.2, 0.7, 0.3, 1)"
-        });
-        const Ut = Rt;
-        bt.onfinish = () => {
-          if (Ut.fade !== bt) return;
-          const tt = Ut.element.animate([{
-            opacity: 1
-          }, {
-            opacity: 0
-          }], {
-            delay: 936,
-            duration: 864,
-            easing: "cubic-bezier(0.4, 0, 0.7, 1)",
-            fill: "forwards"
-          });
-          tt.startTime = bt.startTime, Ut.fade = tt, tt.onfinish = () => {
-            Ut.fade === tt && (Ut.element.remove(), mt(this.arcs, Ut))
-          }
-        }
-      }
-      drawArcAngle(tt) {
-        const pt = tt.direction - this.cameraHeading;
-        (null === tt.drawnAngle || Math.abs(pt - tt.drawnAngle) > .005) && (tt.drawnAngle = pt, tt.element.style.rotate = `${pt}rad`)
-      }
-      flashEdge(tt, pt) {
-        var ht, Lt, Rt;
-        if (!this.root) return;
-        let At = this.flashes.find((pt => null === pt.angle || null === tt ? pt.angle === tt : et(pt.angle, tt) < .5));
-        if (!At) {
-          const pt = document.createElement("div");
-          pt.className = "DamageFeedbackFlash";
-          const ht = pt.appendChild(document.createElement("div"));
-          ht.className = "DamageFeedbackFlashGlow", this.root.insertBefore(pt, this.arcLayer), At = {
-            element: pt,
-            glow: ht,
-            angle: tt,
-            level: 0,
-            animation: null
-          }, this.flashes.push(At)
-        }
-        const bt = null === (ht = At.animation) || void 0 === ht || null === (Lt = ht.effect) || void 0 === Lt ? void 0 : Lt.getComputedTiming().progress,
-          Ut = null === bt || void 0 === bt ? 0 : At.level * (1 - bt);
-        At.level = Math.min(1, Math.max(pt, Ut + .6 * pt)), At.angle = tt;
-        const {
-          x: Gt,
-          y: kt,
-          rx: Tt,
-          ry: Ot
-        } = function(tt, pt) {
-          const ht = window.innerWidth,
-            Lt = window.innerHeight;
-          if (null === tt) return {
-            x: ht / 2,
-            y: Lt / 2,
-            rx: 0,
-            ry: 0
-          };
-          const Rt = Math.sin(tt),
-            At = -Math.cos(tt),
-            bt = ht / 2 / Math.max(1e-6, Math.abs(Rt)),
-            Ut = Lt / 2 / Math.max(1e-6, Math.abs(At)),
-            Gt = Math.min(bt, Ut),
-            et = Math.round(ht / 2 + Rt * Gt),
-            kt = Math.round(Lt / 2 + At * Gt),
-            mt = Lt / 100 * (.85 + .25 * pt),
-            Tt = bt <= Ut,
-            Ot = Math.round((Tt ? 30 : 74) * mt),
-            rt = Math.round((Tt ? 58 : 26) * mt);
-          return {
-            x: et,
-            y: kt,
-            rx: Ot,
-            ry: rt
-          }
-        }(tt, At.level), {
-          style: rt
-        } = At.glow;
-        At.glow.classList.toggle("Everywhere", null === tt), rt.setProperty("--glowX", `${Gt}px`), rt.setProperty("--glowY", `${kt}px`), rt.setProperty("--glowRx", `${Tt}px`), rt.setProperty("--glowRy", `${Ot}px`), At.element.style.transformOrigin = `${Gt}px ${kt}px`, null === (Rt = At.animation) || void 0 === Rt || Rt.cancel();
-        const ft = At.element.animate([{
-          opacity: 0,
-          scale: .82,
-          easing: "cubic-bezier(0.2, 0.8, 0.3, 1)"
-        }, {
-          opacity: At.level,
-          scale: 1,
-          offset: .12,
-          easing: "linear"
-        }, {
-          opacity: .8 * At.level,
-          offset: .38,
-          easing: "cubic-bezier(0.4, 0, 0.7, 1)"
-        }, {
-          opacity: 0,
-          scale: .92
-        }], {
-          duration: 520 + 180 * At.level
-        });
-        At.animation = ft;
-        const Kt = At;
-        ft.onfinish = () => {
-          Kt.animation === ft && (Kt.element.remove(), mt(this.flashes, Kt))
-        }
-      }
-      clearHits() {
-        for (const Lt of this.arcs) {
-          var tt, pt;
-          null === (tt = Lt.fade) || void 0 === tt || tt.cancel(), Lt.fade = null, null === (pt = Lt.pop) || void 0 === pt || pt.cancel(), Lt.element.remove()
-        }
-        this.arcs.length = 0;
-        for (const Lt of this.flashes) {
-          var ht;
-          null === (ht = Lt.animation) || void 0 === ht || ht.cancel(), Lt.element.remove()
-        }
-        this.flashes.length = 0
-      }
-    }
-
-    function et(tt, pt) {
-      return Math.abs(Math.atan2(Math.sin(tt - pt), Math.cos(tt - pt)))
-    }
-
-    function kt(tt) {
-      return Math.max(0, Math.min(1, tt))
-    }
-
-    function mt(tt, pt) {
-      const ht = tt.indexOf(pt); - 1 !== ht && tt.splice(ht, 1)
-    }
-  },
-  40267: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => Rt,
-      h: () => At
-    });
-    var Lt = ht(64);
-    class Rt {
+    var mr = or(68);
+    class xr {
       constructor() {
         this.value = null, this.listeners = new Set
       }
-      set(tt) {
-        if (tt !== this.value) {
-          this.value = tt;
-          for (const tt of this.listeners) tt()
+      set(rr) {
+        if (rr !== this.value) {
+          this.value = rr;
+          for (const rr of this.listeners) rr()
         }
       }
-      claim(tt) {
-        return this.set(tt), () => {
-          this.value === tt && this.set(null)
+      claim(rr) {
+        return this.set(rr), () => {
+          this.value === rr && this.set(null)
         }
       }
       get() {
         return this.value
       }
-      subscribe(tt) {
-        return this.listeners.add(tt), () => {
-          this.listeners.delete(tt)
+      subscribe(rr) {
+        return this.listeners.add(rr), () => {
+          this.listeners.delete(rr)
         }
       }
     }
 
-    function At(tt) {
-      const [pt, ht] = (0, Lt.useState)((() => tt.get()));
-      return (0, Lt.useEffect)((() => (ht(tt.get()), tt.subscribe((() => {
-        ht(tt.get())
-      })))), [tt]), pt
+    function Vr(rr) {
+      const [Wr, or] = (0, mr.useState)((() => rr.get()));
+      return (0, mr.useEffect)((() => (or(rr.get()), rr.subscribe((() => {
+        or(rr.get())
+      })))), [rr]), Wr
     }
   },
-  8812: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => Rt
+  8644: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => xr
     });
-    const Lt = "function" === typeof Intl.Segmenter ? new Intl.Segmenter(void 0, {
+    const mr = "function" === typeof Intl.Segmenter ? new Intl.Segmenter(void 0, {
       granularity: "grapheme"
     }) : null;
 
-    function Rt(tt) {
-      return null === Lt ? Array.from(tt) : Array.from(Lt.segment(tt), (tt => {
+    function xr(rr) {
+      return null === mr ? Array.from(rr) : Array.from(mr.segment(rr), (rr => {
         let {
-          segment: pt
-        } = tt;
-        return pt
+          segment: Wr
+        } = rr;
+        return Wr
       }))
     }
   },
-  42711: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => bt,
-      f: () => At
+  64064: (rr, Wr, or) => {
+    or.d(Wr, {
+      d: () => Zr,
+      h: () => Vr
     });
-    const Lt = new WeakMap;
+    const mr = new WeakMap;
 
-    function Rt(tt) {
-      let pt = Lt.get(tt);
-      return pt || (pt = {
-        hidden: tt.hidden,
+    function xr(rr) {
+      let Wr = mr.get(rr);
+      return Wr || (Wr = {
+        hidden: rr.hidden,
         x: NaN,
         y: NaN
-      }, Lt.set(tt, pt)), pt
+      }, mr.set(rr, Wr)), Wr
     }
 
-    function At(tt, pt) {
-      const ht = Rt(tt);
-      ht.hidden !== pt && (ht.hidden = pt, tt.hidden = pt)
+    function Vr(rr, Wr) {
+      const or = xr(rr);
+      or.hidden !== Wr && (or.hidden = Wr, rr.hidden = Wr)
     }
 
-    function bt(tt, pt, ht) {
-      const Lt = Rt(tt);
-      Lt.x === pt && Lt.y === ht || (Lt.x = pt, Lt.y = ht, tt.style.translate = `${pt}vw ${ht}vh`)
+    function Zr(rr, Wr, or) {
+      const mr = xr(rr);
+      mr.x === Wr && mr.y === or || (mr.x = Wr, mr.y = or, rr.style.translate = `${Wr}vw ${or}vh`)
     }
   },
-  41186: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => Lt
+  41124: (rr, Wr, or) => {
+    or.d(Wr, {
+      c: () => mr
     });
-    const Lt = {
+    const mr = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -1769,4 +1345,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const rr in modules) Object.freeze(modules[rr]);

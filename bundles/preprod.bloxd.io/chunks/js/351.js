@@ -1,1963 +1,393 @@
 export const id = 351;
 export const ids = [351];
 export const modules = {
-  45747: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => Bp
+  54072: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Zr
     });
-    var Lt = ht(64),
-      Rt = ht(1330),
-      At = ht.n(Rt),
-      bt = ht(40247),
-      Ut = ht(1418),
-      Gt = ht(1679),
-      et = ht(6501),
-      kt = ht(45752),
-      mt = ht(40222),
-      Tt = ht(40239),
-      Ot = ht(1504);
-
-    function rt(tt) {
-      let {
-        badge: pt,
-        rarities: ht,
-        picked: Lt,
-        onPick: Rt,
-        dragProps: bt,
-        endsIn: Gt = null,
-        caption: et = null
-      } = tt;
-      const {
-        t: rt,
-        selectedLanguage: ft
-      } = (0, Ut.A)(), {
-        face: Kt
-      } = pt, it = pt.tiers.length > 1, qt = ht.get(Kt.key), ot = (0, kt.j)(pt), It = null !== ot, Qt = [(0, Tt.B)(rt, Kt), ...qt ? [(0, Tt.q)(rt, ft.code, qt)] : [], ...It ? [rt("achievements:toClaimTag")] : [], ...Gt ? [(0, Tt.m)(rt, ft.code, Gt)] : [], ...null !== et ? [et] : []].join(" \xb7 ");
-      return (0, Ot.jsxs)("button", {
-        ...bt,
-        type: "button",
-        className: At()("AchievementCabinetBadge", {
-          Picked: Lt,
-          ToClaim: It
-        }),
-        "aria-pressed": Lt,
-        title: Qt,
-        onClick: tt => {
-          Rt(tt.currentTarget)
-        },
-        children: [(0, Ot.jsxs)("span", {
-          className: "AchievementCabinetBadgeTile",
-          children: [(0, Ot.jsx)(mt.e, {
-            scope: Kt.scope,
-            id: Kt.id,
-            locked: null === Kt.unlockedAt,
-            hidden: Kt.hidden,
-            lockBadge: !1
-          }), ot && (0, Ot.jsx)("span", {
-            className: At()("AchievementCabinetBadgeClaim", {
-              Here: ot.here
-            })
-          }), Gt && (0, Ot.jsx)("span", {
-            className: "AchievementCabinetBadgeEndsIn",
-            children: (0, Tt.y)(rt, ft.code, Gt)
-          }), it && (0, Ot.jsx)("span", {
-            className: "AchievementCabinetBadgeTiers",
-            children: pt.tiers.map((tt => (0, Ot.jsx)("span", {
-              className: At()("AchievementCabinetBadgeTier", {
-                Earned: null !== tt.unlockedAt,
-                ToClaim: tt.toClaim
-              })
-            }, tt.key)))
-          })]
-        }), null !== et && (0, Ot.jsx)("span", {
-          className: "AchievementCabinetBadgeCaption",
-          children: et
-        })]
-      })
+    var mr = or(41233);
+    const xr = "bakedVertexAnimation",
+      Vr = "#ifdef BAKED_VERTEX_ANIMATION_TEXTURE\n{\n#ifdef INSTANCES\nlet VATStartFrame: f32=vertexInputs.bakedVertexAnimationSettingsInstanced.x;let VATEndFrame: f32=vertexInputs.bakedVertexAnimationSettingsInstanced.y;let VATOffsetFrame: f32=vertexInputs.bakedVertexAnimationSettingsInstanced.z;let VATSpeed: f32=vertexInputs.bakedVertexAnimationSettingsInstanced.w;\n#else\nlet VATStartFrame: f32=uniforms.bakedVertexAnimationSettings.x;let VATEndFrame: f32=uniforms.bakedVertexAnimationSettings.y;let VATOffsetFrame: f32=uniforms.bakedVertexAnimationSettings.z;let VATSpeed: f32=uniforms.bakedVertexAnimationSettings.w;\n#endif\nlet totalFrames: f32=VATEndFrame-VATStartFrame+1.0;let time: f32=uniforms.bakedVertexAnimationTime*VATSpeed/totalFrames;let frameCorrection: f32=select(1.0,0.0,time<1.0);let numOfFrames: f32=totalFrames-frameCorrection;var VATFrameNum: f32=fract(time)*numOfFrames;VATFrameNum=(VATFrameNum+VATOffsetFrame) % numOfFrames;VATFrameNum=floor(VATFrameNum);VATFrameNum=VATFrameNum+VATStartFrame+frameCorrection;var VATInfluence : mat4x4<f32>;VATInfluence=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,vertexInputs.matricesIndices[0],VATFrameNum)*vertexInputs.matricesWeights[0];\n#if NUM_BONE_INFLUENCERS>1\nVATInfluence=VATInfluence+readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,vertexInputs.matricesIndices[1],VATFrameNum)*vertexInputs.matricesWeights[1];\n#endif\n#if NUM_BONE_INFLUENCERS>2\nVATInfluence=VATInfluence+readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,vertexInputs.matricesIndices[2],VATFrameNum)*vertexInputs.matricesWeights[2];\n#endif\n#if NUM_BONE_INFLUENCERS>3\nVATInfluence=VATInfluence+readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,vertexInputs.matricesIndices[3],VATFrameNum)*vertexInputs.matricesWeights[3];\n#endif\n#if NUM_BONE_INFLUENCERS>4\nVATInfluence=VATInfluence+readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,vertexInputs.matricesIndicesExtra[0],VATFrameNum)*vertexInputs.matricesWeightsExtra[0];\n#endif\n#if NUM_BONE_INFLUENCERS>5\nVATInfluence=VATInfluence+readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,vertexInputs.matricesIndicesExtra[1],VATFrameNum)*vertexInputs.matricesWeightsExtra[1];\n#endif\n#if NUM_BONE_INFLUENCERS>6\nVATInfluence=VATInfluence+readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,vertexInputs.matricesIndicesExtra[2],VATFrameNum)*vertexInputs.matricesWeightsExtra[2];\n#endif\n#if NUM_BONE_INFLUENCERS>7\nVATInfluence=VATInfluence+readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,vertexInputs.matricesIndicesExtra[3],VATFrameNum)*vertexInputs.matricesWeightsExtra[3];\n#endif\nfinalWorld=finalWorld*VATInfluence;}\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
-    var ft = ht(1762),
-      Kt = ht(1646),
-      it = ht(45765),
-      qt = ht(45770),
-      ot = ht(702),
-      It = ht(131);
-    const Qt = 5;
-
-    function Yt(tt, pt) {
-      return null !== pt && tt.achName.toLowerCase() === pt.toLowerCase()
+  },
+  54046: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "bakedVertexAnimationDeclaration",
+      Vr = "#ifdef BAKED_VERTEX_ANIMATION_TEXTURE\nuniform bakedVertexAnimationTime: f32;uniform bakedVertexAnimationSettings: vec4<f32>;var bakedVertexAnimationTexture : texture_2d<f32>;\n#ifdef INSTANCES\nattribute bakedVertexAnimationSettingsInstanced : vec4<f32>;\n#endif\nfn readMatrixFromRawSamplerVAT(smp : texture_2d<f32>,index : f32,frame : f32)->mat4x4<f32>\n{let offset=i32(index)*4;let frameUV=i32(frame);let m0=textureLoad(smp,vec2<i32>(offset+0,frameUV),0);let m1=textureLoad(smp,vec2<i32>(offset+1,frameUV),0);let m2=textureLoad(smp,vec2<i32>(offset+2,frameUV),0);let m3=textureLoad(smp,vec2<i32>(offset+3,frameUV),0);return mat4x4<f32>(m0,m1,m2,m3);}\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
-    var Bt = ht(4989),
-      Dt = ht(4475),
-      Mt = ht(1345),
-      Ct = ht(2002),
-      jt = ht(45772);
-
-    function lt(tt) {
-      let {
-        friends: pt,
-        achievementKey: ht,
-        companion: Rt
-      } = tt;
-      const {
-        t: bt,
-        selectedLanguage: et
-      } = (0, Ut.A)(), {
-        userContext: kt
-      } = (0, Mt.d)(), [mt, Tt] = (0, Lt.useState)(null), [rt, ft] = (0, Lt.useState)(null), Kt = (0, Lt.useRef)(!0);
-      (0, Lt.useEffect)((() => (Kt.current = !0, () => {
-        Kt.current = !1
-      })), []);
-      const it = function(tt, pt, ht) {
-        const Lt = (0, It.b)(tt.achHeld, pt);
-        if (!Lt) return null;
-        const Rt = Lt.achNamed.map((pt => tt.achFriends[pt]));
-        null !== Lt.achWith && (Rt.push(tt.achFriends[Lt.achWith]), Rt.sort(((tt, pt) => tt.achName.localeCompare(pt.achName))));
-        const At = tt => Yt(tt, ht),
-          bt = Rt.some(At),
-          Ut = bt ? Lt.achCount - 1 : Lt.achCount;
-        return 0 === Ut ? null : {
-          count: Ut,
-          named: Rt.filter((tt => !At(tt))).slice(0, Qt),
-          others: bt
-        }
-      }(pt, ht, Rt);
-      if (!it) return null;
-      const qt = (null === mt || void 0 === mt ? void 0 : mt.key) === ht ? function(tt, pt) {
-          return tt.filter((tt => !Yt(tt, pt)))
-        }(mt.friends, Rt) : null,
-        ot = qt && qt.length > 0 ? qt : null,
-        Bt = null !== ot && void 0 !== ot ? ot : it.named,
-        Dt = ot ? 0 : it.count - it.named.length,
-        lt = ot ? ot.length : it.count;
-      return (0, Ot.jsxs)("div", {
-        className: "AchievementFriendsLine",
-        children: [(0, Ot.jsxs)("span", {
-          className: "AchievementFriendsLineCount",
-          children: [(0, Ot.jsx)(Gt.e, {
-            name: "user-group"
-          }), Xt(bt, lt.toLocaleString(et.code), 1 === lt, it.others)]
-        }), Bt.length > 0 && (0, Ot.jsxs)("span", {
-          className: At()("AchievementFriendsLineNames", {
-            AchievementFriendsLineEveryone: null !== ot
-          }),
-          children: [Bt.map((tt => (0, Ot.jsx)(st, {
-            friend: tt
-          }, tt.achName))), Dt > 0 && (0, Ot.jsx)("button", {
-            type: "button",
-            className: "AchievementFriendsLineMore",
-            disabled: rt === ht,
-            onClick: () => {
-              if (rt === ht) return;
-              const tt = ht;
-              ft(tt), (0, jt.c)(kt, tt).then((pt => {
-                Kt.current && pt && pt.length > 0 && Tt({
-                  key: tt,
-                  friends: pt
-                })
-              })).catch((tt => {
-                console.error("Failed to load an achievement's friends", tt), Kt.current && Ct.i.showMessage({
-                  translationKey: "achievements:friendsMoreFailed"
-                })
-              })).finally((() => {
-                Kt.current && ft((pt => pt === tt ? null : pt))
-              }))
-            },
-            children: bt("achievements:friendsMore", {
-              count: Dt.toLocaleString(et.code)
-            })
-          })]
-        })]
-      })
+  },
+  54041: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "bonesDeclaration",
+      Vr = "#if NUM_BONE_INFLUENCERS>0\n#ifndef USE_VERTEX_PULLING\nattribute matricesIndices : vec4f;attribute matricesWeights : vec4f;\n#if NUM_BONE_INFLUENCERS>4\nattribute matricesIndicesExtra : vec4f;attribute matricesWeightsExtra : vec4f;\n#endif\n#endif\n#ifndef BAKED_VERTEX_ANIMATION_TEXTURE\n#ifdef BONETEXTURE\nvar boneSampler : texture_2d<f32>;uniform boneTextureInfo : vec2f;\n#else\nuniform mBones : array<mat4x4f,BonesPerMesh>;\n#endif\n#ifdef BONES_VELOCITY_ENABLED\nuniform mPreviousBones : array<mat4x4f,BonesPerMesh>;\n#endif\n#ifdef BONETEXTURE\nfn readMatrixFromRawSampler(smp : texture_2d<f32>,index : f32)->mat4x4f\n{let offset=i32(index)*4; \nlet textureWidth=i32(uniforms.boneTextureInfo.x);let y=offset/textureWidth;let x=offset % textureWidth;let m0=textureLoad(smp,vec2<i32>(x+0,y),0);let m1=textureLoad(smp,vec2<i32>(x+1,y),0);let m2=textureLoad(smp,vec2<i32>(x+2,y),0);let m3=textureLoad(smp,vec2<i32>(x+3,y),0);return mat4x4f(m0,m1,m2,m3);}\n#endif\n#endif\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
-
-    function Xt(tt, pt, ht, Lt) {
-      return Lt ? ht ? tt("achievements:otherFriendsHaveOne") : tt("achievements:otherFriendsHaveMany", {
-        count: pt
-      }) : ht ? tt("achievements:friendsHaveOne") : tt("achievements:friendsHaveMany", {
-        count: pt
-      })
+  },
+  54069: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "bonesVertex",
+      Vr = "#ifndef BAKED_VERTEX_ANIMATION_TEXTURE\n#if NUM_BONE_INFLUENCERS>0\nvar influence : mat4x4<f32>;\n#ifdef BONETEXTURE\ninfluence=readMatrixFromRawSampler(boneSampler,vertexInputs.matricesIndices[0])*vertexInputs.matricesWeights[0];\n#if NUM_BONE_INFLUENCERS>1\ninfluence=influence+readMatrixFromRawSampler(boneSampler,vertexInputs.matricesIndices[1])*vertexInputs.matricesWeights[1];\n#endif \n#if NUM_BONE_INFLUENCERS>2\ninfluence=influence+readMatrixFromRawSampler(boneSampler,vertexInputs.matricesIndices[2])*vertexInputs.matricesWeights[2];\n#endif \n#if NUM_BONE_INFLUENCERS>3\ninfluence=influence+readMatrixFromRawSampler(boneSampler,vertexInputs.matricesIndices[3])*vertexInputs.matricesWeights[3];\n#endif \n#if NUM_BONE_INFLUENCERS>4\ninfluence=influence+readMatrixFromRawSampler(boneSampler,vertexInputs.matricesIndicesExtra[0])*vertexInputs.matricesWeightsExtra[0];\n#endif \n#if NUM_BONE_INFLUENCERS>5\ninfluence=influence+readMatrixFromRawSampler(boneSampler,vertexInputs.matricesIndicesExtra[1])*vertexInputs.matricesWeightsExtra[1];\n#endif \n#if NUM_BONE_INFLUENCERS>6\ninfluence=influence+readMatrixFromRawSampler(boneSampler,vertexInputs.matricesIndicesExtra[2])*vertexInputs.matricesWeightsExtra[2];\n#endif \n#if NUM_BONE_INFLUENCERS>7\ninfluence=influence+readMatrixFromRawSampler(boneSampler,vertexInputs.matricesIndicesExtra[3])*vertexInputs.matricesWeightsExtra[3];\n#endif \n#else \ninfluence=uniforms.mBones[i32(vertexInputs.matricesIndices[0])]*vertexInputs.matricesWeights[0];\n#if NUM_BONE_INFLUENCERS>1\ninfluence=influence+uniforms.mBones[i32(vertexInputs.matricesIndices[1])]*vertexInputs.matricesWeights[1];\n#endif \n#if NUM_BONE_INFLUENCERS>2\ninfluence=influence+uniforms.mBones[i32(vertexInputs.matricesIndices[2])]*vertexInputs.matricesWeights[2];\n#endif \n#if NUM_BONE_INFLUENCERS>3\ninfluence=influence+uniforms.mBones[i32(vertexInputs.matricesIndices[3])]*vertexInputs.matricesWeights[3];\n#endif \n#if NUM_BONE_INFLUENCERS>4\ninfluence=influence+uniforms.mBones[i32(vertexInputs.matricesIndicesExtra[0])]*vertexInputs.matricesWeightsExtra[0];\n#endif \n#if NUM_BONE_INFLUENCERS>5\ninfluence=influence+uniforms.mBones[i32(vertexInputs.matricesIndicesExtra[1])]*vertexInputs.matricesWeightsExtra[1];\n#endif \n#if NUM_BONE_INFLUENCERS>6\ninfluence=influence+uniforms.mBones[i32(vertexInputs.matricesIndicesExtra[2])]*vertexInputs.matricesWeightsExtra[2];\n#endif \n#if NUM_BONE_INFLUENCERS>7\ninfluence=influence+uniforms.mBones[i32(vertexInputs.matricesIndicesExtra[3])]*vertexInputs.matricesWeightsExtra[3];\n#endif \n#endif\nfinalWorld=finalWorld*influence;\n#endif\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
-
-    function st(tt) {
-      let {
-        friend: pt
-      } = tt;
-      const ht = (0, Lt.useRef)(null);
-      return (0, Lt.useEffect)((() => () => {
-        Dt.e.release(ht)
-      }), []), (0, Ot.jsx)("button", {
-        ref: ht,
-        type: "button",
-        className: "AchievementFriendName",
-        [Dt.f]: !0,
-        onClick: () => {
-          const tt = (0, Bt.b)(pt.achName);
-          Dt.e.toggle(ht, {
-            playerSocialPreview: null !== tt && void 0 !== tt ? tt : dt(pt),
-            isFriend: !0,
-            showLocation: void 0 !== tt,
-            anchor: ht.current
-          })
-        },
-        children: pt.achName
-      })
+  },
+  54080: (rr, Wr, or) => {
+    or.d(Wr, {
+      d: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "clipPlaneVertex",
+      Vr = "#ifdef CLIPPLANE\nvertexOutputs.fClipDistance=dot(worldPos,uniforms.vClipPlane);\n#endif\n#ifdef CLIPPLANE2\nvertexOutputs.fClipDistance2=dot(worldPos,uniforms.vClipPlane2);\n#endif\n#ifdef CLIPPLANE3\nvertexOutputs.fClipDistance3=dot(worldPos,uniforms.vClipPlane3);\n#endif\n#ifdef CLIPPLANE4\nvertexOutputs.fClipDistance4=dot(worldPos,uniforms.vClipPlane4);\n#endif\n#ifdef CLIPPLANE5\nvertexOutputs.fClipDistance5=dot(worldPos,uniforms.vClipPlane5);\n#endif\n#ifdef CLIPPLANE6\nvertexOutputs.fClipDistance6=dot(worldPos,uniforms.vClipPlane6);\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
-
-    function dt(tt) {
-      return {
-        isError: !1,
-        name: tt.achName,
-        urlId: tt.achUrlId,
-        ranks: [],
-        cosmetics: {},
-        nameColour: ot.e,
-        location: {
-          status: "offline"
-        }
-      }
+  },
+  54059: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "clipPlaneVertexDeclaration",
+      Vr = "#ifdef CLIPPLANE\nuniform vClipPlane: vec4<f32>;varying fClipDistance: f32;\n#endif\n#ifdef CLIPPLANE2\nuniform vClipPlane2: vec4<f32>;varying fClipDistance2: f32;\n#endif\n#ifdef CLIPPLANE3\nuniform vClipPlane3: vec4<f32>;varying fClipDistance3: f32;\n#endif\n#ifdef CLIPPLANE4\nuniform vClipPlane4: vec4<f32>;varying fClipDistance4: f32;\n#endif\n#ifdef CLIPPLANE5\nuniform vClipPlane5: vec4<f32>;varying fClipDistance5: f32;\n#endif\n#ifdef CLIPPLANE6\nuniform vClipPlane6: vec4<f32>;varying fClipDistance6: f32;\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
-    var Wt = ht(45781),
-      ut = ht(45783),
-      Pt = ht(45788),
-      gt = ht(45796);
-
-    function Ft(tt) {
-      let {
-        badge: pt,
-        snapshot: ht,
-        context: Rt,
-        shownKey: bt,
-        onShowTier: rt,
-        onClose: Kt,
-        nowMs: ot
-      } = tt;
-      const {
-        t: It,
-        selectedLanguage: Qt
-      } = (0, Ut.A)(), Yt = (0, kt.z)(pt, bt), Bt = (0, kt.t)(pt, Yt), Dt = null === Yt.unlockedAt, Mt = (0, Tt.j)(It, Yt), Ct = Dt ? Yt : pt.next, jt = null === Ct || null === Ct.countsIn || Ct.hidden ? null : (0, Tt.h)(It, Ct.countsIn, Ct.scope, Ct.countsInMaxPerMinute), Xt = Rt.rarities.get(Yt.key), st = Dt || Yt.toClaim ? (0, Tt.L)(It, Qt.code, Yt.xp) : null, dt = (0, Wt.j)(It, Qt.code, Yt, ot), ut = (0, Lt.useRef)(null), Pt = (0, Lt.useRef)(null), {
-        after: Ft
-      } = (0, et.e)(ut, "y", Yt.key), Nt = (0, Lt.useRef)(!0);
-      return (0, Lt.useEffect)((() => {
-        var tt;
-        null === bt || Nt.current || (null === (tt = Pt.current) || void 0 === tt || tt.focus());
-        Nt.current = !1
-      }), [bt]), (0, Ot.jsxs)("div", {
-        ref: ut,
-        className: At()("AchievementCabinetDetail", (0, qt.e)(Yt.difficulty), {
-          MoreBelow: Ft
-        }),
-        children: [(0, Ot.jsx)(ft.J, {
-          className: "AchievementCabinetDetailClose",
-          ariaLabel: It("notifications:close"),
-          onClick: Kt,
-          children: (0, Ot.jsx)(Gt.e, {
-            name: "xmark"
-          })
-        }), (0, Ot.jsxs)("div", {
-          ref: Pt,
-          className: "AchievementCabinetDetailHead",
-          tabIndex: -1,
-          children: [(0, Ot.jsx)(mt.e, {
-            className: "AchievementCabinetDetailIcon",
-            scope: Yt.scope,
-            id: Yt.id,
-            locked: Dt,
-            hidden: Yt.hidden
-          }), (0, Ot.jsxs)("div", {
-            className: "AchievementCabinetDetailHeading",
-            children: [(0, Ot.jsx)("span", {
-              className: "AchievementCabinetDetailTitle",
-              children: (0, Tt.B)(It, Yt)
-            }), (0, Ot.jsxs)("span", {
-              className: "AchievementCabinetDetailSub",
-              children: [(0, Ot.jsx)("span", {
-                children: (0, Tt.t)(It, Yt.scope)
-              }), Yt.tier && (0, Ot.jsx)("span", {
-                children: (0, Tt.v)(It, Yt.tier)
-              }), (0, Ot.jsx)(qt.b, {
-                difficulty: Yt.difficulty
-              }), null !== st && (0, Ot.jsx)("span", {
-                children: st
-              }), Yt.toClaim && (0, Ot.jsx)("span", {
-                className: "AchievementCabinetDetailClaimTag",
-                children: It("achievements:toClaimTag")
-              }), null !== dt && (0, Ot.jsx)("span", {
-                children: dt
-              })]
-            })]
-          })]
-        }), (Mt || null !== jt) && (0, Ot.jsxs)("p", {
-          className: "AchievementCabinetDetailDescription",
-          children: [Mt, null !== jt && (0, Ot.jsx)(Zt, {
-            text: jt
-          })]
-        }), (0, Ot.jsx)(nt, {
-          view: Yt
-        }), Xt && (0, Ot.jsx)(gt.e, {
-          rarity: Xt
-        }), null !== Yt.companion && (0, Ot.jsxs)("span", {
-          className: "AchievementCabinetDetailCompanion",
-          children: [(0, Ot.jsx)(Gt.e, {
-            name: "user-group"
-          }), It("achievements:earnedWith", {
-            name: Yt.companion
-          })]
-        }), Rt.friends && (0, Ot.jsx)(lt, {
-          friends: Rt.friends,
-          achievementKey: Yt.key,
-          companion: Yt.companion
-        }), (Rt.claims || Rt.saveShowcase) && (0, Ot.jsxs)("div", {
-          className: At()("AchievementCabinetDetailActions", {
-            Hidden: Dt
-          }),
-          children: [Rt.claims && (0, Ot.jsx)(it.g, {
-            badge: pt,
-            claims: Rt.claims,
-            className: "AchievementCabinetDetailAction",
-            failedClassName: "AchievementCabinetDetailActionFailed"
-          }), null !== pt.face.unlockedAt && Rt.saveShowcase && (0, Ot.jsx)(yt, {
-            badge: pt,
-            snapshot: ht,
-            save: Rt.saveShowcase
-          })]
-        }), Bt.length > 0 && (0, Ot.jsx)("ol", {
-          className: "AchievementCabinetTiers",
-          children: Bt.map((tt => (0, Ot.jsx)("li", {
-            children: (0, Ot.jsx)(vt, {
-              view: tt,
-              next: tt === pt.next,
-              onPick: () => {
-                rt(tt.key)
-              }
-            })
-          }, tt.key)))
-        })]
-      })
+  },
+  54031: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Zr
+    });
+    var mr = or(41233);
+    or(54013), or(54022);
+    const xr = "defaultUboDeclaration",
+      Vr = "uniform diffuseLeftColor: vec4f;uniform diffuseRightColor: vec4f;uniform opacityParts: vec4f;uniform reflectionLeftColor: vec4f;uniform reflectionRightColor: vec4f;uniform refractionLeftColor: vec4f;uniform refractionRightColor: vec4f;uniform emissiveLeftColor: vec4f;uniform emissiveRightColor: vec4f;uniform vDiffuseInfos: vec2f;uniform vAmbientInfos: vec2f;uniform vOpacityInfos: vec2f;uniform vEmissiveInfos: vec2f;uniform vLightmapInfos: vec2f;uniform vSpecularInfos: vec2f;uniform vBumpInfos: vec3f;uniform diffuseMatrix: mat4x4f;uniform ambientMatrix: mat4x4f;uniform opacityMatrix: mat4x4f;uniform emissiveMatrix: mat4x4f;uniform lightmapMatrix: mat4x4f;uniform specularMatrix: mat4x4f;uniform bumpMatrix: mat4x4f;uniform vTangentSpaceParams: vec2f;uniform pointSize: f32;uniform alphaCutOff: f32;uniform refractionMatrix: mat4x4f;uniform vRefractionInfos: vec4f;uniform vRefractionPosition: vec3f;uniform vRefractionSize: vec3f;uniform vSpecularColor: vec4f;uniform vEmissiveColor: vec3f;uniform vDiffuseColor: vec4f;uniform vAmbientColor: vec3f;uniform cameraInfo: vec4f;uniform vTextureRepetitionHexTilingParams: vec4f;uniform vReflectionInfos: vec2f;uniform reflectionMatrix: mat4x4f;uniform vReflectionPosition: vec3f;uniform vReflectionSize: vec3f;\n#define ADDITIONAL_UBO_DECLARATION\n#include<sceneUboDeclaration>\n#include<meshUboDeclaration>\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
-
-    function nt(tt) {
-      let {
-        view: pt
-      } = tt;
-      const {
-        t: ht,
-        selectedLanguage: Lt
-      } = (0, Ut.A)();
-      return null !== pt.unlockedAt ? (0, Ot.jsx)("span", {
-        className: "AchievementCabinetDetailDate",
-        children: pt.undated ? ht("achievements:earned") : ht("achievements:unlockedOn", {
-          date: (0, Tt.d)(Lt.code, pt.unlockedAt)
-        })
-      }) : pt.hidden ? (0, Ot.jsx)("span", {
-        className: "AchievementCabinetDetailSecret",
-        children: ht("achievements:secretProgress")
-      }) : pt.progress && (0, Ot.jsx)(Pt.b, {
-        value: pt.progress.value,
-        target: pt.progress.target
-      })
+  },
+  54087: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "fogVertex",
+      Vr = "#ifdef FOG\n#ifdef SCENE_UBO\nvertexOutputs.vFogDistance=(scene.view*worldPos).xyz;\n#else\nvertexOutputs.vFogDistance=(uniforms.view*worldPos).xyz;\n#endif\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
-
-    function vt(tt) {
-      let {
-        view: pt,
-        next: ht,
-        onPick: Lt
-      } = tt;
-      const {
-        t: Rt,
-        selectedLanguage: bt
-      } = (0, Ut.A)(), Gt = null === pt.unlockedAt, et = Gt ? (0, Tt.L)(Rt, bt.code, pt.xp) : pt.undated ? Rt("achievements:earned") : (0, Tt.d)(bt.code, pt.unlockedAt);
-      return (0, Ot.jsxs)("button", {
-        type: "button",
-        className: At()("AchievementCabinetTier", (0, qt.e)(pt.difficulty), {
-          Locked: Gt,
-          Next: ht
-        }),
-        onClick: Lt,
-        children: [(0, Ot.jsx)(mt.e, {
-          scope: pt.scope,
-          id: pt.id,
-          locked: Gt,
-          hidden: pt.hidden,
-          lockBadge: !1
-        }), (0, Ot.jsxs)("span", {
-          className: "AchievementCabinetTierBody",
-          children: [(0, Ot.jsxs)("span", {
-            className: "AchievementCabinetTierTitle",
-            children: [(0, Ot.jsx)("span", {
-              children: (0, Tt.B)(Rt, pt)
-            }), (0, Ot.jsxs)("span", {
-              className: "AchievementCabinetTierMeta",
-              children: [(0, Ot.jsx)(qt.b, {
-                difficulty: pt.difficulty
-              }), null !== et && (0, Ot.jsxs)("span", {
-                children: [et, pt.toClaim && (0, Ot.jsxs)(Ot.Fragment, {
-                  children: [" \xb7 ", (0, Ot.jsx)("span", {
-                    className: "AchievementCabinetTierClaim",
-                    children: Rt("achievements:toClaimTag")
-                  })]
-                })]
-              })]
-            })]
-          }), (0, Ot.jsx)("span", {
-            className: "AchievementCabinetTierDescription",
-            children: (0, Tt.j)(Rt, pt)
-          }), ht && (0, Ot.jsx)(nt, {
-            view: pt
-          })]
-        })]
-      })
+  },
+  54061: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "fogVertexDeclaration",
+      Vr = "#ifdef FOG\nvarying vFogDistance: vec3f;\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
-
-    function Zt(tt) {
-      let {
-        text: pt
-      } = tt;
-      return (0, Ot.jsx)(Kt.d, {
-        delayShow: 0,
-        tapToggles: !0,
-        edgeGap: 8,
-        tooltipInner: (0, Ot.jsx)("div", {
-          className: "CircleInfoTooltip",
-          children: pt
-        }),
-        children: (0, Ot.jsx)("button", {
-          type: "button",
-          className: "AchievementCabinetDetailCountsIn",
-          "aria-label": pt,
-          children: (0, Ot.jsx)(Gt.e, {
-            name: "circle-question"
-          })
-        })
-      })
+  },
+  54037: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "helperFunctions",
+      Vr = "const PI: f32=3.1415926535897932384626433832795;const TWO_PI: f32=6.283185307179586;const HALF_PI: f32=1.5707963267948966;const RECIPROCAL_PI: f32=0.3183098861837907;const RECIPROCAL_PI2: f32=0.15915494309189535;const RECIPROCAL_PI4: f32=0.07957747154594767;const HALF_MIN: f32=5.96046448e-08; \nconst LinearEncodePowerApprox: f32=2.2;const GammaEncodePowerApprox: f32=1.0/LinearEncodePowerApprox;const LuminanceEncodeApprox: vec3f=vec3f(0.2126,0.7152,0.0722);const Epsilon:f32=0.0000001;fn square(x: f32)->f32 {return x*x;}\nfn saturate(x: f32)->f32 {return clamp(x,0.0,1.0);}\nfn saturateVec3(x: vec3f)->vec3f {return clamp(x,vec3f(),vec3f(1.0));}\nfn saturateEps(x: f32)->f32 {return clamp(x,Epsilon,1.0);}\nfn maxEps(x: f32)->f32 {return max(x,Epsilon);}\nfn maxEpsVec3(x: vec3f)->vec3f {return max(x,vec3f(Epsilon));}\nfn absEps(x: f32)->f32 {return abs(x)+Epsilon;}\nfn transposeMat3(inMatrix: mat3x3f)->mat3x3f {let i0: vec3f=inMatrix[0];let i1: vec3f=inMatrix[1];let i2: vec3f=inMatrix[2];let outMatrix:mat3x3f=mat3x3f(\nvec3(i0.x,i1.x,i2.x),\nvec3(i0.y,i1.y,i2.y),\nvec3(i0.z,i1.z,i2.z)\n);return outMatrix;}\nfn inverseMat3(inMatrix: mat3x3f)->mat3x3f {let a00: f32=inMatrix[0][0];let a01: f32=inMatrix[0][1];let a02: f32=inMatrix[0][2];let a10: f32=inMatrix[1][0];let a11: f32=inMatrix[1][1];let a12: f32=inMatrix[1][2];let a20: f32=inMatrix[2][0];let a21: f32=inMatrix[2][1];let a22: f32=inMatrix[2][2];let b01: f32=a22*a11-a12*a21;let b11: f32=-a22*a10+a12*a20;let b21: f32=a21*a10-a11*a20;let det: f32=a00*b01+a01*b11+a02*b21;return mat3x3f(b01/det,(-a22*a01+a02*a21)/det,(a12*a01-a02*a11)/det,\nb11/det,(a22*a00-a02*a20)/det,(-a12*a00+a02*a10)/det,\nb21/det,(-a21*a00+a01*a20)/det,(a11*a00-a01*a10)/det);}\n#if USE_EXACT_SRGB_CONVERSIONS\nfn toLinearSpaceExact(color: vec3f)->vec3f\n{let nearZeroSection: vec3f=0.0773993808*color;let remainingSection: vec3f=pow(0.947867299*(color+vec3f(0.055)),vec3f(2.4));return select(remainingSection,nearZeroSection,color<=vec3f(0.04045));}\nfn toGammaSpaceExact(color: vec3f)->vec3f\n{let nearZeroSection: vec3f=12.92*color;let remainingSection: vec3f=1.055*pow(color,vec3f(0.41666))-vec3f(0.055);return select(remainingSection,nearZeroSection,color<=vec3f(0.0031308));}\n#endif\nfn toLinearSpace(color: f32)->f32\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nvar nearZeroSection=0.0773993808*color;var remainingSection=pow(0.947867299*(color+0.055),2.4);return select(remainingSection,nearZeroSection,color<=0.04045);\n#else\nreturn pow(color,LinearEncodePowerApprox);\n#endif\n}\nfn toLinearSpaceVec3(color: vec3f)->vec3f\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn toLinearSpaceExact(color);\n#else\nreturn pow(color,vec3f(LinearEncodePowerApprox));\n#endif\n}\nfn toLinearSpaceVec4(color: vec4<f32>)->vec4<f32>\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn vec4f(toLinearSpaceExact(color.rgb),color.a);\n#else\nreturn vec4f(pow(color.rgb,vec3f(LinearEncodePowerApprox)),color.a);\n#endif\n}\nfn toGammaSpace(color: vec4<f32>)->vec4<f32>\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn vec4<f32>(toGammaSpaceExact(color.rgb),color.a);\n#else\nreturn vec4<f32>(pow(color.rgb,vec3f(GammaEncodePowerApprox)),color.a);\n#endif\n}\nfn toGammaSpaceVec3(color: vec3f)->vec3f\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn toGammaSpaceExact(color);\n#else\nreturn pow(color,vec3f(GammaEncodePowerApprox));\n#endif\n}\nfn squareVec3(value: vec3f)->vec3f\n{return value*value;}\nfn pow5(value: f32)->f32 {let sq: f32=value*value;return sq*sq*value;}\nfn double_refract(I: vec3f,N: vec3f,eta: f32)->vec3f {let Tfront: vec3f=refract(I,N,1.0/eta);let Nback: vec3f=normalize(reflect(N,Tfront));return refract(Tfront,-Nback,eta);}\nfn getLuminanceUnclamped(color: vec3f)->f32\n{return dot(color,LuminanceEncodeApprox);}\nfn getLuminance(color: vec3f)->f32\n{return saturate(getLuminanceUnclamped(color));}\nfn getRand(seed: vec2<f32>)->f32 {return fract(sin(dot(seed.xy ,vec2<f32>(12.9898,78.233)))*43758.5453);}\nfn dither(seed: vec2<f32>,varianceAmount: f32)->f32 {let rand: f32=getRand(seed);let normVariance: f32=varianceAmount/255.0;let dither: f32=mix(-normVariance,normVariance,rand);return dither;}\nconst rgbdMaxRange: f32=255.0;fn toRGBD(color: vec3f)->vec4<f32> {let maxRGB: f32=max(max(color.r,max(color.g,color.b)),Epsilon);var D: f32 =max(rgbdMaxRange/maxRGB,1.);D =clamp(floor(D)/255.0,0.,1.);var rgb: vec3f =color.rgb*D;rgb=toGammaSpaceVec3(rgb);return vec4<f32>(saturateVec3(rgb),D);}\nfn fromRGBD(rgbd: vec4<f32>)->vec3f {let rgb=toLinearSpaceVec3(rgbd.rgb);return rgb/rgbd.a;}\nfn parallaxCorrectNormal(vertexPos: vec3f,origVec: vec3f,cubeSize: vec3f,cubePos: vec3f)->vec3f {let invOrigVec: vec3f=vec3f(1.)/origVec;let halfSize: vec3f=cubeSize*0.5;let intersecAtMaxPlane: vec3f=(cubePos+halfSize-vertexPos)*invOrigVec;let intersecAtMinPlane: vec3f=(cubePos-halfSize-vertexPos)*invOrigVec;let largestIntersec: vec3f=max(intersecAtMaxPlane,intersecAtMinPlane);let distance: f32=min(min(largestIntersec.x,largestIntersec.y),largestIntersec.z);let intersectPositionWS: vec3f=vertexPos+origVec*distance;return intersectPositionWS-cubePos;}\nfn equirectangularToCubemapDirection(uv : vec2f)->vec3f {var longitude : f32=uv.x*TWO_PI-PI;var latitude : f32=HALF_PI-uv.y*PI;var direction : vec3f;direction.x=cos(latitude)*sin(longitude);direction.y=sin(latitude);direction.z=cos(latitude)*cos(longitude);return direction;}\nfn sqrtClamped(value: f32)->f32 {return sqrt(max(value,0.));}\nfn avg(value: vec3f)->f32 {return dot(value,vec3f(0.333333333));}\nfn singleScatterToMultiScatterAlbedo(rho_ss: vec3f)->vec3f {let s: vec3f=sqrt(max(vec3f(1.0)-rho_ss,vec3f(0.0)));return (vec3f(1.0)-s)*(vec3f(1.0)-vec3f(0.139)*s)/(vec3f(1.0)+vec3f(1.17)*s);}\nfn multiScatterToSingleScatterAlbedo(rho_ms: vec3f)->vec3f {let s: vec3f=4.09712f+4.20863f*rho_ms-sqrt(9.59217f+41.6808f*rho_ms+17.7126f*rho_ms*rho_ms);return 1.0f-s*s;}\nfn multiScatterToSingleScatterAlbedoWithAniso(rho_ms: vec3f,aniso: f32)->vec3f {let s: vec3f=4.09712+4.20863f*rho_ms-sqrt(9.59217f+41.6808f*rho_ms+17.7126f*rho_ms*rho_ms);return (vec3f(1.0f)-s*s)/maxEpsVec3(vec3f(1.0f)-vec3f(aniso)*s*s);}\nfn min3(v: vec3f)->f32 {return min(v.x,min(v.y,v.z));}\nfn max3(v: vec3f)->f32 {return max(v.x,max(v.y,v.z));}\nfn uint2float(i: u32)->f32 {return bitcast<f32>(0x3F800000u | (i>>9u))-1.0;}\nfn plasticSequence(rstate: u32)->vec2f {return vec2f(uint2float(rstate*3242174889u),\nuint2float(rstate*2447445414u));}\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
-
-    function yt(tt) {
-      let {
-        badge: pt,
-        snapshot: ht,
-        save: Rt
-      } = tt;
-      const {
-        t: At
-      } = (0, Ut.A)(), [et, mt] = (0, Lt.useState)(!1), Tt = (0, ut.d)(), [rt, it] = (0, Lt.useState)(null), qt = tt => (0, kt.d)(pt, tt), ot = ht.showcase.some(qt), It = !ot && ht.showcase.length >= bt.e;
-      return (0, Ot.jsxs)(Ot.Fragment, {
-        children: [(0, Ot.jsx)(Kt.d, {
-          tooltipInner: At("achievements:showcaseFull"),
-          hideTooltip: !It,
-          children: (0, Ot.jsxs)(ft.S, {
-            className: "AchievementCabinetDetailAction",
-            active: ot,
-            disabled: It || et || Tt,
-            onClick: () => {
-              const tt = pt.face.key;
-              mt(!0), it(null), Rt(ot ? ht.showcase.filter((tt => !qt(tt))) : [...ht.showcase, tt]).catch((pt => {
-                console.warn("Couldn't save the achievement showcase", pt), it(tt)
-              })).finally((() => {
-                mt(!1)
-              }))
-            },
-            children: [(0, Ot.jsx)(Gt.e, {
-              name: "star"
-            }), At(ot ? "achievements:showcaseRemove" : "achievements:showcaseAdd")]
-          })
-        }), rt === pt.face.key && (0, Ot.jsx)("span", {
-          className: "AchievementCabinetDetailActionFailed",
-          children: At("achievements:showcaseFailed")
-        })]
-      })
+  },
+  54050: (rr, Wr, or) => {
+    or.d(Wr, {
+      c: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "instancesDeclaration",
+      Vr = "#ifdef INSTANCES\nattribute world0 : vec4<f32>;attribute world1 : vec4<f32>;attribute world2 : vec4<f32>;attribute world3 : vec4<f32>;\n#ifdef INSTANCESCOLOR\nattribute instanceColor : vec4<f32>;\n#endif\n#if defined(THIN_INSTANCES) && !defined(WORLD_UBO)\nuniform world : mat4x4<f32>;\n#endif\n#if defined(VELOCITY) || defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nattribute previousWorld0 : vec4<f32>;attribute previousWorld1 : vec4<f32>;attribute previousWorld2 : vec4<f32>;attribute previousWorld3 : vec4<f32>;\n#ifdef THIN_INSTANCES\nuniform previousWorld : mat4x4<f32>;\n#endif\n#endif\n#else\n#if !defined(WORLD_UBO)\nuniform world : mat4x4<f32>;\n#endif\n#if defined(VELOCITY) || defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nuniform previousWorld : mat4x4<f32>;\n#endif\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
-
-    function Nt(tt) {
-      let {
-        groups: pt,
-        rarities: ht,
-        picked: Lt,
-        onPick: Rt,
-        dragProps: At
-      } = tt;
-      const {
-        t: bt,
-        selectedLanguage: Gt
-      } = (0, Ut.A)();
-      return (0, Ot.jsxs)("section", {
-        className: "AchievementCabinetShelf AchievementCabinetLimitedTime",
-        children: [(0, Ot.jsx)("div", {
-          className: "AchievementCabinetShelfLabel",
-          children: (0, Ot.jsx)("span", {
-            children: bt("achievements:limitedTime")
-          })
-        }), pt.map((tt => {
-          var pt;
-          let {
-            set: Ut,
-            badges: et
-          } = tt;
-          return (0, Ot.jsxs)("div", {
-            className: "AchievementCabinetLimitedTimeGroup",
-            children: [Ut && (0, Ot.jsx)("span", {
-              className: "AchievementCabinetLimitedTimeGame",
-              children: (0, Tt.t)(bt, Ut.scope)
-            }), (0, Ot.jsx)("div", {
-              className: "AchievementCabinetShelfItems",
-              children: et.map((tt => {
-                const pt = (0, Wt.k)(tt.face.definition);
-                return (0, Ot.jsx)(rt, {
-                  badge: tt,
-                  rarities: ht,
-                  picked: tt === Lt,
-                  onPick: pt => {
-                    Rt(tt.key, pt)
-                  },
-                  dragProps: At(tt),
-                  caption: null === pt ? null : (0, Tt.g)(Gt.code, pt)
-                }, tt.key)
-              }))
-            })]
-          }, null !== (pt = null === Ut || void 0 === Ut ? void 0 : Ut.scope) && void 0 !== pt ? pt : "")
-        }))]
-      })
+  },
+  54066: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "instancesVertex",
+      Vr = "#ifdef INSTANCES\nvar finalWorld=mat4x4<f32>(vertexInputs.world0,vertexInputs.world1,vertexInputs.world2,vertexInputs.world3);\n#if defined(PREPASS_VELOCITY) || defined(VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nvar finalPreviousWorld=mat4x4<f32>(\nvertexInputs.previousWorld0,vertexInputs.previousWorld1,\nvertexInputs.previousWorld2,vertexInputs.previousWorld3);\n#endif\n#ifdef THIN_INSTANCES\n#if !defined(WORLD_UBO)\nfinalWorld=uniforms.world*finalWorld;\n#else\nfinalWorld=mesh.world*finalWorld;\n#endif\n#if defined(PREPASS_VELOCITY) || defined(VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nfinalPreviousWorld=uniforms.previousWorld*finalPreviousWorld;\n#endif\n#endif\n#else\n#if !defined(WORLD_UBO)\nvar finalWorld=uniforms.world;\n#else\nvar finalWorld=mesh.world;\n#endif\n#if defined(PREPASS_VELOCITY) || defined(VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nvar finalPreviousWorld=uniforms.previousWorld;\n#endif\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
-    var wt = ht(45800),
-      xt = ht(45756),
-      Ht = ht(45817);
-
-    function Vt(tt) {
-      let {
-        snapshot: pt,
-        sets: ht,
-        onPick: Rt,
-        onCreatorGames: bt
-      } = tt;
-      const {
-        t: Gt
-      } = (0, Ut.A)(), kt = (0, Ht.f)(pt), mt = (0, Lt.useRef)(null), rt = `${ht.map((tt=>tt.scope)).join()}/${kt.length>0}`, {
-        before: ft,
-        after: Kt
-      } = (0, et.e)(mt, "x", rt), it = (tt, pt) => {
-        const ht = mt.current,
-          Lt = tt * ht.clientWidth * .75,
-          Rt = (0, et.c)(ht, "x", ht.scrollLeft + Lt),
-          At = tt < 0 ? ht.firstElementChild : ht.lastElementChild;
-        (tt < 0 ? !Rt.before : !Rt.after) && At instanceof HTMLElement && document.activeElement === pt && pt.matches(":focus-visible") && At.focus({
-          preventScroll: !0
-        }), ht.scrollBy({
-          left: Lt,
-          behavior: "smooth"
-        })
-      };
-      return (0, Ot.jsxs)("div", {
-        className: "AchievementSetPickerFrame",
-        children: [ft && (0, Ot.jsx)(ct, {
-          direction: -1,
-          onClick: it
-        }), (0, Ot.jsxs)("div", {
-          ref: mt,
-          className: At()("AchievementSetPicker", {
-            FadeBefore: ft,
-            FadeAfter: Kt
-          }),
-          children: [ht.map((tt => {
-            const ht = (0, xt.w)(pt, tt);
-            return (0, Ot.jsx)(zt, {
-              name: (0, Tt.t)(Gt, tt.scope),
-              count: Gt("achievements:unlockedCount", {
-                unlocked: ht.unlocked,
-                total: ht.total
-              }),
-              toClaim: ht.toClaim,
-              mastered: ht.mastered,
-              onClick: () => {
-                Rt(tt.scope)
-              }
-            }, tt.scope)
-          })), kt.length > 0 && (0, Ot.jsx)(zt, {
-            name: Gt("achievements:creatorGames"),
-            count: Gt("achievements:creatorUnlockedCount", {
-              count: kt.reduce(((tt, pt) => tt + pt.unlocked), 0)
-            }),
-            mastered: !1,
-            onClick: bt
-          })]
-        }), Kt && (0, Ot.jsx)(ct, {
-          direction: 1,
-          onClick: it
-        })]
-      })
+  },
+  54063: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "logDepthDeclaration",
+      Vr = "#ifdef LOGARITHMICDEPTH\nuniform logarithmicDepthConstant: f32;varying vFragmentDepth: f32;\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
-
-    function ct(tt) {
-      let {
-        direction: pt,
-        onClick: ht
-      } = tt;
-      const {
-        t: Lt
-      } = (0, Ut.A)();
-      return (0, Ot.jsx)("button", {
-        type: "button",
-        className: At()("AchievementSetPickerArrow", pt < 0 ? "AchievementSetPickerArrowBefore" : "AchievementSetPickerArrowAfter"),
-        "aria-label": Lt(pt < 0 ? "achievements:setsBack" : "achievements:setsMore"),
-        "data-pad-ignore": !0,
-        onClick: tt => {
-          ht(pt, tt.currentTarget)
-        },
-        children: (0, Ot.jsx)(Gt.e, {
-          name: pt < 0 ? "caret-left" : "caret-right"
-        })
-      })
+  },
+  54098: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "logDepthVertex",
+      Vr = "#ifdef LOGARITHMICDEPTH\nvertexOutputs.vFragmentDepth=1.0+vertexOutputs.position.w;vertexOutputs.position.z=log2(max(0.000001,vertexOutputs.vFragmentDepth))*uniforms.logarithmicDepthConstant;\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
-
-    function zt(tt) {
-      let {
-        name: pt,
-        count: ht,
-        toClaim: Lt = 0,
-        mastered: Rt,
-        onClick: bt
-      } = tt;
-      const {
-        t: Gt,
-        selectedLanguage: et
-      } = (0, Ut.A)(), kt = Gt("achievements:toClaim", {
-        count: Lt.toLocaleString(et.code)
-      });
-      return (0, Ot.jsxs)("div", {
-        ...(0, ft._)({
-          focusOnClick: !1
-        }),
-        className: At()("AchievementSetPickerChip", {
-          Mastered: Rt
-        }),
-        onClick: bt,
-        children: [(0, Ot.jsx)("span", {
-          className: "AchievementSetPickerName",
-          children: pt
-        }), (0, Ot.jsx)("span", {
-          className: "AchievementSetPickerCount",
-          children: ht
-        }), Lt > 0 && (0, Ot.jsx)("span", {
-          className: "AchievementSetPickerClaim",
-          title: kt,
-          "aria-label": kt,
-          children: Lt.toLocaleString(et.code)
-        })]
-      })
+  },
+  54052: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "mainUVVaryingDeclaration",
+      Vr = "#ifdef MAINUV{X}\nvarying vMainUV{X}: vec2f;\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
-
-    function Et(tt, pt, ht) {
-      const Lt = [...tt];
-      return ht < Lt.length ? [Lt[pt], Lt[ht]] = [Lt[ht], Lt[pt]] : Lt.push(...Lt.splice(pt, 1)), Lt
+  },
+  54022: (rr, Wr, or) => {
+    or.d(Wr, {
+      c: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "meshUboDeclaration",
+      Vr = "struct Mesh {world : mat4x4<f32>,\nvisibility : f32,};var<uniform> mesh : Mesh;\n#define WORLD_UBO\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
-
-    function St(tt, pt, ht) {
-      let Lt;
-      if ("shelf" === pt.from) {
-        if (null === pt.badge.face.unlockedAt || "off" === ht) return null;
-        Lt = function(tt, pt, ht) {
-          const Lt = tt.findIndex((tt => (0, kt.d)(pt, tt))),
-            Rt = [...tt];
-          return -1 !== Lt ? (Rt[Lt] = pt.face.key, Et(Rt, Lt, ht)) : (ht < Rt.length ? Rt[ht] = pt.face.key : Rt.push(pt.face.key), Rt)
-        }(tt, pt.badge, ht)
-      } else {
-        if (pt.index < 0 || pt.index >= tt.length) return null;
-        const {
-          index: Rt
-        } = pt;
-        Lt = "off" === ht ? tt.filter(((tt, pt) => pt !== Rt)) : Et(tt, Rt, ht)
-      }
-      return Lt.length === tt.length && Lt.every(((pt, ht) => pt === tt[ht])) || Lt.length > bt.e ? null : Lt
+  },
+  54013: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "sceneUboDeclaration",
+      Vr = "struct Scene {viewProjection : mat4x4<f32>,\n#ifdef MULTIVIEW\nviewProjectionR : mat4x4<f32>,\n#endif \nview : mat4x4<f32>,\nprojection : mat4x4<f32>,\nvEyePosition : vec4<f32>,\ninverseProjection : mat4x4<f32>,};\n#define SCENE_UBO\nvar<uniform> scene : Scene;\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
-    const Jt = 400,
-      tp = 8,
-      pp = 24,
-      hp = 48,
-      Lp = .84,
-      Rp = 50,
-      Ap = "data-achievement-drop",
-      bp = {
-        phase: "idle"
+  },
+  54093: (rr, Wr, or) => {
+    or.d(Wr, {
+      c: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "vertexColorMixing",
+      Vr = "#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\nvertexOutputs.vColor=vec4f(1.0);\n#ifdef VERTEXCOLOR\n#ifdef VERTEXALPHA\nvertexOutputs.vColor*=colorUpdated;\n#else\nvertexOutputs.vColor=vec4f(vertexOutputs.vColor.rgb*colorUpdated.rgb,vertexOutputs.vColor.a);\n#endif\n#endif\n#ifdef INSTANCESCOLOR\nvertexOutputs.vColor*=vertexInputs.instanceColor;\n#endif\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
+    }
+  },
+  54008: (rr, Wr, or) => {
+    or.r(Wr), or.d(Wr, {
+      defaultVertexShaderWGSL: () => FW
+    });
+    var mr = or(41233),
+      xr = or(54013),
+      Vr = or(54022),
+      Zr = or(54031);
+    const dr = "uvAttributeDeclaration",
+      Rr = "#if defined(UV{X}) && !defined(USE_VERTEX_PULLING)\nattribute uv{X}: vec2f;\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[dr] || (mr.b.IncludesShadersStoreWGSL[dr] = Rr);
+    const gr = {
+      name: dr,
+      shader: Rr
+    };
+    var Xr = or(54037),
+      nr = or(54041),
+      Sr = or(54046),
+      Er = or(54050);
+    const Br = "prePassVertexDeclaration",
+      Nr = "#ifdef PREPASS\n#ifdef PREPASS_LOCAL_POSITION\nvarying vPosition : vec3f;\n#endif\n#ifdef PREPASS_DEPTH\nvarying vViewPos: vec3f;\n#endif\n#ifdef PREPASS_NORMALIZED_VIEW_DEPTH\nvarying vNormViewDepth: f32;\n#endif\n#if defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR)\nuniform previousViewProjection: mat4x4f;varying vCurrentPosition: vec4f;varying vPreviousPosition: vec4f;\n#endif\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[Br] || (mr.b.IncludesShadersStoreWGSL[Br] = Nr);
+    const Ur = {
+      name: Br,
+      shader: Nr
+    };
+    var zr = or(54052);
+    const Dr = "samplerVertexDeclaration",
+      pr = "#if defined(_DEFINENAME_) && _DEFINENAME_DIRECTUV==0\nvarying v_VARYINGNAME_UV: vec2f;\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[Dr] || (mr.b.IncludesShadersStoreWGSL[Dr] = pr);
+    const Kr = {
+        name: Dr,
+        shader: pr
       },
-      Up = {
-        type: "none"
-      };
-
-    function Gp(tt, pt) {
-      return {
-        state: tt,
-        effect: pt
-      }
-    }
-
-    function ep(tt) {
-      return Gp(bp, "dragging" === tt.phase ? {
-        type: "cancel"
-      } : "pending" === tt.phase ? {
-        type: "release"
-      } : Up)
-    }
-
-    function kp(tt, pt, ht) {
-      return Math.hypot(pt - tt.startX, ht - tt.startY) > tp
-    }
-
-    function mp(tt) {
-      return String(tt)
-    }
-    var Tp = ht(11528);
-    const Op = 600,
-      rp = 150;
-
-    function fp(tt, pt) {
-      var ht, Lt, Rt;
-      return "off" === (Rt = null === (ht = document.elementFromPoint(tt, pt)) || void 0 === ht || null === (Lt = ht.closest(`[${Ap}]`)) || void 0 === Lt ? void 0 : Lt.getAttribute(Ap)) || "row" === Rt ? Rt : null !== Rt && void 0 !== Rt && /^\d+$/.test(Rt) ? Number(Rt) : null
-    }
-
-    function Kp(tt) {
-      const pt = new AbortController;
-      window.addEventListener("click", (ht => {
-        ht.target instanceof Node && tt.contains(ht.target) && (ht.preventDefault(), ht.stopPropagation()), pt.abort()
-      }), {
-        capture: !0,
-        signal: pt.signal
-      }), setTimeout((() => {
-        pt.abort()
-      }), Op)
-    }
-
-    function ip(tt, pt, ht, Lt, Rt, At, bt) {
-      let Ut, Gt = bp,
-        et = 0,
-        kt = 0,
-        mt = null,
-        Tt = {
-          x: tt.clientX,
-          y: tt.clientY
-        },
-        Ot = !1,
-        rt = !1;
-      const ft = new AbortController,
-        Kt = tt.target instanceof Node && tt.target !== pt ? tt.target : null;
-      null === Kt || void 0 === Kt || Kt.addEventListener("touchmove", Rt, {
-        passive: !1,
-        signal: ft.signal
-      });
-      const it = () => {
-          if (null === mt) return null;
-          const tt = (pt = Tt.x, ht = Tt.y, Lt = mt.height, {
-            x: pt,
-            y: ht - pp - Lt / 2
-          });
-          var pt, ht, Lt;
-          mt.moveTo(tt.x, tt.y);
-          const Rt = fp(tt.x, tt.y);
-          return rt = "number" === typeof Rt || "row" === Rt, "row" === Rt ? null : Rt
-        },
-        qt = (tt, pt) => {
-          Tt = {
-            x: tt,
-            y: pt
-          }, At().over(ht, it())
-        },
-        ot = tt => {
-          const pt = tt - kt;
-          if (kt = tt, et = requestAnimationFrame(ot), null === Lt || !Ot || rt) return;
-          const ht = Lt.getBoundingClientRect(),
-            Rt = Lt.scrollTop;
-          Lt.scrollTop += function(tt, pt, ht, Lt) {
-            const Rt = Math.min(hp, (ht - pt) / 3);
-            if (Rt <= 0) return 0;
-            const At = tt < pt + Rt ? -(pt + Rt - tt) : tt > ht - Rt ? tt - (ht - Rt) : 0;
-            if (0 === At) return 0;
-            const bt = Math.ceil(Lp * Math.min(Lt, Rp) * Math.min(1, Math.abs(At) / Rt));
-            return Math.sign(At) * bt
-          }(Tt.y, ht.top, ht.bottom, pt), Lt.scrollTop !== Rt && qt(Tt.x, Tt.y)
-        },
-        It = tt => {
-          var ht;
-          clearTimeout(Ut), cancelAnimationFrame(et), ft.abort(), null === (ht = mt) || void 0 === ht || ht.remove(), mt = null, tt && Kp(pt), bt()
-        },
-        Qt = tt => {
-          switch (tt.type) {
-            case "none":
-              return;
-            case "wait":
-              return void(Ut = setTimeout((() => {
-                Yt({
-                  type: "hold"
-                })
-              }), Jt));
-            case "release":
-              return void It(!1);
-            case "pickUp":
-              return Tp.g.play("badgePickedUp"), mt = function(tt) {
-                var pt, ht;
-                const Lt = null !== (pt = tt.querySelector(".AchievementIcon")) && void 0 !== pt ? pt : tt,
-                  Rt = document.createElement("div");
-                Rt.className = "AchievementShowcaseTouchDragBadge", Rt.style.fontSize = getComputedStyle(tt).fontSize, Rt.append(Lt.cloneNode(!0)), (null !== (ht = tt.closest(".AchievementCabinetView")) && void 0 !== ht ? ht : document.body).append(Rt);
-                const At = Rt.getBoundingClientRect();
-                return {
-                  height: At.height,
-                  moveTo: (tt, pt) => {
-                    Rt.style.transform = `translate(${tt-At.left-At.width/2}px, ${pt-At.top-At.height/2}px)`
-                  },
-                  remove: () => {
-                    Rt.remove()
-                  }
-                }
-              }(pt), At().pickUp(ht), qt(tt.x, tt.y), void(et = requestAnimationFrame((tt => {
-                kt = tt, ot(tt)
-              })));
-            case "drag":
-              return Ot = tt.moved, void qt(tt.x, tt.y);
-            case "drop": {
-              Tt = {
-                x: tt.x,
-                y: tt.y
-              };
-              const pt = it();
-              return It(!0), void At().drop(ht, pt)
-            }
-            case "cancel":
-              return It(!0), void At().cancel();
-            case "tap":
-              return It(!1), At().cancel(), pt.click(), void Kp(pt)
-          }
-        },
-        Yt = tt => {
-          const pt = function(tt, pt) {
-            switch (pt.type) {
-              case "press": {
-                if ("idle" !== tt.phase) return Gp(tt, Up);
-                const {
-                  pointerId: ht,
-                  x: Lt,
-                  y: Rt
-                } = pt;
-                return Gp({
-                  phase: "pending",
-                  pointerId: ht,
-                  startX: Lt,
-                  startY: Rt,
-                  x: Lt,
-                  y: Rt
-                }, {
-                  type: "wait"
-                })
-              }
-              case "pointerDown":
-                return "idle" === tt.phase || pt.pointerId === tt.pointerId ? Gp(tt, Up) : ep(tt);
-              case "move": {
-                if ("idle" === tt.phase || pt.pointerId !== tt.pointerId) return Gp(tt, Up);
-                const {
-                  x: ht,
-                  y: Lt
-                } = pt;
-                if ("pending" === tt.phase) return kp(tt, ht, Lt) ? ep(tt) : Gp({
-                  ...tt,
-                  x: ht,
-                  y: Lt
-                }, Up);
-                const Rt = tt.moved || kp(tt, ht, Lt);
-                return Gp({
-                  ...tt,
-                  moved: Rt
-                }, {
-                  type: "drag",
-                  x: ht,
-                  y: Lt,
-                  moved: Rt
-                })
-              }
-              case "hold":
-                return "pending" !== tt.phase ? Gp(tt, Up) : Gp({
-                  phase: "dragging",
-                  pointerId: tt.pointerId,
-                  startX: tt.startX,
-                  startY: tt.startY,
-                  moved: !1
-                }, {
-                  type: "pickUp",
-                  x: tt.x,
-                  y: tt.y
-                });
-              case "up":
-                return "idle" === tt.phase || pt.pointerId !== tt.pointerId ? Gp(tt, Up) : "pending" === tt.phase ? Gp(bp, {
-                  type: "release"
-                }) : Gp(bp, tt.moved || kp(tt, pt.x, pt.y) ? {
-                  type: "drop",
-                  x: pt.x,
-                  y: pt.y
-                } : {
-                  type: "tap"
-                });
-              case "cancel":
-                return "idle" === tt.phase || void 0 !== pt.pointerId && pt.pointerId !== tt.pointerId ? Gp(tt, Up) : ep(tt)
-            }
-          }(Gt, tt);
-          Gt = pt.state, Qt(pt.effect)
-        },
-        {
-          signal: Bt
-        } = ft;
-      return window.addEventListener("pointerdown", (tt => {
-        Yt({
-          type: "pointerDown",
-          pointerId: tt.pointerId
-        })
-      }), {
-        capture: !0,
-        signal: Bt
-      }), window.addEventListener("pointermove", (tt => {
-        Yt({
-          type: "move",
-          pointerId: tt.pointerId,
-          x: tt.clientX,
-          y: tt.clientY
-        })
-      }), {
-        signal: Bt
-      }), window.addEventListener("pointerup", (tt => {
-        Yt({
-          type: "up",
-          pointerId: tt.pointerId,
-          x: tt.clientX,
-          y: tt.clientY
-        })
-      }), {
-        signal: Bt
-      }), window.addEventListener("pointercancel", (tt => {
-        Yt({
-          type: "cancel",
-          pointerId: tt.pointerId
-        })
-      }), {
-        signal: Bt
-      }), window.addEventListener("contextmenu", (tt => {
-        tt.preventDefault()
-      }), {
-        capture: !0,
-        signal: Bt
-      }), window.addEventListener("visibilitychange", (() => {
-        document.hidden && Yt({
-          type: "cancel"
-        })
-      }), {
-        signal: Bt
-      }), window.addEventListener("blur", (() => {
-        Yt({
-          type: "cancel"
-        })
-      }), {
-        signal: Bt
-      }), Yt({
-        type: "press",
-        pointerId: tt.pointerId,
-        x: tt.clientX,
-        y: tt.clientY
-      }), {
-        dispatch: Yt,
-        dragging: () => "dragging" === Gt.phase
-      }
-    }
-
-    function qp(tt, pt, ht) {
-      const [Rt, At] = (0, Lt.useState)(null), [bt, Ut] = (0, Lt.useState)(null), [Gt, et] = (0, Lt.useState)((() => window.matchMedia("(pointer: fine)").matches)), kt = (0, Lt.useRef)(void 0), mt = () => {
-        clearTimeout(kt.current), At(null), Ut(null)
-      }, Tt = function(tt, pt) {
-        const ht = (0, Lt.useRef)(pt);
-        ht.current = pt;
-        const Rt = (0, Lt.useRef)(null),
-          At = (0, Lt.useCallback)((() => {
-            var tt;
-            null === (tt = Rt.current) || void 0 === tt || tt.dispatch({
-              type: "cancel"
-            })
-          }), []);
-        (0, Lt.useEffect)((() => At), [At]);
-        const bt = (0, Lt.useRef)({
-          swiped: !1,
-          lastScrollAt: -1 / 0
-        });
-        (0, Lt.useEffect)((() => {
-          const pt = tt.current;
-          if (null === pt) return;
-          const ht = new AbortController,
-            {
-              signal: Lt
-            } = ht;
-          return pt.addEventListener("scroll", (() => {
-            bt.current.lastScrollAt = performance.now()
-          }), {
-            passive: !0,
-            signal: Lt
-          }), pt.addEventListener("pointercancel", (() => {
-            bt.current.swiped = !0
-          }), {
-            signal: Lt
-          }), window.addEventListener("pointerup", (() => {
-            bt.current.swiped = !1
-          }), {
-            signal: Lt
-          }), () => {
-            ht.abort()
-          }
-        }), [tt]);
-        const Ut = (0, Lt.useCallback)((tt => {
-            var pt;
-            null !== (pt = Rt.current) && void 0 !== pt && pt.dragging() && tt.cancelable && tt.preventDefault()
-          }), []),
-          Gt = (0, Lt.useCallback)((tt => {
-            null === tt || void 0 === tt || tt.addEventListener("touchmove", Ut, {
-              passive: !1
-            })
-          }), [Ut]);
-        return {
-          press: (pt, Lt, At) => {
-            if (!pt.isPrimary || null !== Rt.current) return;
-            if (bt.current.swiped && performance.now() - bt.current.lastScrollAt < rp) return;
-            const Gt = ip(pt, Lt, At, tt.current, Ut, (() => ht.current), (() => {
-              Rt.current === Gt && (Rt.current = null)
-            }));
-            Rt.current = Gt
-          },
-          cancel: At,
-          scrollBlocker: Gt
-        }
-      }(ht, {
-        pickUp: At,
-        over: (pt, ht) => {
-          Ut(null !== ht && null !== St(tt, pt, ht) ? ht : null)
-        },
-        drop: (ht, Lt) => {
-          const Rt = null === Lt ? null : St(tt, ht, Lt);
-          mt(), null !== Rt && (null === pt || void 0 === pt || pt(Rt))
-        },
-        cancel: mt
-      }), Ot = tt.join("\n"), {
-        cancel: rt
-      } = Tt;
-      (0, Lt.useEffect)((() => {
-        rt(), clearTimeout(kt.current), At(null), Ut(null)
-      }), [Ot, rt]);
-      const ft = pt => null === Rt ? null : St(tt, Rt, pt),
-        Kt = tt => ({
-          [Ap]: mp(tt),
-          onDragOver: pt => {
-            pt.stopPropagation(), null !== ft(tt) ? (pt.preventDefault(), pt.dataTransfer.dropEffect = "move", Ut(tt)) : Ut(null)
-          },
-          onDragLeave: pt => {
-            (function(tt) {
-              const {
-                relatedTarget: pt,
-                currentTarget: ht,
-                clientX: Lt,
-                clientY: Rt
-              } = tt;
-              if (pt instanceof Node) return !ht.contains(pt);
-              const At = ht.getBoundingClientRect();
-              return Lt < At.left || Lt >= At.right || Rt < At.top || Rt >= At.bottom
-            })(pt) && Ut((pt => pt === tt ? null : pt))
-          },
-          onDrop: ht => {
-            ht.preventDefault(), ht.stopPropagation();
-            const Lt = ft(tt);
-            mt(), null !== Lt && (null === pt || void 0 === pt || pt(Lt))
-          }
-        }),
-        it = tt => ({
-          ref: Tt.scrollBlocker,
-          draggable: Gt,
-          onPointerDown: pt => {
-            et("mouse" === pt.pointerType), "mouse" !== pt.pointerType && Tt.press(pt.nativeEvent, pt.currentTarget, tt)
-          },
-          onDragStart: pt => {
-            ! function(tt) {
-              tt.dataTransfer.effectAllowed = "move", tt.dataTransfer.setData("text/plain", "")
-            }(pt), clearTimeout(kt.current), kt.current = setTimeout((() => {
-              At(tt)
-            }))
-          },
-          onDragEnd: mt
-        });
-      return {
-        shelfBadge: tt => null !== pt && null !== tt.face.unlockedAt ? it({
-          from: "shelf",
-          badge: tt
-        }) : void 0,
-        slot: (tt, ht) => ({
-          props: null === pt ? {} : {
-            ...ht ? it({
-              from: "showcase",
-              index: tt
-            }) : {},
-            ...Kt(tt)
-          },
-          dragged: "showcase" === (null === Rt || void 0 === Rt ? void 0 : Rt.from) && Rt.index === tt,
-          target: null !== ft(tt),
-          over: bt === tt
-        }),
-        row: () => null === pt ? {} : {
-          [Ap]: mp("row"),
-          onDragOver: tt => {
-            tt.stopPropagation(), Ut(null)
-          },
-          onDrop: tt => {
-            tt.stopPropagation()
-          }
-        },
-        off: () => null === pt ? {} : Kt("off")
-      }
-    }
-    const op = "(max-width: 600px)",
-      Ip = .6,
-      Qp = 120;
-
-    function Yp(tt, pt) {
-      return pt.offsetHeight + (parseFloat(getComputedStyle(tt).rowGap) || 0)
-    }
-
-    function Bp(tt) {
-      let {
-        snapshot: pt,
-        context: ht,
-        openOnKey: Rt = null
-      } = tt;
-      const {
-        t: ft,
-        selectedLanguage: Kt
-      } = (0, Ut.A)(), [it, qt] = (0, Lt.useState)(null), ot = (0, Lt.useRef)(new Map), It = (0, Lt.useRef)(null), Qt = (0, Lt.useRef)(null), Yt = (0, Lt.useRef)(null), Bt = (0, Lt.useRef)(null), Dt = (0, Lt.useRef)(null), Mt = (0, Wt.r)(pt.shown.sets), Ct = (0, Lt.useMemo)((() => (0, kt.k)(pt, Mt)), [pt, Mt]), jt = Ct.map((tt => tt.scope)).join(), lt = void 0 === pt.otherPlayer || null !== ht.saveShowcase, Xt = function(tt, pt) {
-        const [ht, Rt] = (0, Lt.useState)(null), At = pt && !1 !== ht, {
-          cabinet: bt,
-          column: Ut,
-          showcase: Gt,
-          shelves: et
-        } = tt;
-        (0, Lt.useLayoutEffect)((() => {
-          const tt = bt.current,
-            pt = Ut.current,
-            ht = Gt.current;
-          if (null === tt || null === pt || null === ht) return;
-          const Lt = () => {
-            const Lt = window.matchMedia(op).matches ? tt.clientHeight * Ip : 0;
-            Rt(pt.clientHeight - Lt - Yp(pt, ht) >= Qp)
-          };
-          Lt();
-          const At = new ResizeObserver(Lt);
-          return At.observe(pt), At.observe(ht), () => {
-            At.disconnect()
-          }
-        }), [bt, Ut, Gt, At]);
-        const kt = (0, Lt.useRef)(null);
-        return (0, Lt.useLayoutEffect)((() => {
-          if (null === ht) return;
-          const tt = kt.current;
-          if (kt.current = At, !1 !== tt || !At) return;
-          const pt = Ut.current,
-            Lt = Gt.current,
-            Rt = et.current,
-            bt = null === Rt || void 0 === Rt ? void 0 : Rt.querySelector(".AchievementCabinetBadge.Picked");
-          if (pt && Lt && Rt && bt) {
-            const tt = bt.getBoundingClientRect(),
-              ht = Rt.getBoundingClientRect().top - tt.top;
-            ht > 0 && ht < Yp(pt, Lt) + tt.height && (Rt.scrollTop -= ht)
-          }
-        }), [Ut, Gt, et, At, ht]), At
-      }({
-        cabinet: Dt,
-        column: Yt,
-        showcase: Bt,
-        shelves: Qt
-      }, lt && pt.showcase.length > 0), st = (0, Lt.useMemo)((() => (0, Wt.g)(pt, Mt)), [pt, Mt]), {
-        after: dt
-      } = (0, et.e)(Qt, "y", `${jt}|${Xt}|${st.length>0}`), {
-        saveShowcase: Pt
-      } = ht, gt = (0, ut.d)(), nt = qp(pt.showcase, Pt && !gt ? tt => {
-        Pt(tt).catch((tt => {
-          console.warn("Couldn't save the achievement showcase", tt)
-        }))
-      } : null, Qt), vt = (0, Lt.useMemo)((() => Ct.map((tt => ({
-        set: tt,
-        badges: (0, kt.v)(pt, tt, Mt),
-        mastered: (0, xt.w)(pt, tt, Mt).mastered,
-        retiresAtMs: (0, Wt.o)(tt)
-      })))), [pt, Ct, Mt]), Zt = (0, Lt.useMemo)((() => [...vt, ...st].flatMap((tt => tt.badges))), [vt, st]), [yt] = (0, Lt.useState)((() => null !== Rt && (0, kt.h)(Zt, Rt) ? Rt : null)), [Ht, ct] = (0, Lt.useState)((() => {
-        const tt = null === yt ? null : (0, kt.h)(Zt, yt);
-        return null === yt || null === tt || tt.face.key === yt ? null : {
-          badgeKey: tt.key,
-          tierKey: yt
-        }
-      })), [zt, Et] = (0, Lt.useState)(null !== yt), [St, Jt] = (0, Lt.useState)((() => ({
-        withRecord: pt.hasRecord,
-        key: null !== yt && void 0 !== yt ? yt : (0, kt.p)(pt, vt[0].badges)
-      })));
-      !St.withRecord && pt.hasRecord && Jt({
-        withRecord: !0,
-        key: null !== yt && void 0 !== yt ? yt : (0, kt.p)(pt, vt[0].badges)
-      }), (0, Lt.useEffect)((() => {
-        if (null === yt) return;
-        const tt = requestAnimationFrame((() => {
-          var tt;
-          const pt = null === (tt = Qt.current) || void 0 === tt ? void 0 : tt.querySelector(".AchievementCabinetBadge.Picked");
-          null === pt || void 0 === pt || pt.scrollIntoView({
-            block: window.matchMedia(op).matches ? "start" : "nearest"
-          })
-        }));
-        return () => {
-          cancelAnimationFrame(tt)
-        }
-      }), []);
-      const tp = null !== it && void 0 !== it ? it : St.key,
-        pp = null === tp ? null : (0, kt.h)(Zt, tp),
-        hp = (tt, pt) => {
-          qt(tt), ct(null), Et(!0), null !== pt && window.matchMedia(op).matches && requestAnimationFrame((() => {
-            pt.scrollIntoView({
-              block: "start",
-              behavior: "smooth"
-            })
-          }))
-        },
-        Lp = lt && (0, Ot.jsxs)("div", {
-          ...nt.row(),
-          ref: Bt,
-          className: "AchievementCabinetShowcase",
-          children: [Array.from({
-            length: bt.e
-          }, ((tt, ht) => {
-            const Lt = ht < pt.showcase.length ? (0, xt.g)(pt, pt.showcase[ht]) : null,
-              Rt = nt.slot(ht, null !== Lt),
-              bt = {
-                ...Rt.props,
-                className: At()("AchievementCabinetShowcaseSlot", {
-                  Dragged: Rt.dragged,
-                  DropTarget: Rt.target,
-                  DropOver: Rt.over
-                })
-              };
-            return Lt ? (0, Ot.jsx)("button", {
-              ...bt,
-              type: "button",
-              onClick: tt => {
-                hp(Lt.key, Xt ? null : tt.currentTarget)
-              },
-              children: (0, Ot.jsx)(mt.e, {
-                scope: Lt.scope,
-                id: Lt.id,
-                locked: !1
-              })
-            }, ht) : (0, Ot.jsx)("span", {
-              ...bt
-            }, ht)
-          })), (0, Ot.jsx)("span", {
-            className: "AchievementCabinetShowcaseLabel",
-            children: ft("achievements:showcaseLabel")
-          })]
-        });
-      return (0, Ot.jsxs)("div", {
-        ref: Dt,
-        className: At()("AchievementCabinetView", {
-          SheetOpen: zt && null !== pp
-        }),
-        children: [(0, Ot.jsx)(Vt, {
-          snapshot: pt,
-          sets: Ct,
-          onPick: tt => {
-            var pt, ht, Lt;
-            const Rt = vt.find((pt => pt.set.scope === tt)).badges,
-              At = null !== (pt = (0, kt.o)(Rt)) && void 0 !== pt ? pt : null === (ht = Rt[0]) || void 0 === ht ? void 0 : ht.key;
-            At && (qt(At), ct(null)), Et(!1), null === (Lt = ot.current.get(tt)) || void 0 === Lt || Lt.scrollIntoView({
-              block: "start",
-              behavior: "smooth"
-            })
-          },
-          onCreatorGames: () => {
-            var tt;
-            Et(!1), null === (tt = It.current) || void 0 === tt || tt.scrollIntoView({
-              block: "start",
-              behavior: "smooth"
-            })
-          }
-        }), (0, Ot.jsxs)("div", {
-          className: "AchievementCabinetPanes",
-          children: [(0, Ot.jsxs)("div", {
-            ...nt.off(),
-            ref: Yt,
-            className: "AchievementCabinetShelvesColumn",
-            children: [Xt && Lp, (0, Ot.jsxs)("div", {
-              ref: Qt,
-              className: At()("AchievementCabinetShelves", {
-                MoreBelow: dt
-              }),
-              children: [!Xt && Lp, vt.map((tt => {
-                let {
-                  set: Lt,
-                  badges: Rt,
-                  mastered: At,
-                  retiresAtMs: bt
-                } = tt;
-                const Ut = (0, xt.p)(pt, Lt.scope),
-                  et = null === bt || At ? null : (0, Wt.c)(bt, Mt);
-                return (0, Ot.jsxs)("section", {
-                  ref: tt => {
-                    tt ? ot.current.set(Lt.scope, tt) : ot.current.delete(Lt.scope)
-                  },
-                  className: "AchievementCabinetShelf",
-                  children: [(0, Ot.jsxs)("div", {
-                    className: "AchievementCabinetShelfLabel",
-                    children: [At && (0, Ot.jsx)(Gt.e, {
-                      name: "crown"
-                    }), (0, Ot.jsx)("span", {
-                      children: (0, Tt.t)(ft, Lt.scope)
-                    }), Ut > 0 && (0, Ot.jsx)("span", {
-                      className: "AchievementCabinetShelfSecrets",
-                      children: 1 === Ut ? ft("achievements:secretsEarnedOne") : ft("achievements:secretsEarnedMany", {
-                        count: Ut.toLocaleString(Kt.code)
-                      })
-                    }), et && (0, Ot.jsx)("span", {
-                      className: "AchievementCabinetShelfEndsIn",
-                      children: (0, Tt.m)(ft, Kt.code, et)
-                    })]
-                  }), (0, Ot.jsx)("div", {
-                    className: "AchievementCabinetShelfItems",
-                    children: Rt.map((tt => {
-                      const pt = (0, Wt.f)(tt, Mt);
-                      return (0, Ot.jsx)(rt, {
-                        badge: tt,
-                        rarities: ht.rarities,
-                        picked: tt === pp,
-                        onPick: pt => {
-                          hp(tt.key, pt)
-                        },
-                        dragProps: nt.shelfBadge(tt),
-                        endsIn: null === pt || pt === bt ? null : (0, Wt.c)(pt, Mt)
-                      }, tt.key)
-                    }))
-                  })]
-                }, Lt.scope)
-              })), st.length > 0 && (0, Ot.jsx)(Nt, {
-                groups: st,
-                rarities: ht.rarities,
-                picked: pp,
-                onPick: hp,
-                dragProps: nt.shelfBadge
-              }), (0, Ot.jsx)("div", {
-                ref: It,
-                children: (0, Ot.jsx)(wt.e, {
-                  snapshot: pt
-                })
-              }), (0, Ot.jsx)("div", {
-                className: "AchievementCabinetSheetSpace"
-              })]
-            })]
-          }), pp && (0, Ot.jsx)(Ft, {
-            badge: pp,
-            snapshot: pt,
-            context: ht,
-            shownKey: (null === Ht || void 0 === Ht ? void 0 : Ht.badgeKey) === pp.key ? Ht.tierKey : null,
-            onShowTier: tt => {
-              ct({
-                badgeKey: pp.key,
-                tierKey: tt
-              })
-            },
-            onClose: () => {
-              Et(!1)
-            },
-            nowMs: Mt
-          }, pp.key)]
-        })]
-      })
-    }
-  },
-  45765: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => mt,
-      g: () => kt,
-      i: () => et
-    });
-    var Lt = ht(64),
-      Rt = ht(1418),
-      At = ht(1762),
-      bt = ht(45752),
-      Ut = ht(40239),
-      Gt = ht(1504);
-
-    function et(tt) {
-      const [pt, ht] = (0, Lt.useState)(null), [Rt, At] = (0, Lt.useState)(null);
-      return {
-        claiming: pt === tt,
-        failed: Rt === tt,
-        send: pt => {
-          ht(tt), At(null), pt().catch((pt => {
-            console.warn("Couldn't claim achievements", pt), At(tt)
-          })).finally((() => {
-            ht((pt => pt === tt ? null : pt))
-          }))
-        }
-      }
-    }
-
-    function kt(tt) {
-      let {
-        badge: pt,
-        claims: ht,
-        className: Lt,
-        failedClassName: kt
-      } = tt;
-      const {
-        t: mt,
-        selectedLanguage: Tt
-      } = (0, Rt.A)(), Ot = et(pt.key), rt = (0, bt.j)(pt);
-      return rt ? rt.here ? (0, Gt.jsxs)(Gt.Fragment, {
-        children: [(0, Gt.jsx)(At.m, {
-          className: Lt,
-          disabled: Ot.claiming,
-          onClick: () => {
-            Ot.send((() => ht.claim(rt.keys)))
-          },
-          children: [mt("achievements:claim"), ...(0, Ut.G)(mt, Tt.code, rt.xp, rt.rewards)].join(" \xb7 ")
-        }), Ot.failed && (0, Gt.jsx)("span", {
-          className: kt,
-          children: mt("achievements:claimFailed")
-        })]
-      }) : (0, Gt.jsx)(At.m, {
-        className: Lt,
-        disabled: !0,
-        children: mt("achievements:claimIn", {
-          game: (0, Ut.t)(mt, pt.face.scope)
-        })
-      }) : null
-    }
-
-    function mt(tt) {
-      let {
-        snapshot: pt,
-        claims: ht,
-        className: Lt,
-        failedClassName: bt
-      } = tt;
-      const {
-        t: Ut,
-        selectedLanguage: kt
-      } = (0, Rt.A)(), mt = et("all"), Tt = pt.claimable.length;
-      return 0 === Tt ? null : (0, Gt.jsxs)(Gt.Fragment, {
-        children: [(0, Gt.jsx)(At.m, {
-          className: Lt,
-          disabled: mt.claiming,
-          analyticsClick: {
-            id: "achievements.claim_all",
-            value: String(Tt)
-          },
-          onClick: () => {
-            mt.send(ht.claimAll)
-          },
-          children: Ut("achievements:claimAll", {
-            count: Tt.toLocaleString(kt.code)
-          })
-        }), mt.failed && (0, Gt.jsx)("span", {
-          className: bt,
-          children: Ut("achievements:claimFailed")
-        })]
-      })
-    }
-  },
-  45800: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => Ot,
-      f: () => mt
-    });
-    ht(45809);
-    var Lt = ht(1330),
-      Rt = ht.n(Lt),
-      At = ht(1418),
-      bt = ht(40222),
-      Ut = ht(45788),
-      Gt = ht(40239),
-      et = ht(45817),
-      kt = ht(1504);
-
-    function mt() {
-      const {
-        t: tt
-      } = (0, At.A)();
-      return (0, kt.jsx)("span", {
-        className: "AchievementUnverifiedBadge",
-        title: tt("achievements:unverifiedHint"),
-        children: tt("achievements:unverified")
-      })
-    }
-
-    function Tt(tt) {
-      let {
-        snapshot: pt
-      } = tt;
-      const {
-        t: ht,
-        selectedLanguage: Lt
-      } = (0, At.A)(), bt = Lt.code, Ut = (0, et.f)(pt);
-      return (0, kt.jsxs)("div", {
-        className: "AchievementCreatorGames",
-        children: [(0, kt.jsx)("p", {
-          className: "AchievementCreatorGamesNotice",
-          children: 0 === Ut.length ? ht("achievements:creatorGamesEmpty") : ht("achievements:creatorGamesNotice")
-        }), Ut.map((tt => (0, kt.jsxs)("section", {
-          className: Rt()("AchievementCreatorGame", {
-            Current: tt.current
-          }),
-          children: [(0, kt.jsxs)("div", {
-            className: "AchievementCreatorGameHeading",
-            children: [(0, kt.jsx)("span", {
-              className: "AchievementCreatorGameName",
-              children: tt.name
-            }), (0, kt.jsx)(mt, {}), (0, kt.jsx)("span", {
-              className: "AchievementCreatorGameCount",
-              children: null === tt.total ? ht("achievements:creatorUnlockedCount", {
-                count: tt.unlocked.toLocaleString(bt)
-              }) : ht("achievements:unlockedCount", {
-                unlocked: tt.unlocked.toLocaleString(bt),
-                total: tt.total.toLocaleString(bt)
-              })
-            })]
-          }), tt.achievements.map((tt => (0, kt.jsx)(rt, {
-            view: tt
-          }, tt.key)))]
-        }, tt.scope)))]
-      })
-    }
-
-    function Ot(tt) {
-      let {
-        snapshot: pt
-      } = tt;
-      const {
-        t: ht
-      } = (0, At.A)();
-      return 0 === (0, et.f)(pt).length ? null : (0, kt.jsxs)("section", {
-        className: "AchievementCreatorGamesSection",
-        children: [(0, kt.jsx)("h3", {
-          className: "AchievementCreatorGamesSectionTitle",
-          children: ht("achievements:creatorGames")
-        }), (0, kt.jsx)(Tt, {
-          snapshot: pt
-        })]
-      })
-    }
-
-    function rt(tt) {
-      let {
-        view: pt
-      } = tt;
-      const {
-        t: ht,
-        selectedLanguage: Lt
-      } = (0, At.A)(), et = null === pt.unlockedAt;
-      return (0, kt.jsxs)("div", {
-        className: Rt()("AchievementRow", {
-          Locked: et
-        }),
-        children: [(0, kt.jsx)(bt.e, {
-          className: "AchievementRowIcon",
-          scope: pt.scope,
-          id: pt.id,
-          locked: et
-        }), (0, kt.jsxs)("div", {
-          className: "AchievementRowBody",
-          children: [(0, kt.jsx)("span", {
-            className: "AchievementRowTitle",
-            children: pt.title
-          }), (0, kt.jsx)("span", {
-            className: "AchievementRowDescription",
-            children: pt.description
-          }), (0, kt.jsxs)("div", {
-            className: "AchievementRowMeta",
-            children: [pt.progress && (0, kt.jsx)(Ut.b, {
-              value: pt.progress.value,
-              target: pt.progress.target
-            }), null !== pt.unlockedAt && (0, kt.jsx)("span", {
-              children: ht("achievements:unlockedOn", {
-                date: (0, Gt.d)(Lt.code, pt.unlockedAt)
-              })
-            })]
-          })]
-        })]
-      })
-    }
-  },
-  45820: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => kt
-    });
-    var Lt = ht(1330),
-      Rt = ht.n(Lt),
-      At = ht(40255),
-      bt = ht(1418),
-      Ut = ht(1679),
-      Gt = ht(40239),
-      et = ht(1504);
-
-    function kt(tt) {
-      let {
-        level: pt,
-        totalXp: ht,
-        wide: Lt = !1
-      } = tt;
-      const {
-        t: kt,
-        selectedLanguage: mt
-      } = (0, bt.A)();
-      if (!At.c) return null;
-      const Tt = mt.code,
-        Ot = (0, Gt.O)(kt, Tt, pt);
-      let rt;
-      return Lt ? rt = Ot : void 0 !== ht && (rt = kt("achievements:xp", {
-        xp: ht.toLocaleString(Tt)
-      })), (0, et.jsxs)("div", {
-        className: Rt()("AchievementLevelChip", {
-          Wide: Lt
-        }),
-        title: Ot,
-        children: [(0, et.jsxs)("span", {
-          className: "AchievementLevelChipBadge",
-          style: {
-            color: (0, At.d)(pt.level)
-          },
-          children: [(0, et.jsx)(Ut.e, {
-            name: "trophy"
-          }), kt("achievements:accountLevel", {
-            level: pt.level.toLocaleString(Tt)
-          })]
-        }), (Lt || void 0 !== rt) && (0, et.jsxs)("span", {
-          className: "AchievementLevelChipBody",
-          children: [Lt && (0, et.jsx)("span", {
-            className: "AchievementLevelChipBar",
-            children: (0, et.jsx)("span", {
-              className: "AchievementLevelChipFill",
-              style: {
-                width: 100 * pt.xpIntoLevel / pt.xpForNextLevel + "%"
-              }
-            })
-          }), void 0 !== rt && (0, et.jsx)("span", {
-            className: "AchievementLevelChipText",
-            children: rt
-          })]
-        })]
-      })
-    }
-  },
-  45830: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => Gt
-    });
-    const Lt = 64;
-    var Rt = ht(1823),
-      At = ht(1348),
-      bt = ht(4827),
-      Ut = ht(40250);
-    async function Gt(tt) {
-      const pt = await At.userContextManager.getCurrentUserContext(),
-        ht = [];
-      try {
-        for (let At = 0; At < tt.length; At += Lt) {
-          const Ut = {
-              achKeys: tt.slice(At, At + Lt)
-            },
-            Gt = await Rt.d.makeSocialApiRequest("/social/claim-achievements", pt, Ut, {
-              retries: 0
-            });
-          if (ht.push(...Gt.achClaimed), Gt.achPass) {
-            const {
-              achPassSeasonId: tt,
-              achPassXp: ht,
-              achPassGainedXp: Lt
-            } = Gt.achPass;
-            bt.c.noteClaimedXp(pt, tt, ht, Lt)
-          }
-        }
-      } finally {
-        (0, Ut.c)()
-      }
-      return ht
-    }
-  },
-  45783: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => mt,
-      d: () => kt
-    });
-    var Lt = ht(64),
-      Rt = ht(1823),
-      At = ht(1348),
-      bt = ht(40250);
-    let Ut = 0;
-    const Gt = new Set;
-
-    function et(tt) {
-      Ut = tt;
-      for (const pt of Gt) pt()
-    }
-
-    function kt() {
-      const [tt, pt] = (0, Lt.useState)(Ut > 0);
-      return (0, Lt.useEffect)((() => {
-        const tt = () => {
-          pt(Ut > 0)
-        };
-        return tt(), Gt.add(tt), () => {
-          Gt.delete(tt)
-        }
-      }), []), tt
-    }
-    async function mt(tt) {
-      et(Ut + 1);
-      try {
-        const pt = {
-            achKeys: [...tt]
-          },
-          ht = await Rt.d.makeSocialApiRequest("/social/set-achievement-showcase", await At.userContextManager.getCurrentUserContext(), pt, {
-            retries: 0
-          });
-        return (0, bt.c)(), ht.achShowcase
-      } finally {
-        et(Ut - 1)
-      }
-    }
-  },
-  45817: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => bt,
-      f: () => At
-    });
-    var Lt = ht(4129);
-
-    function Rt(tt, pt) {
-      let ht = 0;
-      for (const At in tt.unlocks) {
-        var Rt;
-        (null === (Rt = (0, Lt.k)(At)) || void 0 === Rt ? void 0 : Rt.scope) === pt && ht++
-      }
-      return ht
-    }
-
-    function At(tt) {
-      const {
-        creatorSet: pt
-      } = tt, ht = [];
-      if (pt) {
-        const {
-          scope: At,
-          name: bt
-        } = pt.game, Ut = pt.achievements.map((pt => {
-          const ht = (0, Lt.i)(At, pt.id),
-            Rt = Object.hasOwn(tt.unlocks, ht) ? tt.unlocks[ht] : null,
-            bt = Object.hasOwn(tt.counters, ht) ? tt.counters[ht] : 0;
-          return {
-            key: ht,
-            scope: At,
-            id: pt.id,
-            title: pt.title,
-            description: pt.description,
-            unlockedAt: Rt,
-            progress: null === Rt && void 0 !== pt.target ? {
-              value: Math.min(bt, pt.target),
-              target: pt.target
-            } : null
-          }
-        }));
-        ht.push({
-          scope: At,
-          name: bt,
-          current: !0,
-          unlocked: Rt(tt, At),
-          total: Ut.length,
-          achievements: [...Ut.filter((tt => null !== tt.unlockedAt)), ...Ut.filter((tt => null === tt.unlockedAt))]
-        })
-      }
-      for (const Lt of tt.creatorGames) Lt.scope !== (null === pt || void 0 === pt ? void 0 : pt.game.scope) && ht.push({
-        scope: Lt.scope,
-        name: Lt.name,
-        current: !1,
-        unlocked: Rt(tt, Lt.scope),
-        total: null,
-        achievements: []
-      });
-      return ht
-    }
-
-    function bt(tt, pt) {
-      const ht = (0, Lt.k)(pt);
-      if (!ht || !(0, Lt.j)(ht.scope)) return null;
-      const [Rt] = At(tt), bt = null !== Rt && void 0 !== Rt && Rt.current && Rt.scope === ht.scope ? Rt.achievements.find((tt => tt.key === pt)) : void 0;
-      return bt ? {
-        ...bt,
-        gameName: Rt.name
-      } : null
-    }
-  },
-  45772: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => kt,
-      e: () => Gt
-    });
-    var Lt = ht(64),
-      Rt = ht(1823),
-      At = ht(1345);
-    const bt = 6e4;
-    let Ut = null;
-
-    function Gt() {
-      const {
-        userContext: tt,
-        isUserContextUpdating: pt
-      } = (0, At.d)(), [ht, Gt] = (0, Lt.useState)(null);
-      return (0, Lt.useEffect)((() => {
-        if (pt) return;
-        let ht = !0;
-        return Gt(null),
-          function(tt, pt) {
-            var ht;
-            if ((null === (ht = Ut) || void 0 === ht ? void 0 : ht.userContext) === tt && pt - Ut.requestedAtMs < bt) return Ut.response;
-            const Lt = Rt.d.makeSocialApiRequest("/social/get-friends-achievements", tt, {}),
-              At = {
-                userContext: tt,
-                response: Lt,
-                requestedAtMs: pt
-              };
-            return Ut = At, Lt.catch((() => {
-              Ut === At && (Ut = null)
-            })), Lt
-          }(tt, Date.now()).then((tt => {
-            ht && null !== tt.achHeld && Gt(tt)
-          })).catch((tt => {
-            console.error("Failed to load friends' achievements", tt)
-          })), () => {
-            ht = !1
-          }
-      }), [pt, tt]), ht
-    }
-    let et = null;
-
-    function kt(tt, pt) {
-      if (et) return et(pt);
-      const ht = {
-        achKey: pt
-      };
-      return Rt.d.makeSocialApiRequest("/social/get-achievement-friends", tt, ht).then((tt => tt.achFriends))
-    }
-  },
-  45824: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => et,
-      f: () => kt,
-      h: () => mt
-    });
-    var Lt = ht(64),
-      Rt = ht(40227),
-      At = ht(45731),
-      bt = ht(45830),
-      Ut = ht(45783),
-      Gt = ht(45756);
-    const et = {
-        saveShowcase: Ut.b,
-        claim: bt.e
+      Lr = "bumpVertexDeclaration",
+      lr = "#if defined(BUMP) || defined(PARALLAX) || defined(CLEARCOAT_BUMP) || defined(ANISOTROPIC)\n#if defined(TANGENT) && defined(NORMAL) \nvarying vTBN0: vec3f;varying vTBN1: vec3f;varying vTBN2: vec3f;\n#endif\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[Lr] || (mr.b.IncludesShadersStoreWGSL[Lr] = lr);
+    const Qr = {
+      name: Lr,
+      shader: lr
+    };
+    var Fr = or(54059),
+      ar = or(54061);
+    const Cr = "lightVxFragmentDeclaration",
+      Ar = "#ifdef LIGHT{X}\nuniform vLightData{X}: vec4f;uniform vLightDiffuse{X}: vec4f;\n#ifdef SPECULARTERM\nuniform vLightSpecular{X}: vec4f;\n#else\nvar vLightSpecular{X}: vec4f= vec4f(0.);\n#endif\n#ifdef SHADOW{X}\n#ifdef SHADOWCSM{X}\nuniform lightMatrix{X}: mat4x4f[SHADOWCSMNUM_CASCADES{X}];varying var vPositionFromLight{X}: vec4f[SHADOWCSMNUM_CASCADES{X}];varying var vDepthMetric{X}: f32[SHADOWCSMNUM_CASCADES{X}];varying var vPositionFromCamera{X}: vec4f;\n#elif defined(SHADOWCUBE{X})\n#else\nvarying var vPositionFromLight{X}: vec4f;varying var vDepthMetric{X}: f32;uniform lightMatrix{X}: mat4x4f;\n#endif\nuniform shadowsInfo{X}: vec4f;uniform depthValues{X}: vec2f;\n#endif\n#ifdef SPOTLIGHT{X}\nuniform vLightDirection{X}: vec4f;uniform vLightFalloff{X}: vec4f;\n#elif defined(POINTLIGHT{X})\nuniform vLightFalloff{X}: vec4f;\n#elif defined(HEMILIGHT{X})\nuniform vLightGround{X}: vec3f;\n#endif\n#if defined(AREALIGHT{X}) && defined(AREALIGHTUSED) && defined(AREALIGHTSUPPORTED)\nuniform vLightWidth{X}: vec4f;uniform vLightHeight{X}: vec4f;\n#endif\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[Cr] || (mr.b.IncludesShadersStoreWGSL[Cr] = Ar);
+    const fr = {
+        name: Cr,
+        shader: Ar
       },
-      kt = {
-        achAll: !0
-      };
-
-    function mt(tt, pt) {
-      const [ht, bt] = (0, Lt.useState)(null), Ut = (0, Lt.useRef)(tt);
-      (0, Lt.useEffect)((() => {
-        Ut.current = tt
-      }), [tt]);
-      const et = (0, Lt.useMemo)((() => {
-        var pt;
-        if (null === tt || void 0 === tt || !tt.achView || !tt.achAll) return null;
-        const Lt = (null === ht || void 0 === ht ? void 0 : ht.over) === tt ? ht : null,
-          bt = null === (pt = tt.achOwnClaimable) || void 0 === pt ? void 0 : pt.filter((tt => !(null !== Lt && void 0 !== Lt && Lt.claimed.includes(tt))));
-        let Ut;
-        if (bt && tt.achOwnAll) Ut = function(tt, pt, ht) {
-          var Lt;
-          const Rt = {
-            ...pt.achClaims
-          };
-          for (const At of Object.keys(pt.achUnlocks)) Object.hasOwn(Rt, At) || ht.includes(At) || (Rt[At] = 0);
-          return (0, At.d)({
-            hasRecord: (null !== (Lt = tt.achView.achXp) && void 0 !== Lt ? Lt : 0) > 0 || Object.keys(pt.achUnlocks).length > 0,
-            releasedScopes: tt.achReleasedScopes,
-            scopes: [],
-            rewardScopes: [],
-            unlocks: pt.achUnlocks,
-            claims: Rt,
-            counters: pt.achCounters,
-            showcase: tt.achView.achShowcase,
-            creatorGames: [],
-            creatorSet: null,
-            companions: {}
-          })
-        }(tt, tt.achOwnAll, bt);
-        else {
-          const pt = (0, Gt.b)(tt.achView, tt.achAll, tt.achReleasedScopes);
-          Ut = bt ? function(tt, pt) {
-            const ht = {
-              ...tt.claims
-            };
-            for (const Rt of pt) delete ht[Rt];
-            const Lt = pt.filter((tt => Rt.g.isClaimableIn(tt, [])));
-            return {
-              ...tt,
-              hasRecord: tt.xp > 0 || Object.keys(tt.unlocks).length > 0,
-              claims: ht,
-              unclaimed: pt,
-              claimable: Lt
-            }
-          }(pt, bt) : pt
-        }
-        return null !== Lt && void 0 !== Lt && Lt.showcase ? {
-          ...Ut,
-          showcase: Lt.showcase
-        } : Ut
-      }), [tt, ht]);
-      if (!pt) return {
-        snapshot: et,
-        saveShowcase: null,
-        claims: null
-      };
-      const kt = tt => {
-          const pt = Ut.current;
-          pt && bt((ht => tt((null === ht || void 0 === ht ? void 0 : ht.over) === pt ? ht : {
-            over: pt,
-            showcase: null,
-            claimed: []
-          })))
-        },
-        mt = async tt => {
-          if (tt.length > 0) {
-            const ht = await pt.claim(tt);
-            kt((tt => ({
-              ...tt,
-              claimed: [...tt.claimed, ...ht]
-            })))
-          }
-        };
-      return {
-        snapshot: et,
-        saveShowcase: async tt => {
-          const ht = await pt.saveShowcase(tt);
-          kt((tt => ({
-            ...tt,
-            showcase: ht
-          })))
-        },
-        claims: {
-          claim: mt,
-          claimAll: () => {
-            var tt;
-            return mt(null !== (tt = null === et || void 0 === et ? void 0 : et.claimable) && void 0 !== tt ? tt : [])
-          }
-        }
-      }
+      wr = "lightVxUboDeclaration",
+      Or = "#ifdef LIGHT{X}\nstruct Light{X}\n{vLightData: vec4f,\nvLightDiffuse: vec4f,\nvLightSpecular: vec4f,\n#ifdef SPOTLIGHT{X}\nvLightDirection: vec4f,\nvLightFalloff: vec4f,\n#elif defined(POINTLIGHT{X})\nvLightFalloff: vec4f,\n#elif defined(HEMILIGHT{X})\nvLightGround: vec3f,\n#elif defined(CLUSTLIGHT{X})\nvSliceData: vec2f,\nvSliceRanges: array<vec4f,CLUSTLIGHT_SLICES>,\n#endif\n#if defined(AREALIGHT{X}) && defined(AREALIGHTUSED) && defined(AREALIGHTSUPPORTED)\nvLightWidth: vec4f,\nvLightHeight: vec4f,\n#endif\nshadowsInfo: vec4f,\ndepthValues: vec2f} ;var<uniform> light{X} : Light{X};\n#ifdef SHADOW{X}\n#ifdef SHADOWCSM{X}\nuniform lightMatrix{X}: array<mat4x4f,SHADOWCSMNUM_CASCADES{X}>;varying vPositionFromLight{X}_0: vec4f;varying vDepthMetric{X}_0: f32;varying vPositionFromLight{X}_1: vec4f;varying vDepthMetric{X}_1: f32;varying vPositionFromLight{X}_2: vec4f;varying vDepthMetric{X}_2: f32;varying vPositionFromLight{X}_3: vec4f;varying vDepthMetric{X}_3: f32;varying vPositionFromCamera{X}: vec4f;\n#elif defined(SHADOWCUBE{X})\n#else\nvarying vPositionFromLight{X}: vec4f;varying vDepthMetric{X}: f32;uniform lightMatrix{X}: mat4x4f;\n#endif\n#endif\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[wr] || (mr.b.IncludesShadersStoreWGSL[wr] = Or);
+    const kr = {
+        name: wr,
+        shader: Or
+      },
+      hr = "morphTargetsVertexGlobalDeclaration",
+      cr = "#ifdef MORPHTARGETS\nuniform morphTargetInfluences : array<f32,NUM_MORPH_INFLUENCERS>;\n#ifdef MORPHTARGETS_TEXTURE \nuniform morphTargetTextureIndices : array<f32,NUM_MORPH_INFLUENCERS>;uniform morphTargetTextureInfo : vec3<f32>;var morphTargets : texture_2d_array<f32>;fn readVector3FromRawSampler(targetIndex : i32,vertexIndex : f32)->vec3<f32>\n{ \nlet textureWidth: i32=i32(uniforms.morphTargetTextureInfo.y);let y: i32=i32(vertexIndex)/textureWidth;let x: i32=i32(vertexIndex) % textureWidth;return textureLoad(morphTargets,vec2i(x,y),i32(uniforms.morphTargetTextureIndices[targetIndex]),0).xyz;}\nfn readVector4FromRawSampler(targetIndex : i32,vertexIndex : f32)->vec4<f32>\n{ \nlet textureWidth: i32=i32(uniforms.morphTargetTextureInfo.y); \nlet y: i32=i32(vertexIndex)/textureWidth;let x: i32=i32(vertexIndex) % textureWidth;return textureLoad(morphTargets,vec2i(x,y),i32(uniforms.morphTargetTextureIndices[targetIndex]),0);}\n#endif\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[hr] || (mr.b.IncludesShadersStoreWGSL[hr] = cr);
+    const br = {
+        name: hr,
+        shader: cr
+      },
+      Gr = "morphTargetsVertexDeclaration",
+      tr = "#ifdef MORPHTARGETS\n#ifndef MORPHTARGETS_TEXTURE\n#ifdef MORPHTARGETS_POSITION\nattribute position{X} : vec3<f32>;\n#endif\n#ifdef MORPHTARGETS_NORMAL\nattribute normal{X} : vec3<f32>;\n#endif\n#ifdef MORPHTARGETS_TANGENT\nattribute tangent{X} : vec3<f32>;\n#endif\n#ifdef MORPHTARGETS_UV\nattribute uv_{X} : vec2<f32>;\n#endif\n#ifdef MORPHTARGETS_UV2\nattribute uv2_{X} : vec2<f32>;\n#endif\n#ifdef MORPHTARGETS_COLOR\nattribute color{X} : vec4<f32>;\n#endif\n#elif {X}==0\nuniform morphTargetCount: f32;\n#endif\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[Gr] || (mr.b.IncludesShadersStoreWGSL[Gr] = tr);
+    const er = {
+      name: Gr,
+      shader: tr
+    };
+    var Ir = or(54063);
+    const vr = "vertexPullingDeclaration",
+      Mr = "#ifdef USE_VERTEX_PULLING\n#ifdef VERTEX_PULLING_USE_INDEX_BUFFER\nvar<storage,read> indices : array<u32>;\n#endif\nvar<storage,read> position : array<f32>;uniform vp_position_info : vec4f;\n#ifdef NORMAL\nvar<storage,read> normal : array<f32>;uniform vp_normal_info : vec4f;\n#endif\n#ifdef TANGENT\nvar<storage,read> tangent : array<f32>;uniform vp_tangent_info : vec4f;\n#endif\n#ifdef UV1\nvar<storage,read> uv : array<f32>;uniform vp_uv_info : vec4f;\n#define VP_UV1_SUPPORTED\n#endif\n#ifdef UV2\nvar<storage,read> uv2 : array<f32>;uniform vp_uv2_info : vec4f;\n#define VP_UV2_SUPPORTED\n#endif\n#ifdef UV3\nvar<storage,read> uv3 : array<f32>;uniform vp_uv3_info : vec4f;\n#define VP_UV3_SUPPORTED\n#endif\n#ifdef UV4\nvar<storage,read> uv4 : array<f32>;uniform vp_uv4_info : vec4f;\n#define VP_UV4_SUPPORTED\n#endif\n#ifdef UV5\nvar<storage,read> uv5 : array<f32>;uniform vp_uv5_info : vec4f;\n#define VP_UV5_SUPPORTED\n#endif\n#ifdef UV6\nvar<storage,read> uv6 : array<f32>;uniform vp_uv6_info : vec4f;\n#define VP_UV6_SUPPORTED\n#endif\n#ifdef VERTEXCOLOR\nvar<storage,read> color : array<f32>;uniform vp_color_info : vec4f;\n#endif\n#if NUM_BONE_INFLUENCERS>0\nvar<storage,read> matricesIndices : array<u32>;var<storage,read> matricesWeights : array<f32>;uniform vp_matricesIndices_info : vec4f;uniform vp_matricesWeights_info : vec4f;\n#if NUM_BONE_INFLUENCERS>4\nvar<storage,read> matricesIndicesExtra : array<u32>;var<storage,read> matricesWeightsExtra : array<f32>;uniform vp_matricesIndicesExtra_info : vec4f;uniform vp_matricesWeightsExtra_info : vec4f;\n#endif\n#endif\nfn vp_convertToFloat(word : u32,byteInWord : u32,dataType : u32,normalized : bool)->f32 {switch (dataType) {case 5120u: { \nlet shift=byteInWord*8u;let value=(word>>shift) & 0xFFu;let signedValue=f32(i32(value<<24u)>>24u);if (normalized) { return signedValue/127.0; }\nreturn signedValue;}\ncase 5121u: { \nlet shift=byteInWord*8u;let value=(word>>shift) & 0xFFu;if (normalized) { return f32(value)/255.0; }\nreturn f32(value);}\ncase 5122u: { \nlet shift=(byteInWord & 0xFFFFFFFEu)*8u;let value=(word>>shift) & 0xFFFFu;let signedValue=f32(i32(value<<16u)>>16u);if (normalized) { return signedValue/32767.0; }\nreturn signedValue;}\ncase 5123u: { \nlet shift=(byteInWord & 0xFFFFFFFEu)*8u;let value=(word>>shift) & 0xFFFFu;if (normalized) { return f32(value)/65535.0; }\nreturn f32(value);}\ncase 5126u: { \nreturn bitcast<f32>(word);}\ndefault: { return 0.0; }}}\nfn vp_componentSize(dataType : u32)->u32 {return select(select(2u,1u,dataType==5120u || dataType==5121u),4u,dataType==5126u);}\nfn vp_readVertexIndex(index : u32)->u32 {\n#ifndef VERTEX_PULLING_USE_INDEX_BUFFER\nreturn index;\n#else\n#ifdef VERTEX_PULLING_INDEX_BUFFER_32BITS\nreturn indices[index];\n#else\nlet u32_index=index/2u;let bit_offset=(index & 1u)*16u;return (indices[u32_index]>>bit_offset) & 0xFFFFu;\n#endif\n#endif\n}\nfn vp_readPositionValue(byteOffset : u32,dataType : u32,normalized : bool)->f32 {return vp_convertToFloat(bitcast<u32>(position[byteOffset/4u]),byteOffset % 4u,dataType,normalized);}\nfn vp_readPosition(info : vec4f,vertexIndex : u32)->vec3f {let baseOffset=u32(info.x);let stride=u32(info.y);let dataType=u32(info.z);let normalized=info.w != 0.0;let offset=baseOffset+vertexIndex*stride;let cs=vp_componentSize(dataType);return vec3f(\nvp_readPositionValue(offset,dataType,normalized),\nvp_readPositionValue(offset+cs,dataType,normalized),\nvp_readPositionValue(offset+cs*2u,dataType,normalized)\n);}\n#ifdef NORMAL\nfn vp_readNormalValue(byteOffset : u32,dataType : u32,normalized : bool)->f32 {return vp_convertToFloat(bitcast<u32>(normal[byteOffset/4u]),byteOffset % 4u,dataType,normalized);}\nfn vp_readNormal(info : vec4f,vertexIndex : u32)->vec3f {let baseOffset=u32(info.x);let stride=u32(info.y);let dataType=u32(info.z);let normalized=info.w != 0.0;let offset=baseOffset+vertexIndex*stride;let cs=vp_componentSize(dataType);return vec3f(\nvp_readNormalValue(offset,dataType,normalized),\nvp_readNormalValue(offset+cs,dataType,normalized),\nvp_readNormalValue(offset+cs*2u,dataType,normalized)\n);}\n#endif\n#ifdef TANGENT\nfn vp_readTangentValue(byteOffset : u32,dataType : u32,normalized : bool)->f32 {return vp_convertToFloat(bitcast<u32>(tangent[byteOffset/4u]),byteOffset % 4u,dataType,normalized);}\nfn vp_readTangent(info : vec4f,vertexIndex : u32)->vec4f {let baseOffset=u32(info.x);let stride=u32(info.y);let dataType=u32(info.z);let normalized=info.w != 0.0;let offset=baseOffset+vertexIndex*stride;let cs=vp_componentSize(dataType);return vec4f(\nvp_readTangentValue(offset,dataType,normalized),\nvp_readTangentValue(offset+cs,dataType,normalized),\nvp_readTangentValue(offset+cs*2u,dataType,normalized),\nvp_readTangentValue(offset+cs*3u,dataType,normalized)\n);}\n#endif\n#ifdef UV1\nfn vp_readUVValue(byteOffset : u32,dataType : u32,normalized : bool)->f32 {return vp_convertToFloat(bitcast<u32>(uv[byteOffset/4u]),byteOffset % 4u,dataType,normalized);}\nfn vp_readUV(info : vec4f,vertexIndex : u32)->vec2f {let baseOffset=u32(info.x);let stride=u32(info.y);let dataType=u32(info.z);let normalized=info.w != 0.0;let offset=baseOffset+vertexIndex*stride;let cs=vp_componentSize(dataType);return vec2f(\nvp_readUVValue(offset,dataType,normalized),\nvp_readUVValue(offset+cs,dataType,normalized)\n);}\n#endif\n#ifdef UV2\nfn vp_readUV2Value(byteOffset : u32,dataType : u32,normalized : bool)->f32 {return vp_convertToFloat(bitcast<u32>(uv2[byteOffset/4u]),byteOffset % 4u,dataType,normalized);}\nfn vp_readUV2(info : vec4f,vertexIndex : u32)->vec2f {let baseOffset=u32(info.x);let stride=u32(info.y);let dataType=u32(info.z);let normalized=info.w != 0.0;let offset=baseOffset+vertexIndex*stride;let cs=vp_componentSize(dataType);return vec2f(\nvp_readUV2Value(offset,dataType,normalized),\nvp_readUV2Value(offset+cs,dataType,normalized)\n);}\n#endif\n#ifdef UV3\nfn vp_readUV3Value(byteOffset : u32,dataType : u32,normalized : bool)->f32 {return vp_convertToFloat(bitcast<u32>(uv3[byteOffset/4u]),byteOffset % 4u,dataType,normalized);}\nfn vp_readUV3(info : vec4f,vertexIndex : u32)->vec2f {let baseOffset=u32(info.x);let stride=u32(info.y);let dataType=u32(info.z);let normalized=info.w != 0.0;let offset=baseOffset+vertexIndex*stride;let cs=vp_componentSize(dataType);return vec2f(\nvp_readUV3Value(offset,dataType,normalized),\nvp_readUV3Value(offset+cs,dataType,normalized)\n);}\n#endif\n#ifdef UV4\nfn vp_readUV4Value(byteOffset : u32,dataType : u32,normalized : bool)->f32 {return vp_convertToFloat(bitcast<u32>(uv4[byteOffset/4u]),byteOffset % 4u,dataType,normalized);}\nfn vp_readUV4(info : vec4f,vertexIndex : u32)->vec2f {let baseOffset=u32(info.x);let stride=u32(info.y);let dataType=u32(info.z);let normalized=info.w != 0.0;let offset=baseOffset+vertexIndex*stride;let cs=vp_componentSize(dataType);return vec2f(\nvp_readUV4Value(offset,dataType,normalized),\nvp_readUV4Value(offset+cs,dataType,normalized)\n);}\n#endif\n#ifdef UV5\nfn vp_readUV5Value(byteOffset : u32,dataType : u32,normalized : bool)->f32 {return vp_convertToFloat(bitcast<u32>(uv5[byteOffset/4u]),byteOffset % 4u,dataType,normalized);}\nfn vp_readUV5(info : vec4f,vertexIndex : u32)->vec2f {let baseOffset=u32(info.x);let stride=u32(info.y);let dataType=u32(info.z);let normalized=info.w != 0.0;let offset=baseOffset+vertexIndex*stride;let cs=vp_componentSize(dataType);return vec2f(\nvp_readUV5Value(offset,dataType,normalized),\nvp_readUV5Value(offset+cs,dataType,normalized)\n);}\n#endif\n#ifdef UV6\nfn vp_readUV6Value(byteOffset : u32,dataType : u32,normalized : bool)->f32 {return vp_convertToFloat(bitcast<u32>(uv6[byteOffset/4u]),byteOffset % 4u,dataType,normalized);}\nfn vp_readUV6(info : vec4f,vertexIndex : u32)->vec2f {let baseOffset=u32(info.x);let stride=u32(info.y);let dataType=u32(info.z);let normalized=info.w != 0.0;let offset=baseOffset+vertexIndex*stride;let cs=vp_componentSize(dataType);return vec2f(\nvp_readUV6Value(offset,dataType,normalized),\nvp_readUV6Value(offset+cs,dataType,normalized)\n);}\n#endif\n#ifdef VERTEXCOLOR\nfn vp_readColorValue(byteOffset : u32,dataType : u32,normalized : bool)->f32 {return vp_convertToFloat(bitcast<u32>(color[byteOffset/4u]),byteOffset % 4u,dataType,normalized);}\nfn vp_readColor(info : vec4f,vertexIndex : u32)->vec4f {let baseOffset=u32(info.x);let stride=u32(info.y);let dataType=u32(info.z);let normalized=info.w != 0.0;let offset=baseOffset+vertexIndex*stride;let cs=vp_componentSize(dataType);return vec4f(\nvp_readColorValue(offset,dataType,normalized),\nvp_readColorValue(offset+cs,dataType,normalized),\nvp_readColorValue(offset+cs*2u,dataType,normalized),\nvp_readColorValue(offset+cs*3u,dataType,normalized)\n);}\n#endif\n#if NUM_BONE_INFLUENCERS>0\nfn vp_readMatrixIndexValue(byteOffset : u32,dataType : u32,normalized : bool)->f32 {return vp_convertToFloat(matricesIndices[byteOffset/4u],byteOffset % 4u,dataType,normalized);}\nfn vp_readBoneIndices(info : vec4f,vertexIndex : u32)->vec4f {let baseOffset=u32(info.x);let stride=u32(info.y);let dataType=u32(info.z);let normalized=info.w != 0.0;let offset=baseOffset+vertexIndex*stride;let cs=vp_componentSize(dataType);return vec4f(\nvp_readMatrixIndexValue(offset,dataType,normalized),\nvp_readMatrixIndexValue(offset+cs,dataType,normalized),\nvp_readMatrixIndexValue(offset+cs*2u,dataType,normalized),\nvp_readMatrixIndexValue(offset+cs*3u,dataType,normalized)\n);}\nfn vp_readMatrixWeightValue(byteOffset : u32,dataType : u32,normalized : bool)->f32 {return vp_convertToFloat(bitcast<u32>(matricesWeights[byteOffset/4u]),byteOffset % 4u,dataType,normalized);}\nfn vp_readBoneWeights(info : vec4f,vertexIndex : u32)->vec4f {let baseOffset=u32(info.x);let stride=u32(info.y);let dataType=u32(info.z);let normalized=info.w != 0.0;let offset=baseOffset+vertexIndex*stride;let cs=vp_componentSize(dataType);return vec4f(\nvp_readMatrixWeightValue(offset,dataType,normalized),\nvp_readMatrixWeightValue(offset+cs,dataType,normalized),\nvp_readMatrixWeightValue(offset+cs*2u,dataType,normalized),\nvp_readMatrixWeightValue(offset+cs*3u,dataType,normalized)\n);}\n#if NUM_BONE_INFLUENCERS>4\nfn vp_readMatrixIndexExtraValue(byteOffset : u32,dataType : u32,normalized : bool)->f32 {return vp_convertToFloat(matricesIndicesExtra[byteOffset/4u],byteOffset % 4u,dataType,normalized);}\nfn vp_readBoneIndicesExtra(info : vec4f,vertexIndex : u32)->vec4f {let baseOffset=u32(info.x);let stride=u32(info.y);let dataType=u32(info.z);let normalized=info.w != 0.0;let offset=baseOffset+vertexIndex*stride;let cs=vp_componentSize(dataType);return vec4f(\nvp_readMatrixIndexExtraValue(offset,dataType,normalized),\nvp_readMatrixIndexExtraValue(offset+cs,dataType,normalized),\nvp_readMatrixIndexExtraValue(offset+cs*2u,dataType,normalized),\nvp_readMatrixIndexExtraValue(offset+cs*3u,dataType,normalized)\n);}\nfn vp_readMatrixWeightExtraValue(byteOffset : u32,dataType : u32,normalized : bool)->f32 {return vp_convertToFloat(bitcast<u32>(matricesWeightsExtra[byteOffset/4u]),byteOffset % 4u,dataType,normalized);}\nfn vp_readBoneWeightsExtra(info : vec4f,vertexIndex : u32)->vec4f {let baseOffset=u32(info.x);let stride=u32(info.y);let dataType=u32(info.z);let normalized=info.w != 0.0;let offset=baseOffset+vertexIndex*stride;let cs=vp_componentSize(dataType);return vec4f(\nvp_readMatrixWeightExtraValue(offset,dataType,normalized),\nvp_readMatrixWeightExtraValue(offset+cs,dataType,normalized),\nvp_readMatrixWeightExtraValue(offset+cs*2u,dataType,normalized),\nvp_readMatrixWeightExtraValue(offset+cs*3u,dataType,normalized)\n);}\n#endif\n#endif\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[vr] || (mr.b.IncludesShadersStoreWGSL[vr] = Mr);
+    const Jr = {
+        name: vr,
+        shader: Mr
+      },
+      qr = "vertexPullingVertex",
+      Hr = "#ifdef USE_VERTEX_PULLING\nlet vpVertexIndex: u32=vp_readVertexIndex(vertexInputs.vertexIndex);positionUpdated=vp_readPosition(uniforms.vp_position_info,vpVertexIndex);\n#ifdef NORMAL\nnormalUpdated=vp_readNormal(uniforms.vp_normal_info,vpVertexIndex);\n#endif\n#ifdef TANGENT\ntangentUpdated=vp_readTangent(uniforms.vp_tangent_info,vpVertexIndex);\n#endif\n#ifdef UV1\nuvUpdated=vp_readUV(uniforms.vp_uv_info,vpVertexIndex);\n#endif\n#ifdef UV2\nuv2Updated=vp_readUV2(uniforms.vp_uv2_info,vpVertexIndex);\n#endif\n#ifdef UV3\nvar uv3Updated: vec2f=vp_readUV3(uniforms.vp_uv3_info,vpVertexIndex);\n#endif\n#ifdef UV4\nvar uv4Updated: vec2f=vp_readUV4(uniforms.vp_uv4_info,vpVertexIndex);\n#endif\n#ifdef UV5\nvar uv5Updated: vec2f=vp_readUV5(uniforms.vp_uv5_info,vpVertexIndex);\n#endif\n#ifdef UV6\nvar uv6Updated: vec2f=vp_readUV6(uniforms.vp_uv6_info,vpVertexIndex);\n#endif\n#ifdef VERTEXCOLOR\ncolorUpdated=vp_readColor(uniforms.vp_color_info,vpVertexIndex);\n#endif\n#ifdef MORPHTARGETS\nlet vp_basePosition: vec3f=positionUpdated;\n#ifdef NORMAL\nlet vp_baseNormal: vec3f=normalUpdated;\n#endif\n#ifdef TANGENT\nlet vp_baseTangent: vec4f=tangentUpdated;\n#endif\n#ifdef UV1\nlet vp_baseUV: vec2f=uvUpdated;\n#endif\n#ifdef UV2\nlet vp_baseUV2: vec2f=uv2Updated;\n#endif\n#ifdef VERTEXCOLOR\nlet vp_baseColor: vec4f=colorUpdated;\n#endif\n#endif\n#if NUM_BONE_INFLUENCERS>0\nvar vp_matricesIndices: vec4f=vp_readBoneIndices(uniforms.vp_matricesIndices_info,vpVertexIndex);var vp_matricesWeights: vec4f=vp_readBoneWeights(uniforms.vp_matricesWeights_info,vpVertexIndex);\n#if NUM_BONE_INFLUENCERS>4\nvar vp_matricesIndicesExtra: vec4f=vp_readBoneIndicesExtra(uniforms.vp_matricesIndicesExtra_info,vpVertexIndex);var vp_matricesWeightsExtra: vec4f=vp_readBoneWeightsExtra(uniforms.vp_matricesWeightsExtra_info,vpVertexIndex);\n#endif\n#endif\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[qr] || (mr.b.IncludesShadersStoreWGSL[qr] = Hr);
+    const ur = {
+        name: qr,
+        shader: Hr
+      },
+      Tr = "morphTargetsVertexGlobal",
+      Yr = "#ifdef MORPHTARGETS\n#ifdef MORPHTARGETS_TEXTURE\nvar vertexID : f32;\n#endif\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[Tr] || (mr.b.IncludesShadersStoreWGSL[Tr] = Yr);
+    const sr = {
+        name: Tr,
+        shader: Yr
+      },
+      yr = "morphTargetsVertex",
+      ir = "#ifdef MORPHTARGETS\n#ifdef MORPHTARGETS_TEXTURE\n#if {X}==0\nfor (var i=0; i<NUM_MORPH_INFLUENCERS; i=i+1) {if (f32(i)>=uniforms.morphTargetCount) {break;}\n#ifdef USE_VERTEX_PULLING\nvertexID=f32(vpVertexIndex)*uniforms.morphTargetTextureInfo.x;\n#else\nvertexID=f32(vertexInputs.vertexIndex)*uniforms.morphTargetTextureInfo.x;\n#endif\n#ifdef MORPHTARGETS_POSITION\n#ifdef USE_VERTEX_PULLING\npositionUpdated=positionUpdated+(readVector3FromRawSampler(i,vertexID)-vp_basePosition)*uniforms.morphTargetInfluences[i];\n#else\npositionUpdated=positionUpdated+(readVector3FromRawSampler(i,vertexID)-vertexInputs.position)*uniforms.morphTargetInfluences[i];\n#endif\n#endif\n#ifdef MORPHTARGETTEXTURE_HASPOSITIONS\nvertexID=vertexID+1.0;\n#endif\n#ifdef MORPHTARGETS_NORMAL\n#ifdef USE_VERTEX_PULLING\nnormalUpdated=normalUpdated+(readVector3FromRawSampler(i,vertexID) -vp_baseNormal)*uniforms.morphTargetInfluences[i];\n#else\nnormalUpdated=normalUpdated+(readVector3FromRawSampler(i,vertexID) -vertexInputs.normal)*uniforms.morphTargetInfluences[i];\n#endif\n#endif\n#ifdef MORPHTARGETTEXTURE_HASNORMALS\nvertexID=vertexID+1.0;\n#endif\n#ifdef MORPHTARGETS_UV\n#ifdef USE_VERTEX_PULLING\nuvUpdated=uvUpdated+(readVector3FromRawSampler(i,vertexID).xy-vp_baseUV)*uniforms.morphTargetInfluences[i];\n#else\nuvUpdated=uvUpdated+(readVector3FromRawSampler(i,vertexID).xy-vertexInputs.uv)*uniforms.morphTargetInfluences[i];\n#endif\n#endif\n#ifdef MORPHTARGETTEXTURE_HASUVS\nvertexID=vertexID+1.0;\n#endif\n#ifdef MORPHTARGETS_TANGENT\n#ifdef USE_VERTEX_PULLING\ntangentUpdated=vec4f(tangentUpdated.xyz+(readVector3FromRawSampler(i,vertexID) -vp_baseTangent.xyz)*uniforms.morphTargetInfluences[i],tangentUpdated.a);\n#else\ntangentUpdated=vec4f(tangentUpdated.xyz+(readVector3FromRawSampler(i,vertexID) -vertexInputs.tangent.xyz)*uniforms.morphTargetInfluences[i],tangentUpdated.a);\n#endif\n#endif\n#ifdef MORPHTARGETTEXTURE_HASTANGENTS\nvertexID=vertexID+1.0;\n#endif\n#ifdef MORPHTARGETS_UV2\n#ifdef USE_VERTEX_PULLING\nuv2Updated=uv2Updated+(readVector3FromRawSampler(i,vertexID).xy-vp_baseUV2)*uniforms.morphTargetInfluences[i];\n#else\nuv2Updated=uv2Updated+(readVector3FromRawSampler(i,vertexID).xy-vertexInputs.uv2)*uniforms.morphTargetInfluences[i];\n#endif\n#endif\n#ifdef MORPHTARGETS_COLOR\n#ifdef USE_VERTEX_PULLING\ncolorUpdated=colorUpdated+(readVector4FromRawSampler(i,vertexID)-vp_baseColor)*uniforms.morphTargetInfluences[i];\n#else\ncolorUpdated=colorUpdated+(readVector4FromRawSampler(i,vertexID)-vertexInputs.color)*uniforms.morphTargetInfluences[i];\n#endif\n#endif\n}\n#endif\n#else\n#ifdef MORPHTARGETS_POSITION\n#ifdef USE_VERTEX_PULLING\npositionUpdated=positionUpdated+(vertexInputs.position{X}-vp_basePosition)*uniforms.morphTargetInfluences[{X}];\n#else\npositionUpdated=positionUpdated+(vertexInputs.position{X}-vertexInputs.position)*uniforms.morphTargetInfluences[{X}];\n#endif\n#endif\n#ifdef MORPHTARGETS_NORMAL\n#ifdef USE_VERTEX_PULLING\nnormalUpdated=normalUpdated+(vertexInputs.normal{X}-vp_baseNormal)*uniforms.morphTargetInfluences[{X}];\n#else\nnormalUpdated=normalUpdated+(vertexInputs.normal{X}-vertexInputs.normal)*uniforms.morphTargetInfluences[{X}];\n#endif\n#endif\n#ifdef MORPHTARGETS_TANGENT\n#ifdef USE_VERTEX_PULLING\ntangentUpdated=vec4f(tangentUpdated.xyz+(vertexInputs.tangent{X}-vp_baseTangent.xyz)*uniforms.morphTargetInfluences[{X}],tangentUpdated.a);\n#else\ntangentUpdated=vec4f(tangentUpdated.xyz+(vertexInputs.tangent{X}-vertexInputs.tangent.xyz)*uniforms.morphTargetInfluences[{X}],tangentUpdated.a);\n#endif\n#endif\n#ifdef MORPHTARGETS_UV\n#ifdef USE_VERTEX_PULLING\nuvUpdated=uvUpdated+(vertexInputs.uv_{X}-vp_baseUV)*uniforms.morphTargetInfluences[{X}];\n#else\nuvUpdated=uvUpdated+(vertexInputs.uv_{X}-vertexInputs.uv)*uniforms.morphTargetInfluences[{X}];\n#endif\n#endif\n#ifdef MORPHTARGETS_UV2\n#ifdef USE_VERTEX_PULLING\nuv2Updated=uv2Updated+(vertexInputs.uv2_{X}-vp_baseUV2)*uniforms.morphTargetInfluences[{X}];\n#else\nuv2Updated=uv2Updated+(vertexInputs.uv2_{X}-vertexInputs.uv2)*uniforms.morphTargetInfluences[{X}];\n#endif\n#endif\n#ifdef MORPHTARGETS_COLOR\n#ifdef USE_VERTEX_PULLING\ncolorUpdated=colorUpdated+(vertexInputs.color{X}-vp_baseColor)*uniforms.morphTargetInfluences[{X}];\n#else\ncolorUpdated=colorUpdated+(vertexInputs.color{X}-vertexInputs.color)*uniforms.morphTargetInfluences[{X}];\n#endif\n#endif\n#endif\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[yr] || (mr.b.IncludesShadersStoreWGSL[yr] = ir);
+    const Pr = {
+      name: yr,
+      shader: ir
+    };
+    var jr = or(54066),
+      rW = or(54069),
+      WW = or(54072);
+    const oW = "prePassVertex",
+      mW = "#ifdef PREPASS_DEPTH\nvertexOutputs.vViewPos=(scene.view*worldPos).rgb;\n#endif\n#ifdef PREPASS_NORMALIZED_VIEW_DEPTH\nvertexOutputs.vNormViewDepth=((scene.view*worldPos).z-uniforms.cameraInfo.x)/(uniforms.cameraInfo.y-uniforms.cameraInfo.x);\n#endif\n#ifdef PREPASS_LOCAL_POSITION\nvertexOutputs.vPosition=positionUpdated.xyz;\n#endif\n#if (defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR)) && defined(BONES_VELOCITY_ENABLED)\nvertexOutputs.vCurrentPosition=scene.viewProjection*worldPos;\n#if NUM_BONE_INFLUENCERS>0\nvar previousInfluence: mat4x4f;previousInfluence=uniforms.mPreviousBones[ i32(vertexInputs.matricesIndices[0])]*vertexInputs.matricesWeights[0];\n#if NUM_BONE_INFLUENCERS>1\npreviousInfluence+=uniforms.mPreviousBones[ i32(vertexInputs.matricesIndices[1])]*vertexInputs.matricesWeights[1];\n#endif \n#if NUM_BONE_INFLUENCERS>2\npreviousInfluence+=uniforms.mPreviousBones[ i32(vertexInputs.matricesIndices[2])]*vertexInputs.matricesWeights[2];\n#endif \n#if NUM_BONE_INFLUENCERS>3\npreviousInfluence+=uniforms.mPreviousBones[ i32(vertexInputs.matricesIndices[3])]*vertexInputs.matricesWeights[3];\n#endif\n#if NUM_BONE_INFLUENCERS>4\npreviousInfluence+=uniforms.mPreviousBones[ i32(vertexInputs.matricesIndicesExtra[0])]*vertexInputs.matricesWeightsExtra[0];\n#endif \n#if NUM_BONE_INFLUENCERS>5\npreviousInfluence+=uniforms.mPreviousBones[ i32(vertexInputs.matricesIndicesExtra[1])]*vertexInputs.matricesWeightsExtra[1];\n#endif \n#if NUM_BONE_INFLUENCERS>6\npreviousInfluence+=uniforms.mPreviousBones[ i32(vertexInputs.matricesIndicesExtra[2])]*vertexInputs.matricesWeightsExtra[2];\n#endif \n#if NUM_BONE_INFLUENCERS>7\npreviousInfluence+=uniforms.mPreviousBones[ i32(vertexInputs.matricesIndicesExtra[3])]*vertexInputs.matricesWeightsExtra[3];\n#endif\nvertexOutputs.vPreviousPosition=uniforms.previousViewProjection*finalPreviousWorld*previousInfluence* vec4f(positionUpdated,1.0);\n#else\nvertexOutputs.vPreviousPosition=uniforms.previousViewProjection*finalPreviousWorld* vec4f(positionUpdated,1.0);\n#endif\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[oW] || (mr.b.IncludesShadersStoreWGSL[oW] = mW);
+    const xW = {
+        name: oW,
+        shader: mW
+      },
+      VW = "uvVariableDeclaration",
+      ZW = "#ifdef MAINUV{X}\n#if !defined(UV{X})\nvar uv{X}: vec2f=vec2f(0.,0.);\n#elif defined(USE_VERTEX_PULLING)\nvar uv{X}: vec2f=uv{X}Updated;\n#else\nvar uv{X}: vec2f=vertexInputs.uv{X};\n#endif\nvertexOutputs.vMainUV{X}=uv{X};\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[VW] || (mr.b.IncludesShadersStoreWGSL[VW] = ZW);
+    const dW = {
+        name: VW,
+        shader: ZW
+      },
+      RW = "samplerVertexImplementation",
+      gW = "#if defined(_DEFINENAME_) && _DEFINENAME_DIRECTUV==0\nif (uniforms.v_INFONAME_==0.)\n{vertexOutputs.v_VARYINGNAME_UV= (uniforms._MATRIXNAME_Matrix* vec4f(uvUpdated,1.0,0.0)).xy;}\n#ifdef UV2\nelse if (uniforms.v_INFONAME_==1.)\n{vertexOutputs.v_VARYINGNAME_UV= (uniforms._MATRIXNAME_Matrix* vec4f(uv2Updated,1.0,0.0)).xy;}\n#endif\n#ifdef UV3\nelse if (uniforms.v_INFONAME_==2.)\n{vertexOutputs.v_VARYINGNAME_UV= (uniforms._MATRIXNAME_Matrix* vec4f(vertexInputs.uv3,1.0,0.0)).xy;}\n#endif\n#ifdef UV4\nelse if (uniforms.v_INFONAME_==3.)\n{vertexOutputs.v_VARYINGNAME_UV= (uniforms._MATRIXNAME_Matrix* vec4f(vertexInputs.uv4,1.0,0.0)).xy;}\n#endif\n#ifdef UV5\nelse if (uniforms.v_INFONAME_==4.)\n{vertexOutputs.v_VARYINGNAME_UV= (uniforms._MATRIXNAME_Matrix* vec4f(vertexInputs.uv5,1.0,0.0)).xy;}\n#endif\n#ifdef UV6\nelse if (uniforms.v_INFONAME_==5.)\n{vertexOutputs.v_VARYINGNAME_UV= (uniforms._MATRIXNAME_Matrix* vec4f(vertexInputs.uv6,1.0,0.0)).xy;}\n#endif\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[RW] || (mr.b.IncludesShadersStoreWGSL[RW] = gW);
+    const XW = {
+        name: RW,
+        shader: gW
+      },
+      nW = "bumpVertex",
+      SW = "#if defined(BUMP) || defined(PARALLAX) || defined(CLEARCOAT_BUMP) || defined(ANISOTROPIC)\n#if defined(TANGENT) && defined(NORMAL)\nvar tbnNormal: vec3f=normalize(normalUpdated);var tbnTangent: vec3f=normalize(tangentUpdated.xyz);var tbnBitangent: vec3f=cross(tbnNormal,tbnTangent)*tangentUpdated.w;var matTemp= mat3x3f(finalWorld[0].xyz,finalWorld[1].xyz,finalWorld[2].xyz)* mat3x3f(tbnTangent,tbnBitangent,tbnNormal);vertexOutputs.vTBN0=matTemp[0];vertexOutputs.vTBN1=matTemp[1];vertexOutputs.vTBN2=matTemp[2];\n#endif\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[nW] || (mr.b.IncludesShadersStoreWGSL[nW] = SW);
+    const EW = {
+      name: nW,
+      shader: SW
+    };
+    var BW = or(54080),
+      NW = or(54087);
+    const UW = "shadowsVertex",
+      zW = "#ifdef SHADOWS\n#if defined(SHADOWCSM{X})\n#ifdef SCENE_UBO\nvertexOutputs.vPositionFromCamera{X}=scene.view*worldPos;\n#else\nvertexOutputs.vPositionFromCamera{X}=uniforms.view*worldPos;\n#endif\n#if SHADOWCSMNUM_CASCADES{X}>0\nvertexOutputs.vPositionFromLight{X}_0=uniforms.lightMatrix{X}[0]*worldPos;\n#ifdef USE_REVERSE_DEPTHBUFFER\nvertexOutputs.vDepthMetric{X}_0=(-vertexOutputs.vPositionFromLight{X}_0.z+light{X}.depthValues.x)/light{X}.depthValues.y;\n#else\nvertexOutputs.vDepthMetric{X}_0= (vertexOutputs.vPositionFromLight{X}_0.z+light{X}.depthValues.x)/light{X}.depthValues.y;\n#endif\n#endif\n#if SHADOWCSMNUM_CASCADES{X}>1\nvertexOutputs.vPositionFromLight{X}_1=uniforms.lightMatrix{X}[1]*worldPos;\n#ifdef USE_REVERSE_DEPTHBUFFER\nvertexOutputs.vDepthMetric{X}_1=(-vertexOutputs.vPositionFromLight{X}_1.z+light{X}.depthValues.x)/light{X}.depthValues.y;\n#else\nvertexOutputs.vDepthMetric{X}_1= (vertexOutputs.vPositionFromLight{X}_1.z+light{X}.depthValues.x)/light{X}.depthValues.y;\n#endif\n#endif \n#if SHADOWCSMNUM_CASCADES{X}>2\nvertexOutputs.vPositionFromLight{X}_2=uniforms.lightMatrix{X}[2]*worldPos;\n#ifdef USE_REVERSE_DEPTHBUFFER\nvertexOutputs.vDepthMetric{X}_2=(-vertexOutputs.vPositionFromLight{X}_2.z+light{X}.depthValues.x)/light{X}.depthValues.y;\n#else\nvertexOutputs.vDepthMetric{X}_2= (vertexOutputs.vPositionFromLight{X}_2.z+light{X}.depthValues.x)/light{X}.depthValues.y;\n#endif\n#endif \n#if SHADOWCSMNUM_CASCADES{X}>3\nvertexOutputs.vPositionFromLight{X}_3=uniforms.lightMatrix{X}[3]*worldPos;\n#ifdef USE_REVERSE_DEPTHBUFFER\nvertexOutputs.vDepthMetric{X}_3=(-vertexOutputs.vPositionFromLight{X}_3.z+light{X}.depthValues.x)/light{X}.depthValues.y;\n#else\nvertexOutputs.vDepthMetric{X}_3= (vertexOutputs.vPositionFromLight{X}_3.z+light{X}.depthValues.x)/light{X}.depthValues.y;\n#endif\n#endif \n#elif defined(SHADOW{X}) && !defined(SHADOWCUBE{X})\nvertexOutputs.vPositionFromLight{X}=uniforms.lightMatrix{X}*worldPos;\n#ifdef USE_REVERSE_DEPTHBUFFER\nvertexOutputs.vDepthMetric{X}=(-vertexOutputs.vPositionFromLight{X}.z+light{X}.depthValues.x)/light{X}.depthValues.y;\n#else\nvertexOutputs.vDepthMetric{X}=(vertexOutputs.vPositionFromLight{X}.z+light{X}.depthValues.x)/light{X}.depthValues.y;\n#endif\n#endif\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[UW] || (mr.b.IncludesShadersStoreWGSL[UW] = zW);
+    const DW = {
+      name: UW,
+      shader: zW
+    };
+    var pW = or(54093),
+      KW = or(54098);
+    const LW = "defaultVertexShader",
+      lW = "#include<defaultUboDeclaration>\n#define CUSTOM_VERTEX_BEGIN\n#ifndef USE_VERTEX_PULLING\nattribute position: vec3f;\n#ifdef NORMAL\nattribute normal: vec3f;\n#endif\n#ifdef TANGENT\nattribute tangent: vec4f;\n#endif\n#ifdef UV1\nattribute uv: vec2f;\n#endif\n#include<uvAttributeDeclaration>[2..7]\n#ifdef VERTEXCOLOR\nattribute color: vec4f;\n#endif\n#endif\n#include<helperFunctions>\n#include<bonesDeclaration>\n#include<bakedVertexAnimationDeclaration>\n#include<instancesDeclaration>\n#include<prePassVertexDeclaration>\n#include<mainUVVaryingDeclaration>[1..7]\n#include<samplerVertexDeclaration>(_DEFINENAME_,DIFFUSE,_VARYINGNAME_,Diffuse)\n#include<samplerVertexDeclaration>(_DEFINENAME_,DETAIL,_VARYINGNAME_,Detail)\n#include<samplerVertexDeclaration>(_DEFINENAME_,AMBIENT,_VARYINGNAME_,Ambient)\n#include<samplerVertexDeclaration>(_DEFINENAME_,OPACITY,_VARYINGNAME_,Opacity)\n#include<samplerVertexDeclaration>(_DEFINENAME_,EMISSIVE,_VARYINGNAME_,Emissive)\n#include<samplerVertexDeclaration>(_DEFINENAME_,LIGHTMAP,_VARYINGNAME_,Lightmap)\n#if defined(SPECULARTERM)\n#include<samplerVertexDeclaration>(_DEFINENAME_,SPECULAR,_VARYINGNAME_,Specular)\n#endif\n#include<samplerVertexDeclaration>(_DEFINENAME_,BUMP,_VARYINGNAME_,Bump)\n#include<samplerVertexDeclaration>(_DEFINENAME_,DECAL,_VARYINGNAME_,Decal)\nvarying vPositionW: vec3f;\n#ifdef NORMAL\nvarying vNormalW: vec3f;\n#endif\n#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\nvarying vColor: vec4f;\n#endif\n#include<bumpVertexDeclaration>\n#include<clipPlaneVertexDeclaration>\n#include<fogVertexDeclaration>\n#include<__decl__lightVxFragment>[0..maxSimultaneousLights]\n#include<morphTargetsVertexGlobalDeclaration>\n#include<morphTargetsVertexDeclaration>[0..maxSimultaneousMorphTargets]\n#ifdef REFLECTIONMAP_SKYBOX\nvarying vPositionUVW: vec3f;\n#endif\n#if defined(REFLECTIONMAP_EQUIRECTANGULAR_FIXED) || defined(REFLECTIONMAP_MIRROREDEQUIRECTANGULAR_FIXED)\nvarying vDirectionW: vec3f;\n#endif\n#if defined(CLUSTLIGHT_BATCH) && CLUSTLIGHT_BATCH>0\nvarying vViewDepth: f32;\n#endif\n#include<logDepthDeclaration>\n#include<vertexPullingDeclaration>\n#define CUSTOM_VERTEX_DEFINITIONS\n@vertex\nfn main(input : VertexInputs)->FragmentInputs {\n#define CUSTOM_VERTEX_MAIN_BEGIN\n#ifdef USE_VERTEX_PULLING\nvar positionUpdated: vec3f=vec3f(0.0);\n#ifdef NORMAL\nvar normalUpdated: vec3f=vec3f(0.0);\n#endif\n#ifdef TANGENT\nvar tangentUpdated: vec4f=vec4f(0.0);\n#endif\n#ifdef UV1\nvar uvUpdated: vec2f=vec2f(0.0);\n#endif\n#ifdef UV2\nvar uv2Updated: vec2f=vec2f(0.0);\n#endif\n#ifdef VERTEXCOLOR\nvar colorUpdated: vec4f=vec4f(0.0);\n#endif\n#else\nvar positionUpdated: vec3f=vertexInputs.position;\n#ifdef NORMAL\nvar normalUpdated: vec3f=vertexInputs.normal;\n#endif\n#ifdef TANGENT\nvar tangentUpdated: vec4f=vertexInputs.tangent;\n#endif\n#ifdef UV1\nvar uvUpdated: vec2f=vertexInputs.uv;\n#endif\n#ifdef UV2\nvar uv2Updated: vec2f=vertexInputs.uv2;\n#endif\n#ifdef VERTEXCOLOR\nvar colorUpdated: vec4f=vertexInputs.color;\n#endif\n#endif\n#include<vertexPullingVertex>\n#include<morphTargetsVertexGlobal>\n#include<morphTargetsVertex>[0..maxSimultaneousMorphTargets]\n#ifdef REFLECTIONMAP_SKYBOX\nvertexOutputs.vPositionUVW=positionUpdated;\n#endif\n#define CUSTOM_VERTEX_UPDATE_POSITION\n#define CUSTOM_VERTEX_UPDATE_NORMAL\n#include<instancesVertex>\n#if defined(PREPASS) && ((defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR)) && !defined(BONES_VELOCITY_ENABLED)\nvertexOutputs.vCurrentPosition=scene.viewProjection*finalWorld*vec4f(positionUpdated,1.0);vertexOutputs.vPreviousPosition=uniforms.previousViewProjection*finalPreviousWorld*vec4f(positionUpdated,1.0);\n#endif\n#ifdef USE_VERTEX_PULLING\n#include<bonesVertex>(vertexInputs.matricesIndices,vp_matricesIndices,vertexInputs.matricesWeights,vp_matricesWeights,vertexInputs.matricesIndicesExtra,vp_matricesIndicesExtra,vertexInputs.matricesWeightsExtra,vp_matricesWeightsExtra)\n#include<bakedVertexAnimation>(vertexInputs.matricesIndices,vp_matricesIndices,vertexInputs.matricesWeights,vp_matricesWeights,vertexInputs.matricesIndicesExtra,vp_matricesIndicesExtra,vertexInputs.matricesWeightsExtra,vp_matricesWeightsExtra)\n#else\n#include<bonesVertex>\n#include<bakedVertexAnimation>\n#endif\nvar worldPos: vec4f=finalWorld*vec4f(positionUpdated,1.0);\n#ifdef NORMAL\nvar normalWorld: mat3x3f= mat3x3f(finalWorld[0].xyz,finalWorld[1].xyz,finalWorld[2].xyz);\n#if defined(INSTANCES) && defined(THIN_INSTANCES)\nvertexOutputs.vNormalW=normalUpdated/ vec3f(dot(normalWorld[0],normalWorld[0]),dot(normalWorld[1],normalWorld[1]),dot(normalWorld[2],normalWorld[2]));vertexOutputs.vNormalW=normalize(normalWorld*vertexOutputs.vNormalW);\n#else\n#ifdef NONUNIFORMSCALING\nnormalWorld=transposeMat3(inverseMat3(normalWorld));\n#endif\nvertexOutputs.vNormalW=normalize(normalWorld*normalUpdated);\n#endif\n#endif\n#define CUSTOM_VERTEX_UPDATE_WORLDPOS\n#ifdef MULTIVIEW\nif (gl_ViewID_OVR==0u) {vertexOutputs.position=scene.viewProjection*worldPos;} else {vertexOutputs.position=scene.viewProjectionR*worldPos;}\n#else\nvertexOutputs.position=scene.viewProjection*worldPos;\n#endif\nvertexOutputs.vPositionW= worldPos.xyz;\n#ifdef PREPASS\n#include<prePassVertex>\n#endif\n#if defined(REFLECTIONMAP_EQUIRECTANGULAR_FIXED) || defined(REFLECTIONMAP_MIRROREDEQUIRECTANGULAR_FIXED)\nvertexOutputs.vDirectionW=normalize((finalWorld* vec4f(positionUpdated,0.0)).xyz);\n#endif\n#if defined(CLUSTLIGHT_BATCH) && CLUSTLIGHT_BATCH>0\n#ifdef RIGHT_HANDED\nvertexOutputs.vViewDepth=-(scene.view*worldPos).z;\n#else\nvertexOutputs.vViewDepth=(scene.view*worldPos).z;\n#endif\n#endif\n#ifndef UV1\nvar uvUpdated: vec2f=vec2f(0.,0.);\n#endif\n#ifdef MAINUV1\nvertexOutputs.vMainUV1=uvUpdated;\n#endif\n#ifndef UV2\nvar uv2Updated: vec2f=vec2f(0.,0.);\n#endif\n#ifdef MAINUV2\nvertexOutputs.vMainUV2=uv2Updated;\n#endif\n#include<uvVariableDeclaration>[3..7]\n#include<samplerVertexImplementation>(_DEFINENAME_,DIFFUSE,_VARYINGNAME_,Diffuse,_MATRIXNAME_,diffuse,_INFONAME_,DiffuseInfos.x)\n#include<samplerVertexImplementation>(_DEFINENAME_,DETAIL,_VARYINGNAME_,Detail,_MATRIXNAME_,detail,_INFONAME_,DetailInfos.x)\n#include<samplerVertexImplementation>(_DEFINENAME_,AMBIENT,_VARYINGNAME_,Ambient,_MATRIXNAME_,ambient,_INFONAME_,AmbientInfos.x)\n#include<samplerVertexImplementation>(_DEFINENAME_,OPACITY,_VARYINGNAME_,Opacity,_MATRIXNAME_,opacity,_INFONAME_,OpacityInfos.x)\n#include<samplerVertexImplementation>(_DEFINENAME_,EMISSIVE,_VARYINGNAME_,Emissive,_MATRIXNAME_,emissive,_INFONAME_,EmissiveInfos.x)\n#include<samplerVertexImplementation>(_DEFINENAME_,LIGHTMAP,_VARYINGNAME_,Lightmap,_MATRIXNAME_,lightmap,_INFONAME_,LightmapInfos.x)\n#if defined(SPECULARTERM)\n#include<samplerVertexImplementation>(_DEFINENAME_,SPECULAR,_VARYINGNAME_,Specular,_MATRIXNAME_,specular,_INFONAME_,SpecularInfos.x)\n#endif\n#include<samplerVertexImplementation>(_DEFINENAME_,BUMP,_VARYINGNAME_,Bump,_MATRIXNAME_,bump,_INFONAME_,BumpInfos.x)\n#include<samplerVertexImplementation>(_DEFINENAME_,DECAL,_VARYINGNAME_,Decal,_MATRIXNAME_,decal,_INFONAME_,DecalInfos.x)\n#include<bumpVertex>\n#include<clipPlaneVertex>\n#include<fogVertex>\n#include<shadowsVertex>[0..maxSimultaneousLights]\n#include<vertexColorMixing>\n#include<logDepthVertex>\n#define CUSTOM_VERTEX_MAIN_END\n}\n";
+    mr.b.ShadersStoreWGSL[LW] || (mr.b.ShadersStoreWGSL[LW] = lW);
+    const QW = [xr.b, Vr.c, Zr.e, gr, Xr.e, nr.b, Sr.e, Er.c, Ur, zr.e, Kr, Qr, Fr.e, ar.e, fr, kr, br, er, Ir.e, Jr, ur, sr, Pr, jr.e, rW.b, WW.b, xW, dW, XW, EW, BW.d, NW.b, DW, pW.c, KW.b];
+    for (const aW of QW) mr.b.IncludesShadersStoreWGSL[aW.name] || (mr.b.IncludesShadersStoreWGSL[aW.name] = aW.shader);
+    const FW = {
+      name: LW,
+      shader: lW
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const rr in modules) Object.freeze(modules[rr]);

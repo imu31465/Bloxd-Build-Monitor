@@ -1,115 +1,115 @@
 export const id = 266;
 export const ids = [266];
 export const modules = {
-  37652: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => ft,
-      h: () => rt,
-      k: () => it,
-      o: () => bt,
-      r: () => Ut,
-      s: () => At,
-      w: () => Kt,
-      A: () => Tt,
-      D: () => Ot,
-      F: () => Gt,
-      I: () => mt
+  37626: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Nr,
+      d: () => Br,
+      h: () => zr,
+      l: () => Zr,
+      m: () => dr,
+      n: () => Vr,
+      q: () => Ur,
+      t: () => Sr,
+      w: () => Er,
+      A: () => Rr,
+      C: () => nr
     });
-    const Lt = 1179937895,
-      Rt = 1313821514;
-    class At extends Error {
-      constructor(tt) {
-        super(`GLB refused: it ${tt}`), this.reason = tt, this.name = "GlbRefused"
+    const mr = 1179937895,
+      xr = 1313821514;
+    class Vr extends Error {
+      constructor(rr) {
+        super(`GLB refused: it ${rr}`), this.reason = rr, this.name = "GlbRefused"
       }
     }
-    class bt extends Error {
-      constructor(tt) {
-        super(tt), this.name = "GlbError"
+    class Zr extends Error {
+      constructor(rr) {
+        super(rr), this.name = "GlbError"
       }
     }
-    class Ut extends bt {
-      constructor(tt, pt, ht) {
-        super(`fetching ${tt} failed: ${0===pt?ht:`${pt} ${ht}`}`), this.status = pt
+    class dr extends Zr {
+      constructor(rr, Wr, or) {
+        super(`fetching ${rr} failed: ${0===Wr?or:`${Wr} ${or}`}`), this.status = Wr
       }
     }
 
-    function Gt(tt) {
-      return Reflect.get(tt, "scene")
+    function Rr(rr) {
+      return Reflect.get(rr, "scene")
     }
-    const et = 5130562,
-      kt = "is not a binary glTF 2.0 file";
+    const gr = 5130562,
+      Xr = "is not a binary glTF 2.0 file";
 
-    function mt(tt) {
-      var pt;
-      const ht = tt instanceof Uint8Array ? tt : new Uint8Array(tt),
-        bt = function(tt) {
-          const pt = new DataView(tt.buffer, tt.byteOffset, tt.byteLength);
-          if (tt.byteLength < 20 || pt.getUint32(0, !0) !== Lt || 2 !== pt.getUint32(4, !0)) return null;
-          const ht = Math.min(pt.getUint32(8, !0), tt.byteLength),
-            At = pt.getUint32(12, !0);
-          if (pt.getUint32(16, !0) !== Rt || 20 + At > ht) return null;
-          let bt;
+    function nr(rr) {
+      var Wr;
+      const or = rr instanceof Uint8Array ? rr : new Uint8Array(rr),
+        Zr = function(rr) {
+          const Wr = new DataView(rr.buffer, rr.byteOffset, rr.byteLength);
+          if (rr.byteLength < 20 || Wr.getUint32(0, !0) !== mr || 2 !== Wr.getUint32(4, !0)) return null;
+          const or = Math.min(Wr.getUint32(8, !0), rr.byteLength),
+            Vr = Wr.getUint32(12, !0);
+          if (Wr.getUint32(16, !0) !== xr || 20 + Vr > or) return null;
+          let Zr;
           try {
-            bt = JSON.parse((new TextDecoder).decode(tt.subarray(20, 20 + At)))
+            Zr = JSON.parse((new TextDecoder).decode(rr.subarray(20, 20 + Vr)))
           } catch {
             return null
           }
-          return "object" === typeof bt && null !== bt ? {
-            json: bt,
-            jsonEnd: 20 + At,
-            length: ht
+          return "object" === typeof Zr && null !== Zr ? {
+            json: Zr,
+            jsonEnd: 20 + Vr,
+            length: or
           } : null
-        }(ht);
-      if (null === bt) throw new At(kt);
-      const Ut = bt.json,
+        }(or);
+      if (null === Zr) throw new Vr(Xr);
+      const dr = Zr.json,
         {
-          jsonEnd: Gt,
-          length: mt
-        } = bt,
-        Tt = new DataView(ht.buffer, ht.byteOffset, ht.byteLength);
-      let Ot = -1,
-        rt = 0;
-      for (let Lt = Gt; Lt < mt;) {
-        if (Lt + 8 > mt) throw new At(kt);
-        const tt = Tt.getUint32(Lt, !0),
-          pt = Tt.getUint32(Lt + 4, !0);
-        if (Lt + 8 + tt > mt || pt === Rt || pt === et && -1 !== Ot) throw new At(kt);
-        pt === et && (Ot = Lt + 8, rt = tt), Lt += 8 + tt
+          jsonEnd: Rr,
+          length: nr
+        } = Zr,
+        Sr = new DataView(or.buffer, or.byteOffset, or.byteLength);
+      let Er = -1,
+        Br = 0;
+      for (let mr = Rr; mr < nr;) {
+        if (mr + 8 > nr) throw new Vr(Xr);
+        const rr = Sr.getUint32(mr, !0),
+          Wr = Sr.getUint32(mr + 4, !0);
+        if (mr + 8 + rr > nr || Wr === xr || Wr === gr && -1 !== Er) throw new Vr(Xr);
+        Wr === gr && (Er = mr + 8, Br = rr), mr += 8 + rr
       }
-      let ft = null;
-      const Kt = null === (pt = Ut.buffers) || void 0 === pt ? void 0 : pt[0];
-      if (-1 !== Ot && Kt && void 0 === Kt.uri) {
-        if (!(Kt.byteLength >= 0) || Kt.byteLength > rt) throw new At(kt);
-        ft = new Uint8Array(ht.buffer, ht.byteOffset + Ot, Kt.byteLength)
+      let Nr = null;
+      const Ur = null === (Wr = dr.buffers) || void 0 === Wr ? void 0 : Wr[0];
+      if (-1 !== Er && Ur && void 0 === Ur.uri) {
+        if (!(Ur.byteLength >= 0) || Ur.byteLength > Br) throw new Vr(Xr);
+        Nr = new Uint8Array(or.buffer, or.byteOffset + Er, Ur.byteLength)
       }
       return {
-        json: Ut,
-        bin: ft,
-        fileBytes: ht.byteLength
+        json: dr,
+        bin: Nr,
+        fileBytes: or.byteLength
       }
     }
 
-    function Tt(tt) {
-      const pt = tt.slice(tt.indexOf(",") + 1),
-        ht = Uint8Array.fromBase64;
-      if (ht) return ht(pt).buffer;
-      const Lt = atob(pt),
-        Rt = new Uint8Array(Lt.length);
-      for (let At = 0; At < Lt.length; At++) Rt[At] = Lt.charCodeAt(At);
-      return Rt.buffer
+    function Sr(rr) {
+      const Wr = rr.slice(rr.indexOf(",") + 1),
+        or = Uint8Array.fromBase64;
+      if (or) return or(Wr).buffer;
+      const mr = atob(Wr),
+        xr = new Uint8Array(mr.length);
+      for (let Vr = 0; Vr < mr.length; Vr++) xr[Vr] = mr.charCodeAt(Vr);
+      return xr.buffer
     }
-    async function Ot(tt) {
-      if (tt.startsWith("data:")) return Tt(tt);
-      const pt = await fetch(tt);
-      if (!pt.ok) throw new Ut(tt, pt.status, pt.statusText);
+    async function Er(rr) {
+      if (rr.startsWith("data:")) return Sr(rr);
+      const Wr = await fetch(rr);
+      if (!Wr.ok) throw new dr(rr, Wr.status, Wr.statusText);
       try {
-        return await pt.arrayBuffer()
-      } catch (ht) {
-        if (ht instanceof TypeError) throw new Ut(tt, 0, `its download was cut off: ${ht.message}`);
-        throw ht
+        return await Wr.arrayBuffer()
+      } catch (or) {
+        if (or instanceof TypeError) throw new dr(rr, 0, `its download was cut off: ${or.message}`);
+        throw or
       }
     }
-    const rt = {
+    const Br = {
         5120: "i8",
         5121: "u8",
         5122: "i16",
@@ -117,7 +117,7 @@ export const modules = {
         5125: "u32",
         5126: "f32"
       },
-      ft = {
+      Nr = {
         5120: 1,
         5121: 1,
         5122: 2,
@@ -125,7 +125,7 @@ export const modules = {
         5125: 4,
         5126: 4
       },
-      Kt = {
+      Ur = {
         SCALAR: 1,
         VEC2: 2,
         VEC3: 3,
@@ -134,7 +134,7 @@ export const modules = {
         MAT3: 9,
         MAT4: 16
       },
-      it = [
+      zr = [
         ["POSITION", "position"],
         ["NORMAL", "normal"],
         ["TANGENT", "tangent"],
@@ -147,166 +147,166 @@ export const modules = {
         ["COLOR_0", "color"]
       ]
   },
-  37640: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      packDisplayName: () => ft,
-      packModelMessage: () => Kt,
-      packModelSummary: () => qt,
-      refusedPackModels: () => it
+  37617: (rr, Wr, or) => {
+    or.r(Wr), or.d(Wr, {
+      packDisplayName: () => Nr,
+      packModelMessage: () => Ur,
+      packModelSummary: () => Dr,
+      refusedPackModels: () => zr
     });
-    var Lt = ht(37643),
-      Rt = ht(37652);
-    const At = "DRACO",
-      bt = 0,
-      Ut = 1,
-      Gt = 0,
-      et = 1,
-      kt = 32768;
+    var mr = or(37619),
+      xr = or(37626);
+    const Vr = "DRACO",
+      Zr = 0,
+      dr = 1,
+      Rr = 0,
+      gr = 1,
+      Xr = 32768;
 
-    function mt(tt) {
-      const pt = new DataView(tt.buffer, tt.byteOffset, tt.byteLength);
-      let ht = 0;
-      const Lt = () => {
-          if (ht >= tt.byteLength) throw new RangeError("past the stream");
-          return tt[ht++]
+    function nr(rr) {
+      const Wr = new DataView(rr.buffer, rr.byteOffset, rr.byteLength);
+      let or = 0;
+      const mr = () => {
+          if (or >= rr.byteLength) throw new RangeError("past the stream");
+          return rr[or++]
         },
-        Rt = () => {
-          if (ht + 4 > tt.byteLength) throw new RangeError("past the stream");
-          const Lt = pt.getUint32(ht, !0);
-          return ht += 4, Lt
+        xr = () => {
+          if (or + 4 > rr.byteLength) throw new RangeError("past the stream");
+          const mr = Wr.getUint32(or, !0);
+          return or += 4, mr
         },
-        mt = () => {
-          let tt = 0;
-          for (let pt = 0; pt < 35; pt += 7) {
-            const ht = Lt();
-            if (tt += (127 & ht) * 2 ** pt, 0 === (128 & ht)) return tt
+        nr = () => {
+          let rr = 0;
+          for (let Wr = 0; Wr < 35; Wr += 7) {
+            const or = mr();
+            if (rr += (127 & or) * 2 ** Wr, 0 === (128 & or)) return rr
           }
           throw new RangeError("varint too long")
         };
       try {
-        for (let tt = 0; tt < At.length; tt++)
-          if (Lt() !== At.charCodeAt(tt)) return null;
-        const pt = Lt(),
-          Tt = Lt(),
-          Ot = Lt(),
-          rt = Lt(),
-          ft = Lt() | Lt() << 8;
-        if (2 !== pt) return null;
-        0 !== (ft & kt) && function(tt, pt, ht) {
-          const Lt = () => {
-              pt(ht())
+        for (let rr = 0; rr < Vr.length; rr++)
+          if (mr() !== Vr.charCodeAt(rr)) return null;
+        const Wr = mr(),
+          Sr = mr(),
+          Er = mr(),
+          Br = mr(),
+          Nr = mr() | mr() << 8;
+        if (2 !== Wr) return null;
+        0 !== (Nr & Xr) && function(rr, Wr, or) {
+          const mr = () => {
+              Wr(or())
             },
-            Rt = () => {
-              let ht = 1,
-                Rt = !0;
-              for (; ht > 0;) {
-                ht--, Rt || Lt(), Rt = !1;
-                const At = tt();
-                for (let ht = 0; ht < At; ht++) Lt(), pt(tt());
-                ht += tt()
+            xr = () => {
+              let or = 1,
+                xr = !0;
+              for (; or > 0;) {
+                or--, xr || mr(), xr = !1;
+                const Vr = rr();
+                for (let or = 0; or < Vr; or++) mr(), Wr(rr());
+                or += rr()
               }
             },
-            At = tt();
-          for (let bt = 0; bt < At; bt++) tt(), Rt();
-          Rt()
-        }(mt, (pt => {
-          if (ht + pt > tt.byteLength) throw new RangeError("past the stream");
-          ht += pt
-        }), Lt);
-        const Kt = Tt < 2 ? Rt : mt;
-        if (Ot === bt) return {
+            Vr = rr();
+          for (let Zr = 0; Zr < Vr; Zr++) rr(), xr();
+          xr()
+        }(nr, (Wr => {
+          if (or + Wr > rr.byteLength) throw new RangeError("past the stream");
+          or += Wr
+        }), mr);
+        const Ur = Sr < 2 ? xr : nr;
+        if (Er === Zr) return {
           faces: 0,
-          vertices: Rt(),
-          minor: Tt
+          vertices: xr(),
+          minor: Sr
         };
-        if (Ot !== Ut) return null;
-        if (rt === Gt) {
+        if (Er !== dr) return null;
+        if (Br === Rr) {
           return {
-            faces: Kt(),
-            vertices: Kt(),
-            minor: Tt
+            faces: Ur(),
+            vertices: Ur(),
+            minor: Sr
           }
         }
-        if (rt !== et) return null;
-        Lt(), Tt < 2 && mt();
-        const it = mt();
+        if (Br !== gr) return null;
+        mr(), Sr < 2 && nr();
+        const zr = nr();
         return {
-          faces: mt(),
-          vertices: it,
-          minor: Tt
+          faces: nr(),
+          vertices: zr,
+          minor: Sr
         }
       } catch {
         return null
       }
     }
 
-    function Tt(tt, pt, ht) {
-      var Lt, Rt;
-      if (null === (Lt = null === (Rt = tt.extensionsUsed) || void 0 === Rt ? void 0 : Rt.includes("KHR_draco_mesh_compression")) || void 0 === Lt || !Lt) return null;
-      for (const ft of null !== (At = tt.meshes) && void 0 !== At ? At : []) {
-        var At;
-        for (const Lt of ft.primitives) {
-          var bt, Ut, Gt, et, kt, Tt;
-          const Rt = null === (bt = Lt.extensions) || void 0 === bt ? void 0 : bt.KHR_draco_mesh_compression;
-          if ("object" !== typeof Rt || null === Rt) continue;
-          const At = null === (Ut = tt.bufferViews) || void 0 === Ut ? void 0 : Ut[Rt.bufferView];
-          if (null === pt || void 0 === At) return Ot;
-          const ft = null !== (Gt = At.byteOffset) && void 0 !== Gt ? Gt : 0,
-            Kt = mt(pt.subarray(ft, ft + At.byteLength));
-          if (null === Kt && !ht) continue;
-          const it = null !== (et = tt.accessors) && void 0 !== et ? et : [],
-            qt = null === (kt = it[Lt.attributes.POSITION]) || void 0 === kt ? void 0 : kt.count,
-            ot = void 0 === Lt.indices ? 0 : null === (Tt = it[Lt.indices]) || void 0 === Tt ? void 0 : Tt.count;
-          if (null === Kt || void 0 === qt || void 0 === ot || 3 * Kt.faces !== ot || Kt.vertices > qt) return Ot;
-          if (ht && Kt.minor < 2) return rt
+    function Sr(rr, Wr, or) {
+      var mr, xr;
+      if (null === (mr = null === (xr = rr.extensionsUsed) || void 0 === xr ? void 0 : xr.includes("KHR_draco_mesh_compression")) || void 0 === mr || !mr) return null;
+      for (const Nr of null !== (Vr = rr.meshes) && void 0 !== Vr ? Vr : []) {
+        var Vr;
+        for (const mr of Nr.primitives) {
+          var Zr, dr, Rr, gr, Xr, Sr;
+          const xr = null === (Zr = mr.extensions) || void 0 === Zr ? void 0 : Zr.KHR_draco_mesh_compression;
+          if ("object" !== typeof xr || null === xr) continue;
+          const Vr = null === (dr = rr.bufferViews) || void 0 === dr ? void 0 : dr[xr.bufferView];
+          if (null === Wr || void 0 === Vr) return Er;
+          const Nr = null !== (Rr = Vr.byteOffset) && void 0 !== Rr ? Rr : 0,
+            Ur = nr(Wr.subarray(Nr, Nr + Vr.byteLength));
+          if (null === Ur && !or) continue;
+          const zr = null !== (gr = rr.accessors) && void 0 !== gr ? gr : [],
+            Dr = null === (Xr = zr[mr.attributes.POSITION]) || void 0 === Xr ? void 0 : Xr.count,
+            pr = void 0 === mr.indices ? 0 : null === (Sr = zr[mr.indices]) || void 0 === Sr ? void 0 : Sr.count;
+          if (null === Ur || void 0 === Dr || void 0 === pr || 3 * Ur.faces !== pr || Ur.vertices > Dr) return Er;
+          if (or && Ur.minor < 2) return Br
         }
       }
       return null
     }
-    const Ot = "has a Draco stream whose counts don't match its accessors",
-      rt = "has a Draco stream too old to decode: export it again";
+    const Er = "has a Draco stream whose counts don't match its accessors",
+      Br = "has a Draco stream too old to decode: export it again";
 
-    function ft(tt) {
-      var pt;
-      return null !== (pt = tt.name) && void 0 !== pt ? pt : tt.fromFolderName || tt.id
+    function Nr(rr) {
+      var Wr;
+      return null !== (Wr = rr.name) && void 0 !== Wr ? Wr : rr.fromFolderName || rr.id
     }
 
-    function Kt(tt, pt, ht) {
-      return `Texture pack "${tt}": model "${pt}" was not loaded because it ${ht}. The default model is used instead.`
+    function Ur(rr, Wr, or) {
+      return `Texture pack "${rr}": model "${Wr}" was not loaded because it ${or}. The default model is used instead.`
     }
 
-    function it(tt, pt, ht) {
+    function zr(rr, Wr, or) {
       let {
-        strictDraco: At = !1
+        strictDraco: Vr = !1
       } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const bt = {};
-      for (const [Ut, Gt] of Object.entries(pt)) {
-        let pt;
-        if (Gt.startsWith("data:")) try {
-          const tt = new Uint8Array((0, Rt.A)(Gt));
-          if (pt = (0, Lt.e)(tt), null === pt) {
+      const Zr = {};
+      for (const [dr, Rr] of Object.entries(Wr)) {
+        let Wr;
+        if (Rr.startsWith("data:")) try {
+          const rr = new Uint8Array((0, xr.t)(Rr));
+          if (Wr = (0, mr.e)(rr), null === Wr) {
             const {
-              json: ht,
-              bin: Lt
-            } = (0, Rt.I)(tt);
-            pt = Tt(ht, Lt, At)
+              json: or,
+              bin: mr
+            } = (0, xr.C)(rr);
+            Wr = Sr(or, mr, Vr)
           }
         } catch {
-          pt = "is not a binary glTF 2.0 file"
-        } else pt = "loads data from outside the file";
-        pt && (bt[Ut] = pt, ht && console.warn(Kt(tt, Ut, pt)))
+          Wr = "is not a binary glTF 2.0 file"
+        } else Wr = "loads data from outside the file";
+        Wr && (Zr[dr] = Wr, or && console.warn(Ur(rr, dr, Wr)))
       }
-      return bt
+      return Zr
     }
 
-    function qt(tt, pt) {
-      const ht = Object.keys(pt);
-      if (0 === ht.length) return null;
-      if (1 === ht.length) return Kt(tt, ht[0], pt[ht[0]]);
-      const Lt = ht.map((tt => `"${tt}" ${pt[tt]}`)).join("; ");
-      return `Texture pack "${tt}": ${ht.length} models were not loaded (${Lt}). The default models are used instead.`
+    function Dr(rr, Wr) {
+      const or = Object.keys(Wr);
+      if (0 === or.length) return null;
+      if (1 === or.length) return Ur(rr, or[0], Wr[or[0]]);
+      const mr = or.map((rr => `"${rr}" ${Wr[rr]}`)).join("; ");
+      return `Texture pack "${rr}": ${or.length} models were not loaded (${mr}). The default models are used instead.`
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const rr in modules) Object.freeze(modules[rr]);

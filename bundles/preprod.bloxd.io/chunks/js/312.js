@@ -1,273 +1,201 @@
 export const id = 312;
-export const ids = [311, 312];
+export const ids = [312];
 export const modules = {
-  68405: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      RegisterShaderMaterial: () => Lt.d,
-      ShaderMaterial: () => Lt.o,
-      ShaderMaterialCreateFromSnippetAsync: () => Lt.f,
-      ShaderMaterialParse: () => Lt.m,
-      ShaderMaterialParseFromFileAsync: () => Lt.i,
-      ShaderMaterialParseFromSnippetAsync: () => Lt.j
+  42309: (rr, Wr, or) => {
+    or.r(Wr), or.d(Wr, {
+      AchievementsMenuBody: () => ar,
+      AchievementsTabLabel: () => pr,
+      AchievementsTabShown: () => Qr,
+      default: () => Lr
     });
-    var Lt = ht(45312);
-    (0, Lt.d)()
-  },
-  41955: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => Rt
-    });
-    var Lt = ht(41957);
-    class Rt {
-      static GetPlanes(tt) {
-        const pt = [];
-        for (let ht = 0; ht < 6; ht++) pt.push(new Lt.d(0, 0, 0, 0));
-        return Rt.GetPlanesToRef(tt, pt), pt
+    or(39999);
+    var mr = or(68),
+      xr = or(412),
+      Vr = or(20),
+      Zr = or(1329),
+      dr = or(1776),
+      Rr = or(42313),
+      gr = or(42345),
+      Xr = or(42351),
+      nr = or(42370),
+      Sr = or(42425),
+      Er = or(42379),
+      Br = or(42427),
+      Nr = or(40036),
+      Ur = or(42437),
+      zr = or(1425);
+    const Dr = 9;
+
+    function pr() {
+      var rr, Wr;
+      const {
+        t: or,
+        selectedLanguage: mr
+      } = (0, Zr.v)(), {
+        claimable: xr
+      } = (0, gr.f)(), dr = (0, gr.g)(), {
+        openEverythingMenuName: Rr
+      } = (0, Vr.s)(["openEverythingMenuName"]), Xr = (0, Nr.h)(dr || null === Rr ? null : Br.i), nr = (0, Br.j)("loaded" === Xr.status ? Xr.response : null, null), Sr = dr ? xr.length : null !== (rr = null === (Wr = nr.snapshot) || void 0 === Wr ? void 0 : Wr.claimable.length) && void 0 !== rr ? rr : 0, Er = mr.code;
+      return (0, zr.jsxs)(zr.Fragment, {
+        children: [or("achievements:tab"), Sr > 0 && (0, zr.jsx)("span", {
+          className: "AchievementsTabCount",
+          role: "img",
+          "aria-label": or("achievements:toClaim", {
+            count: Sr.toLocaleString(Er)
+          }),
+          children: Sr > Dr ? `${Dr.toLocaleString(Er)}+` : Sr.toLocaleString(Er)
+        })]
+      })
+    }
+    const Kr = {
+      claim: async rr => {
+        if (!Rr.achievementClientState.claim(rr)) throw new Error("The claim request wasn't sent");
+        (0, Nr.d)()
+      },
+      claimAll: async () => {
+        if (!Rr.achievementClientState.claimAll(null)) throw new Error("The claim request wasn't sent");
+        (0, Nr.d)()
       }
-      static GetNearPlaneToRef(tt, pt) {
-        const ht = tt.m;
-        pt.normal.x = ht[3] + ht[2], pt.normal.y = ht[7] + ht[6], pt.normal.z = ht[11] + ht[10], pt.d = ht[15] + ht[14], pt.normalize()
-      }
-      static GetFarPlaneToRef(tt, pt) {
-        const ht = tt.m;
-        pt.normal.x = ht[3] - ht[2], pt.normal.y = ht[7] - ht[6], pt.normal.z = ht[11] - ht[10], pt.d = ht[15] - ht[14], pt.normalize()
-      }
-      static GetLeftPlaneToRef(tt, pt) {
-        const ht = tt.m;
-        pt.normal.x = ht[3] + ht[0], pt.normal.y = ht[7] + ht[4], pt.normal.z = ht[11] + ht[8], pt.d = ht[15] + ht[12], pt.normalize()
-      }
-      static GetRightPlaneToRef(tt, pt) {
-        const ht = tt.m;
-        pt.normal.x = ht[3] - ht[0], pt.normal.y = ht[7] - ht[4], pt.normal.z = ht[11] - ht[8], pt.d = ht[15] - ht[12], pt.normalize()
-      }
-      static GetTopPlaneToRef(tt, pt) {
-        const ht = tt.m;
-        pt.normal.x = ht[3] - ht[1], pt.normal.y = ht[7] - ht[5], pt.normal.z = ht[11] - ht[9], pt.d = ht[15] - ht[13], pt.normalize()
-      }
-      static GetBottomPlaneToRef(tt, pt) {
-        const ht = tt.m;
-        pt.normal.x = ht[3] + ht[1], pt.normal.y = ht[7] + ht[5], pt.normal.z = ht[11] + ht[9], pt.d = ht[15] + ht[13], pt.normalize()
-      }
-      static GetPlanesToRef(tt, pt) {
-        Rt.GetNearPlaneToRef(tt, pt[0]), Rt.GetFarPlaneToRef(tt, pt[1]), Rt.GetLeftPlaneToRef(tt, pt[2]), Rt.GetRightPlaneToRef(tt, pt[3]), Rt.GetTopPlaneToRef(tt, pt[4]), Rt.GetBottomPlaneToRef(tt, pt[5])
-      }
-      static IsPointInFrustum(tt, pt) {
-        for (let ht = 0; ht < 6; ht++)
-          if (pt[ht].dotCoordinate(tt) < 0) return !1;
-        return !0
-      }
+    };
+
+    function Lr() {
+      const rr = (0, gr.f)(),
+        Wr = (0, gr.g)(),
+        or = (0, Er.g)(),
+        [xr] = (0, mr.useState)(Ur.f);
+      (0, mr.useEffect)((() => {
+        (0, dr.reportAnalyticsClick)({
+          id: "achievements.open_menu"
+        }), (0, Ur.b)()
+      }), []);
+      const Vr = (0, Nr.h)(Wr ? null : Br.i),
+        Zr = (0, Br.j)("loaded" === Vr.status ? Vr.response : null, Br.e);
+      return Wr || null !== Zr.snapshot ? (0, zr.jsx)(ar, {
+        snapshot: Wr ? rr : Zr.snapshot,
+        canChange: Wr,
+        saveShowcase: Wr ? Fr : Zr.saveShowcase,
+        claims: Wr ? Kr : Zr.claims,
+        friends: or,
+        openOnKey: xr
+      }) : (0, zr.jsx)(lr, {
+        failed: "loading" !== Vr.status
+      })
+    }
+
+    function lr(rr) {
+      let {
+        failed: Wr
+      } = rr;
+      const {
+        t: or
+      } = (0, Zr.v)();
+      return (0, zr.jsx)("div", {
+        className: "AchievementsMenu",
+        children: (0, zr.jsx)("div", {
+          className: "AchievementsMenuInner",
+          children: (0, zr.jsx)("div", {
+            className: "AchievementsMenuHeader",
+            children: Wr && (0, zr.jsx)("span", {
+              className: "AchievementsMenuNotice",
+              children: or("achievements:loadFailed")
+            })
+          })
+        })
+      })
+    }
+
+    function Qr(rr) {
+      let {
+        children: Wr
+      } = rr;
+      const {
+        hidden: or
+      } = (0, gr.f)(), {
+        openEverythingMenuName: Zr
+      } = (0, Vr.s)(["openEverythingMenuName"]), dr = !0 === or && Zr === xr.w;
+      return (0, mr.useEffect)((() => {
+        dr && Vr.d.set({
+          openEverythingMenuName: xr.o.SETTINGS
+        })
+      }), [dr]), !0 === or ? null : (0, zr.jsx)(zr.Fragment, {
+        children: Wr
+      })
+    }
+    async function Fr(rr) {
+      if (!Rr.achievementClientState.setShowcase(rr)) throw new Error("The showcase request wasn't sent")
+    }
+
+    function ar(rr) {
+      let {
+        snapshot: Wr,
+        canChange: or,
+        saveShowcase: mr = (or ? Fr : null),
+        claims: xr = (or ? Kr : null),
+        friends: Vr,
+        openOnKey: dr = null
+      } = rr;
+      const {
+        t: Rr
+      } = (0, Zr.v)(), Er = {
+        claims: xr,
+        saveShowcase: mr,
+        rarities: (0, gr.c)(),
+        friends: Vr
+      };
+      return (0, zr.jsx)("div", {
+        className: "AchievementsMenu",
+        children: (0, zr.jsxs)("div", {
+          className: "AchievementsMenuInner",
+          children: [(0, zr.jsxs)("div", {
+            className: "AchievementsMenuHeader",
+            children: [(0, zr.jsx)(Sr.e, {
+              level: Wr.level,
+              wide: !0
+            }), xr && (0, zr.jsx)(nr.c, {
+              snapshot: Wr,
+              claims: xr,
+              className: "AchievementsMenuClaimAll",
+              failedClassName: "AchievementsMenuNotice"
+            }), !Wr.hasRecord && (0, zr.jsx)("span", {
+              className: "AchievementsMenuNotice",
+              children: Rr("achievements:noRecordYet")
+            }), !or && 0 === Wr.claimable.length && Wr.unclaimed.length > 0 && (0, zr.jsx)("span", {
+              className: "AchievementsMenuNotice",
+              children: Rr("achievements:readOnly")
+            })]
+          }), (0, zr.jsx)(Xr.e, {
+            snapshot: Wr,
+            context: Er,
+            openOnKey: dr
+          })]
+        })
+      })
     }
   },
-  41957: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => Rt
+  42437: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => dr,
+      f: () => Zr,
+      g: () => Vr
     });
-    var Lt = ht(41225);
-    class Rt {
-      constructor(tt, pt, ht, Rt) {
-        this.normal = new Lt.s(tt, pt, ht), this.d = Rt
-      }
-      bUt() {
-        return [this.normal.x, this.normal.y, this.normal.z, this.d]
-      }
-      clone() {
-        return new Rt(this.normal.x, this.normal.y, this.normal.z, this.d)
-      }
-      getClassName() {
-        return "Plane"
-      }
-      getHashCode() {
-        let tt = this.normal.getHashCode();
-        return tt = 397 * tt ^ this.d, tt
-      }
-      normalize() {
-        const tt = Math.sqrt(this.normal.x * this.normal.x + this.normal.y * this.normal.y + this.normal.z * this.normal.z);
-        let pt = 0;
-        return 0 !== tt && (pt = 1 / tt), this.normal.x *= pt, this.normal.y *= pt, this.normal.z *= pt, this.d *= pt, this
-      }
-      transform(tt) {
-        const pt = Rt._TmpMatrix;
-        tt.invertToRef(pt);
-        const ht = pt.m,
-          Lt = this.normal.x,
-          At = this.normal.y,
-          bt = this.normal.z,
-          Ut = this.d,
-          Gt = Lt * ht[0] + At * ht[1] + bt * ht[2] + Ut * ht[3],
-          et = Lt * ht[4] + At * ht[5] + bt * ht[6] + Ut * ht[7],
-          kt = Lt * ht[8] + At * ht[9] + bt * ht[10] + Ut * ht[11],
-          mt = Lt * ht[12] + At * ht[13] + bt * ht[14] + Ut * ht[15];
-        return new Rt(Gt, et, kt, mt)
-      }
-      dotCoordinate(tt) {
-        return this.normal.x * tt.x + this.normal.y * tt.y + this.normal.z * tt.z + this.d
-      }
-      copyFromPoints(tt, pt, ht) {
-        const Lt = pt.x - tt.x,
-          Rt = pt.y - tt.y,
-          At = pt.z - tt.z,
-          bt = ht.x - tt.x,
-          Ut = ht.y - tt.y,
-          Gt = ht.z - tt.z,
-          et = Rt * Gt - At * Ut,
-          kt = At * bt - Lt * Gt,
-          mt = Lt * Ut - Rt * bt,
-          Tt = Math.sqrt(et * et + kt * kt + mt * mt);
-        let Ot;
-        return Ot = 0 !== Tt ? 1 / Tt : 0, this.normal.x = et * Ot, this.normal.y = kt * Ot, this.normal.z = mt * Ot, this.d = -(this.normal.x * tt.x + this.normal.y * tt.y + this.normal.z * tt.z), this
-      }
-      isFrontFacingTo(tt, pt) {
-        return Lt.s.Dot(this.normal, tt) <= pt
-      }
-      signedDistanceTo(tt) {
-        return Lt.s.Dot(tt, this.normal) + this.d
-      }
-      static FromArray(tt) {
-        return new Rt(tt[0], tt[1], tt[2], tt[3])
-      }
-      static FromPoints(tt, pt, ht) {
-        const Lt = new Rt(0, 0, 0, 0);
-        return Lt.copyFromPoints(tt, pt, ht), Lt
-      }
-      static FromPositionAndNormal(tt, pt) {
-        const ht = new Rt(0, 0, 0, 0);
-        return this.FromPositionAndNormalToRef(tt, pt, ht)
-      }
-      static FromPositionAndNormalToRef(tt, pt, ht) {
-        return ht.normal.Jw(pt), ht.normal.normalize(), ht.d = -tt.dot(ht.normal), ht
-      }
-      static SignedDistanceToPlaneFromPositionAndNormal(tt, pt, ht) {
-        const Rt = -(pt.x * tt.x + pt.y * tt.y + pt.z * tt.z);
-        return Lt.s.Dot(ht, pt) + Rt
+    const mr = 5e3;
+    let xr = null;
+
+    function Vr(rr) {
+      xr = {
+        key: rr,
+        atMs: performance.now()
       }
     }
-    Rt._TmpMatrix = Lt.c.Identity()
-  },
-  42956: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => At
-    });
-    var Lt = ht(42964);
-    const Rt = (tt, pt, ht) => tt ? tt.getClassName && "Mesh" === tt.getClassName() ? null : !tt.getClassName || "SubMesh" !== tt.getClassName() && "PhysicsBody" !== tt.getClassName() ? tt.clone ? tt.clone() : Array.isArray(tt) ? tt.slice() : ht && "object" === typeof tt ? {
-      ...tt
-    } : null : tt.clone(pt) : null;
-    class At {
-      static DeepCopy(tt, pt, ht, At) {
-        let bt = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const Ut = function(tt) {
-          const pt = [];
-          do {
-            const ht = Object.getOwnPropertyNames(tt);
-            for (const tt of ht) - 1 === pt.indexOf(tt) && pt.push(tt)
-          } while (tt = Object.getPrototypeOf(tt));
-          return pt
-        }(tt);
-        for (const et of Ut) {
-          if ("_" === et[0] && (!At || -1 === At.indexOf(et))) continue;
-          if (et.endsWith("Observable")) continue;
-          if (ht && -1 !== ht.indexOf(et)) continue;
-          const Ut = tt[et],
-            kt = typeof Ut;
-          if ("function" !== kt) try {
-            if ("object" === kt)
-              if (Ut instanceof Uint8Array) pt[et] = Uint8Array.from(Ut);
-              else if (Ut instanceof Array) {
-              if (pt[et] = [], Ut.length > 0)
-                if ("object" == typeof Ut[0])
-                  for (let tt = 0; tt < Ut.length; tt++) {
-                    const ht = Rt(Ut[tt], pt, bt); - 1 === pt[et].indexOf(ht) && pt[et].push(ht)
-                  } else pt[et] = Ut.slice(0)
-            } else pt[et] = Rt(Ut, pt, bt);
-            else pt[et] = Ut
-          } catch (Gt) {
-            Lt.c.Warn(Gt.message)
-          }
-        }
-      }
+
+    function Zr() {
+      return xr && performance.now() - xr.atMs < mr ? xr.key : null
     }
-  },
-  42119: (tt, pt, ht) => {
-    function Lt() {
-      return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (tt => {
-        const pt = 16 * Math.random() | 0;
-        return ("x" === tt ? pt : 3 & pt | 8).toString(16)
-      }))
+
+    function dr() {
+      xr = null
     }
-    ht.d(pt, {
-      e: () => Lt
-    })
-  },
-  42964: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => Lt
-    });
-    class Lt {
-      static _CheckLimit(tt, pt) {
-        let ht = Lt._LogLimitOutputs[tt];
-        return ht ? ht.current++ : (ht = {
-          limit: pt,
-          current: 1
-        }, Lt._LogLimitOutputs[tt] = ht), ht.current <= ht.limit
-      }
-      static _GenerateLimitMessage(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const ht = Lt._LogLimitOutputs[tt];
-        if (!ht || !Lt.MessageLimitReached) return;
-        const Rt = this._Levels[pt];
-        ht.current === ht.limit && Lt[Rt.name](Lt.MessageLimitReached.replace(/%LIMIT%/g, "" + ht.limit).replace(/%TYPE%/g, Rt.name ?? ""))
-      }
-      static _AddLogEntry(tt) {
-        Lt._LogCache = tt + Lt._LogCache, Lt.OnNewCacheEntry && Lt.OnNewCacheEntry(tt)
-      }
-      static _FormatMessage(tt) {
-        const pt = tt => tt < 10 ? "0" + tt : "" + tt,
-          ht = new Date;
-        return "[" + pt(ht.getHours()) + ":" + pt(ht.getMinutes()) + ":" + pt(ht.getSeconds()) + "]: " + tt
-      }
-      static _LogDisabled(tt, pt) {}
-      static _LogEnabled() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          pt = arguments.length > 1 ? arguments[1] : void 0,
-          ht = arguments.length > 2 ? arguments[2] : void 0;
-        const Rt = Array.isArray(pt) ? pt[0] : pt;
-        if (void 0 !== ht && !Lt._CheckLimit(Rt, ht)) return;
-        const At = Lt._FormatMessage(Rt),
-          bt = this._Levels[tt],
-          Ut = Array.isArray(pt) ? pt.slice(1) : [];
-        bt.logFunc && bt.logFunc("BJS - " + At, ...Ut);
-        const Gt = `<div style='color:${bt.color}'>${At}</div><br>`;
-        Lt._AddLogEntry(Gt), Lt._GenerateLimitMessage(Rt, tt)
-      }
-      static get LogCache() {
-        return Lt._LogCache
-      }
-      static ClearLogCache() {
-        Lt._LogCache = "", Lt._LogLimitOutputs = {}, Lt.errorsCount = 0
-      }
-      static set LogLevels(tt) {
-        Lt.Log = Lt._LogDisabled, Lt.Warn = Lt._LogDisabled, Lt.Error = Lt._LogDisabled;
-        const pt = [Lt.MessageLogLevel, Lt.WarningLogLevel, Lt.ErrorLogLevel];
-        for (const ht of pt)
-          if ((tt & ht) === ht) {
-            const tt = this._Levels[ht];
-            Lt[tt.name] = Lt._LogEnabled.bind(Lt, ht)
-          }
-      }
-    }
-    Lt.NoneLogLevel = 0, Lt.MessageLogLevel = 1, Lt.WarningLogLevel = 2, Lt.ErrorLogLevel = 4, Lt.AllLogLevel = 7, Lt.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", Lt._LogCache = "", Lt._LogLimitOutputs = {}, Lt._Levels = [{}, {
-      color: "white",
-      logFunc: console.log,
-      name: "Log"
-    }, {
-      color: "orange",
-      logFunc: console.warn,
-      name: "Warn"
-    }, {}, {
-      color: "red",
-      logFunc: console.error,
-      name: "Error"
-    }], Lt.errorsCount = 0, Lt.Log = Lt._LogEnabled.bind(Lt, Lt.MessageLogLevel), Lt.Warn = Lt._LogEnabled.bind(Lt, Lt.WarningLogLevel), Lt.Error = Lt._LogEnabled.bind(Lt, Lt.ErrorLogLevel)
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const rr in modules) Object.freeze(modules[rr]);

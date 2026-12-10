@@ -1,538 +1,590 @@
 export const id = 193;
-export const ids = [193, 259];
+export const ids = [193];
 export const modules = {
-  40213: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => Kt,
-      e: () => Ot,
-      g: () => ft
+  40486: (rr, Wr, or) => {
+    or.d(Wr, {
+      c: () => Ur,
+      d: () => Dr,
+      h: () => Er,
+      j: () => Kr,
+      k: () => Sr,
+      n: () => pr,
+      r: () => zr
     });
-    var Lt = ht(1330),
-      Rt = ht.n(Lt),
-      At = ht(4129),
-      bt = ht(40227),
-      Ut = ht(40247),
-      Gt = ht(1418),
-      et = ht(40222),
-      kt = ht(40239),
-      mt = ht(1504);
+    var mr = or(37380),
+      xr = or(3976),
+      Vr = or(3978),
+      Zr = or(11231),
+      dr = or(1725),
+      Rr = or(40055),
+      gr = or(68),
+      Xr = or(79),
+      nr = or(1425);
 
-    function Tt(tt) {
-      let {
-        achievementKey: pt,
-        unlockedAt: ht
-      } = tt;
-      const {
-        t: Lt,
-        selectedLanguage: Rt
-      } = (0, Gt.A)(), Ut = (0, At.k)(pt), Tt = bt.g.getDefinition(pt);
-      if (!Ut || !Tt) return null;
-      const Ot = null === ht ? Tt.title : `${Tt.title}\n${Lt("achievements:unlockedOn",{date:(0,kt.d)(Rt.code,ht)})}`;
-      return (0, mt.jsx)("span", {
-        className: "UnlockedAchievementIcon",
-        title: Ot,
-        children: (0, mt.jsx)(et.e, {
-          scope: Ut.scope,
-          id: Ut.name,
-          locked: !1
-        })
+    function Sr() {
+      var rr;
+      return (0, dr.i)(xr.h, (0, xr.y)()), (0, nr.jsx)(nr.Fragment, {
+        children: null === (rr = (0, xr.y)()) || void 0 === rr ? void 0 : rr.content
       })
     }
 
-    function Ot(tt) {
-      var pt;
+    function Er(rr) {
+      var Wr;
       let {
-        unlock: ht,
-        onPick: Lt
-      } = tt;
-      const {
-        t: Rt
-      } = (0, Gt.A)(), At = null === ht.achKey ? null : bt.g.getDefinition(ht.achKey);
-      if (null !== ht.achKey && !At) return null;
-      const Ut = null !== ht.achKey ? (0, mt.jsx)(Tt, {
-        achievementKey: ht.achKey,
-        unlockedAt: ht.achUnlockedAt
-      }) : (0, mt.jsx)("span", {
-        className: "UnlockedAchievementIcon",
-        title: Rt("achievements:secretTitle"),
-        children: (0, mt.jsx)(rt, {
-          scope: ht.achScope
-        })
-      });
-      return Lt ? (0, mt.jsx)("button", {
-        type: "button",
-        className: "RecentAchievementButton",
-        "aria-label": null !== (pt = null === At || void 0 === At ? void 0 : At.title) && void 0 !== pt ? pt : Rt("achievements:secretTitle"),
-        onClick: Lt,
-        children: Ut
-      }) : Ut
-    }
-
-    function rt(tt) {
-      let {
-        scope: pt
-      } = tt;
-      return (0, mt.jsx)(et.e, {
-        scope: pt,
-        id: "",
-        locked: !1,
-        hidden: !0
+        show: or
+      } = rr;
+      (0, dr.i)(xr.h, (0, xr.y)());
+      const Rr = null === (Wr = (0, xr.y)()) || void 0 === Wr ? void 0 : Wr.menu;
+      return (0, gr.useEffect)((() => {
+        var rr;
+        or || (null === Rr || void 0 === Rr || null === (rr = Rr.onClose) || void 0 === rr || rr.call(Rr), (0, Vr.n)())
+      }), [or, Rr]), (0, gr.useEffect)((() => or ? (0, Zr.f)(Vr.w, Vr.e) : void 0), [or]), (0, nr.jsx)(mr.b, {
+        showing: or,
+        globallyUniqueKey: "clientGameMenu",
+        children: null === Rr || void 0 === Rr ? void 0 : Rr.content
       })
     }
+    const Br = new Map;
 
-    function ft(tt) {
-      return bt.g.getKnownKeys(tt)
+    function Nr(rr) {
+      let Wr = Br.get(rr);
+      return Wr || (Wr = new Rr.d, Br.set(rr, Wr)), Wr
     }
 
-    function Kt(tt) {
+    function Ur(rr) {
       let {
-        showcase: pt,
-        compact: ht = !1,
-        showsEmptySlots: Lt = !1,
-        onPick: At
-      } = tt;
-      const Gt = ft(pt);
-      return (0, mt.jsx)("div", {
-        className: Rt()("AchievementShowcaseBanner", {
-          Compact: ht
-        }),
-        children: Array.from({
-          length: Lt ? Ut.e : Gt.length
-        }, ((tt, pt) => {
-          const Lt = pt < Gt.length ? Gt[pt] : null,
-            Ut = null === Lt ? null : bt.g.getDefinition(Lt),
-            et = (0, mt.jsxs)(mt.Fragment, {
-              children: [null !== Lt && (0, mt.jsx)(Tt, {
-                achievementKey: Lt,
-                unlockedAt: null
-              }), !ht && Ut && (0, mt.jsx)("span", {
-                className: "AchievementShowcaseSlotTitle",
-                children: Ut.title
-              })]
-            });
-          return At && null !== Lt && Ut ? (0, mt.jsx)("button", {
-            type: "button",
-            className: "AchievementShowcaseSlot Pickable",
-            "aria-label": Ut.title,
-            onClick: () => {
-              At(Lt)
-            },
-            children: et
-          }, Lt) : (0, mt.jsx)("div", {
-            className: Rt()("AchievementShowcaseSlot", {
-              Empty: null === Ut
-            }),
-            children: et
-          }, null !== Lt && void 0 !== Lt ? Lt : `empty${pt}`)
-        }))
-      })
-    }
-  },
-  55666: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      PlayerProfileAchievements: () => Dt,
-      default: () => Bt
-    });
-    ht(40208);
-    var Lt = ht(64),
-      Rt = ht(40255),
-      At = ht(1418),
-      bt = ht(45820),
-      Ut = ht(45830),
-      Gt = ht(45824),
-      et = ht(1631),
-      kt = ht(45745),
-      mt = ht(45747),
-      Tt = ht(40250),
-      Ot = ht(1504);
-
-    function rt(tt) {
-      let {
-        player: pt,
-        own: ht,
-        openOnKey: Lt
-      } = tt;
-      const Rt = (0, Tt.d)({
-        ...(0, Tt.b)(pt),
-        achAll: !0
-      });
-      return (0, Ot.jsx)(ft, {
-        name: pt.name,
-        state: Rt,
-        own: ht,
-        openOnKey: Lt
-      })
-    }
-
-    function ft(tt) {
-      let {
-        name: pt,
-        state: ht,
-        own: Lt = null,
-        openOnKey: Rt = null
-      } = tt;
-      const {
-        t: Ut
-      } = (0, At.A)(), et = (0, kt.d)(), Tt = "loaded" === ht.status ? ht.response : null, rt = (0, Gt.h)(Tt, Lt), {
-        snapshot: ft
-      } = rt, Kt = {
-        claims: rt.claims,
-        saveShowcase: rt.saveShowcase,
-        rarities: et,
-        friends: null
-      };
-      return (0, Ot.jsxs)("div", {
-        className: "PlayerAchievementsCabinet",
-        children: [(0, Ot.jsxs)("div", {
-          className: "PlayerAchievementsCabinetHeader",
-          children: [(0, Ot.jsx)("span", {
-            className: "PlayerAchievementsCabinetTitle",
-            children: Ut("achievements:playerAchievements", {
-              name: pt
-            })
-          }), ft && (0, Ot.jsx)(bt.b, {
-            level: ft.level
-          })]
-        }), "loading" === ht.status && (0, Ot.jsx)("div", {
-          className: "PlayerAchievementsCabinetLoading"
-        }), ("failed" === ht.status || Tt && !ft) && (0, Ot.jsx)("div", {
-          className: "PlayerAchievementsCabinetNote",
-          children: Ut("achievements:loadFailed")
-        }), ft && (0, Ot.jsx)(mt.c, {
-          snapshot: ft,
-          context: Kt,
-          openOnKey: Rt
-        })]
-      })
-    }
-    var Kt = ht(45788),
-      it = ht(40213),
-      qt = ht(40239),
-      ot = ht(40252),
-      It = ht(1762),
-      Qt = ht(45765);
-
-    function Yt(tt) {
-      let {
-        claim: pt,
-        onClaim: ht
-      } = tt;
-      const {
-        t: Lt,
-        selectedLanguage: Rt
-      } = (0, At.A)(), bt = Rt.code, Ut = (0, Qt.i)(pt.keys.join()), Gt = pt.keys.length, et = Gt > 0, kt = (0, qt.L)(Lt, bt, pt.xp);
-      let mt = null;
-      if (pt.inGames > 0) {
-        const tt = {
-          count: pt.inGames.toLocaleString(bt)
-        };
-        mt = null === pt.inGameScope ? Lt(et ? "achievements:profileClaimMoreInGames" : "achievements:profileClaimInGames", tt) : Lt(et ? "achievements:profileClaimMoreInGame" : "achievements:profileClaimInGame", {
-          ...tt,
-          game: (0, qt.t)(Lt, pt.inGameScope)
-        })
-      }
-      return (0, Ot.jsxs)("div", {
-        className: "PlayerProfileAchievementsClaim",
-        children: [Gt > 0 && (0, Ot.jsx)(It.m, {
-          className: "PlayerProfileAchievementsClaimButton",
-          disabled: Ut.claiming,
-          onClick: () => {
-            Ut.send((() => ht(pt.keys)))
-          },
-          children: [1 === Gt ? Lt("achievements:profileClaimOne") : Lt("achievements:profileClaimMany", {
-            count: Gt.toLocaleString(bt)
-          }), ...null === kt ? [] : [kt]].join(" \xb7 ")
-        }), Ut.failed && (0, Ot.jsx)("span", {
-          className: "PlayerProfileAchievementsNote",
-          children: Lt("achievements:claimFailed")
-        }), null !== mt && (0, Ot.jsx)("span", {
-          className: "PlayerProfileAchievementsNote",
-          children: mt
-        })]
-      })
-    }
-
-    function Bt(tt) {
-      let {
-        player: pt,
-        isOwnProfile: ht
-      } = tt;
-      const Lt = (0, Tt.d)((0, Tt.b)(pt));
-      return (0, Ot.jsx)(Dt, {
-        state: Lt,
-        isOwnProfile: ht,
-        onClaim: Ut.e,
-        onSeeAll: tt => {
-          ! function(tt, pt) {
-            let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-            et.NotificationProvider.showCustomPopup({
-              body: (0, Ot.jsx)(rt, {
-                player: tt,
-                own: pt,
-                openOnKey: ht
-              }),
-              middleScreenPopupClassName: "PlayerAchievementsCabinetPopup"
-            })
-          }(pt, ht ? Gt.b : null, tt)
+        placement: Wr = "bottom"
+      } = rr;
+      const or = (0, gr.useRef)(null);
+      return (0, gr.useLayoutEffect)((() => Nr(Wr).claim(or.current)), [Wr]), (0, nr.jsx)("div", {
+        ref: or,
+        id: `clientGameHud-${Wr}`,
+        style: {
+          display: "contents"
         }
       })
     }
 
-    function Dt(tt) {
-      var pt;
-      let {
-        state: ht,
-        isOwnProfile: Lt,
-        onClaim: Rt,
-        onSeeAll: bt
-      } = tt;
-      const {
-        t: Ut
-      } = (0, At.A)(), Gt = "loaded" === ht.status ? ht.response.achView : void 0;
-      if (null === Gt || Gt && !(0, ot.n)(Gt, Lt)) return null;
-      const et = "loaded" === ht.status && Lt ? ht.response.achOwnClaimable : null;
-      return (0, Ot.jsxs)("section", {
-        className: "PlayerProfileAchievements",
-        children: [(0, Ot.jsx)("h2", {
-          className: "PlayerProfileAchievementsTitle SmallTextBold",
-          children: Ut("achievements:tab")
-        }), "loading" === ht.status && (0, Ot.jsx)("div", {
-          className: "PlayerProfileAchievementsLoading"
-        }), "failed" === ht.status && (0, Ot.jsx)("div", {
-          className: "PlayerProfileAchievementsNote",
-          children: Ut("achievements:loadFailed")
-        }), Gt && ((null !== (pt = Gt.achXp) && void 0 !== pt ? pt : 0) > 0 || (0, ot.k)(Gt) ? (0, Ot.jsx)(Mt, {
-          view: Gt,
-          isOwnProfile: Lt,
-          claim: et && (0, ot.c)(et),
-          onClaim: Rt,
-          onSeeAll: bt
-        }) : (0, Ot.jsx)("div", {
-          className: "PlayerProfileAchievementsNote",
-          children: Ut("achievements:noRecordYet")
-        }))]
-      })
+    function zr(rr) {
+      return (0, Rr.h)(Nr(rr))
     }
 
-    function Mt(tt) {
-      var pt;
+    function Dr(rr) {
       let {
-        view: ht,
-        isOwnProfile: Ut,
-        claim: Gt,
-        onClaim: et,
-        onSeeAll: kt
-      } = tt;
-      const {
-        t: mt,
-        selectedLanguage: Tt
-      } = (0, At.A)(), [rt, ft] = (0, Lt.useState)(!1), It = (0, it.g)(ht.achShowcase), Qt = (0, ot.i)(ht), Bt = (0, ot.e)(Qt.length), Dt = (0, ot.b)(ht);
-      return (0, Ot.jsxs)("div", {
-        className: "PlayerProfileAchievementsBody",
-        children: [Rt.c && (0, Ot.jsx)(bt.b, {
-          level: (0, Rt.g)(null !== (pt = ht.achXp) && void 0 !== pt ? pt : 0),
-          totalXp: Ut ? ht.achXp : void 0
-        }), Gt && (0, Ot.jsx)(Yt, {
-          claim: Gt,
-          onClaim: et
-        }), (It.length > 0 || Ut) && (0, Ot.jsxs)("div", {
-          className: "PlayerProfileAchievementsPennant",
-          children: [(0, Ot.jsx)(it.b, {
-            showcase: It,
-            showsEmptySlots: Ut,
-            onPick: kt
-          }), Ut && 0 === It.length && (0, Ot.jsx)("div", {
-            className: "PlayerProfileAchievementsNote",
-            children: mt("achievements:showcaseHint")
-          })]
-        }), Qt.length > 0 && (0, Ot.jsx)("div", {
-          className: "PlayerProfileAchievementsSets",
-          children: (rt ? Qt : Qt.slice(0, Bt)).map((tt => (0, Ot.jsxs)("div", {
-            className: "PlayerProfileAchievementsSet",
-            children: [(0, Ot.jsx)("span", {
-              className: "PlayerProfileAchievementsSetName",
-              children: (0, qt.t)(mt, tt.achScope)
-            }), (0, Ot.jsx)(Kt.b, {
-              value: tt.achUnlocked,
-              target: tt.achTotal,
-              compact: !0
-            })]
-          }, tt.achScope)))
-        }), Bt < Qt.length && (0, Ot.jsx)("button", {
-          type: "button",
-          className: "PlayerProfileAchievementsMore",
-          "aria-expanded": rt,
-          onClick: () => {
-            ft(!rt)
-          },
-          children: rt ? mt("achievements:showLess") : mt("achievements:moreGames", {
-            count: (Qt.length - Bt).toLocaleString(Tt.code)
-          })
-        }), Dt.length > 0 && (0, Ot.jsxs)("div", {
-          className: "PlayerProfileAchievementsRecent",
-          children: [(0, Ot.jsx)("span", {
-            className: "PlayerProfileAchievementsRecentLabel SmallTextLight",
-            children: mt("achievements:latest")
-          }), Dt.map(((tt, pt) => {
-            var ht;
-            return (0, Ot.jsx)(it.e, {
-              unlock: tt,
-              onPick: () => {
-                kt(tt.achKey)
-              }
-            }, null !== (ht = tt.achKey) && void 0 !== ht ? ht : `secret${pt}`)
-          }))]
-        }), (0, Ot.jsx)("button", {
-          type: "button",
-          className: "PlayerProfileAchievementsSeeAll",
-          onClick: () => {
-            kt(null)
-          },
-          children: mt("achievements:seeAll")
-        })]
+        children: Wr,
+        placement: or = "bottom"
+      } = rr;
+      const mr = zr(or);
+      return mr ? (0, Xr.createPortal)(Wr, mr) : null
+    }
+    const pr = new Rr.d;
+
+    function Kr() {
+      const rr = (0, Rr.h)(pr);
+      return (0, nr.jsx)("div", {
+        className: "ClientGameTopCentre",
+        style: null === rr ? void 0 : {
+          "--top-hud-floor": `${rr}px`
+        },
+        children: (0, nr.jsx)(Ur, {
+          placement: "topCentre"
+        })
       })
     }
   },
-  40252: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => Tt,
-      c: () => Gt,
-      e: () => mt,
-      i: () => et,
-      k: () => bt,
-      n: () => Ut
+  37380: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Vr
     });
-    var Lt = ht(40227),
-      Rt = ht(4137),
-      At = ht(4129);
+    var mr = or(6273),
+      xr = or(6278);
 
-    function bt(tt) {
-      return tt.achRecent.length > 0 || tt.achSets.some((tt => tt.achUnlocked > 0))
-    }
-
-    function Ut(tt, pt) {
-      var ht;
-      return pt || (null !== (ht = tt.achXp) && void 0 !== ht ? ht : 0) > 0 || bt(tt)
-    }
-
-    function Gt(tt) {
-      let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Lt.g;
-      const ht = [],
-        bt = [];
-      let Ut = 0;
-      for (const Lt of tt) {
-        const tt = pt.getDefinition(Lt);
-        tt && (pt.isClaimableIn(Lt, []) ? (ht.push(Lt), Ut += (0, Rt.ab)(tt)) : bt.push((0, At.k)(Lt).scope))
-      }
-      if (0 === ht.length && 0 === bt.length) return null;
-      const Gt = new Set(bt);
-      return {
-        keys: ht,
-        xp: Ut,
-        inGames: bt.length,
-        inGameScope: 1 === Gt.size ? [...Gt][0] : null
-      }
-    }
-
-    function et(tt) {
-      return tt.achSets.filter((tt => tt.achScope !== Rt.db && tt.achUnlocked > 0)).sort(((tt, pt) => pt.achUnlocked - tt.achUnlocked || pt.achUnlocked / pt.achTotal - tt.achUnlocked / tt.achTotal))
-    }
-    const kt = 4;
-
-    function mt(tt) {
-      return tt > kt + 1 ? kt : tt
-    }
-
-    function Tt(tt) {
-      return tt.achRecent.filter((pt => null === pt.achKey || !tt.achShowcase.includes(pt.achKey)))
+    function Vr(rr) {
+      let {
+        children: Wr,
+        showing: or,
+        globallyUniqueKey: Vr,
+        alwaysMountChildren: Zr = !1,
+        doGameplayStartStopOnShow: dr = !0,
+        keepsMovement: Rr = !1
+      } = rr;
+      return (0, xr.b)(!0, or, Vr, Rr), (0, mr.d)(dr, or), or || Zr ? Wr : null
     }
   },
-  11528: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => Ut,
-      g: () => Gt
+  37595: (rr, Wr, or) => {
+    or.d(Wr, {
+      A: () => Lr,
+      E: () => Sr,
+      G: () => ar,
+      e: () => Dr,
+      h: () => zr,
+      k: () => Nr,
+      o: () => Ur,
+      p: () => Rr,
+      q: () => gr,
+      r: () => Xr,
+      u: () => nr,
+      x: () => pr,
+      z: () => Kr
     });
-    var Lt = ht(22),
-      Rt = ht(1613),
-      At = ht(97);
-    const bt = {
-      blockMined: {
-        pattern: [18],
-        priority: 1,
-        minGapMs: 120
-      },
-      hitLanded: {
-        pattern: [20],
-        priority: 2,
-        minGapMs: 80
-      },
-      damageTaken: {
-        pattern: [45],
-        priority: 3,
-        minGapMs: 250
-      },
-      fishBite: {
-        pattern: null,
-        priority: 3,
-        minGapMs: 0
-      },
-      death: {
-        pattern: [60, 70, 120],
-        priority: 4,
-        minGapMs: 0
-      },
-      lockReady: {
-        pattern: [8],
-        priority: 2,
-        minGapMs: 0
-      },
-      lockLocked: {
-        pattern: [15, 50, 15],
-        priority: 2,
-        minGapMs: 0
-      },
-      autorunLedgeStop: {
-        pattern: [40],
-        priority: 3,
-        minGapMs: 0
-      },
-      badgePickedUp: {
-        pattern: [10],
-        priority: 1,
-        minGapMs: 0
-      }
+    var mr = or(68),
+      xr = or(4571),
+      Vr = or(4074),
+      Zr = or(25),
+      dr = or(5974);
+    const Rr = 8,
+      gr = "InGameHeaderContainer",
+      Xr = "TopRightElements",
+      nr = "TopRightAlerts";
+
+    function Sr(rr) {
+      const [Wr] = (0, xr.e)(), [or, Vr] = (0, mr.useState)(!1);
+      return (0, mr.useLayoutEffect)((() => {
+        if (!rr) return;
+        const Wr = document.querySelector(`.${gr}`),
+          or = document.querySelector(`.${Xr}`),
+          mr = () => {
+            const mr = rr.getBoundingClientRect(),
+              xr = Wr ? Wr.getBoundingClientRect().right : 0,
+              Zr = or ? or.getBoundingClientRect().left : window.innerWidth,
+              dr = mr.left < xr + Rr,
+              gr = mr.right > Zr - Rr;
+            Vr(dr || gr)
+          };
+        mr();
+        const xr = new ResizeObserver(mr);
+        return xr.observe(rr), Wr && xr.observe(Wr), or && xr.observe(or), () => {
+          xr.disconnect()
+        }
+      }), [rr, Wr]), or
+    }
+    const Er = `.InGameUi .${gr}`,
+      Br = [Er, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      Nr = `.InGameUi .${Xr}`,
+      Ur = `${Nr} .${dr.c}`,
+      zr = "cornerPushed",
+      Dr = 1e3;
+
+    function pr(rr, Wr, or) {
+      for (const mr of or) Wr.includes(mr) || rr.observe(mr);
+      for (const mr of Wr) or.includes(mr) || rr.unobserve(mr);
+      return or
+    }
+
+    function Kr(rr, Wr) {
+      return lr(rr).some((rr => Qr(rr, Wr)))
+    }
+
+    function Lr(rr, Wr) {
+      return lr(rr).some((rr => {
+        var or;
+        return rr.getBoundingClientRect().bottom > Wr.top && 0 !== (null === (or = rr.closest(`.${dr.h}-exit`)) || void 0 === or ? void 0 : or.getBoundingClientRect().height) && Qr(rr, Wr)
+      }))
+    }
+
+    function lr(rr) {
+      return Array.from(rr.querySelectorAll(`:scope > .${dr.h} .NotificationToast`))
+    }
+
+    function Qr(rr, Wr) {
+      const or = rr.getBoundingClientRect(),
+        mr = new DOMMatrixReadOnly(getComputedStyle(rr).transform).m41;
+      return or.width > 0 && Wr.left < or.right - mr + Rr && Wr.right > or.left - mr - Rr
+    }
+    const Fr = {
+      top: null,
+      bottom: null,
+      belowToasts: null
     };
 
-    function Ut() {
-      return (0, At.isMobile)() && "function" === typeof navigator.vibrate
+    function ar(rr) {
+      let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : rr,
+        or = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        xr = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const [dr, gr] = (0, mr.useState)(Fr), Xr = (0, mr.useRef)(null);
+      return (0, mr.useLayoutEffect)((() => {
+        if (!rr) return;
+        const mr = new ResizeObserver((() => {
+          lr()
+        }));
+        mr.observe(rr), Wr && Wr !== rr && mr.observe(Wr);
+        let dr = [],
+          Sr = null;
+
+        function zr(rr, Wr, or) {
+          gr((mr => mr.top === rr && mr.bottom === Wr && mr.belowToasts === or ? mr : {
+            top: rr,
+            bottom: Wr,
+            belowToasts: or
+          }))
+        }
+
+        function Lr(rr) {
+          var or, mr;
+          const xr = null !== (or = null === Wr || void 0 === Wr || null === (mr = Wr.offsetParent) || void 0 === mr ? void 0 : mr.getBoundingClientRect().top) && void 0 !== or ? or : 0;
+          return Math.ceil(rr + Rr / 2) - Math.round(xr)
+        }
+
+        function lr() {
+          var Wr;
+          const Vr = rr.getBoundingClientRect(),
+            Zr = Math.ceil(Vr.bottom),
+            gr = function() {
+              var rr, Wr;
+              const or = Br.map((rr => document.querySelector(rr))).filter((rr => null !== rr));
+              Sr = xr ? document.querySelector(Ur) : null;
+              const Vr = null === (rr = Sr) || void 0 === rr ? void 0 : rr.closest(Nr),
+                Zr = null === (Wr = Sr) || void 0 === Wr ? void 0 : Wr.closest(`.${nr}`);
+              return dr = pr(mr, dr, Sr && Vr && Zr ? [...or, Sr, Vr, Zr] : or), or
+            }(),
+            Xr = function(rr) {
+              if (!Sr) return null;
+              const Wr = Sr.getBoundingClientRect();
+              return Wr.height <= 0 ? null : Kr(Sr, rr) ? Lr(Wr.bottom) : null
+            }(Vr),
+            Dr = gr.filter((rr => {
+              const Wr = rr.getBoundingClientRect();
+              return Wr.width > 0 && Wr.height > 0 && Vr.left < Wr.right + Rr && Vr.right > Wr.left - Rr
+            }));
+          if (0 === Dr.length && !or) return void zr(null, Zr, Xr);
+          const lr = gr.find((rr => rr.matches(Er)));
+          zr(Lr(Math.max(null !== (Wr = null === lr || void 0 === lr ? void 0 : lr.getBoundingClientRect().bottom) && void 0 !== Wr ? Wr : 0, ...Dr.map((rr => rr.getBoundingClientRect().bottom)))), Zr, Xr)
+        }
+        Xr.current = lr;
+        const Qr = setInterval(lr, Dr);
+        lr(), window.addEventListener("resize", lr);
+        const Fr = (0, Zr.m)(Vr.c, lr);
+        return () => {
+          Xr.current = null, mr.disconnect(), clearInterval(Qr), window.removeEventListener("resize", lr), Fr()
+        }
+      }), [rr, Wr, or, xr]), (0, mr.useLayoutEffect)((() => {
+        var rr;
+        null === (rr = Xr.current) || void 0 === rr || rr.call(Xr)
+      }), [dr.top, dr.belowToasts]), dr
     }
-    const Gt = new class {
-      constructor(tt) {
-        this.deps = tt, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
-      }
-      play(tt, pt) {
-        var ht;
-        if (!this.deps.enabled()) return;
-        const Lt = bt[tt],
-          Rt = null !== pt && void 0 !== pt ? pt : Lt.pattern;
-        if (null === Rt) return void console.warn("No vibration pattern for", tt);
-        const At = this.deps.now();
-        At - this.lastAnyAt < 40 && Lt.priority < this.playingPriority || At - (null !== (ht = this.lastAt.get(tt)) && void 0 !== ht ? ht : -1 / 0) < Lt.minGapMs || At < this.playingUntil && Lt.priority < this.playingPriority || (this.lastAt.set(tt, At), this.lastAnyAt = At, this.playingUntil = At + Rt.reduce(((tt, pt) => tt + pt), 0), this.playingPriority = Lt.priority, this.deps.vibrate(Rt))
-      }
-    }({
-      vibrate: tt => {
-        navigator.vibrate([...tt])
-      },
-      now: () => performance.now(),
-      enabled: () => Ut() && Lt.b.get("isTouchScreen") && Lt.b.get("clientEscMenuOptions").vibration && !(0, Rt.e)()
-    })
   },
-  37529: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => Lt
+  40518: (rr, Wr, or) => {
+    or.d(Wr, {
+      d: () => Zr,
+      g: () => xr,
+      i: () => Vr
     });
-    const Lt = 10
+    var mr = or(68);
+
+    function xr(rr) {
+      return dr(rr, Rr)
+    }
+
+    function Vr(rr) {
+      return dr(rr, gr)
+    }
+
+    function Zr(rr) {
+      return `${Math.floor(rr/60)}:${String(rr%60).padStart(2,"0")}`
+    }
+
+    function dr(rr, Wr) {
+      const [, or] = (0, mr.useState)(null);
+      return (0, mr.useEffect)((() => {
+        if (0 === rr) return;
+        const mr = window.setInterval((() => {
+          const mr = Wr(rr);
+          or((Wr => (null === Wr || void 0 === Wr ? void 0 : Wr.endsAt) === rr && Wr.value === mr ? Wr : {
+            endsAt: rr,
+            value: mr
+          }))
+        }), 250);
+        return () => {
+          window.clearInterval(mr)
+        }
+      }), [rr, Wr]), Wr(rr)
+    }
+
+    function Rr(rr) {
+      return (rr - performance.now()) / 1e3
+    }
+
+    function gr(rr) {
+      return Math.max(0, Math.ceil(Rr(rr)))
+    }
+  },
+  11231: (rr, Wr, or) => {
+    or.d(Wr, {
+      c: () => Vr,
+      f: () => xr
+    });
+    let mr = null;
+    const xr = function(rr) {
+        const Wr = {
+          cycle: rr,
+          canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
+        };
+        return mr = Wr, () => {
+          mr === Wr && (mr = null)
+        }
+      },
+      Vr = () => {
+        var rr;
+        return null !== (rr = mr) && void 0 !== rr && rr.canCycle() ? mr.cycle : null
+      }
+  },
+  63884: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => mr,
+      f: () => Vr
+    });
+    const mr = 1 / .6,
+      xr = {
+        kind: "smokePuff"
+      };
+    class Vr {
+      constructor(rr, Wr, or) {
+        this.style = rr, this.capacity = Wr, this.half = or, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
+      }
+      emit(rr, Wr, or) {
+        var mr;
+        let xr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
+        if (or === this.lastFrame) return !1;
+        if (this.lastFrame = or, this.hidden) return !0;
+        this.particles && !this.particles.isLive() && this.dispose();
+        const Vr = null !== (mr = this.particles) && void 0 !== mr ? mr : this.make(rr, Wr, or);
+        return Vr && (Vr.moveTo(Wr, this.half), Vr.emit(xr)), !0
+      }
+      make(rr, Wr, or) {
+        if (or - this.failedFrame < this.retryFrames && or >= this.failedFrame) return null;
+        const Vr = rr.createParticles(function(rr, Wr) {
+          var or;
+          const [
+            [Vr, Zr, dr],
+            [Rr, gr, Xr]
+          ] = rr.colours, [nr, Sr] = "number" === typeof rr.alpha ? [rr.alpha, rr.alpha] : rr.alpha;
+          return {
+            texture: null !== (or = rr.texture) && void 0 !== or ? or : rr.soft ? xr : "square_particle",
+            capacity: Wr,
+            minLifeTime: rr.life[0] / mr,
+            maxLifeTime: rr.life[1] / mr,
+            minEmitPower: rr.power[0] * mr,
+            maxEmitPower: rr.power[1] * mr,
+            minSize: rr.size[0],
+            maxSize: rr.size[1],
+            emitRate: 0,
+            gravity: [0, rr.lift * mr * mr, 0],
+            dir1: [-rr.spread, 1, -rr.spread],
+            dir2: [rr.spread, 1, rr.spread],
+            colorGradients: [{
+              timeFraction: 0,
+              minColor: [Vr, Zr, dr, nr],
+              maxColor: [Rr, gr, Xr, Sr]
+            }, {
+              timeFraction: 1,
+              minColor: [Vr, Zr, dr, 0],
+              maxColor: [Rr, gr, Xr, 0]
+            }],
+            blendMode: rr.blendMode
+          }
+        }(this.style, this.capacity), {
+          pos: Wr,
+          half: this.half
+        });
+        return Vr.isLive() ? (this.retryFrames = 0, this.particles = Vr, Vr) : (Vr.dispose(), this.failedFrame = or, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
+      }
+      hide() {
+        this.hidden = !0, this.dispose()
+      }
+      dispose() {
+        var rr;
+        null === (rr = this.particles) || void 0 === rr || rr.stop(), this.particles = null, this.retryFrames = 0
+      }
+    }
+  },
+  64402: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => xr
+    });
+    var mr = or(103);
+    class xr {
+      constructor(rr, Wr) {
+        this.api = rr, this.style = Wr, this.tier = void 0, this.boxHalfExtents = void 0, this.system = null, this.at = [0, 0, 0], this.last = [0, 0, 0], this.budget = 0, this.lastMs = 0, this.roofed = !1, this.nextRoofCheckMs = 0, this.tier = (0, mr.isMobile)() ? Wr.touch : Wr.desktop;
+        const {
+          half: or,
+          low: xr,
+          high: Vr
+        } = Wr.box;
+        this.boxHalfExtents = [or, (Vr - xr) / 2, or]
+      }
+      onAfterRender(rr) {
+        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        const or = performance.now(),
+          mr = 0 === this.lastMs ? 0 : Math.min(or - this.lastMs, 250) / 1e3;
+        this.lastMs = or;
+        const {
+          half: xr,
+          low: Vr,
+          high: Zr
+        } = this.style.box, dr = Math.hypot(rr[0] - this.last[0], rr[1] - this.last[1], rr[2] - this.last[2]) > xr;
+        if (this.last[0] = rr[0], this.last[1] = rr[1], this.last[2] = rr[2], dr && this.dispose(), (dr || or >= this.nextRoofCheckMs) && (this.nextRoofCheckMs = or + 250, this.roofed = this.hasRoof(rr)), !this.api.particlesEnabled()) return void this.dispose();
+        const Rr = this.tier.perS * Wr;
+        if (this.roofed || Rr <= 0) return void(this.budget = 0);
+        const gr = this.at;
+        let Xr;
+        gr[0] = rr[0], gr[1] = rr[1] + (Vr + Zr) / 2, gr[2] = rr[2], this.system ? (this.budget = Math.min(this.budget + Rr * mr, Rr / 4), Xr = Math.floor(this.budget), this.budget -= Xr) : (this.system = this.api.createParticles({
+          ...this.style.particles,
+          capacity: this.tier.capacity,
+          emitRate: 0
+        }, {
+          pos: gr,
+          half: this.boxHalfExtents
+        }), Xr = this.style.prefill ? Math.floor(this.tier.capacity / 2) : 0), Xr > 0 && (this.system.moveTo(gr, this.boxHalfExtents), this.system.emit(Xr))
+      }
+      isRoofed() {
+        return this.roofed
+      }
+      dispose() {
+        var rr;
+        null === (rr = this.system) || void 0 === rr || rr.dispose(), this.system = null
+      }
+      hasRoof(rr) {
+        let [Wr, or, mr] = rr;
+        const xr = Math.floor(Wr),
+          Vr = Math.floor(mr);
+        let Zr = 0;
+        for (let dr = Math.floor(or) + 1; dr <= Math.floor(or) + this.style.box.high; dr++)
+          if (Zr = this.api.isSolidToPlayerBlockId(this.api.getBlockId(xr, dr, Vr)) ? Zr + 1 : 0, Zr >= this.style.roofThickness) return !0;
+        return !1
+      }
+    }
+  },
+  64410: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => nr,
+      d: () => Rr
+    });
+    var mr = or(3673),
+      xr = or(63884);
+
+    function Vr(rr, Wr, or, mr) {
+      let [xr, Vr, Zr] = rr;
+      return [{
+        timeFraction: 0,
+        minColor: [xr, Vr, Zr, 0]
+      }, {
+        timeFraction: or,
+        minColor: [xr, Vr, Zr, Wr]
+      }, {
+        timeFraction: mr,
+        minColor: [xr, Vr, Zr, Wr]
+      }, {
+        timeFraction: 1,
+        minColor: [xr, Vr, Zr, 0]
+      }]
+    }
+    const Zr = [8, 12],
+      dr = .3,
+      Rr = {
+        box: {
+          half: 20,
+          low: -2,
+          high: 16
+        },
+        desktop: {
+          capacity: 900,
+          perS: 80
+        },
+        touch: {
+          capacity: 360,
+          perS: 34
+        },
+        particles: {
+          texture: {
+            kind: "smokePuff"
+          },
+          minLifeTime: Zr[0] / xr.b,
+          maxLifeTime: Zr[1] / xr.b,
+          minEmitPower: 1.1 * xr.b * .8,
+          maxEmitPower: 1.1 * xr.b * 1.2,
+          minSize: .05,
+          maxSize: .13,
+          gravity: [0, 0, 0],
+          dir1: [-.3, -1, -.3],
+          dir2: [dr, -1, dr],
+          colorGradients: Vr([245, 250, 255], .9, .12, .85),
+          blendMode: mr.e.Standard
+        },
+        prefill: !0,
+        roofThickness: 4
+      },
+      gr = [.9, 1.2],
+      Xr = [.04, .1],
+      nr = {
+        box: {
+          half: 16,
+          low: -2,
+          high: 14
+        },
+        desktop: {
+          capacity: 1200,
+          perS: 900
+        },
+        touch: {
+          capacity: 480,
+          perS: 360
+        },
+        particles: {
+          texture: "square_particle",
+          minLifeTime: gr[0] / xr.b,
+          maxLifeTime: gr[1] / xr.b,
+          minEmitPower: 14 * xr.b * .9,
+          maxEmitPower: 14 * xr.b * 1.1,
+          minSize: .04,
+          maxSize: .07,
+          gravity: [0, 0, 0],
+          dir1: [Xr[0], -1, Xr[0]],
+          dir2: [Xr[1], -1, Xr[1]],
+          colorGradients: Vr([190, 210, 235], .6, .08, .9),
+          blendMode: mr.e.Standard
+        },
+        prefill: !1,
+        roofThickness: 1
+      }
+  },
+  40055: (rr, Wr, or) => {
+    or.d(Wr, {
+      d: () => xr,
+      h: () => Vr
+    });
+    var mr = or(68);
+    class xr {
+      constructor() {
+        this.value = null, this.listeners = new Set
+      }
+      set(rr) {
+        if (rr !== this.value) {
+          this.value = rr;
+          for (const rr of this.listeners) rr()
+        }
+      }
+      claim(rr) {
+        return this.set(rr), () => {
+          this.value === rr && this.set(null)
+        }
+      }
+      get() {
+        return this.value
+      }
+      subscribe(rr) {
+        return this.listeners.add(rr), () => {
+          this.listeners.delete(rr)
+        }
+      }
+    }
+
+    function Vr(rr) {
+      const [Wr, or] = (0, mr.useState)((() => rr.get()));
+      return (0, mr.useEffect)((() => (or(rr.get()), rr.subscribe((() => {
+        or(rr.get())
+      })))), [rr]), Wr
+    }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const rr in modules) Object.freeze(modules[rr]);

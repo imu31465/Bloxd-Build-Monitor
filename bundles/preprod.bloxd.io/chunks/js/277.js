@@ -1,347 +1,360 @@
 export const id = 277;
-export const ids = [277, 279];
+export const ids = [277];
 export const modules = {
-  39781: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => et,
-      g: () => Gt
+  42472: (rr, Wr, or) => {
+    or.r(Wr), or.d(Wr, {
+      openMobLineupPreview: () => Hr,
+      openMobPreview: () => qr,
+      openPetPreview: () => ur
     });
-    var Lt = ht(39771),
-      Rt = ht(39763);
-    const At = 16,
-      bt = 40;
-    let Ut = null;
+    var mr = or(41195),
+      xr = or(41502),
+      Vr = or(42477),
+      Zr = or(41782),
+      dr = or(41790),
+      Rr = or(41660),
+      gr = or(42484),
+      Xr = or(43342),
+      nr = or(43349),
+      Sr = or(40212),
+      Er = or(42486),
+      Br = or(42500),
+      Nr = or(42508),
+      Ur = or(42513),
+      zr = or(42648),
+      Dr = or(42527),
+      pr = or(3030),
+      Kr = or(43357),
+      Lr = or(2950);
+    const lr = new Map;
 
-    function Gt(tt) {
-      const pt = kt({
-        canvas: tt,
-        x: 0,
-        width: tt.width
-      }, bt);
-      if (null === pt || !(0, Lt.b)(pt.pixels)) return null;
-      const ht = new Uint8Array(pt.cols * pt.rows);
-      for (let Lt = 0; Lt < ht.length; Lt++) ht[Lt] = 0 !== pt.pixels[4 * Lt + 3] ? 1 : 0;
-      return {
-        cols: pt.cols,
-        rows: pt.rows,
-        drawn: ht
-      }
+    function Qr(rr, Wr) {
+      const or = function(rr) {
+        return rr.flatMap((rr => {
+          var Wr;
+          let [or, mr] = rr;
+          const xr = void 0 === mr || null === (Wr = (0, Lr.m)(or, mr)) || void 0 === Wr ? void 0 : Wr.attachments;
+          return null !== xr && void 0 !== xr ? xr : []
+        }))
+      }(Wr).map((Wr => function(rr, Wr) {
+        const {
+          modelGlb: or,
+          texture: mr
+        } = Wr, xr = (0, zr.h)(Wr), Vr = `${(0,Dr.f)(or,mr)}|${xr.keepTransforms}`;
+        let Zr = lr.get(Vr);
+        return Zr || (Zr = (0, Kr.g)(rr, or, mr, xr).then(Kr.h, (rr => {
+          throw lr.delete(Vr), rr
+        })), lr.set(Vr, Zr)), Zr
+      }(rr, Wr).then((rr => ({
+        attachment: Wr,
+        nodes: rr
+      })), (rr => (console.error(`Mob preview: could not load ${Wr.modelGlb}`, rr), null)))));
+      return Promise.all(or).then((rr => rr.filter((rr => null !== rr))))
     }
+    var Fr = or(6408),
+      ar = or(42966),
+      Cr = or(42914),
+      Ar = or(42969),
+      fr = or(42895);
+    or(43359), or(41844), or(43366);
+    const wr = Math.PI - Math.PI / 16,
+      Or = 6,
+      kr = Math.PI / 4;
+    let hr = null;
+    const cr = {},
+      br = new Map;
 
-    function et(tt) {
-      const pt = kt((0, Rt.b)(tt), At);
-      return null !== pt && (0, Lt.b)(pt.pixels)
-    }
-
-    function kt(tt, pt) {
-      let {
-        canvas: ht,
-        x: Lt,
-        width: Rt
-      } = tt;
-      if (0 === Rt || 0 === ht.height) return null;
-      if (Ut ??= document.createElement("canvas").getContext("2d", {
-          willReadFrequently: !0
-        }), null === Ut) return null;
-      const At = Ut.canvas;
-      At.height = Math.min(ht.height, pt), At.width = Math.max(1, Math.round(Rt * At.height / ht.height));
-      const bt = Ut;
-      return bt.imageSmoothingQuality = "high", bt.drawImage(ht, Lt, 0, Rt, ht.height, 0, 0, At.width, At.height), {
-        cols: At.width,
-        rows: At.height,
-        pixels: bt.getImageData(0, 0, At.width, At.height).data
-      }
-    }
-  },
-  39785: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => At,
-      g: () => Ut
-    });
-    var Lt = ht(752),
-      Rt = ht(4218);
-    const At = 30,
-      bt = 1e4;
-
-    function Ut(tt, pt, ht) {
-      for (const bt of Lt.y) {
-        var At;
-        tt.setCosmetic(bt, null !== (At = pt.cosmetics[bt]) && void 0 !== At ? At : (0, Rt.d)(bt))
-      }
-      const Ut = Promise.all(Lt.y.map((pt => tt.untilDrawn(pt)))).then((() => !0)),
-        Gt = new Promise((tt => {
-          setTimeout((() => {
-            ht((() => {
-              tt(!1)
-            }))
-          }), bt)
-        }));
-      return Promise.race([Ut, Gt])
-    }
-  },
-  39787: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      rasterNametag: () => bt
-    });
-    var Lt = ht(39795),
-      Rt = ht(39801),
-      At = ht(39902);
-    async function bt(tt) {
-      var pt;
-      await At.i.load();
-      const ht = {
-          name: tt.name,
-          info: null,
-          colour: null !== (pt = tt.nameColour) && void 0 !== pt ? pt : "default",
-          ranks: tt.ranks,
-          effects: [],
-          health: null,
-          ub: null,
-          hideNameSeed: null,
-          player: !tt.isYou && void 0 === tt.relation
-        },
-        bt = document.createElement("canvas");
-      bt.getContext("2d", {
-        willReadFrequently: !0
+    function Gr() {
+      if (null !== hr) return hr;
+      const rr = document.createElement("canvas");
+      rr.classList.add("MobPreviewCanvas");
+      const Wr = new mr.e(rr, !0, {
+        preserveDrawingBuffer: !0
       });
-      const [Ut, Gt] = (0, Rt.b)((0, Rt.f)(Lt.d.Nametag, ht), bt, !0);
-      return 0 === Ut || 0 === Gt ? null : {
-        src: bt.toDataURL("image/png"),
-        width: Ut,
-        height: Gt
+      Wr.K4 = (0, pr.f)().Yn.engine.K4;
+      const or = new xr.e(Wr);
+      or.clearColor = new Zr.f(0, 0, 0, 0), or.ambientColor = new Zr.d(1, 1, 1);
+      const gr = new Vr.b("XE", Math.PI / 2, Math.PI / 2, 1, dr.l.Zero(), or),
+        Xr = new Rr.c("light", new dr.l(-.1, 1, -.3), or);
+      return Xr.diffuse = new Zr.d(1, 1, 1), Xr.specular = new Zr.d(1, 1, 1), Xr.groundColor = new Zr.d(.5, .5, .5), or.onBeforeCameraRenderObservable.add((() => {
+        const rr = (0, pr.f)();
+        rr.sn && rr.Yn.o4.flushWithoutCulling()
+      })), hr = {
+        engine: Wr,
+        xx: or,
+        canvas: rr,
+        camera: gr
+      }, hr
+    }
+
+    function tr(rr) {
+      return cr[rr] ??= (0, Ur.l)(rr, Gr().xx, !0).catch((Wr => {
+        throw delete cr[rr], Wr
+      })), cr[rr]
+    }
+
+    function er(rr) {
+      let Wr = br.get(rr);
+      return Wr || (Wr = Ar.n[rr].loadModel(Gr().xx, !1).then((rr => (rr.YF(!1), rr)), (Wr => {
+        throw br.delete(rr), Wr
+      })), br.set(rr, Wr)), Wr
+    }
+
+    function Ir(rr) {
+      var Wr, or, mr;
+      let {
+        mobType: xr,
+        variation: Vr,
+        animation: Zr
+      } = rr, Rr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, zr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, Lr = arguments.length > 3 ? arguments[3] : void 0;
+      const lr = null !== (Wr = null === Rr || void 0 === Rr ? void 0 : Rr.size) && void 0 !== Wr ? Wr : 1,
+        Or = null !== (or = null === Rr || void 0 === Rr ? void 0 : Rr.cosmetics) && void 0 !== or ? or : [],
+        kr = null !== (mr = null === Rr || void 0 === Rr ? void 0 : Rr.eC) && void 0 !== mr ? mr : null;
+      let hr = !1,
+        cr = null,
+        br = null;
+      const {
+        engine: Ir,
+        xx: vr
+      } = Gr(), Mr = vr.onBeforeRenderObservable.add((() => {
+        var rr;
+        null === (rr = br) || void 0 === rr || rr.render(Ir.getDeltaTime())
+      })), Jr = null === kr ? null : er(kr).catch((rr => (console.error(`Mob preview: could not load ${kr}`, rr), null)));
+      return Promise.all([tr(xr), Jr, Qr(Gr().xx, Or)]).then((rr => {
+        var Wr, or, mr, Qr;
+        let [tr, er, Ir] = rr;
+        if (hr) return;
+        const vr = (0, pr.f)().Yn.o4,
+          {
+            hitBoxDimensions: Mr
+          } = (0, Xr.d)(xr),
+          Jr = Fr.b / Math.max(Mr.height, Mr.width);
+        if (cr = (0, Ur.e)(xr, Jr * lr, !0, !0), vr.setPosition(cr, zr, -Mr.height * Jr / 2 + (null !== (Wr = null === Rr || void 0 === Rr ? void 0 : Rr.lift) && void 0 !== Wr ? Wr : 0) * Fr.c, 0), vr.setRotationEulerY(cr, wr), tr.meshApi instanceof Cr.d && Or.length > 0) {
+          for (const [rr, Wr] of Or) tr.meshApi.updatePlayerCosmetic(null, cr, rr, Wr, !0);
+          ! function(rr, Wr) {
+            const or = (0, pr.f)().Yn.o4;
+            for (const {
+                attachment: Vr,
+                nodes: Zr
+              }
+              of rr) {
+              const rr = Zr.get(Vr.modelNode);
+              if (!rr) {
+                console.error(`Mob preview: attachment node ${Vr.modelNode} not found in ${Vr.modelGlb}`);
+                continue
+              }
+              let dr = null;
+              try {
+                dr = (0, Dr.d)(rr, `${rr.name}Worn`), (0, Kr.l)(dr, Vr, or, Wr)
+              } catch (xr) {
+                var mr;
+                console.error(`Mob preview: could not wear ${Vr.modelNode} of ${Vr.modelGlb}`, xr), null === (mr = dr) || void 0 === mr || mr.dispose()
+              }
+            }
+          }(Ir, cr)
+        } else tr.meshApi.updateVariation(cr, xr, null !== Vr && void 0 !== Vr ? Vr : "default");
+        null !== kr && null !== er && function(rr, Wr, or, mr) {
+          var xr;
+          const Vr = Ar.n[rr],
+            Zr = (0, Br.h)();
+          (0, Br.d)(Vr, null === (xr = (0, ar.c)(or).meshMetadata.heldItemPositionParams) || void 0 === xr ? void 0 : xr.itemOffset, Zr);
+          const Rr = fr.e * Zr.un.y,
+            Xr = Zr.usesQuaternion ? Zr.quaternion : dr.f.FromEulerVector(Zr.rotation),
+            nr = new gr.b(`${Wr.name}Hand`, Gr().xx);
+          nr.position.f4((0, Nr.d)(Zr.position, Xr, Rr, Vr.heldModelOffsetY())), nr.rotationQuaternion = Xr, nr.un.set(Zr.un.x, Rr, Zr.un.z), Wr.clone(`${Wr.name}Held`, nr).YF(!0);
+          const Sr = (0, pr.f)().Yn.o4;
+          Sr.attachTransformNode(nr, mr, Sr.getNamedNode(mr, "ArmRightMesh"))
+        }(kr, er, xr, cr), vr.set(cr, "aOpacity", 1);
+        const qr = null !== (or = (0, ar.c)(xr).meshMetadata.lifeformTypeForModelOverride) && void 0 !== or ? or : xr;
+        br = new Er.b, br.thinInstMgr = vr, br.u6 = cr, br.O4 = vr.RH(cr, 0), br.modelLifeformType = qr, br.nodeNameAliases = null !== (mr = null === (Qr = (0, nr.c)(qr)) || void 0 === Qr ? void 0 : Qr.nodeNameAliases) && void 0 !== mr ? mr : null, br.startAnimation(Zr, Sr.g.Movement), null === Lr || void 0 === Lr || Lr()
+      })).catch((rr => {
+        console.error(`Mob preview: could not load ${xr}`, rr)
+      })), () => {
+        hr = !0, vr.onBeforeRenderObservable.remove(Mr), null !== cr && (0, pr.f)().Yn.o4.delete(cr)
       }
     }
-  },
-  39745: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      capturePreviewPicture: () => qt,
-      holdPreviewsLow: () => At.g,
-      openLiveFigure: () => it,
-      pageRenderBackend: () => Ot.A,
-      rasterNametag: () => Tt.rasterNametag,
-      yoursOnly: () => rt
-    });
-    var Lt = ht(37510),
-      Rt = ht(37499),
-      At = ht(39749),
-      bt = ht(39756),
-      Ut = ht(5092),
-      Gt = ht(5860);
-    var et = ht(39763),
-      kt = ht(39781),
-      mt = ht(39785),
-      Tt = ht(39787),
-      Ot = ht(39934);
-    const rt = !1,
-      ft = {
-        minGapMs: 250,
-        now: () => performance.now(),
-        skip: At.x
-      },
-      Kt = bt.e * Gt.f / Gt.e;
 
-    function it(tt, pt, ht, Gt) {
-      const Tt = Rt.j.openCharacter(tt, "player");
-      let Ot = !1,
-        rt = !1,
-        it = null,
-        qt = {
-          alpha: Lt.e.player.yaw,
-          beta: Lt.e.player.pitch
+    function vr(rr) {
+      let {
+        mobType: Wr,
+        variation: or,
+        metaInfo: mr,
+        tamed: xr
+      } = rr, Vr = !1, Zr = null, dr = 0;
+      const Rr = (0, pr.f)(),
+        gr = Rr.Yn.o4,
+        Xr = rr => {
+          dr += kr * (rr / 1e3) % (2 * Math.PI), gr.setRotationEulerY(Zr, dr)
         };
-      let ot = null,
-        It = null;
-      const Qt = async () => {
-        const tt = Tt.dev.canvas(),
-          pt = await (Lt = () => tt.isConnected && (0, kt.e)(tt), Rt = At.d, bt = () => !Ot && Tt.isReady(), Ut = ft, new Promise((tt => {
-            let pt = Number.NEGATIVE_INFINITY;
-            const ht = () => {
-              Rt((() => {
-                try {
-                  if (!bt()) return void tt(!1);
-                  if (Ut.skip()) return void tt(!0);
-                  const Rt = Ut.now();
-                  if (Rt - pt >= Ut.minGapMs && (pt = Rt, Lt())) return void tt(!0);
-                  ht()
-                } catch (Rt) {
-                  console.warn("[loading-character] couldn't read a figure's frame", Rt), tt(!1)
-                }
-              }))
-            };
-            ht()
-          })));
-        var Lt, Rt, bt, Ut;
-        return !pt || Ot || rt || (rt = !0, ht(!0)), pt
-      };
-      return Tt.ready.then((() => !Ot && (0, mt.g)(Tt, pt, At.d))).then((async tt => {
-        if (!Ot && Tt.isReady() && await Qt() && tt) return (0, et.e)(Tt.dev.canvas(), (() => !Ot && Tt.isReady()), Gt, mt.d)
-      })).catch((tt => {
-        console.warn("[loading-character] a figure couldn't draw", tt)
-      })), {
-        resize: (tt, pt) => {
-          const Lt = (0, bt.i)(tt, pt, window.devicePixelRatio, void 0, Kt),
-            Rt = null !== it && (it[0] !== Lt[0] || it[1] !== Lt[1]);
-          it = Lt, Tt.resize(tt, pt, Kt), Rt && rt && (rt = !1, ht(!1), Qt())
-        },
-        turn: (tt, pt) => {
-          !Ot && Tt.isReady() && ((tt, pt) => {
-            qt = (0, Ut.i)(qt, tt, pt), Tt.setOrbit({
-              yaw: qt.alpha,
-              pitch: qt.beta
-            })
-          })(tt, pt)
-        },
-        readHitMask: () => {
-          var tt;
-          null === (tt = It) || void 0 === tt || tt();
-          const pt = tt => {
-            It = (0, At.d)((() => {
-              It = null;
-              const ht = Tt.dev.canvas(),
-                Lt = !Ot && Tt.isReady() && ht.isConnected ? (0, kt.g)(ht) : null;
-              null !== Lt ? ot = Lt : tt > 1 && !Ot && pt(tt - 1)
-            }))
+      return tr(Wr).then((rr => {
+        if (Vr) return;
+        Zr = (0, Ur.e)(Wr, Or, !0, !0), gr.setPosition(Zr, 0, -Or, 0), rr.meshApi.updateVariation(Zr, Wr, or);
+        const dr = {
+          wool: "Sheared" !== mr,
+          saddle: "Saddled" === mr,
+          antlers: "Antlers" === mr,
+          collar: xr
+        };
+        for (const [Wr, or] of Object.entries(dr)) gr.hasGroup(Zr, Wr) && rr.meshApi.setMeshGroupVisibility(Zr, Wr, or);
+        gr.set(Zr, "aOpacity", 1), Rr.on("renderTickBegin", Xr)
+      })).catch((rr => {
+        console.error(`Pet preview: could not load ${Wr}`, rr)
+      })), () => {
+        Vr = !0, Rr.off("renderTickBegin", Xr), null !== Zr && gr.delete(Zr)
+      }
+    }
+    class Mr {
+      constructor(rr, Wr) {
+        let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : .8;
+        this.place = Wr, this.remove = null;
+        const {
+          engine: mr,
+          xx: xr,
+          canvas: Vr,
+          camera: Zr
+        } = Gr();
+        rr.appendChild(Vr), Zr.fov = or, Zr.radius = Fr.c / (2 * Math.tan(or / 2)), mr.resize(), mr.runRenderLoop((() => {
+          xr.render()
+        }))
+      }
+      show(rr) {
+        var Wr;
+        null === (Wr = this.remove) || void 0 === Wr || Wr.call(this), this.remove = this.place(rr)
+      }
+      resize(rr, Wr) {
+        const {
+          engine: or,
+          canvas: mr
+        } = Gr();
+        mr.width = rr, mr.height = Wr, or.resize()
+      }
+      close() {
+        var rr;
+        Gr().engine.stopRenderLoop(), null === (rr = this.remove) || void 0 === rr || rr.call(this), this.remove = null
+      }
+    }
+    class Jr {
+      constructor(rr) {
+        this.preview = void 0, this.view = {
+          figures: [],
+          shown: []
+        }, this.aspect = 1, this.placed = [], this.drawnView = null, this.preview = new Mr(rr, (() => () => {}), .3)
+      }
+      show(rr) {
+        rr.figures !== this.view.figures && this.preload(rr.figures), this.view = rr, this.place()
+      }
+      resize(rr, Wr) {
+        this.preview.resize(rr, Wr), this.aspect = rr / Wr, this.place()
+      }
+      close() {
+        this.preview.close();
+        for (const rr of this.placed) null === rr || void 0 === rr || rr.remove();
+        this.placed = [], this.drawnView = null
+      }
+      preload(rr) {
+        const Wr = () => {};
+        tr("NPC").catch(Wr);
+        for (const {
+            eC: or,
+            cosmetics: mr
+          }
+          of rr) null !== or && er(or).catch(Wr), Qr(Gr().xx, mr).catch(Wr)
+      }
+      place() {
+        const {
+          figures: rr,
+          shown: Wr
+        } = this.view, or = rr.map(((or, mr) => {
+          var xr;
+          const Vr = null !== (xr = this.placed[mr]) && void 0 !== xr ? xr : null;
+          if (!Wr[mr]) return null === Vr || void 0 === Vr || Vr.remove(), null;
+          const Zr = (dr = (mr + .5) / rr.length, Rr = this.aspect, (.5 - dr) * Fr.c * Rr);
+          var dr, Rr;
+          if (null !== Vr && Vr.figure === or && Vr.x === Zr) return Vr;
+          null === Vr || void 0 === Vr || Vr.remove();
+          const gr = {
+            figure: or,
+            x: Zr,
+            placed: !1,
+            remove: () => {}
           };
-          pt(mt.d)
-        },
-        hitMask: () => ot,
-        close: () => {
-          var tt;
-          Ot = !0, null === (tt = It) || void 0 === tt || tt(), Tt.close()
-        }
+          return gr.remove = function(rr, Wr, or) {
+            return Ir({
+              mobType: "NPC",
+              variation: null,
+              animation: rr.animation
+            }, rr, Wr, or)
+          }(or, Zr, (() => {
+            gr.placed = !0, this.checkDrawn()
+          })), gr
+        }));
+        for (const mr of this.placed.slice(rr.length)) null === mr || void 0 === mr || mr.remove();
+        this.placed = or, this.checkDrawn()
+      }
+      checkDrawn() {
+        const {
+          view: rr
+        } = this;
+        this.placed.every(((Wr, or) => !rr.shown[or] || !0 === (null === Wr || void 0 === Wr ? void 0 : Wr.placed))) && this.drawnView !== rr && (this.drawnView = rr, Gr().xx.onAfterRenderObservable.addOnce((() => {
+          var Wr;
+          this.view === rr && this.drawnView === rr && (null === (Wr = rr.onDrawn) || void 0 === Wr || Wr.call(rr))
+        })))
       }
     }
 
-    function qt(tt, pt) {
-      return new Promise((ht => {
-        const Lt = Rt => {
-          (0, At.d)((() => {
-            if (!pt()) return void ht(null);
-            const At = tt.isConnected ? (0, et.h)((0, et.b)(tt)) : null;
-            null !== At || Rt <= 1 || !tt.isConnected ? ht(At) : Lt(Rt - 1)
-          }))
-        };
-        Lt(mt.d)
-      }))
+    function qr(rr) {
+      return new Mr(rr, Ir)
+    }
+
+    function Hr(rr) {
+      return new Jr(rr)
+    }
+
+    function ur(rr) {
+      return new Mr(rr, vr)
     }
   },
-  39756: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => Lt,
-      i: () => At
+  39720: (rr, Wr, or) => {
+    function mr(rr) {
+      let Wr = Vr[rr];
+      const or = rr.split(" ");
+      if (or.splice(or.length - 2, 2), or.length > 0) {
+        const rr = or.join(" "),
+          mr = xr[rr];
+        mr && (Wr = mr)
+      }
+      return Wr
+    }
+    or.d(Wr, {
+      d: () => Vr,
+      f: () => mr
     });
-    const Lt = 4e5,
-      Rt = 2;
-
-    function At(tt, pt, ht) {
-      let [At, bt] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [tt, pt], Ut = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Lt, Gt = Math.min(Number.isFinite(ht) && ht > 0 ? ht : 1, Rt);
-      const et = Math.max(0, At, tt) * Math.max(0, bt, pt) * Gt * Gt;
-      return et > Ut && (Gt *= Math.sqrt(Ut / et)), [Math.max(1, Math.floor(Math.max(0, tt) * Gt)), Math.max(1, Math.floor(Math.max(0, pt) * Gt))]
-    }
-  },
-  40175: (tt, pt, ht) => {
-    function Lt(tt) {
-      return "fetch" === tt || "timeout" === tt || "integrity" === tt ? "download" : "browser"
-    }
-    ht.d(pt, {
-      e: () => Rt,
-      i: () => Gt,
-      k: () => kt,
-      l: () => Ut,
-      n: () => bt,
-      p: () => et,
-      q: () => Lt,
-      t: () => At
-    });
-    const Rt = "https://discord.gg/playbloxd";
-
-    function At(tt, pt) {
-      return "download" === tt ? {
-        icon: "wifi",
-        title: "wasmScreens:downloadFailedTitle",
-        help: "wasmScreens:downloadFailedHelp",
-        helpValues: {},
-        discordLink: !1,
-        confirm: "general:tryAgain",
-        cancel: "general:back"
-      } : "memory" === tt || "noContext" === tt || "graphicsLost" === tt ? {
-        icon: "face-dizzy",
-        title: `wasmUnsupported:${tt}Title`,
-        help: `wasmUnsupported:${tt}Help${pt?"App":""}`,
-        helpValues: {},
-        discordLink: !1,
-        confirm: "general:tryAgain",
-        cancel: "general:back"
-      } : {
-        icon: "face-dizzy",
-        title: pt ? "wasmUnsupported:titleApp" : "wasmUnsupported:title",
-        help: pt ? "wasmUnsupported:helpApp" : "wasmUnsupported:" + ("noWebAssembly" === tt ? "noWebAssemblyHelp" : "help"),
-        helpValues: {},
-        discordLink: !1,
-        confirm: "general:ok",
-        cancel: null
+    const xr = {
+        Black: [29, 29, 33],
+        Red: [176, 46, 38],
+        Green: [94, 124, 22],
+        Brown: [131, 84, 50],
+        Blue: [60, 68, 170],
+        Purple: [137, 50, 184],
+        Cyan: [22, 156, 156],
+        "Light Gray": [157, 157, 151],
+        Gray: [71, 79, 82],
+        Pink: [243, 139, 170],
+        Lime: [128, 199, 31],
+        Yellow: [254, 216, 61],
+        "Light Blue": [58, 179, 218],
+        Magenta: [199, 78, 189],
+        Orange: [249, 128, 29],
+        White: [249, 255, 254]
+      },
+      Vr = {
+        "Wood Helmet": [163, 120, 69],
+        "Wood Chestplate": [163, 120, 69],
+        "Wood Leggings": [163, 120, 69],
+        "Wood Boots": [163, 120, 69],
+        "Wood Gauntlets": [163, 120, 69]
       }
-    }
-
-    function bt(tt, pt) {
-      return {
-        ...At(tt, pt),
-        help: pt ? "wasmUnsupported:stillBlockedHelpApp" : `wasmUnsupported:${tt}StillHelp`
-      }
-    }
-
-    function Ut(tt) {
-      return {
-        icon: "face-dizzy",
-        title: `wasmUnsupported:${tt}Title`,
-        help: "wasmScreens:noContextHelp",
-        helpValues: {},
-        discordLink: !1,
-        confirm: "general:tryAgain",
-        cancel: "general:back"
-      }
-    }
-
-    function Gt(tt, pt) {
-      return {
-        icon: "face-dizzy",
-        title: "wasmScreens:crashTitle",
-        help: pt ? "wasmScreens:crashHelp" : "wasmScreens:crashHelpNoDiscord",
-        helpValues: {
-          code: tt.code
-        },
-        discordLink: pt,
-        confirm: "general:reload",
-        cancel: "general:back"
-      }
-    }
-
-    function et() {
-      return {
-        icon: "face-dizzy",
-        title: "wasmScreens:turnstilePageTitle",
-        help: "wasmScreens:turnstilePageHelp",
-        helpValues: {},
-        discordLink: !1,
-        confirm: "general:ok",
-        cancel: null
-      }
-    }
-
-    function kt(tt, pt, ht) {
-      return {
-        icon: "wifi",
-        title: "wasmScreens:disconnectedTitle",
-        help: ht ? "wasmScreens:reconnectingHelp" : "wasmScreens:disconnectedHelp",
-        helpValues: {
-          reason: tt.reason
-        },
-        discordLink: null === tt.name,
-        confirm: pt ? "general:reconnect" : tt.requiresRefresh ? "general:reload" : "general:ok",
-        cancel: null
-      }
-    }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const rr in modules) Object.freeze(modules[rr]);

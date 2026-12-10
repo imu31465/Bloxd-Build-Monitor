@@ -1,73 +1,73 @@
-export const id = 21;
-export const ids = [21];
+export const id = 22;
+export const ids = [22];
 export const modules = {
-  43926: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      default: () => Rt
+  64305: (rr, Wr, or) => {
+    or.r(Wr), or.d(Wr, {
+      default: () => xr
     });
-    const Lt = .4,
-      Rt = function(tt, pt, ht, Rt) {
-        let At, {
-            localPlayerId: bt
-          } = Rt,
-          Ut = !1,
-          Gt = null,
-          et = null,
-          kt = null,
-          mt = 1,
-          Tt = null,
-          Ot = 0,
-          rt = 0;
+    const mr = .4,
+      xr = function(rr, Wr, or, xr) {
+        let Vr, {
+            localPlayerId: Zr
+          } = xr,
+          dr = !1,
+          Rr = null,
+          gr = null,
+          Xr = null,
+          nr = 1,
+          Sr = null,
+          Er = 0,
+          Br = 0;
 
-        function ft() {
-          if (Tt) {
-            const tt = Tt;
-            tt.fade(tt.getVolume(), 0, 500), setTimeout((() => {
-              tt.stop()
-            }), 500), Tt = null
+        function Nr() {
+          if (Sr) {
+            const rr = Sr;
+            rr.fade(rr.getVolume(), 0, 500), setTimeout((() => {
+              rr.stop()
+            }), 500), Sr = null
           }
-          rt = 0
+          Br = 0
         }
 
-        function Kt(tt) {
-          var pt;
-          if (!Gt || Ut || null === et) return void(Tt && ft());
-          const ht = Date.now();
-          if (!Tt || ht - Ot > 54e3) {
-            if (Tt) {
-              const tt = Tt;
-              tt.fade(tt.getVolume(), 0, 2e3), setTimeout((() => {
-                tt.stop()
+        function Ur(rr) {
+          var Wr;
+          if (!Rr || dr || null === gr) return void(Sr && Nr());
+          const or = Date.now();
+          if (!Sr || or - Er > 54e3) {
+            if (Sr) {
+              const rr = Sr;
+              rr.fade(rr.getVolume(), 0, 2e3), setTimeout((() => {
+                rr.stop()
               }), 2e3)
             }
-            Tt = At.playSound(bt, "crowdAmbience", Lt, 1), Ot = ht, rt = Lt
+            Sr = Vr.playSound(Zr, "crowdAmbience", mr, 1), Er = or, Br = mr
           }
-          const Rt = function() {
-              if (null === et || null === kt || !Gt) return 0;
-              const tt = At.getPositionView(Gt);
-              if (!tt) return 0;
-              const pt = Math.abs(tt[2] - et),
-                ht = Math.abs(tt[2] - kt),
-                Lt = Math.min(pt, ht);
-              return Math.max(0, 1 - Lt / mt)
+          const xr = function() {
+              if (null === gr || null === Xr || !Rr) return 0;
+              const rr = Vr.getPositionView(Rr);
+              if (!rr) return 0;
+              const Wr = Math.abs(rr[2] - gr),
+                or = Math.abs(rr[2] - Xr),
+                mr = Math.min(Wr, or);
+              return Math.max(0, 1 - mr / nr)
             }(),
-            Kt = tt / 1e3;
-          rt += (Lt + .6 * Rt - rt) * Math.min(1, 2 * Kt), null === (pt = Tt) || void 0 === pt || pt.setRelativeVolume(rt)
+            Ur = rr / 1e3;
+          Br += (mr + .6 * xr - Br) * Math.min(1, 2 * Ur), null === (Wr = Sr) || void 0 === Wr || Wr.setRelativeVolume(Br)
         }
         return {
-          onCreate: tt => {
-            At = tt
+          onCreate: rr => {
+            Vr = rr
           },
-          onReceivedMessageFromServer: (tt, pt) => {
-            var ht;
-            "ballState" === tt ? (Gt = null !== (ht = pt.eId) && void 0 !== ht ? ht : null, Gt || ft()) : "frozen" === tt ? Ut = pt.frozen : "pitchInfo" === tt && (et = pt.goalZRed, kt = pt.goalZBlue, mt = Math.abs(kt - et) / 2)
+          onReceivedMessageFromServer: (rr, Wr) => {
+            var or;
+            "ballState" === rr ? (Rr = null !== (or = Wr.eId) && void 0 !== or ? or : null, Rr || Nr()) : "frozen" === rr ? dr = Wr.frozen : "pitchInfo" === rr && (gr = Wr.goalZRed, Xr = Wr.goalZBlue, nr = Math.abs(Xr - gr) / 2)
           },
-          Pm: tt => {
-            Kt(tt)
+          yn: rr => {
+            Ur(rr)
           }
         }
       }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const rr in modules) Object.freeze(modules[rr]);

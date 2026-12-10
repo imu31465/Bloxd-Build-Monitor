@@ -1,398 +1,489 @@
 export const id = 134;
 export const ids = [134];
 export const modules = {
-  37125: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => Gt
+  7106: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Sr
     });
-    var Lt = ht(1330),
-      Rt = ht.n(Lt),
-      At = ht(64),
-      bt = ht(6501),
-      Ut = ht(1504);
+    var mr = or(1247),
+      xr = or.n(mr),
+      Vr = or(1644),
+      Zr = or(1743),
+      dr = or(4717),
+      Rr = or(773),
+      gr = or(4683),
+      Xr = or(5864),
+      nr = or(1425);
 
-    function Gt(tt) {
+    function Sr(rr) {
       let {
-        locked: pt,
-        children: ht
-      } = tt;
-      const Lt = (0, At.useRef)(null),
-        Gt = (0, bt.e)(Lt, "y");
-      return (0, Ut.jsx)("div", {
-        ref: Lt,
-        className: Rt()("CreateCustomLobbyBody", {
-          CreateCustomLobbyBodyMoreAbove: Gt.before,
-          CreateCustomLobbyBodyMoreBelow: Gt.after
-        }),
-        "data-pad-ignore": pt || void 0,
-        children: ht
+        game: Wr
+      } = rr;
+      const or = (0, Rr.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        mr = (0, gr.g)(Wr, or),
+        Sr = (0, dr.f)(mr),
+        Er = void 0 !== Sr.blurhash;
+      return (0, nr.jsxs)("div", {
+        className: "SchematicImageContainer",
+        children: [Sr.isLoading && !Er && (0, nr.jsx)(Zr.d, {
+          loaderType: "Secondary"
+        }), !Sr.failed && (null !== Sr.src || Er) && (0, nr.jsx)("div", {
+          className: xr()("SchematicImage", Xr.h, {
+            SchematicImageFadeIn: Sr.fadeIn && !Er
+          }),
+          style: (0, Xr.d)(Sr),
+          children: (0, nr.jsx)(Xr.b, {
+            image: Sr
+          })
+        }), Sr.failed && (0, nr.jsx)("div", {
+          className: "SchematicImageError",
+          children: (0, nr.jsx)(Vr.e, {
+            name: "face-dizzy"
+          })
+        })]
       })
     }
   },
-  40419: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      showFirstWorldSetupPopup: () => Kt
+  8746: (rr, Wr, or) => {
+    or.r(Wr), or.d(Wr, {
+      default: () => er
     });
-    ht(7269), ht(37111);
-    var Lt = ht(6550),
-      Rt = ht(64),
-      At = ht(2755),
-      bt = ht(1418),
-      Ut = ht(1631),
-      Gt = ht(37125),
-      et = ht(1679),
-      kt = ht(7274),
-      mt = ht(1762),
-      Tt = ht(2680),
-      Ot = ht(37123),
-      rt = ht(6545),
-      ft = ht(1504);
-
-    function Kt(tt) {
-      const pt = {
-        requested: !1,
-        closed: !1,
-        requestClose: () => {}
+    or(7099);
+    var mr = or(68),
+      xr = or(1247),
+      Vr = or.n(xr),
+      Zr = or(412),
+      dr = or(1224),
+      Rr = or(400),
+      gr = or(1222),
+      Xr = or(1329),
+      nr = or(1793),
+      Sr = or(5890),
+      Er = or(1267),
+      Br = or(7106),
+      Nr = or(4494),
+      Ur = or(1733),
+      zr = or(6309),
+      Dr = or(7112),
+      pr = or(1743),
+      Kr = or(1806),
+      Lr = or(6303),
+      lr = or(4145),
+      Qr = or(7117),
+      Fr = or(8621),
+      ar = or(1839),
+      Cr = or(1425);
+    const Ar = [{
+        scope: "customGames",
+        title: "studio:leaderboardCustomGames"
+      }, {
+        scope: "allGames",
+        title: "studio:leaderboardAllGames"
+      }, {
+        scope: "dormantGames",
+        title: "studio:leaderboardDormantGames"
+      }],
+      fr = 25,
+      wr = "scope",
+      Or = "category",
+      kr = "customGames";
+    const hr = 7,
+      cr = {
+        playsPerDay: null,
+        avgPlaytimeMinutes: null,
+        retention: null
       };
-      Ut.NotificationProvider.showCustomPopup({
-        body: ht => (0, ft.jsx)(it, {
-          flow: pt,
-          close: ht,
-          ...tt
+
+    function br(rr) {
+      let {
+        position: Wr
+      } = rr;
+      const or = Fr.e[Wr];
+      return (0, Cr.jsxs)("td", {
+        className: Vr()("StudioLeaderboardPosition", {
+          StudioLeaderboardTopPosition: void 0 !== or,
+          [`StudioLeaderboardTopPosition${Wr}`]: void 0 !== or
         }),
-        middleScreenPopupClassName: "CreateCustomLobbyPopup",
-        ignoreBackgroundPress: !0,
-        onExitButton: () => {
-          pt.requestClose("x")
-        },
-        dismiss: () => {
-          pt.requestClose("back")
-        },
-        onClose: () => {
-          pt.closed = !0, pt.requested || (0, rt.h)("none")
-        }
+        children: [void 0 !== or && (0, Cr.jsx)("img", {
+          className: "StudioLeaderboardPositionItem",
+          src: or,
+          alt: ""
+        }), Wr]
       })
     }
 
-    function it(tt) {
+    function Gr(rr) {
       let {
-        flow: pt,
-        close: ht,
-        onCreating: Ut,
-        onCreated: Kt,
-        onFailedClosed: it,
-        join: qt
-      } = tt;
+        discoverability: Wr
+      } = rr;
       const {
-        t: ot
-      } = (0, bt.A)(), [It, Qt] = (0, Rt.useState)(Lt.t), [Yt, Bt] = (0, Rt.useState)(!1), [Dt, Mt] = (0, Rt.useState)(!1), [Ct, jt] = (0, Rt.useState)(""), lt = (0, Rt.useRef)(performance.now()), Xt = (0, Tt.d)();
-      (0, Rt.useEffect)((() => {
-        (0, rt.p)()
-      }), []);
-      const st = () => (performance.now() - lt.current) / 1e3,
-        dt = tt => ({
-          isEnabled: () => It.plugins[tt],
-          RD: pt => {
-            (0, rt.l)({
-              plugin: tt,
-              enabled: pt
-            }), Qt({
-              ...It,
-              plugins: {
-                ...It.plugins,
-                [tt]: pt
+        playsPerDay: or,
+        avgPlaytimeMinutes: xr,
+        retention: Vr
+      } = null === Wr ? cr : (0, Sr.l)(Wr);
+      return (0, Cr.jsxs)(mr.Fragment, {
+        children: [(0, Cr.jsx)("td", {
+          children: null !== or ? (0, Sr.d)(or) : "-"
+        }), (0, Cr.jsx)("td", {
+          children: null !== xr ? (0, Sr.g)(xr) : "-"
+        }), (0, Cr.jsx)("td", {
+          children: null !== Vr ? (0, Sr.i)(Vr) : "-"
+        })]
+      })
+    }
+
+    function tr(rr) {
+      let {
+        discoverability: Wr
+      } = rr;
+      return (0, Cr.jsx)("td", {
+        className: "StudioLeaderboardEngagementScore",
+        children: void 0 !== (null === Wr || void 0 === Wr ? void 0 : Wr.engagementScore) ? (0, Rr.D)(Math.round(Wr.engagementScore)) : "-"
+      })
+    }
+
+    function er() {
+      var rr, Wr;
+      const {
+        t: or
+      } = (0, Xr.v)(), xr = (0, Kr.useNavigatePreserveSearch)(), {
+        userContext: Vr,
+        isUserContextUpdating: Fr
+      } = (0, Er.d)(), cr = (0, lr.o)(), [er, Ir] = (0, Lr.r)(), vr = (Mr = er.get(wr), Ar.some((rr => rr.scope === Mr)) ? Mr : kr);
+      var Mr;
+      const Jr = function(rr) {
+          return Zr.O.includes(rr) ? rr : null
+        }(er.get(Or)),
+        qr = (0, Lr.g)(er.get(Lr.e)),
+        [Hr, ur] = (0, mr.useState)(null),
+        [Tr, Yr] = (0, mr.useState)(!1);
+
+      function sr(rr) {
+        Ir((Wr => {
+          (0, Lr.k)(Wr, wr, rr.scope === kr ? null : rr.scope), (0, Lr.k)(Wr, Or, rr.category), (0, Lr.o)(Wr, rr.page)
+        }))
+      }
+      const yr = !Fr && Vr.playerHasRank("developer"),
+        ir = yr && "allGames" === vr,
+        Pr = yr && "dormantGames" === vr;
+      (0, mr.useEffect)((() => {
+        if (Fr) return;
+        let rr = !1;
+        return ur(null), Yr(!1), nr.e.getPublishedGamePreviews(Vr, {
+          searchQuery: null,
+          pageNumber: qr,
+          pageSize: fr,
+          onlyFavouriteGames: !1,
+          onlyOwnedGames: !1,
+          onlyApprovedGames: !1,
+          schematicIdsToExclude: [],
+          gameCategories: null !== Jr ? [Jr] : [],
+          upAndComing: !1,
+          dormantGames: Pr,
+          sortByEngagementScore: !0,
+          firstPartyGameNames: ir ? gr.d : void 0,
+          includeOwners: !0
+        }).then((Wr => {
+          rr || ur(Wr)
+        })).catch((Wr => {
+          console.error("Failed to load the studio leaderboard", Wr), rr || Yr(!0)
+        })), () => {
+          rr = !0
+        }
+      }), [Fr, ir, Pr, Jr, qr, Vr]);
+      const jr = null !== (rr = null === Hr || void 0 === Hr ? void 0 : Hr.results) && void 0 !== rr ? rr : null,
+        rW = function(rr, Wr, or) {
+          const [xr, Vr] = (0, mr.useState)({}), Zr = or ? (null !== rr && void 0 !== rr ? rr : []).flatMap((rr => "firstPartyGame" === rr.type ? [(0, dr.f)(rr.gameNameWithVariation, !0)] : [])).join(",") : "", Rr = (0, mr.useMemo)((() => "" === Zr ? [] : Zr.split(",")), [Zr]);
+          return (0, mr.useEffect)((() => {
+            if (0 === Rr.length) return void Vr({});
+            let rr = !1;
+            return nr.e.getGamesByAnalyticsIds(Wr, Rr).then((Wr => {
+              rr || Vr(Wr)
+            })).catch((rr => {
+              console.error("Failed to load first party discoverability for the studio leaderboard", rr)
+            })), () => {
+              rr = !0
+            }
+          }), [Rr, Wr]), xr
+        }(jr, Vr, yr),
+        WW = null !== jr ? function(rr, Wr, or, mr, xr) {
+          return rr.map(((rr, Vr) => {
+            var Zr;
+            const Rr = mr + Vr + 1;
+            if ("customGame" === rr.type) {
+              const Wr = rr.preview;
+              return {
+                key: Wr.schematicId,
+                position: Rr,
+                thumbnail: (0, Cr.jsx)(Br.e, {
+                  game: Wr
+                }),
+                name: Wr.name,
+                owner: rr.owner,
+                category: Wr.gameCategory,
+                ccu: Wr.ccu,
+                favourites: Wr.favourites,
+                discoverability: (0, Sr.p)(Wr) ? Wr : null,
+                url: (0, ar.p)((0, dr.d)(Wr.schematicId))
               }
+            }
+            const gr = rr.gameNameWithVariation,
+              Xr = (0, dr.f)(gr, !0);
+            return {
+              key: gr,
+              position: Rr,
+              thumbnail: (0, Cr.jsx)(Qr.d, {
+                game: gr
+              }),
+              name: (0, ar.m)(gr, xr),
+              owner: null,
+              category: (0, ar.h)(gr),
+              ccu: (0, lr.d)(gr, Wr),
+              favourites: null,
+              discoverability: null !== (Zr = or[Xr]) && void 0 !== Zr ? Zr : null,
+              url: (0, ar.p)(Xr)
+            }
+          }))
+        }(jr, cr, rW, (qr - 1) * fr, or) : [],
+        oW = !Tr && null === Hr,
+        mW = !oW && !Tr && 0 === WW.length,
+        xW = null !== (Wr = null === Hr || void 0 === Hr ? void 0 : Hr.totalPages) && void 0 !== Wr ? Wr : 1;
+      return (0, Cr.jsxs)("div", {
+        className: "StudioPage StudioLeaderboard",
+        children: [(0, Cr.jsx)("div", {
+          className: "StudioPageHeader",
+          children: (0, Cr.jsx)("h1", {
+            className: "StudioPageTitle",
+            children: or("studio:leaderboard")
+          })
+        }), (0, Cr.jsxs)("div", {
+          className: "StudioLeaderboardBanner",
+          children: [!Pr && (0, Cr.jsx)("div", {
+            children: or("studio:leaderboardBanner")
+          }), Pr && (0, Cr.jsx)("div", {
+            children: or("studio:leaderboardDormantBanner")
+          }), (0, Cr.jsx)("div", {
+            children: or("studio:leaderboardMetricsBanner", {
+              days: hr
+            })
+          })]
+        }), yr && (0, Cr.jsx)("div", {
+          className: "StudioLeaderboardScopes",
+          children: Ar.map((rr => (0, Cr.jsx)(Ur.cb, {
+            active: vr === rr.scope,
+            onClick: () => {
+              sr({
+                scope: rr.scope,
+                category: Jr,
+                page: 1
+              })
+            },
+            children: or(rr.title)
+          }, rr.scope)))
+        }), (0, Cr.jsxs)("div", {
+          className: "StudioLeaderboardCategories",
+          children: [(0, Cr.jsx)(Ur.cb, {
+            active: null === Jr,
+            onClick: () => {
+              sr({
+                scope: vr,
+                category: null,
+                page: 1
+              })
+            },
+            children: or("studio:leaderboardAllCategories")
+          }), Zr.O.map((rr => (0, Cr.jsx)(Ur.cb, {
+            active: Jr === rr,
+            onClick: () => {
+              sr({
+                scope: vr,
+                category: rr,
+                page: 1
+              })
+            },
+            children: (0, Zr.Z)(rr)
+          }, rr)))]
+        }), oW && (0, Cr.jsx)("div", {
+          className: "StudioPageLoader AnimFadeIn",
+          children: (0, Cr.jsx)(pr.d, {})
+        }), Tr && (0, Cr.jsx)("div", {
+          className: "StudioPageMessage AnimFadeIn",
+          children: or("studio:failedToLoadLeaderboard")
+        }), mW && (0, Cr.jsx)("div", {
+          className: "StudioPageMessage AnimFadeIn",
+          children: or("studio:leaderboardEmpty")
+        }), !oW && !Tr && !mW && (0, Cr.jsx)("div", {
+          className: "StudioLeaderboardTableScroll AnimFadeIn",
+          children: (0, Cr.jsx)(Dr.e, {
+            className: "StudioTable",
+            columns: [{
+              key: "position",
+              header: "#"
+            }, {
+              key: "game",
+              header: or("general:game")
+            }, {
+              key: "owner",
+              header: or("general:owner")
+            }, ...null === Jr ? [{
+              key: "category",
+              header: or("general:category")
+            }] : [], ...yr ? [{
+              key: "engagementScore",
+              header: "engagementScore"
+            }] : [], {
+              key: "playsPerDay",
+              header: or("studio:leaderboardPlaysPerDay")
+            }, {
+              key: "sessionLength",
+              header: or("studio:leaderboardSessionLength")
+            }, {
+              key: "retention",
+              header: or("studio:leaderboardSessionsPerPlayer")
+            }, ...Pr ? [] : [{
+              key: "ccu",
+              header: or("studio:metricCcu")
+            }], {
+              key: "favourites",
+              header: or("general:favourites")
+            }],
+            rows: WW,
+            getRowKey: rr => rr.key,
+            renderRow: rr => (0, Cr.jsxs)("tr", {
+              onClick: () => {
+                xr(rr.url)
+              },
+              children: [(0, Cr.jsx)(br, {
+                position: rr.position
+              }), (0, Cr.jsx)("td", {
+                children: (0, Cr.jsx)(Qr.f, {
+                  thumbnail: rr.thumbnail,
+                  name: rr.name
+                })
+              }), (0, Cr.jsxs)("td", {
+                className: "StudioLeaderboardOwner",
+                children: [null === rr.owner && "-", null !== rr.owner && (0, Cr.jsx)(Nr.e, {
+                  playerSocialPreview: rr.owner,
+                  showLocation: !1,
+                  opensProfileCard: !1
+                })]
+              }), null === Jr && (0, Cr.jsx)("td", {
+                children: (0, Zr.Z)(rr.category)
+              }), yr && (0, Cr.jsx)(tr, {
+                discoverability: rr.discoverability
+              }), (0, Cr.jsx)(Gr, {
+                discoverability: rr.discoverability
+              }), !Pr && (0, Cr.jsx)("td", {
+                children: null !== rr.ccu ? (0, Rr.D)(rr.ccu) : "-"
+              }), (0, Cr.jsx)("td", {
+                children: null !== rr.favourites ? (0, Rr.D)(rr.favourites) : "-"
+              })]
+            })
+          })
+        }), !Tr && (0, Cr.jsx)(zr.e, {
+          className: "AnimFadeIn",
+          page: qr,
+          totalPages: xW,
+          onSetPage: rr => {
+            sr({
+              scope: vr,
+              category: Jr,
+              page: rr
             })
           }
-        }),
-        Wt = tt => {
-          (0, rt.f)(tt, st()), pt.requested = !0, Mt(!0), Ut(!0), jt(""), (0, rt.m)(It), At.c.createPersonalWorld(It).then((tt => {
-            Ut(!1);
-            const Lt = Kt(tt);
-            !pt.closed && Xt.current ? (ht(), qt(tt)) : Lt || (0, rt.h)("km")
-          }), (tt => {
-            if (console.error("Failed to create personal world:", tt), Ut(!1), pt.requested = !1, pt.closed || !Xt.current) return (0, rt.h)("none"), void it(tt);
-            jt(tt.message), Mt(!1)
-          }))
-        };
-      (0, Rt.useLayoutEffect)((() => {
-        pt.requestClose = tt => {
-          if (pt.requested || Ct) return (0, rt.f)(tt, st()), void ht();
-          Wt(tt)
-        }
-      }));
-      const ut = (0, rt.e)(It, ot);
-      return (0, ft.jsxs)("div", {
-        className: "CreateCustomLobby FirstWorldSetup",
-        children: [(0, ft.jsx)("div", {
-          className: "CreateCustomLobbyTitleContainer",
-          children: (0, ft.jsx)("div", {
-            className: "CreateCustomLobbyTitle",
-            children: ot("homePage:myWorld")
-          })
-        }), (0, ft.jsxs)("div", {
-          className: "FirstWorldSetupLead",
-          children: [(0, ft.jsx)("div", {
-            className: "FirstWorldSetupSummary",
-            children: ut
-          }), (0, ft.jsx)(mt.m, {
-            className: "FirstWorldSetupPlay",
-            padDefaultFocus: !0,
-            loading: Dt,
-            onClick: () => {
-              Wt("play")
-            },
-            children: ot("general:play")
-          }), Ct && (0, ft.jsx)("div", {
-            className: "CreateCustomLobbyError AnimFadeInScaleUp",
-            children: Ct
-          }), (0, ft.jsxs)("button", {
-            type: "button",
-            className: "FirstWorldSetupCustomise",
-            "aria-expanded": Yt,
-            disabled: Dt,
-            onClick: () => {
-              Yt || (0, rt.g)(), Bt(!Yt)
-            },
-            children: [ot("general:customize"), (0, ft.jsx)(et.e, {
-              name: Yt ? "caret-up" : "caret-down"
-            })]
-          })]
-        }), Yt && (0, ft.jsx)(Gt.e, {
-          locked: Dt,
-          children: (0, ft.jsxs)("div", {
-            className: "CreateCustomLobbyFields",
-            children: [(0, ft.jsx)(Ot.c, {
-              value: It.defaultGamemode,
-              onChange: tt => {
-                (0, Lt.x)(tt) && tt !== It.defaultGamemode && ((0, rt.l)({
-                  defaultGamemode: tt
-                }), Qt({
-                  ...It,
-                  defaultGamemode: tt
-                }))
-              },
-              showAll: !1,
-              disabled: Dt
-            }), (0, ft.jsx)(Ot.e, {
-              mapTypes: Lt.h,
-              value: It.mapType,
-              onChange: tt => {
-                (0, Lt.y)(tt) && tt !== It.mapType && ((0, rt.l)({
-                  mapType: tt
-                }), Qt({
-                  ...It,
-                  mapType: tt
-                }))
-              },
-              showAll: !1,
-              disabled: Dt
-            }), (0, ft.jsx)(kt.b, {
-              callbacks: {
-                dayNight: dt("dayNight"),
-                fallDamage: dt("fallDamage"),
-                survivalGuns: dt("survivalGuns")
-              },
-              disabled: Dt,
-              advancedMode: !1
-            })]
-          })
         })]
       })
     }
   },
-  7274: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => et
+  7117: (rr, Wr, or) => {
+    or.d(Wr, {
+      d: () => Zr,
+      f: () => Vr
     });
-    var Lt = ht(1330),
-      Rt = ht.n(Lt),
-      At = ht(6550),
-      bt = ht(1418),
-      Ut = ht(1504);
-    const Gt = [...At.j, "tpRequests", "spawnProtection", "spawnReset", "smpMarketplace"];
+    var mr = or(1839),
+      xr = or(1425);
 
-    function et(tt) {
-      const {
-        disabled: pt,
-        hideWrapper: ht
-      } = tt, {
-        t: Lt
-      } = (0, bt.A)(), et = tt.advancedMode ? Gt.map((pt => [pt, tt.callbacks[pt]])) : At.j.map((pt => [pt, tt.callbacks[pt]])), mt = (0, Ut.jsx)("div", {
-        className: Rt()("PluginsGrid", {
-          SectionBody: !ht
-        }),
-        children: et.map((tt => {
-          let [ht, Lt] = tt;
-          return (0, Ut.jsx)(kt, {
-            plugin: ht,
-            callbacks: Lt,
-            disabled: pt
-          }, ht)
-        }))
-      });
-      return ht ? mt : (0, Ut.jsxs)("div", {
-        className: "BloxdForm",
-        children: [(0, Ut.jsx)("div", {
-          className: "SectionTitle",
-          children: Lt("worldBuilder:pluginsSection")
-        }), mt]
-      })
-    }
-
-    function kt(tt) {
+    function Vr(rr) {
       let {
-        plugin: pt,
-        callbacks: {
-          isEnabled: ht,
-          RD: Lt
-        },
-        disabled: At
-      } = tt;
-      const {
-        t: Gt
-      } = (0, bt.A)(), et = ht();
-      return (0, Ut.jsxs)("div", {
-        className: Rt()("PluginCard", {
-          PluginCardEnabled: et,
-          PluginCardDisabledForm: At
-        }),
-        "data-pad-focusable": !0,
-        "aria-disabled": At || void 0,
-        onClick: () => {
-          At || Lt(!et)
-        },
-        children: [(0, Ut.jsx)("div", {
-          className: "PluginCardIcon",
-          children: (0, Ut.jsx)("img", {
-            src: `/textures/games/classic/customGames/${pt}.png`,
-            alt: pt
-          })
-        }), (0, Ut.jsxs)("div", {
-          className: "PluginCardBody",
-          children: [(0, Ut.jsx)("div", {
-            className: "PluginCardTitle",
-            children: Gt(mt[pt])
-          }), (0, Ut.jsx)("div", {
-            className: "PluginCardDescription",
-            children: Gt(Tt[pt])
-          })]
-        }), (0, Ut.jsx)("span", {
-          className: "PluginCardToggleLabel",
-          children: Gt(et ? "general:on" : "general:off")
+        thumbnail: Wr,
+        name: or
+      } = rr;
+      return (0, xr.jsxs)("div", {
+        className: "StudioTableGameCell",
+        children: [(0, xr.jsx)("div", {
+          className: "StudioTableThumbnail",
+          children: Wr
+        }), (0, xr.jsx)("span", {
+          className: "StudioTableGameName",
+          children: or
         })]
       })
     }
-    const mt = {
-        fallDamage: "classic:enableFallDamage",
-        tpRequests: "classic:enableTpRequests",
-        spawnProtection: "classic:enableSpawnProtection",
-        spawnReset: "classic:enableSpawnReset",
-        smpMarketplace: "classic:enableSmpMarketplace",
-        survivalGuns: "classic:enableSurvivalGuns",
-        dayNight: "classic:enableDayNight"
-      },
-      Tt = {
-        fallDamage: "classic:enableFallDamageDescription",
-        tpRequests: "classic:enableTpRequestsDescription",
-        spawnProtection: "classic:enableSpawnProtectionDescription",
-        spawnReset: "classic:enableSpawnResetDescription",
-        smpMarketplace: "classic:enableSmpMarketplaceDescription",
-        survivalGuns: "classic:enableSurvivalGunsDescription",
-        dayNight: "classic:enableDayNightDescription"
-      }
+
+    function Zr(rr) {
+      let {
+        game: Wr
+      } = rr;
+      return (0, xr.jsx)("img", {
+        className: "StudioTableThumbnailImage",
+        src: (0, mr.l)(Wr),
+        alt: ""
+      })
+    }
   },
-  37123: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => et,
-      e: () => kt
+  8621: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => mr
     });
-    ht(64);
-    var Lt = ht(1330),
-      Rt = ht.n(Lt),
-      At = ht(6550),
-      bt = ht(424),
-      Ut = ht(1418),
-      Gt = ht(1504);
+    const mr = {
+      1: or(8630),
+      2: or(8636),
+      3: or(8638)
+    }
+  },
+  7112: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => dr
+    });
+    var mr = or(68),
+      xr = or(1247),
+      Vr = or.n(xr),
+      Zr = or(1425);
 
-    function et(tt) {
+    function dr(rr) {
       let {
-        value: pt,
-        onChange: ht,
-        showAll: Lt,
-        disabled: et = !1
-      } = tt;
-      const {
-        t: kt
-      } = (0, Ut.A)();
-      return (0, Gt.jsxs)("div", {
-        className: Rt()("BloxdForm GamemodeForm", {
-          BasicOptions: !Lt
-        }),
-        children: [(0, Gt.jsx)("div", {
-          className: "SectionTitle",
-          children: kt("classic:defaultGamemode")
-        }), (0, Gt.jsx)("div", {
-          className: "SectionBody",
-          children: At.F.map((tt => Lt || (0, At.x)(tt) ? (0, Gt.jsx)("button", {
-            type: "button",
-            className: Rt()("WorldGamemode", {
-              Selected: pt === tt
-            }),
-            disabled: et,
-            onClick: () => {
-              ht(tt)
-            },
-            style: {
-              "--background-image": `url(${bt.x[tt]})`
-            },
-            children: bt.u[tt]
-          }, tt) : null))
+        columns: Wr,
+        rows: or,
+        getRowKey: xr,
+        renderRow: dr,
+        className: Rr
+      } = rr;
+      return (0, Zr.jsxs)("table", {
+        className: Vr()("Table", Rr),
+        children: [(0, Zr.jsx)("thead", {
+          children: (0, Zr.jsx)("tr", {
+            children: Wr.map((rr => (0, Zr.jsx)("th", {
+              children: rr.header
+            }, rr.key)))
+          })
+        }), (0, Zr.jsx)("tbody", {
+          children: or.map(((rr, Wr) => (0, Zr.jsx)(mr.Fragment, {
+            children: dr(rr, Wr)
+          }, xr(rr))))
         })]
       })
     }
-
-    function kt(tt) {
-      let {
-        mapTypes: pt,
-        value: ht,
-        onChange: Lt,
-        showAll: et,
-        disabled: kt = !1,
-        children: mt
-      } = tt;
-      const {
-        t: Tt
-      } = (0, Ut.A)();
-      return (0, Gt.jsxs)("div", {
-        className: Rt()("BloxdForm MapTypeForm", {
-          BasicOptions: !et
-        }),
-        children: [(0, Gt.jsx)("div", {
-          className: "SectionTitle",
-          children: Tt("customLobby:mapType")
-        }), (0, Gt.jsx)("div", {
-          className: "SectionBody",
-          children: pt.map((tt => et || (0, At.y)(tt) ? (0, Gt.jsx)("button", {
-            type: "button",
-            className: Rt()("MapType", {
-              Selected: ht === tt
-            }),
-            disabled: kt,
-            onClick: () => {
-              Lt(tt)
-            },
-            style: {
-              "--background-image": `url(${bt.n[tt]})`
-            },
-            children: bt.k[tt]
-          }, tt) : null))
-        }), mt]
-      })
-    }
   },
-  7269: () => {},
-  37111: () => {}
+  7099: () => {},
+  8630: rr => {
+    rr.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAGVJREFUGJVjYKAZ4LF0YGBgYPiPhrErsn9/8v/Tv5//P/37+b/9+5NYFaMowqaYCaby2Z4fDAwMDAwO684xOKw7hyLGwMDAwIhmKlxSyoWD4aCgOVwNskK4YgYGBhRFuAB2HxMLAPX+QYFf3uJZAAAAAElFTkSuQmCC"
+  },
+  8636: rr => {
+    rr.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAKhJREFUOI1jYBhxgJGQAntrHgYGBgaGg0e//EcWDw0NZWRgYGBYvXo1inom6rkNAjBciMtFv18bQhhCEBexMqtgdSlNXYjXRbgAzKUws6juQhZ0AUIu+7HWA6+BtA9DuAthLtr/GatG3rA7WM2iXRiG+AkwMjAwMLCKnsfqUnQX2WhxMjIwMDAcufYdRZz2OSXET4CBgYGBYc2mDyjpEpeL0AHVXTgCAQAJXjDPnoKDuAAAAABJRU5ErkJggg=="
+  },
+  8638: rr => {
+    rr.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAK9JREFUOI3l0zEKwjAYhuE3QY+hWEWQ4lwovYE4WY+pDg7iBURwlrYgWtGD1EGCtk3aJZn6jV9+fh5CAp2LaBuY+zMArklW/PfreCUANttdaV7as31TE5pEyf0BwNQbAdCXUit1KmwUmaKkapd1Ya9atMn2h2PjQvdClVv+BCBNM+15vFxoe3fCKAwEgD8ZF/C7S5PIGw4EQP56uxXWfkoUBgCczpfSuzSJqrEu7GA+v28v0x7vVwcAAAAASUVORK5CYII="
+  }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const rr in modules) Object.freeze(modules[rr]);

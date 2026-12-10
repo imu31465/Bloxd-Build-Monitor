@@ -1,286 +1,68 @@
 export const id = 320;
 export const ids = [320];
 export const modules = {
-  45667: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => Ot,
-      c: () => et,
-      g: () => mt
+  52857: (rr, Wr, or) => {
+    or.r(Wr), or.d(Wr, {
+      default: () => mr
     });
-    var Lt = ht(43344),
-      Rt = ht(2395),
-      At = ht(1518),
-      bt = ht(45445),
-      Ut = ht(45451),
-      Gt = ht(45463);
-    const et = new Lt.e;
-    let kt = {};
-
-    function mt(tt) {
-      return kt[tt]
-    }
-    const Tt = new At.e;
-
-    function Ot(tt) {
-      return Tt.add(tt)
-    }
-
-    function rt(tt) {
-      Tt.callEach(tt, "a roster listener")
-    }(0, Gt.m)(bt.W, (tt => {
-      const pt = (0, Ut.h)(bt.W, tt);
-      if (void 0 === pt) return;
-      const ht = pt.NA.some((tt => {
-          let {
-            wA: pt,
-            xA: ht
-          } = tt;
-          return null !== ht && et.has(pt) && et.getName(pt) !== ht
-        })),
-        {
-          added: Lt,
-          removed: At,
-          settingChanges: Gt
-        } = et.apply(pt),
-        kt = new Set;
-      for (const Rt of Gt)
-        for (const tt in Rt.settings) kt.add(tt);
-      const mt = ht || Lt.length > 0 || At.length > 0;
-      (mt || kt.has("hideNameSeed")) && function() {
-        const tt = new Map;
-        for (const pt of et.ids()) {
-          const ht = et.getName(pt),
-            Lt = et.getSetting(pt, "hideNameSeed");
-          void 0 !== ht && void 0 !== Lt && null !== Lt && tt.set(ht, Lt)
-        }
-        Rt.e.replaceAll(tt)
-      }(), rt({
-        kind: "roster",
-        members: mt,
-        settings: kt
-      })
-    })), (0, Gt.m)(bt.K, (tt => {
-      const pt = (0, Ut.h)(bt.K, tt);
-      if (void 0 !== pt) {
-        for (const {
-            xL: tt,
-            HL: ht,
-            VL: Lt
-          }
-          of pt) kt[tt] = {
-          ...kt[tt],
-          [ht]: Lt
-        };
-        rt({
-          kind: "cosmetics",
-          updates: pt
-        })
-      }
-    })), (0, Gt.f)((() => {
-      et.clear(), kt = {}, Rt.e.clear(), rt({
-        kind: "reset",
-        resume: !1
-      })
-    })), (0, Gt.i)((() => {
-      et.clear(), rt({
-        kind: "reset",
-        resume: !0
-      })
-    }))
-  },
-  58763: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      packetTapSource: () => Tt
-    });
-    var Lt = ht(2419),
-      Rt = ht(45426),
-      At = ht(7131),
-      bt = ht(45667),
-      Ut = ht(40094),
-      Gt = ht(22),
-      et = ht(7139);
-
-    function kt(tt) {
-      const pt = tt.host(),
-        ht = [],
-        Lt = [NaN, NaN, NaN];
-      let At = Number.MAX_SAFE_INTEGER,
-        bt = !1;
-      if (null !== pt && void 0 !== pt && pt.isCoreRunning)
-        if (pt.api.readPosition(pt.api.localId, Lt)) {
-          bt = pt.chunks.isLoaded(Lt[0], Lt[1], Lt[2]);
-          const tt = pt.api.apiView;
-          At = Math.max(Math.abs(Rt.y.localVel(tt, 0, 0)), Math.abs(Rt.y.localVel(tt, 0, 1)), Math.abs(Rt.y.localVel(tt, 0, 2))), bt || ht.push("the player's chunk isn't stored")
-        } else ht.push("the local player hasn't spawned");
-      else ht.push("no game session");
-      const Ut = tt.header();
-      let kt = !0;
-      if (tt.rendererBound()) {
-        var mt, Tt;
-        const tt = null !== (mt = null === Ut || void 0 === Ut ? void 0 : Ut.firstView) && void 0 !== mt ? mt : et.X.NotYet,
-          pt = null !== (Tt = null === Ut || void 0 === Ut ? void 0 : Ut.renderPending) && void 0 !== Tt ? Tt : 0;
-        tt === et.X.NotYet && (kt = !1, ht.push("the first view hasn't drawn")), 0 !== pt && (kt = !1, ht.push(`${pt} renderer jobs pending`))
-      }
-      const Ot = bt ? 0 : 1;
-      return {
-        gameState: Gt.b.get("gameState"),
-        playerChunkReady: bt,
-        pendingChunks: Ot,
-        pendingByQueue: {
-          playerChunk: Ot
-        },
-        sceneReady: kt,
-        notReady: ht,
-        playerPosition: Lt,
-        playerSpeed: At
-      }
-    }
-    const mt = [
-      [0, 0, 0],
-      [1, 0, 0],
-      [-1, 0, 0],
-      [0, 1, 0],
-      [0, -1, 0],
-      [0, 0, 1],
-      [0, 0, -1]
-    ];
-
-    function Tt(tt) {
-      const pt = () => {
-          const tt = (0, Ut.k)();
-          return null !== tt && void 0 !== tt && tt.isCoreRunning ? tt : null
-        },
-        ht = [0, 0, 0];
-      return {
-        loadState: () => {
-          const ht = kt({
-              host: Ut.k,
-              ...tt
-            }),
-            Lt = pt(),
-            [At, bt, Gt] = ht.playerPosition;
-          let et = 0;
-          if (Lt && Number.isFinite(At) && Number.isFinite(bt) && Number.isFinite(Gt))
-            for (const [tt, pt, Ut] of mt) Lt.chunks.isLoaded(At + tt * Rt.L, bt + pt * Rt.L, Gt + Ut * Rt.L) || et++;
-          else et = 1;
-          return {
-            ...ht,
-            pendingChunks: et,
-            pendingByQueue: {
-              ...ht.pendingByQueue,
-              toRequest: et,
-              pending: 0
-            }
-          }
-        },
-        ticksRun: () => {
-          var pt, ht;
-          return null !== (pt = null === (ht = tt.header()) || void 0 === ht ? void 0 : ht.tickIndex) && void 0 !== pt ? pt : null
-        },
-        pose: () => {
-          const tt = pt();
-          if (null === tt || void 0 === tt || !tt.api.readPosition(tt.api.localId, ht)) return null;
-          const Lt = tt.api.apiView;
-          return {
-            p: [ht[0], ht[1], ht[2]],
-            h: Rt.y.heading(Lt, 0),
-            pi: Rt.y.pitch(Lt, 0)
-          }
-        },
-        eye: () => {
-          const tt = pt();
-          if (!tt) return null;
-          const ht = tt.api.apiView;
-          return [Rt.y.rRt(ht, 0, 0), Rt.y.rRt(ht, 0, 1), Rt.y.rRt(ht, 0, 2)]
-        },
-        look: tt => {
-          const ht = pt();
-          return !!ht && (ht.clientApi.turnCamera([tt[0], tt[1], tt[2]], 0), !0)
-        },
-        move: tt => {
-          var ht;
-          const Lt = pt();
-          return null !== (ht = null === Lt || void 0 === Lt ? void 0 : Lt.padMove(tt.x, tt.y, tt.speed, tt.headingOffset, tt.padBits, 0)) && void 0 !== ht && ht
-        },
-        blockAt: (tt, ht, Lt) => {
-          const Rt = pt();
-          return Rt ? Rt.chunks.Vk(tt, ht, Lt) : null
-        },
-        roomPlayers: () => bt.c.ids().length,
-        otherPlayerNames: () => {
-          var tt;
-          const ht = null === (tt = pt()) || void 0 === tt ? void 0 : tt.api.localId;
-          return bt.c.ids().filter((tt => +tt !== ht)).map((tt => bt.c.getName(tt))).filter((tt => !!tt))
-        },
-        clientOption: tt => Lt.d.values[tt],
-        onTicks: tt => (0, At.B)((pt => {
-          pt > 0 && tt()
-        }))
-      }
-    }
-  },
-  43344: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => Lt
-    });
-    class Lt {
-      constructor() {
-        this.members = new Map
-      }
-      apply(tt) {
-        const pt = {
-          added: [],
-          removed: [],
-          settingChanges: []
-        };
-        for (const Lt of tt.NA) {
-          let tt = this.members.get(Lt.wA);
-          if (tt || (tt = {
-              name: null,
-              settings: {}
-            }, this.members.set(Lt.wA, tt), pt.added.push(Lt.wA)), null !== Lt.xA && (tt.name = Lt.xA), null !== Lt.HA || Lt.VA.length > 0) {
-            const ht = null === Lt.HA ? {} : JSON.parse(Lt.HA);
-            Object.assign(tt.settings, ht);
-            for (const pt of Lt.VA) delete tt.settings[pt], ht[pt] = void 0;
-            pt.settingChanges.push({
-              playerId: Lt.wA,
-              settings: ht
-            })
-          }
-        }
-        for (const Lt of tt.cA) {
-          const tt = this.members.get(Lt);
-          var ht;
-          if (tt) this.members.delete(Lt), pt.removed.push({
-            playerId: Lt,
-            name: null !== (ht = tt.name) && void 0 !== ht ? ht : void 0
-          })
-        }
-        return pt
-      }
-      has(tt) {
-        return this.members.has(tt)
-      }
-      ids() {
-        return [...this.members.keys()]
-      }
-      getName(tt) {
-        var pt, ht;
-        return null !== (pt = null === (ht = this.members.get(tt)) || void 0 === ht ? void 0 : ht.name) && void 0 !== pt ? pt : void 0
-      }
-      getSettings(tt) {
-        var pt;
-        return null === (pt = this.members.get(tt)) || void 0 === pt ? void 0 : pt.settings
-      }
-      getSetting(tt, pt) {
-        var ht;
-        return null === (ht = this.members.get(tt)) || void 0 === ht ? void 0 : ht.settings[pt]
-      }
-      clear() {
-        this.members.clear()
-      }
+    const mr = {
+      welcome: or.p + "static/media/welcome.be414805a7c783d387a7.svg",
+      games_10: or.p + "static/media/games_10.dec8738350e8ca033dfd.svg",
+      games_25: or.p + "static/media/games_25.ee8d0b5789e37a993e67.svg",
+      games_100: or.p + "static/media/games_100.7c5a5363be5ad161affa.svg",
+      games_1000: or.p + "static/media/games_1000.0fe023ec367e2a894903.svg",
+      play_hour: or.p + "static/media/play_hour.e5c21282e59766955a85.svg",
+      play_3_hours: or.p + "static/media/play_3_hours.e1ad1717a53c198adf24.svg",
+      play_10_hours: or.p + "static/media/play_10_hours.6e77a3d24a27474ed76e.svg",
+      first_win: or.p + "static/media/first_win.61235402b633372c130b.svg",
+      wins_25: or.p + "static/media/wins_25.18a43f30215d6a26c84d.svg",
+      wins_250: or.p + "static/media/wins_250.ddee71edf476f3b4f320.svg",
+      try_again: or.p + "static/media/try_again.cc21320de2af593b8f51.svg",
+      losses_100: or.p + "static/media/losses_100.f8513593a160579d325e.svg",
+      losses_1000: or.p + "static/media/losses_1000.fdb33ec214bdc4028bcc.svg",
+      blocks_placed_100: or.p + "static/media/blocks_placed_100.51ed3e3a13f9cbc7af1d.svg",
+      blocks_placed_10000: or.p + "static/media/blocks_placed_10000.25722531aa0a3c7771a1.svg",
+      blocks_placed_100000: or.p + "static/media/blocks_placed_100000.829cf36d13715ce86a82.svg",
+      blocks_broken_100: or.p + "static/media/blocks_broken_100.67609902c89727f2d1b9.svg",
+      blocks_broken_10000: or.p + "static/media/blocks_broken_10000.c223224b9f4135fa98d7.svg",
+      blocks_broken_100000: or.p + "static/media/blocks_broken_100000.a3af8265e2b6ae086176.svg",
+      items_crafted_50: or.p + "static/media/items_crafted_50.260acf199ebc90330cde.svg",
+      items_crafted_1000: or.p + "static/media/items_crafted_1000.77df6f05c2a4ab7c6d62.svg",
+      items_crafted_10000: or.p + "static/media/items_crafted_10000.aabc077dec977334d031.svg",
+      first_player_kill: or.p + "static/media/first_player_kill.593c147ac61f82c6ad6b.svg",
+      player_kills_50: or.p + "static/media/player_kills_50.1c5b92a998d50ac7bb72.svg",
+      player_kills_500: or.p + "static/media/player_kills_500.6552bd9457d6c50dd8a9.svg",
+      mob_kills_10: or.p + "static/media/mob_kills_10.f011f3a6869c1a4e0c6f.svg",
+      mob_kills_100: or.p + "static/media/mob_kills_100.01d535b808780bfe697c.svg",
+      mob_kills_1000: or.p + "static/media/mob_kills_1000.25fefa641895a995fc4b.svg",
+      fish_10: or.p + "static/media/fish_10.2eea38882c1145e0de02.svg",
+      fish_100: or.p + "static/media/fish_100.f5bbddc45dbee27edd22.svg",
+      fish_1000: or.p + "static/media/fish_1000.accbc187a23d5e9d8a60.svg",
+      chests_10: or.p + "static/media/chests_10.4f1f40e23ad15d3675e4.svg",
+      chests_100: or.p + "static/media/chests_100.344a7b671f74c00ab43a.svg",
+      chests_1000: or.p + "static/media/chests_1000.f7be606baccdfe1424f5.svg",
+      jumps_1000: or.p + "static/media/jumps_1000.f1cb36fbada51ee59ebf.svg",
+      jumps_25000: or.p + "static/media/jumps_25000.4b83d5d1ac6ed6084e95.svg",
+      jumps_250000: or.p + "static/media/jumps_250000.d354b8bd68f90dabdc32.svg",
+      first_emote: or.p + "static/media/first_emote.57cd0eaeea0433ed6f6e.svg",
+      emotes_100: or.p + "static/media/emotes_100.210b7019e4f10c36f036.svg",
+      modes_2: or.p + "static/media/modes_2.6d055f4f5217c2384aed.svg",
+      explorer: or.p + "static/media/explorer.a28e3883f3853cd03199.svg",
+      globetrotter: or.p + "static/media/globetrotter.813bd77bf01d55e1fbd4.svg",
+      logged_in: or.p + "static/media/logged_in.80042bef1ccdfe377067.svg",
+      mobile_app: or.p + "static/media/mobile_app.6233b3456250085ce385.svg",
+      own_world: or.p + "static/media/own_world.1918ff2f185185c1bc61.svg",
+      party_game: or.p + "static/media/party_game.07104669e18ad044c2d9.svg",
+      met_developer: or.p + "static/media/met_developer.96923ec9807edf1bde09.svg",
+      defeat_founder: or.p + "static/media/defeat_founder.decbf9e575954805a6c4.svg",
+      defeat_slushie: or.p + "static/media/defeat_slushie.06b1acbbd08bad8033f6.svg",
+      create_party: or.p + "static/media/create_party.192ad1529d898dcb1478.svg",
+      add_friend: or.p + "static/media/add_friend.b63296fb5fdba9fef6fa.svg",
+      publish_game: or.p + "static/media/publish_game.5d616e7be31f48a69c47.svg",
+      youtube_visit: or.p + "static/media/youtube_visit.085ee85f211b35a307ef.svg",
+      discord_visit: or.p + "static/media/discord_visit.4c449e9dcf239c66a558.svg"
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const rr in modules) Object.freeze(modules[rr]);

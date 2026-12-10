@@ -1,25 +1,25 @@
-export const id = 67;
-export const ids = [67];
+export const id = 68;
+export const ids = [68];
 export const modules = {
-  7002: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      MAX_LINES: () => Ut,
-      MAX_SETTLE_MS: () => bt,
-      SETTLE_MS: () => At,
-      ScrollDebugLog: () => It,
-      changeText: () => Kt,
-      elementText: () => qt,
-      fullStateText: () => ft,
-      startScrollDebug: () => Qt,
-      touchedText: () => ot
+  6825: (rr, Wr, or) => {
+    or.r(Wr), or.d(Wr, {
+      MAX_LINES: () => dr,
+      MAX_SETTLE_MS: () => Zr,
+      SETTLE_MS: () => Vr,
+      ScrollDebugLog: () => Kr,
+      changeText: () => Ur,
+      elementText: () => Dr,
+      fullStateText: () => Nr,
+      startScrollDebug: () => Lr,
+      touchedText: () => pr
     });
-    var Lt = ht(22),
-      Rt = ht(2792);
-    const At = 300,
-      bt = 2e3,
-      Ut = 40,
-      Gt = 2,
-      et = {
+    var mr = or(20),
+      xr = or(2763);
+    const Vr = 300,
+      Zr = 2e3,
+      dr = 40,
+      Rr = 2,
+      gr = {
         vvOffsetTop: "vv offsetTop",
         vvOffsetLeft: "vv offsetLeft",
         vvPageTop: "vv pageTop",
@@ -31,142 +31,142 @@ export const modules = {
         scrollHeight: "scrollHeight",
         innerHeight: "innerHeight"
       },
-      kt = Object.keys(et),
-      mt = new Set(["scrollHeight", "innerHeight"]);
+      Xr = Object.keys(gr),
+      nr = new Set(["scrollHeight", "innerHeight"]);
 
-    function Tt(tt, pt) {
-      const ht = 10 ** pt;
-      return Math.round(tt * ht) / ht
+    function Sr(rr, Wr) {
+      const or = 10 ** Wr;
+      return Math.round(rr * or) / or
     }
 
-    function Ot() {
-      const tt = window.visualViewport;
+    function Er() {
+      const rr = window.visualViewport;
       return {
-        vvOffsetTop: Tt(tt.offsetTop, 1),
-        vvOffsetLeft: Tt(tt.offsetLeft, 1),
-        vvPageTop: Tt(tt.pageTop, 1),
-        vvPageLeft: Tt(tt.pageLeft, 1),
-        vvHeight: Tt(tt.height, 1),
-        vvScale: Tt(tt.scale, 3),
-        scrollX: Tt(window.scrollX, 1),
-        scrollY: Tt(window.scrollY, 1),
+        vvOffsetTop: Sr(rr.offsetTop, 1),
+        vvOffsetLeft: Sr(rr.offsetLeft, 1),
+        vvPageTop: Sr(rr.pageTop, 1),
+        vvPageLeft: Sr(rr.pageLeft, 1),
+        vvHeight: Sr(rr.height, 1),
+        vvScale: Sr(rr.scale, 3),
+        scrollX: Sr(window.scrollX, 1),
+        scrollY: Sr(window.scrollY, 1),
         scrollHeight: document.documentElement.scrollHeight,
         innerHeight: window.innerHeight
       }
     }
 
-    function rt(tt, pt) {
-      return `${et[tt]} ${pt}`
+    function Br(rr, Wr) {
+      return `${gr[rr]} ${Wr}`
     }
 
-    function ft(tt) {
-      return kt.map((pt => rt(pt, String(tt[pt])))).join(", ")
+    function Nr(rr) {
+      return Xr.map((Wr => Br(Wr, String(rr[Wr])))).join(", ")
     }
 
-    function Kt(tt, pt, ht, Lt) {
-      return kt.flatMap((Rt => {
-        const At = tt[Rt] !== pt[Rt],
-          bt = ht[Rt] < Math.min(tt[Rt], pt[Rt]) || Lt[Rt] > Math.max(tt[Rt], pt[Rt]);
-        if (!At && !bt && !mt.has(Rt)) return [];
-        return [rt(Rt, `${At?`${tt[Rt]} -> ${pt[Rt]}`:String(pt[Rt])}${bt?` (via ${ht[Rt]}..${Lt[Rt]})`:""}`)]
+    function Ur(rr, Wr, or, mr) {
+      return Xr.flatMap((xr => {
+        const Vr = rr[xr] !== Wr[xr],
+          Zr = or[xr] < Math.min(rr[xr], Wr[xr]) || mr[xr] > Math.max(rr[xr], Wr[xr]);
+        if (!Vr && !Zr && !nr.has(xr)) return [];
+        return [Br(xr, `${Vr?`${rr[xr]} -> ${Wr[xr]}`:String(Wr[xr])}${Zr?` (via ${or[xr]}..${mr[xr]})`:""}`)]
       })).join(", ")
     }
 
-    function it(tt, pt, ht) {
-      return Object.fromEntries(kt.map((Lt => [Lt, ht(tt[Lt], pt[Lt])])))
+    function zr(rr, Wr, or) {
+      return Object.fromEntries(Xr.map((mr => [mr, or(rr[mr], Wr[mr])])))
     }
 
-    function qt(tt) {
-      var pt;
-      const ht = (null !== (pt = tt.getAttribute("class")) && void 0 !== pt ? pt : "").trim().replace(/\s+/g, ".").slice(0, 40);
-      return `${tt.tagName.toLowerCase()}${ht?`.${ht}`:""}`
+    function Dr(rr) {
+      var Wr;
+      const or = (null !== (Wr = rr.getAttribute("class")) && void 0 !== Wr ? Wr : "").trim().replace(/\s+/g, ".").slice(0, 40);
+      return `${rr.tagName.toLowerCase()}${or?`.${or}`:""}`
     }
 
-    function ot(tt, pt) {
-      const ht = [];
-      for (let Lt = tt.parentElement; null !== Lt && ht.length < Gt; Lt = Lt.parentElement) {
-        const tt = pt(Lt);
-        "auto" !== tt && ht.push(`${tt} on ${qt(Lt)}`)
+    function pr(rr, Wr) {
+      const or = [];
+      for (let mr = rr.parentElement; null !== mr && or.length < Rr; mr = mr.parentElement) {
+        const rr = Wr(mr);
+        "auto" !== rr && or.push(`${rr} on ${Dr(mr)}`)
       }
-      return `${qt(tt)} touch-action ${pt(tt)}${ht.length>0?` (${ht.join(", ")})`:""}`
+      return `${Dr(rr)} touch-action ${Wr(rr)}${or.length>0?` (${or.join(", ")})`:""}`
     }
-    class It {
-      constructor(tt) {
-        this.deps = tt, this.last = void 0, this.low = void 0, this.high = void 0, this.innerScrolled = null, this.burstInGame = !1, this.burstTouch = null, this.lines = 0, this.capped = !1, this.burstStartMs = 0, this.lastEventMs = 0, this.timer = null, this.settle = () => {
-          const tt = this.deps.now(),
-            pt = tt - this.lastEventMs;
-          if (pt < At && tt - this.burstStartMs < bt) return void(this.timer = setTimeout(this.settle, At - pt));
+    class Kr {
+      constructor(rr) {
+        this.deps = rr, this.last = void 0, this.low = void 0, this.high = void 0, this.innerScrolled = null, this.burstInGame = !1, this.burstTouch = null, this.lines = 0, this.capped = !1, this.burstStartMs = 0, this.lastEventMs = 0, this.timer = null, this.settle = () => {
+          const rr = this.deps.now(),
+            Wr = rr - this.lastEventMs;
+          if (Wr < Vr && rr - this.burstStartMs < Zr) return void(this.timer = setTimeout(this.settle, Vr - Wr));
           this.timer = null;
-          const ht = this.deps.read(),
+          const or = this.deps.read(),
             {
-              last: Lt,
-              innerScrolled: Rt,
-              burstTouch: Gt
+              last: mr,
+              innerScrolled: xr,
+              burstTouch: Rr
             } = this,
-            et = it(this.low, ht, Math.min),
-            mt = it(this.high, ht, Math.max);
-          if (this.last = ht, this.low = ht, this.high = ht, this.innerScrolled = null, Ot = et, rt = mt, kt.every((tt => Ot[tt] === rt[tt])) || !this.burstInGame || !this.deps.inGame()) return;
-          var Ot, rt;
-          if (this.lines === Ut) return this.capped = !0, void this.deps.log(`further changes unlogged: ${Ut} lines logged`);
+            gr = zr(this.low, or, Math.min),
+            nr = zr(this.high, or, Math.max);
+          if (this.last = or, this.low = or, this.high = or, this.innerScrolled = null, Er = gr, Br = nr, Xr.every((rr => Er[rr] === Br[rr])) || !this.burstInGame || !this.deps.inGame()) return;
+          var Er, Br;
+          if (this.lines === dr) return this.capped = !0, void this.deps.log(`further changes unlogged: ${dr} lines logged`);
           this.lines++;
-          const ft = null === Gt ? "no touch yet" : `touch on ${Gt.text}, ${Math.round(this.burstStartMs-Gt.atMs)} ms before`,
-            ot = null === Rt ? "" : `; inner scroll ${qt(Rt)} scrollTop ${Tt(Rt.scrollTop,1)}`;
-          this.deps.log(`moved over ${Math.round(tt-this.burstStartMs)} ms; ${ft}${ot}: ${Kt(Lt,ht,et,mt)}`)
-        }, this.last = tt.read(), this.low = this.last, this.high = this.last, tt.log(`start: ${ft(this.last)}`)
+          const Nr = null === Rr ? "no touch yet" : `touch on ${Rr.text}, ${Math.round(this.burstStartMs-Rr.atMs)} ms before`,
+            pr = null === xr ? "" : `; inner scroll ${Dr(xr)} scrollTop ${Sr(xr.scrollTop,1)}`;
+          this.deps.log(`moved over ${Math.round(rr-this.burstStartMs)} ms; ${Nr}${pr}: ${Ur(mr,or,gr,nr)}`)
+        }, this.last = rr.read(), this.low = this.last, this.high = this.last, rr.log(`start: ${Nr(this.last)}`)
       }
       moved() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
         if (this.capped) return;
-        const pt = null === this.timer ? this.deps.lastTouch() : this.burstTouch;
-        if (null !== tt && (null === pt || !tt.contains(pt.target))) return;
-        const ht = this.deps.now();
-        this.lastEventMs = ht, null === this.timer && (this.burstStartMs = ht, this.burstInGame = this.deps.inGame(), this.burstTouch = pt, this.timer = setTimeout(this.settle, At));
-        const Lt = this.deps.read();
-        this.low = it(this.low, Lt, Math.min), this.high = it(this.high, Lt, Math.max), this.innerScrolled = null !== tt && void 0 !== tt ? tt : this.innerScrolled
+        const Wr = null === this.timer ? this.deps.lastTouch() : this.burstTouch;
+        if (null !== rr && (null === Wr || !rr.contains(Wr.target))) return;
+        const or = this.deps.now();
+        this.lastEventMs = or, null === this.timer && (this.burstStartMs = or, this.burstInGame = this.deps.inGame(), this.burstTouch = Wr, this.timer = setTimeout(this.settle, Vr));
+        const mr = this.deps.read();
+        this.low = zr(this.low, mr, Math.min), this.high = zr(this.high, mr, Math.max), this.innerScrolled = null !== rr && void 0 !== rr ? rr : this.innerScrolled
       }
     }
 
-    function Qt() {
-      let tt = null;
-      const pt = new It({
-        read: Ot,
-        inGame: () => "inGame" === Lt.b.get("gameState"),
-        lastTouch: () => tt,
-        log: tt => {
-          (0, Rt.j)("scroll", tt)
+    function Lr() {
+      let rr = null;
+      const Wr = new Kr({
+        read: Er,
+        inGame: () => "inGame" === mr.d.get("gameState"),
+        lastTouch: () => rr,
+        log: rr => {
+          (0, xr.k)("scroll", rr)
         },
         now: () => performance.now()
       });
-      document.addEventListener("touchstart", (pt => {
-        if (pt.target instanceof Element) {
-          const ht = ot(pt.target, (tt => getComputedStyle(tt).touchAction));
-          tt = {
-            target: pt.target,
-            text: ht,
+      document.addEventListener("touchstart", (Wr => {
+        if (Wr.target instanceof Element) {
+          const or = pr(Wr.target, (rr => getComputedStyle(rr).touchAction));
+          rr = {
+            target: Wr.target,
+            text: or,
             atMs: performance.now()
           }
         }
       }), {
         capture: !0,
         passive: !0
-      }), document.addEventListener("scroll", (tt => {
-        pt.moved(tt.target instanceof Element ? tt.target : null)
+      }), document.addEventListener("scroll", (rr => {
+        Wr.moved(rr.target instanceof Element ? rr.target : null)
       }), {
         capture: !0,
         passive: !0
       });
-      const ht = () => {
-        pt.moved()
+      const or = () => {
+        Wr.moved()
       };
-      window.addEventListener("resize", ht, {
+      window.addEventListener("resize", or, {
         passive: !0
-      }), window.visualViewport.addEventListener("scroll", ht, {
+      }), window.visualViewport.addEventListener("scroll", or, {
         passive: !0
-      }), window.visualViewport.addEventListener("resize", ht, {
+      }), window.visualViewport.addEventListener("resize", or, {
         passive: !0
       })
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const rr in modules) Object.freeze(modules[rr]);

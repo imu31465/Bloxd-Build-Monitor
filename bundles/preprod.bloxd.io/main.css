@@ -2387,6 +2387,18 @@ html {
   }
 }
 
+@media(orientation:landscape)and (min-height:441px) {
+  html.InGameScale {
+    --in-game-scale-width-units: 74;
+    --in-game-scale-height: calc(var(--hud-viewport-height)*var(--in-game-zoom, 1));
+    font-size: max(7px, min(var(--in-game-scale-height)/48, 100vw/var(--in-game-scale-width-units), 7px + var(--in-game-scale-height)/72))
+  }
+
+  html.InGameScale.InGameScaleTouch {
+    --in-game-scale-width-units: 80
+  }
+}
+
 @media(orientation:portrait) {
   html {
     font-size: 16px
@@ -8070,6 +8082,22 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   }
 }
 
+.FestiveKnitPackBackground {
+  background: conic-gradient(at .45em .45em, transparent 75%, #f5f7fa 0) .8em .8em/4em 3.2em, conic-gradient(at .45em .45em, transparent 75%, #f5f7fa 0) 2.8em 2.4em/4em 3.2em, #c13830;
+  inset: 0;
+  overflow: hidden;
+  position: absolute
+}
+
+.FestiveKnitPackBackground .FestiveKnitHem {
+  background: repeating-linear-gradient(90deg, #639f30 0 .4em, #558d26 .4em .8em);
+  bottom: 0;
+  height: min(16%, 3em);
+  left: 0;
+  position: absolute;
+  right: 0
+}
+
 .UpdateLogPopupOuter {
   z-index: 21
 }
@@ -9151,13 +9179,6 @@ html[data-app-covered] .WholeAppWrapper .DailyDropBubble .DailyDropBubbleBlock {
   transform: translate(.4rem, -50%);
   white-space: nowrap;
   z-index: 1
-}
-
-.Store .StoreSubscriptionTerms {
-  align-items: center;
-  display: flex;
-  flex-direction: column;
-  gap: .4rem
 }
 
 .StoreTopRow {
@@ -11421,24 +11442,6 @@ html[data-app-covered] .WholeAppWrapper .StoreCta .StoreCtaLabelPending:after {
   visibility: hidden
 }
 
-.CosmeticShopDetail .CosmeticShopDetailBody .CosmeticShopDetailPreviewArea .CosmeticShopDetailPreviewNo3d {
-  align-content: center;
-  box-sizing: border-box;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1rem;
-  height: 100%;
-  justify-content: center;
-  padding: 1rem;
-  width: 100%
-}
-
-.CosmeticShopDetail .CosmeticShopDetailBody .CosmeticShopDetailPreviewArea .CosmeticShopDetailPreviewNo3d img {
-  height: 8rem;
-  object-fit: contain;
-  width: 8rem
-}
-
 .CosmeticShopDetail .CosmeticShopDetailBody .CosmeticShopDetailPreviewArea .CosmeticShopDetailPreviewStill {
   background-position: center 87.2%;
   background-repeat: no-repeat;
@@ -12307,7 +12310,7 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundles .PremiumCurrency
 
 .PremiumCurrencyBundle {
   --pileGlow: rgba(243, 138, 182, .18);
-  --rays: url("data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%27-71 -71 142 142%27><defs><radialGradient id=%27l%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%27100%27><stop offset=%27.15%27 stop-color=%27rgb%28124,131,251%29%27 stop-opacity=%270.35%27/><stop offset=%27.7%27 stop-color=%27rgb%28124,131,251%29%27 stop-opacity=%270%27/></radialGradient><radialGradient id=%27d%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%27100%27><stop offset=%27.15%27 stop-color=%27rgb%2834,42,159%29%27 stop-opacity=%270.2%27/><stop offset=%27.7%27 stop-color=%27rgb%2834,42,159%29%27 stop-opacity=%270%27/></radialGradient><g id=%27w%27><path fill=%27url%28%23l%29%27 d=%27M0 0L0 -71L18.38 -68.58Z%27/><path fill=%27url%28%23d%29%27 d=%27M0 0L18.38 -68.58L35.5 -61.49Z%27/></g></defs><use href=%27%23w%27/><use href=%27%23w%27 transform=%27rotate%2830%29%27/><use href=%27%23w%27 transform=%27rotate%2860%29%27/><use href=%27%23w%27 transform=%27rotate%2890%29%27/><use href=%27%23w%27 transform=%27rotate%28120%29%27/><use href=%27%23w%27 transform=%27rotate%28150%29%27/><use href=%27%23w%27 transform=%27rotate%28180%29%27/><use href=%27%23w%27 transform=%27rotate%28210%29%27/><use href=%27%23w%27 transform=%27rotate%28240%29%27/><use href=%27%23w%27 transform=%27rotate%28270%29%27/><use href=%27%23w%27 transform=%27rotate%28300%29%27/><use href=%27%23w%27 transform=%27rotate%28330%29%27/></svg>");
+  --rays: url("data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%27-71 -71 142 142%27><defs><radialGradient id=%27f1%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%2770%27><stop offset=%270.2143%27 stop-color=%27rgb%28124,131,251%29%27 stop-opacity=%270.35%27/><stop offset=%271%27 stop-color=%27rgb%28124,131,251%29%27 stop-opacity=%270%27/></radialGradient><radialGradient id=%27f2%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%2770%27><stop offset=%270.2143%27 stop-color=%27rgb%2834,42,159%29%27 stop-opacity=%270.2%27/><stop offset=%271%27 stop-color=%27rgb%2834,42,159%29%27 stop-opacity=%270%27/></radialGradient><g id=%27w%27><path fill=%27url%28%23f1%29%27 d=%27M0 0L0 -70.6L18.27 -68.2Z%27/><path fill=%27url%28%23f2%29%27 d=%27M0 0L18.27 -68.2L35.3 -61.14Z%27/></g></defs><use href=%27%23w%27/><use href=%27%23w%27 transform=%27rotate%2830%29%27/><use href=%27%23w%27 transform=%27rotate%2860%29%27/><use href=%27%23w%27 transform=%27rotate%2890%29%27/><use href=%27%23w%27 transform=%27rotate%28120%29%27/><use href=%27%23w%27 transform=%27rotate%28150%29%27/><use href=%27%23w%27 transform=%27rotate%28180%29%27/><use href=%27%23w%27 transform=%27rotate%28210%29%27/><use href=%27%23w%27 transform=%27rotate%28240%29%27/><use href=%27%23w%27 transform=%27rotate%28270%29%27/><use href=%27%23w%27 transform=%27rotate%28300%29%27/><use href=%27%23w%27 transform=%27rotate%28330%29%27/></svg>");
   --rayTurn: 60s;
   align-items: center;
   background: radial-gradient(circle at 50% 52%, #545efa, #463bd9 45%, #222a9f);
@@ -12414,14 +12417,14 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundles .PremiumCurrency
 .PremiumCurrencyBundle.PremiumCurrencyBundleTier3,
 .PremiumCurrencyBundle.PremiumCurrencyBundleTier4 {
   --pileGlow: rgba(243, 138, 182, .28);
-  --rays: url("data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%27-71 -71 142 142%27><defs><radialGradient id=%27l%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%27100%27><stop offset=%27.15%27 stop-color=%27rgb%28143,150,252%29%27 stop-opacity=%270.45%27/><stop offset=%27.7%27 stop-color=%27rgb%28143,150,252%29%27 stop-opacity=%270%27/></radialGradient><radialGradient id=%27d%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%27100%27><stop offset=%27.15%27 stop-color=%27rgb%2834,42,159%29%27 stop-opacity=%270.25%27/><stop offset=%27.7%27 stop-color=%27rgb%2834,42,159%29%27 stop-opacity=%270%27/></radialGradient><g id=%27w%27><path fill=%27url%28%23l%29%27 d=%27M0 0L0 -71L12.33 -69.92Z%27/><path fill=%27url%28%23d%29%27 d=%27M0 0L12.33 -69.92L24.28 -66.72Z%27/></g></defs><use href=%27%23w%27/><use href=%27%23w%27 transform=%27rotate%2820%29%27/><use href=%27%23w%27 transform=%27rotate%2840%29%27/><use href=%27%23w%27 transform=%27rotate%2860%29%27/><use href=%27%23w%27 transform=%27rotate%2880%29%27/><use href=%27%23w%27 transform=%27rotate%28100%29%27/><use href=%27%23w%27 transform=%27rotate%28120%29%27/><use href=%27%23w%27 transform=%27rotate%28140%29%27/><use href=%27%23w%27 transform=%27rotate%28160%29%27/><use href=%27%23w%27 transform=%27rotate%28180%29%27/><use href=%27%23w%27 transform=%27rotate%28200%29%27/><use href=%27%23w%27 transform=%27rotate%28220%29%27/><use href=%27%23w%27 transform=%27rotate%28240%29%27/><use href=%27%23w%27 transform=%27rotate%28260%29%27/><use href=%27%23w%27 transform=%27rotate%28280%29%27/><use href=%27%23w%27 transform=%27rotate%28300%29%27/><use href=%27%23w%27 transform=%27rotate%28320%29%27/><use href=%27%23w%27 transform=%27rotate%28340%29%27/></svg>");
+  --rays: url("data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%27-71 -71 142 142%27><defs><radialGradient id=%27f1%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%2770%27><stop offset=%270.2143%27 stop-color=%27rgb%28143,150,252%29%27 stop-opacity=%270.45%27/><stop offset=%271%27 stop-color=%27rgb%28143,150,252%29%27 stop-opacity=%270%27/></radialGradient><radialGradient id=%27f2%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%2770%27><stop offset=%270.2143%27 stop-color=%27rgb%2834,42,159%29%27 stop-opacity=%270.25%27/><stop offset=%271%27 stop-color=%27rgb%2834,42,159%29%27 stop-opacity=%270%27/></radialGradient><g id=%27w%27><path fill=%27url%28%23f1%29%27 d=%27M0 0L0 -70.27L12.2 -69.2Z%27/><path fill=%27url%28%23f2%29%27 d=%27M0 0L12.2 -69.2L24.03 -66.03Z%27/></g></defs><use href=%27%23w%27/><use href=%27%23w%27 transform=%27rotate%2820%29%27/><use href=%27%23w%27 transform=%27rotate%2840%29%27/><use href=%27%23w%27 transform=%27rotate%2860%29%27/><use href=%27%23w%27 transform=%27rotate%2880%29%27/><use href=%27%23w%27 transform=%27rotate%28100%29%27/><use href=%27%23w%27 transform=%27rotate%28120%29%27/><use href=%27%23w%27 transform=%27rotate%28140%29%27/><use href=%27%23w%27 transform=%27rotate%28160%29%27/><use href=%27%23w%27 transform=%27rotate%28180%29%27/><use href=%27%23w%27 transform=%27rotate%28200%29%27/><use href=%27%23w%27 transform=%27rotate%28220%29%27/><use href=%27%23w%27 transform=%27rotate%28240%29%27/><use href=%27%23w%27 transform=%27rotate%28260%29%27/><use href=%27%23w%27 transform=%27rotate%28280%29%27/><use href=%27%23w%27 transform=%27rotate%28300%29%27/><use href=%27%23w%27 transform=%27rotate%28320%29%27/><use href=%27%23w%27 transform=%27rotate%28340%29%27/></svg>");
   --rayTurn: 40s
 }
 
 .PremiumCurrencyBundle.PremiumCurrencyBundleTier5,
 .PremiumCurrencyBundle.PremiumCurrencyBundleTier6 {
   --pileGlow: rgba(243, 138, 182, .4);
-  --rays: url("data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%27-71 -71 142 142%27><defs><radialGradient id=%27l%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%27100%27><stop offset=%27.15%27 stop-color=%27rgb%28255,185,20%29%27 stop-opacity=%270.3%27/><stop offset=%27.7%27 stop-color=%27rgb%28255,185,20%29%27 stop-opacity=%270%27/></radialGradient><radialGradient id=%27d%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%27100%27><stop offset=%27.15%27 stop-color=%27rgb%2834,42,159%29%27 stop-opacity=%270.25%27/><stop offset=%27.7%27 stop-color=%27rgb%2834,42,159%29%27 stop-opacity=%270%27/></radialGradient><g id=%27w%27><path fill=%27url%28%23l%29%27 d=%27M0 0L0 -71L9.27 -70.39Z%27/><path fill=%27url%28%23d%29%27 d=%27M0 0L9.27 -70.39L18.38 -68.58Z%27/></g></defs><use href=%27%23w%27/><use href=%27%23w%27 transform=%27rotate%2815%29%27/><use href=%27%23w%27 transform=%27rotate%2830%29%27/><use href=%27%23w%27 transform=%27rotate%2845%29%27/><use href=%27%23w%27 transform=%27rotate%2860%29%27/><use href=%27%23w%27 transform=%27rotate%2875%29%27/><use href=%27%23w%27 transform=%27rotate%2890%29%27/><use href=%27%23w%27 transform=%27rotate%28105%29%27/><use href=%27%23w%27 transform=%27rotate%28120%29%27/><use href=%27%23w%27 transform=%27rotate%28135%29%27/><use href=%27%23w%27 transform=%27rotate%28150%29%27/><use href=%27%23w%27 transform=%27rotate%28165%29%27/><use href=%27%23w%27 transform=%27rotate%28180%29%27/><use href=%27%23w%27 transform=%27rotate%28195%29%27/><use href=%27%23w%27 transform=%27rotate%28210%29%27/><use href=%27%23w%27 transform=%27rotate%28225%29%27/><use href=%27%23w%27 transform=%27rotate%28240%29%27/><use href=%27%23w%27 transform=%27rotate%28255%29%27/><use href=%27%23w%27 transform=%27rotate%28270%29%27/><use href=%27%23w%27 transform=%27rotate%28285%29%27/><use href=%27%23w%27 transform=%27rotate%28300%29%27/><use href=%27%23w%27 transform=%27rotate%28315%29%27/><use href=%27%23w%27 transform=%27rotate%28330%29%27/><use href=%27%23w%27 transform=%27rotate%28345%29%27/></svg>");
+  --rays: url("data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%27-71 -71 142 142%27><defs><radialGradient id=%27f1%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%2770%27><stop offset=%270.2143%27 stop-color=%27rgb%28255,185,20%29%27 stop-opacity=%270.3%27/><stop offset=%271%27 stop-color=%27rgb%28255,185,20%29%27 stop-opacity=%270%27/></radialGradient><radialGradient id=%27f2%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%2770%27><stop offset=%270.2143%27 stop-color=%27rgb%2834,42,159%29%27 stop-opacity=%270.25%27/><stop offset=%271%27 stop-color=%27rgb%2834,42,159%29%27 stop-opacity=%270%27/></radialGradient><g id=%27w%27><path fill=%27url%28%23f1%29%27 d=%27M0 0L0 -70.15L9.16 -69.55Z%27/><path fill=%27url%28%23f2%29%27 d=%27M0 0L9.16 -69.55L18.16 -67.76Z%27/></g></defs><use href=%27%23w%27/><use href=%27%23w%27 transform=%27rotate%2815%29%27/><use href=%27%23w%27 transform=%27rotate%2830%29%27/><use href=%27%23w%27 transform=%27rotate%2845%29%27/><use href=%27%23w%27 transform=%27rotate%2860%29%27/><use href=%27%23w%27 transform=%27rotate%2875%29%27/><use href=%27%23w%27 transform=%27rotate%2890%29%27/><use href=%27%23w%27 transform=%27rotate%28105%29%27/><use href=%27%23w%27 transform=%27rotate%28120%29%27/><use href=%27%23w%27 transform=%27rotate%28135%29%27/><use href=%27%23w%27 transform=%27rotate%28150%29%27/><use href=%27%23w%27 transform=%27rotate%28165%29%27/><use href=%27%23w%27 transform=%27rotate%28180%29%27/><use href=%27%23w%27 transform=%27rotate%28195%29%27/><use href=%27%23w%27 transform=%27rotate%28210%29%27/><use href=%27%23w%27 transform=%27rotate%28225%29%27/><use href=%27%23w%27 transform=%27rotate%28240%29%27/><use href=%27%23w%27 transform=%27rotate%28255%29%27/><use href=%27%23w%27 transform=%27rotate%28270%29%27/><use href=%27%23w%27 transform=%27rotate%28285%29%27/><use href=%27%23w%27 transform=%27rotate%28300%29%27/><use href=%27%23w%27 transform=%27rotate%28315%29%27/><use href=%27%23w%27 transform=%27rotate%28330%29%27/><use href=%27%23w%27 transform=%27rotate%28345%29%27/></svg>");
   --rayTurn: 25s
 }
 
@@ -14015,42 +14018,6 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundles .PremiumCurrency
   display: block
 }
 
-.StoreSubscriptionTermsLinks {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1.5rem;
-  justify-content: center
-}
-
-.StoreSubscriptionTermsLinks a {
-  color: #85baff;
-  position: relative
-}
-
-@media(pointer:coarse) {
-  .StoreSubscriptionTermsLinks a:before {
-    content: "";
-    inset: min(0px, (100% - 44px)/2) max(1.5rem/-2, min(0px, (100% - 44px)/2)) min(0px, (100% - 44px)/2);
-    position: absolute
-  }
-}
-
-@media(hover:hover) {
-  .StoreSubscriptionTermsLinks a:hover {
-    color: #f2f2f2
-  }
-}
-
-.StoreSubscriptionTermsLinks a.pad-focused {
-  color: #f2f2f2
-}
-
-@media(hover:none) {
-  .StoreSubscriptionTermsLinks a:active {
-    color: #f2f2f2
-  }
-}
-
 @media(orientation:portrait)and (max-width:600px) {
   .MiddleScreenPopupBackground .MiddleScreenPopup.AppLegalDocumentPopup {
     box-sizing: border-box;
@@ -14070,6 +14037,65 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundles .PremiumCurrency
 
 .MiddleScreenPopupBackground .MiddleScreenPopup.AppLegalDocumentPopup .AppLegalDocument table {
   font-size: .8em
+}
+
+.StoreSubscriptionTerms {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: .4rem;
+  text-align: center
+}
+
+.StoreSubscriptionTerms .HyperRankTilePerks {
+  grid-template-columns: repeat(2, minmax(0, max-content))
+}
+
+.StoreSubscriptionTerms .HyperRankTilePerks li {
+  text-align: start;
+  white-space: normal
+}
+
+.StoreSubscriptionTerms .StoreSubscriptionTermsLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem 1.5rem;
+  justify-content: center
+}
+
+@media(pointer:coarse) {
+  .StoreSubscriptionTerms .StoreSubscriptionTermsLinks {
+    row-gap: max(.4rem, 44px - 1.2em)
+  }
+}
+
+.StoreSubscriptionTerms .StoreSubscriptionTermsLinks a {
+  color: #85baff;
+  position: relative
+}
+
+@media(pointer:coarse) {
+  .StoreSubscriptionTerms .StoreSubscriptionTermsLinks a:before {
+    content: "";
+    inset: min(0px, (100% - 44px)/2) max(1.5rem/-2, min(0px, (100% - 44px)/2)) min(0px, (100% - 44px)/2);
+    position: absolute
+  }
+}
+
+@media(hover:hover) {
+  .StoreSubscriptionTerms .StoreSubscriptionTermsLinks a:hover {
+    color: #f2f2f2
+  }
+}
+
+.StoreSubscriptionTerms .StoreSubscriptionTermsLinks a.pad-focused {
+  color: #f2f2f2
+}
+
+@media(hover:none) {
+  .StoreSubscriptionTerms .StoreSubscriptionTermsLinks a:active {
+    color: #f2f2f2
+  }
 }
 
 .PremiumCurrencyPurchase .PremiumCurrencyPurchaseIcon.SeasonPassSkipCardIcon {
@@ -15007,11 +15033,28 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundles .PremiumCurrency
   justify-content: center
 }
 
+.PlayWithFriendsButtonWithQr {
+  align-items: center;
+  display: flex;
+  gap: 8px;
+  min-width: 0
+}
+
+.PlayWithFriendsButtonWithQr .PlayWithFriendsButton {
+  flex: 1 1 auto;
+  min-width: 0
+}
+
 .MiddleScreenPopup.PartyJoinSheetPopup {
   box-sizing: border-box;
   max-height: calc(100vh - 2rem);
   max-height: calc(100dvh - 2rem);
   overflow-y: auto
+}
+
+.MiddleScreenPopupBackground.AboveKeyboard .MiddleScreenPopup.PartyJoinSheetPopup {
+  margin-block: max(var(--notchTop), 8px) 8px;
+  max-height: calc(100% - max(var(--notchTop), 8px) - 8px)
 }
 
 .InputGenericPopup.PartyJoinSheet {
@@ -15033,15 +15076,17 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundles .PremiumCurrency
 }
 
 .InputGenericPopup.PartyJoinSheet .PartyJoinSheetField .PartyCodeInputField {
+  box-sizing: border-box;
   font-size: 2.4rem;
-  height: 3.6rem;
+  height: max(3.6rem, 44px);
   letter-spacing: .3em;
-  min-height: 44px
+  width: 28rem
 }
 
-.InputGenericPopup.PartyJoinSheet .PartyJoinSheetField .PartyCodeInputField::placeholder {
+.InputGenericPopup.PartyJoinSheet .PartyJoinSheetField .PartyCodeInputField:placeholder-shown {
   font-size: 1.4rem;
-  letter-spacing: normal
+  letter-spacing: normal;
+  padding-bottom: .25em
 }
 
 .InputGenericPopup.PartyJoinSheet .PartyJoinSheetField .PartyCodeInputPaste {
@@ -15050,14 +15095,9 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundles .PremiumCurrency
 }
 
 .InputGenericPopup.PartyJoinSheet .PartyJoinSheetJoin {
-  font-size: 1.6rem
-}
-
-.InputGenericPopup.PartyJoinSheet .PartyJoinSheetJoin .ButtonBody {
-  align-items: center;
-  display: flex;
-  justify-content: center;
-  min-height: 44px
+  box-sizing: border-box;
+  font-size: 1.6rem;
+  min-height: max(3.6rem, 44px)
 }
 
 .InputGenericPopup.PartyJoinSheet .PartyJoinSheetCreate,
@@ -15296,6 +15336,11 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundles .PremiumCurrency
 .PartyBar .PartyInformation .PartyInformationHeader .CopyPartyCodeTooltip {
   text-align: center;
   width: 9rem
+}
+
+.PartyBar .PartyInformation .PartyInformationHeader .PartyQrButtonBesideCode {
+  margin-bottom: max(0px, 8px - .6rem);
+  margin-left: max(0px, 8px - .5rem)
 }
 
 .PartyBar .PartyInformation .PartyInformationHeader .LeavePartyButton {
@@ -15646,6 +15691,18 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundles .PremiumCurrency
   -webkit-user-select: all;
   user-select: all;
   width: 100%
+}
+
+.ExitButton.PartyQrButtonBesideCode {
+  flex-shrink: 0
+}
+
+@media(pointer:coarse) {
+  .ExitButton.PartyQrButtonBesideCode .NewButton {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
 }
 
 .PlayWithFriendsPeople {
@@ -19304,13 +19361,6 @@ html[data-app-covered=skipped] .WholeAppWrapper {
   visibility: visible
 }
 
-.LoadingCharacters .LoadingFigure .LoadingFigureModel .CharCustomisationPreviewCanvas {
-  display: block;
-  height: 100%;
-  outline: none;
-  width: 100%
-}
-
 .LoadingCharacters .LoadingFigure .LoadingFigureOverHead {
   align-items: center;
   display: flex;
@@ -20963,7 +21013,7 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
 }
 
 .NotificationToasts.NotificationToasts-inGame {
-  margin-top: .6rem;
+  margin-top: var(--clientGameToastsOffset, .6rem);
   z-index: 1
 }
 
@@ -21399,6 +21449,12 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
   to {
     transform: scaleX(0)
   }
+}
+
+.SuperRankEndsPopup .SuperRankEndsPopupPerks {
+  margin: 8px 0;
+  padding-left: 20px;
+  text-align: left
 }
 
 .PromptGenericPopup.BrowserTipPopup {
@@ -25167,7 +25223,7 @@ html[data-app-covered] .WholeAppWrapper .YoutubeHomepageSection .YoutubeTile.You
   --tileWidth: calc(var(--personWidth)*0.8);
   --stageBase: 8.5rem;
   --stageHeight: var(--stageBase);
-  --raysColour: hsla(42, 96%, 72%, .36);
+  --spinningRays: url("data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%27-100 -100 200 200%27><defs><radialGradient id=%27f1%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%27100%27><stop offset=%270.15%27 stop-color=%27rgb%28252,211,115%29%27 stop-opacity=%270.36%27/><stop offset=%271%27 stop-color=%27rgb%28252,211,115%29%27 stop-opacity=%270%27/></radialGradient><g id=%27w%27><path fill=%27url%28%23f1%29%27 d=%27M0 0L0 -100.31L15.69 -99.07Z%27/></g></defs><use href=%27%23w%27/><use href=%27%23w%27 transform=%27rotate%2830%29%27/><use href=%27%23w%27 transform=%27rotate%2860%29%27/><use href=%27%23w%27 transform=%27rotate%2890%29%27/><use href=%27%23w%27 transform=%27rotate%28120%29%27/><use href=%27%23w%27 transform=%27rotate%28150%29%27/><use href=%27%23w%27 transform=%27rotate%28180%29%27/><use href=%27%23w%27 transform=%27rotate%28210%29%27/><use href=%27%23w%27 transform=%27rotate%28240%29%27/><use href=%27%23w%27 transform=%27rotate%28270%29%27/><use href=%27%23w%27 transform=%27rotate%28300%29%27/><use href=%27%23w%27 transform=%27rotate%28330%29%27/></svg>");
   align-items: stretch;
   align-self: stretch;
   box-sizing: border-box;
@@ -25249,6 +25305,7 @@ html[data-app-covered] .WholeAppWrapper .YoutubeHomepageSection .YoutubeTile.You
 }
 
 .PartyStrip .PartyStripCrew .PartyStripLeaderRays {
+  contain: layout;
   grid-area: 1/1/2/2;
   pointer-events: none;
   position: relative
@@ -25256,17 +25313,15 @@ html[data-app-covered] .WholeAppWrapper .YoutubeHomepageSection .YoutubeTile.You
 
 .PartyStrip .PartyStripCrew .PartyStripLeaderRays .PartyStripRays {
   aspect-ratio: 1;
-  background: repeating-conic-gradient(var(--raysColour) 0deg 9deg, transparent 9deg 30deg);
+  background: var(--spinningRays) center/100% 100%;
   left: 50%;
-  -webkit-mask-image: radial-gradient(closest-side, #000 15%, transparent);
-  mask-image: radial-gradient(closest-side, #000 15%, transparent);
   position: absolute;
   top: 55%;
   translate: -50% -50%;
   width: 190%
 }
 
-@media(prefers-reduced-motion:no-preference) {
+@media(prefers-reduced-motion:no-preference)and (pointer:fine) {
   .PartyStrip .PartyStripCrew .PartyStripLeaderRays .PartyStripRays {
     animation-duration: 40s;
     animation-iteration-count: infinite;
@@ -25495,17 +25550,15 @@ html[data-app-covered] .WholeAppWrapper .YoutubeHomepageSection .YoutubeTile.You
 
 .PartyStrip .PartyStripCrew .PartyStripPerson.PartyStripLeader .PartyStripCover .PartyStripRays {
   aspect-ratio: 1;
-  background: repeating-conic-gradient(var(--raysColour) 0deg 9deg, transparent 9deg 30deg);
+  background: var(--spinningRays) center/100% 100%;
   left: 50%;
-  -webkit-mask-image: radial-gradient(closest-side, #000 15%, transparent);
-  mask-image: radial-gradient(closest-side, #000 15%, transparent);
   position: absolute;
   top: calc(var(--stageHeight)*.55);
   translate: -50% -50%;
   width: 190%
 }
 
-@media(prefers-reduced-motion:no-preference) {
+@media(prefers-reduced-motion:no-preference)and (pointer:fine) {
   .PartyStrip .PartyStripCrew .PartyStripPerson.PartyStripLeader .PartyStripCover .PartyStripRays {
     animation-duration: 40s;
     animation-iteration-count: infinite;

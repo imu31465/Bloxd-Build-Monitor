@@ -1,13 +1,17 @@
 # WASM module: `bloxd_wasm_shader_pack_bg`
 
-> environment **preprod.bloxd.io** · build `8wx45.6e265ffb` · analyzed 2026-12-10T00:50:08+09:00
-> source: https://preprod.bloxd.io/static/media/bloxd_wasm_shader_pack_bg.397256a862125f854f58.wasm
-> 355,084 bytes (346.8 KB) · sha256 `abea048b51e02784…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
+> environment **preprod.bloxd.io** · build `u5xdw.1043d2f9` · analyzed 2026-12-11T01:35:04+09:00
+> source: https://preprod.bloxd.io/static/media/bloxd_wasm_shader_pack_bg.84f46878ed5a3ef1f8ff.wasm
+> 354,964 bytes (346.6 KB) · sha256 `7257f78d4d2bf723…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
 
 ## Changes since the previous archived build
 
-- name-section module id `47ef78d7d1e3f72d.1237` → `da6df33a4b039cff.1237` (numeric version suffix unchanged — same module version, re-randomized prefix)
+- size 355,084 → 354,964 bytes (-120)
+- data bytes 60,838 → 60,718
+- name-section module id `da6df33a4b039cff.1237` → `eea78d1a8a5966f3.1237` (numeric version suffix unchanged — same module version, re-randomized prefix)
 - export identifiers rotated by the obfuscator: 1/30 names kept (identifier names are randomly assigned per build; compare signatures instead)
+- new embedded strings: `BloxdSkyInThe Earth sky's colour at sky.position, as the eng`; `Like bloxdShadow, but at a point between the camera (t = 0) `; `The sky's colour in a direction, e.g. for reflections: what `
+- removed embedded strings: `BloxdSkyInThe Earth sky's colour at sky.position, as the eng`; `Like bloxdShadow, but at a point between the camera (t = 0) `; `The sky's colour in a direction, e.g. for reflections: what `
 
 ## Overview
 
@@ -18,10 +22,10 @@
 | Code bytes (function bodies) | 291,458 (284.6 KB) |
 | Total local variables | 2,085 |
 | Instructions (scanable bodies) | 143,402 |
-| Data segments / bytes | 128 / 60,838 |
+| Data segments / bytes | 128 / 60,718 |
 | Element segments / entries | 1 / 94 |
 | Memories / tables / globals | 1 / 1 / 3 |
-| name-section module id | `da6df33a4b039cff.1237` |
+| name-section module id | `eea78d1a8a5966f3.1237` |
 | Sections | 12 |
 
 ## Sections
@@ -38,7 +42,7 @@
 | 9 | element | 191 | 1 |
 | 12 | datacount | 2 | — |
 | 10 | code | 291,921 | 276 |
-| 11 | data | 61,891 | 128 |
+| 11 | data | 61,771 | 128 |
 | 0 | custom:name | 29 | — |
 
 ## Types
@@ -51,16 +55,16 @@
 
 | # | module.name | kind | type |
 |---:|---|---|---|
-| 0 | `Z0WN.cIr1` | func | `(i32 i32) -> ()` |
-| 1 | `Z0WN.RDqk` | func | `(i32) -> ()` |
-| 2 | `Z0WN.bNgb` | func | `(i32) -> (i32)` |
-| 3 | `Z0WN.Lxak` | func | `(i32 i32) -> (f64)` |
-| 4 | `Z0WN.cJTX` | func | `(i32 i32) -> ()` |
-| 5 | `Z0WN.EM6Y` | func | `(i32) -> (i32)` |
-| 6 | `Z0WN.u65z` | func | `(i32 i32) -> (i32)` |
-| 7 | `Z0WN.CMSo` | func | `(i32) -> (i32)` |
-| 8 | `Z0WN.Xmci` | func | `(i32 i32) -> ()` |
-| 9 | `Z0WN.I1zH` | func | `(i32 i32) -> (i32)` |
+| 0 | `Vp8s.wlFC` | func | `(i32 i32) -> ()` |
+| 1 | `Vp8s.d7e2` | func | `(i32) -> ()` |
+| 2 | `Vp8s.kLSP` | func | `(i32) -> (i32)` |
+| 3 | `Vp8s.oozf` | func | `(i32 i32) -> (f64)` |
+| 4 | `Vp8s.lkE8` | func | `(i32 i32) -> ()` |
+| 5 | `Vp8s.MMXY` | func | `(i32) -> (i32)` |
+| 6 | `Vp8s.WVHC` | func | `(i32 i32) -> (i32)` |
+| 7 | `Vp8s.vpl8` | func | `(i32) -> (i32)` |
+| 8 | `Vp8s.cjLE` | func | `(i32 i32) -> ()` |
+| 9 | `Vp8s.KEqZ` | func | `(i32 i32) -> (i32)` |
 
 ## Exports
 
@@ -68,36 +72,36 @@
 
 | name | kind | index | type |
 |---|---|---:|---|
-| `BSIf` | func | 237 | `() -> (i32 i32)` |
-| `uO6s` | func | 256 | `(i32 i32 i32) -> ()` |
-| `foLN` | func | 232 | `(i32) -> (i32 i32)` |
-| `zLtJ` | func | 226 | `(i32) -> (i32 i32)` |
-| `bqjB` | func | 239 | `() -> (i32 i32)` |
-| `Vge3` | func | 240 | `() -> (i32 i32)` |
-| `Zu1a` | func | 231 | `(i32) -> (i32 i32)` |
-| `uTIc` | func | 201 | `(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32 i32)` |
-| `EPHd` | func | 204 | `(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32 i32 i32)` |
-| `PzMk` | func | 234 | `(i32) -> (i32 i32)` |
-| `Fp6H` | func | 281 | `() -> ()` |
-| `e9A0` | func | 229 | `(i32) -> (i32 i32)` |
-| `zZ1J` | func | 228 | `(i32) -> (i32 i32)` |
-| `H8hQ` | func | 219 | `(i32) -> (i32 i32 i32 i32)` |
-| `uK4u` | func | 230 | `(i32) -> (i32 i32)` |
-| `ucf6` | global | 2 | `` |
-| `bd1m` | func | 213 | `(i32 i32 i32 i32) -> (i32)` |
-| `xMhA` | func | 220 | `(i32) -> (i32 i32 i32 i32)` |
-| `OMJ6` | func | 281 | `() -> ()` |
-| `WdEj` | func | 284 | `() -> (i32)` |
-| `zVpX` | func | 235 | `(i32) -> (i32 i32)` |
-| `J5TQ` | func | 238 | `() -> (i32 i32)` |
-| `hS2z` | func | 156 | `(i32 i32) -> ()` |
-| `Lwsu` | func | 233 | `(i32) -> (i32 i32)` |
-| `TvDs` | func | 209 | `(i32 i32 f64 f64 i32 i32) -> (i32 i32 i32 i32)` |
-| `Wn98` | func | 227 | `(i32) -> (i32 i32)` |
-| `lpfl` | func | 212 | `(i32 i32 i32 i32) -> (i32 i32 i32 i32)` |
-| `TEmQ` | global | 1 | `` |
-| `eBlT` | func | 211 | `(i32 i32) -> (i32)` |
+| `R8vd` | func | 235 | `(i32) -> (i32 i32)` |
+| `diOQ` | func | 229 | `(i32) -> (i32 i32)` |
+| `Fo1a` | func | 231 | `(i32) -> (i32 i32)` |
+| `sLjC` | func | 156 | `(i32 i32) -> ()` |
+| `yc0V` | func | 256 | `(i32 i32 i32) -> ()` |
+| `XKL4` | func | 226 | `(i32) -> (i32 i32)` |
+| `oZAc` | global | 2 | `` |
+| `JcCY` | func | 219 | `(i32) -> (i32 i32 i32 i32)` |
+| `bXVL` | func | 234 | `(i32) -> (i32 i32)` |
+| `tGCX` | func | 212 | `(i32 i32 i32 i32) -> (i32 i32 i32 i32)` |
+| `xcRS` | func | 230 | `(i32) -> (i32 i32)` |
+| `vI94` | func | 281 | `() -> ()` |
+| `UL4w` | func | 281 | `() -> ()` |
+| `HmQc` | func | 238 | `() -> (i32 i32)` |
+| `MHYV` | func | 201 | `(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32 i32)` |
+| `VcSw` | func | 211 | `(i32 i32) -> (i32)` |
+| `JR6B` | func | 233 | `(i32) -> (i32 i32)` |
+| `ewQa` | func | 239 | `() -> (i32 i32)` |
+| `MbzW` | func | 232 | `(i32) -> (i32 i32)` |
+| `ezwe` | func | 240 | `() -> (i32 i32)` |
+| `MgeB` | global | 1 | `` |
+| `BeI3` | func | 284 | `() -> (i32)` |
+| `qAu7` | func | 213 | `(i32 i32 i32 i32) -> (i32)` |
+| `cGqU` | func | 227 | `(i32) -> (i32 i32)` |
+| `qTLO` | func | 204 | `(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32 i32 i32)` |
 | `memory` | memory | 0 | `` |
+| `AyHp` | func | 228 | `(i32) -> (i32 i32)` |
+| `oZMW` | func | 209 | `(i32 i32 f64 f64 i32 i32) -> (i32 i32 i32 i32)` |
+| `xlSp` | func | 237 | `() -> (i32 i32)` |
+| `H4tX` | func | 220 | `(i32) -> (i32 i32 i32 i32)` |
 
 > Note: export identifiers in Bloxd wasm builds are randomly re-assigned each build; use signatures and counts for comparisons.
 
@@ -105,7 +109,7 @@
 
 - memory 0: min 18 pages · max ∞ · shared=False
 - table 0: funcref · min 95 · max 95
-- globals: 3 (1 mutable); sample: `i32` = i32.const 1048576, `i32` = i32.const 1113792, `i32` = i32.const 1114372
+- globals: 3 (1 mutable); sample: `i32` = i32.const 1048576, `i32` = i32.const 1113664, `i32` = i32.const 1114244
 
 ## Functions
 
@@ -170,21 +174,21 @@ Largest functions:
 Each textureId has a name: bloxdTextureId followed by its texture pack filename, e.g. bloxdTextureIdGrassTop for grass_top.png. For animated textures,skip the frame number, e.g. bloxdTextureIdLava for
 terrainmodelsundefinedDefined for liquids, enabling bloxdOpaqueBehind().Defined for liquids and non-strict games.Defined in strict games, which enforce visibility.bloxdFragmentBlockPositionbloxdShadow
 A line starting with # must be #define, #ifdef, #ifndef, #else or #endif.defineifdefifndefelseendifThis #ifdef or #ifndef already has an #else.#define takes only a flag name; values use const.Names st
-The sky's colour in a direction, e.g. for reflections: what bloxdSkyLightreturns, or the skybox's in games with one. It has the Earth sky's small sundisc, but not the sun, moon, stars or fog drawn ove
+The sky's colour in a direction, e.g. for reflections: what bloxdSkyLightreturns, or the skybox's in games with one. It has the Earth sky's small sundisc, but not the fog or the day/night cycle's star
 pack_var<private> bloxdValidationP: vec4f;    let p = bloxdValidationP;@vertexfn bloxdValidateVertex(@builtin(vertex_index) i: u32) -> @builtin(position) vec4f {    let p = vec4f(f32(i));    return ve
 mixsmoothstepreflectrefractfaceForwardtransposedeterminantquantizeToF16modffrexpldexpextractBitsinsertBitsbitcastpack4x8snormpack4x8unormpack2x16snormpack2x16unormpack2x16floatpack4xI8pack4xU8pack4xI8
 @compute @workgroup_size(1)fn bloxdValidateSkyCells(@builtin(global_invocation_id) g: vec3u) {    bloxdValidationP = vec4f(vec3f(g), 1.0);vec2iparray<vec4f, 9>(p, p, p, p, p, p, p, p, p)vec4u(p)vec3u(
 called `Option::unwrap()` on a `None` value0001020304050607080910111213141516171819202122232425262728293031323334353637383940414243444546474849505152535455565758596061626364656667686970717273747576777
-Using a fragment's position and normal, identify the block's world position.Terrain looks half a block behind the face, and models 1/64 behind. Wherethat point is inside a placed block model's own blo
 bloxdTerrainVertexbloxdTerrainSurfacebloxdTerrainLightbloxdLiquidVertexbloxdLiquidSurfacebloxdLiquidLightbloxdModelVertexbloxdModelSurfacebloxdModelLightbloxdDefaultSurfacebloxdDefaultLightbloxdDefaul
+Using a fragment's position and normal, identify the block's world position.Terrain looks half a block behind the face, and models 1/64 behind. Wherethat point is inside a placed block model's own blo
 The 3x3 texels around uv, as bloxdTexel reads them at round(mipLevel): entry(dy + 1) * 3 + dx + 1 is dx texels along u and dy along v, so [4] is uv's.Only valid in surface and light hooks, and in func
 BloxdSurfaceTexel width and height of the textures bloxdTexel reads for round(mipLevel):atlas textures, which all share the same size, or a face's own texture, e.g.one player's skin. 1 by 1 for faces 
+BloxdSkyInThe Earth sky's colour at sky.position, as the engine draws it from sky'sluminance, turbidity, rayleigh, yCameraOffset and tint. For a sky of yourown, start from it and overwrite the colour.
 pathsourcetexture namealias namealias texturelineNumlinePosmessagemessage typeterrainwatermodelsskylightingmovesGeometryanimatedsceneDepthsunShadowsstrictdiagnostic filediagnostic message
 position: vec3f, normal: vec3ft: f32offset: f32, count: u32textureId: u32, uv: vec2f, mipLevel: f32vec4fmipLevel: f32vec2uarray<vec4f, 9>direction: vec3fsky: BloxdSkyInBloxdSkycover: f32
 Sunlight or moonlight reaching this fragment, along bloxdShadowDirection():0 in shadow, 1 lit. Falls as the sun or moon sets, and as faces turn away.1 on flags.emissive faces.
-BloxdSkyInThe Earth sky's colour at sky.position, as the engine draws it from sky'ssettings (luminance to tint). For a sky of your own, start from it andoverwrite the colour.
 , BLOXD_LIGHTING was removed in apiVersion 5; test bloxdLit() in code instead.This conditional isn't closed with #endif before the end of the file.bloxdSkyLight
-Like bloxdShadow, but at a point between the camera (t = 0) and the fragment(t = 1), t clamped. Blurred to whole blocks; players, mobs, items cast none.
+Like bloxdShadow, but at a point between the camera (t = 0) and the fragment(t = 1), t clamped. Blurred to whole blocks; players, mobs, items cast none.4
 BloxdOpaqueBehindThe mean of bloxdAirShadow((i + offset) / count) for i = 0 to count - 1, inone call. offset is clamped to 0-1, and count to 1 to 2^24.
 ```
 

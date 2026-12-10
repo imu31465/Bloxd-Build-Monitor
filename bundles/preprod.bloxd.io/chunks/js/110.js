@@ -1,9 +1,1728 @@
 export const id = 110;
 export const ids = [110];
 export const modules = {
-  7095: tt => {
-    tt.exports = '# Block Names (1590 blocks)\n#\n# Each block name listed below is the ROOT block - use it exactly as shown (no suffix).\n# Some blocks also have meta variants, indicated by codes in brackets.\n#\n# ROOT BLOCK: Use the block name exactly as listed (e.g. "Maple Door", "Wheat", "Stone")\n#\n# META VARIANTS: If a block has codes in brackets, you can append suffixes to get variants:\n#   R  = rotation    -> BlockName|meta|rot1 through |meta|rot4\n#   O  = open/closed -> BlockName|meta|rot1|open or |closed (combine with R)\n#   H  = halfblockPlacement -> BlockName|meta|rot1|top or |bot or |side (combine with R; stairs have no |side)\n#   G  = growing     -> BlockName|Growing\n#   TB = treeBase    -> BlockName|TreeBase|<WoodType> (e.g. Maple Log|TreeBase|Maple)\n#   TC = treeCanopy  -> BlockName|TreeCanopy\n#   B  = books       -> BlockName|meta|rot1|books1 through |books6 (combine with R)\n#   FG = freshlyGrown -> BlockName|FreshlyGrown (harvestable crop state)\n#   RT = roots       -> BlockName|Roots (flower with roots for world gen)\n#   LV = lava        -> BlockName|Lava (lava-growing variant)\n#   TP = top         -> BlockName|Top (top half of tall plants)\n#   GR = grassRoots  -> BlockName|GrassRoots (dirt with grass roots)\n#   BK = breaking    -> BlockName|Breaking (breaking animation state)\n#   FL = flashing    -> BlockName|Flashing (flashing animation state)\n#   SC = stairsCorner -> BlockName|meta|rot1|bot|innerLeft, innerRight, outerLeft or outerRight (combine with R and H)\n#\n# Examples:\n#   Stone           -> Just use "Stone" (no brackets = no variants, root block only)\n#   Maple Door [O,R] -> Root: "Maple Door", Variants: "Maple Door|meta|rot2|open", etc.\n#   Wheat [FG]       -> Root: "Wheat", Variant: "Wheat|FreshlyGrown"\n#\nDirt [GR]\nMessy Dirt\nGrass Block\nSand\nClay\nGravel\nSnow\nMaple Log [TB]\nPine Log [TB]\nPlum Log [TB]\nCedar Log [TB]\nAspen Log [TB]\nJungle Log [TB]\nMaple Wood Planks\nAspen Wood Planks\nPlum Wood Planks\nJungle Wood Planks\nPine Wood Planks\nCedar Wood Planks\nBarkless Maple Log [TB]\nBarkless Aspen Log [TB]\nBarkless Plum Log [TB]\nBarkless Jungle Log [TB]\nBarkless Pine Log [TB]\nBarkless Cedar Log [TB]\nfree_placeholder2\nStone\nMessy Stone\nfree_placeholder\nSmooth Stone\nDiorite\nSmooth Diorite\nAndesite\nSmooth Andesite\nGranite\nSmooth Granite\nSandstone\nYellowstone\nCoal Ore\nIron Ore\nGold Ore\nLapis Lazuli Ore\nEmerald Ore\nDiamond Ore\nBlock of Coal\nBlock of Iron\nBlock of Gold\nBlock of Lapis Lazuli\nBlock of Emerald\nWhite Wool\nOrange Wool\nMagenta Wool\nLight Blue Wool\nYellow Wool\nLime Wool\nPink Wool\nGray Wool\nLight Gray Wool\nCyan Wool\nPurple Wool\nBlue Wool\nBrown Wool\nGreen Wool\nRed Wool\nBlack Wool\nBaked Clay\nWhite Baked Clay\nOrange Baked Clay\nMagenta Baked Clay\nLight Blue Baked Clay\nYellow Baked Clay\nLime Baked Clay\nPink Baked Clay\nGray Baked Clay\nLight Gray Baked Clay\nCyan Baked Clay\nPurple Baked Clay\nBlue Baked Clay\nBrown Baked Clay\nGreen Baked Clay\nRed Baked Clay\nBlack Baked Clay\nGray Concrete\nLight Gray Concrete\nBlack Concrete\nBlue Concrete\nBrown Concrete\nCyan Concrete\nLight Blue Concrete\nLime Concrete\nMagenta Concrete\nOrange Concrete\nPink Concrete\nPurple Concrete\nRed Concrete\nWhite Concrete\nGreen Concrete\nYellow Concrete\nPine Leaves [TC]\nAspen Leaves [TC]\nMaple Leaves [TC]\nJungle Leaves [TC]\nPumpkin_placeholder\nWatermelon\nGlass\nBlack Glass\nBlue Glass\nBrown Glass\nCyan Glass\nGray Glass\nLight Gray Glass\nGreen Glass\nLight Blue Glass\nLime Glass\nMagenta Glass\nOrange Glass\nPink Glass\nPurple Glass\nRed Glass\nWhite Glass\nYellow Glass\nUNUSED BLOCK TYPE\nDim Lamp On\nDim Lamp Off\nWater\nInvisible Solid\nBricks\nStone Bricks\nDark Red Brick\nDark Red Stone\nBlock of Quartz\nChiseled Block of Quartz\nEngraved Stone\nMossy Stone Bricks\nCracked Stone Bricks\nSmooth Sandstone\nEngraved Sandstone\nIce\nObsidian\nHay Bale\nSponge\nBeacon\ntemp\nGolden Decoration\nMoonstone Explosive\nBedrock\nSmooth Double Stone Slab\nCactus [G]\nGrass\nDandelion [RT]\nPoppy [RT]\nRed Tulip [RT]\nPink Tulip [RT]\nWhite Tulip [RT]\nOrange Tulip [RT]\nDaisy [RT]\nBluebell [RT]\nForget-me-not [RT]\nAllium [RT]\nAzure Bluet [RT]\nLily of the Valley [RT]\nShadow Rose [RT]\nFurnace [R]\nWorkbench [R]\nBlock of Diamond\nMaple Door [O,R]\n_Maple Door Top [O,R]\nMaple Trapdoor [O,R]\nAspen Sapling\nMaple Sapling\nJungle Sapling\nPlum Sapling\nPine Sapling\nCedar Sapling\nChest [R]\nProtector\nFat Cactus [G]\nDry Fat Cactus\nMaple Ladder [R]\nVines [G,R]\nIron Ladder [R]\nWhite Planks\nOrange Planks\nMagenta Planks\nLight Blue Planks\nYellow Planks\nLime Planks\nPink Planks\nGray Planks\nLight Gray Planks\nCyan Planks\nPurple Planks\nBlue Planks\nBrown Planks\nGreen Planks\nRed Planks\nBlack Planks\nArtisan Bench\nWhite Ceramic [R]\nOrange Ceramic [R]\nMagenta Ceramic [R]\nLight Blue Ceramic [R]\nYellow Ceramic [R]\nLime Ceramic [R]\nPink Ceramic [R]\nGray Ceramic [R]\nLight Gray Ceramic [R]\nCyan Ceramic [R]\nPurple Ceramic [R]\nBlue Ceramic [R]\nBrown Ceramic [R]\nGreen Ceramic [R]\nRed Ceramic [R]\nBlack Ceramic [R]\nWheat Seeds\nWheat_stage1\nWheat_stage2\nWheat_stage3\nWheat_stage4\nWheat_stage5\nWheat [FG]\nTilled Soil\nBread Block\nReservedBread BlockRotation1\nReservedBread BlockRotation2\nReservedBread BlockRotation3\nMossy Messy Stone\nWhite Bed [R]\n_White Bed Head [R]\nOrange Bed [R]\n_Orange Bed Head [R]\nMagenta Bed [R]\n_Magenta Bed Head [R]\nLight Blue Bed [R]\n_Light Blue Bed Head [R]\nYellow Bed [R]\n_Yellow Bed Head [R]\nLime Bed [R]\n_Lime Bed Head [R]\nPink Bed [R]\n_Pink Bed Head [R]\nGray Bed [R]\n_Gray Bed Head [R]\nLight Gray Bed [R]\n_Light Gray Bed Head [R]\nCyan Bed [R]\n_Cyan Bed Head [R]\nPurple Bed [R]\n_Purple Bed Head [R]\nBlue Bed [R]\n_Blue Bed Head [R]\nBrown Bed [R]\n_Brown Bed Head [R]\nGreen Bed [R]\n_Green Bed Head [R]\nRed Bed [R]\n_Red Bed Head [R]\nBlack Bed [R]\n_Black Bed Head [R]\nApple Block\nMoonstone Ore\nMoonstone Chest [R]\nBlock of Moonstone\nMagma\nUseless Soil\nMarked Sandstone\nRed Sandstone\nSmooth Red Sandstone\nEngraved Red Sandstone\nMarked Red Sandstone\nGreen Stone\nGreen Bricks\nDark Green Bricks\nSandstone Bricks\nEngraved Diorite\nDiorite Bricks\nEngraved Andesite\nAndesite Bricks\nEngraved Granite\nGranite Bricks\nIce Bricks\nPlaceholder Packed Ice\nPlaceholder Blue Ice\nPlum Leaves [TC]\nCedar Leaves [TC]\nPalm Leaves [TC]\nPalm Log [TB]\nPalm Wood Planks\nPalm Sapling\nPine Door [O,R]\n_Pine Door Top [O,R]\nPlum Door [O,R]\n_Plum Door Top [O,R]\nCedar Door [O,R]\n_Cedar Door Top [O,R]\nAspen Door [O,R]\n_Aspen Door Top [O,R]\nJungle Door [O,R]\n_Jungle Door Top [O,R]\nPalm Door [O,R]\n_Palm Door Top [O,R]\nPine Trapdoor [O,R]\nPlum Trapdoor [O,R]\nCedar Trapdoor [O,R]\nAspen Trapdoor [O,R]\nJungle Trapdoor [O,R]\nPalm Trapdoor [O,R]\nRed Sand\nRed Sandstone Bricks\nRocky Dirt\nAutumn Maple Leaves [TC]\nFallen Maple Leaves [H,R]\nMaple Slab [H,R]\nPine Slab [H,R]\nPlum Slab [H,R]\nCedar Slab [H,R]\nAspen Slab [H,R]\nJungle Slab [H,R]\nPalm Slab [H,R]\nDirt Slab [H,R]\nGrass Slab [H,R]\nMessy Stone Slab [H,R]\nStone Slab [H,R]\nSmooth Stone Slab [H,R]\nEngraved Stone Slab [H,R]\nStone Bricks Slab [H,R]\nMossy Stone Slab [H,R]\nMossy Stone Bricks Slab [H,R]\nAndesite Slab [H,R]\nSmooth Andesite Slab [H,R]\nEngraved Andesite Slab [H,R]\nAndesite Bricks Slab [H,R]\nDiorite Slab [H,R]\nSmooth Diorite Slab [H,R]\nEngraved Diorite Slab [H,R]\nDiorite Bricks Slab [H,R]\nGranite Slab [H,R]\nSmooth Granite Slab [H,R]\nEngraved Granite Slab [H,R]\nGranite Bricks Slab [H,R]\nSandstone Slab [H,R]\nSmooth Sandstone Slab [H,R]\nEngraved Sandstone Slab [H,R]\nMarked Sandstone Slab [H,R]\nSandstone Bricks Slab [H,R]\nRed Sandstone Slab [H,R]\nSmooth Red Sandstone Slab [H,R]\nEngraved Red Sandstone Slab [H,R]\nMarked Red Sandstone Slab [H,R]\nRed Sandstone Bricks Slab [H,R]\nBricks Slab [H,R]\nIce Bricks Slab [H,R]\nPlum Block\nCoconut Block\nPear Log [TB]\nPear Wood Planks\nPear Leaves [TC]\nPear Door [O,R]\n_Pear Door Top [O,R]\nPear Trapdoor [O,R]\nPear Sapling\nPear Slab [H,R]\nPear Block\nCompressed Messy Stone\nExtra Compressed Messy Stone\nSuper Compressed Messy Stone\nHyper Compressed Messy Stone\nUltra Compressed Messy Stone\nMega Compressed Messy Stone\nBoard [R]\nNet\nCobweb\nBrown Mushroom Block\nRed Mushroom Block\nMushroom Stem\nFireball Block\nIceball Block\nWatermelon Seeds [G]\nAttached Watermelon Stem [R]\nPumpkin Seeds [G]\nAttached Pumpkin Stem [R]\nPumpkin\nCarved Pumpkin [R]\nJack o\'Lantern [R]\nMelon Seeds [G]\nAttached Melon Stem [R]\nMelon\nIron Watermelon\nPatterned Black Glass\nPatterned Blue Glass\nPatterned Brown Glass\nPatterned Cyan Glass\nPatterned Gray Glass\nPatterned Light Gray Glass\nPatterned Green Glass\nPatterned Light Blue Glass\nPatterned Lime Glass\nPatterned Magenta Glass\nPatterned Orange Glass\nPatterned Pink Glass\nPatterned Purple Glass\nPatterned Red Glass\nPatterned White Glass\nPatterned Yellow Glass\nPotion Table [R]\nPine Ladder [R]\nPlum Ladder [R]\nCedar Ladder [R]\nAspen Ladder [R]\nJungle Ladder [R]\nPalm Ladder [R]\nPear Ladder [R]\nBlack Carpet\nBlue Carpet\nBrown Carpet\nCyan Carpet\nGray Carpet\nLight Gray Carpet\nGreen Carpet\nLight Blue Carpet\nLime Carpet\nMagenta Carpet\nOrange Carpet\nPink Carpet\nPurple Carpet\nRed Carpet\nWhite Carpet\nYellow Carpet\nBookshelf [B,R]\nEmpty Bookshelf [B,R]\nMailbox [R]\nRice [FG]\nRice_stage1\nRice_stage2\nRice_stage3\nRice_stage4\nRice_stage5\nCranberries\nCranberries_stage1\nCranberries_stage2\nRed Mushroom\nBrown Mushroom\nCotton Seeds\nCotton_stage1\nCotton_stage2\nCotton_stage3\nTribe Protector\nTall Grass [TP]\nFaction Protector\nBarkless Palm Log [TB]\nBarkless Pear Log [TB]\nMystery Block\nRocket\nSuper Rocket\nYellow Concrete Slab [H,R]\nWhite Concrete Slab [H,R]\nRed Concrete Slab [H,R]\nPurple Concrete Slab [H,R]\nPink Concrete Slab [H,R]\nOrange Concrete Slab [H,R]\nMagenta Concrete Slab [H,R]\nLime Concrete Slab [H,R]\nLight Gray Concrete Slab [H,R]\nLight Blue Concrete Slab [H,R]\nGreen Concrete Slab [H,R]\nGray Concrete Slab [H,R]\nCyan Concrete Slab [H,R]\nBrown Concrete Slab [H,R]\nBlue Concrete Slab [H,R]\nBlack Concrete Slab [H,R]\nGrenade\nCherry Log [TB]\nBarkless Cherry Log [TB]\nCherry Wood Planks\nCherry Leaves [TC]\nFallen Cherry Leaves [H,R]\nCherry Door [O,R]\n_Cherry Door Top [O,R]\nCherry Trapdoor [O,R]\nCherry Sapling\nCherry Slab [H,R]\nCherry Ladder [R]\nCherry Block\nBouncy Bomb Block\nObby Rocket\nWood Spikes\nStone Spikes\nIron Spikes\nGold Spikes\nDiamond Spikes\nKill Spikes\nCorn Block\nCorn Seeds [FG,G]\nCorn Seeds_stage1\nCorn Plant_stage1\nCorn Plant_stage2\nCorn Plant_stage3\nCorn Plant_stage4\nCorn Plant_stage5\nCorn Plant [FG]\nLoot Chest [R]\nMelting Ice [BK]\nYellow Paintball Explosive\nWhite Paintball Explosive\nRed Paintball Explosive\nPurple Paintball Explosive\nPink Paintball Explosive\nOrange Paintball Explosive\nMagenta Paintball Explosive\nLime Paintball Explosive\nLight Gray Paintball Explosive\nLight Blue Paintball Explosive\nGreen Paintball Explosive\nGray Paintball Explosive\nCyan Paintball Explosive\nBrown Paintball Explosive\nBlue Paintball Explosive\nBlack Paintball Explosive\nYellow Quick Paintball Explosive\nWhite Quick Paintball Explosive\nRed Quick Paintball Explosive\nPurple Quick Paintball Explosive\nPink Quick Paintball Explosive\nOrange Quick Paintball Explosive\nMagenta Quick Paintball Explosive\nLime Quick Paintball Explosive\nLight Gray Quick Paintball Explosive\nLight Blue Quick Paintball Explosive\nGreen Quick Paintball Explosive\nGray Quick Paintball Explosive\nCyan Quick Paintball Explosive\nBrown Quick Paintball Explosive\nBlue Quick Paintball Explosive\nBlack Quick Paintball Explosive\nYellow Seeking Paintball Explosive\nWhite Seeking Paintball Explosive\nRed Seeking Paintball Explosive\nPurple Seeking Paintball Explosive\nPink Seeking Paintball Explosive\nOrange Seeking Paintball Explosive\nMagenta Seeking Paintball Explosive\nLime Seeking Paintball Explosive\nLight Gray Seeking Paintball Explosive\nLight Blue Seeking Paintball Explosive\nGreen Seeking Paintball Explosive\nGray Seeking Paintball Explosive\nCyan Seeking Paintball Explosive\nBrown Seeking Paintball Explosive\nBlue Seeking Paintball Explosive\nBlack Seeking Paintball Explosive\nYellow Sticky Paintball Explosive\nWhite Sticky Paintball Explosive\nRed Sticky Paintball Explosive\nPurple Sticky Paintball Explosive\nPink Sticky Paintball Explosive\nOrange Sticky Paintball Explosive\nMagenta Sticky Paintball Explosive\nLime Sticky Paintball Explosive\nLight Gray Sticky Paintball Explosive\nLight Blue Sticky Paintball Explosive\nGreen Sticky Paintball Explosive\nGray Sticky Paintball Explosive\nCyan Sticky Paintball Explosive\nBrown Sticky Paintball Explosive\nBlue Sticky Paintball Explosive\nBlack Sticky Paintball Explosive\nWhite Strongbed [R]\n_White Strongbed Head [R]\nOrange Strongbed [R]\n_Orange Strongbed Head [R]\nMagenta Strongbed [R]\n_Magenta Strongbed Head [R]\nLight Blue Strongbed [R]\n_Light Blue Strongbed Head [R]\nYellow Strongbed [R]\n_Yellow Strongbed Head [R]\nLime Strongbed [R]\n_Lime Strongbed Head [R]\nPink Strongbed [R]\n_Pink Strongbed Head [R]\nGray Strongbed [R]\n_Gray Strongbed Head [R]\nLight Gray Strongbed [R]\n_Light Gray Strongbed Head [R]\nCyan Strongbed [R]\n_Cyan Strongbed Head [R]\nPurple Strongbed [R]\n_Purple Strongbed Head [R]\nBlue Strongbed [R]\n_Blue Strongbed Head [R]\nBrown Strongbed [R]\n_Brown Strongbed Head [R]\nGreen Strongbed [R]\n_Green Strongbed Head [R]\nRed Strongbed [R]\n_Red Strongbed Head [R]\nBlack Strongbed [R]\n_Black Strongbed Head [R]\nTimed Spike Bomb Block [FL]\nLava\nFat Brown Mushroom\nFat Red Mushroom\nChili Pepper Block\nChili Pepper Seeds [LV]\nChili Pepper Plant_stage1 [LV]\nChili Pepper Plant_stage2 [LV]\nChili Pepper Plant_stage3 [LV]\nChili Pepper Plant_stage4 [LV]\nChili Pepper Plant [FG,LV]\nChili Pepper Plant_stage5 [LV]\nCode Block\nToxin Ball Block\nSpawn Block (Yellow) [R]\nSpawn Block (White) [R]\nSpawn Block (Red) [R]\nSpawn Block (Purple) [R]\nSpawn Block (Pink) [R]\nSpawn Block (Orange) [R]\nSpawn Block (Magenta) [R]\nSpawn Block (Lime) [R]\nSpawn Block (Light Gray) [R]\nSpawn Block (Light Blue) [R]\nSpawn Block (Green) [R]\nSpawn Block (Gray) [R]\nSpawn Block (Cyan) [R]\nSpawn Block (Brown) [R]\nSpawn Block (Blue) [R]\nSpawn Block (Black) [R]\nCheckpoint Block [R]\nCustom Lobby Block [R]\nGenerator Spawn Block (Red)\nGenerator Spawn Block (Blue)\nGenerator Spawn Block (Lime)\nGenerator Spawn Block (Yellow)\nGenerator Spawn Block (Cyan)\nGenerator Spawn Block (White)\nGenerator Spawn Block (Pink)\nGenerator Spawn Block (Gray)\nTrader Shop Spawn Block [R]\nWizard Shop Spawn Block [R]\nGenerator Spawn Block (Diamond)\nGenerator Spawn Block (Moonstone)\nGenerator Spawn Block (Ore)\nGoal Block (Red)\nGoal Block (Blue)\nFinish Block\nDrop Location Block\nObby Death Block\nObby Absorb Block\nObby Absorb Death Block\nBone Block\nPig Spawner Block\nCow Spawner Block\nSheep Spawner Block\nCave Golem Spawner Block\nDraugr Zombie Spawner Block\nDraugr Skeleton Spawner Block\nEmpty Spawner Block\nFrost Golem Spawner Block\nFrost Zombie Spawner Block\nFrost Skeleton Spawner Block\nSnowy Messy Stone\nSnowy Stone Slab [H,R]\nDraugr Knight Spawner Block\nPacked Snow\nCarved Messy Stone\nSpectral Grass\nSpectral Log [TB]\nBarkless Spectral Log [TB]\nSpectral Wood Planks\nSpectral Leaves [TC]\nSpectral Door [O,R]\n_Spectral Door Top [O,R]\nSpectral Trapdoor [O,R]\nSpectral Sapling\nSpectral Slab [H,R]\nSpectral Ladder [R]\nWood Enchanting Table [R]\nStone Enchanting Table [R]\nIron Enchanting Table [R]\nGold Enchanting Table [R]\nDiamond Enchanting Table [R]\nPine Grass Block\nPine Grass Slab [H,R]\nPine Grass\nPine Fern\nFallen Pine Cone\nPine Cone Block\nWolf Spawner Block\nBear Spawner Block\nDeer Spawner Block\nStag Spawner Block\nBone Antlers [R]\nGold Antlers [R]\nGold Watermelon Stag Spawner Block\nSalvaging Table [R]\nChalk\nYellow Chalk\nWhite Chalk\nRed Chalk\nPurple Chalk\nPink Chalk\nOrange Chalk\nMagenta Chalk\nLime Chalk\nLight Gray Chalk\nLight Blue Chalk\nGreen Chalk\nGray Chalk\nCyan Chalk\nBrown Chalk\nBlue Chalk\nBlack Chalk\nYellow Chalk Bricks\nWhite Chalk Bricks\nRed Chalk Bricks\nPurple Chalk Bricks\nPink Chalk Bricks\nOrange Chalk Bricks\nMagenta Chalk Bricks\nLime Chalk Bricks\nLight Gray Chalk Bricks\nLight Blue Chalk Bricks\nGreen Chalk Bricks\nGray Chalk Bricks\nCyan Chalk Bricks\nBrown Chalk Bricks\nBlue Chalk Bricks\nBlack Chalk Bricks\nYellow Chalk Slab [H,R]\nWhite Chalk Slab [H,R]\nRed Chalk Slab [H,R]\nPurple Chalk Slab [H,R]\nPink Chalk Slab [H,R]\nOrange Chalk Slab [H,R]\nMagenta Chalk Slab [H,R]\nLime Chalk Slab [H,R]\nLight Gray Chalk Slab [H,R]\nLight Blue Chalk Slab [H,R]\nGreen Chalk Slab [H,R]\nGray Chalk Slab [H,R]\nCyan Chalk Slab [H,R]\nBrown Chalk Slab [H,R]\nBlue Chalk Slab [H,R]\nBlack Chalk Slab [H,R]\nYellow Chalk Bricks Slab [H,R]\nWhite Chalk Bricks Slab [H,R]\nRed Chalk Bricks Slab [H,R]\nPurple Chalk Bricks Slab [H,R]\nPink Chalk Bricks Slab [H,R]\nOrange Chalk Bricks Slab [H,R]\nMagenta Chalk Bricks Slab [H,R]\nLime Chalk Bricks Slab [H,R]\nLight Gray Chalk Bricks Slab [H,R]\nLight Blue Chalk Bricks Slab [H,R]\nGreen Chalk Bricks Slab [H,R]\nGray Chalk Bricks Slab [H,R]\nCyan Chalk Bricks Slab [H,R]\nBrown Chalk Bricks Slab [H,R]\nBlue Chalk Bricks Slab [H,R]\nBlack Chalk Bricks Slab [H,R]\nLeaf Bed [R]\n_Leaf Bed Head [R]\nJungle Grass Block\nJungle Grass Slab [H,R]\nJungle Tall Grass [TP]\nCatnip\nMango Log [TB]\nBarkless Mango Log [TB]\nMango Wood Planks\nMango Leaves [TC]\nMango Door [O,R]\n_Mango Door Top [O,R]\nMango Trapdoor [O,R]\nMango Sapling\nMango Slab [H,R]\nMango Ladder [R]\nMango Block\nBanana Block\nBanana Seeds [G]\nAttached Banana Stem [R]\nDangling Rope\nDangling Vine\nGorilla Spawner Block\nWildcat Spawner Block\nFruity Maple Leaves\nPine Cone Leaves\nFruity Plum Leaves\nFruity Palm Leaves\nFruity Pear Leaves\nFruity Cherry Leaves\nFruity Mango Leaves\nDraugr Huntress Spawner Block\nMagma Golem Spawner Block\nBlack Portal\nBlue Portal\nBrown Portal\nCyan Portal\nGray Portal\nGreen Portal\nGrey Portal\nLight Blue Portal\nLight Gray Portal\nLime Portal\nMagenta Portal\nOrange Portal\nPink Portal\nPurple Portal\nRed Portal\nWhite Portal\nYellow Portal\nLeather Block\nHorse Spawner Block\nTomato Plant [FG,TP]\nTomato Plant_stage1\nCarrot Plant [FG]\nCarrot Plant_stage1\nPotato Plant [FG]\nPotato Plant_stage1\nStrawberry Bush\nStrawberry Bush_stage1\nStrawberry Bush_stage2\nSugar Cane Plant [FG,TP]\nSugar Cane Plant_stage1\nLettuce Plant [FG]\nLettuce Plant_stage1\nCoffee Plant [FG]\nCoffee Plant_stage1\nCauliflower Plant [FG]\nCauliflower Plant_stage1\nParsnip Plant [FG]\nParsnip Plant_stage1\nBlueberry Bush\nBlueberry Bush_stage1\nBlueberry Bush_stage2\nRed Cabbage Plant [FG]\nRed Cabbage Plant_stage1\nBeetroot Plant [FG]\nBeetroot Plant_stage1\nAutumn Aspen Leaves [TC]\nAutumn Fern\nIron Chest [R]\nCrate\nCarrot Block\nCarrot Seeds\nPotato Block\nPotato Seeds\nBeetroot Block\nBeetroot Seeds\nWhite Banner [H,R]\n_White Banner Flag [H,R]\nOrange Banner [H,R]\n_Orange Banner Flag [H,R]\nMagenta Banner [H,R]\n_Magenta Banner Flag [H,R]\nLight Blue Banner [H,R]\n_Light Blue Banner Flag [H,R]\nYellow Banner [H,R]\n_Yellow Banner Flag [H,R]\nLime Banner [H,R]\n_Lime Banner Flag [H,R]\nPink Banner [H,R]\n_Pink Banner Flag [H,R]\nGray Banner [H,R]\n_Gray Banner Flag [H,R]\nLight Gray Banner [H,R]\n_Light Gray Banner Flag [H,R]\nCyan Banner [H,R]\n_Cyan Banner Flag [H,R]\nPurple Banner [H,R]\n_Purple Banner Flag [H,R]\nBlue Banner [H,R]\n_Blue Banner Flag [H,R]\nBrown Banner [H,R]\n_Brown Banner Flag [H,R]\nGreen Banner [H,R]\n_Green Banner Flag [H,R]\nRed Banner [H,R]\n_Red Banner Flag [H,R]\nBlack Banner [H,R]\n_Black Banner Flag [H,R]\nDraugr Banner [H,R]\n_Draugr Banner Flag [H,R]\nSpirit Golem Spawner Block\nSpirit Wolf Spawner Block\nSpirit Bear Spawner Block\nSpirit Stag Spawner Block\nSpirit Gorilla Spawner Block\nFertilised Soil\n_Grant Wool Top Left [R]\n_Grant Wool Top Right [R]\nGrant Wool [R]\n_Grant Wool Bottom Right [R]\n_Stampede Top Left [R]\n_Stampede Top Right [R]\nStampede [R]\n_Stampede Bottom Right [R]\n_Unforgotten Pig Top Left [R]\n_Unforgotten Pig Top Right [R]\nUnforgotten Pig [R]\n_Unforgotten Pig Bottom Right [R]\n_Sunbathed Gallope Top Left [R]\n_Sunbathed Gallope Top Right [R]\nSunbathed Gallope [R]\n_Sunbathed Gallope Bottom Right [R]\n_Dreaming Canine Top Left [R]\n_Dreaming Canine Top Right [R]\nDreaming Canine [R]\n_Dreaming Canine Bottom Right [R]\n_A Doe Through The Green Top Left [R]\n_A Doe Through The Green Top Right [R]\nA Doe Through The Green [R]\n_A Doe Through The Green Bottom Right [R]\n_Whiskers Top Left [R]\n_Whiskers Top Right [R]\nWhiskers [R]\n_Whiskers Bottom Right [R]\nHollow Crate\nDraugr Warper Spawner Block\nRadar [R]\n_Radar Back [R]\n_Radar Dish [R]\nInactive Radar [R]\n_Inactive Radar Back [R]\n_Inactive Radar Dish [R]\nActive Radar [R]\n_Active Radar Back [R]\n_Active Radar Dish [R]\nLucky Block\nUltra Lucky Block\nGold Trophy [R]\nSmall Magenta Pod\n_Small Magenta Pod Mid\n_Small Magenta Pod Top\nSmall Light Gray Pod\n_Small Light Gray Pod Mid\n_Small Light Gray Pod Top\nSmall Red Pod\n_Small Red Pod Mid\n_Small Red Pod Top\nINTERNAL_MESH_Gold Trophy\nFrost Wraith Spawner Block\nDraugr Reaver Spawner Block\nSmall White Pod\n_Small White Pod Mid\n_Small White Pod Top\nSmall Orange Pod\n_Small Orange Pod Mid\n_Small Orange Pod Top\nSmall Light Blue Pod\n_Small Light Blue Pod Mid\n_Small Light Blue Pod Top\nSmall Yellow Pod\n_Small Yellow Pod Mid\n_Small Yellow Pod Top\nSmall Lime Pod\n_Small Lime Pod Mid\n_Small Lime Pod Top\nSmall Pink Pod\n_Small Pink Pod Mid\n_Small Pink Pod Top\nSmall Gray Pod\n_Small Gray Pod Mid\n_Small Gray Pod Top\nSmall Cyan Pod\n_Small Cyan Pod Mid\n_Small Cyan Pod Top\nSmall Purple Pod\n_Small Purple Pod Mid\n_Small Purple Pod Top\nSmall Blue Pod\n_Small Blue Pod Mid\n_Small Blue Pod Top\nSmall Brown Pod\n_Small Brown Pod Mid\n_Small Brown Pod Top\nSmall Green Pod\n_Small Green Pod Mid\n_Small Green Pod Top\nSmall Black Pod\n_Small Black Pod Mid\n_Small Black Pod Top\nSkull Banner [H,R]\n_Skull Banner Flag [H,R]\nRainbow Banner [H,R]\n_Rainbow Banner Flag [H,R]\nDuo Blocchino Statue\nBebek Bebek Bebek Statue\nBobino Musculino Statue\nBobzilla Statue\nBrra Brra Pachim Statue\nCapitano Explovissimo Statue\nCappuccino Ninjino Statue\nChimpanzano Bananano Statue\nIl Wizardini Del Porko Statue\nLucchia Blocchi Statue\nMonsieur Bedwar Statue\nTwirlina Cappucina Statue\nWeapon Lucky Block\nBoiling Pot\nChopping Board\nFrying Pan\nHob Boiling\nHob Frying\nKitchen Worktop\nSlicing Board\nWood Trophy [R]\nINTERNAL_MESH_Wood Trophy\nStone Trophy [R]\nINTERNAL_MESH_Stone Trophy\nIron Trophy [R]\nINTERNAL_MESH_Iron Trophy\nDiamond Trophy [R]\nINTERNAL_MESH_Diamond Trophy\nMoonstone Trophy [R]\nINTERNAL_MESH_Moonstone Trophy\nBlack Wave\nBlue Wave\nBrown Wave\nCyan Wave\nGreen Wave\nGrey Wave\nLight Blue Wave\nLight Grey Wave\nLime Wave\nMagenta Wave\nOrange Wave\nPink Wave\nPurple Wave\nRed Wave\nWhite Wave\nYellow Wave\nWhite Directional Arrow [R]\nOrange Directional Arrow [R]\nMagenta Directional Arrow [R]\nLight Blue Directional Arrow [R]\nYellow Directional Arrow [R]\nLime Directional Arrow [R]\nPink Directional Arrow [R]\nGrey Directional Arrow [R]\nLight Grey Directional Arrow [R]\nCyan Directional Arrow [R]\nPurple Directional Arrow [R]\nBlue Directional Arrow [R]\nBrown Directional Arrow [R]\nGreen Directional Arrow [R]\nRed Directional Arrow [R]\nBlack Directional Arrow [R]\nBin\nVending Machine [R]\n_Vending Machine Top [R]\nJob Application Statue\nJohn Beef Statue\n67 Statue\nColoured Wheel\nUFO\nTorch [H,R]\nYellow Torch [H,R]\nWhite Torch [H,R]\nRed Torch [H,R]\nPurple Torch [H,R]\nPink Torch [H,R]\nOrange Torch [H,R]\nMagenta Torch [H,R]\nLime Torch [H,R]\nLight Gray Torch [H,R]\nLight Blue Torch [H,R]\nGreen Torch [H,R]\nGray Torch [H,R]\nCyan Torch [H,R]\nBrown Torch [H,R]\nBlue Torch [H,R]\nBlack Torch [H,R]\nYellow Neon\nWhite Neon\nRed Neon\nPurple Neon\nPink Neon\nOrange Neon\nMagenta Neon\nLime Neon\nLight Gray Neon\nLight Blue Neon\nGreen Neon\nGray Neon\nCyan Neon\nBrown Neon\nBlue Neon\nBlack Neon\nLanding Pad\nWeak Jump Pad\nJump Pad\nStrong Jump Pad\nSuper Jump Pad\nInvisible Yellow Light\nInvisible White Light\nInvisible Red Light\nInvisible Purple Light\nInvisible Pink Light\nInvisible Orange Light\nInvisible Magenta Light\nInvisible Lime Light\nInvisible Light Gray Light\nInvisible Light Blue Light\nInvisible Green Light\nInvisible Gray Light\nInvisible Cyan Light\nInvisible Brown Light\nInvisible Blue Light\nInvisible Black Light\nInvisible Sky Light\nGun Lucky Block\nGhost Chest\nGhost Lucky Block\nGhost Mystery Block\nFootball\nPet Lucky Block\nGlowing Mushroom [H,R]\nCrystal [H,R]\nSlime Trail [R]\nOvergrown Grass Block\nOvergrown Pine Grass Block\nOvergrown Jungle Grass Block\nSmoke Block\nPipe\nAuto Miner [R]\n_Auto Miner Drill Front [R]\n_Auto Miner Drill Back [R]\n_Auto Miner Foot Front [R]\n_Auto Miner Body [R]\nAuto Crafter\nRocket Ship\n_Rocket Ship Southwest L2\n_Rocket Ship Southwest L3\n_Rocket Ship Southwest L4\n_Rocket Ship Southwest L5\n_Rocket Ship Southeast L1\n_Rocket Ship Southeast L2\n_Rocket Ship Southeast L3\n_Rocket Ship Southeast L4\n_Rocket Ship Southeast L5\n_Rocket Ship Northwest L1\n_Rocket Ship Northwest L2\n_Rocket Ship Northwest L3\n_Rocket Ship Northwest L4\n_Rocket Ship Northwest L5\n_Rocket Ship Northeast L1\n_Rocket Ship Northeast L2\n_Rocket Ship Northeast L3\n_Rocket Ship Northeast L4\n_Rocket Ship Northeast L5\nRocket Ship S2\nRocket Ship S3\nRocket Ship S4\nRocket Ship S5\nINTERNAL_MESH_Rocket Ship Full\nExtractor Pipe\nSplitter Pipe\nSolar Panel [R]\n_Solar Panel SE [R]\n_Solar Panel NW [R]\n_Solar Panel NE [R]\nWire\nFilter Pipe\nMerger Pipe\nAuto Harvester\nStalker Spawner Block\nLunite Ore\nBlock of Lunite\nLunite Auto Miner [R]\n_Lunite Auto Miner Drill Front [R]\n_Lunite Auto Miner Drill Back [R]\n_Lunite Auto Miner Foot Front [R]\n_Lunite Auto Miner Body [R]\nLunite Auto Crafter\nLunite Auto Harvester\nBowling Alley Floor\nCrone Spawner Block\nSlime Spawner Block\nIron Guardian Spawner Block\nGold Guardian Spawner Block\nDiamond Guardian Spawner Block\nMoonstone Guardian Spawner Block\nDry Grass Block\nOvergrown Dry Grass Block\nDead Bush\nDry Grass Slab [H,R]\nLantern [H,R]\nLily Pad [R]\nCamel Spawner Block\n_Hump Day Top Left [R]\n_Hump Day Top Right [R]\nHump Day [R]\n_Hump Day Bottom Right [R]\nRare Lucky Block\nSuper Lucky Block\nRare Weapon Lucky Block\nSuper Weapon Lucky Block\nBuilding Lucky Block\nRare Building Lucky Block\nSuper Building Lucky Block\nArmour Lucky Block\nRare Armour Lucky Block\nSuper Armour Lucky Block\nTools Lucky Block\nRare Tools Lucky Block\nSuper Tools Lucky Block\nFood Lucky Block\nRare Food Lucky Block\nSuper Food Lucky Block\nPotion Lucky Block\nRare Potion Lucky Block\nSuper Potion Lucky Block\nBlock Destroyer TNT\nMaple Stairs [H,R,SC]\nPine Stairs [H,R,SC]\nPlum Stairs [H,R,SC]\nCedar Stairs [H,R,SC]\nAspen Stairs [H,R,SC]\nJungle Stairs [H,R,SC]\nPalm Stairs [H,R,SC]\nPear Stairs [H,R,SC]\nCherry Stairs [H,R,SC]\nSpectral Stairs [H,R,SC]\nMango Stairs [H,R,SC]\nMessy Stone Stairs [H,R,SC]\nStone Stairs [H,R,SC]\nSmooth Stone Stairs [H,R,SC]\nEngraved Stone Stairs [H,R,SC]\nStone Bricks Stairs [H,R,SC]\nMossy Stone Stairs [H,R,SC]\nMossy Stone Bricks Stairs [H,R,SC]\nAndesite Stairs [H,R,SC]\nSmooth Andesite Stairs [H,R,SC]\nEngraved Andesite Stairs [H,R,SC]\nAndesite Bricks Stairs [H,R,SC]\nDiorite Stairs [H,R,SC]\nSmooth Diorite Stairs [H,R,SC]\nEngraved Diorite Stairs [H,R,SC]\nDiorite Bricks Stairs [H,R,SC]\nGranite Stairs [H,R,SC]\nSmooth Granite Stairs [H,R,SC]\nEngraved Granite Stairs [H,R,SC]\nGranite Bricks Stairs [H,R,SC]\nSandstone Stairs [H,R,SC]\nSmooth Sandstone Stairs [H,R,SC]\nEngraved Sandstone Stairs [H,R,SC]\nMarked Sandstone Stairs [H,R,SC]\nSandstone Bricks Stairs [H,R,SC]\nRed Sandstone Stairs [H,R,SC]\nSmooth Red Sandstone Stairs [H,R,SC]\nEngraved Red Sandstone Stairs [H,R,SC]\nMarked Red Sandstone Stairs [H,R,SC]\nRed Sandstone Bricks Stairs [H,R,SC]\nBricks Stairs [H,R,SC]\nIce Bricks Stairs [H,R,SC]\nYellow Concrete Stairs [H,R,SC]\nWhite Concrete Stairs [H,R,SC]\nRed Concrete Stairs [H,R,SC]\nPurple Concrete Stairs [H,R,SC]\nPink Concrete Stairs [H,R,SC]\nOrange Concrete Stairs [H,R,SC]\nMagenta Concrete Stairs [H,R,SC]\nLime Concrete Stairs [H,R,SC]\nLight Gray Concrete Stairs [H,R,SC]\nLight Blue Concrete Stairs [H,R,SC]\nGreen Concrete Stairs [H,R,SC]\nGray Concrete Stairs [H,R,SC]\nCyan Concrete Stairs [H,R,SC]\nBrown Concrete Stairs [H,R,SC]\nBlue Concrete Stairs [H,R,SC]\nBlack Concrete Stairs [H,R,SC]\nYellow Chalk Stairs [H,R,SC]\nWhite Chalk Stairs [H,R,SC]\nRed Chalk Stairs [H,R,SC]\nPurple Chalk Stairs [H,R,SC]\nPink Chalk Stairs [H,R,SC]\nOrange Chalk Stairs [H,R,SC]\nMagenta Chalk Stairs [H,R,SC]\nLime Chalk Stairs [H,R,SC]\nLight Gray Chalk Stairs [H,R,SC]\nLight Blue Chalk Stairs [H,R,SC]\nGreen Chalk Stairs [H,R,SC]\nGray Chalk Stairs [H,R,SC]\nCyan Chalk Stairs [H,R,SC]\nBrown Chalk Stairs [H,R,SC]\nBlue Chalk Stairs [H,R,SC]\nBlack Chalk Stairs [H,R,SC]\nYellow Chalk Bricks Stairs [H,R,SC]\nWhite Chalk Bricks Stairs [H,R,SC]\nRed Chalk Bricks Stairs [H,R,SC]\nPurple Chalk Bricks Stairs [H,R,SC]\nPink Chalk Bricks Stairs [H,R,SC]\nOrange Chalk Bricks Stairs [H,R,SC]\nMagenta Chalk Bricks Stairs [H,R,SC]\nLime Chalk Bricks Stairs [H,R,SC]\nLight Gray Chalk Bricks Stairs [H,R,SC]\nLight Blue Chalk Bricks Stairs [H,R,SC]\nGreen Chalk Bricks Stairs [H,R,SC]\nGray Chalk Bricks Stairs [H,R,SC]\nCyan Chalk Bricks Stairs [H,R,SC]\nBrown Chalk Bricks Stairs [H,R,SC]\nBlue Chalk Bricks Stairs [H,R,SC]\nBlack Chalk Bricks Stairs [H,R,SC]\nToxic Waste Barrel\nToxic Waste\nAncient Maple Log\nEvil Lucky Block\nINTERNAL_MESH_Small Twin Icicle\nINTERNAL_MESH_Medium Icicle\nINTERNAL_MESH_Large Icicle\nINTERNAL_MESH_Large Twin Icicle\nNoticeboard Standing [R]\nNoticeboard Standing Top [R]\nNoticeboard Standing Bottom [R]\nNoticeboard Standing Left [R]\nNoticeboard Standing Right [R]\nNoticeboard Standing Top Left [R]\nNoticeboard Standing Top Right [R]\nNoticeboard Standing Bottom Left [R]\nNoticeboard Standing Bottom Right [R]\nNoticeboard Standing Leg [R]\nNoticeboard Wall [R]\nNoticeboard Wall Top [R]\nNoticeboard Wall Bottom [R]\nNoticeboard Wall Left [R]\nNoticeboard Wall Right [R]\nNoticeboard Wall Top Left [R]\nNoticeboard Wall Top Right [R]\nNoticeboard Wall Bottom Left [R]\nNoticeboard Wall Bottom Right [R]\nTiki Terror Spawner Block\nMaple Fence\n_Maple Fence Top\nPine Fence\n_Pine Fence Top\nPlum Fence\n_Plum Fence Top\nCedar Fence\n_Cedar Fence Top\nAspen Fence\n_Aspen Fence Top\nJungle Fence\n_Jungle Fence Top\nPalm Fence\n_Palm Fence Top\nPear Fence\n_Pear Fence Top\nCherry Fence\n_Cherry Fence Top\nSpectral Fence\n_Spectral Fence Top\nMango Fence\n_Mango Fence Top\nNoticeboard [R]\nStanding Noticeboard [R]\nPure Coal Ore\nPure Iron Ore\nPure Gold Ore\nPure Diamond Ore\nPure Moonstone Ore\nMaple Fence Gate [O,R]\n_Maple Fence Gate Top [O,R]\nPine Fence Gate [O,R]\n_Pine Fence Gate Top [O,R]\nPlum Fence Gate [O,R]\n_Plum Fence Gate Top [O,R]\nCedar Fence Gate [O,R]\n_Cedar Fence Gate Top [O,R]\nAspen Fence Gate [O,R]\n_Aspen Fence Gate Top [O,R]\nJungle Fence Gate [O,R]\n_Jungle Fence Gate Top [O,R]\nPalm Fence Gate [O,R]\n_Palm Fence Gate Top [O,R]\nPear Fence Gate [O,R]\n_Pear Fence Gate Top [O,R]\nCherry Fence Gate [O,R]\n_Cherry Fence Gate Top [O,R]\nSpectral Fence Gate [O,R]\n_Spectral Fence Gate Top [O,R]\nMango Fence Gate [O,R]\n_Mango Fence Gate Top [O,R]\nIron Goofy Golem Spawner Block\nGold Goofy Golem Spawner Block\nDiamond Goofy Golem Spawner Block\nMoonstone Goofy Golem Spawner Block\nCannon [R]\n_Cannon Bottom Front [R]\n_Cannon Barrel Back [R]\n_Cannon Barrel Front [R]\n_Cannon Top Back [R]\n_Cannon Top Front [R]\nCrystal Block\nRope Block\nAsh\nCoal Deposit\nIron Deposit\nStone Deposit\nCopper Deposit\nGold Deposit\nHomestead Core\nDrop Pad\nCopper Ore\nBurner Drill [R]\nCrusher [R]\nSmelter [R]\nGenerator [R]\nPress [R]\nWire Mill [R]\nConveyor Belt [R]\nSplitter [R]\nVoltite Ore\nAlloy Kiln [R]\nElectric Drill [R]\nAssembler [R]\nSorting Gate [R]\nBelt Loader [R]\nStorage Silo\nCharge Vault\nMachine Bench\nParts Bench\nTool Bench\n_Homestead Core Mid\n_Homestead Core Top\nTree Cutter [R]\nVoltite Deposit\nVolt Engine [R]\nDeep Drill [R]\nShatter Mill [R]\nSky Tap [R]\nFast Belt [R]\nCharging Pad\nCrystal Vat [R]\nStarframe\nForge Hopper\nComet Ore\nComet Heart\n_Starframe Spire\nRecycler [R]\nBelt Lift\nBelt Drop\nCrop Harvester [R]\nBelt Tunnel [R]\nPure Copper Ore\nPure Voltite Ore\nDarkstone\nDarkstone Bricks\nCracked Darkstone Bricks\nMolten Darkstone Bricks\nEngraved Darkstone\nSmooth Darkstone\nINTERNAL_MESH_Floor Quarters\nScorpion Eggs Block\nINTERNAL_MESH_Boss Target\nINTERNAL_MESH_Rune Sigil\nINTERNAL_MESH_Eclipse Dial\nINTERNAL_MESH_Beam Arm\nINTERNAL_MESH_Beam Arm Mirrored\nINTERNAL_MESH_Mortar\nTrading Terminal [R]\nStone Generator\nWheat Helper\nCarrot Helper\nMelon Helper\nShowcase\nPine Item Pedestal\nPlum Item Pedestal\nCedar Item Pedestal\nAspen Item Pedestal\nJungle Item Pedestal\nPalm Item Pedestal\nPear Item Pedestal\nCherry Item Pedestal\nSpectral Item Pedestal\nMango Item Pedestal\nUranium Ore\nUranium Deposit\nSky Spring\nAtomic Bench\nPump [R]\nCondenser [R]\nCentrifuge [R]\nSynthesizer [R]\nMob Farm [R]\nFluid Tank [R]\nReactor Controller [R]\nReactor Frame [R]\nReactor Casing\nReactor Glass [R]\nReactor Port [R]\nFuel Rod [R]\nGraphite Block\nCoolant Channel [R]\nReactor Slag\nAtomic Bomb\nBattery Controller [R]\nBattery Casing\nBattery Cell [R]\nCollider [R]\n_Collider Focus [R]\n_Collider Output [R]\nLaser [R]\nWireless Terminal [R]\nDense Silo\nExpress Belt [R]\nFast Loader [R]\nUranium Glass\nGlow Lamp\n_Jetpack Back\n_Atomic Spire\nIsotope Comet Ore\nIsotope Comet Heart\nFluid Pipe\nCoolant Mixer [R]\nCoolant Pipe\nScaffolding\nNova Trophy [R]\nUranium Block\nPure Uranium Ore\nCopper Block\nVoltite Block\nNova Bomb\nINTERNAL_MESH_White Directional Arrow\nINTERNAL_MESH_Light Grey Directional Arrow\nINTERNAL_MESH_Light Blue Directional Arrow\nINTERNAL_MESH_Cyan Directional Arrow\nINTERNAL_MESH_Green Directional Arrow\nINTERNAL_MESH_Lime Directional Arrow\nINTERNAL_MESH_Yellow Directional Arrow\nINTERNAL_MESH_Orange Directional Arrow\nINTERNAL_MESH_Magenta Directional Arrow\nINTERNAL_MESH_Red Directional Arrow\nPlaced Water\nPlaced Lava\nRed Present\nGreen Present\nBlue Present\nYellow Present\nDash Road 12\nDash Lane Line 12\nDash Road 14\nDash Lane Line 14\nDash Road 16\nDash Lane Line 16\nDash Road 18\nDash Lane Line 18\nDash Road 20\nDash Lane Line 20\nDash Road 22\nDash Lane Line 22\nDash Road 24\nDash Lane Line 24\nDash Road 26\nDash Lane Line 26\nDash Road 28\nDash Lane Line 28\nDash Road 30\nDash Lane Line 30\nDash Centre Line 12\nDash Centre Line 14\nDash Centre Line 16\nDash Centre Line 18\nDash Centre Line 20\nDash Centre Line 22\nDash Centre Line 24\nDash Centre Line 26\nDash Centre Line 28\nDash Centre Line 30\nDash Road 32\nDash Lane Line 32\nDash Centre Line 32\nDash Road 34\nDash Lane Line 34\nDash Centre Line 34\nDash Road 36\nDash Lane Line 36\nDash Centre Line 36\nDash Road 38\nDash Lane Line 38\nDash Centre Line 38\nDash Road 40\nDash Lane Line 40\nDash Centre Line 40\nDash Road 42\nDash Lane Line 42\nDash Centre Line 42\nDash Road 44\nDash Lane Line 44\nDash Centre Line 44\n'
+  6910: rr => {
+    function Wr(rr) {
+      return rr instanceof Map ? rr.clear = rr.delete = rr.set = function() {
+        throw new Error("map is read-only")
+      } : rr instanceof Set && (rr.add = rr.clear = rr.delete = function() {
+        throw new Error("set is read-only")
+      }), Object.freeze(rr), Object.getOwnPropertyNames(rr).forEach((or => {
+        const mr = rr[or],
+          xr = typeof mr;
+        "object" !== xr && "function" !== xr || Object.isFrozen(mr) || Wr(mr)
+      })), rr
+    }
+    class or {
+      constructor(rr) {
+        void 0 === rr.data && (rr.data = {}), this.data = rr.data, this.isMatchIgnored = !1
+      }
+      ignoreMatch() {
+        this.isMatchIgnored = !0
+      }
+    }
+
+    function mr(rr) {
+      return rr.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#x27;")
+    }
+
+    function xr(rr) {
+      const Wr = Object.create(null);
+      for (const Vr in rr) Wr[Vr] = rr[Vr];
+      for (var or = arguments.length, mr = new Array(or > 1 ? or - 1 : 0), xr = 1; xr < or; xr++) mr[xr - 1] = arguments[xr];
+      return mr.forEach((function(rr) {
+        for (const or in rr) Wr[or] = rr[or]
+      })), Wr
+    }
+    const Vr = rr => !!rr.scope;
+    class Zr {
+      constructor(rr, Wr) {
+        this.buffer = "", this.classPrefix = Wr.classPrefix, rr.walk(this)
+      }
+      addText(rr) {
+        this.buffer += mr(rr)
+      }
+      openNode(rr) {
+        if (!Vr(rr)) return;
+        const Wr = ((rr, Wr) => {
+          let {
+            prefix: or
+          } = Wr;
+          if (rr.startsWith("language:")) return rr.replace("language:", "language-");
+          if (rr.includes(".")) {
+            const Wr = rr.split(".");
+            return [`${or}${Wr.shift()}`, ...Wr.map(((rr, Wr) => `${rr}${"_".repeat(Wr+1)}`))].join(" ")
+          }
+          return `${or}${rr}`
+        })(rr.scope, {
+          prefix: this.classPrefix
+        });
+        this.span(Wr)
+      }
+      closeNode(rr) {
+        Vr(rr) && (this.buffer += "</span>")
+      }
+      value() {
+        return this.buffer
+      }
+      span(rr) {
+        this.buffer += `<span class="${rr}">`
+      }
+    }
+    const dr = function() {
+      let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+      const Wr = {
+        children: []
+      };
+      return Object.assign(Wr, rr), Wr
+    };
+    class Rr {
+      constructor() {
+        this.bK = dr(), this.stack = [this.bK]
+      }
+      get top() {
+        return this.stack[this.stack.length - 1]
+      }
+      get root() {
+        return this.bK
+      }
+      add(rr) {
+        this.top.children.push(rr)
+      }
+      openNode(rr) {
+        const Wr = dr({
+          scope: rr
+        });
+        this.add(Wr), this.stack.push(Wr)
+      }
+      closeNode() {
+        if (this.stack.length > 1) return this.stack.pop()
+      }
+      closeAllNodes() {
+        for (; this.closeNode(););
+      }
+      toJSON() {
+        return JSON.stringify(this.bK, null, 4)
+      }
+      walk(rr) {
+        return this.constructor._walk(rr, this.bK)
+      }
+      static _walk(rr, Wr) {
+        return "string" === typeof Wr ? rr.addText(Wr) : Wr.children && (rr.openNode(Wr), Wr.children.forEach((Wr => this._walk(rr, Wr))), rr.closeNode(Wr)), rr
+      }
+      static _collapse(rr) {
+        "string" !== typeof rr && rr.children && (rr.children.every((rr => "string" === typeof rr)) ? rr.children = [rr.children.join("")] : rr.children.forEach((rr => {
+          Rr._collapse(rr)
+        })))
+      }
+    }
+    class gr extends Rr {
+      constructor(rr) {
+        super(), this.options = rr
+      }
+      addText(rr) {
+        "" !== rr && this.add(rr)
+      }
+      startScope(rr) {
+        this.openNode(rr)
+      }
+      endScope() {
+        this.closeNode()
+      }
+      __addSublanguage(rr, Wr) {
+        const or = rr.root;
+        Wr && (or.scope = `language:${Wr}`), this.add(or)
+      }
+      toHTML() {
+        return new Zr(this, this.options).value()
+      }
+      finalize() {
+        return this.closeAllNodes(), !0
+      }
+    }
+
+    function Xr(rr) {
+      return rr ? "string" === typeof rr ? rr : rr.source : null
+    }
+
+    function nr(rr) {
+      return Br("(?=", rr, ")")
+    }
+
+    function Sr(rr) {
+      return Br("(?:", rr, ")*")
+    }
+
+    function Er(rr) {
+      return Br("(?:", rr, ")?")
+    }
+
+    function Br() {
+      for (var rr = arguments.length, Wr = new Array(rr), or = 0; or < rr; or++) Wr[or] = arguments[or];
+      return Wr.map((rr => Xr(rr))).join("")
+    }
+
+    function Nr() {
+      for (var rr = arguments.length, Wr = new Array(rr), or = 0; or < rr; or++) Wr[or] = arguments[or];
+      const mr = function(rr) {
+        const Wr = rr[rr.length - 1];
+        return "object" === typeof Wr && Wr.constructor === Object ? (rr.splice(rr.length - 1, 1), Wr) : {}
+      }(Wr);
+      return "(" + (mr.capture ? "" : "?:") + Wr.map((rr => Xr(rr))).join("|") + ")"
+    }
+
+    function Ur(rr) {
+      return new RegExp(rr.toString() + "|").exec("").length - 1
+    }
+    const zr = /\[(?:[^\\\]]|\\.)*\]|\(\??|\\([1-9][0-9]*)|\\./;
+
+    function Dr(rr, Wr) {
+      let {
+        joinWith: or
+      } = Wr, mr = 0;
+      return rr.map((rr => {
+        mr += 1;
+        const Wr = mr;
+        let or = Xr(rr),
+          xr = "";
+        for (; or.length > 0;) {
+          const rr = zr.exec(or);
+          if (!rr) {
+            xr += or;
+            break
+          }
+          xr += or.substring(0, rr.index), or = or.substring(rr.index + rr[0].length), "\\" === rr[0][0] && rr[1] ? xr += "\\" + String(Number(rr[1]) + Wr) : (xr += rr[0], "(" === rr[0] && mr++)
+        }
+        return xr
+      })).map((rr => `(${rr})`)).join(or)
+    }
+    const pr = "[a-zA-Z]\\w*",
+      Kr = "[a-zA-Z_]\\w*",
+      Lr = "\\b\\d+(\\.\\d+)?",
+      lr = "(-?)(\\b0[xX][a-fA-F0-9]+|(\\b\\d+(\\.\\d*)?|\\.\\d+)([eE][-+]?\\d+)?)",
+      Qr = "\\b(0b[01]+)",
+      Fr = {
+        vn: "\\\\[\\s\\S]",
+        relevance: 0
+      },
+      ar = {
+        scope: "string",
+        vn: "'",
+        end: "'",
+        illegal: "\\n",
+        contains: [Fr]
+      },
+      Cr = {
+        scope: "string",
+        vn: '"',
+        end: '"',
+        illegal: "\\n",
+        contains: [Fr]
+      },
+      Ar = function(rr, Wr) {
+        const or = xr({
+          scope: "comment",
+          vn: rr,
+          end: Wr,
+          contains: []
+        }, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {});
+        or.contains.push({
+          scope: "doctag",
+          vn: "[ ]*(?=(TODO|FIXME|NOTE|BUG|OPTIMIZE|HACK|XXX):)",
+          end: /(TODO|FIXME|NOTE|BUG|OPTIMIZE|HACK|XXX):/,
+          excludeBegin: !0,
+          relevance: 0
+        });
+        const mr = Nr("I", "a", "is", "so", "us", "to", "at", "if", "in", "it", "on", /[A-Za-z]+['](d|ve|re|ll|t|s|n)/, /[A-Za-z]+[-][a-z]+/, /[A-Za-z][a-z]{2,}/);
+        return or.contains.push({
+          vn: Br(/[ ]+/, "(", mr, /[.]?[:]?([.][ ]|[ ])/, "){3}")
+        }), or
+      },
+      fr = Ar("//", "$"),
+      wr = Ar("/\\*", "\\*/"),
+      Or = Ar("#", "$"),
+      kr = {
+        scope: "number",
+        vn: Lr,
+        relevance: 0
+      },
+      hr = {
+        scope: "number",
+        vn: lr,
+        relevance: 0
+      },
+      cr = {
+        scope: "number",
+        vn: Qr,
+        relevance: 0
+      },
+      br = {
+        scope: "regexp",
+        vn: /\/(?=[^/\n]*\/)/,
+        end: /\/[gimuy]*/,
+        contains: [Fr, {
+          vn: /\[/,
+          end: /\]/,
+          relevance: 0,
+          contains: [Fr]
+        }]
+      },
+      Gr = {
+        scope: "title",
+        vn: pr,
+        relevance: 0
+      },
+      tr = {
+        scope: "title",
+        vn: Kr,
+        relevance: 0
+      },
+      er = {
+        vn: "\\.\\s*" + Kr,
+        relevance: 0
+      };
+    var Ir = Object.freeze({
+      __proto__: null,
+      APOS_STRING_MODE: ar,
+      BACKSLASH_ESCAPE: Fr,
+      BINARY_NUMBER_MODE: cr,
+      BINARY_NUMBER_RE: Qr,
+      COMMENT: Ar,
+      C_BLOCK_COMMENT_MODE: wr,
+      C_LINE_COMMENT_MODE: fr,
+      C_NUMBER_MODE: hr,
+      C_NUMBER_RE: lr,
+      END_SAME_AS_BEGIN: function(rr) {
+        return Object.assign(rr, {
+          "on:begin": (rr, Wr) => {
+            Wr.data._beginMatch = rr[1]
+          },
+          "on:end": (rr, Wr) => {
+            Wr.data._beginMatch !== rr[1] && Wr.ignoreMatch()
+          }
+        })
+      },
+      HASH_COMMENT_MODE: Or,
+      IDENT_RE: pr,
+      MATCH_NOTHING_RE: /\b\B/,
+      METHOD_GUARD: er,
+      NUMBER_MODE: kr,
+      NUMBER_RE: Lr,
+      PHRASAL_WORDS_MODE: {
+        vn: /\b(a|an|the|are|I'm|isn't|don't|doesn't|won't|but|just|should|pretty|simply|enough|gonna|going|wtf|so|such|will|you|your|they|like|more)\b/
+      },
+      QUOTE_STRING_MODE: Cr,
+      REGEXP_MODE: br,
+      RE_STARTERS_RE: "!|!=|!==|%|%=|&|&&|&=|\\*|\\*=|\\+|\\+=|,|-|-=|/=|/|:|;|<<|<<=|<=|<|===|==|=|>>>=|>>=|>=|>>>|>>|>|\\?|\\[|\\{|\\(|\\^|\\^=|\\||\\|=|\\|\\||~",
+      SHEBANG: function() {
+        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        const Wr = /^#![ ]*\//;
+        return rr.binary && (rr.vn = Br(Wr, /.*\b/, rr.binary, /\b.*/)), xr({
+          scope: "meta",
+          vn: Wr,
+          end: /$/,
+          relevance: 0,
+          "on:begin": (rr, Wr) => {
+            0 !== rr.index && Wr.ignoreMatch()
+          }
+        }, rr)
+      },
+      TITLE_MODE: Gr,
+      UNDERSCORE_IDENT_RE: Kr,
+      UNDERSCORE_TITLE_MODE: tr
+    });
+
+    function vr(rr, Wr) {
+      "." === rr.input[rr.index - 1] && Wr.ignoreMatch()
+    }
+
+    function Mr(rr, Wr) {
+      void 0 !== rr.className && (rr.scope = rr.className, delete rr.className)
+    }
+
+    function Jr(rr, Wr) {
+      Wr && rr.beginKeywords && (rr.vn = "\\b(" + rr.beginKeywords.split(" ").join("|") + ")(?!\\.)(?=\\b|\\s)", rr.__beforeBegin = vr, rr.keywords = rr.keywords || rr.beginKeywords, delete rr.beginKeywords, void 0 === rr.relevance && (rr.relevance = 0))
+    }
+
+    function qr(rr, Wr) {
+      Array.isArray(rr.illegal) && (rr.illegal = Nr(...rr.illegal))
+    }
+
+    function Hr(rr, Wr) {
+      if (rr.match) {
+        if (rr.vn || rr.end) throw new Error("begin & end are not supported with match");
+        rr.vn = rr.match, delete rr.match
+      }
+    }
+
+    function ur(rr, Wr) {
+      void 0 === rr.relevance && (rr.relevance = 1)
+    }
+    const Tr = (rr, Wr) => {
+        if (!rr.beforeMatch) return;
+        if (rr.starts) throw new Error("beforeMatch cannot be used with starts");
+        const or = Object.assign({}, rr);
+        Object.keys(rr).forEach((Wr => {
+          delete rr[Wr]
+        })), rr.keywords = or.keywords, rr.vn = Br(or.beforeMatch, nr(or.vn)), rr.starts = {
+          relevance: 0,
+          contains: [Object.assign(or, {
+            endsParent: !0
+          })]
+        }, rr.relevance = 0, delete or.beforeMatch
+      },
+      Yr = ["of", "and", "for", "in", "not", "or", "if", "then", "parent", "list", "value"];
+
+    function sr(rr, Wr) {
+      let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "keyword";
+      const mr = Object.create(null);
+      return "string" === typeof rr ? xr(or, rr.split(" ")) : Array.isArray(rr) ? xr(or, rr) : Object.keys(rr).forEach((function(or) {
+        Object.assign(mr, sr(rr[or], Wr, or))
+      })), mr;
+
+      function xr(rr, or) {
+        Wr && (or = or.map((rr => rr.toLowerCase()))), or.forEach((function(Wr) {
+          const or = Wr.split("|");
+          mr[or[0]] = [rr, yr(or[0], or[1])]
+        }))
+      }
+    }
+
+    function yr(rr, Wr) {
+      return Wr ? Number(Wr) : function(rr) {
+        return Yr.includes(rr.toLowerCase())
+      }(rr) ? 0 : 1
+    }
+    const ir = {},
+      Pr = rr => {
+        console.error(rr)
+      },
+      jr = function(rr) {
+        for (var Wr = arguments.length, or = new Array(Wr > 1 ? Wr - 1 : 0), mr = 1; mr < Wr; mr++) or[mr - 1] = arguments[mr];
+        console.log(`WARN: ${rr}`, ...or)
+      },
+      rW = (rr, Wr) => {
+        ir[`${rr}/${Wr}`] || (console.log(`Deprecated as of ${rr}. ${Wr}`), ir[`${rr}/${Wr}`] = !0)
+      },
+      WW = new Error;
+
+    function oW(rr, Wr, or) {
+      let {
+        key: mr
+      } = or, xr = 0;
+      const Vr = rr[mr],
+        Zr = {},
+        dr = {};
+      for (let Rr = 1; Rr <= Wr.length; Rr++) dr[Rr + xr] = Vr[Rr], Zr[Rr + xr] = !0, xr += Ur(Wr[Rr - 1]);
+      rr[mr] = dr, rr[mr]._emit = Zr, rr[mr]._multi = !0
+    }
+
+    function mW(rr) {
+      ! function(rr) {
+        rr.scope && "object" === typeof rr.scope && null !== rr.scope && (rr.beginScope = rr.scope, delete rr.scope)
+      }(rr), "string" === typeof rr.beginScope && (rr.beginScope = {
+          _wrap: rr.beginScope
+        }), "string" === typeof rr.endScope && (rr.endScope = {
+          _wrap: rr.endScope
+        }),
+        function(rr) {
+          if (Array.isArray(rr.vn)) {
+            if (rr.skip || rr.excludeBegin || rr.returnBegin) throw Pr("skip, excludeBegin, returnBegin not compatible with beginScope: {}"), WW;
+            if ("object" !== typeof rr.beginScope || null === rr.beginScope) throw Pr("beginScope must be object"), WW;
+            oW(rr, rr.vn, {
+              key: "beginScope"
+            }), rr.vn = Dr(rr.vn, {
+              joinWith: ""
+            })
+          }
+        }(rr),
+        function(rr) {
+          if (Array.isArray(rr.end)) {
+            if (rr.skip || rr.excludeEnd || rr.returnEnd) throw Pr("skip, excludeEnd, returnEnd not compatible with endScope: {}"), WW;
+            if ("object" !== typeof rr.endScope || null === rr.endScope) throw Pr("endScope must be object"), WW;
+            oW(rr, rr.end, {
+              key: "endScope"
+            }), rr.end = Dr(rr.end, {
+              joinWith: ""
+            })
+          }
+        }(rr)
+    }
+
+    function xW(rr) {
+      function Wr(Wr, or) {
+        return new RegExp(Xr(Wr), "m" + (rr.case_insensitive ? "i" : "") + (rr.unicodeRegex ? "u" : "") + (or ? "g" : ""))
+      }
+      class or {
+        constructor() {
+          this.matchIndexes = {}, this.regexes = [], this.matchAt = 1, this.position = 0
+        }
+        addRule(rr, Wr) {
+          Wr.position = this.position++, this.matchIndexes[this.matchAt] = Wr, this.regexes.push([Wr, rr]), this.matchAt += Ur(rr) + 1
+        }
+        compile() {
+          0 === this.regexes.length && (this.exec = () => null);
+          const rr = this.regexes.map((rr => rr[1]));
+          this.matcherRe = Wr(Dr(rr, {
+            joinWith: "|"
+          }), !0), this.lastIndex = 0
+        }
+        exec(rr) {
+          this.matcherRe.lastIndex = this.lastIndex;
+          const Wr = this.matcherRe.exec(rr);
+          if (!Wr) return null;
+          const or = Wr.findIndex(((rr, Wr) => Wr > 0 && void 0 !== rr)),
+            mr = this.matchIndexes[or];
+          return Wr.splice(0, or), Object.assign(Wr, mr)
+        }
+      }
+      class mr {
+        constructor() {
+          this.rules = [], this.multiRegexes = [], this.count = 0, this.lastIndex = 0, this.regexIndex = 0
+        }
+        getMatcher(rr) {
+          if (this.multiRegexes[rr]) return this.multiRegexes[rr];
+          const Wr = new or;
+          return this.rules.slice(rr).forEach((rr => {
+            let [or, mr] = rr;
+            return Wr.addRule(or, mr)
+          })), Wr.compile(), this.multiRegexes[rr] = Wr, Wr
+        }
+        resumingScanAtSamePosition() {
+          return 0 !== this.regexIndex
+        }
+        considerAll() {
+          this.regexIndex = 0
+        }
+        addRule(rr, Wr) {
+          this.rules.push([rr, Wr]), "vn" === Wr.type && this.count++
+        }
+        exec(rr) {
+          const Wr = this.getMatcher(this.regexIndex);
+          Wr.lastIndex = this.lastIndex;
+          let or = Wr.exec(rr);
+          if (this.resumingScanAtSamePosition())
+            if (or && or.index === this.lastIndex);
+            else {
+              const Wr = this.getMatcher(0);
+              Wr.lastIndex = this.lastIndex + 1, or = Wr.exec(rr)
+            } return or && (this.regexIndex += or.position + 1, this.regexIndex === this.count && this.considerAll()), or
+        }
+      }
+      if (rr.compilerExtensions || (rr.compilerExtensions = []), rr.contains && rr.contains.includes("self")) throw new Error("ERR: contains `self` is not supported at the top-level of a language.  See documentation.");
+      return rr.classNameAliases = xr(rr.classNameAliases || {}),
+        function or(Vr, Zr) {
+          const dr = Vr;
+          if (Vr.isCompiled) return dr;
+          [Mr, Hr, mW, Tr].forEach((rr => rr(Vr, Zr))), rr.compilerExtensions.forEach((rr => rr(Vr, Zr))), Vr.__beforeBegin = null, [Jr, qr, ur].forEach((rr => rr(Vr, Zr))), Vr.isCompiled = !0;
+          let Rr = null;
+          return "object" === typeof Vr.keywords && Vr.keywords.$pattern && (Vr.keywords = Object.assign({}, Vr.keywords), Rr = Vr.keywords.$pattern, delete Vr.keywords.$pattern), Rr = Rr || /\w+/, Vr.keywords && (Vr.keywords = sr(Vr.keywords, rr.case_insensitive)), dr.keywordPatternRe = Wr(Rr, !0), Zr && (Vr.vn || (Vr.vn = /\B|\b/), dr.beginRe = Wr(dr.vn), Vr.end || Vr.endsWithParent || (Vr.end = /\B|\b/), Vr.end && (dr.endRe = Wr(dr.end)), dr.terminatorEnd = Xr(dr.end) || "", Vr.endsWithParent && Zr.terminatorEnd && (dr.terminatorEnd += (Vr.end ? "|" : "") + Zr.terminatorEnd)), Vr.illegal && (dr.illegalRe = Wr(Vr.illegal)), Vr.contains || (Vr.contains = []), Vr.contains = [].concat(...Vr.contains.map((function(rr) {
+            return function(rr) {
+              rr.variants && !rr.cachedVariants && (rr.cachedVariants = rr.variants.map((function(Wr) {
+                return xr(rr, {
+                  variants: null
+                }, Wr)
+              })));
+              if (rr.cachedVariants) return rr.cachedVariants;
+              if (VW(rr)) return xr(rr, {
+                starts: rr.starts ? xr(rr.starts) : null
+              });
+              if (Object.isFrozen(rr)) return xr(rr);
+              return rr
+            }("self" === rr ? Vr : rr)
+          }))), Vr.contains.forEach((function(rr) {
+            or(rr, dr)
+          })), Vr.starts && or(Vr.starts, Zr), dr.matcher = function(rr) {
+            const Wr = new mr;
+            return rr.contains.forEach((rr => Wr.addRule(rr.vn, {
+              rule: rr,
+              type: "vn"
+            }))), rr.terminatorEnd && Wr.addRule(rr.terminatorEnd, {
+              type: "end"
+            }), rr.illegal && Wr.addRule(rr.illegal, {
+              type: "illegal"
+            }), Wr
+          }(dr), dr
+        }(rr)
+    }
+
+    function VW(rr) {
+      return !!rr && (rr.endsWithParent || VW(rr.starts))
+    }
+    class ZW extends Error {
+      constructor(rr, Wr) {
+        super(rr), this.name = "HTMLInjectionError", this.html = Wr
+      }
+    }
+    const dW = mr,
+      RW = xr,
+      gW = Symbol("nomatch"),
+      XW = function(rr) {
+        const mr = Object.create(null),
+          xr = Object.create(null),
+          Vr = [];
+        let Zr = !0;
+        const dr = "Could not find the language '{}', did you forget to load/include a language module?",
+          Rr = {
+            disableAutodetect: !0,
+            name: "Plain text",
+            contains: []
+          };
+        let Xr = {
+          ignoreUnescapedHTML: !1,
+          throwUnescapedHTML: !1,
+          noHighlightRe: /^(no-?highlight)$/i,
+          languageDetectRe: /\blang(?:uage)?-([\w-]+)\b/i,
+          classPrefix: "hljs-",
+          cssSelector: "pre code",
+          languages: null,
+          __emitter: gr
+        };
+
+        function Ur(rr) {
+          return Xr.noHighlightRe.test(rr)
+        }
+
+        function zr(rr, Wr, or) {
+          let mr = "",
+            xr = "";
+          "object" === typeof Wr ? (mr = rr, or = Wr.ignoreIllegals, xr = Wr.language) : (rW("10.7.0", "highlight(lang, code, ...args) has been deprecated."), rW("10.7.0", "Please use highlight(code, options) instead.\nhttps://github.com/highlightjs/highlight.js/issues/2277"), xr = rr, mr = Wr), void 0 === or && (or = !0);
+          const Vr = {
+            code: mr,
+            language: xr
+          };
+          Cr("before:highlight", Vr);
+          const Zr = Vr.result ? Vr.result : Dr(Vr.language, Vr.code, or);
+          return Zr.code = Vr.code, Cr("after:highlight", Zr), Zr
+        }
+
+        function Dr(rr, Wr, xr, Vr) {
+          const Rr = Object.create(null);
+
+          function gr() {
+            if (!Cr.keywords) return void fr.addText(wr);
+            let rr = 0;
+            Cr.keywordPatternRe.lastIndex = 0;
+            let Wr = Cr.keywordPatternRe.exec(wr),
+              or = "";
+            for (; Wr;) {
+              or += wr.substring(rr, Wr.index);
+              const xr = lr.case_insensitive ? Wr[0].toLowerCase() : Wr[0],
+                Vr = (mr = xr, Cr.keywords[mr]);
+              if (Vr) {
+                const [rr, mr] = Vr;
+                if (fr.addText(or), or = "", Rr[xr] = (Rr[xr] || 0) + 1, Rr[xr] <= 7 && (Or += mr), rr.startsWith("_")) or += Wr[0];
+                else {
+                  const or = lr.classNameAliases[rr] || rr;
+                  Sr(Wr[0], or)
+                }
+              } else or += Wr[0];
+              rr = Cr.keywordPatternRe.lastIndex, Wr = Cr.keywordPatternRe.exec(wr)
+            }
+            var mr;
+            or += wr.substring(rr), fr.addText(or)
+          }
+
+          function nr() {
+            null != Cr.subLanguage ? function() {
+              if ("" === wr) return;
+              let rr = null;
+              if ("string" === typeof Cr.subLanguage) {
+                if (!mr[Cr.subLanguage]) return void fr.addText(wr);
+                rr = Dr(Cr.subLanguage, wr, !0, Ar[Cr.subLanguage]), Ar[Cr.subLanguage] = rr._top
+              } else rr = pr(wr, Cr.subLanguage.length ? Cr.subLanguage : null);
+              Cr.relevance > 0 && (Or += rr.relevance), fr.__addSublanguage(rr._emitter, rr.language)
+            }() : gr(), wr = ""
+          }
+
+          function Sr(rr, Wr) {
+            "" !== rr && (fr.startScope(Wr), fr.addText(rr), fr.endScope())
+          }
+
+          function Er(rr, Wr) {
+            let or = 1;
+            const mr = Wr.length - 1;
+            for (; or <= mr;) {
+              if (!rr._emit[or]) {
+                or++;
+                continue
+              }
+              const mr = lr.classNameAliases[rr[or]] || rr[or],
+                xr = Wr[or];
+              mr ? Sr(xr, mr) : (wr = xr, gr(), wr = ""), or++
+            }
+          }
+
+          function Br(rr, Wr) {
+            return rr.scope && "string" === typeof rr.scope && fr.openNode(lr.classNameAliases[rr.scope] || rr.scope), rr.beginScope && (rr.beginScope._wrap ? (Sr(wr, lr.classNameAliases[rr.beginScope._wrap] || rr.beginScope._wrap), wr = "") : rr.beginScope._multi && (Er(rr.beginScope, Wr), wr = "")), Cr = Object.create(rr, {
+              parent: {
+                value: Cr
+              }
+            }), Cr
+          }
+
+          function Nr(rr, Wr, mr) {
+            let xr = function(rr, Wr) {
+              const or = rr && rr.exec(Wr);
+              return or && 0 === or.index
+            }(rr.endRe, mr);
+            if (xr) {
+              if (rr["on:end"]) {
+                const mr = new or(rr);
+                rr["on:end"](Wr, mr), mr.isMatchIgnored && (xr = !1)
+              }
+              if (xr) {
+                for (; rr.endsParent && rr.parent;) rr = rr.parent;
+                return rr
+              }
+            }
+            if (rr.endsWithParent) return Nr(rr.parent, Wr, mr)
+          }
+
+          function Ur(rr) {
+            return 0 === Cr.matcher.regexIndex ? (wr += rr[0], 1) : (cr = !0, 0)
+          }
+
+          function zr(rr) {
+            const or = rr[0],
+              mr = Wr.substring(rr.index),
+              xr = Nr(Cr, rr, mr);
+            if (!xr) return gW;
+            const Vr = Cr;
+            Cr.endScope && Cr.endScope._wrap ? (nr(), Sr(or, Cr.endScope._wrap)) : Cr.endScope && Cr.endScope._multi ? (nr(), Er(Cr.endScope, rr)) : Vr.skip ? wr += or : (Vr.returnEnd || Vr.excludeEnd || (wr += or), nr(), Vr.excludeEnd && (wr = or));
+            do {
+              Cr.scope && fr.closeNode(), Cr.skip || Cr.subLanguage || (Or += Cr.relevance), Cr = Cr.parent
+            } while (Cr !== xr.parent);
+            return xr.starts && Br(xr.starts, rr), Vr.returnEnd ? 0 : or.length
+          }
+          let Kr = {};
+
+          function Lr(mr, Vr) {
+            const dr = Vr && Vr[0];
+            if (wr += mr, null == dr) return nr(), 0;
+            if ("vn" === Kr.type && "end" === Vr.type && Kr.index === Vr.index && "" === dr) {
+              if (wr += Wr.slice(Vr.index, Vr.index + 1), !Zr) {
+                const Wr = new Error(`0 width match regex (${rr})`);
+                throw Wr.languageName = rr, Wr.badRule = Kr.rule, Wr
+              }
+              return 1
+            }
+            if (Kr = Vr, "vn" === Vr.type) return function(rr) {
+              const Wr = rr[0],
+                mr = rr.rule,
+                xr = new or(mr),
+                Vr = [mr.__beforeBegin, mr["on:begin"]];
+              for (const or of Vr)
+                if (or && (or(rr, xr), xr.isMatchIgnored)) return Ur(Wr);
+              return mr.skip ? wr += Wr : (mr.excludeBegin && (wr += Wr), nr(), mr.returnBegin || mr.excludeBegin || (wr = Wr)), Br(mr, rr), mr.returnBegin ? 0 : Wr.length
+            }(Vr);
+            if ("illegal" === Vr.type && !xr) {
+              const rr = new Error('Illegal lexeme "' + dr + '" for mode "' + (Cr.scope || "<unnamed>") + '"');
+              throw rr.mode = Cr, rr
+            }
+            if ("end" === Vr.type) {
+              const rr = zr(Vr);
+              if (rr !== gW) return rr
+            }
+            if ("illegal" === Vr.type && "" === dr) return wr += "\n", 1;
+            if (hr > 1e5 && hr > 3 * Vr.index) {
+              throw new Error("potential infinite loop, way more iterations than matches")
+            }
+            return wr += dr, dr.length
+          }
+          const lr = Qr(rr);
+          if (!lr) throw Pr(dr.replace("{}", rr)), new Error('Unknown language: "' + rr + '"');
+          const Fr = xW(lr);
+          let ar = "",
+            Cr = Vr || Fr;
+          const Ar = {},
+            fr = new Xr.__emitter(Xr);
+          ! function() {
+            const rr = [];
+            for (let Wr = Cr; Wr !== lr; Wr = Wr.parent) Wr.scope && rr.unshift(Wr.scope);
+            rr.forEach((rr => fr.openNode(rr)))
+          }();
+          let wr = "",
+            Or = 0,
+            kr = 0,
+            hr = 0,
+            cr = !1;
+          try {
+            if (lr.__emitTokens) lr.__emitTokens(Wr, fr);
+            else {
+              for (Cr.matcher.considerAll();;) {
+                hr++, cr ? cr = !1 : Cr.matcher.considerAll(), Cr.matcher.lastIndex = kr;
+                const rr = Cr.matcher.exec(Wr);
+                if (!rr) break;
+                const or = Lr(Wr.substring(kr, rr.index), rr);
+                kr = rr.index + or
+              }
+              Lr(Wr.substring(kr))
+            }
+            return fr.finalize(), ar = fr.toHTML(), {
+              language: rr,
+              value: ar,
+              relevance: Or,
+              illegal: !1,
+              _emitter: fr,
+              _top: Cr
+            }
+          } catch (br) {
+            if (br.message && br.message.includes("Illegal")) return {
+              language: rr,
+              value: dW(Wr),
+              illegal: !0,
+              relevance: 0,
+              _illegalBy: {
+                message: br.message,
+                index: kr,
+                context: Wr.slice(kr - 100, kr + 100),
+                mode: br.mode,
+                resultSoFar: ar
+              },
+              _emitter: fr
+            };
+            if (Zr) return {
+              language: rr,
+              value: dW(Wr),
+              illegal: !1,
+              relevance: 0,
+              errorRaised: br,
+              _emitter: fr,
+              _top: Cr
+            };
+            throw br
+          }
+        }
+
+        function pr(rr, Wr) {
+          Wr = Wr || Xr.languages || Object.keys(mr);
+          const or = function(rr) {
+              const Wr = {
+                value: dW(rr),
+                illegal: !1,
+                relevance: 0,
+                _top: Rr,
+                _emitter: new Xr.__emitter(Xr)
+              };
+              return Wr._emitter.addText(rr), Wr
+            }(rr),
+            xr = Wr.filter(Qr).filter(ar).map((Wr => Dr(Wr, rr, !1)));
+          xr.unshift(or);
+          const Vr = xr.sort(((rr, Wr) => {
+              if (rr.relevance !== Wr.relevance) return Wr.relevance - rr.relevance;
+              if (rr.language && Wr.language) {
+                if (Qr(rr.language).supersetOf === Wr.language) return 1;
+                if (Qr(Wr.language).supersetOf === rr.language) return -1
+              }
+              return 0
+            })),
+            [Zr, dr] = Vr,
+            gr = Zr;
+          return gr.secondBest = dr, gr
+        }
+
+        function Kr(rr) {
+          let Wr = null;
+          const or = function(rr) {
+            let Wr = rr.className + " ";
+            Wr += rr.parentNode ? rr.parentNode.className : "";
+            const or = Xr.languageDetectRe.exec(Wr);
+            if (or) {
+              const Wr = Qr(or[1]);
+              return Wr || (jr(dr.replace("{}", or[1])), jr("Falling back to no-highlight mode for this block.", rr)), Wr ? or[1] : "no-highlight"
+            }
+            return Wr.split(/\s+/).find((rr => Ur(rr) || Qr(rr)))
+          }(rr);
+          if (Ur(or)) return;
+          if (Cr("before:highlightElement", {
+              el: rr,
+              language: or
+            }), rr.dataset.highlighted) return void console.log("Element previously highlighted. To highlight again, first unset `dataset.highlighted`.", rr);
+          if (rr.children.length > 0 && (Xr.ignoreUnescapedHTML || (console.warn("One of your code blocks includes unescaped HTML. This is a potentially serious security risk."), console.warn("https://github.com/highlightjs/highlight.js/wiki/security"), console.warn("The element with unescaped HTML:"), console.warn(rr)), Xr.throwUnescapedHTML)) {
+            throw new ZW("One of your code blocks includes unescaped HTML.", rr.innerHTML)
+          }
+          Wr = rr;
+          const mr = Wr.textContent,
+            Vr = or ? zr(mr, {
+              language: or,
+              ignoreIllegals: !0
+            }) : pr(mr);
+          rr.innerHTML = Vr.value, rr.dataset.highlighted = "yes",
+            function(rr, Wr, or) {
+              const mr = Wr && xr[Wr] || or;
+              rr.classList.add("hljs"), rr.classList.add(`language-${mr}`)
+            }(rr, or, Vr.language), rr.result = {
+              language: Vr.language,
+              re: Vr.relevance,
+              relevance: Vr.relevance
+            }, Vr.secondBest && (rr.secondBest = {
+              language: Vr.secondBest.language,
+              relevance: Vr.secondBest.relevance
+            }), Cr("after:highlightElement", {
+              el: rr,
+              result: Vr,
+              text: mr
+            })
+        }
+        let Lr = !1;
+
+        function lr() {
+          if ("loading" === document.readyState) return Lr || window.addEventListener("DOMContentLoaded", (function() {
+            lr()
+          }), !1), void(Lr = !0);
+          document.querySelectorAll(Xr.cssSelector).forEach(Kr)
+        }
+
+        function Qr(rr) {
+          return rr = (rr || "").toLowerCase(), mr[rr] || mr[xr[rr]]
+        }
+
+        function Fr(rr, Wr) {
+          let {
+            languageName: or
+          } = Wr;
+          "string" === typeof rr && (rr = [rr]), rr.forEach((rr => {
+            xr[rr.toLowerCase()] = or
+          }))
+        }
+
+        function ar(rr) {
+          const Wr = Qr(rr);
+          return Wr && !Wr.disableAutodetect
+        }
+
+        function Cr(rr, Wr) {
+          const or = rr;
+          Vr.forEach((function(rr) {
+            rr[or] && rr[or](Wr)
+          }))
+        }
+        Object.assign(rr, {
+          highlight: zr,
+          highlightAuto: pr,
+          highlightAll: lr,
+          highlightElement: Kr,
+          highlightBlock: function(rr) {
+            return rW("10.7.0", "highlightBlock will be removed entirely in v12.0"), rW("10.7.0", "Please use highlightElement now."), Kr(rr)
+          },
+          configure: function(rr) {
+            Xr = RW(Xr, rr)
+          },
+          initHighlighting: () => {
+            lr(), rW("10.6.0", "initHighlighting() deprecated.  Use highlightAll() now.")
+          },
+          initHighlightingOnLoad: function() {
+            lr(), rW("10.6.0", "initHighlightingOnLoad() deprecated.  Use highlightAll() now.")
+          },
+          registerLanguage: function(Wr, or) {
+            let xr = null;
+            try {
+              xr = or(rr)
+            } catch (Vr) {
+              if (Pr("Language definition for '{}' could not be registered.".replace("{}", Wr)), !Zr) throw Vr;
+              Pr(Vr), xr = Rr
+            }
+            xr.name || (xr.name = Wr), mr[Wr] = xr, xr.rawDefinition = or.bind(null, rr), xr.aliases && Fr(xr.aliases, {
+              languageName: Wr
+            })
+          },
+          unregisterLanguage: function(rr) {
+            delete mr[rr];
+            for (const Wr of Object.keys(xr)) xr[Wr] === rr && delete xr[Wr]
+          },
+          listLanguages: function() {
+            return Object.keys(mr)
+          },
+          getLanguage: Qr,
+          registerAliases: Fr,
+          autoDetection: ar,
+          inherit: RW,
+          addPlugin: function(rr) {
+            ! function(rr) {
+              rr["before:highlightBlock"] && !rr["before:highlightElement"] && (rr["before:highlightElement"] = Wr => {
+                rr["before:highlightBlock"](Object.assign({
+                  block: Wr.el
+                }, Wr))
+              }), rr["after:highlightBlock"] && !rr["after:highlightElement"] && (rr["after:highlightElement"] = Wr => {
+                rr["after:highlightBlock"](Object.assign({
+                  block: Wr.el
+                }, Wr))
+              })
+            }(rr), Vr.push(rr)
+          },
+          removePlugin: function(rr) {
+            const Wr = Vr.indexOf(rr); - 1 !== Wr && Vr.splice(Wr, 1)
+          }
+        }), rr.debugMode = function() {
+          Zr = !1
+        }, rr.safeMode = function() {
+          Zr = !0
+        }, rr.versionString = "11.11.1", rr.regex = {
+          concat: Br,
+          lookahead: nr,
+          either: Nr,
+          optional: Er,
+          anyNumberOfTimes: Sr
+        };
+        for (const or in Ir) "object" === typeof Ir[or] && Wr(Ir[or]);
+        return Object.assign(rr, Ir), rr
+      },
+      nW = XW({});
+    nW.newInstance = () => XW({}), rr.exports = nW, nW.HighlightJS = nW, nW.default = nW
+  },
+  6901: (rr, Wr, or) => {
+    or.d(Wr, {
+      c: () => mr
+    });
+    const mr = or(6910)
+  },
+  6916: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => nr
+    });
+    const mr = "[A-Za-z$_][0-9A-Za-z$_]*",
+      xr = ["as", "in", "of", "if", "for", "while", "finally", "var", "new", "function", "do", "return", "void", "else", "break", "catch", "instanceof", "with", "throw", "case", "default", "try", "switch", "continue", "typeof", "delete", "let", "yield", "const", "class", "debugger", "async", "await", "static", "import", "from", "export", "extends", "using"],
+      Vr = ["true", "false", "null", "undefined", "NaN", "Infinity"],
+      Zr = ["Object", "Function", "Boolean", "Symbol", "Math", "Date", "Number", "BigInt", "String", "RegExp", "Array", "Float32Array", "Float64Array", "Int8Array", "Uint8Array", "Uint8ClampedArray", "Int16Array", "Int32Array", "Uint16Array", "Uint32Array", "BigInt64Array", "BigUint64Array", "Set", "Map", "WeakSet", "WeakMap", "ArrayBuffer", "SharedArrayBuffer", "Atomics", "DataView", "JSON", "Promise", "Generator", "GeneratorFunction", "AsyncFunction", "Reflect", "Proxy", "Intl", "WebAssembly"],
+      dr = ["Error", "EvalError", "InternalError", "RangeError", "ReferenceError", "SyntaxError", "TypeError", "URIError"],
+      Rr = ["setInterval", "setTimeout", "clearInterval", "clearTimeout", "require", "exports", "eval", "isFinite", "isNaN", "parseFloat", "parseInt", "decodeURI", "decodeURIComponent", "encodeURI", "encodeURIComponent", "escape", "unescape"],
+      gr = ["arguments", "this", "super", "console", "window", "document", "localStorage", "sessionStorage", "module", "global"],
+      Xr = [].concat(Rr, Zr, dr);
+
+    function nr(rr) {
+      const Wr = rr.regex,
+        or = mr,
+        nr = "<>",
+        Sr = "</>",
+        Er = {
+          vn: /<[A-Za-z0-9\\._:-]+/,
+          end: /\/[A-Za-z0-9\\._:-]+>|\/>/,
+          isTrulyOpeningTag: (rr, Wr) => {
+            const or = rr[0].length + rr.index,
+              mr = rr.input[or];
+            if ("<" === mr || "," === mr) return void Wr.ignoreMatch();
+            let xr;
+            ">" === mr && (((rr, Wr) => {
+              let {
+                after: or
+              } = Wr;
+              const mr = "</" + rr[0].slice(1);
+              return -1 !== rr.input.indexOf(mr, or)
+            })(rr, {
+              after: or
+            }) || Wr.ignoreMatch());
+            const Vr = rr.input.substring(or);
+            ((xr = Vr.match(/^\s*=/)) || (xr = Vr.match(/^\s+extends\s+/)) && 0 === xr.index) && Wr.ignoreMatch()
+          }
+        },
+        Br = {
+          $pattern: mr,
+          keyword: xr,
+          literal: Vr,
+          built_in: Xr,
+          "variable.language": gr
+        },
+        Nr = "[0-9](_?[0-9])*",
+        Ur = `\\.(${Nr})`,
+        zr = "0|[1-9](_?[0-9])*|0[0-7]*[89][0-9]*",
+        Dr = {
+          className: "number",
+          variants: [{
+            vn: `(\\b(${zr})((${Ur})|\\.)?|(${Ur}))[eE][+-]?(${Nr})\\b`
+          }, {
+            vn: `\\b(${zr})\\b((${Ur})\\b|\\.)?|(${Ur})\\b`
+          }, {
+            vn: "\\b(0|[1-9](_?[0-9])*)n\\b"
+          }, {
+            vn: "\\b0[xX][0-9a-fA-F](_?[0-9a-fA-F])*n?\\b"
+          }, {
+            vn: "\\b0[bB][0-1](_?[0-1])*n?\\b"
+          }, {
+            vn: "\\b0[oO][0-7](_?[0-7])*n?\\b"
+          }, {
+            vn: "\\b0[0-7]+n?\\b"
+          }],
+          relevance: 0
+        },
+        pr = {
+          className: "subst",
+          vn: "\\$\\{",
+          end: "\\}",
+          keywords: Br,
+          contains: []
+        },
+        Kr = {
+          vn: ".?html`",
+          end: "",
+          starts: {
+            end: "`",
+            returnEnd: !1,
+            contains: [rr.BACKSLASH_ESCAPE, pr],
+            subLanguage: "xml"
+          }
+        },
+        Lr = {
+          vn: ".?css`",
+          end: "",
+          starts: {
+            end: "`",
+            returnEnd: !1,
+            contains: [rr.BACKSLASH_ESCAPE, pr],
+            subLanguage: "css"
+          }
+        },
+        lr = {
+          vn: ".?gql`",
+          end: "",
+          starts: {
+            end: "`",
+            returnEnd: !1,
+            contains: [rr.BACKSLASH_ESCAPE, pr],
+            subLanguage: "graphql"
+          }
+        },
+        Qr = {
+          className: "string",
+          vn: "`",
+          end: "`",
+          contains: [rr.BACKSLASH_ESCAPE, pr]
+        },
+        Fr = {
+          className: "comment",
+          variants: [rr.COMMENT(/\/\*\*(?!\/)/, "\\*/", {
+            relevance: 0,
+            contains: [{
+              vn: "(?=@[A-Za-z]+)",
+              relevance: 0,
+              contains: [{
+                className: "doctag",
+                vn: "@[A-Za-z]+"
+              }, {
+                className: "type",
+                vn: "\\{",
+                end: "\\}",
+                excludeEnd: !0,
+                excludeBegin: !0,
+                relevance: 0
+              }, {
+                className: "variable",
+                vn: or + "(?=\\s*(-)|$)",
+                endsParent: !0,
+                relevance: 0
+              }, {
+                vn: /(?=[^\n])\s/,
+                relevance: 0
+              }]
+            }]
+          }), rr.C_BLOCK_COMMENT_MODE, rr.C_LINE_COMMENT_MODE]
+        },
+        ar = [rr.APOS_STRING_MODE, rr.QUOTE_STRING_MODE, Kr, Lr, lr, Qr, {
+          match: /\$\d+/
+        }, Dr];
+      pr.contains = ar.concat({
+        vn: /\{/,
+        end: /\}/,
+        keywords: Br,
+        contains: ["self"].concat(ar)
+      });
+      const Cr = [].concat(Fr, pr.contains),
+        Ar = Cr.concat([{
+          vn: /(\s*)\(/,
+          end: /\)/,
+          keywords: Br,
+          contains: ["self"].concat(Cr)
+        }]),
+        fr = {
+          className: "params",
+          vn: /(\s*)\(/,
+          end: /\)/,
+          excludeBegin: !0,
+          excludeEnd: !0,
+          keywords: Br,
+          contains: Ar
+        },
+        wr = {
+          variants: [{
+            match: [/class/, /\s+/, or, /\s+/, /extends/, /\s+/, Wr.concat(or, "(", Wr.concat(/\./, or), ")*")],
+            scope: {
+              1: "keyword",
+              3: "title.class",
+              5: "keyword",
+              7: "title.class.inherited"
+            }
+          }, {
+            match: [/class/, /\s+/, or],
+            scope: {
+              1: "keyword",
+              3: "title.class"
+            }
+          }]
+        },
+        Or = {
+          relevance: 0,
+          match: Wr.either(/\bJSON/, /\b[A-Z][a-z]+([A-Z][a-z]*|\d)*/, /\b[A-Z]{2,}([A-Z][a-z]+|\d)+([A-Z][a-z]*)*/, /\b[A-Z]{2,}[a-z]+([A-Z][a-z]+|\d)*([A-Z][a-z]*)*/),
+          className: "title.class",
+          keywords: {
+            _: [...Zr, ...dr]
+          }
+        },
+        kr = {
+          variants: [{
+            match: [/function/, /\s+/, or, /(?=\s*\()/]
+          }, {
+            match: [/function/, /\s*(?=\()/]
+          }],
+          className: {
+            1: "keyword",
+            3: "title.function"
+          },
+          label: "func.def",
+          contains: [fr],
+          illegal: /%/
+        };
+      const hr = {
+        match: Wr.concat(/\b/, (cr = [...Rr, "super", "import"].map((rr => `${rr}\\s*\\(`)), Wr.concat("(?!", cr.join("|"), ")")), or, Wr.lookahead(/\s*\(/)),
+        className: "title.function",
+        relevance: 0
+      };
+      var cr;
+      const br = {
+          vn: Wr.concat(/\./, Wr.lookahead(Wr.concat(or, /(?![0-9A-Za-z$_(])/))),
+          end: or,
+          excludeBegin: !0,
+          keywords: "prototype",
+          className: "property",
+          relevance: 0
+        },
+        Gr = {
+          match: [/get|set/, /\s+/, or, /(?=\()/],
+          className: {
+            1: "keyword",
+            3: "title.function"
+          },
+          contains: [{
+            vn: /\(\)/
+          }, fr]
+        },
+        tr = "(\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)|" + rr.UNDERSCORE_IDENT_RE + ")\\s*=>",
+        er = {
+          match: [/const|var|let/, /\s+/, or, /\s*/, /=\s*/, /(async\s*)?/, Wr.lookahead(tr)],
+          keywords: "async",
+          className: {
+            1: "keyword",
+            3: "title.function"
+          },
+          contains: [fr]
+        };
+      return {
+        name: "JavaScript",
+        aliases: ["js", "jsx", "mjs", "cjs"],
+        keywords: Br,
+        exports: {
+          PARAMS_CONTAINS: Ar,
+          CLASS_REFERENCE: Or
+        },
+        illegal: /#(?![$_A-z])/,
+        contains: [rr.SHEBANG({
+          label: "shebang",
+          binary: "node",
+          relevance: 5
+        }), {
+          label: "use_strict",
+          className: "meta",
+          relevance: 10,
+          vn: /^\s*['"]use (strict|asm)['"]/
+        }, rr.APOS_STRING_MODE, rr.QUOTE_STRING_MODE, Kr, Lr, lr, Qr, Fr, {
+          match: /\$\d+/
+        }, Dr, Or, {
+          scope: "attr",
+          match: or + Wr.lookahead(":"),
+          relevance: 0
+        }, er, {
+          vn: "(" + rr.RE_STARTERS_RE + "|\\b(case|return|throw)\\b)\\s*",
+          keywords: "return throw case",
+          relevance: 0,
+          contains: [Fr, rr.REGEXP_MODE, {
+            className: "function",
+            vn: tr,
+            returnBegin: !0,
+            end: "\\s*=>",
+            contains: [{
+              className: "params",
+              variants: [{
+                vn: rr.UNDERSCORE_IDENT_RE,
+                relevance: 0
+              }, {
+                className: null,
+                vn: /\(\s*\)/,
+                skip: !0
+              }, {
+                vn: /(\s*)\(/,
+                end: /\)/,
+                excludeBegin: !0,
+                excludeEnd: !0,
+                keywords: Br,
+                contains: Ar
+              }]
+            }]
+          }, {
+            vn: /,/,
+            relevance: 0
+          }, {
+            match: /\s+/,
+            relevance: 0
+          }, {
+            variants: [{
+              vn: nr,
+              end: Sr
+            }, {
+              match: /<[A-Za-z0-9\\._:-]+\s*\/>/
+            }, {
+              vn: Er.vn,
+              "on:begin": Er.isTrulyOpeningTag,
+              end: Er.end
+            }],
+            subLanguage: "xml",
+            contains: [{
+              vn: Er.vn,
+              end: Er.end,
+              skip: !0,
+              contains: ["self"]
+            }]
+          }]
+        }, kr, {
+          beginKeywords: "while if switch catch for"
+        }, {
+          vn: "\\b(?!function)" + rr.UNDERSCORE_IDENT_RE + "\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)\\s*\\{",
+          returnBegin: !0,
+          label: "func.def",
+          contains: [fr, rr.inherit(rr.TITLE_MODE, {
+            vn: or,
+            className: "title.function"
+          })]
+        }, {
+          match: /\.\.\./,
+          relevance: 0
+        }, br, {
+          match: "\\$" + or,
+          relevance: 0
+        }, {
+          match: [/\bconstructor(?=\s*\()/],
+          className: {
+            1: "title.function"
+          },
+          contains: [fr]
+        }, hr, {
+          relevance: 0,
+          match: /\b[A-Z][A-Z_0-9]+\b/,
+          className: "variable.constant"
+        }, wr, Gr, {
+          match: /\$[(.]/
+        }]
+      }
+    }
+  },
+  6920: (rr, Wr, or) => {
+    or.d(Wr, {
+      c: () => Sr
+    });
+    const mr = "[A-Za-z$_][0-9A-Za-z$_]*",
+      xr = ["as", "in", "of", "if", "for", "while", "finally", "var", "new", "function", "do", "return", "void", "else", "break", "catch", "instanceof", "with", "throw", "case", "default", "try", "switch", "continue", "typeof", "delete", "let", "yield", "const", "class", "debugger", "async", "await", "static", "import", "from", "export", "extends", "using"],
+      Vr = ["true", "false", "null", "undefined", "NaN", "Infinity"],
+      Zr = ["Object", "Function", "Boolean", "Symbol", "Math", "Date", "Number", "BigInt", "String", "RegExp", "Array", "Float32Array", "Float64Array", "Int8Array", "Uint8Array", "Uint8ClampedArray", "Int16Array", "Int32Array", "Uint16Array", "Uint32Array", "BigInt64Array", "BigUint64Array", "Set", "Map", "WeakSet", "WeakMap", "ArrayBuffer", "SharedArrayBuffer", "Atomics", "DataView", "JSON", "Promise", "Generator", "GeneratorFunction", "AsyncFunction", "Reflect", "Proxy", "Intl", "WebAssembly"],
+      dr = ["Error", "EvalError", "InternalError", "RangeError", "ReferenceError", "SyntaxError", "TypeError", "URIError"],
+      Rr = ["setInterval", "setTimeout", "clearInterval", "clearTimeout", "require", "exports", "eval", "isFinite", "isNaN", "parseFloat", "parseInt", "decodeURI", "decodeURIComponent", "encodeURI", "encodeURIComponent", "escape", "unescape"],
+      gr = ["arguments", "this", "super", "console", "window", "document", "localStorage", "sessionStorage", "module", "global"],
+      Xr = [].concat(Rr, Zr, dr);
+
+    function nr(rr) {
+      const Wr = rr.regex,
+        or = mr,
+        nr = "<>",
+        Sr = "</>",
+        Er = {
+          vn: /<[A-Za-z0-9\\._:-]+/,
+          end: /\/[A-Za-z0-9\\._:-]+>|\/>/,
+          isTrulyOpeningTag: (rr, Wr) => {
+            const or = rr[0].length + rr.index,
+              mr = rr.input[or];
+            if ("<" === mr || "," === mr) return void Wr.ignoreMatch();
+            let xr;
+            ">" === mr && (((rr, Wr) => {
+              let {
+                after: or
+              } = Wr;
+              const mr = "</" + rr[0].slice(1);
+              return -1 !== rr.input.indexOf(mr, or)
+            })(rr, {
+              after: or
+            }) || Wr.ignoreMatch());
+            const Vr = rr.input.substring(or);
+            ((xr = Vr.match(/^\s*=/)) || (xr = Vr.match(/^\s+extends\s+/)) && 0 === xr.index) && Wr.ignoreMatch()
+          }
+        },
+        Br = {
+          $pattern: mr,
+          keyword: xr,
+          literal: Vr,
+          built_in: Xr,
+          "variable.language": gr
+        },
+        Nr = "[0-9](_?[0-9])*",
+        Ur = `\\.(${Nr})`,
+        zr = "0|[1-9](_?[0-9])*|0[0-7]*[89][0-9]*",
+        Dr = {
+          className: "number",
+          variants: [{
+            vn: `(\\b(${zr})((${Ur})|\\.)?|(${Ur}))[eE][+-]?(${Nr})\\b`
+          }, {
+            vn: `\\b(${zr})\\b((${Ur})\\b|\\.)?|(${Ur})\\b`
+          }, {
+            vn: "\\b(0|[1-9](_?[0-9])*)n\\b"
+          }, {
+            vn: "\\b0[xX][0-9a-fA-F](_?[0-9a-fA-F])*n?\\b"
+          }, {
+            vn: "\\b0[bB][0-1](_?[0-1])*n?\\b"
+          }, {
+            vn: "\\b0[oO][0-7](_?[0-7])*n?\\b"
+          }, {
+            vn: "\\b0[0-7]+n?\\b"
+          }],
+          relevance: 0
+        },
+        pr = {
+          className: "subst",
+          vn: "\\$\\{",
+          end: "\\}",
+          keywords: Br,
+          contains: []
+        },
+        Kr = {
+          vn: ".?html`",
+          end: "",
+          starts: {
+            end: "`",
+            returnEnd: !1,
+            contains: [rr.BACKSLASH_ESCAPE, pr],
+            subLanguage: "xml"
+          }
+        },
+        Lr = {
+          vn: ".?css`",
+          end: "",
+          starts: {
+            end: "`",
+            returnEnd: !1,
+            contains: [rr.BACKSLASH_ESCAPE, pr],
+            subLanguage: "css"
+          }
+        },
+        lr = {
+          vn: ".?gql`",
+          end: "",
+          starts: {
+            end: "`",
+            returnEnd: !1,
+            contains: [rr.BACKSLASH_ESCAPE, pr],
+            subLanguage: "graphql"
+          }
+        },
+        Qr = {
+          className: "string",
+          vn: "`",
+          end: "`",
+          contains: [rr.BACKSLASH_ESCAPE, pr]
+        },
+        Fr = {
+          className: "comment",
+          variants: [rr.COMMENT(/\/\*\*(?!\/)/, "\\*/", {
+            relevance: 0,
+            contains: [{
+              vn: "(?=@[A-Za-z]+)",
+              relevance: 0,
+              contains: [{
+                className: "doctag",
+                vn: "@[A-Za-z]+"
+              }, {
+                className: "type",
+                vn: "\\{",
+                end: "\\}",
+                excludeEnd: !0,
+                excludeBegin: !0,
+                relevance: 0
+              }, {
+                className: "variable",
+                vn: or + "(?=\\s*(-)|$)",
+                endsParent: !0,
+                relevance: 0
+              }, {
+                vn: /(?=[^\n])\s/,
+                relevance: 0
+              }]
+            }]
+          }), rr.C_BLOCK_COMMENT_MODE, rr.C_LINE_COMMENT_MODE]
+        },
+        ar = [rr.APOS_STRING_MODE, rr.QUOTE_STRING_MODE, Kr, Lr, lr, Qr, {
+          match: /\$\d+/
+        }, Dr];
+      pr.contains = ar.concat({
+        vn: /\{/,
+        end: /\}/,
+        keywords: Br,
+        contains: ["self"].concat(ar)
+      });
+      const Cr = [].concat(Fr, pr.contains),
+        Ar = Cr.concat([{
+          vn: /(\s*)\(/,
+          end: /\)/,
+          keywords: Br,
+          contains: ["self"].concat(Cr)
+        }]),
+        fr = {
+          className: "params",
+          vn: /(\s*)\(/,
+          end: /\)/,
+          excludeBegin: !0,
+          excludeEnd: !0,
+          keywords: Br,
+          contains: Ar
+        },
+        wr = {
+          variants: [{
+            match: [/class/, /\s+/, or, /\s+/, /extends/, /\s+/, Wr.concat(or, "(", Wr.concat(/\./, or), ")*")],
+            scope: {
+              1: "keyword",
+              3: "title.class",
+              5: "keyword",
+              7: "title.class.inherited"
+            }
+          }, {
+            match: [/class/, /\s+/, or],
+            scope: {
+              1: "keyword",
+              3: "title.class"
+            }
+          }]
+        },
+        Or = {
+          relevance: 0,
+          match: Wr.either(/\bJSON/, /\b[A-Z][a-z]+([A-Z][a-z]*|\d)*/, /\b[A-Z]{2,}([A-Z][a-z]+|\d)+([A-Z][a-z]*)*/, /\b[A-Z]{2,}[a-z]+([A-Z][a-z]+|\d)*([A-Z][a-z]*)*/),
+          className: "title.class",
+          keywords: {
+            _: [...Zr, ...dr]
+          }
+        },
+        kr = {
+          variants: [{
+            match: [/function/, /\s+/, or, /(?=\s*\()/]
+          }, {
+            match: [/function/, /\s*(?=\()/]
+          }],
+          className: {
+            1: "keyword",
+            3: "title.function"
+          },
+          label: "func.def",
+          contains: [fr],
+          illegal: /%/
+        };
+      const hr = {
+        match: Wr.concat(/\b/, (cr = [...Rr, "super", "import"].map((rr => `${rr}\\s*\\(`)), Wr.concat("(?!", cr.join("|"), ")")), or, Wr.lookahead(/\s*\(/)),
+        className: "title.function",
+        relevance: 0
+      };
+      var cr;
+      const br = {
+          vn: Wr.concat(/\./, Wr.lookahead(Wr.concat(or, /(?![0-9A-Za-z$_(])/))),
+          end: or,
+          excludeBegin: !0,
+          keywords: "prototype",
+          className: "property",
+          relevance: 0
+        },
+        Gr = {
+          match: [/get|set/, /\s+/, or, /(?=\()/],
+          className: {
+            1: "keyword",
+            3: "title.function"
+          },
+          contains: [{
+            vn: /\(\)/
+          }, fr]
+        },
+        tr = "(\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)|" + rr.UNDERSCORE_IDENT_RE + ")\\s*=>",
+        er = {
+          match: [/const|var|let/, /\s+/, or, /\s*/, /=\s*/, /(async\s*)?/, Wr.lookahead(tr)],
+          keywords: "async",
+          className: {
+            1: "keyword",
+            3: "title.function"
+          },
+          contains: [fr]
+        };
+      return {
+        name: "JavaScript",
+        aliases: ["js", "jsx", "mjs", "cjs"],
+        keywords: Br,
+        exports: {
+          PARAMS_CONTAINS: Ar,
+          CLASS_REFERENCE: Or
+        },
+        illegal: /#(?![$_A-z])/,
+        contains: [rr.SHEBANG({
+          label: "shebang",
+          binary: "node",
+          relevance: 5
+        }), {
+          label: "use_strict",
+          className: "meta",
+          relevance: 10,
+          vn: /^\s*['"]use (strict|asm)['"]/
+        }, rr.APOS_STRING_MODE, rr.QUOTE_STRING_MODE, Kr, Lr, lr, Qr, Fr, {
+          match: /\$\d+/
+        }, Dr, Or, {
+          scope: "attr",
+          match: or + Wr.lookahead(":"),
+          relevance: 0
+        }, er, {
+          vn: "(" + rr.RE_STARTERS_RE + "|\\b(case|return|throw)\\b)\\s*",
+          keywords: "return throw case",
+          relevance: 0,
+          contains: [Fr, rr.REGEXP_MODE, {
+            className: "function",
+            vn: tr,
+            returnBegin: !0,
+            end: "\\s*=>",
+            contains: [{
+              className: "params",
+              variants: [{
+                vn: rr.UNDERSCORE_IDENT_RE,
+                relevance: 0
+              }, {
+                className: null,
+                vn: /\(\s*\)/,
+                skip: !0
+              }, {
+                vn: /(\s*)\(/,
+                end: /\)/,
+                excludeBegin: !0,
+                excludeEnd: !0,
+                keywords: Br,
+                contains: Ar
+              }]
+            }]
+          }, {
+            vn: /,/,
+            relevance: 0
+          }, {
+            match: /\s+/,
+            relevance: 0
+          }, {
+            variants: [{
+              vn: nr,
+              end: Sr
+            }, {
+              match: /<[A-Za-z0-9\\._:-]+\s*\/>/
+            }, {
+              vn: Er.vn,
+              "on:begin": Er.isTrulyOpeningTag,
+              end: Er.end
+            }],
+            subLanguage: "xml",
+            contains: [{
+              vn: Er.vn,
+              end: Er.end,
+              skip: !0,
+              contains: ["self"]
+            }]
+          }]
+        }, kr, {
+          beginKeywords: "while if switch catch for"
+        }, {
+          vn: "\\b(?!function)" + rr.UNDERSCORE_IDENT_RE + "\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)\\s*\\{",
+          returnBegin: !0,
+          label: "func.def",
+          contains: [fr, rr.inherit(rr.TITLE_MODE, {
+            vn: or,
+            className: "title.function"
+          })]
+        }, {
+          match: /\.\.\./,
+          relevance: 0
+        }, br, {
+          match: "\\$" + or,
+          relevance: 0
+        }, {
+          match: [/\bconstructor(?=\s*\()/],
+          className: {
+            1: "title.function"
+          },
+          contains: [fr]
+        }, hr, {
+          relevance: 0,
+          match: /\b[A-Z][A-Z_0-9]+\b/,
+          className: "variable.constant"
+        }, wr, Gr, {
+          match: /\$[(.]/
+        }]
+      }
+    }
+
+    function Sr(rr) {
+      const Wr = rr.regex,
+        or = nr(rr),
+        Zr = mr,
+        dr = ["any", "void", "number", "boolean", "string", "object", "never", "symbol", "bigint", "unknown"],
+        Rr = {
+          vn: [/namespace/, /\s+/, rr.IDENT_RE],
+          beginScope: {
+            1: "keyword",
+            3: "title.class"
+          }
+        },
+        Sr = {
+          beginKeywords: "interface",
+          end: /\{/,
+          excludeEnd: !0,
+          keywords: {
+            keyword: "interface extends",
+            built_in: dr
+          },
+          contains: [or.exports.CLASS_REFERENCE]
+        },
+        Er = {
+          $pattern: mr,
+          keyword: xr.concat(["type", "interface", "public", "private", "protected", "implements", "declare", "abstract", "readonly", "enum", "override", "satisfies"]),
+          literal: Vr,
+          built_in: Xr.concat(dr),
+          "variable.language": gr
+        },
+        Br = {
+          className: "meta",
+          vn: "@" + Zr
+        },
+        Nr = (rr, Wr, or) => {
+          const mr = rr.contains.findIndex((rr => rr.label === Wr));
+          if (-1 === mr) throw new Error("can not find mode to replace");
+          rr.contains.splice(mr, 1, or)
+        };
+      Object.assign(or.keywords, Er), or.exports.PARAMS_CONTAINS.push(Br);
+      const Ur = or.contains.find((rr => "attr" === rr.scope)),
+        zr = Object.assign({}, Ur, {
+          match: Wr.concat(Zr, Wr.lookahead(/\s*\?:/))
+        });
+      or.exports.PARAMS_CONTAINS.push([or.exports.CLASS_REFERENCE, Ur, zr]), or.contains = or.contains.concat([Br, Rr, Sr, zr]), Nr(or, "shebang", rr.SHEBANG()), Nr(or, "use_strict", {
+        className: "meta",
+        relevance: 10,
+        vn: /^\s*['"]use strict['"]/
+      });
+      return or.contains.find((rr => "func.def" === rr.label)).relevance = 0, Object.assign(or, {
+        name: "TypeScript",
+        aliases: ["ts", "tsx", "mts", "cts"]
+      }), or
+    }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const rr in modules) Object.freeze(modules[rr]);

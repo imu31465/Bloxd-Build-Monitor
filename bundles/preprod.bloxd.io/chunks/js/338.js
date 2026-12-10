@@ -1,573 +1,456 @@
 export const id = 338;
 export const ids = [338];
 export const modules = {
-  45312: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => Bt,
-      f: () => Qt,
-      i: () => ot,
-      j: () => It,
-      m: () => qt,
-      o: () => it
+  53840: (rr, Wr, or) => {
+    or.r(Wr), or.d(Wr, {
+      _KTXTextureLoader: () => Nr
     });
-    var Lt = ht(44854),
-      Rt = ht(44923),
-      At = ht(41225),
-      bt = ht(44980),
-      Ut = ht(45318),
-      Gt = ht(45188),
-      et = ht(44877),
-      kt = ht(45179),
-      mt = ht(41251),
-      Tt = ht(45170),
-      Ot = ht(45164),
-      rt = ht(45205),
-      ft = ht(41278);
-    const Kt = {
-      effect: null,
-      subMesh: null
-    };
-    class it extends kt.e {
-      constructor(tt, pt, ht) {
-        let Lt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-        super(tt, pt, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4]), this._textures = {}, this._internalTextures = {}, this._textureArrays = {}, this._externalTextures = {}, this._floats = {}, this._ints = {}, this._uints = {}, this._floatsArrays = {}, this._colors3 = {}, this._colors3Arrays = {}, this._colors4 = {}, this._colors4Arrays = {}, this._vectors2 = {}, this._vectors3 = {}, this._vectors4 = {}, this._quaternions = {}, this._quaternionsArrays = {}, this._matrices = {}, this._matrixArrays = {}, this._matrices3x3 = {}, this._matrices2x2 = {}, this._vectors2Arrays = {}, this._vectors3Arrays = {}, this._vectors4Arrays = {}, this._uniformBuffers = {}, this._textureSamplers = {}, this._storageBuffers = {}, this._cachedWorldViewMatrix = new At.c, this._cachedWorldViewProjectionMatrix = new At.c, this._multiview = !1, this._vertexPullingMetadata = null, this._materialHelperNeedsPreviousMatrices = !1, this._shaderPath = ht, this._options = {
-          needAlphaBlending: !1,
-          needAlphaTesting: !1,
-          attributes: ["position", "normal", "uv"],
-          uniforms: ["worldViewProjection"],
-          uniformBuffers: [],
-          samplers: [],
-          externalTextures: [],
-          samplerObjects: [],
-          storageBuffers: [],
-          defines: [],
-          useClipPlane: !1,
-          ...Lt
+    var mr = or(41230);
+    class xr {
+      constructor(rr, Wr) {
+        if (this.data = rr, this.isInvalid = !1, !xr.IsValid(rr)) return this.isInvalid = !0, void mr.c.Error("texture missing KTX identifier");
+        const or = Uint32Array.BYTES_PER_ELEMENT,
+          Vr = new DataView(this.data.buffer, this.data.byteOffset + 12, 13 * or),
+          Zr = 67305985 === Vr.getUint32(0, !0);
+        return this.glType = Vr.getUint32(1 * or, Zr), this.glTypeSize = Vr.getUint32(2 * or, Zr), this.glFormat = Vr.getUint32(3 * or, Zr), this.glInternalFormat = Vr.getUint32(4 * or, Zr), this.glBaseInternalFormat = Vr.getUint32(5 * or, Zr), this.pixelWidth = Vr.getUint32(6 * or, Zr), this.pixelHeight = Vr.getUint32(7 * or, Zr), this.pixelDepth = Vr.getUint32(8 * or, Zr), this.numberOfArrayElements = Vr.getUint32(9 * or, Zr), this.numberOfFaces = Vr.getUint32(10 * or, Zr), this.numberOfMipmapLevels = Vr.getUint32(11 * or, Zr), this.bytesOfKeyValueData = Vr.getUint32(12 * or, Zr), 0 !== this.glType ? (mr.c.Error("only compressed formats currently supported"), void(this.isInvalid = !0)) : (this.numberOfMipmapLevels = Math.max(1, this.numberOfMipmapLevels), 0 === this.pixelHeight || 0 !== this.pixelDepth ? (mr.c.Error("only 2D textures currently supported"), void(this.isInvalid = !0)) : 0 !== this.numberOfArrayElements ? (mr.c.Error("texture arrays not currently supported"), void(this.isInvalid = !0)) : this.numberOfFaces !== Wr ? (mr.c.Error("number of faces expected" + Wr + ", but found " + this.numberOfFaces), void(this.isInvalid = !0)) : void(this.loadType = xr.COMPRESSED_2D))
+      }
+      uploadLevels(rr, Wr) {
+        switch (this.loadType) {
+          case xr.COMPRESSED_2D:
+            this._upload2DCompressedLevels(rr, Wr);
+          case xr.TEX_2D:
+          case xr.COMPRESSED_3D:
+          case xr.TEX_3D:
         }
       }
-      get shaderPath() {
-        return this._shaderPath
-      }
-      set shaderPath(tt) {
-        this._shaderPath = tt
-      }
-      get options() {
-        return this._options
-      }
-      get isMultiview() {
-        return this._multiview
-      }
-      getClassName() {
-        return "ShaderMaterial"
-      }
-      needAlphaBlending() {
-        return this.alpha < 1 || this._options.needAlphaBlending
-      }
-      needAlphaTesting() {
-        return this._options.needAlphaTesting
-      }
-      _checkUniform(tt) {
-        -1 === this._options.uniforms.indexOf(tt) && this._options.uniforms.push(tt)
-      }
-      setTexture(tt, pt) {
-        return -1 === this._options.samplers.indexOf(tt) && this._options.samplers.push(tt), this._textures[tt] = pt, this
-      }
-      setInternalTexture(tt, pt) {
-        return -1 === this._options.samplers.indexOf(tt) && this._options.samplers.push(tt), this._internalTextures[tt] = pt, this
-      }
-      removeTexture(tt) {
-        delete this._textures[tt]
-      }
-      setTextureArray(tt, pt) {
-        return -1 === this._options.samplers.indexOf(tt) && this._options.samplers.push(tt), this._checkUniform(tt), this._textureArrays[tt] = pt, this
-      }
-      setExternalTexture(tt, pt) {
-        return -1 === this._options.externalTextures.indexOf(tt) && this._options.externalTextures.push(tt), this._externalTextures[tt] = pt, this
-      }
-      setFloat(tt, pt) {
-        return this._checkUniform(tt), this._floats[tt] = pt, this
-      }
-      setInt(tt, pt) {
-        return this._checkUniform(tt), this._ints[tt] = pt, this
-      }
-      setUInt(tt, pt) {
-        return this._checkUniform(tt), this._uints[tt] = pt, this
-      }
-      setFloats(tt, pt) {
-        return this._checkUniform(tt), this._floatsArrays[tt] = pt, this
-      }
-      setColor3(tt, pt) {
-        return this._checkUniform(tt), this._colors3[tt] = pt, this
-      }
-      setColor3Array(tt, pt) {
-        return this._checkUniform(tt), this._colors3Arrays[tt] = pt.reduce(((tt, pt) => (tt.push(pt.r, pt.g, pt.b), tt)), []), this
-      }
-      setColor4(tt, pt) {
-        return this._checkUniform(tt), this._colors4[tt] = pt, this
-      }
-      setColor4Array(tt, pt) {
-        return this._checkUniform(tt), this._colors4Arrays[tt] = pt.reduce(((tt, pt) => (tt.push(pt.r, pt.g, pt.b, pt.a), tt)), []), this
-      }
-      setVector2(tt, pt) {
-        return this._checkUniform(tt), this._vectors2[tt] = pt, this
-      }
-      setVector3(tt, pt) {
-        return this._checkUniform(tt), this._vectors3[tt] = pt, this
-      }
-      setVector4(tt, pt) {
-        return this._checkUniform(tt), this._vectors4[tt] = pt, this
-      }
-      setQuaternion(tt, pt) {
-        return this._checkUniform(tt), this._quaternions[tt] = pt, this
-      }
-      setQuaternionArray(tt, pt) {
-        return this._checkUniform(tt), this._quaternionsArrays[tt] = pt.reduce(((tt, pt) => (pt.toArray(tt, tt.length), tt)), []), this
-      }
-      setMatrix(tt, pt) {
-        return this._checkUniform(tt), this._matrices[tt] = pt, this
-      }
-      setMatrices(tt, pt) {
-        this._checkUniform(tt);
-        const ht = new Float32Array(16 * pt.length);
-        for (let Lt = 0; Lt < pt.length; Lt++) {
-          pt[Lt].copyToArray(ht, 16 * Lt)
-        }
-        return this._matrixArrays[tt] = ht, this
-      }
-      setMatrix3x3(tt, pt) {
-        return this._checkUniform(tt), this._matrices3x3[tt] = pt, this
-      }
-      setMatrix2x2(tt, pt) {
-        return this._checkUniform(tt), this._matrices2x2[tt] = pt, this
-      }
-      setArray2(tt, pt) {
-        return this._checkUniform(tt), this._vectors2Arrays[tt] = pt, this
-      }
-      setArray3(tt, pt) {
-        return this._checkUniform(tt), this._vectors3Arrays[tt] = pt, this
-      }
-      setArray4(tt, pt) {
-        return this._checkUniform(tt), this._vectors4Arrays[tt] = pt, this
-      }
-      setUniformBuffer(tt, pt) {
-        return -1 === this._options.uniformBuffers.indexOf(tt) && this._options.uniformBuffers.push(tt), this._uniformBuffers[tt] = pt, this
-      }
-      setTextureSampler(tt, pt) {
-        return -1 === this._options.samplerObjects.indexOf(tt) && this._options.samplerObjects.push(tt), this._textureSamplers[tt] = pt, this
-      }
-      setStorageBuffer(tt, pt) {
-        return -1 === this._options.storageBuffers.indexOf(tt) && this._options.storageBuffers.push(tt), this._storageBuffers[tt] = pt, this
-      }
-      setDefine(tt, pt) {
-        const ht = tt.trimEnd() + " ",
-          Lt = this.options.defines.findIndex((pt => pt === tt || pt.startsWith(ht)));
-        return Lt >= 0 && this.options.defines.splice(Lt, 1), ("boolean" !== typeof pt || pt) && this.options.defines.push(ht + pt), this
-      }
-      isReadyForSubMesh(tt, pt, ht) {
-        return this.isReady(tt, ht, pt)
-      }
-      isReady(tt, pt, ht) {
-        const Lt = ht && this._storeEffectOnSubMeshes;
-        if (this.isFrozen) {
-          const tt = Lt ? ht._drawWrapper : this._drawWrapper;
-          if (tt.effect && tt._wasPreviouslyReady && tt._wasPreviouslyUsingInstances === pt) return !0
-        }
-        const At = this.bJ(),
-          Ut = At.Vr(),
-          et = [],
-          kt = [];
-        let mt = null,
-          ft = this._shaderPath,
-          it = this._options.uniforms,
-          qt = this._options.uniformBuffers,
-          ot = this._options.samplers;
-        Ut.getCaps().multiview && At.activeCamera && At.activeCamera.outputRenderTarget && At.activeCamera.outputRenderTarget.getViewCount() > 1 && (this._multiview = !0, et.push("#define MULTIVIEW"), -1 !== it.indexOf("viewProjection") && -1 === it.indexOf("viewProjectionR") && it.push("viewProjectionR"));
-        for (let Rt = 0; Rt < this._options.defines.length; Rt++) {
-          const tt = 0 === this._options.defines[Rt].indexOf("#define") ? this._options.defines[Rt] : `#define ${this._options.defines[Rt]}`;
-          et.push(tt)
-        }
-        for (let Rt = 0; Rt < this._options.attributes.length; Rt++) kt.push(this._options.attributes[Rt]);
-        if (tt && tt.isVerticesDataPresent(bt.l.ColorKind) && (-1 === kt.indexOf(bt.l.ColorKind) && kt.push(bt.l.ColorKind), et.push("#define VERTEXCOLOR")), pt && (et.push("#define INSTANCES"), (0, Ot.ub)(kt, this._materialHelperNeedsPreviousMatrices), tt?.hasThinInstances && (et.push("#define THIN_INSTANCES"), tt && tt.isVerticesDataPresent(bt.l.ColorInstanceKind) && (kt.push(bt.l.ColorInstanceKind), et.push("#define INSTANCESCOLOR")))), tt && tt.useBones && tt.computeBonesUsingShaders && tt.skeleton) {
-          kt.push(bt.l.MatricesIndicesKind), kt.push(bt.l.MatricesWeightsKind), tt.numBoneInfluencers > 4 && (kt.push(bt.l.MatricesIndicesExtraKind), kt.push(bt.l.MatricesWeightsExtraKind));
-          const pt = tt.skeleton;
-          et.push("#define NUM_BONE_INFLUENCERS " + tt.numBoneInfluencers), mt = new Gt.e, mt.addCPUSkinningFallback(0, tt), pt.isUsingTextureForMatrices ? (et.push("#define BONETEXTURE"), -1 === it.indexOf("boneTextureInfo") && it.push("boneTextureInfo"), -1 === this._options.samplers.indexOf("boneSampler") && this._options.samplers.push("boneSampler")) : (et.push("#define BonesPerMesh " + (pt.bones.length + 1)), -1 === it.indexOf("mBones") && it.push("mBones"))
-        } else et.push("#define NUM_BONE_INFLUENCERS 0");
-        let It = 0;
-        const Qt = tt ? tt.morphTargetManager : null;
-        if (Qt) {
-          const pt = -1 !== et.indexOf("#define UV1"),
-            ht = -1 !== et.indexOf("#define UV2"),
-            Lt = -1 !== et.indexOf("#define TANGENT"),
-            Rt = -1 !== et.indexOf("#define NORMAL"),
-            At = -1 !== et.indexOf("#define VERTEXCOLOR");
-          It = (0, Ot.P)(Qt, et, kt, tt, !0, Rt, Lt, pt, ht, At), Qt.isUsingTextureForTargets && (-1 === it.indexOf("morphTargetTextureIndices") && it.push("morphTargetTextureIndices"), -1 === this._options.samplers.indexOf("morphTargets") && this._options.samplers.push("morphTargets")), It > 0 && (it = it.slice(), it.push("morphTargetInfluences"), it.push("morphTargetCount"), it.push("morphTargetTextureInfo"), it.push("morphTargetTextureIndices"))
-        } else et.push("#define NUM_MORPH_INFLUENCERS 0");
-        if (tt) {
-          const ht = tt.bakedVertexAnimationManager;
-          ht && ht.isEnabled && (et.push("#define BAKED_VERTEX_ANIMATION_TEXTURE"), -1 === it.indexOf("bakedVertexAnimationSettings") && it.push("bakedVertexAnimationSettings"), -1 === it.indexOf("bakedVertexAnimationTextureSizeInverted") && it.push("bakedVertexAnimationTextureSizeInverted"), -1 === it.indexOf("bakedVertexAnimationTime") && it.push("bakedVertexAnimationTime"), -1 === this._options.samplers.indexOf("bakedVertexAnimationTexture") && this._options.samplers.push("bakedVertexAnimationTexture"), pt && kt.push("bakedVertexAnimationSettingsInstanced"))
-        }
-        for (const Rt in this._textures)
-          if (!this._textures[Rt].isReady()) return !1;
-        for (const Rt in this._internalTextures)
-          if (!this._internalTextures[Rt].isReady) return !1;
-        tt && this.needAlphaTestingForMesh(tt) && et.push("#define ALPHATEST"), !1 !== this._options.useClipPlane && ((0, Tt.e)(it), (0, Tt.n)(this, At, et)), At.fogEnabled && tt?.applyFog && At.fogMode !== Rt.g.FOGMODE_NONE && (et.push("#define FOG"), -1 === it.indexOf("view") && it.push("view"), -1 === it.indexOf("vFogInfos") && it.push("vFogInfos"), -1 === it.indexOf("vFogColor") && it.push("vFogColor")), this._useLogarithmicDepth && (et.push("#define LOGARITHMICDEPTH"), -1 === it.indexOf("logarithmicDepthConstant") && it.push("logarithmicDepthConstant"));
-        const Yt = ht ? ht.getRenderingMesh() : tt;
-        if (Yt && this.useVertexPulling) {
-          const tt = Yt.geometry;
-          tt && (this._vertexPullingMetadata = (0, rt.d)(tt), this._vertexPullingMetadata && this._vertexPullingMetadata.forEach(((tt, pt) => {
-            it.push(`vp_${pt}_info`)
-          }))), et.push("#define USE_VERTEX_PULLING");
-          const pt = Yt.geometry?.getIndexBuffer();
-          pt && !Yt.isUnIndexed && (et.push("#define VERTEX_PULLING_USE_INDEX_BUFFER"), pt.is32Bits && et.push("#define VERTEX_PULLING_INDEX_BUFFER_32BITS"))
-        }
-        this.customShaderNameResolve && (it = it.slice(), qt = qt.slice(), ot = ot.slice(), ft = this.customShaderNameResolve(this.name, it, qt, ot, et, kt));
-        const Bt = Lt ? ht._getDrawWrapper(void 0, !0) : this._drawWrapper,
-          Dt = Bt?.effect ?? null,
-          Mt = Bt?.defines ?? null,
-          Ct = et.join("\n");
-        let jt = Dt;
-        return Mt !== Ct && (jt = Ut.createEffect(ft, {
-          attributes: kt,
-          uniformsNames: it,
-          uniformBuffersNames: qt,
-          samplers: ot,
-          defines: Ct,
-          fallbacks: mt,
-          onCompiled: this.onCompiled,
-          onError: this.onError,
-          indexParameters: {
-            maxSimultaneousMorphTargets: It
-          },
-          shaderLanguage: this._options.shaderLanguage,
-          extraInitializationsAsync: this._options.extraInitializationsAsync
-        }, Ut), Lt ? ht.setEffect(jt, Ct, this._materialContext) : Bt && Bt.setEffect(jt, Ct), this._onEffectCreatedObservable && (Kt.effect = jt, Kt.subMesh = ht ?? tt?.FX[0] ?? null, this._onEffectCreatedObservable.notifyObservers(Kt))), Bt._wasPreviouslyUsingInstances = !!pt, !!jt?.isReady() && (Dt !== jt && At.resetCachedMaterial(), Bt._wasPreviouslyReady = !0, !0)
-      }
-      bindOnlyWorldMatrix(tt, pt) {
-        const ht = pt ?? this.getEffect();
-        if (!ht) return;
-        const Lt = this._options.uniforms; - 1 !== Lt.indexOf("world") && ht.setMatrix("world", tt);
-        const Rt = this.bJ(); - 1 !== Lt.indexOf("worldView") && (tt.multiplyToRef(Rt.getViewMatrix(), this._cachedWorldViewMatrix), ht.setMatrix("worldView", this._cachedWorldViewMatrix)), -1 !== Lt.indexOf("worldViewProjection") && (tt.multiplyToRef(Rt.getTransformMatrix(), this._cachedWorldViewProjectionMatrix), ht.setMatrix("worldViewProjection", this._cachedWorldViewProjectionMatrix)), -1 !== Lt.indexOf("view") && ht.setMatrix("view", Rt.getViewMatrix())
-      }
-      bindForSubMesh(tt, pt, ht) {
-        this.bind(tt, pt, ht._drawWrapperOverride?.effect, ht)
-      }
-      bind(tt, pt, ht, Lt) {
-        const Rt = Lt && this._storeEffectOnSubMeshes,
-          At = ht ?? (Rt ? Lt.effect : this.getEffect());
-        if (!At) return;
-        const bt = this.bJ();
-        this._activeEffect = At, this.bindOnlyWorldMatrix(tt, ht);
-        const Ut = this._options.uniformBuffers;
-        let Gt = !1;
-        if (At && Ut && Ut.length > 0 && bt.Vr().supportsUniformBuffers)
-          for (let kt = 0; kt < Ut.length; ++kt) {
-            switch (Ut[kt]) {
-              case "Mesh":
-                pt && (pt.getMeshUniformBuffer().bindToEffect(At, "Mesh"), pt.transferToEffect(tt));
-                break;
-              case "Scene":
-                (0, Ot.v)(At, bt.getSceneUniformBuffer()), bt.finalizeSceneUbo(), Gt = !0
-            }
+      _upload2DCompressedLevels(rr, Wr) {
+        let or = xr.HEADER_LEN + this.bytesOfKeyValueData,
+          mr = this.pixelWidth,
+          Vr = this.pixelHeight;
+        const Zr = Wr ? this.numberOfMipmapLevels : 1;
+        for (let xr = 0; xr < Zr; xr++) {
+          const Wr = new Int32Array(this.data.buffer, this.data.byteOffset + or, 1)[0];
+          or += 4;
+          for (let Zr = 0; Zr < this.numberOfFaces; Zr++) {
+            const dr = new Uint8Array(this.data.buffer, this.data.byteOffset + or, Wr);
+            rr.pD()._uploadCompressedDataToTextureDirectly(rr, rr.format, mr, Vr, dr, Zr, xr), or += Wr, or += 3 - (Wr + 3) % 4
           }
-        const et = pt && Rt ? this._mustRebind(bt, At, Lt, pt.visibility) : bt.getCachedMaterial() !== this;
-        if (At && et) {
-          let tt;
-          for (tt in Gt || -1 === this._options.uniforms.indexOf("view") || At.setMatrix("view", bt.getViewMatrix()), Gt || -1 === this._options.uniforms.indexOf("projection") || At.setMatrix("projection", bt.getProjectionMatrix()), Gt || -1 === this._options.uniforms.indexOf("viewProjection") || (At.setMatrix("viewProjection", bt.getTransformMatrix()), this._multiview && At.setMatrix("viewProjectionR", bt._transformMatrixR)), bt.activeCamera && -1 !== this._options.uniforms.indexOf("cameraPosition") && At.setVector3("cameraPosition", bt.activeCamera.globalPosition), (0, Ot.c)(pt, At), (0, Tt.i)(At, this, bt), this._vertexPullingMetadata && (0, rt.b)(At, this._vertexPullingMetadata), this._useLogarithmicDepth && (0, Ot.q)(Rt ? Lt.materialDefines : At.defines, At, bt), pt && (0, Ot.d)(bt, pt, At), this._textures) At.setTexture(tt, this._textures[tt]);
-          for (tt in this._internalTextures) At._bindTexture(tt, this._internalTextures[tt]);
-          for (tt in this._textureArrays) At.setTextureArray(tt, this._textureArrays[tt]);
-          for (tt in this._ints) At.setInt(tt, this._ints[tt]);
-          for (tt in this._uints) At.setUInt(tt, this._uints[tt]);
-          for (tt in this._floats) At.setFloat(tt, this._floats[tt]);
-          for (tt in this._floatsArrays) At.setArray(tt, this._floatsArrays[tt]);
-          for (tt in this._colors3) At.setColor3(tt, this._colors3[tt]);
-          for (tt in this._colors3Arrays) At.setArray3(tt, this._colors3Arrays[tt]);
-          for (tt in this._colors4) {
-            const pt = this._colors4[tt];
-            At.setFloat4(tt, pt.r, pt.g, pt.b, pt.a)
-          }
-          for (tt in this._colors4Arrays) At.setArray4(tt, this._colors4Arrays[tt]);
-          for (tt in this._vectors2) At.setVector2(tt, this._vectors2[tt]);
-          for (tt in this._vectors3) At.setVector3(tt, this._vectors3[tt]);
-          for (tt in this._vectors4) At.setVector4(tt, this._vectors4[tt]);
-          for (tt in this._quaternions) At.setQuaternion(tt, this._quaternions[tt]);
-          for (tt in this._matrices) At.setMatrix(tt, this._matrices[tt]);
-          for (tt in this._matrixArrays) At.setMatrices(tt, this._matrixArrays[tt]);
-          for (tt in this._matrices3x3) At.setMatrix3x3(tt, this._matrices3x3[tt]);
-          for (tt in this._matrices2x2) At.setMatrix2x2(tt, this._matrices2x2[tt]);
-          for (tt in this._vectors2Arrays) At.setArray2(tt, this._vectors2Arrays[tt]);
-          for (tt in this._vectors3Arrays) At.setArray3(tt, this._vectors3Arrays[tt]);
-          for (tt in this._vectors4Arrays) At.setArray4(tt, this._vectors4Arrays[tt]);
-          for (tt in this._quaternionsArrays) At.setArray4(tt, this._quaternionsArrays[tt]);
-          for (tt in this._uniformBuffers) {
-            const pt = this._uniformBuffers[tt].getBuffer();
-            pt && At.bindUniformBuffer(pt, tt)
-          }
-          const ht = bt.Vr(),
-            Ut = ht.setExternalTexture;
-          if (Ut)
-            for (tt in this._externalTextures) Ut.call(ht, tt, this._externalTextures[tt]);
-          const et = ht.setTextureSampler;
-          if (et)
-            for (tt in this._textureSamplers) et.call(ht, tt, this._textureSamplers[tt]);
-          const kt = ht.setStorageBuffer;
-          if (kt)
-            for (tt in this._storageBuffers) kt.call(ht, tt, this._storageBuffers[tt])
+          mr = Math.max(1, .5 * mr), Vr = Math.max(1, .5 * Vr)
         }
-        if (At && pt && (et || !this.isFrozen)) {
-          (0, Ot.t)(pt, At), pt.morphTargetManager && pt.morphTargetManager.isUsingTextureForTargets && pt.morphTargetManager._bind(At);
-          const tt = pt.bakedVertexAnimationManager;
-          if (tt && tt.isEnabled) {
-            const tt = Rt ? Lt._drawWrapper : this._drawWrapper;
-            pt.bakedVertexAnimationManager?.bind(At, !!tt._wasPreviouslyUsingInstances)
-          }
-        }
-        this._afterBind(pt, At, Lt)
       }
-      getActiveTextures() {
-        const tt = super.getActiveTextures();
-        for (const pt in this._textures) tt.push(this._textures[pt]);
-        for (const pt in this._textureArrays) {
-          const ht = this._textureArrays[pt];
-          for (let pt = 0; pt < ht.length; pt++) tt.push(ht[pt])
-        }
-        return tt
-      }
-      hasTexture(tt) {
-        if (super.hasTexture(tt)) return !0;
-        for (const ht in this._textures)
-          if (this._textures[ht] === tt) return !0;
-        const pt = tt.getInternalTexture();
-        for (const ht in this._internalTextures)
-          if (this._internalTextures[ht] === pt) return !0;
-        for (const ht in this._textureArrays) {
-          const pt = this._textureArrays[ht];
-          for (let ht = 0; ht < pt.length; ht++)
-            if (pt[ht] === tt) return !0
+      static IsValid(rr) {
+        if (rr.byteLength >= 12) {
+          const Wr = new Uint8Array(rr.buffer, rr.byteOffset, 12);
+          if (171 === Wr[0] && 75 === Wr[1] && 84 === Wr[2] && 88 === Wr[3] && 32 === Wr[4] && 49 === Wr[5] && 49 === Wr[6] && 187 === Wr[7] && 13 === Wr[8] && 10 === Wr[9] && 26 === Wr[10] && 10 === Wr[11]) return !0
         }
         return !1
       }
-      clone(tt) {
-        const pt = Lt.d.Clone((() => new it(tt, this.bJ(), this._shaderPath, this._options, this._storeEffectOnSubMeshes)), this);
-        pt.name = tt, pt.id = tt, "object" === typeof pt._shaderPath && (pt._shaderPath = {
-          ...pt._shaderPath
-        }), this._options = {
-          ...this._options
-        };
-        const ht = Object.keys(this._options);
-        for (const Lt of ht) {
-          const tt = this._options[Lt];
-          Array.isArray(tt) && (this._options[Lt] = tt.slice(0))
-        }
-        this.stencil.copyTo(pt.stencil);
-        for (const Lt in this._textures) pt.setTexture(Lt, this._textures[Lt]);
-        for (const Lt in this._internalTextures) pt.setInternalTexture(Lt, this._internalTextures[Lt]);
-        for (const Lt in this._textureArrays) pt.setTextureArray(Lt, this._textureArrays[Lt]);
-        for (const Lt in this._externalTextures) pt.setExternalTexture(Lt, this._externalTextures[Lt]);
-        for (const Lt in this._ints) pt.setInt(Lt, this._ints[Lt]);
-        for (const Lt in this._uints) pt.setUInt(Lt, this._uints[Lt]);
-        for (const Lt in this._floats) pt.setFloat(Lt, this._floats[Lt]);
-        for (const Lt in this._floatsArrays) pt.setFloats(Lt, this._floatsArrays[Lt]);
-        for (const Lt in this._colors3) pt.setColor3(Lt, this._colors3[Lt]);
-        for (const Lt in this._colors3Arrays) pt._colors3Arrays[Lt] = this._colors3Arrays[Lt];
-        for (const Lt in this._colors4) pt.setColor4(Lt, this._colors4[Lt]);
-        for (const Lt in this._colors4Arrays) pt._colors4Arrays[Lt] = this._colors4Arrays[Lt];
-        for (const Lt in this._vectors2) pt.setVector2(Lt, this._vectors2[Lt]);
-        for (const Lt in this._vectors3) pt.setVector3(Lt, this._vectors3[Lt]);
-        for (const Lt in this._vectors4) pt.setVector4(Lt, this._vectors4[Lt]);
-        for (const Lt in this._quaternions) pt.setQuaternion(Lt, this._quaternions[Lt]);
-        for (const Lt in this._quaternionsArrays) pt._quaternionsArrays[Lt] = this._quaternionsArrays[Lt];
-        for (const Lt in this._matrices) pt.setMatrix(Lt, this._matrices[Lt]);
-        for (const Lt in this._matrixArrays) pt._matrixArrays[Lt] = this._matrixArrays[Lt].slice();
-        for (const Lt in this._matrices3x3) pt.setMatrix3x3(Lt, this._matrices3x3[Lt]);
-        for (const Lt in this._matrices2x2) pt.setMatrix2x2(Lt, this._matrices2x2[Lt]);
-        for (const Lt in this._vectors2Arrays) pt.setArray2(Lt, this._vectors2Arrays[Lt]);
-        for (const Lt in this._vectors3Arrays) pt.setArray3(Lt, this._vectors3Arrays[Lt]);
-        for (const Lt in this._vectors4Arrays) pt.setArray4(Lt, this._vectors4Arrays[Lt]);
-        for (const Lt in this._uniformBuffers) pt.setUniformBuffer(Lt, this._uniformBuffers[Lt]);
-        for (const Lt in this._textureSamplers) pt.setTextureSampler(Lt, this._textureSamplers[Lt]);
-        for (const Lt in this._storageBuffers) pt.setStorageBuffer(Lt, this._storageBuffers[Lt]);
-        return pt
+    }
+    xr.HEADER_LEN = 64, xr.COMPRESSED_2D = 0, xr.COMPRESSED_3D = 1, xr.TEX_2D = 2, xr.TEX_3D = 3;
+    class Vr {
+      constructor(rr) {
+        this._pendingActions = new Array, this._workerInfos = rr.map((rr => ({
+          workerPromise: Promise.resolve(rr),
+          idle: !0
+        })))
       }
-      dispose(tt, pt, ht) {
-        if (pt) {
-          let tt;
-          for (tt in this._textures) this._textures[tt].dispose();
-          for (tt in this._internalTextures) this._internalTextures[tt].dispose();
-          for (tt in this._textureArrays) {
-            const pt = this._textureArrays[tt];
-            for (let tt = 0; tt < pt.length; tt++) pt[tt].dispose()
+      dispose() {
+        for (const rr of this._workerInfos) rr.workerPromise.then((rr => {
+          rr.terminate()
+        }));
+        this._workerInfos.length = 0, this._pendingActions.length = 0
+      }
+      push(rr) {
+        this._executeOnIdleWorker(rr) || this._pendingActions.push(rr)
+      }
+      _executeOnIdleWorker(rr) {
+        for (const Wr of this._workerInfos)
+          if (Wr.idle) return this._execute(Wr, rr), !0;
+        return !1
+      }
+      _execute(rr, Wr) {
+        rr.idle = !1, rr.workerPromise.then((or => {
+          Wr(or, (() => {
+            const Wr = this._pendingActions.shift();
+            Wr ? this._execute(rr, Wr) : rr.idle = !0
+          }))
+        }))
+      }
+    }
+    class Zr extends Vr {
+      constructor(rr, Wr) {
+        let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Zr.DefaultOptions;
+        super([]), this._maxWorkers = rr, this._createWorkerAsync = Wr, this._options = or
+      }
+      push(rr) {
+        if (!this._executeOnIdleWorker(rr))
+          if (this._workerInfos.length < this._maxWorkers) {
+            const Wr = {
+              workerPromise: this._createWorkerAsync(),
+              idle: !1
+            };
+            this._workerInfos.push(Wr), this._execute(Wr, rr)
+          } else this._pendingActions.push(rr)
+      }
+      _execute(rr, Wr) {
+        rr.timeoutId && (clearTimeout(rr.timeoutId), delete rr.timeoutId), super._execute(rr, ((or, mr) => {
+          Wr(or, (() => {
+            mr(), rr.idle && (rr.timeoutId = setTimeout((() => {
+              rr.workerPromise.then((rr => {
+                rr.terminate()
+              }));
+              const Wr = this._workerInfos.indexOf(rr); - 1 !== Wr && this._workerInfos.splice(Wr, 1)
+            }), this._options.idleTimeElapsedBeforeRelease))
+          }))
+        }))
+      }
+    }
+    Zr.DefaultOptions = {
+      idleTimeElapsedBeforeRelease: 1e3
+    };
+    var dr, Rr, gr, Xr = or(41513);
+
+    function nr(rr, Wr) {
+      const or = Wr?.jsDecoderModule || KTX2DECODER;
+      rr && (rr.wasmBaseUrl && (or.Transcoder.WasmBaseUrl = rr.wasmBaseUrl), rr.wasmUASTCToASTC && (or.LiteTranscoder_UASTC_ASTC.WasmModuleURL = rr.wasmUASTCToASTC), rr.wasmUASTCToBC7 && (or.LiteTranscoder_UASTC_BC7.WasmModuleURL = rr.wasmUASTCToBC7), rr.wasmUASTCToRGBA_UNORM && (or.LiteTranscoder_UASTC_RGBA_UNORM.WasmModuleURL = rr.wasmUASTCToRGBA_UNORM), rr.wasmUASTCToRGBA_SRGB && (or.LiteTranscoder_UASTC_RGBA_SRGB.WasmModuleURL = rr.wasmUASTCToRGBA_SRGB), rr.wasmUASTCToR8_UNORM && (or.LiteTranscoder_UASTC_R8_UNORM.WasmModuleURL = rr.wasmUASTCToR8_UNORM), rr.wasmUASTCToRG8_UNORM && (or.LiteTranscoder_UASTC_RG8_UNORM.WasmModuleURL = rr.wasmUASTCToRG8_UNORM), rr.jsMSCTranscoder && (or.MSCTranscoder.JSModuleURL = rr.jsMSCTranscoder), rr.wasmMSCTranscoder && (or.MSCTranscoder.WasmModuleURL = rr.wasmMSCTranscoder), rr.wasmZSTDDecoder && (or.ZSTDDecoder.WasmModuleURL = rr.wasmZSTDDecoder)), Wr && (Wr.wasmUASTCToASTC && (or.LiteTranscoder_UASTC_ASTC.WasmBinary = Wr.wasmUASTCToASTC), Wr.wasmUASTCToBC7 && (or.LiteTranscoder_UASTC_BC7.WasmBinary = Wr.wasmUASTCToBC7), Wr.wasmUASTCToRGBA_UNORM && (or.LiteTranscoder_UASTC_RGBA_UNORM.WasmBinary = Wr.wasmUASTCToRGBA_UNORM), Wr.wasmUASTCToRGBA_SRGB && (or.LiteTranscoder_UASTC_RGBA_SRGB.WasmBinary = Wr.wasmUASTCToRGBA_SRGB), Wr.wasmUASTCToR8_UNORM && (or.LiteTranscoder_UASTC_R8_UNORM.WasmBinary = Wr.wasmUASTCToR8_UNORM), Wr.wasmUASTCToRG8_UNORM && (or.LiteTranscoder_UASTC_RG8_UNORM.WasmBinary = Wr.wasmUASTCToRG8_UNORM), Wr.jsMSCTranscoder && (or.MSCTranscoder.JSModule = Wr.jsMSCTranscoder), Wr.wasmMSCTranscoder && (or.MSCTranscoder.WasmBinary = Wr.wasmMSCTranscoder), Wr.wasmZSTDDecoder && (or.ZSTDDecoder.WasmBinary = Wr.wasmZSTDDecoder))
+    }
+
+    function Sr(rr) {
+      let Wr;
+      "undefined" === typeof rr && "undefined" !== typeof KTX2DECODER && (rr = KTX2DECODER), onmessage = or => {
+        if (or.data) switch (or.data.action) {
+          case "init": {
+            const mr = or.data.urls;
+            mr && (mr.jsDecoderModule && "undefined" === typeof rr && (importScripts(mr.jsDecoderModule), rr = KTX2DECODER), nr(mr)), or.data.wasmBinaries && nr(void 0, {
+              ...or.data.wasmBinaries,
+              jsDecoderModule: rr
+            }), Wr = new rr.KTX2Decoder, postMessage({
+              action: "init"
+            });
+            break
           }
+          case "setDefaultDecoderOptions":
+            rr.KTX2Decoder.DefaultDecoderOptions = or.data.options;
+            break;
+          case "decode":
+            Wr.decode(or.data.data, or.data.caps, or.data.options).then((rr => {
+              const Wr = [];
+              for (let or = 0; or < rr.mipmaps.length; ++or) {
+                const mr = rr.mipmaps[or];
+                mr && mr.data && Wr.push(mr.data.buffer)
+              }
+              postMessage({
+                action: "decoded",
+                success: !0,
+                decodedData: rr
+              }, Wr)
+            })).catch((rr => {
+              postMessage({
+                action: "decoded",
+                success: !1,
+                LZ: rr
+              })
+            }))
         }
-        this._textures = {}, this._internalTextures = {}, super.dispose(tt, pt, ht)
       }
-      serialize() {
-        const tt = Lt.d.Serialize(this);
-        let pt;
-        for (pt in tt.customType = "BABYLON.ShaderMaterial", tt.uniqueId = this.uniqueId, tt.options = this._options, tt.shaderPath = this._shaderPath, tt.storeEffectOnSubMeshes = this._storeEffectOnSubMeshes, tt.stencil = this.stencil.serialize(), tt.textures = {}, this._textures) tt.textures[pt] = this._textures[pt].serialize();
-        for (pt in tt.textureArrays = {}, this._textureArrays) {
-          tt.textureArrays[pt] = [];
-          const ht = this._textureArrays[pt];
-          for (let Lt = 0; Lt < ht.length; Lt++) tt.textureArrays[pt].push(ht[Lt].serialize())
+    }! function(rr) {
+      rr[rr.ETC1S = 0] = "ETC1S", rr[rr.UASTC4x4 = 1] = "UASTC4x4", rr[rr.RGBA32 = 2] = "RGBA32"
+    }(dr || (dr = {})),
+    function(rr) {
+      rr[rr.ASTC_4X4_RGBA = 0] = "ASTC_4X4_RGBA", rr[rr.ASTC_4x4_RGBA = 0] = "ASTC_4x4_RGBA", rr[rr.BC7_RGBA = 1] = "BC7_RGBA", rr[rr.BC3_RGBA = 2] = "BC3_RGBA", rr[rr.BC1_RGB = 3] = "BC1_RGB", rr[rr.PVRTC1_4_RGBA = 4] = "PVRTC1_4_RGBA", rr[rr.PVRTC1_4_RGB = 5] = "PVRTC1_4_RGB", rr[rr.ETC2_RGBA = 6] = "ETC2_RGBA", rr[rr.ETC1_RGB = 7] = "ETC1_RGB", rr[rr.RGBA32 = 8] = "RGBA32", rr[rr.R8 = 9] = "R8", rr[rr.RG8 = 10] = "RG8"
+    }(Rr || (Rr = {})),
+    function(rr) {
+      rr[rr.COMPRESSED_RGBA_BPTC_UNORM_EXT = 36492] = "COMPRESSED_RGBA_BPTC_UNORM_EXT", rr[rr.COMPRESSED_RGBA_ASTC_4X4_KHR = 37808] = "COMPRESSED_RGBA_ASTC_4X4_KHR", rr[rr.COMPRESSED_RGB_S3TC_DXT1_EXT = 33776] = "COMPRESSED_RGB_S3TC_DXT1_EXT", rr[rr.COMPRESSED_RGBA_S3TC_DXT5_EXT = 33779] = "COMPRESSED_RGBA_S3TC_DXT5_EXT", rr[rr.COMPRESSED_RGBA_PVRTC_4BPPV1_IMG = 35842] = "COMPRESSED_RGBA_PVRTC_4BPPV1_IMG", rr[rr.COMPRESSED_RGB_PVRTC_4BPPV1_IMG = 35840] = "COMPRESSED_RGB_PVRTC_4BPPV1_IMG", rr[rr.COMPRESSED_RGBA8_ETC2_EAC = 37496] = "COMPRESSED_RGBA8_ETC2_EAC", rr[rr.COMPRESSED_RGB8_ETC2 = 37492] = "COMPRESSED_RGB8_ETC2", rr[rr.COMPRESSED_RGB_ETC1_WEBGL = 36196] = "COMPRESSED_RGB_ETC1_WEBGL", rr[rr.RGBA8Format = 32856] = "RGBA8Format", rr[rr.R8Format = 33321] = "R8Format", rr[rr.RG8Format = 33323] = "RG8Format"
+    }(gr || (gr = {}));
+    class Er {
+      static GetDefaultNumWorkers() {
+        return "object" === typeof navigator && navigator.hardwareConcurrency ? Math.min(Math.floor(.5 * navigator.hardwareConcurrency), 4) : 1
+      }
+      static _Initialize(rr) {
+        if (Er._WorkerPoolPromise || Er._DecoderModulePromise) return;
+        const Wr = {
+          wasmBaseUrl: Xr.g.ScriptBaseUrl,
+          jsDecoderModule: Xr.g.GetBabylonScriptURL(this.URLConfig.jsDecoderModule, !0),
+          wasmUASTCToASTC: Xr.g.GetBabylonScriptURL(this.URLConfig.wasmUASTCToASTC, !0),
+          wasmUASTCToBC7: Xr.g.GetBabylonScriptURL(this.URLConfig.wasmUASTCToBC7, !0),
+          wasmUASTCToRGBA_UNORM: Xr.g.GetBabylonScriptURL(this.URLConfig.wasmUASTCToRGBA_UNORM, !0),
+          wasmUASTCToRGBA_SRGB: Xr.g.GetBabylonScriptURL(this.URLConfig.wasmUASTCToRGBA_SRGB, !0),
+          wasmUASTCToR8_UNORM: Xr.g.GetBabylonScriptURL(this.URLConfig.wasmUASTCToR8_UNORM, !0),
+          wasmUASTCToRG8_UNORM: Xr.g.GetBabylonScriptURL(this.URLConfig.wasmUASTCToRG8_UNORM, !0),
+          jsMSCTranscoder: Xr.g.GetBabylonScriptURL(this.URLConfig.jsMSCTranscoder, !0),
+          wasmMSCTranscoder: Xr.g.GetBabylonScriptURL(this.URLConfig.wasmMSCTranscoder, !0),
+          wasmZSTDDecoder: Xr.g.GetBabylonScriptURL(this.URLConfig.wasmZSTDDecoder, !0)
+        };
+        rr && "function" === typeof Worker && "undefined" !== typeof URL ? Er._WorkerPoolPromise = new Promise((or => {
+          const mr = `${nr}(${Sr})()`,
+            xr = URL.createObjectURL(new Blob([mr], {
+              type: "application/javascript"
+            }));
+          or(new Zr(rr, (async () => await async function(rr, Wr, or) {
+            return await new Promise(((mr, xr) => {
+              const Vr = Wr => {
+                  rr.removeEventListener("error", Vr), rr.removeEventListener("message", Zr), xr(Wr)
+                },
+                Zr = Wr => {
+                  "init" === Wr.data.action && (rr.removeEventListener("error", Vr), rr.removeEventListener("message", Zr), mr(rr))
+                };
+              rr.addEventListener("error", Vr), rr.addEventListener("message", Zr), rr.postMessage({
+                action: "init",
+                urls: or,
+                wasmBinaries: Wr
+              })
+            }))
+          }(new Worker(xr), void 0, Wr))))
+        })) : "undefined" === typeof Er._KTX2DecoderModule ? Er._DecoderModulePromise = Xr.g.LoadBabylonScriptAsync(Wr.jsDecoderModule).then((() => (Er._KTX2DecoderModule = KTX2DECODER, Er._KTX2DecoderModule.MSCTranscoder.UseFromWorkerThread = !1, Er._KTX2DecoderModule.WASMMemoryManager.LoadBinariesFromCurrentThread = !0, nr(Wr, Er._KTX2DecoderModule), new Er._KTX2DecoderModule.KTX2Decoder))) : (Er._KTX2DecoderModule.MSCTranscoder.UseFromWorkerThread = !1, Er._KTX2DecoderModule.WASMMemoryManager.LoadBinariesFromCurrentThread = !0, Er._DecoderModulePromise = Promise.resolve(new Er._KTX2DecoderModule.KTX2Decoder))
+      }
+      constructor(rr) {
+        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Er.DefaultNumWorkers;
+        this._engine = rr;
+        const or = "object" === typeof Wr && Wr.workerPool || Er.WorkerPool;
+        if (or) Er._WorkerPoolPromise = Promise.resolve(or);
+        else {
+          "object" === typeof Wr ? Er._KTX2DecoderModule = Wr?.binariesAndModulesContainer?.jsDecoderModule : "undefined" !== typeof KTX2DECODER && (Er._KTX2DecoderModule = KTX2DECODER);
+          const rr = "number" === typeof Wr ? Wr : Wr.numWorkers ?? Er.DefaultNumWorkers;
+          Er._Initialize(rr)
         }
-        for (pt in tt.ints = {}, this._ints) tt.ints[pt] = this._ints[pt];
-        for (pt in tt.uints = {}, this._uints) tt.uints[pt] = this._uints[pt];
-        for (pt in tt.floats = {}, this._floats) tt.floats[pt] = this._floats[pt];
-        for (pt in tt.floatsArrays = {}, this._floatsArrays) tt.floatsArrays[pt] = this._floatsArrays[pt];
-        for (pt in tt.colors3 = {}, this._colors3) {
-          const ht = this._colors3[pt];
-          tt.colors3[pt] = [ht.r, ht.g, ht.b]
+      }
+      async _uploadAsync(rr, Wr, or) {
+        const mr = await this._decodeAsync(rr, or);
+        this._createTexture(mr, Wr, or)
+      }
+      async _decodeAsync(rr, Wr) {
+        const or = this._engine.getCaps(),
+          mr = {
+            astc: !!or.astc,
+            bptc: !!or.bptc,
+            s3tc: !!or.s3tc,
+            pvrtc: !!or.pvrtc,
+            etc2: !!or.etc2,
+            etc1: !!or.etc1
+          };
+        if (Er._WorkerPoolPromise) {
+          const or = await Er._WorkerPoolPromise;
+          return await new Promise(((xr, Vr) => {
+            or.push(((or, Zr) => {
+              const dr = rr => {
+                  or.removeEventListener("error", dr), or.removeEventListener("message", Rr), Vr(rr), Zr()
+                },
+                Rr = rr => {
+                  "decoded" === rr.data.action && (or.removeEventListener("error", dr), or.removeEventListener("message", Rr), rr.data.success ? xr(rr.data.decodedData) : Vr({
+                    message: rr.data.LZ
+                  }), Zr())
+                };
+              or.addEventListener("error", dr), or.addEventListener("message", Rr), or.postMessage({
+                action: "setDefaultDecoderOptions",
+                options: Er.DefaultDecoderOptions._getKTX2DecoderOptions()
+              });
+              const gr = new Uint8Array(rr.byteLength);
+              gr.set(new Uint8Array(rr.buffer, rr.byteOffset, rr.byteLength)), or.postMessage({
+                action: "decode",
+                data: gr,
+                caps: mr,
+                options: Wr
+              }, [gr.buffer])
+            }))
+          }))
         }
-        for (pt in tt.colors3Arrays = {}, this._colors3Arrays) tt.colors3Arrays[pt] = this._colors3Arrays[pt];
-        for (pt in tt.colors4 = {}, this._colors4) {
-          const ht = this._colors4[pt];
-          tt.colors4[pt] = [ht.r, ht.g, ht.b, ht.a]
+        if (Er._DecoderModulePromise) {
+          const mr = await Er._DecoderModulePromise;
+          return Er.DefaultDecoderOptions.isDirty && (Er._KTX2DecoderModule.KTX2Decoder.DefaultDecoderOptions = Er.DefaultDecoderOptions._getKTX2DecoderOptions()), await new Promise(((xr, Vr) => {
+            mr.decode(rr, or, Wr).then((rr => {
+              xr(rr)
+            })).catch((rr => {
+              Vr({
+                message: rr
+              })
+            }))
+          }))
         }
-        for (pt in tt.colors4Arrays = {}, this._colors4Arrays) tt.colors4Arrays[pt] = this._colors4Arrays[pt];
-        for (pt in tt.vectors2 = {}, this._vectors2) {
-          const ht = this._vectors2[pt];
-          tt.vectors2[pt] = [ht.x, ht.y]
+        throw new Error("KTX2 decoder module is not available")
+      }
+      _createTexture(rr, Wr, or) {
+        if ((rr.layerCount ?? 1) > 1) throw new Error("KTX2 container - array textures are not supported by this texture loader.");
+        this._engine._bindTextureDirectly(3553, Wr), or && (or.transcodedFormat = rr.transcodedFormat, or.isInGammaSpace = rr.isInGammaSpace, or.hasAlpha = rr.hasAlpha, or.transcoderName = rr.transcoderName);
+        let mr = !0;
+        switch (rr.transcodedFormat) {
+          case 32856:
+            Wr.type = 0, Wr.format = 5;
+            break;
+          case 33321:
+            Wr.type = 0, Wr.format = 6;
+            break;
+          case 33323:
+            Wr.type = 0, Wr.format = 7;
+            break;
+          default:
+            Wr.format = rr.transcodedFormat, mr = !1
         }
-        for (pt in tt.vectors3 = {}, this._vectors3) {
-          const ht = this._vectors3[pt];
-          tt.vectors3[pt] = [ht.x, ht.y, ht.z]
+        if (Wr._gammaSpace = rr.isInGammaSpace, Wr.generateMipMaps = rr.mipmaps.length > 1, Wr.width = rr.mipmaps[0].width, Wr.height = rr.mipmaps[0].height, rr.errors) throw new Error("KTX2 container - could not transcode the data. " + rr.errors);
+        for (let xr = 0; xr < rr.mipmaps.length; ++xr) {
+          const or = rr.mipmaps[xr];
+          if (!or || !or.data) throw new Error("KTX2 container - could not transcode one of the image");
+          mr ? (Wr.width = or.width, Wr.height = or.height, this._engine._uploadDataToTextureDirectly(Wr, or.data, 0, xr, void 0, !0)) : this._engine._uploadCompressedDataToTextureDirectly(Wr, rr.transcodedFormat, or.width, or.height, or.data, 0, xr)
         }
-        for (pt in tt.vectors4 = {}, this._vectors4) {
-          const ht = this._vectors4[pt];
-          tt.vectors4[pt] = [ht.x, ht.y, ht.z, ht.w]
+        Wr._extension = ".ktx2", Wr.isReady = !0, this._engine._bindTextureDirectly(3553, null)
+      }
+      static IsValid(rr) {
+        if (rr.byteLength >= 12) {
+          const Wr = new Uint8Array(rr.buffer, rr.byteOffset, 12);
+          if (171 === Wr[0] && 75 === Wr[1] && 84 === Wr[2] && 88 === Wr[3] && 32 === Wr[4] && 50 === Wr[5] && 48 === Wr[6] && 187 === Wr[7] && 13 === Wr[8] && 10 === Wr[9] && 26 === Wr[10] && 10 === Wr[11]) return !0
         }
-        for (pt in tt.quaternions = {}, this._quaternions) tt.quaternions[pt] = this._quaternions[pt].bUt();
-        for (pt in tt.matrices = {}, this._matrices) tt.matrices[pt] = this._matrices[pt].bUt();
-        for (pt in tt.matrixArray = {}, this._matrixArrays) tt.matrixArray[pt] = this._matrixArrays[pt];
-        for (pt in tt.matrices3x3 = {}, this._matrices3x3) tt.matrices3x3[pt] = this._matrices3x3[pt];
-        for (pt in tt.matrices2x2 = {}, this._matrices2x2) tt.matrices2x2[pt] = this._matrices2x2[pt];
-        for (pt in tt.vectors2Arrays = {}, this._vectors2Arrays) tt.vectors2Arrays[pt] = this._vectors2Arrays[pt];
-        for (pt in tt.vectors3Arrays = {}, this._vectors3Arrays) tt.vectors3Arrays[pt] = this._vectors3Arrays[pt];
-        for (pt in tt.vectors4Arrays = {}, this._vectors4Arrays) tt.vectors4Arrays[pt] = this._vectors4Arrays[pt];
-        for (pt in tt.quaternionsArrays = {}, this._quaternionsArrays) tt.quaternionsArrays[pt] = this._quaternionsArrays[pt];
-        return tt
+        return !1
       }
     }
 
-    function qt(tt, pt, ht) {
-      const Rt = Lt.d.Parse((() => new it(tt.name, pt, tt.shaderPath, tt.options, tt.storeEffectOnSubMeshes)), tt, pt, ht);
-      let bt;
-      for (bt in tt.stencil && Rt.stencil.parse(tt.stencil, pt, ht), tt.textures) Rt.setTexture(bt, Ut.d.Parse(tt.textures[bt], pt, ht));
-      for (bt in tt.textureArrays) {
-        const Lt = tt.textureArrays[bt],
-          At = [];
-        for (let tt = 0; tt < Lt.length; tt++) At.push(Ut.d.Parse(Lt[tt], pt, ht));
-        Rt.setTextureArray(bt, At)
+    function Br(rr) {
+      switch (rr) {
+        case 35916:
+          return 33776;
+        case 35918:
+          return 33778;
+        case 35919:
+          return 33779;
+        case 37493:
+          return 37492;
+        case 37497:
+          return 37496;
+        case 37495:
+          return 37494;
+        case 37840:
+          return 37808;
+        case 37841:
+          return 37809;
+        case 37842:
+          return 37810;
+        case 37843:
+          return 37811;
+        case 37844:
+          return 37812;
+        case 37845:
+          return 37813;
+        case 37846:
+          return 37814;
+        case 37847:
+          return 37815;
+        case 37848:
+          return 37816;
+        case 37849:
+          return 37817;
+        case 37850:
+          return 37818;
+        case 37851:
+          return 37819;
+        case 37852:
+          return 37820;
+        case 37853:
+          return 37821;
+        case 36493:
+          return 36492
       }
-      for (bt in tt.ints) Rt.setInt(bt, tt.ints[bt]);
-      for (bt in tt.uints) Rt.setUInt(bt, tt.uints[bt]);
-      for (bt in tt.floats) Rt.setFloat(bt, tt.floats[bt]);
-      for (bt in tt.floatsArrays) Rt.setFloats(bt, tt.floatsArrays[bt]);
-      for (bt in tt.colors3) {
-        const pt = tt.colors3[bt];
-        Rt.setColor3(bt, {
-          r: pt[0],
-          g: pt[1],
-          b: pt[2]
-        })
-      }
-      for (bt in tt.colors3Arrays) {
-        const pt = tt.colors3Arrays[bt].reduce(((tt, pt, ht) => (ht % 3 === 0 ? tt.push([pt]) : tt[tt.length - 1].push(pt), tt)), []).map((tt => ({
-          r: tt[0],
-          g: tt[1],
-          b: tt[2]
-        })));
-        Rt.setColor3Array(bt, pt)
-      }
-      for (bt in tt.colors4) {
-        const pt = tt.colors4[bt];
-        Rt.setColor4(bt, {
-          r: pt[0],
-          g: pt[1],
-          b: pt[2],
-          a: pt[3]
-        })
-      }
-      for (bt in tt.colors4Arrays) {
-        const pt = tt.colors4Arrays[bt].reduce(((tt, pt, ht) => (ht % 4 === 0 ? tt.push([pt]) : tt[tt.length - 1].push(pt), tt)), []).map((tt => ({
-          r: tt[0],
-          g: tt[1],
-          b: tt[2],
-          a: tt[3]
-        })));
-        Rt.setColor4Array(bt, pt)
-      }
-      for (bt in tt.vectors2) {
-        const pt = tt.vectors2[bt];
-        Rt.setVector2(bt, {
-          x: pt[0],
-          y: pt[1]
-        })
-      }
-      for (bt in tt.vectors3) {
-        const pt = tt.vectors3[bt];
-        Rt.setVector3(bt, {
-          x: pt[0],
-          y: pt[1],
-          z: pt[2]
-        })
-      }
-      for (bt in tt.vectors4) {
-        const pt = tt.vectors4[bt];
-        Rt.setVector4(bt, {
-          x: pt[0],
-          y: pt[1],
-          z: pt[2],
-          w: pt[3]
-        })
-      }
-      for (bt in tt.quaternions) Rt.setQuaternion(bt, At.g.FromArray(tt.quaternions[bt]));
-      for (bt in tt.matrices) Rt.setMatrix(bt, At.c.FromArray(tt.matrices[bt]));
-      const Gt = Rt;
-      for (bt in tt.matrixArray) Gt._matrixArrays[bt] = new Float32Array(tt.matrixArray[bt]);
-      for (bt in tt.matrices3x3) Rt.setMatrix3x3(bt, tt.matrices3x3[bt]);
-      for (bt in tt.matrices2x2) Rt.setMatrix2x2(bt, tt.matrices2x2[bt]);
-      for (bt in tt.vectors2Arrays) Rt.setArray2(bt, tt.vectors2Arrays[bt]);
-      for (bt in tt.vectors3Arrays) Rt.setArray3(bt, tt.vectors3Arrays[bt]);
-      for (bt in tt.vectors4Arrays) Rt.setArray4(bt, tt.vectors4Arrays[bt]);
-      for (bt in tt.quaternionsArrays) Rt.setArray4(bt, tt.quaternionsArrays[bt]);
-      return Rt
+      return null
     }
-    async function ot(tt, pt, ht) {
-      let Lt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "";
-      return await new Promise(((Rt, At) => {
-        const bt = new et.b;
-        bt.addEventListener("readystatechange", (() => {
-          if (4 == bt.readyState)
-            if (200 == bt.status) {
-              const pt = qt(JSON.parse(bt.responseText), ht || mt.d.LastCreatedScene, Lt);
-              tt && (pt.name = tt), Rt(pt)
-            } else At("Unable to load the ShaderMaterial")
-        })), bt.open("GET", pt), bt.send()
-      }))
-    }
-    async function It(tt, pt) {
-      let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
-      const Lt = this?.SnippetUrl ?? it.SnippetUrl;
-      return await new Promise(((Rt, At) => {
-        const bt = new et.b;
-        bt.addEventListener("readystatechange", (() => {
-          if (4 == bt.readyState)
-            if (200 == bt.status) {
-              const Lt = JSON.parse(JSON.parse(bt.responseText).jsonPayload),
-                At = qt(JSON.parse(Lt.shaderMaterial), pt || mt.d.LastCreatedScene, ht);
-              At.snippetId = tt, Rt(At)
-            } else At("Unable to load the snippet " + tt)
-        })), bt.open("GET", Lt + "/" + tt.replace(/#/g, "/")), bt.send()
-      }))
-    }
-    it.SnippetUrl = "https://snippet.babylonjs.com";
-    const Qt = It;
-    let Yt = !1;
-
-    function Bt() {
-      Yt || (Yt = !0, it.Parse = qt, it.ParseFromFileAsync = ot, it.ParseFromSnippetAsync = It, it.CreateFromSnippetAsync = Qt, (0, ft.e)("BABYLON.ShaderMaterial", it))
+    Er.URLConfig = {
+      jsDecoderModule: "https://cdn.babylonjs.com/babylon.ktx2Decoder.js",
+      wasmUASTCToASTC: null,
+      wasmUASTCToBC7: null,
+      wasmUASTCToRGBA_UNORM: null,
+      wasmUASTCToRGBA_SRGB: null,
+      wasmUASTCToR8_UNORM: null,
+      wasmUASTCToRG8_UNORM: null,
+      jsMSCTranscoder: null,
+      wasmMSCTranscoder: null,
+      wasmZSTDDecoder: null
+    }, Er.DefaultNumWorkers = Er.GetDefaultNumWorkers(), Er.DefaultDecoderOptions = new class {
+      constructor() {
+        this._isDirty = !0, this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC = !0, this._ktx2DecoderOptions = {}
+      }
+      get isDirty() {
+        return this._isDirty
+      }
+      get useRGBAIfASTCBC7NotAvailableWhenUASTC() {
+        return this._useRGBAIfASTCBC7NotAvailableWhenUASTC
+      }
+      set useRGBAIfASTCBC7NotAvailableWhenUASTC(rr) {
+        this._useRGBAIfASTCBC7NotAvailableWhenUASTC !== rr && (this._useRGBAIfASTCBC7NotAvailableWhenUASTC = rr, this._isDirty = !0)
+      }
+      get useRGBAIfOnlyBC1BC3AvailableWhenUASTC() {
+        return this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC
+      }
+      set useRGBAIfOnlyBC1BC3AvailableWhenUASTC(rr) {
+        this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC !== rr && (this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC = rr, this._isDirty = !0)
+      }
+      get forceRGBA() {
+        return this._forceRGBA
+      }
+      set forceRGBA(rr) {
+        this._forceRGBA !== rr && (this._forceRGBA = rr, this._isDirty = !0)
+      }
+      get forceR8() {
+        return this._forceR8
+      }
+      set forceR8(rr) {
+        this._forceR8 !== rr && (this._forceR8 = rr, this._isDirty = !0)
+      }
+      get forceRG8() {
+        return this._forceRG8
+      }
+      set forceRG8(rr) {
+        this._forceRG8 !== rr && (this._forceRG8 = rr, this._isDirty = !0)
+      }
+      get bypassTranscoders() {
+        return this._bypassTranscoders
+      }
+      set bypassTranscoders(rr) {
+        this._bypassTranscoders !== rr && (this._bypassTranscoders = rr, this._isDirty = !0)
+      }
+      _getKTX2DecoderOptions() {
+        if (!this._isDirty) return this._ktx2DecoderOptions;
+        this._isDirty = !1;
+        const rr = {};
+        return void 0 !== this._useRGBAIfASTCBC7NotAvailableWhenUASTC && (rr.useRGBAIfASTCBC7NotAvailableWhenUASTC = this._useRGBAIfASTCBC7NotAvailableWhenUASTC), void 0 !== this._forceRGBA && (rr.forceRGBA = this._forceRGBA), void 0 !== this._forceR8 && (rr.forceR8 = this._forceR8), void 0 !== this._forceRG8 && (rr.forceRG8 = this._forceRG8), void 0 !== this._bypassTranscoders && (rr.bypassTranscoders = this._bypassTranscoders), this.useRGBAIfOnlyBC1BC3AvailableWhenUASTC && (rr.transcodeFormatDecisionTree = {
+          UASTC: {
+            transcodeFormat: [Rr.BC1_RGB, Rr.BC3_RGBA],
+            yes: {
+              transcodeFormat: Rr.RGBA32,
+              engineFormat: 32856,
+              roundToMultiple4: !1
+            }
+          }
+        }), this._ktx2DecoderOptions = rr, rr
+      }
+    };
+    class Nr {
+      constructor() {
+        this.supportCascades = !1
+      }
+      loadCubeData(rr, Wr, or, mr) {
+        if (Array.isArray(rr)) return;
+        Wr._invertVScale = !Wr.invertY;
+        const Vr = Wr.pD(),
+          Zr = new xr(rr, 6),
+          dr = Br(Zr.glInternalFormat);
+        null !== dr ? (Wr.format = dr, Wr._useSRGBBuffer = Vr._getUseSRGBBuffer(!0, !Wr.generateMipMaps), Wr._gammaSpace = !0) : Wr.format = Zr.glInternalFormat;
+        const Rr = Zr.numberOfMipmapLevels > 1 && Wr.generateMipMaps;
+        Vr._unpackFlipY(!0), Zr.uploadLevels(Wr, Wr.generateMipMaps), Wr.width = Zr.pixelWidth, Wr.height = Zr.pixelHeight, Vr._setCubeMapTextureParams(Wr, Rr, Zr.numberOfMipmapLevels - 1), Wr.isReady = !0, Wr.onLoadedObservable.notifyObservers(Wr), Wr.onLoadedObservable.clear(), mr && mr()
+      }
+      loadData(rr, Wr, or, Vr) {
+        if (xr.IsValid(rr)) {
+          Wr._invertVScale = !Wr.invertY;
+          const mr = new xr(rr, 1),
+            Vr = Br(mr.glInternalFormat);
+          null !== Vr ? (Wr.format = Vr, Wr._useSRGBBuffer = Wr.pD()._getUseSRGBBuffer(!0, !Wr.generateMipMaps), Wr._gammaSpace = !0) : Wr.format = mr.glInternalFormat, or(mr.pixelWidth, mr.pixelHeight, Wr.generateMipMaps, !0, (() => {
+            mr.uploadLevels(Wr, Wr.generateMipMaps)
+          }), mr.isInvalid)
+        } else if (Er.IsValid(rr)) {
+          new Er(Wr.pD())._uploadAsync(rr, Wr, Vr).then((() => {
+            or(Wr.width, Wr.height, Wr.generateMipMaps, !0, (() => {}), !1)
+          }), (rr => {
+            mr.c.Warn(`Failed to load KTX2 texture data: ${rr.message}`), or(0, 0, !1, !1, (() => {}), !0)
+          }))
+        } else mr.c.Error("texture missing KTX identifier"), or(0, 0, !1, !1, (() => {}), !0)
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const rr in modules) Object.freeze(modules[rr]);

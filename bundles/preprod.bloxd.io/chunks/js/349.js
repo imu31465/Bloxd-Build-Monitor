@@ -1,201 +1,105 @@
 export const id = 349;
 export const ids = [349];
 export const modules = {
-  45718: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      AchievementsMenuBody: () => Mt,
-      AchievementsTabLabel: () => ot,
-      AchievementsTabShown: () => Bt,
-      default: () => Qt
+  53936: (rr, Wr, or) => {
+    or.d(Wr, {
+      c: () => Zr
     });
-    ht(40208);
-    var Lt = ht(64),
-      Rt = ht(424),
-      At = ht(22),
-      bt = ht(1418),
-      Ut = ht(1797),
-      Gt = ht(45720),
-      et = ht(45745),
-      kt = ht(45747),
-      mt = ht(45765),
-      Tt = ht(45820),
-      Ot = ht(45772),
-      rt = ht(45824),
-      ft = ht(40250),
-      Kt = ht(45833),
-      it = ht(1504);
-    const qt = 9;
-
-    function ot() {
-      var tt, pt;
-      const {
-        t: ht,
-        selectedLanguage: Lt
-      } = (0, bt.A)(), {
-        claimable: Rt
-      } = (0, et.h)(), Ut = (0, et.i)(), {
-        openEverythingMenuName: Gt
-      } = (0, At.l)(["openEverythingMenuName"]), kt = (0, ft.d)(Ut || null === Gt ? null : rt.f), mt = (0, rt.h)("loaded" === kt.status ? kt.response : null, null), Tt = Ut ? Rt.length : null !== (tt = null === (pt = mt.snapshot) || void 0 === pt ? void 0 : pt.claimable.length) && void 0 !== tt ? tt : 0, Ot = Lt.code;
-      return (0, it.jsxs)(it.Fragment, {
-        children: [ht("achievements:tab"), Tt > 0 && (0, it.jsx)("span", {
-          className: "AchievementsTabCount",
-          role: "img",
-          "aria-label": ht("achievements:toClaim", {
-            count: Tt.toLocaleString(Ot)
-          }),
-          children: Tt > qt ? `${qt.toLocaleString(Ot)}+` : Tt.toLocaleString(Ot)
-        })]
-      })
-    }
-    const It = {
-      claim: async tt => {
-        if (!Gt.achievementClientState.claim(tt)) throw new Error("The claim request wasn't sent");
-        (0, ft.c)()
-      },
-      claimAll: async () => {
-        if (!Gt.achievementClientState.claimAll(null)) throw new Error("The claim request wasn't sent");
-        (0, ft.c)()
-      }
-    };
-
-    function Qt() {
-      const tt = (0, et.h)(),
-        pt = (0, et.i)(),
-        ht = (0, Ot.e)(),
-        [Rt] = (0, Lt.useState)(Kt.e);
-      (0, Lt.useEffect)((() => {
-        (0, Ut.reportAnalyticsClick)({
-          id: "achievements.open_menu"
-        }), (0, Kt.b)()
-      }), []);
-      const At = (0, ft.d)(pt ? null : rt.f),
-        bt = (0, rt.h)("loaded" === At.status ? At.response : null, rt.b);
-      return pt || null !== bt.snapshot ? (0, it.jsx)(Mt, {
-        snapshot: pt ? tt : bt.snapshot,
-        canChange: pt,
-        saveShowcase: pt ? Dt : bt.saveShowcase,
-        claims: pt ? It : bt.claims,
-        friends: ht,
-        openOnKey: Rt
-      }) : (0, it.jsx)(Yt, {
-        failed: "loading" !== At.status
-      })
-    }
-
-    function Yt(tt) {
-      let {
-        failed: pt
-      } = tt;
-      const {
-        t: ht
-      } = (0, bt.A)();
-      return (0, it.jsx)("div", {
-        className: "AchievementsMenu",
-        children: (0, it.jsx)("div", {
-          className: "AchievementsMenuInner",
-          children: (0, it.jsx)("div", {
-            className: "AchievementsMenuHeader",
-            children: pt && (0, it.jsx)("span", {
-              className: "AchievementsMenuNotice",
-              children: ht("achievements:loadFailed")
-            })
-          })
-        })
-      })
-    }
-
-    function Bt(tt) {
-      let {
-        children: pt
-      } = tt;
-      const {
-        hidden: ht
-      } = (0, et.h)(), {
-        openEverythingMenuName: bt
-      } = (0, At.l)(["openEverythingMenuName"]), Ut = !0 === ht && bt === Rt.B;
-      return (0, Lt.useEffect)((() => {
-        Ut && At.b.set({
-          openEverythingMenuName: Rt.q.SETTINGS
-        })
-      }), [Ut]), !0 === ht ? null : (0, it.jsx)(it.Fragment, {
-        children: pt
-      })
-    }
-    async function Dt(tt) {
-      if (!Gt.achievementClientState.setShowcase(tt)) throw new Error("The showcase request wasn't sent")
-    }
-
-    function Mt(tt) {
-      let {
-        snapshot: pt,
-        canChange: ht,
-        saveShowcase: Lt = (ht ? Dt : null),
-        claims: Rt = (ht ? It : null),
-        friends: At,
-        openOnKey: Ut = null
-      } = tt;
-      const {
-        t: Gt
-      } = (0, bt.A)(), Ot = {
-        claims: Rt,
-        saveShowcase: Lt,
-        rarities: (0, et.d)(),
-        friends: At
-      };
-      return (0, it.jsx)("div", {
-        className: "AchievementsMenu",
-        children: (0, it.jsxs)("div", {
-          className: "AchievementsMenuInner",
-          children: [(0, it.jsxs)("div", {
-            className: "AchievementsMenuHeader",
-            children: [(0, it.jsx)(Tt.b, {
-              level: pt.level,
-              wide: !0
-            }), Rt && (0, it.jsx)(mt.e, {
-              snapshot: pt,
-              claims: Rt,
-              className: "AchievementsMenuClaimAll",
-              failedClassName: "AchievementsMenuNotice"
-            }), !pt.hasRecord && (0, it.jsx)("span", {
-              className: "AchievementsMenuNotice",
-              children: Gt("achievements:noRecordYet")
-            }), !ht && 0 === pt.claimable.length && pt.unclaimed.length > 0 && (0, it.jsx)("span", {
-              className: "AchievementsMenuNotice",
-              children: Gt("achievements:readOnly")
-            })]
-          }), (0, it.jsx)(kt.c, {
-            snapshot: pt,
-            context: Ot,
-            openOnKey: Ut
-          })]
-        })
-      })
+    var mr = or(41233);
+    const xr = "clipPlaneVertex",
+      Vr = "#ifdef CLIPPLANE\nfClipDistance=dot(worldPos,vClipPlane);\n#endif\n#ifdef CLIPPLANE2\nfClipDistance2=dot(worldPos,vClipPlane2);\n#endif\n#ifdef CLIPPLANE3\nfClipDistance3=dot(worldPos,vClipPlane3);\n#endif\n#ifdef CLIPPLANE4\nfClipDistance4=dot(worldPos,vClipPlane4);\n#endif\n#ifdef CLIPPLANE5\nfClipDistance5=dot(worldPos,vClipPlane5);\n#endif\n#ifdef CLIPPLANE6\nfClipDistance6=dot(worldPos,vClipPlane6);\n#endif\n";
+    mr.b.IncludesShadersStore[xr] || (mr.b.IncludesShadersStore[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
   },
-  45833: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => Ut,
-      e: () => bt,
-      f: () => At
+  53895: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Zr
     });
-    const Lt = 5e3;
-    let Rt = null;
-
-    function At(tt) {
-      Rt = {
-        key: tt,
-        atMs: performance.now()
-      }
+    var mr = or(41233);
+    const xr = "clipPlaneVertexDeclaration",
+      Vr = "#ifdef CLIPPLANE\nuniform vec4 vClipPlane;varying float fClipDistance;\n#endif\n#ifdef CLIPPLANE2\nuniform vec4 vClipPlane2;varying float fClipDistance2;\n#endif\n#ifdef CLIPPLANE3\nuniform vec4 vClipPlane3;varying float fClipDistance3;\n#endif\n#ifdef CLIPPLANE4\nuniform vec4 vClipPlane4;varying float fClipDistance4;\n#endif\n#ifdef CLIPPLANE5\nuniform vec4 vClipPlane5;varying float fClipDistance5;\n#endif\n#ifdef CLIPPLANE6\nuniform vec4 vClipPlane6;varying float fClipDistance6;\n#endif\n";
+    mr.b.IncludesShadersStore[xr] || (mr.b.IncludesShadersStore[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
-
-    function bt() {
-      return Rt && performance.now() - Rt.atMs < Lt ? Rt.key : null
+  },
+  53941: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "fogVertex",
+      Vr = "#ifdef FOG\nvFogDistance=(view*worldPos).xyz;\n#endif\n";
+    mr.b.IncludesShadersStore[xr] || (mr.b.IncludesShadersStore[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
     }
-
-    function Ut() {
-      Rt = null
+  },
+  53902: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "fogVertexDeclaration",
+      Vr = "#ifdef FOG\nvarying vec3 vFogDistance;\n#endif\n";
+    mr.b.IncludesShadersStore[xr] || (mr.b.IncludesShadersStore[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
+    }
+  },
+  53911: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "logDepthDeclaration",
+      Vr = "#ifdef LOGARITHMICDEPTH\nuniform float logarithmicDepthConstant;varying float vFragmentDepth;\n#endif\n";
+    mr.b.IncludesShadersStore[xr] || (mr.b.IncludesShadersStore[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
+    }
+  },
+  53956: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "logDepthVertex",
+      Vr = "#ifdef LOGARITHMICDEPTH\nvFragmentDepth=1.0+gl_Position.w;gl_Position.z=log2(max(0.000001,vFragmentDepth))*logarithmicDepthConstant;\n#endif\n";
+    mr.b.IncludesShadersStore[xr] || (mr.b.IncludesShadersStore[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
+    }
+  },
+  66445: (rr, Wr, or) => {
+    or.r(Wr), or.d(Wr, {
+      skyVertexShader: () => Er
+    });
+    var mr = or(41233),
+      xr = or(53911),
+      Vr = or(53895),
+      Zr = or(53902),
+      dr = or(53936),
+      Rr = or(53956),
+      gr = or(53941);
+    const Xr = "skyVertexShader",
+      nr = "precision highp float;attribute vec3 position;\n#ifdef VERTEXCOLOR\nattribute vec4 color;\n#endif\nuniform mat4 world;uniform mat4 view;uniform mat4 viewProjection;\n#ifdef POINTSIZE\nuniform float pointSize;\n#endif\nvarying vec3 vPositionW;\n#ifdef VERTEXCOLOR\nvarying vec4 vColor;\n#endif\n#include<logDepthDeclaration>\n#include<clipPlaneVertexDeclaration>\n#include<fogVertexDeclaration>\n#define CUSTOM_VERTEX_DEFINITIONS\nvoid main(void) {\n#define CUSTOM_VERTEX_MAIN_BEGIN\ngl_Position=viewProjection*world*vec4(position,1.0);vec4 worldPos=world*vec4(position,1.0);vPositionW=vec3(worldPos);\n#include<clipPlaneVertex>\n#include<logDepthVertex>\n#include<fogVertex>\n#ifdef VERTEXCOLOR\nvColor=color;\n#endif\n#if defined(POINTSIZE) && !defined(WEBGPU)\ngl_PointSize=pointSize;\n#endif\n#define CUSTOM_VERTEX_MAIN_END\n}\n";
+    mr.b.ShadersStore[Xr] || (mr.b.ShadersStore[Xr] = nr);
+    const Sr = [xr.b, Vr.e, Zr.b, dr.c, Rr.b, gr.b];
+    for (const Br of Sr) mr.b.IncludesShadersStore[Br.name] || (mr.b.IncludesShadersStore[Br.name] = Br.shader);
+    const Er = {
+      name: Xr,
+      shader: nr
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const rr in modules) Object.freeze(modules[rr]);

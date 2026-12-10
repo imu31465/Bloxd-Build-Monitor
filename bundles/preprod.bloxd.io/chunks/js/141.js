@@ -1,1147 +1,1119 @@
 export const id = 141;
 export const ids = [141];
 export const modules = {
-  7327: (tt, pt, ht) => {
-    ht.d(pt, {
-      c: () => rt,
-      g: () => It,
-      j: () => ft,
-      n: () => ot
-    });
-    var Lt = ht(64),
-      Rt = ht(7332),
-      At = ht(6176),
-      bt = ht(1646),
-      Ut = ht(4587),
-      Gt = ht(1330),
-      et = ht.n(Gt),
-      kt = ht(1631),
-      mt = ht(2169),
-      Tt = ht(7347),
-      Ot = ht(1504);
-
-    function rt(tt) {
-      let {
-        label: pt,
-        onClick: ht,
-        checked: Lt,
-        circleInfoText: Rt,
-        className: Ut,
-        disabled: Gt,
-        note: kt
-      } = tt;
-      return (0, Ot.jsxs)("div", {
-        "aria-disabled": Gt || void 0,
-        "data-pad-focusable": !0,
-        className: et()("SettingBox CheckboxContainer", {
-          [Ut]: Ut,
-          SettingBoxDisabled: Gt
-        }),
-        onClick: () => {
-          Gt || ht(!Lt)
-        },
-        children: [(0, Ot.jsxs)("div", {
-          className: "CheckboxInputAndText",
-          children: [(0, Ot.jsx)("label", {
-            className: "CheckboxClickableLabel",
-            children: (0, Ot.jsx)(At.d, {
-              className: "SettingsCheckbox",
-              checked: Lt,
-              disabled: Gt,
-              onChange: () => {}
-            })
-          }), (0, Ot.jsxs)("div", {
-            className: "CheckboxText",
-            children: [pt, Rt && (0, Ot.jsx)("span", {
-              onClick: tt => tt.stopPropagation(),
-              children: (0, Ot.jsx)(bt.c, {
-                className: "SettingsTextInputCircleInfo",
-                hoverInfo: Rt
-              })
-            })]
-          })]
-        }), kt && (0, Ot.jsx)("div", {
-          className: "SettingNote",
-          children: kt
-        })]
-      })
-    }
-
-    function ft(tt) {
-      let {
-        name: pt,
-        onChange: ht,
-        min: Rt,
-        max: At,
-        step: Ut,
-        initValue: Gt,
-        circleInfoText: kt,
-        format: mt,
-        formatLabel: Tt = mt,
-        className: rt,
-        padStep: ft,
-        disabled: Kt = !1,
-        selectableMax: it,
-        cappedNote: ot,
-        cappedNoteOnPush: It = !1,
-        note: Qt,
-        onChangeComplete: Yt,
-        labelAction: Bt
-      } = tt;
-      const [Dt, Mt] = (0, Lt.useState)(Gt), Ct = (0, Lt.useRef)(Gt), [jt, lt] = (0, Lt.useState)(!1);
-      (0, Lt.useEffect)((() => {
-        Gt !== Ct.current && lt(!1), Ct.current = Gt, Mt(Gt)
-      }), [Gt]), (0, Lt.useEffect)((() => {
-        lt(!1)
-      }), [it]);
-      const Xt = void 0 !== it && it < At,
-        st = Xt ? {
-          "--slider-selectable": (it - Rt) / (At - Rt)
-        } : void 0,
-        dt = Xt && ot && (!It || jt) ? ot : Qt,
-        Wt = (0, Ot.jsxs)("div", {
-          className: "SliderText",
-          children: [`${pt}: ${Tt?Tt(Dt):Dt}`, kt && (0, Ot.jsx)(bt.c, {
-            className: "SettingsTextInputCircleInfo",
-            hoverInfo: kt
-          })]
-        });
-      return (0, Ot.jsxs)("div", {
-        className: et()("SettingBox SettingsSliderDiv", {
-          [rt]: rt,
-          SettingBoxDisabled: Kt,
-          SliderCapped: Xt
-        }),
-        style: st,
-        children: [void 0 === Bt && Wt, void 0 !== Bt && (0, Ot.jsxs)("div", {
-          className: "SliderHeader",
-          children: [Wt, Bt]
-        }), (0, Ot.jsx)("div", {
-          className: "SliderDiv",
-          children: (0, Ot.jsx)(qt, {
-            value: Dt,
-            min: Rt,
-            max: At,
-            step: Ut,
-            onChange: tt => {
-              if (Xt && tt > it && lt(!0), Xt && tt >= it && Dt === it) return;
-              const pt = Xt ? Math.min(tt, it) : tt;
-              Xt && pt < it && lt(!1), Ct.current = pt, Mt(pt), ht(pt)
-            },
-            onChangeComplete: Yt && (() => {
-              Yt(Ct.current)
-            }),
-            format: mt,
-            padStep: ft,
-            disabled: Kt
-          })
-        }), dt && (0, Ot.jsx)("div", {
-          className: "SettingNote",
-          children: dt
-        })]
-      })
-    }
-    const Kt = new Set(["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"]);
-
-    function it(tt) {
-      var pt;
-      return (null !== (pt = String(tt).split(".")[1]) && void 0 !== pt ? pt : "").length
-    }
-
-    function qt(tt) {
-      let {
-        value: pt,
-        min: ht,
-        max: At,
-        step: bt,
-        onChange: Ut,
-        orientation: Gt,
-        reverse: et,
-        setIsChanging: kt,
-        tooltip: mt,
-        labels: rt,
-        handleLabel: ft,
-        format: qt,
-        onChangeStart: ot,
-        onChangeComplete: It,
-        padStep: Qt,
-        disabled: Yt = !1
-      } = tt;
-      const Bt = (0, Lt.useRef)(null),
-        Dt = (0, Lt.useRef)(null);
-      (0, Lt.useLayoutEffect)((() => {
-        var tt, pt, ht;
-        const Lt = null !== (tt = null === (pt = Bt.current) || void 0 === pt ? void 0 : pt.querySelector(".rangeslider")) && void 0 !== tt ? tt : null;
-        null === Lt || void 0 === Lt || Lt.setAttribute("data-pad-slider", ""), null === Lt || void 0 === Lt || Lt.setAttribute("data-pad-focusable", ""), null === Lt || void 0 === Lt || null === (ht = Lt.querySelector(".rangeslider__handle")) || void 0 === ht || ht.setAttribute("data-pad-slider-handle", ""), Dt.current = Lt
-      }), []), (0, Lt.useLayoutEffect)((() => {
-        var tt, pt;
-        Yt ? null === (tt = Dt.current) || void 0 === tt || tt.setAttribute("aria-disabled", "true") : null === (pt = Dt.current) || void 0 === pt || pt.removeAttribute("aria-disabled")
-      }), [Yt]);
-      const Mt = Math.max(it(bt), it(ht)),
-        Ct = tt => {
-          if (tt >= At) return At;
-          if (tt <= ht) return ht;
-          const pt = Number((Math.round((tt - ht) / bt) * bt + ht).toFixed(Mt));
-          return Math.min(At, Math.max(ht, pt))
-        },
-        jt = (0, Lt.useRef)(It);
-      jt.current = It, (0, Lt.useEffect)((() => {
-        const tt = Bt.current;
-        if (!tt) return;
-        const pt = tt => {
-          var pt;
-          Kt.has(tt.key) && (null === (pt = jt.current) || void 0 === pt || pt.call(jt))
-        };
-        return tt.addEventListener("keyup", pt), () => {
-          tt.removeEventListener("keyup", pt)
-        }
-      }), []);
-      const lt = (0, Lt.useRef)(null),
-        Xt = (0, Lt.useRef)((() => {}));
-      Xt.current = () => {
-        null === kt || void 0 === kt || kt(!1), null === It || void 0 === It || It()
-      }, (0, Lt.useLayoutEffect)((() => {
-        const tt = lt.current,
-          pt = Bt.current;
-        let ht = !1;
-        const Lt = () => {
-            tt.state.active && tt.handleEnd()
-          },
-          Rt = tt => {
-            ht = Array.from(tt.touches).some((tt => tt.target instanceof Node && pt.contains(tt.target))), "touchcancel" !== tt.type || ht || Lt()
-          },
-          At = () => {
-            ht || document.hasFocus() || Lt()
-          },
-          bt = tt => {
-            ht || tt.buttons !== 1 << [0, 2, 1][tt.button] || Lt()
-          };
-        return pt.addEventListener("touchstart", Rt, !0), pt.addEventListener("touchend", Rt, !0), pt.addEventListener("touchcancel", Rt, !0), window.addEventListener("blur", At), document.addEventListener("mousedown", bt, !0), () => {
-          pt.removeEventListener("touchstart", Rt, !0), pt.removeEventListener("touchend", Rt, !0), pt.removeEventListener("touchcancel", Rt, !0), window.removeEventListener("blur", At), document.removeEventListener("mousedown", bt, !0), document.removeEventListener("mousemove", tt.handleDrag), document.removeEventListener("mouseup", tt.handleEnd), tt.state.active && Xt.current()
-        }
-      }), []);
-      const st = (0, Lt.useRef)(!1);
-      return (0, Tt.f)(Dt, {
-        adjust: tt => {
-          if (Yt) return;
-          const Lt = null !== Qt && void 0 !== Qt ? Qt : Math.max(bt, Math.round((At - ht) / 20 / bt) * bt),
-            Rt = Ct(pt + tt * Lt * (et ? -1 : 1));
-          Rt !== pt && (null === ot || void 0 === ot || ot(), Ut(Rt), null === It || void 0 === It || It())
-        },
-        setFraction: tt => {
-          if (Yt) return;
-          const Lt = Ct(ht + (et ? 1 - tt : tt) * (At - ht));
-          Lt !== pt && (st.current || (st.current = !0, null === ot || void 0 === ot || ot()), Ut(Lt))
-        },
-        endDrag: () => {
-          st.current && (st.current = !1, null === It || void 0 === It || It())
-        }
-      }), (0, Ot.jsx)("div", {
-        ref: Bt,
-        style: {
-          display: "contents"
-        },
-        children: (0, Ot.jsx)(Rt.b, {
-          ref: lt,
-          value: pt,
-          min: ht,
-          max: At,
-          step: bt,
-          onChange: (tt, pt) => {
-            if ("keydown" !== pt.type) {
-              if ("mousemove" === pt.type && 0 === pt.buttons) return void lt.current.handleEnd();
-              if (lt.current.state.limit <= 0) return
-            }
-            Ut(Ct(tt))
-          },
-          orientation: Gt,
-          reverse: et,
-          tooltip: mt,
-          labels: rt,
-          handleLabel: ft,
-          format: qt,
-          onChangeStart: () => {
-            null === ot || void 0 === ot || ot(), null === kt || void 0 === kt || kt(!0)
-          },
-          onChangeComplete: () => {
-            Xt.current()
-          }
-        })
-      })
-    }
-    async function ot() {
-      const tt = kt.NotificationProvider.showPromptPopup({
-        title: "settingsMenu:reloadPagePopupTitle",
-        subtitle: "settingsMenu:reloadPagePopupSubtitle",
-        confirmText: "settingsMenu:reloadPagePopupConfirm",
-        confirmTooltip: "",
-        cancelText: "general:cancel",
-        cancelTooltip: ""
-      });
-      !0 === await tt.getResult() && (0, mt.reloadBloxd)()
-    }
-
-    function It(tt) {
-      let {
-        label: pt,
-        options: ht,
-        value: Lt,
-        onChange: Rt,
-        circleInfoText: At
-      } = tt;
-      return (0, Ot.jsxs)("div", {
-        className: "SettingBox SegmentedSettingRow",
-        children: [(0, Ot.jsxs)("div", {
-          className: "SliderText",
-          children: [pt, At && (0, Ot.jsx)(bt.c, {
-            className: "SettingsTextInputCircleInfo",
-            hoverInfo: At
-          })]
-        }), (0, Ot.jsx)(Ut.c, {
-          ariaLabel: pt,
-          options: ht,
-          value: Lt,
-          onChange: Rt
-        })]
-      })
+  7188: (rr, Wr) => {
+    Wr.d = function(rr, Wr) {
+      if (rr && Wr) {
+        var or = Array.isArray(Wr) ? Wr : Wr.split(","),
+          mr = rr.name || "",
+          xr = (rr.type || "").toLowerCase(),
+          Vr = xr.replace(/\/.*$/, "");
+        return or.some((function(rr) {
+          var Wr = rr.trim().toLowerCase();
+          return "." === Wr.charAt(0) ? mr.toLowerCase().endsWith(Wr) : Wr.endsWith("/*") ? Vr === Wr.replace(/\/.*$/, "") : xr === Wr
+        }))
+      }
+      return !0
     }
   },
-  9032: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      default: () => Jt
+  7172: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => EW
     });
-    var Lt = ht(64),
-      Rt = ht(1857),
-      At = ht(8950),
-      bt = ht(417),
-      Ut = ht(432),
-      Gt = ht(1880),
-      et = ht(1771),
-      kt = ht(1847),
-      mt = ht(1762),
-      Tt = ht(1646),
-      Ot = ht(1964),
-      rt = ht(4466),
-      ft = ht(5024),
-      Kt = ht(6481),
-      it = ht(1345),
-      qt = ht(1823),
-      ot = ht(97),
-      It = ht(1418);
-    const Qt = ht.p + "static/media/bloxdhubLogo.6a6c367af2ad6e6f1eb3.webp";
-    var Yt = ht(1330),
-      Bt = ht.n(Yt),
-      Dt = ht(1679),
-      Mt = ht(1631),
-      Ct = ht(8947),
-      jt = ht(1504);
-    const lt = (0, Lt.lazy)((() => Promise.all([ht.e(135), ht.e(101), ht.e(163), ht.e(161), ht.e(142)]).then((() => ht(8973))).then((tt => ({
-      default: tt.ShaderPackPublishForm
-    })))));
+    var mr = or(68),
+      xr = or(7174),
+      Vr = or.n(xr);
 
-    function Xt(tt) {
-      let {
-        details: pt,
-        owner: ht,
-        onChanged: Rt
-      } = tt;
-      const {
-        t: bt
-      } = (0, It.A)(), Ut = (0, kt.useNavigatePreserveSearch)(), {
-        userContext: Gt
-      } = (0, it.d)(), [Tt, Ot] = (0, Lt.useState)(!1), [rt, ft] = (0, Lt.useState)(null), [Kt, ot] = (0, Lt.useState)(!1), {
-        packId: Qt,
-        name: Yt,
-        description: Xt,
-        live: st
-      } = pt;
-      async function dt(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Rt;
-        Ot(!0), ft(null);
-        try {
-          await tt(), pt()
-        } catch (ht) {
-          console.error("Failed to change a shader pack", ht), ft((0, Ct.v)(ht, bt, "shaderPackListing:ownerActionFailed"))
-        } finally {
-          Ot(!1)
-        }
-      }
-      const Wt = (0, Ct.t)(Gt);
-      return (0, jt.jsxs)("section", {
-        className: "ShaderPackOwnerPanel",
-        children: [(0, jt.jsx)("h2", {
-          className: "ShaderPackSectionTitle",
-          children: bt("general:manage")
-        }), (0, Ct.R)(ht, !(null === st || void 0 === st || !st.renderId), Date.now(), bt).map((tt => (0, jt.jsxs)("div", {
-          className: Bt()("ShaderPackOwnerNotice", {
-            Warning: "warning" === tt.tone
-          }),
-          children: [(0, jt.jsx)(Dt.e, {
-            name: "warning" === tt.tone ? "triangle-exclamation" : "circle-info"
-          }), (0, jt.jsxs)("div", {
-            children: [tt.text, tt.detail && (0, jt.jsx)("pre", {
-              className: "ShaderPackOwnerNoticeDetail",
-              children: tt.detail
-            })]
-          })]
-        }, tt.text))), pt.ban && (0, jt.jsxs)("div", {
-          className: "ShaderPackOwnerNotice Warning",
-          children: [(0, jt.jsx)(Dt.e, {
-            name: "ban"
-          }), (0, jt.jsxs)("div", {
-            children: ["Banned by ", pt.ban.byName, " on ", new Date(pt.ban.at).toLocaleString()]
-          })]
-        }), rt && (0, jt.jsx)("div", {
-          className: "ShaderPackOwnerError",
-          children: rt
-        }), (0, jt.jsxs)("div", {
-          className: "ShaderPackOwnerActions",
-          children: [(0, jt.jsxs)(mt.S, {
-            disabled: Tt,
-            onClick: () => {
-              !async function() {
-                const tt = await Mt.NotificationProvider.showInputPopup({
-                  title: "shaderPackListing:renameTitle",
-                  initialValue: Yt,
-                  maxLength: At.z,
-                  submitText: "general:save",
-                  validate: tt => tt.trim().length < At.B ? bt("shaderPackListing:nameTooShort", {
-                    min: String(At.B)
-                  }) : null
-                }).getResult();
-                "notificationTornDown" !== tt && "submit" === (null === tt || void 0 === tt ? void 0 : tt.type) && tt.value.trim() !== Yt && await dt((() => qt.d.updateShaderPack(Gt, {
-                  packId: Qt,
-                  name: tt.value.trim()
-                })))
-              }()
-            },
-            children: [(0, jt.jsx)(Dt.e, {
-              name: "pen"
-            }), " ", bt("shaderPackListing:rename")]
-          }), (0, jt.jsxs)(mt.S, {
-            disabled: Tt,
-            onClick: () => {
-              !async function() {
-                const tt = await Mt.NotificationProvider.showInputPopup({
-                  title: "shaderPackListing:editDescription",
-                  initialValue: Xt,
-                  maxLength: At.s,
-                  multiline: !0,
-                  allowEmptySubmit: !0,
-                  submitText: "general:save"
-                }).getResult();
-                "notificationTornDown" !== tt && "submit" === (null === tt || void 0 === tt ? void 0 : tt.type) && tt.value.trim() !== Xt && await dt((() => qt.d.updateShaderPack(Gt, {
-                  packId: Qt,
-                  description: tt.value.trim()
-                })))
-              }()
-            },
-            children: [(0, jt.jsx)(Dt.e, {
-              name: "file-lines"
-            }), " ", bt("shaderPackListing:editDescription")]
-          }), (0, jt.jsxs)(mt.S, {
-            disabled: Tt || ht.isBanned && !ht.listed,
-            onClick: () => {
-              dt((() => qt.d.updateShaderPack(Gt, {
-                packId: Qt,
-                listed: !ht.listed
-              })))
-            },
-            children: [(0, jt.jsx)(Dt.e, {
-              name: ht.listed ? "eye-slash" : "eye"
-            }), " ", bt(ht.listed ? "shaderPackListing:unlist" : "shaderPackListing:relist")]
-          }), !ht.isBanned && (0, jt.jsxs)(mt.e, {
-            disabled: Tt,
-            onClick: () => {
-              ot(!Kt)
-            },
-            children: [(0, jt.jsx)(Dt.e, {
-              name: "upload"
-            }), " ", bt("shaderPackListing:uploadVersion")]
-          }), (0, jt.jsxs)(mt.N, {
-            disabled: Tt || ht.isBanned,
-            onClick: () => {
-              !async function() {
-                !0 === await Mt.NotificationProvider.showPromptPopup({
-                  title: "shaderPackListing:deleteTitle",
-                  subtitle: "shaderPackListing:deleteSubtitle",
-                  confirmText: "general:delete",
-                  cancelText: "general:cancel",
-                  destructive: !0
-                }).getResult() && await dt((() => qt.d.deleteShaderPack(Gt, Qt)), (() => {
-                  Ut(`${Ct.Q}?section=mine`, {
-                    replace: !0
-                  })
-                }))
-              }()
-            },
-            children: [(0, jt.jsx)(Dt.e, {
-              name: "trash-can"
-            }), " ", bt("general:delete")]
-          }), Wt && (0, jt.jsxs)(mt.N, {
-            disabled: Tt,
-            onClick: () => {
-              dt((() => qt.d.setShaderPackBanned(Gt, Qt, !ht.isBanned)))
-            },
-            children: [(0, jt.jsx)(Dt.e, {
-              name: ht.isBanned ? "circle-check" : "ban"
-            }), " ", ht.isBanned ? "Unban" : "Ban"]
-          })]
-        }), Kt && (0, jt.jsx)(Lt.Suspense, {
-          fallback: (0, jt.jsx)(et.b, {}),
-          children: (0, jt.jsx)(lt, {
-            existing: {
-              packId: Qt,
-              name: Yt,
-              description: Xt
-            },
-            onPublished: () => {
-              ot(!1), Rt()
-            }
-          })
-        })]
-      })
-    }
-    var st = ht(77),
-      dt = ht(2345),
-      Wt = ht(1490),
-      ut = ht(7347),
-      Pt = ht(1429),
-      gt = ht(8959),
-      Ft = ht(8956),
-      nt = ht(8965);
-
-    function vt(tt) {
-      let {
-        item: pt
-      } = tt;
-      const {
-        t: ht
-      } = (0, It.A)(), [Rt] = (0, gt.h)(), [bt, Ut] = (0, Lt.useState)(Rt), [Gt, et] = (0, Lt.useState)(!1), [kt, mt] = (0, Lt.useState)(!1), {
-        s3Url: Tt
-      } = Pt.clientSideServerUrls, {
-        width: Ot,
-        height: rt
-      } = At.t.large, ft = (0, At.u)(Tt, pt, bt, "large"), {
-        renderVersion: Kt
-      } = pt;
-      return (0, jt.jsxs)("div", {
-        className: "ShaderPackPreviews",
-        children: [(0, jt.jsx)(nt.e, {
-          selected: bt,
-          onSelect: tt => {
-            Ut(tt), et(!1)
-          },
-          imageUrl: tt => (0, At.u)(Tt, pt, tt, "thumb")
-        }), (0, jt.jsxs)("div", {
-          className: "ShaderPackPreviewStage",
-          children: [!Gt && (0, jt.jsxs)("button", {
-            type: "button",
-            className: "ShaderPackPreviewMain",
-            title: null === Kt ? void 0 : ht("shaderPackListing:fullSize"),
-            disabled: null === Kt,
-            onClick: () => {
-              mt(!0)
-            },
-            children: [(0, jt.jsx)("img", {
-              src: ft,
-              width: Ot,
-              height: rt,
-              alt: ht(Ct.cb[bt]),
-              draggable: !1
-            }), (0, jt.jsx)(Ft.e, {
-              item: pt
-            })]
-          }), !Gt && null !== Kt && (0, jt.jsxs)(wt, {
-            side: "Right",
-            onClick: () => {
-              et(!0)
-            },
-            children: [(0, jt.jsx)(Dt.e, {
-              name: "arrows-left-right"
-            }), " ", ht("shaderPackListing:compare")]
-          }), Gt && null !== Kt && (0, jt.jsx)(Nt, {
-            item: pt,
-            packUrl: ft,
-            baselineUrl: (0, At.q)(Tt, Kt, bt, "large")
-          }), Gt && (0, jt.jsx)(wt, {
-            side: "Left",
-            onClick: () => {
-              et(!1)
-            },
-            children: ht("shaderPackListing:withPack")
-          }), Gt && (0, jt.jsx)(wt, {
-            side: "Right",
-            onClick: () => {
-              et(!1)
-            },
-            children: ht("shaderPackListing:withoutPack")
-          })]
-        }), kt && (0, jt.jsx)(Zt, {
-          fullUrl: (0, At.u)(Tt, pt, bt, "full"),
-          largeUrl: ft,
-          alt: ht(Ct.cb[bt]),
-          onClose: () => {
-            mt(!1)
+    function Zr(rr, Wr, or, mr) {
+      return new(or || (or = Promise))((function(xr, Vr) {
+        function Zr(rr) {
+          try {
+            Rr(mr.next(rr))
+          } catch (Wr) {
+            Vr(Wr)
           }
-        })]
-      })
-    }
+        }
 
-    function Zt(tt) {
-      let {
-        fullUrl: pt,
-        largeUrl: ht,
-        alt: Rt,
-        onClose: At
-      } = tt;
-      const bt = (0, Lt.useRef)(null);
-      return (0, Wt.q)("popup", bt, At), (0, Lt.useEffect)((() => {
-        function tt(tt) {
-          "Escape" === tt.key && (tt.stopPropagation(), At())
-        }
-        return window.addEventListener("keydown", tt, !0), () => {
-          window.removeEventListener("keydown", tt, !0)
-        }
-      }), [At]), (0, st.createPortal)((0, jt.jsxs)("div", {
-        ref: bt,
-        className: "ShaderPackFullSize",
-        onClick: At,
-        children: [(0, jt.jsx)("img", {
-          className: "ShaderPackFullSizeImage",
-          src: pt,
-          alt: Rt,
-          draggable: !1,
-          style: {
-            backgroundImage: `url(${ht})`
+        function dr(rr) {
+          try {
+            Rr(mr.throw(rr))
+          } catch (Wr) {
+            Vr(Wr)
           }
-        }), (0, jt.jsx)(mt.k, {
-          className: "ShaderPackFullSizeClose",
-          onClick: At
-        })]
-      }), document.body)
-    }
-    const yt = 5;
-
-    function Nt(tt) {
-      let {
-        item: pt,
-        packUrl: ht,
-        baselineUrl: Rt
-      } = tt;
-      const {
-        t: bt
-      } = (0, It.A)(), [Ut, Gt] = (0, Lt.useState)(50), et = (0, Lt.useRef)(!1), kt = (0, Lt.useRef)(null), {
-        width: mt,
-        height: Tt
-      } = At.t.large;
-
-      function Ot(tt) {
-        Gt((pt => (0, dt.c)(pt + tt, 0, 100)))
-      }
-
-      function rt(tt) {
-        const pt = tt.currentTarget.getBoundingClientRect();
-        Gt((0, dt.c)((tt.clientX - pt.left) / pt.width * 100, 0, 100))
-      }
-      return (0, ut.f)(kt, {
-        adjust: tt => {
-          Ot(tt * yt)
-        },
-        setFraction: tt => {
-          Gt(100 * tt)
-        },
-        endDrag: () => {}
-      }), (0, jt.jsxs)("div", {
-        ref: kt,
-        className: "ShaderPackCompare",
-        "data-pad-slider": "",
-        "data-pad-focusable": "",
-        role: "slider",
-        tabIndex: 0,
-        "aria-label": bt("shaderPackListing:compare"),
-        "aria-valuemin": 0,
-        "aria-valuemax": 100,
-        "aria-valuenow": Math.round(Ut),
-        style: {
-          "--split": `${Ut}%`
-        },
-        onKeyDown: function(tt) {
-          const pt = "ArrowLeft" === tt.key ? -yt : "ArrowRight" === tt.key ? yt : 0;
-          0 !== pt && (tt.preventDefault(), Ot(pt))
-        },
-        onPointerDown: tt => {
-          et.current = !0, tt.currentTarget.setPointerCapture(tt.pointerId), rt(tt)
-        },
-        onPointerMove: tt => {
-          et.current && rt(tt)
-        },
-        onPointerUp: () => {
-          et.current = !1
-        },
-        onPointerCancel: () => {
-          et.current = !1
-        },
-        children: [(0, jt.jsx)("img", {
-          className: "ShaderPackCompareBaseline",
-          src: Rt,
-          width: mt,
-          height: Tt,
-          alt: "",
-          draggable: !1,
-          style: {
-            backgroundImage: `url(${ht})`
-          }
-        }), (0, jt.jsx)("div", {
-          className: "ShaderPackCompareLine"
-        }), (0, jt.jsx)("img", {
-          className: "ShaderPackComparePack",
-          src: ht,
-          width: mt,
-          height: Tt,
-          alt: "",
-          draggable: !1
-        }), (0, jt.jsx)(Ft.e, {
-          item: pt,
-          className: "ShaderPackCompareNotice"
-        })]
-      })
-    }
-
-    function wt(tt) {
-      let {
-        side: pt,
-        onClick: ht,
-        children: Lt
-      } = tt;
-      return (0, jt.jsx)("button", {
-        type: "button",
-        className: `ShaderPackStageButton ${pt}`,
-        onClick: ht,
-        children: (0, jt.jsx)("span", {
-          className: "ShaderPackStageButtonFace SmallTextBold",
-          children: Lt
-        })
-      })
-    }
-    var xt = ht(7327),
-      Ht = ht(983),
-      Vt = ht(1095),
-      ct = ht(5215);
-    const zt = {
-      compiler: "shaderPack:compilerUnavailable",
-      download: "shaderPackListing:useDownloadFailed",
-      apiVersion: "shaderPackListing:useOtherApiVersion",
-      invalid: "shaderPackListing:useInvalid",
-      errors: "shaderPackListing:useFailsHere",
-      save: "shaderPack:saveFailed"
-    };
-
-    function Et(tt) {
-      const {
-        userContext: pt
-      } = (0, it.d)(), [Rt, At] = (0, Lt.useState)(null), [bt, Ut] = (0, Lt.useState)(!1), [Gt, et] = (0, Lt.useState)(!1), [kt, mt] = (0, Lt.useState)(null), Tt = null === tt || void 0 === tt ? void 0 : tt.packId, Ot = null === tt || void 0 === tt ? void 0 : tt.sourceHash;
-      return (0, Lt.useEffect)((() => {
-        if (Ut(!1), mt(null), void 0 === Tt) return;
-        let tt = !1;
-        return Promise.all([(0, ot.hasUsableWebGpuAdapter)(), (0, ct.d)()]).then((pt => {
-          let [ht, Lt] = pt;
-          var Rt;
-          tt || (At(ht), Ut((null === Lt || void 0 === Lt || null === (Rt = Lt.listing) || void 0 === Rt ? void 0 : Rt.packId) === Tt && Lt.listing.sourceHash === Ot))
-        })).catch((pt => {
-          console.error("Failed to check whether this shader pack can be used", pt), tt || At(!1)
-        })), () => {
-          tt = !0
         }
-      }), [Tt, Ot]), {
-        webGpuUsable: Rt,
-        inUse: bt,
-        busy: Gt,
-        errorKey: kt,
-        use: () => {
-          null !== tt && async function(tt) {
-            et(!0), mt(null);
-            try {
-              const {
-                installListedShaderPack: Lt
-              } = await Promise.all([ht.e(101), ht.e(163), ht.e(161), ht.e(341)]).then((() => ht(45343))), Rt = await Lt({
-                packId: tt.packId,
-                sourceHash: tt.sourceHash,
-                name: tt.name,
-                ownerName: tt.ownerName,
-                description: tt.description
-              });
-              if ("failed" === Rt.kind) return void mt(zt[Rt.reason]);
-              Ut(!0), qt.d.recordShaderPackDownload(pt, tt.packId).catch((tt => {
-                console.error("Failed to count a shader pack's download", tt)
-              })), (0, xt.n)()
-            } catch (Lt) {
-              console.error("Failed to use the shader pack", Lt), mt("shaderPack:unexpectedError")
+
+        function Rr(rr) {
+          var Wr;
+          rr.done ? xr(rr.value) : (Wr = rr.value, Wr instanceof or ? Wr : new or((function(rr) {
+            rr(Wr)
+          }))).then(Zr, dr)
+        }
+        Rr((mr = mr.apply(rr, Wr || [])).next())
+      }))
+    }
+
+    function dr(rr, Wr) {
+      var or, mr, xr, Vr, Zr = {
+        label: 0,
+        sent: function() {
+          if (1 & xr[0]) throw xr[1];
+          return xr[1]
+        },
+        trys: [],
+        ops: []
+      };
+      return Vr = {
+        next: dr(0),
+        throw: dr(1),
+        return: dr(2)
+      }, "function" === typeof Symbol && (Vr[Symbol.iterator] = function() {
+        return this
+      }), Vr;
+
+      function dr(dr) {
+        return function(Rr) {
+          return function(dr) {
+            if (or) throw new TypeError("Generator is already executing.");
+            for (; Vr && (Vr = 0, dr[0] && (Zr = 0)), Zr;) try {
+              if (or = 1, mr && (xr = 2 & dr[0] ? mr.return : dr[0] ? mr.throw || ((xr = mr.return) && xr.call(mr), 0) : mr.next) && !(xr = xr.call(mr, dr[1])).done) return xr;
+              switch (mr = 0, xr && (dr = [2 & dr[0], xr.value]), dr[0]) {
+                case 0:
+                case 1:
+                  xr = dr;
+                  break;
+                case 4:
+                  return Zr.label++, {
+                    value: dr[1],
+                    done: !1
+                  };
+                case 5:
+                  Zr.label++, mr = dr[1], dr = [0];
+                  continue;
+                case 7:
+                  dr = Zr.ops.pop(), Zr.trys.pop();
+                  continue;
+                default:
+                  if (!(xr = (xr = Zr.trys).length > 0 && xr[xr.length - 1]) && (6 === dr[0] || 2 === dr[0])) {
+                    Zr = 0;
+                    continue
+                  }
+                  if (3 === dr[0] && (!xr || dr[1] > xr[0] && dr[1] < xr[3])) {
+                    Zr.label = dr[1];
+                    break
+                  }
+                  if (6 === dr[0] && Zr.label < xr[1]) {
+                    Zr.label = xr[1], xr = dr;
+                    break
+                  }
+                  if (xr && Zr.label < xr[2]) {
+                    Zr.label = xr[2], Zr.ops.push(dr);
+                    break
+                  }
+                  xr[2] && Zr.ops.pop(), Zr.trys.pop();
+                  continue
+              }
+              dr = Wr.call(rr, Zr)
+            } catch (Rr) {
+              dr = [6, Rr], mr = 0
             } finally {
-              et(!1)
+              or = xr = 0
             }
-          }(tt)
+            if (5 & dr[0]) throw dr[1];
+            return {
+              value: dr[0] ? dr[1] : void 0,
+              done: !0
+            }
+          }([dr, Rr])
         }
       }
     }
+    Object.create;
 
-    function St(tt) {
-      let {
-        packUse: pt
-      } = tt;
-      const {
-        t: ht
-      } = (0, It.A)(), {
-        webGpuUsable: Lt,
-        inUse: Rt,
-        busy: At,
-        errorKey: bt,
-        use: Ut
-      } = pt, Gt = (0, Vt.e)(), et = Rt && !Gt;
-      return (0, jt.jsxs)("div", {
-        className: "ShaderPackUse",
-        children: [(0, jt.jsxs)(mt.m, {
-          disabled: !0 !== Lt || Rt || Gt,
-          loading: At,
-          onClick: Ut,
-          children: [(0, jt.jsx)(Dt.e, {
-            name: et ? "check" : "download"
-          }), " ", ht(et ? "shaderPackListing:inUse" : "shaderPackListing:use")]
-        }), Gt && (0, jt.jsx)("div", {
-          className: "ShaderPackUseNote",
-          children: ht("shaderPack:pausedOnIos")
-        }), !Gt && !1 === Lt && (0, jt.jsx)("div", {
-          className: "ShaderPackUseNote",
-          children: ht((0, Ht.k)() ? "shaderPack:needsWebGpuDisabledUntilRestart" : "shaderPack:needsWebGpu")
-        }), bt && (0, jt.jsx)("div", {
-          className: "ShaderPackUseNote Error",
-          children: ht(bt)
-        })]
-      })
+    function Rr(rr, Wr) {
+      var or = "function" === typeof Symbol && rr[Symbol.iterator];
+      if (!or) return rr;
+      var mr, xr, Vr = or.call(rr),
+        Zr = [];
+      try {
+        for (;
+          (void 0 === Wr || Wr-- > 0) && !(mr = Vr.next()).done;) Zr.push(mr.value)
+      } catch (dr) {
+        xr = {
+          error: dr
+        }
+      } finally {
+        try {
+          mr && !mr.done && (or = Vr.return) && or.call(Vr)
+        } finally {
+          if (xr) throw xr.error
+        }
+      }
+      return Zr
     }
 
-    function Jt() {
-      var tt;
-      const {
-        t: pt
-      } = (0, It.A)(), ht = (0, kt.useNavigatePreserveSearch)(), {
-        packId: At
-      } = (0, Rt.w)(), {
-        userContext: bt,
-        isUserContextUpdating: Ut
-      } = (0, it.d)(), [Tt, rt] = (0, Lt.useState)(null), [ft, ot] = (0, Lt.useState)(null), [Qt, Yt] = (0, Lt.useState)(0), Bt = (0, Lt.useRef)(0);
+    function gr(rr, Wr, or) {
+      if (or || 2 === arguments.length)
+        for (var mr, xr = 0, Vr = Wr.length; xr < Vr; xr++) !mr && xr in Wr || (mr || (mr = Array.prototype.slice.call(Wr, 0, xr)), mr[xr] = Wr[xr]);
+      return rr.concat(mr || Array.prototype.slice.call(Wr))
+    }
+    Object.create;
+    "function" === typeof SuppressedError && SuppressedError;
+    var Xr = new Map([
+      ["aac", "audio/aac"],
+      ["abw", "application/x-abiword"],
+      ["arc", "application/x-freearc"],
+      ["avif", "image/avif"],
+      ["avi", "video/x-msvideo"],
+      ["azw", "application/vnd.amazon.ebook"],
+      ["bin", "application/octet-stream"],
+      ["bmp", "image/bmp"],
+      ["bz", "application/x-bzip"],
+      ["bz2", "application/x-bzip2"],
+      ["cda", "application/x-cdf"],
+      ["csh", "application/x-csh"],
+      ["css", "text/css"],
+      ["csv", "text/csv"],
+      ["doc", "application/msword"],
+      ["docx", "application/vnd.openxmlformats-officedocument.wordprocessingml.document"],
+      ["eot", "application/vnd.ms-fontobject"],
+      ["epub", "application/epub+zip"],
+      ["gz", "application/gzip"],
+      ["gif", "image/gif"],
+      ["heic", "image/heic"],
+      ["heif", "image/heif"],
+      ["htm", "text/html"],
+      ["html", "text/html"],
+      ["ico", "image/vnd.microsoft.icon"],
+      ["ics", "text/calendar"],
+      ["jar", "application/java-archive"],
+      ["jpeg", "image/jpeg"],
+      ["jpg", "image/jpeg"],
+      ["js", "text/javascript"],
+      ["json", "application/json"],
+      ["jsonld", "application/ld+json"],
+      ["mid", "audio/midi"],
+      ["midi", "audio/midi"],
+      ["mjs", "text/javascript"],
+      ["mp3", "audio/mpeg"],
+      ["mp4", "video/mp4"],
+      ["mpeg", "video/mpeg"],
+      ["mpkg", "application/vnd.apple.installer+xml"],
+      ["odp", "application/vnd.oasis.opendocument.presentation"],
+      ["ods", "application/vnd.oasis.opendocument.spreadsheet"],
+      ["odt", "application/vnd.oasis.opendocument.text"],
+      ["oga", "audio/ogg"],
+      ["ogv", "video/ogg"],
+      ["ogx", "application/ogg"],
+      ["opus", "audio/opus"],
+      ["otf", "font/otf"],
+      ["png", "image/png"],
+      ["pdf", "application/pdf"],
+      ["php", "application/x-httpd-php"],
+      ["ppt", "application/vnd.ms-powerpoint"],
+      ["pptx", "application/vnd.openxmlformats-officedocument.presentationml.presentation"],
+      ["rar", "application/vnd.rar"],
+      ["rtf", "application/rtf"],
+      ["sh", "application/x-sh"],
+      ["svg", "image/svg+xml"],
+      ["swf", "application/x-shockwave-flash"],
+      ["tar", "application/x-tar"],
+      ["tif", "image/tiff"],
+      ["tiff", "image/tiff"],
+      ["ts", "video/mp2t"],
+      ["ttf", "font/ttf"],
+      ["txt", "text/plain"],
+      ["vsd", "application/vnd.visio"],
+      ["wav", "audio/wav"],
+      ["weba", "audio/webm"],
+      ["webm", "video/webm"],
+      ["webp", "image/webp"],
+      ["woff", "font/woff"],
+      ["woff2", "font/woff2"],
+      ["xhtml", "application/xhtml+xml"],
+      ["xls", "application/vnd.ms-excel"],
+      ["xlsx", "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"],
+      ["xml", "application/xml"],
+      ["xul", "application/vnd.mozilla.xul+xml"],
+      ["zip", "application/zip"],
+      ["7z", "application/x-7z-compressed"],
+      ["mkv", "video/x-matroska"],
+      ["mov", "video/quicktime"],
+      ["LZ", "application/vnd.ms-outlook"]
+    ]);
 
-      function Dt() {
-        var tt;
-        null !== (tt = (0, kt.getPreviousLocation)()) && void 0 !== tt && tt.startsWith(Ct.Q) ? ht(-1) : ht(Ct.Q)
-      }(0, Kt.c)(Dt), (0, gt.e)(), (0, Lt.useEffect)((() => {
-        if (Ut || void 0 === At) return;
-        const tt = ++Bt.current;
-        ot(null), qt.d.getShaderPack(bt, At).then((pt => {
-          Bt.current === tt && rt(pt)
-        })).catch((pt => {
-          Bt.current === tt && (console.error("Failed to get the shader pack", pt), rt(null), ot({
-            error: pt
+    function nr(rr, Wr) {
+      var or = function(rr) {
+        var Wr = rr.name;
+        if (Wr && -1 !== Wr.lastIndexOf(".") && !rr.type) {
+          var or = Wr.split(".").pop().toLowerCase(),
+            mr = Xr.get(or);
+          mr && Object.defineProperty(rr, "type", {
+            value: mr,
+            writable: !1,
+            configurable: !1,
+            enumerable: !0
+          })
+        }
+        return rr
+      }(rr);
+      if ("string" !== typeof or.path) {
+        var mr = rr.webkitRelativePath;
+        Object.defineProperty(or, "path", {
+          value: "string" === typeof Wr ? Wr : "string" === typeof mr && mr.length > 0 ? mr : rr.name,
+          writable: !1,
+          configurable: !1,
+          enumerable: !0
+        })
+      }
+      return or
+    }
+    var Sr = [".DS_Store", "Thumbs.db"];
+
+    function Er(rr) {
+      return "object" === typeof rr && null !== rr
+    }
+
+    function Br(rr) {
+      return Dr(rr.target.files).map((function(rr) {
+        return nr(rr)
+      }))
+    }
+
+    function Nr(rr) {
+      return Zr(this, void 0, void 0, (function() {
+        return dr(this, (function(Wr) {
+          switch (Wr.label) {
+            case 0:
+              return [4, Promise.all(rr.map((function(rr) {
+                return rr.getFile()
+              })))];
+            case 1:
+              return [2, Wr.sent().map((function(rr) {
+                return nr(rr)
+              }))]
+          }
+        }))
+      }))
+    }
+
+    function Ur(rr, Wr) {
+      return Zr(this, void 0, void 0, (function() {
+        var or;
+        return dr(this, (function(mr) {
+          switch (mr.label) {
+            case 0:
+              return rr.items ? (or = Dr(rr.items).filter((function(rr) {
+                return "file" === rr.kind
+              })), "drop" !== Wr ? [2, or] : [4, Promise.all(or.map(pr))]) : [3, 2];
+            case 1:
+              return [2, zr(Kr(mr.sent()))];
+            case 2:
+              return [2, zr(Dr(rr.files).map((function(rr) {
+                return nr(rr)
+              })))]
+          }
+        }))
+      }))
+    }
+
+    function zr(rr) {
+      return rr.filter((function(rr) {
+        return -1 === Sr.indexOf(rr.name)
+      }))
+    }
+
+    function Dr(rr) {
+      if (null === rr) return [];
+      for (var Wr = [], or = 0; or < rr.length; or++) {
+        var mr = rr[or];
+        Wr.push(mr)
+      }
+      return Wr
+    }
+
+    function pr(rr) {
+      if ("function" !== typeof rr.webkitGetAsEntry) return Lr(rr);
+      var Wr = rr.webkitGetAsEntry();
+      return Wr && Wr.isDirectory ? Qr(Wr) : Lr(rr)
+    }
+
+    function Kr(rr) {
+      return rr.reduce((function(rr, Wr) {
+        return gr(gr([], Rr(rr), !1), Rr(Array.isArray(Wr) ? Kr(Wr) : [Wr]), !1)
+      }), [])
+    }
+
+    function Lr(rr) {
+      var Wr = rr.getAsFile();
+      if (!Wr) return Promise.reject("".concat(rr, " is not a File"));
+      var or = nr(Wr);
+      return Promise.resolve(or)
+    }
+
+    function lr(rr) {
+      return Zr(this, void 0, void 0, (function() {
+        return dr(this, (function(Wr) {
+          return [2, rr.isDirectory ? Qr(rr) : Fr(rr)]
+        }))
+      }))
+    }
+
+    function Qr(rr) {
+      var Wr = rr.createReader();
+      return new Promise((function(rr, or) {
+        var mr = [];
+        ! function xr() {
+          var Vr = this;
+          Wr.readEntries((function(Wr) {
+            return Zr(Vr, void 0, void 0, (function() {
+              var Vr, Zr, Rr;
+              return dr(this, (function(dr) {
+                switch (dr.label) {
+                  case 0:
+                    if (Wr.length) return [3, 5];
+                    dr.label = 1;
+                  case 1:
+                    return dr.trys.push([1, 3, , 4]), [4, Promise.all(mr)];
+                  case 2:
+                    return Vr = dr.sent(), rr(Vr), [3, 4];
+                  case 3:
+                    return Zr = dr.sent(), or(Zr), [3, 4];
+                  case 4:
+                    return [3, 6];
+                  case 5:
+                    Rr = Promise.all(Wr.map(lr)), mr.push(Rr), xr(), dr.label = 6;
+                  case 6:
+                    return [2]
+                }
+              }))
+            }))
+          }), (function(rr) {
+            or(rr)
+          }))
+        }()
+      }))
+    }
+
+    function Fr(rr) {
+      return Zr(this, void 0, void 0, (function() {
+        return dr(this, (function(Wr) {
+          return [2, new Promise((function(Wr, or) {
+            rr.file((function(or) {
+              var mr = nr(or, rr.fullPath);
+              Wr(mr)
+            }), (function(rr) {
+              or(rr)
+            }))
+          }))]
+        }))
+      }))
+    }
+    var ar = or(7188);
+
+    function Cr(rr) {
+      return function(rr) {
+        if (Array.isArray(rr)) return hr(rr)
+      }(rr) || function(rr) {
+        if ("undefined" !== typeof Symbol && null != rr[Symbol.iterator] || null != rr["@@iterator"]) return Array.from(rr)
+      }(rr) || kr(rr) || function() {
+        throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
+      }()
+    }
+
+    function Ar(rr, Wr) {
+      var or = Object.keys(rr);
+      if (Object.getOwnPropertySymbols) {
+        var mr = Object.getOwnPropertySymbols(rr);
+        Wr && (mr = mr.filter((function(Wr) {
+          return Object.getOwnPropertyDescriptor(rr, Wr).enumerable
+        }))), or.push.apply(or, mr)
+      }
+      return or
+    }
+
+    function fr(rr) {
+      for (var Wr = 1; Wr < arguments.length; Wr++) {
+        var or = null != arguments[Wr] ? arguments[Wr] : {};
+        Wr % 2 ? Ar(Object(or), !0).forEach((function(Wr) {
+          wr(rr, Wr, or[Wr])
+        })) : Object.getOwnPropertyDescriptors ? Object.defineProperties(rr, Object.getOwnPropertyDescriptors(or)) : Ar(Object(or)).forEach((function(Wr) {
+          Object.defineProperty(rr, Wr, Object.getOwnPropertyDescriptor(or, Wr))
+        }))
+      }
+      return rr
+    }
+
+    function wr(rr, Wr, or) {
+      return Wr in rr ? Object.defineProperty(rr, Wr, {
+        value: or,
+        enumerable: !0,
+        configurable: !0,
+        writable: !0
+      }) : rr[Wr] = or, rr
+    }
+
+    function Or(rr, Wr) {
+      return function(rr) {
+        if (Array.isArray(rr)) return rr
+      }(rr) || function(rr, Wr) {
+        var or = null == rr ? null : "undefined" !== typeof Symbol && rr[Symbol.iterator] || rr["@@iterator"];
+        if (null == or) return;
+        var mr, xr, Vr = [],
+          Zr = !0,
+          dr = !1;
+        try {
+          for (or = or.call(rr); !(Zr = (mr = or.next()).done) && (Vr.push(mr.value), !Wr || Vr.length !== Wr); Zr = !0);
+        } catch (Rr) {
+          dr = !0, xr = Rr
+        } finally {
+          try {
+            Zr || null == or.return || or.return()
+          } finally {
+            if (dr) throw xr
+          }
+        }
+        return Vr
+      }(rr, Wr) || kr(rr, Wr) || function() {
+        throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
+      }()
+    }
+
+    function kr(rr, Wr) {
+      if (rr) {
+        if ("string" === typeof rr) return hr(rr, Wr);
+        var or = Object.prototype.toString.call(rr).slice(8, -1);
+        return "Object" === or && rr.constructor && (or = rr.constructor.name), "Map" === or || "Set" === or ? Array.from(rr) : "Arguments" === or || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(or) ? hr(rr, Wr) : void 0
+      }
+    }
+
+    function hr(rr, Wr) {
+      (null == Wr || Wr > rr.length) && (Wr = rr.length);
+      for (var or = 0, mr = new Array(Wr); or < Wr; or++) mr[or] = rr[or];
+      return mr
+    }
+    var cr = "file-invalid-type",
+      br = "file-too-large",
+      Gr = "file-too-small",
+      tr = "too-many-files",
+      er = function(rr) {
+        rr = Array.isArray(rr) && 1 === rr.length ? rr[0] : rr;
+        var Wr = Array.isArray(rr) ? "one of ".concat(rr.join(", ")) : rr;
+        return {
+          code: cr,
+          message: "File type must be ".concat(Wr)
+        }
+      },
+      Ir = function(rr) {
+        return {
+          code: br,
+          message: "File is larger than ".concat(rr, " ").concat(1 === rr ? "byte" : "bytes")
+        }
+      },
+      vr = function(rr) {
+        return {
+          code: Gr,
+          message: "File is smaller than ".concat(rr, " ").concat(1 === rr ? "byte" : "bytes")
+        }
+      },
+      Mr = {
+        code: tr,
+        message: "Too many files"
+      };
+
+    function Jr(rr, Wr) {
+      var or = "application/x-moz-file" === rr.type || (0, ar.d)(rr, Wr);
+      return [or, or ? null : er(Wr)]
+    }
+
+    function qr(rr, Wr, or) {
+      if (Hr(rr.size))
+        if (Hr(Wr) && Hr(or)) {
+          if (rr.size > or) return [!1, Ir(or)];
+          if (rr.size < Wr) return [!1, vr(Wr)]
+        } else {
+          if (Hr(Wr) && rr.size < Wr) return [!1, vr(Wr)];
+          if (Hr(or) && rr.size > or) return [!1, Ir(or)]
+        } return [!0, null]
+    }
+
+    function Hr(rr) {
+      return void 0 !== rr && null !== rr
+    }
+
+    function ur(rr) {
+      return "function" === typeof rr.isPropagationStopped ? rr.isPropagationStopped() : "undefined" !== typeof rr.cancelBubble && rr.cancelBubble
+    }
+
+    function Tr(rr) {
+      return rr.dataTransfer ? Array.prototype.some.call(rr.dataTransfer.types, (function(rr) {
+        return "Files" === rr || "application/x-moz-file" === rr
+      })) : !!rr.target && !!rr.target.files
+    }
+
+    function Yr(rr) {
+      rr.preventDefault()
+    }
+
+    function sr() {
+      for (var rr = arguments.length, Wr = new Array(rr), or = 0; or < rr; or++) Wr[or] = arguments[or];
+      return function(rr) {
+        for (var or = arguments.length, mr = new Array(or > 1 ? or - 1 : 0), xr = 1; xr < or; xr++) mr[xr - 1] = arguments[xr];
+        return Wr.some((function(Wr) {
+          return !ur(rr) && Wr && Wr.apply(void 0, [rr].concat(mr)), ur(rr)
+        }))
+      }
+    }
+
+    function yr(rr) {
+      return "audio/*" === rr || "video/*" === rr || "image/*" === rr || "text/*" === rr || /\w+\/[-+.\w]+/g.test(rr)
+    }
+
+    function ir(rr) {
+      return /^.*\.[\w]+$/.test(rr)
+    }
+    var Pr = ["children"],
+      jr = ["open"],
+      rW = ["refKey", "role", "onKeyDown", "onFocus", "onBlur", "onClick", "onDragEnter", "onDragOver", "onDragLeave", "onDrop"],
+      WW = ["refKey", "onChange", "onClick"];
+
+    function oW(rr) {
+      return function(rr) {
+        if (Array.isArray(rr)) return VW(rr)
+      }(rr) || function(rr) {
+        if ("undefined" !== typeof Symbol && null != rr[Symbol.iterator] || null != rr["@@iterator"]) return Array.from(rr)
+      }(rr) || xW(rr) || function() {
+        throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
+      }()
+    }
+
+    function mW(rr, Wr) {
+      return function(rr) {
+        if (Array.isArray(rr)) return rr
+      }(rr) || function(rr, Wr) {
+        var or = null == rr ? null : "undefined" !== typeof Symbol && rr[Symbol.iterator] || rr["@@iterator"];
+        if (null == or) return;
+        var mr, xr, Vr = [],
+          Zr = !0,
+          dr = !1;
+        try {
+          for (or = or.call(rr); !(Zr = (mr = or.next()).done) && (Vr.push(mr.value), !Wr || Vr.length !== Wr); Zr = !0);
+        } catch (Rr) {
+          dr = !0, xr = Rr
+        } finally {
+          try {
+            Zr || null == or.return || or.return()
+          } finally {
+            if (dr) throw xr
+          }
+        }
+        return Vr
+      }(rr, Wr) || xW(rr, Wr) || function() {
+        throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
+      }()
+    }
+
+    function xW(rr, Wr) {
+      if (rr) {
+        if ("string" === typeof rr) return VW(rr, Wr);
+        var or = Object.prototype.toString.call(rr).slice(8, -1);
+        return "Object" === or && rr.constructor && (or = rr.constructor.name), "Map" === or || "Set" === or ? Array.from(rr) : "Arguments" === or || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(or) ? VW(rr, Wr) : void 0
+      }
+    }
+
+    function VW(rr, Wr) {
+      (null == Wr || Wr > rr.length) && (Wr = rr.length);
+      for (var or = 0, mr = new Array(Wr); or < Wr; or++) mr[or] = rr[or];
+      return mr
+    }
+
+    function ZW(rr, Wr) {
+      var or = Object.keys(rr);
+      if (Object.getOwnPropertySymbols) {
+        var mr = Object.getOwnPropertySymbols(rr);
+        Wr && (mr = mr.filter((function(Wr) {
+          return Object.getOwnPropertyDescriptor(rr, Wr).enumerable
+        }))), or.push.apply(or, mr)
+      }
+      return or
+    }
+
+    function dW(rr) {
+      for (var Wr = 1; Wr < arguments.length; Wr++) {
+        var or = null != arguments[Wr] ? arguments[Wr] : {};
+        Wr % 2 ? ZW(Object(or), !0).forEach((function(Wr) {
+          RW(rr, Wr, or[Wr])
+        })) : Object.getOwnPropertyDescriptors ? Object.defineProperties(rr, Object.getOwnPropertyDescriptors(or)) : ZW(Object(or)).forEach((function(Wr) {
+          Object.defineProperty(rr, Wr, Object.getOwnPropertyDescriptor(or, Wr))
+        }))
+      }
+      return rr
+    }
+
+    function RW(rr, Wr, or) {
+      return Wr in rr ? Object.defineProperty(rr, Wr, {
+        value: or,
+        enumerable: !0,
+        configurable: !0,
+        writable: !0
+      }) : rr[Wr] = or, rr
+    }
+
+    function gW(rr, Wr) {
+      if (null == rr) return {};
+      var or, mr, xr = function(rr, Wr) {
+        if (null == rr) return {};
+        var or, mr, xr = {},
+          Vr = Object.keys(rr);
+        for (mr = 0; mr < Vr.length; mr++) or = Vr[mr], Wr.indexOf(or) >= 0 || (xr[or] = rr[or]);
+        return xr
+      }(rr, Wr);
+      if (Object.getOwnPropertySymbols) {
+        var Vr = Object.getOwnPropertySymbols(rr);
+        for (mr = 0; mr < Vr.length; mr++) or = Vr[mr], Wr.indexOf(or) >= 0 || Object.prototype.propertyIsEnumerable.call(rr, or) && (xr[or] = rr[or])
+      }
+      return xr
+    }
+    var XW = (0, mr.forwardRef)((function(rr, Wr) {
+      var or = rr.children,
+        xr = EW(gW(rr, Pr)),
+        Vr = xr.open,
+        Zr = gW(xr, jr);
+      return (0, mr.useImperativeHandle)(Wr, (function() {
+        return {
+          open: Vr
+        }
+      }), [Vr]), mr.createElement(mr.Fragment, null, or(dW(dW({}, Zr), {}, {
+        open: Vr
+      })))
+    }));
+    XW.displayName = "Dropzone";
+    var nW = {
+      disabled: !1,
+      getFilesFromEvent: function(rr) {
+        return Zr(this, void 0, void 0, (function() {
+          return dr(this, (function(Wr) {
+            return Er(rr) && Er(rr.dataTransfer) ? [2, Ur(rr.dataTransfer, rr.type)] : function(rr) {
+              return Er(rr) && Er(rr.target)
+            }(rr) ? [2, Br(rr)] : Array.isArray(rr) && rr.every((function(rr) {
+              return "getFile" in rr && "function" === typeof rr.getFile
+            })) ? [2, Nr(rr)] : [2, []]
           }))
         }))
-      }), [At, bt, Ut, Qt]);
-      const Mt = () => {
-          Yt((tt => tt + 1))
-        },
-        lt = (null === Tt || void 0 === Tt ? void 0 : Tt.packId) === At ? Tt : null,
-        st = (0, gt.i)(),
-        dt = Et(null !== (tt = null === lt || void 0 === lt ? void 0 : lt.live) && void 0 !== tt ? tt : null),
-        Wt = null !== lt && void 0 !== lt && lt.live ? (0, jt.jsx)(tp, {
-          item: lt.live,
-          favourites: st,
-          packUse: dt
-        }) : null;
-      return (0, jt.jsxs)("article", {
-        className: "ShaderPackInformation AnimFadeIn",
-        children: [null !== lt && (0, jt.jsx)(Ot.e, {
-          meta: (0, Gt.Z)(lt.name)
-        }), (0, jt.jsx)(mt.c, {
-          onClick: Dt,
-          children: pt("shaderPackListing:backToPacks")
-        }), null === lt && null === ft && (0, jt.jsx)("div", {
-          className: "ShaderPackInformationMessage",
-          children: (0, jt.jsx)(et.b, {})
-        }), null !== ft && (0, jt.jsxs)("div", {
-          className: "ShaderPackInformationMessage",
-          children: [(0, Ct.v)(ft.error, pt, "shaderPackListing:loadPackFailed"), (0, jt.jsx)(mt.e, {
-            onClick: Mt,
-            children: pt("general:tryAgain")
-          })]
-        }), null !== lt && null === ft && (0, jt.jsxs)("div", {
-          className: "ShaderPackInformationBody",
-          children: [(0, jt.jsxs)("header", {
-            className: "ShaderPackInformationHeader",
-            children: [(0, jt.jsx)("h1", {
-              className: "FullyFancyText",
-              children: lt.name
-            }), Wt]
-          }), lt.live && (0, jt.jsx)(vt, {
-            item: lt.live
-          }), lt.live && (0, jt.jsx)(pp, {
-            item: lt.live,
-            ownerPreview: lt.ownerPreview,
-            bloxdhubSlug: lt.bloxdhubSlug,
-            actions: Wt
-          }), lt.owner && (0, jt.jsx)(Xt, {
-            details: lt,
-            owner: lt.owner,
-            onChanged: Mt
-          })]
-        })]
-      })
-    }
-
-    function tp(tt) {
-      let {
-        item: pt,
-        favourites: ht,
-        packUse: Lt
-      } = tt;
-      const Rt = ht.isFavourite(pt.packId);
-      return (0, jt.jsxs)("div", {
-        className: "ShaderPackInformationActions",
-        children: [ot.featureFlags.settings.canUseShaderPacks && (0, jt.jsx)(St, {
-          packUse: Lt
-        }), (0, jt.jsx)(mt.v, {
-          className: "ShaderPackInformationLike",
-          onClick: () => {
-            ht.toggle(pt.packId)
-          },
-          isLiked: !0 === Rt,
-          isLoading: null === Rt
-        })]
-      })
-    }
-
-    function pp(tt) {
-      let {
-        item: pt,
-        ownerPreview: ht,
-        bloxdhubSlug: Lt,
-        actions: Rt
-      } = tt;
-      const {
-        t: Ut
-      } = (0, It.A)(), Gt = (0, ft.m)(), et = null === Lt ? null : (0, At.c)(Lt);
-      return (0, jt.jsxs)("div", {
-        className: "ShaderPackFacts",
-        children: [pt.description && (0, jt.jsx)("p", {
-          className: "ShaderPackDescription",
-          children: pt.description
-        }), (0, jt.jsxs)("div", {
-          className: "ShaderPackFeatureList",
-          children: [(null !== ht || null !== et) && (0, jt.jsx)("div", {
-            className: "ShaderPackAuthor",
-            children: null !== ht ? (0, jt.jsxs)(jt.Fragment, {
-              children: [(0, jt.jsx)(rt.d, {
-                playerSocialPreview: ht,
-                showLocation: !1,
-                linkToProfile: !0
-              }), null !== et && (0, jt.jsx)("a", {
-                className: "ShaderPackBloxdhubLogo",
-                href: et,
-                target: "_blank",
-                rel: "noopener noreferrer",
-                children: (0, jt.jsx)("img", {
-                  src: Qt,
-                  alt: At.b
-                })
-              })]
-            }) : (0, jt.jsxs)("a", {
-              className: "ShaderPackBloxdhubName",
-              href: et,
-              target: "_blank",
-              rel: "noopener noreferrer",
-              children: [At.b, (0, jt.jsx)("img", {
-                src: Qt,
-                alt: ""
-              })]
-            })
-          }), Ct.w.filter((tt => pt.features.includes(tt))).map((tt => (0, jt.jsx)(kt.LinkPreserveSearch, {
-            className: "ShaderPackFeature",
-            to: (0, Ct.G)(tt),
-            children: Ut(Ct.I[tt])
-          }, tt)))]
-        }), Rt, (0, jt.jsxs)("dl", {
-          className: "ShaderPackFactList",
-          children: [(0, jt.jsxs)("div", {
-            children: [(0, jt.jsx)("dt", {
-              children: Ut("shaderPackListing:downloads")
-            }), (0, jt.jsx)("dd", {
-              children: (0, bt.N)(pt.downloads)
-            })]
-          }), (0, jt.jsx)(hp, {
-            label: Ut("shaderPackListing:updated"),
-            time: pt.listedUpdatedAt,
-            now: Gt
-          }), (0, jt.jsx)(hp, {
-            label: Ut("shaderPackListing:created"),
-            time: pt.publishedAt,
-            now: Gt
-          }), null !== pt.gpuCost && (0, jt.jsxs)("div", {
-            children: [(0, jt.jsx)("dt", {
-              children: Ut("shaderPackListing:lag")
-            }), (0, jt.jsx)("dd", {
-              children: Ut("shaderPackListing:lagPercent", {
-                percent: String((0, Ct.N)(pt.gpuCost))
-              })
-            })]
-          }), (0, jt.jsxs)("div", {
-            children: [(0, jt.jsx)("dt", {
-              children: Ut("shaderPackListing:size")
-            }), (0, jt.jsx)("dd", {
-              children: Ut("shaderPackListing:sizeValue", {
-                kilobytes: String((0, Ct.K)(pt.sourceBytes))
-              })
-            })]
-          }), (0, jt.jsxs)("div", {
-            children: [(0, jt.jsx)("dt", {
-              children: Ut("shaderPackListing:files")
-            }), (0, jt.jsx)("dd", {
-              children: pt.fileCount
-            })]
-          })]
-        })]
-      })
-    }
-
-    function hp(tt) {
-      let {
-        label: pt,
-        time: ht,
-        now: Lt
-      } = tt;
-      const {
-        t: Rt,
-        selectedLanguage: At
-      } = (0, It.A)(), bt = new Date(ht);
-      let Gt = bt.toLocaleDateString();
-      if (Lt - ht <= 30 * Ut.g) {
-        const tt = (0, It.p)(At.code, "shaderPackListing:timeAgo");
-        Gt = Rt("shaderPackListing:timeAgo", {
-          time: (0, Ut.ib)(tt, ht, Lt)
-        })
-      }
-      return (0, jt.jsx)(Tt.d, {
-        tooltipInner: bt.toLocaleString(),
-        children: (0, jt.jsxs)("div", {
-          children: [(0, jt.jsx)("dt", {
-            children: pt
-          }), (0, jt.jsx)("dd", {
-            children: Gt
-          })]
-        })
-      })
-    }
-  },
-  8956: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => Ut
-    });
-    var Lt = ht(1330),
-      Rt = ht.n(Lt),
-      At = ht(1418),
-      bt = ht(1504);
-
-    function Ut(tt) {
-      let {
-        item: pt,
-        className: ht
-      } = tt;
-      const {
-        t: Lt
-      } = (0, At.A)();
-      return null === pt.renderId || pt.previewsOutdated ? (0, bt.jsx)("div", {
-        className: Rt()("ShaderPackPreviewsNotice", ht),
-        children: (0, bt.jsx)("span", {
-          children: Lt(null === pt.renderId ? "shaderPackListing:screenshotsNotGenerated" : "shaderPackListing:screenshotsNotRegenerated")
-        })
-      }) : null
-    }
-  },
-  8965: (tt, pt, ht) => {
-    ht.d(pt, {
-      e: () => et
-    });
-    var Lt = ht(1330),
-      Rt = ht.n(Lt),
-      At = ht(8950),
-      bt = ht(1418),
-      Ut = ht(8947),
-      Gt = ht(1504);
-
-    function et(tt) {
-      let {
-        selected: pt,
-        onSelect: ht,
-        imageUrl: Lt
-      } = tt;
-      const {
-        t: et
-      } = (0, bt.A)();
-      return (0, Gt.jsx)("div", {
-        className: "ShaderPackViewPicker",
-        children: At.F.map((tt => {
-          const At = Lt(tt);
-          return (0, Gt.jsxs)("button", {
-            type: "button",
-            "aria-pressed": tt === pt,
-            className: Rt()("ShaderPackViewOption", {
-              Selected: tt === pt
-            }),
-            onClick: () => {
-              ht(tt)
-            },
-            children: [null !== At && (0, Gt.jsx)("img", {
-              src: At,
-              alt: "",
-              loading: "lazy",
-              draggable: !1
-            }), (0, Gt.jsx)("span", {
-              className: "SmallTextBold",
-              children: et(Ut.cb[tt])
-            })]
-          }, tt)
-        }))
-      })
-    }
-  },
-  7347: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => At,
-      f: () => bt
-    });
-    var Lt = ht(64);
-    const Rt = new WeakMap,
-      At = tt => {
-        var pt;
-        const ht = tt.closest("[data-pad-slider]");
-        return ht && null !== (pt = Rt.get(ht)) && void 0 !== pt ? pt : null
       },
-      bt = (tt, pt) => {
-        const ht = (0, Lt.useRef)(pt);
-        ht.current = pt, (0, Lt.useEffect)((() => {
-          if (tt.current) return ((tt, pt) => (Rt.set(tt, pt), () => {
-            Rt.get(tt) === pt && Rt.delete(tt)
-          }))(tt.current, {
-            adjust: tt => {
-              ht.current.adjust(tt)
-            },
-            setFraction: tt => {
-              ht.current.setFraction(tt)
-            },
-            endDrag: () => {
-              ht.current.endDrag()
+      maxSize: 1 / 0,
+      minSize: 0,
+      multiple: !0,
+      maxFiles: 0,
+      preventDropOnDocument: !0,
+      noClick: !1,
+      noKeyboard: !1,
+      noDrag: !1,
+      noDragEventsBubbling: !1,
+      validator: null,
+      useFsAccessApi: !0,
+      autoFocus: !1
+    };
+    XW.defaultProps = nW, XW.propTypes = {
+      children: Vr().func,
+      accept: Vr().objectOf(Vr().arrayOf(Vr().string)),
+      multiple: Vr().bool,
+      preventDropOnDocument: Vr().bool,
+      noClick: Vr().bool,
+      noKeyboard: Vr().bool,
+      noDrag: Vr().bool,
+      noDragEventsBubbling: Vr().bool,
+      minSize: Vr().number,
+      maxSize: Vr().number,
+      maxFiles: Vr().number,
+      disabled: Vr().bool,
+      getFilesFromEvent: Vr().func,
+      onFileDialogCancel: Vr().func,
+      onFileDialogOpen: Vr().func,
+      useFsAccessApi: Vr().bool,
+      autoFocus: Vr().bool,
+      onDragEnter: Vr().func,
+      onDragLeave: Vr().func,
+      onDragOver: Vr().func,
+      onDrop: Vr().func,
+      onDropAccepted: Vr().func,
+      onDropRejected: Vr().func,
+      onError: Vr().func,
+      validator: Vr().func
+    };
+    var SW = {
+      YC: !1,
+      isFileDialogActive: !1,
+      isDragActive: !1,
+      isDragAccept: !1,
+      isDragReject: !1,
+      acceptedFiles: [],
+      fileRejections: []
+    };
+
+    function EW() {
+      var rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+        Wr = dW(dW({}, nW), rr),
+        or = Wr.accept,
+        xr = Wr.disabled,
+        Vr = Wr.getFilesFromEvent,
+        Zr = Wr.maxSize,
+        dr = Wr.minSize,
+        Rr = Wr.multiple,
+        gr = Wr.maxFiles,
+        Xr = Wr.onDragEnter,
+        nr = Wr.onDragLeave,
+        Sr = Wr.onDragOver,
+        Er = Wr.onDrop,
+        Br = Wr.onDropAccepted,
+        Nr = Wr.onDropRejected,
+        Ur = Wr.onFileDialogCancel,
+        zr = Wr.onFileDialogOpen,
+        Dr = Wr.useFsAccessApi,
+        pr = Wr.autoFocus,
+        Kr = Wr.preventDropOnDocument,
+        Lr = Wr.noClick,
+        lr = Wr.noKeyboard,
+        Qr = Wr.noDrag,
+        Fr = Wr.noDragEventsBubbling,
+        ar = Wr.onError,
+        Ar = Wr.validator,
+        kr = (0, mr.useMemo)((function() {
+          return function(rr) {
+            if (Hr(rr)) return Object.entries(rr).reduce((function(rr, Wr) {
+              var or = Or(Wr, 2),
+                mr = or[0],
+                xr = or[1];
+              return [].concat(Cr(rr), [mr], Cr(xr))
+            }), []).filter((function(rr) {
+              return yr(rr) || ir(rr)
+            })).join(",")
+          }(or)
+        }), [or]),
+        hr = (0, mr.useMemo)((function() {
+          return function(rr) {
+            return Hr(rr) ? [{
+              description: "Files",
+              accept: Object.entries(rr).filter((function(rr) {
+                var Wr = Or(rr, 2),
+                  or = Wr[0],
+                  mr = Wr[1],
+                  xr = !0;
+                return yr(or) || (console.warn('Skipped "'.concat(or, '" because it is not a valid MIME type. Check https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/MIME_types/Common_types for a list of valid MIME types.')), xr = !1), Array.isArray(mr) && mr.every(ir) || (console.warn('Skipped "'.concat(or, '" because an invalid file extension was provided.')), xr = !1), xr
+              })).reduce((function(rr, Wr) {
+                var or = Or(Wr, 2),
+                  mr = or[0],
+                  xr = or[1];
+                return fr(fr({}, rr), {}, wr({}, mr, xr))
+              }), {})
+            }] : rr
+          }(or)
+        }), [or]),
+        cr = (0, mr.useMemo)((function() {
+          return "function" === typeof zr ? zr : NW
+        }), [zr]),
+        br = (0, mr.useMemo)((function() {
+          return "function" === typeof Ur ? Ur : NW
+        }), [Ur]),
+        Gr = (0, mr.useRef)(null),
+        tr = (0, mr.useRef)(null),
+        er = mW((0, mr.useReducer)(BW, SW), 2),
+        Ir = er[0],
+        vr = er[1],
+        Pr = Ir.YC,
+        jr = Ir.isFileDialogActive,
+        xW = (0, mr.useRef)("undefined" !== typeof window && window.isSecureContext && Dr && "showOpenFilePicker" in window),
+        VW = function() {
+          !xW.current && jr && setTimeout((function() {
+            tr.current && (tr.current.files.length || (vr({
+              type: "closeDialog"
+            }), br()))
+          }), 300)
+        };
+      (0, mr.useEffect)((function() {
+        return window.addEventListener("focus", VW, !1),
+          function() {
+            window.removeEventListener("focus", VW, !1)
+          }
+      }), [tr, jr, br, xW]);
+      var ZW = (0, mr.useRef)([]),
+        XW = function(rr) {
+          Gr.current && Gr.current.contains(rr.target) || (rr.preventDefault(), ZW.current = [])
+        };
+      (0, mr.useEffect)((function() {
+        return Kr && (document.addEventListener("dragover", Yr, !1), document.addEventListener("drop", XW, !1)),
+          function() {
+            Kr && (document.removeEventListener("dragover", Yr), document.removeEventListener("drop", XW))
+          }
+      }), [Gr, Kr]), (0, mr.useEffect)((function() {
+        return !xr && pr && Gr.current && Gr.current.focus(),
+          function() {}
+      }), [Gr, pr, xr]);
+      var EW = (0, mr.useCallback)((function(rr) {
+          ar ? ar(rr) : console.error(rr)
+        }), [ar]),
+        UW = (0, mr.useCallback)((function(rr) {
+          rr.preventDefault(), rr.persist(), wW(rr), ZW.current = [].concat(oW(ZW.current), [rr.target]), Tr(rr) && Promise.resolve(Vr(rr)).then((function(Wr) {
+            if (!ur(rr) || Fr) {
+              var or = Wr.length,
+                mr = or > 0 && function(rr) {
+                  var Wr = rr.files,
+                    or = rr.accept,
+                    mr = rr.minSize,
+                    xr = rr.maxSize,
+                    Vr = rr.multiple,
+                    Zr = rr.maxFiles,
+                    dr = rr.validator;
+                  return !(!Vr && Wr.length > 1 || Vr && Zr >= 1 && Wr.length > Zr) && Wr.every((function(rr) {
+                    var Wr = Or(Jr(rr, or), 1)[0],
+                      Vr = Or(qr(rr, mr, xr), 1)[0],
+                      Zr = dr ? dr(rr) : null;
+                    return Wr && Vr && !Zr
+                  }))
+                }({
+                  files: Wr,
+                  accept: kr,
+                  minSize: dr,
+                  maxSize: Zr,
+                  multiple: Rr,
+                  maxFiles: gr,
+                  validator: Ar
+                });
+              vr({
+                isDragAccept: mr,
+                isDragReject: or > 0 && !mr,
+                isDragActive: !0,
+                type: "setDraggedFiles"
+              }), Xr && Xr(rr)
             }
+          })).catch((function(rr) {
+            return EW(rr)
+          }))
+        }), [Vr, Xr, EW, Fr, kr, dr, Zr, Rr, gr, Ar]),
+        zW = (0, mr.useCallback)((function(rr) {
+          rr.preventDefault(), rr.persist(), wW(rr);
+          var Wr = Tr(rr);
+          if (Wr && rr.dataTransfer) try {
+            rr.dataTransfer.dropEffect = "copy"
+          } catch (or) {}
+          return Wr && Sr && Sr(rr), !1
+        }), [Sr, Fr]),
+        DW = (0, mr.useCallback)((function(rr) {
+          rr.preventDefault(), rr.persist(), wW(rr);
+          var Wr = ZW.current.filter((function(rr) {
+              return Gr.current && Gr.current.contains(rr)
+            })),
+            or = Wr.indexOf(rr.target); - 1 !== or && Wr.splice(or, 1), ZW.current = Wr, Wr.length > 0 || (vr({
+            type: "setDraggedFiles",
+            isDragActive: !1,
+            isDragAccept: !1,
+            isDragReject: !1
+          }), Tr(rr) && nr && nr(rr))
+        }), [Gr, nr, Fr]),
+        pW = (0, mr.useCallback)((function(rr, Wr) {
+          var or = [],
+            mr = [];
+          rr.forEach((function(rr) {
+            var Wr = mW(Jr(rr, kr), 2),
+              xr = Wr[0],
+              Vr = Wr[1],
+              Rr = mW(qr(rr, dr, Zr), 2),
+              gr = Rr[0],
+              Xr = Rr[1],
+              nr = Ar ? Ar(rr) : null;
+            if (xr && gr && !nr) or.push(rr);
+            else {
+              var Sr = [Vr, Xr];
+              nr && (Sr = Sr.concat(nr)), mr.push({
+                file: rr,
+                errors: Sr.filter((function(rr) {
+                  return rr
+                }))
+              })
+            }
+          })), (!Rr && or.length > 1 || Rr && gr >= 1 && or.length > gr) && (or.forEach((function(rr) {
+            mr.push({
+              file: rr,
+              errors: [Mr]
+            })
+          })), or.splice(0)), vr({
+            acceptedFiles: or,
+            fileRejections: mr,
+            type: "setFiles"
+          }), Er && Er(or, mr, Wr), mr.length > 0 && Nr && Nr(mr, Wr), or.length > 0 && Br && Br(or, Wr)
+        }), [vr, Rr, kr, dr, Zr, gr, Er, Br, Nr, Ar]),
+        KW = (0, mr.useCallback)((function(rr) {
+          rr.preventDefault(), rr.persist(), wW(rr), ZW.current = [], Tr(rr) && Promise.resolve(Vr(rr)).then((function(Wr) {
+            ur(rr) && !Fr || pW(Wr, rr)
+          })).catch((function(rr) {
+            return EW(rr)
+          })), vr({
+            type: "reset"
           })
-        }), [tt])
+        }), [Vr, pW, EW, Fr]),
+        LW = (0, mr.useCallback)((function() {
+          if (xW.current) {
+            vr({
+              type: "openDialog"
+            }), cr();
+            var rr = {
+              multiple: Rr,
+              types: hr
+            };
+            window.showOpenFilePicker(rr).then((function(rr) {
+              return Vr(rr)
+            })).then((function(rr) {
+              pW(rr, null), vr({
+                type: "closeDialog"
+              })
+            })).catch((function(rr) {
+              var Wr;
+              (Wr = rr) instanceof DOMException && ("AbortError" === Wr.name || Wr.code === Wr.ABORT_ERR) ? (br(rr), vr({
+                type: "closeDialog"
+              })) : ! function(rr) {
+                return rr instanceof DOMException && ("SecurityError" === rr.name || rr.code === rr.SECURITY_ERR)
+              }(rr) ? EW(rr) : (xW.current = !1, tr.current ? (tr.current.value = null, tr.current.click()) : EW(new Error("Cannot open the file picker because the https://developer.mozilla.org/en-US/docs/Web/API/File_System_Access_API is not supported and no <input> was provided.")))
+            }))
+          } else tr.current && (vr({
+            type: "openDialog"
+          }), cr(), tr.current.value = null, tr.current.click())
+        }), [vr, cr, br, Dr, pW, EW, hr, Rr]),
+        lW = (0, mr.useCallback)((function(rr) {
+          Gr.current && Gr.current.isEqualNode(rr.target) && (" " !== rr.key && "Enter" !== rr.key && 32 !== rr.keyCode && 13 !== rr.keyCode || (rr.preventDefault(), LW()))
+        }), [Gr, LW]),
+        QW = (0, mr.useCallback)((function() {
+          vr({
+            type: "focus"
+          })
+        }), []),
+        FW = (0, mr.useCallback)((function() {
+          vr({
+            type: "blur"
+          })
+        }), []),
+        aW = (0, mr.useCallback)((function() {
+          Lr || (! function() {
+            var rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window.navigator.userAgent;
+            return function(rr) {
+              return -1 !== rr.indexOf("MSIE") || -1 !== rr.indexOf("Trident/")
+            }(rr) || function(rr) {
+              return -1 !== rr.indexOf("Edge/")
+            }(rr)
+          }() ? LW() : setTimeout(LW, 0))
+        }), [Lr, LW]),
+        CW = function(rr) {
+          return xr ? null : rr
+        },
+        AW = function(rr) {
+          return lr ? null : CW(rr)
+        },
+        fW = function(rr) {
+          return Qr ? null : CW(rr)
+        },
+        wW = function(rr) {
+          Fr && rr.stopPropagation()
+        },
+        OW = (0, mr.useMemo)((function() {
+          return function() {
+            var rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+              Wr = rr.refKey,
+              or = void 0 === Wr ? "ref" : Wr,
+              mr = rr.role,
+              Vr = rr.onKeyDown,
+              Zr = rr.onFocus,
+              dr = rr.onBlur,
+              Rr = rr.onClick,
+              gr = rr.onDragEnter,
+              Xr = rr.onDragOver,
+              nr = rr.onDragLeave,
+              Sr = rr.onDrop,
+              Er = gW(rr, rW);
+            return dW(dW(RW({
+              onKeyDown: AW(sr(Vr, lW)),
+              onFocus: AW(sr(Zr, QW)),
+              onBlur: AW(sr(dr, FW)),
+              onClick: CW(sr(Rr, aW)),
+              onDragEnter: fW(sr(gr, UW)),
+              onDragOver: fW(sr(Xr, zW)),
+              onDragLeave: fW(sr(nr, DW)),
+              onDrop: fW(sr(Sr, KW)),
+              role: "string" === typeof mr && "" !== mr ? mr : "presentation"
+            }, or, Gr), xr || lr ? {} : {
+              tabIndex: 0
+            }), Er)
+          }
+        }), [Gr, lW, QW, FW, aW, UW, zW, DW, KW, lr, Qr, xr]),
+        kW = (0, mr.useCallback)((function(rr) {
+          rr.stopPropagation()
+        }), []),
+        hW = (0, mr.useMemo)((function() {
+          return function() {
+            var rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+              Wr = rr.refKey,
+              or = void 0 === Wr ? "ref" : Wr,
+              mr = rr.onChange,
+              xr = rr.onClick,
+              Vr = gW(rr, WW);
+            return dW(dW({}, RW({
+              accept: kr,
+              multiple: Rr,
+              type: "file",
+              style: {
+                display: "none"
+              },
+              onChange: CW(sr(mr, KW)),
+              onClick: CW(sr(xr, kW)),
+              tabIndex: -1
+            }, or, tr)), Vr)
+          }
+        }), [tr, or, Rr, KW, xr]);
+      return dW(dW({}, Ir), {}, {
+        YC: Pr && !xr,
+        getRootProps: OW,
+        getInputProps: hW,
+        rootRef: Gr,
+        inputRef: tr,
+        open: CW(LW)
+      })
+    }
+
+    function BW(rr, Wr) {
+      switch (Wr.type) {
+        case "focus":
+          return dW(dW({}, rr), {}, {
+            YC: !0
+          });
+        case "blur":
+          return dW(dW({}, rr), {}, {
+            YC: !1
+          });
+        case "openDialog":
+          return dW(dW({}, SW), {}, {
+            isFileDialogActive: !0
+          });
+        case "closeDialog":
+          return dW(dW({}, rr), {}, {
+            isFileDialogActive: !1
+          });
+        case "setDraggedFiles":
+          return dW(dW({}, rr), {}, {
+            isDragActive: Wr.isDragActive,
+            isDragAccept: Wr.isDragAccept,
+            isDragReject: Wr.isDragReject
+          });
+        case "setFiles":
+          return dW(dW({}, rr), {}, {
+            acceptedFiles: Wr.acceptedFiles,
+            fileRejections: Wr.fileRejections
+          });
+        case "reset":
+          return dW({}, SW);
+        default:
+          return rr
       }
+    }
+
+    function NW() {}
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const rr in modules) Object.freeze(modules[rr]);

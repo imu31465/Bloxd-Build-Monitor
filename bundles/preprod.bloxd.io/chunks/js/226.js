@@ -1,266 +1,43 @@
 export const id = 226;
-export const ids = [226, 227];
+export const ids = [226];
 export const modules = {
-  11914: (tt, pt, ht) => {
-    ht.r(pt), ht.d(pt, {
-      openRankBenefitPopup: () => Zt
+  11680: (rr, Wr, or) => {
+    or.r(Wr), or.d(Wr, {
+      pageBody: () => mr
     });
-    var Lt = ht(1330),
-      Rt = ht.n(Lt),
-      At = ht(64),
-      bt = ht(3869),
-      Ut = ht(4337),
-      Gt = ht(696),
-      et = ht(1906),
-      kt = ht(1797),
-      mt = ht(2477),
-      Tt = ht(4441),
-      Ot = ht(1516),
-      rt = ht(1418),
-      ft = ht(1631),
-      Kt = ht(4269),
-      it = ht(1640),
-      qt = ht(4344),
-      ot = ht(3907),
-      It = ht(1762),
-      Qt = ht(1345),
-      Yt = ht(4771),
-      Bt = ht(4705),
-      Dt = ht(2468),
-      Mt = ht(2521),
-      Ct = ht(3694),
-      jt = ht(4429),
-      lt = ht(4432),
-      Xt = ht(11920),
-      st = ht(2419),
-      dt = ht(5064);
-    let Wt = null;
-    var ut = ht(1504);
-    let Pt = null;
-    const gt = 4,
-      Ft = "rankBenefitBuy";
-    let nt = !1;
-
-    function vt(tt) {
-      var pt, ht;
-      let {
-        popup: Lt,
-        closePopup: Xt
-      } = tt;
-      const {
-        t: st
-      } = (0, rt.A)(), {
-        userContext: dt
-      } = (0, Qt.d)(), Wt = (0, Dt.g)(), Pt = dt.getPlayerRanks().includes(Gt.d.rank), vt = (0, At.useRef)(Pt), [Zt, yt] = (0, At.useState)(mt.subscriptionsSold), Nt = Wt && (0, mt.subscriptionsSold)() && Zt, wt = null !== (pt = Lt.noteKey) && void 0 !== pt ? pt : Wt ? function(tt) {
-        return "homes" !== tt.benefit ? null : "rankBenefit:homeLockedTitle" === tt.titleKey ? "rankBenefit:homeLockedHint" : tt.lapsed ? "rankBenefit:homesOverHint" : "rankBenefit:homesHint"
-      }(Lt) : null, xt = Wt && (0, et.c)(Gt.d.id, Date.now()), Ht = `rankBenefitPopup:${Lt.benefit}`, Vt = Wt ? Nt || !xt ? "cancel" : "content" : "confirm";
-
-      function ct() {
-        nt ? Xt() : ((0, Ot.x)(Ft), Xt(), async function(tt, pt) {
-          nt = !0;
-          try {
-            const ht = bt.g.id,
-              Lt = await (0, qt.f)(ht, null, tt, pt);
-            if (!Lt) return;
-            const Rt = await Kt.premiumCurrencyWalletStore.purchase(ht, null, Lt, pt);
-            if (null !== Rt) return Rt === Ut.e.rankTierNotSold && (0, jt.c)(ht), void ft.NotificationProvider.showAlertPopup({
-              title: Rt,
-              confirmText: "general:ok",
-              unlockPointerKey: "rankBenefitBuyFailed"
-            });
-            (0, kt.reportAnalyticsClick)({
-              id: "store.purchase_done",
-              value: "self:superRank"
-            }), (0, lt.d)(ht)
-          } finally {
-            nt = !1, (0, Ot.u)(Ft)
-          }
-        }(((tt, pt) => {
-          (0, Ct.o)(Lt.benefit, "rankBenefitPopup"), (0, Tt.d)(tt, pt)
-        }), Ht))
-      }
-      return (0, At.useEffect)((() => {
-        Pt && !vt.current && Xt(), vt.current = Pt
-      }), [Pt, Xt]), (0, ut.jsxs)(it.k, {
-        className: "RankBenefitPopup",
-        title: Lt.titleKey,
-        subtitle: Wt ? Lt.textKey : null !== (ht = Lt.textKeyNoPurchase) && void 0 !== ht ? ht : Lt.textKey,
-        textOpts: {
-          title: Lt.params,
-          subtitle: Lt.params
-        },
-        confirm: Wt ? void 0 : {
-          text: "general:ok",
-          onClick: Xt
-        },
-        padStartsOn: Vt,
-        cancel: Wt ? {
-          text: "rankBenefit:notNow",
-          onClick: Xt
-        } : void 0,
-        footer: Wt && (0, ut.jsx)("button", {
-          type: "button",
-          className: "RankBenefitPopupAllBenefits",
-          onClick: () => {
-            Xt(), (0, Ct.o)(Lt.benefit, "rankBenefitPopup")
-          },
-          children: st("rankBenefit:seeAllBenefits")
-        }),
-        children: [(0, ut.jsx)(Mt.d, {
-          className: "RankBenefitPopupLogo"
-        }), Lt.details && (0, ut.jsx)("ul", {
-          className: Rt()("RankBenefitPopupDetails", {
-            RankBenefitPopupDetailsColumns: Lt.details.length > gt
-          }),
-          children: Lt.details.map((tt => (0, ut.jsx)("li", {
-            children: tt
-          }, tt)))
-        }), wt && (0, ut.jsx)("p", {
-          className: "RankBenefitPopupNote",
-          children: st(wt, Lt.params)
-        }), Wt && (0, ut.jsxs)("div", {
-          className: "RankBenefitPopupSubscribe",
-          children: [(0, ut.jsx)(Yt.c, {
-            onOfferedChange: yt,
-            gold: !0,
-            source: Ht
-          }), xt && Nt && (0, ut.jsx)("div", {
-            className: "RankBenefitPopupOneOff",
-            children: (0, ut.jsx)(Bt.c, {
-              days: bt.g.product.days,
-              price: bt.g.price,
-              onClick: ct
-            })
-          }), xt && !Nt && (0, ut.jsx)("div", {
-            className: "StoreCta RankBenefitPopupBuy",
-            children: (0, ut.jsxs)(It.h, {
-              padDefaultFocus: "content" === Vt,
-              touchPressOn: "pointerup",
-              analyticsClick: {
-                id: "store.buy",
-                value: "superRank"
-              },
-              onClick: ct,
-              children: [(0, ut.jsx)("span", {
-                className: "StoreCtaLabel",
-                children: st("store:buyDays", {
-                  days: bt.g.product.days
-                })
-              }), (0, ut.jsxs)("span", {
-                className: "StoreCtaPrice",
-                children: ["\xb7", (0, ut.jsx)(ot.b, {
-                  amount: bt.g.price
-                })]
-              })]
-            })
-          })]
-        })]
-      })
-    }
-
-    function Zt(tt) {
-      const pt = function(tt, pt, ht) {
-        return null !== pt || tt.onlyWhereSold && !ht() ? void 0 !== tt.limitLine && pt !== tt.benefit ? {
-          kind: "line",
-          line: tt.limitLine
-        } : {
-          kind: "drop"
-        } : {
-          kind: "open"
-        }
-      }(tt, Pt, Dt.d);
-      if ("open" !== pt.kind) return void("line" === pt.kind && function(tt) {
-        var pt;
-        dt.b.addMessage({
-          content: [tt]
-        });
-        const ht = null !== (pt = st.d.get("middleTextLower")) && void 0 !== pt ? pt : "";
-        let Lt = ht;
-        null !== Wt && (clearTimeout(Wt.timer), ht === Wt.line && (Lt = Wt.replaced)), st.d.apply({
-          middleTextLower: tt
-        });
-        const Rt = setTimeout((() => {
-          Wt = null, st.d.get("middleTextLower") === tt && st.d.apply({
-            middleTextLower: Lt
-          })
-        }), Xt.h);
-        Wt = {
-          line: tt,
-          replaced: Lt,
-          timer: Rt
-        }
-      }(pt.line));
-      Pt = tt.benefit, (0, kt.reportAnalyticsClick)({
-        id: "rank_benefit.shown",
-        value: tt.benefit
-      });
-      ft.NotificationProvider.showCustomPopup({
-        body: pt => (0, ut.jsx)(vt, {
-          popup: tt,
-          closePopup: pt
-        }),
-        unlockPointerKey: "rankBenefitPopup"
-      }).getResult().finally((() => {
-        Pt = null
-      }))
-    }
-  },
-  11920: (tt, pt, ht) => {
-    ht.d(pt, {
-      d: () => Gt,
-      h: () => bt,
-      l: () => Lt
-    });
-    const Lt = "Plugin|RankBenefits|Popup",
-      Rt = ["homes", "protectors", "plots", "smpListings", "smpBuyOrders", "mapVotes"],
-      At = 32,
-      bt = 4e3,
-      Ut = 200;
-
-    function Gt(tt) {
-      if ("object" !== typeof tt || null === tt) return null;
-      const {
-        benefit: pt,
-        titleKey: ht,
-        textKey: Lt,
-        params: bt,
-        lapsed: Gt,
-        textKeyNoPurchase: et,
-        details: kt,
-        noteKey: mt,
-        onlyWhereSold: Tt,
-        limitLine: Ot
-      } = tt;
-      if (rt = pt, !Rt.includes(rt) || "string" !== typeof ht || "string" !== typeof Lt || "boolean" !== typeof Gt) return null;
-      var rt;
-      const ft = {};
-      if ("object" === typeof bt && null !== bt)
-        for (const [Rt, At] of Object.entries(bt)) "string" !== typeof At && "number" !== typeof At || (ft[Rt] = At);
-      const Kt = Array.isArray(kt) ? kt.filter((tt => "string" === typeof tt)).slice(0, At) : [];
-      return {
-        benefit: pt,
-        titleKey: ht,
-        textKey: Lt,
-        params: ft,
-        lapsed: Gt,
-        ..."string" === typeof et ? {
-          textKeyNoPurchase: et
-        } : {},
-        ...Kt.length > 0 ? {
-          details: Kt
-        } : {},
-        ..."string" === typeof mt ? {
-          noteKey: mt
-        } : {},
-        ...!0 === Tt ? {
-          onlyWhereSold: Tt
-        } : {},
-        ..."string" === typeof Ot && "" !== Ot ? {
-          limitLine: Ot.slice(0, Ut)
-        } : {}
-      }
+    const mr = {
+      whatIs: ["Trust no one. In Bloxd Murder Mystery friends go quiet, roles stay secret and every round turns into a guessing game full of twists and close calls. It's a social deduction game for up to 12 players. Can you work out who the Murderer is before it's too late?"],
+      howToPlay: ["When a round starts, everyone gets a secret role. Most of you will be Innocents, and your job is simply to stay alive as long as you can. One player is the Detective and gets a gun to find and stop the Murderer. And one player is the Murderer. They get their weapon after a short countdown and have to take out everyone else.", "Innocents can collect 10 Moonstone from around the map to get a gun of their own. If the Detective gets taken out, their gun drops and someone else can pick it up. Guns have a 5-second cooldown, so make each shot count. Careful as the Detective, though. Shoot an innocent player and you're out too. Stop the Murderer or survive until the 4-minute timer runs out, and then you'll find out who it really was."],
+      features: ["Up to 12 Players per Round", "Three Secret Roles: Innocent, Detective and Murderer", "Collect Moonstone to Earn a Gun", "4 Maps That Change Every Round: Mansion, Laboratory, Dinosaur and Water Park", "Map Secrets like Trapdoors, Poisoned Water, Reactor Doors and Moonstone Rings", "Please the Dino to Reveal a Role or Win a Gun", "Earn Gold to Unlock Murderer Weapons and Funny Death Messages", "Daily and Weekly Quests", "Track Your Wins as Detective and Murderer"],
+      tips: ["As an Innocent, keep moving and pick up Moonstone whenever you can", "Watch how people act. The Murderer will be trying to blend in", "As the Detective, only shoot when you're sure", "If the Detective goes down, grab that dropped gun", "As the Murderer, catch players on their own when nobody's looking", "Every map has secrets, so explore them for an edge"],
+      similarGames: ["hideseek", "infection", "horrorHotel", "ninetyNineNights"],
+      faq: [{
+        question: "What is Bloxd Murder Mystery?",
+        answer: "A social deduction mode. One player is secretly the Murderer, one is the Detective, and everyone else tries to survive and work out who the Murderer is."
+      }, {
+        question: "What are the roles in Murder Mystery?",
+        answer: "Innocents try to stay alive. The Detective tries to find and stop the Murderer. The Murderer tries to take out every other player."
+      }, {
+        question: "Who wins a round of Murder Mystery?",
+        answer: "If the Murderer takes out all the Innocents, they win. Everyone else wins by stopping the Murderer or surviving until the 4-minute timer runs out."
+      }, {
+        question: "How do I get a gun?",
+        answer: "Collect 10 Moonstone, or pick up the Detective's gun if it's been dropped. On the Dinosaur map the dino might hand you one too."
+      }, {
+        question: "How long is a round?",
+        answer: "4 minutes."
+      }, {
+        question: "How many people do you need to play Murder Mystery?",
+        answer: "You need at least 2 to start, and a round can hold up to 12."
+      }, {
+        question: "Can I play Murder Mystery with friends?",
+        answer: "Yes. Jump into the same game and see which of you spots the Murderer first."
+      }, {
+        question: "How do I earn gold?",
+        answer: "Survive, collect Moonstone, stop the Murderer or win as the Murderer. Rewards only kick in when there are at least 5 players in the game."
+      }]
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const rr in modules) Object.freeze(modules[rr]);

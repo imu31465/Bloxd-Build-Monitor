@@ -1,9 +1,77 @@
 export const id = 360;
 export const ids = [360];
 export const modules = {
-  55692: tt => {
-    tt.exports = JSON.parse('{"texture":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAAAEOSURBVHic7dpBDsFAFMbxjnQjqUTcxgHs7DmCvQv0ArbO4AB2DuA2ItHEklXFotR4U9/U/H/LZjrz8nmhXuoyo8NufbPcfzpfTecvVltnuX9gOv0P5KE2KoqR1/qquoQ62oQOCL1h2yfr2yldS74DCEBdgBoBqAtQIwB1AWrBnwNi+51vQweE2iiWZ3tfyXeAs/6f77vkOyC3TmT6LvkO8J6nHfdlp98Z03lpmvH5Sr4DCEBdgBoBqAtQIwB1AWoEoC5AjQDUBag95gHPs7x6utN0rRbL+tlyw/sBFo3zgE+vxbreBx0wGQ+z7MU8/92MP7b130q+AwhAXYAaAagLUCMAdQEAAAAAAAAA8Et35R5Q3XjmR/0AAAAASUVORK5CYII=","alphaCutoff":0.05,"vertices":[0.5,0.47932,0.8655,0.875,0.31076,0.4063,0.5,0.8922,0.4905,0.875,0.72364,0.0313,0.5,0.1422,-0.053,0.125,0.31076,0.4063,0.5,0.55509,-0.428,0.125,0.72364,0.0313,0.5,0.1422,-0.053,0.875,0.31076,0.4063,0.125,0.31076,0.4063,0.5,0.47932,0.8655,0.125,0.72364,0.0313,0.5,0.8922,0.4905,0.5,0.55509,-0.428,0.875,0.72364,0.0313,0.125,0.31076,0.4063,0.5,0.47932,0.8655,0.125,0.72364,0.0313,0.5,0.8922,0.4905,0.875,0.31076,0.4063,0.5,0.1422,-0.053,0.875,0.72364,0.0313,0.5,0.55509,-0.428,0.5,0.46669,1.0811,1,0.24195,0.4688,0.5,0.60432,0.9561,1,0.37958,0.3438,0.5,0.0172,-0.1436,0,0.24195,0.4688,0.5,0.15483,-0.2686,0,0.37958,0.3438,0.5,0.0172,-0.1436,1,0.24195,0.4688,0,0.24195,0.4688,0.5,0.46669,1.0811,0,0.37958,0.3438,0.5,0.60432,0.9561,0.5,0.15483,-0.2686,1,0.37958,0.3438,0,0.24195,0.4688,0.5,0.46669,1.0811,0,0.37958,0.3438,0.5,0.60432,0.9561,1,0.24195,0.4688,0.5,0.0172,-0.1436,1,0.37958,0.3438,0.5,0.15483,-0.2686,0.5,0.84517,0.7374,1,0.62042,0.125,0.5,0.9828,0.6124,1,0.75805,0,0.5,0.39568,-0.4874,0,0.62042,0.125,0.5,0.53331,-0.6124,0,0.75805,0,0.5,0.39568,-0.4874,1,0.62042,0.125,0,0.62042,0.125,0.5,0.84517,0.7374,0,0.75805,0,0.5,0.9828,0.6124,0.5,0.53331,-0.6124,1,0.75805,0,0,0.62042,0.125,0.5,0.84517,0.7374,0,0.75805,0,0.5,0.9828,0.6124,1,0.62042,0.125,0.5,0.39568,-0.4874,1,0.75805,0,0.5,0.53331,-0.6124],"uvs":[0.000244,0.500244,0.187256,0.500244,0.000244,0.687256,0.187256,0.687256,0.375244,0.500244,0.562256,0.500244,0.375244,0.687256,0.562256,0.687256,0.374756,0.499756,0.187744,0.499756,0.374756,0.312744,0.187744,0.312744,0.562256,0.312744,0.375244,0.312744,0.562256,0.499756,0.375244,0.499756,0.562744,0.500244,0.749756,0.500244,0.562744,0.687256,0.749756,0.687256,0.187744,0.500244,0.374756,0.500244,0.187744,0.687256,0.374756,0.687256,0.000244,0.250244,0.249756,0.250244,0.000244,0.312256,0.249756,0.312256,0.500244,0.250244,0.749756,0.250244,0.500244,0.312256,0.749756,0.312256,0.499756,0.249756,0.250244,0.249756,0.499756,0.000244,0.250244,0.000244,0.749756,0.000244,0.500244,0.000244,0.749756,0.249756,0.500244,0.249756,0.750244,0.250244,0.999756,0.250244,0.750244,0.312256,0.999756,0.312256,0.250244,0.250244,0.499756,0.250244,0.250244,0.312256,0.499756,0.312256,0.000244,0.250244,0.249756,0.250244,0.000244,0.312256,0.249756,0.312256,0.500244,0.250244,0.749756,0.250244,0.500244,0.312256,0.749756,0.312256,0.499756,0.249756,0.250244,0.249756,0.499756,0.000244,0.250244,0.000244,0.749756,0.000244,0.500244,0.000244,0.749756,0.249756,0.500244,0.249756,0.750244,0.250244,0.999756,0.250244,0.750244,0.312256,0.999756,0.312256,0.250244,0.250244,0.499756,0.250244,0.250244,0.312256,0.499756,0.312256],"indices":[0,2,1,2,3,1,8,10,9,10,11,9,16,18,17,18,19,17,24,26,25,26,27,25,32,34,33,34,35,33,40,42,41,42,43,41,48,50,49,50,51,49,56,58,57,58,59,57,64,66,65,66,67,65],"shades":[0.7,0.7,1,1,0.85,0.85,0.7,0.7,1,1,0.85,0.85,0.7,0.7,1,1,0.85,0.85]}')
+  54149: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "clipPlaneFragment",
+      Vr = "#if defined(CLIPPLANE) || defined(CLIPPLANE2) || defined(CLIPPLANE3) || defined(CLIPPLANE4) || defined(CLIPPLANE5) || defined(CLIPPLANE6)\nif (false) {}\n#endif\n#ifdef CLIPPLANE\nelse if (fragmentInputs.fClipDistance>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE2\nelse if (fragmentInputs.fClipDistance2>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE3\nelse if (fragmentInputs.fClipDistance3>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE4\nelse if (fragmentInputs.fClipDistance4>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE5\nelse if (fragmentInputs.fClipDistance5>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE6\nelse if (fragmentInputs.fClipDistance6>0.0)\n{discard;}\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
+    }
+  },
+  54140: (rr, Wr, or) => {
+    or.d(Wr, {
+      e: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "clipPlaneFragmentDeclaration",
+      Vr = "#ifdef CLIPPLANE\nvarying fClipDistance: f32;\n#endif\n#ifdef CLIPPLANE2\nvarying fClipDistance2: f32;\n#endif\n#ifdef CLIPPLANE3\nvarying fClipDistance3: f32;\n#endif\n#ifdef CLIPPLANE4\nvarying fClipDistance4: f32;\n#endif\n#ifdef CLIPPLANE5\nvarying fClipDistance5: f32;\n#endif\n#ifdef CLIPPLANE6\nvarying fClipDistance6: f32;\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
+    }
+  },
+  54167: (rr, Wr, or) => {
+    or.d(Wr, {
+      b: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "fogFragment",
+      Vr = "#ifdef FOG\nvar fog: f32=CalcFogFactor();\n#ifdef PBR\nfog=toLinearSpace(fog);\n#endif\ncolor= vec4f(mix(uniforms.vFogColor,color.rgb,fog),color.a);\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
+    }
+  },
+  54145: (rr, Wr, or) => {
+    or.d(Wr, {
+      d: () => Zr
+    });
+    var mr = or(41233);
+    const xr = "fogFragmentDeclaration",
+      Vr = "#ifdef FOG\n#define FOGMODE_NONE 0.\n#define FOGMODE_EXP 1.\n#define FOGMODE_EXP2 2.\n#define FOGMODE_LINEAR 3.\nconst E=2.71828;uniform vFogInfos: vec4f;uniform vFogColor: vec3f;varying vFogDistance: vec3f;fn CalcFogFactor()->f32\n{var fogCoeff: f32=1.0;var fogStart: f32=uniforms.vFogInfos.y;var fogEnd: f32=uniforms.vFogInfos.z;var fogDensity: f32=uniforms.vFogInfos.w;var fogDistance: f32=length(fragmentInputs.vFogDistance);if (FOGMODE_LINEAR==uniforms.vFogInfos.x)\n{fogCoeff=(fogEnd-fogDistance)/(fogEnd-fogStart);}\nelse if (FOGMODE_EXP==uniforms.vFogInfos.x)\n{fogCoeff=1.0/pow(E,fogDistance*fogDensity);}\nelse if (FOGMODE_EXP2==uniforms.vFogInfos.x)\n{fogCoeff=1.0/pow(E,fogDistance*fogDistance*fogDensity*fogDensity);}\nreturn clamp(fogCoeff,0.0,1.0);}\n#endif\n";
+    mr.b.IncludesShadersStoreWGSL[xr] || (mr.b.IncludesShadersStoreWGSL[xr] = Vr);
+    const Zr = {
+      name: xr,
+      shader: Vr
+    }
+  },
+  54191: (rr, Wr, or) => {
+    or.r(Wr), or.d(Wr, {
+      colorPixelShaderWGSL: () => nr
+    });
+    var mr = or(41233),
+      xr = or(54140),
+      Vr = or(54145),
+      Zr = or(54149),
+      dr = or(54167);
+    const Rr = "colorPixelShader",
+      gr = "#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\n#define VERTEXCOLOR\nvarying vColor: vec4f;\n#else\nuniform color: vec4f;\n#endif\n#include<clipPlaneFragmentDeclaration>\n#include<fogFragmentDeclaration>\n#define CUSTOM_FRAGMENT_DEFINITIONS\n@fragment\nfn main(input: FragmentInputs)->FragmentOutputs {\n#define CUSTOM_FRAGMENT_MAIN_BEGIN\n#include<clipPlaneFragment>\n#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\nfragmentOutputs.color=input.vColor;\n#else\nfragmentOutputs.color=uniforms.color;\n#endif\n#include<fogFragment>(color,fragmentOutputs.color)\n#define CUSTOM_FRAGMENT_MAIN_END\n}";
+    mr.b.ShadersStoreWGSL[Rr] || (mr.b.ShadersStoreWGSL[Rr] = gr);
+    const Xr = [xr.e, Vr.d, Zr.e, dr.b];
+    for (const Sr of Xr) mr.b.IncludesShadersStoreWGSL[Sr.name] || (mr.b.IncludesShadersStoreWGSL[Sr.name] = Sr.shader);
+    const nr = {
+      name: Rr,
+      shader: gr
+    }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const rr in modules) Object.freeze(modules[rr]);

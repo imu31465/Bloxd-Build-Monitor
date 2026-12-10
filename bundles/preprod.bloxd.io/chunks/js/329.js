@@ -1,617 +1,427 @@
 export const id = 329;
 export const ids = [329];
 export const modules = {
-  44936: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => At
+  53389: (rr, Wr, or) => {
+    or.r(Wr), or.d(Wr, {
+      default: () => lr
     });
-    var Lt = ht(42964),
-      Rt = ht(41278);
-    class At {
-      static Instantiate(tt) {
-        if (this.RegisteredExternalClasses && this.RegisteredExternalClasses[tt]) return this.RegisteredExternalClasses[tt];
-        const pt = (0, Rt.d)(tt);
-        if (pt) return pt;
-        Lt.c.Warn(tt + " not found, you may have missed an import.");
-        const ht = tt.split(".");
-        let At = "undefined" !== typeof window ? window : "undefined" !== typeof globalThis ? globalThis : this;
-        for (let Lt = 0, Rt = ht.length; Lt < Rt; Lt++) At = At[ht[Lt]];
-        return "function" !== typeof At ? null : At
-      }
+    var mr = or(68),
+      xr = or(6925),
+      Vr = or(2016),
+      Zr = or(1247),
+      dr = or.n(Zr),
+      Rr = or(1733),
+      gr = or(1329),
+      Xr = or(6901),
+      nr = or(6916),
+      Sr = or(6920),
+      Er = or(1425);
+
+    function Br(rr) {
+      return rr.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
     }
-    At.RegisteredExternalClasses = {}
-  },
-  44747: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => Rt
-    });
-    var Lt = ht(44708);
-    class Rt {
-      static get Now() {
-        return (0, Lt.l)() && window.performance && window.performance.now ? window.performance.now() : Date.now()
-      }
-    }
-  },
-  44771: (tt, pt, ht) => {
-    function Lt(tt) {
-      let pt = 1;
-      do {
-        pt *= 2
-      } while (pt < tt);
-      return pt === tt
+    Xr.c.registerLanguage("javascript", nr.b), Xr.c.registerLanguage("typescript", Sr.c);
+
+    function Nr(rr, Wr) {
+      const or = Br(rr).replace(/"/g, "&quot;");
+      return `<button type="button" class="DocsCopyButton ${Wr}" title="${or}" aria-label="${or}"><svg class="DocsCopyIcon" viewBox="0 0 16 16" aria-hidden="true"><rect x="5.5" y="5.5" width="8.5" height="8.5"/><path d="M10.5 3.5V1.5H1.5v9h2"/></svg><svg class="DocsCopiedIcon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-7.5"/></svg></button>`
     }
 
-    function Rt(tt, pt, ht) {
-      return tt * (1 - ht) + pt * ht
-    }
-
-    function At(tt) {
-      const pt = bt(tt),
-        ht = Ut(tt);
-      return pt - tt > tt - ht ? ht : pt
-    }
-
-    function bt(tt) {
-      return tt--, tt |= tt >> 1, tt |= tt >> 2, tt |= tt >> 4, tt |= tt >> 8, tt |= tt >> 16, ++tt
-    }
-
-    function Ut(tt) {
-      return tt |= tt >> 1, tt |= tt >> 2, tt |= tt >> 4, tt |= tt >> 8, (tt |= tt >> 16) - (tt >> 1)
-    }
-
-    function Gt(tt, pt) {
-      let ht;
-      switch (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 2) {
-        case 1:
-          ht = Ut(tt);
-          break;
-        case 2:
-          ht = At(tt);
-          break;
-        default:
-          ht = bt(tt)
-      }
-      return Math.min(ht, pt)
-    }
-    ht.d(pt, {
-      d: () => Ut,
-      f: () => Gt,
-      j: () => Lt,
-      n: () => Rt,
-      o: () => At
-    })
-  },
-  44928: (tt, pt, ht) => {
-    ht.d(pt, {
-      b: () => ot,
-      f: () => Qt,
-      j: () => it,
-      m: () => qt
-    });
-    var Lt, Rt = ht(41258),
-      At = ht(44708),
-      bt = ht(42964),
-      Ut = ht(42956),
-      Gt = ht(44747),
-      et = ht(44716),
-      kt = ht(44877),
-      mt = ht(41251),
-      Tt = ht(44872),
-      Ot = ht(44734),
-      rt = ht(44936),
-      ft = ht(42119),
-      Kt = ht(44771);
-    class it {
-      static get BaseUrl() {
-        return Tt.h.BaseUrl
-      }
-      static set BaseUrl(tt) {
-        Tt.h.BaseUrl = tt
-      }
-      static get CleanUrl() {
-        return Tt.h.CleanUrl
-      }
-      static set CleanUrl(tt) {
-        Tt.h.CleanUrl = tt
-      }
-      static IsAbsoluteUrl(tt) {
-        return 0 === tt.indexOf("//") || -1 !== tt.indexOf("://") && (-1 !== tt.indexOf(".") && (-1 !== tt.indexOf("/") && (!(tt.indexOf(":") > tt.indexOf("/")) && (tt.indexOf("://") < tt.indexOf(".") || (0 === tt.indexOf("data:") || 0 === tt.indexOf("blob:"))))))
-      }
-      static set ScriptBaseUrl(tt) {
-        Tt.h.ScriptBaseUrl = tt
-      }
-      static get ScriptBaseUrl() {
-        return Tt.h.ScriptBaseUrl
-      }
-      static set CDNBaseUrl(tt) {
-        Lt.ScriptBaseUrl = tt, Lt.AssetBaseUrl = tt
-      }
-      static set ScriptPreprocessUrl(tt) {
-        Tt.h.ScriptPreprocessUrl = tt
-      }
-      static get ScriptPreprocessUrl() {
-        return Tt.h.ScriptPreprocessUrl
-      }
-      static get DefaultRetryStrategy() {
-        return Tt.h.DefaultRetryStrategy
-      }
-      static set DefaultRetryStrategy(tt) {
-        Tt.h.DefaultRetryStrategy = tt
-      }
-      static get CorsBehavior() {
-        return Tt.h.CorsBehavior
-      }
-      static set CorsBehavior(tt) {
-        Tt.h.CorsBehavior = tt
-      }
-      static get UseFallbackTexture() {
-        return mt.d.UseFallbackTexture
-      }
-      static set UseFallbackTexture(tt) {
-        mt.d.UseFallbackTexture = tt
-      }
-      static get RegisteredExternalClasses() {
-        return rt.b.RegisteredExternalClasses
-      }
-      static set RegisteredExternalClasses(tt) {
-        rt.b.RegisteredExternalClasses = tt
-      }
-      static get fallbackTexture() {
-        return mt.d.FallbackTexture
-      }
-      static set fallbackTexture(tt) {
-        mt.d.FallbackTexture = tt
-      }
-      static FetchToRef(tt, pt, ht, Lt, Rt, At) {
-        const bt = 4 * ((Math.abs(tt) * ht % ht | 0) + (Math.abs(pt) * Lt % Lt | 0) * ht);
-        At.r = Rt[bt] / 255, At.g = Rt[bt + 1] / 255, At.b = Rt[bt + 2] / 255, At.a = Rt[bt + 3] / 255
-      }
-      static Mix(tt, pt, ht) {
-        return 0
-      }
-      static Instantiate(tt) {
-        return rt.b.Instantiate(tt)
-      }
-      static SetImmediate(tt) {
-        Ot.d.SetImmediate(tt)
-      }
-      static IsExponentOfTwo(tt) {
-        return !0
-      }
-      static FloatRound(tt) {
-        return Math.fround(tt)
-      }
-      static GetFilename(tt) {
-        const pt = tt.lastIndexOf("/");
-        return pt < 0 ? tt : tt.substring(pt + 1)
-      }
-      static GetFolderPath(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const ht = tt.lastIndexOf("/");
-        return ht < 0 ? pt ? tt : "" : tt.substring(0, ht + 1)
-      }
-      static ToDegrees(tt) {
-        return 180 * tt / Math.PI
-      }
-      static ToRadians(tt) {
-        return tt * Math.PI / 180
-      }
-      static SmoothAngleChange(tt, pt) {
-        let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : .9;
-        const Lt = this.ToRadians(tt),
-          Rt = this.ToRadians(pt);
-        return this.ToDegrees(Math.atan2((1 - ht) * Math.sin(Rt) + ht * Math.sin(Lt), (1 - ht) * Math.cos(Rt) + ht * Math.cos(Lt)))
-      }
-      static MakeArray(tt, pt) {
-        return !0 === pt || void 0 !== tt && null != tt ? Array.isArray(tt) ? tt : [tt] : null
-      }
-      static GetPointerPrefix(tt) {
-        return (0, At.l)() && !window.PointerEvent ? "mouse" : "pointer"
-      }
-      static SetCorsBehavior(tt, pt) {
-        (0, Tt.G)(tt, pt)
-      }
-      static SetReferrerPolicyBehavior(tt, pt) {
-        pt.referrerPolicy = tt
-      }
-      static get PreprocessUrl() {
-        return Tt.h.PreprocessUrl
-      }
-      static set PreprocessUrl(tt) {
-        Tt.h.PreprocessUrl = tt
-      }
-      static LoadImage(tt, pt, ht, Lt, Rt, At) {
-        return (0, Tt.t)(tt, pt, ht, Lt, Rt, At)
-      }
-      static LoadFile(tt, pt, ht, Lt, Rt, At) {
-        return (0, Tt.s)(tt, pt, ht, Lt, Rt, At)
-      }
-      static async LoadFileAsync(tt) {
-        let pt = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        return await new Promise(((ht, Lt) => {
-          (0, Tt.s)(tt, (tt => {
-            ht(tt)
-          }), void 0, void 0, pt, ((tt, pt) => {
-            Lt(pt)
-          }))
-        }))
-      }
-      static GetAssetUrl(tt) {
-        if (!tt) return "";
-        if (Lt.AssetBaseUrl && tt.startsWith(Lt._DefaultAssetsUrl)) {
-          const pt = Lt.AssetBaseUrl.endsWith("/") ? Lt.AssetBaseUrl.slice(0, -1) : Lt.AssetBaseUrl;
-          return tt.replace(Lt._DefaultAssetsUrl, pt)
+    function Ur(rr, Wr) {
+      const or = [],
+        mr = rr.toLowerCase(),
+        xr = Wr.toLowerCase();
+      let Vr = 0;
+      for (; Vr < rr.length;) {
+        const Zr = mr.indexOf(xr, Vr);
+        if (-1 === Zr) {
+          or.push(rr.slice(Vr));
+          break
         }
-        return tt
+        Zr > Vr && or.push(rr.slice(Vr, Zr)), or.push((0, Er.jsx)("mark", {
+          className: "DocsHighlight",
+          children: rr.slice(Zr, Zr + Wr.length)
+        }, Zr)), Vr = Zr + Wr.length
       }
-      static GetBabylonScriptURL(tt, pt) {
-        if (!tt) return "";
-        if (tt.startsWith(Lt._DefaultCdnUrl))
-          if (Lt.ScriptBaseUrl) {
-            const pt = Lt.ScriptBaseUrl.endsWith("/") ? Lt.ScriptBaseUrl.slice(0, -1) : Lt.ScriptBaseUrl;
-            tt = tt.replace(Lt._DefaultCdnUrl, pt)
-          } else if (Lt._CdnVersion) {
-          const pt = `${Lt._DefaultCdnUrl}/v${Lt._CdnVersion}`;
-          tt.startsWith(pt) || (tt = tt.replace(Lt._DefaultCdnUrl, pt))
+      return or
+    }
+    var zr = or(1644),
+      Dr = or(1618),
+      pr = or(40720),
+      Kr = or(40722);
+    const Lr = {
+        clientOptions: {
+          tabStep: "docsClientOptionsTab",
+          tabText: "codeEditor:tutorialClientOptionsTab",
+          pageStep: "docsClientOptions",
+          pageText: "codeEditor:tutorialClientOptions"
+        },
+        apiReference: {
+          tabStep: "docsApiReferenceTab",
+          tabText: "codeEditor:tutorialApiReferenceTab",
+          pageStep: "docsApiReference",
+          pageText: "codeEditor:tutorialApiReference"
+        },
+        callbacks: {
+          tabStep: "docsCallbacksTab",
+          tabText: "codeEditor:tutorialCallbacksTab",
+          pageStep: "docsCallbacks",
+          pageText: "codeEditor:tutorialCallbacks"
         }
-        return tt = Lt.ScriptPreprocessUrl(tt), pt && !Lt.IsAbsoluteUrl(tt) && (tt = Lt.GetAbsoluteUrl(tt)), tt
-      }
-      static LoadBabylonScript(tt, pt, ht, Rt) {
-        tt = Lt.GetBabylonScriptURL(tt), Lt.LoadScript(tt, pt, ht)
-      }
-      static async LoadBabylonScriptAsync(tt) {
-        return tt = Lt.GetBabylonScriptURL(tt), await Lt.LoadScriptAsync(tt)
-      }
-      static _LoadScriptNative(tt, pt, ht, Rt) {
-        if (_native) {
-          if (arguments.length > 4 && void 0 !== arguments[4] && arguments[4]) {
-            const tt = "Loading a script as an ES module is not supported in Babylon Native";
-            return void ht?.(tt, new Error(tt))
-          }
-          Lt.LoadFile(tt, (tt => {
-            try {
-              Function(tt).apply(null), pt && pt()
-            } catch (Lt) {
-              ht && ht("LoadScript Error", Lt)
+      },
+      lr = (0, mr.memo)((function(rr) {
+        var Wr, or, Zr, nr, Sr, lr, Qr;
+        let {
+          popOutDocs: Fr,
+          hideDocs: ar,
+          tutorialEnabled: Cr
+        } = rr;
+        const [Ar, fr] = (0, mr.useState)(xr.c[0].id), wr = (0, mr.useRef)(null), Or = (0, mr.useRef)(null), [kr, hr] = (0, mr.useState)(""), [cr, br] = (0, mr.useState)(0), [Gr, tr] = (0, mr.useState)(null), [er, Ir] = (0, mr.useState)(!1), [vr, Mr] = (0, mr.useState)(160), Jr = (0, mr.useRef)(!1), qr = (0, mr.useRef)(null), Hr = (0, pr.j)("docsOverview"), [ur, Tr] = (0, mr.useState)(0), Yr = Object.values(Lr).some((rr => (null === rr || void 0 === rr ? void 0 : rr.tabStep) === Hr));
+        (0, mr.useEffect)((() => {
+          Yr && kr.length > 0 && (hr(""), Tr((rr => rr + 1)))
+        }), [Yr, kr]);
+        const sr = kr.length > 0,
+          yr = (0, mr.useMemo)((() => function(rr) {
+            if (!rr) return [];
+            const Wr = rr.toLowerCase(),
+              or = [];
+            for (const mr of xr.c) {
+              const rr = mr.content.toLowerCase();
+              let xr = 0,
+                Vr = -1,
+                Zr = 0,
+                dr = rr.indexOf(Wr, Zr);
+              for (; - 1 !== dr;) - 1 === Vr && (Vr = dr), xr++, Zr = dr + Wr.length, dr = rr.indexOf(Wr, Zr);
+              if (0 === xr) continue;
+              const Rr = Math.max(0, Vr - 40),
+                gr = Math.min(mr.content.length, Vr + Wr.length + 40),
+                Xr = (Rr > 0 ? "..." : "") + mr.content.slice(Rr, gr).replace(/\n/g, " ") + (gr < mr.content.length ? "..." : "");
+              or.push({
+                doc: mr,
+                matchCount: xr,
+                snippet: Xr
+              })
             }
-          }), void 0, void 0, !1, ((tt, pt) => {
-            ht && ht("LoadScript Error", pt)
-          }))
-        }
-      }
-      static _LoadScriptWeb(tt, pt, ht, Lt) {
-        let Rt = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        if ("function" === typeof importScripts) {
-          try {
-            importScripts(tt), pt && pt()
-          } catch (Gt) {
-            ht?.(`Unable to load script '${tt}' in worker`, Gt)
-          }
-          return
-        }
-        if (!(0, At.l)()) return void ht?.(`Cannot load script '${tt}' outside of a window or a worker`);
-        const bt = document.getElementsByTagName("head")[0],
-          Ut = document.createElement("script");
-        Rt ? (Ut.setAttribute("type", "module"), Ut.innerText = tt) : (Ut.setAttribute("type", "text/javascript"), Ut.setAttribute("src", tt)), Lt && (Ut.id = Lt), Ut.onload = () => {
-          pt && pt()
-        }, Ut.onerror = pt => {
-          ht && ht(`Unable to load script '${tt}'`, pt)
-        }, bt.appendChild(Ut)
-      }
-      static async LoadScriptAsync(tt, pt) {
-        return await new Promise(((ht, Lt) => {
-          this.LoadScript(tt, (() => {
-            ht()
-          }), ((tt, pt) => {
-            Lt(pt || new Error(tt))
-          }), pt)
-        }))
-      }
-      static ReadFileAsDataURL(tt, pt, ht) {
-        const Lt = new FileReader,
-          At = {
-            onCompleteObservable: new Rt.c,
-            abort: () => Lt.abort()
+            return or.sort(((rr, Wr) => Wr.matchCount - rr.matchCount)), or
+          }(kr)), [kr]),
+          ir = sr ? null !== (Wr = null !== (or = null === (Zr = yr.find((rr => rr.doc.id === Ar))) || void 0 === Zr ? void 0 : Zr.doc) && void 0 !== or ? or : null === (nr = yr[0]) || void 0 === nr ? void 0 : nr.doc) && void 0 !== Wr ? Wr : null : null !== (Sr = xr.c.find((rr => rr.id === Ar))) && void 0 !== Sr ? Sr : xr.c[0],
+          {
+            t: Pr
+          } = (0, gr.v)(),
+          jr = Pr("codeEditor:copySnippet"),
+          rW = (0, mr.useMemo)((() => ir ? function(rr, Wr, or, mr) {
+            let xr = Wr;
+            xr = xr.replace(/\r\n/g, "\n");
+            const Vr = [];
+            xr = xr.replace(/```(\w*)\n([\s\S]*?)```/g, ((rr, Wr, mr) => {
+              const xr = Vr.length;
+              let Zr = Br(mr);
+              try {
+                Zr = Xr.c.highlight(mr.trimEnd(), {
+                  language: Wr
+                }).value
+              } catch (dr) {
+                console.warn("Could not highlight documentation code block", dr)
+              }
+              return Vr.push(`<div class="DocsCodeBlockRow"><pre class="DocsCodeBlock" data-lang="${Wr}"><code>${Zr}</code></pre>${Nr(or,"DocsCopyBlock")}</div>`), `\0PLACEHOLDER_${xr}\0`
+            })), xr = xr.replace(/(`{1,2})([^\n]+?)\1(?!`)/g, ((Wr, mr, xr) => {
+              const Zr = Vr.length,
+                dr = 2 === mr.length ? xr.replace(/^ (.*) $/, "$1") : xr;
+              let Rr = Br(dr);
+              try {
+                "apiReference" !== rr && "callbacks" !== rr || (Rr = Xr.c.highlight(dr.trimEnd().replaceAll("\\|", "|"), {
+                  language: "typescript"
+                }).value)
+              } catch (gr) {
+                console.warn("Could not highlight documentation snippet", gr)
+              }
+              return Vr.push(`<span class="DocsInlineCodeRow"><code class="DocsInlineCode">${Rr}</code>${Nr(or,"DocsCopyInline")}</span>`), `\0PLACEHOLDER_${Zr}\0`
+            })), xr = Br(xr), xr = xr.replace(/^#### (.+)$/gm, '<h4 class="DocsH4">$1</h4>'), xr = xr.replace(/^### (.+)$/gm, '<h3 class="DocsH3">$1</h3>'), xr = xr.replace(/^## (.+)$/gm, '<h2 class="DocsH2">$1</h2>'), xr = xr.replace(/^# (.+)$/gm, '<h1 class="DocsH1">$1</h1>'), xr = xr.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>"), xr = xr.replace(/\[([^\]]+)\]\(([^)]+)\)/g, ((rr, Wr, or) => or.startsWith("#") ? `<a class="DocsAnchor" data-id="${or}">${Wr}</a>` : `<a href="${or}" target="_blank" rel="noopener noreferrer">${Wr}</a>`)), xr = xr.replace(/^(\|.+\|)\n(\|[\s:\-|]+\|)\n((?:\|.+\|\s*\r?\n?)*)/gm, ((rr, Wr, or, mr) => `<table class="DocsTable"><thead><tr>${Wr.split("|").slice(1,-1).map((rr=>`<th>${rr.trim()}</th>`)).join("")}</tr></thead><tbody>${mr.trim().split("\n").map((rr=>`<tr>${rr.split("|").slice(1,-1).map((rr=>`<td>${rr.trim()}</td>`)).join("")}</tr>`)).join("")}</tbody></table>`)), xr = xr.replace(/(?:^[ \t]*([*-])[ \t]+.+(?:\n|$))+/gm, ((rr, Wr) => function(rr, Wr) {
+              const or = "*" === Wr,
+                mr = [];
+              for (const dr of rr.split("\n")) {
+                const rr = dr.match(/^([ \t]*)(?:[*-])[ \t]+(.+)$/);
+                rr && mr.push({
+                  indent: rr[1].replace(/\t/g, "  ").length,
+                  content: rr[2]
+                })
+              }
+              let xr = "";
+              const Vr = [],
+                Zr = or ? "ol" : "ul";
+              for (const {
+                  indent: dr,
+                  content: Rr
+                }
+                of mr) {
+                for (; Vr.length > 0 && dr < Vr[Vr.length - 1];) xr += `</${Zr}></li>`, Vr.pop();
+                (0 === Vr.length || dr > Vr[Vr.length - 1]) && (Vr.length > 0 && (xr = xr.replace(/<\/li>$/, "")), xr += `<${Zr} class="DocsList">`, Vr.push(dr)), xr += `<li class="DocsListItem">${Rr}</li>`
+              }
+              for (; Vr.length > 0;) xr += `</${Zr}>`, Vr.pop(), Vr.length > 0 && (xr += "</li>");
+              return xr
+            }(rr, Wr))), xr = xr.replace(/\n{2,}/g, "\n<br/>\n");
+            for (let Zr = 0; Zr < Vr.length; Zr++) xr = xr.replace(`\0PLACEHOLDER_${Zr}\0`, Vr[Zr]);
+            if (mr) {
+              const rr = Br(mr).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"),
+                Wr = new RegExp(rr, "gi");
+              xr = xr.replace(/([^<>]+)(?=<|$)/g, (rr => rr.replace(Wr, (rr => `<mark class="DocsHighlight">${rr}</mark>`))))
+            }
+            return xr
+          }(ir.id, ir.content, jr, sr ? kr : void 0) : ""), [ir, jr, sr, kr]);
+        (0, mr.useEffect)((() => {
+          const rr = Or.current;
+          if (!rr) return;
+          const Wr = rr => {
+            var Wr, or, mr, xr, Vr;
+            const Zr = null === (Wr = (or = rr.target).closest) || void 0 === Wr ? void 0 : Wr.call(or, ".DocsCopyButton");
+            if (!Zr) return;
+            rr.preventDefault(), rr.stopPropagation();
+            const dr = null !== (mr = null === (xr = Zr.parentElement) || void 0 === xr || null === (Vr = xr.querySelector("code")) || void 0 === Vr ? void 0 : Vr.textContent) && void 0 !== mr ? mr : "";
+            navigator.clipboard.writeText(dr.trimEnd()).then((() => {
+              Zr.classList.add("Copied"), setTimeout((() => {
+                Zr.classList.remove("Copied")
+              }), 1500)
+            })).catch((rr => {
+              console.warn("Could not copy documentation code", rr)
+            }))
           };
-        return Lt.onloadend = () => {
-          At.onCompleteObservable.notifyObservers(At)
-        }, Lt.onload = tt => {
-          pt(tt.target.result)
-        }, Lt.onprogress = ht, Lt.readAsDataURL(tt), At
-      }
-      static ReadFile(tt, pt, ht, Lt, Rt) {
-        return (0, Tt.x)(tt, pt, ht, Lt, Rt)
-      }
-      static FileAsURL(tt) {
-        const pt = new Blob([tt]);
-        return window.URL.createObjectURL(pt)
-      }
-      static Format(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2;
-        return tt.toFixed(pt)
-      }
-      static DeepCopy(tt, pt, ht, Lt) {
-        Ut.b.DeepCopy(tt, pt, ht, Lt)
-      }
-      static IsEmpty(tt) {
-        for (const pt in tt)
-          if (Object.prototype.hasOwnProperty.call(tt, pt)) return !1;
-        return !0
-      }
-      static RegisterTopRootEvents(tt, pt) {
-        for (let Lt = 0; Lt < pt.length; Lt++) {
-          const Rt = pt[Lt];
-          tt.addEventListener(Rt.name, Rt.handler, !1);
-          try {
-            window.parent && window.parent.addEventListener(Rt.name, Rt.handler, !1)
-          } catch (ht) {}
-        }
-      }
-      static UnregisterTopRootEvents(tt, pt) {
-        for (let Lt = 0; Lt < pt.length; Lt++) {
-          const Rt = pt[Lt];
-          tt.removeEventListener(Rt.name, Rt.handler);
-          try {
-            tt.parent && tt.parent.removeEventListener(Rt.name, Rt.handler)
-          } catch (ht) {}
-        }
-      }
-      static async DumpFramebuffer(tt, pt, ht, Lt) {
-        throw (0, et.k)("DumpTools")
-      }
-      static DumpData(tt, pt, ht, Lt) {
-        throw (0, et.k)("DumpTools")
-      }
-      static async DumpDataAsync(tt, pt, ht) {
-        throw (0, et.k)("DumpTools")
-      }
-      static _IsOffScreenCanvas(tt) {
-        return void 0 !== tt.convertToBlob
-      }
-      static ToBlob(tt, pt) {
-        let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "image/png",
-          Rt = arguments.length > 3 ? arguments[3] : void 0;
-        Lt._IsOffScreenCanvas(tt) || tt.toBlob || (tt.toBlob = function(tt, pt, ht) {
-          setTimeout((() => {
-            const Lt = atob(this.toDataURL(pt, ht).split(",")[1]),
-              Rt = Lt.length,
-              At = new Uint8Array(Rt);
-            for (let tt = 0; tt < Rt; tt++) At[tt] = Lt.charCodeAt(tt);
-            tt(new Blob([At]))
-          }))
-        }), Lt._IsOffScreenCanvas(tt) ? tt.convertToBlob({
-          type: ht,
-          quality: Rt
-        }).then((tt => pt(tt))) : tt.toBlob((function(tt) {
-          pt(tt)
-        }), ht, Rt)
-      }
-      static DownloadBlob(tt, pt) {
-        if ("download" in document.createElement("a")) {
-          if (!pt) {
-            const tt = new Date;
-            pt = "screenshot_" + ((tt.getFullYear() + "-" + (tt.getMonth() + 1)).slice(2) + "-" + tt.getDate() + "_" + tt.getHours() + "-" + ("0" + tt.getMinutes()).slice(-2)) + ".png"
+          return rr.addEventListener("click", Wr, !0), () => {
+            rr.removeEventListener("click", Wr, !0)
           }
-          Lt.Download(tt, pt)
-        } else if (tt && "undefined" !== typeof URL) {
-          const pt = URL.createObjectURL(tt),
-            ht = window.open("");
-          if (!ht) return;
-          const Lt = ht.document.createElement("img");
-          Lt.onload = function() {
-            URL.revokeObjectURL(pt)
-          }, Lt.src = pt, ht.document.body.appendChild(Lt)
-        }
-      }
-      static EncodeScreenshotCanvasData(tt, pt) {
-        let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "image/png",
-          Rt = arguments.length > 3 ? arguments[3] : void 0,
-          At = arguments.length > 4 ? arguments[4] : void 0;
-        if ("string" !== typeof Rt && pt) {
-          if (pt) {
-            if (Lt._IsOffScreenCanvas(tt)) return void tt.convertToBlob({
-              type: ht,
-              quality: At
-            }).then((tt => {
-              const ht = new FileReader;
-              ht.readAsDataURL(tt), ht.onloadend = () => {
-                const tt = ht.result;
-                pt(tt)
-              }
+        }), []);
+        const [WW, oW] = (0, mr.useState)(0);
+        (0, mr.useEffect)((() => {
+          if (!sr || !Or.current) return void oW(0);
+          const rr = Or.current.querySelectorAll(".DocsHighlight").length;
+          oW(rr)
+        }), [sr, rW]), (0, mr.useEffect)((() => {
+          if (null === Gr || !Or.current) return;
+          tr(null);
+          const rr = Or.current.querySelectorAll(".DocsHighlight");
+          if (0 === rr.length) return;
+          const Wr = Math.min(Gr, rr.length - 1);
+          br(Wr), rr.forEach((rr => {
+            rr.classList.remove("DocsHighlightActive")
+          })), rr[Wr].classList.add("DocsHighlightActive"), rr[Wr].scrollIntoView({
+            block: "center",
+            behavior: "smooth"
+          })
+        }), [Gr, rW]);
+        const mW = (0, mr.useCallback)((rr => {
+            if (!Or.current) return;
+            const Wr = Or.current.querySelectorAll(".DocsHighlight");
+            if (0 === Wr.length) return;
+            const or = (cr + rr + Wr.length) % Wr.length;
+            br(or), tr(or)
+          }), [cr]),
+          xW = (0, mr.useCallback)((rr => {
+            var Wr;
+            const or = null === (Wr = Lr[rr]) || void 0 === Wr ? void 0 : Wr.tabStep;
+            or && or === Hr && (0, Kr.g)(or), rr !== Ar ? (Ir(!0), fr(rr), br(0), Or.current && (Or.current.scrollTop = 0), sr && tr(0)) : Ir(!er)
+          }), [sr, Ar, er, Hr]),
+          VW = (0, mr.useCallback)((rr => {
+            var Wr;
+            const or = Array.from((null === (Wr = Or.current) || void 0 === Wr ? void 0 : Wr.querySelectorAll(".DocsH2, .DocsH3")) || []).find((Wr => {
+              var or;
+              return null === (or = Wr.textContent) || void 0 === or ? void 0 : or.includes(rr)
             }));
-            const Rt = tt.toDataURL(ht, At);
-            pt(Rt)
+            or && or.scrollIntoView({
+              block: "start",
+              behavior: "smooth"
+            })
+          }), [Or]),
+          ZW = (0, mr.useCallback)((rr => {
+            var Wr, or;
+            const mr = null !== (Wr = null === (or = wr.current) || void 0 === or ? void 0 : or.clientWidth) && void 0 !== Wr ? Wr : window.innerWidth,
+              xr = Math.max(120, mr - 200);
+            return Math.min(Math.max(rr, 120), xr)
+          }), []),
+          dW = (0, mr.useCallback)((() => {
+            var rr;
+            Jr.current && (Jr.current = !1, null === (rr = wr.current) || void 0 === rr || rr.classList.remove("DocsSidebarResizing"))
+          }), []),
+          RW = (0, mr.useCallback)((rr => {
+            var Wr;
+            rr.preventDefault(), Jr.current = !0, null === (Wr = wr.current) || void 0 === Wr || Wr.classList.add("DocsSidebarResizing")
+          }), []);
+        (0, mr.useEffect)((() => {
+          const rr = wr.current,
+            Wr = rr => {
+              if (!Jr.current || !wr.current) return;
+              const Wr = wr.current.getBoundingClientRect().left;
+              Mr(ZW(rr.clientX - Wr))
+            };
+          return window.addEventListener("mousemove", Wr), window.addEventListener("mouseup", dW), () => {
+            window.removeEventListener("mousemove", Wr), window.removeEventListener("mouseup", dW), null === rr || void 0 === rr || rr.classList.remove("DocsSidebarResizing")
           }
-        } else this.ToBlob(tt, (function(tt) {
-          tt && Lt.DownloadBlob(tt, Rt), pt && pt("")
-        }), ht, At)
-      }
-      static Download(tt, pt) {
-        if ("undefined" === typeof URL) return;
-        const ht = window.URL.createObjectURL(tt),
-          Lt = document.createElement("a");
-        document.body.appendChild(Lt), Lt.style.display = "none", Lt.href = ht, Lt.download = pt, Lt.addEventListener("click", (() => {
-          Lt.parentElement && Lt.parentElement.removeChild(Lt)
-        })), Lt.click(), window.URL.revokeObjectURL(ht)
-      }
-      static BackCompatCameraNoPreventDefault(tt) {
-        return "boolean" === typeof tt[0] ? tt[0] : "boolean" === typeof tt[1] && tt[1]
-      }
-      static CreateScreenshot(tt, pt, ht, Lt) {
-        throw (0, et.k)("ScreenshotTools")
-      }
-      static async CreateScreenshotAsync(tt, pt, ht) {
-        throw (0, et.k)("ScreenshotTools")
-      }
-      static CreateScreenshotUsingRenderTarget(tt, pt, ht, Lt) {
-        throw (0, et.k)("ScreenshotTools")
-      }
-      static async CreateScreenshotUsingRenderTargetAsync(tt, pt, ht) {
-        throw (0, et.k)("ScreenshotTools")
-      }
-      static RandomId() {
-        return (0, ft.e)()
-      }
-      static IsBase64(tt) {
-        return (0, Tt.p)(tt)
-      }
-      static DecodeBase64(tt) {
-        return (0, Tt.e)(tt)
-      }
-      static get errorsCount() {
-        return bt.c.errorsCount
-      }
-      static Log(tt) {
-        bt.c.Log(tt)
-      }
-      static Warn(tt) {
-        bt.c.Warn(tt)
-      }
-      static Error(tt) {
-        bt.c.Error(tt)
-      }
-      static get LogCache() {
-        return bt.c.LogCache
-      }
-      static ClearLogCache() {
-        bt.c.ClearLogCache()
-      }
-      static set LogLevels(tt) {
-        bt.c.LogLevels = tt
-      }
-      static set PerformanceLogLevel(tt) {
-        (tt & Lt.PerformanceUserMarkLogLevel) !== Lt.PerformanceUserMarkLogLevel ? (tt & Lt.PerformanceConsoleLogLevel) !== Lt.PerformanceConsoleLogLevel ? (Lt.StartPerformanceCounter = Lt._StartPerformanceCounterDisabled, Lt.EndPerformanceCounter = Lt._EndPerformanceCounterDisabled, _native?.disablePerformanceLogging?.()) : _native?.enablePerformanceLogging ? (_native.enablePerformanceLogging(2), Lt.StartPerformanceCounter = Lt._StartMarkNative, Lt.EndPerformanceCounter = Lt._EndMarkNative) : (Lt.StartPerformanceCounter = Lt._StartPerformanceConsole, Lt.EndPerformanceCounter = Lt._EndPerformanceConsole) : _native?.enablePerformanceLogging ? (_native.enablePerformanceLogging(1), Lt.StartPerformanceCounter = Lt._StartMarkNative, Lt.EndPerformanceCounter = Lt._EndMarkNative) : (Lt.StartPerformanceCounter = Lt._StartUserMark, Lt.EndPerformanceCounter = Lt._EndUserMark)
-      }
-      static _StartPerformanceCounterDisabled(tt, pt) {}
-      static _EndPerformanceCounterDisabled(tt, pt) {}
-      static _StartUserMark(tt) {
-        let pt = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        if (!Lt._Performance) {
-          if (!(0, At.l)()) return;
-          Lt._Performance = window.performance
-        }
-        pt && Lt._Performance.mark && Lt._Performance.mark(tt + "-Begin")
-      }
-      static _EndUserMark(tt) {
-        (!(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1]) && Lt._Performance.mark && (Lt._Performance.mark(tt + "-End"), Lt._Performance.measure(tt, tt + "-Begin", tt + "-End"))
-      }
-      static _StartPerformanceConsole(tt) {
-        let pt = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        pt && (Lt._StartUserMark(tt, pt), console.time && console.time(tt))
-      }
-      static _EndPerformanceConsole(tt) {
-        let pt = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        pt && (Lt._EndUserMark(tt, pt), console.timeEnd(tt))
-      }
-      static _StartMarkNative(tt) {
-        if ((!(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1]) && _native?.startPerformanceCounter)
-          if (Lt._NativePerformanceCounterHandles.has(tt)) Lt.Warn(`Performance counter with name ${tt} is already started.`);
-          else {
-            const pt = _native.startPerformanceCounter(tt);
-            Lt._NativePerformanceCounterHandles.set(tt, pt)
+        }), [ZW, dW]);
+        const gW = (0, mr.useCallback)((rr => {
+          if (rr) {
+            const [Wr, or] = rr.slice(1).split("-");
+            or && (qr.current = {
+              docId: Wr,
+              subsection: or
+            }), Wr && xW(Wr)
           }
-      }
-      static _EndMarkNative(tt) {
-        if ((!(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1]) && _native?.endPerformanceCounter) {
-          const pt = Lt._NativePerformanceCounterHandles.get(tt);
-          pt ? (_native.endPerformanceCounter(pt), Lt._NativePerformanceCounterHandles.delete(tt)) : Lt.Warn(`Performance counter with name ${tt} was not started.`)
-        }
-      }
-      static get Now() {
-        return Gt.b.Now
-      }
-      static GetClassName(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          ht = null;
-        if (!pt && tt.getClassName) ht = tt.getClassName();
-        else {
-          if (tt instanceof Object) {
-            ht = (pt ? tt : Object.getPrototypeOf(tt)).constructor.__bjsclassName__
-          }
-          ht || (ht = typeof tt)
-        }
-        return ht
-      }
-      static First(tt, pt) {
-        for (const ht of tt)
-          if (pt(ht)) return ht;
-        return null
-      }
-      static getFullClassName(tt) {
-        let pt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          ht = null,
-          Lt = null;
-        if (!pt && tt.getClassName) ht = tt.getClassName();
-        else {
-          if (tt instanceof Object) {
-            const Rt = pt ? tt : Object.getPrototypeOf(tt);
-            ht = Rt.constructor.__bjsclassName__, Lt = Rt.constructor.__bjsmoduleName__
-          }
-          ht || (ht = typeof tt)
-        }
-        return ht ? (null != Lt ? Lt + "." : "") + ht : null
-      }
-      static async DelayAsync(tt) {
-        await new Promise((pt => {
-          setTimeout((() => {
-            pt()
-          }), tt)
-        }))
-      }
-      static IsSafari() {
-        return !!(0, At.j)() && /^((?!chrome|android).)*safari/i.test(navigator.userAgent)
-      }
-    }
-
-    function qt(tt, pt) {
-      return ht => {
-        ht.__bjsclassName__ = tt, ht.__bjsmoduleName__ = null != pt ? pt : null
-      }
-    }
-    Lt = it, it.AssetBaseUrl = "", it.UseCustomRequestHeaders = !1, it.CustomRequestHeaders = kt.b.CustomRequestHeaders, it.GetDOMTextContent = At.e, it._DefaultCdnUrl = "https://cdn.babylonjs.com", it._CdnVersion = "9.28.0", it._DefaultAssetsUrl = "https://assets.babylonjs.com/core", it.LoadScript = "undefined" === typeof _native ? Lt._LoadScriptWeb : Lt._LoadScriptNative, it.GetAbsoluteUrl = "object" === typeof document ? tt => {
-      const pt = document.createElement("a");
-      return pt.href = tt, pt.href
-    } : "function" === typeof URL && "object" === typeof location ? tt => new URL(tt, location.origin).href : () => {
-      throw new Error("Unable to get absolute URL. Override BABYLON.Tools.GetAbsoluteUrl to a custom implementation for the current context.")
-    }, it.NoneLogLevel = bt.c.NoneLogLevel, it.MessageLogLevel = bt.c.MessageLogLevel, it.WarningLogLevel = bt.c.WarningLogLevel, it.ErrorLogLevel = bt.c.ErrorLogLevel, it.AllLogLevel = bt.c.AllLogLevel, it.IsWindowObjectExist = At.l, it.PerformanceNoneLogLevel = 0, it.PerformanceUserMarkLogLevel = 1, it.PerformanceConsoleLogLevel = 2, it._NativePerformanceCounterHandles = new Map, it.StartPerformanceCounter = Lt._StartPerformanceCounterDisabled, it.EndPerformanceCounter = Lt._EndPerformanceCounterDisabled;
-    class ot {
-      constructor(tt, pt, ht) {
-        let Lt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        this.iterations = tt, this.index = Lt - 1, this._done = !1, this._fn = pt, this._successCallback = ht
-      }
-      executeNext() {
-        this._done || (this.index + 1 < this.iterations ? (++this.index, this._fn(this)) : this.breakLoop())
-      }
-      breakLoop() {
-        this._done = !0, this._successCallback()
-      }
-      static Run(tt, pt, ht) {
-        const Lt = new ot(tt, pt, ht, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0);
-        return Lt.executeNext(), Lt
-      }
-      static SyncAsyncForLoop(tt, pt, ht, Lt, Rt) {
-        let At = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
-        return ot.Run(Math.ceil(tt / pt), (Lt => {
-          Rt && Rt() ? Lt.breakLoop() : setTimeout((() => {
-            for (let At = 0; At < pt; ++At) {
-              const bt = Lt.index * pt + At;
-              if (bt >= tt) break;
-              if (ht(bt), Rt && Rt()) {
-                Lt.breakLoop();
-                break
-              }
-            }
-            Lt.executeNext()
-          }), At)
-        }), Lt)
-      }
-    }
-    let It = !1;
-
-    function Qt() {
-      It || (It = !0, it.Mix = Kt.n, it.IsExponentOfTwo = Kt.j, mt.d.FallbackTexture = "data:image/jpg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/4QBmRXhpZgAATU0AKgAAAAgABAEaAAUAAAABAAAAPgEbAAUAAAABAAAARgEoAAMAAAABAAIAAAExAAIAAAAQAAAATgAAAAAAAABgAAAAAQAAAGAAAAABcGFpbnQubmV0IDQuMC41AP/bAEMABAIDAwMCBAMDAwQEBAQFCQYFBQUFCwgIBgkNCw0NDQsMDA4QFBEODxMPDAwSGBITFRYXFxcOERkbGRYaFBYXFv/bAEMBBAQEBQUFCgYGChYPDA8WFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFv/AABEIAQABAAMBIgACEQEDEQH/xAAfAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgv/xAC1EAACAQMDAgQDBQUEBAAAAX0BAgMABBEFEiExQQYTUWEHInEUMoGRoQgjQrHBFVLR8CQzYnKCCQoWFxgZGiUmJygpKjQ1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4eLj5OXm5+jp6vHy8/T19vf4+fr/xAAfAQADAQEBAQEBAQEBAAAAAAAAAQIDBAUGBwgJCgv/xAC1EQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APH6KKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FCiiigD6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++gooooA+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gUKKKKAPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76CiiigD5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BQooooA+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/voKKKKAPl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FCiiigD6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++gooooA+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gUKKKKAPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76CiiigD5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BQooooA+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/voKKKKAPl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FCiiigD6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++gooooA+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gUKKKKAPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76P//Z")
-    }
+        }), [xW]);
+        (0, mr.useEffect)((() => {
+          const rr = qr.current;
+          rr && Ar === rr.docId && (setTimeout((() => {
+            VW(rr.subsection)
+          }), 0), qr.current = null)
+        })), (0, mr.useEffect)((() => {
+          if (!Or.current) return;
+          Or.current.querySelectorAll("a.DocsAnchor").forEach((rr => {
+            rr.addEventListener("click", (Wr => {
+              Wr.preventDefault(), gW(rr.dataset.id)
+            }))
+          }))
+        }), [Ar, gW]);
+        const XW = Object.values(Lr).find((rr => (null === rr || void 0 === rr ? void 0 : rr.pageStep) === Hr));
+        return (0, Er.jsx)(pr.g, {
+          tutorial: "docsOverview",
+          step: null !== (lr = null === XW || void 0 === XW ? void 0 : XW.pageStep) && void 0 !== lr ? lr : "docsPanel",
+          text: Pr(null !== (Qr = null === XW || void 0 === XW ? void 0 : XW.pageText) && void 0 !== Qr ? Qr : "codeEditor:tutorialDocsPanel"),
+          enabled: Cr,
+          placement: "left",
+          onPrevious: XW ? void 0 : ar,
+          children: (0, Er.jsxs)("div", {
+            className: "DocsPanel",
+            ref: wr,
+            children: [(0, Er.jsx)("div", {
+              className: "DocsPanelHeader",
+              "data-panel-drag": !0,
+              children: (0, Er.jsx)("span", {
+                className: "DocsPanelTitle",
+                children: Pr("general:docs")
+              })
+            }), (0, Er.jsxs)("div", {
+              className: "DocsPanelBody",
+              children: [(0, Er.jsxs)("div", {
+                className: "DocsSidebar",
+                style: {
+                  width: vr,
+                  minWidth: vr,
+                  maxWidth: vr
+                },
+                children: [(0, Er.jsx)(Vr.e, {
+                  className: "DocsSearch",
+                  placeholderText: "\ud83d\udd0e Search docs...",
+                  onValueChange: rr => {
+                    hr(rr), br(0), tr(0)
+                  }
+                }, ur), (0, Er.jsx)("div", {
+                  className: "DocsNavList",
+                  children: sr ? yr.map((rr => (0, Er.jsxs)("div", {
+                    className: dr()("DocsNavItem", "SearchResult", {
+                      Active: rr.doc.id === (null === ir || void 0 === ir ? void 0 : ir.id)
+                    }),
+                    "data-pad-focusable": !0,
+                    onClick: () => {
+                      xW(rr.doc.id)
+                    },
+                    children: [(0, Er.jsxs)("div", {
+                      className: "SearchResultTitle",
+                      children: [rr.doc.title, (0, Er.jsx)("span", {
+                        className: "SearchResultCount",
+                        children: rr.matchCount
+                      })]
+                    }), (0, Er.jsx)("div", {
+                      className: "SearchResultSnippet",
+                      children: Ur(rr.snippet, kr)
+                    })]
+                  }, rr.doc.id))) : xr.c.map((rr => {
+                    const Wr = (0, Er.jsxs)("div", {
+                        className: dr()("DocsNavItem", {
+                          Active: rr.id === (null === ir || void 0 === ir ? void 0 : ir.id)
+                        }),
+                        "data-pad-focusable": !0,
+                        onClick: () => {
+                          xW(rr.id)
+                        },
+                        children: [(0, Er.jsx)("span", {
+                          className: "DocsNavItemTitle",
+                          children: rr.title
+                        }), rr.subsections && rr.id === (null === ir || void 0 === ir ? void 0 : ir.id) && er && (0, Er.jsx)("span", {
+                          className: "DocsNavItemSubsectionArrow",
+                          children: (0, Er.jsx)(zr.e, {
+                            name: "angle-down"
+                          })
+                        }), rr.subsections && (rr.id !== (null === ir || void 0 === ir ? void 0 : ir.id) || !er) && (0, Er.jsx)("span", {
+                          className: "DocsNavItemSubsectionArrow",
+                          children: (0, Er.jsx)(zr.e, {
+                            name: "angle-up"
+                          })
+                        })]
+                      }),
+                      or = Lr[rr.id];
+                    return (0, Er.jsxs)(mr.Fragment, {
+                      children: [or && (0, Er.jsx)(pr.g, {
+                        tutorial: "docsOverview",
+                        step: or.tabStep,
+                        text: Pr(or.tabText),
+                        enabled: Cr,
+                        placement: "left",
+                        waitForClick: !0,
+                        children: Wr
+                      }), !or && Wr, er && rr.subsections && rr.id === (null === ir || void 0 === ir ? void 0 : ir.id) && rr.subsections.map((rr => (0, Er.jsx)("div", {
+                        className: "DocsNavItem DocsSubsection",
+                        "data-pad-focusable": !0,
+                        onClick: () => {
+                          VW(rr)
+                        },
+                        children: rr
+                      }, rr)))]
+                    }, rr.id)
+                  }))
+                }), (0, Er.jsx)("div", {
+                  className: "DocsSidebarButtonContainer",
+                  children: (0, Er.jsx)(Dr.e, {
+                    tooltipInner: Pr("codeEditor:popOutDocsTooltip"),
+                    placement: "top",
+                    children: (0, Er.jsx)(Rr.e, {
+                      className: "DocsSidebarButton",
+                      onClick: Fr,
+                      children: Pr("codeEditor:popOutDocs")
+                    })
+                  })
+                })]
+              }), (0, Er.jsx)("div", {
+                className: "DocsSidebarResizeHandle",
+                onMouseDown: RW
+              }), (0, Er.jsxs)("div", {
+                className: "DocsContentWrapper",
+                children: [sr && WW > 0 && (0, Er.jsxs)("div", {
+                  className: "DocsMatchNav",
+                  children: [(0, Er.jsxs)("span", {
+                    className: "DocsMatchNavLabel",
+                    children: [cr + 1, " / ", WW]
+                  }), (0, Er.jsx)("button", {
+                    className: "DocsMatchNavButton",
+                    onClick: () => {
+                      mW(-1)
+                    },
+                    children: "\u25b2"
+                  }), (0, Er.jsx)("button", {
+                    className: "DocsMatchNavButton",
+                    onClick: () => {
+                      mW(1)
+                    },
+                    children: "\u25bc"
+                  })]
+                }), (0, Er.jsx)("div", {
+                  className: "DocsContent",
+                  ref: Or,
+                  dangerouslySetInnerHTML: {
+                    __html: rW
+                  }
+                })]
+              })]
+            })]
+          })
+        })
+      }))
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const rr in modules) Object.freeze(modules[rr]);
