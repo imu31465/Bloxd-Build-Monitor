@@ -485,6 +485,23 @@ function unescapeJs(value) {
   }
 }
 
+function extractDescriptionAfterTitle(js, titleEnd) {
+  // The description normally follows the title immediately. Scan the quoted
+  // string directly instead of searching a fixed-size window, so a long
+  // description is not lost when it extends past that window.
+  const prefix = js.slice(titleEnd, titleEnd + 100).match(/^\s*,\s*description:"/);
+  if (!prefix) return null;
+  const start = titleEnd + prefix[0].length;
+  for (let index = start; index < js.length; index++) {
+    if (js[index] === "\\") {
+      index++;
+    } else if (js[index] === '"') {
+      return { value: unescapeJs(js.slice(start, index)), end: index + 1 };
+    }
+  }
+  return null;
+}
+
 export function parseUpdateLogs(js, mainJs, now = Date.now()) {
   const entries = [];
   const dateTable = buildVarDateTable(mainJs, now);
@@ -496,14 +513,23 @@ export function parseUpdateLogs(js, mainJs, now = Date.now()) {
       const property = match[1].split(".").pop();
       if (dateTable[property]) date = dateTable[property];
     }
-    let tail = js.slice(match.index, match.index + 4000);
-    const cut = tail.indexOf(",{author:", 10);
-    if (cut > 0) tail = tail.slice(0, cut);
-    const descriptionMatch = tail.match(/description:"((?:[^"\\]|\\.)*)"/);
+    const extracted = extractDescriptionAfterTitle(js, match.index + match[0].length);
+    let description = extracted?.value || "";
+    if (extracted) {
+      // Do not let date/title-looking text inside the description become a
+      // false entry.
+      regex.lastIndex = Math.max(regex.lastIndex, extracted.end);
+    } else {
+      let tail = js.slice(match.index, match.index + 4000);
+      const cut = tail.indexOf(",{author:", 10);
+      if (cut > 0) tail = tail.slice(0, cut);
+      const descriptionMatch = tail.match(/description:"((?:[^"\\]|\\.)*)"/);
+      description = descriptionMatch ? unescapeJs(descriptionMatch[1]) : "";
+    }
     entries.push({
       date,
       title: unescapeJs(match[3]),
-      description: descriptionMatch ? unescapeJs(descriptionMatch[1]) : "",
+      description,
     });
   }
   return entries.length ? entries : null;
@@ -982,20 +1008,56 @@ function seedEntries(entries, state, now) {
   capObject(state.live, 60);
 }
 
-async function sendUpdateEntry(env, entry, soon, delayNote = "") {
+const UPDATE_ENTRY_EMBED_LIMIT = 3800;
+
+function splitEmbedText(text, limit = UPDATE_ENTRY_EMBED_LIMIT) {
+  const chunks = [];
+  let rest = String(text || "");
+  while (rest.length > limit) {
+    let cut = rest.lastIndexOf("\n", limit);
+    if (cut < limit * 0.5) cut = rest.lastIndexOf(" ", limit);
+    if (cut < limit * 0.5) cut = limit;
+    // Never split a surrogate pair across embeds.
+    const code = rest.charCodeAt(cut - 1);
+    if (code >= 0xd800 && code <= 0xdbff) cut--;
+    chunks.push(rest.slice(0, cut));
+    rest = rest.slice(cut).replace(/^\n/, "");
+  }
+  if (rest || !chunks.length) chunks.push(rest);
+  return chunks;
+}
+
+export function updateEntryEmbeds(entry, soon, delayNote = "") {
   const scheduledAt = entry.date ? formatDate(entry.date) : "";
   let description = "**" + truncate(entry.title, 180) + "**";
-  if (entry.description) description += "\n" + truncate(entry.description, 350);
+  // Send the full Update Log body. It used to be truncated at 350 characters,
+  // which cut off most of longer announcements.
+  if (entry.description) description += "\n" + entry.description;
   if (scheduledAt) description += "\n" + (soon ? "予定: " : "公開: ") + scheduledAt;
   if (delayNote) description += "\n遅延: " + delayNote;
 
+  const chunks = splitEmbedText(description);
+  const baseTitle = soon ? "New Update (soon)" : "New Update";
+  return chunks.map((chunk, index) => makeEmbed(
+    chunks.length > 1 ? baseTitle + " (" + (index + 1) + "/" + chunks.length + ")" : baseTitle,
+    chunk,
+    soon ? COLORS.orange : COLORS.blue,
+  ));
+}
+
+async function sendUpdateEntry(env, entry, soon, delayNote = "") {
   const timestamp = entry.date ? new Date(entry.date).getTime() : NaN;
   const dateSignature = Number.isFinite(timestamp) ? String(timestamp) : "undated";
   const signature = entryKey(entry) + (soon ? "|soon" : "|live");
-  await notifyOnce(env, "update-entry:" + signature, signature,
-    env.DISCORD_BUNDLE_WEBHOOK,
-    makeEmbed(soon ? "New Update (soon)" : "New Update", description,
-      soon ? COLORS.orange : COLORS.blue));
+  const embeds = updateEntryEmbeds(entry, soon, delayNote);
+  // One message per embed: Discord also caps the combined embed text in a
+  // single message, and per-part fingerprints let a retry resume instead of
+  // resending parts that already went out.
+  for (let index = 0; index < embeds.length; index++) {
+    const part = embeds.length > 1 ? "|part" + (index + 1) + "/" + embeds.length : "";
+    await notifyOnce(env, "update-entry:" + signature + part, signature + part,
+      env.DISCORD_BUNDLE_WEBHOOK, embeds[index]);
+  }
   return dateSignature;
 }
 
