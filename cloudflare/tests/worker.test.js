@@ -12,6 +12,7 @@ import {
   entriesDiffNotification,
   productionNoUpdateLogNotification,
   buildDiscordPayload,
+  updateEntryEmbeds,
   workflowFailureStateChanged,
   dispatchIfNeeded,
 } from "../src/index.js";
@@ -78,6 +79,47 @@ test("parseUpdateLogs supports inline dates, variable dates, and descriptions", 
   assert.equal(entries[0].description, "Line one\nLine two");
   assert.equal(entries[1].date, "2026-11-20T12:00:00Z");
   assert.equal(entries[1].title, "Upcoming update");
+});
+
+test("parseUpdateLogs keeps descriptions longer than the old search window", () => {
+  const longDescription = "Snowball Forts ".repeat(400).trim();
+  const chunk =
+    '({date:new Date("2026-12-12T00:00:00+09:00"),title:"Long update",description:"' +
+    longDescription + '"},{author:"A"})';
+  const entries = parseUpdateLogs(chunk, "", Date.parse("2026-12-12T00:00:00Z"));
+  assert.equal(entries.length, 1);
+  assert.equal(entries[0].description, longDescription);
+});
+
+test("updateEntryEmbeds sends the full body instead of truncating at 350 characters", () => {
+  const body = "Your progress shows in the lobby, and the outfit is yours to keep. ".repeat(10).trim();
+  const embeds = updateEntryEmbeds(
+    { date: "2026-12-12T00:00:00+09:00", title: "Snowball Forts", description: body },
+    false,
+  );
+  assert.equal(embeds.length, 1);
+  assert.equal(embeds[0].title, "New Update");
+  assert.match(embeds[0].description, /Snowball Forts/);
+  assert.ok(embeds[0].description.includes(body));
+  assert.doesNotMatch(embeds[0].description, /…/);
+  assert.match(embeds[0].description, /公開: 2026\/12\/12 00:00/);
+});
+
+test("updateEntryEmbeds splits very long bodies across embeds without losing text", () => {
+  const lines = Array.from({ length: 300 }, (_, index) => "Line " + index + " of the update notes.");
+  const body = lines.join("\n");
+  const embeds = updateEntryEmbeds(
+    { date: "2026-12-12T00:00:00+09:00", title: "Huge update", description: body },
+    false,
+  );
+  assert.ok(embeds.length > 1);
+  for (const [index, embed] of embeds.entries()) {
+    assert.equal(embed.title, "New Update (" + (index + 1) + "/" + embeds.length + ")");
+    assert.ok(embed.description.length <= 3800);
+  }
+  const joined = embeds.map(embed => embed.description).join("\n");
+  for (const line of lines) assert.ok(joined.includes(line), line);
+  assert.match(joined, /公開: 2026\/12\/12 00:00/);
 });
 
 test("ambiguous date exports are not guessed", () => {
