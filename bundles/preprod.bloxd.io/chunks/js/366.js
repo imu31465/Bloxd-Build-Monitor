@@ -1,19 +1,68 @@
 export const id = 366;
 export const ids = [366];
 export const modules = {
-  64692: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      postprocessVertexShaderWGSL: () => Zr
+  54356: (xx, Ex, Hx) => {
+    function Kx(xx) {
+      return Math.floor(xx / 8)
+    }
+
+    function rx(xx) {
+      return 1 << xx % 8
+    }
+    Hx.d(Ex, {
+      OptimizeIndices: () => Bx
     });
-    var mr = or(41233);
-    const xr = "postprocessVertexShader",
-      Vr = "attribute position: vec2<f32>;uniform scale: vec2<f32>;varying vUV: vec2<f32>;const madd=vec2(0.5,0.5);\n#define CUSTOM_VERTEX_DEFINITIONS\n@vertex\nfn main(input : VertexInputs)->FragmentInputs {\n#define CUSTOM_VERTEX_MAIN_BEGIN\nvertexOutputs.vUV=(vertexInputs.position*madd+madd)*uniforms.scale;vertexOutputs.position=vec4(vertexInputs.position,0.0,1.0);\n#define CUSTOM_VERTEX_MAIN_END\n}\n";
-    mr.b.ShadersStoreWGSL[xr] || (mr.b.ShadersStoreWGSL[xr] = Vr);
-    const Zr = {
-      name: xr,
-      shader: Vr
+    class vx {
+      constructor(xx) {
+        this.size = xx, this._byteArray = new Uint8Array(Math.ceil(this.size / 8))
+      }
+      get(xx) {
+        if (xx >= this.size) throw new RangeError("Bit index out of range");
+        const Ex = Kx(xx),
+          Hx = rx(xx);
+        return 0 !== (this._byteArray[Ex] & Hx)
+      }
+      set(xx, Ex) {
+        if (xx >= this.size) throw new RangeError("Bit index out of range");
+        const Hx = Kx(xx),
+          vx = rx(xx);
+        Ex ? this._byteArray[Hx] |= vx : this._byteArray[Hx] &= ~vx
+      }
+    }
+
+    function Bx(xx) {
+      const Ex = [],
+        Hx = xx.length / 3;
+      for (let vx = 0; vx < Hx; vx++) Ex.push([xx[3 * vx], xx[3 * vx + 1], xx[3 * vx + 2]]);
+      const Kx = new Map;
+      for (let vx = 0; vx < Ex.length; vx++) {
+        const xx = Ex[vx];
+        for (const Ex of xx) {
+          let xx = Kx.get(Ex);
+          xx || Kx.set(Ex, xx = []), xx.push(vx)
+        }
+      }
+      const rx = new vx(Hx),
+        Bx = [],
+        ox = xx => {
+          const Hx = [xx];
+          for (; Hx.length > 0;) {
+            const xx = Hx.pop();
+            if (!rx.get(xx)) {
+              rx.set(xx, !0), Bx.push(Ex[xx]);
+              for (const vx of Ex[xx]) {
+                const xx = Kx.get(vx);
+                if (!xx) return;
+                for (const Ex of xx) rx.get(Ex) || Hx.push(Ex)
+              }
+            }
+          }
+        };
+      for (let vx = 0; vx < Hx; vx++) rx.get(vx) || ox(vx);
+      let fx = 0;
+      for (const vx of Bx) xx[fx++] = vx[0], xx[fx++] = vx[1], xx[fx++] = vx[2]
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const xx in modules) Object.freeze(modules[xx]);

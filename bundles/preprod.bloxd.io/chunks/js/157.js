@@ -1,673 +1,701 @@
 export const id = 157;
 export const ids = [157];
 export const modules = {
-  37193: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Rr,
-      e: () => Sr,
-      g: () => Xr,
-      j: () => dr,
-      l: () => nr,
-      n: () => Zr
+  8868: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => Bx,
+      d: () => rx,
+      f: () => vx
     });
-    var mr = or(2083);
-    let xr = !1;
-    const Vr = [];
-
-    function Zr(rr) {
-      if (rr !== xr) {
-        xr = rr;
-        for (const rr of Vr) rr()
+    var Kx = Hx(1107);
+    class rx extends Error {
+      constructor(xx) {
+        super("The game server didn't answer in time"), this.leg = xx, this.name = "SeatRequestTimedOut"
       }
     }
-
-    function dr(rr) {
-      Vr.push(rr)
-    }
-
-    function Rr() {
-      return xr
-    }
-    const gr = [];
-
-    function Xr() {
-      for (const rr of gr) rr()
-    }
-
-    function nr(rr) {
-      gr.push(rr)
-    }
-
-    function Sr() {
-      let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : document.activeElement;
-      return xr || (0, mr.isTextEntry)(rr)
+    const vx = new class {
+      constructor() {
+        this.count = 0, this.answers = 0, this.waiting = new Set
+      }
+      get answered() {
+        return this.answers
+      }
+      answer() {
+        this.answers++
+      }
+      add() {
+        this.count++;
+        for (const xx of this.waiting) xx()
+      }
+      remove() {
+        this.count--
+      }
+      whenSlow(xx) {
+        return this.count > 0 || xx.aborted ? Promise.resolve(!xx.aborted) : new Promise((Ex => {
+          const Hx = () => {
+            this.waiting.delete(Hx), Ex(!xx.aborted)
+          };
+          this.waiting.add(Hx), xx.addEventListener("abort", Hx, {
+            once: !0
+          })
+        }))
+      }
+    };
+    class Bx {
+      constructor(xx) {
+        this.timeout = void 0, this.slow = void 0, this.countedSlow = !1, this.timeout = new Kx.d(45e3, xx), this.slow = new Kx.d(8e3, (() => {
+          this.countedSlow = !0, vx.add()
+        }))
+      }
+      restart() {
+        vx.answer(), this.uncountSlow(), this.timeout.restart(), this.slow.restart()
+      }
+      stop() {
+        this.timeout.stop(), this.slow.stop(), this.uncountSlow()
+      }
+      answered() {
+        this.stop(), vx.answer()
+      }
+      socketOpened() {
+        this.slow.stop(), this.uncountSlow(), vx.answer()
+      }
+      uncountSlow() {
+        this.countedSlow && (this.countedSlow = !1, vx.remove())
+      }
     }
   },
-  11263: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Zr,
-      d: () => Vr
+  39739: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => Kx,
+      e: () => rx,
+      g: () => vx
     });
-    var mr = or(2304);
-    const xr = /^(?:Key[A-Z]|Digit[0-9]|Arrow(?:Up|Down|Left|Right)|Space)$/,
-      Vr = rr => "string" === typeof rr.icon && "" !== rr.icon && "string" === typeof rr.keycode && xr.test(rr.keycode),
-      Zr = rr => "Space" === rr ? "_" : mr.f[rr]
-  },
-  40270: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Vr,
-      f: () => Zr,
-      h: () => dr
-    });
-    let mr = !1;
-    const xr = [];
+    const Kx = 1024,
+      rx = 1024 * Kx;
 
-    function Vr() {
-      return mr
-    }
-
-    function Zr(rr) {
-      if (mr === rr) return !1;
-      mr = rr;
-      for (const Wr of xr) Wr();
-      return !0
-    }
-
-    function dr(rr) {
-      xr.push(rr)
+    function vx(xx) {
+      return (xx / rx).toFixed(1)
     }
   },
-  40950: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => mr
+  40002: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      d: () => vx,
+      g: () => fx,
+      j: () => ox,
+      k: () => Bx,
+      l: () => cx,
+      m: () => Tx
     });
-    class mr {
-      constructor(rr) {
-        this.events = rr, this.recent = [], this.episode = null, this.sampleSum = 0, this.sampleCount = 0, this.minWindowAvg = null
-      }
-      addSample(rr, Wr) {
-        if (null === rr) return this.recent.length = 0, void this.endEpisode(Wr);
-        if (this.sampleSum += rr, this.sampleCount++, this.recent.push(rr), this.recent.length > 5 && this.recent.shift(), null !== this.episode && (this.episode.minFps = Math.min(this.episode.minFps, rr), this.episode.sum += rr, this.episode.count++), this.recent.length < 5) return;
-        const or = function(rr) {
-          let Wr = 0;
-          for (const or of rr) Wr += or;
-          return Wr / rr.length
-        }(this.recent);
-        this.minWindowAvg = null === this.minWindowAvg ? or : Math.min(this.minWindowAvg, or), null === this.episode && or < 20 ? (this.episode = {
-          startedAtMs: Wr - 5e3,
-          minFps: Math.min(...this.recent),
-          sum: 5 * or,
-          count: 5
-        }, this.events.onEpisodeStarted(or)) : null !== this.episode && or >= 25 && this.endEpisode(Wr)
-      }
-      endEpisode(rr) {
-        if (null === this.episode) return;
-        const {
-          startedAtMs: Wr,
-          minFps: or,
-          sum: mr,
-          count: xr
-        } = this.episode;
-        this.episode = null, this.events.onEpisodeEnded({
-          startedAtMs: Wr,
-          durationMs: rr - Wr,
-          minFps: Vr(or),
-          avgFps: Vr(mr / xr)
-        })
-      }
-      getTags() {
-        return null === this.minWindowAvg ? null : {
-          fps_min_bucket: xr(this.minWindowAvg),
-          fps_avg_bucket: xr(this.sampleSum / this.sampleCount)
-        }
+    var Kx = Hx(873);
+    const rx = 32 * Hx(39739).e,
+      vx = 6144,
+      Bx = 4608,
+      ox = 512,
+      fx = function() {
+        const xx = hx(Kx.f.maxChunkHorizAddDistance + 1, Kx.f.maxChunkVertAddDistance + 1);
+        let Ex = xx;
+        for (; px(Ex) < xx;) Ex++;
+        return Ex
+      }();
+
+    function cx(xx) {
+      return Math.floor(rx * xx / vx)
+    }
+
+    function Tx(xx) {
+      const Ex = px(xx);
+      let Hx = Kx.f.maxChunkHorizAddDistance,
+        rx = Kx.f.maxChunkVertAddDistance;
+      if (hx(Hx + 1, rx + 1) <= Ex) return null;
+      for (; hx(Hx + 1, rx + 1) > Ex && (Hx > 0 || rx > 0);) Hx > rx ? Hx-- : rx--;
+      return {
+        horizontal: Hx,
+        vertical: rx
       }
     }
 
-    function xr(rr) {
-      return rr < 15 ? "<15" : rr < 30 ? "15-30" : rr < 50 ? "30-50" : "50+"
+    function px(xx) {
+      return xx - Math.floor(xx / 6)
     }
 
-    function Vr(rr) {
-      return Math.round(10 * rr) / 10
+    function hx(xx, Ex) {
+      const Hx = (!(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2]) && Ex >= 2 && xx >= 2.5,
+        Kx = Math.max(xx, Ex);
+      let rx = 0;
+      for (let vx = -Kx; vx <= Kx; vx++)
+        for (let Bx = -Kx; Bx <= Kx; Bx++)
+          for (let ox = -Kx; ox <= Kx; ox++) Px(xx, Ex, vx, Hx && 1 === Math.abs(Bx) ? 0 : Bx, ox) && rx++;
+      return rx
+    }
+
+    function Px(xx, Ex, Hx, Kx, rx) {
+      const vx = Hx * Hx + rx * rx;
+      return xx === Ex ? vx + Kx * Kx <= xx * xx : xx > Ex ? Math.abs(Kx) <= Ex && vx + Kx * Kx <= xx * xx : vx <= xx * xx && vx + Kx * Kx <= Ex * Ex
     }
   },
-  40922: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => xr
+  39996: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      d: () => Dx,
+      f: () => Wx,
+      j: () => Ox,
+      n: () => Lx,
+      o: () => yx,
+      r: () => mx,
+      t: () => Jx
     });
-    var mr = or(1489);
+    var Kx = Hx(873),
+      rx = Hx(113),
+      vx = Hx(799),
+      Bx = Hx(937),
+      ox = Hx(5462),
+      fx = Hx(6306),
+      cx = Hx(1168),
+      Tx = Hx(1534),
+      px = Hx(6310),
+      hx = Hx(2891),
+      Px = Hx(6315),
+      Zx = Hx(40002),
+      jx = Hx(40006),
+      Yx = Hx(40015);
+    const Sx = 1048576,
+      dx = 1024 * Sx,
+      Gx = 400 * Sx,
+      ux = 147456,
+      ax = .5,
+      Rx = 2048,
+      tx = 1.5 * dx,
+      Ax = 768 * Sx,
+      bx = 560 * Sx;
 
-    function xr(rr) {
-      if ("error" === rr.type) {
-        const {
-          error: Wr,
-          filename: or
-        } = rr;
-        return Wr instanceof Error && (or.startsWith(window.location.origin) || or.startsWith("wasm://"))
-      }
-      const Wr = rr.reason;
-      if (Wr instanceof Error) {
-        var or;
-        const rr = `${Wr.name}: ${Wr.message}`;
-        return !(0, mr.o)(null !== (or = Wr.stack) && void 0 !== or ? or : "") && !(0, mr.j)(rr) && !(0, mr.m)(rr)
-      }
-      return "string" === typeof Wr && !(0, mr.j)(Wr)
-    }
-  },
-  40927: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => kr
-    });
-    var mr = or(20),
-      xr = or(2347),
-      Vr = or(40270),
-      Zr = or(25),
-      dr = or(1920),
-      Rr = or(40933),
-      gr = or(37193),
-      Xr = or(11263),
-      nr = or(2e3),
-      Sr = or(40341),
-      Er = or(3030),
-      Br = or(40936),
-      Nr = or(2298),
-      Ur = or(37),
-      zr = or(40862),
-      Dr = or(8738),
-      pr = or(5144),
-      Kr = or(60);
-    const Lr = [...Object.values(Kr.h).flat(), "ShiftLeft", "ShiftRight", "Enter", "KeyT", "Slash", "Escape", "Tab", "MetaLeft", "MetaRight", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", "F1", "F5", "F6", "F7", "F11", "F12", "Mouse4", "Mouse5"],
-      lr = {
-        forward: "forward",
-        backward: "backward",
-        left: "left",
-        right: "right",
-        jump: "jump",
-        sprint: "sprint",
-        crouch: "crouch",
-        "primary-fire": "primary",
-        "alt-fire": "secondary",
-        "mid-fire": "middle"
+    function Qx(xx, Ex) {
+      const {
+        os: Hx,
+        deviceMemory: Kx
+      } = xx;
+      if (xx.oldIosLowMem) return {
+        footprintBytes: bx,
+        basis: "ios-old",
+        namesLimit: !0
       };
-    const Qr = [
-      [1, "Mouse1"],
-      [4, "Mouse2"],
-      [2, "Mouse3"],
-      [8, "Mouse4"],
-      [16, "Mouse5"]
-    ];
-    class Fr {
-      constructor(rr) {
-        this.source = rr, this.keyListeners = [], this.actionsListeners = [], this.pointerLockListeners = [], this.held = new Uint8Array(Dr.b.length), this.heldCount = 0, this.actionBits = 0, this.typing = !1, this.typingTarget = null, this.pointerLocked = !1, this.mouseButtons = 0, this.mouseShortcut = !1, this.gameButtons = 0, this.doc = null, this.playStateChangedAtMs = null, this.lastRecordMs = -1 / 0, this.pointersDown = new Map, this.keyTable = null, rr.onBindingsChanged((() => {
-          this.keyTable = null
-        })), rr.onPlayStateChanged((() => {
-          this.playStateChanged()
-        }))
+      if ("ios" === Hx) switch ((0, Bx.h)(xx)) {
+        case "ipad_m":
+          return {
+            footprintBytes: wx(Zx.d, Ex), basis: "ipad-m", namesLimit: !1
+          };
+        case "ipad":
+          return {
+            footprintBytes: Ax, basis: "ipad", namesLimit: !0
+          };
+        case "iphone_6gb":
+          return {
+            footprintBytes: tx, basis: "iphone-6gb", namesLimit: !0
+          };
+        case "iphone":
+          return {
+            footprintBytes: Ax, basis: "iphone", namesLimit: !0
+          }
       }
-      onKey(rr) {
-        return Cr(this.keyListeners, rr)
+      return "number" === typeof Kx && Number.isFinite(Kx) && Kx > 0 ? {
+        footprintBytes: Kx * dx * ax,
+        basis: `memory-${Kx}`,
+        namesLimit: !0
+      } : "android" === Hx ? {
+        footprintBytes: Ax,
+        basis: "android",
+        namesLimit: !0
+      } : {
+        footprintBytes: wx(Zx.k, Ex),
+        basis: "unreported",
+        namesLimit: !1
       }
-      onUnboundKey(rr) {
-        return this.onKey(((Wr, or, mr, xr, Vr, Zr) => {
-          or && xr && !mr && rr(Wr, Zr)
-        }))
+    }
+
+    function nx(xx) {
+      var Ex;
+      return Gx + (0, jx.f)(null !== (Ex = xx.jsFloor) && void 0 !== Ex ? Ex : null) - jx.e
+    }
+
+    function wx(xx) {
+      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Gx) + xx * ux
+    }
+
+    function Dx() {
+      let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ix(),
+        Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : vx.siteUsed;
+      if ("android" !== xx.os || "mobileAndroid" === Ex) return !0;
+      const {
+        footprintBytes: Hx,
+        basis: Kx
+      } = Qx(xx, nx(xx));
+      return "android" === Kx || Hx > 2 * dx
+    }
+
+    function Fx(xx, Ex) {
+      const Hx = Math.min(xx, wx(Zx.d, Ex));
+      return Ex + Math.max(0, Hx - Ex) / 2
+    }
+
+    function Xx(xx, Ex, Hx) {
+      var rx, vx, Bx, fx, cx;
+      let Tx = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const hx = nx(xx);
+      let {
+        footprintBytes: jx,
+        basis: Yx,
+        namesLimit: Sx
+      } = Qx(xx, hx);
+      Hx && (jx = Fx(jx, hx), Yx += "+killed", Sx = !0), null !== Ex && wx(Ex, hx) < jx && (jx = wx(Ex, hx), Yx += "+learned", Sx = !0), Yx += (0, Px.F)(null !== (rx = xx.x32) && void 0 !== rx ? rx : null) + (0, px.k)(null !== (vx = xx.lowRam) && void 0 !== vx ? vx : null) + (0, ox.g)(null !== (Bx = xx.jsFloor) && void 0 !== Bx ? Bx : null), "fix" === xx.x32 && wx(Rx, hx) < jx && (jx = wx(Rx, hx), Sx = !0), Tx && (jx = Fx(jx, hx), Yx += "+refused", Sx = !0);
+      const dx = function(xx) {
+          let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Gx;
+          const Hx = Math.floor((xx - Ex) / ux);
+          return Math.min(Zx.d, Math.max(Zx.j, Hx))
+        }(jx, hx),
+        ax = Sx && dx < Zx.d ? Math.min(dx, Zx.g) : dx,
+        tx = (0, Zx.m)(ax);
+      return {
+        footprintBytes: jx,
+        shedFootprintBytes: Sx ? Math.max(jx, wx(ax, hx)) : null,
+        chunkCap: ax,
+        maxHorizDistance: null !== (fx = null === tx || void 0 === tx ? void 0 : tx.horizontal) && void 0 !== fx ? fx : Kx.f.maxChunkHorizAddDistance,
+        maxVertDistance: null !== (cx = null === tx || void 0 === tx ? void 0 : tx.vertical) && void 0 !== cx ? cx : Kx.f.maxChunkVertAddDistance,
+        basis: Yx
       }
-      onActions(rr) {
-        return Cr(this.actionsListeners, rr)
+    }
+    let qx = null,
+      gx = null,
+      Vx = null;
+
+    function Ix() {
+      var xx, Ex, Hx;
+      return qx ??= {
+        os: (0, rx.getOperatingSystem)(),
+        deviceMemory: navigator.deviceMemory,
+        ...(0, Bx.l)(),
+        oldIosLowMem: (0, hx.g)()
+      }, {
+        ...qx,
+        x32: null !== (xx = (0, Px.B)()) && void 0 !== xx ? xx : void 0,
+        lowRam: null !== (Ex = (0, px.h)()) && void 0 !== Ex ? Ex : void 0,
+        jsFloor: null !== (Hx = (0, ox.c)()) && void 0 !== Hx ? Hx : void 0
       }
-      onPointerLock(rr) {
-        return Cr(this.pointerLockListeners, rr)
+    }
+
+    function lx() {
+      return Xx(Ix(), (0, fx.f)(), (0, cx.W)("wasm").length > 0, Jx())
+    }
+
+    function yx() {
+      return Vx ??= (0, Yx.j)(Xx(Ix(), null, !1, Jx()).chunkCap), Vx
+    }
+    const Ux = "wasmMemoryRecord",
+      kx = {
+        halvedAt: null,
+        reloadSpent: !1
+      };
+
+    function Mx() {
+      let xx = null;
+      try {
+        var Ex;
+        xx = JSON.parse(null !== (Ex = (0, Tx.o)((0, Tx.w)(), Ux)) && void 0 !== Ex ? Ex : "null")
+      } catch {
+        return kx
       }
-      getActionBits() {
-        return this.actionBits
+      if ("object" !== typeof xx || null === xx) return kx;
+      const {
+        halvedAt: Hx,
+        reloadSpent: Kx
+      } = xx;
+      return {
+        halvedAt: "number" === typeof Hx && Number.isFinite(Hx) ? Hx : null,
+        reloadSpent: !0 === Kx
       }
-      isPointerLocked() {
-        return this.pointerLocked
-      }
-      isHeld() {
-        if (0 !== this.actionBits) return !0;
-        const rr = this.source.now();
-        for (const [Wr, or] of this.pointersDown) {
-          if (rr - or < pr.n) return !0;
-          this.pointersDown.delete(Wr)
-        }
+    }
+
+    function Jx() {
+      return null !== Mx().halvedAt
+    }
+
+    function ex(xx) {
+      const Ex = (0, Tx.w)(),
+        Hx = JSON.stringify(xx);
+      try {
+        null === Ex || void 0 === Ex || Ex.setItem(Ux, Hx)
+      } catch {
         return !1
       }
-      listen(rr, Wr) {
-        this.doc = Wr, this.typingTarget = Wr.activeElement, this.typing = this.source.isTyping(Wr.activeElement), this.pointerLocked = null !== Wr.pointerLockElement;
-        const or = {
-          capture: !0,
-          passive: !0
-        };
-        rr.addEventListener("keydown", (rr => {
-          this.updateTyping(ar(rr)), rr.isComposing || this.typing || this.keyDown(rr.code, rr.altKey || rr.ctrlKey || rr.metaKey)
-        }), or), rr.addEventListener("keyup", (rr => {
-          this.typing || ("MetaLeft" === rr.code || "MetaRight" === rr.code ? this.releaseAll() : this.keyUp((0, Dr.c)(rr.code)))
-        }), or);
-        const mr = rr => {
-          if ("pointerdown" === rr.type ? this.pointersDown.set(rr.pointerId, this.source.now()) : "pointerup" === rr.type && this.pointersDown.delete(rr.pointerId), "mouse" === rr.pointerType && rr.isTrusted) {
-            const Wr = ("pointerdown" === rr.type || 0 !== this.gameButtons) && this.source.isOnGame(ar(rr));
-            this.setMouseButtons(rr.buttons, rr.altKey || rr.ctrlKey || rr.metaKey, Wr)
-          }
-        };
-        rr.addEventListener("pointerdown", mr, or), rr.addEventListener("pointermove", mr, or), rr.addEventListener("pointerup", mr, or), rr.addEventListener("pointercancel", (rr => {
-          this.pointersDown.delete(rr.pointerId)
-        }), or), rr.addEventListener("focusin", (rr => {
-          this.updateTyping(ar(rr))
-        }), or), rr.addEventListener("focusout", (rr => {
-          this.updateTyping(rr.relatedTarget)
-        }), or), rr.addEventListener("blur", (Wr => {
-          Wr.target === rr && this.releaseAll()
-        }), or), Wr.addEventListener("visibilitychange", (() => {
-          Wr.hidden && this.releaseAll()
-        })), Wr.addEventListener("pointerlockchange", (() => {
-          const rr = null !== Wr.pointerLockElement;
-          if (rr !== this.pointerLocked) {
-            this.pointerLocked = rr;
-            const Wr = this.source.now();
-            for (const or of this.pointerLockListeners) or(rr, Wr)
-          }
-        }))
-      }
-      keyDown(rr, Wr) {
-        const or = (0, Dr.c)(rr);
-        if (0 === this.held[or]) {
-          const rr = this.source.now();
-          this.press(or, Wr, rr) && this.updateActionBits(rr)
-        }
-      }
-      keyUp(rr) {
-        const Wr = this.source.now();
-        this.release(rr, Wr) && this.updateActionBits(Wr)
-      }
-      setMouseButtons(rr, Wr, or) {
-        const mr = rr ^ this.mouseButtons;
-        if (0 === mr) return;
-        const xr = mr & rr;
-        this.gameButtons = this.gameButtons & ~xr & rr | (or ? xr : 0), this.mouseButtons = rr, this.mouseShortcut = Wr;
-        for (const [Vr, Zr] of Qr) 0 !== (mr & Vr) && (0 === (rr & Vr) ? this.keyUp((0, Dr.c)(Zr)) : !this.typing && this.source.isInPlay() && this.keyDown(Zr, Wr))
-      }
-      reconcile() {
-        const rr = this.playStateChangedAtMs,
-          Wr = this.typingTarget;
-        if (this.updateTyping(function(rr) {
-            return !1 === (null === rr || void 0 === rr ? void 0 : rr.isConnected)
-          }(Wr) && null !== this.doc ? this.doc.activeElement : Wr), this.playStateChangedAtMs = null, this.typing || !this.source.isInPlay()) return;
-        const or = Math.max(rr, this.lastRecordMs);
-        for (let mr = 0; mr < this.held.length; mr++) {
-          const rr = this.held[mr] - 1;
-          rr >= 0 && 0 === (2 & rr) && (this.held[mr] = 1 + (8 | rr))
-        }
-        for (const [mr, xr] of Qr) {
-          const rr = (0, Dr.c)(xr);
-          0 !== (this.gameButtons & mr) && 0 === this.held[rr] && this.press(rr, this.mouseShortcut, or)
-        }
-        this.updateActionBits(or)
-      }
-      releaseAll() {
-        this.pointersDown.clear();
-        const rr = this.source.now();
-        let Wr = !1;
-        for (let or = 0; this.heldCount > 0 && or < this.held.length; or++) Wr = this.release(or, rr) || Wr;
-        this.mouseButtons = 0, this.gameButtons = 0, Wr && this.updateActionBits(rr)
-      }
-      press(rr, Wr, or) {
-        const mr = this.source.isInPlay(),
-          xr = mr ? this.getKeyTable() : null,
-          Vr = null === xr || Wr || 1 === xr.bound[rr],
-          Zr = null !== xr && 0 !== xr.actionBits[rr];
-        return this.held[rr] = 1 + (Vr ? 1 : 0) + (mr ? 2 : 0) + (Zr ? 4 : 0), this.heldCount++, this.emit(rr, !0, Vr, mr, Zr, or), Zr
-      }
-      playStateChanged() {
-        null === this.playStateChangedAtMs && setTimeout((() => {
-          this.reconcile()
-        }), 0), this.playStateChangedAtMs = this.source.now()
-      }
-      release(rr, Wr) {
-        const or = this.held[rr];
-        return 0 !== or && (this.held[rr] = 0, this.heldCount--, this.emit(rr, !1, 0 !== (or - 1 & 1), 0 !== (or - 1 & 2), 0 !== (or - 1 & 4), Wr), 0 !== (or - 1 & 10))
-      }
-      updateActionBits(rr) {
-        let Wr = 0;
-        if (this.heldCount > 0) {
-          const rr = this.getKeyTable().actionBits;
-          for (let or = 0; or < this.held.length; or++) {
-            const mr = this.held[or];
-            0 !== mr && 0 !== (mr - 1 & 10) && (Wr |= rr[or])
-          }
-        }
-        if (Wr !== this.actionBits) {
-          this.actionBits = Wr, this.lastRecordMs = Math.max(this.lastRecordMs, rr);
-          for (const or of this.actionsListeners) or(Wr, rr)
-        }
-      }
-      getKeyTable() {
-        return this.keyTable ??= function(rr, Wr) {
-          const or = new Uint8Array(Dr.b.length),
-            mr = new Uint16Array(Dr.b.length);
-          or[0] = 1;
-          for (const xr of Lr) or[(0, Dr.c)(xr)] = 1;
-          for (const [xr, Vr] of Object.entries(rr)) {
-            if (Wr.has(xr)) continue;
-            const rr = lr[xr],
-              Zr = void 0 === rr ? 0 : (0, Dr.g)(rr);
-            for (const Wr of Vr) {
-              const rr = (0, Dr.c)(Wr);
-              or[rr] = 1, 0 !== rr && (mr[rr] |= Zr)
-            }
-          }
-          return {
-            bound: or,
-            actionBits: mr
-          }
-        }(this.source.getBindings(), this.source.ignoredActions), this.keyTable
-      }
-      updateTyping(rr) {
-        this.typingTarget = rr, this.setTyping(this.source.isTyping(rr))
-      }
-      setTyping(rr) {
-        rr && !this.typing ? (this.typing = !0, this.releaseAll()) : !rr && this.typing && this.playStateChanged(), this.typing = rr
-      }
-      emit(rr, Wr, or, mr, xr, Vr) {
-        const Zr = Dr.b[rr];
-        this.lastRecordMs = Math.max(this.lastRecordMs, Vr);
-        for (const dr of this.keyListeners) dr(Zr, Wr, or, mr, xr, Vr)
-      }
+      return (0, Tx.o)(Ex, Ux) === Hx
     }
 
-    function ar(rr) {
-      var Wr;
-      return null !== (Wr = rr.composedPath()[0]) && void 0 !== Wr ? Wr : rr.target
+    function mx() {
+      let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Date.now(),
+        Ex = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      const Hx = Mx();
+      return null === Hx.halvedAt ? ex({
+        halvedAt: xx,
+        reloadSpent: Ex
+      }) ? (Vx = null, gx = null, "halve") : (console.warn("[bloxd-wasm-client] the tab's memory record wouldn't keep: no further step"), "spent") : Hx.reloadSpent ? "spent" : ex({
+        ...Hx,
+        reloadSpent: !0
+      }) ? "reload" : (console.warn("[bloxd-wasm-client] the tab's memory record wouldn't keep: no further step"), "spent")
     }
 
-    function Cr(rr, Wr) {
-      return rr.push(Wr), () => {
-        const or = rr.indexOf(Wr); - 1 !== or && rr.splice(or, 1)
-      }
-    }
-    const Ar = "replayInput",
-      fr = new Set([...Nr.J, ...Nr.o].filter((rr => "replayViewerOpen" !== rr && "toggleFreeCam" !== rr)));
-    let wr = null;
-
-    function Or() {
-      var rr;
-      return (null !== (rr = xr.c.get("customButtons")) && void 0 !== rr ? rr : []).filter(Xr.d).map((rr => rr.keycode))
+    function Lx() {
+      return gx ??= lx(), gx
     }
 
-    function kr() {
-      return null === wr && "0" !== String(Ur.g.getItem(Ar)) && (wr = new Fr({
-        isInPlay: () => "inGame" === mr.d.get("gameState") && !(0, dr.p)() && !(0, Vr.d)() && ! function() {
-          var rr, Wr;
-          return !0 === (null === (rr = (0, Er.e)()) || void 0 === rr || null === (Wr = rr.client) || void 0 === Wr ? void 0 : Wr.isReplayMode()) || (0, Br.c)()
-        }(),
-        isTyping: gr.e,
-        getBindings: () => ({
-          ...Nr.B,
-          customButtons: Or(),
-          pageKeys: (0, Rr.g)()
-        }),
-        ignoredActions: fr,
-        onBindingsChanged: rr => {
-          Zr.l.subscribe("customBindingsChanged", rr), xr.c.subscribe("customButtons", rr), xr.c.subscribeReset(rr), (0, Rr.k)(rr)
-        },
-        onPlayStateChanged: rr => {
-          (0, gr.j)(rr), (0, Vr.h)(rr), (0, dr.A)(rr), Zr.l.subscribe("appManagerUpdated|gameState", rr)
-        },
-        isOnGame: rr => rr instanceof Element && (0, nr.n)(rr) && !(0, Sr.i)(rr),
-        now: zr.b
-      }), wr.listen(window, document)), wr
+    function Ox() {
+      var xx;
+      return (null !== (xx = gx) && void 0 !== xx ? xx : lx()).basis
+    }
+
+    function Wx(xx, Ex) {
+      return xx.setChunkCap(Ex.chunkCap)
     }
   },
-  40341: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => Zr,
-      g: () => Nr,
-      h: () => xr,
-      i: () => dr,
-      k: () => gr,
-      n: () => Sr
+  40006: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => px,
+      e: () => Bx,
+      f: () => Tx,
+      i: () => cx
     });
-    var mr = or(40347);
-    const xr = "data-camera-fade",
-      Vr = "data-catches-game-presses",
-      Zr = "data-camera-fade-layer";
+    var Kx = Hx(39739);
+    const rx = 216 * Kx.e,
+      vx = 92 * Kx.b,
+      Bx = 64 * Kx.e,
+      ox = 136 * Kx.e,
+      fx = 16 * Kx.e;
 
-    function dr(rr) {
-      return rr instanceof Element && rr.hasAttribute(Vr)
-    }
-    let Rr = null;
-
-    function gr(rr) {
-      Rr = rr
+    function cx() {
+      var xx, Ex;
+      return null !== (xx = null === (Ex = performance.memory) || void 0 === Ex ? void 0 : Ex.YG) && void 0 !== xx ? xx : null
     }
 
-    function Xr() {
-      const rr = document.createElement("div"),
-        {
-          style: Wr
-        } = rr;
-      return Wr.position = "absolute", Wr.left = "0", Wr.right = "0", Wr.pointerEvents = "none", rr
+    function Tx(xx) {
+      return "floor" === xx ? ox : Bx
     }
-
-    function nr(rr) {
-      const Wr = Xr();
-      return Wr.style[rr] = "0", Wr.style.height = 100 * mr.b + "%", Wr.style.background = "#000000", Wr.style.pointerEvents = "auto", Sr(Wr), Wr
-    }
-
-    function Sr(rr) {
-      rr.setAttribute(Vr, "");
-      const Wr = ["touchstart", "touchmove", "touchend", "touchcancel"];
-      rr.addEventListener("mousedown", Br), rr.addEventListener("contextmenu", Er);
-      for (const or of Wr) rr.addEventListener(or, Er);
-      return () => {
-        rr.removeAttribute(Vr), rr.removeEventListener("mousedown", Br), rr.removeEventListener("contextmenu", Er);
-        for (const or of Wr) rr.removeEventListener(or, Er)
+    class px {
+      constructor(xx, Ex) {
+        this.budgetBytes = xx, this.reads = Ex, this.estimate = null, this.shedAt = null
       }
-    }
-
-    function Er(rr) {
-      rr.preventDefault(), rr.stopPropagation()
-    }
-
-    function Br(rr) {
-      Er(rr);
-      const Wr = document.activeElement;
-      Wr instanceof HTMLElement && Wr !== document.body && Wr.blur()
-    }
-    class Nr {
-      constructor(rr) {
-        this.getContainer = rr, this.elements = null, this.colour = "", this.alpha = 0, this.letterbox = !1, this.markedHost = null, this.markedCovered = !1
+      read(xx) {
+        var Ex;
+        const Hx = this.reads.storedChunks(),
+          Kx = this.reads.gpuBytes(),
+          Bx = Math.max(null !== (Ex = this.reads.jsHeapBytes()) && void 0 !== Ex ? Ex : 0, this.reads.jsHeapFloorBytes),
+          ox = rx + xx + Bx + Kx + Hx * vx;
+        this.estimate = {
+          wasmBytes: xx,
+          jsHeapBytes: Bx,
+          gpuBytes: Kx,
+          storedChunks: Hx,
+          totalBytes: ox
+        }
       }
-      setFade(rr, Wr) {
-        var or;
-        if (!this.elements && Wr <= 0) return;
+      last() {
+        return this.estimate
+      }
+      takeShed() {
         const {
-          fade: mr
-        } = this.getElements(), xr = null !== (or = Rr) && void 0 !== or ? or : this.getContainer();
-        mr.parentElement !== xr && xr.appendChild(mr);
-        const Vr = this.markHost(Wr > 0 ? Rr : null, Wr >= 1);
-        (rr !== this.colour || Wr !== this.alpha || Vr) && (rr !== this.colour && (mr.style.background = rr), mr.style.opacity = String(Wr), mr.style.display = Wr > 0 ? "" : "none", this.fadeKeeperHosts(Wr), this.colour = rr, this.alpha = Wr)
-      }
-      fadeKeeperHosts(rr) {
-        var Wr;
-        const or = null === (Wr = this.markedHost) || void 0 === Wr ? void 0 : Wr.parentElement;
-        if (or)
-          for (const mr of or.querySelectorAll("[data-camera-keeper-host]")) mr.style.setProperty("--camera-fade-alpha", String(rr))
-      }
-      setLetterbox(rr, Wr) {
-        if (rr === this.letterbox) return;
-        if (!this.elements && !rr) return;
-        const {
-          top: or,
-          bottom: mr
-        } = this.getElements();
-        this.letterbox = rr;
-        const xr = !Wr || "function" === typeof window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "none" : "transform 400ms ease-in-out";
-        or.style.transition = xr, mr.style.transition = xr, or.style.transform = rr ? "translateY(0)" : "translateY(-100%)", mr.style.transform = rr ? "translateY(0)" : "translateY(100%)"
-      }
-      clear() {
-        const {
-          elements: rr
+          estimate: xx,
+          budgetBytes: Ex,
+          shedAt: Hx
         } = this;
-        rr && (this.markHost(null, !1), rr.fade.remove(), rr.top.remove(), rr.bottom.remove(), this.elements = null, this.colour = "", this.alpha = 0, this.letterbox = !1)
+        return !(null === xx || null === Ex || xx.totalBytes < Ex || null !== Hx && xx.totalBytes < Hx + fx) && (this.shedAt = xx.totalBytes, !0)
       }
-      markHost(rr, Wr) {
-        var or;
-        const mr = rr !== this.markedHost;
-        if (!mr && Wr === this.markedCovered) return !1;
-        var Vr, Zr;
-        mr && (null === (Vr = this.markedHost) || void 0 === Vr || null === (Zr = Vr.parentElement) || void 0 === Zr || Zr.removeAttribute(xr));
-        return null === rr || void 0 === rr || null === (or = rr.parentElement) || void 0 === or || or.setAttribute(xr, Wr ? "covered" : ""), this.markedHost = rr, this.markedCovered = Wr, mr
+      describe() {
+        const {
+          estimate: xx,
+          budgetBytes: Ex
+        } = this;
+        return null === xx ? null : `estimate ${(0,Kx.g)(xx.totalBytes)} MiB of budget ${null===Ex?"none":(0,Kx.g)(Ex)}: wasm ${(0,Kx.g)(xx.wasmBytes)} js ${(0,Kx.g)(xx.jsHeapBytes)} gpu ${(0,Kx.g)(xx.gpuBytes)} chunks ${xx.storedChunks}`
       }
-      getElements() {
-        if (this.elements) return this.elements;
-        const rr = nr("top"),
-          Wr = nr("bottom");
-        rr.style.transform = "translateY(-100%)", Wr.style.transform = "translateY(100%)";
-        const or = Xr();
-        or.style.top = "0", or.style.bottom = "0", or.style.display = "none", or.setAttribute(Zr, "");
-        const mr = this.getContainer();
-        return mr.appendChild(rr), mr.appendChild(Wr), rr.getBoundingClientRect(), this.elements = {
-          fade: or,
-          top: rr,
-          bottom: Wr
-        }, this.elements
-      }
-    }
-  },
-  40347: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => mr,
-      c: () => xr
-    });
-    const mr = .12,
-      xr = 1 - 2 * mr
-  },
-  40933: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Zr,
-      g: () => dr,
-      k: () => Rr
-    });
-    const mr = new Map,
-      xr = [];
-
-    function Vr() {
-      for (const rr of xr) rr()
-    }
-
-    function Zr(rr) {
-      var Wr;
-      return mr.set(rr, (null !== (Wr = mr.get(rr)) && void 0 !== Wr ? Wr : 0) + 1), Vr(), () => {
-        const Wr = mr.get(rr) - 1;
-        0 === Wr ? mr.delete(rr) : mr.set(rr, Wr), Vr()
+      snapshot() {
+        const {
+          estimate: xx,
+          budgetBytes: Ex
+        } = this;
+        return {
+          ...null === xx ? {} : {
+            footprintMiB: Number((0, Kx.g)(xx.totalBytes)),
+            footprintJsMiB: Number((0, Kx.g)(xx.jsHeapBytes)),
+            gpuMiB: Number((0, Kx.g)(xx.gpuBytes)),
+            storedChunks: xx.storedChunks
+          },
+          footprintBudgetMiB: null === Ex ? -1 : Number((0, Kx.g)(Ex))
+        }
       }
     }
-
-    function dr() {
-      return [...mr.keys()]
-    }
-
-    function Rr(rr) {
-      xr.push(rr)
-    }
   },
-  40936: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Sr,
-      e: () => dr,
-      h: () => nr,
-      i: () => gr,
-      k: () => Zr,
-      o: () => Xr,
-      p: () => Rr
+  40015: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      d: () => bx,
+      i: () => ax,
+      j: () => dx,
+      m: () => tx,
+      u: () => hx
     });
-    let mr = null,
-      xr = null,
-      Vr = null;
+    var Kx = Hx(39739),
+      rx = Hx(40002);
+    const vx = 64 * Kx.b,
+      Bx = 40 * Kx.e,
+      ox = 36 * Kx.e,
+      fx = 20 * Kx.e,
+      cx = 2 * Kx.e,
+      Tx = 5 * Kx.e;
 
-    function Zr(rr) {
-      mr = rr
+    function px(xx) {
+      return "footprint" !== xx && "gcPressure" !== xx
     }
 
-    function dr() {
-      return mr
+    function hx(xx) {
+      return px(xx) ? "wasm memory was refused" : "gcPressure" === xx ? "the page's full GCs ran high" : "the tab's footprint reached its budget"
+    }
+    const Px = 2 * Kx.e,
+      Zx = 4 * Kx.e,
+      jx = 35 * Kx.e + Px + Zx,
+      Yx = 6.5 * Kx.e,
+      Sx = 132.5 * Kx.b;
+
+    function dx(xx) {
+      const Ex = Yx + (0, rx.l)(xx) + xx * Sx;
+      return Math.ceil((2 * jx + Ex) / vx) * vx
+    }
+    dx(rx.d), Kx.e, Kx.e, Kx.e;
+    const Gx = {
+        targetBytes: Bx,
+        leastBytes: fx
+      },
+      ux = {
+        targetBytes: ox,
+        leastBytes: fx
+      };
+
+    function ax(xx) {
+      return xx >= rx.d ? Gx : ux
+    }
+    const Rx = 2 * vx;
+
+    function tx(xx, Ex, Hx) {
+      return xx + Ex + Rx > Hx
+    }
+    const Ax = {
+      now: () => performance.now(),
+      requestIdle: "function" === typeof requestIdleCallback ? xx => {
+        requestIdleCallback(xx)
+      } : null
+    };
+    class bx {
+      constructor(xx, Ex, Hx) {
+        let Kx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Ax;
+        this.memory = xx, this.readPeakStoredChunks = Ex, this.onError = Hx, this.clock = Kx, this.pendingSince = null, this.stepsRefused = !1, this.stepsHeldUntil = null, this.shedding = null, this.sheds = 0, this.gcSheds = 0, this.shedCap = null, this.stopped = !1, this.statsAt = -1 / 0, this.main = null, this.peakStoredChunks = 0, this.workers = new Map, this.replacedRefusals = {
+          reserves: 0,
+          allocations: 0
+        }, this.joinReserveTaken = null, this.ceilingBytes = null, this.ballastCheckAt = -1 / 0, this.ballastPeakBytes = 0, this.distanceInUse = null, this.footprint = null, this.gcPressure = null
+      }
+      setShed(xx, Ex, Hx) {
+        this.shedding = {
+          shed: xx,
+          Dp: Ex,
+          readDistanceInUse: Hx
+        }
+      }
+      get shedCount() {
+        return this.sheds
+      }
+      shedDistanceInUse() {
+        return this.distanceInUse
+      }
+      setFootprint(xx) {
+        this.footprint = xx
+      }
+      setGcPressure(xx) {
+        this.gcPressure = {
+          highEpisode: xx,
+          shedEpisode: null,
+          nextAt: null
+        }
+      }
+      setCeiling(xx) {
+        this.ceilingBytes = xx, this.call((() => {
+          this.memory.setCeiling(xx)
+        }), void 0)
+      }
+      ceilingMayRefuse(xx, Ex) {
+        var Hx;
+        return tx(this.memory.memoryBytes(), xx, null !== (Hx = this.ceilingBytes) && void 0 !== Hx ? Hx : Ex)
+      }
+      reserveAtJoin(xx) {
+        let {
+          targetBytes: Ex,
+          leastBytes: Hx
+        } = xx;
+        const Kx = this.memory.memoryBytes(),
+          rx = Kx + Hx,
+          vx = Math.max(Ex + (this.ballastOn() ? Tx : 0), rx),
+          Bx = this.call((() => this.memory.reserveUpFront(vx) ? "target" : vx > rx && this.memory.reserveUpFront(rx) ? "least" : "none"), "none");
+        if (this.stopped) return !1;
+        if ("target" !== Bx) {
+          const xx = "least" === Bx ? `took ${rx} bytes instead` : "frames grow it in steps";
+          console.warn(`[bloxd-wasm-client] wasm memory: the join's reserve to ${vx} bytes was refused at ${Kx} bytes; ${xx}`)
+        }
+        return this.joinReserveTaken = Bx, this.takePressure(), this.takeBallast(this.clock.now()), this.refreshStats(), "target" !== Bx && this.shedFor("joinReserve"), "none" !== Bx
+      }
+      afterFrame() {
+        if (this.stopped) return;
+        const xx = this.clock.now(),
+          Ex = null !== this.stepsHeldUntil && xx >= this.stepsHeldUntil;
+        if (Ex && (this.stepsHeldUntil = null), this.takePressure() && null === this.stepsHeldUntil && !this.stepsRefused && this.shedFor("allocation"), this.stopped) return;
+        if (null === this.stepsHeldUntil && xx >= this.ballastCheckAt && (this.takeBallast(xx), this.stopped)) return;
+        const Hx = this.stepsRefused || null !== this.stepsHeldUntil ? "none" : this.call((() => this.memory.lowWater()), "none"),
+          Kx = Ex && "now" === Hx ? "none" : Hx,
+          {
+            requestIdle: rx
+          } = this.clock;
+        "now" === Kx || null !== this.pendingSince && xx - this.pendingSince >= 500 ? this.step() : "idle" === Kx && null === this.pendingSince && (null === rx ? this.step() : (this.pendingSince = xx, rx((() => {
+          null !== this.pendingSince && this.step()
+        })))), xx - this.statsAt >= 1e3 && (this.statsAt = xx, this.refreshStats(), this.checkFootprint(), this.checkGcPressure(xx))
+      }
+      refreshStats() {
+        this.call((() => {
+          var xx, Ex;
+          (this.main = this.memory.stats(), this.peakStoredChunks = this.readPeakStoredChunks(), this.sheds > 0 && null !== this.shedding) && (this.distanceInUse = null !== (Ex = this.shedding.readDistanceInUse()) && void 0 !== Ex ? Ex : this.distanceInUse);
+          null === (xx = this.footprint) || void 0 === xx || xx.read(this.memory.memoryBytes() + this.workersMemoryBytes())
+        }), void 0)
+      }
+      stop() {
+        this.stopped = !0, this.pendingSince = null
+      }
+      noteMeshWorker(xx, Ex) {
+        this.noteWorker(`Mesh${xx}`, Ex)
+      }
+      meshWorkerGone(xx) {
+        this.workerGone(`Mesh${xx}`)
+      }
+      noteWorldgen(xx) {
+        this.noteWorker("Worldgen", xx)
+      }
+      worldgenGone() {
+        this.workerGone("Worldgen")
+      }
+      noteWorker(xx, Ex) {
+        const Hx = this.workers.get(xx);
+        null !== Hx && void 0 !== Hx && Hx.gone && (this.replacedRefusals.reserves += Hx.stats.reservesRefused, this.replacedRefusals.allocations += Hx.stats.allocationsRefused), this.workers.set(xx, {
+          stats: Ex,
+          gone: !1
+        })
+      }
+      workerGone(xx) {
+        const Ex = this.workers.get(xx);
+        Ex && (Ex.gone = !0)
+      }
+      details() {
+        var xx, Ex;
+        const Hx = this.memory.memoryBytes(),
+          rx = {
+            wasmMemoryNow: `${(0,Kx.g)(Hx)} MiB`,
+            wasmMemoryMiB: String(Math.floor(Hx / Kx.e))
+          };
+        null !== this.joinReserveTaken && (rx.wasmMemoryJoinReserve = this.joinReserveTaken), this.sheds > 0 && (rx.wasmMemoryShed = `${this.sheds}, chunk cap ${this.shedCap}`);
+        const vx = this.main;
+        if (vx) {
+          rx.wasmMemoryMain = Qx(vx);
+          const xx = Math.max(0, vx.peakLiveBytes - this.ballastPeakBytes),
+            Ex = 0 === this.peakStoredChunks ? "-" : (xx / this.peakStoredChunks / Kx.b).toFixed(1);
+          rx.wasmMemoryChunks = `peak stored ${this.peakStoredChunks}, peak live per stored chunk ${Ex} KiB`
+        }
+        for (const [Kx, {
+            stats: ox,
+            gone: fx
+          }] of this.workers) rx[`wasmMemory${Kx}`] = Qx(ox) + (fx ? " (gone)" : "");
+        const Bx = null !== (xx = null === (Ex = this.footprint) || void 0 === Ex ? void 0 : Ex.describe()) && void 0 !== xx ? xx : null;
+        return null !== Bx && (rx.wasmMemoryFootprint = Bx), rx
+      }
+      pageKillSnapshot() {
+        var xx, Ex, Hx, rx, vx;
+        let Bx = (null !== (xx = null === (Ex = this.main) || void 0 === Ex ? void 0 : Ex.reservesRefused) && void 0 !== xx ? xx : 0) + this.replacedRefusals.reserves,
+          ox = (null !== (Hx = null === (rx = this.main) || void 0 === rx ? void 0 : rx.allocationsRefused) && void 0 !== Hx ? Hx : 0) + this.replacedRefusals.allocations;
+        for (const {
+            stats: Kx
+          }
+          of this.workers.values()) Bx += Kx.reservesRefused, ox += Kx.allocationsRefused;
+        return {
+          wasmMainMiB: Number((0, Kx.g)(this.memory.memoryBytes())),
+          wasmWorkersMiB: Number((0, Kx.g)(this.workersMemoryBytes())),
+          peakStoredChunks: this.peakStoredChunks,
+          refusedReserves: Bx,
+          refusedAllocations: ox,
+          sheds: this.sheds,
+          ...null === (vx = this.footprint) || void 0 === vx ? void 0 : vx.snapshot()
+        }
+      }
+      workersMemoryBytes() {
+        let xx = 0;
+        for (const {
+            stats: Ex,
+            gone: Hx
+          }
+          of this.workers.values()) xx += Hx ? 0 : Ex.memoryBytes;
+        return xx
+      }
+      checkFootprint() {
+        null === this.footprint || null === this.shedding || this.stepsRefused || null !== this.stepsHeldUntil || this.footprint.takeShed() && this.shedFor("footprint")
+      }
+      checkGcPressure(xx) {
+        const Ex = this.gcPressure;
+        if (null === Ex) return;
+        if (null !== Ex.nextAt || "undefined" !== typeof document && document.hidden || (Ex.nextAt = xx + 6e4), null === Ex.nextAt || xx < Ex.nextAt) return;
+        if (this.stopped || null === this.shedding || this.stepsRefused || null !== this.stepsHeldUntil) return;
+        const Hx = Ex.highEpisode();
+        null !== Hx && Hx !== Ex.shedEpisode && (Ex.shedEpisode = Hx, Ex.nextAt = xx + 3e4, this.shedFor("gcPressure"))
+      }
+      step() {
+        this.pendingSince = null, this.call((() => this.memory.reserveAhead(cx)), !0) || (null === this.shedding ? this.stopSteps("a step ahead was refused (the ceiling, or the browser)") : this.shedFor("step"))
+      }
+      ballastOn() {
+        return null !== this.shedding
+      }
+      takeBallast(xx) {
+        if (!this.ballastOn() || null === this.joinReserveTaken) return;
+        this.ballastCheckAt = xx + 1e3;
+        const Ex = this.call((() => this.memory.takeBallast()), 0);
+        this.ballastPeakBytes = Math.max(this.ballastPeakBytes, Ex)
+      }
+      takePressure() {
+        return this.ballastOn() && this.call((() => this.memory.takePressure()), !1)
+      }
+      stopSteps(xx) {
+        this.stepsRefused = !0, console.warn(`[bloxd-wasm-client] wasm memory: ${xx}: frames grow on demand from here`)
+      }
+      shedFor(xx) {
+        const {
+          shedding: Ex
+        } = this;
+        if (null === Ex) return;
+        this.pendingSince = null;
+        const Hx = this.call((() => Ex.shed(xx)), null);
+        if (this.stopped) return;
+        if (null === Hx) return void(px(xx) && this.stopSteps("nothing is left to shed"));
+        this.sheds++, this.shedCap = Hx, this.stepsHeldUntil = this.clock.now() + 5e3, this.refreshStats();
+        const Kx = "gcPressure" === xx ? ++this.gcSheds : this.sheds - this.gcSheds;
+        Ex.Dp(xx, Kx, this.details())
+      }
+      call(xx, Ex) {
+        if (this.stopped) return Ex;
+        try {
+          return xx()
+        } catch (Hx) {
+          return this.stop(), this.onError(Hx), Ex
+        }
+      }
     }
 
-    function Rr(rr) {
-      xr = rr
-    }
-
-    function gr() {
-      return xr
-    }
-
-    function Xr(rr) {
-      Vr = rr
-    }
-
-    function nr() {
-      return Vr
-    }
-
-    function Sr() {
-      var rr, Wr;
-      return !0 === (null === (rr = xr) || void 0 === rr || null === (Wr = rr.currentViewer) || void 0 === Wr ? void 0 : Wr.inPlayback)
-    }
-  },
-  8722: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => mr,
-      d: () => Vr,
-      e: () => xr,
-      i: () => Zr,
-      m: () => Rr,
-      p: () => dr
-    });
-    const mr = ["page_loaded", "game_loading", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s", "second_game"],
-      xr = ["joined", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s"],
-      Vr = ["unbound_key_burst", "idle_pointer_locked", "menu_toggling", "block_change_refused", "pointer_lock_failed", "rage_quit"],
-      Zr = 3;
-
-    function dr(rr) {
-      return void 0 === rr ? -1 : xr.indexOf(rr)
-    }
-
-    function Rr(rr, Wr) {
-      return dr(Wr) > dr(rr) ? Wr : rr
-    }
-  },
-  8738: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => mr,
-      c: () => Vr,
-      d: () => dr,
-      g: () => gr
-    });
-    const mr = ["Unidentified", ...[..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"].map((rr => `Key${rr}`)), ...Array.from({
-        length: 10
-      }, ((rr, Wr) => `Digit${Wr}`)), ...Array.from({
-        length: 12
-      }, ((rr, Wr) => `F${Wr+1}`)), "Escape", "Tab", "CapsLock", "ShiftLeft", "ShiftRight", "ControlLeft", "ControlRight", "AltLeft", "AltRight", "MetaLeft", "MetaRight", "Space", "Enter", "Backspace", "Delete", "Insert", "Home", "End", "PageUp", "PageDown", "ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight", "Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", ...Array.from({
-        length: 10
-      }, ((rr, Wr) => `Numpad${Wr}`)), "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal", "NumpadEnter", "Mouse1", "Mouse2", "Mouse3", "Mouse4", "Mouse5"],
-      xr = new Map(mr.map(((rr, Wr) => [rr, Wr])));
-
-    function Vr(rr) {
-      var Wr;
-      return null !== (Wr = xr.get(rr)) && void 0 !== Wr ? Wr : 0
-    }
-    const Zr = new Set(["Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal"]);
-
-    function dr(rr) {
-      return /^Key[A-Z]$/.test(rr) ? "letter" : /^(Digit|Numpad)\d$/.test(rr) ? "digit" : Zr.has(rr) ? "symbol" : null
-    }
-    const Rr = ["forward", "backward", "left", "right", "jump", "sprint", "crouch", "primary", "secondary", "middle"];
-
-    function gr(rr) {
-      return 1 << Rr.indexOf(rr)
+    function Qx(xx) {
+      const Ex = (xx, Ex) => `${xx}/${(0,Kx.g)(Ex)}`;
+      return `memory ${(0,Kx.g)(xx.memoryBytes)} live ${(0,Kx.g)(xx.liveBytes)} peak ${(0,Kx.g)(xx.peakLiveBytes)} unused ${(0,Kx.g)(xx.unusedBytes)} ceiling ${(0,Kx.g)(xx.ceilingBytes)} MiB; grows upFront ${Ex(xx.grows.upFront,xx.grownBytes.upFront)} ahead ${Ex(xx.grows.ahead,xx.grownBytes.ahead)} inFrame ${Ex(xx.grows.onDemandInFrame,xx.grownBytes.onDemandInFrame)} other ${Ex(xx.grows.onDemand,xx.grownBytes.onDemand)}; refused reserves ${xx.reservesRefused} allocations ${xx.allocationsRefused}`
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const xx in modules) Object.freeze(modules[xx]);

@@ -1,698 +1,1284 @@
 export const id = 155;
 export const ids = [155];
 export const modules = {
-  8699: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Zr,
-      e: () => xr,
-      h: () => Vr
+  40926: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      e: () => ax,
+      i: () => ux
     });
-    var mr = or(1079);
-    class xr extends Error {
-      constructor(rr) {
-        super("The game server didn't answer in time"), this.leg = rr, this.name = "SeatRequestTimedOut"
-      }
-    }
-    const Vr = new class {
-      constructor() {
-        this.count = 0, this.answers = 0, this.waiting = new Set
-      }
-      get answered() {
-        return this.answers
-      }
-      answer() {
-        this.answers++
-      }
-      add() {
-        this.count++;
-        for (const rr of this.waiting) rr()
-      }
-      remove() {
-        this.count--
-      }
-      whenSlow(rr) {
-        return this.count > 0 || rr.aborted ? Promise.resolve(!rr.aborted) : new Promise((Wr => {
-          const or = () => {
-            this.waiting.delete(or), Wr(!rr.aborted)
-          };
-          this.waiting.add(or), rr.addEventListener("abort", or, {
-            once: !0
-          })
-        }))
-      }
-    };
-    class Zr {
-      constructor(rr) {
-        this.timeout = void 0, this.slow = void 0, this.countedSlow = !1, this.timeout = new mr.e(45e3, rr), this.slow = new mr.e(8e3, (() => {
-          this.countedSlow = !0, Vr.add()
-        }))
-      }
-      restart() {
-        Vr.answer(), this.uncountSlow(), this.timeout.restart(), this.slow.restart()
-      }
-      stop() {
-        this.timeout.stop(), this.slow.stop(), this.uncountSlow()
-      }
-      answered() {
-        this.stop(), Vr.answer()
-      }
-      socketOpened() {
-        this.slow.stop(), this.uncountSlow(), Vr.answer()
-      }
-      uncountSlow() {
-        this.countedSlow && (this.countedSlow = !1, Vr.remove())
-      }
-    }
-  },
-  39532: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => mr,
-      c: () => xr,
-      e: () => Vr
-    });
-    const mr = 1024,
-      xr = 1024 * mr;
+    var Kx = Hx(3760),
+      rx = Hx(1766),
+      vx = Hx(76),
+      Bx = Hx(8841),
+      ox = Hx(3726),
+      fx = Hx(1513),
+      cx = Hx(2437),
+      Tx = Hx(2395),
+      px = Hx(1772),
+      hx = Hx(1391),
+      Px = Hx(40932),
+      Zx = Hx(1311),
+      jx = Hx.n(Zx),
+      Yx = Hx(1632),
+      Sx = Hx(1700),
+      dx = Hx(1497),
+      Gx = Hx(1482);
+    const ux = "SleepingOverlay";
 
-    function Vr(rr) {
-      return (rr / xr).toFixed(1)
-    }
-  },
-  39786: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Vr,
-      f: () => Rr,
-      j: () => dr,
-      n: () => Zr,
-      p: () => gr,
-      q: () => Xr
-    });
-    var mr = or(860);
-    const xr = 32 * or(39532).c,
-      Vr = 6144,
-      Zr = 4608,
-      dr = 512,
-      Rr = function() {
-        const rr = Sr(mr.c.maxChunkHorizAddDistance + 1, mr.c.maxChunkVertAddDistance + 1);
-        let Wr = rr;
-        for (; nr(Wr) < rr;) Wr++;
-        return Wr
-      }();
-
-    function gr(rr) {
-      return Math.floor(xr * rr / Vr)
-    }
-
-    function Xr(rr) {
-      const Wr = nr(rr);
-      let or = mr.c.maxChunkHorizAddDistance,
-        xr = mr.c.maxChunkVertAddDistance;
-      if (Sr(or + 1, xr + 1) <= Wr) return null;
-      for (; Sr(or + 1, xr + 1) > Wr && (or > 0 || xr > 0);) or > xr ? or-- : xr--;
-      return {
-        horizontal: or,
-        vertical: xr
-      }
-    }
-
-    function nr(rr) {
-      return rr - Math.floor(rr / 6)
-    }
-
-    function Sr(rr, Wr) {
-      const or = (!(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2]) && Wr >= 2 && rr >= 2.5,
-        mr = Math.max(rr, Wr);
-      let xr = 0;
-      for (let Vr = -mr; Vr <= mr; Vr++)
-        for (let Zr = -mr; Zr <= mr; Zr++)
-          for (let dr = -mr; dr <= mr; dr++) Er(rr, Wr, Vr, or && 1 === Math.abs(Zr) ? 0 : Zr, dr) && xr++;
-      return xr
-    }
-
-    function Er(rr, Wr, or, mr, xr) {
-      const Vr = or * or + xr * xr;
-      return rr === Wr ? Vr + mr * mr <= rr * rr : rr > Wr ? Math.abs(mr) <= Wr && Vr + mr * mr <= rr * rr : Vr <= rr * rr && Vr + mr * mr <= Wr * Wr
-    }
-  },
-  39781: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => wr,
-      h: () => Yr,
-      i: () => Tr,
-      j: () => ur,
-      m: () => er,
-      o: () => Hr,
-      s: () => Jr
-    });
-    var mr = or(860),
-      xr = or(103),
-      Vr = or(773),
-      Zr = or(917),
-      dr = or(5348),
-      Rr = or(6172),
-      gr = or(1133),
-      Xr = or(1465),
-      nr = or(6176),
-      Sr = or(2770),
-      Er = or(6185),
-      Br = or(39786),
-      Nr = or(39791),
-      Ur = or(39798);
-    const zr = 1048576,
-      Dr = 1024 * zr,
-      pr = 400 * zr,
-      Kr = 147456,
-      Lr = .5,
-      lr = 2048,
-      Qr = 1.5 * Dr,
-      Fr = 768 * zr,
-      ar = 560 * zr;
-
-    function Cr(rr, Wr) {
+    function ax() {
       const {
-        os: or,
-        deviceMemory: mr
-      } = rr;
-      if (rr.oldIosLowMem) return {
-        footprintBytes: ar,
-        basis: "ios-old",
-        namesLimit: !0
-      };
-      if ("ios" === or) switch ((0, Zr.g)(rr)) {
-        case "ipad_m":
-          return {
-            footprintBytes: fr(Br.b, Wr), basis: "ipad-m", namesLimit: !1
-          };
-        case "ipad":
-          return {
-            footprintBytes: Fr, basis: "ipad", namesLimit: !0
-          };
-        case "iphone_6gb":
-          return {
-            footprintBytes: Qr, basis: "iphone-6gb", namesLimit: !0
-          };
-        case "iphone":
-          return {
-            footprintBytes: Fr, basis: "iphone", namesLimit: !0
+        t: xx
+      } = (0, hx.J)(), [Ex, Hx] = (0, vx.useState)(!1), [Zx, ax] = (0, vx.useState)(null), [tx, Ax] = (0, vx.useState)(1), [bx, Qx] = (0, vx.useState)(!1), [nx, wx] = (0, vx.useState)(!1), Dx = (0, vx.useRef)(0), Fx = (0, vx.useRef)(!1), Xx = (0, vx.useRef)(!1), qx = (0, vx.useRef)(), gx = (0, vx.useRef)(null);
+
+      function Vx() {
+        const xx = null !== Zx && void 0 !== Zx ? Zx : "Rested Speed";
+        cx.gameBridge.send("wakeUp", nx ? xx : null), gx.current = null, Hx(!1), ax(null), Ax(1), Qx(!1), wx(!1)
+      }
+
+      function Ix() {
+        return !bx && (Vx(), !0)
+      }
+      return (0, rx.g)("PlayerPhysicsTypeUpdate", (xx => {
+        xx !== gx.current && (gx.current = xx, xx === Bx.r.SLEEPING ? (Xx.current || (Dx.current = cx.gameBridge.lookup("cameraZoom", null), Xx.current = !0), Fx.current = !0, cx.gameBridge.send("setCameraZoom", 3), Hx(!0), Ax(function() {
+          for (const xx of cx.gameBridge.lookup("blocksStandingOn", null)) {
+            if (Px.b.leafBeds.includes(xx)) return console.log(`Found leaf bed: ${xx}`), 1;
+            if (Px.b.woolBeds.includes(xx)) return console.log(`Found woold bed: ${xx}`), 2;
+            if (Px.b.strongBeds.includes(xx)) return console.log(`Found strong bed ${xx}`), 3
           }
-      }
-      return "number" === typeof mr && Number.isFinite(mr) && mr > 0 ? {
-        footprintBytes: mr * Dr * Lr,
-        basis: `memory-${mr}`,
-        namesLimit: !0
-      } : "android" === or ? {
-        footprintBytes: Fr,
-        basis: "android",
-        namesLimit: !0
-      } : {
-        footprintBytes: fr(Br.n, Wr),
-        basis: "unreported",
-        namesLimit: !1
-      }
-    }
-
-    function Ar(rr) {
-      var Wr;
-      return pr + (0, Nr.i)(null !== (Wr = rr.jsFloor) && void 0 !== Wr ? Wr : null) - Nr.g
-    }
-
-    function fr(rr) {
-      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pr) + rr * Kr
-    }
-
-    function wr() {
-      let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Gr(),
-        Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Vr.siteUsed;
-      if ("android" !== rr.os || "mobileAndroid" === Wr) return !0;
-      const {
-        footprintBytes: or,
-        basis: mr
-      } = Cr(rr, Ar(rr));
-      return "android" === mr || or > 2 * Dr
-    }
-
-    function Or(rr, Wr) {
-      const or = Math.min(rr, fr(Br.b, Wr));
-      return Wr + Math.max(0, or - Wr) / 2
-    }
-
-    function kr(rr, Wr, or) {
-      var xr, Vr, Zr, Rr, gr;
-      let Xr = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const Sr = Ar(rr);
-      let {
-        footprintBytes: Nr,
-        basis: Ur,
-        namesLimit: zr
-      } = Cr(rr, Sr);
-      or && (Nr = Or(Nr, Sr), Ur += "+killed", zr = !0), null !== Wr && fr(Wr, Sr) < Nr && (Nr = fr(Wr, Sr), Ur += "+learned", zr = !0), Ur += (0, Er.H)(null !== (xr = rr.x32) && void 0 !== xr ? xr : null) + (0, nr.g)(null !== (Vr = rr.lowRam) && void 0 !== Vr ? Vr : null) + (0, dr.f)(null !== (Zr = rr.jsFloor) && void 0 !== Zr ? Zr : null), "fix" === rr.x32 && fr(lr, Sr) < Nr && (Nr = fr(lr, Sr), zr = !0), Xr && (Nr = Or(Nr, Sr), Ur += "+refused", zr = !0);
-      const Dr = function(rr) {
-          let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pr;
-          const or = Math.floor((rr - Wr) / Kr);
-          return Math.min(Br.b, Math.max(Br.j, or))
-        }(Nr, Sr),
-        Lr = zr && Dr < Br.b ? Math.min(Dr, Br.f) : Dr,
-        Qr = (0, Br.q)(Lr);
-      return {
-        footprintBytes: Nr,
-        shedFootprintBytes: zr ? Math.max(Nr, fr(Lr, Sr)) : null,
-        chunkCap: Lr,
-        maxHorizDistance: null !== (Rr = null === Qr || void 0 === Qr ? void 0 : Qr.horizontal) && void 0 !== Rr ? Rr : mr.c.maxChunkHorizAddDistance,
-        maxVertDistance: null !== (gr = null === Qr || void 0 === Qr ? void 0 : Qr.vertical) && void 0 !== gr ? gr : mr.c.maxChunkVertAddDistance,
-        basis: Ur
-      }
-    }
-    let hr = null,
-      cr = null,
-      br = null;
-
-    function Gr() {
-      var rr, Wr, or;
-      return hr ??= {
-        os: (0, xr.getOperatingSystem)(),
-        deviceMemory: navigator.deviceMemory,
-        ...(0, Zr.k)(),
-        oldIosLowMem: (0, Sr.k)()
-      }, {
-        ...hr,
-        x32: null !== (rr = (0, Er.E)()) && void 0 !== rr ? rr : void 0,
-        lowRam: null !== (Wr = (0, nr.f)()) && void 0 !== Wr ? Wr : void 0,
-        jsFloor: null !== (or = (0, dr.b)()) && void 0 !== or ? or : void 0
-      }
-    }
-
-    function tr() {
-      return kr(Gr(), (0, Rr.i)(), (0, gr.T)("wasm").length > 0, Jr())
-    }
-
-    function er() {
-      return br ??= (0, Ur.j)(kr(Gr(), null, !1, Jr()).chunkCap), br
-    }
-    const Ir = "wasmMemoryRecord",
-      vr = {
-        halvedAt: null,
-        reloadSpent: !1
-      };
-
-    function Mr() {
-      let rr = null;
-      try {
-        var Wr;
-        rr = JSON.parse(null !== (Wr = (0, Xr.i)((0, Xr.p)(), Ir)) && void 0 !== Wr ? Wr : "null")
-      } catch {
-        return vr
-      }
-      if ("object" !== typeof rr || null === rr) return vr;
-      const {
-        halvedAt: or,
-        reloadSpent: mr
-      } = rr;
-      return {
-        halvedAt: "number" === typeof or && Number.isFinite(or) ? or : null,
-        reloadSpent: !0 === mr
-      }
-    }
-
-    function Jr() {
-      return null !== Mr().halvedAt
-    }
-
-    function qr(rr) {
-      const Wr = (0, Xr.p)(),
-        or = JSON.stringify(rr);
-      try {
-        null === Wr || void 0 === Wr || Wr.setItem(Ir, or)
-      } catch {
-        return !1
-      }
-      return (0, Xr.i)(Wr, Ir) === or
-    }
-
-    function Hr() {
-      let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Date.now(),
-        Wr = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      const or = Mr();
-      return null === or.halvedAt ? qr({
-        halvedAt: rr,
-        reloadSpent: Wr
-      }) ? (br = null, cr = null, "halve") : (console.warn("[bloxd-wasm-client] the tab's memory record wouldn't keep: no further step"), "spent") : or.reloadSpent ? "spent" : qr({
-        ...or,
-        reloadSpent: !0
-      }) ? "reload" : (console.warn("[bloxd-wasm-client] the tab's memory record wouldn't keep: no further step"), "spent")
-    }
-
-    function ur() {
-      return cr ??= tr(), cr
-    }
-
-    function Tr() {
-      var rr;
-      return (null !== (rr = cr) && void 0 !== rr ? rr : tr()).basis
-    }
-
-    function Yr(rr, Wr) {
-      return rr.setChunkCap(Wr.chunkCap)
-    }
-  },
-  39791: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => nr,
-      g: () => Zr,
-      i: () => Xr,
-      k: () => gr
-    });
-    var mr = or(39532);
-    const xr = 216 * mr.c,
-      Vr = 92 * mr.b,
-      Zr = 64 * mr.c,
-      dr = 136 * mr.c,
-      Rr = 16 * mr.c;
-
-    function gr() {
-      var rr, Wr;
-      return null !== (rr = null === (Wr = performance.memory) || void 0 === Wr ? void 0 : Wr.Qp) && void 0 !== rr ? rr : null
-    }
-
-    function Xr(rr) {
-      return "floor" === rr ? dr : Zr
-    }
-    class nr {
-      constructor(rr, Wr) {
-        this.budgetBytes = rr, this.reads = Wr, this.estimate = null, this.shedAt = null
-      }
-      read(rr) {
-        var Wr;
-        const or = this.reads.storedChunks(),
-          mr = this.reads.gpuBytes(),
-          Zr = Math.max(null !== (Wr = this.reads.jsHeapBytes()) && void 0 !== Wr ? Wr : 0, this.reads.jsHeapFloorBytes),
-          dr = xr + rr + Zr + mr + or * Vr;
-        this.estimate = {
-          wasmBytes: rr,
-          jsHeapBytes: Zr,
-          gpuBytes: mr,
-          storedChunks: or,
-          totalBytes: dr
-        }
-      }
-      last() {
-        return this.estimate
-      }
-      takeShed() {
-        const {
-          estimate: rr,
-          budgetBytes: Wr,
-          shedAt: or
-        } = this;
-        return !(null === rr || null === Wr || rr.totalBytes < Wr || null !== or && rr.totalBytes < or + Rr) && (this.shedAt = rr.totalBytes, !0)
-      }
-      describe() {
-        const {
-          estimate: rr,
-          budgetBytes: Wr
-        } = this;
-        return null === rr ? null : `estimate ${(0,mr.e)(rr.totalBytes)} MiB of budget ${null===Wr?"none":(0,mr.e)(Wr)}: wasm ${(0,mr.e)(rr.wasmBytes)} js ${(0,mr.e)(rr.jsHeapBytes)} gpu ${(0,mr.e)(rr.gpuBytes)} chunks ${rr.storedChunks}`
-      }
-      snapshot() {
-        const {
-          estimate: rr,
-          budgetBytes: Wr
-        } = this;
-        return {
-          ...null === rr ? {} : {
-            footprintMiB: Number((0, mr.e)(rr.totalBytes)),
-            footprintJsMiB: Number((0, mr.e)(rr.jsHeapBytes)),
-            gpuMiB: Number((0, mr.e)(rr.gpuBytes)),
-            storedChunks: rr.storedChunks
+          return 1
+        }())) : (Xx.current = !1, Hx(!1), ax(null), Ax(1)))
+      })), (0, vx.useEffect)((() => () => {
+        (0, fx.o)(ux)
+      }), []), (0, vx.useEffect)((() => {
+        Ex ? (0, fx.p)(ux) : ((0, fx.o)(ux), Fx.current && (cx.gameBridge.send("setCameraZoom", Dx.current), Fx.current = !1))
+      }), [Ex]), (0, dx.t)("overlay", qx, Ix, Ex), (0, Gx.jsx)(Kx.d, {
+        className: "SleepingOverlay",
+        "data-camera-keeper": "",
+        in: Ex,
+        timeout: 300,
+        nodeRef: qx,
+        unmountOnExit: !0,
+        children: (0, Gx.jsx)("div", {
+          ref: qx,
+          onClick: xx => {
+            Ix() && xx.stopPropagation()
           },
-          footprintBudgetMiB: null === Wr ? -1 : Number((0, mr.e)(Wr))
+          children: (0, Gx.jsxs)("div", {
+            className: "SleepingOverlayBody",
+            children: [(0, Gx.jsx)("div", {
+              className: "SleepingOverlayPerkList",
+              children: ox.i.map((Ex => (0, Gx.jsxs)(Rx, {
+                restedEffect: Ex,
+                Fo: Zx,
+                setChosenRestedEffect: ax,
+                children: [(0, Gx.jsxs)("div", {
+                  className: "SleepingOverlayPerkTitle",
+                  children: [(0, Gx.jsx)(Tx.c, {
+                    text: [{
+                      icon: Ex
+                    }]
+                  }), ox.g[Ex].shortName]
+                }), (0, Gx.jsx)("div", {
+                  className: "SleepingOverlayPerkDescription",
+                  children: xx(ox.g[Ex].description, {
+                    time: ox.g[Ex].effectLevelDurations[tx] / 6e4
+                  })
+                })]
+              }, Ex)))
+            }), (0, Gx.jsxs)("div", {
+              className: "SleepingOverlayPerkBottom",
+              children: [(0, Gx.jsx)("div", {
+                className: "SleepingOverlayPerkBottomSide"
+              }), (0, Gx.jsxs)(px.f, {
+                className: "SleepingOverlayWakeUpButton",
+                onClick: xx => {
+                  nx ? Vx() : (Qx(!0), (0, Yx.eb)((() => {
+                    Qx(!1), wx(!0)
+                  }), !0)), xx.stopPropagation()
+                },
+                loading: bx,
+                children: [!nx && (0, Gx.jsxs)(Gx.Fragment, {
+                  children: [(0, Gx.jsx)(Sx.c, {
+                    name: "film"
+                  }), " ", xx("classicGame:watchAdToGetRestedPerk")]
+                }), nx && xx("classicGame:wakeUp")]
+              }), (0, Gx.jsxs)("div", {
+                className: "SleepingOverlayPerkBottomSide",
+                children: [(0, Gx.jsx)("div", {
+                  className: jx()("SleepingOverlayBedIcon", {
+                    SleepingOverlayBedIconActive: 1 === tx
+                  }),
+                  children: (0, Gx.jsx)(Tx.c, {
+                    text: [{
+                      icon: "Leaf Bed"
+                    }]
+                  })
+                }), (0, Gx.jsx)("div", {
+                  className: jx()("SleepingOverlayBedIcon", {
+                    SleepingOverlayBedIconActive: 2 === tx
+                  }),
+                  children: (0, Gx.jsx)(Tx.c, {
+                    text: [{
+                      icon: "Red Bed"
+                    }]
+                  })
+                }), (0, Gx.jsx)("div", {
+                  className: jx()("SleepingOverlayBedIcon", {
+                    SleepingOverlayBedIconActive: 3 === tx
+                  }),
+                  children: (0, Gx.jsx)(Tx.c, {
+                    text: [{
+                      icon: "Red Strongbed"
+                    }]
+                  })
+                })]
+              })]
+            })]
+          })
+        })
+      })
+    }
+    const Rx = (0, vx.memo)((function(xx) {
+      let {
+        children: Ex,
+        restedEffect: Hx,
+        Fo: Kx,
+        setChosenRestedEffect: rx
+      } = xx;
+      return Hx === Kx ? (0, Gx.jsx)(px.m, {
+        onClick: xx => {
+          xx.stopPropagation()
+        },
+        children: Ex
+      }) : (0, Gx.jsx)(px.i, {
+        onClick: xx => {
+          rx(Hx), xx.stopPropagation()
+        },
+        children: Ex
+      })
+    }))
+  },
+  42058: (xx, Ex, Hx) => {
+    Hx.r(Ex), Hx.d(Ex, {
+      startWasmPadGameplay: () => LE
+    });
+    var Kx = Hx(11579);
+    var rx = Hx(30),
+      vx = Hx(11469),
+      Bx = Hx(11483),
+      ox = Hx(10850),
+      fx = Hx(10876),
+      cx = Hx(10859),
+      Tx = Hx(10825);
+    class px {
+      constructor() {
+        this.fullTiltSinceMs = null
+      }
+      update(xx, Ex, Hx) {
+        const Kx = (0, Tx.k)(xx, Ex.lookDeadzone);
+        if (Math.hypot(Kx.x, Kx.y) < .9 || Math.abs(Kx.x) < Math.abs(Kx.y)) return this.fullTiltSinceMs = null, 1;
+        null === this.fullTiltSinceMs && (this.fullTiltSinceMs = Hx);
+        const rx = (vx = Ex.lookSensitivityX, Math.min(1, 100 / vx));
+        var vx;
+        return 1 + (1.6 - 1) * Math.max(0, Math.min(1, (Hx - this.fullTiltSinceMs - 250 * rx) / (200 * rx)))
+      }
+      reset() {
+        this.fullTiltSinceMs = null
+      }
+    }
+    const hx = (xx, Ex, Hx, Kx, rx) => {
+        let vx = 1;
+        return "boost" === Hx.lookCurve ? vx = xx.update(Ex, Hx, rx) : xx.reset(),
+          function(xx, Ex) {
+            let {
+              yawBoost: Hx = 1,
+              aiming: Kx = !1
+            } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+            const rx = (0, Tx.i)((0, Tx.k)(xx, Ex.lookDeadzone), Ex.lookCurve),
+              vx = 220 * Math.PI / 180,
+              Bx = Kx ? Ex.aimLookSensitivity / 100 : 1,
+              ox = Ex.lookSensitivityX / 100 * Bx,
+              fx = Ex.lookSensitivityY / 100 * Bx;
+            return {
+              yawRadPerSec: rx.x * vx * ox * Hx * (Ex.invertLookX ? -1 : 1),
+              pitchRadPerSec: rx.y * vx * .7 * fx * (Ex.invertLookY ? -1 : 1)
+            }
+          }(Ex, Hx, {
+            yawBoost: vx,
+            aiming: Kx
+          })
+      },
+      Px = (xx, Ex) => Ex ? {
+        move: xx.rightStick,
+        look: xx.leftStick
+      } : {
+        move: xx.leftStick,
+        look: xx.rightStick
+      };
+    var Zx = Hx(1513),
+      jx = Hx(6100),
+      Yx = Hx(40926),
+      Sx = Hx(2162),
+      dx = Hx(1388),
+      Gx = Hx(10887),
+      ux = Hx(11370),
+      ax = Hx(11499);
+    const Rx = {
+        emoteWheel: vx.d,
+        quickChatWheel: ux.b,
+        actionWheel: ax.m
+      },
+      tx = Object.keys(Rx),
+      Ax = "dead",
+      bx = xx => (0, Zx.n)().includes(xx),
+      Qx = [{
+        isOpen: vx.f,
+        openButton: () => (0, ox.j)("emoteWheel"),
+        aim: xx => {
+          rx.l.ap("emoteWheelPadAim", xx)
+        },
+        commit: xx => {
+          rx.l.ap("requestEmoteWheelPadCommit", xx)
+        },
+        close: () => {
+          rx.l.ap("requestEmoteWheelClose")
+        }
+      }, {
+        isOpen: ux.b,
+        openButton: () => (0, ox.j)("chat"),
+        aim: xx => {
+          rx.l.ap(ux.d, xx)
+        },
+        commit: xx => {
+          rx.l.ap(ux.i, xx)
+        },
+        close: () => {
+          rx.l.ap(ux.g)
+        },
+        keptOpenBy: [Ax]
+      }, {
+        isOpen: ax.m,
+        openButton: () => (0, ox.j)("actionButton"),
+        aim: xx => {
+          rx.l.ap(ax.b, xx)
+        },
+        commit: xx => {
+          rx.l.ap(ax.f, xx)
+        },
+        close: () => {
+          rx.l.ap(ax.d)
+        }
+      }],
+      nx = () => {
+        var xx;
+        return null !== (xx = Qx.find((xx => xx.isOpen()))) && void 0 !== xx ? xx : null
+      },
+      wx = xx => (0, ox.H)(xx.openButton()),
+      Dx = (xx, Ex) => !(0, Tx.E)(xx.frame.values, Ex);
+    var Fx = Hx(25),
+      Xx = Hx(452),
+      qx = Hx(1987),
+      gx = Hx(6111),
+      Vx = Hx(11360),
+      Ix = Hx(10879),
+      lx = Hx(1722),
+      yx = Hx(2111),
+      Ux = Hx(11310),
+      kx = Hx(11493),
+      Mx = Hx(2437),
+      Jx = Hx(11415),
+      ex = Hx(11406),
+      mx = Hx(11363);
+    class Lx {
+      constructor() {
+        this.lostAtMs = null
+      }
+      update(xx, Ex) {
+        return xx ? (this.lostAtMs = null, !1) : (this.lostAtMs ??= Ex, Ex - this.lostAtMs >= 250)
+      }
+      reset() {
+        this.lostAtMs = null
+      }
+    }
+    class Ox {
+      constructor(xx, Ex) {
+        this.press = xx, this.release = Ex, this.downAtMs = null, this.token = null, this.latched = !1
+      }
+      update(xx, Ex, Hx, Kx) {
+        if (xx && null === this.downAtMs) return this.downAtMs = Hx, this.latched = Kx, void(this.token = this.press(Kx));
+        null !== this.downAtMs && (this.latched ? xx && this.end() : !Ex && Hx - this.downAtMs >= 40 && this.end())
+      }
+      isLatched() {
+        return null !== this.downAtMs && this.latched
+      }
+      unlatch() {
+        this.latched = !1
+      }
+      cancel() {
+        null !== this.downAtMs && this.end()
+      }
+      end() {
+        const xx = this.token;
+        this.downAtMs = null, this.token = null, this.latched = !1, this.release(xx)
+      }
+    }
+    const Wx = {
+        kind: "specialAction",
+        action: "SpecialAction2"
+      },
+      ix = xx => {
+        let Ex = null;
+        const Hx = new mx.d,
+          Kx = () => {
+            Ex && (((xx, Ex, Hx) => {
+              switch (Hx.kind) {
+                case "reload":
+                  return void Ex.specialActionUp("SpecialAction1");
+                case "specialAction":
+                  return void Ex.specialActionUp(Hx.action);
+                case "customButton":
+                  return void Mx.gameBridge.send("pressCustomButton", {
+                    id: Hx.id,
+                    down: !1
+                  });
+                case "touchButton":
+                  xx.pressTouchButton(!1)
+              }
+            })(xx, Ex.bodies, Ex.action), Ex = null)
+          },
+          vx = (Hx, rx, vx, Bx) => {
+            Kx(), Ex = {
+              action: rx,
+              bodies: Hx,
+              heldBy: vx,
+              atMs: Bx
+            }, ((xx, Ex, Hx) => {
+              switch (Hx.kind) {
+                case "reload":
+                  return Ex.reloadGun(), void Ex.specialActionDown("SpecialAction1");
+                case "specialAction":
+                  return void Ex.specialActionDown(Hx.action);
+                case "customButton":
+                  return void Mx.gameBridge.send("pressCustomButton", {
+                    id: Hx.id,
+                    down: !0
+                  });
+                case "touchButton":
+                  xx.pressTouchButton(!0)
+              }
+            })(xx, Hx, rx)
+          };
+        return {
+          update: (Bx, cx, px, hx) => {
+            var Px;
+            const Zx = (0, Jx.h)(xx.contextActionInputs()),
+              jx = null !== (Px = Zx[0]) && void 0 !== Px ? Px : Wx;
+            (0, ex.d)((0, Jx.d)(jx) ? jx : null);
+            const Yx = (0, Jx.c)(Zx);
+            (0, ex.g)(Yx);
+            const Sx = (0, ox.j)("actionButton");
+            if (Yx) {
+              const xx = Hx.update(cx.wasPressed(Sx), cx.isHeld(Sx), px, hx);
+              "tap" === xx ? vx(Bx, jx, [Sx], px) : "hold" === xx && (fx.e.consumeButton(Sx), rx.l.ap(ax.h, Zx))
+            } else Hx.release(), cx.wasPressed(Sx) && vx(Bx, jx, [Sx], px);
+            Ex && px - Ex.atMs >= 40 && !Ex.heldBy.some((xx => (0, Tx.E)(cx.frame.values, xx))) && Kx()
+          },
+          pressPicked: (xx, Ex) => {
+            vx(xx, Ex, [(0, ox.j)("menuConfirm"), (0, ox.j)("actionButton")], performance.now())
+          },
+          release: () => {
+            Hx.release(), Kx(), (0, ex.d)(null), (0, ex.g)(!1)
+          }
+        }
+      };
+    var zx = Hx(10817);
+    var Nx = Hx(11428),
+      Cx = Hx(4058),
+      sx = Hx(10873),
+      xE = Hx(11573);
+    class EE {
+      constructor() {
+        this.regainPending = !1, this.regainedAtMs = -1 / 0, this.graceEndsMs = -1 / 0, this.ignoringHeld = !1
+      }
+      lostToPadScreen() {
+        this.regainPending = !0
+      }
+      filter(xx, Ex) {
+        this.regainPending && (this.regainPending = !1, this.regainedAtMs = Ex, this.graceEndsMs = Ex + 500);
+        const Hx = Ex < this.graceEndsMs;
+        return Hx && (xx.sneakPressed || xx.sneakTogglePressed) && (this.graceEndsMs = Math.min(this.regainedAtMs + 1e3, Math.max(this.graceEndsMs, Ex + 300))), xx.sneakHeld ? Hx && xx.sneakPressed && (this.ignoringHeld = !0) : this.ignoringHeld = !1, {
+          sneakHeld: xx.sneakHeld && !this.ignoringHeld,
+          sneakPressed: xx.sneakPressed && !this.ignoringHeld,
+          sneakTogglePressed: xx.sneakTogglePressed && !Hx
         }
       }
+    }
+    var HE = Hx(11560),
+      KE = Hx(11434),
+      rE = Hx(11437),
+      vE = Hx(11446);
+    class BE {
+      constructor(xx) {
+        this.bodies = xx, this.gesture = new mx.d, this.zoomBodies = null
+      }
+      update(xx, Ex, Hx, Kx, rx) {
+        if (!rx) return this.release(), xx.wasPressed(Ex);
+        if (null !== this.zoomBodies) return xx.isHeld(Ex) || this.endZoom(), !1;
+        const vx = this.gesture.update(xx.wasPressed(Ex), xx.isHeld(Ex), Hx, Kx);
+        return "hold" === vx && xx.isHeld(Ex) && (this.zoomBodies = this.bodies(), this.zoomBodies.zoom(!0)), "tap" === vx
+      }
+      release() {
+        this.gesture.release(), this.endZoom()
+      }
+      endZoom() {
+        var xx;
+        null === (xx = this.zoomBodies) || void 0 === xx || xx.zoom(!1), this.zoomBodies = null
+      }
+    }
+    var oE = Hx(11319),
+      fE = Hx(11380);
+    const cE = () => oE.b[(0, cx.g)().tapHoldTime].wheelMs,
+      TE = () => ((0, Vx.b)(), (0, fE.b)("controllerMenuKey")),
+      pE = (xx, Ex, Hx) => new Ox((Hx => {
+        const Kx = xx.bodies();
+        return {
+          bodies: Kx,
+          press: Ex(Kx, Hx)
+        }
+      }), (xx => {
+        let {
+          bodies: Ex,
+          press: Kx
+        } = xx;
+        Hx(Ex, Kx)
+      })),
+      hE = {
+        running: !1,
+        latchedAtMs: -1 / 0
+      },
+      PE = xx => {
+        const Ex = {
+          x: 0,
+          y: 0,
+          magnitude: 0,
+          headingOffset: 0,
+          jumpHeld: !1,
+          jumpPressed: !1,
+          running: !1,
+          sprintHeld: !1
+        };
+        let Hx = hE;
+        const vx = new EE,
+          Bx = rx.l.subscribe("appManagerUpdated|activeInputDevice", (Ex => {
+            xx.deviceChanged(Ex)
+          }));
+        let px = null,
+          hx = 0;
+        const Zx = () => {
+          px = null, (0, KE.f)(null)
+        };
+        let Qx = !1;
+        const nx = new Lx,
+          wx = xx.look,
+          Dx = new mx.d,
+          Vx = new mx.d,
+          Mx = ix(xx),
+          Jx = rx.l.subscribe(ax.j, (Ex => {
+            Mx.pressPicked(xx.bodies(), Ex)
+          })),
+          ex = pE(xx, ((xx, Ex) => xx.primaryFireDown(!Ex)), ((xx, Ex) => {
+            xx.primaryFireUp(Ex)
+          })),
+          Ox = pE(xx, (xx => xx.altFireDown()), ((xx, Ex) => {
+            xx.altFireUp(Ex)
+          }));
+        let Wx = !1,
+          fE = -1 / 0,
+          PE = !1,
+          ZE = !1;
+        const jE = (0, Ux.e)(Tx.Z),
+          YE = (0, Ux.e)(Tx.Z),
+          SE = new mx.d;
+        let dE = !1;
+        const GE = new BE((() => xx.bodies())),
+          uE = () => {
+            jE.reset(), YE.reset(), SE.release(), GE.release(), (0, vE.f)(!1), wx.release(), ex.cancel(), (0, rE.d)(!1), Ox.cancel(), Mx.release(), Dx.release(), Vx.release(), Zx()
+          },
+          aE = function() {
+            let Kx = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+            uE(), PE = !1, Kx || (Wx = !1, Hx = hE, Object.assign(Ex, {
+              x: 0,
+              y: 0,
+              magnitude: 0,
+              headingOffset: 0,
+              jumpHeld: !1,
+              jumpPressed: !1,
+              running: !1,
+              sprintHeld: !1
+            }), xx.stopMoving())
+          };
+        let RE = !1;
+        const tE = function(Kx, Bx, fx) {
+            let px = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+            if (!(0, lx.i)()) return void(RE || (RE = !0, Wx = !1, xx.stopMoving()));
+            RE = !1;
+            const hx = (0, cx.g)(),
+              Px = ((xx, Ex) => {
+                const Hx = (0, Tx.k)(xx, Ex),
+                  Kx = Math.min(1, Math.hypot(Hx.x, Hx.y));
+                return {
+                  magnitude: Kx,
+                  speed: Math.min(1, Kx / .8),
+                  headingOffset: 0 === Kx ? 0 : Math.atan2(Hx.x, -Hx.y),
+                  x: Hx.x,
+                  y: Hx.y
+                }
+              })(Bx, hx.moveDeadzone),
+              Zx = (0, ox.j)("sprint");
+            Hx = ((xx, Ex) => {
+              let {
+                sprintPressed: Hx,
+                magnitude: Kx,
+                autoSprint: rx,
+                nowMs: vx
+              } = Ex;
+              const Bx = Hx ? vx : xx.latchedAtMs,
+                ox = (xx => {
+                  let {
+                    running: Ex,
+                    magnitude: Hx,
+                    sprintPressed: Kx,
+                    autoSprint: rx
+                  } = xx;
+                  return !(Hx < .5) && (!!Kx || !!(rx && Hx >= .9) || Ex)
+                })({
+                  running: xx.running,
+                  magnitude: Kx,
+                  sprintPressed: vx - Bx <= 1e3,
+                  autoSprint: rx
+                });
+              return {
+                running: ox,
+                latchedAtMs: ox ? -1 / 0 : Bx
+              }
+            })(Hx, {
+              sprintPressed: Kx.wasPressed(Zx),
+              magnitude: Px.magnitude,
+              autoSprint: hx.autoSprint,
+              nowMs: fx
+            }), Ex.running = Hx.running, Ex.sprintHeld = Kx.isHeld(Zx), Ex.x = Px.x, Ex.y = Px.y, Ex.magnitude = Px.speed, Ex.headingOffset = Px.headingOffset, Px.magnitude > 0 && (!Wx || fx - fE >= 1e3) && (fE = fx, rx.l.ap("stickMoved")), Wx = Px.magnitude > 0;
+            const jx = (0, ox.j)("jump");
+            if (Ex.jumpHeld = Kx.isHeld(jx), Ex.jumpPressed = Kx.wasPressed(jx), Ex.jumpPressed && xx.bodies().jumpDown(), px) return void xx.move(Ex, null);
+            const Yx = (0, ox.j)("sneak"),
+              Sx = vx.filter({
+                sneakHeld: Kx.isHeld(Yx),
+                sneakPressed: Kx.wasPressed(Yx),
+                sneakTogglePressed: GE.update(Kx, (0, ox.j)("sneakToggle"), fx, cE(), xx.zoomAllowed())
+              }, fx);
+            xx.move(Ex, {
+              ...Sx,
+              mode: hx.sneakMode
+            })
+          },
+          AE = (xx, Ex) => {
+            const Hx = (0, ox.j)("chat");
+            if ("off" === (0, cx.g)().quickChat) return void(xx.wasPressed(Hx) && (fx.e.consumeButton(Hx), rx.l.ap(Nx.d)));
+            const Kx = Dx.update(xx.wasPressed(Hx), xx.isHeld(Hx), Ex, cE());
+            "tap" === Kx || "hold" === Kx && null === (0, yx.d)() ? rx.l.ap(Nx.d) : "hold" === Kx && (fx.e.consumeButton(Hx), rx.l.ap(ux.k))
+          },
+          bE = (Ex, Hx) => {
+            ((xx, Ex) => {
+              const Hx = (0, kx.d)(),
+                Kx = (0, ox.j)("emoteWheel");
+              if ("wheel" === (0, cx.g)().emoteButton) return xx.wasPressed(Kx) && (fx.e.consumeButton(Kx), rx.l.ap("requestEmoteWheelPadOpen", !0)), (0, kx.d)() !== Hx;
+              const vx = Vx.update(xx.wasPressed(Kx), xx.isHeld(Kx), Ex, cE());
+              return "tap" === vx ? rx.l.ap("requestEmoteRepeatLast") : "hold" === vx && (fx.e.consumeButton(Kx), rx.l.ap("requestEmoteWheelPadOpen", !1)), (0, kx.d)() !== Hx
+            })(Ex, Hx) || AE(Ex, Hx), Ex.wasPressed((0, ox.j)("inventory")) && (fx.e.consumeButton((0, ox.j)("inventory")), (0, qx.O)(TE(), "inventory", xx.hasFullInventory())), Ex.wasPressed((0, ox.j)("pause")) && (fx.e.consumeButton((0, ox.j)("pause")), (0, gx.d)() === Xx.l.SOCIAL ? (0, qx.M)(TE(), Xx.l.SOCIAL) : (0, qx.m)(TE())), Ex.wasPressed((0, ox.j)("leaderboard")) && !(0, jx.c)() && (fx.e.consumeButton((0, ox.j)("leaderboard")), ((xx, Ex) => {
+              if ("shop" === (0, sx.b)()) return rx.l.ap(xE.m), void(0, qx.M)(xx, Xx.l.SHOP, !0);
+              (0, qx.Q)(xx, Ex, (0, Cx.w)())
+            })(TE(), xx.hasLobbyTab()))
+          },
+          QE = (Ex, Hx) => {
+            const Kx = xx.bodies();
+            ((Ex, Hx) => {
+              const Kx = (0, ox.j)("attack"),
+                rx = Ex.wasPressed(Kx);
+              rx && !ex.isLatched() && (Qx = xx.targetsBlock()), ex.update(rx, Ex.isHeld(Kx), Hx, "toggle" === (0, cx.g)().attackMode), ex.isLatched() && Qx ? nx.update(xx.targetsBlock(), Hx) && ex.unlatch() : nx.reset(), (0, rE.d)(ex.isLatched())
+            })(Ex, Hx), Ox.update(Ex.wasPressed((0, ox.j)("use")), Ex.isHeld((0, ox.j)("use")), Hx, !1), jE.update(Ex.isHeld((0, ox.j)("hotbarPrevious")), Hx) && xx.scrollHotbar(-1), YE.update(Ex.isHeld((0, ox.j)("hotbarNext")), Hx) && xx.scrollHotbar(1), ((Ex, Hx, Kx) => {
+              const rx = (0, ox.j)("perspective"),
+                vx = (0, ox.j)("pickBlock"),
+                Bx = xx.pickBlockAllowed();
+              (0, vE.f)(Bx && !dE && xx.targetsBlock());
+              const fx = () => {
+                Hx.pickBlock() && (dE = !0, (0, vE.f)(!1))
+              };
+              if (!Bx || vx !== rx) return SE.release(), Ex.wasPressed(rx) && Hx.swapCameraZoom(), void(Bx && Ex.wasPressed(vx) && fx());
+              const cx = SE.update(Ex.wasPressed(vx), Ex.isHeld(vx), Kx, cE());
+              "tap" === cx ? fx() : "hold" === cx && Hx.swapCameraZoom()
+            })(Ex, Kx, Hx), ((Ex, Hx, Kx) => {
+              const rx = (0, ox.j)("drop");
+              if (Ex.wasPressed(rx)) {
+                Hx.dropItem(!1);
+                const xx = (0, cx.g)();
+                "off" !== xx.buttonRepeat && (px = Kx, hx = oE.b[xx.tapHoldTime].dropStackMs, (0, KE.f)(hx))
+              }
+              null !== px && (!Ex.isHeld(rx) || xx.selectedSlotEmpty() ? Zx() : Kx - px >= hx && (Zx(), Hx.dropItem(!0)))
+            })(Ex, Kx, Hx), Mx.update(Kx, Ex, Hx, cE()), bE(Ex, Hx)
+          },
+          nE = fx.e.register({
+            name: "gameplay",
+            isActive: () => {
+              const Ex = Wx && "keyboardMouse" === Fx.d.get("activeInputDevice") && !(0, Ix.C)(),
+                Hx = (0, Ix.l)() ? [Ax] : [];
+              return ((0, Ix.l)() || Ex) && (0, Gx.h)(Hx) && xx.hasPlayer()
+            },
+            onFrame: xx => {
+              const Ex = performance.now(),
+                Hx = (0, cx.g)(),
+                rx = ((xx, Ex) => Ex ? {
+                  ...xx,
+                  isHeld: Hx => Hx !== Ex && xx.isHeld(Hx),
+                  wasPressed: Hx => Hx !== Ex && xx.wasPressed(Hx),
+                  wasReleased: Hx => Hx !== Ex && xx.wasReleased(Hx),
+                  value: Hx => Hx === Ex ? 0 : xx.value(Hx)
+                } : xx)(xx, ((xx, Ex, Hx) => Hx && xx.gyroAiming && "button" === xx.gyroActivation && xx.gyroButton !== Ex ? xx.gyroButton : null)(Hx, (0, ox.j)("pause"), (0, Kx.c)().isSupported())),
+                Bx = Px(rx, Hx.swapSticks);
+              return (0, Ix.l)() ? (PE = !1, (0, Gx.h)() ? (ZE = !1, wx.update(Bx.look, Hx, rx.isHeld((0, ox.j)("use"))), tE(rx, Bx.move, Ex), void QE(rx, Ex)) : (ZE || (ZE = !0, vx.lostToPadScreen(), aE()), void AE(rx, Ex))) : (PE || (uE(), PE = !0), void tE(rx, Bx.move, Ex))
+            },
+            onDeactivate: xx => {
+              (0, Ix.l)() && vx.lostToPadScreen(), aE(xx)
+            },
+            onPeekFrame: Ex => {
+              (0, Ix.l)() && (0, Gx.h)(tx) && xx.hasPlayer() ? tE(Ex, Px(Ex, (0, cx.g)().swapSticks).move, performance.now(), !0) : aE()
+            }
+          }),
+          wE = (xx => {
+            const Ex = [(0, Gx.n)(Ax, (() => xx.hasPlayer() && xx.isPlayerDead())), (0, Gx.n)("sleeping", (() => bx(Yx.i))), (0, Gx.n)("turnstile", (() => bx(dx.j))), (0, Gx.n)("videoAd", Sx.f), (0, Gx.n)("replay", (() => (0, jx.c)() || xx.isReplayMode())), (0, Gx.n)("freeCamera", (() => xx.isFreeCameraOn())), ...Object.entries(Rx).map((xx => {
+              let [Ex, Hx] = xx;
+              return (0, Gx.n)(Ex, Hx)
+            }))];
+            return () => {
+              for (const xx of Ex) xx()
+            }
+          })(xx),
+          DE = (() => {
+            const xx = rx.l.subscribe(zx.e, (xx => {
+              !xx && (0, Ix.l)() && "inGame" === Fx.d.get("gameState") && rx.l.ap("showBottomMessage", {
+                message: [{
+                  translationKey: "controller:disconnected"
+                }],
+                timeoutLength: 3e3,
+                type: "Warning"
+              })
+            }));
+            return () => {
+              rx.l.unsubscribe(xx)
+            }
+          })();
+        return () => {
+          aE(), xx.uninstall(), (0, HE.e)(!1), (0, vE.f)(!1), rx.l.unsubscribe(Bx), rx.l.unsubscribe(Jx), nE(), wE(), DE(), wx.uninstall()
+        }
+      };
+    var ZE = Hx(2460),
+      jE = Hx(42067),
+      YE = Hx(7158),
+      SE = Hx(7143),
+      dE = Hx(42071),
+      GE = Hx(40091),
+      uE = Hx(7162),
+      aE = Hx(42144),
+      RE = Hx(4003),
+      tE = Hx(42146);
+    const AE = xx => {
+        const Ex = uE.e.indexOf(xx);
+        if (Ex < 0) throw new Error(`No core action "${xx}"`);
+        return Ex
+      },
+      bE = AE("primary-fire"),
+      QE = AE("alt-fire"),
+      nE = AE("mid-fire"),
+      wE = AE("jump"),
+      DE = AE("ReloadGun"),
+      FE = AE("SwapCameraZoom"),
+      XE = AE("Zoom"),
+      qE = AE("TouchAction1"),
+      gE = {
+        SpecialAction1: AE("SpecialAction1"),
+        SpecialAction2: AE("SpecialAction2")
+      },
+      VE = (xx, Ex) => {
+        (0, RE.q)(YE.L.PadAction, xx, 0, 0, (0, RE.o)(Ex, performance.now()))
+      },
+      IE = xx => {
+        VE(xx, jE.kd.Down)
+      },
+      lE = xx => {
+        VE(xx, 0)
+      },
+      yE = xx => {
+        IE(xx), lE(xx)
+      },
+      UE = () => {
+        const xx = (0, GE.i)();
+        return null !== xx && void 0 !== xx && xx.isCoreRunning ? xx : null
+      },
+      kE = xx => jE.y.playerFlags(xx.api.apiView, 0),
+      ME = xx => null !== xx && jE.y.targetBlockId(xx.api.apiView, 0) !== jE.Xc,
+      JE = () => {
+        const xx = (0, Kx.c)(),
+          Ex = new px;
+        let Hx = !1;
+        const rx = (xx, Ex) => {
+            (0, RE.q)(YE.L.PadLook, jE.sd.Rate, xx, Ex, 0)
+          },
+          vx = () => {
+            Hx = !1, Ex.reset(), rx(0, 0)
+          };
+        return {
+          update: (Kx, vx, Bx) => {
+            Hx || (xx.discardPending(), Hx = !0);
+            const ox = hx(Ex, Kx, vx, Bx, performance.now());
+            rx(ox.yawRadPerSec, ox.pitchRadPerSec);
+            const fx = xx.drainLookDelta();
+            0 === fx.Sy && 0 === fx.Fy || (0, RE.q)(YE.L.PadLook, jE.sd.Gyro, fx.Sy, fx.Fy, 0)
+          },
+          release: vx,
+          uninstall: vx
+        }
+      },
+      eE = () => {
+        const xx = UE();
+        return null !== xx && 0 !== (kE(xx) & jE.xd.PadSneakToggled)
+      },
+      mE = () => {
+        const xx = (xx => {
+          const Ex = xx => function() {
+            return (0, aE.d)(), xx(...arguments)
+          };
+          return {
+            primaryFireDown: Ex((xx => (VE(bE, jE.kd.Down | (xx ? jE.kd.Repeat : 0)), 0))),
+            primaryFireUp: Ex((() => {
+              lE(bE)
+            })),
+            altFireDown: Ex((() => (IE(QE), 0))),
+            altFireUp: Ex((() => {
+              lE(QE)
+            })),
+            jumpDown: Ex((() => {
+              yE(wE)
+            })),
+            specialActionDown: Ex((xx => {
+              IE(gE[xx])
+            })),
+            specialActionUp: Ex((xx => {
+              lE(gE[xx])
+            })),
+            reloadGun: Ex((() => {
+              yE(DE)
+            })),
+            dropItem: Ex((xx => {
+              VE(jE.od.Drop, jE.kd.Down | (xx ? jE.kd.Stack : 0))
+            })),
+            swapCameraZoom: Ex((() => {
+              yE(FE)
+            })),
+            zoom: Ex((xx => {
+              xx ? IE(XE) : lE(XE)
+            })),
+            pickBlock: Ex((() => (yE(nE), ME(xx()))))
+          }
+        })(UE);
+        let Ex = !1,
+          Hx = null;
+        const Kx = () => {
+          var xx;
+          null === (xx = Hx) || void 0 === xx || xx(), Hx = null
+        };
+        return {
+          bodies: () => xx,
+          look: JE(),
+          move: (xx, Hx) => {
+            var rx;
+            Kx();
+            const {
+              bits: vx,
+              flips: Bx
+            } = (xx => {
+              if (null === xx) return {
+                bits: jE.rd.Peek,
+                flips: 0
+              };
+              const Ex = xx.sneakHeld ? jE.rd.SneakHeld : 0;
+              return "hold" === xx.mode ? {
+                bits: Ex | jE.rd.SneakHoldMode,
+                flips: xx.sneakTogglePressed ? 1 : 0
+              } : {
+                bits: Ex,
+                flips: xx.sneakPressed || xx.sneakTogglePressed ? 1 : 0
+              }
+            })(Hx);
+            null !== (rx = UE()) && void 0 !== rx && rx.padMove(xx.x, xx.y, xx.magnitude, xx.headingOffset, (xx => jE.rd.Active | (xx.jumpHeld ? jE.rd.JumpHeld : 0) | (xx.jumpPressed ? jE.rd.JumpPressed : 0) | (xx.running ? jE.rd.Running : 0) | (xx.sprintHeld ? jE.rd.SprintHeld : 0))(xx) | vx, Bx) && (Ex = !0), (0, HE.e)(eE())
+          },
+          stopMoving: () => {
+            var xx;
+            Ex && (Ex = !(null !== (xx = UE()) && void 0 !== xx && xx.padMove(0, 0, 0, 0, 0, 0)), Kx(), Hx = (0, SE.z)((() => {
+              Kx(), (0, HE.e)(eE())
+            })))
+          },
+          uninstall: Kx,
+          deviceChanged: xx => {
+            var Hx;
+            "touch" === xx ? ((0, HE.e)(!1), null !== (Hx = UE()) && void 0 !== Hx && Hx.padMove(0, 0, 0, 0, jE.rd.EndToggle, 0) && (Ex = !1)) : "gamepad" === xx && (0, HE.e)(eE())
+          },
+          hasPlayer: () => null !== UE(),
+          isPlayerDead: () => {
+            var xx;
+            return !1 === (null === (xx = UE()) || void 0 === xx ? void 0 : xx.localPlayerAlive())
+          },
+          isReplayMode: () => {
+            const xx = UE();
+            return null !== xx && 0 !== (kE(xx) & jE.xd.Replay)
+          },
+          isFreeCameraOn: () => {
+            const xx = UE();
+            return null !== xx && 0 !== (kE(xx) & jE.xd.FreeCam)
+          },
+          targetsBlock: () => ME(UE()),
+          selectedSlotEmpty: () => {
+            var xx;
+            return !(null !== (xx = UE()) && void 0 !== xx && xx.items.held())
+          },
+          pickBlockAllowed: () => !!ZE.d.get("creative") && !!ZE.d.get("canPickBlocks"),
+          zoomAllowed: () => !!ZE.d.get("canUseZoomKey"),
+          scrollHotbar: xx => {
+            VE(jE.od.Hotbar, jE.kd.Down | (xx > 0 ? jE.kd.Next : 0))
+          },
+          hasFullInventory: dE.k,
+          hasLobbyTab: () => (0, tE.e)({
+            lobbyLeaderboardInfo: ZE.d.get("lobbyLeaderboardInfo"),
+            lobbyManage: ZE.d.get("lobbyManage")
+          }),
+          contextActionInputs: () => {
+            var xx, Ex, Hx, Kx;
+            const rx = UE();
+            return {
+              holdingGun: !1 !== (null === rx || void 0 === rx ? void 0 : rx.localPlayerAlive()) && "Gun" === (null === rx || void 0 === rx || null === (xx = rx.items.held()) || void 0 === xx || null === (Ex = xx.typeObj) || void 0 === Ex ? void 0 : Ex.type),
+              customButtons: null !== (Hx = ZE.d.get("customButtons")) && void 0 !== Hx ? Hx : null,
+              touchscreenActionButton: null !== (Kx = ZE.d.get("touchscreenActionButton")) && void 0 !== Kx ? Kx : null
+            }
+          },
+          pressTouchButton: xx => {
+            xx ? IE(qE) : lE(qE)
+          }
+        }
+      },
+      LE = () => {
+        const xx = PE(mE()),
+          Ex = (() => {
+            let xx = null,
+              Ex = !1,
+              Hx = !1;
+            return fx.e.register({
+              name: "wheel",
+              isActive: () => null !== nx(),
+              peek: () => {
+                const xx = nx();
+                return xx && wx(xx) ? null : {
+                  over: "gameplay",
+                  stick: (0, cx.g)().swapSticks ? "right" : "left"
+                }
+              },
+              onFrame: Kx => {
+                var rx;
+                const vx = nx();
+                if (!vx) return;
+                if (null !== (0, Gx.d)([...tx, ...null !== (rx = vx.keptOpenBy) && void 0 !== rx ? rx : []])) return void vx.close();
+                const Tx = vx.openButton(),
+                  px = Px(Kx.frame, (0, cx.g)().swapSticks),
+                  hx = wx(vx) ? px.move : px.look;
+                xx !== vx ? (xx = vx, Ex = !Dx(Kx, Tx) || Math.hypot(hx.x, hx.y) >= Bx.F, Hx = !1) : Hx && (Hx = !1, Dx(Kx, Tx) && (Ex = !1)), vx.aim(hx);
+                const Zx = (0, ox.j)("menuConfirm"),
+                  jx = (0, ox.j)("menuBack");
+                return Kx.wasPressed(jx) ? (fx.e.consumeButton(jx), void vx.close()) : Kx.wasPressed(Zx) || Kx.wasPressed(Tx) ? (fx.e.consumeButton(Zx), fx.e.consumeButton(Tx), void vx.commit(!1)) : void(Ex && Dx(Kx, Tx) && (Ex = !1, vx.commit(!0)))
+              },
+              onDeactivate: () => {
+                Hx = null !== xx && nx() === xx, Hx || (xx = null, Ex = !1)
+              }
+            })
+          })(),
+          Hx = null;
+        return () => {
+          xx(), Ex(), null === Hx || void 0 === Hx || Hx()
+        }
+      }
+  },
+  42092: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      d: () => cx,
+      g: () => fx,
+      k: () => ox
+    });
+    var Kx = Hx(1460),
+      rx = Hx(42067);
+    const vx = new TextDecoder,
+      Bx = new TextEncoder;
+
+    function ox(xx, Ex) {
+      const Hx = xx.queries.entityName(Ex);
+      if (Hx === rx.Ec) return;
+      const Bx = xx.memoryData(xx.scratch(), 4 + Hx, 4, "entity_name's answer");
+      if (!Bx) return;
+      const ox = Bx.getUint32(0, !0),
+        fx = vx.decode(new Uint8Array(Bx.buffer, Bx.byteOffset + 4, Hx));
+      return (0, Kx.d)(fx, !1, ox === rx.Hd ? null : ox)
+    }
+
+    function fx(xx, Ex, Hx) {
+      const Kx = Bx.encode(Hx);
+      if (Kx.length > rx.zb) return !1;
+      const vx = xx.memoryView(Uint8Array, xx.scratch(), Kx.length, "has_effect's name");
+      return !!vx && (vx.set(Kx), 1 === xx.queries.hasEffect(Ex, Kx.length))
+    }
+
+    function cx(xx, Ex, Hx, Kx) {
+      const Bx = xx.queries.blockData(Ex, Hx, Kx);
+      if (Bx === rx.Ec) return;
+      const ox = xx.memoryView(Uint8Array, xx.scratch(), Bx, "block_data's answer");
+      return ox ? JSON.parse(vx.decode(ox)) : void 0
     }
   },
-  39798: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => ar,
-      i: () => Lr,
-      j: () => Dr,
-      m: () => Qr,
-      r: () => Sr
+  42144: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      d: () => Bx,
+      f: () => vx,
+      g: () => rx
     });
-    var mr = or(39532),
-      xr = or(39786);
-    const Vr = 64 * mr.b,
-      Zr = 40 * mr.c,
-      dr = 36 * mr.c,
-      Rr = 20 * mr.c,
-      gr = 2 * mr.c,
-      Xr = 5 * mr.c;
+    let Kx = null;
 
-    function nr(rr) {
-      return "footprint" !== rr && "gcPressure" !== rr
+    function rx(xx) {
+      Kx = xx
     }
 
-    function Sr(rr) {
-      return nr(rr) ? "wasm memory was refused" : "gcPressure" === rr ? "the page's full GCs ran high" : "the tab's footprint reached its budget"
+    function vx(xx) {
+      Kx === xx && (Kx = null)
     }
-    const Er = 2 * mr.c,
-      Br = 4 * mr.c,
-      Nr = 35 * mr.c + Er + Br,
-      Ur = 6.5 * mr.c,
-      zr = 132.5 * mr.b;
 
-    function Dr(rr) {
-      const Wr = Ur + (0, xr.p)(rr) + rr * zr;
-      return Math.ceil((2 * Nr + Wr) / Vr) * Vr
+    function Bx() {
+      var xx;
+      null === (xx = Kx) || void 0 === xx || xx()
     }
-    Dr(xr.b), mr.c, mr.c, mr.c;
-    const pr = {
-        targetBytes: Zr,
-        leastBytes: Rr
-      },
-      Kr = {
-        targetBytes: dr,
-        leastBytes: Rr
-      };
-
-    function Lr(rr) {
-      return rr >= xr.b ? pr : Kr
-    }
-    const lr = 2 * Vr;
-
-    function Qr(rr, Wr, or) {
-      return rr + Wr + lr > or
-    }
-    const Fr = {
-      now: () => performance.now(),
-      requestIdle: "function" === typeof requestIdleCallback ? rr => {
-        requestIdleCallback(rr)
-      } : null
+  },
+  42079: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      $: () => Zx,
+      B: () => Vx,
+      D: () => nx,
+      F: () => bx,
+      G: () => tx,
+      J: () => Dx,
+      N: () => ux,
+      P: () => ax,
+      T: () => Yx,
+      V: () => Qx,
+      Z: () => Xx,
+      cb: () => Ix,
+      d: () => rx,
+      eb: () => dx,
+      h: () => gx,
+      hb: () => Sx,
+      k: () => qx,
+      kb: () => Gx,
+      lb: () => Rx,
+      m: () => Fx,
+      o: () => Px,
+      s: () => jx,
+      w: () => wx,
+      z: () => Ax
+    });
+    var Kx = Hx(3688);
+    const rx = {
+      Chat: 49,
+      UiRequestResponded: 91,
+      CodeCollab: 89,
+      SetCustomLobbyBlock: 60,
+      UpdateBook: 56,
+      UpdateBoard: 33,
+      UpdateMyCosmetic: 45,
+      PlayEmote: 90,
+      ReqDiscordReportKey: 9,
+      UserReport: 11,
+      LobbyReport: 12,
+      CustomGameReport: 13,
+      IgnoreUser: 34,
+      ShopMenuChanged: 26,
+      GeneralCookieSet: 72,
+      CompleteTask: 69,
+      OpenIronChest: 80,
+      ChangeIronChestPasskey: 81,
+      StopSleeping: 78,
+      AnalyticsUpdate: 3,
+      AchievementRequest: 97,
+      GameCodeMessage: 98,
+      UiRequestResp: 15,
+      QteResponse: 16,
+      ItemBought: 25,
+      LeaderboardRequest: 40,
+      UpdateNameTag: 53,
+      LobbyManage: 96
     };
-    class ar {
-      constructor(rr, Wr, or) {
-        let mr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Fr;
-        this.memory = rr, this.readPeakStoredChunks = Wr, this.onError = or, this.clock = mr, this.pendingSince = null, this.stepsRefused = !1, this.stepsHeldUntil = null, this.shedding = null, this.sheds = 0, this.gcSheds = 0, this.shedCap = null, this.stopped = !1, this.statsAt = -1 / 0, this.main = null, this.peakStoredChunks = 0, this.workers = new Map, this.replacedRefusals = {
-          reserves: 0,
-          allocations: 0
-        }, this.joinReserveTaken = null, this.ceilingBytes = null, this.ballastCheckAt = -1 / 0, this.ballastPeakBytes = 0, this.distanceInUse = null, this.footprint = null, this.gcPressure = null
-      }
-      setShed(rr, Wr, or) {
-        this.shedding = {
-          shed: rr,
-          Cn: Wr,
-          readDistanceInUse: or
-        }
-      }
-      shedDistanceInUse() {
-        return this.distanceInUse
-      }
-      setFootprint(rr) {
-        this.footprint = rr
-      }
-      setGcPressure(rr) {
-        this.gcPressure = {
-          highEpisode: rr,
-          shedEpisode: null,
-          nextAt: null
-        }
-      }
-      setCeiling(rr) {
-        this.ceilingBytes = rr, this.call((() => {
-          this.memory.setCeiling(rr)
-        }), void 0)
-      }
-      ceilingMayRefuse(rr, Wr) {
-        var or;
-        return Qr(this.memory.memoryBytes(), rr, null !== (or = this.ceilingBytes) && void 0 !== or ? or : Wr)
-      }
-      reserveAtJoin(rr) {
-        let {
-          targetBytes: Wr,
-          leastBytes: or
-        } = rr;
-        const mr = this.memory.memoryBytes(),
-          xr = mr + or,
-          Vr = Math.max(Wr + (this.ballastOn() ? Xr : 0), xr),
-          Zr = this.call((() => this.memory.reserveUpFront(Vr) ? "target" : Vr > xr && this.memory.reserveUpFront(xr) ? "least" : "none"), "none");
-        if (this.stopped) return !1;
-        if ("target" !== Zr) {
-          const rr = "least" === Zr ? `took ${xr} bytes instead` : "frames grow it in steps";
-          console.warn(`[bloxd-wasm-client] wasm memory: the join's reserve to ${Vr} bytes was refused at ${mr} bytes; ${rr}`)
-        }
-        return this.joinReserveTaken = Zr, this.takePressure(), this.takeBallast(this.clock.now()), this.refreshStats(), "target" !== Zr && this.shedFor("joinReserve"), "none" !== Zr
-      }
-      afterFrame() {
-        if (this.stopped) return;
-        const rr = this.clock.now(),
-          Wr = null !== this.stepsHeldUntil && rr >= this.stepsHeldUntil;
-        if (Wr && (this.stepsHeldUntil = null), this.takePressure() && null === this.stepsHeldUntil && !this.stepsRefused && this.shedFor("allocation"), this.stopped) return;
-        if (null === this.stepsHeldUntil && rr >= this.ballastCheckAt && (this.takeBallast(rr), this.stopped)) return;
-        const or = this.stepsRefused || null !== this.stepsHeldUntil ? "none" : this.call((() => this.memory.lowWater()), "none"),
-          mr = Wr && "now" === or ? "none" : or,
-          {
-            requestIdle: xr
-          } = this.clock;
-        "now" === mr || null !== this.pendingSince && rr - this.pendingSince >= 500 ? this.step() : "idle" === mr && null === this.pendingSince && (null === xr ? this.step() : (this.pendingSince = rr, xr((() => {
-          null !== this.pendingSince && this.step()
-        })))), rr - this.statsAt >= 1e3 && (this.statsAt = rr, this.refreshStats(), this.checkFootprint(), this.checkGcPressure(rr))
-      }
-      refreshStats() {
-        this.call((() => {
-          var rr, Wr;
-          (this.main = this.memory.stats(), this.peakStoredChunks = this.readPeakStoredChunks(), this.sheds > 0 && null !== this.shedding) && (this.distanceInUse = null !== (Wr = this.shedding.readDistanceInUse()) && void 0 !== Wr ? Wr : this.distanceInUse);
-          null === (rr = this.footprint) || void 0 === rr || rr.read(this.memory.memoryBytes() + this.workersMemoryBytes())
-        }), void 0)
-      }
-      stop() {
-        this.stopped = !0, this.pendingSince = null
-      }
-      noteMeshWorker(rr, Wr) {
-        this.noteWorker(`Mesh${rr}`, Wr)
-      }
-      meshWorkerGone(rr) {
-        this.workerGone(`Mesh${rr}`)
-      }
-      noteWorldgen(rr) {
-        this.noteWorker("Worldgen", rr)
-      }
-      worldgenGone() {
-        this.workerGone("Worldgen")
-      }
-      noteWorker(rr, Wr) {
-        const or = this.workers.get(rr);
-        null !== or && void 0 !== or && or.gone && (this.replacedRefusals.reserves += or.stats.reservesRefused, this.replacedRefusals.allocations += or.stats.allocationsRefused), this.workers.set(rr, {
-          stats: Wr,
-          gone: !1
-        })
-      }
-      workerGone(rr) {
-        const Wr = this.workers.get(rr);
-        Wr && (Wr.gone = !0)
-      }
-      details() {
-        var rr, Wr;
-        const or = this.memory.memoryBytes(),
-          xr = {
-            wasmMemoryNow: `${(0,mr.e)(or)} MiB`,
-            wasmMemoryMiB: String(Math.floor(or / mr.c))
-          };
-        null !== this.joinReserveTaken && (xr.wasmMemoryJoinReserve = this.joinReserveTaken), this.sheds > 0 && (xr.wasmMemoryShed = `${this.sheds}, chunk cap ${this.shedCap}`);
-        const Vr = this.main;
-        if (Vr) {
-          xr.wasmMemoryMain = Cr(Vr);
-          const rr = Math.max(0, Vr.peakLiveBytes - this.ballastPeakBytes),
-            Wr = 0 === this.peakStoredChunks ? "-" : (rr / this.peakStoredChunks / mr.b).toFixed(1);
-          xr.wasmMemoryChunks = `peak stored ${this.peakStoredChunks}, peak live per stored chunk ${Wr} KiB`
-        }
-        for (const [mr, {
-            stats: dr,
-            gone: Rr
-          }] of this.workers) xr[`wasmMemory${mr}`] = Cr(dr) + (Rr ? " (gone)" : "");
-        const Zr = null !== (rr = null === (Wr = this.footprint) || void 0 === Wr ? void 0 : Wr.describe()) && void 0 !== rr ? rr : null;
-        return null !== Zr && (xr.wasmMemoryFootprint = Zr), xr
-      }
-      pageKillSnapshot() {
-        var rr, Wr, or, xr, Vr;
-        let Zr = (null !== (rr = null === (Wr = this.main) || void 0 === Wr ? void 0 : Wr.reservesRefused) && void 0 !== rr ? rr : 0) + this.replacedRefusals.reserves,
-          dr = (null !== (or = null === (xr = this.main) || void 0 === xr ? void 0 : xr.allocationsRefused) && void 0 !== or ? or : 0) + this.replacedRefusals.allocations;
-        for (const {
-            stats: mr
-          }
-          of this.workers.values()) Zr += mr.reservesRefused, dr += mr.allocationsRefused;
-        return {
-          wasmMainMiB: Number((0, mr.e)(this.memory.memoryBytes())),
-          wasmWorkersMiB: Number((0, mr.e)(this.workersMemoryBytes())),
-          peakStoredChunks: this.peakStoredChunks,
-          refusedReserves: Zr,
-          refusedAllocations: dr,
-          sheds: this.sheds,
-          ...null === (Vr = this.footprint) || void 0 === Vr ? void 0 : Vr.snapshot()
-        }
-      }
-      workersMemoryBytes() {
-        let rr = 0;
-        for (const {
-            stats: Wr,
-            gone: or
-          }
-          of this.workers.values()) rr += or ? 0 : Wr.memoryBytes;
-        return rr
-      }
-      checkFootprint() {
-        null === this.footprint || null === this.shedding || this.stepsRefused || null !== this.stepsHeldUntil || this.footprint.takeShed() && this.shedFor("footprint")
-      }
-      checkGcPressure(rr) {
-        const Wr = this.gcPressure;
-        if (null === Wr) return;
-        if (null !== Wr.nextAt || "undefined" !== typeof document && document.hidden || (Wr.nextAt = rr + 6e4), null === Wr.nextAt || rr < Wr.nextAt) return;
-        if (this.stopped || null === this.shedding || this.stepsRefused || null !== this.stepsHeldUntil) return;
-        const or = Wr.highEpisode();
-        null !== or && or !== Wr.shedEpisode && (Wr.shedEpisode = or, Wr.nextAt = rr + 3e4, this.shedFor("gcPressure"))
-      }
-      step() {
-        this.pendingSince = null, this.call((() => this.memory.reserveAhead(gr)), !0) || (null === this.shedding ? this.stopSteps("a step ahead was refused (the ceiling, or the browser)") : this.shedFor("step"))
-      }
-      ballastOn() {
-        return null !== this.shedding
-      }
-      takeBallast(rr) {
-        if (!this.ballastOn() || null === this.joinReserveTaken) return;
-        this.ballastCheckAt = rr + 1e3;
-        const Wr = this.call((() => this.memory.takeBallast()), 0);
-        this.ballastPeakBytes = Math.max(this.ballastPeakBytes, Wr)
-      }
-      takePressure() {
-        return this.ballastOn() && this.call((() => this.memory.takePressure()), !1)
-      }
-      stopSteps(rr) {
-        this.stepsRefused = !0, console.warn(`[bloxd-wasm-client] wasm memory: ${rr}: frames grow on demand from here`)
-      }
-      shedFor(rr) {
-        const {
-          shedding: Wr
-        } = this;
-        if (null === Wr) return;
-        this.pendingSince = null;
-        const or = this.call((() => Wr.shed(rr)), null);
-        if (this.stopped) return;
-        if (null === or) return void(nr(rr) && this.stopSteps("nothing is left to shed"));
-        this.sheds++, this.shedCap = or, this.stepsHeldUntil = this.clock.now() + 5e3, this.refreshStats();
-        const mr = "gcPressure" === rr ? ++this.gcSheds : this.sheds - this.gcSheds;
-        Wr.Cn(rr, mr, this.details())
-      }
-      call(rr, Wr) {
-        if (this.stopped) return Wr;
-        try {
-          return rr()
-        } catch (or) {
-          return this.stop(), this.onError(or), Wr
-        }
-      }
+
+    function vx(xx, Ex) {
+      return !ArrayBuffer.isView(xx) || xx instanceof DataView ? Array.isArray(xx) ? xx.map((xx => Ex(xx))) : xx : Array.from(xx, (xx => Ex(xx)))
     }
 
-    function Cr(rr) {
-      const Wr = (rr, Wr) => `${rr}/${(0,mr.e)(Wr)}`;
-      return `memory ${(0,mr.e)(rr.memoryBytes)} live ${(0,mr.e)(rr.liveBytes)} peak ${(0,mr.e)(rr.peakLiveBytes)} unused ${(0,mr.e)(rr.unusedBytes)} ceiling ${(0,mr.e)(rr.ceilingBytes)} MiB; grows upFront ${Wr(rr.grows.upFront,rr.grownBytes.upFront)} ahead ${Wr(rr.grows.ahead,rr.grownBytes.ahead)} inFrame ${Wr(rr.grows.onDemandInFrame,rr.grownBytes.onDemandInFrame)} other ${Wr(rr.grows.onDemand,rr.grownBytes.onDemand)}; refused reserves ${rr.reservesRefused} allocations ${rr.allocationsRefused}`
+    function Bx(xx) {
+      if ("string" !== typeof xx) return xx;
+      for (let Ex = 0; Ex < xx.length; Ex++) {
+        const Hx = xx.charCodeAt(Ex);
+        if (Hx >= 55296 && Hx <= 57343) return fx.decode(ox.encode(xx))
+      }
+      return xx
     }
+    const ox = new TextEncoder,
+      fx = new TextDecoder;
+
+    function cx(xx) {
+      return xx
+    }
+    let Tx;
+
+    function px(xx) {
+      return null === xx || "object" !== typeof xx ? xx : [Bx(xx.policy), Bx(xx.DB)]
+    }
+
+    function hx(xx) {
+      return null === xx || "object" !== typeof xx ? xx : [vx(xx.pH, cx), vx(xx.hT, cx)]
+    }
+
+    function Px(xx) {
+      return null === (Ex = xx) || "object" !== typeof Ex ? Ex : [Bx(Ex.TT), Bx(Ex.pT)];
+      var Ex
+    }
+
+    function Zx(xx) {
+      return null === (Ex = xx) || "object" !== typeof Ex ? Ex : [Ex.id, Ex.Eo];
+      var Ex
+    }
+
+    function jx(xx) {
+      return null === (Ex = xx) || "object" !== typeof Ex ? Ex : [Ex.KE, Bx(Ex.rE), Ex.vE, Bx(Ex.cE), Ex.PE, Ex.ZE, Ex.Jo, Bx(Ex.eo), Bx(Ex.mo)];
+      var Ex
+    }
+
+    function Yx(xx) {
+      return null === (Ex = xx) || "object" !== typeof Ex ? Ex : [vx(Ex.oT, cx), Ex.fT];
+      var Ex
+    }
+
+    function Sx(xx) {
+      return null === (Ex = xx) || "object" !== typeof Ex ? Ex : [vx(Ex.WB, (xx => Bx(xx))), Bx(Ex.iB), Ex.zB];
+      var Ex
+    }
+
+    function dx(xx) {
+      return null === (Ex = xx) || "object" !== typeof Ex ? Ex : [vx(Ex.zT, cx), Bx(Ex.NT), Bx(Ex.CT), Ex.sT];
+      var Ex
+    }
+
+    function Gx(xx) {
+      return null === (Ex = xx) || "object" !== typeof Ex ? Ex : [Bx(Ex.nH), Bx(Ex.wH)];
+      var Ex
+    }
+
+    function ux(xx) {
+      return null === (Ex = xx) || "object" !== typeof Ex ? Ex : [Bx(Ex.JB)];
+      var Ex
+    }
+
+    function ax(xx) {
+      return Bx(xx)
+    }
+
+    function Rx(xx) {
+      return null === (Ex = xx) || "object" !== typeof Ex ? Ex : [Bx(Ex.nB), Bx(Ex.wB), Bx(Ex.policy), Bx(Ex.DB), vx(Ex.FB, (xx => Bx(xx)))];
+      var Ex
+    }
+
+    function tx(xx) {
+      return px(xx)
+    }
+
+    function Ax(xx) {
+      return px(xx)
+    }
+
+    function bx(xx) {
+      return null === (Ex = xx) || "object" !== typeof Ex ? Ex : [Bx(Ex.ao)];
+      var Ex
+    }
+
+    function Qx(xx) {
+      return xx
+    }
+
+    function nx(xx) {
+      return null === (Ex = xx) || "object" !== typeof Ex ? Ex : [Bx(Ex.ko), Bx(Ex.Mo)];
+      var Ex
+    }
+
+    function wx(xx) {
+      return Bx(xx)
+    }
+
+    function Dx(xx) {
+      return hx(xx)
+    }
+
+    function Fx(xx) {
+      return hx(xx)
+    }
+
+    function Xx(xx) {
+      return null === (Ex = xx) || "object" !== typeof Ex ? Ex : [Bx(Ex.Fo)];
+      var Ex
+    }
+
+    function qx(xx) {
+      return (Tx ??= (0, Kx.h)().map((xx => xx.name)), Tx).map((Ex => {
+        return "string" === typeof(Hx = xx[Ex]) ? Bx(Hx) : vx(Hx, cx);
+        var Hx
+      }))
+    }
+
+    function gx(xx) {
+      return Bx(xx)
+    }
+
+    function Vx(xx) {
+      return null === (Ex = xx) || "object" !== typeof Ex ? Ex : [Bx(Ex.LB), Bx(Ex.OB)];
+      var Ex
+    }
+
+    function Ix(xx) {
+      return null === (Ex = xx) || "object" !== typeof Ex ? Ex : [Ex.PT, Ex.ZT, Ex.jT];
+      var Ex
+    }
+  },
+  40937: (xx, Ex, Hx) => {
+    function Kx(xx) {
+      return xx.includes("Leaf Bed")
+    }
+
+    function rx(xx) {
+      return / Bed(?: Head)?(?:\||$)/.test(xx) && !Kx(xx)
+    }
+
+    function vx(xx) {
+      return xx.includes(" Strongbed")
+    }
+
+    function Bx(xx) {
+      return Kx(xx) || rx(xx) || vx(xx)
+    }
+    Hx.d(Ex, {
+      d: () => Bx,
+      h: () => Kx,
+      k: () => vx,
+      n: () => rx
+    })
+  },
+  40932: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => ox
+    });
+    var Kx = Hx(40937),
+      rx = Hx(12047);
+    let vx = null;
+
+    function Bx() {
+      if (null !== vx) return vx;
+      const xx = [],
+        Ex = [],
+        Hx = [],
+        Bx = [];
+      for (const vx of Object.keys(rx.o))(0, Kx.h)(vx) ? xx.push(vx) : (0, Kx.n)(vx) && Ex.push(vx), (0, Kx.k)(vx) && Hx.push(vx), (vx.includes(" Bed Head") || vx.includes(" Strongbed Head")) && Bx.push(vx);
+      return vx = {
+        leafBeds: xx,
+        woolBeds: Ex,
+        strongBeds: Hx,
+        beds: [...xx, ...Ex, ...Hx],
+        bedHeads: Bx
+      }, vx
+    }
+    const ox = {
+      get leafBeds() {
+        return Bx().leafBeds
+      },
+      get woolBeds() {
+        return Bx().woolBeds
+      },
+      get strongBeds() {
+        return Bx().strongBeds
+      },
+      get beds() {
+        return Bx().beds
+      },
+      get bedHeads() {
+        return Bx().bedHeads
+      },
+      blockRemoveActionRoots: ["Chest", "Loot Chest", "Iron Chest", "Mailbox", "Bookshelf", "Empty Bookshelf"]
+    }
+  },
+  42141: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      d: () => vx,
+      e: () => ox
+    });
+    var Kx = Hx(468),
+      rx = Hx(12135);
+    const vx = new Set(rx.r),
+      Bx = new Map;
+
+    function ox(xx, Ex) {
+      let Hx = Bx.get(Ex);
+      void 0 === Hx && (Hx = new Map, Bx.set(Ex, Hx));
+      let rx = Hx.get(xx);
+      return void 0 === rx && (rx = `${xx}${(0,Kx.u)(Ex)}`, Hx.set(xx, rx)), rx
+    }
+  },
+  8841: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      d: () => Bx,
+      h: () => rx,
+      j: () => fx,
+      n: () => vx,
+      p: () => cx,
+      r: () => Kx,
+      v: () => ox
+    });
+    let Kx = function(xx) {
+        return xx[xx.DEFAULT = 0] = "DEFAULT", xx[xx.BOAT = 1] = "BOAT", xx[xx.GLIDER = 2] = "GLIDER", xx[xx.BALLOON = 3] = "BALLOON", xx[xx.SLEEPING = 4] = "SLEEPING", xx[xx.RIDING_MOB = 5] = "RIDING_MOB", xx[xx.CAR = 6] = "CAR", xx[xx.HOVERCRAFT = 7] = "HOVERCRAFT", xx
+      }({}),
+      rx = function(xx) {
+        return xx[xx.WOOD = 0] = "WOOD", xx[xx.OBSIDIAN = 1] = "OBSIDIAN", xx[xx.SPEED = 2] = "SPEED", xx
+      }({}),
+      vx = function(xx) {
+        return xx[xx.WOOD = 0] = "WOOD", xx[xx.IRON = 1] = "IRON", xx[xx.GOLD = 2] = "GOLD", xx[xx.DIAMOND = 3] = "DIAMOND", xx
+      }({}),
+      Bx = function(xx) {
+        return xx[xx.YELLOW = 0] = "YELLOW", xx[xx.WHITE = 1] = "WHITE", xx[xx.RED = 2] = "RED", xx[xx.PURPLE = 3] = "PURPLE", xx[xx.PINK = 4] = "PINK", xx[xx.ORANGE = 5] = "ORANGE", xx[xx.MAGENTA = 6] = "MAGENTA", xx[xx.LIME = 7] = "LIME", xx[xx.LIGHT_GRAY = 8] = "LIGHT_GRAY", xx[xx.LIGHT_BLUE = 9] = "LIGHT_BLUE", xx[xx.GREEN = 10] = "GREEN", xx[xx.GRAY = 11] = "GRAY", xx[xx.CYAN = 12] = "CYAN", xx[xx.BROWN = 13] = "BROWN", xx[xx.BLUE = 14] = "BLUE", xx[xx.BLACK = 15] = "BLACK", xx
+      }({}),
+      ox = function(xx) {
+        return xx[xx.ROTATION_1 = 0] = "ROTATION_1", xx[xx.ROTATION_2 = 1] = "ROTATION_2", xx[xx.ROTATION_3 = 2] = "ROTATION_3", xx[xx.ROTATION_4 = 3] = "ROTATION_4", xx
+      }({}),
+      fx = function(xx) {
+        return xx[xx.KART = 0] = "KART", xx[xx.OFF_ROADER = 1] = "OFF_ROADER", xx[xx.CAR = 2] = "CAR", xx[xx.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", xx[xx.ARMORED_CAR = 4] = "ARMORED_CAR", xx[xx.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", xx[xx.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", xx[xx.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", xx
+      }({});
+    Kx.DEFAULT, Kx.BOAT, rx.SPEED, Kx.GLIDER, vx.DIAMOND, Kx.BALLOON, Bx.BLACK, Kx.SLEEPING, ox.ROTATION_4, Kx.RIDING_MOB, Kx.CAR, fx.MOONSTONE_MINING_DRILL, Kx.HOVERCRAFT;
+    let cx = function(xx) {
+      return xx[xx.NORMAL = 0] = "NORMAL", xx[xx.GLIDING = 1] = "GLIDING", xx[xx.FLOATING = 2] = "FLOATING", xx
+    }({})
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const xx in modules) Object.freeze(modules[xx]);

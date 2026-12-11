@@ -1,394 +1,458 @@
 export const id = 287;
 export const ids = [287];
 export const modules = {
-  40203: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => dr,
-      i: () => Zr,
-      m: () => xr
+  40215: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      e: () => Sx
     });
-    const mr = 1024,
-      xr = 16,
-      Vr = 36e4;
-    class Zr {
-      constructor(rr) {
-        this.boneCount = rr, this.rotation = void 0, this.position = void 0, this.scale = void 0, this.touched = void 0, this.rotation = new Float64Array(3 * rr), this.position = new Float64Array(3 * rr), this.scale = new Float64Array(3 * rr).fill(1), this.touched = new Uint8Array(rr)
-      }
-      clampToLimits() {
-        for (let rr = 0; rr < this.boneCount; rr++)
-          if (0 !== this.touched[rr])
-            for (let Wr = 3 * rr; Wr < 3 * rr + 3; Wr++) {
-              const rr = this.rotation[Wr],
-                or = this.position[Wr],
-                Zr = this.scale[Wr];
-              rr >= -36e4 && rr <= Vr || (this.rotation[Wr] = Rr(rr, Vr)), or >= -1024 && or <= mr || (this.position[Wr] = Rr(or, mr)), Zr >= -xr && Zr <= xr || (this.scale[Wr] = Rr(Zr, xr, 1))
-            }
-      }
-      reset() {
-        for (let rr = 0; rr < this.boneCount; rr++)
-          if (0 !== this.touched[rr]) {
-            this.touched[rr] = 0;
-            for (let Wr = 3 * rr; Wr < 3 * rr + 3; Wr++) this.rotation[Wr] = 0, this.position[Wr] = 0, this.scale[Wr] = 1
-          }
-      }
-    }
-    class dr {
-      constructor(rr) {
-        this.rotation = void 0, this.position = void 0, this.scaleDelta = void 0, this.boneWeight = void 0, this.touched = void 0, this.overrides = void 0, this.touchedBones = void 0, this.touchedCount = 0, this.rotation = new Float64Array(3 * rr), this.position = new Float64Array(3 * rr), this.scaleDelta = new Float64Array(3 * rr), this.boneWeight = new Float64Array(rr), this.touched = new Uint8Array(rr), this.overrides = new Uint8Array(rr), this.touchedBones = new Int32Array(rr)
-      }
-      touch(rr, Wr, or) {
-        0 === this.touched[rr] && (this.touched[rr] = 1, this.touchedBones[this.touchedCount++] = rr), this.boneWeight[rr] += Wr, or && (this.overrides[rr] = 1)
-      }
-      applyTo(rr, Wr, or) {
-        let mr = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        for (let xr = 0; xr < this.touchedCount; xr++) {
-          const Vr = this.touchedBones[xr],
-            Zr = this.boneWeight[Vr];
-          if (or || 1 === this.overrides[Vr]) {
-            const or = Wr * Math.min(1, Zr);
-            for (let Wr = 3 * Vr; Wr < 3 * Vr + 3; Wr++) rr.rotation[Wr] += (this.rotation[Wr] / Zr - rr.rotation[Wr]) * or, rr.position[Wr] += (this.position[Wr] / Zr - rr.position[Wr]) * or, rr.scale[Wr] += (1 + this.scaleDelta[Wr] / Zr - rr.scale[Wr]) * or
-          } else {
-            const or = mr && Zr > 1 ? Wr / Zr : Wr;
-            for (let Wr = 3 * Vr; Wr < 3 * Vr + 3; Wr++) rr.rotation[Wr] += this.rotation[Wr] * or, rr.position[Wr] += this.position[Wr] * or, rr.scale[Wr] *= 1 + this.scaleDelta[Wr] * or
-          }
-          rr.touched[Vr] = 1
-        }
-      }
-      clear() {
-        for (let rr = 0; rr < this.touchedCount; rr++) {
-          const Wr = this.touchedBones[rr];
-          this.touched[Wr] = 0, this.overrides[Wr] = 0, this.boneWeight[Wr] = 0;
-          for (let rr = 3 * Wr; rr < 3 * Wr + 3; rr++) this.rotation[rr] = 0, this.position[rr] = 0, this.scaleDelta[rr] = 0
-        }
-        this.touchedCount = 0
-      }
-    }
+    var Kx = Hx(76),
+      rx = Hx(1311),
+      vx = Hx.n(rx),
+      Bx = Hx(40217),
+      ox = Hx(4199),
+      fx = Hx(4202);
+    const cx = new Map([
+      [fx.eb, () => Hx.e(325).then((() => Hx(53031))).then((xx => xx.default))]
+    ]);
+    var Tx = Hx(1700),
+      px = Hx(1482);
+    const hx = new Map;
 
-    function Rr(rr, Wr) {
-      let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      return Number.isNaN(rr) ? or : Math.min(Wr, Math.max(-Wr, rr))
+    function Px(xx) {
+      var Ex;
+      const [Hx, rx] = (0, Kx.useState)(null);
+      return (0, Kx.useEffect)((() => {
+        if (null === xx || hx.has(xx) || ! function(xx) {
+            return cx.has(xx)
+          }(xx)) return;
+        let Ex = !0;
+        return async function(xx) {
+          const Ex = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : cx).get(xx);
+          return Ex ? Ex().catch((Ex => (console.error(`Failed to load achievement art for ${xx}`, Ex), null))) : null
+        }(xx).then((Hx => {
+          null !== Hx && (hx.set(xx, Hx), Ex && rx({
+            scope: xx,
+            art: Hx
+          }))
+        })), () => {
+          Ex = !1
+        }
+      }), [xx]), null === xx ? null : (null === Hx || void 0 === Hx ? void 0 : Hx.scope) === xx ? Hx.art : null !== (Ex = hx.get(xx)) && void 0 !== Ex ? Ex : null
     }
-  },
-  40200: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Rr,
-      e: () => dr
-    });
-    var mr = or(40212),
-      xr = or(423),
-      Vr = or(2280),
-      Zr = or(40203);
+    const Zx = 128;
+    let jx = 0;
 
-    function dr(rr) {
-      if ("RZ" in rr) return ar.createAnimationScript(rr);
-      return new Xr(rr).createAnimationScript()
-    }
-
-    function Rr(rr, Wr, or, xr) {
-      const Vr = rr.RZ <= 0 ? 1 : Wr + or * Math.max(0, xr) / rr.RZ;
-      return rr.gZ === mr.l.LoopOnLastFrame ? Vr % 1 : rr.gZ === mr.l.NoLoop && Vr >= 1 ? null : Math.min(1, Vr)
-    }
-    class gr {
-      createAnimationScript(rr) {
-        const {
-          RZ: Wr,
-          loop: or,
-          XZ: mr
-        } = rr;
-        return {
-          RZ: Math.round(Wr),
-          gZ: this.createLoopMode(null !== or && void 0 !== or && or),
-          XZ: this.createNodeSkeletonAnimationScript(null !== mr && void 0 !== mr ? mr : null)
-        }
-      }
-      createLoopMode(rr) {
-        switch (rr) {
-          case !1:
-            return mr.l.NoLoop;
-          case !0:
-            return mr.l.LoopOnLastFrame;
-          case "hold-on-last-frame":
-            return mr.l.HoldOnLastFrame
-        }
-        throw new Error(`Invalid loop mode schema: ${rr}`)
-      }
-      createNodeSkeletonAnimationScript(rr) {
-        if (null === rr) return null;
-        const Wr = {};
-        for (const or in rr) {
-          const mr = rr[or];
-          Wr[or] = this.createNodeAnimationScript(mr)
-        }
-        return Wr
-      }
-      createNodeAnimationScript(rr) {
-        const {
-          timeline: Wr
-        } = rr, or = Wr.filter((rr => Number.isFinite(rr.timeFraction)));
-        return or.sort(((rr, Wr) => rr.timeFraction - Wr.timeFraction)), {
-          rotation: this.createTimelineFromKeyframes(or, "rotation", Er),
-          position: this.createTimelineFromKeyframes(or, "position", Nr),
-          scale: this.createTimelineFromKeyframes(or, "scale", Nr, zr)
-        }
-      }
-      createTimelineFromKeyframes(rr, Wr, or) {
-        let mr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : rr => rr;
-        const xr = [];
-        for (const gr of rr) {
-          const rr = gr[Wr];
-          if (rr) {
-            const Wr = this.createAnimationFrameWithoutPrecomputes(gr.timeFraction, rr, mr);
-            nr(Wr) && xr.push(Wr)
-          }
-        }
-        const Vr = [];
-        for (let gr = 0; gr < xr.length; gr++) {
-          var Zr, dr, Rr;
-          const rr = xr[gr],
-            Wr = null !== (Zr = xr[gr - 1]) && void 0 !== Zr ? Zr : rr,
-            mr = null !== (dr = xr[gr + 1]) && void 0 !== dr ? dr : rr,
-            Xr = null !== (Rr = xr[gr + 2]) && void 0 !== Rr ? Rr : mr;
-          Vr.push({
-            ...rr,
-            ...or(Wr.post, Wr.timeFraction, rr.post, rr.timeFraction, mr.pre, mr.timeFraction, Xr.pre, Xr.timeFraction)
-          })
-        }
-        return Vr
-      }
-      createAnimationFrameWithoutPrecomputes(rr, Wr, or) {
-        let mr, xr, Vr = null;
-        var Zr;
-        if ("object" === typeof Wr && "point" in Wr) Vr = null !== (Zr = Wr.EZ) && void 0 !== Zr ? Zr : null, mr = Wr.point, xr = Wr.point;
-        else if ("object" === typeof Wr && "pre" in Wr) {
-          var dr;
-          Vr = null !== (dr = Wr.EZ) && void 0 !== dr ? dr : null, mr = Wr.pre, xr = Wr.post
-        } else mr = Wr, xr = Wr;
-        return {
-          timeFraction: rr,
-          EZ: this.createLerpMode(Vr),
-          pre: or(mr),
-          post: or(xr)
-        }
-      }
-      createLerpMode(rr) {
-        return null === rr ? mr.i.Linear : gr.LERP_MODE_SCHEMA_MAPPING[rr]
-      }
-    }
-    gr.LERP_MODE_SCHEMA_MAPPING = {
-      linear: mr.i.Linear,
-      "catmull-rom-spline": mr.i.CatmullRomSpline
-    };
-    class Xr {
-      constructor(rr) {
-        this.animationSchema = rr
-      }
-      createAnimationScript() {
-        const {
-          animation_length: rr,
-          loop: Wr,
-          bones: or
-        } = this.animationSchema;
-        return {
-          RZ: Math.round(1e3 * rr),
-          gZ: this.createLoopMode(null !== Wr && void 0 !== Wr && Wr),
-          XZ: this.createNodeSkeletonAnimationScript(null !== or && void 0 !== or ? or : null)
-        }
-      }
-      createLoopMode(rr) {
-        switch (rr) {
-          case !1:
-            return mr.l.NoLoop;
-          case !0:
-            return mr.l.LoopOnLastFrame;
-          case "hold_on_last_frame":
-            return mr.l.HoldOnLastFrame
-        }
-        throw new Error(`Invalid Blockbench loop mode schema: ${rr}`)
-      }
-      createNodeSkeletonAnimationScript(rr) {
-        if (null === rr) return null;
-        const Wr = {};
-        for (const or in rr) {
-          const mr = rr[or];
-          Wr[or] = this.createNodeAnimationScript(mr)
-        }
-        return Wr
-      }
-      createNodeAnimationScript(rr) {
-        const {
-          rotation: Wr,
-          position: or,
-          scale: mr
-        } = rr;
-        return {
-          rotation: this.createAnimationTimeline(null !== Wr && void 0 !== Wr ? Wr : null, pr, Er, !0),
-          position: this.createAnimationTimeline(null !== or && void 0 !== or ? or : null, Lr, Nr, !1),
-          scale: this.createAnimationTimeline(null !== mr && void 0 !== mr ? mr : null, Ur, Nr, !1)
-        }
-      }
-      createAnimationTimeline(rr, Wr, or, mr) {
-        if (null === rr) return [];
-        (Array.isArray(rr) || "number" === typeof rr) && (rr = {
-          "0.0": rr
-        });
-        const xr = Object.entries(rr).map((rr => {
-          let [or, mr] = rr;
-          const xr = Number(or) / this.animationSchema.animation_length;
-          return this.createAnimationFrameWithoutPrecomputes(xr, mr, Wr)
-        })).filter(nr);
-        xr.sort(((rr, Wr) => rr.timeFraction - Wr.timeFraction)), mr && function(rr) {
-          for (let Wr = 1; Wr < rr.length; Wr++) {
-            const or = rr[Wr - 1].post,
-              mr = rr[Wr],
-              xr = lr(mr.pre),
-              Vr = lr(mr.post),
-              Zr = Fr(or, mr.pre);
-            Fr(or, xr) < Zr && (rr[Wr] = {
-              ...mr,
-              pre: xr,
-              post: Vr
+    function Yx(xx) {
+      let {
+        src: Ex,
+        silhouette: Hx
+      } = xx;
+      const [rx] = (0, Kx.useState)((() => jx++)), [vx, Bx] = (0, Kx.useState)(!1);
+      if (vx) return null;
+      const ox = `AchievementArtOutline${rx}${Hx?"Silhouette":""}`;
+      return (0, px.jsxs)("svg", {
+        className: "AchievementIconArt",
+        viewBox: "-8 -8 144 144",
+        children: [(0, px.jsxs)("filter", {
+          id: ox,
+          colorInterpolationFilters: "sRGB",
+          children: [(0, px.jsx)("feComponentTransfer", {
+            in: Hx ? "SourceAlpha" : "SourceGraphic",
+            result: "art",
+            children: (0, px.jsx)("feFuncA", {
+              type: "table",
+              tableValues: "0 1 1 1"
             })
+          }), (0, px.jsx)("feMorphology", {
+            in: "SourceAlpha",
+            operator: "dilate",
+            radius: 8,
+            result: "outline"
+          }), Hx ? (0, px.jsxs)(px.Fragment, {
+            children: [(0, px.jsx)("feComposite", {
+              in: "outline",
+              in2: "art",
+              operator: "out",
+              result: "ring"
+            }), (0, px.jsx)("feComponentTransfer", {
+              in: "art",
+              children: (0, px.jsx)("feFuncA", {
+                type: "linear",
+                slope: .55
+              })
+            }), (0, px.jsx)("feComposite", {
+              in2: "ring",
+              operator: "over"
+            })]
+          }) : (0, px.jsx)("feComposite", {
+            in: "art",
+            in2: "outline",
+            operator: "over"
+          })]
+        }, ox), (0, px.jsx)("image", {
+          href: Ex,
+          width: Zx,
+          height: Zx,
+          filter: `url(#${ox})`,
+          onError: () => {
+            Bx(!0)
           }
-        }(xr);
-        const Vr = [];
-        for (let gr = 0; gr < xr.length; gr++) {
-          var Zr, dr, Rr;
-          const rr = xr[gr],
-            Wr = null !== (Zr = xr[gr - 1]) && void 0 !== Zr ? Zr : rr,
-            mr = null !== (dr = xr[gr + 1]) && void 0 !== dr ? dr : rr,
-            Xr = null !== (Rr = xr[gr + 2]) && void 0 !== Rr ? Rr : mr;
-          Vr.push({
-            ...rr,
-            ...or(Wr.post, Wr.timeFraction, rr.post, rr.timeFraction, mr.pre, mr.timeFraction, Xr.pre, Xr.timeFraction)
+        })]
+      })
+    }
+    const Sx = (0, Kx.memo)((function(xx) {
+      let {
+        scope: Ex,
+        id: Hx,
+        locked: Kx,
+        hidden: rx = !1,
+        lockBadge: fx = !0,
+        className: cx
+      } = xx;
+      const hx = Px(rx ? null : Ex),
+        Zx = hx && Object.hasOwn(hx, Hx) ? hx[Hx] : null,
+        jx = rx ? null : function(xx, Ex) {
+          var Hx, Kx;
+          return null !== (Hx = null === (Kx = Bx.c.getDefinition((0, ox.f)(xx, Ex))) || void 0 === Kx ? void 0 : Kx.category) && void 0 !== Hx ? Hx : null
+        }(Ex, Hx);
+      return (0, px.jsxs)("span", {
+        className: vx()("AchievementIcon", jx && `AchievementTile-${jx}`, cx, {
+          AchievementIconLocked: Kx
+        }),
+        "aria-hidden": "true",
+        children: [(0, px.jsxs)("span", {
+          className: "AchievementIconFace",
+          children: [rx && (0, px.jsx)("span", {
+            className: "AchievementIconSecretMark",
+            children: "?"
+          }), null !== Zx && (0, px.jsx)(Yx, {
+            src: Zx,
+            silhouette: Kx
+          }, Zx)]
+        }), Kx && fx && (0, px.jsx)("span", {
+          className: "AchievementIconLockBadge",
+          children: (0, px.jsx)(Tx.c, {
+            name: "lock"
           })
-        }
-        return Vr
-      }
-      createAnimationFrameWithoutPrecomputes(rr, Wr, or) {
-        let mr, xr, Vr = null;
-        if ("object" === typeof Wr && "post" in Wr) {
-          var Zr;
-          Vr = null !== (Zr = Wr.lerp_mode) && void 0 !== Zr ? Zr : null, xr = or(Wr.post), mr = void 0 !== Wr.pre ? or(Wr.pre) : xr
-        } else {
-          const rr = or(Wr);
-          xr = rr, mr = rr
-        }
-        return {
-          timeFraction: rr,
-          EZ: this.createLerpMode(Vr),
-          pre: mr,
-          post: xr
-        }
-      }
-      createLerpMode(rr) {
-        return null === rr ? mr.i.Linear : Xr.LERP_MODE_SCHEMA_MAPPING[rr]
-      }
-    }
-
-    function nr(rr) {
-      return Number.isFinite(rr.timeFraction) && Sr(rr.pre) && Sr(rr.post)
-    }
-
-    function Sr(rr) {
-      return Number.isFinite(rr[0]) && Number.isFinite(rr[1]) && Number.isFinite(rr[2])
-    }
-
-    function Er(rr, Wr, or, mr, xr, Vr, Zr, dr) {
-      const Rr = Vr - Wr,
-        gr = Vr - mr,
-        Xr = dr - mr,
-        nr = [null, null, null];
-      for (let Sr = 0; Sr < nr.length; Sr++) nr[Sr] = Br(rr[Sr], or[Sr], xr[Sr], Zr[Sr], Rr, Xr);
-      return {
-        BZ: gr,
-        NZ: nr
-      }
-    }
-
-    function Br(rr, Wr, or, mr, Vr, Zr) {
-      return {
-        zZ: xr.c.computeShortestRotation(rr, or) / Vr,
-        DZ: xr.c.computeShortestRotation(Wr, mr) / Zr,
-        delta: xr.c.computeShortestRotation(Wr, or)
-      }
-    }
-
-    function Nr(rr, Wr, or, mr, xr, Vr, Zr, dr) {
-      const Rr = Vr - Wr,
-        gr = Vr - mr,
-        Xr = dr - mr,
-        nr = [null, null, null];
-      for (let Sr = 0; Sr < nr.length; Sr++) nr[Sr] = {
-        zZ: (xr[Sr] - rr[Sr]) / Rr,
-        DZ: (Zr[Sr] - or[Sr]) / Xr,
-        delta: xr[Sr] - or[Sr]
-      };
-      return {
-        BZ: gr,
-        NZ: nr
-      }
-    }
-
-    function Ur(rr) {
-      return zr("number" === typeof rr ? [rr, rr, rr] : rr)
-    }
-
-    function zr(rr) {
-      return [Dr(rr[0]), Dr(rr[1]), Dr(rr[2])]
-    }
-
-    function Dr(rr) {
-      return Number.isFinite(rr) ? Math.min(Zr.m, Math.max(-Zr.m, rr)) : rr
-    }
-
-    function pr(rr) {
-      const [Wr, or, mr] = rr, Zr = -(0, Vr.n)(Wr), dr = -(0, Vr.n)(or), Rr = (0, Vr.n)(mr), gr = xr.c.quaternionFromEulerZYX(Zr, dr, Rr);
-      return xr.c.eulerYXZFromQuaternion(gr)
-    }
-    Xr.LERP_MODE_SCHEMA_MAPPING = {
-      linear: mr.i.Linear,
-      catmullrom: mr.i.CatmullRomSpline
-    };
-    const Kr = 1 / 16;
-
-    function Lr(rr) {
-      return [-rr[0] * Kr, rr[1] * Kr, rr[2] * Kr]
-    }
-
-    function lr(rr) {
-      const [Wr, or, mr] = rr;
-      return [Wr >= 0 ? Math.PI - Wr : -Math.PI - Wr, Qr(or + Math.PI), Qr(mr + Math.PI)]
-    }
-
-    function Qr(rr) {
-      return xr.c.mod(rr + Math.PI, 2 * Math.PI) - Math.PI
-    }
-
-    function Fr(rr, Wr) {
-      return Math.abs(xr.c.computeShortestRotation(rr[0], Wr[0])) + Math.abs(xr.c.computeShortestRotation(rr[1], Wr[1])) + Math.abs(xr.c.computeShortestRotation(rr[2], Wr[2]))
-    }
-    const ar = new gr
+        })]
+      })
+    }))
   },
-  40212: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Zr,
-      g: () => Vr,
-      i: () => mr,
-      l: () => xr
+  40225: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      C: () => jx,
+      D: () => cx,
+      G: () => hx,
+      H: () => Px,
+      I: () => px,
+      K: () => Ax,
+      c: () => ux,
+      d: () => ax,
+      e: () => fx,
+      g: () => Sx,
+      i: () => Zx,
+      m: () => tx,
+      o: () => dx,
+      p: () => Gx,
+      t: () => Bx,
+      v: () => Yx,
+      z: () => Rx
     });
-    let mr = function(rr) {
-        return rr[rr.Linear = 0] = "Linear", rr[rr.CatmullRomSpline = 1] = "CatmullRomSpline", rr
-      }({}),
-      xr = function(rr) {
-        return rr[rr.NoLoop = 0] = "NoLoop", rr[rr.LoopOnLastFrame = 1] = "LoopOnLastFrame", rr[rr.HoldOnLastFrame = 2] = "HoldOnLastFrame", rr
-      }({}),
-      Vr = function(rr) {
-        return rr[rr.Movement = 0] = "Movement", rr[rr.Action = 1] = "Action", rr[rr.Emote = 2] = "Emote", rr[rr.Custom = 3] = "Custom", rr
-      }({}),
-      Zr = function(rr) {
-        return rr[rr.Start = 0] = "Start", rr[rr.Stop = 1] = "Stop", rr
-      }({})
+    var Kx = Hx(4202),
+      rx = Hx(4199),
+      vx = Hx(4727);
+
+    function Bx(xx, Ex) {
+      return xx(`achievements:set_${Ex}`)
+    }
+    const ox = {
+      anyLobby: "achievements:countsInAnyLobby",
+      publicLobbies: "achievements:countsInPublicLobbies",
+      publicGames: "achievements:countsInPublicGames",
+      publicNonCreativeGames: "achievements:countsInPublicNonCreativeGames",
+      publicGameVisits: "achievements:countsInPublicGameVisits",
+      publicGamesPlayed: "achievements:countsInPublicGamesPlayed",
+      everywhere: "achievements:countsEverywhere"
+    };
+
+    function fx(xx, Ex, Hx) {
+      let rx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+      const vx = xx(ox[Ex], {
+        game: Bx(xx, Hx),
+        minutes: Kx.m
+      });
+      return null === rx ? vx : xx("achievements:countsInWithMaxPerMinute", {
+        where: vx,
+        max: rx
+      })
+    }
+
+    function cx(xx, Ex, Hx, vx) {
+      const ox = vx.filter((xx => {
+        var Ex;
+        return (null === (Ex = (0, rx.i)(xx)) || void 0 === Ex ? void 0 : Ex.scope) === Hx
+      })).length;
+      if (Hx === Kx.eb) return 1 === ox ? xx("achievements:toastBackfillAccountOne") : xx("achievements:toastBackfillAccountMany", {
+        count: ox.toLocaleString(Ex)
+      });
+      const fx = Bx(xx, Hx);
+      return 1 === ox ? xx("achievements:toastBackfillOne", {
+        game: fx
+      }) : xx("achievements:toastBackfillMany", {
+        count: ox.toLocaleString(Ex),
+        game: fx
+      })
+    }
+
+    function Tx(xx, Ex, Hx) {
+      const Kx = Hx.amount.toLocaleString(Ex);
+      return 1 === Hx.amount ? xx(`achievements:reward_${Hx.currency}_one`, {
+        count: Kx
+      }) : xx(`achievements:reward_${Hx.currency}_many`, {
+        count: Kx
+      })
+    }
+
+    function px(xx, Ex, Hx) {
+      let Kx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Date.now();
+      return Hx <= 0 || null === (0, vx.c)(Kx) ? null : xx("achievements:seasonPassXp", {
+        xp: Hx.toLocaleString(Ex)
+      })
+    }
+
+    function hx(xx, Ex, Hx, Kx) {
+      const rx = px(xx, Ex, Hx),
+        vx = null === rx ? [] : [rx];
+      for (const Bx of Kx) vx.push(Tx(xx, Ex, Bx));
+      return vx
+    }
+
+    function Px(xx, Ex, Hx, Kx, rx) {
+      const vx = hx(xx, Ex, Hx, Kx);
+      if (0 === vx.length) return null;
+      const ox = 1 === vx.length ? vx[0] : xx("achievements:claimAnd", {
+        first: vx.slice(0, -1).join(", "),
+        last: vx.at(-1)
+      });
+      return null === rx ? ox : xx("achievements:toastClaimIn", {
+        what: ox,
+        game: Bx(xx, rx)
+      })
+    }
+
+    function Zx(xx, Ex) {
+      return xx(`achievements:difficulty_${Ex}`)
+    }
+
+    function jx(xx, Ex) {
+      return Ex.hidden ? xx("achievements:secretTitle") : Ex.definition.title
+    }
+
+    function Yx(xx, Ex) {
+      return xx("achievements:tier", {
+        tier: `${Ex.index}/${Ex.count}`
+      })
+    }
+
+    function Sx(xx, Ex) {
+      return Ex.hidden ? Ex.definition.hint ? xx("achievements:secretHint", {
+        hint: Ex.definition.hint
+      }) : "" : Ex.definition.description
+    }
+
+    function dx(xx, Ex) {
+      return null !== Ex.unlockedAt || Ex.hidden || null === Ex.progressLimit ? null : xx(`achievements:progressLimit_${Ex.progressLimit}`)
+    }
+
+    function Gx(xx, Ex, Hx) {
+      const Kx = xx(`achievements:rarity_${Hx.tier}`);
+      if (Hx.percent > 0 && Hx.percent < .1) return xx("achievements:rarityUnderTenth", {
+        tier: Kx
+      });
+      const rx = Hx.percent < 1 ? 1 : 0;
+      return xx("achievements:rarityLine", {
+        tier: Kx,
+        percent: (Math.floor(Hx.percent * 10 ** rx) / 10 ** rx).toLocaleString(Ex, {
+          maximumFractionDigits: rx
+        })
+      })
+    }
+
+    function ux(xx, Ex) {
+      return new Date(1e3 * Ex).toLocaleDateString(xx, {
+        day: "numeric",
+        month: "short",
+        year: "numeric"
+      })
+    }
+
+    function ax(xx, Ex) {
+      return new Date(Ex).toLocaleDateString(xx, {
+        month: "short",
+        year: "numeric",
+        timeZone: "UTC"
+      })
+    }
+
+    function Rx(xx, Ex, Hx) {
+      return xx(`achievements:timeLeft_${Hx.unit}`, {
+        count: Hx.count.toLocaleString(Ex)
+      })
+    }
+
+    function tx(xx, Ex, Hx) {
+      return xx("achievements:endsIn", {
+        time: Rx(xx, Ex, Hx)
+      })
+    }
+
+    function Ax(xx, Ex, Hx) {
+      return xx("achievements:levelProgress", {
+        value: Hx.xpIntoLevel.toLocaleString(Ex),
+        target: Hx.xpForNextLevel.toLocaleString(Ex),
+        next: (Hx.level + 1).toLocaleString(Ex)
+      })
+    }
+  },
+  40204: (xx, Ex, Hx) => {
+    const Kx = JSON.parse('{"achievements":{"tab":"Achievements","accountLevel":"Account Level {{level}}","levelProgress":"{{value}}/{{target}} XP to Account Level {{next}}","xp":"{{xp}} XP","seasonPassXp":"+{{xp}} Block Pass XP","reward_coins_one":"{{count}} coin","reward_coins_many":"{{count}} coins","reward_diamonds_one":"{{count}} diamond","reward_diamonds_many":"{{count}} diamonds","claim":"Claim","claimIn":"Claim in {{game}}","claimAll":"Claim all ({{count}})","claimAnd":"{{first}} and {{last}}","claimFailed":"Couldn\'t claim. Try again.","toClaim":"{{count}} to claim","toClaimTag":"To claim","profileClaimOne":"Claim 1 achievement","profileClaimMany":"Claim {{count}} achievements","profileClaimInGame":"Claim {{count}} in {{game}}.","profileClaimMoreInGame":"Claim {{count}} more in {{game}}.","profileClaimInGames":"Claim {{count}} in their games.","profileClaimMoreInGames":"Claim {{count}} more in their games.","progress":"{{value}}/{{target}}","unlockedCount":"{{unlocked}}/{{total}}","difficulty_easy":"Easy","difficulty_medium":"Medium","difficulty_hard":"Hard","tier":"Tier {{tier}}","rarity_common":"Common","rarity_uncommon":"Uncommon","rarity_rare":"Rare","rarity_epic":"Epic","rarity_legendary":"Legendary","rarityLine":"{{tier}}: {{percent}}% of players","rarityUnderTenth":"{{tier}}: under 0.1% of players","secretTitle":"Secret achievement","secretCountOne":"1 secret achievement","secretCountMany":"{{count}} secret achievements","secretHint":"Hint: {{hint}}","secretHintShared":"Hint: {{hint}} (\xd7{{count}})","secretProgress":"Progress: ???","progressLimit_publicGames":"Public lobbies only","progressLimit_publicGamesNotCreative":"Public lobbies only, not creative","progressLimitDetail":"Counts in public lobbies of Bloxd\'s own games, not in private lobbies, your own worlds or custom games","countsInAnyLobby":"Any {{game}} lobby","countsInPublicLobbies":"Public {{game}} lobbies only","countsInPublicGames":"Public lobbies only, no custom games","countsInPublicNonCreativeGames":"Public lobbies only, no Creative, Plots, Doodle or custom games","countsInPublicGameVisits":"Public lobbies only, no custom games. A game counts after a match or {{minutes}} active minutes","countsInPublicGamesPlayed":"Public lobbies only, no custom games. Each match, or {{minutes}} active minutes in games without matches","countsEverywhere":"Everywhere","countsInWithMaxPerMinute":"{{where}}, up to {{max}} a minute","unlockedOn":"Unlocked {{date}}","showcaseLabel":"Your profile showcase","showcaseAdd":"Show on profile","showcaseRemove":"Remove from profile","showcaseFull":"Remove one from your profile to show this","showcaseFailed":"Couldn\'t save your profile. Try again.","readOnly":"Join a game to claim achievements.","noRecordYet":"Play a game to start earning achievements.","showcaseHint":"Pick badges to show here from See all achievements.","loadFailed":"Couldn\'t load achievements.","latest":"Latest","moreGames":"+{{count}} more","gameToEarn":"{{count}} to earn","showAll":"Show all {{count}}","showLess":"Show less","toastUnlocked":"Achievement unlocked","toastUnlockedWith":"Achievement unlocked with {{name}}","toastMoreUnlocked":"{{count}} more achievements unlocked","toastCreator":"Creator achievement","toastBackfillOne":"You already earned 1 achievement in {{game}}","toastBackfillMany":"You already earned {{count}} achievements in {{game}}","toastBackfillAccountOne":"You already earned 1 account achievement","toastBackfillAccountMany":"You already earned {{count}} account achievements","toastClaimIn":"Claim {{what}} in {{game}}","toastToClaim":"{{what}} to claim","toastShow":"Show","toastClaimedOne":"Achievement claimed","toastClaimedMany":"{{count}} achievements claimed","earnedWith":"with {{name}}","earned":"Earned","secretsEarnedOne":"+1 secret earned","secretsEarnedMany":"+{{count}} secrets earned","endsIn":"Ends in {{time}}","timeLeft_days":"{{count}}d","timeLeft_hours":"{{count}}h","timeLeft_minutes":"{{count}}m","limitedTime":"Limited time","limitedTimeOn":"Limited time, {{date}}","friendsHaveOne":"1 friend has this","friendsHaveMany":"{{count}} friends have this","otherFriendsHaveOne":"1 other friend has this","otherFriendsHaveMany":"{{count}} other friends have this","friendsMore":"+{{count}} more","friendsMoreFailed":"Couldn\'t load the rest of your friends. Try again in a moment.","seeAll":"See all achievements","playerAchievements":"{{name}}\'s achievements","creatorGames":"Creator games","setsBack":"Earlier games","setsMore":"More games","creatorGamesNotice":"Made by each game\'s creator. They aren\'t reviewed yet and give no XP.","creatorGamesEmpty":"Play custom games to earn achievements their creators made.","creatorUnlockedCount":"{{count}} unlocked","unverified":"Unverified","unverifiedHint":"Made by the game\'s creator and not reviewed yet","set_account":"Account"}}');
+    (0, Hx(1391).d)(Kx)
+  },
+  40234: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => ax,
+      f: () => jx,
+      h: () => Rx
+    });
+    var Kx = Hx(76),
+      rx = Hx(2037),
+      vx = Hx.n(rx),
+      Bx = Hx(727),
+      ox = Hx(735),
+      fx = Hx(2225),
+      cx = Hx(1834),
+      Tx = Hx(2056),
+      px = Hx(2047),
+      hx = Hx(1326);
+    const Px = new(vx())({
+        ttl: 6e4,
+        max: 100
+      }),
+      Zx = new Set;
+
+    function jx() {
+      Px.clear();
+      for (const xx of Zx) xx()
+    }
+
+    function Yx(xx) {
+      var Ex, Hx, Kx;
+      return `${null!==(Ex=xx.playerUrlId)&&void 0!==Ex?Ex:""}|${null!==(Hx=xx.playerLowerCaseName)&&void 0!==Hx?Hx:""}|${null!==(Kx=xx.achScope)&&void 0!==Kx?Kx:""}|${!0===xx.achAll}`
+    }
+    const Sx = new Set([420, 435]),
+      dx = new WeakSet;
+    const Gx = 1500;
+
+    function ux(xx, Ex) {
+      const Hx = Yx(Ex),
+        Kx = Px.get(Hx);
+      if ((null === Kx || void 0 === Kx ? void 0 : Kx.userContext) === xx) return Kx.response;
+      const rx = async function(xx, Ex) {
+        try {
+          return await xx()
+        } catch (Kx) {
+          var Hx;
+          if (!(Kx instanceof Bx.c) || 429 !== Kx.httpCode) throw Kx;
+          if (await (0, ox.J)((0, Tx.k)(Math.max(Gx, null !== (Hx = Kx.retryAfterMs) && void 0 !== Hx ? Hx : 0))), !Ex()) throw dx.add(Kx), Kx;
+          return xx()
+        }
+      }((() => cx.d.makeSocialApiRequest("/social/get-player-achievements", xx, Ex)), (() => {
+        var xx;
+        return (null === (xx = Px.get(Hx)) || void 0 === xx ? void 0 : xx.response) === rx
+      })).then((xx => function(xx) {
+        var Ex, Hx;
+        return null === xx.achView ? xx : {
+          ...xx,
+          achReleasedScopes: null !== (Ex = xx.achReleasedScopes) && void 0 !== Ex ? Ex : [],
+          achOwnAll: null !== (Hx = xx.achOwnAll) && void 0 !== Hx ? Hx : null
+        }
+      }(xx)));
+      return Px.set(Hx, {
+        userContext: xx,
+        response: rx
+      }), rx.catch((xx => {
+        var Ex;
+        ! function(xx) {
+          xx instanceof Bx.c && Sx.has(xx.httpCode) || xx instanceof Error && dx.has(xx) || (0, fx.reportClientError)("uncaught", xx, `achievements_${(0,px.e)(xx)}`)
+        }(xx), (null === (Ex = Px.get(Hx)) || void 0 === Ex ? void 0 : Ex.response) === rx && Px.delete(Hx)
+      })), rx
+    }
+
+    function ax(xx) {
+      return xx.urlId ? {
+        playerUrlId: xx.urlId
+      } : {
+        playerLowerCaseName: xx.name.toLowerCase()
+      }
+    }
+
+    function Rx(xx) {
+      const {
+        userContext: Ex,
+        isUserContextUpdating: Hx
+      } = (0, hx.c)(), rx = null === xx || void 0 === xx ? void 0 : xx.playerUrlId, vx = null === xx || void 0 === xx ? void 0 : xx.playerLowerCaseName, Bx = null === xx || void 0 === xx ? void 0 : xx.achScope, ox = null === xx || void 0 === xx ? void 0 : xx.achAll, fx = xx && Yx(xx), [cx, Tx] = (0, Kx.useState)({
+        key: null,
+        userContext: null,
+        state: {
+          status: "loading"
+        }
+      }), [px, Px] = (0, Kx.useState)(0);
+      return (0, Kx.useEffect)((() => {
+        const xx = () => {
+          Px((xx => xx + 1))
+        };
+        return Zx.add(xx), () => {
+          Zx.delete(xx)
+        }
+      }), []), (0, Kx.useEffect)((() => {
+        if (null === fx || Hx) return;
+        let xx = !0;
+        return Tx((xx => xx.key === fx && xx.userContext === Ex && "loaded" === xx.state.status ? xx : {
+          key: fx,
+          userContext: Ex,
+          state: {
+            status: "loading"
+          }
+        })), ux(Ex, {
+          playerUrlId: rx,
+          playerLowerCaseName: vx,
+          achScope: Bx,
+          achAll: ox
+        }).then((Hx => {
+          xx && Tx({
+            key: fx,
+            userContext: Ex,
+            state: {
+              status: "loaded",
+              response: Hx
+            }
+          })
+        })).catch((Hx => {
+          console.error("Failed to load player achievements", Hx), xx && Tx({
+            key: fx,
+            userContext: Ex,
+            state: {
+              status: "failed"
+            }
+          })
+        })), () => {
+          xx = !1
+        }
+      }), [fx, Hx, Ex, px]), cx.key === fx ? cx.state : {
+        status: "loading"
+      }
+    }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const xx in modules) Object.freeze(modules[xx]);

@@ -1,116 +1,116 @@
 export const id = 36;
 export const ids = [36];
 export const modules = {
-  64654: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      default: () => dr
+  64848: (xx, Ex, Hx) => {
+    Hx.r(Ex), Hx.d(Ex, {
+      default: () => ox
     });
-    var mr = or(37464);
-    const xr = 1e3 / 3;
+    var Kx = Hx(37539);
+    const rx = 1e3 / 3;
 
-    function Vr(rr, Wr, or) {
-      if ("parenthetical-seconds" === Wr) return ` (${rr}s)`;
-      const mr = `${Math.floor(rr/60)}:${(rr%60).toString().padStart(2,"0")}`;
-      return or ? `${or}${mr}` : mr
+    function vx(xx, Ex, Hx) {
+      if ("parenthetical-seconds" === Ex) return ` (${xx}s)`;
+      const Kx = `${Math.floor(xx/60)}:${(xx%60).toString().padStart(2,"0")}`;
+      return Hx ? `${Hx}${Kx}` : Kx
     }
 
-    function Zr(rr, Wr, or, xr, Vr) {
-      var Zr;
-      const dr = {
-        ...xr.baseNametag
+    function Bx(xx, Ex, Hx, rx, vx) {
+      var Bx;
+      const ox = {
+        ...rx.baseNametag
       };
-      dr.content = [...null !== (Zr = xr.baseNametag.content) && void 0 !== Zr ? Zr : [], {
+      ox.content = [...null !== (Bx = rx.baseNametag.content) && void 0 !== Bx ? Bx : [], {
         str: " "
       }, {
         icon: "Gold Coin"
       }, {
-        str: `: ${(0,mr.c)(Vr)}`
-      }], rr.setOtherEntitySetting(Wr, or, "nameTagInfo", dr)
+        str: `: ${(0,Kx.c)(vx)}`
+      }], xx.setOtherEntitySetting(Ex, Hx, "nameTagInfo", ox)
     }
-    const dr = function(rr, Wr, or, mr) {
-      let dr, {
-        localPlayerId: Rr
-      } = mr;
-      const gr = new Map,
-        Xr = new Map;
-      let nr = 0,
-        Sr = 0;
+    const ox = function(xx, Ex, Hx, Kx) {
+      let ox, {
+        localPlayerId: fx
+      } = Kx;
+      const cx = new Map,
+        Tx = new Map;
+      let px = 0,
+        hx = 0;
       return {
-        onCreate: rr => {
-          dr = rr
+        onCreate: xx => {
+          ox = xx
         },
-        yn: rr => {
-          const Wr = Date.now();
-          for (const [mr, xr] of gr) {
-            const rr = Math.floor((Wr - xr.startTime) / 1e3),
-              Zr = Math.max(0, xr.remainingSeconds - rr);
-            if (Zr === xr.lastRenderedSecond) continue;
-            xr.lastRenderedSecond = Zr;
-            const Xr = {
-                str: Vr(Zr, xr.format, xr.prefix),
-                style: xr.style
+        zp: xx => {
+          const Ex = Date.now();
+          for (const [Kx, rx] of cx) {
+            const xx = Math.floor((Ex - rx.startTime) / 1e3),
+              Bx = Math.max(0, rx.remainingSeconds - xx);
+            if (Bx === rx.lastRenderedSecond) continue;
+            rx.lastRenderedSecond = Bx;
+            const Tx = {
+                str: vx(Bx, rx.format, rx.prefix),
+                style: rx.style
               },
-              nr = {
-                ...xr.baseNametag
+              px = {
+                ...rx.baseNametag
               };
-            var or;
-            if ("content" === xr.location) nr.content = [...null !== (or = xr.baseNametag.content) && void 0 !== or ? or : [], Xr];
-            else nr.subtitle = [Xr];
-            dr.setOtherEntitySetting(Rr, mr, "nameTagInfo", nr), Zr <= 0 && gr.delete(mr)
+            var Hx;
+            if ("content" === rx.location) px.content = [...null !== (Hx = rx.baseNametag.content) && void 0 !== Hx ? Hx : [], Tx];
+            else px.subtitle = [Tx];
+            ox.setOtherEntitySetting(fx, Kx, "nameTagInfo", px), Bx <= 0 && cx.delete(Kx)
           }
-          if (Xr.size > 0 && Wr - nr >= xr) {
-            nr = Wr, Sr = (Sr + 1) % 3;
-            let rr = 0;
-            for (const [or, mr] of Xr) {
-              if (rr++ % 3 !== Sr) continue;
-              const xr = Math.floor((Wr - mr.startTime) / 1e3);
-              if (xr === mr.lastRenderedSecond) continue;
-              mr.lastRenderedSecond = xr;
-              const Vr = mr.accumulatedIncome + mr.incomePerSecond * BigInt(xr);
-              Zr(dr, Rr, or, mr, Vr)
+          if (Tx.size > 0 && Ex - px >= rx) {
+            px = Ex, hx = (hx + 1) % 3;
+            let xx = 0;
+            for (const [Hx, Kx] of Tx) {
+              if (xx++ % 3 !== hx) continue;
+              const rx = Math.floor((Ex - Kx.startTime) / 1e3);
+              if (rx === Kx.lastRenderedSecond) continue;
+              Kx.lastRenderedSecond = rx;
+              const vx = Kx.accumulatedIncome + Kx.incomePerSecond * BigInt(rx);
+              Bx(ox, fx, Hx, Kx, vx)
             }
           }
         },
-        onReceivedMessageFromServer: (rr, Wr) => {
-          if ("startCountdown" === rr) gr.set(Wr.eId, {
-            baseNametag: Wr.baseNametag,
-            remainingSeconds: Wr.remainingSeconds,
+        onReceivedMessageFromServer: (xx, Ex) => {
+          if ("startCountdown" === xx) cx.set(Ex.eId, {
+            baseNametag: Ex.baseNametag,
+            remainingSeconds: Ex.remainingSeconds,
             startTime: Date.now(),
-            format: Wr.format,
-            location: Wr.location,
-            prefix: Wr.prefix,
-            style: Wr.style,
+            format: Ex.format,
+            location: Ex.location,
+            prefix: Ex.prefix,
+            style: Ex.style,
             lastRenderedSecond: -1
           });
-          else if ("stopCountdown" === rr) gr.delete(Wr.eId);
-          else if ("startIncomeTicking" === rr) {
-            const rr = {
-              baseNametag: Wr.baseNametag,
-              accumulatedIncome: BigInt(Wr.accumulatedIncome),
-              incomePerSecond: BigInt(Wr.incomePerSecond),
+          else if ("stopCountdown" === xx) cx.delete(Ex.eId);
+          else if ("startIncomeTicking" === xx) {
+            const xx = {
+              baseNametag: Ex.baseNametag,
+              accumulatedIncome: BigInt(Ex.accumulatedIncome),
+              incomePerSecond: BigInt(Ex.incomePerSecond),
               startTime: Date.now(),
               lastRenderedSecond: -1
             };
-            Xr.set(Wr.eId, rr), Zr(dr, Rr, Wr.eId, rr, rr.accumulatedIncome)
-          } else "stopIncomeTicking" === rr && Xr.delete(Wr.eId) && dr.setOtherEntitySetting(Rr, Wr.eId, "nameTagInfo", {
+            Tx.set(Ex.eId, xx), Bx(ox, fx, Ex.eId, xx, xx.accumulatedIncome)
+          } else "stopIncomeTicking" === xx && Tx.delete(Ex.eId) && ox.setOtherEntitySetting(fx, Ex.eId, "nameTagInfo", {
             content: []
           })
         },
-        onPlayerAltAction: (rr, Wr, or, mr, xr, Vr) => {
-          if (Vr && "Mesh" === dr.getEntityType(Vr)) {
-            const Wr = dr.getEntityName(Vr);
-            "Upgrades" === Wr ? dr.openShop(rr, !1, "Upgrades") : "Items" === Wr ? dr.openShop(rr, !1, "Items") : "Prestige" === Wr ? dr.openShop(rr, !1, "Prestige") : "Collections" === Wr ? dr.openShop(rr, !1, "Collections") : "Base Skins" === Wr ? dr.openShop(rr, !1, "Base Skins") : "Gauntlet" === Wr ? dr.openShop(rr, !1, "Gauntlet") : "Diamond Shop" === Wr && dr.openShop(rr, !1, "Diamond Shop")
+        onPlayerAltAction: (xx, Ex, Hx, Kx, rx, vx) => {
+          if (vx && "Mesh" === ox.getEntityType(vx)) {
+            const Ex = ox.getEntityName(vx);
+            "Upgrades" === Ex ? ox.openShop(xx, !1, "Upgrades") : "Items" === Ex ? ox.openShop(xx, !1, "Items") : "Prestige" === Ex ? ox.openShop(xx, !1, "Prestige") : "Collections" === Ex ? ox.openShop(xx, !1, "Collections") : "Base Skins" === Ex ? ox.openShop(xx, !1, "Base Skins") : "Gauntlet" === Ex ? ox.openShop(xx, !1, "Gauntlet") : "Diamond Shop" === Ex && ox.openShop(xx, !1, "Diamond Shop")
           }
         }
       }
     }
   },
-  37464: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => xr,
-      f: () => Zr
+  37539: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => rx,
+      d: () => Bx
     });
-    const mr = [{
+    const Kx = [{
       threshold: 10n ** 180n,
       suffix: "NoQig"
     }, {
@@ -292,67 +292,67 @@ export const modules = {
       suffix: "K"
     }];
 
-    function xr(rr) {
-      let Wr, or = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
-      if ("number" === typeof rr) {
-        if (!Number.isFinite(rr)) return "0";
-        if (Math.abs(rr) < 100) {
-          const Wr = rr < 0 ? "-" : "",
-            or = Math.abs(rr);
-          return or >= 10 ? `${Wr}${or.toFixed(1).replace(/\.0$/,"")}` : `${Wr}${or.toFixed(2).replace(/\.?0+$/,"")}`
+    function rx(xx) {
+      let Ex, Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
+      if ("number" === typeof xx) {
+        if (!Number.isFinite(xx)) return "0";
+        if (Math.abs(xx) < 100) {
+          const Ex = xx < 0 ? "-" : "",
+            Hx = Math.abs(xx);
+          return Hx >= 10 ? `${Ex}${Hx.toFixed(1).replace(/\.0$/,"")}` : `${Ex}${Hx.toFixed(2).replace(/\.?0+$/,"")}`
         }
-        Wr = BigInt(Math.floor(rr))
-      } else Wr = rr;
-      const xr = Wr < 0n ? -Wr : Wr,
-        Vr = Wr < 0n ? "-" : "",
-        Zr = xr.toString();
-      if (Zr.length <= or) return `${Vr}${Zr}`;
-      const dr = 3 * Math.floor((Zr.length - 1) / 3);
-      if (dr < 3) return `${Vr}${Zr}`;
-      if (dr > 3 * mr.length) {
-        const rr = Zr[0],
-          Wr = Zr.slice(1, 3).replace(/0+$/, "");
-        return `${Vr}${Wr?`${rr}.${Wr}`:rr}e${Zr.length-1}`
+        Ex = BigInt(Math.floor(xx))
+      } else Ex = xx;
+      const rx = Ex < 0n ? -Ex : Ex,
+        vx = Ex < 0n ? "-" : "",
+        Bx = rx.toString();
+      if (Bx.length <= Hx) return `${vx}${Bx}`;
+      const ox = 3 * Math.floor((Bx.length - 1) / 3);
+      if (ox < 3) return `${vx}${Bx}`;
+      if (ox > 3 * Kx.length) {
+        const xx = Bx[0],
+          Ex = Bx.slice(1, 3).replace(/0+$/, "");
+        return `${vx}${Ex?`${xx}.${Ex}`:xx}e${Bx.length-1}`
       }
       const {
-        threshold: Rr,
-        suffix: gr
-      } = mr[mr.length - dr / 3], Xr = xr / Rr, nr = Number(1000n * (xr % Rr) / Rr), Sr = Number(Xr) + nr / 1e3;
-      let Er;
-      return Er = Sr >= 100 ? Math.floor(Sr).toString() : Sr >= 10 ? Sr.toFixed(1).replace(/\.0$/, "") : Sr.toFixed(2).replace(/\.?0+$/, ""), `${Vr}${Er}${gr}`
+        threshold: fx,
+        suffix: cx
+      } = Kx[Kx.length - ox / 3], Tx = rx / fx, px = Number(1000n * (rx % fx) / fx), hx = Number(Tx) + px / 1e3;
+      let Px;
+      return Px = hx >= 100 ? Math.floor(hx).toString() : hx >= 10 ? hx.toFixed(1).replace(/\.0$/, "") : hx.toFixed(2).replace(/\.?0+$/, ""), `${vx}${Px}${cx}`
     }
-    const Vr = mr.map((rr => {
+    const vx = Kx.map((xx => {
       let {
-        threshold: Wr,
-        suffix: or
-      } = rr;
+        threshold: Ex,
+        suffix: Hx
+      } = xx;
       return {
-        threshold: Number(Wr),
-        suffix: or
+        threshold: Number(Ex),
+        suffix: Hx
       }
-    })).filter((rr => {
+    })).filter((xx => {
       let {
-        threshold: Wr
-      } = rr;
-      return Number.isFinite(Wr)
+        threshold: Ex
+      } = xx;
+      return Number.isFinite(Ex)
     }));
 
-    function Zr(rr) {
-      const Wr = Math.abs(rr),
-        or = rr < 0 ? "-" : "";
+    function Bx(xx) {
+      const Ex = Math.abs(xx),
+        Hx = xx < 0 ? "-" : "";
       for (const {
-          threshold: mr,
-          suffix: xr
+          threshold: Kx,
+          suffix: rx
         }
-        of Vr)
-        if (Wr >= mr) {
-          const rr = Wr / mr;
-          if (rr >= 1e3) return `${or}${Wr.toExponential(2).replace("e+","e")}`;
-          let Vr;
-          return Vr = rr >= 100 ? Math.floor(rr).toString() : rr >= 10 ? rr.toFixed(1).replace(/\.0$/, "") : rr.toFixed(2).replace(/\.?0+$/, ""), `${or}${Vr}${xr}`
-        } return `${or}${Wr}`
+        of vx)
+        if (Ex >= Kx) {
+          const xx = Ex / Kx;
+          if (xx >= 1e3) return `${Hx}${Ex.toExponential(2).replace("e+","e")}`;
+          let vx;
+          return vx = xx >= 100 ? Math.floor(xx).toString() : xx >= 10 ? xx.toFixed(1).replace(/\.0$/, "") : xx.toFixed(2).replace(/\.?0+$/, ""), `${Hx}${vx}${rx}`
+        } return `${Hx}${Ex}`
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const xx in modules) Object.freeze(modules[xx]);

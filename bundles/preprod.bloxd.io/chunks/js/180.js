@@ -1,186 +1,174 @@
 export const id = 180;
 export const ids = [180];
 export const modules = {
-  8954: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Zr,
-      f: () => dr
+  37215: (xx, Ex, Hx) => {
+    Hx.r(Ex), Hx.d(Ex, {
+      compilePagePack: () => Tx,
+      prefetchCompiler: () => fx,
+      reconcileHint: () => cx
     });
-    var mr = or(103);
-    const xr = "AW-16469618203",
-      Vr = !(0, mr.isMobileApp)();
+    var Kx = Hx(9037),
+      rx = Hx(9076),
+      vx = Hx(5339),
+      Bx = Hx(9060),
+      ox = Hx(9069);
 
-    function Zr() {
-      Vr && window.gtag("config", xr)
+    function fx() {
+      (0, Kx.loadPageShaderPackCompiler)()
     }
-
-    function dr() {
-      Vr && (window.gtag ? window.gtag("event", "conversion", {
-        send_to: `${xr}/ipUBCJKWoJUZEJvcqa09`
-      }) : console.error("window.gtag not defined"))
+    async function cx() {
+      const xx = await (0, Kx.loadPageShaderPackCompiler)();
+      await (xx ? (0, rx.reconcileStoredShaderPackHint)(xx) : (0, rx.forgetShaderPackActiveHint)())
     }
-  },
-  8948: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      BloxdFirebaseSdk: () => Er
-    });
-    var mr = or(1323),
-      xr = or(5303),
-      Vr = or(8954),
-      Zr = or(113),
-      dr = or(103),
-      Rr = or(2031),
-      gr = or(2489);
-    const Xr = {
-      apiKey: "AIzaSyCJ-G6m_NyA3P021v-ugDmMmkcKysUebSE",
-      authDomain: "bloxd-ee1aa.firebaseapp.com",
-      projectId: "bloxd-ee1aa",
-      storageBucket: "bloxd-ee1aa.appspot.com",
-      messagingSenderId: "758847442742",
-      appId: "1:758847442742:web:7bb74eb261641e30f02d97"
-    };
-    var nr = or(2136),
-      Sr = or(2058);
-    class Er {
-      constructor() {}
-      static async setup() {
-        try {
-          return await Er.setupInternal()
-        } catch (rr) {
-          return console.error("Failed to setup Firebase SDK:", rr), null
+    async function Tx(xx) {
+      var Ex;
+      const Hx = await (0, Kx.loadPageShaderPackCompiler)();
+      if (!Hx) return {
+        status: "none"
+      };
+      const fx = await (0, ox.withCurrentPreset)(xx, Hx);
+      let cx = null;
+      const Tx = () => cx ??= Hx.Zk((0, rx.storedShaderPackFiles)(fx), (0, vx.shaderPackTextures)()),
+        px = await (0, Bx.c)(fx, Hx, Tx),
+        hx = (0, rx.storedPackOutcome)(px, Hx);
+      if ("none" === hx.kind || void 0 !== (null === (Ex = xx.validation) || void 0 === Ex ? void 0 : Ex.failedInGame)) return {
+        status: "none"
+      };
+      const Px = Tx();
+      if ("blocked" === hx.kind) return {
+        status: "blocked",
+        messageKey: hx.messageKey,
+        variants: 0 === Px.errors.length ? Px.variants : null
+      };
+      if (Px.errors.length > 0) return console.error("Shader pack failed to compile after passing validation", Px.errors), {
+        status: "none"
+      };
+      const {
+        name: Zx,
+        keepCircleShadows: jx
+      } = px.manifest, Yx = (0, ox.shippedPresetOf)(px);
+      return {
+        status: "active",
+        pack: {
+          name: Zx,
+          variants: Px.variants,
+          keepCircleShadows: !0 === jx,
+          ...Yx && {
+            preset: Yx,
+            presetCopy: px
+          }
         }
       }
-      static async setupInternal() {
-        const rr = await Promise.all([or.e(305), or.e(304)]).then((() => or(41873))),
-          Wr = await Promise.all([or.e(305), or.e(306)]).then((() => or(41896))),
-          Br = await Promise.all([or.e(305), or.e(307)]).then((() => or(41900))),
-          Nr = rr.initializeApp({
-            ...Xr,
-            measurementId: xr.bloxdGa4MeasurementId
+    }
+  },
+  9060: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => Tx,
+      c: () => Px,
+      g: () => px
+    });
+    var Kx = Hx(5283),
+      rx = Hx(9069),
+      vx = Hx(9076),
+      Bx = Hx(5339),
+      ox = Hx(776);
+    const fx = 100,
+      cx = ["Not implemented as constant expression", "invalid `switch` case selector value"];
+
+    function Tx(xx) {
+      var Ex;
+      const Hx = null !== (Ex = xx.warnings) && void 0 !== Ex ? Ex : [],
+        Kx = xx.errors.length > 0 && 0 === xx.moreErrors && xx.errors.every((xx => null !== xx.file && cx.some((Ex => xx.message.includes(Ex))) && Hx.some((Ex => Ex.file === xx.file && Ex.line === xx.line))));
+      return Kx ? {
+        forWarnings: Kx,
+        errors: Hx,
+        warnings: []
+      } : {
+        forWarnings: Kx,
+        errors: xx.errors,
+        warnings: Hx
+      }
+    }
+
+    function px(xx, Ex, Hx) {
+      let Kx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, ox.z)();
+      return hx(xx, xx.Zk(Ex, (0, Bx.shaderPackTextures)()), Hx, Kx)
+    }
+    async function hx(xx, Ex, Hx, rx) {
+      if (Ex.errors.length > 0) return Zx(xx, Ex.errors, Ex);
+      const vx = await
+      function(xx) {
+        return (0, ox.e)(xx, "validate the shader pack")
+      }(rx);
+      if (!vx) return null;
+      if (void 0 !== Hx && (0, Kx.n)(Hx)) return Zx(xx, [], Ex);
+      const Bx = await async function(xx) {
+        try {
+          return await xx.requestDevice()
+        } catch (Ex) {
+          return console.error("Couldn't get a WebGPU device to validate the shader pack.", Ex), null
+        }
+      }(vx);
+      if (!Bx) return null;
+      let fx = !1;
+      Bx.lost.then((() => {
+        fx = !0
+      }));
+      try {
+        const Hx = await Promise.all(Ex.validationModules.map((Ex => async function(xx, Ex, Hx) {
+          Ex.pushErrorScope("validation");
+          const Kx = Ex.createShaderModule({
+              code: Hx.code
+            }),
+            rx = Ex.popErrorScope(),
+            {
+              messages: vx
+            } = await Kx.getCompilationInfo(),
+            Bx = vx.filter((xx => "error" === xx.type)).map((Ex => xx.mapValidationMessage(Hx, Ex))),
+            ox = await rx;
+          ox && 0 === Bx.length && Bx.push({
+            file: null,
+            line: 0,
+            message: ox.message,
+            variants: [Hx.key]
           });
-        (0, xr.setUpGtag)(), window.gtag("config", xr.bloxdGa4MeasurementId), (0, xr.markBloxdGa4Configured)(), (0, Vr.d)();
-        const Ur = Wr.getAnalytics(Nr),
-          zr = {
-            portal: Zr.currentUrl.getSearchParam("portal") || "root",
-            loggedIn: !1
-          };
-        Wr.setUserProperties(Ur, zr);
-        const Dr = Br.initializeAuth(Nr, {
-          persistence: [Br.indexedDBLocalPersistence, Br.browserLocalPersistence, Br.browserSessionPersistence],
-          popupRedirectResolver: (0, dr.isMobileApp)() ? void 0 : Br.browserPopupRedirectResolver
-        });
-        Br.useDeviceLanguage(Dr);
-        const pr = new Br.GoogleAuthProvider;
-        pr.setCustomParameters({
-          prompt: "select_account"
-        });
-        const Kr = new Br.OAuthProvider(mr.m[mr.c.APPLE]),
-          Lr = new Br.OAuthProvider(mr.m[mr.c.MICROSOFT]);
-        Lr.setCustomParameters({
-          prompt: "select_account",
-          tenant: "consumers"
-        });
-        const lr = {
-          [mr.c.GOOGLE]: pr,
-          [mr.c.APPLE]: Kr,
-          [mr.c.MICROSOFT]: Lr
+          return Bx
+        }(xx, Bx, Ex))));
+        return fx ? null : Zx(xx, xx.Yk(Hx.flat()), Ex)
+      } catch (cx) {
+        return console.error("Couldn't validate the shader pack on WebGPU.", cx), null
+      } finally {
+        Bx.destroy()
+      }
+    }
+    async function Px(xx, Ex) {
+      var Hx, Kx;
+      let fx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => Ex.Zk((0, vx.storedShaderPackFiles)(xx), (0, Bx.shaderPackTextures)());
+      if (!(0, vx.shaderPackNeedsCheck)(xx, Ex) || (0, vx.isOtherApiVersion)(xx) || null !== (Hx = xx.validation) && void 0 !== Hx && Hx.failedInGame) return xx;
+      const cx = await hx(Ex, fx(), (0, rx.shippedPresetOf)(xx), (0, ox.z)());
+      if (!cx) return xx;
+      const Tx = !1 === (null === (Kx = xx.validation) || void 0 === Kx ? void 0 : Kx.ok) && !xx.validation.fromRecheck,
+        px = {
+          ...xx,
+          validation: Tx ? cx : {
+            ...cx,
+            fromRecheck: !0
+          }
         };
-        window.gtag("set", {
-          cookie_flags: "SameSite=None;Secure"
-        }), await new Promise((rr => {
-          const Wr = Br.onIdTokenChanged(Dr, (or => {
-            Wr(), rr()
-          }))
-        }));
-        class Qr extends Er {
-          setUserProperties(rr) {
-            Wr.setUserProperties(Ur, rr)
-          }
-          onIdTokenChanged(rr) {
-            Br.onIdTokenChanged(Dr, rr)
-          }
-          canSignIn() {
-            return !0
-          }
-          async signInWithPopup(rr) {
-            var Wr;
-            const or = await Br.signInWithPopup(Dr, lr[rr]);
-            return null !== (Wr = null === or || void 0 === or ? void 0 : or.user) && void 0 !== Wr ? Wr : null
-          }
-          async getCurrentUser(rr) {
-            const Wr = Dr.currentUser;
-            if (!Wr) return null;
-            const {
-              signInProvider: or
-            } = await Wr.getIdTokenResult(!1);
-            return or === mr.m[rr] ? Wr : null
-          }
-          async signOut(rr) {
-            null !== await this.getCurrentUser(rr) && await Br.signOut(Dr)
-          }
-        }
-        async function Fr(rr, Wr) {
-          const or = await Rr.appBridge.request(`${rr}.${Wr}`, {});
-          if (null === or) return null;
-          const mr = "google" === rr ? Br.GoogleAuthProvider.credential(or.idToken) : Kr.credential({
-            idToken: or.idToken
-          });
-          return (await Br.signInWithCredential(Dr, mr)).user
-        }
-        class ar extends Er {
-          setUserProperties(rr) {
-            Wr.setUserProperties(Ur, rr)
-          }
-          onIdTokenChanged(rr) {
-            Br.onIdTokenChanged(Dr, rr)
-          }
-          canSignIn(rr) {
-            return null !== (0, gr.d)(rr)
-          }
-          async signInWithPopup(rr) {
-            const Wr = (0, gr.d)(rr);
-            if (null === Wr) return console.warn(`The app can't sign in with ${rr}; check canSignIn first`), null;
-            try {
-              return await Fr(Wr, "signIn")
-            } catch (or) {
-              if (or instanceof Sr.e && "timeout" === or.code) return null;
-              throw (0, nr.reportClientError)("login_failed", or, `app_${Wr}`), or
-            }
-          }
-          async getCurrentUser(rr) {
-            const Wr = Dr.currentUser;
-            if (Wr) {
-              const {
-                signInProvider: or
-              } = await Wr.getIdTokenResult(!1);
-              if (or === mr.m[rr]) return Wr
-            }
-            const or = (0, gr.d)(rr);
-            if (null === or) return null;
-            try {
-              return await Fr(or, "getCurrentUser")
-            } catch (xr) {
-              return console.error(`Failed to get the current ${rr} user from the app:`, xr), null
-            }
-          }
-          async signOut(rr) {
-            const Wr = (0, gr.d)(rr);
-            null !== Wr && Rr.appBridge.request(`${Wr}.signOut`, {}).catch((Wr => {
-              console.error(`Failed to sign out of ${rr} in the app:`, Wr)
-            }));
-            const or = Dr.currentUser;
-            if (or) {
-              const {
-                signInProvider: Wr
-              } = await or.getIdTokenResult(!1);
-              Wr === mr.m[rr] && await Br.signOut(Dr)
-            }
-          }
-        }
-        return (0, dr.isMobileApp)() ? (await Rr.appBridge.ready, new ar) : new Qr
+      return await (0, vx.replaceShaderPack)(xx, px, Ex) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), px
+    }
+
+    function Zx(xx, Ex, Hx) {
+      return {
+        headerVersion: (0, vx.pageShaderPackValidationVersion)(xx),
+        ok: 0 === Ex.length,
+        errors: Ex.slice(0, fx),
+        moreErrors: Math.max(0, Ex.length - fx),
+        offInStrict: Hx.offInStrict,
+        warnings: Hx.warnings
       }
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const xx in modules) Object.freeze(modules[xx]);

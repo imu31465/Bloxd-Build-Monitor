@@ -1,25 +1,25 @@
 export const id = 9;
 export const ids = [9];
 export const modules = {
-  6877: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => dr,
-      f: () => Rr,
-      g: () => Sr,
-      j: () => Zr,
-      k: () => Er,
-      n: () => Br
+  7055: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      e: () => ox,
+      f: () => fx,
+      g: () => hx,
+      h: () => Bx,
+      l: () => Px,
+      m: () => Zx
     });
-    var mr = or(1587),
-      xr = or(6886);
-    const Vr = "skyblock_hub";
+    var Kx = Hx(1646),
+      rx = Hx(7062);
+    const vx = "skyblock_hub";
 
-    function Zr() {
-      var rr;
-      const Wr = (0, mr.c)();
-      return Wr.gameNameWithVariation !== Vr || null === Wr.websocketUrl ? null : `${Wr.websocketUrl} ${null!==(rr=Wr.lobbyName)&&void 0!==rr?rr:""}`
+    function Bx() {
+      var xx;
+      const Ex = (0, Kx.c)();
+      return Ex.gameNameWithVariation !== vx || null === Ex.websocketUrl ? null : `${Ex.websocketUrl} ${null!==(xx=Ex.lobbyName)&&void 0!==xx?xx:""}`
     }
-    const dr = new Map([
+    const ox = new Map([
         ["richest", "rich"],
         ["skill_level_v2_foraging", "forag"],
         ["skill_level_v2_combat", "combat"],
@@ -27,32 +27,32 @@ export const modules = {
         ["skill_level_v2_farming", "farm"],
         ["skill_level_v2_fishing", "fish"]
       ]),
-      Rr = "other",
-      gr = new Map;
-    let Xr = null,
-      nr = new Map;
+      fx = "other",
+      cx = new Map;
+    let Tx = null,
+      px = new Map;
 
-    function Sr() {
-      gr.clear(), Xr = null
+    function hx() {
+      cx.clear(), Tx = null
     }
 
-    function Er(rr, Wr, or, mr) {
-      var Vr, Sr;
-      const Er = Zr();
-      if (null === Er) return;
-      Er !== Xr && (gr.clear(), Xr = Er);
-      const Br = (0, xr.k)(rr, {}),
-        Nr = "string" === typeof Br.opts ? Br.opts : null,
-        Ur = "string" === typeof Br.top ? Br.top : null,
-        zr = JSON.stringify(null !== (Vr = Br.around) && void 0 !== Vr ? Vr : null),
-        Dr = function(rr) {
-          var Wr;
-          const or = null === (Wr = (0, xr.k)(rr, null)) || void 0 === Wr ? void 0 : Wr.leaderboard;
-          return "string" === typeof or ? or : ""
-        }(Nr),
-        pr = null !== (Sr = dr.get(Dr)) && void 0 !== Sr ? Sr : Rr;
-      let Kr = nr.get(pr);
-      void 0 === Kr && (Kr = {
+    function Px(xx, Ex, Hx, Kx) {
+      var vx, hx;
+      const Px = Bx();
+      if (null === Px) return;
+      Px !== Tx && (cx.clear(), Tx = Px);
+      const Zx = (0, rx.g)(xx, {}),
+        jx = "string" === typeof Zx.opts ? Zx.opts : null,
+        Yx = "string" === typeof Zx.top ? Zx.top : null,
+        Sx = JSON.stringify(null !== (vx = Zx.around) && void 0 !== vx ? vx : null),
+        dx = function(xx) {
+          var Ex;
+          const Hx = null === (Ex = (0, rx.g)(xx, null)) || void 0 === Ex ? void 0 : Ex.leaderboard;
+          return "string" === typeof Hx ? Hx : ""
+        }(jx),
+        Gx = null !== (hx = ox.get(dx)) && void 0 !== hx ? hx : fx;
+      let ux = px.get(Gx);
+      void 0 === ux && (ux = {
         rasters: 0,
         first: 0,
         same: 0,
@@ -61,258 +61,258 @@ export const modules = {
         opts: 0,
         pixels: 0,
         ms: 0
-      }, nr.set(pr, Kr)), Kr.rasters++, Kr.pixels += Wr * or, Kr.ms += mr;
-      const Lr = gr.get(Dr);
-      void 0 === Lr ? Kr.first++ : Lr.text === rr ? Kr.same++ : Lr.top !== Ur ? Kr.top++ : Lr.around !== zr ? Kr.around++ : Kr.opts++, gr.set(Dr, {
-        text: rr,
-        top: Ur,
-        around: zr
+      }, px.set(Gx, ux)), ux.rasters++, ux.pixels += Ex * Hx, ux.ms += Kx;
+      const ax = cx.get(dx);
+      void 0 === ax ? ux.first++ : ax.text === xx ? ux.same++ : ax.top !== Yx ? ux.top++ : ax.around !== Sx ? ux.around++ : ux.opts++, cx.set(dx, {
+        text: xx,
+        top: Yx,
+        around: Sx
       })
     }
 
-    function Br() {
-      const rr = nr;
-      return nr = new Map, rr
+    function Zx() {
+      const xx = px;
+      return px = new Map, xx
     }
   },
-  6868: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      startBoardRasterDebug: () => Nr
+  7048: (xx, Ex, Hx) => {
+    Hx.r(Ex), Hx.d(Ex, {
+      startBoardRasterDebug: () => jx
     });
-    var mr = or(6877);
-    const xr = 6e4,
-      Vr = 5,
-      Zr = [...mr.d.values(), mr.f];
-    var dr = or(2763);
-    const Rr = 1e3,
-      gr = [];
-    let Xr = 0,
-      nr = 0,
-      Sr = 0,
-      Er = 0,
-      Br = !1;
+    var Kx = Hx(7055);
+    const rx = 6e4,
+      vx = 5,
+      Bx = [...Kx.e.values(), Kx.f];
+    var ox = Hx(2888);
+    const fx = 1e3,
+      cx = [];
+    let Tx = 0,
+      px = 0,
+      hx = 0,
+      Px = 0,
+      Zx = !1;
 
-    function Nr() {
-      (0, dr.s)() && (0, dr.B)((() => {
-        zr(), Dr()
-      })), Er = Date.now(), document.addEventListener("visibilitychange", (() => {
-        Br ||= document.hidden
-      })), setInterval(Ur, Rr)
+    function jx() {
+      (0, ox.s)() && (0, ox.A)((() => {
+        Sx(), dx()
+      })), Px = Date.now(), document.addEventListener("visibilitychange", (() => {
+        Zx ||= document.hidden
+      })), setInterval(Yx, fx)
     }
 
-    function Ur() {
-      const rr = Date.now(),
-        Wr = Math.max(0, rr - Er);
-      Er = rr;
-      const or = Br || document.hidden;
-      if (Br = document.hidden, null === (0, mr.j)()) return zr(), void(0, mr.g)();
-      nr += Wr, or && (Sr += Wr), nr >= xr && zr()
+    function Yx() {
+      const xx = Date.now(),
+        Ex = Math.max(0, xx - Px);
+      Px = xx;
+      const Hx = Zx || document.hidden;
+      if (Zx = document.hidden, null === (0, Kx.h)()) return Sx(), void(0, Kx.g)();
+      px += Ex, Hx && (hx += Ex), px >= rx && Sx()
     }
 
-    function zr() {
-      const rr = (0, mr.n)();
-      if (0 === rr.size && (0 === nr || Sr >= nr)) return nr = 0, void(Sr = 0);
-      const Wr = function(rr) {
+    function Sx() {
+      const xx = (0, Kx.m)();
+      if (0 === xx.size && (0 === px || hx >= px)) return px = 0, void(hx = 0);
+      const Ex = function(xx) {
         let {
-          minute: Wr,
-          hubMs: or,
-          hiddenMs: mr,
-          counts: xr
-        } = rr;
-        const Vr = [`boards v1 min=${Wr} hubS=${Math.round(or/1e3)} hidS=${Math.round(mr/1e3)}`];
-        for (const dr of Zr) {
-          const rr = xr.get(dr);
-          if (void 0 === rr || 0 === rr.rasters) continue;
-          const Wr = (rr.pixels / 1e6).toFixed(1);
-          Vr.push(`${dr}=${rr.rasters}/${rr.first}/${rr.same}/${rr.top}/${rr.around}/${rr.opts}/${Wr}/${Math.round(rr.ms)}`)
+          minute: Ex,
+          hubMs: Hx,
+          hiddenMs: Kx,
+          counts: rx
+        } = xx;
+        const vx = [`boards v1 min=${Ex} hubS=${Math.round(Hx/1e3)} hidS=${Math.round(Kx/1e3)}`];
+        for (const ox of Bx) {
+          const xx = rx.get(ox);
+          if (void 0 === xx || 0 === xx.rasters) continue;
+          const Ex = (xx.pixels / 1e6).toFixed(1);
+          vx.push(`${ox}=${xx.rasters}/${xx.first}/${xx.same}/${xx.top}/${xx.around}/${xx.opts}/${Ex}/${Math.round(xx.ms)}`)
         }
-        return 1 === Vr.length && Vr.push("none"), Vr.join(" ")
+        return 1 === vx.length && vx.push("none"), vx.join(" ")
       }({
-        minute: Xr,
-        hubMs: nr,
-        hiddenMs: Sr,
-        counts: rr
+        minute: Tx,
+        hubMs: px,
+        hiddenMs: hx,
+        counts: xx
       });
-      Xr++, nr = 0, Sr = 0, (0, dr.s)() ? (gr.push(Wr), gr.length >= Vr && Dr()) : (0, dr.k)("boards", Wr)
+      Tx++, px = 0, hx = 0, (0, ox.s)() ? (cx.push(Ex), cx.length >= vx && dx()) : (0, ox.m)("boards", Ex)
     }
 
-    function Dr() {
-      for (const rr of gr.splice(0))(0, dr.k)("boards", rr)
+    function dx() {
+      for (const xx of cx.splice(0))(0, ox.m)("boards", xx)
     }
   },
-  6886: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Nr,
-      g: () => Br,
-      h: () => Sr,
-      k: () => Xr,
-      m: () => nr
+  7062: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => jx,
+      d: () => Zx,
+      f: () => hx,
+      g: () => Tx,
+      h: () => px
     });
-    var mr = or(3673),
-      xr = or(423);
-    const Vr = 1024,
-      Zr = 1536,
-      dr = 2 * mr.k + 1,
-      Rr = new Intl.NumberFormat("en", {
+    var Kx = Hx(3722),
+      rx = Hx(468);
+    const vx = 1024,
+      Bx = 1536,
+      ox = 2 * Kx.l + 1,
+      fx = new Intl.NumberFormat("en", {
         maximumSignificantDigits: 15
       }),
-      gr = 1.5;
+      cx = 1.5;
 
-    function Xr(rr, Wr, or) {
-      if ("string" !== typeof rr) return Wr;
+    function Tx(xx, Ex, Hx) {
+      if ("string" !== typeof xx) return Ex;
       try {
-        const or = JSON.parse(rr);
-        return or && "object" === typeof or ? or : Wr
-      } catch (mr) {
-        return void 0 !== or && console.error(`Couldn't parse ${or}`, mr), Wr
+        const Hx = JSON.parse(xx);
+        return Hx && "object" === typeof Hx ? Hx : Ex
+      } catch (Kx) {
+        return void 0 !== Hx && console.error(`Couldn't parse ${Hx}`, Kx), Ex
       }
     }
 
-    function nr(rr) {
-      return Xr(rr, null, "a leaderboard's rows")
+    function px(xx) {
+      return Tx(xx, null, "a leaderboard's rows")
     }
 
-    function Sr(rr, Wr) {
-      var or, mr;
-      return null !== Wr && void 0 !== Wr ? Wr : {
-        status: null !== (or = rr.status) && void 0 !== or ? or : "loading",
-        entries: null !== (mr = rr.entries) && void 0 !== mr ? mr : []
+    function hx(xx, Ex) {
+      var Hx, Kx;
+      return null !== Ex && void 0 !== Ex ? Ex : {
+        status: null !== (Hx = xx.status) && void 0 !== Hx ? Hx : "loading",
+        entries: null !== (Kx = xx.entries) && void 0 !== Kx ? Kx : []
       }
     }
 
-    function Er(rr, Wr) {
-      return "number" === typeof rr && Number.isFinite(rr) && rr > 0 ? rr : Wr
+    function Px(xx, Ex) {
+      return "number" === typeof xx && Number.isFinite(xx) && xx > 0 ? xx : Ex
     }
 
-    function Br(rr, Wr) {
-      const or = Er(rr.size, 1);
-      let mr = Er(rr.width, Er(2.5 * or, 2.5)),
-        xr = Er(rr.height, Er(3.75 * or, 3.75));
-      Number.isFinite(Vr * xr / mr) && Number.isFinite(Zr * mr / xr) || (mr = 2.5, xr = 3.75);
-      const dr = xr / mr,
-        Rr = Math.max(1, Math.min(Vr, Wr / dr));
+    function Zx(xx, Ex) {
+      const Hx = Px(xx.size, 1);
+      let Kx = Px(xx.width, Px(2.5 * Hx, 2.5)),
+        rx = Px(xx.height, Px(3.75 * Hx, 3.75));
+      Number.isFinite(vx * rx / Kx) && Number.isFinite(Bx * Kx / rx) || (Kx = 2.5, rx = 3.75);
+      const ox = rx / Kx,
+        fx = Math.max(1, Math.min(vx, Ex / ox));
       return {
-        width: mr,
-        height: xr,
-        layoutWidth: Math.max(Vr, Zr / dr),
-        layoutHeight: Math.max(Zr, Vr * dr),
-        pixelWidth: Math.round(Rr),
-        pixelHeight: Math.round(Math.max(1, Math.min(Wr, Rr * dr)))
+        width: Kx,
+        height: rx,
+        layoutWidth: Math.max(vx, Bx / ox),
+        layoutHeight: Math.max(Bx, vx * ox),
+        pixelWidth: Math.round(fx),
+        pixelHeight: Math.round(Math.max(1, Math.min(Ex, fx * ox)))
       }
     }
 
-    function Nr(rr, Wr, or, Zr, Xr, nr) {
-      rr.setTransform(1, 0, 0, 1, 0, 0), rr.fillStyle = xr.E.defaultNameTagBackground, rr.fillRect(0, 0, Wr, or), rr.scale(Wr / Zr.layoutWidth, or / Zr.layoutHeight), rr.translate((Zr.layoutWidth - Vr) / 2, 0),
-        function(rr, Wr, or, Vr) {
-          var Zr, Xr, nr, Sr;
+    function jx(xx, Ex, Hx, Bx, Tx, px) {
+      xx.setTransform(1, 0, 0, 1, 0, 0), xx.fillStyle = rx.A.defaultNameTagBackground, xx.fillRect(0, 0, Ex, Hx), xx.scale(Ex / Bx.layoutWidth, Hx / Bx.layoutHeight), xx.translate((Bx.layoutWidth - vx) / 2, 0),
+        function(xx, Ex, Hx, vx) {
+          var Bx, Tx, px, hx;
           const {
-            top: Er,
-            around: Br,
-            showPlayerText: Nr,
-            localPlayerDbId: Dr
-          } = or, {
-            whiteUiText: pr,
-            grayUiText: Kr,
-            yellowUiText: Lr
-          } = xr.E;
-          rr.textBaseline = "middle";
-          const lr = function(Wr, or, mr, xr, Vr, Zr) {
-              let dr = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
-              rr.font = `bold ${xr}px 'Jetbrains Mono', monospace`, rr.fillStyle = Vr, rr.textAlign = dr;
-              let Rr = Wr.replace(/[\r\n\t]/g, " ");
-              if (rr.measureText(Rr).width > Zr) {
-                for (; Rr.length > 0 && rr.measureText(`${Rr}\u2026`).width > Zr;) Rr = Rr.slice(0, -1);
-                Rr += "\u2026"
+            top: Px,
+            around: Zx,
+            showPlayerText: jx,
+            localPlayerDbId: dx
+          } = Hx, {
+            whiteUiText: Gx,
+            grayUiText: ux,
+            yellowUiText: ax
+          } = rx.A;
+          xx.textBaseline = "middle";
+          const Rx = function(Ex, Hx, Kx, rx, vx, Bx) {
+              let ox = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
+              xx.font = `bold ${rx}px 'Jetbrains Mono', monospace`, xx.fillStyle = vx, xx.textAlign = ox;
+              let fx = Ex.replace(/[\r\n\t]/g, " ");
+              if (xx.measureText(fx).width > Bx) {
+                for (; fx.length > 0 && xx.measureText(`${fx}\u2026`).width > Bx;) fx = fx.slice(0, -1);
+                fx += "\u2026"
               }
-              rr.fillText(Rr, or, mr)
+              xx.fillText(fx, Hx, Kx)
             },
-            Qr = Wr => {
-              rr.fillStyle = pr, rr.globalAlpha = .15, rr.fillRect(24, Wr, 976, 2), rr.globalAlpha = 1
+            tx = Ex => {
+              xx.fillStyle = Gx, xx.globalAlpha = .15, xx.fillRect(24, Ex, 976, 2), xx.globalAlpha = 1
             },
-            Fr = null === Dr ? null : (0, xr.wc)(Dr),
-            ar = rr => null !== Fr && rr.playerHash === Fr,
-            Cr = Ur(Er.entries, mr.n),
-            Ar = "ready" === Er.status && Cr.length > 0,
-            fr = null === Br ? [] : Ur(Br.entries, dr),
-            wr = Cr.some(ar),
-            Or = null === Br ? null : function(rr) {
-              const Wr = rr;
-              if (!Wr || !Number.isFinite(Wr.rank) || !Number.isFinite(Wr.tied) || !Number.isFinite(Wr.total)) return null;
-              return Wr
-            }(Br.standing),
-            kr = fr.find(ar),
-            hr = Cr.find(ar),
-            cr = null === Or || void 0 === kr ? null : {
-              value: kr.value,
-              rank: Or.rank
+            Ax = null === dx ? null : (0, rx.wc)(dx),
+            bx = xx => null !== Ax && xx.playerHash === Ax,
+            Qx = Yx(Px.entries, Kx.o),
+            nx = "ready" === Px.status && Qx.length > 0,
+            wx = null === Zx ? [] : Yx(Zx.entries, ox),
+            Dx = Qx.some(bx),
+            Fx = null === Zx ? null : function(xx) {
+              const Ex = xx;
+              if (!Ex || !Number.isFinite(Ex.rank) || !Number.isFinite(Ex.tied) || !Number.isFinite(Ex.total)) return null;
+              return Ex
+            }(Zx.standing),
+            Xx = wx.find(bx),
+            qx = Qx.find(bx),
+            gx = null === Fx || void 0 === Xx ? null : {
+              value: Xx.value,
+              rank: Fx.rank
             },
-            br = zr(Cr, void 0 === hr || hr.value === (null === cr || void 0 === cr ? void 0 : cr.value) ? cr : null),
-            Gr = zr(fr, cr),
-            tr = (rr, Wr) => {
-              const or = rr.findIndex(ar);
-              return or >= 0 ? Wr[or] : null
+            Vx = Sx(Qx, void 0 === qx || qx.value === (null === gx || void 0 === gx ? void 0 : gx.value) ? gx : null),
+            Ix = Sx(wx, gx),
+            lx = (xx, Ex) => {
+              const Hx = xx.findIndex(bx);
+              return Hx >= 0 ? Ex[Hx] : null
             },
-            er = null !== (Zr = null !== (Xr = null === Or || void 0 === Or ? void 0 : Or.rank) && void 0 !== Xr ? Xr : tr(fr, Gr)) && void 0 !== Zr ? Zr : tr(Cr, br);
-          rr.font = "bold 34px 'Jetbrains Mono', monospace";
-          const Ir = [...Ar ? br : [], ...wr ? [] : Gr],
-            vr = Math.min(280, Math.max(0, ...Ir.map((Wr => rr.measureText(Rr.format(Wr)).width)))),
-            Mr = vr <= 80,
-            Jr = Mr ? 80 : 32 + vr,
-            qr = Mr ? 148 : Jr + 28,
-            Hr = 660 - qr;
-          lr(`TOP ${mr.n}  /  ALL TIME`, 24, 52, 28, Kr, 976), lr(Nr ? String(null !== (nr = Wr.title) && void 0 !== nr ? nr : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, pr, 976), lr("RANK", 32, 174, 28, Kr, qr - 40), lr("PLAYER", qr, 174, 28, Kr, Hr), lr(Nr ? String(null !== (Sr = Wr.scoreLabel) && void 0 !== Sr ? Sr : "Score").slice(0, 24) : "Score", 992, 174, 28, Kr, 304, "right"), Qr(202);
-          const ur = (Vr - 232) / (mr.n + gr + dr),
-            Tr = 208 + mr.n * ur,
-            Yr = Tr + gr * ur,
-            sr = (Wr, or, mr, xr) => {
-              const Vr = ar(Wr);
-              rr.fillStyle = Vr ? Lr : pr, rr.globalAlpha = Vr ? .15 : xr ? .035 : 0, rr.fillRect(24, mr - ur / 2 + 1, 976, ur - 2), rr.globalAlpha = 1;
-              const Zr = Vr ? Lr : pr;
-              lr(Rr.format(or), Jr, mr, 34, Zr, Mr ? 80 : vr, Mr ? "center" : "right"), lr(Nr ? String(Wr.name).slice(0, 64) : "Player", qr, mr, 34, Zr, Hr);
-              const dr = Rr.format(Wr.value);
-              lr(rr.measureText(dr).width > 304 ? Wr.value.toExponential(6) : dr, 992, mr, 34, Zr, 304, "right")
+            yx = null !== (Bx = null !== (Tx = null === Fx || void 0 === Fx ? void 0 : Fx.rank) && void 0 !== Tx ? Tx : lx(wx, Ix)) && void 0 !== Bx ? Bx : lx(Qx, Vx);
+          xx.font = "bold 34px 'Jetbrains Mono', monospace";
+          const Ux = [...nx ? Vx : [], ...Dx ? [] : Ix],
+            kx = Math.min(280, Math.max(0, ...Ux.map((Ex => xx.measureText(fx.format(Ex)).width)))),
+            Mx = kx <= 80,
+            Jx = Mx ? 80 : 32 + kx,
+            ex = Mx ? 148 : Jx + 28,
+            mx = 660 - ex;
+          Rx(`TOP ${Kx.o}  /  ALL TIME`, 24, 52, 28, ux, 976), Rx(jx ? String(null !== (px = Ex.title) && void 0 !== px ? px : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, Gx, 976), Rx("RANK", 32, 174, 28, ux, ex - 40), Rx("PLAYER", ex, 174, 28, ux, mx), Rx(jx ? String(null !== (hx = Ex.scoreLabel) && void 0 !== hx ? hx : "Score").slice(0, 24) : "Score", 992, 174, 28, ux, 304, "right"), tx(202);
+          const Lx = (vx - 232) / (Kx.o + cx + ox),
+            Ox = 208 + Kx.o * Lx,
+            Wx = Ox + cx * Lx,
+            ix = (Ex, Hx, Kx, rx) => {
+              const vx = bx(Ex);
+              xx.fillStyle = vx ? ax : Gx, xx.globalAlpha = vx ? .15 : rx ? .035 : 0, xx.fillRect(24, Kx - Lx / 2 + 1, 976, Lx - 2), xx.globalAlpha = 1;
+              const Bx = vx ? ax : Gx;
+              Rx(fx.format(Hx), Jx, Kx, 34, Bx, Mx ? 80 : kx, Mx ? "center" : "right"), Rx(jx ? String(Ex.name).slice(0, 64) : "Player", ex, Kx, 34, Bx, mx);
+              const ox = fx.format(Ex.value);
+              Rx(xx.measureText(ox).width > 304 ? Ex.value.toExponential(6) : ox, 992, Kx, 34, Bx, 304, "right")
             };
-          if (Ar)
-            for (const [mr, xr] of Cr.entries()) sr(xr, br[mr], 208 + (mr + .5) * ur, mr % 2 === 0);
+          if (nx)
+            for (const [Kx, rx] of Qx.entries()) ix(rx, Vx[Kx], 208 + (Kx + .5) * Lx, Kx % 2 === 0);
           else {
-            const rr = "error" === Er.status,
-              Wr = rr ? "Couldn't load leaderboard" : "ready" === Er.status ? "No scores yet" : "Loading leaderboard\u2026",
-              or = rr ? "Trying again shortly" : "ready" === Er.status ? "Be the first on the board!" : "Fetching the top players",
-              mr = (208 + Tr) / 2;
-            lr(Wr, 512, mr - 28, 40, rr ? xr.E.redUiText : pr, 960, "center"), lr(or, 512, mr + 27, 30, Kr, 960, "center")
+            const xx = "error" === Px.status,
+              Ex = xx ? "Couldn't load leaderboard" : "ready" === Px.status ? "No scores yet" : "Loading leaderboard\u2026",
+              Hx = xx ? "Trying again shortly" : "ready" === Px.status ? "Be the first on the board!" : "Fetching the top players",
+              Kx = (208 + Ox) / 2;
+            Rx(Ex, 512, Kx - 28, 40, xx ? rx.A.redUiText : Gx, 960, "center"), Rx(Hx, 512, Kx + 27, 30, ux, 960, "center")
           }
-          const yr = Tr + gr * ur / 2;
-          if (null === er) Qr(yr);
+          const zx = Ox + cx * Lx / 2;
+          if (null === yx) tx(zx);
           else {
-            const Wr = null === Or ? 0 : Or.tied - 1,
-              or = `YOUR RANK #${Rr.format(er)}${null===Or?"":` of ${Rr.format(Or.total)}`}`;
-            rr.font = "bold 36px 'Jetbrains Mono', monospace";
-            const mr = Math.max(20, Math.min(36, Math.floor(34560 / rr.measureText(or).width)));
-            lr(or, 512, yr - (Wr > 0 ? 15 : 0), mr, Lr, 960, "center"), Wr > 0 && lr(`Tied with ${Rr.format(Wr)} other${1===Wr?"":"s"}`, 512, yr + 24, 24, Kr, 960, "center")
+            const Ex = null === Fx ? 0 : Fx.tied - 1,
+              Hx = `YOUR RANK #${fx.format(yx)}${null===Fx?"":` of ${fx.format(Fx.total)}`}`;
+            xx.font = "bold 36px 'Jetbrains Mono', monospace";
+            const Kx = Math.max(20, Math.min(36, Math.floor(34560 / xx.measureText(Hx).width)));
+            Rx(Hx, 512, zx - (Ex > 0 ? 15 : 0), Kx, ax, 960, "center"), Ex > 0 && Rx(`Tied with ${fx.format(Ex)} other${1===Ex?"":"s"}`, 512, zx + 24, 24, ux, 960, "center")
           }
-          if (null === Br) return;
-          const ir = Yr + dr * ur / 2;
-          if (wr) lr(`You're in the top ${mr.n}!`, 512, ir, 40, Lr, 960, "center");
-          else if (0 === fr.length) lr("You're not on this board yet", 512, ir, 34, Kr, 960, "center");
+          if (null === Zx) return;
+          const Nx = Wx + ox * Lx / 2;
+          if (Dx) Rx(`You're in the top ${Kx.o}!`, 512, Nx, 40, ax, 960, "center");
+          else if (0 === wx.length) Rx("You're not on this board yet", 512, Nx, 34, ux, 960, "center");
           else
-            for (const [mr, xr] of fr.entries()) sr(xr, Gr[mr], Yr + (mr + .5) * ur, mr % 2 === 0)
-        }(rr, Xr, nr, Zr.layoutHeight)
+            for (const [Kx, rx] of wx.entries()) ix(rx, Ix[Kx], Wx + (Kx + .5) * Lx, Kx % 2 === 0)
+        }(xx, Tx, px, Bx.layoutHeight)
     }
 
-    function Ur(rr, Wr) {
-      return Array.isArray(rr) ? rr.slice(0, Wr).filter((rr => rr && Number.isFinite(rr.rank) && Number.isFinite(rr.value))) : []
+    function Yx(xx, Ex) {
+      return Array.isArray(xx) ? xx.slice(0, Ex).filter((xx => xx && Number.isFinite(xx.rank) && Number.isFinite(xx.value))) : []
     }
 
-    function zr(rr, Wr) {
-      const or = [];
-      let mr = !1;
-      return rr.forEach(((xr, Vr) => {
-        if (null !== Wr && xr.value === Wr.value) return void or.push(Wr.rank);
-        const Zr = Vr > 0 && xr.value === rr[Vr - 1].value;
-        Zr || (mr = 0 === Vr && 1 !== xr.rank), or.push(Zr && !mr ? or[Vr - 1] : xr.rank)
-      })), or
+    function Sx(xx, Ex) {
+      const Hx = [];
+      let Kx = !1;
+      return xx.forEach(((rx, vx) => {
+        if (null !== Ex && rx.value === Ex.value) return void Hx.push(Ex.rank);
+        const Bx = vx > 0 && rx.value === xx[vx - 1].value;
+        Bx || (Kx = 0 === vx && 1 !== rx.rank), Hx.push(Bx && !Kx ? Hx[vx - 1] : rx.rank)
+      })), Hx
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const xx in modules) Object.freeze(modules[xx]);

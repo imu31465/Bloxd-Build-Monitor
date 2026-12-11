@@ -1,72 +1,72 @@
 export const id = 77;
 export const ids = [77];
 export const modules = {
-  37604: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      announceStoredTexturePack: () => xr.b,
-      takeOneShotTexturePack: () => mr.g
+  37687: (xx, Ex, Hx) => {
+    Hx.r(Ex), Hx.d(Ex, {
+      announceStoredTexturePack: () => rx.b,
+      takeOneShotTexturePack: () => Kx.g
     });
-    var mr = or(37607),
-      xr = or(37609)
+    var Kx = Hx(37690),
+      rx = Hx(37696)
   },
-  37609: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => xr,
-      e: () => Vr
+  37696: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => rx,
+      c: () => vx
     });
-    var mr = or(5606);
+    var Kx = Hx(5694);
 
-    function xr() {
+    function rx() {
       if ("undefined" === typeof BroadcastChannel) return null;
-      const rr = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
+      const xx = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
       try {
-        const Wr = new BroadcastChannel(mr.j);
-        Wr.postMessage({
-          stored: rr
-        }), Wr.close()
+        const Ex = new BroadcastChannel(Kx.h);
+        Ex.postMessage({
+          stored: xx
+        }), Ex.close()
       } catch {
         return null
       }
-      return rr
+      return xx
     }
 
-    function Vr(rr) {
-      const Wr = "object" === typeof rr && null !== rr ? rr.stored : null;
-      return "string" === typeof Wr ? Wr : null
+    function vx(xx) {
+      const Ex = "object" === typeof xx && null !== xx ? xx.stored : null;
+      return "string" === typeof Ex ? Ex : null
     }
   },
-  37607: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Zr,
-      f: () => xr,
-      g: () => Vr
+  37690: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => Bx,
+      e: () => rx,
+      g: () => vx
     });
-    var mr = or(5606);
-    async function xr(rr, Wr, or) {
-      let xr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !1;
-      const Vr = Zr(await rr.getItem(mr.c, Wr));
-      if (null === Vr || xr()) return null;
-      const dr = await rr.getItem(mr.g, Wr);
-      return xr() ? null : (await async function(rr) {
-        await Promise.all([rr.removeItem(mr.c), rr.removeItem(mr.g)])
-      }(rr).catch(or), {
-        pack: Vr,
-        source: "string" === typeof dr ? dr : null
+    var Kx = Hx(5694);
+    async function rx(xx, Ex, Hx) {
+      let rx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !1;
+      const vx = Bx(await xx.getItem(Kx.e, Ex));
+      if (null === vx || rx()) return null;
+      const ox = await xx.getItem(Kx.g, Ex);
+      return rx() ? null : (await async function(xx) {
+        await Promise.all([xx.removeItem(Kx.e), xx.removeItem(Kx.g)])
+      }(xx).catch(Hx), {
+        pack: vx,
+        source: "string" === typeof ox ? ox : null
       })
     }
 
-    function Vr(rr) {
-      return (0, mr.q)() ? Promise.resolve(null) : xr(rr, !1, (rr => {
-        console.error("Error removing temporary texture pack: ", rr)
-      }), mr.q)
+    function vx(xx) {
+      return (0, Kx.l)() ? Promise.resolve(null) : rx(xx, !1, (xx => {
+        console.error("Error removing temporary texture pack: ", xx)
+      }), Kx.l)
     }
 
-    function Zr(rr) {
-      if ("object" !== typeof rr || null === rr) return null;
-      const Wr = rr.metaData;
-      return "object" !== typeof Wr || null === Wr || "string" !== typeof Wr.id ? null : rr
+    function Bx(xx) {
+      if ("object" !== typeof xx || null === xx) return null;
+      const Ex = xx.metaData;
+      return "object" !== typeof Ex || null === Ex || "string" !== typeof Ex.id ? null : xx
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const xx in modules) Object.freeze(modules[xx]);

@@ -125,10 +125,8 @@
 }
 
 .ReplayVideoExportOptionsPopup .ReplayVideoExportOptionCard {
+  --boxBackground: rgba(46, 58, 102, .5);
   align-items: center;
-  background-color: rgba(48, 58, 89, .5);
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
   cursor: pointer;
   display: flex;
   flex: 1 1 auto;
@@ -154,8 +152,8 @@
 }
 
 .ReplayVideoExportOptionsPopup .ReplayVideoExportOptionCard.Selected {
-  background-color: rgba(255, 185, 20, .15);
-  border-color: #ffb914
+  --boxBackground: rgba(255, 185, 20, .15);
+  --boxEdgeColour: #ffb914
 }
 
 .ReplayVideoExportOptionsPopup .ReplayVideoExportOptionCard.Disabled {
@@ -189,7 +187,7 @@
 }
 
 .ReplayVideoExportOptionsPopup .ReplayVideoExportOptionCardLabel {
-  color: #f2f2f2;
+  color: #f6f6f6;
   font-size: 1.2rem;
   font-weight: 700;
   overflow-x: hidden;
@@ -199,16 +197,14 @@
 }
 
 .ReplayVideoExportOptionsPopup .ReplayVideoExportOptionCardDescription {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .75rem;
   white-space: normal
 }
 
 .ReplayVideoExportOptionsPopup .ReplayVideoExportOptionError {
-  background-color: #ffb914;
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
-  color: #22283b;
+  --boxBackground: #ffb914;
+  color: #1d2540;
   font-size: .85rem;
   line-height: 1.3;
   padding: .4rem .55rem;

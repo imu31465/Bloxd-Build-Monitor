@@ -1,456 +1,771 @@
 export const id = 257;
 export const ids = [257];
 export const modules = {
-  53194: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      CharacterPreview: () => zr
+  40274: (xx, Ex, Hx) => {
+    Hx.r(Ex), Hx.d(Ex, {
+      isMoreOptionsInFooter: () => Wx,
+      isOnboardingShort: () => ix,
+      showOnboardingPopup: () => zx
     });
-    var mr = or(68),
-      xr = or(5164),
-      Vr = or(727),
-      Zr = or(4217),
-      dr = or(37486),
-      Rr = or(37476),
-      gr = or(5114),
-      Xr = or(4575),
-      nr = or(1452),
-      Sr = or(1425);
+    var Kx = Hx(76),
+      rx = Hx(1311),
+      vx = Hx.n(rx),
+      Bx = Hx(1391),
+      ox = Hx(1499),
+      fx = Hx(1662),
+      cx = Hx(2706),
+      Tx = Hx(1772),
+      px = Hx(1505),
+      hx = Hx(1124),
+      Px = Hx(6189),
+      Zx = Hx(1891),
+      jx = Hx(468),
+      Yx = Hx(1884),
+      Sx = Hx(3058),
+      dx = Hx(1331),
+      Gx = Hx(37602),
+      ux = Hx(3978),
+      ax = Hx(2764),
+      Rx = Hx(1326),
+      tx = Hx(1700),
+      Ax = Hx(1482);
+    const bx = "OnboardingMorePanel";
 
-    function Er(rr, Wr, or) {
+    function Qx(xx) {
       let {
-        framing: mr,
-        owner: xr
-      } = or;
-      try {
-        (0, nr.logClientErrorFromEveryPage)(Wr, {
-          site: "characterPreview",
-          step: rr,
-          framing: mr,
-          owner: xr,
-          client: Rr.j.client()
-        })
-      } catch (Vr) {
-        console.warn("Failed to log the character preview's failure", Vr)
-      }
+        open: Ex,
+        onToggle: Hx
+      } = xx;
+      const {
+        t: Kx
+      } = (0, Bx.J)();
+      return (0, Ax.jsxs)("button", {
+        type: "button",
+        className: "OnboardingMoreOptions",
+        "aria-expanded": Ex,
+        "aria-controls": Ex ? bx : void 0,
+        onClick: () => {
+          Ex || (0, Px.m)("more"), Hx()
+        },
+        children: [Kx("homePage:onboardingMoreOptions"), (0, Ax.jsx)(tx.c, {
+          name: Ex ? "caret-up" : "caret-down"
+        })]
+      })
     }
-    let Br = null;
-    const Nr = [],
-      Ur = .6 * Math.PI,
-      zr = (0, mr.memo)((0, mr.forwardRef)((function(rr, Wr) {
+    const nx = Object.entries(Zx.b).filter((xx => {
+      let [, Ex] = xx;
+      return "default" === Ex.cosmeticPack
+    }));
+
+    function wx(xx) {
+      return Yx.c.default.colourGroups[xx].colours.map(((xx, Ex) => {
         let {
-          onReady: or,
-          onDrawn: nr,
-          onSetupFailed: zr,
-          owner: Dr = "other",
-          framing: pr = "player",
-          forcedCosmetics: Kr,
-          BX: Lr,
-          emotePlaySeq: lr,
-          turntableFromYaw: Qr = null,
-          nametag: Fr
-        } = rr;
-        const ar = (0, mr.useRef)(null),
-          {
-            width: Cr,
-            height: Ar
-          } = (0, xr.d)(ar),
-          fr = (0, mr.useRef)({
-            width: Cr,
-            height: Ar
-          });
-        fr.current = {
-          width: Cr,
-          height: Ar
-        };
-        const wr = (0, mr.useRef)(null),
-          Or = (0, mr.useRef)({}),
-          kr = (0, mr.useRef)({}),
-          [hr, cr] = (0, mr.useState)(!1),
-          br = (0, mr.useRef)(or);
-        br.current = or;
-        const Gr = (0, mr.useRef)(nr);
-        Gr.current = nr;
-        const tr = (0, mr.useRef)(zr);
-        tr.current = zr;
-        const er = (0, mr.useRef)(null),
-          Ir = (0, mr.useRef)(!1),
-          vr = (0, mr.useRef)(Fr);
-        vr.current = Fr;
-        const Mr = (0, mr.useRef)(0),
-          Jr = (0, mr.useRef)(!1),
-          qr = (0, mr.useRef)({
-            framing: pr,
-            owner: Dr
-          }),
-          Hr = (0, mr.useCallback)((() => {
-            const rr = wr.current;
-            if (!rr || !Gr.current || Ir.current || !Jr.current) return;
-            const Wr = {};
-            er.current = Wr, queueMicrotask((() => {
-              if (er.current !== Wr) return;
-              const or = Promise.all(Vr.p.map((Wr => rr.untilDrawn(Wr)))).then((() => !0), (Wr => (console.error("Failed to draw the character preview", Wr), wr.current === rr && rr.isReady() && Er("draw", Wr, qr.current), !1))),
-                mr = new Promise((rr => {
-                  setTimeout((() => {
-                    rr(!1)
-                  }), 1e4)
-                }));
-              Promise.race([or, mr]).then((or => {
-                const mr = Gr.current;
-                wr.current === rr && er.current === Wr && !Ir.current && mr && (Ir.current = !0, mr(or))
-              }))
-            }))
-          }), []);
-        return (0, mr.useImperativeHandle)(Wr, (() => {
-          const rr = (rr, Wr) => {
-            var or;
-            (Or.current[rr] = Wr, null !== Kr && void 0 !== Kr && Kr[rr]) || (null === (or = wr.current) || void 0 === or || or.setCosmetic(rr, Wr), Hr())
+          rbg: Hx,
+          order: Kx
+        } = xx;
+        return {
+          rbg: Hx,
+          order: Kx,
+          index: Ex
+        }
+      })).sort(((xx, Ex) => xx.order - Ex.order))
+    }
+    const Dx = wx("eyes"),
+      Fx = wx("skin");
+
+    function Xx(xx, Ex) {
+      var Hx;
+      if (void 0 === Ex || "default" !== (null === (Hx = (0, Sx.m)(xx, Ex)) || void 0 === Hx ? void 0 : Hx.cosmeticPack)) return null;
+      const Kx = (0, Sx.i)(Ex);
+      return Kx && [Kx[0], Number(Kx[1])]
+    }
+
+    function qx(xx, Ex, Hx) {
+      return `${xx}_${Ex}_${Hx}`
+    }
+
+    function gx(xx) {
+      let {
+        label: Ex,
+        colours: Hx,
+        picked: Kx,
+        onPick: rx
+      } = xx;
+      const {
+        t: ox
+      } = (0, Bx.J)();
+      return (0, Ax.jsxs)("div", {
+        className: "OnboardingColours",
+        children: [(0, Ax.jsx)("div", {
+          className: "OnboardingColoursLabel",
+          children: Ex
+        }), (0, Ax.jsx)("div", {
+          className: "OnboardingSwatches",
+          role: "radiogroup",
+          "aria-label": Ex,
+          children: Hx.map(((xx, Ex) => {
+            let {
+              rbg: Hx,
+              index: Bx
+            } = xx;
+            return (0, Ax.jsx)("button", {
+              type: "button",
+              className: vx()("OnboardingSwatch", {
+                OnboardingSwatchSelected: Bx === Kx
+              }),
+              style: {
+                backgroundColor: `rgb(${Hx.join(",")})`
+              },
+              role: "radio",
+              "aria-checked": Bx === Kx,
+              "aria-label": ox("homePage:onboardingColour", {
+                number: Ex + 1
+              }),
+              onClick: () => {
+                rx(Bx)
+              }
+            }, Bx)
+          }))
+        })]
+      })
+    }
+
+    function Vx(xx) {
+      let {
+        moreOptions: Ex,
+        onToggleMoreOptions: Hx,
+        moreOptionsBelowPresets: rx
+      } = xx;
+      const {
+        t: ox
+      } = (0, Bx.J)(), {
+        userContext: fx,
+        isUserContextUpdating: cx
+      } = (0, Rx.c)(), [, Tx] = (0, Kx.useReducer)((xx => xx + 1), 0), px = (0, Kx.useRef)({}), hx = (0, Kx.useRef)(null), Zx = (0, Kx.useRef)({}), Yx = (0, ax.b)(), Sx = {
+        ...fx.getPlayerCosmetics(),
+        ...hx.current
+      }, tx = (0, Kx.useRef)(null);
+      (0, Kx.useEffect)((() => {
+        var xx;
+        Ex && (null === (xx = tx.current) || void 0 === xx || xx.scrollIntoView({
+          block: "nearest"
+        }))
+      }), [Ex]);
+      const wx = (xx, Ex) => {
+          (0, Gx.d)(xx, Object.entries(Ex)), Yx.current ? Tx() : xx.publishUpdateIfCurrent()
+        },
+        Vx = function(xx) {
+          let {
+            isDefault: Ex = !1
+          } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          const Hx = {
+            ...!cx && fx.isLoggedIn() ? Zx.current : hx.current,
+            ...xx
           };
-          return {
-            updateCosmetic: rr,
-            setAllCosmetics(Wr) {
-              for (const mr of Vr.p) {
-                var or;
-                rr(mr, null !== (or = Wr[mr]) && void 0 !== or ? or : (0, Zr.b)(mr))
-              }
-            },
-            isReady() {
-              var rr, Wr;
-              return null !== (rr = null === (Wr = wr.current) || void 0 === Wr ? void 0 : Wr.isReady()) && void 0 !== rr && rr
-            },
-            resetCamera() {
-              var rr;
-              null === (rr = wr.current) || void 0 === rr || rr.resetCamera()
-            },
-            setOrbit(rr) {
-              var Wr;
-              null === (Wr = wr.current) || void 0 === Wr || Wr.setOrbit(rr)
-            },
-            turnCamera(rr) {
-              var Wr;
-              const or = dr.c[pr];
-              null === (Wr = wr.current) || void 0 === Wr || Wr.setOrbit({
-                ...or,
-                yaw: or.yaw + rr
-              })
-            },
-            async ensureReadyForCapture(rr) {
-              var Wr;
-              await (null === (Wr = wr.current) || void 0 === Wr ? void 0 : Wr.untilDrawn(rr))
-            },
-            getDevTools() {
-              var rr;
-              return null !== (rr = wr.current) && void 0 !== rr && rr.isReady() ? wr.current.dev : null
-            },
-            hideNametag() {
-              var rr;
-              return Mr.current++, null === (rr = wr.current) || void 0 === rr || rr.setNametag(null), () => {
-                var rr, Wr;
-                (Mr.current--, 0 === Mr.current) && (null === (rr = wr.current) || void 0 === rr || rr.setNametag(null !== (Wr = vr.current) && void 0 !== Wr ? Wr : null))
-              }
-            }
-          }
-        }), [Kr, pr, Hr]), (0, mr.useEffect)((() => {
-          const rr = gr.e.register(Dr);
-          let Wr = !0;
-          const or = rr => {
-            const or = wr.current,
-              mr = Rr.j.openCharacter(ar.current, pr);
-            if (wr.current = mr, Br = mr, or) {
-              or.close();
-              const {
-                width: rr,
-                height: Wr
-              } = fr.current;
-              rr > 0 && Wr > 0 && mr.resize(rr, Wr)
-            }
-            kr.current = {}, cr(!1), mr.ready.then((() => {
-              if (Wr && wr.current === mr)
-                if (cr(!0), rr) {
-                  mr.resetCamera();
-                  for (const rr of Vr.p) {
-                    var or;
-                    mr.setCosmetic(rr, null !== (or = Or.current[rr]) && void 0 !== or ? or : (0, Zr.b)(rr))
+          if (!cx) return hx.current = null, Zx.current = {}, void wx(fx, Hx);
+          hx.current = Hx, Ex || (Zx.current = {
+            ...Zx.current,
+            ...xx
+          }), Tx(), dx.userContextManager.getCurrentUserContext().then((xx => {
+            if (hx.current !== Hx) return;
+            hx.current = null;
+            const Ex = Zx.current;
+            Zx.current = {};
+            const Kx = xx.isLoggedIn() ? Ex : Hx;
+            0 !== Object.keys(Kx).length ? wx(xx, Kx) : Yx.current && Tx()
+          })).catch((xx => {
+            console.warn("Couldn't put on the onboarding look held for the account", xx), hx.current === Hx && (hx.current = null, Zx.current = {}, Yx.current && Tx())
+          }))
+        },
+        Ix = (0, Kx.useRef)(!1);
+      (0, Kx.useEffect)((() => {
+        Ix.current || (Ix.current = !0, !cx && fx.isLoggedIn() || Vx((0, jx.lc)(nx)[1].cosmetics, {
+          isDefault: !0
+        }))
+      }), []), (0, Kx.useEffect)((() => () => {
+        fx.publishUpdateIfCurrent()
+      }), [fx]);
+      const lx = Xx("eyes", Sx.eyes),
+        yx = Xx("skin", Sx.skin);
+      return (0, Ax.jsxs)(Ax.Fragment, {
+        children: [(0, Ax.jsx)("div", {
+          className: "OnboardingPresets",
+          children: nx.map(((xx, Ex) => {
+            let [Hx, {
+              cosmetics: Kx
+            }] = xx;
+            const rx = function(xx, Ex) {
+              return Object.entries(Ex).every((Ex => {
+                let [Hx, Kx] = Ex;
+                return "skin" === Hx || ("eyes" === Hx ? (null === (rx = Xx("eyes", xx.eyes)) || void 0 === rx ? void 0 : rx[0]) === (null === (vx = Xx("eyes", Kx)) || void 0 === vx ? void 0 : vx[0]) : xx[Hx] === Kx);
+                var rx, vx
+              }))
+            }(Sx, Kx);
+            return (0, Ax.jsx)("button", {
+              type: "button",
+              className: vx()("OnboardingPreset", {
+                OnboardingPresetSelected: rx
+              }),
+              "aria-label": ox("homePage:onboardingPreset", {
+                number: Ex + 1
+              }),
+              "aria-pressed": rx,
+              onClick: () => {
+                (0, Px.m)(`preset.${Hx}`);
+                const {
+                  eyes: xx,
+                  skin: Ex
+                } = px.current;
+                Vx({
+                  ...Kx,
+                  ...void 0 !== xx && {
+                    eyes: qx("eyes", Xx("eyes", Kx.eyes)[0], xx)
+                  },
+                  ...void 0 !== Ex && {
+                    skin: qx("skin", "0", Ex)
                   }
-                } else br.current()
-            })).catch((rr => {
-              var or;
-              (console.error("Failed to set up the character preview", rr), Wr && wr.current === mr) && (Er("setup", rr, qr.current), null === (or = tr.current) || void 0 === or || or.call(tr))
-            }))
-          };
-          or(!1);
-          const mr = {
-            reopen: () => {
-              or(!0)
-            }
-          };
-          return Nr.push(mr), () => {
-            Wr = !1, rr();
-            const or = wr.current;
-            Br === or && (or.resetCamera(), Br = null), or.close(), wr.current = null;
-            const xr = Nr.indexOf(mr);
-            if (Nr.splice(xr, 1), xr === Nr.length && xr > 0) {
-              const rr = Nr[xr - 1];
-              queueMicrotask((() => {
-                Nr.at(-1) === rr && null === Br && Rr.j.sharesCharacter() && rr.reopen()
-              }))
-            }
-          }
-        }), []), (0, mr.useEffect)((() => {
-          Cr <= 0 || Ar <= 0 || wr.current.resize(Cr, Ar)
-        }), [Cr, Ar]), (0, mr.useEffect)((() => {
-          if (!hr) return;
-          const rr = kr.current;
-          for (const Wr of Vr.p) {
-            const or = null === Kr || void 0 === Kr ? void 0 : Kr[Wr],
-              mr = rr[Wr];
-            or && or !== mr ? wr.current.setCosmetic(Wr, or) : !or && mr && Or.current[Wr] && wr.current.setCosmetic(Wr, Or.current[Wr])
-          }
-          kr.current = {
-            ...Kr
-          }, Jr.current = !0, Hr()
-        }), [Kr, hr, Hr]), (0, mr.useEffect)((() => {
-          hr && wr.current.playEmote(null !== Lr && void 0 !== Lr ? Lr : null)
-        }), [Lr, lr, hr]), (0, mr.useEffect)((() => {
-          hr && 0 === Mr.current && wr.current.setNametag(null !== Fr && void 0 !== Fr ? Fr : null)
-        }), [Fr, hr]), (0, mr.useEffect)((() => {
-          if (!hr || null === Qr) return;
-          const rr = wr.current,
-            {
-              pitch: Wr,
-              radius: or
-            } = dr.c[pr];
-          if ((0, Xr.e)()) return rr.setOrbit({
-            yaw: Qr + Ur,
-            pitch: Wr,
-            radius: or
-          }), () => {
-            Br === rr && rr.resetCamera()
-          };
-          const mr = performance.now();
-          let xr = 0;
-          const Vr = Zr => {
-            wr.current === rr && (rr.setOrbit({
-              yaw: Qr + (Zr - mr) / 6e3 * 2 * Math.PI,
-              pitch: Wr,
-              radius: or
-            }), xr = requestAnimationFrame(Vr))
-          };
-          return xr = requestAnimationFrame(Vr), () => {
-            cancelAnimationFrame(xr), Br === rr && rr.resetCamera()
-          }
-        }), [hr, Qr]), (0, Sr.jsx)("div", {
-          className: "CharCustomisationPreview",
-          ref: ar
-        })
-      })))
-  },
-  37486: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Vr
-    });
-    const mr = {
-        yaw: .61 * Math.PI,
-        pitch: Math.PI / 2.05,
-        radius: 30,
-        target: [0, 0, 0]
-      },
-      xr = {
-        ...mr,
-        radius: 33,
-        target: [0, 3.9, 0]
-      },
-      Vr = {
-        player: mr,
-        store: xr,
-        showcase: {
-          ...xr,
-          target: [0, 1.9, 0]
-        }
-      }
-  },
-  37478: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Vr,
-      d: () => gr
-    });
-    var mr = or(1856),
-      xr = or(37486);
+                })
+              },
+              children: (0, Ax.jsx)("div", {
+                className: "OnboardingPresetImage",
+                style: {
+                  backgroundImage: `url(/textures/charSkins/previews/character_${Hx}_preview.png)`
+                }
+              })
+            }, Hx)
+          }))
+        }), rx && (0, Ax.jsx)(Qx, {
+          open: Ex,
+          onToggle: Hx
+        }), Ex && (0, Ax.jsxs)("div", {
+          ref: tx,
+          id: bx,
+          className: "OnboardingMore",
+          children: [(0, Ax.jsx)("div", {
+            className: "OnboardingMorePreview",
+            children: (0, Ax.jsx)(ux.b, {
+              cosmetics: Sx
+            })
+          }), (0, Ax.jsxs)("div", {
+            className: "OnboardingMoreColours",
+            children: [(0, Ax.jsx)(gx, {
+              label: ox("homePage:onboardingEyeColour"),
+              colours: Dx,
+              picked: null === lx || void 0 === lx ? void 0 : lx[1],
+              onPick: xx => {
+                var Ex;
+                (0, Px.m)("eyes"), px.current.eyes = xx, Vx({
+                  eyes: qx("eyes", null !== (Ex = null === lx || void 0 === lx ? void 0 : lx[0]) && void 0 !== Ex ? Ex : "0", xx)
+                })
+              }
+            }), (0, Ax.jsx)(gx, {
+              label: ox("homePage:onboardingSkinColour"),
+              colours: Fx,
+              picked: null === yx || void 0 === yx ? void 0 : yx[1],
+              onPick: xx => {
+                (0, Px.m)("skin"), px.current.skin = xx, Vx({
+                  skin: qx("skin", "0", xx)
+                })
+              }
+            })]
+          })]
+        })]
+      })
+    }
+    var Ix = Hx(917),
+      lx = Hx(113),
+      yx = Hx(2693);
 
-    function Vr(rr) {
-      var Wr;
+    function Ux(xx) {
+      let {
+        disabled: Ex,
+        loading: Hx,
+        onPress: Kx,
+        withIcon: rx
+      } = xx;
+      const {
+        t: vx
+      } = (0, Bx.J)();
+      return (0, Ax.jsxs)(Tx.f, {
+        className: "OnboardingSignInButton",
+        disabled: Ex,
+        loading: Hx,
+        onClick: Kx,
+        children: [rx && (0, Ax.jsx)(tx.c, {
+          name: "user"
+        }), vx("appPrompts:signInAction")]
+      })
+    }
+
+    function kx(xx) {
+      const {
+        t: Ex
+      } = (0, Bx.J)();
+      return (0, Ax.jsxs)("div", {
+        className: "OnboardingSignIn",
+        children: [(0, Ax.jsx)(tx.c, {
+          className: "OnboardingSignInIcon",
+          name: "user"
+        }), (0, Ax.jsxs)("div", {
+          className: "OnboardingSignInText",
+          children: [(0, Ax.jsx)("span", {
+            children: Ex("appPrompts:signInTitle")
+          }), (0, Ax.jsx)("span", {
+            className: "OnboardingSignInOptional",
+            children: Ex("appPrompts:optional")
+          })]
+        }), (0, Ax.jsx)(Ux, {
+          ...xx,
+          withIcon: !1
+        })]
+      })
+    }
+    var Mx = Hx(1460),
+      Jx = Hx(25),
+      ex = Hx(37337),
+      mx = Hx(1781),
+      Lx = Hx(2105);
+
+    function Ox(xx) {
+      const {
+        t: Ex
+      } = (0, Bx.J)(), {
+        userContext: Hx,
+        isUserContextUpdating: rx
+      } = (0, Rx.c)(), vx = rx ? null : Hx.getPlayerName(), ox = (0, Kx.useRef)(null), [fx, cx] = (0, Kx.useState)((() => null === vx ? (0, Mx.f)() : null)), [px, hx] = (0, Kx.useState)(null), [Zx, jx] = (0, Kx.useState)(!1), [Yx, Sx] = (0, Kx.useState)(!1), dx = (0, Kx.useRef)("Ap"), Gx = (0, ax.b)(), ux = (0, Kx.useRef)(null !== fx), bx = (0, Kx.useRef)(!1), Qx = (0, Kx.useRef)(null), nx = null !== fx && void 0 !== fx ? fx : vx, wx = (0, Kx.useRef)(null), Dx = xx => {
+        ox.current && (ox.current.value = xx), cx(xx)
+      }, Fx = (0, Kx.useRef)(!1);
+      (0, Kx.useEffect)((() => {
+        var xx, Ex;
+        !Yx && Fx.current && (Fx.current = !1, null === (xx = ox.current) || void 0 === xx || xx.focus(), null === (Ex = ox.current) || void 0 === Ex || Ex.select())
+      }), [Yx]);
+      const Xx = (0, Kx.useRef)(null);
+      (0, Kx.useEffect)((() => {
+        var xx;
+        null !== px && (null === (xx = Xx.current) || void 0 === xx || xx.scrollIntoView({
+          block: "nearest"
+        }))
+      }), [px]);
+      const qx = (xx, Ex) => {
+        const Hx = document.activeElement === ox.current || Fx.current;
+        Sx(!0), hx(null), xx.then((xx => {
+          Gx.current && (Sx(!1), Fx.current = Hx, Ex(xx))
+        }))
+      };
+      (0, Kx.useEffect)((() => {
+        var xx, Ex;
+        Jx.d.get("isTouchScreen") || (null === (xx = ox.current) || void 0 === xx || xx.focus(), null === (Ex = ox.current) || void 0 === Ex || Ex.select())
+      }), []);
+      const gx = () => {
+          (0, Px.p)(dx.current), xx()
+        },
+        Vx = (xx, Ex) => {
+          var Hx, Kx;
+          if (Qx.current === xx) return dx.current = null !== (Hx = null === (Kx = wx.current) || void 0 === Kx ? void 0 : Kx.outcome) && void 0 !== Hx ? Hx : "Ap", void gx();
+          Qx.current = xx, hx(Ex)
+        },
+        Ix = xx => "refused" === xx.outcome ? xx.message : Ex((0, ex.i)(xx.failure)),
+        lx = xx => !(xx.length >= Mx.j) && (hx({
+          kind: "error",
+          message: Ex("homePage:changeNameMinLengthError", {
+            length: Mx.j
+          })
+        }), !0),
+        yx = xx => {
+          var Kx, rx, Bx;
+          xx.toLowerCase() !== (null === (Kx = null !== (rx = null === (Bx = wx.current) || void 0 === Bx ? void 0 : Bx.name) && void 0 !== rx ? rx : vx) || void 0 === Kx ? void 0 : Kx.toLowerCase()) ? lx(xx) || qx((0, ex.e)(Hx, xx), (Hx => {
+            "taken" !== Hx.outcome ? "refused" !== Hx.outcome && "failed" !== Hx.outcome ? Hx.name !== xx ? (dx.current = "suffixed", wx.current = {
+              name: Hx.name,
+              outcome: dx.current
+            }, Dx(Hx.name), hx({
+              kind: "suffixed",
+              taken: xx,
+              name: Hx.name
+            })) : gx() : Vx(xx, {
+              kind: "error",
+              message: Ix(Hx)
+            }) : Vx(xx, {
+              kind: "error",
+              message: Ex("homePage:onboardingNameAllTaken")
+            })
+          })) : gx()
+        };
+      (0, Kx.useEffect)((() => {
+        if (!Yx || null !== vx || !bx.current) return;
+        const xx = setTimeout((() => {
+          bx.current = !1, Sx(!1), Vx(nx, {
+            kind: "noAccount"
+          })
+        }), 2e4);
+        return () => {
+          clearTimeout(xx)
+        }
+      }), [Yx, vx]), (0, Kx.useEffect)((() => {
+        if (null === vx) return;
+        const xx = ux.current && "Ap" === dx.current && Hx.isLoggedIn();
+        ux.current = !1, Qx.current = null, "noAccount" === (null === px || void 0 === px ? void 0 : px.kind) && hx(null), xx && Dx(vx), bx.current && (bx.current = !1, Sx(!1), yx(xx ? vx : nx))
+      }), [vx]);
+      const Ux = "error" === (null === px || void 0 === px ? void 0 : px.kind) ? px.message : "noAccount" === (null === px || void 0 === px ? void 0 : px.kind) ? Ex("homePage:onboardingNameNoAccount") : null;
       return {
-        ...xr.c.store,
-        yaw: xr.c.store.yaw + (null !== (Wr = mr.b[rr].previewYaw) && void 0 !== Wr ? Wr : 0)
+        field: (0, Ax.jsxs)("div", {
+          className: "OnboardingNameField",
+          ref: Xx,
+          onFocus: xx => {
+            xx.target === ox.current && jx(!0)
+          },
+          children: [(0, Ax.jsx)("div", {
+            className: "OnboardingSubtitle",
+            children: Ex("general:name")
+          }), null === nx && (0, Ax.jsx)(mx.d, {}), null !== nx && (0, Ax.jsxs)("div", {
+            className: "OnboardingNameRow",
+            children: [(0, Ax.jsx)(Lx.b, {
+              className: "OnboardingNameInput",
+              ariaLabel: Ex("general:name"),
+              maxLength: Mx.g,
+              defaultValue: nx,
+              domRef: ox,
+              forcedText: Yx ? nx : null,
+              onEnter: () => {
+                var xx;
+                null === (xx = ox.current) || void 0 === xx || xx.blur()
+              },
+              onValueChange: xx => {
+                const Hx = (0, Mx.l)(xx);
+                Hx !== xx && ox.current && (ox.current.value = Hx), hx(Hx !== xx ? {
+                  kind: "error",
+                  message: Ex("homePage:nameCharacters")
+                } : null), Hx !== nx && (dx.current = "changed"), cx(Hx)
+              }
+            }), (0, Ax.jsx)(Tx.f, {
+              className: "OnboardingRandomName",
+              ariaLabel: Ex("homePage:onboardingRandomName"),
+              disabled: Yx,
+              onClick: () => {
+                (() => {
+                  if (hx(null), null === vx || Hx.isLoggedIn()) return Dx((0, Mx.f)()), void(dx.current = "rolled");
+                  qx((0, ex.m)(Hx), (xx => {
+                    var Ex, Kx;
+                    if ("refused" === xx.outcome || "failed" === xx.outcome) return Dx(Hx.getPlayerName()), dx.current = null !== (Ex = null === (Kx = wx.current) || void 0 === Kx ? void 0 : Kx.outcome) && void 0 !== Ex ? Ex : "Ap", void hx({
+                      kind: "error",
+                      message: Ix(xx)
+                    });
+                    dx.current = "rolled", wx.current = {
+                      name: xx.name,
+                      outcome: "rolled"
+                    }, Dx(xx.name)
+                  }))
+                })()
+              },
+              children: (0, Ax.jsx)(tx.c, {
+                name: "dice"
+              })
+            })]
+          }), "suffixed" === (null === px || void 0 === px ? void 0 : px.kind) && (0, Ax.jsx)("div", {
+            className: "OnboardingNameNote",
+            children: Ex("homePage:onboardingNameSuffixed", {
+              taken: px.taken,
+              name: px.name
+            })
+          }), null !== Ux && (0, Ax.jsx)("div", {
+            className: "OnboardingNameNote OnboardingNameError",
+            children: Ux
+          })]
+        }),
+        submit: () => {
+          if (!Yx && null !== nx) {
+            if (null === vx) {
+              if (lx(nx)) return;
+              return Fx.current = document.activeElement === ox.current, bx.current = !0, Sx(!0), void hx(null)
+            }
+            yx(nx)
+          }
+        },
+        busy: Yx,
+        ready: null !== nx,
+        hadFocus: Zx
       }
     }
 
-    function Zr(rr, Wr) {
-      rr instanceof Promise ? rr.then(Wr).catch((rr => {
-        console.error("Couldn't open the preview", rr)
-      })) : Wr(rr)
+    function Wx(xx) {
+      return xx < 500
     }
-    class dr {
-      constructor(rr) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, Zr(rr, (rr => {
-          this.closed ? rr.close() : (this.opened = rr, null !== this.size && rr.resize(this.size.width, this.size.height), null !== this.view && rr.show(this.view))
-        }))
-      }
-      show(rr) {
-        var Wr;
-        this.view = rr, null === (Wr = this.opened) || void 0 === Wr || Wr.show(rr)
-      }
-      resize(rr, Wr) {
-        var or;
-        this.size = {
-          width: rr,
-          height: Wr
-        }, null === (or = this.opened) || void 0 === or || or.resize(rr, Wr)
-      }
-      close() {
-        var rr;
-        this.closed = !0, null === (rr = this.opened) || void 0 === rr || rr.close(), this.opened = null
-      }
+
+    function ix(xx) {
+      return xx < 320
     }
-    class Rr {
-      constructor(rr) {
-        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.closed = !1, this.ready = Promise.resolve(rr).then((rr => rr.ready)), Zr(rr, (rr => {
-          if (this.closed) rr.close();
-          else {
-            this.opened = rr, null !== this.size && rr.resize(...this.size);
-            for (const [Wr, or] of this.cosmetics) rr.setCosmetic(Wr, or);
-            null !== this.armour && rr.setArmour(this.armour), this.still && rr.setStill(!0), this.parked && rr.setParked(!0)
-          }
-        }))
-      }
-      get dev() {
-        return this.opened.dev
-      }
-      isReady() {
-        var rr, Wr;
-        return null !== (rr = null === (Wr = this.opened) || void 0 === Wr ? void 0 : Wr.isReady()) && void 0 !== rr && rr
-      }
-      setCosmetic(rr, Wr) {
-        var or;
-        this.cosmetics.set(rr, Wr), null === (or = this.opened) || void 0 === or || or.setCosmetic(rr, Wr)
-      }
-      setNametag(rr) {
-        var Wr;
-        null === (Wr = this.opened) || void 0 === Wr || Wr.setNametag(rr)
-      }
-      playEmote(rr) {
-        var Wr;
-        null === (Wr = this.opened) || void 0 === Wr || Wr.playEmote(rr)
-      }
-      setArmour(rr) {
-        var Wr;
-        this.armour = rr, null === (Wr = this.opened) || void 0 === Wr || Wr.setArmour(rr)
-      }
-      setParked(rr) {
-        var Wr;
-        this.parked = rr, null === (Wr = this.opened) || void 0 === Wr || Wr.setParked(rr)
-      }
-      setStill(rr) {
-        var Wr;
-        this.still = rr, null === (Wr = this.opened) || void 0 === Wr || Wr.setStill(rr)
-      }
-      setOrbit(rr) {
-        var Wr;
-        null === (Wr = this.opened) || void 0 === Wr || Wr.setOrbit(rr)
-      }
-      resetCamera() {
-        var rr;
-        null === (rr = this.opened) || void 0 === rr || rr.resetCamera()
-      }
-      async untilDrawn(rr) {
-        var Wr;
-        await this.ready, await (null === (Wr = this.opened) || void 0 === Wr ? void 0 : Wr.untilDrawn(rr))
-      }
-      resize() {
-        for (var rr, Wr = arguments.length, or = new Array(Wr), mr = 0; mr < Wr; mr++) or[mr] = arguments[mr];
-        this.size = or, null === (rr = this.opened) || void 0 === rr || rr.resize(...or)
-      }
-      close() {
-        var rr;
-        this.closed = !0, null === (rr = this.opened) || void 0 === rr || rr.close(), this.opened = null
-      }
-    }
-    const gr = new class {
-      constructor() {
-        this.host = null, this.makeDefault = null
-      }
-      setHost(rr) {
-        this.host = rr
-      }
-      setDefaultHost(rr) {
-        this.makeDefault = rr
-      }
-      current() {
-        if (null === this.host) {
-          if (null === this.makeDefault) throw new Error("no preview host");
-          this.host = this.makeDefault()
+
+    function zx() {
+      const xx = {
+          finished: !1,
+          signIn: !1
+        },
+        Ex = {
+          press: null
+        };
+      return fx.NotificationProvider.showCustomPopup({
+        body: Hx => (0, Ax.jsx)(Nx, {
+          onFinish: Ex => {
+            xx.finished || ((0, Px.i)(), Ex && (0, Px.x)(), xx.finished = !0, xx.signIn = Ex, Hx())
+          },
+          doneRef: Ex
+        }),
+        middleScreenPopupClassName: "OnboardingPopup",
+        disableExitButton: !0,
+        ignoreBackgroundPress: !0,
+        aboveTouchKeyboard: !0,
+        dismiss: () => {
+          var xx;
+          null === (xx = Ex.press) || void 0 === xx || xx.call(Ex)
+        },
+        onClose: () => {
+          xx.finished || (0, Px.f)(), xx.signIn && (0, cx.g)()
         }
-        return this.host
-      }
-      openMob(rr) {
-        return new dr(this.current().openMob(rr))
-      }
-      openPet(rr) {
-        return new dr(this.current().openPet(rr))
-      }
-      openMobLineup(rr) {
-        return new dr(this.current().openMobLineup(rr))
-      }
-      client() {
-        return this.current().client
-      }
-      sharesCharacter() {
-        return !0 === this.current().sharesCharacter
-      }
-      openCharacter(rr, Wr) {
-        return new Rr(this.current().openCharacter(rr, Wr))
-      }
+      })
+    }
+
+    function Nx(xx) {
+      let {
+        onFinish: Ex,
+        doneRef: Hx
+      } = xx;
+      const {
+        t: rx
+      } = (0, Bx.J)(), [fx, cx] = (0, Kx.useState)(!1), Zx = (0, Kx.useRef)(!1), jx = Ox((() => {
+        Ex(Zx.current)
+      })), Yx = xx => {
+        Zx.current = xx, cx(xx), jx.submit()
+      };
+      (0, Kx.useEffect)((() => {
+        !jx.busy && fx && cx(!1)
+      }), [jx.busy, fx]);
+      const Sx = jx.busy ? fx ? "signIn" : "done" : null,
+        dx = xx => ({
+          loading: Sx === xx,
+          disabled: !jx.ready || null !== Sx && Sx !== xx
+        }),
+        Gx = jx.ready && !jx.busy ? () => {
+          Yx(!1)
+        } : null,
+        ux = function() {
+          const xx = "one_screen_signin" === Ix.d.onboarding_popup_v1 && (0, lx.isMobileApp)(),
+            [Ex, Hx] = (0, Kx.useState)(!1),
+            rx = (0, ax.b)();
+          (0, Kx.useEffect)((() => {
+            xx && (0, yx.h)().then((xx => {
+              rx.current && Hx(xx)
+            }))
+          }), [xx, rx]);
+          const {
+            userContext: vx,
+            isUserContextUpdating: Bx
+          } = (0, Rx.c)(), [ox, fx] = (0, Kx.useState)(!Bx);
+          (0, Kx.useEffect)((() => {
+            Bx || fx(!0)
+          }), [Bx]);
+          const cx = xx && Ex && ox && !vx.isLoggedIn(),
+            Tx = (0, Kx.useRef)(!1);
+          return (0, Kx.useEffect)((() => {
+            cx && !Tx.current && (Tx.current = !0, (0, Px.v)())
+          }), [cx]), cx
+        }(),
+        tx = () => {
+          Yx(!0)
+        };
+      (0, Kx.useEffect)((() => (Hx.press = Gx, () => {
+        Hx.press = null
+      })));
+      const [bx, nx] = (0, Kx.useState)(!1), wx = function(xx) {
+        const [Ex, Hx] = (0, Kx.useState)(!1);
+        return (0, Kx.useLayoutEffect)((() => {
+          if (xx) return (0, ox.c)((xx => {
+            let {
+              height: Ex
+            } = xx;
+            Hx(ix(Ex))
+          }))
+        }), [xx]), xx && Ex
+      }(jx.hadFocus), Dx = (0, Kx.useRef)(null);
+      (0, Kx.useLayoutEffect)((() => {
+        wx && Dx.current && (Dx.current.scrollTop = 0)
+      }), [wx]);
+      const Fx = (0, hx.o)(((xx, Ex) => Wx(Ex))) || wx,
+        Xx = () => {
+          nx(!bx)
+        };
+      return (0, Kx.useEffect)((() => {
+        (0, Px.t)()
+      }), []), (0, Ax.jsxs)("div", {
+        className: vx()("Onboarding", {
+          OnboardingShort: wx
+        }),
+        children: [(0, Ax.jsx)(px.e, {
+          children: rx("homePage:onboardingTitle")
+        }), (0, Ax.jsxs)("div", {
+          className: "OnboardingBody",
+          ref: Dx,
+          children: [jx.field, (0, Ax.jsx)(Vx, {
+            moreOptions: bx,
+            onToggleMoreOptions: Xx,
+            moreOptionsBelowPresets: !Fx
+          })]
+        }), ux && !Fx && (0, Ax.jsx)(kx, {
+          ...dx("signIn"),
+          onPress: tx
+        }), (0, Ax.jsxs)("div", {
+          className: "OnboardingFooter",
+          children: [Fx && (0, Ax.jsx)(Qx, {
+            open: bx,
+            onToggle: Xx
+          }), ux && Fx && (0, Ax.jsx)(Ux, {
+            ...dx("signIn"),
+            onPress: tx,
+            withIcon: !0
+          }), (0, Ax.jsx)(Tx.m, {
+            className: "OnboardingPrimaryButton",
+            padDefaultFocus: !0,
+            ...dx("done"),
+            onClick: () => {
+              Yx(!1)
+            },
+            children: rx("homePage:onboardingDone")
+          })]
+        })]
+      })
     }
   },
-  37476: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => mr.c,
-      f: () => Zr,
-      j: () => mr.d
+  37602: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      d: () => Bx
     });
-    var mr = or(37478);
-    class xr {
-      constructor(rr) {
-        this.load = rr, this.loaded = null, this.loading = null
-      }
-      run(rr) {
-        return null !== this.loaded ? rr(this.loaded) : (this.loading ??= this.load().then((rr => (this.loaded = rr, rr)), (rr => {
-          throw this.loading = null, rr
-        })), this.loading.then(rr))
-      }
-    }
-    class Vr {
+    var Kx = Hx(2437),
+      rx = Hx(1834);
+    const vx = new class {
       constructor() {
-        this.client = "js", this.sharesCharacter = !0, this.mobScene = new xr((() => Promise.all([or.e(97), or.e(131), or.e(101), or.e(98), or.e(100), or.e(102), or.e(99), or.e(319), or.e(299), or.e(298), or.e(104), or.e(284), or.e(129), or.e(287), or.e(233), or.e(153), or.e(198), or.e(103), or.e(318), or.e(121), or.e(277)]).then((() => or(42472))))), this.characterScene = new xr((() => Promise.all([or.e(97), or.e(131), or.e(101), or.e(98), or.e(100), or.e(102), or.e(99), or.e(190), or.e(319), or.e(299), or.e(298), or.e(104), or.e(253), or.e(284), or.e(129), or.e(287), or.e(125), or.e(233), or.e(153), or.e(198), or.e(103), or.e(318), or.e(121), or.e(197)]).then((() => or(43432)))))
+        this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1
       }
-      openMob(rr) {
-        return this.mobScene.run((Wr => Wr.openMobPreview(rr)))
+      save(xx, Ex) {
+        xx !== this.userContext && this.sendHeld(), this.userContext = xx;
+        for (const [Kx, rx] of Ex) this.pending.set(Kx, rx);
+        if (null !== this.timer) return;
+        const Hx = this.lastSentAt + 1100 - Date.now();
+        Hx <= 0 ? this.send(xx) : (this.timer = setTimeout((() => {
+          this.sendHeld()
+        }), Hx), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
+          "hidden" === document.visibilityState && this.sendHeld()
+        }))))
       }
-      openPet(rr) {
-        return this.mobScene.run((Wr => Wr.openPetPreview(rr)))
+      sendHeld() {
+        null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
       }
-      openMobLineup(rr) {
-        return this.mobScene.run((Wr => Wr.openMobLineupPreview(rr)))
+      send(xx) {
+        const Ex = Array.from(this.pending, (xx => {
+          let [Ex, Hx] = xx;
+          return {
+            nH: Ex,
+            wH: Hx
+          }
+        }));
+        this.pending.clear(), this.lastSentAt = Date.now(), rx.d.updateCosmetics(xx, Ex).catch((xx => {
+          console.error("Failed to update cosmetics", xx)
+        }))
       }
-      openCharacter(rr, Wr) {
-        return this.characterScene.run((or => or.openCharacterPreview(rr, Wr)))
-      }
+    };
+
+    function Bx(xx, Ex) {
+      for (const [Hx, Kx] of Ex) xx.setPlayerCosmetics(Hx, Kx);
+      if (null === Kx.gameBridge.latest("connectedGame").websocketUrl) vx.save(xx, Ex);
+      else
+        for (const [Hx, rx] of Ex) Kx.gameBridge.send("updateMyCosmetic", {
+          nH: Hx,
+          wH: rx
+        })
+    }
+  },
+  37337: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      e: () => dx,
+      i: () => cx,
+      l: () => jx,
+      m: () => Zx
+    });
+    var Kx = Hx(727),
+      rx = Hx(1460),
+      vx = Hx(1404),
+      Bx = Hx(1331),
+      ox = Hx(2177);
+    const fx = {
+      offline: "homePage:onboardingNameNoAccount",
+      outdated: "general:updatedReloading",
+      busy: "homePage:changeNameTooFast",
+      server: "homePage:changeNameFailed"
+    };
+
+    function cx(xx) {
+      return fx[xx]
     }
 
-    function Zr(rr) {
-      return mr.d.openMobLineup(rr)
+    function Tx(xx) {
+      return (0, ox.c)(xx) ? "outdated" : xx instanceof Kx.c ? 429 === xx.httpCode ? "busy" : "server" : "offline"
     }
-    mr.d.setDefaultHost((() => new Vr))
+
+    function px(xx, Ex, Hx) {
+      return (0, Bx.postJsonWithMetricsCookiesAndJsonResponse)(`${vx.clientSideServerUrls.indexUrl}${Ex}`, Hx, {
+        retries: 3
+      }, xx.getMetricsCookies()).catch((xx => (console.error("Bad response from the server when trying to change name:", Ex, xx), {
+        outcome: "failed",
+        failure: Tx(xx)
+      })))
+    }
+
+    function hx(xx) {
+      return "outcome" in xx && "failed" === xx.outcome
+    }
+
+    function Px(xx) {
+      return console.error("Error when trying to get with new name from DB", xx), {
+        outcome: "refused",
+        message: xx
+      }
+    }
+    async function Zx(xx) {
+      const Ex = await px(xx, "/index/name/random", {});
+      return hx(Ex) ? Ex : "err" in Ex ? Px(Ex.err) : (xx.setPlayerName(Ex.name), {
+        outcome: "changed",
+        name: Ex.name
+      })
+    }
+    async function jx(xx, Ex) {
+      const Hx = await px(xx, "/index/name/update", {
+        name: Ex
+      });
+      return hx(Hx) ? Hx : "err" in Hx ? Px(Hx.err) : Hx.nameExists ? {
+        outcome: "taken"
+      } : (xx.setPlayerName(Ex), {
+        outcome: "changed",
+        name: Ex
+      })
+    }
+
+    function Yx(xx, Ex) {
+      let Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
+      const Kx = 1 === Ex ? 1 : 10 ** (Ex - 1),
+        vx = String(Kx + Math.floor(Hx() * (10 ** Ex - Kx)));
+      return `${xx.slice(0,rx.g-Ex)}${vx}`
+    }
+    const Sx = [1, 2, 3, 4];
+    async function dx(xx, Ex) {
+      const Hx = await jx(xx, Ex);
+      if ("taken" !== Hx.outcome) return Hx;
+      for (const Kx of Sx) {
+        const Hx = Yx(Ex, Kx),
+          rx = await jx(xx, Hx);
+        if ("taken" !== rx.outcome) return rx
+      }
+      return {
+        outcome: "taken"
+      }
+    }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const xx in modules) Object.freeze(modules[xx]);

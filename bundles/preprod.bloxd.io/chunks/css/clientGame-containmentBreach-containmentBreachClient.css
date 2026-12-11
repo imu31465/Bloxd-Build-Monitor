@@ -1,5 +1,5 @@
 .WholeAppWrapper .WholeAppWrapperInner .tooltip-container.BoardChipTooltipBox {
-  --tooltipBackground: #22283b;
+  --tooltipBackground: #1d2540;
   padding: 0;
   white-space: normal
 }
@@ -29,8 +29,8 @@
 
 .WholeAppWrapper .WholeAppWrapperInner .tooltip-container.BoardChipTooltipBox .BoardChipTooltipIcon {
   align-items: center;
-  background: #1a1f2e;
-  border: 1px solid #0f0f0f;
+  background: #171d33;
+  border: 1px solid #101010;
   box-sizing: border-box;
   display: flex;
   flex-shrink: 0;
@@ -47,7 +47,7 @@
 }
 
 .WholeAppWrapper .WholeAppWrapperInner .tooltip-container.BoardChipTooltipBox .BoardChipTooltipLabel {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .75em;
   font-weight: 900;
   letter-spacing: .1em;
@@ -62,7 +62,7 @@
 }
 
 .WholeAppWrapper .WholeAppWrapperInner .tooltip-container.BoardChipTooltipBox .BoardChipTooltipDescription {
-  color: #f2f2f2
+  color: #f6f6f6
 }
 
 .WholeAppWrapper .WholeAppWrapperInner .tooltip-container.BoardChipTooltipBox .BoardChipTooltipSource {
@@ -76,7 +76,7 @@
 .WholeAppWrapper .WholeAppWrapperInner .tooltip-container.BoardChipTooltipBox .BoardChipTooltipHeld {
   grid-gap: .35em 1.2em;
   align-items: baseline;
-  border-top: 1px solid hsla(0, 0%, 95%, .1);
+  border-top: 1px solid hsla(0, 0%, 96%, .1);
   display: grid;
   gap: .35em 1.2em;
   grid-template-columns: 1fr auto;
@@ -84,7 +84,7 @@
 }
 
 .WholeAppWrapper .WholeAppWrapperInner .tooltip-container.BoardChipTooltipBox .BoardChipTooltipHeld .BoardChipTooltipCount {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-weight: 900
 }
 
@@ -93,7 +93,7 @@
 }
 
 .WholeAppWrapper .WholeAppWrapperInner .tooltip-container.BoardChipTooltipBox .BoardChipTooltipHeld .BoardChipTooltipMeter {
-  background: #1a1f2e;
+  background: #171d33;
   grid-column: 1/-1;
   height: .3em
 }
@@ -105,15 +105,15 @@
 }
 
 .WholeAppWrapper .WholeAppWrapperInner .tooltip-container.BoardChipTooltipBox .BoardChipTooltipHeld.Short .BoardChipTooltipHeldAmount {
-  color: #ff8a80
+  color: #f39898
 }
 
 .WholeAppWrapper .WholeAppWrapperInner .tooltip-container.BoardChipTooltipBox .BoardChipTooltipHeld.Short .BoardChipTooltipMeter span {
-  background: #e34f4f
+  background: #e94646
 }
 
 .GameBackgroundScreen.ContainmentBoardOverlay {
-  background: #303a59;
+  background: #2e3a66;
   pointer-events: auto;
   z-index: 9
 }
@@ -122,7 +122,7 @@
   --tile-min-width: 9em;
   --tile-icon: 3.4em;
   --detail-icon: 4em;
-  background: #303a59;
+  background: #2e3a66;
   box-sizing: border-box;
   color: #fff;
   display: flex;
@@ -153,7 +153,7 @@
 .ContainmentBoardPanel .BoardHeader {
   align-items: center;
   background: #394980;
-  border-bottom: 1px solid #0f0f0f;
+  border-bottom: 1px solid #101010;
   box-sizing: border-box;
   display: flex;
   gap: .8em;
@@ -164,7 +164,7 @@
 }
 
 .ContainmentBoardPanel .BoardHeader .ExitButton {
-  font-size: 1.4em
+  font-size: 1.8em
 }
 
 .ContainmentBoardPanel .BoardWallet {
@@ -176,8 +176,8 @@
 
 .ContainmentBoardPanel .BoardChip {
   align-items: center;
-  background: #1a1f2e;
-  border: 1px solid #0f0f0f;
+  background: #171d33;
+  border: 1px solid #101010;
   cursor: help;
   display: inline-flex;
   font-weight: 700;
@@ -195,8 +195,8 @@
 }
 
 .ContainmentBoardPanel .BoardChip.Short {
-  border-color: #fc6464;
-  color: #ff8a80
+  border-color: #ee6f6f;
+  color: #f39898
 }
 
 .ContainmentBoardPanel .BoardBody {
@@ -219,7 +219,7 @@
 .ContainmentBoardPanel .BoardTiles .BoardTile {
   align-items: center;
   background: #3c4b68;
-  border: 1px solid #0f0f0f;
+  border: 1px solid #101010;
   box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
   color: inherit;
   cursor: pointer;
@@ -257,7 +257,7 @@
 }
 
 .ContainmentBoardPanel .BoardTiles .BoardTile.Locked .BoardTileName {
-  color: #f2f2f2
+  color: #f6f6f6
 }
 
 .ContainmentBoardPanel .BoardTiles .BoardTile .BoardBadge {
@@ -285,8 +285,8 @@
 }
 
 .ContainmentBoardPanel .BoardMugshot {
-  background: #f2f2f2;
-  border: 1px solid #0f0f0f;
+  background: #f6f6f6;
+  border: 1px solid #101010;
   box-sizing: border-box;
   display: block;
   height: 100%;
@@ -317,8 +317,8 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 
 .ContainmentBoardPanel .BoardBadge {
   background: #ffb914;
-  border: 1px solid #0f0f0f;
-  color: #0f0f0f;
+  border: 1px solid #101010;
+  color: #101010;
   font-size: .7em;
   font-weight: 700;
   letter-spacing: .06em;
@@ -327,13 +327,13 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 }
 
 .ContainmentBoardPanel .BoardBadge.Muted {
-  background: #1a1f2e;
-  color: #cfcfcf
+  background: #171d33;
+  color: #d2d2d2
 }
 
 .ContainmentBoardPanel .BoardDetail {
-  background: #2b3249;
-  border-left: 1px solid #0f0f0f;
+  background: #222c4d;
+  border-left: 1px solid #101010;
   display: flex;
   flex-direction: column;
   gap: .7em;
@@ -355,7 +355,7 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 
 .ContainmentBoardPanel .BoardDetailIcon {
   align-items: center;
-  background: #1a1f2e;
+  background: #171d33;
   display: flex;
   flex-shrink: 0;
   height: var(--detail-icon);
@@ -373,13 +373,13 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 
 .ContainmentBoardPanel .BoardDetailStatus {
   align-items: center;
-  color: #cfcfcf;
+  color: #d2d2d2;
   display: flex;
   gap: .4em
 }
 
 .ContainmentBoardPanel .BoardDescription {
-  color: #f2f2f2;
+  color: #f6f6f6;
   font-size: .9em;
   line-height: 1.35
 }
@@ -403,14 +403,14 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 }
 
 .ContainmentBoardPanel .BoardHint {
-  color: #cfcfcf;
+  color: #d2d2d2;
   text-align: center
 }
 
 .ContainmentBoardPanel .BoardStatus {
   align-items: center;
   background: #394980;
-  border-top: 1px solid #0f0f0f;
+  border-top: 1px solid #101010;
   color: #1dd06d;
   display: flex;
   font-weight: 700;
@@ -420,7 +420,7 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 }
 
 .ContainmentBoardPanel .BoardStatus.Refused {
-  background: #cc1414;
+  background: #d02c2c;
   color: #fff
 }
 
@@ -513,7 +513,7 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 
   .ContainmentBoardPanel .BoardDetail {
     border-left: none;
-    border-top: 1px solid #0f0f0f;
+    border-top: 1px solid #101010;
     flex: 0 1 auto;
     max-height: 45%;
     min-height: 0
@@ -521,12 +521,12 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 }
 
 .ContainmentBoardPanel.ContainmentCodexPanel {
-  background: #3f1f0e;
+  background: #392614;
   font-weight: 800
 }
 
 .ContainmentBoardPanel.ContainmentCodexPanel .BoardHeader {
-  background: #50250e;
+  background: #482e15;
   padding-bottom: .8em
 }
 
@@ -541,8 +541,8 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 }
 
 .ContainmentBoardPanel.ContainmentCodexPanel .CodexProgress {
-  background: #20150f;
-  border: 1px solid #0f0f0f;
+  background: #1f1811;
+  border: 1px solid #101010;
   display: flex;
   flex-direction: column;
   font-weight: 900;
@@ -551,7 +551,7 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 }
 
 .ContainmentBoardPanel.ContainmentCodexPanel .CodexProgress .CodexProgressMeter {
-  background: #50250e;
+  background: #482e15;
   height: .3em
 }
 
@@ -573,12 +573,12 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 .ContainmentBoardPanel.ContainmentCodexPanel .BoardTiles .BoardTile.CodexFolder {
   --photo: 5.6em;
   --photo-top: 1.35em;
-  --folder-front: #f7e3b3;
-  --folder-back: #dbc99f;
-  --folder-crease: #c4b48f;
+  --folder-front: #fae6b4;
+  --folder-back: #decca0;
+  --folder-crease: #c7b790;
   background: none;
   border: none;
-  color: #14171f;
+  color: #131722;
   isolation: isolate;
   overflow: visible;
   padding-top: var(--photo-top)
@@ -593,11 +593,11 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 }
 
 .ContainmentBoardPanel.ContainmentCodexPanel .BoardTiles .BoardTile.CodexFolder:before {
-  background: linear-gradient(var(--folder-crease), var(--folder-crease)) left 0 top 1.2em/calc(100% - .4em) 1px no-repeat, linear-gradient(var(--folder-crease), var(--folder-crease)) right .4em top 1.2em/1px 100% no-repeat, linear-gradient(var(--folder-front), var(--folder-front)) left 0 top 1.2em/calc(100% - .4em) 100% no-repeat, linear-gradient(#f3f0ea, #f3f0ea) left .35em top .92em/calc(100% - .6em) 100% no-repeat, linear-gradient(#f4ecdb, #f4ecdb) left .2em top .8em/calc(100% - .3em) 100% no-repeat, var(--folder-back)
+  background: linear-gradient(var(--folder-crease), var(--folder-crease)) left 0 top 1.2em/calc(100% - .4em) 1px no-repeat, linear-gradient(var(--folder-crease), var(--folder-crease)) right .4em top 1.2em/1px 100% no-repeat, linear-gradient(var(--folder-front), var(--folder-front)) left 0 top 1.2em/calc(100% - .4em) 100% no-repeat, linear-gradient(#f7f4ee, #f7f4ee) left .35em top .92em/calc(100% - .6em) 100% no-repeat, linear-gradient(#f8f0de, #f8f0de) left .2em top .8em/calc(100% - .3em) 100% no-repeat, var(--folder-back)
 }
 
 .ContainmentBoardPanel.ContainmentCodexPanel .BoardTiles .BoardTile.CodexFolder:after {
-  background: #3f1f0e
+  background: #392614
 }
 
 .ContainmentBoardPanel.ContainmentCodexPanel .BoardTiles .BoardTile.CodexFolder {
@@ -605,13 +605,13 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 }
 
 .ContainmentBoardPanel.ContainmentCodexPanel .BoardTiles .BoardTile.CodexFolder:before {
-  border: 1px solid #0f0f0f;
+  border: 1px solid #101010;
   inset: calc(-.7em + -1px) -1px -1px
 }
 
 .ContainmentBoardPanel.ContainmentCodexPanel .BoardTiles .BoardTile.CodexFolder:after {
-  border-bottom: 1px solid #0f0f0f;
-  border-left: 1px solid #0f0f0f;
+  border-bottom: 1px solid #101010;
+  border-left: 1px solid #101010;
   bottom: 100%;
   left: 45%;
   right: -1px;
@@ -625,23 +625,23 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 
 @media(hover:hover) {
   .ContainmentBoardPanel.ContainmentCodexPanel .BoardTiles .BoardTile.CodexFolder:hover {
-    --folder-front: #f5e9cc;
-    --folder-back: #d9cfb5;
-    --folder-crease: #c2b9a2
+    --folder-front: #f9ecce;
+    --folder-back: #ddd2b8;
+    --folder-crease: #c6bca5
   }
 }
 
 .ContainmentBoardPanel.ContainmentCodexPanel .BoardTiles .BoardTile.CodexFolder.pad-focused {
-  --folder-front: #f5e9cc;
-  --folder-back: #d9cfb5;
-  --folder-crease: #c2b9a2
+  --folder-front: #f9ecce;
+  --folder-back: #ddd2b8;
+  --folder-crease: #c6bca5
 }
 
 @media(hover:none) {
   .ContainmentBoardPanel.ContainmentCodexPanel .BoardTiles .BoardTile.CodexFolder:active {
-    --folder-front: #f5e9cc;
-    --folder-back: #d9cfb5;
-    --folder-crease: #c2b9a2
+    --folder-front: #f9ecce;
+    --folder-back: #ddd2b8;
+    --folder-crease: #c6bca5
   }
 }
 
@@ -670,30 +670,30 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 }
 
 .ContainmentBoardPanel.ContainmentCodexPanel .BoardTiles .BoardTile.CodexFolder.Unknown {
-  --folder-front: #b7ae98;
-  --folder-back: #a39b88;
-  --folder-crease: #928b7a
+  --folder-front: #b9af99;
+  --folder-back: #a59c89;
+  --folder-crease: #948c7b
 }
 
 @media(hover:hover) {
   .ContainmentBoardPanel.ContainmentCodexPanel .BoardTiles .BoardTile.CodexFolder.Unknown:hover {
-    --folder-front: #cec1a2;
-    --folder-back: #b7ac90;
-    --folder-crease: #a49a82
+    --folder-front: #d1c3a3;
+    --folder-back: #baae91;
+    --folder-crease: #a69c83
   }
 }
 
 .ContainmentBoardPanel.ContainmentCodexPanel .BoardTiles .BoardTile.CodexFolder.Unknown.pad-focused {
-  --folder-front: #cec1a2;
-  --folder-back: #b7ac90;
-  --folder-crease: #a49a82
+  --folder-front: #d1c3a3;
+  --folder-back: #baae91;
+  --folder-crease: #a69c83
 }
 
 @media(hover:none) {
   .ContainmentBoardPanel.ContainmentCodexPanel .BoardTiles .BoardTile.CodexFolder.Unknown:active {
-    --folder-front: #cec1a2;
-    --folder-back: #b7ac90;
-    --folder-crease: #a49a82
+    --folder-front: #d1c3a3;
+    --folder-back: #baae91;
+    --folder-crease: #a69c83
   }
 }
 
@@ -704,7 +704,7 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 }
 
 .ContainmentBoardPanel.ContainmentCodexPanel .BoardTiles .BoardTile.CodexFolder.Unknown .BoardTileName {
-  color: #515256
+  color: #515257
 }
 
 .ContainmentBoardPanel.ContainmentCodexPanel .BoardTiles .BoardTile.CodexFolder .BoardTileIcon {
@@ -751,18 +751,18 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 }
 
 .ContainmentBoardPanel.ContainmentCodexPanel .BoardBadge.Contained {
-  background: #cc1414;
+  background: #d02c2c;
   color: #fff
 }
 
 .ContainmentBoardPanel.ContainmentCodexPanel .BoardBadge.Sighted,
 .ContainmentBoardPanel.ContainmentCodexPanel .BoardBadge.Unknown {
-  background: #515256;
+  background: #515257;
   color: #fff
 }
 
 .ContainmentBoardPanel.ContainmentCodexPanel .BoardDetail {
-  background: #2d190f
+  background: #2a1e13
 }
 
 .ContainmentBoardPanel.ContainmentCodexPanel .CodexPhoto {
@@ -774,7 +774,7 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 }
 
 .ContainmentBoardPanel.ContainmentCodexPanel .CodexPhoto .BoardMugshot {
-  background: #f3f0ea;
+  background: #f7f4ee;
   padding: .2em .2em .75em;
   transform: rotate(-3deg)
 }
@@ -789,10 +789,10 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 
 .ContainmentBoardPanel.ContainmentCodexPanel .CodexDossier {
   --photo: 6em;
-  background: #f4ecdb;
-  border: 1px solid #0f0f0f;
+  background: #f8f0de;
+  border: 1px solid #101010;
   box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
-  color: #14171f;
+  color: #131722;
   display: flex;
   flex: 1 0 auto;
   flex-direction: column;
@@ -802,7 +802,7 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 }
 
 .ContainmentBoardPanel.ContainmentCodexPanel .CodexDossier .CodexFileNumber {
-  color: #515256;
+  color: #515257;
   font-size: .7em;
   font-weight: 900;
   letter-spacing: .1em;
@@ -830,21 +830,21 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 }
 
 .ContainmentBoardPanel.ContainmentCodexPanel .CodexDossier.Unknown .BoardDetailIcon {
-  background: #f7e3b3;
-  border: 1px solid #0f0f0f;
+  background: #fae6b4;
+  border: 1px solid #101010;
   height: 4em;
   padding: .2em;
   width: 4em
 }
 
 .ContainmentBoardPanel.ContainmentCodexPanel .CodexDossier .BoardDescription {
-  color: #14171f;
+  color: #131722;
   line-height: 1.45
 }
 
 .ContainmentBoardPanel.ContainmentCodexPanel .CodexTally {
   align-items: center;
-  color: #cc1414;
+  color: #d02c2c;
   display: flex;
   flex-wrap: wrap;
   font-size: .9em;
@@ -866,13 +866,13 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 }
 
 .ContainmentBoardPanel.ContainmentCodexPanel .CodexTallyGroup .CodexTallyMark {
-  background: #cc1414;
+  background: #d02c2c;
   height: 100%;
   width: .15em
 }
 
 .ContainmentBoardPanel.ContainmentCodexPanel .CodexTallyGroup.Gate:after {
-  background: #cc1414;
+  background: #d02c2c;
   content: "";
   height: .15em;
   left: -.2em;
@@ -884,7 +884,7 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 
 .ContainmentBoardPanel.ContainmentCodexPanel .CodexClosedStamp {
   border: .15em solid;
-  color: rgba(204, 20, 20, .55);
+  color: rgba(208, 44, 44, .55);
   font-size: 1.4em;
   font-weight: 700;
   letter-spacing: .12em;
@@ -904,22 +904,22 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 }
 
 .ContainmentBoardPanel.ContainmentCodexPanel .CodexRedaction .CodexRedactedLine {
-  background: #14171f;
+  background: #131722;
   height: .95em
 }
 
 .ContainmentBoardPanel.ContainmentCodexPanel .CodexRedaction .CodexRedacted {
-  color: #cc1414;
+  color: #d02c2c;
   font-weight: 900;
   letter-spacing: .12em;
   margin-top: .2em
 }
 
 .ContainmentBoardPanel.ContainmentCodexPanel .CodexNote {
-  background: #fcd373;
-  border: 1px solid #0f0f0f;
+  background: #ffd572;
+  border: 1px solid #101010;
   box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
-  color: #14171f;
+  color: #131722;
   padding: .6em .75em
 }
 
@@ -937,8 +937,8 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 }
 
 .ContainmentBoardPanel.ContainmentCodexPanel .CodexClearance {
-  border-top: 2px dashed #515256;
-  color: #cc1414;
+  border-top: 2px dashed #515257;
+  color: #d02c2c;
   font-size: .75em;
   font-weight: 900;
   letter-spacing: .1em;
@@ -1025,7 +1025,7 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 .WholeAppWrapper .WholeAppWrapperInner .tooltip-container.LoadoutWalkthroughStep .LoadoutWalkthroughHeader .LoadoutWalkthroughPortrait {
   align-items: center;
   background: #263509;
-  border: 1px solid #0f0f0f;
+  border: 1px solid #101010;
   box-sizing: border-box;
   display: flex;
   flex-shrink: 0;
@@ -1037,7 +1037,7 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 }
 
 .WholeAppWrapper .WholeAppWrapperInner .tooltip-container.LoadoutWalkthroughStep .LoadoutWalkthroughHeader .LoadoutWalkthroughSpeaker {
-  color: #a8e08a;
+  color: #77e3a7;
   flex: 1 1;
   font-size: .75em;
   font-weight: 900;
@@ -1046,7 +1046,8 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 }
 
 .WholeAppWrapper .WholeAppWrapperInner .tooltip-container.LoadoutWalkthroughStep .LoadoutWalkthroughHeader .ExitButton {
-  font-size: .9em
+  font-size: 1.3em;
+  margin: -.3846153846em -.3846153846em -.3846153846em 0
 }
 
 .WholeAppWrapper .WholeAppWrapperInner .tooltip-container.LoadoutWalkthroughStep .LoadoutWalkthroughText {
@@ -1109,7 +1110,7 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 
 .TutorialCentreBackdrop,
 .TutorialSpotlightBackdrop {
-  background-color: rgba(26, 31, 46, .6);
+  background-color: rgba(23, 29, 51, .6);
   position: fixed;
   z-index: 3999
 }
@@ -1152,7 +1153,7 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 }
 
 .ContainmentBoardPanel.ContainmentLoadoutPanel .BoardHeader:after {
-  background: repeating-linear-gradient(-45deg, #ffb914 0 .5em, #0f0f0f .5em 1em);
+  background: repeating-linear-gradient(-45deg, #ffb914 0 .5em, #101010 .5em 1em);
   bottom: 0;
   content: "";
   height: .4em;
@@ -1175,7 +1176,7 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 
 .ContainmentBoardPanel.ContainmentLoadoutPanel .LoadoutKit {
   background: #2f420d;
-  border-right: 1px solid #0f0f0f;
+  border-right: 1px solid #101010;
   display: flex;
   flex-direction: column;
   gap: .45em;
@@ -1187,7 +1188,7 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 .ContainmentBoardPanel.ContainmentLoadoutPanel .LoadoutKitSlot {
   align-items: center;
   background: #445d12;
-  border: 1px solid #0f0f0f;
+  border: 1px solid #101010;
   box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
   color: #fff;
   cursor: pointer;
@@ -1218,43 +1219,43 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 
 .ContainmentBoardPanel.ContainmentLoadoutPanel .LoadoutKitSlot.Selected {
   background: #ffb914;
-  color: #0f0f0f
+  color: #101010
 }
 
 @media(hover:hover) {
   .ContainmentBoardPanel.ContainmentLoadoutPanel .LoadoutKitSlot.Selected:hover {
-    background: #fcd373
+    background: #ffce5b
   }
 }
 
 .ContainmentBoardPanel.ContainmentLoadoutPanel .LoadoutKitSlot.Selected.pad-focused {
-  background: #fcd373
+  background: #ffce5b
 }
 
 @media(hover:none) {
   .ContainmentBoardPanel.ContainmentLoadoutPanel .LoadoutKitSlot.Selected:active {
-    background: #fcd373
+    background: #ffce5b
   }
 }
 
 .ContainmentBoardPanel.ContainmentLoadoutPanel .LoadoutKitSlot.Selected .LoadoutKitLabel,
 .ContainmentBoardPanel.ContainmentLoadoutPanel .LoadoutKitSlot.Selected .LoadoutPerkCount {
-  color: #0f0f0f
+  color: #101010
 }
 
 .ContainmentBoardPanel.ContainmentLoadoutPanel .LoadoutKitSlot.Selected .TierPip {
   background: transparent;
-  border-color: #0f0f0f
+  border-color: #101010
 }
 
 .ContainmentBoardPanel.ContainmentLoadoutPanel .LoadoutKitSlot.Selected .TierPip.Filled {
-  background: #0f0f0f
+  background: #101010
 }
 
 .ContainmentBoardPanel.ContainmentLoadoutPanel .LoadoutKitIcon {
   align-items: center;
   background: #263509;
-  border: 1px solid #0f0f0f;
+  border: 1px solid #101010;
   box-sizing: border-box;
   display: flex;
   flex-shrink: 0;
@@ -1281,7 +1282,7 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 }
 
 .ContainmentBoardPanel.ContainmentLoadoutPanel .LoadoutKitLabel {
-  color: #a8e08a;
+  color: #77e3a7;
   font-size: .7em;
   letter-spacing: .1em;
   min-width: 0;
@@ -1304,12 +1305,12 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 }
 
 .ContainmentBoardPanel.ContainmentLoadoutPanel .LoadoutPerks .LoadoutKitLabel {
-  color: #fcd373;
+  color: #ffd572;
   font-size: .8em
 }
 
 .ContainmentBoardPanel.ContainmentLoadoutPanel .LoadoutPerkCount {
-  color: #fcd373;
+  color: #ffd572;
   flex-shrink: 0;
   font-size: .8em;
   font-weight: 900
@@ -1360,18 +1361,18 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 }
 
 .ContainmentBoardPanel.ContainmentLoadoutPanel .LoadoutSocket.Empty .LoadoutSocketWell:before {
-  color: #cfcfcf;
+  color: #d2d2d2;
   content: "+";
   font-size: 1.4em
 }
 
 .ContainmentBoardPanel.ContainmentLoadoutPanel .LoadoutSocket.Empty .LoadoutSocketName {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-weight: 700
 }
 
 .ContainmentBoardPanel.ContainmentLoadoutPanel .LoadoutKitSlot.Selected .LoadoutSocket.Empty .LoadoutSocketName {
-  color: #0f0f0f
+  color: #101010
 }
 
 .ContainmentBoardPanel.ContainmentLoadoutPanel .TierPips {
@@ -1382,7 +1383,7 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 
 .ContainmentBoardPanel.ContainmentLoadoutPanel .TierPips .TierPip {
   background: #263509;
-  border: 1px solid #0f0f0f;
+  border: 1px solid #101010;
   height: .6em;
   width: .6em
 }
@@ -1417,7 +1418,7 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 }
 
 .ContainmentBoardPanel.ContainmentLoadoutPanel .BoardTiles .BoardTile.Locked:after {
-  background: repeating-linear-gradient(-45deg, #ffb914 0 .5em, #0f0f0f .5em 1em);
+  background: repeating-linear-gradient(-45deg, #ffb914 0 .5em, #101010 .5em 1em);
   content: "";
   height: .4em;
   left: 0;
@@ -1428,7 +1429,7 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 
 .ContainmentBoardPanel.ContainmentLoadoutPanel .BoardBadge.Muted {
   background: #263509;
-  color: #f2f2f2
+  color: #f6f6f6
 }
 
 .ContainmentBoardPanel.ContainmentLoadoutPanel .BoardDetail {
@@ -1437,11 +1438,11 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 
 .ContainmentBoardPanel.ContainmentLoadoutPanel .BoardDetailIcon {
   background: linear-gradient(#9cc23a, #9cc23a) left .22em top .22em/.15em .15em no-repeat, linear-gradient(#9cc23a, #9cc23a) right .22em top .22em/.15em .15em no-repeat, linear-gradient(#9cc23a, #9cc23a) left .22em bottom .22em/.15em .15em no-repeat, linear-gradient(#9cc23a, #9cc23a) right .22em bottom .22em/.15em .15em no-repeat, #263509;
-  border: 1px solid #0f0f0f
+  border: 1px solid #101010
 }
 
 .ContainmentBoardPanel.ContainmentLoadoutPanel .BoardDetailHeader h3 {
-  text-shadow: -2px -2px 0 #0f0f0f, -2px -1px 0 #0f0f0f, -2px 0 0 #0f0f0f, -2px 1px 0 #0f0f0f, -2px 2px 0 #0f0f0f, -1px -2px 0 #0f0f0f, -1px -1px 0 #0f0f0f, -1px 0 0 #0f0f0f, -1px 1px 0 #0f0f0f, -1px 2px 0 #0f0f0f, 0 -2px 0 #0f0f0f, 0 -1px 0 #0f0f0f, 0 0 0 #0f0f0f, 0 1px 0 #0f0f0f, 0 2px 0 #0f0f0f, 1px -2px 0 #0f0f0f, 1px -1px 0 #0f0f0f, 1px 0 0 #0f0f0f, 1px 1px 0 #0f0f0f, 1px 2px 0 #0f0f0f, 2px -2px 0 #0f0f0f, 2px -1px 0 #0f0f0f, 2px 0 0 #0f0f0f, 2px 1px 0 #0f0f0f, 2px 2px 0 #0f0f0f
+  text-shadow: -2px -2px 0 #101010, -2px -1px 0 #101010, -2px 0 0 #101010, -2px 1px 0 #101010, -2px 2px 0 #101010, -1px -2px 0 #101010, -1px -1px 0 #101010, -1px 0 0 #101010, -1px 1px 0 #101010, -1px 2px 0 #101010, 0 -2px 0 #101010, 0 -1px 0 #101010, 0 0 0 #101010, 0 1px 0 #101010, 0 2px 0 #101010, 1px -2px 0 #101010, 1px -1px 0 #101010, 1px 0 0 #101010, 1px 1px 0 #101010, 1px 2px 0 #101010, 2px -2px 0 #101010, 2px -1px 0 #101010, 2px 0 0 #101010, 2px 1px 0 #101010, 2px 2px 0 #101010
 }
 
 .ContainmentBoardPanel.ContainmentLoadoutPanel .BoardDetailHeader h3 .svg-inline--fa,
@@ -1451,14 +1452,14 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 
 .ContainmentBoardPanel.ContainmentLoadoutPanel .BoardDetailHeader h3 .svg-inline--fa path:only-of-type,
 .ContainmentBoardPanel.ContainmentLoadoutPanel .BoardDetailHeader h3.svg-inline--fa path:only-of-type {
-  stroke: #0f0f0f;
+  stroke: #101010;
   vector-effect: non-scaling-stroke;
   stroke-width: 4px;
   stroke-linejoin: round
 }
 
 .ContainmentBoardPanel.ContainmentLoadoutPanel .BoardDetailStatus {
-  color: #fcd373;
+  color: #ffd572;
   flex-wrap: wrap
 }
 
@@ -1470,7 +1471,7 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 }
 
 .ContainmentBoardPanel.ContainmentLoadoutPanel .LoadoutStatusText.Locked {
-  color: #cfcfcf
+  color: #d2d2d2
 }
 
 .ContainmentBoardPanel.ContainmentLoadoutPanel .LoadoutTierTable {
@@ -1488,7 +1489,7 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 }
 
 .ContainmentBoardPanel.ContainmentLoadoutPanel .LoadoutTierTable th {
-  color: #a8e08a;
+  color: #77e3a7;
   font-size: .72em;
   font-weight: 900;
   letter-spacing: .1em;
@@ -1501,11 +1502,11 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 
 .ContainmentBoardPanel.ContainmentLoadoutPanel .LoadoutTierTable thead th.Current {
   background: #4a5410;
-  color: #fcd373
+  color: #ffd572
 }
 
 .ContainmentBoardPanel.ContainmentLoadoutPanel .LoadoutTierTable thead th.Next {
-  color: #36e785
+  color: #4ad98a
 }
 
 .ContainmentBoardPanel.ContainmentLoadoutPanel .LoadoutTierTable tbody tr {
@@ -1517,14 +1518,14 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 }
 
 .ContainmentBoardPanel.ContainmentLoadoutPanel .LoadoutTierTable .LoadoutStatUnit {
-  color: #cfcfcf;
+  color: #d2d2d2;
   letter-spacing: 0;
   margin-left: .25em;
   text-transform: none
 }
 
 .ContainmentBoardPanel.ContainmentLoadoutPanel .LoadoutTierTable td {
-  color: #cfcfcf;
+  color: #d2d2d2;
   white-space: nowrap
 }
 
@@ -1539,7 +1540,7 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 }
 
 .ContainmentBoardPanel.ContainmentLoadoutPanel .LoadoutTierTable td.Next.Gain {
-  color: #36e785;
+  color: #4ad98a;
   font-weight: 900
 }
 
@@ -1563,13 +1564,13 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 
 .ContainmentBoardPanel.ContainmentLoadoutPanel .BoardStatus:not(.Refused) {
   background: #1f2b08;
-  color: #36e785
+  color: #4ad98a
 }
 
 .ContainmentBoardPanel.ContainmentLoadoutPanel .BoardStatus .LoadoutRadioBadge {
   background: #ffb914;
-  border: 1px solid #0f0f0f;
-  color: #0f0f0f;
+  border: 1px solid #101010;
+  color: #101010;
   flex-shrink: 0;
   font-size: .75em;
   font-weight: 900;
@@ -1627,7 +1628,7 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
   .ContainmentBoardPanel.ContainmentLoadoutPanel .LoadoutKitIcon {
     align-items: center;
     background: #263509;
-    border: 1px solid #0f0f0f;
+    border: 1px solid #101010;
     box-sizing: border-box;
     display: flex;
     flex-shrink: 0;
@@ -1681,7 +1682,7 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 
   .ContainmentBoardPanel.ContainmentLoadoutPanel .LoadoutKit {
     grid-gap: .35em;
-    border-bottom: 1px solid #0f0f0f;
+    border-bottom: 1px solid #101010;
     border-right: none;
     display: grid;
     gap: .35em;
@@ -1698,7 +1699,7 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
   .ContainmentBoardPanel.ContainmentLoadoutPanel .LoadoutKitIcon {
     align-items: center;
     background: #263509;
-    border: 1px solid #0f0f0f;
+    border: 1px solid #101010;
     box-sizing: border-box;
     display: flex;
     flex-shrink: 0;
@@ -1853,7 +1854,7 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 .ContainmentBoardPanel.ContainmentLocatorPanel {
   --tile-icon: 4.4em;
   --detail-icon: 5em;
-  background: #1a2920;
+  background: #1d292c;
   font-weight: 800
 }
 
@@ -1919,13 +1920,13 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 }
 
 .ContainmentBoardPanel.ContainmentLocatorPanel .BoardHeader {
-  background: repeating-linear-gradient(90deg, #51256a 0 2.4em, #0b4b0f 2.4em 4.8em);
+  background: repeating-linear-gradient(90deg, #51216d 0 2.4em, #124a2b 2.4em 4.8em);
   border-bottom: none;
   z-index: 2
 }
 
 .ContainmentBoardPanel.ContainmentLocatorPanel .BoardHeader:after {
-  background: radial-gradient(circle at 1.2em 0, #51256a .9em, transparent .95em) 0 0/4.8em .9em repeat-x, radial-gradient(circle at 3.6em 0, #0b4b0f .9em, transparent .95em) 0 0/4.8em .9em repeat-x;
+  background: radial-gradient(circle at 1.2em 0, #51216d .9em, transparent .95em) 0 0/4.8em .9em repeat-x, radial-gradient(circle at 3.6em 0, #124a2b .9em, transparent .95em) 0 0/4.8em .9em repeat-x;
   content: "";
   height: .9em;
   left: 0;
@@ -1936,7 +1937,7 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 }
 
 .ContainmentBoardPanel.ContainmentLocatorPanel .BoardChip {
-  background: #131815
+  background: #15191a
 }
 
 .ContainmentBoardPanel.ContainmentLocatorPanel .BoardTiles {
@@ -1946,14 +1947,14 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 
 .ContainmentBoardPanel.ContainmentLocatorPanel .BoardTiles .BoardTile.LocatorTag {
   --tentacle-pixel: 0.22em;
-  background: #aebf84;
-  color: #0e230f;
+  background: #afc084;
+  color: #112419;
   isolation: isolate;
   overflow: visible
 }
 
 .ContainmentBoardPanel.ContainmentLocatorPanel .BoardTiles .BoardTile.LocatorTag:before {
-  background: radial-gradient(circle at 50% calc(100% - .3em), #1a2920 .14em, #0f0f0f .16em, #0f0f0f .2em, transparent .22em), linear-gradient(#c18b57, #c18b57) 50% 0/.12em calc(100% - .45em) no-repeat;
+  background: radial-gradient(circle at 50% calc(100% - .3em), #1d292c .14em, #101010 .16em, #101010 .2em, transparent .22em), linear-gradient(#c18b57, #c18b57) 50% 0/.12em calc(100% - .45em) no-repeat;
   bottom: calc(100% - .75em);
   content: "";
   height: 1.85em;
@@ -1965,17 +1966,17 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 
 @media(hover:hover) {
   .ContainmentBoardPanel.ContainmentLocatorPanel .BoardTiles .BoardTile.LocatorTag:hover {
-    background: #c3cea5
+    background: #c4d0a6
   }
 }
 
 .ContainmentBoardPanel.ContainmentLocatorPanel .BoardTiles .BoardTile.LocatorTag.pad-focused {
-  background: #c3cea5
+  background: #c4d0a6
 }
 
 @media(hover:none) {
   .ContainmentBoardPanel.ContainmentLocatorPanel .BoardTiles .BoardTile.LocatorTag:active {
-    background: #c3cea5
+    background: #c4d0a6
   }
 }
 
@@ -2003,28 +2004,28 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 .ContainmentBoardPanel.ContainmentLocatorPanel .BoardTiles .BoardTile.LocatorTag .BoardChip {
   background: none;
   border: none;
-  color: #0e230f
+  color: #112419
 }
 
 .ContainmentBoardPanel.ContainmentLocatorPanel .BoardTiles .BoardTile.LocatorTag .BoardChip.Short {
-  color: #cc1414
+  color: #d02c2c
 }
 
 .ContainmentBoardPanel.ContainmentLocatorPanel .BoardBadge.Armed {
   background: #1dd06d;
-  color: #0f0f0f
+  color: #101010
 }
 
 .ContainmentBoardPanel.ContainmentLocatorPanel .BoardDetail {
-  background: #161f19;
+  background: #181f21;
   padding-top: 1.2em
 }
 
 .ContainmentBoardPanel.ContainmentLocatorPanel .LocatorLabel {
-  background: #aebf84;
-  border: 1px solid #0f0f0f;
+  background: #afc084;
+  border: 1px solid #101010;
   box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
-  color: #0e230f;
+  color: #112419;
   display: flex;
   flex-direction: column;
   gap: .7em;
@@ -2037,23 +2038,23 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 }
 
 .ContainmentBoardPanel.ContainmentLocatorPanel .LocatorLabel .BoardDetailIcon {
-  background: #96a873;
-  border: 1px solid #0f0f0f;
+  background: #97a874;
+  border: 1px solid #101010;
   box-sizing: border-box;
   padding: .2em
 }
 
 .ContainmentBoardPanel.ContainmentLocatorPanel .LocatorLabel .BoardDescription {
-  color: #0e230f
+  color: #112419
 }
 
 .ContainmentBoardPanel.ContainmentLocatorPanel .LocatorLabel .LocatorUsage {
-  border-top: 2px dashed #6e8155;
+  border-top: 2px dashed #708159;
   padding-top: .6em
 }
 
 .ContainmentBoardPanel.ContainmentLocatorPanel .LocatorLabel .LocatorAttuned {
-  color: #cc1414;
+  color: #d02c2c;
   font-size: .9em;
   font-weight: 900
 }
@@ -2069,14 +2070,14 @@ html[data-app-covered] .WholeAppWrapper .ContainmentBoardPanel .BoardMugshot img
 }
 
 .ContainmentBoardPanel.ContainmentLocatorPanel .BoardStatus:not(.Refused) {
-  background: #161f19;
+  background: #181f21;
   color: #22ff2c
 }
 
 .ContainmentBoardPanel.ContainmentLocatorPanel .BoardStatus .LocatorKeeperBadge {
   background: #1dd06d;
-  border: 1px solid #0f0f0f;
-  color: #0f0f0f;
+  border: 1px solid #101010;
+  color: #101010;
   flex-shrink: 0;
   font-size: .75em;
   font-weight: 900;

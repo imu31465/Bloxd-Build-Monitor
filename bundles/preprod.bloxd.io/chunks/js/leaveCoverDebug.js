@@ -1,357 +1,357 @@
 export const id = 51;
 export const ids = [51];
 export const modules = {
-  6830: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      HOTBAR_SELECTOR: () => Fr,
-      POINTER_MARGIN_PX: () => lr,
-      RECHECK_MS: () => Lr,
-      iframeHost: () => Cr,
-      isNear: () => hr,
-      leaveCoverLine: () => wr,
-      overlaps: () => kr,
-      resetLeaveCoverDebugForTest: () => Gr,
-      startLeaveCoverDebug: () => er,
-      startLeaveCoverProbe: () => tr,
-      whereIs: () => fr
+  7019: (xx, Ex, Hx) => {
+    Hx.r(Ex), Hx.d(Ex, {
+      HOTBAR_SELECTOR: () => Ax,
+      POINTER_MARGIN_PX: () => Rx,
+      RECHECK_MS: () => ax,
+      iframeHost: () => Qx,
+      isNear: () => qx,
+      leaveCoverLine: () => Dx,
+      overlaps: () => Xx,
+      resetLeaveCoverDebugForTest: () => Ix,
+      startLeaveCoverDebug: () => yx,
+      startLeaveCoverProbe: () => lx,
+      whereIs: () => wx
     });
-    var mr = or(6835),
-      xr = or(2763),
-      Vr = or(6842),
-      Zr = or(2067);
-    const dr = 80;
+    var Kx = Hx(7024),
+      rx = Hx(2888),
+      vx = Hx(7026),
+      Bx = Hx(2162);
+    const ox = 80;
 
-    function Rr(rr) {
-      const Wr = rr.trim().replace(/[\s=]+/g, ".").slice(0, dr);
-      return "" === Wr ? "-" : Wr
+    function fx(xx) {
+      const Ex = xx.trim().replace(/[\s=]+/g, ".").slice(0, ox);
+      return "" === Ex ? "-" : Ex
     }
 
-    function gr(rr) {
-      const Wr = Number.parseFloat(rr.opacity);
-      return Number.isNaN(Wr) ? 1 : Wr
+    function cx(xx) {
+      const Ex = Number.parseFloat(xx.opacity);
+      return Number.isNaN(Ex) ? 1 : Ex
     }
 
-    function Xr(rr, Wr) {
-      return String(Number(rr.toFixed(Wr)))
+    function Tx(xx, Ex) {
+      return String(Number(xx.toFixed(Ex)))
     }
-    const nr = {
+    const px = {
       opacity: "-",
       visibility: "-",
       display: "-"
     };
 
-    function Sr(rr, Wr) {
-      const or = Wr.getComputedStyle(rr);
-      let mr = gr(or);
-      for (let xr = rr.parentElement; null !== xr; xr = xr.parentElement) mr *= gr(Wr.getComputedStyle(xr));
+    function hx(xx, Ex) {
+      const Hx = Ex.getComputedStyle(xx);
+      let Kx = cx(Hx);
+      for (let rx = xx.parentElement; null !== rx; rx = rx.parentElement) Kx *= cx(Ex.getComputedStyle(rx));
       return {
-        opacity: `${Rr(or.opacity)}/${Xr(mr,2)}`,
-        visibility: Rr(or.visibility),
-        display: Rr(or.display)
+        opacity: `${fx(Hx.opacity)}/${Tx(Kx,2)}`,
+        visibility: fx(Hx.visibility),
+        display: fx(Hx.display)
       }
     }
 
-    function Er(rr) {
-      const Wr = rr.getBoundingClientRect();
-      return `${Math.round(Wr.width)}x${Math.round(Wr.height)}`
+    function Px(xx) {
+      const Ex = xx.getBoundingClientRect();
+      return `${Math.round(Ex.width)}x${Math.round(Ex.height)}`
     }
 
-    function Br() {
-      if ((0, Zr.f)()) return "showing";
-      const rr = (0, Zr.d)();
-      return null === rr ? "-" : Ur(rr.endedAt)
+    function Zx() {
+      if ((0, Bx.f)()) return "showing";
+      const xx = (0, Bx.e)();
+      return null === xx ? "-" : Yx(xx.endedAt)
     }
 
-    function Nr() {
-      const rr = (0, Zr.p)();
-      return null === rr ? "-" : Xr(rr / 1e3, 1)
+    function jx() {
+      const xx = (0, Bx.l)();
+      return null === xx ? "-" : Tx(xx / 1e3, 1)
     }
 
-    function Ur(rr) {
-      return Xr(Math.max(0, performance.now() - rr) / 1e3, 1)
+    function Yx(xx) {
+      return Tx(Math.max(0, performance.now() - xx) / 1e3, 1)
     }
 
-    function zr() {
+    function Sx() {
       const {
-        waiting: rr,
-        newest: Wr
-      } = (0, Vr.e)();
-      if (rr) return "waiting";
-      if (null === Wr || null === Wr.opened) return "-";
-      const or = `${Wr.opened.why}.${Ur(Wr.opened.at)}`;
-      return null === Wr.shown ? or : `${or}>${Wr.shown.why}.${Ur(Wr.shown.at)}`
+        waiting: xx,
+        newest: Ex
+      } = (0, vx.g)();
+      if (xx) return "waiting";
+      if (null === Ex || null === Ex.opened) return "-";
+      const Hx = `${Ex.opened.why}.${Yx(Ex.opened.at)}`;
+      return null === Ex.shown ? Hx : `${Hx}>${Ex.shown.why}.${Yx(Ex.shown.at)}`
     }
-    const Dr = 3;
+    const dx = 3;
 
-    function pr() {
-      const rr = (0, Vr.j)();
-      if (null === rr) return "-";
-      if (0 === rr.length) return "none";
-      const Wr = rr.slice(0, Dr).map((rr => `${rr.width}x${rr.height}.${rr.state}.${Xr(rr.playedS,1)}`)),
-        or = rr.length - Wr.length;
-      return Wr.join("+") + (or > 0 ? `+${or}more` : "")
+    function Gx() {
+      const xx = (0, vx.o)();
+      if (null === xx) return "-";
+      if (0 === xx.length) return "none";
+      const Ex = xx.slice(0, dx).map((xx => `${xx.width}x${xx.height}.${xx.state}.${Tx(xx.playedS,1)}`)),
+        Hx = xx.length - Ex.length;
+      return Ex.join("+") + (Hx > 0 ? `+${Hx}more` : "")
     }
 
-    function Kr(rr) {
-      const Wr = rr.getElementById(Vr.i),
-        or = rr.defaultView;
-      if (null === Wr || null === or) return "-";
-      const mr = Sr(Wr, or),
-        xr = Rr(or.getComputedStyle(Wr).pointerEvents || "auto"),
-        Zr = Wr.classList.contains("PrerollWaiting") ? ".waiting" : "";
-      return `${Er(Wr)}.${mr.display}.${mr.visibility}.${mr.opacity}.${xr}${Zr}`
+    function ux(xx) {
+      const Ex = xx.getElementById(vx.k),
+        Hx = xx.defaultView;
+      if (null === Ex || null === Hx) return "-";
+      const Kx = hx(Ex, Hx),
+        rx = fx(Hx.getComputedStyle(Ex).pointerEvents || "auto"),
+        Bx = Ex.classList.contains("PrerollWaiting") ? ".waiting" : "";
+      return `${Px(Ex)}.${Kx.display}.${Kx.visibility}.${Kx.opacity}.${rx}${Bx}`
     }
-    const Lr = 2e3,
-      lr = 32,
-      Qr = ".EverythingMenuBannerDiv, .InventoryAdOuter",
-      Fr = ".HotBarContainer",
-      ar = ".DraggedInvenItem, .InvenHoveredItemInfo, .InventoryWrapper";
+    const ax = 2e3,
+      Rx = 32,
+      tx = ".EverythingMenuBannerDiv, .InventoryAdOuter",
+      Ax = ".HotBarContainer",
+      bx = ".DraggedInvenItem, .InvenHoveredItemInfo, .InventoryWrapper";
 
-    function Cr(rr, Wr) {
-      const or = rr.getAttribute("src");
-      if (null === or || "" === or.trim()) return "none";
+    function Qx(xx, Ex) {
+      const Hx = xx.getAttribute("src");
+      if (null === Hx || "" === Hx.trim()) return "none";
       try {
-        const rr = new URL(or, Wr);
-        return "http:" === rr.protocol || "https:" === rr.protocol ? rr.hostname : rr.protocol.replace(":", "")
+        const xx = new URL(Hx, Ex);
+        return "http:" === xx.protocol || "https:" === xx.protocol ? xx.hostname : xx.protocol.replace(":", "")
       } catch {
         return "invalid"
       }
     }
 
-    function Ar(rr) {
-      const Wr = rr.closest(`#${Vr.i}`);
-      return null === Wr ? "no" : Wr === rr ? "self" : "inside"
+    function nx(xx) {
+      const Ex = xx.closest(`#${vx.k}`);
+      return null === Ex ? "no" : Ex === xx ? "self" : "inside"
     }
 
-    function fr(rr, Wr) {
-      return null !== rr.closest(Qr) ? "banner" : null !== Wr && Wr.contains(rr) ? "app" : "body"
+    function wx(xx, Ex) {
+      return null !== xx.closest(tx) ? "banner" : null !== Ex && Ex.contains(xx) ? "app" : "body"
     }
 
-    function wr(rr, Wr, or, mr, xr) {
-      var Vr, Zr, dr;
-      if (null === rr || function(rr, Wr, or) {
-          return rr === Wr || Wr.contains(rr) || "hotbar" === or && null !== rr.closest(ar)
-        }(rr, Wr, xr)) return null;
-      const gr = rr.ownerDocument.defaultView,
-        Xr = null === gr || void 0 === gr ? void 0 : gr.getComputedStyle(rr),
-        Ur = null === gr ? nr : Sr(rr, gr),
-        Dr = "IFRAME" === rr.tagName ? rr : rr.contains(Wr) ? null : rr.querySelector("iframe"),
-        Lr = null === Dr || null === gr ? nr : Sr(Dr, gr);
-      var lr;
-      return `${xr} covered ${[["trigger",mr],["where",fr(rr,or)],["tag",rr.tagName.toLowerCase()],["id",Rr(rr.id)],["class",Rr(null!==(Vr=rr.getAttribute("class"))&&void 0!==Vr?Vr:"")],["z",Rr(null!==(Zr=null===Xr||void 0===Xr?void 0:Xr.zIndex)&&void 0!==Zr?Zr:"")],["position",Rr(null!==(dr=null===Xr||void 0===Xr?void 0:Xr.position)&&void 0!==dr?dr:"")],["size",Er(rr)],["iframe",null===Dr?"-":Rr(Cr(Dr,rr.ownerDocument.baseURI))],["preroll",Ar(rr)],["opacity",Ur.opacity],["visibility",Ur.visibility],["display",Ur.display],["frameSize",null===Dr?"-":Er(Dr)],["frameOpacity",Lr.opacity],["frameVisibility",Lr.visibility],["frameDisplay",Lr.display],...(lr=rr.ownerDocument,[["adEndedAgo",Br()],["adRequestedAgo",Nr()],["gate",zr()],["adVideo",pr()],["prerollLayer",Kr(lr)]])].map((rr=>{let[Wr,or]=rr;return`${Wr}=${or}`})).join(" ")}`
+    function Dx(xx, Ex, Hx, Kx, rx) {
+      var vx, Bx, ox;
+      if (null === xx || function(xx, Ex, Hx) {
+          return xx === Ex || Ex.contains(xx) || "hotbar" === Hx && null !== xx.closest(bx)
+        }(xx, Ex, rx)) return null;
+      const cx = xx.ownerDocument.defaultView,
+        Tx = null === cx || void 0 === cx ? void 0 : cx.getComputedStyle(xx),
+        Yx = null === cx ? px : hx(xx, cx),
+        dx = "IFRAME" === xx.tagName ? xx : xx.contains(Ex) ? null : xx.querySelector("iframe"),
+        ax = null === dx || null === cx ? px : hx(dx, cx);
+      var Rx;
+      return `${rx} covered ${[["trigger",Kx],["where",wx(xx,Hx)],["tag",xx.tagName.toLowerCase()],["id",fx(xx.id)],["class",fx(null!==(vx=xx.getAttribute("class"))&&void 0!==vx?vx:"")],["z",fx(null!==(Bx=null===Tx||void 0===Tx?void 0:Tx.zIndex)&&void 0!==Bx?Bx:"")],["position",fx(null!==(ox=null===Tx||void 0===Tx?void 0:Tx.position)&&void 0!==ox?ox:"")],["size",Px(xx)],["iframe",null===dx?"-":fx(Qx(dx,xx.ownerDocument.baseURI))],["preroll",nx(xx)],["opacity",Yx.opacity],["visibility",Yx.visibility],["display",Yx.display],["frameSize",null===dx?"-":Px(dx)],["frameOpacity",ax.opacity],["frameVisibility",ax.visibility],["frameDisplay",ax.display],...(Rx=xx.ownerDocument,[["adEndedAgo",Zx()],["adRequestedAgo",jx()],["gate",Sx()],["adVideo",Gx()],["prerollLayer",ux(Rx)]])].map((xx=>{let[Ex,Hx]=xx;return`${Ex}=${Hx}`})).join(" ")}`
     }
 
-    function Or(rr) {
-      const Wr = rr.getBoundingClientRect();
-      return 0 === Wr.width || 0 === Wr.height ? null : {
-        x: Wr.left + Wr.width / 2,
-        y: Wr.top + Wr.height / 2
+    function Fx(xx) {
+      const Ex = xx.getBoundingClientRect();
+      return 0 === Ex.width || 0 === Ex.height ? null : {
+        x: Ex.left + Ex.width / 2,
+        y: Ex.top + Ex.height / 2
       }
     }
 
-    function kr(rr, Wr) {
-      const or = rr.getBoundingClientRect(),
-        mr = Wr.getBoundingClientRect();
-      return Math.max(or.left, mr.left) < Math.min(or.right, mr.right) && Math.max(or.top, mr.top) < Math.min(or.bottom, mr.bottom)
+    function Xx(xx, Ex) {
+      const Hx = xx.getBoundingClientRect(),
+        Kx = Ex.getBoundingClientRect();
+      return Math.max(Hx.left, Kx.left) < Math.min(Hx.right, Kx.right) && Math.max(Hx.top, Kx.top) < Math.min(Hx.bottom, Kx.bottom)
     }
 
-    function hr(rr, Wr, or, mr) {
-      const xr = rr.getBoundingClientRect();
-      return Wr >= xr.left - mr && Wr <= xr.right + mr && or >= xr.top - mr && or <= xr.bottom + mr
+    function qx(xx, Ex, Hx, Kx) {
+      const rx = xx.getBoundingClientRect();
+      return Ex >= rx.left - Kx && Ex <= rx.right + Kx && Hx >= rx.top - Kx && Hx <= rx.bottom + Kx
     }
 
-    function cr(rr) {
-      (0, xr.k)("leavecover", rr)
+    function gx(xx) {
+      (0, rx.m)("leavecover", xx)
     }
-    const br = new Set;
+    const Vx = new Set;
 
-    function Gr() {
-      br.clear()
+    function Ix() {
+      Vx.clear()
     }
 
-    function tr(rr, Wr) {
-      let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : cr;
-      const mr = rr.ownerDocument,
-        xr = mr.defaultView;
-      if (null === xr) return () => {};
-      const Vr = (rr, Wr, xr, Vr) => {
-          if (null === rr) return;
-          const Zr = mr.getElementById("root"),
-            dr = `${Vr}.${fr(rr,Zr)}`,
-            Rr = wr(rr, Wr, Zr, xr, Vr);
-          null === Rr || br.has(dr) || (br.add(dr), or(Rr))
+    function lx(xx, Ex) {
+      let Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : gx;
+      const Kx = xx.ownerDocument,
+        rx = Kx.defaultView;
+      if (null === rx) return () => {};
+      const vx = (xx, Ex, rx, vx) => {
+          if (null === xx) return;
+          const Bx = Kx.getElementById("root"),
+            ox = `${vx}.${wx(xx,Bx)}`,
+            fx = Dx(xx, Ex, Bx, rx, vx);
+          null === fx || Vx.has(ox) || (Vx.add(ox), Hx(fx))
         },
-        Zr = or => {
-          const xr = rr.isConnected ? Or(rr) : null;
-          null !== xr && Vr(mr.elementFromPoint(xr.x, xr.y), rr, or, Wr)
+        Bx = Hx => {
+          const rx = xx.isConnected ? Fx(xx) : null;
+          null !== rx && vx(Kx.elementFromPoint(rx.x, rx.y), xx, Hx, Ex)
         };
-      let dr = null;
-      const Rr = rr => {
-          dr = {
-            x: rr.clientX,
-            y: rr.clientY
+      let ox = null;
+      const fx = xx => {
+          ox = {
+            x: xx.clientX,
+            y: xx.clientY
           }
         },
-        gr = "inventory" === Wr || "chest" === Wr,
-        Xr = (rr, Wr, or) => {
-          const mr = Or(Wr),
-            xr = null !== mr && hr(rr, mr.x, mr.y, 0),
-            Zr = dr,
-            Rr = null !== Zr && hr(Wr, Zr.x, Zr.y, lr);
-          kr(rr, Wr) && (xr || Rr) && Vr(rr, Wr, "blurIframe", or)
+        cx = "inventory" === Ex || "chest" === Ex,
+        Tx = (xx, Ex, Hx) => {
+          const Kx = Fx(Ex),
+            rx = null !== Kx && qx(xx, Kx.x, Kx.y, 0),
+            Bx = ox,
+            fx = null !== Bx && qx(Ex, Bx.x, Bx.y, Rx);
+          Xx(xx, Ex) && (rx || fx) && vx(xx, Ex, "blurIframe", Hx)
         };
-      let nr = null;
-      const Sr = () => {
-          nr = setTimeout((() => {
-            nr = null;
-            const or = mr.activeElement;
-            if ("IFRAME" !== (null === or || void 0 === or ? void 0 : or.tagName) || !rr.isConnected) return;
-            Xr(or, rr, Wr);
-            const xr = gr ? mr.querySelector(Fr) : null;
-            null !== xr && Xr(or, xr, "hotbar")
+      let px = null;
+      const hx = () => {
+          px = setTimeout((() => {
+            px = null;
+            const Hx = Kx.activeElement;
+            if ("IFRAME" !== (null === Hx || void 0 === Hx ? void 0 : Hx.tagName) || !xx.isConnected) return;
+            Tx(Hx, xx, Ex);
+            const rx = cx ? Kx.querySelector(Ax) : null;
+            null !== rx && Tx(Hx, rx, "hotbar")
           }), 0)
         },
-        Er = xr.requestAnimationFrame((() => {
-          Zr("open")
+        Px = rx.requestAnimationFrame((() => {
+          Bx("open")
         })),
-        Br = setTimeout((() => {
-          Zr("recheck")
-        }), Lr),
-        Nr = gr ? rr => {
-          Rr(rr);
-          const Wr = mr.querySelector(Fr);
-          null !== Wr && hr(Wr, rr.clientX, rr.clientY, 0) && Vr(mr.elementFromPoint(rr.clientX, rr.clientY), Wr, "pointerup" === rr.type ? "pointerup" : "pointerdown", "hotbar")
-        } : Rr;
-      return xr.addEventListener("pointermove", Rr, {
+        Zx = setTimeout((() => {
+          Bx("recheck")
+        }), ax),
+        jx = cx ? xx => {
+          fx(xx);
+          const Ex = Kx.querySelector(Ax);
+          null !== Ex && qx(Ex, xx.clientX, xx.clientY, 0) && vx(Kx.elementFromPoint(xx.clientX, xx.clientY), Ex, "pointerup" === xx.type ? "pointerup" : "pointerdown", "hotbar")
+        } : fx;
+      return rx.addEventListener("pointermove", fx, {
         capture: !0,
         passive: !0
-      }), xr.addEventListener("pointerdown", Nr, {
+      }), rx.addEventListener("pointerdown", jx, {
         capture: !0,
         passive: !0
-      }), xr.addEventListener("pointerup", Nr, {
+      }), rx.addEventListener("pointerup", jx, {
         capture: !0,
         passive: !0
-      }), xr.addEventListener("blur", Sr), () => {
-        xr.cancelAnimationFrame(Er), clearTimeout(Br), null !== nr && clearTimeout(nr), xr.removeEventListener("pointermove", Rr, {
+      }), rx.addEventListener("blur", hx), () => {
+        rx.cancelAnimationFrame(Px), clearTimeout(Zx), null !== px && clearTimeout(px), rx.removeEventListener("pointermove", fx, {
           capture: !0
-        }), xr.removeEventListener("pointerdown", Nr, {
+        }), rx.removeEventListener("pointerdown", jx, {
           capture: !0
-        }), xr.removeEventListener("pointerup", Nr, {
+        }), rx.removeEventListener("pointerup", jx, {
           capture: !0
-        }), xr.removeEventListener("blur", Sr)
+        }), rx.removeEventListener("blur", hx)
       }
     }
 
-    function er() {
-      (0, mr.g)(((rr, Wr) => tr(rr, Wr)))
+    function yx() {
+      (0, Kx.d)(((xx, Ex) => lx(xx, Ex)))
     }
   },
-  6835: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => Vr,
-      g: () => xr
+  7024: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => vx,
+      d: () => rx
     });
-    let mr = null;
+    let Kx = null;
 
-    function xr(rr) {
-      mr = rr
+    function rx(xx) {
+      Kx = xx
     }
 
-    function Vr() {
-      return mr
+    function vx() {
+      return Kx
     }
   },
-  6842: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => pr,
-      e: () => nr,
-      i: () => xr,
-      j: () => Sr,
-      m: () => Ur
+  7026: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => Gx,
+      g: () => px,
+      k: () => rx,
+      o: () => hx,
+      s: () => Yx
     });
-    var mr = or(6848);
-    const xr = "preroll",
-      Vr = "PrerollWaiting",
-      Zr = 1e4,
-      dr = /click the play icon/i,
-      Rr = 200;
-    let gr = 0,
-      Xr = null;
+    var Kx = Hx(7032);
+    const rx = "preroll",
+      vx = "PrerollWaiting",
+      Bx = 1e4,
+      ox = /click the play icon/i,
+      fx = 200;
+    let cx = 0,
+      Tx = null;
 
-    function nr() {
+    function px() {
       return {
-        waiting: gr > 0,
-        newest: Xr
+        waiting: cx > 0,
+        newest: Tx
       }
     }
 
-    function Sr() {
-      const rr = document.getElementById(xr);
-      return null === rr ? null : Er(rr).filter(Br).map((rr => ({
-        width: rr.clientWidth,
-        height: rr.clientHeight,
-        state: rr.ended ? "ended" : Nr(rr) ? "playing" : "paused",
-        playedS: rr.currentTime
+    function hx() {
+      const xx = document.getElementById(rx);
+      return null === xx ? null : Px(xx).filter(Zx).map((xx => ({
+        width: xx.clientWidth,
+        height: xx.clientHeight,
+        state: xx.ended ? "ended" : jx(xx) ? "playing" : "paused",
+        playedS: xx.currentTime
       })))
     }
 
-    function Er(rr) {
-      const Wr = [...rr.querySelectorAll("video")];
-      for (const or of rr.querySelectorAll("iframe")) {
-        let rr = null;
+    function Px(xx) {
+      const Ex = [...xx.querySelectorAll("video")];
+      for (const Hx of xx.querySelectorAll("iframe")) {
+        let xx = null;
         try {
-          rr = or.contentDocument
+          xx = Hx.contentDocument
         } catch {}
-        null !== rr && Wr.push(...Er(rr))
+        null !== xx && Ex.push(...Px(xx))
       }
-      return Wr
+      return Ex
     }
 
-    function Br(rr) {
-      return rr.clientWidth > 1 && rr.clientHeight > 1
+    function Zx(xx) {
+      return xx.clientWidth > 1 && xx.clientHeight > 1
     }
 
-    function Nr(rr) {
-      return !rr.paused && rr.currentTime > 0
+    function jx(xx) {
+      return !xx.paused && xx.currentTime > 0
     }
-    const Ur = 6e4,
-      zr = 1e3,
-      Dr = 5e3;
+    const Yx = 6e4,
+      Sx = 1e3,
+      dx = 5e3;
 
-    function pr(rr) {
-      let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Zr,
-        or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Ur;
-      const nr = document.getElementById(xr);
-      if (null === nr) return rr(!0), () => {};
-      const Sr = {
+    function Gx(xx) {
+      let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Bx,
+        Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Yx;
+      const px = document.getElementById(rx);
+      if (null === px) return xx(!0), () => {};
+      const hx = {
         opened: null,
         shown: null
       };
-      Xr = Sr;
-      let pr = !1;
-      const Kr = rr => {
-        pr || (pr = !0, Sr.opened = {
-          why: rr,
+      Tx = hx;
+      let Gx = !1;
+      const ux = xx => {
+        Gx || (Gx = !0, hx.opened = {
+          why: xx,
           at: performance.now()
-        }, clearTimeout(vr), gr--, 0 === gr && nr.classList.remove(Vr))
+        }, clearTimeout(kx), cx--, 0 === cx && px.classList.remove(vx))
       };
-      let Lr = !1;
-      const lr = Wr => {
-          if (Lr) return;
-          Lr = !0, clearInterval(hr), clearTimeout(Mr), kr.disconnect(), ar.clear();
-          for (const rr of Gr) rr.removeEventListener("resize", br);
-          window.removeEventListener("orientationchange", br), fr.abort();
-          const or = pr;
-          Kr(Wr), "ended" !== Wr && (or && (Sr.shown = {
-            why: Wr,
+      let ax = !1;
+      const Rx = Ex => {
+          if (ax) return;
+          ax = !0, clearInterval(qx), clearTimeout(Mx), Xx.disconnect(), bx.clear();
+          for (const xx of Ix) xx.removeEventListener("resize", Vx);
+          window.removeEventListener("orientationchange", Vx), wx.abort();
+          const Hx = Gx;
+          ux(Ex), "ended" !== Ex && (Hx && (hx.shown = {
+            why: Ex,
             at: performance.now()
-          }), rr(!0))
+          }), xx(!0))
         },
-        Qr = new WeakSet,
-        Fr = new WeakSet,
-        ar = new Set,
-        Cr = rr => {
-          kr.observe(rr, {
+        tx = new WeakSet,
+        Ax = new WeakSet,
+        bx = new Set,
+        Qx = xx => {
+          Xx.observe(xx, {
             subtree: !0,
             childList: !0,
             characterData: !0,
@@ -359,107 +359,107 @@ export const modules = {
             attributeOldValue: !0
           })
         },
-        Ar = new WeakSet,
-        fr = new AbortController,
-        wr = rr => {
-          if (Lr) return;
-          Ar.has(rr) || (Ar.add(rr), rr.addEventListener("load", (() => {
-            wr(rr)
+        nx = new WeakSet,
+        wx = new AbortController,
+        Dx = xx => {
+          if (ax) return;
+          nx.has(xx) || (nx.add(xx), xx.addEventListener("load", (() => {
+            Dx(xx)
           }), {
-            signal: fr.signal
+            signal: wx.signal
           }));
-          let Wr = null;
+          let Ex = null;
           try {
-            Wr = rr.contentDocument
+            Ex = xx.contentDocument
           } catch {}
-          if (null !== Wr && !ar.has(Wr)) {
-            ar.add(Wr), Cr(Wr);
-            for (const rr of Wr.querySelectorAll("iframe")) wr(rr)
+          if (null !== Ex && !bx.has(Ex)) {
+            bx.add(Ex), Qx(Ex);
+            for (const xx of Ex.querySelectorAll("iframe")) Dx(xx)
           }
         },
-        Or = rr => {
-          let Wr = !1;
-          for (const xr of rr) {
-            var or;
-            "characterData" === xr.type && dr.test(null !== (or = xr.target.textContent) && void 0 !== or ? or : "") && (Wr = !0), "attributes" === xr.type && (null === xr.oldValue || xr.target.hasAttribute("autoplay") || Qr.add(xr.target));
-            for (const rr of xr.addedNodes) {
-              var mr;
-              if (dr.test(null !== (mr = rr.textContent) && void 0 !== mr ? mr : "") && (Wr = !0), "IFRAME" === rr.nodeName) wr(rr);
-              else if (rr.nodeType === Node.ELEMENT_NODE)
-                for (const Wr of rr.querySelectorAll("iframe")) wr(Wr)
+        Fx = xx => {
+          let Ex = !1;
+          for (const rx of xx) {
+            var Hx;
+            "characterData" === rx.type && ox.test(null !== (Hx = rx.target.textContent) && void 0 !== Hx ? Hx : "") && (Ex = !0), "attributes" === rx.type && (null === rx.oldValue || rx.target.hasAttribute("autoplay") || tx.add(rx.target));
+            for (const xx of rx.addedNodes) {
+              var Kx;
+              if (ox.test(null !== (Kx = xx.textContent) && void 0 !== Kx ? Kx : "") && (Ex = !0), "IFRAME" === xx.nodeName) Dx(xx);
+              else if (xx.nodeType === Node.ELEMENT_NODE)
+                for (const Ex of xx.querySelectorAll("iframe")) Dx(Ex)
             }
           }
-          Wr && lr("clickToPlay")
+          Ex && Rx("clickToPlay")
         },
-        kr = new MutationObserver(Or);
-      Cr(nr);
-      for (const mr of nr.querySelectorAll("iframe")) wr(mr);
-      gr++, nr.classList.add(Vr);
-      const hr = setInterval((() => {
-        if (Or(kr.takeRecords()), !Lr) {
-          for (const rr of nr.querySelectorAll("iframe")) wr(rr);
-          if ((0, mr.b)(nr)) lr("frame");
+        Xx = new MutationObserver(Fx);
+      Qx(px);
+      for (const Kx of px.querySelectorAll("iframe")) Dx(Kx);
+      cx++, px.classList.add(vx);
+      const qx = setInterval((() => {
+        if (Fx(Xx.takeRecords()), !ax) {
+          for (const xx of px.querySelectorAll("iframe")) Dx(xx);
+          if ((0, Kx.b)(px)) Rx("frame");
           else
-            for (const rr of Er(nr))
-              if (rr.autoplay ? Fr.add(rr) : Fr.has(rr) && Qr.add(rr), Br(rr) && (Nr(rr) || Qr.has(rr) && !rr.autoplay)) return void lr("video")
+            for (const xx of Px(px))
+              if (xx.autoplay ? Ax.add(xx) : Ax.has(xx) && tx.add(xx), Zx(xx) && (jx(xx) || tx.has(xx) && !xx.autoplay)) return void Rx("video")
         }
-      }), Rr);
-      let cr = -1 / 0;
-      const br = () => {
-          cr = Date.now()
+      }), fx);
+      let gx = -1 / 0;
+      const Vx = () => {
+          gx = Date.now()
         },
-        Gr = [window, ...window.visualViewport ? [window.visualViewport] : []];
-      for (const mr of Gr) mr.addEventListener("resize", br);
-      window.addEventListener("orientationchange", br);
-      const tr = Date.now(),
-        er = tr + Wr + Dr,
-        Ir = () => {
-          const Wr = cr + zr - Date.now();
-          Wr > 0 && Date.now() < er ? vr = setTimeout(Ir, Math.min(Wr, er - Date.now())) : (console.warn(`AD: no ad video played in #preroll within ${(Date.now()-tr)/1e3}s, letting it take clicks`), Kr("bound"), rr(!1))
+        Ix = [window, ...window.visualViewport ? [window.visualViewport] : []];
+      for (const Kx of Ix) Kx.addEventListener("resize", Vx);
+      window.addEventListener("orientationchange", Vx);
+      const lx = Date.now(),
+        yx = lx + Ex + dx,
+        Ux = () => {
+          const Ex = gx + Sx - Date.now();
+          Ex > 0 && Date.now() < yx ? kx = setTimeout(Ux, Math.min(Ex, yx - Date.now())) : (console.warn(`AD: no ad video played in #preroll within ${(Date.now()-lx)/1e3}s, letting it take clicks`), ux("bound"), xx(!1))
         };
-      let vr = setTimeout(Ir, Wr);
-      const Mr = setTimeout((() => {
-        lr("ended")
-      }), Math.max(Wr, or));
+      let kx = setTimeout(Ux, Ex);
+      const Mx = setTimeout((() => {
+        Rx("ended")
+      }), Math.max(Ex, Hx));
       return () => {
-        lr("ended")
+        Rx("ended")
       }
     }
   },
-  6848: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => dr,
-      f: () => Vr,
-      g: () => mr
+  7032: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => ox,
+      f: () => vx,
+      i: () => Kx
     });
-    const mr = .05,
-      xr = .25;
+    const Kx = .05,
+      rx = .25;
 
-    function Vr(rr, Wr) {
-      const or = Number.parseFloat(Wr.getComputedStyle(rr).opacity);
-      return Number.isNaN(or) ? 1 : or
+    function vx(xx, Ex) {
+      const Hx = Number.parseFloat(Ex.getComputedStyle(xx).opacity);
+      return Number.isNaN(Hx) ? 1 : Hx
     }
 
-    function Zr(rr, Wr, or) {
-      let mr = 1,
-        xr = rr;
-      for (; null !== xr;) mr *= Vr(xr, or), xr = xr === Wr ? null : xr.parentElement;
-      return mr
+    function Bx(xx, Ex, Hx) {
+      let Kx = 1,
+        rx = xx;
+      for (; null !== rx;) Kx *= vx(rx, Hx), rx = rx === Ex ? null : rx.parentElement;
+      return Kx
     }
 
-    function dr(rr) {
-      const Wr = rr.ownerDocument.defaultView;
-      if (null === Wr) return !1;
-      const or = Wr.innerWidth * Wr.innerHeight * xr;
-      for (const xr of rr.querySelectorAll("iframe")) {
-        var Vr;
-        if (!(xr.clientWidth * xr.clientHeight < or || !1 === (null === (Vr = xr.checkVisibility) || void 0 === Vr ? void 0 : Vr.call(xr, {
+    function ox(xx) {
+      const Ex = xx.ownerDocument.defaultView;
+      if (null === Ex) return !1;
+      const Hx = Ex.innerWidth * Ex.innerHeight * rx;
+      for (const rx of xx.querySelectorAll("iframe")) {
+        var vx;
+        if (!(rx.clientWidth * rx.clientHeight < Hx || !1 === (null === (vx = rx.checkVisibility) || void 0 === vx ? void 0 : vx.call(rx, {
             visibilityProperty: !0
-          }))) && Zr(xr, rr, Wr) >= mr) return !0
+          }))) && Bx(rx, xx, Ex) >= Kx) return !0
       }
       return !1
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const xx in modules) Object.freeze(modules[xx]);

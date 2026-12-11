@@ -1,19 +1,19 @@
 export const id = 373;
 export const ids = [373];
 export const modules = {
-  64744: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      lodPixelShaderWGSL: () => Zr
+  64914: (xx, Ex, Hx) => {
+    Hx.r(Ex), Hx.d(Ex, {
+      lod3DPixelShader: () => Bx
     });
-    var mr = or(41233);
-    const xr = "lodPixelShader",
-      Vr = "const GammaEncodePowerApprox=1.0/2.2;varying vUV: vec2f;var textureSampler: texture_2d<f32>;uniform lod: f32;uniform gamma: i32;@fragment\nfn main(input: FragmentInputs)->FragmentOutputs {let textureSize=textureDimensions(textureSampler);fragmentOutputs.color=textureLoad(textureSampler,vec2u(fragmentInputs.vUV*vec2f(textureSize)),u32(uniforms.lod));if (uniforms.gamma==0) {fragmentOutputs.color=vec4f(pow(fragmentOutputs.color.rgb,vec3f(GammaEncodePowerApprox)),fragmentOutputs.color.a);}}\n";
-    mr.b.ShadersStoreWGSL[xr] || (mr.b.ShadersStoreWGSL[xr] = Vr);
-    const Zr = {
-      name: xr,
-      shader: Vr
+    var Kx = Hx(41401);
+    const rx = "lod3DPixelShader",
+      vx = "precision highp float;precision highp sampler3D;const float GammaEncodePowerApprox=1.0/2.2;varying vec2 vUV;uniform sampler3D textureSampler;uniform float lod;uniform float slice;uniform int gamma;void main(void)\n{ivec3 textureCoordinates=ivec3(vUV*vec2(textureSize(textureSampler,0).xy),int(slice));gl_FragColor=texelFetch(textureSampler,textureCoordinates,int(lod));if (gamma==0) {gl_FragColor.rgb=pow(gl_FragColor.rgb,vec3(GammaEncodePowerApprox));}}\n";
+    Kx.d.ShadersStore[rx] || (Kx.d.ShadersStore[rx] = vx);
+    const Bx = {
+      name: rx,
+      shader: vx
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const xx in modules) Object.freeze(modules[xx]);

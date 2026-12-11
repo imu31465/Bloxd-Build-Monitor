@@ -1,40 +1,107 @@
 export const id = 208;
 export const ids = [208];
 export const modules = {
-  11596: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      pageBody: () => mr
+  11719: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      d: () => vx,
+      f: () => ox
     });
-    const mr = {
-      whatIs: ["Smash Lucky Blocks for random loot, funny surprises and some genuinely wild outcomes, then take on everyone else in a chaotic multiplayer PvP arena. In Bloxd Lucky Blocks Battlegrounds, whoever has the most kills when the arena resets wins the round. Lucky Bedwars is all about beds and Lucky Towers is about surviving on a pillar. This one's just a big arena where the Lucky Blocks never stop coming."],
-      howToPlay: ["You start in your own safe base, and nobody else can get in. Step out into the arena and a free Lucky Block lands with you every 15 seconds. Crack them open for weapons, armour, pets and surprises, then go and fight.", "Lucky Blocks, Weapon Lucky Blocks and Pet Lucky Blocks spawn on pads around the arena and come back every minute. Every 90 seconds an Ultra Lucky Block appears in the centre, and whoever grabs it first keeps it. You also get your own Ultra Lucky Block in your base every 5 minutes, and only you can see it. The arena resets every 15 minutes, and the player with the most kills wins the round. You keep your items through a reset, so you're ready to go straight away."],
-      features: ["Multiplayer Lucky Block PvP Arena", "A Free Lucky Block Every 15 Seconds", "Weapon and Pet Lucky Blocks on Pads Around the Map", "Ultra Lucky Block in the Centre Every 90 Seconds", "Your Own Ultra Lucky Block Every 5 Minutes", "Safe Personal Base Nobody Else Can Enter", "Kills Leaderboard and a New Round Every 15 Minutes"],
-      tips: ["Stay out in the arena. You don't get free Lucky Blocks while you're in your base", "The second the Ultra Lucky Block appears, head for the centre", "Open Pet Lucky Blocks for a pet that'll defend you from anyone who attacks you", "Need a breather? Go back to your base, because nobody can follow you in", "Inventory getting messy? Press F to clear it. You'll keep your armour, hotbar, arrows and firecrackers", "Pop home every 5 minutes to grab your own Ultra Lucky Block", "Watch the leaderboard on the right so you know who you need to beat"],
-      similarGames: ["luckyBedwars", "luckyTowers", "skywars", "bedwars"],
-      faq: [{
-        question: "What is Lucky Blocks Battlegrounds?",
-        answer: "A multiplayer lucky block PvP arena. You open Lucky Blocks for random loot, fight other players and try to end each 15-minute round with the most kills."
-      }, {
-        question: "How do you win Lucky Blocks Battlegrounds?",
-        answer: "Get the most kills before the arena resets. That happens every 15 minutes, and the top player wins the round."
-      }, {
-        question: "How do I get Lucky Blocks?",
-        answer: "You get a free one every 15 seconds while you're out in the arena. More spawn on pads around the map, and there's an Ultra Lucky Block in the centre every 90 seconds."
-      }, {
-        question: "What is the Ultra Lucky Block?",
-        answer: "An extra-special Lucky Block. One shows up in the middle of the arena every 90 seconds for everyone to race for, and you get your own in your base every 5 minutes as well."
-      }, {
-        question: "What's inside Bloxd lucky blocks?",
-        answer: "Pretty much anything, from weapons and armour to pets and funny surprises. Weapon Lucky Blocks and Pet Lucky Blocks give you a better chance of a weapon or a pet."
-      }, {
-        question: "Can other players attack me in my base?",
-        answer: "Nope. Other players can't get into your base, break its blocks or open its chests."
-      }, {
-        question: "Do I lose my items when the Lucky Block Battlegrounds arena resets?",
-        answer: "No, your inventory stays with you. Everyone's kills go back to zero for the new round, though."
-      }]
+    var Kx = Hx(864),
+      rx = Hx(2071);
+    class vx {
+      constructor() {
+        this.marks = new Map, this.asks = new Map, this.fromTap = !1
+      }
+      mark(xx) {
+        let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
+        this.marks.has(xx) || this.marks.set(xx, Ex)
+      }
+      markAnswer(xx, Ex) {
+        this.mark("ahead" === xx ? "phase_ahead_answered" : "phase_own_answered", Ex.at);
+        const Hx = "ahead" === xx ? "phase_ahead_arrived" : "phase_own_arrived";
+        void 0 === Ex.askedAt || this.asks.has(Hx) || this.asks.set(Hx, {
+          sentAtMs: Ex.askedAt,
+          readAtMs: Ex.at
+        })
+      }
+      arrivals() {
+        return Kx.K.flatMap((xx => {
+          const Ex = this.asks.get(xx),
+            Hx = void 0 === Ex ? void 0 : (0, rx.f)(Ex.sentAtMs, Ex.readAtMs);
+          return void 0 === Hx ? [] : [
+            [xx, Hx]
+          ]
+        }))
+      }
+      marked() {
+        return Kx.K.flatMap((xx => {
+          var Ex;
+          const Hx = null !== (Ex = this.marks.get(xx)) && void 0 !== Ex ? Ex : Bx.marks.get(xx);
+          return void 0 === Hx ? [] : [
+            [xx, Hx]
+          ]
+        }))
+      }
+    }
+    const Bx = new vx;
+
+    function ox(xx) {
+      Bx.mark(xx)
+    }
+  },
+  11714: (xx, Ex, Hx) => {
+    Hx.r(Ex), Hx.d(Ex, {
+      importClientLoad: () => px,
+      loadWasmPlay: () => Zx,
+      loadWasmPlayAhead: () => jx,
+      loadWasmPreviews: () => Yx
+    });
+    var Kx = Hx(5607),
+      rx = Hx(3005),
+      vx = Hx(2786),
+      Bx = Hx(6606),
+      ox = Hx(4761),
+      fx = Hx(6646),
+      cx = Hx(11719);
+    let Tx = null;
+
+    function px() {
+      return Promise.all([Hx.e(104), Hx.e(119), Hx.e(279), Hx.e(157), Hx.e(178), Hx.e(177), Hx.e(81)]).then((() => Hx(42151)))
+    }
+
+    function hx() {
+      return Promise.all([Hx.e(100), Hx.e(104), Hx.e(119), Hx.e(279), Hx.e(157), Hx.e(178), Hx.e(258), Hx.e(177), Hx.e(103), Hx.e(282), Hx.e(289), Hx.e(123), Hx.e(315), Hx.e(88)]).then((() => Hx(42209)))
+    }
+
+    function Px() {
+      Promise.all([Hx.e(97), Hx.e(101), Hx.e(98), Hx.e(100), Hx.e(102), Hx.e(99), Hx.e(119), Hx.e(313), Hx.e(314), Hx.e(118), Hx.e(296), Hx.e(285), Hx.e(123), Hx.e(61)]).then((() => Hx(42405))).catch((() => {}))
+    }
+
+    function Zx() {
+      return Bx.d.cancelDownloadForJoin(), (0, ox.d)(), (0, rx.g)(), (0, fx.e)(), (0, vx.i)(), Px(), px().then((xx => {
+        let {
+          startJoinLoad: Ex
+        } = xx;
+        Ex()
+      }), (() => {})), Tx ??= hx().then((xx => ((0, cx.f)("phase_chunk"), xx.startWasmPlay(), (0, cx.f)("phase_start"), xx.followPageUiPack((xx => {
+        Kx.d.showGamePack(xx)
+      })), xx)), (xx => {
+        throw Tx = null, xx
+      })), Tx
+    }
+
+    function jx() {
+      return Px(), Hx.e(150).then((() => Hx(42455))).catch((() => {})), hx().then((() => {
+        (0, cx.f)("phase_chunk")
+      }))
+    }
+
+    function Yx() {
+      return hx().then((xx => {
+        xx.startWasmPreviews(), xx.prefetchWasmPreviews()
+      }))
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const xx in modules) Object.freeze(modules[xx]);

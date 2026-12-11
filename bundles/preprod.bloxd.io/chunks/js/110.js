@@ -1,99 +1,99 @@
 export const id = 110;
 export const ids = [110];
 export const modules = {
-  6910: rr => {
-    function Wr(rr) {
-      return rr instanceof Map ? rr.clear = rr.delete = rr.set = function() {
+  7085: xx => {
+    function Ex(xx) {
+      return xx instanceof Map ? xx.clear = xx.delete = xx.set = function() {
         throw new Error("map is read-only")
-      } : rr instanceof Set && (rr.add = rr.clear = rr.delete = function() {
+      } : xx instanceof Set && (xx.add = xx.clear = xx.delete = function() {
         throw new Error("set is read-only")
-      }), Object.freeze(rr), Object.getOwnPropertyNames(rr).forEach((or => {
-        const mr = rr[or],
-          xr = typeof mr;
-        "object" !== xr && "function" !== xr || Object.isFrozen(mr) || Wr(mr)
-      })), rr
+      }), Object.freeze(xx), Object.getOwnPropertyNames(xx).forEach((Hx => {
+        const Kx = xx[Hx],
+          rx = typeof Kx;
+        "object" !== rx && "function" !== rx || Object.isFrozen(Kx) || Ex(Kx)
+      })), xx
     }
-    class or {
-      constructor(rr) {
-        void 0 === rr.data && (rr.data = {}), this.data = rr.data, this.isMatchIgnored = !1
+    class Hx {
+      constructor(xx) {
+        void 0 === xx.data && (xx.data = {}), this.data = xx.data, this.isMatchIgnored = !1
       }
       ignoreMatch() {
         this.isMatchIgnored = !0
       }
     }
 
-    function mr(rr) {
-      return rr.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#x27;")
+    function Kx(xx) {
+      return xx.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#x27;")
     }
 
-    function xr(rr) {
-      const Wr = Object.create(null);
-      for (const Vr in rr) Wr[Vr] = rr[Vr];
-      for (var or = arguments.length, mr = new Array(or > 1 ? or - 1 : 0), xr = 1; xr < or; xr++) mr[xr - 1] = arguments[xr];
-      return mr.forEach((function(rr) {
-        for (const or in rr) Wr[or] = rr[or]
-      })), Wr
+    function rx(xx) {
+      const Ex = Object.create(null);
+      for (const vx in xx) Ex[vx] = xx[vx];
+      for (var Hx = arguments.length, Kx = new Array(Hx > 1 ? Hx - 1 : 0), rx = 1; rx < Hx; rx++) Kx[rx - 1] = arguments[rx];
+      return Kx.forEach((function(xx) {
+        for (const Hx in xx) Ex[Hx] = xx[Hx]
+      })), Ex
     }
-    const Vr = rr => !!rr.scope;
-    class Zr {
-      constructor(rr, Wr) {
-        this.buffer = "", this.classPrefix = Wr.classPrefix, rr.walk(this)
+    const vx = xx => !!xx.scope;
+    class Bx {
+      constructor(xx, Ex) {
+        this.buffer = "", this.classPrefix = Ex.classPrefix, xx.walk(this)
       }
-      addText(rr) {
-        this.buffer += mr(rr)
+      addText(xx) {
+        this.buffer += Kx(xx)
       }
-      openNode(rr) {
-        if (!Vr(rr)) return;
-        const Wr = ((rr, Wr) => {
+      openNode(xx) {
+        if (!vx(xx)) return;
+        const Ex = ((xx, Ex) => {
           let {
-            prefix: or
-          } = Wr;
-          if (rr.startsWith("language:")) return rr.replace("language:", "language-");
-          if (rr.includes(".")) {
-            const Wr = rr.split(".");
-            return [`${or}${Wr.shift()}`, ...Wr.map(((rr, Wr) => `${rr}${"_".repeat(Wr+1)}`))].join(" ")
+            prefix: Hx
+          } = Ex;
+          if (xx.startsWith("language:")) return xx.replace("language:", "language-");
+          if (xx.includes(".")) {
+            const Ex = xx.split(".");
+            return [`${Hx}${Ex.shift()}`, ...Ex.map(((xx, Ex) => `${xx}${"_".repeat(Ex+1)}`))].join(" ")
           }
-          return `${or}${rr}`
-        })(rr.scope, {
+          return `${Hx}${xx}`
+        })(xx.scope, {
           prefix: this.classPrefix
         });
-        this.span(Wr)
+        this.span(Ex)
       }
-      closeNode(rr) {
-        Vr(rr) && (this.buffer += "</span>")
+      closeNode(xx) {
+        vx(xx) && (this.buffer += "</span>")
       }
       value() {
         return this.buffer
       }
-      span(rr) {
-        this.buffer += `<span class="${rr}">`
+      span(xx) {
+        this.buffer += `<span class="${xx}">`
       }
     }
-    const dr = function() {
-      let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-      const Wr = {
+    const ox = function() {
+      let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+      const Ex = {
         children: []
       };
-      return Object.assign(Wr, rr), Wr
+      return Object.assign(Ex, xx), Ex
     };
-    class Rr {
+    class fx {
       constructor() {
-        this.bK = dr(), this.stack = [this.bK]
+        this.lG = ox(), this.stack = [this.lG]
       }
       get top() {
         return this.stack[this.stack.length - 1]
       }
       get root() {
-        return this.bK
+        return this.lG
       }
-      add(rr) {
-        this.top.children.push(rr)
+      add(xx) {
+        this.top.children.push(xx)
       }
-      openNode(rr) {
-        const Wr = dr({
-          scope: rr
+      openNode(xx) {
+        const Ex = ox({
+          scope: xx
         });
-        this.add(Wr), this.stack.push(Wr)
+        this.add(Ex), this.stack.push(Ex)
       }
       closeNode() {
         if (this.stack.length > 1) return this.stack.pop()
@@ -102,391 +102,391 @@ export const modules = {
         for (; this.closeNode(););
       }
       toJSON() {
-        return JSON.stringify(this.bK, null, 4)
+        return JSON.stringify(this.lG, null, 4)
       }
-      walk(rr) {
-        return this.constructor._walk(rr, this.bK)
+      walk(xx) {
+        return this.constructor._walk(xx, this.lG)
       }
-      static _walk(rr, Wr) {
-        return "string" === typeof Wr ? rr.addText(Wr) : Wr.children && (rr.openNode(Wr), Wr.children.forEach((Wr => this._walk(rr, Wr))), rr.closeNode(Wr)), rr
+      static _walk(xx, Ex) {
+        return "string" === typeof Ex ? xx.addText(Ex) : Ex.children && (xx.openNode(Ex), Ex.children.forEach((Ex => this._walk(xx, Ex))), xx.closeNode(Ex)), xx
       }
-      static _collapse(rr) {
-        "string" !== typeof rr && rr.children && (rr.children.every((rr => "string" === typeof rr)) ? rr.children = [rr.children.join("")] : rr.children.forEach((rr => {
-          Rr._collapse(rr)
+      static _collapse(xx) {
+        "string" !== typeof xx && xx.children && (xx.children.every((xx => "string" === typeof xx)) ? xx.children = [xx.children.join("")] : xx.children.forEach((xx => {
+          fx._collapse(xx)
         })))
       }
     }
-    class gr extends Rr {
-      constructor(rr) {
-        super(), this.options = rr
+    class cx extends fx {
+      constructor(xx) {
+        super(), this.options = xx
       }
-      addText(rr) {
-        "" !== rr && this.add(rr)
+      addText(xx) {
+        "" !== xx && this.add(xx)
       }
-      startScope(rr) {
-        this.openNode(rr)
+      startScope(xx) {
+        this.openNode(xx)
       }
       endScope() {
         this.closeNode()
       }
-      __addSublanguage(rr, Wr) {
-        const or = rr.root;
-        Wr && (or.scope = `language:${Wr}`), this.add(or)
+      __addSublanguage(xx, Ex) {
+        const Hx = xx.root;
+        Ex && (Hx.scope = `language:${Ex}`), this.add(Hx)
       }
       toHTML() {
-        return new Zr(this, this.options).value()
+        return new Bx(this, this.options).value()
       }
       finalize() {
         return this.closeAllNodes(), !0
       }
     }
 
-    function Xr(rr) {
-      return rr ? "string" === typeof rr ? rr : rr.source : null
+    function Tx(xx) {
+      return xx ? "string" === typeof xx ? xx : xx.source : null
     }
 
-    function nr(rr) {
-      return Br("(?=", rr, ")")
+    function px(xx) {
+      return Zx("(?=", xx, ")")
     }
 
-    function Sr(rr) {
-      return Br("(?:", rr, ")*")
+    function hx(xx) {
+      return Zx("(?:", xx, ")*")
     }
 
-    function Er(rr) {
-      return Br("(?:", rr, ")?")
+    function Px(xx) {
+      return Zx("(?:", xx, ")?")
     }
 
-    function Br() {
-      for (var rr = arguments.length, Wr = new Array(rr), or = 0; or < rr; or++) Wr[or] = arguments[or];
-      return Wr.map((rr => Xr(rr))).join("")
+    function Zx() {
+      for (var xx = arguments.length, Ex = new Array(xx), Hx = 0; Hx < xx; Hx++) Ex[Hx] = arguments[Hx];
+      return Ex.map((xx => Tx(xx))).join("")
     }
 
-    function Nr() {
-      for (var rr = arguments.length, Wr = new Array(rr), or = 0; or < rr; or++) Wr[or] = arguments[or];
-      const mr = function(rr) {
-        const Wr = rr[rr.length - 1];
-        return "object" === typeof Wr && Wr.constructor === Object ? (rr.splice(rr.length - 1, 1), Wr) : {}
-      }(Wr);
-      return "(" + (mr.capture ? "" : "?:") + Wr.map((rr => Xr(rr))).join("|") + ")"
+    function jx() {
+      for (var xx = arguments.length, Ex = new Array(xx), Hx = 0; Hx < xx; Hx++) Ex[Hx] = arguments[Hx];
+      const Kx = function(xx) {
+        const Ex = xx[xx.length - 1];
+        return "object" === typeof Ex && Ex.constructor === Object ? (xx.splice(xx.length - 1, 1), Ex) : {}
+      }(Ex);
+      return "(" + (Kx.capture ? "" : "?:") + Ex.map((xx => Tx(xx))).join("|") + ")"
     }
 
-    function Ur(rr) {
-      return new RegExp(rr.toString() + "|").exec("").length - 1
+    function Yx(xx) {
+      return new RegExp(xx.toString() + "|").exec("").length - 1
     }
-    const zr = /\[(?:[^\\\]]|\\.)*\]|\(\??|\\([1-9][0-9]*)|\\./;
+    const Sx = /\[(?:[^\\\]]|\\.)*\]|\(\??|\\([1-9][0-9]*)|\\./;
 
-    function Dr(rr, Wr) {
+    function dx(xx, Ex) {
       let {
-        joinWith: or
-      } = Wr, mr = 0;
-      return rr.map((rr => {
-        mr += 1;
-        const Wr = mr;
-        let or = Xr(rr),
-          xr = "";
-        for (; or.length > 0;) {
-          const rr = zr.exec(or);
-          if (!rr) {
-            xr += or;
+        joinWith: Hx
+      } = Ex, Kx = 0;
+      return xx.map((xx => {
+        Kx += 1;
+        const Ex = Kx;
+        let Hx = Tx(xx),
+          rx = "";
+        for (; Hx.length > 0;) {
+          const xx = Sx.exec(Hx);
+          if (!xx) {
+            rx += Hx;
             break
           }
-          xr += or.substring(0, rr.index), or = or.substring(rr.index + rr[0].length), "\\" === rr[0][0] && rr[1] ? xr += "\\" + String(Number(rr[1]) + Wr) : (xr += rr[0], "(" === rr[0] && mr++)
+          rx += Hx.substring(0, xx.index), Hx = Hx.substring(xx.index + xx[0].length), "\\" === xx[0][0] && xx[1] ? rx += "\\" + String(Number(xx[1]) + Ex) : (rx += xx[0], "(" === xx[0] && Kx++)
         }
-        return xr
-      })).map((rr => `(${rr})`)).join(or)
+        return rx
+      })).map((xx => `(${xx})`)).join(Hx)
     }
-    const pr = "[a-zA-Z]\\w*",
-      Kr = "[a-zA-Z_]\\w*",
-      Lr = "\\b\\d+(\\.\\d+)?",
-      lr = "(-?)(\\b0[xX][a-fA-F0-9]+|(\\b\\d+(\\.\\d*)?|\\.\\d+)([eE][-+]?\\d+)?)",
-      Qr = "\\b(0b[01]+)",
-      Fr = {
-        vn: "\\\\[\\s\\S]",
+    const Gx = "[a-zA-Z]\\w*",
+      ux = "[a-zA-Z_]\\w*",
+      ax = "\\b\\d+(\\.\\d+)?",
+      Rx = "(-?)(\\b0[xX][a-fA-F0-9]+|(\\b\\d+(\\.\\d*)?|\\.\\d+)([eE][-+]?\\d+)?)",
+      tx = "\\b(0b[01]+)",
+      Ax = {
+        Up: "\\\\[\\s\\S]",
         relevance: 0
       },
-      ar = {
+      bx = {
         scope: "string",
-        vn: "'",
+        Up: "'",
         end: "'",
         illegal: "\\n",
-        contains: [Fr]
+        contains: [Ax]
       },
-      Cr = {
+      Qx = {
         scope: "string",
-        vn: '"',
+        Up: '"',
         end: '"',
         illegal: "\\n",
-        contains: [Fr]
+        contains: [Ax]
       },
-      Ar = function(rr, Wr) {
-        const or = xr({
+      nx = function(xx, Ex) {
+        const Hx = rx({
           scope: "comment",
-          vn: rr,
-          end: Wr,
+          Up: xx,
+          end: Ex,
           contains: []
         }, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {});
-        or.contains.push({
+        Hx.contains.push({
           scope: "doctag",
-          vn: "[ ]*(?=(TODO|FIXME|NOTE|BUG|OPTIMIZE|HACK|XXX):)",
+          Up: "[ ]*(?=(TODO|FIXME|NOTE|BUG|OPTIMIZE|HACK|XXX):)",
           end: /(TODO|FIXME|NOTE|BUG|OPTIMIZE|HACK|XXX):/,
           excludeBegin: !0,
           relevance: 0
         });
-        const mr = Nr("I", "a", "is", "so", "us", "to", "at", "if", "in", "it", "on", /[A-Za-z]+['](d|ve|re|ll|t|s|n)/, /[A-Za-z]+[-][a-z]+/, /[A-Za-z][a-z]{2,}/);
-        return or.contains.push({
-          vn: Br(/[ ]+/, "(", mr, /[.]?[:]?([.][ ]|[ ])/, "){3}")
-        }), or
+        const Kx = jx("I", "a", "is", "so", "us", "to", "at", "if", "in", "it", "on", /[A-Za-z]+['](d|ve|re|ll|t|s|n)/, /[A-Za-z]+[-][a-z]+/, /[A-Za-z][a-z]{2,}/);
+        return Hx.contains.push({
+          Up: Zx(/[ ]+/, "(", Kx, /[.]?[:]?([.][ ]|[ ])/, "){3}")
+        }), Hx
       },
-      fr = Ar("//", "$"),
-      wr = Ar("/\\*", "\\*/"),
-      Or = Ar("#", "$"),
-      kr = {
+      wx = nx("//", "$"),
+      Dx = nx("/\\*", "\\*/"),
+      Fx = nx("#", "$"),
+      Xx = {
         scope: "number",
-        vn: Lr,
+        Up: ax,
         relevance: 0
       },
-      hr = {
+      qx = {
         scope: "number",
-        vn: lr,
+        Up: Rx,
         relevance: 0
       },
-      cr = {
+      gx = {
         scope: "number",
-        vn: Qr,
+        Up: tx,
         relevance: 0
       },
-      br = {
+      Vx = {
         scope: "regexp",
-        vn: /\/(?=[^/\n]*\/)/,
+        Up: /\/(?=[^/\n]*\/)/,
         end: /\/[gimuy]*/,
-        contains: [Fr, {
-          vn: /\[/,
+        contains: [Ax, {
+          Up: /\[/,
           end: /\]/,
           relevance: 0,
-          contains: [Fr]
+          contains: [Ax]
         }]
       },
-      Gr = {
+      Ix = {
         scope: "title",
-        vn: pr,
+        Up: Gx,
         relevance: 0
       },
-      tr = {
+      lx = {
         scope: "title",
-        vn: Kr,
+        Up: ux,
         relevance: 0
       },
-      er = {
-        vn: "\\.\\s*" + Kr,
+      yx = {
+        Up: "\\.\\s*" + ux,
         relevance: 0
       };
-    var Ir = Object.freeze({
+    var Ux = Object.freeze({
       __proto__: null,
-      APOS_STRING_MODE: ar,
-      BACKSLASH_ESCAPE: Fr,
-      BINARY_NUMBER_MODE: cr,
-      BINARY_NUMBER_RE: Qr,
-      COMMENT: Ar,
-      C_BLOCK_COMMENT_MODE: wr,
-      C_LINE_COMMENT_MODE: fr,
-      C_NUMBER_MODE: hr,
-      C_NUMBER_RE: lr,
-      END_SAME_AS_BEGIN: function(rr) {
-        return Object.assign(rr, {
-          "on:begin": (rr, Wr) => {
-            Wr.data._beginMatch = rr[1]
+      APOS_STRING_MODE: bx,
+      BACKSLASH_ESCAPE: Ax,
+      BINARY_NUMBER_MODE: gx,
+      BINARY_NUMBER_RE: tx,
+      COMMENT: nx,
+      C_BLOCK_COMMENT_MODE: Dx,
+      C_LINE_COMMENT_MODE: wx,
+      C_NUMBER_MODE: qx,
+      C_NUMBER_RE: Rx,
+      END_SAME_AS_BEGIN: function(xx) {
+        return Object.assign(xx, {
+          "on:begin": (xx, Ex) => {
+            Ex.data._beginMatch = xx[1]
           },
-          "on:end": (rr, Wr) => {
-            Wr.data._beginMatch !== rr[1] && Wr.ignoreMatch()
+          "on:end": (xx, Ex) => {
+            Ex.data._beginMatch !== xx[1] && Ex.ignoreMatch()
           }
         })
       },
-      HASH_COMMENT_MODE: Or,
-      IDENT_RE: pr,
+      HASH_COMMENT_MODE: Fx,
+      IDENT_RE: Gx,
       MATCH_NOTHING_RE: /\b\B/,
-      METHOD_GUARD: er,
-      NUMBER_MODE: kr,
-      NUMBER_RE: Lr,
+      METHOD_GUARD: yx,
+      NUMBER_MODE: Xx,
+      NUMBER_RE: ax,
       PHRASAL_WORDS_MODE: {
-        vn: /\b(a|an|the|are|I'm|isn't|don't|doesn't|won't|but|just|should|pretty|simply|enough|gonna|going|wtf|so|such|will|you|your|they|like|more)\b/
+        Up: /\b(a|an|the|are|I'm|isn't|don't|doesn't|won't|but|just|should|pretty|simply|enough|gonna|going|wtf|so|such|will|you|your|they|like|more)\b/
       },
-      QUOTE_STRING_MODE: Cr,
-      REGEXP_MODE: br,
+      QUOTE_STRING_MODE: Qx,
+      REGEXP_MODE: Vx,
       RE_STARTERS_RE: "!|!=|!==|%|%=|&|&&|&=|\\*|\\*=|\\+|\\+=|,|-|-=|/=|/|:|;|<<|<<=|<=|<|===|==|=|>>>=|>>=|>=|>>>|>>|>|\\?|\\[|\\{|\\(|\\^|\\^=|\\||\\|=|\\|\\||~",
       SHEBANG: function() {
-        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        const Wr = /^#![ ]*\//;
-        return rr.binary && (rr.vn = Br(Wr, /.*\b/, rr.binary, /\b.*/)), xr({
+        let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        const Ex = /^#![ ]*\//;
+        return xx.binary && (xx.Up = Zx(Ex, /.*\b/, xx.binary, /\b.*/)), rx({
           scope: "meta",
-          vn: Wr,
+          Up: Ex,
           end: /$/,
           relevance: 0,
-          "on:begin": (rr, Wr) => {
-            0 !== rr.index && Wr.ignoreMatch()
+          "on:begin": (xx, Ex) => {
+            0 !== xx.index && Ex.ignoreMatch()
           }
-        }, rr)
+        }, xx)
       },
-      TITLE_MODE: Gr,
-      UNDERSCORE_IDENT_RE: Kr,
-      UNDERSCORE_TITLE_MODE: tr
+      TITLE_MODE: Ix,
+      UNDERSCORE_IDENT_RE: ux,
+      UNDERSCORE_TITLE_MODE: lx
     });
 
-    function vr(rr, Wr) {
-      "." === rr.input[rr.index - 1] && Wr.ignoreMatch()
+    function kx(xx, Ex) {
+      "." === xx.input[xx.index - 1] && Ex.ignoreMatch()
     }
 
-    function Mr(rr, Wr) {
-      void 0 !== rr.className && (rr.scope = rr.className, delete rr.className)
+    function Mx(xx, Ex) {
+      void 0 !== xx.className && (xx.scope = xx.className, delete xx.className)
     }
 
-    function Jr(rr, Wr) {
-      Wr && rr.beginKeywords && (rr.vn = "\\b(" + rr.beginKeywords.split(" ").join("|") + ")(?!\\.)(?=\\b|\\s)", rr.__beforeBegin = vr, rr.keywords = rr.keywords || rr.beginKeywords, delete rr.beginKeywords, void 0 === rr.relevance && (rr.relevance = 0))
+    function Jx(xx, Ex) {
+      Ex && xx.beginKeywords && (xx.Up = "\\b(" + xx.beginKeywords.split(" ").join("|") + ")(?!\\.)(?=\\b|\\s)", xx.__beforeBegin = kx, xx.keywords = xx.keywords || xx.beginKeywords, delete xx.beginKeywords, void 0 === xx.relevance && (xx.relevance = 0))
     }
 
-    function qr(rr, Wr) {
-      Array.isArray(rr.illegal) && (rr.illegal = Nr(...rr.illegal))
+    function ex(xx, Ex) {
+      Array.isArray(xx.illegal) && (xx.illegal = jx(...xx.illegal))
     }
 
-    function Hr(rr, Wr) {
-      if (rr.match) {
-        if (rr.vn || rr.end) throw new Error("begin & end are not supported with match");
-        rr.vn = rr.match, delete rr.match
+    function mx(xx, Ex) {
+      if (xx.match) {
+        if (xx.Up || xx.end) throw new Error("begin & end are not supported with match");
+        xx.Up = xx.match, delete xx.match
       }
     }
 
-    function ur(rr, Wr) {
-      void 0 === rr.relevance && (rr.relevance = 1)
+    function Lx(xx, Ex) {
+      void 0 === xx.relevance && (xx.relevance = 1)
     }
-    const Tr = (rr, Wr) => {
-        if (!rr.beforeMatch) return;
-        if (rr.starts) throw new Error("beforeMatch cannot be used with starts");
-        const or = Object.assign({}, rr);
-        Object.keys(rr).forEach((Wr => {
-          delete rr[Wr]
-        })), rr.keywords = or.keywords, rr.vn = Br(or.beforeMatch, nr(or.vn)), rr.starts = {
+    const Ox = (xx, Ex) => {
+        if (!xx.beforeMatch) return;
+        if (xx.starts) throw new Error("beforeMatch cannot be used with starts");
+        const Hx = Object.assign({}, xx);
+        Object.keys(xx).forEach((Ex => {
+          delete xx[Ex]
+        })), xx.keywords = Hx.keywords, xx.Up = Zx(Hx.beforeMatch, px(Hx.Up)), xx.starts = {
           relevance: 0,
-          contains: [Object.assign(or, {
+          contains: [Object.assign(Hx, {
             endsParent: !0
           })]
-        }, rr.relevance = 0, delete or.beforeMatch
+        }, xx.relevance = 0, delete Hx.beforeMatch
       },
-      Yr = ["of", "and", "for", "in", "not", "or", "if", "then", "parent", "list", "value"];
+      Wx = ["of", "and", "for", "in", "not", "or", "if", "then", "parent", "list", "value"];
 
-    function sr(rr, Wr) {
-      let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "keyword";
-      const mr = Object.create(null);
-      return "string" === typeof rr ? xr(or, rr.split(" ")) : Array.isArray(rr) ? xr(or, rr) : Object.keys(rr).forEach((function(or) {
-        Object.assign(mr, sr(rr[or], Wr, or))
-      })), mr;
+    function ix(xx, Ex) {
+      let Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "keyword";
+      const Kx = Object.create(null);
+      return "string" === typeof xx ? rx(Hx, xx.split(" ")) : Array.isArray(xx) ? rx(Hx, xx) : Object.keys(xx).forEach((function(Hx) {
+        Object.assign(Kx, ix(xx[Hx], Ex, Hx))
+      })), Kx;
 
-      function xr(rr, or) {
-        Wr && (or = or.map((rr => rr.toLowerCase()))), or.forEach((function(Wr) {
-          const or = Wr.split("|");
-          mr[or[0]] = [rr, yr(or[0], or[1])]
+      function rx(xx, Hx) {
+        Ex && (Hx = Hx.map((xx => xx.toLowerCase()))), Hx.forEach((function(Ex) {
+          const Hx = Ex.split("|");
+          Kx[Hx[0]] = [xx, zx(Hx[0], Hx[1])]
         }))
       }
     }
 
-    function yr(rr, Wr) {
-      return Wr ? Number(Wr) : function(rr) {
-        return Yr.includes(rr.toLowerCase())
-      }(rr) ? 0 : 1
+    function zx(xx, Ex) {
+      return Ex ? Number(Ex) : function(xx) {
+        return Wx.includes(xx.toLowerCase())
+      }(xx) ? 0 : 1
     }
-    const ir = {},
-      Pr = rr => {
-        console.error(rr)
+    const Nx = {},
+      Cx = xx => {
+        console.error(xx)
       },
-      jr = function(rr) {
-        for (var Wr = arguments.length, or = new Array(Wr > 1 ? Wr - 1 : 0), mr = 1; mr < Wr; mr++) or[mr - 1] = arguments[mr];
-        console.log(`WARN: ${rr}`, ...or)
+      sx = function(xx) {
+        for (var Ex = arguments.length, Hx = new Array(Ex > 1 ? Ex - 1 : 0), Kx = 1; Kx < Ex; Kx++) Hx[Kx - 1] = arguments[Kx];
+        console.log(`WARN: ${xx}`, ...Hx)
       },
-      rW = (rr, Wr) => {
-        ir[`${rr}/${Wr}`] || (console.log(`Deprecated as of ${rr}. ${Wr}`), ir[`${rr}/${Wr}`] = !0)
+      xE = (xx, Ex) => {
+        Nx[`${xx}/${Ex}`] || (console.log(`Deprecated as of ${xx}. ${Ex}`), Nx[`${xx}/${Ex}`] = !0)
       },
-      WW = new Error;
+      EE = new Error;
 
-    function oW(rr, Wr, or) {
+    function HE(xx, Ex, Hx) {
       let {
-        key: mr
-      } = or, xr = 0;
-      const Vr = rr[mr],
-        Zr = {},
-        dr = {};
-      for (let Rr = 1; Rr <= Wr.length; Rr++) dr[Rr + xr] = Vr[Rr], Zr[Rr + xr] = !0, xr += Ur(Wr[Rr - 1]);
-      rr[mr] = dr, rr[mr]._emit = Zr, rr[mr]._multi = !0
+        key: Kx
+      } = Hx, rx = 0;
+      const vx = xx[Kx],
+        Bx = {},
+        ox = {};
+      for (let fx = 1; fx <= Ex.length; fx++) ox[fx + rx] = vx[fx], Bx[fx + rx] = !0, rx += Yx(Ex[fx - 1]);
+      xx[Kx] = ox, xx[Kx]._emit = Bx, xx[Kx]._multi = !0
     }
 
-    function mW(rr) {
-      ! function(rr) {
-        rr.scope && "object" === typeof rr.scope && null !== rr.scope && (rr.beginScope = rr.scope, delete rr.scope)
-      }(rr), "string" === typeof rr.beginScope && (rr.beginScope = {
-          _wrap: rr.beginScope
-        }), "string" === typeof rr.endScope && (rr.endScope = {
-          _wrap: rr.endScope
+    function KE(xx) {
+      ! function(xx) {
+        xx.scope && "object" === typeof xx.scope && null !== xx.scope && (xx.beginScope = xx.scope, delete xx.scope)
+      }(xx), "string" === typeof xx.beginScope && (xx.beginScope = {
+          _wrap: xx.beginScope
+        }), "string" === typeof xx.endScope && (xx.endScope = {
+          _wrap: xx.endScope
         }),
-        function(rr) {
-          if (Array.isArray(rr.vn)) {
-            if (rr.skip || rr.excludeBegin || rr.returnBegin) throw Pr("skip, excludeBegin, returnBegin not compatible with beginScope: {}"), WW;
-            if ("object" !== typeof rr.beginScope || null === rr.beginScope) throw Pr("beginScope must be object"), WW;
-            oW(rr, rr.vn, {
+        function(xx) {
+          if (Array.isArray(xx.Up)) {
+            if (xx.skip || xx.excludeBegin || xx.returnBegin) throw Cx("skip, excludeBegin, returnBegin not compatible with beginScope: {}"), EE;
+            if ("object" !== typeof xx.beginScope || null === xx.beginScope) throw Cx("beginScope must be object"), EE;
+            HE(xx, xx.Up, {
               key: "beginScope"
-            }), rr.vn = Dr(rr.vn, {
+            }), xx.Up = dx(xx.Up, {
               joinWith: ""
             })
           }
-        }(rr),
-        function(rr) {
-          if (Array.isArray(rr.end)) {
-            if (rr.skip || rr.excludeEnd || rr.returnEnd) throw Pr("skip, excludeEnd, returnEnd not compatible with endScope: {}"), WW;
-            if ("object" !== typeof rr.endScope || null === rr.endScope) throw Pr("endScope must be object"), WW;
-            oW(rr, rr.end, {
+        }(xx),
+        function(xx) {
+          if (Array.isArray(xx.end)) {
+            if (xx.skip || xx.excludeEnd || xx.returnEnd) throw Cx("skip, excludeEnd, returnEnd not compatible with endScope: {}"), EE;
+            if ("object" !== typeof xx.endScope || null === xx.endScope) throw Cx("endScope must be object"), EE;
+            HE(xx, xx.end, {
               key: "endScope"
-            }), rr.end = Dr(rr.end, {
+            }), xx.end = dx(xx.end, {
               joinWith: ""
             })
           }
-        }(rr)
+        }(xx)
     }
 
-    function xW(rr) {
-      function Wr(Wr, or) {
-        return new RegExp(Xr(Wr), "m" + (rr.case_insensitive ? "i" : "") + (rr.unicodeRegex ? "u" : "") + (or ? "g" : ""))
+    function rE(xx) {
+      function Ex(Ex, Hx) {
+        return new RegExp(Tx(Ex), "m" + (xx.case_insensitive ? "i" : "") + (xx.unicodeRegex ? "u" : "") + (Hx ? "g" : ""))
       }
-      class or {
+      class Hx {
         constructor() {
           this.matchIndexes = {}, this.regexes = [], this.matchAt = 1, this.position = 0
         }
-        addRule(rr, Wr) {
-          Wr.position = this.position++, this.matchIndexes[this.matchAt] = Wr, this.regexes.push([Wr, rr]), this.matchAt += Ur(rr) + 1
+        addRule(xx, Ex) {
+          Ex.position = this.position++, this.matchIndexes[this.matchAt] = Ex, this.regexes.push([Ex, xx]), this.matchAt += Yx(xx) + 1
         }
         compile() {
           0 === this.regexes.length && (this.exec = () => null);
-          const rr = this.regexes.map((rr => rr[1]));
-          this.matcherRe = Wr(Dr(rr, {
+          const xx = this.regexes.map((xx => xx[1]));
+          this.matcherRe = Ex(dx(xx, {
             joinWith: "|"
           }), !0), this.lastIndex = 0
         }
-        exec(rr) {
+        exec(xx) {
           this.matcherRe.lastIndex = this.lastIndex;
-          const Wr = this.matcherRe.exec(rr);
-          if (!Wr) return null;
-          const or = Wr.findIndex(((rr, Wr) => Wr > 0 && void 0 !== rr)),
-            mr = this.matchIndexes[or];
-          return Wr.splice(0, or), Object.assign(Wr, mr)
+          const Ex = this.matcherRe.exec(xx);
+          if (!Ex) return null;
+          const Hx = Ex.findIndex(((xx, Ex) => Ex > 0 && void 0 !== xx)),
+            Kx = this.matchIndexes[Hx];
+          return Ex.splice(0, Hx), Object.assign(Ex, Kx)
         }
       }
-      class mr {
+      class Kx {
         constructor() {
           this.rules = [], this.multiRegexes = [], this.count = 0, this.lastIndex = 0, this.regexIndex = 0
         }
-        getMatcher(rr) {
-          if (this.multiRegexes[rr]) return this.multiRegexes[rr];
-          const Wr = new or;
-          return this.rules.slice(rr).forEach((rr => {
-            let [or, mr] = rr;
-            return Wr.addRule(or, mr)
-          })), Wr.compile(), this.multiRegexes[rr] = Wr, Wr
+        getMatcher(xx) {
+          if (this.multiRegexes[xx]) return this.multiRegexes[xx];
+          const Ex = new Hx;
+          return this.rules.slice(xx).forEach((xx => {
+            let [Hx, Kx] = xx;
+            return Ex.addRule(Hx, Kx)
+          })), Ex.compile(), this.multiRegexes[xx] = Ex, Ex
         }
         resumingScanAtSamePosition() {
           return 0 !== this.regexIndex
@@ -494,81 +494,81 @@ export const modules = {
         considerAll() {
           this.regexIndex = 0
         }
-        addRule(rr, Wr) {
-          this.rules.push([rr, Wr]), "vn" === Wr.type && this.count++
+        addRule(xx, Ex) {
+          this.rules.push([xx, Ex]), "Up" === Ex.type && this.count++
         }
-        exec(rr) {
-          const Wr = this.getMatcher(this.regexIndex);
-          Wr.lastIndex = this.lastIndex;
-          let or = Wr.exec(rr);
+        exec(xx) {
+          const Ex = this.getMatcher(this.regexIndex);
+          Ex.lastIndex = this.lastIndex;
+          let Hx = Ex.exec(xx);
           if (this.resumingScanAtSamePosition())
-            if (or && or.index === this.lastIndex);
+            if (Hx && Hx.index === this.lastIndex);
             else {
-              const Wr = this.getMatcher(0);
-              Wr.lastIndex = this.lastIndex + 1, or = Wr.exec(rr)
-            } return or && (this.regexIndex += or.position + 1, this.regexIndex === this.count && this.considerAll()), or
+              const Ex = this.getMatcher(0);
+              Ex.lastIndex = this.lastIndex + 1, Hx = Ex.exec(xx)
+            } return Hx && (this.regexIndex += Hx.position + 1, this.regexIndex === this.count && this.considerAll()), Hx
         }
       }
-      if (rr.compilerExtensions || (rr.compilerExtensions = []), rr.contains && rr.contains.includes("self")) throw new Error("ERR: contains `self` is not supported at the top-level of a language.  See documentation.");
-      return rr.classNameAliases = xr(rr.classNameAliases || {}),
-        function or(Vr, Zr) {
-          const dr = Vr;
-          if (Vr.isCompiled) return dr;
-          [Mr, Hr, mW, Tr].forEach((rr => rr(Vr, Zr))), rr.compilerExtensions.forEach((rr => rr(Vr, Zr))), Vr.__beforeBegin = null, [Jr, qr, ur].forEach((rr => rr(Vr, Zr))), Vr.isCompiled = !0;
-          let Rr = null;
-          return "object" === typeof Vr.keywords && Vr.keywords.$pattern && (Vr.keywords = Object.assign({}, Vr.keywords), Rr = Vr.keywords.$pattern, delete Vr.keywords.$pattern), Rr = Rr || /\w+/, Vr.keywords && (Vr.keywords = sr(Vr.keywords, rr.case_insensitive)), dr.keywordPatternRe = Wr(Rr, !0), Zr && (Vr.vn || (Vr.vn = /\B|\b/), dr.beginRe = Wr(dr.vn), Vr.end || Vr.endsWithParent || (Vr.end = /\B|\b/), Vr.end && (dr.endRe = Wr(dr.end)), dr.terminatorEnd = Xr(dr.end) || "", Vr.endsWithParent && Zr.terminatorEnd && (dr.terminatorEnd += (Vr.end ? "|" : "") + Zr.terminatorEnd)), Vr.illegal && (dr.illegalRe = Wr(Vr.illegal)), Vr.contains || (Vr.contains = []), Vr.contains = [].concat(...Vr.contains.map((function(rr) {
-            return function(rr) {
-              rr.variants && !rr.cachedVariants && (rr.cachedVariants = rr.variants.map((function(Wr) {
-                return xr(rr, {
+      if (xx.compilerExtensions || (xx.compilerExtensions = []), xx.contains && xx.contains.includes("self")) throw new Error("ERR: contains `self` is not supported at the top-level of a language.  See documentation.");
+      return xx.classNameAliases = rx(xx.classNameAliases || {}),
+        function Hx(vx, Bx) {
+          const ox = vx;
+          if (vx.isCompiled) return ox;
+          [Mx, mx, KE, Ox].forEach((xx => xx(vx, Bx))), xx.compilerExtensions.forEach((xx => xx(vx, Bx))), vx.__beforeBegin = null, [Jx, ex, Lx].forEach((xx => xx(vx, Bx))), vx.isCompiled = !0;
+          let fx = null;
+          return "object" === typeof vx.keywords && vx.keywords.$pattern && (vx.keywords = Object.assign({}, vx.keywords), fx = vx.keywords.$pattern, delete vx.keywords.$pattern), fx = fx || /\w+/, vx.keywords && (vx.keywords = ix(vx.keywords, xx.case_insensitive)), ox.keywordPatternRe = Ex(fx, !0), Bx && (vx.Up || (vx.Up = /\B|\b/), ox.beginRe = Ex(ox.Up), vx.end || vx.endsWithParent || (vx.end = /\B|\b/), vx.end && (ox.endRe = Ex(ox.end)), ox.terminatorEnd = Tx(ox.end) || "", vx.endsWithParent && Bx.terminatorEnd && (ox.terminatorEnd += (vx.end ? "|" : "") + Bx.terminatorEnd)), vx.illegal && (ox.illegalRe = Ex(vx.illegal)), vx.contains || (vx.contains = []), vx.contains = [].concat(...vx.contains.map((function(xx) {
+            return function(xx) {
+              xx.variants && !xx.cachedVariants && (xx.cachedVariants = xx.variants.map((function(Ex) {
+                return rx(xx, {
                   variants: null
-                }, Wr)
+                }, Ex)
               })));
-              if (rr.cachedVariants) return rr.cachedVariants;
-              if (VW(rr)) return xr(rr, {
-                starts: rr.starts ? xr(rr.starts) : null
+              if (xx.cachedVariants) return xx.cachedVariants;
+              if (vE(xx)) return rx(xx, {
+                starts: xx.starts ? rx(xx.starts) : null
               });
-              if (Object.isFrozen(rr)) return xr(rr);
-              return rr
-            }("self" === rr ? Vr : rr)
-          }))), Vr.contains.forEach((function(rr) {
-            or(rr, dr)
-          })), Vr.starts && or(Vr.starts, Zr), dr.matcher = function(rr) {
-            const Wr = new mr;
-            return rr.contains.forEach((rr => Wr.addRule(rr.vn, {
-              rule: rr,
-              type: "vn"
-            }))), rr.terminatorEnd && Wr.addRule(rr.terminatorEnd, {
+              if (Object.isFrozen(xx)) return rx(xx);
+              return xx
+            }("self" === xx ? vx : xx)
+          }))), vx.contains.forEach((function(xx) {
+            Hx(xx, ox)
+          })), vx.starts && Hx(vx.starts, Bx), ox.matcher = function(xx) {
+            const Ex = new Kx;
+            return xx.contains.forEach((xx => Ex.addRule(xx.Up, {
+              rule: xx,
+              type: "Up"
+            }))), xx.terminatorEnd && Ex.addRule(xx.terminatorEnd, {
               type: "end"
-            }), rr.illegal && Wr.addRule(rr.illegal, {
+            }), xx.illegal && Ex.addRule(xx.illegal, {
               type: "illegal"
-            }), Wr
-          }(dr), dr
-        }(rr)
+            }), Ex
+          }(ox), ox
+        }(xx)
     }
 
-    function VW(rr) {
-      return !!rr && (rr.endsWithParent || VW(rr.starts))
+    function vE(xx) {
+      return !!xx && (xx.endsWithParent || vE(xx.starts))
     }
-    class ZW extends Error {
-      constructor(rr, Wr) {
-        super(rr), this.name = "HTMLInjectionError", this.html = Wr
+    class BE extends Error {
+      constructor(xx, Ex) {
+        super(xx), this.name = "HTMLInjectionError", this.html = Ex
       }
     }
-    const dW = mr,
-      RW = xr,
-      gW = Symbol("nomatch"),
-      XW = function(rr) {
-        const mr = Object.create(null),
-          xr = Object.create(null),
-          Vr = [];
-        let Zr = !0;
-        const dr = "Could not find the language '{}', did you forget to load/include a language module?",
-          Rr = {
+    const oE = Kx,
+      fE = rx,
+      cE = Symbol("nomatch"),
+      TE = function(xx) {
+        const Kx = Object.create(null),
+          rx = Object.create(null),
+          vx = [];
+        let Bx = !0;
+        const ox = "Could not find the language '{}', did you forget to load/include a language module?",
+          fx = {
             disableAutodetect: !0,
             name: "Plain text",
             contains: []
           };
-        let Xr = {
+        let Tx = {
           ignoreUnescapedHTML: !1,
           throwUnescapedHTML: !1,
           noHighlightRe: /^(no-?highlight)$/i,
@@ -576,575 +576,575 @@ export const modules = {
           classPrefix: "hljs-",
           cssSelector: "pre code",
           languages: null,
-          __emitter: gr
+          __emitter: cx
         };
 
-        function Ur(rr) {
-          return Xr.noHighlightRe.test(rr)
+        function Yx(xx) {
+          return Tx.noHighlightRe.test(xx)
         }
 
-        function zr(rr, Wr, or) {
-          let mr = "",
-            xr = "";
-          "object" === typeof Wr ? (mr = rr, or = Wr.ignoreIllegals, xr = Wr.language) : (rW("10.7.0", "highlight(lang, code, ...args) has been deprecated."), rW("10.7.0", "Please use highlight(code, options) instead.\nhttps://github.com/highlightjs/highlight.js/issues/2277"), xr = rr, mr = Wr), void 0 === or && (or = !0);
-          const Vr = {
-            code: mr,
-            language: xr
+        function Sx(xx, Ex, Hx) {
+          let Kx = "",
+            rx = "";
+          "object" === typeof Ex ? (Kx = xx, Hx = Ex.ignoreIllegals, rx = Ex.language) : (xE("10.7.0", "highlight(lang, code, ...args) has been deprecated."), xE("10.7.0", "Please use highlight(code, options) instead.\nhttps://github.com/highlightjs/highlight.js/issues/2277"), rx = xx, Kx = Ex), void 0 === Hx && (Hx = !0);
+          const vx = {
+            code: Kx,
+            language: rx
           };
-          Cr("before:highlight", Vr);
-          const Zr = Vr.result ? Vr.result : Dr(Vr.language, Vr.code, or);
-          return Zr.code = Vr.code, Cr("after:highlight", Zr), Zr
+          Qx("before:highlight", vx);
+          const Bx = vx.result ? vx.result : dx(vx.language, vx.code, Hx);
+          return Bx.code = vx.code, Qx("after:highlight", Bx), Bx
         }
 
-        function Dr(rr, Wr, xr, Vr) {
-          const Rr = Object.create(null);
+        function dx(xx, Ex, rx, vx) {
+          const fx = Object.create(null);
 
-          function gr() {
-            if (!Cr.keywords) return void fr.addText(wr);
-            let rr = 0;
-            Cr.keywordPatternRe.lastIndex = 0;
-            let Wr = Cr.keywordPatternRe.exec(wr),
-              or = "";
-            for (; Wr;) {
-              or += wr.substring(rr, Wr.index);
-              const xr = lr.case_insensitive ? Wr[0].toLowerCase() : Wr[0],
-                Vr = (mr = xr, Cr.keywords[mr]);
-              if (Vr) {
-                const [rr, mr] = Vr;
-                if (fr.addText(or), or = "", Rr[xr] = (Rr[xr] || 0) + 1, Rr[xr] <= 7 && (Or += mr), rr.startsWith("_")) or += Wr[0];
+          function cx() {
+            if (!Qx.keywords) return void wx.addText(Dx);
+            let xx = 0;
+            Qx.keywordPatternRe.lastIndex = 0;
+            let Ex = Qx.keywordPatternRe.exec(Dx),
+              Hx = "";
+            for (; Ex;) {
+              Hx += Dx.substring(xx, Ex.index);
+              const rx = Rx.case_insensitive ? Ex[0].toLowerCase() : Ex[0],
+                vx = (Kx = rx, Qx.keywords[Kx]);
+              if (vx) {
+                const [xx, Kx] = vx;
+                if (wx.addText(Hx), Hx = "", fx[rx] = (fx[rx] || 0) + 1, fx[rx] <= 7 && (Fx += Kx), xx.startsWith("_")) Hx += Ex[0];
                 else {
-                  const or = lr.classNameAliases[rr] || rr;
-                  Sr(Wr[0], or)
+                  const Hx = Rx.classNameAliases[xx] || xx;
+                  hx(Ex[0], Hx)
                 }
-              } else or += Wr[0];
-              rr = Cr.keywordPatternRe.lastIndex, Wr = Cr.keywordPatternRe.exec(wr)
+              } else Hx += Ex[0];
+              xx = Qx.keywordPatternRe.lastIndex, Ex = Qx.keywordPatternRe.exec(Dx)
             }
-            var mr;
-            or += wr.substring(rr), fr.addText(or)
+            var Kx;
+            Hx += Dx.substring(xx), wx.addText(Hx)
           }
 
-          function nr() {
-            null != Cr.subLanguage ? function() {
-              if ("" === wr) return;
-              let rr = null;
-              if ("string" === typeof Cr.subLanguage) {
-                if (!mr[Cr.subLanguage]) return void fr.addText(wr);
-                rr = Dr(Cr.subLanguage, wr, !0, Ar[Cr.subLanguage]), Ar[Cr.subLanguage] = rr._top
-              } else rr = pr(wr, Cr.subLanguage.length ? Cr.subLanguage : null);
-              Cr.relevance > 0 && (Or += rr.relevance), fr.__addSublanguage(rr._emitter, rr.language)
-            }() : gr(), wr = ""
+          function px() {
+            null != Qx.subLanguage ? function() {
+              if ("" === Dx) return;
+              let xx = null;
+              if ("string" === typeof Qx.subLanguage) {
+                if (!Kx[Qx.subLanguage]) return void wx.addText(Dx);
+                xx = dx(Qx.subLanguage, Dx, !0, nx[Qx.subLanguage]), nx[Qx.subLanguage] = xx._top
+              } else xx = Gx(Dx, Qx.subLanguage.length ? Qx.subLanguage : null);
+              Qx.relevance > 0 && (Fx += xx.relevance), wx.__addSublanguage(xx._emitter, xx.language)
+            }() : cx(), Dx = ""
           }
 
-          function Sr(rr, Wr) {
-            "" !== rr && (fr.startScope(Wr), fr.addText(rr), fr.endScope())
+          function hx(xx, Ex) {
+            "" !== xx && (wx.startScope(Ex), wx.addText(xx), wx.endScope())
           }
 
-          function Er(rr, Wr) {
-            let or = 1;
-            const mr = Wr.length - 1;
-            for (; or <= mr;) {
-              if (!rr._emit[or]) {
-                or++;
+          function Px(xx, Ex) {
+            let Hx = 1;
+            const Kx = Ex.length - 1;
+            for (; Hx <= Kx;) {
+              if (!xx._emit[Hx]) {
+                Hx++;
                 continue
               }
-              const mr = lr.classNameAliases[rr[or]] || rr[or],
-                xr = Wr[or];
-              mr ? Sr(xr, mr) : (wr = xr, gr(), wr = ""), or++
+              const Kx = Rx.classNameAliases[xx[Hx]] || xx[Hx],
+                rx = Ex[Hx];
+              Kx ? hx(rx, Kx) : (Dx = rx, cx(), Dx = ""), Hx++
             }
           }
 
-          function Br(rr, Wr) {
-            return rr.scope && "string" === typeof rr.scope && fr.openNode(lr.classNameAliases[rr.scope] || rr.scope), rr.beginScope && (rr.beginScope._wrap ? (Sr(wr, lr.classNameAliases[rr.beginScope._wrap] || rr.beginScope._wrap), wr = "") : rr.beginScope._multi && (Er(rr.beginScope, Wr), wr = "")), Cr = Object.create(rr, {
+          function Zx(xx, Ex) {
+            return xx.scope && "string" === typeof xx.scope && wx.openNode(Rx.classNameAliases[xx.scope] || xx.scope), xx.beginScope && (xx.beginScope._wrap ? (hx(Dx, Rx.classNameAliases[xx.beginScope._wrap] || xx.beginScope._wrap), Dx = "") : xx.beginScope._multi && (Px(xx.beginScope, Ex), Dx = "")), Qx = Object.create(xx, {
               parent: {
-                value: Cr
+                value: Qx
               }
-            }), Cr
+            }), Qx
           }
 
-          function Nr(rr, Wr, mr) {
-            let xr = function(rr, Wr) {
-              const or = rr && rr.exec(Wr);
-              return or && 0 === or.index
-            }(rr.endRe, mr);
-            if (xr) {
-              if (rr["on:end"]) {
-                const mr = new or(rr);
-                rr["on:end"](Wr, mr), mr.isMatchIgnored && (xr = !1)
+          function jx(xx, Ex, Kx) {
+            let rx = function(xx, Ex) {
+              const Hx = xx && xx.exec(Ex);
+              return Hx && 0 === Hx.index
+            }(xx.endRe, Kx);
+            if (rx) {
+              if (xx["on:end"]) {
+                const Kx = new Hx(xx);
+                xx["on:end"](Ex, Kx), Kx.isMatchIgnored && (rx = !1)
               }
-              if (xr) {
-                for (; rr.endsParent && rr.parent;) rr = rr.parent;
-                return rr
+              if (rx) {
+                for (; xx.endsParent && xx.parent;) xx = xx.parent;
+                return xx
               }
             }
-            if (rr.endsWithParent) return Nr(rr.parent, Wr, mr)
+            if (xx.endsWithParent) return jx(xx.parent, Ex, Kx)
           }
 
-          function Ur(rr) {
-            return 0 === Cr.matcher.regexIndex ? (wr += rr[0], 1) : (cr = !0, 0)
+          function Yx(xx) {
+            return 0 === Qx.matcher.regexIndex ? (Dx += xx[0], 1) : (gx = !0, 0)
           }
 
-          function zr(rr) {
-            const or = rr[0],
-              mr = Wr.substring(rr.index),
-              xr = Nr(Cr, rr, mr);
-            if (!xr) return gW;
-            const Vr = Cr;
-            Cr.endScope && Cr.endScope._wrap ? (nr(), Sr(or, Cr.endScope._wrap)) : Cr.endScope && Cr.endScope._multi ? (nr(), Er(Cr.endScope, rr)) : Vr.skip ? wr += or : (Vr.returnEnd || Vr.excludeEnd || (wr += or), nr(), Vr.excludeEnd && (wr = or));
+          function Sx(xx) {
+            const Hx = xx[0],
+              Kx = Ex.substring(xx.index),
+              rx = jx(Qx, xx, Kx);
+            if (!rx) return cE;
+            const vx = Qx;
+            Qx.endScope && Qx.endScope._wrap ? (px(), hx(Hx, Qx.endScope._wrap)) : Qx.endScope && Qx.endScope._multi ? (px(), Px(Qx.endScope, xx)) : vx.skip ? Dx += Hx : (vx.returnEnd || vx.excludeEnd || (Dx += Hx), px(), vx.excludeEnd && (Dx = Hx));
             do {
-              Cr.scope && fr.closeNode(), Cr.skip || Cr.subLanguage || (Or += Cr.relevance), Cr = Cr.parent
-            } while (Cr !== xr.parent);
-            return xr.starts && Br(xr.starts, rr), Vr.returnEnd ? 0 : or.length
+              Qx.scope && wx.closeNode(), Qx.skip || Qx.subLanguage || (Fx += Qx.relevance), Qx = Qx.parent
+            } while (Qx !== rx.parent);
+            return rx.starts && Zx(rx.starts, xx), vx.returnEnd ? 0 : Hx.length
           }
-          let Kr = {};
+          let ux = {};
 
-          function Lr(mr, Vr) {
-            const dr = Vr && Vr[0];
-            if (wr += mr, null == dr) return nr(), 0;
-            if ("vn" === Kr.type && "end" === Vr.type && Kr.index === Vr.index && "" === dr) {
-              if (wr += Wr.slice(Vr.index, Vr.index + 1), !Zr) {
-                const Wr = new Error(`0 width match regex (${rr})`);
-                throw Wr.languageName = rr, Wr.badRule = Kr.rule, Wr
+          function ax(Kx, vx) {
+            const ox = vx && vx[0];
+            if (Dx += Kx, null == ox) return px(), 0;
+            if ("Up" === ux.type && "end" === vx.type && ux.index === vx.index && "" === ox) {
+              if (Dx += Ex.slice(vx.index, vx.index + 1), !Bx) {
+                const Ex = new Error(`0 width match regex (${xx})`);
+                throw Ex.languageName = xx, Ex.badRule = ux.rule, Ex
               }
               return 1
             }
-            if (Kr = Vr, "vn" === Vr.type) return function(rr) {
-              const Wr = rr[0],
-                mr = rr.rule,
-                xr = new or(mr),
-                Vr = [mr.__beforeBegin, mr["on:begin"]];
-              for (const or of Vr)
-                if (or && (or(rr, xr), xr.isMatchIgnored)) return Ur(Wr);
-              return mr.skip ? wr += Wr : (mr.excludeBegin && (wr += Wr), nr(), mr.returnBegin || mr.excludeBegin || (wr = Wr)), Br(mr, rr), mr.returnBegin ? 0 : Wr.length
-            }(Vr);
-            if ("illegal" === Vr.type && !xr) {
-              const rr = new Error('Illegal lexeme "' + dr + '" for mode "' + (Cr.scope || "<unnamed>") + '"');
-              throw rr.mode = Cr, rr
+            if (ux = vx, "Up" === vx.type) return function(xx) {
+              const Ex = xx[0],
+                Kx = xx.rule,
+                rx = new Hx(Kx),
+                vx = [Kx.__beforeBegin, Kx["on:begin"]];
+              for (const Hx of vx)
+                if (Hx && (Hx(xx, rx), rx.isMatchIgnored)) return Yx(Ex);
+              return Kx.skip ? Dx += Ex : (Kx.excludeBegin && (Dx += Ex), px(), Kx.returnBegin || Kx.excludeBegin || (Dx = Ex)), Zx(Kx, xx), Kx.returnBegin ? 0 : Ex.length
+            }(vx);
+            if ("illegal" === vx.type && !rx) {
+              const xx = new Error('Illegal lexeme "' + ox + '" for mode "' + (Qx.scope || "<unnamed>") + '"');
+              throw xx.mode = Qx, xx
             }
-            if ("end" === Vr.type) {
-              const rr = zr(Vr);
-              if (rr !== gW) return rr
+            if ("end" === vx.type) {
+              const xx = Sx(vx);
+              if (xx !== cE) return xx
             }
-            if ("illegal" === Vr.type && "" === dr) return wr += "\n", 1;
-            if (hr > 1e5 && hr > 3 * Vr.index) {
+            if ("illegal" === vx.type && "" === ox) return Dx += "\n", 1;
+            if (qx > 1e5 && qx > 3 * vx.index) {
               throw new Error("potential infinite loop, way more iterations than matches")
             }
-            return wr += dr, dr.length
+            return Dx += ox, ox.length
           }
-          const lr = Qr(rr);
-          if (!lr) throw Pr(dr.replace("{}", rr)), new Error('Unknown language: "' + rr + '"');
-          const Fr = xW(lr);
-          let ar = "",
-            Cr = Vr || Fr;
-          const Ar = {},
-            fr = new Xr.__emitter(Xr);
+          const Rx = tx(xx);
+          if (!Rx) throw Cx(ox.replace("{}", xx)), new Error('Unknown language: "' + xx + '"');
+          const Ax = rE(Rx);
+          let bx = "",
+            Qx = vx || Ax;
+          const nx = {},
+            wx = new Tx.__emitter(Tx);
           ! function() {
-            const rr = [];
-            for (let Wr = Cr; Wr !== lr; Wr = Wr.parent) Wr.scope && rr.unshift(Wr.scope);
-            rr.forEach((rr => fr.openNode(rr)))
+            const xx = [];
+            for (let Ex = Qx; Ex !== Rx; Ex = Ex.parent) Ex.scope && xx.unshift(Ex.scope);
+            xx.forEach((xx => wx.openNode(xx)))
           }();
-          let wr = "",
-            Or = 0,
-            kr = 0,
-            hr = 0,
-            cr = !1;
+          let Dx = "",
+            Fx = 0,
+            Xx = 0,
+            qx = 0,
+            gx = !1;
           try {
-            if (lr.__emitTokens) lr.__emitTokens(Wr, fr);
+            if (Rx.__emitTokens) Rx.__emitTokens(Ex, wx);
             else {
-              for (Cr.matcher.considerAll();;) {
-                hr++, cr ? cr = !1 : Cr.matcher.considerAll(), Cr.matcher.lastIndex = kr;
-                const rr = Cr.matcher.exec(Wr);
-                if (!rr) break;
-                const or = Lr(Wr.substring(kr, rr.index), rr);
-                kr = rr.index + or
+              for (Qx.matcher.considerAll();;) {
+                qx++, gx ? gx = !1 : Qx.matcher.considerAll(), Qx.matcher.lastIndex = Xx;
+                const xx = Qx.matcher.exec(Ex);
+                if (!xx) break;
+                const Hx = ax(Ex.substring(Xx, xx.index), xx);
+                Xx = xx.index + Hx
               }
-              Lr(Wr.substring(kr))
+              ax(Ex.substring(Xx))
             }
-            return fr.finalize(), ar = fr.toHTML(), {
-              language: rr,
-              value: ar,
-              relevance: Or,
+            return wx.finalize(), bx = wx.toHTML(), {
+              language: xx,
+              value: bx,
+              relevance: Fx,
               illegal: !1,
-              _emitter: fr,
-              _top: Cr
+              _emitter: wx,
+              _top: Qx
             }
-          } catch (br) {
-            if (br.message && br.message.includes("Illegal")) return {
-              language: rr,
-              value: dW(Wr),
+          } catch (Vx) {
+            if (Vx.message && Vx.message.includes("Illegal")) return {
+              language: xx,
+              value: oE(Ex),
               illegal: !0,
               relevance: 0,
               _illegalBy: {
-                message: br.message,
-                index: kr,
-                context: Wr.slice(kr - 100, kr + 100),
-                mode: br.mode,
-                resultSoFar: ar
+                message: Vx.message,
+                index: Xx,
+                context: Ex.slice(Xx - 100, Xx + 100),
+                mode: Vx.mode,
+                resultSoFar: bx
               },
-              _emitter: fr
+              _emitter: wx
             };
-            if (Zr) return {
-              language: rr,
-              value: dW(Wr),
+            if (Bx) return {
+              language: xx,
+              value: oE(Ex),
               illegal: !1,
               relevance: 0,
-              errorRaised: br,
-              _emitter: fr,
-              _top: Cr
+              errorRaised: Vx,
+              _emitter: wx,
+              _top: Qx
             };
-            throw br
+            throw Vx
           }
         }
 
-        function pr(rr, Wr) {
-          Wr = Wr || Xr.languages || Object.keys(mr);
-          const or = function(rr) {
-              const Wr = {
-                value: dW(rr),
+        function Gx(xx, Ex) {
+          Ex = Ex || Tx.languages || Object.keys(Kx);
+          const Hx = function(xx) {
+              const Ex = {
+                value: oE(xx),
                 illegal: !1,
                 relevance: 0,
-                _top: Rr,
-                _emitter: new Xr.__emitter(Xr)
+                _top: fx,
+                _emitter: new Tx.__emitter(Tx)
               };
-              return Wr._emitter.addText(rr), Wr
-            }(rr),
-            xr = Wr.filter(Qr).filter(ar).map((Wr => Dr(Wr, rr, !1)));
-          xr.unshift(or);
-          const Vr = xr.sort(((rr, Wr) => {
-              if (rr.relevance !== Wr.relevance) return Wr.relevance - rr.relevance;
-              if (rr.language && Wr.language) {
-                if (Qr(rr.language).supersetOf === Wr.language) return 1;
-                if (Qr(Wr.language).supersetOf === rr.language) return -1
+              return Ex._emitter.addText(xx), Ex
+            }(xx),
+            rx = Ex.filter(tx).filter(bx).map((Ex => dx(Ex, xx, !1)));
+          rx.unshift(Hx);
+          const vx = rx.sort(((xx, Ex) => {
+              if (xx.relevance !== Ex.relevance) return Ex.relevance - xx.relevance;
+              if (xx.language && Ex.language) {
+                if (tx(xx.language).supersetOf === Ex.language) return 1;
+                if (tx(Ex.language).supersetOf === xx.language) return -1
               }
               return 0
             })),
-            [Zr, dr] = Vr,
-            gr = Zr;
-          return gr.secondBest = dr, gr
+            [Bx, ox] = vx,
+            cx = Bx;
+          return cx.secondBest = ox, cx
         }
 
-        function Kr(rr) {
-          let Wr = null;
-          const or = function(rr) {
-            let Wr = rr.className + " ";
-            Wr += rr.parentNode ? rr.parentNode.className : "";
-            const or = Xr.languageDetectRe.exec(Wr);
-            if (or) {
-              const Wr = Qr(or[1]);
-              return Wr || (jr(dr.replace("{}", or[1])), jr("Falling back to no-highlight mode for this block.", rr)), Wr ? or[1] : "no-highlight"
+        function ux(xx) {
+          let Ex = null;
+          const Hx = function(xx) {
+            let Ex = xx.className + " ";
+            Ex += xx.parentNode ? xx.parentNode.className : "";
+            const Hx = Tx.languageDetectRe.exec(Ex);
+            if (Hx) {
+              const Ex = tx(Hx[1]);
+              return Ex || (sx(ox.replace("{}", Hx[1])), sx("Falling back to no-highlight mode for this block.", xx)), Ex ? Hx[1] : "no-highlight"
             }
-            return Wr.split(/\s+/).find((rr => Ur(rr) || Qr(rr)))
-          }(rr);
-          if (Ur(or)) return;
-          if (Cr("before:highlightElement", {
-              el: rr,
-              language: or
-            }), rr.dataset.highlighted) return void console.log("Element previously highlighted. To highlight again, first unset `dataset.highlighted`.", rr);
-          if (rr.children.length > 0 && (Xr.ignoreUnescapedHTML || (console.warn("One of your code blocks includes unescaped HTML. This is a potentially serious security risk."), console.warn("https://github.com/highlightjs/highlight.js/wiki/security"), console.warn("The element with unescaped HTML:"), console.warn(rr)), Xr.throwUnescapedHTML)) {
-            throw new ZW("One of your code blocks includes unescaped HTML.", rr.innerHTML)
+            return Ex.split(/\s+/).find((xx => Yx(xx) || tx(xx)))
+          }(xx);
+          if (Yx(Hx)) return;
+          if (Qx("before:highlightElement", {
+              el: xx,
+              language: Hx
+            }), xx.dataset.highlighted) return void console.log("Element previously highlighted. To highlight again, first unset `dataset.highlighted`.", xx);
+          if (xx.children.length > 0 && (Tx.ignoreUnescapedHTML || (console.warn("One of your code blocks includes unescaped HTML. This is a potentially serious security risk."), console.warn("https://github.com/highlightjs/highlight.js/wiki/security"), console.warn("The element with unescaped HTML:"), console.warn(xx)), Tx.throwUnescapedHTML)) {
+            throw new BE("One of your code blocks includes unescaped HTML.", xx.innerHTML)
           }
-          Wr = rr;
-          const mr = Wr.textContent,
-            Vr = or ? zr(mr, {
-              language: or,
+          Ex = xx;
+          const Kx = Ex.textContent,
+            vx = Hx ? Sx(Kx, {
+              language: Hx,
               ignoreIllegals: !0
-            }) : pr(mr);
-          rr.innerHTML = Vr.value, rr.dataset.highlighted = "yes",
-            function(rr, Wr, or) {
-              const mr = Wr && xr[Wr] || or;
-              rr.classList.add("hljs"), rr.classList.add(`language-${mr}`)
-            }(rr, or, Vr.language), rr.result = {
-              language: Vr.language,
-              re: Vr.relevance,
-              relevance: Vr.relevance
-            }, Vr.secondBest && (rr.secondBest = {
-              language: Vr.secondBest.language,
-              relevance: Vr.secondBest.relevance
-            }), Cr("after:highlightElement", {
-              el: rr,
-              result: Vr,
-              text: mr
+            }) : Gx(Kx);
+          xx.innerHTML = vx.value, xx.dataset.highlighted = "yes",
+            function(xx, Ex, Hx) {
+              const Kx = Ex && rx[Ex] || Hx;
+              xx.classList.add("hljs"), xx.classList.add(`language-${Kx}`)
+            }(xx, Hx, vx.language), xx.result = {
+              language: vx.language,
+              re: vx.relevance,
+              relevance: vx.relevance
+            }, vx.secondBest && (xx.secondBest = {
+              language: vx.secondBest.language,
+              relevance: vx.secondBest.relevance
+            }), Qx("after:highlightElement", {
+              el: xx,
+              result: vx,
+              text: Kx
             })
         }
-        let Lr = !1;
+        let ax = !1;
 
-        function lr() {
-          if ("loading" === document.readyState) return Lr || window.addEventListener("DOMContentLoaded", (function() {
-            lr()
-          }), !1), void(Lr = !0);
-          document.querySelectorAll(Xr.cssSelector).forEach(Kr)
+        function Rx() {
+          if ("loading" === document.readyState) return ax || window.addEventListener("DOMContentLoaded", (function() {
+            Rx()
+          }), !1), void(ax = !0);
+          document.querySelectorAll(Tx.cssSelector).forEach(ux)
         }
 
-        function Qr(rr) {
-          return rr = (rr || "").toLowerCase(), mr[rr] || mr[xr[rr]]
+        function tx(xx) {
+          return xx = (xx || "").toLowerCase(), Kx[xx] || Kx[rx[xx]]
         }
 
-        function Fr(rr, Wr) {
+        function Ax(xx, Ex) {
           let {
-            languageName: or
-          } = Wr;
-          "string" === typeof rr && (rr = [rr]), rr.forEach((rr => {
-            xr[rr.toLowerCase()] = or
+            languageName: Hx
+          } = Ex;
+          "string" === typeof xx && (xx = [xx]), xx.forEach((xx => {
+            rx[xx.toLowerCase()] = Hx
           }))
         }
 
-        function ar(rr) {
-          const Wr = Qr(rr);
-          return Wr && !Wr.disableAutodetect
+        function bx(xx) {
+          const Ex = tx(xx);
+          return Ex && !Ex.disableAutodetect
         }
 
-        function Cr(rr, Wr) {
-          const or = rr;
-          Vr.forEach((function(rr) {
-            rr[or] && rr[or](Wr)
+        function Qx(xx, Ex) {
+          const Hx = xx;
+          vx.forEach((function(xx) {
+            xx[Hx] && xx[Hx](Ex)
           }))
         }
-        Object.assign(rr, {
-          highlight: zr,
-          highlightAuto: pr,
-          highlightAll: lr,
-          highlightElement: Kr,
-          highlightBlock: function(rr) {
-            return rW("10.7.0", "highlightBlock will be removed entirely in v12.0"), rW("10.7.0", "Please use highlightElement now."), Kr(rr)
+        Object.assign(xx, {
+          highlight: Sx,
+          highlightAuto: Gx,
+          highlightAll: Rx,
+          highlightElement: ux,
+          highlightBlock: function(xx) {
+            return xE("10.7.0", "highlightBlock will be removed entirely in v12.0"), xE("10.7.0", "Please use highlightElement now."), ux(xx)
           },
-          configure: function(rr) {
-            Xr = RW(Xr, rr)
+          configure: function(xx) {
+            Tx = fE(Tx, xx)
           },
           initHighlighting: () => {
-            lr(), rW("10.6.0", "initHighlighting() deprecated.  Use highlightAll() now.")
+            Rx(), xE("10.6.0", "initHighlighting() deprecated.  Use highlightAll() now.")
           },
           initHighlightingOnLoad: function() {
-            lr(), rW("10.6.0", "initHighlightingOnLoad() deprecated.  Use highlightAll() now.")
+            Rx(), xE("10.6.0", "initHighlightingOnLoad() deprecated.  Use highlightAll() now.")
           },
-          registerLanguage: function(Wr, or) {
-            let xr = null;
+          registerLanguage: function(Ex, Hx) {
+            let rx = null;
             try {
-              xr = or(rr)
-            } catch (Vr) {
-              if (Pr("Language definition for '{}' could not be registered.".replace("{}", Wr)), !Zr) throw Vr;
-              Pr(Vr), xr = Rr
+              rx = Hx(xx)
+            } catch (vx) {
+              if (Cx("Language definition for '{}' could not be registered.".replace("{}", Ex)), !Bx) throw vx;
+              Cx(vx), rx = fx
             }
-            xr.name || (xr.name = Wr), mr[Wr] = xr, xr.rawDefinition = or.bind(null, rr), xr.aliases && Fr(xr.aliases, {
-              languageName: Wr
+            rx.name || (rx.name = Ex), Kx[Ex] = rx, rx.rawDefinition = Hx.bind(null, xx), rx.aliases && Ax(rx.aliases, {
+              languageName: Ex
             })
           },
-          unregisterLanguage: function(rr) {
-            delete mr[rr];
-            for (const Wr of Object.keys(xr)) xr[Wr] === rr && delete xr[Wr]
+          unregisterLanguage: function(xx) {
+            delete Kx[xx];
+            for (const Ex of Object.keys(rx)) rx[Ex] === xx && delete rx[Ex]
           },
           listLanguages: function() {
-            return Object.keys(mr)
+            return Object.keys(Kx)
           },
-          getLanguage: Qr,
-          registerAliases: Fr,
-          autoDetection: ar,
-          inherit: RW,
-          addPlugin: function(rr) {
-            ! function(rr) {
-              rr["before:highlightBlock"] && !rr["before:highlightElement"] && (rr["before:highlightElement"] = Wr => {
-                rr["before:highlightBlock"](Object.assign({
-                  block: Wr.el
-                }, Wr))
-              }), rr["after:highlightBlock"] && !rr["after:highlightElement"] && (rr["after:highlightElement"] = Wr => {
-                rr["after:highlightBlock"](Object.assign({
-                  block: Wr.el
-                }, Wr))
+          getLanguage: tx,
+          registerAliases: Ax,
+          autoDetection: bx,
+          inherit: fE,
+          addPlugin: function(xx) {
+            ! function(xx) {
+              xx["before:highlightBlock"] && !xx["before:highlightElement"] && (xx["before:highlightElement"] = Ex => {
+                xx["before:highlightBlock"](Object.assign({
+                  block: Ex.el
+                }, Ex))
+              }), xx["after:highlightBlock"] && !xx["after:highlightElement"] && (xx["after:highlightElement"] = Ex => {
+                xx["after:highlightBlock"](Object.assign({
+                  block: Ex.el
+                }, Ex))
               })
-            }(rr), Vr.push(rr)
+            }(xx), vx.push(xx)
           },
-          removePlugin: function(rr) {
-            const Wr = Vr.indexOf(rr); - 1 !== Wr && Vr.splice(Wr, 1)
+          removePlugin: function(xx) {
+            const Ex = vx.indexOf(xx); - 1 !== Ex && vx.splice(Ex, 1)
           }
-        }), rr.debugMode = function() {
-          Zr = !1
-        }, rr.safeMode = function() {
-          Zr = !0
-        }, rr.versionString = "11.11.1", rr.regex = {
-          concat: Br,
-          lookahead: nr,
-          either: Nr,
-          optional: Er,
-          anyNumberOfTimes: Sr
+        }), xx.debugMode = function() {
+          Bx = !1
+        }, xx.safeMode = function() {
+          Bx = !0
+        }, xx.versionString = "11.11.1", xx.regex = {
+          concat: Zx,
+          lookahead: px,
+          either: jx,
+          optional: Px,
+          anyNumberOfTimes: hx
         };
-        for (const or in Ir) "object" === typeof Ir[or] && Wr(Ir[or]);
-        return Object.assign(rr, Ir), rr
+        for (const Hx in Ux) "object" === typeof Ux[Hx] && Ex(Ux[Hx]);
+        return Object.assign(xx, Ux), xx
       },
-      nW = XW({});
-    nW.newInstance = () => XW({}), rr.exports = nW, nW.HighlightJS = nW, nW.default = nW
+      pE = TE({});
+    pE.newInstance = () => TE({}), xx.exports = pE, pE.HighlightJS = pE, pE.default = pE
   },
-  6901: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => mr
+  7080: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      d: () => Kx
     });
-    const mr = or(6910)
+    const Kx = Hx(7085)
   },
-  6916: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => nr
+  7092: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => px
     });
-    const mr = "[A-Za-z$_][0-9A-Za-z$_]*",
-      xr = ["as", "in", "of", "if", "for", "while", "finally", "var", "new", "function", "do", "return", "void", "else", "break", "catch", "instanceof", "with", "throw", "case", "default", "try", "switch", "continue", "typeof", "delete", "let", "yield", "const", "class", "debugger", "async", "await", "static", "import", "from", "export", "extends", "using"],
-      Vr = ["true", "false", "null", "undefined", "NaN", "Infinity"],
-      Zr = ["Object", "Function", "Boolean", "Symbol", "Math", "Date", "Number", "BigInt", "String", "RegExp", "Array", "Float32Array", "Float64Array", "Int8Array", "Uint8Array", "Uint8ClampedArray", "Int16Array", "Int32Array", "Uint16Array", "Uint32Array", "BigInt64Array", "BigUint64Array", "Set", "Map", "WeakSet", "WeakMap", "ArrayBuffer", "SharedArrayBuffer", "Atomics", "DataView", "JSON", "Promise", "Generator", "GeneratorFunction", "AsyncFunction", "Reflect", "Proxy", "Intl", "WebAssembly"],
-      dr = ["Error", "EvalError", "InternalError", "RangeError", "ReferenceError", "SyntaxError", "TypeError", "URIError"],
-      Rr = ["setInterval", "setTimeout", "clearInterval", "clearTimeout", "require", "exports", "eval", "isFinite", "isNaN", "parseFloat", "parseInt", "decodeURI", "decodeURIComponent", "encodeURI", "encodeURIComponent", "escape", "unescape"],
-      gr = ["arguments", "this", "super", "console", "window", "document", "localStorage", "sessionStorage", "module", "global"],
-      Xr = [].concat(Rr, Zr, dr);
+    const Kx = "[A-Za-z$_][0-9A-Za-z$_]*",
+      rx = ["as", "in", "of", "if", "for", "while", "finally", "var", "new", "function", "do", "return", "void", "else", "break", "catch", "instanceof", "with", "throw", "case", "default", "try", "switch", "continue", "typeof", "delete", "let", "yield", "const", "class", "debugger", "async", "await", "static", "import", "from", "export", "extends", "using"],
+      vx = ["true", "false", "null", "undefined", "NaN", "Infinity"],
+      Bx = ["Object", "Function", "Boolean", "Symbol", "Math", "Date", "Number", "BigInt", "String", "RegExp", "Array", "Float32Array", "Float64Array", "Int8Array", "Uint8Array", "Uint8ClampedArray", "Int16Array", "Int32Array", "Uint16Array", "Uint32Array", "BigInt64Array", "BigUint64Array", "Set", "Map", "WeakSet", "WeakMap", "ArrayBuffer", "SharedArrayBuffer", "Atomics", "DataView", "JSON", "Promise", "Generator", "GeneratorFunction", "AsyncFunction", "Reflect", "Proxy", "Intl", "WebAssembly"],
+      ox = ["Error", "EvalError", "InternalError", "RangeError", "ReferenceError", "SyntaxError", "TypeError", "URIError"],
+      fx = ["setInterval", "setTimeout", "clearInterval", "clearTimeout", "require", "exports", "eval", "isFinite", "isNaN", "parseFloat", "parseInt", "decodeURI", "decodeURIComponent", "encodeURI", "encodeURIComponent", "escape", "unescape"],
+      cx = ["arguments", "this", "super", "console", "window", "document", "localStorage", "sessionStorage", "module", "global"],
+      Tx = [].concat(fx, Bx, ox);
 
-    function nr(rr) {
-      const Wr = rr.regex,
-        or = mr,
-        nr = "<>",
-        Sr = "</>",
-        Er = {
-          vn: /<[A-Za-z0-9\\._:-]+/,
+    function px(xx) {
+      const Ex = xx.regex,
+        Hx = Kx,
+        px = "<>",
+        hx = "</>",
+        Px = {
+          Up: /<[A-Za-z0-9\\._:-]+/,
           end: /\/[A-Za-z0-9\\._:-]+>|\/>/,
-          isTrulyOpeningTag: (rr, Wr) => {
-            const or = rr[0].length + rr.index,
-              mr = rr.input[or];
-            if ("<" === mr || "," === mr) return void Wr.ignoreMatch();
-            let xr;
-            ">" === mr && (((rr, Wr) => {
+          isTrulyOpeningTag: (xx, Ex) => {
+            const Hx = xx[0].length + xx.index,
+              Kx = xx.input[Hx];
+            if ("<" === Kx || "," === Kx) return void Ex.ignoreMatch();
+            let rx;
+            ">" === Kx && (((xx, Ex) => {
               let {
-                after: or
-              } = Wr;
-              const mr = "</" + rr[0].slice(1);
-              return -1 !== rr.input.indexOf(mr, or)
-            })(rr, {
-              after: or
-            }) || Wr.ignoreMatch());
-            const Vr = rr.input.substring(or);
-            ((xr = Vr.match(/^\s*=/)) || (xr = Vr.match(/^\s+extends\s+/)) && 0 === xr.index) && Wr.ignoreMatch()
+                after: Hx
+              } = Ex;
+              const Kx = "</" + xx[0].slice(1);
+              return -1 !== xx.input.indexOf(Kx, Hx)
+            })(xx, {
+              after: Hx
+            }) || Ex.ignoreMatch());
+            const vx = xx.input.substring(Hx);
+            ((rx = vx.match(/^\s*=/)) || (rx = vx.match(/^\s+extends\s+/)) && 0 === rx.index) && Ex.ignoreMatch()
           }
         },
-        Br = {
-          $pattern: mr,
-          keyword: xr,
-          literal: Vr,
-          built_in: Xr,
-          "variable.language": gr
+        Zx = {
+          $pattern: Kx,
+          keyword: rx,
+          literal: vx,
+          built_in: Tx,
+          "variable.language": cx
         },
-        Nr = "[0-9](_?[0-9])*",
-        Ur = `\\.(${Nr})`,
-        zr = "0|[1-9](_?[0-9])*|0[0-7]*[89][0-9]*",
-        Dr = {
+        jx = "[0-9](_?[0-9])*",
+        Yx = `\\.(${jx})`,
+        Sx = "0|[1-9](_?[0-9])*|0[0-7]*[89][0-9]*",
+        dx = {
           className: "number",
           variants: [{
-            vn: `(\\b(${zr})((${Ur})|\\.)?|(${Ur}))[eE][+-]?(${Nr})\\b`
+            Up: `(\\b(${Sx})((${Yx})|\\.)?|(${Yx}))[eE][+-]?(${jx})\\b`
           }, {
-            vn: `\\b(${zr})\\b((${Ur})\\b|\\.)?|(${Ur})\\b`
+            Up: `\\b(${Sx})\\b((${Yx})\\b|\\.)?|(${Yx})\\b`
           }, {
-            vn: "\\b(0|[1-9](_?[0-9])*)n\\b"
+            Up: "\\b(0|[1-9](_?[0-9])*)n\\b"
           }, {
-            vn: "\\b0[xX][0-9a-fA-F](_?[0-9a-fA-F])*n?\\b"
+            Up: "\\b0[xX][0-9a-fA-F](_?[0-9a-fA-F])*n?\\b"
           }, {
-            vn: "\\b0[bB][0-1](_?[0-1])*n?\\b"
+            Up: "\\b0[bB][0-1](_?[0-1])*n?\\b"
           }, {
-            vn: "\\b0[oO][0-7](_?[0-7])*n?\\b"
+            Up: "\\b0[oO][0-7](_?[0-7])*n?\\b"
           }, {
-            vn: "\\b0[0-7]+n?\\b"
+            Up: "\\b0[0-7]+n?\\b"
           }],
           relevance: 0
         },
-        pr = {
+        Gx = {
           className: "subst",
-          vn: "\\$\\{",
+          Up: "\\$\\{",
           end: "\\}",
-          keywords: Br,
+          keywords: Zx,
           contains: []
         },
-        Kr = {
-          vn: ".?html`",
+        ux = {
+          Up: ".?html`",
           end: "",
           starts: {
             end: "`",
             returnEnd: !1,
-            contains: [rr.BACKSLASH_ESCAPE, pr],
+            contains: [xx.BACKSLASH_ESCAPE, Gx],
             subLanguage: "xml"
           }
         },
-        Lr = {
-          vn: ".?css`",
+        ax = {
+          Up: ".?css`",
           end: "",
           starts: {
             end: "`",
             returnEnd: !1,
-            contains: [rr.BACKSLASH_ESCAPE, pr],
+            contains: [xx.BACKSLASH_ESCAPE, Gx],
             subLanguage: "css"
           }
         },
-        lr = {
-          vn: ".?gql`",
+        Rx = {
+          Up: ".?gql`",
           end: "",
           starts: {
             end: "`",
             returnEnd: !1,
-            contains: [rr.BACKSLASH_ESCAPE, pr],
+            contains: [xx.BACKSLASH_ESCAPE, Gx],
             subLanguage: "graphql"
           }
         },
-        Qr = {
+        tx = {
           className: "string",
-          vn: "`",
+          Up: "`",
           end: "`",
-          contains: [rr.BACKSLASH_ESCAPE, pr]
+          contains: [xx.BACKSLASH_ESCAPE, Gx]
         },
-        Fr = {
+        Ax = {
           className: "comment",
-          variants: [rr.COMMENT(/\/\*\*(?!\/)/, "\\*/", {
+          variants: [xx.COMMENT(/\/\*\*(?!\/)/, "\\*/", {
             relevance: 0,
             contains: [{
-              vn: "(?=@[A-Za-z]+)",
+              Up: "(?=@[A-Za-z]+)",
               relevance: 0,
               contains: [{
                 className: "doctag",
-                vn: "@[A-Za-z]+"
+                Up: "@[A-Za-z]+"
               }, {
                 className: "type",
-                vn: "\\{",
+                Up: "\\{",
                 end: "\\}",
                 excludeEnd: !0,
                 excludeBegin: !0,
                 relevance: 0
               }, {
                 className: "variable",
-                vn: or + "(?=\\s*(-)|$)",
+                Up: Hx + "(?=\\s*(-)|$)",
                 endsParent: !0,
                 relevance: 0
               }, {
-                vn: /(?=[^\n])\s/,
+                Up: /(?=[^\n])\s/,
                 relevance: 0
               }]
             }]
-          }), rr.C_BLOCK_COMMENT_MODE, rr.C_LINE_COMMENT_MODE]
+          }), xx.C_BLOCK_COMMENT_MODE, xx.C_LINE_COMMENT_MODE]
         },
-        ar = [rr.APOS_STRING_MODE, rr.QUOTE_STRING_MODE, Kr, Lr, lr, Qr, {
+        bx = [xx.APOS_STRING_MODE, xx.QUOTE_STRING_MODE, ux, ax, Rx, tx, {
           match: /\$\d+/
-        }, Dr];
-      pr.contains = ar.concat({
-        vn: /\{/,
+        }, dx];
+      Gx.contains = bx.concat({
+        Up: /\{/,
         end: /\}/,
-        keywords: Br,
-        contains: ["self"].concat(ar)
+        keywords: Zx,
+        contains: ["self"].concat(bx)
       });
-      const Cr = [].concat(Fr, pr.contains),
-        Ar = Cr.concat([{
-          vn: /(\s*)\(/,
+      const Qx = [].concat(Ax, Gx.contains),
+        nx = Qx.concat([{
+          Up: /(\s*)\(/,
           end: /\)/,
-          keywords: Br,
-          contains: ["self"].concat(Cr)
+          keywords: Zx,
+          contains: ["self"].concat(Qx)
         }]),
-        fr = {
+        wx = {
           className: "params",
-          vn: /(\s*)\(/,
+          Up: /(\s*)\(/,
           end: /\)/,
           excludeBegin: !0,
           excludeEnd: !0,
-          keywords: Br,
-          contains: Ar
+          keywords: Zx,
+          contains: nx
         },
-        wr = {
+        Dx = {
           variants: [{
-            match: [/class/, /\s+/, or, /\s+/, /extends/, /\s+/, Wr.concat(or, "(", Wr.concat(/\./, or), ")*")],
+            match: [/class/, /\s+/, Hx, /\s+/, /extends/, /\s+/, Ex.concat(Hx, "(", Ex.concat(/\./, Hx), ")*")],
             scope: {
               1: "keyword",
               3: "title.class",
@@ -1152,24 +1152,24 @@ export const modules = {
               7: "title.class.inherited"
             }
           }, {
-            match: [/class/, /\s+/, or],
+            match: [/class/, /\s+/, Hx],
             scope: {
               1: "keyword",
               3: "title.class"
             }
           }]
         },
-        Or = {
+        Fx = {
           relevance: 0,
-          match: Wr.either(/\bJSON/, /\b[A-Z][a-z]+([A-Z][a-z]*|\d)*/, /\b[A-Z]{2,}([A-Z][a-z]+|\d)+([A-Z][a-z]*)*/, /\b[A-Z]{2,}[a-z]+([A-Z][a-z]+|\d)*([A-Z][a-z]*)*/),
+          match: Ex.either(/\bJSON/, /\b[A-Z][a-z]+([A-Z][a-z]*|\d)*/, /\b[A-Z]{2,}([A-Z][a-z]+|\d)+([A-Z][a-z]*)*/, /\b[A-Z]{2,}[a-z]+([A-Z][a-z]+|\d)*([A-Z][a-z]*)*/),
           className: "title.class",
           keywords: {
-            _: [...Zr, ...dr]
+            _: [...Bx, ...ox]
           }
         },
-        kr = {
+        Xx = {
           variants: [{
-            match: [/function/, /\s+/, or, /(?=\s*\()/]
+            match: [/function/, /\s+/, Hx, /(?=\s*\()/]
           }, {
             match: [/function/, /\s*(?=\()/]
           }],
@@ -1178,53 +1178,53 @@ export const modules = {
             3: "title.function"
           },
           label: "func.def",
-          contains: [fr],
+          contains: [wx],
           illegal: /%/
         };
-      const hr = {
-        match: Wr.concat(/\b/, (cr = [...Rr, "super", "import"].map((rr => `${rr}\\s*\\(`)), Wr.concat("(?!", cr.join("|"), ")")), or, Wr.lookahead(/\s*\(/)),
+      const qx = {
+        match: Ex.concat(/\b/, (gx = [...fx, "super", "import"].map((xx => `${xx}\\s*\\(`)), Ex.concat("(?!", gx.join("|"), ")")), Hx, Ex.lookahead(/\s*\(/)),
         className: "title.function",
         relevance: 0
       };
-      var cr;
-      const br = {
-          vn: Wr.concat(/\./, Wr.lookahead(Wr.concat(or, /(?![0-9A-Za-z$_(])/))),
-          end: or,
+      var gx;
+      const Vx = {
+          Up: Ex.concat(/\./, Ex.lookahead(Ex.concat(Hx, /(?![0-9A-Za-z$_(])/))),
+          end: Hx,
           excludeBegin: !0,
           keywords: "prototype",
           className: "property",
           relevance: 0
         },
-        Gr = {
-          match: [/get|set/, /\s+/, or, /(?=\()/],
+        Ix = {
+          match: [/get|set/, /\s+/, Hx, /(?=\()/],
           className: {
             1: "keyword",
             3: "title.function"
           },
           contains: [{
-            vn: /\(\)/
-          }, fr]
+            Up: /\(\)/
+          }, wx]
         },
-        tr = "(\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)|" + rr.UNDERSCORE_IDENT_RE + ")\\s*=>",
-        er = {
-          match: [/const|var|let/, /\s+/, or, /\s*/, /=\s*/, /(async\s*)?/, Wr.lookahead(tr)],
+        lx = "(\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)|" + xx.UNDERSCORE_IDENT_RE + ")\\s*=>",
+        yx = {
+          match: [/const|var|let/, /\s+/, Hx, /\s*/, /=\s*/, /(async\s*)?/, Ex.lookahead(lx)],
           keywords: "async",
           className: {
             1: "keyword",
             3: "title.function"
           },
-          contains: [fr]
+          contains: [wx]
         };
       return {
         name: "JavaScript",
         aliases: ["js", "jsx", "mjs", "cjs"],
-        keywords: Br,
+        keywords: Zx,
         exports: {
-          PARAMS_CONTAINS: Ar,
-          CLASS_REFERENCE: Or
+          PARAMS_CONTAINS: nx,
+          CLASS_REFERENCE: Fx
         },
         illegal: /#(?![$_A-z])/,
-        contains: [rr.SHEBANG({
+        contains: [xx.SHEBANG({
           label: "shebang",
           binary: "node",
           relevance: 5
@@ -1232,265 +1232,265 @@ export const modules = {
           label: "use_strict",
           className: "meta",
           relevance: 10,
-          vn: /^\s*['"]use (strict|asm)['"]/
-        }, rr.APOS_STRING_MODE, rr.QUOTE_STRING_MODE, Kr, Lr, lr, Qr, Fr, {
+          Up: /^\s*['"]use (strict|asm)['"]/
+        }, xx.APOS_STRING_MODE, xx.QUOTE_STRING_MODE, ux, ax, Rx, tx, Ax, {
           match: /\$\d+/
-        }, Dr, Or, {
+        }, dx, Fx, {
           scope: "attr",
-          match: or + Wr.lookahead(":"),
+          match: Hx + Ex.lookahead(":"),
           relevance: 0
-        }, er, {
-          vn: "(" + rr.RE_STARTERS_RE + "|\\b(case|return|throw)\\b)\\s*",
+        }, yx, {
+          Up: "(" + xx.RE_STARTERS_RE + "|\\b(case|return|throw)\\b)\\s*",
           keywords: "return throw case",
           relevance: 0,
-          contains: [Fr, rr.REGEXP_MODE, {
+          contains: [Ax, xx.REGEXP_MODE, {
             className: "function",
-            vn: tr,
+            Up: lx,
             returnBegin: !0,
             end: "\\s*=>",
             contains: [{
               className: "params",
               variants: [{
-                vn: rr.UNDERSCORE_IDENT_RE,
+                Up: xx.UNDERSCORE_IDENT_RE,
                 relevance: 0
               }, {
                 className: null,
-                vn: /\(\s*\)/,
+                Up: /\(\s*\)/,
                 skip: !0
               }, {
-                vn: /(\s*)\(/,
+                Up: /(\s*)\(/,
                 end: /\)/,
                 excludeBegin: !0,
                 excludeEnd: !0,
-                keywords: Br,
-                contains: Ar
+                keywords: Zx,
+                contains: nx
               }]
             }]
           }, {
-            vn: /,/,
+            Up: /,/,
             relevance: 0
           }, {
             match: /\s+/,
             relevance: 0
           }, {
             variants: [{
-              vn: nr,
-              end: Sr
+              Up: px,
+              end: hx
             }, {
               match: /<[A-Za-z0-9\\._:-]+\s*\/>/
             }, {
-              vn: Er.vn,
-              "on:begin": Er.isTrulyOpeningTag,
-              end: Er.end
+              Up: Px.Up,
+              "on:begin": Px.isTrulyOpeningTag,
+              end: Px.end
             }],
             subLanguage: "xml",
             contains: [{
-              vn: Er.vn,
-              end: Er.end,
+              Up: Px.Up,
+              end: Px.end,
               skip: !0,
               contains: ["self"]
             }]
           }]
-        }, kr, {
+        }, Xx, {
           beginKeywords: "while if switch catch for"
         }, {
-          vn: "\\b(?!function)" + rr.UNDERSCORE_IDENT_RE + "\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)\\s*\\{",
+          Up: "\\b(?!function)" + xx.UNDERSCORE_IDENT_RE + "\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)\\s*\\{",
           returnBegin: !0,
           label: "func.def",
-          contains: [fr, rr.inherit(rr.TITLE_MODE, {
-            vn: or,
+          contains: [wx, xx.inherit(xx.TITLE_MODE, {
+            Up: Hx,
             className: "title.function"
           })]
         }, {
           match: /\.\.\./,
           relevance: 0
-        }, br, {
-          match: "\\$" + or,
+        }, Vx, {
+          match: "\\$" + Hx,
           relevance: 0
         }, {
           match: [/\bconstructor(?=\s*\()/],
           className: {
             1: "title.function"
           },
-          contains: [fr]
-        }, hr, {
+          contains: [wx]
+        }, qx, {
           relevance: 0,
           match: /\b[A-Z][A-Z_0-9]+\b/,
           className: "variable.constant"
-        }, wr, Gr, {
+        }, Dx, Ix, {
           match: /\$[(.]/
         }]
       }
     }
   },
-  6920: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Sr
+  7098: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      e: () => hx
     });
-    const mr = "[A-Za-z$_][0-9A-Za-z$_]*",
-      xr = ["as", "in", "of", "if", "for", "while", "finally", "var", "new", "function", "do", "return", "void", "else", "break", "catch", "instanceof", "with", "throw", "case", "default", "try", "switch", "continue", "typeof", "delete", "let", "yield", "const", "class", "debugger", "async", "await", "static", "import", "from", "export", "extends", "using"],
-      Vr = ["true", "false", "null", "undefined", "NaN", "Infinity"],
-      Zr = ["Object", "Function", "Boolean", "Symbol", "Math", "Date", "Number", "BigInt", "String", "RegExp", "Array", "Float32Array", "Float64Array", "Int8Array", "Uint8Array", "Uint8ClampedArray", "Int16Array", "Int32Array", "Uint16Array", "Uint32Array", "BigInt64Array", "BigUint64Array", "Set", "Map", "WeakSet", "WeakMap", "ArrayBuffer", "SharedArrayBuffer", "Atomics", "DataView", "JSON", "Promise", "Generator", "GeneratorFunction", "AsyncFunction", "Reflect", "Proxy", "Intl", "WebAssembly"],
-      dr = ["Error", "EvalError", "InternalError", "RangeError", "ReferenceError", "SyntaxError", "TypeError", "URIError"],
-      Rr = ["setInterval", "setTimeout", "clearInterval", "clearTimeout", "require", "exports", "eval", "isFinite", "isNaN", "parseFloat", "parseInt", "decodeURI", "decodeURIComponent", "encodeURI", "encodeURIComponent", "escape", "unescape"],
-      gr = ["arguments", "this", "super", "console", "window", "document", "localStorage", "sessionStorage", "module", "global"],
-      Xr = [].concat(Rr, Zr, dr);
+    const Kx = "[A-Za-z$_][0-9A-Za-z$_]*",
+      rx = ["as", "in", "of", "if", "for", "while", "finally", "var", "new", "function", "do", "return", "void", "else", "break", "catch", "instanceof", "with", "throw", "case", "default", "try", "switch", "continue", "typeof", "delete", "let", "yield", "const", "class", "debugger", "async", "await", "static", "import", "from", "export", "extends", "using"],
+      vx = ["true", "false", "null", "undefined", "NaN", "Infinity"],
+      Bx = ["Object", "Function", "Boolean", "Symbol", "Math", "Date", "Number", "BigInt", "String", "RegExp", "Array", "Float32Array", "Float64Array", "Int8Array", "Uint8Array", "Uint8ClampedArray", "Int16Array", "Int32Array", "Uint16Array", "Uint32Array", "BigInt64Array", "BigUint64Array", "Set", "Map", "WeakSet", "WeakMap", "ArrayBuffer", "SharedArrayBuffer", "Atomics", "DataView", "JSON", "Promise", "Generator", "GeneratorFunction", "AsyncFunction", "Reflect", "Proxy", "Intl", "WebAssembly"],
+      ox = ["Error", "EvalError", "InternalError", "RangeError", "ReferenceError", "SyntaxError", "TypeError", "URIError"],
+      fx = ["setInterval", "setTimeout", "clearInterval", "clearTimeout", "require", "exports", "eval", "isFinite", "isNaN", "parseFloat", "parseInt", "decodeURI", "decodeURIComponent", "encodeURI", "encodeURIComponent", "escape", "unescape"],
+      cx = ["arguments", "this", "super", "console", "window", "document", "localStorage", "sessionStorage", "module", "global"],
+      Tx = [].concat(fx, Bx, ox);
 
-    function nr(rr) {
-      const Wr = rr.regex,
-        or = mr,
-        nr = "<>",
-        Sr = "</>",
-        Er = {
-          vn: /<[A-Za-z0-9\\._:-]+/,
+    function px(xx) {
+      const Ex = xx.regex,
+        Hx = Kx,
+        px = "<>",
+        hx = "</>",
+        Px = {
+          Up: /<[A-Za-z0-9\\._:-]+/,
           end: /\/[A-Za-z0-9\\._:-]+>|\/>/,
-          isTrulyOpeningTag: (rr, Wr) => {
-            const or = rr[0].length + rr.index,
-              mr = rr.input[or];
-            if ("<" === mr || "," === mr) return void Wr.ignoreMatch();
-            let xr;
-            ">" === mr && (((rr, Wr) => {
+          isTrulyOpeningTag: (xx, Ex) => {
+            const Hx = xx[0].length + xx.index,
+              Kx = xx.input[Hx];
+            if ("<" === Kx || "," === Kx) return void Ex.ignoreMatch();
+            let rx;
+            ">" === Kx && (((xx, Ex) => {
               let {
-                after: or
-              } = Wr;
-              const mr = "</" + rr[0].slice(1);
-              return -1 !== rr.input.indexOf(mr, or)
-            })(rr, {
-              after: or
-            }) || Wr.ignoreMatch());
-            const Vr = rr.input.substring(or);
-            ((xr = Vr.match(/^\s*=/)) || (xr = Vr.match(/^\s+extends\s+/)) && 0 === xr.index) && Wr.ignoreMatch()
+                after: Hx
+              } = Ex;
+              const Kx = "</" + xx[0].slice(1);
+              return -1 !== xx.input.indexOf(Kx, Hx)
+            })(xx, {
+              after: Hx
+            }) || Ex.ignoreMatch());
+            const vx = xx.input.substring(Hx);
+            ((rx = vx.match(/^\s*=/)) || (rx = vx.match(/^\s+extends\s+/)) && 0 === rx.index) && Ex.ignoreMatch()
           }
         },
-        Br = {
-          $pattern: mr,
-          keyword: xr,
-          literal: Vr,
-          built_in: Xr,
-          "variable.language": gr
+        Zx = {
+          $pattern: Kx,
+          keyword: rx,
+          literal: vx,
+          built_in: Tx,
+          "variable.language": cx
         },
-        Nr = "[0-9](_?[0-9])*",
-        Ur = `\\.(${Nr})`,
-        zr = "0|[1-9](_?[0-9])*|0[0-7]*[89][0-9]*",
-        Dr = {
+        jx = "[0-9](_?[0-9])*",
+        Yx = `\\.(${jx})`,
+        Sx = "0|[1-9](_?[0-9])*|0[0-7]*[89][0-9]*",
+        dx = {
           className: "number",
           variants: [{
-            vn: `(\\b(${zr})((${Ur})|\\.)?|(${Ur}))[eE][+-]?(${Nr})\\b`
+            Up: `(\\b(${Sx})((${Yx})|\\.)?|(${Yx}))[eE][+-]?(${jx})\\b`
           }, {
-            vn: `\\b(${zr})\\b((${Ur})\\b|\\.)?|(${Ur})\\b`
+            Up: `\\b(${Sx})\\b((${Yx})\\b|\\.)?|(${Yx})\\b`
           }, {
-            vn: "\\b(0|[1-9](_?[0-9])*)n\\b"
+            Up: "\\b(0|[1-9](_?[0-9])*)n\\b"
           }, {
-            vn: "\\b0[xX][0-9a-fA-F](_?[0-9a-fA-F])*n?\\b"
+            Up: "\\b0[xX][0-9a-fA-F](_?[0-9a-fA-F])*n?\\b"
           }, {
-            vn: "\\b0[bB][0-1](_?[0-1])*n?\\b"
+            Up: "\\b0[bB][0-1](_?[0-1])*n?\\b"
           }, {
-            vn: "\\b0[oO][0-7](_?[0-7])*n?\\b"
+            Up: "\\b0[oO][0-7](_?[0-7])*n?\\b"
           }, {
-            vn: "\\b0[0-7]+n?\\b"
+            Up: "\\b0[0-7]+n?\\b"
           }],
           relevance: 0
         },
-        pr = {
+        Gx = {
           className: "subst",
-          vn: "\\$\\{",
+          Up: "\\$\\{",
           end: "\\}",
-          keywords: Br,
+          keywords: Zx,
           contains: []
         },
-        Kr = {
-          vn: ".?html`",
+        ux = {
+          Up: ".?html`",
           end: "",
           starts: {
             end: "`",
             returnEnd: !1,
-            contains: [rr.BACKSLASH_ESCAPE, pr],
+            contains: [xx.BACKSLASH_ESCAPE, Gx],
             subLanguage: "xml"
           }
         },
-        Lr = {
-          vn: ".?css`",
+        ax = {
+          Up: ".?css`",
           end: "",
           starts: {
             end: "`",
             returnEnd: !1,
-            contains: [rr.BACKSLASH_ESCAPE, pr],
+            contains: [xx.BACKSLASH_ESCAPE, Gx],
             subLanguage: "css"
           }
         },
-        lr = {
-          vn: ".?gql`",
+        Rx = {
+          Up: ".?gql`",
           end: "",
           starts: {
             end: "`",
             returnEnd: !1,
-            contains: [rr.BACKSLASH_ESCAPE, pr],
+            contains: [xx.BACKSLASH_ESCAPE, Gx],
             subLanguage: "graphql"
           }
         },
-        Qr = {
+        tx = {
           className: "string",
-          vn: "`",
+          Up: "`",
           end: "`",
-          contains: [rr.BACKSLASH_ESCAPE, pr]
+          contains: [xx.BACKSLASH_ESCAPE, Gx]
         },
-        Fr = {
+        Ax = {
           className: "comment",
-          variants: [rr.COMMENT(/\/\*\*(?!\/)/, "\\*/", {
+          variants: [xx.COMMENT(/\/\*\*(?!\/)/, "\\*/", {
             relevance: 0,
             contains: [{
-              vn: "(?=@[A-Za-z]+)",
+              Up: "(?=@[A-Za-z]+)",
               relevance: 0,
               contains: [{
                 className: "doctag",
-                vn: "@[A-Za-z]+"
+                Up: "@[A-Za-z]+"
               }, {
                 className: "type",
-                vn: "\\{",
+                Up: "\\{",
                 end: "\\}",
                 excludeEnd: !0,
                 excludeBegin: !0,
                 relevance: 0
               }, {
                 className: "variable",
-                vn: or + "(?=\\s*(-)|$)",
+                Up: Hx + "(?=\\s*(-)|$)",
                 endsParent: !0,
                 relevance: 0
               }, {
-                vn: /(?=[^\n])\s/,
+                Up: /(?=[^\n])\s/,
                 relevance: 0
               }]
             }]
-          }), rr.C_BLOCK_COMMENT_MODE, rr.C_LINE_COMMENT_MODE]
+          }), xx.C_BLOCK_COMMENT_MODE, xx.C_LINE_COMMENT_MODE]
         },
-        ar = [rr.APOS_STRING_MODE, rr.QUOTE_STRING_MODE, Kr, Lr, lr, Qr, {
+        bx = [xx.APOS_STRING_MODE, xx.QUOTE_STRING_MODE, ux, ax, Rx, tx, {
           match: /\$\d+/
-        }, Dr];
-      pr.contains = ar.concat({
-        vn: /\{/,
+        }, dx];
+      Gx.contains = bx.concat({
+        Up: /\{/,
         end: /\}/,
-        keywords: Br,
-        contains: ["self"].concat(ar)
+        keywords: Zx,
+        contains: ["self"].concat(bx)
       });
-      const Cr = [].concat(Fr, pr.contains),
-        Ar = Cr.concat([{
-          vn: /(\s*)\(/,
+      const Qx = [].concat(Ax, Gx.contains),
+        nx = Qx.concat([{
+          Up: /(\s*)\(/,
           end: /\)/,
-          keywords: Br,
-          contains: ["self"].concat(Cr)
+          keywords: Zx,
+          contains: ["self"].concat(Qx)
         }]),
-        fr = {
+        wx = {
           className: "params",
-          vn: /(\s*)\(/,
+          Up: /(\s*)\(/,
           end: /\)/,
           excludeBegin: !0,
           excludeEnd: !0,
-          keywords: Br,
-          contains: Ar
+          keywords: Zx,
+          contains: nx
         },
-        wr = {
+        Dx = {
           variants: [{
-            match: [/class/, /\s+/, or, /\s+/, /extends/, /\s+/, Wr.concat(or, "(", Wr.concat(/\./, or), ")*")],
+            match: [/class/, /\s+/, Hx, /\s+/, /extends/, /\s+/, Ex.concat(Hx, "(", Ex.concat(/\./, Hx), ")*")],
             scope: {
               1: "keyword",
               3: "title.class",
@@ -1498,24 +1498,24 @@ export const modules = {
               7: "title.class.inherited"
             }
           }, {
-            match: [/class/, /\s+/, or],
+            match: [/class/, /\s+/, Hx],
             scope: {
               1: "keyword",
               3: "title.class"
             }
           }]
         },
-        Or = {
+        Fx = {
           relevance: 0,
-          match: Wr.either(/\bJSON/, /\b[A-Z][a-z]+([A-Z][a-z]*|\d)*/, /\b[A-Z]{2,}([A-Z][a-z]+|\d)+([A-Z][a-z]*)*/, /\b[A-Z]{2,}[a-z]+([A-Z][a-z]+|\d)*([A-Z][a-z]*)*/),
+          match: Ex.either(/\bJSON/, /\b[A-Z][a-z]+([A-Z][a-z]*|\d)*/, /\b[A-Z]{2,}([A-Z][a-z]+|\d)+([A-Z][a-z]*)*/, /\b[A-Z]{2,}[a-z]+([A-Z][a-z]+|\d)*([A-Z][a-z]*)*/),
           className: "title.class",
           keywords: {
-            _: [...Zr, ...dr]
+            _: [...Bx, ...ox]
           }
         },
-        kr = {
+        Xx = {
           variants: [{
-            match: [/function/, /\s+/, or, /(?=\s*\()/]
+            match: [/function/, /\s+/, Hx, /(?=\s*\()/]
           }, {
             match: [/function/, /\s*(?=\()/]
           }],
@@ -1524,53 +1524,53 @@ export const modules = {
             3: "title.function"
           },
           label: "func.def",
-          contains: [fr],
+          contains: [wx],
           illegal: /%/
         };
-      const hr = {
-        match: Wr.concat(/\b/, (cr = [...Rr, "super", "import"].map((rr => `${rr}\\s*\\(`)), Wr.concat("(?!", cr.join("|"), ")")), or, Wr.lookahead(/\s*\(/)),
+      const qx = {
+        match: Ex.concat(/\b/, (gx = [...fx, "super", "import"].map((xx => `${xx}\\s*\\(`)), Ex.concat("(?!", gx.join("|"), ")")), Hx, Ex.lookahead(/\s*\(/)),
         className: "title.function",
         relevance: 0
       };
-      var cr;
-      const br = {
-          vn: Wr.concat(/\./, Wr.lookahead(Wr.concat(or, /(?![0-9A-Za-z$_(])/))),
-          end: or,
+      var gx;
+      const Vx = {
+          Up: Ex.concat(/\./, Ex.lookahead(Ex.concat(Hx, /(?![0-9A-Za-z$_(])/))),
+          end: Hx,
           excludeBegin: !0,
           keywords: "prototype",
           className: "property",
           relevance: 0
         },
-        Gr = {
-          match: [/get|set/, /\s+/, or, /(?=\()/],
+        Ix = {
+          match: [/get|set/, /\s+/, Hx, /(?=\()/],
           className: {
             1: "keyword",
             3: "title.function"
           },
           contains: [{
-            vn: /\(\)/
-          }, fr]
+            Up: /\(\)/
+          }, wx]
         },
-        tr = "(\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)|" + rr.UNDERSCORE_IDENT_RE + ")\\s*=>",
-        er = {
-          match: [/const|var|let/, /\s+/, or, /\s*/, /=\s*/, /(async\s*)?/, Wr.lookahead(tr)],
+        lx = "(\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)|" + xx.UNDERSCORE_IDENT_RE + ")\\s*=>",
+        yx = {
+          match: [/const|var|let/, /\s+/, Hx, /\s*/, /=\s*/, /(async\s*)?/, Ex.lookahead(lx)],
           keywords: "async",
           className: {
             1: "keyword",
             3: "title.function"
           },
-          contains: [fr]
+          contains: [wx]
         };
       return {
         name: "JavaScript",
         aliases: ["js", "jsx", "mjs", "cjs"],
-        keywords: Br,
+        keywords: Zx,
         exports: {
-          PARAMS_CONTAINS: Ar,
-          CLASS_REFERENCE: Or
+          PARAMS_CONTAINS: nx,
+          CLASS_REFERENCE: Fx
         },
         illegal: /#(?![$_A-z])/,
-        contains: [rr.SHEBANG({
+        contains: [xx.SHEBANG({
           label: "shebang",
           binary: "node",
           relevance: 5
@@ -1578,151 +1578,151 @@ export const modules = {
           label: "use_strict",
           className: "meta",
           relevance: 10,
-          vn: /^\s*['"]use (strict|asm)['"]/
-        }, rr.APOS_STRING_MODE, rr.QUOTE_STRING_MODE, Kr, Lr, lr, Qr, Fr, {
+          Up: /^\s*['"]use (strict|asm)['"]/
+        }, xx.APOS_STRING_MODE, xx.QUOTE_STRING_MODE, ux, ax, Rx, tx, Ax, {
           match: /\$\d+/
-        }, Dr, Or, {
+        }, dx, Fx, {
           scope: "attr",
-          match: or + Wr.lookahead(":"),
+          match: Hx + Ex.lookahead(":"),
           relevance: 0
-        }, er, {
-          vn: "(" + rr.RE_STARTERS_RE + "|\\b(case|return|throw)\\b)\\s*",
+        }, yx, {
+          Up: "(" + xx.RE_STARTERS_RE + "|\\b(case|return|throw)\\b)\\s*",
           keywords: "return throw case",
           relevance: 0,
-          contains: [Fr, rr.REGEXP_MODE, {
+          contains: [Ax, xx.REGEXP_MODE, {
             className: "function",
-            vn: tr,
+            Up: lx,
             returnBegin: !0,
             end: "\\s*=>",
             contains: [{
               className: "params",
               variants: [{
-                vn: rr.UNDERSCORE_IDENT_RE,
+                Up: xx.UNDERSCORE_IDENT_RE,
                 relevance: 0
               }, {
                 className: null,
-                vn: /\(\s*\)/,
+                Up: /\(\s*\)/,
                 skip: !0
               }, {
-                vn: /(\s*)\(/,
+                Up: /(\s*)\(/,
                 end: /\)/,
                 excludeBegin: !0,
                 excludeEnd: !0,
-                keywords: Br,
-                contains: Ar
+                keywords: Zx,
+                contains: nx
               }]
             }]
           }, {
-            vn: /,/,
+            Up: /,/,
             relevance: 0
           }, {
             match: /\s+/,
             relevance: 0
           }, {
             variants: [{
-              vn: nr,
-              end: Sr
+              Up: px,
+              end: hx
             }, {
               match: /<[A-Za-z0-9\\._:-]+\s*\/>/
             }, {
-              vn: Er.vn,
-              "on:begin": Er.isTrulyOpeningTag,
-              end: Er.end
+              Up: Px.Up,
+              "on:begin": Px.isTrulyOpeningTag,
+              end: Px.end
             }],
             subLanguage: "xml",
             contains: [{
-              vn: Er.vn,
-              end: Er.end,
+              Up: Px.Up,
+              end: Px.end,
               skip: !0,
               contains: ["self"]
             }]
           }]
-        }, kr, {
+        }, Xx, {
           beginKeywords: "while if switch catch for"
         }, {
-          vn: "\\b(?!function)" + rr.UNDERSCORE_IDENT_RE + "\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)\\s*\\{",
+          Up: "\\b(?!function)" + xx.UNDERSCORE_IDENT_RE + "\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)\\s*\\{",
           returnBegin: !0,
           label: "func.def",
-          contains: [fr, rr.inherit(rr.TITLE_MODE, {
-            vn: or,
+          contains: [wx, xx.inherit(xx.TITLE_MODE, {
+            Up: Hx,
             className: "title.function"
           })]
         }, {
           match: /\.\.\./,
           relevance: 0
-        }, br, {
-          match: "\\$" + or,
+        }, Vx, {
+          match: "\\$" + Hx,
           relevance: 0
         }, {
           match: [/\bconstructor(?=\s*\()/],
           className: {
             1: "title.function"
           },
-          contains: [fr]
-        }, hr, {
+          contains: [wx]
+        }, qx, {
           relevance: 0,
           match: /\b[A-Z][A-Z_0-9]+\b/,
           className: "variable.constant"
-        }, wr, Gr, {
+        }, Dx, Ix, {
           match: /\$[(.]/
         }]
       }
     }
 
-    function Sr(rr) {
-      const Wr = rr.regex,
-        or = nr(rr),
-        Zr = mr,
-        dr = ["any", "void", "number", "boolean", "string", "object", "never", "symbol", "bigint", "unknown"],
-        Rr = {
-          vn: [/namespace/, /\s+/, rr.IDENT_RE],
+    function hx(xx) {
+      const Ex = xx.regex,
+        Hx = px(xx),
+        Bx = Kx,
+        ox = ["any", "void", "number", "boolean", "string", "object", "never", "symbol", "bigint", "unknown"],
+        fx = {
+          Up: [/namespace/, /\s+/, xx.IDENT_RE],
           beginScope: {
             1: "keyword",
             3: "title.class"
           }
         },
-        Sr = {
+        hx = {
           beginKeywords: "interface",
           end: /\{/,
           excludeEnd: !0,
           keywords: {
             keyword: "interface extends",
-            built_in: dr
+            built_in: ox
           },
-          contains: [or.exports.CLASS_REFERENCE]
+          contains: [Hx.exports.CLASS_REFERENCE]
         },
-        Er = {
-          $pattern: mr,
-          keyword: xr.concat(["type", "interface", "public", "private", "protected", "implements", "declare", "abstract", "readonly", "enum", "override", "satisfies"]),
-          literal: Vr,
-          built_in: Xr.concat(dr),
-          "variable.language": gr
+        Px = {
+          $pattern: Kx,
+          keyword: rx.concat(["type", "interface", "public", "private", "protected", "implements", "declare", "abstract", "readonly", "enum", "override", "satisfies"]),
+          literal: vx,
+          built_in: Tx.concat(ox),
+          "variable.language": cx
         },
-        Br = {
+        Zx = {
           className: "meta",
-          vn: "@" + Zr
+          Up: "@" + Bx
         },
-        Nr = (rr, Wr, or) => {
-          const mr = rr.contains.findIndex((rr => rr.label === Wr));
-          if (-1 === mr) throw new Error("can not find mode to replace");
-          rr.contains.splice(mr, 1, or)
+        jx = (xx, Ex, Hx) => {
+          const Kx = xx.contains.findIndex((xx => xx.label === Ex));
+          if (-1 === Kx) throw new Error("can not find mode to replace");
+          xx.contains.splice(Kx, 1, Hx)
         };
-      Object.assign(or.keywords, Er), or.exports.PARAMS_CONTAINS.push(Br);
-      const Ur = or.contains.find((rr => "attr" === rr.scope)),
-        zr = Object.assign({}, Ur, {
-          match: Wr.concat(Zr, Wr.lookahead(/\s*\?:/))
+      Object.assign(Hx.keywords, Px), Hx.exports.PARAMS_CONTAINS.push(Zx);
+      const Yx = Hx.contains.find((xx => "attr" === xx.scope)),
+        Sx = Object.assign({}, Yx, {
+          match: Ex.concat(Bx, Ex.lookahead(/\s*\?:/))
         });
-      or.exports.PARAMS_CONTAINS.push([or.exports.CLASS_REFERENCE, Ur, zr]), or.contains = or.contains.concat([Br, Rr, Sr, zr]), Nr(or, "shebang", rr.SHEBANG()), Nr(or, "use_strict", {
+      Hx.exports.PARAMS_CONTAINS.push([Hx.exports.CLASS_REFERENCE, Yx, Sx]), Hx.contains = Hx.contains.concat([Zx, fx, hx, Sx]), jx(Hx, "shebang", xx.SHEBANG()), jx(Hx, "use_strict", {
         className: "meta",
         relevance: 10,
-        vn: /^\s*['"]use strict['"]/
+        Up: /^\s*['"]use strict['"]/
       });
-      return or.contains.find((rr => "func.def" === rr.label)).relevance = 0, Object.assign(or, {
+      return Hx.contains.find((xx => "func.def" === xx.label)).relevance = 0, Object.assign(Hx, {
         name: "TypeScript",
         aliases: ["ts", "tsx", "mts", "cts"]
-      }), or
+      }), Hx
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const xx in modules) Object.freeze(modules[xx]);

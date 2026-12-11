@@ -1,662 +1,459 @@
 export const id = 259;
 export const ids = [259];
 export const modules = {
-  40074: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      default: () => oW
+  37471: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => vx
     });
-    var mr = or(68);
-    const xr = "newPlayerDeal",
-      Vr = 36e5,
-      Zr = [4, 12, 20, 20, 30];
-    const dr = 12 * Vr;
+    var Kx = Hx(6418),
+      rx = Hx(6404);
 
-    function Rr(rr) {
-      return rr - dr
-    }
-
-    function gr(rr, Wr, or) {
-      const mr = Rr(or);
-      return Wr >= mr && Wr < or && (null === rr.lastShownAt || rr.lastShownAt < mr)
-    }
-
-    function Xr(rr, Wr) {
-      const {
-        arrival: or,
-        now: mr,
-        endsAt: xr,
-        playedOnDevice: dr
-      } = Wr;
-      return !(mr >= xr || !dr) && (!(!gr(rr, mr, xr) && 0 !== rr.shownCount && null !== rr.lastShownAt) || "open" === or && mr - rr.lastShownAt >= (Rr = rr.shownCount, Zr[Math.min(Math.max(Rr, 1), Zr.length) - 1] * Vr));
-      var Rr
-    }
-    var nr = or(412),
-      Sr = or(1776),
-      Er = or(20),
-      Br = or(2406),
-      Nr = or(4362),
-      Ur = or(4369),
-      zr = or(2341),
-      Dr = or(1343),
-      pr = or(1270);
-    var Kr = or(1604),
-      Lr = or(37),
-      lr = or(1135),
-      Qr = or(4173),
-      Fr = or(1613),
-      ar = or(4181),
-      Cr = or(2865),
-      Ar = or(1267),
-      fr = or(6075),
-      wr = or(4236),
-      Or = or(4241),
-      kr = or(1329),
-      hr = or(1733),
-      cr = or(4596),
-      br = or(37495),
-      Gr = or(4250),
-      tr = or(37506),
-      er = or(1425);
-
-    function Ir(rr) {
+    function vx(xx) {
       let {
-        shownView: Wr,
-        close: or,
-        shownAt: xr
-      } = rr;
-      const {
-        t: Vr
-      } = (0, kr.v)(), Zr = (0, wr.M)(), {
-        purchaseUnderWay: dr,
-        notice: Rr,
-        needsLogin: gr,
-        buyPack: Xr
-      } = (0, tr.e)("popup", (() => {
-        or(!1)
-      })), nr = null === Zr;
-      (0, mr.useEffect)((() => {
-        nr && or(!1)
-      }), [nr, or]);
-      const Sr = null !== Zr && void 0 !== Zr ? Zr : Wr;
-      (0, mr.useLayoutEffect)((() => {
-        xr.current = performance.now()
-      }), [xr]);
-      const Er = rr => {
-        (0, Gr.i)(xr.current, performance.now()) || rr()
-      };
-      return (0, er.jsxs)("div", {
-        className: "NewPlayerDealPopup",
-        children: [(0, er.jsx)("div", {
-          className: "NewPlayerDealPopupTitle",
-          children: Vr("newPlayerDeal:title")
-        }), (0, er.jsx)("div", {
-          className: "NewPlayerDealPopupSub",
-          children: Vr("newPlayerDeal:samePrice")
-        }), (0, er.jsx)(br.e, {
-          className: "NewPlayerDealClockBig",
-          endsAt: Sr.endsAt,
-          children: (0, er.jsx)("span", {
-            className: "NewPlayerDealClockLimit",
-            children: Vr("newPlayerDeal:limit")
+        children: Ex,
+        showing: Hx,
+        globallyUniqueKey: vx,
+        alwaysMountChildren: Bx = !1,
+        doGameplayStartStopOnShow: ox = !0,
+        keepsMovement: fx = !1
+      } = xx;
+      return (0, rx.b)(!0, Hx, vx, fx), (0, Kx.e)(ox, Hx), Hx || Bx ? Ex : null
+    }
+  },
+  37679: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      B: () => bx,
+      c: () => dx,
+      f: () => Sx,
+      g: () => jx,
+      h: () => Yx,
+      j: () => fx,
+      m: () => cx,
+      o: () => Tx,
+      q: () => px,
+      t: () => Gx,
+      u: () => ux,
+      v: () => ax,
+      z: () => hx
+    });
+    var Kx = Hx(76),
+      rx = Hx(4629),
+      vx = Hx(4149),
+      Bx = Hx(30),
+      ox = Hx(6116);
+    const fx = 8,
+      cx = "InGameHeaderContainer",
+      Tx = "TopRightElements",
+      px = "TopRightAlerts";
+
+    function hx(xx) {
+      const [Ex] = (0, rx.d)(), [Hx, vx] = (0, Kx.useState)(!1);
+      return (0, Kx.useLayoutEffect)((() => {
+        if (!xx) return;
+        const Ex = document.querySelector(`.${cx}`),
+          Hx = document.querySelector(`.${Tx}`),
+          Kx = () => {
+            const Kx = xx.getBoundingClientRect(),
+              rx = Ex ? Ex.getBoundingClientRect().right : 0,
+              Bx = Hx ? Hx.getBoundingClientRect().left : window.innerWidth,
+              ox = Kx.left < rx + fx,
+              cx = Kx.right > Bx - fx;
+            vx(ox || cx)
+          };
+        Kx();
+        const rx = new ResizeObserver(Kx);
+        return rx.observe(xx), Ex && rx.observe(Ex), Hx && rx.observe(Hx), () => {
+          rx.disconnect()
+        }
+      }), [xx, Ex]), Hx
+    }
+    const Px = `.InGameUi .${cx}`,
+      Zx = [Px, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      jx = `.InGameUi .${Tx}`,
+      Yx = `${jx} .${ox.d}`,
+      Sx = "cornerPushed",
+      dx = 1e3;
+
+    function Gx(xx, Ex, Hx) {
+      for (const Kx of Hx) Ex.includes(Kx) || xx.observe(Kx);
+      for (const Kx of Ex) Hx.includes(Kx) || xx.unobserve(Kx);
+      return Hx
+    }
+
+    function ux(xx, Ex) {
+      return Rx(xx).some((xx => tx(xx, Ex)))
+    }
+
+    function ax(xx, Ex) {
+      return Rx(xx).some((xx => {
+        var Hx;
+        return xx.getBoundingClientRect().bottom > Ex.top && 0 !== (null === (Hx = xx.closest(`.${ox.h}-exit`)) || void 0 === Hx ? void 0 : Hx.getBoundingClientRect().height) && tx(xx, Ex)
+      }))
+    }
+
+    function Rx(xx) {
+      return Array.from(xx.querySelectorAll(`:scope > .${ox.h} .NotificationToast`))
+    }
+
+    function tx(xx, Ex) {
+      const Hx = xx.getBoundingClientRect(),
+        Kx = new DOMMatrixReadOnly(getComputedStyle(xx).transform).m41;
+      return Hx.width > 0 && Ex.left < Hx.right - Kx + fx && Ex.right > Hx.left - Kx - fx
+    }
+    const Ax = {
+      top: null,
+      bottom: null,
+      belowToasts: null
+    };
+
+    function bx(xx) {
+      let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : xx,
+        Hx = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        rx = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const [ox, cx] = (0, Kx.useState)(Ax), Tx = (0, Kx.useRef)(null);
+      return (0, Kx.useLayoutEffect)((() => {
+        if (!xx) return;
+        const Kx = new ResizeObserver((() => {
+          Rx()
+        }));
+        Kx.observe(xx), Ex && Ex !== xx && Kx.observe(Ex);
+        let ox = [],
+          hx = null;
+
+        function Sx(xx, Ex, Hx) {
+          cx((Kx => Kx.top === xx && Kx.bottom === Ex && Kx.belowToasts === Hx ? Kx : {
+            top: xx,
+            bottom: Ex,
+            belowToasts: Hx
+          }))
+        }
+
+        function ax(xx) {
+          var Hx, Kx;
+          const rx = null !== (Hx = null === Ex || void 0 === Ex || null === (Kx = Ex.offsetParent) || void 0 === Kx ? void 0 : Kx.getBoundingClientRect().top) && void 0 !== Hx ? Hx : 0;
+          return Math.ceil(xx + fx / 2) - Math.round(rx)
+        }
+
+        function Rx() {
+          var Ex;
+          const vx = xx.getBoundingClientRect(),
+            Bx = Math.ceil(vx.bottom),
+            cx = function() {
+              var xx, Ex;
+              const Hx = Zx.map((xx => document.querySelector(xx))).filter((xx => null !== xx));
+              hx = rx ? document.querySelector(Yx) : null;
+              const vx = null === (xx = hx) || void 0 === xx ? void 0 : xx.closest(jx),
+                Bx = null === (Ex = hx) || void 0 === Ex ? void 0 : Ex.closest(`.${px}`);
+              return ox = Gx(Kx, ox, hx && vx && Bx ? [...Hx, hx, vx, Bx] : Hx), Hx
+            }(),
+            Tx = function(xx) {
+              if (!hx) return null;
+              const Ex = hx.getBoundingClientRect();
+              return Ex.height <= 0 ? null : ux(hx, xx) ? ax(Ex.bottom) : null
+            }(vx),
+            dx = cx.filter((xx => {
+              const Ex = xx.getBoundingClientRect();
+              return Ex.width > 0 && Ex.height > 0 && vx.left < Ex.right + fx && vx.right > Ex.left - fx
+            }));
+          if (0 === dx.length && !Hx) return void Sx(null, Bx, Tx);
+          const Rx = cx.find((xx => xx.matches(Px)));
+          Sx(ax(Math.max(null !== (Ex = null === Rx || void 0 === Rx ? void 0 : Rx.getBoundingClientRect().bottom) && void 0 !== Ex ? Ex : 0, ...dx.map((xx => xx.getBoundingClientRect().bottom)))), Bx, Tx)
+        }
+        Tx.current = Rx;
+        const tx = setInterval(Rx, dx);
+        Rx(), window.addEventListener("resize", Rx);
+        const Ax = (0, Bx.p)(vx.h, Rx);
+        return () => {
+          Tx.current = null, Kx.disconnect(), clearInterval(tx), window.removeEventListener("resize", Rx), Ax()
+        }
+      }), [xx, Ex, Hx, rx]), (0, Kx.useLayoutEffect)((() => {
+        var xx;
+        null === (xx = Tx.current) || void 0 === xx || xx.call(Tx)
+      }), [ox.top, ox.belowToasts]), ox
+    }
+  },
+  64497: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => vx
+    });
+    var Kx = Hx(76),
+      rx = Hx(1482);
+    const vx = (0, Kx.memo)((function(xx) {
+      let {
+        controller: Ex
+      } = xx;
+      return (0, rx.jsxs)("div", {
+        className: "DamageFeedback",
+        ref: Ex.bindElement,
+        children: [(0, rx.jsx)("div", {
+          className: "DamageFeedbackLow",
+          children: (0, rx.jsx)("div", {
+            className: "DamageFeedbackShade"
           })
-        }), (0, er.jsx)(br.f, {
-          view: Sr,
-          needsLogin: gr,
-          busy: dr,
-          highlight: null,
-          lit: !0,
-          limitBelow: !1,
-          onBuy: rr => {
-            Er((() => {
-              Xr(Sr, rr)
-            }))
-          }
-        }), (0, er.jsx)(cr.g, {
-          notice: Rr,
-          className: "SmallTextBold NewPlayerDealNotice"
-        }), (0, er.jsx)(hr.g, {
-          className: "NewPlayerDealNoThanks",
-          padDestructive: !0,
-          onClick: () => {
-            Er((() => {
-              or(!0)
-            }))
-          },
-          children: Vr("newPlayerDeal:noThanks")
+        }), (0, rx.jsx)("div", {
+          className: "DamageFeedbackArcs"
         })]
       })
-    }
-
-    function vr(rr) {
-      let {
-        arm: Wr,
-        children: or
-      } = rr;
-      return (0, mr.useEffect)((() => {
-        (0, wr.D)(!0)
-      }), []), (0, wr.N)(Wr, "popup"), or
-    }
-
-    function Mr(rr) {
-      let Wr = null;
-      const or = {
-        current: 1 / 0
-      };
-      let mr = () => {};
-      Kr.NotificationProvider.showCustomPopup({
-        body: xr => (mr = xr, (0, er.jsx)(vr, {
-          arm: rr.arm,
-          children: (0, er.jsx)(Ir, {
-            shownView: rr,
-            close: rr => {
-              Wr ??= rr, xr()
-            },
-            shownAt: or
-          })
-        })),
-        middleScreenPopupContainerClassName: "NewPlayerDealPopupContainer",
-        middleScreenPopupClassName: "NewPlayerDealPopupPanel",
-        dismiss: () => {
-          (0, Gr.i)(or.current, performance.now()) || mr()
-        },
-        unlockPointerKey: "NewPlayerDealPopup"
-      }).getResult().then((or => {
-        (0, wr.D)(!1), !1 !== Wr && "notificationTornDown" !== or && (0, wr.z)("new_player_deal.close", (0, Gr.d)(rr.arm, "popup"))
-      }))
-    }
-    const Jr = 2500,
-      qr = 6e4;
-    const Hr = 500,
-      ur = 6e4;
-
-    function Tr(rr) {
-      const Wr = Date.now() + ur;
-      return new Promise((or => {
-        const mr = () => {
-          rr() ? (0, ar.i)() || Kr.NotificationProvider.hasPopup() || (0, Fr.m)() || (0, wr.o)() || null !== Er.d.get("openEverythingMenuName") ? Date.now() > Wr ? or(!1) : setTimeout(mr, Hr) : or(!0) : or(!1)
-        };
-        mr()
-      }))
-    }
-    const Yr = "newPlayerDealPointerDeferred_";
-    let sr = !1,
-      yr = null;
-
-    function ir(rr, Wr) {
-      var or;
-      return (null === (or = yr) || void 0 === or ? void 0 : or.accountId) === Wr && yr.shownCount === rr.shownCount
-    }
-
-    function Pr(rr, Wr, or) {
-      return !!ir(Wr, or) && (yr = null, (0, wr.v)(or), Mr(rr), !0)
-    }
-    async function jr(rr, Wr, or, mr) {
-      if (sr) return !1;
-      let xr;
-      sr = !0;
-      try {
-        xr = await async function(rr) {
-          const {
-            newPlayerDeal: Wr,
-            counted: or
-          } = await (0, pr.postJsonWithMetricsCookiesAndJsonResponse)(`${Dr.clientSideServerUrls.indexUrl}/index/new-player-deal/shown`, {
-            shownCount: rr
+    }))
+  },
+  64495: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      e: () => fx
+    });
+    var Kx = Hx(4042),
+      rx = Hx(30);
+    const vx = "DamageFeedbackArcsShown",
+      Bx = .45,
+      ox = .2;
+    class fx {
+      constructor(xx, Ex) {
+        let {
+          arcs: Hx = !0,
+          edgeGlow: Kx = !0,
+          lowHealthShade: vx = !0,
+          enabled: Bx = !0
+        } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        this.api = xx, this.localPlayerId = Ex, this.root = null, this.lowLayer = null, this.arcLayer = null, this.arcs = [], this.flashes = [], this.lastHealthPool = null, this.lastDrop = {
+          frac: 0,
+          at: -1 / 0
+        }, this.maxHealth = null, this.jx = 1, this.dead = !1, this.enabled = void 0, this.parts = void 0, this.cameraHeading = 0, this.token = void 0, this.readHealth = NaN, this.readShield = NaN, this.readMaxHealth = NaN, this.readWatching = void 0, this.bindElement = xx => {
+          var Ex, Hx;
+          this.clearHits(), this.root = xx, this.lowLayer = null !== (Ex = null === xx || void 0 === xx ? void 0 : xx.querySelector(".DamageFeedbackLow")) && void 0 !== Ex ? Ex : null, this.arcLayer = null !== (Hx = null === xx || void 0 === xx ? void 0 : xx.querySelector(".DamageFeedbackArcs")) && void 0 !== Hx ? Hx : null, this.showRoot(), this.drawLow()
+        }, this.parts = {
+          arcs: Hx,
+          edgeGlow: Kx,
+          lowHealthShade: vx
+        }, this.enabled = Bx, this.token = rx.l.subscribe("damagedByOtherPlayer", (xx => {
+          let {
+            direction: Ex,
+            Px: Hx
+          } = xx;
+          this.onHurt(Ex, Hx)
+        })), this.syncHealth(), this.showCustomDamage()
+      }
+      JQ(xx) {
+        xx !== this.enabled && (this.enabled = xx, this.showCustomDamage(), xx || this.clearHits(), this.showRoot())
+      }
+      frame(xx) {
+        this.syncHealth(), this.cameraHeading = xx;
+        for (const Ex of this.arcs) this.drawArcAngle(Ex)
+      }
+      dispose() {
+        rx.l.unsubscribe(this.token), this.clearHits(), document.body.classList.remove(vx)
+      }
+      showCustomDamage() {
+        document.body.classList.toggle(vx, this.enabled && this.parts.arcs)
+      }
+      showRoot() {
+        this.root && (this.root.style.display = this.enabled ? "" : "none")
+      }
+      syncHealth() {
+        var xx;
+        const Ex = this.api.getClientOption(this.localPlayerId, "_spectatorHud"),
+          Hx = null !== (xx = null === Ex || void 0 === Ex ? void 0 : Ex.watchingId) && void 0 !== xx ? xx : null;
+        Hx !== this.readWatching && (void 0 !== this.readWatching && (this.readHealth = NaN, this.lastHealthPool = null, this.lastDrop = {
+          frac: 0,
+          at: -1 / 0
+        }, this.clearHits()), this.readWatching = Hx);
+        const rx = (0, Kx.f)(Ex, "_health", this.api.getClientOption(this.localPlayerId, "_health")),
+          vx = (0, Kx.f)(Ex, "_shield", this.api.getClientOption(this.localPlayerId, "_shield")),
+          Bx = (0, Kx.f)(Ex, "_totalMaxHealth", this.api.getClientOption(this.localPlayerId, "_totalMaxHealth"));
+        if (Object.is(rx, this.readHealth) && Object.is(vx, this.readShield) && Object.is(Bx, this.readMaxHealth)) return;
+        if (this.readHealth = rx, this.readShield = vx, this.readMaxHealth = Bx, null === rx || void 0 === rx || !Bx) return this.lastHealthPool = null, this.maxHealth = null, this.jx = 1, this.dead = !1, void this.drawLow();
+        const ox = rx + (null !== vx && void 0 !== vx ? vx : 0);
+        if (null !== this.lastHealthPool && ox < this.lastHealthPool) {
+          const xx = performance.now(),
+            Ex = (this.lastHealthPool - ox) / Bx;
+          this.lastDrop = xx - this.lastDrop.at < 300 ? {
+            frac: this.lastDrop.frac + Ex,
+            at: this.lastDrop.at
+          } : {
+            frac: Ex,
+            at: xx
+          }
+        }
+        this.dead = rx <= 0, this.dead && this.clearHits(), this.lastHealthPool = ox, this.maxHealth = Bx, this.jx = rx > 0 ? rx / Bx : 1, this.drawLow()
+      }
+      onHurt(xx, Ex) {
+        if (this.syncHealth(), this.dead || !this.enabled) return;
+        const Hx = Math.min(1, this.takeDamageFrac(Ex) / .3);
+        null !== xx && this.parts.arcs && this.showArc(xx, Hx), this.parts.edgeGlow && this.flashEdge(null === xx ? null : xx - this.cameraHeading, .4 + .6 * Hx)
+      }
+      takeDamageFrac(xx) {
+        if (void 0 !== xx && this.maxHealth) return xx / this.maxHealth;
+        if (performance.now() - this.lastDrop.at >= 300) return .12;
+        const {
+          frac: Ex
+        } = this.lastDrop;
+        return this.lastDrop = {
+          frac: 0,
+          at: -1 / 0
+        }, Ex
+      }
+      drawLow() {
+        if (!this.lowLayer || !this.parts.lowHealthShade) return;
+        const xx = Tx((Bx - this.jx) / .25),
+          Ex = Tx((ox - this.jx) / .15000000000000002),
+          Hx = this.jx < Bx;
+        this.lowLayer.classList.toggle("Active", Hx), this.lowLayer.classList.toggle("Critical", this.jx < ox), this.lowLayer.style.opacity = String(Hx ? .55 + .3 * xx + .15 * Ex : 0)
+      }
+      showArc(xx, Ex) {
+        var Hx, Kx;
+        if (!this.arcLayer) return;
+        let rx = this.arcs.find((Ex => cx(Ex.direction, xx) < .6));
+        if (!rx) {
+          const Ex = document.createElement("div");
+          Ex.className = "DamageFeedbackArc", Ex.appendChild(document.createElement("div")).className = "DamageFeedbackArcBand", this.arcLayer.appendChild(Ex), rx = {
+            element: Ex,
+            direction: xx,
+            drawnAngle: null,
+            fade: null,
+            pop: null
+          }, this.arcs.push(rx)
+        }
+        rx.direction = xx, this.drawArcAngle(rx);
+        const vx = rx.fade ? Number(getComputedStyle(rx.element).opacity) : 0;
+        null === (Hx = rx.fade) || void 0 === Hx || Hx.cancel(), null === (Kx = rx.pop) || void 0 === Kx || Kx.cancel(), rx.element.style.opacity = "1";
+        const Bx = rx.element.animate([{
+          opacity: vx
+        }, {
+          opacity: 1
+        }], 144);
+        rx.fade = Bx, rx.pop = rx.element.animate([{
+          scale: 1.1 + (1.16 - 1.1) * Ex
+        }, {
+          scale: 1
+        }], {
+          duration: 160,
+          easing: "cubic-bezier(0.2, 0.7, 0.3, 1)"
+        });
+        const ox = rx;
+        Bx.onfinish = () => {
+          if (ox.fade !== Bx) return;
+          const xx = ox.element.animate([{
+            opacity: 1
           }, {
-            retries: 1
+            opacity: 0
+          }], {
+            delay: 936,
+            duration: 864,
+            easing: "cubic-bezier(0.4, 0, 0.7, 1)",
+            fill: "forwards"
           });
+          xx.startTime = Bx.startTime, ox.fade = xx, xx.onfinish = () => {
+            ox.fade === xx && (ox.element.remove(), px(this.arcs, ox))
+          }
+        }
+      }
+      drawArcAngle(xx) {
+        const Ex = xx.direction - this.cameraHeading;
+        (null === xx.drawnAngle || Math.abs(Ex - xx.drawnAngle) > .005) && (xx.drawnAngle = Ex, xx.element.style.rotate = `${Ex}rad`)
+      }
+      flashEdge(xx, Ex) {
+        var Hx, Kx, rx;
+        if (!this.root) return;
+        let vx = this.flashes.find((Ex => null === Ex.angle || null === xx ? Ex.angle === xx : cx(Ex.angle, xx) < .5));
+        if (!vx) {
+          const Ex = document.createElement("div");
+          Ex.className = "DamageFeedbackFlash";
+          const Hx = Ex.appendChild(document.createElement("div"));
+          Hx.className = "DamageFeedbackFlashGlow", this.root.insertBefore(Ex, this.arcLayer), vx = {
+            element: Ex,
+            glow: Hx,
+            angle: xx,
+            level: 0,
+            animation: null
+          }, this.flashes.push(vx)
+        }
+        const Bx = null === (Hx = vx.animation) || void 0 === Hx || null === (Kx = Hx.effect) || void 0 === Kx ? void 0 : Kx.getComputedTiming().progress,
+          ox = null === Bx || void 0 === Bx ? 0 : vx.level * (1 - Bx);
+        vx.level = Math.min(1, Math.max(Ex, ox + .6 * Ex)), vx.angle = xx;
+        const {
+          x: fx,
+          y: Tx,
+          rx: hx,
+          ry: Px
+        } = function(xx, Ex) {
+          const Hx = window.innerWidth,
+            Kx = window.innerHeight;
+          if (null === xx) return {
+            x: Hx / 2,
+            y: Kx / 2,
+            rx: 0,
+            ry: 0
+          };
+          const rx = Math.sin(xx),
+            vx = -Math.cos(xx),
+            Bx = Hx / 2 / Math.max(1e-6, Math.abs(rx)),
+            ox = Kx / 2 / Math.max(1e-6, Math.abs(vx)),
+            fx = Math.min(Bx, ox),
+            cx = Math.round(Hx / 2 + rx * fx),
+            Tx = Math.round(Kx / 2 + vx * fx),
+            px = Kx / 100 * (.85 + .25 * Ex),
+            hx = Bx <= ox,
+            Px = Math.round((hx ? 30 : 74) * px),
+            Zx = Math.round((hx ? 58 : 26) * px);
           return {
-            newPlayerDeal: Wr,
-            counted: !0 === or
+            x: cx,
+            y: Tx,
+            rx: Px,
+            ry: Zx
           }
-        }(Wr.shownCount)
-      } catch (Vr) {
-        return console.error("New player deal: counting a showing of its popup failed", Vr), !1
-      } finally {
-        sr = !1
-      }
-      return (0, wr.H)(or, xr.newPlayerDeal), xr.counted && null !== xr.newPlayerDeal && (yr = {
-        accountId: mr,
-        shownCount: xr.newPlayerDeal.shownCount
-      }, "landingPage" === Er.d.get("gameState") && Pr(rr, xr.newPlayerDeal, mr)), !0
-    }
-    let rW = null;
-
-    function WW(rr, Wr, or, xr, Vr) {
-      var Zr;
-      const {
-        gameState: dr
-      } = (0, Er.s)(["gameState"]), Sr = "landingPage" === dr, {
-        pointing: Br
-      } = (0, Qr.g)(), Nr = (0, mr.useRef)(Br);
-      Nr.current = Br;
-      const Ur = (0, mr.useRef)(rr);
-      Ur.current = rr;
-      const Dr = (0, mr.useRef)(Wr);
-      Dr.current = Wr;
-      const pr = (0, mr.useRef)(or);
-      pr.current = or;
-      const [Kr, Fr] = (0, mr.useState)(null), ar = (0, mr.useRef)(0), Cr = (0, mr.useRef)(0), Ar = (0, mr.useRef)(!1), fr = (0, mr.useCallback)((rr => {
-        "open" === function(rr) {
-          const Wr = rr ? (0, lr.getVisitSessionId)() : (0, lr.peekVisitSessionId)(),
-            or = null !== Wr && Wr === rW ? "return" : "open";
-          return rW = Wr, or
-        }(rr) && (Ar.current = !0), ar.current++, Fr({
-          seq: ar.current,
-          kind: Ar.current ? "open" : "return"
-        })
-      }), []);
-      (0, mr.useEffect)((() => {
-        if (!Sr) return void Fr(null);
-        fr(!0);
-        const rr = () => {
-          "visible" === document.visibilityState && fr(!0)
-        };
-        return document.addEventListener("visibilitychange", rr), () => {
-          document.removeEventListener("visibilitychange", rr)
-        }
-      }), [Sr, fr]);
-      const wr = null !== (Zr = null === rr || void 0 === rr ? void 0 : rr.endsAt) && void 0 !== Zr ? Zr : null;
-      (0, mr.useEffect)((() => {
-        if (!Sr || null === wr) return;
-        const rr = Rr(wr) - Date.now();
-        if (rr <= 0 || rr > zr.e) return;
-        const Wr = setTimeout((() => {
-          fr(!1)
-        }), rr);
-        return () => {
-          clearTimeout(Wr)
-        }
-      }), [Sr, wr, fr]);
-      const Or = null !== rr && null !== xr && null === Vr;
-      (0, mr.useEffect)((() => {
-        if (null === Kr || !Or || Cr.current >= Kr.seq) return;
-        const rr = () => ar.current === Kr.seq && "landingPage" === Er.d.get("gameState"),
-          Wr = setTimeout((() => {
-            const Wr = Ur.current,
-              or = Dr.current;
-            if (null === Wr || null === or || !rr()) return;
-            Cr.current = Kr.seq;
-            const mr = Date.now(),
-              Vr = ir(or, xr);
-            if (!(Vr || Xr(or, {
-                arrival: Kr.kind,
-                now: mr,
-                endsAt: Wr.endsAt,
-                playedOnDevice: Lr.g.getItem(nr.xb) > 0
-              }))) return void(Ar.current = !1);
-            const Zr = gr(or, mr, Wr.endsAt);
-            Tr(rr).then((async rr => {
-              const Wr = Ur.current;
-              rr && null !== Wr && Dr.current === or && (!Nr.current || Zr || function(rr, Wr) {
-                return Lr.g.getItem(Yr + rr) === Wr
-              }(xr, or.shownCount) ? Vr ? Pr(Wr, or, xr) && (Ar.current = !1) : await jr(Wr, or, pr.current, xr) && (Ar.current = !1) : function(rr, Wr) {
-                Lr.g.setItem(Yr + rr, Wr)
-              }(xr, or.shownCount))
-            }))
-          }), Jr);
-        return () => {
-          clearTimeout(Wr)
-        }
-      }), [Kr, Or, xr])
-    }
-
-    function oW() {
-      const {
-        userContext: rr
-      } = (0, Ar.d)(), Wr = (0, Br.usePurchasesAllowed)(), [or, Vr] = (0, mr.useState)(Or.j);
-      (0, mr.useEffect)((() => (Vr((0, Or.j)()), (0, Or.n)(Vr))), []);
-      const Zr = (0, wr.e)(rr);
-      ! function(rr, Wr, or) {
-        const [Vr, Zr] = (0, mr.useState)(0);
-        (0, mr.useEffect)((() => {
-          if (!Wr || null === rr) return;
-          if (null !== or) return void(0, wr.C)(rr, (0, Or.d)());
-          if (null !== (0, wr.j)(rr)) return;
-          let mr, Vr = !1;
-          return (0, Ur.getBillingClient)().getOfferings(xr).then((Wr => {
-            let {
-              offering: or
-            } = Wr;
-            (0, wr.C)(rr, null === or ? [] : or.packages.filter(Nr.isPricedPackage))
-          }), (rr => {
-            console.error("New player deal: loading its prices failed", rr), Vr || (mr = setTimeout((() => {
-              Zr((rr => rr + 1))
-            }), qr))
-          })), () => {
-            Vr = !0, clearTimeout(mr)
-          }
-        }), [rr, Wr, or, Vr])
-      }(Zr, null !== (0, wr.l)(rr) && (Wr || null !== or), or);
-      const dr = (0, wr.M)();
-      return WW(dr, (0, wr.l)(rr), rr, Zr, or),
-        function() {
-          const {
-            userContext: rr
-          } = (0, Ar.d)(), {
-            gameState: Wr
-          } = (0, Er.s)(["gameState"]);
-          (0, mr.useEffect)((() => {
-            if ("landingPage" !== Wr || !rr.isLoggedIn()) return;
-            const or = (0, wr.g)(rr),
-              mr = (0, Cr.A)((rr => or.includes(rr.item)));
-            null !== mr && ((0, Sr.reportAnalyticsClick)({
-              id: "store.login_resume",
-              value: mr.item
-            }), (0, Cr.n)({
-              mode: "self",
-              source: "loginResume",
-              highlight: mr.item
-            }))
-          }), [rr, Wr])
-        }(),
-        function(rr, Wr, or) {
-          const xr = (0, mr.useRef)(null);
-          (0, mr.useEffect)((() => {
-            if (null === or || null === rr || null === Wr || xr.current === or) return;
-            xr.current = or;
-            const mr = rr.packs[0].pack;
-            switch (or.show) {
-              case "popup":
-                (0, wr.v)(Wr), Mr(rr);
-                break;
-              case "store":
-                (0, Cr.n)({
-                  mode: "self",
-                  source: "newPlayerDeal"
-                });
-                break;
-              case "resume":
-                (0, Cr.n)({
-                  mode: "self",
-                  source: "loginResume",
-                  highlight: mr.packageId
-                });
-                break;
-              case "bought":
-                (0, Cr.n)({
-                  mode: "self",
-                  source: "newPlayerDeal"
-                }), (0, wr.s)(Wr), (0, tr.c)(mr.gems);
-                break;
-              case "gift":
-                (0, Cr.n)({
-                  mode: "gift",
-                  source: "newPlayerDeal",
-                  giftRecipientName: "Friend"
-                });
-                break;
-              case "notNew":
-                (0, fr.f)()
-            }
-          }), [or, rr, Wr])
-        }(dr, Zr, or), null
-    }
-  },
-  37495: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => Br,
-      f: () => Ur
-    });
-    or(37502);
-    var mr = or(68),
-      xr = or(1247),
-      Vr = or.n(xr),
-      Zr = or(1329),
-      dr = or(1733),
-      Rr = or(4262),
-      gr = or(1644),
-      Xr = or(3894),
-      nr = or(4583),
-      Sr = or(2873),
-      Er = or(1425);
-
-    function Br(rr) {
-      let {
-        endsAt: Wr,
-        className: or,
-        children: mr
-      } = rr;
-      return (0, Er.jsxs)("span", {
-        className: Vr()("NewPlayerDealClock", or),
-        children: [(0, Er.jsx)(gr.e, {
-          name: "hourglass"
-        }), (0, Er.jsx)(Rr.d, {
-          toTime: Wr
-        }), mr]
-      })
-    }
-
-    function Nr(rr) {
-      let {
-        offered: Wr,
-        needsLogin: or,
-        busy: mr,
-        highlight: xr,
-        lit: Rr,
-        onBuy: gr
-      } = rr;
-      const {
-        t: Br
-      } = (0, Zr.v)(), {
-        pack: Nr
-      } = Wr, Ur = (0, nr.f)(Wr.package);
-      return (0, Er.jsxs)("div", {
-        className: Vr()("NewPlayerDealPack", {
-          NewPlayerDealPackHighlight: xr
-        }),
-        children: [(0, Er.jsxs)("div", {
-          className: "NewPlayerDealPackArt",
-          children: [Rr && (0, Er.jsxs)("span", {
-            className: "NewPlayerDealPackLight",
-            "aria-hidden": !0,
-            children: [(0, Er.jsx)("span", {
-              className: "NewPlayerDealPackRays"
-            }), (0, Er.jsx)("i", {
-              className: "NewPlayerDealPackSparkle"
-            }), (0, Er.jsx)("i", {
-              className: "NewPlayerDealPackSparkle"
-            }), (0, Er.jsx)("i", {
-              className: "NewPlayerDealPackSparkle"
-            })]
-          }), (0, Er.jsx)("img", {
-            src: Sr.e[Wr.tier],
-            alt: "",
-            draggable: !1
-          }), (0, Er.jsx)("span", {
-            className: "NewPlayerDealTag",
-            children: Br("newPlayerDeal:tag")
-          })]
-        }), (0, Er.jsxs)("div", {
-          className: "NewPlayerDealPackText",
-          children: [(0, Er.jsx)(Xr.e, {
-            className: "NewPlayerDealPackAmount",
-            amount: Nr.gems
-          }), (0, Er.jsx)("span", {
-            className: "NewPlayerDealSplit",
-            children: Br("newPlayerDeal:split", {
-              usual: Nr.usualGems.toLocaleString(),
-              bonus: (Nr.gems - Nr.usualGems).toLocaleString()
-            })
-          })]
-        }), (0, Er.jsx)(dr.n, {
-          className: "NewPlayerDealBuy",
-          loading: mr,
-          onClick: gr,
-          ariaLabel: Br("newPlayerDeal:buyLabel", {
-            amount: Nr.gems.toLocaleString(),
-            price: Ur
-          }),
-          children: Br(or ? "newPlayerDeal:logInToBuy" : "newPlayerDeal:buy", {
-            price: Ur
-          })
-        })]
-      })
-    }
-
-    function Ur(rr) {
-      let {
-        view: Wr,
-        needsLogin: or,
-        busy: xr,
-        highlight: dr,
-        lit: Rr = !1,
-        limitBelow: gr = !0,
-        onBuy: Xr
-      } = rr;
-      const {
-        t: nr
-      } = (0, Zr.v)();
-      return (0, Er.jsxs)("div", {
-        className: Vr()("NewPlayerDealPacks", Wr.packs.length > 1 ? "NewPlayerDealPacksTwo" : "NewPlayerDealPacksOne"),
-        children: [Wr.packs.map(((rr, Wr) => (0, Er.jsxs)(mr.Fragment, {
-          children: [Wr > 0 && (0, Er.jsx)("div", {
-            className: "NewPlayerDealDivider",
-            "aria-hidden": !0,
-            children: (0, Er.jsx)("i", {})
-          }), (0, Er.jsx)(Nr, {
-            offered: rr,
-            needsLogin: or,
-            busy: xr,
-            highlight: dr === rr.pack.packageId,
-            lit: Rr,
-            onBuy: () => {
-              Xr(rr)
-            }
-          })]
-        }, rr.pack.packageId))), gr && (0, Er.jsx)("div", {
-          className: "NewPlayerDealUnder",
-          children: (0, Er.jsx)("span", {
-            className: "NewPlayerDealLimit",
-            children: nr("newPlayerDeal:limit")
-          })
-        })]
-      })
-    }
-  },
-  37506: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => lr,
-      e: () => Fr
-    });
-    or(37502);
-    var mr = or(4355),
-      xr = or(1776),
-      Vr = or(4341),
-      Zr = or(4398),
-      dr = or(4427),
-      Rr = or(4369),
-      gr = or(1329),
-      Xr = or(1604),
-      nr = or(1267),
-      Sr = or(1733),
-      Er = or(1644),
-      Br = or(3894),
-      Nr = or(4276),
-      Ur = or(4236),
-      zr = or(4241),
-      Dr = or(4250),
-      pr = or(1425);
-    const Kr = new dr.d(Rr.getBillingClient, Rr.addPurchaseRecordListener);
-
-    function Lr(rr, Wr) {
-      null !== rr && (0, Ur.n)(rr) || ((0, xr.reportAnalyticsClick)({
-        id: "store.purchase_done",
-        value: `self:${Wr.pack.packageId}`
-      }), null !== rr && (0, Ur.s)(rr), lr(Wr.pack.gems))
-    }
-
-    function lr(rr) {
-      Xr.NotificationProvider.showCustomPopup({
-        body: Wr => (0, pr.jsx)(Qr, {
-          gems: rr,
-          close: Wr
-        }),
-        middleScreenPopupClassName: "NewPlayerDealAddedPopup",
-        disableExitButton: !0
-      })
-    }
-
-    function Qr(rr) {
-      let {
-        gems: Wr,
-        close: or
-      } = rr;
-      const {
-        t: mr
-      } = (0, gr.v)();
-      return (0, pr.jsxs)("div", {
-        className: "NewPlayerDealAdded",
-        children: [(0, pr.jsxs)("div", {
-          className: "NewPlayerDealAddedHead",
-          children: [(0, pr.jsx)(Er.e, {
-            name: "circle-check"
-          }), (0, pr.jsx)(Br.e, {
-            amount: Wr
-          }), (0, pr.jsx)("span", {
-            children: mr("newPlayerDeal:added")
-          })]
-        }), (0, pr.jsx)(Sr.n, {
-          className: "NewPlayerDealAddedOk",
-          onClick: or,
-          children: mr("general:ok")
-        })]
-      })
-    }
-
-    function Fr(rr) {
-      let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => {};
-      const {
-        userContext: or
-      } = (0, nr.d)(), xr = (rr, or) => {
-        Wr(), (0, Vr.e)(rr, or, {
-          newPlayerDeal: !0
-        })
-      }, {
-        purchaseUnderWay: dr,
-        notice: gr,
-        buy: Xr
-      } = (0, Zr.e)(xr), Sr = (0, Rr.usePageBillingEligible)(or), Er = (0, zr.j)(), Br = null === Er ? !Sr : Er.guest && !or.isLoggedIn();
-      return {
-        purchaseUnderWay: dr,
-        notice: gr,
-        needsLogin: Br,
-        buyPack: function(Wr, Vr) {
-          (0, Ur.z)("new_player_deal.buy", (0, Dr.d)(Wr.arm, rr, Vr.pack.packageId)), null === Er ? Xr(function(rr) {
-            return {
-              sku: rr.pack.packageId,
-              tier: rr.tier,
-              amount: rr.pack.gems,
-              bonusPercent: 0,
-              package: rr.package
-            }
-          }(Vr), null, "newPlayerDeal", {
-            followPending: !1
-          }).then((rr => {
-            ! function(rr, Wr, or) {
-              const xr = (0, Ur.e)(Wr);
-              switch (rr.kind) {
-                case "completed":
-                  Lr(xr, or);
-                  break;
-                case "pending":
-                case "blocked":
-                  Kr.followForPage(rr.intentId, (() => {
-                    Nr.premiumCurrencyWalletStore.refresh(), Lr(xr, or)
-                  }));
-                  break;
-                case "unknownPackage":
-                  (0, Ur.H)(Wr, null);
-                  break;
-                case "failed":
-                  rr.errorKey === mr.c.newPlayerDealUnavailable && (0, Ur.H)(Wr, null)
-              }
-            }(rr, or, Vr)
-          })) : Br ? xr(Vr.pack.packageId, null) : Lr((0, Ur.e)(or), Vr)
+        }(xx, vx.level), {
+          style: Zx
+        } = vx.glow;
+        vx.glow.classList.toggle("Everywhere", null === xx), Zx.setProperty("--glowX", `${fx}px`), Zx.setProperty("--glowY", `${Tx}px`), Zx.setProperty("--glowRx", `${hx}px`), Zx.setProperty("--glowRy", `${Px}px`), vx.element.style.transformOrigin = `${fx}px ${Tx}px`, null === (rx = vx.animation) || void 0 === rx || rx.cancel();
+        const jx = vx.element.animate([{
+          opacity: 0,
+          scale: .82,
+          easing: "cubic-bezier(0.2, 0.8, 0.3, 1)"
+        }, {
+          opacity: vx.level,
+          scale: 1,
+          offset: .12,
+          easing: "linear"
+        }, {
+          opacity: .8 * vx.level,
+          offset: .38,
+          easing: "cubic-bezier(0.4, 0, 0.7, 1)"
+        }, {
+          opacity: 0,
+          scale: .92
+        }], {
+          duration: 520 + 180 * vx.level
+        });
+        vx.animation = jx;
+        const Yx = vx;
+        jx.onfinish = () => {
+          Yx.animation === jx && (Yx.element.remove(), px(this.flashes, Yx))
         }
       }
+      clearHits() {
+        for (const Kx of this.arcs) {
+          var xx, Ex;
+          null === (xx = Kx.fade) || void 0 === xx || xx.cancel(), Kx.fade = null, null === (Ex = Kx.pop) || void 0 === Ex || Ex.cancel(), Kx.element.remove()
+        }
+        this.arcs.length = 0;
+        for (const Kx of this.flashes) {
+          var Hx;
+          null === (Hx = Kx.animation) || void 0 === Hx || Hx.cancel(), Kx.element.remove()
+        }
+        this.flashes.length = 0
+      }
     }
-  },
-  37502: () => {}
+
+    function cx(xx, Ex) {
+      return Math.abs(Math.atan2(Math.sin(xx - Ex), Math.cos(xx - Ex)))
+    }
+
+    function Tx(xx) {
+      return Math.max(0, Math.min(1, xx))
+    }
+
+    function px(xx, Ex) {
+      const Hx = xx.indexOf(Ex); - 1 !== Hx && xx.splice(Hx, 1)
+    }
+  }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const xx in modules) Object.freeze(modules[xx]);

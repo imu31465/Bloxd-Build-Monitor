@@ -10,14 +10,14 @@
 .PlotsJournalButton {
   align-items: center;
   background: none;
-  background: rgba(38, 52, 93, .85);
-  border: 1px solid #0f0f0f;
+  background: rgba(40, 51, 90, .85);
+  border: 1px solid #101010;
   border-left: .35rem solid #ffb914;
   box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
   box-sizing: content-box;
   box-sizing: border-box;
   color: inherit;
-  color: #fcd373;
+  color: #ffce5b;
   cursor: pointer;
   display: flex;
   font: inherit;
@@ -123,7 +123,7 @@
 
 .TutorialCentreBackdrop,
 .TutorialSpotlightBackdrop {
-  background-color: rgba(26, 31, 46, .6);
+  background-color: rgba(23, 29, 51, .6);
   position: fixed;
   z-index: 3999
 }
@@ -179,7 +179,7 @@
 }
 
 .PlotsGuideSkipButton {
-  color: #cfcfcf;
+  color: #d2d2d2;
   cursor: pointer;
   font-size: max(1.1rem, 12px);
   font-weight: 700;
@@ -232,7 +232,7 @@
 }
 
 .WholeAppWrapper .WholeAppWrapperInner .tooltip-container.PlotsGuideBubble .PlotsGuideBubbleHeader .PlotsGuideBubbleSpeaker {
-  color: #fcd373;
+  color: #ffce5b;
   flex: 1 1;
   font-size: .8em;
   font-weight: 900
@@ -264,8 +264,8 @@
   --plots-card-accent: #ffb914;
   align-items: center;
   animation: PlotsCardIn .18s ease-out;
-  background: rgba(38, 52, 93, .85);
-  border: 1px solid #0f0f0f;
+  background: rgba(40, 51, 90, .85);
+  border: 1px solid #101010;
   border-left: .35rem solid var(--plots-card-accent);
   box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
   box-sizing: border-box;
@@ -293,7 +293,7 @@
 }
 
 .PlotsCard .PlotsCardBody .PlotsCardTitle {
-  color: #fcd373;
+  color: #ffce5b;
   font-size: 1.4rem
 }
 
@@ -540,7 +540,7 @@
 
 .PlotsJournal .PlotsJournalBookPages.PlotsGuideChooserCover .PlotsGuideChooser .PlotsGuideChooserNote {
   align-items: center;
-  color: #6d2e91;
+  color: #6d2895;
   display: flex;
   font-size: max(1.4rem, 12px);
   font-style: italic;
@@ -629,7 +629,7 @@
 }
 
 .PlotsJournal .PlotsJournalBookPages.PlotsGuideChooserCover .PlotsGuideChooser .PlotsGuideChooserStarters .PlotsGuideStarter .PlotsGuideStarterInfo .PlotsGuideStarterText .PlotsGuideStarterEffort {
-  color: #6d2e91;
+  color: #6d2895;
   font-size: max(1.2rem, 11px);
   font-weight: 900
 }
@@ -798,7 +798,7 @@
 }
 
 .GameBackgroundScreen.PlotsJournalOverlay {
-  background: rgba(26, 31, 46, .6);
+  background: rgba(23, 29, 51, .6);
   box-sizing: border-box;
   padding: max(env(safe-area-inset-top), env(safe-area-inset-bottom)) env(safe-area-inset-right) max(env(safe-area-inset-top), env(safe-area-inset-bottom)) env(safe-area-inset-left);
   z-index: 15
@@ -906,14 +906,9 @@
   justify-self: end
 }
 
-.PlotsJournal .ExitButton.PlotsJournalClose .NewButton {
-  min-height: 44px;
-  min-width: 44px
-}
-
 .PlotsJournal .PlotsJournalBookPages {
   background: #6b4a2e;
-  border: 1px solid #0f0f0f;
+  border: 1px solid #101010;
   box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
   box-sizing: border-box;
   grid-area: pages;
@@ -1025,8 +1020,8 @@
 }
 
 .PlotsJournal .PlotsJournalBookPages .PlotsJournalSheet .PlotsJournalSide .PlotsJournalPage .PlotsJournalSketch .PlotsJournalStamp {
-  border: .3rem solid #cc1414;
-  color: #cc1414;
+  border: .3rem solid #d02c2c;
+  color: #d02c2c;
   font-size: max(1.8rem, 14px);
   font-weight: 900;
   padding: .2rem .8rem;
@@ -1048,7 +1043,7 @@
 }
 
 .PlotsJournal .PlotsJournalBookPages .PlotsJournalSheet .PlotsJournalSide .PlotsJournalPage .PlotsJournalNote {
-  color: #6d2e91;
+  color: #6d2895;
   font-size: max(1.2rem, 11px);
   font-style: italic;
   font-weight: 700;
@@ -1078,7 +1073,7 @@
 }
 
 .PlotsJournal .PlotsJournalBookPages .PlotsJournalSheet .PlotsJournalSide .PlotsJournalPage .PlotsJournalPageAction .PlotsJournalHint.Building {
-  color: #07940e
+  color: #14924c
 }
 
 .PlotsJournal .PlotsJournalArrow {
@@ -1107,8 +1102,8 @@
 }
 
 .PlotsPlacementCard {
-  background: rgba(38, 52, 93, .85);
-  border: 1px solid #0f0f0f;
+  background: rgba(40, 51, 90, .85);
+  border: 1px solid #101010;
   border-left: .35rem solid #ffb914;
   box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
   box-sizing: border-box;
@@ -1123,7 +1118,7 @@
 }
 
 .PlotsPlacementCard .PlotsPlacementCardTitle {
-  color: #fcd373;
+  color: #ffce5b;
   font-size: 1.4rem
 }
 
@@ -1229,14 +1224,14 @@
 }
 
 .PlotsPlotBannerContainer .PlotsPlotBanner {
-  --plots-plot-accent: #4f94f1;
+  --plots-plot-accent: #5899f1;
   --plots-plot-title-size: 1.6rem;
   --plots-plot-coords-size: 1.1rem;
   --plots-plot-seal-size: calc(var(--plots-plot-title-size)*1.2 + 0.15rem + var(--plots-plot-coords-size)*1.2);
   align-items: center;
   animation: PlotsPlotBannerIn .42s cubic-bezier(.3, 1.4, .5, 1);
-  background: rgba(38, 52, 93, .85);
-  border: 1px solid #0f0f0f;
+  background: rgba(40, 51, 90, .85);
+  border: 1px solid #101010;
   box-sizing: border-box;
   color: #fff;
   display: flex;
@@ -1286,7 +1281,7 @@
 
 .PlotsPlotBannerContainer .PlotsPlotBanner .PlotsPlotBannerText .PlotsPlotBannerCoords {
   align-items: center;
-  color: #cfcfcf;
+  color: #d2d2d2;
   display: flex;
   font-size: var(--plots-plot-coords-size);
   gap: .6rem;
@@ -1302,7 +1297,7 @@
 }
 
 .PlotsPlotBannerContainer .PlotsPlotBanner.Own .PlotsPlotBannerText .PlotsPlotBannerTitle {
-  color: #fcd373
+  color: #ffce5b
 }
 
 .PlotsPlotBannerContainer .PlotsPlotBanner.Shared {

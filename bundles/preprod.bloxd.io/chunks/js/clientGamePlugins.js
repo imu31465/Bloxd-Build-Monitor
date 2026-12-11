@@ -1,81 +1,81 @@
 export const id = 37;
 export const ids = [37];
 export const modules = {
-  43270: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => nr,
-      g: () => mr,
-      h: () => gr,
-      j: () => xr,
-      m: () => Zr,
-      p: () => dr,
-      r: () => Rr
+  43457: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => px,
+      f: () => Kx,
+      j: () => cx,
+      k: () => rx,
+      o: () => Bx,
+      r: () => ox,
+      s: () => fx
     });
-    const mr = 1.001,
-      xr = .501,
-      Vr = .025,
-      Zr = .75,
-      dr = .375,
-      Rr = 1 - (1 - Zr) / (1 - dr);
-    const gr = .08,
-      Xr = 4;
+    const Kx = 1.001,
+      rx = .501,
+      vx = .025,
+      Bx = .75,
+      ox = .375,
+      fx = 1 - (1 - Bx) / (1 - ox);
+    const cx = .08,
+      Tx = 4;
 
-    function nr() {
-      const rr = xr,
-        Wr = Vr,
-        or = rr - Wr / 2,
-        mr = (2 * rr - 2 * Wr) / (2 * Xr - 1),
-        Zr = [];
-      for (const xr of [-or, or])
-        for (const Vr of [-or, or])
-          for (let or = 0; or < Xr; or++) {
-            const dr = -rr + Wr + mr * (2 * or + .5);
-            Zr.push([mr, Wr, Wr, dr, xr, Vr]), Zr.push([Wr, mr, Wr, xr, dr, Vr]), Zr.push([Wr, Wr, mr, xr, Vr, dr])
+    function px() {
+      const xx = rx,
+        Ex = vx,
+        Hx = xx - Ex / 2,
+        Kx = (2 * xx - 2 * Ex) / (2 * Tx - 1),
+        Bx = [];
+      for (const rx of [-Hx, Hx])
+        for (const vx of [-Hx, Hx])
+          for (let Hx = 0; Hx < Tx; Hx++) {
+            const ox = -xx + Ex + Kx * (2 * Hx + .5);
+            Bx.push([Kx, Ex, Ex, ox, rx, vx]), Bx.push([Ex, Kx, Ex, rx, ox, vx]), Bx.push([Ex, Ex, Kx, rx, vx, ox])
           }
-      for (const xr of [-or, or])
-        for (const rr of [-or, or])
-          for (const mr of [-or, or]) Zr.push([Wr, Wr, Wr, xr, rr, mr]);
-      return Zr
+      for (const rx of [-Hx, Hx])
+        for (const xx of [-Hx, Hx])
+          for (const Kx of [-Hx, Hx]) Bx.push([Ex, Ex, Ex, rx, xx, Kx]);
+      return Bx
     }
   },
-  43450: (rr, Wr, or) => {
-    function mr(rr) {
-      return void 0 === rr ? void 0 : [rr[0], rr[1], rr[2]]
+  43633: (xx, Ex, Hx) => {
+    function Kx(xx) {
+      return void 0 === xx ? void 0 : [xx[0], xx[1], xx[2]]
     }
 
-    function xr(rr) {
-      const Wr = rr.particles;
+    function rx(xx) {
+      const Ex = xx.particles;
       return {
         opts: {
-          texture: Wr.texture,
-          capacity: Wr.capacity,
-          minLifeTime: Wr.minLifeTime,
-          maxLifeTime: Wr.maxLifeTime,
-          minSize: Wr.minSize,
-          maxSize: Wr.maxSize,
-          minEmitPower: Wr.minEmitPower,
-          maxEmitPower: Wr.maxEmitPower,
-          emitRate: Wr.emitRate,
-          gravity: mr(Wr.gravity),
-          dir1: mr(Wr.dir1),
-          dir2: mr(Wr.dir2),
-          colorGradients: Wr.colorGradients,
-          blendMode: Wr.blendMode
+          texture: Ex.texture,
+          capacity: Ex.capacity,
+          minLifeTime: Ex.minLifeTime,
+          maxLifeTime: Ex.maxLifeTime,
+          minSize: Ex.minSize,
+          maxSize: Ex.maxSize,
+          minEmitPower: Ex.minEmitPower,
+          maxEmitPower: Ex.maxEmitPower,
+          emitRate: Ex.emitRate,
+          gravity: Kx(Ex.gravity),
+          dir1: Kx(Ex.dir1),
+          dir2: Kx(Ex.dir2),
+          colorGradients: Ex.colorGradients,
+          blendMode: Ex.blendMode
         },
-        half: [Wr.width / 2, Wr.height / 2, Wr.depth / 2]
+        half: [Ex.width / 2, Ex.height / 2, Ex.depth / 2]
       }
     }
-    or.d(Wr, {
-      c: () => xr
+    Hx.d(Ex, {
+      d: () => rx
     })
   },
-  43442: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => xr,
-      e: () => mr
+  43624: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => rx,
+      g: () => Kx
     });
-    const mr = 130,
-      xr = {
+    const Kx = 130,
+      rx = {
         hat: {
           hat_0_0: 141,
           hat_0_1: 141,
@@ -230,38 +230,38 @@ export const modules = {
         }
       }
   },
-  42612: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Rr,
-      g: () => dr
+  42793: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => fx,
+      c: () => ox
     });
-    var mr = or(128);
-    const xr = JSON.parse('{"aura_rising_embers":{"offset":[0,-0.51,0],"ownInFirstPerson":false,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[254,11,11,1],"timeFraction":0},{"minColor":[254,192,57,0],"timeFraction":1}],"depth":0.5,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,1,0.2],"emitRate":12,"gravity":[0,1.5,0],"height":0.5,"maxEmitPower":0.35,"maxLifeTime":2.5,"maxSize":0.08,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"square_particle","width":2}},"aura_snowfall":{"offset":[0,2.6,0],"ownInFirstPerson":true,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[255,255,255,0.9],"timeFraction":0},{"minColor":[255,255,255,0],"timeFraction":1}],"depth":3,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,-1,0.2],"emitRate":12,"gravity":[0,-1.5,0],"height":0.2,"maxEmitPower":0.6,"maxLifeTime":2.5,"maxSize":0.15,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"snowflake","width":3}}}');
-    let Vr = JSON.parse('{"pet_brown_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_brown_reindeer_fly","land":"animation.cosmetic.pet_brown_reindeer_fly","perch":"animation.cosmetic.pet_brown_reindeer_sit","takeOff":"animation.cosmetic.pet_brown_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_brown_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly","trick":"animation.cosmetic.pet_reindeer_trick"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"trail":{"offset":[0,0.2,-0.2],"particles":{"blendMode":0,"capacity":48,"colorGradients":[{"maxColor":[235,205,255,1],"minColor":[190,245,255,1],"timeFraction":0},{"maxColor":[150,110,220,1],"minColor":[90,170,235,1],"timeFraction":0.5},{"minColor":[0,0,0,1],"timeFraction":1}],"depth":0.15,"dir1":[-0.3,0.2,-0.3],"dir2":[0.3,0.6,0.3],"emitRate":24,"gravity":[0,0.25,0],"height":0.15,"maxEmitPower":0.15,"maxLifeTime":0.9,"maxSize":0.14,"minEmitPower":0,"minLifeTime":0.5,"minSize":0.06,"texture":"glint","width":0.15}},"trick":{"lengthS":0.9,"maxGapS":12,"minGapS":6},"yawOffset":0},"pet_reindeer2":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0}}'),
-      Zr = xr;
+    var Kx = Hx(142);
+    const rx = JSON.parse('{"aura_rising_embers":{"offset":[0,-0.51,0],"ownInFirstPerson":false,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[254,11,11,1],"timeFraction":0},{"minColor":[254,192,57,0],"timeFraction":1}],"depth":0.5,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,1,0.2],"emitRate":12,"gravity":[0,1.5,0],"height":0.5,"maxEmitPower":0.35,"maxLifeTime":2.5,"maxSize":0.08,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"square_particle","width":2}},"aura_snowfall":{"offset":[0,2.6,0],"ownInFirstPerson":true,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[255,255,255,0.9],"timeFraction":0},{"minColor":[255,255,255,0],"timeFraction":1}],"depth":3,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,-1,0.2],"emitRate":12,"gravity":[0,-1.5,0],"height":0.2,"maxEmitPower":0.6,"maxLifeTime":2.5,"maxSize":0.15,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"snowflake","width":3}}}');
+    let vx = JSON.parse('{"pet_brown_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_brown_reindeer_fly","land":"animation.cosmetic.pet_brown_reindeer_fly","perch":"animation.cosmetic.pet_brown_reindeer_sit","takeOff":"animation.cosmetic.pet_brown_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_brown_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly","trick":"animation.cosmetic.pet_reindeer_trick"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"trail":{"offset":[0,0.2,-0.2],"particles":{"blendMode":0,"capacity":48,"colorGradients":[{"maxColor":[235,205,255,1],"minColor":[190,245,255,1],"timeFraction":0},{"maxColor":[150,110,220,1],"minColor":[90,170,235,1],"timeFraction":0.5},{"minColor":[0,0,0,1],"timeFraction":1}],"depth":0.15,"dir1":[-0.3,0.2,-0.3],"dir2":[0.3,0.6,0.3],"emitRate":24,"gravity":[0,0.25,0],"height":0.15,"maxEmitPower":0.15,"maxLifeTime":0.9,"maxSize":0.14,"minEmitPower":0,"minLifeTime":0.5,"minSize":0.06,"texture":"glint","width":0.15}},"trick":{"lengthS":0.9,"maxGapS":12,"minGapS":6},"yawOffset":0},"pet_reindeer2":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0}}'),
+      Bx = rx;
     new Map, new Map, new Map;
 
-    function dr(rr) {
-      var Wr;
-      return null !== (Wr = (0, mr.d)(Vr, rr)) && void 0 !== Wr ? Wr : null
+    function ox(xx) {
+      var Ex;
+      return null !== (Ex = (0, Kx.b)(vx, xx)) && void 0 !== Ex ? Ex : null
     }
 
-    function Rr(rr) {
-      var Wr;
-      return null !== (Wr = (0, mr.d)(Zr, rr)) && void 0 !== Wr ? Wr : null
+    function fx(xx) {
+      var Ex;
+      return null !== (Ex = (0, Kx.b)(Bx, xx)) && void 0 !== Ex ? Ex : null
     }
   },
-  43437: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Rr,
-      h: () => Xr,
-      k: () => gr,
-      l: () => Sr
+  43621: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      d: () => fx,
+      e: () => Tx,
+      f: () => cx,
+      h: () => hx
     });
-    var mr = or(128),
-      xr = or(2950),
-      Vr = or(43442);
-    const Zr = {
+    var Kx = Hx(142),
+      rx = Hx(3058),
+      vx = Hx(43624);
+    const Bx = {
         hat: {
           hat_0_0: 132,
           hat_0_1: 132,
@@ -385,224 +385,224 @@ export const modules = {
           head_21_4: 131
         }
       },
-      dr = ["hat", "head"];
-    class Rr {
+      ox = ["hat", "head"];
+    class fx {
       constructor() {
-        let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
-        this.random = rr, this.pose = {
+        let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
+        this.random = xx, this.pose = {
           pos: [0, 0, 0],
           yaw: 0,
           mode: "flying",
           seated: !1,
           moving: !1,
           clip: void 0
-        }, this.nU = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
+        }, this.KY = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
       }
-      step(rr) {
-        var Wr;
+      step(xx) {
+        var Ex;
         const {
-          feet: or,
-          heading: mr,
-          tuning: xr
-        } = rr, Vr = Math.min(Math.max(rr.dt, 0), .1), {
-          pose: Zr,
-          nU: dr,
-          target: Rr
+          feet: Hx,
+          heading: Kx,
+          tuning: rx
+        } = xx, vx = Math.min(Math.max(xx.dt, 0), .1), {
+          pose: Bx,
+          KY: ox,
+          target: fx
         } = this;
-        if (this.started && Vr > 0) {
-          const rr = Math.hypot(or[0] - this.lastFeet[0], or[1] - this.lastFeet[1], or[2] - this.lastFeet[2]);
-          this.speed += (rr / Vr - this.speed) * Math.min(Vr / .15, 1)
+        if (this.started && vx > 0) {
+          const xx = Math.hypot(Hx[0] - this.lastFeet[0], Hx[1] - this.lastFeet[1], Hx[2] - this.lastFeet[2]);
+          this.speed += (xx / vx - this.speed) * Math.min(vx / .15, 1)
         }
-        this.lastFeet[0] = or[0], this.lastFeet[1] = or[1], this.lastFeet[2] = or[2];
-        const Xr = this.speed > .3;
-        this.stillS = Xr ? 0 : this.stillS + Vr;
-        const nr = this.stillS >= .6 && !this.tricking(xr) ? "perched" : "flying";
-        "flying" === nr && "perched" === Zr.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += Vr, this.stepTrick(xr, "flying" === nr && Xr && this.sinceTakeOffS >= .4, Vr), Zr.mode = nr, Zr.moving = Xr;
-        const Er = Math.sin(mr),
-          Br = Math.cos(mr);
-        "perched" === nr ? (Sr(Rr, or, xr.perchOffset, Er, Br), Rr[1] += rr.headTopY - or[1]) : (Sr(Rr, or, xr.followOffset, Er, Br), Rr[1] += gr(xr, rr.timeS));
+        this.lastFeet[0] = Hx[0], this.lastFeet[1] = Hx[1], this.lastFeet[2] = Hx[2];
+        const Tx = this.speed > .3;
+        this.stillS = Tx ? 0 : this.stillS + vx;
+        const px = this.stillS >= .6 && !this.tricking(rx) ? "perched" : "flying";
+        "flying" === px && "perched" === Bx.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += vx, this.stepTrick(rx, "flying" === px && Tx && this.sinceTakeOffS >= .4, vx), Bx.mode = px, Bx.moving = Tx;
+        const Px = Math.sin(Kx),
+          Zx = Math.cos(Kx);
+        "perched" === px ? (hx(fx, Hx, rx.perchOffset, Px, Zx), fx[1] += xx.headTopY - Hx[1]) : (hx(fx, Hx, rx.followOffset, Px, Zx), fx[1] += cx(rx, xx.timeS));
         const {
-          pos: Nr
-        } = Zr, Ur = Math.hypot(Rr[0] - Nr[0], Rr[1] - Nr[1], Rr[2] - Nr[2]);
-        if (!this.started || Ur > 8 || "perched" === nr && (this.perchLocked || Ur < .05)) this.perchLocked = this.started && "perched" === nr, Nr[0] = Rr[0], Nr[1] = Rr[1], Nr[2] = Rr[2], dr[0] = dr[1] = dr[2] = 0;
+          pos: jx
+        } = Bx, Yx = Math.hypot(fx[0] - jx[0], fx[1] - jx[1], fx[2] - jx[2]);
+        if (!this.started || Yx > 8 || "perched" === px && (this.perchLocked || Yx < .05)) this.perchLocked = this.started && "perched" === px, jx[0] = fx[0], jx[1] = fx[1], jx[2] = fx[2], ox[0] = ox[1] = ox[2] = 0;
         else {
-          const rr = xr.followStiffness;
-          for (let Wr = 0; Wr < 3; Wr++) dr[Wr] += (rr * rr * (Rr[Wr] - Nr[Wr]) - 2 * rr * dr[Wr]) * Vr, Nr[Wr] += dr[Wr] * Vr
+          const xx = rx.followStiffness;
+          for (let Ex = 0; Ex < 3; Ex++) ox[Ex] += (xx * xx * (fx[Ex] - jx[Ex]) - 2 * xx * ox[Ex]) * vx, jx[Ex] += ox[Ex] * vx
         }
-        const zr = mr + xr.yawOffset;
-        var Dr;
-        return this.started ? Zr.yaw += ((Dr = zr - Zr.yaw) - 2 * Math.PI * Math.round(Dr / (2 * Math.PI))) * Math.min(8 * Vr, 1) : Zr.yaw = zr, this.started = !0, Zr.seated = "perched" === nr && this.perchLocked, Zr.clip = null === (Wr = xr.clips) || void 0 === Wr ? void 0 : Wr[this.VZ(nr, xr)], Zr
+        const Sx = Kx + rx.yawOffset;
+        var dx;
+        return this.started ? Bx.yaw += ((dx = Sx - Bx.yaw) - 2 * Math.PI * Math.round(dx / (2 * Math.PI))) * Math.min(8 * vx, 1) : Bx.yaw = Sx, this.started = !0, Bx.seated = "perched" === px && this.perchLocked, Bx.clip = null === (Ex = rx.clips) || void 0 === Ex ? void 0 : Ex[this.Xr(px, rx)], Bx
       }
       reset() {
         this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN, this.pose.mode = "flying", this.pose.seated = !1, this.pose.moving = !1
       }
-      tricking(rr) {
-        return void 0 !== rr.trick && this.trickS < rr.trick.lengthS
+      tricking(xx) {
+        return void 0 !== xx.trick && this.trickS < xx.trick.lengthS
       }
-      stepTrick(rr, Wr, or) {
-        var mr;
-        this.trickS += or;
+      stepTrick(xx, Ex, Hx) {
+        var Kx;
+        this.trickS += Hx;
         const {
-          trick: xr
-        } = rr;
-        xr && void 0 !== (null === (mr = rr.clips) || void 0 === mr ? void 0 : mr.trick) && Wr && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(xr)), this.untilTrickS -= or, this.untilTrickS <= 0 && !this.tricking(rr) && (this.trickS = 0, this.untilTrickS = this.trickGap(xr)))
+          trick: rx
+        } = xx;
+        rx && void 0 !== (null === (Kx = xx.clips) || void 0 === Kx ? void 0 : Kx.trick) && Ex && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(rx)), this.untilTrickS -= Hx, this.untilTrickS <= 0 && !this.tricking(xx) && (this.trickS = 0, this.untilTrickS = this.trickGap(rx)))
       }
-      trickGap(rr) {
+      trickGap(xx) {
         let {
-          minGapS: Wr,
-          maxGapS: or
-        } = rr;
-        return Wr + (or - Wr) * this.random()
+          minGapS: Ex,
+          maxGapS: Hx
+        } = xx;
+        return Ex + (Hx - Ex) * this.random()
       }
-      VZ(rr, Wr) {
-        return "perched" === rr ? this.perchLocked ? "perch" : "land" : this.tricking(Wr) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
+      Xr(xx, Ex) {
+        return "perched" === xx ? this.perchLocked ? "perch" : "land" : this.tricking(Ex) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
       }
     }
 
-    function gr(rr, Wr) {
-      return rr.bobAmplitude * Math.sin(2 * Math.PI * rr.bobHz * Wr)
+    function cx(xx, Ex) {
+      return xx.bobAmplitude * Math.sin(2 * Math.PI * xx.bobHz * Ex)
     }
 
-    function Xr(rr, Wr) {
-      let or = Vr.e;
-      for (const Vr of dr) {
-        const dr = rr[Vr];
-        if (void 0 === dr) continue;
-        const Rr = (0, mr.d)(Zr[Vr], dr);
-        void 0 !== Rr && Rr > or && !nr((0, mr.d)(xr.g[Vr], dr), Wr) && (or = Rr)
+    function Tx(xx, Ex) {
+      let Hx = vx.g;
+      for (const vx of ox) {
+        const ox = xx[vx];
+        if (void 0 === ox) continue;
+        const fx = (0, Kx.b)(Bx[vx], ox);
+        void 0 !== fx && fx > Hx && !px((0, Kx.b)(rx.e[vx], ox), Ex) && (Hx = fx)
       }
-      return (or - Vr.e) / 64
+      return (Hx - vx.g) / 64
     }
 
-    function nr(rr, Wr) {
-      var or;
-      const mr = null !== (or = null === rr || void 0 === rr ? void 0 : rr.attachments) && void 0 !== or ? or : [];
-      return mr.length > 0 && mr.every((rr => {
-        var or, mr;
-        return null !== (or = null === (mr = rr.hideOnArmourPartsEquip) || void 0 === mr ? void 0 : mr.some(Wr)) && void 0 !== or && or
+    function px(xx, Ex) {
+      var Hx;
+      const Kx = null !== (Hx = null === xx || void 0 === xx ? void 0 : xx.attachments) && void 0 !== Hx ? Hx : [];
+      return Kx.length > 0 && Kx.every((xx => {
+        var Hx, Kx;
+        return null !== (Hx = null === (Kx = xx.hideOnArmourPartsEquip) || void 0 === Kx ? void 0 : Kx.some(Ex)) && void 0 !== Hx && Hx
       }))
     }
 
-    function Sr(rr, Wr, or, mr, xr) {
-      const [Vr, Zr, dr] = or;
-      rr[0] = Wr[0] + Vr * xr + dr * mr, rr[1] = Wr[1] + Zr, rr[2] = Wr[2] - Vr * mr + dr * xr
+    function hx(xx, Ex, Hx, Kx, rx) {
+      const [vx, Bx, ox] = Hx;
+      xx[0] = Ex[0] + vx * rx + ox * Kx, xx[1] = Ex[1] + Bx, xx[2] = Ex[2] - vx * Kx + ox * rx
     }
   },
-  7063: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => Xr,
-      h: () => nr
+  7227: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      d: () => Tx,
+      g: () => px
     });
-    var mr = or(7071),
-      xr = or(20);
-    const Vr = .25,
-      Zr = .85,
-      dr = .02,
-      Rr = .01;
+    var Kx = Hx(7234),
+      rx = Hx(25);
+    const vx = .25,
+      Bx = .85,
+      ox = .02,
+      fx = .01;
 
-    function gr(rr, Wr, or, mr, xr, Vr, dr) {
+    function cx(xx, Ex, Hx, Kx, rx, vx, ox) {
       const {
-        waveform: Rr,
-        pitchHz: gr,
-        attackMs: Xr,
-        releaseMs: nr,
-        lowpassHz: Sr
-      } = or, Er = xr + mr.durationMs / 1e3, Br = gr * 2 ** (mr.semitones / 12), Nr = rr.createOscillator();
-      Nr.type = Rr, Nr.frequency.setValueAtTime(Br, xr), Nr.frequency.exponentialRampToValueAtTime(Br * 2 ** (mr.glideSemitones / 12), Er);
-      const Ur = xr + Math.min(Xr, mr.durationMs) / 1e3,
-        zr = rr.createGain();
-      zr.gain.setValueAtTime(0, xr), zr.gain.linearRampToValueAtTime(Vr, Ur), zr.gain.linearRampToValueAtTime(Vr * Zr, Math.max(Ur, Er - nr / 1e3)), zr.gain.linearRampToValueAtTime(0, Er);
-      const Dr = [Nr];
-      if (null !== Sr) {
-        const Wr = rr.createBiquadFilter();
-        Wr.type = "lowpass", Wr.frequency.value = Sr, Dr.push(Wr)
+        waveform: fx,
+        pitchHz: cx,
+        attackMs: Tx,
+        releaseMs: px,
+        lowpassHz: hx
+      } = Hx, Px = rx + Kx.durationMs / 1e3, Zx = cx * 2 ** (Kx.semitones / 12), jx = xx.createOscillator();
+      jx.type = fx, jx.frequency.setValueAtTime(Zx, rx), jx.frequency.exponentialRampToValueAtTime(Zx * 2 ** (Kx.glideSemitones / 12), Px);
+      const Yx = rx + Math.min(Tx, Kx.durationMs) / 1e3,
+        Sx = xx.createGain();
+      Sx.gain.setValueAtTime(0, rx), Sx.gain.linearRampToValueAtTime(vx, Yx), Sx.gain.linearRampToValueAtTime(vx * Bx, Math.max(Yx, Px - px / 1e3)), Sx.gain.linearRampToValueAtTime(0, Px);
+      const dx = [jx];
+      if (null !== hx) {
+        const Ex = xx.createBiquadFilter();
+        Ex.type = "lowpass", Ex.frequency.value = hx, dx.push(Ex)
       }
-      Dr.push(zr, Wr);
-      for (let Zr = 1; Zr < Dr.length; Zr++) Dr[Zr - 1].connect(Dr[Zr]);
-      return Nr.onended = () => {
-        for (const rr of Dr.slice(0, -1)) rr.disconnect();
-        dr()
-      }, Nr.start(xr), Nr.stop(Er), Nr
+      dx.push(Sx, Ex);
+      for (let Bx = 1; Bx < dx.length; Bx++) dx[Bx - 1].connect(dx[Bx]);
+      return jx.onended = () => {
+        for (const xx of dx.slice(0, -1)) xx.disconnect();
+        ox()
+      }, jx.start(rx), jx.stop(Px), jx
     }
 
-    function Xr(rr, Wr, or, mr, xr, Zr) {
-      if (0 === mr.length) return Zr(), () => {};
-      const Xr = Vr * or.volume * xr,
-        nr = rr.createGain();
-      nr.connect(Wr);
-      const Sr = rr.currentTime + dr,
-        Er = new Set;
-      for (const Vr of mr) {
-        const Wr = gr(rr, nr, or, Vr, Sr + Vr.atMs / 1e3, Xr * Vr.level, (() => {
-          Er.delete(Wr), 0 === Er.size && (nr.disconnect(), Zr())
+    function Tx(xx, Ex, Hx, Kx, rx, Bx) {
+      if (0 === Kx.length) return Bx(), () => {};
+      const Tx = vx * Hx.volume * rx,
+        px = xx.createGain();
+      px.connect(Ex);
+      const hx = xx.currentTime + ox,
+        Px = new Set;
+      for (const vx of Kx) {
+        const Ex = cx(xx, px, Hx, vx, hx + vx.atMs / 1e3, Tx * vx.level, (() => {
+          Px.delete(Ex), 0 === Px.size && (px.disconnect(), Bx())
         }));
-        Er.add(Wr)
+        Px.add(Ex)
       }
       return () => {
-        const Wr = rr.currentTime;
-        nr.gain.setTargetAtTime(0, Wr, Rr);
-        for (const rr of Er) try {
-          rr.stop(Wr + 5 * Rr)
+        const Ex = xx.currentTime;
+        px.gain.setTargetAtTime(0, Ex, fx);
+        for (const xx of Px) try {
+          xx.stop(Ex + 5 * fx)
         } catch {}
       }
     }
 
-    function nr(rr, Wr) {
-      var or;
-      const Vr = mr.Howler.ctx,
-        Zr = mr.Howler.masterGain;
-      if (!Vr || !Zr || !xr.d.get("soundOnFromAd")) return () => {};
-      const dr = mr.Howler;
-      return null === (or = dr._autoResume) || void 0 === or || or.call(dr), Xr(Vr, Zr, rr, Wr, xr.d.get("soundVolume"), (() => {
-        var rr;
-        null === (rr = dr._autoSuspend) || void 0 === rr || rr.call(dr)
+    function px(xx, Ex) {
+      var Hx;
+      const vx = Kx.Howler.ctx,
+        Bx = Kx.Howler.masterGain;
+      if (!vx || !Bx || !rx.d.get("soundOnFromAd")) return () => {};
+      const ox = Kx.Howler;
+      return null === (Hx = ox._autoResume) || void 0 === Hx || Hx.call(ox), Tx(vx, Bx, xx, Ex, rx.d.get("soundVolume"), (() => {
+        var xx;
+        null === (xx = ox._autoSuspend) || void 0 === xx || xx.call(ox)
       }))
     }
   },
-  63878: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      closeClientGame: () => CW,
-      createDefaultClientPlugins: () => aW
+  64126: (xx, Ex, Hx) => {
+    Hx.r(Ex), Hx.d(Ex, {
+      closeClientGame: () => QE,
+      createDefaultClientPlugins: () => bE
     });
-    var mr = or(423);
+    var Kx = Hx(468);
 
-    function xr() {
-      let rr;
+    function rx() {
+      let xx;
       return {
-        onCreate(Wr) {
-          rr = Wr
+        onCreate(Ex) {
+          xx = Ex
         },
         altVetoBlocks: ["Iron Chest"],
-        onPlayerAttemptAltAction(Wr, or, xr, Vr, Zr, dr) {
-          var Rr, gr;
-          if ("Iron Chest" !== rr.getMetaInfo(Zr).rootName) return;
-          if (!rr.hasEffect(Wr, "Thief")) return;
-          const Xr = rr.getBlockData(or, xr, Vr);
-          return rr.getPlayerDbId(Wr) !== (null === Xr || void 0 === Xr || null === (Rr = Xr.persisted) || void 0 === Rr || null === (gr = Rr.shared) || void 0 === gr ? void 0 : gr.ownerDbId) ? (rr.sendMessage(Wr, [{
+        onPlayerAttemptAltAction(Ex, Hx, rx, vx, Bx, ox) {
+          var fx, cx;
+          if ("Iron Chest" !== xx.getMetaInfo(Bx).rootName) return;
+          if (!xx.hasEffect(Ex, "Thief")) return;
+          const Tx = xx.getBlockData(Hx, rx, vx);
+          return xx.getPlayerDbId(Ex) !== (null === Tx || void 0 === Tx || null === (fx = Tx.persisted) || void 0 === fx || null === (cx = fx.shared) || void 0 === cx ? void 0 : cx.ownerDbId) ? (xx.sendMessage(Ex, [{
             str: {
               translationKey: "ironChest:thievesCannotOpen"
             },
             style: {
-              color: mr.E.redUiText
+              color: Kx.A.redUiText
             }
           }]), "preventAction") : void 0
         }
       }
     }
-    var Vr = or(3673),
-      Zr = or(727);
-    const dr = 8.4,
-      Rr = 1e-4,
-      gr = .15,
-      Xr = .04,
-      nr = [.12, .04, .12],
-      Sr = 26,
-      Er = {
+    var vx = Hx(3722),
+      Bx = Hx(759);
+    const ox = 8.4,
+      fx = 1e-4,
+      cx = .15,
+      Tx = .04,
+      px = [.12, .04, .12],
+      hx = 26,
+      Px = {
         texture: "fishingFishSilhouette",
         mipmaps: !1,
         capacity: 1,
-        minLifeTime: Rr,
-        maxLifeTime: Rr,
+        minLifeTime: fx,
+        maxLifeTime: fx,
         minSize: .55,
         maxSize: .55,
         minEmitPower: 0,
@@ -615,9 +615,9 @@ export const modules = {
           timeFraction: 1,
           minColor: [0, 0, 0, 1]
         }],
-        blendMode: Vr.e.Standard
+        blendMode: vx.f.Standard
       },
-      Br = {
+      Zx = {
         texture: "bubble",
         mipmaps: !1,
         capacity: 96,
@@ -627,7 +627,7 @@ export const modules = {
         maxSize: .19,
         minEmitPower: .2,
         maxEmitPower: .55,
-        emitRate: Sr,
+        emitRate: hx,
         gravity: [0, .3, 0],
         dir1: [-.3, .3, -.3],
         dir2: [.3, .7, .3],
@@ -641,159 +641,159 @@ export const modules = {
           timeFraction: 1,
           minColor: [178.5, 229.5, 255, 0]
         }],
-        blendMode: Vr.e.Standard
+        blendMode: vx.f.Standard
       },
-      Nr = [0, 0, 0],
-      Ur = [0, 0, 0];
+      jx = [0, 0, 0],
+      Yx = [0, 0, 0];
 
-    function zr(rr) {
-      const Wr = new Map;
-      let or = null;
+    function Sx(xx) {
+      const Ex = new Map;
+      let Hx = null;
 
-      function mr(rr) {
-        var Wr, or;
-        null === (Wr = rr.bubbles) || void 0 === Wr || Wr.stop(), null === (or = rr.fish) || void 0 === or || or.stop()
+      function Kx(xx) {
+        var Ex, Hx;
+        null === (Ex = xx.bubbles) || void 0 === Ex || Ex.stop(), null === (Hx = xx.fish) || void 0 === Hx || Hx.stop()
       }
 
-      function xr(or) {
-        if (!or.readDrawnPosition(rr, Ur)) {
-          for (const rr of Wr.values()) {
-            var mr;
-            null === (mr = rr.bubbles) || void 0 === mr || mr.setEmitRate(0)
+      function rx(Hx) {
+        if (!Hx.readDrawnPosition(xx, Yx)) {
+          for (const xx of Ex.values()) {
+            var Kx;
+            null === (Kx = xx.bubbles) || void 0 === Kx || Kx.setEmitRate(0)
           }
           return
         }
-        const xr = performance.now();
-        for (const [rr, Zr] of Wr) {
-          var Vr;
-          if (null === (Vr = Zr.bubbles) || void 0 === Vr || Vr.setEmitRate(0), !or.readDrawnPosition(rr, Nr)) continue;
-          if (!((Nr[0] - Ur[0]) ** 2 + (Nr[1] - Ur[1]) ** 2 + (Nr[2] - Ur[2]) ** 2 < 900)) continue;
-          const Wr = Math.max(0, Zr.biteAt - xr),
-            mr = Zr.approachDurationMs > 0 ? Math.min(1, 1 - Wr / Zr.approachDurationMs) : 1,
-            Rr = (Zr.approachDurationMs - Wr) / 1e3,
-            zr = Zr.phase + .25 * Math.sin(1.7 * Rr + Zr.phase),
-            Dr = Math.min(Zr.approachDurationMs / 3e3 * 2.8, dr) * (1 - mr) * (1 + .15 * Math.sin(2.1 * Rr + Zr.phase)),
-            pr = Math.min(1, 4 * (1 - mr)),
-            Kr = (.45 * Math.sin(4.1 * Rr + Zr.phase) + .18 * Math.sin(9.7 * Rr + 2 * Zr.phase)) * pr,
-            Lr = Nr[0] + Math.cos(zr) * Dr - Math.sin(zr) * Kr,
-            lr = Math.ceil(Zr.surfaceY),
-            Qr = Nr[2] + Math.sin(zr) * Dr + Math.cos(zr) * Kr,
+        const rx = performance.now();
+        for (const [xx, Bx] of Ex) {
+          var vx;
+          if (null === (vx = Bx.bubbles) || void 0 === vx || vx.setEmitRate(0), !Hx.readDrawnPosition(xx, jx)) continue;
+          if (!((jx[0] - Yx[0]) ** 2 + (jx[1] - Yx[1]) ** 2 + (jx[2] - Yx[2]) ** 2 < 900)) continue;
+          const Ex = Math.max(0, Bx.biteAt - rx),
+            Kx = Bx.approachDurationMs > 0 ? Math.min(1, 1 - Ex / Bx.approachDurationMs) : 1,
+            fx = (Bx.approachDurationMs - Ex) / 1e3,
+            Sx = Bx.phase + .25 * Math.sin(1.7 * fx + Bx.phase),
+            dx = Math.min(Bx.approachDurationMs / 3e3 * 2.8, ox) * (1 - Kx) * (1 + .15 * Math.sin(2.1 * fx + Bx.phase)),
+            Gx = Math.min(1, 4 * (1 - Kx)),
+            ux = (.45 * Math.sin(4.1 * fx + Bx.phase) + .18 * Math.sin(9.7 * fx + 2 * Bx.phase)) * Gx,
+            ax = jx[0] + Math.cos(Sx) * dx - Math.sin(Sx) * ux,
+            Rx = Math.ceil(Bx.surfaceY),
+            tx = jx[2] + Math.sin(Sx) * dx + Math.cos(Sx) * ux,
             {
-              fishAt: Fr,
-              bubblesAt: ar
-            } = Zr;
-          Fr[0] = ar[0] = Lr, Fr[1] = lr + gr, ar[1] = lr + Xr, Fr[2] = ar[2] = Qr, Zr.fish ??= or.createParticles(Er, {
-            pos: Fr
-          }), Zr.fish.moveTo(Fr), Zr.fish.emit(1), Zr.bubbles ??= or.createParticles(Br, {
-            pos: ar,
-            half: nr
-          }), Zr.bubbles.moveTo(ar), Zr.bubbles.setEmitRate(Sr + 32 * (.5 + .5 * Math.sin(9 * Rr + Zr.phase)) ** 4 + 13 * mr)
+              fishAt: Ax,
+              bubblesAt: bx
+            } = Bx;
+          Ax[0] = bx[0] = ax, Ax[1] = Rx + cx, bx[1] = Rx + Tx, Ax[2] = bx[2] = tx, Bx.fish ??= Hx.createParticles(Px, {
+            pos: Ax
+          }), Bx.fish.moveTo(Ax), Bx.fish.emit(1), Bx.bubbles ??= Hx.createParticles(Zx, {
+            pos: bx,
+            half: px
+          }), Bx.bubbles.moveTo(bx), Bx.bubbles.setEmitRate(hx + 32 * (.5 + .5 * Math.sin(9 * fx + Bx.phase)) ** 4 + 13 * Kx)
         }
       }
       return {
-        onCreate(rr) {
-          or = rr
+        onCreate(xx) {
+          Hx = xx
         },
         onAfterRender() {
-          or && xr(or)
+          Hx && rx(Hx)
         },
         onClose() {
-          for (const rr of Wr.values()) mr(rr);
-          Wr.clear(), or = null
+          for (const xx of Ex.values()) Kx(xx);
+          Ex.clear(), Hx = null
         },
-        onReceivedMessageFromServer(rr, or) {
-          if (rr !== Zr.t) return;
+        onReceivedMessageFromServer(xx, Hx) {
+          if (xx !== Bx.u) return;
           const {
-            hookId: xr,
-            waiting: Vr
-          } = or;
-          if (Vr) Wr.has(xr) || Wr.set(xr, {
+            hookId: rx,
+            waiting: vx
+          } = Hx;
+          if (vx) Ex.has(rx) || Ex.set(rx, {
             bubbles: null,
             fish: null,
             fishAt: [0, 0, 0],
             bubblesAt: [0, 0, 0],
-            biteAt: performance.now() + Vr.remainingMs,
-            approachDurationMs: Vr.durationMs,
-            surfaceY: Vr.surfaceY,
+            biteAt: performance.now() + vx.remainingMs,
+            approachDurationMs: vx.durationMs,
+            surfaceY: vx.surfaceY,
             phase: Math.random() * Math.PI * 2
           });
           else {
-            const rr = Wr.get(xr);
-            rr && mr(rr), Wr.delete(xr)
+            const xx = Ex.get(rx);
+            xx && Kx(xx), Ex.delete(rx)
           }
         }
       }
     }
-    var Dr = or(7063),
-      pr = or(7058);
+    var dx = Hx(7227),
+      Gx = Hx(7210);
 
-    function Kr(rr) {
-      let Wr, or = null,
-        mr = null;
-      const xr = () => {
-        var rr;
-        null === (rr = mr) || void 0 === rr || rr(), mr = null
+    function ux(xx) {
+      let Ex, Hx = null,
+        Kx = null;
+      const rx = () => {
+        var xx;
+        null === (xx = Kx) || void 0 === xx || xx(), Kx = null
       };
       return {
-        onCreate(mr) {
-          Wr = mr, or = Wr.getClientOption(rr, "dialogue")
+        onCreate(Kx) {
+          Ex = Kx, Hx = Ex.getClientOption(xx, "dialogue")
         },
         onAfterRender() {
-          if (!Wr) return;
-          const Vr = Wr.getClientOption(rr, "dialogue");
-          if (Vr === or) return;
-          if (or = Vr, xr(), !Vr || !1 === Vr.animateIn) return;
+          if (!Ex) return;
+          const vx = Ex.getClientOption(xx, "dialogue");
+          if (vx === Hx) return;
+          if (Hx = vx, rx(), !vx || !1 === vx.animateIn) return;
           const {
-            plan: Zr,
-            synth: dr
-          } = (0, pr.d)(Vr);
-          dr && (mr = (0, Dr.h)(dr, Zr.blips))
+            plan: Bx,
+            synth: ox
+          } = (0, Gx.f)(vx);
+          ox && (Kx = (0, dx.g)(ox, Bx.blips))
         },
-        onClose: xr
+        onClose: rx
       }
     }
-    var Lr = or(63884);
-    const lr = [
+    var ax = Hx(64128);
+    const Rx = [
         [-.3125, -.25],
         [.3125, -.25],
         [.3125, .25],
         [-.3125, .25]
       ],
-      Qr = [0, 1 / 3, 1, 1 / 3, 1, 0, 0, 0],
-      Fr = [0, 1, 2, 0, 2, 3];
+      tx = [0, 1 / 3, 1, 1 / 3, 1, 0, 0, 0],
+      Ax = [0, 1, 2, 0, 2, 3];
 
-    function ar(rr, Wr, or) {
-      var mr;
-      let [xr, Vr, Zr] = Wr;
-      if (rr.hasPackModel("Furnace")) return null;
-      const dr = ((null !== (mr = rr.getMetaInfo(or).rot) && void 0 !== mr ? mr : 1) - 1) * Math.PI / 2,
-        Rr = Math.PI + dr,
-        gr = Math.cos(Rr),
-        Xr = Math.sin(Rr),
-        nr = [];
-      for (const [Br, Nr] of lr) nr.push(Br * gr, Nr, -Br * Xr);
-      const Sr = {
-          positions: nr,
-          indices: Fr,
-          uvs: Qr
+    function bx(xx, Ex, Hx) {
+      var Kx;
+      let [rx, vx, Bx] = Ex;
+      if (xx.hasPackModel("Furnace")) return null;
+      const ox = ((null !== (Kx = xx.getMetaInfo(Hx).rot) && void 0 !== Kx ? Kx : 1) - 1) * Math.PI / 2,
+        fx = Math.PI + ox,
+        cx = Math.cos(fx),
+        Tx = Math.sin(fx),
+        px = [];
+      for (const [Zx, jx] of Rx) px.push(Zx * cx, jx, -Zx * Tx);
+      const hx = {
+          positions: px,
+          indices: Ax,
+          uvs: tx
         },
-        Er = [xr + .5 + .51 * Math.sin(dr), Vr + .375, Zr + .5 + .51 * Math.cos(dr)];
-      return rr.createGameMesh(Sr, {
+        Px = [rx + .5 + .51 * Math.sin(ox), vx + .375, Bx + .5 + .51 * Math.cos(ox)];
+      return xx.createGameMesh(hx, {
         kind: "furnaceFire"
-      }, Er)
+      }, Px)
     }
 
-    function Cr(rr) {
-      return Math.floor(rr / 200) % 3
+    function Qx(xx) {
+      return Math.floor(xx / 200) % 3
     }
 
-    function Ar(rr, Wr, or) {
-      rr.setGameMesh(Wr, {
-        uvOffset: [0, or / 3]
+    function nx(xx, Ex, Hx) {
+      xx.setGameMesh(Ex, {
+        uvOffset: [0, Hx / 3]
       })
     }
-    const fr = [.12, .025, .12],
-      wr = [{
+    const wx = [.12, .025, .12],
+      Dx = [{
         style: {
           colours: [
             [176, 176, 182],
@@ -806,7 +806,7 @@ export const modules = {
           lift: .12,
           spread: .12,
           count: 6,
-          blendMode: Vr.e.Standard,
+          blendMode: vx.f.Standard,
           soft: !0
         },
         perSecond: 7
@@ -823,144 +823,144 @@ export const modules = {
           lift: -.6,
           spread: .35,
           count: 10,
-          blendMode: Vr.e.Add,
+          blendMode: vx.f.Add,
           soft: !1
         },
         perSecond: 6
       }];
-    class Or {
+    class Fx {
       constructor() {
         this.puffers = null, this.smokes = [], this.renderFrame = 0, this.shownFireFrame = -1, this.centre = [0, 0, 0]
       }
-      start(rr, Wr) {
-        const or = rr.getBlockId(Wr[0], Wr[1], Wr[2]);
-        if ("Furnace" !== rr.getMetaInfo(or).rootName) return;
-        const mr = performance.now();
-        let xr = this.smokes.find((rr => rr.pos[0] === Wr[0] && rr.pos[1] === Wr[1] && rr.pos[2] === Wr[2] && rr.bX === or));
-        if (xr || (xr = {
-            pos: [Wr[0], Wr[1], Wr[2]],
-            bX: or,
-            endMs: mr,
+      start(xx, Ex) {
+        const Hx = xx.getBlockId(Ex[0], Ex[1], Ex[2]);
+        if ("Furnace" !== xx.getMetaInfo(Hx).rootName) return;
+        const Kx = performance.now();
+        let rx = this.smokes.find((xx => xx.pos[0] === Ex[0] && xx.pos[1] === Ex[1] && xx.pos[2] === Ex[2] && xx.fT === Hx));
+        if (rx || (rx = {
+            pos: [Ex[0], Ex[1], Ex[2]],
+            fT: Hx,
+            endMs: Kx,
             lastBurstMs: -1 / 0,
-            pending: new Array(wr.length).fill(0),
-            fire: ar(rr, Wr, or)
-          }, this.smokes.push(xr), null !== xr.fire && (Ar(rr, xr.fire, Cr(mr)), this.shownFireFrame = -1)), xr.endMs = mr + 6e3, this.smokes.length > 4) {
-          const Wr = this.smokes.reduce(((rr, Wr) => Wr.endMs < rr.endMs ? Wr : rr));
-          kr(rr, Wr), this.smokes.splice(this.smokes.indexOf(Wr), 1)
+            pending: new Array(Dx.length).fill(0),
+            fire: bx(xx, Ex, Hx)
+          }, this.smokes.push(rx), null !== rx.fire && (nx(xx, rx.fire, Qx(Kx)), this.shownFireFrame = -1)), rx.endMs = Kx + 6e3, this.smokes.length > 4) {
+          const Ex = this.smokes.reduce(((xx, Ex) => Ex.endMs < xx.endMs ? Ex : xx));
+          Xx(xx, Ex), this.smokes.splice(this.smokes.indexOf(Ex), 1)
         }
-        mr - xr.lastBurstMs >= 300 && (xr.lastBurstMs = mr, wr.forEach(((rr, Wr) => {
-          xr.pending[Wr] += rr.style.count
+        Kx - rx.lastBurstMs >= 300 && (rx.lastBurstMs = Kx, Dx.forEach(((xx, Ex) => {
+          rx.pending[Ex] += xx.style.count
         })))
       }
-      onAfterRender(rr, Wr) {
+      onAfterRender(xx, Ex) {
         if (0 === this.smokes.length) return;
         this.renderFrame++;
-        const or = performance.now();
-        this.smokes = this.smokes.filter((Wr => {
-          const [mr, xr, Vr] = Wr.pos, Zr = or < Wr.endMs && rr.getBlockId(mr, xr, Vr) === Wr.bX;
-          return Zr || kr(rr, Wr), Zr
+        const Hx = performance.now();
+        this.smokes = this.smokes.filter((Ex => {
+          const [Kx, rx, vx] = Ex.pos, Bx = Hx < Ex.endMs && xx.getBlockId(Kx, rx, vx) === Ex.fT;
+          return Bx || Xx(xx, Ex), Bx
         }));
-        const mr = Cr(or);
-        if (mr !== this.shownFireFrame) {
-          this.shownFireFrame = mr;
-          for (const Wr of this.smokes) null !== Wr.fire && Ar(rr, Wr.fire, mr)
+        const Kx = Qx(Hx);
+        if (Kx !== this.shownFireFrame) {
+          this.shownFireFrame = Kx;
+          for (const Ex of this.smokes) null !== Ex.fire && nx(xx, Ex.fire, Kx)
         }
-        if (!rr.particlesEnabled()) {
-          for (const rr of this.smokes) rr.pending.fill(0);
+        if (!xx.particlesEnabled()) {
+          for (const xx of this.smokes) xx.pending.fill(0);
           return
         }
-        const xr = Math.min(Wr, 250) / 1e3;
-        for (const Vr of this.smokes) {
-          const [Wr, mr, Zr] = Vr.pos;
-          if (0 !== rr.getBlockId(Wr, mr + 1, Zr)) {
-            Vr.pending.fill(0);
+        const rx = Math.min(Ex, 250) / 1e3;
+        for (const vx of this.smokes) {
+          const [Ex, Kx, Bx] = vx.pos;
+          if (0 !== xx.getBlockId(Ex, Kx + 1, Bx)) {
+            vx.pending.fill(0);
             continue
           }
-          const dr = (Vr.endMs - or) / 6e3,
-            Rr = this.centre;
-          Rr[0] = Wr + .5, Rr[1] = mr + 1.275, Rr[2] = Zr + .5, wr.forEach(((Wr, or) => {
-            Vr.pending[or] += Wr.perSecond * dr * xr;
-            const mr = Math.floor(Vr.pending[or]);
-            mr > 0 && this.emit(rr, or, Rr, mr) && (Vr.pending[or] -= mr)
+          const ox = (vx.endMs - Hx) / 6e3,
+            fx = this.centre;
+          fx[0] = Ex + .5, fx[1] = Kx + 1.275, fx[2] = Bx + .5, Dx.forEach(((Ex, Hx) => {
+            vx.pending[Hx] += Ex.perSecond * ox * rx;
+            const Kx = Math.floor(vx.pending[Hx]);
+            Kx > 0 && this.emit(xx, Hx, fx, Kx) && (vx.pending[Hx] -= Kx)
           }))
         }
       }
-      dispose(rr) {
-        for (const or of this.smokes) kr(rr, or);
+      dispose(xx) {
+        for (const Hx of this.smokes) Xx(xx, Hx);
         this.smokes = [];
-        for (const or of null !== (Wr = this.puffers) && void 0 !== Wr ? Wr : []) {
-          var Wr;
-          or.dispose()
+        for (const Hx of null !== (Ex = this.puffers) && void 0 !== Ex ? Ex : []) {
+          var Ex;
+          Hx.dispose()
         }
         this.puffers = null
       }
-      emit(rr, Wr, or, mr) {
-        return this.puffers ??= wr.map((rr => {
+      emit(xx, Ex, Hx, Kx) {
+        return this.puffers ??= Dx.map((xx => {
           let {
-            style: Wr,
-            perSecond: or
-          } = rr;
-          const mr = (Wr.count / .3 + or) * Wr.life[1];
-          return new Lr.f(Wr, Math.ceil(4 * mr), fr)
-        })), this.puffers[Wr].emit(rr, or, this.renderFrame, mr)
+            style: Ex,
+            perSecond: Hx
+          } = xx;
+          const Kx = (Ex.count / .3 + Hx) * Ex.life[1];
+          return new ax.c(Ex, Math.ceil(4 * Kx), wx)
+        })), this.puffers[Ex].emit(xx, Hx, this.renderFrame, Kx)
       }
     }
 
-    function kr(rr, Wr) {
-      null !== Wr.fire && (rr.disposeGameMesh(Wr.fire), Wr.fire = null)
+    function Xx(xx, Ex) {
+      null !== Ex.fire && (xx.disposeGameMesh(Ex.fire), Ex.fire = null)
     }
 
-    function hr() {
-      let rr;
-      const Wr = new Or;
+    function qx() {
+      let xx;
+      const Ex = new Fx;
       return {
-        onCreate(Wr) {
-          rr = Wr
+        onCreate(Ex) {
+          xx = Ex
         },
-        onReceivedMessageFromServer(or, mr) {
-          or === Zr.v && Wr.start(rr, mr)
+        onReceivedMessageFromServer(Hx, Kx) {
+          Hx === Bx.w && Ex.start(xx, Kx)
         },
-        onAfterRender(or) {
-          Wr.onAfterRender(rr, or)
+        onAfterRender(Hx) {
+          Ex.onAfterRender(xx, Hx)
         },
         onClose() {
-          Wr.dispose(rr)
+          Ex.dispose(xx)
         }
       }
     }
-    var cr = or(860),
-      br = or(42612),
-      Gr = or(43437),
-      tr = or(43450);
-    class er {
-      constructor(rr, Wr, or) {
-        this.api = rr, this.wearer = Wr, this.name = or, this.model = null, this.madeFrom = null, this.perchedWith = null, this.motion = new Gr.d, this.trail = void 0, this.trailAllowed = !1, this.shown = !1, this.raised = 0, this.rise = 0, this.trail = new Ir(rr, {
+    var gx = Hx(873),
+      Vx = Hx(42793),
+      Ix = Hx(43621),
+      lx = Hx(43633);
+    class yx {
+      constructor(xx, Ex, Hx) {
+        this.api = xx, this.wearer = Ex, this.name = Hx, this.model = null, this.madeFrom = null, this.perchedWith = null, this.motion = new Ix.d, this.trail = void 0, this.trailAllowed = !1, this.shown = !1, this.raised = 0, this.rise = 0, this.trail = new Ux(xx, {
           local: !1
         })
       }
-      update(rr) {
-        var Wr;
-        const or = (0, br.g)(this.name);
-        if (!or) return void this.dispose();
-        if (!this.madeFrom || this.madeFrom.model === or.model && this.madeFrom.scale === or.scale || this.freeModel(), !this.model && (this.model = this.api.createCosmeticModel(or.model, or.scale), this.madeFrom = or, !this.model)) return this.trail.stop(), void this.raiseNametag(0);
-        if (!(rr.drawn && !rr.ownFirstPerson)) return this.trail.update(this.trailOf(or), null, 0), this.setShown(!1), this.raiseNametag(0), void this.motion.reset();
-        const mr = this.motion.step({
-          dt: rr.dt,
-          feet: rr.feet,
-          heading: rr.heading,
-          headTopY: rr.headTopY + this.rise,
-          tuning: or,
-          timeS: rr.timeS
+      update(xx) {
+        var Ex;
+        const Hx = (0, Vx.c)(this.name);
+        if (!Hx) return void this.dispose();
+        if (!this.madeFrom || this.madeFrom.model === Hx.model && this.madeFrom.scale === Hx.scale || this.freeModel(), !this.model && (this.model = this.api.createCosmeticModel(Hx.model, Hx.scale), this.madeFrom = Hx, !this.model)) return this.trail.stop(), void this.raiseNametag(0);
+        if (!(xx.drawn && !xx.ownFirstPerson)) return this.trail.update(this.trailOf(Hx), null, 0), this.setShown(!1), this.raiseNametag(0), void this.motion.reset();
+        const Kx = this.motion.step({
+          dt: xx.dt,
+          feet: xx.feet,
+          heading: xx.heading,
+          headTopY: xx.headTopY + this.rise,
+          tuning: Hx,
+          timeS: xx.timeS
         });
-        this.model.setPose(mr.pos, mr.yaw + Math.PI), this.model.setClip(null !== (Wr = mr.clip) && void 0 !== Wr ? Wr : null);
-        const xr = mr.seated ? or : null;
-        xr !== this.perchedWith && (this.perchedWith = xr, this.setPerch()), this.setShown(!0), this.raiseNametag(or.nametagRaise + this.rise), this.trail.update(this.trailOf(or), "flying" === mr.mode && mr.moving ? mr.pos : null, mr.yaw)
+        this.model.setPose(Kx.pos, Kx.yaw + Math.PI), this.model.setClip(null !== (Ex = Kx.clip) && void 0 !== Ex ? Ex : null);
+        const rx = Kx.seated ? Hx : null;
+        rx !== this.perchedWith && (this.perchedWith = rx, this.setPerch()), this.setShown(!0), this.raiseNametag(Hx.nametagRaise + this.rise), this.trail.update(this.trailOf(Hx), "flying" === Kx.mode && Kx.moving ? Kx.pos : null, Kx.yaw)
       }
-      allowTrail(rr) {
-        this.trailAllowed = rr
+      allowTrail(xx) {
+        this.trailAllowed = xx
       }
-      wearOver(rr) {
-        rr !== this.rise && (this.rise = rr, this.setPerch())
+      wearOver(xx) {
+        xx !== this.rise && (this.rise = xx, this.setPerch())
       }
       refreshNametag() {
         0 !== this.raised && this.api.setNametagOffset(this.wearer, this.raised)
@@ -968,101 +968,101 @@ export const modules = {
       dispose() {
         this.freeModel(), this.trail.stop(), this.raiseNametag(0)
       }
-      trailOf(rr) {
-        var Wr;
-        return this.trailAllowed && null !== (Wr = rr.trail) && void 0 !== Wr ? Wr : null
+      trailOf(xx) {
+        var Ex;
+        return this.trailAllowed && null !== (Ex = xx.trail) && void 0 !== Ex ? Ex : null
       }
-      raiseNametag(rr) {
-        rr !== this.raised && (this.raised = rr, this.api.setNametagOffset(this.wearer, rr))
+      raiseNametag(xx) {
+        xx !== this.raised && (this.raised = xx, this.api.setNametagOffset(this.wearer, xx))
       }
       freeModel() {
-        var rr;
-        null === (rr = this.model) || void 0 === rr || rr.dispose(), this.model = null, this.madeFrom = null, this.perchedWith = null, this.shown = !1, this.motion.reset()
+        var xx;
+        null === (xx = this.model) || void 0 === xx || xx.dispose(), this.model = null, this.madeFrom = null, this.perchedWith = null, this.shown = !1, this.motion.reset()
       }
       setPerch() {
-        var rr;
-        const Wr = this.perchedWith;
-        var or;
-        if (!Wr) return void(null === (or = this.model) || void 0 === or || or.setPerch(null));
-        const [mr, xr, Vr] = Wr.perchOffset;
-        null === (rr = this.model) || void 0 === rr || rr.setPerch({
-          WZ: this.wearer,
-          offset: [mr, xr + this.rise, Vr],
-          yaw: Wr.yawOffset
+        var xx;
+        const Ex = this.perchedWith;
+        var Hx;
+        if (!Ex) return void(null === (Hx = this.model) || void 0 === Hx || Hx.setPerch(null));
+        const [Kx, rx, vx] = Ex.perchOffset;
+        null === (xx = this.model) || void 0 === xx || xx.setPerch({
+          nr: this.wearer,
+          offset: [Kx, rx + this.rise, vx],
+          yaw: Ex.yawOffset
         })
       }
-      setShown(rr) {
-        this.model && rr !== this.shown && (this.shown = rr, this.model.setVisible(rr))
+      setShown(xx) {
+        this.model && xx !== this.shown && (this.shown = xx, this.model.setVisible(xx))
       }
     }
-    class Ir {
-      constructor(rr, Wr) {
-        this.api = rr, this.opts = Wr, this.particles = null, this.madeFrom = null, this.half = [0, 0, 0], this.emitting = !1, this.centre = [0, 0, 0]
+    class Ux {
+      constructor(xx, Ex) {
+        this.api = xx, this.opts = Ex, this.particles = null, this.madeFrom = null, this.half = [0, 0, 0], this.emitting = !1, this.centre = [0, 0, 0]
       }
-      update(rr, Wr, or) {
-        let mr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null !== Wr;
-        if (rr !== this.madeFrom && this.stop(), !rr) return;
-        const xr = mr && null !== Wr;
-        if (Wr) {
+      update(xx, Ex, Hx) {
+        let Kx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null !== Ex;
+        if (xx !== this.madeFrom && this.stop(), !xx) return;
+        const rx = Kx && null !== Ex;
+        if (Ex) {
           const {
-            centre: mr
+            centre: Kx
           } = this;
-          if ((0, Gr.l)(mr, Wr, rr.offset, Math.sin(or), Math.cos(or)), this.particles) this.particles.moveTo(mr, this.half);
-          else if (xr) {
-            const Wr = (0, tr.c)(rr);
-            this.half = Wr.half, this.particles = this.api.createParticles({
-              ...Wr.opts,
+          if ((0, Ix.h)(Kx, Ex, xx.offset, Math.sin(Hx), Math.cos(Hx)), this.particles) this.particles.moveTo(Kx, this.half);
+          else if (rx) {
+            const Ex = (0, lx.d)(xx);
+            this.half = Ex.half, this.particles = this.api.createParticles({
+              ...Ex.opts,
               isLocal: this.opts.local
             }, {
-              pos: mr,
-              half: Wr.half
-            }), this.madeFrom = rr, this.emitting = !0
+              pos: Kx,
+              half: Ex.half
+            }), this.madeFrom = xx, this.emitting = !0
           }
         }
-        this.particles && xr !== this.emitting && (this.emitting = xr, this.particles.setEmitRate(xr ? rr.particles.emitRate : 0))
+        this.particles && rx !== this.emitting && (this.emitting = rx, this.particles.setEmitRate(rx ? xx.particles.emitRate : 0))
       }
       stop() {
-        var rr;
-        null === (rr = this.particles) || void 0 === rr || rr.stop(), this.particles = null, this.madeFrom = null
+        var xx;
+        null === (xx = this.particles) || void 0 === xx || xx.stop(), this.particles = null, this.madeFrom = null
       }
     }
-    class vr {
-      constructor(rr, Wr) {
-        this.name = Wr, this.particles = void 0, this.particles = new Ir(rr, {
+    class kx {
+      constructor(xx, Ex) {
+        this.name = Ex, this.particles = void 0, this.particles = new Ux(xx, {
           local: !0
         })
       }
-      update(rr) {
-        const Wr = (0, br.d)(this.name),
-          or = null !== Wr && (rr.ownFirstPerson ? Wr.ownInFirstPerson : rr.drawn);
-        this.particles.update(Wr, rr.placed ? rr.feet : null, rr.heading, or)
+      update(xx) {
+        const Ex = (0, Vx.b)(this.name),
+          Hx = null !== Ex && (xx.ownFirstPerson ? Ex.ownInFirstPerson : xx.drawn);
+        this.particles.update(Ex, xx.placed ? xx.feet : null, xx.heading, Hx)
       }
       stop() {
         this.particles.stop()
       }
     }
-    const Mr = .25,
-      Jr = 48,
-      qr = 4,
-      Hr = 24,
-      ur = 12,
-      Tr = 12,
-      Yr = .6,
-      sr = 1 / cr.c.playerEyeToHeightRatio;
+    const Mx = .25,
+      Jx = 48,
+      ex = 4,
+      mx = 24,
+      Lx = 12,
+      Ox = 12,
+      Wx = .6,
+      ix = 1 / gx.f.playerEyeToHeightRatio;
 
-    function yr(rr, Wr, or) {
-      const mr = rr.filter((rr => rr[Wr] <= Jr));
-      return mr.sort(((rr, or) => rr[Wr] - or[Wr])), new Set(mr.slice(0, or).map((rr => rr.id)))
+    function zx(xx, Ex, Hx) {
+      const Kx = xx.filter((xx => xx[Ex] <= Jx));
+      return Kx.sort(((xx, Hx) => xx[Ex] - Hx[Ex])), new Set(Kx.slice(0, Hx).map((xx => xx.id)))
     }
 
-    function ir() {
-      let rr;
-      const Wr = new Map;
-      let or = 0,
-        mr = 0;
-      const xr = [0, 0, 0],
-        Vr = {
-          feet: xr,
+    function Nx() {
+      let xx;
+      const Ex = new Map;
+      let Hx = 0,
+        Kx = 0;
+      const rx = [0, 0, 0],
+        vx = {
+          feet: rx,
           placed: !1,
           heading: 0,
           headTopY: 0,
@@ -1072,101 +1072,101 @@ export const modules = {
           timeS: 0
         };
 
-      function Zr(rr) {
-        var Wr, or;
-        null === (Wr = rr.pet) || void 0 === Wr || Wr.dispose(), null === (or = rr.aura) || void 0 === or || or.stop()
+      function Bx(xx) {
+        var Ex, Hx;
+        null === (Ex = xx.pet) || void 0 === Ex || Ex.dispose(), null === (Hx = xx.aura) || void 0 === Hx || Hx.stop()
       }
 
-      function dr(Wr, or) {
-        var mr, Zr;
+      function ox(Ex, Hx) {
+        var Kx, Bx;
         const {
-          id: dr
-        } = Wr, Rr = rr.readDrawnPosition(dr, xr) ? rr.getDrawnHeading(dr) : null, gr = null === Rr ? null : rr.getDrawnEyeHeight(dr);
-        if (Vr.placed = null !== Rr && null !== gr, null === Rr || null === gr) Vr.drawn = !1, Vr.ownFirstPerson = !1;
+          id: ox
+        } = Ex, fx = xx.readDrawnPosition(ox, rx) ? xx.getDrawnHeading(ox) : null, cx = null === fx ? null : xx.getDrawnEyeHeight(ox);
+        if (vx.placed = null !== fx && null !== cx, null === fx || null === cx) vx.drawn = !1, vx.ownFirstPerson = !1;
         else {
-          const Wr = or.cameraPosition;
-          Vr.heading = Rr, Vr.headTopY = xr[1] + gr * sr, Vr.drawn = rr.isAlive(dr) && rr.isEntityDrawn(dr), Vr.ownFirstPerson = rr.isLocalPlayer(dr) && rr.isAlive(dr) && Math.hypot(Wr[0] - xr[0], Wr[1] - xr[1] - gr, Wr[2] - xr[2]) < Yr
+          const Ex = Hx.cameraPosition;
+          vx.heading = fx, vx.headTopY = rx[1] + cx * ix, vx.drawn = xx.isAlive(ox) && xx.isEntityDrawn(ox), vx.ownFirstPerson = xx.isLocalPlayer(ox) && xx.isAlive(ox) && Math.hypot(Ex[0] - rx[0], Ex[1] - rx[1] - cx, Ex[2] - rx[2]) < Wx
         }
-        null === (mr = Wr.pet) || void 0 === mr || mr.update(Vr), null === (Zr = Wr.aura) || void 0 === Zr || Zr.update(Vr)
+        null === (Kx = Ex.pet) || void 0 === Kx || Kx.update(vx), null === (Bx = Ex.aura) || void 0 === Bx || Bx.update(vx)
       }
       return {
-        onCreate(Wr) {
-          rr = Wr
+        onCreate(Ex) {
+          xx = Ex
         },
-        onAfterRender(Rr, gr) {
-          const Xr = Rr / 1e3;
-          mr += Xr, or -= Xr, or <= 0 && (or = Mr, function(or) {
-            const mr = [];
-            for (const Zr of rr.getPlayerIds()) {
-              const Vr = rr.getPlayerCosmetics(Zr);
-              if (!Vr) continue;
-              const dr = void 0 !== Vr.pet && (0, br.g)(Vr.pet) ? Vr.pet : null,
-                Rr = void 0 !== Vr.aura && (0, br.d)(Vr.aura) ? Vr.aura : null;
-              if (null === dr && null === Rr || !rr.readDrawnPosition(Zr, xr)) continue;
-              const gr = Math.hypot(xr[0] - or[0], xr[1] - or[1], xr[2] - or[2]),
-                Xr = Wr.get(Zr);
-              mr.push({
-                id: Zr,
-                pet: dr,
-                aura: Rr,
-                rise: null === dr ? 0 : (0, Gr.h)(Vr, (Wr => rr.isArmourPartWorn(Zr, Wr))),
-                petDist: null === dr ? 1 / 0 : gr - (null !== Xr && void 0 !== Xr && Xr.pet ? qr : 0),
-                auraDist: null === Rr ? 1 / 0 : gr - (null !== Xr && void 0 !== Xr && Xr.aura ? qr : 0)
+        onAfterRender(fx, cx) {
+          const Tx = fx / 1e3;
+          Kx += Tx, Hx -= Tx, Hx <= 0 && (Hx = Mx, function(Hx) {
+            const Kx = [];
+            for (const Bx of xx.getPlayerIds()) {
+              const vx = xx.getPlayerCosmetics(Bx);
+              if (!vx) continue;
+              const ox = void 0 !== vx.pet && (0, Vx.c)(vx.pet) ? vx.pet : null,
+                fx = void 0 !== vx.aura && (0, Vx.b)(vx.aura) ? vx.aura : null;
+              if (null === ox && null === fx || !xx.readDrawnPosition(Bx, rx)) continue;
+              const cx = Math.hypot(rx[0] - Hx[0], rx[1] - Hx[1], rx[2] - Hx[2]),
+                Tx = Ex.get(Bx);
+              Kx.push({
+                id: Bx,
+                pet: ox,
+                aura: fx,
+                rise: null === ox ? 0 : (0, Ix.e)(vx, (Ex => xx.isArmourPartWorn(Bx, Ex))),
+                petDist: null === ox ? 1 / 0 : cx - (null !== Tx && void 0 !== Tx && Tx.pet ? ex : 0),
+                auraDist: null === fx ? 1 / 0 : cx - (null !== Tx && void 0 !== Tx && Tx.aura ? ex : 0)
               })
             }
-            const Vr = yr(mr, "petDist", Hr),
-              dr = rr.particlesEnabled(),
-              Rr = dr ? yr(mr, "auraDist", ur) : new Set,
-              gr = dr ? yr(mr.filter((rr => {
-                var Wr;
-                return null !== rr.pet && Vr.has(rr.id) && void 0 !== (null === (Wr = (0, br.g)(rr.pet)) || void 0 === Wr ? void 0 : Wr.trail)
-              })), "petDist", Tr) : new Set,
-              Xr = new Set;
+            const vx = zx(Kx, "petDist", mx),
+              ox = xx.particlesEnabled(),
+              fx = ox ? zx(Kx, "auraDist", Lx) : new Set,
+              cx = ox ? zx(Kx.filter((xx => {
+                var Ex;
+                return null !== xx.pet && vx.has(xx.id) && void 0 !== (null === (Ex = (0, Vx.c)(xx.pet)) || void 0 === Ex ? void 0 : Ex.trail)
+              })), "petDist", Ox) : new Set,
+              Tx = new Set;
             for (const {
-                id: xr,
-                pet: Zr,
-                aura: pr,
-                rise: Kr
+                id: rx,
+                pet: Bx,
+                aura: Gx,
+                rise: ux
               }
-              of mr) {
-              var nr, Sr, Er, Br, Nr;
-              const or = null !== (nr = Wr.get(xr)) && void 0 !== nr ? nr : {
-                  id: xr,
+              of Kx) {
+              var px, hx, Px, Zx, jx;
+              const Hx = null !== (px = Ex.get(rx)) && void 0 !== px ? px : {
+                  id: rx,
                   pet: null,
                   aura: null
                 },
-                mr = Vr.has(xr) ? Zr : null,
-                dr = Rr.has(xr) ? pr : null;
-              var Ur, zr, Dr;
-              (null === (Sr = or.pet) || void 0 === Sr ? void 0 : Sr.name) !== mr ? (null === (Ur = or.pet) || void 0 === Ur || Ur.dispose(), or.pet = null === mr ? null : new er(rr, xr, mr)) : null === (zr = or.pet) || void 0 === zr || zr.refreshNametag(), null === (Er = or.pet) || void 0 === Er || Er.wearOver(Kr), null === (Br = or.pet) || void 0 === Br || Br.allowTrail(gr.has(xr)), (null === (Nr = or.aura) || void 0 === Nr ? void 0 : Nr.name) !== dr && (null === (Dr = or.aura) || void 0 === Dr || Dr.stop(), or.aura = null === dr ? null : new vr(rr, dr)), (or.pet || or.aura) && (Wr.set(xr, or), Xr.add(xr))
+                Kx = vx.has(rx) ? Bx : null,
+                ox = fx.has(rx) ? Gx : null;
+              var Yx, Sx, dx;
+              (null === (hx = Hx.pet) || void 0 === hx ? void 0 : hx.name) !== Kx ? (null === (Yx = Hx.pet) || void 0 === Yx || Yx.dispose(), Hx.pet = null === Kx ? null : new yx(xx, rx, Kx)) : null === (Sx = Hx.pet) || void 0 === Sx || Sx.refreshNametag(), null === (Px = Hx.pet) || void 0 === Px || Px.wearOver(ux), null === (Zx = Hx.pet) || void 0 === Zx || Zx.allowTrail(cx.has(rx)), (null === (jx = Hx.aura) || void 0 === jx ? void 0 : jx.name) !== ox && (null === (dx = Hx.aura) || void 0 === dx || dx.stop(), Hx.aura = null === ox ? null : new kx(xx, ox)), (Hx.pet || Hx.aura) && (Ex.set(rx, Hx), Tx.add(rx))
             }
-            for (const [rr, xr] of Wr) Xr.has(rr) || (Zr(xr), Wr.delete(rr))
-          }(gr.cameraPosition)), Vr.dt = Xr, Vr.timeS = mr;
-          for (const rr of Wr.values()) dr(rr, gr)
+            for (const [xx, rx] of Ex) Tx.has(xx) || (Bx(rx), Ex.delete(xx))
+          }(cx.cameraPosition)), vx.dt = Tx, vx.timeS = Kx;
+          for (const xx of Ex.values()) ox(xx, cx)
         },
         onClose() {
-          for (const rr of Wr.values()) Zr(rr);
-          Wr.clear()
+          for (const xx of Ex.values()) Bx(xx);
+          Ex.clear()
         }
       }
     }
-    var Pr = or(11247);
-    const jr = "skyblockLoot",
-      rW = "autoPickupClick";
-    var WW = or(1992);
+    var Cx = Hx(11399);
+    const sx = "skyblockLoot",
+      xE = "autoPickupClick";
+    var EE = Hx(2087);
 
-    function oW(rr, Wr) {
+    function HE(xx, Ex) {
       return [{
         timeFraction: 0,
-        minColor: [255 * rr[0], 255 * rr[1], 255 * rr[2], 1],
-        maxColor: [255 * Wr[0], 255 * Wr[1], 255 * Wr[2], 1]
+        minColor: [255 * xx[0], 255 * xx[1], 255 * xx[2], 1],
+        maxColor: [255 * Ex[0], 255 * Ex[1], 255 * Ex[2], 1]
       }, {
         timeFraction: 1,
         minColor: [0, 0, 0, 1]
       }]
     }
-    const mW = [0, 0, 0],
-      xW = {
+    const KE = [0, 0, 0],
+      rE = {
         texture: "glint",
         mipmaps: !1,
         capacity: 24,
@@ -1177,20 +1177,20 @@ export const modules = {
         minEmitPower: 0,
         maxEmitPower: 0,
         emitRate: 12,
-        dir1: mW,
-        dir2: mW,
-        blendMode: Vr.e.OneOne
+        dir1: KE,
+        dir2: KE,
+        blendMode: vx.f.OneOne
       },
-      VW = {
-        ...xW,
-        colorGradients: oW([1, .88, .38], [1, .65, .15])
+      vE = {
+        ...rE,
+        colorGradients: HE([1, .88, .38], [1, .65, .15])
       },
-      ZW = {
-        ...xW,
-        colorGradients: oW([.55, .95, 1], [.9, 1, 1])
+      BE = {
+        ...rE,
+        colorGradients: HE([.55, .95, 1], [.9, 1, 1])
       },
-      dW = [.5, .5, .5],
-      RW = {
+      oE = [.5, .5, .5],
+      fE = {
         texture: "glint",
         mipmaps: !1,
         capacity: 24,
@@ -1201,24 +1201,24 @@ export const modules = {
         minEmitPower: .5,
         maxEmitPower: 1.5,
         emitRate: 0,
-        colorGradients: oW([1, .12, .12], [1, .35, .2]),
-        blendMode: Vr.e.OneOne
+        colorGradients: HE([1, .12, .12], [1, .35, .2]),
+        blendMode: vx.f.OneOne
       };
-    class gW {
+    class cE {
       constructor() {
         this.drops = new Map
       }
-      Tn(rr, Wr) {
-        if ("overflowFlash" === Wr.kind) {
-          const [or, mr, xr] = Wr.position, Vr = rr.createParticles(RW, {
-            pos: [or, mr, xr],
-            half: dW
+      Lp(xx, Ex) {
+        if ("overflowFlash" === Ex.kind) {
+          const [Hx, Kx, rx] = Ex.position, vx = xx.createParticles(fE, {
+            pos: [Hx, Kx, rx],
+            half: oE
           });
-          return Vr.emit(18), void Vr.stop()
+          return vx.emit(18), void vx.stop()
         }
-        this.drops.has(Wr.itemId) || this.drops.set(Wr.itemId, {
-          owner: Wr.owner,
-          cosmetic: Wr.cosmetic,
+        this.drops.has(Ex.itemId) || this.drops.set(Ex.itemId, {
+          owner: Ex.owner,
+          cosmetic: Ex.cosmetic,
           pickupDelayCleared: !1,
           seen: !1,
           markedAt: performance.now(),
@@ -1227,280 +1227,280 @@ export const modules = {
           particles: null
         })
       }
-      yn(rr) {
+      zp(xx) {
         if (0 === this.drops.size) return;
-        const Wr = performance.now(),
-          or = rr.getCameraPosition();
-        let mr = 0;
-        for (const Vr of this.drops.values()) null !== Vr.particles && mr++;
-        for (const [Vr, Zr] of this.drops) {
-          const dr = rr.getPositionView(Vr);
-          if (null === dr) {
-            var xr;
-            if (Zr.seen || Wr - Zr.markedAt > 5e3) null !== Zr.particles && mr--, null === (xr = Zr.particles) || void 0 === xr || xr.stop(), this.drops.delete(Vr);
+        const Ex = performance.now(),
+          Hx = xx.getCameraPosition();
+        let Kx = 0;
+        for (const vx of this.drops.values()) null !== vx.particles && Kx++;
+        for (const [vx, Bx] of this.drops) {
+          const ox = xx.getPositionView(vx);
+          if (null === ox) {
+            var rx;
+            if (Bx.seen || Ex - Bx.markedAt > 5e3) null !== Bx.particles && Kx--, null === (rx = Bx.particles) || void 0 === rx || rx.stop(), this.drops.delete(vx);
             continue
           }
-          Zr.cosmetic || !rr.isLocalPlayer(Zr.owner) || Zr.pickupDelayCleared || (rr.clearPickupDelay(Vr), Zr.pickupDelayCleared = !0);
-          const Rr = Zr.lastPosition,
-            gr = Zr.seen && (dr[0] - Rr[0]) ** 2 + (dr[1] - Rr[1]) ** 2 + (dr[2] - Rr[2]) ** 2 > 4e-4,
-            Xr = (dr[0] - or[0]) ** 2 + (dr[1] - or[1]) ** 2 + (dr[2] - or[2]) ** 2 < 2025;
-          Zr.seen = !0, Rr[0] = dr[0], Rr[1] = dr[1], Rr[2] = dr[2], gr && (Zr.lastMovingAt = Wr), null !== Zr.particles && (!Xr || Wr - Zr.lastMovingAt > 500) && (Zr.particles.stop(), Zr.particles = null, mr--), gr && Xr && null === Zr.particles && mr < 32 && (Zr.particles = rr.createParticles(Zr.cosmetic ? ZW : VW, {
-            pos: dr
-          }), mr++), null !== Zr.particles && (Zr.particles.moveTo(dr), Zr.particles.setEmitRate(gr ? 12 : 0)), !gr && null === Zr.particles && Wr - Math.max(Zr.lastMovingAt, Zr.markedAt) > 2e3 && this.drops.delete(Vr)
+          Bx.cosmetic || !xx.isLocalPlayer(Bx.owner) || Bx.pickupDelayCleared || (xx.clearPickupDelay(vx), Bx.pickupDelayCleared = !0);
+          const fx = Bx.lastPosition,
+            cx = Bx.seen && (ox[0] - fx[0]) ** 2 + (ox[1] - fx[1]) ** 2 + (ox[2] - fx[2]) ** 2 > 4e-4,
+            Tx = (ox[0] - Hx[0]) ** 2 + (ox[1] - Hx[1]) ** 2 + (ox[2] - Hx[2]) ** 2 < 2025;
+          Bx.seen = !0, fx[0] = ox[0], fx[1] = ox[1], fx[2] = ox[2], cx && (Bx.lastMovingAt = Ex), null !== Bx.particles && (!Tx || Ex - Bx.lastMovingAt > 500) && (Bx.particles.stop(), Bx.particles = null, Kx--), cx && Tx && null === Bx.particles && Kx < 32 && (Bx.particles = xx.createParticles(Bx.cosmetic ? BE : vE, {
+            pos: ox
+          }), Kx++), null !== Bx.particles && (Bx.particles.moveTo(ox), Bx.particles.setEmitRate(cx ? 12 : 0)), !cx && null === Bx.particles && Ex - Math.max(Bx.lastMovingAt, Bx.markedAt) > 2e3 && this.drops.delete(vx)
         }
       }
       dispose() {
-        for (const Wr of this.drops.values()) {
-          var rr;
-          null === (rr = Wr.particles) || void 0 === rr || rr.stop()
+        for (const Ex of this.drops.values()) {
+          var xx;
+          null === (xx = Ex.particles) || void 0 === xx || xx.stop()
         }
         this.drops.clear()
       }
     }
-    const XW = new Set;
+    const TE = new Set;
 
-    function nW() {
-      let rr;
-      const Wr = new gW;
+    function pE() {
+      let xx;
+      const Ex = new cE;
       return {
-        onCreate(Wr) {
-          rr = Wr
+        onCreate(Ex) {
+          xx = Ex
         },
-        onReceivedMessageFromServer(or, mr) {
-          if (or === jr) Wr.Tn(rr, mr);
-          else if (or === rW) {
-            const rr = mr,
-              Wr = `${rr.id}|${rr.value}`;
-            XW.has(Wr) || (XW.add(Wr), (0, WW.g)({
-              id: rr.id,
-              value: rr.value
+        onReceivedMessageFromServer(Hx, Kx) {
+          if (Hx === sx) Ex.Lp(xx, Kx);
+          else if (Hx === xE) {
+            const xx = Kx,
+              Ex = `${xx.id}|${xx.value}`;
+            TE.has(Ex) || (TE.add(Ex), (0, EE.i)({
+              id: xx.id,
+              value: xx.value
             }))
           }
         },
-        yn() {
-          Wr.yn(rr)
+        zp() {
+          Ex.zp(xx)
         },
         onClose() {
-          Wr.dispose()
+          Ex.dispose()
         }
       }
     }
-    var SW = or(63893),
-      EW = or(40727);
-    const BW = "worldBuilderSelection";
-    var NW = or(43270),
-      UW = or(63902);
-    const zW = .06,
-      DW = .02,
-      pW = {
+    var hE = Hx(64134),
+      PE = Hx(40909);
+    const ZE = "worldBuilderSelection";
+    var jE = Hx(43457),
+      YE = Hx(64141);
+    const SE = .06,
+      dE = .02,
+      GE = {
         rgb: [1, 1, 1],
         alpha: .8,
         onTop: !0
       },
-      KW = {
+      uE = {
         rgb: [1, 1, 1],
         alpha: .06
       },
-      LW = (NW.j + DW) / NW.j,
-      lW = (0, NW.d)().map((rr => {
-        let [Wr, or, mr, xr, Vr, Zr] = rr;
-        return [Wr * LW, or * LW, mr * LW, xr * LW, Vr * LW, Zr * LW]
+      aE = (jE.k + dE) / jE.k,
+      RE = (0, jE.c)().map((xx => {
+        let [Ex, Hx, Kx, rx, vx, Bx] = xx;
+        return [Ex * aE, Hx * aE, Kx * aE, rx * aE, vx * aE, Bx * aE]
       })),
-      QW = [{
+      tE = [{
         rgb: [1, .45, .35],
-        alpha: NW.m
+        alpha: jE.o
       }, {
         rgb: [.35, .65, 1],
-        alpha: NW.m
+        alpha: jE.o
       }];
 
-    function FW() {
-      let rr, Wr = [];
-      const or = [null, null];
+    function AE() {
+      let xx, Ex = [];
+      const Hx = [null, null];
 
-      function xr(Wr, mr) {
-        const xr = or[Wr];
-        null !== xr ? rr.setGameMesh(xr, mr ? {
-          anchor: mr,
+      function rx(Ex, Kx) {
+        const rx = Hx[Ex];
+        null !== rx ? xx.setGameMesh(rx, Kx ? {
+          anchor: Kx,
           visible: !0
         } : {
           visible: !1
-        }) : mr && (or[Wr] = (0, UW.j)(rr, lW, QW[Wr], mr))
+        }) : Kx && (Hx[Ex] = (0, YE.n)(xx, RE, tE[Ex], Kx))
       }
       return {
-        onCreate(Wr) {
-          rr = Wr
+        onCreate(Ex) {
+          xx = Ex
         },
-        onReceivedMessageFromServer(or, Vr) {
-          or === BW && function(or) {
-            let [Vr, Zr] = or;
-            for (const mr of Wr) rr.disposeGameMesh(mr);
-            if (Wr = [], Vr && Zr) {
+        onReceivedMessageFromServer(Hx, vx) {
+          Hx === ZE && function(Hx) {
+            let [vx, Bx] = Hx;
+            for (const Kx of Ex) xx.disposeGameMesh(Kx);
+            if (Ex = [], vx && Bx) {
               const {
-                low: or,
-                high: xr
-              } = (0, mr.cc)(Vr, Zr), dr = [xr[0] + 1, xr[1] + 1, xr[2] + 1], Rr = [(or[0] + dr[0]) / 2, (or[1] + dr[1]) / 2, (or[2] + dr[2]) / 2], gr = [dr[0] - or[0] + 2 * DW, dr[1] - or[1] + 2 * DW, dr[2] - or[2] + 2 * DW];
-              Wr = [(0, UW.h)(rr, [
-                [Rr, gr]
-              ], KW), (0, UW.h)(rr, (0, UW.m)(or, dr, zW), pW)]
+                low: Hx,
+                high: rx
+              } = (0, Kx.ac)(vx, Bx), ox = [rx[0] + 1, rx[1] + 1, rx[2] + 1], fx = [(Hx[0] + ox[0]) / 2, (Hx[1] + ox[1]) / 2, (Hx[2] + ox[2]) / 2], cx = [ox[0] - Hx[0] + 2 * dE, ox[1] - Hx[1] + 2 * dE, ox[2] - Hx[2] + 2 * dE];
+              Ex = [(0, YE.m)(xx, [
+                [fx, cx]
+              ], uE), (0, YE.m)(xx, (0, YE.o)(Hx, ox, SE), GE)]
             }
-            xr(0, Vr), xr(1, (0, EW.g)(Vr, Zr) ? null : Zr)
-          }(Vr)
+            rx(0, vx), rx(1, (0, PE.i)(vx, Bx) ? null : Bx)
+          }(vx)
         }
       }
     }
 
-    function aW(rr, Wr, or, mr) {
+    function bE(xx, Ex, Hx, Kx) {
       return {
-        cosmeticCompanions: ir(),
-        dialogue: Kr(mr.localPlayerId),
-        fishing: zr(mr.localPlayerId),
-        furnaceSmoke: hr(),
-        ironChest: xr(),
-        lavaParticles: (0, SW.c)(mr.localPlayerId),
-        localBlockBroken: (0, Pr.c)(),
-        magnetLoot: nW(),
-        worldBuilderSelection: FW()
+        cosmeticCompanions: Nx(),
+        dialogue: ux(Kx.localPlayerId),
+        fishing: Sx(Kx.localPlayerId),
+        furnaceSmoke: qx(),
+        ironChest: rx(),
+        lavaParticles: (0, hE.e)(Kx.localPlayerId),
+        localBlockBroken: (0, Cx.b)(),
+        magnetLoot: pE(),
+        worldBuilderSelection: AE()
       }
     }
 
-    function CW(rr, Wr) {
-      for (const xr of [rr, ...null !== Wr && void 0 !== Wr ? Wr : []]) try {
-        var or;
-        null === xr || void 0 === xr || null === (or = xr.onClose) || void 0 === or || or.call(xr)
-      } catch (mr) {
-        console.error("Error in client onClose callback", mr)
+    function QE(xx, Ex) {
+      for (const rx of [xx, ...null !== Ex && void 0 !== Ex ? Ex : []]) try {
+        var Hx;
+        null === rx || void 0 === rx || null === (Hx = rx.onClose) || void 0 === Hx || Hx.call(rx)
+      } catch (Kx) {
+        console.error("Error in client onClose callback", Kx)
       }
     }
   },
-  63902: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Rr,
-      d: () => Zr,
-      e: () => dr,
-      f: () => gr,
-      h: () => nr,
-      j: () => Sr,
-      m: () => Xr
+  64141: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => fx,
+      f: () => Bx,
+      i: () => ox,
+      l: () => cx,
+      m: () => px,
+      n: () => hx,
+      o: () => Tx
     });
-    const mr = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
-      xr = [0, 1, 2, 0, 2, 3],
-      Vr = [4, 5];
+    const Kx = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
+      rx = [0, 1, 2, 0, 2, 3],
+      vx = [4, 5];
 
-    function Zr(rr, Wr, or, mr, xr) {
-      for (let Zr = 0; Zr < 6; Zr++) Vr.includes(Zr) === xr && Er(rr, Wr, or, mr, Zr)
+    function Bx(xx, Ex, Hx, Kx, rx) {
+      for (let Bx = 0; Bx < 6; Bx++) vx.includes(Bx) === rx && Px(xx, Ex, Hx, Kx, Bx)
     }
 
-    function dr(rr, Wr, or, mr) {
-      for (let xr = 0; xr < 6; xr++) Er(rr, Wr, or, mr, xr)
+    function ox(xx, Ex, Hx, Kx) {
+      for (let rx = 0; rx < 6; rx++) Px(xx, Ex, Hx, Kx, rx)
     }
 
-    function Rr(rr, Wr, or, mr, xr) {
-      for (let Vr = 0; Vr < 3; Vr++) {
-        const [Zr, Rr] = [(Vr + 1) % 3, (Vr + 2) % 3];
-        for (const gr of [-1, 1])
-          for (const Xr of [-1, 1]) {
-            const nr = [or[0], or[1], or[2]];
-            nr[Zr] += gr * mr[Zr] / 2, nr[Rr] += Xr * mr[Rr] / 2;
-            const Sr = [xr, xr, xr];
-            Sr[Vr] = mr[Vr] + xr, dr(rr, Wr, nr, Sr)
+    function fx(xx, Ex, Hx, Kx, rx) {
+      for (let vx = 0; vx < 3; vx++) {
+        const [Bx, fx] = [(vx + 1) % 3, (vx + 2) % 3];
+        for (const cx of [-1, 1])
+          for (const Tx of [-1, 1]) {
+            const px = [Hx[0], Hx[1], Hx[2]];
+            px[Bx] += cx * Kx[Bx] / 2, px[fx] += Tx * Kx[fx] / 2;
+            const hx = [rx, rx, rx];
+            hx[vx] = Kx[vx] + rx, ox(xx, Ex, px, hx)
           }
       }
     }
 
-    function gr(rr, Wr, or, Vr, Zr) {
-      for (let dr = 0; dr < 6; dr++)
-        for (const Rr of [0, 1]) {
-          const [gr, Xr, nr] = [Rr + 2, Rr + 1, (Rr + 3) % 4], Sr = rr.length / 3;
-          for (const [Wr, xr] of [
-              [Rr, Xr],
-              [gr, Xr],
-              [gr, nr],
-              [Rr, nr]
+    function cx(xx, Ex, Hx, vx, Bx) {
+      for (let ox = 0; ox < 6; ox++)
+        for (const fx of [0, 1]) {
+          const [cx, Tx, px] = [fx + 2, fx + 1, (fx + 3) % 4], hx = xx.length / 3;
+          for (const [Ex, rx] of [
+              [fx, Tx],
+              [cx, Tx],
+              [cx, px],
+              [fx, px]
             ])
-            for (let Rr = 0; Rr < 3; Rr++) {
-              const gr = mr[3 * (4 * dr + Wr) + Rr],
-                Xr = mr[3 * (4 * dr + xr) + Rr];
-              rr.push((gr + (Xr - gr) * Zr) * Vr / 2 + or[Rr])
+            for (let fx = 0; fx < 3; fx++) {
+              const cx = Kx[3 * (4 * ox + Ex) + fx],
+                Tx = Kx[3 * (4 * ox + rx) + fx];
+              xx.push((cx + (Tx - cx) * Bx) * vx / 2 + Hx[fx])
             }
-          for (const rr of xr) Wr.push(Sr + rr)
+          for (const xx of rx) Ex.push(hx + xx)
         }
     }
 
-    function Xr(rr, Wr, or) {
-      const mr = [Wr[0] - rr[0], Wr[1] - rr[1], Wr[2] - rr[2]],
-        xr = [(rr[0] + Wr[0]) / 2, (rr[1] + Wr[1]) / 2, (rr[2] + Wr[2]) / 2],
-        Vr = [];
-      for (let Zr = 0; Zr < 3; Zr++) {
-        const dr = (Zr + 1) % 3,
-          Rr = (Zr + 2) % 3;
-        for (const gr of [rr[dr], Wr[dr]])
-          for (const Xr of [rr[Rr], Wr[Rr]]) {
-            const rr = [0, 0, 0],
-              Wr = [or, or, or];
-            rr[Zr] = xr[Zr], Wr[Zr] = mr[Zr] + or, rr[dr] = gr, rr[Rr] = Xr, Vr.push([rr, Wr])
+    function Tx(xx, Ex, Hx) {
+      const Kx = [Ex[0] - xx[0], Ex[1] - xx[1], Ex[2] - xx[2]],
+        rx = [(xx[0] + Ex[0]) / 2, (xx[1] + Ex[1]) / 2, (xx[2] + Ex[2]) / 2],
+        vx = [];
+      for (let Bx = 0; Bx < 3; Bx++) {
+        const ox = (Bx + 1) % 3,
+          fx = (Bx + 2) % 3;
+        for (const cx of [xx[ox], Ex[ox]])
+          for (const Tx of [xx[fx], Ex[fx]]) {
+            const xx = [0, 0, 0],
+              Ex = [Hx, Hx, Hx];
+            xx[Bx] = rx[Bx], Ex[Bx] = Kx[Bx] + Hx, xx[ox] = cx, xx[fx] = Tx, vx.push([xx, Ex])
           }
       }
-      return Vr
+      return vx
     }
 
-    function nr(rr, Wr, or) {
-      const mr = Wr[0][0],
-        xr = [],
-        Vr = [];
-      for (const [Zr, Rr] of Wr) dr(xr, Vr, [Zr[0] - mr[0], Zr[1] - mr[1], Zr[2] - mr[2]], Rr);
-      return rr.createGameMesh({
-        positions: xr,
-        indices: Vr
-      }, or, mr)
+    function px(xx, Ex, Hx) {
+      const Kx = Ex[0][0],
+        rx = [],
+        vx = [];
+      for (const [Bx, fx] of Ex) ox(rx, vx, [Bx[0] - Kx[0], Bx[1] - Kx[1], Bx[2] - Kx[2]], fx);
+      return xx.createGameMesh({
+        positions: rx,
+        indices: vx
+      }, Hx, Kx)
     }
 
-    function Sr(rr, Wr, or, mr) {
-      const xr = [],
-        Vr = [];
-      for (const [Zr, Rr, gr, Xr, nr, Sr] of Wr) dr(xr, Vr, [Xr + .5, nr + .5, Sr + .5], [Zr, Rr, gr]);
-      return rr.createGameMesh({
-        positions: xr,
-        indices: Vr
-      }, or, mr)
+    function hx(xx, Ex, Hx, Kx) {
+      const rx = [],
+        vx = [];
+      for (const [Bx, fx, cx, Tx, px, hx] of Ex) ox(rx, vx, [Tx + .5, px + .5, hx + .5], [Bx, fx, cx]);
+      return xx.createGameMesh({
+        positions: rx,
+        indices: vx
+      }, Hx, Kx)
     }
 
-    function Er(rr, Wr, or, Vr, Zr) {
-      let [dr, Rr, gr] = or, [Xr, nr, Sr] = Vr;
-      const Er = rr.length / 3;
-      for (let xr = 4 * Zr; xr < 4 * Zr + 4; xr++) rr.push(mr[3 * xr] * Xr / 2 + dr, mr[3 * xr + 1] * nr / 2 + Rr, mr[3 * xr + 2] * Sr / 2 + gr);
-      for (const mr of xr) Wr.push(Er + mr)
+    function Px(xx, Ex, Hx, vx, Bx) {
+      let [ox, fx, cx] = Hx, [Tx, px, hx] = vx;
+      const Px = xx.length / 3;
+      for (let rx = 4 * Bx; rx < 4 * Bx + 4; rx++) xx.push(Kx[3 * rx] * Tx / 2 + ox, Kx[3 * rx + 1] * px / 2 + fx, Kx[3 * rx + 2] * hx / 2 + cx);
+      for (const Kx of rx) Ex.push(Px + Kx)
     }
   },
-  11247: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Vr,
-      d: () => xr
+  11399: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => vx,
+      e: () => rx
     });
-    var mr = or(25);
-    const xr = "localBlockBroken";
+    var Kx = Hx(30);
+    const rx = "localBlockBroken";
 
-    function Vr() {
+    function vx() {
       return {
-        onPlayerChangeBlock(rr, Wr, or, Vr, Zr, dr) {
-          "Air" === dr && mr.l.Un(xr)
+        onPlayerChangeBlock(xx, Ex, Hx, vx, Bx, ox) {
+          "Air" === ox && Kx.l.ap(rx)
         }
       }
     }
   },
-  40727: (rr, Wr, or) => {
-    function mr(rr, Wr) {
-      return null === rr || null === Wr ? rr === Wr : rr[0] === Wr[0] && rr[1] === Wr[1] && rr[2] === Wr[2]
+  40909: (xx, Ex, Hx) => {
+    function Kx(xx, Ex) {
+      return null === xx || null === Ex ? xx === Ex : xx[0] === Ex[0] && xx[1] === Ex[1] && xx[2] === Ex[2]
     }
 
-    function xr(rr) {
-      return [rr[0] + .5, rr[1] + .5, rr[2] + .5]
+    function rx(xx) {
+      return [xx[0] + .5, xx[1] + .5, xx[2] + .5]
     }
-    or.d(Wr, {
-      d: () => xr,
-      g: () => mr
+    Hx.d(Ex, {
+      e: () => rx,
+      i: () => Kx
     })
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const xx in modules) Object.freeze(modules[xx]);

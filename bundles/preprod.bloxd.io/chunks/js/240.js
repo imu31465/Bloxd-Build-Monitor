@@ -1,427 +1,213 @@
 export const id = 240;
 export const ids = [240];
 export const modules = {
-  37111: (rr, Wr, or) => {
-    or.d(Wr, {
-      encode: () => br
+  12036: (xx, Ex, Hx) => {
+    Hx.r(Ex), Hx.d(Ex, {
+      openRankBenefitPopup: () => kx
     });
-    var mr = (rr => (rr[rr.Border = -1] = "Border", rr[rr.Data = 0] = "Data", rr[rr.Function = 1] = "Function", rr[rr.Position = 2] = "Position", rr[rr.Timing = 3] = "Timing", rr[rr.Alignment = 4] = "Alignment", rr))(mr || {});
-    const xr = [1, 0],
-      Vr = [2, 3],
-      Zr = [3, 2],
-      dr = {
-        L: [0, 1],
-        M: xr,
-        Q: Vr,
-        H: Zr
-      },
-      Rr = /^\d*$/,
-      gr = /^[A-Z0-9 $%*+./:-]*$/,
-      Xr = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ $%*+-./:",
-      nr = 1,
-      Sr = 40,
-      Er = [
-        [-1, 7, 10, 15, 20, 26, 18, 20, 24, 30, 18, 20, 24, 26, 30, 22, 24, 28, 30, 28, 28, 28, 28, 30, 30, 26, 28, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30],
-        [-1, 10, 16, 26, 18, 24, 16, 18, 22, 22, 26, 30, 22, 22, 24, 24, 28, 28, 26, 26, 26, 26, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28],
-        [-1, 13, 22, 18, 26, 18, 24, 18, 22, 20, 24, 28, 26, 24, 20, 30, 24, 28, 28, 26, 30, 28, 30, 30, 30, 30, 28, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30],
-        [-1, 17, 28, 22, 16, 22, 28, 26, 26, 24, 28, 24, 28, 22, 24, 24, 30, 28, 28, 26, 28, 30, 24, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30]
-      ],
-      Br = [
-        [-1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 4, 4, 4, 4, 4, 6, 6, 6, 6, 7, 8, 8, 9, 9, 10, 12, 12, 12, 13, 14, 15, 16, 17, 18, 19, 19, 20, 21, 22, 24, 25],
-        [-1, 1, 1, 1, 2, 2, 4, 4, 4, 5, 5, 5, 8, 9, 9, 10, 10, 11, 13, 14, 16, 17, 17, 18, 20, 21, 23, 25, 26, 28, 29, 31, 33, 35, 37, 38, 40, 43, 45, 47, 49],
-        [-1, 1, 1, 2, 2, 4, 4, 6, 6, 8, 8, 8, 10, 12, 16, 12, 17, 16, 18, 21, 20, 23, 23, 25, 27, 29, 34, 34, 35, 38, 40, 43, 45, 48, 51, 53, 56, 59, 62, 65, 68],
-        [-1, 1, 1, 2, 4, 4, 4, 5, 6, 8, 8, 11, 11, 16, 16, 18, 16, 19, 21, 25, 25, 25, 34, 30, 32, 35, 37, 40, 42, 45, 48, 51, 54, 57, 60, 63, 66, 70, 74, 77, 81]
-      ];
-    class Nr {
-      constructor(rr, Wr, or, mr) {
-        if (this.version = rr, this.ecc = Wr, rr < nr || rr > Sr) throw new RangeError("Version value out of range");
-        if (mr < -1 || mr > 7) throw new RangeError("Mask value out of range");
-        this.size = 4 * rr + 17;
-        const xr = Array.from({
-          length: this.size
-        }).fill(!1);
-        for (let Zr = 0; Zr < this.size; Zr++) this.modules.push(xr.slice()), this.types.push(xr.map((() => 0)));
-        this.drawFunctionPatterns();
-        const Vr = this.addEccAndInterleave(or);
-        if (this.drawCodewords(Vr), -1 === mr) {
-          let rr = 1e9;
-          for (let Wr = 0; Wr < 8; Wr++) {
-            this.applyMask(Wr), this.drawFormatBits(Wr);
-            const or = this.getPenaltyScore();
-            or < rr && (mr = Wr, rr = or), this.applyMask(Wr)
-          }
-        }
-        this.mask = mr, this.applyMask(mr), this.drawFormatBits(mr)
-      }
-      size;
-      mask;
-      modules = [];
-      types = [];
-      getModule(rr, Wr) {
-        return rr >= 0 && rr < this.size && Wr >= 0 && Wr < this.size && this.modules[Wr][rr]
-      }
-      drawFunctionPatterns() {
-        for (let or = 0; or < this.size; or++) this.setFunctionModule(6, or, or % 2 === 0, mr.Timing), this.setFunctionModule(or, 6, or % 2 === 0, mr.Timing);
-        this.drawFinderPattern(3, 3), this.drawFinderPattern(this.size - 4, 3), this.drawFinderPattern(3, this.size - 4);
-        const rr = this.getAlignmentPatternPositions(),
-          Wr = rr.length;
-        for (let or = 0; or < Wr; or++)
-          for (let mr = 0; mr < Wr; mr++) 0 === or && 0 === mr || 0 === or && mr === Wr - 1 || or === Wr - 1 && 0 === mr || this.drawAlignmentPattern(rr[or], rr[mr]);
-        this.drawFormatBits(0), this.drawVersion()
-      }
-      drawFormatBits(rr) {
-        const Wr = this.ecc[1] << 3 | rr;
-        let or = Wr;
-        for (let xr = 0; xr < 10; xr++) or = or << 1 ^ 1335 * (or >>> 9);
-        const mr = 21522 ^ (Wr << 10 | or);
-        for (let xr = 0; xr <= 5; xr++) this.setFunctionModule(8, xr, zr(mr, xr));
-        this.setFunctionModule(8, 7, zr(mr, 6)), this.setFunctionModule(8, 8, zr(mr, 7)), this.setFunctionModule(7, 8, zr(mr, 8));
-        for (let xr = 9; xr < 15; xr++) this.setFunctionModule(14 - xr, 8, zr(mr, xr));
-        for (let xr = 0; xr < 8; xr++) this.setFunctionModule(this.size - 1 - xr, 8, zr(mr, xr));
-        for (let xr = 8; xr < 15; xr++) this.setFunctionModule(8, this.size - 15 + xr, zr(mr, xr));
-        this.setFunctionModule(8, this.size - 8, !0)
-      }
-      drawVersion() {
-        if (this.version < 7) return;
-        let rr = this.version;
-        for (let or = 0; or < 12; or++) rr = rr << 1 ^ 7973 * (rr >>> 11);
-        const Wr = this.version << 12 | rr;
-        for (let or = 0; or < 18; or++) {
-          const rr = zr(Wr, or),
-            mr = this.size - 11 + or % 3,
-            xr = Math.floor(or / 3);
-          this.setFunctionModule(mr, xr, rr), this.setFunctionModule(xr, mr, rr)
-        }
-      }
-      drawFinderPattern(rr, Wr) {
-        for (let or = -4; or <= 4; or++)
-          for (let xr = -4; xr <= 4; xr++) {
-            const Vr = Math.max(Math.abs(xr), Math.abs(or)),
-              Zr = rr + xr,
-              dr = Wr + or;
-            Zr >= 0 && Zr < this.size && dr >= 0 && dr < this.size && this.setFunctionModule(Zr, dr, 2 !== Vr && 4 !== Vr, mr.Position)
-          }
-      }
-      drawAlignmentPattern(rr, Wr) {
-        for (let or = -2; or <= 2; or++)
-          for (let xr = -2; xr <= 2; xr++) this.setFunctionModule(rr + xr, Wr + or, 1 !== Math.max(Math.abs(xr), Math.abs(or)), mr.Alignment)
-      }
-      setFunctionModule(rr, Wr, or) {
-        let xr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : mr.Function;
-        this.modules[Wr][rr] = or, this.types[Wr][rr] = xr
-      }
-      addEccAndInterleave(rr) {
-        const Wr = this.version,
-          or = this.ecc;
-        if (rr.length !== kr(Wr, or)) throw new RangeError("Invalid argument");
-        const mr = Br[or[0]][Wr],
-          xr = Er[or[0]][Wr],
-          Vr = Math.floor(Or(Wr) / 8),
-          Zr = mr - Vr % mr,
-          dr = Math.floor(Vr / mr),
-          Rr = [],
-          gr = function(rr) {
-            if (rr < 1 || rr > 255) throw new RangeError("Degree out of range");
-            const Wr = [];
-            for (let mr = 0; mr < rr - 1; mr++) Wr.push(0);
-            Wr.push(1);
-            let or = 1;
-            for (let mr = 0; mr < rr; mr++) {
-              for (let rr = 0; rr < Wr.length; rr++) Wr[rr] = cr(Wr[rr], or), rr + 1 < Wr.length && (Wr[rr] ^= Wr[rr + 1]);
-              or = cr(or, 2)
-            }
-            return Wr
-          }(xr);
-        for (let nr = 0, Sr = 0; nr < mr; nr++) {
-          const Wr = rr.slice(Sr, Sr + dr - xr + (nr < Zr ? 0 : 1));
-          Sr += Wr.length;
-          const or = hr(Wr, gr);
-          nr < Zr && Wr.push(0), Rr.push(Wr.concat(or))
-        }
-        const Xr = [];
-        for (let nr = 0; nr < Rr[0].length; nr++) Rr.forEach(((rr, Wr) => {
-          (nr !== dr - xr || Wr >= Zr) && Xr.push(rr[nr])
-        }));
-        return Xr
-      }
-      drawCodewords(rr) {
-        if (rr.length !== Math.floor(Or(this.version) / 8)) throw new RangeError("Invalid argument");
-        let Wr = 0;
-        for (let or = this.size - 1; or >= 1; or -= 2) {
-          6 === or && (or = 5);
-          for (let mr = 0; mr < this.size; mr++)
-            for (let xr = 0; xr < 2; xr++) {
-              const Vr = or - xr,
-                Zr = 0 === (or + 1 & 2) ? this.size - 1 - mr : mr;
-              !this.types[Zr][Vr] && Wr < 8 * rr.length && (this.modules[Zr][Vr] = zr(rr[Wr >>> 3], 7 - (7 & Wr)), Wr++)
-            }
-        }
-      }
-      applyMask(rr) {
-        if (rr < 0 || rr > 7) throw new RangeError("Mask value out of range");
-        for (let Wr = 0; Wr < this.size; Wr++)
-          for (let or = 0; or < this.size; or++) {
-            let mr;
-            switch (rr) {
-              case 0:
-                mr = (or + Wr) % 2 === 0;
-                break;
-              case 1:
-                mr = Wr % 2 === 0;
-                break;
-              case 2:
-                mr = or % 3 === 0;
-                break;
-              case 3:
-                mr = (or + Wr) % 3 === 0;
-                break;
-              case 4:
-                mr = (Math.floor(or / 3) + Math.floor(Wr / 2)) % 2 === 0;
-                break;
-              case 5:
-                mr = or * Wr % 2 + or * Wr % 3 === 0;
-                break;
-              case 6:
-                mr = (or * Wr % 2 + or * Wr % 3) % 2 === 0;
-                break;
-              case 7:
-                mr = ((or + Wr) % 2 + or * Wr % 3) % 2 === 0;
-                break;
-              default:
-                throw new Error("Unreachable")
-            }!this.types[Wr][or] && mr && (this.modules[Wr][or] = !this.modules[Wr][or])
-          }
-      }
-      getPenaltyScore() {
-        let rr = 0;
-        for (let mr = 0; mr < this.size; mr++) {
-          let Wr = !1,
-            or = 0;
-          const xr = [0, 0, 0, 0, 0, 0, 0];
-          for (let Vr = 0; Vr < this.size; Vr++) this.modules[mr][Vr] === Wr ? (or++, 5 === or ? rr += 3 : or > 5 && rr++) : (this.finderPenaltyAddHistory(or, xr), Wr || (rr += 40 * this.finderPenaltyCountPatterns(xr)), Wr = this.modules[mr][Vr], or = 1);
-          rr += 40 * this.finderPenaltyTerminateAndCount(Wr, or, xr)
-        }
-        for (let mr = 0; mr < this.size; mr++) {
-          let Wr = !1,
-            or = 0;
-          const xr = [0, 0, 0, 0, 0, 0, 0];
-          for (let Vr = 0; Vr < this.size; Vr++) this.modules[Vr][mr] === Wr ? (or++, 5 === or ? rr += 3 : or > 5 && rr++) : (this.finderPenaltyAddHistory(or, xr), Wr || (rr += 40 * this.finderPenaltyCountPatterns(xr)), Wr = this.modules[Vr][mr], or = 1);
-          rr += 40 * this.finderPenaltyTerminateAndCount(Wr, or, xr)
-        }
-        for (let mr = 0; mr < this.size - 1; mr++)
-          for (let Wr = 0; Wr < this.size - 1; Wr++) {
-            const or = this.modules[mr][Wr];
-            or === this.modules[mr][Wr + 1] && or === this.modules[mr + 1][Wr] && or === this.modules[mr + 1][Wr + 1] && (rr += 3)
-          }
-        let Wr = 0;
-        for (const mr of this.modules) Wr = mr.reduce(((rr, Wr) => rr + (Wr ? 1 : 0)), Wr);
-        const or = this.size * this.size;
-        return rr += 10 * (Math.ceil(Math.abs(20 * Wr - 10 * or) / or) - 1), rr
-      }
-      getAlignmentPatternPositions() {
-        if (1 === this.version) return [];
-        {
-          const rr = Math.floor(this.version / 7) + 2,
-            Wr = 32 === this.version ? 26 : 2 * Math.ceil((4 * this.version + 4) / (2 * rr - 2)),
-            or = [6];
-          for (let mr = this.size - 7; or.length < rr; mr -= Wr) or.splice(1, 0, mr);
-          return or
-        }
-      }
-      finderPenaltyCountPatterns(rr) {
-        const Wr = rr[1],
-          or = Wr > 0 && rr[2] === Wr && rr[3] === 3 * Wr && rr[4] === Wr && rr[5] === Wr;
-        return (or && rr[0] >= 4 * Wr && rr[6] >= Wr ? 1 : 0) + (or && rr[6] >= 4 * Wr && rr[0] >= Wr ? 1 : 0)
-      }
-      finderPenaltyTerminateAndCount(rr, Wr, or) {
-        return rr && (this.finderPenaltyAddHistory(Wr, or), Wr = 0), Wr += this.size, this.finderPenaltyAddHistory(Wr, or), this.finderPenaltyCountPatterns(or)
-      }
-      finderPenaltyAddHistory(rr, Wr) {
-        0 === Wr[0] && (rr += this.size), Wr.pop(), Wr.unshift(rr)
-      }
-    }
+    var Kx = Hx(1311),
+      rx = Hx.n(Kx),
+      vx = Hx(76),
+      Bx = Hx(3953),
+      ox = Hx(4414),
+      fx = Hx(707),
+      cx = Hx(1897),
+      Tx = Hx(1811),
+      px = Hx(2513),
+      hx = Hx(4535),
+      Px = Hx(1513),
+      Zx = Hx(1391),
+      jx = Hx(1662),
+      Yx = Hx(4353),
+      Sx = Hx(1667),
+      dx = Hx(4416),
+      Gx = Hx(3992),
+      ux = Hx(1772),
+      ax = Hx(1326),
+      Rx = Hx(4848),
+      tx = Hx(4782),
+      Ax = Hx(2511),
+      bx = Hx(2589),
+      Qx = Hx(3747),
+      nx = Hx(4517),
+      wx = Hx(4526),
+      Dx = Hx(12038),
+      Fx = Hx(2460),
+      Xx = Hx(5161);
+    let qx = null;
+    var gx = Hx(1482);
+    let Vx = null;
+    const Ix = 4,
+      lx = "rankBenefitBuy";
+    let yx = !1;
 
-    function Ur(rr, Wr, or) {
-      if (Wr < 0 || Wr > 31 || rr >>> Wr !== 0) throw new RangeError("Value out of range");
-      for (let mr = Wr - 1; mr >= 0; mr--) or.push(rr >>> mr & 1)
-    }
-
-    function zr(rr, Wr) {
-      return 0 !== (rr >>> Wr & 1)
-    }
-    class Dr {
-      constructor(rr, Wr, or) {
-        if (this.mode = rr, this.numChars = Wr, this.bitData = or, Wr < 0) throw new RangeError("Invalid argument");
-        this.bitData = or.slice()
-      }
-      getData() {
-        return this.bitData.slice()
-      }
-    }
-    const pr = [1, 10, 12, 14],
-      Kr = [2, 9, 11, 13],
-      Lr = [4, 8, 16, 16];
-
-    function lr(rr, Wr) {
-      return rr[Math.floor((Wr + 7) / 17) + 1]
-    }
-
-    function Qr(rr) {
-      const Wr = [];
-      for (const or of rr) Ur(or, 8, Wr);
-      return new Dr(Lr, rr.length, Wr)
-    }
-
-    function Fr(rr) {
-      if (!Cr(rr)) throw new RangeError("String contains non-numeric characters");
-      const Wr = [];
-      for (let or = 0; or < rr.length;) {
-        const mr = Math.min(rr.length - or, 3);
-        Ur(Number.parseInt(rr.substring(or, or + mr), 10), 3 * mr + 1, Wr), or += mr
-      }
-      return new Dr(pr, rr.length, Wr)
-    }
-
-    function ar(rr) {
-      if (!Ar(rr)) throw new RangeError("String contains unencodable characters in alphanumeric mode");
-      const Wr = [];
-      let or;
-      for (or = 0; or + 2 <= rr.length; or += 2) {
-        let mr = 45 * Xr.indexOf(rr.charAt(or));
-        mr += Xr.indexOf(rr.charAt(or + 1)), Ur(mr, 11, Wr)
-      }
-      return or < rr.length && Ur(Xr.indexOf(rr.charAt(or)), 6, Wr), new Dr(Kr, rr.length, Wr)
-    }
-
-    function Cr(rr) {
-      return Rr.test(rr)
-    }
-
-    function Ar(rr) {
-      return gr.test(rr)
-    }
-
-    function fr(rr, Wr) {
-      let or = 0;
-      for (const mr of rr) {
-        const rr = lr(mr.mode, Wr);
-        if (mr.numChars >= 1 << rr) return Number.POSITIVE_INFINITY;
-        or += 4 + rr + mr.bitData.length
-      }
-      return or
-    }
-
-    function wr(rr) {
-      rr = encodeURI(rr);
-      const Wr = [];
-      for (let or = 0; or < rr.length; or++) "%" !== rr.charAt(or) ? Wr.push(rr.charCodeAt(or)) : (Wr.push(Number.parseInt(rr.substring(or + 1, or + 3), 16)), or += 2);
-      return Wr
-    }
-
-    function Or(rr) {
-      if (rr < nr || rr > Sr) throw new RangeError("Version number out of range");
-      let Wr = (16 * rr + 128) * rr + 64;
-      if (rr >= 2) {
-        const or = Math.floor(rr / 7) + 2;
-        Wr -= (25 * or - 10) * or - 55, rr >= 7 && (Wr -= 36)
-      }
-      return Wr
-    }
-
-    function kr(rr, Wr) {
-      return Math.floor(Or(rr) / 8) - Er[Wr[0]][rr] * Br[Wr[0]][rr]
-    }
-
-    function hr(rr, Wr) {
-      const or = Wr.map((rr => 0));
-      for (const mr of rr) {
-        const rr = mr ^ or.shift();
-        or.push(0), Wr.forEach(((Wr, mr) => or[mr] ^= cr(Wr, rr)))
-      }
-      return or
-    }
-
-    function cr(rr, Wr) {
-      if (rr >>> 8 !== 0 || Wr >>> 8 !== 0) throw new RangeError("Byte out of range");
-      let or = 0;
-      for (let mr = 7; mr >= 0; mr--) or = or << 1 ^ 285 * (or >>> 7), or ^= (Wr >>> mr & 1) * rr;
-      return or
-    }
-
-    function br(rr, Wr) {
+    function Ux(xx) {
+      var Ex, Hx;
+      let {
+        popup: Kx,
+        closePopup: Dx
+      } = xx;
       const {
-        ecc: or = "L",
-        boostEcc: Rr = !1,
-        minVersion: gr = 1,
-        maxVersion: Xr = 40,
-        maskPattern: Er = -1,
-        border: Br = 1
-      } = Wr || {}, zr = "string" === typeof rr ? "" === (Dr = rr) ? [] : Cr(Dr) ? [Fr(Dr)] : Ar(Dr) ? [ar(Dr)] : [Qr(wr(Dr))] : Array.isArray(rr) ? [Qr(rr)] : void 0;
-      var Dr;
-      if (!zr) throw new Error("uqr only supports encoding string and binary data, but got: " + typeof rr);
-      const pr = function(rr, Wr) {
-          let or, mr, dr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
-            Rr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 40,
-            gr = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
-            Xr = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
-          if (!(nr <= dr && dr <= Rr && Rr <= Sr) || gr < -1 || gr > 7) throw new RangeError("Invalid value");
-          for (or = dr;; or++) {
-            const xr = 8 * kr(or, Wr),
-              Vr = fr(rr, or);
-            if (Vr <= xr) {
-              mr = Vr;
-              break
-            }
-            if (or >= Rr) throw new RangeError("Data too long")
+        t: Fx
+      } = (0, Zx.J)(), {
+        userContext: Xx
+      } = (0, ax.c)(), qx = (0, Ax.f)(), Vx = Xx.getPlayerRanks().includes(fx.g.rank), Ux = (0, vx.useRef)(Vx), [kx, Mx] = (0, vx.useState)(px.subscriptionsSold), Jx = qx && (0, px.subscriptionsSold)() && kx, ex = null !== (Ex = Kx.noteKey) && void 0 !== Ex ? Ex : qx ? function(xx) {
+        return "homes" !== xx.benefit ? null : "rankBenefit:homeLockedTitle" === xx.titleKey ? "rankBenefit:homeLockedHint" : xx.lapsed ? "rankBenefit:homesOverHint" : "rankBenefit:homesHint"
+      }(Kx) : null, mx = qx && (0, cx.f)(fx.g.id, Date.now()), Lx = (0, tx.g)(mx && Jx), Ox = `rankBenefitPopup:${Kx.benefit}`, Wx = qx ? Jx || !mx ? "cancel" : "content" : "confirm";
+
+      function ix() {
+        yx ? Dx() : ((0, Px.p)(lx), Dx(), async function(xx, Ex) {
+          yx = !0;
+          try {
+            const Hx = Bx.l.id,
+              Kx = await (0, dx.h)(Hx, null, xx, Ex);
+            if (!Kx) return;
+            const rx = await Yx.premiumCurrencyWalletStore.purchase(Hx, null, Kx, Ex);
+            if (null !== rx) return rx === ox.d.rankTierNotSold && (0, nx.c)(Hx), void jx.NotificationProvider.showAlertPopup({
+              title: rx,
+              confirmText: "general:ok",
+              unlockPointerKey: "rankBenefitBuyFailed"
+            });
+            (0, Tx.reportAnalyticsClick)({
+              id: "store.purchase_done",
+              value: "self:superRank"
+            }), (0, wx.d)(Hx)
+          } finally {
+            yx = !1, (0, Px.o)(lx)
           }
-          for (const nr of [xr, Vr, Zr]) Xr && mr <= 8 * kr(or, nr) && (Wr = nr);
-          const Er = [];
-          for (const xr of rr) {
-            Ur(xr.mode[0], 4, Er), Ur(xr.numChars, lr(xr.mode, or), Er);
-            for (const rr of xr.getData()) Er.push(rr)
-          }
-          const Br = 8 * kr(or, Wr);
-          Ur(0, Math.min(4, Br - Er.length), Er), Ur(0, (8 - Er.length % 8) % 8, Er);
-          for (let xr = 236; Er.length < Br; xr ^= 253) Ur(xr, 8, Er);
-          const zr = Array.from({
-            length: Math.ceil(Er.length / 8)
-          }, (() => 0));
-          return Er.forEach(((rr, Wr) => zr[Wr >>> 3] |= rr << 7 - (7 & Wr))), new Nr(or, Wr, zr, gr)
-        }(zr, dr[or], gr, Xr, Er, Rr),
-        Kr = function(rr) {
-          let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-          if (!Wr) return rr;
-          const {
-            size: or
-          } = rr, xr = or + 2 * Wr;
-          rr.size = xr, rr.data.forEach((rr => {
-            for (let or = 0; or < Wr; or++) rr.unshift(!1), rr.push(!1)
-          }));
-          for (let mr = 0; mr < Wr; mr++) rr.data.unshift(Array.from({
-            length: xr
-          }, (rr => !1))), rr.data.push(Array.from({
-            length: xr
-          }, (rr => !1)));
-          const Vr = mr.Border;
-          rr.types.forEach((rr => {
-            for (let or = 0; or < Wr; or++) rr.unshift(Vr), rr.push(Vr)
-          }));
-          for (let mr = 0; mr < Wr; mr++) rr.types.unshift(Array.from({
-            length: xr
-          }, (rr => Vr))), rr.types.push(Array.from({
-            length: xr
-          }, (rr => Vr)));
-          return rr
-        }({
-          version: pr.version,
-          maskPattern: pr.mask,
-          size: pr.size,
-          data: pr.modules,
-          types: pr.types
-        }, Br);
-      return Wr?.invert && (Kr.data = Kr.data.map((rr => rr.map((rr => !rr))))), Wr?.onEncoded?.(Kr), Kr
+        }(((xx, Ex) => {
+          (0, Qx.u)(Kx.benefit, "rankBenefitPopup"), (0, hx.f)(xx, Ex)
+        }), Ox))
+      }
+      return (0, vx.useEffect)((() => {
+        Vx && !Ux.current && Dx(), Ux.current = Vx
+      }), [Vx, Dx]), (0, gx.jsxs)(Sx.l, {
+        className: "RankBenefitPopup",
+        title: Kx.titleKey,
+        subtitle: qx ? Kx.textKey : null !== (Hx = Kx.textKeyNoPurchase) && void 0 !== Hx ? Hx : Kx.textKey,
+        textOpts: {
+          title: Kx.params,
+          subtitle: Kx.params
+        },
+        confirm: qx ? void 0 : {
+          text: "general:ok",
+          onClick: Dx
+        },
+        padStartsOn: Wx,
+        cancel: qx ? {
+          text: "rankBenefit:notNow",
+          onClick: Dx
+        } : void 0,
+        footer: qx && (0, gx.jsx)("button", {
+          type: "button",
+          className: "RankBenefitPopupAllBenefits",
+          onClick: () => {
+            Dx(), (0, Qx.u)(Kx.benefit, "rankBenefitPopup")
+          },
+          children: Fx("rankBenefit:seeAllBenefits")
+        }),
+        children: [(0, gx.jsx)(bx.e, {
+          className: "RankBenefitPopupLogo"
+        }), Kx.details && (0, gx.jsx)("ul", {
+          className: rx()("RankBenefitPopupDetails", {
+            RankBenefitPopupDetailsColumns: Kx.details.length > Ix
+          }),
+          children: Kx.details.map((xx => (0, gx.jsx)("li", {
+            children: xx
+          }, xx)))
+        }), ex && (0, gx.jsx)("p", {
+          className: "RankBenefitPopupNote",
+          children: Fx(ex, Kx.params)
+        }), qx && (0, gx.jsxs)("div", {
+          className: "RankBenefitPopupSubscribe",
+          children: [(0, gx.jsx)(Rx.d, {
+            onOfferedChange: Mx,
+            gold: !0,
+            source: Ox,
+            inPopup: !0
+          }), Lx && (0, gx.jsx)("div", {
+            className: "RankBenefitPopupOneOff",
+            children: (0, gx.jsx)(tx.d, {
+              days: Bx.l.product.days,
+              price: Bx.l.price,
+              onClick: ix
+            })
+          }), mx && !Lx && (0, gx.jsx)("div", {
+            className: "StoreCta RankBenefitPopupBuy",
+            children: (0, gx.jsxs)(ux.i, {
+              padDefaultFocus: "content" === Wx,
+              touchPressOn: "pointerup",
+              analyticsClick: {
+                id: "store.buy",
+                value: "superRank"
+              },
+              onClick: ix,
+              children: [(0, gx.jsx)("span", {
+                className: "StoreCtaLabel",
+                children: Fx("store:buyDays", {
+                  days: Bx.l.product.days
+                })
+              }), (0, gx.jsxs)("span", {
+                className: "StoreCtaPrice",
+                children: ["\xb7", (0, gx.jsx)(Gx.c, {
+                  amount: Bx.l.price
+                })]
+              })]
+            })
+          })]
+        })]
+      })
+    }
+
+    function kx(xx) {
+      const Ex = function(xx, Ex, Hx) {
+        return null !== Ex || xx.onlyWhereSold && !Hx() ? void 0 !== xx.limitLine && Ex !== xx.benefit ? {
+          kind: "line",
+          line: xx.limitLine
+        } : {
+          kind: "drop"
+        } : {
+          kind: "open"
+        }
+      }(xx, Vx, Ax.e);
+      if ("open" !== Ex.kind) return void("line" === Ex.kind && function(xx) {
+        var Ex;
+        Xx.b.addMessage({
+          content: [xx]
+        });
+        const Hx = null !== (Ex = Fx.d.get("middleTextLower")) && void 0 !== Ex ? Ex : "";
+        let Kx = Hx;
+        null !== qx && (clearTimeout(qx.timer), Hx === qx.line && (Kx = qx.replaced)), Fx.d.apply({
+          middleTextLower: xx
+        });
+        const rx = setTimeout((() => {
+          qx = null, Fx.d.get("middleTextLower") === xx && Fx.d.apply({
+            middleTextLower: Kx
+          })
+        }), Dx.d);
+        qx = {
+          line: xx,
+          replaced: Kx,
+          timer: rx
+        }
+      }(Ex.line));
+      Vx = xx.benefit, (0, Tx.reportAnalyticsClick)({
+        id: "rank_benefit.shown",
+        value: xx.benefit
+      });
+      jx.NotificationProvider.showCustomPopup({
+        body: Ex => (0, gx.jsx)(Ux, {
+          popup: xx,
+          closePopup: Ex
+        }),
+        middleScreenPopupClassName: "RankBenefitPopupPanel",
+        disableExitButton: !0,
+        unlockPointerKey: "rankBenefitPopup"
+      }).getResult().finally((() => {
+        Vx = null
+      }))
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const xx in modules) Object.freeze(modules[xx]);

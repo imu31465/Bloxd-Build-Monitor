@@ -1,35 +1,35 @@
 export const id = 15;
 export const ids = [15, 16];
 export const modules = {
-  64074: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => Zr
+  64297: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      d: () => Bx
     });
-    var mr = or(44179);
-    const xr = [0, 0, 0];
-    class Vr {
-      constructor(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : xr;
-        this.pool = rr, this.origin = Wr, this.count = 0, this.free = []
+    var Kx = Hx(44388);
+    const rx = [0, 0, 0];
+    class vx {
+      constructor(xx) {
+        let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : rx;
+        this.pool = xx, this.origin = Ex, this.count = 0, this.free = []
       }
       take() {
-        var rr;
-        const Wr = null !== (rr = this.free.pop()) && void 0 !== rr ? rr : this.count++;
-        return Wr >= this.pool.capacity && this.pool.grow(Math.max(2 * this.pool.capacity, Wr + 1)), this.hide(Wr), Wr
+        var xx;
+        const Ex = null !== (xx = this.free.pop()) && void 0 !== xx ? xx : this.count++;
+        return Ex >= this.pool.capacity && this.pool.grow(Math.max(2 * this.pool.capacity, Ex + 1)), this.hide(Ex), Ex
       }
-      release(rr) {
-        this.hide(rr), this.free.push(rr)
+      release(xx) {
+        this.hide(xx), this.free.push(xx)
       }
-      write(rr, Wr, or, xr) {
+      write(xx, Ex, Hx, rx) {
         const {
-          records: Vr
+          records: vx
         } = this.pool, {
-          origin: Zr
-        } = this, dr = rr * mr.e;
-        Vr[dr] = Wr - Zr[0], Vr[dr + 1] = or - Zr[1], Vr[dr + 2] = xr - Zr[2], Vr[dr + mr.i] = 0, this.pool.markDirty(rr)
+          origin: Bx
+        } = this, ox = xx * Kx.d;
+        vx[ox] = Ex - Bx[0], vx[ox + 1] = Hx - Bx[1], vx[ox + 2] = rx - Bx[2], vx[ox + Kx.e] = 0, this.pool.markDirty(xx)
       }
-      hide(rr) {
-        this.pool.records[rr * mr.e + mr.i] = 1, this.pool.markDirty(rr)
+      hide(xx) {
+        this.pool.records[xx * Kx.d + Kx.e] = 1, this.pool.markDirty(xx)
       }
       commit() {
         this.pool.commit(this.count)
@@ -38,172 +38,172 @@ export const modules = {
         this.pool.dispose()
       }
     }
-    class Zr {
-      constructor(rr, Wr, or) {
-        this.api = rr, this.model = Wr, this.initialCapacity = or, this.kinds = new Map, this.origin = [0, 0, 0]
+    class Bx {
+      constructor(xx, Ex, Hx) {
+        this.api = xx, this.model = Ex, this.initialCapacity = Hx, this.kinds = new Map, this.origin = [0, 0, 0]
       }
-      kindOf(rr) {
-        let Wr = this.kinds.get(rr);
-        if (void 0 === Wr) {
-          const or = this.api.createInstancePool({
+      kindOf(xx) {
+        let Ex = this.kinds.get(xx);
+        if (void 0 === Ex) {
+          const Hx = this.api.createInstancePool({
             ...this.model,
-            item: rr
+            item: xx
           }, this.initialCapacity);
-          null === or || void 0 === or || or.setOrigin(this.origin[0], this.origin[1], this.origin[2]), Wr = or && new Vr(or, this.origin), this.kinds.set(rr, Wr)
+          null === Hx || void 0 === Hx || Hx.setOrigin(this.origin[0], this.origin[1], this.origin[2]), Ex = Hx && new vx(Hx, this.origin), this.kinds.set(xx, Ex)
         }
-        return Wr
+        return Ex
       }
-      follow(rr) {
+      follow(xx) {
         const {
-          origin: Wr
+          origin: Ex
         } = this;
-        if (Math.abs(rr[0] - Wr[0]) <= 512 && Math.abs(rr[1] - Wr[1]) <= 512 && Math.abs(rr[2] - Wr[2]) <= 512) return !1;
-        Wr[0] = Math.floor(rr[0]), Wr[1] = Math.floor(rr[1]), Wr[2] = Math.floor(rr[2]);
-        for (const or of this.kinds.values()) null === or || void 0 === or || or.pool.setOrigin(Wr[0], Wr[1], Wr[2]);
+        if (Math.abs(xx[0] - Ex[0]) <= 512 && Math.abs(xx[1] - Ex[1]) <= 512 && Math.abs(xx[2] - Ex[2]) <= 512) return !1;
+        Ex[0] = Math.floor(xx[0]), Ex[1] = Math.floor(xx[1]), Ex[2] = Math.floor(xx[2]);
+        for (const Hx of this.kinds.values()) null === Hx || void 0 === Hx || Hx.pool.setOrigin(Ex[0], Ex[1], Ex[2]);
         return !0
       }
       commit() {
-        for (const rr of this.kinds.values()) null === rr || void 0 === rr || rr.commit()
+        for (const xx of this.kinds.values()) null === xx || void 0 === xx || xx.commit()
       }
       dispose() {
-        for (const rr of this.kinds.values()) null === rr || void 0 === rr || rr.dispose();
+        for (const xx of this.kinds.values()) null === xx || void 0 === xx || xx.dispose();
         this.kinds.clear()
       }
     }
   },
-  64088: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      default: () => Sr
+  64309: (xx, Ex, Hx) => {
+    Hx.r(Ex), Hx.d(Ex, {
+      default: () => hx
     });
-    const mr = "Pipe",
-      xr = "Extractor Pipe",
-      Vr = (new Set([mr, xr]), new Set([mr, xr, "Splitter Pipe", "Filter Pipe", "Merger Pipe", "Wire"]));
-    var Zr = or(64074);
-    class dr {
-      constructor(rr) {
-        this.api = rr, this.items = new Map, this.unshown = new Set, this.kinds = void 0, this.kinds = new Zr.e(rr, {
+    const Kx = "Pipe",
+      rx = "Extractor Pipe",
+      vx = (new Set([Kx, rx]), new Set([Kx, rx, "Splitter Pipe", "Filter Pipe", "Merger Pipe", "Wire"]));
+    var Bx = Hx(64297);
+    class ox {
+      constructor(xx) {
+        this.api = xx, this.items = new Map, this.unshown = new Set, this.kinds = void 0, this.kinds = new Bx.d(xx, {
           scale: .3,
           yaw: 0
         }, 16)
       }
-      onSpawn(rr) {
-        if (rr.waypoints.length < 2) return void console.warn(`[PipeItemVisualizer] Ignoring pipe item ${rr.id} with < 2 waypoints`);
-        const Wr = this.kinds.kindOf(rr.itemName);
-        if (!Wr) return void(this.unshown.has(rr.itemName) || (this.unshown.add(rr.itemName), console.warn(`[PipeItemVisualizer] No model for pipe item "${rr.itemName}"`)));
-        this.remove(rr.id);
-        const or = function(rr) {
-          return (rr.waypoints.length - 1) / 2 * 1e3
-        }(rr);
-        if (Date.now() - rr.startTimeMs > or + 2e3) return;
-        const mr = Wr.take();
-        this.items.set(rr.id, {
-          kind: Wr,
-          slot: mr,
-          waypoints: rr.waypoints,
-          startTimeMs: rr.startTimeMs,
-          durationMs: or
+      onSpawn(xx) {
+        if (xx.waypoints.length < 2) return void console.warn(`[PipeItemVisualizer] Ignoring pipe item ${xx.id} with < 2 waypoints`);
+        const Ex = this.kinds.kindOf(xx.itemName);
+        if (!Ex) return void(this.unshown.has(xx.itemName) || (this.unshown.add(xx.itemName), console.warn(`[PipeItemVisualizer] No model for pipe item "${xx.itemName}"`)));
+        this.remove(xx.id);
+        const Hx = function(xx) {
+          return (xx.waypoints.length - 1) / 2 * 1e3
+        }(xx);
+        if (Date.now() - xx.startTimeMs > Hx + 2e3) return;
+        const Kx = Ex.take();
+        this.items.set(xx.id, {
+          kind: Ex,
+          slot: Kx,
+          waypoints: xx.waypoints,
+          startTimeMs: xx.startTimeMs,
+          durationMs: Hx
         })
       }
-      onEnd(rr) {
-        this.remove(rr.id)
+      onEnd(xx) {
+        this.remove(xx.id)
       }
-      hK() {
+      wG() {
         if (0 === this.items.size) return void this.kinds.commit();
-        const rr = Date.now();
+        const xx = Date.now();
         this.kinds.follow(this.api.getCameraPosition());
-        for (const [Wr, or] of this.items) rr - or.startTimeMs > or.durationMs + 2e3 ? this.remove(Wr) : this.write(or, rr);
+        for (const [Ex, Hx] of this.items) xx - Hx.startTimeMs > Hx.durationMs + 2e3 ? this.remove(Ex) : this.write(Hx, xx);
         this.kinds.commit()
       }
       dispose() {
         this.kinds.dispose(), this.items.clear()
       }
-      remove(rr) {
-        const Wr = this.items.get(rr);
-        Wr && (Wr.kind.release(Wr.slot), this.items.delete(rr))
+      remove(xx) {
+        const Ex = this.items.get(xx);
+        Ex && (Ex.kind.release(Ex.slot), this.items.delete(xx))
       }
-      write(rr, Wr) {
-        const or = rr.waypoints.length - 1;
-        let mr = (Wr - rr.startTimeMs) / rr.durationMs;
-        mr < 0 ? mr = 0 : mr > 1 && (mr = 1);
-        const xr = mr * or;
-        let Vr = Math.floor(xr);
-        Vr >= or && (Vr = or - 1);
-        const Zr = xr - Vr,
-          [dr, Rr, gr] = rr.waypoints[Vr],
-          [Xr, nr, Sr] = rr.waypoints[Vr + 1];
-        rr.kind.write(rr.slot, dr + (Xr - dr) * Zr + .5, Rr + (nr - Rr) * Zr + .5, gr + (Sr - gr) * Zr + .5)
+      write(xx, Ex) {
+        const Hx = xx.waypoints.length - 1;
+        let Kx = (Ex - xx.startTimeMs) / xx.durationMs;
+        Kx < 0 ? Kx = 0 : Kx > 1 && (Kx = 1);
+        const rx = Kx * Hx;
+        let vx = Math.floor(rx);
+        vx >= Hx && (vx = Hx - 1);
+        const Bx = rx - vx,
+          [ox, fx, cx] = xx.waypoints[vx],
+          [Tx, px, hx] = xx.waypoints[vx + 1];
+        xx.kind.write(xx.slot, ox + (Tx - ox) * Bx + .5, fx + (px - fx) * Bx + .5, cx + (hx - cx) * Bx + .5)
       }
     }
-    const Rr = ["Auto Crafter", "Lunite Auto Crafter", "Auto Harvester", "Lunite Auto Harvester", "Filter Pipe", "Merger Pipe", "Auto Miner", "_Auto Miner Body", "_Auto Miner Drill Front", "_Auto Miner Drill Back", "_Auto Miner Foot Front", "Lunite Auto Miner", "_Lunite Auto Miner Body", "_Lunite Auto Miner Drill Front", "_Lunite Auto Miner Drill Back", "_Lunite Auto Miner Foot Front"],
-      gr = new Set(Rr);
-    class Xr {
+    const fx = ["Auto Crafter", "Lunite Auto Crafter", "Auto Harvester", "Lunite Auto Harvester", "Filter Pipe", "Merger Pipe", "Auto Miner", "_Auto Miner Body", "_Auto Miner Drill Front", "_Auto Miner Drill Back", "_Auto Miner Foot Front", "Lunite Auto Miner", "_Lunite Auto Miner Body", "_Lunite Auto Miner Drill Front", "_Lunite Auto Miner Drill Back", "_Lunite Auto Miner Foot Front"],
+      cx = new Set(fx);
+    class Tx {
       constructor() {
         this.pipeVisualizer = null, this.api = void 0
       }
-      onCreate(rr) {
-        this.api = rr, this.pipeVisualizer = new dr(rr)
+      onCreate(xx) {
+        this.api = xx, this.pipeVisualizer = new ox(xx)
       }
       onClose() {
-        var rr;
-        null === (rr = this.pipeVisualizer) || void 0 === rr || rr.dispose(), this.pipeVisualizer = null
+        var xx;
+        null === (xx = this.pipeVisualizer) || void 0 === xx || xx.dispose(), this.pipeVisualizer = null
       }
-      onReceivedMessageFromServer(rr, Wr) {
+      onReceivedMessageFromServer(xx, Ex) {
         const {
-          pipeVisualizer: or
+          pipeVisualizer: Hx
         } = this;
-        if (or)
-          if ("pipeItemSpawnBatch" === rr)
-            for (const mr of Wr.items) or.onSpawn(mr);
-          else if ("pipeItemEndBatch" === rr)
-          for (const mr of Wr.items) or.onEnd(mr)
+        if (Hx)
+          if ("pipeItemSpawnBatch" === xx)
+            for (const Kx of Ex.items) Hx.onSpawn(Kx);
+          else if ("pipeItemEndBatch" === xx)
+          for (const Kx of Ex.items) Hx.onEnd(Kx)
       }
-      hK() {
-        var rr;
-        null === (rr = this.pipeVisualizer) || void 0 === rr || rr.hK()
+      wG() {
+        var xx;
+        null === (xx = this.pipeVisualizer) || void 0 === xx || xx.wG()
       }
-      onPlayerAttemptAltAction(rr, Wr, or, mr, xr, Zr) {
-        var dr;
-        if (!gr.has(this.api.getMetaInfo(xr).rootName)) return;
-        const Rr = null === (dr = this.api.iH(rr)) || void 0 === dr ? void 0 : dr.name;
-        return void 0 !== Rr && Vr.has(Rr) ? "preventAction" : void 0
+      onPlayerAttemptAltAction(xx, Ex, Hx, Kx, rx, Bx) {
+        var ox;
+        if (!cx.has(this.api.getMetaInfo(rx).rootName)) return;
+        const fx = null === (ox = this.api.Tm(xx)) || void 0 === ox ? void 0 : ox.name;
+        return void 0 !== fx && vx.has(fx) ? "preventAction" : void 0
       }
     }
-    var nr = or(64095);
-    const Sr = function(rr, Wr, or) {
-      if ("smp2" === or) return (0, nr.makeSmp2ClientGame)();
-      if ("survivalFactory" !== or && "survivalFactoryPersistent" !== or) {
+    var px = Hx(64312);
+    const hx = function(xx, Ex, Hx) {
+      if ("smp2" === Hx) return (0, px.makeSmp2ClientGame)();
+      if ("survivalFactory" !== Hx && "survivalFactoryPersistent" !== Hx) {
         return {}
       }
-      const mr = new Xr;
+      const Kx = new Tx;
       return {
-        onCreate: rr => {
-          mr.onCreate(rr)
+        onCreate: xx => {
+          Kx.onCreate(xx)
         },
         onClose: () => {
-          mr.onClose()
+          Kx.onClose()
         },
-        onReceivedMessageFromServer: (rr, Wr) => {
-          mr.onReceivedMessageFromServer(rr, Wr)
+        onReceivedMessageFromServer: (xx, Ex) => {
+          Kx.onReceivedMessageFromServer(xx, Ex)
         },
-        yn: () => {
-          mr.hK()
+        zp: () => {
+          Kx.wG()
         },
-        altVetoBlocks: Rr,
-        onPlayerAttemptAltAction: (rr, Wr, or, xr, Vr, Zr) => mr.onPlayerAttemptAltAction(rr, Wr, or, xr, Vr, Zr)
+        altVetoBlocks: fx,
+        onPlayerAttemptAltAction: (xx, Ex, Hx, rx, vx, Bx) => Kx.onPlayerAttemptAltAction(xx, Ex, Hx, rx, vx, Bx)
       }
     }
   },
-  64100: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Vr,
-      f: () => Zr,
-      i: () => dr
+  64316: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => vx,
+      f: () => Bx,
+      h: () => ox
     });
-    var mr = or(64103),
-      xr = or(25);
-    const Vr = "smp2OnboardingView",
-      Zr = 5e3;
-    class dr {
+    var Kx = Hx(64324),
+      rx = Hx(30);
+    const vx = "smp2OnboardingView",
+      Bx = 5e3;
+    class ox {
       constructor() {
         this.view = {
           path: null,
@@ -213,121 +213,121 @@ export const modules = {
       get() {
         return this.view
       }
-      receivePath(rr) {
-        let [Wr, or, xr] = rr;
-        const Vr = mr.d[Wr];
-        if (void 0 === Vr) return;
+      receivePath(xx) {
+        let [Ex, Hx, rx] = xx;
+        const vx = Kx.d[Ex];
+        if (void 0 === vx) return;
         const {
-          title: Zr,
-          steps: dr
-        } = mr.b[Vr];
-        this.Un({
+          title: Bx,
+          steps: ox
+        } = Kx.c[vx];
+        this.ap({
           ...this.view,
-          path: or < dr.length ? {
-            title: Zr,
-            steps: dr,
-            step: or,
-            progress: xr
+          path: Hx < ox.length ? {
+            title: Bx,
+            steps: ox,
+            step: Hx,
+            progress: rx
           } : null
         })
       }
-      receiveReward(rr) {
-        let [Wr, or] = rr;
-        const xr = mr.e[Wr];
-        if (void 0 !== xr && !this.seenRewardIds.has(or)) {
-          var Vr;
-          if (this.seenRewardIds.add(or), this.queued.push({
-              ...xr,
-              id: or
-            }), null === this.view.reward) this.Un({
+      receiveReward(xx) {
+        let [Ex, Hx] = xx;
+        const rx = Kx.g[Ex];
+        if (void 0 !== rx && !this.seenRewardIds.has(Hx)) {
+          var vx;
+          if (this.seenRewardIds.add(Hx), this.queued.push({
+              ...rx,
+              id: Hx
+            }), null === this.view.reward) this.ap({
             ...this.view,
-            reward: null !== (Vr = this.queued.shift()) && void 0 !== Vr ? Vr : null
+            reward: null !== (vx = this.queued.shift()) && void 0 !== vx ? vx : null
           });
           this.runTimers()
         }
       }
-      setShowing(rr) {
-        this.showing = rr, this.runTimers()
+      setShowing(xx) {
+        this.showing = xx, this.runTimers()
       }
       dispose() {
         this.clearTimers()
       }
       runTimers() {
         this.showing ? this.view.reward && null === this.rewardTimer && (this.rewardTimer = setTimeout((() => {
-          var rr;
-          this.rewardTimer = null, this.Un({
+          var xx;
+          this.rewardTimer = null, this.ap({
             ...this.view,
-            reward: null !== (rr = this.queued.shift()) && void 0 !== rr ? rr : null
+            reward: null !== (xx = this.queued.shift()) && void 0 !== xx ? xx : null
           }), this.runTimers()
-        }), Zr)) : this.clearTimers()
+        }), Bx)) : this.clearTimers()
       }
       clearTimers() {
         null !== this.rewardTimer && (clearTimeout(this.rewardTimer), this.rewardTimer = null)
       }
-      Un(rr) {
-        this.view = rr, xr.l.Un(Vr, rr)
+      ap(xx) {
+        this.view = xx, rx.l.ap(vx, xx)
       }
     }
   },
-  64095: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      makeSmp2ClientGame: () => nr
+  64312: (xx, Ex, Hx) => {
+    Hx.r(Ex), Hx.d(Ex, {
+      makeSmp2ClientGame: () => px
     });
-    var mr = or(68);
-    const xr = "smp2FirstSpawn",
-      Vr = "smp2Path",
-      Zr = "smp2Reward";
-    var dr = or(1992),
-      Rr = or(4485),
-      gr = or(3976),
-      Xr = or(64100);
+    var Kx = Hx(76);
+    const rx = "smp2FirstSpawn",
+      vx = "smp2Path",
+      Bx = "smp2Reward";
+    var ox = Hx(2087),
+      fx = Hx(4548),
+      cx = Hx(4058),
+      Tx = Hx(64316);
 
-    function nr() {
-      let rr = !1,
-        Wr = !1,
-        nr = "loading",
-        Sr = !1;
-      const Er = () => {
-          !rr || Wr || Sr || "loading" === nr || (Wr = !0, (0, dr.g)({
+    function px() {
+      let xx = !1,
+        Ex = !1,
+        px = "loading",
+        hx = !1;
+      const Px = () => {
+          !xx || Ex || hx || "loading" === px || (Ex = !0, (0, ox.i)({
             id: "smp2.first_spawn",
-            value: nr
+            value: px
           }))
         },
-        Br = new Xr.i;
-      let Nr = null;
+        Zx = new Tx.h;
+      let jx = null;
       return {
         onCreate: () => {
-          or.e(195).then((() => or(66473))).then((rr => {
+          Hx.e(201).then((() => Hx(66727))).then((xx => {
             let {
-              Smp2OnboardingUi: Wr
-            } = rr;
-            Sr || (Nr = (0, gr.P)((0, mr.createElement)(Wr, {
-              store: Br
-            })), nr = "cards")
-          })).catch((rr => {
-            Sr || (nr = "no_cards", console.error("SMP: couldn't load the onboarding cards" + ((0, Rr.d)(rr) ? " (chunk load failed)" : ""), rr))
-          })).finally(Er)
+              Smp2OnboardingUi: Ex
+            } = xx;
+            hx || (jx = (0, cx.O)((0, Kx.createElement)(Ex, {
+              store: Zx
+            })), px = "cards")
+          })).catch((xx => {
+            hx || (px = "no_cards", console.error("SMP: couldn't load the onboarding cards" + ((0, fx.h)(xx) ? " (chunk load failed)" : ""), xx))
+          })).finally(Px)
         },
         onClose: () => {
-          var rr;
-          "loading" === nr && (nr = "no_cards"), Er(), Sr = !0, null === (rr = Nr) || void 0 === rr || rr(), Br.dispose()
+          var xx;
+          "loading" === px && (px = "no_cards"), Px(), hx = !0, null === (xx = jx) || void 0 === xx || xx(), Zx.dispose()
         },
-        onReceivedMessageFromServer: (Wr, or) => {
-          Wr === xr ? (rr = !0, Er()) : Wr === Vr ? Br.receivePath(or) : Wr === Zr && Br.receiveReward(or)
+        onReceivedMessageFromServer: (Ex, Hx) => {
+          Ex === rx ? (xx = !0, Px()) : Ex === vx ? Zx.receivePath(Hx) : Ex === Bx && Zx.receiveReward(Hx)
         }
       }
     }
   },
-  64103: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Vr,
-      d: () => mr,
-      e: () => dr,
-      h: () => Zr
+  64324: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => vx,
+      d: () => Kx,
+      g: () => ox,
+      k: () => Bx
     });
-    const mr = ["starter_path", "portal_first"],
-      xr = "Iron Pickaxe",
-      Vr = {
+    const Kx = ["starter_path", "portal_first"],
+      rx = "Iron Pickaxe",
+      vx = {
         starter_path: {
           title: "Starter Path",
           steps: [{
@@ -377,10 +377,10 @@ export const modules = {
         }
       };
 
-    function Zr(rr) {
-      return "logs" === rr.goal ? rr.amount : 1
+    function Bx(xx) {
+      return "logs" === xx.goal ? xx.amount : 1
     }
-    const dr = [{
+    const ox = [{
       title: "Starter Path done!",
       text: "+100 gold. The world is yours.",
       icon: "Gold Coin"
@@ -390,19 +390,19 @@ export const modules = {
       icon: "Wood Pickaxe"
     }, {
       title: "Come back tomorrow",
-      text: `A free ${xr} is waiting for you`,
-      icon: xr
+      text: `A free ${rx} is waiting for you`,
+      icon: rx
     }, {
       title: "Welcome back!",
-      text: `Here's your ${xr}`,
-      icon: xr
+      text: `Here's your ${rx}`,
+      icon: rx
     }, {
       title: "Nice!",
       text: "Keep exploring: the hub's traders buy what you find",
       icon: "Maple Log"
     }];
-    mr.flatMap((rr => [...Vr[rr].steps.map((Wr => `${rr}:${Wr.key}`)), `${rr}:done`]))
+    Kx.flatMap((xx => [...vx[xx].steps.map((Ex => `${xx}:${Ex.key}`)), `${xx}:done`]))
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const xx in modules) Object.freeze(modules[xx]);

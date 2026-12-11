@@ -1,331 +1,331 @@
 (() => {
   (() => {
     if ("undefined" !== typeof __webpack_require__) {
-      var rr = __webpack_require__.u,
-        Wr = __webpack_require__.e,
-        or = {},
-        mr = {};
-      __webpack_require__.u = function(Wr) {
-        return rr(Wr) + (or.hasOwnProperty(Wr) ? "?" + or[Wr] : "")
-      }, __webpack_require__.e = function(xr) {
-        return Wr(xr).catch((function(Wr) {
-          var Vr = mr.hasOwnProperty(xr) ? mr[xr] : 4;
-          if (Vr < 1) {
-            var Zr = rr(xr);
-            if (Wr.message = "Loading chunk " + xr + " failed after 4 retries.\n(" + Zr + ")", Wr.request = Zr, or[xr] = "cache-bust=" + Date.now(), setTimeout((function() {
-                delete mr[xr]
-              }), 0), "CSS_CHUNK_LOAD_FAILED" === Wr.code) {
-              var dr = __webpack_require__.miniCssF(xr);
-              Wr.message = Wr.message.replace("Loading chunk", "Loading CSS chunk").replace(Zr, dr), Wr.request = dr, "function" === typeof reportError ? reportError(Wr) : console.error(Wr);
-              var Rr = [];
-              return __webpack_require__.f.j(xr, Rr), Promise.all(Rr)
+      var xx = __webpack_require__.u,
+        Ex = __webpack_require__.e,
+        Hx = {},
+        Kx = {};
+      __webpack_require__.u = function(Ex) {
+        return xx(Ex) + (Hx.hasOwnProperty(Ex) ? "?" + Hx[Ex] : "")
+      }, __webpack_require__.e = function(rx) {
+        return Ex(rx).catch((function(Ex) {
+          var vx = Kx.hasOwnProperty(rx) ? Kx[rx] : 4;
+          if (vx < 1) {
+            var Bx = xx(rx);
+            if (Ex.message = "Loading chunk " + rx + " failed after 4 retries.\n(" + Bx + ")", Ex.request = Bx, Hx[rx] = "cache-bust=" + Date.now(), setTimeout((function() {
+                delete Kx[rx]
+              }), 0), "CSS_CHUNK_LOAD_FAILED" === Ex.code) {
+              var ox = __webpack_require__.miniCssF(rx);
+              Ex.message = Ex.message.replace("Loading chunk", "Loading CSS chunk").replace(Bx, ox), Ex.request = ox, "function" === typeof reportError ? reportError(Ex) : console.error(Ex);
+              var fx = [];
+              return __webpack_require__.f.j(rx, fx), Promise.all(fx)
             }
-            throw Wr
+            throw Ex
           }
-          return new Promise((function(rr) {
-            var Wr = 4 - Vr + 1;
+          return new Promise((function(xx) {
+            var Ex = 4 - vx + 1;
             setTimeout((function() {
-              var Wr = "cache-bust=" + Date.now();
-              or[xr] = Wr, mr[xr] = Vr - 1, rr(__webpack_require__.e(xr))
-            }), function(rr) {
-              return 500 * Math.pow(2, rr)
-            }(Wr))
+              var Ex = "cache-bust=" + Date.now();
+              Hx[rx] = Ex, Kx[rx] = vx - 1, xx(__webpack_require__.e(rx))
+            }), function(xx) {
+              return 500 * Math.pow(2, xx)
+            }(Ex))
           }))
         }))
       }
     }
   })();
-  const rr = Math.SQRT1_2,
-    Wr = Math.SQRT1_2 / 2,
-    or = Math.sqrt(3) / 2,
-    mr = 2 * rr,
-    xr = 2 * Wr + or;
+  const xx = Math.SQRT1_2,
+    Ex = Math.SQRT1_2 / 2,
+    Hx = Math.sqrt(3) / 2,
+    Kx = 2 * xx,
+    rx = 2 * Ex + Hx;
 
-  function Vr(Wr, or) {
-    const mr = or > 0 ? or + 1 : 0,
-      Vr = .6 * Wr - or / rr;
-    return Math.max(0, Math.min(Vr, (Wr - 2 * mr) / xr))
+  function vx(Ex, Hx) {
+    const Kx = Hx > 0 ? Hx + 1 : 0,
+      vx = .6 * Ex - Hx / xx;
+    return Math.max(0, Math.min(vx, (Ex - 2 * Kx) / rx))
   }
-  const Zr = [15, 15, 15],
-    dr = {
+  const Bx = [15, 15, 15],
+    ox = {
       top: 1,
       left: .85,
       right: .7
     };
 
-  function Rr(rr, Wr, or, Zr) {
+  function fx(xx, Ex, Hx, Bx) {
     const {
-      vertices: dr,
-      uvs: Rr,
-      indices: gr,
-      shades: Xr
-    } = rr, Sr = function(rr, Wr) {
-      const or = Vr(rr, Wr),
-        Zr = mr * or,
-        dr = xr * or;
+      vertices: ox,
+      uvs: fx,
+      indices: cx,
+      shades: Tx
+    } = xx, hx = function(xx, Ex) {
+      const Hx = vx(xx, Ex),
+        Bx = Kx * Hx,
+        ox = rx * Hx;
       return {
-        left: (rr - Zr) / 2,
-        top: (rr - dr) / 2,
-        width: Zr,
-        height: dr
+        left: (xx - Bx) / 2,
+        top: (xx - ox) / 2,
+        width: Bx,
+        height: ox
       }
-    }(or, Zr), Er = new Float32Array(dr.length);
-    for (let mr = 0; mr < dr.length; mr += 3) Er[mr] = Sr.left + dr[mr] * Sr.width, Er[mr + 1] = Sr.top + dr[mr + 1] * Sr.height, Er[mr + 2] = dr[mr + 2];
-    const Br = new Float32Array(or * or).fill(-1 / 0),
-      Nr = new Uint8ClampedArray(or * or * 4),
-      Ur = 255 * rr.alphaCutoff;
-    for (let mr = 0; mr < gr.length; mr += 3) {
-      const [rr, xr, Vr] = [gr[mr], gr[mr + 1], gr[mr + 2]], [Zr, dr, nr] = [3 * rr, 3 * xr, 3 * Vr], [Sr, zr, Dr, pr, Kr, Lr] = [Er[Zr], Er[Zr + 1], Er[dr], Er[dr + 1], Er[nr], Er[nr + 1]], lr = (Dr - Sr) * (Lr - zr) - (Kr - Sr) * (pr - zr);
-      if (Math.abs(lr) < 1e-9) continue;
-      const Qr = Xr[mr / 3],
-        [Fr, ar, Cr, Ar, fr, wr] = [Rr[2 * rr], Rr[2 * rr + 1], Rr[2 * xr], Rr[2 * xr + 1], Rr[2 * Vr], Rr[2 * Vr + 1]],
-        Or = Math.max(0, Math.floor(Math.min(Sr, Dr, Kr))),
-        kr = Math.min(or - 1, Math.ceil(Math.max(Sr, Dr, Kr))),
-        hr = Math.max(0, Math.floor(Math.min(zr, pr, Lr))),
-        cr = Math.min(or - 1, Math.ceil(Math.max(zr, pr, Lr)));
-      for (let mr = hr; mr <= cr; mr++)
-        for (let rr = Or; rr <= kr; rr++) {
-          const [xr, Vr] = [rr + .5, mr + .5], Rr = ((xr - Sr) * (Lr - zr) - (Kr - Sr) * (Vr - zr)) / lr, gr = ((Dr - Sr) * (Vr - zr) - (xr - Sr) * (pr - zr)) / lr, Xr = 1 - Rr - gr;
-          if (Xr < 0 || Rr < 0 || gr < 0) continue;
-          const Or = Xr * Er[Zr + 2] + Rr * Er[dr + 2] + gr * Er[nr + 2],
-            kr = mr * or + rr;
-          if (Or <= Br[kr]) continue;
-          const hr = Math.max(0, Math.min(Wr.width - 1, Math.floor((Xr * Fr + Rr * Cr + gr * fr) * Wr.width))),
-            cr = 4 * (Math.max(0, Math.min(Wr.height - 1, Math.floor((Xr * ar + Rr * Ar + gr * wr) * Wr.height))) * Wr.width + hr);
-          Wr.pixels[cr + 3] < Ur || (Br[kr] = Or, Nr[4 * kr] = Wr.pixels[cr] * Qr, Nr[4 * kr + 1] = Wr.pixels[cr + 1] * Qr, Nr[4 * kr + 2] = Wr.pixels[cr + 2] * Qr, Nr[4 * kr + 3] = 255)
+    }(Hx, Bx), Px = new Float32Array(ox.length);
+    for (let Kx = 0; Kx < ox.length; Kx += 3) Px[Kx] = hx.left + ox[Kx] * hx.width, Px[Kx + 1] = hx.top + ox[Kx + 1] * hx.height, Px[Kx + 2] = ox[Kx + 2];
+    const Zx = new Float32Array(Hx * Hx).fill(-1 / 0),
+      jx = new Uint8ClampedArray(Hx * Hx * 4),
+      Yx = 255 * xx.alphaCutoff;
+    for (let Kx = 0; Kx < cx.length; Kx += 3) {
+      const [xx, rx, vx] = [cx[Kx], cx[Kx + 1], cx[Kx + 2]], [Bx, ox, px] = [3 * xx, 3 * rx, 3 * vx], [hx, Sx, dx, Gx, ux, ax] = [Px[Bx], Px[Bx + 1], Px[ox], Px[ox + 1], Px[px], Px[px + 1]], Rx = (dx - hx) * (ax - Sx) - (ux - hx) * (Gx - Sx);
+      if (Math.abs(Rx) < 1e-9) continue;
+      const tx = Tx[Kx / 3],
+        [Ax, bx, Qx, nx, wx, Dx] = [fx[2 * xx], fx[2 * xx + 1], fx[2 * rx], fx[2 * rx + 1], fx[2 * vx], fx[2 * vx + 1]],
+        Fx = Math.max(0, Math.floor(Math.min(hx, dx, ux))),
+        Xx = Math.min(Hx - 1, Math.ceil(Math.max(hx, dx, ux))),
+        qx = Math.max(0, Math.floor(Math.min(Sx, Gx, ax))),
+        gx = Math.min(Hx - 1, Math.ceil(Math.max(Sx, Gx, ax)));
+      for (let Kx = qx; Kx <= gx; Kx++)
+        for (let xx = Fx; xx <= Xx; xx++) {
+          const [rx, vx] = [xx + .5, Kx + .5], fx = ((rx - hx) * (ax - Sx) - (ux - hx) * (vx - Sx)) / Rx, cx = ((dx - hx) * (vx - Sx) - (rx - hx) * (Gx - Sx)) / Rx, Tx = 1 - fx - cx;
+          if (Tx < 0 || fx < 0 || cx < 0) continue;
+          const Fx = Tx * Px[Bx + 2] + fx * Px[ox + 2] + cx * Px[px + 2],
+            Xx = Kx * Hx + xx;
+          if (Fx <= Zx[Xx]) continue;
+          const qx = Math.max(0, Math.min(Ex.width - 1, Math.floor((Tx * Ax + fx * Qx + cx * wx) * Ex.width))),
+            gx = 4 * (Math.max(0, Math.min(Ex.height - 1, Math.floor((Tx * bx + fx * nx + cx * Dx) * Ex.height))) * Ex.width + qx);
+          Ex.pixels[gx + 3] < Yx || (Zx[Xx] = Fx, jx[4 * Xx] = Ex.pixels[gx] * tx, jx[4 * Xx + 1] = Ex.pixels[gx + 1] * tx, jx[4 * Xx + 2] = Ex.pixels[gx + 2] * tx, jx[4 * Xx + 3] = 255)
         }
     }
-    return nr(Nr, or, Zr), Nr
+    return px(jx, Hx, Bx), jx
   }
-  let gr = NaN,
-    Xr = new Int32Array(0);
+  let cx = NaN,
+    Tx = new Int32Array(0);
 
-  function nr(rr, Wr, or) {
-    let mr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Wr => 0 !== rr[4 * Wr + 3];
-    const xr = new Uint8Array(Wr * Wr);
-    for (let Zr = 0; Zr < Wr * Wr; Zr++) xr[Zr] = mr(Zr) ? 1 : 0;
-    const Vr = (rr, or) => rr >= 0 && or >= 0 && rr < Wr && or < Wr && 0 === xr[or * Wr + rr],
-      dr = new Float32Array(Wr * Wr).fill(1 / 0),
-      Rr = function(rr) {
-        if (rr !== gr) {
-          const Wr = Math.ceil(rr + 1),
-            or = [];
-          for (let mr = -Wr; mr <= Wr; mr++)
-            for (let xr = -Wr; xr <= Wr; xr++) {
-              const Wr = xr * xr + mr * mr;
-              Wr > 0 && Wr < (rr + 1) ** 2 && or.push(xr, mr, Wr)
+  function px(xx, Ex, Hx) {
+    let Kx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Ex => 0 !== xx[4 * Ex + 3];
+    const rx = new Uint8Array(Ex * Ex);
+    for (let Bx = 0; Bx < Ex * Ex; Bx++) rx[Bx] = Kx(Bx) ? 1 : 0;
+    const vx = (xx, Hx) => xx >= 0 && Hx >= 0 && xx < Ex && Hx < Ex && 0 === rx[Hx * Ex + xx],
+      ox = new Float32Array(Ex * Ex).fill(1 / 0),
+      fx = function(xx) {
+        if (xx !== cx) {
+          const Ex = Math.ceil(xx + 1),
+            Hx = [];
+          for (let Kx = -Ex; Kx <= Ex; Kx++)
+            for (let rx = -Ex; rx <= Ex; rx++) {
+              const Ex = rx * rx + Kx * Kx;
+              Ex > 0 && Ex < (xx + 1) ** 2 && Hx.push(rx, Kx, Ex)
             }
-          gr = rr, Xr = Int32Array.from(or)
+          cx = xx, Tx = Int32Array.from(Hx)
         }
-        return Xr
-      }(or);
-    for (let Zr = 0; Zr < Wr; Zr++)
-      for (let rr = 0; rr < Wr; rr++) {
-        if (1 === xr[Zr * Wr + rr] && (Vr(rr - 1, Zr) || Vr(rr + 1, Zr) || Vr(rr, Zr - 1) || Vr(rr, Zr + 1)))
-          for (let or = 0; or < Rr.length; or += 3) {
-            const mr = rr + Rr[or],
-              xr = Zr + Rr[or + 1];
-            if (mr >= 0 && xr >= 0 && mr < Wr && xr < Wr) {
-              const rr = xr * Wr + mr;
-              dr[rr] = Math.min(dr[rr], Rr[or + 2])
+        return Tx
+      }(Hx);
+    for (let Bx = 0; Bx < Ex; Bx++)
+      for (let xx = 0; xx < Ex; xx++) {
+        if (1 === rx[Bx * Ex + xx] && (vx(xx - 1, Bx) || vx(xx + 1, Bx) || vx(xx, Bx - 1) || vx(xx, Bx + 1)))
+          for (let Hx = 0; Hx < fx.length; Hx += 3) {
+            const Kx = xx + fx[Hx],
+              rx = Bx + fx[Hx + 1];
+            if (Kx >= 0 && rx >= 0 && Kx < Ex && rx < Ex) {
+              const xx = rx * Ex + Kx;
+              ox[xx] = Math.min(ox[xx], fx[Hx + 2])
             }
           }
       }
-    for (let gr = 0; gr < Wr * Wr; gr++) 1 !== xr[gr] && dr[gr] !== 1 / 0 && (rr.set(Zr, 4 * gr), rr[4 * gr + 3] = Math.round(255 * Math.min(1, or + 1 - Math.sqrt(dr[gr]))))
+    for (let cx = 0; cx < Ex * Ex; cx++) 1 !== rx[cx] && ox[cx] !== 1 / 0 && (xx.set(Bx, 4 * cx), xx[4 * cx + 3] = Math.round(255 * Math.min(1, Hx + 1 - Math.sqrt(ox[cx]))))
   }
-  const Sr = {
+  const hx = {
       boxes: [
         [0, 0, 0, 1, 1, 1]
       ],
       cropFaces: !1
     },
-    Er = {
+    Px = {
       boxes: [
         [0, 0, 0, 1, .5, 1]
       ],
       cropFaces: !1
     },
-    Br = {
+    Zx = {
       boxes: [
         [0, 0, 0, 1, .5, 1],
         [0, .5, 0, .5, 1, 1]
       ],
       cropFaces: !0
     };
-  const Nr = 1e-6;
+  const jx = 1e-6;
 
-  function Ur(rr, Wr, or, mr) {
+  function Yx(xx, Ex, Hx, Kx) {
     let {
-      origin: xr,
-      across: Vr,
-      down: Zr,
-      texture: dr,
-      rect: [Rr, gr, Xr, nr],
-      shade: Sr
-    } = mr;
-    const Er = Vr.x * Zr.y - Vr.y * Zr.x;
-    if (Math.abs(Er) < 1e-9) return;
-    const Br = [xr.x, xr.x + Vr.x, xr.x + Zr.x, xr.x + Vr.x + Zr.x],
-      Ur = [xr.y, xr.y + Vr.y, xr.y + Zr.y, xr.y + Vr.y + Zr.y],
-      zr = Math.max(0, Math.floor(Math.min(...Br))),
-      Dr = Math.min(or - 1, Math.ceil(Math.max(...Br))),
-      pr = Math.max(0, Math.floor(Math.min(...Ur))),
-      Kr = Math.min(or - 1, Math.ceil(Math.max(...Ur)));
-    for (let Lr = pr; Lr <= Kr; Lr++)
-      for (let mr = zr; mr <= Dr; mr++) {
-        const Br = mr + .5 - xr.x,
-          Ur = Lr + .5 - xr.y,
-          zr = (Br * Zr.y - Ur * Zr.x) / Er,
-          Dr = (Vr.x * Ur - Vr.y * Br) / Er;
-        if (zr < -Nr || zr > 1 + Nr || Dr < -Nr || Dr > 1 + Nr) continue;
-        const pr = Lr * or + mr;
-        Wr[pr] = 1;
-        const Kr = Rr + Math.min(Math.max(zr, 0), 1) * (Xr - Rr),
-          lr = gr + Math.min(Math.max(Dr, 0), 1) * (nr - gr),
-          Qr = Math.min(dr.width - 1, Math.floor(Kr * dr.width)),
-          Fr = 4 * (Math.min(dr.height - 1, Math.floor(lr * dr.height)) * dr.width + Qr),
-          ar = dr.pixels[Fr + 3] / 255;
-        if (0 === ar) continue;
-        const Cr = 4 * pr,
-          Ar = rr[Cr + 3] / 255 * (1 - ar),
-          fr = ar + Ar;
-        for (let Wr = 0; Wr < 3; Wr++) rr[Cr + Wr] = (dr.pixels[Fr + Wr] * Sr * ar + rr[Cr + Wr] * Ar) / fr;
-        rr[Cr + 3] = 255 * fr
+      origin: rx,
+      across: vx,
+      down: Bx,
+      texture: ox,
+      rect: [fx, cx, Tx, px],
+      shade: hx
+    } = Kx;
+    const Px = vx.x * Bx.y - vx.y * Bx.x;
+    if (Math.abs(Px) < 1e-9) return;
+    const Zx = [rx.x, rx.x + vx.x, rx.x + Bx.x, rx.x + vx.x + Bx.x],
+      Yx = [rx.y, rx.y + vx.y, rx.y + Bx.y, rx.y + vx.y + Bx.y],
+      Sx = Math.max(0, Math.floor(Math.min(...Zx))),
+      dx = Math.min(Hx - 1, Math.ceil(Math.max(...Zx))),
+      Gx = Math.max(0, Math.floor(Math.min(...Yx))),
+      ux = Math.min(Hx - 1, Math.ceil(Math.max(...Yx)));
+    for (let ax = Gx; ax <= ux; ax++)
+      for (let Kx = Sx; Kx <= dx; Kx++) {
+        const Zx = Kx + .5 - rx.x,
+          Yx = ax + .5 - rx.y,
+          Sx = (Zx * Bx.y - Yx * Bx.x) / Px,
+          dx = (vx.x * Yx - vx.y * Zx) / Px;
+        if (Sx < -jx || Sx > 1 + jx || dx < -jx || dx > 1 + jx) continue;
+        const Gx = ax * Hx + Kx;
+        Ex[Gx] = 1;
+        const ux = fx + Math.min(Math.max(Sx, 0), 1) * (Tx - fx),
+          Rx = cx + Math.min(Math.max(dx, 0), 1) * (px - cx),
+          tx = Math.min(ox.width - 1, Math.floor(ux * ox.width)),
+          Ax = 4 * (Math.min(ox.height - 1, Math.floor(Rx * ox.height)) * ox.width + tx),
+          bx = ox.pixels[Ax + 3] / 255;
+        if (0 === bx) continue;
+        const Qx = 4 * Gx,
+          nx = xx[Qx + 3] / 255 * (1 - bx),
+          wx = bx + nx;
+        for (let Ex = 0; Ex < 3; Ex++) xx[Qx + Ex] = (ox.pixels[Ax + Ex] * hx * bx + xx[Qx + Ex] * nx) / wx;
+        xx[Qx + 3] = 255 * wx
       }
   }
 
-  function zr(rr, Wr, or) {
-    const mr = rr.get(Wr);
-    if (void 0 === mr) throw new Error(`no ${or} was sent for ${Wr.slice(0,100)}`);
-    return mr
+  function Sx(xx, Ex, Hx) {
+    const Kx = xx.get(Ex);
+    if (void 0 === Kx) throw new Error(`no ${Hx} was sent for ${Ex.slice(0,100)}`);
+    return Kx
   }
-  const Dr = {
-      pixelsOf(rr) {
-        const Wr = new OffscreenCanvas(rr.width, rr.height),
-          or = Wr.getContext("2d");
-        if (!or) throw new Error("no 2D context");
-        return or.drawImage(rr, 0, 0), rr.close(), {
-          width: Wr.width,
-          height: Wr.height,
-          pixels: or.getImageData(0, 0, Wr.width, Wr.height).data
+  const dx = {
+      pixelsOf(xx) {
+        const Ex = new OffscreenCanvas(xx.width, xx.height),
+          Hx = Ex.getContext("2d");
+        if (!Hx) throw new Error("no 2D context");
+        return Hx.drawImage(xx, 0, 0), xx.close(), {
+          width: Ex.width,
+          height: Ex.height,
+          pixels: Hx.getImageData(0, 0, Ex.width, Ex.height).data
         }
       },
-      async encode(rr, Wr) {
-        const or = new OffscreenCanvas(Wr, Wr),
-          mr = or.getContext("2d");
-        if (!mr) throw new Error("no 2D context");
-        mr.putImageData(new ImageData(rr, Wr, Wr), 0, 0);
-        const xr = await or.convertToBlob();
-        return new Promise(((rr, Wr) => {
-          const or = new FileReader;
-          or.onload = () => {
-            rr(or.result)
-          }, or.onerror = () => {
-            var rr;
-            Wr(null !== (rr = or.error) && void 0 !== rr ? rr : new Error("the icon did not encode"))
-          }, or.readAsDataURL(xr)
+      async encode(xx, Ex) {
+        const Hx = new OffscreenCanvas(Ex, Ex),
+          Kx = Hx.getContext("2d");
+        if (!Kx) throw new Error("no 2D context");
+        Kx.putImageData(new ImageData(xx, Ex, Ex), 0, 0);
+        const rx = await Hx.convertToBlob();
+        return new Promise(((xx, Ex) => {
+          const Hx = new FileReader;
+          Hx.onload = () => {
+            xx(Hx.result)
+          }, Hx.onerror = () => {
+            var xx;
+            Ex(null !== (xx = Hx.error) && void 0 !== xx ? xx : new Error("the icon did not encode"))
+          }, Hx.readAsDataURL(rx)
         }))
       }
     },
-    pr = globalThis.WorkerGlobalScope;
-  void 0 !== pr && globalThis instanceof pr && function(mr, xr) {
-    const Zr = new Map,
-      gr = new Map,
-      Xr = (rr, Wr, or) => {
+    Gx = globalThis.WorkerGlobalScope;
+  void 0 !== Gx && globalThis instanceof Gx && function(Kx, rx) {
+    const Bx = new Map,
+      cx = new Map,
+      Tx = (xx, Ex, Hx) => {
         (async () => {
           try {
-            mr.postMessage({
+            Kx.postMessage({
               type: "drawn",
-              id: rr,
-              url: await xr.encode(or(), Wr)
+              id: xx,
+              url: await rx.encode(Hx(), Ex)
             })
-          } catch (Vr) {
-            mr.postMessage({
+          } catch (vx) {
+            Kx.postMessage({
               type: "failed",
-              message: String(Vr)
+              message: String(vx)
             })
           }
         })()
       };
-    mr.onmessage = mr => {
+    Kx.onmessage = Kx => {
       let {
-        data: Nr
-      } = mr;
-      if ("texture" === Nr.type) Zr.set(Nr.url, xr.pixelsOf(Nr.bitmap));
-      else if ("model" === Nr.type) gr.set(Nr.name, {
-        geometry: Nr.geometry,
-        texture: xr.pixelsOf(Nr.bitmap)
+        data: jx
+      } = Kx;
+      if ("texture" === jx.type) Bx.set(jx.url, rx.pixelsOf(jx.bitmap));
+      else if ("model" === jx.type) cx.set(jx.name, {
+        geometry: jx.geometry,
+        texture: rx.pixelsOf(jx.bitmap)
       });
-      else if ("draw" === Nr.type) {
+      else if ("draw" === jx.type) {
         const {
-          id: mr,
-          top: xr,
-          left: Rr,
-          right: gr,
-          itemType: Dr,
-          size: pr,
-          outlineWidth: Kr
-        } = Nr;
-        Xr(mr, pr, (() => function(mr, xr, Zr, Rr) {
-          const gr = Vr(Zr, Rr),
-            Xr = gr * rr,
-            Sr = gr * Wr,
-            Er = gr * or,
-            Br = Math.max(...xr.boxes.map((rr => rr[4]))),
-            Nr = Zr / 2,
-            zr = Sr + (Zr - Sr - Sr - Br * Er) / 2,
-            Dr = (rr, Wr, or) => ({
-              x: Nr + (rr - or) * Xr,
-              y: zr - Sr + (rr + or) * Sr + (Br - Wr) * Er
+          id: Kx,
+          top: rx,
+          left: fx,
+          right: cx,
+          itemType: dx,
+          size: Gx,
+          outlineWidth: ux
+        } = jx;
+        Tx(Kx, Gx, (() => function(Kx, rx, Bx, fx) {
+          const cx = vx(Bx, fx),
+            Tx = cx * xx,
+            hx = cx * Ex,
+            Px = cx * Hx,
+            Zx = Math.max(...rx.boxes.map((xx => xx[4]))),
+            jx = Bx / 2,
+            Sx = hx + (Bx - hx - hx - Zx * Px) / 2,
+            dx = (xx, Ex, Hx) => ({
+              x: jx + (xx - Hx) * Tx,
+              y: Sx - hx + (xx + Hx) * hx + (Zx - Ex) * Px
             }),
-            pr = (rr, Wr, or, mr, Vr, Zr) => ({
-              origin: rr,
+            Gx = (xx, Ex, Hx, Kx, vx, Bx) => ({
+              origin: xx,
               across: {
-                x: Wr.x - rr.x,
-                y: Wr.y - rr.y
+                x: Ex.x - xx.x,
+                y: Ex.y - xx.y
               },
               down: {
-                x: or.x - rr.x,
-                y: or.y - rr.y
+                x: Hx.x - xx.x,
+                y: Hx.y - xx.y
               },
-              texture: mr,
-              rect: xr.cropFaces ? Vr : [0, 0, 1, 1],
-              shade: Zr
+              texture: Kx,
+              rect: rx.cropFaces ? vx : [0, 0, 1, 1],
+              shade: Bx
             }),
-            Kr = new Uint8ClampedArray(Zr * Zr * 4),
-            Lr = new Uint8Array(Zr * Zr),
-            lr = dr;
-          for (const [rr, Wr, or, Vr, dr, nr] of xr.boxes) {
-            const xr = pr(Dr(Vr, dr, nr), Dr(Vr, dr, or), Dr(Vr, Wr, nr), mr.right, [1 - nr, 1 - dr, 1 - or, 1 - Wr], lr.right),
-              Rr = pr(Dr(rr, dr, nr), Dr(Vr, dr, nr), Dr(rr, Wr, nr), mr.left, [rr, 1 - dr, Vr, 1 - Wr], lr.left),
-              gr = pr(Dr(rr, dr, or), Dr(Vr, dr, or), Dr(rr, dr, nr), mr.top, [rr, or, Vr, nr], lr.top);
-            for (const rr of [xr, Rr, gr]) Ur(Kr, Lr, Zr, rr)
+            ux = new Uint8ClampedArray(Bx * Bx * 4),
+            ax = new Uint8Array(Bx * Bx),
+            Rx = ox;
+          for (const [xx, Ex, Hx, vx, ox, px] of rx.boxes) {
+            const rx = Gx(dx(vx, ox, px), dx(vx, ox, Hx), dx(vx, Ex, px), Kx.right, [1 - px, 1 - ox, 1 - Hx, 1 - Ex], Rx.right),
+              fx = Gx(dx(xx, ox, px), dx(vx, ox, px), dx(xx, Ex, px), Kx.left, [xx, 1 - ox, vx, 1 - Ex], Rx.left),
+              cx = Gx(dx(xx, ox, Hx), dx(vx, ox, Hx), dx(xx, ox, px), Kx.top, [xx, Hx, vx, px], Rx.top);
+            for (const xx of [rx, fx, cx]) Yx(ux, ax, Bx, xx)
           }
-          return nr(Kr, Zr, Rr, (rr => 1 === Lr[rr])), Kr
+          return px(ux, Bx, fx, (xx => 1 === ax[xx])), ux
         }({
-          top: zr(Zr, xr, "texture"),
-          left: zr(Zr, Rr, "texture"),
-          right: zr(Zr, gr, "texture")
-        }, function(rr) {
-          return "SlabBlock" === rr ? Er : "StairsBlock" === rr ? Br : Sr
-        }(Dr), pr, Kr)))
+          top: Sx(Bx, rx, "texture"),
+          left: Sx(Bx, fx, "texture"),
+          right: Sx(Bx, cx, "texture")
+        }, function(xx) {
+          return "SlabBlock" === xx ? Px : "StairsBlock" === xx ? Zx : hx
+        }(dx), Gx, ux)))
       } else {
         const {
-          id: rr,
-          name: Wr,
-          size: or,
-          outlineWidth: mr
-        } = Nr;
-        Xr(rr, or, (() => {
+          id: xx,
+          name: Ex,
+          size: Hx,
+          outlineWidth: Kx
+        } = jx;
+        Tx(xx, Hx, (() => {
           const {
-            geometry: rr,
-            texture: xr
-          } = zr(gr, Wr, "model");
-          return Rr(rr, xr, or, mr)
+            geometry: xx,
+            texture: rx
+          } = Sx(cx, Ex, "model");
+          return fx(xx, rx, Hx, Kx)
         }))
       }
-    }, mr.postMessage({
+    }, Kx.postMessage({
       type: "started"
     })
-  }(globalThis, Dr)
+  }(globalThis, dx)
 })();

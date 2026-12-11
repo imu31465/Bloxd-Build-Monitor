@@ -1,163 +1,163 @@
 export const id = 62;
 export const ids = [62];
 export const modules = {
-  54238: (rr, Wr, or) => {
-    or.d(Wr, {
-      startPlayerCountDebug: () => dr
+  54408: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      startPlayerCountDebug: () => ox
     });
-    var mr = or(42243),
-      xr = or(2763);
-    let Vr = 0,
-      Zr = !1;
+    var Kx = Hx(42407),
+      rx = Hx(2888);
+    let vx = 0,
+      Bx = !1;
 
-    function dr() {
-      Zr || (Zr = !0, (0, mr.d)((rr => {
-        "reset" !== rr.kind || rr.resume || (Vr = 0), Rr()
-      })), Rr())
+    function ox() {
+      Bx || (Bx = !0, (0, Kx.d)((xx => {
+        "reset" !== xx.kind || xx.resume || (vx = 0), fx()
+      })), fx())
     }
 
-    function Rr() {
-      const rr = mr.h.ids().length;
-      0 !== rr && rr !== Vr && (Vr = rr, (0, xr.k)("playercount", `players ${rr}`))
+    function fx() {
+      const xx = Kx.f.ids().length;
+      0 !== xx && xx !== vx && (vx = xx, (0, rx.m)("playercount", `players ${xx}`))
     }
   },
-  42243: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Sr,
-      h: () => Rr,
-      i: () => Xr
+  42407: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      d: () => hx,
+      f: () => fx,
+      g: () => Tx
     });
-    var mr = or(2330),
-      xr = or(1435),
-      Vr = or(41947),
-      Zr = or(41956),
-      dr = or(41967);
-    const Rr = new class {
+    var Kx = Hx(2440),
+      rx = Hx(1518),
+      vx = Hx(42100),
+      Bx = Hx(42103),
+      ox = Hx(42115);
+    const fx = new class {
       constructor() {
         this.members = new Map
       }
-      apply(rr) {
-        const Wr = {
+      apply(xx) {
+        const Ex = {
           added: [],
           removed: [],
           settingChanges: []
         };
-        for (const mr of rr.sV) {
-          let rr = this.members.get(mr.yV);
-          if (rr || (rr = {
+        for (const Kx of xx.HH) {
+          let xx = this.members.get(Kx.KH);
+          if (xx || (xx = {
               name: null,
               settings: {}
-            }, this.members.set(mr.yV, rr), Wr.added.push(mr.yV)), null !== mr.iV && (rr.name = mr.iV), null !== mr.PV || mr.jV.length > 0) {
-            const or = null === mr.PV ? {} : JSON.parse(mr.PV);
-            Object.assign(rr.settings, or);
-            for (const Wr of mr.jV) delete rr.settings[Wr], or[Wr] = void 0;
-            Wr.settingChanges.push({
-              playerId: mr.yV,
-              settings: or
+            }, this.members.set(Kx.KH, xx), Ex.added.push(Kx.KH)), null !== Kx.rH && (xx.name = Kx.rH), null !== Kx.vH || Kx.BH.length > 0) {
+            const Hx = null === Kx.vH ? {} : JSON.parse(Kx.vH);
+            Object.assign(xx.settings, Hx);
+            for (const Ex of Kx.BH) delete xx.settings[Ex], Hx[Ex] = void 0;
+            Ex.settingChanges.push({
+              playerId: Kx.KH,
+              settings: Hx
             })
           }
         }
-        for (const mr of rr.rZ) {
-          const rr = this.members.get(mr);
-          var or;
-          if (rr) this.members.delete(mr), Wr.removed.push({
-            playerId: mr,
-            name: null !== (or = rr.name) && void 0 !== or ? or : void 0
+        for (const Kx of xx.oH) {
+          const xx = this.members.get(Kx);
+          var Hx;
+          if (xx) this.members.delete(Kx), Ex.removed.push({
+            playerId: Kx,
+            name: null !== (Hx = xx.name) && void 0 !== Hx ? Hx : void 0
           })
         }
-        return Wr
+        return Ex
       }
-      has(rr) {
-        return this.members.has(rr)
+      has(xx) {
+        return this.members.has(xx)
       }
       ids() {
         return [...this.members.keys()]
       }
-      getName(rr) {
-        var Wr, or;
-        return null !== (Wr = null === (or = this.members.get(rr)) || void 0 === or ? void 0 : or.name) && void 0 !== Wr ? Wr : void 0
+      getName(xx) {
+        var Ex, Hx;
+        return null !== (Ex = null === (Hx = this.members.get(xx)) || void 0 === Hx ? void 0 : Hx.name) && void 0 !== Ex ? Ex : void 0
       }
-      getSettings(rr) {
-        var Wr;
-        return null === (Wr = this.members.get(rr)) || void 0 === Wr ? void 0 : Wr.settings
+      getSettings(xx) {
+        var Ex;
+        return null === (Ex = this.members.get(xx)) || void 0 === Ex ? void 0 : Ex.settings
       }
-      getSetting(rr, Wr) {
-        var or;
-        return null === (or = this.members.get(rr)) || void 0 === or ? void 0 : or.settings[Wr]
+      getSetting(xx, Ex) {
+        var Hx;
+        return null === (Hx = this.members.get(xx)) || void 0 === Hx ? void 0 : Hx.settings[Ex]
       }
       clear() {
         this.members.clear()
       }
     };
-    let gr = {};
+    let cx = {};
 
-    function Xr(rr) {
-      return gr[rr]
+    function Tx(xx) {
+      return cx[xx]
     }
-    const nr = new xr.e;
+    const px = new rx.e;
 
-    function Sr(rr) {
-      return nr.add(rr)
+    function hx(xx) {
+      return px.add(xx)
     }
 
-    function Er(rr) {
-      nr.callEach(rr, "a roster listener")
-    }(0, dr.m)(Vr.gb, (rr => {
-      const Wr = (0, Zr.d)(Vr.gb, rr);
-      if (void 0 === Wr) return;
-      const or = Wr.sV.some((rr => {
+    function Px(xx) {
+      px.callEach(xx, "a roster listener")
+    }(0, ox.g)(vx._, (xx => {
+      const Ex = (0, Bx.f)(vx._, xx);
+      if (void 0 === Ex) return;
+      const Hx = Ex.HH.some((xx => {
           let {
-            yV: Wr,
-            iV: or
-          } = rr;
-          return null !== or && Rr.has(Wr) && Rr.getName(Wr) !== or
+            KH: Ex,
+            rH: Hx
+          } = xx;
+          return null !== Hx && fx.has(Ex) && fx.getName(Ex) !== Hx
         })),
         {
-          added: xr,
-          removed: dr,
-          settingChanges: gr
-        } = Rr.apply(Wr),
-        Xr = new Set;
-      for (const mr of gr)
-        for (const rr in mr.settings) Xr.add(rr);
-      const nr = or || xr.length > 0 || dr.length > 0;
-      (nr || Xr.has("hideNameSeed")) && function() {
-        const rr = new Map;
-        for (const Wr of Rr.ids()) {
-          const or = Rr.getName(Wr),
-            mr = Rr.getSetting(Wr, "hideNameSeed");
-          void 0 !== or && void 0 !== mr && null !== mr && rr.set(or, mr)
+          added: rx,
+          removed: ox,
+          settingChanges: cx
+        } = fx.apply(Ex),
+        Tx = new Set;
+      for (const Kx of cx)
+        for (const xx in Kx.settings) Tx.add(xx);
+      const px = Hx || rx.length > 0 || ox.length > 0;
+      (px || Tx.has("hideNameSeed")) && function() {
+        const xx = new Map;
+        for (const Ex of fx.ids()) {
+          const Hx = fx.getName(Ex),
+            Kx = fx.getSetting(Ex, "hideNameSeed");
+          void 0 !== Hx && void 0 !== Kx && null !== Kx && xx.set(Hx, Kx)
         }
-        mr.c.replaceAll(rr)
-      }(), Er({
+        Kx.c.replaceAll(xx)
+      }(), Px({
         kind: "roster",
-        members: nr,
-        settings: Xr
+        members: px,
+        settings: Tx
       })
-    })), (0, dr.m)(Vr.S, (rr => {
-      const Wr = (0, Zr.d)(Vr.S, rr);
-      if (void 0 !== Wr) {
+    })), (0, ox.g)(vx.N, (xx => {
+      const Ex = (0, Bx.f)(vx.N, xx);
+      if (void 0 !== Ex) {
         for (const {
-            wV: rr,
-            OV: or,
-            kV: mr
+            QH: xx,
+            nH: Hx,
+            wH: Kx
           }
-          of Wr) gr[rr] = {
-          ...gr[rr],
-          [or]: mr
+          of Ex) cx[xx] = {
+          ...cx[xx],
+          [Hx]: Kx
         };
-        Er({
+        Px({
           kind: "cosmetics",
-          updates: Wr
+          updates: Ex
         })
       }
-    })), (0, dr.f)((() => {
-      Rr.clear(), gr = {}, mr.c.clear(), Er({
+    })), (0, ox.d)((() => {
+      fx.clear(), cx = {}, Kx.c.clear(), Px({
         kind: "reset",
         resume: !1
       })
-    })), (0, dr.i)((() => {
-      Rr.clear(), Er({
+    })), (0, ox.f)((() => {
+      fx.clear(), Px({
         kind: "reset",
         resume: !0
       })
@@ -165,4 +165,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const xx in modules) Object.freeze(modules[xx]);

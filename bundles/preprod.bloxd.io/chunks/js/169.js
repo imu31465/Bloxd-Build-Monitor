@@ -1,492 +1,384 @@
 export const id = 169;
-export const ids = [169, 170, 176];
+export const ids = [169];
 export const modules = {
-  8864: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      SHADER_PACK_PRESETS: () => dr,
-      isShaderPackPreset: () => Rr,
-      loadShaderPackPreset: () => gr,
-      toStoredPreset: () => Xr,
-      turnOffFailedPreset: () => Sr,
-      withCurrentPreset: () => nr
+  8991: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      e: () => hx,
+      h: () => Px,
+      i: () => px,
+      k: () => Zx
     });
-    var mr = or(8821),
-      xr = or(8866),
-      Vr = or(5223),
-      Zr = or(1144);
-    const dr = ["low", "high", "ultra"];
+    var Kx = Hx(76),
+      rx = Hx(8978),
+      vx = Hx(1834),
+      Bx = Hx(8972),
+      ox = Hx(8996),
+      fx = Hx(1326);
+    const cx = "shaderPackListingView",
+      Tx = "shaderPackListingFilterOpen";
 
-    function Rr(rr) {
-      return dr.includes(rr)
+    function px() {
+      var xx;
+      const [Ex, Hx] = (0, ox.c)(cx, rx.K[0]);
+      return [null !== (xx = rx.K.find((xx => xx === Ex))) && void 0 !== xx ? xx : rx.K[0], Hx]
     }
-    async function gr(rr) {
+
+    function hx() {
+      (0, Kx.useEffect)((() => () => {
+        window.location.pathname.startsWith(Bx.db) || (0, Bx.n)()
+      }), [])
+    }
+
+    function Px() {
+      return (0, ox.c)(Tx, !1)
+    }
+
+    function Zx() {
       const {
-        PRESET_SOURCES: Wr
-      } = await or.e(244).then((() => or(37130)));
-      return (0, mr.i)(Wr[rr])
-    }
+        userContext: xx,
+        isUserContextUpdating: Ex
+      } = (0, fx.c)(), [Hx, rx] = (0, Kx.useState)(null), Bx = (0, Kx.useRef)(new Set);
 
-    function Xr(rr, Wr, or) {
-      return {
-        ...(0, xr.toStoredShaderPack)(rr, Wr),
-        preset: or
+      function ox(xx, Ex) {
+        rx((Hx => {
+          const Kx = new Set(Hx);
+          return Ex ? Kx.add(xx) : Kx.delete(xx), Kx
+        }))
       }
-    }
-    async function nr(rr, Wr) {
-      var or;
-      if (!Rr(rr.preset)) return rr;
-      let mr;
-      try {
-        mr = Xr(await gr(rr.preset), null, rr.preset)
-      } catch (nr) {
-        return console.error(`Failed to load shader pack preset ${rr.preset}`, nr), rr
-      }
-      const Vr = null === (or = rr.validation) || void 0 === or ? void 0 : or.failedInGame,
-        dr = void 0 !== Vr && (!0 === Vr || Vr.clientBuild !== (0, Zr.g)());
-      return Er(rr, mr) && !dr ? rr : await (0, xr.replaceShaderPack)(rr, mr, Wr) ? mr : (console.warn("Didn't update the shader pack preset: the stored pack changed or couldn't be written"), rr)
-    }
-    async function Sr(rr) {
-      var Wr;
-      const or = await (0, Vr.f)(!0);
-      Rr(rr.preset) && (null === or || void 0 === or ? void 0 : or.preset) === rr.preset && !0 === (null === (Wr = or.validation) || void 0 === Wr ? void 0 : Wr.ok) && Er(or, rr) && await (0, xr.replaceShaderPack)(or, {
-        ...or,
-        validation: {
-          ...or.validation,
-          ok: !1,
-          failedInGame: {
-            clientBuild: (0, Zr.g)()
-          }
+      return (0, Kx.useEffect)((() => {
+        if (Ex) return;
+        let Hx = !1;
+        return vx.d.getFavouriteShaderPacks(xx).then((xx => {
+          Hx || rx(new Set(xx))
+        })).catch((xx => {
+          console.error("Failed to get favourite shader packs", xx), Hx || rx(new Set)
+        })), () => {
+          Hx = !0
         }
-      }, null)
-    }
-
-    function Er(rr, Wr) {
-      const or = Object.keys(rr.files);
-      return JSON.stringify(rr.manifest) === JSON.stringify(Wr.manifest) && or.length === Object.keys(Wr.files).length && or.every((or => Object.hasOwn(Wr.files, or) && rr.files[or] === Wr.files[or]))
+      }), [xx, Ex]), {
+        isFavourite: xx => null === Hx ? null : Hx.has(xx),
+        toggle: function(Ex) {
+          if (null === Hx || Bx.current.has(Ex)) return;
+          Bx.current.add(Ex);
+          const Kx = !Hx.has(Ex);
+          ox(Ex, Kx), (Kx ? vx.d.favouriteShaderPack(xx, Ex) : vx.d.unfavouriteShaderPack(xx, Ex)).catch((xx => {
+            console.error("Failed to change a favourite shader pack", xx), ox(Ex, !Kx)
+          })).finally((() => {
+            Bx.current.delete(Ex)
+          }))
+        }
+      }
     }
   },
-  8821: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => gr,
-      i: () => Xr
+  8972: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      $: () => Ix,
+      D: () => Ux,
+      G: () => Zx,
+      K: () => Sx,
+      N: () => nx,
+      R: () => Tx,
+      V: () => Dx,
+      Y: () => jx,
+      Z: () => yx,
+      c: () => dx,
+      db: () => Bx,
+      eb: () => lx,
+      g: () => bx,
+      ib: () => fx,
+      k: () => Yx,
+      mb: () => ox,
+      n: () => hx,
+      qb: () => gx,
+      r: () => px,
+      t: () => Fx,
+      tb: () => Vx,
+      ub: () => Gx,
+      wb: () => wx,
+      x: () => Px,
+      z: () => Xx
     });
-    var mr = or(5211),
-      xr = or(5205),
-      Vr = or(5515);
-    const Zr = 33554432,
-      dr = 1024,
-      Rr = 65536;
-    async function gr(rr) {
-      const Wr = (0, Vr.p)(rr);
-      if (Wr) {
-        if (Wr.size > Zr) throw new Vr.b("shaderPack:loadZipTooBig", {
-          megabytes: String(Zr / 1048576)
-        });
-        return async function(rr) {
-          return nr((0, Vr.e)(rr, dr).map((Wr => ({
-            path: Wr.path,
-            read: or => (0, Vr.m)(rr, Wr, or)
-          }))))
-        }(new Uint8Array(await Wr.arrayBuffer()))
+    var Kx = Hx(8978),
+      rx = Hx(727),
+      vx = Hx(6455);
+    const Bx = "/shader-packs",
+      ox = `${Bx}/publish`;
+
+    function fx(xx) {
+      return `${Bx}/${encodeURIComponent(xx)}`
+    }
+    let cx = null;
+
+    function Tx(xx) {
+      cx = xx
+    }
+
+    function px() {
+      return cx
+    }
+
+    function hx() {
+      cx = null
+    }
+
+    function Px(xx) {
+      return xx.playerHasRank("developer") || xx.playerHasRank("admin")
+    }
+    const Zx = ["terrain", "water", "models", "sky", "sunShadows", "strict"],
+      jx = {
+        terrain: "shaderPackListing:filterTerrain",
+        water: "shaderPackListing:filterWater",
+        models: "shaderPackListing:filterModels",
+        sky: "shaderPackListing:filterSky",
+        sunShadows: "shaderPackListing:filterShadows",
+        strict: "shaderPackListing:filterAllGames"
+      };
+
+    function Yx(xx, Ex) {
+      return xx.withFeatures.includes(Ex) ? "with" : xx.withoutFeatures.includes(Ex) ? "without" : null
+    }
+
+    function Sx(xx) {
+      return null === xx ? "with" : "with" === xx ? "without" : null
+    }
+
+    function dx(xx) {
+      return "with" === xx ? "only" : null === xx ? "include" : void 0
+    }
+
+    function Gx(xx, Ex) {
+      const Hx = Yx(xx, Ex),
+        Kx = xx => xx.filter((xx => xx !== Ex));
+      return {
+        withFeatures: null === Hx ? [...xx.withFeatures, Ex] : Kx(xx.withFeatures),
+        withoutFeatures: "with" === Hx ? [...xx.withoutFeatures, Ex] : Kx(xx.withoutFeatures)
       }
-      return nr(rr.map((rr => ({
-        path: (0, Vr.i)(rr),
-        read: Wr => async function(rr, Wr) {
-          return rr.size > Wr ? null : new Uint8Array(await rr.arrayBuffer())
-        }(rr, Wr)
-      }))))
     }
-    async function Xr(rr) {
-      return nr(Object.keys(rr).map((Wr => {
-        const or = (new TextEncoder).encode(rr[Wr]);
-        return {
-          path: Wr,
-          read: async rr => or.byteLength > rr ? null : or
-        }
-      })))
+    const ux = "section",
+      ax = "sort",
+      Rx = "filters",
+      tx = "q",
+      Ax = "banned",
+      bx = "popular",
+      Qx = "strict";
+
+    function nx(xx) {
+      var Ex, Hx, rx;
+      const Bx = xx.get(ux),
+        ox = (null !== (Ex = xx.get(Rx)) && void 0 !== Ex ? Ex : Qx).split(","),
+        fx = xx.get(Ax);
+      return {
+        section: "favourites" === Bx || "mine" === Bx ? Bx : "explore",
+        sort: null !== (Hx = Kx.A.find((Ex => Ex === xx.get(ax)))) && void 0 !== Hx ? Hx : bx,
+        withFeatures: Zx.filter((xx => ox.includes(xx) && !ox.includes(`-${xx}`))),
+        withoutFeatures: Zx.filter((xx => ox.includes(`-${xx}`))),
+        searchQuery: (null === (rx = xx.get(tx)) || void 0 === rx ? void 0 : rx.slice(0, Kx.P)) || null,
+        pageNumber: (0, vx.i)(xx.get(vx.e)),
+        banned: "only" === fx ? "with" : "include" === fx ? null : "without"
+      }
     }
-    async function nr(rr) {
-      const Wr = function(rr) {
-          const Wr = rr.length > 0 ? rr[0].path.indexOf("/") : -1;
-          if (-1 === Wr) return rr;
-          const or = rr[0].path.slice(0, Wr + 1);
-          if (!rr.every((rr => rr.path.startsWith(or)))) return rr;
-          return rr.map((rr => ({
-            ...rr,
-            path: rr.path.slice(or.length)
-          })))
-        }(rr.filter((rr => !(0, Vr.c)(rr.path)))),
-        or = Wr.filter((rr => "pack.json" === rr.path.toLowerCase()));
-      if (0 === or.length) throw new Vr.b("shaderPack:loadNoManifest");
-      if (or.length > 1) throw new Vr.b("shaderPack:loadDuplicateManifest");
-      const Zr = or[0],
-        dr = await Zr.read(Rr);
-      if (null === dr) throw new Vr.b("shaderPack:loadManifestTooBig", {
-        kilobytes: String(Rr / 1024)
+
+    function wx(xx, Ex) {
+      var Hx;
+      const Kx = qx(Ex);
+      (0, vx.m)(xx, ux, "explore" === Ex.section ? null : Ex.section), (0, vx.m)(xx, ax, Ex.sort === bx ? null : Ex.sort), (0, vx.m)(xx, Rx, Kx === Qx ? null : Kx), (0, vx.m)(xx, tx, Ex.searchQuery), (0, vx.m)(xx, Ax, null !== (Hx = dx(Ex.banned)) && void 0 !== Hx ? Hx : null), (0, vx.o)(xx, Ex.pageNumber)
+    }
+
+    function Dx(xx) {
+      const Ex = new URLSearchParams;
+      return wx(Ex, {
+        section: "explore",
+        sort: bx,
+        withFeatures: "strict" === xx ? [xx] : [xx, "strict"],
+        withoutFeatures: [],
+        searchQuery: null,
+        pageNumber: 1,
+        banned: "without"
+      }), `${Bx}?${Ex.toString()}`
+    }
+
+    function Fx(xx) {
+      return qx(xx) === Qx
+    }
+
+    function Xx(xx) {
+      return null !== xx.searchQuery || "with" === xx.banned || qx(xx) !== Qx
+    }
+
+    function qx(xx) {
+      return Zx.flatMap((Ex => {
+        const Hx = Yx(xx, Ex);
+        return "with" === Hx ? [Ex] : "without" === Hx ? [`-${Ex}`] : []
+      })).join(",")
+    }
+    const gx = {
+        popular: "shaderPackListing:sortPopular",
+        updated: "shaderPackListing:sortUpdated",
+        newest: "shaderPackListing:sortNewest"
+      },
+      Vx = {
+        forest: "shaderPackListing:viewForest",
+        desert: "shaderPackListing:viewDesert",
+        water: "shaderPackListing:viewWater",
+        night: "shaderPackListing:viewNight",
+        cave: "shaderPackListing:viewCave"
+      };
+
+    function Ix(xx) {
+      return Math.round(100 * Math.max(0, 1 - 1 / xx))
+    }
+
+    function lx(xx, Ex, Hx, rx) {
+      const vx = [];
+      xx.isBanned && vx.push({
+        tone: "warning",
+        text: rx("shaderPackListing:ownerBanned"),
+        detail: null
       });
-      const gr = function(rr) {
-          let Wr;
-          try {
-            Wr = JSON.parse(rr)
-          } catch (gr) {
-            throw new Vr.b("shaderPack:loadManifestNotJson", {
-              error: gr.message
-            }, {
-              cause: gr
-            })
-          }
-          if ("object" !== typeof Wr || null === Wr || Array.isArray(Wr)) throw new Vr.b("shaderPack:loadManifestNotObject");
-          const {
-            apiVersion: or,
-            name: mr,
-            author: Zr,
-            description: dr,
-            keepCircleShadows: Rr
-          } = Wr;
-          if (void 0 === or) throw new Vr.b("shaderPack:loadNoApiVersion", {
-            version: String(xr.c)
+      const {
+        pending: Bx
+      } = xx;
+      if (null === xx.brokenError || Bx && !Bx.error || vx.push({
+          tone: "warning",
+          text: rx("shaderPackListing:ownerBroken"),
+          detail: xx.brokenError
+        }), null !== Bx && void 0 !== Bx && Bx.error) vx.push({
+        tone: "warning",
+        text: rx(Ex ? "shaderPackListing:ownerUpdateFailed" : "shaderPackListing:ownerFirstFailed"),
+        detail: (0, Kx.p)(Bx.error) ? null : Bx.error
+      });
+      else if (Bx) {
+        const xx = null === Bx.renderNotBefore ? 0 : Bx.renderNotBefore - Hx,
+          Kx = String(Math.ceil(xx / 6e4)),
+          ox = rx(Ex ? xx > 0 ? "shaderPackListing:ownerUpdateWaiting" : "shaderPackListing:ownerUpdateSoon" : xx > 0 ? "shaderPackListing:ownerFirstWaiting" : "shaderPackListing:ownerFirstSoon", {
+            minutes: Kx
           });
-          if (!(0, xr.j)(or)) throw new Vr.b("shaderPack:loadWrongApiVersion", {
-            packVersion: JSON.stringify(or),
-            version: String(xr.c)
-          });
-          if ("string" !== typeof mr || "" === mr.trim()) throw new Vr.b("shaderPack:loadNoName");
-          if (void 0 !== Zr && null !== Zr && "string" !== typeof Zr) throw new Vr.b("shaderPack:loadAuthorNotString");
-          if (void 0 !== dr && null !== dr && "string" !== typeof dr) throw new Vr.b("shaderPack:loadDescriptionNotString");
-          if (void 0 !== Rr && "boolean" !== typeof Rr) throw new Vr.b("shaderPack:loadKeepCircleShadowsNotBoolean");
-          return {
-            apiVersion: or,
-            name: mr,
-            author: "string" === typeof Zr ? Zr : null,
-            description: "string" === typeof dr && "" !== dr.trim() ? dr : null,
-            keepCircleShadows: !0 === Rr
-          }
-        }(Sr(dr, Zr.path)),
-        Xr = Wr.filter((rr => rr.path.toLowerCase().endsWith(".wgsl"))).sort(((rr, Wr) => (0, mr.i)(rr.path, Wr.path)));
-      if (0 === Xr.length) throw new Vr.b("shaderPack:loadNoWgsl");
-      if (Xr.length > mr.b) throw new Vr.b("shaderPack:loadTooManyWgsl", {
-        count: String(mr.b)
-      });
-      const nr = Xr.find(((rr, Wr) => Wr > 0 && rr.path === Xr[Wr - 1].path));
-      if (nr) throw new Vr.b("shaderPack:loadDuplicatePath", {
-        path: nr.path
-      });
-      const Er = [];
-      let Br = mr.c;
-      for (const xr of Xr) {
-        const rr = await xr.read(Br);
-        if (null === rr) throw new Vr.b("shaderPack:loadSourceTooBig", {
-          kilobytes: String(mr.c / 1024)
-        });
-        Br -= rr.byteLength, Er.push({
-          path: xr.path,
-          source: Sr(rr, xr.path)
+        vx.push({
+          tone: "info",
+          text: ox,
+          detail: null
         })
       }
-      return {
-        manifest: gr,
-        files: Er
-      }
+      return xx.listed || vx.push({
+        tone: "info",
+        text: rx("shaderPackListing:ownerUnlisted"),
+        detail: null
+      }), vx
     }
 
-    function Sr(rr, Wr) {
-      try {
-        return new TextDecoder("utf-8", {
-          fatal: !0
-        }).decode(rr)
-      } catch (or) {
-        throw new Vr.b("shaderPack:loadNotUtf8", {
-          path: Wr
-        }, {
-          cause: or
-        })
-      }
+    function yx(xx) {
+      return Math.max(1, Math.round(xx / 1024))
+    }
+
+    function Ux(xx, Ex, Hx) {
+      return xx instanceof rx.c && xx.errorMessageForUser ? xx.errorMessageForUser : Ex(Hx)
     }
   },
-  8866: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      forgetOwnShaderPack: () => Kr,
-      forgetShaderPackActiveHint: () => hr,
-      isOtherApiVersion: () => fr,
-      isShaderPackActive: () => Cr,
-      loadOwnShaderPack: () => pr,
-      pageShaderPackValidationVersion: () => wr,
-      reconcileStoredShaderPackHint: () => kr,
-      removeShaderPack: () => ar,
-      replaceShaderPack: () => lr,
-      restoreOwnShaderPack: () => Dr,
-      saveShaderPack: () => Ur,
-      saveShaderPackIfNone: () => Lr,
-      shaderPackNeedsCheck: () => Or,
-      storedPackOutcome: () => Ar,
-      storedShaderPackFiles: () => Er,
-      switchShaderPack: () => zr,
-      toStoredShaderPack: () => Sr
+  8996: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => vx
     });
-    var mr = or(5211),
-      xr = or(5205),
-      Vr = or(37),
-      Zr = or(1034),
-      dr = or(5227),
-      Rr = or(5223),
-      gr = or(5236);
-    const Xr = "shaderPackOwn";
-    let nr = null;
+    var Kx = Hx(76),
+      rx = Hx(42);
 
-    function Sr(rr, Wr, or) {
-      return {
-        manifest: rr.manifest,
-        files: (0, mr.r)(rr.files),
-        validation: Wr,
-        ...or && {
-          listing: or
-        }
-      }
-    }
-
-    function Er(rr) {
-      return Object.keys(rr.files).map((Wr => ({
-        path: Wr,
-        source: rr.files[Wr]
-      })))
-    }
-    let Br = Promise.resolve();
-
-    function Nr(rr) {
-      const Wr = Br.then(rr);
-      return Br = Wr.catch((() => {})), Wr
-    }
-
-    function Ur(rr, Wr) {
-      return Nr((async () => {
-        const or = await Qr(rr, Wr);
-        return or && void 0 === rr.preset && await Vr.f.removeItem(Xr), or
-      }))
-    }
-
-    function zr(rr, Wr) {
-      return Nr((async () => {
-        const or = await (0, Rr.f)(!0);
-        return !(null !== or && void 0 === or.preset && !await Vr.f.setItem(Xr, or)) && (null === rr ? (await Fr(), !0) : Qr(rr, Wr))
-      }))
-    }
-
-    function Dr(rr) {
-      return Nr((async () => {
-        var Wr;
-        const or = null !== (Wr = await Vr.f.getItem(Xr)) && void 0 !== Wr ? Wr : null;
-        return null !== or && await Qr(or, rr) ? (await Vr.f.removeItem(Xr), or) : null
-      }))
-    }
-    async function pr() {
-      var rr;
-      return null !== (rr = await Vr.f.getItem(Xr)) && void 0 !== rr ? rr : null
-    }
-
-    function Kr() {
-      return Nr((async () => {
-        await Vr.f.removeItem(Xr)
-      }))
-    }
-
-    function Lr(rr, Wr) {
-      return Nr((async () => null === await (0, Rr.f)(!0) && Qr(rr, Wr)))
-    }
-
-    function lr(rr, Wr, or) {
-      return Nr((async () => JSON.stringify(await (0, Rr.f)()) === JSON.stringify(rr) && (null === Wr ? (await Fr(), !0) : Qr(Wr, or))))
-    }
-    async function Qr(rr, Wr) {
-      const or = await Vr.f.setItem(Rr.b, rr);
-      return or && cr(rr, Wr), or
-    }
-    async function Fr() {
-      await Vr.f.removeItem(Rr.b), Vr.g.removeItem(Zr.d)
-    }
-
-    function ar() {
-      return Nr(Fr)
-    }
-
-    function Cr(rr, Wr) {
-      return "active" === Ar(rr, Wr).kind
-    }
-
-    function Ar(rr, Wr) {
-      var or;
-      if (null === rr) return {
-        kind: "none",
-        reason: "nothingStored"
-      };
-      if (fr(rr)) return {
-        kind: "none",
-        reason: "otherApiVersion"
-      };
-      if (!1 === (null === (or = rr.validation) || void 0 === or ? void 0 : or.ok) && (rr.validation.failedInGame || !rr.validation.fromRecheck)) return {
-        kind: "none",
-        reason: "failedWhenLoaded"
-      };
-      if (null === Wr) return {
-        kind: "none",
-        reason: "noCompiler"
-      };
-      const mr = Or(rr, Wr);
-      return !mr && rr.validation.ok ? {
-        kind: "active"
-      } : void 0 !== rr.preset ? {
-        kind: "none",
-        reason: "presetOff"
-      } : {
-        kind: "blocked",
-        messageKey: mr ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
-      }
-    }
-
-    function fr(rr) {
-      return !(0, xr.j)(rr.manifest.apiVersion)
-    }
-
-    function wr(rr) {
-      return nr ??= rr.mq((0, gr.shaderPackTextures)()), nr
-    }
-
-    function Or(rr, Wr) {
-      var or;
-      return (null === (or = rr.validation) || void 0 === or ? void 0 : or.headerVersion) !== wr(Wr)
-    }
-
-    function kr(rr) {
-      return Nr((async () => {
-        cr(await (0, Rr.f)(!0), rr)
-      }))
-    }
-
-    function hr() {
-      return Nr((async () => {
-        Vr.g.removeItem(Zr.d)
-      }))
-    }
-
-    function cr(rr, Wr) {
-      null !== rr && Cr(rr, Wr) && !(0, dr.shaderPackPresetTestStopsForcing)(rr) ? Vr.g.setItem(Zr.d, !0) : Vr.g.removeItem(Zr.d)
+    function vx(xx, Ex) {
+      var Hx;
+      const [vx, Bx] = (0, Kx.useState)(null !== (Hx = rx.j.getItem(xx)) && void 0 !== Hx ? Hx : Ex);
+      return [vx, Ex => {
+        rx.j.setItem(xx, Ex), Bx(Ex)
+      }]
     }
   },
-  8858: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Xr,
-      f: () => Er,
-      g: () => nr
+  8978: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      A: () => vx,
+      D: () => ox,
+      G: () => Bx,
+      K: () => Kx,
+      M: () => hx,
+      P: () => Tx,
+      R: () => ax,
+      T: () => px,
+      W: () => cx,
+      e: () => jx,
+      i: () => Sx,
+      j: () => Yx,
+      n: () => Px,
+      p: () => ux,
+      q: () => Zx,
+      s: () => tx,
+      u: () => fx,
+      w: () => rx,
+      z: () => Rx
     });
-    var mr = or(8864),
-      xr = or(8866),
-      Vr = or(5236),
-      Zr = or(5418),
-      dr = or(751);
-    const Rr = 100,
-      gr = ["Not implemented as constant expression", "invalid `switch` case selector value"];
-
-    function Xr(rr) {
-      var Wr;
-      const or = null !== (Wr = rr.warnings) && void 0 !== Wr ? Wr : [],
-        mr = rr.errors.length > 0 && 0 === rr.moreErrors && rr.errors.every((rr => null !== rr.file && gr.some((Wr => rr.message.includes(Wr))) && or.some((Wr => Wr.file === rr.file && Wr.line === rr.line))));
-      return mr ? {
-        forWarnings: mr,
-        errors: or,
-        warnings: []
-      } : {
-        forWarnings: mr,
-        errors: rr.errors,
-        warnings: or
-      }
-    }
-
-    function nr(rr, Wr, or) {
-      let mr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Br();
-      return Sr(rr, rr.PJ(Wr, (0, Vr.shaderPackTextures)()), or, mr)
-    }
-    async function Sr(rr, Wr, or, mr) {
-      if (Wr.errors.length > 0) return Nr(rr, Wr.errors, Wr);
-      const xr = await async function(rr) {
-        try {
-          return rr ? await (0, dr.z)(rr) : null
-        } catch (Wr) {
-          return console.error("Couldn't get a WebGPU adapter to validate the shader pack.", Wr), null
+    const Kx = ["forest", "desert", "water", "night", "cave"];
+    const rx = {
+        full: {
+          width: 3840,
+          height: 2160
+        },
+        large: {
+          width: 1920,
+          height: 1080
+        },
+        thumb: {
+          width: 640,
+          height: 360
         }
-      }(mr);
-      if (!xr) return null;
-      if (or && "blink" === (0, Zr.c)()) return Nr(rr, [], Wr);
-      const Vr = await async function(rr) {
-        try {
-          return await rr.requestDevice()
-        } catch (Wr) {
-          return console.error("Couldn't get a WebGPU device to validate the shader pack.", Wr), null
-        }
-      }(xr);
-      if (!Vr) return null;
-      let Rr = !1;
-      Vr.lost.then((() => {
-        Rr = !0
-      }));
-      try {
-        const or = await Promise.all(Wr.validationModules.map((Wr => async function(rr, Wr, or) {
-          Wr.pushErrorScope("validation");
-          const mr = Wr.createShaderModule({
-              code: or.code
-            }),
-            xr = Wr.popErrorScope(),
-            {
-              messages: Vr
-            } = await mr.getCompilationInfo(),
-            Zr = Vr.filter((rr => "error" === rr.type)).map((Wr => rr.mapValidationMessage(or, Wr))),
-            dr = await xr;
-          dr && 0 === Zr.length && Zr.push({
-            file: null,
-            line: 0,
-            message: dr.message,
-            variants: [or.key]
-          });
-          return Zr
-        }(rr, Vr, Wr))));
-        return Rr ? null : Nr(rr, rr.qP(or.flat()), Wr)
-      } catch (gr) {
-        return console.error("Couldn't validate the shader pack on WebGPU.", gr), null
-      } finally {
-        Vr.destroy()
-      }
+      },
+      vx = ["popular", "updated", "newest"],
+      Bx = 3,
+      ox = 32,
+      fx = 300;
+
+    function cx(xx, Ex) {
+      return xx.slice(0, Ex).replace(/[\uD800-\uDBFF]$/, "")
     }
-    async function Er(rr, Wr) {
-      var or, Zr;
-      let dr = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => Wr.PJ((0, xr.storedShaderPackFiles)(rr), (0, Vr.shaderPackTextures)());
-      if (!(0, xr.shaderPackNeedsCheck)(rr, Wr) || (0, xr.isOtherApiVersion)(rr) || null !== (or = rr.validation) && void 0 !== or && or.failedInGame) return rr;
-      const Rr = await Sr(Wr, dr(), (0, mr.isShaderPackPreset)(rr.preset), Br());
-      if (!Rr) return rr;
-      const gr = !1 === (null === (Zr = rr.validation) || void 0 === Zr ? void 0 : Zr.ok) && !rr.validation.fromRecheck,
-        Xr = {
-          ...rr,
-          validation: gr ? Rr : {
-            ...Rr,
-            fromRecheck: !0
-          }
-        };
-      return await (0, xr.replaceShaderPack)(rr, Xr, Wr) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), Xr
+    const Tx = 64,
+      px = 512,
+      hx = 18e5;
+
+    function Px(xx) {
+      const Ex = xx,
+        Hx = null === Ex || void 0 === Ex ? void 0 : Ex.files;
+      return "number" === typeof(null === Ex || void 0 === Ex ? void 0 : Ex.apiVersion) && "string" === typeof Ex.name && (null === Ex.author || "string" === typeof Ex.author) && (void 0 === Ex.keepCircleShadows || "boolean" === typeof Ex.keepCircleShadows) && "object" === typeof Hx && null !== Hx && Object.values(Hx).every((xx => "string" === typeof xx))
     }
 
-    function Br() {
-      var rr;
-      return null !== (rr = navigator.gpu) && void 0 !== rr ? rr : null
-    }
-
-    function Nr(rr, Wr, or) {
+    function Zx(xx, Ex) {
       return {
-        headerVersion: (0, xr.pageShaderPackValidationVersion)(rr),
-        ok: 0 === Wr.length,
-        errors: Wr.slice(0, Rr),
-        moreErrors: Math.max(0, Wr.length - Rr),
-        offInStrict: or.offInStrict,
-        warnings: or.warnings
+        apiVersion: Ex.apiVersion,
+        name: xx.name,
+        author: xx.ownerName,
+        description: xx.description || null,
+        keepCircleShadows: !0 === Ex.keepCircleShadows
       }
+    }
+    const jx = "Bloxdhub",
+      Yx = "https://bloxdhub.com/shaders";
+
+    function Sx(xx) {
+      return `https://bloxdhub.com/workshop/${encodeURIComponent(xx)}`
+    }
+    const dx = "Screenshot generation failed.",
+      Gx = "Its screenshots couldn't be generated:";
+
+    function ux(xx) {
+      var Ex;
+      return xx === dx || null !== (Ex = null === xx || void 0 === xx ? void 0 : xx.startsWith(Gx)) && void 0 !== Ex && Ex
+    }
+
+    function ax(xx, Ex) {
+      return `shaderPacks/${xx}/${Ex}.json`
+    }
+
+    function Rx(xx, Ex, Hx, Kx) {
+      return null === Ex.renderId ? tx(xx, Ex.baselineVersion, Hx, Kx) : `${xx}/${function(xx,Ex,Hx,Kx){return`shaderPacks/${xx}/${Ex}/${Hx}-${Kx}.webp`}(Ex.packId,Ex.renderId,Hx,Kx)}`
+    }
+
+    function tx(xx, Ex, Hx, Kx) {
+      return `${xx}/${function(xx,Ex,Hx){return`shaderPacks/baseline/${xx}/${Ex}-${Hx}.webp`}(Ex,Hx,Kx)}`
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const xx in modules) Object.freeze(modules[xx]);

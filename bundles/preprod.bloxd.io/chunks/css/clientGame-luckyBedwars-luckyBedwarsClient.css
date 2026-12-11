@@ -8,7 +8,7 @@
 .LuckyCloverWalletAnchor .LuckyCloverWallet {
   align-items: center;
   background-color: #0b2a0e;
-  border: 1px solid #0f0f0f;
+  border: 1px solid #101010;
   border-radius: 0;
   bottom: -3.05rem;
   display: flex;
@@ -23,7 +23,7 @@
 }
 
 .LuckyCloverWalletAnchor .LuckyCloverWallet .LuckyCloverWalletFill {
-  background-color: #07940e;
+  background-color: #14924c;
   box-shadow: inset 0 .4rem 0 0 #2ca433, inset 0 -.4rem 0 0 #06820c;
   inset: 0;
   position: absolute;
@@ -167,7 +167,7 @@
   animation: luckyGearRing calc(var(--ringMs)/2) ease-out 2 forwards;
   border: .2rem solid var(--ringColour);
   border-radius: 0;
-  box-shadow: 0 0 0 .1rem #1a1f2e, 0 0 .6rem var(--ringColour);
+  box-shadow: 0 0 0 .1rem #171d33, 0 0 .6rem var(--ringColour);
   box-sizing: border-box;
   pointer-events: none;
   position: fixed;
@@ -182,7 +182,7 @@
 
 .LuckyGearUnseen {
   animation: luckyGearUnseenIn .3s ease-out, luckyGearUnseenPulse 1s ease-in-out .3s infinite;
-  filter: drop-shadow(0 .05rem 0 #1a1f2e);
+  filter: drop-shadow(0 .05rem 0 #171d33);
   height: 40%;
   left: 0;
   pointer-events: none;
@@ -201,7 +201,7 @@
 }
 
 .LuckyGearUnseen:before {
-  background-color: #1a1f2e;
+  background-color: #171d33;
   inset: 0
 }
 

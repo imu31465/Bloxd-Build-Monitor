@@ -1,1589 +1,825 @@
 export const id = 300;
 export const ids = [300];
 export const modules = {
-  41614: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Cr
+  41123: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => cx
     });
-    var mr = or(41414),
-      xr = or(41421),
-      Vr = or(41374),
-      Zr = or(41621),
-      dr = or(41657),
-      Rr = or(41583),
-      gr = or(41513);
-    let Xr = (() => {
-      var rr;
-      let Wr, or, Zr, dr, Xr, nr, Sr, Er, Br, Nr, Ur, zr = [],
-        Dr = [],
-        pr = [],
-        Kr = [],
-        Lr = [],
-        lr = [],
-        Qr = [],
-        Fr = [],
-        ar = [],
-        Cr = [],
-        Ar = [],
-        fr = [],
-        wr = [],
-        Or = [],
-        kr = [],
-        hr = [],
-        cr = [],
-        br = [],
-        Gr = [],
-        tr = [],
-        er = [],
-        Ir = [];
-      return rr = class {
-        constructor() {
-          this.keysUp = (0, mr.k)(this, zr, [38]), this.keysUpward = ((0, mr.k)(this, Dr), (0, mr.k)(this, pr, [33])), this.keysDown = ((0, mr.k)(this, Kr), (0, mr.k)(this, Lr, [40])), this.keysDownward = ((0, mr.k)(this, lr), (0, mr.k)(this, Qr, [34])), this.keysLeft = ((0, mr.k)(this, Fr), (0, mr.k)(this, ar, [37])), this.keysRight = ((0, mr.k)(this, Cr), (0, mr.k)(this, Ar, [39])), this.rotationSpeed = ((0, mr.k)(this, fr), (0, mr.k)(this, wr, .5)), this.keysRotateLeft = ((0, mr.k)(this, Or), (0, mr.k)(this, kr, [])), this.keysRotateRight = ((0, mr.k)(this, hr), (0, mr.k)(this, cr, [])), this.keysRotateUp = ((0, mr.k)(this, br), (0, mr.k)(this, Gr, [])), this.keysRotateDown = ((0, mr.k)(this, tr), (0, mr.k)(this, er, [])), this._keys = ((0, mr.k)(this, Ir), new Array)
-        }
-        attachControl(rr) {
-          rr = gr.g.BackCompatCameraNoPreventDefault(arguments), this._onCanvasBlurObserver || (this._scene = this.camera.U_(), this._engine = this._scene.pD(), this._onCanvasBlurObserver = this._engine.onCanvasBlurObservable.add((() => {
-            this._keys.length = 0
-          })), this._onKeyboardObserver = this._scene.onKeyboardObservable.add((Wr => {
-            const or = Wr.event;
-            if (!or.metaKey)
-              if (Wr.type === Rr.c.KEYDOWN) {
-                if (-1 !== this.keysUp.indexOf(or.keyCode) || -1 !== this.keysDown.indexOf(or.keyCode) || -1 !== this.keysLeft.indexOf(or.keyCode) || -1 !== this.keysRight.indexOf(or.keyCode) || -1 !== this.keysUpward.indexOf(or.keyCode) || -1 !== this.keysDownward.indexOf(or.keyCode) || -1 !== this.keysRotateLeft.indexOf(or.keyCode) || -1 !== this.keysRotateRight.indexOf(or.keyCode) || -1 !== this.keysRotateUp.indexOf(or.keyCode) || -1 !== this.keysRotateDown.indexOf(or.keyCode)) {
-                  -1 === this._keys.indexOf(or.keyCode) && this._keys.push(or.keyCode), rr || or.preventDefault()
-                }
-              } else if (-1 !== this.keysUp.indexOf(or.keyCode) || -1 !== this.keysDown.indexOf(or.keyCode) || -1 !== this.keysLeft.indexOf(or.keyCode) || -1 !== this.keysRight.indexOf(or.keyCode) || -1 !== this.keysUpward.indexOf(or.keyCode) || -1 !== this.keysDownward.indexOf(or.keyCode) || -1 !== this.keysRotateLeft.indexOf(or.keyCode) || -1 !== this.keysRotateRight.indexOf(or.keyCode) || -1 !== this.keysRotateUp.indexOf(or.keyCode) || -1 !== this.keysRotateDown.indexOf(or.keyCode)) {
-              const Wr = this._keys.indexOf(or.keyCode);
-              Wr >= 0 && this._keys.splice(Wr, 1), rr || or.preventDefault()
-            }
-          })))
-        }
-        detachControl() {
-          this._scene && (this._onKeyboardObserver && this._scene.onKeyboardObservable.remove(this._onKeyboardObserver), this._onCanvasBlurObserver && this._engine.onCanvasBlurObservable.remove(this._onCanvasBlurObserver), this._onKeyboardObserver = null, this._onCanvasBlurObserver = null), this._keys.length = 0
-        }
-        checkInputs() {
-          if (this._onKeyboardObserver) {
-            const rr = this.camera,
-              Wr = rr.movement.input,
-              or = Wr.getEntry("keyboard", "translate"),
-              mr = Wr.getEntry("keyboard", "rotate"),
-              xr = mr?.sensitivity ?? 1,
-              Zr = rr._localDirection.ior(0, 0, 0);
-            for (let Vr = 0; Vr < this._keys.length; Vr++) {
-              const Wr = this._keys[Vr]; - 1 !== this.keysLeft.indexOf(Wr) ? Zr.x -= 1 : -1 !== this.keysUp.indexOf(Wr) ? Zr.z += 1 : -1 !== this.keysRight.indexOf(Wr) ? Zr.x += 1 : -1 !== this.keysDown.indexOf(Wr) ? Zr.z -= 1 : -1 !== this.keysUpward.indexOf(Wr) ? Zr.y += 1 : -1 !== this.keysDownward.indexOf(Wr) ? Zr.y -= 1 : -1 !== this.keysRotateLeft.indexOf(Wr) ? mr && (rr.cameraRotation.y -= this._getLocalRotation() * xr) : -1 !== this.keysRotateRight.indexOf(Wr) ? mr && (rr.cameraRotation.y += this._getLocalRotation() * xr) : -1 !== this.keysRotateUp.indexOf(Wr) ? mr && (rr.cameraRotation.x -= this._getLocalRotation() * xr) : -1 !== this.keysRotateDown.indexOf(Wr) && mr && (rr.cameraRotation.x += this._getLocalRotation() * xr)
-            }
-            if (or && (0 !== Zr.x || 0 !== Zr.y || 0 !== Zr.z)) {
-              const Wr = rr._computeLocalCameraSpeed() * (or.sensitivity ?? 1);
-              Zr.normalize().scaleInPlace(Wr), rr.U_().useRightHandedSystem && (Zr.z *= -1), rr.getViewMatrix().invertToRef(rr._cameraTransformMatrix), Vr.j.TransformNormalToRef(Zr, rr._cameraTransformMatrix, rr._transformedDirection), rr.cameraDirection.addInPlace(rr._transformedDirection)
-            }
-          }
-        }
-        getClassName() {
-          return "FreeCameraKeyboardMoveInput"
-        }
-        _onLostFocus() {
-          this._keys.length = 0
-        }
-        getSimpleName() {
-          return "keyboard"
-        }
-        _getLocalRotation() {
-          const rr = this.camera._calculateHandednessMultiplier();
-          return this.rotationSpeed * this._engine.getDeltaTime() / 1e3 * rr
-        }
-      }, (() => {
-        const Vr = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        Wr = [(0, xr.G)()], or = [(0, xr.G)()], Zr = [(0, xr.G)()], dr = [(0, xr.G)()], Xr = [(0, xr.G)()], nr = [(0, xr.G)()], Sr = [(0, xr.G)()], Er = [(0, xr.G)()], Br = [(0, xr.G)()], Nr = [(0, xr.G)()], Ur = [(0, xr.G)()], (0, mr.g)(null, null, Wr, {
-          kind: "field",
-          name: "keysUp",
-          static: !1,
-          private: !1,
-          access: {
-            has: rr => "keysUp" in rr,
-            get: rr => rr.keysUp,
-            set: (rr, Wr) => {
-              rr.keysUp = Wr
-            }
-          },
-          metadata: Vr
-        }, zr, Dr), (0, mr.g)(null, null, or, {
-          kind: "field",
-          name: "keysUpward",
-          static: !1,
-          private: !1,
-          access: {
-            has: rr => "keysUpward" in rr,
-            get: rr => rr.keysUpward,
-            set: (rr, Wr) => {
-              rr.keysUpward = Wr
-            }
-          },
-          metadata: Vr
-        }, pr, Kr), (0, mr.g)(null, null, Zr, {
-          kind: "field",
-          name: "keysDown",
-          static: !1,
-          private: !1,
-          access: {
-            has: rr => "keysDown" in rr,
-            get: rr => rr.keysDown,
-            set: (rr, Wr) => {
-              rr.keysDown = Wr
-            }
-          },
-          metadata: Vr
-        }, Lr, lr), (0, mr.g)(null, null, dr, {
-          kind: "field",
-          name: "keysDownward",
-          static: !1,
-          private: !1,
-          access: {
-            has: rr => "keysDownward" in rr,
-            get: rr => rr.keysDownward,
-            set: (rr, Wr) => {
-              rr.keysDownward = Wr
-            }
-          },
-          metadata: Vr
-        }, Qr, Fr), (0, mr.g)(null, null, Xr, {
-          kind: "field",
-          name: "keysLeft",
-          static: !1,
-          private: !1,
-          access: {
-            has: rr => "keysLeft" in rr,
-            get: rr => rr.keysLeft,
-            set: (rr, Wr) => {
-              rr.keysLeft = Wr
-            }
-          },
-          metadata: Vr
-        }, ar, Cr), (0, mr.g)(null, null, nr, {
-          kind: "field",
-          name: "keysRight",
-          static: !1,
-          private: !1,
-          access: {
-            has: rr => "keysRight" in rr,
-            get: rr => rr.keysRight,
-            set: (rr, Wr) => {
-              rr.keysRight = Wr
-            }
-          },
-          metadata: Vr
-        }, Ar, fr), (0, mr.g)(null, null, Sr, {
-          kind: "field",
-          name: "rotationSpeed",
-          static: !1,
-          private: !1,
-          access: {
-            has: rr => "rotationSpeed" in rr,
-            get: rr => rr.rotationSpeed,
-            set: (rr, Wr) => {
-              rr.rotationSpeed = Wr
-            }
-          },
-          metadata: Vr
-        }, wr, Or), (0, mr.g)(null, null, Er, {
-          kind: "field",
-          name: "keysRotateLeft",
-          static: !1,
-          private: !1,
-          access: {
-            has: rr => "keysRotateLeft" in rr,
-            get: rr => rr.keysRotateLeft,
-            set: (rr, Wr) => {
-              rr.keysRotateLeft = Wr
-            }
-          },
-          metadata: Vr
-        }, kr, hr), (0, mr.g)(null, null, Br, {
-          kind: "field",
-          name: "keysRotateRight",
-          static: !1,
-          private: !1,
-          access: {
-            has: rr => "keysRotateRight" in rr,
-            get: rr => rr.keysRotateRight,
-            set: (rr, Wr) => {
-              rr.keysRotateRight = Wr
-            }
-          },
-          metadata: Vr
-        }, cr, br), (0, mr.g)(null, null, Nr, {
-          kind: "field",
-          name: "keysRotateUp",
-          static: !1,
-          private: !1,
-          access: {
-            has: rr => "keysRotateUp" in rr,
-            get: rr => rr.keysRotateUp,
-            set: (rr, Wr) => {
-              rr.keysRotateUp = Wr
-            }
-          },
-          metadata: Vr
-        }, Gr, tr), (0, mr.g)(null, null, Ur, {
-          kind: "field",
-          name: "keysRotateDown",
-          static: !1,
-          private: !1,
-          access: {
-            has: rr => "keysRotateDown" in rr,
-            get: rr => rr.keysRotateDown,
-            set: (rr, Wr) => {
-              rr.keysRotateDown = Wr
-            }
-          },
-          metadata: Vr
-        }, er, Ir), Vr && Object.defineProperty(rr, Symbol.metadata, {
-          enumerable: !0,
-          configurable: !0,
-          writable: !0,
-          value: Vr
-        })
-      })(), rr
-    })();
-    dr.d.FreeCameraKeyboardMoveInput = Xr;
-    var nr = or(41203),
-      Sr = or(41580);
-    let Er = (() => {
-      var rr;
-      let Wr, or, Vr = [],
-        Zr = [],
-        dr = [],
-        Rr = [];
-      return rr = class {
-        _applyPointerRotation(rr, Wr) {
-          this._pointerConditions.button = this._currentActiveButton;
-          const or = this.camera.movement.input.resolveInteraction("pointer", this._pointerConditions);
-          if (!or || "rotate" !== or.interaction) return;
-          const mr = or.RY ?? or.sensitivity ?? 1 / this.angularSensibility,
-            xr = or.EY ?? or.sensitivity ?? 1 / this.angularSensibility;
-          this.camera.cameraRotation.y += rr * mr, this.camera.cameraRotation.x += Wr * xr
-        }
-        constructor() {
-          let rr = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-          this.touchEnabled = rr, this.buttons = (0, mr.k)(this, Vr, [0, 1, 2]), this.angularSensibility = ((0, mr.k)(this, Zr), (0, mr.k)(this, dr, 2e3)), this._pointerInput = (0, mr.k)(this, Rr), this._previousPosition = null, this.onPointerMovedObservable = new nr.e, this._allowCameraRotation = !0, this._currentActiveButton = -1, this._activePointerId = -1, this._pointerConditions = {}
-        }
-        attachControl(rr) {
-          rr = gr.g.BackCompatCameraNoPreventDefault(arguments);
-          const Wr = this.camera.pD(),
-            or = Wr.getInputElement();
-          this._pointerInput || (this._pointerInput = mr => {
-            const xr = mr.event,
-              Vr = "touch" === xr.pointerType;
-            if (!this.touchEnabled && Vr) return;
-            if (mr.type !== Sr.c.POINTERMOVE && -1 === this.buttons.indexOf(xr.button)) return;
-            const Zr = xr.target;
-            if (mr.type === Sr.c.POINTERDOWN) {
-              if (Vr && -1 !== this._activePointerId || !Vr && -1 !== this._currentActiveButton) return;
-              this._activePointerId = xr.pointerId;
-              try {
-                Zr?.setPointerCapture(xr.pointerId)
-              } catch (dr) {} - 1 === this._currentActiveButton && (this._currentActiveButton = xr.button), this._previousPosition = {
-                x: xr.clientX,
-                y: xr.clientY
-              }, rr || (xr.preventDefault(), or && or.focus()), Wr.isPointerLock && this._onMouseMove && this._onMouseMove(mr.event)
-            } else if (mr.type === Sr.c.POINTERUP) {
-              if (Vr && this._activePointerId !== xr.pointerId || !Vr && this._currentActiveButton !== xr.button) return;
-              try {
-                Zr?.releasePointerCapture(xr.pointerId)
-              } catch (dr) {}
-              this._currentActiveButton = -1, this._previousPosition = null, rr || xr.preventDefault(), this._activePointerId = -1
-            } else if (mr.type === Sr.c.POINTERMOVE && (this._activePointerId === xr.pointerId || !Vr))
-              if (Wr.isPointerLock && this._onMouseMove) this._onMouseMove(mr.event);
-              else if (this._previousPosition) {
-              const Wr = this.camera._calculateHandednessMultiplier(),
-                or = (xr.clientX - this._previousPosition.x) * Wr,
-                mr = (xr.clientY - this._previousPosition.y) * Wr;
-              this._allowCameraRotation && this._applyPointerRotation(or, mr), this.onPointerMovedObservable.notifyObservers({
-                offsetX: or,
-                offsetY: mr
-              }), this._previousPosition = {
-                x: xr.clientX,
-                y: xr.clientY
-              }, rr || xr.preventDefault()
-            }
-          }), this._onMouseMove = or => {
-            if (!Wr.isPointerLock) return;
-            const mr = this.camera._calculateHandednessMultiplier();
-            this._applyPointerRotation(or.movementX * mr, or.movementY * mr), this._previousPosition = null, rr || or.preventDefault()
-          }, this._observer = this.camera.U_()._inputManager._addCameraPointerObserver(this._pointerInput, Sr.c.POINTERDOWN | Sr.c.POINTERUP | Sr.c.POINTERMOVE), or && (this._contextMenuBind = rr => this.onContextMenu(rr), or.addEventListener("contextmenu", this._contextMenuBind, !1))
-        }
-        onContextMenu(rr) {
-          rr.preventDefault()
-        }
-        detachControl() {
-          if (this._observer) {
-            if (this.camera.U_()._inputManager._removeCameraPointerObserver(this._observer), this._contextMenuBind) {
-              const rr = this.camera.pD().getInputElement();
-              rr && rr.removeEventListener("contextmenu", this._contextMenuBind)
-            }
-            this.onPointerMovedObservable && this.onPointerMovedObservable.clear(), this._observer = null, this._onMouseMove = null, this._previousPosition = null
-          }
-          this._activePointerId = -1, this._currentActiveButton = -1
-        }
-        getClassName() {
-          return "FreeCameraMouseInput"
-        }
-        getSimpleName() {
-          return "mouse"
-        }
-      }, (() => {
-        const gr = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        Wr = [(0, xr.G)()], or = [(0, xr.G)()], (0, mr.g)(null, null, Wr, {
-          kind: "field",
-          name: "buttons",
-          static: !1,
-          private: !1,
-          access: {
-            has: rr => "buttons" in rr,
-            get: rr => rr.buttons,
-            set: (rr, Wr) => {
-              rr.buttons = Wr
-            }
-          },
-          metadata: gr
-        }, Vr, Zr), (0, mr.g)(null, null, or, {
-          kind: "field",
-          name: "angularSensibility",
-          static: !1,
-          private: !1,
-          access: {
-            has: rr => "angularSensibility" in rr,
-            get: rr => rr.angularSensibility,
-            set: (rr, Wr) => {
-              rr.angularSensibility = Wr
-            }
-          },
-          metadata: gr
-        }, dr, Rr), gr && Object.defineProperty(rr, Symbol.metadata, {
-          enumerable: !0,
-          configurable: !0,
-          writable: !0,
-          value: gr
-        })
-      })(), rr
-    })();
-    dr.d.FreeCameraMouseInput = Er;
-    var Br = or(41586);
-    let Nr = (() => {
-      var rr;
-      let Wr, or, Vr, Zr = [],
-        dr = [],
-        Rr = [],
-        Xr = [],
-        Er = [],
-        Nr = [];
-      return rr = class {
-        constructor() {
-          this.wheelPrecisionX = (0, mr.k)(this, Zr, 3), this.wheelPrecisionY = ((0, mr.k)(this, dr), (0, mr.k)(this, Rr, 3)), this.wheelPrecisionZ = ((0, mr.k)(this, Xr), (0, mr.k)(this, Er, 3)), this.onChangedObservable = ((0, mr.k)(this, Nr), new nr.e), this._wheelDeltaX = 0, this._wheelDeltaY = 0, this._wheelDeltaZ = 0, this._ffMultiplier = 12, this._normalize = 120
-        }
-        attachControl(rr) {
-          rr = gr.g.BackCompatCameraNoPreventDefault(arguments), this._wheel = Wr => {
-            if (Wr.type !== Sr.c.POINTERWHEEL) return;
-            const or = Wr.event,
-              mr = or.deltaMode === Br.e.DOM_DELTA_LINE ? this._ffMultiplier : 1;
-            this._wheelDeltaX += this.wheelPrecisionX * mr * or.deltaX / this._normalize, this._wheelDeltaY -= this.wheelPrecisionY * mr * or.deltaY / this._normalize, this._wheelDeltaZ += this.wheelPrecisionZ * mr * or.deltaZ / this._normalize, or.preventDefault && (rr || or.preventDefault())
-          }, this._observer = this.camera.U_()._inputManager._addCameraPointerObserver(this._wheel, Sr.c.POINTERWHEEL)
-        }
-        detachControl() {
-          this._observer && (this.camera.U_()._inputManager._removeCameraPointerObserver(this._observer), this._observer = null, this._wheel = null), this.onChangedObservable && this.onChangedObservable.clear()
-        }
-        checkInputs() {
-          this.onChangedObservable.notifyObservers({
-            wheelDeltaX: this._wheelDeltaX,
-            wheelDeltaY: this._wheelDeltaY,
-            wheelDeltaZ: this._wheelDeltaZ
-          }), this._wheelDeltaX = 0, this._wheelDeltaY = 0, this._wheelDeltaZ = 0
-        }
-        getClassName() {
-          return "BaseCameraMouseWheelInput"
-        }
-        getSimpleName() {
-          return "mousewheel"
-        }
-      }, (() => {
-        const gr = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        Wr = [(0, xr.G)()], or = [(0, xr.G)()], Vr = [(0, xr.G)()], (0, mr.g)(null, null, Wr, {
-          kind: "field",
-          name: "wheelPrecisionX",
-          static: !1,
-          private: !1,
-          access: {
-            has: rr => "wheelPrecisionX" in rr,
-            get: rr => rr.wheelPrecisionX,
-            set: (rr, Wr) => {
-              rr.wheelPrecisionX = Wr
-            }
-          },
-          metadata: gr
-        }, Zr, dr), (0, mr.g)(null, null, or, {
-          kind: "field",
-          name: "wheelPrecisionY",
-          static: !1,
-          private: !1,
-          access: {
-            has: rr => "wheelPrecisionY" in rr,
-            get: rr => rr.wheelPrecisionY,
-            set: (rr, Wr) => {
-              rr.wheelPrecisionY = Wr
-            }
-          },
-          metadata: gr
-        }, Rr, Xr), (0, mr.g)(null, null, Vr, {
-          kind: "field",
-          name: "wheelPrecisionZ",
-          static: !1,
-          private: !1,
-          access: {
-            has: rr => "wheelPrecisionZ" in rr,
-            get: rr => rr.wheelPrecisionZ,
-            set: (rr, Wr) => {
-              rr.wheelPrecisionZ = Wr
-            }
-          },
-          metadata: gr
-        }, Er, Nr), gr && Object.defineProperty(rr, Symbol.metadata, {
-          enumerable: !0,
-          configurable: !0,
-          writable: !0,
-          value: gr
-        })
-      })(), rr
-    })();
-    var Ur;
-    ! function(rr) {
-      rr[rr.MoveRelative = 0] = "MoveRelative", rr[rr.RotateRelative = 1] = "RotateRelative", rr[rr.MoveScene = 2] = "MoveScene"
-    }(Ur || (Ur = {}));
-    let zr = (() => {
-      var rr;
-      let Wr, or, Zr, dr, Rr, gr, Xr, nr, Sr, Er = Nr,
-        Br = [];
-      return rr = class extends Er {
-        constructor() {
-          super(...arguments), this.camera = (0, mr.k)(this, Br), this._moveRelative = Vr.j.Zero(), this._rotateRelative = Vr.j.Zero(), this._moveScene = Vr.j.Zero(), this._wheelXAction = Ur.MoveRelative, this._wheelXActionCoordinate = 0, this._wheelYAction = Ur.MoveRelative, this._wheelYActionCoordinate = 2, this._wheelZAction = null, this._wheelZActionCoordinate = null
-        }
-        getClassName() {
-          return "FreeCameraMouseWheelInput"
-        }
-        set wheelXMoveRelative(rr) {
-          null === rr && this._wheelXAction !== Ur.MoveRelative || (this._wheelXAction = Ur.MoveRelative, this._wheelXActionCoordinate = rr)
-        }
-        get wheelXMoveRelative() {
-          return this._wheelXAction !== Ur.MoveRelative ? null : this._wheelXActionCoordinate
-        }
-        set wheelYMoveRelative(rr) {
-          null === rr && this._wheelYAction !== Ur.MoveRelative || (this._wheelYAction = Ur.MoveRelative, this._wheelYActionCoordinate = rr)
-        }
-        get wheelYMoveRelative() {
-          return this._wheelYAction !== Ur.MoveRelative ? null : this._wheelYActionCoordinate
-        }
-        set wheelZMoveRelative(rr) {
-          null === rr && this._wheelZAction !== Ur.MoveRelative || (this._wheelZAction = Ur.MoveRelative, this._wheelZActionCoordinate = rr)
-        }
-        get wheelZMoveRelative() {
-          return this._wheelZAction !== Ur.MoveRelative ? null : this._wheelZActionCoordinate
-        }
-        set wheelXRotateRelative(rr) {
-          null === rr && this._wheelXAction !== Ur.RotateRelative || (this._wheelXAction = Ur.RotateRelative, this._wheelXActionCoordinate = rr)
-        }
-        get wheelXRotateRelative() {
-          return this._wheelXAction !== Ur.RotateRelative ? null : this._wheelXActionCoordinate
-        }
-        set wheelYRotateRelative(rr) {
-          null === rr && this._wheelYAction !== Ur.RotateRelative || (this._wheelYAction = Ur.RotateRelative, this._wheelYActionCoordinate = rr)
-        }
-        get wheelYRotateRelative() {
-          return this._wheelYAction !== Ur.RotateRelative ? null : this._wheelYActionCoordinate
-        }
-        set wheelZRotateRelative(rr) {
-          null === rr && this._wheelZAction !== Ur.RotateRelative || (this._wheelZAction = Ur.RotateRelative, this._wheelZActionCoordinate = rr)
-        }
-        get wheelZRotateRelative() {
-          return this._wheelZAction !== Ur.RotateRelative ? null : this._wheelZActionCoordinate
-        }
-        set wheelXMoveScene(rr) {
-          null === rr && this._wheelXAction !== Ur.MoveScene || (this._wheelXAction = Ur.MoveScene, this._wheelXActionCoordinate = rr)
-        }
-        get wheelXMoveScene() {
-          return this._wheelXAction !== Ur.MoveScene ? null : this._wheelXActionCoordinate
-        }
-        set wheelYMoveScene(rr) {
-          null === rr && this._wheelYAction !== Ur.MoveScene || (this._wheelYAction = Ur.MoveScene, this._wheelYActionCoordinate = rr)
-        }
-        get wheelYMoveScene() {
-          return this._wheelYAction !== Ur.MoveScene ? null : this._wheelYActionCoordinate
-        }
-        set wheelZMoveScene(rr) {
-          null === rr && this._wheelZAction !== Ur.MoveScene || (this._wheelZAction = Ur.MoveScene, this._wheelZActionCoordinate = rr)
-        }
-        get wheelZMoveScene() {
-          return this._wheelZAction !== Ur.MoveScene ? null : this._wheelZActionCoordinate
-        }
-        checkInputs() {
-          if (0 === this._wheelDeltaX && 0 === this._wheelDeltaY && 0 == this._wheelDeltaZ) return;
-          this._moveRelative.H0(0), this._rotateRelative.H0(0), this._moveScene.H0(0), this._updateCamera(), this.camera.U_().useRightHandedSystem && (this._moveRelative.z *= -1);
-          const rr = Vr.b.Zero();
-          this.camera.getViewMatrix().invertToRef(rr);
-          const Wr = Vr.j.Zero();
-          Vr.j.TransformNormalToRef(this._moveRelative, rr, Wr), this.camera.cameraRotation.x += this._rotateRelative.x / 200, this.camera.cameraRotation.y += this._rotateRelative.y / 200, this.camera.cameraDirection.addInPlace(Wr), this.camera.cameraDirection.addInPlace(this._moveScene), super.checkInputs()
-        }
-        _updateCamera() {
-          this._updateCameraProperty(this._wheelDeltaX, this._wheelXAction, this._wheelXActionCoordinate), this._updateCameraProperty(this._wheelDeltaY, this._wheelYAction, this._wheelYActionCoordinate), this._updateCameraProperty(this._wheelDeltaZ, this._wheelZAction, this._wheelZActionCoordinate)
-        }
-        _updateCameraProperty(rr, Wr, or) {
-          if (0 === rr) return;
-          if (null === Wr || null === or) return;
-          let mr = null;
-          switch (Wr) {
-            case Ur.MoveRelative:
-              mr = this._moveRelative;
-              break;
-            case Ur.RotateRelative:
-              mr = this._rotateRelative;
-              break;
-            case Ur.MoveScene:
-              mr = this._moveScene
-          }
-          switch (or) {
-            case 0:
-              mr.set(rr, 0, 0);
-              break;
-            case 1:
-              mr.set(0, rr, 0);
-              break;
-            case 2:
-              mr.set(0, 0, rr)
-          }
-        }
-      }, (() => {
-        const Vr = "function" === typeof Symbol && Symbol.metadata ? Object.create(Er[Symbol.metadata] ?? null) : void 0;
-        Wr = [(0, xr.G)()], or = [(0, xr.G)()], Zr = [(0, xr.G)()], dr = [(0, xr.G)()], Rr = [(0, xr.G)()], gr = [(0, xr.G)()], Xr = [(0, xr.G)()], nr = [(0, xr.G)()], Sr = [(0, xr.G)()], (0, mr.g)(rr, null, Wr, {
-          kind: "setter",
-          name: "wheelXMoveRelative",
-          static: !1,
-          private: !1,
-          access: {
-            has: rr => "wheelXMoveRelative" in rr,
-            set: (rr, Wr) => {
-              rr.wheelXMoveRelative = Wr
-            }
-          },
-          metadata: Vr
-        }, null, Br), (0, mr.g)(rr, null, or, {
-          kind: "setter",
-          name: "wheelYMoveRelative",
-          static: !1,
-          private: !1,
-          access: {
-            has: rr => "wheelYMoveRelative" in rr,
-            set: (rr, Wr) => {
-              rr.wheelYMoveRelative = Wr
-            }
-          },
-          metadata: Vr
-        }, null, Br), (0, mr.g)(rr, null, Zr, {
-          kind: "setter",
-          name: "wheelZMoveRelative",
-          static: !1,
-          private: !1,
-          access: {
-            has: rr => "wheelZMoveRelative" in rr,
-            set: (rr, Wr) => {
-              rr.wheelZMoveRelative = Wr
-            }
-          },
-          metadata: Vr
-        }, null, Br), (0, mr.g)(rr, null, dr, {
-          kind: "setter",
-          name: "wheelXRotateRelative",
-          static: !1,
-          private: !1,
-          access: {
-            has: rr => "wheelXRotateRelative" in rr,
-            set: (rr, Wr) => {
-              rr.wheelXRotateRelative = Wr
-            }
-          },
-          metadata: Vr
-        }, null, Br), (0, mr.g)(rr, null, Rr, {
-          kind: "setter",
-          name: "wheelYRotateRelative",
-          static: !1,
-          private: !1,
-          access: {
-            has: rr => "wheelYRotateRelative" in rr,
-            set: (rr, Wr) => {
-              rr.wheelYRotateRelative = Wr
-            }
-          },
-          metadata: Vr
-        }, null, Br), (0, mr.g)(rr, null, gr, {
-          kind: "setter",
-          name: "wheelZRotateRelative",
-          static: !1,
-          private: !1,
-          access: {
-            has: rr => "wheelZRotateRelative" in rr,
-            set: (rr, Wr) => {
-              rr.wheelZRotateRelative = Wr
-            }
-          },
-          metadata: Vr
-        }, null, Br), (0, mr.g)(rr, null, Xr, {
-          kind: "setter",
-          name: "wheelXMoveScene",
-          static: !1,
-          private: !1,
-          access: {
-            has: rr => "wheelXMoveScene" in rr,
-            set: (rr, Wr) => {
-              rr.wheelXMoveScene = Wr
-            }
-          },
-          metadata: Vr
-        }, null, Br), (0, mr.g)(rr, null, nr, {
-          kind: "setter",
-          name: "wheelYMoveScene",
-          static: !1,
-          private: !1,
-          access: {
-            has: rr => "wheelYMoveScene" in rr,
-            set: (rr, Wr) => {
-              rr.wheelYMoveScene = Wr
-            }
-          },
-          metadata: Vr
-        }, null, Br), (0, mr.g)(rr, null, Sr, {
-          kind: "setter",
-          name: "wheelZMoveScene",
-          static: !1,
-          private: !1,
-          access: {
-            has: rr => "wheelZMoveScene" in rr,
-            set: (rr, Wr) => {
-              rr.wheelZMoveScene = Wr
-            }
-          },
-          metadata: Vr
-        }, null, Br), Vr && Object.defineProperty(rr, Symbol.metadata, {
-          enumerable: !0,
-          configurable: !0,
-          writable: !0,
-          value: Vr
-        })
-      })(), rr
-    })();
-    dr.d.FreeCameraMouseWheelInput = zr;
-    let Dr = (() => {
-      var rr;
-      let Wr, or, Zr = [],
-        dr = [],
-        Rr = [],
-        Xr = [];
-      return rr = class {
-        constructor() {
-          let rr = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-          this.allowMouse = rr, this.touchAngularSensibility = (0, mr.k)(this, Zr, 2e5), this.touchMoveSensibility = ((0, mr.k)(this, dr), (0, mr.k)(this, Rr, 250)), this.singleFingerRotate = ((0, mr.k)(this, Xr), !1), this._offsetX = null, this._offsetY = null, this._pointerPressed = new Array, this._isSafari = gr.g.IsSafari()
-        }
-        attachControl(rr) {
-          rr = gr.g.BackCompatCameraNoPreventDefault(arguments);
-          let Wr = null;
-          if (void 0 === this._pointerInput && (this._onLostFocus = () => {
-              this._offsetX = null, this._offsetY = null
-            }, this._pointerInput = or => {
-              const mr = or.event,
-                xr = "mouse" === mr.pointerType || this._isSafari && "undefined" === typeof mr.pointerType;
-              if (this.allowMouse || !xr)
-                if (or.type === Sr.c.POINTERDOWN) {
-                  if (rr || mr.preventDefault(), this._pointerPressed.push(mr.pointerId), 1 !== this._pointerPressed.length) return;
-                  Wr = {
-                    x: mr.clientX,
-                    y: mr.clientY
-                  }
-                } else if (or.type === Sr.c.POINTERUP) {
-                rr || mr.preventDefault();
-                const or = this._pointerPressed.indexOf(mr.pointerId);
-                if (-1 === or) return;
-                if (this._pointerPressed.splice(or, 1), 0 != or) return;
-                Wr = null, this._offsetX = null, this._offsetY = null
-              } else if (or.type === Sr.c.POINTERMOVE) {
-                if (rr || mr.preventDefault(), !Wr) return;
-                if (0 != this._pointerPressed.indexOf(mr.pointerId)) return;
-                this._offsetX = mr.clientX - Wr.x, this._offsetY = -(mr.clientY - Wr.y)
-              }
-            }), this._observer = this.camera.U_()._inputManager._addCameraPointerObserver(this._pointerInput, Sr.c.POINTERDOWN | Sr.c.POINTERUP | Sr.c.POINTERMOVE), this._onLostFocus) {
-            const rr = this.camera.pD().getInputElement();
-            rr && rr.addEventListener("blur", this._onLostFocus)
-          }
-        }
-        detachControl() {
-          if (this._pointerInput) {
-            if (this._observer && (this.camera.U_()._inputManager._removeCameraPointerObserver(this._observer), this._observer = null), this._onLostFocus) {
-              const rr = this.camera.pD().getInputElement();
-              rr && rr.removeEventListener("blur", this._onLostFocus), this._onLostFocus = null
-            }
-            this._pointerPressed.length = 0, this._offsetX = null, this._offsetY = null
-          }
-        }
-        checkInputs() {
-          if (null === this._offsetX || null === this._offsetY) return;
-          if (0 === this._offsetX && 0 === this._offsetY) return;
-          const rr = this.camera,
-            Wr = rr.movement.input,
-            or = Wr.getEntry("touch", "rotate"),
-            mr = Wr.getEntry("touch", "translate"),
-            xr = rr._calculateHandednessMultiplier(),
-            Zr = this.singleFingerRotate && 1 === this._pointerPressed.length || !this.singleFingerRotate && this._pointerPressed.length > 1;
-          if (or) {
-            const Wr = or.sensitivity ?? 1 / this.touchAngularSensibility;
-            rr.cameraRotation.y = this._offsetX * xr * Wr, Zr && (rr.cameraRotation.x = -this._offsetY * xr * Wr)
-          }
-          if (!Zr && mr) {
-            const Wr = rr._computeLocalCameraSpeed(),
-              or = mr.sensitivity ?? (0 !== this.touchMoveSensibility ? 1 / this.touchMoveSensibility : 0),
-              xr = Vr.h.uC[0];
-            xr.ior(0, 0, Wr * this._offsetY * or), Vr.b.RotationYawPitchRollToRef(rr.rotation.y, rr.rotation.x, 0, rr._cameraRotationMatrix), Vr.j.TransformCoordinatesToRef(xr, rr._cameraRotationMatrix, xr), rr.cameraDirection.addInPlace(xr)
-          }
-        }
-        getClassName() {
-          return "FreeCameraTouchInput"
-        }
-        getSimpleName() {
-          return "touch"
-        }
-      }, (() => {
-        const Vr = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        Wr = [(0, xr.G)()], or = [(0, xr.G)()], (0, mr.g)(null, null, Wr, {
-          kind: "field",
-          name: "touchAngularSensibility",
-          static: !1,
-          private: !1,
-          access: {
-            has: rr => "touchAngularSensibility" in rr,
-            get: rr => rr.touchAngularSensibility,
-            set: (rr, Wr) => {
-              rr.touchAngularSensibility = Wr
-            }
-          },
-          metadata: Vr
-        }, Zr, dr), (0, mr.g)(null, null, or, {
-          kind: "field",
-          name: "touchMoveSensibility",
-          static: !1,
-          private: !1,
-          access: {
-            has: rr => "touchMoveSensibility" in rr,
-            get: rr => rr.touchMoveSensibility,
-            set: (rr, Wr) => {
-              rr.touchMoveSensibility = Wr
-            }
-          },
-          metadata: Vr
-        }, Rr, Xr), Vr && Object.defineProperty(rr, Symbol.metadata, {
-          enumerable: !0,
-          configurable: !0,
-          writable: !0,
-          value: Vr
-        })
-      })(), rr
-    })();
-    dr.d.FreeCameraTouchInput = Dr;
-    var pr, Kr, Lr, lr = or(41263);
-    class Qr extends dr.h {
-      constructor(rr) {
-        super(rr), this._mouseInput = null, this._mouseWheelInput = null
-      }
-      addKeyboard() {
-        return this.add(new Xr), this
-      }
-      addMouse() {
-        let rr = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-        return this._mouseInput || (this._mouseInput = new Er(rr), this.add(this._mouseInput)), this
-      }
-      removeMouse() {
-        return this._mouseInput && this.remove(this._mouseInput), this
-      }
-      addMouseWheel() {
-        return this._mouseWheelInput || (this._mouseWheelInput = new zr, this.add(this._mouseWheelInput)), this
-      }
-      removeMouseWheel() {
-        return this._mouseWheelInput && this.remove(this._mouseWheelInput), this
-      }
-      addTouch() {
-        return this.add(new Dr), this
-      }
-      clear() {
-        super.clear(), this._mouseInput = null
-      }
-    }(pr = Qr.prototype).addDeviceOrientation ?? (pr.addDeviceOrientation = (0, lr.f)("FreeCameraInputsManager", "addDeviceOrientation")), (Kr = Qr.prototype).addVirtualJoystick ?? (Kr.addVirtualJoystick = (0, lr.f)("FreeCameraInputsManager", "addVirtualJoystick")), (Lr = Qr.prototype).addGamepad ?? (Lr.addGamepad = (0, lr.f)("FreeCameraInputsManager", "addGamepad"));
-    var Fr = or(41277),
-      ar = or(41402);
-    let Cr = (() => {
-        var rr;
-        let Wr, or, dr, Rr, Xr = Zr.e,
-          nr = [],
-          Sr = [],
-          Er = [],
-          Br = [],
-          Nr = [],
-          Ur = [],
-          zr = [],
-          Dr = [];
-        return rr = class extends Xr {
-          get angularSensibility() {
-            const rr = this.inputs.attached.mouse;
-            return rr ? rr.angularSensibility : 0
-          }
-          set angularSensibility(rr) {
-            const Wr = this.inputs.attached.mouse;
-            Wr && (Wr.angularSensibility = rr)
-          }
-          get keysUp() {
-            const rr = this.inputs.attached.keyboard;
-            return rr ? rr.keysUp : []
-          }
-          set keysUp(rr) {
-            const Wr = this.inputs.attached.keyboard;
-            Wr && (Wr.keysUp = rr)
-          }
-          get keysUpward() {
-            const rr = this.inputs.attached.keyboard;
-            return rr ? rr.keysUpward : []
-          }
-          set keysUpward(rr) {
-            const Wr = this.inputs.attached.keyboard;
-            Wr && (Wr.keysUpward = rr)
-          }
-          get keysDown() {
-            const rr = this.inputs.attached.keyboard;
-            return rr ? rr.keysDown : []
-          }
-          set keysDown(rr) {
-            const Wr = this.inputs.attached.keyboard;
-            Wr && (Wr.keysDown = rr)
-          }
-          get keysDownward() {
-            const rr = this.inputs.attached.keyboard;
-            return rr ? rr.keysDownward : []
-          }
-          set keysDownward(rr) {
-            const Wr = this.inputs.attached.keyboard;
-            Wr && (Wr.keysDownward = rr)
-          }
-          get keysLeft() {
-            const rr = this.inputs.attached.keyboard;
-            return rr ? rr.keysLeft : []
-          }
-          set keysLeft(rr) {
-            const Wr = this.inputs.attached.keyboard;
-            Wr && (Wr.keysLeft = rr)
-          }
-          get keysRight() {
-            const rr = this.inputs.attached.keyboard;
-            return rr ? rr.keysRight : []
-          }
-          set keysRight(rr) {
-            const Wr = this.inputs.attached.keyboard;
-            Wr && (Wr.keysRight = rr)
-          }
-          get keysRotateLeft() {
-            const rr = this.inputs.attached.keyboard;
-            return rr ? rr.keysRotateLeft : []
-          }
-          set keysRotateLeft(rr) {
-            const Wr = this.inputs.attached.keyboard;
-            Wr && (Wr.keysRotateLeft = rr)
-          }
-          get keysRotateRight() {
-            const rr = this.inputs.attached.keyboard;
-            return rr ? rr.keysRotateRight : []
-          }
-          set keysRotateRight(rr) {
-            const Wr = this.inputs.attached.keyboard;
-            Wr && (Wr.keysRotateRight = rr)
-          }
-          get keysRotateUp() {
-            const rr = this.inputs.attached.keyboard;
-            return rr ? rr.keysRotateUp : []
-          }
-          set keysRotateUp(rr) {
-            const Wr = this.inputs.attached.keyboard;
-            Wr && (Wr.keysRotateUp = rr)
-          }
-          get keysRotateDown() {
-            const rr = this.inputs.attached.keyboard;
-            return rr ? rr.keysRotateDown : []
-          }
-          set keysRotateDown(rr) {
-            const Wr = this.inputs.attached.keyboard;
-            Wr && (Wr.keysRotateDown = rr)
-          }
-          constructor(rr, Wr, or) {
-            var xr;
-            super(rr, Wr, or, !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3]), xr = this, this.ellipsoid = (0, mr.k)(this, nr, new Vr.j(.5, 1, .5)), this.ellipsoidOffset = ((0, mr.k)(this, Sr), (0, mr.k)(this, Er, new Vr.j(0, 0, 0))), this.checkCollisions = ((0, mr.k)(this, Br), (0, mr.k)(this, Nr, !1)), this.applyGravity = ((0, mr.k)(this, Ur), (0, mr.k)(this, zr, !1)), this.inputs = (0, mr.k)(this, Dr), this._needMoveForGravity = !1, this._oldPosition = Vr.j.Zero(), this._diffPosition = Vr.j.Zero(), this._newPosition = Vr.j.Zero(), this._collisionMask = -1, this._onCollisionPositionChange = function(rr, Wr) {
-              let or = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-              xr._newPosition.f4(Wr), xr._newPosition.subtractToRef(xr._oldPosition, xr._diffPosition), xr._diffPosition.length() > Fr.b.CollisionsEpsilon && (xr.position.addToRef(xr._diffPosition, xr._deferredPositionUpdate), xr._deferOnly ? xr._deferredUpdated = !0 : xr.position.f4(xr._deferredPositionUpdate), xr.OB && or && xr.OB(or))
-            }, this.inputs = new Qr(this), this.inputs.addKeyboard().addMouse()
-          }
-          attachControl(rr, Wr) {
-            Wr = gr.g.BackCompatCameraNoPreventDefault(arguments), this.inputs.attachElement(Wr)
-          }
-          detachControl() {
-            this.inputs.detachElement(), this.cameraDirection = new Vr.j(0, 0, 0), this.cameraRotation = new Vr.i(0, 0)
-          }
-          get collisionMask() {
-            return this._collisionMask
-          }
-          set collisionMask(rr) {
-            this._collisionMask = isNaN(rr) ? -1 : rr
-          }
-          _collideWithWorld(rr) {
-            let Wr;
-            Wr = this.parent ? Vr.j.TransformCoordinates(this.position, this.parent.getWorldMatrix()) : this.position, Wr.subtractFromFloatsToRef(0, this.ellipsoid.y, 0, this._oldPosition), this._oldPosition.addInPlace(this.ellipsoidOffset);
-            const or = this.U_().collisionCoordinator;
-            this._collider || (this._collider = or.createCollider()), this._collider._radius = this.ellipsoid, this._collider.collisionMask = this._collisionMask;
-            let mr = rr;
-            this.applyGravity && (mr = rr.add(this.U_().gravity)), or.getNewPosition(this._oldPosition, mr, this._collider, 3, null, this._onCollisionPositionChange, this.uniqueId)
-          }
-          _checkInputs() {
-            this._localDirection || (this._localDirection = Vr.j.Zero(), this._transformedDirection = Vr.j.Zero()), this.inputs.checkInputs(), super._checkInputs()
-          }
-          set needMoveForGravity(rr) {
-            this._needMoveForGravity = rr
-          }
-          get needMoveForGravity() {
-            return this._needMoveForGravity
-          }
-          _decideIfNeedsToMove() {
-            return this._needMoveForGravity || Math.abs(this.cameraDirection.x) > 0 || Math.abs(this.cameraDirection.y) > 0 || Math.abs(this.cameraDirection.z) > 0
-          }
-          _updatePosition() {
-            this.checkCollisions && this.U_().collisionsEnabled ? this._collideWithWorld(this.cameraDirection) : super._updatePosition()
-          }
-          dispose() {
-            this.inputs.clear(), super.dispose()
-          }
-          getClassName() {
-            return "FreeCamera"
-          }
-        }, (() => {
-          const Vr = "function" === typeof Symbol && Symbol.metadata ? Object.create(Xr[Symbol.metadata] ?? null) : void 0;
-          Wr = [(0, xr.D)()], or = [(0, xr.D)()], dr = [(0, xr.G)()], Rr = [(0, xr.G)()], (0, mr.g)(null, null, Wr, {
-            kind: "field",
-            name: "ellipsoid",
-            static: !1,
-            private: !1,
-            access: {
-              has: rr => "ellipsoid" in rr,
-              get: rr => rr.ellipsoid,
-              set: (rr, Wr) => {
-                rr.ellipsoid = Wr
-              }
-            },
-            metadata: Vr
-          }, nr, Sr), (0, mr.g)(null, null, or, {
-            kind: "field",
-            name: "ellipsoidOffset",
-            static: !1,
-            private: !1,
-            access: {
-              has: rr => "ellipsoidOffset" in rr,
-              get: rr => rr.ellipsoidOffset,
-              set: (rr, Wr) => {
-                rr.ellipsoidOffset = Wr
-              }
-            },
-            metadata: Vr
-          }, Er, Br), (0, mr.g)(null, null, dr, {
-            kind: "field",
-            name: "checkCollisions",
-            static: !1,
-            private: !1,
-            access: {
-              has: rr => "checkCollisions" in rr,
-              get: rr => rr.checkCollisions,
-              set: (rr, Wr) => {
-                rr.checkCollisions = Wr
-              }
-            },
-            metadata: Vr
-          }, Nr, Ur), (0, mr.g)(null, null, Rr, {
-            kind: "field",
-            name: "applyGravity",
-            static: !1,
-            private: !1,
-            access: {
-              has: rr => "applyGravity" in rr,
-              get: rr => rr.applyGravity,
-              set: (rr, Wr) => {
-                rr.applyGravity = Wr
-              }
-            },
-            metadata: Vr
-          }, zr, Dr), Vr && Object.defineProperty(rr, Symbol.metadata, {
-            enumerable: !0,
-            configurable: !0,
-            writable: !0,
-            value: Vr
-          })
-        })(), rr
-      })(),
-      Ar = !1;
-    Ar || (Ar = !0, (0, ar.f)("BABYLON.FreeCamera", Cr))
-  },
-  41835: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => Lr,
-      g: () => Fr
-    });
-    var mr = or(41457),
-      xr = or(41544),
-      Vr = or(41794),
-      Zr = or(41842),
-      dr = or(41690),
-      Rr = or(41440),
-      gr = or(41510),
-      Xr = or(41374),
-      nr = or(41759),
-      Sr = or(41754),
-      Er = or(41740),
-      Br = or(41731),
-      Nr = or(41767);
-    const Ur = {
-      effect: null,
-      subMesh: null
-    };
-    class zr extends Sr.d {
-      constructor(rr, Wr, or) {
-        let mr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-        super(rr, Wr, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4]), this._textures = {}, this._internalTextures = {}, this._textureArrays = {}, this._externalTextures = {}, this._floats = {}, this._ints = {}, this._uints = {}, this._floatsArrays = {}, this._colors3 = {}, this._colors3Arrays = {}, this._colors4 = {}, this._colors4Arrays = {}, this._vectors2 = {}, this._vectors3 = {}, this._vectors4 = {}, this._quaternions = {}, this._quaternionsArrays = {}, this._matrices = {}, this._matrixArrays = {}, this._matrices3x3 = {}, this._matrices2x2 = {}, this._vectors2Arrays = {}, this._vectors3Arrays = {}, this._vectors4Arrays = {}, this._uniformBuffers = {}, this._textureSamplers = {}, this._storageBuffers = {}, this._cachedWorldViewMatrix = new Xr.b, this._cachedWorldViewProjectionMatrix = new Xr.b, this._multiview = !1, this._vertexPullingMetadata = null, this._materialHelperNeedsPreviousMatrices = !1, this._shaderPath = or, this._options = {
-          needAlphaBlending: !1,
-          needAlphaTesting: !1,
-          attributes: ["position", "normal", "uv"],
-          uniforms: ["worldViewProjection"],
-          uniformBuffers: [],
-          samplers: [],
-          externalTextures: [],
-          samplerObjects: [],
-          storageBuffers: [],
-          defines: [],
-          useClipPlane: !1,
-          ...mr
-        }
-      }
-      get shaderPath() {
-        return this._shaderPath
-      }
-      set shaderPath(rr) {
-        this._shaderPath = rr
-      }
-      get options() {
-        return this._options
-      }
-      get isMultiview() {
-        return this._multiview
-      }
-      getClassName() {
-        return "ShaderMaterial"
-      }
-      needAlphaBlending() {
-        return this.alpha < 1 || this._options.needAlphaBlending
-      }
-      needAlphaTesting() {
-        return this._options.needAlphaTesting
-      }
-      _checkUniform(rr) {
-        -1 === this._options.uniforms.indexOf(rr) && this._options.uniforms.push(rr)
-      }
-      setTexture(rr, Wr) {
-        return -1 === this._options.samplers.indexOf(rr) && this._options.samplers.push(rr), this._textures[rr] = Wr, this
-      }
-      setInternalTexture(rr, Wr) {
-        return -1 === this._options.samplers.indexOf(rr) && this._options.samplers.push(rr), this._internalTextures[rr] = Wr, this
-      }
-      removeTexture(rr) {
-        delete this._textures[rr]
-      }
-      setTextureArray(rr, Wr) {
-        return -1 === this._options.samplers.indexOf(rr) && this._options.samplers.push(rr), this._checkUniform(rr), this._textureArrays[rr] = Wr, this
-      }
-      setExternalTexture(rr, Wr) {
-        return -1 === this._options.externalTextures.indexOf(rr) && this._options.externalTextures.push(rr), this._externalTextures[rr] = Wr, this
-      }
-      setFloat(rr, Wr) {
-        return this._checkUniform(rr), this._floats[rr] = Wr, this
-      }
-      setInt(rr, Wr) {
-        return this._checkUniform(rr), this._ints[rr] = Wr, this
-      }
-      setUInt(rr, Wr) {
-        return this._checkUniform(rr), this._uints[rr] = Wr, this
-      }
-      setFloats(rr, Wr) {
-        return this._checkUniform(rr), this._floatsArrays[rr] = Wr, this
-      }
-      setColor3(rr, Wr) {
-        return this._checkUniform(rr), this._colors3[rr] = Wr, this
-      }
-      setColor3Array(rr, Wr) {
-        return this._checkUniform(rr), this._colors3Arrays[rr] = Wr.reduce(((rr, Wr) => (rr.push(Wr.r, Wr.g, Wr.b), rr)), []), this
-      }
-      setColor4(rr, Wr) {
-        return this._checkUniform(rr), this._colors4[rr] = Wr, this
-      }
-      setColor4Array(rr, Wr) {
-        return this._checkUniform(rr), this._colors4Arrays[rr] = Wr.reduce(((rr, Wr) => (rr.push(Wr.r, Wr.g, Wr.b, Wr.a), rr)), []), this
-      }
-      setVector2(rr, Wr) {
-        return this._checkUniform(rr), this._vectors2[rr] = Wr, this
-      }
-      setVector3(rr, Wr) {
-        return this._checkUniform(rr), this._vectors3[rr] = Wr, this
-      }
-      setVector4(rr, Wr) {
-        return this._checkUniform(rr), this._vectors4[rr] = Wr, this
-      }
-      setQuaternion(rr, Wr) {
-        return this._checkUniform(rr), this._quaternions[rr] = Wr, this
-      }
-      setQuaternionArray(rr, Wr) {
-        return this._checkUniform(rr), this._quaternionsArrays[rr] = Wr.reduce(((rr, Wr) => (Wr.toArray(rr, rr.length), rr)), []), this
-      }
-      setMatrix(rr, Wr) {
-        return this._checkUniform(rr), this._matrices[rr] = Wr, this
-      }
-      setMatrices(rr, Wr) {
-        this._checkUniform(rr);
-        const or = new Float32Array(16 * Wr.length);
-        for (let mr = 0; mr < Wr.length; mr++) {
-          Wr[mr].copyToArray(or, 16 * mr)
-        }
-        return this._matrixArrays[rr] = or, this
-      }
-      setMatrix3x3(rr, Wr) {
-        return this._checkUniform(rr), this._matrices3x3[rr] = Wr, this
-      }
-      setMatrix2x2(rr, Wr) {
-        return this._checkUniform(rr), this._matrices2x2[rr] = Wr, this
-      }
-      setArray2(rr, Wr) {
-        return this._checkUniform(rr), this._vectors2Arrays[rr] = Wr, this
-      }
-      setArray3(rr, Wr) {
-        return this._checkUniform(rr), this._vectors3Arrays[rr] = Wr, this
-      }
-      setArray4(rr, Wr) {
-        return this._checkUniform(rr), this._vectors4Arrays[rr] = Wr, this
-      }
-      setUniformBuffer(rr, Wr) {
-        return -1 === this._options.uniformBuffers.indexOf(rr) && this._options.uniformBuffers.push(rr), this._uniformBuffers[rr] = Wr, this
-      }
-      setTextureSampler(rr, Wr) {
-        return -1 === this._options.samplerObjects.indexOf(rr) && this._options.samplerObjects.push(rr), this._textureSamplers[rr] = Wr, this
-      }
-      setStorageBuffer(rr, Wr) {
-        return -1 === this._options.storageBuffers.indexOf(rr) && this._options.storageBuffers.push(rr), this._storageBuffers[rr] = Wr, this
-      }
-      setDefine(rr, Wr) {
-        const or = rr.trimEnd() + " ",
-          mr = this.options.defines.findIndex((Wr => Wr === rr || Wr.startsWith(or)));
-        return mr >= 0 && this.options.defines.splice(mr, 1), ("boolean" !== typeof Wr || Wr) && this.options.defines.push(or + Wr), this
-      }
-      isReadyForSubMesh(rr, Wr, or) {
-        return this.isReady(rr, or, Wr)
-      }
-      isReady(rr, Wr, or) {
-        const mr = or && this._storeEffectOnSubMeshes;
-        if (this.isFrozen) {
-          const rr = mr ? or._drawWrapper : this._drawWrapper;
-          if (rr.effect && rr._wasPreviouslyReady && rr._wasPreviouslyUsingInstances === Wr) return !0
-        }
-        const Vr = this.U_(),
-          Zr = Vr.pD(),
-          dr = [],
-          Rr = [];
-        let Xr = null,
-          Sr = this._shaderPath,
-          zr = this._options.uniforms,
-          Dr = this._options.uniformBuffers,
-          pr = this._options.samplers;
-        Zr.getCaps().multiview && Vr.activeCamera && Vr.activeCamera.outputRenderTarget && Vr.activeCamera.outputRenderTarget.getViewCount() > 1 && (this._multiview = !0, dr.push("#define MULTIVIEW"), -1 !== zr.indexOf("viewProjection") && -1 === zr.indexOf("viewProjectionR") && zr.push("viewProjectionR"));
-        for (let xr = 0; xr < this._options.defines.length; xr++) {
-          const rr = 0 === this._options.defines[xr].indexOf("#define") ? this._options.defines[xr] : `#define ${this._options.defines[xr]}`;
-          dr.push(rr)
-        }
-        for (let xr = 0; xr < this._options.attributes.length; xr++) Rr.push(this._options.attributes[xr]);
-        if (rr && rr.isVerticesDataPresent(xr.p.ColorKind) && (-1 === Rr.indexOf(xr.p.ColorKind) && Rr.push(xr.p.ColorKind), dr.push("#define VERTEXCOLOR")), Wr && (dr.push("#define INSTANCES"), (0, Br.ob)(Rr, this._materialHelperNeedsPreviousMatrices), rr?.hasThinInstances && (dr.push("#define THIN_INSTANCES"), rr && rr.isVerticesDataPresent(xr.p.ColorInstanceKind) && (Rr.push(xr.p.ColorInstanceKind), dr.push("#define INSTANCESCOLOR")))), rr && rr.useBones && rr.computeBonesUsingShaders && rr.skeleton) {
-          Rr.push(xr.p.MatricesIndicesKind), Rr.push(xr.p.MatricesWeightsKind), rr.numBoneInfluencers > 4 && (Rr.push(xr.p.MatricesIndicesExtraKind), Rr.push(xr.p.MatricesWeightsExtraKind));
-          const Wr = rr.skeleton;
-          dr.push("#define NUM_BONE_INFLUENCERS " + rr.numBoneInfluencers), Xr = new nr.d, Xr.addCPUSkinningFallback(0, rr), Wr.isUsingTextureForMatrices ? (dr.push("#define BONETEXTURE"), -1 === zr.indexOf("boneTextureInfo") && zr.push("boneTextureInfo"), -1 === this._options.samplers.indexOf("boneSampler") && this._options.samplers.push("boneSampler")) : (dr.push("#define BonesPerMesh " + (Wr.bones.length + 1)), -1 === zr.indexOf("mBones") && zr.push("mBones"))
-        } else dr.push("#define NUM_BONE_INFLUENCERS 0");
-        let Kr = 0;
-        const Lr = rr ? rr.morphTargetManager : null;
-        if (Lr) {
-          const Wr = -1 !== dr.indexOf("#define UV1"),
-            or = -1 !== dr.indexOf("#define UV2"),
-            mr = -1 !== dr.indexOf("#define TANGENT"),
-            xr = -1 !== dr.indexOf("#define NORMAL"),
-            Vr = -1 !== dr.indexOf("#define VERTEXCOLOR");
-          Kr = (0, Br.F)(Lr, dr, Rr, rr, !0, xr, mr, Wr, or, Vr), Lr.isUsingTextureForTargets && (-1 === zr.indexOf("morphTargetTextureIndices") && zr.push("morphTargetTextureIndices"), -1 === this._options.samplers.indexOf("morphTargets") && this._options.samplers.push("morphTargets")), Kr > 0 && (zr = zr.slice(), zr.push("morphTargetInfluences"), zr.push("morphTargetCount"), zr.push("morphTargetTextureInfo"), zr.push("morphTargetTextureIndices"))
-        } else dr.push("#define NUM_MORPH_INFLUENCERS 0");
-        if (rr) {
-          const or = rr.bakedVertexAnimationManager;
-          or && or.isEnabled && (dr.push("#define BAKED_VERTEX_ANIMATION_TEXTURE"), -1 === zr.indexOf("bakedVertexAnimationSettings") && zr.push("bakedVertexAnimationSettings"), -1 === zr.indexOf("bakedVertexAnimationTextureSizeInverted") && zr.push("bakedVertexAnimationTextureSizeInverted"), -1 === zr.indexOf("bakedVertexAnimationTime") && zr.push("bakedVertexAnimationTime"), -1 === this._options.samplers.indexOf("bakedVertexAnimationTexture") && this._options.samplers.push("bakedVertexAnimationTexture"), Wr && Rr.push("bakedVertexAnimationSettingsInstanced"))
-        }
-        for (const xr in this._textures)
-          if (!this._textures[xr].isReady()) return !1;
-        for (const xr in this._internalTextures)
-          if (!this._internalTextures[xr].isReady) return !1;
-        rr && this.needAlphaTestingForMesh(rr) && dr.push("#define ALPHATEST"), !1 !== this._options.useClipPlane && ((0, Er.d)(zr), (0, Er.l)(this, Vr, dr)), Vr.fogEnabled && rr?.applyFog && Vr.fogMode !== gr.g.FOGMODE_NONE && (dr.push("#define FOG"), -1 === zr.indexOf("view") && zr.push("view"), -1 === zr.indexOf("vFogInfos") && zr.push("vFogInfos"), -1 === zr.indexOf("vFogColor") && zr.push("vFogColor")), this._useLogarithmicDepth && (dr.push("#define LOGARITHMICDEPTH"), -1 === zr.indexOf("logarithmicDepthConstant") && zr.push("logarithmicDepthConstant"));
-        const lr = or ? or.getRenderingMesh() : rr;
-        if (lr && this.useVertexPulling) {
-          const rr = lr.geometry;
-          rr && (this._vertexPullingMetadata = (0, Nr.d)(rr), this._vertexPullingMetadata && this._vertexPullingMetadata.forEach(((rr, Wr) => {
-            zr.push(`vp_${Wr}_info`)
-          }))), dr.push("#define USE_VERTEX_PULLING");
-          const Wr = lr.geometry?.getIndexBuffer();
-          Wr && !lr.isUnIndexed && (dr.push("#define VERTEX_PULLING_USE_INDEX_BUFFER"), Wr.is32Bits && dr.push("#define VERTEX_PULLING_INDEX_BUFFER_32BITS"))
-        }
-        this.customShaderNameResolve && (zr = zr.slice(), Dr = Dr.slice(), pr = pr.slice(), Sr = this.customShaderNameResolve(this.name, zr, Dr, pr, dr, Rr));
-        const Qr = mr ? or._getDrawWrapper(void 0, !0) : this._drawWrapper,
-          Fr = Qr?.effect ?? null,
-          ar = Qr?.defines ?? null,
-          Cr = dr.join("\n");
-        let Ar = Fr;
-        return ar !== Cr && (Ar = Zr.createEffect(Sr, {
-          attributes: Rr,
-          uniformsNames: zr,
-          uniformBuffersNames: Dr,
-          samplers: pr,
-          defines: Cr,
-          fallbacks: Xr,
-          onCompiled: this.onCompiled,
-          onError: this.onError,
-          indexParameters: {
-            maxSimultaneousMorphTargets: Kr
-          },
-          shaderLanguage: this._options.shaderLanguage,
-          extraInitializationsAsync: this._options.extraInitializationsAsync
-        }, Zr), mr ? or.setEffect(Ar, Cr, this._materialContext) : Qr && Qr.setEffect(Ar, Cr), this._onEffectCreatedObservable && (Ur.effect = Ar, Ur.subMesh = or ?? rr?.Xw[0] ?? null, this._onEffectCreatedObservable.notifyObservers(Ur))), Qr._wasPreviouslyUsingInstances = !!Wr, !!Ar?.isReady() && (Fr !== Ar && Vr.resetCachedMaterial(), Qr._wasPreviouslyReady = !0, !0)
-      }
-      bindOnlyWorldMatrix(rr, Wr) {
-        const or = Wr ?? this.getEffect();
-        if (!or) return;
-        const mr = this._options.uniforms; - 1 !== mr.indexOf("world") && or.setMatrix("world", rr);
-        const xr = this.U_(); - 1 !== mr.indexOf("worldView") && (rr.multiplyToRef(xr.getViewMatrix(), this._cachedWorldViewMatrix), or.setMatrix("worldView", this._cachedWorldViewMatrix)), -1 !== mr.indexOf("worldViewProjection") && (rr.multiplyToRef(xr.getTransformMatrix(), this._cachedWorldViewProjectionMatrix), or.setMatrix("worldViewProjection", this._cachedWorldViewProjectionMatrix)), -1 !== mr.indexOf("view") && or.setMatrix("view", xr.getViewMatrix())
-      }
-      bindForSubMesh(rr, Wr, or) {
-        this.bind(rr, Wr, or._drawWrapperOverride?.effect, or)
-      }
-      bind(rr, Wr, or, mr) {
-        const xr = mr && this._storeEffectOnSubMeshes,
-          Vr = or ?? (xr ? mr.effect : this.getEffect());
-        if (!Vr) return;
-        const Zr = this.U_();
-        this._activeEffect = Vr, this.bindOnlyWorldMatrix(rr, or);
-        const dr = this._options.uniformBuffers;
-        let Rr = !1;
-        if (Vr && dr && dr.length > 0 && Zr.pD().supportsUniformBuffers)
-          for (let Xr = 0; Xr < dr.length; ++Xr) {
-            switch (dr[Xr]) {
-              case "Mesh":
-                Wr && (Wr.getMeshUniformBuffer().bindToEffect(Vr, "Mesh"), Wr.transferToEffect(rr));
-                break;
-              case "Scene":
-                (0, Br.s)(Vr, Zr.getSceneUniformBuffer()), Zr.finalizeSceneUbo(), Rr = !0
-            }
-          }
-        const gr = Wr && xr ? this._mustRebind(Zr, Vr, mr, Wr.visibility) : Zr.getCachedMaterial() !== this;
-        if (Vr && gr) {
-          let rr;
-          for (rr in Rr || -1 === this._options.uniforms.indexOf("view") || Vr.setMatrix("view", Zr.getViewMatrix()), Rr || -1 === this._options.uniforms.indexOf("projection") || Vr.setMatrix("projection", Zr.getProjectionMatrix()), Rr || -1 === this._options.uniforms.indexOf("viewProjection") || (Vr.setMatrix("viewProjection", Zr.getTransformMatrix()), this._multiview && Vr.setMatrix("viewProjectionR", Zr._transformMatrixR)), Zr.activeCamera && -1 !== this._options.uniforms.indexOf("cameraPosition") && Vr.setVector3("cameraPosition", Zr.activeCamera.globalPosition), (0, Br.f)(Wr, Vr), (0, Er.f)(Vr, this, Zr), this._vertexPullingMetadata && (0, Nr.b)(Vr, this._vertexPullingMetadata), this._useLogarithmicDepth && (0, Br.n)(xr ? mr.materialDefines : Vr.defines, Vr, Zr), Wr && (0, Br.g)(Zr, Wr, Vr), this._textures) Vr.setTexture(rr, this._textures[rr]);
-          for (rr in this._internalTextures) Vr._bindTexture(rr, this._internalTextures[rr]);
-          for (rr in this._textureArrays) Vr.setTextureArray(rr, this._textureArrays[rr]);
-          for (rr in this._ints) Vr.setInt(rr, this._ints[rr]);
-          for (rr in this._uints) Vr.setUInt(rr, this._uints[rr]);
-          for (rr in this._floats) Vr.setFloat(rr, this._floats[rr]);
-          for (rr in this._floatsArrays) Vr.setArray(rr, this._floatsArrays[rr]);
-          for (rr in this._colors3) Vr.setColor3(rr, this._colors3[rr]);
-          for (rr in this._colors3Arrays) Vr.setArray3(rr, this._colors3Arrays[rr]);
-          for (rr in this._colors4) {
-            const Wr = this._colors4[rr];
-            Vr.setFloat4(rr, Wr.r, Wr.g, Wr.b, Wr.a)
-          }
-          for (rr in this._colors4Arrays) Vr.setArray4(rr, this._colors4Arrays[rr]);
-          for (rr in this._vectors2) Vr.setVector2(rr, this._vectors2[rr]);
-          for (rr in this._vectors3) Vr.setVector3(rr, this._vectors3[rr]);
-          for (rr in this._vectors4) Vr.setVector4(rr, this._vectors4[rr]);
-          for (rr in this._quaternions) Vr.setQuaternion(rr, this._quaternions[rr]);
-          for (rr in this._matrices) Vr.setMatrix(rr, this._matrices[rr]);
-          for (rr in this._matrixArrays) Vr.setMatrices(rr, this._matrixArrays[rr]);
-          for (rr in this._matrices3x3) Vr.setMatrix3x3(rr, this._matrices3x3[rr]);
-          for (rr in this._matrices2x2) Vr.setMatrix2x2(rr, this._matrices2x2[rr]);
-          for (rr in this._vectors2Arrays) Vr.setArray2(rr, this._vectors2Arrays[rr]);
-          for (rr in this._vectors3Arrays) Vr.setArray3(rr, this._vectors3Arrays[rr]);
-          for (rr in this._vectors4Arrays) Vr.setArray4(rr, this._vectors4Arrays[rr]);
-          for (rr in this._quaternionsArrays) Vr.setArray4(rr, this._quaternionsArrays[rr]);
-          for (rr in this._uniformBuffers) {
-            const Wr = this._uniformBuffers[rr].getBuffer();
-            Wr && Vr.bindUniformBuffer(Wr, rr)
-          }
-          const or = Zr.pD(),
-            dr = or.setExternalTexture;
-          if (dr)
-            for (rr in this._externalTextures) dr.call(or, rr, this._externalTextures[rr]);
-          const gr = or.setTextureSampler;
-          if (gr)
-            for (rr in this._textureSamplers) gr.call(or, rr, this._textureSamplers[rr]);
-          const Xr = or.setStorageBuffer;
-          if (Xr)
-            for (rr in this._storageBuffers) Xr.call(or, rr, this._storageBuffers[rr])
-        }
-        if (Vr && Wr && (gr || !this.isFrozen)) {
-          (0, Br.o)(Wr, Vr), Wr.morphTargetManager && Wr.morphTargetManager.isUsingTextureForTargets && Wr.morphTargetManager._bind(Vr);
-          const rr = Wr.bakedVertexAnimationManager;
-          if (rr && rr.isEnabled) {
-            const rr = xr ? mr._drawWrapper : this._drawWrapper;
-            Wr.bakedVertexAnimationManager?.bind(Vr, !!rr._wasPreviouslyUsingInstances)
-          }
-        }
-        this._afterBind(Wr, Vr, mr)
-      }
-      getActiveTextures() {
-        const rr = super.getActiveTextures();
-        for (const Wr in this._textures) rr.push(this._textures[Wr]);
-        for (const Wr in this._textureArrays) {
-          const or = this._textureArrays[Wr];
-          for (let Wr = 0; Wr < or.length; Wr++) rr.push(or[Wr])
-        }
-        return rr
-      }
-      hasTexture(rr) {
-        if (super.hasTexture(rr)) return !0;
-        for (const or in this._textures)
-          if (this._textures[or] === rr) return !0;
-        const Wr = rr.getInternalTexture();
-        for (const or in this._internalTextures)
-          if (this._internalTextures[or] === Wr) return !0;
-        for (const or in this._textureArrays) {
-          const Wr = this._textureArrays[or];
-          for (let or = 0; or < Wr.length; or++)
-            if (Wr[or] === rr) return !0
-        }
-        return !1
-      }
-      clone(rr) {
-        const Wr = Rr.c.Clone((() => new zr(rr, this.U_(), this._shaderPath, this._options, this._storeEffectOnSubMeshes)), this);
-        Wr.name = rr, Wr.id = rr, "object" === typeof Wr._shaderPath && (Wr._shaderPath = {
-          ...Wr._shaderPath
-        }), this._options = {
-          ...this._options
-        };
-        const or = Object.keys(this._options);
-        for (const mr of or) {
-          const rr = this._options[mr];
-          Array.isArray(rr) && (this._options[mr] = rr.slice(0))
-        }
-        this.stencil.copyTo(Wr.stencil);
-        for (const mr in this._textures) Wr.setTexture(mr, this._textures[mr]);
-        for (const mr in this._internalTextures) Wr.setInternalTexture(mr, this._internalTextures[mr]);
-        for (const mr in this._textureArrays) Wr.setTextureArray(mr, this._textureArrays[mr]);
-        for (const mr in this._externalTextures) Wr.setExternalTexture(mr, this._externalTextures[mr]);
-        for (const mr in this._ints) Wr.setInt(mr, this._ints[mr]);
-        for (const mr in this._uints) Wr.setUInt(mr, this._uints[mr]);
-        for (const mr in this._floats) Wr.setFloat(mr, this._floats[mr]);
-        for (const mr in this._floatsArrays) Wr.setFloats(mr, this._floatsArrays[mr]);
-        for (const mr in this._colors3) Wr.setColor3(mr, this._colors3[mr]);
-        for (const mr in this._colors3Arrays) Wr._colors3Arrays[mr] = this._colors3Arrays[mr];
-        for (const mr in this._colors4) Wr.setColor4(mr, this._colors4[mr]);
-        for (const mr in this._colors4Arrays) Wr._colors4Arrays[mr] = this._colors4Arrays[mr];
-        for (const mr in this._vectors2) Wr.setVector2(mr, this._vectors2[mr]);
-        for (const mr in this._vectors3) Wr.setVector3(mr, this._vectors3[mr]);
-        for (const mr in this._vectors4) Wr.setVector4(mr, this._vectors4[mr]);
-        for (const mr in this._quaternions) Wr.setQuaternion(mr, this._quaternions[mr]);
-        for (const mr in this._quaternionsArrays) Wr._quaternionsArrays[mr] = this._quaternionsArrays[mr];
-        for (const mr in this._matrices) Wr.setMatrix(mr, this._matrices[mr]);
-        for (const mr in this._matrixArrays) Wr._matrixArrays[mr] = this._matrixArrays[mr].slice();
-        for (const mr in this._matrices3x3) Wr.setMatrix3x3(mr, this._matrices3x3[mr]);
-        for (const mr in this._matrices2x2) Wr.setMatrix2x2(mr, this._matrices2x2[mr]);
-        for (const mr in this._vectors2Arrays) Wr.setArray2(mr, this._vectors2Arrays[mr]);
-        for (const mr in this._vectors3Arrays) Wr.setArray3(mr, this._vectors3Arrays[mr]);
-        for (const mr in this._vectors4Arrays) Wr.setArray4(mr, this._vectors4Arrays[mr]);
-        for (const mr in this._uniformBuffers) Wr.setUniformBuffer(mr, this._uniformBuffers[mr]);
-        for (const mr in this._textureSamplers) Wr.setTextureSampler(mr, this._textureSamplers[mr]);
-        for (const mr in this._storageBuffers) Wr.setStorageBuffer(mr, this._storageBuffers[mr]);
-        return Wr
-      }
-      dispose(rr, Wr, or) {
-        if (Wr) {
-          let rr;
-          for (rr in this._textures) this._textures[rr].dispose();
-          for (rr in this._internalTextures) this._internalTextures[rr].dispose();
-          for (rr in this._textureArrays) {
-            const Wr = this._textureArrays[rr];
-            for (let rr = 0; rr < Wr.length; rr++) Wr[rr].dispose()
-          }
-        }
-        this._textures = {}, this._internalTextures = {}, super.dispose(rr, Wr, or)
-      }
-      serialize() {
-        const rr = Rr.c.Serialize(this);
-        let Wr;
-        for (Wr in rr.customType = "BABYLON.ShaderMaterial", rr.uniqueId = this.uniqueId, rr.options = this._options, rr.shaderPath = this._shaderPath, rr.storeEffectOnSubMeshes = this._storeEffectOnSubMeshes, rr.stencil = this.stencil.serialize(), rr.textures = {}, this._textures) rr.textures[Wr] = this._textures[Wr].serialize();
-        for (Wr in rr.textureArrays = {}, this._textureArrays) {
-          rr.textureArrays[Wr] = [];
-          const or = this._textureArrays[Wr];
-          for (let mr = 0; mr < or.length; mr++) rr.textureArrays[Wr].push(or[mr].serialize())
-        }
-        for (Wr in rr.ints = {}, this._ints) rr.ints[Wr] = this._ints[Wr];
-        for (Wr in rr.uints = {}, this._uints) rr.uints[Wr] = this._uints[Wr];
-        for (Wr in rr.floats = {}, this._floats) rr.floats[Wr] = this._floats[Wr];
-        for (Wr in rr.floatsArrays = {}, this._floatsArrays) rr.floatsArrays[Wr] = this._floatsArrays[Wr];
-        for (Wr in rr.colors3 = {}, this._colors3) {
-          const or = this._colors3[Wr];
-          rr.colors3[Wr] = [or.r, or.g, or.b]
-        }
-        for (Wr in rr.colors3Arrays = {}, this._colors3Arrays) rr.colors3Arrays[Wr] = this._colors3Arrays[Wr];
-        for (Wr in rr.colors4 = {}, this._colors4) {
-          const or = this._colors4[Wr];
-          rr.colors4[Wr] = [or.r, or.g, or.b, or.a]
-        }
-        for (Wr in rr.colors4Arrays = {}, this._colors4Arrays) rr.colors4Arrays[Wr] = this._colors4Arrays[Wr];
-        for (Wr in rr.vectors2 = {}, this._vectors2) {
-          const or = this._vectors2[Wr];
-          rr.vectors2[Wr] = [or.x, or.y]
-        }
-        for (Wr in rr.vectors3 = {}, this._vectors3) {
-          const or = this._vectors3[Wr];
-          rr.vectors3[Wr] = [or.x, or.y, or.z]
-        }
-        for (Wr in rr.vectors4 = {}, this._vectors4) {
-          const or = this._vectors4[Wr];
-          rr.vectors4[Wr] = [or.x, or.y, or.z, or.w]
-        }
-        for (Wr in rr.quaternions = {}, this._quaternions) rr.quaternions[Wr] = this._quaternions[Wr].uor();
-        for (Wr in rr.matrices = {}, this._matrices) rr.matrices[Wr] = this._matrices[Wr].uor();
-        for (Wr in rr.matrixArray = {}, this._matrixArrays) rr.matrixArray[Wr] = this._matrixArrays[Wr];
-        for (Wr in rr.matrices3x3 = {}, this._matrices3x3) rr.matrices3x3[Wr] = this._matrices3x3[Wr];
-        for (Wr in rr.matrices2x2 = {}, this._matrices2x2) rr.matrices2x2[Wr] = this._matrices2x2[Wr];
-        for (Wr in rr.vectors2Arrays = {}, this._vectors2Arrays) rr.vectors2Arrays[Wr] = this._vectors2Arrays[Wr];
-        for (Wr in rr.vectors3Arrays = {}, this._vectors3Arrays) rr.vectors3Arrays[Wr] = this._vectors3Arrays[Wr];
-        for (Wr in rr.vectors4Arrays = {}, this._vectors4Arrays) rr.vectors4Arrays[Wr] = this._vectors4Arrays[Wr];
-        for (Wr in rr.quaternionsArrays = {}, this._quaternionsArrays) rr.quaternionsArrays[Wr] = this._quaternionsArrays[Wr];
-        return rr
-      }
-    }
-    zr.SnippetUrl = "https://snippet.babylonjs.com";
-    var Dr, pr, Kr = or(41263);
-    class Lr extends Vr.e {
-      _isShaderMaterial(rr) {
-        return !!rr && "ShaderMaterial" === rr.getClassName()
-      }
-      constructor(rr) {
-        let Wr = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
-          Vr = arguments.length > 5 ? arguments[5] : void 0,
-          Zr = arguments.length > 6 ? arguments[6] : void 0,
-          dr = arguments.length > 7 ? arguments[7] : void 0;
-        super(rr, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null, Wr, arguments.length > 4 ? arguments[4] : void 0), this.useVertexColor = Vr, this.useVertexAlpha = Zr, this.color = new mr.d(1, 1, 1), this.alpha = 1, this._shaderLanguage = 0, this._ownsMaterial = !1, Wr && (this.color = Wr.color.clone(), this.alpha = Wr.alpha, this.useVertexColor = Wr.useVertexColor, this.useVertexAlpha = Wr.useVertexAlpha), this.intersectionThreshold = .1;
-        const Rr = {
-          attributes: [xr.p.PositionKind],
-          uniforms: ["world", "viewProjection"],
-          needAlphaBlending: !0,
-          defines: [],
-          useClipPlane: null,
-          shaderLanguage: 0
-        };
-        if (this.useVertexAlpha ? Rr.defines.push("#define VERTEXALPHA") : Rr.needAlphaBlending = !1, this.useVertexColor ? (Rr.defines.push("#define VERTEXCOLOR"), Rr.attributes.push(xr.p.ColorKind)) : (Rr.uniforms.push("color"), this._color4 = new mr.e), dr) this.material = dr;
-        else {
-          this.U_().pD().isWebGPU && !Lr.ForceGLSL && (this._shaderLanguage = 1), Rr.shaderLanguage = this._shaderLanguage, Rr.extraInitializationsAsync = async () => {
-            1 === this._shaderLanguage ? await Promise.all([or.e(357).then((() => or(54182))), or.e(360).then((() => or(54191)))]) : await Promise.all([or.e(347).then((() => or(54200))), or.e(350).then((() => or(54204)))])
-          };
-          const rr = new zr("colorShader", this.U_(), "color", Rr, !1);
-          rr.doNotSerialize = !0, this._ownsMaterial = !0, this._setInternalMaterial(rr)
-        }
-      }
-      getClassName() {
-        return "LinesMesh"
-      }
-      get material() {
-        return this._internalAbstractMeshDataInfo._material
-      }
-      set material(rr) {
-        const Wr = this.material;
-        if (Wr === rr) return;
-        const or = Wr && this._ownsMaterial;
-        this._ownsMaterial = !1, this._setInternalMaterial(rr), or && Wr?.dispose()
-      }
-      _setInternalMaterial(rr) {
-        this._setMaterial(rr), this.material && (this.material.fillMode = dr.d.LineListDrawMode, this.material.disableLighting = !0)
-      }
-      get checkCollisions() {
-        return !1
-      }
-      set checkCollisions(rr) {}
-      _bind(rr, Wr) {
-        if (!this._geometry) return this;
-        const or = this.isUnIndexed ? null : this._geometry.getIndexBuffer();
-        if (!this._userInstancedBuffersStorage || this.hasThinInstances ? this._geometry._bind(Wr, or) : this._geometry._bind(Wr, or, this._userInstancedBuffersStorage.vertexBuffers, this._userInstancedBuffersStorage.vertexArrayObjects), !this.useVertexColor && this._isShaderMaterial(this.material)) {
-          const {
-            r: rr,
-            g: Wr,
-            b: or
-          } = this.color;
-          this._color4.set(rr, Wr, or, this.alpha), this.material.setColor4("color", this._color4)
-        }
-        return this
-      }
-      _draw(rr, Wr, or) {
-        if (!this._geometry || !this._geometry.getVertexBuffers() || !this._unIndexed && !this._geometry.getIndexBuffer()) return this;
-        const mr = this.U_().pD();
-        return this._unIndexed ? mr.drawArraysType(dr.d.LineListDrawMode, rr.verticesStart, rr.verticesCount, or) : mr.drawElementsType(dr.d.LineListDrawMode, rr.indexStart, rr.indexCount, or), this
-      }
-      dispose(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        (arguments.length > 2 ? arguments[2] : void 0) || (this._ownsMaterial || Wr) && this.material?.dispose(!1, !1, !0), super.dispose(rr)
-      }
-      clone(rr) {
-        let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          or = arguments.length > 2 ? arguments[2] : void 0;
-        if (Wr && void 0 === Wr._addToSceneRootNodes) {
-          const or = Wr;
-          return or.source = this, new Lr(rr, this.U_(), or.parent, or.source, or.doNotCloneChildren)
-        }
-        return new Lr(rr, this.U_(), Wr, this, or)
-      }
-      createInstance(rr) {
-        const Wr = new lr(rr, this);
-        if (this.Cxr) {
-          Wr.Cxr = {};
-          for (const rr in this.Cxr) Wr.Cxr[rr] = this.Cxr[rr]
-        }
-        return Wr
-      }
-      serialize(rr) {
-        super.serialize(rr), rr.color = this.color.uor(), rr.alpha = this.alpha
-      }
-      static Parse(rr, Wr) {
-        const or = new Lr(rr.name, Wr);
-        return or.color = mr.d.FromArray(rr.color), or.alpha = rr.alpha, or
-      }
-    }
-    Lr.ForceGLSL = !1;
-    class lr extends Zr.b {
-      constructor(rr, Wr) {
-        super(rr, Wr), this.intersectionThreshold = Wr.intersectionThreshold
-      }
-      getClassName() {
-        return "InstancedLinesMesh"
-      }
-    }
-    let Qr = !1;
+    var Kx = Hx(6683);
+    const rx = ["recordings", "videoHeaders", "videoChunks", "videoSequences", "videoProgress", "telemetry", "dom", "domTail", "timeline"];
 
-    function Fr() {
-      Qr || (Qr = !0, Vr.e._LinesMeshParser = (rr, Wr) => Lr.Parse(rr, Wr))
-    }(Dr = Lr.prototype).enableEdgesRendering ?? (Dr.enableEdgesRendering = (0, Kr.f)("LinesMesh", "enableEdgesRendering")), (pr = lr.prototype).enableEdgesRendering ?? (pr.enableEdgesRendering = (0, Kr.f)("InstancedLinesMesh", "enableEdgesRendering"))
+    function vx(xx) {
+      return new Promise(((Ex, Hx) => {
+        xx.onsuccess = () => {
+          Ex(xx.result)
+        }, xx.onerror = () => {
+          Hx(xx.error)
+        }
+      }))
+    }
+
+    function Bx(xx) {
+      return new Promise(((Ex, Hx) => {
+        xx.oncomplete = () => {
+          Ex()
+        }, xx.onerror = () => {
+          Hx(xx.error)
+        }, xx.onabort = () => {
+          var Ex;
+          Hx(null !== (Ex = xx.error) && void 0 !== Ex ? Ex : new Error("IndexedDB transaction aborted"))
+        }
+      }))
+    }
+
+    function ox(xx) {
+      return IDBKeyRange.bound([xx], [xx, []])
+    }
+
+    function fx(xx, Ex) {
+      return IDBKeyRange.bound([xx, Ex], [xx, Ex, []])
+    }
+    class cx {
+      constructor() {
+        this.db = null, this.opening = null, this.failed = !1, this.tailRecordings = new Set
+      }
+      get working() {
+        return !this.failed
+      }
+      static get supported() {
+        try {
+          return "undefined" !== typeof indexedDB
+        } catch {
+          return !1
+        }
+      }
+      putRecording(xx) {
+        this.write(["recordings"], (Ex => {
+          Ex.objectStore("recordings").put(xx)
+        }))
+      }
+      putVideoSequence(xx, Ex, Hx) {
+        this.write(["recordings", "videoSequences"], (Kx => {
+          Kx.objectStore("recordings").put(xx), Kx.objectStore("videoSequences").put({
+            recordingId: xx.recordingId,
+            segmentId: Ex,
+            sequence: Hx
+          })
+        }))
+      }
+      appendVideo(xx, Ex) {
+        this.write(["videoHeaders", "videoChunks"], (Hx => {
+          Hx.objectStore("videoHeaders").put(xx);
+          const Kx = Hx.objectStore("videoChunks");
+          for (const xx of Ex) Kx.put(xx)
+        }))
+      }
+      putVideoProgress(xx, Ex) {
+        this.write(["videoProgress", "videoChunks"], (Hx => {
+          if (Hx.objectStore("videoProgress").put(xx), Ex > 0) {
+            const {
+              recordingId: Kx,
+              segmentId: rx
+            } = xx;
+            Hx.objectStore("videoChunks").delete(IDBKeyRange.bound([Kx, rx, 0], [Kx, rx, Ex], !1, !0))
+          }
+        }))
+      }
+      removeVideoChunks(xx, Ex) {
+        this.write(["videoChunks"], (Hx => {
+          Hx.objectStore("videoChunks").delete(fx(xx, Ex))
+        }))
+      }
+      removeVideo(xx, Ex) {
+        this.write(["videoHeaders", "videoChunks", "videoSequences", "videoProgress"], (Hx => {
+          Hx.objectStore("videoHeaders").delete([xx, Ex]), Hx.objectStore("videoChunks").delete(fx(xx, Ex)), Hx.objectStore("videoSequences").delete([xx, Ex]), Hx.objectStore("videoProgress").delete([xx, Ex])
+        }))
+      }
+      putTelemetry(xx) {
+        this.write(["telemetry"], (Ex => {
+          Ex.objectStore("telemetry").put(xx)
+        }))
+      }
+      removeTelemetry(xx, Ex) {
+        this.write(["telemetry"], (Hx => {
+          Hx.objectStore("telemetry").delete([xx, Ex])
+        }))
+      }
+      putDom(xx) {
+        this.write(["dom"], (Ex => {
+          Ex.objectStore("dom").put(xx)
+        }))
+      }
+      queueDom(xx, Ex, Hx) {
+        this.write(["recordings", "dom", "domTail"], (Kx => {
+          Kx.objectStore("recordings").put(xx), Kx.objectStore("dom").put(Ex), Kx.objectStore("domTail").delete(fx(Ex.recordingId, Hx))
+        }), (Kx => {
+          console.warn(`Session replay couldn't journal page recording chunk ${Ex.sequence}; a closing tab may lose it.`, Kx), this.write(["recordings", "domTail"], (Kx => {
+            Kx.objectStore("recordings").put(xx), Kx.objectStore("domTail").delete(fx(Ex.recordingId, Hx))
+          }))
+        }))
+      }
+      putDomTail(xx) {
+        this.tailRecordings.add(xx.recordingId), this.write(["domTail"], (Ex => {
+          Ex.objectStore("domTail").put(xx)
+        }))
+      }
+      removeDomTail(xx, Ex) {
+        this.write(["domTail"], (Hx => {
+          Hx.objectStore("domTail").delete(fx(xx, Ex))
+        }))
+      }
+      removeDom(xx, Ex) {
+        this.write(["dom"], (Hx => {
+          Hx.objectStore("dom").delete([xx, Ex])
+        }))
+      }
+      putTimeline(xx) {
+        this.write(["timeline"], (Ex => {
+          Ex.objectStore("timeline").put(xx)
+        }))
+      }
+      removeTimeline(xx, Ex) {
+        0 !== Ex.length && this.write(["timeline"], (Hx => {
+          const Kx = Hx.objectStore("timeline");
+          for (const rx of Ex) Kx.delete([xx, rx])
+        }))
+      }
+      async listRecordings() {
+        const xx = await this.open();
+        return await vx(xx.transaction("recordings", "readonly").objectStore("recordings").getAll())
+      }
+      async read(xx) {
+        const Ex = (await this.open()).transaction(["videoHeaders", "videoChunks", "videoSequences", "videoProgress", "telemetry", "dom", "domTail", "timeline"], "readonly"),
+          Hx = ox(xx.recordingId),
+          Kx = xx => vx(Ex.objectStore(xx).getAll(Hx)),
+          [rx, Bx, fx, cx, Tx, px, hx, Px] = await Promise.all([Kx("videoHeaders"), Kx("videoChunks"), Kx("videoSequences"), Kx("videoProgress"), Kx("telemetry"), Kx("dom"), Kx("domTail"), Kx("timeline")]);
+        return {
+          recording: xx,
+          telemetry: Tx,
+          dom: px,
+          domTails: hx,
+          timeline: Px,
+          video: rx.map((xx => {
+            var Ex, Hx, Kx;
+            return {
+              header: xx,
+              sequence: null !== (Ex = null === (Hx = fx.find((Ex => Ex.segmentId === xx.segmentId))) || void 0 === Hx ? void 0 : Hx.sequence) && void 0 !== Ex ? Ex : null,
+              progress: null !== (Kx = cx.find((Ex => Ex.segmentId === xx.segmentId))) && void 0 !== Kx ? Kx : null,
+              chunks: Bx.filter((Ex => Ex.segmentId === xx.segmentId))
+            }
+          }))
+        }
+      }
+      async deleteRecording(xx) {
+        const Ex = (await this.open()).transaction([...rx], "readwrite");
+        Ex.objectStore("recordings").delete(xx);
+        for (const Hx of rx.slice(1)) Ex.objectStore(Hx).delete(ox(xx));
+        await Bx(Ex)
+      }
+      async forgetSent(xx, Ex) {
+        const Hx = (await this.open()).transaction([...rx], "readwrite"),
+          {
+            recordingId: Kx
+          } = xx;
+        Hx.objectStore("recordings").put(xx);
+        for (const rx of Ex.videoSegmentIds) Hx.objectStore("videoHeaders").delete([Kx, rx]), Hx.objectStore("videoChunks").delete(fx(Kx, rx)), Hx.objectStore("videoSequences").delete([Kx, rx]), Hx.objectStore("videoProgress").delete([Kx, rx]);
+        for (const rx of Ex.telemetrySequences) Hx.objectStore("telemetry").delete([Kx, rx]);
+        for (const rx of Ex.domSequences) Hx.objectStore("dom").delete([Kx, rx]);
+        for (const rx of Ex.domTailChunks) Hx.objectStore("domTail").delete(fx(Kx, rx));
+        for (const rx of Ex.timelineUuids) Hx.objectStore("timeline").delete([Kx, rx]);
+        await Bx(Hx)
+      }
+      write(xx, Ex) {
+        let Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : xx => {
+          this.fail(xx)
+        };
+        if (this.failed) return;
+        const Kx = Kx => {
+          try {
+            var rx;
+            const vx = Kx.transaction(xx, "readwrite");
+            Ex(vx), null === (rx = vx.commit) || void 0 === rx || rx.call(vx), Bx(vx).catch(Hx)
+          } catch (vx) {
+            Hx(vx)
+          }
+        };
+        null === this.db ? this.open().then(Kx, (xx => {
+          this.fail(xx)
+        })) : Kx(this.db)
+      }
+      fail(xx) {
+        this.failed || (this.failed = !0, console.warn("Session replay can't keep its upload journal; what a closing tab leaves unsent will be lost.", xx), this.dropTails())
+      }
+      dropTails() {
+        if (null === this.db || 0 === this.tailRecordings.size) return;
+        const xx = xx => {
+          console.warn("Session replay couldn't drop its page recording tails from its upload journal.", xx)
+        };
+        try {
+          const Ex = this.db.transaction(["domTail"], "readwrite");
+          for (const xx of this.tailRecordings) Ex.objectStore("domTail").delete(ox(xx));
+          Bx(Ex).catch(xx)
+        } catch (Ex) {
+          xx(Ex)
+        }
+      }
+      open() {
+        return this.opening ??= new Promise(((xx, Ex) => {
+          const Hx = indexedDB.open(Kx.l, 5);
+          Hx.onupgradeneeded = xx => {
+            const Ex = Hx.result;
+            xx.oldVersion < 1 && (Ex.createObjectStore("recordings", {
+              keyPath: "recordingId"
+            }), Ex.createObjectStore("videoHeaders", {
+              keyPath: ["recordingId", "segmentId"]
+            }), Ex.createObjectStore("videoChunks", {
+              keyPath: ["recordingId", "segmentId", "index"]
+            }), Ex.createObjectStore("videoSequences", {
+              keyPath: ["recordingId", "segmentId"]
+            }), Ex.createObjectStore("telemetry", {
+              keyPath: ["recordingId", "sequence"]
+            })), xx.oldVersion < 2 && Ex.createObjectStore("videoProgress", {
+              keyPath: ["recordingId", "segmentId"]
+            }), xx.oldVersion < 3 && Ex.createObjectStore("dom", {
+              keyPath: ["recordingId", "sequence"]
+            }), xx.oldVersion < 4 && Ex.createObjectStore("domTail", {
+              keyPath: ["recordingId", "chunkIndex", "fromChar"]
+            }), Ex.createObjectStore("timeline", {
+              keyPath: ["recordingId", "uuid"]
+            })
+          };
+          let rx = !1;
+          Hx.onblocked = () => {
+            rx = !0, Ex(new Error("An older tab holds the upload journal at an earlier version"))
+          }, Hx.onsuccess = () => {
+            rx ? Hx.result.close() : (this.db = Hx.result, this.db.onversionchange = () => {
+              var xx;
+              this.dropTails(), null === (xx = this.db) || void 0 === xx || xx.close(), this.db = null, this.opening = null
+            }, xx(Hx.result))
+          }, Hx.onerror = () => {
+            Ex(Hx.error)
+          }
+        })), this.opening
+      }
+    }
+  },
+  41075: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => fx,
+      g: () => vx,
+      k: () => ox
+    });
+    var Kx = Hx(41054);
+    const rx = new TextEncoder;
+
+    function vx(xx, Ex) {
+      return new Blob([rx.encode(`${JSON.stringify(xx)}\n`), Ex], {
+        type: "text/plain"
+      })
+    }
+    class Bx {
+      constructor(xx, Ex) {
+        let Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now;
+        this.token = xx, this.relay = Ex, this.nowMs = Hx, this.refused = !1, this.skipUntilMs = 0
+      }
+      async send(xx, Ex, Hx, rx, Bx) {
+        if (this.goesDirect(Ex, Hx)) return null;
+        const ox = vx({
+            token: this.token,
+            contentType: Hx,
+            target: xx
+          }, Ex),
+          fx = {
+            method: "POST",
+            headers: {
+              "Content-Type": "text/plain"
+            },
+            body: ox,
+            signal: rx
+          };
+        let cx;
+        try {
+          const xx = Ex.byteLength <= Kx.e ? await Kx.i.fetch(this.relay.url, fx, ox.size, Hx) : await fetch(this.relay.url, fx);
+          if (!xx.ok) throw new Error(`HTTP ${xx.status}`);
+          if (cx = await xx.json(), "refused" !== cx.outcome && ("forwarded" !== cx.outcome || !Number.isInteger(cx.status))) throw new Error(`Unexpected relay answer ${JSON.stringify(cx)}`)
+        } catch (Tx) {
+          if (!0 === (null === Bx || void 0 === Bx ? void 0 : Bx.aborted)) throw Tx;
+          return console.warn("Session replay couldn't relay an upload through the part joiner; uploading straight to storage.", Tx), this.skipUntilMs = this.nowMs() + 12e4, null
+        }
+        return "refused" === cx.outcome ? (console.info(`Session replay's part joiner refused to relay (${cx.reason}); uploading straight to storage.`), this.refused = !0, null) : cx.status
+      }
+      beacon(xx, Ex, Hx, Kx) {
+        if (this.goesDirect(Ex, Hx)) return null;
+        const rx = vx({
+          token: this.token,
+          contentType: Hx,
+          target: xx
+        }, Ex);
+        return Kx.sendUploadBeacon(this.relay.url, rx, rx.size)
+      }
+      goesDirect(xx, Ex) {
+        return this.refused || this.nowMs() < this.skipUntilMs || xx.byteLength > this.relay.maxBytes || "video/mp4" === Ex
+      }
+    }
+
+    function ox(xx) {
+      return void 0 === (null === xx || void 0 === xx ? void 0 : xx.relay) ? null : new Bx(xx.token, xx.relay)
+    }
+    class fx {
+      constructor() {
+        this.relays = new Map
+      }
+      for (xx) {
+        let Ex = this.relays.get(xx.recordingId);
+        return void 0 === Ex && (Ex = ox(xx.partJoiner), this.relays.set(xx.recordingId, Ex)), Ex
+      }
+    }
+  },
+  41091: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => Zx,
+      g: () => Px,
+      j: () => fx
+    });
+    var Kx = Hx(41054),
+      rx = Hx(1415),
+      vx = Hx(41082);
+    const Bx = 1024;
+
+    function ox(xx) {
+      return 6e4 + Math.ceil(xx / 16384 * 1e3)
+    }
+
+    function fx(xx, Ex, Hx) {
+      const rx = new FormData;
+      let vx = Ex.byteLength + Bx;
+      for (const [Bx, ox] of Object.entries(xx.fields)) rx.append(Bx, ox), vx += (0, Kx.l)(Bx) + (0, Kx.l)(ox);
+      return rx.append("file", new Blob([Ex], {
+        type: Hx
+      })), {
+        form: rx,
+        byteLength: vx
+      }
+    }
+
+    function cx(xx, Ex, Hx) {
+      return new vx.b(`Segment ${xx} failed with ${Ex}${null===Hx?"":` (${Hx})`}`, Ex, Hx)
+    }
+
+    function Tx(xx) {
+      if (xx < 200 || xx > 299) throw cx("POST", xx, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null)
+    }
+
+    function px(xx, Ex) {
+      if ((xx < 200 || xx > 299) && (!Ex || 412 !== xx)) throw cx("PUT", xx, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
+    }
+    async function hx(xx) {
+      var Ex, Hx;
+      if (xx.ok) return null;
+      let Kx;
+      try {
+        Kx = await xx.text()
+      } catch (rx) {
+        return console.warn("Session replay couldn't read storage's error answer", rx), null
+      }
+      return null !== (Ex = null === (Hx = /<Code>([^<]+)<\/Code>/.exec(Kx)) || void 0 === Hx ? void 0 : Hx[1]) && void 0 !== Ex ? Ex : null
+    }
+    class Px {
+      constructor(xx) {
+        var Ex;
+        let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        this.segmentUploadUrl = xx, this.deadline = void 0, this.relay = void 0, this.deadline = Hx.deadline, this.relay = null !== (Ex = Hx.relay) && void 0 !== Ex ? Ex : null
+      }
+      requestPutUrl(xx) {
+        return this.presign(xx)
+      }
+      requestPostTargets(xx) {
+        return this.presign(xx)
+      }
+      async presign(xx) {
+        const Ex = await fetch(this.segmentUploadUrl, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json"
+          },
+          body: JSON.stringify(xx),
+          signal: this.signal(6e4)
+        });
+        if (!Ex.ok) throw new vx.b(`Segment presign failed with ${Ex.status}`, Ex.status);
+        return await Ex.json()
+      }
+      async put(xx, Ex, Hx, rx) {
+        const vx = await this.sendThroughRelay({
+          method: "PUT",
+          url: xx,
+          ifNoneMatch: rx
+        }, Ex, Hx);
+        if (null !== vx) return void px(vx, rx);
+        const Bx = {
+            method: "PUT",
+            headers: {
+              "Content-Type": Hx,
+              ...rx ? {
+                "If-None-Match": "*"
+              } : {}
+            },
+            body: Ex,
+            signal: this.signal(ox(Ex.byteLength))
+          },
+          fx = Ex.byteLength <= Kx.e ? await Kx.i.fetch(xx, Bx, Ex.byteLength, Hx) : await fetch(xx, Bx);
+        px(fx.status, rx, await hx(fx))
+      }
+      async post(xx, Ex, Hx) {
+        const rx = await this.sendThroughRelay({
+          method: "POST",
+          url: xx.url,
+          fields: xx.fields
+        }, Ex, Hx);
+        if (null !== rx) return void Tx(rx);
+        const {
+          form: vx,
+          byteLength: Bx
+        } = fx(xx, Ex, Hx), cx = {
+          method: "POST",
+          body: vx,
+          signal: this.signal(ox(Bx))
+        }, px = Bx <= Kx.e ? await Kx.i.fetch(xx.url, cx, Bx, Hx) : await fetch(xx.url, cx);
+        Tx(px.status, await hx(px))
+      }
+      async sendThroughRelay(xx, Ex, Hx) {
+        return null === this.relay ? null : await this.relay.send(xx, Ex, Hx, this.signal(ox(Ex.byteLength)), this.deadline)
+      }
+      signal(xx) {
+        const Ex = (0, rx.z)(xx);
+        return void 0 === this.deadline ? Ex : (0, rx.n)([this.deadline, Ex])
+      }
+    }
+    class Zx {
+      async requestPutUrl(xx) {
+        return {
+          uploadUrl: "",
+          ifNoneMatch: !1
+        }
+      }
+      async requestPostTargets(xx) {
+        return {
+          targets: Array.from({
+            length: xx.parts.count
+          }, (() => ({
+            url: "",
+            fields: {}
+          }))),
+          expiresInSecs: 900
+        }
+      }
+      put() {
+        return Promise.resolve()
+      }
+      post() {
+        return Promise.resolve()
+      }
+    }
+  },
+  41028: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      d: () => Bx
+    });
+    var Kx = Hx(39733),
+      rx = Hx.n(Kx);
+
+    function vx() {
+      return rx()('(()=>{var xx={5:(xx,Ex,Hx)=>{function Kx(){return"object"===typeof process&&"object"===typeof process.versions&&"undefined"!==typeof process.versions.node}function rx(xx){return xx instanceof Uint8Array&&(!Kx()||!Buffer.isBuffer(xx))}function vx(xx){return xx instanceof ArrayBuffer}function Bx(xx){return!!Kx()&&Buffer.isBuffer(xx)}var ox=Hx(8).d,fx=Hx(17).b,cx="Argument compressed must be type of ArrayBuffer, Buffer, or Uint8Array";Ex.c=function(xx){if(!rx(xx)&&!vx(xx)&&!Bx(xx))throw new TypeError(cx);var Ex=!1,Hx=!1;rx(xx)?Ex=!0:vx(xx)&&(Hx=!0,xx=new Uint8Array(xx));var Kx,ox,Tx,px=new fx(xx),hx=px.maxCompressedLength();if(Ex?(Kx=new Uint8Array(hx),Tx=px.compressToBuffer(Kx)):Hx?(Kx=new ArrayBuffer(hx),ox=new Uint8Array(Kx),Tx=px.compressToBuffer(ox)):(Kx=Buffer.alloc(hx),Tx=px.compressToBuffer(Kx)),!Kx.slice){var Px=new Uint8Array(Array.prototype.slice.call(Kx,0,Tx));if(Ex)return Px;if(Hx)return Px.buffer;throw new Error("Not implemented")}return Kx.slice(0,Tx)}},17:(xx,Ex)=>{var Hx=new Array(15);function Kx(xx,Ex){return 506832829*xx>>>Ex}function rx(xx,Ex){return xx[Ex]+(xx[Ex+1]<<8)+(xx[Ex+2]<<16)+(xx[Ex+3]<<24)}function vx(xx,Ex,Hx){return xx[Ex]===xx[Hx]&&xx[Ex+1]===xx[Hx+1]&&xx[Ex+2]===xx[Hx+2]&&xx[Ex+3]===xx[Hx+3]}function Bx(xx,Ex,Hx,Kx,rx){return Hx<=60?(Kx[rx]=Hx-1<<2,rx+=1):Hx<256?(Kx[rx]=240,Kx[rx+1]=Hx-1,rx+=2):(Kx[rx]=244,Kx[rx+1]=Hx-1&255,Kx[rx+2]=Hx-1>>>8,rx+=3),function(xx,Ex,Hx,Kx,rx){var vx;for(vx=0;vx<rx;vx++)Hx[Kx+vx]=xx[Ex+vx]}(xx,Ex,Kx,rx,Hx),rx+Hx}function ox(xx,Ex,Hx,Kx){return Kx<12&&Hx<2048?(xx[Ex]=1+(Kx-4<<2)+(Hx>>>8<<5),xx[Ex+1]=255&Hx,Ex+2):(xx[Ex]=2+(Kx-1<<2),xx[Ex+1]=255&Hx,xx[Ex+2]=Hx>>>8,Ex+3)}function fx(xx,Ex,Hx,Kx){for(;Kx>=68;)Ex=ox(xx,Ex,Hx,64),Kx-=64;return Kx>64&&(Ex=ox(xx,Ex,Hx,60),Kx-=60),ox(xx,Ex,Hx,Kx)}function cx(xx,Ex,ox,cx,Tx){for(var px=1;1<<px<=ox&&px<=14;)px+=1;var hx=32-(px-=1);"undefined"===typeof Hx[px]&&(Hx[px]=new Uint16Array(1<<px));var Px,Zx=Hx[px];for(Px=0;Px<Zx.length;Px++)Zx[Px]=0;var jx,Yx,Sx,dx,Gx,ux,ax,Rx,tx,Ax,bx=Ex+ox,Qx=Ex,nx=Ex,wx=!0;if(ox>=15)for(jx=bx-15,Sx=Kx(rx(xx,Ex+=1),hx);wx;){ux=32,dx=Ex;do{if(Yx=Sx,ax=ux>>>5,ux+=1,dx=(Ex=dx)+ax,Ex>jx){wx=!1;break}Sx=Kx(rx(xx,dx),hx),Gx=Qx+Zx[Yx],Zx[Yx]=Ex-Qx}while(!vx(xx,Ex,Gx));if(!wx)break;Tx=Bx(xx,nx,Ex-nx,cx,Tx);do{for(Rx=Ex,tx=4;Ex+tx<bx&&xx[Ex+tx]===xx[Gx+tx];)tx+=1;if(Ex+=tx,Tx=fx(cx,Tx,Rx-Gx,tx),nx=Ex,Ex>=jx){wx=!1;break}Zx[Kx(rx(xx,Ex-1),hx)]=Ex-1-Qx,Gx=Qx+Zx[Ax=Kx(rx(xx,Ex),hx)],Zx[Ax]=Ex-Qx}while(vx(xx,Ex,Gx));if(!wx)break;Sx=Kx(rx(xx,Ex+=1),hx)}return nx<bx&&(Tx=Bx(xx,nx,bx-nx,cx,Tx)),Tx}function Tx(xx){this.array=xx}Tx.prototype.maxCompressedLength=function(){var xx=this.array.length;return 32+xx+Math.floor(xx/6)},Tx.prototype.compressToBuffer=function(xx){var Ex,Hx=this.array,Kx=Hx.length,rx=0,vx=0;for(vx=function(xx,Ex,Hx){do{Ex[Hx]=127&xx,(xx>>>=7)>0&&(Ex[Hx]+=128),Hx+=1}while(xx>0);return Hx}(Kx,xx,vx);rx<Kx;)vx=cx(Hx,rx,Ex=Math.min(Kx-rx,65536),xx,vx),rx+=Ex;return vx},Ex.b=Tx},8:(xx,Ex)=>{var Hx=[0,255,65535,16777215,4294967295];function Kx(xx,Ex,Hx,Kx,rx){var vx;for(vx=0;vx<rx;vx++)Hx[Kx+vx]=xx[Ex+vx]}function rx(xx,Ex,Hx,Kx){var rx;for(rx=0;rx<Kx;rx++)xx[Ex+rx]=xx[Ex-Hx+rx]}function vx(xx){this.array=xx,this.pos=0}vx.prototype.readUncompressedLength=function(){for(var xx,Ex,Hx=0,Kx=0;Kx<32&&this.pos<this.array.length;){if(xx=this.array[this.pos],this.pos+=1,(Ex=127&xx)<<Kx>>>Kx!==Ex)return-1;if(Hx|=Ex<<Kx,xx<128)return Hx;Kx+=7}return-1},vx.prototype.uncompressToBuffer=function(xx){for(var Ex,vx,Bx,ox,fx=this.array,cx=fx.length,Tx=this.pos,px=0;Tx<fx.length;)if(Ex=fx[Tx],Tx+=1,0===(3&Ex)){if((vx=1+(Ex>>>2))>60){if(Tx+3>=cx)return!1;Bx=vx-60,vx=1+((vx=fx[Tx]+(fx[Tx+1]<<8)+(fx[Tx+2]<<16)+(fx[Tx+3]<<24))&Hx[Bx]),Tx+=Bx}if(Tx+vx>cx)return!1;Kx(fx,Tx,xx,px,vx),Tx+=vx,px+=vx}else{switch(3&Ex){case 1:vx=4+(Ex>>>2&7),ox=fx[Tx]+(Ex>>>5<<8),Tx+=1;break;case 2:if(Tx+1>=cx)return!1;vx=1+(Ex>>>2),ox=fx[Tx]+(fx[Tx+1]<<8),Tx+=2;break;case 3:if(Tx+3>=cx)return!1;vx=1+(Ex>>>2),ox=fx[Tx]+(fx[Tx+1]<<8)+(fx[Tx+2]<<16)+(fx[Tx+3]<<24),Tx+=4}if(0===ox||ox>px)return!1;rx(xx,px,ox,vx),px+=vx}return!0},Ex.d=vx}},Ex={};var Hx=function Hx(Kx){var rx=Ex[Kx];if(void 0!==rx)return rx.exports;var vx=Ex[Kx]={exports:{}};return xx[Kx](vx,vx.exports,Hx),vx.exports}(5);function Kx(xx){const Ex=(new TextEncoder).encode(xx);return{bytes:(0,Hx.c)(Ex),inflatedBytes:Ex.byteLength}}const rx=self;self.onmessage=xx=>{const{id:Ex,text:Hx}=xx.data,vx={id:Ex,...Kx(Hx)};rx.postMessage(vx,[vx.bytes.buffer])}})();', "Worker", void 0, Hx.p + "replayDomChunk.worker.5866cc92.worker.js")
+    }
+    class Bx {
+      constructor() {
+        let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1e4;
+        this.quietMs = xx, this.worker = null, this.failure = null, this.nextId = 0, this.waiting = new Map, this.watchdog = null, this.rearmed = !1
+      }
+      pack(xx) {
+        return new Promise(((Ex, Hx) => {
+          var Kx;
+          const rx = null !== (Kx = this.worker) && void 0 !== Kx ? Kx : this.start();
+          if (null === rx) return void Hx(this.failure);
+          const vx = this.nextId++;
+          this.waiting.set(vx, {
+            resolve: Ex,
+            reject: Hx
+          });
+          const Bx = {
+            id: vx,
+            text: xx
+          };
+          rx.postMessage(Bx), this.watchdog ??= this.startWatchdog()
+        }))
+      }
+      forgetWaiting() {
+        this.waiting.clear(), this.stopWatchdog()
+      }
+      close() {
+        this.fail(new Error("page recording packer closed"))
+      }
+      start() {
+        if (null !== this.failure) return null;
+        try {
+          this.worker = new vx
+        } catch (xx) {
+          return this.broke(`didn't start: ${String(xx)}`), null
+        }
+        return this.worker.onmessage = xx => {
+          const {
+            id: Ex,
+            bytes: Hx,
+            inflatedBytes: Kx
+          } = xx.data, rx = this.waiting.get(Ex);
+          this.waiting.delete(Ex), this.stopWatchdog(), this.waiting.size > 0 && (this.watchdog = this.startWatchdog()), null === rx || void 0 === rx || rx.resolve({
+            bytes: Hx,
+            inflatedBytes: Kx
+          })
+        }, this.worker.onerror = xx => {
+          this.broke(xx.message || "it didn't load")
+        }, this.worker.onmessageerror = () => {
+          this.broke("a reply couldn't be read")
+        }, this.worker
+      }
+      startWatchdog() {
+        const xx = performance.now();
+        return setTimeout((() => {
+          if (!this.rearmed && performance.now() - xx > this.quietMs + 2e3) return this.rearmed = !0, void(this.watchdog = this.startWatchdog());
+          this.watchdog = null, this.broke(`no reply in ${this.quietMs} ms`)
+        }), this.quietMs)
+      }
+      stopWatchdog() {
+        this.rearmed = !1, null !== this.watchdog && (clearTimeout(this.watchdog), this.watchdog = null)
+      }
+      broke(xx) {
+        console.warn(`Session replay: page recording worker failed, packing on the main thread: ${xx}`), this.fail(new Error(`page recording worker failed: ${xx}`))
+      }
+      fail(xx) {
+        var Ex;
+        this.failure ??= xx, this.stopWatchdog(), null === (Ex = this.worker) || void 0 === Ex || Ex.terminate(), this.worker = null;
+        for (const {
+            reject: Hx
+          }
+          of this.waiting.values()) Hx(xx);
+        this.waiting.clear()
+      }
+    }
+  },
+  41008: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => rx
+    });
+    var Kx = Hx(41010);
+
+    function rx(xx) {
+      const Ex = (new TextEncoder).encode(xx);
+      return {
+        bytes: (0, Kx.c)(Ex),
+        inflatedBytes: Ex.byteLength
+      }
+    }
+  },
+  41036: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      d: () => vx
+    });
+    const Kx = 20;
+    let rx = Date.now() - performance.now();
+
+    function vx() {
+      const xx = performance.now(),
+        Ex = Date.now();
+      return Math.abs(Ex - (xx + rx)) > Kx && (rx = Ex - xx), xx + rx
+    }
+  },
+  41038: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => Bx
+    });
+    var Kx = Hx(41040),
+      rx = Hx(41047),
+      vx = Hx(1404);
+
+    function Bx() {
+      return {
+        segmentUploadUrl: `${vx.clientSideServerUrls.indexUrl}${Kx.l}`,
+        manifestUrl: `${vx.clientSideServerUrls.indexUrl}${Kx.g}`,
+        timeline: {
+          url: `${vx.clientSideServerUrls.indexUrl}${rx.l}`,
+          maxEvents: rx.f,
+          maxBodyBytes: rx.c
+        }
+      }
+    }
+  },
+  41054: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      e: () => rx,
+      i: () => Bx,
+      l: () => vx
+    });
+    var Kx = Hx(2065);
+    const rx = 32768;
+
+    function vx(xx) {
+      return (new TextEncoder).encode(xx).byteLength
+    }
+    const Bx = new class {
+      constructor() {
+        this.inFlightBytes = 0, this.inFlightLabels = new Map
+      }
+      async fetch(xx, Ex, Hx, rx, vx) {
+        if (this.inFlightBytes + Hx > 49152) return await fetch(xx, Ex);
+        this.inFlightBytes += Hx, this.countLabel(rx, 1), null === vx || void 0 === vx || vx(!0);
+        const Bx = () => {
+          this.inFlightBytes -= Hx, this.countLabel(rx, -1)
+        };
+        let ox;
+        try {
+          ox = await fetch(xx, {
+            ...Ex,
+            keepalive: !0
+          })
+        } catch (cx) {
+          var fx;
+          if (Bx(), null !== (fx = Ex.signal) && void 0 !== fx && fx.aborted || (0, Kx.c)()) throw cx;
+          return console.info("Session replay keepalive request failed; retrying without keepalive.", cx), null === vx || void 0 === vx || vx(!1), await fetch(xx, Ex)
+        }
+        return Bx(), ox
+      }
+      isInFlight(xx) {
+        var Ex;
+        return (null !== (Ex = this.inFlightLabels.get(xx)) && void 0 !== Ex ? Ex : 0) > 0
+      }
+      sendBeacon(xx, Ex) {
+        const Hx = vx(Ex);
+        return !(this.inFlightBytes + Hx > 57344) && this.beaconSent(navigator.sendBeacon(xx, new Blob([Ex], {
+          type: "text/plain"
+        })), Hx)
+      }
+      sendUploadBeacon(xx, Ex, Hx) {
+        return !(this.inFlightBytes + Hx > 40960) && this.beaconSent(navigator.sendBeacon(xx, Ex), Hx)
+      }
+      countLabel(xx, Ex) {
+        var Hx;
+        void 0 !== xx && this.inFlightLabels.set(xx, (null !== (Hx = this.inFlightLabels.get(xx)) && void 0 !== Hx ? Hx : 0) + Ex)
+      }
+      beaconSent(xx, Ex) {
+        return xx && (this.inFlightBytes += Ex, setTimeout((() => {
+          this.inFlightBytes -= Ex
+        }), 1e4)), xx
+      }
+    }
+  },
+  41061: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => Bx
+    });
+    var Kx = Hx(41054),
+      rx = Hx(1415);
+    const vx = 6e4;
+    async function Bx(xx, Ex) {
+      const Hx = JSON.stringify(Ex);
+      try {
+        const Ex = await Kx.i.fetch(xx, {
+          method: "POST",
+          headers: {
+            "Content-Type": "text/plain"
+          },
+          body: Hx,
+          signal: (0, rx.z)(vx)
+        }, (0, Kx.l)(Hx));
+        return await async function(xx) {
+          if (!xx.ok) return 413 === xx.status ? "refused" : "retryLater";
+          const Ex = await xx.json();
+          return "rejected" in Ex ? (console.warn(`Session replay manifest refused: ${Ex.reason}`), Ex.retryable ? "retryLater" : "refused") : "uploaded"
+        }(Ex)
+      } catch (Bx) {
+        return console.warn("Session replay manifest upload failed.", Bx), "retryLater"
+      }
+    }
+  },
+  41067: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      e: () => ox,
+      i: () => fx
+    });
+    var Kx = Hx(41054);
+    const rx = 16384,
+      vx = 100,
+      Bx = (0, Kx.l)(',"domSegments":[]');
+
+    function ox(xx, Ex) {
+      let Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : rx;
+      const {
+        domSegments: ox,
+        ...fx
+      } = xx.manifest, cx = () => ({
+        ...xx,
+        manifest: {
+          ...fx,
+          videoSegments: [],
+          telemetrySegments: [],
+          games: []
+        },
+        creatorGrants: []
+      }), Tx = (0, Kx.l)(JSON.stringify(cx())), px = [];
+      let hx = {
+          request: cx(),
+          items: []
+        },
+        Px = Tx;
+      const Zx = (xx, Ex) => {
+          var Hx;
+          return "domSegments" === Ex ? null !== (Hx = xx.manifest.domSegments) && void 0 !== Hx ? Hx : [] : "creatorGrants" === Ex ? xx.creatorGrants : xx.manifest[Ex]
+        },
+        jx = (xx, Ex, Hx) => Hx + (xx.length > 0 ? 1 : "domSegments" === Ex.list ? Bx : 0);
+      for (const rx of Ex) {
+        const xx = (0, Kx.l)(JSON.stringify(rx.value));
+        let Ex = Zx(hx.request, rx.list);
+        hx.items.length > 0 && (Px + jx(Ex, rx, xx) > Hx || Ex.length >= vx) && (px.push(hx), hx = {
+          request: cx(),
+          items: []
+        }, Px = Tx, Ex = Zx(hx.request, rx.list)), Px += jx(Ex, rx, xx), "domSegments" === rx.list && (hx.request.manifest.domSegments = Ex), Ex.push(rx.value), hx.items.push(rx)
+      }
+      return px.push(hx), px
+    }
+
+    function fx(xx) {
+      let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : rx;
+      return ox(xx, function(xx) {
+        var Ex;
+        return [...xx.creatorGrants.map((xx => ({
+          list: "creatorGrants",
+          value: xx
+        }))), ...xx.manifest.games.map((xx => ({
+          list: "games",
+          value: xx
+        }))), ...xx.manifest.videoSegments.map((xx => ({
+          list: "videoSegments",
+          value: xx
+        }))), ...xx.manifest.telemetrySegments.map((xx => ({
+          list: "telemetrySegments",
+          value: xx
+        }))), ...(null !== (Ex = xx.manifest.domSegments) && void 0 !== Ex ? Ex : []).map((xx => ({
+          list: "domSegments",
+          value: xx
+        })))]
+      }(xx), Ex).map((xx => {
+        let {
+          request: Ex
+        } = xx;
+        return Ex
+      }))
+    }
+  },
+  41082: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => Kx
+    });
+    class Kx extends Error {
+      constructor(xx, Ex) {
+        let Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        super(xx), this.status = Ex, this.storageCode = Hx
+      }
+    }
+  },
+  41047: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => rx,
+      f: () => vx,
+      g: () => Bx,
+      i: () => ox,
+      l: () => Kx
+    });
+    const Kx = "/index/replay/timeline",
+      rx = 102400,
+      vx = 100,
+      Bx = 64,
+      ox = 32768
+  },
+  41040: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => ox,
+      d: () => fx,
+      g: () => rx,
+      i: () => vx,
+      l: () => Kx,
+      n: () => Bx
+    });
+    const Kx = "/index/replay/segment-upload-url",
+      rx = "/index/replay/manifest";
+    const vx = 65536;
+
+    function Bx(xx) {
+      return {
+        count: Math.ceil(xx.segmentDurationMs / xx.partDurationMs) + 1,
+        maxBytes: Math.ceil(1.5 * xx.bitrate / 8 * (xx.partDurationMs / 1e3)) + 32768
+      }
+    }
+    const ox = 24576,
+      fx = (Math.ceil(ox / 3), 432e5)
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const xx in modules) Object.freeze(modules[xx]);

@@ -25,7 +25,7 @@
 }
 
 .BedwarsResultHeading .BedwarsResultHeadingTitle {
-  color: #ff8a80;
+  color: #f39898;
   letter-spacing: .05em;
   text-transform: uppercase
 }
@@ -86,7 +86,7 @@
 }
 
 .MatchBoardOverlay .MatchBoard.BedwarsBoard .MatchBoardMeta .BedwarsBoardMutation {
-  color: #fcd373
+  color: #ffd572
 }
 
 .MatchBoardOverlay .MatchBoard.BedwarsBoard .MatchBoardColumns {
@@ -95,15 +95,8 @@
   padding: .6rem
 }
 
-.MatchBoardOverlay .MatchBoard.BedwarsBoard .MatchBoardColumn+.MatchBoardColumn {
-  border-left: none
-}
-
 .MatchBoardOverlay .MatchBoard.BedwarsBoard .BedwarsBoardCard {
-  align-self: start;
-  background: #2b3249;
-  border: 1px solid #0f0f0f;
-  border-radius: 0
+  align-self: start
 }
 
 .MatchBoardOverlay .MatchBoard.BedwarsBoard .BedwarsBoardCard.Mine {
@@ -199,8 +192,8 @@
 }
 
 .LobbyStatusContainer .LobbyStatus .LobbyStatusRow .BedwarsLobbyTeams .LobbyPad.BedwarsLobbyPad {
-  background: linear-gradient(rgba(26, 31, 46, .3), rgba(26, 31, 46, .3)), var(--team);
-  border: 2px solid #1a1f2e;
+  background: linear-gradient(rgba(23, 29, 51, .3), rgba(23, 29, 51, .3)), var(--team);
+  border: 2px solid #171d33;
   color: #fff;
   justify-content: center;
   min-width: 2.6em;
@@ -239,7 +232,7 @@
 .BedwarsBedLostBanner {
   align-items: center;
   animation: BedwarsBannerIn .35s cubic-bezier(.2, .8, .2, 1.2) both;
-  background: linear-gradient(90deg, transparent, rgba(128, 12, 12, .9) 20%, rgba(128, 12, 12, .9) 80%, transparent);
+  background: linear-gradient(90deg, transparent, rgba(116, 25, 25, .9) 20%, rgba(116, 25, 25, .9) 80%, transparent);
   color: #fff;
   display: flex;
   flex-direction: column;
@@ -263,7 +256,7 @@
 }
 
 .BedwarsBedLostBanner .BedwarsBedLostSub {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: max(1.2rem, 12px)
 }
 
@@ -378,8 +371,8 @@
 .BedwarsTopHud .BedwarsTeamChip {
   --team: #a4a4a4;
   align-items: center;
-  background-color: color-mix(in srgb, var(--team) 62%, #1a1f2e);
-  border: 1px solid #0f0f0f;
+  background-color: color-mix(in srgb, var(--team) 62%, #171d33);
+  border: 1px solid #101010;
   box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
   color: #fff;
   display: flex;
@@ -412,11 +405,11 @@
 }
 
 .BedwarsTopHud .BedwarsTeamChip.NoBed {
-  background-color: color-mix(in srgb, var(--team) 32%, #1a1f2e)
+  background-color: color-mix(in srgb, var(--team) 32%, #171d33)
 }
 
 .BedwarsTopHud .BedwarsTeamChip.Out {
-  background-color: color-mix(in srgb, var(--team) 30%, #1a1f2e)
+  background-color: color-mix(in srgb, var(--team) 30%, #171d33)
 }
 
 .BedwarsTopHud .BedwarsTeamChip.Flash {
@@ -448,7 +441,7 @@
   font-variant-numeric: tabular-nums;
   font-weight: 900;
   line-height: 1;
-  text-shadow: -1px -1px 0 #1a1f2e, -1px 0 0 #1a1f2e, -1px 1px 0 #1a1f2e, 0 -1px 0 #1a1f2e, 0 0 0 #1a1f2e, 0 1px 0 #1a1f2e, 1px -1px 0 #1a1f2e, 1px 0 0 #1a1f2e, 1px 1px 0 #1a1f2e
+  text-shadow: -1px -1px 0 #171d33, -1px 0 0 #171d33, -1px 1px 0 #171d33, 0 -1px 0 #171d33, 0 0 0 #171d33, 0 1px 0 #171d33, 1px -1px 0 #171d33, 1px 0 0 #171d33, 1px 1px 0 #171d33
 }
 
 .BedwarsTopHud .BedwarsTeamChip .BedwarsTeamChipCount .svg-inline--fa,
@@ -458,7 +451,7 @@
 
 .BedwarsTopHud .BedwarsTeamChip .BedwarsTeamChipCount .svg-inline--fa path:only-of-type,
 .BedwarsTopHud .BedwarsTeamChip .BedwarsTeamChipCount.svg-inline--fa path:only-of-type {
-  stroke: #1a1f2e;
+  stroke: #171d33;
   vector-effect: non-scaling-stroke;
   stroke-width: 2px;
   stroke-linejoin: round
@@ -485,7 +478,7 @@
 .BedwarsTopHud .BedwarsTeamChip .BedwarsTeamChipX {
   color: color-mix(in srgb, var(--team) 55%, #fff);
   font-size: max(2rem, 18px);
-  text-shadow: -1px -1px 0 #1a1f2e, -1px 0 0 #1a1f2e, -1px 1px 0 #1a1f2e, 0 -1px 0 #1a1f2e, 0 0 0 #1a1f2e, 0 1px 0 #1a1f2e, 1px -1px 0 #1a1f2e, 1px 0 0 #1a1f2e, 1px 1px 0 #1a1f2e
+  text-shadow: -1px -1px 0 #171d33, -1px 0 0 #171d33, -1px 1px 0 #171d33, 0 -1px 0 #171d33, 0 0 0 #171d33, 0 1px 0 #171d33, 1px -1px 0 #171d33, 1px 0 0 #171d33, 1px 1px 0 #171d33
 }
 
 .BedwarsTopHud .BedwarsTeamChip .BedwarsTeamChipX .svg-inline--fa,
@@ -495,7 +488,7 @@
 
 .BedwarsTopHud .BedwarsTeamChip .BedwarsTeamChipX .svg-inline--fa path:only-of-type,
 .BedwarsTopHud .BedwarsTeamChip .BedwarsTeamChipX.svg-inline--fa path:only-of-type {
-  stroke: #1a1f2e;
+  stroke: #171d33;
   vector-effect: non-scaling-stroke;
   stroke-width: 2px;
   stroke-linejoin: round
@@ -523,7 +516,7 @@
 }
 
 .BedwarsTopHud .BedwarsTeamChip .BedwarsTeamChipPips i {
-  background-color: rgba(26, 31, 46, .6);
+  background-color: rgba(23, 29, 51, .6);
   flex: 1 1;
   height: max(.3rem, 3px)
 }
@@ -547,7 +540,7 @@
 .BedwarsTopHud .BedwarsTeamChip .BedwarsYouTag {
   background-color: #fff;
   bottom: 0;
-  color: #1a1f2e;
+  color: #171d33;
   font-size: max(.65rem, 8px);
   font-weight: 900;
   left: 50%;
@@ -574,10 +567,6 @@
 
 .BedwarsTopHud .BedwarsPhaseChip {
   align-items: center;
-  background-color: rgba(38, 52, 93, .85);
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
-  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
   color: #fff;
   display: flex;
   font-size: max(1.35rem, 13px);
@@ -639,11 +628,11 @@
 }
 
 .BedwarsTopHud .BedwarsPhaseChip.Red {
-  background-color: rgba(128, 12, 12, .9)
+  --boxBackground: rgba(116, 25, 25, .9)
 }
 
 .BedwarsTopHud .BedwarsPhaseChip.Red .BedwarsPhaseIcon {
-  color: #ff8a80
+  color: #f39898
 }
 
 .BedwarsTopHud .BedwarsPhaseChip.Pulse {
@@ -666,8 +655,8 @@
   --accent: #3fd2f2;
   align-items: center;
   animation: BedwarsToastIn .3s cubic-bezier(.2, .8, .2, 1.2) both;
-  background-color: rgba(38, 52, 93, .85);
-  border: 1px solid #0f0f0f;
+  background-color: rgba(40, 51, 90, .85);
+  border: 1px solid #101010;
   box-shadow: inset 0 calc(max(.25rem, 2px)*-1) 0 var(--accent), .2rem .25rem 0 rgba(0, 0, 0, .32);
   color: #fff;
   display: flex;
@@ -687,7 +676,7 @@
 }
 
 .BedwarsTopHud .BedwarsToast.Red {
-  --accent: #e34f4f
+  --accent: #e94646
 }
 
 .BedwarsTopHud .BedwarsToast .BedwarsToastIcon {
@@ -704,7 +693,7 @@
 }
 
 .BedwarsTopHud .BedwarsToast .BedwarsToastSub {
-  color: #cfcfcf
+  color: #d2d2d2
 }
 
 @media(pointer:coarse)and (orientation:landscape)and (max-height:500px) {
@@ -770,10 +759,6 @@
 
 .BedwarsWallet .BedwarsWalletChip {
   align-items: center;
-  background-color: rgba(38, 52, 93, .85);
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
-  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
   display: flex;
   gap: .3rem;
   height: 2.5rem;
@@ -786,7 +771,7 @@
 }
 
 .BedwarsWallet .BedwarsWalletChip.Zero .BedwarsWalletAmount {
-  color: #838383
+  color: #949494
 }
 
 .BedwarsWallet .BedwarsWalletChip .BedwarsWalletIcon {
@@ -883,9 +868,6 @@ body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillW
 }
 
 .BedwarsDeathCard.MatchDeathCard .BedwarsDeathResult {
-  background: #303a59;
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
   padding: .4rem .9rem
 }
 
@@ -922,9 +904,6 @@ body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillW
 
 .BedwarsDeathCard.MatchDeathCard .BedwarsDeathLife .BedwarsDeathChip {
   align-items: center;
-  background: #3c4b68;
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
   display: flex;
   flex: 1 1 auto;
   font-size: 1.1rem;
@@ -939,12 +918,12 @@ body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillW
 }
 
 .BedwarsDeathCard.MatchDeathCard .BedwarsDeathLife .BedwarsDeathChip.Bad {
-  color: #ff8a80
+  color: #f39898
 }
 
 .BedwarsDeathCard.MatchDeathCard .BedwarsDeathLife .BedwarsDeathChip s,
 .BedwarsDeathCard.MatchDeathCard .BedwarsDeathLife .BedwarsDeathChip.Dim {
-  color: #cfcfcf
+  color: #d2d2d2
 }
 
 .BedwarsDeathCard.MatchDeathCard .BedwarsDeathStatus {
@@ -970,11 +949,36 @@ body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillW
   gap: 1.5rem
 }
 
+@media(min-width:925.01px) {
+  .BedwarsEliminated {
+    --oldPanel: calc(var(--bwCardWidth, 0px) + 3.5rem + max(16rem, 150px));
+    --room300: calc(600px + 4rem);
+    --room250: calc(500px + 4rem);
+    max-width: max(100vw - var(--room300) - 3rem - 8px, min(100vw - var(--room250) - 3rem - 8px, clamp(0px, (var(--oldPanel) + var(--room300) - 100vw)*1000, 100vw)), clamp(0px, (var(--oldPanel) + var(--room250) - 100vw)*1000, 100vw));
+    min-width: calc(var(--bwCardWidth, 0px) + 1.5rem + max(16rem, 150px))
+  }
+
+  .BedwarsEliminated .BedwarsEliminatedCard {
+    flex-shrink: 0;
+    min-width: max-content
+  }
+
+  .BedwarsEliminated .BedwarsEliminatedActions .RespawnPageButton .ButtonBody {
+    line-height: 1.15
+  }
+
+  .BedwarsEliminated.BedwarsEliminatedWrapped .BedwarsEliminatedActions .RespawnPageButtonsVertical {
+    gap: .75rem !important
+  }
+
+  .BedwarsEliminated.BedwarsEliminatedWrapped .BedwarsEliminatedActions .RespawnPageButton .ButtonBody {
+    line-height: 1.05;
+    padding-block: .35rem !important
+  }
+}
+
 .BedwarsEliminated .BedwarsEliminatedCard {
   align-items: center;
-  background: #303a59;
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
   display: flex;
   flex-direction: column;
   gap: .8rem;
@@ -983,7 +987,7 @@ body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillW
 
 .BedwarsEliminated .BedwarsEliminatedTitle {
   align-items: center;
-  color: #ff8a80;
+  color: #f39898;
   display: flex;
   font-size: 2.6rem;
   gap: .6rem;
@@ -1000,7 +1004,7 @@ body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillW
 }
 
 .BedwarsEliminated .BedwarsEliminatedPlace span {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: 1.1rem
 }
 
@@ -1012,7 +1016,6 @@ body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillW
 }
 
 .BedwarsEliminated .BedwarsEliminatedStats .MatchStat {
-  background: #3c4b68;
   min-width: 6.5rem;
   padding: .4rem .6rem
 }
@@ -1024,7 +1027,30 @@ body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillW
 .BedwarsEliminated .BedwarsEliminatedActions {
   display: flex;
   flex-direction: column;
-  width: 16rem
+  max-width: 45vw;
+  min-width: 16rem
+}
+
+.BedwarsEliminated .BedwarsEliminatedActions .RespawnPageButton .ButtonBody {
+  text-wrap: balance;
+  overflow: visible;
+  overflow-wrap: anywhere;
+  white-space: normal
+}
+
+.BedwarsEliminated .BedwarsEliminatedActions .RespawnActionLabel {
+  align-items: center;
+  display: inline-grid
+}
+
+.BedwarsEliminated .BedwarsEliminatedActions .RespawnActionLabel:after,
+.BedwarsEliminated .BedwarsEliminatedActions .RespawnActionLabel>span {
+  grid-area: 1/1
+}
+
+.BedwarsEliminated .BedwarsEliminatedActions .RespawnActionLabel:after {
+  content: attr(data-fit);
+  visibility: hidden
 }
 
 @media(orientation:landscape)and (max-height:500px) {
@@ -1063,7 +1089,7 @@ body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillW
   }
 
   .BedwarsEliminated .BedwarsEliminatedActions {
-    width: max(16rem, 150px)
+    min-width: max(16rem, 150px)
   }
 }
 
@@ -1074,15 +1100,14 @@ body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillW
   }
 
   .BedwarsEliminated .BedwarsEliminatedActions {
+    contain: inline-size;
+    max-width: none;
     width: 100%
   }
 }
 
 .MatchReplayCard {
   align-items: center;
-  background-color: rgba(38, 52, 93, .85);
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
   color: #fff;
   display: flex;
   gap: .75rem;
@@ -1097,7 +1122,7 @@ body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillW
 }
 
 .MatchReplayCard .MatchReplayCardText .MatchReplayCardTitle {
-  color: #fcd373;
+  color: #ffce5b;
   font-size: 1.5rem;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -1105,27 +1130,25 @@ body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillW
 }
 
 .MatchReplayCard .MatchReplayCardText .MatchReplayCardPlay {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: 1.3rem
 }
 
-.MatchReplayCard .MatchReplayCardClose,
+.MatchReplayCard .MatchReplayCardClose {
+  margin: -.4rem -.6rem -.4rem 0
+}
+
 .MatchReplayCard .MatchReplayCardWatch {
-  flex-shrink: 0
+  flex-shrink: 0;
+  font-size: 1.7rem
 }
 
 @media(pointer:coarse) {
-
-  .MatchReplayCard .MatchReplayCardClose,
   .MatchReplayCard .MatchReplayCardWatch {
     box-sizing: border-box;
     min-height: 44px;
     min-width: 44px
   }
-}
-
-.MatchReplayCard .MatchReplayCardWatch {
-  font-size: 1.7rem
 }
 
 .MatchReplayCard .MatchReplayCardWatch .ButtonBody {
@@ -1176,7 +1199,7 @@ body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillW
 }
 
 .MatchReplayMenuRow {
-  background-color: #22283b;
+  background-color: #1d2540;
   box-sizing: border-box;
   display: flex;
   flex-shrink: 0;
@@ -1295,7 +1318,7 @@ body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillW
 
 .BedwarsResultsScreen {
   animation: fadeIn .25s ease-out both;
-  background: rgba(26, 31, 46, .6);
+  background: rgba(23, 29, 51, .6);
   box-sizing: border-box;
   padding: max(var(--notchTop), 1rem) max(var(--notchRight), 1rem) max(var(--notchBottom), 1rem) max(var(--notchLeft), 1rem)
 }
@@ -1311,7 +1334,7 @@ body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillW
 }
 
 .BedwarsResultsScreen .BedwarsResults.Lost {
-  --result: #f2f2f2
+  --result: #f6f6f6
 }
 
 .BedwarsResultsScreen .BedwarsResultsTop {
@@ -1337,10 +1360,7 @@ body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillW
 
 .BedwarsResultsScreen .BedwarsResultsMvp {
   align-items: center;
-  background: #303a59;
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
-  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
+  border-top: .3rem solid #ffb914;
   box-sizing: border-box;
   display: flex;
   flex-direction: column;
@@ -1384,7 +1404,7 @@ body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillW
 }
 
 .BedwarsResultsScreen .BedwarsResultsMvp .BedwarsResultsMvpStats {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .9rem
 }
 
@@ -1396,7 +1416,6 @@ body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillW
 }
 
 .BedwarsResultsScreen .BedwarsResultsYou .MatchStat {
-  background: rgba(38, 52, 93, .85);
   flex: 1 1;
   justify-content: center
 }
@@ -1413,7 +1432,7 @@ body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillW
   margin: 0;
   overflow-y: auto;
   padding: 0;
-  scrollbar-color: #3c4b68 #22283b;
+  scrollbar-color: #3c4b68 #1d2540;
   scrollbar-width: thin;
   width: 11rem
 }
@@ -1424,7 +1443,7 @@ body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillW
 }
 
 .BedwarsResultsScreen .BedwarsResultsPlaces::-webkit-scrollbar-track {
-  background-color: #22283b
+  background-color: #1d2540
 }
 
 .BedwarsResultsScreen .BedwarsResultsPlaces::-webkit-scrollbar-thumb {
@@ -1434,7 +1453,7 @@ body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillW
 
 .BedwarsResultsScreen .BedwarsResultsPlaces .BedwarsResultsPlace {
   align-items: center;
-  background: rgba(38, 52, 93, .85);
+  background: rgba(40, 51, 90, .85);
   box-shadow: inset .3rem 0 0 var(--team);
   display: flex;
   flex: none;
@@ -1449,7 +1468,7 @@ body.BedwarsUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillW
 }
 
 .BedwarsResultsScreen .BedwarsResultsPlaces .BedwarsResultsPlace .BedwarsResultsPlaceNumber {
-  color: #cfcfcf;
+  color: #d2d2d2;
   text-align: right;
   width: 1.8em
 }

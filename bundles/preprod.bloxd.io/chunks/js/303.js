@@ -1,88 +1,78 @@
 export const id = 303;
 export const ids = [303];
 export const modules = {
-  41864: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => Sr,
-      installListedShaderPack: () => nr
+  41309: (xx, Ex, Hx) => {
+    Hx.r(Ex), Hx.d(Ex, {
+      playDocsSound: () => fx
     });
-    var mr = or(8783),
-      xr = or(5211),
-      Vr = or(1343),
-      Zr = or(8823),
-      dr = or(5205),
-      Rr = or(5199),
-      gr = or(8866),
-      Xr = or(8858);
-    async function nr(rr) {
-      const Wr = await (0, Zr.loadPageShaderPackCompiler)();
-      if (null === Wr) return {
-        kind: "failed",
-        reason: "compiler"
-      };
-      const or = await Sr(rr, Wr);
-      return "failed" === or.kind ? or : await (0, gr.saveShaderPack)(or.stored, Wr) ? ((0, Rr.e)(), or) : {
-        kind: "failed",
-        reason: "save"
+    var Kx = Hx(7234),
+      rx = Hx(12032),
+      vx = Hx(1404),
+      Bx = Hx(12026);
+    const ox = new Map;
+
+    function fx(xx, Ex, Hx, fx, cx) {
+      let Tx, px = 0;
+      if (Ex) Tx = new Kx.Howl({
+        src: [`${vx.clientSideServerUrls.staticUrl}/sounds/music/${xx}.mp3`],
+        html5: !0,
+        volume: Hx
+      });
+      else {
+        const Ex = (0, rx.s)(xx);
+        px = Ex.ms / 1e3, Tx = ox.get(xx), Tx || (Tx = new Kx.Howl({
+          src: [...Ex.src],
+          volume: 1
+        }), ox.set(xx, Tx))
       }
-    }
-    async function Sr(rr, Wr) {
-      const or = await async function(rr) {
-        let {
-          packId: Wr,
-          sourceHash: or
-        } = rr;
-        try {
-          const rr = await fetch(`${Vr.clientSideServerUrls.s3Url}/${(0,mr.N)(Wr,or)}`, {
-            headers: {
-              Accept: "application/json"
-            }
-          });
-          if (!rr.ok) return console.error(`Failed to download shader pack ${Wr} (${rr.status})`), null;
-          const xr = await rr.json();
-          return "object" !== typeof xr || null === xr ? (console.error(`Shader pack ${Wr}'s source isn't an object`), null) : xr
-        } catch (xr) {
-          return console.error(`Failed to download shader pack ${Wr}`, xr), null
+      const hx = Ex ? Tx.play() : Tx.play(Bx.d);
+      Tx.volume(Hx, hx), fx > 0 && Tx.seek(fx, hx);
+      const Px = () => {
+        const xx = Tx.duration();
+        return Ex || xx > 0 ? xx : px
+      };
+      let Zx = !1;
+      const jx = xx => {
+          Zx || (Zx = !0, Tx.off("play", Yx, hx), Tx.off("end", Sx, hx), Tx.off("loaderror", Gx), Tx.off("playerror", dx, hx), Ex && Tx.unload(), cx.onEnd(xx))
+        },
+        Yx = () => {
+          cx.onPlay(Px())
+        },
+        Sx = () => {
+          jx(!1)
+        },
+        dx = (Ex, Hx) => {
+          console.error(`Could not play docs sound ${xx}`, Hx), jx(!0)
+        },
+        Gx = (Hx, Kx) => {
+          Ex || ox.get(xx) !== Tx || (ox.delete(xx), Tx.unload()), dx(Hx, Kx)
+        };
+      return Tx.on("play", Yx, hx), Tx.once("end", Sx, hx), Tx.once("loaderror", Gx), Tx.once("playerror", dx, hx), {
+        pause: () => {
+          Tx.pause(hx)
+        },
+        resume: () => {
+          Tx.play(hx)
+        },
+        seek: xx => {
+          const Ex = Px(),
+            Hx = Math.max(xx, 0);
+          Tx.seek(Ex > 0 ? Math.min(Hx, Ex) : Hx, hx)
+        },
+        kG: () => {
+          const xx = Tx.seek(hx);
+          return "number" === typeof xx ? Math.max(0, xx) : 0
+        },
+        getDuration: Px,
+        setVolume: xx => {
+          Tx.volume(xx, hx)
+        },
+        stop: () => {
+          Zx || (Tx.stop(hx), jx(!1))
         }
-      }(rr);
-      if (null === or) return {
-        kind: "failed",
-        reason: "download"
-      };
-      const {
-        apiVersion: Zr,
-        keepCircleShadows: Rr
-      } = or;
-      if (!(0, dr.j)(Zr)) return {
-        kind: "failed",
-        reason: "apiVersion"
-      };
-      const nr = (0, xr.p)(or.files);
-      if ("string" === typeof nr) return console.error(`A listed shader pack breaks the pack rules: ${nr}`), {
-        kind: "failed",
-        reason: "invalid"
-      };
-      const Sr = await (0, Xr.g)(Wr, nr, !1);
-      if (!1 === (null === Sr || void 0 === Sr ? void 0 : Sr.ok)) return {
-        kind: "failed",
-        reason: "errors"
-      };
-      const Er = {
-        manifest: (0, mr.p)(rr, {
-          apiVersion: Zr,
-          keepCircleShadows: Rr
-        }),
-        files: nr
-      };
-      return {
-        kind: "loaded",
-        stored: (0, gr.toStoredShaderPack)(Er, Sr, {
-          packId: rr.packId,
-          sourceHash: rr.sourceHash
-        })
       }
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const xx in modules) Object.freeze(modules[xx]);

@@ -2,10 +2,10 @@
  "context": {
   "module": "bloxd_wasm_anim_bg",
   "environment": "preprod.bloxd.io",
-  "build": "u5xdw.1043d2f9",
-  "url": "https://preprod.bloxd.io/static/media/bloxd_wasm_anim_bg.67c39e448b0868a1ed20.wasm",
-  "sha256": "80ed336a09d71f06d680fd19a0c6f42a14c9ed7b4654129372c3ceaebe1db57f",
-  "analyzed_at": "2026-12-11T01:35:04+09:00",
+  "build": "bvbs3a.145410a6",
+  "url": "https://preprod.bloxd.io/static/media/bloxd_wasm_anim_bg.5511cf2b02d18adf972f.wasm",
+  "sha256": "cdc5cd89112831feb345af2ac1036772afda83fef0c2a512a84a7f466bd4942e",
+  "analyzed_at": "2026-12-12T01:22:35+09:00",
   "referenced_by": "bloxd-wasm-anim.js"
  },
  "facts": {
@@ -139,36 +139,36 @@
   },
   "imports": [
    {
-    "module": "asAx",
-    "name": "DhgP",
+    "module": "ewht",
+    "name": "vt0l",
     "kind": "func",
     "index": 0,
     "type": "(i32 i32) -> ()"
    },
    {
-    "module": "asAx",
-    "name": "hwTo",
+    "module": "ewht",
+    "name": "Kbpk",
     "kind": "func",
     "index": 1,
     "type": "(i32) -> ()"
    },
    {
-    "module": "asAx",
-    "name": "DdHF",
+    "module": "ewht",
+    "name": "xhOr",
     "kind": "func",
     "index": 2,
     "type": "(i32 i32) -> ()"
    },
    {
-    "module": "asAx",
-    "name": "GNXg",
+    "module": "ewht",
+    "name": "ULBg",
     "kind": "func",
     "index": 3,
     "type": "(i32 i32) -> (i32)"
    },
    {
-    "module": "asAx",
-    "name": "sI66",
+    "module": "ewht",
+    "name": "u49D",
     "kind": "func",
     "index": 4,
     "type": "(i32 i32) -> ()"
@@ -176,28 +176,16 @@
   ],
   "exports": [
    {
-    "name": "YAzk",
+    "name": "zFqh",
     "kind": "func",
-    "index": 261,
-    "type": "() -> ()"
+    "index": 222,
+    "type": "(i32 i32) -> (i32)"
    },
    {
-    "name": "JmjB",
-    "kind": "global",
-    "index": 1,
-    "type": ""
-   },
-   {
-    "name": "ELyD",
+    "name": "QKoK",
     "kind": "func",
-    "index": 213,
-    "type": "(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32 i32 i32)"
-   },
-   {
-    "name": "TgLF",
-    "kind": "func",
-    "index": 237,
-    "type": "(i32 i32 i32) -> ()"
+    "index": 228,
+    "type": "(i32 i32 i32) -> (i32 i32)"
    },
    {
     "name": "memory",
@@ -206,34 +194,46 @@
     "type": ""
    },
    {
-    "name": "Qzjh",
-    "kind": "func",
-    "index": 223,
-    "type": "(i32 i32 i32 i32) -> (i32)"
-   },
-   {
-    "name": "oLzM",
+    "name": "vMuB",
     "kind": "global",
     "index": 2,
     "type": ""
    },
    {
-    "name": "cVme",
+    "name": "sQuC",
     "kind": "func",
-    "index": 228,
-    "type": "(i32 i32 i32) -> (i32 i32)"
+    "index": 237,
+    "type": "(i32 i32 i32) -> ()"
    },
    {
-    "name": "oYQq",
+    "name": "Xv7J",
     "kind": "func",
-    "index": 222,
-    "type": "(i32 i32) -> (i32)"
+    "index": 213,
+    "type": "(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32 i32 i32)"
    },
    {
-    "name": "Mkj4",
+    "name": "Qys6",
+    "kind": "func",
+    "index": 223,
+    "type": "(i32 i32 i32 i32) -> (i32)"
+   },
+   {
+    "name": "kt7Q",
     "kind": "func",
     "index": 261,
     "type": "() -> ()"
+   },
+   {
+    "name": "ac1B",
+    "kind": "func",
+    "index": 261,
+    "type": "() -> ()"
+   },
+   {
+    "name": "uzfM",
+    "kind": "global",
+    "index": 1,
+    "type": ""
    }
   ],
   "globals": [
@@ -1223,7 +1223,7 @@
      "bytes": 23
     }
    ],
-   "module_name": "cc8913f549d2371a.821",
+   "module_name": "cba8d20350ea92a2.821",
    "producers": {}
   },
   "strings": [
@@ -1473,15 +1473,6 @@
  },
  "history": [
   {
-   "build": "u1vbvt.471173eb",
-   "at": "2026-12-01T00:53:10+09:00",
-   "size": 415630,
-   "sha256": "18e11094c7065d58",
-   "functions": 258,
-   "exports": 10,
-   "imports": 5
-  },
-  {
    "build": "pvr3rl.a3e107be",
    "at": "2026-12-02T00:22:27+09:00",
    "size": 415630,
@@ -1576,6 +1567,15 @@
    "at": "2026-12-11T01:35:04+09:00",
    "size": 429190,
    "sha256": "80ed336a09d71f06",
+   "functions": 258,
+   "exports": 10,
+   "imports": 5
+  },
+  {
+   "build": "bvbs3a.145410a6",
+   "at": "2026-12-12T01:22:35+09:00",
+   "size": 429190,
+   "sha256": "cdc5cd89112831fe",
    "functions": 258,
    "exports": 10,
    "imports": 5

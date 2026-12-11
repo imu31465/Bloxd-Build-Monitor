@@ -1,262 +1,331 @@
 export const id = 263;
-export const ids = [260, 263];
+export const ids = [263];
 export const modules = {
-  52854: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      GameAchievementsPanel: () => wr,
-      default: () => fr
+  66742: (xx, Ex, Hx) => {
+    Hx.r(Ex), Hx.d(Ex, {
+      MobPreview: () => px
     });
-    or(39999);
-    var mr = or(68),
-      xr = or(1247),
-      Vr = or.n(xr),
-      Zr = or(1224),
-      dr = or(40019),
-      Rr = or(42329),
-      gr = or(1329),
-      Xr = or(42320),
-      nr = or(1733),
-      Sr = or(1644),
-      Er = or(42345),
-      Br = or(42388),
-      Nr = (or(42408), or(4129)),
-      Ur = or(40013),
-      zr = or(42374),
-      Dr = or(42381),
-      pr = or(42397),
-      Kr = or(40026),
-      Lr = or(1425);
+    var Kx = Hx(76),
+      rx = Hx(1311),
+      vx = Hx.n(rx),
+      Bx = Hx(40418),
+      ox = Hx(37555),
+      fx = Hx(40395),
+      cx = Hx(1482);
 
-    function lr(rr) {
-      let {
-        view: Wr,
-        className: or
-      } = rr;
-      const {
-        t: mr
-      } = (0, gr.v)(), xr = (0, Kr.m)(mr, Wr);
-      return null !== xr && (0, Lr.jsx)("span", {
-        className: Vr()("AchievementProgressNote", or),
-        title: mr("achievements:progressLimitDetail"),
-        children: xr
-      })
+    function Tx(xx) {
+      return ox.k.openMob(xx)
     }
-    var Qr = or(42362);
-
-    function Fr(rr) {
+    const px = (0, Kx.memo)((function(xx) {
       let {
-        view: Wr,
-        context: or
-      } = rr;
-      const {
-        t: mr,
-        selectedLanguage: xr
-      } = (0, gr.v)(), Zr = null === Wr.unlockedAt, dr = (0, Kr.h)(mr, Wr), Rr = Zr || Wr.toClaim ? (0, Kr.P)(mr, xr.code, Wr.xp) : null, Xr = or.rarities.get(Wr.key), nr = (0, Dr.j)(mr, xr.code, Wr, Date.now()), Er = null === or.claims && Wr.scope !== Nr.lb ? mr("achievements:claimIn", {
-        game: (0, Kr.r)(mr, Wr.scope)
-      }) : mr("achievements:toClaimTag");
-      return (0, Lr.jsxs)("div", {
-        className: Vr()("AchievementRow", (0, zr.d)(Wr.difficulty), {
-          Locked: Zr
-        }),
-        children: [(0, Lr.jsx)(Ur.c, {
-          className: "AchievementRowIcon",
-          scope: Wr.scope,
-          id: Wr.id,
-          locked: Zr,
-          hidden: Wr.hidden
-        }), (0, Lr.jsxs)("div", {
-          className: "AchievementRowBody",
-          children: [(0, Lr.jsxs)("div", {
-            className: "AchievementRowHeading",
-            children: [(0, Lr.jsxs)("span", {
-              className: "AchievementRowTitle",
-              children: [(0, Kr.B)(mr, Wr), Wr.tier && (0, Lr.jsx)("span", {
-                className: "AchievementRowTier",
-                title: (0, Kr.u)(mr, Wr.tier),
-                children: `${(0,Qr.D)(Wr.tier.index)}/${(0,Qr.D)(Wr.tier.count)}`
-              })]
-            }), null !== Rr && (0, Lr.jsx)("span", {
-              className: "AchievementRowXp",
-              children: Rr
-            }), (0, Lr.jsx)(zr.c, {
-              difficulty: Wr.difficulty
-            })]
-          }), dr && (0, Lr.jsx)("span", {
-            className: "AchievementRowDescription",
-            children: dr
-          }), (0, Lr.jsx)(lr, {
-            view: Wr
-          }), (0, Lr.jsxs)("div", {
-            className: "AchievementRowMeta",
-            children: [Wr.progress && (0, Lr.jsx)(Br.b, {
-              value: Wr.progress.value,
-              target: Wr.progress.target
-            }), !Zr && (0, Lr.jsx)("span", {
-              children: mr("achievements:unlockedOn", {
-                date: (0, Kr.d)(xr.code, Wr.unlockedAt)
-              })
-            }), Wr.toClaim && (0, Lr.jsx)("span", {
-              className: "AchievementRowToClaim",
-              children: Er
-            }), null !== nr && (0, Lr.jsx)("span", {
-              children: nr
-            }), Xr && (0, Lr.jsx)(pr.e, {
-              rarity: Xr
-            }), null !== Wr.companion && (0, Lr.jsxs)("span", {
-              className: "AchievementRowCompanion",
-              children: [(0, Lr.jsx)(Sr.e, {
-                name: "user-group"
-              }), mr("achievements:earnedWith", {
-                name: Wr.companion
-              })]
-            })]
-          })]
-        })]
+        mobType: Ex,
+        variation: Hx = null,
+        animation: rx = fx.g,
+        className: ox
+      } = xx;
+      const px = (0, Kx.useRef)(null),
+        hx = (0, Kx.useMemo)((() => ({
+          mobType: Ex,
+          variation: Hx,
+          animation: rx
+        })), [Ex, Hx, rx]);
+      return (0, Bx.c)(px, Tx, hx), (0, cx.jsx)("div", {
+        className: vx()("MobPreview", ox),
+        ref: px
       })
-    }
+    }))
+  },
+  40418: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => vx
+    });
+    var Kx = Hx(76),
+      rx = Hx(5231);
 
-    function ar(rr) {
-      let {
-        secrets: Wr
-      } = rr;
-      const {
-        t: or,
-        selectedLanguage: mr
-      } = (0, gr.v)();
-      return (0, Lr.jsxs)("div", {
-        className: "AchievementRow Locked AchievementSecretsRow",
-        children: [(0, Lr.jsx)(Ur.c, {
-          className: "AchievementRowIcon",
-          scope: Wr[0].scope,
-          id: Wr[0].id,
-          locked: !0,
-          hidden: !0
-        }), (0, Lr.jsxs)("div", {
-          className: "AchievementRowBody",
-          children: [(0, Lr.jsx)("span", {
-            className: "AchievementRowTitle",
-            children: 1 === Wr.length ? or("achievements:secretCountOne") : or("achievements:secretCountMany", {
-              count: Wr.length.toLocaleString(mr.code)
-            })
-          }), (0, Qr.q)(Wr).map((rr => {
-            let [Wr, xr] = rr;
-            return (0, Lr.jsx)("span", {
-              className: "AchievementRowDescription",
-              children: 1 === xr ? or("achievements:secretHint", {
-                hint: Wr
-              }) : or("achievements:secretHintShared", {
-                hint: Wr,
-                count: xr.toLocaleString(mr.code)
-              })
-            }, Wr)
-          }))]
-        })]
-      })
-    }
-    var Cr = or(40036);
-    const Ar = 6;
-
-    function fr(rr) {
-      var Wr;
-      let {
-        gameNameWithVariation: or,
-        inEventPanel: mr
-      } = rr;
-      const xr = function(rr) {
-          var Wr;
-          return null !== (Wr = dr.h.getAchievementSetsForGame((0, Zr.f)(rr, !0))[0]) && void 0 !== Wr ? Wr : null
-        }(or),
-        Vr = (0, Cr.h)(xr && {
-          achScope: xr.scope
-        }),
-        gr = "loaded" === Vr.status ? Vr.response : null;
-      return xr && null !== (null === gr || void 0 === gr ? void 0 : gr.achView) && (0, Rr.f)(null !== (Wr = null === gr || void 0 === gr ? void 0 : gr.achReleasedScopes) && void 0 !== Wr ? Wr : Rr.c.releasedSets, xr.scope) ? (0, Lr.jsx)(wr, {
-        set: xr,
-        response: gr,
-        inEventPanel: mr
-      }) : null
-    }
-
-    function wr(rr) {
-      let {
-        set: Wr,
-        response: or,
-        inEventPanel: xr
-      } = rr;
-      const {
-        t: Zr,
-        selectedLanguage: dr
-      } = (0, gr.v)(), [Nr, Ur] = (0, mr.useState)(!1), zr = (0, mr.useMemo)((() => function(rr) {
-        var Wr, or, mr, xr, Vr, Zr, dr, gr;
-        return (0, Xr.e)({
-          hasRecord: null !== rr,
-          releasedScopes: null !== (Wr = null === rr || void 0 === rr ? void 0 : rr.achReleasedScopes) && void 0 !== Wr ? Wr : Rr.c.releasedSets,
-          scopes: [],
-          rewardScopes: [],
-          unlocks: null !== (or = null === rr || void 0 === rr || null === (mr = rr.achOwnSet) || void 0 === mr ? void 0 : mr.achUnlocks) && void 0 !== or ? or : {},
-          claims: null !== (xr = null === rr || void 0 === rr || null === (Vr = rr.achOwnSet) || void 0 === Vr ? void 0 : Vr.achClaims) && void 0 !== xr ? xr : {},
-          counters: null !== (Zr = null === rr || void 0 === rr || null === (dr = rr.achOwnSet) || void 0 === dr ? void 0 : dr.achCounters) && void 0 !== Zr ? Zr : {},
-          showcase: null !== (gr = null === rr || void 0 === rr ? void 0 : rr.achView.achShowcase) && void 0 !== gr ? gr : [],
-          creatorGames: [],
-          creatorSet: null,
-          companions: {}
-        })
-      }(or)), [or]), Dr = (0, Qr.t)(zr, Wr), pr = Dr.filter((rr => !rr.hidden)), Kr = Dr.filter((rr => rr.hidden)), lr = (0, Qr.z)(zr, Wr), Cr = {
-        claims: null,
-        saveShowcase: null,
-        rarities: (0, Er.c)(),
-        friends: null
-      }, fr = pr.length > Ar || Kr.length > 0;
-      return 0 === Dr.length ? null : (0, Lr.jsx)("section", {
-        className: Vr()("GameAchievementsPanel", {
-          InEventPanel: xr
-        }),
-        children: (0, Lr.jsxs)("div", {
-          className: "GameAchievementsPanelCard",
-          children: [(0, Lr.jsxs)("div", {
-            className: "GameAchievementsPanelHeader",
-            children: [(0, Lr.jsxs)("h2", {
-              className: "GameAchievementsPanelTitle",
-              children: [(0, Lr.jsx)(Sr.e, {
-                name: "trophy"
-              }), Zr("achievements:tab")]
-            }), null !== or && lr.total > 0 && (0, Lr.jsx)(Br.b, {
-              value: lr.unlocked,
-              target: lr.total,
-              compact: !0
-            }), null === or && lr.total > 0 && (0, Lr.jsx)("span", {
-              className: "GameAchievementsPanelCount",
-              children: Zr("achievements:gameToEarn", {
-                count: lr.total.toLocaleString(dr.code)
-              })
-            })]
-          }), (0, Lr.jsxs)("div", {
-            className: "GameAchievementsPanelList",
-            children: [(Nr ? pr : pr.slice(0, Ar)).map((rr => (0, Lr.jsx)(Fr, {
-              view: rr,
-              context: Cr
-            }, rr.key))), Nr && Kr.length > 0 && (0, Lr.jsx)(ar, {
-              secrets: Kr
-            })]
-          }), fr && (0, Lr.jsx)(nr.cb, {
-            className: "GameAchievementsPanelMore SmallTextLight",
-            onClick: () => {
-              Ur(!Nr)
-            },
-            children: Nr ? Zr("achievements:showLess") : Zr("achievements:showAll", {
-              count: Dr.length.toLocaleString(dr.code)
-            })
-          })]
-        })
-      })
+    function vx(xx, Ex, Hx) {
+      const vx = (0, Kx.useRef)(null),
+        {
+          width: Bx,
+          height: ox
+        } = (0, rx.d)(xx);
+      (0, Kx.useEffect)((() => {
+        const Hx = Ex(xx.current);
+        return vx.current = Hx, () => {
+          Hx.close(), vx.current = null
+        }
+      }), [xx, Ex]), (0, Kx.useEffect)((() => {
+        Bx <= 0 || ox <= 0 || vx.current.resize(Bx, ox)
+      }), [Bx, ox]), (0, Kx.useEffect)((() => {
+        vx.current.show(Hx)
+      }), [Hx])
     }
   },
-  37512: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => mr
+  40395: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => hx,
+      c: () => px,
+      g: () => fx
     });
-    const mr = 10
+    var Kx = Hx(40402),
+      rx = Hx(40397);
+
+    function vx(xx, Ex) {
+      let [Hx, Kx, rx] = xx;
+      return [0, .5, 1].map((xx => ({
+        timeFraction: xx,
+        rotation: {
+          kr: "catmull-rom-spline",
+          point: [Hx, Kx, rx + (.5 === xx ? Ex : 0)]
+        }
+      })))
+    }
+
+    function Bx(xx, Ex, Hx) {
+      return {
+        Vr: 3200,
+        loop: !0,
+        lr: {
+          Root: {
+            timeline: [0, .5, 1].map((xx => ({
+              timeFraction: xx,
+              position: {
+                kr: "catmull-rom-spline",
+                point: [0, .5 === xx ? .18 : 0, 0]
+              }
+            })))
+          },
+          HeadMesh: {
+            timeline: [0, .25, .75, 1].map((xx => ({
+              timeFraction: xx,
+              rotation: {
+                kr: "catmull-rom-spline",
+                point: [0, .25 === xx ? .12 : .75 === xx ? -.12 : 0, 0]
+              }
+            })))
+          },
+          ArmLeftMesh: {
+            timeline: vx(xx, Hx)
+          },
+          ArmRightMesh: {
+            timeline: vx(Ex, -Hx)
+          }
+        }
+      }
+    }
+    const ox = Bx([0, 0, 0], [0, 0, 0], .07),
+      fx = (0, rx.d)((0, Kx.f)(ox), "mobIdle"),
+      cx = Bx([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      Tx = Bx([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      px = (0, rx.d)((0, Kx.f)(cx), "gunReady"),
+      hx = (0, rx.d)((0, Kx.f)(Tx), "gunAimed")
+  },
+  37567: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => vx
+    });
+    const Kx = {
+        yaw: .61 * Math.PI,
+        pitch: Math.PI / 2.05,
+        radius: 30,
+        target: [0, 0, 0]
+      },
+      rx = {
+        ...Kx,
+        radius: 33,
+        target: [0, 3.9, 0]
+      },
+      vx = {
+        player: Kx,
+        store: rx,
+        showcase: {
+          ...rx,
+          target: [0, 1.9, 0]
+        }
+      }
+  },
+  37564: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => vx,
+      f: () => cx
+    });
+    var Kx = Hx(1891),
+      rx = Hx(37567);
+
+    function vx(xx) {
+      var Ex;
+      return {
+        ...rx.c.store,
+        yaw: rx.c.store.yaw + (null !== (Ex = Kx.b[xx].previewYaw) && void 0 !== Ex ? Ex : 0)
+      }
+    }
+
+    function Bx(xx, Ex) {
+      xx instanceof Promise ? xx.then(Ex).catch((xx => {
+        console.error("Couldn't open the preview", xx)
+      })) : Ex(xx)
+    }
+    class ox {
+      constructor(xx) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, Bx(xx, (xx => {
+          this.closed ? xx.close() : (this.opened = xx, null !== this.size && xx.resize(this.size.width, this.size.height), null !== this.view && xx.show(this.view))
+        }))
+      }
+      show(xx) {
+        var Ex;
+        this.view = xx, null === (Ex = this.opened) || void 0 === Ex || Ex.show(xx)
+      }
+      resize(xx, Ex) {
+        var Hx;
+        this.size = {
+          width: xx,
+          height: Ex
+        }, null === (Hx = this.opened) || void 0 === Hx || Hx.resize(xx, Ex)
+      }
+      close() {
+        var xx;
+        this.closed = !0, null === (xx = this.opened) || void 0 === xx || xx.close(), this.opened = null
+      }
+    }
+    class fx {
+      constructor(xx) {
+        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.closed = !1, this.ready = Promise.resolve(xx).then((xx => xx.ready)), Bx(xx, (xx => {
+          if (this.closed) xx.close();
+          else {
+            this.opened = xx, null !== this.size && xx.resize(...this.size);
+            for (const [Ex, Hx] of this.cosmetics) xx.setCosmetic(Ex, Hx);
+            null !== this.armour && xx.setArmour(this.armour), this.still && xx.setStill(!0), this.parked && xx.setParked(!0)
+          }
+        }))
+      }
+      get dev() {
+        return this.opened.dev
+      }
+      isReady() {
+        var xx, Ex;
+        return null !== (xx = null === (Ex = this.opened) || void 0 === Ex ? void 0 : Ex.isReady()) && void 0 !== xx && xx
+      }
+      setCosmetic(xx, Ex) {
+        var Hx;
+        this.cosmetics.set(xx, Ex), null === (Hx = this.opened) || void 0 === Hx || Hx.setCosmetic(xx, Ex)
+      }
+      setNametag(xx) {
+        var Ex;
+        null === (Ex = this.opened) || void 0 === Ex || Ex.setNametag(xx)
+      }
+      playEmote(xx) {
+        var Ex;
+        null === (Ex = this.opened) || void 0 === Ex || Ex.playEmote(xx)
+      }
+      setArmour(xx) {
+        var Ex;
+        this.armour = xx, null === (Ex = this.opened) || void 0 === Ex || Ex.setArmour(xx)
+      }
+      setParked(xx) {
+        var Ex;
+        this.parked = xx, null === (Ex = this.opened) || void 0 === Ex || Ex.setParked(xx)
+      }
+      setStill(xx) {
+        var Ex;
+        this.still = xx, null === (Ex = this.opened) || void 0 === Ex || Ex.setStill(xx)
+      }
+      setOrbit(xx) {
+        var Ex;
+        null === (Ex = this.opened) || void 0 === Ex || Ex.setOrbit(xx)
+      }
+      resetCamera() {
+        var xx;
+        null === (xx = this.opened) || void 0 === xx || xx.resetCamera()
+      }
+      async untilDrawn(xx) {
+        var Ex;
+        await this.ready, await (null === (Ex = this.opened) || void 0 === Ex ? void 0 : Ex.untilDrawn(xx))
+      }
+      resize() {
+        for (var xx, Ex = arguments.length, Hx = new Array(Ex), Kx = 0; Kx < Ex; Kx++) Hx[Kx] = arguments[Kx];
+        this.size = Hx, null === (xx = this.opened) || void 0 === xx || xx.resize(...Hx)
+      }
+      close() {
+        var xx;
+        this.closed = !0, null === (xx = this.opened) || void 0 === xx || xx.close(), this.opened = null
+      }
+    }
+    const cx = new class {
+      constructor() {
+        this.host = null, this.makeDefault = null
+      }
+      setHost(xx) {
+        this.host = xx
+      }
+      setDefaultHost(xx) {
+        this.makeDefault = xx
+      }
+      current() {
+        if (null === this.host) {
+          if (null === this.makeDefault) throw new Error("no preview host");
+          this.host = this.makeDefault()
+        }
+        return this.host
+      }
+      openMob(xx) {
+        return new ox(this.current().openMob(xx))
+      }
+      openPet(xx) {
+        return new ox(this.current().openPet(xx))
+      }
+      openMobLineup(xx) {
+        return new ox(this.current().openMobLineup(xx))
+      }
+      client() {
+        return this.current().client
+      }
+      sharesCharacter() {
+        return !0 === this.current().sharesCharacter
+      }
+      openCharacter(xx, Ex) {
+        return new fx(this.current().openCharacter(xx, Ex))
+      }
+    }
+  },
+  37555: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => Kx.c,
+      g: () => Bx,
+      k: () => Kx.f
+    });
+    var Kx = Hx(37564);
+    class rx {
+      constructor(xx) {
+        this.load = xx, this.loaded = null, this.loading = null
+      }
+      run(xx) {
+        return null !== this.loaded ? xx(this.loaded) : (this.loading ??= this.load().then((xx => (this.loaded = xx, xx)), (xx => {
+          throw this.loading = null, xx
+        })), this.loading.then(xx))
+      }
+    }
+    class vx {
+      constructor() {
+        this.client = "js", this.sharesCharacter = !0, this.mobScene = new rx((() => Promise.all([Hx.e(97), Hx.e(132), Hx.e(101), Hx.e(98), Hx.e(100), Hx.e(102), Hx.e(99), Hx.e(324), Hx.e(305), Hx.e(304), Hx.e(104), Hx.e(238), Hx.e(130), Hx.e(293), Hx.e(241), Hx.e(154), Hx.e(204), Hx.e(103), Hx.e(323), Hx.e(121), Hx.e(284)]).then((() => Hx(42630))))), this.characterScene = new rx((() => Promise.all([Hx.e(97), Hx.e(132), Hx.e(101), Hx.e(98), Hx.e(100), Hx.e(102), Hx.e(99), Hx.e(196), Hx.e(324), Hx.e(305), Hx.e(304), Hx.e(104), Hx.e(238), Hx.e(260), Hx.e(130), Hx.e(293), Hx.e(125), Hx.e(241), Hx.e(154), Hx.e(204), Hx.e(103), Hx.e(323), Hx.e(121), Hx.e(203)]).then((() => Hx(43617)))))
+      }
+      openMob(xx) {
+        return this.mobScene.run((Ex => Ex.openMobPreview(xx)))
+      }
+      openPet(xx) {
+        return this.mobScene.run((Ex => Ex.openPetPreview(xx)))
+      }
+      openMobLineup(xx) {
+        return this.mobScene.run((Ex => Ex.openMobLineupPreview(xx)))
+      }
+      openCharacter(xx, Ex) {
+        return this.characterScene.run((Hx => Hx.openCharacterPreview(xx, Ex)))
+      }
+    }
+
+    function Bx(xx) {
+      return Kx.f.openMobLineup(xx)
+    }
+    Kx.f.setDefaultHost((() => new vx))
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const xx in modules) Object.freeze(modules[xx]);

@@ -1,21 +1,23 @@
 export const id = 86;
 export const ids = [86];
 export const modules = {
-  40813: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      InGameUi: () => xr.b,
-      LobbyLeaderboard: () => Vr.d,
-      loadCharacterCustomisationUI: () => mr.loadCharacterCustomisationUI,
-      loadCharacterPreview: () => mr.loadCharacterPreview,
-      loadGameAheadOfCode: () => mr.loadGameAheadOfCode,
-      matchmakeAndPlay: () => mr.matchmakeAndPlay,
-      matchmakeForAhead: () => mr.matchmakeForAhead,
-      setUpGame: () => mr.setUpGame
+  40999: (xx, Ex, Hx) => {
+    Hx.r(Ex), Hx.d(Ex, {
+      InGameUi: () => rx.d,
+      JoinWaitPrewarm: () => vx.e,
+      LobbyLeaderboard: () => Bx.d,
+      loadCharacterCustomisationUI: () => Kx.loadCharacterCustomisationUI,
+      loadCharacterPreview: () => Kx.loadCharacterPreview,
+      loadGameAheadOfCode: () => Kx.loadGameAheadOfCode,
+      matchmakeAndPlay: () => Kx.matchmakeAndPlay,
+      matchmakeForAhead: () => Kx.matchmakeForAhead,
+      setUpGame: () => Kx.setUpGame
     });
-    var mr = or(40234),
-      xr = or(40291),
-      Vr = or(40797)
+    var Kx = Hx(40429),
+      rx = Hx(40488),
+      vx = Hx(40996),
+      Bx = Hx(40985)
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const xx in modules) Object.freeze(modules[xx]);

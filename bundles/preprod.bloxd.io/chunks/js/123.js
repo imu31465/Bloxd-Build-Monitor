@@ -1,276 +1,280 @@
 export const id = 123;
 export const ids = [123];
 export const modules = {
-  42058: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Vr,
-      g: () => Zr
+  42217: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      d: () => vx,
+      h: () => Bx
     });
-    var mr = or(25);
-    let xr = !1;
+    var Kx = Hx(30);
+    let rx = !1;
 
-    function Vr() {
-      return xr
+    function vx() {
+      return rx
     }
 
-    function Zr(rr) {
-      xr !== rr && (xr = rr, mr.l.Un("replayViewer|videoExportChanged"))
+    function Bx(xx) {
+      rx !== xx && (rx = xx, Kx.l.ap("replayViewer|videoExportChanged"))
     }
   },
-  37577: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => dr,
-      f: () => Vr,
-      i: () => xr
+  37661: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => ox,
+      c: () => vx,
+      f: () => rx
     });
-    let mr = "/";
+    let Kx = "/";
 
-    function xr(rr) {
-      mr = rr
+    function rx(xx) {
+      Kx = xx
     }
 
-    function Vr() {
-      return mr
+    function vx() {
+      return Kx
     }
-    let Zr = !1;
-    async function dr(rr, Wr) {
-      if (!Zr) {
-        Zr = !0;
+    let Bx = !1;
+    async function ox(xx, Ex) {
+      if (!Bx) {
+        Bx = !0;
         try {
           const [{
-            reloadBloxd: mr
+            reloadBloxd: Kx
           }, {
-            NotificationProvider: xr
-          }] = await Promise.all([Promise.resolve().then((() => or(2083))), Promise.resolve().then((() => or(1604)))]);
-          if (!rr || !0 === await xr.showPromptPopup({
+            NotificationProvider: rx
+          }] = await Promise.all([Promise.resolve().then((() => Hx(2185))), Promise.resolve().then((() => Hx(1662)))]);
+          if (!xx || !0 === await rx.showPromptPopup({
               title: "Unsaved changes",
               subtitle: "Exit and lose your unsaved changes?",
               confirmText: "Exit",
               destructive: !0,
               cancelText: "Cancel",
               unlockPointerKey: "replayExitUnsavedChanges"
-            }).getResult()) return void mr(Wr)
-        } catch (mr) {
-          console.error("Leaving the replay failed", mr)
+            }).getResult()) return void Kx(Ex)
+        } catch (Kx) {
+          console.error("Leaving the replay failed", Kx)
         }
-        Zr = !1
+        Bx = !1
       }
     }
   },
-  40251: (rr, Wr, or) => {
-    or.d(Wr, {
-      e: () => Sr,
-      h: () => Xr,
-      j: () => Er,
-      l: () => nr
+  40441: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      d: () => hx,
+      g: () => Tx,
+      j: () => Px,
+      n: () => px
     });
-    var mr = or(423),
-      xr = or(1076),
-      Vr = or(1139),
-      Zr = or(37);
-    const dr = {
+    var Kx = Hx(468),
+      rx = Hx(1105),
+      vx = Hx(1176),
+      Bx = Hx(42);
+    const ox = {
         idStorageKey: "playSessionId",
         lastActivityStorageKey: "playSessionLastActivityMs",
         expiryMs: 3e5
       },
-      Rr = "playSessionGameNameWithVariation",
-      gr = "wasMatchmakePlayer";
+      fx = "playSessionGameNameWithVariation",
+      cx = "wasMatchmakePlayer";
 
-    function Xr() {
-      let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Zr.j;
-      (0, Vr.h)(rr, dr)
+    function Tx() {
+      let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Bx.m;
+      (0, vx.h)(xx, ox)
     }
 
-    function nr() {
-      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Zr.j).setItem(gr, !0)
+    function px() {
+      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Bx.m).setItem(cx, !0)
     }
 
-    function Sr() {
-      let rr = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Zr.j;
-      return (0, Vr.b)(rr, dr)
+    function hx() {
+      let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Bx.m;
+      return (0, vx.e)(xx, ox)
     }
 
-    function Er(rr) {
-      let Wr = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Zr.j;
-      const or = (0, Vr.b)(Wr, dr),
-        Xr = function(rr) {
-          const Wr = rr.getItem(Rr);
-          return "string" !== typeof Wr ? null : Wr
-        }(Wr),
-        nr = function() {
-          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Zr.j).getItem(gr)
-        }(Wr);
-      let Sr;
-      return Sr = null !== or && null !== Xr && (0, Vr.e)(Wr, dr) && function(rr, Wr, or) {
-          const xr = (0, mr.Zb)(rr),
-            Vr = (0, mr.Zb)(Wr),
-            Zr = (0, mr.Ub)(rr),
-            dr = (0, mr.Ub)(Wr);
-          return !(xr !== Vr || !or) || xr === Vr && Zr === dr
-        }(Xr, rr, nr) ? or : (0, xr.h)(), (0, Vr.l)(Wr, dr, Sr), Wr.setItem(Rr, rr),
+    function Px(xx) {
+      let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Bx.m;
+      const Hx = (0, vx.e)(Ex, ox),
+        Tx = function(xx) {
+          const Ex = xx.getItem(fx);
+          return "string" !== typeof Ex ? null : Ex
+        }(Ex),
+        px = function() {
+          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Bx.m).getItem(cx)
+        }(Ex);
+      let hx;
+      return hx = null !== Hx && null !== Tx && (0, vx.g)(Ex, ox) && function(xx, Ex, Hx) {
+          const rx = (0, Kx.Vb)(xx),
+            vx = (0, Kx.Vb)(Ex),
+            Bx = (0, Kx.Qb)(xx),
+            ox = (0, Kx.Qb)(Ex);
+          return !(rx !== vx || !Hx) || rx === vx && Bx === ox
+        }(Tx, xx, px) ? Hx : (0, rx.g)(), (0, vx.l)(Ex, ox, hx), Ex.setItem(fx, xx),
         function() {
-          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Zr.j).removeItem(gr)
-        }(Wr), Sr
+          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Bx.m).removeItem(cx)
+        }(Ex), hx
     }
   },
-  42118: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Xr,
-      c: () => Zr,
-      f: () => Rr,
-      i: () => Vr,
-      j: () => dr,
-      m: () => gr
+  42278: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => hx,
+      f: () => ox,
+      i: () => Tx,
+      k: () => Bx,
+      o: () => fx,
+      q: () => px
     });
-    let mr = null,
-      xr = null;
+    var Kx = Hx(5356);
+    let rx = null,
+      vx = null;
 
-    function Vr(rr, Wr) {
-      return mr = rr, xr = null, dr(Wr), () => {
-        mr === rr && (mr = null, xr = null)
+    function Bx(xx, Ex) {
+      return rx = xx, vx = null, fx(Ex), () => {
+        rx === xx && (rx = null, vx = null)
       }
     }
 
-    function Zr() {
-      return null === xr ? null : {
-        ...xr
+    function ox() {
+      return null === vx ? null : {
+        ...vx
       }
     }
 
-    function dr(rr) {
-      var Wr;
-      null !== (Wr = mr) && void 0 !== Wr && Wr(rr) && (xr = {
-        ...rr
+    function fx(xx) {
+      var Ex;
+      null !== (Ex = rx) && void 0 !== Ex && Ex(xx) && (vx = {
+        ...xx
       })
     }
+    const cx = 1;
 
-    function Rr() {
-      return "undefined" === typeof location ? null : function(rr) {
-        const Wr = new URLSearchParams(rr).get("renderDistanceMax");
-        if (null === Wr || !/^\d{1,2}$/.test(Wr)) return null;
-        const or = Number(Wr);
-        return or >= 1 && or <= 64 ? or : null
-      }(location.search)
+    function Tx() {
+      return function(xx, Ex) {
+        return null === xx ? Ex : null === Ex ? xx : Math.min(xx, Ex)
+      }("undefined" === typeof location ? null : function(xx) {
+        const Ex = new URLSearchParams(xx).get("renderDistanceMax");
+        if (null === Ex || !/^\d{1,2}$/.test(Ex)) return null;
+        const Hx = Number(Ex);
+        return Hx >= 1 && Hx <= 64 ? Hx : null
+      }(location.search), (0, Kx.k)() ? cx : null)
     }
 
-    function gr(rr, Wr) {
-      return null === Wr ? rr : {
-        horizontal: Math.min(rr.horizontal, Wr),
-        vertical: rr.vertical
+    function px(xx, Ex) {
+      return null === Ex ? xx : {
+        horizontal: Math.min(xx.horizontal, Ex),
+        vertical: xx.vertical
       }
     }
 
-    function Xr(rr, Wr) {
-      return null === Wr ? rr : gr(null !== rr && void 0 !== rr ? rr : {
+    function hx(xx, Ex) {
+      return null === Ex ? xx : px(null !== xx && void 0 !== xx ? xx : {
         horizontal: 1 / 0,
         vertical: 1 / 0
-      }, Wr)
+      }, Ex)
     }
   },
-  7008: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => Rr,
-      f: () => Vr,
-      j: () => dr
+  7160: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => fx,
+      d: () => vx,
+      f: () => ox
     });
-    var mr = or(3903),
-      xr = or(7016);
+    var Kx = Hx(3998),
+      rx = Hx(7162);
 
-    function Vr(rr) {
+    function vx(xx) {
       let {
-        action: Wr,
-        flags: or
-      } = rr;
-      return "mid-fire" === Wr && 0 !== (or & mr.b.AltLeftClick)
+        action: Ex,
+        flags: Hx
+      } = xx;
+      return "mid-fire" === Ex && 0 !== (Hx & Kx.d.AltLeftClick)
     }
-    const Zr = new Set;
+    const Bx = new Set;
 
-    function dr(rr) {
-      return Zr.add(rr), () => {
-        Zr.delete(rr)
+    function ox(xx) {
+      return Bx.add(xx), () => {
+        Bx.delete(xx)
       }
     }
 
-    function Rr(rr) {
-      const Wr = xr.d[255 & rr];
-      if (void 0 === Wr) return;
-      const or = rr >>> 8 & 255,
-        Vr = {
-          action: Wr,
-          down: 0 !== (or & mr.b.Down),
-          flags: or,
-          press: rr >>> 16
+    function fx(xx) {
+      const Ex = rx.e[255 & xx];
+      if (void 0 === Ex) return;
+      const Hx = xx >>> 8 & 255,
+        vx = {
+          action: Ex,
+          down: 0 !== (Hx & Kx.d.Down),
+          flags: Hx,
+          press: xx >>> 16
         };
-      for (const mr of Zr) mr(Vr)
+      for (const Kx of Bx) Kx(vx)
     }
   },
-  42134: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => xr,
-      e: () => Vr
+  42294: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => rx,
+      f: () => vx
     });
-    let mr = null;
+    let Kx = null;
 
-    function xr(rr, Wr) {
-      mr = {
-        conn: rr,
-        reason: Wr
+    function rx(xx, Ex) {
+      Kx = {
+        conn: xx,
+        reason: Ex
       }
     }
 
-    function Vr(rr) {
-      var Wr;
-      const or = (null === (Wr = mr) || void 0 === Wr ? void 0 : Wr.conn) === rr ? mr.reason : null;
-      return mr = null, or
+    function vx(xx) {
+      var Ex;
+      const Hx = (null === (Ex = Kx) || void 0 === Ex ? void 0 : Ex.conn) === xx ? Kx.reason : null;
+      return Kx = null, Hx
     }
   },
-  39686: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Xr,
-      e: () => Rr,
-      f: () => dr,
-      j: () => gr
+  39900: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      e: () => Tx,
+      g: () => fx,
+      k: () => ox,
+      l: () => cx
     });
-    var mr = or(2336);
-    let xr = null,
-      Vr = 0;
-    const Zr = new Set;
+    var Kx = Hx(2442);
+    let rx = null,
+      vx = 0;
+    const Bx = new Set;
 
-    function dr() {
-      return xr
+    function ox() {
+      return rx
     }
 
-    function Rr() {
-      return Vr
+    function fx() {
+      return vx
     }
 
-    function gr(rr) {
-      xr = rr, Vr++, (0, mr.d)();
-      for (const Wr of Zr) Wr()
+    function cx(xx) {
+      rx = xx, vx++, (0, Kx.b)();
+      for (const Ex of Bx) Ex()
     }
 
-    function Xr(rr) {
-      Zr.add(rr)
+    function Tx(xx) {
+      Bx.add(xx)
     }
   },
-  42204: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Vr,
-      e: () => xr
+  42370: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => vx,
+      e: () => rx
     });
-    let mr = {
+    let Kx = {
       fire: () => {},
       close: () => {}
     };
 
-    function xr(rr) {
-      mr = rr
+    function rx(xx) {
+      Kx = xx
     }
 
-    function Vr() {
-      return mr
+    function vx() {
+      return Kx
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const xx in modules) Object.freeze(modules[xx]);

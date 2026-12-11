@@ -1,769 +1,486 @@
+/*! For license information please see bvbs3a.146.37fe8ef9.chunk.js.LICENSE.txt */
 export const id = 146;
 export const ids = [146];
 export const modules = {
-  7176: (rr, Wr, or) => {
-    var mr = or(7179);
+  39843: (xx, Ex) => {
+    var Hx = "anchor",
+      Kx = [9875],
+      rx = "f13d",
+      vx = "M288 64a32 32 0 1 0 0 64 32 32 0 1 0 0-64zM192 96c0-53 43-96 96-96s96 43 96 96c0 41.8-26.7 77.4-64 90.5l0 257.9c62.9-14.3 110.2-69.7 111.9-136.5l-16.1 14.1c-10 8.7-25.1 7.7-33.9-2.3s-7.7-25.1 2.3-33.9l64-56c9-7.9 22.6-7.9 31.6 0l64 56c10 8.7 11 23.9 2.3 33.9s-23.9 11-33.9 2.3L496 307.9C493.9 421 401.6 512 288 512S82.1 421 80 307.9L63.8 322.1c-10 8.7-25.1 7.7-33.9-2.3s-7.7-25.1 2.3-33.9l64-56c9-7.9 22.6-7.9 31.6 0l64 56c10 8.7 11 23.9 2.3 33.9s-23.9 11-33.9 2.3l-16.1-14.1c1.8 66.8 49.1 122.2 111.9 136.5l0-257.9c-37.3-13.2-64-48.7-64-90.5z";
+    Ex.d = {
+      prefix: "fas",
+      iconName: Hx,
+      icon: [576, 512, Kx, rx, vx]
+    }, Ex.h = Ex.d
+  },
+  9394: (xx, Ex) => {
+    Object.defineProperty(Ex, "__esModule", {
+      value: !0
+    });
+    var Hx = "bolt",
+      Kx = [9889, "zap"],
+      rx = "f0e7",
+      vx = "M338.8-9.9c11.9 8.6 16.3 24.2 10.9 37.8L271.3 224 416 224c13.5 0 25.5 8.4 30.1 21.1s.7 26.9-9.6 35.5l-288 240c-11.3 9.4-27.4 9.9-39.3 1.3s-16.3-24.2-10.9-37.8L176.7 288 32 288c-13.5 0-25.5-8.4-30.1-21.1s-.7-26.9 9.6-35.5l288-240c11.3-9.4 27.4-9.9 39.3-1.3z";
+    Ex.definition = {
+      prefix: "fas",
+      iconName: Hx,
+      icon: [448, 512, Kx, rx, vx]
+    }, Ex.faBolt = Ex.definition, Ex.prefix = "fas", Ex.iconName = Hx, Ex.width = 448, Ex.height = 512, Ex.ligatures = Kx, Ex.unicode = rx, Ex.svgPathData = vx, Ex.aliases = Kx
+  },
+  9481: (xx, Ex) => {
+    var Hx = "circle",
+      Kx = [128308, 128309, 128992, 128993, 128994, 128995, 128996, 9679, 9898, 9899, 11044, 61708, 61915],
+      rx = "f111",
+      vx = "M0 256a256 256 0 1 1 512 0 256 256 0 1 1 -512 0z";
+    Ex.c = {
+      prefix: "fas",
+      iconName: Hx,
+      icon: [512, 512, Kx, rx, vx]
+    }, Ex.f = Ex.c
+  },
+  39848: (xx, Ex) => {
+    var Hx = "cloud",
+      Kx = [9729],
+      rx = "f0c2",
+      vx = "M0 336c0 79.5 64.5 144 144 144l304 0c70.7 0 128-57.3 128-128 0-51.6-30.5-96.1-74.5-116.3 6.7-13.1 10.5-28 10.5-43.7 0-53-43-96-96-96-17.7 0-34.2 4.8-48.4 13.1-24.1-45.8-72.2-77.1-127.6-77.1-79.5 0-144 64.5-144 144 0 8 .7 15.9 1.9 23.5-56.9 19.2-97.9 73.1-97.9 136.5z";
+    Ex.b = {
+      prefix: "fas",
+      iconName: Hx,
+      icon: [576, 512, Kx, rx, vx]
+    }, Ex.e = Ex.b
+  },
+  39856: (xx, Ex) => {
+    var Hx = "club",
+      Kx = [9827],
+      rx = "f327",
+      vx = "M380 160.1c2.6-10.2 4-21 4-32.1 0-70.7-57.3-128-128-128S128 57.3 128 128c0 11.1 1.4 21.8 4 32.1-1.3 0-2.7-.1-4-.1-70.7 0-128 57.3-128 128S57.3 416 128 416c38.2 0 72.5-16.8 96-43.3l0 75.3-32 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l128 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-32 0 0-75.3c23.5 26.6 57.8 43.3 96 43.3 70.7 0 128-57.3 128-128S454.7 160 384 160c-1.4 0-2.7 0-4 .1z";
+    Ex.e = {
+      prefix: "fas",
+      iconName: Hx,
+      icon: [512, 512, Kx, rx, vx]
+    }, Ex.h = Ex.e
+  },
+  39862: (xx, Ex) => {
+    var Hx = "diamond",
+      Kx = [9830],
+      rx = "f219",
+      vx = "M17 215L215 17C225.9 6.1 240.6 0 256 0s30.1 6.1 41 17L495 215c10.9 10.9 17 25.6 17 41s-6.1 30.1-17 41L297 495c-10.9 10.9-25.6 17-41 17s-30.1-6.1-41-17L17 297C6.1 286.1 0 271.4 0 256s6.1-30.1 17-41z";
+    Ex.c = {
+      prefix: "fas",
+      iconName: Hx,
+      icon: [512, 512, Kx, rx, vx]
+    }, Ex.f = Ex.c
+  },
+  9805: (xx, Ex) => {
+    var Hx = "flag",
+      Kx = [127988, 61725],
+      rx = "f024",
+      vx = "M64 32C64 14.3 49.7 0 32 0S0 14.3 0 32L0 480c0 17.7 14.3 32 32 32s32-14.3 32-32l0-121.6 62.7-18.8c41.9-12.6 87.1-8.7 126.2 10.9 42.7 21.4 92.5 24 137.2 7.2l37.1-13.9c12.5-4.7 20.8-16.6 20.8-30l0-247.7c0-23-24.2-38-44.8-27.7l-11.8 5.9c-44.9 22.5-97.8 22.5-142.8 0-36.4-18.2-78.3-21.8-117.2-10.1L64 54.4 64 32z";
+    Ex.c = {
+      prefix: "fas",
+      iconName: Hx,
+      icon: [448, 512, Kx, rx, vx]
+    }, Ex.e = Ex.c
+  },
+  9933: (xx, Ex) => {
+    var Hx = "heart",
+      Kx = [128153, 128154, 128155, 128156, 128420, 129293, 129294, 129505, 9829, 10084, 61578],
+      rx = "f004",
+      vx = "M241 87.1l15 20.7 15-20.7C296 52.5 336.2 32 378.9 32 452.4 32 512 91.6 512 165.1l0 2.6c0 112.2-139.9 242.5-212.9 298.2-12.4 9.4-27.6 14.1-43.1 14.1s-30.8-4.6-43.1-14.1C139.9 410.2 0 279.9 0 167.7l0-2.6C0 91.6 59.6 32 133.1 32 175.8 32 216 52.5 241 87.1z";
+    Ex.b = {
+      prefix: "fas",
+      iconName: Hx,
+      icon: [512, 512, Kx, rx, vx]
+    }, Ex.f = Ex.b
+  },
+  39868: (xx, Ex) => {
+    var Hx = "hexagon",
+      Kx = [11043],
+      rx = "f312",
+      vx = "M33.5 220.3c-12.7 22.2-12.7 49.4 0 71.5l96.2 168.1c12.8 22.4 36.7 36.2 62.5 36.2l191.6 0c25.8 0 49.7-13.8 62.5-36.2l96.2-168.1c12.7-22.2 12.7-49.4 0-71.5L446.3 52.2C433.5 29.8 409.6 16 383.8 16L192.2 16c-25.8 0-49.7 13.8-62.5 36.2L33.5 220.3z";
+    Ex.b = {
+      prefix: "fas",
+      iconName: Hx,
+      icon: [576, 512, Kx, rx, vx]
+    }, Ex.d = Ex.b
+  },
+  10141: (xx, Ex) => {
+    var Hx = "moon",
+      Kx = [127769, 9214],
+      rx = "f186",
+      vx = "M256 0C114.6 0 0 114.6 0 256S114.6 512 256 512c68.8 0 131.3-27.2 177.3-71.4 7.3-7 9.4-17.9 5.3-27.1s-13.7-14.9-23.8-14.1c-4.9 .4-9.8 .6-14.8 .6-101.6 0-184-82.4-184-184 0-72.1 41.5-134.6 102.1-164.8 9.1-4.5 14.3-14.3 13.1-24.4S322.6 8.5 312.7 6.3C294.4 2.2 275.4 0 256 0z";
+    Ex.e = {
+      prefix: "fas",
+      iconName: Hx,
+      icon: [512, 512, Kx, rx, vx]
+    }, Ex.f = Ex.e
+  },
+  9240: (xx, Ex) => {
+    Object.defineProperty(Ex, "__esModule", {
+      value: !0
+    });
+    var Hx = "plus",
+      Kx = [10133, 61543, "add"],
+      rx = "M256 64c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 160-160 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l160 0 0 160c0 17.7 14.3 32 32 32s32-14.3 32-32l0-160 160 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-160 0 0-160z";
+    Ex.definition = {
+      prefix: "fas",
+      iconName: Hx,
+      icon: [448, 512, Kx, "2b", rx]
+    }, Ex.faPlus = Ex.definition, Ex.prefix = "fas", Ex.iconName = Hx, Ex.width = 448, Ex.height = 512, Ex.ligatures = Kx, Ex.unicode = "2b", Ex.svgPathData = rx, Ex.aliases = Kx
+  },
+  10388: (xx, Ex) => {
+    var Hx = "snowflake",
+      Kx = [10052, 10054],
+      rx = "f2dc",
+      vx = "M288.2 0c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 62.1-15-15c-9.4-9.4-24.6-9.4-33.9 0s-9.4 24.6 0 33.9l49 49 0 70.6-61.2-35.3-17.9-66.9c-3.4-12.8-16.6-20.4-29.4-17S95.3 98 98.7 110.8l5.5 20.5-53.7-31C35.2 91.5 15.6 96.7 6.8 112s-3.6 34.9 11.7 43.7l53.7 31-20.5 5.5c-12.8 3.4-20.4 16.6-17 29.4s16.6 20.4 29.4 17l66.9-17.9 61.2 35.3-61.2 35.3-66.9-17.9c-12.8-3.4-26 4.2-29.4 17s4.2 26 17 29.4l20.5 5.5-53.7 31C3.2 365.1-2 384.7 6.8 400s28.4 20.6 43.7 11.7l53.7-31-5.5 20.5c-3.4 12.8 4.2 26 17 29.4s26-4.2 29.4-17l17.9-66.9 61.2-35.3 0 70.6-49 49c-9.4 9.4-9.4 24.6 0 33.9s24.6 9.4 33.9 0l15-15 0 62.1c0 17.7 14.3 32 32 32s32-14.3 32-32l0-62.1 15 15c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-49-49 0-70.6 61.2 35.3 17.9 66.9c3.4 12.8 16.6 20.4 29.4 17s20.4-16.6 17-29.4l-5.5-20.5 53.7 31c15.3 8.8 34.9 3.6 43.7-11.7s3.6-34.9-11.7-43.7l-53.7-31 20.5-5.5c12.8-3.4 20.4-16.6 17-29.4s-16.6-20.4-29.4-17l-66.9 17.9-61.2-35.3 61.2-35.3 66.9 17.9c12.8 3.4 26-4.2 29.4-17s-4.2-26-17-29.4l-20.5-5.5 53.7-31c15.3-8.8 20.6-28.4 11.7-43.7s-28.4-20.5-43.7-11.7l-53.7 31 5.5-20.5c3.4-12.8-4.2-26-17-29.4s-26 4.2-29.4 17l-17.9 66.9-61.2 35.3 0-70.6 49-49c9.4-9.4 9.4-24.6 0-33.9s-24.6-9.4-33.9 0l-15 15 0-62.1z";
+    Ex.d = {
+      prefix: "fas",
+      iconName: Hx,
+      icon: [512, 512, Kx, rx, vx]
+    }, Ex.g = Ex.d
+  },
+  39871: (xx, Ex) => {
+    var Hx = "spade",
+      Kx = [9824],
+      rx = "f2f4",
+      vx = "M220.6 14.9C230.1 5.3 243 0 256.5 0s26.4 5.3 35.9 14.9L475 197.5c50 50 50 131 0 181s-131 50-181 0l-5.5-5.5 0 75 32 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-128 0c-17.7 0-32-14.3-32-32s14.3-32 32-32l32 0 0-75-5.5 5.5c-50 50-131 50-181 0s-50-131 0-181L220.6 14.9z";
+    Ex.c = {
+      prefix: "fas",
+      iconName: Hx,
+      icon: [512, 512, Kx, rx, vx]
+    }, Ex.f = Ex.c
+  },
+  39879: (xx, Ex) => {
+    var Hx = "square",
+      Kx = [9632, 9723, 9724, 61590],
+      rx = "f0c8",
+      vx = "M64 32l320 0c35.3 0 64 28.7 64 64l0 320c0 35.3-28.7 64-64 64L64 480c-35.3 0-64-28.7-64-64L0 96C0 60.7 28.7 32 64 32z";
+    Ex.b = {
+      prefix: "fas",
+      iconName: Hx,
+      icon: [448, 512, Kx, rx, vx]
+    }, Ex.d = Ex.b
+  },
+  10410: (xx, Ex) => {
+    var Hx = "star",
+      Kx = [11088, 61446],
+      rx = "f005",
+      vx = "M309.5-18.9c-4.1-8-12.4-13.1-21.4-13.1s-17.3 5.1-21.4 13.1L193.1 125.3 33.2 150.7c-8.9 1.4-16.3 7.7-19.1 16.3s-.5 18 5.8 24.4l114.4 114.5-25.2 159.9c-1.4 8.9 2.3 17.9 9.6 23.2s16.9 6.1 25 2L288.1 417.6 432.4 491c8 4.1 17.7 3.3 25-2s11-14.2 9.6-23.2L441.7 305.9 556.1 191.4c6.4-6.4 8.6-15.8 5.8-24.4s-10.1-14.9-19.1-16.3L383 125.3 309.5-18.9z";
+    Ex.c = {
+      prefix: "fas",
+      iconName: Hx,
+      icon: [576, 512, Kx, rx, vx]
+    }, Ex.g = Ex.c
+  },
+  39885: (xx, Ex) => {
+    var Hx = [9728],
+      Kx = "f185",
+      rx = "M288-32c8.4 0 16.3 4.4 20.6 11.7L364.1 72.3 468.9 46c8.2-2 16.9 .4 22.8 6.3S500 67 498 75.1l-26.3 104.7 92.7 55.5c7.2 4.3 11.7 12.2 11.7 20.6s-4.4 16.3-11.7 20.6L471.7 332.1 498 436.8c2 8.2-.4 16.9-6.3 22.8S477 468 468.9 466l-104.7-26.3-55.5 92.7c-4.3 7.2-12.2 11.7-20.6 11.7s-16.3-4.4-20.6-11.7L211.9 439.7 107.2 466c-8.2 2-16.8-.4-22.8-6.3S76 445 78 436.8l26.2-104.7-92.6-55.5C4.4 272.2 0 264.4 0 256s4.4-16.3 11.7-20.6L104.3 179.9 78 75.1c-2-8.2 .3-16.8 6.3-22.8S99 44 107.2 46l104.7 26.2 55.5-92.6 1.8-2.6c4.5-5.7 11.4-9.1 18.8-9.1zm0 144a144 144 0 1 0 0 288 144 144 0 1 0 0-288zm0 240a96 96 0 1 1 0-192 96 96 0 1 1 0 192z";
+    Ex.c = {
+      prefix: "fas",
+      iconName: "sun",
+      icon: [576, 512, Hx, Kx, rx]
+    }, Ex.e = Ex.c
+  },
+  39888: (xx, Ex) => {
+    var Hx = "triangle",
+      Kx = [9650],
+      rx = "f2ec",
+      vx = "M291.2 21C284.2 8.1 270.7 0 256 0s-28.2 8.1-35.2 21L4.8 421c-6.7 12.4-6.4 27.4 .8 39.5S25.9 480 40 480l432 0c14.1 0 27.1-7.4 34.4-19.5s7.5-27.1 .8-39.5L291.2 21z";
+    Ex.c = {
+      prefix: "fas",
+      iconName: Hx,
+      icon: [512, 512, Kx, rx, vx]
+    }, Ex.g = Ex.c
+  },
+  40507: (xx, Ex) => {
+    function Hx(xx) {
+      if (xx && "object" === typeof xx) {
+        var Ex = xx.which || xx.keyCode || xx.charCode;
+        Ex && (xx = Ex)
+      }
+      if ("number" === typeof xx) return Bx[xx];
+      var Hx, vx = String(xx);
+      return (Hx = Kx[vx.toLowerCase()]) ? Hx : (Hx = rx[vx.toLowerCase()]) || (1 === vx.length ? vx.charCodeAt(0) : void 0)
+    }
+    Hx.isEventKey = function(xx, Ex) {
+      if (xx && "object" === typeof xx) {
+        var Hx = xx.which || xx.keyCode || xx.charCode;
+        if (null === Hx || void 0 === Hx) return !1;
+        if ("string" === typeof Ex) {
+          var vx;
+          if (vx = Kx[Ex.toLowerCase()]) return vx === Hx;
+          if (vx = rx[Ex.toLowerCase()]) return vx === Hx
+        } else if ("number" === typeof Ex) return Ex === Hx;
+        return !1
+      }
+    };
+    var Kx = (Ex = xx.exports = Hx).code = Ex.codes = {
+        backspace: 8,
+        tab: 9,
+        enter: 13,
+        shift: 16,
+        ctrl: 17,
+        alt: 18,
+        "pause/break": 19,
+        "caps lock": 20,
+        esc: 27,
+        space: 32,
+        "page up": 33,
+        "page down": 34,
+        end: 35,
+        home: 36,
+        left: 37,
+        up: 38,
+        right: 39,
+        down: 40,
+        insert: 45,
+        delete: 46,
+        command: 91,
+        "left command": 91,
+        "right command": 93,
+        "numpad *": 106,
+        "numpad +": 107,
+        "numpad -": 109,
+        "numpad .": 110,
+        "numpad /": 111,
+        "num lock": 144,
+        "scroll lock": 145,
+        "my computer": 182,
+        "my calculator": 183,
+        ";": 186,
+        "=": 187,
+        ",": 188,
+        "-": 189,
+        ".": 190,
+        "/": 191,
+        "`": 192,
+        "[": 219,
+        "\\": 220,
+        "]": 221,
+        "'": 222
+      },
+      rx = Ex.aliases = {
+        windows: 91,
+        "\u21e7": 16,
+        "\u2325": 18,
+        "\u2303": 17,
+        "\u2318": 91,
+        ctl: 17,
+        control: 17,
+        option: 18,
+        pause: 19,
+        break: 19,
+        caps: 20,
+        return: 13,
+        escape: 27,
+        spc: 32,
+        spacebar: 32,
+        pgup: 33,
+        pgdn: 34,
+        ins: 45,
+        del: 46,
+        cmd: 91
+      };
+    for (vx = 97; vx < 123; vx++) Kx[String.fromCharCode(vx)] = vx - 32;
+    for (var vx = 48; vx < 58; vx++) Kx[vx - 48] = vx;
+    for (vx = 1; vx < 13; vx++) Kx["f" + vx] = vx + 111;
+    for (vx = 0; vx < 10; vx++) Kx["numpad " + vx] = vx + 96;
+    var Bx = Ex.names = Ex.title = {};
+    for (vx in Kx) Bx[Kx[vx]] = vx;
+    for (var ox in rx) Kx[ox] = rx[ox]
+  },
+  7367: (xx, Ex, Hx) => {
+    var Kx = Hx(7370);
 
-    function xr() {}
+    function rx() {}
 
-    function Vr() {}
-    Vr.resetWarningCache = xr, rr.exports = function() {
-      function rr(rr, Wr, or, xr, Vr, Zr) {
-        if (Zr !== mr) {
-          var dr = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
-          throw dr.name = "Invariant Violation", dr
+    function vx() {}
+    vx.resetWarningCache = rx, xx.exports = function() {
+      function xx(xx, Ex, Hx, rx, vx, Bx) {
+        if (Bx !== Kx) {
+          var ox = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
+          throw ox.name = "Invariant Violation", ox
         }
       }
 
-      function Wr() {
-        return rr
+      function Ex() {
+        return xx
       }
-      rr.isRequired = rr;
-      var or = {
-        array: rr,
-        bigint: rr,
-        bool: rr,
-        func: rr,
-        number: rr,
-        object: rr,
-        string: rr,
-        symbol: rr,
-        any: rr,
-        arrayOf: Wr,
-        element: rr,
-        elementType: rr,
-        instanceOf: Wr,
-        node: rr,
-        objectOf: Wr,
-        oneOf: Wr,
-        oneOfType: Wr,
-        shape: Wr,
-        exact: Wr,
-        checkPropTypes: Vr,
-        resetWarningCache: xr
+      xx.isRequired = xx;
+      var Hx = {
+        array: xx,
+        bigint: xx,
+        bool: xx,
+        func: xx,
+        number: xx,
+        object: xx,
+        string: xx,
+        symbol: xx,
+        any: xx,
+        arrayOf: Ex,
+        element: xx,
+        elementType: xx,
+        instanceOf: Ex,
+        node: xx,
+        objectOf: Ex,
+        oneOf: Ex,
+        oneOfType: Ex,
+        shape: Ex,
+        exact: Ex,
+        checkPropTypes: vx,
+        resetWarningCache: rx
       };
-      return or.PropTypes = or, or
+      return Hx.PropTypes = Hx, Hx
     }
   },
-  7174: (rr, Wr, or) => {
-    rr.exports = or(7176)()
+  7360: (xx, Ex, Hx) => {
+    xx.exports = Hx(7367)()
   },
-  7179: rr => {
-    rr.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
+  7370: xx => {
+    xx.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
   },
-  37069: (rr, Wr, or) => {
-    or.r(Wr), or.d(Wr, {
-      CreateCustomLobby: () => wr
+  40755: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => Bx
     });
-    or(37071);
-    var mr = or(6364),
-      xr = or(68),
-      Vr = or(2016),
-      Zr = or(1247),
-      dr = or.n(Zr),
-      Rr = or(5452),
-      gr = or(1270),
-      Xr = or(1343),
-      nr = or(2713),
-      Sr = or(1733),
-      Er = or(37077),
-      Br = or(1329),
-      Nr = or(119),
-      Ur = or(1806),
-      zr = or(20),
-      Dr = or(1737),
-      pr = or(699),
-      Kr = or(7131),
-      Lr = or(125),
-      lr = or(727),
-      Qr = or(400),
-      Fr = or(7139),
-      ar = or(1644),
-      Cr = or(37081),
-      Ar = or(37084),
-      fr = or(1425);
-
-    function wr(rr) {
-      var Wr, or, Zr, wr;
-      let {
-        gameNameWithVariation: Or,
-        close: kr,
-        initialDefaultGamemode: hr
-      } = rr;
-      const {
-        t: cr
-      } = (0, Br.v)(), br = (0, Ur.useNavigatePreserveSearch)(), [Gr, tr] = (0, xr.useState)("Enter"), [er, Ir] = (0, xr.useState)(""), vr = xr.useRef(null), Mr = null === (Wr = Lr.c[Or]) || void 0 === Wr ? void 0 : Wr.showWorldsInsteadOfCustomLobbies, Jr = Mr ? 1 : null === (or = Lr.c[Or]) || void 0 === or ? void 0 : or.customLobbyCustomSchematicLimit, [qr, Hr] = (0, xr.useState)(!Mr);
-      hr || (hr = "classic_creative" === Or || "classic_creativeFlat" === Or ? "creative" : "classic" === Or ? "peaceful" : "survival");
-      const ur = {
-        baseOptions: {
-          gameNameWithVariation: Mr ? "classic" : Or,
-          name: "",
-          visibility: "unlisted"
-        },
-        listedOptions: {
-          description: "",
-          color: "",
-          emojis: ""
-        },
-        mapOptions: {
-          mapType: "classic_creativeFlat" === Or ? "flat" : "default",
-          schematicIdList: []
-        },
-        worldOptions: null
+    var Kx = Hx(76);
+    const rx = Kx.useLayoutEffect;
+    const vx = function(xx) {
+      var Ex = (0, Kx.useRef)(xx);
+      return rx((function() {
+        Ex.current = xx
+      })), Ex
+    };
+    var Bx = function(xx) {
+      var Ex = vx(xx);
+      (0, Kx.useEffect)((function() {
+        var xx = function(xx) {
+          var Hx;
+          if (null != Ex.current && (Hx = Ex.current(xx)), xx.defaultPrevented && (xx.returnValue = ""), "string" === typeof Hx) return xx.returnValue = Hx, Hx
+        };
+        return window.addEventListener("beforeunload", xx),
+          function() {
+            window.removeEventListener("beforeunload", xx)
+          }
+      }), [])
+    }
+  },
+  40673: xx => {
+    var Ex, Hx = "undefined" !== typeof window ? window.navigator.userAgent : "",
+      Kx = /OS X/.test(Hx),
+      rx = /Opera/.test(Hx),
+      vx = !/like Gecko/.test(Hx) && !rx,
+      Bx = xx.exports = {
+        0: Kx ? "<menu>" : "<UNK>",
+        1: "<mouse 1>",
+        2: "<mouse 2>",
+        3: "<break>",
+        4: "<mouse 3>",
+        5: "<mouse 4>",
+        6: "<mouse 5>",
+        8: "<backspace>",
+        9: "<tab>",
+        12: "<clear>",
+        13: "<enter>",
+        16: "<shift>",
+        17: "<control>",
+        18: "<alt>",
+        19: "<pause>",
+        20: "<caps-lock>",
+        21: "<ime-hangul>",
+        23: "<ime-junja>",
+        24: "<ime-final>",
+        25: "<ime-kanji>",
+        27: "<escape>",
+        28: "<ime-convert>",
+        29: "<ime-nonconvert>",
+        30: "<ime-accept>",
+        31: "<ime-mode-change>",
+        32: "<space>",
+        33: "<page-up>",
+        34: "<page-down>",
+        35: "<end>",
+        36: "<home>",
+        37: "<left>",
+        38: "<up>",
+        39: "<right>",
+        40: "<down>",
+        41: "<select>",
+        42: "<print>",
+        43: "<execute>",
+        44: "<snapshot>",
+        45: "<insert>",
+        46: "<delete>",
+        47: "<help>",
+        91: "<meta>",
+        92: "<meta>",
+        93: Kx ? "<meta>" : "<menu>",
+        95: "<sleep>",
+        106: "<num-*>",
+        107: "<num-+>",
+        108: "<num-enter>",
+        109: "<num--\x3e",
+        110: "<num-.>",
+        111: "<num-/>",
+        144: "<num-lock>",
+        145: "<scroll-lock>",
+        160: "<shift-left>",
+        161: "<shift-right>",
+        162: "<control-left>",
+        163: "<control-right>",
+        164: "<alt-left>",
+        165: "<alt-right>",
+        166: "<browser-back>",
+        167: "<browser-forward>",
+        168: "<browser-refresh>",
+        169: "<browser-stop>",
+        170: "<browser-search>",
+        171: "<browser-favorites>",
+        172: "<browser-home>",
+        173: Kx && vx ? "-" : "<volume-mute>",
+        174: "<volume-down>",
+        175: "<volume-up>",
+        176: "<next-track>",
+        177: "<prev-track>",
+        178: "<stop>",
+        179: "<play-pause>",
+        180: "<launch-mail>",
+        181: "<launch-media-select>",
+        182: "<launch-app 1>",
+        183: "<launch-app 2>",
+        186: ";",
+        187: "=",
+        188: ",",
+        189: "-",
+        190: ".",
+        191: "/",
+        192: "`",
+        219: "[",
+        220: "\\",
+        221: "]",
+        222: "'",
+        223: "<meta>",
+        224: "<meta>",
+        226: "<alt-gr>",
+        229: "<ime-process>",
+        231: rx ? "`" : "<unicode>",
+        246: "<attention>",
+        247: "<crsel>",
+        248: "<exsel>",
+        249: "<erase-eof>",
+        250: "<play>",
+        251: "<zoom>",
+        252: "<no-name>",
+        253: "<pa-1>",
+        254: "<clear>"
       };
-      Mr && (ur.worldOptions = {
-        defaultGamemode: hr,
-        disableProtectors: !1,
-        spawnProtection: !0,
-        disableTpRequests: !1,
-        disableTribeCreation: !1,
-        disableLobbySpawn: !1,
-        voidDeathHeight: -1e4,
-        worldBorder: null,
-        disableFallDamage: !0,
-        disableMobs: !1,
-        disableReplays: !1,
-        worldGenSeed: "",
-        enableSmpMarketplace: !1,
-        enableSurvivalGuns: !1,
-        enableSpawnReset: !1,
-        enableDayNight: !0
-      });
-      const [Tr, Yr] = (0, xr.useState)(ur), [sr, yr] = (0, xr.useState)(null);
-
-      function ir(rr, Wr) {
-        Yr({
-          ...Tr,
-          baseOptions: {
-            ...Tr.baseOptions,
-            [rr]: Wr
-          }
-        })
-      }
-
-      function Pr(rr, Wr) {
-        Yr({
-          ...Tr,
-          listedOptions: {
-            ...Tr.listedOptions,
-            [rr]: Wr
-          }
-        })
-      }
-
-      function jr(rr, Wr) {
-        Yr({
-          ...Tr,
-          worldOptions: {
-            ...Tr.worldOptions,
-            [rr]: Wr
-          }
-        })
-      }
-
-      function rW(rr) {
-        Yr({
-          ...Tr,
-          mapOptions: {
-            ...Tr.mapOptions,
-            ...rr
-          }
-        })
-      }(0, xr.useEffect)((() => {
-        nr.d.getNewStarterName().then((rr => {
-          Yr((Wr => "" !== Wr.baseOptions.name ? Wr : {
-            ...Wr,
-            baseOptions: {
-              ...Wr.baseOptions,
-              name: rr
-            }
-          }))
-        })).catch((rr => {
-          console.error("Error getting new starter name:", rr)
-        }))
-      }), []), (0, xr.useEffect)((() => {
-        "customSchematic" === Tr.mapOptions.mapType && null === sr && (0, gr.postJsonWithMetricsCookiesAndJsonResponse)(`${Xr.clientSideServerUrls.indexUrl}/index/schematic/get-owned-schematics`, {}, {
-          retries: 0,
-          minTimeout: 3e3
-        }).then((rr => {
-          yr(rr)
-        }))
-      }), [Tr.mapOptions.mapType, sr]);
-      const WW = {
-          tpRequests: {
-            isEnabled: () => !Tr.worldOptions.disableTpRequests,
-            YF: rr => {
-              jr("disableTpRequests", !rr)
-            }
-          },
-          spawnProtection: {
-            isEnabled: () => Tr.worldOptions.spawnProtection,
-            YF: rr => {
-              jr("spawnProtection", rr)
-            }
-          },
-          spawnReset: {
-            isEnabled: () => Tr.worldOptions.enableSpawnReset,
-            YF: rr => {
-              jr("enableSpawnReset", rr)
-            }
-          },
-          smpMarketplace: {
-            isEnabled: () => Tr.worldOptions.enableSmpMarketplace,
-            YF: rr => {
-              jr("enableSmpMarketplace", rr)
-            }
-          },
-          survivalGuns: {
-            isEnabled: () => Tr.worldOptions.enableSurvivalGuns,
-            YF: rr => {
-              jr("enableSurvivalGuns", rr)
-            }
-          },
-          fallDamage: {
-            isEnabled: () => !Tr.worldOptions.disableFallDamage,
-            YF: rr => {
-              jr("disableFallDamage", !rr)
-            }
-          },
-          dayNight: {
-            isEnabled: () => Tr.worldOptions.enableDayNight,
-            YF: rr => {
-              jr("enableDayNight", rr)
-            }
-          }
-        },
-        oW = "Enter" !== Gr,
-        mW = (0, fr.jsx)(Kr.h, {
-          className: "NameInput",
-          label: "general:name",
-          disabled: "Enter" !== Gr,
-          children: (0, fr.jsx)(Vr.e, {
-            domRef: vr,
-            onValueChange: (rr, Wr) => {
-              const or = (0, Qr.bb)(rr);
-              ir("name", or), vr.current.value = or
-            },
-            maxLength: Qr.A,
-            defaultValue: Tr.baseOptions.name
-          })
-        });
-      return (0, fr.jsxs)("div", {
-        className: dr()("CreateCustomLobby", {
-          CreateCustomLobbySuccess: "Success" === Gr,
-          AdvancedMode: qr
-        }),
-        children: ["Success" === Gr && (0, fr.jsxs)("div", {
-          className: "CreateCustomLobbySuccessOverlay",
-          children: [(0, fr.jsxs)("div", {
-            className: "CreateCustomLobbySuccessTitle FullyFancyText AnimFadeInScaleUp",
-            children: [(0, fr.jsx)(ar.e, {
-              name: "check"
-            }), (0, fr.jsx)(Dr.d, {})]
-          }), (0, fr.jsx)("div", {
-            className: "CreateCustomLobbySuccessButtons AnimFadeInScaleUp",
-            children: (0, fr.jsx)(Sr.n, {
-              padDefaultFocus: !0,
-              onClick: () => {
-                (0, zr.o)("worldCreation"), br((0, Nr.b)(Or, Tr.baseOptions.name))
-              },
-              children: cr("homePage:joinLobbyName", {
-                lobbyName: Tr.baseOptions.name
-              })
-            })
-          })]
-        }), (0, fr.jsx)("div", {
-          className: "CreateCustomLobbyTitleContainer",
-          children: (0, fr.jsx)("div", {
-            className: "CreateCustomLobbyTitle",
-            children: cr(Mr ? "homePage:createWorld" : "homePage:createCustomLobby")
-          })
-        }), (0, fr.jsx)(Ar.c, {
-          locked: oW,
-          children: (0, fr.jsxs)("div", {
-            className: "CreateCustomLobbyFields",
-            children: [!qr && mW, qr && (0, fr.jsxs)("div", {
-              className: "BloxdForm",
-              children: [(0, fr.jsx)("div", {
-                className: "SectionTitle",
-                children: cr("customLobby:generalOptions")
-              }), (0, fr.jsxs)("div", {
-                className: "SectionBody",
-                children: [mW, (0, fr.jsx)(Kr.h, {
-                  label: "customLobby:visibility",
-                  circleInfoText: cr("customLobby:visibilityDescription"),
-                  disabled: "Enter" !== Gr,
-                  children: (0, fr.jsx)(Rr.e, {
-                    options: mr.r.map((rr => ({
-                      value: rr,
-                      label: mr.g[rr]
-                    }))),
-                    value: Tr.baseOptions.visibility,
-                    onChange: rr => {
-                      ir("visibility", rr.value)
-                    }
-                  })
-                })]
-              })]
-            }), Mr && (0, fr.jsx)(Cr.d, {
-              value: Tr.worldOptions.defaultGamemode,
-              onChange: rr => {
-                jr("defaultGamemode", rr)
-              },
-              showAll: qr,
-              disabled: oW
-            }), (Mr || !(0, pr.E)(Jr) && Jr > 0) && (0, fr.jsx)(Cr.g, {
-              mapTypes: Mr ? mr.I : mr.q,
-              value: Tr.mapOptions.mapType,
-              onChange: rr => {
-                const Wr = {
-                  mapType: rr
-                };
-                "customSchematic" !== rr && (Wr.schematicIdList = []), rW(Wr)
-              },
-              showAll: qr,
-              disabled: oW,
-              children: "customSchematic" === Tr.mapOptions.mapType && (0, fr.jsxs)(fr.Fragment, {
-                children: [(0, fr.jsxs)("div", {
-                  className: "SchematicListTitle AnimFadeIn",
-                  children: [Mr && cr("customLobby:selectWorldSchematic"), !Mr && cr("customLobby:selectCustomLobbySchematics", {
-                    schematicLimit: Jr
-                  })]
-                }), (0, fr.jsx)("div", {
-                  className: dr()("SchematicListContainer AnimFadeIn", {
-                    SchematicListContainerDisabled: "Enter" !== Gr
-                  }),
-                  children: (0, fr.jsx)(Er.c, {
-                    loading: null === sr,
-                    schematics: null !== sr && void 0 !== sr ? sr : [],
-                    onSchematicPicked: function(rr) {
-                      const Wr = Tr.mapOptions.schematicIdList;
-                      if (Wr.includes(rr.schematicId)) rW({
-                        schematicIdList: Wr.filter((Wr => Wr !== rr.schematicId))
-                      });
-                      else {
-                        if (Jr && Tr.mapOptions.schematicIdList.length >= Jr) return;
-                        rW({
-                          schematicIdList: [...Tr.mapOptions.schematicIdList, rr.schematicId]
-                        })
-                      }
-                    },
-                    selectedSchematicIdList: Tr.mapOptions.schematicIdList,
-                    disableAutoExport: !0
-                  })
-                })]
-              })
-            }), qr && (0, fr.jsxs)("div", {
-              className: "BloxdForm",
-              children: [(0, fr.jsx)("div", {
-                className: "SectionTitle",
-                children: cr("customLobby:listedOptions")
-              }), (0, fr.jsxs)("div", {
-                className: "SectionBody",
-                children: [(0, fr.jsx)(Kr.h, {
-                  label: "general:description",
-                  className: "CustomLobbyDescription",
-                  disabled: "Enter" !== Gr,
-                  children: (0, fr.jsx)(Vr.e, {
-                    onValueChange: (rr, Wr) => {
-                      Pr("description", rr)
-                    },
-                    maxLength: 100,
-                    defaultValue: Tr.listedOptions.description
-                  })
-                }), (0, fr.jsx)(Kr.h, {
-                  label: "general:color",
-                  circleInfoText: "customLobby:lobbyColorDescription",
-                  disabled: "Enter" !== Gr,
-                  children: (0, fr.jsx)("div", {
-                    className: "OtherInput",
-                    children: (0, fr.jsx)("input", {
-                      type: "color",
-                      value: Tr.listedOptions.color,
-                      onChange: rr => {
-                        Pr("color", rr.target.value)
-                      }
-                    })
-                  })
-                }), (0, fr.jsx)(Kr.h, {
-                  label: "general:emojis",
-                  circleInfoText: "customLobby:lobbyEmojisDescription",
-                  disabled: "Enter" !== Gr,
-                  children: (0, fr.jsx)(Vr.e, {
-                    onValueChange: (rr, Wr) => {
-                      Pr("emojis", rr)
-                    },
-                    maxLength: 6,
-                    defaultValue: Tr.listedOptions.emojis
-                  })
-                })]
-              })]
-            }), qr && Mr && (0, fr.jsxs)("div", {
-              className: "BloxdForm",
-              children: [(0, fr.jsx)("div", {
-                className: "SectionTitle",
-                children: cr("customLobby:advancedOptions")
-              }), (0, fr.jsxs)("div", {
-                className: "SectionBody",
-                children: [(0, fr.jsx)(Kr.h, {
-                  label: "classic:worldGenSeed",
-                  disabled: "Enter" !== Gr,
-                  children: (0, fr.jsx)(Vr.e, {
-                    onValueChange: (rr, Wr) => {
-                      jr("worldGenSeed", rr)
-                    },
-                    maxLength: Qr.A
-                  })
-                }), (0, fr.jsx)(Kr.h, {
-                  label: "classic:disableProtectors",
-                  disabled: "Enter" !== Gr,
-                  children: (0, fr.jsx)(Kr.e, {
-                    checked: Tr.worldOptions.disableProtectors,
-                    setChecked: rr => {
-                      jr("disableProtectors", rr)
-                    }
-                  })
-                }), (0, fr.jsx)(Kr.h, {
-                  label: "classic:disableTribeCreation",
-                  disabled: "Enter" !== Gr,
-                  children: (0, fr.jsx)(Kr.e, {
-                    checked: Tr.worldOptions.disableTribeCreation,
-                    setChecked: rr => {
-                      jr("disableTribeCreation", rr)
-                    }
-                  })
-                }), (0, fr.jsx)(Kr.h, {
-                  label: "classic:voidDeathHeight",
-                  circleInfoText: "classic:voidDeathHeightDescription",
-                  disabled: "Enter" !== Gr,
-                  children: (0, fr.jsx)("input", {
-                    type: "number",
-                    max: lr.B,
-                    value: null !== (Zr = Tr.worldOptions.voidDeathHeight) && void 0 !== Zr ? Zr : "",
-                    onChange: rr => {
-                      const Wr = parseInt(rr.target.value);
-                      jr("voidDeathHeight", isNaN(Wr) ? null : Wr)
-                    }
-                  })
-                }), (0, fr.jsx)(Kr.h, {
-                  label: "classic:disableLobbySpawn",
-                  disabled: "Enter" !== Gr,
-                  children: (0, fr.jsx)(Kr.e, {
-                    checked: Tr.worldOptions.disableLobbySpawn,
-                    setChecked: rr => {
-                      jr("disableLobbySpawn", rr)
-                    }
-                  })
-                }), (0, fr.jsx)(Kr.h, {
-                  label: "classic:worldBorder",
-                  circleInfoText: "classic:worldBorderDescription",
-                  disabled: "Enter" !== Gr,
-                  children: (0, fr.jsx)("input", {
-                    type: "number",
-                    min: lr.K,
-                    max: lr.D,
-                    value: null !== (wr = Tr.worldOptions.worldBorder) && void 0 !== wr ? wr : "",
-                    onChange: rr => {
-                      const Wr = parseInt(rr.target.value);
-                      jr("worldBorder", isNaN(Wr) ? null : Wr)
-                    }
-                  })
-                }), (0, fr.jsx)(Kr.h, {
-                  label: "classic:disableMobs",
-                  disabled: "Enter" !== Gr,
-                  children: (0, fr.jsx)(Kr.e, {
-                    checked: Tr.worldOptions.disableMobs,
-                    setChecked: rr => {
-                      jr("disableMobs", rr)
-                    }
-                  })
-                }), (0, fr.jsx)(Kr.h, {
-                  label: "classic:disableReplays",
-                  circleInfoText: "classic:disableReplaysDescription",
-                  disabled: "Enter" !== Gr,
-                  children: (0, fr.jsx)(Kr.e, {
-                    checked: !0 === Tr.worldOptions.disableReplays,
-                    setChecked: rr => {
-                      jr("disableReplays", rr)
-                    }
-                  })
-                })]
-              })]
-            }), Mr && (0, fr.jsx)(Fr.c, {
-              callbacks: WW,
-              disabled: "Enter" !== Gr,
-              advancedMode: qr
-            })]
-          })
-        }), (0, fr.jsxs)("div", {
-          className: "CreateCustomLobbyFooter",
-          children: [(0, fr.jsx)(Sr.n, {
-            className: "CreateCustomLobbyButton",
-            padDefaultFocus: !0,
-            loading: "Enter" !== Gr,
-            onClick: () => {
-              !async function() {
-                if ("Enter" === Gr) {
-                  tr("Loading"), Ir("");
-                  try {
-                    await nr.d.createCustomLobby(Tr), tr("Success")
-                  } catch (rr) {
-                    Ir(rr.message), console.error(rr.message), tr("Enter")
-                  }
-                }
-              }()
-            },
-            children: cr("general:create")
-          }), Mr && (0, fr.jsx)("div", {
-            className: "CreateCustomLobbyAdvancedToggle",
-            "data-pad-ignore": oW || void 0,
-            children: (0, fr.jsx)(Kr.h, {
-              label: "customLobby:showAdvancedOptions",
-              disabled: oW,
-              onLabelClick: () => {
-                Hr(!qr)
-              },
-              children: (0, fr.jsx)(Kr.e, {
-                checked: qr,
-                setChecked: Hr
-              })
-            })
-          }), er && (0, fr.jsx)("div", {
-            className: "CreateCustomLobbyError AnimFadeInScaleUp",
-            children: er
-          })]
-        })]
-      })
-    }
-  },
-  37084: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Rr
-    });
-    var mr = or(1247),
-      xr = or.n(mr),
-      Vr = or(68),
-      Zr = or(6318),
-      dr = or(1425);
-
-    function Rr(rr) {
-      let {
-        locked: Wr,
-        children: or
-      } = rr;
-      const mr = (0, Vr.useRef)(null),
-        Rr = (0, Zr.g)(mr, "y");
-      return (0, dr.jsx)("div", {
-        ref: mr,
-        className: xr()("CreateCustomLobbyBody", {
-          CreateCustomLobbyBodyMoreAbove: Rr.before,
-          CreateCustomLobbyBodyMoreBelow: Rr.after
-        }),
-        "data-pad-ignore": Wr || void 0,
-        children: or
-      })
-    }
-  },
-  37077: (rr, Wr, or) => {
-    or.d(Wr, {
-      c: () => Xr,
-      g: () => Sr
-    });
-    var mr = or(68),
-      xr = or(1604),
-      Vr = or(1329),
-      Zr = or(1743),
-      dr = or(5832),
-      Rr = or(7127),
-      gr = or(1425);
-
-    function Xr(rr) {
-      let {
-        loading: Wr,
-        schematics: or,
-        onSchematicPicked: mr,
-        selectedSchematicIdList: xr = [],
-        disableAutoExport: Rr
-      } = rr;
-      const {
-        t: Xr
-      } = (0, Vr.v)();
-      return (0, gr.jsxs)("div", {
-        className: "SchematicList",
-        children: [Wr && (0, gr.jsx)(Zr.d, {}), !Wr && 0 === or.length && (0, gr.jsx)("div", {
-          className: "NoSchematicsText",
-          children: Xr("worldBuilder:noSavedSchematic")
-        }), !Wr && or.map((rr => (0, gr.jsx)(dr.e, {
-          source: {
-            type: "schematic",
-            schematic: rr
-          },
-          gameWidth: "25%",
-          useLongRatio: !0,
-          onClick: () => {
-            mr(rr)
-          },
-          isSelected: xr.includes(rr.schematicId),
-          hideCcu: !0,
-          hideFavourites: !0,
-          showPublishedChip: !0,
-          hideUnpublishedChip: !0,
-          disabled: rr.isAutoExported && Rr,
-          disabledReason: "worldBuilder:autoExportDisabled"
-        }, rr.schematicId)))]
-      })
-    }
-
-    function nr(rr) {
-      let {
-        ownedSchematics: Wr,
-        currentWorldSchematicId: or,
-        onClose: xr
-      } = rr;
-      const {
-        t: Zr
-      } = (0, Vr.v)(), [dr, nr] = (0, mr.useState)(null);
-      return (0, gr.jsxs)("div", {
-        className: "SchematicListWindow",
-        children: [null === dr && (0, gr.jsxs)(gr.Fragment, {
-          children: [(0, gr.jsx)("h1", {
-            className: "SchematicPopupTitle",
-            children: Zr("worldBuilder:schematicList")
-          }), (0, gr.jsx)("h2", {
-            className: "SchematicPopupSubtitle",
-            children: Zr("worldBuilder:clickSchematicForOptions")
-          }), (0, gr.jsx)("div", {
-            className: "SchematicPopupSchematicListContainer",
-            children: (0, gr.jsx)(Xr, {
-              loading: !1,
-              schematics: Wr,
-              onSchematicPicked: rr => {
-                nr(rr)
-              },
-              disableAutoExport: !1
-            })
-          })]
-        }), null !== dr && (0, gr.jsx)(Rr.h, {
-          schematic: dr,
-          inSourceWorld: dr.schematicId === or,
-          onSchematicUpdate: rr => {
-            nr(rr)
-          },
-          onClose: () => {
-            nr(null), xr()
-          }
-        })]
-      })
-    }
-
-    function Sr(rr) {
-      let {
-        ownedSchematics: Wr,
-        currentWorldSchematicId: or,
-        onClose: mr
-      } = rr;
-      xr.NotificationProvider.showCustomPopup({
-        body: rr => (0, gr.jsx)(nr, {
-          ownedSchematics: Wr,
-          currentWorldSchematicId: or,
-          onClose: rr
-        }),
-        middleScreenPopupClassName: "SchematicPopup",
-        onClose: mr,
-        unlockPointerKey: "schematicListPopup"
-      })
-    }
-  },
-  37081: (rr, Wr, or) => {
-    or.d(Wr, {
-      d: () => gr,
-      g: () => Xr
-    });
-    or(68);
-    var mr = or(1247),
-      xr = or.n(mr),
-      Vr = or(6364),
-      Zr = or(412),
-      dr = or(1329),
-      Rr = or(1425);
-
-    function gr(rr) {
-      let {
-        value: Wr,
-        onChange: or,
-        showAll: mr,
-        disabled: gr = !1
-      } = rr;
-      const {
-        t: Xr
-      } = (0, dr.v)();
-      return (0, Rr.jsxs)("div", {
-        className: xr()("BloxdForm GamemodeForm", {
-          BasicOptions: !mr
-        }),
-        children: [(0, Rr.jsx)("div", {
-          className: "SectionTitle",
-          children: Xr("classic:defaultGamemode")
-        }), (0, Rr.jsx)("div", {
-          className: "SectionBody",
-          children: Vr.E.map((rr => mr || (0, Vr.w)(rr) ? (0, Rr.jsx)("button", {
-            type: "button",
-            className: xr()("WorldGamemode", {
-              Selected: Wr === rr
-            }),
-            disabled: gr,
-            onClick: () => {
-              or(rr)
-            },
-            style: {
-              "--background-image": `url(${Zr.v[rr]})`
-            },
-            children: Zr.s[rr]
-          }, rr) : null))
-        })]
-      })
-    }
-
-    function Xr(rr) {
-      let {
-        mapTypes: Wr,
-        value: or,
-        onChange: mr,
-        showAll: gr,
-        disabled: Xr = !1,
-        children: nr
-      } = rr;
-      const {
-        t: Sr
-      } = (0, dr.v)();
-      return (0, Rr.jsxs)("div", {
-        className: xr()("BloxdForm MapTypeForm", {
-          BasicOptions: !gr
-        }),
-        children: [(0, Rr.jsx)("div", {
-          className: "SectionTitle",
-          children: Sr("customLobby:mapType")
-        }), (0, Rr.jsx)("div", {
-          className: "SectionBody",
-          children: Wr.map((rr => gr || (0, Vr.z)(rr) ? (0, Rr.jsx)("button", {
-            type: "button",
-            className: xr()("MapType", {
-              Selected: or === rr
-            }),
-            disabled: Xr,
-            onClick: () => {
-              mr(rr)
-            },
-            style: {
-              "--background-image": `url(${Zr.l[rr]})`
-            },
-            children: Zr.i[rr]
-          }, rr) : null))
-        }), nr]
-      })
-    }
-  },
-  37071: () => {}
+    for (Ex = 58; Ex < 65; ++Ex) Bx[Ex] = String.fromCharCode(Ex);
+    for (Ex = 48; Ex < 58; ++Ex) Bx[Ex] = Ex - 48 + "";
+    for (Ex = 65; Ex < 91; ++Ex) Bx[Ex] = String.fromCharCode(Ex);
+    for (Ex = 96; Ex < 106; ++Ex) Bx[Ex] = "<num-" + (Ex - 96) + ">";
+    for (Ex = 112; Ex < 136; ++Ex) Bx[Ex] = "F" + (Ex - 111)
+  }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const xx in modules) Object.freeze(modules[xx]);

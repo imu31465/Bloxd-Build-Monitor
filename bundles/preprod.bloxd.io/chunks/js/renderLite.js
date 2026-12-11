@@ -1,66 +1,66 @@
 export const id = 65;
 export const ids = [65];
 export const modules = {
-  54217: (rr, Wr, or) => {
-    or.d(Wr, {
-      startRenderLite: () => br
+  54392: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      startRenderLite: () => Vx
     });
-    var mr = or(3042),
-      xr = or(2181),
-      Vr = or(5342),
-      Zr = or(765),
-      dr = or(7003),
-      Rr = or(42274),
-      gr = or(6995),
-      Xr = or(39731),
-      nr = or(39879),
-      Sr = or(39826),
-      Er = or(42157),
-      Br = or(2763);
-    var Nr = or(6254),
-      Ur = or(37199);
-    const zr = new Map([
+    var Kx = Hx(3139),
+      rx = Hx(2275),
+      vx = Hx(5450),
+      Bx = Hx(792),
+      ox = Hx(7158),
+      fx = Hx(42435),
+      cx = Hx(7155),
+      Tx = Hx(39939),
+      px = Hx(40091),
+      hx = Hx(40040),
+      Px = Hx(42323),
+      Zx = Hx(2888);
+    var jx = Hx(6382),
+      Yx = Hx(37299);
+    const Sx = new Map([
       ["r", " retry"],
       ["f", " fallback"]
     ]);
-    class Dr {
-      constructor(rr) {
-        this.label = void 0, this.noted = void 0, this.lines = 0, this.atMs = -1 / 0, this.label = rr
+    class dx {
+      constructor(xx) {
+        this.label = void 0, this.noted = void 0, this.lines = 0, this.atMs = -1 / 0, this.label = xx
       }
-      line(rr, Wr) {
-        const or = this.lines < 10 ? 6e4 : 6e5;
-        return void 0 === rr || rr === this.noted || Wr - this.atMs < or ? null : (this.noted = rr, this.lines++, this.atMs = Wr, `${this.label}: ${rr}`)
+      line(xx, Ex) {
+        const Hx = this.lines < 10 ? 6e4 : 6e5;
+        return void 0 === xx || xx === this.noted || Ex - this.atMs < Hx ? null : (this.noted = xx, this.lines++, this.atMs = Ex, `${this.label}: ${xx}`)
       }
     }
-    class pr {
+    class Gx {
       constructor() {
-        this.failuresLogged = 0, this.linkLinesLogged = 0, this.heldLogged = !1, this.links = new Dr("gl links"), this.programUse = new Dr("gl programs")
+        this.failuresLogged = 0, this.linkLinesLogged = 0, this.heldLogged = !1, this.links = new dx("gl links"), this.programUse = new dx("gl programs")
       }
-      linkLines(rr) {
-        if (!rr) return [];
-        const [Wr, ...or] = rr.split("\n"), mr = Number(Wr), xr = mr - this.linkLinesLogged, Vr = or.slice(Math.max(0, -xr));
-        return this.linkLinesLogged = mr + or.length, xr > 0 ? [`gl link lines: ${xr} not logged`, ...Vr] : Vr
+      linkLines(xx) {
+        if (!xx) return [];
+        const [Ex, ...Hx] = xx.split("\n"), Kx = Number(Ex), rx = Kx - this.linkLinesLogged, vx = Hx.slice(Math.max(0, -rx));
+        return this.linkLinesLogged = Kx + Hx.length, rx > 0 ? [`gl link lines: ${rx} not logged`, ...vx] : vx
       }
-      failures(rr) {
-        const Wr = rr ? rr.split(" ") : [],
-          or = Wr.slice(this.failuresLogged).map((rr => {
-            var Wr;
-            const [or, mr] = rr.split(":"), xr = null !== (Wr = zr.get(or.slice(-1))) && void 0 !== Wr ? Wr : "";
-            return `gl link failed: program row ${parseInt(or)}${xr}, read ${mr} ms after issue`
+      failures(xx) {
+        const Ex = xx ? xx.split(" ") : [],
+          Hx = Ex.slice(this.failuresLogged).map((xx => {
+            var Ex;
+            const [Hx, Kx] = xx.split(":"), rx = null !== (Ex = Sx.get(Hx.slice(-1))) && void 0 !== Ex ? Ex : "";
+            return `gl link failed: program row ${parseInt(Hx)}${rx}, read ${Kx} ms after issue`
           }));
-        return this.failuresLogged = Wr.length, or
+        return this.failuresLogged = Ex.length, Hx
       }
-      heldAtBackstop(rr) {
-        return this.heldLogged || void 0 === rr ? null : (this.heldLogged = !0, `first view by the backstop, draws held for programs ${rr}`)
+      heldAtBackstop(xx) {
+        return this.heldLogged || void 0 === xx ? null : (this.heldLogged = !0, `first view by the backstop, draws held for programs ${xx}`)
       }
-      summaryLines(rr, Wr, or, mr) {
-        const xr = this.links.line(rr, or);
-        return [xr && `${xr}; tab ${(0,Ur.h)(mr)}`, this.programUse.line(Wr, or)].filter((rr => null !== rr))
+      summaryLines(xx, Ex, Hx, Kx) {
+        const rx = this.links.line(xx, Hx);
+        return [rx && `${rx}; tab ${(0,Yx.h)(Kx)}`, this.programUse.line(Ex, Hx)].filter((xx => null !== xx))
       }
     }
-    var Kr = or(6822),
-      Lr = or(11352);
-    class lr {
+    var ux = Hx(7008),
+      ax = Hx(11533);
+    class Rx {
       constructor() {
         this.firstMs = -1, this.lastEndMs = -1, this.lines = 0, this.hiddenAtFirstMs = 0, this.afterVisibility = !1
       }
@@ -70,41 +70,41 @@ export const modules = {
       visibilityChanged() {
         this.lastEndMs = -1, this.afterVisibility = this.firstMs >= 0
       }
-      frame(rr, Wr) {
-        let or;
-        this.firstMs < 0 && (this.firstMs = rr.enteredMs, this.hiddenAtFirstMs = Wr.hiddenMs), rr.nested ? or = "nested" : (or = this.lastEndMs >= 0 ? rr.enteredMs - this.lastEndMs : this.afterVisibility ? "visibility" : "first", this.lastEndMs = rr.coreEndMs, this.afterVisibility = !1);
-        const mr = rr.enteredMs - this.firstMs - (Wr.hiddenMs - this.hiddenAtFirstMs);
-        if (Wr.hidden || mr > 6e4 || this.lines >= 30) return null;
-        if (rr.coreEndMs - rr.enteredMs < 100 && ("number" !== typeof or || or < 150)) return null;
+      frame(xx, Ex) {
+        let Hx;
+        this.firstMs < 0 && (this.firstMs = xx.enteredMs, this.hiddenAtFirstMs = Ex.hiddenMs), xx.nested ? Hx = "nested" : (Hx = this.lastEndMs >= 0 ? xx.enteredMs - this.lastEndMs : this.afterVisibility ? "visibility" : "first", this.lastEndMs = xx.coreEndMs, this.afterVisibility = !1);
+        const Kx = xx.enteredMs - this.firstMs - (Ex.hiddenMs - this.hiddenAtFirstMs);
+        if (Ex.hidden || Kx > 6e4 || this.lines >= 30) return null;
+        if (xx.coreEndMs - xx.enteredMs < 100 && ("number" !== typeof Hx || Hx < 150)) return null;
         this.lines++;
-        const xr = function(rr, Wr) {
-          const or = rr.coreReturnedMs - rr.coreStartMs,
-            mr = rr.tickUs / 1e3,
-            xr = rr.renderUs / 1e3,
-            Vr = "first" === Wr ? "the first frame" : "visibility" === Wr ? "the first frame since the tab was hidden or shown" : "nested" === Wr ? "inside another frame's call" : `${(0,Lr.d)(Wr)} ms since the last frame's call${rr.skippedAnimationFrames>0?` (${rr.skippedAnimationFrames} animation frames skipped)`:""}`;
-          return `slow frame +${Math.round(rr.enteredMs)} (${rr.raf?"animation frame":"event's frame"}, ${rr.kind}): ${Vr}; feeds ${(0,Lr.d)(rr.coreStartMs-rr.enteredMs)} ms, core ${(0,Lr.d)(or)} ms (before ticks ${(0,Lr.d)(Math.max(0,or-mr-xr))}, ${rr.ticks} ticks ${(0,Lr.d)(mr)}, render ${(0,Lr.d)(xr)}), events ${(0,Lr.d)(rr.coreEndMs-rr.coreReturnedMs)} ms`
-        }(rr, or);
-        return 30 === this.lines ? `${xr}; later slow frames unlogged` : xr
+        const rx = function(xx, Ex) {
+          const Hx = xx.coreReturnedMs - xx.coreStartMs,
+            Kx = xx.tickUs / 1e3,
+            rx = xx.renderUs / 1e3,
+            vx = "first" === Ex ? "the first frame" : "visibility" === Ex ? "the first frame since the tab was hidden or shown" : "nested" === Ex ? "inside another frame's call" : `${(0,ax.c)(Ex)} ms since the last frame's call${xx.skippedAnimationFrames>0?` (${xx.skippedAnimationFrames} animation frames skipped)`:""}`;
+          return `slow frame +${Math.round(xx.enteredMs)} (${xx.raf?"animation frame":"event's frame"}, ${xx.kind}): ${vx}; feeds ${(0,ax.c)(xx.coreStartMs-xx.enteredMs)} ms, core ${(0,ax.c)(Hx)} ms (before ticks ${(0,ax.c)(Math.max(0,Hx-Kx-rx))}, ${xx.ticks} ticks ${(0,ax.c)(Kx)}, render ${(0,ax.c)(rx)}), events ${(0,ax.c)(xx.coreEndMs-xx.coreReturnedMs)} ms`
+        }(xx, Hx);
+        return 30 === this.lines ? `${rx}; later slow frames unlogged` : rx
       }
     }
-    class Qr {
+    class tx {
       constructor() {
         this.frames = 0, this.drawn = 0, this.paced = 0, this.gapMaxMs = 0, this.longGaps = 0, this.renderUs = 0, this.renderUsMax = 0, this.lastDrawnMs = null
       }
-      frame(rr, Wr, or) {
-        if ("none" !== Wr && (this.frames++, "paced" === Wr && this.paced++, "drawn" === Wr)) {
-          if (this.drawn++, this.renderUs += or, this.renderUsMax = Math.max(this.renderUsMax, or), null !== this.lastDrawnMs) {
-            const Wr = rr - this.lastDrawnMs;
-            this.gapMaxMs = Math.max(this.gapMaxMs, Wr), Wr >= 50 && this.longGaps++
+      frame(xx, Ex, Hx) {
+        if ("none" !== Ex && (this.frames++, "paced" === Ex && this.paced++, "drawn" === Ex)) {
+          if (this.drawn++, this.renderUs += Hx, this.renderUsMax = Math.max(this.renderUsMax, Hx), null !== this.lastDrawnMs) {
+            const Ex = xx - this.lastDrawnMs;
+            this.gapMaxMs = Math.max(this.gapMaxMs, Ex), Ex >= 50 && this.longGaps++
           }
-          this.lastDrawnMs = rr
+          this.lastDrawnMs = xx
         }
       }
       restart() {
         this.take(), this.lastDrawnMs = null
       }
       take() {
-        const rr = {
+        const xx = {
           frames: this.frames,
           drawn: this.drawn,
           paced: this.paced,
@@ -113,23 +113,23 @@ export const modules = {
           renderUs: this.renderUs,
           renderUsMax: this.renderUsMax
         };
-        return this.frames = 0, this.drawn = 0, this.paced = 0, this.gapMaxMs = 0, this.longGaps = 0, this.renderUs = 0, this.renderUsMax = 0, rr
+        return this.frames = 0, this.drawn = 0, this.paced = 0, this.gapMaxMs = 0, this.longGaps = 0, this.renderUs = 0, this.renderUsMax = 0, xx
       }
     }
 
-    function Fr(rr) {
-      return (rr / 1048576).toFixed(1)
+    function Ax(xx) {
+      return (xx / 1048576).toFixed(1)
     }
 
-    function ar(rr, Wr) {
-      const or = rr / Wr;
-      return or >= 10 ? `${Math.round(or)}` : or.toFixed(1).replace(/\.0$/, "")
+    function bx(xx, Ex) {
+      const Hx = xx / Ex;
+      return Hx >= 10 ? `${Math.round(Hx)}` : Hx.toFixed(1).replace(/\.0$/, "")
     }
 
-    function Cr(rr, Wr) {
-      return `${(rr/Wr/1024).toFixed(1)} KiB`
+    function Qx(xx, Ex) {
+      return `${(xx/Ex/1024).toFixed(1)} KiB`
     }
-    const Ar = [
+    const nx = [
         ["glDraws", "draws"],
         ["glBufferBinds", "bindBuffer"],
         ["glRangeBinds", "bindBufferRange"],
@@ -140,245 +140,245 @@ export const modules = {
         ["glPrograms", "useProgram"],
         ["glTextureBinds", "texture binds"]
       ],
-      fr = 2 ** 31;
+      wx = 2 ** 31;
 
-    function wr(rr, Wr) {
-      const or = Wr.windowMs / 1e3,
-        mr = [`${Math.round(or)}s: ${rr.drawn} drawn (${(rr.drawn/or).toFixed(1)}/s), ${rr.paced} paced, ${rr.frames-rr.drawn-rr.paced} skipped`, `gap max ${Math.round(rr.gapMaxMs)} ms, ${rr.longGaps} over 50 ms`, `render cpu ${rr.drawn?(rr.renderUs/rr.drawn/1e3).toFixed(2):"-"} ms mean, ${(rr.renderUsMax/1e3).toFixed(1)} max`];
-      null !== Wr.gpu && mr.push(`gpu ${Wr.gpu.timed?(Wr.gpu.us/Wr.gpu.timed/1e3).toFixed(2):"-"} ms mean of ${Wr.gpu.timed} timed`);
-      const xr = Wr.census;
-      mr.push(null === xr ? "draws none yet" : `draws ${(0,Rr.b)(xr)} (terrain ${xr.terrainOpaque}+${xr.terrainTransparent}, pack ${xr.terrainPack}, meshes ${xr.regular+xr.thin+xr.line+xr.text} (${xr.text} text, ${xr.thin} thin, ${xr.line} line), sky ${xr.earthSky+xr.skyMeshes}, particles ${xr.particles})`), null !== xr && xr.ringCopiesMax > 0 && mr.push(`frame rings ${xr.ringCopiesMax} copies max, ${xr.ringBusyWrites} busy writes so far`);
-      const Vr = null !== xr && null !== Wr.censusBefore ? function(rr, Wr, or) {
-        const mr = or => Wr[or] - rr[or] >>> 0,
-          xr = mr("glCalls");
-        if (or <= 0 || 0 === xr || xr >= fr) return null;
-        let Vr = xr;
-        const Zr = [];
-        for (const [dr, Rr, gr] of Ar) {
-          const rr = mr(dr),
-            Wr = void 0 === gr ? 0 : mr(gr);
-          if (Vr -= rr, Vr < 0 || Wr >= fr) return null;
-          Zr.push(`${Rr} ${ar(rr,or)}${void 0===gr?"":` of ${Cr(Wr,or)}`}`)
+    function Dx(xx, Ex) {
+      const Hx = Ex.windowMs / 1e3,
+        Kx = [`${Math.round(Hx)}s: ${xx.drawn} drawn (${(xx.drawn/Hx).toFixed(1)}/s), ${xx.paced} paced, ${xx.frames-xx.drawn-xx.paced} skipped`, `gap max ${Math.round(xx.gapMaxMs)} ms, ${xx.longGaps} over 50 ms`, `render cpu ${xx.drawn?(xx.renderUs/xx.drawn/1e3).toFixed(2):"-"} ms mean, ${(xx.renderUsMax/1e3).toFixed(1)} max`];
+      null !== Ex.gpu && Kx.push(`gpu ${Ex.gpu.timed?(Ex.gpu.us/Ex.gpu.timed/1e3).toFixed(2):"-"} ms mean of ${Ex.gpu.timed} timed`);
+      const rx = Ex.census;
+      Kx.push(null === rx ? "draws none yet" : `draws ${(0,fx.d)(rx)} (terrain ${rx.terrainOpaque}+${rx.terrainTransparent}, pack ${rx.terrainPack}, meshes ${rx.regular+rx.thin+rx.line+rx.text} (${rx.text} text, ${rx.thin} thin, ${rx.line} line), sky ${rx.earthSky+rx.skyMeshes}, particles ${rx.particles})`), null !== rx && rx.ringCopiesMax > 0 && Kx.push(`frame rings ${rx.ringCopiesMax} copies max, ${rx.ringBusyWrites} busy writes so far`);
+      const vx = null !== rx && null !== Ex.censusBefore ? function(xx, Ex, Hx) {
+        const Kx = Hx => Ex[Hx] - xx[Hx] >>> 0,
+          rx = Kx("glCalls");
+        if (Hx <= 0 || 0 === rx || rx >= wx) return null;
+        let vx = rx;
+        const Bx = [];
+        for (const [ox, fx, cx] of nx) {
+          const xx = Kx(ox),
+            Ex = void 0 === cx ? 0 : Kx(cx);
+          if (vx -= xx, vx < 0 || Ex >= wx) return null;
+          Bx.push(`${fx} ${bx(xx,Hx)}${void 0===cx?"":` of ${Qx(Ex,Hx)}`}`)
         }
-        return `gl calls ${ar(xr,or)} a drawn frame (${Zr.join(", ")}, other ${ar(Vr,or)})`
-      }(Wr.censusBefore, xr, rr.drawn) : null;
-      null !== Vr && mr.push(Vr);
-      const Zr = null === Wr.gpuBytesBefore ? "" : ` (${Wr.gpuBytes>=Wr.gpuBytesBefore?"+":"-"}${Fr(Math.abs(Wr.gpuBytes-Wr.gpuBytesBefore))})`;
-      return mr.push(`gpu mem ${Fr(Wr.gpuBytes)} MiB${Zr}`), mr.push(`pending ${Wr.pending}`, "terrain " + (Wr.terrainDrawn ? "drawn" : "not drawn yet")), Wr.eventsUnlogged > 0 && mr.push(`${Wr.eventsUnlogged} events unlogged`), mr.join("; ")
+        return `gl calls ${bx(rx,Hx)} a drawn frame (${Bx.join(", ")}, other ${bx(vx,Hx)})`
+      }(Ex.censusBefore, rx, xx.drawn) : null;
+      null !== vx && Kx.push(vx);
+      const Bx = null === Ex.gpuBytesBefore ? "" : ` (${Ex.gpuBytes>=Ex.gpuBytesBefore?"+":"-"}${Ax(Math.abs(Ex.gpuBytes-Ex.gpuBytesBefore))})`;
+      return Kx.push(`gpu mem ${Ax(Ex.gpuBytes)} MiB${Bx}`), Kx.push(`pending ${Ex.pending}`, "terrain " + (Ex.terrainDrawn ? "drawn" : "not drawn yet")), Ex.eventsUnlogged > 0 && Kx.push(`${Ex.eventsUnlogged} events unlogged`), Kx.join("; ")
     }
-    class Or {
+    class Fx {
       constructor() {
         this.logged = 0, this.seen = new Set, this.unlogged = 0
       }
-      admit(rr) {
-        return this.logged >= 20 || this.seen.has(rr) ? (this.unlogged++, null) : (this.seen.add(rr), this.logged++, 20 === this.logged ? `(the last event line: later ones are counted in the summaries) ${rr}` : rr)
+      admit(xx) {
+        return this.logged >= 20 || this.seen.has(xx) ? (this.unlogged++, null) : (this.seen.add(xx), this.logged++, 20 === this.logged ? `(the last event line: later ones are counted in the summaries) ${xx}` : xx)
       }
       takeUnlogged() {
-        const rr = this.unlogged;
-        return this.unlogged = 0, rr
+        const xx = this.unlogged;
+        return this.unlogged = 0, xx
       }
     }
 
-    function kr(rr) {
-      (0, Br.k)("renderlite", rr)
+    function Xx(xx) {
+      (0, Zx.m)("renderlite", xx)
     }
-    class hr {
-      constructor(rr) {
-        this.frames = new Qr, this.slowFrames = new lr, this.decodeLines = 0, this.events = new Or, this.programLines = new pr, this.compileSummary = new Dr("webgpu compiles"), this.hidden = new Ur.e, this.session = null, this.sampled = null, this.gpuTimed = 0, this.gpuUs = 0, this.gpuBytes = null, this.censusAtStart = null, this.windowStart = performance.now(), this.windows = 0, this.rendererLogged = !1, this.gridLogged = !1, this.prejoinLogged = null, this.underwaterPrewarmLogged = null, this.webGpu = void 0, this.decoded = rr => {
-          const Wr = this.decodeLines < 20 ? function(rr) {
-            var Wr;
-            const or = rr.returnedMs - rr.startMs;
-            return or < 20 && rr.width * rr.height * 4 < 1048576 ? null : `image decode ${null===rr.url?"bytes":null!==(Wr=rr.url.split("?")[0].split("/").pop())&&void 0!==Wr?Wr:rr.url} ${rr.width}x${rr.height} (${Math.round(rr.bytes/1024)} KB PNG) +${Math.round(rr.startMs)}: call ${(0,Lr.d)(or)} ms, bitmap ${(0,Lr.d)(rr.resolvedMs-rr.returnedMs)} ms after`
-          }(rr) : null;
-          null !== Wr && (this.decodeLines++, kr(Wr))
+    class qx {
+      constructor(xx) {
+        this.frames = new tx, this.slowFrames = new Rx, this.decodeLines = 0, this.events = new Fx, this.programLines = new Gx, this.compileSummary = new dx("webgpu compiles"), this.hidden = new Yx.e, this.session = null, this.sampled = null, this.gpuTimed = 0, this.gpuUs = 0, this.gpuBytes = null, this.censusAtStart = null, this.windowStart = performance.now(), this.windows = 0, this.rendererLogged = !1, this.gridLogged = !1, this.prejoinLogged = null, this.underwaterPrewarmLogged = null, this.webGpu = void 0, this.decoded = xx => {
+          const Ex = this.decodeLines < 20 ? function(xx) {
+            var Ex;
+            const Hx = xx.returnedMs - xx.startMs;
+            return Hx < 20 && xx.width * xx.height * 4 < 1048576 ? null : `image decode ${null===xx.url?"bytes":null!==(Ex=xx.url.split("?")[0].split("/").pop())&&void 0!==Ex?Ex:xx.url} ${xx.width}x${xx.height} (${Math.round(xx.bytes/1024)} KB PNG) +${Math.round(xx.startMs)}: call ${(0,ax.c)(Hx)} ms, bitmap ${(0,ax.c)(xx.resolvedMs-xx.returnedMs)} ms after`
+          }(xx) : null;
+          null !== Ex && (this.decodeLines++, Xx(Ex))
         }, this.visibilityChanged = () => {
-          const rr = performance.now();
-          this.hidden.changed(rr), this.slowFrames.visibilityChanged(), this.restartWindow(rr)
-        }, this.yn = () => {
-          var rr, Wr;
-          const or = this.session,
-            xr = (0, nr.i)(),
-            Vr = performance.now();
-          var Zr;
-          if (this.logLinks(Vr), this.logGrid(), null === or || or.isStopped || !0 !== (null === xr || void 0 === xr ? void 0 : xr.isCoreRunning)) return null === (Zr = window.bloxdRenderDebug) || void 0 === Zr || delete Zr.meshMaterials, void this.restartWindow(Vr);
+          const xx = performance.now();
+          this.hidden.changed(xx), this.slowFrames.visibilityChanged(), this.restartWindow(xx)
+        }, this.zp = () => {
+          var xx, Ex;
+          const Hx = this.session,
+            rx = (0, px.i)(),
+            vx = performance.now();
+          var Bx;
+          if (this.logLinks(vx), this.logGrid(), null === Hx || Hx.isStopped || !0 !== (null === rx || void 0 === rx ? void 0 : rx.isCoreRunning)) return null === (Bx = window.bloxdRenderDebug) || void 0 === Bx || delete Bx.meshMaterials, void this.restartWindow(vx);
           if (document.hidden) return;
-          if (Vr - this.windowStart < 2500) return;
-          if (! function(rr) {
-              return rr < 12 || (rr - 12) % 3 === 2
+          if (vx - this.windowStart < 2500) return;
+          if (! function(xx) {
+              return xx < 12 || (xx - 12) % 3 === 2
             }(this.windows++)) return;
           this.logRenderer();
-          const gr = or.headerWord(dr.H.GpuTimed),
-            Sr = or.headerWord(dr.H.GpuFrameUs),
-            Er = this.sampled === or ? {
-              timed: gr - this.gpuTimed >>> 0,
-              us: Sr - this.gpuUs >>> 0
+          const cx = Hx.headerWord(ox.I.GpuTimed),
+            hx = Hx.headerWord(ox.I.GpuFrameUs),
+            Px = this.sampled === Hx ? {
+              timed: cx - this.gpuTimed >>> 0,
+              us: hx - this.gpuUs >>> 0
             } : null,
-            Br = (0, Rr.e)(xr.api),
-            Nr = this.sampled === or ? this.censusAtStart : null;
-          this.censusAtStart = Br, this.sampled = or, this.gpuTimed = gr, this.gpuUs = Sr;
-          const Ur = null !== (rr = null === (Wr = (0, Xr.Z)((0, mr.F)())) || void 0 === Wr ? void 0 : Wr.Qy()) && void 0 !== rr ? rr : 0;
-          kr(wr(this.frames.take(), {
-            windowMs: Vr - this.windowStart,
-            gpu: Er,
-            census: Br,
-            censusBefore: Nr,
-            gpuBytes: Ur,
+            Zx = (0, fx.f)(rx.api),
+            jx = this.sampled === Hx ? this.censusAtStart : null;
+          this.censusAtStart = Zx, this.sampled = Hx, this.gpuTimed = cx, this.gpuUs = hx;
+          const Yx = null !== (xx = null === (Ex = (0, Tx.ib)((0, Kx.D)())) || void 0 === Ex ? void 0 : Ex.oN()) && void 0 !== xx ? xx : 0;
+          Xx(Dx(this.frames.take(), {
+            windowMs: vx - this.windowStart,
+            gpu: Px,
+            census: Zx,
+            censusBefore: jx,
+            gpuBytes: Yx,
             gpuBytesBefore: this.gpuBytes,
-            pending: or.headerWord(dr.H.RenderPending),
-            terrainDrawn: 0 !== (or.headerWord(dr.H.LoadSteps) & dr.U.TerrainDrawn),
+            pending: Hx.headerWord(ox.I.RenderPending),
+            terrainDrawn: 0 !== (Hx.headerWord(ox.I.LoadSteps) & ox.X.TerrainDrawn),
             eventsUnlogged: this.events.takeUnlogged()
           }));
-          const zr = window.bloxdRenderDebug;
-          void 0 !== (null === zr || void 0 === zr ? void 0 : zr.meshMaterials) && (kr(`mesh materials ${zr.meshMaterials}`), delete zr.meshMaterials), this.gpuBytes = Ur, this.windowStart = Vr
-        }, this.webGpu = "webgpu" === (null === rr || void 0 === rr ? void 0 : rr.backend), kr(`${(0,Kr.c)(rr)}; client ${xr.o.client} (${xr.o.reason})`), setInterval(this.yn, 5e3), document.addEventListener("visibilitychange", this.visibilityChanged), (0, Er.n)(this.decoded)
+          const Sx = window.bloxdRenderDebug;
+          void 0 !== (null === Sx || void 0 === Sx ? void 0 : Sx.meshMaterials) && (Xx(`mesh materials ${Sx.meshMaterials}`), delete Sx.meshMaterials), this.gpuBytes = Yx, this.windowStart = vx
+        }, this.webGpu = "webgpu" === (null === xx || void 0 === xx ? void 0 : xx.backend), Xx(`${(0,ux.d)(xx)}; client ${rx.v.client} (${rx.v.reason})`), setInterval(this.zp, 5e3), document.addEventListener("visibilitychange", this.visibilityChanged), (0, Px.l)(this.decoded)
       }
-      frame(rr, Wr, or) {
-        const mr = performance.now();
-        var xr;
-        this.session !== rr && (null === (xr = window.bloxdRenderDebug) || void 0 === xr || delete xr.meshMaterials, this.slowFrames.restart());
-        this.session = rr;
-        const Vr = rr.headerWord(dr.H.RenderUs);
-        this.frames.frame(or.coreStartMs, Wr, "drawn" === Wr ? Vr : 0);
-        const Zr = this.slowFrames.frame({
-          ...or,
-          coreReturnedMs: rr.coreReturnedMs,
-          coreEndMs: mr,
-          tickUs: rr.headerWord(dr.H.TickUs),
-          renderUs: Vr,
-          ticks: rr.headerWord(dr.H.TicksRun),
-          kind: Wr
+      frame(xx, Ex, Hx) {
+        const Kx = performance.now();
+        var rx;
+        this.session !== xx && (null === (rx = window.bloxdRenderDebug) || void 0 === rx || delete rx.meshMaterials, this.slowFrames.restart());
+        this.session = xx;
+        const vx = xx.headerWord(ox.I.RenderUs);
+        this.frames.frame(Hx.coreStartMs, Ex, "drawn" === Ex ? vx : 0);
+        const Bx = this.slowFrames.frame({
+          ...Hx,
+          coreReturnedMs: xx.coreReturnedMs,
+          coreEndMs: Kx,
+          tickUs: xx.headerWord(ox.I.TickUs),
+          renderUs: vx,
+          ticks: xx.headerWord(ox.I.TicksRun),
+          kind: Ex
         }, {
           hidden: document.hidden,
-          hiddenMs: this.hidden.totals(mr).hiddenMs
+          hiddenMs: this.hidden.totals(Kx).hiddenMs
         });
-        null !== Zr && kr(Zr)
+        null !== Bx && Xx(Bx)
       }
-      coreErrors(rr) {
+      coreErrors(xx) {
         for (const {
-            code: mr,
-            detail: xr
+            code: Kx,
+            detail: rx
           }
-          of rr) {
-          var Wr, or;
-          if (mr >= dr.m.RenderDeviceLost && mr <= dr.m.RenderSerialLinks) this.event(`render error ${(0,gr.ne)(mr)}${null!==(Wr=null===(or=(0,Sr.b)(mr,xr))||void 0===or?void 0:or.words)&&void 0!==Wr?Wr:""} (detail ${xr})`)
+          of xx) {
+          var Ex, Hx;
+          if (Kx >= ox.m.RenderDeviceLost && Kx <= ox.m.RenderSerialLinks) this.event(`render error ${(0,cx.re)(Kx)}${null!==(Ex=null===(Hx=(0,hx.e)(Kx,rx))||void 0===Hx?void 0:Hx.words)&&void 0!==Ex?Ex:""} (detail ${rx})`)
         }
       }
-      reload(rr, Wr, or, mr) {
-        this.censusAtStart = null, this.event(`render reload: ${rr?"webgpu":"gl"} ${or}, losses ${Wr}${void 0===mr?"":`: ${mr}`}`)
+      reload(xx, Ex, Hx, Kx) {
+        this.censusAtStart = null, this.event(`render reload: ${xx?"webgpu":"gl"} ${Hx}, losses ${Ex}${void 0===Kx?"":`: ${Kx}`}`)
       }
-      glContextLost(rr, Wr, or) {
-        const mr = null === Wr || void 0 === Wr ? void 0 : Wr.split(" "),
-          xr = 3 === (null === mr || void 0 === mr ? void 0 : mr.length) ? `vertex arrays ${mr[0]}, keyed draws peak ${mr[1]} (sweep floor ${mr[2]})` : "vertex arrays unnoted";
-        this.censusAtStart = null, this.event(`gl context lost ${rr?"in game":"at home"}: ${xr}, render distance ${null!==or&&void 0!==or?or:"none"}`)
+      glContextLost(xx, Ex, Hx) {
+        const Kx = null === Ex || void 0 === Ex ? void 0 : Ex.split(" "),
+          rx = 3 === (null === Kx || void 0 === Kx ? void 0 : Kx.length) ? `vertex arrays ${Kx[0]}, keyed draws peak ${Kx[1]} (sweep floor ${Kx[2]})` : "vertex arrays unnoted";
+        this.censusAtStart = null, this.event(`gl context lost ${xx?"in game":"at home"}: ${rx}, render distance ${null!==Hx&&void 0!==Hx?Hx:"none"}`)
       }
-      playable(rr) {
-        kr(function(rr) {
+      playable(xx) {
+        Xx(function(xx) {
           let {
-            at: Wr,
-            sinceBoundMs: or,
-            rendererBound: mr,
-            shownBy: xr
-          } = rr;
-          return `first view playable at ${Wr} ms, ${null===or?"player never bound":`${Math.round(or)} ms since the player was bound`}, ${null!==xr?`by the ${xr.backstop} backstop, ${xr.cause}`:mr?"drawn whole":"no renderer"}`
-        }(rr))
+            at: Ex,
+            sinceBoundMs: Hx,
+            rendererBound: Kx,
+            shownBy: rx
+          } = xx;
+          return `first view playable at ${Ex} ms, ${null===Hx?"player never bound":`${Math.round(Hx)} ms since the player was bound`}, ${null!==rx?`by the ${rx.backstop} backstop, ${rx.cause}`:Kx?"drawn whole":"no renderer"}`
+        }(xx))
       }
-      crashed(rr) {
+      crashed(xx) {
         let {
-          site: Wr,
-          error: or,
-          header: mr
-        } = rr;
-        const xr = null !== mr && 0 !== mr.lastError ? `, last error ${(0,gr.ne)(mr.lastError)} (detail ${mr.lastErrorDetail})` : "",
-          Vr = or instanceof Error ? `${or.name}: ${or.message}` : null === or || void 0 === or ? "" : String(or);
-        this.event(`core stopped at ${Wr}${xr}${Vr&&`: ${Vr}`}`)
+          site: Ex,
+          error: Hx,
+          header: Kx
+        } = xx;
+        const rx = null !== Kx && 0 !== Kx.lastError ? `, last error ${(0,cx.re)(Kx.lastError)} (detail ${Kx.lastErrorDetail})` : "",
+          vx = Hx instanceof Error ? `${Hx.name}: ${Hx.message}` : null === Hx || void 0 === Hx ? "" : String(Hx);
+        this.event(`core stopped at ${Ex}${rx}${vx&&`: ${vx}`}`)
       }
-      event(rr) {
-        const Wr = this.events.admit(rr);
-        null !== Wr && kr(Wr)
+      event(xx) {
+        const Ex = this.events.admit(xx);
+        null !== Ex && Xx(Ex)
       }
-      restartWindow(rr) {
-        this.frames.restart(), this.windowStart = rr;
-        const Wr = this.session,
-          or = (0, nr.i)();
-        this.censusAtStart = null === Wr || Wr.isStopped || !0 !== (null === or || void 0 === or ? void 0 : or.isCoreRunning) ? null : (0, Rr.e)(or.api), null === Wr || Wr.isStopped ? this.sampled = null : (this.sampled = Wr, this.gpuTimed = Wr.headerWord(dr.H.GpuTimed), this.gpuUs = Wr.headerWord(dr.H.GpuFrameUs))
+      restartWindow(xx) {
+        this.frames.restart(), this.windowStart = xx;
+        const Ex = this.session,
+          Hx = (0, px.i)();
+        this.censusAtStart = null === Ex || Ex.isStopped || !0 !== (null === Hx || void 0 === Hx ? void 0 : Hx.isCoreRunning) ? null : (0, fx.f)(Hx.api), null === Ex || Ex.isStopped ? this.sampled = null : (this.sampled = Ex, this.gpuTimed = Ex.headerWord(ox.I.GpuTimed), this.gpuUs = Ex.headerWord(ox.I.GpuFrameUs))
       }
-      logLinks(rr) {
-        const Wr = window.bloxdRenderDebug;
-        for (const xr of this.programLines.failures(null === Wr || void 0 === Wr ? void 0 : Wr.linkFailures)) this.event(xr);
-        for (const xr of this.programLines.linkLines(null === Wr || void 0 === Wr ? void 0 : Wr.linkLines)) kr(xr);
-        const or = this.programLines.heldAtBackstop(null === Wr || void 0 === Wr ? void 0 : Wr.heldAtBackstop);
-        null !== or && kr(or);
-        for (const xr of this.programLines.summaryLines(null === Wr || void 0 === Wr ? void 0 : Wr.links, null === Wr || void 0 === Wr ? void 0 : Wr.programUse, rr, this.hidden.totals(rr))) kr(xr);
-        const mr = this.compileSummary.line(null === Wr || void 0 === Wr ? void 0 : Wr.compiles, rr);
-        if (null !== mr && kr(mr), void 0 !== (null === Wr || void 0 === Wr ? void 0 : Wr.prejoin) && Wr.prejoin !== this.prejoinLogged) {
-          this.prejoinLogged = Wr.prejoin;
-          const rr = (0, Vr.h)();
-          kr(`prejoin ${Wr.prejoin}${null===rr?"":`; ${rr}`}`)
+      logLinks(xx) {
+        const Ex = window.bloxdRenderDebug;
+        for (const rx of this.programLines.failures(null === Ex || void 0 === Ex ? void 0 : Ex.linkFailures)) this.event(rx);
+        for (const rx of this.programLines.linkLines(null === Ex || void 0 === Ex ? void 0 : Ex.linkLines)) Xx(rx);
+        const Hx = this.programLines.heldAtBackstop(null === Ex || void 0 === Ex ? void 0 : Ex.heldAtBackstop);
+        null !== Hx && Xx(Hx);
+        for (const rx of this.programLines.summaryLines(null === Ex || void 0 === Ex ? void 0 : Ex.links, null === Ex || void 0 === Ex ? void 0 : Ex.programUse, xx, this.hidden.totals(xx))) Xx(rx);
+        const Kx = this.compileSummary.line(null === Ex || void 0 === Ex ? void 0 : Ex.compiles, xx);
+        if (null !== Kx && Xx(Kx), void 0 !== (null === Ex || void 0 === Ex ? void 0 : Ex.prejoin) && Ex.prejoin !== this.prejoinLogged) {
+          this.prejoinLogged = Ex.prejoin;
+          const xx = (0, vx.g)();
+          Xx(`prejoin ${Ex.prejoin}${null===xx?"":`; ${xx}`}`)
         }
-        void 0 !== (null === Wr || void 0 === Wr ? void 0 : Wr.underwaterPrewarm) && Wr.underwaterPrewarm !== this.underwaterPrewarmLogged && (this.underwaterPrewarmLogged = Wr.underwaterPrewarm, kr(`underwater ${Wr.underwaterPrewarm}`))
+        void 0 !== (null === Ex || void 0 === Ex ? void 0 : Ex.underwaterPrewarm) && Ex.underwaterPrewarm !== this.underwaterPrewarmLogged && (this.underwaterPrewarmLogged = Ex.underwaterPrewarm, Xx(`underwater ${Ex.underwaterPrewarm}`))
       }
       logGrid() {
-        var rr;
-        const Wr = null === (rr = window.bloxdRenderDebug) || void 0 === rr ? void 0 : rr.gridFaces;
-        this.gridLogged || void 0 === Wr || (this.gridLogged = !0, kr(`gl1 grid ${Wr}`))
+        var xx;
+        const Ex = null === (xx = window.bloxdRenderDebug) || void 0 === xx ? void 0 : xx.gridFaces;
+        this.gridLogged || void 0 === Ex || (this.gridLogged = !0, Xx(`gl1 grid ${Ex}`))
       }
       logRenderer() {
-        var rr, Wr;
+        var xx, Ex;
         if (this.rendererLogged) return;
         this.rendererLogged = !0;
-        const or = window.bloxdRenderDebug,
-          mr = (0, Zr.z)(),
-          xr = void 0 === (null === or || void 0 === or ? void 0 : or.parallelCompile) ? "" : `; parallel compile ${or.parallelCompile}`;
-        kr(`renderer gl ${mr?`${mr.vendor} / ${mr.renderer}`:"(not read)"}; terrain fetch ${null!==(rr=null===or||void 0===or?void 0:or.fetch)&&void 0!==rr?rr:"(not noted)"}${xr}`), kr(`renderer caps ${null!==(Wr=null===or||void 0===or?void 0:or.caps)&&void 0!==Wr?Wr:"(not noted)"}`), (0, Vr.g)(this.webGpu) && kr("prejoin held back: android_prejoin_warm_v1 off asked no stage before the join")
+        const Hx = window.bloxdRenderDebug,
+          Kx = (0, Bx.t)(),
+          rx = void 0 === (null === Hx || void 0 === Hx ? void 0 : Hx.parallelCompile) ? "" : `; parallel compile ${Hx.parallelCompile}`;
+        Xx(`renderer gl ${Kx?`${Kx.vendor} / ${Kx.renderer}`:"(not read)"}; terrain fetch ${null!==(xx=null===Hx||void 0===Hx?void 0:Hx.fetch)&&void 0!==xx?xx:"(not noted)"}${rx}`), Xx(`renderer caps ${null!==(Ex=null===Hx||void 0===Hx?void 0:Hx.caps)&&void 0!==Ex?Ex:"(not noted)"}`), (0, vx.f)(this.webGpu) && Xx("prejoin held back: android_prejoin_warm_v1 off asked no stage before the join")
       }
     }
-    let cr = null;
+    let gx = null;
 
-    function br(rr) {
-      return (0, Nr.e)(), cr ??= new hr(rr), cr
+    function Vx(xx) {
+      return (0, jx.e)(), gx ??= new qx(xx), gx
     }
   },
-  6822: (rr, Wr, or) => {
-    function mr(rr) {
-      if (null === rr) return "backend: none picked (no renderer build)";
-      const Wr = rr.adapter ? `${rr.adapter.vendor}/${rr.adapter.architecture}` : "none";
-      return `backend ${rr.backend}: reason ${rr.reason}, source ${rr.source}, adapter ${Wr}`
+  7008: (xx, Ex, Hx) => {
+    function Kx(xx) {
+      if (null === xx) return "backend: none picked (no renderer build)";
+      const Ex = xx.adapter ? `${xx.adapter.vendor}/${xx.adapter.architecture}` : "none";
+      return `backend ${xx.backend}: reason ${xx.reason}, source ${xx.source}, adapter ${Ex}`
     }
-    or.d(Wr, {
-      c: () => mr
+    Hx.d(Ex, {
+      d: () => Kx
     })
   },
-  37199: (rr, Wr, or) => {
-    function mr(rr) {
-      return `hidden ${rr.changes} changes, ${Math.round(rr.hiddenMs)} ms`
+  37299: (xx, Ex, Hx) => {
+    function Kx(xx) {
+      return `hidden ${xx.changes} changes, ${Math.round(xx.hiddenMs)} ms`
     }
-    or.d(Wr, {
-      e: () => xr,
-      h: () => mr
+    Hx.d(Ex, {
+      e: () => rx,
+      h: () => Kx
     });
-    class xr {
+    class rx {
       constructor() {
         this.changes = 0, this.hiddenMs = 0, this.hiddenSinceMs = document.hidden ? performance.now() : -1
       }
-      changed(rr) {
-        this.changes++, document.hidden ? this.hiddenSinceMs = rr : this.hiddenSinceMs >= 0 && (this.hiddenMs += rr - this.hiddenSinceMs, this.hiddenSinceMs = -1)
+      changed(xx) {
+        this.changes++, document.hidden ? this.hiddenSinceMs = xx : this.hiddenSinceMs >= 0 && (this.hiddenMs += xx - this.hiddenSinceMs, this.hiddenSinceMs = -1)
       }
-      totals(rr) {
+      totals(xx) {
         return {
           changes: this.changes,
-          hiddenMs: this.hiddenMs + (this.hiddenSinceMs >= 0 ? rr - this.hiddenSinceMs : 0)
+          hiddenMs: this.hiddenMs + (this.hiddenSinceMs >= 0 ? xx - this.hiddenSinceMs : 0)
         }
       }
     }
   },
-  42274: (rr, Wr, or) => {
-    or.d(Wr, {
-      b: () => Zr,
-      e: () => Vr,
-      i: () => dr
+  42435: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      d: () => Bx,
+      f: () => vx,
+      i: () => ox
     });
-    var mr = or(41910),
-      xr = or(39879);
+    var Kx = Hx(42067),
+      rx = Hx(40091);
     new Set(Object.keys({
       glCalls: !0,
       glDraws: !0,
@@ -394,90 +394,90 @@ export const modules = {
       glTextureBinds: !0
     }));
 
-    function Vr(rr) {
-      if (rr.queries.drawCensus() < mr.Eb.BYTES) return null;
-      const Wr = rr.memoryData(rr.scratch(), mr.Eb.BYTES, 4, "the draw census");
-      return null === Wr ? null : {
-        terrainOpaque: mr.Eb.terrainOpaque(Wr, 0),
-        terrainTransparent: mr.Eb.terrainTransparent(Wr, 0),
-        terrainPack: mr.Eb.terrainPack(Wr, 0),
-        earthSky: mr.Eb.earthSky(Wr, 0),
-        skyMeshes: mr.Eb.skyMeshes(Wr, 0),
-        regular: mr.Eb.regular(Wr, 0),
-        thin: mr.Eb.thin(Wr, 0),
-        line: mr.Eb.line(Wr, 0),
-        text: mr.Eb.text(Wr, 0),
-        particles: mr.Eb.particles(Wr, 0),
-        terrainParts: mr.Eb.terrainParts(Wr, 0),
-        terrainCompiling: mr.Eb.terrainCompiling(Wr, 0),
-        ringCopiesMax: mr.Eb.ringCopiesMax(Wr, 0),
-        ringBusyWrites: mr.Eb.ringBusyWrites(Wr, 0),
-        glCalls: mr.Eb.glCalls(Wr, 0),
-        glDraws: mr.Eb.glDraws(Wr, 0),
-        glBufferBinds: mr.Eb.glBufferBinds(Wr, 0),
-        glRangeBinds: mr.Eb.glRangeBinds(Wr, 0),
-        glAttributes: mr.Eb.glAttributes(Wr, 0),
-        glUniforms: mr.Eb.glUniforms(Wr, 0),
-        glBufferWrites: mr.Eb.glBufferWrites(Wr, 0),
-        glBufferBytes: mr.Eb.glBufferBytes(Wr, 0),
-        glTextureUploads: mr.Eb.glTextureUploads(Wr, 0),
-        glTextureBytes: mr.Eb.glTextureBytes(Wr, 0),
-        glPrograms: mr.Eb.glPrograms(Wr, 0),
-        glTextureBinds: mr.Eb.glTextureBinds(Wr, 0)
+    function vx(xx) {
+      if (xx.queries.drawCensus() < Kx.xb.BYTES) return null;
+      const Ex = xx.memoryData(xx.scratch(), Kx.xb.BYTES, 4, "the draw census");
+      return null === Ex ? null : {
+        terrainOpaque: Kx.xb.terrainOpaque(Ex, 0),
+        terrainTransparent: Kx.xb.terrainTransparent(Ex, 0),
+        terrainPack: Kx.xb.terrainPack(Ex, 0),
+        earthSky: Kx.xb.earthSky(Ex, 0),
+        skyMeshes: Kx.xb.skyMeshes(Ex, 0),
+        regular: Kx.xb.regular(Ex, 0),
+        thin: Kx.xb.thin(Ex, 0),
+        line: Kx.xb.line(Ex, 0),
+        text: Kx.xb.text(Ex, 0),
+        particles: Kx.xb.particles(Ex, 0),
+        terrainParts: Kx.xb.terrainParts(Ex, 0),
+        terrainCompiling: Kx.xb.terrainCompiling(Ex, 0),
+        ringCopiesMax: Kx.xb.ringCopiesMax(Ex, 0),
+        ringBusyWrites: Kx.xb.ringBusyWrites(Ex, 0),
+        glCalls: Kx.xb.glCalls(Ex, 0),
+        glDraws: Kx.xb.glDraws(Ex, 0),
+        glBufferBinds: Kx.xb.glBufferBinds(Ex, 0),
+        glRangeBinds: Kx.xb.glRangeBinds(Ex, 0),
+        glAttributes: Kx.xb.glAttributes(Ex, 0),
+        glUniforms: Kx.xb.glUniforms(Ex, 0),
+        glBufferWrites: Kx.xb.glBufferWrites(Ex, 0),
+        glBufferBytes: Kx.xb.glBufferBytes(Ex, 0),
+        glTextureUploads: Kx.xb.glTextureUploads(Ex, 0),
+        glTextureBytes: Kx.xb.glTextureBytes(Ex, 0),
+        glPrograms: Kx.xb.glPrograms(Ex, 0),
+        glTextureBinds: Kx.xb.glTextureBinds(Ex, 0)
       }
     }
 
-    function Zr(rr) {
+    function Bx(xx) {
       const {
-        terrainOpaque: Wr,
-        terrainTransparent: or,
-        earthSky: mr,
-        skyMeshes: xr,
-        regular: Vr,
-        thin: Zr,
-        line: dr,
-        text: Rr,
-        particles: gr
-      } = rr;
-      return Wr + or + mr + xr + Vr + Zr + dr + Rr + gr
+        terrainOpaque: Ex,
+        terrainTransparent: Hx,
+        earthSky: Kx,
+        skyMeshes: rx,
+        regular: vx,
+        thin: Bx,
+        line: ox,
+        text: fx,
+        particles: cx
+      } = xx;
+      return Ex + Hx + Kx + rx + vx + Bx + ox + fx + cx
     }
 
-    function dr() {
-      const rr = (0, xr.i)();
-      return !0 === (null === rr || void 0 === rr ? void 0 : rr.isCoreRunning) ? function(rr) {
-        const Wr = Vr(rr);
-        if (null === Wr) return [];
+    function ox() {
+      const xx = (0, rx.i)();
+      return !0 === (null === xx || void 0 === xx ? void 0 : xx.isCoreRunning) ? function(xx) {
+        const Ex = vx(xx);
+        if (null === Ex) return [];
         const {
-          terrainOpaque: or,
-          terrainTransparent: mr,
-          terrainPack: xr,
-          earthSky: dr,
-          skyMeshes: Rr,
-          regular: gr,
-          thin: Xr,
-          line: nr,
-          text: Sr,
-          particles: Er
-        } = Wr;
+          terrainOpaque: Hx,
+          terrainTransparent: Kx,
+          terrainPack: rx,
+          earthSky: ox,
+          skyMeshes: fx,
+          regular: cx,
+          thin: Tx,
+          line: px,
+          text: hx,
+          particles: Px
+        } = Ex;
         return [{
           label: "Drawn",
-          value: `${Zr(Wr)}`
+          value: `${Bx(Ex)}`
         }, {
           label: "Terrain",
-          value: `${or} opaque / ${mr} transparent (${xr} shader pack)`
+          value: `${Hx} opaque / ${Kx} transparent (${rx} shader pack)`
         }, {
           label: "Meshes / Thin bases",
-          value: `${gr} / ${Xr}`
+          value: `${cx} / ${Tx}`
         }, {
           label: "Text / Lines",
-          value: `${Sr} / ${nr}`
+          value: `${hx} / ${px}`
         }, {
           label: "Sky / Particles",
-          value: `${dr+Rr} / ${Er}`
+          value: `${ox+fx} / ${Px}`
         }]
-      }(rr.api) : []
+      }(xx.api) : []
     }
   }
 };
 Object.freeze(modules);
-for (const rr in modules) Object.freeze(modules[rr]);
+for (const xx in modules) Object.freeze(modules[xx]);
